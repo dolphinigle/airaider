@@ -8,7 +8,7 @@ import type { Offer } from '../../engine/types';
 import { goodIcon, r1 } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
-import { ChoiceSelect, Rest, unitOf } from './kit';
+import { ChoiceSelect, Rest, unitOf } from './parts';
 import type { ScreenProps } from './props';
 
 const KIND = { supply: '📦 Supply', loan: '🧑‍🔧 Merc loan', relic: '🏺 Relic buyer' } as const;

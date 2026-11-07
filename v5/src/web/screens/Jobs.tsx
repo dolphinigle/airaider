@@ -8,7 +8,7 @@ import { NEED_OF, effLevelText, idleUnits, jobOf, jobOutput, awayIds } from '../
 import { SKILL_ICON, findChoice, goodIcon, r1 } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
-import { ChoiceSelect, Rest, byPos, unitOf } from './kit';
+import { ChoiceSelect, Rest, byPos, unitOf } from './parts';
 import type { ScreenProps } from './props';
 
 /** What a Job's work does, in words from the ledger (show only). */

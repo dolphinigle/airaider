@@ -40,8 +40,7 @@ const fake = (alt = false): Transport => async p => ({ text: JSON.stringify(fake
 /** the engine's own picks with new text: an answer that changes no play */
 const sameAnswer = (req: AiRequest): Record<string, unknown> => {
   const out = fakeOut(promptFor(req).schema as Sc) as Record<string, unknown>, fb = req.fallback;
-  for (const k of ['mods', 'checks', 'pair', 'work', 'battle', 'room', 'ability', 'subtype']) if (k in out && fb[k] != null) out[k] = fb[k];
-  if (req.kind === 'relic') req.qualities.forEach((q, i) => { out[q.group.toLowerCase()] = (fb.qualities as string[])[i + 1]; });
+  for (const k of ['mods', 'checks', 'pair', 'work', 'battle', 'room', 'ability']) if (k in out && fb[k] != null) out[k] = fb[k];
   return out;
 };
 const sameTransport = (reqs: () => AiRequest[]): Transport => async p => {
@@ -62,7 +61,7 @@ describe('requests and prompts (ui-ai.md)', () => {
   it('renders one prompt of each kind, short, with no number and a strict schema', () => {
     for (const seed of [1, 2, 3, 7]) {
       const reqs = sampleRequests(seed);
-      expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['quest', 'run', 'recruit', 'abilities', 'abilities-weak', 'relic', 'material', 'forge', 'theme', 'report']));
+      expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['quest', 'run', 'recruit', 'abilities', 'abilities-weak', 'material', 'forge', 'theme', 'report']));
       for (const r of reqs) {
         const p: AiPrompt = promptFor(r);
         expect(p.user.replace(/\b[nm]\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node/speaker IDs (n1, m1…) are labels, not game numbers

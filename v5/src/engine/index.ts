@@ -7,7 +7,7 @@ import { applyEff } from './base/rules';
 import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err, hash } from './util';
-import { clampXp, needsRename, needsThrallRename, renameSkills, renameThralls, xpExcess } from './migrate';
+import { clampXp, migrateForge, needsForgeMigration, needsRename, needsThrallRename, renameSkills, renameThralls, xpExcess } from './migrate';
 import { applyWeekCommand, settle, weekChoices } from './week';
 import { applyBaseCommand, baseChoices, houseUnit, newBase, recountPrestige } from './base';
 import { applyRosterCommand, newRoster, rollWeak, rosterChoices, starters } from './roster';
@@ -19,14 +19,16 @@ export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, voiceExamples } from './util';
 export { stockSummary } from './stock';
-export { migrationNotes, needsRename, needsThrallRename } from './migrate';
+export { migrationNotes, needsForgeMigration, needsRename, needsThrallRename } from './migrate';
 // read helpers for the UIs (they never compute rules themselves)
 export {
-  abilityLevel, artKey, attr, attrBonus, canForge, canLevelUp, effLevel, effLevelText, levelWhy, forgeCost, gearBonus, gearQuality, gearSummary, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
+  abilityLevel, artKey, attr, attrBonus, canLevelUp, effLevel, effLevelText, levelWhy, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
+  bestForger, forgeGold, forgeOpen, forgePreview, forgeStarCap, forgeThreshold, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
   ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
 } from './roster';
 export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';
 export type { LessonStatus } from './base';
+export type { ForgePreview, Forger } from './roster';
 export { nextRung, rung, rungsPaid } from './base';
 export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
@@ -47,7 +49,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
   build: 'base', buy: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', tick: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base',
-  levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forge: 'roster', wear: 'roster', scrap: 'roster',
+  levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forgeDraft: 'roster', forge: 'roster',
   selectQuest: 'quest', squad: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest', retreat: 'quest',
   target: 'quest', targetGood: 'quest', buyWare: 'quest', sell: 'quest',
   aiText: 'text',
@@ -81,6 +83,8 @@ export function upgradeSave(input: GameState): GameState {
   if (needsRename(JSON.stringify(input))) input = renameSkills(input);
   // D-0428: the shipped captive is the thrall (roster.captives, the captive flag, recruit requests, history counts)
   if (needsThrallRename(input)) input = renameThralls(input);
+  // D-0427: Gear removed (kits discarded), old materials made Materials, relic subtypes and relic Unknowns retired
+  if (needsForgeMigration(input)) input = migrateForge(input);
   // D-0390: a bar that banked past one full bar is cut to one (the loaders back the save up and say so first: `migrationNotes`)
   if (xpExcess(input).length) input = clampXp(input);
   const units = (x: GameState) => [...x.roster.mercs, ...x.roster.thralls, ...x.roster.met];

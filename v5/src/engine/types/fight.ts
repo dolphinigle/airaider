@@ -4,13 +4,13 @@
 import type { BattleMod, DamageType } from '../data/content';
 import type { AbilityMod } from './roster';
 
-/** One equipped ability as the fight sees it: everything precomputed from the merc (level, attributes, gear, traits). */
+/** One equipped ability as the fight sees it: everything precomputed from the merc (level, attributes, traits). */
 export interface FightAbility {
   id: string;              // AbilityDef id
   name: string;
   skill: string;           // its battle skill (for skill XP); a weak ability: its base skill (D-0331)
   weak?: boolean;          // D-0331: a weak ability (half budget, no mods)
-  level: number;           // the skill's effective level (trained + gear decimals, after the Morale cap) (D-0304)
+  level: number;           // the skill's effective level (trained, after the Morale cap)
   baseDps: number;         // base damage a second per 100%/s at that level (balance.md mercDps; combat.md Open details "Base damage"),
                            // × the merc's damage multiplier (STR, Tall/Short); the hit = %/s × cooldown × baseDps (D-0306)
   damageType: DamageType;  // after any conversion mod

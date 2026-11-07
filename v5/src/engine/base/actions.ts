@@ -6,7 +6,7 @@ import { P } from '../params';
 import { BUILDINGS, BUILDING_NAMES, DREADS, JOBS, NEEDS, RELIC_SKILLS, RELIC_TYPES, RESEARCH, RESEARCH_NODES, isBattleSkill } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
 import { pick } from '../rng';
-import { effLevel, effLevelText } from '../roster';
+import { effLevel, effLevelText, traitMorale } from '../roster';
 import { allUnits, err, findUnit, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -291,7 +291,7 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
     if (cur != null) out.push({ id: `mk${i + 1}x`, label: `Clear the ${g} target (${cur})`, group: 'production', cmd: { t: 'makeUntil', building: b.name, good: g, n: null } });
   });
   out.push(...assignFor(s, b, allUnits(s), act), ...unassignFor(s, [b]));
-  // its relic slot (D-0300: any relic fits)
+  // its relic slot (D-0300: any relic fits; D-0427's Type gate is the next stage)
   const slot: RelicSlotRef = { kind: 'building', building: b.name };
   if (slotOpen(s, slot)) out.push(...relicChoices(s, [slot]));
   out.push(...entryChoices(s, e => e.building === b.name));
@@ -311,7 +311,7 @@ const dimText = (d: { label: string; eff: number }[]): string => (d.length ? ` (
 function relicEffect(s: GameState, r: Relic, slot: RelicSlotRef): string {
   const score = slotScore(r, slotWants(s, slot));
   if (slot.kind === 'building') return `score ${round1(score)}: +${Math.round(Math.min(P.base.relicModCap, P.base.relicModPerPoint * score) * 100)}% output`;
-  return `score ${round1(score)}: +${round1(score * P.morale.roomRelicPerPoint)} ${slot.kind === 'room' ? 'Morale' : 'Terror'}`;
+  return `score ${round1(score)}: +${round1(score * P.morale.roomRelicPerPoint + (slot.kind === 'room' ? traitMorale(r) : 0))} ${slot.kind === 'room' ? 'Morale' : 'Terror'}`; // D-0427: Blessed
 }
 /** Stable ids: rel<relic's number><slot> (r<room>, c<cell>, b<building>) and unrel<relic's number>, so a chain of
  *  placements never slides onto another relic or room as the list shrinks (E-0039 playtest r4). */

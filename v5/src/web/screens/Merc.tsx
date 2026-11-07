@@ -2,20 +2,20 @@
 // sheet for its race, gender and top skill, D-0327); name, star, level, backstory; XP and the Level up click gated by Morale;
 // HP, wage, Morale; five attributes with their small effects; battle skills (star, level, cap, ability, its mods, the combat
 // sheet) and weak abilities (D-0331: base skill, its level, half power); skills, battle and work (D-0332: battle, common or specific by row
-// colour; star, level, cap, attribute and the level it works at, gear); traits by kind; injuries; gear and locker
-// (wear, scrap, forge a material); room and relic; Dismiss. Thralls use the same card (Terror for Morale).
+// colour; star, level, cap, attribute and the level it works at); traits by kind; injuries; room and relic; Dismiss. Thralls
+// use the same card (Terror for Morale). D-0427 removed the kit and its locker; Materials are forged at the Smithy's forge.
 
 import { useState } from 'react';
 import type { Merc } from '../../engine/types';
 import { ABILITIES, ATTRS, COMMON_SKILLS, TRAIT_ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import {
-  P, abilityLevel, attr, attrBonus, effLevel, fightMerc, levelWhy, gearBonus, gearSummary, maxHp, modLabel, power, skillAttr, skillBar, starCap, starText, trainedLevel, wage, worthOf, xpBar, xpToNext,
+  P, abilityLevel, attr, attrBonus, effLevel, fightMerc, levelWhy, maxHp, modLabel, power, skillAttr, skillBar, starCap, starText, trainedLevel, wage, worthOf, xpBar, xpToNext,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice, pct, r1 } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { jobText } from './Board';
-import { ATTR_DOES, ATTR_ICON, RelicSlot, Rest, traitIcon, unitOf } from './kit';
+import { ATTR_DOES, ATTR_ICON, RelicSlot, Rest, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
 
 const sign = (x: number): string => (x > 0 ? `+${x}` : x < 0 ? `−${Math.abs(x)}` : '±0');
@@ -31,7 +31,7 @@ function Art({ m }: { m: Merc }) {
 
 function SkillRow({ m, k }: { m: Merc; k: SkillName }) {
   const sb = skillBar(m, k);
-  const v = m.skills[k]!, t = trainedLevel(m, k), g = gearBonus(m, k), next = P.roster.skillXpToNext[v.level];
+  const v = m.skills[k]!, t = trainedLevel(m, k), next = P.roster.skillXpToNext[v.level];
   const attrName = skillAttr(k), eff = isBattleSkill(k) ? abilityLevel(m, k) : effLevel(m, k), common = (COMMON_SKILLS as readonly string[]).includes(k);
   // D-0332: battle, specific or common by row colour (the legend under the table)
   const [cls, why] = isBattleSkill(k) ? ['sk-battle', 'Battle skill: its ability fights at this level'] : common ? ['sk-common', 'Common skill: everyone has it'] : ['sk-specific', 'Specific skill: this merc\'s own'];
@@ -39,9 +39,9 @@ function SkillRow({ m, k }: { m: Merc; k: SkillName }) {
     <tr className={cls} title={why}>
       <td className="nw">{SKILL_ICON[k] ?? '•'} {k}</td>
       <td><Stars n={v.star} /></td>
-      <td className="num">{t}{t < v.level ? <span className="note small" title="Morale caps the trained level"> (of {v.level})</span> : null}{g ? <span className="note small"> +{r1(g)} gear</span> : null}</td>
+      <td className="num">{t}{t < v.level ? <span className="note small" title="Morale caps the trained level"> (of {v.level})</span> : null}</td>
       <td className="num">{v.star >= 5 ? '—' : starCap(v.star)}</td>
-      <td className="nw">{ATTR_ICON[attrName]} {attrName}{r1(eff) !== r1(t + g) ? <span className="note small"> works at {r1(eff)} with {levelWhy(m, k)}</span> : null}</td>
+      <td className="nw">{ATTR_ICON[attrName]} {attrName}{r1(eff) !== r1(t) ? <span className="note small"> works at {r1(eff)} with {levelWhy(m, k)}</span> : null}</td>
       <td className="num note">{next != null ? `${r1(v.xp)}/${next}` : '–'}{sb.frozen ? <span className="chip warn" title="Earned above what Morale supports: no XP until it catches up"> stopped</span> : sb.full ? <span className="chip" title="Bar full for the next level: held, nothing more banks"> held</span> : null}</td>
     </tr>
   );
@@ -54,10 +54,8 @@ export function MercCard({ s, cs, send }: ScreenProps) {
   const lv = byId(cs, 'lv'), dm = byId(cs, 'dm'), bar = xpBar(m), full = bar.full;
   const need = P.morale.forLevel[m.level + 1], mor = m.thrall ? 'Terror' : 'Morale';
   const fm = m.thrall ? null : fightMerc(s, m, maxHp(m));
-  const kit = m.gear.locker.find(g => g.id === m.gear.worn);
   // D-0332: the skills table lists every skill, battle skills first, then by star and level
   const skills = (Object.keys(m.skills) as SkillName[]).sort((a, b) => Number(isBattleSkill(b)) - Number(isBattleSkill(a)) || m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level);
-  const forges = cs.filter(c => c.cmd.t === 'forge');
   const housing = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory'], ri = housing?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
   const xpPct = xpToNext(m) === Infinity ? 100 : Math.min(100, (100 * m.xp) / xpToNext(m));
   return (
@@ -134,18 +132,6 @@ export function MercCard({ s, cs, send }: ScreenProps) {
           })}</div>
           {m.injuries.length > 0 && <div className="traits">{m.injuries.map((x, i) => <span key={i} className="trait inj"><b>✚ {x.name}</b><small>{x.attr} {P.roster.injuryAttr} until healed (Infirmary)</small></span>)}<span className="note">{m.injuries.length}/{P.roster.maxInjuries}: the next one kills</span></div>}
 
-          <h3>Gear</h3>
-          <p>{kit ? <><b>{kit.name}</b> <Stars n={kit.star} /> <span className="note">{gearSummary(kit)}</span></> : <span className="note">no kit worn</span>} <span className="note">· locker {m.gear.locker.length}/{P.roster.lockerSize}</span></p>
-          {m.gear.locker.filter(g => g.id !== m.gear.worn).map(g => {
-            const wear = findChoice(cs, 'wear', c => c.gear === g.id), scrap = findChoice(cs, 'scrap', c => c.gear === g.id);
-            return <div key={g.id} className="irow"><span>{g.name} <Stars n={g.star} /> <span className="note">{gearSummary(g)}</span></span><span className="row"><ChoiceBtn c={wear} send={send} kind="small">Wear</ChoiceBtn><ChoiceBtn c={scrap} send={send} kind="small">Scrap</ChoiceBtn></span></div>;
-          })}
-          {forges.length > 0 && <>
-            <span className="uh">Forge a material onto {m.name} (Smithy)</span>
-            {forges.map(c => <div key={c.id} className="irow"><span>{c.label.replace(/^Forge /, '').replace(/ onto .*$/, '')}</span><ChoiceBtn c={c} send={send} kind="small">Forge · {String(c.preview?.cost ?? '')}g</ChoiceBtn></div>)}
-          </>}
-          {!forges.length && s.roster.materials.length > 0 && <p className="note small">{s.roster.materials.length} material{s.roster.materials.length > 1 ? 's' : ''} to forge: {s.base.buildings.Smithy ? 'not one this merc can take now' : 'build a Smithy first'}.</p>}
-
           <h3>Room · relic</h3>
           {ri >= 0 ? <>
             <p>{m.thrall ? 'Cell' : 'Room'} {ri + 1} · wants {m.wants.map(w => `${w.group} ${w.value}`).join(', ') || 'nothing'}</p>
@@ -160,7 +146,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
           )}
         </div>
       </div>
-      <Rest cs={cs} send={send} handled={['levelUp', 'wear', 'scrap', 'forge', 'dismiss', 'placeRelic', 'unplaceRelic']} />
+      <Rest cs={cs} send={send} handled={['levelUp', 'dismiss', 'placeRelic', 'unplaceRelic']} />
     </section>
   );
 }

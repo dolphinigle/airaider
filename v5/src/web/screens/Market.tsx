@@ -1,7 +1,7 @@
 // Market (D-0300, D-0304, D-0320, D-0329; the mock's S.market): the Trader slot (without one only the small stock sells; the
 // Trader opens the full stall and its premium tickets, and their work raises the stall's quality, never its price), the week's
 // stall (Unknowns of each kind and goods at a markup; what needs the Trader greyed with the engine's reason) with Buy, and
-// everything that sells now (relics, thralls, unforged materials, captive / relic / material Unknowns) with Sell. Goods never sell.
+// everything that sells now (relics, thralls, identified Materials, captive / material Unknowns) with Sell. Goods never sell.
 
 import { JOBS } from '../../engine/data';
 import { merchantStall, awayIds } from '../../engine/index';
@@ -9,7 +9,7 @@ import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
-import { Rest, unitOf } from './kit';
+import { Rest, unitOf } from './parts';
 import type { ScreenProps } from './props';
 
 export function Market({ s, cs, send }: ScreenProps) {
@@ -66,7 +66,7 @@ export function Market({ s, cs, send }: ScreenProps) {
             );
           })}</tbody>
         </table></div> : <p className="note">Nothing to sell.</p>}
-        <p className="note small">Relics, thralls and unforged materials sell, always; recruit Strangers, mercs, forged gear and goods never do (D-0300, D-0301, D-0304).</p>
+        <p className="note small">Relics, thralls and identified Materials sell, always; recruit Strangers, mercs and goods never do (D-0300, D-0301, D-0304, D-0427).</p>
       </div>
       <Rest cs={cs} send={send} handled={['buyWare', 'sell']} />
     </section>

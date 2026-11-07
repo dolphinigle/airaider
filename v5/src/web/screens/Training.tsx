@@ -11,7 +11,7 @@ import type { Merc } from '../../engine/types';
 import { SKILL_ICON, byId, findChoice, r1 } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
-import { ChoiceSelect, Rest, unitOf } from './kit';
+import { ChoiceSelect, Rest, unitOf } from './parts';
 import type { ScreenProps } from './props';
 
 export function Training({ s, cs, send }: ScreenProps) {

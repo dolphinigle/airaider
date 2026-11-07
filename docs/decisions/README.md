@@ -435,4 +435,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0426](D-0426-food-becomes-a-requirement-that-mercs-leave-over-a-calendar-.md) | Food becomes a requirement that mercs leave over, a calendar halts food, and relics, Materials, captive tickets and high-star tickets are rare and gated by unlock | accepted | designer | 2026-11-07 |
 | [D-0427](D-0427-finds-are-forged-into-relics-by-aiming-at-type-and-attribute.md) | Finds are forged into relics by aiming at a Type and one forged quality; slots are type-gated again; Gear is removed | accepted | designer | 2026-11-07 |
 | [D-0428](D-0428-captives-are-free-stock-in-pens-that-train-skills-sell-to-bu.md) | Captives are free stock in pens that train skills, sell to buyers and upgrade to thrall workers; no captive forging, no new traits; semi-optional content | accepted | designer | 2026-11-07 |
+| [D-0429](D-0429-forge-build-readings-s1-smithy-gate-base-level-forger-balanc.md) | Forge build readings (S1): Smithy gate, base-level forger, balance.md gold, draft screen, migration | accepted | claude | 2026-11-07 |
 <!-- index:end -->

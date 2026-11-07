@@ -5,8 +5,8 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { aiRequests, newGame, step } from '../engine/index';
 import type { AiRequest, GameEvent, GameState } from '../engine/types';
-import { newMaterial, newMerc, newRelic } from '../engine/roster';
-import { abilitiesRequest, forgeRequest, materialRequest, recruitRequest, relicRequest, weakRequest } from '../engine/text';
+import { newMaterial, newMerc } from '../engine/roster';
+import { abilitiesRequest, forgeRequest, materialRequest, recruitRequest, weakRequest } from '../engine/text';
 import { AI_MODES, promptFor, settle, type AiMode, type AiOptions } from '../ai/index';
 import { logToFile, nodeTransport, tailLog, V5_ROOT } from '../ai/node';
 import { logTotals, prettyJson } from '../ai/log';
@@ -59,14 +59,12 @@ export function sampleRequests(seed: number): AiRequest[] {
   recruitRequest(x, m, false); // the reveal's own hook (roster's reveal calls it the same way)
   if (m.battle[0]) abilitiesRequest(x, m, m.battle[0]);
   if (m.weak[0]) weakRequest(x, m, m.weak[0]); // D-0331: a one-skill fighter's weak ability
-  const relic = newRelic(x, 2, 3, 'Unidentified relic ★★: a rusted box from the drowned chapel');
-  x.roster.relics.push(relic); relicRequest(x, relic);
   const mat = newMaterial(x, 2, 3, 'Unidentified material ★★: a bundle of oily hides');
   x.roster.materials.push(mat); materialRequest(x, mat);
-  const kit = newMaterial(x, 2, 3, 'Unidentified material ★★: a coil of blue wire');
-  const wearer = x.roster.mercs.find(u => u.battle.length) ?? x.roster.mercs[0]!;
-  kit.name = 'Wolfhide Leather'; kit.forged = true; kit.owner = wearer.id; wearer.gear.locker.push(kit);
-  forgeRequest(x, wearer, kit, `+1 mod: ${kit.mods[0]?.skill ?? 'Doctor'}`);
+  // D-0427: a forged relic's naming call (the forge's picks made by hand here: a Tool aimed at Mining, one trait)
+  const relic = { id: 'r9001', name: 'Tribal Pick', type: 'Tool' as const, star: 2, level: 3, craftsmanship: 2, slot: null, text: mat.text,
+    qualities: [...mat.qualities, { group: 'Skill' as const, value: 'Mining', star: 1 }], traits: ['Sturdy' as const] };
+  x.roster.relics.push(relic); forgeRequest(x, relic, mat.name);
   x.ai.requests.forEach(r => out.set(sampleKey(r), r));
   // a theme, through the engine's command
   const th = step(s, { t: 'theme', building: 'Work Yard', text: 'a moonlit grove tended by woodcutters' }).state;

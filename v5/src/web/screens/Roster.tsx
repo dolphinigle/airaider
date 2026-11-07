@@ -10,7 +10,7 @@ import { SKILL_ICON, findChoice, r1 } from '../look';
 import { ChoiceBtn, Face, SkillChip, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { jobText } from './Board';
-import { Rest } from './kit';
+import { Rest } from './parts';
 import type { ScreenProps } from './props';
 
 type Key = 'name' | 'level' | 'power' | 'morale' | 'star';

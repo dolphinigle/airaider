@@ -5,7 +5,7 @@
 import { P, workW } from '../params';
 import { COMMON_SKILLS, JOBS, type JobDef } from '../data';
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want } from '../types';
-import { effLevel, hasTrait } from '../roster';
+import { effLevel, hasTrait, slotScore } from '../roster';
 import { allUnits } from '../util';
 import { baseSlots, copyTier, goodValue, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
 
@@ -129,16 +129,8 @@ export function slotWants(s: GameState, slot: RelicSlotRef): Want[] {
   const occ = h?.rooms[slot.index]?.occupant;
   return (occ && allUnits(s).find(u => u.id === occ)?.wants) || [];
 }
-/** mercs.md: score = Craftsmanship stars + every wanted quality's stars + the Type and subtype matches (P.roster.relicMatch each). */
-export function slotScore(r: Relic, wants: Want[]): number {
-  let score = r.craftsmanship;
-  for (const w of wants) {
-    if (w.group === 'Type' && w.value === r.type) score += P.roster.relicMatch;
-    else if (w.group === 'Subtype' && w.value === r.subtype) score += P.roster.relicMatch;
-    else score += r.qualities.filter(q => q.group === w.group && q.value === w.value).reduce((a, q) => a + q.star, 0);
-  }
-  return score;
-}
+/** mercs.md: the slot score lives with the relic (roster's slotScore: Craftsmanship, wanted qualities, a Type match, trait points, D-0427). */
+export { slotScore };
 /**
  * D-0292: an entry's efficiency scales everything it unlocked, so a relic works at its slot's node: the global Relic slots
  * node for a building's slot, the housing's relic node for a room or cell (prestige.md "Spending, shortfall and Disable"); 0 closed.
@@ -165,7 +157,7 @@ export function buildingMods(s: GameState, b: BuildingState, act: Record<string,
 
 /**
  * D-0302: W = 1 + 0.35 × (skill − 1), at the Job's skill as D-0325 reads it (effective level × the attribute's 5% a point (D-0346),
- * after the Morale cap, gear decimals unrounded: roster `effLevel`), floor 1.
+ * after the Morale cap, unrounded: roster `effLevel`), floor 1.
  */
 export function workerW(m: Merc, j: JobDef): number {
   return j.skill ? workW(Math.max(1, effLevel(m, j.skill))) : 0;

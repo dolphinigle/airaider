@@ -45,7 +45,6 @@ describe('E-0039 r6: D-0324 and D-0325 in play', () => {
     a!.skills.Lore = { star: 1, level: 5, xp: 0 }; a!.attrs.INT = 14; // works at 7
     b!.skills.Lore = { star: 4, level: 6, xp: 0 }; b!.attrs.INT = 9;  // works at 5.4: more stars and levels, lower attribute
     a!.moraleLevel = b!.moraleLevel = 20; a!.level = Math.max(a!.level, 5); b!.level = Math.max(b!.level, 6);
-    a!.gear = { worn: null, locker: [] }; b!.gear = { worn: null, locker: [] };
     a!.traits = []; b!.traits = []; a!.injuries = []; b!.injuries = []; // no attribute shifts
     expect(effLevel(a!, 'Lore')).toBeGreaterThan(effLevel(b!, 'Lore'));
     expect(checker([b!, a!], 'Lore')!.id).toBe(a!.id);

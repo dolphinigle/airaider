@@ -5,7 +5,7 @@ import type { BuildingState, GameState, Merc } from '../../engine/types';
 import { BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
 import {
   P, SHORTAGE_RULE, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
-  relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf,
+  materialSummary, relicSummary, relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf,
   unlockedGoods, prestigeBreakdown, previewWeek, NEED_OF, RELIC_NODE,
   drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
@@ -206,7 +206,8 @@ const STOCK: Render = s => {
   ];
   if (!goods.length) out.push('  (no goods)');
   out.push(`Relics (${relicSlotsOpen(s) ? 'building slots open' : 'building slots closed'}):`);
-  for (const r of s.roster.relics) out.push(`  ${r.name} ${r.star}★ ${r.type}: ${r.slot ? `in ${slotName(s, r.slot)}` : 'not placed'}`);
+  for (const r of s.roster.relics) out.push(`  ${r.name} ${r.star}★ (${relicSummary(r)}): ${r.slot ? `in ${slotName(s, r.slot)}` : 'not placed'}`);
+  if (s.roster.materials.length) out.push('Materials (D-0427: forge at the Smithy, or sell at the Market):', ...s.roster.materials.map(g => `  ${g.name} ${g.star}★ (${materialSummary(g)})`));
   return out;
 };
 const goodSources = (g: string): string => Object.values(BUILDINGS).filter(b => b.base.goods.includes(g) && ['Gatherers', 'Workshops'].includes(b.category) || b.upgrades.some(u => u.kind === 'yield' && u.good === g)).map(b => b.name).join('/') || 'drops, Market';

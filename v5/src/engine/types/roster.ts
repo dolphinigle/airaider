@@ -1,13 +1,13 @@
 // The roster's state: mercs and thralls (one shape; D-0428: the shipped captive renamed), Unknowns (tickets), revealed Strangers waiting, relics and identified
-// materials. Rules: docs/design/mercs.md; tickets and gear: quests.md.
+// Materials (D-0427). Rules: docs/design/mercs.md; tickets: quests.md; Materials and the forge: forge.md.
 
-import type { AbilityModName, Attr, BattleSkill, DamageType, QualityGroup, RelicType, SkillName, TraitKind, WorkSkill } from '../data/content';
+import type { AbilityModName, Attr, BattleSkill, DamageType, QualityGroup, RelicTrait, RelicType, SkillName, TraitKind, WorkSkill } from '../data/content';
 import type { RelicSlotRef, Want } from './base';
 
 /** 1–5 in half steps (D-0298). */
 export type Star = number;
 
-/** A skill on a merc. Effective level = level + gear mods (decimal), read unrounded (D-0298, D-0304). */
+/** A skill on a merc. Effective level = the trained level after its caps, × its attribute factor (D-0298, D-0325; D-0427 removed the worn kit's mods). */
 export interface SkillState {
   star: Star;              // 1★ for an unstarred common skill; a starred skill is 1½★+ (D-0298)
   level: number;           // trained level, whole; ≤ merc level (hard), past the star cap only slowly (D-0291, D-0298)
@@ -35,25 +35,13 @@ export interface BattleSkillState {
 /**
  * D-0331: a weak ability, filling a merc's missing battle-skill ability (every merc has exactly two abilities). A generic one
  * of five (data WEAK_ABILITIES), half budget, Physical, no mods, based on a non-battle skill: it fights at that skill's level
- * (trained + gear decimals, × its attribute factor, D-0332). A fight trains the base skill at the fight's rate (quest/run.ts).
+ * (trained, × its attribute factor, D-0332). A fight trains the base skill at the fight's rate (quest/run.ts).
  */
 export interface WeakAbilityState {
   base: WorkSkill;         // the non-battle skill it is based on and scales with (slot 1: the highest star, slot 2: the next)
   ability: string;         // AbilityDef id ('weak/quick-strike')
   name: string;            // the shown name (generic; the AI renames it from the base skill)
   deal?: string[];         // the three weak abilities dealt for this slot (the AI picks one)
-}
-
-/** A material (identified, unforged) or a forged kit (D-0304). Bonus per mod = star × P.gear.modPerStar. */
-export interface Gear {
-  id: string;
-  name: string;
-  star: Star;
-  level: number;           // caps the mods' stars (relic cap table)
-  mods: { skill: SkillName; star: Star }[];
-  forged: boolean;         // forged = bound to `owner`, never sells (D-0304)
-  owner: string | null;
-  flavor: string;
 }
 
 /** A merc; a thrall is the same shape with thrall: true (D-0299: a merc that can't quest; D-0428 renamed the shipped captive). */
@@ -71,7 +59,6 @@ export interface Merc {
   weak: WeakAbilityState[];  // D-0331: 2 − battle.length weak abilities, so every merc has exactly two abilities
   traits: Trait[];         // race, gender, background, body, mark, personality, mood (injuries live in `injuries`)
   injuries: Injury[];      // at most 3; the 4th kills (D-0305)
-  gear: { worn: string | null; locker: Gear[] }; // one kit worn, a locker of 4 (D-0304)
   morale: number;          // last week's Morale (Terror for a thrall) score (D-0291, D-0299)
   needs: Record<string, number>; // last week's score per need (per dread for a thrall): the Needs screen
   moraleLevel: number;     // the highest level that score supports: caps every trained skill (D-0298)
@@ -97,7 +84,8 @@ export interface MercDeal {
   picked: { work: SkillName[]; battle: BattleSkill[] }; // the picks standing now (the engine's, or the AI's once its reply lands)
 }
 
-export type TicketKind = 'recruit' | 'captive' | 'relic' | 'material';
+/** D-0427: no relic Unknown (raw relics no longer drop; a relic is a forged Material). */
+export type TicketKind = 'recruit' | 'captive' | 'material';
 
 /** D-0304: an Unknown. The star is a floor; the reveal climbs from it. The player-facing text never says "ticket". */
 export interface Ticket {
@@ -110,20 +98,41 @@ export interface Ticket {
   week: number;
 }
 
-/** D-0299: the one relic shape for all seven Types. */
+/** A quality on a Material or a relic: "Group: Value" with stars (D-0299, D-0427). */
+export interface Quality { group: QualityGroup; value: string; star: Star }
+
+/**
+ * D-0427 (forge.md rule 1): a Material, an unfinished relic. Its base star becomes Craftsmanship at the forge; 1–2 found
+ * qualities (Element, Style, Attribute; never Skill); several Type affinities (a Type picked from them is free) and 1–2 Skill
+ * leanings (a leaning Skill is cheaper to aim at, and an unaimed forge usually follows one). The found qualities never change.
+ */
+export interface Material {
+  id: string;
+  name: string;
+  star: Star;              // the base star (the reveal's climbed star)
+  level: number;           // the Unknown's level: caps quality stars (D-0299's table)
+  qualities: Quality[];    // found: 1–2, at most one per group, no Skill
+  affinities: RelicType[]; // 1–3 Types it leans toward
+  leans: string[];         // 1–2 Skill leanings (RELIC_SKILLS values)
+  text: string;            // the Unknown's line it was identified from (the reveal never contradicts it), or the AI's flavor line
+}
+
+/** D-0299, D-0427: the one relic shape for all eight Types; no subtypes. A relic is always a forged Material (D-0427). */
 export interface Relic {
   id: string;
   name: string;
   type: RelicType;
-  subtype: string | null;
-  star: Star;
-  level: number;           // static: the quest level it dropped from; only caps quality stars
-  craftsmanship: Star;
-  qualities: { group: QualityGroup; value: string; star: Star }[]; // 1–3, at most one per group
+  star: Star;              // the Material's base star: its floor price and the Prestige it gives placed (balance.md)
+  level: number;           // static: the Material's level; only caps quality stars
+  craftsmanship: Star;     // drawn at the forge (forge.md rule 4)
+  qualities: Quality[];    // 2–4: the Material's found ones, then the forged Skill one or two (forge.md rule 9)
+  traits: RelicTrait[];    // 0–2, unaimed, binary (forge.md rule 6)
   slot: RelicSlotRef | null; // where it sits: the ONE source of truth for relic placement (base's relicIn reads it)
-  text: string;            // the Unknown's line it was identified from (D-0304: the reveal never contradicts it)
-  deal?: { subtypes: (string | null)[]; qualities: string[][] }; // D-0299: the subtype deal and each quality's value deal (index 0: the wild one, not dealt)
+  text: string;            // the Material's line (D-0304: the reveal never contradicts it), or the AI's flavor line
 }
+
+/** The forge screen's picks so far (forge.md rules 2–4): what `fgo` would forge. `skill` null: unaimed (random, usually a leaning). */
+export interface ForgeDraft { material: string; type: RelicType; skill: string | null; stars: number }
 
 export interface RosterState {
   mercs: Merc[];
@@ -131,7 +140,8 @@ export interface RosterState {
   tickets: Ticket[];       // Unknowns not yet revealed
   met: Merc[];             // revealed Strangers waiting for hire / keep / pass (or sale, a thrall-to-be)
   relics: Relic[];         // every relic owned, placed or not (Stock screen)
-  materials: Gear[];       // identified, unforged materials (forge or sell)
+  materials: Material[];   // identified, unforged Materials (forge or sell, D-0427)
+  draft?: ForgeDraft | null; // the forge screen's picks (absent or null: none yet)
   fallen: { id: string; name: string; week: number; cause: 'injury' | 'dismissed' }[];
 }
 
@@ -144,9 +154,8 @@ export type RosterCommand =
   | { t: 'hire'; unit: string }                     // a met recruit → a free Dormitory room (D-0300)
   | { t: 'keep'; unit: string }                     // a met Stranger from a captive ticket → a free cell, as a thrall (D-0300)
   | { t: 'pass'; unit: string }                     // let a met Stranger go
-  | { t: 'forge'; material: string; unit: string }  // Smithy, gold, no worker (D-0300, D-0304)
-  | { t: 'wear'; unit: string; gear: string }       // swap kits from the locker between quests (D-0304)
-  | { t: 'scrap'; unit: string; gear: string };     // drop a spare kit (full locker, quests.md Open details)
+  | ({ t: 'forgeDraft' } & ForgeDraft)              // D-0427: set the forge screen's picks (Type first, then the Skill quality and its stars)
+  | ({ t: 'forge' } & ForgeDraft);                  // D-0427: forge the Material into a relic with those picks (Smithy built, gold, no worker)
 
 export type RosterEvent =
   | { t: 'levelUp'; unit: string; level: number; text: string }
@@ -155,6 +164,6 @@ export type RosterEvent =
   | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death'; unit: string; text: string }
   | { t: 'injury'; unit: string; injury: string; healed?: boolean; text: string }
   | { t: 'wage'; amount: number; gold: number; text: string }
-  | { t: 'forge'; unit: string; gear: string; outcome: string; text: string }
+  | { t: 'forge'; material: string; relic: string; expected: number; craftsmanship: number; text: string }
   | { t: 'skillUp'; unit: string; skill: string; level: number; text: string }
   | { t: 'sell'; kind: 'relic' | 'thrall' | 'material' | 'ticket'; id: string; gold: number; text: string };

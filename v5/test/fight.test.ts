@@ -214,19 +214,13 @@ describe('combat.md checklist: hits, levels and the budget', () => {
     expect(r.skillUse[m.id]).toEqual([]);
   });
 
-  it('C10: damage scales with the ability\'s skill level, gear decimals included', () => {
+  it('C10: damage scales with the ability\'s skill level', () => {
     const s = newGame({ seed: 2 }), m = gameMerc(s, ['dual-wield/quick-strike'], 5);
     m.attrs.DEX += 10 - attr(m, 'DEX'); // Dual Wield's attribute at 10: the factor is 1 (D-0332, tested below)
     const at = (lv: number): number => { m.skills['Dual Wield']!.level = lv; return fightMerc(s, m, 100).abilities[0]!.hit; };
     expect(at(4)).toBeGreaterThan(at(3));
-    const h3 = at(3), h4 = at(4);
     m.skills['Dual Wield']!.level = 3;
-    m.gear.locker.push({ id: 'g1', name: 'kit', star: 1, level: 5, mods: [{ skill: 'Dual Wield', star: 1 }], forged: true, owner: m.id, flavor: '' });
-    m.gear.worn = 'g1';
-    const fa = fightMerc(s, m, 100).abilities[0]!;
-    expect(fa.level).toBeCloseTo(3 + P.gear.modPerStar, 6);
-    expect(fa.hit).toBeGreaterThan(h3);
-    expect(fa.hit).toBeLessThan(h4);
+    expect(fightMerc(s, m, 100).abilities[0]!.level).toBeCloseTo(3, 6); // D-0427: no kit decimals
   });
 
   it('D-0332: every battle skill has an attribute; its ability fights at the factored level; STR still adds damage fight-wide', () => {

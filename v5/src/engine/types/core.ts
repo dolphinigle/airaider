@@ -19,8 +19,8 @@ import type { ContractsCommand, ContractsEvent, ContractsState } from './contrac
  */
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
-  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan';
-/** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). */
+  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'forge';
+/** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). `forge` (D-0427): the Smithy's forge. */
 export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
 
 /**
@@ -50,7 +50,7 @@ export interface GameState {
   report: WeekReport | null; // the last resolved week, shown on the Base report
   history: WeekLog[];      // one line per resolved week: the bench's progress metrics (D-0321)
   tally: Tally;            // this week's progress events (balance.md §2), counted by each module with util.tally(); reset each week
-  nextId: number;          // id counter for everything the game makes (mercs, tickets, relics, gear, quests, wares)
+  nextId: number;          // id counter for everything the game makes (mercs, tickets, relics, Materials, quests, wares)
 }
 
 export interface NewGameOpts { seed: number }
@@ -107,7 +107,7 @@ export interface WeekReport {
  * balance.md §2 "Events, logged per week by the engine". Each module counts its own with util.tally(s, key):
  * big:   hire, keep (roster) · levelUp (roster, mercs and thralls) · build, upgrade, research (base)
  * small: unknown (any Unknown gained: quest, Inn, Market) · identify (relic or material revealed) · place (relic placed, base)
- *        · forge (roster)
+ *        · forge (roster: a Material forged into a relic, D-0427)
  * other: dismiss, death (roster), sell, buy (quest), contract (an accepted Supply or Relic buyer offer, a resolved Merc loan: contracts)
  * Prestige held up and Morale up are read from the history lines, not tallied.
  */
@@ -133,7 +133,7 @@ export interface WeekLog {
   moraleMax: number;       // highest merc Morale
   moraleUp: number;        // units whose Morale (Terror) rose this week: balance.md §2's small event "any merc's Morale above last week's"
   starAvg: number;         // mean merc star (the roster's quality over time)
-  gearSum: number;         // forged kits worn, summed quality (gear progress)
+  materials?: number;      // D-0427: identified Materials held after the week (absent on a line from before the forge)
   relicsPlaced: number;    // relics in open slots
   goodsMade: number;       // total units made this week
   goodsUsed: number;       // total units used this week (piles: stock above 20 weeks of use)

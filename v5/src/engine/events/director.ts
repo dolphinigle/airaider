@@ -16,7 +16,7 @@ import { chance, pick, weighted } from '../rng';
 import { NEED_BUILDING } from '../data';
 import type { GameEvent, GameState } from '../types';
 import { buildingOutput, freeRooms, goodValue, needServing, ownGoods } from '../base';
-import { innFloorStar, newTicket } from '../roster';
+import { drawKind, innFloorStar, newTicket } from '../roster';
 import { tally } from '../util';
 import { EVENTS, EVENT_BY_ID, type EventDef, type EventKey } from './data';
 
@@ -84,8 +84,7 @@ function dealNow(s: GameState, d: EventDef): string | undefined {
     case 'freeRecruit': return `Free recruit: ${give(1)[0]} (see Unknowns).`;
     case 'caravan': return `${E.caravanTickets} recruit Stranger${E.caravanTickets === 1 ? '' : 's'} on top of the Inn's: ${give(E.caravanTickets).join('; ')} (see Unknowns).`;
     case 'freeUnknown': {
-      const kinds = Object.keys(P.quest.unknownKinds) as ('recruit' | 'captive' | 'relic' | 'material')[];
-      const t = newTicket(s, weighted(s.rng, kinds, k => P.quest.unknownKinds[k]!), innFloorStar(s), median(s.roster.mercs.map(m => m.level)), 'market');
+      const t = newTicket(s, drawKind(s), innFloorStar(s), median(s.roster.mercs.map(m => m.level)), 'market');
       s.roster.tickets.push(t);
       tally(s, 'unknown');
       return `Free Unknown: ${t.text} (see Unknowns).`;

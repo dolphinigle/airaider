@@ -2,12 +2,12 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-Nox Ember, a mercenary: catfolk woman.
-Personality: Calm, Zealous.
-In a fight they turn their Roguery skill (locks, traps and sneaking) into a weapon. The moves to pick from:
+Rook Ironside, a mercenary: elf woman.
+Personality: Greedy, Kind, Humble.
+In a fight they turn their Athletics skill (climbing and running) into a weapon. The moves to pick from:
+- Random Hits: hits, split into several hits, each at a random foe
+- Quick Strike: hits the target in quick, light blows
 - Heavy Strike: hits the target in one slow, heavy blow
-- Two-Foe Attack: hits the front foe and the one behind it
-- Weakening Strike: hits, weakens the foe
 
 ability: the move that fits them best.
 name: a fantasy-skill name for the move. Based on the move's effect, think of a few names that tell what it does, then pick the one this merc, with their personality, would choose. For example, humble people give plain, standard names; proud people grand ones; cruel people menacing ones. It is a name, not a saying.
@@ -24,9 +24,9 @@ name: a fantasy-skill name for the move. Based on the move's effect, think of a 
   "ability": {
    "type": "string",
    "enum": [
-    "Heavy Strike",
-    "Two-Foe Attack",
-    "Weakening Strike"
+    "Random Hits",
+    "Quick Strike",
+    "Heavy Strike"
    ]
   },
   "name": {

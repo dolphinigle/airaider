@@ -17,7 +17,6 @@ import { questPrompt } from './prompts/quest';
 import { runPrompt } from './prompts/run';
 import { recruitPrompt } from './prompts/recruit';
 import { abilitiesPrompt } from './prompts/abilities';
-import { relicPrompt } from './prompts/relic';
 import { materialPrompt } from './prompts/material';
 import { forgePrompt } from './prompts/forge';
 import { themePrompt } from './prompts/theme';
@@ -41,7 +40,6 @@ export function promptFor(req: AiRequest): AiPrompt {
     case 'run': return runPrompt(req);
     case 'recruit': return recruitPrompt(req);
     case 'abilities': return abilitiesPrompt(req);
-    case 'relic': return relicPrompt(req);
     case 'material': return materialPrompt(req);
     case 'forge': return forgePrompt(req);
     case 'theme': return themePrompt(req);

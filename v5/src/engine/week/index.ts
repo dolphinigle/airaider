@@ -76,9 +76,9 @@ export function prestigeBreakdown(s: GameState) {
 }
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
-const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'dorm', 'cells', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
+const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'forge', 'dorm', 'cells', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
 const LABEL: Partial<Record<ScreenName, string>> = {
-  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', dorm: 'Dormitory', cells: 'Captive Quarters', roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
+  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge (Smithy)', dorm: 'Dormitory', cells: 'Captive Quarters', roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
 };
 
 /** The phase's main screen, where `back` returns. */
@@ -92,7 +92,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });
-      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Captive Quarters']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office'])) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Captive Quarters']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office']) && (name !== 'forge' || s.base.buildings.Smithy)) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
@@ -255,7 +255,7 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     xpBlocked: ms.filter(m => xpBar(m).blocked).length,
     moraleAvg: avg(ms.map(m => m.morale)), moraleLevelAvg: avg(ms.map(m => m.moraleLevel)), moraleMax: ms.length ? Math.max(...ms.map(m => m.morale)) : 0,
     moraleUp: r.morale.filter(m => m.after > m.before + 1e-9).length, starAvg: avg(ms.map(m => m.star)),
-    gearSum: ms.reduce((a, m) => a + (m.gear.locker.find(g => g.id === m.gear.worn)?.mods.reduce((x, y) => Math.max(x, y.star), 0) ?? 0), 0),
+    materials: s.roster.materials.length, // D-0427
     relicsPlaced: s.roster.relics.filter(x => x.slot).length,
     goodsMade: Object.values(r.made).reduce((a, b) => a + b, 0), goodsUsed: Object.values(r.used).reduce((a, b) => a + b, 0),
     stockUnits: Object.values(s.stock).reduce((a, b) => a + b, 0), wages: r.wages,

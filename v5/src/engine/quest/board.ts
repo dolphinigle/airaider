@@ -9,13 +9,14 @@ import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode,
 import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
-import { abilityLevel, newTicket, ticketValue } from '../roster';
+import { abilityLevel, kindWeight, newTicket, ticketKinds, ticketValue } from '../roster';
 import { buildingOutput, goodValue, ownGoods } from '../base';
 import { questStamp } from '../events/read';
 import { checkChance } from './run';
 
 export const DIFFS: Difficulty[] = ['easy', 'medium', 'hard'];
-export const TICKET_KINDS: TicketKind[] = ['recruit', 'captive', 'relic', 'material'];
+/** D-0427: no relic kind (a relic is a forged Material); a Material is dealt only once the forge stands (roster's ticketKinds). */
+export const TICKET_KINDS: TicketKind[] = ['recruit', 'captive', 'material'];
 export type TargetKind = 'gold' | TicketKind | 'goods';
 export const TARGET_KINDS: TargetKind[] = ['gold', ...TICKET_KINDS, 'goods'];
 
@@ -88,8 +89,8 @@ const strengthAt = (level: number): number => levelValue(level, 'mercHp') * leve
  * quests.md Open details: the level of the strongest squad of the card's size (by Power, then level), as the level whose
  * strength is the squad's mean strength (E-0039 r7: the plain mean of levels let a weak third fighter pull the board two
  * levels below the top two, and squad 3 made the game easy, playtest 5; foes are sized per member, so the board matches
- * the squad's total strength). A merc's fighting level is its best battle skill's ability level (trained, gear decimals
- * and attribute factor in; D-0298, D-0304, D-0332), else its level: merc levels also grow from home work, battle skills only from fights.
+ * the squad's total strength). A merc's fighting level is its best battle skill's ability level (trained, its
+ * attribute factor in; D-0298, D-0332), else its level: merc levels also grow from home work, battle skills only from fights.
  */
 export function squadLevel(s: GameState, size: number): number {
   const top = boardSquad(s, size);
@@ -166,9 +167,9 @@ function wantedGoods(good: string, q: Quest): Drop {
 
 /** The kind roll for a plain drop (balance.md weights), tilted by the War Room's ticked kinds (D-0305: kind only, never the item). */
 function dropKind(s: GameState, tilt: TargetKind[]): TargetKind {
-  const q = P.quest, unknown = 1 - q.goodsDropShare, total = Object.values(q.unknownKinds).reduce((a, b) => a + b, 0);
+  const q = P.quest, unknown = 1 - q.goodsDropShare, total = ticketKinds(s).reduce((a, k) => a + kindWeight(s, k), 0);
   const base = (k: TargetKind): number =>
-    k === 'gold' ? (tilt.includes('gold') ? q.targetGoldWeight : 0) : k === 'goods' ? q.goodsDropShare : (unknown * (q.unknownKinds[k] ?? 0)) / total;
+    k === 'gold' ? (tilt.includes('gold') ? q.targetGoldWeight : 0) : k === 'goods' ? q.goodsDropShare : (unknown * kindWeight(s, k)) / total;
   return weighted(s.rng, TARGET_KINDS, k => base(k) * (k !== 'gold' && tilt.includes(k) ? q.targetTilt : 1));
 }
 
@@ -244,7 +245,7 @@ function fillRewards(s: GameState, q: Quest, wanted: Drop | null, tilt: TargetKi
     const kind = dropKind(s, tilt);
     if (kind === 'gold') continue;
     let d = kind === 'goods' ? goodsDrop(s, q, left, goods) : ticketDrop(s, kind, q, left);
-    if (!d && kind === 'goods') d = ticketDrop(s, pick(s.rng, TICKET_KINDS), q, left); // no good fits: an Unknown instead
+    if (!d && kind === 'goods') d = ticketDrop(s, pick(s.rng, ticketKinds(s)), q, left); // no good fits: an Unknown instead
     if (d) { drops.push(d); left -= d.value; }
   }
   const order = shuffle(s.rng, drops);
@@ -262,7 +263,7 @@ function fillRewards(s: GameState, q: Quest, wanted: Drop | null, tilt: TargetKi
 function wantedDrop(s: GameState, board: Quest[]): { quest: Quest; drop: Drop } | null {
   const t = s.quest.target;
   if (!targetingOpen(s)) return null;
-  const kinds = TICKET_KINDS.filter(k => t.kinds.includes(k));
+  const kinds = ticketKinds(s).filter(k => t.kinds.includes(k));
   if (t.good && GOODS[t.good]) {
     const good = t.good, fits = board.filter(q => wantedGoods(good, q).value <= q.budget);
     if (!fits.length) return null;

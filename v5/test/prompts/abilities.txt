@@ -2,15 +2,15 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-Nox Ember, a mercenary: catfolk woman.
-Personality: Calm, Zealous.
-Their fighting style: Throwing (thrown weapons). The moves to pick from:
-- Weakening Quick Strike: hits, weakens the foe
-- Random Hits: hits, split into several hits, each at a random foe
-- Crippling Attack: hits, badly weakens the foe
+Rook Ironside, a mercenary: elf woman.
+Personality: Greedy, Kind, Humble.
+Their fighting style: Unarmed (bare fists). The moves to pick from:
+- Quick Strike: hits the target
+- Evasive Quick Strike: hits, and the merc always has more dodge
+- Heavy Strike: hits the target
 
 ability: the move that fits them best.
-mods: the touch that shapes the move, from: Focused (strong against a lone foe), Evasive (dodges more).
+mods: three touches that shape the move, from: Leech (heals on hit), Keen (more crits), Evasive (dodges more), Quick (faster), Potent (more damage), Heavy (slow but huge).
 name: a fantasy-skill name for the move. Based on the move's effect and mods, think of a few names that tell what it does, then pick the one this merc, with their personality, would choose. For example, humble people give plain, standard names; proud people grand ones; cruel people menacing ones. It is a name, not a saying.
 
 === schema
@@ -26,9 +26,9 @@ name: a fantasy-skill name for the move. Based on the move's effect and mods, th
   "ability": {
    "type": "string",
    "enum": [
-    "Weakening Quick Strike",
-    "Random Hits",
-    "Crippling Attack"
+    "Quick Strike",
+    "Evasive Quick Strike",
+    "Heavy Strike"
    ]
   },
   "mods": {
@@ -36,12 +36,16 @@ name: a fantasy-skill name for the move. Based on the move's effect and mods, th
    "items": {
     "type": "string",
     "enum": [
-     "Focused",
-     "Evasive"
+     "Leech",
+     "Keen",
+     "Evasive",
+     "Quick",
+     "Potent",
+     "Heavy"
     ]
    },
-   "minItems": 1,
-   "maxItems": 1
+   "minItems": 3,
+   "maxItems": 3
   },
   "name": {
    "type": "string"

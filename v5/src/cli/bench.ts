@@ -247,7 +247,7 @@ function trackTable(runs: SeedRun[], weeks: number): string {
     ['star', w => w.log.starAvg], ['Morale', w => w.log.moraleAvg], ['MoLv', w => w.log.moraleLevelAvg], ['walled', w => w.moraleWalled], ['xpShort', w => w.xpShort],
     ['PrHeld', w => w.log.prestigeHeld], ['PrUse', w => w.log.prestigeInUse], ['gold', w => w.log.gold], ['goldIn', w => w.goldIn], ['wages', w => w.log.wages],
     ['stockWP', w => w.stockWp], ['usedWP', w => w.usedWp], ['bldg', w => w.log.buildings], ['upgr', w => w.log.upgrades], ['resch', w => w.log.research],
-    ['relics', w => w.log.relicsPlaced], ['gear', w => w.log.gearSum], ['gap', w => (w.goal ? Math.min(99, w.goal.gap) : 0)],
+    ['relics', w => w.log.relicsPlaced], ['mats', w => w.log.materials ?? 0], ['gap', w => (w.goal ? Math.min(99, w.goal.gap) : 0)],
   ];
   const head = ['wk', ...cols.map(c => c[0])];
   const rows = marks.map(m => [String(m), ...cols.map(([, f]) => r1(median(runs.map(r => r.weeks[m - 1]).filter(Boolean).map(w => f(w!)))))]);

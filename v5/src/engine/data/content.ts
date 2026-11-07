@@ -144,18 +144,30 @@ export const WEAK_ABILITY_TABLE = [
 
 // ------------------------------------------------------------ relics (mercs.md Relics, D-0299)
 
-export const RELIC_TYPES = ['Furniture', 'Decor', 'Tool', 'Literature', 'Baubles', 'Restraint', 'Equipment'] as const;
+/** D-0427: eight Types, no subtypes (Type is widened instead); Provision is the new wider Type (a Meal, a brew, a remedy). */
+export const RELIC_TYPES = ['Furniture', 'Decor', 'Tool', 'Literature', 'Baubles', 'Restraint', 'Equipment', 'Provision'] as const;
 export type RelicType = (typeof RELIC_TYPES)[number];
-export const RELIC_SUBTYPES: Record<RelicType, string[]> = {
-  Furniture: ['Bed', 'Seat', 'Table', 'Storage', 'Workbench', 'Light'], Decor: ['Painting', 'Statue', 'Tapestry', 'Trophy', 'Tabletop', 'Greenery'],
-  Tool: [], Literature: ['Book', 'Scroll', 'Map', 'Tablet'], Baubles: ['Toy', 'Charm', 'Curio', 'Tableware', 'Treasure', 'Accessory'],
-  Restraint: ['Cage', 'Chains', 'Punishment', 'Bindings'], Equipment: ['Weapon', 'Armor', 'Clothes'],
-};
 export const STYLES = ['Elven', 'Tribal', 'Arabesque', 'Ancient', 'Martial', 'Rustic', 'Medieval', 'Japanese', 'Tropical', 'Classical', 'Gothic'] as const;
 export const ELEMENTS = ['Fire', 'Ice', 'Thunder', 'Holy', 'Dark', 'Physical'] as const;
 /** D-0299: the Skill quality group: the 17 non-battle skills plus the Combat and Magic umbrellas. */
 export const RELIC_SKILLS: readonly string[] = [...WORK_SKILLS, 'Combat', 'Magic'];
-export type QualityGroup = 'Skill' | 'Element' | 'Style';
+/** D-0427: Attribute is a new quality group (STR DEX INT CHA CON, with stars), found on a Material like Element and Style. */
+export type QualityGroup = 'Skill' | 'Element' | 'Style' | 'Attribute';
+/** D-0427 (forge.md rule 1): the groups a Material's found qualities come from; never Skill (the forge adds that). */
+export const FOUND_GROUPS = ['Element', 'Style', 'Attribute'] as const;
+/** Each quality group's values (D-0299, D-0427). */
+export const QUALITY_VALUES: Record<QualityGroup, readonly string[]> = { Skill: RELIC_SKILLS, Element: ELEMENTS, Style: STYLES, Attribute: ATTRS };
+/**
+ * forge.md rule 2 (Claude's lean, D-0427): the skills each Type reads; the forge takes the roster's best of them. The ledger's
+ * skill is Doctor (forge.md writes Doctoring).
+ */
+export const TYPE_SKILLS: Record<RelicType, readonly WorkSkill[]> = {
+  Equipment: ['Smithing', 'Tailoring'], Tool: ['Smithing'], Restraint: ['Smithing'], Decor: ['Artistry', 'Tailoring'], Furniture: ['Crafting'],
+  Baubles: ['Crafting', 'Artistry'], Literature: ['Lore'], Provision: ['Cooking', 'Alchemy', 'Doctor'],
+};
+/** forge.md rule 6 (D-0427, Claude's examples): the unaimed relic traits, binary and mild; weights and effects are P.forge.traits. */
+export const RELIC_TRAITS = ['Sturdy', 'Gleaming', 'Blessed', 'Heirloom', 'Warding', 'Storied'] as const;
+export type RelicTrait = (typeof RELIC_TRAITS)[number];
 
 // ------------------------------------------------------------ needs and dreads (base.md)
 

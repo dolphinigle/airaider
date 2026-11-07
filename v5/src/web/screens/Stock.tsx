@@ -1,14 +1,14 @@
 // Stock (D-0308, D-0320; the mock's S.stock): every good with its stock, this week's forecast making and use, and where it is made; the
-// relics and where they sit; the gear (worn kits, spares, materials). Read only; tabs are a view choice.
+// relics and where they sit; the Materials waiting for the forge (D-0427). Read only; tabs are a view choice.
 
 import { useState } from 'react';
 import type { GameState } from '../../engine/types';
 import { BUILDINGS, GOODS } from '../../engine/data';
-import { gearSummary, previewWeek, relicSummary, relicSlotsOpen, type WeekPreview } from '../../engine/index';
+import { materialSummary, previewWeek, relicSummary, relicSlotsOpen, type WeekPreview } from '../../engine/index';
 import { goodIcon, r1 } from '../look';
 import { Face, Stars } from '../ui';
 import { ScreenHead } from './common';
-import { Rest, relicWhere } from './kit';
+import { Rest, relicWhere } from './parts';
 import type { ScreenProps } from './props';
 
 /** Where a good is made, from the ledger (production buildings and yields), else quest drops and the Market. */
@@ -49,35 +49,25 @@ function Relics({ s }: { s: GameState }) {
       {rs.length ? (
         <div className="scroll"><table className="tbl">
           <thead><tr><th>Relic</th><th>Star</th><th>Type</th><th>Qualities</th><th>Where</th></tr></thead>
-          <tbody>{rs.map(r => <tr key={r.id}><td><b>🏺 {r.name}</b></td><td><Stars n={r.star} /></td><td>{r.type}{r.subtype ? ` · ${r.subtype}` : ''}</td><td className="note">{relicSummary(r)}</td><td>{r.slot ? <span className="chip ok">{relicWhere(s, r)}</span> : <span className="chip">free</span>}</td></tr>)}</tbody>
+          <tbody>{rs.map(r => <tr key={r.id}><td><b>🏺 {r.name}</b></td><td><Stars n={r.star} /></td><td>{r.type}</td><td className="note">{relicSummary(r)}</td><td>{r.slot ? <span className="chip ok">{relicWhere(s, r)}</span> : <span className="chip">free</span>}</td></tr>)}</tbody>
         </table></div>
-      ) : <p className="note">No relics yet: quests drop relic Unknowns; identify them on Unknowns.</p>}
+      ) : <p className="note">No relics yet: forge a Material at the Smithy (D-0427).</p>}
     </>
   );
 }
 
-function Gear({ s }: { s: GameState }) {
-  const holders = [...s.roster.mercs, ...s.roster.thralls].filter(m => m.gear.locker.length);
-  return (
-    <>
-      {holders.length ? holders.map(m => (
-        <div key={m.id} className="irow">
-          <span className="row"><Face m={m} /> <b>{m.name}</b></span>
-          <span>{m.gear.locker.map(g => <span key={g.id} className={`chip${g.id === m.gear.worn ? ' gold' : ''}`} title={gearSummary(g)}>{g.id === m.gear.worn ? 'worn: ' : 'spare: '}{g.name} {gearSummary(g)}</span>)}</span>
-        </div>
-      )) : <p className="note">No forged kits yet.</p>}
-      <h3>Materials (unforged)</h3>
-      {s.roster.materials.length ? s.roster.materials.map(g => <div key={g.id} className="irow"><span><b>{g.name}</b> <Stars n={g.star} /></span><span className="note">{gearSummary(g)}</span></div>) : <p className="note">None.</p>}
-    </>
-  );
+function Materials({ s }: { s: GameState }) {
+  return s.roster.materials.length
+    ? <>{s.roster.materials.map(g => <div key={g.id} className="irow"><span><b>{g.name}</b> <Stars n={g.star} /></span><span className="note">{materialSummary(g)}</span></div>)}</>
+    : <p className="note">None. Materials drop from quests once a Smithy stands; forge them there (D-0427).</p>;
 }
 
-const TABS = ['Goods', 'Relics', 'Gear'] as const;
+const TABS = ['Goods', 'Relics', 'Materials'] as const;
 
 export function Stock({ s, cs, send }: ScreenProps) {
   const expected = previewWeek(s);
   const [tab, setTab] = useState<(typeof TABS)[number]>('Goods');
-  const n = { Goods: Object.values(s.stock).filter(x => x > 0.05).length, Relics: s.roster.relics.length, Gear: s.roster.materials.length + [...s.roster.mercs, ...s.roster.thralls].reduce((a, m) => a + m.gear.locker.length, 0) };
+  const n = { Goods: Object.values(s.stock).filter(x => x > 0.05).length, Relics: s.roster.relics.length, Materials: s.roster.materials.length };
   return (
     <section className="screen">
       <ScreenHead title="Stock" crumb="Base › Stock" cs={cs} send={send}
@@ -89,7 +79,7 @@ export function Stock({ s, cs, send }: ScreenProps) {
           <span className="chip">🪙 Gold {expected.gold.before} → <b>{expected.gold.after}</b> · wages −{expected.wages}</span>
         </div>
         <Goods s={s} expected={expected} />
-      </> : tab === 'Relics' ? <Relics s={s} /> : <Gear s={s} />}
+      </> : tab === 'Relics' ? <Relics s={s} /> : <Materials s={s} />}
       <Rest cs={cs} send={send} handled={[]} />
     </section>
   );

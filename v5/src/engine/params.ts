@@ -175,7 +175,7 @@ export const P = {
       captiveStar: 2, recruitStar: 2,
     },
     bonusShare: 0.2,         // D-0300: the unique bonus = 20% × max × x / (x + k)
-    bonusK: { Library: 600, Colosseum: 2, Armory: 2, Museum: 2, Garden: 30, 'Guild Hall': 100 } as Record<string, number>, // sketch: k ≈ the stat around week 120 from balance.md's walk (Prestige in use ~600, goods made ~30 WP/wk, ~100 quests won, gear/relic star ~2)
+    bonusK: { Library: 600, Colosseum: 2, Armory: 2, Museum: 2, Garden: 30, 'Guild Hall': 100 } as Record<string, number>, // sketch: k ≈ the stat around week 120 from balance.md's walk (Prestige in use ~600, goods made ~30 WP/wk, ~100 quests won, relic Craftsmanship ~2)
     research: {              // balance.md "Prestige cost"
       moraleBase: 4, moraleStep: 3,      // Morale section: 4 + 3 × Morale nodes bought
       prestigeBase: 5, prestigeStep: 5,  // Prestige section: 5 + 5 × Prestige nodes bought
@@ -229,17 +229,14 @@ export const P = {
     healPerDoctorWp: 2.5,    // E-0039 r4: a Doctor's output heals this many injury WP a point (1.7–2.8 WP a week against 9–12 benched a fighter 5 weeks an injury)
     healPatientShare: 0.4,   // E-0039 r4 (Claude's reading, ruling d): a Patient heals this share of an injury a week with no Doctor, × the Infirmary's mods
                              // r5: 0.2 → 0.4 (playtest 4: no Doctor among ~30 Strangers, the two best fighters benched 8–13 weeks)
-    lockerSize: 4,           // D-0304
     ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step
     levelStarCap: [[5, 1], [7, 1.5], [9, 2], [11, 2.5], [13, 3], [15, 3.5], [17, 4], [19, 4.5], [999, 5]] as [number, number][], // D-0299/D-0304: level ≤ n → max quality star
-    relicQualityCount: [40, 40, 20], // mercs.md Open details sketch: 1 / 2 / 3
-    relicMatch: 1,           // mercs.md Open details: Type and subtype match each +1 score
+    relicMatch: 1,           // mercs.md Open details: a Type want's match adds +1 score (D-0427: no subtypes)
     veryLooksChance: 0.25,   // sketch: a Looks body trait is the Very step (±2 CHA) this often
     abilityDeal: 3,          // D-0293 / combat.md: the engine deals three abilities per battle skill; one is picked (D-0331: three weak ones per weak slot)
     abilities: 2,            // D-0331: every merc has exactly two abilities; weak abilities fill what its battle skills leave
     wantRaceStyle: 0.5,      // mercs.md: a room's Style want is the merc's race's Style about half the time (D-0299)
     wantSkillShare: 0.5,     // sketch: a room's quality want is a Skill this often, else an Element (D-0299, D-0303)
-    relicNoSubtype: 0.2,     // sketch: with the AI off, a relic of a Type with subtypes has none this often (the AI may pick none)
     marketRowPerOutput: 1,   // sketch: the Market wares' floor-star row (P.quest.innRows) rises one per this much Trader output above 1 (D-0300)
     marketGoodsQty: 5,       // sketch: units in one goods ware
     marketStandingQty: [5, 8, 12, 16], // E-0039 r4 (ruling e): units in each always-stocked ware (T1 goods, build materials up to the Market's tier), by Market tier
@@ -258,12 +255,32 @@ export const P = {
     marketOwnGoods: 0.75,    // E-0039 r2 sketch: a goods ware is one the base uses or builds with this often (quests.md Open details "Market quality")
   },
 
-  // ------------------------------------------------------------ gear and forging (quests.md Gear, D-0304; balance.md "Tickets, gear, forge")
-  gear: {
-    modPerStar: 0.6,         // balance.md: +0.6 skill levels a star (+3 at 5★)
-    modCount: { 1: [[1, 100]], 2: [[1, 90], [2, 10]], 3: [[1, 50], [2, 45], [3, 5]], 4: [[2, 60], [3, 40]], 5: [[2, 30], [3, 60], [4, 10]] } as Record<number, [number, number][]>, // quests.md sketch (v4)
-    forgeOdds: { asIs: 70, addMod: 20, up: 5, down: 5 }, // balance.md
-    forgeCost: { base: 30, perLevel: 0.15, perStar: 1.3 }, // balance.md: 30 × (1 + 0.15(L − 1)) × 1.3^(★ − 1)
+  // ------------------------------------------------------------ the relic forge (D-0427, forge.md; placeholders from the E-0103 mock for the balancer)
+  forge: {
+    foundCount: [50, 50],    // forge.md rule 1 (E-0103 mock): a Material's found qualities, 1 / 2 (weights); stars by rollStar, capped by its level
+    affinities: [1, 3],      // forge.md rule 1 (E-0103 mock): Type affinities, uniform from..to
+    leans: [1, 2],           // forge.md rule 1 (E-0103 mock): Skill leanings, uniform from..to
+    offType: 0.5,            // forge.md rule 4: a Type outside the Material's affinities costs half a star of Craftsmanship
+    namedSkill: 0.5,         // forge.md rule 4: naming the Skill quality costs half a star ...
+    leanDiscount: 0.5,       //   ... less this for a Skill the Material leans toward
+    perStar: 0.5,            //   ... and each target star above 1 half a star more
+    threshold: { perStar: 2, plus: -1, max: 9 }, // forge.md rule 5 (E-0103 mock): the roster skill a Material needs = min(max, round(2 x base star - 1))
+    shortCost: 0.1,          // forge.md rule 5 (E-0103 mock): each level short of the threshold makes the picks' cost x (1 + this); over-leveling gives nothing (BT-010)
+    spread: { base: 0.35, aimed: 0.1, perShort: 0.04 }, // forge.md rule 4 (E-0103 mock): the bell curve's sd in stars; an aimed Skill and each level short widen it
+    floor: 0.5,              // E-0103 mock: Craftsmanship never falls below half a star, never above 5
+    leanFollow: 0.7,         // forge.md rule 3 (E-0103 mock): an unaimed Skill quality is one the Material leans toward this often, else any
+    bonusSkill: 0.25,        // forge.md rule 3: a bonus second Skill quality at 1 star this often (a leaning other than the first 60% of the time)
+    bonusLean: 0.6,          // E-0103 mock
+    traitCount: [40, 45, 15], // forge.md rule 6: 0 / 1 / 2 unaimed traits (weights)
+    // forge.md rule 6 (E-0103 mock): trait weights and mild effects. slot: slot-score points; prestige: Prestige while placed;
+    // morale: Morale to its room's merc; sell: floor price factor. Warding's "carrier hurt a little less" waits on the equipped
+    // slot (next stage); until then it counts as Sturdy's half point (Claude's reading)
+    traits: {
+      Sturdy: { weight: 30, slot: 0.5 }, Gleaming: { weight: 25, prestige: 1 }, Blessed: { weight: 20, morale: 1 },
+      Heirloom: { weight: 15, sell: 1.5 }, Warding: { weight: 10, slot: 0.5 }, Storied: { weight: 6, slot: 1 },
+    } as Record<string, { weight: number; slot?: number; prestige?: number; morale?: number; sell?: number }>,
+    // forge.md rule 7, balance.md's forge cost kept: 30 x (1 + 0.15(L - 1)) x 1.3^(star - 1) gold, x aimed when the Skill is named (E-0103 mock's x1.5)
+    cost: { base: 30, perLevel: 0.15, perStar: 1.3, aimed: 1.5 },
   },
 
   // ------------------------------------------------------------ quests, board, tickets, Market (quests.md, D-0305; balance.md "Quests")
@@ -298,7 +315,7 @@ export const P = {
                              //   bundles of 33 water or 16 coal ate its gold and twice paid less than the medium, playtest 4)
     ownGoodsDrop: 0.75,      // E-0039 r2 sketch: a goods bundle is one the base uses or builds with this often (quests.md Open details "Goods drops")
     goodsDiscount: 0.5,      //   counted at 50% (the bundle is worth 40% of the budget at home: the 2× goods discount, D-0305)
-    unknownKinds: { recruit: 30, captive: 20, relic: 25, material: 25 } as Record<string, number>, // balance.md: the rest are Unknowns
+    unknownKinds: { recruit: 30, captive: 20, material: 25 } as Record<string, number>, // balance.md: the rest are Unknowns; D-0427: no relic Unknown, and a Material only once the Smithy stands (roster's ticketKinds)
     dropHalfStar: { base: 0.25, perStar: 0.1, second: 0.05 }, // balance.md: floor 1★; +½★ at 25% + 10% a quest star above 1; another at 5% a quest star
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     unknownValue: { base: 20, perHalfStar: 1.6, perLevel: 0.15 },
@@ -464,7 +481,6 @@ export const P = {
     timeoutMs: 60000,        // v4 (D-0322): a call that takes longer falls back
     styleDeal: 3,            // sketch: a room's Style deal (D-0299: its race's Style about half the time) and a theme's Style deal (D-0303)
     traitDeal: 5,            // sketch: a theme's wanted-trait deal (D-0303: it picks 0–2)
-    relicDeal: 3,            // sketch: a relic's subtype deal and each picked quality's value deal (D-0299, D-0304)
     reportSpeakers: [2, 3],  // D-0320: the Base report's speech bubbles, two or three speakers (min, max)
   },
 };
@@ -477,7 +493,7 @@ export const workW = (skill: number): number => P.base.wpBase + P.base.wpPerLeve
 /** The fight/HP table row for a whole level (clamped to the table; a decimal level rounds down to its row). */
 export const levelRow = (level: number) => P.fight.table[Math.min(P.fight.table.length, Math.max(1, Math.floor(level))) - 1]!;
 
-/** One column of the level table at a decimal level, linear between rows, so gear decimals count (D-0304; combat.md checklist 10). */
+/** One column of the level table at a decimal level, linear between rows, so decimal levels count (combat.md checklist 10). */
 export function levelValue(level: number, key: 'foeHp' | 'foeDps' | 'mercHp' | 'mercDps'): number {
   const t = P.fight.table, x = Math.min(t.length, Math.max(1, level)), i = Math.floor(x), f = x - i;
   const a = t[i - 1]![key], b = (t[i] ?? t[i - 1]!)[key];

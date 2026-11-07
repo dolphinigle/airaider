@@ -14,10 +14,10 @@
 
 import type { Choice, Command, Difficulty, GameState, Merc, ScreenName } from '../engine/types';
 import {
-  P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, gearQuality, jobOf, libraryOpen, nextFight, nodeState,
+  P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freeRooms, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
-  rungsPaid,
+  rungsPaid, bestForger, forgeOpen, forgePreview,
 } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -42,6 +42,7 @@ export const HABITS = {
   onlyWorkerBonus: 8,     // keep score added for each built building's Job only this merc can take
   keepRelics: 2,          // unplaced relics kept for later slots; the rest sell
   keepMaterials: 2,       // unforged materials kept; the rest sell
+  forgeWant: 30,          // D-0427: the Smithy is the forge (Materials drop only once it stands): its research and build score this much more
   enableScore: 66,        // re-enabling a disabled entry ranks with a new need research
   noHandsCut: 40,         // a building with a Job scores this much less while no hand is spare to work it
   wallPush: 45,           // score added to buys that make the goods the top goal lacks
@@ -286,7 +287,7 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
 const CHOSEN = new Map<string, { quest: string; squad: string[]; win: number } | null>();
 /** BT-003: what the shown odds say about each card of the board for the squad a player would send (the safe squad), by difficulty; the bench's board-spread table reads it. */
 const ODDS = new Map<string, Partial<Record<Difficulty, { win: number; downs: number }>>>();
-const boardKey = (s: GameState): string => JSON.stringify([s.seed, s.week, s.quest.board.map(q => q.id), s.roster.mercs.map(m => [m.id, m.hp, m.level, m.injuries.length, m.gear.worn, m.moraleLevel])]);
+const boardKey = (s: GameState): string => JSON.stringify([s.seed, s.week, s.quest.board.map(q => q.id), s.roster.mercs.map(m => [m.id, m.hp, m.level, m.injuries.length, m.moraleLevel])]);
 export function boardOdds(s: GameState): Partial<Record<Difficulty, { win: number; downs: number }>> {
   chooseQuest(s);
   return ODDS.get(boardKey(s)) ?? {};
@@ -784,7 +785,7 @@ function targetsAct(s: GameState): Act | null {
   return null;
 }
 
-// ------------------------------------------------------------ relics, gear, selling
+// ------------------------------------------------------------ relics, the forge, selling
 
 /** Place the best loose relic in the open empty slot it scores best in (rooms and cells too). */
 function relicAct(s: GameState): Act | null {
@@ -810,21 +811,19 @@ function relicAct(s: GameState): Act | null {
   return best?.act ?? null;
 }
 
-/** Forge the best material onto the strongest fighter with locker room, when spare gold covers it; wear the better kit. */
+/**
+ * D-0427: forge the best Material when spare gold covers it, unaimed (cheap and simple), into the Type among its affinities
+ * whose best roster skill is highest (an affinity is free). Two steps on the forge screen: set the draft, then forge.
+ */
 function forgeAct(s: GameState): Act | null {
-  const fighters = s.roster.mercs.filter(m => m.battle.length).sort((a, b) => power(s, b) - power(s, a));
-  for (const m of fighters) { // wear the best kit in the locker
-    const best = [...m.gear.locker].sort((a, b) => gearQuality(b) - gearQuality(a))[0];
-    const worn = m.gear.locker.find(g => g.id === m.gear.worn);
-    if (best && best.id !== m.gear.worn && (!worn || gearQuality(best) > gearQuality(worn))) { const a = listed(s, { screen: 'merc', id: m.id }, { t: 'wear', unit: m.id, gear: best.id }); if (a) return a; }
-  }
-  if (!s.roster.materials.length || !s.base.buildings.Smithy) return null;
+  if (!s.roster.materials.length || !forgeOpen(s)) return null;
   const mat = [...s.roster.materials].sort((a, b) => b.star - a.star)[0]!;
-  for (const m of fighters.slice(0, 3)) {
-    const at: Target = { screen: 'merc', id: m.id }, c = peek(s, at).find(x => x.cmd.t === 'forge' && x.cmd.material === mat.id);
-    if (c && s.gold - Number(c.preview?.cost ?? 0) >= goldReserve(s) * 2) return { at, cmd: c.cmd };
-  }
-  return null;
+  const type = [...mat.affinities].sort((a, b) => bestForger(s, b).level - bestForger(s, a).level)[0]!;
+  const want = { material: mat.id, type, skill: null, stars: 1 }, p = forgePreview(s, want);
+  if (!p || p.why || s.gold - p.gold < goldReserve(s) * 2) return null;
+  const at: Target = { screen: 'forge' }, d = s.roster.draft;
+  if (d && sameCmd({ t: 'forgeDraft', ...d }, { t: 'forgeDraft', ...want })) return listed(s, at, { t: 'forge', ...want });
+  return listed(s, at, { t: 'forgeDraft', ...want });
 }
 
 /** Sell what has no use: in debt, anything (Unknowns, materials, loose relics, then thralls); else relics and materials past the keep counts. */
@@ -1108,13 +1107,13 @@ function rawCandidates(s: GameState): Candidate[] {
   if (libraryOpen(s)) {
     for (const r of researchOpen(s)) {
       if (!r.ready) continue;
-      const score = researchScore(s, r.id, wanted, unbuilt) + hands(r.id) + ladderPush(s, r.id);
+      const score = researchScore(s, r.id, wanted, unbuilt) + hands(r.id) + ladderPush(s, r.id) + (r.id === 'Smithy' ? HABITS.forgeWant : 0);
       out.push({ kind: 'research', building: r.id, label: `research ${r.id}`, score, prestige: r.cost, gold: 0, wp: 0, materials: [], short: lack({ prestige: r.cost, gold: 0, wp: 0, materials: [] }, category(r.id) === 'Prestige') });
     }
   }
   for (const name of buildable(s)) {
     const c = buildCost(name), prod = category(name) === 'Gatherers' || category(name) === 'Workshops';
-    out.push({ kind: 'build', building: name, label: `build ${name}`, score: starvesNeed(s, name) ? HABITS.starvedNeed : (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name) + ladderPush(s, name), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige') });
+    out.push({ kind: 'build', building: name, label: `build ${name}`, score: starvesNeed(s, name) ? HABITS.starvedNeed : (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name) + ladderPush(s, name) + (name === 'Smithy' ? HABITS.forgeWant : 0), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige') });
   }
   for (const b of Object.values(s.base.buildings)) {
     const act = activeNodes(s, b);

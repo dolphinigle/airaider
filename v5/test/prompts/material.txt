@@ -2,10 +2,11 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A crafting material for the company's forge, first seen as a bundle of oily hides.
-Gear forged from it helps with Dark Magic (dark spells).
+A rare material for the company's forge, first seen as a bundle of oily hides.
+It carries physical power.
+A smith could make it into a restraint or a tool; it suits Tailoring (cloth and sewing) or Athletics (climbing and running) work.
 
-name: what the forge shelf calls it, one to three plain words: the stuff it is, with a word that hints at what it helps.
+name: what the forge shelf calls it, one to three plain words: the stuff it is, with a word for its look or what it carries.
 line: the flavor text under the name, one short sentence on how it looks or feels, plain and a little wry.
 
 === schema

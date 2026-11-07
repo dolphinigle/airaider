@@ -11,7 +11,7 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power } from '../fight';
-import { buyWare, effLevelText, innFloorStar, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
+import { buyWare, effLevelText, forgeOpen, innFloorStar, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
 import { awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { eventMarket, merchantStall, quietRoad } from '../events/read';
@@ -47,7 +47,7 @@ export function newQuestState(): QuestState {
 const mercNo = (s: GameState, id: string): number => s.roster.mercs.findIndex(m => m.id === id) + 1;
 /** Mercs free to go (D-0299: thralls never quest; D-0308: a merc with no battle skill may go, for checks). */
 const goers = (s: GameState) => s.roster.mercs.filter(m => !isLoaned(s, m.id)); // a merc on a Merc loan (D-0405) is away already
-const KIND_LABEL: Record<string, string> = { gold: 'gold', recruit: 'recruit Strangers', captive: 'captive Strangers', relic: 'Unidentified relics', material: 'Unidentified materials', goods: 'goods' };
+const KIND_LABEL: Record<string, string> = { gold: 'gold', recruit: 'recruit Strangers', captive: 'captive Strangers', material: 'Unidentified materials', goods: 'goods' };
 
 /** Choices on the board (pick, squad, skip), the run (go, go all, retreat), the Market, Unknowns (sell) and the War Room card (target). */
 export function questChoices(s: GameState): Choice[] {
@@ -105,6 +105,7 @@ export function questChoices(s: GameState): Choice[] {
     const t = q.target;
     let n = 0;
     for (const k of TARGET_KINDS) {
+      if (k === 'material' && !forgeOpen(s)) continue; // D-0427: no Material drops before the forge stands
       const on = t.kinds.includes(k);
       out.push({ id: `tg${++n}`, label: `${on ? 'Untick' : 'Tick'} ${KIND_LABEL[k]} for next week's board (now ${on ? 'on' : 'off'})`, group: 'target', cmd: { t: 'target', kind: k, on: !on } });
     }

@@ -38,7 +38,7 @@ function mercStats(m: Merc): { damageMult: number; cdMult: number; dodge: number
 
 /**
  * The fight's view of a merc at `hp` (D-0293, D-0298, D-0304, D-0306, D-0331, D-0332): each locked ability, then each weak ability at its
- * skill's level (trained after the Morale cap + gear decimals, × its attribute factor: roster `abilityLevel`), base damage from the level table × STR and traits (combat.md Open details
+ * skill's level (trained after the Morale cap, × its attribute factor: roster `abilityLevel`), base damage from the level table × STR and traits (combat.md Open details
  * "Base damage"), its type after a conversion, its cooldown after DEX, Tall, Quick and Heavy, and its hit before mods.
  */
 export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {

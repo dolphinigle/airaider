@@ -9,11 +9,11 @@ import { buildCost, buildable, costText, eventBanner, idleUnits, shortOf, awayId
 import { byId, findChoice, goodIcon, r1, unitById } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { EventBannerBox, LibraryGuide, ScreenHead } from './common';
-import { BuildingArt } from './kit';
+import { BuildingArt } from './parts';
 import type { ScreenProps } from './props';
 
 const DOORS: [string, string, string][] = [
-  ['weekplan', 'Week plan', '📋'], ['jobs', 'Job board', '🧰'], ['training', 'Training Ground', '🎓'], ['contracts', 'Contracts Office', '📜'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['needs', 'Needs', '🍲'],
+  ['weekplan', 'Week plan', '📋'], ['jobs', 'Job board', '🧰'], ['training', 'Training Ground', '🎓'], ['contracts', 'Contracts Office', '📜'], ['forge', 'Forge', '⚒️'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['needs', 'Needs', '🍲'],
   ['stock', 'Stock', '📦'], ['market', 'Market', '⚖️'], ['research', 'Research', '📚'], ['prestige', 'Prestige', '◆'], ['dorm', 'Dormitory', '🛏️'], ['cells', 'Captive Quarters', '⛓️'],
 ];
 

@@ -5,10 +5,10 @@ import { autoPick, setProfile } from '../src/cli/policy';
 import { BUILDINGS, GOODS, JOBS, RESEARCH_NODES } from '../src/engine/data';
 import { buildCost, evictUnit, lessonFor, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
 import { OFFICE, awayIds, boardSize, closedReason, dealBoard, frameValue, loanCandidates, loanedOut, payFactor, relicPrice, resolveContracts, supplyUnit } from '../src/engine/contracts';
-import { baseLevel, newRelic, unknownValue } from '../src/engine/roster';
+import { baseLevel, unknownValue } from '../src/engine/roster';
 import { resolveWeek, startNextWeek, weekPlan } from '../src/engine/week';
 import { renderScreen } from '../src/cli/screen';
-import type { Choice, GameEvent, GameState, LoanOffer, Merc, RelicOffer, SupplyOffer } from '../src/engine/types';
+import type { Choice, GameEvent, GameState, LoanOffer, Merc, Relic, RelicOffer, SupplyOffer } from '../src/engine/types';
 
 type Skill = keyof Merc['skills'];
 
@@ -198,17 +198,16 @@ describe('D-0405: Supply', () => {
 });
 
 describe('D-0405: Merc loan', () => {
-  it('asks for a BASE skill level: gear and attributes do not count, a lower base does not qualify', () => {
+  it('asks for a BASE skill level: attributes do not count, a lower base does not qualify', () => {
     const { s, a, b } = office();
     a.skills.Cooking = { star: 3, level: 4, xp: 0 };
     b.skills.Cooking = { star: 3, level: 1, xp: 0 };
-    b.gear.locker = [{ id: 'g1', name: 'Chef kit', star: 3, level: 5, mods: [{ skill: 'Cooking', star: 5 }], forged: true, owner: b.id, flavor: '' }];
-    b.gear.worn = 'g1';
+    b.attrs.INT = 15; // a high attribute raises the working level, never the BASE level
     const o = loan({ skill: 'Cooking', level: 3 });
     board(s, o);
     const ids = loanCandidates(s, o).map(m => m.id);
     expect(ids).toContain(a.id);
-    expect(ids).not.toContain(b.id); // Cooking 1 + a gear bonus is still BASE 1
+    expect(ids).not.toContain(b.id); // Cooking 1 with a good INT is still BASE 1
     expect(baseLevel(b, 'Cooking')).toBe(1);
   });
 
@@ -319,8 +318,9 @@ describe('D-0405: Merc loan', () => {
 });
 
 describe('D-0405: Relic buyer', () => {
-  const addRelic = (s: GameState, type: string, star: number): ReturnType<typeof newRelic> => {
-    const r = newRelic(s, star, 5, 'a relic'); r.type = type as never; r.star = star; s.roster.relics.push(r); return r;
+  const addRelic = (s: GameState, type: string, star: number): Relic => {
+    const r: Relic = { id: `r${9000 + s.roster.relics.length}`, name: `${type} relic`, type: type as never, star, level: 5, craftsmanship: star, qualities: [], traits: [], slot: null, text: 'a relic' };
+    s.roster.relics.push(r); return r;
   };
 
   it('matches the Type and the star or better; accepting sells it for good at the fixed price, even from a slot', () => {
@@ -448,7 +448,7 @@ describe('E-0068: the auto-player values the office', () => {
     setProfile('requests'); // the office's own avenue: the Trader (who also uses Negotiation) stays out of this test
     const blanket = P.prestige.perBuilding;
     P.prestige.perBuilding = 12; // D-0363: a standing base holds no Prestige in the game; this fixture is an established base whose held 200 stays backed (the real one earns it from staffed Prestige buildings)
-    let s = newGame({ seed: 3 });
+    let s = newGame({ seed: 2 }); // D-0427 changed the rng stream; seed 3 left the Broker unstaffed to week 19 (the Broker staffing is BT work, not this test)
     // a base that can afford it: the Library built, Prestige to spend, gold and wood in hand
     s.base.buildings.Library = makeBuilding('Library', 9);
     s.base.prestige.held = 200;

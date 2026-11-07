@@ -6,7 +6,7 @@ import { P, activeNodes, activeTier, costText, dreadStatus, nodeState, treeOf } 
 import { r1 } from '../look';
 import { Face } from '../ui';
 import { ScreenHead } from './common';
-import { RelicSlot, Rest, unitOf } from './kit';
+import { RelicSlot, Rest, unitOf } from './parts';
 import type { ScreenProps } from './props';
 
 const VARIANT = ['🛏️', '🪟', '🕯️', '🪴'];

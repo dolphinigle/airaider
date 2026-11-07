@@ -11,7 +11,7 @@ import { findChoice, goodIcon, r1 } from '../look';
 import { ChoiceBtn } from '../ui';
 import { ScreenHead } from './common';
 import { JobCard } from './Jobs';
-import { BuildingPic, RelicSlot, Rest } from './kit';
+import { BuildingPic, RelicSlot, Rest } from './parts';
 import type { ScreenProps } from './props';
 
 const KIND_SUB: Record<string, string> = { eff: 'effectiveness', tier: 'building tier', slot: 'worker slot', room: 'one more', yield: 'yield', toggle: 'toggle', special: 'special', relic: 'relic slot' };

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { choices, migrationNotes, needsRename, needsThrallRename, newGame, upgradeSave } from '../src/engine';
+import { choices, migrationNotes, needsForgeMigration, needsRename, needsThrallRename, newGame, upgradeSave } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { renameSkills } from '../src/engine/migrate';
 import { newMerc } from '../src/engine/roster';
@@ -83,5 +83,60 @@ describe('D-0428: the shipped captive is renamed thrall', () => {
     const once = upgradeSave(captiveSave().save);
     expect(needsThrallRename(once)).toBe(false);
     expect(JSON.stringify(upgradeSave(once))).toBe(JSON.stringify(once));
+  });
+});
+
+/**
+ * A save as the kit rules wrote it (before D-0427): every unit with `gear` (one merc wearing a forged kit), an unforged material
+ * with skill mods, a relic with a subtype and its AI deal and no traits, a relic Unknown, a room's Subtype want, the War Room
+ * targeting relics, and queued relic, kit and material AI requests.
+ */
+const kitSave = (): { raw: string; save: GameState } => {
+  const s = newGame({ seed: 7 }) as unknown as Record<string, any>;
+  const ro = s.roster, m = ro.mercs[0];
+  for (const u of ro.mercs) u.gear = { worn: null, locker: [] };
+  m.gear = { worn: 'g90', locker: [{ id: 'g90', name: 'Patched Scout Kit', star: 2, level: 3, mods: [{ skill: 'Lore', star: 1 }], forged: true, owner: m.id, flavor: 'Smells of rain.' }] };
+  ro.materials = [{ id: 'g91', name: 'Worn Mercenary Outfit', star: 2.5, level: 9, mods: [{ skill: 'Doctor', star: 2 }, { skill: 'Polearm', star: 1 }], forged: false, owner: null, flavor: 'Unidentified material ★★: a bundle of oily hides' }];
+  ro.relics = [{ id: 'r92', name: 'Gothic Statue', type: 'Decor', subtype: 'Statue', star: 2, level: 5, craftsmanship: 2.5, qualities: [{ group: 'Style', value: 'Gothic', star: 1 }], slot: null, text: 'a relic', deal: { subtypes: ['Statue', null], qualities: [[]] } }];
+  ro.tickets = [{ id: 't93', kind: 'relic', star: 1.5, level: 4, text: 'Unidentified relic ★½: a worn trinket', from: 'quest', week: 1 }];
+  m.wants = [{ group: 'Subtype', value: 'Chains' }, ...m.wants.slice(1)];
+  s.quest.target = { kinds: ['relic', 'material'], good: null };
+  s.ai.requests.push({ id: 'relic:r92', kind: 'relic', ref: 'r92', week: 1, fallback: {} }, { id: 'forge:g90', kind: 'forge', ref: 'g90', week: 1, who: 'x', fallback: {} }, { id: 'material:g91', kind: 'material', ref: 'g91', week: 1, mods: ['Doctor'], fallback: {} });
+  const raw = JSON.stringify(s);
+  return { raw, save: JSON.parse(raw) as GameState };
+};
+
+describe('D-0427: Gear is removed; relics lose subtypes; relic Unknowns become material ones', () => {
+  it('a fresh game needs no forge migration and is left as it is', () => {
+    const s = newGame({ seed: 7 });
+    expect(needsForgeMigration(s)).toBe(false);
+    expect(upgradeSave(s)).toBe(s);
+  });
+  it('an old kit save loads: kits discarded, the material a Material, the relic without subtype, the ticket a material one, the want a Type want', () => {
+    const { raw, save } = kitSave();
+    expect(needsForgeMigration(save)).toBe(true);
+    const notes = migrationNotes(raw, save);
+    expect(notes.join(' ')).toMatch(/Gear is removed.*1 forged kit is discarded \(Patched Scout Kit/);
+    const up = upgradeSave(save), text = JSON.stringify(up);
+    expect(text).not.toMatch(/"gear"|"subtype"|"locker"|"forged"|"Unidentified relic/);
+    expect(up.roster.mercs.every(u => !('gear' in u))).toBe(true);
+    const g = up.roster.materials[0]!;
+    expect(g).toMatchObject({ id: 'g91', name: 'Worn Mercenary Outfit', star: 2.5, level: 9, leans: ['Doctor'], text: 'Unidentified material ★★: a bundle of oily hides' });
+    expect(g.qualities.length).toBeGreaterThanOrEqual(1);
+    expect(g.qualities.every(q => q.group !== 'Skill')).toBe(true);
+    expect(g.affinities.length).toBeGreaterThanOrEqual(1);
+    expect(up.roster.relics[0]).toEqual({ id: 'r92', name: 'Gothic Statue', type: 'Decor', star: 2, level: 5, craftsmanship: 2.5, qualities: [{ group: 'Style', value: 'Gothic', star: 1 }], traits: [], slot: null, text: 'a relic' });
+    expect(up.roster.tickets[0]!.kind).toBe('material');
+    expect(up.roster.mercs[0]!.wants[0]).toEqual({ group: 'Type', value: 'Restraint' });
+    expect(up.quest.target.kinds).toEqual(['material']);
+    expect(up.ai.requests.some(r => r.id === 'relic:r92' || r.id === 'forge:g90' || r.id === 'material:g91')).toBe(false);
+    expect(up.rng).toEqual(save.rng); // the migration never draws from the game's rng
+    expect(JSON.stringify(upgradeSave(up))).toBe(text); // twice is a no-op
+    expect(needsForgeMigration(up)).toBe(false);
+    expect(migrationNotes(text, up).join(' ')).not.toMatch(/Gear is removed/);
+    expect(choices(up).length).toBeGreaterThan(0);
+  });
+  it('the same old save migrates the same way every load (its Material is rolled from the seed and id, never s.rng)', () => {
+    expect(JSON.stringify(upgradeSave(kitSave().save).roster.materials)).toBe(JSON.stringify(upgradeSave(kitSave().save).roster.materials));
   });
 });

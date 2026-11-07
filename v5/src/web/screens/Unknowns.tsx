@@ -1,16 +1,17 @@
-// Unknowns (D-0291, D-0304, D-0320; the mock's S.unknowns): every unknown recruit, captive, relic and material with its star
-// (the floor) and its line; Meet / Identify one or all (instant); sell a captive, relic or material Unknown, or a met thrall-to-be, at floor (recruit
-// Strangers never sell); the Strangers just met (their sheet: splash and poses, D-0327), to hire, keep or let go; identified materials (forged from a merc card) and relics.
+// Unknowns (D-0291, D-0304, D-0320; the mock's S.unknowns): every unknown recruit, captive and material with its star (the floor)
+// and its line; Meet / Identify one or all (instant); sell a captive or material Unknown, or a met thrall-to-be, at floor (recruit
+// Strangers never sell); the Strangers just met (their sheet: splash and poses, D-0327), to hire, keep or let go; identified
+// Materials (forged at the Smithy's forge, D-0427) and relics.
 
 import type { GameState, Merc } from '../../engine/types';
-import { freeCells, freeRooms, gearSummary, housingFull, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
+import { freeCells, freeRooms, materialSummary, housingFull, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
 import { KIND_ICON, byId, cap, findChoice } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
-import { Rest, relicWhere } from './kit';
+import { Rest, relicWhere } from './parts';
 import type { ScreenProps } from './props';
 
-const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive (kept as a thrall)', relic: 'relic', material: 'material (forge at the Smithy)' };
+const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive (kept as a thrall)', material: 'material (forge at the Smithy)' };
 
 function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
   const hire = findChoice(cs, 'hire', c => c.unit === m.id), keep = findChoice(cs, 'keep', c => c.unit === m.id), pass = findChoice(cs, 'pass', c => c.unit === m.id);
@@ -73,9 +74,9 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
           <h3>Materials</h3>
           {ro.materials.length ? ro.materials.map(g => {
             const sell = sellOf(g.id);
-            return <div key={g.id} className="irow"><span><b>{g.name}</b> <Stars n={g.star} /> <span className="note">{gearSummary(g)}</span></span>{sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}</div>;
+            return <div key={g.id} className="irow"><span><b>{g.name}</b> <Stars n={g.star} /> <span className="note">{materialSummary(g)}</span></span>{sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}</div>;
           }) : <p className="note">None identified.</p>}
-          <p className="note small">Forge one onto a merc from their card (Roster › merc){s.base.buildings.Smithy ? '' : ' once a Smithy stands'}.</p>
+          <p className="note small">Forge one into a relic at the Smithy's forge (Base › Forge){s.base.buildings.Smithy ? '' : ' once a Smithy stands'}.</p>
         </div>
         <div className="box">
           <h3>Relics</h3>

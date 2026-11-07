@@ -21,7 +21,7 @@ const send = (s: GameState, cmd: Command): GameState => {
   expect(r.events.filter(e => e.t === 'error')).toEqual([]);
   return r.state;
 };
-const on = (s: GameState, name: 'base' | 'market' | 'unknowns' | 'research' | 'building' | 'merc', id?: string): GameState =>
+const on = (s: GameState, name: 'base' | 'market' | 'unknowns' | 'research' | 'building' | 'merc' | 'forge', id?: string): GameState =>
   ({ ...s, screen: name === 'base' ? { name } : { name, ...(id ? { id } : {}), from: 'base' } });
 
 /** A new game whose first two mercs work the Farm and the Work Yard. */
@@ -141,11 +141,12 @@ describe('loop.md checklist: the week', () => {
     s0.base.buildings.Market = makeBuilding('Market', 10);
     s0.base.buildings.Market.jobs[0]!.workers = [s0.roster.mercs[2]!.id];
     s0.quest.market = restockMarket(s0);
-    s0.roster.materials.push(newMaterial(s0, 1, 1, 'x'));
+    const mat = newMaterial(s0, 1, 1, 'x');
+    s0.roster.materials.push(mat);
+    s0.roster.draft = { material: mat.id, type: mat.affinities[0]!, skill: null, stars: 1 }; // D-0427: the forge screen's picks
     s0.base.research.push('Garden');
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
-    const m = s0.roster.mercs[0]!.id;
-    const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research'), on(s, 'building', 'Farm'), on(s, 'merc', m), on(s, 'market'), on(s, 'unknowns')];
+    const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research'), on(s, 'building', 'Farm'), on(s, 'forge'), on(s, 'market'), on(s, 'unknowns')];
     const tags = (s: GameState): Set<string> => new Set(screens(s).flatMap(x => choices(x).map(c => c.cmd.t)));
     const rich = tags(s0);
     for (const t of ['build', 'buy', 'forge', 'buyWare', 'research', 'sell']) expect(rich.has(t), `${t} listed when rich`).toBe(true);
@@ -157,7 +158,7 @@ describe('loop.md checklist: the week', () => {
     const sent = (sc: GameState, t: string): boolean => { const c = choices(screens(s0).find(x => x.screen.name === sc.screen.name && x.screen.id === sc.screen.id)!).find(x => x.cmd.t === t)!; return step(sc, c.cmd).events.some(e => e.t === 'error'); };
     expect(sent(on(debt, 'base'), 'build')).toBe(true);
     expect(sent(on(debt, 'building', 'Farm'), 'buy')).toBe(true);
-    expect(sent(on(debt, 'merc', m), 'forge')).toBe(true);
+    expect(sent(on(debt, 'forge'), 'forge')).toBe(true);
     expect(sent(on(debt, 'market'), 'buyWare')).toBe(true);
   });
 

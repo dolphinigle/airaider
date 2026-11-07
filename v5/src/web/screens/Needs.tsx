@@ -8,7 +8,7 @@ import { P, SHORTAGE_RULE, drainMult, needFree, needServing, servedItems, needIt
 import { findChoice, goodIcon, r1 } from '../look';
 import { Face } from '../ui';
 import { ScreenHead } from './common';
-import { Rest } from './kit';
+import { Rest } from './parts';
 import type { ScreenProps } from './props';
 
 const NEED_ICON: Record<string, string> = { Food: '🍲', Drink: '🍺', Hygiene: '🛁', Clothing: '🧥', Medicine: '💊', Entertainment: '🎻', Keep: '🥣', Discipline: '⛓️' };

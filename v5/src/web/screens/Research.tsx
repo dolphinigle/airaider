@@ -10,7 +10,7 @@ import { RELIC_NODE, buildCost, costText, libraryOpen, prestigeInUse, projectDim
 import { byId, findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
 import { ScreenHead } from './common';
-import { Rest } from './kit';
+import { Rest } from './parts';
 import type { ScreenProps } from './props';
 
 const W = 172, H = 62, GX = 214, GY = 74, PAD = 14;

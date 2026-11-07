@@ -26,7 +26,7 @@ export interface BuildingTheme {
 }
 
 /** A slot want, shared by building, room and cell slots (mercs.md "What a slot wants"). */
-export interface Want { group: 'Type' | 'Subtype' | 'Skill' | 'Element' | 'Style'; value: string }
+export interface Want { group: 'Type' | 'Skill' | 'Element' | 'Style' | 'Attribute'; value: string } // D-0427: no Subtype; Attribute is a quality group
 
 export interface BuildingState {
   name: string;            // the ledger name, also its id

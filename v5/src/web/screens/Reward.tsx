@@ -6,7 +6,7 @@ import { canLevelUp, maxHp, unitSummary, wage } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
-import { Rest } from './kit';
+import { Rest } from './parts';
 import type { ScreenProps } from './props';
 
 const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squad retreats', wipe: 'Wiped out', failed: 'Quest failed' };

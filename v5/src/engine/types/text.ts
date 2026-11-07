@@ -3,11 +3,11 @@
 // every field against the request (picks on their deal, short lines, no digits, no markup) and keeps the fallback for a bad one.
 // Inputs are words only: the model never sees a number (D-0278).
 
-export type AiKind = 'quest' | 'run' | 'recruit' | 'abilities' | 'relic' | 'material' | 'forge' | 'theme' | 'report';
+export type AiKind = 'quest' | 'run' | 'recruit' | 'abilities' | 'material' | 'forge' | 'theme' | 'report';
 
 interface ReqBase {
   id: string;              // `${kind}:${ref}`: one request per artifact (D-0309, single-shot)
-  ref: string;             // the artifact it writes for (quest id, unit id, relic id, gear id, building name)
+  ref: string;             // the artifact it writes for (quest id, unit id, Material id, relic id, building name)
   week: number;            // made this week; it expires when the week ends (pruneAi)
   fallback: Record<string, unknown>; // what stands with no reply (the artifact's own text and the engine's picks), for the log and the GUI
 }
@@ -59,19 +59,11 @@ export interface AbilitiesReq extends ReqBase {
   skin: string;                                  // the weapon, school or beast as the card shows it (E-0040: names came from nowhere)
 }
 
-/** An identified relic (D-0299): the subtype and qualities from deals, and a name. */
-export interface RelicReq extends ReqBase {
-  kind: 'relic';
-  type: string; found: string; subtypes: string[]; // subtypes: '' = none
-  qualities: { group: string; deal: string[] }[]; // the non-wild qualities, one pick each
-  fixed: string[];                               // the wild quality's value (not picked)
-}
+/** An identified Material (D-0427): its name and a flavor line. `qualities` are its found ones in words, `leans` its Skill leanings, `types` its Type affinities. */
+export interface MaterialReq extends ReqBase { kind: 'material'; found: string; qualities: string[]; leans: string[]; types: string[]; stuff: string }
 
-/** An identified material (D-0304): its name and a flavor line. */
-export interface MaterialReq extends ReqBase { kind: 'material'; found: string; mods: string[]; stuff: string }
-
-/** A forged kit (D-0304; v4's kit call): the outfit's name and a flavor line. */
-export interface ForgeReq extends ReqBase { kind: 'forge'; material: string; mods: string[]; outcome: string; who: string; weapon: string }
+/** A forged relic (D-0427): its name and a flavor line. The engine made every pick; the model only words it. */
+export interface ForgeReq extends ReqBase { kind: 'forge'; material: string; type: string; qualities: string[]; traits: string[] }
 
 /** A building theme (D-0303, D-0308): the Job's title and flavor, 0–2 wanted traits, the relic slot's Style. */
 export interface ThemeReq extends ReqBase {
@@ -86,7 +78,7 @@ export interface ReportReq extends ReqBase {
   speakers: { unit: string; who: string; about: string }[]; // who: name, race, gender, background; about: the week's event in words
 }
 
-export type AiRequest = QuestReq | RunReq | RecruitReq | AbilitiesReq | RelicReq | MaterialReq | ForgeReq | ThemeReq | ReportReq;
+export type AiRequest = QuestReq | RunReq | RecruitReq | AbilitiesReq | MaterialReq | ForgeReq | ThemeReq | ReportReq;
 
 export interface AiState { requests: AiRequest[] }
 

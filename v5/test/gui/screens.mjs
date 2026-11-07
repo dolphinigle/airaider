@@ -74,7 +74,7 @@ await door('Needs', 'h2:has-text("Needs")'); await shot('needs');
 await click('button:has-text("Access")'); await page.waitForSelector('h3:has-text("who gets")'); await shot('needs-tab'); await back();
 await door('Stock', 'h2:has-text("Stock")'); await shot('stock');
 await click('.seg button:has-text("Relics")'); await shot('stock-relics');
-await click('.seg button:has-text("Gear")'); await shot('stock-gear'); await back();
+await click('.seg button:has-text("Materials")'); await shot('stock-materials'); await back();
 await door('Market', 'h2:has-text("Market")'); await shot('market'); await back();
 await door('Research', '.canvas'); await shot('research');
 await click('.rnode.avail, .rnode.owned'); await shot('research-node');

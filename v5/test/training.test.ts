@@ -83,7 +83,7 @@ describe('D-0405: programs', () => {
     expect(targets(s3)).toEqual([5, 4, 3, 2]); // every target from the trainer's level down to the next level (the trainer's level first)
     expect(step(s3, { t: 'lesson', student: student.id, trainer: trainer.id, skill: 'Cooking', target: 6 }).events.some(e => e.t === 'error')).toBe(true);
     const lower = JSON.parse(JSON.stringify(s3)) as GameState;
-    lower.roster.mercs[0]!.skills.Cooking!.level = 3; // BASE level only: gear and attributes never count
+    lower.roster.mercs[0]!.skills.Cooking!.level = 3; // BASE level only: attributes never count
     expect(targets(lower)).toEqual([3, 2]);
     lower.roster.mercs[0]!.skills.Cooking!.level = 1; // not above the student: nothing to teach
     expect(targets(lower)).toEqual([]);

@@ -1,5 +1,5 @@
-// engine/roster: mercs, thralls (D-0428: the shipped captives), relics, gear, tickets (Unknowns), reveals, level-ups, wages, XP. Design: docs/design/mercs.md
-// (merc card, thralls, relics), quests.md (tickets, the reveal, gear, forging, sale values).
+// engine/roster: mercs, thralls (D-0428: the shipped captives), relics, Materials and the forge (forge.ts, D-0427), tickets (Unknowns), reveals,
+// level-ups, wages, XP. Design: docs/design/mercs.md (merc card, thralls, relics), quests.md (tickets, the reveal, sale values), forge.md.
 //
 // Hook contract (every hook): it receives the state step() already cloned and mutates it in place, pushing events in the
 // order things happen; randomness only from s.rng. Choices: one per legal action on the screens this module owns
@@ -13,15 +13,18 @@ import { P, levelRow, workW } from '../params';
 import { chance, int, pick, shuffle, weighted, type RngState } from '../rng';
 import {
   ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, GENDERS, GOODS, INJURIES, JOBS, LEDGER, MARKS, MOODS,
-  PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_SUBTYPES, RELIC_TYPES, SKILL_ABILITIES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
-  SKILL_ATTR, WEAK_IDS, WORK_SKILLS, ABILITIES, isBattleSkill, isWorkSkill, type Attr, type BattleSkill, type DamageType, type QualityGroup, type Race, type SkillName,
+  PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_ABILITIES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
+  SKILL_ATTR, WEAK_IDS, WORK_SKILLS, ABILITIES, isBattleSkill, isWorkSkill, type Attr, type BattleSkill, type DamageType, type Race, type SkillName,
   type WorkSkill,
 } from '../data';
 import type {
-  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Gear, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WeakAbilityState, WorkLine,
+  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WeakAbilityState, WorkLine,
 } from '../types';
 import { allUnits, err, findUnit, idNum, newId, round1, tally } from '../util';
-import { backstoryLine, fallbackName, forgeRequest, gearName, materialRequest, recruitRequest, relicDeal, relicName, relicRequest, starText, styleDeal, ticketLine } from '../text';
+import { applyForgeCommand, drawKind, forgeChoices, forgeOpen, materialSummary, newMaterial, qualityText, traitSell, traitText } from './forge';
+import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText, styleDeal, ticketLine } from '../text';
+
+export * from './forge';
 import { NEED_OF, buildingOutput, evictUnit, freeCells, freeRooms, houseUnit, needItems, ownGoods } from '../base';
 
 export function newRoster(): RosterState {
@@ -47,28 +50,14 @@ export function starCap(star: number): number {
   return star >= 5 ? P.roster.maxLevel : Math.max(c.floor, Math.round(c.perStar * star + c.plus));
 }
 
-/** The worn kit, if any (D-0304). */
-export const wornKit = (m: Merc): Gear | undefined => m.gear.locker.find(g => g.id === m.gear.worn);
-
-/** Gear decimals on a skill from the worn kit (D-0304): each mod adds star × P.gear.modPerStar. */
-export function gearBonus(m: Merc, skill: SkillName): number {
-  const kit = wornKit(m);
-  return kit ? kit.mods.filter(x => x.skill === skill).reduce((a, x) => a + x.star * P.gear.modPerStar, 0) : 0;
-}
-
 /** The trained part after its caps: merc level (hard, D-0291) and Morale's (Terror's) level (D-0298). */
 export function trainedLevel(m: Merc, skill: SkillName): number {
   const sk = m.skills[skill];
   return sk ? Math.min(sk.level, m.level, Math.max(1, m.moraleLevel)) : 0;
 }
 
-/**
- * Effective skill level = trained (capped) + gear decimals, unrounded (D-0298, D-0304). 0 if not held; a skill the merc does
- * not hold still gets its gear decimals (a mod may name any skill, D-0304).
- */
-export function skillLevel(m: Merc, skill: SkillName): number {
-  return trainedLevel(m, skill) + gearBonus(m, skill);
-}
+/** Effective skill level = the trained level after its caps (D-0298; D-0427 removed the worn kit's decimals). 0 if not held. */
+export const skillLevel = (m: Merc, skill: SkillName): number => trainedLevel(m, skill);
 
 /** The attribute a skill reads: D-0298's pairs for work skills, D-0332's for battle skills. Every skill has one. */
 export const skillAttr = (skill: SkillName): Attr => SKILL_ATTR[skill];
@@ -173,8 +162,8 @@ export function levelStarCap(level: number): number {
 }
 
 /**
- * D-0298: a star from `lo`..5★ in half steps, weight q^steps with q = 0.4 × 4^((tilt★ − 1)/4), so a higher merc (relic, kit)
- * star tilts it up; then capped at `cap` (a relic's or kit's level cap, D-0299, D-0304).
+ * D-0298: a star from `lo`..5★ in half steps, weight q^steps with q = 0.4 × 4^((tilt★ − 1)/4), so a higher merc (Material)
+ * star tilts it up; then capped at `cap` (a Material's level cap, D-0299, D-0304).
  */
 export function rollStar(r: RngState, tilt: number, lo: number, cap = 5): number {
   const q = P.roster.starTiltQ.base * Math.pow(P.roster.starTiltQ.per, (tilt - 1) / 4);
@@ -305,8 +294,9 @@ function rollTraits(r: RngState, race: Race, gender: string, background: string)
 
 /** A random want of any group (the engine's own want on every slot, D-0299). */
 function randomWant(r: RngState): Want {
-  const group = pick(r, ['Type', 'Subtype', 'Skill', 'Element', 'Style'] as const);
-  const value = group === 'Type' ? pick(r, RELIC_TYPES) : group === 'Subtype' ? pick(r, Object.values(RELIC_SUBTYPES).flat())
+  // D-0427: no subtypes; Attribute is a quality group (it takes Subtype's place in the deal, so the draws are the same in count)
+  const group = pick(r, ['Type', 'Attribute', 'Skill', 'Element', 'Style'] as const);
+  const value = group === 'Type' ? pick(r, RELIC_TYPES) : group === 'Attribute' ? pick(r, ATTRS)
     : group === 'Skill' ? pick(r, RELIC_SKILLS) : group === 'Element' ? pick(r, ELEMENTS) : pick(r, STYLES);
   return { group, value };
 }
@@ -352,7 +342,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
 
   const m: Merc = {
     id, name: fallbackName(s, id), thrall: !!opts.thrall, star, level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
-    battle: battleStates, weak, traits, injuries: [], gear: { worn: null, locker: [] },
+    battle: battleStates, weak, traits, injuries: [],
     morale: 0, needs: {}, moraleLevel: 1, wants, persona: '', backstory: backstoryLine(s, id, background, race, !!opts.thrall),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
     // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts); the room's Style deal is hashed
@@ -390,45 +380,18 @@ export function starters(s: GameState): Merc[] {
   return out;
 }
 
-// ------------------------------------------------------------ relics and materials (mercs.md "Relics", quests.md "Gear")
+// ------------------------------------------------------------ relics (mercs.md "Relics"; forging: forge.ts, D-0427)
 
-/** D-0299: the one relic shape. Type, subtype (or none), Craftsmanship, 1–3 qualities at most one per group, one of them wild. */
-export function newRelic(s: GameState, star: number, level: number, text: string): Relic {
-  const r = s.rng, id = newId(s, 'r'), cap = levelStarCap(level);
-  const type = pick(r, RELIC_TYPES), subs = RELIC_SUBTYPES[type];
-  const subtype = subs.length && !chance(r, P.roster.relicNoSubtype) ? pick(r, subs) : null;
-  const n = weighted(r, [1, 2, 3], k => P.roster.relicQualityCount[k - 1]!);
-  // D-0299: Combat and Magic stand in for the battle skills (RELIC_SKILLS holds no battle skill); minimum stars don't apply
-  const value = (g: QualityGroup): string => (g === 'Skill' ? pick(r, RELIC_SKILLS) : g === 'Element' ? pick(r, ELEMENTS) : pick(r, STYLES));
-  const qualities = pickSome(r, ['Skill', 'Element', 'Style'] as QualityGroup[], n).map(group => ({ group, value: value(group), star: rollStar(r, star, 1, cap) }));
-  // mercs.md: the level only caps quality stars; Craftsmanship is always there and star-rolled (Claude's reading: uncapped)
-  const craftsmanship = rollStar(r, star, 1);
-  const style = qualities.find(q => q.group === 'Style')?.value ?? null;
-  return { id, name: relicName(s, id, type, subtype, style), type, subtype, star, level, craftsmanship, qualities, slot: null, text, deal: relicDeal(s, id, subtype, subs, qualities) };
-}
-
-/** D-0304: an identified material: a star, a level, 1+ skill mods from all skills, stars tilted by the star, capped by the level. */
-export function newMaterial(s: GameState, star: number, level: number, text: string): Gear {
-  const r = s.rng, id = newId(s, 'g'), cap = levelStarCap(level);
-  const odds = P.gear.modCount[Math.floor(star)] ?? [[1, 100]];
-  const n = weighted(r, odds, x => x[1])[0];
-  const mods = pickSome(r, ALL_SKILLS, n).map(skill => ({ skill, star: rollStar(r, star, 1, cap) }));
-  return { id, name: gearName(s, id, star), star, level, mods, forged: false, owner: null, flavor: text };
-}
-
-/** D-0300: a slot's score = Craftsmanship stars + every wanted quality's stars + P.roster.relicMatch per Type / subtype match. */
+/** D-0300: a slot's score = Craftsmanship stars + every wanted quality's stars + P.roster.relicMatch per Type match + its traits' slot points (D-0427). */
 export function slotScore(relic: Relic, wants: Want[]): number {
-  let score = relic.craftsmanship;
+  let score = relic.craftsmanship + traitSlotOf(relic);
   for (const w of wants) {
-    if (w.group === 'Type' && relic.type === w.value) score += P.roster.relicMatch;
-    else if (w.group === 'Subtype' && relic.subtype === w.value) score += P.roster.relicMatch;
+    if (w.group === 'Type') { if (relic.type === w.value) score += P.roster.relicMatch; }
     else score += relic.qualities.filter(q => q.group === w.group && q.value === w.value).reduce((a, q) => a + q.star, 0);
   }
   return score;
 }
-
-/** D-0304: gear quality is the highest mod star on the piece (the Armory and Colosseum read it). */
-export const gearQuality = (g: Gear): number => g.mods.reduce((a, x) => Math.max(a, x.star), 0);
+const traitSlotOf = (r: Relic): number => (r.traits ?? []).reduce((a, t) => a + (P.forge.traits[t]?.slot ?? 0), 0);
 
 // ------------------------------------------------------------ tickets, values, sales (quests.md "Tickets", "The Market")
 
@@ -462,18 +425,18 @@ export type SellKind = 'relic' | 'thrall' | 'material' | 'ticket';
 export interface Sellable { kind: SellKind; id: string; name: string; price: number }
 
 /**
- * Everything that sells now, at its price (D-0301, D-0304, loop.md checklist 17; balance.md "Sell floor"): relics, kept thralls and
- * met Strangers from captive tickets (at the thrall price), identified unforged materials, and captive, relic and material Unknowns at
- * their floor. Recruit Strangers, mercs, forged gear and goods never sell. The quest's Market lists these (sell<n>).
+ * Everything that sells now, at its price (D-0301, D-0304, D-0427, loop.md checklist 17; balance.md "Sell floor"): relics (at their
+ * Material's floor, Heirloom x1.5), kept thralls and met Strangers from captive tickets (at the thrall price), identified Materials,
+ * and captive and material Unknowns at their floor. Recruit Strangers, mercs and goods never sell. The quest's Market lists these (sell<n>).
  */
 export function sellables(s: GameState): Sellable[] {
   const ro = s.roster, out: Sellable[] = [];
   // what a sale takes from the base is named (E-0039 playtest r3: a relic placed in the Garden read like a loose one)
   const where = (r: Relic): string => (!r.slot ? '' : ` (placed in ${r.slot.kind === 'building' ? r.slot.building : `${r.slot.kind} ${r.slot.index + 1}`})`);
-  for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: unknownValue(x.star, x.level) });
+  for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: Math.round(unknownValue(x.star, x.level) * traitSell(x)) });
   for (const c of ro.thralls) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(c.star)} (thrall)`, price: thrallPrice(c) });
   for (const c of ro.met.filter(m => m.thrall)) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(c.star)} (met Stranger, a thrall if kept)`, price: thrallPrice(c) });
-  for (const g of ro.materials) out.push({ kind: 'material', id: g.id, name: `${g.name} ${starText(g.star)} (material)`, price: unknownValue(g.star, g.level) });
+  for (const g of ro.materials) out.push({ kind: 'material', id: g.id, name: `${g.name} ${starText(g.star)} (Material)`, price: unknownValue(g.star, g.level) });
   for (const t of ro.tickets) if (t.kind !== 'recruit') out.push({ kind: 'ticket', id: t.id, name: t.text, price: ticketValue(t) });
   return out;
 }
@@ -484,7 +447,7 @@ export function sellThing(s: GameState, kind: SellKind, id: string, ev: GameEven
   if (!it) return false;
   const ro = s.roster;
   if (kind === 'relic') ro.relics = ro.relics.filter(x => x.id !== id);
-  if (kind === 'material') ro.materials = ro.materials.filter(x => x.id !== id);
+  if (kind === 'material') { ro.materials = ro.materials.filter(x => x.id !== id); if (ro.draft?.material === id) ro.draft = null; }
   if (kind === 'ticket') ro.tickets = ro.tickets.filter(x => x.id !== id);
   if (kind === 'thrall') {
     if (ro.thralls.some(c => c.id === id)) evictUnit(s, id);
@@ -559,14 +522,14 @@ export function restockMarket(s: GameState): Ware[] {
       const g = pick(r, mine.length && chance(r, ro.marketOwnGoods) ? mine : goods);
       out.push(ware({ kind: 'goods', ticket: null, good: g.name, qty: ro.marketGoodsQty, price: goodsPrice(g.name, ro.marketGoodsQty), needsTrader }));
     } else {
-      const kind = weighted(r, Object.keys(q.unknownKinds) as TicketKind[], k => q.unknownKinds[k]!);
+      const kind = drawKind(s); // D-0427: no relic kind; a Material only once the forge stands
       out.push(ticketWare(newTicket(s, kind, rowStar(s, marketSteps(s)), level, 'market'), needsTrader));
     }
   }
   // D-0329: premium tickets, the late gold sink: at the roster's top level, the floor-star row P.roster.premiumRows above the wares'
   // and P.roster.premiumStarUp on top, so a premium is always better than the same row's plain ware (never a 5★ floor)
   for (let i = 0; i < ro.premiumPerTier * mt; i++) {
-    const kind = weighted(r, Object.keys(q.unknownKinds) as TicketKind[], k => q.unknownKinds[k]!);
+    const kind = drawKind(s);
     const star = Math.min(4.5, rowStar(s, marketSteps(s) + ro.premiumRows) + ro.premiumStarUp);
     out.push({ ...ticketWare(newTicket(s, kind, star, top, 'market'), true, q.premiumMarkup), premium: true });
   }
@@ -602,7 +565,7 @@ export function buyWare(s: GameState, wareId: string, ev: GameEvent[]): boolean 
 
 // ------------------------------------------------------------ the reveal (D-0304: instant, one picker)
 
-/** Meet or Identify one Unknown: a recruit or a captive ticket's Stranger waits in roster.met; a relic goes to stock; a material is identified. */
+/** Meet or Identify one Unknown: a recruit or a captive ticket's Stranger waits in roster.met; a material is identified into a Material (D-0427). */
 function reveal(s: GameState, t: Ticket, ev: GameEvent[]): void {
   const ro = s.roster, star = climbStar(s.rng, t.star); // D-0304: the star climbs from the floor, never below
   ro.tickets = ro.tickets.filter(x => x.id !== t.id);
@@ -612,18 +575,12 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[]): void {
     ro.met.push(m);
     recruitRequest(s, m, false); // ui-ai.md: one reveal call per ticket
     result = `${m.name} ${starText(star)}: ${unitSummary(m)}`;
-  } else if (t.kind === 'relic') {
-    const x = newRelic(s, star, t.level, t.text);
-    ro.relics.push(x);
-    relicRequest(s, x);
-    tally(s, 'identify');
-    result = `${x.name} ${starText(star)} (${relicSummary(x)})`;
   } else {
     const g = newMaterial(s, star, t.level, t.text);
     ro.materials.push(g);
     materialRequest(s, g);
     tally(s, 'identify');
-    result = `${g.name} ${starText(star)} (${gearSummary(g)})`;
+    result = `${g.name} ${starText(star)} (${materialSummary(g)})${forgeOpen(s) ? '' : ' (forge it once a Smithy stands)'}`;
   }
   ev.push({ t: 'reveal', ticket: t.id, kind: t.kind, result, text: `${t.kind === 'recruit' || t.kind === 'captive' ? 'Met' : 'Identified'} ${t.text} → ${result}` });
 }
@@ -658,46 +615,7 @@ export const unitSummary = (m: Merc): string => {
   return `${m.thrall ? 'thrall' : 'recruit'}; ${bs || 'no ability'}; ${top.join(', ') || 'no starred skill'}; ${at}`;
 };
 export const relicSummary = (x: Relic): string =>
-  `${x.type}${x.subtype ? '/' + x.subtype : ''}, L${x.level}, Craft ${starText(x.craftsmanship)}${x.qualities.map(q => `, ${q.group}: ${q.value} ${starText(q.star)}`).join('')}`;
-export const gearSummary = (g: Gear): string => `L${g.level}${g.mods.map(x => `, +${round1(x.star * P.gear.modPerStar)} ${x.skill}`).join('')}`;
-
-// ------------------------------------------------------------ forging (quests.md "Forging at the Smithy", D-0300, D-0304)
-
-/** balance.md: forge cost = 30 × (1 + 0.15(L − 1)) × 1.3^(★ − 1) gold. */
-export function forgeCost(g: Gear): number {
-  const c = P.gear.forgeCost;
-  return Math.round(c.base * (1 + c.perLevel * (g.level - 1)) * Math.pow(c.perStar, g.star - 1));
-}
-/** Forging is legal: the Smithy built (no worker), gold ≥ 0 and ≥ the cost (loop.md checklist 16), and a free locker place. */
-export const canForge = (s: GameState, g: Gear, m: Merc): boolean =>
-  !!s.base.buildings.Smithy && s.gold >= 0 && s.gold >= forgeCost(g) && m.gear.locker.length < P.roster.lockerSize;
-
-/** D-0304: the forge rolls exactly one outcome and never destroys the piece; 5★ is the hard cap, the +½★ may pass the level cap. */
-function forge(s: GameState, g: Gear, m: Merc, ev: GameEvent[]): void {
-  const r = s.rng, o = P.gear.forgeOdds, cost = forgeCost(g);
-  s.gold -= cost;
-  const outcome = weighted(r, ['asIs', 'addMod', 'up', 'down'] as const, k => o[k]);
-  let note = 'as is';
-  if (outcome === 'addMod') {
-    const skill = pick(r, ALL_SKILLS.filter(k => !g.mods.some(x => x.skill === k)));
-    g.mods.push({ skill, star: rollStar(r, g.star, 1, levelStarCap(g.level)) });
-    note = `+1 mod: ${skill}`;
-  } else if (outcome === 'up' || outcome === 'down') {
-    const can = g.mods.filter(x => (outcome === 'up' ? x.star < 5 : x.star > 1));
-    if (can.length) {
-      const x = pick(r, can);
-      x.star = outcome === 'up' ? Math.min(5, x.star + 0.5) : Math.max(1, x.star - 0.5);
-      note = `${x.skill} ${outcome === 'up' ? '+' : '−'}½★`;
-    }
-  }
-  s.roster.materials = s.roster.materials.filter(x => x.id !== g.id);
-  g.forged = true; g.owner = m.id; // D-0304: bound to its merc, never sells
-  m.gear.locker.push(g);
-  if (!m.gear.worn) m.gear.worn = g.id;
-  tally(s, 'forge');
-  forgeRequest(s, m, g, note);
-  ev.push({ t: 'forge', unit: m.id, gear: g.id, outcome, text: `Forged ${g.name} for ${m.name} (${cost} gold): ${note}. ${gearSummary(g)}.` });
-}
+  `${x.type}, L${x.level}, Craft ${starText(x.craftsmanship)}${x.qualities.map(q => `, ${qualityText(q)}`).join('')}${(x.traits ?? []).length ? `; ${x.traits.map(traitText).join(', ')}` : ''}`;
 
 // ------------------------------------------------------------ levels and XP
 
@@ -730,7 +648,7 @@ function settleSkill(m: Merc, skill: SkillName, ev: GameEvent[]): void {
 /** D-0298: the share of XP a level takes: full below the star cap, cut for the 1st, 2nd, 3rd+ level past it. */
 const skillRate = (star: number, lv: number): number => { const cuts = P.roster.pastCapXp, past = lv - starCap(star); return past >= 0 ? cuts[Math.min(past, cuts.length - 1)]! : 1; };
 
-/** D-0405: a skill's BASE level, the permanent XP-earned level before gear, attributes and caps (training goals and teaching read this). 0 if not held. */
+/** D-0405: a skill's BASE level, the permanent XP-earned level before attributes and caps (training goals and teaching read this). 0 if not held. */
 export const baseLevel = (m: Merc, skill: SkillName): number => m.skills[skill]?.level ?? 0;
 /** D-0390: the highest level a skill can be trained to now (never above the merc's level or what Morale supports), and why. */
 export const skillCap = (m: Merc): number => skillTop(m);
@@ -792,11 +710,11 @@ export function gainSkillXp(m: Merc, skill: SkillName, amount: number, ev: GameE
 // ------------------------------------------------------------ choices and commands
 
 const unitNo = (s: GameState, m: Merc): string => (m.thrall ? `th${s.roster.thralls.indexOf(m) + 1}` : `${s.roster.mercs.indexOf(m) + 1}`);
-const KIND_VERB: Record<TicketKind, string> = { recruit: 'Meet', captive: 'Meet', relic: 'Identify', material: 'Identify' };
+const KIND_VERB: Record<TicketKind, string> = { recruit: 'Meet', captive: 'Meet', material: 'Identify' };
 
-/** Choices on the roster, merc, unknowns and reward screens (ids: lv rv hire keep pass dm forge wear scrap). */
+/** Choices on the roster, merc, unknowns, reward and forge screens (ids: lv rv hire keep pass dm; the forge's fm fty fsk fst fgo, forge.ts). */
 export function rosterChoices(s: GameState): Choice[] {
-  const out: Choice[] = [], sc = s.screen.name, ro = s.roster, plan = s.phase === 'plan';
+  const out: Choice[] = [...forgeChoices(s)], sc = s.screen.name, ro = s.roster, plan = s.phase === 'plan';
   // D-0298, D-0299: the level-up click, gated by Morale (Terror), on the board and the Roster (and the merc card below)
   if (plan && (sc === 'board' || sc === 'roster')) {
     for (const m of allUnits(s)) if (canLevelUp(m)) out.push({ id: `lv${unitNo(s, m)}`, label: `Level up ${m.name} to ${m.level + 1}`, group: 'level', cmd: { t: 'levelUp', unit: m.id } });
@@ -805,17 +723,11 @@ export function rosterChoices(s: GameState): Choice[] {
     const m = findUnit(s, s.screen.id ?? '');
     if (m) {
       if (canLevelUp(m)) out.push({ id: 'lv', label: `Level up to ${m.level + 1}`, group: 'level', cmd: { t: 'levelUp', unit: m.id } });
-      m.gear.locker.forEach(g => { // ids from the piece's own id: chains never slide (E-0039 playtest r4)
-        if (g.id === m.gear.worn) return;
-        out.push({ id: `wear${idNum(g.id)}`, label: `Wear ${g.name} (${gearSummary(g)})`, group: 'gear', cmd: { t: 'wear', unit: m.id, gear: g.id } });
-        out.push({ id: `scrap${idNum(g.id)}`, label: `Scrap the spare ${g.name}`, group: 'gear', cmd: { t: 'scrap', unit: m.id, gear: g.id } });
-      });
-      ro.materials.forEach(g => {
-        if (canForge(s, g, m)) out.push({ id: `forge${idNum(g.id)}`, label: `Forge ${g.name} ${starText(g.star)} (${gearSummary(g)}) onto ${m.name} (${forgeCost(g)} gold)`, group: 'gear', cmd: { t: 'forge', material: g.id, unit: m.id }, preview: { cost: forgeCost(g), odds: P.gear.forgeOdds } });
-      });
       out.push({ id: 'dm', label: `Dismiss ${m.name} for good`, group: 'dismiss', cmd: { t: 'dismiss', unit: m.id } });
     }
   }
+  // D-0427: the forge opens from the Smithy's card (and from the base)
+  if (plan && sc === 'building' && s.screen.id === 'Smithy' && forgeOpen(s)) out.push({ id: 'forge', label: `Open the forge (${ro.materials.length} Material${ro.materials.length === 1 ? '' : 's'} to forge)`, group: 'open', cmd: { t: 'open', screen: 'forge' } });
   // D-0304: reveals and the hire / keep / pass that follow, on the Unknowns screen and on the Reward screen
   if ((plan && sc === 'unknowns') || (s.phase === 'reward' && sc === 'reward')) {
     // ids from the thing's own id, not its place: a chain (keep, then sell) must not slide onto the next item (E-0039 playtest r4)
@@ -869,30 +781,12 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       ev.push({ t: 'pass', unit: m.id, text: `${m.name} goes on their way.` });
       return;
     }
-    case 'forge': {
-      const m = findUnit(s, cmd.unit), g = ro.materials.find(x => x.id === cmd.material);
-      if (!m || !g || !canForge(s, g, m)) return err(ev, 'Cannot forge that now.');
-      return forge(s, g, m, ev);
-    }
-    case 'wear': {
-      const m = findUnit(s, cmd.unit);
-      if (!m || !m.gear.locker.some(g => g.id === cmd.gear)) return err(ev, 'No such kit.');
-      m.gear.worn = cmd.gear;
-      ev.push({ t: 'info', text: `${m.name} now wears ${m.gear.locker.find(g => g.id === cmd.gear)!.name}.` });
-      return;
-    }
-    case 'scrap': {
-      const m = findUnit(s, cmd.unit);
-      if (!m || m.gear.worn === cmd.gear || !m.gear.locker.some(g => g.id === cmd.gear)) return err(ev, 'No such spare kit.');
-      m.gear.locker = m.gear.locker.filter(g => g.id !== cmd.gear);
-      ev.push({ t: 'info', text: `${m.name} scraps a spare kit.` });
-      return;
-    }
+    case 'forgeDraft': case 'forge': return applyForgeCommand(s, cmd, ev);
     default: err(ev, `roster: unknown command`);
   }
 }
 
-/** A unit leaves for good (death or dismissal, D-0291): out of its Job, room and the plan's squad; its forged gear goes with it. */
+/** A unit leaves for good (death or dismissal, D-0291): out of its Job, room and the plan's squad. */
 function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismissed', ev: GameEvent[]): void {
   const ro = s.roster, m = findUnit(s, id);
   if (!m) return;
@@ -1002,5 +896,5 @@ export function killMerc(s: GameState, id: string, ev: GameEvent[]): void {
   removeUnit(s, id, 'injury', ev);
 }
 
-/** Start of a new week (step 8): XP, injuries and gear carry; HP is full at the working level, which follows this week's Morale (D-0390). */
+/** Start of a new week (step 8): XP and injuries carry; HP is full at the working level, which follows this week's Morale (D-0390). */
 export function newWeekRoster(s: GameState): void { for (const m of allUnits(s)) m.hp = maxHp(m); }

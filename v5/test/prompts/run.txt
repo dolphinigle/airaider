@@ -12,11 +12,11 @@ Combat, bandit captain: before Lior: I'll get his attention. / win Isolde: You a
 Crafting, jammed winch: before actor: Give me a moment with this winch. / pass actor: There, try it now. / Umber: You make that look easy. / fail actor: The teeth are stripped. / Lior: We'll find another way in.
 
 === user
-Quest: Clear the border fort. Humanoid foes gather near the border fort.
-Place: the border fort. Foes: humanoid foes: bandits, raiders, cultists.
-Participating mercs: [{"id":"m1","name":"Lark Northway","persona":"","speech":"","speechExamples":[],"traits":["Brave"]}]
-n2: Athletics obstacle; failure costs reward and the quest continues.
-n3: final fight with Warlord.
+Quest: Hunt in the sunken chapel. Construct foes gather near the sunken chapel.
+Place: the sunken chapel. Foes: constructs: golems and clockwork.
+Participating mercs: [{"id":"m1","name":"Ines Ashford","persona":"","speech":"","speechExamples":[],"traits":["Lazy","Chaste"]}]
+n2: Mining obstacle; failure costs reward and the quest continues.
+n3: final fight with Forge Golem.
 
 === schema
 {

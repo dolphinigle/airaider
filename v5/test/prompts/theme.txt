@@ -7,8 +7,8 @@ The player's theme: "a moonlit grove tended by woodcutters".
 
 title: what a Laborer here is called under this theme, one to three words naming the worker, fitting the theme.
 flavor: the building card's text, one short sentence on how the place looks under this theme.
-traits: the worker traits that suit this place best, none, one or two, from: Stubborn, Lustful, Diligent, Fat, Depressive.
-style: the look a relic here should have, from: Medieval, Japanese, Rustic.
+traits: the worker traits that suit this place best, none, one or two, from: Calm, Cruel, Nimble, Quiet, Clever.
+style: the look a relic here should have, from: Rustic, Japanese, Ancient.
 
 === schema
 {
@@ -32,11 +32,11 @@ style: the look a relic here should have, from: Medieval, Japanese, Rustic.
    "items": {
     "type": "string",
     "enum": [
-     "Stubborn",
-     "Lustful",
-     "Diligent",
-     "Fat",
-     "Depressive"
+     "Calm",
+     "Cruel",
+     "Nimble",
+     "Quiet",
+     "Clever"
     ]
    },
    "minItems": 0,
@@ -45,9 +45,9 @@ style: the look a relic here should have, from: Medieval, Japanese, Rustic.
   "style": {
    "type": "string",
    "enum": [
-    "Medieval",
+    "Rustic",
     "Japanese",
-    "Rustic"
+    "Ancient"
    ]
   }
  }

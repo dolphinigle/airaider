@@ -2,11 +2,12 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A mercenary's new outfit (their whole set of clothes and gear), just forged from Wolfhide Leather, for an elf woman, once a farmer, who fights with a beast at their side.
-The forge woke a new knack in it: Cooking (food).
+A relic just forged from Physical ore chunk: a tool, a fine thing that sits in a room or a building and helps the people near it.
+It carries physical power, help with Mining (digging and rock).
+It came out sturdy.
 
-name: the outfit's title on the merc's card, two to four words, as "Patched Scout Kit"; it can nod to the material, the weapon or the owner.
-line: the flavor text under the title, one short sentence on how it looks or feels, plain and a little wry.
+name: what the stock list calls it, two to four plain words naming it as a tool, with its look.
+line: the flavor text under the name, one short sentence on how it looks or feels, plain and a little wry.
 
 === schema
 {

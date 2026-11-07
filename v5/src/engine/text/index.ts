@@ -7,7 +7,7 @@ import { hash, hashPick } from '../util';
 
 export {
   abilitiesRequest, weakRequest, aiLine, aiRequests, applyAiText, auditAi, checkReply, forgeRequest, line, materialRequest, modLabel, NAME, plainEffect, pruneAi,
-  questDeal, questRequest, recruitRequest, reportRequest, relicDeal, relicRequest, runRequest, starWord, styleDeal, themeRequest,
+  questDeal, questRequest, recruitRequest, reportRequest, runRequest, starWord, styleDeal, themeRequest,
 } from './ai';
 export { ATOMS, INITIALS, STUFF, hashDeal } from './atoms';
 
@@ -55,7 +55,7 @@ export function questFoes(s: GameState, q: Pick<Quest, 'id' | 'family'>): { foeN
 }
 
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
-const KIND_WORD: Record<Ticket['kind'], string> = { recruit: 'Stranger (recruit)', captive: 'Stranger (captive)', relic: 'Unidentified relic', material: 'Unidentified material' };
+const KIND_WORD: Record<Ticket['kind'], string> = { recruit: 'Stranger (recruit)', captive: 'Stranger (captive)', material: 'Unidentified material' };
 // D-0304: the reveal never contradicts the line, so a Stranger is a person and an Unidentified item a thing
 const PEOPLE = ['a scarred deserter', 'a quiet wanderer', 'a sharp-eyed drifter', 'a sullen brute'];
 const THINGS = ['a worn trinket', 'a strange bundle', 'a dented crate', 'a tarnished heirloom'];
@@ -81,14 +81,19 @@ export function backstoryLine(s: GameState, id: string, background: string, race
 }
 
 const RELIC_ADJ = ['Old', 'Worn', 'Fine', 'Carved', 'Gilded', 'Plain', 'Painted', 'Heavy'];
-/** A relic's fallback name from its Style (if any), subtype and Type (D-0299). */
-export function relicName(s: GameState, id: string, type: string, subtype: string | null, style: string | null): string {
-  return `${style ?? hashPick(`${s.seed}:${id}:a`, RELIC_ADJ)} ${subtype ?? type}`;
+/** D-0427 (E-0103 mock): a few plain nouns per Type for a forged relic's fallback name. */
+const RELIC_NOUN: Record<string, string[]> = {
+  Furniture: ['Chair', 'Table', 'Bed', 'Lamp'], Decor: ['Tapestry', 'Statue', 'Vase'], Tool: ['Pick', 'Hammer', 'Awl', 'Scythe'],
+  Literature: ['Codex', 'Scroll', 'Map'], Baubles: ['Charm', 'Brooch', 'Curio'], Restraint: ['Chains', 'Cage', 'Collar'],
+  Equipment: ['Cuirass', 'Blade', 'Cloak', 'Shield'], Provision: ['Feast', 'Elixir', 'Salve', 'Stew'],
+};
+/** A forged relic's fallback name (D-0427): its Style (else Element, else a plain adjective) and a noun of its Type. */
+export function relicName(s: GameState, id: string, type: string, lead: string | null): string {
+  return `${lead ?? hashPick(`${s.seed}:${id}:a`, RELIC_ADJ)} ${hashPick(`${s.seed}:${id}:n`, RELIC_NOUN[type] ?? [type])}`;
 }
 
-const KIT_ADJ = ['Worn', 'Patched', 'Sturdy', 'Fine', 'Masterwork', 'Storied'];
-const KIT_NOUN = ['Mercenary Outfit', 'Traveler\'s Gear', 'Scout Kit', 'Field Harness', 'Guard Uniform', 'Hunter\'s Garb'];
-/** A material's (kit's) fallback name: the whole outfit, its adjective from the star (D-0304). */
-export function gearName(s: GameState, id: string, star: number): string {
-  return `${KIT_ADJ[Math.min(KIT_ADJ.length - 1, Math.floor(star) - 1)]} ${hashPick(`${s.seed}:${id}:k`, KIT_NOUN)}`;
+const MATERIAL_NOUN = ['ironbark slab', 'bone lot', 'silk bolt', 'clay crate', 'glass shards', 'salvage hoard', 'reed bundle', 'ore chunk'];
+/** A Material's fallback name (D-0427, E-0103 mock): its lead found quality's value and a stuff noun ("Tribal ironbark slab"). */
+export function materialName(s: GameState, id: string, lead: string): string {
+  return `${lead} ${hashPick(`${s.seed}:${id}:k`, MATERIAL_NOUN)}`;
 }

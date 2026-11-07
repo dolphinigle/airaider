@@ -52,7 +52,6 @@ function plain(m: Merc, skills: Record<string, number> = {}): Merc {
   m.traits = m.traits.filter(t => t.kind === 'race' || t.kind === 'gender');
   m.traits = m.traits.map(t => (t.kind === 'race' ? { ...t, name: 'human' } : t));
   for (const a of Object.keys(m.attrs) as (keyof Merc['attrs'])[]) m.attrs[a] = 10;
-  m.gear = { worn: null, locker: [] };
   for (const [k, lv] of Object.entries(skills)) (m.skills as Record<string, unknown>)[k] = { star: 3, level: lv, xp: 0 };
   m.level = Math.max(m.level, ...Object.values(skills));
   m.moraleLevel = 20;
@@ -62,7 +61,7 @@ function plain(m: Merc, skills: Record<string, number> = {}): Merc {
 const research = (s: GameState, b: string): void => { run(s, { t: 'research', building: b }); };
 const build = (s: GameState, b: string): void => { if (!s.base.research.includes(b)) research(s, b); run(s, { t: 'build', building: b }); };
 const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => ({
-  id, name: `Relic ${id}`, type: 'Decor', subtype: 'Statue', star, level: 1, craftsmanship: star, qualities: [], slot: null, text: '', ...extra,
+  id, name: `Relic ${id}`, type: 'Decor', star, level: 1, craftsmanship: star, qualities: [], traits: [], slot: null, text: '', ...extra,
 });
 
 describe('buildings and the card (base.md B1–B8, B33)', () => {
