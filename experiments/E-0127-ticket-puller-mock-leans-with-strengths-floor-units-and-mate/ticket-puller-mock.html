@@ -47,6 +47,7 @@
   --pB: #3a2c10; --pI: #f2d08a; --pE: #c4973a;
   --mB: #262046; --mI: #cdc3f7; --mE: #8a7be0;
   --hitI: #8fe0a9; --missI: #ff9d92;
+  --accent: #9cc7ea; --muted: #bcb5cc; --line: #433d52;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -72,7 +73,7 @@ button:focus-visible, input:focus-visible, summary:focus-visible, .tk:focus-visi
 .mb[aria-pressed="true"] { background: var(--mock-ink); color: var(--mock); border-color: var(--mock-ink); }
 .ctl { display: inline-flex; gap: 6px; align-items: center; flex-wrap: wrap; }
 .ctl input[type=range] { width: 130px; accent-color: #9cc7ea; }
-.ctl input[type=number] { width: 92px; background: var(--mock-btn); border: 1px solid var(--mock-edge); border-radius: 6px; padding: 4px 6px; color: var(--mock-ink); }
+.ctl input[type=number] { width: 13ch; background: var(--mock-btn); border: 1px solid var(--mock-edge); border-radius: 6px; padding: 4px 6px; color: var(--mock-ink); }
 .tierlbl { font-weight: 700; min-width: 11ch; }
 .principle { background: var(--brass-soft); color: var(--ink); border-bottom: 1px solid var(--line); padding-block: 7px; font-size: .92rem; }
 .principle b { color: var(--brass); }
@@ -108,7 +109,7 @@ main { padding-block: 14px 40px; display: grid; gap: 16px; }
 .chip.P { background: var(--pB); color: var(--pI); border-color: var(--pE); }
 .chip.M { background: var(--mB); color: var(--mI); border-color: var(--mE); border-style: dashed; }
 .chip.base { background: var(--brass-soft); color: var(--ink); border-color: var(--brass); }
-.chip.miss { text-decoration: line-through; text-decoration-thickness: 2px; opacity: .78; }
+.chip.miss { text-decoration: line-through; text-decoration-thickness: 2px; text-decoration-color: var(--missI); }
 .chip .mk { font-weight: 800; }
 .chip.hitc .mk { color: var(--hitI); }
 .chip.miss .mk { color: var(--missI); text-decoration: none; }
@@ -136,7 +137,7 @@ textarea.copy { width: 100%; min-height: 120px; font-family: ui-monospace, Menlo
 .simtab { border-collapse: collapse; font-size: .88rem; min-width: 280px; }
 .simtab td, .simtab th { padding: 4px 10px 4px 0; border-bottom: 1px solid var(--line); text-align: left; }
 .simtab td.n { text-align: right; font-variant-numeric: tabular-nums; }
-.simwrap { display: flex; flex-wrap: wrap; gap: 18px; overflow-x: auto; }
+.simwrap { display: flex; flex-wrap: wrap; gap: 18px; overflow-x: auto; align-items: flex-start; }
 footer { font-size: .82rem; color: var(--muted); }
 footer ul { margin: 6px 0 0; padding-left: 18px; }
 footer li { margin: 2px 0; }
@@ -172,7 +173,7 @@ footer li { margin: 2px 0; }
 .gmeta { font-size: .8rem; color: var(--cmuted); }
 .gsk { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; font-size: .82rem; }
 .gsk li { display: flex; gap: 6px; align-items: baseline; }
-.gsk b { min-width: 3.1ch; display: inline-block; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.gsk b { min-width: 2.7em; display: inline-block; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .gsk .fl { white-space: nowrap; font-size: .68rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--pI); border: 1px solid var(--pE); border-radius: 4px; padding: 0 4px; }
 .gtr { font-size: .78rem; color: var(--cmuted); }
 .divl { border-top: 1px solid var(--cline); }
@@ -624,7 +625,7 @@ function compactChips(t, lr) {
   return t.leans.map((l, k) => chip(l, lr ? { res: lr[k] } : {})).join('');
 }
 function backHTML(t) {
-  return '<div class="face back"><div class="trow"><span class="tno">#' + t.no + '</span><span class="tlab">' + kindName(t.kind) + '</span></div>' +
+  return '<div class="face back"><div class="trow"><span class="tno">Ticket #' + t.no + '</span><span class="tlab">' + kindName(t.kind) + '</span></div>' +
     '<div class="trow"><span class="tlab">Pulled from</span><span class="tstar2">' + ticketStarLabel(t) + '</span></div>' +
     '<div class="chips">' + compactChips(t) + '</div><div class="tap">Tap to flip</div></div>';
 }
@@ -642,7 +643,7 @@ function frontHTML(t, r) {
       '<ul class="gsk">' + shown.map(s => '<li><b>' + fs(s.star) + '</b>' + (s.battle ? '⚔️ ' : '') + esc(s.name) + (s.lean ? ' <span class="fl">lean</span>' : '') + '</li>').join('') + (r.skills.length > 5 ? '<li class="gtr">+' + (r.skills.length - 5) + ' more</li>' : '') + '</ul>' +
       '<div class="gtr">' + (r.traits.length ? 'Traits: ' + esc(r.traits.map(x => x.name).join(', ')) : 'No body traits') + '</div>';
   }
-  return '<div class="face front"><div class="trow"><span class="tno">#' + t.no + '</span><span class="tlab">' + ticketStarLabel(t) + '</span></div>' +
+  return '<div class="face front"><div class="trow"><span class="tno">From ticket #' + t.no + '</span><span class="tlab">' + kindName(t.kind) + ' · ' + ticketStarLabel(t) + '</span></div>' +
     '<div class="tlab">Ticket promised</div><div class="chips">' + compactChips(t, r.lr) + '</div><div class="divl"></div><div class="tlab">You got</div>' + got + '</div>';
 }
 function clearTimers() { S.timers.forEach(clearTimeout); S.timers = []; }
@@ -778,6 +779,7 @@ function carDone() {
     '<div class="rate"><span class="ratelbl">That felt:</span><button class="sbtn" data-rate="good" aria-pressed="false">Good</button><button class="sbtn" data-rate="meh" aria-pressed="false">Meh</button><button class="sbtn" data-rate="bad" aria-pressed="false">Bad</button></div>' +
     '<div class="actions"><button class="sbtn" id="carAgain">Careful reveal again</button><button class="sbtn pri" id="carBack">Back to board</button></div>';
   $('csum').hidden = false;
+  S.timers.push(setTimeout(() => $('csum').scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'nearest' }), 250));
   renderLog();
 }
 function closeCar() { clearTimers(); $('carOv').hidden = true; document.body.style.overflow = ''; S.car = null; renderBoard(); }
