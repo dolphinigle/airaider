@@ -284,11 +284,15 @@ export interface RationView { need: string; goods: string[]; stock: number; chan
  * D-0451, D-0452: the five basic rations, the text UI's and the GUI's resource view: each basic need's consumed tab goods
  * (base's rationItems: its ration good before the building, the served goods after), their stock now, the expected change this
  * week (previewWeek: made less used; quest rewards unknown; `expected` null: none) and, while falling, about how many weeks the stock lasts.
+ * Medicine reads what decides healing (D-0451, medicineOut): its drawn goods and every other Medicine good in stock or moving this
+ * week, so the row is OUT exactly when the wounded would stay wounded.
  */
 export function rationView(s: GameState, expected: WeekPreview | null = previewWeek(s)): RationView[] {
   const net = new Map((expected?.goods ?? []).map(g => [g.good, g.net])); // null: the stock alone (outside planning)
   return BASIC_NEEDS.map(need => {
-    const goods = [...new Set(rationItems(s, need).flatMap(i => i.goods))].filter(isConsumed);
+    const drawn = [...new Set(rationItems(s, need).flatMap(i => i.goods))].filter(isConsumed);
+    const goods = need !== 'Medicine' ? drawn
+      : [...new Set([...drawn, ...MEDICINE_GOODS.filter(g => (s.stock[g] ?? 0) > 1e-9 || Math.abs(net.get(g) ?? 0) > 1e-9)])];
     const stock = goods.reduce((a, g) => a + (s.stock[g] ?? 0), 0), change = goods.reduce((a, g) => a + (net.get(g) ?? 0), 0);
     const weeks = lastsWeeks(stock, change);
     return { need, goods, stock, change, weeks, low: isLow(stock, weeks) };

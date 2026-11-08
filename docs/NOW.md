@@ -78,6 +78,8 @@ No crash, no STUCK, no error event, no NaN, no negative stock; nobody left over 
 - Contracts (D-0418): the Market sells goods on the tier frame (1 / 2 / 4 / 8 WP) while 40 of 71 goods compute higher; a Supply is priced on the frame (1.5 x, under the Market's 2 x). Keep, or reprice the Market on computed values (high-tier goods dearer)?
 - Contracts (D-0418): the Broker is Negotiation, which the Market's Trader also uses (1 to 4 holders in 16), so the office often stands without a Broker. Keep, or give the Broker another skill?
 - Prestige ladder (D-0443): the prizes are a relic, a captive and a recruit, no Material (after D-0366). Should a late Material prize return?
+- Rations clock (D-0452 item 2, T2 review, E-0125): before the Laundry (Clothing) and the Bathhouse (Hygiene) an empty ration costs nothing (no Morale before the building, D-0450, D-0456 item 1; only Food and Drink make a merc leave; only Medicine stops healing), so the linen and the bath wood are a clock with no alarm: the auto-player lets linen run out 9 to 41 of 60 weeks per seed and loses nothing (D-0459). Should an empty Clothing or Hygiene ration cost something before its building (for example a small Morale malus, as Food's at zero), or is the clock meant to bite only Food, Drink and Medicine?
+- Medicine shortage (D-0451, balancer's open in balance.md): the ledger's Medicine items include Splints (planks) and Surgery (iron tools), and medicineOut counts every Medicine good, so once a Workshop makes planks the shortage almost never fires (bench no-medicine weeks read low for that reason). Count only the healing goods (herbs, bandages, salve, potion, medicines), or keep the ledger's list?
 
 ## Also in flight
 

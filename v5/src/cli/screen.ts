@@ -23,6 +23,7 @@ export function header(s: GameState): string {
 
 /**
  * D-0451, D-0452: the five basic rations (the GUI's resource panel, text parity): each need's stock of the goods its ration draws
+ * (Medicine: every Medicine good in stock, any of which heals; rationView)
  * and, while planning, the change this week expects (previewWeek) and about how many weeks it lasts.
  */
 function rationLine(s: GameState): string {

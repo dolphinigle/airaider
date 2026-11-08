@@ -154,7 +154,7 @@ export function ResourcePanel({ s }: { s: GameState }) {
         <div className="rp-body" onClick={toggle}>
           <div className="rp-rows">
             {rations.map(r => (
-              <div key={r.need} className={`rp-row${r.low ? ' low' : ''}`} data-testid={`ration-${r.need}`} title={`${r.need}: ${r.goods.join(', ') || 'none'} · each merc draws a ration a week (D-0451)${r.low ? ' · running out' : ''}`}>
+              <div key={r.need} className={`rp-row${r.low ? ' low' : ''}`} data-testid={`ration-${r.need}`} title={`${r.need}: ${r.goods.join(', ') || 'none'} · each merc draws a ration a week (D-0451)${r.need === 'Medicine' ? ' · any Medicine good in stock heals the wounded' : ''}${r.low ? ' · running out' : ''}`}>
                 <span className="rp-name">{goodIcon(r.goods[0] ?? '')} {label(r.need, r.goods)}</span>
                 <b className="rp-n">{r1(r.stock)}</b>{change(r.change, r.weeks, r.low, r.stock)}
               </div>
