@@ -30,10 +30,12 @@ Designer, verbatim (2026-11-08, in order):
 
 > as the game progress it just naturally gives more higher rarity ticket so it resolves iself
 
+> yea unit star is just best skill star -- as principle, unit star is for "display/flavor purpose only"
+
 Claude's reading (PROPOSED; every number is a placeholder for the balancer, D-0321):
 
 1. **Skill stars roll on their own, with one fixed curve.** Each starred-skill slot's star comes from the existing 1½★ to 5★ weights at the lowest tilt (q = 0.4), no longer tilted by the unit's star and not tilted by anything else. Progression comes from the tickets, not from the curve: as the game progresses the board, Inn and Market naturally give higher-star tickets more often (quests.md Board star roll, Inn rows), and each ticket's star is a guarantee (item 3). With no guarantee, about 20% of units hold a 3★+ skill, 3% a 4★+, 0.3% a 5★ (Claude's calculation from the D-0345 slot counts), so a good unit is possible at the start but rare, never the norm.
-2. **The unit's star is a readout: its best skill star.** It is never an input. Art, price, the sell value and the ability mod count read the actual skill's star (a battle skill's mod count reads that skill's star).
+2. **The unit's star is the best skill star, for display and flavor only** (designer: "yea unit star is just best skill star -- as principle, unit star is for 'display/flavor purpose only'"). No rule reads it as an input. Mechanics read the skills themselves: the ability mod count reads the battle skill's own star, the sell value and recruit price are built from the unit's skill stars (the balancer's formula, replacing the one star price), art keys on the highest-star skill (as today), the skill caps read each skill's star. The star shows on the card, in lists and on the reveal, and in the art and words.
 3. **The ticket star is a guarantee by truncation, not by raising.** A ticket of star S picks one of the unit's rolled skill-star slots at random and rolls that slot only among stars of at least S: the odds below S are removed and the rest are renormalized (the designer's example: a slot with 4★ 5% and 5★ 0.5% becomes about 90% 4★ and 10% 5★). The other slots roll normally, so a lucky roll may also exceed S elsewhere. The skill that gets the guaranteed star is whichever the existing pick steps hand that slot to (the engine hands rolled stars to the picks at random, mercs.md Skills item 6). Nothing is ever lifted after the fact, so the guaranteed slot keeps the natural tail above S (a raise would pin it at exactly S). At the fixed curve (q = 0.4) a 4★ ticket's slot rolls 4★ 64%, 4½★ 26%, 5★ 10% (Claude's calculation). The reveal's pull ladder (quests.md) climbs S as before.
 4. **Realizing the potential stays the hard part.** A star only sets how high a skill's level can climb (4 levels a star plus 1, mercs.md); recruits join at Lv 1 with levels earned by XP, Morale and time, so a veteran with levels beats a fresh high-star recruit for a long time. The balancer must hold that line: weeks to reach half a star's cap are measured, and the tilt rises slowly (BT).
 5. **Units are not replaced.** The lever is Skill Star-up (D-0308, listed later): raise a skill's star on a unit worth keeping. Relics and the Material ticket system stay as they are (replacing relics is fine, designer). Whether Skill Star-up is built now, and its price, are open below.
@@ -52,6 +54,5 @@ Claude's reading (PROPOSED; every number is a placeholder for the balancer, D-03
 
 ## Not decided (open holes)
 
-- Is the unit's star the best skill star (Claude's lean) or something else?
 - Skill Star-up: built now or later, its price (gold and goods, not Prestige, each step dearer), and whether it can lift any skill.
 - How fast higher-star tickets become common over the game (the board and Inn star odds, the balancer), and the price of a ticket once the star is a guarantee.
