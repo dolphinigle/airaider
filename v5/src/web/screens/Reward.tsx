@@ -2,7 +2,7 @@
 // home (gold paid, goods, Unknowns), skill XP from use; the player may meet a Stranger now (the engine lists reveal / hire / keep / pass here).
 
 import type { GameState, Merc } from '../../engine/types';
-import { canLevelUp, freePens, freeRooms, housingFull, maxHp, penCap, pensFull, rareDrops, wage, unitStar, abilityText, attrsText } from '../../engine/index';
+import { canLevelUp, freePens, freeRooms, housingFull, maxHp, penCap, pensFull, rareDrops, ticketNo, wage, unitStar, abilityText, attrsText } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
@@ -90,7 +90,7 @@ export function Reward({ s, cs, send }: ScreenProps) {
           {reveals.filter(c => c.id !== 'rvall').map(c => {
             const t = s.roster.tickets.find(x => x.id === (c.cmd as { ticket: string }).ticket);
             const btn = <ChoiceBtn c={c} send={send} kind="small">{t?.kind === 'material' ? 'Identify' : 'Meet'}</ChoiceBtn>;
-            return t ? <TicketLine key={c.id} t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} after={btn} /> : <div key={c.id} className="row">{btn}</div>;
+            return t ? <TicketLine key={c.id} t={t} no={ticketNo(s, t.id)} kindIcon={KIND_ICON[t.kind] ?? '❔'} after={btn} /> : <div key={c.id} className="row">{btn}</div>;
           })}
           {s.roster.met.some(m => !m.captive) && freeRooms(s) <= 0 && <p className="warnline">{housingFull(s, 'room')}</p>}
           {s.roster.met.some(m => m.captive) && freePens(s) <= 0 && <p className="warnline">{pensFull(s)}</p>}

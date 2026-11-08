@@ -862,7 +862,7 @@ export function rosterChoices(s: GameState): Choice[] {
   // D-0304: reveals and the hire / keep / pass that follow, on the Unknowns screen and on the Reward screen
   if ((plan && sc === 'unknowns') || (s.phase === 'reward' && sc === 'reward')) {
     // ids from the thing's own id, not its place: a chain (keep, then sell) must not slide onto the next item (E-0039 playtest r4)
-    ro.tickets.forEach(t => out.push({ id: `rv${idNum(t.id)}`, label: `${KIND_VERB[t.kind]}: ${ticketShown(t)}`, group: 'reveal', cmd: { t: 'reveal', ticket: t.id }, preview: { kind: t.kind, star: t.star, level: t.level, leans: t.leans.length } }));
+    ro.tickets.forEach((t, i) => out.push({ id: `rv${idNum(t.id)}`, label: `${KIND_VERB[t.kind]}: #${i + 1} ${ticketShown(t)}`, group: 'reveal', cmd: { t: 'reveal', ticket: t.id }, preview: { kind: t.kind, star: t.star, level: t.level, leans: t.leans.length } }));
     if (ro.tickets.length > 1) out.push({ id: 'rvall', label: `Meet and identify all ${ro.tickets.length} Unknowns`, group: 'reveal', cmd: { t: 'reveal', ticket: 'all' } });
     ro.met.forEach(m => {
       const who = `${m.name} ${starText(unitStar(m))} (${unitSummary(m)})`, n = idNum(m.id);
@@ -878,7 +878,7 @@ export function rosterChoices(s: GameState): Choice[] {
     const t = ro.tickets[0]!;
     out.push(ro.tickets.length > 1
       ? { id: 'rvall', label: `Meet and identify all ${ro.tickets.length} Unknowns`, group: 'reveal', cmd: { t: 'reveal', ticket: 'all' } }
-      : { id: `rv${idNum(t.id)}`, label: `${KIND_VERB[t.kind]}: ${ticketShown(t)}`, group: 'reveal', cmd: { t: 'reveal', ticket: t.id }, preview: { kind: t.kind, star: t.star, level: t.level, leans: t.leans.length } });
+      : { id: `rv${idNum(t.id)}`, label: `${KIND_VERB[t.kind]}: #1 ${ticketShown(t)}`, group: 'reveal', cmd: { t: 'reveal', ticket: t.id }, preview: { kind: t.kind, star: t.star, level: t.level, leans: t.leans.length } });
   }
   return out;
 }

@@ -29,7 +29,7 @@ export {
   STRENGTHS, STRENGTH_WORD, curveText, firstType, leanChance, leanName, leanResultText, leanResultsText, leanText, leansText, plainTicketValue, skillLean, skillLeans, starCurve, ticketShown,
   // X2 (E-0127): the icon registry's lean reads (data/icons.ts holds the glyphs), tooltips, the flavor line; the pull result and careful reveal (roster/pull.ts)
   leanChipText, leanGroupLabel, leanIcon, leanLabel, leanShape, leanTip, strengthText, ticketFlavor,
-  cardLines, pullCards, pullKindName, pullMetNote, pullOrRevealText, pullOrder, pullRarity, pullSummary, pullText, revealSteps, revealText, summaryLine, ticketStarText, unitIcons,
+  cardLines, pullCards, pullKindName, pullMetNote, pullOrRevealText, pullOrder, pullRarity, pullSummary, pullText, revealSteps, revealText, summaryLine, ticketNo, ticketStarText, traitsText, unitIcons, whoText,
   typeCost, typeCostText, typeLean, typeLeans, unitStar, unitTicketStar, unitWorth,
   ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
 } from './roster';

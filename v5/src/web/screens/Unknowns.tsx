@@ -49,11 +49,11 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
       {ro.tickets.length ? (
         <div className="scroll"><table className="tbl">
           <thead><tr><th>Unknown</th><th>Kind</th><th>Lv</th><th>From</th><th>Value</th><th /></tr></thead>
-          <tbody>{ro.tickets.map(t => {
+          <tbody>{ro.tickets.map((t, i) => {
             const rv = findChoice(cs, 'reveal', c => c.ticket === t.id), sell = sellOf(t.id);
             return (
               <tr key={t.id}>
-                <td><TicketLine t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} after={rareTicket(t) && <span className="chip rare" title="A rare find (D-0426)"> ✨ rare</span>} /></td>
+                <td><TicketLine t={t} no={i + 1} kindIcon={KIND_ICON[t.kind] ?? '❔'} after={rareTicket(t) && <span className="chip rare" title="A rare find (D-0426)"> ✨ rare</span>} /></td>
                 <td>{KIND_WORD[t.kind]}</td>
                 <td className="num">{t.level}</td>
                 <td className="note">{cap(t.from)}, wk {t.week}</td>

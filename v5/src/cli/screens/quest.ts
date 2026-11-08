@@ -88,6 +88,8 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     // X2 (D-0473 item 6), as the GUI's Market box: the Unknowns that wait (rvall / rv opens the pull) and the met Strangers, who wait on Unknowns
     const tickets = s.roster.tickets.length, met = s.roster.met.length;
     if (tickets || met) out.push([tickets ? `${tickets} Unknown${tickets === 1 ? '' : 's'} waiting (bought here, brought home, from the Inn)` : '', met ? `${met} Stranger${met === 1 ? '' : 's'} met, waiting on Unknowns (back, then unknowns): hire, keep in a pen, or let go` : ''].filter(Boolean).join(' · '));
+    // X2 review (E-0127): each waiting Unknown with its place number, the pull cards' "Ticket #n"
+    out.push(...s.roster.tickets.map((t, i) => `    #${i + 1} ${ticketShown(t)} · Lv ${t.level}`));
     return out;
   },
 };

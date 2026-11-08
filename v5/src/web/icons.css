@@ -59,6 +59,7 @@
 .hs > span { position: absolute; top: 0; bottom: 0; left: 0; width: 50%; overflow: hidden; }
 /* a ticket in a list */
 .tline { display: grid; gap: 4px; min-width: 0; }
+.tnum { font-weight: 800; font-variant-numeric: tabular-nums; }
 .tflav { font-family: Georgia, serif; font-style: italic; font-size: .86rem; color: var(--muted); border-left: 3px solid var(--line); padding-left: 8px; margin: 0; }
 /* tooltip */
 #tip { position: fixed; left: 0; top: 0; z-index: 300; max-width: min(280px, calc(100vw - 16px)); background: #0f0d14; color: #fff; border: 1px solid #6a6283; border-radius: 7px; padding: 6px 9px; font-size: .82rem; line-height: 1.35; pointer-events: none; box-shadow: 0 4px 14px rgba(0, 0, 0, .35); }

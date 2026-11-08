@@ -11,6 +11,7 @@ import { starText } from '../text';
 import { materialSummary } from './forge';
 import { leanResultsText, leansText } from './tickets';
 import { relicSummary, unitSummary } from './index';
+import { whoText } from './pull';
 
 const WORD: Record<FindKind, string> = { recruit: 'recruit', captive: 'captive', material: 'Material', relic: 'relic' };
 /** A star as a number for a headline and a rung's prize ("4★", "3½★"; the screens' ★★★★ rows stay for lists). */
@@ -51,11 +52,11 @@ export function findView(s: GameState, f: { kind: FindKind; ref: string }): Find
   const ro = s.roster;
   const t = ro.tickets.find(x => x.id === f.ref);
   // D-0466: a unit ticket's star is computed from its leans; a Material's is inherent and the reveal can climb it
-  if (t) return { name: t.text, lines: [`Lv ${t.level}, ${t.kind === 'material' ? `base star ${starText(t.star)} (the reveal climbs from it, never below)` : `star ${starText(t.star)} from its leans`}`, `Leans: ${leansText(t.leans)}`], where: 'Unknowns: meet or identify it', ticket: t };
+  if (t) return { name: t.text, lines: [`Lv ${t.level}, ${t.kind === 'material' ? `base star ${starText(t.star)} (the reveal climbs from it, never below)` : `star ${starText(t.star)} from its leans`}`, `Leans: ${leansText(t.leans)}`], where: `Unknowns #${ro.tickets.indexOf(t) + 1}: meet or identify it`, ticket: t };
   const m = [...ro.met, ...ro.pens, ...ro.mercs, ...ro.thralls].find(x => x.id === f.ref);
   if (m) {
     const where = ro.met.includes(m) ? (m.captive ? 'just met: keep it in a pen, sell it or let it go' : 'just met: hire it or let it go') : ro.pens.includes(m) ? 'in the pens' : ro.thralls.includes(m) ? 'in the cells' : 'on the roster';
-    return { name: m.name, lines: [unitSummary(m), `Ticket leans: ${leanResultsText(m.leans)}`, ...(m.backstory ? [m.backstory] : [])], where, unit: m };
+    return { name: m.name, lines: [unitSummary(m), `Who they are: ${whoText(m)}`, `Ticket leans: ${leanResultsText(m.leans)}`, ...(m.backstory ? [m.backstory] : [])], where, unit: m };
   }
   const g = ro.materials.find(x => x.id === f.ref);
   if (g) return { name: `${g.name} ${starText(g.star)}`, lines: [materialSummary(g), ...(g.text ? [g.text] : [])], where: s.base.buildings.Smithy ? 'Materials: forge it at the Smithy' : 'Materials: forge it once a Smithy stands', material: g };

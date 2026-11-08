@@ -3,7 +3,7 @@
 
 import { useCallback, useEffect, useRef, useState, type Dispatch, type SetStateAction } from 'react';
 import type { GameEvent, GameState } from '../engine/types';
-import { findView, previewWeek, rationView, stockView, topBar, unitStar, type FindView } from '../engine/index';
+import { findView, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type FindView } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { SoundControl } from './sound';
@@ -219,7 +219,7 @@ export type Find = Extract<GameEvent, { t: 'find' }>;
  */
 /** A find drawn from itself (X2 review, D-0473: icons and star rows, not the text UI's lines): a ticket, a met or kept unit, a Material, a relic. */
 function FindThing({ s, v }: { s: GameState; v: FindView }) {
-  if (v.ticket) return <><TicketLine t={v.ticket} kindIcon={KIND_ICON[v.ticket.kind] ?? '❔'} /><p className="note small">Lv {v.ticket.level}</p></>;
+  if (v.ticket) return <><TicketLine t={v.ticket} no={ticketNo(s, v.ticket.id)} kindIcon={KIND_ICON[v.ticket.kind] ?? '❔'} /><p className="note small">Lv {v.ticket.level}</p></>;
   if (v.unit) return (
     <>
       <span className="row"><b>{v.unit.name}</b> <Stars n={unitStar(v.unit)} /></span>

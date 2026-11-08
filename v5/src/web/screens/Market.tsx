@@ -4,13 +4,13 @@
 // everything that sells now (relics, thralls, identified Materials, captive / material Unknowns) with Sell. Goods never sell.
 
 import { JOBS } from '../../engine/data';
-import { P, choices, isHalt, merchantStall, awayIds, unitStar } from '../../engine/index';
+import { P, choices, isHalt, merchantStall, awayIds, ticketNo, unitStar } from '../../engine/index';
 import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Face, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { Rest, relicWhere, unitOf } from './parts';
-import { IconKey, TicketLine } from '../icons';
+import { IconKey, TicketChips, TicketLine } from '../icons';
 import type { ScreenProps } from './props';
 
 export function Market({ s, cs, send, act }: ScreenProps) {
@@ -24,10 +24,12 @@ export function Market({ s, cs, send, act }: ScreenProps) {
     <section className="screen">
       <ScreenHead title="Market" crumb="Base › Market" cs={cs} send={send} right={<IconKey />} />
       {(reveal || met > 0) && (
-        <div className="box row spread" data-testid="market-pull">
-          <span>{tickets ? `${tickets} Unknown${tickets === 1 ? '' : 's'} waiting (bought here, brought home, from the Inn)` : ''}{met ? `${tickets ? ' · ' : ''}${met} Stranger${met === 1 ? '' : 's'} met, waiting on Unknowns` : ''}</span>
+        <div className="box" data-testid="market-pull">
+          <div className="row spread"><span>{tickets ? `${tickets} Unknown${tickets === 1 ? '' : 's'} waiting (bought here, brought home, from the Inn)` : ''}{met ? `${tickets ? ' · ' : ''}${met} Stranger${met === 1 ? '' : 's'} met, waiting on Unknowns` : ''}</span>
           <span className="row">{reveal && <ChoiceBtn c={reveal} send={send} kind="small go">{tickets > 1 ? `Pull all ${tickets}` : 'Meet or identify it'}</ChoiceBtn>}
-            {met > 0 && back && <button type="button" className="btn small" onClick={() => { const r = act(back.cmd); const u = r && choices(r.state).find(c => c.cmd.t === 'open' && c.cmd.screen === 'unknowns'); if (u) act(u.cmd); }}>Unknowns ›</button>}</span>
+            {met > 0 && back && <button type="button" className="btn small" onClick={() => { const r = act(back.cmd); const u = r && choices(r.state).find(c => c.cmd.t === 'open' && c.cmd.screen === 'unknowns'); if (u) act(u.cmd); }}>Unknowns ›</button>}</span></div>
+          {/* X2 review (E-0127): each waiting Unknown with its place number, the pull cards' "Ticket #n" */}
+          {tickets > 0 && <div className="row" style={{ columnGap: 16 }}>{s.roster.tickets.map((t, i) => <TicketChips key={t.id} t={t} no={i + 1} kindIcon={KIND_ICON[t.kind] ?? '❔'} />)}</div>}
         </div>
       )}
       <div className="two">
@@ -74,7 +76,7 @@ export function Market({ s, cs, send, act }: ScreenProps) {
             const g = cmd.kind === 'material' ? ro.materials.find(x => x.id === cmd.id) : undefined;
             return (
               <tr key={c.id}>
-                <td>{t ? <TicketLine t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} />
+                <td>{t ? <TicketLine t={t} no={ticketNo(s, t.id)} kindIcon={KIND_ICON[t.kind] ?? '❔'} />
                   : m ? <span className="row"><Face m={m} /> {m.name} <Stars n={unitStar(m)} />{ro.met.includes(m) && <span className="note small">met Stranger, a captive if kept</span>}</span>
                   : r ? <span className="row">🏺 {r.name} <Stars n={r.star} />{r.slot && <span className="note small">placed in {relicWhere(s, r)}</span>}</span>
                   : g ? <span className="row">🪨 {g.name} <Stars n={g.star} /></span>

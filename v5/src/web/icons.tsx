@@ -104,11 +104,13 @@ export function TicketStar({ kind, star, size = 'sm' }: { kind: string; star: nu
 }
 /** The flavor line under a ticket's chips, italic and unlabelled (D-0467: it never carries a fact the chips lack). */
 export const Flavor = ({ t }: { t: { text: string } }) => <p className="tflav">{ticketFlavor(t)}</p>;
-/** A ticket as every list shows it: kind icon, its star, its lean chips (a Material's base star chip first), the flavor line. */
-export function TicketLine({ t, kindIcon, after }: { t: { kind: string; star: number; text: string; leans?: Lean[] }; kindIcon: string; after?: ReactNode }) {
+/** An Unknown's place number (the engine's ticketNo), the "#n" the pull cards' "Ticket #n" points at; nothing for a ticket not on the list. */
+const TicketNo = ({ no }: { no?: number }) => (no ? <span className="tnum">#{no}</span> : null);
+/** A ticket as every list shows it: its place number (an Unknown), kind icon, its star, its lean chips (a Material's base star chip first), the flavor line. */
+export function TicketLine({ t, kindIcon, after, no }: { t: { kind: string; star: number; text: string; leans?: Lean[] }; kindIcon: string; after?: ReactNode; no?: number }) {
   return (
     <div className="tline">
-      <div className="row"><span aria-hidden="true">{kindIcon}</span>{t.kind !== 'material' && <TicketStar kind={t.kind} star={t.star} />}{after}</div>
+      <div className="row"><TicketNo no={no} /><span aria-hidden="true">{kindIcon}</span>{t.kind !== 'material' && <TicketStar kind={t.kind} star={t.star} />}{after}</div>
       <div className="chips">{t.kind === 'material' && <BaseStar n={t.star} />}<LeanChips leans={t.leans ?? []} material={t.kind === 'material'} /></div>
       <Flavor t={t} />
     </div>
@@ -121,8 +123,8 @@ export function UnitIcons({ m }: { m: Merc }) {
   return <span className="chips">{skills.map(k => <SkillStar key={k.name} name={k.name} star={k.star} battle={k.battle} lean={k.lean} />)}{traits.map(t => <TraitIcon key={t.name} kind={t.kind} name={t.name} lean={t.lean} />)}</span>;
 }
 /** A ticket in one inline run (a line of other things, the Run's banked line): kind icon, its star, its lean chips; no flavor. */
-export const TicketChips = ({ t, kindIcon }: { t: { kind: string; star: number; leans?: Lean[] }; kindIcon: string }) => (
-  <span className="chips"><span aria-hidden="true">{kindIcon}</span>{t.kind === 'material' ? <BaseStar n={t.star} /> : <TicketStar kind={t.kind} star={t.star} size="xs" />}<LeanChips leans={t.leans ?? []} material={t.kind === 'material'} /></span>
+export const TicketChips = ({ t, kindIcon, no }: { t: { kind: string; star: number; leans?: Lean[] }; kindIcon: string; no?: number }) => (
+  <span className="chips"><TicketNo no={no} /><span aria-hidden="true">{kindIcon}</span>{t.kind === 'material' ? <BaseStar n={t.star} /> : <TicketStar kind={t.kind} star={t.star} size="xs" />}<LeanChips leans={t.leans ?? []} material={t.kind === 'material'} /></span>
 );
 
 // ------------------------------------------------------------ the tooltip layer: instant on hover and focus, long-press on touch

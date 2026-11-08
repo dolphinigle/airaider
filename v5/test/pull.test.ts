@@ -3,7 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, step } from '../src/engine';
 import {
-  leanChipText, leanTip, newTicket, promiseLean, pullCards, pullOrRevealText, pullOrder, pullSummary, revealSteps, starCurve, summaryLine, ticketFlavor,
+  findView, leanChipText, leanTip, newTicket, ticketNo, unitIcons, whoText, promiseLean, pullCards, pullOrRevealText, pullOrder, pullSummary, revealSteps, starCurve, summaryLine, ticketFlavor,
 } from '../src/engine/roster';
 import { makeBuilding } from '../src/engine/base';
 import {
@@ -12,6 +12,8 @@ import {
 import { LEAN_FLAVOR, PEOPLE, THINGS, starText } from '../src/engine/text';
 import { clone } from '../src/engine/util';
 import type { GameState, Lean } from '../src/engine/types';
+import { renderScreen } from '../src/cli/screen';
+import { metLines } from '../src/cli/screens/roster';
 
 const plan = (s: GameState, name: GameState['screen']['name']): GameState => { const x = clone(s); x.phase = 'plan'; x.screen = { name, from: 'base' }; return x; };
 
@@ -179,5 +181,31 @@ describe('X2: the quest card call gets each find\'s Guaranteed leans as given fa
     if (r?.kind !== 'quest') throw new Error('no quest request');
     const d = r.drops.find(x => x.leans.length)!;
     expect(d).toMatchObject({ leans: ['Doctor'], is: ['wolfkin'] });
+  });
+});
+
+describe('X2 review: the "Ticket #n" a pull card names is on every list it comes from, and who a met Stranger is shows in both UIs', () => {
+  const setup = (name: GameState['screen']['name']): GameState => {
+    const s = plan(newGame({ seed: 21 }), name);
+    s.roster.tickets.push(newTicket(s, 'recruit', 1, 1, 'inn'), newTicket(s, 'captive', 3, 2, 'quest'));
+    return s;
+  };
+  it('each Unknown\'s place number: the reveal choices, the Market\'s waiting list (CLI), the find card', () => {
+    const s = setup('unknowns'), [a, b] = s.roster.tickets;
+    expect([ticketNo(s, a!.id), ticketNo(s, b!.id), ticketNo(s, 'gone')]).toEqual([1, 2, 0]);
+    const rv = choices(s).filter(c => c.cmd.t === 'reveal' && c.id !== 'rvall');
+    expect(rv.map(c => c.label.match(/#\d+/)?.[0])).toEqual(['#1', '#2']);
+    expect(findView(s, { kind: 'captive', ref: b!.id })!.where).toBe('Unknowns #2: meet or identify it');
+    const ms = setup('market'), market = renderScreen(ms, choices(ms));
+    expect(market).toContain(`#1 ${a!.text}`);
+    expect(market).toContain(`#2 ${b!.text}`);
+  });
+  it('a met Stranger\'s card, waiting, says who they are (the GUI\'s trait icons) in the CLI and the find card', () => {
+    const r = step(setup('unknowns'), { t: 'reveal', ticket: 'all' }), s = r.state, m = s.roster.met[0]!;
+    const who = whoText(m);
+    expect(who).toBe(unitIcons(m).traits.map(t => `${t.icon} ${t.name}${t.lean ? ' (lean)' : ''}`).join(' · '));
+    expect(who).toContain(m.traits.find(t => t.kind === 'race')!.name);
+    expect(metLines(s).join('\n')).toContain(`Who they are: ${who}`);
+    expect(findView(s, { kind: 'recruit', ref: m.id })!.lines).toContain(`Who they are: ${who}`);
   });
 });

@@ -72,6 +72,12 @@ export function unitIcons(m: Merc): { skills: PullSkill[]; traits: PullTrait[] }
   return { skills, traits };
 }
 
+/** Who a unit is in words (race, gender, body, marks; "(lean)" where a lean gave it): the pull card's line, the met card and the find card (X2 review, D-0473: the text UI says what the GUI's icons draw). */
+export const traitsText = (traits: readonly PullTrait[]): string => traits.map(t => `${t.icon} ${t.name}${t.lean ? ' (lean)' : ''}`).join(' · ');
+export const whoText = (m: Merc): string => traitsText(unitIcons(m).traits);
+/** An Unknown's place on the list (1-based, 0 when gone): every ticket line's "#n", the pull card's "Ticket #n" (X2 review, E-0127). */
+export const ticketNo = (s: GameState, id: string): number => s.roster.tickets.findIndex(t => t.id === id) + 1;
+
 /** One side of the summary over its cards: the best `got` (the first on a tie) and the stars counted at 3★+, 4★+, 5★. */
 function bestOf(cards: readonly PullCard[], stars: (c: PullCard) => number[]): PullBest | null {
   if (!cards.length) return null;
@@ -127,7 +133,7 @@ export function cardLines(c: PullCard): string[] {
   } else {
     out.push(`  got: ${c.name} ${starText(c.got)} (its best skill star, display only)`,
       `       ${c.skills.map(k => `${k.icon} ${k.name} ${starText(k.star)}${k.lean ? ' (lean)' : ''}`).join(' · ')}`,
-      `       ${c.traits.map(t => `${t.icon} ${t.name}${t.lean ? ' (lean)' : ''}`).join(' · ')}`);
+      `       ${traitsText(c.traits)}`);
   }
   return out;
 }
@@ -188,7 +194,7 @@ export function revealSteps(c: PullCard): RevealStep[] {
   } else {
     const free = c.skills.filter(k => !k.lean);
     out.push({ k: 'free', skills: free, qualities: [], text: `Free rolls: ${free.length ? free.map(k => `${k.icon} ${k.name} ${starText(k.star)}`).join(' · ') : 'none (the leans took every slot)'}` });
-    out.push({ k: 'who', traits: c.traits, text: `Who they are: ${c.traits.map(t => `${t.icon} ${t.name}${t.lean ? ' (lean)' : ''}`).join(' · ')}` });
+    out.push({ k: 'who', traits: c.traits, text: `Who they are: ${traitsText(c.traits)}` });
   }
   out.push({ k: 'card', text: cardLines(c).join('\n') });
   return out;
