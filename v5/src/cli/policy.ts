@@ -1426,7 +1426,7 @@ export function candidates(s: GameState): Candidate[] {
     }
     if (makers.has(c.building) && pushes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
     // D-0426: Food short of the winter stockpile or eaten faster than made: another hand on its maker (a slot copy, the building), or the Market (food all winter)
-    if (pinch.size && ((c.kind === 'node' && c.node?.startsWith('slot') && [...pinch].some(g => GOODS[g]?.sources.some(x => x.building === c.building))) || (c.building === 'Market' && c.kind !== 'node'))) { c.score += HABITS.wallPush; c.serves = true; }
+    if (pinchSource(s, c)) { c.score += HABITS.wallPush; c.serves = true; }
     if (wall.includes('goods') && c.building === 'Market' && c.kind !== 'node') { c.score += 20; c.serves = true; }
     // the Market's next tier stocks the next build materials (E-0039 r4): worth it while spare gold could buy the wall's goods
     if (wall.includes('goods') && c.building === 'Market' && c.kind === 'node' && marketTierServes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
@@ -1604,16 +1604,55 @@ export const goodsShortWp = (s: GameState, c: { wp: number; materials: string[] 
  * Hunter's Lodge for herbs, the Market or the Farm as linen's or flax's maker) keeps the leave makers' gold, without its own
  * need's part (the Work Yard's slot copy is the only Drink maker left once the yield stands); every other buy keeps the whole
  * food and drink base's gold (D-0440). E-0126: seed 3's Mess Hall and Market, seed 5's Hunter's Lodge spent the water yield's gold.
+ * D-0471: every buy but a leave maker and the pinch's source also keeps the pinch's next source's gold (pinchGold).
  */
 function keepGold(s: GameState, c: Candidate): number {
   const fb = foodBaseGoal(s), foodBuild = (c.kind === 'build' || c.kind === 'research') && foodBaseDue(s).has(c.building);
-  // a slot copy is a second hand, not a first maker (seed 10 bought the Work Yard's with the Farm's gold)
-  if ((c.ration && (LEAVE_NEEDS as readonly string[]).includes(c.ration) && !c.node?.startsWith('slot')) || (foodBuild && c.building !== 'Mess Hall')) return 0;
-  if (c.ration || foodBuild) return (fb ? foodMakerGold(s) : 0) + (c.ration === 'Drink' ? 0 : drinkBaseGold(s));
-  return (fb ? foodBaseGold(s) : 0) + drinkBaseGold(s); // once they can be bought (the Library first)
+  if (leaveMaker(s, c)) return 0;
+  const next = leaveSource(s, c) ? 0 : pinchGold(s); // W1 review 3 (D-0471): the pinched ration's next source's gold
+  if (c.ration || foodBuild) return (fb ? foodMakerGold(s) : 0) + (c.ration === 'Drink' ? 0 : drinkBaseGold(s)) + next;
+  return (fb ? foodBaseGold(s) : 0) + drinkBaseGold(s) + next; // once they can be bought (the Library first)
 }
+/** What keeps a merc from leaving: the Food ration's maker (the food base's, not the Mess Hall) or a leave need's first ration maker (a slot copy is a second hand, not a first maker: seed 10 bought the Work Yard's with the Farm's gold). */
+const leaveMaker = (s: GameState, c: { kind: string; building: string; node?: string; ration?: string }): boolean =>
+  (!!c.ration && (LEAVE_NEEDS as readonly string[]).includes(c.ration) && !c.node?.startsWith('slot')) || ((c.kind === 'build' || c.kind === 'research') && c.building !== 'Mess Hall' && foodBaseDue(s).has(c.building));
 /** Does spending `gold` on this purchase leave the gold reserve and its keepGold? One rule for buyAct and rationAct's makerNow. */
 const keepsGold = (s: GameState, c: Candidate, gold: number): boolean => s.gold - gold >= goldReserve(s) + keepGold(s, c);
+/**
+ * D-0426: the source a Food or Drink pinch (foodPinch) puts first: a slot copy of a pinched good's maker, or the Market (it sells
+ * food all winter). One rule for the pinch's push in candidates() and the keep below.
+ */
+function pinchSource(s: GameState, c: { kind: string; building: string; node?: string }): boolean {
+  const pinch = foodPinch(s);
+  return pinch.size > 0 && ((c.kind === 'node' && !!c.node?.startsWith('slot') && [...pinch].some(g => GOODS[g]?.sources.some(x => x.building === c.building))) || (c.building === 'Market' && c.kind !== 'node'));
+}
+/**
+ * W1 review 3 (D-0471, E-0128): while a Food or Drink ration good is in a pinch, its cheapest next source (pinchSource) that waits
+ * only on gold or goods keeps them from every buy that is not a leave maker (keepGold, keepsGoods): what keeps a merc from leaving
+ * comes first once the first makers stand too. rationCostGoods kept the wood only for a first maker, so on seed 10 the slot copy,
+ * the Mess Hall and a room spent the wood and gold the Market (food all winter) needed; it waited on wood with 600 gold in hand
+ * through the halt and a merc left over Food in week 11. null: no pinch, or no source that waits only on gold or goods.
+ */
+function pinchNext(s: GameState): Candidate | null {
+  const src = candidates(s).filter(c => (c.kind === 'build' || c.kind === 'node') && !c.short.includes('Prestige') && pinchSource(s, c));
+  return src.sort((a, b) => a.wp - b.wp || a.gold - b.gold)[0] ?? null;
+}
+/** A buy that itself keeps a merc from leaving is never held back for the pinch's next source: the source itself, or a Food or Drink ration's maker (the Work Yard's slot copy for water too). */
+const leaveSource = (s: GameState, c: { kind: string; building: string; node?: string; ration?: string }): boolean =>
+  pinchSource(s, c) || (!!c.ration && (LEAVE_NEEDS as readonly string[]).includes(c.ration));
+/** The gold pinchNext keeps: its gold while it lacks no goods (one waiting on goods keeps those; gold comes in faster). */
+const pinchGold = (s: GameState): number => { const n = pinchNext(s); return n && !n.short.includes('goods') ? n.gold : 0; };
+/**
+ * Does a buy costing `wp` of `materials` leave the pinch's next source its goods (pinchNext)? Leave makers and the source itself
+ * always may, and so does a room: it houses a recruit, a hand every source needs (holding rooms back, seeds 5 and 17 ran short of
+ * hands, the Library stood empty, Prestige fell and dimmed the water yield, and mercs left over Drink).
+ */
+function keepsGoods(s: GameState, c: { kind: string; building: string; node?: string; ration?: string; wp: number; materials: string[] }): boolean {
+  if (!c.wp || leaveSource(s, c) || leaveMaker(s, c) || (c.building === 'Dormitory' && c.node === 'room')) return true;
+  const next = pinchNext(s);
+  if (!next || !c.materials.some(g => next.materials.includes(g))) return true;
+  return next.materials.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValueOf(g), 0) - c.wp >= next.wp - 1e-9;
+}
 
 /** The best affordable purchase; a close top goal holds back what it lacks (the player saves for it). */
 function buyAct(s: GameState): Act | null {
@@ -1642,7 +1681,7 @@ function buyAct(s: GameState): Act | null {
   if (fb?.short.includes('Prestige')) reserved.add('Prestige');
   for (const c of cs) {
     if (c.short.length) continue;
-    if (c.gold > 0 && !keepsGold(s, c, c.gold)) continue;
+    if ((c.gold > 0 && !keepsGold(s, c, c.gold)) || !keepsGoods(s, c)) continue;
     // saving for the goal holds back other buys of what it lacks, except buys that make its goods (or earn its Prestige)
     if (c !== top && !c.serves && ((reserved.has('gold') && c.gold > 0) || (reserved.has('Prestige') && c.prestige > 0 && category(c.building) !== 'Prestige'))) continue;
     const act = candidateAct(c);

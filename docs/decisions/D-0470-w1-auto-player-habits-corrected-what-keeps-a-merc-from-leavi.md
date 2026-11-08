@@ -1,11 +1,11 @@
 ---
 id: D-0470
 title: W1 auto-player habits, corrected: what keeps a merc from leaving comes first, one gold rule says what can be bought now (buyAct and rationAct), no buy keeps its own need's part
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded        # proposed | accepted | rejected | superseded
 date: 2026-11-08
 decided-by: claude        # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: [D-0469]      # e.g. [D-0003]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0471     # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0126, E-0128]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
