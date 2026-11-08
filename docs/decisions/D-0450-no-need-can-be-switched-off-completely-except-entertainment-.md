@@ -24,12 +24,15 @@ Status: PROPOSED (designer rulings verbatim; Claude's readings marked; awaiting 
 
 > same rule, no morale until the corresponding buidling is built
 
+> its to add a bit of pressure AND to make the startgin jobs more meaningful.
+
 ### The design (Claude's reading)
 
 1. **Every need except Entertainment keeps at least one good on for every merc:** Food, Drink, Hygiene, Clothing, Medicine. The per-merc access checkbox (D-0300, "one tab per need") refuses to switch off the last good of such a need; both UIs grey it and say why. Entertainment may be switched off completely.
 2. **Same Morale rule as D-0449 for every need: no Morale until the need's building is built** (and staffed, D-0300). Food and Drink are consumed from the starting stock with no building (D-0449). Reading for Hygiene, Clothing and Medicine: their goods are still consumed only through the staffed core building (D-0300), so before it stands there is nothing to switch and nothing consumed; once it stands the last good cannot be switched off. Only Food and Drink can make a merc leave (D-0426, D-0449); the other needs stay a score.
 3. **Medicine and Herbs:** the Medicine need's tier-1 good is Herbs, and D-0449 spends Herbs to heal HP. With the need always on, every merc's Herbs ration competes with healing for the same stock (Claude's reading: both draw from the Herbs stock, rations first, which is a real upkeep; the balancer sets the quantities).
-4. The rule is a gentle floor: it removes the "turn everything off to save goods" option and keeps the Morale needs a standing upkeep (E-0042: invisible upkeep was a finding about Terror; here the upkeep is shown on the Needs screen).
+4. **Why (designer, above):** a bit of pressure, and the starting Jobs (the Farm and Cook for Food, water, the Hunter's Lodge for Herbs, and later the Bathhouse, Laundry and Infirmary) become meaningful because the goods they make are always being used.
+5. The rule is a gentle floor: it removes the "turn everything off to save goods" option and keeps the Morale needs a standing upkeep (E-0042: invisible upkeep was a finding about Terror; here the upkeep is shown on the Needs screen).
 
 ## Consequences
 
