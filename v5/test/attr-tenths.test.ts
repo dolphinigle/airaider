@@ -1,8 +1,8 @@
 // D-0457: attributes and relic bonuses are stored as whole tenths (a 10 is 100); the display divides once, at the edge.
 import { describe, expect, it } from 'vitest';
-import { attrFrom10, attrTenths, attrText, choices, newGame, P, step, unitSummary } from '../src/engine';
+import { attrFrom10, attrTenths, attrText, choices, effLevel, newGame, P, skillLevel, step, unitSummary } from '../src/engine';
 import { equipEffect, levelWhy, newMerc, rollAttr } from '../src/engine/roster';
-import { seedRng } from '../src/engine/rng';
+import { float, seedRng, weighted } from '../src/engine/rng';
 import { autoPick } from '../src/cli/policy';
 import { renderScreen } from '../src/cli/screen';
 import type { GameState, Merc, Relic } from '../src/engine/types';
@@ -39,9 +39,16 @@ describe('D-0457: the attribute roll in tenths (D-0298\'s curve, smoothed)', () 
   it('is deterministic: the same seed rolls the same mercs, and one draw per attribute keeps the rng stream', () => {
     const a = newGame({ seed: 12 }), b = newGame({ seed: 12 });
     expect(a.roster.mercs.map(m => m.attrs)).toEqual(b.roster.mercs.map(m => m.attrs));
-    const r1 = seedRng(5), r2 = seedRng(5);
-    rollAttr(r1); rollAttr(r2);
-    expect(r1).toEqual(r2);
+    // one draw: each roll moves the stream exactly as one float() does, and its whole part is the value D-0298's weighted pick
+    // takes on that same draw (the pre-tenths roll), so the rest of the game sees the same stream (D-0465, E-0126)
+    const r1 = seedRng(5), r2 = seedRng(5), old = seedRng(5);
+    for (let i = 0; i < 2000; i++) {
+      const x = rollAttr(r1);
+      float(r2);
+      expect(r1, `roll ${i}: one draw`).toEqual(r2);
+      // the pre-tenths roll (cb2b706e): weighted(r, attrOdds, x => x[1])[0] over the whole values
+      expect(Math.round(x / 10) * 10, `roll ${i}: the whole part`).toBe(weighted(old, P.roster.attrOdds, o => o[1])[0]);
+    }
   });
   it('recruits and captives roll the same tenths', () => {
     const s = newGame({ seed: 3 });
@@ -73,6 +80,10 @@ describe('D-0457: shifts, the relic and the formulas', () => {
     for (const a of ['STR', 'DEX', 'INT', 'CHA', 'CON'] as const) m.attrs[a] = 100;
     m.level = 8; m.moraleLevel = 20; m.skills.Athletics = { star: 1, level: 5, xp: 0 };
     m.attrs.CON = 113;
+    expect(skillLevel(m, 'Athletics')).toBe(5);
+    // 5 × (1 + 0.05 × 1.3) × (1 + 0.01 × 0): 5.325, not the rounded CON 11's 5.25
+    expect(effLevel(m, 'Athletics')).toBeCloseTo(5 * 1.065 * 1, 9);
+    expect(effLevel(m, 'Athletics')).not.toBeCloseTo(5 * 1.05, 3);
     expect(levelWhy(m, 'Athletics')).toBe('CON 11.3');
   });
 });

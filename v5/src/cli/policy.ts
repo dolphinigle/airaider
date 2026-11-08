@@ -109,6 +109,7 @@ export const HABITS = {
   // Food and Drink short three weeks in a row and a merc leaves; every Medicine good out and the wounded stay wounded)
   rationPush: { Drink: 70, Medicine: 45, Hygiene: 30, Clothing: 25 } as Record<string, number>, // the research, build or yield node that first makes a need's ration good scores this much more (Food: foodBasePush)
   rationSlot: { Food: 100, Drink: 100, Medicine: 90, Hygiene: 80, Clothing: 72 } as Record<string, number>, // a ration good's maker's first hand, while the good runs low, ranks just below this
+  rationCostSlot: 97.5,   // W1 (E-0128): the maker of a good a leave need's first ration maker still costs (wood for the water yield): its first hand ranks here until that maker is bought (above the Mess Hall's Server foodSlot 97, Morale only; below a Prestige hold 98 and the ration makers)
   rationShortSlot: { Medicine: 92 } as Record<string, number>, // ... and just below this while its need holds under twice rationBuyFor weeks of the draw: above the goal's makers (90; E-0124 seed 3's only Hunter carried wood while the herbs ran out; always above them starved the wood, E-0125)
   rationBuyWeeks: { Food: 2, Drink: 2, Medicine: 1.5, Hygiene: 1.5, Clothing: 1.5 } as Record<string, number>, // buys a ration good at the Market when stock plus last week's making is under this many weeks of the draw (rationBuyFor: Hygiene and Clothing only once their core building stands)
   rationDropBonus: 1,     // a quest's drop of a ration good under rationBuyWeeks x 2 weeks of the draw counts this many times its value again (D-0452 item 3: quests that pay them)
@@ -243,6 +244,25 @@ function rationMakers(s: GameState): Map<string, string> {
     return out;
   });
 }
+/**
+ * W1 (E-0128): the goods the first maker of a leave need's ration still costs while no built building makes that ration (the
+ * Work Yard's water yield costs wood): good → need. A sensible player keeps a hand making them until the maker is bought, so the
+ * other early builds never spend them to 0 first (E-0126: seeds 3 and 5 left the Work Yard unstaffed, wood hit 0, the yield
+ * could not be paid and mercs left over Drink). Slot copies are not first makers.
+ */
+function rationCostGoods(s: GameState): Map<string, string> {
+  const out = new Map<string, string>();
+  const madeNow = new Set(Object.values(s.base.buildings).flatMap(b => (b.jobs.length ? unlockedGoods(s, b) : [])));
+  for (const [key, need] of rationMakers(s)) {
+    if (!(LEAVE_NEEDS as readonly string[]).includes(need) || madeNow.has(RATION_GOOD[need]!)) continue;
+    const [b, node] = key.split('|') as [string, string | undefined], bs = s.base.buildings[b];
+    if (node?.startsWith('slot')) continue;
+    const n = node ? treeOf(b).find(x => x.id === node) : undefined;
+    const cost = !node ? buildCost(b) : bs && n ? nodeState(s, bs, n, activeNodes(s, bs)).cost : null;
+    for (const g of cost?.materials ?? []) if (!out.has(g)) out.set(g, need);
+  }
+  return out;
+}
 /** The need whose ration a candidate first makes (rationMakers), if any. */
 const rationOf = (s: GameState, c: { kind: string; building: string; node?: string }): string | undefined =>
   c.kind === 'node' ? rationMakers(s).get(`${c.building}|${c.node}`) : c.kind === 'research' || c.kind === 'build' ? rationMakers(s).get(c.building) : undefined;
@@ -290,9 +310,12 @@ const foodBaseDue = (s: GameState): Set<string> => foodBaseMissing(s);
 const foodBaseGoal = (s: GameState): Candidate | undefined => (foodBaseDue(s).size ? candidates(s).find(c => c.kind !== 'node' && c.kind !== 'enable' && foodBaseDue(s).has(c.building)) : undefined);
 /** Gold the due food base still costs to build: the Mess Hall and the cheapest maker; 0 when none is due. */
 function foodBaseGold(s: GameState): number {
-  const due = [...foodBaseDue(s)], gold = (b: string): number => buildCost(b).gold;
-  const makers = due.filter(b => b !== 'Mess Hall').map(gold);
-  return (due.includes('Mess Hall') ? gold('Mess Hall') : 0) + (makers.length ? Math.min(...makers) : 0);
+  return (foodBaseDue(s).has('Mess Hall') ? buildCost('Mess Hall').gold : 0) + foodMakerGold(s);
+}
+/** The food base's maker part (the cheapest due maker, the Farm): what keeps the Food ration in; the Mess Hall is Morale (D-0456 item 1). */
+function foodMakerGold(s: GameState): number {
+  const makers = [...foodBaseDue(s)].filter(b => b !== 'Mess Hall').map(b => buildCost(b).gold);
+  return makers.length ? Math.min(...makers) : 0;
 }
 
 /**
@@ -668,7 +691,7 @@ function usedGoods(s: GameState): Set<string> {
 const needPrio = (need: string, injured: boolean, thralls: number): number =>
   need === 'Food' ? 96 : need === 'Medicine' ? (injured ? 93 : 60) : need === 'Discipline' || need === 'Keep' ? (thralls ? 70 : 0) : 89;
 
-interface JobCtx { used: Set<string>; injured: boolean; makers: Set<string>; feeds: Map<string, number>; prestigeWall: boolean; goodsWall: boolean; goalGold: number; servable: Set<string>; jobGap: boolean }
+interface JobCtx { used: Set<string>; injured: boolean; makers: Set<string>; feeds: Map<string, number>; rationCost: Map<string, string>; prestigeWall: boolean; goodsWall: boolean; goalGold: number; servable: Set<string>; jobGap: boolean }
 
 /**
  * Needs whose building can serve an item this week: an item with no goods (a room or service), or one whose good is in stock
@@ -713,7 +736,9 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
     const bs = s.base.buildings[b]!, goods = unlockedGoods(s, bs).filter(g => !(isHalt(s) && halted(g) && P.calendar.haltBuildings.includes(b)));
     const low = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.stockWeeks * Math.max(0.5, useOf(s, g)) || (s.stock[g] ?? 0) < winterNeed(s, g);
     const feed = Math.max(0, ...goods.filter(low).map(g => x.feeds.get(g) ?? 0)); // a need good running low: just below its server
-    if (feed && !copy) return feed - 0.5;
+    // W1 (E-0128): a good the first maker of a leave need's ration still costs (wood for the water yield) keeps its maker's first hand while it waits
+    const cost = goods.some(g => x.rationCost.has(g)) ? HABITS.rationCostSlot : 0;
+    if ((feed || cost) && !copy) return Math.max(feed - 0.5, cost);
     // D-0426: a Food good the mercs eat faster than the base makes it, or short of the winter stockpile: a second hand on it (one; not in a halt week: it gathers no food)
     if (copy === 1 && !(isHalt(s) && b !== 'Work Yard') && goods.some(g => leaveDraws(s).some(([x, d]) => x === g && d > 0) && low(g) && ((s.base.flows[g]?.made ?? 0) < useOf(s, g) || (s.stock[g] ?? 0) < winterNeed(s, g)))) return 86;
     if (b === 'Work Yard' && !copy) return 75; // wood for every early build
@@ -796,7 +821,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
     const short = HABITS.rationShortSlot[d.need], p = short && rationWeeks(s, d.need) < 2 * rationBuyFor(s, d.need) ? short : HABITS.rationSlot[d.need] ?? 0;
     feeds.set(g, Math.max(feeds.get(g) ?? 0, p));
   }
-  const x: JobCtx = { used: usedGoods(s), injured: s.roster.mercs.some(m => m.injuries.length), makers: wallMakers(s, goals), feeds, prestigeWall: !!top?.short.includes('Prestige'), goodsWall: !!top?.short.includes('goods') && !smallStockCovers(s, top), goalGold: top?.gold ?? 0, servable: servableNeeds(s),
+  const x: JobCtx = { used: usedGoods(s), injured: s.roster.mercs.some(m => m.injuries.length), makers: wallMakers(s, goals), feeds, rationCost: rationCostGoods(s), prestigeWall: !!top?.short.includes('Prestige'), goodsWall: !!top?.short.includes('goods') && !smallStockCovers(s, top), goalGold: top?.gold ?? 0, servable: servableNeeds(s),
     jobGap: Object.keys(s.base.buildings).some(b => (JOBS[b] ?? []).some(j => j.kind === 'worker' && !units.some(u => canWork(u, j)))) };
   const slots: Slot[] = [];
   for (const b of Object.values(s.base.buildings)) {
@@ -1598,9 +1623,15 @@ function buyAct(s: GameState): Act | null {
   // D-0440: the food base is saved for however far off (past HABITS.saveWeeks): its Prestige, and below its gold nothing else buys
   const fb = foodBaseGoal(s), fbGold = (fb ? foodBaseGold(s) : 0) + drinkBaseGold(s); // once they can be bought (the Library first)
   if (fb?.short.includes('Prestige')) reserved.add('Prestige');
+  // W1 (E-0128): what keeps a merc from leaving (the Food ration's maker, the Drink ration's first maker) comes before what is Morale
+  // or another need's ration (E-0126: seed 3's Mess Hall and the Market as linen's maker, seed 5's Hunter's Lodge, spent the water yield's gold)
+  const leaveGold = (fb ? foodMakerGold(s) : 0) + drinkBaseGold(s);
+  const keepsMercs = (c: Candidate): boolean => (!!c.ration && (LEAVE_NEEDS as readonly string[]).includes(c.ration) && !c.node?.startsWith('slot')) || (c.kind === 'build' && c.building !== 'Mess Hall' && foodBaseDue(s).has(c.building)); // a slot copy is a second hand, not a first maker (seed 10 bought the Work Yard's with the Farm's gold)
   for (const c of cs) {
     if (c.short.length) continue;
-    if (fbGold > 0 && c.gold > 0 && !c.ration && !(foodBaseDue(s).has(c.building) && c.kind === 'build') && s.gold - c.gold < goldReserve(s) + fbGold) continue; // nothing else spends the food base's gold (but a ration's first maker, D-0451)
+    // nothing else spends the food and drink base's gold; a Morale-only food base build (the Mess Hall) or another need's first ration maker (D-0451) keeps the leave makers' part
+    const keep = keepsMercs(c) ? 0 : c.ration || (c.kind === 'build' && foodBaseDue(s).has(c.building)) ? leaveGold : fbGold;
+    if (keep > 0 && c.gold > 0 && s.gold - c.gold < goldReserve(s) + keep) continue;
     // saving for the goal holds back other buys of what it lacks, except buys that make its goods (or earn its Prestige)
     if (c !== top && !c.serves && ((reserved.has('gold') && c.gold > 0) || (reserved.has('Prestige') && c.prestige > 0 && category(c.building) !== 'Prestige'))) continue;
     const act = candidateAct(c);
@@ -1700,7 +1731,12 @@ function rationAct(s: GameState): Act | null {
   const draws = rationDraws(s);
   if (!draws.size || !s.quest.market.length) return null;
   const at: Target = { screen: 'market' };
+  // W1 (E-0128): a need whose first maker can be bought now buys the maker, not a stall bundle (seed 13 paid 100 gold for 5
+  // vegetables in week 3 with the Farm's research free and its build 25 gold, and could not buy the water yield until week 8)
+  const makerNow = new Set(candidates(s).filter(c => !c.short.length && !c.node?.startsWith('slot') && (c.kind !== 'research' || s.gold - goldReserve(s) >= buildCost(c.building).gold)) // a research only with its build's gold in hand
+    .flatMap(c => [c.ration, (c.kind === 'research' || c.kind === 'build') && c.building !== 'Mess Hall' && foodBaseDue(s).has(c.building) ? 'Food' : undefined])); // the Farm also carries Clothing (flax)
   for (const [g, { need, draw }] of draws) {
+    if (makerNow.has(need)) continue;
     const made = isHalt(s) && halted(g) ? 0 : s.base.flows[g]?.made ?? 0;
     const weeks = rationBuyFor(s, need);
     if (weeks <= 0) continue;

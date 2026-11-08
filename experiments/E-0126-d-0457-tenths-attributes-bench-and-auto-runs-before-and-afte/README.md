@@ -44,3 +44,5 @@ Tenths attributes leave the balance where it was: win rates within a point or tw
 ## Next
 
 The auto-player should staff the Work Yard (or buy wood) when a ration maker's node waits on wood: a policy fix for a later stage.
+
+Done in E-0128 (D-0469, stage W1): the stall was the auto-player's order (the Work Yard's hand, the yield's gold, a stall bundle bought before a buyable maker). On seeds 1 to 50 x 40 weeks the yield after week 6 fell from 7 seeds to 0 and Drink leaves from 18 to 0, and `test/policy-winter.test.ts` is back to its original bound (every seed 1 to 6 by week 6, at most 4 Drink leaves).

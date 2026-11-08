@@ -4,7 +4,7 @@
 // that lost a merc in the first winter without that habit. D-0449 to D-0452 (stage T2's habits): the water source (the Work Yard's
 // water yield) is bought early and the Food and Drink rations are bought at the Market when short, so few mercs leave over Drink.
 import { describe, expect, it } from 'vitest';
-import { choices, isHalt, newGame, step } from '../src/engine';
+import { awayIds, choices, isHalt, newGame, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import { makeBuilding } from '../src/engine/base';
 import type { Ware } from '../src/engine/types';
@@ -25,12 +25,10 @@ describe('D-0426: the auto-player survives the first winter', () => {
 });
 
 describe('D-0449 to D-0452: the auto-player keeps the Drink ration stocked', () => {
-  // D-0457 (E-0126): fractional attributes moved every seed's trajectory; on 50 seeds the late-water rate is as before (HEAD 6, after 7
-  // seeds past week 6), but seeds 3 and 5 now hit the auto-player's known stall (the Work Yard left unstaffed, wood at 0, so the
-  // yield's wood WP cannot be paid; HEAD's seeds 9 and 21 stall the same way). The check keeps the habit's shape on seeds 1 to 6:
-  // most buy it by week 6, every one by week 12, and far fewer leave over Drink than before T2's habits (several a seed).
-  it('seeds 1 to 6 buy the Work Yard\'s water yield (most by week 6, all by week 12), and at most 10 mercs leave over Drink through week 12 (before T2\'s habits: several a seed)', () => {
-    let thirst = 0, early = 0;
+  // W1 (E-0128): the original bound again. E-0126 had relaxed it (most by week 6, all by 12, at most 10 leaves) for the auto-player's
+  // Work Yard stall; the stall is fixed in policy.ts (the water yield's wood keeps its Laborer, its gold is kept from Morale-only buys)
+  it('seeds 1 to 6 buy the Work Yard\'s water yield by week 6, and at most 4 mercs leave over Drink through week 12 (before T2\'s habits: several a seed)', () => {
+    let thirst = 0;
     for (const seed of [1, 2, 3, 4, 5, 6]) {
       let s = newGame({ seed }), guard = 0, waterBy: number | null = null;
       while (s.week <= 12 && guard++ < 6000) {
@@ -38,13 +36,37 @@ describe('D-0449 to D-0452: the auto-player keeps the Drink ration stocked', () 
         if (waterBy == null && s.base.buildings['Work Yard']?.nodes['yield:water']) waterBy = s.week;
       }
       expect(waterBy, `seed ${seed}: the water yield`).not.toBeNull();
-      expect(waterBy!, `seed ${seed}: the water yield's week`).toBeLessThanOrEqual(12);
-      if (waterBy! <= 6) early++;
+      expect(waterBy!, `seed ${seed}: the water yield's week`).toBeLessThanOrEqual(6);
       thirst += s.roster.fallen.filter(f => f.cause === 'thirst').length;
     }
-    expect(early).toBeGreaterThanOrEqual(4);
-    expect(thirst).toBeLessThanOrEqual(10);
+    expect(thirst).toBeLessThanOrEqual(4);
   }, 180_000);
+});
+
+describe('W1 (E-0128): the Work Yard keeps a Laborer until the water yield is bought (the E-0126 stall)', () => {
+  // E-0126: seeds 3 and 5 (seeds 9 and 21 before D-0457) ended weeks with the Work Yard unstaffed while the yield waited, wood fell
+  // to 0, the yield's wood could not be paid, Water ran out and mercs left over Drink (seed 5: 6 by week 12). Players hate replacing
+  // units (D-0468): a sensible player keeps the wood the yield costs coming and its gold saved.
+  for (const seed of [3, 5]) {
+    it(`seed ${seed}: every week ends with a Laborer at the Work Yard and its wood above the yield's cost until the yield is bought, by week 6, and no merc leaves over Drink through week 10`, () => {
+      let s = newGame({ seed }), guard = 0, waterBy: number | null = null;
+      const bare: number[] = [], dry: number[] = [];
+      while (s.week <= 10 && guard++ < 6000) {
+        const c = autoPick(s, choices(s))!;
+        if (waterBy == null && c.cmd.t === 'endWeek') {
+          if (!s.base.buildings['Work Yard']!.jobs[0]!.workers.some(w => !awayIds(s).includes(w))) bare.push(s.week); // a goer's slot idles (D-0320)
+          if ((s.stock.wood ?? 0) < 1) dry.push(s.week); // the yield costs 1 WP of wood (a unit)
+        }
+        s = step(s, c.cmd).state;
+        if (waterBy == null && s.base.buildings['Work Yard']?.nodes['yield:water']) waterBy = s.week;
+      }
+      expect(bare, 'weeks ended with no Laborer before the yield').toEqual([]);
+      expect(dry, 'weeks ended with the yield\'s wood short').toEqual([]);
+      expect(waterBy, 'the water yield\'s week').not.toBeNull();
+      expect(waterBy!).toBeLessThanOrEqual(6);
+      expect(s.roster.fallen.filter(f => f.cause === 'thirst')).toEqual([]);
+    }, 120_000);
+  }
 });
 
 describe('D-0458 review: the Hygiene and Clothing rations are bought once their building stands', () => {
