@@ -471,4 +471,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0462](D-0462-the-research-screen-is-one-collapsible-outline-with-a-docked.md) | The Research screen is one collapsible outline with a docked Gold sinks list, no tabs (E-0122 hybrid, D-0453) | accepted | claude | 2026-11-08 |
 | [D-0463](D-0463-u2-build-readings-the-research-outline-its-read-helper-and-t.md) | "U2 build readings: the Research outline, its read helper and the text views (D-0462)" | accepted | claude | 2026-11-08 |
 | [D-0464](D-0464-a-unit-s-star-is-read-from-its-skill-stars-not-the-other-way.md) | A unit's star is read from its skill stars, not the other way round; the ticket star guarantees a skill, higher-star tickets grow common as the game goes (RimWorld potential) | proposed | designer | 2026-11-08 |
+| [D-0465](D-0465-d-0457-build-readings-tenths-attributes-rolled-in-one-draw-h.md) | D-0457 build readings: tenths attributes rolled in one draw, half stars rounded, one decimal at the edge | accepted | claude | 2026-11-08 |
+| [D-0466](D-0466-tickets-are-one-system-for-units-and-materials-a-ticket-is-i.md) | Tickets are one system for units and Materials: a ticket is its leans, a starred lean is a floor, the ticket star is computed from the leans | proposed | designer | 2026-11-08 |
 <!-- index:end -->

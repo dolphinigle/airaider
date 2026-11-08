@@ -2,7 +2,7 @@
 // placement, the merc's equipped slot and what it does, the building slot's wants, the room move-in rule, the old-save migration
 // and the auto-player.
 import { describe, expect, it } from 'vitest';
-import { aiRequests, attr, choices, effLevel, maxHp, newGame, P, power, step } from '../src/engine';
+import { aiRequests, attrTenths, choices, effLevel, maxHp, newGame, P, power, step } from '../src/engine';
 import { RELIC_NODE, fitsSlot, houseUnit, makeBuilding, slotAsk, unfitText } from '../src/engine/base';
 import { rollWants } from '../src/engine/base/actions';
 import { dealAsk, equipEffect, newMerc, skillLevel, slotScore } from '../src/engine/roster';
@@ -128,11 +128,11 @@ describe('the equipped relic\'s effects (forge.md Open, Claude\'s lean; D-0431)'
   it('a Skill quality raises a held skill\'s working level a little a star, capped; an Attribute quality its attribute; Combat every non-magic battle skill', () => {
     const r = relic('r831', 'Equipment', { qualities: [{ group: 'Skill', value: 'Cooking', star: 2 }, { group: 'Attribute', value: 'STR', star: 1.5 }, { group: 'Skill', value: 'Combat', star: 5 }, { group: 'Style', value: 'Gothic', star: 3 }] });
     const e = equipEffect(r);
-    expect(e.skills.Cooking).toBeCloseTo(2 * P.slots.skillPerStar);
-    expect(e.attrs.STR).toBeCloseTo(1.5 * P.slots.attrPerStar);
-    expect(e.skills['Two-handed']).toBe(P.slots.skillCap); // 5★ × 0.4 = 2, at the cap
+    expect(e.skills.Cooking).toBe(2 * P.slots.skillPerStarTenths); // D-0457: tenths (0.8 is 8)
+    expect(e.attrs.STR).toBe(Math.round(1.5 * P.slots.attrPerStarTenths)); // D-0457: whole tenths, a half star rounded
+    expect(e.skills['Two-handed']).toBe(P.slots.skillCapTenths); // 5★ × 4 tenths = 20, at the cap
     expect(e.skills['Fire Magic']).toBeUndefined();
-    expect(equipEffect(relic('r832', 'Tool', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(P.slots.attrCap);
+    expect(equipEffect(relic('r832', 'Tool', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(P.slots.attrCapTenths);
   });
   it('equipping moves effLevel, attributes and Power through step; taking it out or dismissing the merc undoes it', () => {
     let s = newGame({ seed: 9 });
@@ -141,13 +141,13 @@ describe('the equipped relic\'s effects (forge.md Open, Claude\'s lean; D-0431)'
     m.skills.Cooking = { star: 2, level: 3, xp: 0 };
     s.roster.relics.push(relic('r841', m.equipAsk[0]!, { qualities: [{ group: 'Skill', value: 'Cooking', star: 2 }, { group: 'Attribute', value: 'DEX', star: 2 }, { group: 'Skill', value: 'Combat', star: 2 }, { group: 'Skill', value: 'Lore', star: 3 }] }));
     s.screen = { name: 'merc', id: m.id, from: 'roster' };
-    const lv = skillLevel(m, 'Cooking'), eff = effLevel(m, 'Cooking'), dex = attr(m, 'DEX'), pw = power(s, m), lore = skillLevel(m, 'Lore');
+    const lv = skillLevel(m, 'Cooking'), eff = effLevel(m, 'Cooking'), dex = attrTenths(m, 'DEX'), pw = power(s, m), lore = skillLevel(m, 'Lore');
     s = run(s, { t: 'placeRelic', relic: 'r841', slot }).s;
     const n = s.roster.mercs[0]!;
     expect(n.worn?.relic).toBe('r841');
-    expect(skillLevel(n, 'Cooking')).toBeCloseTo(lv + 2 * P.slots.skillPerStar);
+    expect(skillLevel(n, 'Cooking')).toBeCloseTo(lv + (2 * P.slots.skillPerStarTenths) / 10);
     expect(effLevel(n, 'Cooking')).toBeGreaterThan(eff);
-    expect(attr(n, 'DEX')).toBeCloseTo(dex + 2 * P.slots.attrPerStar);
+    expect(attrTenths(n, 'DEX')).toBe(dex + 2 * P.slots.attrPerStarTenths);
     if (battle !== 'Fire Magic' && !battle.endsWith(' Magic')) expect(power(s, n)).toBeGreaterThan(pw);
     expect(skillLevel(n, 'Lore')).toBe(lore); // a skill it does not hold gets nothing (Lore unheld: 0 stays 0)
     s = run(s, { t: 'unplaceRelic', relic: 'r841' }).s;

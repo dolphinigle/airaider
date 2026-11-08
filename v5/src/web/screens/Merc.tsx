@@ -7,9 +7,9 @@
 
 import { useState } from 'react';
 import type { Merc } from '../../engine/types';
-import { ABILITIES, ATTRS, COMMON_SKILLS, TRAIT_ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
+import { ABILITIES, ATTRS, COMMON_SKILLS, TRAIT_ATTRS, isBattleSkill, type Attr, type SkillName } from '../../engine/data';
 import {
-  P, hungerStatus, abilityLevel, attr, attrBonus, captiveStatus, effLevel, findCaptive, fightMerc, levelWhy, maxHp, modLabel, power, skillAttr, skillBar, starCap, starText, trainedLevel, wage, worthOf, xpBar, xpToNext,
+  P, hungerStatus, abilityLevel, attrFrom10, attrTenths, attrBonus, signedTenths, tenths, captiveStatus, effLevel, findCaptive, fightMerc, levelWhy, maxHp, modLabel, power, skillAttr, skillBar, starCap, starText, trainedLevel, wage, worthOf, xpBar, xpToNext,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice, pct, r1 } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
@@ -18,6 +18,12 @@ import { jobText } from './Board';
 import { ATTR_DOES, ATTR_ICON, RelicSlot, Rest, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
 
+const round1 = (x: number): number => Math.round(x * 10) / 10;
+/** D-0457: an attribute's value, one decimal (the engine's tenths divided once here), and the relic's part on its own line: "11.3", "11.8 with the relic". */
+function AttrValue({ m, a }: { m: Merc; a: Attr }) {
+  const own = attrTenths(m, a, false), all = attrTenths(m, a);
+  return <><b className="mono">{tenths(own)}</b>{all !== own ? <small>{tenths(all)} with the relic</small> : null}</>;
+}
 const sign = (x: number): string => (x > 0 ? `+${x}` : x < 0 ? `−${Math.abs(x)}` : '±0');
 
 function Art({ m }: { m: Merc }) {
@@ -65,7 +71,7 @@ function CaptiveCard({ s, cs, send, m }: Pick<ScreenProps, 's' | 'cs' | 'send'> 
             </div>
           </div>
           <h3>Attributes</h3>
-          <div className="attrs">{ATTRS.map(a => <div key={a}><span>{ATTR_ICON[a]} {a}</span><b className="mono">{attr(m, a)}</b><small>{ATTR_DOES[a]}</small></div>)}</div>
+          <div className="attrs">{ATTRS.map(a => <div key={a}><span>{ATTR_ICON[a]} {a}</span><AttrValue m={m} a={a} /><small>{ATTR_DOES[a]}</small></div>)}</div>
           <h3>Skills (BASE levels)</h3>
           <div className="scroll"><table className="tbl">
             <thead><tr><th>Skill</th><th>Star</th><th>Lv</th><th>Cap</th><th>Attr</th><th>XP</th></tr></thead>
@@ -125,8 +131,9 @@ export function MercCard({ s, cs, send }: ScreenProps) {
 
           <h3>Attributes</h3>
           <div className="attrs">{ATTRS.map(a => {
-            const v = attr(m, a), d = Math.round(attrBonus(m, a) * 100), k = Math.round(P.roster.skillAttr * (v - 10) * 100); // D-0325: its skills' level
-            return <div key={a} title={v !== m.attrs[a] ? `rolled ${m.attrs[a]}` : undefined}><span>{ATTR_ICON[a]} {a}</span><b className="mono">{v}</b><small>{sign(d)}% {ATTR_DOES[a]} · {sign(k)}% its skills</small></div>;
+            // D-0325: its skills' level; D-0457: tenths, one decimal, the relic's part apart ("11.3 (11.8 with the relic)"); the % to one decimal
+            const own = attrTenths(m, a, false), d = round1(attrBonus(m, a) * 100), k = round1(P.roster.skillAttr * attrFrom10(m, a) * 100);
+            return <div key={a} title={own !== m.attrs[a] ? `rolled ${tenths(m.attrs[a])}` : undefined}><span>{ATTR_ICON[a]} {a}</span><AttrValue m={m} a={a} /><small>{sign(d)}% {ATTR_DOES[a]} · {sign(k)}% its skills</small></div>;
           })}</div>
 
           {(!m.thrall || m.battle.length + m.weak.length > 0) && <>
@@ -164,11 +171,11 @@ export function MercCard({ s, cs, send }: ScreenProps) {
 
           <h3>Traits</h3>
           <div className="traits">{m.traits.map((t, i) => {
-            const shift = Object.entries(TRAIT_ATTRS[t.name] ?? {}).map(([a, n]) => `${a} ${sign(n as number)}`).join(', ');
+            const shift = Object.entries(TRAIT_ATTRS[t.name] ?? {}).map(([a, n]) => `${a} ${signedTenths(n as number)}`).join(', ');
             const mo = P.morale.traitMorale[t.name];
             return <span key={i} className="trait" title={t.kind}><b>{traitIcon(t.kind, t.name)} {t.skin ? `${t.name} → ${t.skin}` : t.name}</b><small>{t.kind}{shift ? ` · ${shift}` : ''}{mo ? ` · Morale ${sign(mo)}` : ''}</small></span>;
           })}</div>
-          {m.injuries.length > 0 && <div className="traits">{m.injuries.map((x, i) => <span key={i} className="trait inj"><b>✚ {x.name}</b><small>{x.attr} {P.roster.injuryAttr} until healed (Infirmary)</small></span>)}<span className="note">{m.injuries.length}/{P.roster.maxInjuries}: the next one kills</span></div>}
+          {m.injuries.length > 0 && <div className="traits">{m.injuries.map((x, i) => <span key={i} className="trait inj"><b>✚ {x.name}</b><small>{x.attr} {signedTenths(P.roster.injuryAttrTenths)} until healed (Infirmary)</small></span>)}<span className="note">{m.injuries.length}/{P.roster.maxInjuries}: the next one kills</span></div>}
 
           <h3>Room · relic</h3>
           {ri >= 0 ? <>

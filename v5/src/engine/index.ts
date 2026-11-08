@@ -14,13 +14,13 @@ import { applyAiText, pruneAi, recruitRequest } from './text';
 
 export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
-export { clone, voiceExamples } from './util';
+export { clone, signedTenths, tenths, voiceExamples } from './util';
 export { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockSummary } from './stock';
 export { FOOD_GOODS, calendarView, haltsGood, isHalt, marketMult, nextHalt, seasonAt, yearWeek } from './calendar';
 export type { CalendarView } from './calendar';
 // read helpers for the UIs (they never compute rules themselves)
 export {
-  abilityLevel, artKey, attr, attrBonus, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
+  abilityLevel, artKey, attrTenths, attrFrom10, attrText, attrBonus, rollAttr, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeThreshold, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
   hungerStatus, leavingMercs, restHp, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,

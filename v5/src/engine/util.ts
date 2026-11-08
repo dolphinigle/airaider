@@ -50,6 +50,10 @@ export function hash(str: string): number {
 export const hashPick = <T>(key: string, xs: readonly T[]): T => xs[hash(key) % xs.length]!;
 
 export const round1 = (x: number): number => Math.round(x * 10) / 10;
+/** D-0457: a value stored as whole tenths, shown with one decimal (113 → "11.3"); the only place a tenth is divided for display. */
+export const tenths = (t: number): string => (t / 10).toFixed(1);
+/** D-0457: a signed tenths shift for display (5 → "+0.5", -40 → "−4.0"). */
+export const signedTenths = (t: number): string => (t > 0 ? `+${tenths(t)}` : t < 0 ? `−${tenths(-t)}` : '±0');
 export const sum = (xs: number[]): number => xs.reduce((a, b) => a + b, 0);
 export const clamp = (x: number, lo: number, hi: number): number => Math.max(lo, Math.min(hi, x));
 

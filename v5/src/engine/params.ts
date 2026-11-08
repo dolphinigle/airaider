@@ -265,7 +265,11 @@ export const P = {
     skillXpCheck: 20,        // sketch: per check taken (E-0039 r3: was 5; skills with no Job, such as Roguery, grow only here and stayed at 1)
     pastCapXp: [0.2, 0.02, 0.002], // D-0298 sketch: XP cut for the 1st, 2nd, 3rd+ level past the star cap
     starCap: { perStar: 4, plus: 1, floor: 5 }, // D-0298: 4 levels a star plus 1, floor 5 (5★ none)
-    attrOdds: [[5, 0.1], [6, 1], [7, 5], [8, 14], [9, 19], [10, 21.8], [11, 19], [12, 14], [13, 5], [14, 1], [15, 0.1]] as [number, number][], // D-0298: v4's bell curve
+    // D-0457: every attribute (rolled, race and trait shifts, injuries, the relic's) is stored in whole tenths (a 10 is 100); formulas
+    // read (tenths - 100) / 10 transiently (roster attrFrom10). attrOdds: D-0298's (v4's) bell curve over the whole values, in tenths
+    attrOdds: [[50, 0.1], [60, 1], [70, 5], [80, 14], [90, 19], [100, 21.8], [110, 19], [120, 14], [130, 5], [140, 1], [150, 0.1]] as [number, number][],
+    attrSpread: [-5, 4] as [number, number], // D-0457: a drawn whole value spreads evenly over its tenths (10 → 9.5 to 10.4)
+    attrRange: [50, 150] as [number, number], // D-0457: clamped to 5.0 to 15.0 (D-0298's 5 to 15)
     attrEffect: 0.01,        // D-0298 sketch: 1% a point from 10 (CHA gold; the battle attributes in fight)
     skillAttr: 0.05,         // D-0346 (D-0325, D-0332): a skill's level × (1 + 0.05 × (its attribute − 10)), everywhere
     intSkill: 0.01,          // D-0334 (was D-0298's INT ±1% merc XP): every non-battle skill works at × (1 + 0.01 × (INT − 10)), on top of skillAttr
@@ -278,7 +282,7 @@ export const P = {
     markChance: 0.4,         // D-0298
     personalityCount: [25, 50, 25], // D-0298 sketch: 1 / 2 / 3
     moodChance: 0.3,         // sketch: chance of one mood trait
-    injuryAttr: -4,          // D-0305
+    injuryAttrTenths: -40,   // D-0305: −4 to one attribute; D-0457: in tenths
     maxInjuries: 3,          // D-0305: the 4th kills
     healWpBase: 2,           // balance.md: one injury needs 2 + the merc's level WP of Doctor output
     healWpPerLevel: 1,
@@ -351,9 +355,10 @@ export const P = {
     } as Record<'building' | 'room' | 'cell' | 'equip', readonly string[]>,
     // forge.md Open (Claude's lean, D-0431): an equipped relic's Skill quality raises that skill's working level (a skill the merc
     // holds; Combat: every non-magic battle skill, Magic: the five Magic skills) by this a star, capped; an Attribute quality raises
-    // that attribute by this a star, capped. Small and bounded (BT-010: one slot, no stacking; Gear was +0.6 a star)
-    skillPerStar: 0.4, skillCap: 2,
-    attrPerStar: 1, attrCap: 3,
+    // that attribute by this a star, capped. Small and bounded (BT-010: one slot, no stacking; Gear was +0.6 a star).
+    // D-0457: whole tenths (skill +0.4 a star, cap +2; attribute +0.5 a star, cap +2, was D-0431's +1 a star, cap +3)
+    skillPerStarTenths: 4, skillCapTenths: 20,
+    attrPerStarTenths: 5, attrCapTenths: 20,
     // D-0432 (mercs.md: a building slot wants "its Job's skill, the Style its theme sets, and one random want"): the random
     // want's groups. Never Style: the theme sets the slot's Style, and a theme replaces it
     buildingWantGroups: ['Element', 'Skill', 'Attribute'] as readonly ('Element' | 'Skill' | 'Attribute')[],

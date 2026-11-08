@@ -7,7 +7,7 @@ import type { SkillName } from '../data';
 import type { Drop, GameEvent, GameState, Merc, Quest, Run } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
 import { fightMerc, makeFoes, runFight, startHp } from '../fight';
-import { attr, effLevel, hasTrait, injure, maxHp, pushFind, rareTicket } from '../roster';
+import { attrFrom10, effLevel, hasTrait, injure, maxHp, pushFind, rareTicket } from '../roster';
 import { aiLine, runRequest } from '../text';
 import { ensureDialogue, speakNode } from './dialogue';
 
@@ -17,7 +17,7 @@ export const living = (s: GameState, run: Run): Merc[] => run.squad.filter(id =>
 /** D-0298: squad CHA (+1% a point from 10, summed) and Temperate/Greedy adjust the quest's gold, on top of the budget. */
 export function goldMult(mercs: Merc[]): number {
   const q = P.quest;
-  const m = mercs.reduce((a, x) => a + q.chaGold * (attr(x, 'CHA') - 10) + Object.entries(q.traitGold).reduce((t, [k, v]) => t + (hasTrait(x, k) ? v : 0), 0), 1);
+  const m = mercs.reduce((a, x) => a + q.chaGold * attrFrom10(x, 'CHA') + Object.entries(q.traitGold).reduce((t, [k, v]) => t + (hasTrait(x, k) ? v : 0), 0), 1);
   return Math.max(0, m);
 }
 

@@ -181,7 +181,7 @@ describe('E-0039 playtest r5 fixes', () => {
   it('a Stranger summary shows the attributes (D-0325: they scale every skill), so keep / hire is an informed choice', async () => {
     const { unitSummary } = await import('../src/engine');
     const m = newGame({ seed: 5 }).roster.mercs[0]!;
-    expect(unitSummary(m)).toMatch(/STR \d+ DEX \d+ INT \d+ CHA \d+ CON \d+$/);
+    expect(unitSummary(m)).toMatch(/STR \d+\.\d DEX \d+\.\d INT \d+\.\d CHA \d+\.\d CON \d+\.\d$/); // D-0457: one decimal
   });
 
   it('the board names the next squad size and how far the roster is from it; nothing once squad 3 is reached', async () => {

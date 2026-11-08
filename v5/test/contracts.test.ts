@@ -202,7 +202,7 @@ describe('D-0405: Merc loan', () => {
     const { s, a, b } = office();
     a.skills.Cooking = { star: 3, level: 4, xp: 0 };
     b.skills.Cooking = { star: 3, level: 1, xp: 0 };
-    b.attrs.INT = 15; // a high attribute raises the working level, never the BASE level
+    b.attrs.INT = 150; // a high attribute raises the working level, never the BASE level
     const o = loan({ skill: 'Cooking', level: 3 });
     board(s, o);
     const ids = loanCandidates(s, o).map(m => m.id);

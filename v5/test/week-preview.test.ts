@@ -12,7 +12,7 @@ function fixture(buildings = ['Work Yard', 'Workshop', 'Library']): GameState {
     const skill = JOBS[name]![0]!.skill;
     m.skills[skill as keyof typeof m.skills] = { star: 3, level: 3, xp: 0 };
     m.moraleLevel = 20;
-    m.attrs = { STR: 10, DEX: 10, CON: 10, INT: 10, CHA: 10 };
+    m.attrs = { STR: 100, DEX: 100, CON: 100, INT: 100, CHA: 100 };
     m.traits = m.traits.filter(t => t.kind === 'race' || t.kind === 'gender');
     b.jobs[0]!.workers = [m.id];
   });

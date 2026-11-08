@@ -1,6 +1,6 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Retreat, Inn, Market).
 import { describe, expect, it } from 'vitest';
-import { attr, choices, effLevel, newGame, P, skillAttr, step } from '../src/engine';
+import { attrTenths, choices, effLevel, newGame, P, skillAttr, step } from '../src/engine';
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { applyBaseCommand, goodValue, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
@@ -63,7 +63,7 @@ describe('the board (quests.md "The board")', () => {
   it('levels are set from the strongest squad (easy −1, medium and hard +1; E-0039 r6), never a pushover', () => {
     const s = newGame({ seed: 6 });
     levelUp(s, 8);
-    for (const u of s.roster.mercs) for (const x of ATTRS) u.attrs[x] += 10 - attr(u, x); // D-0332: attributes at 10, so the squad fights at Lv 8
+    for (const u of s.roster.mercs) for (const x of ATTRS) u.attrs[x] += 100 - attrTenths(u, x); // D-0332: attributes at 10, so the squad fights at Lv 8
     const [e, m, h] = makeBoard(s);
     expect([e!.level, m!.level, h!.level]).toEqual([7, 9, 9]);
   });
@@ -264,18 +264,18 @@ describe('a run (quests.md "A run")', () => {
     const m = s.roster.mercs[0]!, a = skillAttr('Lore');
     for (const L of [3, 8, 14]) {
       m.level = L; m.moraleLevel = 20;
-      for (const k of Object.keys(m.attrs) as (keyof typeof m.attrs)[]) m.attrs[k] = 10;
+      for (const k of Object.keys(m.attrs) as (keyof typeof m.attrs)[]) m.attrs[k] = 100;
       m.traits = []; m.injuries = [];
       m.skills.Lore = { star: 3, level: L, xp: 0 };
       const three = checkChance(m, 'Lore', L);
       m.skills.Lore = { star: 1, level: L, xp: 0 };
       expect(checkChance(m, 'Lore', L)).toBeCloseTo(three); // stars do not count
-      m.attrs[a] = 12; // D-0346: +10% skill level at two points above 10
+      m.attrs[a] = 120; // D-0346: +10% skill level at two points above 10
       expect(effLevel(m, 'Lore')).toBeCloseTo(L * 1.1 * (1 + 2 * P.roster.intSkill)); // Lore is INT's: D-0334's 1% a point on top
       const good = checkChance(m, 'Lore', L);
       expect(good).toBeGreaterThan(three);
       expect(good).toBeGreaterThanOrEqual(0.65);
-      m.attrs[a] = 8;
+      m.attrs[a] = 80;
       expect(checkChance(m, 'Lore', L)).toBeLessThan(three); // below 10 lowers it the same way
       m.skills.Lore = undefined;
       expect(checkChance(m, 'Lore', L)).toBeLessThanOrEqual(0.1);
@@ -328,7 +328,7 @@ describe('a run (quests.md "A run")', () => {
     const s = newGame({ seed: 25 });
     const q = clone(s.quest.board[0]!);
     const m = s.roster.mercs[0]!;
-    m.attrs.CHA = 15;
+    m.attrs.CHA = 150;
     m.traits = m.traits.filter(t => t.name !== 'Temperate' && t.name !== 'Greedy').concat({ kind: 'personality', name: 'Greedy' });
     const x = withRun(s, q, [m.id]);
     x.quest.run!.banked.gold = 100;

@@ -86,9 +86,9 @@ describe('injuries and HP in a run (quests.md "Injuries and healing")', () => {
     const m = s.roster.mercs[0]!, node = q.nodes.find(n => n.kind === 'check')!;
     if (node.kind !== 'check') throw new Error('no check');
     m.skills[node.skill] = { ...(m.skills[node.skill] ?? { star: 1, level: 1, xp: 0 }), level: 2 };
-    m.attrs[SKILL_ATTR[node.skill as keyof typeof SKILL_ATTR]!] = 14;
+    m.attrs[SKILL_ATTR[node.skill as keyof typeof SKILL_ATTR]!] = 140;
     const c = checkPreview(s, q, [m.id]).find(x => x.skill === node.skill)!;
-    expect(c.level).toMatch(/^\d+(\.\d)? \([\d.]+ with [A-Z]{3} \d+(, INT \d+)?\)$/); // D-0334: INT's 1% on a non-battle skill
+    expect(c.level).toMatch(/^\d+(\.\d)? \([\d.]+ with [A-Z]{3} \d+\.\d(, INT \d+\.\d)?\)$/); // D-0457: attributes with one decimal // D-0334: INT's 1% on a non-battle skill
   });
 
   it('15. a merc\'s 4th injury kills it, and it fights no more', () => {

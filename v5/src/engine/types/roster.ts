@@ -56,7 +56,7 @@ export interface Merc {
   xp: number;              // toward the next level; the bar holds one full bar and no more (D-0390)
   hp: number;              // between quests max (D-0305), less `wound`; max from level and CON (roster's maxHp)
   wound?: number;          // D-0451: HP short of max carried into the next week (every Medicine good was out of stock when the squad came home); absent: whole. Written only by roster's homeComing
-  attrs: Record<Attr, number>; // as rolled, 5–15 (D-0298); traits and injuries shift them when read
+  attrs: Record<Attr, number>; // D-0457: as rolled, in whole tenths, 50–150 (5.0–15.0, D-0298's curve smoothed); traits, injuries and the relic shift them when read (roster attrTenths)
   skills: Partial<Record<SkillName, SkillState>>; // battle skills included
   battle: BattleSkillState[]; // 0–2 (D-0293)
   weak: WeakAbilityState[];  // D-0331: 2 − battle.length weak abilities, so every merc has exactly two abilities
@@ -87,6 +87,7 @@ export interface Merc {
  * an Attribute quality that attribute (P.slots, small and capped). Derived from the relic placed in the merc's equipped slot; never
  * edited by hand (Relic.slot stays the one record of where a relic sits).
  */
+/** D-0431, D-0457: an equipped relic's effect, every value in whole tenths (a skill's level +0.4 is 4, an attribute's +0.5 is 5). */
 export interface WornEffect { relic: string; skills: Partial<Record<SkillName, number>>; attrs: Partial<Record<Attr, number>> }
 
 /** D-0298 steps 3–6, D-0299: the reveal's rolls and deals, kept so the AI's picks rebuild the skills without the game's rng. */

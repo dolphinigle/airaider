@@ -9,7 +9,7 @@ import { P, levelRow, levelValue } from '../params';
 import { seedRng, type RngState } from '../rng';
 import { ABILITIES, SKILL_ABILITIES, type DamageType } from '../data';
 import type { FightAbility, FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate, Sims } from '../types';
-import { abilityLevel, attr, hasTrait, maxHp, workingLevel } from '../roster';
+import { abilityLevel, attrFrom10, hasTrait, maxHp, workingLevel } from '../roster';
 import { startHpShare } from '../events/read';
 import { SKILL_PASSIVE, specOf, worthOf } from './abilities';
 
@@ -30,8 +30,8 @@ function mercStats(m: Merc): { damageMult: number; cdMult: number; dodge: number
     for (const x of b.mods) { if (x.mod === 'Evasive') dodge += F.mods.evasive; if (x.mod === 'Guarded') guard += F.mods.guarded; } // D-0294
   }
   return {
-    damageMult: 1 + F.attrDamage * (attr(m, 'STR') - 10) + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0),
-    cdMult: (1 - F.attrCooldown * (attr(m, 'DEX') - 10)) * (tall ? 1 + T.tallCooldown : 1),
+    damageMult: 1 + F.attrDamage * attrFrom10(m, 'STR') + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0),
+    cdMult: (1 - F.attrCooldown * attrFrom10(m, 'DEX')) * (tall ? 1 + T.tallCooldown : 1),
     dodge, guard, crit: F.critChance + (hasTrait(m, 'Sharp-eyed') ? T.sharpCrit : 0),
   };
 }

@@ -43,10 +43,11 @@ Built: the Food ladder (D-0426, D-0439), and the Drink ladder, the count from ga
 ### Attributes
 - **Five: STR, DEX, INT, CHA, CON,** fixed at recruitment, never raised by levels (D-0293, D-0298).
 - **Rolled each on its own, 5–15 on v4's bell curve:** 5 and 15 0.1%, 6 and 14 1%, 7 and 13 5%, 8 and 12 14%, 9 and 11 19%, 10 21.8% (D-0298). Traits then shift them (below).
+- **Fractional, kept in whole tenths** (D-0457): the whole value drawn from the curve is spread evenly over its tenths (a 10 becomes 9.5 to 10.4), clamped to 5.0–15.0, so the mean and tails stay and the steps go. Every part (the roll, race and trait shifts, injuries, the relic's Attribute quality) is stored as whole tenths (a 10 is 100, an injury −40); every formula reads the attribute unrounded, and the cards show one decimal: "CON 11.3", with the relic "CON 11.3 (11.8 with the relic)".
 - **Minor effects, 1% a point from 10** (sketch) (D-0298, D-0320):
   - STR +damage; DEX +attack speed (shorter cooldowns); CON +HP%; CHA +quest gold, summed over the squad (D-0298).
   - INT +1% a point to every non-battle skill's working level, on top of the skill's own attribute factor below, at home and in checks; merc XP no longer reads INT (D-0334, replacing D-0298's +merc XP). A weak ability fights at its base skill's level without it (Claude's reading).
-- **Every skill has an attribute, and it changes the skill's level everywhere the skill is used:** at home (work points and Job output), in checks, and in the fight as its ability's level (D-0346, D-0325, D-0324, D-0332). The level it works at = effective skill level × (1 + 5% × (attribute − 10)): Athletics 5 with CON 12 works at 5.5; a 15 is +25%; points below 10 lower it the same way (Claude's reading). This replaces D-0298's "+1% worker output a point". Battle skills follow the same rule, three per attribute (table below); STR, DEX and CON keep their small fight-wide effects above as well (D-0332). The card shows both: "Cooking 5 (5.5 with CON 12)", and INT's 1% when it moves a non-battle skill: "Cooking 5 (5.7 with CON 12, INT 14)" (D-0334).
+- **Every skill has an attribute, and it changes the skill's level everywhere the skill is used:** at home (work points and Job output), in checks, and in the fight as its ability's level (D-0346, D-0325, D-0324, D-0332). The level it works at = effective skill level × (1 + 5% × (attribute − 10)): Athletics 5 with CON 12 works at 5.5; a 15 is +25%; points below 10 lower it the same way (Claude's reading). This replaces D-0298's "+1% worker output a point". Battle skills follow the same rule, three per attribute (table below); STR, DEX and CON keep their small fight-wide effects above as well (D-0332). The card shows both: "Cooking 5 (5.5 with CON 12.0)", and INT's 1% when it moves a non-battle skill: "Cooking 5 (5.7 with CON 12.0, INT 14.0)" (D-0334, D-0457: one decimal).
 
 ### Skills
 - **Three kinds** (D-0296, D-0298); the list can grow with buildings.
@@ -139,7 +140,7 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 
 ### Relics on the merc
 - **A merc has a room relic slot (raises Morale) and one equipped relic slot,** both Type-gated; the AI picks the Types (D-0427). Slot rules: Relic slots and the rating, below.
-- **An Attribute quality on the equipped relic applies to that merc** (D-0427). What a Skill quality on it does is open ([forge.md](forge.md)).
+- **An Attribute quality on the equipped relic applies to that merc** (D-0427): +0.5 to that attribute a star, cap +2, kept in tenths (D-0457, placeholder). What a Skill quality on it does is open ([forge.md](forge.md)).
 - **A thrall's cell has one relic slot** (D-0300, D-0427, D-0428).
 
 ## Recruiting and dismissing
@@ -265,7 +266,7 @@ None.
 10. A merc has 0, 1 or 2 battle skills (D-0298); a new game's first starter is 4★ with two battle skills, the other two 1★ with a battle count rolled like any recruit's (D-0331).
 10a. Every merc, captive and thrall has exactly 2 abilities: its battle skills' plus weak ones; its two weak abilities differ, and each sits on a non-battle skill in star order (D-0331).
 10b. A weak ability's level is its base skill's effective level × its attribute factor (D-0331, D-0332); a fight gives its base skill the fight's skill XP (D-0331).
-11. Attributes are 5–15 at roll, fixed for life except through traits and injuries; each attribute's effect is linear in its distance from 10 (D-0298, D-0320).
+11. Attributes are 5.0–15.0 at roll, stored as whole tenths, fixed for life except through traits, injuries and the equipped relic; each attribute's effect is linear in its unrounded distance from 10 (D-0298, D-0320, D-0457).
 11a. Every skill works, at home, in checks and as its ability's level in the fight, at its effective level × (1 + 0.05 × (its attribute − 10)) (D-0346, D-0325, D-0332).
 11b. Every battle skill has an attribute, and the card's skills table lists battle skills with it (D-0332).
 12. A merc has exactly one race, one gender and one background, 1–3 personality traits and never both ends of a pair (D-0298).
@@ -273,7 +274,7 @@ None.
 14. A merc at 0 HP takes 1 injury; each injury is −4 to one attribute until the Infirmary heals it; the 4th injury kills (D-0298, D-0305).
 14a. HP is full when the squad comes home, unless every Medicine good is out of stock: then the wounded keep their HP into next week, shown as "no medicine: the wounded stay wounded" (D-0305, D-0451, built).
 15. A merc has a room relic slot and one equipped relic slot, both Type-gated; a thrall's cell has one relic slot (D-0300, D-0427, D-0428).
-16. An Attribute quality on a merc's equipped relic applies to that merc (D-0427).
+16. An Attribute quality on a merc's equipped relic applies to that merc, a fractional amount a star kept in tenths (D-0427, D-0457).
 17. A recruit can be hired only into a free Dormitory room, a captive kept only into a free pen, and a captive upgraded to a thrall only into a free cell for its gold fee (D-0300, D-0428).
 18. Dismissing removes the merc for good; no action sells a merc (D-0291, D-0301).
 19. A thrall can never be put on a quest squad or into a merc-only slot; a captive never quests, works or holds a Job (D-0299, D-0428).

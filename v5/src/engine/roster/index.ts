@@ -10,7 +10,7 @@
 // it) the engine's own pick from the deal stands.
 
 import { P, levelRow, workW } from '../params';
-import { chance, int, pick, shuffle, weighted, type RngState } from '../rng';
+import { chance, float, int, pick, shuffle, weighted, type RngState } from '../rng';
 import {
   ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, GENDERS, GOODS, INJURIES, JOBS, LEDGER, MARKS, MOODS,
   PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_ABILITIES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
@@ -20,7 +20,7 @@ import {
 import type {
   AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WeakAbilityState, WorkLine, WornEffect,
 } from '../types';
-import { allUnits, err, findUnit, idNum, newId, round1, tally } from '../util';
+import { allUnits, clamp, err, findUnit, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
 import { applyForgeCommand, drawKind, forgeChoices, forgeOpen, materialSummary, newMaterial, qualityText, traitSell, traitText } from './forge';
 import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText, styleDeal, ticketLine } from '../text';
 
@@ -40,16 +40,30 @@ export function newRoster(): RosterState {
 
 // ------------------------------------------------------------ reading a merc
 
-/** An attribute as it reads now: rolled + race and trait shifts + injuries (D-0298, D-0305) + the equipped relic's Attribute quality (D-0431). */
-export function attr(m: Merc, a: Attr): number {
+/**
+ * D-0457: an attribute as it reads now, in whole tenths (a 10 is 100): rolled + race and trait shifts + injuries (D-0298, D-0305)
+ * + the equipped relic's Attribute quality (D-0431), every part stored in tenths. `relic: false` leaves the relic out (the card's
+ * "CON 11.3 (11.8 with the relic)").
+ */
+export function attrTenths(m: Merc, a: Attr, relic = true): number {
   let v = m.attrs[a];
   for (const t of m.traits) v += (t.kind === 'race' ? RACE_ATTRS[t.name as Race]?.[a] : TRAIT_ATTRS[t.name]?.[a]) ?? 0;
-  for (const i of m.injuries) if (i.attr === a) v += P.roster.injuryAttr;
-  return v + (m.worn?.attrs[a] ?? 0);
+  for (const i of m.injuries) if (i.attr === a) v += P.roster.injuryAttrTenths;
+  return v + (relic ? m.worn?.attrs[a] ?? 0 : 0);
+}
+/**
+ * D-0457: an attribute's distance from 10 in points (113 tenths → 1.3), derived transiently for the formulas that read it (the
+ * skill factor 1 + 5% × (attribute − 10), the 1% a point effects); never saved.
+ */
+export const attrFrom10 = (m: Merc, a: Attr): number => (attrTenths(m, a) - 100) / 10;
+/** D-0457: an attribute for the screens, one decimal: "11.3", or "11.3 (11.8 with the relic)" when the equipped relic moves it. */
+export function attrText(m: Merc, a: Attr): string {
+  const own = attrTenths(m, a, false), all = attrTenths(m, a);
+  return all !== own ? `${tenths(own)} (${tenths(all)} with the relic)` : tenths(own);
 }
 export const hasTrait = (m: Merc, name: string): boolean => m.traits.some(t => t.name === name);
-/** D-0298, D-0320: an attribute's minor effect, linear in its distance from 10 (1% a point, sketch). */
-export const attrBonus = (m: Merc, a: Attr): number => P.roster.attrEffect * (attr(m, a) - 10);
+/** D-0298, D-0320: an attribute's minor effect, linear in its distance from 10 (1% a point, sketch; D-0457: unrounded). */
+export const attrBonus = (m: Merc, a: Attr): number => P.roster.attrEffect * attrFrom10(m, a);
 
 /** D-0298: soft star cap on the trained level: 4 a star plus 1, floor 5; 5★ none. */
 export function starCap(star: number): number {
@@ -69,10 +83,10 @@ export function trainedLevel(m: Merc, skill: SkillName): number {
  */
 export function skillLevel(m: Merc, skill: SkillName): number {
   const t = trainedLevel(m, skill);
-  return t ? t + (m.worn?.skills[skill] ?? 0) : 0;
+  return t ? t + wornBonus(m, skill) : 0;
 }
-/** D-0431: what the equipped relic adds to a skill's level (0: nothing worn, or a skill the merc does not hold). */
-export const wornBonus = (m: Merc, skill: SkillName): number => (trainedLevel(m, skill) ? m.worn?.skills[skill] ?? 0 : 0);
+/** D-0431: what the equipped relic adds to a skill's level (0: nothing worn, or a skill the merc does not hold); D-0457: stored in tenths, read as levels. */
+export const wornBonus = (m: Merc, skill: SkillName): number => (trainedLevel(m, skill) ? (m.worn?.skills[skill] ?? 0) / 10 : 0);
 
 /** The attribute a skill reads: D-0298's pairs for work skills, D-0332's for battle skills. Every skill has one. */
 export const skillAttr = (skill: SkillName): Attr => SKILL_ATTR[skill];
@@ -87,9 +101,9 @@ export function effLevel(m: Merc, skill: SkillName): number {
   return attrLevel(m, skill) * intFactor(m, skill);
 }
 /** D-0325's part alone: the effective skill level × its attribute factor (what an ability fights at, D-0332). */
-const attrLevel = (m: Merc, skill: SkillName): number => Math.max(0, skillLevel(m, skill) * (1 + P.roster.skillAttr * (attr(m, skillAttr(skill)) - 10)));
+const attrLevel = (m: Merc, skill: SkillName): number => Math.max(0, skillLevel(m, skill) * (1 + P.roster.skillAttr * attrFrom10(m, skillAttr(skill))));
 /** D-0334: INT's small effect: a non-battle skill works at × (1 + 1% a point of INT from 10); battle skills 1. */
-const intFactor = (m: Merc, skill: SkillName): number => (isBattleSkill(skill) ? 1 : 1 + P.roster.intSkill * (attr(m, 'INT') - 10));
+const intFactor = (m: Merc, skill: SkillName): number => (isBattleSkill(skill) ? 1 : 1 + P.roster.intSkill * attrFrom10(m, 'INT'));
 
 /**
  * D-0332 (D-0331 for weak abilities): the level an ability fights at: its skill's level × its attribute factor, floor 1.
@@ -99,8 +113,8 @@ export const abilityLevel = (m: Merc, skill: SkillName): number => Math.max(1, a
 
 /** The attributes that move a skill's working level, for the screens: "CON 12"; a non-battle skill adds INT's 1% (D-0334): "STR 12, INT 11". */
 export function levelWhy(m: Merc, skill: SkillName): string {
-  const a = skillAttr(skill), int = a !== 'INT' && intFactor(m, skill) !== 1 ? `, INT ${attr(m, 'INT')}` : '', w = wornBonus(m, skill);
-  return `${a} ${attr(m, a)}${int}${w ? `, relic +${round1(w)}` : ''}`;
+  const a = skillAttr(skill), int = a !== 'INT' && intFactor(m, skill) !== 1 ? `, INT ${tenths(attrTenths(m, 'INT'))}` : '', w = m.worn?.skills[skill] ?? 0;
+  return `${a} ${tenths(attrTenths(m, a))}${int}${w && trainedLevel(m, skill) ? `, relic +${tenths(w)}` : ''}`;
 }
 
 /** D-0325, for the screens: "5" or "5 (5.5 with CON 12)", the effective level and, when the attribute moves it, the level it works at. */
@@ -114,7 +128,7 @@ export const workingLevel = (m: Merc): number => Math.min(m.level, Math.max(1, m
 
 /** HP from the working level (D-0390) and CON (balance.md: a bare merc's HP from the level table, 100 × 1.2^(L−1); CON +1% a point from 10). */
 export function maxHp(m: Merc): number {
-  return Math.round(levelRow(workingLevel(m)).mercHp * (1 + P.fight.attrHp * (attr(m, 'CON') - 10)));
+  return Math.round(levelRow(workingLevel(m)).mercHp * (1 + P.fight.attrHp * attrFrom10(m, 'CON')));
 }
 
 /** Weekly wage = round(2 × W(level)) (balance.md; D-0291: rises with level), Temperate −20% / Greedy +20% (D-0298). Thralls draw none (mercs.md Open details). */
@@ -325,36 +339,53 @@ export function dealAsk(r: RngState, kind: keyof typeof P.slots.askTypes): Relic
 }
 
 /**
- * D-0431 (forge.md Open, Claude's lean): what a relic does in a merc's equipped slot: each Skill quality raises that skill's working
- * level P.slots.skillPerStar a star (Combat: every non-magic battle skill; Magic: the five Magic skills), each Attribute quality that
- * attribute P.slots.attrPerStar a star; each capped (skillCap, attrCap). Element and Style qualities do nothing there.
+ * D-0431 (forge.md Open, Claude's lean), D-0457: what a relic does in a merc's equipped slot, in whole tenths: each Skill quality
+ * raises that skill's working level P.slots.skillPerStarTenths a star (Combat: every non-magic battle skill; Magic: the five Magic
+ * skills), each Attribute quality that attribute P.slots.attrPerStarTenths a star; each capped (skillCapTenths, attrCapTenths).
+ * Element and Style qualities do nothing there. A half star (1½★) rounds to the nearest tenth.
  */
 export function equipEffect(relic: Relic): WornEffect {
   const out: WornEffect = { relic: relic.id, skills: {}, attrs: {} }, k = P.slots;
   for (const q of relic.qualities) {
     if (q.group === 'Attribute' && (ATTRS as readonly string[]).includes(q.value)) {
       const a = q.value as Attr;
-      out.attrs[a] = Math.min(k.attrCap, (out.attrs[a] ?? 0) + q.star * k.attrPerStar);
+      out.attrs[a] = Math.min(k.attrCapTenths, (out.attrs[a] ?? 0) + Math.round(q.star * k.attrPerStarTenths));
     }
     if (q.group !== 'Skill') continue;
     const skills: readonly SkillName[] = q.value === 'Combat' ? BATTLE_SKILLS.filter(b => !isMagic(b)) : q.value === 'Magic' ? BATTLE_SKILLS.filter(isMagic)
       : isWorkSkill(q.value) ? [q.value] : [];
-    for (const sk of skills) out.skills[sk] = Math.min(k.skillCap, (out.skills[sk] ?? 0) + q.star * k.skillPerStar);
+    for (const sk of skills) out.skills[sk] = Math.min(k.skillCapTenths, (out.skills[sk] ?? 0) + Math.round(q.star * k.skillPerStarTenths));
   }
   return out;
 }
 const isMagic = (b: string): boolean => b.endsWith(' Magic');
-/** D-0431: an equipped relic's effect as a short line ("+0.8 Doctor, +2 STR"; "no Skill or Attribute quality"); with `m`, a skill it does not hold is marked. */
+/** D-0431: an equipped relic's effect as a short line ("+0.8 Doctor, +1.0 STR"; "no Skill or Attribute quality"); with `m`, a skill it does not hold is marked. */
 export function equipText(relic: Relic, m?: Merc): string {
   const e = equipEffect(relic), q = relic.qualities.filter(x => x.group === 'Skill' && (x.value === 'Combat' || x.value === 'Magic'));
   const umbrella = new Set(q.map(x => x.value));
   const skills = Object.entries(e.skills).filter(([sk]) => !(umbrella.has('Combat') && isBattleSkill(sk) && !isMagic(sk)) && !(umbrella.has('Magic') && isMagic(sk)));
   const parts = [
-    ...skills.map(([sk, v]) => `+${round1(v!)} ${sk}${m && !m.skills[sk as SkillName] ? ' (not held)' : ''}`),
-    ...q.map(x => `+${round1(Math.min(P.slots.skillCap, x.star * P.slots.skillPerStar))} every ${x.value === 'Combat' ? 'non-magic battle' : 'Magic'} skill`),
-    ...Object.entries(e.attrs).map(([a, v]) => `+${round1(v!)} ${a}`),
+    ...skills.map(([sk, v]) => `+${tenths(v!)} ${sk}${m && !m.skills[sk as SkillName] ? ' (not held)' : ''}`),
+    ...q.map(x => `+${tenths(Math.min(P.slots.skillCapTenths, Math.round(x.star * P.slots.skillPerStarTenths)))} every ${x.value === 'Combat' ? 'non-magic battle' : 'Magic'} skill`),
+    ...Object.entries(e.attrs).map(([a, v]) => `+${tenths(v!)} ${a}`),
   ];
   return parts.join(', ') || 'no Skill or Attribute quality';
+}
+
+/**
+ * D-0298, D-0457: one attribute in whole tenths. The whole value comes from D-0298's bell curve (P.roster.attrOdds, in tenths) and
+ * is spread evenly over its tenths (P.roster.attrSpread: a draw of 10 is 95 to 104), clamped to P.roster.attrRange (50 to 150).
+ * One s.rng draw does both: where it falls in the curve picks the whole value, and where it falls inside that value's band picks
+ * the tenth, so the stream (and every whole value a seed rolls) is the same as before the tenths.
+ */
+export function rollAttr(r: RngState): number {
+  const p = P.roster, odds = p.attrOdds, total = odds.reduce((a, x) => a + x[1], 0), [lo, hi] = p.attrSpread, n = hi - lo + 1;
+  let roll = float(r) * total;
+  for (const [v, w] of odds) {
+    if (roll < w) return clamp(v + lo + Math.min(n - 1, Math.floor((roll / w) * n)), p.attrRange[0], p.attrRange[1]);
+    roll -= w;
+  }
+  return clamp(odds[odds.length - 1]![0] + hi, p.attrRange[0], p.attrRange[1]);
 }
 
 /** D-0299, D-0303: a room's (cell's) wants follow its unit: one Style (its race's about half the time), one quality, one random. */
@@ -374,7 +405,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   // D-0428: a captive is made as a thrall-to-be (its `c` id, its cell's slot Type, no equipped slot), so the upgrade keeps it whole
   const held = !!(opts.thrall || opts.captive);
   const r = s.rng, p = P.roster, id = newId(s, held ? 'c' : 'm'), star = opts.star ?? 1;
-  const attrs = Object.fromEntries(ATTRS.map(a => [a, weighted(r, p.attrOdds, x => x[1])[0]])) as Record<Attr, number>;
+  const attrs = Object.fromEntries(ATTRS.map(a => [a, rollAttr(r)])) as Record<Attr, number>;
   const race = pick(r, RACES), gender = pick(r, GENDERS), background = pick(r, Object.keys(BACKGROUNDS));
   const skew = BACKGROUNDS[background] ?? [];
 
@@ -672,7 +703,7 @@ export const unitSummary = (m: Merc): string => {
   const top = Object.entries(m.skills).filter(([, v]) => v!.star > 1).sort((a, b) => b[1]!.star - a[1]!.star).map(([k, v]) => `${k} ${starText(v!.star)}`);
   const bs = [...m.battle.map(b => `${b.name} (${b.skill})`), ...m.weak.map(w => `${w.name} (weak, ${w.base})`)].join(', ');
   // D-0325: an attribute scales every skill it pairs with (±5% a point from 10, D-0346), so the keep / hire choice shows them (E-0039 playtest r5)
-  const at = ATTRS.map(a => `${a} ${attr(m, a)}`).join(' ');
+  const at = ATTRS.map(a => `${a} ${tenths(attrTenths(m, a))}`).join(' '); // D-0457: one decimal
   return `${m.thrall ? 'thrall' : m.captive ? 'captive' : 'recruit'}; ${bs || 'no ability'}; ${top.join(', ') || 'no starred skill'}; ${at}`;
 };
 export const relicSummary = (x: Relic): string =>
@@ -983,7 +1014,7 @@ export function injure(s: GameState, id: string, ev: GameEvent[]): boolean {
   if (!m) return false;
   const name = pick(s.rng, Object.keys(INJURIES).filter(n => !m.injuries.some(i => i.name === n)));
   m.injuries.push({ name, attr: INJURIES[name]!, wp: 0, week: s.week });
-  ev.push({ t: 'injury', unit: id, injury: name, text: `${m.name} is injured: ${name} (${INJURIES[name]} ${P.roster.injuryAttr}; ${m.injuries.length}/${P.roster.maxInjuries}).` });
+  ev.push({ t: 'injury', unit: id, injury: name, text: `${m.name} is injured: ${name} (${INJURIES[name]} ${signedTenths(P.roster.injuryAttrTenths)}; ${m.injuries.length}/${P.roster.maxInjuries}).` });
   if (m.injuries.length > P.roster.maxInjuries) { killMerc(s, id, ev); return true; }
   return false;
 }

@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import {
-  artKey, attr, canLevelUp, effLevel, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newTicket, sellables, sellThing,
+  artKey, attrTenths, canLevelUp, effLevel, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newTicket, sellables, sellThing,
   skillLevel, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, weakBases,
 } from '../src/engine/roster';
 import { fightMerc } from '../src/engine/fight';
@@ -81,7 +81,7 @@ describe('mercs.md checklist: levels, XP and Morale', () => {
 
   it('M4: merc XP from work, the Training Pit Trainee Job and the quest; skill XP only in the skill used', () => {
     const s = game(), [a, b, c] = s.roster.mercs as [Merc, Merc, Merc];
-    for (const m of [a, b, c]) { m.attrs.INT = 10; m.traits = m.traits.filter(t => !TRAIT_ATTRS[t.name]?.INT && t.kind !== 'race'); }
+    for (const m of [a, b, c]) { m.attrs.INT = 100; m.traits = m.traits.filter(t => !TRAIT_ATTRS[t.name]?.INT && t.kind !== 'race'); }
     for (const m of [a, b, c]) m.morale = 1e9; // D-0390: support is not what this test is about
     const before = JSON.parse(JSON.stringify(a.skills)) as Merc['skills'];
     weeklyXp(s, [
@@ -174,12 +174,12 @@ describe('mercs.md checklist: rolling a merc', () => {
     const avg = (xs: number[]): number => xs.reduce((a, b) => a + b, 0) / xs.length;
     expect(avg(hi)).toBeGreaterThan(avg(lo) + 0.5);
   });
-  it('M11: attributes roll 5–15; only traits and injuries shift them', () => {
-    for (const m of ms) for (const v of Object.values(m.attrs)) { expect(v).toBeGreaterThanOrEqual(5); expect(v).toBeLessThanOrEqual(15); }
+  it('M11: attributes roll 5.0–15.0 in whole tenths; only traits and injuries shift them', () => {
+    for (const m of ms) for (const v of Object.values(m.attrs)) { expect(Number.isInteger(v)).toBe(true); expect(v).toBeGreaterThanOrEqual(50); expect(v).toBeLessThanOrEqual(150); }
     const m = { ...ms[0]!, traits: [] as Merc['traits'] };
-    expect(attr(m, 'STR')).toBe(m.attrs.STR);
+    expect(attrTenths(m, 'STR')).toBe(m.attrs.STR);
     const hurt = { ...m, injuries: [{ name: 'Broken Arm', attr: 'STR' as const, wp: 0, week: 1 }] };
-    expect(attr(hurt, 'STR')).toBe(m.attrs.STR - 4);
+    expect(attrTenths(hurt, 'STR')).toBe(m.attrs.STR - 40);
   });
   it('M12/M13: one race, gender, background; 1–3 personality, never both ends; backgrounds shift no attribute', () => {
     for (const m of ms) {
@@ -201,7 +201,7 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
     const s = game(), m = s.roster.mercs[0]!, ev: GameEvent[] = [];
     for (let i = 0; i < 3; i++) expect(injure(s, m.id, ev)).toBe(false);
     expect(m.injuries).toHaveLength(3);
-    for (const inj of m.injuries) expect(attr(m, inj.attr)).toBeLessThanOrEqual(attr({ ...m, injuries: [] }, inj.attr) - 4);
+    for (const inj of m.injuries) expect(attrTenths(m, inj.attr)).toBeLessThanOrEqual(attrTenths({ ...m, injuries: [] }, inj.attr) - 40);
     expect(injure(s, m.id, ev)).toBe(true);
     expect(s.roster.mercs.find(x => x.id === m.id)).toBeUndefined();
     expect(s.roster.fallen.at(-1)).toMatchObject({ id: m.id, cause: 'injury' });
@@ -574,7 +574,7 @@ describe('D-0331: one 4★ starter; weak abilities fill every merc to two', () =
     s.roster.mercs.push(m);
     m.level = 6; m.moraleLevel = 6; m.skills[w.base]!.level = 4;
     const a = SKILL_ATTR[w.base];
-    m.attrs[a] += 10 - attr(m, a); // the base skill's attribute at 10 (D-0332's factor, tested in fight.test.ts)
+    m.attrs[a] += 100 - attrTenths(m, a); // the base skill's attribute at 10 (D-0332's factor, tested in fight.test.ts)
     const at = (): number => fightMerc(s, m, maxHp(m)).abilities.find(a => a.weak && a.skill === w.base)!.level;
     expect(at()).toBe(skillLevel(m, w.base));
     expect(at()).toBe(4);
@@ -598,23 +598,23 @@ describe('D-0334: INT raises non-battle skills 1% a point, not merc XP', () => {
   it('a non-battle skill works at × (1 + 1% a point of INT from 10) on top of its own attribute; a battle skill is untouched', () => {
     const s = game(), m = s.roster.mercs[0]!;
     m.traits = m.traits.filter(t => t.kind !== 'race' && !TRAIT_ATTRS[t.name]); m.injuries = [];
-    for (const k of Object.keys(m.attrs) as (keyof typeof m.attrs)[]) m.attrs[k] = 10;
+    for (const k of Object.keys(m.attrs) as (keyof typeof m.attrs)[]) m.attrs[k] = 100;
     m.level = 8; m.moraleLevel = 20;
     m.skills.Mining = { star: 1, level: 5, xp: 0 };
     m.skills.Polearm = { star: 2, level: 5, xp: 0 };
     expect(effLevel(m, 'Mining')).toBeCloseTo(5, 6);
-    m.attrs.INT = 14;
+    m.attrs.INT = 140;
     expect(effLevel(m, 'Mining')).toBeCloseTo(5 * (1 + 4 * P.roster.intSkill), 6);
     expect(effLevel(m, 'Polearm')).toBeCloseTo(5, 6);
-    m.attrs.STR = 12; // Mining's own attribute (D-0325) and INT's 1% multiply
+    m.attrs.STR = 120; // Mining's own attribute (D-0325) and INT's 1% multiply
     expect(effLevel(m, 'Mining')).toBeCloseTo(5 * 1.1 * (1 + 4 * P.roster.intSkill), 6);
-    expect(effLevelText(m, 'Mining')).toBe('5 (5.7 with STR 12, INT 14)');
-    m.attrs.INT = 7;
+    expect(effLevelText(m, 'Mining')).toBe('5 (5.7 with STR 12.0, INT 14.0)');
+    m.attrs.INT = 70;
     expect(effLevel(m, 'Mining')).toBeCloseTo(5 * 1.1 * (1 - 3 * P.roster.intSkill), 6);
   });
   it('merc XP does not read INT', () => {
     const s = game(), [a, b] = s.roster.mercs as [Merc, Merc];
-    a.attrs.INT = 4; b.attrs.INT = 17;
+    a.attrs.INT = 40; b.attrs.INT = 170;
     weeklyXp(s, [
       { unit: a.id, building: 'Farm', job: 'Farmer', wp: 1, made: {} },
       { unit: b.id, building: 'Farm', job: 'Farmer', wp: 1, made: {} },

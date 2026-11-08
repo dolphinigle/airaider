@@ -1180,12 +1180,12 @@ function relicAct(s: GameState): Act | null {
   }
   return best?.act ?? swap?.act ?? null;
 }
-/** What an equipped relic adds to a merc, in skill levels (an attribute point counts as a fifth of a level: its 5% a point at level ~4). */
+/** What an equipped relic adds to a merc, in skill levels (an attribute point counts as a fifth of a level: its 5% a point at level ~4); D-0457: the effect is in tenths. */
 function equipValue(s: GameState, r: Relic, unit: string): number {
   const m = s.roster.mercs.find(x => x.id === unit);
   if (!m) return 0;
   const e = equipEffect(r);
-  return Object.entries(e.skills).reduce((a, [k, v]) => a + (m.skills[k as SkillName] ? v! : 0), 0) + Object.values(e.attrs).reduce((a, v) => a + v! / 5, 0);
+  return (Object.entries(e.skills).reduce((a, [k, v]) => a + (m.skills[k as SkillName] ? v! : 0), 0) + Object.values(e.attrs).reduce((a, v) => a + v! / 5, 0)) / 10;
 }
 
 /**

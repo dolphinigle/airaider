@@ -54,7 +54,7 @@ function week(s: GameState, away: string[] = []): GameEvent[] {
 function plain(m: Merc, skills: Record<string, number> = {}): Merc {
   m.traits = m.traits.filter(t => t.kind === 'race' || t.kind === 'gender');
   m.traits = m.traits.map(t => (t.kind === 'race' ? { ...t, name: 'human' } : t));
-  for (const a of Object.keys(m.attrs) as (keyof Merc['attrs'])[]) m.attrs[a] = 10;
+  for (const a of Object.keys(m.attrs) as (keyof Merc['attrs'])[]) m.attrs[a] = 100;
   for (const [k, lv] of Object.entries(skills)) (m.skills as Record<string, unknown>)[k] = { star: 3, level: lv, xp: 0 };
   m.level = Math.max(m.level, ...Object.values(skills));
   m.moraleLevel = 20;
@@ -192,7 +192,7 @@ describe('work and production (B9–B14, B28)', () => {
   it('B10: output = Σ[W × (1 + worker mods)] × (1 + building mods), W = 1 + 0.35(skill − 1)', () => {
     const s = rich(), [a, b] = s.roster.mercs.map(m => plain(m, { Nature: 5 }));
     a!.traits.push({ kind: 'personality', name: 'Diligent' });
-    a!.attrs.INT = 13; // Nature's attribute: D-0325, level 5 works at 5 × 1.15 = 5.75, × 1.03 for INT's own 1% a point (D-0334)
+    a!.attrs.INT = 130; // Nature's attribute: D-0325, level 5 works at 5 × 1.15 = 5.75, × 1.03 for INT's own 1% a point (D-0334)
     run(s, { t: 'buy', building: 'Farm', node: 'slot0' });
     run(s, { t: 'buy', building: 'Farm', node: 'eff' });
     run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
@@ -267,16 +267,16 @@ describe('work and production (B9–B14, B28)', () => {
   });
   it('D-0346: a Job\'s skill works at its level × (1 + 5% a point of its attribute from 10), in W and the assign preview', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Athletics: 5 });
-    m.attrs.CON = 12; // Athletics' attribute (D-0298), +10% at CON 12 (D-0346)
+    m.attrs.CON = 120; // Athletics' attribute (D-0298), +10% at CON 12 (D-0346)
     expect(effLevel(m, 'Athletics')).toBeCloseTo(5.5);
     run(s, { t: 'assign', unit: m.id, building: 'Work Yard', job: 0 });
     week(s);
     expect(s.base.output['Work Yard']).toBeCloseTo(workW(5.5) * (1 + buildingMods(s, s.base.buildings['Work Yard']!, activeNodes(s, s.base.buildings['Work Yard']!), 0)));
-    m.attrs.CON = 8; // below 10 lowers it the same way
+    m.attrs.CON = 80; // below 10 lowers it the same way
     expect(effLevel(m, 'Athletics')).toBeCloseTo(4.5);
     // D-0332: a battle skill reads its attribute the same way (Two-handed: STR)
     m.skills['Two-handed'] = { star: 2, level: 5, xp: 0 };
-    m.attrs.STR = 15;
+    m.attrs.STR = 150;
     expect(effLevel(m, 'Two-handed')).toBeCloseTo(5 * (1 + 5 * P.roster.skillAttr));
   });
   it('B12: making a unit consumes its recipe; a good whose inputs are missing is not made', () => {

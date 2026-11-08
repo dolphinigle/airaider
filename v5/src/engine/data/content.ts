@@ -58,9 +58,9 @@ export type TraitKind = 'race' | 'gender' | 'background' | 'body' | 'mark' | 'pe
 
 export const RACES = ['human', 'wolfkin', 'catfolk', 'elf', 'dragonkin', 'orc'] as const;
 export type Race = (typeof RACES)[number];
-/** D-0298: race attribute shifts. */
+/** D-0298: race attribute shifts, in whole tenths (D-0457: +1 is 10). */
 export const RACE_ATTRS: Record<Race, Partial<Record<Attr, number>>> = {
-  human: {}, wolfkin: { DEX: 1, INT: -1 }, catfolk: { CHA: 1, CON: -1 }, elf: { INT: 1, STR: -1 }, dragonkin: { CON: 1, DEX: -1 }, orc: { STR: 1, CHA: -1 },
+  human: {}, wolfkin: { DEX: 10, INT: -10 }, catfolk: { CHA: 10, CON: -10 }, elf: { INT: 10, STR: -10 }, dragonkin: { CON: 10, DEX: -10 }, orc: { STR: 10, CHA: -10 },
 };
 export const GENDERS = ['man', 'woman'] as const;
 
@@ -85,14 +85,14 @@ export const PERSONALITY_PAIRS: [string, string][] = [
   ['Brave', 'Craven'], ['Calm', 'Wrathful'], ['Humble', 'Proud'], ['Patient', 'Reckless'], ['Gregarious', 'Quiet'], ['Kind', 'Cruel'],
   ['Stubborn', 'Fickle'], ['Zealous', 'Cynical'], ['Chaste', 'Lustful'], ['Honest', 'Deceitful'], ['Temperate', 'Greedy'], ['Diligent', 'Lazy'],
 ];
-/** Attribute shifts of the traits that have them (D-0298 Traits). Effects beyond attributes (wage, output, Morale, damage) are read by name. */
+/** Attribute shifts of the traits that have them (D-0298 Traits), in whole tenths (D-0457: +1 is 10). Effects beyond attributes (wage, output, Morale, damage) are read by name. */
 export const TRAIT_ATTRS: Record<string, Partial<Record<Attr, number>>> = {
-  Strong: { STR: 1 }, Weak: { STR: -1 }, Tough: { CON: 1 }, Frail: { CON: -1 }, Nimble: { DEX: 1 }, Clumsy: { DEX: -1 }, Clever: { INT: 1 }, Dim: { INT: -1 },
-  Fat: { CON: 1 }, Skinny: { CON: -1 }, Handsome: { CHA: 1 }, 'Very Handsome': { CHA: 2 }, Beautiful: { CHA: 1 }, 'Very Beautiful': { CHA: 2 }, Ugly: { CHA: -1 }, 'Very Ugly': { CHA: -2 },
-  Brave: { STR: 1, DEX: -1 }, Craven: { DEX: 1, STR: -1 }, Calm: { CON: 1, STR: -1 }, Wrathful: { STR: 1, CON: -1 }, Humble: { CON: 1, CHA: -1 }, Proud: { CHA: 1, CON: -1 },
-  Patient: { CON: 1, DEX: -1 }, Reckless: { DEX: 1, CON: -1 }, Gregarious: { CHA: 1, INT: -1 }, Quiet: { INT: 1, CHA: -1 }, Kind: { CHA: 1, STR: -1 }, Cruel: { STR: 1, CHA: -1 },
-  Stubborn: { STR: 1, INT: -1 }, Fickle: { INT: 1, STR: -1 }, Zealous: { CON: 1, INT: -1 }, Cynical: { INT: 1, CON: -1 }, Chaste: { INT: 1, DEX: -1 }, Lustful: { DEX: 1, INT: -1 },
-  Honest: { CHA: 1, DEX: -1 }, Deceitful: { DEX: 1, CHA: -1 },
+  Strong: { STR: 10 }, Weak: { STR: -10 }, Tough: { CON: 10 }, Frail: { CON: -10 }, Nimble: { DEX: 10 }, Clumsy: { DEX: -10 }, Clever: { INT: 10 }, Dim: { INT: -10 },
+  Fat: { CON: 10 }, Skinny: { CON: -10 }, Handsome: { CHA: 10 }, 'Very Handsome': { CHA: 20 }, Beautiful: { CHA: 10 }, 'Very Beautiful': { CHA: 20 }, Ugly: { CHA: -10 }, 'Very Ugly': { CHA: -20 },
+  Brave: { STR: 10, DEX: -10 }, Craven: { DEX: 10, STR: -10 }, Calm: { CON: 10, STR: -10 }, Wrathful: { STR: 10, CON: -10 }, Humble: { CON: 10, CHA: -10 }, Proud: { CHA: 10, CON: -10 },
+  Patient: { CON: 10, DEX: -10 }, Reckless: { DEX: 10, CON: -10 }, Gregarious: { CHA: 10, INT: -10 }, Quiet: { INT: 10, CHA: -10 }, Kind: { CHA: 10, STR: -10 }, Cruel: { STR: 10, CHA: -10 },
+  Stubborn: { STR: 10, INT: -10 }, Fickle: { INT: 10, STR: -10 }, Zealous: { CON: 10, INT: -10 }, Cynical: { INT: 10, CON: -10 }, Chaste: { INT: 10, DEX: -10 }, Lustful: { DEX: 10, INT: -10 },
+  Honest: { CHA: 10, DEX: -10 }, Deceitful: { DEX: 10, CHA: -10 },
 };
 /** Body axes (D-0298): one trait per axis at most. */
 export const BODY_AXES: [string, string][] = [
@@ -101,7 +101,7 @@ export const BODY_AXES: [string, string][] = [
 export const MARKS = ['Sharp-eyed', 'Scarred'] as const;
 export const MOODS = ['Depressive', 'Pessimist', 'Optimist', 'Sanguine'] as const;
 
-/** D-0298, D-0305: injury traits, each −P.roster.injuryAttr to one attribute until treated. */
+/** D-0298, D-0305: injury traits, each P.roster.injuryAttrTenths to one attribute until treated. */
 export const INJURIES: Record<string, Attr> = {
   'Broken Arm': 'STR', 'Torn Muscle': 'STR', 'Bad Back': 'STR', 'Twisted Ankle': 'DEX', 'Sprained Wrist': 'DEX', Concussion: 'INT', 'Ringing Ears': 'INT',
   'Black Eye': 'CHA', Shaken: 'CHA', 'Cracked Ribs': 'CON', 'Deep Gash': 'CON', Fever: 'CON',
