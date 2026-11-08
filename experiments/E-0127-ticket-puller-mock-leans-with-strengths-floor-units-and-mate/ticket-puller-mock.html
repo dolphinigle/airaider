@@ -161,6 +161,8 @@ main { padding-block: 14px 40px; display: grid; gap: 16px; }
 .hs > span { position: absolute; top: 0; bottom: 0; left: 0; width: 50%; overflow: hidden; }
 .flavor { font-family: Georgia, serif; font-style: italic; font-size: .88rem; color: var(--muted); border-left: 3px solid var(--line); padding-left: 8px; }
 .oname { display: inline-flex; align-items: center; gap: 5px; }
+.sb { display: inline-flex; vertical-align: middle; }
+.stat .k .sb .sv { width: 16px; height: 16px; }
 .otab .ic { width: 28px; height: 28px; font-size: 15px; }
 /* tooltip: instant, on hover, focus and long-press */
 #tip { position: fixed; left: 0; top: 0; z-index: 300; max-width: min(280px, calc(100vw - 16px)); background: #0f0d14; color: #fff; border: 1px solid #6a6283; border-radius: 7px; padding: 6px 9px; font-size: .82rem; line-height: 1.35; pointer-events: none; box-shadow: 0 4px 14px rgba(0, 0, 0, .35); }
@@ -365,7 +367,7 @@ footer li { margin: 2px 0; }
       <li>Material: base star by tier (T1 1-2★ ... T5 3-4½★), quality star cap by tier 2½/3/3½/4½/5★ (a roll above the cap is clamped to it), 1-2 found qualities, leans on Type, found qualities (Element, Style, Attribute, with a star) and Skill (no star). The pull ladder climbs only the base star: stop 1★ 50%, 1½★ 60%, 2★ 70%, 2½★ 52%, 3★ 70%, 3½★ 75%, 4★ 80%, 4½★ 85%, 5★ stops (D-0304, D-0466 item 8).</li>
       <li>Prices: unit 30 g + each starred lean 25 g x 2^(star - 1½) x chance + each trait lean 15 g x chance (captives x0.8); Material 50 g x 2^(base - 1) plus its leans. Week labels per tier are only a feel.</li>
       <li>Body traits 0/1/2 at 70/27/3%, a mark 40%; race weights human 40, the other five 12 each; gender 50/50. The italic lines are templates in place of the AI.</li>
-      <li>Designer feedback 2026-11-08: icons over text. Skills, traits and found qualities are icons with the name on hover, strengths are badge icons (full shield 100%, three-quarter pie 75%, two-fifths pie 40%), stars are coloured star rows; words stay only in detail views (odds drawer, careful reveal, log).</li>
+      <li>Designer feedback 2026-11-08: icons over text. Skills, traits and found qualities are icons with the name on hover, strengths are badge icons (full shield 100%, three-quarter pie 75%, two-fifths pie 40%), stars are coloured star rows; names and strength words show only in tooltips, the Icon key and the copied log. A Material's name is its noun alone.</li>
     </ul>
   </footer>
 </main>
@@ -611,8 +613,7 @@ function pullMat(t) {
   const ladder = []; let s = t.base;
   while (true) { const st = s >= 5 ? 1 : STOP[s]; const roll = R(); const stopped = s >= 5 || roll < st; ladder.push({ s, stop: st, roll, stopped }); if (stopped) break; s += 0.5; }
   const noun = { Furniture: 'timber', Decor: 'glass', Tool: 'ingot', Literature: 'vellum', Baubles: 'gem', Restraint: 'chain', Equipment: 'hide', Provision: 'resin' }[typeLean[0] || pick(TYPES)];
-  const st = quals.find(q => q.g === 'style'), el = quals.find(q => q.g === 'element');
-  const name = [st ? st.name : null, el ? el.name.toLowerCase() + '-touched' : null, noun].filter(Boolean).join(' ');
+  const name = noun; // the qualities show as icons, never as words in the name
   return { kind: 'material', name: name[0].toUpperCase() + name.slice(1), quals, typeLean, skillLean, lr, ladder, base: t.base, craft: s, up: s > t.base, free, star: s };
 }
 function doPull(t) { return t.kind === 'material' ? pullMat(t) : pullUnit(t); }
@@ -627,18 +628,18 @@ const ICONS = {
   // work skills
   Cooking: '🍳', Crafting: '🪚', Tailoring: '🧵', Survival: '🏕️', Negotiation: '🤝', Intimidation: '😠', Artistry: '🎭', Leadership: '🚩', Lore: '📜', Smithing: '🔨', Roguery: '🗝️', 'Animal Handling': '🐴', Doctoring: '🩺', Alchemy: '⚗️',
   // battle skills
-  'Two-handed': '🪓', Polearm: '🔱', 'Weapon and Shield': '🛡️', 'Dual Wield': '⚔️', 'Single Weapon': '🤺', Unarmed: '👊', Shooting: '🏹', Throwing: '🎯', Berserk: '💢', 'Fire Magic': '☄️', 'Frost Magic': '❄️', 'Lightning Magic': '⚡', 'Animal Companion': '🦅', 'Holy Magic': '🌟', 'Dark Magic': '💀',
+  'Two-handed': '🪓', Polearm: '🔱', 'Weapon and Shield': '🛡️', 'Dual Wield': '⚔️', 'Single Weapon': '🤺', Unarmed: '👊', Shooting: '🏹', Throwing: '🎯', Berserk: '💢', 'Fire Magic': '💥', 'Frost Magic': '❄️', 'Lightning Magic': '⚡', 'Animal Companion': '🦅', 'Holy Magic': '📿', 'Dark Magic': '💀',
   // common skills and Material skill leanings
   Nature: '🌿', Athletics: '🏃', Mining: '⛏️', Combat: '🪖', Magic: '🔮',
   // race, gender, body traits, marks
   Human: '🧑', Wolfkin: '🐺', Catfolk: '🐱', Elf: '🧝', Dragonkin: '🐉', Orc: '👹', Male: '♂️', Female: '♀️',
-  Strong: '🏋️', Weak: '🍂', Tough: '🧱', Frail: '🦴', Nimble: '🐇', Clumsy: '🤕', Clever: '🦉', Dim: '💤', Tall: '🦒', Short: '🍄', Fat: '🍖', Skinny: '🥢', Handsome: '🌹', Ugly: '🐸', 'Sharp-eyed': '👁️', Scarred: '🩹',
+  Strong: '🏋️', Weak: '🍂', Tough: '🧱', Frail: '🦴', Nimble: '🐇', Clumsy: '🤕', Clever: '🦉', Dim: '💤', Tall: '🦒', Short: '🍄', Fat: '🍖', Skinny: '🦩', Handsome: '🌹', Ugly: '🐸', 'Sharp-eyed': '👁️', Scarred: '🩸',
   // Material Types
   Furniture: '🪑', Decor: '🖼️', Tool: '🔧', Literature: '📖', Baubles: '💎', Restraint: '⛓️', Equipment: '🧥', Provision: '🥫',
   // found qualities: Element, Style, Attribute
-  Fire: '🔥', Ice: '🧊', Thunder: '🌩️', Holy: '☀️', Dark: '🌑', Physical: '🪨',
+  Fire: '🔥', Ice: '🧊', Thunder: '🌩️', Holy: '☀️', Dark: '🌚', Physical: '🪨',
   Elven: '🌙', Tribal: '🥁', Arabesque: '🕌', Ancient: '🏛️', Martial: '🥋', Rustic: '🌾', Medieval: '🏰', Japanese: '⛩️', Tropical: '🌴', Classical: '🎻', Gothic: '🦇',
-  STR: '💪', DEX: '🪶', INT: '🧠', CHA: '💖', CON: '🫀',
+  STR: '💪', DEX: '🪶', INT: '🧠', CHA: '💖', CON: '🐢',
 };
 const GRP = { skill: 'sk', mskill: 'sk', common: 'sk', battle: 'bt', race: 'tr', gender: 'tr', body: 'tr', mark: 'tr', element: 'fq', style: 'fq', attr: 'fq', type: 'ty', base: 'bs' };
 const GLABEL = { skill: 'Skill', battle: 'Battle skill', common: 'Common skill', race: 'Race', gender: 'Gender', body: 'Body trait', mark: 'Mark', type: 'Material Type', element: 'Element', style: 'Style', attr: 'Attribute', mskill: 'Skill leaning (no star)' };
@@ -669,6 +670,7 @@ function strIcon(k) {
   return '<svg class="sv S-M" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="2.6 1.9"/><path fill="currentColor" d="M10 10V3.8A6.2 6.2 0 0 1 13.64 15.02Z"/></svg>';
 }
 function strWord(k) { return STR[k].word + ' (' + Math.round(STR[k].p * 100) + '%)'; }
+function strBadge(k, focus = true) { return '<span class="sb"' + tipAttrs([strWord(k)], focus) + '>' + strIcon(k) + '</span>'; }
 function markIcon(hit) {
   return hit ? '<svg class="mk" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7.5" style="fill:var(--hitF)"/><path d="M4.4 8.3l2.4 2.4 4.8-5.2" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
     : '<svg class="mk" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7.5" style="fill:var(--missF)"/><path d="M5.2 5.2l5.6 5.6M10.8 5.2l-5.6 5.6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>';
@@ -708,7 +710,7 @@ function oddsHTML(t) {
     let roll = '';
     if (l.star != null) { const fl = t.kind === 'material' ? l.star : Math.max(l.star, SKILL_MIN[l.name] || 0); roll = '<span class="oname">From ' + sr0(fl) + ' up:</span> ' + distHTML(t.kind === 'material' ? curve(fl, t.cap) : curve(fl)); }
     else roll = l.g === 'type' ? 'Type leaning (cheap Type at the forge)' : l.g === 'mskill' ? 'Skill leaning (no star)' : 'Applies as is';
-    rows += '<tr><td><span class="oname">' + icon(l.g, l.name, { nofocus: true }) + '<span>' + esc(l.name) + '<br><span class="muted">' + esc(GLABEL[l.g]) + '</span></span></span></td><td><span class="oname">' + strIcon(l.str) + '<b>' + st.word + ' ' + Math.round(st.p * 100) + '%</b></span></td><td>' + roll + '</td></tr>';
+    rows += '<tr><td>' + icon(l.g, l.name) + '</td><td><span class="oname">' + strBadge(l.str) + '<b>' + Math.round(st.p * 100) + '%</b></span></td><td>' + roll + '</td></tr>';
   }
   if (!rows) rows = '<tr><td colspan="3">No leans: everything rolls free.</td></tr>';
   let tail;
@@ -959,9 +961,9 @@ function renderLog() {
     box('Pulls / tickets', st.pulls + ' / ' + st.tickets) +
     box('Rated pulls', st.rp.good + ' good · ' + st.rp.meh + ' meh · ' + st.rp.bad + ' bad', st.rp.none + ' unrated') +
     box('Rated tickets', st.rt.good + ' good · ' + st.rt.meh + ' meh · ' + st.rt.bad + ' bad', st.rt.none + ' unrated') +
-    box('Guaranteed hit', frac(...st.byStr.G), st.byStr.G[0] + ' of ' + st.byStr.G[1]) +
-    box('Probably hit', frac(...st.byStr.P), st.byStr.P[0] + ' of ' + st.byStr.P[1] + ', missed ' + st.pMiss) +
-    box('Maybe hit', frac(...st.byStr.M), st.byStr.M[0] + ' of ' + st.byStr.M[1] + ', missed ' + st.mMiss) +
+    box(strBadge('G', false) + ' hit', frac(...st.byStr.G), st.byStr.G[0] + ' of ' + st.byStr.G[1]) +
+    box(strBadge('P', false) + ' hit', frac(...st.byStr.P), st.byStr.P[0] + ' of ' + st.byStr.P[1] + ', missed ' + st.pMiss) +
+    box(strBadge('M', false) + ' hit', frac(...st.byStr.M), st.byStr.M[0] + ' of ' + st.byStr.M[1] + ', missed ' + st.mMiss) +
     box('Units with a 3+ / 4+ / 5★ skill', frac(st.u3, st.units) + ' / ' + frac(st.u4, st.units) + ' / ' + frac(st.u5, st.units), st.units + ' units') +
     box('Materials surprise upward', frac(st.ups, st.mats), st.ups + ' of ' + st.mats);
   $('loglist').innerHTML = S.log.length ? S.log.slice().reverse().map(e => '<div><b>P' + e.n + '</b> ' + kindName(e.kind) + ' T' + e.tier + ' ' + (e.mode === 'careful' ? 'careful' : 'x' + e.tickets.length) + ' · best ' + fs(Math.max(...e.tickets.map(t => t.best))) + ' · leans ' + e.tickets.reduce((a, t) => a + t.leans.filter(l => l.hit).length, 0) + '/' + e.tickets.reduce((a, t) => a + t.leans.length, 0) + ' hit · ' + (e.rating ? 'felt <b>' + e.rating + '</b>' : 'unrated') + (e.kept ? ' · kept' : '') + '</div>').join('') : '<div class="muted">No pulls yet.</div>';
@@ -1002,7 +1004,7 @@ function sim100() {
   h += '<table class="simtab"><tr><th>Measure</th><th>Value</th></tr>';
   if (isMat) { const ups = res.filter(r => r.up).length; h += '<tr><td>Surprise upward</td><td class="n">' + ups + '%</td></tr><tr><td>Mean climb</td><td class="n">' + (res.reduce((a, r) => a + r.craft - r.base, 0) / N).toFixed(2) + '★</td></tr>'; }
   else { const c = k => res.filter(r => r.star >= k).length; h += '<tr><td>Best skill 3★+</td><td class="n">' + c(3) + '%</td></tr><tr><td>Best skill 4★+</td><td class="n">' + c(4) + '%</td></tr><tr><td>Best skill 5★</td><td class="n">' + c(5) + '%</td></tr><tr><td>Mean starred skills</td><td class="n">' + (res.reduce((a, r) => a + r.skills.length, 0) / N).toFixed(2) + '</td></tr>'; }
-  for (const k of ['G', 'P', 'M']) if (byStr[k][1]) h += '<tr><td>' + STR[k].word + ' leans hit</td><td class="n">' + byStr[k][0] + ' / ' + byStr[k][1] + ' (' + frac(byStr[k][0], byStr[k][1]) + ')</td></tr>';
+  for (const k of ['G', 'P', 'M']) if (byStr[k][1]) h += '<tr><td><span class="oname">' + strBadge(k, false) + 'leans hit</span></td><td class="n">' + byStr[k][0] + ' / ' + byStr[k][1] + ' (' + frac(byStr[k][0], byStr[k][1]) + ')</td></tr>';
   if (floorHits) h += '<tr><td>Starred leans that landed above the floor</td><td class="n">' + above + ' / ' + floorHits + ' (' + frac(above, floorHits) + ')</td></tr>';
   if (!one) h += '<tr><td>Mean price</td><td class="n">' + Math.round(tks.reduce((a, t) => a + t.price, 0) / N) + ' g</td></tr>';
   h += '</table></div>';
