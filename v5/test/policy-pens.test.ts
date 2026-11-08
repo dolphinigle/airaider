@@ -1,4 +1,4 @@
-// D-0428 stage S5: the auto-player with the pens (a simple sensible player: sells weak captives, fills a Captive buyer, trains toward
+// D-0428 stage S5: the auto-player with the pens (a simple sensible player: keeps captives while a pen is free (D-0448), fills a Captive buyer, trains toward
 // a buyer's ask at the Training Pit, upgrades a captive to a thrall when a cell is free and the fee is affordable) and its BT-011
 // switch HABITS.ignoreOptional (never the pens, never the forge). The pens also open from the Captives' Yard's card and a captive's
 // card (both UIs), and a captive's reveal makes the recruit AI call.
@@ -64,12 +64,23 @@ const bought = (picked: Command[]): boolean => picked.some(c => c.t === 'buyWare
 afterEach(() => setIgnoreOptional(false));
 
 describe('D-0428 S5: the auto-player with the pens', () => {
-  it('sells a weak captive no buyer wants and keeps the good one', () => {
+  it('keeps a weak captive while a pen is free (D-0448, E-0116: free pens hold stock for buyers and the Pit)', () => {
     const { s, caps } = pensBase([1, 3]);
     const r = playUntil(s, c => c.t === 'sell' && c.kind === 'captive');
-    expect(r.cmd).toMatchObject({ t: 'sell', kind: 'captive', id: caps[0]!.id });
-    expect(r.s.roster.pens.map(c => c.id)).toEqual([caps[1]!.id]);
-    expect(r.picked.some(c => c.t === 'sell' && c.id === caps[1]!.id)).toBe(false);
+    expect(r.cmd).toBeNull();
+    expect(r.s.roster.pens.map(c => c.id)).toEqual(caps.map(c => c.id));
+  });
+
+  it('with HABITS.keepCaptiveStar 2 sells a weak captive no buyer wants and keeps the good one', () => {
+    const was = HABITS.keepCaptiveStar;
+    HABITS.keepCaptiveStar = 2;
+    try {
+      const { s, caps } = pensBase([1, 3]);
+      const r = playUntil(s, c => c.t === 'sell' && c.kind === 'captive');
+      expect(r.cmd).toMatchObject({ t: 'sell', kind: 'captive', id: caps[0]!.id });
+      expect(r.s.roster.pens.map(c => c.id)).toEqual([caps[1]!.id]);
+      expect(r.picked.some(c => c.t === 'sell' && c.id === caps[1]!.id)).toBe(false);
+    } finally { HABITS.keepCaptiveStar = was; }
   });
 
   it('keeps a weak captive a Captive buyer wants, and fills the buyer with it', () => {

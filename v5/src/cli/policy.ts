@@ -34,6 +34,7 @@ import { needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../e
 export const HABITS = {
   minWin: 0.6,            // takes a quest only if the estimate clears it at least this often
   injuryCost: 0.5,        // a merc downed costs this × the easy quest's budget in the quest's value
+  deathCost: 0,           // B3 (E-0119): a merc expected to die (the shown odds' death share) costs this × the easy quest's budget in the quest's value
   maxInjuriesToGo: 1,     // a merc with more injuries than this stays home
   riskyWin: 0.9,          // ... with a badly hurt merc in the squad, only this sure and with nobody expected down
   retreatBelow: 0.25,     // retreats when the next fight's estimate falls below this
@@ -94,7 +95,7 @@ export const HABITS = {
   pensWant: 55,           // the Captives' Yard (the pens) is researched at this score once Captive Quarters stands (its cells take the upgraded thralls)
   pitWant: 40,            // ... the Training Pit once the pens stand and a unit holds the Trainer's skill (lessons)
   pitSlot: 45,            // ... the Pit's Trainer slot ranks here while the pens hold captives (else 20, like the Training Ground)
-  keepCaptiveStar: 2,     // a captive below this star sells, unless an open Captive buyer wants it (fills now or could train toward it)
+  keepCaptiveStar: 0,     // a captive below this star sells, unless an open Captive buyer wants it (fills now or could train toward it). B3 (D-0448, E-0116): 2 -> 0, free pens hold every captive until a better one needs the room (captiveReplace): weeks ending with captives in the pens 0-48 -> 26-108 of ~100, Pit XP 519 -> 5247, Captive buyers filled 49 -> 109
   captiveReplace: 1,      // a met captive replaces the weakest captive no buyer wants when the pens are full and it scores this much higher
   upgradeReserve: 2,      // upgrades a captive to a thrall only with a free cell and gold past the fee of this many gold reserves
   // D-0426 (the calendar's winter halts food gathering; a merc short of Food P.food.leaveAt weeks in a row leaves)
@@ -350,7 +351,7 @@ function takesServers(s: GameState, squad: string[]): boolean {
  * The squad a player would send on this quest: among the top few fighters, the combination the estimate likes best (it reads
  * the quest's Weak/Resist and mods through each merc's abilities), less a little for each Job at home only a goer can work.
  */
-export function bestSquad(s: GameState, q: GameState['quest']['board'][number], risky: boolean): { squad: string[]; win: number; downs: number; checks: number } | null {
+export function bestSquad(s: GameState, q: GameState['quest']['board'][number], risky: boolean): { squad: string[]; win: number; downs: number; checks: number; dies: number } | null {
   const pool = fitFighters(s, risky).slice(0, HABITS.squadPool);
   // the best hand for each of the quest's checks may go too (a check-taker trades fight odds for check odds)
   const cap = risky ? P.roster.maxInjuries - 1 : HABITS.maxInjuriesToGo;
@@ -360,11 +361,11 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
     if (m && !pool.includes(m)) pool.push(m);
   }
   const fill = pickSquad(s, q.size, risky).filter(id => !pool.some(m => m.id === id));
-  type Pick = { squad: string[]; win: number; downs: number; checks: number; v: number };
+  type Pick = { squad: string[]; win: number; downs: number; checks: number; dies: number; v: number };
   const tries = pool.length >= q.size ? combos(pool, q.size) : [pool];
   // E-0043 r8a: the shown odds play the fight out (costly), so the analytic estimate ranks every combination first and the
   // shown odds judge the best few
-  const value = (squad: string[], e: { win: number; downs: number }): Pick => {
+  const value = (squad: string[], e: { win: number; downs: number; dies?: number }): Pick => {
     // each check: +reward at its odds, −reward (or the whole quest, if it can fail it) otherwise, as a share of the budget
     const checks = checkPreview(s, q, squad).reduce((a, c) => a + c.chance * P.quest.checkReward - (1 - c.chance) * (c.failsQuest ? 1 : P.quest.checkReward * P.quest.checkStake), 0);
     const away = awayCost(s, squad), held = Math.max(1, s.base.prestige.held);
@@ -372,7 +373,7 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
     // D-0426: once Food counts, a squad with every hand who could serve it leaves each merc a short week (a third in a row and one leaves)
     const home = HABITS.awayNeedCost * away.needs.length + (takesServers(s, squad) ? HABITS.awayFoodCost : 0) + HABITS.awayPrestigeCost * Math.min(1, away.prestige / held) + HABITS.prestigeJobCost * idlePrestigeJobs(s, squad);
     const v = e.win * (1 + checks) - HABITS.soleJobCost * squad.reduce((a, id) => a + soleJobs(s, s.roster.mercs.find(m => m.id === id)!), 0) - home;
-    return { squad, win: e.win, downs: e.downs, checks, v };
+    return { squad, win: e.win, downs: e.downs, checks, dies: e.dies ?? 0, v };
   };
   const quick: Pick[] = [];
   for (const c of tries) {
@@ -414,7 +415,7 @@ export function chooseQuest(s: GameState): { quest: string; squad: string[]; win
       if (!e) continue;
       if (!risky) seen[q.difficulty] = { win: e.win, downs: e.downs };
       if (e.win < (risky ? HABITS.riskyWin : HABITS.minWin) || (risky && e.downs >= 0.5)) continue;
-      const value = e.win * q.budget * (1 + e.checks) - e.downs * HABITS.injuryCost * easy;
+      const value = e.win * q.budget * (1 + e.checks) - e.downs * HABITS.injuryCost * easy - e.dies * HABITS.deathCost * easy;
       if (!best || value > best.value) best = { quest: q.id, squad: e.squad, win: e.win, value };
       break; // the safer squad, when it qualifies
     }
