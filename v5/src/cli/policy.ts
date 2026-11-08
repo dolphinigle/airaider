@@ -1625,12 +1625,13 @@ function buyAct(s: GameState): Act | null {
   if (fb?.short.includes('Prestige')) reserved.add('Prestige');
   // W1 (E-0128): what keeps a merc from leaving (the Food ration's maker, the Drink ration's first maker) comes before what is Morale
   // or another need's ration (E-0126: seed 3's Mess Hall and the Market as linen's maker, seed 5's Hunter's Lodge, spent the water yield's gold)
-  const leaveGold = (fb ? foodMakerGold(s) : 0) + drinkBaseGold(s);
+  // a candidate never keeps its own need's part (the Work Yard's slot copy is the only Drink maker left once the yield stands)
+  const leaveGold = (need?: string): number => (fb ? foodMakerGold(s) : 0) + (need === 'Drink' ? 0 : drinkBaseGold(s));
   const keepsMercs = (c: Candidate): boolean => (!!c.ration && (LEAVE_NEEDS as readonly string[]).includes(c.ration) && !c.node?.startsWith('slot')) || (c.kind === 'build' && c.building !== 'Mess Hall' && foodBaseDue(s).has(c.building)); // a slot copy is a second hand, not a first maker (seed 10 bought the Work Yard's with the Farm's gold)
   for (const c of cs) {
     if (c.short.length) continue;
     // nothing else spends the food and drink base's gold; a Morale-only food base build (the Mess Hall) or another need's first ration maker (D-0451) keeps the leave makers' part
-    const keep = keepsMercs(c) ? 0 : c.ration || (c.kind === 'build' && foodBaseDue(s).has(c.building)) ? leaveGold : fbGold;
+    const keep = keepsMercs(c) ? 0 : c.ration || (c.kind === 'build' && foodBaseDue(s).has(c.building)) ? leaveGold(c.ration) : fbGold;
     if (keep > 0 && c.gold > 0 && s.gold - c.gold < goldReserve(s) + keep) continue;
     // saving for the goal holds back other buys of what it lacks, except buys that make its goods (or earn its Prestige)
     if (c !== top && !c.serves && ((reserved.has('gold') && c.gold > 0) || (reserved.has('Prestige') && c.prestige > 0 && category(c.building) !== 'Prestige'))) continue;

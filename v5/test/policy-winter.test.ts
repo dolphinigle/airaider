@@ -69,6 +69,22 @@ describe('W1 (E-0128): the Work Yard keeps a Laborer until the water yield is bo
   }
 });
 
+describe('W1 review: the Work Yard\'s slot copy (the water maker\'s second Laborer) is not held back by its own gold', () => {
+  // W1 review: once the water yield stands the slot copy is the only Drink maker drinkBaseGold counts, so keeping that gold made the
+  // second hand wait on twice its price (seed 1: week 3, seed 4: week 6); a candidate keeps the leave gold without its own need's part
+  for (const [seed, by] of [[1, 2], [4, 3]] as const) {
+    it(`seed ${seed}: the slot copy is bought by week ${by}`, () => {
+      let s = newGame({ seed }), guard = 0, slotBy: number | null = null;
+      while (s.week <= by && guard++ < 3000 && slotBy == null) {
+        s = step(s, autoPick(s, choices(s))!.cmd).state;
+        if (s.base.buildings['Work Yard']?.nodes.slot0) slotBy = s.week;
+      }
+      expect(slotBy, 'the slot copy\'s week').not.toBeNull();
+      expect(slotBy!).toBeLessThanOrEqual(by);
+    }, 60_000);
+  }
+});
+
 describe('D-0458 review: the Hygiene and Clothing rations are bought once their building stands', () => {
   /** Plays the auto-player's picks this week (End week stops it); true when it bought the linen ware. */
   const buysLinen = (laundry: boolean): boolean => {
