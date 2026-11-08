@@ -2,7 +2,7 @@
 // leave", loop.md rule 14) and the calendar's winter halts food gathering (base.md "Calendar"). Ladder, leave order, winter halt,
 // forecast, the Market's winter price, events, the calendar's migration.
 import { describe, expect, it } from 'vitest';
-import { P, calendarView, choices, isHalt, migrationNotes, nextHalt, newGame, step, topBar, upgradeSave, weekPlan } from '../src/engine';
+import { P, calendarView, choices, isHalt, nextHalt, newGame, step, topBar, weekPlan } from '../src/engine';
 import { makeBuilding, runHomeWork } from '../src/engine/base';
 import { hungerStatus, hungerWeek, leavingMercs, restockMarket } from '../src/engine/roster';
 import type { FedShares } from '../src/engine/base';
@@ -167,34 +167,5 @@ describe('D-0426: Food is a requirement (the leave ladder)', () => {
     expect(r.roster.fallen.filter(f => f.cause === 'hunger')).toHaveLength(P.food.leavePerWeek);
     expect(r.history.at(-1)!.tally.leave).toBe(P.food.leavePerWeek);
     expect(r.report!.lines.some(l => / LEFT: Food was short 3 weeks in a row/.test(l))).toBe(true);
-  });
-});
-
-describe('D-0426: old saves', () => {
-  /** a save as the rules before D-0426 wrote it: no calendar, no hunger counts, in winter */
-  const oldSave = (): GameState => {
-    const s = fedBase(5) as unknown as Record<string, unknown> & GameState;
-    delete (s as { calendar?: unknown }).calendar;
-    s.week = 10;
-    s.stock = {};
-    return JSON.parse(JSON.stringify(s)) as GameState;
-  };
-  it('an old save gets the calendar from its week, a migration note, and the migration is a no-op the second time', () => {
-    const old = oldSave(), notes = migrationNotes(JSON.stringify(old), old);
-    expect(notes.some(n => /The calendar starts \(D-0426\): week 10 is Winter, week 11 of 12 \(year 1\)/.test(n))).toBe(true);
-    const up = upgradeSave(old);
-    expect(up.calendar).toEqual({ startAt: P.calendar.startAt });
-    expect(isHalt(up)).toBe(true);
-    expect((old as Partial<GameState>).calendar).toBeUndefined(); // the input is not mutated
-    expect(upgradeSave(up)).toBe(up);
-    expect(migrationNotes(JSON.stringify(up), up).some(n => /calendar/.test(n))).toBe(false);
-  });
-  it('no merc leaves in the first loaded weeks from a count that did not exist: the ladder starts at 0', () => {
-    let s = upgradeSave(oldSave());
-    s = weekOn(s);
-    expect(s.roster.mercs).toHaveLength(3);
-    expect(s.roster.mercs.every(m => (m.hunger ?? 0) <= 1)).toBe(true);
-    s = weekOn(s);
-    expect(s.roster.mercs).toHaveLength(3);
   });
 });

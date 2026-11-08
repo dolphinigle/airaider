@@ -10,7 +10,7 @@ import type { GameState } from './types';
 
 export { FOOD_GOODS };
 
-/** The year's week (1-based) a game week falls on. An old save without s.calendar reads the params' start (upgradeSave stamps it). */
+/** The year's week (1-based) a game week falls on (a state without s.calendar reads the params' start). */
 export function yearWeek(s: Pick<GameState, 'calendar'>, week: number): number {
   const n = P.calendar.yearWeeks, at = s.calendar?.startAt ?? P.calendar.startAt;
   return ((((week - 1 + at - 1) % n) + n) % n) + 1;

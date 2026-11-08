@@ -1,7 +1,7 @@
 // Roster checklist tests: docs/design/mercs.md "Build checklist" (M1–M28) and the roster items of quests.md's (Q18–Q30).
 import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { choices, newGame, P, step, upgradeSave } from '../src/engine';
+import { choices, newGame, P, step } from '../src/engine';
 import {
   artKey, attr, canLevelUp, effLevel, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newTicket, sellables, sellThing,
   skillLevel, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, weakBases,
@@ -591,20 +591,6 @@ describe('D-0331: one 4★ starter; weak abilities fill every merc to two', () =
     }
     expect(others).toContain(0);
     expect(others).toContain(2);
-  });
-  it('an older save gets its weak abilities on load (the engine\'s pick, no draw from the game\'s rng); a current save is left as it is', () => {
-    const s = game(8);
-    expect(upgradeSave(s)).toBe(s);
-    const old = JSON.parse(JSON.stringify(s)) as GameState;
-    for (const m of old.roster.mercs) delete (m as Partial<Merc>).weak;
-    const up = upgradeSave(old);
-    expect(up.rng).toEqual(s.rng);
-    for (const m of up.roster.mercs) {
-      expect(m.battle.length + m.weak.length).toBe(2);
-      expect(m.weak.map(w => w.base)).toEqual(weakBases(m, m.weak.length));
-    }
-    expect(upgradeSave(old).roster.mercs.map(m => m.weak)).toEqual(up.roster.mercs.map(m => m.weak)); // the same fill every load
-    expect(choices(up).length).toBeGreaterThan(0);
   });
 });
 

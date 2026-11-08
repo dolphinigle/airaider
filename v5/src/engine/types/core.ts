@@ -47,7 +47,7 @@ export interface GameState {
   ai: AiState;             // AI requests waiting (text.ts); empty until stage 6
   events: EventsState;     // D-0406: this week's events and the recent ones (the director, engine/events)
   contracts: ContractsState; // D-0405: the Contracts Office board (engine/contracts)
-  calendar: CalendarState; // D-0426: the year's seasons (engine/calendar.ts); an old save gets it from its week (upgradeSave)
+  calendar: CalendarState; // D-0426: the year's seasons (engine/calendar.ts)
   report: WeekReport | null; // the last resolved week, shown on the Base report
   history: WeekLog[];      // one line per resolved week: the bench's progress metrics (D-0321)
   tally: Tally;            // this week's progress events (balance.md §2), counted by each module with util.tally(); reset each week

@@ -1,6 +1,6 @@
 // D-0405: the Training Ground's trainer slots and student places (design/training.md "Trainer rows and student places").
 import { describe, expect, it } from 'vitest';
-import { choices, newGame, P, step, upgradeSave } from '../src/engine';
+import { choices, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import {
   TRAINING, activeLessons, awayCost, evictUnit, lessonStatus, lessonSummary, makeBuilding, placesLeft, placesPerTrainer, runHomeWork, trainerOutput, trainersOf, unstaffedNeeds,
@@ -289,21 +289,6 @@ describe('D-0405: screens and saves', () => {
     expect(lines[0]).toMatch(new RegExp(`Lesson: ${student.name} learns Cooking from ${trainer.name} \\(Lv 1, target 5, \\d+ weeks? left\\)`));
   });
 
-  it('an old save (a Trainee Job, a Trainee slot node, no lessons) loads with trainer slots and no lessons', () => {
-    const { s } = ground();
-    const old = JSON.parse(JSON.stringify(s)) as GameState;
-    delete (old.base as { lessons?: unknown }).lessons;
-    const b = old.base.buildings[TRAINING]!;
-    b.jobs.push({ slots: 2, workers: [old.roster.mercs[2]!.id] });
-    b.nodes.slot1 = 1;
-    old.base.prestige.entries.push({ id: 'pe99', kind: 'upgrade', building: TRAINING, node: 'slot1', label: 'Training Ground: Trainee slot 2', cost: 2, disabled: false, eff: 1, week: 1 });
-    const up = upgradeSave(old);
-    expect(up.base.lessons).toEqual([]);
-    expect(up.base.buildings[TRAINING]!.jobs).toHaveLength(1);
-    expect('slot1' in up.base.buildings[TRAINING]!.nodes).toBe(false);
-    expect(up.base.prestige.entries.some(e => e.node === 'slot1')).toBe(false);
-    expect(upgradeSave(up)).toBe(up); // a second pass changes nothing
-  });
 });
 
 describe('D-0405: the auto-player teaches', () => {

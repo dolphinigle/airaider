@@ -166,7 +166,7 @@ export function unfitText(s: GameState, slot: RelicSlotRef): string {
 
 /**
  * D-0431: keep each merc's `worn` (its equipped relic's effect, roster equipEffect) in step with Relic.slot: step() calls it after
- * every command, the loaders after a migration. A merc with nothing equipped has none; a thrall never has one. Its HP moves by
+ * every command. A merc with nothing equipped has none; a thrall never has one. Its HP moves by
  * the max HP's change (a CON quality), so a merc at max stays at max and none is left above it (D-0432).
  */
 export function syncWorn(s: GameState): void {

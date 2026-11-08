@@ -2,7 +2,7 @@
 // placement, the merc's equipped slot and what it does, the building slot's wants, the room move-in rule, the old-save migration
 // and the auto-player.
 import { describe, expect, it } from 'vitest';
-import { aiRequests, attr, choices, effLevel, maxHp, migrationNotes, needsSlotMigration, newGame, P, power, step, upgradeSave } from '../src/engine';
+import { aiRequests, attr, choices, effLevel, maxHp, newGame, P, power, step } from '../src/engine';
 import { RELIC_NODE, fitsSlot, houseUnit, makeBuilding, slotAsk, unfitText } from '../src/engine/base';
 import { rollWants } from '../src/engine/base/actions';
 import { dealAsk, equipEffect, newMerc, skillLevel, slotScore } from '../src/engine/roster';
@@ -210,62 +210,6 @@ describe('a building slot\'s wants still score (D-0299 rule, D-0431)', () => {
     expect(s.base.buildings[name]!.relicWants).toEqual([...before, { group: 'Style', value: req.styles[0] }]);
     s = run(s, { t: 'theme', building: name, text: 'a sunlit orchard' }).s; // a new theme drops only the old theme's Style
     expect(s.base.buildings[name]!.relicWants).toEqual(before);
-  });
-});
-
-/**
- * A save as the S1 rules wrote it (before D-0431): no slot asks anywhere, a merc's random want a Type want, a building's random
- * want a Type want, a relic placed in a building whose old Type want is another Type, and one in a room whose Type it matches.
- */
-const oldSlotSave = (): { raw: string; save: GameState } => {
-  const s = newGame({ seed: 7 }) as unknown as Record<string, any>;
-  const ro = s.roster, m = ro.mercs[0], wy = s.base.buildings['Work Yard'];
-  for (const u of ro.mercs) { delete u.roomAsk; delete u.equipAsk; }
-  for (const b of Object.values(s.base.buildings) as any[]) delete b.relicAsk;
-  m.wants = [m.wants[0], m.wants[1], { group: 'Type', value: 'Tool' }];
-  wy.relicWants = [{ group: 'Skill', value: 'Athletics' }, { group: 'Type', value: 'Decor' }];
-  const room = s.base.buildings.Dormitory.rooms.findIndex((r: any) => r.occupant === m.id);
-  ro.relics = [
-    { id: 'r861', name: 'Iron Gibbet', type: 'Restraint', star: 2, level: 5, craftsmanship: 2, qualities: [], traits: [], slot: { kind: 'building', building: 'Work Yard' }, text: '' },
-    { id: 'r862', name: 'Old Saw', type: 'Tool', star: 2, level: 5, craftsmanship: 2, qualities: [], traits: [], slot: { kind: 'room', index: room }, text: '' },
-  ];
-  const raw = JSON.stringify(s);
-  return { raw, save: JSON.parse(raw) as GameState };
-};
-
-describe('old saves: slots are dealt a Type, placed relics keep their place (D-0431)', () => {
-  it('a fresh game needs no slot migration', () => {
-    const s = newGame({ seed: 7 });
-    expect(needsSlotMigration(s)).toBe(false);
-    expect(upgradeSave(s)).toBe(s);
-  });
-  it('the old Type wants become asks, a placed relic the ask did not take widens it, every merc gets an equipped slot', () => {
-    const { raw, save } = oldSlotSave();
-    expect(needsSlotMigration(save)).toBe(true);
-    const notes = migrationNotes(raw, save).join(' ');
-    expect(notes).toMatch(/Relic slots ask for a Type again \(D-0427\)/);
-    expect(notes).toMatch(/1 placed relic keeps its place/);
-    expect(notes).toMatch(/3 mercs get an empty equipped relic slot/);
-    const up = upgradeSave(save), m = up.roster.mercs[0]!;
-    expect(m.roomAsk).toEqual(['Tool']);
-    expect(m.wants).toHaveLength(3);
-    expect(m.wants.some(w => (w.group as string) === 'Type')).toBe(false);
-    expect(up.roster.mercs.every(u => u.equipAsk.length > 0 && u.equipAsk.every(t => P.slots.askTypes.equip.includes(t)))).toBe(true);
-    const wy = up.base.buildings['Work Yard']!;
-    expect(wy.relicAsk).toEqual(['Decor', 'Restraint']);
-    expect(wy.relicWants.slice(0, 2)).toEqual([{ group: 'Skill', value: 'Athletics' }, { group: 'Attribute', value: 'CON' }]);
-    expect(wy.relicWants).toHaveLength(3); // D-0432: the old Type want's place takes a random quality want, as a new building has
-    expect(P.slots.buildingWantGroups as readonly string[]).toContain(wy.relicWants[2]!.group);
-    expect(wy.relicWants.filter(w => w.group === wy.relicWants[2]!.group && w.value === wy.relicWants[2]!.value)).toHaveLength(1);
-    expect(up.base.buildings.Dormitory!.relicAsk).toEqual([]);
-    expect(up.roster.relics.map(r => r.slot)).toEqual(save.roster.relics.map(r => r.slot)); // never silently unplaced
-    expect(up.roster.relics.every(r => fitsSlot(up, r, r.slot!))).toBe(true);
-    expect(up.rng).toEqual(save.rng); // the migration never draws from the game's rng
-    const text = JSON.stringify(up);
-    expect(JSON.stringify(upgradeSave(up))).toBe(text); // twice is a no-op
-    expect(needsSlotMigration(up)).toBe(false);
-    expect(JSON.stringify(upgradeSave(oldSlotSave().save))).toBe(text); // the same every load
-    expect(choices(up).length).toBeGreaterThan(0);
   });
 });
 

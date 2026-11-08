@@ -4,7 +4,7 @@
 // a gated prize's fallback),
 // the reveal moments (`find` events) in both UIs, the War Room without a Material target, and the old save's migration.
 import { describe, expect, it } from 'vitest';
-import { P, choices, migrationNotes, needsTargetMigration, newGame, nextRung, step, topBar, upgradeSave } from '../src/engine';
+import { P, choices, newGame, nextRung, step, topBar } from '../src/engine';
 import { claimRungs, makeBuilding, openSlots, relicIn, rung, rungAt, rungFor, slotAsk } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 import { bankRun } from '../src/engine/quest/run';
@@ -199,23 +199,5 @@ describe('D-0426 item 4: each rare find gets a reveal moment', () => {
       }
       expect(rare, `${id}: some free Unknown at ${P.finds.ticketStar}★ or more in 300 deals`).toBeGreaterThan(0);
     }
-  });
-});
-
-describe('D-0426 item 4: an old save with a ticked Material target loads', () => {
-  it('the tick is cleared (the loaders back the save up first and say so), the rest stays, and twice is a no-op', () => {
-    const old = newGame({ seed: 8 }) as unknown as Record<string, any>;
-    old.quest.target = { kinds: ['recruit', 'material'], good: null };
-    old.roster.tickets.push({ id: 't900', kind: 'material', star: 1.5, level: 3, text: 'Unidentified material ★½: a lump', from: 'quest', week: 1 });
-    const raw = JSON.stringify(old), save = JSON.parse(raw) as GameState;
-    expect(needsTargetMigration(save)).toBe(true);
-    expect(migrationNotes(raw, save).join(' ')).toMatch(/War Room no longer targets them, so its Material tick is cleared/);
-    const up = upgradeSave(save);
-    expect(up.quest.target.kinds).toEqual(['recruit']);
-    expect(up.roster.tickets.at(-1)).toMatchObject({ id: 't900', kind: 'material' }); // old material Unknowns are kept
-    expect(up.rng).toEqual(save.rng);
-    expect(JSON.stringify(upgradeSave(up))).toBe(JSON.stringify(up));
-    expect(migrationNotes(JSON.stringify(up), up).join(' ')).not.toMatch(/Material tick/);
-    expect(choices(up).length).toBeGreaterThan(0);
   });
 });

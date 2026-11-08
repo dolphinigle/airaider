@@ -2,7 +2,7 @@
 // BASE skill, fill a Contracts Office Captive buyer, or upgrade to a thrall for a free cell and a gold fee. Captive Unknowns only
 // once the pens stand; no captive ever holds a Job; old saves load (a met captive Stranger becomes a captive).
 import { describe, expect, it } from 'vitest';
-import { choices, migrationNotes, needsCaptiveMigration, needsThrallRename, newGame, P, step, upgradeSave } from '../src/engine';
+import { choices, newGame, P, step } from '../src/engine';
 import { ALL_SKILLS, COMMON_SKILLS, GENDERS, JOBS, RACES, type SkillName } from '../src/engine/data';
 import { canWork, claimRungs, makeBuilding, rung, rungFor } from '../src/engine/base';
 import { captiveBuyerPrice, captiveDear, captiveMatches, captiveReach, dealBoard } from '../src/engine/contracts';
@@ -381,57 +381,6 @@ describe('D-0428: the upgrade to a thrall', () => {
     full.base.buildings[QUARTERS]!.rooms = full.base.buildings[QUARTERS]!.rooms.slice(0, 1);
     pen(full);
     expect(choices(full).some(x => x.cmd.t === 'enthrall')).toBe(false);
-  });
-});
-
-describe('D-0428: old saves', () => {
-  /** A save as stage S0 to S3 wrote it: no pens, a met captive Stranger waiting as a thrall-to-be, no captive count on the board. */
-  function oldSave(): { raw: string; save: GameState } {
-    const s = newGame({ seed: 9 });
-    const m = newMerc(s, { thrall: true, star: 2, dropLevel: 3 });
-    s.roster.met.push(m);
-    s.roster.tickets.push(newTicket(s, 'captive', 1, 2, 'quest'));
-    const o = JSON.parse(JSON.stringify(s)) as Record<string, any>;
-    delete o.roster.pens;
-    delete o.contracts.taken.captive;
-    // S4's first build: a Captive buyer with no last week
-    o.contracts.week = s.week;
-    o.contracts.offers = [{ id: 'o960', kind: 'captive', status: 'open', client: 'a spice merchant', text: 'x', skill: 'Cooking', level: 2, cond: null, price: 90 }];
-    const raw = JSON.stringify(o);
-    return { raw, save: JSON.parse(raw) as GameState };
-  }
-
-  it('a met captive Stranger becomes a captive, the pens start empty, the board gains its count; notes say so; twice is a no-op', () => {
-    const { raw, save } = oldSave();
-    expect(needsCaptiveMigration(save)).toBe(true);
-    expect(needsThrallRename(save)).toBe(false);
-    expect(migrationNotes(raw, save).some(n => /Captives are pen stock now \(D-0428\): 1 met captive Stranger waits as a captive/.test(n))).toBe(true);
-    const up = upgradeSave(save);
-    expect(up.roster.pens).toEqual([]);
-    expect(up.roster.met[0]).toMatchObject({ captive: true, thrall: false });
-    expect(up.contracts.taken.captive).toBe(0);
-    expect(up.contracts.offers[0]).toMatchObject({ id: 'o960', until: save.contracts.week }); // D-0435: it ends as it was dealt
-    expect(needsCaptiveMigration(up)).toBe(false);
-    expect(JSON.stringify(upgradeSave(up))).toBe(JSON.stringify(up));
-    expect((save.roster as unknown as Record<string, unknown>).pens).toBeUndefined(); // the input is not mutated
-    // no pens yet: it can be sold or let go, not kept; the old captive Unknown still reveals (a captive)
-    let s = on(up, 'unknowns');
-    expect(choices(s).some(c => c.cmd.t === 'keep')).toBe(false);
-    expect(choices(s).some(c => c.cmd.t === 'sell' && c.cmd.id === up.roster.met[0]!.id)).toBe(true);
-    s = play(s, pick(s, c => c.cmd.t === 'reveal' && c.cmd.ticket !== 'all'));
-    expect(s.roster.met.every(m => m.captive)).toBe(true);
-    s.base.buildings[YARD] = makeBuilding(YARD, 9);
-    s = play(s, pick(s, c => c.cmd.t === 'keep'));
-    expect(s.roster.pens).toHaveLength(1);
-  });
-
-  it('a save with captives in the pens is not taken for the shipped shape (its `captive` keys sit beside `thrall`)', () => {
-    const s = yard();
-    pen(s); pen(s);
-    s.roster.met.push(newMerc(s, { captive: true }));
-    expect(needsThrallRename(s)).toBe(false);
-    expect(needsCaptiveMigration(s)).toBe(false);
-    expect(upgradeSave(s)).toBe(s);
   });
 });
 

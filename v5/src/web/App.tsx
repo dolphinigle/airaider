@@ -3,7 +3,7 @@
 // screen moves on (the engine is already on the Reward by then), like v4's fight ghost.
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { aiRequests, choices, migrationNotes, newGame, step, upgradeSave } from '../engine/index';
+import { aiRequests, choices, newGame, step } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
 import { FindBanner, ResourcePanel, TopBar, StartScreen, Toasts, type Find, type Toast } from './shell';
@@ -38,31 +38,13 @@ const DEFAULT_PREFS: Prefs = { seed: 7, speed: 1 };
 
 export const load = <T,>(k: string): T | null => { try { const s = localStorage.getItem(k); return s ? (JSON.parse(s) as T) : null; } catch { return null; } };
 const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage off: play on */ } };
-/**
- * The stored save, brought up to the rules. D-0410, D-0390, D-0428: a save a migration would change (the old skill name Performance, the captive keys now thrall, an XP
- * bar banked past one level) is copied to a backup key ("airaider.v5.save.bak-<n>") first, then stored again migrated, so this
- * happens once; what it did is kept as lines under "airaider.v5.save.note" for the start screen (`migrationNote`).
- */
+/** The stored save as it was written (D-0449: no save migration; the designer: "ignore OLD SAVES"). */
 export function loadSave(): GameState | null {
   try {
     const raw = localStorage.getItem(SAVE);
-    if (!raw) return null;
-    const g = JSON.parse(raw) as GameState;
-    if (g?.v !== 5) return g;
-    const notes = migrationNotes(raw, g);
-    if (!notes.length) return g;
-    let n = 1;
-    while (localStorage.getItem(`${SAVE}.bak-${n}`) != null) n++;
-    localStorage.setItem(`${SAVE}.bak-${n}`, raw);
-    const up = upgradeSave(g);
-    store(SAVE, up);
-    store(`${SAVE}.note`, `Save migrated; the old one is kept as ${SAVE}.bak-${n}. ${notes.join(' ')}`);
-    return up;
+    return raw ? (JSON.parse(raw) as GameState) : null;
   } catch { return null; }
 }
-/** The line loadSave left about its last migration, if any (the start screen shows it once). */
-export function migrationNote(): string | null { return load<string>(`${SAVE}.note`); }
-export function clearMigrationNote(): void { try { localStorage.removeItem(`${SAVE}.note`); } catch { /* storage off */ } }
 
 /** The GUI's screen per engine screen (the run is drawn apart: it plays its events out). Stub covers any screen without its own file. */
 const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {

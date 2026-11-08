@@ -1,7 +1,7 @@
 // D-0406: weekly events (docs/design/events.md): the tables, the director's schedule, every event kind's effect, Need Met Free,
 // the work-output exemption, determinism and the banner.
 import { describe, expect, it } from 'vitest';
-import { choices, eventBanner, bannerLines, makeFoes, newGame, P, step, upgradeSave } from '../src/engine';
+import { choices, eventBanner, bannerLines, makeFoes, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import { makeBuilding, runHomeWork, consumeNeeds, setMorale } from '../src/engine/base';
 import { EVENTS, EVENT_BY_ID, drawEvents, outputMult, pickEvent, startHpShare } from '../src/engine/events';
@@ -178,14 +178,6 @@ describe('D-0406: determinism', () => {
     const s = mid(5, 29), saved = JSON.parse(JSON.stringify(s)) as GameState;
     expect(draws(saved, 30)).toEqual(draws(s, 30));
     expect(JSON.parse(JSON.stringify(force(copy(s), 'danger.fog')))).toEqual(force(copy(s), 'danger.fog')); // plain JSON
-  });
-  it('an old save without the field loads with none, and a pre-event state plays', () => {
-    const s = newGame({ seed: 2 }) as Partial<GameState> & Record<string, unknown>;
-    delete s.events;
-    const up = upgradeSave(s as GameState);
-    expect(up.events).toEqual({ active: [], past: [] });
-    expect(upgradeSave(up)).toBe(up);
-    expect(eventBanner(s as GameState)).toEqual([]); // reads tolerate the missing field
   });
 });
 

@@ -1,8 +1,8 @@
 // The base system against the Build checklists of docs/design/base.md (B#) and prestige.md (P#).
 import { describe, expect, it } from 'vitest';
-import { choices, effLevel, newGame, P, step, upgradeSave, workW } from '../src/engine';
+import { choices, effLevel, newGame, P, step, workW } from '../src/engine';
 import {
-  activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, makeBuilding, moraleLevelFor, needItems, nodeCost,
+  activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, moraleLevelFor, needItems, nodeCost,
   prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, treeOf, unitWork,
 } from '../src/engine/base';
 import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/engine/data';
@@ -111,22 +111,6 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     }
     expect(s.base.buildings.Inn!.jobs[0]!.slots).toBe(1);
   });
-  it('D-0352: unbuilt free unlocks are gated on load; built and paid unlocks remain', () => {
-    const s = newGame({ seed: 1 });
-    s.base.research.push('Farm', 'Inn');
-    const before = JSON.stringify(s), fixed = upgradeSave(s);
-    expect(fixed.base.research).not.toContain('Farm');
-    expect(fixed.base.research).not.toContain('Inn');
-    expect(JSON.stringify(s)).toBe(before);
-    expect(fixed.rng).toEqual(s.rng);
-    expect(upgradeSave(fixed)).toBe(fixed);
-    s.base.buildings.Farm = makeBuilding('Farm', 3);
-    s.base.prestige.entries.push({ id: 'paid-inn', kind: 'research', building: 'Inn', node: null, label: 'Inn', cost: 4, disabled: false, eff: 1, week: 1 });
-    expect(upgradeSave(s)).toBe(s);
-    const chain = newGame({ seed: 1 });
-    chain.base.research.push('Farm', 'Tailor');
-    expect(upgradeSave(chain)).toBe(chain); // preserve an existing researched branch
-  });
   it('B4: a building is built only after research has unlocked it', () => {
     const s = rich();
     expect(refused(s, { t: 'build', building: 'Mess Hall' })).toBe(true);
@@ -150,25 +134,6 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     run(s, { t: 'assign', building: 'Inn', job: 0, unit: m.id });
     week(s);
     expect(s.base.output.Inn).toBeGreaterThan(0);
-  });
-  it('D-0349: restore the included slot in locked and purchased-slot saves, preserving staffing and buildings', () => {
-    for (const purchased of [false, true]) {
-      const s = rich(), inn = s.base.buildings.Inn!, j = inn.jobs[0]!;
-      j.slots = purchased ? 1 : 0;
-      if (purchased) {
-        inn.nodes.slot0 = 1;
-        j.workers = [s.roster.mercs[0]!.id];
-        s.base.prestige.entries.push({ id: 'old-slot', kind: 'upgrade', building: 'Inn', node: 'slot0', label: 'Recruiter slot', cost: 2, disabled: false, eff: 1, week: 1 });
-      }
-      const before = JSON.stringify(s), fixed = upgradeSave(s);
-      expect(fixed.base.buildings.Inn!.jobs[0]).toEqual({ slots: 1, workers: j.workers });
-      expect(fixed.base.buildings.Inn!.nodes.slot0).toBeUndefined();
-      expect(fixed.base.prestige.entries.some(e => e.id === 'old-slot')).toBe(false);
-      expect(Object.keys(fixed.base.buildings)).toEqual(Object.keys(s.base.buildings));
-      expect(JSON.stringify(s)).toBe(before);
-      expect(fixed.rng).toEqual(s.rng);
-      expect(upgradeSave(fixed)).toBe(fixed);
-    }
   });
   it('B6: unlimited Jobs buy slots without cap, each costlier; capped Jobs stop at their max', () => {
     const s = rich();

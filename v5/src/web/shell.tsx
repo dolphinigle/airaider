@@ -3,9 +3,9 @@
 
 import { useCallback, useEffect, useRef, useState, type Dispatch, type SetStateAction } from 'react';
 import type { GameEvent, GameState } from '../engine/types';
-import { findView, previewWeek, rationView, stockView, topBar, upgradeSave } from '../engine/index';
+import { findView, previewWeek, rationView, stockView, topBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
-import { clearMigrationNote, loadSave, migrationNote, type Prefs } from './App';
+import { loadSave, type Prefs } from './App';
 import { SoundControl } from './sound';
 import { KIND_ICON, goodIcon, r1 } from './look';
 import { GoodsTable, signed } from './screens/parts';
@@ -67,7 +67,7 @@ function readSave(file: File, ok: (g: GameState) => void, bad: (m: string) => vo
     try {
       const g = JSON.parse(t) as GameState;
       if (g?.v !== 5 || !g.roster || !g.quest) throw new Error('not a save');
-      ok(upgradeSave(g)); // D-0331: an older save gets its weak abilities
+      ok(g); // D-0449: no save migration (the designer: "ignore OLD SAVES")
     } catch { bad('That file is not an airaider v5 save.'); }
   });
 }
@@ -177,8 +177,7 @@ export function ResourcePanel({ s }: { s: GameState }) {
 
 export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs: Prefs; setPrefs: Dispatch<SetStateAction<Prefs>>; onBegin: (seed: number) => void; onResume: (g: GameState) => void; ai: GuiAi }) {
   const saved = loadSave();
-  const [msg, setMsg] = useState(() => migrationNote() ?? ''); // D-0390, D-0410: what a migration did to the stored save
-  useEffect(() => { clearMigrationNote(); }, []);
+  const [msg, setMsg] = useState(''); // an imported file that is not a save
   const file = useRef<HTMLInputElement | null>(null);
   return (
     <div className="start">
@@ -186,7 +185,7 @@ export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs:
         <h1 className="title">airaider</h1>
         <div className="subtitle">prototype v5 · a mercenary company, week by week</div>
         {saved?.v === 5 && (
-          <button type="button" className="btn go huge" onClick={() => onResume(upgradeSave(saved))}>
+          <button type="button" className="btn go huge" onClick={() => onResume(saved)}>
             Continue
             <small>Week {saved.week} · {saved.roster.mercs.length} mercs · {saved.gold} gold · seed {saved.seed}</small>
           </button>

@@ -1,10 +1,10 @@
 // Text UI (ARCHITECTURE.md "Text UI"): new / show / do / auto against a save file. Renders state and choices, prints
 // events; no rules here. Built for an agent: one command per call, compact screens, numbered choices (D-0322, D-0323).
 
-import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { P, choices, migrationNotes, newGame, step, upgradeSave } from '../engine/index';
+import { P, choices, newGame, step } from '../engine/index';
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { autoPick, setIgnoreOptional } from './policy';
 import { applySets, bench } from './bench';
@@ -42,17 +42,7 @@ function parseArgs(argv: string[]): { cmd: string; rest: string[]; flags: Record
 
 const load = (path: string): GameState => {
   if (!existsSync(path)) throw new Error(`No save at ${path}. Run: npm run -s cli -- new --seed 7`);
-  const raw = readFileSync(path, 'utf8');
-  const old = JSON.parse(raw) as GameState, notes = migrationNotes(raw, old);
-  const g = upgradeSave(old); // D-0331: an older save gets its weak abilities
-  if (notes.length) { // D-0410, D-0390: a migration that changes the save: keep the old file as <save>.bak-<n>, then write the migrated one
-    let n = 1;
-    while (existsSync(`${path}.bak-${n}`)) n++;
-    copyFileSync(path, `${path}.bak-${n}`);
-    writeFileSync(path, JSON.stringify(g));
-    console.error(`Save migrated; the old file is kept as ${path}.bak-${n}\n${notes.map(x => `  ${x}`).join('\n')}`);
-  }
-  return g;
+  return JSON.parse(readFileSync(path, 'utf8')) as GameState; // D-0449: no save migration (the designer: "ignore OLD SAVES")
 };
 const save = (path: string, s: GameState): void => { mkdirSync(dirname(path), { recursive: true }); writeFileSync(path, JSON.stringify(s)); };
 

@@ -1,8 +1,7 @@
 // D-0390: the XP bar holds one level of overflow (merc and every skill); the support gate; loss of support; the save migration.
 import { describe, expect, it } from 'vitest';
-import { choices, migrationNotes, newGame, P, step, upgradeSave, xpBar, skillBar, workingLevel } from '../src/engine';
+import { choices, newGame, P, step, xpBar, skillBar, workingLevel } from '../src/engine';
 import { canLevelUp, gainSkillXp, maxHp, trainedLevel, wage, weeklyXp, xpToNext } from '../src/engine/roster';
-import { clampXp, xpExcess } from '../src/engine/migrate';
 import type { GameEvent, GameState, Merc } from '../src/engine/types';
 import type { SkillName } from '../src/engine/data';
 
@@ -132,48 +131,6 @@ describe('D-0390: support falls after the level was earned', () => {
     expect(xpBar(s.roster.mercs[1]!).blocked).toBe(false);
     expect(left.xpBlocked).toBeGreaterThanOrEqual(1);
     expect(s.roster.mercs[0]!.xp).toBe(10);                                          // frozen: nothing gained, nothing lost
-  });
-});
-
-describe('D-0390: migration of banked XP', () => {
-  const banked = (): GameState => {
-    const s = newGame({ seed: 5 });
-    const m = s.roster.mercs[0]!;
-    m.level = 3; m.xp = 500;                                     // need 32: banked far past one bar
-    m.skills.Mining = { star: 3, level: 2, xp: 400 };            // need 32
-    return JSON.parse(JSON.stringify(s)) as GameState;
-  };
-  it('a fresh game has nothing to migrate', () => {
-    const s = newGame({ seed: 5 });
-    expect(xpExcess(s)).toEqual([]);
-    expect(migrationNotes(JSON.stringify(s), s)).toEqual([]);
-  });
-  it('banked excess is clamped to one full bar, and the notes say what was dropped (the loader backs the file up)', () => {
-    const old = banked(), raw = JSON.stringify(old);
-    const notes = migrationNotes(raw, old);
-    expect(notes).toHaveLength(1);
-    expect(notes[0]).toContain('D-0390');
-    expect(notes[0]).toContain('500 to 48');
-    expect(notes[0]).toContain('Mining 400 to 32');
-    const up = upgradeSave(old);
-    expect(up.roster.mercs[0]!.xp).toBe(48);
-    expect(up.roster.mercs[0]!.skills.Mining).toMatchObject({ level: 2, xp: 32 });
-    expect(old.roster.mercs[0]!.xp).toBe(500);                    // the input (the backup's content) is not touched
-    expect(xpExcess(up)).toEqual([]);
-    expect(migrationNotes(JSON.stringify(up), up)).toEqual([]);   // once
-    expect(upgradeSave(up)).toBe(up);
-  });
-  it('clampXp keeps levels and everything else', () => {
-    const old = banked(), up = clampXp(old);
-    expect(up.roster.mercs[0]!.level).toBe(3);
-    expect(up.gold).toBe(old.gold);
-    expect(up.roster.mercs.map(m => m.id)).toEqual(old.roster.mercs.map(m => m.id));
-  });
-  it('the top level has no bar to clamp', () => {
-    const old = banked();
-    old.roster.mercs[0]!.level = P.roster.maxLevel;
-    old.roster.mercs[0]!.xp = 99999;
-    expect(xpExcess(old).some(x => x.skill === null)).toBe(false);
   });
 });
 

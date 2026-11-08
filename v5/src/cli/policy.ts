@@ -6,7 +6,7 @@
 //   board   level-ups first, then the quest it can likely win that pays best (estimateQuest), with its strongest fit squad;
 //           else no quest.
 //   base    one task at a time, each found by peeking at a screen's choices (choices() with that screen open) and then
-//           walking there: level-ups · the rations at the Market (D-0449 to D-0452: Food, Drink and Medicine short of their draw) ·
+//           walking there: level-ups · the rations at the Market (D-0449 to D-0452: a ration good short of its draw; Hygiene and Clothing once their building stands) ·
 //           Unknowns (reveal, hire, keep, replace junk, buy a room) · Jobs (a priority list of
 //           slots, best skill first) · the Contracts Office board · the pens (D-0428: sell weak captives, upgrade one to a
 //           thrall, Pit lessons) · relics · forging · selling surplus · the goal list (research, build, upgrades) ·
@@ -25,7 +25,7 @@ import {
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD,
 } from '../engine/index';
-import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
+import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
 import { needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
 
@@ -109,7 +109,8 @@ export const HABITS = {
   // Food and Drink short three weeks in a row and a merc leaves; every Medicine good out and the wounded stay wounded)
   rationPush: { Drink: 70, Medicine: 45, Hygiene: 30, Clothing: 25 } as Record<string, number>, // the research, build or yield node that first makes a need's ration good scores this much more (Food: foodBasePush)
   rationSlot: { Food: 100, Drink: 100, Medicine: 90, Hygiene: 80, Clothing: 72 } as Record<string, number>, // a ration good's maker's first hand, while the good runs low, ranks just below this
-  rationBuyWeeks: { Food: 2, Drink: 2, Medicine: 1.5, Hygiene: 0, Clothing: 0 } as Record<string, number>, // buys a ration good at the Market when stock plus last week's making is under this many weeks of the draw (Hygiene and Clothing short cost nothing before their building: never bought for the bare ration)
+  rationShortSlot: { Medicine: 92 } as Record<string, number>, // ... and just below this while its need holds under twice rationBuyFor weeks of the draw: above the goal's makers (90; E-0124 seed 3's only Hunter carried wood while the herbs ran out; always above them starved the wood, E-0125)
+  rationBuyWeeks: { Food: 2, Drink: 2, Medicine: 1.5, Hygiene: 1.5, Clothing: 1.5 } as Record<string, number>, // buys a ration good at the Market when stock plus last week's making is under this many weeks of the draw (rationBuyFor: Hygiene and Clothing only once their core building stands)
   rationDropBonus: 1,     // a quest's drop of a ration good under rationBuyWeeks x 2 weeks of the draw counts this many times its value again (D-0452 item 3: quests that pay them)
   minHpToGo: 0.5,         // D-0451: a merc with a carried wound below this share of its max HP stays home (unless on a risky pick)
 };
@@ -192,6 +193,13 @@ function foodDraws(s: GameState): Map<string, number> {
 }
 /** A good's weekly use: last week's, or its ration draw when that is more (a good out of stock was used for nothing last week, D-0451). */
 const useOf = (s: GameState, g: string): number => Math.max(s.base.flows[g]?.used ?? 0, rationDraws(s).get(g)?.draw ?? 0);
+/**
+ * HABITS.rationBuyWeeks for a need, or 0 while its shortage costs nothing: a need that neither makes a merc leave (Food, Drink)
+ * nor keeps the wounded wounded (Medicine) scores no Morale before its core building stands (D-0456 item 1), so its bare ration
+ * is not bought; once the building stands its basket is Morale.
+ */
+const rationBuyFor = (s: GameState, need: string): number =>
+  (LEAVE_NEEDS as readonly string[]).includes(need) || need === 'Medicine' || s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]] ? HABITS.rationBuyWeeks[need] ?? 0 : 0;
 /** Weeks of a need's draw its ration goods hold now, with last week's making (Infinity: nothing drawn). */
 function rationWeeks(s: GameState, need: string): number {
   let draw = 0, have = 0;
@@ -526,14 +534,14 @@ export function chooseQuest(s: GameState): { quest: string; squad: string[]; win
   return out;
 }
 
-/** D-0452 item 3: a quest's drops of a ration good the stock runs short of (under twice rationBuyWeeks of its need's draw) count again, HABITS.rationDropBonus x their value. */
+/** D-0452 item 3: a quest's drops of a ration good the stock runs short of (under twice rationBuyFor of its need's draw) count again, HABITS.rationDropBonus x their value. */
 function rationDropValue(s: GameState, q: GameState['quest']['board'][number]): number {
   let v = 0;
   for (const n of q.nodes) {
     const d = n.drop;
     if (d?.kind !== 'goods') continue;
     const need = rationDraws(s).get(d.good)?.need;
-    if (need && rationWeeks(s, need) < 2 * (HABITS.rationBuyWeeks[need] ?? 1)) v += HABITS.rationDropBonus * d.value;
+    if (need && rationWeeks(s, need) < 2 * rationBuyFor(s, need)) v += HABITS.rationDropBonus * d.value;
   }
   return v;
 }
@@ -775,7 +783,10 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
     for (const i of needItems(need)) if (i.tier <= s.base.buildings[b]!.tier) i.goods.forEach(g => feeds.set(g, Math.max(feeds.get(g) ?? 0, p)));
   }
   // D-0451: the rations are drawn from week 1, building or not: each ration good's maker ranks just below its need's slot while it runs low
-  for (const [g, d] of rationDraws(s)) feeds.set(g, Math.max(feeds.get(g) ?? 0, HABITS.rationSlot[d.need] ?? 0));
+  for (const [g, d] of rationDraws(s)) {
+    const short = HABITS.rationShortSlot[d.need], p = short && rationWeeks(s, d.need) < 2 * rationBuyFor(s, d.need) ? short : HABITS.rationSlot[d.need] ?? 0;
+    feeds.set(g, Math.max(feeds.get(g) ?? 0, p));
+  }
   const x: JobCtx = { used: usedGoods(s), injured: s.roster.mercs.some(m => m.injuries.length), makers: wallMakers(s, goals), feeds, prestigeWall: !!top?.short.includes('Prestige'), goodsWall: !!top?.short.includes('goods') && !smallStockCovers(s, top), goalGold: top?.gold ?? 0, servable: servableNeeds(s),
     jobGap: Object.keys(s.base.buildings).some(b => (JOBS[b] ?? []).some(j => j.kind === 'worker' && !units.some(u => canWork(u, j)))) };
   const slots: Slot[] = [];
@@ -1639,7 +1650,7 @@ function premiumWanted(s: GameState, goalGold: number): boolean {
 
 /**
  * D-0426, D-0449 to D-0452: the rations at the Market. A ration good (rationDraws: each basic need's tab goods, from week 1, building
- * or not) whose stock plus last week's making (none of a halted food good in a halt week) is under HABITS.rationBuyWeeks of its draw,
+ * or not) whose stock plus last week's making (none of a halted food good in a halt week) is under rationBuyFor of its draw (Hygiene and Clothing once their building stands),
  * or a Food good short of the winter stockpile while a halt is near, is bought at the stall (winter prices too). Food and Drink keep
  * one gold reserve (a merc short of them leaves); the other needs two. Medicine counts every Medicine good (any one heals, D-0451).
  * Before every other buy.
@@ -1650,7 +1661,7 @@ function rationAct(s: GameState): Act | null {
   const at: Target = { screen: 'market' };
   for (const [g, { need, draw }] of draws) {
     const made = isHalt(s) && halted(g) ? 0 : s.base.flows[g]?.made ?? 0;
-    const weeks = HABITS.rationBuyWeeks[need] ?? 0;
+    const weeks = rationBuyFor(s, need);
     if (weeks <= 0) continue;
     const want = Math.max(draw * weeks, need === 'Food' ? winterNeed(s, g) * (isHalt(s) ? 1 : 0.5) : 0); // before the halt the base makes most of it; in it the stall is the only source
     if ((s.stock[g] ?? 0) + made >= want || (need === 'Medicine' && rationWeeks(s, need) >= weeks)) continue;

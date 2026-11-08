@@ -46,7 +46,7 @@ export function rollFound(r: RngState, star: number, level: number): Quality[] {
   return pickSome(r, FOUND_GROUPS as readonly QualityGroup[], n).map(group => ({ group, value: pick(r, QUALITY_VALUES[group]), star: rollStar(r, star, 1, levelStarCap(level)) }));
 }
 
-/** D-0427: an identified Material from a material Unknown at its climbed star (the reveal, and old saves' migration with a local rng). */
+/** D-0427: an identified Material from a material Unknown at its climbed star (the reveal). */
 export function rollMaterial(r: RngState, star: number, level: number): Pick<Material, 'qualities' | 'affinities' | 'leans'> {
   const f = P.forge, qualities = rollFound(r, star, level);
   const affinities = pickSome(r, RELIC_TYPES, int(r, f.affinities[0]!, f.affinities[1]!));

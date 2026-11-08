@@ -1,6 +1,6 @@
 // D-0405, D-0409: the Contracts Office board (Supply, Merc loan, Relic buyer), the Broker Job, and the Week plan view.
 import { describe, expect, it } from 'vitest';
-import { choices, newGame, P, step, upgradeSave } from '../src/engine';
+import { choices, newGame, P, step } from '../src/engine';
 import { autoPick, setProfile } from '../src/cli/policy';
 import { BUILDINGS, GOODS, JOBS, RESEARCH_NODES } from '../src/engine/data';
 import { buildCost, evictUnit, lessonFor, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
@@ -383,14 +383,6 @@ describe('D-0405: the week report, history and screens', () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it('an old save without the field loads with an empty board', () => {
-    const { s } = office(5, false);
-    const old = JSON.parse(JSON.stringify(s)) as Partial<GameState>;
-    delete old.contracts;
-    const up = upgradeSave(old as GameState);
-    expect(up.contracts).toMatchObject({ offers: [], week: 0 });
-    expect(choices(up).length).toBeGreaterThan(0);
-  });
 });
 
 describe('D-0405: the Week plan', () => {

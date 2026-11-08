@@ -6,6 +6,8 @@
 import { describe, expect, it } from 'vitest';
 import { choices, isHalt, newGame, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
+import { makeBuilding } from '../src/engine/base';
+import type { Ware } from '../src/engine/types';
 
 describe('D-0426: the auto-player survives the first winter', () => {
   for (const seeds of [[1, 2, 3], [4, 5, 6]]) {
@@ -37,4 +39,28 @@ describe('D-0449 to D-0452: the auto-player keeps the Drink ration stocked', () 
     }
     expect(thirst).toBeLessThanOrEqual(4);
   }, 180_000);
+});
+
+describe('D-0458 review: the Hygiene and Clothing rations are bought once their building stands', () => {
+  /** Plays the auto-player's picks this week (End week stops it); true when it bought the linen ware. */
+  const buysLinen = (laundry: boolean): boolean => {
+    let s = newGame({ seed: 1 });
+    s.screen = { name: 'base' }; s.gold = 40; s.stock.linen = 0; // gold for the ration's two reserves, short of a pile (spare gold buys goods anyway)
+    if (laundry) s.base.buildings.Laundry = makeBuilding('Laundry', 9);
+    const w: Ware = { id: 'm900', kind: 'goods', ticket: null, good: 'linen', qty: 5, price: 1, sold: false, needsTrader: false, premium: false, small: null };
+    s.quest.market = [w];
+    for (let i = 0; i < 120; i++) {
+      const c = autoPick(s, choices(s));
+      if (!c || c.cmd.t === 'endWeek') return false;
+      if (c.cmd.t === 'buyWare' && c.cmd.ware === 'm900') return true;
+      s = step(s, c.cmd).state;
+    }
+    return false;
+  };
+  it('no Laundry: a short linen ration costs nothing (no Morale before the building, D-0456 item 1), so it is not bought', () => {
+    expect(buysLinen(false)).toBe(false);
+  });
+  it('the Laundry built: linen out costs Clothing Morale, so the stall\'s linen is bought', () => {
+    expect(buysLinen(true)).toBe(true);
+  });
 });
