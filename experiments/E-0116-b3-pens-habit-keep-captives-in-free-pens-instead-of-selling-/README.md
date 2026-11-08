@@ -44,6 +44,8 @@ Every other pass line holds; no Food leave.
 
 Free pens are worth filling: kept, the pens train captives, buyers get fills and the office earns more, for at most 2 rungs on the median (seed 7 +8, seed 8 +6, seed 6 -5). It does not move the early BT-011 gap (ignore still ahead to rung 20). Decision D-0448.
 
+D-0448 replaces D-0438 item (2) only (the pens sell habit, `keepCaptiveStar` 2); the rest of D-0438 stands, and D-0438 carries `superseded-by: D-0448`. D-0438 rejected keeping captives because the pens would fill with 1★ stock no buyer prices above its floor. This run answers that: with captives kept, buyers find fills (49 to 109) and the Pit trains the kept stock toward them (Pit XP 519 to 5247), so floor sales fall from 203 to 36 instead of rising. A full pen still makes room through `captiveReplace`.
+
 ## Next
 
 The early gap: E-0117 (Smithy pull), E-0120 (captive drop weight).
