@@ -36,7 +36,7 @@ export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, librar
 export {
   SHORTAGE_RULE, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
-  askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostFactor, boostGoods, boostText, boostTotals, boostView, nodeCost, relicNodeCost,
+  askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostFactor, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost,
 } from './base';
 export type { BoostView, SlotFit } from './base';
 export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';

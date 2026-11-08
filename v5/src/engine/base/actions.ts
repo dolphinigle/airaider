@@ -81,7 +81,8 @@ export interface BoostView {
   made: number;            // units of the good this building made last week
   nextMade: number;        // ... had it run with one more copy (last week's WP)
   gainGold: number;        // the extra units a week at the good's own work (its inputs are spent again), in gold (P.base.wpToGold)
-  payback: number | null;  // weeks the next copy takes to pay back at last week's production (null: none made last week)
+  payback: number | null;  // weeks the next copy takes to pay back at last week's production (null: none made, or no more could be)
+  capped: boolean;         // last week's make-until target or short inputs, not WP, bound the gain (nextMade capped there)
   blocked: string | null;  // why it can't be bought now (the Library first; short of gold), or null
   id: string;              // its choice id on Research: bo<building's ledger place>g<the good's place in boostGoods>
 }
@@ -98,12 +99,14 @@ export function boostView(s: GameState): BoostView[] {
     all.forEach((good, k) => {
       if (!open.has(good)) return;
       const copies = b.boosts?.[good] ?? 0, cost = boostCost(good, copies), factor = boostFactor(copies), next = boostFactor(copies + 1);
-      const made = s.base.made?.[name]?.[good] ?? 0, nextMade = (made * next) / factor;
+      // last week's WP on the good, made again at the next factor, capped where the target or inputs (not WP) bound it
+      const made = s.base.made?.[name]?.[good] ?? 0, cap = s.base.madeMore?.[name]?.[good] ?? Infinity;
+      const nextMade = made + Math.min((made * next) / factor - made, cap), capped = made > 0 && cap < (made * next) / factor - made - 1e-9;
       const gainGold = (nextMade - made) * unitWork(good) * P.base.wpToGold;
       const blocked = !libraryOpen(s) ? 'build the Library first' : cost.gold > s.gold ? `short of gold (${cost.gold} g, have ${s.gold})` : null;
       out.push({
         building: name, good, tier: cost.tier, copies, factor: round2(factor), next: round2(next), cost, made: round1(made), nextMade: round1(nextMade),
-        gainGold: round1(gainGold), payback: gainGold > 1e-9 ? round1(cost.gold / gainGold) : null, blocked, id: `bo${BUILDING_NAMES.indexOf(name) + 1}g${k + 1}`,
+        gainGold: round1(gainGold), payback: gainGold > 1e-9 ? round1(cost.gold / gainGold) : null, capped, blocked, id: `bo${BUILDING_NAMES.indexOf(name) + 1}g${k + 1}`,
       });
     });
   }
@@ -116,9 +119,13 @@ export function boostTotals(s: GameState): { copies: number; gold: number } {
   for (const b of Object.values(s.base.buildings)) for (const [g, n] of Object.entries(b.boosts ?? {})) for (let k = 0; k < n; k++) { copies++; gold += boostCost(g, k).gold; }
   return { copies, gold };
 }
+/** A boost's payback words (both UIs): the weeks, or why it would have made no more last week. */
+export const paybackText = (v: BoostView): string =>
+  v.payback != null ? `pays back in ~${v.payback} wk${v.capped ? ' (capped by its make-until target or inputs)' : ''}`
+    : v.made > 0 ? 'no more last week: its make-until target or inputs, not WP, stopped it' : 'none made last week';
 /** One boost as a line (both UIs' text): "wood at Work Yard ×1.2 → ×1.4 · 100 g · made 6 → 7 last week · pays back in ~16 wk". */
 export const boostText = (v: BoostView): string =>
-  `${v.good} at ${v.building}: ${v.copies} bought, ×${v.factor} → ×${v.next} · next ${v.cost.gold} g, no Prestige · made ${v.made} → ${v.nextMade} last week · ${v.payback != null ? `pays back in ~${v.payback} wk` : 'none made last week'}`;
+  `${v.good} at ${v.building}: ${v.copies} bought, ×${v.factor} → ×${v.next} · next ${v.cost.gold} g, no Prestige · made ${v.made} → ${v.nextMade} last week · ${paybackText(v)}`;
 
 /**
  * Next week's projected Prestige held if `delta` changes now (relic moves), and the entries it would dim (D-0292, D-0308).
@@ -279,9 +286,9 @@ function treeBuyChoices(s: GameState): Choice[] {
 /** D-0453: the output boosts that can be bought now (gold only), each with its cost, output now and next, and payback. */
 function boostChoices(s: GameState): Choice[] {
   return boostView(s).filter(v => !v.blocked).map(v => ({
-    id: v.id, label: `Boost ${v.good} at ${v.building} (copy ${v.copies + 1}: ×${v.factor} → ×${v.next}; ${v.cost.gold} g, no Prestige; ${v.payback != null ? `pays back in ~${v.payback} wk` : 'none made last week'})`,
+    id: v.id, label: `Boost ${v.good} at ${v.building} (copy ${v.copies + 1}: ×${v.factor} → ×${v.next}; ${v.cost.gold} g, no Prestige; ${paybackText(v)})`,
     group: 'boost', cmd: { t: 'boost', building: v.building, good: v.good },
-    preview: { gold: v.cost.gold, prestige: 0, copies: v.copies, factor: v.factor, next: v.next, made: v.made, nextMade: v.nextMade, payback: v.payback },
+    preview: { gold: v.cost.gold, prestige: 0, copies: v.copies, factor: v.factor, next: v.next, made: v.made, nextMade: v.nextMade, payback: v.payback, capped: v.capped },
   }));
 }
 

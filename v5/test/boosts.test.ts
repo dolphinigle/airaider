@@ -137,6 +137,36 @@ describe('D-0453: the per-good output boosts', () => {
     expect(boostView(s).find(v => v.good === 'wood')!.payback).toBeNull();
   });
 
+  it('caps the gain where last week\'s make-until target or inputs, not WP, stopped the good', () => {
+    const s = base(), wy = s.base.buildings['Work Yard']!;
+    wy.ticks = ['wood'];
+    const free = JSON.parse(JSON.stringify(s)) as GameState;
+    runHomeWork(free, [], []); // WP-bound, no target: unbounded
+    const fv = boostView(free).find(v => v.good === 'wood')!;
+    expect(fv.capped).toBe(false);
+    expect(fv.nextMade).toBeCloseTo(fv.made * boostFactor(1), 1);
+    expect(fv.payback).not.toBeNull();
+    wy.targets = { wood: s.stock.wood! + 0.5 }; // the target stops it after half a unit, WP left over
+    runHomeWork(s, [], []);
+    const v = boostView(s).find(x => x.good === 'wood')!;
+    expect(v.made).toBeCloseTo(0.5, 1);
+    expect(s.base.madeMore['Work Yard']!.wood).toBe(0);
+    expect(v).toMatchObject({ capped: true, payback: null, nextMade: v.made });
+    const c = choices(research(s)).find(x => x.cmd.t === 'boost' && (x.cmd as { good: string }).good === 'wood')!;
+    expect(c.preview!.payback).toBeNull(); // the auto-player's boostAct skips it
+    expect(c.label).toMatch(/make-until target or inputs, not WP/);
+  });
+
+  it('a building card links to Research (the text UI\'s `show research` from the card)', () => {
+    const s = base();
+    s.screen = { name: 'building', id: 'Work Yard', from: 'base' };
+    const c = textChoices(s).find(x => x.cmd.t === 'open' && (x.cmd as { screen: string }).screen === 'research');
+    expect(c?.id).toBe('research');
+    const t = step(s, c!.cmd).state;
+    expect(t.screen.name).toBe('research');
+    expect(textChoices(t).some(x => x.cmd.t === 'boost')).toBe(true);
+  });
+
   it('is deterministic: the same buys and week give the same state', () => {
     const go = (): string => {
       const s = base(3);

@@ -52,6 +52,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
   s.base.flows = {};
   s.base.output = {};
   s.base.made = {};
+  s.base.madeMore = {};
   for (const name of WORK_ORDER) {
     const b = s.base.buildings[name];
     if (!b) continue;
@@ -79,8 +80,9 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
     const out = jobs.length ? raw * E * b.eff : E * b.eff; // D-0300: a building without a Job outputs E alone
     s.base.output[name] = out;
     // D-0406: an Output event scales the goods a production building makes, never its work output (work output is exempt)
-    const made = isProduction(name) && out > 0 ? produce(s, b, act, out * outputMult(s, name)) : {};
+    const { made, more } = isProduction(name) && out > 0 ? produce(s, b, act, out * outputMult(s, name)) : { made: {}, more: {} };
     if (Object.keys(made).length) s.base.made[name] = made; // D-0453: the boosts' payback reads last week's making per building
+    if (Object.keys(more).length) s.base.madeMore[name] = more; // ... capped where the target or inputs, not WP, bound it
     present.forEach((m, i) => {
       const share = raw > 0 ? powers[i]! / raw : 0;
       lines.push({ unit: m.id, building: name, job: jobs[wi]!.name, wp: out * share, made: Object.fromEntries(Object.entries(made).map(([g, n]) => [g, n * share])) });
@@ -104,9 +106,11 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
  * inputs; the last step is fractional and stops at the target; a good whose inputs are short is skipped; among recipes, the
  * first with inputs in stock is used (base.md Open details "Production picks"). D-0453: a good's output boosts at this building
  * divide its unit work by boostFactor (more units of that good from the same WP; its recipe's inputs per unit unchanged), so only
- * that good's units at that building scale; the WP (E, events' outputMult) are untouched.
+ * that good's units at that building scale; the WP (E, events' outputMult) are untouched. `more`: for each good made, the most
+ * extra units the building could have made of it with more output (the boosts' payback caps its gain there): 0 when its target or
+ * short inputs stopped it (or WP were left over), else its target's room and the units its inputs in stock cover; absent: unbounded.
  */
-function produce(s: GameState, b: BuildingState, act: Record<string, number>, wp: number): Record<string, number> {
+function produce(s: GameState, b: BuildingState, act: Record<string, number>, wp: number): { made: Record<string, number>; more: Record<string, number> } {
   const unlocked = new Set(unlockedGoods(s, b, act)), targets = b.targets ?? {};
   // D-0426: in a halt week (winter) a halt building gathers none of its food goods; its WP go to its other ticked goods
   const goods = b.ticks.filter(g => unlocked.has(g) && !haltsGood(s, b.name, g)), made: Record<string, number> = {}, skip = new Set<string>();
@@ -124,7 +128,14 @@ function produce(s: GameState, b: BuildingState, act: Record<string, number>, wp
     add(made, g, step);
     wp -= step * work;
   }
-  return made;
+  const more: Record<string, number> = {};
+  for (const g of Object.keys(made)) {
+    if (wp > EPS || skip.has(g) || room(g) <= EPS) { more[g] = 0; continue; } // not bound by WP: a boost makes no more
+    const recipes = GOODS[g]?.sources.find(x => x.building === b.name)?.recipes ?? [];
+    const cap = Math.min(room(g), recipes.length ? Math.max(...recipes.map(r => Math.min(...r.map(x => s.stock[x] ?? 0)))) : Infinity);
+    if (cap < Infinity) more[g] = Math.max(0, cap);
+  }
+  return { made, more };
 }
 
 /**
