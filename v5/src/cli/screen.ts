@@ -23,12 +23,12 @@ export function header(s: GameState): string {
 
 /**
  * D-0451, D-0452: the five basic rations (the GUI's resource panel, text parity): each need's stock of the goods its ration draws
- * (Medicine: every Medicine good in stock, any of which heals; rationView)
- * and, while planning, the change this week expects (previewWeek) and about how many weeks it lasts.
+ * and, while planning, the change this week expects (previewWeek) and about how many weeks it lasts; OUT when the need is out
+ * (Medicine: every Medicine good, so nobody heals) and rationView's note (another Medicine good still heals).
  */
 function rationLine(s: GameState): string {
   const plan = s.phase === 'plan', rs = rationView(s, plan ? undefined : null);
-  return `Rations: ${rs.map(r => `${r.need} ${r1(r.stock)} ${r.goods.join('/')}${plan ? ` (${sign(r.change)} this week${r.weeks != null ? `, ~${r.weeks} wk` : ''})` : ''}${r.stock <= 1e-9 ? ' OUT' : r.low && plan ? ' LOW' : ''}`).join(' · ')}`;
+  return `Rations: ${rs.map(r => `${r.need} ${r1(r.stock)} ${r.goods.join('/')}${plan ? ` (${sign(r.change)} this week${r.weeks != null ? `, ~${r.weeks} wk` : ''})` : ''}${r.out ? ' OUT' : r.low && (plan || r.stock <= 1e-9) ? ' LOW' : ''}${r.note ? ` (${r.note})` : ''}`).join(' · ')}`;
 }
 const sign = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r1(Math.abs(n))}`; // the magnitude rounded, as the GUI's
 /** D-0348, D-0451: the stock groups (the GUI resource panel's group rows): each total and, while planning, this week's expected change. */

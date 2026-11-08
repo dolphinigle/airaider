@@ -143,8 +143,8 @@ export function ResourcePanel({ s }: { s: GameState }) {
   const toggle = (): void => setOpen(o => { try { localStorage.setItem(PANEL, o ? 'closed' : 'open'); } catch { /* storage off */ } return !o; });
   const plan = s.phase === 'plan', expected = plan ? previewWeek(s) : null; // outside planning: the stock alone
   const rations = rationView(s, expected), view = stockView(s, expected);
-  const change = (c: number, weeks: number | null, low: boolean, stock: number) => !plan ? null
-    : <span className={`rp-d${low ? ' low' : c > 1e-9 ? ' up' : ''}`}>{stock <= 1e-9 && c <= 1e-9 ? 'OUT' : signed(c)}{weeks != null ? ` · ${weeks} wk` : ''}</span>;
+  const change = (c: number, weeks: number | null, low: boolean, out: boolean) => !plan ? null
+    : <span className={`rp-d${low ? ' low' : c > 1e-9 ? ' up' : ''}`}>{out && c <= 1e-9 ? 'OUT' : signed(c)}{weeks != null ? ` · ${weeks} wk` : ''}</span>;
   return (
     <aside className={`respanel${open ? ' open' : ''}`} aria-label="Resources" data-testid="respanel">
       <button type="button" className="rp-head" aria-expanded={open} onClick={toggle} title={open ? 'Press to close the list' : 'Press for every good: made, used, net, after, where it is made'}>
@@ -154,16 +154,16 @@ export function ResourcePanel({ s }: { s: GameState }) {
         <div className="rp-body" onClick={toggle}>
           <div className="rp-rows">
             {rations.map(r => (
-              <div key={r.need} className={`rp-row${r.low ? ' low' : ''}`} data-testid={`ration-${r.need}`} title={`${r.need}: ${r.goods.join(', ') || 'none'} · each merc draws a ration a week (D-0451)${r.need === 'Medicine' ? ' · any Medicine good in stock heals the wounded' : ''}${r.low ? ' · running out' : ''}`}>
+              <div key={r.need} className={`rp-row${r.low ? ' low' : ''}`} data-testid={`ration-${r.need}`} title={`${r.need}: ${r.goods.join(', ') || 'none'} · each merc draws a ration a week (D-0451)${r.need === 'Medicine' ? ` · heals the wounded: ${r.out ? 'no, every Medicine good is out' : 'yes'}` : ''}${r.note ? ` · ${r.note}` : ''}${r.low ? ' · running out' : ''}`}>
                 <span className="rp-name">{goodIcon(r.goods[0] ?? '')} {label(r.need, r.goods)}</span>
-                <b className="rp-n">{r1(r.stock)}</b>{change(r.change, r.weeks, r.low, r.stock)}
+                <b className="rp-n">{r1(r.stock)}</b>{change(r.change, r.weeks, r.low, r.out)}
               </div>
             ))}
           </div>
           <div className="rp-rows groups">
             {view.groups.map(g => (
               <div key={g.name} className={`rp-row${g.low ? ' low' : ''}`} title={g.goods.map(x => `${x.good}: ${r1(x.stock)}${plan ? ` (${signed(x.net)})` : ''}`).join('\n') || g.name}>
-                <span className="rp-name">{g.name}</span><b className="rp-n">{r1(g.total)}</b>{change(g.change, g.weeks, g.low, g.total)}
+                <span className="rp-name">{g.name}</span><b className="rp-n">{r1(g.total)}</b>{change(g.change, g.weeks, g.low, g.total <= 1e-9)}
               </div>
             ))}
           </div>

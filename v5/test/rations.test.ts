@@ -317,17 +317,20 @@ describe('D-0451, D-0452: the stock view (the resource panel, the Stock screens,
     // outside planning (null): the stock alone, no change
     expect(stockView(s, null).goods.every(x => x.net === 0)).toBe(true);
   });
-  it('the Medicine row reads what decides healing (medicineOut): another Medicine good in stock keeps it off OUT; every one out makes it OUT', () => {
+  it('the Medicine row shows the drawn goods (the herbs clock); OUT and the healing note follow medicineOut', () => {
     const s = newGame({ seed: 1 });
     for (const g of MEDICINE_GOODS) delete s.stock[g];
-    s.stock.bandages = 3; // no herbs, but the wounded heal (D-0451)
+    s.stock.herbs = 3; s.stock.planks = 20; // planks are a Medicine good (Splints) but never the herbs ration
+    let row = rationView(s, null).find(r => r.need === 'Medicine')!;
+    expect(row).toMatchObject({ goods: ['herbs'], stock: 3, out: false, note: null });
+    delete s.stock.herbs; // herbs out, planks in stock: the herbs show 0 and low, the wounded still heal (D-0451)
     expect(medicineOut(s)).toBe(false);
-    const row = rationView(s, null).find(r => r.need === 'Medicine')!;
-    expect(row.goods).toEqual(['herbs', 'bandages']);
-    expect(row).toMatchObject({ stock: 3, low: false });
-    delete s.stock.bandages;
+    row = rationView(s, null).find(r => r.need === 'Medicine')!;
+    expect(row).toMatchObject({ goods: ['herbs'], stock: 0, low: true, out: false });
+    expect(row.note).toContain('planks');
+    delete s.stock.planks;
     expect(medicineOut(s)).toBe(true);
-    expect(rationView(s, null).find(r => r.need === 'Medicine')).toMatchObject({ stock: 0, low: true });
+    expect(rationView(s, null).find(r => r.need === 'Medicine')).toMatchObject({ stock: 0, low: true, out: true, note: null });
   });
 });
 

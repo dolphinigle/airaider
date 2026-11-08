@@ -279,23 +279,23 @@ export function needNotes(s: GameState, need: string): string[] {
   return out;
 }
 
-export interface RationView { need: string; goods: string[]; stock: number; change: number; weeks: number | null; low: boolean }
+export interface RationView { need: string; goods: string[]; stock: number; change: number; weeks: number | null; low: boolean; out: boolean; note: string | null }
 /**
  * D-0451, D-0452: the five basic rations, the text UI's and the GUI's resource view: each basic need's consumed tab goods
  * (base's rationItems: its ration good before the building, the served goods after), their stock now, the expected change this
  * week (previewWeek: made less used; quest rewards unknown; `expected` null: none) and, while falling, about how many weeks the stock lasts.
- * Medicine reads what decides healing (D-0451, medicineOut): its drawn goods and every other Medicine good in stock or moving this
- * week, so the row is OUT exactly when the wounded would stay wounded.
+ * The stock, change, weeks and `low` are the drawn goods' alone (the herbs clock, D-0452 item 2). `out`: the need is out (its
+ * goods' stock is 0; Medicine: medicineOut, every Medicine good out, so the wounded stay wounded, D-0451). `note`: Medicine's
+ * drawn goods are out while another Medicine good in stock still heals (the goods named), else null.
  */
 export function rationView(s: GameState, expected: WeekPreview | null = previewWeek(s)): RationView[] {
   const net = new Map((expected?.goods ?? []).map(g => [g.good, g.net])); // null: the stock alone (outside planning)
   return BASIC_NEEDS.map(need => {
-    const drawn = [...new Set(rationItems(s, need).flatMap(i => i.goods))].filter(isConsumed);
-    const goods = need !== 'Medicine' ? drawn
-      : [...new Set([...drawn, ...MEDICINE_GOODS.filter(g => (s.stock[g] ?? 0) > 1e-9 || Math.abs(net.get(g) ?? 0) > 1e-9)])];
+    const goods = [...new Set(rationItems(s, need).flatMap(i => i.goods))].filter(isConsumed);
     const stock = goods.reduce((a, g) => a + (s.stock[g] ?? 0), 0), change = goods.reduce((a, g) => a + (net.get(g) ?? 0), 0);
-    const weeks = lastsWeeks(stock, change);
-    return { need, goods, stock, change, weeks, low: isLow(stock, weeks) };
+    const weeks = lastsWeeks(stock, change), out = need === 'Medicine' ? medicineOut(s) : stock <= 1e-9;
+    const heals = need === 'Medicine' && !out && stock <= 1e-9 ? MEDICINE_GOODS.filter(g => (s.stock[g] ?? 0) > 1e-9) : [];
+    return { need, goods, stock, change, weeks, low: isLow(stock, weeks), out, note: heals.length ? `${goods.join('/') || 'ration'} out; ${heals.join(', ')} in stock still heal the wounded` : null };
   });
 }
 /** Whole weeks a stock lasts at a falling weekly change (null: not falling). */
