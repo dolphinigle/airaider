@@ -39,6 +39,9 @@ export {
   askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostFactor, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost,
 } from './base';
 export type { BoostView, SlotFit } from './base';
+// D-0462: the Research outline both UIs draw (read only)
+export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './base';
+export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './base';
 export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, oddsText, power, quickQuest, restOfRun, worthOf } from './fight';
 export { hungerPreview, idleUnits, mainScreen, medicineNote, needNotes, prestigeBreakdown, previewWeek, rationView, stockView, topBar, weekPlan } from './week';

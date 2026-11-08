@@ -8,11 +8,12 @@ import {
   materialSummary, relicSummary, relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, previewWeek, stockView, fitLines, NEED_OF, RELIC_NODE,
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
-  boostText, boostTotals, boostView, choices,
+  boostTotals, boostView, choices, RESEARCH_GROUPS, RESEARCH_ORDER, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView,
+  type BoostView, type NodeView, type OutlineRow,
   drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
-import { nodeCost, relicNodeCost } from '../../engine/base/tree';
+import { relicNodeCost } from '../../engine/base/tree';
 import { r1, unitName, type Render } from './common';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -89,9 +90,9 @@ const BUILDING: Render = s => {
     const seated = pitStudents(s);
     out.push(`  Captive lessons: ${seated.length}/${P.captives.pitSeats} seats, about ${Math.round(pitOutput(s) * P.captives.xpPerWp)} skill XP a week each (${P.captives.xpPerWp} a WP of the Trainer's output): ${seated.map(c => `${c.name} ${c.pitSkill} ${c.skills[c.pitSkill!]?.level ?? '?'}${captiveLesson(s, c).why ? ` (paused: ${captiveLesson(s, c).why})` : ''}`).join(', ') || 'none'}${s.roster.pens.length ? '' : ' (no captives in the pens)'}`);
   }
-  // D-0453: every purchase is on Research; the card names how many of its upgrades and boosts can be bought there now
-  const buyable = treeOf(b.name).filter(n => !nodeState(s, b, n, act).blocked).length, boosts = boostView(s).filter(v => v.building === b.name);
-  out.push(`  Upgrades: bought on Research (show research, the ${BUILDINGS[b.name]!.category} group): ${buyable} of its tree's nodes can be bought now${boosts.length ? `; output boosts ${boosts.map(v => `${v.good} ×${v.factor}`).join(', ')}` : ''}`);
+  // D-0453, D-0462 item 7: every purchase is on Research; the card sums up what can be bought there now
+  const row = researchOutline(s).flatMap(g => g.rows).find(r => r.name === b.name)!;
+  out.push(`  Upgrades on Research (show research ${b.name}): ${row.canBuy} can buy · ∞ ${row.boosts.length} boost${row.boosts.length === 1 ? '' : 's'}${row.boosts.length ? ` (${row.boosts.map(v => `${v.good} ×${v.factor}`).join(', ')})` : ''}`);
   const es = s.base.prestige.entries.filter(e => e.building === b.name);
   if (es.length) out.push(`  In use: ${es.map(e => `${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}`).join(' · ')}`);
   return out;
@@ -138,7 +139,7 @@ const housing = (name: 'Dormitory' | 'Captive Quarters'): Render => s => {
   });
   // E-0039 playtest: the next room's price and what stops it (the buy choice alone vanished when short)
   const node = treeOf(name).find(n => n.kind === 'room'), st = node && nodeState(s, h, node);
-  if (st?.blocked) out.push(`  next ${kind}: ${costText(st.cost, s)} · ${st.blocked}`);
+  if (st) out.push(`  next ${kind}: ${costText(st.cost, s)}${st.blocked ? ` · ${st.blocked}` : ''} · bought on Research (show research ${name})`); // D-0462 item 7
   if (name === 'Captive Quarters') out.push(terrorLine(s));
   return out;
 };
@@ -221,24 +222,68 @@ const PRESTIGE: Render = s => {
   ];
 };
 
-/** One tree node of a built building on Research (D-0453): state, cost, and its buy id or why it can't be bought. */
-function nodeLine(s: GameState, b: BuildingState, n: ReturnType<typeof treeOf>[number], act: Record<string, number>, cs: Choice[]): string {
-  const st = nodeState(s, b, n, act);
-  const own = n.max === 1 ? (st.copies ? (act[n.id] ? 'OWNED' : 'DARK') : '') : `${st.copies}${n.max != null ? `/${n.max}` : ''}${(act[n.id] ?? 0) < st.copies ? ` (${act[n.id] ?? 0} on)` : ''}`;
-  const what = n.good && n.good !== n.label ? ` → ${n.good}` : n.consumes ? ` uses ${n.consumes.join('/')}` : '';
-  const shownCost = st.blocked === 'maxed' ? nodeCost(b.name, n, Math.max(0, st.copies - 1)) : st.cost;
-  const buy = cs.find(c => c.cmd.t === 'buy' && c.cmd.building === b.name && c.cmd.node === n.id);
-  const state = buy ? `[${buy.id}] buy` : st.blocked === 'maxed' ? 'cost' : 'next';
-  return `      ${n.parent === 'b' ? '' : '  '}${n.label}${what} T${n.tier} ${own}${own ? ' ' : ''}· ${state} ${costText(shownCost, s)}${n.max == null ? ' (no ◆: unlimited)' : ''}${st.blocked && st.blocked !== 'maxed' ? ` (${st.blocked})` : ''}`;
-}
+// ------------------------------------------------------------ Research (D-0453, D-0462: one outline, the same buys and ids as the GUI)
 
+const plural = (n: number, w: string): string => `${n} ${w}${n === 1 ? '' : 's'}`;
+/** A boost as one line (D-0462 items 3 and 5): the full good name, copies and factor, output now → next, next gold, gain, payback, no ◆. */
+function boostLine(v: BoostView, cs: Choice[], at = true): string {
+  const c = cs.find(x => x.id === v.id);
+  return `${c ? `[${c.id}] ` : ''}+${pct(P.base.boost.pct)} ${v.good}${at ? ` at ${v.building}` : ''} ×${v.copies} (×${v.factor} → ×${v.next}) · ${v.made} → ${v.nextMade} /wk · next ${v.cost.gold} g · +${v.gainGold} g/wk · ${sinkPayback(v)} · no ◆${v.blocked ? ` (${v.blocked})` : ''}`;
+}
+/** One building on one line (D-0462 item 8): its state, its research or build id and its chips. */
+function rowLine(s: GameState, r: OutlineRow, cs: Choice[]): string {
+  const res = cs.find(c => c.cmd.t === 'research' && c.cmd.building === r.name), bd = cs.find(c => c.cmd.t === 'build' && c.cmd.building === r.name);
+  const card = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === r.name);
+  if (r.b) {
+    const boosts = r.boosts.length ? ` · ∞ ${plural(r.boosts.length, 'boost')}${r.best != null ? `, best pays back in ${r.best} wk` : ', none made last week'}` : '';
+    return `${r.name} · built T${r.tier}${r.runTier < r.tier ? ` (runs at T${r.runTier})` : ''}${r.b.eff < 1 ? ` eff ${pct(r.b.eff)}` : ''}${r.entry?.disabled ? ' · research DISABLED' : ''} · ${r.canBuy} can buy${boosts}${card ? ` · card [${card.id}]` : ''}`;
+  }
+  if (r.state === 'researched') return `${r.name} · researched, not built · ${bd ? `[${bd.id}] build` : 'build'} ${costText(r.build, s)}${r.why ? ` (${r.why})` : ''}`;
+  if (r.state === 'open') return `${r.name} · ${res ? `[${res.id}] research` : 'research'} ◆${r.cost}${r.why ? ` (${r.why})` : ''}; then build ${costText(r.build, s)}`;
+  return `${r.name} · locked: research ${r.lockedBy ?? '?'} first · ◆${r.cost}`;
+}
+/** One tree node (D-0462 item 4): label, tier, copies (2/4 capped, ×3 unlimited), state, cost, and its buy id or why not. */
+function nodeLine(s: GameState, building: string, v: NodeView, cs: Choice[]): string {
+  const n = v.node, buy = cs.find(c => c.cmd.t === 'buy' && c.cmd.building === building && c.cmd.node === n.id);
+  const own = n.max === 1 ? (v.copies && !v.on ? ' DARK' : '') : n.max != null ? ` ${v.copies}/${n.max}` : ` ×${v.copies}`;
+  const dark = n.max !== 1 && v.on < v.copies ? ` (${v.on} on)` : '';
+  const what = n.good && n.good !== n.label ? ` → ${n.good}` : n.consumes ? ` uses ${n.consumes.join('/')}` : '';
+  const state = v.state === 'bought' ? '✓ bought · cost' : v.state === 'buy' && buy ? `[${buy.id}] buy` : 'next';
+  return `${n.kind === 'yield' ? 'Yield: ' : ''}${n.label}${what} T${n.tier}${own}${dark} · ${state} ${costText(v.cost, v.state === 'bought' ? undefined : s)}${v.noPrestige ? ' · no ◆' : ''}${v.why ? ` (${v.why})` : ''}`;
+}
+/** A built building's panel (D-0462 item 3): its boosts, its tree nested by tier with the fold stub, and what it unlocks. */
+function panelLines(s: GameState, r: OutlineRow, cs: Choice[], pad: string): string[] {
+  const out: string[] = [];
+  if (!r.b) return [`${pad}(not built: its tree opens once it stands)`, ...(r.children.length ? [`${pad}Unlocks: ${r.children.join(', ')}`] : [])];
+  if (r.boosts.length) out.push(`${pad}Output boosts · endless · gold only:`, ...r.boosts.map(v => `${pad}  ${boostLine(v, cs, false)}`));
+  treeView(s, r.b).forEach((t, k) => {
+    const p = pad + '  '.repeat(k);
+    if (!t.opened) { out.push(`${p}${foldText(t)}`); return; }
+    out.push(`${p}${t.label}:`, ...t.nodes.map(v => `${p}  ${nodeLine(s, r.name, v, cs)}`));
+  });
+  if (r.children.length) out.push(`${pad}Unlocks: ${r.children.join(', ')}`);
+  return out;
+}
+type ResearchView = { kind: 'outline' } | { kind: 'group'; group: string } | { kind: 'building'; name: string } | { kind: 'boosts'; sort: 'payback' | 'cost' | 'building'; affordable: boolean } | { kind: 'all' } | { kind: 'bad'; text: string };
+/** `show research <view>` (D-0462 item 8): a group (its name or label), a building, `boosts [cost|building] [affordable]` or `all`. */
+function researchView(view: string[] | undefined): ResearchView {
+  const words = (view ?? []).map(w => w.toLowerCase()), text = words.join(' ');
+  if (!words.length) return { kind: 'outline' };
+  if (text === 'all') return { kind: 'all' };
+  if (words[0] === 'boosts') return { kind: 'boosts', sort: words.includes('cost') ? 'cost' : words.includes('building') ? 'building' : 'payback', affordable: words.includes('affordable') };
+  const name = Object.keys(BUILDINGS).find(b => b.toLowerCase() === text);
+  if (name) return { kind: 'building', name };
+  const group = RESEARCH_GROUPS.find(g => g.toLowerCase() === text || groupLabel(g).toLowerCase() === text);
+  return group ? { kind: 'group', group } : { kind: 'bad', text: view!.join(' ') };
+}
 /**
- * D-0453: Research is the one place every purchase is bought: research (◆ only), Build, each built building's own tree, the relic-slot
- * node and the output boosts, in ONE listing grouped by base group (the ledger's categories), each line with its cost, its state,
- * why it is locked, and the id that buys it; then the endless gold-only boosts, best payback first, and the in-use list.
+ * D-0453, D-0462: Research is the one place every purchase is bought: research (◆ only), Build, each built building's tree, the
+ * relic-slot node and the output boosts. The default view is the collapsed outline (the six groups, a building a line, children
+ * indented under their parent), the top gold sinks and the in-use list; the view argument opens a group's panels, one building's
+ * panel, the whole sink list, or everything. The ids are the GUI's (ru bo rs bd rsrelic dis en rsb).
  */
-const RESEARCH_SCREEN: Render = s => {
-  const inUse = prestigeInUse(s), held = s.base.prestige.held, lib = libraryOpen(s), cs = choices(s);
+const RESEARCH_SCREEN: Render = (s, viewArg) => {
+  const inUse = prestigeInUse(s), held = s.base.prestige.held, lib = libraryOpen(s), cs = choices(s), view = researchView(viewArg);
   const out: string[] = [];
   if (lib) {
     const proj = projectDims(s, 0);
@@ -247,39 +292,45 @@ const RESEARCH_SCREEN: Render = s => {
     if (sources) out.push(`  Sources last count: ${sources}`);
   } else out.push(`Research is closed: build the Library first (it opens Prestige, research, the upgrades and the output boosts). Gold ${s.gold}.`);
   out.push('Every purchase is here: research costs ◆ only and opens Build (goods and gold); a built building\'s upgrades cost ◆, goods and gold (an unlimited Job\'s slot no ◆); output boosts gold only. ◆ is limited: endless buys never use it.');
-  const open = new Map(researchOpen(s).map(r => [r.id, r]));
-  const node = (id: string) => RESEARCH.sections.flatMap(x => x.nodes).find(n => n.id === id);
-  for (const cat of [...new Set(LEDGER.buildings.map(b => b.category))]) {
-    out.push(`== ${cat} ==`);
-    for (const name of RESEARCH_ORDER.filter(n => BUILDINGS[n]?.category === cat)) {
-      const b = s.base.buildings[name], r = open.get(name);
-      const res = cs.find(c => c.cmd.t === 'research' && c.cmd.building === name), bd = cs.find(c => c.cmd.t === 'build' && c.cmd.building === name);
-      const e = s.base.prestige.entries.find(x => x.kind === 'research' && x.building === name);
-      let line: string;
-      if (b) line = `${name} · built T${b.tier}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${e ? ` · research ◆${e.cost} ${e.disabled ? 'DISABLED' : 'in use'}` : ''}`;
-      else if (s.base.research.includes(name)) { const c = buildCost(name), sh = shortOf(s, c); line = `${name} · researched, not built · ${bd ? `[${bd.id}] build` : 'build'} ${costText(c, s)}${sh.length ? ` (short of ${sh.join(', ')})` : ''}`; }
-      else if (r?.ready) line = `${name} · ${res ? `[${res.id}] research` : 'research'} ◆${r.cost}${res ? '' : ` (${lib ? `needs ◆${r.cost} free` : 'build the Library first'})`}; then build ${costText(buildCost(name), s)}`;
-      else line = `${name} · locked: research ${node(name)?.parents.join(' / ') ?? '?'} first (◆${r?.cost ?? '?'})`;
-      out.push(`  ${line}`);
-      if (b) { const act = activeNodes(s, b); for (const n of treeOf(name)) out.push(nodeLine(s, b, n, act, cs)); }
-    }
+  if (view.kind === 'bad') out.push(`! No Research view "${view.text}": name a group (${RESEARCH_GROUPS.map(groupLabel).join(', ')}), a building, boosts [cost|building] [affordable], or all.`);
+  const groups = researchOutline(s);
+  if (view.kind === 'building') {
+    const r = groups.flatMap(g => g.rows).find(x => x.name === view.name)!;
+    out.push(`== ${r.name} (${groupLabel(r.group)}) ==`, `  ${rowLine(s, r, cs)}`, ...panelLines(s, r, cs, '    '));
+    for (const c of r.children) out.push(`    ${rowLine(s, groups.flatMap(g => g.rows).find(x => x.name === c)!, cs)}`);
+    return out;
+  }
+  if (view.kind === 'boosts') {
+    const list = sinkList(s, view.sort, view.affordable), all = boostView(s);
+    out.push(`Gold sinks (gold only: none uses Prestige; ${all.length} open, ${all.filter(v => !v.blocked).length} affordable; ${boostTotals(s).gold} g spent so far), by ${view.sort === 'payback' ? 'best payback (none made last week last)' : view.sort === 'cost' ? 'next cost' : 'building'}${view.affordable ? ', affordable only' : ''}:`);
+    out.push(...list.map(v => `  ${boostLine(v, cs)}`));
+    if (!list.length) out.push(all.length ? '  (none affordable now)' : '  (none yet: a built gatherer or workshop opens one for each good it makes)');
+    return out;
   }
   const rc = relicNodeCost(), rsh = shortOf(s, rc), rn = cs.find(c => c.id === 'rsrelic'); // the cost shows here too: its choice is listed only once affordable (playtest round 6)
-  out.push(`${RELIC_NODE}: ${s.base.relicSlots ? 'owned' : relicNodeReady(s) ? `${rn ? `[${rn.id}] research` : 'open'} · ${costText(rc, s)}${rsh.length ? ` (short of ${rsh.join(', ')})` : ''}` : 'opens once any building reaches tier 2'}`);
-  // D-0453: the endless output boosts, gold only: the best payback first (none made last week: last)
-  const bv = boostView(s).sort((a, z) => (a.payback ?? Infinity) - (z.payback ?? Infinity));
-  const spent = boostTotals(s).gold;
-  out.push(`Output boosts (endless, gold only, no Prestige; each copy +${pct(P.base.boost.pct)} of that good's base output at that building, each next copy dearer; ${spent} g spent so far):`);
-  for (const v of bv) { const c = cs.find(x => x.id === v.id); out.push(`  ${c ? `[${c.id}] ` : ''}${boostText(v)}${v.blocked ? ` (${v.blocked})` : ''}`); }
-  if (!bv.length) out.push('  (none yet: a built gatherer or workshop opens one for each good it makes)');
-  if (lib) {
-    out.push('In use (oldest first):');
-    s.base.prestige.entries.forEach((e, i) => out.push(`  ${i + 1}. ${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}`));
-    out.push('(Open a building\'s card: rsb<n>; Disable and Enable work on its card too.)');
+  out.push(`${RELIC_NODE}: ${s.base.relicSlots ? 'owned' : relicNodeReady(s) ? `${rn ? `[${rn.id}] research` : 'open'} · ${costText(rc, s)}${rsh.length ? ` (short of ${rsh.join(', ')})` : ''}` : `opens once any building reaches tier 2 · ${costText(rc)}`}`);
+  for (const g of groups) {
+    if (view.kind === 'group' && g.name !== view.group) continue;
+    out.push(`== ${g.label} (${g.built}/${g.total} built · ${g.canBuy} can buy · ∞ ${plural(g.boosts, 'boost')}, ${g.affordable} affordable) ==`);
+    for (const r of g.rows) {
+      const pad = '  ' + '  '.repeat(r.depth);
+      out.push(`${pad}${rowLine(s, r, cs)}`);
+      if (view.kind !== 'outline' && r.b) out.push(...panelLines(s, r, cs, pad + '    '));
+    }
   }
+  const bv = sinkList(s);
+  if (view.kind === 'all') {
+    out.push(`Gold sinks, best payback first (all ${bv.length}; ${boostTotals(s).gold} g spent so far):`, ...bv.map(v => `  ${boostLine(v, cs)}`));
+  } else if (view.kind === 'outline') {
+    out.push(bv.length ? `Gold sinks, best payback first: top ${Math.min(5, bv.length)} (show research boosts lists all ${bv.length}):` : 'Gold sinks: none yet (a built gatherer or workshop opens one for each good it makes)', ...bv.slice(0, 5).map(v => `  ${boostLine(v, cs)}`));
+  }
+  if (lib && view.kind !== 'group') {
+    out.push(`Prestige in use (${s.base.prestige.entries.length}, oldest first; a shortfall dims the newest first):`);
+    s.base.prestige.entries.forEach((e, i) => { const c = cs.find(x => (x.cmd.t === 'disable' || x.cmd.t === 'enable') && (x.cmd as { entry: string }).entry === e.id); out.push(`  ${i + 1}. ${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}${c ? ` [${c.id}] ${c.cmd.t}` : ''}`); });
+  }
+  if (view.kind === 'outline') out.push('(show research <group> opens its built buildings\' boosts and trees; show research <building> one; show research all everything.)');
   return out;
 };
-const RESEARCH_ORDER = RESEARCH.sections.flatMap(sec => sec.nodes.map(n => n.id));
 
 export const BASE_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   base: BASE, jobs: JOBS_BOARD, training: TRAINING_SCREEN, building: BUILDING, dorm: housing('Dormitory'), cells: housing('Captive Quarters'),

@@ -16,8 +16,8 @@ export const sameSlot = (a: RelicSlotRef | null | undefined, b: RelicSlotRef): b
  * Every listed choice this screen does not draw elsewhere (text parity, D-0201): anything the engine offers here stays one
  * click away even when a screen has no widget for it yet.
  */
-export function Rest({ cs, send, handled, title = 'More actions' }: { cs: Choice[]; send: Send; handled: string[]; title?: string }) {
-  const rest = cs.filter(c => c.id !== 'back' && !handled.includes(c.cmd.t));
+export function Rest({ cs, send, handled, title = 'More actions', skip = [] }: { cs: Choice[]; send: Send; handled: string[]; title?: string; skip?: string[] }) {
+  const rest = cs.filter(c => c.id !== 'back' && !skip.includes(c.id) && !handled.includes(c.cmd.t));
   if (!rest.length) return null;
   return (
     <details className="box rest">
@@ -62,7 +62,7 @@ export function RelicSlot({ s, cs, send, slot, compact }: { s: GameState; cs: Ch
     ? <span className="row"><span className="slotrelic" title="No relic slot yet">–</span><span className="note small">relic slot not open · takes {askText(s, slot)}</span></span>
     : <span className="note small">{slot.kind === 'building'
       ? `Relic slot closed: research ${RELIC_NODE} (opens once a building reaches tier 2); it will take ${askText(s, slot)}.`
-      : `Relic slot not open yet (an upgrade on the ${slot.kind === 'cell' ? 'Captive Quarters' : 'Dormitory'} card); it will take ${askText(s, slot)}.`}</span>;
+      : `Relic slot not open yet (an upgrade of the ${slot.kind === 'cell' ? 'Captive Quarters' : 'Dormitory'}, bought on Research); it will take ${askText(s, slot)}.`}</span>;
   const r = relicIn(s, slot), wants = slotWants(s, slot);
   const place = cs.filter(c => c.cmd.t === 'placeRelic' && sameSlot(c.cmd.slot, slot));
   const take = cs.find(c => c.cmd.t === 'unplaceRelic' && r && c.cmd.relic === r.id);

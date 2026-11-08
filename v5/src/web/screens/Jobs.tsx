@@ -36,7 +36,7 @@ export function JobCard({ s, b, k, cs, send }: { s: GameState; b: BuildingState;
         <b>{b.name} <span className="chip">T{b.tier}</span></b>
         <span className="note">{j.name}{j.skill ? ` · ${SKILL_ICON[j.skill] ?? ''} ${j.skill}` : ''} · {js.workers.length}/{js.slots}{j.max != null ? ` (max ${j.max})` : ''}</span>
       </div>
-      {js.slots === 0 && <p className="note small">{j.note}. Buy the slot in the building's upgrade tree.</p>}
+      {js.slots === 0 && <p className="note small">{j.note}. Buy the slot on Research (the building's tree).</p>}
       {Array.from({ length: Math.max(js.slots, js.workers.length) }, (_, i) => {
         const id = js.workers[i], m = id ? unitOf(s, id) : undefined;
         if (!id) return <div key={i} className="jslot open"><span className="empty" /><span className="note">empty slot</span></div>;

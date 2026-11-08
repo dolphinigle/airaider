@@ -17,6 +17,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
 const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli show [screen] [--json]            the open screen, or open a screen by name (jobs, needs …); --json: the whole state
+       cli show research [<group>|<building>|boosts [cost|building] [affordable]|all]   Research's outline, a group's or a building's panels, the gold sinks, or everything (D-0462)
        cli do <id or number...>              apply choices in a row, then show
        cli auto --weeks N [--quiet false] [--ignore]   the auto-player plays N whole weeks (--ignore: it ignores the pens and the forge, BT-011)
        cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2] [--profile spread|quest|requests] [--ignore]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2); the profile is the auto-player's gold-avenue spec (BT-009); --ignore plays a player who ignores the pens and the forge (BT-011)
@@ -101,6 +102,8 @@ async function main(): Promise<void> {
     case 'show': {
       s = load(path);
       const name = rest[0]; // ui-ai.md Open details: `show <screen>` opens any screen by name (the same 'open' choice the GUI sends)
+      // D-0462 item 8: `show research <group|building|boosts …|all>`: a render filter for the text view, not engine state
+      const view = name === 'research' && rest.length > 1 ? rest.slice(1) : undefined;
       if (name && name !== s.screen.name) {
         const cs = textChoices(s), home = s.screen.from ?? (s.phase === 'plan' ? 'base' : s.phase); // `show base` from a base screen: back
         const c = (name === home ? cs.find(x => x.cmd.t === 'back') : undefined)
@@ -109,7 +112,7 @@ async function main(): Promise<void> {
         s = await settled(apply(s, c, false));
         save(path, s);
       }
-      console.log(flags.json === 'true' ? JSON.stringify(s, null, 1) : renderScreen(s, textChoices(s)));
+      console.log(flags.json === 'true' ? JSON.stringify(s, null, 1) : renderScreen(s, textChoices(s), view));
       return;
     }
     case 'do':

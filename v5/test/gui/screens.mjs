@@ -1,6 +1,6 @@
 // GUI check, every screen (stage 7, part 2): loads a mid-game save (the auto-player's, made with the CLI) and visits every
 // screen of docs/ui-mock.html: the base screens (Job board, Building cards, Dormitory, Captive Quarters, Roster, Merc card,
-// Unknowns, Needs and a need's tab, Stock's tabs, Market, Research), then one week (board, run, reward, report).
+// Unknowns, Needs and a need's tab, Stock's tabs, Market, Research's outline, a building and its card), then one week (board, run, reward, report).
 // Screenshots go to test/screens/ (gitignored), named NN-screen.png; one phone-width pass at the end.
 //   npx vite --port 5199 --strictPort &   (then)   node test/gui/screens.mjs [--url http://localhost:5199] [--seed 7] [--weeks 40]
 // The AI stays off (the proxy is blocked): no model calls, no key. Prints console errors; exits 1 on any.
@@ -77,12 +77,12 @@ await door('Stock', 'h2:has-text("Stock")'); await shot('stock');
 await click('.seg button:has-text("Relics")'); await shot('stock-relics');
 await click('.seg button:has-text("Materials")'); await shot('stock-materials'); await back();
 await door('Market', 'h2:has-text("Market")'); await shot('market'); await back();
-await door('Research', '.canvas'); await shot('research');
-await click('.rnode.avail, .rnode.owned'); await shot('research-node');
-await click('.tab:has-text("Morale")'); await shot('research-morale');
-await click('.rnode.owned:has(b:text-is("Mess Hall"))');
-const tree = page.locator('button:has-text("Open its tree")').first();
-if (await tree.count() && await tree.isEnabled()) { await tree.click(); await page.waitForSelector('.tierstrip'); await shot('research-tree'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
+await door('Research', '.research'); await shot('research'); // D-0462: one outline, the Gold sinks dock
+await click('[data-group="Morale"] > button'); await shot('research-morale');
+const built = page.locator('[data-group="Morale"] .rrow.bld.st-built button.rname').first();
+if (await built.count()) { await built.click(); await shot('research-building'); }
+const card = page.locator('[data-group="Morale"] .rrow.bld .lnk:has-text("card")').first();
+if (await card.count()) { await card.click(); await page.waitForSelector('.tierstrip'); await shot('research-card'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
 
 // the weekly path from here: board, run, reward, report
 await click('button:has-text("Quest board")'); await page.waitForSelector('.qcard');
@@ -102,7 +102,7 @@ await page.setViewportSize({ width: 390, height: 844 });
 await door('Job board', '.jcard'); await shot('phone-jobs'); await back();
 await door('Roster', '.tbl'); await click('.tbl tr.click'); await page.waitForSelector('.mcard'); await shot('phone-merc');
 await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
-await door('Research', '.canvas'); await shot('phone-research'); await back();
+await door('Research', '.research'); await shot('phone-research'); await back();
 
 await browser.close();
 if (errors.length) { console.error('console errors:\n' + errors.join('\n')); process.exit(1); }

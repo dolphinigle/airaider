@@ -4,8 +4,8 @@ import type { GameState, Merc } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import { P, canLevelUp, hungerStatus, maxHp, power, skillLevel, starText, xpBar, xpToNext } from '../../engine/index';
 
-/** A renderer: the screen's lines (header and choices are added by screen.ts). */
-export type Render = (s: GameState) => string[];
+/** A renderer: the screen's lines (header and choices are added by screen.ts); `view` is a CLI render filter (`show research <view>`, D-0462 item 8), never engine state. */
+export type Render = (s: GameState, view?: string[]) => string[];
 
 export const r1 = (x: number): string => String(Math.round(x * 10) / 10);
 export const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);

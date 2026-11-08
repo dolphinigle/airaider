@@ -76,8 +76,8 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
 const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS, ...CONTRACT_SCREENS };
 
 /** The whole screen: header, the screen's lines (generic fallback: the screen name), numbered choices. */
-export function renderScreen(s: GameState, cs: Choice[]): string {
-  const body = [...(RENDER[s.screen.name] ?? (() => [`(${s.screen.name}: no text view yet)`]))(s), ...(FIGHT_EXTRAS[s.screen.name]?.(s) ?? [])];
+export function renderScreen(s: GameState, cs: Choice[], view?: string[]): string {
+  const body = [...(RENDER[s.screen.name] ?? (() => [`(${s.screen.name}: no text view yet)`]))(s, view), ...(FIGHT_EXTRAS[s.screen.name]?.(s) ?? [])];
   const list = cs.map((c, i) => `${String(i + 1).padStart(2)}. [${c.id}] ${c.label}`);
   const guide = !s.base.buildings.Library && ['board', 'base'].includes(s.screen.name)
     ? ['Build the Library next. It opens Prestige and research for more rooms.'] : [];
@@ -87,10 +87,12 @@ export function renderScreen(s: GameState, cs: Choice[]): string {
 }
 
 /**
- * The choices the text UI lists and accepts (by id or number): the engine's, less the building card's upgrade buys (D-0453: every
- * purchase is bought on Research, `show research`; the GUI card keeps its tree until the Research layout is built, D-0454).
+ * The choices the text UI lists and accepts (by id or number): the engine's, less the upgrade buys of a building card and of the
+ * Dormitory's and Captive Quarters' grids (D-0453, D-0462 item 7: every purchase is bought on Research, `show research`; the GUI
+ * cards list none either).
  */
-export const textChoices = (s: GameState): Choice[] => choices(s).filter(c => !(s.screen.name === 'building' && c.cmd.t === 'buy'));
+const CARD_SCREENS = new Set(['building', 'dorm', 'cells']);
+export const textChoices = (s: GameState): Choice[] => choices(s).filter(c => !(CARD_SCREENS.has(s.screen.name) && c.cmd.t === 'buy'));
 
 /** One event as a line (empty to skip). */
 export const eventLine = (e: GameEvent): string => (e.t === 'error' ? `! ${e.text}` : e.t === 'speech' ? `💬 ${e.text}` : e.text);
