@@ -107,7 +107,7 @@ Before End week, **Stock** shows this week’s forecast in its existing Made / w
 - Player skills used during a quest, from buildings (D-0289).
 - Merc-related quests, evolving stories and relationships (D-0289, D-0291).
 - A win screen, a designed loss, and replayability features (D-0309).
-- Trait choice at level-ups; the Skill Star-up (D-0298, D-0308).
+- Trait choice at level-ups (D-0298). (The Skill Star-up is built: D-0468, D-0474, [mercs.md](mercs.md).)
 - Day labor and a goods-for-goods trading building (D-0308).
 - Race preferences and Faith (D-0300).
 - Scouting by region; a memorial for dead mercs (D-0300).

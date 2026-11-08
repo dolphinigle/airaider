@@ -5,7 +5,7 @@ import { ABILITIES, ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../
 import {
   P, voiceExamples, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
-  equipText, hungerStatus, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText,
+  equipText, hungerStatus, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines,
 } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
 
@@ -45,6 +45,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     `  Battle skills: ${held.filter(isBattleSkill).map(k => { const b = m.battle.find(x => x.skill === k); return `${skillRow(m, k)}${b ? ` → ${b.name}${b.mods.length ? ' {' + b.mods.map(x => (x.mod === 'to' ? `to ${x.type}` : x.mod)).join(', ') + '}' : ''}` : ''}`; }).join(' · ') || 'none'}`,
     ...(m.weak.length ? [`  Weak abilities (half power, D-0331): ${m.weak.map(w => `${w.name}${w.name !== ABILITIES[w.ability]?.name ? ` (${ABILITIES[w.ability]?.name ?? w.ability})` : ''} on ${w.base} ${starText(m.skills[w.base]?.star ?? 1)} Lv ${r1(abilityLevel(m, w.base))}`).join(' · ')}`] : []),
     `  Work skills: ${work.map(k => skillRow(m, k)).join(' · ')}`,
+    ...starUpLines(s, m), // D-0308, D-0468, D-0474: every skill's next ½★ and its cost (the listed su<k> choices buy it)
     `  Traits: ${m.traits.map(t => `${t.name} (${t.kind})`).join(', ')}`,
     `  Injuries: ${m.injuries.map(i => `${i.name} ${i.attr} ${signedTenths(P.roster.injuryAttrTenths)}`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries})`,
     ...slotLines(s, m),

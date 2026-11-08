@@ -10,7 +10,7 @@ import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, setIgnoreOption
 /** balance.md §2 pass lines (E-0039 r4, ruling b): the gap line's weeks; the fighters' Morale-walled share that fails a seed. */
 const GAP_WEEKS = 120, FIGHTER_WALL = 0.5;
 const BIG: TallyKey[] = ['hire', 'keep', 'levelUp', 'build', 'upgrade', 'research'];
-const SMALL: TallyKey[] = ['unknown', 'identify', 'place', 'forge', 'contract']; // D-0405: an accepted Supply or Relic deal and a resolved Merc loan are progress
+const SMALL: TallyKey[] = ['unknown', 'identify', 'place', 'forge', 'contract', 'starUp']; // D-0405: an accepted Supply or Relic deal and a resolved Merc loan are progress; D-0474: a skill raised ½★ (capped at 5★, not an endless buy)
 
 /** `--set a.b=1,c.d=[1,2]`: overrides P by path (values as JSON, else strings). */
 export function applySets(spec: string | undefined): string[] {
@@ -70,7 +70,11 @@ interface WeekSeen {
   rungs: number;           // D-0367: Prestige ladder rungs paid so far (BT-011: the ignoring player must still reach each, later)
   boosts: number;          // D-0453: output boost copies bought so far (cumulative) and the gold they cost (the gold sink)
   boostGold: number;
+  starUps: number;         // D-0474 (BT-012): Skill Star-ups bought so far (cumulative) and the gold they cost
+  starUpGold: number;
 }
+/** D-0468, D-0474 (BT-012): units are grown, not replaced: the star-ups bought (each one's target star), the starting roster's ids. */
+interface UnitsSeen { starUps: number; gold: number; to: number[]; firstWeek: number | null; starters: string[]; went: Record<string, number> } // went: each merc's last week on a quest
 /** D-0428, BT-011: what the pens did so far in a seed (cumulative over its weeks). */
 interface PensSeen { xp: number; sold: number; soldGold: number; buyer: number; buyerGold: number; upgraded: number; bought: number; boughtGold: number }
 /** D-0427, BT-010 (no hoarding): one forge as the bench saw it: its gold, the roster's best skill against the Material's threshold, and how long the Material was held. */
@@ -87,7 +91,7 @@ interface LeansSeen { tickets: number; leans: number; rolls: Record<string, { n:
  * HP share at each quest's start (carried HP, D-0451), and the quests won, all and those that started with a wounded goer.
  */
 interface RationsSeen { food: number; drink: number; winterLeft: number; out: Record<string, number>; medOut: number; unhealed: number; starts: number[]; quests: number; wins: number; woundedStarts: number; woundedWins: number }
-interface SeedRun { seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; left: number; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState; finds: FindsSeen; rations: RationsSeen }
+interface SeedRun { seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; left: number; units: UnitsSeen; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState; finds: FindsSeen; rations: RationsSeen }
 
 const wpOf = (g: string): number => (GOODS[g] ? P.base.goodValueWp[GOODS[g]!.tier - 1] ?? 1 : 1);
 const median = (xs: number[]): number => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor((a.length - 1) / 2)]! : 0; };
@@ -160,6 +164,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   const winterFood: number[] = []; // D-0426
   const rations: RationsSeen = { food: 0, drink: 0, winterLeft: 0, out: Object.fromEntries(Object.values(RATION_GOOD).map(g => [g, 0])), medOut: 0, unhealed: 0, starts: [], quests: 0, wins: 0, woundedStarts: 0, woundedWins: 0 };
   let woundedGoer = false;
+  const units: UnitsSeen = { starUps: 0, gold: 0, to: [], firstWeek: null, starters: s.roster.mercs.map(m => m.id), went: {} }; // D-0468, D-0474 (BT-012)
   const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
   const finds: FindsSeen = { tickets: {}, firstMaterial: null, smithyWeek: null, pensWeek: null, captivesAfterPens: 0, captivesBefore: 0, events: {}, leans: { tickets: 0, leans: 0, rolls: {}, hired: [] } }, ticketSeen = new Set<string>(), metSeen = new Set<string>();
   while (s.history.length < weeks) {
@@ -199,6 +204,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     for (const e of r.events) if (e.t === 'hire') { const m = r.state.roster.mercs.find(x => x.id === e.unit); if (m) finds.leans.hired.push(unitStar(m)); }
     for (const e of r.events) if (e.t === 'find') { const k = `${e.at} ${e.kind}`; finds.events[k] = (finds.events[k] ?? 0) + 1; }
     for (const e of r.events) if (e.t === 'check') { checks.push(e.chance); if (e.passed) passed++; }
+    for (const e of r.events) if (e.t === 'starUp') { units.starUps++; units.gold += e.gold; units.to.push(e.to); units.firstWeek ??= s.week; } // D-0474
     // D-0428, BT-011: the pens' signals: Pit lesson XP (a captive's xp event), captive sales, Captive buyer deals
     for (const e of r.events) {
       if (e.t === 'xp' && r.state.roster.pens.some(c => c.id === e.unit)) pens.xp += e.amount;
@@ -213,6 +219,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const max = sq.reduce((a, m) => a + maxHp(m), 0);
       rations.starts.push(max ? sq.reduce((a, m) => a + (after.quest.run!.hp[m.id] ?? m.hp), 0) / max : 1);
       woundedGoer = sq.some(m => m.wound);
+      for (const m of sq) units.went[m.id] = after.week; // BT-012: who still quests
     }
     if (after.quest.run?.paid != null && s.quest.run?.paid == null) questGold += after.quest.run.paid; // the run's pay, banked this step
     if (after.history.length > hist) {
@@ -251,7 +258,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const homeWp = Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * wpOf(g), 0);
       placed += log.tally.place ?? 0;
       pens.upgraded += log.tally.enthrall ?? 0;
-      seen.push({ pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, forge: forges, forged, forgeGold, placed, odds, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      seen.push({ pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, forge: forges, forged, forgeGold, placed, odds, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
       checks = []; passed = 0; odds = {}; forges = [];
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
@@ -260,7 +267,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   const left = s.roster.fallen.filter(f => f.cause === 'hunger' || f.cause === 'thirst').length; // D-0426, D-0449: mercs gone over Food or Drink (not deaths)
   rations.food = s.roster.fallen.filter(f => f.cause === 'hunger').length;
   rations.drink = s.roster.fallen.filter(f => f.cause === 'thirst').length;
-  return { seed, weeks: seen, seconds: (performance.now() - t0) / 1000, deaths, left, winterFood, stuck, errors, steps, final: s, finds, rations };
+  return { seed, weeks: seen, seconds: (performance.now() - t0) / 1000, deaths, left, units, winterFood, stuck, errors, steps, final: s, finds, rations };
 }
 
 /** Longest run of weeks where `f` holds. */
@@ -334,6 +341,24 @@ function boostsTable(runs: SeedRun[]): string {
   }).join('\n');
 }
 
+/**
+ * D-0468, D-0474 (BT-012: units are grown, not replaced), per seed: Skill Star-ups bought, their gold against all gold spent at home,
+ * the first one's week and the target stars bought; the starting roster alive on the roster at the end (and how many of them went on
+ * a quest in the last 10 weeks), dismissals and deaths per run.
+ */
+function unitsTable(runs: SeedRun[]): string {
+  const lines = runs.map(r => {
+    const u = r.units, spent = r.weeks.reduce((a, w) => a + w.goldSpent, 0), ids = new Set(r.final.roster.mercs.map(m => m.id)), last = r.weeks.at(-1)?.week ?? 0;
+    const alive = u.starters.filter(id => ids.has(id)), recent = new Set(Object.keys(u.went).filter(id => u.went[id]! > last - 10));
+    const to = [...new Set(u.to)].sort((a, b) => a - b).map(x => `${x}★ ${u.to.filter(y => y === x).length}`).join(', ');
+    const dismissed = r.final.roster.fallen.filter(f => f.cause === 'dismissed').length;
+    return `seed ${r.seed}: star-ups ${u.starUps}, ${u.gold} g (${pct(u.gold / Math.max(1, spent))} of gold spent at home) · first week ${u.firstWeek ?? '-'} · to ${to || '-'} · starting roster alive at the end ${alive.length}/${u.starters.length} (questing in the last 10 wk ${alive.filter(id => recent.has(id)).length}) · dismissals ${dismissed} · deaths ${r.deaths}`;
+  });
+  const sum = (f: (r: SeedRun) => number): number => runs.reduce((a, r) => a + f(r), 0);
+  lines.push(`all seeds: star-ups ${sum(r => r.units.starUps)} (${sum(r => r.units.gold)} g) · starting roster alive ${sum(r => r.units.starters.filter(id => r.final.roster.mercs.some(m => m.id === id)).length)}/${sum(r => r.units.starters.length)} · dismissals ${r1(sum(r => r.final.roster.fallen.filter(f => f.cause === 'dismissed').length) / Math.max(1, runs.length))} a run · deaths ${r1(sum(r => r.deaths) / Math.max(1, runs.length))} a run`);
+  return lines.join('\n');
+}
+
 /** BT-011: the rungs paid by the end and the week each was first paid (the ignoring player must reach each, later). */
 function ladderLine(w: WeekSeen[]): string {
   const firsts: string[] = [];
@@ -372,7 +397,7 @@ function trackTable(runs: SeedRun[], weeks: number): string {
     ['stockWP', w => w.stockWp], ['usedWP', w => w.usedWp], ['bldg', w => w.log.buildings], ['upgr', w => w.log.upgrades], ['resch', w => w.log.research],
     ['relics', w => w.log.relicsPlaced], ['mats', w => w.log.materials ?? 0], ['forged', w => w.forged], ['placed', w => w.placed], ['forgeG', w => w.forgeGold],
     ['pens', w => w.log.pens ?? 0], ['cXP', w => w.pens.xp], ['cSold', w => w.pens.sold], ['cBuy', w => w.pens.buyer], ['cUp', w => w.pens.upgraded], ['cGold', w => w.pens.soldGold + w.pens.buyerGold - w.pens.boughtGold],
-    ['rungs', w => w.rungs], ['boosts', w => w.boosts], ['boostG', w => w.boostGold],
+    ['rungs', w => w.rungs], ['boosts', w => w.boosts], ['boostG', w => w.boostGold], ['stUp', w => w.starUps], ['stUpG', w => w.starUpGold],
     ['gap', w => (w.goal ? Math.min(99, w.goal.gap) : 0)],
   ];
   const head = ['wk', ...cols.map(c => c[0])];
@@ -488,6 +513,8 @@ export function bench(seeds: number, weeks: number, sets: string | undefined, fr
   console.log(rationsTable(runs));
   console.log('\nOutput boosts (D-0453: the gold sink, BT-005, BT-008):');
   console.log(boostsTable(runs));
+  console.log('\nUnits are grown, not replaced (D-0468, BT-012; Skill Star-up, D-0474):');
+  console.log(unitsTable(runs));
   console.log('\nThe forge (D-0427, BT-010):');
   console.log(forgeTable(runs));
   console.log('\nThe pens (D-0428, BT-011):');

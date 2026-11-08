@@ -268,3 +268,7 @@ button.matcard:hover { border-color: var(--brass); }
 .plesson { display: grid; gap: 4px; padding: 6px; border-radius: 7px; background: var(--panel); border: 1px solid var(--line); font-size: .86rem; }
 .research .rstate .btn, .research .rnode .btn, .rrow.relic .btn { display: inline-flex; flex-wrap: wrap; gap: 3px 6px; align-items: center; text-align: left; }
 .research [data-building], .research [data-boost] { scroll-margin-top: calc(var(--res-top, 64px) + var(--rtool, 60px) + 8px); }
+
+/* D-0474: the merc card's Skill Star-up box: one row a skill, the buy then its cost and what waits (wraps on a phone) */
+.starups { display: flex; flex-direction: column; gap: 6px; margin: 4px 0 8px; }
+.starups .starup { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }

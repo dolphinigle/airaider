@@ -225,7 +225,6 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 - The support skills (Doctor, Defender as battle skills) and the cut skills: Executioner, Stealth, Alchemy, Beast Blood, Ancient Blood (D-0296; Berserk is back, D-0333).
 - AI-generated foe families (D-0310).
 - Foe attack patterns or telegraphed boss hits; the cheap fix if fights feel flat (D-0315).
-- Skill Star-up (postgame, D-0308).
 - The real-time AI game master, quest branches and "???" nodes (D-0289, D-0305). Detail: [quests.md](quests.md).
 
 ## Open details

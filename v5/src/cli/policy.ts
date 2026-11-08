@@ -24,6 +24,7 @@ import {
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD,
+  shortOf, starUpOpen, starUpRows, type StarUpRow,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -120,6 +121,9 @@ export const HABITS = {
   // D-0453: the endless gold-only output boosts are the gold sink: bought from gold the goal does not need, the fastest payback first
   boostPaybackWeeks: 30,  // buys a boost only while it pays back (at last week's production) within this many weeks
   boostKeepWeeks: 4,      // ... and keeps the goal's gold, the gold reserve, the ration base's gold and this many weeks of wages
+  // D-0474 (D-0308, D-0468): Skill Star-up, the units' sink: a used skill (its Job's, a fighter's battle skill) the star holds back
+  starUpCapGap: 2,        // raises a used skill's star once its BASE level is within this many levels of its star cap
+  starUpKeepWeeks: 2,     // ... keeping the gold reserve, the ration base's, the top goal's (starUpAct: for a skill at its cap only while saving for it) and this many weeks of wages
 };
 
 /** The bench's --profile weights (BT-009, D-0409): how much a player specs into each gold avenue's building and upgrades. */
@@ -404,7 +408,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return levelAct(s) ?? prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? boostAct(s) ?? targetAct(s);
+  return levelAct(s) ?? prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -1697,6 +1701,34 @@ function buyAct(s: GameState): Act | null {
     if (find(peek(s, act.at), act.cmd)) return act;
   }
   return null;
+}
+
+// ------------------------------------------------------------ the units' sink: Skill Star-up (D-0308, D-0468, D-0474)
+
+/**
+ * D-0474: a player who grows the units it keeps: raises the star of a used skill (lessonWeight 2+: the unit's Job skill or a battle
+ * skill it fights with) whose BASE level is within HABITS.starUpCapGap of its star cap (the star is what holds it back), the cheapest
+ * step first, the Job's skill on a tie. The gold kept: the gold reserve, the ration base's, a pinch's next source's and
+ * HABITS.starUpKeepWeeks of wages, and the top goal's: always for a skill short of its cap (spare gold only), only while the player
+ * saves for that goal (short of gold) for a skill at its cap (the star stops it now: bought like a goal). Goods: the top goal's own
+ * materials stay (its WP on top of the step's), and a pinch's next source keeps its goods. Before the boosts: they pay back gold,
+ * this grows the units (D-0468).
+ */
+function starUpAct(s: GameState): Act | null {
+  if (!starUpOpen(s)) return null;
+  const top = candidates(s)[0];
+  const base = goldReserve(s) + rationBaseGold(s) + pinchGold(s) + HABITS.starUpKeepWeeks * weeklyWages(s);
+  let best: { m: Merc; r: StarUpRow; w: number; capped: boolean } | null = null;
+  for (const m of allUnits(s)) for (const r of starUpRows(s, m)) {
+    if (r.why) continue;
+    const w = lessonWeight(s, m, r.skill), lv = baseLevel(m, r.skill), cap = starCap(r.from), capped = lv >= cap;
+    if (w < 2 || lv < cap - HABITS.starUpCapGap) continue;
+    if (s.gold - r.cost.gold < base + (top && (!capped || top.short.includes('gold')) ? top.gold : 0)) continue;
+    if (top && top.wp > 0 && top.materials.some(g => r.cost.materials.includes(g)) && shortOf(s, { ...r.cost, gold: 0, wp: r.cost.wp + top.wp }).length) continue;
+    if (!keepsGoods(s, { kind: 'node', building: P.starUp.building, node: 'starUp', wp: r.cost.wp, materials: r.cost.materials })) continue;
+    if (!best || Number(capped) > Number(best.capped) || (capped === best.capped && (r.cost.gold < best.r.cost.gold || (r.cost.gold === best.r.cost.gold && w > best.w)))) best = { m, r, w, capped };
+  }
+  return best ? listed(s, { screen: 'merc', id: best.m.id }, { t: 'starUp', unit: best.m.id, skill: best.r.skill }) : null;
 }
 
 // ------------------------------------------------------------ the gold sink: output boosts (D-0453)

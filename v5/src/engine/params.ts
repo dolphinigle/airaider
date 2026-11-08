@@ -314,6 +314,17 @@ export const P = {
     marketOwnGoods: 0.75,    // E-0039 r2 sketch: a goods ware is one the base uses or builds with this often (quests.md Open details "Market quality")
   },
 
+  // ------------------------------------------------------------ Skill Star-up (D-0308, D-0468; readings D-0474; roster/starup.ts; mercs.md "Skill Star-up")
+  // Any held skill of a merc or thrall rises ½★ a step, up to 5★, paid in gold and goods, never Prestige, each step dearer (D-0464's
+  // open hole: "gold and goods, not Prestige, each step dearer"). Every number a placeholder for the balancer (BT-012).
+  starUp: {
+    building: 'Library',     // D-0474 (Claude's reading): the Library unlocks it (learning; on every player's path, built in week 1 or 2), not the semi-optional Training Pit (BT-011)
+    gold: 80,                // D-0474: the gold of the first step (to 1½★)
+    goldGrowth: 1.6,         // D-0474: each half star above it costs this many times the last (×2.56 a whole star: 80, 128, 205, … 2147 g to 5★)
+    wp: 4,                   // D-0474: WP of goods of the first step, paid in the base's cost-rung materials (P.base.costMaterials) of the target's tier
+    wpGrowth: 1.6,           // D-0474: the same rise for the goods (4 WP of wood to 1½★ … 107 WP of iron or clay to 5★)
+  },
+
   // ------------------------------------------------------------ the relic forge (D-0427, forge.md; placeholders from the E-0103 mock for the balancer)
   forge: {
     foundCount: [50, 50],    // forge.md rule 1 (E-0103 mock): a Material's found qualities, 1 / 2 (weights; at least its applied quality leans); stars on the one curve from 1★ (D-0464), capped by its level

@@ -25,11 +25,12 @@ export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, resea
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './outline';
 export { claimRungs, nextRung, rung, rungAt, rungFor, rungsPaid } from './ladder';
 export type { Rung, RungKind, RungView } from './ladder';
-export { activeNodes, activeSlots, activeTier, nodeEffs, canWork, costText, ownGoods, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW,
+export { activeNodes, activeSlots, activeTier, nodeEffs, canWork, costText, ownGoods, pay, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW,
   askText, fitsSlot, slotAsk, slotUnit, syncWorn, unfitText } from './rules';
 export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, placesLeft, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
 export type { LessonStatus } from './training';
 export { RELIC_NODE, baseSlots, boostCost, boostFactor, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, isHousing, isProduction, needItems, nodeCost, treeOf, unitWork, NEED_OF } from './tree';
+export type { Cost } from './tree';
 
 // ------------------------------------------------------------ the opening
 

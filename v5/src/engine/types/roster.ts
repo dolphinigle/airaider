@@ -193,7 +193,8 @@ export type RosterCommand =
   | { t: 'enthrall'; unit: string }                 // D-0428: a captive → a thrall in a free cell, for the gold fee (one-way)
   | { t: 'pass'; unit: string }                     // let a met Stranger go
   | ({ t: 'forgeDraft' } & ForgeDraft)              // D-0427: set the forge screen's picks (Type first, then the Skill quality and its stars)
-  | ({ t: 'forge' } & ForgeDraft);                  // D-0427: forge the Material into a relic with those picks (Smithy built, gold, no worker)
+  | ({ t: 'forge' } & ForgeDraft)                   // D-0427: forge the Material into a relic with those picks (Smithy built, gold, no worker)
+  | { t: 'starUp'; unit: string; skill: SkillName }; // D-0308, D-0468, D-0474: raise one held skill of a merc or thrall ½★ for gold and goods (the Library first)
 
 export type RosterEvent =
   | { t: 'levelUp'; unit: string; level: number; text: string }
@@ -211,4 +212,5 @@ export type RosterEvent =
   | { t: 'wage'; amount: number; gold: number; text: string }
   | { t: 'forge'; material: string; relic: string; expected: number; craftsmanship: number; text: string }
   | { t: 'skillUp'; unit: string; skill: string; level: number; text: string }
+  | { t: 'starUp'; unit: string; skill: SkillName; from: Star; to: Star; gold: number; text: string } // D-0474: a Skill Star-up bought (its gold, for the bench)
   | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'material' | 'ticket'; id: string; gold: number; text: string };

@@ -125,7 +125,6 @@ The card shows, before the pick (D-0305, D-0310):
 - Harder or elite quest unlocks, a second squad, scouting by region, the Inn's role focus (D-0300).
 - The AI game master; AI-written merc quests (D-0289).
 - Hone, Chaos Orb-like relic rerolls, the relic star reroll (D-0289, D-0299). Material currencies come later, after the core settles ([forge.md](forge.md), D-0427).
-- Skill Star-up (D-0308).
 - Tier 5 for the War Room, Inn, Smithy and Market (D-0303).
 - A separate Surgery building (D-0305).
 

@@ -32,6 +32,8 @@ export * from './hunger';
 export * from './finds';
 export * from './tickets';
 export * from './pull';
+export * from './starup';
+import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { medicineOut } from '../stock';
@@ -843,9 +845,9 @@ export function gainSkillXp(m: Merc, skill: SkillName, amount: number, ev: GameE
 const unitNo = (s: GameState, m: Merc): string => (m.thrall ? `th${s.roster.thralls.indexOf(m) + 1}` : `${s.roster.mercs.indexOf(m) + 1}`);
 const KIND_VERB: Record<TicketKind, string> = { recruit: 'Meet', captive: 'Meet', material: 'Identify' };
 
-/** Choices on the roster, merc, unknowns, reward, forge and pens screens (ids: lv rv hire keep pass dm; the forge's fm fty fsk fst fgo, forge.ts; the pens' cpt cpx cup, captives.ts). */
+/** Choices on the roster, merc, unknowns, reward, forge and pens screens (ids: lv rv hire keep pass dm; the forge's fm fty fsk fst fgo, forge.ts; the pens' cpt cpx cup, captives.ts; the merc card's su<k>, starup.ts). */
 export function rosterChoices(s: GameState): Choice[] {
-  const out: Choice[] = [...forgeChoices(s), ...captiveChoices(s)], sc = s.screen.name, ro = s.roster, plan = s.phase === 'plan';
+  const out: Choice[] = [...forgeChoices(s), ...captiveChoices(s), ...starUpChoices(s)], sc = s.screen.name, ro = s.roster, plan = s.phase === 'plan';
   // D-0298, D-0299: the level-up click, gated by Morale (Terror), on the board and the Roster (and the merc card below)
   if (plan && (sc === 'board' || sc === 'roster')) {
     for (const m of allUnits(s)) if (canLevelUp(m)) out.push({ id: `lv${unitNo(s, m)}`, label: `Level up ${m.name} to ${m.level + 1}`, group: 'level', cmd: { t: 'levelUp', unit: m.id } });
@@ -935,6 +937,7 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       return;
     }
     case 'forgeDraft': case 'forge': return applyForgeCommand(s, cmd, ev);
+    case 'starUp': return applyStarUp(s, cmd, ev); // D-0474
     default: err(ev, `roster: unknown command`);
   }
 }

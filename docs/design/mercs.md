@@ -30,6 +30,13 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
 - **The merc's level** sets HP (about +20% a level, sketch, read at the effective level) and raises the Morale need; the wage follows the real level (D-0291, D-0297, D-0298, D-0390). It does not cap skills: a skill's own level, star and Morale support do (D-0389). Morale per level: [base.md](base.md); wages are paid weekly, even into debt: [loop.md](loop.md).
 - **The Training Ground** teaches through trainer slots and student places (D-0405, D-0414, [training.md](training.md)). The Training Pit's Trainee Job gives character XP to thralls only (D-0300, D-0428); detail: [base.md](base.md).
 
+### Skill Star-up (D-0308, D-0468; readings D-0474)
+No unit is a dead end (D-0468 item 3: "Skill Star-up (D-0308) and training give a path for any unit"). D-0308 had deferred it to after v5 ("defer postgame"); D-0468 (designer, 2026-11-08) makes it the lever that keeps a unit worth keeping, and D-0464 left its price open within the frame "gold and goods, not Prestige, each step dearer".
+- **Any held skill of a merc or thrall rises ½★ a step, up to 5★,** once the **Library** stands (D-0474, Claude's reading: learning, on every player's path, not the semi-optional Training Pit). Captives in the pens have none (they are stock, D-0428).
+- **The cost is gold and goods, never Prestige, each step dearer:** gold 80 for the step to 1½★, ×1.6 each half star above (2,147 g to 5★); goods 4 WP for the first, ×1.6 the same way, paid in the base's cost-rung materials of the target's tier (1½–2★ wood, 2½–3★ wood, 3½–4★ planks or stone, 4½–5★ iron or clay). Placeholders for the balancer (BT-012). Nothing refunds it (D-0308 Q28).
+- **The skill keeps its level and XP;** the new star lifts its soft cap (4 levels a star plus 1) and its XP rate past the cap, and its worth (the sale price of a thrall or captive is built from the skills' stars). The unit's star, a readout of its best skill star, follows (D-0464 item 2). A battle skill's ability and mods stay as dealt.
+- **Both UIs:** the merc card lists each skill below 5★ with its next star and cost ("Raise Doctor to 3★: 16.4 WP of wood · 328 g"), the buy when it can be paid, otherwise what is short.
+
 ### Morale below the level's need
 - **A merc whose Morale supports only a lower level L works and fights at effective level L:** HP and every skill's usable trained level are capped at L. The earned real level, its XP and the wage stay; the cap lifts as soon as Morale recovers (D-0298, D-0390).
 - **Nobody leaves** over unpaid wages or any need other than Food and Drink; gold just goes negative (D-0291, D-0298). A merc short of Food or of Drink several weeks in a row leaves (D-0426, D-0449; the ladder below).
@@ -219,7 +226,6 @@ Every relic has the same shape (D-0299, D-0427):
 - **The reveal shows the sheet at once,** the splash plus six poses (D-0319), in every AI mode (D-0327). Detail: [ui-ai.md](ui-ai.md).
 
 ## Not in v5
-- Skill Star-up, the item that raises a skill's star (D-0308).
 - Trait choice at level-ups; the incapable and renown trait classes (D-0298).
 - Rerolls of a finished relic, and Hone (D-0299). Material currencies come later, after the core settles ([forge.md](forge.md), D-0427).
 - Gear, kits and a locker: no item worn for skill mods (D-0427).
@@ -291,3 +297,4 @@ None.
 26. A slot's score counts Craftsmanship stars plus every wanted quality's stars plus trait bonuses; Type is a gate, not a score term (D-0299, D-0427).
 27. A merc, captive or thrall shows the fixed-set sheet for its race, gender and top skill, in every mode; a game never requests a unit image (D-0327).
 28. With the AI off, the engine alone builds a valid merc, captive and Material from its own deal, and deals each slot's Type (D-0298, D-0299, D-0304, D-0427).
+29. With the Library built, any held skill of a merc or thrall below 5★ can be raised ½★ for gold and goods (never Prestige), each step dearer than the last; the skill keeps its level and XP; a captive cannot (D-0308, D-0468, D-0474).

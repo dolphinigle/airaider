@@ -6,11 +6,11 @@
 // use the same card (Terror for Morale). D-0427 removed the kit and its locker; Materials are forged at the Smithy's forge.
 
 import { useState } from 'react';
-import type { Merc } from '../../engine/types';
+import type { Choice, Merc } from '../../engine/types';
 import { ABILITIES, ATTRS, COMMON_SKILLS, TRAIT_ATTRS, isBattleSkill, type Attr, type SkillName } from '../../engine/data';
 import {
   P, hungerStatus, abilityLevel, attrFrom10, attrTenths, attrBonus, signedTenths, tenths, captiveStatus, effLevel, findCaptive, fightMerc, levelWhy, maxHp, modLabel, power, skillAttr, skillBar, starCap, starText, trainedLevel, wage, worthOf, xpBar, xpToNext,
-  unitStar,
+  unitStar, starUpOpen, starUpRows,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice, pct, r1 } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
@@ -32,6 +32,29 @@ function Art({ m }: { m: Merc }) {
     <div className="box art">
       <Splash m={m} name={m.name} className="splashimg" />
       <Poses m={m} />
+    </div>
+  );
+}
+
+/**
+ * D-0474 (D-0308, D-0468): the merc card's Skill Star-up box: each skill below 5★ with its next ½★, the listed buy ("Raise Smithing
+ * to ★★½") and its cost, or the cost and what is short; the engine's rows (starUpRows) and choices (su<k>), as the CLI prints them.
+ */
+function StarUps({ s, cs, send, m }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { m: Merc }) {
+  if (!starUpOpen(s)) return <p className="note small">Skill Star-up opens with the Library: any skill rises ½★ a step for gold and goods, never Prestige.</p>;
+  const rows = starUpRows(s, m);
+  if (!rows.length) return <p className="note small">Every skill is at 5★.</p>;
+  return (
+    <div className="starups">
+      {rows.map(r => {
+        const c: Choice | undefined = byId(cs, r.id);
+        return (
+          <div key={r.skill} className="starup">
+            <ChoiceBtn c={c} send={send} kind="small" why={`${r.costText}: ${r.why ?? ''}`} title={`${c?.label ?? ''} · the skill keeps its level; never Prestige`}>⬆ {SKILL_ICON[r.skill] ?? '•'} {r.skill} to <Stars n={r.to} /></ChoiceBtn>
+            <span className="note small">{r.costText}{r.why ? ` · ${r.why}` : ''}</span>
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -170,6 +193,9 @@ export function MercCard({ s, cs, send }: ScreenProps) {
           </table></div>
           <p className="note small sk-legend"><span className="sk-key sk-battle">battle</span> its ability fights at this level · <span className="sk-key sk-specific">specific</span> this merc's own · <span className="sk-key sk-common">common</span> everyone has it</p>
 
+          <h3 title="D-0308, D-0468: no unit is a dead end">Skill Star-up <span className="note small">½★ a step for gold and goods, each step dearer, never Prestige; the skill keeps its level</span></h3>
+          <StarUps s={s} cs={cs} send={send} m={m} />
+
           <h3>Traits</h3>
           <div className="traits">{m.traits.map((t, i) => {
             const shift = Object.entries(TRAIT_ATTRS[t.name] ?? {}).map(([a, n]) => `${a} ${signedTenths(n as number)}`).join(', ');
@@ -196,7 +222,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
           )}
         </div>
       </div>
-      <Rest cs={cs} send={send} handled={['levelUp', 'dismiss', 'placeRelic', 'unplaceRelic']} />
+      <Rest cs={cs} send={send} handled={['levelUp', 'dismiss', 'placeRelic', 'unplaceRelic', 'starUp']} />
     </section>
   );
 }
