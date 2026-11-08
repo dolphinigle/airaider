@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ticket Puller Mock</title>
+<style>
+/* E-0127: a playable mock of the v5 ticket puller (D-0464, D-0466, D-0467). No engine, no network.
+   Facts are chips; the text is flavor. All numbers are placeholders (footer). */
+:root {
+  --bg: #efe9dc; --panel: #fbfaf7; --panel2: #f4efe4; --ink: #23201b; --muted: #5d564b; --line: #d8d2c6; --edge: #b0a796;
+  --brass: #7c5e17; --brass-soft: #f1e6c8; --accent: #2c5f8a; --accent-ink: #ffffff;
+  --gB: #dcefe2; --gI: #1c5634; --gE: #2f7a4f;
+  --pB: #f6e7c9; --pI: #5f410a; --pE: #a8781f;
+  --mB: #e7e2f6; --mI: #3d3076; --mE: #6f60c0;
+  --hitI: #1c5634; --missI: #8f2a22;
+  --mock: #1d2a33; --mock-ink: #e8f0f4; --mock-muted: #b3c4cf; --mock-btn: #2a3b47; --mock-edge: #55707f;
+  --r2: #3d7bd9; --r3: #9a5ad9; --r4: #e0a82e;
+  --stage: #15131c; --card: #24212e; --card2: #2d2939; --cink: #f1edf8; --cmuted: #bcb5cc; --cline: #433d52;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15120e; --panel: #211c16; --panel2: #2a241c; --ink: #f1ebdf; --muted: #bdb29f; --line: #3b3329; --edge: #5b5040;
+    --brass: #e1bd62; --brass-soft: #3a2f17; --accent: #7fb4e6; --accent-ink: #10202e;
+    --gB: #16331f; --gI: #a5e3b9; --gE: #4fa36e;
+    --pB: #3a2c10; --pI: #f2d08a; --pE: #c4973a;
+    --mB: #262046; --mI: #cdc3f7; --mE: #8a7be0;
+    --hitI: #8fe0a9; --missI: #ff9d92;
+    --mock: #0f171d; --mock-btn: #1f2c35;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15120e; --panel: #211c16; --panel2: #2a241c; --ink: #f1ebdf; --muted: #bdb29f; --line: #3b3329; --edge: #5b5040;
+  --brass: #e1bd62; --brass-soft: #3a2f17; --accent: #7fb4e6; --accent-ink: #10202e;
+  --gB: #16331f; --gI: #a5e3b9; --gE: #4fa36e;
+  --pB: #3a2c10; --pI: #f2d08a; --pE: #c4973a;
+  --mB: #262046; --mI: #cdc3f7; --mE: #8a7be0;
+  --hitI: #8fe0a9; --missI: #ff9d92;
+  --mock: #0f171d; --mock-btn: #1f2c35;
+  color-scheme: dark;
+}
+/* the result stage is dark in both themes; its chips use the dark set */
+.dk {
+  --gB: #16331f; --gI: #a5e3b9; --gE: #4fa36e;
+  --pB: #3a2c10; --pI: #f2d08a; --pE: #c4973a;
+  --mB: #262046; --mI: #cdc3f7; --mE: #8a7be0;
+  --hitI: #8fe0a9; --missI: #ff9d92;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 15px; line-height: 1.4; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; margin: 0; font-weight: 700; }
+p { margin: 0; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, summary:focus-visible, .tk:focus-visible, .rcard:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mono { font-family: ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); }
+.gut { padding-left: 16px; padding-right: 16px; }
+.wrap { max-width: 1240px; margin: 0 auto; }
+
+/* mock control bar */
+.mockbar { background: var(--mock); color: var(--mock-ink); padding-block: 10px; }
+.mockbar .wrap { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.mockbar h1 { font-size: 1.15rem; color: #fff; }
+.mockbar .tag { font-size: .7rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--mock-muted); }
+.seg { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+.mb { border: 1px solid var(--mock-edge); background: var(--mock-btn); color: var(--mock-ink); border-radius: 6px; padding: 5px 10px; font-weight: 600; font-size: .88rem; }
+.mb[aria-pressed="true"] { background: var(--mock-ink); color: var(--mock); border-color: var(--mock-ink); }
+.ctl { display: inline-flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.ctl input[type=range] { width: 130px; accent-color: #9cc7ea; }
+.ctl input[type=number] { width: 92px; background: var(--mock-btn); border: 1px solid var(--mock-edge); border-radius: 6px; padding: 4px 6px; color: var(--mock-ink); }
+.tierlbl { font-weight: 700; min-width: 11ch; }
+.principle { background: var(--brass-soft); color: var(--ink); border-bottom: 1px solid var(--line); padding-block: 7px; font-size: .92rem; }
+.principle b { color: var(--brass); }
+
+/* board */
+main { padding-block: 14px 40px; display: grid; gap: 16px; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 12px; min-width: 0; }
+.phead { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; justify-content: space-between; }
+.phead h2 { font-size: 1.2rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.btn { border: 1px solid var(--edge); background: var(--panel2); border-radius: 7px; padding: 6px 12px; font-weight: 600; font-size: .9rem; }
+.btn:hover { border-color: var(--ink); }
+.btn.pri { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.btn.big { padding: 9px 18px; font-size: 1rem; }
+.btn[disabled] { opacity: .45; cursor: not-allowed; }
+.sep { width: 1px; align-self: stretch; background: var(--line); margin: 0 4px; }
+.board { display: grid; grid-template-columns: repeat(auto-fill, minmax(268px, 1fr)); gap: 12px; }
+.tk { position: relative; background: var(--panel); border: 1.5px solid var(--line); border-radius: 10px; padding: 12px; display: grid; gap: 9px; align-content: start; cursor: pointer; }
+.tk.sel { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent) inset; }
+.tk .top { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+.tk .no { font-weight: 800; font-size: .95rem; }
+.tk label.pick { display: inline-flex; gap: 6px; align-items: center; font-weight: 700; cursor: pointer; }
+.tk label.pick input { width: 18px; height: 18px; accent-color: var(--accent); }
+.tstar { font-size: 1.15rem; font-weight: 800; }
+.tstar small { font-size: .74rem; font-weight: 600; color: var(--muted); display: block; line-height: 1.1; }
+.price { font-weight: 700; color: var(--brass); white-space: nowrap; }
+.pulled { font-size: .75rem; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.chip { display: inline-flex; flex-wrap: wrap; max-width: 100%; gap: 0 5px; align-items: center; border: 1.5px solid; border-radius: 999px; padding: 2px 9px 2px 7px; font-size: .84rem; line-height: 1.25; }
+.chip .sw { font-weight: 800; font-size: .72rem; letter-spacing: .03em; text-transform: uppercase; }
+.chip .st { font-weight: 800; }
+.chip.G { background: var(--gB); color: var(--gI); border-color: var(--gE); }
+.chip.P { background: var(--pB); color: var(--pI); border-color: var(--pE); }
+.chip.M { background: var(--mB); color: var(--mI); border-color: var(--mE); border-style: dashed; }
+.chip.base { background: var(--brass-soft); color: var(--ink); border-color: var(--brass); }
+.chip.miss { text-decoration: line-through; text-decoration-thickness: 2px; opacity: .78; }
+.chip .mk { font-weight: 800; }
+.chip.hitc .mk { color: var(--hitI); }
+.chip.miss .mk { color: var(--missI); text-decoration: none; }
+.nolean { font-size: .85rem; color: var(--muted); font-style: italic; }
+.flavor { font-family: Georgia, serif; font-style: italic; font-size: .88rem; color: var(--muted); border-left: 3px solid var(--line); padding-left: 8px; }
+.flavor .ft { font-family: inherit; font-style: normal; font-size: .66rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin-right: 4px; }
+details.odds { font-size: .84rem; border-top: 1px dashed var(--line); padding-top: 6px; }
+details.odds summary { cursor: pointer; font-weight: 700; color: var(--accent); }
+.otab { width: 100%; border-collapse: collapse; margin-top: 6px; }
+.otab td, .otab th { text-align: left; vertical-align: top; padding: 3px 4px; border-bottom: 1px solid var(--line); }
+.otab th { font-size: .74rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.dist { display: flex; flex-wrap: wrap; gap: 2px 8px; }
+.dist span { white-space: nowrap; }
+
+/* log + sim */
+.stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.stat { background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.stat .k { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 700; }
+.stat .v { font-size: 1.05rem; font-weight: 700; }
+.stat .v small { font-size: .78rem; font-weight: 500; color: var(--muted); }
+.loglist { max-height: 260px; overflow: auto; font-size: .84rem; border: 1px solid var(--line); border-radius: 8px; }
+.loglist div { padding: 5px 8px; border-bottom: 1px solid var(--line); }
+.loglist div:last-child { border-bottom: 0; }
+textarea.copy { width: 100%; min-height: 120px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .78rem; background: var(--panel2); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
+.simtab { border-collapse: collapse; font-size: .88rem; min-width: 280px; }
+.simtab td, .simtab th { padding: 4px 10px 4px 0; border-bottom: 1px solid var(--line); text-align: left; }
+.simtab td.n { text-align: right; font-variant-numeric: tabular-nums; }
+.simwrap { display: flex; flex-wrap: wrap; gap: 18px; overflow-x: auto; }
+footer { font-size: .82rem; color: var(--muted); }
+footer ul { margin: 6px 0 0; padding-left: 18px; }
+footer li { margin: 2px 0; }
+
+/* overlays */
+.overlay { position: fixed; inset: 0; z-index: 50; overflow: auto; }
+.overlay[hidden] { display: none; }
+.stage { background: radial-gradient(ellipse at 50% 0%, #2a2340 0%, var(--stage) 60%); color: var(--cink); min-height: 100%; padding-block: 14px 30px; }
+.stage .wrap { display: grid; gap: 14px; }
+.rhead { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; }
+.rhead h2 { font-size: 1.3rem; color: #fff; }
+.rhead .sub { color: var(--cmuted); font-size: .88rem; }
+.sbtn { border: 1px solid #6a6283; background: #322c45; color: #fff; border-radius: 7px; padding: 7px 14px; font-weight: 700; }
+.sbtn:hover { border-color: #fff; }
+.sbtn.pri { background: #f1edf8; color: #1b1726; border-color: #f1edf8; }
+.sbtn[aria-pressed="true"] { background: #f1edf8; color: #1b1726; }
+.rgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(214px, 1fr)); gap: 12px; }
+.rcard { perspective: 1100px; cursor: pointer; min-width: 0; }
+.rin { display: grid; transition: transform .55s cubic-bezier(.3,.7,.2,1); transform-style: preserve-3d; }
+.rcard.flipped .rin { transform: rotateY(180deg); }
+.face { grid-area: 1 / 1; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 12px; padding: 10px; display: grid; gap: 7px; align-content: start; min-width: 0; overflow-wrap: anywhere; }
+.back { background: repeating-linear-gradient(45deg, #2b2640 0 10px, #26223a 10px 20px); border: 1.5px solid #5d5478; }
+.front { transform: rotateY(180deg); background: var(--card); border: 1.5px solid var(--cline); }
+.rcard .tno { font-weight: 800; font-size: 1.05rem; color: #fff; }
+.rcard .trow { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; align-items: baseline; }
+.rcard .tlab { font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--cmuted); }
+.rcard .tstar2 { font-weight: 800; font-size: 1.05rem; color: #fff; }
+.rcard .chip { font-size: .76rem; padding: 1px 7px 1px 6px; }
+.rcard .tap { font-size: .74rem; color: var(--cmuted); text-align: center; margin-top: 4px; }
+.gstar { font-size: 1.7rem; font-weight: 800; line-height: 1; color: #fff; }
+.gstar small { font-size: .7rem; font-weight: 600; color: var(--cmuted); display: block; letter-spacing: .03em; margin-top: 2px; }
+.gname { font-weight: 700; font-size: .9rem; color: #fff; }
+.gmeta { font-size: .8rem; color: var(--cmuted); }
+.gsk { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; font-size: .82rem; }
+.gsk li { display: flex; gap: 6px; align-items: baseline; }
+.gsk b { min-width: 3.1ch; display: inline-block; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.gsk .fl { white-space: nowrap; font-size: .68rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--pI); border: 1px solid var(--pE); border-radius: 4px; padding: 0 4px; }
+.gtr { font-size: .78rem; color: var(--cmuted); }
+.divl { border-top: 1px solid var(--cline); }
+.rcard.r2 .front { border-color: var(--r2); box-shadow: 0 0 14px 1px rgba(61,123,217,.55); }
+.rcard.r3 .front { border-color: var(--r3); box-shadow: 0 0 20px 3px rgba(154,90,217,.65); }
+.rcard.r4 .front { border-color: var(--r4); box-shadow: 0 0 28px 6px rgba(224,168,46,.75); }
+.rcard.best .front::before { content: "Best of the pull"; justify-self: start; font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; background: #f1edf8; color: #1b1726; border-radius: 4px; padding: 1px 6px; }
+.rcard.charging .back { animation: charge .45s ease-in-out infinite alternate; }
+@keyframes charge { from { box-shadow: 0 0 6px 1px rgba(255,255,255,.25); transform: scale(1); } to { box-shadow: 0 0 30px 8px rgba(255,220,140,.75); transform: scale(1.03); } }
+.rcard.flipped.r4.landed .front { animation: land .8s ease-out 1; }
+@keyframes land { 0% { box-shadow: 0 0 60px 20px rgba(255,230,160,.95); } 100% { box-shadow: 0 0 28px 6px rgba(224,168,46,.75); } }
+.summary { background: #211d2c; border: 1px solid var(--cline); border-radius: 12px; padding: 12px; display: grid; gap: 10px; }
+.summary[hidden] { display: none; }
+.sstrip { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.sstrip div { display: grid; }
+.sstrip .k { font-size: .7rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--cmuted); }
+.sstrip .v { font-size: 1.15rem; font-weight: 800; color: #fff; }
+.rate { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.ratelbl { font-weight: 700; color: #fff; margin-right: 4px; }
+
+/* careful reveal */
+.cbox { max-width: 760px; margin: 0 auto; display: grid; gap: 10px; }
+.frames { display: grid; gap: 6px; }
+.frame { background: var(--card); border: 1px solid var(--cline); border-radius: 9px; padding: 8px 10px; font-size: .9rem; }
+.frame.new { animation: fin .35s ease-out 1; }
+@keyframes fin { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.frame b.hit { color: var(--hitI); } .frame b.miss { color: var(--missI); }
+.frame .up { color: #ffd36b; font-weight: 800; }
+.ladder { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.ladder span { border: 1px solid var(--cline); border-radius: 5px; padding: 1px 6px; font-size: .8rem; }
+.ladder span.on { background: #f1edf8; color: #1b1726; font-weight: 800; }
+.finalcard { max-width: 300px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rin { transition: none; }
+  .rcard.charging .back, .rcard.flipped.r4.landed .front, .frame.new { animation: none; }
+}
+@media (max-width: 480px) {
+  .rgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .face { padding: 8px; }
+  .gstar { font-size: 1.4rem; }
+}
+</style>
+</head>
+<body>
+<div class="mockbar gut">
+  <div class="wrap">
+    <h1>Ticket puller</h1>
+    <span class="tag">mock, E-0127</span>
+    <div class="seg" role="group" aria-label="Ticket kind">
+      <button class="mb" data-kind="stranger" aria-pressed="true">Stranger</button>
+      <button class="mb" data-kind="captive" aria-pressed="false">Captive</button>
+      <button class="mb" data-kind="material" aria-pressed="false">Material</button>
+    </div>
+    <div class="ctl">
+      <label for="tier" class="tag">Board quality</label>
+      <button class="mb" id="tierDown" aria-label="Lower board quality">-</button>
+      <input type="range" id="tier" min="1" max="5" step="1" value="1">
+      <button class="mb" id="tierUp" aria-label="Raise board quality">+</button>
+      <span class="tierlbl" id="tierLbl">Tier 1</span>
+    </div>
+    <div class="seg" role="group" aria-label="Presets">
+      <button class="mb" data-preset="1">Week 1 board</button>
+      <button class="mb" data-preset="3">Mid game board</button>
+      <button class="mb" data-preset="5">Late board</button>
+    </div>
+    <div class="ctl">
+      <label for="seed" class="tag">Seed</label>
+      <input type="number" id="seed" min="0" step="1">
+      <button class="mb" id="reseed">Reseed</button>
+      <button class="mb" id="theme" title="Theme">Theme: auto</button>
+    </div>
+  </div>
+</div>
+<div class="principle gut"><div class="wrap"><b>Facts are chips, the text is flavor.</b> Every lean shows as a chip with its strength word; the italic line only dresses it up and never says anything the chips do not (D-0467).</div></div>
+
+<main class="gut wrap">
+  <section class="panel" aria-labelledby="boardH">
+    <div class="phead">
+      <h2 id="boardH">The board</h2>
+      <span class="muted" id="boardSub"></span>
+    </div>
+    <div class="actions">
+      <button class="btn" id="deal5">Deal 5 tickets</button>
+      <button class="btn" id="deal10">Deal 10</button>
+      <button class="btn" id="selAll">Select all</button>
+      <button class="btn" id="selNone">Clear</button>
+      <span class="sep" aria-hidden="true"></span>
+      <button class="btn pri big" id="pullSel">Pull selected (0)</button>
+      <button class="btn" id="careful">Careful reveal</button>
+      <span class="sep" aria-hidden="true"></span>
+      <span class="muted" style="font-size:.85rem">Fresh at this quality:</span>
+      <button class="btn" data-fresh="1">Pull x1</button>
+      <button class="btn" data-fresh="5">Pull x5</button>
+      <button class="btn" data-fresh="10">Pull x10</button>
+      <button class="btn" id="sim100">Pull 100 (no animation)</button>
+    </div>
+    <p class="muted" style="font-size:.84rem">Tick tickets (or tap a card), then Pull. Careful reveal walks one ticket step by step with its odds. A unit ticket's star is a label computed from its leans; a unit's own star is its best skill star and has no game effect. A Material's base star is real (it becomes Craftsmanship).</p>
+    <div class="board" id="board"></div>
+  </section>
+
+  <section class="panel" id="simPanel" hidden aria-labelledby="simH">
+    <div class="phead"><h2 id="simH">Pull 100: distribution</h2><button class="btn" id="simClose">Hide</button></div>
+    <div id="simBody"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="logH">
+    <div class="phead">
+      <h2 id="logH">Your log</h2>
+      <div class="actions">
+        <button class="btn pri" id="copyLog">Copy log</button>
+        <button class="btn" id="clearLog">Clear log</button>
+      </div>
+    </div>
+    <p class="muted" style="font-size:.84rem">Every finished pull is recorded here; rate it on the result screen. The copied log is the experiment's result. It is kept in this browser between reloads when the browser allows.</p>
+    <div class="stats" id="stats"></div>
+    <div class="loglist" id="loglist"></div>
+    <textarea class="copy" id="copyBox" hidden readonly aria-label="Log text"></textarea>
+  </section>
+
+  <footer class="panel">
+    <h2 style="font-size:1.05rem">Assumptions (placeholders, D-0321: the balancer's)</h2>
+    <ul>
+      <li>Strength: Guaranteed 100%, Probably 75%, Maybe 40% (D-0466 item 2).</li>
+      <li>One fixed star curve for every starred roll: weight 0.4 to the power of the half-steps above 1½★, over 1½★ to 5★ (D-0464 item 1). A starred lean removes every star below it and renormalizes (a Guaranteed 4★ lean: 4★ 64%, 4½★ 26%, 5★ 10%).</li>
+      <li>Starred-skill slots: 2: 5%, 3: 55%, 4: 37%, 5: 2.7%, 6: 0.29%, 7: 0.01% (D-0345). Battle count 0/1/2 at 50/10/40%; one or two battle skills share one slot. A skill lean that hits takes a slot (more hits than slots add slots). Skill minimum stars hold (Doctoring 2★, Alchemy 3★, Holy and Dark Magic 3★ ...). Common skills Nature, Athletics, Mining sit at 1★.</li>
+      <li>Unit ticket star (label only): for each starred lean 1 + (star - 1) x strength chance, take the highest, add ½★ for each further Guaranteed or Probably lean, round down to a half star, cap 5★; no leans is 1★.</li>
+      <li>Leans per unit ticket by tier: T1 none 70% / one 30%; T2 0-2; T3 1-3; T4 1-3; T5 2-4. Stronger words and higher lean stars as the tier rises (T1 1½-2½★, T5 3½-5★). Skill leans 62%, trait leans (race, gender, body) 38%.</li>
+      <li>Material: base star by tier (T1 1-2★ ... T5 3-4½★), quality star cap by tier 2½/3/3½/4½/5★ (a roll above the cap is clamped to it), 1-2 found qualities, leans on Type, found qualities (Element, Style, Attribute, with a star) and Skill (no star). The pull ladder climbs only the base star: stop 1★ 50%, 1½★ 60%, 2★ 70%, 2½★ 52%, 3★ 70%, 3½★ 75%, 4★ 80%, 4½★ 85%, 5★ stops (D-0304, D-0466 item 8).</li>
+      <li>Prices: unit 30 g + each starred lean 25 g x 2^(star - 1½) x chance + each trait lean 15 g x chance (captives x0.8); Material 50 g x 2^(base - 1) plus its leans. Week labels per tier are only a feel.</li>
+      <li>Body traits 0/1/2 at 70/27/3%, a mark 40%; race weights human 40, the other five 12 each; gender 50/50. Flavor lines are templates in place of the AI.</li>
+    </ul>
+  </footer>
+</main>
+
+<div class="overlay" id="resOv" hidden role="dialog" aria-modal="true" aria-labelledby="resH">
+  <div class="stage dk gut">
+    <div class="wrap">
+      <div class="rhead">
+        <div><h2 id="resH">Pull results</h2><div class="sub" id="resSub"></div></div>
+        <div class="actions">
+          <button class="sbtn" id="flipAll">Flip all</button>
+          <button class="sbtn" id="skipAll">Skip</button>
+        </div>
+      </div>
+      <div class="rgrid" id="rgrid"></div>
+      <div class="summary" id="rsum" hidden></div>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="carOv" hidden role="dialog" aria-modal="true" aria-labelledby="carH">
+  <div class="stage dk gut">
+    <div class="cbox">
+      <div class="rhead">
+        <div><h2 id="carH">Careful reveal</h2><div class="sub" id="carSub"></div></div>
+        <div class="actions">
+          <button class="sbtn pri" id="carNext">Next step</button>
+          <button class="sbtn" id="carAuto" aria-pressed="false">Auto</button>
+          <button class="sbtn" id="carSkip">Skip</button>
+          <button class="sbtn" id="carClose">Close</button>
+        </div>
+      </div>
+      <div class="frames" id="frames"></div>
+      <div class="summary" id="csum" hidden></div>
+    </div>
+  </div>
+</div>
+
+<script>
+/*ENGINE-START*/
+// ---------- seeded RNG ----------
+let rngState = 1;
+function setSeed(s) { rngState = (s >>> 0) || 1; }
+function R() { rngState |= 0; rngState = rngState + 0x6D2B79F5 | 0; let t = Math.imul(rngState ^ rngState >>> 15, 1 | rngState); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }
+function pickW(pairs) { const tot = pairs.reduce((a, p) => a + p[1], 0); let r = R() * tot; for (const [v, w] of pairs) { if ((r -= w) < 0) return v; } return pairs[pairs.length - 1][0]; }
+function pick(arr) { return arr[Math.floor(R() * arr.length)]; }
+
+// ---------- tables (placeholders) ----------
+const STEPS = [1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5];
+const Q = 0.4;
+const STR = { G: { word: 'Guaranteed', p: 1 }, P: { word: 'Probably', p: 0.75 }, M: { word: 'Maybe', p: 0.4 } };
+const SLOT_COUNTS = [[2, .05], [3, .55], [4, .37], [5, .027], [6, .0029], [7, .0001]];
+const BATTLE_COUNT = [[0, .5], [1, .1], [2, .4]];
+const WORK = [['Cooking', 0], ['Crafting', 0], ['Tailoring', 0], ['Survival', 0], ['Negotiation', 0], ['Intimidation', 0], ['Artistry', 2], ['Leadership', 2], ['Lore', 2], ['Smithing', 2], ['Roguery', 2], ['Animal Handling', 2], ['Doctoring', 2], ['Alchemy', 3]].map(([name, min]) => ({ name, min }));
+const BATTLE = [['Two-handed', 0], ['Polearm', 0], ['Weapon and Shield', 0], ['Dual Wield', 0], ['Single Weapon', 0], ['Unarmed', 0], ['Shooting', 0], ['Throwing', 0], ['Berserk', 0], ['Fire Magic', 2], ['Frost Magic', 2], ['Lightning Magic', 2], ['Animal Companion', 2], ['Holy Magic', 3], ['Dark Magic', 3]].map(([name, min]) => ({ name, min }));
+const SKILL_MIN = Object.fromEntries([...WORK, ...BATTLE].map(s => [s.name, s.min]));
+const RACES = [['Human', 40], ['Wolfkin', 12], ['Catfolk', 12], ['Elf', 12], ['Dragonkin', 12], ['Orc', 12]];
+const GENDERS = ['Male', 'Female'];
+const BODY = [['Strong', 'Weak'], ['Tough', 'Frail'], ['Nimble', 'Clumsy'], ['Clever', 'Dim'], ['Tall', 'Short'], ['Fat', 'Skinny'], ['Handsome', 'Ugly']];
+const MARKS = ['Sharp-eyed', 'Scarred'];
+const TYPES = ['Furniture', 'Decor', 'Tool', 'Literature', 'Baubles', 'Restraint', 'Equipment', 'Provision'];
+const ELEMENTS = ['Fire', 'Ice', 'Thunder', 'Holy', 'Dark', 'Physical'];
+const STYLES = ['Elven', 'Tribal', 'Arabesque', 'Ancient', 'Martial', 'Rustic', 'Medieval', 'Japanese', 'Tropical', 'Classical', 'Gothic'];
+const ATTRS = ['STR', 'DEX', 'INT', 'CHA', 'CON'];
+const MSKILLS = [...WORK.map(s => s.name), 'Nature', 'Athletics', 'Mining', 'Combat', 'Magic'];
+const STOP = { 1: .5, 1.5: .6, 2: .7, 2.5: .52, 3: .7, 3.5: .75, 4: .8, 4.5: .85, 5: 1 };
+const TIER_WEEK = { 1: 'about week 1', 2: 'about week 40', 3: 'about week 90', 4: 'about week 150', 5: 'about week 200' };
+// unit tickets by tier: lean count, strength weights, lean star range [lo, hi]
+const UT = {
+  1: { n: [[0, .7], [1, .3]], str: [['G', 1], ['P', 3], ['M', 6]], star: [1.5, 2.5] },
+  2: { n: [[0, .25], [1, .55], [2, .2]], str: [['G', 2], ['P', 4], ['M', 4]], star: [2, 3] },
+  3: { n: [[1, .45], [2, .4], [3, .15]], str: [['G', 3], ['P', 4], ['M', 3]], star: [2.5, 3.5] },
+  4: { n: [[1, .2], [2, .5], [3, .3]], str: [['G', 4], ['P', 4], ['M', 2]], star: [3, 4.5] },
+  5: { n: [[2, .45], [3, .4], [4, .15]], str: [['G', 5], ['P', 3], ['M', 2]], star: [3.5, 5] },
+};
+// material tickets by tier: base star, quality cap, lean count, strength, quality-lean star range
+const MT = {
+  1: { base: [[1, 5], [1.5, 3], [2, 2]], cap: 2.5, n: [[0, .4], [1, .45], [2, .15]], str: [['G', 1], ['P', 3], ['M', 6]], star: [1.5, 2.5] },
+  2: { base: [[1.5, 4], [2, 4], [2.5, 2]], cap: 3, n: [[1, .5], [2, .4], [3, .1]], str: [['G', 2], ['P', 4], ['M', 4]], star: [1.5, 3] },
+  3: { base: [[2, 4], [2.5, 4], [3, 2]], cap: 3.5, n: [[1, .3], [2, .45], [3, .25]], str: [['G', 3], ['P', 4], ['M', 3]], star: [2, 3.5] },
+  4: { base: [[2.5, 3], [3, 4], [3.5, 3]], cap: 4.5, n: [[2, .45], [3, .4], [4, .15]], str: [['G', 4], ['P', 4], ['M', 2]], star: [2.5, 4.5] },
+  5: { base: [[3, 3], [3.5, 3], [4, 3], [4.5, 1]], cap: 5, n: [[2, .25], [3, .45], [4, .3]], str: [['G', 5], ['P', 3], ['M', 2]], star: [3, 5] },
+};
+
+// ---------- the one curve, with the floor ----------
+function curve(floor = 1.5, cap = 5) {
+  // weights Q^steps over 1.5..5; stars below the floor removed, renormalized; stars above the cap clamp onto the cap
+  let w = STEPS.map((s, i) => [s, Math.pow(Q, i)]).filter(([s]) => s >= floor - 1e-9);
+  if (!w.length) return [[Math.min(floor, 5), 1]];
+  const out = []; let pile = 0;
+  for (const [s, x] of w) { if (s > cap + 1e-9) pile += x; else out.push([s, x]); }
+  if (!out.length) return [[cap, 1]];
+  out[out.length - 1][1] += pile;
+  const t = out.reduce((a, [, x]) => a + x, 0);
+  return out.map(([s, x]) => [s, x / t]);
+}
+function rollStar(dist) { return pickW(dist); }
+function probOf(dist, s) { const f = dist.find(([v]) => Math.abs(v - s) < 1e-9); return f ? f[1] : 0; }
+function ladderDist(base) {
+  const out = []; let reach = 1, s = base;
+  while (true) { const st = s >= 5 ? 1 : STOP[s]; out.push([s, reach * st]); reach *= (1 - st); if (s >= 5 || reach < 1e-9) break; s += 0.5; }
+  return out;
+}
+function starsInRange([lo, hi]) { const st = STEPS.filter(s => s >= lo - 1e-9 && s <= hi + 1e-9); return pickW(st.map((s, i) => [s, Math.pow(0.6, i)])); }
+
+// ---------- ticket generation ----------
+function leanVal(l) { return STR[l.str].p; }
+function unitTicketStar(leans) {
+  if (!leans.length) return 1;
+  let best = 1, bestL = null;
+  for (const l of leans) if (l.star != null) { const v = 1 + (l.star - 1) * leanVal(l); if (v > best) { best = v; bestL = l; } }
+  const extra = leans.filter(l => l !== bestL && (l.str === 'G' || l.str === 'P')).length * 0.5;
+  return Math.max(1, Math.min(5, Math.floor((best + extra) * 2 + 1e-9) / 2));
+}
+function sortLeans(leans) {
+  const order = { skill: 0, battle: 0, element: 1, style: 1, attr: 1, type: 2, mskill: 3, race: 4, gender: 4, body: 5 };
+  return leans.sort((a, b) => (order[a.g] - order[b.g]) || ((b.star || 0) - (a.star || 0)));
+}
+function genUnitTicket(tier, kind) {
+  const c = UT[tier]; const n = pickW(c.n); const leans = []; const used = new Set(); let battle = 0; const cats = new Set(); const axes = new Set();
+  let guard = 0;
+  while (leans.length < n && guard++ < 60) {
+    const str = pickW(c.str);
+    if (R() < 0.62) {
+      const isB = R() < 0.35 && battle < 2;
+      const star = starsInRange(c.star);
+      const pool = (isB ? BATTLE : WORK).filter(s => s.min <= star && !used.has(s.name));
+      if (!pool.length) continue;
+      const s = pick(pool); used.add(s.name); if (isB) battle++;
+      leans.push({ g: isB ? 'battle' : 'skill', name: s.name, star, str });
+    } else {
+      const cat = pickW([['race', 4], ['gender', 3], ['body', 3]]);
+      if (cat === 'race' && !cats.has('race')) { cats.add('race'); leans.push({ g: 'race', name: pickW(RACES.filter(r => r[0] !== 'Human').concat([['Human', 6]])), star: null, str }); }
+      else if (cat === 'gender' && !cats.has('gender')) { cats.add('gender'); leans.push({ g: 'gender', name: pick(GENDERS), star: null, str }); }
+      else if (cat === 'body') { const free = BODY.map((a, i) => i).filter(i => !axes.has(i)); if (!free.length) continue; const ax = pick(free); axes.add(ax); leans.push({ g: 'body', name: BODY[ax][R() < 0.75 ? 0 : 1], star: null, str }); }
+    }
+  }
+  sortLeans(leans);
+  const t = { kind, tier, leans, star: unitTicketStar(leans) };
+  let price = 30; for (const l of leans) price += l.star != null ? 25 * Math.pow(2, l.star - 1.5) * leanVal(l) : 15 * leanVal(l);
+  if (kind === 'captive') price *= 0.8;
+  t.price = Math.round(price / 5) * 5;
+  t.flavor = unitFlavor(t);
+  return t;
+}
+function genMatTicket(tier) {
+  const c = MT[tier]; const base = pickW(c.base); const n = pickW(c.n); const leans = []; const used = new Set(); let nt = 0, nq = 0, ns = 0, guard = 0;
+  while (leans.length < n && guard++ < 60) {
+    const str = pickW(c.str); const g = pickW([['type', 35], ['quality', 40], ['mskill', 25]]);
+    if (g === 'type' && nt < 2) { const name = pick(TYPES.filter(x => !used.has(x))); used.add(name); nt++; leans.push({ g: 'type', name, star: null, str }); }
+    else if (g === 'quality' && nq < 2) {
+      const grp = pick(['element', 'style', 'attr']); const name = pick(grp === 'element' ? ELEMENTS : grp === 'style' ? STYLES : ATTRS);
+      if (used.has(grp)) continue; used.add(grp); nq++;
+      leans.push({ g: grp, name, star: Math.min(c.cap, starsInRange(c.star)), str });
+    }
+    else if (g === 'mskill' && ns < 2) { const name = pick(MSKILLS.filter(x => !used.has(x))); used.add(name); ns++; leans.push({ g: 'mskill', name, star: null, str }); }
+  }
+  sortLeans(leans);
+  const t = { kind: 'material', tier, base, cap: c.cap, leans, star: base };
+  let price = 50 * Math.pow(2, base - 1);
+  for (const l of leans) price += l.star != null ? 20 * Math.pow(2, l.star - 1.5) * leanVal(l) : (l.g === 'type' ? 15 : 10) * leanVal(l);
+  t.price = Math.round(price / 5) * 5;
+  t.flavor = matFlavor(t);
+  return t;
+}
+function genTicket(tier, kind) { return kind === 'material' ? genMatTicket(tier) : genUnitTicket(tier, kind); }
+
+// ---------- flavor (templates standing in for the AI; only names what the chips name) ----------
+const SKILL_FLAV = { Cooking: 'smells of woodsmoke and onions', Crafting: 'whittles while waiting', Tailoring: 'a needle tucked in the collar', Survival: 'boots caked with three kinds of mud', Negotiation: 'talked the barkeep down twice', Intimidation: 'the room goes quiet when they stand', Artistry: 'paint under the nails', Leadership: 'the table waits for their word', Lore: 'a stack of borrowed books', Smithing: 'forearms freckled by sparks', Roguery: 'a purse that is not their own', 'Animal Handling': 'a dog that will not leave their side', Doctoring: 'smells of camphor and clean linen', Alchemy: 'singed eyebrows and a fizzing vial', 'Two-handed': 'a greatsword wrapped in sacking', Polearm: 'a spear propped by the door', 'Weapon and Shield': 'a dented shield on the back', 'Dual Wield': 'two short blades at the hips', 'Single Weapon': 'a well-kept sabre', Unarmed: 'knuckles like walnuts', Shooting: 'a bow case and a squint', Throwing: 'a bandolier of knives', Berserk: 'a map of scars and a wild grin', 'Fire Magic': 'the candle leans toward them', 'Frost Magic': 'their cup frosts over', 'Lightning Magic': 'hair that will not lie flat', 'Animal Companion': 'a hawk on one shoulder', 'Holy Magic': 'a worn prayer cord', 'Dark Magic': 'shadows that sit a little too close' };
+const RACE_FLAV = { Wolfkin: 'a tail swishing under the cloak', Catfolk: 'ears flicking at every sound', Elf: 'long ears under the hood', Dragonkin: 'scales glinting at the throat', Orc: 'tusks and a broad grin', Human: 'a plain human face' };
+const BODY_FLAV = { Strong: 'lifts the bench to sweep under it', Weak: 'thin wrists', Tough: 'shrugs off the cold', Frail: 'a cough in the cold', Nimble: 'never spills a drop', Clumsy: 'already knocked over a stool', Clever: 'quick eyes', Dim: 'a slow, friendly stare', Tall: 'ducks under every beam', Short: 'feet that do not reach the floor', Fat: 'a third bowl of stew', Skinny: 'all elbows', Handsome: 'turns heads at the bar', Ugly: 'a face only a mother could love' };
+function unitFlavor(t) {
+  const opener = t.kind === 'captive' ? 'In the pens' : 'At the Inn';
+  if (!t.leans.length) return t.kind === 'captive' ? 'In the pens, a quiet figure in the corner. Nothing to go on.' : 'At the Inn, someone keeps to the corner. Nothing to go on.';
+  const g = t.leans.find(l => l.g === 'gender');
+  const subj = g ? (g.name === 'Male' ? 'a man' : 'a woman') : 'a stranger';
+  const bits = t.leans.filter(l => l.g !== 'gender').slice(0, 3).map(l => l.g === 'race' ? RACE_FLAV[l.name] : l.g === 'body' ? BODY_FLAV[l.name] : SKILL_FLAV[l.name]).filter(Boolean);
+  return opener + ', ' + subj + (bits.length ? ': ' + bits.join(', ') : '') + '.';
+}
+const TYPE_FLAV = { Furniture: 'cut for a joiner', Decor: 'made to catch the light', Tool: 'heavy, made for working', Literature: 'pages waiting for ink', Baubles: 'small enough to pocket', Restraint: 'cold links and buckles', Equipment: 'cut to be worn', Provision: 'packed in salt and wax' };
+const ELEM_FLAV = { Fire: 'warm to the touch', Ice: 'rimed with frost', Thunder: 'it crackles faintly', Holy: 'it hums like a bell', Dark: 'it drinks the lamplight', Physical: 'dense and unyielding' };
+const ATTR_FLAV = { STR: 'a weight that steadies the arm', DEX: 'light and quick in the hand', INT: 'patterns that pull at the mind', CHA: 'it catches every eye', CON: 'tough as old roots' };
+function matFlavor(t) {
+  if (!t.leans.length) return 'A sealed crate, no markings.';
+  const bits = t.leans.slice(0, 3).map(l => l.g === 'type' ? TYPE_FLAV[l.name] : l.g === 'element' ? ELEM_FLAV[l.name] : l.g === 'attr' ? ATTR_FLAV[l.name] : l.g === 'style' ? 'worked in the ' + l.name + ' manner' : 'a ' + l.name.toLowerCase() + ' hand would want it');
+  return 'A wrapped bundle: ' + bits.join('; ') + '.';
+}
+
+// ---------- pulls ----------
+const SYL = ['ka', 'ri', 'mo', 'sel', 'an', 'dra', 'vin', 'to', 'li', 'mar', 'es', 'bran', 'qu', 'il', 'or', 'ne', 'th', 'ya', 'gor', 'el'];
+function genName() { const n = 2 + (R() < 0.35 ? 1 : 0); let s = ''; for (let i = 0; i < n; i++) s += pick(SYL); return s[0].toUpperCase() + s.slice(1); }
+function pullUnit(t) {
+  const lr = t.leans.map(l => { const roll = R(); return { l, roll, hit: roll < leanVal(l), rolled: null, dist: null, anyway: false }; });
+  const slots = pickW(SLOT_COUNTS);
+  let bCount = pickW(BATTLE_COUNT);
+  const hitB = lr.filter(x => x.hit && x.l.g === 'battle'), hitS = lr.filter(x => x.hit && x.l.g === 'skill');
+  if (hitB.length > bCount) bCount = hitB.length;
+  let workSlots = slots - (bCount > 0 ? 1 : 0);
+  const extended = workSlots < hitS.length; if (extended) workSlots = hitS.length;
+  const skills = [], held = new Set(), free = [];
+  for (const x of hitS) { const fl = Math.max(x.l.star, SKILL_MIN[x.l.name] || 0); x.dist = curve(fl); x.rolled = rollStar(x.dist); skills.push({ name: x.l.name, star: x.rolled, battle: false, lean: true }); held.add(x.l.name); }
+  for (let i = hitS.length; i < workSlots; i++) { const star = rollStar(curve()); const pool = WORK.filter(s => s.min <= star && !held.has(s.name)); if (!pool.length) continue; const s = pick(pool); held.add(s.name); const sk = { name: s.name, star, battle: false, lean: false }; skills.push(sk); free.push(sk); }
+  for (const x of hitB) { const fl = Math.max(x.l.star, SKILL_MIN[x.l.name] || 0); x.dist = curve(fl); x.rolled = rollStar(x.dist); skills.push({ name: x.l.name, star: x.rolled, battle: true, lean: true }); held.add(x.l.name); }
+  for (let i = hitB.length; i < bCount; i++) { const star = rollStar(curve()); const pool = BATTLE.filter(s => s.min <= star && !held.has(s.name)); if (!pool.length) continue; const s = pick(pool); held.add(s.name); const sk = { name: s.name, star, battle: true, lean: false }; skills.push(sk); free.push(sk); }
+  const raceL = lr.find(x => x.l.g === 'race'), genL = lr.find(x => x.l.g === 'gender');
+  const race = raceL && raceL.hit ? raceL.l.name : pickW(RACES);
+  const gender = genL && genL.hit ? genL.l.name : pick(GENDERS);
+  const traits = []; const axes = new Set();
+  for (const x of lr) if (x.hit && x.l.g === 'body') { traits.push({ name: x.l.name, lean: true }); axes.add(BODY.findIndex(a => a.includes(x.l.name))); }
+  const nBody = Math.max(traits.length, pickW([[0, .7], [1, .27], [2, .03]]));
+  while (traits.length < nBody) { const free2 = BODY.map((a, i) => i).filter(i => !axes.has(i)); const ax = pick(free2); axes.add(ax); traits.push({ name: BODY[ax][R() < 0.5 ? 0 : 1], lean: false }); }
+  if (R() < 0.4) traits.push({ name: pick(MARKS), lean: false });
+  for (const x of lr) if (!x.hit) {
+    if (x.l.g === 'race') x.anyway = race === x.l.name;
+    else if (x.l.g === 'gender') x.anyway = gender === x.l.name;
+    else if (x.l.g === 'body') x.anyway = traits.some(tr => tr.name === x.l.name);
+    else { const sk = skills.find(s => s.name === x.l.name); x.anyway = !!sk && sk.star >= x.l.star; }
+  }
+  skills.sort((a, b) => b.star - a.star);
+  const best = skills.length ? Math.max(1, skills[0].star) : 1;
+  return { kind: t.kind, name: genName(), race, gender, skills, traits, lr, slots, bCount, extended, free, star: best };
+}
+function pullMat(t) {
+  const lr = t.leans.map(l => { const roll = R(); return { l, roll, hit: roll < leanVal(l), rolled: null, dist: null, anyway: false }; });
+  const hitQ = lr.filter(x => x.hit && x.l.star != null);
+  const nQ = Math.max(hitQ.length, pickW([[1, .5], [2, .5]]));
+  const quals = [], usedG = new Set(), free = [];
+  for (const x of hitQ) { x.dist = curve(x.l.star, t.cap); x.rolled = rollStar(x.dist); quals.push({ g: x.l.g, name: x.l.name, star: x.rolled, lean: true }); usedG.add(x.l.g); }
+  while (quals.length < nQ) { const g = pick(['element', 'style', 'attr'].filter(g2 => !usedG.has(g2))); usedG.add(g); const name = pick(g === 'element' ? ELEMENTS : g === 'style' ? STYLES : ATTRS); const q = { g, name, star: rollStar(curve(1.5, t.cap)), lean: false }; quals.push(q); free.push(q); }
+  const typeLean = lr.filter(x => x.hit && x.l.g === 'type').map(x => x.l.name);
+  const skillLean = lr.filter(x => x.hit && x.l.g === 'mskill').map(x => x.l.name);
+  for (const x of lr) if (!x.hit && x.l.star != null) { const q = quals.find(q2 => q2.g === x.l.g && q2.name === x.l.name); x.anyway = !!q && q.star >= x.l.star; }
+  const ladder = []; let s = t.base;
+  while (true) { const st = s >= 5 ? 1 : STOP[s]; const roll = R(); const stopped = s >= 5 || roll < st; ladder.push({ s, stop: st, roll, stopped }); if (stopped) break; s += 0.5; }
+  const noun = { Furniture: 'timber', Decor: 'glass', Tool: 'ingot', Literature: 'vellum', Baubles: 'gem', Restraint: 'chain', Equipment: 'hide', Provision: 'resin' }[typeLean[0] || pick(TYPES)];
+  const st = quals.find(q => q.g === 'style'), el = quals.find(q => q.g === 'element');
+  const name = [st ? st.name : null, el ? el.name.toLowerCase() + '-touched' : null, noun].filter(Boolean).join(' ');
+  return { kind: 'material', name: name[0].toUpperCase() + name.slice(1), quals, typeLean, skillLean, lr, ladder, base: t.base, craft: s, up: s > t.base, free, star: s };
+}
+function doPull(t) { return t.kind === 'material' ? pullMat(t) : pullUnit(t); }
+/*ENGINE-END*/
+
+// ---------- formatting ----------
+function fs(s) { if (s == null) return ''; const w = Math.floor(s + 1e-9); return (s - w > 0.25 ? (w === 0 ? '' : w) + '½' : String(w)) + '★'; }
+function pc(p) { const v = p * 100; return (v >= 10 ? v.toFixed(0) : v >= 1 ? v.toFixed(1) : v.toFixed(2)) + '%'; }
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+const ICON = { skill: '🛠️', battle: '⚔️', race: '🧬', gender: '🧬', body: '🧬', type: '📦', element: '🔥', style: '🎨', attr: '💪', mskill: '🛠️' };
+const GLABEL = { skill: 'Skill', battle: 'Battle skill', race: 'Race', gender: 'Gender', body: 'Trait', type: 'Type', element: 'Element', style: 'Style', attr: 'Attribute', mskill: 'Skill leaning' };
+function rar(s) { return s >= 4.5 ? 'r4' : s >= 3.5 ? 'r3' : s >= 2.5 ? 'r2' : 'r1'; }
+function chip(l, opts = {}) {
+  const st = STR[l.str];
+  let cls = 'chip ' + l.str, mk = '';
+  if (opts.res) { if (opts.res.hit) { cls += ' hitc'; mk = '<span class="mk" aria-label="hit">✓</span>'; } else { cls += ' miss'; mk = '<span class="mk" aria-label="missed">✗</span>'; } }
+  const after = opts.res && opts.res.hit && opts.res.rolled != null ? ' <span class="st">→ ' + fs(opts.res.rolled) + '</span>' : '';
+  const anyway = opts.res && !opts.res.hit && opts.res.anyway ? ' <span style="text-decoration:none">(got anyway)</span>' : '';
+  return '<span class="' + cls + '" title="' + esc(GLABEL[l.g] + ': ' + st.word + ' ' + Math.round(st.p * 100) + '%') + '">' + mk + '<span aria-hidden="true">' + ICON[l.g] + '</span><span class="sw">' + st.word + '</span>' + (l.star != null ? '<span class="st">' + fs(l.star) + '</span>' : '') + '<span>' + esc(l.name) + '</span>' + after + anyway + '</span>';
+}
+function ticketStarLabel(t) { return t.kind === 'material' ? 'Base ' + fs(t.base) : 'Ticket ' + fs(t.star); }
+function kindName(k) { return k === 'material' ? 'Material' : k === 'captive' ? 'Captive' : 'Stranger'; }
+
+// ---------- odds drawer ----------
+function distHTML(d) { return '<span class="dist">' + d.map(([s, p]) => '<span>' + fs(s) + ' ' + pc(p) + '</span>').join('') + '</span>'; }
+function oddsHTML(t) {
+  let rows = '';
+  for (const l of t.leans) {
+    const st = STR[l.str];
+    let roll = '';
+    if (l.star != null) { const fl = t.kind === 'material' ? l.star : Math.max(l.star, SKILL_MIN[l.name] || 0); roll = 'Star from ' + fs(fl) + ' up: ' + distHTML(t.kind === 'material' ? curve(fl, t.cap) : curve(fl)); }
+    else roll = l.g === 'type' ? 'Type leaning (cheap Type at the forge)' : l.g === 'mskill' ? 'Skill leaning (no star)' : 'Applies as is';
+    rows += '<tr><td>' + ICON[l.g] + ' ' + esc(GLABEL[l.g]) + ': ' + esc(l.name) + '</td><td><b>' + st.word + ' ' + Math.round(st.p * 100) + '%</b></td><td>' + roll + '</td></tr>';
+  }
+  if (!rows) rows = '<tr><td colspan="3">No leans: everything rolls free.</td></tr>';
+  let tail;
+  if (t.kind === 'material') tail = '<p style="margin-top:6px">Other found qualities (1-2 in all) roll from ' + distHTML(curve(1.5, t.cap)) + ' (cap ' + fs(t.cap) + '). Ladder from base ' + fs(t.base) + ', Craftsmanship ends at: ' + distHTML(ladderDist(t.base)) + '</p>';
+  else tail = '<p style="margin-top:6px">Starred slots 2: 5%, 3: 55%, 4: 37%, 5: 2.7%, 6: 0.3% (a battle slot inside, 50% of units). Each free slot rolls ' + distHTML(curve()) + '</p>';
+  return '<details class="odds"><summary>Odds</summary><table class="otab"><tr><th>Lean</th><th>Applies</th><th>If it applies</th></tr>' + rows + '</table>' + tail + '</details>';
+}
+
+// ---------- state ----------
+const S = { kind: 'stranger', tier: 1, seed: 0, board: [], sel: new Set(), log: [], last: null, pull: null, timers: [], theme: 'auto', pulledCount: {} };
+const reduced = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = id => document.getElementById(id);
+function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) { } }
+
+function deal(n) {
+  S.board = []; S.sel.clear();
+  for (let i = 0; i < n; i++) { const t = genTicket(S.tier, S.kind); t.no = i + 1; t.pulls = 0; S.board.push(t); }
+  renderBoard();
+}
+function renderBoard() {
+  $('boardSub').textContent = kindName(S.kind) + ' tickets · Tier ' + S.tier + ' (' + TIER_WEEK[S.tier] + ') · seed ' + S.seed;
+  $('board').innerHTML = S.board.map((t, i) => {
+    const sel = S.sel.has(i);
+    const head = t.kind === 'material'
+      ? '<div class="tstar">' + fs(t.base) + '<small>Base star, real (becomes Craftsmanship)</small></div>'
+      : '<div class="tstar">' + fs(t.star) + '<small>Ticket star, a label from the leans</small></div>';
+    const chips = t.leans.length ? '<div class="chips">' + (t.kind === 'material' ? '<span class="chip base"><span class="sw">Base</span><span class="st">' + fs(t.base) + '</span><span>Craftsmanship</span></span>' : '') + t.leans.map(l => chip(l)).join('') + '</div>'
+      : '<div class="chips">' + (t.kind === 'material' ? '<span class="chip base"><span class="sw">Base</span><span class="st">' + fs(t.base) + '</span><span>Craftsmanship</span></span>' : '') + '<span class="nolean">No leans: rolls fully free.</span></div>';
+    return '<article class="tk' + (sel ? ' sel' : '') + '" data-i="' + i + '" tabindex="0" aria-label="Ticket ' + t.no + '">' +
+      '<div class="top"><label class="pick"><input type="checkbox" data-i="' + i + '"' + (sel ? ' checked' : '') + '> #' + t.no + '</label><span class="price">' + t.price + ' g</span></div>' +
+      head + chips +
+      '<p class="flavor"><span class="ft">Flavor</span>' + esc(t.flavor) + '</p>' +
+      (t.pulls ? '<span class="pulled">Pulled ' + t.pulls + 'x in this mock</span>' : '') +
+      oddsHTML(t) + '</article>';
+  }).join('');
+  $('pullSel').textContent = 'Pull selected (' + S.sel.size + ')';
+  $('pullSel').disabled = S.sel.size === 0;
+  $('careful').disabled = S.sel.size !== 1;
+  $('careful').title = S.sel.size === 1 ? '' : 'Select exactly one ticket';
+  $('sim100').textContent = S.sel.size === 1 ? 'Pull 100: ticket #' + S.board[[...S.sel][0]].no + ' x100' : 'Pull 100 (no animation)';
+}
+function toggleSel(i) { if (S.sel.has(i)) S.sel.delete(i); else S.sel.add(i); renderBoard(); }
+
+// ---------- result screen ----------
+function compactChips(t, lr) {
+  if (!t.leans.length) return '<span class="nolean" style="color:var(--cmuted)">No leans</span>';
+  return t.leans.map((l, k) => chip(l, lr ? { res: lr[k] } : {})).join('');
+}
+function backHTML(t) {
+  return '<div class="face back"><div class="trow"><span class="tno">#' + t.no + '</span><span class="tlab">' + kindName(t.kind) + '</span></div>' +
+    '<div class="trow"><span class="tlab">Pulled from</span><span class="tstar2">' + ticketStarLabel(t) + '</span></div>' +
+    '<div class="chips">' + compactChips(t) + '</div><div class="tap">Tap to flip</div></div>';
+}
+function frontHTML(t, r) {
+  let got;
+  if (r.kind === 'material') {
+    got = '<div class="gstar">' + fs(r.craft) + '<small>Craftsmanship' + (r.up ? ', climbed from ' + fs(r.base) + ': surprise upward' : ', stayed at base') + '</small></div>' +
+      '<div class="gname">' + esc(r.name) + '</div>' +
+      '<ul class="gsk">' + r.quals.map(q => '<li><b>' + fs(q.star) + '</b>' + esc(GLABEL[q.g] + ': ' + q.name) + (q.lean ? ' <span class="fl">lean</span>' : '') + '</li>').join('') + '</ul>' +
+      '<div class="gtr">Type leaning: ' + (r.typeLean.length ? esc(r.typeLean.join(', ')) : 'none') + ' · Skill leaning: ' + (r.skillLean.length ? esc(r.skillLean.join(', ')) : 'none') + '</div>';
+  } else {
+    const shown = r.skills.slice(0, 5);
+    got = '<div class="gstar">' + fs(r.star) + '<small>Unit star = best skill (display only)</small></div>' +
+      '<div class="gname">' + esc(r.name) + '</div><div class="gmeta">' + esc(r.race + ' · ' + r.gender) + '</div>' +
+      '<ul class="gsk">' + shown.map(s => '<li><b>' + fs(s.star) + '</b>' + (s.battle ? '⚔️ ' : '') + esc(s.name) + (s.lean ? ' <span class="fl">lean</span>' : '') + '</li>').join('') + (r.skills.length > 5 ? '<li class="gtr">+' + (r.skills.length - 5) + ' more</li>' : '') + '</ul>' +
+      '<div class="gtr">' + (r.traits.length ? 'Traits: ' + esc(r.traits.map(x => x.name).join(', ')) : 'No body traits') + '</div>';
+  }
+  return '<div class="face front"><div class="trow"><span class="tno">#' + t.no + '</span><span class="tlab">' + ticketStarLabel(t) + '</span></div>' +
+    '<div class="tlab">Ticket promised</div><div class="chips">' + compactChips(t, r.lr) + '</div><div class="divl"></div><div class="tlab">You got</div>' + got + '</div>';
+}
+function clearTimers() { S.timers.forEach(clearTimeout); S.timers = []; }
+function startPull(tickets, mode) {
+  clearTimers();
+  const results = tickets.map(t => doPull(t));
+  for (const t of tickets) if (!t.fresh) t.pulls = (t.pulls || 0) + 1;
+  S.last = { tickets, mode };
+  let bestI = 0; results.forEach((r, i) => { if (r.star > results[bestI].star) bestI = i; });
+  S.pull = { tickets, results, flipped: results.map(() => false), bestI, entry: null, mode };
+  $('resH').textContent = 'Pull x' + tickets.length;
+  $('resSub').textContent = kindName(tickets[0].kind) + ' · Tier ' + tickets[0].tier + (mode === 'fresh' ? ' · fresh tickets' : ' · from the board');
+  $('rgrid').innerHTML = tickets.map((t, i) => '<div class="rcard ' + rar(results[i].star) + '" data-i="' + i + '" tabindex="0" role="button" aria-label="Result for ticket ' + t.no + '"><div class="rin">' + backHTML(t) + frontHTML(t, results[i]) + '</div></div>').join('');
+  $('rsum').hidden = true; $('rsum').innerHTML = '';
+  $('flipAll').disabled = false; $('skipAll').disabled = false;
+  $('resOv').hidden = false; $('resOv').scrollTop = 0;
+  document.body.style.overflow = 'hidden';
+  renderBoard();
+  if (reduced()) { S.timers.push(setTimeout(() => flipRest(0), 300)); return; }
+  // rising rhythm, best card last with a build-up
+  const order = results.map((r, i) => i).filter(i => i !== bestI).concat([bestI]);
+  let tm = 600, gap = 620;
+  order.forEach((i, k) => {
+    if (k === order.length - 1 && order.length > 1) {
+      const build = results[i].star >= 3.5 ? 1500 : 900;
+      S.timers.push(setTimeout(() => { const c = card(i); if (c && !S.pull.flipped[i]) c.classList.add('charging'); }, tm));
+      tm += build;
+    } else if (k === 0 && order.length === 1) {
+      S.timers.push(setTimeout(() => { const c = card(i); if (c && !S.pull.flipped[i]) c.classList.add('charging'); }, tm));
+      tm += results[i].star >= 3.5 ? 1300 : 700;
+    }
+    S.timers.push(setTimeout(() => flip(i), tm));
+    tm += gap; gap = Math.max(150, gap * 0.8);
+  });
+}
+function card(i) { return $('rgrid').querySelector('.rcard[data-i="' + i + '"]'); }
+function flip(i) {
+  const P = S.pull; if (!P || P.flipped[i]) return;
+  P.flipped[i] = true;
+  const c = card(i); c.classList.remove('charging'); c.classList.add('flipped');
+  if (i === P.bestI && P.results.length > 1) c.classList.add('best');
+  if (!reduced()) { c.classList.add('landed'); }
+  if (P.flipped.every(Boolean)) finishPull();
+}
+function flipRest(stepMs) {
+  clearTimers(); const P = S.pull; if (!P) return;
+  const rest = P.flipped.map((f, i) => f ? -1 : i).filter(i => i >= 0 && i !== P.bestI);
+  if (!P.flipped[P.bestI]) rest.push(P.bestI);
+  if (!stepMs || reduced()) { rest.forEach(flip); return; }
+  rest.forEach((i, k) => S.timers.push(setTimeout(() => flip(i), k * stepMs)));
+}
+function leanStats(results) {
+  let hit = 0, miss = 0; for (const r of results) for (const x of r.lr) x.hit ? hit++ : miss++; return { hit, miss };
+}
+function skillCounts(results) {
+  let c3 = 0, c4 = 0, c5 = 0;
+  for (const r of results) { const arr = r.kind === 'material' ? r.quals.map(q => q.star).concat([r.craft]) : r.skills.map(s => s.star); for (const s of arr) { if (s >= 3) c3++; if (s >= 4) c4++; if (s >= 5) c5++; } }
+  return { c3, c4, c5 };
+}
+function finishPull() {
+  const P = S.pull; clearTimers();
+  $('flipAll').disabled = true; $('skipAll').disabled = true;
+  P.entry = makeEntry(P.tickets, P.results, P.mode);
+  const ls = leanStats(P.results), sc = skillCounts(P.results);
+  const best = Math.max(...P.results.map(r => r.star));
+  const isMat = P.tickets[0].kind === 'material';
+  const ups = isMat ? P.results.filter(r => r.up).length : 0;
+  $('rsum').innerHTML = '<div class="sstrip">' +
+    '<div><span class="k">Best ' + (isMat ? 'Craftsmanship' : 'unit star') + '</span><span class="v">' + fs(best) + '</span></div>' +
+    '<div><span class="k">' + (isMat ? 'Stars 3+ / 4+ / 5 (qualities, Craftsmanship)' : 'Skills 3+ / 4+ / 5') + '</span><span class="v">' + sc.c3 + ' / ' + sc.c4 + ' / ' + sc.c5 + '</span></div>' +
+    '<div><span class="k">Leans hit / missed</span><span class="v">' + ls.hit + ' / ' + ls.miss + '</span></div>' +
+    (isMat ? '<div><span class="k">Surprise upward</span><span class="v">' + ups + ' of ' + P.results.length + '</span></div>' : '') +
+    '<div><span class="k">Ratings so far (pulls)</span><span class="v" id="rsofar">' + ratingSoFar() + '</span></div></div>' +
+    '<div class="rate"><span class="ratelbl">That felt:</span><button class="sbtn" data-rate="good" aria-pressed="false">Good</button><button class="sbtn" data-rate="meh" aria-pressed="false">Meh</button><button class="sbtn" data-rate="bad" aria-pressed="false">Bad</button></div>' +
+    '<div class="actions"><button class="sbtn pri" id="keepAll">Keep all (log)</button><button class="sbtn" id="again">Pull again, same selection</button><button class="sbtn" id="back">Back to board</button></div>';
+  $('rsum').hidden = false;
+  S.timers.push(setTimeout(() => $('rsum').scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'nearest' }), 250));
+  renderLog();
+}
+function closeRes() { clearTimers(); $('resOv').hidden = true; document.body.style.overflow = ''; S.pull = null; renderBoard(); }
+
+// ---------- careful reveal ----------
+function lrLine(x) {
+  const l = x.l, st = STR[l.str];
+  return chip(l) + ' roll ' + Math.floor(x.roll * 100) + ' vs ' + Math.round(st.p * 100) + ': ' + (x.hit ? '<b class="hit">✓ HIT</b>' : '<b class="miss">✗ MISS</b>' + (x.anyway ? ' (the free rolls gave it anyway)' : ''));
+}
+function buildFrames(t, r) {
+  const f = [];
+  f.push('Ticket #' + t.no + ' · ' + ticketStarLabel(t) + ' · ' + t.leans.length + ' lean' + (t.leans.length === 1 ? '' : 's') + '. ' + (t.leans.length ? 'First, each lean rolls its strength.' : 'No leans: everything rolls free.'));
+  r.lr.forEach(x => f.push(lrLine(x)));
+  r.lr.filter(x => x.hit && x.rolled != null).forEach(x => {
+    const fl = x.dist[0][0];
+    f.push('<b>' + esc(x.l.name) + '</b>: floor ' + fs(fl) + ', rolls from ' + distHTML(x.dist) + ' → lands <b>' + fs(x.rolled) + '</b> (' + pc(probOf(x.dist, x.rolled)) + ')' + (x.rolled > fl ? ' <span class="up">above the floor!</span>' : ''));
+  });
+  if (r.kind === 'material') {
+    f.push('Other found qualities: ' + (r.free.length ? r.free.map(q => esc(GLABEL[q.g] + ' ' + q.name) + ' ' + fs(q.star)).join(', ') : 'none (the leans filled them)') + '. Cap ' + fs(t.cap) + '.');
+    r.ladder.forEach(st => f.push('Ladder at <b>' + fs(st.s) + '</b>: stop ' + Math.round(st.stop * 100) + '%' + (st.s >= 5 ? ': the top.' : ', roll ' + Math.floor(st.roll * 100) + ' → ' + (st.stopped ? '<b>stops</b>' : '<span class="up">climbs to ' + fs(st.s + 0.5) + '!</span>')) +
+      '<div class="ladder">' + STEPS.concat([]).filter(s => s >= t.base).map(s => '<span' + (Math.abs(s - st.s) < 1e-9 ? ' class="on"' : '') + '>' + fs(s) + '</span>').join('') + '</div>'));
+  } else {
+    f.push(r.slots + ' starred slots' + (r.extended ? ' (extended for the leans)' : '') + (r.bCount ? ', one is the battle slot (' + r.bCount + ' battle skill' + (r.bCount > 1 ? 's' : '') + ')' : ', no battle slot') + '. Free rolls: ' + (r.free.length ? r.free.map(s => (s.battle ? '⚔️ ' : '') + esc(s.name) + ' ' + fs(s.star)).join(', ') : 'none') + '.');
+    f.push('Race ' + esc(r.race) + ', ' + esc(r.gender) + (r.traits.length ? ', traits ' + esc(r.traits.map(x => x.name).join(', ')) : ', no body traits') + '. Common skills Nature, Athletics, Mining at 1★.');
+  }
+  f.push('<div class="rcard flipped ' + rar(r.star) + ' finalcard"><div class="rin">' + frontHTML(t, r) + '</div></div>');
+  return f;
+}
+function openCareful(t) {
+  clearTimers();
+  const r = doPull(t); t.pulls = (t.pulls || 0) + 1;
+  S.car = { t, r, frames: buildFrames(t, r), idx: 0, auto: false, entry: null };
+  $('carSub').textContent = kindName(t.kind) + ' · Tier ' + t.tier + ' · ticket #' + t.no;
+  $('frames').innerHTML = ''; $('csum').hidden = true;
+  $('carAuto').setAttribute('aria-pressed', 'false');
+  $('carNext').disabled = false; $('carSkip').disabled = false; $('carAuto').disabled = false;
+  $('frames').insertAdjacentHTML('beforeend', '<div class="frame">' + oddsHTML(t).replace('<details class="odds">', '<details class="odds" open>') + '</div>');
+  $('carOv').hidden = false; document.body.style.overflow = 'hidden';
+  carStep();
+  renderBoard();
+}
+function carStep() {
+  const C = S.car; if (!C || C.idx >= C.frames.length) return;
+  $('frames').insertAdjacentHTML('beforeend', '<div class="frame new">' + C.frames[C.idx] + '</div>');
+  C.idx++;
+  const last = $('frames').lastElementChild; last.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'nearest' });
+  if (C.idx >= C.frames.length) carDone();
+  else if (C.auto) S.timers.push(setTimeout(carStep, reduced() ? 120 : 750));
+}
+function carDone() {
+  const C = S.car; clearTimers();
+  $('carNext').disabled = true; $('carSkip').disabled = true; $('carAuto').disabled = true;
+  C.entry = makeEntry([C.t], [C.r], 'careful');
+  const did = C.r.lr.map(x => '<li>' + esc(STR[x.l.str].word + ' ' + (x.l.star != null ? fs(x.l.star) + ' ' : '') + x.l.name) + ': ' + (x.hit ? 'hit' + (x.rolled != null ? ', landed ' + fs(x.rolled) + (x.rolled > x.dist[0][0] ? ' (above the floor)' : ' (on the floor)') : '') : 'missed' + (x.anyway ? ', but the free rolls gave it anyway' : '')) + '</li>').join('');
+  $('csum').innerHTML = '<div><span class="ratelbl">What each lean did</span><ul style="margin:4px 0 0;padding-left:18px">' + (did || '<li>No leans.</li>') + '</ul>' + (C.r.kind === 'material' ? '<p style="margin-top:4px">Ladder: ' + fs(C.r.base) + ' → ' + fs(C.r.craft) + (C.r.up ? ' (surprise upward)' : ' (stayed)') + '. The leans do not change on the ladder.</p>' : '') + '</div>' +
+    '<div class="rate"><span class="ratelbl">That felt:</span><button class="sbtn" data-rate="good" aria-pressed="false">Good</button><button class="sbtn" data-rate="meh" aria-pressed="false">Meh</button><button class="sbtn" data-rate="bad" aria-pressed="false">Bad</button></div>' +
+    '<div class="actions"><button class="sbtn" id="carAgain">Careful reveal again</button><button class="sbtn pri" id="carBack">Back to board</button></div>';
+  $('csum').hidden = false;
+  renderLog();
+}
+function closeCar() { clearTimers(); $('carOv').hidden = true; document.body.style.overflow = ''; S.car = null; renderBoard(); }
+
+// ---------- log ----------
+function makeEntry(tickets, results, mode) {
+  const e = {
+    n: S.log.length + 1, mode, kind: tickets[0].kind, tier: tickets[0].tier, seed: S.seed, rating: null, kept: false,
+    tickets: tickets.map((t, i) => {
+      const r = results[i];
+      const o = { no: t.no, star: t.kind === 'material' ? t.base : t.star, price: t.price, leans: r.lr.map(x => ({ str: x.l.str, g: x.l.g, name: x.l.name, star: x.l.star, hit: x.hit, rolled: x.rolled, anyway: x.anyway })), best: r.star };
+      if (r.kind === 'material') { o.craft = r.craft; o.up = r.up; o.quals = r.quals.map(q => q.name + ' ' + q.star); }
+      else o.skills = r.skills.map(s => s.name + ' ' + s.star);
+      return o;
+    })
+  };
+  S.log.push(e); saveLog(); return e;
+}
+function saveLog() { lsSet('e0127-log', JSON.stringify(S.log)); }
+function ratingSoFar() { const c = { good: 0, meh: 0, bad: 0 }; S.log.forEach(e => { if (e.rating) c[e.rating]++; }); return c.good + ' good · ' + c.meh + ' meh · ' + c.bad + ' bad'; }
+function logStats() {
+  const st = { pulls: S.log.length, tickets: 0, units: 0, u3: 0, u4: 0, u5: 0, mats: 0, ups: 0, byStr: { G: [0, 0], P: [0, 0], M: [0, 0] }, rp: { good: 0, meh: 0, bad: 0, none: 0 }, rt: { good: 0, meh: 0, bad: 0, none: 0 }, pMiss: 0, mMiss: 0 };
+  for (const e of S.log) {
+    st.rp[e.rating || 'none']++;
+    for (const t of e.tickets) {
+      st.tickets++; st.rt[e.rating || 'none']++;
+      for (const l of t.leans) { st.byStr[l.str][1]++; if (l.hit) st.byStr[l.str][0]++; else if (l.str === 'P') st.pMiss++; else if (l.str === 'M') st.mMiss++; }
+      if (e.kind === 'material') { st.mats++; if (t.up) st.ups++; }
+      else { st.units++; if (t.best >= 3) st.u3++; if (t.best >= 4) st.u4++; if (t.best >= 5) st.u5++; }
+    }
+  }
+  return st;
+}
+function frac(a, b) { return b ? Math.round(100 * a / b) + '%' : '-'; }
+function renderLog() {
+  const st = logStats();
+  const box = (k, v, s) => '<div class="stat"><div class="k">' + k + '</div><div class="v">' + v + (s ? ' <small>' + s + '</small>' : '') + '</div></div>';
+  $('stats').innerHTML =
+    box('Pulls / tickets', st.pulls + ' / ' + st.tickets) +
+    box('Rated pulls', st.rp.good + ' good · ' + st.rp.meh + ' meh · ' + st.rp.bad + ' bad', st.rp.none + ' unrated') +
+    box('Rated tickets', st.rt.good + ' good · ' + st.rt.meh + ' meh · ' + st.rt.bad + ' bad', st.rt.none + ' unrated') +
+    box('Guaranteed hit', frac(...st.byStr.G), st.byStr.G[0] + ' of ' + st.byStr.G[1]) +
+    box('Probably hit', frac(...st.byStr.P), st.byStr.P[0] + ' of ' + st.byStr.P[1] + ', missed ' + st.pMiss) +
+    box('Maybe hit', frac(...st.byStr.M), st.byStr.M[0] + ' of ' + st.byStr.M[1] + ', missed ' + st.mMiss) +
+    box('Units with a 3+ / 4+ / 5★ skill', frac(st.u3, st.units) + ' / ' + frac(st.u4, st.units) + ' / ' + frac(st.u5, st.units), st.units + ' units') +
+    box('Materials surprise upward', frac(st.ups, st.mats), st.ups + ' of ' + st.mats);
+  $('loglist').innerHTML = S.log.length ? S.log.slice().reverse().map(e => '<div><b>P' + e.n + '</b> ' + kindName(e.kind) + ' T' + e.tier + ' ' + (e.mode === 'careful' ? 'careful' : 'x' + e.tickets.length) + ' · best ' + fs(Math.max(...e.tickets.map(t => t.best))) + ' · leans ' + e.tickets.reduce((a, t) => a + t.leans.filter(l => l.hit).length, 0) + '/' + e.tickets.reduce((a, t) => a + t.leans.length, 0) + ' hit · ' + (e.rating ? 'felt <b>' + e.rating + '</b>' : 'unrated') + (e.kept ? ' · kept' : '') + '</div>').join('') : '<div class="muted">No pulls yet.</div>';
+}
+function logText() {
+  const st = logStats();
+  const L = [];
+  L.push('airaider E-0127 ticket puller log, ' + new Date().toISOString().slice(0, 16) + ', seed ' + S.seed);
+  L.push('pulls ' + st.pulls + ' (good ' + st.rp.good + ', meh ' + st.rp.meh + ', bad ' + st.rp.bad + ', unrated ' + st.rp.none + '); tickets ' + st.tickets + ' (good ' + st.rt.good + ', meh ' + st.rt.meh + ', bad ' + st.rt.bad + ', unrated ' + st.rt.none + ')');
+  L.push('lean hit rate: Guaranteed ' + st.byStr.G[0] + '/' + st.byStr.G[1] + ', Probably ' + st.byStr.P[0] + '/' + st.byStr.P[1] + ' (missed ' + st.pMiss + '), Maybe ' + st.byStr.M[0] + '/' + st.byStr.M[1] + ' (missed ' + st.mMiss + ')');
+  L.push('units ' + st.units + ': best skill 3+ ' + frac(st.u3, st.units) + ', 4+ ' + frac(st.u4, st.units) + ', 5 ' + frac(st.u5, st.units) + '; materials ' + st.mats + ': surprise upward ' + frac(st.ups, st.mats));
+  L.push('---');
+  for (const e of S.log) {
+    L.push('P' + e.n + ' ' + e.kind + ' tier' + e.tier + ' ' + (e.mode === 'careful' ? 'careful' : 'x' + e.tickets.length + ' ' + e.mode) + ' rating=' + (e.rating || '-') + (e.kept ? ' kept' : ''));
+    for (const t of e.tickets) {
+      const leans = t.leans.map(l => l.str + ' ' + (l.star != null ? l.star + '* ' : '') + l.name + ' ' + (l.hit ? 'hit' + (l.rolled != null ? '>' + l.rolled : '') : 'miss' + (l.anyway ? '(anyway)' : ''))).join('; ');
+      L.push('  #' + t.no + ' ' + (e.kind === 'material' ? 'base ' + t.star + ' -> craft ' + t.craft + (t.up ? ' UP' : '') : 'ticket ' + t.star + ' -> unit ' + t.best) + ' ' + t.price + 'g [' + (leans || 'no leans') + '] ' + (t.skills ? t.skills.join(', ') : t.quals.join(', ')));
+    }
+  }
+  return L.join('\n');
+}
+
+// ---------- pull 100 ----------
+function sim100() {
+  const one = S.sel.size === 1 ? S.board[[...S.sel][0]] : null;
+  const N = 100, res = [], tks = [];
+  for (let i = 0; i < N; i++) { const t = one || genTicket(S.tier, S.kind); tks.push(t); res.push(doPull(t)); }
+  const isMat = S.kind === 'material' && !one || (one && one.kind === 'material');
+  const hist = {}; const tHist = {};
+  res.forEach((r, i) => { hist[r.star] = (hist[r.star] || 0) + 1; const ts = tks[i].kind === 'material' ? tks[i].base : tks[i].star; tHist[ts] = (tHist[ts] || 0) + 1; });
+  const keys = [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5];
+  const byStr = { G: [0, 0], P: [0, 0], M: [0, 0] };
+  res.forEach(r => r.lr.forEach(x => { byStr[x.l.str][1]++; if (x.hit) byStr[x.l.str][0]++; }));
+  const above = res.reduce((a, r) => a + r.lr.filter(x => x.hit && x.rolled != null && x.rolled > x.dist[0][0]).length, 0);
+  const floorHits = res.reduce((a, r) => a + r.lr.filter(x => x.hit && x.rolled != null).length, 0);
+  let h = '<p class="muted">' + (one ? 'Ticket #' + one.no + ' pulled 100 times (' + ticketStarLabel(one) + ').' : '100 fresh ' + kindName(S.kind) + ' tickets at tier ' + S.tier + ', each pulled once.') + ' Not added to your log.</p><div class="simwrap">';
+  h += '<table class="simtab"><tr><th>' + (isMat ? 'Craftsmanship' : 'Unit star (best skill)') + '</th><th>Count</th>' + (one ? '' : '<th>' + (isMat ? 'Base star' : 'Ticket star') + '</th>') + '</tr>' + keys.filter(k => hist[k] || tHist[k]).map(k => '<tr><td>' + fs(k) + '</td><td class="n">' + (hist[k] || 0) + '</td>' + (one ? '' : '<td class="n">' + (tHist[k] || 0) + '</td>') + '</tr>').join('') + '</table>';
+  h += '<table class="simtab"><tr><th>Measure</th><th>Value</th></tr>';
+  if (isMat) { const ups = res.filter(r => r.up).length; h += '<tr><td>Surprise upward</td><td class="n">' + ups + '%</td></tr><tr><td>Mean climb</td><td class="n">' + (res.reduce((a, r) => a + r.craft - r.base, 0) / N).toFixed(2) + '★</td></tr>'; }
+  else { const c = k => res.filter(r => r.star >= k).length; h += '<tr><td>Best skill 3★+</td><td class="n">' + c(3) + '%</td></tr><tr><td>Best skill 4★+</td><td class="n">' + c(4) + '%</td></tr><tr><td>Best skill 5★</td><td class="n">' + c(5) + '%</td></tr><tr><td>Mean starred skills</td><td class="n">' + (res.reduce((a, r) => a + r.skills.length, 0) / N).toFixed(2) + '</td></tr>'; }
+  for (const k of ['G', 'P', 'M']) if (byStr[k][1]) h += '<tr><td>' + STR[k].word + ' leans hit</td><td class="n">' + byStr[k][0] + ' / ' + byStr[k][1] + ' (' + frac(byStr[k][0], byStr[k][1]) + ')</td></tr>';
+  if (floorHits) h += '<tr><td>Starred leans that landed above the floor</td><td class="n">' + above + ' / ' + floorHits + ' (' + frac(above, floorHits) + ')</td></tr>';
+  if (!one) h += '<tr><td>Mean price</td><td class="n">' + Math.round(tks.reduce((a, t) => a + t.price, 0) / N) + ' g</td></tr>';
+  h += '</table></div>';
+  $('simBody').innerHTML = h; $('simPanel').hidden = false; $('simPanel').scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' });
+}
+
+// ---------- wiring ----------
+function applySeed(s) { S.seed = s >>> 0; setSeed(S.seed); $('seed').value = S.seed; }
+function setTier(t) { S.tier = Math.max(1, Math.min(5, t)); $('tier').value = S.tier; $('tierLbl').textContent = 'Tier ' + S.tier + ' · ' + TIER_WEEK[S.tier]; deal(S.board.length > 5 ? S.board.length : 5); }
+function setKind(k) { S.kind = k; document.querySelectorAll('[data-kind]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.kind === k))); $('simPanel').hidden = true; deal(5); }
+function applyTheme() { const r = document.documentElement; if (S.theme === 'auto') r.removeAttribute('data-theme'); else r.setAttribute('data-theme', S.theme); $('theme').textContent = 'Theme: ' + S.theme; lsSet('e0127-theme', S.theme); }
+
+document.querySelectorAll('[data-kind]').forEach(b => b.addEventListener('click', () => setKind(b.dataset.kind)));
+document.querySelectorAll('[data-preset]').forEach(b => b.addEventListener('click', () => { S.tier = +b.dataset.preset; $('tier').value = S.tier; $('tierLbl').textContent = 'Tier ' + S.tier + ' · ' + TIER_WEEK[S.tier]; deal(5); }));
+$('tier').addEventListener('input', e => setTier(+e.target.value));
+$('tierDown').addEventListener('click', () => setTier(S.tier - 1));
+$('tierUp').addEventListener('click', () => setTier(S.tier + 1));
+$('seed').addEventListener('change', e => { applySeed(+e.target.value || 1); deal(5); });
+$('reseed').addEventListener('click', () => { applySeed(Math.floor(Math.random() * 1e9)); deal(5); });
+$('theme').addEventListener('click', () => { S.theme = S.theme === 'auto' ? 'light' : S.theme === 'light' ? 'dark' : 'auto'; applyTheme(); });
+$('deal5').addEventListener('click', () => deal(5));
+$('deal10').addEventListener('click', () => deal(10));
+$('selAll').addEventListener('click', () => { S.board.forEach((t, i) => S.sel.add(i)); renderBoard(); });
+$('selNone').addEventListener('click', () => { S.sel.clear(); renderBoard(); });
+$('pullSel').addEventListener('click', () => { if (S.sel.size) startPull([...S.sel].sort((a, b) => a - b).map(i => S.board[i]), 'board'); });
+$('careful').addEventListener('click', () => { if (S.sel.size === 1) openCareful(S.board[[...S.sel][0]]); });
+document.querySelectorAll('[data-fresh]').forEach(b => b.addEventListener('click', () => { const n = +b.dataset.fresh; const tks = []; for (let i = 0; i < n; i++) { const t = genTicket(S.tier, S.kind); t.no = i + 1; t.fresh = true; tks.push(t); } startPull(tks, 'fresh'); }));
+$('sim100').addEventListener('click', sim100);
+$('simClose').addEventListener('click', () => { $('simPanel').hidden = true; });
+$('board').addEventListener('click', e => {
+  if (e.target.closest('details') || e.target.closest('summary')) return;
+  const cb = e.target.closest('input[type=checkbox]'); if (cb) { e.preventDefault(); toggleSel(+cb.dataset.i); return; }
+  if (e.target.closest('label.pick')) { e.preventDefault(); const el = e.target.closest('.tk'); toggleSel(+el.dataset.i); return; }
+  const tk = e.target.closest('.tk'); if (tk) toggleSel(+tk.dataset.i);
+});
+$('board').addEventListener('keydown', e => { const tk = e.target.closest('.tk'); if (tk && e.target === tk && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); toggleSel(+tk.dataset.i); } });
+$('rgrid').addEventListener('click', e => { const c = e.target.closest('.rcard'); if (c) flip(+c.dataset.i); });
+$('rgrid').addEventListener('keydown', e => { const c = e.target.closest('.rcard'); if (c && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); flip(+c.dataset.i); } });
+$('flipAll').addEventListener('click', () => flipRest(90));
+$('skipAll').addEventListener('click', () => flipRest(0));
+$('rsum').addEventListener('click', e => {
+  const P = S.pull; if (!P) return;
+  const rb = e.target.closest('[data-rate]');
+  if (rb) { P.entry.rating = rb.dataset.rate; saveLog(); $('rsum').querySelectorAll('[data-rate]').forEach(b => b.setAttribute('aria-pressed', String(b === rb))); $('rsofar').textContent = ratingSoFar(); renderLog(); return; }
+  if (e.target.id === 'keepAll') { P.entry.kept = true; saveLog(); renderLog(); closeRes(); }
+  else if (e.target.id === 'again') { const L = S.last; startPull(L.tickets, L.mode); }
+  else if (e.target.id === 'back') closeRes();
+});
+$('carNext').addEventListener('click', () => { clearTimers(); carStep(); });
+$('carAuto').addEventListener('click', () => { const C = S.car; if (!C) return; C.auto = !C.auto; $('carAuto').setAttribute('aria-pressed', String(C.auto)); clearTimers(); if (C.auto) carStep(); });
+$('carSkip').addEventListener('click', () => { const C = S.car; if (!C) return; clearTimers(); C.auto = false; while (C.idx < C.frames.length) { $('frames').insertAdjacentHTML('beforeend', '<div class="frame">' + C.frames[C.idx] + '</div>'); C.idx++; } $('frames').lastElementChild.scrollIntoView({ block: 'nearest' }); carDone(); });
+$('carClose').addEventListener('click', closeCar);
+$('csum').addEventListener('click', e => {
+  const C = S.car; if (!C) return;
+  const rb = e.target.closest('[data-rate]');
+  if (rb) { C.entry.rating = rb.dataset.rate; saveLog(); $('csum').querySelectorAll('[data-rate]').forEach(b => b.setAttribute('aria-pressed', String(b === rb))); renderLog(); return; }
+  if (e.target.id === 'carAgain') openCareful(C.t);
+  else if (e.target.id === 'carBack') closeCar();
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (!$('resOv').hidden) closeRes(); else if (!$('carOv').hidden) closeCar(); } });
+$('copyLog').addEventListener('click', () => {
+  const txt = logText(); const box = $('copyBox'); box.value = txt; box.hidden = false; box.select();
+  const done = ok => { $('copyLog').textContent = ok ? 'Copied' : 'Select and copy below'; setTimeout(() => { $('copyLog').textContent = 'Copy log'; }, 1800); };
+  try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(() => done(true), () => done(document.execCommand && document.execCommand('copy'))); else done(document.execCommand('copy')); } catch (err) { done(false); }
+});
+$('clearLog').addEventListener('click', () => { if (confirm('Clear the whole log?')) { S.log = []; saveLog(); renderLog(); $('copyBox').hidden = true; } });
+
+// boot
+try { const saved = JSON.parse(lsGet('e0127-log') || '[]'); if (Array.isArray(saved)) S.log = saved; } catch (e) { S.log = []; }
+S.theme = lsGet('e0127-theme') || 'auto'; if (!['auto', 'light', 'dark'].includes(S.theme)) S.theme = 'auto'; applyTheme();
+applySeed(20261108);
+$('tierLbl').textContent = 'Tier 1 · ' + TIER_WEEK[1];
+deal(5);
+renderLog();
+</script>
+</body>
+</html>
