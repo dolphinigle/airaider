@@ -316,15 +316,19 @@ export function rationItems(s: GameState, need: string): NeedItem[] {
   return isBasic(need) ? needItems(need).filter(i => i.tier === 1) : [];
 }
 /**
- * D-0450: why a merc's good cannot be switched off (null: it can): it is the last consumed good the merc has on among one of the
- * five basic needs' tab goods (rationItems). Entertainment may be fully off; thralls' dreads have no floor.
+ * D-0450: why a merc's good cannot be switched off (null: it can): it is the last consumed good the merc has ticked among one of
+ * the five basic needs' tab goods (rationItems), or that need's ration good with every other tab good unticked. "Ticked" reads the
+ * raw untick list, as hasAccess's floor does, so the two agree: a good another need's floor keeps on does not free this one, and
+ * every untick listed changes what the merc draws (a good the floor keeps on is always locked). Entertainment may be fully off;
+ * thralls' dreads have no floor.
  */
 export function accessLock(s: GameState, unit: string, good: string): string | null {
   const m = s.roster.mercs.find(x => x.id === unit);
   if (!m || !hasAccess(s, unit, good)) return null;
+  const off = s.base.noAccess[unit] ?? [];
   for (const need of BASIC_NEEDS) {
     const goods = rationGoods(s, need);
-    if (goods.includes(good) && !goods.some(g => g !== good && hasAccess(s, unit, g))) return `${good} is ${m.name}'s last ${need} good: a basic need stays on (D-0450)`;
+    if ((goods.includes(good) || RATION_GOOD[need] === good) && !goods.some(g => g !== good && !off.includes(g))) return `${good} is ${m.name}'s last ${need} good: a basic need stays on (D-0450)`;
   }
   return null;
 }

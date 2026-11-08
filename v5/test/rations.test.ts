@@ -156,6 +156,33 @@ describe('D-0450: the floor', () => {
     const back = toggle(off, true);
     expect(hasAccess(back, m.id, 'vegetables')).toBe(false);
   });
+  it('a good shared by two basic needs (water: Drink and Clothing): after a toggle, every listed access choice changes the good', () => {
+    let s: GameState = { ...newGame({ seed: 5 }), screen: { name: 'needs', id: 'Drink', from: 'base' } };
+    const m = s.roster.mercs[1]!;
+    const tier2 = (name: string, label: string, need: string): void => {
+      const b = makeBuilding(name, 4), t2 = treeOf(name).find(n => n.kind === 'tier' && n.tier === 2)!;
+      b.nodes[t2.id] = 1; b.nodes[needItems(need).find(i => i.label === label)!.node!] = 1; b.tier = 2;
+      s.base.buildings[name] = b;
+    };
+    tier2('Tavern', 'Milk', 'Drink'); tier2('Laundry', 'Washing', 'Clothing');
+    s = step(s, { t: 'access', unit: m.id, good: 'water', on: false }).state; // Milk on: water may go
+    expect(hasAccess(s, m.id, 'water')).toBe(false);
+    s.base.buildings.Tavern!.toggles['toggle:Milk'] = false; // the Tavern's Milk off: the Drink floor keeps water on
+    expect(hasAccess(s, m.id, 'water')).toBe(true);
+    // linen is now the merc's last ticked Clothing good (water is on only through Drink's floor): no untick, the engine refuses
+    expect(accessLock(s, m.id, 'linen')).toMatch(/last Clothing good/);
+    expect(accessLock(s, m.id, 'water')).toMatch(/last Drink good/);
+    const r = step({ ...s, screen: { name: 'needs', id: 'Clothing', from: 'base' } }, { t: 'access', unit: m.id, good: 'linen', on: false });
+    expect(r.events.some(e => e.t === 'error')).toBe(true);
+    for (const tab of BASIC_NEEDS) { // no listed choice is a no-op
+      const x: GameState = { ...s, screen: { name: 'needs', id: tab, from: 'base' } };
+      for (const c of choices(x)) if (c.cmd.t === 'access') {
+        const y = step(x, c.cmd);
+        expect(y.events.filter(e => e.t === 'error'), c.label).toEqual([]);
+        expect(hasAccess(y.state, c.cmd.unit, c.cmd.good), c.label).toBe(c.cmd.on);
+      }
+    }
+  });
   it('the Needs notes, the same words in both UIs: ration only before the building, the leave ladder, no medicine', () => {
     const s = newGame({ seed: 5 });
     expect(needNotes(s, 'Food')).toEqual([expect.stringMatching(/^RATION ONLY: each merc draws .* vegetables a week .*no Morale until the Mess Hall is built and staffed/), `${P.food.leaveAt} short weeks in a row and a merc leaves`]);
