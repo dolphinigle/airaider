@@ -282,6 +282,8 @@ function nodeCost(b, n, c) {
   if (n.kind === 'tier') return priced(P.cost.tierStep[n.tier - 1], n.tier, 1, P.pr.tierStep[n.tier - 1]);
   if (n.kind === 'slot' || n.kind === 'room') {
     const t = Math.max(copyTier(n, c), B[b].bt), step = n.kind === 'slot' ? P.slotStep : P.roomStep;
+    // D-0455: an unlimited Job's slot (max null) is an unlimited upgrade, so goods and gold only, no Prestige; capped slots and rooms keep it
+    if (n.kind === 'slot' && n.max == null) return { ...priced(P.cost.slot[t - 1], t, 1 + step * c, 0), noP: true };
     return priced(P.cost.slot[t - 1], t, 1 + step * c, P.pr.slotBase + c);
   }
   const cost = priced(P.cost.other[n.tier - 1], n.tier, 1, P.pr.other[n.tier - 1]);
@@ -316,7 +318,7 @@ function pay(c) {
 function costHTML(c, opts = {}) {
   const parts = [];
   if (c.prestige) parts.push(`<span class="p">◆${c.prestige}</span>`);
-  else if (opts.showNoP) parts.push('<span class="nop">no ◆</span>');
+  else if (opts.showNoP || c.noP) parts.push('<span class="nop">no ◆</span>');
   if (c.wp) parts.push(c.mats.length === 1 && c.mats[0] === 'wood' ? `<span class="g">${r1(c.wp)} wood</span>` : `<span class="g">${r1(c.wp)} WP ${c.mats.join('/')}</span>`);
   if (c.gold) parts.push(`<span class="g">${c.gold} g</span>`);
   if (c.seed && !opts.noSeed) parts.push(`<span class="g">seed ${c.seed.units} ${c.seed.good}</span>`);
@@ -416,7 +418,7 @@ function renderBar() {
   document.getElementById('gamebar').innerHTML = `
     <div class="stat"><span>Week</span><b>${S.week}</b></div>
     <div class="stat"><span>Gold</span><b>${S.gold} g</b></div>
-    <div class="pmeter" title="Prestige is limited: research and building upgrades hold it; output boosts never do">
+    <div class="pmeter" title="Prestige is limited: research and limited building upgrades hold it; output boosts and unlimited Job slots never do">
       <div class="lbl"><span>Prestige free</span><span>in use ${S.inUse} of ${S.held} held</span></div>
       <div class="big">◆${f} <small>free</small></div>
       <div class="ptrack" role="img" aria-label="${S.inUse} of ${S.held} Prestige in use"><i style="width:${pct}%"></i></div>

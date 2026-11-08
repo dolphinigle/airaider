@@ -5,7 +5,7 @@ status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-08
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # amends D-0307 and D-0300 (where upgrades are bought; what repeatable nodes cost) and carries out BT-008's endless track without crafting's Refinement
-superseded-by: D-0454     # the layout mock's approver only (Claude, not the designer); the rest stands
+superseded-by: D-0454     # the layout mock's approver only (Claude, not the designer); item 4 for unlimited-Job slots: D-0455; the rest stands
 evidence: []              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---

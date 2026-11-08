@@ -461,4 +461,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0452](D-0452-the-starting-stock-holds-the-tier-1-ration-good-of-every-nee.md) | The starting stock holds the tier-1 ration good of every need but Entertainment: Food, Water, Herbs, Clothing and Wood | accepted | designer | 2026-11-08 |
 | [D-0453](D-0453-research-is-one-screen-with-tabs-and-every-good-gets-an-endl.md) | Research is one screen with tabs, and every good gets an endless gold-only output boost | accepted → D-0454 | designer | 2026-11-08 |
 | [D-0454](D-0454-the-designer-delegates-approval-of-the-research-layout-mock-.md) | The designer delegates approval of the Research layout mock to Claude | accepted | designer | 2026-11-08 |
+| [D-0455](D-0455-slots-of-unlimited-jobs-cost-gold-and-goods-no-prestige.md) | Slots of unlimited Jobs cost gold and goods, no Prestige | accepted | claude | 2026-11-08 |
 <!-- index:end -->

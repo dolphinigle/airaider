@@ -92,11 +92,11 @@ Click Prestige in the top bar during planning, or open Prestige from Base. The m
 ## Each building's own tree
 
 - **An owned building opens its own mini tree,** the same tree its building card shows (D-0307, D-0320).
-- **Build is the root** (goods and gold, no Prestige). **Every other node costs Prestige plus goods and gold:** tiers, yields, toggles, job slots, effectiveness (D-0307). Card contents and material costs: [base.md](base.md).
+- **Build is the root** (goods and gold, no Prestige). **Every other node costs Prestige plus goods and gold:** tiers, yields, toggles, job slots, effectiveness (D-0307); an unlimited Job's slot and D-0453's output boosts cost no Prestige (D-0455, D-0453, accepted, not built). Card contents and material costs: [base.md](base.md).
 - **Tier nodes chain** tier 2 → tier 3 → tier 4; each opens that tier's nodes (D-0303, D-0307).
 - **Repeatable nodes:** a Job-slot node (and a Dormitory room) is bought again and again up to its max, and shows its count (D-0307).
 - **A node shows the cost of the next copy only,** never a running total (D-0307).
-- **Prestige per node** keeps the mock's shape: tier steps and other nodes by tier, a Job slot +1 per copy already bought (D-0307). The numbers: [balance.md](balance.md) "Prestige cost".
+- **Prestige per node** keeps the mock's shape: tier steps and other nodes by tier, a Job slot +1 per copy already bought (D-0307). An unlimited Job's slot costs no Prestige, only goods and gold, and never dims (D-0455, accepted, not built). The numbers: [balance.md](balance.md) "Prestige cost".
 
 ## Spending, shortfall and Disable
 

@@ -124,7 +124,7 @@ The Prestige ladder (D-0366, D-0367, E-0101): rung k at 32 + 11k + 0.5k² held, 
 | Research, Captives / Production / Quest | 2 + 2 × depth + nodes bought in that section |
 | Tier step to T2 / T3 / T4 | 3 / 6 / 10 |
 | Any other node at T1 / T2 / T3 / T4 (yield, toggle, special, effectiveness) | 1 / 2 / 4 / 6 |
-| Job slot | 1 + copies already bought |
+| Job slot | 1 + copies already bought; an unlimited Job's slot 0 (D-0455, accepted, not built: unlimited upgrades cost no Prestige) |
 | Room or cell | 1 + copies bought past the start |
 | Relic-slot node | 3 |
 

@@ -6,7 +6,7 @@ status: running           # planned | running | done | abandoned
 type: playtest            # sim | playtest | lab | judge | research
 question: Which Research layout reads as a clear tree with the fewest tabs and makes the per-good gold boosts findable?
 verdict:                  # one line, filled in when done: the answer
-decisions: [D-0453]
+decisions: [D-0453, D-0454, D-0455]
 commit:                   # no engine code runs; the mock is one HTML file with engine data baked in
 ---
 
@@ -24,16 +24,16 @@ What would change our minds: the no-tab wide tree (A) being too tall or tangled 
 - **B, two tabs:** Tree (the same canvas, no boost nodes; a chip on each producing building jumps to the other tab) and Boosts (one table: good, building, copies, output now, next cost, gain, payback, Prestige none, Buy; sortable).
 - **C, no tabs, collapsible:** an indented outline that starts as the seven groups with counts; open a building to see its boosts inline and its tree nested by tier.
 
-Every node shows bought / can buy / short (with what is short) / locked (with the reason), and its cost split into Prestige (◆, violet) and goods and gold; boosts show "no ◆". Buy spends live: gold, Prestige in use, goods and the header meter update, repeatables get dearer, a bought tier opens its children, a bought yield opens that good's boost, research opens Build.
+Every node shows bought / can buy / short (with what is short) / locked (with the reason), and its cost split into Prestige (◆, violet) and goods and gold; boosts and the slots of unlimited Jobs show "no ◆" (D-0455: unlimited upgrades cost no Prestige; capped slots and rooms keep theirs). Buy spends live: gold, Prestige in use, goods and the header meter update, repeatables get dearer, a bought tier opens its children, a bought yield opens that good's boost, research opens Build.
 
 Data: `data.ts` bakes the real research sections, every building's mini tree (`treeOf`), and the cost tables (`params.ts`, ported `nodeCost`, research costs from balance.md) into the HTML; rerun from `v5/` with `npx tsx ../experiments/E-0122-*/data.ts`. Boost numbers are placeholders for the balancer: +20% of the good's base output a copy, first copy 80 / 160 / 320 / 640 g by the good's tier, each next copy x1.35, payback at 10 g per WP. Sample per-good outputs are invented (wood 14/wk, a new good 3/wk). Checked at 1280 and 390 px wide with Playwright: no horizontal page scroll, no console errors, buys work in all three.
 
 ## Result
 
-Waiting on the designer's play.
+Waiting on the layout judgment; Claude approves the layout (D-0454).
 
 ## Verdict
 
 ## Next
 
-The designer picks or steers a layout; then build it in the GUI and text UI with the D-0453 engine work.
+Claude picks a layout (D-0454); then build it in the GUI and text UI with the D-0453 engine work.
