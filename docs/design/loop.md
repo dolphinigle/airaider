@@ -43,9 +43,9 @@ The screens run in a fixed loop: **Quest board → Base grid (End week) → Ques
 
 Claude's reading of the order (the decisions fix the screens, not the steps). After End week:
 1. **The quest runs** live (Retreat is the player's only input) and its rewards are banked: gold, goods, Unknowns (D-0305).
-2. **The squad comes home:** wounded HP heals by spending Herbs from stock; with no Herbs left, HP does not heal and carries into the next week (D-0449, accepted, not built; amends D-0305). Injuries stay until treated at the Infirmary (D-0305). Herbs per HP and the healing order are the balancer's ([mercs.md](mercs.md) "HP between quests").
+2. **The squad comes home:** HP heals fully; injuries stay until treated (D-0305, D-0450).
 3. **Home work:** every Job's workers make their output in work points; the away squad's slots idle (D-0302, D-0320). A toggle or use that the stock (or Prestige) can't cover does not run (D-0308). Prestige held is then recounted from what ran ([prestige.md](prestige.md)).
-4. **Consumption:** each merc's Food and Drink rations (always on, with or without their building, D-0449, accepted, not built) and its other need baskets, and each thrall's Terror basket, draw from stock; captives in the pens draw nothing (D-0300, D-0302, D-0299, D-0428).
+4. **Consumption:** each merc's Food and Drink rations (always on, with or without their building, D-0449, accepted, not built) and its other need baskets (only through their staffed core buildings; every need but Entertainment keeps at least one good on per merc (D-0450, accepted, not built)), and each thrall's Terror basket, draw from stock; captives in the pens draw nothing (D-0300, D-0302, D-0299, D-0428).
 4b. **Food and Drink leave (D-0426, D-0449):** each merc's hunger and thirst counts from what it ate and drank, from game week 1; a merc short of either 3 weeks in a row leaves ([mercs.md](mercs.md) "Food and Drink leave"). Food's count is built; Drink's and the start from week 1 are accepted, not built.
 5. **Morale and Terror** are set from what was consumed: they are weekly upkeep, not built once (D-0291, D-0300).
 6. **Wages** are paid, even into debt (D-0291, D-0298).
@@ -63,8 +63,8 @@ Claude's reading of the order (the decisions fix the screens, not the steps). Af
 Claude designs the opening for the prototype (D-0309). Starting numbers are sketches (D-0321).
 - **Roster:** 3 starter mercs, Lv 1 and rolled like recruits (Claude, D-0309). The first is 4★, the player's character, and the one sure to have battle skills (two real ones, designer: "the 4* rolls TWO battle skills"); the other two are 1★ and roll their battle count like any recruit (D-0331, replacing D-0298's 2 who can fight). Every starter has two abilities, weak ones filling what its battle skills leave (D-0331).
 - **Buildings, at tier 1:** only Dormitory, Work Yard and War Room (D-0349). Farm and Inn require research after building the Library (D-0352). Building the Inn includes its first Recruiter slot at T1. The Library starts unlocked; automatically encourage building it next, to open Prestige and the research tree (D-0349, D-0307).
-- **Needs:** Food and Drink are requirements from week 1, drawn from stock as rations with no building needed; they give no Morale until the Mess Hall and the Tavern are built and staffed (D-0449, accepted, not built). Every need's Morale is unlocked by research of its core building (D-0300). **Food alone has a penalty at zero:** a merc that eats no Food gets negative Morale (D-0307), so the Mess Hall stays the natural first research.
-- **Gold and goods (sketch):** enough gold and wood to build the Library in week 1 and to pay about 4 weeks of wages (Claude), plus a **starting stock of food and water** for the opening weeks before a Farm and a water source run, and a small stock of Herbs (D-0449, accepted, not built; sizes the balancer's, [balance.md](balance.md)).
+- **Needs:** Food and Drink are requirements from week 1, drawn from stock as rations with no building needed; they give no Morale until the Mess Hall and the Tavern are built and staffed (D-0449, accepted, not built). No need but Entertainment can be switched off completely: a merc keeps at least one good on for each of the other five, and Hygiene, Clothing and Medicine are drawn once their staffed building stands (D-0450, accepted, not built). Every need's Morale is unlocked by research of its core building (D-0300). **Food alone has a penalty at zero:** a merc that eats no Food gets negative Morale (D-0307), so the Mess Hall stays the natural first research.
+- **Gold and goods (sketch):** enough gold and wood to build the Library in week 1 and to pay about 4 weeks of wages (Claude), plus a **starting stock of Food and Water** for the opening weeks before a Farm and a water source run (D-0449, D-0450, accepted, not built; sizes the balancer's, [balance.md](balance.md)).
 - **The first weeks (Claude's sketch):** the starting stock feeds and waters the mercs while the player builds the Library → researches the Mess Hall → builds it and serves the Farm's vegetables → first level-ups. One fighter takes the one-merc quests. Ticket reveals and hiring work without an Inn. Build and staff the Inn to gain its weekly tickets (D-0349). Research and build the Farm for vegetables; it is no longer supplied free.
 
 ## Levels and the Morale gate
@@ -121,7 +121,7 @@ Before End week, **Stock** shows this week’s forecast in its existing Made / w
 - **Spending below 0 gold:** only wages draw gold; Prestige-only actions (research, Disable/Enable) and selling stay allowed (Claude's reading of D-0298, D-0307).
 - **Starting Prestige:** the starting base and the Library's own Prestige cover the Mess Hall research (Claude's reading of D-0292, D-0307).
 - **Starting skills:** the starters between them hold the skills of the opening's Jobs: Cooking (the Mess Hall's Server) and Leadership (the Inn's Recruiter). A skill no starter rolled is given at its lowest star, each to a different starter: those without a battle skill first, then the fighters from the last (Claude's reading of D-0309; without it some seeds can never serve Food or recruit).
-- **Starting gold and stock:** sized to the "Library in week 1 plus about 4 weeks of wages" sketch, plus the food, water and Herbs stock of D-0449 (accepted, not built); the numbers are in [balance.md](balance.md) (Claude).
+- **Starting gold and stock:** sized to the "Library in week 1 plus about 4 weeks of wages" sketch, plus the Food and Water stock of D-0449 and D-0450 (accepted, not built); the numbers are in [balance.md](balance.md) (Claude).
 - **Caps and the attribute:** the Morale cap and the cap of 20 bound a skill's trained level; its attribute then scales the level it works at (D-0325), so a skill may work above its cap (Claude's reading of D-0298, D-0325).
 - **Production and use:** the Stock screen shows each good's stock beside this week’s forecast made and used (D-0351); End week flags any need good whose stock is below this week's need baskets (Claude's reading of D-0308).
 - **Shortage:** a need good the week's stock can't cover for every merc with access is not served that week; a per-merc shortage order is a later detail (Claude's reading of D-0291, D-0300, D-0301, D-0308).
@@ -139,7 +139,7 @@ None.
 4. At most one quest runs a week (D-0289).
 5. A merc on the quest keeps its Job; its slot produces nothing that week, and the merc is back in it next week with no reassignment (D-0320).
 6. Nothing in a quest run waits for a click; Retreat is available at any time and keeps found drops plus a share for fights cleared (D-0305, D-0308).
-7. After the quest, wounded HP heals only by spending Herbs from stock; with no Herbs left, HP does not heal and carries into the next week; injuries stay (D-0449, accepted, not built; D-0305).
+7. After the quest, every merc's HP is full and injuries stay (D-0305, D-0450).
 8. Building and upgrading complete instantly, in the same week (D-0291).
 9. A toggle or use the stock or Prestige can't cover does not run that week (D-0308).
 10. Morale and Terror are recomputed every week from what was consumed that week (D-0291, D-0299, D-0300).
@@ -148,12 +148,13 @@ None.
 13. A merc whose Morale supports only Lv N has every trained skill capped at N; its level and HP do not drop, and the cap lifts as soon as Morale recovers (D-0298).
 14. No merc leaves over unpaid wages or an unmet need other than Food and Drink; mercs are lost to a 4th injury, by dismissal, or by leaving after 3 short Food weeks or 3 short Drink weeks in a row, counted from game week 1 (D-0426 built for Food; D-0449 accepted, not built: Drink, no forage grace; D-0291, D-0298, D-0305).
 14a. Every merc gets a weekly Food and Drink ration from week 1, drawn from stock with no building needed, and no access setting can switch either off (D-0449, accepted, not built).
+14b. A merc always keeps at least one good on for Food, Drink, Hygiene, Clothing and Medicine; Entertainment may be fully off. No need gives Morale before its core building is built and staffed, and Hygiene, Clothing and Medicine goods are consumed only through it (D-0450, accepted, not built).
 15. Wages are paid every week even when gold goes below 0 (D-0298).
 16. Below 0 gold, the player cannot build, upgrade, forge or buy at the Market (D-0298).
 17. Relics, captives, thralls, unforged Materials, and captive and material Unknowns can always be sold, including below 0 gold; goods, currency, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304, D-0320, D-0427, D-0428).
 18. Merc levels and work-skill levels never exceed 20 (D-0291).
 19. A new game starts with 3 Lv 1 mercs (D-0309): the first a 4★ with two battle skills, the other two 1★ with their battle count rolled like any recruit's, each with two abilities (D-0331).
-20. A new game starts with only Dormitory, Work Yard and War Room built; Library unlocked but unbuilt, Farm and Inn unresearched (D-0352); no need buildings unlocked; and a starting stock of food, water and a few Herbs (D-0449, accepted, not built). Automatically encourage building the Library next. Recruitment from tickets works without an Inn; building the Inn supplies its first Recruiter slot at T1 (D-0349).
+20. A new game starts with only Dormitory, Work Yard and War Room built; Library unlocked but unbuilt, Farm and Inn unresearched (D-0352); no need buildings unlocked; and a starting stock of Food and Water (D-0449, D-0450, accepted, not built). Automatically encourage building the Library next. Recruitment from tickets works without an Inn; building the Inn supplies its first Recruiter slot at T1 (D-0349).
 21. Research and the Prestige counter open only once the Library is built (D-0303, D-0307).
 22. Merc XP comes from quests and from work, so a merc who stays home still levels (D-0291, D-0298).
 23. War Room targeting set this week changes only the board rolled for next week (D-0305).

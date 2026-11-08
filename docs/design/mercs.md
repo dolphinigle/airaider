@@ -34,7 +34,7 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
 
 ### Food and Drink leave (D-0426, D-0449)
 Built: the Food ladder (D-0426, D-0439). Accepted, not built (D-0449): the Drink ladder, the count from game week 1, and rations drawn without their building.
-- **Always on:** Food and Drink are requirements from week 1. Every merc takes a weekly ration of each from stock, with no building needed, and no access setting can switch either off; the ration gives no Morale until the Mess Hall (Food) or the Tavern (Drink) is built and staffed ([base.md](base.md) "Morale: the six needs"). A new game opens with a starting stock of food and water (D-0449).
+- **Always on:** Food and Drink are requirements from week 1. Every merc takes a weekly ration of each from stock, with no building needed, and no access setting can switch either off (the same floor holds for Hygiene, Clothing and Medicine once their staffed building stands, but they never make a merc leave; Entertainment may be fully off; D-0450, accepted, not built); the ration gives no Morale until the Mess Hall (Food) or the Tavern (Drink) is built and staffed ([base.md](base.md) "Morale: the six needs"). A new game opens with a starting stock of Food and Water (D-0449, D-0450).
 - **The ladder, the same for each:** a merc that eats less than its whole Food basket, or drinks less than its whole Drink basket, in a week is short of it. The 1st short week it is **Hungry** or **Thirsty** (a thought on its card, the Roster and the report); the 2nd short week in a row End week and the Week plan warn that it **will leave next week**; the 3rd short week in a row it **leaves for good**. A fully fed (or watered) week resets that count. The other needs stay a score (D-0307). Thralls and captives have no Food or Drink requirement (D-0428).
 - **The count starts at game week 1,** for every merc, Mess Hall and Tavern or not: there is no forage grace (D-0449, amending D-0426 items 1 and 2). The calendar and its winter food halt stay ([base.md](base.md) "Calendar").
 - **Claude's readings (numbers in params `P.food`, the balancer's):** the ladder length 3; "fed" is eating at least `fedShare` (1, all) of the basket's food goods (each food item its equal share, base.md "Shortage"; Woodenware and Pottery are not eaten and not counted; a need met free counts as fed); Drink reads the same way on its basket's drink goods; at most one merc leaves a week, the longest streak first, ties the lowest level (the others stay warned).
@@ -129,10 +129,6 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 
   Mood spectrum (at most one, on 30% of mercs, sketch): Depressive −2 Morale, Pessimist −1, Optimist +1, Sanguine +2 (D-0298).
 - **Injury:** earned on quests (below).
-
-### HP between quests (D-0449, accepted, not built)
-- **Herbs heal HP:** after a quest, each wounded merc's HP is healed by spending Herbs (Medicine's tier-1 good, gathered by the Hunter's Lodge) from stock. **With no Herbs left, HP does not heal** and carries into the next week, so the merc starts its next quest wounded (amends D-0305's full heal). Within a quest, the fixed heal after each fight stays (D-0324).
-- **Open, the balancer's:** Herbs per HP, which units heal first, whether HP heals partly when Herbs run short, and what higher Medicine goods (bandages, salve) add (D-0449).
 
 ### Injuries and death
 - **A merc at 0 HP is out of the fight and takes 1 injury;** it returns in the next fight from 1 HP plus the fixed heal after each fight (D-0305, D-0324). Detail: [combat.md](combat.md), [quests.md](quests.md).

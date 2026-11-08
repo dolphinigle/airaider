@@ -91,6 +91,7 @@ All sketches; the decision named is the one each number serves.
 - **Wage** = round(2 × W(level) × (1 + 0.03 × (level − 1))) gold a week: a fifth of the merc's bare work at Lv 1, rising a little a level as quest pay does (E-0039: a flat fifth let gold pile late; round 2: 0.05 walled gold once goods cost less); Temperate −20%, Greedy +20%. Thralls and captives draw none (D-0428).
 - **Morale:** each served item gives its tier (1–4) in points; service points on top; Food at zero −2. Traits ±1–2, room relic +score ÷ 3.
 - **Food, Drink and the calendar (D-0426, D-0449, placeholders):** a merc leaves on its 3rd short Food week in a row (fed = its whole Food basket; one leaves a week at most), counted from game week 1 with no forage grace; Drink takes the same ladder on its basket (D-0449, accepted, not built: Drink's ladder and the week-1 count). A 12-week year, winter weeks 9 to 11 of the first year (3 weeks), forecast 4 weeks ahead, the Market's food ×2 in winter. The bench prints the mercs left over Food and the Food stock before each winter; once D-0449 is built it prints Drink the same way, and the opening and the first winter are re-benched (E-0105's winter survival re-checked against the starting stock).
+- **The needs floor (D-0450, accepted, not built):** every merc keeps at least one good on for Food, Drink, Hygiene, Clothing and Medicine (Entertainment may be fully off), so once their staffed buildings stand those goods are always drawn and the floor consumption rises. The baskets stay as D-0302 sizes them; the bench checks goods supply against them (BT-006).
 - **Lv 3 to 8 (BT-002, E-0101):** 1.5 / 2.5 / 3 / 3.5 / 4 / 4.5 (were 1 / 1 / 1.5 / 2 / 3 / 4). Lv 2 stays an early success (Food served, 0); a tier-1 item with its service is about 1.4, so the first Mess Hall carries a merc to Lv 2, a second need building to Lv 4, three tier-1 needs to Lv 7 and all six to the Lv 9 anchor.
 - **Morale between the anchors** (E-0039 round 3; E-0101 moved them back most of the way, to 11 / 18 / 26 / 36, and Lv 15-17 to 58 / 71 / 84; E-0102 to 12 / 21 / 30 / 41 and 60 / 73 / 87, with XP x1.5, so the Morale-walled share reaches 10%): Lv 10–13 took 8 / 14 / 21 / 31 (were 12 / 18 / 25 / 34), so the first tier-2 items lift a level; the step from 5 to 12 was a cliff the top fighter sat at for weeks. The anchors (Lv 9 / 14 / 18 / 20, D-0300) stay.
 
@@ -197,17 +198,17 @@ A fight's foes share the totals (2–4 foes; Swarm 5, Single target 1); a boss t
 - **Pull ladder** stop chances: as quests.md (v4).
 - **Forge cost** starts at 30 gold × (1 + 0.15 × (L − 1)) × 1.3^(★ − 1): 30 at L1 1★, 119 at L10 3★, 330 at L20 5★, plus the picks' share (balancer; [forge.md](forge.md), D-0427).
 
-### Injuries, healing, captives and thralls (D-0299, D-0305, D-0428, D-0449)
+### Injuries, healing, captives and thralls (D-0299, D-0305, D-0428)
 
 - **Heal after each fight** (D-0324): each merc in the squad regains 15% of max HP after every won fight of a run (the downed from 1 HP), capped at max; injuries stay.
-- **Herbs heal HP between quests** (D-0449, accepted, not built): after a quest, wounded HP heals by spending Herbs from stock; with none left, HP does not heal and carries into the next week. Not set yet: Herbs per HP, the healing order, a partial heal when Herbs run short, higher Medicine goods healing faster. Carried HP changes the shown odds and the fight's start HP (events already carry `startHpShare`), so the board is re-checked when it is built.
+- **HP heals fully when the squad comes home** (D-0305, D-0450); only injuries carry between quests.
 - **Healing:** one injury needs 2 + the merc's level WP. A Patient heals 0.4 of an injury a week with no Doctor (round 5, was 0.2); the Doctor adds 2.5 × the Infirmary's output, split by the Patients (max 2); the Infirmary's mods (tiers, effectiveness, toggles) scale both (E-0039 round 4, ruling d: at 1 × output, 1.7–2.8 WP a week against 9–12 an injury). A Lv 10 fighter's injury heals in about 1–2 weeks with a Lv 5–10 Doctor, about 2–3 with none.
 - **Thralls:** no wage; their only upkeep is the dread baskets (4Q); Terror needs the Morale table. **Captives:** no wage and no upkeep in the pens (D-0428). Captive Unknowns weigh 20 of the Unknown drops' 52 (with the pens), dealt only once the pens are built (D-0428).
 - **Semi-optional (D-0428, BT-011):** an auto-player that never builds the pens and never forges must still reach every Prestige rung, later than one that uses them. The upgrade fee, the Captive buyer's premium and rate, and the Pit lesson rate are BT-011's.
 
 ### Starting state (D-0309)
 
-60 gold and 6 WP of wood: the Library (2 WP + 25 g) in week 1 plus about 4 weeks of wages (3 Lv 1 mercs at 2 gold). **Opening stock (D-0449, accepted, not built):** food and water for the opening weeks, before a Farm and a water source run, and a small stock of Herbs; the sizes are not set yet (the balancer's), and the 3 starters' rations come out of it from week 1. The opening Prestige (the 3 starting buildings at 3 each, 9; D-0349) covers the Mess Hall research (4) and the first Prestige research (5).
+60 gold and 6 WP of wood: the Library (2 WP + 25 g) in week 1 plus about 4 weeks of wages (3 Lv 1 mercs at 2 gold). **Opening stock (D-0449, accepted, not built):** Food and Water only (D-0450), for the opening weeks before a Farm and a water source run; the sizes are not set yet (the balancer's), and the 3 starters' rations come out of it from week 1. The opening Prestige (the 3 starting buildings at 3 each, 9; D-0349) covers the Mess Hall research (4) and the first Prestige research (5).
 
 ## 4. The rough path (a sketch, never a target; D-0321 principle 2)
 
