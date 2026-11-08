@@ -457,5 +457,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0448](D-0448-the-auto-player-keeps-every-captive-in-free-pens-and-sells-o.md) | The auto-player keeps every captive in free pens and sells one only to make room for a better one (keepCaptiveStar 2 to 0) | accepted | claude | 2026-11-08 |
 | [D-0449](D-0449-food-and-drink-are-always-on-requirements-with-a-starting-st.md) | Food and Drink are always-on requirements with a starting stock, the forage grace is removed, and Herbs heal HP after quests | accepted | designer | 2026-11-08 |
 | [D-0450](D-0450-no-need-can-be-switched-off-completely-except-entertainment-.md) | No need can be switched off completely except Entertainment: a merc always keeps at least one good of each need on | accepted | designer | 2026-11-08 |
-| [D-0451](D-0451-if-the-medicine-stock-runs-out-wounded-hp-does-not-heal-that.md) | If the Medicine stock runs out, wounded HP does not heal that week (a light shortage, no Herb cost per HP) | proposed | designer | 2026-11-08 |
+| [D-0451](D-0451-if-the-medicine-stock-runs-out-wounded-hp-does-not-heal-that.md) | Every need but Entertainment draws a ration with no building, and if the Medicine stock runs out wounded HP does not heal that week (a light shortage, no Herb cost per HP) | proposed | designer | 2026-11-08 |
 <!-- index:end -->
