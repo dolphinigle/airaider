@@ -6,7 +6,8 @@
 <title>Ticket Puller Mock</title>
 <style>
 /* E-0127: a playable mock of the v5 ticket puller (D-0464, D-0466, D-0467). No engine, no network.
-   Facts are chips; the text is flavor. All numbers are placeholders (footer). */
+   Facts are chips; designer feedback 2026-11-08: icons over text (names on hover), stars as coloured star rows.
+   All numbers are placeholders (footer). */
 :root {
   --bg: #efe9dc; --panel: #fbfaf7; --panel2: #f4efe4; --ink: #23201b; --muted: #5d564b; --line: #d8d2c6; --edge: #b0a796;
   --brass: #7c5e17; --brass-soft: #f1e6c8; --accent: #2c5f8a; --accent-ink: #ffffff;
@@ -48,6 +49,21 @@
   --mB: #262046; --mI: #cdc3f7; --mE: #8a7be0;
   --hitI: #8fe0a9; --missI: #ff9d92;
   --accent: #9cc7ea; --muted: #bcb5cc; --line: #433d52;
+}
+/* icon tiles: border colour and shape show the group; strengths are badges; hit and miss marks */
+:root {
+  --gsk: #2a67b0; --gbt: #b8342a; --gtr: #a3407f; --gfq: #13786f; --gty: #8a6416; --gbs: #a77a08;
+  --tileB: #ffffff; --lnB: #f7f3ea; --hitF: #2e8b4e; --missF: #c0392b; --svCk: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --gsk: #6fa8ec; --gbt: #f07a6e; --gtr: #e889c6; --gfq: #4fd1c5; --gty: #d9b45a; --gbs: #f0c64a;
+    --tileB: #2b2638; --lnB: #1d1a26; --svCk: #10221a;
+  }
+}
+:root[data-theme="dark"], .dk {
+  --gsk: #6fa8ec; --gbt: #f07a6e; --gtr: #e889c6; --gfq: #4fd1c5; --gty: #d9b45a; --gbs: #f0c64a;
+  --tileB: #2b2638; --lnB: #1d1a26; --svCk: #10221a;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -97,32 +113,75 @@ main { padding-block: 14px 40px; display: grid; gap: 16px; }
 .tk .no { font-weight: 800; font-size: .95rem; }
 .tk label.pick { display: inline-flex; gap: 6px; align-items: center; font-weight: 700; cursor: pointer; }
 .tk label.pick input { width: 18px; height: 18px; accent-color: var(--accent); }
-.tstar { font-size: 1.15rem; font-weight: 800; }
-.tstar small { font-size: .74rem; font-weight: 600; color: var(--muted); display: block; line-height: 1.1; }
+.tkstar { display: flex; align-items: center; min-height: 32px; }
 .price { font-weight: 700; color: var(--brass); white-space: nowrap; }
 .pulled { font-size: .75rem; color: var(--muted); }
-.chips { display: flex; flex-wrap: wrap; gap: 5px; }
-.chip { display: inline-flex; flex-wrap: wrap; max-width: 100%; gap: 0 5px; align-items: center; border: 1.5px solid; border-radius: 999px; padding: 2px 9px 2px 7px; font-size: .84rem; line-height: 1.25; }
-.chip .sw { font-weight: 800; font-size: .72rem; letter-spacing: .03em; text-transform: uppercase; }
-.chip .st { font-weight: 800; }
-.chip.G { background: var(--gB); color: var(--gI); border-color: var(--gE); }
-.chip.P { background: var(--pB); color: var(--pI); border-color: var(--pE); }
-.chip.M { background: var(--mB); color: var(--mI); border-color: var(--mE); border-style: dashed; }
-.chip.base { background: var(--brass-soft); color: var(--ink); border-color: var(--brass); }
-.chip.miss { text-decoration: line-through; text-decoration-thickness: 2px; text-decoration-color: var(--missI); }
-.chip .mk { font-weight: 800; }
-.chip.hitc .mk { color: var(--hitI); }
-.chip.miss .mk { color: var(--missI); text-decoration: none; }
-.nolean { font-size: .85rem; color: var(--muted); font-style: italic; }
+.chips, .sks { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+/* a lean chip: [hit/miss mark] [strength badge] [icon tile] [star row] [-> landed star row] */
+.ln { position: relative; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 3px; max-width: 100%; min-height: 38px; padding: 3px 8px 3px 4px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--lnB); -webkit-touch-callout: none; user-select: none; }
+.ln:hover, .ln:focus-visible, .sk:hover, .sk:focus-visible { border-color: var(--edge); }
+.ln.base { border-color: var(--gbs); }
+.ln.miss { opacity: .82; }
+.ln.miss::after { content: ""; position: absolute; left: 7px; right: 7px; top: calc(50% - 1.25px); border-top: 2.5px solid var(--missF); border-radius: 2px; pointer-events: none; }
+.ic { position: relative; display: inline-grid; place-items: center; flex: none; width: 30px; height: 30px; border: 2px solid var(--gsk); border-radius: 50%; background: var(--tileB); font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", "Twemoji Mozilla", sans-serif; font-size: 17px; line-height: 1; -webkit-touch-callout: none; user-select: none; }
+.ic.g-bt { border-color: var(--gbt); }
+.ic.g-tr { border-color: var(--gtr); border-radius: 9px; }
+.ic.g-fq { border-color: var(--gfq); border-radius: 4px; }
+.ic.g-ty { border-color: var(--gty); border-radius: 4px; border-style: dashed; }
+.ic.g-bs { border: 3px double var(--gbs); }
+.ic.g-no { border-color: var(--edge); border-style: dotted; }
+.sks > .ic, .kitem > .ic { width: 36px; height: 36px; font-size: 20px; }
+.ic.lean::after, .sk.lean > .ic::after { content: ""; position: absolute; top: -4px; right: -4px; width: 11px; height: 11px; border-radius: 50%; background: #f2c14e; border: 2px solid var(--tileB); }
+.sk { display: inline-flex; align-items: center; gap: 3px; min-height: 38px; padding: 3px 8px 3px 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--lnB); -webkit-touch-callout: none; user-select: none; }
+.sv { width: 21px; height: 21px; flex: none; display: block; }
+.sv.S-G { color: var(--gE); } .sv.S-P { color: var(--pE); } .sv.S-M { color: var(--mE); }
+.sv .ck { stroke: var(--svCk); }
+.mk { width: 17px; height: 17px; flex: none; display: block; }
+.arr { font-weight: 800; color: var(--muted); }
+.ln > .cm { position: absolute; top: -6px; left: -6px; line-height: 0; border-radius: 50%; box-shadow: 0 0 0 2px var(--lnB); }
+.upm { color: #e0a82e; font-weight: 900; font-size: .8rem; line-height: 1; }
+.sr.xs { --sz: 13px; }
+.luck { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; font-size: 15px; line-height: 1; }
+.upb { display: inline-grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 50%; background: #3a2f10; color: #ffd36b; border: 1.5px solid #c4973a; font-weight: 900; font-size: 16px; line-height: 1; }
+/* star rows: one star shape per whole star, a half-filled star for a half, colour and size by tier */
+.sr { display: inline-flex; align-items: center; flex: none; vertical-align: middle; --k: 1; }
+.sr svg { display: block; width: calc(var(--sz) * var(--k)); height: calc(var(--sz) * var(--k)); fill: var(--sc); stroke: var(--sd); stroke-width: 1.3; stroke-linejoin: round; }
+.sr > * + * { margin-left: -1px; }
+.sr.xs { --sz: 12px; } .sr.sm { --sz: 15px; } .sr.md { --sz: 21px; } .sr.lg { --sz: 27px; }
+.sr.t1 { --sc: #b5916b; --sd: #6e5232; }
+.sr.t2 { --sc: #40b865; --sd: #1d6b36; --k: 1.06; }
+.sr.t3 { --sc: #3f90ea; --sd: #1a4f8f; --k: 1.12; }
+.sr.t4 { --sc: #a660f2; --sd: #5a2a99; --k: 1.2; }
+.sr.t4 svg { filter: drop-shadow(0 0 2px rgba(166, 96, 242, .6)); }
+.sr.t5 { --sc: #ffc531; --sd: #9a6400; --k: 1.3; }
+.sr.t5 svg { filter: drop-shadow(0 0 3px rgba(255, 197, 49, .85)); animation: shine 1.8s ease-in-out infinite; }
+@keyframes shine { 0%, 100% { filter: drop-shadow(0 0 2px rgba(255, 197, 49, .6)); } 50% { filter: drop-shadow(0 0 7px rgba(255, 236, 150, 1)) brightness(1.18); } }
+.hs { position: relative; display: inline-block; flex: none; }
+.hs > svg.e { fill-opacity: .18; }
+.hs > span { position: absolute; top: 0; bottom: 0; left: 0; width: 50%; overflow: hidden; }
 .flavor { font-family: Georgia, serif; font-style: italic; font-size: .88rem; color: var(--muted); border-left: 3px solid var(--line); padding-left: 8px; }
-.flavor .ft { font-family: inherit; font-style: normal; font-size: .66rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin-right: 4px; }
+.oname { display: inline-flex; align-items: center; gap: 5px; }
+.otab .ic { width: 28px; height: 28px; font-size: 15px; }
+/* tooltip: instant, on hover, focus and long-press */
+#tip { position: fixed; left: 0; top: 0; z-index: 300; max-width: min(280px, calc(100vw - 16px)); background: #0f0d14; color: #fff; border: 1px solid #6a6283; border-radius: 7px; padding: 6px 9px; font-size: .82rem; line-height: 1.35; pointer-events: none; box-shadow: 0 4px 14px rgba(0, 0, 0, .35); }
+#tip b { font-size: .9rem; }
+/* icon key */
+.keyov { z-index: 90; background: rgba(10, 8, 14, .62); padding: 16px; }
+.keybox { max-width: 980px; margin: 0 auto; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.kgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 6px 12px; }
+.kitem { display: flex; align-items: center; gap: 8px; font-size: .86rem; min-height: 38px; }
+#keyBody section { display: grid; gap: 6px; margin-bottom: 12px; }
+#keyBody h3 { font-size: .98rem; }
+.kitem > .ln, .kitem > .sr { flex: none; }
+.kitem > .sv { width: 28px; height: 28px; }
+.keybtn-p { margin-left: 8px; padding: 2px 10px; font-size: .84rem; }
 details.odds { font-size: .84rem; border-top: 1px dashed var(--line); padding-top: 6px; }
 details.odds summary { cursor: pointer; font-weight: 700; color: var(--accent); }
 .otab { width: 100%; border-collapse: collapse; margin-top: 6px; }
 .otab td, .otab th { text-align: left; vertical-align: top; padding: 3px 4px; border-bottom: 1px solid var(--line); }
 .otab th { font-size: .74rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
-.dist { display: flex; flex-wrap: wrap; gap: 2px 8px; }
-.dist span { white-space: nowrap; }
+.dist { display: flex; flex-wrap: wrap; gap: 3px 10px; }
+.dist > span { display: inline-flex; align-items: center; gap: 3px; white-space: nowrap; }
 
 /* log + sim */
 .stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
@@ -164,18 +223,11 @@ footer li { margin: 2px 0; }
 .rcard .tno { font-weight: 800; font-size: 1.05rem; color: #fff; }
 .rcard .trow { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; align-items: baseline; }
 .rcard .tlab { font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--cmuted); }
-.rcard .tstar2 { font-weight: 800; font-size: 1.05rem; color: #fff; }
-.rcard .chip { font-size: .76rem; padding: 1px 7px 1px 6px; }
+.rcard .trow .sr { align-self: center; }
+.rcard .chips, .rcard .sks { gap: 4px; }
 .rcard .tap { font-size: .74rem; color: var(--cmuted); text-align: center; margin-top: 4px; }
-.gstar { font-size: 1.7rem; font-weight: 800; line-height: 1; color: #fff; }
-.gstar small { font-size: .7rem; font-weight: 600; color: var(--cmuted); display: block; letter-spacing: .03em; margin-top: 2px; }
+.gstar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-height: 40px; }
 .gname { font-weight: 700; font-size: .9rem; color: #fff; }
-.gmeta { font-size: .8rem; color: var(--cmuted); }
-.gsk { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; font-size: .82rem; }
-.gsk li { display: flex; gap: 6px; align-items: baseline; }
-.gsk b { min-width: 2.7em; display: inline-block; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.gsk .fl { white-space: nowrap; font-size: .68rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--pI); border: 1px solid var(--pE); border-radius: 4px; padding: 0 4px; }
-.gtr { font-size: .78rem; color: var(--cmuted); }
 .divl { border-top: 1px solid var(--cline); }
 .rcard.r2 .front { border-color: var(--r2); box-shadow: 0 0 14px 1px rgba(61,123,217,.55); }
 .rcard.r3 .front { border-color: var(--r3); box-shadow: 0 0 20px 3px rgba(154,90,217,.65); }
@@ -190,7 +242,8 @@ footer li { margin: 2px 0; }
 .sstrip { display: flex; flex-wrap: wrap; gap: 8px 18px; }
 .sstrip div { display: grid; }
 .sstrip .k { font-size: .7rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--cmuted); }
-.sstrip .v { font-size: 1.15rem; font-weight: 800; color: #fff; }
+.sstrip .v { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; min-height: 32px; font-size: 1.15rem; font-weight: 800; color: #fff; }
+.cnt { display: inline-flex; align-items: center; gap: 3px; margin-right: 6px; }
 .rate { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .ratelbl { font-weight: 700; color: #fff; margin-right: 4px; }
 
@@ -200,21 +253,26 @@ footer li { margin: 2px 0; }
 .frame { background: var(--card); border: 1px solid var(--cline); border-radius: 9px; padding: 8px 10px; font-size: .9rem; }
 .frame.new { animation: fin .35s ease-out 1; }
 @keyframes fin { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
-.frame b.hit { color: var(--hitI); } .frame b.miss { color: var(--missI); }
 .frame .up { color: #ffd36b; font-weight: 800; }
+.frame .sks, .frame .chips { margin-top: 4px; }
+.fl { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
+.roll { font-variant-numeric: tabular-nums; color: var(--cmuted); }
+.didl { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.didl li { display: inline-flex; align-items: center; gap: 4px; }
 .ladder { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
-.ladder span { border: 1px solid var(--cline); border-radius: 5px; padding: 1px 6px; font-size: .8rem; }
-.ladder span.on { background: #f1edf8; color: #1b1726; font-weight: 800; }
+.ladder > span { display: inline-flex; align-items: center; min-height: 28px; border: 1px solid var(--cline); border-radius: 6px; padding: 2px 6px; }
+.ladder > span.on { background: #f1edf8; border-color: #f1edf8; box-shadow: 0 0 10px 1px rgba(255, 220, 140, .6); }
 .finalcard { max-width: 300px; }
 
 @media (prefers-reduced-motion: reduce) {
   .rin { transition: none; }
-  .rcard.charging .back, .rcard.flipped.r4.landed .front, .frame.new { animation: none; }
+  .rcard.charging .back, .rcard.flipped.r4.landed .front, .frame.new, .sr.t5 svg { animation: none; }
 }
 @media (max-width: 480px) {
   .rgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .face { padding: 8px; }
-  .gstar { font-size: 1.4rem; }
+  .rcard .sr.lg { --sz: 21px; }
+  .rcard .ln, .rcard .sk { padding-right: 6px; }
 }
 </style>
 </head>
@@ -248,7 +306,7 @@ footer li { margin: 2px 0; }
     </div>
   </div>
 </div>
-<div class="principle gut"><div class="wrap"><b>Facts are chips, the text is flavor.</b> Every lean shows as a chip with its strength word; the italic line only dresses it up and never says anything the chips do not (D-0467).</div></div>
+<div class="principle gut"><div class="wrap"><b>Facts are chips.</b> Every lean is a chip of icons: how sure it is, what it is, its stars. Hover an icon for its name (long-press on touch). The italic line only dresses it up and never says anything the chips do not (D-0467). <button class="btn keyBtn keybtn-p">Icon key</button></div></div>
 
 <main class="gut wrap">
   <section class="panel" aria-labelledby="boardH">
@@ -270,8 +328,10 @@ footer li { margin: 2px 0; }
       <button class="btn" data-fresh="5">Pull x5</button>
       <button class="btn" data-fresh="10">Pull x10</button>
       <button class="btn" id="sim100">Pull 100 (no animation)</button>
+      <span class="sep" aria-hidden="true"></span>
+      <button class="btn keyBtn">Icon key</button>
     </div>
-    <p class="muted" style="font-size:.84rem">Tick tickets (or tap a card), then Pull. Careful reveal walks one ticket step by step with its odds. A unit ticket's star is a label computed from its leans; a unit's own star is its best skill star and has no game effect. A Material's base star is real (it becomes Craftsmanship).</p>
+    <p class="muted" style="font-size:.84rem">Tick tickets (or tap a card), then Pull. Careful reveal walks one ticket step by step with its odds. A unit ticket's star is a label computed from its leans; a unit's own star is its best skill star and has no game effect. A Material's base star is real (it becomes Craftsmanship). Hover any icon or star row for its name and number; the Icon key lists every icon.</p>
     <div class="board" id="board"></div>
   </section>
 
@@ -304,7 +364,8 @@ footer li { margin: 2px 0; }
       <li>Leans per unit ticket by tier: T1 none 70% / one 30%; T2 0-2; T3 1-3; T4 1-3; T5 2-4. Stronger words and higher lean stars as the tier rises (T1 1½-2½★, T5 3½-5★). Skill leans 62%, trait leans (race, gender, body) 38%.</li>
       <li>Material: base star by tier (T1 1-2★ ... T5 3-4½★), quality star cap by tier 2½/3/3½/4½/5★ (a roll above the cap is clamped to it), 1-2 found qualities, leans on Type, found qualities (Element, Style, Attribute, with a star) and Skill (no star). The pull ladder climbs only the base star: stop 1★ 50%, 1½★ 60%, 2★ 70%, 2½★ 52%, 3★ 70%, 3½★ 75%, 4★ 80%, 4½★ 85%, 5★ stops (D-0304, D-0466 item 8).</li>
       <li>Prices: unit 30 g + each starred lean 25 g x 2^(star - 1½) x chance + each trait lean 15 g x chance (captives x0.8); Material 50 g x 2^(base - 1) plus its leans. Week labels per tier are only a feel.</li>
-      <li>Body traits 0/1/2 at 70/27/3%, a mark 40%; race weights human 40, the other five 12 each; gender 50/50. Flavor lines are templates in place of the AI.</li>
+      <li>Body traits 0/1/2 at 70/27/3%, a mark 40%; race weights human 40, the other five 12 each; gender 50/50. The italic lines are templates in place of the AI.</li>
+      <li>Designer feedback 2026-11-08: icons over text. Skills, traits and found qualities are icons with the name on hover, strengths are badge icons (full shield 100%, three-quarter pie 75%, two-fifths pie 40%), stars are coloured star rows; words stay only in detail views (odds drawer, careful reveal, log).</li>
     </ul>
   </footer>
 </main>
@@ -317,6 +378,7 @@ footer li { margin: 2px 0; }
         <div class="actions">
           <button class="sbtn" id="flipAll">Flip all</button>
           <button class="sbtn" id="skipAll">Skip</button>
+          <button class="sbtn keyBtn">Icon key</button>
         </div>
       </div>
       <div class="rgrid" id="rgrid"></div>
@@ -335,11 +397,20 @@ footer li { margin: 2px 0; }
           <button class="sbtn" id="carAuto" aria-pressed="false">Auto</button>
           <button class="sbtn" id="carSkip">Skip</button>
           <button class="sbtn" id="carClose">Close</button>
+          <button class="sbtn keyBtn">Icon key</button>
         </div>
       </div>
       <div class="frames" id="frames"></div>
       <div class="summary" id="csum" hidden></div>
     </div>
+  </div>
+</div>
+
+<div class="overlay keyov" id="keyOv" hidden role="dialog" aria-modal="true" aria-labelledby="keyH">
+  <div class="keybox">
+    <div class="phead"><h2 id="keyH">Icon key</h2><button class="btn" id="keyClose">Close</button></div>
+    <p class="muted" style="font-size:.86rem">Every icon on the page with its name. In play the name shows on hover, on keyboard focus and on long-press.</p>
+    <div id="keyBody"></div>
   </div>
 </div>
 
@@ -551,34 +622,97 @@ function doPull(t) { return t.kind === 'material' ? pullMat(t) : pullUnit(t); }
 function fs(s) { if (s == null) return ''; const w = Math.floor(s + 1e-9); return (s - w > 0.25 ? (w === 0 ? '' : w) + '½' : String(w)) + '★'; }
 function pc(p) { const v = p * 100; return (v >= 10 ? v.toFixed(0) : v >= 1 ? v.toFixed(1) : v.toFixed(2)) + '%'; }
 function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
-const ICON = { skill: '🛠️', battle: '⚔️', race: '🧬', gender: '🧬', body: '🧬', type: '📦', element: '🔥', style: '🎨', attr: '💪', mskill: '🛠️' };
-const GLABEL = { skill: 'Skill', battle: 'Battle skill', race: 'Race', gender: 'Gender', body: 'Trait', type: 'Type', element: 'Element', style: 'Style', attr: 'Attribute', mskill: 'Skill leaning' };
+// ---------- icons (designer feedback 2026-11-08: icons over text, the name on hover) ----------
+const ICONS = {
+  // work skills
+  Cooking: '🍳', Crafting: '🪚', Tailoring: '🧵', Survival: '🏕️', Negotiation: '🤝', Intimidation: '😠', Artistry: '🎭', Leadership: '🚩', Lore: '📜', Smithing: '🔨', Roguery: '🗝️', 'Animal Handling': '🐴', Doctoring: '🩺', Alchemy: '⚗️',
+  // battle skills
+  'Two-handed': '🪓', Polearm: '🔱', 'Weapon and Shield': '🛡️', 'Dual Wield': '⚔️', 'Single Weapon': '🤺', Unarmed: '👊', Shooting: '🏹', Throwing: '🎯', Berserk: '💢', 'Fire Magic': '☄️', 'Frost Magic': '❄️', 'Lightning Magic': '⚡', 'Animal Companion': '🦅', 'Holy Magic': '🌟', 'Dark Magic': '💀',
+  // common skills and Material skill leanings
+  Nature: '🌿', Athletics: '🏃', Mining: '⛏️', Combat: '🪖', Magic: '🔮',
+  // race, gender, body traits, marks
+  Human: '🧑', Wolfkin: '🐺', Catfolk: '🐱', Elf: '🧝', Dragonkin: '🐉', Orc: '👹', Male: '♂️', Female: '♀️',
+  Strong: '🏋️', Weak: '🍂', Tough: '🧱', Frail: '🦴', Nimble: '🐇', Clumsy: '🤕', Clever: '🦉', Dim: '💤', Tall: '🦒', Short: '🍄', Fat: '🍖', Skinny: '🥢', Handsome: '🌹', Ugly: '🐸', 'Sharp-eyed': '👁️', Scarred: '🩹',
+  // Material Types
+  Furniture: '🪑', Decor: '🖼️', Tool: '🔧', Literature: '📖', Baubles: '💎', Restraint: '⛓️', Equipment: '🧥', Provision: '🥫',
+  // found qualities: Element, Style, Attribute
+  Fire: '🔥', Ice: '🧊', Thunder: '🌩️', Holy: '☀️', Dark: '🌑', Physical: '🪨',
+  Elven: '🌙', Tribal: '🥁', Arabesque: '🕌', Ancient: '🏛️', Martial: '🥋', Rustic: '🌾', Medieval: '🏰', Japanese: '⛩️', Tropical: '🌴', Classical: '🎻', Gothic: '🦇',
+  STR: '💪', DEX: '🪶', INT: '🧠', CHA: '💖', CON: '🫀',
+};
+const GRP = { skill: 'sk', mskill: 'sk', common: 'sk', battle: 'bt', race: 'tr', gender: 'tr', body: 'tr', mark: 'tr', element: 'fq', style: 'fq', attr: 'fq', type: 'ty', base: 'bs' };
+const GLABEL = { skill: 'Skill', battle: 'Battle skill', common: 'Common skill', race: 'Race', gender: 'Gender', body: 'Body trait', mark: 'Mark', type: 'Material Type', element: 'Element', style: 'Style', attr: 'Attribute', mskill: 'Skill leaning (no star)' };
 function rar(s) { return s >= 4.5 ? 'r4' : s >= 3.5 ? 'r3' : s >= 2.5 ? 'r2' : 'r1'; }
-function chip(l, opts = {}) {
-  const st = STR[l.str];
-  let cls = 'chip ' + l.str, mk = '';
-  if (opts.res) { if (opts.res.hit) { cls += ' hitc'; mk = '<span class="mk" aria-label="hit">✓</span>'; } else { cls += ' miss'; mk = '<span class="mk" aria-label="missed">✗</span>'; } }
-  const after = opts.res && opts.res.hit && opts.res.rolled != null ? ' <span class="st">→ ' + fs(opts.res.rolled) + '</span>' : '';
-  const anyway = opts.res && !opts.res.hit && opts.res.anyway ? ' <span style="text-decoration:none">(got anyway)</span>' : '';
-  return '<span class="' + cls + '" title="' + esc(GLABEL[l.g] + ': ' + st.word + ' ' + Math.round(st.p * 100) + '%') + '">' + mk + '<span aria-hidden="true">' + ICON[l.g] + '</span><span class="sw">' + st.word + '</span>' + (l.star != null ? '<span class="st">' + fs(l.star) + '</span>' : '') + '<span>' + esc(l.name) + '</span>' + after + anyway + '</span>';
+function tipAttrs(lines, focus = true) { const t = [].concat(lines).filter(Boolean); return (focus ? ' tabindex="0"' : '') + ' role="img" aria-label="' + esc(t.join('. ')) + '" data-tip="' + esc(t.join('\n')) + '"'; }
+function icon(g, name, o = {}) {
+  const cls = 'ic g-' + (GRP[g] || 'no') + (o.lean ? ' lean' : '');
+  const em = o.emoji || ICONS[name] || '❔';
+  if (o.inner) return '<span class="' + cls + '" aria-hidden="true">' + em + '</span>';
+  return '<span class="' + cls + '"' + tipAttrs(o.tip || [name, GLABEL[g] + (o.lean ? ', from a lean on the ticket' : '')], !o.nofocus) + '>' + em + '</span>';
 }
-function ticketStarLabel(t) { return t.kind === 'material' ? 'Base ' + fs(t.base) : 'Ticket ' + fs(t.star); }
+const STAR_D = 'M12 2l2.9 6.26 6.85.74-5.1 4.63 1.42 6.75L12 16.9l-6.07 3.48 1.42-6.75L2.25 9l6.85-.74z';
+function tierOf(s) { return s >= 5 - 1e-9 ? 5 : s >= 4 - 1e-9 ? 4 : s >= 3 - 1e-9 ? 3 : s >= 2 - 1e-9 ? 2 : 1; }
+function svgStar(cls) { return '<svg viewBox="0 0 24 24"' + (cls ? ' class="' + cls + '"' : '') + ' aria-hidden="true"><path d="' + STAR_D + '"/></svg>'; }
+// a row of star shapes; tip false = decorative (the chip around it carries the tooltip)
+function starRow(s, size = 'sm', tip = null, focus = true) {
+  const n = Math.floor(s + 1e-9), half = s - n > 0.25;
+  let h = ''; for (let i = 0; i < n; i++) h += svgStar();
+  if (half) h += '<span class="hs">' + svgStar('e') + '<span>' + svgStar() + '</span></span>';
+  const cls = 'sr ' + size + ' t' + tierOf(s);
+  if (tip === false) return '<span class="' + cls + '" aria-hidden="true">' + h + '</span>';
+  return '<span class="' + cls + '"' + tipAttrs(tip || [fs(s)], focus) + '>' + h + '</span>';
+}
+// strength badges: read by shape and fill first, colour second
+function strIcon(k) {
+  if (k === 'G') return '<svg class="sv S-G" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.2 17.6 4.2V9.8c0 4.6-3.4 7.7-7.6 9-4.2-1.3-7.6-4.4-7.6-9V4.2Z"/><path class="ck" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6.2 10.1l2.6 2.6 5-5.5"/></svg>';
+  if (k === 'P') return '<svg class="sv S-P" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="currentColor" d="M10 10V3.8A6.2 6.2 0 1 1 3.8 10Z"/></svg>';
+  return '<svg class="sv S-M" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="2.6 1.9"/><path fill="currentColor" d="M10 10V3.8A6.2 6.2 0 0 1 13.64 15.02Z"/></svg>';
+}
+function strWord(k) { return STR[k].word + ' (' + Math.round(STR[k].p * 100) + '%)'; }
+function markIcon(hit) {
+  return hit ? '<svg class="mk" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7.5" style="fill:var(--hitF)"/><path d="M4.4 8.3l2.4 2.4 4.8-5.2" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    : '<svg class="mk" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7.5" style="fill:var(--missF)"/><path d="M5.2 5.2l5.6 5.6M10.8 5.2l-5.6 5.6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>';
+}
+function chip(l, opts = {}) {
+  const res = opts.res;
+  const lines = [GLABEL[l.g] + ': ' + l.name + (l.star != null ? ', ' + fs(l.star) + ' or better' : ''), strWord(l.str)];
+  if (res) {
+    const fl = res.dist ? res.dist[0][0] : l.star;
+    lines.push(res.hit ? 'Hit' + (res.rolled != null && !opts.noLand ? ': landed ' + fs(res.rolled) + (res.rolled > fl + 1e-9 ? ', above the floor' : ', on the floor') : '') : 'Missed' + (res.anyway ? ', but the free rolls gave it anyway' : ''));
+  }
+  const landed = res && res.hit && res.rolled != null && !opts.noLand;
+  const above = landed && res.rolled > (res.dist ? res.dist[0][0] : l.star) + 1e-9;
+  return '<span class="ln' + (res ? (res.hit ? ' hit' : ' miss') : '') + '"' + tipAttrs(lines, !opts.nofocus) + '>' +
+    (res ? '<span class="cm">' + markIcon(res.hit) + '</span>' : '') + strIcon(l.str) + icon(l.g, l.name, { inner: true }) +
+    (landed ? starRow(res.rolled, 'xs', false) + (above ? '<span class="upm" aria-hidden="true">▲</span>' : '') : l.star != null ? starRow(l.star, 'xs', false) : '') +
+    (res && !res.hit && res.anyway ? '<span class="luck" aria-hidden="true">🍀</span>' : '') + '</span>';
+}
+function baseChip(t) { return '<span class="ln base"' + tipAttrs(['Base star ' + fs(t.base) + ', real', 'it becomes Craftsmanship; the pull ladder can climb it']) + '>' + icon('base', '', { inner: true, emoji: '🏅' }) + starRow(t.base, 'xs', false) + '</span>'; }
+function noLeanChip() { return '<span class="ln"' + tipAttrs(['No leans', 'everything rolls free']) + '>' + icon(null, '', { inner: true, emoji: '🎲' }) + '</span>'; }
+function skItem(name, star, g, lean) { return '<span class="sk' + (lean ? ' lean' : '') + '"' + tipAttrs([name + ' ' + fs(star), GLABEL[g] + (lean ? ', from a lean on the ticket' : '')]) + '>' + icon(g, name, { inner: true }) + starRow(star, 'xs', false) + '</span>'; }
+function traitIcon(tr) { return icon(MARKS.includes(tr.name) ? 'mark' : 'body', tr.name, { lean: tr.lean }); }
+function upBadge(lines) { return '<span class="upb"' + tipAttrs(lines) + '>⤴</span>'; }
+function ticketStar(t, size = 'sm') {
+  return t.kind === 'material' ? starRow(t.base, size, ['Base star ' + fs(t.base), 'real: it becomes Craftsmanship'])
+    : starRow(t.star, size, ['Ticket star ' + fs(t.star), 'a label computed from the leans']);
+}
 function kindName(k) { return k === 'material' ? 'Material' : k === 'captive' ? 'Captive' : 'Stranger'; }
 
 // ---------- odds drawer ----------
-function distHTML(d) { return '<span class="dist">' + d.map(([s, p]) => '<span>' + fs(s) + ' ' + pc(p) + '</span>').join('') + '</span>'; }
+function sr0(s) { return starRow(s, 'xs', [fs(s)], false); }
+function distHTML(d) { return '<span class="dist">' + d.map(([s, p]) => '<span>' + starRow(s, 'xs', [fs(s) + ': ' + pc(p)], false) + pc(p) + '</span>').join('') + '</span>'; }
 function oddsHTML(t) {
   let rows = '';
   for (const l of t.leans) {
     const st = STR[l.str];
     let roll = '';
-    if (l.star != null) { const fl = t.kind === 'material' ? l.star : Math.max(l.star, SKILL_MIN[l.name] || 0); roll = 'Star from ' + fs(fl) + ' up: ' + distHTML(t.kind === 'material' ? curve(fl, t.cap) : curve(fl)); }
+    if (l.star != null) { const fl = t.kind === 'material' ? l.star : Math.max(l.star, SKILL_MIN[l.name] || 0); roll = '<span class="oname">From ' + sr0(fl) + ' up:</span> ' + distHTML(t.kind === 'material' ? curve(fl, t.cap) : curve(fl)); }
     else roll = l.g === 'type' ? 'Type leaning (cheap Type at the forge)' : l.g === 'mskill' ? 'Skill leaning (no star)' : 'Applies as is';
-    rows += '<tr><td>' + ICON[l.g] + ' ' + esc(GLABEL[l.g]) + ': ' + esc(l.name) + '</td><td><b>' + st.word + ' ' + Math.round(st.p * 100) + '%</b></td><td>' + roll + '</td></tr>';
+    rows += '<tr><td><span class="oname">' + icon(l.g, l.name, { nofocus: true }) + '<span>' + esc(l.name) + '<br><span class="muted">' + esc(GLABEL[l.g]) + '</span></span></span></td><td><span class="oname">' + strIcon(l.str) + '<b>' + st.word + ' ' + Math.round(st.p * 100) + '%</b></span></td><td>' + roll + '</td></tr>';
   }
   if (!rows) rows = '<tr><td colspan="3">No leans: everything rolls free.</td></tr>';
   let tail;
-  if (t.kind === 'material') tail = '<p style="margin-top:6px">Other found qualities (1-2 in all) roll from ' + distHTML(curve(1.5, t.cap)) + ' (cap ' + fs(t.cap) + '). Ladder from base ' + fs(t.base) + ', Craftsmanship ends at: ' + distHTML(ladderDist(t.base)) + '</p>';
+  if (t.kind === 'material') tail = '<p style="margin-top:6px">Other found qualities (1-2 in all) roll from ' + distHTML(curve(1.5, t.cap)) + ' (cap ' + sr0(t.cap) + '). Ladder from base ' + sr0(t.base) + ', Craftsmanship ends at: ' + distHTML(ladderDist(t.base)) + '</p>';
   else tail = '<p style="margin-top:6px">Starred slots 2: 5%, 3: 55%, 4: 37%, 5: 2.7%, 6: 0.3% (a battle slot inside, 50% of units). Each free slot rolls ' + distHTML(curve()) + '</p>';
   return '<details class="odds"><summary>Odds</summary><table class="otab"><tr><th>Lean</th><th>Applies</th><th>If it applies</th></tr>' + rows + '</table>' + tail + '</details>';
 }
@@ -596,18 +730,16 @@ function deal(n) {
   renderBoard();
 }
 function renderBoard() {
+  hideTip();
   $('boardSub').textContent = kindName(S.kind) + ' tickets · Tier ' + S.tier + ' (' + TIER_WEEK[S.tier] + ') · seed ' + S.seed;
   $('board').innerHTML = S.board.map((t, i) => {
     const sel = S.sel.has(i);
-    const head = t.kind === 'material'
-      ? '<div class="tstar">' + fs(t.base) + '<small>Base star, real (becomes Craftsmanship)</small></div>'
-      : '<div class="tstar">' + fs(t.star) + '<small>Ticket star, a label from the leans</small></div>';
-    const chips = t.leans.length ? '<div class="chips">' + (t.kind === 'material' ? '<span class="chip base"><span class="sw">Base</span><span class="st">' + fs(t.base) + '</span><span>Craftsmanship</span></span>' : '') + t.leans.map(l => chip(l)).join('') + '</div>'
-      : '<div class="chips">' + (t.kind === 'material' ? '<span class="chip base"><span class="sw">Base</span><span class="st">' + fs(t.base) + '</span><span>Craftsmanship</span></span>' : '') + '<span class="nolean">No leans: rolls fully free.</span></div>';
+    const head = '<div class="tkstar">' + ticketStar(t, 'md') + '</div>';
+    const chips = '<div class="chips">' + (t.kind === 'material' ? baseChip(t) : '') + (t.leans.length ? t.leans.map(l => chip(l)).join('') : noLeanChip()) + '</div>';
     return '<article class="tk' + (sel ? ' sel' : '') + '" data-i="' + i + '" tabindex="0" aria-label="Ticket ' + t.no + '">' +
       '<div class="top"><label class="pick"><input type="checkbox" data-i="' + i + '"' + (sel ? ' checked' : '') + '> #' + t.no + '</label><span class="price">' + t.price + ' g</span></div>' +
       head + chips +
-      '<p class="flavor"><span class="ft">Flavor</span>' + esc(t.flavor) + '</p>' +
+      '<p class="flavor">' + esc(t.flavor) + '</p>' +
       (t.pulls ? '<span class="pulled">Pulled ' + t.pulls + 'x in this mock</span>' : '') +
       oddsHTML(t) + '</article>';
   }).join('');
@@ -621,29 +753,30 @@ function toggleSel(i) { if (S.sel.has(i)) S.sel.delete(i); else S.sel.add(i); re
 
 // ---------- result screen ----------
 function compactChips(t, lr) {
-  if (!t.leans.length) return '<span class="nolean" style="color:var(--cmuted)">No leans</span>';
+  if (!t.leans.length) return noLeanChip();
   return t.leans.map((l, k) => chip(l, lr ? { res: lr[k] } : {})).join('');
 }
-function backHTML(t) {
-  return '<div class="face back"><div class="trow"><span class="tno">Ticket #' + t.no + '</span><span class="tlab">' + kindName(t.kind) + '</span></div>' +
-    '<div class="trow"><span class="tlab">Pulled from</span><span class="tstar2">' + ticketStarLabel(t) + '</span></div>' +
+function backHTML(t, inert) {
+  return '<div class="face back"' + (inert ? ' inert' : '') + '><div class="trow"><span class="tno">Ticket #' + t.no + '</span><span class="tlab">' + kindName(t.kind) + '</span></div>' +
+    '<div class="trow"><span class="tlab">Pulled from</span>' + ticketStar(t, 'md') + '</div>' +
     '<div class="chips">' + compactChips(t) + '</div><div class="tap">Tap to flip</div></div>';
 }
-function frontHTML(t, r) {
+function frontHTML(t, r, inert) {
   let got;
   if (r.kind === 'material') {
-    got = '<div class="gstar">' + fs(r.craft) + '<small>Craftsmanship' + (r.up ? ', climbed from ' + fs(r.base) + ': surprise upward' : ', stayed at base') + '</small></div>' +
+    const tip = ['Craftsmanship ' + fs(r.craft), r.up ? 'climbed from the base ' + fs(r.base) + ': surprise upward' : 'stayed at the base star'];
+    got = '<div class="gstar">' + (r.up ? starRow(r.base, 'sm', ['Base star ' + fs(r.base), 'where the ladder started']) + upBadge(['Surprise upward', 'the ladder climbed ' + fs(r.base) + ' → ' + fs(r.craft)]) : '') + starRow(r.craft, 'lg', tip) + '</div>' +
       '<div class="gname">' + esc(r.name) + '</div>' +
-      '<ul class="gsk">' + r.quals.map(q => '<li><b>' + fs(q.star) + '</b>' + esc(GLABEL[q.g] + ': ' + q.name) + (q.lean ? ' <span class="fl">lean</span>' : '') + '</li>').join('') + '</ul>' +
-      '<div class="gtr">Type leaning: ' + (r.typeLean.length ? esc(r.typeLean.join(', ')) : 'none') + ' · Skill leaning: ' + (r.skillLean.length ? esc(r.skillLean.join(', ')) : 'none') + '</div>';
+      '<div class="sks">' + r.quals.map(q => skItem(q.name, q.star, q.g, q.lean)).join('') + '</div>' +
+      ((r.typeLean.length || r.skillLean.length) ? '<div class="sks">' + r.typeLean.map(n => icon('type', n, { tip: [n, 'Type leaning, from a lean on the ticket'], lean: true })).join('') + r.skillLean.map(n => icon('mskill', n, { tip: [n, 'Skill leaning (no star), from a lean on the ticket'], lean: true })).join('') + '</div>' : '');
   } else {
-    const shown = r.skills.slice(0, 5);
-    got = '<div class="gstar">' + fs(r.star) + '<small>Unit star = best skill (display only)</small></div>' +
-      '<div class="gname">' + esc(r.name) + '</div><div class="gmeta">' + esc(r.race + ' · ' + r.gender) + '</div>' +
-      '<ul class="gsk">' + shown.map(s => '<li><b>' + fs(s.star) + '</b>' + (s.battle ? '⚔️ ' : '') + esc(s.name) + (s.lean ? ' <span class="fl">lean</span>' : '') + '</li>').join('') + (r.skills.length > 5 ? '<li class="gtr">+' + (r.skills.length - 5) + ' more</li>' : '') + '</ul>' +
-      '<div class="gtr">' + (r.traits.length ? 'Traits: ' + esc(r.traits.map(x => x.name).join(', ')) : 'No body traits') + '</div>';
+    const raceLean = r.lr.some(x => x.hit && x.l.g === 'race'), genLean = r.lr.some(x => x.hit && x.l.g === 'gender');
+    got = '<div class="gstar">' + starRow(r.star, 'lg', ['Unit star ' + fs(r.star), 'its best skill star, display only']) + '</div>' +
+      '<div class="gname">' + esc(r.name) + '</div>' +
+      '<div class="sks">' + r.skills.map(s => skItem(s.name, s.star, s.battle ? 'battle' : 'skill', s.lean)).join('') + '</div>' +
+      '<div class="sks">' + icon('race', r.race, { lean: raceLean }) + icon('gender', r.gender, { lean: genLean }) + r.traits.map(traitIcon).join('') + '</div>';
   }
-  return '<div class="face front"><div class="trow"><span class="tno">From ticket #' + t.no + '</span><span class="tlab">' + kindName(t.kind) + ' · ' + ticketStarLabel(t) + '</span></div>' +
+  return '<div class="face front"' + (inert ? ' inert' : '') + '><div class="trow"><span class="tno">From ticket #' + t.no + '</span><span class="fl"><span class="tlab">' + kindName(t.kind) + '</span>' + ticketStar(t, 'xs') + '</span></div>' +
     '<div class="tlab">Ticket promised</div><div class="chips">' + compactChips(t, r.lr) + '</div><div class="divl"></div><div class="tlab">You got</div>' + got + '</div>';
 }
 function clearTimers() { S.timers.forEach(clearTimeout); S.timers = []; }
@@ -656,7 +789,7 @@ function startPull(tickets, mode) {
   S.pull = { tickets, results, flipped: results.map(() => false), bestI, entry: null, mode };
   $('resH').textContent = 'Pull x' + tickets.length;
   $('resSub').textContent = kindName(tickets[0].kind) + ' · Tier ' + tickets[0].tier + (mode === 'fresh' ? ' · fresh tickets' : ' · from the board');
-  $('rgrid').innerHTML = tickets.map((t, i) => '<div class="rcard ' + rar(results[i].star) + '" data-i="' + i + '" tabindex="0" role="button" aria-label="Result for ticket ' + t.no + '"><div class="rin">' + backHTML(t) + frontHTML(t, results[i]) + '</div></div>').join('');
+  $('rgrid').innerHTML = tickets.map((t, i) => '<div class="rcard ' + rar(results[i].star) + '" data-i="' + i + '" tabindex="0" role="button" aria-label="Result for ticket ' + t.no + '"><div class="rin">' + backHTML(t, false) + frontHTML(t, results[i], true) + '</div></div>').join('');
   $('rsum').hidden = true; $('rsum').innerHTML = '';
   $('flipAll').disabled = false; $('skipAll').disabled = false;
   $('resOv').hidden = false; $('resOv').scrollTop = 0;
@@ -684,6 +817,8 @@ function flip(i) {
   const P = S.pull; if (!P || P.flipped[i]) return;
   P.flipped[i] = true;
   const c = card(i); c.classList.remove('charging'); c.classList.add('flipped');
+  c.querySelector('.front').inert = false; c.querySelector('.back').inert = true;
+  if (tipEl && c.contains(tipEl)) hideTip();
   if (i === P.bestI && P.results.length > 1) c.classList.add('best');
   if (!reduced()) { c.classList.add('landed'); }
   if (P.flipped.every(Boolean)) finishPull();
@@ -711,11 +846,13 @@ function finishPull() {
   const best = Math.max(...P.results.map(r => r.star));
   const isMat = P.tickets[0].kind === 'material';
   const ups = isMat ? P.results.filter(r => r.up).length : 0;
+  const what = isMat ? 'qualities and Craftsmanship' : 'skills';
+  const cnt = (n, k) => '<span class="cnt"' + tipAttrs([n + ' ' + what + ' at ' + fs(k) + (k < 5 ? ' or more' : '')]) + '>' + n + '<span aria-hidden="true">×</span>' + starRow(k, 'xs', false) + (k < 5 ? '<span aria-hidden="true">+</span>' : '') + '</span>';
   $('rsum').innerHTML = '<div class="sstrip">' +
-    '<div><span class="k">Best ' + (isMat ? 'Craftsmanship' : 'unit star') + '</span><span class="v">' + fs(best) + '</span></div>' +
-    '<div><span class="k">' + (isMat ? 'Stars 3+ / 4+ / 5 (qualities, Craftsmanship)' : 'Skills 3+ / 4+ / 5') + '</span><span class="v">' + sc.c3 + ' / ' + sc.c4 + ' / ' + sc.c5 + '</span></div>' +
-    '<div><span class="k">Leans hit / missed</span><span class="v">' + ls.hit + ' / ' + ls.miss + '</span></div>' +
-    (isMat ? '<div><span class="k">Surprise upward</span><span class="v">' + ups + ' of ' + P.results.length + '</span></div>' : '') +
+    '<div><span class="k">Best ' + (isMat ? 'Craftsmanship' : 'unit star') + '</span><span class="v">' + starRow(best, 'md', ['Best ' + (isMat ? 'Craftsmanship' : 'unit star') + ' ' + fs(best)]) + '</span></div>' +
+    '<div><span class="k">' + (isMat ? 'High stars (qualities, Craftsmanship)' : 'High skills') + '</span><span class="v">' + cnt(sc.c3, 3) + cnt(sc.c4, 4) + cnt(sc.c5, 5) + '</span></div>' +
+    '<div><span class="k">Leans</span><span class="v"><span class="cnt"' + tipAttrs([ls.hit + ' leans hit']) + '>' + markIcon(true) + ls.hit + '</span><span class="cnt"' + tipAttrs([ls.miss + ' leans missed']) + '>' + markIcon(false) + ls.miss + '</span></span></div>' +
+    (isMat ? '<div><span class="k">Surprise upward</span><span class="v">' + upBadge(['Surprise upward', ups + ' of ' + P.results.length + ' climbed above the base star']) + ups + ' of ' + P.results.length + '</span></div>' : '') +
     '<div><span class="k">Ratings so far (pulls)</span><span class="v" id="rsofar">' + ratingSoFar() + '</span></div></div>' +
     '<div class="rate"><span class="ratelbl">That felt:</span><button class="sbtn" data-rate="good" aria-pressed="false">Good</button><button class="sbtn" data-rate="meh" aria-pressed="false">Meh</button><button class="sbtn" data-rate="bad" aria-pressed="false">Bad</button></div>' +
     '<div class="actions"><button class="sbtn pri" id="keepAll">Keep all (log)</button><button class="sbtn" id="again">Pull again, same selection</button><button class="sbtn" id="back">Back to board</button></div>';
@@ -728,25 +865,26 @@ function closeRes() { clearTimers(); $('resOv').hidden = true; document.body.sty
 // ---------- careful reveal ----------
 function lrLine(x) {
   const l = x.l, st = STR[l.str];
-  return chip(l) + ' roll ' + Math.floor(x.roll * 100) + ' vs ' + Math.round(st.p * 100) + ': ' + (x.hit ? '<b class="hit">✓ HIT</b>' : '<b class="miss">✗ MISS</b>' + (x.anyway ? ' (the free rolls gave it anyway)' : ''));
+  return '<div class="fl">' + chip(l, { res: x, noLand: true }) + '<span class="roll"' + tipAttrs(['Strength roll ' + Math.floor(x.roll * 100) + ' against ' + Math.round(st.p * 100), 'under it, the lean applies'], false) + '>🎲 ' + Math.floor(x.roll * 100) + ' / ' + Math.round(st.p * 100) + '</span></div>';
 }
+function upMark(text) { return '<span class="up"' + tipAttrs(['Above the floor'], false) + '>▲ ' + text + '</span>'; }
 function buildFrames(t, r) {
   const f = [];
-  f.push('Ticket #' + t.no + ' · ' + ticketStarLabel(t) + ' · ' + t.leans.length + ' lean' + (t.leans.length === 1 ? '' : 's') + '. ' + (t.leans.length ? 'First, each lean rolls its strength.' : 'No leans: everything rolls free.'));
+  f.push('<div class="fl">Ticket #' + t.no + ticketStar(t, 'sm') + '<span>' + t.leans.length + ' lean' + (t.leans.length === 1 ? '' : 's') + '. ' + (t.leans.length ? 'First, each lean rolls its strength.' : 'No leans: everything rolls free.') + '</span></div>');
   r.lr.forEach(x => f.push(lrLine(x)));
   r.lr.filter(x => x.hit && x.rolled != null).forEach(x => {
     const fl = x.dist[0][0];
-    f.push('<b>' + esc(x.l.name) + '</b>: floor ' + fs(fl) + ', rolls from ' + distHTML(x.dist) + ' → lands <b>' + fs(x.rolled) + '</b> (' + pc(probOf(x.dist, x.rolled)) + ')' + (x.rolled > fl ? ' <span class="up">above the floor!</span>' : ''));
+    f.push('<div class="fl">' + icon(x.l.g, x.l.name) + ' floor ' + starRow(fl, 'sm') + ', rolls from</div>' + distHTML(x.dist) + '<div class="fl" style="margin-top:4px">→ lands ' + starRow(x.rolled, 'md', ['Landed ' + fs(x.rolled)]) + ' (' + pc(probOf(x.dist, x.rolled)) + ')' + (x.rolled > fl ? upMark('above the floor!') : '') + '</div>');
   });
   if (r.kind === 'material') {
-    f.push('Other found qualities: ' + (r.free.length ? r.free.map(q => esc(GLABEL[q.g] + ' ' + q.name) + ' ' + fs(q.star)).join(', ') : 'none (the leans filled them)') + '. Cap ' + fs(t.cap) + '.');
-    r.ladder.forEach(st => f.push('Ladder at <b>' + fs(st.s) + '</b>: stop ' + Math.round(st.stop * 100) + '%' + (st.s >= 5 ? ': the top.' : ', roll ' + Math.floor(st.roll * 100) + ' → ' + (st.stopped ? '<b>stops</b>' : '<span class="up">climbs to ' + fs(st.s + 0.5) + '!</span>')) +
-      '<div class="ladder">' + STEPS.concat([]).filter(s => s >= t.base).map(s => '<span' + (Math.abs(s - st.s) < 1e-9 ? ' class="on"' : '') + '>' + fs(s) + '</span>').join('') + '</div>'));
+    f.push('<div class="fl">Other found qualities' + (r.free.length ? ':' : ': none (the leans filled them)') + ' <span>cap</span>' + starRow(t.cap, 'xs', ['Quality cap ' + fs(t.cap)]) + '</div>' + (r.free.length ? '<div class="sks">' + r.free.map(q => skItem(q.name, q.star, q.g, false)).join('') + '</div>' : ''));
+    r.ladder.forEach(st => f.push('<div class="fl">Ladder at ' + starRow(st.s, 'sm') + ' stop ' + Math.round(st.stop * 100) + '%' + (st.s >= 5 ? ': the top.' : ', roll ' + Math.floor(st.roll * 100) + ' → ' + (st.stopped ? '<b>stops</b>' : '<span class="up">climbs to</span>' + starRow(st.s + 0.5, 'sm') + '<span class="up">!</span>')) + '</div>' +
+      '<div class="ladder">' + STEPS.concat([]).filter(s => s >= t.base).map(s => '<span' + (Math.abs(s - st.s) < 1e-9 ? ' class="on"' : '') + '>' + starRow(s, 'xs', [fs(s)], false) + '</span>').join('') + '</div>'));
   } else {
-    f.push(r.slots + ' starred slots' + (r.extended ? ' (extended for the leans)' : '') + (r.bCount ? ', one is the battle slot (' + r.bCount + ' battle skill' + (r.bCount > 1 ? 's' : '') + ')' : ', no battle slot') + '. Free rolls: ' + (r.free.length ? r.free.map(s => (s.battle ? '⚔️ ' : '') + esc(s.name) + ' ' + fs(s.star)).join(', ') : 'none') + '.');
-    f.push('Race ' + esc(r.race) + ', ' + esc(r.gender) + (r.traits.length ? ', traits ' + esc(r.traits.map(x => x.name).join(', ')) : ', no body traits') + '. Common skills Nature, Athletics, Mining at 1★.');
+    f.push(r.slots + ' starred slots' + (r.extended ? ' (extended for the leans)' : '') + (r.bCount ? ', one is the battle slot (' + r.bCount + ' battle skill' + (r.bCount > 1 ? 's' : '') + ')' : ', no battle slot') + '. Free rolls' + (r.free.length ? ':<div class="sks">' + r.free.map(s => skItem(s.name, s.star, s.battle ? 'battle' : 'skill', false)).join('') + '</div>' : ': none.'));
+    f.push('Who they are:<div class="sks">' + icon('race', r.race) + icon('gender', r.gender) + r.traits.map(tr => icon(MARKS.includes(tr.name) ? 'mark' : 'body', tr.name)).join('') + '</div>Common skills, always:<div class="sks">' + ['Nature', 'Athletics', 'Mining'].map(n => skItem(n, 1, 'common', false)).join('') + '</div>');
   }
-  f.push('<div class="rcard flipped ' + rar(r.star) + ' finalcard"><div class="rin">' + frontHTML(t, r) + '</div></div>');
+  f.push('<div class="rcard flipped ' + rar(r.star) + ' finalcard"><div class="rin">' + frontHTML(t, r, false) + '</div></div>');
   return f;
 }
 function openCareful(t) {
@@ -774,8 +912,8 @@ function carDone() {
   const C = S.car; clearTimers();
   $('carNext').disabled = true; $('carSkip').disabled = true; $('carAuto').disabled = true;
   C.entry = makeEntry([C.t], [C.r], 'careful');
-  const did = C.r.lr.map(x => '<li>' + esc(STR[x.l.str].word + ' ' + (x.l.star != null ? fs(x.l.star) + ' ' : '') + x.l.name) + ': ' + (x.hit ? 'hit' + (x.rolled != null ? ', landed ' + fs(x.rolled) + (x.rolled > x.dist[0][0] ? ' (above the floor)' : ' (on the floor)') : '') : 'missed' + (x.anyway ? ', but the free rolls gave it anyway' : '')) + '</li>').join('');
-  $('csum').innerHTML = '<div><span class="ratelbl">What each lean did</span><ul style="margin:4px 0 0;padding-left:18px">' + (did || '<li>No leans.</li>') + '</ul>' + (C.r.kind === 'material' ? '<p style="margin-top:4px">Ladder: ' + fs(C.r.base) + ' → ' + fs(C.r.craft) + (C.r.up ? ' (surprise upward)' : ' (stayed)') + '. The leans do not change on the ladder.</p>' : '') + '</div>' +
+  const did = C.r.lr.map(x => '<li>' + chip(x.l, { res: x }) + '</li>').join('');
+  $('csum').innerHTML = '<div><span class="ratelbl">What each lean did</span><ul class="didl">' + (did || '<li>' + noLeanChip() + '</li>') + '</ul>' + (C.r.kind === 'material' ? '<p class="fl" style="margin-top:8px">Ladder: ' + starRow(C.r.base, 'sm', ['Base star ' + fs(C.r.base)]) + '<span aria-hidden="true">→</span>' + starRow(C.r.craft, 'md', ['Craftsmanship ' + fs(C.r.craft)]) + (C.r.up ? upBadge(['Surprise upward']) : '<span>(stayed)</span>') + '<span>The leans do not change on the ladder.</span></p>' : '') + '</div>' +
     '<div class="rate"><span class="ratelbl">That felt:</span><button class="sbtn" data-rate="good" aria-pressed="false">Good</button><button class="sbtn" data-rate="meh" aria-pressed="false">Meh</button><button class="sbtn" data-rate="bad" aria-pressed="false">Bad</button></div>' +
     '<div class="actions"><button class="sbtn" id="carAgain">Careful reveal again</button><button class="sbtn pri" id="carBack">Back to board</button></div>';
   $('csum').hidden = false;
@@ -859,8 +997,8 @@ function sim100() {
   res.forEach(r => r.lr.forEach(x => { byStr[x.l.str][1]++; if (x.hit) byStr[x.l.str][0]++; }));
   const above = res.reduce((a, r) => a + r.lr.filter(x => x.hit && x.rolled != null && x.rolled > x.dist[0][0]).length, 0);
   const floorHits = res.reduce((a, r) => a + r.lr.filter(x => x.hit && x.rolled != null).length, 0);
-  let h = '<p class="muted">' + (one ? 'Ticket #' + one.no + ' pulled 100 times (' + ticketStarLabel(one) + ').' : '100 fresh ' + kindName(S.kind) + ' tickets at tier ' + S.tier + ', each pulled once.') + ' Not added to your log.</p><div class="simwrap">';
-  h += '<table class="simtab"><tr><th>' + (isMat ? 'Craftsmanship' : 'Unit star (best skill)') + '</th><th>Count</th>' + (one ? '' : '<th>' + (isMat ? 'Base star' : 'Ticket star') + '</th>') + '</tr>' + keys.filter(k => hist[k] || tHist[k]).map(k => '<tr><td>' + fs(k) + '</td><td class="n">' + (hist[k] || 0) + '</td>' + (one ? '' : '<td class="n">' + (tHist[k] || 0) + '</td>') + '</tr>').join('') + '</table>';
+  let h = '<p class="muted">' + (one ? 'Ticket #' + one.no + ' ' + ticketStar(one, 'xs') + ' pulled 100 times.' : '100 fresh ' + kindName(S.kind) + ' tickets at tier ' + S.tier + ', each pulled once.') + ' Not added to your log.</p><div class="simwrap">';
+  h += '<table class="simtab"><tr><th>' + (isMat ? 'Craftsmanship' : 'Unit star (best skill)') + '</th><th>Count</th>' + (one ? '' : '<th>' + (isMat ? 'Base star' : 'Ticket star') + '</th>') + '</tr>' + keys.filter(k => hist[k] || tHist[k]).map(k => '<tr><td>' + starRow(k, 'sm', [fs(k)], false) + '</td><td class="n">' + (hist[k] || 0) + '</td>' + (one ? '' : '<td class="n">' + (tHist[k] || 0) + '</td>') + '</tr>').join('') + '</table>';
   h += '<table class="simtab"><tr><th>Measure</th><th>Value</th></tr>';
   if (isMat) { const ups = res.filter(r => r.up).length; h += '<tr><td>Surprise upward</td><td class="n">' + ups + '%</td></tr><tr><td>Mean climb</td><td class="n">' + (res.reduce((a, r) => a + r.craft - r.base, 0) / N).toFixed(2) + '★</td></tr>'; }
   else { const c = k => res.filter(r => r.star >= k).length; h += '<tr><td>Best skill 3★+</td><td class="n">' + c(3) + '%</td></tr><tr><td>Best skill 4★+</td><td class="n">' + c(4) + '%</td></tr><tr><td>Best skill 5★</td><td class="n">' + c(5) + '%</td></tr><tr><td>Mean starred skills</td><td class="n">' + (res.reduce((a, r) => a + r.skills.length, 0) / N).toFixed(2) + '</td></tr>'; }
@@ -924,7 +1062,67 @@ $('csum').addEventListener('click', e => {
   if (e.target.id === 'carAgain') openCareful(C.t);
   else if (e.target.id === 'carBack') closeCar();
 });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (!$('resOv').hidden) closeRes(); else if (!$('carOv').hidden) closeCar(); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { hideTip(); if (!$('keyOv').hidden) closeKey(); else if (!$('resOv').hidden) closeRes(); else if (!$('carOv').hidden) closeCar(); } });
+
+// ---------- tooltips: instant on hover and keyboard focus; long-press on touch (a tap shows it where a tap does nothing else) ----------
+const tip = document.createElement('div'); tip.id = 'tip'; tip.setAttribute('role', 'tooltip'); tip.hidden = true; document.body.appendChild(tip);
+let tipEl = null, tipTimer = null, lpTimer = null, lpFired = false, lastTouch = 0;
+function showTip(el, autoHide) {
+  tipEl = el; clearTimeout(tipTimer);
+  const lines = (el.dataset.tip || '').split('\n');
+  tip.innerHTML = '<b>' + esc(lines[0]) + '</b>' + lines.slice(1).map(x => '<br>' + esc(x)).join('');
+  tip.style.left = '0px'; tip.style.top = '0px'; tip.hidden = false;
+  const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+  const x = Math.max(8, Math.min(window.innerWidth - w - 8, r.left + r.width / 2 - w / 2));
+  let y = r.top - h - 8; if (y < 8) y = r.bottom + 8;
+  tip.style.left = Math.round(x) + 'px'; tip.style.top = Math.round(y) + 'px';
+  if (autoHide) tipTimer = setTimeout(hideTip, 3000);
+}
+function hideTip() { tipEl = null; tip.hidden = true; clearTimeout(tipTimer); }
+function tipOf(t) { return t && t.closest ? t.closest('[data-tip]') : null; }
+document.addEventListener('mouseover', e => { if (Date.now() - lastTouch < 900) return; const el = tipOf(e.target); if (el === tipEl) return; if (el) showTip(el); else hideTip(); });
+document.documentElement.addEventListener('mouseleave', () => { if (Date.now() - lastTouch >= 900) hideTip(); });
+document.addEventListener('focusin', e => { const el = tipOf(e.target); if (el && el === e.target) showTip(el, Date.now() - lastTouch < 900); });
+document.addEventListener('focusout', e => { if (tipEl && tipEl === e.target && Date.now() - lastTouch >= 900) hideTip(); });
+document.addEventListener('scroll', () => { if (tipEl) { if (tipEl.isConnected) showTip(tipEl); else hideTip(); } }, true);
+window.addEventListener('resize', hideTip);
+document.addEventListener('pointerdown', e => {
+  if (e.pointerType !== 'touch') return;
+  lastTouch = Date.now(); lpFired = false; clearTimeout(lpTimer);
+  const el = tipOf(e.target); if (!el) { hideTip(); return; }
+  lpTimer = setTimeout(() => { lpFired = true; showTip(el, true); }, 420);
+});
+['pointerup', 'pointercancel'].forEach(ev => document.addEventListener(ev, () => clearTimeout(lpTimer)));
+document.addEventListener('click', e => {
+  if (Date.now() - lastTouch > 1200) return;
+  const el = tipOf(e.target); if (!el) return;
+  if (lpFired) { lpFired = false; e.preventDefault(); e.stopPropagation(); return; }
+  if (!el.closest('.tk') && !el.closest('.rcard:not(.flipped)')) showTip(el, true);
+}, true);
+document.addEventListener('contextmenu', e => { if (tipOf(e.target)) e.preventDefault(); });
+
+// ---------- icon key ----------
+let keyReturn = null;
+function renderKey() {
+  const it = (vis, name) => '<div class="kitem">' + vis + '<span>' + esc(name) + '</span></div>';
+  const tiles = (g, names) => names.map(n => it(icon(g, n, { inner: true }), n)).join('');
+  const sec = (h, body) => '<section><h3>' + esc(h) + '</h3><div class="kgrid">' + body + '</div></section>';
+  let h = sec('How sure a lean is', ['G', 'P', 'M'].map(k => it(strIcon(k), strWord(k))).join(''));
+  h += sec('Stars (colour and size by tier; a half star is half filled)', [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5].map(s => it(starRow(s, 'sm', false), fs(s))).join(''));
+  h += sec('Tile border and shape = group', it(icon('skill', 'Doctoring', { inner: true }), 'Skill: blue circle') + it(icon('battle', 'Two-handed', { inner: true }), 'Battle skill: red circle') + it(icon('body', 'Strong', { inner: true }), 'Trait (race, gender, body, mark): rose rounded square') + it(icon('element', 'Fire', { inner: true }), 'Found quality (Element, Style, Attribute): teal square') + it(icon('type', 'Tool', { inner: true }), 'Material Type: brass dashed square') + it(icon('base', '', { inner: true, emoji: '🏅' }), 'Base star, becomes Craftsmanship: gold double ring'));
+  h += sec('Marks', it('<span class="ln hit" aria-hidden="true"><span class="cm">' + markIcon(true) + '</span>' + strIcon('G') + icon('skill', 'Doctoring', { inner: true }) + starRow(3, 'xs', false) + '</span>', 'Lean hit (tick in the corner)') + it('<span class="ln miss" aria-hidden="true"><span class="cm">' + markIcon(false) + '</span>' + strIcon('P') + icon('skill', 'Cooking', { inner: true }) + '</span>', 'Lean missed (struck through)') + it('<span class="luck" aria-hidden="true">🍀</span>', 'Missed, but the free rolls gave it anyway') + it(starRow(4, 'xs', false) + '<span class="upm">▲</span>', 'After a hit: where the stars landed; ▲ above the lean\'s floor') + it(icon('skill', 'Smithing', { inner: true, lean: true }), 'Gold dot: came from a lean') + it(icon(null, '', { inner: true, emoji: '🎲' }), 'No leans: rolls fully free') + it('<span class="upb" aria-hidden="true">⤴</span>', 'A Material climbed above its base star'));
+  h += sec('Skills', tiles('skill', WORK.map(s => s.name)));
+  h += sec('Battle skills', tiles('battle', BATTLE.map(s => s.name)));
+  h += sec('Common skills and Material skill leanings', tiles('mskill', ['Nature', 'Athletics', 'Mining', 'Combat', 'Magic']));
+  h += sec('Race', tiles('race', RACES.map(r => r[0]))) + sec('Gender', tiles('gender', GENDERS)) + sec('Body traits', tiles('body', BODY.flat())) + sec('Body marks', tiles('mark', MARKS));
+  h += sec('Material Type', tiles('type', TYPES)) + sec('Element', tiles('element', ELEMENTS)) + sec('Style', tiles('style', STYLES)) + sec('Attribute', tiles('attr', ATTRS));
+  $('keyBody').innerHTML = h;
+}
+function openKey() { hideTip(); keyReturn = document.activeElement; $('keyOv').hidden = false; $('keyOv').scrollTop = 0; document.body.style.overflow = 'hidden'; $('keyClose').focus(); }
+function closeKey() { $('keyOv').hidden = true; if ($('resOv').hidden && $('carOv').hidden) document.body.style.overflow = ''; if (keyReturn && keyReturn.focus) keyReturn.focus(); }
+document.addEventListener('click', e => { if (e.target.closest && e.target.closest('.keyBtn')) openKey(); });
+$('keyClose').addEventListener('click', closeKey);
+$('keyOv').addEventListener('click', e => { if (e.target === $('keyOv')) closeKey(); });
 $('copyLog').addEventListener('click', () => {
   const txt = logText(); const box = $('copyBox'); box.value = txt; box.hidden = false; box.select();
   const done = ok => { $('copyLog').textContent = ok ? 'Copied' : 'Select and copy below'; setTimeout(() => { $('copyLog').textContent = 'Copy log'; }, 1800); };
@@ -937,6 +1135,7 @@ try { const saved = JSON.parse(lsGet('e0127-log') || '[]'); if (Array.isArray(sa
 S.theme = lsGet('e0127-theme') || 'auto'; if (!['auto', 'light', 'dark'].includes(S.theme)) S.theme = 'auto'; applyTheme();
 applySeed(20261108);
 $('tierLbl').textContent = 'Tier 1 · ' + TIER_WEEK[1];
+renderKey();
 deal(5);
 renderLog();
 </script>

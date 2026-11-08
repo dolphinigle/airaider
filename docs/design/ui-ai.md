@@ -85,7 +85,7 @@ No Relics or Training screen: relics live in Stock and in slots; training buildi
 - **Parallel calls:** at most 2 Sonnet calls at once (D-0211, D-0323); at most 3 Haiku calls and 4 `claude` processes in all (v4's queues, carried over by D-0322).
 
 ## Principle: AI text is flavor, facts are data (D-0467)
-Anything a player needs to decide (what a ticket leans toward and how strongly, what a quest asks, what an item does) is shown by the engine as data: chips, labels, numbers. The AI text accompanies the data as flavor and never carries a fact the data lacks; players dislike having to infer from AI text. The engine rolls the facts first, the AI is given them and may name them, and the text is checked only for not contradicting them. Screens that show only prose are defects to fix.
+Anything a player needs to decide (what a ticket leans toward and how strongly, what a quest asks, what an item does) is shown by the engine as data: chips, labels, numbers. The AI text accompanies the data as flavor and never carries a fact the data lacks; players dislike having to infer from AI text. The engine rolls the facts first, the AI is given them and may name them, and the text is checked only for not contradicting them. Screens that show only prose are defects to fix. Facts are icons first: skills, traits and strengths are icons with the name on hover, stars are coloured star rows; words only in detail views (designer, E-0127).
 
 ## The AI calls
 

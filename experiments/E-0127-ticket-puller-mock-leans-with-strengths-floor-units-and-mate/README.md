@@ -31,6 +31,15 @@ Engine check (node, 20,000 fresh tickets per tier, seed 7): a Guaranteed 4★ fl
 
 Pending. The designer's rated log (Copy log) is the result; paste it here with the designer's comments.
 
+**Designer feedback 2026-11-08 (first play), verbatim:** "need: for the traits, IMAGES (icons) instead of texts. texts bad. same for skills, IMAGES (icons) better that i can hover. for the star, "4star) is not very exciting? give it color, make it four adjacent stars or something? same for the "probably" things, should be icons. text bad. skip the word FLAVOR."
+
+What changed in the mock (numbers and behaviour unchanged; the engine block is byte-identical):
+- Skills, traits, race, gender, Material Types and found qualities (Element, Style, Attribute) are emoji icons in tiles (88 distinct icons, one per name). The border colour and shape show the group: skill = blue circle, battle skill = red circle, trait = rose rounded square, found quality = teal square, Material Type = brass dashed square, base star = gold double ring. No lean name shows as visible text; the name (and group, strength, star) is in an instant styled tooltip on hover, on keyboard focus and on long-press, and in aria-label. An "Icon key" button (board, result screen, careful reveal) lists every icon with its name.
+- Stars are rows of star shapes, one per whole star plus a half-filled star for a half, coloured and sized by tier (1-1½ bronze, 2-2½ green, 3-3½ blue, 4-4½ purple, 5 gold with a pulsing shine that stops under reduced motion). This applies everywhere: ticket star, lean stars, base star, unit star and Craftsmanship, skill stars, odds distributions, ladder, summary, Pull 100 table. The number shows only in the tooltip. Rarity glow stays.
+- Strengths are badges that read without colour: Guaranteed = solid shield with a check, Probably = three-quarter pie in a ring, Maybe = two-fifths pie in a dashed ring. The word and percentage are on hover. After the reveal a hit chip has a tick badge in its corner and shows where the stars landed (▲ when above the floor); a missed chip has a cross badge and is struck through; 🍀 marks a miss that the free rolls gave anyway.
+- The "Flavor" label is gone; the italic line stays, unlabelled. The odds drawer and careful reveal (detail views) keep names as text next to the icons; the log keeps words.
+- Checked headless (Chrome) at 1280 px light and 420 px dark/light, Stranger and Material, with a x10 pull, a careful reveal, the key and Pull 100: no page errors, no horizontal scroll; tooltips show on hover and focus.
+
 ## Verdict
 
 Pending (the designer plays it).
