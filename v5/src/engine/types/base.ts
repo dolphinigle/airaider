@@ -93,6 +93,9 @@ export interface BaseState {
   output: Record<string, number>;
   /** D-0453: last week's goods made per building (building → good → units), set by runHomeWork: the boosts' payback reads it. */
   made: Record<string, Record<string, number>>;
+  /** D-0453: the same units before the boosts (what last week's WP made alone, as an unboosted building splits them), set by
+   * runHomeWork: boostView rebases a boost's gain on it, so a copy bought since last week counts (absent in an older save: made over the factor now). */
+  madePlain: Record<string, Record<string, number>>;
   /** D-0453: per building and good made last week, the most extra units more output could have made (0: its make-until target or
    * short inputs, not WP, stopped it; absent: unbounded), set by runHomeWork: boostView caps a boost's gain there. */
   madeMore: Record<string, Record<string, number>>;

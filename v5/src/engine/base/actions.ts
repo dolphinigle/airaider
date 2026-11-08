@@ -78,8 +78,8 @@ export interface BoostView {
   factor: number;          // its output factor now (tree.ts boostFactor)
   next: number;            // ... after one more copy
   cost: Cost;              // the next copy: gold only (prestige 0, no goods)
-  made: number;            // units of the good this building made last week
-  nextMade: number;        // ... had it run with one more copy (last week's WP)
+  made: number;            // units of the good last week's WP make here at the copies now (last week's making if none bought since)
+  nextMade: number;        // ... with one more copy
   gainGold: number;        // the extra units a week at the good's own work (its inputs are spent again), in gold (P.base.wpToGold)
   payback: number | null;  // weeks the next copy takes to pay back at last week's production (null: none made, or no more could be)
   capped: boolean;         // last week's make-until target or short inputs, not WP, bound the gain (nextMade capped there)
@@ -99,9 +99,10 @@ export function boostView(s: GameState): BoostView[] {
     all.forEach((good, k) => {
       if (!open.has(good)) return;
       const copies = b.boosts?.[good] ?? 0, cost = boostCost(good, copies), factor = boostFactor(copies), next = boostFactor(copies + 1);
-      // last week's WP on the good, made again at the next factor, capped where the target or inputs (not WP) bound it
-      const made = s.base.made?.[name]?.[good] ?? 0, cap = s.base.madeMore?.[name]?.[good] ?? Infinity;
-      const nextMade = made + Math.min((made * next) / factor - made, cap), capped = made > 0 && cap < (made * next) / factor - made - 1e-9;
+      // last week's WP on the good (its units before the boosts), made again at the copies now and with one more, both capped
+      // where last week's target or inputs (not WP) bound it; a copy bought since last week counts at its factor
+      const last = s.base.made?.[name]?.[good] ?? 0, plain = s.base.madePlain?.[name]?.[good] ?? last / factor, top = last + (s.base.madeMore?.[name]?.[good] ?? Infinity);
+      const made = Math.min(plain * factor, top), nextMade = Math.min(plain * next, top), capped = plain > 0 && plain * next > top + 1e-9;
       const gainGold = (nextMade - made) * unitWork(good) * P.base.wpToGold;
       const blocked = !libraryOpen(s) ? 'build the Library first' : cost.gold > s.gold ? `short of gold (${cost.gold} g, have ${s.gold})` : null;
       out.push({

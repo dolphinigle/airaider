@@ -85,6 +85,43 @@ describe('D-0453: the per-good output boosts', () => {
     expect(made(s)['Work Yard']!.water!).toBeCloseTo(water);
   });
 
+  it('leave the other ticked goods\' output as it was: the WP split as unboosted, then the boosted good grows by its factor', () => {
+    const s = base(), wy = s.base.buildings['Work Yard']!;
+    run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
+    wy.ticks = ['wood', 'water'];
+    s.stock.wood = 5; s.stock.water = 5; // equal stock: lowest first alternates between them
+    const plain = made(s)['Work Yard']!;
+    expect(plain.wood! > 0 && plain.water! > 0).toBe(true);
+    for (const k of [1, 3, 10]) {
+      wy.boosts = { wood: k };
+      const m = made(s)['Work Yard']!;
+      expect(m.water).toBeCloseTo(plain.water!);
+      expect(m.wood).toBeCloseTo(plain.wood! * boostFactor(k));
+    }
+    wy.targets = { wood: 5 + plain.wood! * 1.1 }; // the target caps the boosted good; its spare WP stay put, water as before
+    wy.boosts = { wood: 3 };
+    const t = made(s)['Work Yard']!;
+    expect(t.wood).toBeCloseTo(plain.wood! * 1.1);
+    expect(t.water).toBeCloseTo(plain.water!);
+  });
+
+  it('rebases the preview on last week\'s WP: a copy bought since last week counts at its factor', () => {
+    const s = base(), wy = s.base.buildings['Work Yard']!;
+    wy.ticks = ['wood'];
+    runHomeWork(s, [], []);
+    const units = s.base.made['Work Yard']!.wood!; // last week's WP, unboosted
+    run(s, { t: 'boost', building: 'Work Yard', good: 'wood' });
+    const v = boostView(s).find(x => x.good === 'wood')!;
+    const gain = units * (boostFactor(2) - boostFactor(1)) * 1 * P.base.wpToGold; // wood's own work is 1 WP a unit
+    expect(v.made).toBeCloseTo(units * boostFactor(1), 1);
+    expect(v.nextMade).toBeCloseTo(units * boostFactor(2), 1);
+    expect(v.payback).toBeCloseTo(boostCost('wood', 1).gold / gain, 0);
+    const t = JSON.parse(JSON.stringify(s)) as GameState; // the week then makes what the preview said
+    runHomeWork(t, [], []);
+    expect(t.base.made['Work Yard']!.wood).toBeCloseTo(units * boostFactor(1));
+    expect(boostView(t).find(x => x.good === 'wood')!.payback).toBeCloseTo(v.payback!, 0);
+  });
+
   it('a made good\'s boost draws its recipe\'s inputs per unit as before (more units, the same inputs each)', () => {
     const s = base();
     run(s, { t: 'research', building: 'Workshop' });
