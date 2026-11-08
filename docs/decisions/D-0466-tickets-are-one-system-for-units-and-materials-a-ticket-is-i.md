@@ -30,6 +30,10 @@ Designer, verbatim (2026-11-08, in order):
 
 > so likely pull ladder keep for materials but not for units?
 
+> both are up to u and balancer.
+
+The designer left the two open questions (a second starred lean as a full floor; whether the Material ladder climbs only the inherent star) to Claude and the balancer. Claude's decision: a second starred lean is a full floor, and the Material ladder climbs only the inherent star (the leans stay).
+
 Claude's reading (PROPOSED; numbers are placeholders for the balancer, D-0321):
 
 1. **A ticket is its leans, shown as data** (D-0467: the AI text is flavor, never the source of a fact). One generator rolls a ticket's leans first; each shows as a chip beside the text with its group, name, star if it has one, and a **strength**. The AI is given the leans as facts and writes flavor around them. A lean is (group, name, optional star, strength). The groups are the same for both kinds, with the same principles: **Skill** (with a star), **Trait** (any non-skill: a trait, gender, race and, for a Material, a Type; Type is a trait), and for a Material also the **found qualities** (Element, Style, Attribute, with stars).
@@ -56,6 +60,4 @@ Claude's reading (PROPOSED; numbers are placeholders for the balancer, D-0321):
 
 ## Not decided (open holes)
 
-- Whether the Material ladder climbs only the inherent star (Claude's lean) or also lifts a lean.
-- Whether a second starred lean is a full floor (Claude's lean: yes) or softer.
 - The strength percentages, the star formula's extras, the lean budget by tier and a Material's budget from its star (the balancer).
