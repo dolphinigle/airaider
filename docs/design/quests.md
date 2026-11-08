@@ -65,7 +65,7 @@ The card shows, before the pick (D-0305, D-0310):
 - **A merc at 0 HP is out of the fight and takes 1 injury;** it comes back with 1 HP in the next fight. No Death's Door (D-0305).
 - **At most 3 injuries; the 4th kills** (D-0305). The injury count always shows. Injury traits: [mercs.md](mercs.md).
 - **After each fight in a run, every merc in the squad heals a fixed share of max HP** (sketch 15%; the downed from their 1 HP); injuries stay (D-0324). The autobattler stays light on healing (D-0293).
-- **HP heals fully when the squad comes home; injuries stay until treated** (D-0305, D-0450).
+- **HP heals fully when the squad comes home; injuries stay until treated** (D-0305, D-0450). **Medicine shortage** (D-0451, accepted, not built): from week 1, if every Medicine good is out of stock when the squad comes home, the wounded do not heal that week and carry their HP into the next quest; the Week plan and the home report say "no medicine: the wounded stay wounded", and the squad picker and the shown odds read the carried HP ([mercs.md](mercs.md) "Injuries and death").
 - **The Infirmary's Patient Job heals injuries:** an injured merc in a Patient slot (max 2) has one injury treated at a time, the worst first; each injury needs work points from the Doctor's output, more for a higher-level merc (D-0305). The curve is the balancer's. Detail: [base.md](base.md).
 
 ## Tickets: Unknowns
@@ -185,7 +185,7 @@ None.
 13. Retreat keeps every drop on passed nodes plus a share of the gold for each fight cleared (D-0289, D-0305, D-0308).
 14. A merc at 0 HP leaves the fight, gains 1 injury, and starts the next fight at 1 HP (D-0305).
 15. A merc's 4th injury kills it (D-0305).
-16. After a quest every merc has full HP and keeps its injuries (D-0305, D-0450).
+16. After a quest every merc has full HP and keeps its injuries (D-0305, D-0450), unless every Medicine good is out of stock: then the wounded keep their HP into next week (D-0451, accepted, not built).
 16a. After each won fight in a run, every merc in the squad regains 15% of max HP (sketch), capped at max; injuries are unchanged (D-0324).
 17. Only a merc in the Infirmary's Patient Job (max 2) loses injuries, one at a time, the worst first, at a WP cost rising with its level (D-0305).
 18. Recruits, captives and materials are all tickets with a kind, star, level and text; the player-facing text never says "ticket" (D-0304).

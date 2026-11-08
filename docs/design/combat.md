@@ -211,7 +211,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 ## HP, injuries, death, Retreat
 
 - **Merc HP comes from merc level and CON** (sketch: +20% a level) (D-0297, D-0298).
-- **HP carries over between a quest's fights,** and heals fully when the squad comes home (D-0293, D-0305, D-0450). **After each fight every merc in the squad heals a fixed share of max HP** (sketch 15%), so the front merc is not ground down fight after fight; the autobattler itself stays light on healing (D-0324).
+- **HP carries over between a quest's fights,** and heals fully when the squad comes home (D-0293, D-0305, D-0450), except in a Medicine shortage: if every Medicine good is out of stock then, the wounded keep their HP into next week ("no medicine: the wounded stay wounded"), and the next fight's start HP and the shown odds read the carried HP (D-0451, accepted, not built; [mercs.md](mercs.md) "Injuries and death"). **After each fight every merc in the squad heals a fixed share of max HP** (sketch 15%), so the front merc is not ground down fight after fight; the autobattler itself stays light on healing (D-0324).
 - **0 HP: out of the fight and 1 injury.** The merc returns with 1 HP in the next fight, plus the heal after the fight (D-0324). No Death's Door (D-0305).
 - **The 4th injury kills** (D-0305, D-0308). Injury traits and their treatment: [mercs.md](mercs.md), [base.md](base.md).
 - **A wipe ends the quest** (D-0305).
