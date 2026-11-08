@@ -3,12 +3,13 @@
 
 import { useCallback, useEffect, useRef, useState, type Dispatch, type SetStateAction } from 'react';
 import type { GameEvent, GameState } from '../engine/types';
-import { findView, previewWeek, rationView, stockView, topBar } from '../engine/index';
+import { findView, previewWeek, rationView, stockView, topBar, unitStar, type FindView } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { SoundControl } from './sound';
 import { KIND_ICON, goodIcon, r1 } from './look';
-import { GoodsTable, signed } from './screens/parts';
+import { GoodsTable, MaterialCard, RelicCard, signed } from './screens/parts';
+import { LeanChips, TicketLine, UnitIcons } from './icons';
 import { Stars } from './ui';
 import { AiLog } from './ai-log';
 
@@ -216,6 +217,22 @@ export type Find = Extract<GameEvent, { t: 'find' }>;
  * thing as it stands now (findView: its name and line, which the AI may still be writing, and where it waits). In the page flow,
  * above the screen, so it never covers a button. The text UI prints the same events.
  */
+/** A find drawn from itself (X2 review, D-0473: icons and star rows, not the text UI's lines): a ticket, a met or kept unit, a Material, a relic. */
+function FindThing({ s, v }: { s: GameState; v: FindView }) {
+  if (v.ticket) return <><TicketLine t={v.ticket} kindIcon={KIND_ICON[v.ticket.kind] ?? '❔'} /><p className="note small">Lv {v.ticket.level}</p></>;
+  if (v.unit) return (
+    <>
+      <span className="row"><b>{v.unit.name}</b> <Stars n={unitStar(v.unit)} /></span>
+      <UnitIcons m={v.unit} />
+      <span className="row"><span className="note small">Ticket leans:</span><LeanChips leans={v.unit.leans ?? []} /></span>
+      {v.unit.backstory && <p className="note flav">{v.unit.backstory}</p>}
+    </>
+  );
+  if (v.material) return <MaterialCard g={v.material} />;
+  if (v.relic) return <RelicCard r={v.relic} s={s} />;
+  return <><b>{v.name}</b>{v.lines.map((l, k) => <p key={k} className="note">{l}</p>)}</>;
+}
+
 export function FindBanner({ s, finds, onClose }: { s: GameState; finds: Find[]; onClose: (i: number) => void }) {
   if (!finds.length) return null;
   return (
@@ -228,8 +245,7 @@ export function FindBanner({ s, finds, onClose }: { s: GameState; finds: Find[];
             <div className="find-body">
               <div className="find-head">{f.headline} <Stars n={f.star} /></div>
               {v ? <>
-                <b>{v.name}</b>
-                {v.lines.map((l, k) => <p key={k} className="note">{l}</p>)}
+                <FindThing s={s} v={v} />
                 <p className="find-where">{v.where}</p>
               </> : <p className="note">{f.detail}</p>}
             </div>

@@ -55,12 +55,17 @@ function cardOf(s: GameState, e: RevealEvent): PullCard {
   }
   const m = findUnit(s, e.ref);
   if (!m) return { ...base, promised: e.leans.map(l => ({ ...l, hit: false })), name: '', got: 1, found: false };
+  return { ...base, promised: m.leans ?? [], name: m.name, got: unitStar(m), ...unitIcons(m), found: true };
+}
+
+/** A unit's starred skills (best first, the common 1★ ones left out) and who they are (race, gender, body, marks), each marked when a lean gave it. */
+export function unitIcons(m: Merc): { skills: PullSkill[]; traits: PullTrait[] } {
   const leaned = (k: string): boolean => (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k);
   const traitLean = (kind: string, name: string): boolean => (m.leans ?? []).some(l => l.hit && l.group === 'Trait' && l.kind === kind && l.name === name);
   const skills = ALL_SKILLS.filter(k => (m.skills[k]?.star ?? 0) > 1).map(k => ({ name: k, star: m.skills[k]!.star, battle: isBattleSkill(k), lean: leaned(k), icon: skillGlyph(k) }))
     .sort((a, b) => b.star - a.star || Number(b.battle) - Number(a.battle));
   const traits = m.traits.filter(t => ['race', 'gender', 'body', 'mark'].includes(t.kind)).map(t => ({ kind: t.kind, name: t.name, lean: traitLean(t.kind, t.name), icon: traitGlyph(t.kind, t.name) }));
-  return { ...base, promised: m.leans ?? [], name: m.name, got: unitStar(m), skills, traits, found: true };
+  return { skills, traits };
 }
 
 /** The summary strip: the best star, the high stars (skills; a Material's qualities and its star), leans hit and missed, ladder climbs. */
@@ -175,5 +180,15 @@ export function revealSteps(c: PullCard): RevealStep[] {
 
 /** A single reveal in words (the CLI): its careful steps. */
 export const revealText = (c: PullCard): string[] => ['=== REVEAL ===', ...revealSteps(c).map(x => x.text)];
-/** The result for one step's reveals in words: a careful reveal for one, the result screen for several; none: nothing. */
-export const pullOrRevealText = (cards: readonly PullCard[]): string[] => (cards.length > 1 ? pullText(cards) : cards.length ? revealText(cards[0]!) : []);
+/**
+ * Where the Strangers just met wait (both UIs, after any pull with a unit card; X2 review: the Market shows no met Strangers):
+ * on Unknowns, and on the Reward too when the pull was made there. Null when no card is a unit.
+ */
+export const pullMetNote = (cards: readonly PullCard[], screen: string): string | null =>
+  cards.some(c => c.kind !== 'material') ? `The Strangers you met wait on Unknowns${screen === 'reward' ? ' and here on the Reward' : ''}: hire, keep in a pen, or let go.` : null;
+/** The result for one step's reveals in words: a careful reveal for one, the result screen for several, then where the met Strangers wait; none: nothing. */
+export function pullOrRevealText(cards: readonly PullCard[], screen = ''): string[] {
+  if (!cards.length) return [];
+  const note = pullMetNote(cards, screen);
+  return [...(cards.length > 1 ? pullText(cards) : revealText(cards[0]!)), ...(note ? [note] : [])];
+}

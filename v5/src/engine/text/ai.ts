@@ -39,7 +39,7 @@ export const aiRequests = (s: GameState): AiRequest[] => s.ai.requests;
 
 // ------------------------------------------------------------ words for the model (no numbers, no engine symbols)
 
-/** a ticket line's own words: "Stranger ★★ (recruit): a scarred deserter" → "a scarred deserter" */
+/** a ticket line's own words: "Stranger (recruit) ★★: a drifter" → "a drifter" */
 const foundWords = (text: string): string => {
   const i = text.indexOf(': ');
   return (i >= 0 ? text.slice(i + 2) : text).replace(/[★½\d]/g, '').replace(/\s+/g, ' ').trim();

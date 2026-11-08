@@ -11,7 +11,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { GameEvent, GameState } from '../engine/types';
 import type { PullCard, RevealStep } from '../engine/index';
-import { BASE_GLYPH, leanIcon, leanShape, leanTip, pullCards, pullKindName, pullOrder, pullRarity, pullSummary, revealSteps } from '../engine/index';
+import { BASE_GLYPH, leanIcon, leanShape, leanTip, pullCards, pullKindName, pullMetNote, pullOrder, pullRarity, pullSummary, revealSteps } from '../engine/index';
 import { BaseStar, HitMark, Icon, IconKey, LeanChip, LeanChips, QualityStar, SkillStar, StarRow, TicketStar, TraitIcon, starNum, tipProps } from './icons';
 
 const reduced = (): boolean => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return false; } };
@@ -69,7 +69,7 @@ export function Front({ c, best, hide }: { c: PullCard; best?: boolean; hide?: b
   );
 }
 
-function Summary({ cards, onKeep }: { cards: PullCard[]; onKeep: () => void }) {
+function Summary({ cards, onKeep, note }: { cards: PullCard[]; onKeep: () => void; note: string | null }) {
   const sm = pullSummary(cards), what = sm.material ? 'qualities and Craftsmanship' : 'skills';
   const cnt = (n: number, k: number) => <span className="cnt" {...tipProps([`${n} ${what} at ${starNum(k)}${k < 5 ? ' or more' : ''}`])}>{n}<span aria-hidden="true">×</span><StarRow n={k} size="xs" tip={false} />{k < 5 && <span aria-hidden="true">+</span>}</span>;
   return (
@@ -80,14 +80,14 @@ function Summary({ cards, onKeep }: { cards: PullCard[]; onKeep: () => void }) {
         <div><span className="k">Leans</span><span className="v"><span className="cnt" {...tipProps([`${sm.hit} leans hit`])}><HitMark hit />{sm.hit}</span><span className="cnt" {...tipProps([`${sm.miss} leans missed`])}><HitMark hit={false} />{sm.miss}</span></span></div>
         {sm.ups > 0 && <div><span className="k">Surprise upward</span><span className="v"><span className="upb" aria-hidden="true">⤴</span>{sm.up} of {sm.ups}</span></div>}
       </div>
-      {cards.some(c => c.kind !== 'material') && <p className="note">The Strangers you met wait on Unknowns (and here, on the Reward): hire, keep in a pen, or let go.</p>}
+      {note && <p className="note">{note}</p>}
       <div className="row"><button type="button" className="sbtn pri" autoFocus onClick={onKeep}>Keep</button></div>
     </div>
   );
 }
 
 /** Several reveals at once: the result screen. */
-function MultiPull({ cards, onClose }: { cards: PullCard[]; onClose: () => void }) {
+function MultiPull({ cards, onClose, note }: { cards: PullCard[]; onClose: () => void; note: string | null }) {
   const order = useMemo(() => pullOrder(cards), [cards.length]); // eslint-disable-line react-hooks/exhaustive-deps
   const bestI = order.at(-1)!;
   const [flipped, setFlipped] = useState<boolean[]>(() => cards.map(() => false));
@@ -135,7 +135,7 @@ function MultiPull({ cards, onClose }: { cards: PullCard[]; onClose: () => void 
           </div>
         ))}
       </div>
-      {done && <Summary cards={cards} onKeep={onClose} />}
+      {done && <Summary cards={cards} onKeep={onClose} note={note} />}
     </div>
   );
 }
@@ -160,7 +160,7 @@ function Step({ x, c }: { x: RevealStep; c: PullCard }) {
 }
 
 /** One reveal: the careful step-by-step reveal. */
-function Careful({ card, onClose }: { card: PullCard; onClose: () => void }) {
+function Careful({ card, onClose, note }: { card: PullCard; onClose: () => void; note: string | null }) {
   const steps = useMemo(() => revealSteps(card), [card.ticket]); // eslint-disable-line react-hooks/exhaustive-deps
   const [n, setN] = useState(1), [auto, setAuto] = useState(false);
   const end = useRef<HTMLDivElement>(null);
@@ -178,14 +178,14 @@ function Careful({ card, onClose }: { card: PullCard; onClose: () => void }) {
       </div>
       <div className="frames" data-testid="careful-frames">{steps.slice(0, n).map((x, i) => <div key={i} className={`frame${i === n - 1 ? ' new' : ''}`}><Step x={x} c={card} /></div>)}</div>
       <div ref={end} />
-      {done && <div className="summary"><div className="row"><button type="button" className="sbtn pri" autoFocus onClick={onClose}>Keep</button></div></div>}
+      {done && <div className="summary">{note && <p className="note">{note}</p>}<div className="row"><button type="button" className="sbtn pri" autoFocus onClick={onClose}>Keep</button></div></div>}
     </div>
   );
 }
 
 /** The overlay for one step's reveals (read live from the state by each card's ref). Nothing when the step revealed nothing. */
 export function PullScreen({ s, events, onClose }: { s: GameState; events: GameEvent[]; onClose: () => void }) {
-  const cards = pullCards(s, events);
+  const cards = pullCards(s, events), note = pullMetNote(cards, s.screen.name);
   useEffect(() => {
     const k = (e: KeyboardEvent) => { if (e.key === 'Escape' && !document.querySelector('.keyov')) onClose(); };
     document.addEventListener('keydown', k);
@@ -195,7 +195,7 @@ export function PullScreen({ s, events, onClose }: { s: GameState; events: GameE
   if (!cards.length) return null;
   return (
     <div className="pullov dk" role="dialog" aria-modal="true" aria-label={cards.length > 1 ? 'Pull result' : 'Careful reveal'} data-testid="pull">
-      <div className="stage">{cards.length > 1 ? <MultiPull cards={cards} onClose={onClose} /> : <Careful card={cards[0]!} onClose={onClose} />}</div>
+      <div className="stage">{cards.length > 1 ? <MultiPull cards={cards} onClose={onClose} note={note} /> : <Careful card={cards[0]!} onClose={onClose} note={note} />}</div>
     </div>
   );
 }

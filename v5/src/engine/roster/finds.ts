@@ -6,7 +6,7 @@
 // that lands later shows there (the AI is optional flavor; the headline never waits on it).
 
 import { P } from '../params';
-import type { FindAt, FindKind, GameEvent, GameState, Ticket } from '../types';
+import type { FindAt, FindKind, GameEvent, GameState, Material, Merc, Relic, Ticket } from '../types';
 import { starText } from '../text';
 import { materialSummary } from './forge';
 import { leanResultsText, leansText } from './tickets';
@@ -42,19 +42,24 @@ export const rareDrops = (tickets: readonly Ticket[]): { ticket: Ticket; headlin
  * A find as it stands now, by its ref (both UIs' reveal card): its name and lines (summary, the AI's flavor line or the line the
  * Unknown carried), and where it waits. Null once it is gone (sold, revealed into something else, let go).
  */
-export function findView(s: GameState, f: { kind: FindKind; ref: string }): { name: string; lines: string[]; where: string } | null {
+export interface FindView {
+  name: string; lines: string[]; where: string;
+  // the thing itself, so the GUI draws it with its icons and star rows (the lines are the text UI's words)
+  ticket?: Ticket; unit?: Merc; material?: Material; relic?: Relic;
+}
+export function findView(s: GameState, f: { kind: FindKind; ref: string }): FindView | null {
   const ro = s.roster;
   const t = ro.tickets.find(x => x.id === f.ref);
   // D-0466: a unit ticket's star is computed from its leans; a Material's is inherent and the reveal can climb it
-  if (t) return { name: t.text, lines: [`Lv ${t.level}, ${t.kind === 'material' ? `base star ${starText(t.star)} (the reveal climbs from it, never below)` : `star ${starText(t.star)} from its leans`}`, `Leans: ${leansText(t.leans)}`], where: 'Unknowns: meet or identify it' };
+  if (t) return { name: t.text, lines: [`Lv ${t.level}, ${t.kind === 'material' ? `base star ${starText(t.star)} (the reveal climbs from it, never below)` : `star ${starText(t.star)} from its leans`}`, `Leans: ${leansText(t.leans)}`], where: 'Unknowns: meet or identify it', ticket: t };
   const m = [...ro.met, ...ro.pens, ...ro.mercs, ...ro.thralls].find(x => x.id === f.ref);
   if (m) {
     const where = ro.met.includes(m) ? (m.captive ? 'just met: keep it in a pen, sell it or let it go' : 'just met: hire it or let it go') : ro.pens.includes(m) ? 'in the pens' : ro.thralls.includes(m) ? 'in the cells' : 'on the roster';
-    return { name: m.name, lines: [unitSummary(m), `Ticket leans: ${leanResultsText(m.leans)}`, ...(m.backstory ? [m.backstory] : [])], where };
+    return { name: m.name, lines: [unitSummary(m), `Ticket leans: ${leanResultsText(m.leans)}`, ...(m.backstory ? [m.backstory] : [])], where, unit: m };
   }
   const g = ro.materials.find(x => x.id === f.ref);
-  if (g) return { name: `${g.name} ${starText(g.star)}`, lines: [materialSummary(g), ...(g.text ? [g.text] : [])], where: s.base.buildings.Smithy ? 'Materials: forge it at the Smithy' : 'Materials: forge it once a Smithy stands' };
+  if (g) return { name: `${g.name} ${starText(g.star)}`, lines: [materialSummary(g), ...(g.text ? [g.text] : [])], where: s.base.buildings.Smithy ? 'Materials: forge it at the Smithy' : 'Materials: forge it once a Smithy stands', material: g };
   const r = ro.relics.find(x => x.id === f.ref);
-  if (r) return { name: `${r.name} ${starText(r.star)}`, lines: [relicSummary(r), ...(r.text ? [r.text] : [])], where: r.slot ? 'placed' : 'Stock: place it in a slot that takes its Type' };
+  if (r) return { name: `${r.name} ${starText(r.star)}`, lines: [relicSummary(r), ...(r.text ? [r.text] : [])], where: r.slot ? 'placed' : 'Stock: place it in a slot that takes its Type', relic: r };
   return null;
 }

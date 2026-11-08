@@ -59,7 +59,7 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   // a met recruit (not a starter: its skills are picked) and its battle skill's ability call
   // D-0466: its ticket's leans (Guaranteed, so they apply): a skill, a battle skill and a race, given to the call as facts
   const leans: Lean[] = [{ group: 'Skill', name: 'Doctor', star: 2, strength: 'guaranteed' }, { group: 'Skill', name: 'Polearm', star: 2, strength: 'guaranteed' }, { group: 'Trait', kind: 'race', name: 'wolfkin', strength: 'guaranteed' }];
-  const x = clone(s), m = newMerc(x, { leans, battle: 1, ticket: 'Stranger (recruit) ★★: a scarred deserter from the salt marsh' });
+  const x = clone(s), m = newMerc(x, { leans, battle: 1, ticket: 'Stranger (recruit) ★★: a drifter from the salt marsh' });
   x.roster.met.push(m);
   x.ai.requests = [];
   recruitRequest(x, m, false); // the reveal's own hook (roster's reveal calls it the same way)

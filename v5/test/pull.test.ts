@@ -6,7 +6,10 @@ import {
   leanChipText, leanTip, newTicket, promiseLean, pullCards, pullOrRevealText, pullOrder, pullSummary, revealSteps, starCurve, ticketFlavor,
 } from '../src/engine/roster';
 import { makeBuilding } from '../src/engine/base';
-import { ICON_SETS, STRENGTH_GLYPH } from '../src/engine/data';
+import {
+  BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, ELEMENTS, GENDERS, ICON_SETS, MARKS, MOODS, PERSONALITY_PAIRS, RACES, RELIC_TYPES, STRENGTH_GLYPH, STYLES, WORK_SKILLS,
+} from '../src/engine/data';
+import { LEAN_FLAVOR, PEOPLE, THINGS } from '../src/engine/text';
 import { clone } from '../src/engine/util';
 import type { GameState, Lean } from '../src/engine/types';
 
@@ -37,7 +40,34 @@ describe('X2: lean words for both UIs (D-0467: the facts beside the flavor)', ()
     expect(leanTip({ group: 'Trait', kind: 'Type', name: 'Tool', strength: 'guaranteed', hit: true }, true)[0]).toBe('Material Type: Tool');
   });
   it('the flavor line is the words after the kind and star prefix', () => {
-    expect(ticketFlavor({ text: 'Stranger (recruit) ★★: a scarred deserter' })).toBe('a scarred deserter');
+    expect(ticketFlavor({ text: 'Stranger (recruit) ★★: a drifter' })).toBe('a drifter');
+  });
+});
+
+describe('D-0467: the template flavor never carries a fact the chips lack', () => {
+  // every name a unit or Material can turn out to have; a flavor word "names" one when it is that word, its plural or its root ("scars" for Scarred)
+  const names = [
+    ...WORK_SKILLS, ...BATTLE_SKILLS, ...RACES, ...GENDERS, ...BODY_AXES.flat(), 'Beautiful', 'Very Beautiful', 'Very Handsome', 'Very Ugly', ...MARKS,
+    ...PERSONALITY_PAIRS.flat(), ...MOODS, ...Object.keys(BACKGROUNDS), ...RELIC_TYPES, ...ELEMENTS, ...STYLES,
+  ];
+  const forms = (name: string): string[] => name.toLowerCase().split(/[\s-]+/).filter(w => w.length >= 3 && !['and', 'very', 'magic', 'two'].includes(w))
+    .flatMap(w => { const root = w.replace(/(.)\1ed$/, '$1'); return [w, `${w}s`, root, `${root}s`]; });
+  const named = (text: string, own: string[] = []): string[] => {
+    const words = new Set(text.toLowerCase().split(/[^a-z]+/)), skip = new Set(own.flatMap(forms));
+    return names.filter(n => forms(n).some(f => !skip.has(f) && words.has(f)));
+  };
+  it('a ticket with no Guaranteed lean gets a plain noun', () => {
+    for (const w of [...PEOPLE, ...THINGS]) expect(named(w), w).toEqual([]);
+  });
+  it('a lean\'s words name only that lean', () => {
+    for (const table of LEAN_FLAVOR) for (const [k, w] of Object.entries(table)) expect(named(w, [k]), `${k}: ${w}`).toEqual([]);
+  });
+  it('the plain fallback lines say only what the ticket is', () => {
+    const s = newGame({ seed: 3 });
+    for (const kind of ['recruit', 'captive', 'material'] as const) for (let i = 0; i < 6; i++) {
+      const t = newTicket(s, kind, 1, 1, 'inn');
+      if (!t.leans.some(l => l.strength === 'guaranteed')) expect(named(ticketFlavor(t)), t.text).toEqual([]);
+    }
   });
 });
 

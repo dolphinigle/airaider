@@ -6,10 +6,10 @@
 // (hover, keyboard focus, long-press) and the Icon key. Display only: every fact and number comes from the engine.
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import type { Lean, LeanResult, Strength } from '../engine/types';
+import type { Lean, LeanResult, Merc, Strength } from '../engine/types';
 import type { IconShape } from '../engine/index';
 import {
-  BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, leanIcon, leanShape, leanTip, qualityGlyph, skillGlyph, strengthText, ticketFlavor, traitGlyph,
+  BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, leanIcon, leanShape, leanTip, qualityGlyph, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons,
 } from '../engine/index';
 import './icons.css';
 
@@ -114,6 +114,16 @@ export function TicketLine({ t, kindIcon, after }: { t: { kind: string; star: nu
     </div>
   );
 }
+
+/** A unit's starred skills and who they are as icons (the engine's unitIcons; the pull card's rows). */
+export function UnitIcons({ m }: { m: Merc }) {
+  const { skills, traits } = unitIcons(m);
+  return <span className="chips">{skills.map(k => <SkillStar key={k.name} name={k.name} star={k.star} battle={k.battle} lean={k.lean} />)}{traits.map(t => <TraitIcon key={t.name} kind={t.kind} name={t.name} lean={t.lean} />)}</span>;
+}
+/** A ticket in one inline run (a line of other things, the Run's banked line): kind icon, its star, its lean chips; no flavor. */
+export const TicketChips = ({ t, kindIcon }: { t: { kind: string; star: number; leans?: Lean[] }; kindIcon: string }) => (
+  <span className="chips"><span aria-hidden="true">{kindIcon}</span>{t.kind === 'material' ? <BaseStar n={t.star} /> : <TicketStar kind={t.kind} star={t.star} size="xs" />}<LeanChips leans={t.leans ?? []} material={t.kind === 'material'} /></span>
+);
 
 // ------------------------------------------------------------ the tooltip layer: instant on hover and focus, long-press on touch
 

@@ -54,17 +54,20 @@ const find = (cs: Choice[], key: string): Choice | undefined => cs.find(c => c.i
 let FULL_FIGHTS = false;
 const BLOW = new Set(['hit', 'heal', 'token']);
 const printEvent = (e: GameEvent): void => { if (!FULL_FIGHTS && BLOW.has(e.t)) return; const l = eventLine(e); if (l) console.log(l); };
-function apply(s: GameState, c: Choice, print = true): GameState {
+/**
+ * One choice, then the AI's answers (--ai). X2 review: a reveal's result prints after the AI has settled, from the settled state,
+ * as the GUI reads its cards live by ref, so a renamed Stranger or a repicked skill shows as it landed.
+ */
+async function play(s: GameState, c: Choice, print = true): Promise<GameState> {
   const r = step(s, c.cmd);
-  if (print) {
-    console.log(`> [${c.id}] ${c.label}`);
-    // X2 (E-0127, text-UI parity): a reveal prints as the GUI shows it: one ticket step by step, several as the result screen
-    const pull = pullOrRevealText(pullCards(r.state, r.events));
-    for (const e of r.events) if (!pull.length || e.t !== 'reveal') printEvent(e);
-    for (const l of pull) console.log(l);
-  }
-  else for (const e of r.events) if (e.t === 'error') console.log(`! ERROR: ${e.text}`);
-  return r.state;
+  if (!print) { for (const e of r.events) if (e.t === 'error') console.log(`! ERROR: ${e.text}`); return settled(r.state, false); }
+  console.log(`> [${c.id}] ${c.label}`);
+  // X2 (E-0127, text-UI parity): a reveal prints as the GUI shows it: one ticket step by step, several as the result screen
+  const pulled = r.events.some(e => e.t === 'reveal');
+  for (const e of r.events) if (!pulled || e.t !== 'reveal') printEvent(e);
+  const done = await settled(r.state);
+  for (const l of pullOrRevealText(pullCards(done, r.events), done.screen.name)) console.log(l);
+  return done;
 }
 /** --ai: the AI answers every waiting request after a step (ui-ai.md "The text UI") */
 let AI: AiOptions | null = null;
@@ -79,7 +82,7 @@ async function autoWeeks(s: GameState, weeks: number, quiet: boolean): Promise<G
     if (!c) { console.log(`! STUCK: no choice at week ${s.week} ${s.phase}/${s.screen.name}`); break; }
     if (++guard > P.week.maxStepsPerWeek) { console.log(`! STUCK: week ${s.week} did not end after ${guard - 1} picks (${s.phase}/${s.screen.name})`); break; }
     const week = s.week;
-    s = await settled(apply(s, c, !quiet), !quiet); picks++;
+    s = await play(s, c, !quiet); picks++;
     if (s.week !== week) {
       guard = 0;
       const h = s.history.at(-1)!;
@@ -111,7 +114,7 @@ async function main(): Promise<void> {
       // D-0462 item 8: `show research <group|building|boosts …|all>`: a render filter for the text view, not engine state
       const view = name === 'research' && rest.length > 1 ? rest.slice(1) : undefined;
       if (name && name !== s.screen.name) {
-        const t = await openByName(s, name, (x, c) => settled(apply(x, c, false)));
+        const t = await openByName(s, name, (x, c) => play(x, c, false));
         if (!t) { console.log(`! Can't open "${name}" from ${s.phase}/${s.screen.name}.`); return; }
         s = t;
         save(path, s);
@@ -125,7 +128,7 @@ async function main(): Promise<void> {
       for (const key of rest) {
         const c = find(textChoices(s), key);
         if (!c) { console.log(`! No choice "${key}" now.`); break; }
-        s = await settled(apply(s, c));
+        s = await play(s, c);
       }
       save(path, s);
       console.log(renderScreen(s, textChoices(s)));

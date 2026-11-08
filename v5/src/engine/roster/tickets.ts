@@ -236,7 +236,7 @@ export function leanResultText(l: LeanResult, material = false): string {
 /** The leans as given with their results, in one line (the reveal output, a unit card and a Material). */
 export const leanResultsText = (ls: readonly LeanResult[] | undefined, material = false): string =>
   ls?.length ? ls.map(l => leanResultText(l, material)).join(' · ') : 'no leans';
-/** A ticket for every list: its line and its leans as data ("Stranger (recruit) ★★: a scarred deserter [● Guaranteed 2★ Doctor 🩺]"). */
+/** A ticket for every list: its line and its leans as data ("Stranger (recruit) ★★: a drifter [● Guaranteed 2★ Doctor 🩺]"). */
 export const ticketShown = (t: Pick<Ticket, 'text' | 'leans'>): string => `${t.text} [${leansText(t.leans)}]`;
 /**
  * X2 (D-0467): a ticket's flavor line alone, the words after its kind and star prefix ("Stranger 2★: "), shown in italics under

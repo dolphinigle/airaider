@@ -4,7 +4,7 @@
 // Materials (forged at the Smithy's forge, D-0427) and relics.
 
 import type { GameState, Merc } from '../../engine/types';
-import { freePens, freeRooms, housingFull, penCap, pensFull, rareTicket, relicSummary, ticketValue, unitSummary, wage, unitStar } from '../../engine/index';
+import { freePens, freeRooms, housingFull, penCap, pensFull, rareTicket, relicSummary, ticketFlavor, ticketValue, unitSummary, wage, unitStar } from '../../engine/index';
 import { KIND_ICON, byId, cap, findChoice } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
@@ -26,7 +26,7 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
         <div className="row"><span className="note small">Ticket leans:</span><LeanChips leans={m.leans ?? []} /></div>
         <Profile m={m} />
         <Poses m={m} />
-        {m.ticket && <p className="note small">from: {m.ticket}</p>}
+        {m.ticket && <p className="note small">from the ticket: <i>{ticketFlavor({ text: m.ticket })}</i></p>}
         <div className="row">
           {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why="No free Dormitory room: buy a room or dismiss a merc">Hire</ChoiceBtn>}
           {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why={pensFull(s)}>Keep in a pen</ChoiceBtn>}

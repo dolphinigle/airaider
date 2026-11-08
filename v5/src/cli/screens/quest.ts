@@ -85,6 +85,9 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
       const o = wareOffer(s, w), more = !trader && w.small ? ` (${w.qty} with the Trader, ${w.price} gold)` : '';
       return `  ${i + 1}. ${w.premium ? 'PREMIUM ' : ''}${w.ticket ? `${ticketShown(w.ticket)} · Lv ${w.ticket.level}` : `${o.qty} ${w.good}`} · ${o.price} gold${more}${o.why ? ` · ${o.why.toUpperCase()}` : ''}`;
     }));
+    // X2 (D-0473 item 6), as the GUI's Market box: the Unknowns that wait (rvall / rv opens the pull) and the met Strangers, who wait on Unknowns
+    const tickets = s.roster.tickets.length, met = s.roster.met.length;
+    if (tickets || met) out.push([tickets ? `${tickets} Unknown${tickets === 1 ? '' : 's'} waiting (bought here, brought home, from the Inn)` : '', met ? `${met} Stranger${met === 1 ? '' : 's'} met, waiting on Unknowns (back, then unknowns): hire, keep in a pen, or let go` : ''].filter(Boolean).join(' · '));
     return out;
   },
 };

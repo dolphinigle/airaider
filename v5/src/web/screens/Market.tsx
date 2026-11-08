@@ -4,12 +4,12 @@
 // everything that sells now (relics, thralls, identified Materials, captive / material Unknowns) with Sell. Goods never sell.
 
 import { JOBS } from '../../engine/data';
-import { P, choices, isHalt, merchantStall, awayIds } from '../../engine/index';
+import { P, choices, isHalt, merchantStall, awayIds, unitStar } from '../../engine/index';
 import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, findChoice, goodIcon } from '../look';
-import { ChoiceBtn, Face } from '../ui';
+import { ChoiceBtn, Face, Stars } from '../ui';
 import { ScreenHead } from './common';
-import { Rest, unitOf } from './parts';
+import { Rest, relicWhere, unitOf } from './parts';
 import { IconKey, TicketLine } from '../icons';
 import type { ScreenProps } from './props';
 
@@ -67,10 +67,18 @@ export function Market({ s, cs, send, act }: ScreenProps) {
         {sells.length ? <div className="scroll"><table className="tbl">
           <thead><tr><th>Item</th><th>Kind</th><th className="num">Price</th><th /></tr></thead>
           <tbody>{sells.map(c => {
-            const cmd = c.cmd as { kind: string; id: string }, m = cmd.kind === 'thrall' ? [...s.roster.thralls, ...s.roster.met].find(x => x.id === cmd.id) : undefined;
+            // X2 review (D-0473 item 3): each thing drawn from itself, its star a row and a ticket's leans as chips (the label is the text UI's words)
+            const cmd = c.cmd as { kind: string; id: string }, ro = s.roster;
+            const m = cmd.kind === 'thrall' || cmd.kind === 'captive' ? [...ro.thralls, ...ro.pens, ...ro.met].find(x => x.id === cmd.id) : undefined;
+            const t = cmd.kind === 'ticket' ? ro.tickets.find(x => x.id === cmd.id) : undefined, r = cmd.kind === 'relic' ? ro.relics.find(x => x.id === cmd.id) : undefined;
+            const g = cmd.kind === 'material' ? ro.materials.find(x => x.id === cmd.id) : undefined;
             return (
               <tr key={c.id}>
-                <td>{m ? <span className="row"><Face m={m} /> {c.label.replace(/^Sell /, '').replace(/ for \d+ gold$/, '')}</span> : c.label.replace(/^Sell /, '').replace(/ for \d+ gold$/, '')}</td>
+                <td>{t ? <TicketLine t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} />
+                  : m ? <span className="row"><Face m={m} /> {m.name} <Stars n={unitStar(m)} />{ro.met.includes(m) && <span className="note small">met Stranger, a captive if kept</span>}</span>
+                  : r ? <span className="row">🏺 {r.name} <Stars n={r.star} />{r.slot && <span className="note small">placed in {relicWhere(s, r)}</span>}</span>
+                  : g ? <span className="row">🪨 {g.name} <Stars n={g.star} /></span>
+                  : c.label.replace(/^Sell /, '').replace(/ for \d+ gold$/, '')}</td>
                 <td className="note">{cmd.kind === 'ticket' ? 'Unknown, at its floor' : cmd.kind}</td>
                 <td className="num">{String(c.preview?.price ?? '')}g</td>
                 <td><ChoiceBtn c={c} send={send} kind="small">Sell</ChoiceBtn></td>

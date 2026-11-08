@@ -7,8 +7,9 @@
 
 import { useEffect, useRef, useState } from 'react';
 import type { Foe, GameEvent, GameState, Merc } from '../../engine/types';
-import { checkPreview, choices, maxHp, nextFight, oddsText, restOfRun, starText, step, ticketShown } from '../../engine/index';
-import { PROPS, RANGED_SKILLS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
+import { checkPreview, choices, maxHp, nextFight, oddsText, restOfRun, step } from '../../engine/index';
+import { KIND_ICON, PROPS, RANGED_SKILLS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
+import { TicketChips } from '../icons';
 import { Face, HpBar, Sprite, Stars } from '../ui';
 import { sfx } from '../sound';
 import type { ScreenProps } from './props';
@@ -239,7 +240,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   if (!run) return <section className="screen"><p>No quest is running.</p><button type="button" className="btn" onClick={() => hold(false)}>Continue</button></section>;
   const q = run.quest, retreat = byId(cs, 'retreat');
   const setSpeed = (n: 1 | 2 | 4): void => setPrefs(p => ({ ...p, speed: n }));
-  const banked = [`🪙 ${run.banked.gold}`, ...Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`), ...run.banked.tickets.map(ticketShown)]; // D-0467: a ticket's leans with it, as the text UI
+  const banked = [`🪙 ${run.banked.gold}`, ...Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`)]; // D-0467: each ticket's leans beside it as chips (X2 review: icons, not the text UI's words)
   const mercsShown = actors.filter(a => a.side === 'merc');
   return (
     <section className="screen run">
@@ -270,7 +271,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
         {pops.filter(p => p.id === 'stage').map(p => <span key={p.key} className={`dmg center ${p.cls}`}>{p.text}</span>)}
       </div>
       <div className="row spread">
-        <span className="note">Banked: {banked.join(' · ')}{!ended && <NextNode s={view} />}</span>
+        <span className="note">Banked: {banked.join(' · ')}{run.banked.tickets.map(t => <span key={t.id}> · <TicketChips t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} /></span>)}{!ended && <NextNode s={view} />}</span>
         <div className="row">
           <span className="seg" aria-label="Speed">{([1, 2, 4] as const).map(n => <button key={n} type="button" aria-pressed={prefs.speed === n} onClick={() => setSpeed(n)}>{n}×</button>)}</span>
           <button type="button" className="btn small" disabled={ended} onClick={() => { ctl.current.skip = true; }}>Skip ▸▸</button>

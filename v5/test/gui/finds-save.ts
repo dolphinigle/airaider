@@ -1,12 +1,12 @@
 // Writes two games for test/gui/finds.mjs (D-0426 item 4): `npx tsx test/gui/finds-save.ts <dir>` writes
 //   <dir>/finds-unknowns.json: week 12 on the base, a Smithy, the ladder's rung 1 paid (the next rung small: the top bar names it and
-//     the next prize), a material Unknown and a 3★ recruit Unknown waiting (both rare): identifying the material opens its find card
+//     the next prize), a material Unknown and a recruit Unknown with a Guaranteed 4★ lean waiting (both rare): identifying the material opens its find card
 //   <dir>/finds-reward.json: the Reward screen of a won quest that brought home a material Unknown and a plain recruit one
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { newGame } from '../../src/engine';
 import { makeBuilding, rungAt } from '../../src/engine/base';
-import { newTicket } from '../../src/engine/roster';
+import { newTicket, promiseLean } from '../../src/engine/roster';
 import type { GameState } from '../../src/engine/types';
 
 const dir = process.argv[2] ?? '.';
@@ -21,7 +21,8 @@ const make = (): GameState => {
   return s;
 };
 const u = make();
-u.roster.tickets.push(newTicket(u, 'material', 2, 5, 'quest'), newTicket(u, 'recruit', 3, 5, 'quest'));
+// D-0466: a unit ticket's star is computed from its leans, so the rare recruit carries a Guaranteed 4★ skill lean (a rare ticket and a rare reveal, P.finds)
+u.roster.tickets.push(newTicket(u, 'material', 2, 5, 'quest'), newTicket(u, 'recruit', 3, 5, 'quest', [promiseLean(u.rng, 4)]));
 writeFileSync(join(dir, 'finds-unknowns.json'), JSON.stringify(u));
 const r = make();
 const q = r.quest.board[0]!;

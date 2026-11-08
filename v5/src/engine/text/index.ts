@@ -56,30 +56,33 @@ export function questFoes(s: GameState, q: Pick<Quest, 'id' | 'family'>): { foeN
 
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
 const KIND_WORD: Record<Ticket['kind'], string> = { recruit: 'Stranger (recruit)', captive: 'Stranger (captive)', material: 'Unidentified material' };
-// D-0304: the reveal never contradicts the line, so a Stranger is a person and an Unidentified item a thing
-const PEOPLE = ['a scarred deserter', 'a quiet wanderer', 'a sharp-eyed drifter', 'a sullen brute'];
-const THINGS = ['a worn trinket', 'a strange bundle', 'a dented crate', 'a tarnished heirloom'];
+// D-0304: the reveal never contradicts the line, so a Stranger is a person and an Unidentified item a thing. D-0467: a ticket with no
+// Guaranteed lean gets a plain noun that names no trait, skill, background, race, gender, Type or quality (test/pull.test.ts checks)
+export const PEOPLE = ['a drifter', 'a traveller', 'a wanderer', 'a newcomer'];
+export const THINGS = ['a wrapped parcel', 'a strange bundle', 'a dented crate', 'a sealed sack'];
 
 // D-0466, D-0467: the templates' flavor for a ticket's leans (the E-0127 mock's; the AI writes its own on the quest card call).
 // Flavor only: it names nothing the leans lack, and the chips beside it carry every fact.
 const SKILL_FLAVOR: Record<string, string> = {
-  Cooking: 'smells of woodsmoke and onions', Crafting: 'whittles while waiting', Tailoring: 'a needle tucked in the collar', Survival: 'boots caked with three kinds of mud',
-  Negotiation: 'talked the barkeep down twice', Intimidation: 'the room goes quiet when they stand', Artistry: 'paint under the nails', Leadership: 'the table waits for their word',
+  Cooking: 'smells of woodsmoke and onions', Crafting: 'whittles while waiting', Tailoring: 'a needle tucked in the collar', Survival: 'boots caked with mud from three roads',
+  Negotiation: 'talked the barkeep down twice', Intimidation: 'the room hushes when they stand', Artistry: 'paint under the nails', Leadership: 'the table waits for their word',
   Lore: 'a stack of borrowed books', Smithing: 'forearms freckled by sparks', Roguery: 'a purse that is not their own', 'Animal Handling': 'a dog that will not leave their side',
   Doctor: 'smells of camphor and clean linen', Alchemy: 'singed eyebrows and a fizzing vial', Nature: 'pockets full of seeds', Athletics: 'never takes the stairs one at a time',
   Mining: 'grey dust ground into the knuckles', 'Two-handed': 'a greatsword wrapped in sacking', Polearm: 'a spear propped by the door', 'Weapon and Shield': 'a dented shield on the back',
-  'Dual Wield': 'two short blades at the hips', 'Single Weapon': 'a well-kept sabre', Unarmed: 'knuckles like walnuts', Shooting: 'a bow case and a squint',
-  Throwing: 'a bandolier of knives', Berserk: 'a map of scars and a wild grin', 'Fire Magic': 'the candle leans toward them', 'Frost Magic': 'their cup frosts over',
+  'Dual Wield': 'two curved blades at the hips', 'Single Weapon': 'a well-kept sabre', Unarmed: 'knuckles like walnuts', Shooting: 'a bow case and a squint',
+  Throwing: 'a bandolier of knives', Berserk: 'a wild grin and a broken chain', 'Fire Magic': 'the candle leans toward them', 'Frost Magic': 'their cup frosts over',
   'Lightning Magic': 'hair that will not lie flat', 'Animal Companion': 'a hawk on one shoulder', 'Holy Magic': 'a worn prayer cord', 'Dark Magic': 'shadows that sit a little too close',
 };
 const RACE_FLAVOR: Record<string, string> = { wolfkin: 'a tail swishing under the cloak', catfolk: 'ears flicking at every sound', elf: 'long ears under the hood', dragonkin: 'scales glinting at the throat', orc: 'tusks and a broad grin', human: 'a plain human face' };
 const BODY_FLAVOR: Record<string, string> = {
   Strong: 'lifts the bench to sweep under it', Weak: 'thin wrists', Tough: 'shrugs off the cold', Frail: 'a cough in the cold', Nimble: 'never spills a drop', Clumsy: 'already knocked over a stool',
-  Clever: 'quick eyes', Dim: 'a slow, friendly stare', Tall: 'ducks under every beam', Short: 'feet that do not reach the floor', Fat: 'a third bowl of stew', Skinny: 'all elbows',
+  Clever: 'answers before the question ends', Dim: 'a slow, friendly stare', Tall: 'ducks under every beam', Short: 'feet that do not reach the floor', Fat: 'a third bowl of stew', Skinny: 'all elbows',
 };
 const TYPE_FLAVOR: Record<string, string> = { Furniture: 'cut for a joiner', Decor: 'made to catch the light', Tool: 'heavy, made for working', Literature: 'pages waiting for ink', Baubles: 'small enough to pocket', Restraint: 'cold links and buckles', Equipment: 'cut to be worn', Provision: 'packed in salt and wax' };
-const ELEMENT_FLAVOR: Record<string, string> = { Fire: 'warm to the touch', Ice: 'rimed with frost', Thunder: 'it crackles faintly', Holy: 'it hums like a bell', Dark: 'it drinks the lamplight', Physical: 'dense and unyielding' };
-const ATTR_FLAVOR: Record<string, string> = { STR: 'a weight that steadies the arm', DEX: 'light and quick in the hand', INT: 'patterns that pull at the mind', CHA: 'it catches every eye', CON: 'tough as old roots' };
+const ELEMENT_FLAVOR: Record<string, string> = { Fire: 'warm to the touch', Ice: 'cold as a winter well', Thunder: 'it crackles faintly', Holy: 'it hums like a bell', Dark: 'it drinks the lamplight', Physical: 'dense and unyielding' };
+const ATTR_FLAVOR: Record<string, string> = { STR: 'a weight that steadies the arm', DEX: 'light and quick in the hand', INT: 'patterns that pull at the mind', CHA: 'it catches every glance', CON: 'hard as old roots' };
+/** Every lean's template flavor by the lean's name (a test checks no line names another trait, skill, race, gender or quality). */
+export const LEAN_FLAVOR: Record<string, string>[] = [SKILL_FLAVOR, RACE_FLAVOR, BODY_FLAVOR, TYPE_FLAVOR, ELEMENT_FLAVOR, ATTR_FLAVOR];
 const leanFlavor = (l: Lean): string | undefined =>
   l.group === 'Skill' ? (l.star != null ? SKILL_FLAVOR[l.name] : `${/^[aeiou]/i.test(l.name) ? 'an' : 'a'} ${l.name.toLowerCase()} hand would want it`) : l.group === 'Trait' ? (l.kind === 'Type' ? TYPE_FLAVOR[l.name] : l.kind === 'race' ? RACE_FLAVOR[l.name] : BODY_FLAVOR[l.name])
     : l.group === 'Element' ? ELEMENT_FLAVOR[l.name] : l.group === 'Attribute' ? ATTR_FLAVOR[l.name] : `worked in the ${l.name} manner`;

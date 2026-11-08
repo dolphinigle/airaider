@@ -70,7 +70,7 @@ check((await page.locator('[data-testid="finds"]').count()) === 0, 'Got it close
 await click('tr:has-text("recruit") button:has-text("Meet")');
 await closePull();
 await page.waitForSelector('[data-testid="finds"]');
-check(/A \d(½)?★ recruit!/.test(await page.locator('[data-testid="finds"]').innerText()) && /just met: hire it or let it go/.test(await page.locator('[data-testid="finds"]').innerText()), 'meeting the 3★ recruit opens its find card');
+check(/A \d(½)?★ recruit!/.test(await page.locator('[data-testid="finds"]').innerText()) && /just met: hire it or let it go/.test(await page.locator('[data-testid="finds"]').innerText()), 'meeting the Guaranteed 4★ recruit opens its find card');
 await page.setViewportSize({ width: 390, height: 844 });
 await shot('find-phone');
 const wide = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);

@@ -84,7 +84,13 @@ export function Reward({ s, cs, send }: ScreenProps) {
       {(reveals.length > 0 || s.roster.met.length > 0) && (
         <div className="box">
           <div className="row spread"><h3>Meet the Strangers now</h3><IconKey /></div>
-          {reveals.length > 0 && <div className="row">{reveals.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind={c.id === 'rvall' ? 'small go' : 'small'}>{c.id === 'rvall' ? `Pull all ${reveals.length - 1}` : undefined}</ChoiceBtn>)}</div>}
+          {/* X2 review (D-0473): each Unknown as its ticket line beside its Meet / Identify, as on Unknowns (the choice label is the text UI's words) */}
+          {reveals.filter(c => c.id === 'rvall').map(c => <div key={c.id} className="row"><ChoiceBtn c={c} send={send} kind="small go">{`Pull all ${reveals.length - 1}`}</ChoiceBtn></div>)}
+          {reveals.filter(c => c.id !== 'rvall').map(c => {
+            const t = s.roster.tickets.find(x => x.id === (c.cmd as { ticket: string }).ticket);
+            const btn = <ChoiceBtn c={c} send={send} kind="small">{t?.kind === 'material' ? 'Identify' : 'Meet'}</ChoiceBtn>;
+            return t ? <TicketLine key={c.id} t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} after={btn} /> : <div key={c.id} className="row">{btn}</div>;
+          })}
           {s.roster.met.some(m => !m.captive) && freeRooms(s) <= 0 && <p className="warnline">{housingFull(s, 'room')}</p>}
           {s.roster.met.some(m => m.captive) && freePens(s) <= 0 && <p className="warnline">{pensFull(s)}</p>}
           {s.roster.met.map(m => <Met key={m.id} s={s} m={m} cs={cs} send={send} />)}
