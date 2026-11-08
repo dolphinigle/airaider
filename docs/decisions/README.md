@@ -454,4 +454,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0445](D-0445-the-auto-player-lends-a-merc-to-a-merc-loan-from-a-slot-rank.md) | The auto-player lends a merc to a Merc loan from a slot ranked under 50, not only an unneeded one | accepted | claude | 2026-11-08 |
 | [D-0446](D-0446-the-auto-player-rations-a-food-good-from-the-stock-on-hand-n.md) | The auto-player rations a Food good from the stock on hand, not last week's making | accepted | claude | 2026-11-08 |
 | [D-0447](D-0447-the-premium-ticket-habit-counts-a-premium-recruit-at-lv-1-so.md) | The premium-ticket habit counts a premium recruit at Lv 1, so the auto-player buys one for a full roster only when it would replace the weakest merc | accepted | claude | 2026-11-08 |
+| [D-0448](D-0448-the-auto-player-keeps-every-captive-in-free-pens-and-sells-o.md) | The auto-player keeps every captive in free pens and sells one only to make room for a better one (keepCaptiveStar 2 to 0) | accepted | claude | 2026-11-08 |
+| [D-0449](D-0449-food-and-drink-are-always-on-requirements-with-a-starting-st.md) | Food and Drink are always-on requirements with a starting stock, the forage grace is removed, and Herbs heal HP after quests | accepted | designer | 2026-11-08 |
 <!-- index:end -->
