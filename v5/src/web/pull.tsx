@@ -10,7 +10,7 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { GameEvent, GameState } from '../engine/types';
-import type { PullCard, RevealStep } from '../engine/index';
+import type { PullBest, PullCard, RevealStep } from '../engine/index';
 import { BASE_GLYPH, leanIcon, leanShape, leanTip, pullCards, pullKindName, pullMetNote, pullOrder, pullRarity, pullSummary, revealSteps } from '../engine/index';
 import { BaseStar, HitMark, Icon, IconKey, LeanChip, LeanChips, QualityStar, SkillStar, StarRow, TicketStar, TraitIcon, starNum, tipProps } from './icons';
 
@@ -69,14 +69,24 @@ export function Front({ c, best, hide }: { c: PullCard; best?: boolean; hide?: b
   );
 }
 
+/** One kind's side of the strip: its best star (the ticket in the tooltip) and its high stars counted. */
+function Side({ b, label, what, counted }: { b: PullBest; label: string; what: string; counted: string }) {
+  const cnt = (n: number, k: number) => <span className="cnt" {...tipProps([`${n} ${counted} at ${starNum(k)}${k < 5 ? ' or more' : ''}`])}>{n}<span aria-hidden="true">×</span><StarRow n={k} size="xs" tip={false} />{k < 5 && <span aria-hidden="true">+</span>}</span>;
+  return (
+    <>
+      <div><span className="k">Best {label}</span><span className="v"><StarRow n={b.best} size="md" tip={[`Best ${label} ${starNum(b.best)}`, `ticket #${b.bestNo}`]} focus /></span></div>
+      <div><span className="k">High {what}</span><span className="v">{cnt(b.high[0], 3)}{cnt(b.high[1], 4)}{cnt(b.high[2], 5)}</span></div>
+    </>
+  );
+}
+
 function Summary({ cards, onKeep, note }: { cards: PullCard[]; onKeep: () => void; note: string | null }) {
-  const sm = pullSummary(cards), what = sm.material ? 'qualities and Craftsmanship' : 'skills';
-  const cnt = (n: number, k: number) => <span className="cnt" {...tipProps([`${n} ${what} at ${starNum(k)}${k < 5 ? ' or more' : ''}`])}>{n}<span aria-hidden="true">×</span><StarRow n={k} size="xs" tip={false} />{k < 5 && <span aria-hidden="true">+</span>}</span>;
+  const sm = pullSummary(cards);
   return (
     <div className="summary" data-testid="pull-summary">
       <div className="sstrip">
-        <div><span className="k">Best {sm.material ? 'Craftsmanship' : 'unit star'}</span><span className="v"><StarRow n={sm.best} size="md" tip={[`Best ${sm.material ? 'Craftsmanship' : 'unit star'} ${starNum(sm.best)}`, `ticket #${sm.bestNo}`]} focus /></span></div>
-        <div><span className="k">{sm.material ? 'High stars' : 'High skills'}</span><span className="v">{cnt(sm.high[0], 3)}{cnt(sm.high[1], 4)}{cnt(sm.high[2], 5)}</span></div>
+        {sm.unit && <Side b={sm.unit} label="unit star" what="skills" counted="unit skills" />}
+        {sm.material && <Side b={sm.material} label="Craftsmanship" what="Material stars" counted="Material qualities and Craftsmanship" />}
         <div><span className="k">Leans</span><span className="v"><span className="cnt" {...tipProps([`${sm.hit} leans hit`])}><HitMark hit />{sm.hit}</span><span className="cnt" {...tipProps([`${sm.miss} leans missed`])}><HitMark hit={false} />{sm.miss}</span></span></div>
         {sm.ups > 0 && <div><span className="k">Surprise upward</span><span className="v"><span className="upb" aria-hidden="true">⤴</span>{sm.up} of {sm.ups}</span></div>}
       </div>

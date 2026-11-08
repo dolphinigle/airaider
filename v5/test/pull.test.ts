@@ -3,13 +3,13 @@
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, step } from '../src/engine';
 import {
-  leanChipText, leanTip, newTicket, promiseLean, pullCards, pullOrRevealText, pullOrder, pullSummary, revealSteps, starCurve, ticketFlavor,
+  leanChipText, leanTip, newTicket, promiseLean, pullCards, pullOrRevealText, pullOrder, pullSummary, revealSteps, starCurve, summaryLine, ticketFlavor,
 } from '../src/engine/roster';
 import { makeBuilding } from '../src/engine/base';
 import {
   BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, ELEMENTS, GENDERS, ICON_SETS, MARKS, MOODS, PERSONALITY_PAIRS, RACES, RELIC_TYPES, STRENGTH_GLYPH, STYLES, WORK_SKILLS,
 } from '../src/engine/data';
-import { LEAN_FLAVOR, PEOPLE, THINGS } from '../src/engine/text';
+import { LEAN_FLAVOR, PEOPLE, THINGS, starText } from '../src/engine/text';
 import { clone } from '../src/engine/util';
 import type { GameState, Lean } from '../src/engine/types';
 
@@ -96,10 +96,23 @@ describe('X2: the pull result reads the engine\'s reveal (the state is already u
     const rolled = cards.flatMap(c => c.promised.filter(l => c.kind !== 'material' || l.star != null));
     expect(sm.hit + sm.miss).toBe(rolled.length);
     expect(sm.hit).toBe(rolled.filter(l => l.hit).length);
-    expect(sm.best).toBe(Math.max(...cards.map(c => c.got)));
+    const units = cards.filter(c => c.kind !== 'material'), mats = cards.filter(c => c.kind === 'material');
+    expect(units.length && mats.length).toBeTruthy(); // a mixed pull: each fact on its own kind's side (D-0467)
+    expect(sm.unit!.best).toBe(Math.max(...units.map(c => c.got)));
+    expect(sm.material!.best).toBe(Math.max(...mats.map(c => c.got)));
+    expect(cards.find(c => c.no === sm.unit!.bestNo)!.kind).not.toBe('material');
+    expect(cards.find(c => c.no === sm.material!.bestNo)!.kind).toBe('material');
+    const at3 = (xs: number[]): number => xs.filter(x => x >= 3).length;
+    expect(sm.unit!.high[0]).toBe(at3(units.flatMap(c => c.skills.map(k => k.star))));
+    expect(sm.material!.high[0]).toBe(at3(mats.flatMap(c => [...c.qualities.map(q => q.star), c.got])));
+    const line = summaryLine(sm);
+    expect(line).toContain(`best unit star ${starText(sm.unit!.best)} (ticket #${sm.unit!.bestNo})`);
+    expect(line).toContain(`best Craftsmanship ${starText(sm.material!.best)} (ticket #${sm.material!.bestNo})`);
+    expect(pullSummary(units).material).toBeNull();
+    expect(summaryLine(pullSummary(units))).not.toContain('Craftsmanship');
     const order = pullOrder(cards);
     expect(order).toHaveLength(4);
-    expect(cards[order.at(-1)!]!.got).toBe(sm.best);
+    expect(cards[order.at(-1)!]!.got).toBe(Math.max(...cards.map(c => c.got)));
   });
   it('the careful reveal retells one ticket: its leans, each floor\'s odds and where it landed, the free rolls, the card', () => {
     const s = setup();

@@ -20,7 +20,7 @@ export { FOOD_GOODS, calendarView, haltsGood, isHalt, marketMult, nextHalt, seas
 export type { CalendarView } from './calendar';
 // read helpers for the UIs (they never compute rules themselves)
 export {
-  abilityLevel, artKey, attrTenths, attrFrom10, attrText, attrBonus, rollAttr, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
+  abilityLevel, abilityText, artKey, attrsText, attrTenths, attrFrom10, attrText, attrBonus, rollAttr, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeThreshold, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
   hungerStatus, leavingMercs, restHp, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,
@@ -35,7 +35,7 @@ export {
 } from './roster';
 export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';
 export type { LessonStatus } from './base';
-export type { FindView, ForgePreview, Forger, PullCard, PullSkill, PullQuality, PullTrait, PullSummary, RevealStep } from './roster';
+export type { FindView, ForgePreview, Forger, PullCard, PullSkill, PullQuality, PullTrait, PullSummary, PullBest, RevealStep } from './roster';
 // X2: the one icon registry (glyph data; the GUI draws tiles, the CLI prints glyphs beside the words)
 export { ATTR_GLYPH, BASE_GLYPH, BATTLE_GLYPH, ELEMENT_GLYPH, GENDER_GLYPH, ICON_SETS, NO_LEANS_GLYPH, RACE_GLYPH, SKILL_GLYPH, STRENGTH_GLYPH, STYLE_GLYPH, TRAIT_GLYPH, TRAIT_KIND_GLYPH, TYPE_GLYPH, qualityGlyph, skillGlyph, traitGlyph } from './data';
 export type { IconShape } from './data';

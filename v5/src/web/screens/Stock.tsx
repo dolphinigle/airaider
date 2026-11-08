@@ -3,11 +3,11 @@
 
 import { useState } from 'react';
 import type { GameState } from '../../engine/types';
-import { previewWeek, relicSummary, relicSlotsOpen, stockView } from '../../engine/index';
+import { previewWeek, relicSlotsOpen, stockView } from '../../engine/index';
 import { r1 } from '../look';
 import { Stars } from '../ui';
 import { ScreenHead } from './common';
-import { FitList, GoodsTable, MaterialCard, RelicCard, Rest, relicWhere } from './parts';
+import { FitList, GoodsTable, MaterialCard, RelicCard, RelicChips, Rest, relicWhere } from './parts';
 import type { ScreenProps } from './props';
 
 /** D-0426 item 5: each loose relic with every slot it fits (Place, or Swap one out); the placed ones below, where they sit. */
@@ -21,8 +21,8 @@ function Relics({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
       ))}</div>}
       {placed.length > 0 && (
         <div className="scroll"><table className="tbl">
-          <thead><tr><th>Placed relic</th><th>Star</th><th>Type</th><th>Qualities</th><th>Where</th></tr></thead>
-          <tbody>{placed.map(r => <tr key={r.id}><td><b>🏺 {r.name}</b></td><td><Stars n={r.star} /></td><td>{r.type}</td><td className="note">{relicSummary(r)}</td><td><span className="chip ok">{relicWhere(s, r)}</span></td></tr>)}</tbody>
+          <thead><tr><th>Placed relic</th><th>Star</th><th>Type</th><th>Craftsmanship and qualities</th><th>Where</th></tr></thead>
+          <tbody>{placed.map(r => <tr key={r.id}><td><b>🏺 {r.name}</b></td><td><Stars n={r.star} /></td><td>{r.type}</td><td><RelicChips r={r} /></td><td><span className="chip ok">{relicWhere(s, r)}</span></td></tr>)}</tbody>
         </table></div>
       )}
       {!rs.length && <p className="note">No relics yet: forge a Material at the Smithy (D-0427).</p>}

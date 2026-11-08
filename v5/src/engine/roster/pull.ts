@@ -31,7 +31,11 @@ export interface PullCard {
   result: string;           // the engine's line for the reveal
   found: boolean;           // the met Stranger or Material is still there to read (false: gone since; the card keeps the line)
 }
-export interface PullSummary { count: number; material: boolean; best: number; bestNo: number; high: [number, number, number]; hit: number; miss: number; up: number; ups: number }
+/** One kind's side of the summary: its best star and the ticket it came from, its high stars counted at 3★+, 4★+, 5★. */
+export interface PullBest { best: number; bestNo: number; high: [number, number, number] }
+/** The summary strip: the units' side (best unit star, skills) and the Materials' side (best Craftsmanship, qualities and stars),
+ * each null when the pull holds none of that kind, so a mixed pull labels each fact by its own kind (D-0467). */
+export interface PullSummary { count: number; unit: PullBest | null; material: PullBest | null; hit: number; miss: number; up: number; ups: number }
 
 const isMaterialLean = (l: LeanResult): boolean => l.star == null && (l.kind === 'Type' || l.group === 'Skill');
 const findUnit = (s: GameState, id: string): Merc | undefined =>
@@ -68,19 +72,30 @@ export function unitIcons(m: Merc): { skills: PullSkill[]; traits: PullTrait[] }
   return { skills, traits };
 }
 
-/** The summary strip: the best star, the high stars (skills; a Material's qualities and its star), leans hit and missed, ladder climbs. */
-export function pullSummary(cards: readonly PullCard[]): PullSummary {
-  const material = cards.length > 0 && cards.every(c => c.kind === 'material');
-  let best = 0, bestNo = 0, hit = 0, miss = 0;
+/** One side of the summary over its cards: the best `got` (the first on a tie) and the stars counted at 3★+, 4★+, 5★. */
+function bestOf(cards: readonly PullCard[], stars: (c: PullCard) => number[]): PullBest | null {
+  if (!cards.length) return null;
+  let best = 0, bestNo = 0;
   const high: [number, number, number] = [0, 0, 0];
   for (const c of cards) {
     if (c.got > best) { best = c.got; bestNo = c.no; }
-    const stars = c.kind === 'material' ? [...c.qualities.map(q => q.star), c.got] : c.skills.map(k => k.star);
-    for (const x of stars) { if (x >= 3) high[0]++; if (x >= 4) high[1]++; if (x >= 5) high[2]++; }
-    for (const l of c.promised) if (!isMaterialLean(l) || c.kind !== 'material') l.hit ? hit++ : miss++;
+    for (const x of stars(c)) { if (x >= 3) high[0]++; if (x >= 4) high[1]++; if (x >= 5) high[2]++; }
   }
-  const mats = cards.filter(c => c.kind === 'material');
-  return { count: cards.length, material, best, bestNo, high, hit, miss, up: mats.filter(c => c.up).length, ups: mats.length };
+  return { best, bestNo, high };
+}
+
+/** The summary strip: the units' best star and skills, the Materials' best Craftsmanship and their qualities and stars (each kind
+ * on its own side), leans hit and missed, ladder climbs. */
+export function pullSummary(cards: readonly PullCard[]): PullSummary {
+  const mats = cards.filter(c => c.kind === 'material'), units = cards.filter(c => c.kind !== 'material');
+  let hit = 0, miss = 0;
+  for (const c of cards) for (const l of c.promised) if (!isMaterialLean(l) || c.kind !== 'material') l.hit ? hit++ : miss++;
+  return {
+    count: cards.length,
+    unit: bestOf(units, c => c.skills.map(k => k.star)),
+    material: bestOf(mats, c => [...c.qualities.map(q => q.star), c.got]),
+    hit, miss, up: mats.filter(c => c.up).length, ups: mats.length,
+  };
 }
 
 /** The flip order: every card in its place, the best last (the build-up), ties to the first. */
@@ -117,11 +132,12 @@ export function cardLines(c: PullCard): string[] {
   return out;
 }
 
-/** The summary strip in words. */
+/** The summary strip in words: each kind's side with its own label and ticket. */
 export function summaryLine(sm: PullSummary): string {
-  const what = sm.material ? 'qualities and stars' : 'skills';
-  return `Pull x${sm.count}: best ${sm.material ? 'Craftsmanship' : 'unit star'} ${starText(sm.best)} (ticket #${sm.bestNo}) · ${what} at 3★+ ${sm.high[0]}, 4★+ ${sm.high[1]}, 5★ ${sm.high[2]}`
-    + ` · leans hit ${sm.hit}, missed ${sm.miss}${sm.ups ? ` · climbed above the base star ${sm.up} of ${sm.ups}` : ''}`;
+  const side = (b: PullBest, label: string, what: string): string =>
+    `best ${label} ${starText(b.best)} (ticket #${b.bestNo}) · ${what} at 3★+ ${b.high[0]}, 4★+ ${b.high[1]}, 5★ ${b.high[2]}`;
+  const sides = [sm.unit && side(sm.unit, 'unit star', 'skills'), sm.material && side(sm.material, 'Craftsmanship', 'Material qualities and Craftsmanship')].filter(Boolean);
+  return `Pull x${sm.count}: ${sides.join(' · ')} · leans hit ${sm.hit}, missed ${sm.miss}${sm.ups ? ` · climbed above the base star ${sm.up} of ${sm.ups}` : ''}`;
 }
 
 /** The whole result screen in words, the best card last as the GUI flips it (the CLI prints it after a multi-reveal). */

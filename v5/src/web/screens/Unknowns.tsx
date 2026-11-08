@@ -4,12 +4,12 @@
 // Materials (forged at the Smithy's forge, D-0427) and relics.
 
 import type { GameState, Merc } from '../../engine/types';
-import { freePens, freeRooms, housingFull, penCap, pensFull, rareTicket, relicSummary, ticketFlavor, ticketValue, unitSummary, wage, unitStar } from '../../engine/index';
+import { freePens, freeRooms, housingFull, penCap, pensFull, rareTicket, ticketFlavor, ticketValue, wage, unitStar, abilityText, attrsText } from '../../engine/index';
 import { KIND_ICON, byId, cap, findChoice } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
-import { MaterialCard, Rest, relicWhere } from './parts';
-import { IconKey, LeanChips, TicketLine } from '../icons';
+import { MaterialCard, RelicChips, Rest, relicWhere } from './parts';
+import { IconKey, LeanChips, TicketLine, UnitIcons } from '../icons';
 import type { ScreenProps } from './props';
 
 const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive (kept in a pen)', material: 'material (forge at the Smithy)' };
@@ -22,7 +22,8 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
       <Splash m={m} name={m.name} className="metsplash" />
       <div>
         <b>{m.name}</b> <Stars n={unitStar(m)} /> <span className="note">{m.captive ? 'captive · no wage' : `Lv ${m.level} · wage ${wage(m)}g/wk`}</span>
-        <p className="note">{unitSummary(m)}</p>
+        <div><UnitIcons m={m} /></div>
+        <p className="note">{abilityText(m)} · {attrsText(m)}</p>
         <div className="row"><span className="note small">Ticket leans:</span><LeanChips leans={m.leans ?? []} /></div>
         <Profile m={m} />
         <Poses m={m} />
@@ -84,7 +85,7 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
           <h3>Relics</h3>
           {ro.relics.length ? ro.relics.map(r => {
             const sell = sellOf(r.id);
-            return <div key={r.id} className="irow"><span><b>🏺 {r.name}</b> <Stars n={r.star} /> <span className="note">{relicSummary(r)} · {relicWhere(s, r)}</span></span>{sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}</div>;
+            return <div key={r.id} className="irow"><span><b>🏺 {r.name}</b> <Stars n={r.star} /> <span className="note">{r.type} · L{r.level}</span> <RelicChips r={r} /> <span className="note">{relicWhere(s, r)}</span></span>{sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}</div>;
           }) : <p className="note">None yet.</p>}
           <p className="note small">Each slot takes the Type it asks; place a loose relic from the Stock screen (Relics), a building card, a room or the merc card.</p>
         </div>

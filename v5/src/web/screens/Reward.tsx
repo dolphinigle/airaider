@@ -2,12 +2,12 @@
 // home (gold paid, goods, Unknowns), skill XP from use; the player may meet a Stranger now (the engine lists reveal / hire / keep / pass here).
 
 import type { GameState, Merc } from '../../engine/types';
-import { canLevelUp, freePens, freeRooms, housingFull, maxHp, penCap, pensFull, rareDrops, unitSummary, wage, unitStar } from '../../engine/index';
+import { canLevelUp, freePens, freeRooms, housingFull, maxHp, penCap, pensFull, rareDrops, wage, unitStar, abilityText, attrsText } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { Rest } from './parts';
-import { IconKey, LeanChips, TicketLine } from '../icons';
+import { IconKey, LeanChips, TicketLine, UnitIcons } from '../icons';
 import type { ScreenProps } from './props';
 
 const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squad retreats', wipe: 'Wiped out', failed: 'Quest failed' };
@@ -35,7 +35,8 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
       <Splash m={m} name={m.name} className="metsplash" />
       <div>
         <b>{m.name}</b> <Stars n={unitStar(m)} /> <span className="note">{m.captive ? 'captive · no wage' : `Lv ${m.level} · wage ${wage(m)}`}</span>
-        <p className="note">{unitSummary(m)}</p>
+        <div><UnitIcons m={m} /></div>
+        <p className="note">{abilityText(m)} · {attrsText(m)}</p>
         <div className="row"><span className="note small">Ticket leans:</span><LeanChips leans={m.leans ?? []} /></div>
         <Profile m={m} />
         <Poses m={m} />

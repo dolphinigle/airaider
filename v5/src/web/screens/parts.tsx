@@ -119,6 +119,16 @@ export function MaterialCard({ g, sel, onPick, children }: { g: Material; sel?: 
   return onPick ? <button type="button" className={`matcard${sel ? ' sel' : ''}`} onClick={onPick} aria-pressed={sel}>{body}</button> : <div className={`matcard${sel ? ' sel' : ''}`}>{body}</div>;
 }
 /** A relic's card: Type, Craftsmanship, qualities, traits with their effects (the forge's reveal, Stock). */
+/** A relic inline (Unknowns, Stock's placed list): its Craftsmanship as a star row, its qualities as quality stars, its traits. */
+export function RelicChips({ r }: { r: Relic }) {
+  return (
+    <span className="chips">
+      <StarRow n={r.craftsmanship} tip={[`Craftsmanship ${starNum(r.craftsmanship)}`]} focus />
+      {r.qualities.map((q, i) => <QChip key={i} q={q} />)}
+      {r.traits.map(t => <span key={t} className="chip tr">{traitText(t)}</span>)}
+    </span>
+  );
+}
 export function RelicCard({ r, s, children, luck, expected }: { r: Relic; s: GameState; children?: ReactNode; luck?: string; expected?: number }) {
   return (
     <div className="relcard">

@@ -735,12 +735,15 @@ export function artKey(m: Pick<Merc, 'skills' | 'traits'>): string | null {
 
 // ------------------------------------------------------------ short text summaries (labels and event lines)
 
+/** A unit's abilities (battle and weak) in words, or "no ability". */
+export const abilityText = (m: Merc): string =>
+  [...m.battle.map(b => `${b.name} (${b.skill})`), ...m.weak.map(w => `${w.name} (weak, ${w.base})`)].join(', ') || 'no ability';
+/** A unit's attributes in words: D-0325, an attribute scales every skill it pairs with (±5% a point from 10, D-0346), so the keep /
+ * hire choice shows them (E-0039 playtest r5); D-0457: one decimal. */
+export const attrsText = (m: Merc): string => ATTRS.map(a => `${a} ${tenths(attrTenths(m, a))}`).join(' ');
 export const unitSummary = (m: Merc): string => {
   const top = Object.entries(m.skills).filter(([, v]) => v!.star > 1).sort((a, b) => b[1]!.star - a[1]!.star).map(([k, v]) => `${k} ${starText(v!.star)}`);
-  const bs = [...m.battle.map(b => `${b.name} (${b.skill})`), ...m.weak.map(w => `${w.name} (weak, ${w.base})`)].join(', ');
-  // D-0325: an attribute scales every skill it pairs with (±5% a point from 10, D-0346), so the keep / hire choice shows them (E-0039 playtest r5)
-  const at = ATTRS.map(a => `${a} ${tenths(attrTenths(m, a))}`).join(' '); // D-0457: one decimal
-  return `${m.thrall ? 'thrall' : m.captive ? 'captive' : 'recruit'}; ${bs || 'no ability'}; ${top.join(', ') || 'no starred skill'}; ${at}`;
+  return `${m.thrall ? 'thrall' : m.captive ? 'captive' : 'recruit'}; ${abilityText(m)}; ${top.join(', ') || 'no starred skill'}; ${attrsText(m)}`;
 };
 export const relicSummary = (x: Relic): string =>
   `${x.type}, L${x.level}, Craft ${starText(x.craftsmanship)}${x.qualities.map(q => `, ${qualityText(q)}`).join('')}${(x.traits ?? []).length ? `; ${x.traits.map(traitText).join(', ')}` : ''}`;
