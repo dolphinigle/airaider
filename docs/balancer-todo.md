@@ -22,7 +22,7 @@ Tie source retuning to the revised D-0364 proposal and accepted D-0366 constrain
 
 ### BT-002 — Morale progression should matter earlier
 
-**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101; fix round D-0424, E-0102): Lv 3 to 8 now 1.5 / 2.5 / 3 / 3.5 / 4 / 4.5, Lv 10 to 13 12 / 21 / 30 / 41, Lv 15 to 17 60 / 73 / 87; anchors kept; the opening's Food chain (Farm, Cook at home) fixed in the auto-player; Morale-walled share 9% (line 10) still short · **Reported:** 2026-11-05
+**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101; fix round D-0424, E-0102): Lv 3 to 8 now 1.5 / 2.5 / 3 / 3.5 / 4 / 4.5, Lv 10 to 13 12 / 21 / 30 / 41, Lv 15 to 17 60 / 73 / 87; anchors kept; the opening's Food chain (Farm, Cook at home) fixed in the auto-player; Morale-walled share 9% (line 10) still short; B3 (E-0115, E-0118): Morale now runs ahead of levels (week 12 mean level 2.5-4.0 against Morale level 2-8.2; walled 6-7% weeks 9-120), so the cap barely bites; workXp 20 moved weeks 9-60 only 7% to 9% and cut late quest pay, rejected; biting sooner needs the gate table or anchors moved (a designer question) · **Reported:** 2026-11-05
 
 Designer, verbatim:
 
@@ -32,7 +32,7 @@ Current minimum Morale by level: Lv2 0; Lv3 1; Lv4 1; Lv5 1.5; Lv6 2; Lv7 3; Lv8
 
 ### BT-003 — Quest board is too safe / little difficulty spread
 
-**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101; fix round D-0424, E-0102): threat by squad size and difficulty (medium 0.94, hard 0.92), pay for risk, odds shown as sims; board easy 90-95 / medium 64-76 / hard 45-61%, but the taken win rates stay 94-99% (bimodal cards, E-0102) · **Reported:** 2026-11-05
+**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101; fix round D-0424, E-0102): threat by squad size and difficulty (medium 0.94, hard 0.92), pay for risk, odds shown as sims; board easy 90-95 / medium 64-76 / hard 45-61%, but the taken win rates stay 94-99% (bimodal cards, E-0102); B3 (E-0115, E-0119): hard 41-54% of quests, won easy 98-100 / medium 86-98 / hard 92-97%; deaths 2.6 per 100 weeks, all on hard quests; a death-aware player (deathCost 3 or 10) drops to 0.4-0.5 deaths but takes hard 16-18% late and loses 40% of late quest pay over wages, rejected · **Reported:** 2026-11-05
 
 Designer, verbatim:
 
@@ -60,6 +60,8 @@ Designer, verbatim:
 
 Keep Prestige/next reward visible and reachable, tied to an improvement the player wants. First 3★ recruit target around week2–3; subsequent meaningful rewards frequent. Threshold spacing and small rewards are balancer-owned under D-0367. Check an actual opening player's next wanted purchase/recruit/room or level improvement and why it matters, not just automated progress counters. No new prescribed building chain or story/hint scope implied.
 
+Latest designer note, verbatim (2026-11-08): "and for balncer: players should really want gold, i.e., theres always something they want to spend gold in eg another ugprade etc." Acceptance: at every stage of a bench run there is a next wanted gold sink within reach (an upgrade, building, recruit, room), and gold on hand never sits idle for long (see BT-006, BT-008).
+
 ### BT-006 — Desirable gold uses and opportunity costs across home, requests and quests
 
 **Priority:** core · **Status:** assigned to later fast balance; selected types saved D-0379; acquisition/preparation/budget plan consolidated D-0389; weekly rules accepted D-0372/0374/0376/0378 · **Reported:** 2026-11-05
@@ -78,7 +80,7 @@ Latest consolidated **D-0389** is the authoritative handover. Prisoners permanen
 
 ### BT-007 — Bounded real EXP, effective HP and independent BASE skills
 
-**Priority:** core dependency of training/refined requests · **Status:** accepted consolidated direction D-0389; numeric tuning pending · **Reported:** 2026-11-06
+**Priority:** core dependency of training/refined requests · **Status:** accepted consolidated direction D-0389; B3 (E-0118): workXp 15 to 20 rejected (late wages outrun quest pay, the opening's Morale gate still not reached); XP as shipped · **Reported:** 2026-11-06
 
 Designer, verbatim:
 
@@ -110,7 +112,7 @@ Run the bench with profiles: all-in quest, all-in requests, and spread (`--profi
 
 ### BT-010 — No hoarding: waiting for a stronger worker must not be the best play (forge and captive training)
 
-**Priority:** core constraint on the forge design · **Status:** design brainstorm, not built · **Reported:** 2026-11-07
+**Priority:** core constraint on the forge design · **Status:** B3 (E-0115): holds by the threshold rule, no hoarding habit to fix: in the engine's preview skill past the threshold changes nothing, below it an unaimed forge loses nothing and the heaviest aim 0.15 star a level short (4 levels take about 55 weeks); the auto-player forges within 1 week at or over the threshold on 26 of 30 forges. The E-0068-style hoard-policy bench was not run (the preview shows it cannot gain) · **Reported:** 2026-11-07
 
 Designer, verbatim: "(for balancer: there must be a mechanic to prevent player hoarding, e.g., say if quality increase proportionally to smithing smith skill, then the optimal play is to hoard until smith is leveld 20 right? need to prevent thsi)"
 
@@ -118,7 +120,7 @@ The class: any process whose result scales with a worker's skill rewards holding
 
 ### BT-011 — Captives and the forge are semi-optional; captive numbers (D-0428, proposed)
 
-**Priority:** core constraint · **Status:** proposed with D-0428, not built · **Reported:** 2026-11-07
+**Priority:** core constraint · **Status:** B3: pens used (D-0448, E-0116: captives kept while a pen is free; pens stocked 26-108 of ~100 weeks, Pit lessons on 8 of 8 seeds, 109 buyers filled); the ignoring player pays rungs 5-20 about 20% sooner and trails from rung 30 (ratio 1.2); the B3 confirm did not run (stopped when D-0449..D-0453 changed the baseline; E-0121 abandoned) · **Reported:** 2026-11-07
 
 Designer, verbatim: "pens free with cap yes but definitely needs to be built first before you can start getting captive tickets. and same with crafting it should be "semi-optional" content, i.e., you can ignore it if youre ok with progressing slower."
 
