@@ -1,7 +1,7 @@
 ---
 id: D-0466
 title: Tickets are one system for units and Materials: a ticket is its leans, a starred lean is a floor, the ticket star is computed from the leans
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-08
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes:               # on acceptance: with D-0464, the star-as-floor and pull ladder for Strangers of D-0304 (the Material ladder stays); the Material star tilt of D-0299
@@ -46,6 +46,8 @@ Claude's reading (PROPOSED; numbers are placeholders for the balancer, D-0321):
 8. **The pull ladder stays for Materials, not for units** (Claude's reading of the designer's question, "so likely pull ladder keep for materials but not for units?"): a Material has an inherent star, so the reveal can still climb it by v4's stop chances (D-0304) and surprise upward, never downward; its leans do not change. A unit's star is computed from its leans and then read from its skills (item 4), so Strangers and captives have no ladder; their upside is the tail above each floor.
 9. **Captives** use the same Stranger ticket (D-0428).
 10. Forge.md, mercs.md, quests.md, combat.md follow on acceptance.
+
+**Acceptance (2026-11-08), verbatim, after playing the ticket puller mock (E-0127) built on this record:** "ok its good. go and implement"
 
 ## Consequences
 

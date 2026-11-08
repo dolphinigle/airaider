@@ -1,7 +1,7 @@
 ---
 id: D-0464
 title: A unit's star is read from its skill stars, not the other way round; the ticket star guarantees a skill, higher-star tickets grow common as the game goes (RimWorld potential)
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-08
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes:               # on acceptance: the merc-star tilt of D-0298 item 3 (mercs.md Star and Skills); the ticket-star-as-floor of D-0304 changes meaning to "a guaranteed skill star"
@@ -42,6 +42,8 @@ Claude's reading (PROPOSED; every number is a placeholder for the balancer, D-03
 4. **Realizing the potential stays the hard part.** A star only sets how high a skill's level can climb (4 levels a star plus 1, mercs.md); recruits join at Lv 1 with levels earned by XP, Morale and time, so a veteran with levels beats a fresh high-star recruit for a long time. The balancer must hold that line: weeks to reach half a star's cap are measured, and the tilt rises slowly (BT).
 5. **Units are not replaced.** The lever is Skill Star-up (D-0308, listed later): raise a skill's star on a unit worth keeping. Relics and the Material ticket system stay as they are (replacing relics is fine, designer). Whether Skill Star-up is built now, and its price, are open below.
 6. **Captives use the same generator** (D-0428) and so the same rule; the starter roster keeps the player's character rolled with a 4★ battle skill guaranteed (was a 4★ unit) and two plain recruits.
+
+**Acceptance (2026-11-08), verbatim, after playing the ticket puller mock (E-0127) built on this record:** "ok its good. go and implement"
 
 ## Consequences
 
