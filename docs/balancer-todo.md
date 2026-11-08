@@ -94,13 +94,13 @@ Measure real/effective HP/support loss alongside unchanged real-level wage, earl
 
 ### BT-008 — Make upgrades much more expensive, especially repeatable ones
 
-**Priority:** core · **Status:** B2 tried, numbers not changed: Tier 3/4 gold x1.5 with slot copies +75% cost 5 rungs by week 120 and walled gold 76% on a seed, and with more late quest pay the idle gold came back (E-0112); two premium tickets a tier cost rungs on every seed (E-0114). Waits on the designer: a new wanted gold-only thing to buy (NOW.md) · **Reported:** 2026-11-06
+**Priority:** core · **Status:** the endless gold-only track is BUILT as D-0453's per-good output boosts (engine, text UI, auto-player, bench; placeholders: +20% a copy, 80 / 160 / 320 / 640 g by tier, ×1.25 a copy, no cap; the unlimited Jobs' slots lost their Prestige, D-0455); the curve (percent, growth, diminishing or not) is the next balance pass's. Before: B2 tried, numbers not changed: Tier 3/4 gold x1.5 with slot copies +75% cost 5 rungs by week 120 and walled gold 76% on a seed, and with more late quest pay the idle gold came back (E-0112); two premium tickets a tier cost rungs on every seed (E-0114) · **Reported:** 2026-11-06
 
 Designer, verbatim:
 
 > i think we just need to make a lot of upgrades much more epxnsieve, especiallyt he infinitely repeatable ones, as gold sinks.
 
-Raise one-time upgrade and building costs and make the repeatable ones (worker slots, effectiveness, the proposed Refinement track) steeply but gently rising so gold always has a next use. Keep the next purchase about 4–8 weeks of that tier's surplus away (D-0302), index price to ambition (tier, shared counter), not to the bank, and avoid steep exponentials (E-0013 C2). Check gold piles late (E-0027, E-0044). No numbers changed.
+Raise one-time upgrade and building costs and make the repeatable ones (worker slots, effectiveness, the output boosts that replace the Refinement track, D-0453) steeply but gently rising so gold always has a next use. Keep the next purchase about 4–8 weeks of that tier's surplus away (D-0302), index price to ambition (tier, shared counter), not to the bank, and avoid steep exponentials (E-0013 C2). Check gold piles late (E-0027, E-0044). No numbers changed.
 
 ### BT-009 — Gold avenues: spec into quests or requests
 

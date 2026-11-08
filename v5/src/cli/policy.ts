@@ -113,6 +113,9 @@ export const HABITS = {
   rationBuyWeeks: { Food: 2, Drink: 2, Medicine: 1.5, Hygiene: 1.5, Clothing: 1.5 } as Record<string, number>, // buys a ration good at the Market when stock plus last week's making is under this many weeks of the draw (rationBuyFor: Hygiene and Clothing only once their core building stands)
   rationDropBonus: 1,     // a quest's drop of a ration good under rationBuyWeeks x 2 weeks of the draw counts this many times its value again (D-0452 item 3: quests that pay them)
   minHpToGo: 0.5,         // D-0451: a merc with a carried wound below this share of its max HP stays home (unless on a risky pick)
+  // D-0453: the endless gold-only output boosts are the gold sink: bought from gold the goal does not need, the fastest payback first
+  boostPaybackWeeks: 30,  // buys a boost only while it pays back (at last week's production) within this many weeks
+  boostKeepWeeks: 4,      // ... and keeps the goal's gold, the gold reserve, the ration base's gold and this many weeks of wages
 };
 
 /** The bench's --profile weights (BT-009, D-0409): how much a player specs into each gold avenue's building and upgrades. */
@@ -370,7 +373,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return levelAct(s) ?? prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? targetAct(s);
+  return levelAct(s) ?? prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? boostAct(s) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -642,8 +645,8 @@ function unknownsAct(s: GameState): Act | null {
 
 /** The Dormitory's next room, if it can be bought now (gold reserve kept). */
 function roomAct(s: GameState): Act | null {
-  const at: Target = { screen: 'building', id: 'Dormitory' };
-  const c = peek(s, at).find(x => x.cmd.t === 'buy' && x.cmd.node === 'room');
+  const at: Target = { screen: 'research' }; // D-0453: every purchase is on Research
+  const c = peek(s, at).find(x => x.cmd.t === 'buy' && x.cmd.building === 'Dormitory' && x.cmd.node === 'room');
   if (!c || s.gold - Number(c.preview?.gold ?? 0) < goldReserve(s) + rationBaseGold(s)) return null; // D-0440, D-0449: the food and drink base's gold stays put
   return { at, cmd: c.cmd };
 }
@@ -683,10 +686,16 @@ function servableNeeds(s: GameState): Set<string> {
 
 /** How much a Job slot matters this week (the k-th copy of a Job counts less). */
 function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): number {
-  const j = JOBS[b]![k]!, cat = category(b), wages = weeklyWages(s);
+  const j = JOBS[b]![k]!;
   if (j.kind === 'trainee') return 12;
   if (j.kind === 'patient') return 0; // patients are placed apart
-  if (x.makers.has(b)) return copy ? 70 : 90; // the top goal waits on its goods
+  // the top goal waits on its goods: its makers rank at least this, never below their own rank (D-0453 build, U1: seed 5's goal
+  // of wood cut the Work Yard, the Drink ration's only maker, from 99.5 to 90, under the Library and the Mess Hall: nobody made water)
+  const own = ownSlotPrio(s, b, k, copy, x);
+  return x.makers.has(b) ? Math.max(own, copy ? 70 : 90) : own;
+}
+function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): number {
+  const j = JOBS[b]![k]!, cat = category(b), wages = weeklyWages(s);
   const need = NEED_OF[b];
   // a server with nothing to serve is a wasted hand, except the Doctor, who also heals (D-0305)
   // D-0426: the Mess Hall's Server outranks every slot (a merc short of Food leaves; a dimmed Prestige recovers)
@@ -800,19 +809,33 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
     let waiting = 0; // wanted slots someone at home could work, left empty because every such hand is placed higher
     const pk = JOBS.Infirmary?.findIndex(j => j.kind === 'patient') ?? -1;
     for (const m of patients) out.set(m.id, `Infirmary#${pk}`);
-    for (const sl of slots) {
-      if (sl.prio <= 0) continue;
+    // the home hands each slot could take (the squad's slots idle this week, D-0320: goers take no slot)
+    const elig = slots.map(sl => units.filter(u => !away.has(u.id) && canWork(u, JOBS[sl.building]![sl.job]!)));
+    slots.forEach((sl, i) => {
+      if (sl.prio <= 0) return;
       const j = JOBS[sl.building]![sl.job]!, key = `${sl.building}#${sl.job}`;
-      // the squad's slots idle this week (D-0320): goers take no slot, so a slot only a goer could work stays open to others
-      const free = units.filter(u => !out.has(u.id) && !away.has(u.id) && canWork(u, j));
-      if (!free.length) { if (sl.prio >= HABITS.wantedSlot && units.some(u => !away.has(u.id) && canWork(u, j))) waiting++; continue; }
+      let free = elig[i]!.filter(u => !out.has(u.id));
+      // D-0453 build (U1): a hand who alone can still work a wanted slot further down is kept for it when another hand can take
+      // this one (seed 1: the only Lore holder went to the Farm, the Library stood empty, held fell to 1 and the water yield
+      // stayed dark for six weeks while the Laborers' Prestige-free slots, D-0455, never dimmed to free a hand)
+      if (free.length > 1) {
+        const sole = new Set<string>();
+        for (let k = i + 1; k < slots.length; k++) {
+          if (slots[k]!.prio < HABITS.wantedSlot) break; // sorted: the rest are below it too
+          const left = elig[k]!.filter(u => !out.has(u.id));
+          if (left.length === 1) sole.add(left[0]!.id);
+        }
+        const keep = free.filter(u => !sole.has(u.id));
+        if (keep.length) free = keep;
+      }
+      if (!free.length) { if (sl.prio >= HABITS.wantedSlot && elig[i]!.length) waiting++; return; }
       // never read the Jobs as they stand: the wanted Jobs must not change as the player moves units toward them
       const lvl = (u: Merc): number => (j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at
       // best skill first; thralls take shared Jobs first, freeing mercs
       free.sort((a, b) => lvl(b) - lvl(a) || (a.thrall ? -1 : 1) - (b.thrall ? -1 : 1));
       out.set(free[0]!.id, key);
       prio.set(free[0]!.id, sl.prio);
-    }
+    });
     return { out, prio, waiting };
   };
   // patients: 2+ injuries, or a fighter with one, not going this week, up to the Patient slots
@@ -1531,7 +1554,7 @@ function candidateAct(c: Candidate): Act {
   if (c.kind === 'research') return { at: { screen: 'research' }, cmd: { t: 'research', building: c.building } };
   if (c.kind === 'enable') return { at: { screen: 'research' }, cmd: { t: 'enable', entry: c.building } };
   if (c.kind === 'build') return { at: { screen: 'base' }, cmd: { t: 'build', building: c.building } };
-  return { at: { screen: 'building', id: c.building }, cmd: { t: 'buy', building: c.building, node: c.node! } };
+  return { at: { screen: 'research' }, cmd: { t: 'buy', building: c.building, node: c.node! } }; // D-0453: every purchase is on Research
 }
 
 /** D-0329: does this week's small stock (what sells without a Trader) hold the goods WP a goal lacks? Then no Trader is needed for it. */
@@ -1584,6 +1607,24 @@ function buyAct(s: GameState): Act | null {
     if (find(peek(s, act.at), act.cmd)) return act;
   }
   return null;
+}
+
+// ------------------------------------------------------------ the gold sink: output boosts (D-0453)
+
+/**
+ * D-0453: with gold the goal does not need (past the top goal's gold, the gold reserve, the ration base's gold and
+ * HABITS.boostKeepWeeks of wages), buys the output boost that pays back fastest at last week's production, within
+ * HABITS.boostPaybackWeeks. After every other buy (the Market's included), so it only sinks what is left.
+ */
+function boostAct(s: GameState): Act | null {
+  const at: Target = { screen: 'research' }, cs = peek(s, at).filter(c => c.cmd.t === 'boost');
+  if (!cs.length) return null;
+  const top = candidates(s)[0];
+  const keep = goldReserve(s) + rationBaseGold(s) + (top?.gold ?? 0) + HABITS.boostKeepWeeks * weeklyWages(s);
+  const best = cs.map(c => ({ c, gold: Number(c.preview?.gold ?? 0), pb: c.preview?.payback as number | null | undefined }))
+    .filter(x => x.pb != null && x.pb <= HABITS.boostPaybackWeeks && s.gold - x.gold >= keep)
+    .sort((a, b) => a.pb! - b.pb! || a.gold - b.gold)[0];
+  return best ? { at, cmd: best.c.cmd } : null;
 }
 
 // ------------------------------------------------------------ the Market and the War Room

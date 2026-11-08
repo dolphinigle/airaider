@@ -38,6 +38,7 @@ export interface BuildingState {
   toggles: Record<string, boolean>; // owned toggles (by toggle name) → on/off; a need or dread good is a toggle too (D-0300)
   ticks: string[];         // production checklist: the goods it may make (D-0300); lowest stock first (makeBuilding ticks the base goods)
   targets?: Record<string, number>; // D-0324: make-until targets by good; a ticked good at or over its target is not made (absent: none)
+  boosts?: Record<string, number>;  // D-0453: output boosts bought here, by good → copies (endless, gold only; absent: none); tree.ts boostFactor
   relicWants: Want[];      // its one relic slot's wants: Job skill, the Job skill's attribute, theme Style, one random (D-0299, D-0303, D-0431); the relic: Relic.slot
   relicAsk: RelicType[];   // D-0427: the Type(s) its slot takes ("A or B"), dealt when built (D-0431); [] for housing (its slots are its rooms')
   rooms: RoomState[];      // Dormitory rooms or Captive Quarters cells; [] for every other building
@@ -90,13 +91,16 @@ export interface BaseState {
    * (quest, at startNextWeek), the Market's ware quality, the Training buildings' Trainee XP (roster).
    */
   output: Record<string, number>;
+  /** D-0453: last week's goods made per building (building → good → units), set by runHomeWork: the boosts' payback reads it. */
+  made: Record<string, Record<string, number>>;
 }
 
 // ------------------------------------------------------------ commands (engine/base)
 
 export type BaseCommand =
   | { t: 'build'; building: string }                          // goods + gold, no Prestige; research first (D-0301, D-0307)
-  | { t: 'buy'; building: string; node: string }               // an upgrade-tree node: Prestige + goods + gold (D-0307)
+  | { t: 'buy'; building: string; node: string }               // an upgrade-tree node: Prestige + goods + gold (D-0307; D-0455: an unlimited Job's slot no Prestige)
+  | { t: 'boost'; building: string; good: string }             // D-0453: one more copy of a good's output boost at a building: gold only
   | { t: 'research'; building: string }                       // Prestige only; unlocks Build (D-0307)
   | { t: 'disable'; entry: string } | { t: 'enable'; entry: string } // D-0307
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300

@@ -466,4 +466,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0457](D-0457-a-relic-s-attribute-quality-gives-a-fractional-attribute-bon.md) | A relic's Attribute quality gives a fractional attribute bonus, like a Skill quality gives a fractional skill level | accepted | designer | 2026-11-08 |
 | [D-0458](D-0458-t2-build-readings-the-resource-panel-the-gui-ration-marks-th.md) | "T2 build readings: the resource panel, the GUI ration marks, the auto-player's ration habits and the bench's ration columns (D-0449 to D-0452)" | accepted | claude | 2026-11-08 |
 | [D-0459](D-0459-t2-review-fixes-the-hygiene-and-clothing-rations-bought-once.md) | T2 review fixes: the Hygiene and Clothing rations bought once their building stands, the Hunter's herbs above the goal's makers when Medicine runs short, and the older save migrations removed | accepted | claude | 2026-11-08 |
+| [D-0460](D-0460-u1-build-readings-the-per-good-output-boosts-the-text-resear.md) | "U1 build readings: the per-good output boosts, the text Research listing and the Prestige-free unlimited slots (D-0453, D-0455)" | accepted | claude | 2026-11-08 |
 <!-- index:end -->

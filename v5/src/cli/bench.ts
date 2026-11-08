@@ -2,7 +2,7 @@
 // the progress metrics. `npm run -s cli -- bench --seeds 4 --weeks 120 [--set quest.goodsDiscount=0.4,base.wpToGold=8]`.
 // Reads the engine's history lines (one per week) plus what it sees between steps (gold in and out, the goal at End week).
 
-import { FOOD_GOODS, P, RATION_GOOD, choices, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, xpToNext } from '../engine/index';
+import { FOOD_GOODS, P, RATION_GOOD, boostFactor, boostTotals, choices, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { GOODS } from '../engine/data';
 import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, setIgnoreOptional, setProfile, stallGoldPerWp, wantedGoal } from './policy';
@@ -68,6 +68,8 @@ interface WeekSeen {
   placed: number;
   pens: PensSeen;          // D-0428, BT-011: the pens so far (cumulative): skill XP trained at the Pit, captives sold, sold to a Captive buyer, upgraded, gold
   rungs: number;           // D-0367: Prestige ladder rungs paid so far (BT-011: the ignoring player must still reach each, later)
+  boosts: number;          // D-0453: output boost copies bought so far (cumulative) and the gold they cost (the gold sink)
+  boostGold: number;
 }
 /** D-0428, BT-011: what the pens did so far in a seed (cumulative over its weeks). */
 interface PensSeen { xp: number; sold: number; soldGold: number; buyer: number; buyerGold: number; upgraded: number; bought: number; boughtGold: number }
@@ -241,7 +243,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const homeWp = Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * wpOf(g), 0);
       placed += log.tally.place ?? 0;
       pens.upgraded += log.tally.enthrall ?? 0;
-      seen.push({ pens: { ...pens }, rungs: rungsPaid(s), forge: forges, forged, forgeGold, placed, odds, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      seen.push({ pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, forge: forges, forged, forgeGold, placed, odds, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
       checks = []; passed = 0; odds = {}; forges = [];
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
@@ -312,6 +314,18 @@ function rationsTable(runs: SeedRun[]): string {
   ].join('\n');
 }
 
+/**
+ * D-0453 (BT-005, BT-008): the output boosts as the gold sink, per seed: copies bought, the gold they cost against all gold spent at
+ * home, the first boost's week, and each boosted good's output factor at the end (good@building ×factor), so the balancer sees the sink.
+ */
+function boostsTable(runs: SeedRun[]): string {
+  return runs.map(r => {
+    const t = boostTotals(r.final), spent = r.weeks.reduce((a, w) => a + w.goldSpent, 0), first = r.weeks.find(w => w.boosts > 0)?.week;
+    const mult = Object.values(r.final.base.buildings).flatMap(b => Object.entries(b.boosts ?? {}).map(([g, n]) => `${g}@${b.name} ×${r1(boostFactor(n))}`));
+    return `seed ${r.seed}: ${t.copies} boosts, ${t.gold} g (${pct(t.gold / Math.max(1, spent))} of gold spent at home) · first week ${first ?? '-'} · end factors ${mult.join(', ') || 'none'}`;
+  }).join('\n');
+}
+
 /** BT-011: the rungs paid by the end and the week each was first paid (the ignoring player must reach each, later). */
 function ladderLine(w: WeekSeen[]): string {
   const firsts: string[] = [];
@@ -350,7 +364,7 @@ function trackTable(runs: SeedRun[], weeks: number): string {
     ['stockWP', w => w.stockWp], ['usedWP', w => w.usedWp], ['bldg', w => w.log.buildings], ['upgr', w => w.log.upgrades], ['resch', w => w.log.research],
     ['relics', w => w.log.relicsPlaced], ['mats', w => w.log.materials ?? 0], ['forged', w => w.forged], ['placed', w => w.placed], ['forgeG', w => w.forgeGold],
     ['pens', w => w.log.pens ?? 0], ['cXP', w => w.pens.xp], ['cSold', w => w.pens.sold], ['cBuy', w => w.pens.buyer], ['cUp', w => w.pens.upgraded], ['cGold', w => w.pens.soldGold + w.pens.buyerGold - w.pens.boughtGold],
-    ['rungs', w => w.rungs],
+    ['rungs', w => w.rungs], ['boosts', w => w.boosts], ['boostG', w => w.boostGold],
     ['gap', w => (w.goal ? Math.min(99, w.goal.gap) : 0)],
   ];
   const head = ['wk', ...cols.map(c => c[0])];
@@ -457,6 +471,8 @@ export function bench(seeds: number, weeks: number, sets: string | undefined, fr
   console.log(questTable(runs));
   console.log('\nRations (D-0449 to D-0452):');
   console.log(rationsTable(runs));
+  console.log('\nOutput boosts (D-0453: the gold sink, BT-005, BT-008):');
+  console.log(boostsTable(runs));
   console.log('\nThe forge (D-0427, BT-010):');
   console.log(forgeTable(runs));
   console.log('\nThe pens (D-0428, BT-011):');

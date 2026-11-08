@@ -1,0 +1,218 @@
+// D-0453: every good a production building makes has an endless, gold-only output boost there; Research holds every purchase.
+// D-0455: the slot of an unlimited Job costs no Prestige. The text UI's Research listing (one listing, grouped by base group).
+import { describe, expect, it } from 'vitest';
+import { P, boostCost, boostFactor, boostGoods, boostTotals, boostView, choices, newGame, nodeCost, prestigeInUse, step, treeOf } from '../src/engine';
+import { applyBaseCommand, runHomeWork } from '../src/engine/base';
+import { GOODS } from '../src/engine/data';
+import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
+import { renderScreen, textChoices } from '../src/cli/screen';
+import { autoPick } from '../src/cli/policy';
+
+function run(s: GameState, cmd: BaseCommand): GameEvent[] {
+  const ev: GameEvent[] = [];
+  applyBaseCommand(s, cmd, ev);
+  expect(ev.filter(e => e.t === 'error')).toEqual([]);
+  return ev;
+}
+/** A new game in planning with the Library built, plenty of gold and building goods, a free hand at the Work Yard. */
+function base(seed = 1): GameState {
+  const s = newGame({ seed });
+  s.phase = 'plan';
+  s.gold = 1e6;
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s.stock[g] = 1e4;
+  run(s, { t: 'build', building: 'Library' });
+  s.base.prestige.held = 1000;
+  for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = [];
+  run(s, { t: 'assign', unit: s.roster.mercs[0]!.id, building: 'Work Yard', job: 0 });
+  return s;
+}
+const research = (s: GameState): GameState => ({ ...s, screen: { name: 'research' } });
+/** Home work alone on a copy (step 3), returning what each building made. */
+function made(s: GameState): Record<string, Record<string, number>> {
+  const t = JSON.parse(JSON.stringify(s)) as GameState;
+  runHomeWork(t, [], []);
+  return t.base.made;
+}
+
+describe('D-0453: the per-good output boosts', () => {
+  it('cost gold only, never Prestige or goods, each copy dearer, with no cap', () => {
+    for (const g of ['wood', 'water', 'planks', 'iron', 'gems'].filter(x => GOODS[x])) {
+      let last = 0;
+      for (let k = 0; k < 40; k++) {
+        const c = boostCost(g, k);
+        expect(c.prestige).toBe(0);
+        expect(c.wp).toBe(0);
+        expect(c.materials).toEqual([]);
+        expect(c.seed).toBeNull();
+        expect(c.gold).toBeGreaterThan(last);
+        last = c.gold;
+      }
+      expect(boostCost(g, 0).gold).toBe(P.base.boost.baseGold[GOODS[g]!.tier - 1]);
+    }
+    const s = base(), inUse = prestigeInUse(s), entries = s.base.prestige.entries.length, held = s.base.prestige.held, gold0 = s.gold;
+    for (let k = 0; k < 30; k++) run(s, { t: 'boost', building: 'Work Yard', good: 'wood' }); // no cap
+    expect(s.base.buildings['Work Yard']!.boosts).toEqual({ wood: 30 });
+    expect(prestigeInUse(s)).toBe(inUse);
+    expect(s.base.prestige.entries).toHaveLength(entries);
+    expect(s.base.prestige.held).toBe(held);
+    expect(boostView(s).find(v => v.good === 'wood')!.factor).toBeCloseTo(boostFactor(30));
+    expect(boostFactor(30)).toBeCloseTo(1 + P.base.boost.pct * 30);
+    const t = boostTotals(s);
+    expect(t.copies).toBe(30);
+    expect(t.gold).toBe(Array.from({ length: 30 }, (_, k) => boostCost('wood', k).gold).reduce((a, b) => a + b, 0));
+    expect(gold0 - s.gold).toBe(t.gold); // the gold is all it cost
+  });
+
+  it('scale only that good\'s units at that building; the WP and the other goods stay', () => {
+    const s = base(), wy = s.base.buildings['Work Yard']!;
+    run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
+    wy.ticks = ['wood'];
+    const plain = made(s)['Work Yard']!.wood!;
+    wy.boosts = { wood: 1 };
+    expect(made(s)['Work Yard']!.wood!).toBeCloseTo(plain * boostFactor(1));
+    wy.boosts = { wood: 3 };
+    expect(made(s)['Work Yard']!.wood!).toBeCloseTo(plain * boostFactor(3));
+    const t = JSON.parse(JSON.stringify(s)) as GameState;
+    runHomeWork(t, [], []);
+    const u = JSON.parse(JSON.stringify(s)) as GameState;
+    u.base.buildings['Work Yard']!.boosts = {};
+    runHomeWork(u, [], []);
+    expect(t.base.output['Work Yard']).toBeCloseTo(u.base.output['Work Yard']!); // the building's work points are untouched
+    wy.ticks = ['water']; // a wood boost leaves water as it was
+    wy.boosts = {};
+    const water = made(s)['Work Yard']!.water!;
+    wy.boosts = { wood: 5 };
+    expect(made(s)['Work Yard']!.water!).toBeCloseTo(water);
+  });
+
+  it('a made good\'s boost draws its recipe\'s inputs per unit as before (more units, the same inputs each)', () => {
+    const s = base();
+    run(s, { t: 'research', building: 'Workshop' });
+    run(s, { t: 'build', building: 'Workshop' });
+    run(s, { t: 'buy', building: 'Workshop', node: 't2' });
+    run(s, { t: 'buy', building: 'Workshop', node: 'yield:planks' });
+    const ws = s.base.buildings.Workshop!;
+    for (const j of s.base.buildings['Work Yard']!.jobs) j.workers = [];
+    (s.roster.mercs[0]!.skills as Record<string, unknown>).Crafting = { star: 3, level: 3, xp: 0 };
+    run(s, { t: 'assign', unit: s.roster.mercs[0]!.id, building: 'Workshop', job: 0 });
+    ws.ticks = ['planks'];
+    const go = (): { planks: number; wood: number } => { const t = JSON.parse(JSON.stringify(s)) as GameState, w0 = t.stock.wood!; runHomeWork(t, [], []); return { planks: t.base.made.Workshop!.planks!, wood: w0 - t.stock.wood! }; };
+    const a = go();
+    ws.boosts = { planks: 2 };
+    const b = go();
+    expect(b.planks).toBeCloseTo(a.planks * boostFactor(2));
+    expect(b.wood / b.planks).toBeCloseTo(a.wood / a.planks); // one wood a plank (its recipe), boosted or not
+  });
+
+  it('is offered only for a good the building makes now, only once the Library stands, and only with the gold', () => {
+    const s = newGame({ seed: 2 });
+    s.phase = 'plan';
+    s.gold = 1e5;
+    expect(boostView(s).every(v => v.blocked === 'build the Library first')).toBe(true);
+    expect(choices(research(s)).some(c => c.cmd.t === 'boost')).toBe(false);
+    run(s, { t: 'build', building: 'Library' });
+    s.base.prestige.held = 100;
+    const goods = boostView(s).filter(v => v.building === 'Work Yard').map(v => v.good);
+    expect(goods).toEqual(['wood']); // water is a yield: not before it is bought
+    expect(boostGoods('Work Yard')).toContain('water');
+    run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
+    expect(boostView(s).filter(v => v.building === 'Work Yard').map(v => v.good)).toEqual(['wood', 'water']);
+    s.gold = 10;
+    expect(boostView(s).find(v => v.good === 'wood')!.blocked).toMatch(/^short of gold/);
+    const ev: GameEvent[] = [];
+    applyBaseCommand(s, { t: 'boost', building: 'Work Yard', good: 'wood' }, ev);
+    expect(ev.some(e => e.t === 'error')).toBe(true);
+    expect(boostGoods('Library')).toEqual([]); // a Prestige building makes no goods
+  });
+
+  it('previews the cost, the output now and next and the payback at last week\'s making', () => {
+    const s = base();
+    s.base.made = { 'Work Yard': { wood: 10 } };
+    const c = choices(research(s)).find(x => x.cmd.t === 'boost' && (x.cmd as { good: string }).good === 'wood')!;
+    expect(c.id).toMatch(/^bo\d+g1$/);
+    expect(c.preview).toMatchObject({ gold: boostCost('wood', 0).gold, prestige: 0, copies: 0, factor: 1, next: boostFactor(1), made: 10 });
+    const gain = 10 * (boostFactor(1) - 1) * 1 * P.base.wpToGold; // wood's own work is 1 WP a unit
+    expect(c.preview!.payback).toBeCloseTo(boostCost('wood', 0).gold / gain, 1);
+    s.base.made = {};
+    expect(boostView(s).find(v => v.good === 'wood')!.payback).toBeNull();
+  });
+
+  it('is deterministic: the same buys and week give the same state', () => {
+    const go = (): string => {
+      const s = base(3);
+      for (let k = 0; k < 4; k++) run(s, { t: 'boost', building: 'Work Yard', good: 'wood' });
+      runHomeWork(s, [], []);
+      return JSON.stringify(s);
+    };
+    expect(go()).toBe(go());
+  });
+});
+
+describe('D-0453: Research holds every purchase (choice ids ru and bo)', () => {
+  it('lists every buyable tree node of every built building and every boost, with unique ids, each accepted', () => {
+    const s = base();
+    for (const b of ['Farm', 'Mess Hall', 'Workshop']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
+    run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
+    const r = research(s), cs = choices(r);
+    expect(new Set(cs.map(c => c.id)).size).toBe(cs.length);
+    const buys = cs.filter(c => c.cmd.t === 'buy'), boosts = cs.filter(c => c.cmd.t === 'boost');
+    expect(buys.every(c => /^ru\d+n\d+$/.test(c.id))).toBe(true);
+    expect(boosts.every(c => /^bo\d+g\d+$/.test(c.id))).toBe(true);
+    for (const b of ['Farm', 'Mess Hall', 'Workshop', 'Work Yard']) expect(buys.some(c => (c.cmd as { building: string }).building === b), b).toBe(true);
+    expect(boosts.map(c => (c.cmd as { good: string }).good).sort()).toEqual(['vegetables', 'water', 'wood', 'woodenware']);
+    for (const c of [...buys, ...boosts]) expect(step(r, c.cmd).events.filter(e => e.t === 'error'), c.id).toEqual([]);
+    // the ids stay put as things are bought
+    const after = step(r, boosts[0]!.cmd).state;
+    expect(choices(after).find(c => sameGood(c, boosts[0]!))?.id).toBe(boosts[0]!.id);
+  });
+});
+const sameGood = (a: { cmd: unknown }, b: { cmd: unknown }): boolean => JSON.stringify(a.cmd) === JSON.stringify(b.cmd);
+
+describe('D-0455: the slot of an unlimited Job costs no Prestige', () => {
+  it('costs goods and gold only, holds no entry and never dims; a capped slot keeps its Prestige', () => {
+    const laborer = treeOf('Work Yard').find(n => n.kind === 'slot')!, scribe = treeOf('Library').find(n => n.kind === 'slot')!;
+    expect(laborer.max).toBeNull();
+    for (let k = 0; k < 6; k++) { expect(nodeCost('Work Yard', laborer, k).prestige).toBe(0); expect(nodeCost('Work Yard', laborer, k).gold).toBeGreaterThan(0); }
+    expect(scribe.max).not.toBeNull();
+    expect(nodeCost('Library', scribe, 0).prestige).toBeGreaterThan(0);
+    const s = base(), n = s.base.prestige.entries.length;
+    run(s, { t: 'buy', building: 'Work Yard', node: laborer.id });
+    run(s, { t: 'buy', building: 'Work Yard', node: laborer.id });
+    expect(s.base.buildings['Work Yard']!.jobs[0]!.slots).toBe(3);
+    expect(s.base.prestige.entries).toHaveLength(n);
+  });
+});
+
+describe('the text UI\'s Research (D-0453: one listing, grouped by base group)', () => {
+  it('shows every group, each built building\'s tree with its buy ids, and the output boosts; the building card lists no buys', () => {
+    const s = base();
+    run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
+    s.base.made = { 'Work Yard': { wood: 6 } };
+    const r = research(s), text = renderScreen(r, textChoices(r));
+    for (const g of ['Prestige', 'Gatherers', 'Workshops', 'Morale', 'Captives', 'Quest and other']) expect(text).toContain(`== ${g} ==`);
+    expect(text).toMatch(/Output boosts \(endless, gold only, no Prestige/);
+    expect(text).toMatch(/\[bo\d+g1\] wood at Work Yard: 0 bought, ×1 → ×1\.2 · next 80 g, no Prestige · made 6 → 7\.2 last week · pays back in ~6\.7 wk/);
+    expect(text).toMatch(/\[ru\d+n\d+\] buy/);
+    expect(text).toMatch(/Laborer slot T1 0 · \[ru\d+n\d+\] buy .* \(no ◆: unlimited\)/);
+    const card = { ...s, screen: { name: 'building' as const, id: 'Work Yard', from: 'base' as const } };
+    expect(textChoices(card).some(c => c.cmd.t === 'buy')).toBe(false);
+    expect(choices(card).some(c => c.cmd.t === 'buy')).toBe(true); // the GUI card keeps its tree until the Research layout is built (D-0454)
+    expect(renderScreen(card, textChoices(card))).toMatch(/Upgrades: bought on Research \(show research, the Gatherers group\)/);
+    const closed = newGame({ seed: 1 }), shut = renderScreen(research(closed), textChoices(research(closed)));
+    expect(shut).toMatch(/Research is closed: build the Library first/);
+    expect(shut).toContain('== Gatherers ==');
+  });
+});
+
+describe('the auto-player sinks spare gold into boosts (D-0453)', () => {
+  it('buys boosts within 20 weeks on seed 2 and keeps every pick legal', () => {
+    let s = newGame({ seed: 2 }), guard = 0;
+    while (s.week <= 20 && guard++ < 20000) {
+      const c = autoPick(s, choices(s))!;
+      const r = step(s, c.cmd);
+      expect(r.events.filter(e => e.t === 'error'), `${c.id} week ${s.week}`).toEqual([]);
+      s = r.state;
+    }
+    expect(boostTotals(s).copies).toBeGreaterThan(0);
+  }, 120_000);
+});

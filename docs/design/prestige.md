@@ -10,7 +10,8 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 - **The bar shows three numbers:** held, in use, and free (held minus in use) (D-0307).
 - **Prestige is the key driver of the game; early on, merc levels are.** The two feed each other: Prestige unlocks more things, more things raise Morale and levels, levels take harder quests, and those bring more Prestige (D-0292). Spine: [loop.md](loop.md).
 - **Every quantity is weekly:** Prestige held is recomputed each week from what the base has and did that week (D-0300).
-- **Prestige opens with the Library.** Until the Library is built, the Prestige bar and the Research screen stay closed (D-0300, D-0307).
+- **Prestige opens with the Library.** Until the Library is built, the Prestige bar and the Research screen stay closed (D-0300, D-0307); the text UI's Research still lists the builds then, with the rest marked closed (D-0453 build).
+- **Prestige is ultimately limited, so unlimited upgrades never cost it** (the designer, D-0453): the output boosts and the slots of unlimited Jobs cost no Prestige and hold no entry (D-0453, D-0455, built).
 
 ## Approved next iteration — pending the staged feature/balance work (D-0363)
 
@@ -91,12 +92,12 @@ Click Prestige in the top bar during planning, or open Prestige from Base. The m
 
 ## Each building's own tree
 
-- **An owned building opens its own mini tree,** the same tree its building card shows (D-0307, D-0320).
-- **Build is the root** (goods and gold, no Prestige). **Every other node costs Prestige plus goods and gold:** tiers, yields, toggles, job slots, effectiveness (D-0307); an unlimited Job's slot and D-0453's output boosts cost no Prestige (D-0455, D-0453, accepted, not built). Card contents and material costs: [base.md](base.md).
+- **An owned building opens its own mini tree,** the same tree its building card shows (D-0307, D-0320). **Research is the one screen that buys every node** (D-0453): one listing grouped by base group in the text UI (`show research`), each node with its cost, state, locked reason and buy id, then the output boosts; the GUI layout follows the E-0122 mock (D-0454), not built yet.
+- **Build is the root** (goods and gold, no Prestige). **Every other node costs Prestige plus goods and gold:** tiers, yields, toggles, job slots, effectiveness (D-0307); an unlimited Job's slot and D-0453's output boosts cost no Prestige (D-0455, D-0453, built). Card contents and material costs: [base.md](base.md).
 - **Tier nodes chain** tier 2 → tier 3 → tier 4; each opens that tier's nodes (D-0303, D-0307).
 - **Repeatable nodes:** a Job-slot node (and a Dormitory room) is bought again and again up to its max, and shows its count (D-0307).
 - **A node shows the cost of the next copy only,** never a running total (D-0307).
-- **Prestige per node** keeps the mock's shape: tier steps and other nodes by tier, a Job slot +1 per copy already bought (D-0307). An unlimited Job's slot costs no Prestige, only goods and gold, and never dims (D-0455, accepted, not built). The numbers: [balance.md](balance.md) "Prestige cost".
+- **Prestige per node** keeps the mock's shape: tier steps and other nodes by tier, a Job slot +1 per copy already bought (D-0307). An unlimited Job's slot costs no Prestige, only goods and gold, holds no entry and never dims (D-0455, built; reading: it adds no "each upgrade owned" Prestige either, since only entries count). The numbers: [balance.md](balance.md) "Prestige cost".
 
 ## Spending, shortfall and Disable
 
@@ -187,7 +188,7 @@ None.
 20. A toggle the week's stock can't cover does not run and adds no Prestige that week (D-0308).
 21. Each Prestige building's unique bonus is soft-capped near 20% of its maximum and is never its largest source (D-0300).
 22. The Salon and the Zoo have no unique bonus (D-0300).
-23. Every upgrade owned (rooms included) and every relic placed adds a little Prestige (D-0292, D-0308).
+23. Every upgrade owned that holds Prestige (rooms included; not an unlimited Job's slot, D-0455, nor an output boost, D-0453) and every relic placed adds a little Prestige (D-0292, D-0308).
 24. Before a relic move, the game lists which entries would lose efficiency (D-0292).
 25. Moving a relic gives no Prestige by itself (D-0292).
-26. The Research screen plays fully as text: list sections, research, open a building tree, buy, disable, enable (D-0320).
+26. The Research screen plays fully as text: list sections, research, build, buy any built building's node, buy output boosts, open a building card, disable, enable (D-0320, D-0453).

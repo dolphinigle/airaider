@@ -171,7 +171,8 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
     case 'slot': case 'room': {
       const t = Math.max(copyTier(n, copies), buildTier(building));
       const step = n.kind === 'slot' ? P.base.slotCopyStep : P.base.roomCopyStep;
-      return priced(c.slot![t - 1]!, t, 1 + step * copies, pr.slotBase + copies);
+      // D-0455: a slot of an unlimited Job (max null) is an unlimited upgrade: goods and gold, no Prestige ("prestige is ultimately LIMITED")
+      return priced(c.slot![t - 1]!, t, 1 + step * copies, n.kind === 'slot' && n.max == null ? 0 : pr.slotBase + copies);
     }
     default: {
       const cost = priced(c.other![n.tier - 1]!, n.tier, 1, pr.otherNode[n.tier - 1]!);
@@ -181,6 +182,30 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
       return cost;
     }
   }
+}
+
+// ------------------------------------------------------------ output boosts (D-0453; base.md "Output boosts")
+
+const BOOST_GOODS = new Map<string, string[]>();
+/**
+ * D-0453: every good a production building can make (its starting goods, then its yields in tree order), each with its own endless
+ * output boost there. Data only, built once (callers treat it as read-only); a boost is offered only while the good is unlocked
+ * (week.ts unlockedGoods). The place in this list is the boost's choice id number (bo<building>g<n>).
+ */
+export function boostGoods(name: string): string[] {
+  let g = BOOST_GOODS.get(name);
+  if (!g) {
+    g = isProduction(name) ? [...new Set([...(BUILDINGS[name]?.base.goods ?? []), ...treeOf(name).filter(n => n.kind === 'yield').map(n => n.good!)])] : [];
+    BOOST_GOODS.set(name, g);
+  }
+  return g;
+}
+/** D-0453: a good's output factor at a building after `copies` boosts: 1 + pct × copies^power (P.base.boost; the balancer picks the curve). */
+export const boostFactor = (copies: number): number => 1 + P.base.boost.pct * Math.pow(Math.max(0, copies), P.base.boost.power);
+/** D-0453: the next copy's cost: gold only, never Prestige or goods; the good's tier sets the first copy, each next one ×growth; no cap. */
+export function boostCost(good: string, copies: number): Cost {
+  const tier = GOODS[good]?.tier ?? 1, bc = P.base.boost;
+  return { prestige: 0, gold: Math.round(bc.baseGold[tier - 1]! * Math.pow(bc.growth, copies)), wp: 0, materials: [], seed: null, tier };
 }
 
 // ------------------------------------------------------------ research (prestige.md "The research tree")

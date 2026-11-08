@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, bannerLines, isHalt, rationView, stockView, topBar } from '../engine/index';
+import { NEED_OF, P, bannerLines, choices, isHalt, rationView, stockView, topBar } from '../engine/index';
 import { BUILDINGS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -85,6 +85,12 @@ export function renderScreen(s: GameState, cs: Choice[]): string {
   const banner = s.phase === 'plan' && ['board', 'base'].includes(s.screen.name) ? bannerLines(s) : [];
   return [header(s), ...guide, ...banner, ...body, '', ...(list.length ? list : ['(no choices)'])].join('\n');
 }
+
+/**
+ * The choices the text UI lists and accepts (by id or number): the engine's, less the building card's upgrade buys (D-0453: every
+ * purchase is bought on Research, `show research`; the GUI card keeps its tree until the Research layout is built, D-0454).
+ */
+export const textChoices = (s: GameState): Choice[] => choices(s).filter(c => !(s.screen.name === 'building' && c.cmd.t === 'buy'));
 
 /** One event as a line (empty to skip). */
 export const eventLine = (e: GameEvent): string => (e.t === 'error' ? `! ${e.text}` : e.t === 'speech' ? `💬 ${e.text}` : e.text);

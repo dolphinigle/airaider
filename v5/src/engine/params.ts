@@ -145,6 +145,15 @@ export const P = {
     } as Record<string, [number, number][]>,
     // base.md Open details "Material rung" / balance.md: a tier-N cost is paid in the ladder's tier N−1 materials (T1, T2 wood)
     costMaterials: [['wood'], ['wood'], ['planks', 'stone'], ['iron', 'clay']] as string[][],
+    // D-0453: every good a production building makes has an endless output boost at that building, gold only (never Prestige or
+    // goods), no cap; every number a placeholder for the balancer (BT-008: the next copy about 4 to 8 weeks of that tier's surplus;
+    // "balancer should ddecide if its diminishing or not": power < 1 makes it diminishing)
+    boost: {
+      pct: 0.2,              // D-0453 ("eg +20% wood production"): each copy +20% of that good's base output at that building
+      power: 1,              // D-0453 (Claude's reading): factor = 1 + pct × copies^power; 1 additive, under 1 diminishing (tree.ts boostFactor)
+      baseGold: [80, 160, 320, 640], // D-0453 (E-0122 mock's placeholder): the first copy's gold by the good's tier T1–T4
+      growth: 1.25,          // D-0453 ("increasingly expensive"): each next copy costs this many times the last (tree.ts boostCost)
+    },
     slotCopyStep: 0.5,       // balance.md: each further slot copy +50% (D-0300: unlimited Jobs, each costlier)
     roomCopyStep: 0.25,      // balance.md: each further room or cell copy +25%
     targetStepWp: 40,        // D-0324 (Claude's reading): the listed "make until" choice raises a target by 40 WP of the good (40 wood, 10 iron)
@@ -204,7 +213,7 @@ export const P = {
   // ------------------------------------------------------------ Prestige and research (prestige.md, D-0292, D-0307; balance.md "Prestige")
   prestige: {
     perBuilding: 0,          // D-0363 (BT-001): the blanket per-building Prestige is removed (was 3, balance.md; E-0039 r1: was 2)
-    perUpgrade: 1,           // balance.md: each upgrade owned (each slot copy, room and cell)
+    perUpgrade: 1,           // balance.md: each upgrade owned (each slot copy, room and cell) that holds a Prestige entry; D-0455 (Claude's reading): an unlimited Job's slot holds none, so it adds none (an endless buy never makes Prestige: "prestige is ultimately LIMITED"); D-0453's boosts are no tree node and add none either
     perRelicStar: 1,         // balance.md: each relic placed gives its star (1–5)
     buildingPerTier: 13,     // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall); BT-001 (E-0101): 13, with buildingPerW the offset for the removed blanket 3 a building (without it a seed sat at held = in use for 100 weeks, 91% Prestige-walled)
     buildingPerW: 26,        //   + 20 × Σ worker W (BT-001, E-0101: 26) × (1 + building mods) ÷ the Job's max slots (E-0039 r1: was 12)
@@ -230,7 +239,7 @@ export const P = {
     },
     tierStep: [0, 3, 6, 10], // balance.md: the step to T2 / T3 / T4 (index 1–3)
     otherNode: [1, 2, 4, 6], // balance.md: any other node at T1–T4 (yield, toggle, special, effectiveness)
-    slotBase: 1,             // balance.md: Job slot 1 + copies already bought; room or cell 1 + copies past the start
+    slotBase: 1,             // balance.md: Job slot 1 + copies already bought (D-0455: an unlimited Job's slot 0, no Prestige); room or cell 1 + copies past the start
     relicSlotNode: 3,        // balance.md: the relic-slot node
   },
 

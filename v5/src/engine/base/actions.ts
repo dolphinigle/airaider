@@ -1,6 +1,7 @@
-// engine/base/actions.ts: the base screens' choices and the BaseCommands. Screens: base (+ Build), research, building
-// (its card and mini tree), jobs, dorm, cells, needs (one tab per need), stock (read only). Ids: bd rs up tog tick as un acc
-// rel unrel dis en (ARCHITECTURE.md "Choice ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
+// engine/base/actions.ts: the base screens' choices and the BaseCommands. Screens: base (+ Build), research (D-0453: every
+// purchase: research, builds, every building's tree, the output boosts), building (its card and mini tree), jobs, dorm, cells,
+// needs (one tab per need), stock (read only). Ids: bd rs ru bo up tog tick as un acc rel unrel dis en (ARCHITECTURE.md "Choice
+// ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
 
 import { P } from '../params';
 import { BUILDINGS, BUILDING_NAMES, DREADS, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, type RelicType, type SkillName } from '../data';
@@ -15,7 +16,7 @@ import {
   activeNodes, activeSlots, activeTier, applyEff, askText, buildingMods, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
   slotAsk, slotOpen, slotScore, slotWants, workerMods, workerW,
 } from './rules';
-import { NEED_OF, RELIC_NODE, baseSlots, buildCost, copyTier, goodValue, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
+import { NEED_OF, RELIC_NODE, baseSlots, boostCost, boostFactor, boostGoods, buildCost, copyTier, goodValue, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, hasAccess, needItems, needServing, prestigeSources, projectedPrestigeOutput, rationItems, unlockedGoods } from './week';
 
@@ -69,6 +70,55 @@ export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = acti
   else { const sh = shortOf(s, cost); if (sh.length) blocked = `short of ${sh.join(', ')}`; }
   return { copies, cost, blocked };
 }
+
+/** D-0453: one good's output boost at one building, as both UIs and the auto-player read it. */
+export interface BoostView {
+  building: string; good: string; tier: number;
+  copies: number;          // bought so far (no cap)
+  factor: number;          // its output factor now (tree.ts boostFactor)
+  next: number;            // ... after one more copy
+  cost: Cost;              // the next copy: gold only (prestige 0, no goods)
+  made: number;            // units of the good this building made last week
+  nextMade: number;        // ... had it run with one more copy (last week's WP)
+  gainGold: number;        // the extra units a week at the good's own work (its inputs are spent again), in gold (P.base.wpToGold)
+  payback: number | null;  // weeks the next copy takes to pay back at last week's production (null: none made last week)
+  blocked: string | null;  // why it can't be bought now (the Library first; short of gold), or null
+  id: string;              // its choice id on Research: bo<building's ledger place>g<the good's place in boostGoods>
+}
+/**
+ * D-0453: every output boost open now: each built production building's goods it makes now (starting goods and active yields), in
+ * ledger order. The Research screen (where the Library opens it, prestige.md: Research stays closed before it) lists them.
+ */
+export function boostView(s: GameState): BoostView[] {
+  const out: BoostView[] = [];
+  for (const name of BUILDING_NAMES) {
+    const b = s.base.buildings[name];
+    if (!b || !isProduction(name)) continue;
+    const open = new Set(unlockedGoods(s, b)), all = boostGoods(name);
+    all.forEach((good, k) => {
+      if (!open.has(good)) return;
+      const copies = b.boosts?.[good] ?? 0, cost = boostCost(good, copies), factor = boostFactor(copies), next = boostFactor(copies + 1);
+      const made = s.base.made?.[name]?.[good] ?? 0, nextMade = (made * next) / factor;
+      const gainGold = (nextMade - made) * unitWork(good) * P.base.wpToGold;
+      const blocked = !libraryOpen(s) ? 'build the Library first' : cost.gold > s.gold ? `short of gold (${cost.gold} g, have ${s.gold})` : null;
+      out.push({
+        building: name, good, tier: cost.tier, copies, factor: round2(factor), next: round2(next), cost, made: round1(made), nextMade: round1(nextMade),
+        gainGold: round1(gainGold), payback: gainGold > 1e-9 ? round1(cost.gold / gainGold) : null, blocked, id: `bo${BUILDING_NAMES.indexOf(name) + 1}g${k + 1}`,
+      });
+    });
+  }
+  return out;
+}
+const round2 = (x: number): number => Math.round(x * 100) / 100;
+/** D-0453: the boosts bought so far over the base (copies) and the gold they cost (each copy at its price then: boostCost is a pure function of the copy). */
+export function boostTotals(s: GameState): { copies: number; gold: number } {
+  let copies = 0, gold = 0;
+  for (const b of Object.values(s.base.buildings)) for (const [g, n] of Object.entries(b.boosts ?? {})) for (let k = 0; k < n; k++) { copies++; gold += boostCost(g, k).gold; }
+  return { copies, gold };
+}
+/** One boost as a line (both UIs' text): "wood at Work Yard ×1.2 → ×1.4 · 100 g · made 6 → 7 last week · pays back in ~16 wk". */
+export const boostText = (v: BoostView): string =>
+  `${v.good} at ${v.building}: ${v.copies} bought, ×${v.factor} → ×${v.next} · next ${v.cost.gold} g, no Prestige · made ${v.made} → ${v.nextMade} last week · ${v.payback != null ? `pays back in ~${v.payback} wk` : 'none made last week'}`;
 
 /**
  * Next week's projected Prestige held if `delta` changes now (relic moves), and the entries it would dim (D-0292, D-0308).
@@ -173,7 +223,7 @@ export function baseChoices(s: GameState): Choice[] {
   const sc = s.screen;
   switch (sc.name) {
     case 'base': return buildChoices(s);
-    case 'research': return [...researchChoices(s), ...buildChoices(s), ...entryChoices(s, () => true), ...treeChoices(s)];
+    case 'research': return [...researchChoices(s), ...buildChoices(s), ...treeBuyChoices(s), ...boostChoices(s), ...entryChoices(s, () => true), ...treeChoices(s)];
     case 'building': return sc.id && s.base.buildings[sc.id] ? buildingChoices(s, s.base.buildings[sc.id]!) : [];
     case 'jobs': return jobsChoices(s);
     case 'training': return s.base.buildings[TRAINING] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[TRAINING]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[TRAINING]!])] : trainingChoices(s);
@@ -207,6 +257,32 @@ function researchChoices(s: GameState): Choice[] {
   const rc = relicNodeCost();
   if (relicNodeReady(s) && !shortOf(s, rc).length) out.push({ id: 'rsrelic', label: `Research ${RELIC_NODE}: a relic slot in every building (${costText(rc)})`, group: 'research', cmd: { t: 'research', building: RELIC_NODE }, preview: { ...rc } });
   return out;
+}
+
+/**
+ * D-0453: Research holds every purchase: each built building's tree nodes that can be bought now (the same `buy` command as its
+ * card's up<n>), ids stable across buys: ru<the building's ledger place>n<the node's place in its tree>.
+ */
+function treeBuyChoices(s: GameState): Choice[] {
+  const out: Choice[] = [];
+  for (const name of BUILDING_NAMES) {
+    const b = s.base.buildings[name];
+    if (!b) continue;
+    const act = activeNodes(s, b);
+    treeOf(name).forEach((n, i) => {
+      const st = nodeState(s, b, n, act);
+      if (!st.blocked) out.push({ id: `ru${BUILDING_NAMES.indexOf(name) + 1}n${i + 1}`, label: `Buy ${name}: ${nodeLabel(b, n, st.copies)} (${costText(st.cost, s)})`, group: 'upgrade', cmd: { t: 'buy', building: name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
+    });
+  }
+  return out;
+}
+/** D-0453: the output boosts that can be bought now (gold only), each with its cost, output now and next, and payback. */
+function boostChoices(s: GameState): Choice[] {
+  return boostView(s).filter(v => !v.blocked).map(v => ({
+    id: v.id, label: `Boost ${v.good} at ${v.building} (copy ${v.copies + 1}: ×${v.factor} → ×${v.next}; ${v.cost.gold} g, no Prestige; ${v.payback != null ? `pays back in ~${v.payback} wk` : 'none made last week'})`,
+    group: 'boost', cmd: { t: 'boost', building: v.building, good: v.good },
+    preview: { gold: v.cost.gold, prestige: 0, copies: v.copies, factor: v.factor, next: v.next, made: v.made, nextMade: v.nextMade, payback: v.payback },
+  }));
 }
 
 /** prestige.md "The mock": an owned building's node opens its own tree (rsb<n>: the building card, by grid order). */
@@ -515,7 +591,8 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       const lbl = nodeLabel(b, n, st.copies), copy = st.copies + 1;
       pay(s, st.cost);
       b.nodes[n.id] = copy;
-      newEntry(s, { kind: 'upgrade', building: b.name, node: n.max === 1 ? n.id : `${n.id}#${copy}`, label: `${b.name}: ${lbl}`, cost: st.cost.prestige });
+      // D-0455: a node that costs no Prestige (an unlimited Job's slot) holds no entry: it never dims and has no Disable
+      if (st.cost.prestige > 0) newEntry(s, { kind: 'upgrade', building: b.name, node: n.max === 1 ? n.id : `${n.id}#${copy}`, label: `${b.name}: ${lbl}`, cost: st.cost.prestige });
       if (n.kind === 'tier') b.tier = Math.max(b.tier, n.tier) as BuildingState['tier'];
       if (n.kind === 'slot') b.jobs[n.job!]!.slots++;
       if (n.kind === 'room') b.rooms.push({ variant: b.rooms.length % 4, occupant: null });
@@ -524,6 +601,16 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       tally(s, 'upgrade');
       ev.push({ t: 'upgraded', building: b.name, node: n.id, text: `${b.name}: bought ${lbl} (${costText(st.cost)}).` });
       applyEff(s);
+      return;
+    }
+    case 'boost': { // D-0453: gold only, no Prestige entry (never dims, no Disable), no cap
+      const b = s.base.buildings[cmd.building], v = boostView(s).find(x => x.building === cmd.building && x.good === cmd.good);
+      if (!b || !v) return err(ev, `${cmd.building} makes no ${cmd.good} to boost now.`);
+      if (v.blocked) return err(ev, `${cmd.good} boost at ${cmd.building}: ${v.blocked}.`);
+      s.gold -= v.cost.gold;
+      b.boosts = { ...(b.boosts ?? {}), [cmd.good]: v.copies + 1 };
+      tally(s, 'boost');
+      ev.push({ t: 'upgraded', building: b.name, node: `boost:${cmd.good}`, text: `${b.name}: ${cmd.good} output ×${v.factor} → ×${v.next} (boost ${v.copies + 1}, ${v.cost.gold} g; no Prestige).` });
       return;
     }
     case 'disable': case 'enable': {

@@ -17,7 +17,7 @@ import {
 } from './rules';
 import { TRAINING, lessonLines, taughtStudents } from './training';
 import { claimRungs } from './ladder';
-import { NEED_OF, WORK_ORDER, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
+import { NEED_OF, WORK_ORDER, boostFactor, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
 const EPS = 1e-9;
@@ -51,6 +51,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
   const taught = taughtStudents(s, away); // D-0405: a taught student's home Job idles this week
   s.base.flows = {};
   s.base.output = {};
+  s.base.made = {};
   for (const name of WORK_ORDER) {
     const b = s.base.buildings[name];
     if (!b) continue;
@@ -79,6 +80,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
     s.base.output[name] = out;
     // D-0406: an Output event scales the goods a production building makes, never its work output (work output is exempt)
     const made = isProduction(name) && out > 0 ? produce(s, b, act, out * outputMult(s, name)) : {};
+    if (Object.keys(made).length) s.base.made[name] = made; // D-0453: the boosts' payback reads last week's making per building
     present.forEach((m, i) => {
       const share = raw > 0 ? powers[i]! / raw : 0;
       lines.push({ unit: m.id, building: name, job: jobs[wi]!.name, wp: out * share, made: Object.fromEntries(Object.entries(made).map(([g, n]) => [g, n * share])) });
@@ -100,7 +102,9 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
  * D-0300, D-0302, D-0324: lowest stock first among the ticked, unlocked goods below their make-until target (a good with no
  * target always counts), again and again until the week's WP is spent; a unit costs its own work and consumes its recipe's
  * inputs; the last step is fractional and stops at the target; a good whose inputs are short is skipped; among recipes, the
- * first with inputs in stock is used (base.md Open details "Production picks").
+ * first with inputs in stock is used (base.md Open details "Production picks"). D-0453: a good's output boosts at this building
+ * divide its unit work by boostFactor (more units of that good from the same WP; its recipe's inputs per unit unchanged), so only
+ * that good's units at that building scale; the WP (E, events' outputMult) are untouched.
  */
 function produce(s: GameState, b: BuildingState, act: Record<string, number>, wp: number): Record<string, number> {
   const unlocked = new Set(unlockedGoods(s, b, act)), targets = b.targets ?? {};
@@ -110,7 +114,7 @@ function produce(s: GameState, b: BuildingState, act: Record<string, number>, wp
   for (let guard = 0; wp > EPS && guard < 10000; guard++) {
     const g = goods.filter(x => !skip.has(x) && room(x) > EPS).sort((x, y) => (s.stock[x] ?? 0) - (s.stock[y] ?? 0))[0];
     if (!g) break;
-    const work = unitWork(g), step = Math.min(1, wp / work, room(g));
+    const work = unitWork(g) / boostFactor(b.boosts?.[g] ?? 0), step = Math.min(1, wp / work, room(g));
     const recipes = GOODS[g]?.sources.find(x => x.building === b.name)?.recipes ?? [];
     const recipe = recipes.length ? recipes.find(r => r.every(x => (s.stock[x] ?? 0) + EPS >= step)) : [];
     if (!recipe) { skip.add(g); continue; }

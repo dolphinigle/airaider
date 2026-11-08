@@ -1,13 +1,14 @@
 // Text views of the base module's screens: base grid, jobs, building card, dorm, cells, needs, stock, research (base agent's
 // file). Reads state and the engine's read helpers only; no rules here (ui-ai.md "Screens", D-0317, D-0318, D-0320).
 
-import type { BuildingState, GameState, Merc } from '../../engine/types';
-import { BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
+import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
+import { BUILDINGS, DREADS, JOBS, LEDGER, NEEDS, RESEARCH } from '../../engine/data';
 import {
   P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
   materialSummary, relicSummary, relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, previewWeek, stockView, fitLines, NEED_OF, RELIC_NODE,
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
+  boostText, boostTotals, boostView, choices,
   drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
@@ -88,14 +89,9 @@ const BUILDING: Render = s => {
     const seated = pitStudents(s);
     out.push(`  Captive lessons: ${seated.length}/${P.captives.pitSeats} seats, about ${Math.round(pitOutput(s) * P.captives.xpPerWp)} skill XP a week each (${P.captives.xpPerWp} a WP of the Trainer's output): ${seated.map(c => `${c.name} ${c.pitSkill} ${c.skills[c.pitSkill!]?.level ?? '?'}${captiveLesson(s, c).why ? ` (paused: ${captiveLesson(s, c).why})` : ''}`).join(', ') || 'none'}${s.roster.pens.length ? '' : ' (no captives in the pens)'}`);
   }
-  out.push('  Tree (T = opens at tier; ◆ Prestige):');
-  for (const n of treeOf(b.name)) {
-    const st = nodeState(s, b, n, act);
-    const own = n.max === 1 ? (st.copies ? (act[n.id] ? 'OWNED' : 'DARK') : '') : `${st.copies}${n.max != null ? `/${n.max}` : ''}${(act[n.id] ?? 0) < st.copies ? ` (${act[n.id] ?? 0} on)` : ''}`;
-    const what = n.good && n.good !== n.label ? ` → ${n.good}` : n.consumes ? ` uses ${n.consumes.join('/')}` : '';
-    const shownCost = st.blocked === 'maxed' ? nodeCost(b.name, n, Math.max(0, st.copies - 1)) : st.cost;
-    out.push(`    ${n.parent === 'b' ? '' : '  '}${n.label}${what} T${n.tier} ${own} · ${st.blocked === 'maxed' ? 'cost' : 'next'} ${costText(shownCost, s)}${st.blocked && st.blocked !== 'maxed' ? ` (${st.blocked})` : ''}`);
-  }
+  // D-0453: every purchase is on Research; the card names how many of its upgrades and boosts can be bought there now
+  const buyable = treeOf(b.name).filter(n => !nodeState(s, b, n, act).blocked).length, boosts = boostView(s).filter(v => v.building === b.name);
+  out.push(`  Upgrades: bought on Research (show research, the ${BUILDINGS[b.name]!.category} group): ${buyable} of its tree's nodes can be bought now${boosts.length ? `; output boosts ${boosts.map(v => `${v.good} ×${v.factor}`).join(', ')}` : ''}`);
   const es = s.base.prestige.entries.filter(e => e.building === b.name);
   if (es.length) out.push(`  In use: ${es.map(e => `${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}`).join(' · ')}`);
   return out;
@@ -225,26 +221,65 @@ const PRESTIGE: Render = s => {
   ];
 };
 
+/** One tree node of a built building on Research (D-0453): state, cost, and its buy id or why it can't be bought. */
+function nodeLine(s: GameState, b: BuildingState, n: ReturnType<typeof treeOf>[number], act: Record<string, number>, cs: Choice[]): string {
+  const st = nodeState(s, b, n, act);
+  const own = n.max === 1 ? (st.copies ? (act[n.id] ? 'OWNED' : 'DARK') : '') : `${st.copies}${n.max != null ? `/${n.max}` : ''}${(act[n.id] ?? 0) < st.copies ? ` (${act[n.id] ?? 0} on)` : ''}`;
+  const what = n.good && n.good !== n.label ? ` → ${n.good}` : n.consumes ? ` uses ${n.consumes.join('/')}` : '';
+  const shownCost = st.blocked === 'maxed' ? nodeCost(b.name, n, Math.max(0, st.copies - 1)) : st.cost;
+  const buy = cs.find(c => c.cmd.t === 'buy' && c.cmd.building === b.name && c.cmd.node === n.id);
+  const state = buy ? `[${buy.id}] buy` : st.blocked === 'maxed' ? 'cost' : 'next';
+  return `      ${n.parent === 'b' ? '' : '  '}${n.label}${what} T${n.tier} ${own}${own ? ' ' : ''}· ${state} ${costText(shownCost, s)}${n.max == null ? ' (no ◆: unlimited)' : ''}${st.blocked && st.blocked !== 'maxed' ? ` (${st.blocked})` : ''}`;
+}
+
+/**
+ * D-0453: Research is the one place every purchase is bought: research (◆ only), Build, each built building's own tree, the relic-slot
+ * node and the output boosts, in ONE listing grouped by base group (the ledger's categories), each line with its cost, its state,
+ * why it is locked, and the id that buys it; then the endless gold-only boosts, best payback first, and the in-use list.
+ */
 const RESEARCH_SCREEN: Render = s => {
-  const inUse = prestigeInUse(s), held = s.base.prestige.held;
-  if (!libraryOpen(s)) return ['Research is closed: build the Library first (it opens Prestige and research, unstaffed).'];
-  const proj = projectDims(s, 0);
-  const out = [`Prestige held ${held} · in use ${inUse} · free ${held - inUse} · gold ${s.gold} · next week's projection ${proj.held}${proj.dims.length ? ` (would dim: ${proj.dims.map(d => `${d.label} ${pct(d.eff)}`).join(', ')})` : ''}`];
-  const sources = Object.entries(s.base.prestige.sources).map(([k, v]) => `${k} ${v}`).join(', ');
-  if (sources) out.push(`  Sources last count: ${sources}`);
-  const open = researchOpen(s);
-  for (const sec of RESEARCH.sections) {
-    const owned = sec.nodes.filter(n => s.base.research.includes(n.id)).map(n => `${n.id}${s.base.buildings[n.id] ? '' : ' (unbuilt)'}`);
-    const next = open.filter(r => r.section === sec.name).map(r => `${r.id} ◆${r.cost}${r.ready ? '' : ` (after ${RESEARCH.sections.flatMap(x => x.nodes).find(n => n.id === r.id)?.parents.join('/')})`}`);
-    out.push(`${sec.name}: owned ${owned.join(', ') || '-'}${next.length ? ` · open ${next.join(', ')}` : ''}`);
+  const inUse = prestigeInUse(s), held = s.base.prestige.held, lib = libraryOpen(s), cs = choices(s);
+  const out: string[] = [];
+  if (lib) {
+    const proj = projectDims(s, 0);
+    out.push(`Prestige held ${held} · in use ${inUse} · free ${held - inUse} · gold ${s.gold} · next week's projection ${proj.held}${proj.dims.length ? ` (would dim: ${proj.dims.map(d => `${d.label} ${pct(d.eff)}`).join(', ')})` : ''}`);
+    const sources = Object.entries(s.base.prestige.sources).map(([k, v]) => `${k} ${v}`).join(', ');
+    if (sources) out.push(`  Sources last count: ${sources}`);
+  } else out.push(`Research is closed: build the Library first (it opens Prestige, research, the upgrades and the output boosts). Gold ${s.gold}.`);
+  out.push('Every purchase is here: research costs ◆ only and opens Build (goods and gold); a built building\'s upgrades cost ◆, goods and gold (an unlimited Job\'s slot no ◆); output boosts gold only. ◆ is limited: endless buys never use it.');
+  const open = new Map(researchOpen(s).map(r => [r.id, r]));
+  const node = (id: string) => RESEARCH.sections.flatMap(x => x.nodes).find(n => n.id === id);
+  for (const cat of [...new Set(LEDGER.buildings.map(b => b.category))]) {
+    out.push(`== ${cat} ==`);
+    for (const name of RESEARCH_ORDER.filter(n => BUILDINGS[n]?.category === cat)) {
+      const b = s.base.buildings[name], r = open.get(name);
+      const res = cs.find(c => c.cmd.t === 'research' && c.cmd.building === name), bd = cs.find(c => c.cmd.t === 'build' && c.cmd.building === name);
+      const e = s.base.prestige.entries.find(x => x.kind === 'research' && x.building === name);
+      let line: string;
+      if (b) line = `${name} · built T${b.tier}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${e ? ` · research ◆${e.cost} ${e.disabled ? 'DISABLED' : 'in use'}` : ''}`;
+      else if (s.base.research.includes(name)) { const c = buildCost(name), sh = shortOf(s, c); line = `${name} · researched, not built · ${bd ? `[${bd.id}] build` : 'build'} ${costText(c, s)}${sh.length ? ` (short of ${sh.join(', ')})` : ''}`; }
+      else if (r?.ready) line = `${name} · ${res ? `[${res.id}] research` : 'research'} ◆${r.cost}${res ? '' : ` (${lib ? `needs ◆${r.cost} free` : 'build the Library first'})`}; then build ${costText(buildCost(name), s)}`;
+      else line = `${name} · locked: research ${node(name)?.parents.join(' / ') ?? '?'} first (◆${r?.cost ?? '?'})`;
+      out.push(`  ${line}`);
+      if (b) { const act = activeNodes(s, b); for (const n of treeOf(name)) out.push(nodeLine(s, b, n, act, cs)); }
+    }
   }
-  const rc = relicNodeCost(), rsh = shortOf(s, rc); // the cost shows here too: its choice is listed only once affordable (playtest round 6)
-  out.push(`${RELIC_NODE}: ${s.base.relicSlots ? 'owned' : relicNodeReady(s) ? `open · ${costText(rc, s)}${rsh.length ? ` (short of ${rsh.join(', ')})` : ''}` : 'opens once any building reaches tier 2'}`);
-  out.push('In use (oldest first):');
-  s.base.prestige.entries.forEach((e, i) => out.push(`  ${i + 1}. ${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}`));
-  out.push('(Open a building\'s own tree: rsb<n>; Buy, Disable and Enable work on its card too.)');
+  const rc = relicNodeCost(), rsh = shortOf(s, rc), rn = cs.find(c => c.id === 'rsrelic'); // the cost shows here too: its choice is listed only once affordable (playtest round 6)
+  out.push(`${RELIC_NODE}: ${s.base.relicSlots ? 'owned' : relicNodeReady(s) ? `${rn ? `[${rn.id}] research` : 'open'} · ${costText(rc, s)}${rsh.length ? ` (short of ${rsh.join(', ')})` : ''}` : 'opens once any building reaches tier 2'}`);
+  // D-0453: the endless output boosts, gold only: the best payback first (none made last week: last)
+  const bv = boostView(s).sort((a, z) => (a.payback ?? Infinity) - (z.payback ?? Infinity));
+  const spent = boostTotals(s).gold;
+  out.push(`Output boosts (endless, gold only, no Prestige; each copy +${pct(P.base.boost.pct)} of that good's base output at that building, each next copy dearer; ${spent} g spent so far):`);
+  for (const v of bv) { const c = cs.find(x => x.id === v.id); out.push(`  ${c ? `[${c.id}] ` : ''}${boostText(v)}${v.blocked ? ` (${v.blocked})` : ''}`); }
+  if (!bv.length) out.push('  (none yet: a built gatherer or workshop opens one for each good it makes)');
+  if (lib) {
+    out.push('In use (oldest first):');
+    s.base.prestige.entries.forEach((e, i) => out.push(`  ${i + 1}. ${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}`));
+    out.push('(Open a building\'s card: rsb<n>; Disable and Enable work on its card too.)');
+  }
   return out;
 };
+const RESEARCH_ORDER = RESEARCH.sections.flatMap(sec => sec.nodes.map(n => n.id));
 
 export const BASE_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   base: BASE, jobs: JOBS_BOARD, training: TRAINING_SCREEN, building: BUILDING, dorm: housing('Dormitory'), cells: housing('Captive Quarters'),

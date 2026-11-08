@@ -14,12 +14,12 @@ import { START_RESEARCH } from '../data';
 import type { BaseState, BuildingState, GameState } from '../types';
 import { activeNodes, buildingMods, fitsSlot, relicIn } from './rules';
 import { makeBuilding } from './actions';
-export type { SlotFit } from './actions';
+export type { BoostView, SlotFit } from './actions';
 export type { FedShares } from './week';
 import { dropLessons } from './training';
 import { dropLoans } from '../contracts/read';
 
-export { applyBaseCommand, awayCost, baseChoices, dreadStatus, fitLines, slotFits, housingFull, buildable, hashAsk, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unstaffedNeeds } from './actions';
+export { applyBaseCommand, awayCost, baseChoices, boostText, boostTotals, boostView, dreadStatus, fitLines, slotFits, housingFull, buildable, hashAsk, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unstaffedNeeds } from './actions';
 export { SHORTAGE_RULE, accessLock, hasAccess, isConsumed, noFed, rationItems, liftDims, recountPrestige, runHomeWork, consumeNeeds, needsShort, setMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeOutput } from './week';
 export { claimRungs, nextRung, rung, rungAt, rungFor, rungsPaid } from './ladder';
 export type { Rung, RungKind, RungView } from './ladder';
@@ -27,7 +27,7 @@ export { activeNodes, activeSlots, activeTier, nodeEffs, canWork, costText, ownG
   askText, fitsSlot, slotAsk, slotUnit, syncWorn, unfitText } from './rules';
 export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, placesLeft, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
 export type { LessonStatus } from './training';
-export { RELIC_NODE, baseSlots, buildCost, buildTier, goodValue, isHousing, isProduction, needItems, nodeCost, treeOf, unitWork, NEED_OF } from './tree';
+export { RELIC_NODE, baseSlots, boostCost, boostFactor, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, isHousing, isProduction, needItems, nodeCost, treeOf, unitWork, NEED_OF } from './tree';
 
 // ------------------------------------------------------------ the opening
 
@@ -37,7 +37,7 @@ export function newBase(): BaseState {
   P.start.buildings.forEach((b, i) => { buildings[b] = makeBuilding(b, i); });
   return {
     buildings, research: [...START_RESEARCH], relicSlots: false,
-    lessons: [], prestige: { held: 0, entries: [], sources: {} }, noAccess: {}, flows: {}, output: {},
+    lessons: [], prestige: { held: 0, entries: [], sources: {} }, noAccess: {}, flows: {}, output: {}, made: {},
   };
 }
 

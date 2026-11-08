@@ -6,7 +6,7 @@
 import { useMemo, useState } from 'react';
 import type { GameState } from '../../engine/types';
 import { JOBS, RESEARCH, RESEARCH_NODES, type ResearchNode } from '../../engine/data';
-import { RELIC_NODE, buildCost, costText, libraryOpen, prestigeInUse, projectDims, researchOpen, shortOf } from '../../engine/index';
+import { P, RELIC_NODE, boostText, boostView, buildCost, costText, libraryOpen, prestigeInUse, projectDims, researchOpen, shortOf } from '../../engine/index';
 import { byId, findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
 import { ScreenHead } from './common';
@@ -81,6 +81,28 @@ function Detail({ s, id, cs, send }: { s: GameState; id: string } & Pick<ScreenP
   );
 }
 
+/**
+ * D-0453: the endless gold-only output boosts, a plain list until the Research layout (E-0122, D-0454) is built: each good a built
+ * gatherer or workshop makes, best payback first, with its Buy (the `boost` choice). The tree's upgrades stay on the building cards
+ * meanwhile (their `buy` choices are listed here too, for the text UI).
+ */
+function Boosts({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
+  const bv = boostView(s).sort((a, z) => (a.payback ?? Infinity) - (z.payback ?? Infinity));
+  if (!bv.length) return null;
+  return (
+    <div className="box">
+      <h3>Output boosts</h3>
+      <p className="note small">Endless, gold only: each copy +{Math.round(P.base.boost.pct * 100)}% of that good's base output at that building, each next copy dearer. No Prestige: Prestige is limited, endless buys never use it.</p>
+      {bv.map(v => (
+        <div key={v.id} className="row spread">
+          <span>{boostText(v)}</span>
+          <ChoiceBtn c={byId(cs, v.id)} send={send} kind="small go" why={v.blocked ?? ''}>Buy {v.cost.gold} g</ChoiceBtn>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 export function Research({ s, cs, send }: ScreenProps) {
   const sections = RESEARCH.sections;
   const [tab, setTab] = useState(sections.find(x => x.name === 'Production')?.name ?? sections[0]!.name);
@@ -151,7 +173,8 @@ export function Research({ s, cs, send }: ScreenProps) {
           </div>
         </aside>
       </div>
-      <Rest cs={cs} send={send} handled={['research', 'build', 'open', 'disable', 'enable']} />
+      <Boosts s={s} cs={cs} send={send} />
+      <Rest cs={cs} send={send} handled={['research', 'build', 'open', 'disable', 'enable', 'buy', 'boost']} />
     </section>
   );
 }

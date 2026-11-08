@@ -9,7 +9,7 @@ import type { Choice, GameEvent, GameState } from '../engine/types';
 import { autoPick, setIgnoreOptional } from './policy';
 import { applySets, bench } from './bench';
 import { calib, curve } from './calib';
-import { eventLine, renderScreen } from './screen';
+import { eventLine, renderScreen, textChoices } from './screen';
 import { aiOptions, printAiLog, renderPrompts, settleAi } from './ai';
 import type { AiOptions } from '../ai/index';
 
@@ -96,39 +96,39 @@ async function main(): Promise<void> {
       s = await settled(newGame({ seed: Number(flags.seed ?? 1) }));
       save(path, s);
       console.log(`seed ${s.seed}`);
-      console.log(renderScreen(s, choices(s)));
+      console.log(renderScreen(s, textChoices(s)));
       return;
     case 'show': {
       s = load(path);
       const name = rest[0]; // ui-ai.md Open details: `show <screen>` opens any screen by name (the same 'open' choice the GUI sends)
       if (name && name !== s.screen.name) {
-        const cs = choices(s), home = s.screen.from ?? (s.phase === 'plan' ? 'base' : s.phase); // `show base` from a base screen: back
+        const cs = textChoices(s), home = s.screen.from ?? (s.phase === 'plan' ? 'base' : s.phase); // `show base` from a base screen: back
         const c = (name === home ? cs.find(x => x.cmd.t === 'back') : undefined)
           ?? cs.find(x => x.cmd.t === 'open' && x.cmd.screen === name && !x.cmd.id) ?? cs.find(x => x.id === name && x.cmd.t === 'open');
         if (!c) { console.log(`! Can't open "${name}" from ${s.phase}/${s.screen.name}.`); return; }
         s = await settled(apply(s, c, false));
         save(path, s);
       }
-      console.log(flags.json === 'true' ? JSON.stringify(s, null, 1) : renderScreen(s, choices(s)));
+      console.log(flags.json === 'true' ? JSON.stringify(s, null, 1) : renderScreen(s, textChoices(s)));
       return;
     }
     case 'do':
       s = load(path);
       if (!rest.length) throw new Error('do <choice id or number> [...]');
       for (const key of rest) {
-        const c = find(choices(s), key);
+        const c = find(textChoices(s), key);
         if (!c) { console.log(`! No choice "${key}" now.`); break; }
         s = await settled(apply(s, c));
       }
       save(path, s);
-      console.log(renderScreen(s, choices(s)));
+      console.log(renderScreen(s, textChoices(s)));
       return;
     case 'auto':
       applySets(flags.set);
       setIgnoreOptional(flags.ignore === 'true'); // BT-011: the player who ignores the pens and the forge
       s = await autoWeeks(load(path), Number(flags.weeks ?? 1), flags.quiet !== 'false');
       save(path, s);
-      console.log(renderScreen(s, choices(s)));
+      console.log(renderScreen(s, textChoices(s)));
       return;
     case 'bench':
       bench(Number(flags.seeds ?? 4), Number(flags.weeks ?? 120), flags.set, Number(flags.from ?? 1), flags.profile, flags.ignore === 'true');
@@ -146,7 +146,7 @@ async function main(): Promise<void> {
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
       save(path, s);
-      console.log(renderScreen(s, choices(s)));
+      console.log(renderScreen(s, textChoices(s)));
       return;
     }
     case 'retreat': { // D-0326: a Retreat pressed mid-fight, at a chosen second (text parity with the GUI's Retreat button)
@@ -156,7 +156,7 @@ async function main(): Promise<void> {
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
       save(path, s);
-      console.log(renderScreen(s, choices(s)));
+      console.log(renderScreen(s, textChoices(s)));
       return;
     }
     case 'target': { // D-0324: a make-until target, any number, outside choices (text parity with the Building card's box)
@@ -166,7 +166,7 @@ async function main(): Promise<void> {
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
       save(path, s);
-      console.log(renderScreen(s, choices(s)));
+      console.log(renderScreen(s, textChoices(s)));
       return;
     }
     case 'ailog': printAiLog(flags); return;
