@@ -26,9 +26,17 @@ Claude's reading (numbers are placeholders for the balancer, D-0321):
 2. The merc's own rolled attributes stay whole numbers; only the relic's contribution is fractional. Cards and the forge show it with one decimal: "CON 12 (12.5 with the relic)". The text UI shows the same.
 3. A building slot that wants the Job skill's attribute scores by the quality's stars as before (D-0431); nothing about the slot score changes.
 
+### Later the same day: stored as integers
+
+Designer, verbatim (2026-11-08):
+
+> for these "fractional values", ensure they are actually stored as integers. just that its stored at multiplied by 10 or something. we dont want fractional hell.
+
+Claude's reading: every fractional value this ruling introduces is **stored and passed as whole tenths**, never as a float in state or params: the relic's Attribute bonus (0.5 a star is `5`, cap 2 is `20`) and, for the same reason, the relic's Skill bonus (0.4 a star is `4`, cap 2 is `20`; `P.relic.skillPerStar`/`attrPerStar`/`caps` become `...Tenths`). The merc's effective attribute for a relic is the whole attribute x 10 plus the tenths; the display divides by 10 once, at the edge (one decimal in GUI and CLI). Formulas that already derive an unrounded factor from it (D-0325, D-0346) compute that transiently and never save it. The same rule is the default for any later fractional value that lives in state (use tenths, or hundredths where one decimal is too coarse).
+
 ## Consequences
 
-- Build, after the D-0449 build finishes (the tree is in use): `P.relic.attrPerStar` 1 to 0.5 and `attrCap` 3 to 2, remove any rounding of the effective attribute, one-decimal display in GUI and CLI, tests. Forge.md Open and mercs.md follow in the same change.
+- Build, after the D-0449 build finishes (the tree is in use): `P.relic.attrPerStar` 1 to 5 tenths and `attrCap` 3 to 20 tenths (skill: 4 and 20 tenths, see the later block), remove any rounding of the effective attribute, one-decimal display in GUI and CLI, tests. Forge.md Open and mercs.md follow in the same change.
 - The balancer sizes the number (BT-010: one slot, small and bounded).
 
 ## Options considered
