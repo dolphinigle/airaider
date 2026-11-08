@@ -38,7 +38,13 @@ export function questPrompt(r: QuestReq): AiPrompt {
   Object.assign(props, { foes: arr(str, r.foes), boss: str, title: str, hook: str });
   if (r.drops.length) {
     // "plain" reads as the style word here; D-0466: a find's Guaranteed leans are given facts the line may name
-    const finds = list(r.drops.map(d => `${an(`${d.star === 'plain' ? 'common' : d.star} ${KIND[d.kind] ?? d.kind}`)}${d.leans?.length ? ` known for ${list(d.leans.map(k => gloss(k)))}` : ''}`));
+    // X2 (zero-context check): finds apart with semicolons and a find's leans joined by "and", so a lean never reads as another find
+    // a find's Trait leans say what it is: a gender stands for "person", a race, body word or Type before the kind
+    const finds = r.drops.map(d => {
+      const is = d.is ?? [], gender = is.find(w => w === 'man' || w === 'woman'), adj = is.filter(w => w !== gender);
+      const kind = (KIND[d.kind] ?? d.kind).replace('a person', gender ? `a ${gender}` : 'a person');
+      return `${an(`${d.star === 'plain' ? 'common' : d.star} ${[...adj, kind].join(' ')}`)}${d.leans?.length ? ` known for ${d.leans.map(k => gloss(k)).join(' and ')}` : ''}`;
+    }).join('; ');
     lines.push(`drops: a line for each find the squad can bring home (${finds}${r.drops.length > 1 ? ', in this order' : ''}): under ten words on how it looks and where it waits, shaped "a [look] [person or thing] from [a spot there]". Call a person by their trade or their look.`);
     props.drops = arr(str, r.drops.length);
   }

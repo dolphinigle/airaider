@@ -4,7 +4,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { P, choices, newGame, step } from '../engine/index';
+import { P, choices, newGame, pullCards, pullOrRevealText, step } from '../engine/index';
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { autoPick, setIgnoreOptional } from './policy';
 import { applySets, bench } from './bench';
@@ -56,7 +56,13 @@ const BLOW = new Set(['hit', 'heal', 'token']);
 const printEvent = (e: GameEvent): void => { if (!FULL_FIGHTS && BLOW.has(e.t)) return; const l = eventLine(e); if (l) console.log(l); };
 function apply(s: GameState, c: Choice, print = true): GameState {
   const r = step(s, c.cmd);
-  if (print) { console.log(`> [${c.id}] ${c.label}`); for (const e of r.events) printEvent(e); }
+  if (print) {
+    console.log(`> [${c.id}] ${c.label}`);
+    // X2 (E-0127, text-UI parity): a reveal prints as the GUI shows it: one ticket step by step, several as the result screen
+    const pull = pullOrRevealText(pullCards(r.state, r.events));
+    for (const e of r.events) if (!pull.length || e.t !== 'reveal') printEvent(e);
+    for (const l of pull) console.log(l);
+  }
   else for (const e of r.events) if (e.t === 'error') console.log(`! ERROR: ${e.text}`);
   return r.state;
 }

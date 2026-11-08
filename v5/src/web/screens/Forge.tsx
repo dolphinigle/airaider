@@ -13,6 +13,7 @@ import { ChoiceBtn } from '../ui';
 import { ScreenHead } from './common';
 import { FitList, MaterialCard, RelicCard, Rest } from './parts';
 import type { ScreenProps } from './props';
+import { StarRow, starNum } from '../icons';
 
 export function Forge({ s, cs, send }: ScreenProps) {
   const d = normDraft(s, s.roster.draft), p = d && forgePreview(s, d), go = byId(cs, 'fgo'), last = lastForged(s);
@@ -46,7 +47,7 @@ export function Forge({ s, cs, send }: ScreenProps) {
         <div className="fcol">
           <div className="box">
             {d && p ? <>
-              <h3>Forge · {p.material.name} <span className="stars">{starText(p.material.star)}</span></h3>
+              <h3 className="row">Forge · {p.material.name} <StarRow n={p.material.star} tip={[`Base star ${starNum(p.material.star)}, real`, 'it becomes Craftsmanship']} focus /></h3>
               <div className="frow">
                 <label htmlFor="fty">1. Type</label>
                 <select id="fty" className="csel" value={d.type} onChange={e => { const c = pick(`fty${RELIC_TYPES.indexOf(e.target.value as never) + 1}`); if (c) send(c); }}>
@@ -72,10 +73,10 @@ export function Forge({ s, cs, send }: ScreenProps) {
                   </select>
                 </span>
               </div>
-              <p className="note small">Threshold for a {starText(p.material.star)} Material: {p.threshold}. {p.forger.unit ? `${p.forger.name}'s` : 'The roster\'s'} {p.forger.skill} is {p.forger.level}{p.short ? `: ${p.short} short, so each cost is ×${r1(p.mult)} and the spread is wider.` : ': met, so more skill adds nothing.'}</p>
+              <p className="note small">Threshold for a {starNum(p.material.star)} Material: {p.threshold}. {p.forger.unit ? `${p.forger.name}'s` : 'The roster\'s'} {p.forger.skill} is {p.forger.level}{p.short ? `: ${p.short} short, so each cost is ×${r1(p.mult)} and the spread is wider.` : ': met, so more skill adds nothing.'}</p>
               <div className="prev">
                 <span className="note small">Expected Craftsmanship</span>
-                <div><span className="bigstar">{r1(p.expected)}★</span> <span className="note small">typically {r1(p.low)} to {r1(p.high)} (68% of results), from the Material's {starText(p.material.star)}</span></div>
+                <div className="row"><StarRow n={Math.max(0.5, Math.round(p.expected * 2) / 2)} size="lg" tip={[`Expected Craftsmanship ${r1(p.expected)}★`, `typically ${r1(p.low)} to ${r1(p.high)} (68% of results)`]} focus /> <span className="note small">typically {r1(p.low)} to {r1(p.high)} (68% of results), from the Material's {starNum(p.material.star)}</span></div>
                 <table className="tbl"><tbody>
                   {p.lines.length ? p.lines.map((l, i) => <tr key={i}><td>{l.label}</td><td className="num">−{r1(l.cost * p.mult)}★</td></tr>)
                     : <tr><td className="note">No picks: no Craftsmanship cost.</td><td /></tr>}

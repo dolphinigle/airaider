@@ -4,9 +4,11 @@
 
 import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Lean, Material, Merc, Quality, Relic, RelicSlotRef, Want } from '../../engine/types';
-import { RELIC_NODE, askText, equipText, relicIn, relicSummary, slotFits, slotName, slotOpen, slotScore, slotWants, starText, traitText, unfitText, STRENGTH_WORD, leanChance, leanText, skillLeans, typeCostText, typeLeans, type GoodLine, type SlotFit } from '../../engine/index';
+import { ATTR_GLYPH, RELIC_NODE, askText, equipText, relicIn, relicSummary, slotFits, slotName, slotOpen, slotScore, slotWants, traitGlyph, traitText, unfitText, skillLeans, typeCostText, typeLeans, type GoodLine, type SlotFit } from '../../engine/index';
+import { LeanChip, QualityStar, StarRow, starNum, tipProps } from '../icons';
 import { buildingImg, goodIcon, r1 } from '../look';
-import { ChoiceBtn, type Send } from '../ui';
+import { ChoiceBtn, Stars, type Send } from '../ui';
+export { LeanChips } from '../icons';
 import './base.css';
 
 export const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
@@ -70,7 +72,7 @@ export function RelicSlot({ s, cs, send, slot, compact }: { s: GameState; cs: Ch
     <div className={`relicslot${compact ? ' compact' : ''}`}>
       <div className="row">
         <span className={`slotrelic${r ? ' full' : ''}`} title={r ? relicSummary(r) : 'Empty relic slot'}>{r ? '🏺' : '+'}</span>
-        {r ? <span><b>{r.name}</b> <span className="stars">{starText(r.star)}</span> <span className="note">{slot.kind === 'equip' ? equipText(r, s.roster.mercs.find(m => m.id === slot.unit)) : `score ${Math.round(slotScore(r, wants) * 10) / 10}`}</span></span>
+        {r ? <span><b>{r.name}</b> <Stars n={r.star} /> <span className="note">{slot.kind === 'equip' ? equipText(r, s.roster.mercs.find(m => m.id === slot.unit)) : `score ${Math.round(slotScore(r, wants) * 10) / 10}`}</span></span>
           : <span className="note">empty</span>}
         {take && <ChoiceBtn c={take} send={send} kind="small">Take out</ChoiceBtn>}
       </div>
@@ -84,11 +86,9 @@ export function RelicSlot({ s, cs, send, slot, compact }: { s: GameState; cs: Ch
 
 // ------------------------------------------------------------ traits and attributes (v4's emoji, ui-ai.md "Icons")
 
-const RACE_ICON: Record<string, string> = { human: '🧑', wolfkin: '🐺', catfolk: '🐱', elf: '🧝', dragonkin: '🐉', orc: '👹' };
-const KIND_TRAIT_ICON: Record<string, string> = { race: '🧬', gender: '⚥', background: '📜', body: '💪', mark: '✳️', personality: '🎭', mood: '🌤️', injury: '✚' };
-export const traitIcon = (kind: string, name: string): string =>
-  kind === 'race' ? RACE_ICON[name.toLowerCase()] ?? '🧬' : kind === 'gender' ? (/woman/i.test(name) ? '♀' : '♂') : KIND_TRAIT_ICON[kind] ?? '•';
-export const ATTR_ICON: Record<string, string> = { STR: '💪', DEX: '🤸', CON: '❤️', INT: '🧠', CHA: '💬' };
+/** X2: a trait's glyph and an attribute's, from the engine's one icon registry (data/icons.ts). */
+export const traitIcon = (kind: string, name: string): string => traitGlyph(kind, name);
+export const ATTR_ICON: Record<string, string> = ATTR_GLYPH;
 export const ATTR_DOES: Record<string, string> = { STR: 'damage', DEX: 'attack speed', CON: 'HP', INT: 'non-battle skills', CHA: 'quest gold' };
 
 export const unitOf = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === id);
@@ -98,24 +98,24 @@ export const relicWhere = (s: GameState, r: Relic): string => (!r.slot ? 'not pl
 
 /** A quality as a chip: "Style: Tribal ★★★"; lit when a slot wants it. */
 export function QChip({ q, hit }: { q: Quality; hit?: boolean }) {
-  return <span className={`chip q${hit ? ' hit' : ''}`}>{q.group}: {q.value} <span className="stars">{starText(q.star)}</span></span>;
+  return <QualityStar group={q.group} value={q.value} star={q.star} hit={hit} />;
 }
 /** A Material's chips (forge.md rule 1, D-0466): its found qualities, then its Type and Skill leans with their strengths (the forge's cost by strength). */
 export function MaterialChips({ g }: { g: Material }) {
+  const lean = g.leans.filter(l => l.star != null).map(l => `${l.group}:${l.name}`);
   return (
     <>
-      <div className="qchips">{g.qualities.map((q, i) => <QChip key={i} q={q} />)}</div>
-      <div className="qchips">{typeLeans(g).map(l => <span key={l.name} className="chip aff" title={`A Type lean: forging it as this Type costs less by its strength (${typeCostText(g, l.name as never)})`}>{leanText(l)}</span>)}{skillLeans(g).map(l => <span key={l.name} className="chip lean" title="A Skill lean: naming this Skill is cheaper by its strength; an unaimed forge usually follows one">{leanText(l)}</span>)}</div>
+      <div className="qchips">{g.qualities.map((q, i) => <QualityStar key={i} group={q.group} value={q.value} star={q.star} lean={lean.includes(`${q.group}:${q.value}`)} />)}</div>
+      {(typeLeans(g).length > 0 || skillLeans(g).length > 0) && <div className="qchips">
+        {typeLeans(g).map(l => <LeanChip key={l.name} l={l} material extra={`At the forge: ${typeCostText(g, l.name as never)}`} />)}
+        {skillLeans(g).map(l => <LeanChip key={l.name} l={l} material />)}
+      </div>}
     </>
   );
 }
-/** D-0466, D-0467: a ticket's leans as chips, each with its strength word. */
-export function LeanChips({ leans }: { leans: readonly Lean[] }) {
-  return <span className="qchips">{leans.length ? leans.map((l, i) => <span key={i} className={`chip lean s-${l.strength}`} title={`${STRENGTH_WORD[l.strength]}: ${Math.round(leanChance(l) * 100)}% it applies${l.star != null ? '; its star rolls from the lean up' : ''}`}>{leanText(l)}</span>) : <span className="chip">no leans</span>}</span>;
-}
 /** A Material as a card (the forge shelf, Stock, Unknowns); a button when it picks it. */
 export function MaterialCard({ g, sel, onPick, children }: { g: Material; sel?: boolean; onPick?: () => void; children?: ReactNode }) {
-  const body = <><span><b>🪨 {g.name}</b> <span className="stars">{starText(g.star)}</span> <span className="note small">L{g.level}</span></span><MaterialChips g={g} />{g.text && <span className="note small flav">{g.text}</span>}{children}</>;
+  const body = <><span className="row"><b>🪨 {g.name}</b> <StarRow n={g.star} tip={[`Base star ${starNum(g.star)}, real`, 'it becomes Craftsmanship']} focus /> <span className="note small">L{g.level}</span></span><MaterialChips g={g} />{g.text && <span className="note small flav">{g.text}</span>}{children}</>;
   return onPick ? <button type="button" className={`matcard${sel ? ' sel' : ''}`} onClick={onPick} aria-pressed={sel}>{body}</button> : <div className={`matcard${sel ? ' sel' : ''}`}>{body}</div>;
 }
 /** A relic's card: Type, Craftsmanship, qualities, traits with their effects (the forge's reveal, Stock). */
@@ -123,8 +123,8 @@ export function RelicCard({ r, s, children, luck, expected }: { r: Relic; s: Gam
   return (
     <div className="relcard">
       <div className="row spread"><span><b>🏺 {r.name}</b> <span className="note">· {r.type} · L{r.level}</span></span><span className="chip">{relicWhere(s, r)}</span></div>
-      <div className="row">Craftsmanship <span className="bigstar">{starText(r.craftsmanship)}</span>
-        {expected != null && <span className="note small">(shown {expected}★, Material {starText(r.star)})</span>}
+      <div className="row">Craftsmanship <StarRow n={r.craftsmanship} size="lg" tip={[`Craftsmanship ${starNum(r.craftsmanship)}`]} focus />
+        {expected != null && <span className="note small row">(shown {expected}★, Material <Stars n={r.star} />)</span>}
         {luck && <span className={luck === 'lucky' ? 'lucky' : luck === 'unlucky' ? 'unlucky' : 'note small'}>{luck}</span>}</div>
       <div className="qchips">{r.qualities.map((q, i) => <QChip key={i} q={q} />)}</div>
       <div className="qchips">{r.traits.length ? r.traits.map(t => <span key={t} className="chip tr">{traitText(t)}</span>) : <span className="note small">No traits.</span>}</div>

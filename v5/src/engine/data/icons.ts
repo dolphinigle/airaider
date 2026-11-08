@@ -1,0 +1,83 @@
+// The one icon registry (X2, D-0466, D-0467; the E-0127 mock the designer approved: "IMAGES (icons) instead of texts"): a glyph per
+// skill, trait, gender, race, Material Type, Element, Style, Attribute and lean strength. Data only (strings), so the engine, the GUI
+// and the CLI read the same table: the GUI draws each as an icon tile (the group's border shape, the name on hover), the CLI prints
+// the glyph beside the NAME and the strength word (text-UI parity: words in the text UI, icons in the GUI). Display only: no rule reads it.
+
+import { ATTRS, BATTLE_SKILLS, BODY_AXES, ELEMENTS, GENDERS, MARKS, MOODS, PERSONALITY_PAIRS, RACES, RELIC_TYPES, STYLES, WORK_SKILLS } from './content';
+
+/** The work skills (the common three first) and the relic Skill umbrellas Combat and Magic (a Material's Skill lean, D-0299). */
+export const SKILL_GLYPH: Record<string, string> = {
+  Nature: '🌿', Athletics: '🏃', Mining: '⛏️',
+  Cooking: '🍳', Crafting: '🪚', Tailoring: '🧵', Survival: '🏕️', Artistry: '🎭', Negotiation: '🤝', Leadership: '🚩', Intimidation: '😠',
+  Lore: '📜', Smithing: '🔨', Roguery: '🗝️', 'Animal Handling': '🐴', Doctor: '🩺', Alchemy: '⚗️',
+  Combat: '🪖', Magic: '🔮',
+};
+export const BATTLE_GLYPH: Record<string, string> = {
+  'Two-handed': '🪓', Polearm: '🔱', 'Weapon and Shield': '🛡️', 'Dual Wield': '⚔️', 'Single Weapon': '🤺', Unarmed: '👊', Shooting: '🏹',
+  Throwing: '🎯', Berserk: '💢', 'Fire Magic': '💥', 'Frost Magic': '❄️', 'Lightning Magic': '⚡', 'Animal Companion': '🦅', 'Holy Magic': '📿',
+  'Dark Magic': '💀',
+};
+export const RACE_GLYPH: Record<string, string> = { human: '🧑', wolfkin: '🐺', catfolk: '🐱', elf: '🧝', dragonkin: '🐉', orc: '👹' };
+export const GENDER_GLYPH: Record<string, string> = { man: '♂️', woman: '♀️' };
+/** Body traits (the Looks steps by gender included), marks, personality and moods. A background has its kind's glyph. */
+export const TRAIT_GLYPH: Record<string, string> = {
+  Strong: '🏋️', Weak: '🍂', Tough: '🧱', Frail: '🦴', Nimble: '🐇', Clumsy: '🤕', Clever: '🦉', Dim: '💤', Tall: '🦒', Short: '🍄', Fat: '🍖', Skinny: '🦩',
+  Handsome: '🌹', 'Very Handsome': '💐', Beautiful: '🌷', 'Very Beautiful': '🌺', Ugly: '🐸', 'Very Ugly': '👺',
+  'Sharp-eyed': '👁️', Scarred: '🩸',
+  Brave: '🦁', Craven: '🐔', Calm: '🧘', Wrathful: '🌋', Humble: '🙇', Proud: '🦚', Patient: '⏳', Reckless: '🧨', Gregarious: '🎉', Quiet: '🤫',
+  Kind: '🤲', Cruel: '🔪', Stubborn: '🐂', Fickle: '🌪️', Zealous: '🕯️', Cynical: '🙄', Chaste: '🕊️', Lustful: '💋', Honest: '⚖️', Deceitful: '🃏',
+  Temperate: '🍵', Greedy: '💰', Diligent: '🐜', Lazy: '🦥',
+  Depressive: '🌧️', Pessimist: '☁️', Optimist: '🌈', Sanguine: '😄',
+};
+/** A trait kind's glyph, for a trait with none of its own (a background, an injury). */
+export const TRAIT_KIND_GLYPH: Record<string, string> = { race: '🧬', gender: '⚥', background: '🎒', body: '🧍', mark: '✳️', personality: '💭', mood: '🌤️', injury: '✚' };
+export const TYPE_GLYPH: Record<string, string> = { Furniture: '🪑', Decor: '🖼️', Tool: '🔧', Literature: '📖', Baubles: '💎', Restraint: '⛓️', Equipment: '🧥', Provision: '🥫' };
+export const ELEMENT_GLYPH: Record<string, string> = { Fire: '🔥', Ice: '🧊', Thunder: '🌩️', Holy: '☀️', Dark: '🌚', Physical: '🪨' };
+export const STYLE_GLYPH: Record<string, string> = {
+  Elven: '🌙', Tribal: '🥁', Arabesque: '🕌', Ancient: '🏛️', Martial: '🥋', Rustic: '🌾', Medieval: '🏰', Japanese: '⛩️', Tropical: '🌴', Classical: '🎻', Gothic: '🦇',
+};
+export const ATTR_GLYPH: Record<string, string> = { STR: '💪', DEX: '🪶', INT: '🧠', CHA: '💖', CON: '🐢' };
+/**
+ * A lean's strength as a text glyph (the CLI; the GUI draws the E-0127 badges: a shield with a check, a three-quarter pie, a
+ * two-fifths pie in a dashed ring). Shapes, not colours, so they read in greyscale: full, three-quarter, a quarter.
+ */
+export const STRENGTH_GLYPH: Record<'guaranteed' | 'probably' | 'maybe', string> = { guaranteed: '●', probably: '◕', maybe: '◔' };
+/** A Material ticket's base star (real: it becomes Craftsmanship) and a ticket with no leans. */
+export const BASE_GLYPH = '🏅';
+export const NO_LEANS_GLYPH = '🎲';
+
+/** The icon tile's group (its border colour and shape in the GUI): skill (blue circle), battle (red circle), trait (rose rounded square), found quality (teal square), Material Type (brass dashed square), base star (gold double ring). */
+export type IconShape = 'skill' | 'battle' | 'trait' | 'quality' | 'type' | 'base' | 'none';
+
+/** A skill's glyph (work, battle or a relic Skill umbrella). */
+export const skillGlyph = (name: string): string => BATTLE_GLYPH[name] ?? SKILL_GLYPH[name] ?? '❔';
+/** A trait's glyph: race, gender, its own, else its kind's. */
+export function traitGlyph(kind: string, name: string): string {
+  if (kind === 'race') return RACE_GLYPH[name.toLowerCase()] ?? TRAIT_KIND_GLYPH.race!;
+  if (kind === 'gender') return GENDER_GLYPH[name.toLowerCase()] ?? TRAIT_KIND_GLYPH.gender!;
+  return TRAIT_GLYPH[name] ?? TRAIT_KIND_GLYPH[kind] ?? '•';
+}
+/** A found or forged quality's glyph by its group (Element, Style, Attribute, Skill). */
+export function qualityGlyph(group: string, value: string): string {
+  if (group === 'Element') return ELEMENT_GLYPH[value] ?? '❔';
+  if (group === 'Style') return STYLE_GLYPH[value] ?? '❔';
+  if (group === 'Attribute') return ATTR_GLYPH[value] ?? '❔';
+  return skillGlyph(value);
+}
+
+/** Every name the registry covers, by the lists the game deals from (a test checks each has its own glyph). */
+export const ICON_SETS: { label: string; shape: IconShape; names: readonly string[]; glyph: (n: string) => string }[] = [
+  { label: 'Skills', shape: 'skill', names: WORK_SKILLS, glyph: skillGlyph },
+  { label: 'Battle skills', shape: 'battle', names: BATTLE_SKILLS, glyph: skillGlyph },
+  { label: 'Material Skill leanings', shape: 'skill', names: ['Combat', 'Magic'], glyph: skillGlyph },
+  { label: 'Race', shape: 'trait', names: RACES, glyph: n => traitGlyph('race', n) },
+  { label: 'Gender', shape: 'trait', names: GENDERS, glyph: n => traitGlyph('gender', n) },
+  { label: 'Body traits', shape: 'trait', names: [...BODY_AXES.flat().filter(n => n !== 'Handsome' && n !== 'Ugly'), 'Handsome', 'Very Handsome', 'Beautiful', 'Very Beautiful', 'Ugly', 'Very Ugly'], glyph: n => traitGlyph('body', n) },
+  { label: 'Marks', shape: 'trait', names: MARKS, glyph: n => traitGlyph('mark', n) },
+  { label: 'Personality', shape: 'trait', names: PERSONALITY_PAIRS.flat(), glyph: n => traitGlyph('personality', n) },
+  { label: 'Mood', shape: 'trait', names: MOODS, glyph: n => traitGlyph('mood', n) },
+  { label: 'Material Type', shape: 'type', names: RELIC_TYPES, glyph: n => TYPE_GLYPH[n] ?? '❔' },
+  { label: 'Element', shape: 'quality', names: ELEMENTS, glyph: n => qualityGlyph('Element', n) },
+  { label: 'Style', shape: 'quality', names: STYLES, glyph: n => qualityGlyph('Style', n) },
+  { label: 'Attribute', shape: 'quality', names: ATTRS, glyph: n => qualityGlyph('Attribute', n) },
+];

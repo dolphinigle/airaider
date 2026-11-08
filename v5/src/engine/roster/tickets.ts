@@ -10,8 +10,8 @@
 import { P } from '../params';
 import { chance, pick, weighted, type RngState } from '../rng';
 import {
-  BATTLE_SKILLS, BODY_AXES, FOUND_GROUPS, GENDERS, QUALITY_VALUES, RACES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, WORK_SKILLS,
-  type SkillName,
+  BATTLE_SKILLS, BODY_AXES, FOUND_GROUPS, GENDERS, QUALITY_VALUES, RACES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STRENGTH_GLYPH, TYPE_GLYPH, WORK_SKILLS,
+  qualityGlyph, skillGlyph, traitGlyph, type IconShape, type SkillName,
 } from '../data';
 import type { Lean, LeanResult, Strength, Ticket, TicketKind } from '../types';
 import { tenths } from '../util';
@@ -186,20 +186,62 @@ export function leanName(l: Lean): string {
   if (l.group === 'Trait') return l.kind === 'Type' ? `Type ${l.name}` : l.name;
   return `${l.group} ${l.name}${l.star != null ? ` ${STAR_NUM(l.star)}` : ''}`;
 }
-/** A lean as a chip in words: "Guaranteed 4★ Doctoring". */
+/** A lean's name with a capital, as a tooltip names it: "Doctor", "Wolfkin", "Man", "Tool", "Tribal". */
+export const leanLabel = (l: Pick<Lean, 'name'>): string => l.name.charAt(0).toUpperCase() + l.name.slice(1);
+/** X2 (E-0127, the one icon registry): a lean's glyph. */
+export function leanIcon(l: Pick<Lean, 'group' | 'name' | 'kind'>): string {
+  if (l.group === 'Skill') return skillGlyph(l.name);
+  if (l.group === 'Trait') return l.kind === 'Type' ? TYPE_GLYPH[l.name] ?? '❔' : traitGlyph(l.kind ?? 'body', l.name);
+  return qualityGlyph(l.group, l.name);
+}
+/** A lean's icon tile shape (the GUI's group border): skill, battle, trait, found quality, Material Type. */
+export function leanShape(l: Pick<Lean, 'group' | 'name' | 'kind'>): IconShape {
+  if (l.group === 'Skill') return (BATTLE_SKILLS as readonly string[]).includes(l.name) ? 'battle' : 'skill';
+  if (l.group === 'Trait') return l.kind === 'Type' ? 'type' : 'trait';
+  return 'quality';
+}
+/** A lean's group as a tooltip names it: "Skill", "Battle skill", "Race", "Gender", "Body trait", "Material Type", "Skill leaning (no star)", "Element". */
+export function leanGroupLabel(l: Pick<Lean, 'group' | 'name' | 'kind' | 'star'>): string {
+  if (l.group === 'Skill') return l.star == null ? 'Skill leaning (no star)' : (BATTLE_SKILLS as readonly string[]).includes(l.name) ? 'Battle skill' : 'Skill';
+  if (l.group === 'Trait') return l.kind === 'Type' ? 'Material Type' : l.kind === 'race' ? 'Race' : l.kind === 'gender' ? 'Gender' : 'Body trait';
+  return l.group;
+}
+/** A strength's words with its chance: "Probably (75%)" (the badge's tooltip, the key). */
+export const strengthText = (k: Strength): string => `${STRENGTH_WORD[k]} (${Math.round((P.tickets.strength[k] ?? 0) * 100)}%)`;
+/**
+ * X2 (E-0127): a lean's tooltip lines, the facts its icon chip stands for: "Skill: Doctor, 4★ or better" / "Guaranteed (100%)",
+ * and after the reveal "Hit: landed 4½★, above the floor" or "Missed" (", but the free rolls gave it anyway"). A Material's Type
+ * or Skill lean is not rolled at the reveal: it says what it does at the forge.
+ */
+export function leanTip(l: Lean | LeanResult, material = false): string[] {
+  const out = [`${leanGroupLabel(l)}: ${leanLabel(l)}${l.star != null ? `, ${STAR_NUM(l.star)} or better` : ''}`, strengthText(l.strength)];
+  if (!('hit' in l)) return out;
+  if (material && l.star == null) out.push(l.kind === 'Type' ? 'For the forge: this Type costs less by its strength' : 'For the forge: naming this Skill is cheaper by its strength');
+  else if (l.hit) out.push(`Hit${l.got != null ? `: landed ${STAR_NUM(l.got)}${l.star != null && l.got > l.star ? ', above the floor' : ', on the floor'}` : ''}`);
+  else out.push(`Missed${l.got != null && l.star != null && l.got >= l.star ? ', but the free rolls gave it anyway' : ''}`);
+  return out;
+}
+/** A lean as a chip in words (the AI-free words; the tests and the forge's lines read it): "Guaranteed 4★ Doctoring". */
 export const leanText = (l: Lean): string => `${STRENGTH_WORD[l.strength]} ${leanName(l)}`;
-/** A ticket's leans in one line: "Guaranteed 4★ Doctoring · Probably 3★ Two-handed · Guaranteed man"; a plain one says so. */
-export const leansText = (ls: readonly Lean[] | undefined): string => (ls?.length ? ls.map(leanText).join(' · ') : 'no leans (everything rolls free)');
-/** A lean after the reveal: "Guaranteed 4★ Doctoring: yes, 4½★", "Maybe man: no"; a Material's Type and Skill leans keep their strength for the forge. */
+/** X2 text-UI parity: a lean as the CLI prints it, the strength glyph, its words and the icon glyph: "● Guaranteed 4★ Doctor 🩺". */
+export const leanChipText = (l: Lean): string => `${STRENGTH_GLYPH[l.strength]} ${leanText(l)} ${leanIcon(l)}`;
+/** A ticket's leans in one line: "● Guaranteed 4★ Doctor 🩺 · ◕ Probably 3★ Two-handed 🪓"; a plain one says so. */
+export const leansText = (ls: readonly Lean[] | undefined): string => (ls?.length ? ls.map(leanChipText).join(' · ') : 'no leans (everything rolls free)');
+/** A lean after the reveal: "● Guaranteed 4★ Doctor 🩺: yes, 4½★", "◔ Maybe man ♂️: no"; a Material's Type and Skill leans keep their strength for the forge. */
 export function leanResultText(l: LeanResult, material = false): string {
-  if (material && l.star == null) return `${leanText(l)} (for the forge)`;
-  if (!l.hit) return `${leanText(l)}: no${l.got != null && l.star != null && l.got >= l.star ? ` (rolled ${STAR_NUM(l.got)} anyway)` : ''}`;
-  return `${leanText(l)}: yes${l.got != null ? `, ${STAR_NUM(l.got)}${l.star != null && l.got > l.star ? ' (above the floor)' : ''}` : ''}`;
+  if (material && l.star == null) return `${leanChipText(l)} (for the forge)`;
+  if (!l.hit) return `${leanChipText(l)}: no${l.got != null && l.star != null && l.got >= l.star ? ` (rolled ${STAR_NUM(l.got)} anyway)` : ''}`;
+  return `${leanChipText(l)}: yes${l.got != null ? `, ${STAR_NUM(l.got)}${l.star != null && l.got > l.star ? ' (above the floor)' : ''}` : ''}`;
 }
 /** The leans as given with their results, in one line (the reveal output, a unit card and a Material). */
 export const leanResultsText = (ls: readonly LeanResult[] | undefined, material = false): string =>
   ls?.length ? ls.map(l => leanResultText(l, material)).join(' · ') : 'no leans';
-/** A ticket for every list: its line and its leans as data ("Stranger (recruit) ★★: a scarred deserter [Guaranteed 2★ Doctoring]"). */
+/** A ticket for every list: its line and its leans as data ("Stranger (recruit) ★★: a scarred deserter [● Guaranteed 2★ Doctor 🩺]"). */
 export const ticketShown = (t: Pick<Ticket, 'text' | 'leans'>): string => `${t.text} [${leansText(t.leans)}]`;
+/**
+ * X2 (D-0467): a ticket's flavor line alone, the words after its kind and star prefix ("Stranger 2★: "), shown in italics under
+ * the chips. The template line names only Guaranteed leans and the AI's line writes around the given leans, so it never carries a fact the chips lack.
+ */
+export const ticketFlavor = (t: Pick<Ticket, 'text'>): string => { const i = t.text.indexOf(': '); return i >= 0 ? t.text.slice(i + 2) : t.text; };
 /** A floor's odds in words, for an odds line: "4★ 64%, 4½★ 26%, 5★ 10%". */
 export const curveText = (floor: number, cap = 5, lo = 1.5): string => starCurve(floor, cap, lo).map(([x, p]) => `${STAR_NUM(x)} ${tenths(Math.round(p * 1000))}%`).join(', ');

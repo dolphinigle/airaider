@@ -91,6 +91,10 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   // the Base report's bubbles: the run played out, the week resolved
   s = step(s, { t: 'goAll' }).state;
   take(s);
+  // X2 (D-0466, D-0467): the quest card's finds get their Guaranteed leans as given facts; a week-1 board deals plain ones, so the
+  // sample adds a find with two leans (a skill and a race) to show that variant of the call
+  const qr = out.get('quest');
+  if (qr?.kind === 'quest' && !qr.drops.some(d => d.leans?.length || d.is?.length)) out.set('quest', { ...qr, drops: [...qr.drops, { kind: 'recruit', star: 'fine', leans: ['Doctor'], is: ['wolfkin', 'woman'] }] });
   return [...out.entries(), ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : [])];
 }
 

@@ -4,13 +4,15 @@ import { voiceExamples } from '../engine/index';
 
 import { useState, type ReactNode } from 'react';
 import type { Choice, Merc } from '../engine/types';
-import { starText } from '../engine/index';
+import { isBattleSkill, type SkillName } from '../engine/data';
+import { SkillStar, StarRow, type StarSize } from './icons';
 import { BATTLE_CM, SKILL_ICON, SPLASH_CM, initials, mercImg, postureFactor, unitCm, type Pose } from './look';
 
 export type Send = (c: Choice) => void;
 
-export function Stars({ n }: { n: number }) {
-  return n ? <span className="stars" title={`${n}★`}>{starText(n)}</span> : null;
+/** X2 (E-0127: "give it color, make it four adjacent stars"): every star in the GUI is a coloured star row; its number is in the tooltip. */
+export function Stars({ n, size = 'sm', tip }: { n: number; size?: StarSize; tip?: string[] }) {
+  return n ? <StarRow n={n} size={size} tip={tip} focus /> : null;
 }
 
 /** A square face: the head crop of its fixed-set sheet (D-0320, D-0327), initials while it has none or the file is missing; thralls in the warn tone. */
@@ -49,8 +51,9 @@ export function Poses({ m }: { m?: Merc }) {
   return mercImg(m, 'idle') ? <div className="poses">{POSES.map(p => <img key={p} className="cell" src={mercImg(m, p)!} alt={p} title={p} />)}</div> : null;
 }
 
+/** A skill as its icon, star row and level (the name and star in the tooltip, X2). */
 export function SkillChip({ skill, level, star }: { skill: string; level?: number; star?: number }) {
-  return <span className="skc" title={skill}>{SKILL_ICON[skill] ?? '•'} {skill}{star ? <> <Stars n={star} /></> : null}{level != null ? <b> {Math.floor(level)}</b> : null}</span>;
+  return <SkillStar name={skill} star={star ?? 0} battle={isBattleSkill(skill as SkillName)} level={level} />;
 }
 
 /** The mock's silhouette style for a character or foe with no sheet: a figure with initials on its chest. */

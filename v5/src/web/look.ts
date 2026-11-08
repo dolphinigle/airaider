@@ -3,15 +3,11 @@
 // engine's state, choices() or its read helpers.
 
 import type { Choice, Command, GameState, Merc } from '../engine/types';
-import { artKey } from '../engine/index';
+import { BATTLE_GLYPH, SKILL_GLYPH, artKey } from '../engine/index';
 import UNIT_ART from './unit-art.json';
 
-export const SKILL_ICON: Record<string, string> = {
-  'Two-handed': '🪓', Polearm: '🔱', 'Weapon and Shield': '🛡️', 'Dual Wield': '⚔️', 'Single Weapon': '🗡️', Unarmed: '👊', Shooting: '🏹', Throwing: '🎯',
-  'Fire Magic': '🔥', 'Frost Magic': '❄️', 'Lightning Magic': '⚡', 'Holy Magic': '✨', 'Dark Magic': '🌑', 'Animal Companion': '🐺', Berserk: '💢',
-  Nature: '🌿', Athletics: '🏃', Mining: '⛏️', Cooking: '🍳', Crafting: '🔨', Tailoring: '🧵', Survival: '🧭', Artistry: '🎻', Negotiation: '🤝',
-  Leadership: '📯', Intimidation: '😠', Lore: '📜', Smithing: '⚒️', Roguery: '🗝️', 'Animal Handling': '🐾', Doctor: '⚕️', Alchemy: '⚗️',
-};
+/** X2: the skills' glyphs from the engine's one icon registry (data/icons.ts). */
+export const SKILL_ICON: Record<string, string> = { ...SKILL_GLYPH, ...BATTLE_GLYPH };
 export const TYPE_ICON: Record<string, string> = { Physical: '🗡️', Fire: '🔥', Frost: '❄️', Lightning: '⚡', Chaos: '🌀' };
 export const FAMILY_ICON: Record<string, string> = { Humanoid: '🧑', Beast: '🐗', Undead: '💀', Construct: '⚙️', Eldritch: '👁️', Unknown: '❓' };
 export const MOD_ICON: Record<string, string> = { Swarm: '🐜', 'Single target': '🎯', Evasive: '💨', Thorns: '🌵', Regenerating: '💚', Boss: '👑' };

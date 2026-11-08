@@ -4,7 +4,7 @@ import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ABILITIES, ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import {
   P, voiceExamples, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
-  relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar,
+  relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   equipText, hungerStatus, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText,
 } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
@@ -97,6 +97,7 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
     const ro = s.roster, out: string[] = [];
     // D-0466, D-0467: each Unknown's leans as data beside its flavor line; a unit ticket's star is computed from them, a Material's is inherent
     out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} · Lv ${t.level} · from ${t.from}${rareTicket(t) ? ' · RARE FIND' : ''} · ${ticketValue(t)}g\n     leans: ${leansText(t.leans)}${t.kind === 'material' ? ` · base star ${starText(t.star)} (the reveal can climb it)` : ''}`)); // D-0426 item 4
+    if (ro.tickets.length) out.push(`  (how sure a lean is: ${STRENGTHS.map(k => `${STRENGTH_GLYPH[k]} ${strengthText(k)}`).join(' · ')}; a starred lean that applies is a floor: its star rolls from it up)`); // X2: the GUI's Icon key, in words
     out.push(...metLines(s));
     if (ro.materials.length) out.push(`Materials (${forgeOpen(s) ? 'forge them at the Smithy (base: forge)' : 'forge them once a Smithy stands'}, or sell at the Market):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
     if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${starText(x.star)} (${relicSummary(x)})${x.slot ? ' · placed' : ''}`));

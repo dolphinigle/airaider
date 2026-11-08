@@ -15,7 +15,7 @@ foes: two names, one per kind of foe the squad fights: singular, one to three wo
 boss: the name of the boss in the last fight, one to three words, built on the word Hermit.
 title: the card's headline, two to four plain words naming the foes, the place or the prize.
 hook: the card's text, one plain clause under fourteen words ending in "!": the foes, the place, and the job: rescue someone taken.
-drops: a line for each find the squad can bring home (a common recruit (a person)): under ten words on how it looks and where it waits, shaped "a [look] [person or thing] from [a spot there]". Call a person by their trade or their look.
+drops: a line for each find the squad can bring home (a common recruit (a person); a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness), in this order): under ten words on how it looks and where it waits, shaped "a [look] [person or thing] from [a spot there]". Call a person by their trade or their look.
 
 === schema
 {
@@ -89,8 +89,8 @@ drops: a line for each find the squad can bring home (a common recruit (a person
    "items": {
     "type": "string"
    },
-   "minItems": 1,
-   "maxItems": 1
+   "minItems": 2,
+   "maxItems": 2
   }
  }
 }

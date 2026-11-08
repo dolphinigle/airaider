@@ -31,6 +31,7 @@ export * from './captives';
 export * from './hunger';
 export * from './finds';
 export * from './tickets';
+export * from './pull';
 import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { medicineOut } from '../stock';
@@ -688,7 +689,7 @@ export function buyWare(s: GameState, wareId: string, ev: GameEvent[]): boolean 
  * Material (D-0427). D-0466: the leans roll first and the result lists each as given with its roll; a Stranger has no ladder (its
  * star is read from its skills), a Material's inherent star climbs the ladder (D-0304, item 8).
  */
-function reveal(s: GameState, t: Ticket, ev: GameEvent[]): void {
+function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
   const ro = s.roster;
   ro.tickets = ro.tickets.filter(x => x.id !== t.id);
   let result: string, star: number;
@@ -706,7 +707,8 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[]): void {
     star = g.star;
     result = `${g.name} ${starText(star)}${star > t.star ? ` (climbed from ${starText(t.star)})` : ''} (${materialSummary(g)})${forgeOpen(s) ? '' : ' (forge it once a Smithy stands)'}`;
   }
-  ev.push({ t: 'reveal', ticket: t.id, kind: t.kind, result, text: `${t.kind === 'recruit' || t.kind === 'captive' ? 'Met' : 'Identified'} ${ticketShown(t)} → ${result}` });
+  const ref = t.kind === 'material' ? ro.materials.at(-1)!.id : ro.met.at(-1)!.id;
+  ev.push({ t: 'reveal', ticket: t.id, kind: t.kind, result, text: `${t.kind === 'recruit' || t.kind === 'captive' ? 'Met' : 'Identified'} ${ticketShown(t)} → ${result}`, no, star: t.star, level: t.level, leans: t.leans ?? [], ref });
   // D-0426 item 4: a rare reveal (every Material, a high-star recruit or captive) gets its moment in both UIs
   if (rareReveal(t.kind, star)) pushFind(ev, 'reveal', t.kind, star, t.kind === 'material' ? ro.materials.at(-1)!.id : ro.met.at(-1)!.id, result);
 }
@@ -867,6 +869,14 @@ export function rosterChoices(s: GameState): Choice[] {
       out.push({ id: `pass${n}`, label: `Let ${m.name} go`, group: 'met', cmd: { t: 'pass', unit: m.id } });
     });
   }
+  // X2 (E-0127 multi-pull): the Market reveals the Unknowns too (the tickets just bought with every other one), so a pull of several
+  // opens the result screen there; the met Strangers then wait on Unknowns (hire, keep, let go) as after any reveal
+  if (plan && sc === 'market' && ro.tickets.length) {
+    const t = ro.tickets[0]!;
+    out.push(ro.tickets.length > 1
+      ? { id: 'rvall', label: `Meet and identify all ${ro.tickets.length} Unknowns`, group: 'reveal', cmd: { t: 'reveal', ticket: 'all' } }
+      : { id: `rv${idNum(t.id)}`, label: `${KIND_VERB[t.kind]}: ${ticketShown(t)}`, group: 'reveal', cmd: { t: 'reveal', ticket: t.id }, preview: { kind: t.kind, star: t.star, level: t.level, leans: t.leans.length } });
+  }
   return out;
 }
 
@@ -886,7 +896,8 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
     case 'reveal': {
       const ts = cmd.ticket === 'all' ? ro.tickets.slice() : ro.tickets.filter(t => t.id === cmd.ticket);
       if (!ts.length) return err(ev, 'No such Unknown.');
-      for (const t of ts) reveal(s, t, ev);
+      const place = new Map(ro.tickets.map((t, i) => [t.id, i + 1])); // X2: each card's "Ticket #n", the list as it stood
+      for (const t of ts) reveal(s, t, ev, place.get(t.id)!);
       return;
     }
     case 'keep': { // D-0428: a met captive Stranger into a free pen (no Job, room or upkeep)

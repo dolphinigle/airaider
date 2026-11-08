@@ -29,6 +29,15 @@ page.on('pageerror', e => errors.push(String(e)));
 let n = 0;
 const shot = async (name, full = true) => { const f = join(OUT, `n${String(++n).padStart(2, '0')}-${name}.png`); await page.screenshot({ path: f, fullPage: full }); console.log(f); };
 const click = sel => page.locator(sel).first().click();
+// X2: a reveal opens the pull screen (one ticket: the careful reveal); Skip to the end, then Keep
+const closePull = async () => {
+  const ov = page.locator('[data-testid="pull"]');
+  if (!(await ov.count())) return;
+  const skip = ov.locator('button:has-text("Skip")');
+  if (await skip.count() && await skip.isEnabled()) await skip.click();
+  await ov.locator('button:has-text("Keep")').click();
+  await ov.waitFor({ state: 'detached' });
+};
 const check = (ok, what) => { if (!ok) { fails.push(what); console.log(`FAIL: ${what}`); } else console.log(`ok: ${what}`); };
 const load = async (file, wait) => {
   await page.goto(URL);
@@ -51,6 +60,7 @@ await page.waitForSelector('text=to reveal');
 check((await page.locator('.chip.rare').count()) === 2, 'the Unknowns list marks both rare Unknowns');
 check((await page.locator('[data-testid="finds"]').count()) === 0, 'no find card before a reveal');
 await click('tr:has-text("material") button:has-text("Identify")');
+await closePull();
 await page.waitForSelector('[data-testid="finds"]');
 const card = await page.locator('[data-testid="finds"]').innerText();
 check(/A \d(½)?★ Material!/.test(card) && /forge it at the Smithy/.test(card), 'identifying the material opens its find card (headline, where it waits)');
@@ -58,6 +68,7 @@ await shot('find-material');
 await click('[data-testid="finds"] button:has-text("Got it")');
 check((await page.locator('[data-testid="finds"]').count()) === 0, 'Got it closes the find card');
 await click('tr:has-text("recruit") button:has-text("Meet")');
+await closePull();
 await page.waitForSelector('[data-testid="finds"]');
 check(/A \d(½)?★ recruit!/.test(await page.locator('[data-testid="finds"]').innerText()) && /just met: hire it or let it go/.test(await page.locator('[data-testid="finds"]').innerText()), 'meeting the 3★ recruit opens its find card');
 await page.setViewportSize({ width: 390, height: 844 });

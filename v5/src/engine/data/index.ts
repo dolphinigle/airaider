@@ -7,6 +7,7 @@ import researchJson from './research.json';
 import { WEAK_ABILITY_TABLE, isWorkSkill, isBattleSkill, type SkillName } from './content';
 
 export * from './content';
+export * from './icons';
 
 // ------------------------------------------------------------ ledger.json (docs/production-chains.html)
 

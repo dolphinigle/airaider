@@ -20,7 +20,9 @@ export interface QuestReq extends ReqBase {
   checks: { deal: string[]; n: number };        // check skills: pick n from the deal
   pairs: string[] | null;                        // Unknown only: the Weak/Resist pairs in words ("weak to fire, resists frost", "no weakness")
   foes: number;                                  // how many foe names (2–3)
-  drops: { kind: string; star: string; leans: string[] }[]; // the Unknowns it drops, in node order (star as a word: plain, fine, rare; leans: its Guaranteed leans in words, given facts the line may name, D-0466, D-0467)
+  // the Unknowns it drops, in node order (star as a word: plain, fine, rare); its Guaranteed leans in words, given facts the line may name
+  // (D-0466, D-0467): `leans` the skills and qualities it is known for, `is` what it is (X2: a race or body word, a gender, a Material's Type)
+  drops: { kind: string; star: string; leans: string[]; is?: string[] }[];
   goal: string; bossWord: string;                // hashed atoms for the hook's job and the boss's name (E-0040: variety)
 }
 

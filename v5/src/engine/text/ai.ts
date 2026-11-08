@@ -93,7 +93,7 @@ export function questRequest(s: GameState, q: Quest): void {
     family: q.family, difficulty: q.difficulty, place: d.place, atoms: d.atoms,
     mods: { deal: d.mods, n: q.mods.length }, checks: { deal: d.skills, n: Math.min(checks, d.skills.length) },
     pairs: q.family === 'Unknown' ? d.pairs.map(pairWords) : null, foes: q.foeNames.length,
-    drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star), leans: leanWords(t.leans) })),
+    drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star), leans: leanWords(t.leans), is: isWords(t.leans) })),
     goal: hashPick(`${s.seed}:${q.id}:goal`, GOALS), bossWord: hashPick(`${s.seed}:${q.id}:boss`, BOSS_WORDS),
     fallback: {
       title: q.title, hook: q.hook, mods: q.mods, checks: q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])).slice(0, d.skills.length), foes: q.foeNames,
@@ -103,7 +103,10 @@ export function questRequest(s: GameState, q: Quest): void {
 }
 /** D-0466, D-0467: a ticket's Guaranteed leans in words for the model (no stars: it never sees a number): "Doctor", "wolfkin", "Tool", "fire". */
 const leanWords = (ls: readonly Lean[] | undefined): string[] =>
-  (ls ?? []).filter(l => l.strength === 'guaranteed').map(l => (l.group === 'Trait' || l.group === 'Skill' ? l.name : qualityWords({ group: l.group, value: l.name })));
+  (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group !== 'Trait').map(l => (l.group === 'Skill' ? l.name : qualityWords({ group: l.group, value: l.name })));
+/** X2 (the zero-context prompt check: a race read as a skill): the Guaranteed Trait leans apart, what the find is ("wolfkin", "woman", "tool"). */
+const isWords = (ls: readonly Lean[] | undefined): string[] =>
+  (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group === 'Trait').map(l => l.name.toLowerCase());
 /** a found quality that came from one of the Material's leans that applied (D-0466) */
 const leanQuality = (g: Material, q: { group: string; value: string }): boolean => (g.leans ?? []).some(l => l.hit && l.star != null && l.group === q.group && l.name === q.value);
 /** a quest's Unknown drops in node order (the card's drop lines) */

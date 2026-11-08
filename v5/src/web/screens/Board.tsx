@@ -9,13 +9,13 @@ import { canLevelUp, checkPreview, estimateQuest, oddsText, goldMult, jobOf, max
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, cap, findChoice, goodIcon, pct, r1 } from '../look';
 import { ChoiceBtn, Face, Stars } from '../ui';
 import { EventBannerBox, LibraryGuide, ScreenHead } from './common';
-import { LeanChips } from './parts';
+import { TicketLine, starNum } from '../icons';
 import type { ScreenProps } from './props';
 
 const DIFF: Record<string, string> = { easy: 'e', medium: 'm', hard: 'h' };
 
 /** A drop as the card lists it; a ticket with its leans as chips (D-0467, as the text UI's ticketShown). */
-export const dropLine = (d: Drop): ReactNode => (d.kind === 'goods' ? `${goodIcon(d.good)} ${d.qty} ${d.good}` : <>{KIND_ICON[d.ticket.kind] ?? '❔'} {d.ticket.text} <LeanChips leans={d.ticket.leans ?? []} /></>);
+export const dropLine = (d: Drop): ReactNode => (d.kind === 'goods' ? `${goodIcon(d.good)} ${d.qty} ${d.good}` : <TicketLine t={d.ticket} kindIcon={KIND_ICON[d.ticket.kind] ?? '❔'} />);
 
 /** The squad an estimate is shown for: the plan's for the picked quest, else the strongest by Power (as the text UI's board odds). */
 function squadFor(s: GameState, q: Quest): string[] {
@@ -36,7 +36,7 @@ function QuestCard({ s, q, picked, onPick }: { s: GameState; q: Quest; picked: b
   const who = sq.map(id => s.roster.mercs.find(m => m.id === id)?.name.split(' ')[0]).join(', ');
   return (
     <button type="button" className={`qcard${picked ? ' sel' : ''}`} onClick={onPick} disabled={!picked && !onPick} aria-pressed={picked}>
-      <span className={`diff ${DIFF[q.difficulty]}`}>{cap(q.difficulty)} · Lv {q.level} {starText(q.star)} · {q.nodes.length} events · squad {q.size}</span>
+      <span className={`diff ${DIFF[q.difficulty]}`}>{cap(q.difficulty)} · Lv {q.level} <Stars n={q.star} size="xs" tip={[`Quest star ${starNum(q.star)}`]} /> · {q.nodes.length} events · squad {q.size}</span>
       <h3>{q.title}</h3>
       <p className="hook">{q.hook}</p>
       <div className="track mini">{q.nodes.map((n, i) => <span key={i} className={`nd ${n.kind === 'fight' ? (n.boss ? 'boss' : 'fight') : 'check'}`} title={n.kind === 'fight' ? `${n.boss ? 'Boss fight' : 'Fight'}: ${n.foes} foes, ${n.gold}g` : `${n.skill} check: pass +${n.pass.amount}g / fail ${n.fail.kind === 'fail' ? 'ends the quest' : `−${n.fail.amount}g`}`}>{n.kind === 'fight' ? (n.boss ? '☠' : '⚔') : SKILL_ICON[n.skill] ?? '?'}{n.drop ? <i>🎁</i> : null}</span>)}</div>

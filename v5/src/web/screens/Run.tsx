@@ -9,7 +9,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { Foe, GameEvent, GameState, Merc } from '../../engine/types';
 import { checkPreview, choices, maxHp, nextFight, oddsText, restOfRun, starText, step, ticketShown } from '../../engine/index';
 import { PROPS, RANGED_SKILLS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
-import { Face, HpBar, Sprite } from '../ui';
+import { Face, HpBar, Sprite, Stars } from '../ui';
 import { sfx } from '../sound';
 import type { ScreenProps } from './props';
 
@@ -244,7 +244,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   return (
     <section className="screen run">
       <div className="shead">
-        <div className="row"><h2>{q.title}</h2><span className="crumb">{cap(q.difficulty)} · Lv {q.level} {starText(q.star)} · {q.family}{q.weak ? ` · weak ${q.weak}, resists ${q.resist}` : ''}</span></div>
+        <div className="row"><h2>{q.title}</h2><span className="crumb">{cap(q.difficulty)} · Lv {q.level} <Stars n={q.star} size="xs" /> · {q.family}{q.weak ? ` · weak ${q.weak}, resists ${q.resist}` : ''}</span></div>
         <div className="prog" aria-label="The quest's line">
           {q.nodes.map((n, i) => <span key={i} className={i < (ended ? run.at : nodeNow) ? 'done' : !ended && i === nodeNow ? 'now' : ''}>{n.kind === 'fight' ? (n.boss ? '☠ Boss' : '⚔ Fight') : `${SKILL_ICON[n.skill] ?? ''} ${n.skill}`}{n.drop ? ' 🎁' : ''}</span>)}
         </div>

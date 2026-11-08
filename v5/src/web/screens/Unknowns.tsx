@@ -4,11 +4,12 @@
 // Materials (forged at the Smithy's forge, D-0427) and relics.
 
 import type { GameState, Merc } from '../../engine/types';
-import { freePens, freeRooms, housingFull, leanResultsText, penCap, pensFull, rareTicket, relicSummary, starText, ticketValue, unitSummary, wage, unitStar } from '../../engine/index';
+import { freePens, freeRooms, housingFull, penCap, pensFull, rareTicket, relicSummary, ticketValue, unitSummary, wage, unitStar } from '../../engine/index';
 import { KIND_ICON, byId, cap, findChoice } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
-import { LeanChips, MaterialCard, Rest, relicWhere } from './parts';
+import { MaterialCard, Rest, relicWhere } from './parts';
+import { IconKey, LeanChips, TicketLine } from '../icons';
 import type { ScreenProps } from './props';
 
 const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive (kept in a pen)', material: 'material (forge at the Smithy)' };
@@ -22,7 +23,7 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
       <div>
         <b>{m.name}</b> <Stars n={unitStar(m)} /> <span className="note">{m.captive ? 'captive · no wage' : `Lv ${m.level} · wage ${wage(m)}g/wk`}</span>
         <p className="note">{unitSummary(m)}</p>
-        <p className="note small">Ticket leans: {leanResultsText(m.leans)}</p>
+        <div className="row"><span className="note small">Ticket leans:</span><LeanChips leans={m.leans ?? []} /></div>
         <Profile m={m} />
         <Poses m={m} />
         {m.ticket && <p className="note small">from: {m.ticket}</p>}
@@ -42,7 +43,7 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
   const sellOf = (id: string) => findChoice(cs, 'sell', c => c.id === id);
   return (
     <section className="screen">
-      <ScreenHead title="Unknowns" crumb={`Base › Unknowns · ${ro.tickets.length} to reveal`} cs={cs} send={send} right={all && <ChoiceBtn c={all} send={send} kind="small go">Meet and identify all {ro.tickets.length}</ChoiceBtn>} />
+      <ScreenHead title="Unknowns" crumb={`Base › Unknowns · ${ro.tickets.length} to reveal`} cs={cs} send={send} right={<span className="row"><IconKey />{all && <ChoiceBtn c={all} send={send} kind="small go">Meet and identify all {ro.tickets.length}</ChoiceBtn>}</span>} />
       <p className="note">Strangers to meet and things to identify (D-0304). A reveal is instant: each lean applies at its strength, and a starred lean that applies is a floor (D-0466). A Material's star is inherent and can climb. Recruits never sell; captive Strangers (kept into a pen once met), relics and materials sell at their floor.</p>
       {ro.tickets.length ? (
         <div className="scroll"><table className="tbl">
@@ -51,8 +52,8 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
             const rv = findChoice(cs, 'reveal', c => c.ticket === t.id), sell = sellOf(t.id);
             return (
               <tr key={t.id}>
-                <td>{KIND_ICON[t.kind]} {t.text}{rareTicket(t) && <span className="chip rare" title="A rare find (D-0426)"> ✨ rare</span>}<div><LeanChips leans={t.leans ?? []} /></div></td>
-                <td>{KIND_WORD[t.kind]} <span className="stars">{starText(t.star)}</span></td>
+                <td><TicketLine t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} after={rareTicket(t) && <span className="chip rare" title="A rare find (D-0426)"> ✨ rare</span>} /></td>
+                <td>{KIND_WORD[t.kind]}</td>
                 <td className="num">{t.level}</td>
                 <td className="note">{cap(t.from)}, wk {t.week}</td>
                 <td className="num">{ticketValue(t)}g</td>

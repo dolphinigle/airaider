@@ -6,7 +6,7 @@ import { JOBS } from '../../engine/data';
 import { OFFICE, P, baseLevel, boardSize, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, loanCandidates, payFactor, relicMatches, starText, unknownValue, unitStar } from '../../engine/index';
 import type { Offer } from '../../engine/types';
 import { goodIcon, r1 } from '../look';
-import { ChoiceBtn, Face } from '../ui';
+import { ChoiceBtn, Face, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { ChoiceSelect, Rest, unitOf } from './parts';
 import type { ScreenProps } from './props';
@@ -43,7 +43,7 @@ function OfferCard({ s, cs, send, o, n }: Pick<ScreenProps, 's' | 'cs' | 'send'>
       <p>{o.text}</p>
       {o.status === 'open' && (held.length
         ? <div className="row"><ChoiceSelect list={pick} send={send} label={`Sell a captive for offer ${n}`} placeholder="+ Sell a captive…" render={c => c.label.replace(/^Sell /, '').replace(/ to .* for /, ' for ')} />
-          <span className="note">{held.map(c => `${c.name} ${starText(unitStar(c))} (Market floor ${captivePrice(c)})`).join(' · ')}</span></div>
+          <span className="note row">{held.map(c => <span key={c.id} className="row">{c.name} <Stars n={unitStar(c)} size="xs" /> (Market floor {captivePrice(c)})</span>)}</span></div>
         : <p className="note">No captive in the pens fills it{near.length ? `; train toward it at the Training Pit by week ${o.until}: ${near.map(c => `${c.name} (${o.skill} ${baseLevel(c, o.skill as never)})`).join(', ')}` : ''}.</p>)}
       {o.status === 'open' && dear.length > 0 && <p className="note">Worth more at the Market than {o.price}: {dear.map(c => `${c.name} (floor ${captivePrice(c)})`).join(', ')}.</p>}
     </>;
@@ -53,8 +53,8 @@ function OfferCard({ s, cs, send, o, n }: Pick<ScreenProps, 's' | 'cs' | 'send'>
       <p>{o.text}</p>
       {o.status === 'open' && (held.length
         ? <div className="row"><ChoiceSelect list={pick} send={send} label={`Sell a relic for offer ${n}`} placeholder="+ Sell a relic…" render={c => c.label.replace(/^Sell /, '').replace(/ to .* for /, ' for ')} />
-          <span className="note">{held.map(r => `${r.name} ${starText(r.star)} (Market floor ${unknownValue(r.star, r.level)})`).join(' · ')}</span></div>
-        : <p className="note">No {o.type} relic of {starText(o.star)} or better at home.</p>)}
+          <span className="note row">{held.map(r => <span key={r.id} className="row">{r.name} <Stars n={r.star} size="xs" /> (Market floor {unknownValue(r.star, r.level)})</span>)}</span></div>
+        : <p className="note row">No {o.type} relic of <Stars n={o.star} size="xs" /> or better at home.</p>)}
     </>;
   }
   return (

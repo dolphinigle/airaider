@@ -198,7 +198,9 @@ export type RosterCommand =
 export type RosterEvent =
   | { t: 'levelUp'; unit: string; level: number; text: string }
   | { t: 'xp'; unit: string; amount: number; skill?: string; text: string }
-  | { t: 'reveal'; ticket: string; kind: TicketKind; result: string; text: string }
+  // X2: `no` the Unknown's place on the Unknowns list as it stood (the result card's "Ticket #n"), `star` its star (a unit's label from
+  // its leans, a Material's inherent base star), `level`, `leans` as dealt, `ref` the met Stranger's or the Material's id (pull.ts reads them)
+  | { t: 'reveal'; ticket: string; kind: TicketKind; result: string; text: string; no: number; star: Star; level: number; leans: Lean[]; ref: string }
   // D-0426 item 4 (roster/finds.ts): a rare find's reveal moment, pushed beside the event that made it: a rare Unknown come home
   // from a quest or given by an event (`drop`, ref the ticket), a rare reveal (`reveal`, ref the met Stranger or the Material), a Prestige prize (`prize`,
   // ref the ticket or the relic). `headline` is the engine's short line ("A 4★ Material!"); the UIs read the thing by `ref` for its

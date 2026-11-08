@@ -4,21 +4,32 @@
 // everything that sells now (relics, thralls, identified Materials, captive / material Unknowns) with Sell. Goods never sell.
 
 import { JOBS } from '../../engine/data';
-import { P, isHalt, merchantStall, awayIds } from '../../engine/index';
+import { P, choices, isHalt, merchantStall, awayIds } from '../../engine/index';
 import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
-import { LeanChips, Rest, unitOf } from './parts';
+import { Rest, unitOf } from './parts';
+import { IconKey, TicketLine } from '../icons';
 import type { ScreenProps } from './props';
 
-export function Market({ s, cs, send }: ScreenProps) {
+export function Market({ s, cs, send, act }: ScreenProps) {
   const b = s.base.buildings.Market, job = JOBS.Market?.[0], traders = b?.jobs[0]?.workers ?? [];
   const away = new Set(awayIds(s)), trading = traderAtWork(s), merchant = merchantStall(s); // an away Trader's slot idles this week; D-0406: the Travelling Merchant's stall needs no Trader, even with no Market built
   const sells = cs.filter(c => c.cmd.t === 'sell');
+  // X2 (E-0127): the Unknowns bought here (with every other one) open as one pull; the met Strangers then wait on Unknowns
+  const reveal = cs.find(c => c.cmd.t === 'reveal'), tickets = s.roster.tickets.length, met = s.roster.met.length;
+  const back = cs.find(c => c.id === 'back');
   return (
     <section className="screen">
-      <ScreenHead title="Market" crumb="Base › Market" cs={cs} send={send} />
+      <ScreenHead title="Market" crumb="Base › Market" cs={cs} send={send} right={<IconKey />} />
+      {(reveal || met > 0) && (
+        <div className="box row spread" data-testid="market-pull">
+          <span>{tickets ? `${tickets} Unknown${tickets === 1 ? '' : 's'} waiting (bought here, brought home, from the Inn)` : ''}{met ? `${tickets ? ' · ' : ''}${met} Stranger${met === 1 ? '' : 's'} met, waiting on Unknowns` : ''}</span>
+          <span className="row">{reveal && <ChoiceBtn c={reveal} send={send} kind="small go">{tickets > 1 ? `Pull all ${tickets}` : 'Meet or identify it'}</ChoiceBtn>}
+            {met > 0 && back && <button type="button" className="btn small" onClick={() => { const r = act(back.cmd); const u = r && choices(r.state).find(c => c.cmd.t === 'open' && c.cmd.screen === 'unknowns'); if (u) act(u.cmd); }}>Unknowns ›</button>}</span>
+        </div>
+      )}
       <div className="two">
         <div className="box">
           <div className="kv"><span>{job?.name ?? 'Trader'} (🤝 {job?.skill ?? 'Negotiation'})</span>
@@ -41,7 +52,7 @@ export function Market({ s, cs, send }: ScreenProps) {
               const locked = w.needsTrader && !trading;
               return (
                 <tr key={w.id} className={w.sold || locked ? 'dimrow' : ''}>
-                  <td>{w.premium && <span className="chip">premium</span>} {w.ticket ? <>{KIND_ICON[w.ticket.kind] ?? '❔'} {w.ticket.text}<div><LeanChips leans={w.ticket.leans ?? []} /></div></> : `${goodIcon(w.good ?? '')} ${o.qty} ${w.good}`}{!trading && w.small && <span className="note small"> ({w.qty} with the Trader)</span>}</td>
+                  <td>{w.ticket ? <TicketLine t={w.ticket} kindIcon={KIND_ICON[w.ticket.kind] ?? '❔'} after={w.premium && <span className="chip">premium</span>} /> : `${goodIcon(w.good ?? '')} ${o.qty} ${w.good}`}{!trading && w.small && <span className="note small"> ({w.qty} with the Trader)</span>}</td>
                   <td className="note">{w.ticket ? `${w.ticket.kind} Unknown · Lv ${w.ticket.level}` : 'goods'}{locked && <> · {o.why}</>}</td>
                   <td className="num">{o.price}g</td>
                   <td>{w.sold ? <span className="chip">sold</span> : <ChoiceBtn c={c} send={send} kind="small go" why={o.why ?? 'Not now'}>{c ? 'Buy' : o.why}</ChoiceBtn>}</td>
@@ -69,7 +80,7 @@ export function Market({ s, cs, send }: ScreenProps) {
         </table></div> : <p className="note">Nothing to sell.</p>}
         <p className="note small">Relics, thralls and identified Materials sell, always; recruit Strangers, mercs and goods never do (D-0300, D-0301, D-0304, D-0427).</p>
       </div>
-      <Rest cs={cs} send={send} handled={['buyWare', 'sell']} />
+      <Rest cs={cs} send={send} handled={['buyWare', 'sell', 'reveal']} />
     </section>
   );
 }
