@@ -92,7 +92,7 @@ Measure real/effective HP/support loss alongside unchanged real-level wage, earl
 
 ### BT-008 — Make upgrades much more expensive, especially repeatable ones
 
-**Priority:** core · **Status:** record only; part of D-0393's gold sink, assigned to the fast balance phase · **Reported:** 2026-11-06
+**Priority:** core · **Status:** B2 tried, numbers not changed: Tier 3/4 gold x1.5 with slot copies +75% cost 5 rungs by week 120 and walled gold 76% on a seed, and with more late quest pay the idle gold came back (E-0112); two premium tickets a tier cost rungs on every seed (E-0114). Waits on the designer: a new wanted gold-only thing to buy (NOW.md) · **Reported:** 2026-11-06
 
 Designer, verbatim:
 
@@ -102,7 +102,7 @@ Raise one-time upgrade and building costs and make the repeatable ones (worker s
 
 ### BT-009 — Gold avenues: spec into quests or requests
 
-**Priority:** core · **Status:** D-0425 (crafting dropped; restates D-0409's surviving avenues); assigned to the balance phase · **Reported:** 2026-11-06
+**Priority:** core · **Status:** B2: loan habit (D-0445, E-0111) lifts the requests player's office from 28 to 42 gold a week (5%); every profile passes the progress lines; the office as a rival avenue waits on the designer (NOW.md) · **Reported:** 2026-11-06
 
 Designer, verbatim: "the game should open up avenues for making gold and balancer should take this into account: either 'spec' into quest, requests, or craft. both speccing to one and ignoring the rest and speccing a little into evertyhing should work. speccing costs both prestige but mostly gold -- we want to make gold feels valuable by having clear sinks." Crafting was then dropped (D-0425: "lets drop crafting altogether for now"), so two avenues remain.
 

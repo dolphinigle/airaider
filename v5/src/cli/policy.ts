@@ -1496,7 +1496,7 @@ function marketAct(s: GameState): Act | null {
  * B2 (E-0110): a premium ticket a player buys: gold past the goal's own and HABITS.premiumWeeks of wages pays for it (was gold past
  * HABITS.pileWeeks of wages plus the goal's: at 15 weeks the Trader almost never worked and premium tickets sold 0.8 gold a week,
  * E-0107), for what the base can house: a recruit into a free room or, with the rooms full, over the weakest merc it would
- * replace (premium recruits come at the roster's top level); a captive into a free pen; a Material under HABITS.keepMaterials.
+ * replace (a recruit joins at Lv 1; the ticket's level, the roster's top, only prices it); a captive into a free pen; a Material under HABITS.keepMaterials.
  * The ignoring player (BT-011) houses no captive and no Material. Reads the stall and the roster, never the Jobs.
  */
 function premiumBuys(s: GameState, t: { kind: string; star: number; level: number }, price: number, goalGold: number): boolean {
@@ -1504,7 +1504,9 @@ function premiumBuys(s: GameState, t: { kind: string; star: number; level: numbe
   if (t.kind === 'recruit') {
     if (freeRooms(s) > 0) return true;
     const weakest = s.roster.mercs.filter(m => !s.quest.plan.squad.includes(m.id)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
-    return !!weakest && keepScore(s, weakest) + HABITS.replaceMargin < 1.5 * t.level + 3 * t.star; // mercScore's level and star part
+    // mercScore's level and star part: a recruit joins at Lv 1 whatever the ticket's level (the level prices the ticket, E-0113: at the
+    // ticket's level the bot bought 3-star premiums at 1,152 gold and let them go)
+    return !!weakest && keepScore(s, weakest) + HABITS.replaceMargin < 1.5 + 3 * t.star;
   }
   if (HABITS.ignoreOptional) return false;
   return t.kind === 'captive' ? freePens(s) > 0 : s.roster.materials.length < HABITS.keepMaterials;
