@@ -83,7 +83,7 @@ Click Prestige in the top bar during planning, or open Prestige from Base. The m
 | Prestige | Library (unlocked, built first) → Garden, Guild Hall, Museum, Armory, Salon, Zoo, Colosseum |
 | Quest | War Room ✓ → Market; Inn ✓ → Training Ground |
 
-- **Morale: the six needs are equal roots under the Dormitory.** Researching a need unlocks its core building; mercs have no needs until then (D-0300, D-0307). Food alone gives negative Morale at zero, so the Mess Hall is the natural first research: [base.md](base.md) (D-0307).
+- **Morale: the six needs are equal roots under the Dormitory.** Researching a need unlocks its core building; a need gives no Morale until then, though Food and Drink rations are drawn from stock from week 1 (D-0300, D-0307, D-0449, accepted, not built). Food alone gives negative Morale at zero, so the Mess Hall is the natural first research: [base.md](base.md) (D-0307).
 - **Morale and Prestige sections ramp:** their nodes are peers, and each one costs more than the last one bought, whichever it is (D-0307).
 - **Production follows first use:** a building follows the one that makes its first input, and costs more the later the tier its goods are first used (D-0300, D-0307).
 - **Costs grow no faster than the base's Prestige can** (a linear ramp, never exponential) (D-0292, findings E-0013).

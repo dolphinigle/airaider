@@ -139,14 +139,17 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 - **Morale is consumption:** every way to raise it consumes something, progressively more, every week. It is upkeep, not built once (D-0291, D-0300).
 - **The six needs:** Food, Drink, Hygiene, Clothing, Medicine, Entertainment (D-0300).
-- **Mercs start with no needs.** Researching a need unlocks its core building; the six are equal roots in any order (D-0300, D-0307).
+- **Food and Drink are always-on requirements** from week 1 (D-0449, accepted, not built): every merc takes a weekly ration of each from stock, with no building needed, and no access checkbox or toggle can switch a merc's last Food or Drink item off. Before its building stands, a ration draws the need's tier-1 good (vegetables for Food, water for Drink; Claude's reading). Short rations drive the leave ladder ([mercs.md](mercs.md) "Food and Drink leave").
+- **The starting stock** (D-0449, accepted, not built): a new game opens with a stock of food and water for the opening weeks, before a Farm and a water source are running, and a small stock of Herbs; the sizes are the balancer's ([balance.md](balance.md)).
+- **Every need's Morale opens through research:** researching a need unlocks its core building; the six are equal roots in any order (D-0300, D-0307).
 - **Each need has one core building** (Mess Hall, Tavern, Bathhouse, Laundry, Infirmary, Common Room). Its tier-1 items come with it; every later good or room is a toggle bought as an upgrade at its tier (D-0300).
-- **Mercs consume a need's goods only through its staffed core building,** even when the goods are in stock (D-0300).
+- **A need's goods give Morale only through its staffed core building,** even when the goods are in stock (D-0300). The other four needs are consumed only there too; Food and Drink rations are drawn without their building but give no Morale until the Mess Hall or the Tavern is built and staffed (D-0449, accepted, not built).
 - **Tiers 1–4 per need,** listed in `NEEDS`. Items are goods, rooms and services. Within a need the player picks the order; the first item may be fixed (D-0300).
 - **A need is a score per merc.** It counts the items that merc gets; a new good adds to the total, never splits it. More goods raise Morale by variety, and higher-tier goods are worth more (D-0300, D-0302).
-- **Access:** a checkbox per merc per good, shown as one tab per need (D-0300).
+- **Access:** a checkbox per merc per good, shown as one tab per need (D-0300); a merc's last Food item and last Drink item cannot be unticked (D-0449, accepted, not built).
 - **Split baskets:** each need takes a fixed weekly quantity per merc (Q; D-0302's sketch about 0.5 units, built at 0.15: [balance.md](balance.md)), split evenly across the goods that merc gets (D-0302).
-- **Food alone has a penalty at zero:** with no Food served, Food gives negative Morale; any other need at zero gives none (D-0307).
+- **Food alone has a penalty at zero:** a merc that eats no Food gets negative Morale from it; any other need at zero gives none (D-0307, kept by D-0449).
+- **Medicine heals HP (D-0449, accepted, not built):** after a quest, wounded HP is healed by spending Herbs (Medicine's tier-1 good, gathered by the Hunter's Lodge) from stock; with no Herbs left, HP does not heal and carries into the next week. Injuries stay the Infirmary's Doctor job. Herbs per HP, which units heal first and what higher Medicine goods add are the balancer's ([mercs.md](mercs.md) "HP between quests").
 - **Level anchors:** every need served through tier 1 / 2 / 3 / 4 is about enough for Lv 9 / 14 / 18 / 20 (sketch) (D-0300). The level gate and the skill cap: [mercs.md](mercs.md).
 - **Entertainment is mostly a service:** heavy on workers, light on goods (D-0300).
 - **Goods are the main Morale lever;** a room's relic adds a little (D-0300).
@@ -253,11 +256,12 @@ None.
 18. The Market sells a small stock without a Trader and its full stall with one, and selling works without one (D-0300, D-0329).
 19. Goods never sell for gold; the Market sells them at a markup (D-0301, D-0305).
 20. Stock has no cap and goods never spoil (D-0301).
-21. Mercs start with no needs; a need opens only through research of its core building (D-0300, D-0307).
-22. A merc gets Morale from a need's goods only while that need's core building stands and is staffed (D-0300).
+21. A new game has no need building unlocked; a need's Morale opens only through research of its core building (D-0300, D-0307). Food and Drink rations are drawn from stock from week 1, with or without their building, out of a starting stock of food, water and a few Herbs (D-0449, accepted, not built).
+22. A merc gets Morale from a need's goods only while that need's core building stands and is staffed (D-0300, D-0449).
 23. Each need's weekly basket per merc is a fixed quantity split evenly across the goods that merc gets; adding a good raises Morale and does not raise the basket's volume (D-0302). A short good is shared out by the part the stock covers and never moves its share onto other goods (Claude's reading, E-0043 round 8b).
-24. Unticking a good in a merc's access stops that merc consuming it and scoring it (D-0300).
+24. Unticking a good in a merc's access stops that merc consuming it and scoring it (D-0300); a merc's last Food or Drink item cannot be unticked (D-0449, accepted, not built).
 25. Zero Food gives negative Morale; zero of any other need gives none (D-0307).
+25a. After a quest, wounded HP heals only by spending Herbs from stock; with none, it carries into the next week (D-0449, accepted, not built).
 26. Thralls have no needs; their Terror comes from Keep and Discipline, and their baskets total 2/3 of a merc's (D-0299, D-0302, D-0308, D-0428). A captive in the pens has no Terror and draws nothing (D-0428).
 27. Each Dormitory room raises max mercs by 1 and each cell raises max thralls by 1; housing has no Job, consumption or effectiveness upgrade (D-0300, D-0428). The pens cap the captives held (D-0428).
 28. A building's grid position never changes any number in play (D-0317).
