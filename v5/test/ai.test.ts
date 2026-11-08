@@ -144,6 +144,30 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     expect(late.backstory).toBe('A cold wind moves through the reeds.');
   });
 
+  it('D-0466, D-0472 item 3: the AI\'s other picks never move a lean\'s battle skill: it keeps its skill and its fighting state', () => {
+    let hits = 0;
+    for (let seed = 1; seed <= 12; seed++) {
+      let s = newGame({ seed });
+      s.roster.tickets.push({ id: 'tx', kind: 'recruit', star: 3, level: 1, leans: [{ group: 'Skill', name: 'Polearm', star: 3, strength: 'guaranteed' }], text: 'Stranger (recruit): a spear on a shoulder', from: 'inn', week: 1 });
+      s.screen = { name: 'unknowns' };
+      s = step(s, { t: 'reveal', ticket: 'tx' }).state;
+      const req = aiRequests(s).find(r => r.kind === 'recruit' && !r.fixed)!;
+      if (req.kind !== 'recruit') throw new Error('no reveal request');
+      const m0 = s.roster.met[0]!, d = m0.deal!;
+      const altWork = req.work.deal.filter(k => !d.picked.work.includes(k as never)).slice(0, req.work.n);
+      if (!req.work.n || altWork.length < req.work.n) continue; // the work picks must differ, so the AI's pick re-hands the stars
+      hits++;
+      const out = { ...(fakeOut(promptFor(req).schema as Sc, '', true) as Record<string, unknown>), work: altWork, battle: [...d.picked.battle] };
+      const m = step(s, { t: 'aiText', id: req.id, out }).state.roster.met[0]!;
+      expect(m.deal!.picked.work).toEqual(altWork);
+      expect(m.skills.Polearm!.star).toBe(m0.skills.Polearm!.star);
+      const { skin: _s, ...pole } = m.battle.find(b => b.skill === 'Polearm')!, { skin: _s0, ...pole0 } = m0.battle.find(b => b.skill === 'Polearm')!;
+      expect(pole).toEqual(pole0); // its ability, mods and deal; the reply may name its skin (flavor)
+      expect(m.battle.map(b => b.skill).sort()).toEqual(m0.battle.map(b => b.skill).sort());
+    }
+    expect(hits).toBeGreaterThan(0);
+  });
+
   it('D-0331: a weak ability gets the abilities call on its base skill, no mods; the reply picks from its deal and names it', () => {
     const s = newGame({ seed: 5 }), idle = s.roster.mercs.find(m => !m.battle.length)!;
     expect(idle.weak).toHaveLength(2);

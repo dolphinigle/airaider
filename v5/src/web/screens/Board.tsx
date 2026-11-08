@@ -2,17 +2,20 @@
 // choice: pick a card (selectQuest), tick a merc (squad add/remove/up), Fill, Skip, Confirm. Odds and check goers are the engine's
 // estimate (estimateQuest, checkPreview); the GUI only shows them.
 
+import type { ReactNode } from 'react';
 import type { Choice, Drop, GameState, Merc, Quest } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import { canLevelUp, checkPreview, estimateQuest, oddsText, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, starText, targetingOpen, xpToNext, unitStar } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, cap, findChoice, goodIcon, pct, r1 } from '../look';
 import { ChoiceBtn, Face, Stars } from '../ui';
 import { EventBannerBox, LibraryGuide, ScreenHead } from './common';
+import { LeanChips } from './parts';
 import type { ScreenProps } from './props';
 
 const DIFF: Record<string, string> = { easy: 'e', medium: 'm', hard: 'h' };
 
-export const dropLine = (d: Drop): string => (d.kind === 'goods' ? `${goodIcon(d.good)} ${d.qty} ${d.good}` : `${KIND_ICON[d.ticket.kind] ?? '❔'} ${d.ticket.text}`);
+/** A drop as the card lists it; a ticket with its leans as chips (D-0467, as the text UI's ticketShown). */
+export const dropLine = (d: Drop): ReactNode => (d.kind === 'goods' ? `${goodIcon(d.good)} ${d.qty} ${d.good}` : <>{KIND_ICON[d.ticket.kind] ?? '❔'} {d.ticket.text} <LeanChips leans={d.ticket.leans ?? []} /></>);
 
 /** The squad an estimate is shown for: the plan's for the picked quest, else the strongest by Power (as the text UI's board odds). */
 function squadFor(s: GameState, q: Quest): string[] {

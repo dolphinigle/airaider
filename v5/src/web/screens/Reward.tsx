@@ -2,11 +2,11 @@
 // home (gold paid, goods, Unknowns), skill XP from use; the player may meet a Stranger now (the engine lists reveal / hire / keep / pass here).
 
 import type { GameState, Merc } from '../../engine/types';
-import { canLevelUp, freePens, freeRooms, housingFull, maxHp, penCap, pensFull, rareDrops, unitSummary, wage, unitStar } from '../../engine/index';
+import { canLevelUp, freePens, freeRooms, housingFull, leanResultsText, maxHp, penCap, pensFull, rareDrops, unitSummary, wage, unitStar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
-import { Rest } from './parts';
+import { LeanChips, Rest } from './parts';
 import type { ScreenProps } from './props';
 
 const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squad retreats', wipe: 'Wiped out', failed: 'Quest failed' };
@@ -35,6 +35,7 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
       <div>
         <b>{m.name}</b> <Stars n={unitStar(m)} /> <span className="note">{m.captive ? 'captive · no wage' : `Lv ${m.level} · wage ${wage(m)}`}</span>
         <p className="note">{unitSummary(m)}</p>
+        <p className="note small">Ticket leans: {leanResultsText(m.leans)}</p>
         <Profile m={m} />
         <Poses m={m} />
         <div className="row">
@@ -64,7 +65,7 @@ export function Reward({ s, cs, send }: ScreenProps) {
       {rareDrops(run.banked.tickets).map(x => ( // D-0426 item 4: a rare find's moment (the engine's headline)
         <div key={x.ticket.id} className="find rare-drop" data-testid="rare-drop">
           <div className="find-icon" aria-hidden>{KIND_ICON[x.ticket.kind]}</div>
-          <div className="find-body"><div className="find-head">{x.headline}</div><b>{x.ticket.text}</b><p className="find-where">Lv {x.ticket.level} · meet or identify it below or on Unknowns</p></div>
+          <div className="find-body"><div className="find-head">{x.headline}</div><b>{x.ticket.text}</b><div><LeanChips leans={x.ticket.leans ?? []} /></div><p className="find-where">Lv {x.ticket.level} · meet or identify it below or on Unknowns</p></div>
         </div>
       ))}
       <div className="two">
@@ -72,7 +73,7 @@ export function Reward({ s, cs, send }: ScreenProps) {
           <h3>Brought home</h3>
           <div className="kv"><span>Gold</span><span className="mono">🪙 {run.paid ?? run.banked.gold}{run.paid != null && run.paid !== run.banked.gold ? ` (${run.banked.gold} banked × the squad's CHA)` : ''}</span></div>
           <div className="kv"><span>Goods</span><span>{goods.length ? goods.map(([g, n]) => <span key={g} className="chip">{goodIcon(g)} {n} {g}</span>) : <span className="note">none</span>}</span></div>
-          <div className="kv"><span>Unknowns</span><span className="drops">{run.banked.tickets.length ? run.banked.tickets.map(t => <span key={t.id}>{KIND_ICON[t.kind]} {t.text}</span>) : <span className="note">none</span>}</span></div>
+          <div className="kv"><span>Unknowns</span><span className="drops">{run.banked.tickets.length ? run.banked.tickets.map(t => <span key={t.id}>{KIND_ICON[t.kind]} {t.text} <LeanChips leans={t.leans ?? []} /></span>) : <span className="note">none</span>}</span></div>
         </div>
         <div className="box">
           <h3>Skill XP</h3>

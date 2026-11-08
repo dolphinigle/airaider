@@ -9,7 +9,7 @@ import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
-import { Rest, unitOf } from './parts';
+import { LeanChips, Rest, unitOf } from './parts';
 import type { ScreenProps } from './props';
 
 export function Market({ s, cs, send }: ScreenProps) {
@@ -41,7 +41,7 @@ export function Market({ s, cs, send }: ScreenProps) {
               const locked = w.needsTrader && !trading;
               return (
                 <tr key={w.id} className={w.sold || locked ? 'dimrow' : ''}>
-                  <td>{w.premium && <span className="chip">premium</span>} {w.ticket ? `${KIND_ICON[w.ticket.kind] ?? '❔'} ${w.ticket.text}` : `${goodIcon(w.good ?? '')} ${o.qty} ${w.good}`}{!trading && w.small && <span className="note small"> ({w.qty} with the Trader)</span>}</td>
+                  <td>{w.premium && <span className="chip">premium</span>} {w.ticket ? <>{KIND_ICON[w.ticket.kind] ?? '❔'} {w.ticket.text}<div><LeanChips leans={w.ticket.leans ?? []} /></div></> : `${goodIcon(w.good ?? '')} ${o.qty} ${w.good}`}{!trading && w.small && <span className="note small"> ({w.qty} with the Trader)</span>}</td>
                   <td className="note">{w.ticket ? `${w.ticket.kind} Unknown · Lv ${w.ticket.level}` : 'goods'}{locked && <> · {o.why}</>}</td>
                   <td className="num">{o.price}g</td>
                   <td>{w.sold ? <span className="chip">sold</span> : <ChoiceBtn c={c} send={send} kind="small go" why={o.why ?? 'Not now'}>{c ? 'Buy' : o.why}</ChoiceBtn>}</td>

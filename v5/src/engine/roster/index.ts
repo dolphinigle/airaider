@@ -454,7 +454,8 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
     battle: battleStates, weak, traits, injuries: [],
     morale: 0, needs: {}, moraleLevel: 1, wants, roomAsk, equipAsk, persona: '', backstory: backstoryLine(s, id, background, race, held),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
-    ...(leans.length ? { leans: leans.map(l => (l.group === 'Skill' && skills[l.name as SkillName] ? { ...l, got: skills[l.name as SkillName]!.star } : l)) } : {}),
+    // the result never claims a skill the unit lacks (a third battle lean on an old ticket finds no slot: no)
+    ...(leans.length ? { leans: leans.map(l => (l.group !== 'Skill' ? l : skills[l.name as SkillName] ? { ...l, got: skills[l.name as SkillName]!.star } : { ...l, hit: false })) } : {}),
     // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts); the room's Style deal is hashed.
     // D-0466: a lean's skill is outside the deal (a given fact), so the AI's picks never move it
     deal: {
@@ -512,9 +513,13 @@ const traitSlotOf = (r: Relic): number => (r.traits ?? []).reduce((a, t) => a + 
  * on top of the dealt (a Prestige prize's promise); `deal` false: none dealt (a drop shrunk to fit its budget). The quest module calls it for drops, the Inn and the Market; whoever puts it
  * into s.roster.tickets counts tally 'unknown' (a node's or a ware's ticket is not gained until banked or bought).
  */
+const isBattleLean = (l: Lean): boolean => l.group === 'Skill' && isBattleSkill(l.name);
 export function newTicket(s: GameState, kind: TicketKind, quality: number, level: number, from: Ticket['from'], given: readonly Lean[] = [], deal = true): Ticket {
   const dealt = !deal ? [] : kind === 'material' ? dealMaterialLeans(s.rng, quality, levelStarCap(level)) : dealUnitLeans(s.rng, quality);
-  const leans = [...given, ...dealt.filter(l => !given.some(g => g.name === l.name || (g.kind && g.kind === l.kind && l.kind !== 'body')))];
+  // a given lean (a premium's or prize's promise) wins a clash; a dealt battle-skill lean past the two a unit fights with
+  // (newMerc applies at most two) is dropped, so every lean on a ticket can apply (D-0466 item 2)
+  let nb = given.filter(isBattleLean).length;
+  const leans = [...given, ...dealt.filter(l => !given.some(g => g.name === l.name || (g.kind && g.kind === l.kind && l.kind !== 'body')) && (!isBattleLean(l) || nb++ < 2))];
   const star = kind === 'material' ? quality : unitTicketStar(leans), id = newId(s, 't');
   return { id, kind, star, level, leans, from, week: s.week, text: ticketLine(s, { id, kind, star, leans }) };
 }

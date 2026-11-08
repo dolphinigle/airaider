@@ -15,7 +15,7 @@ import { recruitRequest } from '../src/engine/text';
 import { seedRng } from '../src/engine/rng';
 import { clone } from '../src/engine/util';
 import type { GameState, Lean, LeanResult, Merc } from '../src/engine/types';
-import type { SkillName } from '../src/engine/data';
+import { BATTLE_SKILLS, type SkillName } from '../src/engine/data';
 
 const G = (name: string, star?: number): Lean => ({ group: 'Skill', name, ...(star != null ? { star } : {}), strength: 'guaranteed' });
 const plan = (s: GameState, name: GameState['screen']['name']): GameState => { const x = clone(s); x.phase = 'plan'; x.screen = { name, from: 'base' }; return x; };
@@ -149,6 +149,26 @@ describe('D-0466: every ticket\'s leans appear in the reveal as given (engine fi
     expect(after).toMatch(/Ticket leans: Guaranteed 4★ Doctor: yes, (4|4½|5)★/);
     expect(after).toContain('Guaranteed wolfkin: yes');
     expect(m.traits.find(x => x.kind === 'race')!.name).toBe('wolfkin');
+  });
+  it('a promised lean counts toward the cap: at most two battle-skill leans per ticket, and every Guaranteed lean is held at the reveal', () => {
+    const s = plan(newGame({ seed: 16 }), 'unknowns');
+    const isB = (l: Lean): boolean => l.group === 'Skill' && (BATTLE_SKILLS as readonly string[]).includes(l.name);
+    let x = s;
+    for (let i = 0; i < 60; i++) {
+      const t = newTicket(x, 'recruit', 4.5, 1, 'market', [i % 2 ? G('Polearm', 4) : G('Doctor', 4)]);
+      expect(t.leans.filter(isB).length).toBeLessThanOrEqual(2);
+      x.roster.tickets.push(t);
+    }
+    const ts = [...x.roster.tickets];
+    x = step(x, { t: 'reveal', ticket: 'all' }).state;
+    expect(x.roster.met).toHaveLength(ts.length);
+    for (const m of x.roster.met) {
+      for (const l of m.leans ?? []) {
+        if (l.strength === 'guaranteed') expect(l.hit).toBe(true);
+        if (l.hit && l.group === 'Skill') expect(m.skills[l.name as SkillName]).toBeTruthy();
+        if (l.hit && isB(l)) expect(m.battle.some(b => b.skill === l.name)).toBe(true);
+      }
+    }
   });
   it('the AI is given the leans that applied as facts: the reveal call\'s known skills and fighting styles, outside its deal', () => {
     const s = newGame({ seed: 14 });

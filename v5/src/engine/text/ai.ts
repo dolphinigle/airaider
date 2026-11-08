@@ -513,7 +513,8 @@ function repick(s: GameState, m: Merc, work: SkillName[], battle: BattleSkill[])
   handStars(r, ws, d.workStars.slice(0, ws.length)).forEach((st, i) => { m.skills[ws[i]!] = { star: st, level: 1, xp: 0 }; });
   const bs = handStars(r, battle, d.battleStars);
   battle.forEach((b, i) => { m.skills[b] = { star: bs[i]!, level: 1, xp: 0 }; });
-  m.battle = battle.map((b, i) => m.battle.find(x => x.skill === b) ?? rollBattleSkill(r, b, bs[i]!));
+  const leanB = m.battle.filter(x => !d.picked.battle.includes(x.skill)); // D-0466, D-0472 item 3: a lean's battle skill stays, state and all
+  m.battle = [...leanB, ...battle.map((b, i) => m.battle.find(x => x.skill === b) ?? rollBattleSkill(r, b, bs[i]!))];
   d.picked = { work: [...work], battle: [...battle] };
   rebaseWeak(m); // D-0331: the weak abilities sit on the top non-battle skills the picks leave
 }

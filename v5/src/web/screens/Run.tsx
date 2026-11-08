@@ -7,7 +7,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import type { Foe, GameEvent, GameState, Merc } from '../../engine/types';
-import { checkPreview, choices, maxHp, nextFight, oddsText, restOfRun, starText, step } from '../../engine/index';
+import { checkPreview, choices, maxHp, nextFight, oddsText, restOfRun, starText, step, ticketShown } from '../../engine/index';
 import { PROPS, RANGED_SKILLS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
 import { Face, HpBar, Sprite } from '../ui';
 import { sfx } from '../sound';
@@ -239,7 +239,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   if (!run) return <section className="screen"><p>No quest is running.</p><button type="button" className="btn" onClick={() => hold(false)}>Continue</button></section>;
   const q = run.quest, retreat = byId(cs, 'retreat');
   const setSpeed = (n: 1 | 2 | 4): void => setPrefs(p => ({ ...p, speed: n }));
-  const banked = [`🪙 ${run.banked.gold}`, ...Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`), ...run.banked.tickets.map(t => t.text)];
+  const banked = [`🪙 ${run.banked.gold}`, ...Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`), ...run.banked.tickets.map(ticketShown)]; // D-0467: a ticket's leans with it, as the text UI
   const mercsShown = actors.filter(a => a.side === 'merc');
   return (
     <section className="screen run">

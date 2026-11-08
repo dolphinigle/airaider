@@ -4,7 +4,7 @@
 // Materials (forged at the Smithy's forge, D-0427) and relics.
 
 import type { GameState, Merc } from '../../engine/types';
-import { freePens, freeRooms, housingFull, penCap, pensFull, rareTicket, relicSummary, starText, ticketValue, unitSummary, wage, unitStar } from '../../engine/index';
+import { freePens, freeRooms, housingFull, leanResultsText, penCap, pensFull, rareTicket, relicSummary, starText, ticketValue, unitSummary, wage, unitStar } from '../../engine/index';
 import { KIND_ICON, byId, cap, findChoice } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
@@ -22,6 +22,7 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
       <div>
         <b>{m.name}</b> <Stars n={unitStar(m)} /> <span className="note">{m.captive ? 'captive · no wage' : `Lv ${m.level} · wage ${wage(m)}g/wk`}</span>
         <p className="note">{unitSummary(m)}</p>
+        <p className="note small">Ticket leans: {leanResultsText(m.leans)}</p>
         <Profile m={m} />
         <Poses m={m} />
         {m.ticket && <p className="note small">from: {m.ticket}</p>}
