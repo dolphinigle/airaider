@@ -4,7 +4,7 @@ title: The auto-player keeps every captive in free pens and sells one only to ma
 status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-08
 decided-by: claude        # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
-supersedes: []            # e.g. [D-0003]
+supersedes: [D-0438]      # item (2) only, the pens sell habit (keepCaptiveStar 2); the rest of D-0438 stands
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0115, E-0116]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
@@ -13,6 +13,8 @@ sources: []               # archived ideas it brings back, e.g. [archive/v3/ECON
 ## Context
 
 B3 (BT-011, D-0428). The auto-player sold every captive under `HABITS.keepCaptiveStar` (2 stars) that no open Captive buyer wanted, the week it arrived, and upgraded the best of the rest into any free cell. E-0115: the pens ended a week with captives in 0-48 of about 100 weeks after the Yard (0 on 2 seeds), Pit lessons ran on 3 of 8 seeds (519 skill XP), and Captive buyers were filled 49 times. Pens cost nothing (D-0428 item 3: free stock with a cap), and a Captive buyer pays about five times a floor sale (E-0107: 313 against 59 gold), so selling a weak captive at once is a habit a sensible player would not have. This is a player habit (policy.ts), not a game number.
+
+This replaces D-0438 item (2) and nothing else of D-0438. D-0438 rejected this option because the pens would fill with 1★ stock no buyer prices above its floor. E-0116 answers that: with captives kept, open buyers find fills (Captive buyers filled 49 to 109) and the Pit trains the kept stock toward them (Pit lesson XP 519 to 5,247), so floor sales fall from 203 to 36 instead of rising. A full pen still makes room through `captiveReplace`.
 
 ## Decision
 

@@ -22,7 +22,7 @@ Tie source retuning to the revised D-0364 proposal and accepted D-0366 constrain
 
 ### BT-002 — Morale progression should matter earlier
 
-**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101; fix round D-0424, E-0102): Lv 3 to 8 now 1.5 / 2.5 / 3 / 3.5 / 4 / 4.5, Lv 10 to 13 12 / 21 / 30 / 41, Lv 15 to 17 60 / 73 / 87; anchors kept; the opening's Food chain (Farm, Cook at home) fixed in the auto-player; Morale-walled share 9% (line 10) still short; B3 (E-0115, E-0118): Morale now runs ahead of levels (week 12 mean level 2.5-4.0 against Morale level 2-8.2; walled 6-7% weeks 9-120), so the cap barely bites; workXp 20 moved weeks 9-60 only 7% to 9% and cut late quest pay, rejected; biting sooner needs the gate table or anchors moved (a designer question) · **Reported:** 2026-11-05
+**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101; fix round D-0424, E-0102): Lv 3 to 8 now 1.5 / 2.5 / 3 / 3.5 / 4 / 4.5, Lv 10 to 13 12 / 21 / 30 / 41, Lv 15 to 17 60 / 73 / 87; anchors kept; the opening's Food chain (Farm, Cook at home) fixed in the auto-player; Morale-walled share 9% (line 10) still short; B3 (E-0115, E-0118): Morale now runs ahead of levels (week 12 mean level 2.5-4.0 against Morale level 2-8.2; walled 6-7% weeks 9-120), so the cap barely bites; workXp 20 moved weeks 9-60 only 7% to 9% and cut late quest pay, rejected; biting sooner needs the gate table or anchors moved (a designer question) (at 58d23e64, before D-0449..D-0453; recheck on the new baseline) · **Reported:** 2026-11-05
 
 Designer, verbatim:
 
@@ -32,7 +32,7 @@ Current minimum Morale by level: Lv2 0; Lv3 1; Lv4 1; Lv5 1.5; Lv6 2; Lv7 3; Lv8
 
 ### BT-003 — Quest board is too safe / little difficulty spread
 
-**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101; fix round D-0424, E-0102): threat by squad size and difficulty (medium 0.94, hard 0.92), pay for risk, odds shown as sims; board easy 90-95 / medium 64-76 / hard 45-61%, but the taken win rates stay 94-99% (bimodal cards, E-0102); B3 (E-0115, E-0119): hard 41-54% of quests, won easy 98-100 / medium 86-98 / hard 92-97%; deaths 2.6 per 100 weeks, all on hard quests; a death-aware player (deathCost 3 or 10) drops to 0.4-0.5 deaths but takes hard 16-18% late and loses 40% of late quest pay over wages, rejected · **Reported:** 2026-11-05
+**Priority:** high · **Status:** DONE in the night pass (D-0423, E-0101; fix round D-0424, E-0102): threat by squad size and difficulty (medium 0.94, hard 0.92), pay for risk, odds shown as sims; board easy 90-95 / medium 64-76 / hard 45-61%, but the taken win rates stay 94-99% (bimodal cards, E-0102); B3 (E-0115, E-0119): hard 41-54% of quests, won easy 98-100 / medium 86-98 / hard 92-97%; deaths 2.6 per 100 weeks, all on hard quests; a death-aware player (deathCost 3 or 10) drops to 0.4-0.5 deaths but takes hard 16-18% late and loses 40% of late quest pay over wages, rejected (at 58d23e64, before D-0449..D-0453; recheck on the new baseline) · **Reported:** 2026-11-05
 
 Designer, verbatim:
 
@@ -80,7 +80,7 @@ Latest consolidated **D-0389** is the authoritative handover. Prisoners permanen
 
 ### BT-007 — Bounded real EXP, effective HP and independent BASE skills
 
-**Priority:** core dependency of training/refined requests · **Status:** accepted consolidated direction D-0389; B3 (E-0118): workXp 15 to 20 rejected (late wages outrun quest pay, the opening's Morale gate still not reached); XP as shipped · **Reported:** 2026-11-06
+**Priority:** core dependency of training/refined requests · **Status:** accepted consolidated direction D-0389; B3 (E-0118): workXp 15 to 20 rejected (late wages outrun quest pay, the opening's Morale gate still not reached); XP as shipped (at 58d23e64, before D-0449..D-0453; recheck on the new baseline) · **Reported:** 2026-11-06
 
 Designer, verbatim:
 
@@ -120,7 +120,7 @@ The class: any process whose result scales with a worker's skill rewards holding
 
 ### BT-011 — Captives and the forge are semi-optional; captive numbers (D-0428, proposed)
 
-**Priority:** core constraint · **Status:** B3: pens used (D-0448, E-0116: captives kept while a pen is free; pens stocked 26-108 of ~100 weeks, Pit lessons on 8 of 8 seeds, 109 buyers filled); the ignoring player pays rungs 5-20 about 20% sooner and trails from rung 30 (ratio 1.2); the B3 confirm did not run (stopped when D-0449..D-0453 changed the baseline; E-0121 abandoned) · **Reported:** 2026-11-07
+**Priority:** core constraint · **Status:** B3: pens used (D-0448, E-0116: captives kept while a pen is free; pens stocked 26-108 of ~100 weeks, Pit lessons on 8 of 8 seeds, 109 buyers filled); the ignoring player pays rungs 5-20 about 20% sooner and trails from rung 30 (ratio 1.2) (at 58d23e64, before D-0449..D-0453; recheck on the new baseline); the B3 confirm did not run (stopped when D-0449..D-0453 changed the baseline; E-0121 abandoned) · **Reported:** 2026-11-07
 
 Designer, verbatim: "pens free with cap yes but definitely needs to be built first before you can start getting captive tickets. and same with crafting it should be "semi-optional" content, i.e., you can ignore it if youre ok with progressing slower."
 
