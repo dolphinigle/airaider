@@ -470,4 +470,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0461](D-0461-u1-review-readings-a-boost-scales-its-good-s-units-from-the-.md) | "U1 review readings: a boost scales its good's units from the WP an unboosted building gives it, and the payback rebases on them (amends D-0460 items 3 and 6)" | accepted | claude | 2026-11-08 |
 | [D-0462](D-0462-the-research-screen-is-one-collapsible-outline-with-a-docked.md) | The Research screen is one collapsible outline with a docked Gold sinks list, no tabs (E-0122 hybrid, D-0453) | accepted | claude | 2026-11-08 |
 | [D-0463](D-0463-u2-build-readings-the-research-outline-its-read-helper-and-t.md) | "U2 build readings: the Research outline, its read helper and the text views (D-0462)" | accepted | claude | 2026-11-08 |
+| [D-0464](D-0464-a-unit-s-star-is-read-from-its-skill-stars-not-the-other-way.md) | A unit's star is read from its skill stars, not the other way round; the ticket star guarantees a skill, the Inn and board quality tilt the roll (RimWorld potential) | proposed | designer | 2026-11-08 |
 <!-- index:end -->
