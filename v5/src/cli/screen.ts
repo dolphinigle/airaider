@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, bannerLines, isHalt, stockSummary, topBar } from '../engine/index';
+import { NEED_OF, P, bannerLines, isHalt, rationView, stockSummary, topBar } from '../engine/index';
 import { BUILDINGS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -18,7 +18,17 @@ export { mercLine } from './screens/common';
 export function header(s: GameState): string {
   const b = topBar(s), p = b.prestige;
   const pres = p ? `Prestige ${p.held} (in use ${p.inUse}, free ${p.held - p.inUse})` : 'Prestige closed (build the Library)';
-  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · Next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''} · Morale ${r1(b.morale)} · Terror ${b.terror == null ? '- (no thralls)' : r1(b.terror)} · Level cap ${b.levelCap}\n${b.calendar.label}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\nGoods: ${stockSummary(s).map(g => `${g.name} ${r1(g.total)}`).join(' · ')}`;
+  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · Next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''} · Morale ${r1(b.morale)} · Terror ${b.terror == null ? '- (no thralls)' : r1(b.terror)} · Level cap ${b.levelCap}\n${b.calendar.label}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\nGoods: ${stockSummary(s).map(g => `${g.name} ${r1(g.total)}`).join(' · ')}`;
+}
+
+/**
+ * D-0451, D-0452: the five basic rations (the GUI's resource panel, text parity): each need's stock of the goods its ration draws
+ * and, while planning, the change this week expects (previewWeek) and about how many weeks it lasts.
+ */
+function rationLine(s: GameState): string {
+  const plan = s.phase === 'plan', rs = rationView(s, plan ? undefined : null);
+  const sign = (n: number): string => `${n > 1e-9 ? '+' : ''}${r1(n)}`;
+  return `Rations: ${rs.map(r => `${r.need} ${r1(r.stock)} ${r.goods.join('/')}${plan ? ` (${sign(r.change)} this week${r.weeks != null ? `, ~${r.weeks} wk` : ''})` : ''}${r.stock <= 1e-9 ? ' OUT' : ''}`).join(' · ')}`;
 }
 
 /** What a Job that makes no goods did this week, for the report (E-0039 playtest: "→ nothing" hid service and Prestige). */

@@ -9,10 +9,10 @@ import {
   activeLessons, activeNodes, activeSlots, jobOf, lessonStatus, lessonsOf, needsShort, placesLeft, prestigeInUse, studentsOf, teachable, trainersOf, unstaffedNeeds,
 } from '../base';
 import { OFFICE, loansOf } from '../contracts/read';
-import { foodCountNote } from '../roster/hunger';
-import { hungerPreview, idleUnits, previewWeek } from './index';
+import { hungerPreview, idleUnits, medicineNote, previewWeek } from './index';
+import { NEED_BUILDING } from '../data';
+import { maxHp } from '../roster';
 import { calendarView } from '../calendar';
-import { P } from '../params';
 import { allUnits, findUnit } from '../util';
 
 export type PlanKind = 'quest' | 'loan' | 'teach' | 'study' | 'work' | 'rest' | 'idle';
@@ -48,12 +48,17 @@ export function weekPlan(s: GameState): WeekPlan {
   });
 
   const warnings: PlanWarning[] = [];
-  // D-0426: a merc one short Food week from leaving, and the hungry ones; fixed at the Mess Hall (its Server, its items) or by buying food
-  const hunger = hungerPreview(s), mess = s.base.buildings[P.food.from] ? { screen: 'building' as const, id: P.food.from, label: `Open ${P.food.from}` } : { screen: 'stock' as const, label: 'Stock' };
-  for (const h of hunger.filter(x => x.leaving)) warnings.push({ text: `${h.name} WILL LEAVE if Food is short this week (${h.streak} short weeks in a row; ${h.shortNow ? 'this week looks short' : 'this week looks fed'})`, fix: mess });
-  if (hunger.some(h => !h.leaving)) warnings.push({ text: `Hungry (Food short last week): ${hunger.filter(h => !h.leaving).map(h => `${h.name}${h.shortNow ? ', short again this week' : ''}`).join('; ')}`, fix: mess });
-  const grace = foodCountNote(s); // D-0440: the forage grace's end, shown from week 1
-  if (grace) warnings.push({ text: grace, fix: mess });
+  // D-0426, D-0449: a merc one short Food or Drink week from leaving, and the hungry and thirsty ones; fixed at the need's building
+  // (its worker, its items) once built, else at the Stock (buy or make the ration good)
+  const hunger = hungerPreview(s);
+  const fixAt = (need: string): PlanFix => { const b = NEED_BUILDING[need as keyof typeof NEED_BUILDING]; return s.base.buildings[b] ? { screen: 'building', id: b, label: `Open ${b}` } : { screen: 'stock', label: 'Stock' }; };
+  for (const h of hunger.filter(x => x.leaving)) warnings.push({ text: `${h.name} WILL LEAVE if ${h.need} is short this week (${h.streak} short weeks in a row; ${h.shortNow ? 'this week looks short' : `this week looks ${h.need === 'Food' ? 'fed' : 'watered'}`})`, fix: fixAt(h.need) });
+  for (const need of ['Food', 'Drink'] as const) {
+    const xs = hunger.filter(h => h.need === need && !h.leaving);
+    if (xs.length) warnings.push({ text: `${need === 'Food' ? 'Hungry' : 'Thirsty'} (${need} short last week): ${xs.map(h => `${h.name}${h.shortNow ? ', short again this week' : ''}`).join('; ')}`, fix: fixAt(need) });
+  }
+  const medicine = medicineNote(s); // D-0451: every Medicine good out of stock: no HP heals this week
+  if (medicine) warnings.push({ text: medicine, fix: fixAt('Medicine') });
   const cal = calendarView(s);
   if (cal.forecast) warnings.push({ text: cal.forecast, fix: { screen: 'stock', label: 'Stock' } });
   const idle = idleUnits(s).map(id => findUnit(s, id)?.name ?? id);
@@ -82,6 +87,8 @@ export function weekPlan(s: GameState): WeekPlan {
   }
   const counts = { quest: 0, loan: 0, teach: 0, study: 0, work: 0, rest: 0, idle: 0 } as Record<PlanKind, number>;
   for (const r of rows) counts[r.kind]++;
-  for (const r of rows) { const h = hunger.find(x => x.unit === r.unit); if (h) r.note = [r.note, h.text].filter(Boolean).join(' · '); }
+  for (const r of rows) { const hs = hunger.filter(x => x.unit === r.unit).map(h => h.text); if (hs.length) r.note = [r.note, ...hs].filter(Boolean).join(' · '); }
+  // D-0451: a wound carried from a week with no medicine (its HP below max until a week with Medicine in stock)
+  for (const r of rows) { const m = findUnit(s, r.unit); if (m?.wound) r.note = [r.note, `wounded: HP ${m.hp}/${maxHp(m)} (no medicine)`].filter(Boolean).join(' · '); }
   return { rows, warnings, counts, calendar: cal.label, forecast: cal.forecast };
 }

@@ -1,67 +1,65 @@
-// engine/roster/hunger.ts: D-0426 item 1, Food is a requirement (design/mercs.md "Food leave", loop.md rule 14). A merc that
-// eats less than P.food.fedShare of its Food basket in a week is short: the 1st short week it is Hungry, the week before
-// P.food.leaveAt it is warned ("will leave next week"), and at P.food.leaveAt short weeks in a row it leaves for good; any fed
-// week resets the count. Only Food (the other needs stay a score, D-0307); thralls and captives have no Food need. The count
-// starts the first week P.food.from (the Mess Hall) feeds a merc in full from stock (`base.fedSince`; a need met free, D-0406
-// Feast Day, does not start it), or at game week P.food.countBy, whichever comes first (D-0440): before it the mercs forage
-// (D-0307's Morale penalty only), so a Mess Hall built before the base has any food is no trap, and the grace always ends.
+// engine/roster/hunger.ts: D-0426 item 1, D-0449: Food and Drink are requirements (design/mercs.md "Food and Drink leave",
+// loop.md rule 14). A merc that gets less than P.food.fedShare of its Food (Drink) basket's consumed goods in a week is short of
+// it: the 1st short week it is Hungry (Thirsty), the week before P.food.leaveAt it is warned ("will leave next week"), and at
+// P.food.leaveAt short weeks in a row of either need it leaves for good; a fully fed (watered) week resets that need's count.
+// Counted from game week 1 (D-0449: no forage grace). Only Food and Drink (the other needs stay a score, D-0307); thralls and
+// captives have neither.
 
-import { needFree } from '../events/read';
+import { LEAVE_NEEDS, type LeaveNeed } from '../data';
 import { P } from '../params';
 import type { GameEvent, GameState, Merc } from '../types';
+import type { FedShares } from '../base';
 import { removeUnit } from './index';
 
-/** Food counts toward leaving: the Mess Hall has fed a merc in full from stock once (base.fedSince), or the week is P.food.countBy or later (D-0440). */
-export const foodCounts = (s: GameState): boolean => s.base.fedSince != null || s.week >= P.food.countBy;
+/** The Merc field that holds each need's short-week streak. */
+const KEY = { Food: 'hunger', Drink: 'thirst' } as const satisfies Record<LeaveNeed, keyof Merc>;
+const WORD: Record<LeaveNeed, { thought: string; fed: string }> = { Food: { thought: 'Hungry', fed: 'fed' }, Drink: { thought: 'Thirsty', fed: 'watered' } };
+/** A merc's short-week streak of one need (0: served last week). */
+export const streakOf = (m: Merc, need: LeaveNeed): number => m[KEY[need]] ?? 0;
 
-/** D-0440: while the forage grace lasts, the week Food starts counting (both UIs' Week plan, End week near it); null once it counts. */
-export function foodCountNote(s: GameState): string | null {
-  if (foodCounts(s)) return null;
-  return `Food counts from week ${P.food.countBy} (sooner, the first week the ${P.food.from} feeds a merc in full): from then a merc short of Food ${P.food.leaveAt} weeks in a row leaves`;
+export interface HungerStatus { need: LeaveNeed; streak: number; leaving: boolean; text: string }
+/** A merc's Hungry and Thirsty thoughts, Food first (empty when served): both UIs' merc card, Roster and Week plan. */
+export function hungerStatus(m: Merc): HungerStatus[] {
+  if (m.thrall || m.captive) return [];
+  const at = P.food.leaveAt;
+  return LEAVE_NEEDS.flatMap(need => {
+    const n = streakOf(m, need), w = WORD[need];
+    if (n <= 0) return [];
+    const weeks = `${n} short week${n === 1 ? '' : 's'} in a row`;
+    return [n >= at - 1
+      ? { need, streak: n, leaving: true, text: `${w.thought}: will leave next week if ${need} is short again (${weeks}; a ${w.fed} week resets it)` }
+      : { need, streak: n, leaving: false, text: `${w.thought}: ${need} short (${weeks}; leaves after ${at})` }];
+  });
 }
 
-export interface HungerStatus { streak: number; leaving: boolean; text: string }
-/** A merc's hunger thought (null when fed): both UIs' merc card, Roster and Week plan. */
-export function hungerStatus(m: Merc): HungerStatus | null {
-  const n = m.hunger ?? 0, at = P.food.leaveAt;
-  if (n <= 0 || m.thrall || m.captive) return null;
-  const weeks = `${n} short week${n === 1 ? '' : 's'} in a row`;
-  if (n >= at - 1) return { streak: n, leaving: true, text: `Hungry: will leave next week if Food is short again (${weeks}; a fed week resets it)` };
-  return { streak: n, leaving: false, text: `Hungry: Food short (${weeks}; leaves after ${at})` };
-}
-
+/** The longest streak of the two (the leave order's key). */
+const worst = (m: Merc): number => Math.max(...LEAVE_NEEDS.map(n => streakOf(m, n)));
 /** The mercs one short week from leaving, longest streak first (End week and the Week plan warn of them). */
 export function leavingMercs(s: GameState): Merc[] {
-  return s.roster.mercs.filter(m => hungerStatus(m)?.leaving).sort(leaveOrder);
+  return s.roster.mercs.filter(m => hungerStatus(m).some(h => h.leaving)).sort(leaveOrder);
 }
-/** D-0426 (Claude's reading): who leaves first: the longest hunger streak, ties the lowest level, then roster order. */
-const leaveOrder = (a: Merc, b: Merc): number => (b.hunger ?? 0) - (a.hunger ?? 0) || a.level - b.level;
+/** D-0426 (Claude's reading): who leaves first: the longest streak of either need, ties the lowest level, then roster order. */
+const leaveOrder = (a: Merc, b: Merc): number => worst(b) - worst(a) || a.level - b.level;
 
 /**
- * resolveWeek step 4b, after consumption: each merc's streak from this week's fed share (`fed`, from consumeNeeds), then the
- * mercs at P.food.leaveAt leave, P.food.leavePerWeek at most (leaveOrder), through the dismissal path (Job, room, loans,
- * lessons, equipped relic freed; roster.fallen cause 'hunger', tally 'leave', never a death). Returns the report lines.
+ * resolveWeek step 4b, after consumption: each merc's Food and Drink streaks from this week's shares (`fed`, from consumeNeeds),
+ * then the mercs at P.food.leaveAt in either leave, P.food.leavePerWeek at most (leaveOrder), through the dismissal path (Job,
+ * room, loans, lessons, equipped relic freed; roster.fallen cause 'hunger' or 'thirst', the need that reached the count, Food
+ * first; tally 'leave', never a death). Returns the report lines.
  */
-export function hungerWeek(s: GameState, fed: Record<string, number>, ev: GameEvent[]): string[] {
-  const isFed = (m: Merc): boolean => (fed[m.id] ?? 0) + 1e-9 >= P.food.fedShare;
-  // D-0440: the count starts on a week the Mess Hall fed a merc from stock (a Feast Day's free Food is fed, but starts nothing), or at P.food.countBy
-  const fedFromStock = !!s.base.buildings[P.food.from] && !needFree(s, 'Food') && s.roster.mercs.some(isFed);
-  if (s.base.fedSince == null && (fedFromStock || s.week >= P.food.countBy)) s.base.fedSince = s.week;
-  if (!foodCounts(s)) { for (const m of s.roster.mercs) delete m.hunger; return []; }
+export function hungerWeek(s: GameState, fed: FedShares, ev: GameEvent[]): string[] {
   const lines: string[] = [];
-  for (const m of s.roster.mercs) {
-    if (isFed(m)) { if (m.hunger) lines.push(`${m.name} is fed again: the hunger count resets.`); delete m.hunger; }
-    else m.hunger = (m.hunger ?? 0) + 1;
+  for (const m of s.roster.mercs) for (const need of LEAVE_NEEDS) {
+    const k = KEY[need];
+    if ((fed[need][m.id] ?? 0) + 1e-9 >= P.food.fedShare) { if (m[k]) lines.push(`${m.name} is ${WORD[need].fed} again: the ${need} count resets.`); delete m[k]; }
+    else m[k] = (m[k] ?? 0) + 1;
   }
-  const due = s.roster.mercs.filter(m => (m.hunger ?? 0) >= P.food.leaveAt).sort(leaveOrder);
+  const due = s.roster.mercs.filter(m => worst(m) >= P.food.leaveAt).sort(leaveOrder);
   for (const m of due.slice(0, P.food.leavePerWeek)) {
-    const n = m.hunger!;
-    removeUnit(s, m.id, 'hunger', ev);
-    lines.push(`${m.name} LEFT: Food was short ${n} weeks in a row.`);
+    const need = LEAVE_NEEDS.find(n => streakOf(m, n) >= P.food.leaveAt)!, n = streakOf(m, need);
+    removeUnit(s, m.id, need === 'Food' ? 'hunger' : 'thirst', ev);
+    lines.push(`${m.name} LEFT: ${need} was short ${n} weeks in a row.`);
   }
-  for (const m of s.roster.mercs) {
-    const h = hungerStatus(m);
-    if (h) lines.push(`${m.name}: ${h.text}.`);
-  }
+  for (const m of s.roster.mercs) for (const h of hungerStatus(m)) lines.push(`${m.name}: ${h.text}.`);
   return lines;
 }

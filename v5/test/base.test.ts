@@ -192,7 +192,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     const s = rich();
     week(s);
     expect(s.base.output.Farm).toBe(0);
-    expect(s.base.flows.vegetables).toBeUndefined();
+    expect(s.base.flows.vegetables?.made ?? 0).toBe(0); // (the Food ration still draws vegetables, D-0451)
     expect(buildingOutput(s, 'War Room')).toBe(1);
     expect(buildingOutput(s, 'Dormitory')).toBe(1);
     build(s, 'Captive Quarters');
@@ -255,7 +255,8 @@ describe('work and production (B9–B14, B28)', () => {
     const wood0 = s.stock.wood!;
     week(s); // wood is far higher: everything goes to water
     expect(s.base.flows.water!.made).toBeCloseTo(s.base.output['Work Yard']! / unitWork('water'));
-    expect(s.stock.wood).toBe(wood0);
+    expect(s.base.flows.wood?.made ?? 0).toBe(0);
+    expect(s.stock.wood).toBeCloseTo(wood0 - s.base.flows.wood!.used); // only the Hygiene ration took wood (D-0451)
     s.stock.wood = 0; s.stock.water = 0;
     week(s); // equal stocks: they alternate, so both end near half
     expect(Math.abs(s.base.flows.water!.made - s.base.flows.wood!.made)).toBeLessThanOrEqual(1.0001);
@@ -270,10 +271,11 @@ describe('work and production (B9–B14, B28)', () => {
     run(s, { t: 'assign', unit: m.id, building: 'Work Yard', job: 0 });
     s.stock.wood = 0; s.stock.water = 0;
     run(s, { t: 'makeUntil', building: 'Work Yard', good: 'water', n: 1 });
-    week(s); // water stops at 1; the rest of the week goes to wood (no target)
-    expect(s.stock.water).toBeCloseTo(1);
+    week(s); // water stops at 1; the rest of the week goes to wood (no target); then the Drink ration takes some (D-0451)
+    expect(s.base.flows.water!.made).toBeCloseTo(1);
     expect(s.base.flows.wood!.made).toBeCloseTo((s.base.output['Work Yard']! - unitWork('water')) / unitWork('wood'));
     run(s, { t: 'makeUntil', building: 'Work Yard', good: 'wood', n: Math.floor(s.stock.wood!) });
+    run(s, { t: 'makeUntil', building: 'Work Yard', good: 'water', n: Math.floor(s.stock.water!) });
     week(s); // both at their targets: nothing is made
     expect(s.base.flows.wood?.made ?? 0).toBeCloseTo(0);
     expect(s.base.flows.water?.made ?? 0).toBeCloseTo(0);
@@ -318,7 +320,7 @@ describe('work and production (B9–B14, B28)', () => {
     run(s, { t: 'assign', unit: m.id, building: 'Tailor', job: 0 });
     s.stock.flax = 0;
     week(s);
-    expect(s.base.flows.linen).toBeUndefined();
+    expect(s.base.flows.linen?.made ?? 0).toBe(0); // (the Clothing ration still draws linen, D-0451)
     s.stock.flax = 10;
     week(s);
     const made = s.base.flows.linen!.made;
@@ -360,7 +362,7 @@ describe('work and production (B9–B14, B28)', () => {
     s.stock.water = 10;
     week(s);
     expect(s.base.output.Farm! / off).toBeCloseTo((1 + P.base.tierStepMod + P.base.toggleMod) / (1 + P.base.tierStepMod));
-    expect(s.base.flows.water!.used).toBeCloseTo((P.base.toggleInputShare * workW(5) * P.base.toggleMod) / goodValue('water'));
+    expect(s.base.flows.water!.drawn).toBeCloseTo((P.base.toggleInputShare * workW(5) * P.base.toggleMod) / goodValue('water')); // drawn: the toggle's part (the Drink ration takes the rest of `used`)
   });
   it('B28: grid position never changes a number', () => {
     const play = (flip: boolean): GameState => {
@@ -397,7 +399,7 @@ describe('Morale and Terror (B21–B26)', () => {
     run(s, { t: 'unassign', unit: ms[0]!.id });
     week(s);
     for (const m of ms) expect(m.morale).toBe(P.morale.foodPenalty);
-    expect(s.stock.vegetables).toBeCloseTo(100 - ms.length * P.morale.basketQ);
+    expect(s.stock.vegetables).toBeCloseTo(100 - 2 * ms.length * P.morale.basketQ); // unstaffed, the ration is still drawn, scoring nothing (D-0449, D-0451)
   });
   it('B23: the basket is a fixed Q split over the goods a merc gets; a new good raises Morale, not the volume', () => {
     const { s, ms } = fed();
@@ -444,13 +446,19 @@ describe('Morale and Terror (B21–B26)', () => {
     expect(none.food).toBeLessThan(half.food);
     expect(half.food).toBeLessThan(full.food);
   });
-  it('B24: unticking a good in a merc\'s access stops it consuming and scoring that good', () => {
+  it('B24: unticking a good in a merc\'s access stops it consuming and scoring that good; its last Food good stays on (D-0450)', () => {
     const { s, ms } = fed();
+    expect(refused(s, { t: 'access', unit: ms[1]!.id, good: 'vegetables', on: false })).toBe(true); // the last Food good
+    run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
+    run(s, { t: 'buy', building: 'Mess Hall', node: 'toggle:Meat' });
+    s.stock.meat = 100;
     run(s, { t: 'access', unit: ms[1]!.id, good: 'vegetables', on: false });
+    expect(refused(s, { t: 'access', unit: ms[1]!.id, good: 'meat', on: false })).toBe(true); // now meat is its last Food good
     week(s);
-    expect(ms[1]!.needs.Food).toBe(0);
-    expect(ms[1]!.morale).toBe(P.morale.foodPenalty);
-    expect(s.stock.vegetables).toBeCloseTo(100 - (ms.length - 1) * P.morale.basketQ);
+    const m1 = s.roster.mercs.find(x => x.id === ms[1]!.id)!; // `refused` restores the state into new objects
+    expect(m1.needs.Food).toBeCloseTo(P.morale.itemPoints[1]! + s.base.output['Mess Hall']! * P.morale.servicePerWp); // the Meat item alone
+    expect(s.stock.vegetables).toBeCloseTo(100 - (ms.length - 1) * P.morale.basketQ / 2);
+    expect(s.stock.meat).toBeCloseTo(100 - (ms.length - 1) * P.morale.basketQ / 2 - P.morale.basketQ);
   });
   it('shortage: a good the stock can\'t cover for everyone is shared out, each item counting for its part (base.md Open details, E-0043 r8b)', () => {
     const { s, ms } = fed();
@@ -471,7 +479,7 @@ describe('Morale and Terror (B21–B26)', () => {
     week(s);
     expect(Object.keys(c.needs)).toEqual(['Keep']);
     expect(c.morale).toBeCloseTo(P.morale.dreadFactor * P.morale.itemPoints[0]! + buildingOutput(s, "Captives' Yard"));
-    expect(100 - s.stock.water!).toBeCloseTo(P.morale.basketQ * P.morale.dreadFactor);
+    expect(100 - s.stock.water!).toBeCloseTo(P.morale.basketQ * P.morale.dreadFactor + s.roster.mercs.length * P.morale.basketQ); // the Keep's water and the mercs' Drink ration (D-0451)
     expect(2 * P.morale.dreadFactor / 6).toBeCloseTo(2 / 3); // two dreads at 2Q against six needs at Q
     expect(needItems('Discipline').filter(i => i.tier === 1)).toEqual([]);
   });

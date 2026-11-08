@@ -135,10 +135,12 @@ describe('history and tally (balance.md §2)', () => {
 });
 
 describe('params follow docs/design/balance.md', () => {
-  it('the opening: 60 gold, 6 wood, Prestige from 3 buildings', () => {
+  it('the opening: 60 gold, 6 build wood plus the five ration goods (D-0452), Prestige from 3 buildings', () => {
     const s = newGame({ seed: 1 });
     expect(s.gold).toBe(60);
-    expect(s.stock).toEqual({ wood: 6 });
+    expect(s.stock).toEqual(P.start.stock);
+    expect(Object.keys(s.stock).sort()).toEqual(['herbs', 'linen', 'vegetables', 'water', 'wood']);
+    expect(s.stock.wood).toBeGreaterThanOrEqual(6);
     expect(s.base.prestige.held).toBe(3 * P.prestige.perBuilding);
   });
   it('W, wages and XP', () => {

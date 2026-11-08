@@ -3,20 +3,20 @@
 // "Morale: the six needs", "Terror"), prestige.md ("Where Prestige comes from", "Spending, shortfall and Disable").
 
 import { P } from '../params';
-import { BUILDINGS, DREADS, GOODS, NEEDS } from '../data';
+import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
 import type { BuildingState, GameEvent, GameState, Merc, PrestigeDetail, WorkLine } from '../types';
 import { allUnits, round1 } from '../util';
 import { traitMorale, traitPrestige } from '../roster';
 import { drainMult, needFree, outputMult, surgeonMult } from '../events/read';
 import { loanedOut } from '../contracts/read';
-import { FOOD_GOODS, haltsGood } from '../calendar';
+import { haltsGood } from '../calendar';
 import {
   activeNodes, activeSlots, activeTier, applyEff, buildingMods, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
   slotWants, workerMods, workerW, nodeEffs, tierWeight,
 } from './rules';
 import { TRAINING, lessonLines, taughtStudents } from './training';
 import { claimRungs } from './ladder';
-import { NEED_OF, WORK_ORDER, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NodeDef } from './tree';
+import { NEED_OF, WORK_ORDER, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
 const EPS = 1e-9;
@@ -302,28 +302,62 @@ const itemGood = (s: GameState, u: Merc, goods: string[]): string | null => {
   return ok.find(g => (s.stock[g] ?? 0) > EPS) ?? ok[0] ?? null;
 };
 
-interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number; eff: number }[]; q: number; free?: boolean } // eff: the item's node efficiency (D-0292)
+const isBasic = (need: string): boolean => (BASIC_NEEDS as readonly string[]).includes(need);
+/** D-0450: a good a ration consumes: not a durable (Woodenware, Pottery, Glassware and tools are drawn at P.base.durableRate and never count toward fed). */
+export const isConsumed = (good: string): boolean => !P.base.durableGoods.includes(good);
+/**
+ * D-0450, D-0451 (Claude's reading): the items whose goods a need's access tab lists: its core building's served items once it
+ * is built; before that, a basic need's tier-1 item (data RATION_GOOD: vegetables, water, wood, linen, herbs), which its
+ * ration draws with no building; Entertainment none.
+ */
+export function rationItems(s: GameState, need: string): NeedItem[] {
+  if (s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]]) return servedItems(s, need);
+  return isBasic(need) ? needItems(need).filter(i => i.tier === 1) : [];
+}
+/**
+ * D-0450: why a merc's good cannot be switched off (null: it can): it is the last consumed good the merc has on among one of the
+ * five basic needs' tab goods (rationItems). Entertainment may be fully off; thralls' dreads have no floor.
+ */
+export function accessLock(s: GameState, unit: string, good: string): string | null {
+  const m = s.roster.mercs.find(x => x.id === unit), off = s.base.noAccess[unit] ?? [];
+  if (!m || off.includes(good)) return null;
+  for (const need of BASIC_NEEDS) {
+    const goods = [...new Set(rationItems(s, need).flatMap(i => i.goods))].filter(isConsumed);
+    if (goods.includes(good) && !goods.some(g => g !== good && !off.includes(g))) return `${good} is ${m.name}'s last ${need} good: a basic need stays on (D-0450)`;
+  }
+  return null;
+}
 
-/** Each unit's baskets this week (base.md "Split baskets", D-0302); every item's cover starts whole (consumeNeeds shares a short good out). */
+// ration: a basic need drawn with no Morale (its building not serving: D-0451); eff: the item's node efficiency (D-0292)
+interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number; eff: number }[]; q: number; free?: boolean; ration?: boolean }
+
+/**
+ * Each unit's baskets this week (base.md "Split baskets", D-0302); every item's cover starts whole (consumeNeeds shares a short
+ * good out). D-0451: a merc's basic need whose building is not serving still draws its ration, the tier-1 good whatever the
+ * access ticks (the floor keeps it on, D-0450), and gives no Morale; Entertainment and the dreads only through their building.
+ */
 function baskets(s: GameState, serving: (s: GameState, need: string) => boolean = needServing): Basket[] {
   const out: Basket[] = [];
   for (const u of allUnits(s)) {
     for (const need of u.thrall ? DREADS : NEEDS) {
-      const nb = s.base.buildings[Object.keys(NEED_OF).find(x => NEED_OF[x] === need)!];
+      const nb = s.base.buildings[NEED_BUILDING[need]];
       // D-0406 Need Met Free: the built need is met this week with every owned item ON and nothing drawn from the stock
       const free = !u.thrall && needFree(s, need) && !!nb && nb.eff > 0;
-      if (!free && !serving(s, need)) continue;
+      const served = free || serving(s, need);
+      if (!served && (u.thrall || !isBasic(need))) continue;
       const items: Basket['items'] = [];
-      const ne = nodeEffs(s, nb!);
-      for (const i of servedItems(s, need, free)) {
-        const eff = i.node ? (ne[i.node] ?? 1) : 1;
-        if (!i.goods.length) { items.push({ tier: i.tier, good: null, cover: 1, eff }); continue; } // a room or service (Common Room, Den)
-        const g = free ? i.goods[0]! : itemGood(s, u, i.goods);
-        if (g) items.push({ tier: i.tier, good: g, cover: 1, eff });
-      }
+      if (served) {
+        const ne = nodeEffs(s, nb!);
+        for (const i of servedItems(s, need, free)) {
+          const eff = i.node ? (ne[i.node] ?? 1) : 1;
+          if (!i.goods.length) { items.push({ tier: i.tier, good: null, cover: 1, eff }); continue; } // a room or service (Common Room, Den)
+          const g = free ? i.goods[0]! : itemGood(s, u, i.goods);
+          if (g) items.push({ tier: i.tier, good: g, cover: 1, eff });
+        }
+      } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, good: i.goods[0]!, cover: 1, eff: 1 });
       // D-0298: Fat eats +25% food, Skinny −25% (the Food basket only)
       const eats = need === 'Food' ? 1 + u.traits.reduce((a, t) => a + (P.roster.traitFood[t.name] ?? 0), 0) : 1;
-      out.push({ unit: u, need, items, q: P.morale.basketQ * (u.thrall ? P.morale.dreadFactor : 1) * eats * drainMult(s, need), ...(free ? { free } : {}) }); // D-0406: Need Drain draws ×2
+      out.push({ unit: u, need, items, q: P.morale.basketQ * (u.thrall ? P.morale.dreadFactor : 1) * eats * drainMult(s, need), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
     }
   }
   return out;
@@ -373,20 +407,26 @@ export function needsShort(s: GameState): { good: string; have: number; need: nu
   });
 }
 
+/** D-0426, D-0449: each merc's share of its Food and of its Drink basket consumed this week (consumeNeeds fills it; 1 fed). */
+export type FedShares = Record<LeaveNeed, Record<string, number>>;
+export const noFed = (): FedShares => ({ Food: {}, Drink: {} });
+
 /**
- * Step 4 (D-0300, D-0302): every unit's need (thrall: dread) baskets draw from the one stock, only through each need's
- * staffed core building. A short good is shared out (shareOut). Records each unit's per-need score in unit.needs; returns
- * every good used this week (recipes, toggles, baskets).
+ * Step 4 (D-0300, D-0302, D-0451): every unit's need (thrall: dread) baskets draw from the one stock: a merc's five basic needs
+ * always (as a ration with no Morale while the building is not serving), Entertainment and the dreads only through their
+ * staffed core building. A short good is shared out (shareOut). Records each unit's per-need score in unit.needs for the needs
+ * served (a ration scores nothing, D-0449 item 3); fills `fed` (D-0426, D-0449); returns every good used this week (recipes,
+ * toggles, baskets).
  */
-export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: Record<string, number>): Record<string, number> {
+export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Record<string, number> {
   const bs = baskets(s), { cover } = shareOut(s, bs, g => s.stock[g] ?? 0);
   for (const [g, c] of Object.entries(cover)) if (c < 1 - EPS) ev.push({ t: 'shortage', good: g, text: `Not enough ${g} for everyone: each gets ${Math.round(c * 100)}% of their share this week.` });
   for (const u of allUnits(s)) u.needs = {};
-  if (fed) for (const m of s.roster.mercs) fed[m.id] = 0; // D-0426: no Food basket (the Mess Hall not serving) eats nothing
+  if (fed) for (const need of LEAVE_NEEDS) { fed[need] = {}; for (const m of s.roster.mercs) fed[need][m.id] = 0; }
   for (const b of bs) {
     for (const [g, n] of Object.entries(draws(b))) { const x = n * (cover[g] ?? 1); s.stock[g] = Math.max(0, (s.stock[g] ?? 0) - x); flow(s, g, 'used', x); }
-    b.unit.needs[b.need] = needScore(s, b);
-    if (fed && b.need === 'Food' && !b.unit.thrall) fed[b.unit.id] = fedShare(b);
+    if (!b.ration) b.unit.needs[b.need] = needScore(s, b);
+    if (fed && !b.unit.thrall && (LEAVE_NEEDS as readonly string[]).includes(b.need)) fed[b.need as LeaveNeed][b.unit.id] = fedShare(b);
   }
   const used: Record<string, number> = {};
   for (const [g, f] of Object.entries(s.base.flows)) if (f.used > 0) used[g] = f.used;
@@ -394,13 +434,13 @@ export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: Record<string,
 }
 
 /**
- * D-0426 (mercs.md "Food leave"): the share of its Food basket's food goods a merc ate this week, 0 to 1. Each food item counts
- * equally (its share of the basket never moves, base.md "Shortage"); an item whose good is not food (Woodenware, Pottery) is not
- * eaten and not counted; a basket met free (D-0406 Feast Day) is whole; a basket with no food item it has access to is 0.
+ * D-0426, D-0449 (mercs.md "Food and Drink leave"): the share of its Food (Drink) basket's consumed goods a merc got this week, 0
+ * to 1. Each item counts equally (its share of the basket never moves, base.md "Shortage"); a durable (Woodenware, Pottery,
+ * Glassware) is not eaten and not counted; a basket met free (D-0406 Feast Day) is whole; a basket with no consumed item is 0.
  */
 function fedShare(b: Basket): number {
   if (b.free) return 1;
-  const food = b.items.filter(i => i.good && FOOD_GOODS.has(i.good));
+  const food = b.items.filter(i => i.good && isConsumed(i.good));
   return food.length ? food.reduce((a, i) => a + i.cover, 0) / food.length : 0;
 }
 

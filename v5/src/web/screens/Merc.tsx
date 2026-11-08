@@ -119,8 +119,8 @@ export function MercCard({ s, cs, send }: ScreenProps) {
                 : full && !lv && need != null ? <span className="chip warn" title="D-0390: the bar holds one full level and takes no more until the click">full, held · needs {mor} {need} (has {r1(m.morale)})</span> : null}
             </span>
           </div>
-          {hungerStatus(m) && <div className="kv"><span>Food (D-0426)</span><span className="chip warn">🍽 {hungerStatus(m)!.text}</span></div>}
-          <div className="kv"><span>HP · Wage · {mor}</span><span className="mono">{m.hp}/{maxHp(m)} · {m.thrall ? '–' : `${wage(m)}g/wk`} · {r1(m.morale)} (supports Lv {m.moraleLevel})</span></div>
+          {hungerStatus(m).map(h => <div key={h.need} className="kv"><span>{h.need} (D-0426, D-0449)</span><span className="chip warn">{h.need === 'Food' ? '🍽' : '💧'} {h.text}</span></div>)}
+          <div className="kv"><span>HP · Wage · {mor}</span><span className="mono">{m.hp}/{maxHp(m)}{m.wound ? ' (wounded: no medicine)' : ''} · {m.thrall ? '–' : `${wage(m)}g/wk`} · {r1(m.morale)} (supports Lv {m.moraleLevel})</span></div>
           {fm && <div className="kv"><span>Power · dodge · damage taken · crit</span><span className="mono">{power(s, m)} · {pct(fm.dodge)} · {pct(fm.damageTaken)} · {pct(fm.crit)}</span></div>}
 
           <h3>Attributes</h3>

@@ -34,7 +34,7 @@ function Row({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
       <td>{m.battle.map(b => <SkillChip key={b.skill} skill={b.skill} star={m.skills[b.skill]?.star} level={trainedLevel(m, b.skill)} />)}{m.weak.map(w => <span key={`weak:${w.base}`} className="skc" title={`${w.name}: a weak ability on ${w.base}, half power (D-0331)`}>{SKILL_ICON[w.base] ?? '•'} {w.name} <span className="note small">weak · {w.base} {Math.floor(skillLevel(m, w.base))}</span></span>)}</td>
       <td><div className="skrow">{bestWork(m).map(k => <SkillChip key={k} skill={k} star={m.skills[k as keyof typeof m.skills]?.star} level={trainedLevel(m, k as Parameters<typeof trainedLevel>[1])} />)}</div></td>
       <td className="note">{jobText(s, m.id)}</td>
-      <td>{m.injuries.length ? <span className="chip warn" title={m.injuries.map(i => i.name).join(', ')}>✚ {m.injuries.length}/3</span> : null}{hungerStatus(m) ? <span className="chip warn" title={hungerStatus(m)!.text}>🍽 {hungerStatus(m)!.leaving ? 'leaving' : 'hungry'} {m.hunger}/{P.food.leaveAt}</span> : null}</td>
+      <td>{m.injuries.length ? <span className="chip warn" title={m.injuries.map(i => i.name).join(', ')}>✚ {m.injuries.length}/3</span> : null}{hungerStatus(m).map(h => <span key={h.need} className="chip warn" title={h.text}>{h.need === 'Food' ? '🍽' : '💧'} {h.leaving ? 'leaving' : h.need === 'Food' ? 'hungry' : 'thirsty'} {h.streak}/{P.food.leaveAt}</span>)}</td>
       <td onClick={e => e.stopPropagation()}>{lv && <ChoiceBtn c={lv} send={send} kind="small go">⤒ Lv {m.level + 1}</ChoiceBtn>}</td>
     </tr>
   );
@@ -63,7 +63,7 @@ export function Roster({ s, cs, send }: ScreenProps) {
         </>
       )}
       {captivesHeld(s) && <p className="note">🔒 {captivesHeld(s)}</p>}
-      {s.roster.fallen.length > 0 && <p className="note">Gone: {s.roster.fallen.map(f => `${f.name} (${f.cause === 'injury' ? 'died' : f.cause === 'hunger' ? 'left: Food short' : 'dismissed'}, week ${f.week})`).join(' · ')}</p>}
+      {s.roster.fallen.length > 0 && <p className="note">Gone: {s.roster.fallen.map(f => `${f.name} (${f.cause === 'injury' ? 'died' : f.cause === 'hunger' ? 'left: Food short' : f.cause === 'thirst' ? 'left: Drink short' : 'dismissed'}, week ${f.week})`).join(' · ')}</p>}
       <Rest cs={cs} send={send} handled={['open', 'levelUp']} />
     </section>
   );

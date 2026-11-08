@@ -30,6 +30,7 @@ export * from './hunger';
 export * from './finds';
 import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
+import { medicineOut } from '../stock';
 import { applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
 import { NEED_OF, buildingOutput, evictUnit, freeRooms, houseUnit, needItems, ownGoods, slotName } from '../base';
 
@@ -683,7 +684,7 @@ export const relicSummary = (x: Relic): string =>
 function levelUp(s: GameState, m: Merc, ev: GameEvent[]): void {
   m.xp -= xpToNext(m);
   m.level++;
-  m.hp = maxHp(m); // between quests HP is always max (D-0305)
+  m.hp = restHp(m); // between quests HP is max (D-0305), less a carried wound (D-0451)
   tally(s, 'levelUp');
   ev.push({ t: 'levelUp', unit: m.id, level: m.level, text: `${m.name} reaches level ${m.level}.` });
   for (const k of Object.keys(m.skills) as SkillName[]) settleSkill(m, k, ev);
@@ -859,8 +860,8 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
   }
 }
 
-/** A unit leaves for good (death, dismissal, or D-0426's Food leave from roster/hunger.ts, D-0291): out of its Job, room and the plan's squad. */
-export function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismissed' | 'hunger', ev: GameEvent[]): void {
+/** A unit leaves for good (death, dismissal, or the Food or Drink leave from roster/hunger.ts, D-0426, D-0449, D-0291): out of its Job, room and the plan's squad. */
+export function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismissed' | 'hunger' | 'thirst', ev: GameEvent[]): void {
   const ro = s.roster, m = findUnit(s, id);
   if (!m) return;
   evictUnit(s, id);
@@ -868,19 +869,41 @@ export function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismisse
   ro.thralls = ro.thralls.filter(x => x.id !== id);
   s.quest.plan.squad = s.quest.plan.squad.filter(x => x !== id);
   ro.fallen.push({ id, name: m.name, week: s.week, cause });
-  tally(s, cause === 'injury' ? 'death' : cause === 'hunger' ? 'leave' : 'dismiss');
+  tally(s, cause === 'injury' ? 'death' : cause === 'dismissed' ? 'dismiss' : 'leave');
   ev.push(cause === 'injury'
     ? { t: 'death', unit: id, text: `${m.name} dies of their wounds.` }
     : cause === 'hunger' ? { t: 'leave', unit: id, text: `${m.name} leaves for good: Food was short ${m.hunger ?? P.food.leaveAt} weeks in a row.` }
+    : cause === 'thirst' ? { t: 'leave', unit: id, text: `${m.name} leaves for good: Drink was short ${m.thirst ?? P.food.leaveAt} weeks in a row.` }
     : { t: 'dismiss', unit: id, text: `${m.name} is dismissed and leaves for good.` });
   if (s.screen.name === 'merc' && s.screen.id === id) s.screen = { name: s.screen.from ?? 'base' };
 }
 
 // ------------------------------------------------------------ week hooks (called by engine/week in loop.md's order)
 
-/** Step 2: the squad comes home; every merc's HP is full, injuries stay (D-0305). */
-export function homeComing(s: GameState, _ev: GameEvent[]): void {
-  for (const m of allUnits(s)) m.hp = maxHp(m);
+/** A unit's HP between quests: its max less the wound it carries (D-0305, D-0451), never below 1. */
+export const restHp = (m: Merc): number => Math.max(1, maxHp(m) - (m.wound ?? 0));
+
+/**
+ * Step 2: the squad comes home (D-0305): every merc's HP is full, injuries stay. D-0451, the Medicine shortage: if every
+ * Medicine good is out of stock now (stock.ts medicineOut), nobody heals this week: the squad (`away`) keeps the HP its run
+ * ended with as a `wound`, a merc already wounded keeps its wound, and the report says so. Returns the report lines.
+ */
+export function homeComing(s: GameState, away: string[], ev: GameEvent[]): string[] {
+  if (!medicineOut(s)) {
+    for (const m of allUnits(s)) { delete m.wound; m.hp = maxHp(m); }
+    return [];
+  }
+  const run = s.quest.run;
+  for (const m of allUnits(s)) {
+    const end = run && away.includes(m.id) ? run.hp[m.id] : undefined;
+    if (end != null) { const w = maxHp(m) - end; if (w > 0) m.wound = w; else delete m.wound; }
+    m.hp = restHp(m);
+  }
+  const hurt = s.roster.mercs.filter(m => m.wound);
+  if (!hurt.length) return [];
+  const text = `No medicine: the wounded stay wounded (${hurt.map(m => `${m.name} HP ${m.hp}/${maxHp(m)}`).join(', ')}): every Medicine good is out of stock (D-0451).`;
+  ev.push({ t: 'info', text });
+  return [text];
 }
 
 /** Step 6: wages paid, even into debt (D-0291, D-0298); thralls draw none. */
@@ -970,5 +993,5 @@ export function killMerc(s: GameState, id: string, ev: GameEvent[]): void {
   removeUnit(s, id, 'injury', ev);
 }
 
-/** Start of a new week (step 8): XP and injuries carry; HP is full at the working level, which follows this week's Morale (D-0390). */
-export function newWeekRoster(s: GameState): void { for (const m of allUnits(s)) m.hp = maxHp(m); }
+/** Start of a new week (step 8): XP and injuries carry; HP is full at the working level, which follows this week's Morale (D-0390), less a carried wound (D-0451). */
+export function newWeekRoster(s: GameState): void { for (const m of allUnits(s)) m.hp = restHp(m); }

@@ -317,6 +317,7 @@ describe('D-0405: the auto-player teaches', () => {
     // D-0428: no captive Unknown drops before the pens, so the opening no longer sells captive Strangers; gold covers the wages
     // of this setup's Lv 12 mercs (the test is about teaching, not the opening's gold)
     s.gold = 3000;
+    for (const g of ['vegetables', 'water', 'wood', 'linen', 'herbs']) s.stock[g] = Math.max(s.stock[g] ?? 0, 100); // D-0451: the five rations hold (the test is about teaching)
     const start = baseLevel(student, 'Cooking');
     let guard = 0, taught = 0, stopped = false;
     while (s.week < 24 && guard++ < 9000) {

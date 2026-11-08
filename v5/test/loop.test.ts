@@ -118,6 +118,7 @@ describe('loop.md checklist: the week', () => {
   it('L14, L15: deep in debt with no need served for weeks, nobody leaves; wages are still paid each week', () => {
     let s = staffed();
     s.gold = -500;
+    for (const g of ['vegetables', 'water']) s.stock[g] = 100; // the Food and Drink rations hold (only they make a merc leave, D-0449)
     const ids = s.roster.mercs.map(m => m.id).sort();
     for (let w = 0; w < 8; w++) {
       const g0 = s.gold, pay = s.roster.mercs.reduce((a, m) => a + wage(m), 0);

@@ -18,7 +18,7 @@ import { applyAiText, pruneAi, recruitRequest } from './text';
 export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, voiceExamples } from './util';
-export { stockSummary } from './stock';
+export { MEDICINE_GOODS, RATION_GOOD, medicineOut, stockSummary } from './stock';
 export { FOOD_GOODS, calendarView, haltsGood, isHalt, marketMult, nextHalt, seasonAt, yearWeek } from './calendar';
 export type { CalendarView } from './calendar';
 export { migrationNotes, needsCaptiveMigration, needsForgeMigration, needsRename, needsSlotMigration, needsTargetMigration, needsThrallRename } from './migrate';
@@ -26,7 +26,7 @@ export { migrationNotes, needsCaptiveMigration, needsForgeMigration, needsRename
 export {
   abilityLevel, artKey, attr, attrBonus, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeThreshold, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
-  foodCountNote, foodCounts, hungerStatus, leavingMercs,
+  hungerStatus, leavingMercs, restHp, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,
   PIT, YARD, bestBase, buyerFit, captiveBuyers, captiveLesson, captivePrice, captiveStatus, captiveWants, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitSeatsFree, pitStudents, upgradeBlock, upgradeLine,
   ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
@@ -38,15 +38,15 @@ export { nextRung, rung, rungAt, rungFor, rungsPaid } from './base';
 export type { Rung, RungView } from './base';
 export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
-  SHORTAGE_RULE, activeNodes, activeSlots, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
+  SHORTAGE_RULE, accessLock, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
   askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits,
 } from './base';
 export type { SlotFit } from './base';
 export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, oddsText, power, quickQuest, restOfRun, worthOf } from './fight';
-export { hungerPreview, idleUnits, mainScreen, prestigeBreakdown, previewWeek, topBar, weekPlan } from './week';
-export type { HungerLine, PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan, WeekPreview } from './week';
+export { hungerPreview, idleUnits, mainScreen, medicineNote, prestigeBreakdown, previewWeek, rationView, topBar, weekPlan } from './week';
+export type { HungerLine, RationView, PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan, WeekPreview } from './week';
 export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, relicMatches, relicPrice, supplyUnit } from './contracts';
 export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventDef } from './events';

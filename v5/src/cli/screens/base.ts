@@ -2,9 +2,9 @@
 // file). Reads state and the engine's read helpers only; no rules here (ui-ai.md "Screens", D-0317, D-0318, D-0320).
 
 import type { BuildingState, GameState, Merc } from '../../engine/types';
-import { BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
+import { BASIC_NEEDS, BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
+  P, SHORTAGE_RULE, RATION_GOOD, accessLock, medicineOut, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
   materialSummary, relicSummary, relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, previewWeek, fitLines, NEED_OF, RELIC_NODE,
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
@@ -152,21 +152,11 @@ export const terrorLine = (s: GameState): string =>
   `  Terror (caps each thrall's level as Morale does): ${dreadStatus(s).map(d => `${d.dread} from the ${d.building} ${d.serving ? 'served' : d.built ? 'built, not serving (its goods or worker)' : 'not built'}`).join(' · ')}`;
 
 /**
- * The shortage warning before End week (base.md Open details "Shortage"): this week's baskets against the stock plus last
- * week's making, less what recipes drew (E-0039 playtest r3: it counted neither, so it cried wolf on goods made each week and
- * missed vegetables eaten by the Pasture, and Food went unserved for everyone). Shown on the base grid too.
+ * The shortage warning before End week (base.md Open details "Shortage"): base's needsShort, this week's baskets and rations
+ * (D-0451) against the stock less what recipes drew. Shown on the base grid too.
  */
 function shortWarning(s: GameState): string | null {
-  const demand: Record<string, number> = {};
-  for (const m of [...s.roster.mercs, ...s.roster.thralls]) for (const need of m.thrall ? DREADS : NEEDS) {
-    if (!needServing(s, need) || needFree(s, need)) continue; // D-0406: a need met free draws nothing
-    const goods = servedItems(s, need).flatMap(i => i.goods.slice(0, 1)).filter(g => !(s.base.noAccess[m.id] ?? []).includes(g));
-    for (const g of goods) demand[g] = (demand[g] ?? 0) + (P.morale.basketQ * (m.thrall ? P.morale.dreadFactor : 1) * drainMult(s, need) / goods.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
-  }
-  const short = Object.entries(demand).flatMap(([g, n]) => {
-    const f = s.base.flows[g], made = f?.made ?? 0, drawn = f?.drawn ?? 0, have = (s.stock[g] ?? 0) + made - drawn;
-    return have < n ? [`${g} (need ${r1(n)}, about ${r1(have)} after making ${r1(made)}${drawn > 0.05 ? ` and recipes ${r1(drawn)}` : ''})`] : [];
-  });
+  const short = needsShort(s).map(x => `${x.good} (have ${x.have}${x.recipes ? ` after recipes take ${x.recipes}` : ''}, the needs draw ${x.need})`);
   return short.length ? `Warning: short this week: ${short.join(', ')}; ${SHORTAGE_RULE} (Needs).` : null;
 }
 
@@ -178,15 +168,20 @@ const NEEDS_SCREEN: Render = s => {
     const free = needFree(s, need) && !!b && b.eff > 0, staffed = free || !b?.jobs.length || b.jobs.some(j => j.workers.some(w => !away(s).has(w))); // D-0406: met free serves with nobody home
     const state = !s.base.research.includes(bname) ? 'not researched' : !b ? 'not built' : b.eff <= 0 ? 'NOT SERVING (dark: Prestige short)' : !staffed ? 'NOT SERVING (no worker home this week)' : free ? 'serving this week, met free by the event' : `serving this week, ${pct(b.eff)}${needServing(s, need) ? '' : ' (not last week)'}`;
     const items = b ? servedItems(s, need, free).map(i => `T${i.tier} ${i.label}${i.goods.length ? ` (${i.goods.map(g => `${g} ${r1(s.stock[g] ?? 0)}`).join('/')})` : ''}`).join(', ') : '';
+    // D-0451: a basic need draws its ration with no building, its tier-1 good, and gives no Morale until the building serves
+    const basic = (BASIC_NEEDS as readonly string[]).includes(need), serves = !!b && b.eff > 0 && staffed;
+    const ration = basic && !serves ? ` · RATION ONLY: each merc draws ${P.morale.basketQ} ${RATION_GOOD[need]} a week (stock ${r1(s.stock[RATION_GOOD[need]!] ?? 0)}${(s.stock[RATION_GOOD[need]!] ?? 0) > 1e-9 ? '' : ': OUT, nothing drawn'}), no Morale until the ${bname} is built and staffed`
+      : !basic && need === 'Entertainment' && !serves ? ' · no ration (Entertainment only through the Common Room; may be fully off)' : '';
+    const leave = need === 'Food' || need === 'Drink' ? ` · ${P.food.leaveAt} short weeks in a row and a merc leaves` : need === 'Medicine' && medicineOut(s) ? ' · NO MEDICINE: the wounded stay wounded (D-0451)' : '';
     const ev = needFree(s, need) ? ' · EVENT: met free this week, every item on, nothing drawn' : drainMult(s, need) > 1 ? ` · EVENT: draws ×${drainMult(s, need)} this week` : '';
-    return `${need} · ${bname}: ${state}${items ? ` · ${items}` : ''}${ev}`;
+    return `${need} · ${bname}: ${state}${items ? ` · ${items}` : ''}${ration}${leave}${ev}`;
   };
   out.push('Needs (mercs):', ...NEEDS.map(n => '  ' + line(n)));
   if (s.roster.thralls.length || s.base.buildings['Captive Quarters']) out.push('Dreads (thralls):', ...DREADS.map(n => '  ' + line(n)));
   const warn = shortWarning(s);
   if (warn) out.push(warn);
   const units = tab ? ((DREADS as readonly string[]).includes(tab) ? s.roster.thralls : s.roster.mercs) : [...s.roster.mercs, ...s.roster.thralls];
-  out.push(tab ? `${tab} tab (access per unit):` : 'Scores last week (next level needs):');
+  out.push(tab ? `${tab} tab (access per unit; [#] the last good of a basic need: always on, D-0450):` : 'Scores last week (next level needs):');
   for (const m of units) {
     const next = P.morale.forLevel[m.level + 1];
     // E-0039 playtest: the parts that are not needs, so the scores add up to the Morale (traits; room relic and the Food penalty)
@@ -194,7 +189,8 @@ const NEEDS_SCREEN: Render = s => {
     const traits = m.thrall ? 0 : m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0), rest = m.morale - needSum - traits;
     const sign = (x: number): string => `${x > 0 ? '+' : ''}${r1(x)}`;
     const scores = [...Object.entries(m.needs).map(([k, v]) => `${k} ${r1(v)}`), ...(traits ? [`traits ${sign(traits)}`] : []), ...(Math.abs(rest) >= 0.05 ? [`relic/Food penalty ${sign(rest)}`] : [])].join(', ') || 'none';
-    const acc = tab ? servedItems(s, tab).flatMap(i => i.goods).map(g => `${(s.base.noAccess[m.id] ?? []).includes(g) ? '[ ]' : '[x]'} ${g}`).join(' ') : '';
+    // D-0450: [#] marks a good that cannot be switched off (the merc's last good of a basic need)
+    const acc = tab ? [...new Set(rationItems(s, tab).flatMap(i => i.goods))].map(g => `${(s.base.noAccess[m.id] ?? []).includes(g) ? '[ ]' : accessLock(s, m.id, g) ? '[#]' : '[x]'} ${g}`).join(' ') || '(no goods)' : '';
     out.push(`  ${m.name} Lv${m.level}: ${m.thrall ? 'Terror' : 'Morale'} ${r1(m.morale)} (supports Lv${m.moraleLevel}${next != null ? `; Lv${m.level + 1} needs ${next}` : ''}) · ${tab ? acc : scores}`);
   }
   return out;

@@ -17,7 +17,7 @@ import {
 } from './rules';
 import { NEED_OF, RELIC_NODE, baseSlots, buildCost, copyTier, goodValue, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
-import { needItems, needServing, prestigeSources, projectedPrestigeOutput, servedItems, unlockedGoods } from './week';
+import { accessLock, needItems, needServing, prestigeSources, projectedPrestigeOutput, rationItems, unlockedGoods } from './week';
 
 // ------------------------------------------------------------ reads the screens share
 
@@ -409,15 +409,20 @@ function housingChoices(s: GameState, name: string): Choice[] {
   return [...out, ...relicChoices(s, slots)];
 }
 
-/** The Needs screen: one tab per need and dread (acc<Need>); inside a tab, a checkbox per unit per served good (acc<n>, D-0300). */
+/**
+ * The Needs screen: one tab per need and dread (acc<Need>); inside a tab, a checkbox per unit per good (acc<n>, D-0300): the
+ * served goods, or before the building a basic need's ration good (rationItems, D-0451). D-0450: a merc's last good of a basic
+ * need has no untick choice (as a blocked node has no buy, the UIs grey it with accessLock's reason) and the command is refused.
+ */
 function needsChoices(s: GameState, tab: string | undefined): Choice[] {
   const out: Choice[] = [...NEEDS, ...(s.base.buildings['Captive Quarters'] ? DREADS : [])].filter(n => n !== tab).map(n => ({ id: `acc${n}`, label: `${n} tab`, group: 'open', cmd: { t: 'open', screen: 'needs', id: n } as const }));
   if (!tab) return out;
   const dread = (DREADS as readonly string[]).includes(tab);
-  const goods = [...new Set(servedItems(s, tab).flatMap(i => i.goods))];
+  const goods = [...new Set(rationItems(s, tab).flatMap(i => i.goods))];
   const units = dread ? s.roster.thralls : s.roster.mercs, acc: Choice[] = [];
   for (const m of units) for (const g of goods) {
     const on = !(s.base.noAccess[m.id] ?? []).includes(g);
+    if (on && accessLock(s, m.id, g)) continue;
     acc.push({ id: '', label: `${on ? 'Untick' : 'Tick'} ${g} for ${m.name}`, group: 'access', cmd: { t: 'access', unit: m.id, good: g, on: !on } });
   }
   return [...out, ...numbered(acc, 'acc')];
@@ -578,6 +583,8 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
     }
     case 'lesson': case 'endLesson': return applyLessonCommand(s, cmd, ev);
     case 'access': {
+      const locked = cmd.on ? null : accessLock(s, cmd.unit, cmd.good); // D-0450: the last good of a basic need stays on
+      if (locked) return err(ev, `Can't untick ${cmd.good}: ${locked}.`);
       const off = s.base.noAccess[cmd.unit] ?? [];
       s.base.noAccess[cmd.unit] = cmd.on ? off.filter(g => g !== cmd.good) : [...off.filter(g => g !== cmd.good), cmd.good];
       if (!s.base.noAccess[cmd.unit]!.length) delete s.base.noAccess[cmd.unit];

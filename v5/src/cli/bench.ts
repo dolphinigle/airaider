@@ -225,7 +225,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     }
   }
   const deaths = s.roster.fallen.filter(f => f.cause === 'injury').length;
-  const left = s.roster.fallen.filter(f => f.cause === 'hunger').length; // D-0426: mercs gone over Food (not deaths)
+  const left = s.roster.fallen.filter(f => f.cause === 'hunger' || f.cause === 'thirst').length; // D-0426, D-0449: mercs gone over Food or Drink (not deaths)
   return { seed, weeks: seen, seconds: (performance.now() - t0) / 1000, deaths, left, winterFood, stuck, errors, steps, final: s, finds };
 }
 
@@ -261,7 +261,7 @@ function seedLine(r: SeedRun): string {
     `seed ${r.seed}: ${n} wk in ${r1(r.seconds)}s · no-progress ${noProg} (${pct(noProg / Math.max(1, n))}), longest stall ${stall} · big drought ${drought}`,
     `  gap<4wk ${pct(nearEarly / Math.max(1, early.length))} in wk 1-${GAP_WEEKS} (${pct(near / Math.max(1, gaps.length))} all) · walls (of ${blocked.length} blocked wk) Prestige ${wallShare('Prestige')} gold ${wallShare('gold')} goods ${wallShare('goods')} (of it bought at the stall ${pct(blocked.filter(x => x.goal!.stall).length / Math.max(1, blocked.length))})`,
     `  waits on: ${topGoals || '-'}`,
-    `  Morale-walled ${pct(walledShare)} of mercs (fighters ${pct(fWalled)}), longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · deaths ${r.deaths} · left over Food ${r.left} · Food stock at each winter's start ${r.winterFood.map(x => Math.round(x * 10) / 10).join(' / ') || '-'}`,
+    `  Morale-walled ${pct(walledShare)} of mercs (fighters ${pct(fWalled)}), longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · deaths ${r.deaths} · left over Food/Drink ${r.left} · Food stock at each winter's start ${r.winterFood.map(x => Math.round(x * 10) / 10).join(' / ') || '-'}`,
     `  big events per 30 wk: ${big30.join(' ')} · end: ${last?.mercs} mercs, ${last?.thralls} thralls, top Lv ${last?.levelMax}, Prestige ${last?.prestigeHeld}/${last?.prestigeInUse}, gold ${last?.gold}`,
     `  gold in a week by avenue: ${avenueLine(w)}`,
     `  Prestige ladder (D-0367, BT-011): ${ladderLine(w)}`,

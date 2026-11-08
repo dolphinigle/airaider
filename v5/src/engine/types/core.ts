@@ -112,7 +112,7 @@ export interface WeekReport {
  * big:   hire, keep (roster) · levelUp (roster, mercs and thralls) · build, upgrade, research (base)
  * small: unknown (any Unknown gained: quest, Inn, Market) · identify (relic or material revealed) · place (relic placed, base)
  *        · forge (roster: a Material forged into a relic, D-0427) · enthrall (roster: a captive upgraded to a thrall, D-0428)
- * other: dismiss, death, leave (roster: a merc left over Food, D-0426), sell, buy (quest), contract (an accepted Supply or Relic buyer offer, a resolved Merc loan: contracts)
+ * other: dismiss, death, leave (roster: a merc left over Food or Drink, D-0426, D-0449), sell, buy (quest), contract (an accepted Supply or Relic buyer offer, a resolved Merc loan: contracts)
  * Prestige held up and Morale up are read from the history lines, not tallied.
  */
 export type TallyKey = 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'enthrall' | 'dismiss' | 'death' | 'leave' | 'sell' | 'buy' | 'contract';

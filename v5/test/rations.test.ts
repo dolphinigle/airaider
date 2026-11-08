@@ -1,0 +1,239 @@
+// D-0449 to D-0452: the five basic needs are always on. The starting stock (D-0452), the rations drawn with no building and no
+// Morale before the building (D-0449, D-0451), the floor (D-0450), the Drink leave ladder and no forage grace (D-0449), and the
+// Medicine shortage (D-0451). mercs.md "Food and Drink leave", base.md "Morale: the six needs", loop.md step 2.
+import { describe, expect, it } from 'vitest';
+import { P, RATION_GOOD, choices, estimateQuest, medicineOut, newGame, rationView, step, weekPlan } from '../src/engine';
+import { accessLock, applyBaseCommand, consumeNeeds, makeBuilding, needItems, noFed, setMorale, treeOf } from '../src/engine/base';
+import { MEDICINE_GOODS } from '../src/engine/stock';
+import { startHp } from '../src/engine/fight';
+import { homeComing, maxHp, newWeekRoster } from '../src/engine/roster';
+import { resolveWeek, startNextWeek } from '../src/engine/week';
+import { BASIC_NEEDS } from '../src/engine/data';
+import type { Command, GameEvent, GameState } from '../src/engine/types';
+
+function by(s: GameState, id: string): GameState {
+  const c = choices(s).find(x => x.id === id);
+  expect(c, `choice ${id} on ${s.phase}/${s.screen.name}: ${choices(s).map(x => x.id).join(' ')}`).toBeDefined();
+  const r = step(s, c!.cmd);
+  expect(r.events.filter(e => e.t === 'error')).toEqual([]);
+  return r.state;
+}
+/** Skip the quest, end the week, read the report, on to the next board (no events, so nothing is met free). */
+const weekOn = (s: GameState): GameState => { s.events.active = []; let x = by(s, 'skip'); x = by(x, 'end'); return by(x, 'next'); };
+const staffedMessHall = (s: GameState): void => {
+  s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
+  s.base.buildings['Mess Hall'].jobs[0]!.workers = [s.roster.mercs[0]!.id];
+};
+
+describe('D-0452: the starting stock', () => {
+  it('a new game holds one tier-1 ration good per basic need (the ledger\'s): Food, Water, Herbs, linen and Wood; Entertainment none', () => {
+    const s = newGame({ seed: 1 });
+    expect(RATION_GOOD).toEqual({ Food: 'vegetables', Drink: 'water', Hygiene: 'wood', Clothing: 'linen', Medicine: 'herbs' });
+    for (const need of BASIC_NEEDS) {
+      expect(needItems(need).find(i => i.tier === 1)!.goods).toEqual([RATION_GOOD[need]]);
+      expect(s.stock[RATION_GOOD[need]!]).toBe(P.start.stock[RATION_GOOD[need]!]);
+      expect(s.stock[RATION_GOOD[need]!]).toBeGreaterThan(0);
+    }
+  });
+  it('a clock: with no producer the starters\' rations run Food and Water out first, in a few weeks', () => {
+    const s = newGame({ seed: 1 }), draw = s.roster.mercs.length * P.morale.basketQ;
+    const weeks = (g: string): number => (s.stock[g] ?? 0) / draw;
+    expect(weeks('vegetables')).toBeGreaterThanOrEqual(2);
+    expect(weeks('vegetables')).toBeLessThanOrEqual(6);
+    expect(weeks('water')).toBeLessThanOrEqual(weeks('herbs'));
+    expect(weeks('vegetables')).toBeLessThanOrEqual(weeks('linen'));
+    // the text UI's and the GUI's ration view: every basic need's goods, stock and the change this week expects
+    const view = rationView({ ...s, screen: { name: 'base' } });
+    expect(view.map(r => r.need)).toEqual([...BASIC_NEEDS]);
+    expect(view.find(r => r.need === 'Food')).toMatchObject({ goods: ['vegetables'], stock: s.stock.vegetables });
+    const drink = view.find(r => r.need === 'Drink')!; // Drink: no trait changes the draw (Fat and Skinny eat more or less Food)
+    expect(drink).toMatchObject({ goods: ['water'], stock: s.stock.water });
+    expect(drink.change).toBeCloseTo(-draw, 5);
+    expect(drink.weeks).toBe(Math.floor(s.stock.water! / draw + 1e-9));
+  });
+});
+
+describe('D-0449, D-0451: rations with no building, no Morale before it', () => {
+  it('with no need building each merc draws its basket Q of every basic ration good; nothing scores Morale; Food\'s zero penalty stays', () => {
+    const s = newGame({ seed: 2 }), ev: GameEvent[] = [];
+    const before = { ...s.stock }, n = s.roster.mercs.length, fed = noFed();
+    s.base.flows = {};
+    consumeNeeds(s, ev, fed);
+    for (const need of BASIC_NEEDS) {
+      const g = RATION_GOOD[need]!, eats = need === 'Food' ? s.roster.mercs.reduce((a, m) => a + 1 + m.traits.reduce((x, t) => x + (P.roster.traitFood[t.name] ?? 0), 0), 0) : n;
+      expect(before[g]! - s.stock[g]!).toBeCloseTo(eats * P.morale.basketQ, 6);
+    }
+    expect(s.roster.mercs.every(m => Object.keys(m.needs).length === 0)).toBe(true); // a ration gives no Morale (D-0449 item 3)
+    expect(s.roster.mercs.every(m => fed.Food[m.id] === 1 && fed.Drink[m.id] === 1)).toBe(true); // but the mercs are fed and watered
+    setMorale(s, ev);
+    const m = s.roster.mercs[0]!, traits = m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0);
+    expect(m.morale).toBeCloseTo(traits + P.morale.foodPenalty, 6); // D-0307 as it was: no Food Morale, the penalty
+  });
+  it('a need with none of its goods in stock draws nothing and leaves the merc short; no stock goes negative', () => {
+    const s = newGame({ seed: 2 }), fed = noFed();
+    s.stock.water = 0; s.stock.herbs = 0;
+    consumeNeeds(s, [], fed);
+    expect(s.stock.water).toBe(0);
+    expect(s.stock.herbs).toBe(0);
+    expect(s.roster.mercs.every(m => fed.Drink[m.id] === 0 && fed.Food[m.id] === 1)).toBe(true);
+    expect(Object.values(s.stock).every(x => x >= 0)).toBe(true);
+  });
+  it('Morale counts once the core building stands and is staffed; built but unstaffed it is a ration only', () => {
+    const s = newGame({ seed: 3 });
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
+    s.base.output = {};
+    consumeNeeds(s, []);
+    expect(s.roster.mercs.every(m => m.needs.Food == null)).toBe(true);
+    const veg = s.stock.vegetables!;
+    s.base.output = { 'Mess Hall': 1 }; // staffed and serving (needServing reads the week's output)
+    consumeNeeds(s, []);
+    expect(s.roster.mercs.every(m => (m.needs.Food ?? 0) > 0)).toBe(true);
+    expect(s.stock.vegetables!).toBeLessThan(veg);
+  });
+  it('thralls draw no ration (they keep their dreads only); captives in the pens draw nothing', () => {
+    const s = newGame({ seed: 4 }), m = s.roster.mercs.pop()!;
+    m.thrall = true; s.roster.thralls.push(m);
+    const before = { ...s.stock };
+    consumeNeeds(s, []);
+    for (const need of BASIC_NEEDS.filter(n => n !== 'Food')) expect(before[RATION_GOOD[need]!]! - s.stock[RATION_GOOD[need]!]!).toBeCloseTo(s.roster.mercs.length * P.morale.basketQ, 6);
+    expect(m.needs).toEqual({});
+  });
+});
+
+describe('D-0450: the floor', () => {
+  it('the last good of a basic need cannot be switched off: listed with its reason, refused by the engine; another good on frees it', () => {
+    const s: GameState = { ...newGame({ seed: 5 }), screen: { name: 'needs', id: 'Food', from: 'base' } };
+    const m = s.roster.mercs[0]!;
+    // the ration good is on the tab before the Mess Hall (D-0451), greyed: no untick choice, the reason from accessLock
+    expect(choices(s).some(c => c.cmd.t === 'access' && c.cmd.unit === m.id && c.cmd.good === 'vegetables')).toBe(false);
+    expect(accessLock(s, m.id, 'vegetables')).toMatch(/vegetables is .*'s last Food good/);
+    const r = step(s, { t: 'access', unit: m.id, good: 'vegetables', on: false });
+    expect(r.events.some(e => e.t === 'error')).toBe(true);
+    expect(r.state.base.noAccess[m.id]).toBeUndefined();
+    const ev: GameEvent[] = [], raw = JSON.parse(JSON.stringify(s)) as GameState; // the module itself refuses too, saying why
+    applyBaseCommand(raw, { t: 'access', unit: m.id, good: 'vegetables', on: false }, ev);
+    expect(ev.some(e => e.t === 'error' && /last Food good/.test(e.text))).toBe(true);
+    // a Mess Hall at tier 2 serving Meat too: vegetables may go, then Meat is the last
+    const b = makeBuilding('Mess Hall', 4), t2 = treeOf('Mess Hall').find(n => n.kind === 'tier' && n.tier === 2)!;
+    const meat = needItems('Food').find(i => i.label === 'Meat')!.node!;
+    b.nodes[t2.id] = 1; b.nodes[meat] = 1; b.tier = 2;
+    s.base.buildings['Mess Hall'] = b;
+    expect(accessLock(s, m.id, 'vegetables')).toBeNull();
+    const off = step(s, { t: 'access', unit: m.id, good: 'vegetables', on: false } as Command);
+    expect(off.events.filter(e => e.t === 'error')).toEqual([]);
+    expect(accessLock(off.state, m.id, 'meat')).toMatch(/last Food good/);
+    expect(accessLock(off.state, m.id, 'woodenware')).toBeNull(); // a durable never holds the floor
+  });
+  it('Entertainment and the thralls\' dreads have no floor', () => {
+    const s = newGame({ seed: 5 }), m = s.roster.mercs[0]!;
+    expect(accessLock(s, m.id, 'games')).toBeNull();
+    expect(accessLock(s, 'nobody', 'vegetables')).toBeNull();
+  });
+});
+
+describe('D-0449: the Drink ladder, from week 1, no forage grace', () => {
+  it('no water: Thirsty week 1, warned week 2 on End week and the Week plan, leaves on the 3rd short week (cause thirst)', () => {
+    let s = newGame({ seed: 6 });
+    s.stock.water = 0; s.stock.vegetables = 50; s.stock.herbs = 50;
+    s = weekOn(s);
+    expect(s.roster.mercs.every(m => m.thirst === 1 && m.hunger == null)).toBe(true);
+    expect(s.history.at(-1)!.tally.leave).toBeUndefined();
+    s = weekOn(s);
+    expect(s.roster.mercs.every(m => m.thirst === 2)).toBe(true);
+    s.events.active = [];
+    const base = by(s, 'skip'), end = choices(base).find(c => c.id === 'end')!;
+    expect(end.label).toMatch(/LEAVING: .* goes if Drink is short this week \(2 short weeks in a row; this week looks short\)/);
+    const warn = weekPlan(base).warnings.filter(w => /WILL LEAVE if Drink/.test(w.text));
+    expect(warn).toHaveLength(s.roster.mercs.length);
+    expect(warn[0]!.fix).toMatchObject({ screen: 'stock' }); // no Tavern: the Stock (buy or make water)
+    const r = by(by(base, 'end'), 'next');
+    expect(r.roster.mercs).toHaveLength(3 - P.food.leavePerWeek);
+    expect(r.roster.fallen.at(-1)).toMatchObject({ cause: 'thirst' });
+    expect(r.history.at(-1)!.tally.leave).toBe(P.food.leavePerWeek);
+    expect(r.report!.lines.some(l => / LEFT: Drink was short 3 weeks in a row/.test(l))).toBe(true);
+  });
+  it('Food counts from week 1 with no Mess Hall (no forage grace): no vegetables, Hungry after the first week', () => {
+    let s = newGame({ seed: 6 });
+    s.stock.vegetables = 0;
+    s = weekOn(s);
+    expect(s.roster.mercs.every(m => m.hunger === 1 && m.thirst == null)).toBe(true);
+  });
+  it('a watered week resets the Drink count; each need keeps its own count', () => {
+    let s = newGame({ seed: 6 });
+    s.stock.water = 0;
+    s = weekOn(s);
+    s.stock.water = 50;
+    s.stock.vegetables = 0;
+    s = weekOn(s);
+    expect(s.roster.mercs.every(m => m.thirst == null && m.hunger === 1)).toBe(true);
+    expect(s.report!.lines.some(l => /watered again: the Drink count resets/.test(l))).toBe(true);
+  });
+});
+
+describe('D-0451: the Medicine shortage', () => {
+  /** A game with a squad on the run, its result set, the first goer at `hp`. */
+  function afterRun(medicine: boolean, hp = 7): { s: GameState; id: string } {
+    let s = newGame({ seed: 8 });
+    staffedMessHall(s);
+    s.events.active = [];
+    s = by(s, 'q1'); s = by(s, 'fill'); s = by(s, 'ok'); s = by(s, 'end');
+    expect(s.phase).toBe('run');
+    const run = s.quest.run!, id = run.squad[0]!;
+    run.hp[id] = hp; run.result = 'retreat';
+    for (const g of MEDICINE_GOODS) s.stock[g] = 0;
+    if (medicine) s.stock.herbs = 1;
+    return { s, id };
+  }
+  it('any Medicine good in stock: the squad heals fully when it comes home (D-0305)', () => {
+    const { s, id } = afterRun(true), ev: GameEvent[] = [];
+    resolveWeek(s, s.quest.run!.squad, ev);
+    const m = s.roster.mercs.find(x => x.id === id)!;
+    expect(m.hp).toBe(maxHp(m));
+    expect(m.wound).toBeUndefined();
+    expect(s.report!.lines.some(l => /No medicine/.test(l))).toBe(false);
+  });
+  it('every Medicine good out: the wounded keep their HP into next week; the report, the Week plan, start HP and the odds read it', () => {
+    const { s, id } = afterRun(false), ev: GameEvent[] = [];
+    expect(medicineOut(s)).toBe(true);
+    resolveWeek(s, s.quest.run!.squad, ev);
+    let m = s.roster.mercs.find(x => x.id === id)!;
+    expect(m.wound).toBe(maxHp(m) - 7);
+    expect(m.hp).toBe(7);
+    expect(s.report!.lines.some(l => /No medicine: the wounded stay wounded/.test(l))).toBe(true);
+    startNextWeek(s, []);
+    m = s.roster.mercs.find(x => x.id === id)!;
+    expect(m.hp).toBe(Math.max(1, maxHp(m) - m.wound!)); // carried over the week's turn
+    expect(startHp(s, m)).toBe(m.hp); // the fight start HP and the shown odds (estimateQuest) start from it
+    const whole = JSON.parse(JSON.stringify(s)) as GameState;
+    for (const x of whole.roster.mercs) { delete x.wound; x.hp = maxHp(x); }
+    const q = s.quest.board[0]!, squad = [id];
+    expect(estimateQuest(s, q, squad).win).toBeLessThanOrEqual(estimateQuest(whole, q, squad).win);
+    const plan = weekPlan({ ...s, phase: 'plan', screen: { name: 'base' } });
+    expect(plan.warnings.some(w => /^No medicine: the wounded stay wounded/.test(w.text))).toBe(true);
+    expect(plan.rows.find(r => r.unit === id)!.note).toMatch(/wounded: HP \d+\/\d+ \(no medicine\)/);
+    const end = choices({ ...s, phase: 'plan', screen: { name: 'base' } }).find(c => c.id === 'end')!;
+    expect(end.label).toMatch(/No medicine: the wounded stay wounded/);
+    // a week with Medicine in stock heals everyone fully, the wound gone
+    s.stock.herbs = 1;
+    homeComing(s, [], []);
+    m = s.roster.mercs.find(x => x.id === id)!;
+    expect(m.wound).toBeUndefined();
+    expect(m.hp).toBe(maxHp(m));
+    newWeekRoster(s);
+    expect(m.hp).toBe(maxHp(m));
+  });
+  it('a merc who stayed home is not wounded by the shortage; no wounded, no report line', () => {
+    const s = newGame({ seed: 8 });
+    for (const g of MEDICINE_GOODS) s.stock[g] = 0;
+    expect(homeComing(s, [], [])).toEqual([]);
+    expect(s.roster.mercs.every(m => m.hp === maxHp(m) && m.wound == null)).toBe(true);
+    expect(weekPlan(s).warnings.some(w => /No medicine/.test(w.text))).toBe(true); // the plan still warns: the squad will not heal
+  });
+});
+
+describe('determinism', () => {
+  it('the same seed and commands play the same weeks, rations and ladders included', () => {
+    const play = (): string => { let s = newGame({ seed: 9 }); s.stock.water = 0.5; for (let i = 0; i < 5; i++) s = weekOn(s); return JSON.stringify(s); };
+    expect(play()).toBe(play());
+  });
+});

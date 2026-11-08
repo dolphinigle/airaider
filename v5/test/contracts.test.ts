@@ -412,7 +412,7 @@ describe('D-0405: the Week plan', () => {
     expect(fix.length).toBe(p.warnings.filter(w => w.fix).length);
     const text = renderScreen(t, choices(t));
     expect(text).toMatch(/Week 4 plan/);
-    const wf = `wf${p.warnings.findIndex(w => /No Job/.test(w.text)) + 1}`; // its place in the list (D-0440's grace note may come first)
+    const wf = `wf${p.warnings.findIndex(w => /No Job/.test(w.text)) + 1}`; // its place in the list (another warning may come first)
     expect(text).toMatch(new RegExp(`! No Job.*${wf}: Job board`));
     t = play(t, pick(t, c => c.id === wf));
     expect(t.screen.name).toBe('jobs');
@@ -454,7 +454,7 @@ describe('E-0068: the auto-player values the office', () => {
     s.base.buildings.Library = makeBuilding('Library', 9);
     s.base.prestige.held = 200;
     s.gold = 900;
-    s.stock = { wood: 100, planks: 30, stone: 30 };
+    s.stock = { wood: 100, planks: 30, stone: 30, vegetables: 100, water: 100, linen: 100, herbs: 100 }; // D-0451: the five rations hold (the test is about the office)
     for (const m of s.roster.mercs) { m.skills.Negotiation = { star: 3, level: 2, xp: 0 }; }
     let guard = 0, taken = 0, builtAt = 0, brokerStaffed = false;
     while (s.week < 24 && guard++ < 12000) {

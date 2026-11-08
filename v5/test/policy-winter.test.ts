@@ -1,7 +1,7 @@
 // D-0426 item 3: the auto-player prepares for the first winter (stockpiles Food, keeps the Mess Hall's Server and the Farm
-// staffed, buys food at the Market when short), so nobody leaves over Food through it. D-0440: Food counts from week 9 at the
-// latest, Mess Hall or not, so the auto-player also puts the Mess Hall and the Farm first before then (HABITS.foodBaseAhead); seed 4
-// (a gold-starved opening, E-0105) is the one that lost a merc in the first winter without that habit.
+// staffed, buys food at the Market when short), so nobody leaves over Food through it. D-0449: Food counts from week 1, so the
+// auto-player puts the Mess Hall and the Farm first from the start (foodBaseDue); seed 4 (a gold-starved opening, E-0105) is the one
+// that lost a merc in the first winter without that habit. (Drink leaves are stage T2's habits: this test reads Food only.)
 import { describe, expect, it } from 'vitest';
 import { choices, isHalt, newGame, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';

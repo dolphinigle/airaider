@@ -8,7 +8,11 @@ export const P = {
   // ------------------------------------------------------------ the opening (loop.md "The opening", D-0309; balance.md "Starting state")
   start: {
     gold: 60,                // balance.md: the Library (25 g) in week 1 + about 4 weeks of wages (3 Lv 1 mercs at 2 g)
-    stock: { wood: 6 } as Record<string, number>, // balance.md: 6 WP of wood (the Library costs 2)
+    // D-0452: one tier-1 ration good per basic need (data RATION_GOOD), a clock that runs down on purpose. Placeholders for the balancer
+    // (BT-005, BT-006): a ration is P.morale.basketQ (0.15) a merc a week, so the 3 starters draw 0.45 of each a week: vegetables and
+    // water about 4 weeks (they run out first: mercs leave over them), herbs and linen about 7; wood is the 6 WP build wood
+    // (balance.md: the Library costs 2) plus about 7 weeks of the Hygiene ration (the Work Yard keeps gathering it)
+    stock: { wood: 9, vegetables: 1.8, water: 1.8, herbs: 3, linen: 3 } as Record<string, number>,
     starters: 3,             // D-0298: 3 starter mercs
     starterStar: 1,          // D-0309 (Claude): Lv 1, rolled like recruits
     founderStar: 4,          // D-0331: one starter (the player's character) is 4★, first in the roster, the one sure to have a battle skill
@@ -176,13 +180,11 @@ export const P = {
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // D-0298
   },
 
-  // ------------------------------------------------------------ D-0426 item 1: Food is a requirement (mercs.md "Food leave", loop.md rule 14; every number a placeholder for the balancer)
+  // ------------------------------------------------------------ D-0426 item 1, D-0449: Food and Drink are requirements (mercs.md "Food and Drink leave", loop.md rule 14; every number a placeholder for the balancer)
   food: {
-    from: 'Mess Hall',       // D-0426 (Claude's reading, D-0439/D-0440): Food counts toward leaving from the first week the Mess Hall feeds a merc in full from stock (base.fedSince; a Feast Day's free Food does not start it), or from game week countBy, whichever comes first; before it the mercs forage (the Morale penalty alone, D-0307)
-    countBy: 9,              // D-0440 (Claude's reading of D-0426 "the first halt lands early to jumpstart the opening"): the forage grace ends by this game week at the latest (the first winter's first week), Mess Hall or not, fed or not; both UIs show "Food counts from week N" until then
-    fedShare: 1,             // D-0426 ("any fully fed week resets"): a merc is fed when it eats at least this share of its Food basket's food goods (Woodenware, Pottery: not food, not counted)
-    leaveAt: 3,              // D-0426: 1st short week a Hungry thought, the week before this one a warning ("will leave next week"), this many short weeks in a row the merc leaves
-    leavePerWeek: 1,         // D-0426 (Claude's reading): at most this many leave in one week: the longest hunger streak first, ties the lowest level (the rest stay warned)
+    fedShare: 1,             // D-0426 ("any fully fed week resets"), D-0449: a merc is fed (watered) when it eats (drinks) at least this share of its Food (Drink) basket's consumed goods (Woodenware, Pottery, Glassware: durables, not counted); counted from game week 1, no forage grace (D-0449)
+    leaveAt: 3,              // D-0426, D-0449: 1st short week a Hungry (Thirsty) thought, the week before this one a warning ("will leave next week"), this many short weeks in a row of either need the merc leaves
+    leavePerWeek: 1,         // D-0426 (Claude's reading): at most this many leave in one week: the longest streak first, ties the lowest level (the rest stay warned)
   },
 
   // ------------------------------------------------------------ D-0426 item 2: the calendar (base.md "Calendar"; every number a placeholder for the balancer)

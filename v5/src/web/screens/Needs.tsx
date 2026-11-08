@@ -4,7 +4,7 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { P, SHORTAGE_RULE, drainMult, needFree, needServing, servedItems, needItems, awayIds } from '../../engine/index';
+import { P, SHORTAGE_RULE, drainMult, needFree, needServing, servedItems, needItems, rationItems, accessLock, awayIds } from '../../engine/index';
 import { findChoice, goodIcon, r1 } from '../look';
 import { Face } from '../ui';
 import { ScreenHead } from './common';
@@ -45,7 +45,7 @@ function NeedRow({ s, need, cs, send, tab }: { s: GameState; need: string; tab?:
 }
 
 function Access({ s, need, cs, send }: { s: GameState; need: string } & Pick<ScreenProps, 'cs' | 'send'>) {
-  const goods = [...new Set(servedItems(s, need).flatMap(i => i.goods))];
+  const goods = [...new Set(rationItems(s, need).flatMap(i => i.goods))]; // D-0451: before the building, the ration good
   const units: Merc[] = (DREADS as readonly string[]).includes(need) ? s.roster.thralls : s.roster.mercs;
   if (!goods.length) return <div className="box"><h3>{NEED_ICON[need]} {need}: access</h3><p className="note">Nothing served by goods yet.</p></div>;
   return (
@@ -60,7 +60,8 @@ function Access({ s, need, cs, send }: { s: GameState; need: string } & Pick<Scr
             <td className="num">{r1(m.needs[need] ?? 0)}</td>
             {goods.map(g => {
               const c = findChoice(cs, 'access', x => x.unit === m.id && x.good === g), on = !(s.base.noAccess[m.id] ?? []).includes(g);
-              return <td key={g}><input type="checkbox" checked={on} disabled={!c} aria-label={`${g} for ${m.name}`} onChange={() => c && send(c)} /></td>;
+              const locked = on ? accessLock(s, m.id, g) ?? undefined : undefined; // D-0450: the last good of a basic need stays on, greyed with why
+              return <td key={g}><input type="checkbox" checked={on} disabled={!c} title={locked} aria-label={`${g} for ${m.name}`} onChange={() => c && send(c)} /></td>;
             })}
           </tr>
         ))}</tbody>

@@ -1,9 +1,11 @@
-// D-0426 items 1 to 3: Food is a requirement mercs leave over (mercs.md "Food leave", loop.md rule 14) and the calendar's winter
-// halts food gathering (base.md "Calendar"). Ladder, leave order, winter halt, forecast, the Market's winter price, events, migration.
+// D-0426 items 1 to 3, D-0449: Food (and Drink, test/rations.test.ts) is a requirement mercs leave over (mercs.md "Food and Drink
+// leave", loop.md rule 14) and the calendar's winter halts food gathering (base.md "Calendar"). Ladder, leave order, winter halt,
+// forecast, the Market's winter price, events, the calendar's migration.
 import { describe, expect, it } from 'vitest';
 import { P, calendarView, choices, isHalt, migrationNotes, nextHalt, newGame, step, topBar, upgradeSave, weekPlan } from '../src/engine';
 import { makeBuilding, runHomeWork } from '../src/engine/base';
 import { hungerStatus, hungerWeek, leavingMercs, restockMarket } from '../src/engine/roster';
+import type { FedShares } from '../src/engine/base';
 import { fit } from '../src/engine/events/director';
 import { EVENT_BY_ID } from '../src/engine/events/data';
 import type { GameEvent, GameState } from '../src/engine/types';
@@ -18,13 +20,12 @@ function by(s: GameState, id: string): GameState {
 /** Skip the quest, end the week, read the report, on to the next board. */
 const weekOn = (s: GameState): GameState => { let x = by(s, 'skip'); x = by(x, 'end'); return by(x, 'next'); };
 
-/** A new game with a staffed Mess Hall (the Cook) that has fed a merc once, so Food counts toward leaving. */
+/** A new game with a staffed Mess Hall (the Cook). */
 function fedBase(seed = 7): GameState {
   const s = newGame({ seed });
   s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
   const cook = s.roster.mercs.find(m => m.skills.Cooking) ?? s.roster.mercs[0]!;
   s.base.buildings['Mess Hall'].jobs[0]!.workers = [cook.id];
-  s.base.fedSince = 1;
   return s;
 }
 
@@ -91,22 +92,25 @@ describe('D-0426: the calendar', () => {
   });
 });
 
+/** Food shares as consumeNeeds writes them, every merc watered. */
+const foodOnly = (s: GameState, food: Record<string, number>): FedShares => ({ Food: food, Drink: Object.fromEntries(s.roster.mercs.map(x => [x.id, 1])) });
+
 describe('D-0426: Food is a requirement (the leave ladder)', () => {
   it('a short week makes a merc Hungry, the 2nd warns "will leave next week", a fed week resets the count', () => {
     const s = fedBase(), m = s.roster.mercs[1]!, ev: GameEvent[] = [];
-    const fed = (share: number): Record<string, number> => Object.fromEntries(s.roster.mercs.map(x => [x.id, x.id === m.id ? share : 1]));
+    const fed = (share: number): FedShares => foodOnly(s, Object.fromEntries(s.roster.mercs.map(x => [x.id, x.id === m.id ? share : 1])));
     hungerWeek(s, fed(0), ev);
     expect(m.hunger).toBe(1);
-    expect(hungerStatus(m)).toMatchObject({ streak: 1, leaving: false });
-    expect(hungerStatus(m)!.text).toMatch(/^Hungry/);
+    expect(hungerStatus(m)).toMatchObject([{ need: 'Food', streak: 1, leaving: false }]);
+    expect(hungerStatus(m)[0]!.text).toMatch(/^Hungry/);
     hungerWeek(s, fed(0.5), ev); // a partly fed week is short (P.food.fedShare 1)
     expect(m.hunger).toBe(2);
-    expect(hungerStatus(m)!.leaving).toBe(true);
-    expect(hungerStatus(m)!.text).toMatch(/will leave next week/);
+    expect(hungerStatus(m)[0]!.leaving).toBe(true);
+    expect(hungerStatus(m)[0]!.text).toMatch(/will leave next week/);
     expect(leavingMercs(s).map(x => x.id)).toEqual([m.id]);
     const lines = hungerWeek(s, fed(1), ev);
     expect(m.hunger).toBeUndefined();
-    expect(hungerStatus(m)).toBeNull();
+    expect(hungerStatus(m)).toEqual([]);
     expect(lines.join(' ')).toMatch(/fed again/);
     expect(s.roster.mercs).toContain(m);
   });
@@ -115,7 +119,7 @@ describe('D-0426: Food is a requirement (the leave ladder)', () => {
     s.base.buildings['Work Yard']!.jobs[0]!.workers = [m.id];
     s.roster.relics.push({ id: 'r900', name: 'Test Ring', type: 'Jewelry', star: 1, level: 1, craftsmanship: 1, qualities: [], traits: [], slot: { kind: 'equip', unit: m.id }, text: '' } as never);
     m.hunger = 2;
-    const ev: GameEvent[] = [], fed = Object.fromEntries(s.roster.mercs.map(x => [x.id, x.id === m.id ? 0 : 1]));
+    const ev: GameEvent[] = [], fed = foodOnly(s, Object.fromEntries(s.roster.mercs.map(x => [x.id, x.id === m.id ? 0 : 1])));
     const lines = hungerWeek(s, fed, ev);
     expect(s.roster.mercs.some(x => x.id === m.id)).toBe(false);
     expect(s.base.buildings['Work Yard']!.jobs[0]!.workers).not.toContain(m.id);
@@ -130,62 +134,24 @@ describe('D-0426: Food is a requirement (the leave ladder)', () => {
     const s = fedBase(), [a, b, c] = s.roster.mercs;
     a!.level = 3; b!.level = 1; c!.level = 2;
     a!.hunger = 2; b!.hunger = 2; c!.hunger = 3; // c: the longest streak
-    const none = Object.fromEntries(s.roster.mercs.map(x => [x.id, 0]));
+    const none = foodOnly(s, Object.fromEntries(s.roster.mercs.map(x => [x.id, 0])));
     hungerWeek(s, none, []);
     expect(s.roster.fallen.map(f => f.id)).toEqual([c!.id]);
     expect(leavingMercs(s).map(x => x.id)).toEqual([b!.id, a!.id]); // both at 3 now: the lower level goes first
-    hungerWeek(s, Object.fromEntries(s.roster.mercs.map(x => [x.id, 0])), []);
+    hungerWeek(s, foodOnly(s, Object.fromEntries(s.roster.mercs.map(x => [x.id, 0]))), []);
     expect(s.roster.fallen.map(f => f.id)).toEqual([c!.id, b!.id]);
   });
-  it('no count before the Mess Hall has fed a merc in full (the mercs forage); thralls have no Food need', () => {
-    const s = newGame({ seed: 7 }), none = Object.fromEntries(s.roster.mercs.map(x => [x.id, 0]));
-    hungerWeek(s, none, []);
-    expect(s.roster.mercs.every(m => m.hunger == null)).toBe(true);
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
-    for (let i = 0; i < 4; i++) hungerWeek(s, none, []);
-    expect(s.roster.mercs).toHaveLength(3);
-    expect(s.base.fedSince).toBeUndefined();
-    hungerWeek(s, { ...none, [s.roster.mercs[0]!.id]: 1 }, []);
-    expect(s.base.fedSince).toBe(s.week);
-    expect(s.roster.mercs[1]!.hunger).toBe(1);
-  });
-  it('D-0440: the forage grace ends at P.food.countBy, Mess Hall or not, and both UIs say from which week', () => {
-    let s = newGame({ seed: 7 });
-    const note = new RegExp(`Food counts from week ${P.food.countBy}`);
-    expect(weekPlan(s).warnings.some(w => note.test(w.text))).toBe(true); // the Week plan shows it from week 1
-    expect(choices({ ...s, screen: { name: 'base' as const } }).find(c => c.id === 'end')!.label).not.toMatch(note); // End week only near it
-    s.week = P.food.countBy - P.calendar.forecastWeeks;
-    const end = choices({ ...s, screen: { name: 'base' as const } }).find(c => c.id === 'end')!;
-    expect(end.label).toMatch(note); // the CLI prints the label
-    expect((end.preview as { grace?: string }).grace).toMatch(note); // the GUI's End week bar draws the preview's grace line
-    s.week = P.food.countBy - 1;
-    s.stock = {}; // no Mess Hall and nothing to eat: no Food is served at all
-    s = weekOn(s);
-    expect(s.base.fedSince).toBeUndefined();
-    expect(s.roster.mercs.every(m => m.hunger == null)).toBe(true);
-    expect(weekPlan(s).warnings.some(w => note.test(w.text))).toBe(false); // from week countBy Food counts
-    for (let i = 0; i < P.food.leaveAt; i++) { s.events.active = []; s = weekOn(s); }
-    expect(s.base.fedSince).toBe(P.food.countBy);
-    expect(s.roster.fallen.filter(f => f.cause === 'hunger')).toHaveLength(P.food.leavePerWeek);
-  });
-  it('D-0440: a Feast Day (Food met free) on a base with no food does not start the count; it still resets a streak', () => {
-    let s = newGame({ seed: 7 });
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); // built, unstaffed, no food
-    s.stock = {};
-    s.events.active = [{ id: 'need.food.free', week: s.week }];
-    s = weekOn(s);
-    expect(s.base.fedSince).toBeUndefined();
-    expect(s.roster.mercs.every(m => m.hunger == null)).toBe(true);
+  it('D-0406: a Feast Day (Food met free) resets a streak, with nothing in stock', () => {
     const f = fedBase(), m = f.roster.mercs[0]!;
     m.hunger = 2;
     f.events.active = [{ id: 'need.food.free', week: f.week }];
-    f.stock = {};
+    f.stock = { water: 50 };
     const r = weekOn(f);
     expect(r.roster.mercs.find(x => x.id === m.id)!.hunger).toBeUndefined(); // a free week is fed
   });
   it('through the week: a base with no food warns on End week and the Week plan, and a merc leaves on the 3rd short week', () => {
     let s = fedBase(3);
-    s.stock = {}; // nothing to eat
+    s.stock = { water: 50, herbs: 50 }; // nothing to eat (water: only Food is short here)
     s = weekOn(s);
     expect(s.roster.mercs.every(m => m.hunger === 1)).toBe(true);
     expect(s.history.at(-1)!.tally.leave).toBeUndefined();
@@ -209,7 +175,6 @@ describe('D-0426: old saves', () => {
   const oldSave = (): GameState => {
     const s = fedBase(5) as unknown as Record<string, unknown> & GameState;
     delete (s as { calendar?: unknown }).calendar;
-    delete s.base.fedSince;
     s.week = 10;
     s.stock = {};
     return JSON.parse(JSON.stringify(s)) as GameState;
@@ -226,7 +191,6 @@ describe('D-0426: old saves', () => {
   });
   it('no merc leaves in the first loaded weeks from a count that did not exist: the ladder starts at 0', () => {
     let s = upgradeSave(oldSave());
-    s.base.fedSince = 1; // even with Food counting from the first week played
     s = weekOn(s);
     expect(s.roster.mercs).toHaveLength(3);
     expect(s.roster.mercs.every(m => (m.hunger ?? 0) <= 1)).toBe(true);

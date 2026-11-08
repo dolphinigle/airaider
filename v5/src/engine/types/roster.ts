@@ -54,7 +54,8 @@ export interface Merc {
   star: Star;              // nudges probabilities, not a budget (D-0298)
   level: number;           // 1–20 (D-0291)
   xp: number;              // toward the next level; the bar holds one full bar and no more (D-0390)
-  hp: number;              // between quests always max (D-0305); max from level and CON (roster's maxHp)
+  hp: number;              // between quests max (D-0305), less `wound`; max from level and CON (roster's maxHp)
+  wound?: number;          // D-0451: HP short of max carried into the next week (every Medicine good was out of stock when the squad came home); absent: whole. Written only by roster's homeComing
   attrs: Record<Attr, number>; // as rolled, 5–15 (D-0298); traits and injuries shift them when read
   skills: Partial<Record<SkillName, SkillState>>; // battle skills included
   battle: BattleSkillState[]; // 0–2 (D-0293)
@@ -77,6 +78,7 @@ export interface Merc {
   ticket: string | null;   // the ticket it was revealed from (its text line)
   dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a thrall's sale floor (balance.md)
   hunger?: number;         // D-0426: Food-short weeks in a row (absent or 0: fed last week); a merc leaves at P.food.leaveAt; mercs only
+  thirst?: number;         // D-0449: Drink-short weeks in a row, the same ladder as hunger
   deal?: MercDeal;         // D-0298, D-0304: what the reveal dealt; the AI picks from it, the engine's picks stand without
 }
 
@@ -160,7 +162,7 @@ export interface RosterState {
   materials: Material[];   // identified, unforged Materials (forge or sell, D-0427)
   draft?: ForgeDraft | null; // the forge screen's picks (absent or null: none yet)
   forged?: { relic: string; expected: number } | null; // D-0426 item 5: the relic the forge made last and the Craftsmanship shown before it (the forge screen's reveal and its place choices); cleared by the next draft
-  fallen: { id: string; name: string; week: number; cause: 'injury' | 'dismissed' | 'hunger' }[]; // D-0426: 'hunger', a merc who left over Food (not a death)
+  fallen: { id: string; name: string; week: number; cause: 'injury' | 'dismissed' | 'hunger' | 'thirst' }[]; // D-0426: 'hunger', a merc who left over Food, D-0449: 'thirst', over Drink (not deaths)
 }
 
 // ------------------------------------------------------------ commands (engine/roster)

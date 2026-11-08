@@ -462,4 +462,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0453](D-0453-research-is-one-screen-with-tabs-and-every-good-gets-an-endl.md) | Research is one screen with tabs, and every good gets an endless gold-only output boost | accepted → D-0454 | designer | 2026-11-08 |
 | [D-0454](D-0454-the-designer-delegates-approval-of-the-research-layout-mock-.md) | The designer delegates approval of the Research layout mock to Claude | accepted | designer | 2026-11-08 |
 | [D-0455](D-0455-slots-of-unlimited-jobs-cost-gold-and-goods-no-prestige.md) | Slots of unlimited Jobs cost gold and goods, no Prestige | accepted | claude | 2026-11-08 |
+| [D-0456](D-0456-t1-build-readings-the-five-basic-rations-the-floor-the-drink.md) | "T1 build readings: the five basic rations, the floor, the Drink ladder and the Medicine shortage (D-0449 to D-0452)" | accepted | claude | 2026-11-08 |
 <!-- index:end -->

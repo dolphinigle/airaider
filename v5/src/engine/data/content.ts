@@ -173,6 +173,11 @@ export type RelicTrait = (typeof RELIC_TRAITS)[number];
 
 export const NEEDS = ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment'] as const;
 export type Need = (typeof NEEDS)[number];
+/** D-0450, D-0451: the five basic needs, always on: every merc draws a weekly ration of each from the stock with no building, and keeps at least one good of each on (Entertainment is exempt). */
+export const BASIC_NEEDS = ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine'] as const;
+/** D-0426, D-0449: the needs a merc leaves over (the same Hungry / Thirsty ladder). */
+export const LEAVE_NEEDS = ['Food', 'Drink'] as const;
+export type LeaveNeed = (typeof LEAVE_NEEDS)[number];
 export const DREADS = ['Keep', 'Discipline'] as const;
 export type Dread = (typeof DREADS)[number];
 /** D-0300: each need's (dread's) one core building. */

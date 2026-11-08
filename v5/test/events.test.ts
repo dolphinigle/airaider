@@ -240,9 +240,10 @@ describe('D-0406: Need Drain and Need Met Free', () => {
     if (event) force(s, event);
     const ev: GameEvent[] = [];
     runHomeWork(s, [], ev);
-    const before = Object.values(s.stock).reduce((a, b) => a + b, 0);
+    const food = (): number => (s.stock.vegetables ?? 0) + (s.stock.meat ?? 0); // the Food goods only: the other rations draw too (D-0451)
+    const before = food();
     consumeNeeds(s, ev); setMorale(s, ev);
-    const after = Object.values(s.stock).reduce((a, b) => a + b, 0);
+    const after = food();
     return { used: before - after, food: s.roster.mercs[1]!.needs.Food ?? 0, s, ms: s.roster.mercs };
   };
   it('Need Drain: the need\'s baskets draw ×2 (and only that need\'s)', () => {
