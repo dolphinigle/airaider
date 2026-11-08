@@ -69,7 +69,8 @@ function Pick({ s, m, at, size, cs, send }: { s: GameState; m: Merc; at: number;
         </span>
         <span className="pickstats">
           <span><span className="note">Power</span><b>{power(s, m)}</b></span>
-          <span><span className="note">HP</span><b>{m.hp}/{maxHp(m)}</b></span>
+          <span><span className="note">HP</span><b className={m.wound ? 'bad' : undefined}>{m.hp}/{maxHp(m)}</b></span>
+          {m.wound ? <span className="bad" data-testid="unhealed" title="D-0451: every Medicine good was out when the squad came home: this HP carries until a week with Medicine in stock">✚ unhealed (no medicine)</span> : null}
           <span><span className="note">XP</span><b>{m.xp}/{xpToNext(m)}</b></span>
           <span><span className="note">Morale</span><b>{r1(m.morale)}</b></span>
           <span><span className="note">Level cap</span><b>{m.moraleLevel}</b></span>

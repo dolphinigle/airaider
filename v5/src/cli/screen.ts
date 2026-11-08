@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, bannerLines, isHalt, rationView, stockSummary, topBar } from '../engine/index';
+import { NEED_OF, P, bannerLines, isHalt, rationView, stockView, topBar } from '../engine/index';
 import { BUILDINGS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -18,7 +18,7 @@ export { mercLine } from './screens/common';
 export function header(s: GameState): string {
   const b = topBar(s), p = b.prestige;
   const pres = p ? `Prestige ${p.held} (in use ${p.inUse}, free ${p.held - p.inUse})` : 'Prestige closed (build the Library)';
-  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · Next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''} · Morale ${r1(b.morale)} · Terror ${b.terror == null ? '- (no thralls)' : r1(b.terror)} · Level cap ${b.levelCap}\n${b.calendar.label}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\nGoods: ${stockSummary(s).map(g => `${g.name} ${r1(g.total)}`).join(' · ')}`;
+  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · Next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''} · Morale ${r1(b.morale)} · Terror ${b.terror == null ? '- (no thralls)' : r1(b.terror)} · Level cap ${b.levelCap}\n${b.calendar.label}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\n${goodsLine(s)}`;
 }
 
 /**
@@ -27,8 +27,13 @@ export function header(s: GameState): string {
  */
 function rationLine(s: GameState): string {
   const plan = s.phase === 'plan', rs = rationView(s, plan ? undefined : null);
-  const sign = (n: number): string => `${n > 1e-9 ? '+' : ''}${r1(n)}`;
-  return `Rations: ${rs.map(r => `${r.need} ${r1(r.stock)} ${r.goods.join('/')}${plan ? ` (${sign(r.change)} this week${r.weeks != null ? `, ~${r.weeks} wk` : ''})` : ''}${r.stock <= 1e-9 ? ' OUT' : ''}`).join(' · ')}`;
+  return `Rations: ${rs.map(r => `${r.need} ${r1(r.stock)} ${r.goods.join('/')}${plan ? ` (${sign(r.change)} this week${r.weeks != null ? `, ~${r.weeks} wk` : ''})` : ''}${r.stock <= 1e-9 ? ' OUT' : r.low && plan ? ' LOW' : ''}`).join(' · ')}`;
+}
+const sign = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r1(Math.abs(n))}`; // the magnitude rounded, as the GUI's
+/** D-0348, D-0451: the stock groups (the GUI resource panel's group rows): each total and, while planning, this week's expected change. */
+function goodsLine(s: GameState): string {
+  const plan = s.phase === 'plan', { groups } = stockView(s, plan ? undefined : null);
+  return `Goods: ${groups.map(g => `${g.name} ${r1(g.total)}${plan && Math.abs(g.change) > 0.05 ? ` (${sign(g.change)}${g.weeks != null ? `, ~${g.weeks} wk` : ''}${g.low ? ' LOW' : ''})` : ''}`).join(' · ')}`;
 }
 
 /** What a Job that makes no goods did this week, for the report (E-0039 playtest: "→ nothing" hid service and Prestige). */

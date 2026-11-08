@@ -16,6 +16,11 @@ const groupOf = (good: string): string => FOOD_GOODS.has(good) ? 'Food'
   : good.endsWith(' essence') ? 'Essences' : GOODS[good]?.sources[0]?.building ?? 'Other';
 const ORDER = ['Food', ...LEDGER.buildings.filter(b => ['Gatherers', 'Workshops'].includes(b.category)).map(b => b.name), 'Essences', 'Other'];
 
+/** Where a good is made, from the ledger: its production buildings and the buildings with its yield upgrade, else quest drops and the Market (both UIs' Stock lists). */
+export const madeAt = (g: string): string =>
+  LEDGER.buildings.filter(b => (['Gatherers', 'Workshops'].includes(b.category) && b.base.goods.includes(g)) || b.upgrades.some(u => u.kind === 'yield' && u.good === g)).map(b => b.name).join(', ') || 'drops, Market';
+/** The display group a good sums into (the top bar's groups). */
+export const stockGroupOf = (good: string): string => groupOf(good);
 export interface StockGroup { name: string; total: number; goods: { name: string; amount: number }[] }
 export function stockSummary(s: Pick<GameState, 'stock' | 'base'>): StockGroup[] {
   const groups = new Map<string, StockGroup>();

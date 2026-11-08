@@ -6,7 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { aiRequests, choices, migrationNotes, newGame, step, upgradeSave } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
-import { FindBanner, TopBar, StartScreen, Toasts, type Find, type Toast } from './shell';
+import { FindBanner, ResourcePanel, TopBar, StartScreen, Toasts, type Find, type Toast } from './shell';
 import { Board } from './screens/Board';
 import { BaseGrid } from './screens/Base';
 import { Run } from './screens/Run';
@@ -132,11 +132,15 @@ export function App() {
   return (
     <div className="app">
       <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined} />
-      <main className="stagewrap">
-        {!showRun && <FindBanner s={game} finds={finds} onClose={i => setFinds(f => f.filter((_, k) => k !== i))} />}
-        {showRun
-          ? <Run key={`run-${game.week}`} {...props} hold={setRunHold} />
-          : View ? <View key={`${game.screen.name}:${game.screen.id ?? ""}`} {...props} /> : <Stub {...props} />}
+      <main className="stagewrap withres">
+        {/* D-0451, D-0452 (E-0123): the resource panel; during a run it reads the week as it stood at departure, like the top bar */}
+        <ResourcePanel s={showRun ? runBar.current ?? game : game} />
+        <div className="stagecol">
+          {!showRun && <FindBanner s={game} finds={finds} onClose={i => setFinds(f => f.filter((_, k) => k !== i))} />}
+          {showRun
+            ? <Run key={`run-${game.week}`} {...props} hold={setRunHold} />
+            : View ? <View key={`${game.screen.name}:${game.screen.id ?? ""}`} {...props} /> : <Stub {...props} />}
+        </div>
       </main>
       <Toasts list={toasts} />
     </div>

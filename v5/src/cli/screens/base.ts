@@ -6,7 +6,7 @@ import { BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
 import {
   P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
   materialSummary, relicSummary, relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
-  unlockedGoods, prestigeBreakdown, previewWeek, fitLines, NEED_OF, RELIC_NODE,
+  unlockedGoods, prestigeBreakdown, previewWeek, stockView, fitLines, NEED_OF, RELIC_NODE,
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
   drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
@@ -194,20 +194,16 @@ const NEEDS_SCREEN: Render = s => {
 };
 
 const STOCK: Render = s => {
-  const e = previewWeek(s), forecasts = new Map(e.goods.map(g => [g.good, g]));
-  const goods = [...new Set([...Object.keys(s.stock), ...forecasts.keys()])].filter(g => (s.stock[g] ?? 0) > 0.05 || forecasts.has(g));
-  const signed = (n: number): string => `${n > 1e-9 ? '+' : ''}${r1(n)}`;
+  const e = previewWeek(s), { goods: lines } = stockView(s, e); // D-0451: the GUI resource panel's detailed list, the same read
+  const signed = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r1(Math.abs(n))}`;
   const out = [
     'Expected this week (current Jobs and upkeep; quest rewards and casualties may change the result):',
     `  Prestige held ${e.prestige.before} → ${e.prestige.held} (${signed(e.prestige.change)}), ${e.prestige.inUse} in use`,
     `  Gold ${e.gold.before} → ${e.gold.after} (wages −${e.wages})`,
-    'Goods (stock · forecast made / wk · used / wk · net · after · where made):',
-    ...goods.sort().map(g => {
-      const f = forecasts.get(g), stock = s.stock[g] ?? 0;
-      return `  ${g}: ${r1(stock)} · made ${r1(f?.made ?? 0)} · used ${r1(f?.used ?? 0)} · net ${signed(f?.net ?? 0)} · after ${r1(f?.after ?? stock)} · from ${goodSources(g)}`;
-    }),
+    'Goods (stock · forecast made / wk · used / wk · net · after · weeks it lasts · where made):',
+    ...lines.map(g => `  ${g.good} (T${g.tier}): ${r1(g.stock)} · made ${r1(g.made)} · used ${r1(g.used)} · net ${signed(g.net)} · after ${r1(g.after)}${g.weeks != null ? ` · ~${g.weeks} wk` : ''}${g.low ? (g.stock <= 1e-9 ? ' · OUT' : ' · LOW') : ''} · from ${g.madeAt}`),
   ];
-  if (!goods.length) out.push('  (no goods)');
+  if (!lines.length) out.push('  (no goods)');
   out.push(`Relics (${relicSlotsOpen(s) ? 'building slots open' : 'building slots closed'}):`);
   for (const r of s.roster.relics) {
     out.push(`  ${r.name} ${r.star}★ (${relicSummary(r)}): ${r.slot ? `in ${slotName(s, r.slot)}` : 'not placed; where it fits (the rel choices place it or swap one out):'}`);
@@ -216,7 +212,6 @@ const STOCK: Render = s => {
   if (s.roster.materials.length) out.push('Materials (D-0427: forge at the Smithy, or sell at the Market):', ...s.roster.materials.map(g => `  ${g.name} ${g.star}★ (${materialSummary(g)})`));
   return out;
 };
-const goodSources = (g: string): string => Object.values(BUILDINGS).filter(b => b.base.goods.includes(g) && ['Gatherers', 'Workshops'].includes(b.category) || b.upgrades.some(u => u.kind === 'yield' && u.good === g)).map(b => b.name).join('/') || 'drops, Market';
 
 const PRESTIGE: Render = s => {
   const p = prestigeBreakdown(s);

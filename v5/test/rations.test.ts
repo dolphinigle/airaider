@@ -2,7 +2,7 @@
 // Morale before the building (D-0449, D-0451), the floor (D-0450), the Drink leave ladder and no forage grace (D-0449), and the
 // Medicine shortage (D-0451). mercs.md "Food and Drink leave", base.md "Morale: the six needs", loop.md step 2.
 import { describe, expect, it } from 'vitest';
-import { P, RATION_GOOD, choices, estimateQuest, hasAccess, medicineOut, needNotes, newGame, rationView, step, weekPlan } from '../src/engine';
+import { P, RATION_GOOD, choices, estimateQuest, hasAccess, medicineOut, needNotes, newGame, previewWeek, rationView, step, stockView, weekPlan } from '../src/engine';
 import { accessLock, applyBaseCommand, consumeNeeds, makeBuilding, needItems, noFed, setMorale, treeOf } from '../src/engine/base';
 import { MEDICINE_GOODS } from '../src/engine/stock';
 import { startHp } from '../src/engine/fight';
@@ -297,6 +297,25 @@ describe('D-0451: the Medicine shortage', () => {
     expect(homeComing(s, [], [])).toEqual([]);
     expect(s.roster.mercs.every(m => m.hp === maxHp(m) && m.wound == null)).toBe(true);
     expect(weekPlan(s).warnings.some(w => /No medicine/.test(w.text))).toBe(true); // the plan still warns: the squad will not heal
+  });
+});
+
+describe('D-0451, D-0452: the stock view (the resource panel, the Stock screens, the text header)', () => {
+  it('every good in stock with this week\'s forecast, the weeks it lasts, low when it runs out within P.food.lowWeeks; the groups sum their goods', () => {
+    const s = newGame({ seed: 1 });
+    s.stock.water = 0.6; // 3 starters draw 0.45 a week: a week left
+    const e = previewWeek(s), v = stockView(s, e);
+    for (const g of Object.keys(s.stock).filter(g => s.stock[g]! > 0.05)) expect(v.goods.some(x => x.good === g), g).toBe(true);
+    const water = v.goods.find(x => x.good === 'water')!;
+    expect(water.net).toBeCloseTo(e.goods.find(x => x.good === 'water')!.net, 9);
+    expect(water.weeks).toBe(Math.floor(0.6 / -water.net + 1e-9));
+    expect(water.low).toBe(true);
+    expect(water.madeAt).toContain('Work Yard');
+    expect(v.goods.find(x => x.good === 'wood')!.low).toBe(false);
+    for (const g of v.groups) expect(g.change).toBeCloseTo(g.goods.reduce((a, x) => a + x.net, 0), 9);
+    expect(rationView(s, e).find(r => r.need === 'Drink')!.low).toBe(true);
+    // outside planning (null): the stock alone, no change
+    expect(stockView(s, null).goods.every(x => x.net === 0)).toBe(true);
   });
 });
 

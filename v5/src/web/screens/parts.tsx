@@ -4,8 +4,8 @@
 
 import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Material, Merc, Quality, Relic, RelicSlotRef, Want } from '../../engine/types';
-import { RELIC_NODE, askText, equipText, relicIn, relicSummary, slotFits, slotName, slotOpen, slotScore, slotWants, starText, traitText, unfitText, type SlotFit } from '../../engine/index';
-import { buildingImg } from '../look';
+import { RELIC_NODE, askText, equipText, relicIn, relicSummary, slotFits, slotName, slotOpen, slotScore, slotWants, starText, traitText, unfitText, type GoodLine, type SlotFit } from '../../engine/index';
+import { buildingImg, goodIcon, r1 } from '../look';
 import { ChoiceBtn, type Send } from '../ui';
 import './base.css';
 
@@ -162,5 +162,32 @@ export function FitList({ s, r, cs, send, expected }: { s: GameState; r: Relic; 
       {off.length > 0 && <details className="offlist"><summary className="note small">Wrong Type for {off.length} slot{off.length > 1 ? 's' : ''}</summary>
         {off.map((f, i) => <div key={i} className="note small">{f.name}: takes {f.ask.join(' or ')}</div>)}</details>}
     </div>
+  );
+}
+
+/** A signed change ("+0.4", "−0.6"). */
+export const signed = (n: number): string => (n > 1e-9 ? `+${r1(n)}` : n < -1e-9 ? `−${r1(-n)}` : '0');
+
+/**
+ * D-0348, D-0451: every good with its stock and this week's forecast (made, used, net, after), how many weeks it lasts and where it
+ * is made: the engine's stockView lines. The Stock screen and the resource panel's expanded list (the same read in the text UI's Stock).
+ */
+export function GoodsTable({ goods, compact }: { goods: GoodLine[]; compact?: boolean }) {
+  if (!goods.length) return <p className="note">No goods.</p>;
+  return (
+    <div className="scroll"><table className={`tbl${compact ? ' compact' : ''}`}>
+      <thead><tr><th>Good</th><th className="num">Stock</th><th className="num">Made / wk</th><th className="num">Used / wk</th><th className="num">Net</th><th className="num">After</th><th>Made at</th></tr></thead>
+      <tbody>{goods.map(g => (
+        <tr key={g.good} className={g.low ? 'warnrow' : ''}>
+          <td className="nw">{goodIcon(g.good)} {g.good} <span className="note small">T{g.tier || '?'}</span></td>
+          <td className="num"><b>{r1(g.stock)}</b></td>
+          <td className="num">{g.made ? r1(g.made) : '–'}</td>
+          <td className="num">{g.used ? r1(g.used) : '–'}</td>
+          <td className={`num ${g.low ? 'bad' : g.net > 0 ? 'good' : ''}`}>{signed(g.net)}{g.weeks != null ? <span className="note small"> · {g.weeks} wk</span> : null}</td>
+          <td className="num">{r1(g.after)}</td>
+          <td className="note">{g.madeAt}</td>
+        </tr>
+      ))}</tbody>
+    </table></div>
   );
 }

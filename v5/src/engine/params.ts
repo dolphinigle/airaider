@@ -185,6 +185,7 @@ export const P = {
     fedShare: 1,             // D-0426 ("any fully fed week resets"), D-0449: a merc is fed (watered) when it eats (drinks) at least this share of its Food (Drink) basket's consumed goods (Woodenware, Pottery, Glassware: durables, not counted); counted from game week 1, no forage grace (D-0449)
     leaveAt: 3,              // D-0426, D-0449: 1st short week a Hungry (Thirsty) thought, the week before this one a warning ("will leave next week"), this many short weeks in a row of either need the merc leaves
     leavePerWeek: 1,         // D-0426 (Claude's reading): at most this many leave in one week: the longest streak first, ties the lowest level (the rest stay warned)
+    lowWeeks: 2,             // D-0451, D-0452 (T2 reading, the resource panel): a ration or stock group that this week's change empties in this many weeks or fewer shows as running out (red in the GUI, LOW in the text UI)
   },
 
   // ------------------------------------------------------------ D-0426 item 2: the calendar (base.md "Calendar"; every number a placeholder for the balancer)

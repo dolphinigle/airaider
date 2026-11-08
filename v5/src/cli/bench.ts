@@ -2,7 +2,7 @@
 // the progress metrics. `npm run -s cli -- bench --seeds 4 --weeks 120 [--set quest.goodsDiscount=0.4,base.wpToGold=8]`.
 // Reads the engine's history lines (one per week) plus what it sees between steps (gold in and out, the goal at End week).
 
-import { FOOD_GOODS, P, choices, forgePreview, isHalt, newGame, rungsPaid, step, xpToNext } from '../engine/index';
+import { FOOD_GOODS, P, RATION_GOOD, choices, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { GOODS } from '../engine/data';
 import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, setIgnoreOptional, setProfile, stallGoldPerWp, wantedGoal } from './policy';
@@ -77,7 +77,13 @@ interface ForgeSeen { gold: number; level: number; threshold: number; held: numb
 /** D-0426 item 4: what a seed found: Unknowns gained by kind and source, the first Material's week, the pens' first week and the
  *  captive Unknowns gained after it, the rare-find moments (`find` events) by where and kind, the relics a Prestige prize paid. */
 interface FindsSeen { tickets: Record<string, Record<string, number>>; firstMaterial: number | null; smithyWeek: number | null; pensWeek: number | null; captivesAfterPens: number; captivesBefore: number; events: Record<string, number> }
-interface SeedRun { seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; left: number; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState; finds: FindsSeen }
+/**
+ * D-0449 to D-0452: the rations seen on a seed: mercs gone over Food and over Drink (and how many of them in a winter week), the weeks
+ * each ration good ended at zero, the weeks every Medicine good ended out and a merc ended carrying a wound (unhealed), the squad's
+ * HP share at each quest's start (carried HP, D-0451), and the quests won, all and those that started with a wounded goer.
+ */
+interface RationsSeen { food: number; drink: number; winterLeft: number; out: Record<string, number>; medOut: number; unhealed: number; starts: number[]; quests: number; wins: number; woundedStarts: number; woundedWins: number }
+interface SeedRun { seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; left: number; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState; finds: FindsSeen; rations: RationsSeen }
 
 const wpOf = (g: string): number => (GOODS[g] ? P.base.goodValueWp[GOODS[g]!.tier - 1] ?? 1 : 1);
 const median = (xs: number[]): number => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor((a.length - 1) / 2)]! : 0; };
@@ -148,6 +154,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   let forges: ForgeSeen[] = [], forged = 0, forgeGold = 0, placed = 0;
   const pens: PensSeen = { xp: 0, sold: 0, soldGold: 0, buyer: 0, buyerGold: 0, upgraded: 0, bought: 0, boughtGold: 0 };
   const winterFood: number[] = []; // D-0426
+  const rations: RationsSeen = { food: 0, drink: 0, winterLeft: 0, out: Object.fromEntries(Object.values(RATION_GOOD).map(g => [g, 0])), medOut: 0, unhealed: 0, starts: [], quests: 0, wins: 0, woundedStarts: 0, woundedWins: 0 };
+  let woundedGoer = false;
   const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
   const finds: FindsSeen = { tickets: {}, firstMaterial: null, smithyWeek: null, pensWeek: null, captivesAfterPens: 0, captivesBefore: 0, events: {} }, ticketSeen = new Set<string>();
   while (s.history.length < weeks) {
@@ -189,6 +197,13 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     }
     for (const e of r.events) if (e.t === 'error') { weekErrors++; if (errors.length < 10) errors.push(`week ${s.week} [${c.id}]: ${e.text}`); }
     const after = r.state;
+    // D-0451: the squad's HP share when its run starts (a carried wound starts it low)
+    if (s.phase !== 'run' && after.phase === 'run' && after.quest.run) {
+      const sq = after.quest.run.squad.map(id => after.roster.mercs.find(m => m.id === id)).filter((m): m is NonNullable<typeof m> => !!m);
+      const max = sq.reduce((a, m) => a + maxHp(m), 0);
+      rations.starts.push(max ? sq.reduce((a, m) => a + (after.quest.run!.hp[m.id] ?? m.hp), 0) / max : 1);
+      woundedGoer = sq.some(m => m.wound);
+    }
     if (after.quest.run?.paid != null && s.quest.run?.paid == null) questGold += after.quest.run.paid; // the run's pay, banked this step
     if (after.history.length > hist) {
       // the week resolved inside this step: wages are in it; count the rest as income
@@ -207,6 +222,13 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const log = s.history.at(-1)!, prev = seen.at(-1)?.log;
       // D-0426: the Food stock the week before each halt (winter) begins
       if (isHalt(s, log.week + 1) && !isHalt(s, log.week)) winterFood.push(Object.entries(s.stock).reduce((a, [g, n]) => a + (FOOD_GOODS.has(g) ? n : 0), 0));
+      // D-0449 to D-0452: the week's ration signals
+      for (const g of Object.values(RATION_GOOD)) if (!((s.stock[g] ?? 0) > 1e-9)) rations.out[g]!++;
+      if (medicineOut(s)) rations.medOut++;
+      if (s.roster.mercs.some(m => m.wound)) rations.unhealed++;
+      if (isHalt(s, log.week)) rations.winterLeft += s.roster.fallen.filter(f => f.week === log.week && (f.cause === 'hunger' || f.cause === 'thirst')).length;
+      if (log.quest) { rations.quests++; if (log.quest.outcome === 'win') rations.wins++; if (woundedGoer) { rations.woundedStarts++; if (log.quest.outcome === 'win') rations.woundedWins++; } }
+      woundedGoer = false;
       const big = BIG.reduce((a, k) => a + (log.tally[k] ?? 0), 0);
       const small = SMALL.reduce((a, k) => a + (log.tally[k] ?? 0), 0) + (prev && log.prestigeHeld > prev.prestigeHeld ? 1 : 0) + log.moraleUp;
       const walled = s.roster.mercs.filter(m => m.level < P.roster.maxLevel && m.xp >= xpToNext(m) && m.morale < (P.morale.forLevel[m.level + 1] ?? Infinity));
@@ -226,7 +248,9 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   }
   const deaths = s.roster.fallen.filter(f => f.cause === 'injury').length;
   const left = s.roster.fallen.filter(f => f.cause === 'hunger' || f.cause === 'thirst').length; // D-0426, D-0449: mercs gone over Food or Drink (not deaths)
-  return { seed, weeks: seen, seconds: (performance.now() - t0) / 1000, deaths, left, winterFood, stuck, errors, steps, final: s, finds };
+  rations.food = s.roster.fallen.filter(f => f.cause === 'hunger').length;
+  rations.drink = s.roster.fallen.filter(f => f.cause === 'thirst').length;
+  return { seed, weeks: seen, seconds: (performance.now() - t0) / 1000, deaths, left, winterFood, stuck, errors, steps, final: s, finds, rations };
 }
 
 /** Longest run of weeks where `f` holds. */
@@ -262,11 +286,29 @@ function seedLine(r: SeedRun): string {
     `  gap<4wk ${pct(nearEarly / Math.max(1, early.length))} in wk 1-${GAP_WEEKS} (${pct(near / Math.max(1, gaps.length))} all) · walls (of ${blocked.length} blocked wk) Prestige ${wallShare('Prestige')} gold ${wallShare('gold')} goods ${wallShare('goods')} (of it bought at the stall ${pct(blocked.filter(x => x.goal!.stall).length / Math.max(1, blocked.length))})`,
     `  waits on: ${topGoals || '-'}`,
     `  Morale-walled ${pct(walledShare)} of mercs (fighters ${pct(fWalled)}), longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · deaths ${r.deaths} · left over Food/Drink ${r.left} · Food stock at each winter's start ${r.winterFood.map(x => Math.round(x * 10) / 10).join(' / ') || '-'}`,
+    `  rations (D-0449..D-0452): ${rationsLine(r.rations)}`,
     `  big events per 30 wk: ${big30.join(' ')} · end: ${last?.mercs} mercs, ${last?.thralls} thralls, top Lv ${last?.levelMax}, Prestige ${last?.prestigeHeld}/${last?.prestigeInUse}, gold ${last?.gold}`,
     `  gold in a week by avenue: ${avenueLine(w)}`,
     `  Prestige ladder (D-0367, BT-011): ${ladderLine(w)}`,
     ...(r.stuck ? [`  ! STUCK: ${r.stuck}`] : []),
     ...r.errors.map(e => `  ! ERROR ${e}`),
+  ].join('\n');
+}
+
+/** D-0449 to D-0452: a seed's ration signals in one line. */
+function rationsLine(x: RationsSeen): string {
+  const hp = x.starts.length ? `${pct(median(x.starts))} median (lowest ${pct(Math.min(...x.starts))}, under 90% in ${x.starts.filter(v => v < 0.9).length} of ${x.starts.length})` : '-';
+  return `left over Food ${x.food}, Drink ${x.drink} (in winter ${x.winterLeft}) · weeks out: ${Object.entries(x.out).map(([g, n]) => `${g} ${n}`).join(', ')} · no medicine ${x.medOut} wk · unhealed ${x.unhealed} wk · squad HP at quest start ${hp} · quests won ${x.wins}/${x.quests}, with a wounded goer ${x.woundedWins}/${x.woundedStarts}`;
+}
+/** D-0449 to D-0452: the rations over seeds: totals and medians. */
+function rationsTable(runs: SeedRun[]): string {
+  const sum = (f: (x: RationsSeen) => number): number => runs.reduce((a, r) => a + f(r.rations), 0);
+  const med = (f: (x: RationsSeen) => number): string => r1(median(runs.map(r => f(r.rations))));
+  const starts = runs.flatMap(r => r.rations.starts);
+  return [
+    `left over Food ${sum(x => x.food)}, over Drink ${sum(x => x.drink)} (in winter ${sum(x => x.winterLeft)}) over ${runs.length} seeds · deaths ${runs.reduce((a, r) => a + r.deaths, 0)}`,
+    `weeks out (median a seed): ${Object.values(RATION_GOOD).map(g => `${g} ${med(x => x.out[g] ?? 0)}`).join(', ')} · no medicine ${med(x => x.medOut)} wk · unhealed ${med(x => x.unhealed)} wk`,
+    `squad HP at quest start: ${starts.length ? `${pct(median(starts))} median, under 90% in ${pct(starts.filter(v => v < 0.9).length / starts.length)} of ${starts.length} runs` : '-'} · quests won ${pct(sum(x => x.wins) / Math.max(1, sum(x => x.quests)))} (${sum(x => x.wins)}/${sum(x => x.quests)}), with a wounded goer ${pct(sum(x => x.woundedWins) / Math.max(1, sum(x => x.woundedStarts)))} (${sum(x => x.woundedWins)}/${sum(x => x.woundedStarts)})`,
   ].join('\n');
 }
 
@@ -413,6 +455,8 @@ export function bench(seeds: number, weeks: number, sets: string | undefined, fr
   console.log(trackTable(runs, weeks));
   console.log('\nQuests:');
   console.log(questTable(runs));
+  console.log('\nRations (D-0449 to D-0452):');
+  console.log(rationsTable(runs));
   console.log('\nThe forge (D-0427, BT-010):');
   console.log(forgeTable(runs));
   console.log('\nThe pens (D-0428, BT-011):');

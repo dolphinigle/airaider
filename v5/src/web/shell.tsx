@@ -3,11 +3,12 @@
 
 import { useCallback, useEffect, useRef, useState, type Dispatch, type SetStateAction } from 'react';
 import type { GameEvent, GameState } from '../engine/types';
-import { findView, stockSummary, topBar, upgradeSave } from '../engine/index';
+import { findView, previewWeek, rationView, stockView, topBar, upgradeSave } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { clearMigrationNote, loadSave, migrationNote, type Prefs } from './App';
 import { SoundControl } from './sound';
-import { KIND_ICON, r1 } from './look';
+import { KIND_ICON, goodIcon, r1 } from './look';
+import { GoodsTable, signed } from './screens/parts';
 import { Stars } from './ui';
 import { AiLog } from './ai-log';
 
@@ -77,9 +78,20 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: Game
   const b = topBar(s), p = b.prestige;
   const [menu, setMenu] = useState(false);
   const file = useRef<HTMLInputElement | null>(null);
+  // the sticky resource panel sits just under the bar, whose height changes as it wraps (E-0123)
+  const bar = useRef<HTMLElement | null>(null);
+  useEffect(() => {
+    const el = bar.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    const set = (): void => document.documentElement.style.setProperty('--res-top', `${Math.ceil(el.getBoundingClientRect().height) + 10}px`);
+    set();
+    const ro = new ResizeObserver(set);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
   const stat = (k: string, v: string, title?: string, icon?: string) => <div className="stat" title={title}><span>{icon} {k}</span><b>{v}</b></div>;
   return (
-    <header className="gamebar">
+    <header className="gamebar" ref={bar}>
       {stat('Week', String(b.week), `Week ${b.week} · ${s.phase}`, '📅')}
       {stat('Gold', String(b.gold), b.gold < 0 ? 'In debt: wages were paid into debt' : undefined, '🪙')}
       <button type="button" className="prestige-stat" onClick={onPrestige} disabled={!onPrestige} aria-label="Prestige sources" title={`See where Prestige comes from. Next goal: Prestige ${b.goal.at} (${b.goal.left} to go) pays ${b.goal.reward}.`}>
@@ -112,13 +124,52 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: Game
           <input ref={file} type="file" accept="application/json,.json" hidden onChange={e => { const f = e.target.files?.[0]; if (f) readSave(f, onLoad, m => alert(m)); e.target.value = ''; }} />
         </div>
       </div>
-      <div className="goodsbar" aria-label="Goods in stock">
-        {stockSummary(s).map(group => <div className="goods-total" key={group.name}
-          title={group.goods.map(g => `${g.name}: ${r1(g.amount)}`).join('\n')}>
-          <span>{group.name}</span><b>{r1(group.total)}</b>
-        </div>)}
-      </div>
     </header>
+  );
+}
+
+// ------------------------------------------------------------ D-0451, D-0452: the resource panel (E-0123 variant A)
+
+const PANEL = 'airaider.v5.respanel'; // a per-viewer convenience: the panel's open or closed state
+const label = (need: string, goods: string[]): string => (need === 'Food' ? 'Food' : goods.length === 1 ? goods[0]!.charAt(0).toUpperCase() + goods[0]!.slice(1) : need);
+/**
+ * The RimWorld-style resource list at the top left, always visible (E-0123): the five basic rations (rationView) and the stock groups
+ * (stockView), each with its stock and, while planning, this week's expected change (previewWeek: made less used) and the weeks it
+ * lasts, red when out or within P.food.lowWeeks. Pressing it opens the per-good list in place (the Stock screen's table) and closes it
+ * again. A column beside the screen, never over it; under 700 px it sits above the screen. Replaces the top bar's goods line.
+ */
+export function ResourcePanel({ s }: { s: GameState }) {
+  const [open, setOpen] = useState(() => { try { return localStorage.getItem(PANEL) === 'open'; } catch { return false; } });
+  const toggle = (): void => setOpen(o => { try { localStorage.setItem(PANEL, o ? 'closed' : 'open'); } catch { /* storage off */ } return !o; });
+  const plan = s.phase === 'plan', expected = plan ? previewWeek(s) : null; // outside planning: the stock alone
+  const rations = rationView(s, expected), view = stockView(s, expected);
+  const change = (c: number, weeks: number | null, low: boolean, stock: number) => !plan ? null
+    : <span className={`rp-d${low ? ' low' : c > 1e-9 ? ' up' : ''}`}>{stock <= 1e-9 && c <= 1e-9 ? 'OUT' : signed(c)}{weeks != null ? ` · ${weeks} wk` : ''}</span>;
+  return (
+    <aside className={`respanel${open ? ' open' : ''}`} aria-label="Resources" data-testid="respanel">
+      <button type="button" className="rp-head" aria-expanded={open} onClick={toggle} title={open ? 'Press to close the list' : 'Press for every good: made, used, net, after, where it is made'}>
+        <span>{open ? 'Stock' : 'Rations'}{plan ? ' · this week' : ''}</span><span aria-hidden>{open ? '▾' : '▸'}</span>
+      </button>
+      {open ? <div className="rp-body"><GoodsTable goods={view.goods} compact /></div> : (
+        <div className="rp-body" onClick={toggle}>
+          <div className="rp-rows">
+            {rations.map(r => (
+              <div key={r.need} className={`rp-row${r.low ? ' low' : ''}`} data-testid={`ration-${r.need}`} title={`${r.need}: ${r.goods.join(', ') || 'none'} · each merc draws a ration a week (D-0451)${r.low ? ' · running out' : ''}`}>
+                <span className="rp-name">{goodIcon(r.goods[0] ?? '')} {label(r.need, r.goods)}</span>
+                <b className="rp-n">{r1(r.stock)}</b>{change(r.change, r.weeks, r.low, r.stock)}
+              </div>
+            ))}
+          </div>
+          <div className="rp-rows groups">
+            {view.groups.map(g => (
+              <div key={g.name} className={`rp-row${g.low ? ' low' : ''}`} title={g.goods.map(x => `${x.good}: ${r1(x.stock)}${plan ? ` (${signed(x.net)})` : ''}`).join('\n') || g.name}>
+                <span className="rp-name">{g.name}</span><b className="rp-n">{r1(g.total)}</b>{change(g.change, g.weeks, g.low, g.total)}
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+    </aside>
   );
 }
 

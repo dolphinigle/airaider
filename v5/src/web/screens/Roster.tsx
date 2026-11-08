@@ -29,7 +29,7 @@ function Row({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
       <td className="who"><b>{m.name}</b> <Stars n={m.star} />{m.thrall && <span className="chip warn">thrall</span>}{away && <span className="chip gold">away</span>}</td>
       <td className="num">{m.level}<span className="note small"> · {m.xp}/{xpToNext(m) === Infinity ? '–' : xpToNext(m)}</span></td>
       <td className="num">{m.thrall ? '–' : power(s, m)}</td>
-      <td className="num">{m.hp}/{maxHp(m)}</td>
+      <td className="num">{m.hp}/{maxHp(m)}{m.wound ? <span className="chip warn" title="D-0451: every Medicine good was out when the squad came home: this HP carries until a week with Medicine in stock"> unhealed</span> : null}</td>
       <td className="num">{r1(m.morale)} <span className="note small">Lv {m.moraleLevel}</span></td>
       <td>{m.battle.map(b => <SkillChip key={b.skill} skill={b.skill} star={m.skills[b.skill]?.star} level={trainedLevel(m, b.skill)} />)}{m.weak.map(w => <span key={`weak:${w.base}`} className="skc" title={`${w.name}: a weak ability on ${w.base}, half power (D-0331)`}>{SKILL_ICON[w.base] ?? '•'} {w.name} <span className="note small">weak · {w.base} {Math.floor(skillLevel(m, w.base))}</span></span>)}</td>
       <td><div className="skrow">{bestWork(m).map(k => <SkillChip key={k} skill={k} star={m.skills[k as keyof typeof m.skills]?.star} level={trainedLevel(m, k as Parameters<typeof trainedLevel>[1])} />)}</div></td>

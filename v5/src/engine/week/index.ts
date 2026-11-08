@@ -11,8 +11,8 @@
 import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { consumeNeeds, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, newWeekRoster, payWages, pensOpen, trainCaptives, weeklyXp, xpBar } from '../roster';
-import { BASIC_NEEDS, NEED_BUILDING, type LeaveNeed } from '../data';
-import { MEDICINE_GOODS, RATION_GOOD, medicineOut } from '../stock';
+import { BASIC_NEEDS, GOODS, NEED_BUILDING, type LeaveNeed } from '../data';
+import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary } from '../stock';
 import { needFree } from '../events/read';
 import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
@@ -279,7 +279,7 @@ export function needNotes(s: GameState, need: string): string[] {
   return out;
 }
 
-export interface RationView { need: string; goods: string[]; stock: number; change: number; weeks: number | null }
+export interface RationView { need: string; goods: string[]; stock: number; change: number; weeks: number | null; low: boolean }
 /**
  * D-0451, D-0452: the five basic rations, the text UI's and the GUI's resource view: each basic need's consumed tab goods
  * (base's rationItems: its ration good before the building, the served goods after), their stock now, the expected change this
@@ -290,8 +290,36 @@ export function rationView(s: GameState, expected: WeekPreview | null = previewW
   return BASIC_NEEDS.map(need => {
     const goods = [...new Set(rationItems(s, need).flatMap(i => i.goods))].filter(isConsumed);
     const stock = goods.reduce((a, g) => a + (s.stock[g] ?? 0), 0), change = goods.reduce((a, g) => a + (net.get(g) ?? 0), 0);
-    return { need, goods, stock, change, weeks: change < -1e-9 ? Math.floor(stock / -change + 1e-9) : null };
+    const weeks = lastsWeeks(stock, change);
+    return { need, goods, stock, change, weeks, low: isLow(stock, weeks) };
   });
+}
+/** Whole weeks a stock lasts at a falling weekly change (null: not falling). */
+const lastsWeeks = (stock: number, change: number): number | null => (change < -1e-9 ? Math.floor(stock / -change + 1e-9) : null);
+/** D-0451, D-0452: out, or emptied within P.food.lowWeeks at this week's change (the GUI's red, the text UI's LOW). */
+const isLow = (stock: number, weeks: number | null): boolean => stock <= 1e-9 || (weeks != null && weeks <= P.food.lowWeeks);
+
+export interface GoodLine { good: string; tier: number; stock: number; made: number; used: number; net: number; after: number; weeks: number | null; low: boolean; madeAt: string }
+export interface StockGroupView { name: string; total: number; change: number; weeks: number | null; low: boolean; goods: GoodLine[] }
+/**
+ * D-0348, D-0451, D-0452: the stock as both UIs show it: every good in stock or in this week's forecast (previewWeek: made, used, net,
+ * after; quest rewards unknown; `expected` null: the stock alone), lowest tier first, where it is made and how many weeks it lasts,
+ * and the top bar's groups (stockSummary's) with their totals and expected change. The GUI's resource panel, the Stock screens and
+ * the text UI's header read it; `rationView` is its five-ration part.
+ */
+export function stockView(s: GameState, expected: WeekPreview | null = previewWeek(s)): { goods: GoodLine[]; groups: StockGroupView[] } {
+  const f = new Map((expected?.goods ?? []).map(g => [g.good, g]));
+  const goods = [...new Set([...Object.keys(s.stock), ...f.keys()])].filter(g => (s.stock[g] ?? 0) > 0.05 || f.has(g))
+    .sort((a, b) => (GOODS[a]?.tier ?? 9) - (GOODS[b]?.tier ?? 9) || a.localeCompare(b))
+    .map((good): GoodLine => {
+      const x = f.get(good), stock = s.stock[good] ?? 0, net = x?.net ?? 0, weeks = lastsWeeks(stock, net);
+      return { good, tier: GOODS[good]?.tier ?? 0, stock, made: x?.made ?? 0, used: x?.used ?? 0, net, after: x?.after ?? stock, weeks, low: (x?.used ?? 0) > 0 && isLow(stock, weeks), madeAt: madeAt(good) };
+    });
+  const groups = stockSummary(s).map((g): StockGroupView => {
+    const change = g.goods.reduce((a, x) => a + (f.get(x.name)?.net ?? 0), 0), weeks = lastsWeeks(g.total, change);
+    return { name: g.name, total: g.total, change, weeks, low: weeks != null && weeks <= P.food.lowWeeks, goods: goods.filter(x => stockGroupOf(x.good) === g.name) };
+  });
+  return { goods, groups };
 }
 
 /**

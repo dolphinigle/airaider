@@ -3,43 +3,12 @@
 
 import { useState } from 'react';
 import type { GameState } from '../../engine/types';
-import { BUILDINGS, GOODS } from '../../engine/data';
-import { previewWeek, relicSummary, relicSlotsOpen, type WeekPreview } from '../../engine/index';
-import { goodIcon, r1 } from '../look';
+import { previewWeek, relicSummary, relicSlotsOpen, stockView } from '../../engine/index';
+import { r1 } from '../look';
 import { Stars } from '../ui';
 import { ScreenHead } from './common';
-import { FitList, MaterialCard, RelicCard, Rest, relicWhere } from './parts';
+import { FitList, GoodsTable, MaterialCard, RelicCard, Rest, relicWhere } from './parts';
 import type { ScreenProps } from './props';
-
-/** Where a good is made, from the ledger (production buildings and yields), else quest drops and the Market. */
-const madeAt = (g: string): string =>
-  Object.values(BUILDINGS).filter(b => (['Gatherers', 'Workshops'].includes(b.category) && b.base.goods.includes(g)) || b.upgrades.some(u => u.kind === 'yield' && u.good === g)).map(b => b.name).join(', ') || 'drops, Market';
-
-function Goods({ s, expected }: { s: GameState; expected: WeekPreview }) {
-  const forecasts = new Map(expected.goods.map(g => [g.good, g]));
-  const goods = [...new Set([...Object.keys(s.stock), ...forecasts.keys()])].filter(g => (s.stock[g] ?? 0) > 0.05 || forecasts.has(g))
-    .sort((a, b) => (GOODS[a]?.tier ?? 9) - (GOODS[b]?.tier ?? 9) || a.localeCompare(b));
-  if (!goods.length) return <p className="note">No goods.</p>;
-  return (
-    <div className="scroll"><table className="tbl">
-      <thead><tr><th>Good</th><th className="num">Stock</th><th className="num">Made / wk</th><th className="num">Used / wk</th><th className="num">Net</th><th className="num">After</th><th>Made at</th></tr></thead>
-      <tbody>{goods.map(g => {
-        const f = forecasts.get(g), st = s.stock[g] ?? 0, net = f?.net ?? 0;
-        return (
-          <tr key={g} className={st < 0.05 && (f?.used ?? 0) > 0 ? 'warnrow' : ''}>
-            <td>{goodIcon(g)} {g} <span className="note small">T{GOODS[g]?.tier ?? '?'}</span></td>
-            <td className="num"><b>{r1(st)}</b></td>
-            <td className="num">{f?.made ? r1(f.made) : '–'}</td>
-            <td className="num">{f?.used ? r1(f.used) : '–'}</td>
-            <td className={`num ${net < 0 ? 'bad' : net > 0 ? 'good' : ''}`}>{net > 0 ? '+' : ''}{r1(net)}</td>
-            <td className="num">{r1(f?.after ?? st)}</td>
-            <td className="note">{madeAt(g)}</td>
-          </tr>
-        );
-      })}</tbody>
-    </table></div>
-  );
-}
 
 /** D-0426 item 5: each loose relic with every slot it fits (Place, or Swap one out); the placed ones below, where they sit. */
 function Relics({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
@@ -84,7 +53,7 @@ export function Stock({ s, cs, send }: ScreenProps) {
           <span className="chip">◆ Prestige held {expected.prestige.before} → <b>{expected.prestige.held}</b> ({expected.prestige.change > 0 ? '+' : ''}{r1(expected.prestige.change)}) · {expected.prestige.inUse} in use</span>
           <span className="chip">🪙 Gold {expected.gold.before} → <b>{expected.gold.after}</b> · wages −{expected.wages}</span>
         </div>
-        <Goods s={s} expected={expected} />
+        <GoodsTable goods={stockView(s, expected).goods} />
       </> : tab === 'Relics' ? <Relics s={s} cs={cs} send={send} /> : <Materials s={s} />}
       <Rest cs={cs} send={send} handled={['placeRelic']} />
     </section>

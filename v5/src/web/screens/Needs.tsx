@@ -62,11 +62,12 @@ function Access({ s, need, cs, send }: { s: GameState; need: string } & Pick<Scr
             {goods.map(g => {
               const c = findChoice(cs, 'access', x => x.unit === m.id && x.good === g), on = hasAccess(s, m.id, g); // D-0450: a floor-kept ration good reads on
               const locked = on ? accessLock(s, m.id, g) ?? undefined : undefined; // D-0450: the last good of a basic need stays on, greyed with why
-              return <td key={g}><input type="checkbox" checked={on} disabled={!c} title={locked} aria-label={`${g} for ${m.name}`} onChange={() => c && send(c)} /></td>;
+              return <td key={g} title={locked}><input type="checkbox" checked={on} disabled={!c} title={locked} aria-label={`${g} for ${m.name}`} onChange={() => c && send(c)} />{locked ? <span className="lock" aria-label={locked}> 🔒</span> : null}</td>;
             })}
           </tr>
         ))}</tbody>
       </table></div>
+      {units.some(m => goods.some(g => hasAccess(s, m.id, g) && accessLock(s, m.id, g))) && <p className="note small" data-testid="locknote">🔒 a merc's last good of a basic need cannot be switched off: Food, Drink, Hygiene, Clothing and Medicine always draw a ration (D-0450); Entertainment may be fully off.</p>}
     </div>
   );
 }
