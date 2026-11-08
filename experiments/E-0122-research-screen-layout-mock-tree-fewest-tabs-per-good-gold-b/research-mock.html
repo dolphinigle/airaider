@@ -1,0 +1,668 @@
+<title>airaider Research Mock</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&family=Spectral+SC:wght@600&display=swap">
+<style>
+/* Layout: the game's Research screen inside its dark top bar; three switchable layouts over one shared sample base (E-0122).
+   One deliberate light look, the game's own palette (v5/src/web/styles.css), plus a violet for Prestige so it never reads as gold. */
+:root {
+  --bg: #efe9dc; --panel: #fbfaf7; --ink: #23201b; --muted: #645d52; --line: #d8d2c6; --edge: #b9b1a2;
+  --brass: #8a6a1f; --brass-soft: #f1e6c8; --gold: #e8c25a; --ok: #2f7a4f; --ok-soft: #e1f0e6;
+  --warn: #a64f15; --warn-soft: #f6e3d6; --blood: #a3332b;
+  --pr: #4d3f8f; --pr-soft: #e9e5f6; --pr-bar: #8f7fe0;
+  --bar: #2a221a; --bar-ink: #f6eedc; --bar-muted: #cdbb92; --bar-btn: #4a3c2c; --bar-edge: #8d7650;
+  --mock: #1d2a33; --mock-ink: #e8f0f4; --mock-muted: #a9bcc8;
+  --display: "Spectral SC", Georgia, serif; --body: "Source Sans 3", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.4; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+button { font: inherit; color: inherit; }
+button:focus-visible { outline: 2px solid var(--pr); outline-offset: 2px; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); }
+.gut { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+/* mock controls: not part of the game */
+.mockbar { background: var(--mock); color: var(--mock-ink); padding-block: 8px; }
+.mockbar .in { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; max-width: 1600px; margin: 0 auto; }
+.mockbar .tag { font: 700 .7rem var(--body); letter-spacing: .09em; text-transform: uppercase; color: var(--mock-muted); }
+.vsw { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.vsw button, .mockbar .reset { border: 1px solid #50687a; background: #2a3b47; color: var(--mock-ink); border-radius: 6px; padding: 4px 10px; font: 600 .85rem var(--body); cursor: pointer; }
+.vsw button[aria-pressed="true"] { background: var(--mock-ink); color: var(--mock); border-color: var(--mock-ink); }
+.vdesc { flex: 1 1 320px; font-size: .85rem; color: var(--mock-muted); min-width: 0; }
+
+/* the game's top bar */
+.gamebar { background: linear-gradient(180deg, #3a2f23, var(--bar)); color: var(--bar-ink); border-bottom: 3px solid #b8892a; padding-block: 8px; }
+.gamebar .in { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; max-width: 1600px; margin: 0 auto; }
+.stat { display: grid; line-height: 1.15; }
+.stat span { font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: var(--bar-muted); }
+.stat b { font-family: var(--mono); font-size: 1.1rem; font-weight: 500; color: #fff; font-variant-numeric: tabular-nums; }
+.pmeter { display: grid; gap: 3px; min-width: 220px; flex: 0 1 300px; }
+.pmeter .lbl { display: flex; justify-content: space-between; gap: 8px; font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: var(--bar-muted); }
+.pmeter .big { font: 500 1.1rem var(--mono); color: #fff; }
+.pmeter .big small { font: 400 .78rem var(--body); color: var(--bar-ink); letter-spacing: 0; text-transform: none; }
+.ptrack { height: 9px; border-radius: 5px; background: #4a3c2c; border: 1px solid var(--bar-edge); overflow: hidden; display: flex; }
+.ptrack i { display: block; height: 100%; background: var(--pr-bar); }
+.goodsbar { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 3px 16px; padding-top: 5px; border-top: 1px solid #786047; font-size: .8rem; }
+.goodsbar span { color: var(--bar-ink); }
+.goodsbar b { color: #fff; font: 600 .82rem var(--mono); margin-left: 5px; }
+
+/* page */
+.stage { max-width: 1600px; margin: 0 auto; padding-block: 14px 48px; }
+.screen { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 12px; min-width: 0; box-shadow: 0 2px 0 var(--line); }
+.shead { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; justify-content: space-between; }
+.crumb { font-size: .85rem; color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .78rem; color: var(--muted); align-items: center; }
+.sw { display: inline-block; width: 14px; height: 10px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; border: 1.5px solid var(--edge); background: var(--panel); }
+.sw.b { background: var(--ok-soft); border-color: var(--ok); } .sw.o { border: 2px solid var(--brass); } .sw.s { border-color: var(--warn); }
+.sw.l { border-style: dashed; background: transparent; } .sw.x { background: var(--brass-soft); border-color: var(--brass); }
+
+/* buttons and cost chips (the game's) */
+.btn { font: 600 .9rem var(--body); padding: 6px 13px; border-radius: 7px; border: 1px solid var(--edge); background: var(--panel); color: var(--ink); cursor: pointer; box-shadow: 0 2px 0 var(--edge); }
+.btn:hover { border-color: var(--brass); }
+.btn:active { transform: translateY(2px); box-shadow: none; }
+.btn.go { background: linear-gradient(180deg, #f0cd6a, #c99a33); color: #2a1a05; border-color: #8a6a1f; box-shadow: 0 2px 0 #6e5216; }
+.btn.sm { font-size: .76rem; padding: 1px 9px; border-radius: 5px; line-height: 1.35; }
+.p { display: inline-block; font: 600 .74rem var(--mono); color: var(--pr); background: var(--pr-soft); border: 1px solid #b9b0e0; border-radius: 4px; padding: 0 4px; white-space: nowrap; }
+.nop { display: inline-block; font: 600 .66rem var(--body); letter-spacing: .04em; text-transform: uppercase; color: var(--brass); border: 1px solid var(--brass); border-radius: 4px; padding: 0 4px; white-space: nowrap; background: var(--panel); }
+.g { font-family: var(--body); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.chip { font: 500 .72rem var(--mono); padding: 0 6px; border-radius: 4px; border: 1px solid var(--line); background: var(--bg); white-space: nowrap; display: inline-block; }
+.chip.x { background: var(--brass-soft); border-color: var(--brass); color: #5e4813; cursor: pointer; }
+.why { color: var(--warn); font-weight: 600; }
+.lockw { color: var(--muted); }
+
+/* tree canvas (A and B) */
+.amain { display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: 12px; align-items: start; }
+@media (max-width: 960px) { .amain { grid-template-columns: minmax(0, 1fr); } }
+.cbox { position: relative; overflow: auto; height: min(74vh, 980px); min-height: 420px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); cursor: grab; overscroll-behavior: contain; }
+.cbox.drag { cursor: grabbing; user-select: none; }
+.ctool { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: .82rem; }
+.seg { display: inline-flex; border: 1px solid var(--edge); border-radius: 7px; overflow: hidden; }
+.seg button { font: 600 .8rem var(--body); padding: 4px 10px; border: 0; background: var(--panel); color: var(--ink); cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--edge); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.jump { font: 600 .78rem var(--body); padding: 2px 9px; border-radius: 14px; border: 1px solid var(--edge); background: var(--panel); cursor: pointer; }
+.jump:hover { border-color: var(--brass); background: var(--brass-soft); }
+.zin { position: relative; }
+.colhead { position: sticky; top: 0; z-index: 3; height: 26px; background: var(--bg); border-bottom: 1px solid var(--line); }
+.colhead span { position: absolute; top: 4px; font: 700 .68rem var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.canvas { position: relative; }
+.canvas svg { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
+.canvas path { fill: none; stroke-width: 1.6; }
+.e-on { stroke: var(--ok); } .e-open { stroke: var(--brass); } .e-off { stroke: var(--edge); stroke-dasharray: 4 4; }
+.e-spine { stroke-width: 3 !important; }
+.e-boost { stroke: var(--brass); stroke-dasharray: 2 3; stroke-width: 2 !important; }
+.band { position: absolute; border-radius: 8px; background: rgba(255,255,255,.35); border: 1px solid var(--line); }
+.nd { position: absolute; display: grid; align-content: start; gap: 1px; padding: 4px 8px; border-radius: 7px; border: 1.5px solid var(--edge); background: var(--panel); font-size: .74rem; line-height: 1.3; overflow: hidden; }
+.nd .r1 { display: flex; gap: 6px; align-items: baseline; min-width: 0; }
+.nd .r1 b { font-size: .84rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.nd .r1 .k { margin-left: auto; color: var(--muted); font-size: .68rem; white-space: nowrap; flex: none; }
+.nd .r2, .nd .r3 { display: flex; gap: 5px; align-items: center; min-width: 0; white-space: nowrap; overflow: hidden; }
+.nd .r3 .btn { margin-left: auto; flex: none; }
+.nd .sub { color: var(--muted); overflow: hidden; text-overflow: ellipsis; }
+.nd.st-bought { background: var(--ok-soft); border-color: var(--ok); }
+.nd.st-bought .r2 { color: var(--ok); font-weight: 600; }
+.nd.st-open { border: 2px solid var(--brass); box-shadow: 0 2px 0 var(--brass-soft); }
+.nd.st-short { border-color: var(--warn); }
+.nd.st-locked { border-style: dashed; background: transparent; color: var(--muted); }
+.nd.st-locked b { color: #4a4338; }
+.nd.root { background: var(--bar); color: var(--bar-ink); border-color: #b8892a; }
+.nd.root b { font-family: var(--display); font-size: 1rem; color: #fff; }
+.nd.root .sub { color: var(--bar-muted); }
+.nd.grp { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.nd.grp b { font-family: var(--display); font-size: .95rem; color: #fff; }
+.nd.grp .sub { color: #d8d0c0; }
+.nd.bld .r1 b { font-family: var(--display); font-size: .92rem; }
+.nd.bld.st-bought { background: #f4faf6; }
+.nd.boost { background: var(--brass-soft); border: 1.5px solid var(--brass); }
+.nd.boost .r1 b { color: #4f3c0e; }
+.pips { display: inline-flex; gap: 2px; align-items: center; flex: none; }
+.pips i { width: 7px; height: 7px; border-radius: 50%; background: var(--brass); display: block; }
+.pips i.n { background: transparent; border: 1.5px dashed var(--brass); }
+.pips em { font-style: normal; font: 600 .68rem var(--mono); color: var(--brass); margin-left: 2px; }
+.nd.stub { border-style: dashed; background: transparent; color: var(--muted); justify-content: center; }
+.flash { animation: flash 1.3s ease-out; }
+@keyframes flash { 0%, 40% { box-shadow: 0 0 0 4px var(--pr-bar); } 100% { box-shadow: 0 0 0 0 transparent; } }
+
+/* gold sinks dock (A) */
+.dock { border: 1px solid var(--line); border-radius: 8px; background: var(--bg); display: grid; grid-template-rows: auto minmax(0, 1fr); max-height: min(74vh, 980px); min-height: 0; }
+@media (max-width: 960px) { .dock { max-height: none; } }
+.dock header { padding: 10px 12px 8px; border-bottom: 1px solid var(--line); display: grid; gap: 3px; }
+.dock ol { list-style: none; margin: 0; padding: 4px 0; overflow: auto; }
+.sink { display: grid; grid-template-columns: minmax(0, 1fr) 88px; gap: 1px 8px; padding: 6px 12px; border-bottom: 1px solid var(--line); font-size: .8rem; }
+.sink .nm { background: none; border: 0; padding: 0; text-align: left; cursor: pointer; font-weight: 700; font-size: .86rem; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sink .nm:hover { text-decoration: underline; }
+.sink .nm small { font-weight: 400; color: var(--muted); }
+.sink .pb { font: 600 .78rem var(--mono); text-align: right; }
+.sink .ln { color: var(--muted); grid-column: 1; }
+.sink .btn { grid-column: 2; grid-row: 2 / span 2; align-self: center; justify-self: end; }
+.pbar { display: inline-block; height: 5px; border-radius: 3px; background: var(--brass); vertical-align: middle; margin-left: 4px; }
+
+/* tabs (B) */
+.tabs { display: flex; gap: 2px; border-bottom: 2px solid var(--line); }
+.tab { font: 600 .92rem var(--body); padding: 6px 16px; border: 1px solid transparent; border-bottom: 0; border-radius: 7px 7px 0 0; background: transparent; cursor: pointer; color: var(--muted); margin-bottom: -2px; }
+.tab[aria-selected="true"] { background: var(--panel); color: var(--ink); border-color: var(--line); border-bottom: 2px solid var(--panel); }
+.tab .badge { font: 600 .7rem var(--mono); background: var(--brass-soft); color: #5e4813; border: 1px solid var(--brass); border-radius: 9px; padding: 0 6px; margin-left: 5px; }
+.tblwrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; }
+table.bt { width: 100%; border-collapse: collapse; font-size: .86rem; min-width: 760px; }
+table.bt th { text-align: left; font: 700 .7rem var(--body); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); background: var(--bg); padding: 7px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+table.bt td { padding: 6px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+table.bt td.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.bt tr:hover td { background: #fffaf0; }
+table.bt .gname { font-weight: 700; }
+
+/* collapsible outline (C) */
+.ctrls { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+ul.ot, ul.ot ul { list-style: none; margin: 0; padding: 0; }
+ul.ot { max-width: 1040px; }
+ul.ot ul { margin-left: 13px; padding-left: 14px; border-left: 1.5px solid var(--edge); }
+ul.ot li { position: relative; }
+ul.ot ul > li::before { content: ""; position: absolute; left: -14px; top: 19px; width: 12px; border-top: 1.5px solid var(--edge); }
+ul.ot ul.bx { border-left-color: var(--brass); border-left-style: dashed; }
+ul.ot ul.bx > li::before { border-top-color: var(--brass); border-top-style: dashed; }
+.orow { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto auto; gap: 2px 10px; align-items: center; padding: 5px 8px 5px 2px; margin: 3px 0; border-radius: 7px; border: 1.5px solid var(--line); background: var(--panel); min-height: 38px; }
+.orow .car { width: 24px; height: 24px; border: 0; background: none; cursor: pointer; font-size: .9rem; color: var(--muted); border-radius: 5px; }
+.orow .car:hover { background: var(--brass-soft); color: var(--ink); }
+.orow .car[disabled] { cursor: default; visibility: hidden; }
+.orow .mn { min-width: 0; display: flex; flex-wrap: wrap; gap: 0 8px; align-items: baseline; }
+.orow .mn b { font-size: .92rem; }
+.orow .mn .sub { font-size: .78rem; color: var(--muted); }
+.orow .cs { font-size: .8rem; text-align: right; }
+.orow .ac { font-size: .8rem; text-align: right; min-width: 64px; }
+.orow.grp { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.orow.grp b { font-family: var(--display); font-size: 1rem; color: #fff; }
+.orow.grp .sub, .orow.grp .car { color: #d8d0c0; }
+.orow.grp .chip { background: #3a352c; border-color: #5d5649; color: #f1ead8; }
+.orow.bld b { font-family: var(--display); }
+.orow.st-bought { background: var(--ok-soft); border-color: var(--ok); }
+.orow.st-bought .ac { color: var(--ok); font-weight: 600; }
+.orow.st-open { border: 2px solid var(--brass); }
+.orow.st-short { border-color: var(--warn); }
+.orow.st-locked { border-style: dashed; background: transparent; color: var(--muted); }
+.orow.boost { background: var(--brass-soft); border-color: var(--brass); }
+.bxhead { font: 700 .7rem var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--brass); padding: 6px 0 0 2px; }
+@media (max-width: 640px) {
+  .orow { grid-template-columns: 24px minmax(0, 1fr) auto; }
+  .orow .cs { grid-column: 2; grid-row: 2; text-align: left; }
+  .orow .ac { grid-column: 3; grid-row: 1 / span 2; }
+  ul.ot ul { margin-left: 8px; padding-left: 10px; }
+  ul.ot ul > li::before { left: -10px; width: 8px; }
+}
+
+.toasts { position: fixed; right: calc(16px + env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 6px; z-index: 30; max-width: min(420px, calc(100vw - 32px)); }
+.toast { background: rgba(35, 32, 27, .94); color: #fff; padding: 7px 12px; border-radius: 7px; font-size: .86rem; box-shadow: 0 4px 14px rgba(0,0,0,.3); }
+.toast.bad { background: #8a2620; }
+@media (prefers-reduced-motion: reduce) { .flash { animation: none; outline: 3px solid var(--pr-bar); } }
+</style>
+
+<div class="mockbar gut">
+  <div class="in">
+    <span class="tag">Mock E-0122 · layout</span>
+    <span class="vsw" id="vsw">
+      <button type="button" id="v-A" data-v="A">A · No tabs, wide tree</button>
+      <button type="button" id="v-B" data-v="B">B · Two tabs</button>
+      <button type="button" id="v-C" data-v="C">C · No tabs, collapsible</button>
+    </span>
+    <button type="button" class="reset" id="reset">Reset sample</button>
+    <span class="vdesc" id="vdesc"></span>
+  </div>
+</div>
+<div class="gamebar gut"><div class="in" id="gamebar"></div></div>
+<main class="stage gut">
+  <section class="screen">
+    <div class="shead">
+      <h2>Research</h2>
+      <span class="crumb">Base › Research · every building and upgrade is bought here</span>
+    </div>
+    <div class="legend">
+      <span><i class="sw b"></i>bought</span><span><i class="sw o"></i>can buy</span><span><i class="sw s"></i>open, short of something</span>
+      <span><i class="sw l"></i>locked (reason shown)</span><span><i class="sw x"></i>output boost: endless, gold only</span>
+      <span><span class="p">◆3</span> Prestige (limited)</span><span><span class="g">150 g</span> gold, goods in WP</span>
+    </div>
+    <div id="view"></div>
+  </section>
+  <p class="muted" style="font-size:.8rem;margin-top:10px">Sample base at week 20. Real building names, trees and costs from the v5 engine (treeOf, nodeCost, params.ts). Boost numbers are placeholders for the balancer: +20% of the good's base output per copy, first copy 80 / 160 / 320 / 640 g by the good's tier, each next copy ×1.35. Payback counts the extra output at 10 g per WP of value.</p>
+</main>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script>
+const DATA = /*DATA*/{"sections":[{"name":"Morale","nodes":[{"id":"Dormitory","parents":[],"sub":"Merc rooms · start","start":true},{"id":"Mess Hall","parents":["Dormitory"],"sub":"Food · vegetables","start":false},{"id":"Tavern","parents":["Dormitory"],"sub":"Drink · water","start":false},{"id":"Bathhouse","parents":["Dormitory"],"sub":"Hygiene · hot bath (wood)","start":false},{"id":"Laundry","parents":["Dormitory"],"sub":"Clothing · linen","start":false},{"id":"Infirmary","parents":["Dormitory"],"sub":"Medicine · herbs · Patients","start":false},{"id":"Common Room","parents":["Dormitory"],"sub":"Entertainment · workers","start":false}]},{"name":"Captives","nodes":[{"id":"Captive Quarters","parents":[],"sub":"Thrall cells · T2","start":false},{"id":"Captives' Yard","parents":["Captive Quarters"],"sub":"Keep dread · water","start":false},{"id":"Torture Chamber","parents":["Captive Quarters"],"sub":"Discipline dread","start":false},{"id":"Training Pit","parents":["Captive Quarters"],"sub":"Thrall XP","start":false}]},{"name":"Production","nodes":[{"id":"Farm","parents":[],"sub":"Vegetables · T1","start":false},{"id":"Tailor","parents":["Farm"],"sub":"Linen from flax · T1","start":false},{"id":"Kitchen","parents":["Farm"],"sub":"Gruel from grain · T2","start":false},{"id":"Shrine","parents":["Kitchen"],"sub":"Holy essence · T4","start":false},{"id":"Pasture","parents":["Farm"],"sub":"Milk · T2","start":false},{"id":"Ritual Site","parents":["Pasture"],"sub":"Dark essence (beasts) · T4","start":false},{"id":"Alchemy Lab","parents":["Farm"],"sub":"Oil from flowers · T2","start":false},{"id":"Icehouse","parents":["Alchemy Lab"],"sub":"Frost essence (potion) · T4","start":false},{"id":"Pyre","parents":["Alchemy Lab"],"sub":"Fire essence (spirits) · T4","start":false},{"id":"Work Yard","parents":[],"sub":"Wood, water · start","start":true},{"id":"Hunter's Lodge","parents":["Work Yard"],"sub":"Herbs, meat, hides · T1","start":false},{"id":"Smithy","parents":["Work Yard"],"sub":"Forging · metal at T3","start":false},{"id":"Laboratory","parents":["Smithy"],"sub":"Lightning essence · T4","start":false},{"id":"Workshop","parents":["Work Yard"],"sub":"Woodenware, planks · T2","start":false},{"id":"Mine","parents":["Work Yard"],"sub":"Coal, stone, ore · T2","start":false}]},{"name":"Prestige","nodes":[{"id":"Library","parents":[],"sub":"Opens research · build first","start":true},{"id":"Garden","parents":["Library"],"sub":"Gardener","start":false},{"id":"Guild Hall","parents":["Library"],"sub":"Quests completed","start":false},{"id":"Museum","parents":["Library"],"sub":"Relics in use","start":false},{"id":"Armory","parents":["Library"],"sub":"Equipped relics","start":false},{"id":"Salon","parents":["Library"],"sub":"Courtiers","start":false},{"id":"Zoo","parents":["Library"],"sub":"Keeper","start":false},{"id":"Colosseum","parents":["Library"],"sub":"Thrall gladiators","start":false}]},{"name":"Quest","nodes":[{"id":"War Room","parents":[],"sub":"Quest board · start","start":true},{"id":"Market","parents":["War Room"],"sub":"Buy Unknowns, goods","start":false},{"id":"Inn","parents":[],"sub":"Recruits · T1","start":false},{"id":"Training Ground","parents":["Inn"],"sub":"Merc XP","start":false},{"id":"Contracts Office","parents":[],"sub":"Weekly offers · Broker","start":false}]}],"b":{"Dormitory":{"cat":"Morale","base":[],"bt":1,"jobs":[],"tree":[{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"room","label":"Room","kind":"room","tier":1,"parent":"b","max":16,"copyTiers":[1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4]},{"id":"relic","label":"Room relics (each room gets a relic slot)","kind":"relic","tier":2,"parent":"t2","max":1}]},"Mess Hall":{"cat":"Morale","base":["vegetables"],"bt":1,"jobs":[{"name":"Server","skill":"Cooking","max":1}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"toggle:Meat","label":"Meat","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["meat"]},{"id":"toggle:Fish","label":"Fish","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["fish"]},{"id":"toggle:Fruit","label":"Fruit","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["fruit"]},{"id":"toggle:Woodenware","label":"Woodenware","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["woodenware"]},{"id":"toggle:Meal","label":"Meal","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["meal"]},{"id":"toggle:Bread","label":"Bread","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["bread"]},{"id":"toggle:Cheese","label":"Cheese","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["cheese"]},{"id":"toggle:Sweets","label":"Sweets","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["sweets"]},{"id":"toggle:Feast","label":"Feast","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["feast"]},{"id":"toggle:Pottery","label":"Pottery","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["pottery"]}]},"Tavern":{"cat":"Morale","base":["water"],"bt":1,"jobs":[{"name":"Barkeep","skill":"Lore","max":1}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"toggle:Milk","label":"Milk","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["milk"]},{"id":"toggle:Juice","label":"Juice","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["juice"]},{"id":"toggle:Woodenware","label":"Woodenware","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["woodenware"]},{"id":"toggle:Beer","label":"Beer","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["beer"]},{"id":"toggle:Wine","label":"Wine","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["wine"]},{"id":"toggle:Tea","label":"Tea","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["tea"]},{"id":"toggle:Liqueur","label":"Liqueur","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["liqueur"]},{"id":"toggle:Glassware","label":"Glassware","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["glassware"]},{"id":"toggle:Iced drinks","label":"Iced drinks","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["frost essence"]}]},"Bathhouse":{"cat":"Morale","base":["wood"],"bt":1,"jobs":[{"name":"Attendant","skill":"Doctor","max":1}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"toggle:Soap","label":"Soap","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["soap"]},{"id":"toggle:Basic clothes","label":"Basic clothes","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["basic clothes"]},{"id":"toggle:Very hot bath","label":"Very hot bath","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["coal"]},{"id":"toggle:Barber (iron or steel tools)","label":"Barber (iron or steel tools)","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["iron tools","steel tools"]},{"id":"toggle:Cloaks","label":"Cloaks","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["cloak"]},{"id":"toggle:Herbal bath","label":"Herbal bath","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["herbs"]},{"id":"toggle:Steam room","label":"Steam room","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["fire essence"]},{"id":"toggle:Spa","label":"Spa","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["salt"]},{"id":"toggle:Hair dye","label":"Hair dye","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["dye"]}]},"Laundry":{"cat":"Morale","base":["linen"],"bt":1,"jobs":[{"name":"Launderer","skill":"Tailoring","max":1}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"toggle:Basic clothes","label":"Basic clothes","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["basic clothes"]},{"id":"toggle:Boots","label":"Boots","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["boots"]},{"id":"toggle:Washing","label":"Washing","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["water"]},{"id":"toggle:Belts and clasps","label":"Belts and clasps","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["belts and clasps"]},{"id":"toggle:Cloak","label":"Cloak","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["cloak"]},{"id":"toggle:Laundry soap","label":"Laundry soap","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["soap"]},{"id":"toggle:Fine clothes","label":"Fine clothes","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["fine clothes"]},{"id":"toggle:Jewelry","label":"Jewelry","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["jewelry"]},{"id":"toggle:Fine boots","label":"Fine boots","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["fine boots"]}]},"Infirmary":{"cat":"Morale","base":["herbs"],"bt":1,"jobs":[{"name":"Doctor","skill":"Doctor","max":1},{"name":"Patient","skill":null,"max":2}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot1","label":"Patient slot","kind":"slot","tier":1,"parent":"b","max":1,"copyTiers":[1]},{"id":"toggle:Bandages","label":"Bandages","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["bandages"]},{"id":"toggle:Salve","label":"Salve","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["salve"]},{"id":"toggle:Splints","label":"Splints","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["planks"]},{"id":"toggle:Potions","label":"Potions","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["potion"]},{"id":"toggle:Surgery","label":"Surgery","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["iron tools"]},{"id":"toggle:Spirits","label":"Spirits","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["spirits"]},{"id":"toggle:Medicines","label":"Medicines","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["medicines"]},{"id":"toggle:Holy essence","label":"Holy essence","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["holy essence"]},{"id":"toggle:Prosthetics","label":"Prosthetics","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["steel tools"]}]},"Common Room":{"cat":"Morale","base":[],"bt":1,"jobs":[{"name":"Entertainer","skill":"Artistry","max":4}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Entertainer slot","kind":"slot","tier":1,"parent":"b","max":3,"copyTiers":[1,2,3]},{"id":"special:Den","label":"Den","kind":"special","tier":2,"parent":"t2","max":1},{"id":"toggle:Games","label":"Games","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["games"]},{"id":"toggle:Brawling Cage","label":"Brawling Cage","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["bandages"]},{"id":"toggle:Theatre","label":"Theatre","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["fine clothes"]},{"id":"toggle:Magicians","label":"Magicians","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["lightning essence"]}]},"Captive Quarters":{"cat":"Captives","base":[],"bt":2,"jobs":[],"tree":[{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"room","label":"Cell","kind":"room","tier":1,"parent":"b","max":14,"copyTiers":[1,1,2,2,2,2,3,3,3,3,4,4,4,4]},{"id":"relic","label":"Cell relics (each cell gets a relic slot)","kind":"relic","tier":2,"parent":"t2","max":1}]},"Captives' Yard":{"cat":"Captives","base":["water"],"bt":2,"jobs":[],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"toggle:Gruel","label":"Gruel","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["gruel"]},{"id":"toggle:Basic clothes","label":"Basic clothes","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["basic clothes"]},{"id":"toggle:Herbs","label":"Herbs","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["herbs"]},{"id":"toggle:Linen","label":"Linen","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["linen"]},{"id":"toggle:Soap","label":"Soap","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["soap"]},{"id":"toggle:Bandages","label":"Bandages","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["bandages"]},{"id":"toggle:Bread","label":"Bread","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["bread"]},{"id":"toggle:Juice","label":"Juice","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["juice"]},{"id":"toggle:Boots","label":"Boots","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["boots"]},{"id":"toggle:Woodenware","label":"Woodenware","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["woodenware"]},{"id":"toggle:Yard bath","label":"Yard bath","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["wood"]},{"id":"toggle:Meal","label":"Meal","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["meal"]},{"id":"toggle:Cloak","label":"Cloak","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["cloak"]},{"id":"toggle:Cheese","label":"Cheese","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["cheese"]},{"id":"toggle:Potions","label":"Potions","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["potion"]},{"id":"toggle:Beer","label":"Beer","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["beer"]},{"id":"toggle:Games","label":"Games","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["games"]}]},"Torture Chamber":{"cat":"Captives","base":[],"bt":2,"jobs":[{"name":"Thrall master","skill":"Intimidation","max":4}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Thrall master slot","kind":"slot","tier":1,"parent":"b","max":3,"copyTiers":[1,2,3]},{"id":"toggle:Rope","label":"Rope","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["rope"]},{"id":"toggle:Meat","label":"Meat","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["meat"]},{"id":"toggle:Leather","label":"Leather","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["leather"]},{"id":"toggle:Iron tools","label":"Iron tools","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["iron tools"]},{"id":"toggle:Practice weapons","label":"Practice weapons","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["practice weapons"]},{"id":"toggle:Cages","label":"Cages","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["cages"]},{"id":"toggle:Dark essence","label":"Dark essence","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["dark essence"]},{"id":"toggle:Steel tools","label":"Steel tools","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["steel tools"]},{"id":"toggle:Beasts","label":"Beasts","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["beasts"]}]},"Training Pit":{"cat":"Quest and other","base":[],"bt":2,"jobs":[{"name":"Trainer","skill":"Intimidation","max":1},{"name":"Trainee","skill":null,"max":2}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot1","label":"Trainee slot","kind":"slot","tier":2,"parent":"t2","max":1,"copyTiers":[2]},{"id":"toggle:Ropes","label":"Ropes","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["rope"]},{"id":"toggle:Cage Fights","label":"Cage Fights","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["cages"]},{"id":"toggle:Beast Bouts","label":"Beast Bouts","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["beasts"]}]},"Farm":{"cat":"Gatherers","base":["vegetables"],"bt":1,"jobs":[{"name":"Farmer","skill":"Nature","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Farmer slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]},{"id":"yield:flax","label":"flax","kind":"yield","tier":1,"parent":"b","max":1,"good":"flax"},{"id":"yield:grain","label":"grain","kind":"yield","tier":2,"parent":"t2","max":1,"good":"grain"},{"id":"yield:fruit","label":"fruit","kind":"yield","tier":2,"parent":"t2","max":1,"good":"fruit"},{"id":"yield:flowers","label":"flowers","kind":"yield","tier":2,"parent":"t2","max":1,"good":"flowers"},{"id":"toggle:Watering","label":"Watering","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["water"]},{"id":"toggle:Fertilizing","label":"Fertilizing","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["fertilizer"]},{"id":"toggle:Rich Soil","label":"Rich Soil","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["strong fertilizer"]}]},"Tailor":{"cat":"Workshops","base":["linen"],"bt":1,"jobs":[{"name":"Tailor","skill":"Tailoring","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Tailor slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]},{"id":"yield:leather","label":"leather","kind":"yield","tier":2,"parent":"t2","max":1,"good":"leather"},{"id":"yield:basic clothes","label":"basic clothes","kind":"yield","tier":2,"parent":"t2","max":1,"good":"basic clothes"},{"id":"yield:boots","label":"boots","kind":"yield","tier":2,"parent":"t2","max":1,"good":"boots"},{"id":"yield:bandages","label":"bandages","kind":"yield","tier":2,"parent":"t2","max":1,"good":"bandages"},{"id":"yield:cloak","label":"cloak","kind":"yield","tier":3,"parent":"t3","max":1,"good":"cloak"},{"id":"yield:belts and clasps","label":"belts and clasps","kind":"yield","tier":3,"parent":"t3","max":1,"good":"belts and clasps"},{"id":"yield:fine clothes","label":"fine clothes","kind":"yield","tier":4,"parent":"t4","max":1,"good":"fine clothes"},{"id":"yield:fine boots","label":"fine boots","kind":"yield","tier":4,"parent":"t4","max":1,"good":"fine boots"},{"id":"toggle:Patterns","label":"Patterns","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["parchment"]},{"id":"toggle:Fulling","label":"Fulling","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["soap"]},{"id":"toggle:Steel Needles","label":"Steel Needles","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["steel tools"]}]},"Kitchen":{"cat":"Workshops","base":["gruel"],"bt":2,"jobs":[{"name":"Cook","skill":"Cooking","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Cook slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]},{"id":"yield:juice","label":"juice","kind":"yield","tier":2,"parent":"t2","max":1,"good":"juice"},{"id":"yield:bread","label":"bread","kind":"yield","tier":3,"parent":"t3","max":1,"good":"bread"},{"id":"yield:cheese","label":"cheese","kind":"yield","tier":3,"parent":"t3","max":1,"good":"cheese"},{"id":"yield:meal","label":"meal","kind":"yield","tier":3,"parent":"t3","max":1,"good":"meal"},{"id":"yield:tea","label":"tea","kind":"yield","tier":3,"parent":"t3","max":1,"good":"tea"},{"id":"yield:beer","label":"beer","kind":"yield","tier":3,"parent":"t3","max":1,"good":"beer"},{"id":"yield:wine","label":"wine","kind":"yield","tier":3,"parent":"t3","max":1,"good":"wine"},{"id":"yield:feast","label":"feast","kind":"yield","tier":4,"parent":"t4","max":1,"good":"feast"},{"id":"yield:sweets","label":"sweets","kind":"yield","tier":4,"parent":"t4","max":1,"good":"sweets"},{"id":"toggle:Firewood","label":"Firewood","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["wood"]},{"id":"toggle:Iron Pots","label":"Iron Pots","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["iron tools"]},{"id":"toggle:Ice Cellar","label":"Ice Cellar","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["frost essence"]}]},"Shrine":{"cat":"Workshops","base":["holy essence"],"bt":4,"jobs":[{"name":"Priest","skill":"Holy Magic","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Priest slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]}]},"Pasture":{"cat":"Gatherers","base":["milk"],"bt":2,"jobs":[{"name":"Herder","skill":"Animal Handling","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Herder slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]},{"id":"yield:meat","label":"meat","kind":"yield","tier":2,"parent":"t2","max":1,"good":"meat"},{"id":"yield:hides","label":"hides","kind":"yield","tier":2,"parent":"t2","max":1,"good":"hides"},{"id":"yield:wool","label":"wool","kind":"yield","tier":3,"parent":"t3","max":1,"good":"wool"},{"id":"yield:honey","label":"honey","kind":"yield","tier":3,"parent":"t3","max":1,"good":"honey"},{"id":"yield:fertilizer","label":"fertilizer","kind":"yield","tier":3,"parent":"t3","max":1,"good":"fertilizer"},{"id":"yield:beasts","label":"beasts","kind":"yield","tier":4,"parent":"t4","max":1,"good":"beasts"},{"id":"toggle:Animal Treats","label":"Animal Treats","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["gruel"]},{"id":"toggle:Salt Lick","label":"Salt Lick","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["salt"]},{"id":"toggle:Blessed Herd","label":"Blessed Herd","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["holy essence"]}]},"Ritual Site":{"cat":"Workshops","base":["dark essence"],"bt":4,"jobs":[{"name":"Occultist","skill":"Dark Magic","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Occultist slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]}]},"Alchemy Lab":{"cat":"Workshops","base":["oil"],"bt":2,"jobs":[{"name":"Alchemist","skill":"Alchemy","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Alchemist slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]},{"id":"yield:soap","label":"soap","kind":"yield","tier":2,"parent":"t2","max":1,"good":"soap"},{"id":"yield:salve","label":"salve","kind":"yield","tier":2,"parent":"t2","max":1,"good":"salve"},{"id":"yield:spirits","label":"spirits","kind":"yield","tier":3,"parent":"t3","max":1,"good":"spirits"},{"id":"yield:potion","label":"potion","kind":"yield","tier":3,"parent":"t3","max":1,"good":"potion"},{"id":"yield:dye","label":"dye","kind":"yield","tier":4,"parent":"t4","max":1,"good":"dye"},{"id":"yield:ink","label":"ink","kind":"yield","tier":4,"parent":"t4","max":1,"good":"ink"},{"id":"yield:medicines","label":"medicines","kind":"yield","tier":4,"parent":"t4","max":1,"good":"medicines"},{"id":"yield:liqueur","label":"liqueur","kind":"yield","tier":4,"parent":"t4","max":1,"good":"liqueur"},{"id":"toggle:Clean Water","label":"Clean Water","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["water"]},{"id":"toggle:Coal Burner","label":"Coal Burner","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["coal"]},{"id":"toggle:Glassware","label":"Glassware","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["glassware"]}]},"Icehouse":{"cat":"Workshops","base":["frost essence"],"bt":4,"jobs":[{"name":"Frostbinder","skill":"Frost Magic","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Frostbinder slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]}]},"Pyre":{"cat":"Workshops","base":["fire essence"],"bt":4,"jobs":[{"name":"Pyromancer","skill":"Fire Magic","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Pyromancer slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]}]},"Work Yard":{"cat":"Gatherers","base":["wood"],"bt":1,"jobs":[{"name":"Laborer","skill":"Athletics","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Laborer slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]},{"id":"yield:water","label":"water","kind":"yield","tier":1,"parent":"b","max":1,"good":"water"},{"id":"yield:sand","label":"sand","kind":"yield","tier":3,"parent":"t3","max":1,"good":"sand"},{"id":"toggle:Work Boots","label":"Work Boots","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["boots"]},{"id":"toggle:Iron Tools","label":"Iron Tools","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["iron tools"]},{"id":"toggle:Hobnailed Boots","label":"Hobnailed Boots","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["fine boots"]}]},"Hunter's Lodge":{"cat":"Gatherers","base":["herbs"],"bt":1,"jobs":[{"name":"Hunter","skill":"Survival","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Hunter slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]},{"id":"yield:meat","label":"meat","kind":"yield","tier":2,"parent":"t2","max":1,"good":"meat"},{"id":"yield:hides","label":"hides","kind":"yield","tier":2,"parent":"t2","max":1,"good":"hides"},{"id":"yield:fish","label":"fish","kind":"yield","tier":2,"parent":"t2","max":1,"good":"fish"},{"id":"toggle:Snares","label":"Snares","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["rope"]},{"id":"toggle:Gear Belts","label":"Gear Belts","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["belts and clasps"]},{"id":"toggle:Cage Traps","label":"Cage Traps","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["cages"]}]},"Smithy":{"cat":"Workshops","base":[],"bt":3,"jobs":[{"name":"Smith","skill":"Smithing","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Smith slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]},{"id":"yield:iron","label":"iron","kind":"yield","tier":3,"parent":"t3","max":1,"good":"iron"},{"id":"yield:steel","label":"steel","kind":"yield","tier":3,"parent":"t3","max":1,"good":"steel"},{"id":"yield:iron tools","label":"iron tools","kind":"yield","tier":3,"parent":"t3","max":1,"good":"iron tools"},{"id":"yield:steel tools","label":"steel tools","kind":"yield","tier":3,"parent":"t3","max":1,"good":"steel tools"},{"id":"yield:glassware","label":"glassware","kind":"yield","tier":3,"parent":"t3","max":1,"good":"glassware"},{"id":"yield:cages","label":"cages","kind":"yield","tier":3,"parent":"t3","max":1,"good":"cages"},{"id":"yield:jewelry","label":"jewelry","kind":"yield","tier":4,"parent":"t4","max":1,"good":"jewelry"},{"id":"toggle:Coal Fire","label":"Coal Fire","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["coal"]},{"id":"toggle:Whetstones","label":"Whetstones","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["stone"]},{"id":"toggle:Fire Forge","label":"Fire Forge","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["fire essence"]}]},"Laboratory":{"cat":"Workshops","base":["lightning essence"],"bt":4,"jobs":[{"name":"Artificer","skill":"Lightning Magic","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Artificer slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]},{"id":"yield:strong fertilizer","label":"strong fertilizer","kind":"yield","tier":4,"parent":"t4","max":1,"good":"strong fertilizer"}]},"Workshop":{"cat":"Workshops","base":["woodenware"],"bt":2,"jobs":[{"name":"Carpenter","skill":"Crafting","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Carpenter slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]},{"id":"yield:rope","label":"rope","kind":"yield","tier":2,"parent":"t2","max":1,"good":"rope"},{"id":"yield:planks","label":"planks","kind":"yield","tier":2,"parent":"t2","max":1,"good":"planks"},{"id":"yield:games","label":"games","kind":"yield","tier":2,"parent":"t2","max":1,"good":"games"},{"id":"yield:parchment","label":"parchment","kind":"yield","tier":2,"parent":"t2","max":1,"good":"parchment"},{"id":"yield:practice weapons","label":"practice weapons","kind":"yield","tier":3,"parent":"t3","max":1,"good":"practice weapons"},{"id":"yield:clay","label":"clay","kind":"yield","tier":3,"parent":"t3","max":1,"good":"clay"},{"id":"yield:pottery","label":"pottery","kind":"yield","tier":3,"parent":"t3","max":1,"good":"pottery"},{"id":"yield:salt","label":"salt","kind":"yield","tier":4,"parent":"t4","max":1,"good":"salt"},{"id":"toggle:Blueprints","label":"Blueprints","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["parchment"]},{"id":"toggle:Iron Tools","label":"Iron Tools","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["iron tools"]},{"id":"toggle:Steel Tools","label":"Steel Tools","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["steel tools"]}]},"Mine":{"cat":"Gatherers","base":["coal"],"bt":2,"jobs":[{"name":"Miner","skill":"Mining","max":null}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Miner slot","kind":"slot","tier":1,"parent":"b","max":null,"copyTiers":[1]},{"id":"yield:stone","label":"stone","kind":"yield","tier":2,"parent":"t2","max":1,"good":"stone"},{"id":"yield:iron ore","label":"iron ore","kind":"yield","tier":3,"parent":"t3","max":1,"good":"iron ore"},{"id":"yield:gems","label":"gems","kind":"yield","tier":4,"parent":"t4","max":1,"good":"gems"},{"id":"toggle:Lamps","label":"Lamps","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["oil"]},{"id":"toggle:Iron Tools","label":"Iron Tools","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["iron tools"]},{"id":"toggle:Steel Tools","label":"Steel Tools","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["steel tools"]}]},"Library":{"cat":"Prestige","base":[],"bt":1,"jobs":[{"name":"Scribe","skill":"Lore","max":2}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Scribe slot","kind":"slot","tier":3,"parent":"t3","max":1,"copyTiers":[3]},{"id":"toggle:Lamplight","label":"Lamplight","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["oil"]},{"id":"toggle:Copying","label":"Copying","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["parchment"]},{"id":"toggle:Annals","label":"Annals","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["ink"]}]},"Garden":{"cat":"Prestige","base":[],"bt":1,"jobs":[{"name":"Gardener","skill":"Nature","max":1}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"toggle:Running Water","label":"Running Water","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["water"]},{"id":"toggle:Fertilizing","label":"Fertilizing","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["fertilizer"]},{"id":"toggle:Rich Soil","label":"Rich Soil","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["strong fertilizer"]}]},"Guild Hall":{"cat":"Prestige","base":[],"bt":1,"jobs":[{"name":"Steward","skill":"Leadership","max":1}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"toggle:Carpets","label":"Carpets","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["linen"]},{"id":"toggle:Guest Ale","label":"Guest Ale","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["beer"]},{"id":"toggle:Sweetmeats","label":"Sweetmeats","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["sweets"]}]},"Museum":{"cat":"Prestige","base":[],"bt":1,"jobs":[{"name":"Curator","skill":"Lore","max":1}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"toggle:Draping","label":"Draping","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["linen"]},{"id":"toggle:Preserving","label":"Preserving","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["spirits"]},{"id":"toggle:Vitrines","label":"Vitrines","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["glassware"]}]},"Armory":{"cat":"Prestige","base":[],"bt":1,"jobs":[{"name":"Quartermaster","skill":"Smithing","max":1}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"toggle:Oiling","label":"Oiling","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["oil"]},{"id":"toggle:Scouring","label":"Scouring","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["soap"]},{"id":"toggle:Refitting","label":"Refitting","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["belts and clasps"]}]},"Salon":{"cat":"Prestige","base":[],"bt":1,"jobs":[{"name":"Courtier","skill":"Roguery","max":2}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Courtier slot","kind":"slot","tier":3,"parent":"t3","max":1,"copyTiers":[3]},{"id":"toggle:Gaming Tables","label":"Gaming Tables","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["games"]},{"id":"toggle:Wine Service","label":"Wine Service","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["wine"]},{"id":"toggle:Banquet","label":"Banquet","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["feast"]}]},"Zoo":{"cat":"Prestige","base":[],"bt":1,"jobs":[{"name":"Keeper","skill":"Animal Handling","max":1}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"toggle:Grazing","label":"Grazing","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["vegetables"]},{"id":"toggle:Feeding","label":"Feeding","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["meat"]},{"id":"toggle:New Stock","label":"New Stock","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["beasts"]}]},"Colosseum":{"cat":"Prestige","base":[],"bt":2,"jobs":[{"name":"Gladiator","skill":"Athletics","max":3}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Gladiator slot","kind":"slot","tier":2,"parent":"t2","max":2,"copyTiers":[2,3]},{"id":"toggle:Cutmen","label":"Cutmen","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["bandages"]},{"id":"toggle:Armed Bouts","label":"Armed Bouts","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["practice weapons"]},{"id":"toggle:Beast Fights","label":"Beast Fights","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["beasts"]}]},"War Room":{"cat":"Quest and other","base":[],"bt":1,"jobs":[],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"special:Reward targeting (pick gold, relic, captive or material)","label":"Reward targeting (pick gold, relic, captive or material)","kind":"special","tier":2,"parent":"t2","max":1}]},"Market":{"cat":"Quest and other","base":[],"bt":1,"jobs":[{"name":"Trader","skill":"Negotiation","max":1}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"toggle:Awnings","label":"Awnings","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["linen"]},{"id":"toggle:Scales","label":"Scales","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["iron tools"]},{"id":"toggle:Display Cases","label":"Display Cases","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["glassware"]}]},"Inn":{"cat":"Quest and other","base":[],"bt":1,"jobs":[{"name":"Recruiter","skill":"Leadership","max":1}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"toggle:Hearth","label":"Hearth","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["wood"]},{"id":"toggle:Guest Ale","label":"Guest Ale","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["beer"]},{"id":"toggle:Fine Rooms","label":"Fine Rooms","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["feast"]}]},"Training Ground":{"cat":"Quest and other","base":[],"bt":2,"jobs":[{"name":"Trainer","skill":"Leadership","max":3}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Trainer slot","kind":"slot","tier":2,"parent":"t2","max":2,"copyTiers":[2,3]},{"id":"special:Student place 2","label":"Student place 2","kind":"special","tier":2,"parent":"t2","max":1},{"id":"toggle:Manuals","label":"Manuals","kind":"toggle","tier":2,"parent":"t2","max":1,"uses":["parchment"]},{"id":"toggle:Armed Drills","label":"Armed Drills","kind":"toggle","tier":3,"parent":"t3","max":1,"uses":["practice weapons"]},{"id":"toggle:Steel Drills","label":"Steel Drills","kind":"toggle","tier":4,"parent":"t4","max":1,"uses":["steel tools"]}]},"Contracts Office":{"cat":"Quest and other","base":[],"bt":2,"jobs":[{"name":"Broker","skill":"Negotiation","max":2}],"tree":[{"id":"eff","label":"Effectiveness","kind":"eff","tier":1,"parent":"b","max":1},{"id":"t2","label":"Tier 2","kind":"tier","tier":2,"parent":"b","max":1},{"id":"t3","label":"Tier 3","kind":"tier","tier":3,"parent":"t2","max":1},{"id":"t4","label":"Tier 4","kind":"tier","tier":4,"parent":"t3","max":1},{"id":"slot0","label":"Broker slot","kind":"slot","tier":3,"parent":"t3","max":1,"copyTiers":[3]},{"id":"special:Fourth offer","label":"Fourth offer","kind":"special","tier":2,"parent":"t2","max":1},{"id":"special:Fifth offer","label":"Fifth offer","kind":"special","tier":3,"parent":"t3","max":1}]}},"goods":{"vegetables":{"tier":1,"wp":1,"raw":["Farm"]},"water":{"tier":1,"wp":1,"raw":["Work Yard"]},"wood":{"tier":1,"wp":1,"raw":["Work Yard"]},"linen":{"tier":1,"wp":1.5,"raw":[]},"herbs":{"tier":1,"wp":1,"raw":["Hunter's Lodge"]},"flax":{"tier":1,"wp":1,"raw":["Farm"]},"grain":{"tier":2,"wp":2,"raw":["Farm"]},"fruit":{"tier":2,"wp":2,"raw":["Farm"]},"flowers":{"tier":2,"wp":2,"raw":["Farm"]},"leather":{"tier":2,"wp":2.5,"raw":[]},"basic clothes":{"tier":2,"wp":2,"raw":[]},"boots":{"tier":2,"wp":5,"raw":[]},"bandages":{"tier":2,"wp":2,"raw":[]},"cloak":{"tier":3,"wp":4.5,"raw":[]},"belts and clasps":{"tier":3,"wp":10.5,"raw":[]},"fine clothes":{"tier":4,"wp":23,"raw":[]},"fine boots":{"tier":4,"wp":24,"raw":[]},"juice":{"tier":2,"wp":2.5,"raw":[]},"bread":{"tier":3,"wp":4,"raw":[]},"cheese":{"tier":3,"wp":4,"raw":[]},"meal":{"tier":3,"wp":5.5,"raw":[]},"tea":{"tier":3,"wp":4,"raw":[]},"beer":{"tier":3,"wp":7,"raw":[]},"wine":{"tier":3,"wp":7,"raw":[]},"feast":{"tier":4,"wp":14,"raw":[]},"sweets":{"tier":4,"wp":23,"raw":[]},"gruel":{"tier":2,"wp":3.5,"raw":[]},"holy essence":{"tier":4,"wp":26,"raw":[]},"meat":{"tier":2,"wp":2,"raw":["Hunter's Lodge"]},"hides":{"tier":2,"wp":2,"raw":["Hunter's Lodge"]},"wool":{"tier":3,"wp":4,"raw":[]},"honey":{"tier":3,"wp":4,"raw":[]},"fertilizer":{"tier":3,"wp":4,"raw":["Pasture"]},"beasts":{"tier":4,"wp":10.5,"raw":[]},"milk":{"tier":2,"wp":2,"raw":[]},"dark essence":{"tier":4,"wp":19,"raw":[]},"soap":{"tier":2,"wp":5,"raw":[]},"salve":{"tier":2,"wp":4,"raw":[]},"spirits":{"tier":3,"wp":7.5,"raw":[]},"potion":{"tier":3,"wp":15.5,"raw":[]},"dye":{"tier":4,"wp":10.5,"raw":[]},"ink":{"tier":4,"wp":8,"raw":[]},"medicines":{"tier":4,"wp":14,"raw":[]},"liqueur":{"tier":4,"wp":14.5,"raw":[]},"oil":{"tier":2,"wp":2.5,"raw":[]},"frost essence":{"tier":4,"wp":17,"raw":[]},"fire essence":{"tier":4,"wp":10,"raw":[]},"sand":{"tier":3,"wp":4,"raw":["Work Yard"]},"fish":{"tier":2,"wp":2,"raw":["Hunter's Lodge"]},"iron":{"tier":3,"wp":5.5,"raw":[]},"steel":{"tier":3,"wp":8,"raw":[]},"iron tools":{"tier":3,"wp":8,"raw":[]},"steel tools":{"tier":3,"wp":10.5,"raw":[]},"glassware":{"tier":3,"wp":6.5,"raw":[]},"cages":{"tier":3,"wp":8,"raw":[]},"jewelry":{"tier":4,"wp":19,"raw":[]},"strong fertilizer":{"tier":4,"wp":17,"raw":[]},"lightning essence":{"tier":4,"wp":12.5,"raw":[]},"rope":{"tier":2,"wp":2,"raw":[]},"planks":{"tier":2,"wp":2,"raw":[]},"games":{"tier":2,"wp":2.5,"raw":[]},"parchment":{"tier":2,"wp":2.5,"raw":[]},"practice weapons":{"tier":3,"wp":4.5,"raw":[]},"clay":{"tier":3,"wp":4,"raw":[]},"pottery":{"tier":3,"wp":4.5,"raw":[]},"salt":{"tier":4,"wp":8,"raw":[]},"woodenware":{"tier":2,"wp":2,"raw":[]},"stone":{"tier":2,"wp":2,"raw":["Mine"]},"iron ore":{"tier":3,"wp":4,"raw":["Mine"]},"gems":{"tier":4,"wp":8,"raw":["Mine"]},"coal":{"tier":2,"wp":2,"raw":["Mine"]}},"params":{"cost":{"build":[[2,25],[3,120],[12,400],[36,1200]],"tierStep":[[0,0],[3,150],[15,500],[48,1600]],"other":[[1,15],[1.5,60],[6,200],[18,600]],"slot":[[1,10],[1,40],[4,120],[9,300]]},"mats":[["wood"],["wood"],["planks","stone"],["iron","clay"]],"slotStep":0.5,"roomStep":0.25,"seed":3,"pr":{"tierStep":[0,3,6,10],"other":[1,2,4,6],"slotBase":1,"relic":3,"research":{"moraleBase":4,"moraleStep":3,"prestigeBase":5,"prestigeStep":5,"otherBase":2,"otherPerDepth":2,"otherPerBought":1}},"wpToGold":10,"tierMod":0.15,"eff1Mod":0.05,"toggleMod":0.08}}/*END*/;
+const P = DATA.params, G = DATA.goods, B = DATA.b;
+const BOOST = { pct: 0.2, base: [80, 160, 320, 640], growth: 1.35 };
+const SEC = {}, RN = {};
+DATA.sections.forEach(s => s.nodes.forEach(n => { SEC[n.id] = s.name; RN[n.id] = n; }));
+const GROUPS = [
+  { name: 'Prestige', sub: 'the Library opens research' }, { name: 'Gatherers', sub: 'raw goods' },
+  { name: 'Workshops', sub: 'goods from goods' }, { name: 'Morale', sub: 'the six needs' },
+  { name: 'Captives', sub: 'pens and dreads' }, { name: 'Quest', sub: 'quests, recruits, the Market' },
+  { name: 'Housing', sub: 'rooms and cells' },
+];
+const groupOf = n => (n === 'Dormitory' || n === 'Captive Quarters') ? 'Housing' : (B[n].cat.startsWith('Quest') ? 'Quest' : B[n].cat);
+const ORDER = DATA.sections.flatMap(s => s.nodes.map(n => n.id)).filter(n => B[n]);
+const inGroupParent = n => RN[n].parents.find(p => B[p] && groupOf(p) === groupOf(n)) || null;
+const groupRoots = g => ORDER.filter(n => groupOf(n) === g && !inGroupParent(n));
+const groupKids = n => ORDER.filter(x => inGroupParent(x) === n);
+const KIND_ORDER = { tier: 0, eff: 1, slot: 2, room: 3, yield: 4, toggle: 5, special: 6, relic: 7 };
+const isProd = n => B[n].cat === 'Gatherers' || B[n].cat === 'Workshops';
+
+// ------------------------------------------------------------------ the sample base (week 20)
+function sample() {
+  return {
+    week: 20, gold: 900, held: 40, inUse: 28, relic: false,
+    stock: { wood: 64, water: 30, vegetables: 42, herbs: 12, flax: 8, grain: 10, linen: 9, gruel: 14, planks: 22, woodenware: 6, stone: 4 },
+    research: ['Dormitory', 'Work Yard', 'War Room', 'Library', 'Farm', 'Inn', 'Mess Hall', 'Tavern', "Hunter's Lodge", 'Tailor', 'Kitchen', 'Workshop', 'Laundry'],
+    built: { Dormitory: 2, 'Work Yard': 2, 'War Room': 1, Library: 1, Farm: 2, Inn: 1, 'Mess Hall': 1, Tavern: 1, "Hunter's Lodge": 1, Tailor: 1, Kitchen: 1, Workshop: 1 },
+    bought: {
+      Dormitory: { room: 4 }, 'Work Yard': { eff: 1, slot0: 2, 'yield:water': 1 }, 'War Room': { eff: 1 }, Library: { eff: 1 },
+      Farm: { eff: 1, slot0: 2, 'yield:flax': 1, 'yield:grain': 1, 'toggle:Watering': 1 }, 'Mess Hall': { eff: 1 },
+      "Hunter's Lodge": { slot0: 1 }, Tailor: { eff: 1 }, Workshop: { 'yield:planks': 1 },
+    },
+    boosts: { 'Work Yard': { wood: 4, water: 1 }, Farm: { vegetables: 3, grain: 1 }, "Hunter's Lodge": { herbs: 2 }, Kitchen: { gruel: 1 }, Workshop: { planks: 2 } },
+    out: { 'Work Yard': { wood: 14, water: 8 }, Farm: { vegetables: 12, flax: 4, grain: 5 }, "Hunter's Lodge": { herbs: 6 }, Tailor: { linen: 3 }, Kitchen: { gruel: 4 }, Workshop: { woodenware: 2, planks: 4 } },
+  };
+}
+let S = sample();
+let V = 'A', tabB = 'tree', zoom = 1, sortB = 'payback';
+let openC = new Set(['g:Gatherers']);
+
+// ------------------------------------------------------------------ rules (ported from v5/src/engine/base/tree.ts)
+const r1 = x => Math.round(x * 10) / 10;
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+const free = () => S.held - S.inUse;
+const tierOf = b => S.built[b] || 0;
+const researched = b => S.research.includes(b);
+const copies = (b, id) => ((S.bought[b] || {})[id]) || 0;
+const priced = (row, tier, mult = 1, prestige = 0) => ({ prestige, gold: Math.round(row[1] * mult), wp: row[0] * mult, mats: P.mats[tier - 1], seed: null });
+const copyTier = (n, c) => n.copyTiers ? (n.copyTiers[Math.min(c, n.copyTiers.length - 1)] ?? n.tier) : n.tier;
+function nodeCost(b, n, c) {
+  if (n.kind === 'tier') return priced(P.cost.tierStep[n.tier - 1], n.tier, 1, P.pr.tierStep[n.tier - 1]);
+  if (n.kind === 'slot' || n.kind === 'room') {
+    const t = Math.max(copyTier(n, c), B[b].bt), step = n.kind === 'slot' ? P.slotStep : P.roomStep;
+    return priced(P.cost.slot[t - 1], t, 1 + step * c, P.pr.slotBase + c);
+  }
+  const cost = priced(P.cost.other[n.tier - 1], n.tier, 1, P.pr.other[n.tier - 1]);
+  if (n.good && (G[n.good]?.raw || []).includes(b)) cost.seed = { good: n.good, units: P.seed };
+  return cost;
+}
+const buildCost = b => priced(P.cost.build[B[b].bt - 1], B[b].bt);
+const relicCost = () => priced(P.cost.other[1], 2, 1, P.pr.relic);
+function researchDepth(b) { let d = 0, n = RN[b]; while (n && n.parents.length) { d++; n = RN[n.parents[0]]; } return d; }
+function researchCost(b) {
+  const sec = SEC[b], r = P.pr.research;
+  const bought = S.research.filter(x => SEC[x] === sec && !RN[x].start).length;
+  if (sec === 'Morale') return r.moraleBase + r.moraleStep * bought;
+  if (sec === 'Prestige') return r.prestigeBase + r.prestigeStep * bought;
+  return r.otherBase + r.otherPerDepth * researchDepth(b) + r.otherPerBought * bought;
+}
+const matHave = mats => mats.reduce((a, m) => a + (S.stock[m] || 0) * G[m].wp, 0);
+const seedGold = c => c.seed ? Math.max(0, c.seed.units - (S.stock[c.seed.good] || 0)) * G[c.seed.good].wp * P.wpToGold * 2 : 0;
+function shortReason(c) {
+  if (c.prestige > free()) return `Needs ◆${c.prestige} free (have ${free()})`;
+  const g = c.gold + seedGold(c);
+  if (g > S.gold) return `Needs ${g} g (have ${S.gold})`;
+  if (c.wp && matHave(c.mats) < c.wp - 1e-9) return `Short of ${c.mats.join('/')}: ${r1(matHave(c.mats))} of ${r1(c.wp)} WP`;
+  return null;
+}
+function pay(c) {
+  S.inUse += c.prestige; S.gold -= c.gold + seedGold(c);
+  let need = c.wp;
+  for (const m of c.mats) { if (need <= 1e-9) break; const have = (S.stock[m] || 0) * G[m].wp, take = Math.min(have, need); S.stock[m] = r1((S.stock[m] || 0) - take / G[m].wp); need -= take; }
+  if (c.seed) S.stock[c.seed.good] = Math.max(0, (S.stock[c.seed.good] || 0) - c.seed.units);
+}
+function costHTML(c, opts = {}) {
+  const parts = [];
+  if (c.prestige) parts.push(`<span class="p">◆${c.prestige}</span>`);
+  else if (opts.showNoP) parts.push('<span class="nop">no ◆</span>');
+  if (c.wp) parts.push(c.mats.length === 1 && c.mats[0] === 'wood' ? `<span class="g">${r1(c.wp)} wood</span>` : `<span class="g">${r1(c.wp)} WP ${c.mats.join('/')}</span>`);
+  if (c.gold) parts.push(`<span class="g">${c.gold} g</span>`);
+  if (c.seed && !opts.noSeed) parts.push(`<span class="g">seed ${c.seed.units} ${c.seed.good}</span>`);
+  return parts.join(' ') || 'free';
+}
+
+// boosts: one endless node per good a production building makes (D-0453); gold only
+function madeGoods(b) {
+  if (!isProd(b) || !tierOf(b)) return [];
+  const g = [...B[b].base];
+  for (const n of B[b].tree) if (n.kind === 'yield' && copies(b, n.id)) g.push(n.good);
+  return g;
+}
+function boostInfo(b, g) {
+  const c = ((S.boosts[b] || {})[g]) || 0, base = ((S.out[b] || {})[g]) ?? 3;
+  const cost = Math.round(BOOST.base[G[g].tier - 1] * Math.pow(BOOST.growth, c));
+  const gain = base * BOOST.pct, goldWk = gain * G[g].wp * P.wpToGold;
+  return { b, g, c, base, mult: 1 + BOOST.pct * c, now: base * (1 + BOOST.pct * c), cost, gain, payback: cost / goldWk, short: cost > S.gold ? `Needs ${cost} g (have ${S.gold})` : null };
+}
+const allBoosts = () => ORDER.flatMap(b => madeGoods(b).map(g => boostInfo(b, g)));
+
+// ------------------------------------------------------------------ node states
+const KIND_SUB = (b, n) => ({
+  tier: `+${Math.round(P.tierMod * 100)}% effectiveness`, eff: `+${Math.round(P.eff1Mod * 100)}% effectiveness`,
+  slot: `+1 ${(B[b].jobs[+n.id.slice(4)] || {}).name || 'worker'}`, room: n.label === 'Cell' ? '+1 thrall cell' : '+1 merc room',
+  yield: `makes ${n.good}`, toggle: `uses ${(n.uses || []).join(' or ')}`, special: 'special', relic: 'relic slots',
+}[n.kind] || n.kind);
+const parentOk = (b, n) => n.parent === 'b' ? tierOf(b) > 0 : tierOf(b) >= +n.parent.slice(1);
+const parentName = (b, n) => n.parent === 'b' ? `Build ${b}` : `Tier ${n.parent.slice(1)}`;
+
+/** One tree node's look: st (bought/open/short/locked), the copies, its next cost, the line to show, and its buy key. */
+function nodeState(b, n) {
+  const key = `node|${b}|${n.id}`, rep = n.max !== 1, c = n.kind === 'tier' ? (tierOf(b) >= n.tier ? 1 : 0) : copies(b, n.id);
+  const base = { key, rep, c, label: n.label, sub: KIND_SUB(b, n) };
+  if (!rep && c) return { ...base, st: 'bought', line: '✓ Bought' };
+  if (rep && n.max != null && c >= n.max) return { ...base, st: 'bought', line: `✓ ×${c} · max` };
+  if (!parentOk(b, n)) return { ...base, st: 'locked', cost: nodeCost(b, n, c), why: `Needs ${parentName(b, n)}` };
+  if (rep && copyTier(n, c) > tierOf(b)) return { ...base, st: 'locked', cost: nodeCost(b, n, c), why: `Next copy at Tier ${copyTier(n, c)}` };
+  const cost = nodeCost(b, n, c), why = shortReason(cost);
+  return { ...base, st: why ? 'short' : 'open', cost, why };
+}
+function buildingState(b) {
+  const sub = RN[b].sub;
+  if (tierOf(b)) return { st: 'bought', key: null, line: `Built · Tier ${tierOf(b)}`, sub };
+  if (researched(b)) { const cost = buildCost(b), why = shortReason(cost); return { st: why ? 'short' : 'open', key: `build|${b}`, act: 'Build', cost, why, sub, line: 'Researched · build it' }; }
+  const miss = RN[b].parents.filter(p => !researched(p));
+  const cost = { prestige: researchCost(b), gold: 0, wp: 0, mats: [], seed: null };
+  if (miss.length) return { st: 'locked', key: null, cost, why: `Needs ${miss.join(' / ')}${groupOf(miss[0]) !== groupOf(b) ? ` (${groupOf(miss[0])})` : ''}`, sub };
+  const why = shortReason(cost);
+  return { st: why ? 'short' : 'open', key: `res|${b}`, act: 'Research', cost, why, sub };
+}
+function relicState() {
+  if (S.relic) return { st: 'bought', line: '✓ Bought' };
+  if (!Object.values(S.built).some(t => t >= 2)) return { st: 'locked', cost: relicCost(), why: 'Needs any building at Tier 2' };
+  const cost = relicCost(), why = shortReason(cost);
+  return { st: why ? 'short' : 'open', cost, why, key: 'relic' };
+}
+function buyableCount(b) {
+  let n = 0;
+  const bs = buildingState(b); if (bs.st === 'open') n++;
+  if (tierOf(b)) { for (const x of B[b].tree) if (nodeState(b, x).st === 'open') n++; for (const g of madeGoods(b)) if (!boostInfo(b, g).short) n++; }
+  return n;
+}
+
+// ------------------------------------------------------------------ buying
+function buy(key) {
+  const [kind, b, id] = key.split('|');
+  if (kind === 'relic') { const c = relicCost(), w = shortReason(c); if (w) return toast(w, true); pay(c); S.relic = true; return done('Bought Relic slots: every building gets one'); }
+  if (kind === 'res') { const c = buildingState(b).cost, w = shortReason(c); if (w) return toast(w, true); pay(c); S.research.push(b); return done(`Researched ${b} for ◆${c.prestige}. Build it next.`); }
+  if (kind === 'build') { const c = buildCost(b), w = shortReason(c); if (w) return toast(w, true); pay(c); S.built[b] = 1;
+    if (isProd(b)) for (const g of B[b].base) (S.out[b] ??= {})[g] ??= 3; return done(`Built ${b}. Its tree is open.`); }
+  if (kind === 'node') {
+    const n = B[b].tree.find(x => x.id === id), s = nodeState(b, n);
+    if (s.st !== 'open') return toast(s.why || 'Already bought', true);
+    pay(s.cost);
+    if (n.kind === 'tier') S.built[b] = n.tier; else (S.bought[b] ??= {})[id] = copies(b, id) + 1;
+    if (n.kind === 'yield' && isProd(b)) { (S.out[b] ??= {})[n.good] ??= 3; }
+    return done(`${b}: bought ${n.label}${s.rep ? ` (copy ${s.c + 1})` : ''}${s.cost.prestige ? `, ◆${s.cost.prestige} now in use` : ''}${n.kind === 'yield' && isProd(b) ? `. A ${n.good} boost opened` : ''}`);
+  }
+  if (kind === 'boost') {
+    const i = boostInfo(b, id); if (i.short) return toast(i.short, true);
+    S.gold -= i.cost; (S.boosts[b] ??= {})[id] = i.c + 1;
+    return done(`${b}: +20% ${id} (copy ${i.c + 1}) for ${i.cost} g. ${id} now ×${r1(1 + BOOST.pct * (i.c + 1))}. No Prestige used.`);
+  }
+}
+function done(msg) { toast(msg); render(); }
+function toast(msg, bad) {
+  const el = document.createElement('div'); el.className = `toast${bad ? ' bad' : ''}`; el.textContent = msg;
+  const box = document.getElementById('toasts'); box.appendChild(el); while (box.children.length > 3) box.firstChild.remove();
+  setTimeout(() => el.remove(), 3200);
+}
+
+// ------------------------------------------------------------------ top bar
+function renderBar() {
+  const f = free(), pct = Math.min(100, S.inUse / S.held * 100);
+  const shown = ['wood', 'planks', 'stone', 'water', 'vegetables', 'flax', 'grain', 'herbs', 'linen', 'gruel', 'woodenware'];
+  document.getElementById('gamebar').innerHTML = `
+    <div class="stat"><span>Week</span><b>${S.week}</b></div>
+    <div class="stat"><span>Gold</span><b>${S.gold} g</b></div>
+    <div class="pmeter" title="Prestige is limited: research and building upgrades hold it; output boosts never do">
+      <div class="lbl"><span>Prestige free</span><span>in use ${S.inUse} of ${S.held} held</span></div>
+      <div class="big">◆${f} <small>free</small></div>
+      <div class="ptrack" role="img" aria-label="${S.inUse} of ${S.held} Prestige in use"><i style="width:${pct}%"></i></div>
+    </div>
+    <div class="goodsbar">${shown.map(g => `<span>${g}<b>${r1(S.stock[g] || 0)}</b></span>`).join('')}</div>`;
+}
+
+// ------------------------------------------------------------------ A and B: the wide tree on one canvas
+const L = { rootX: 8, gX: 34, bX: 60, ind: 26, bRight: 306, colX: 366, cp: 202, nw: 186, nh: 64, pitch: 72, bh: 66, boh: 64, bop: 70 };
+const MAXCOL = 4;
+function layoutTree(withBoosts) {
+  const nodes = [], edges = [], bands = [], anchors = {};
+  const elbow = (p, c, cls) => edges.push({ d: `M${p.x + 14} ${p.y + p.h} V${c.y + c.h / 2} H${c.x}`, cls });
+  const curve = (p, c, cls) => { const x1 = p.x + p.w, y1 = p.y + p.h / 2, x2 = c.x, y2 = c.y + c.h / 2, m = (x1 + x2) / 2; edges.push({ d: `M${x1} ${y1} C${m} ${y1} ${m} ${y2} ${x2} ${y2}`, cls }); };
+  const ecls = st => st === 'bought' ? 'e-on' : st === 'locked' ? 'e-off' : 'e-open';
+  let y = 10;
+  const root = { x: L.rootX, y, w: 280, h: 46, kind: 'root' }; nodes.push(root); y += 46 + 12;
+  const rs = relicState();
+  const relic = { x: L.gX, y, w: L.bRight - L.gX, h: L.nh, kind: 'relic', s: rs }; nodes.push(relic); elbow(root, relic, ecls(rs.st)); y += L.nh + 14;
+  for (const grp of GROUPS) {
+    const gn = { x: L.gX, y, w: 260, h: 42, kind: 'grp', grp }; nodes.push(gn); elbow(root, gn, 'e-on'); anchors[grp.name] = y; y += 42 + 10;
+    const place = (b, depth, parent) => {
+      const bx = L.bX + depth * L.ind, s = buildingState(b);
+      const bn = { x: bx, y, w: L.bRight - bx, h: L.bh, kind: 'bld', b, s }; nodes.push(bn); elbow(parent, bn, ecls(s.st));
+      const top = y;
+      let bandH = L.bh;
+      if (tierOf(b)) {
+        const goods = withBoosts ? madeGoods(b) : [];
+        goods.forEach((g, i) => { const bo = { x: bx + 20, y: top + L.bh + 10 + i * L.bop, w: L.bRight - bx - 20, h: L.boh, kind: 'boost', i: boostInfo(b, g) }; nodes.push(bo); elbow(bn, bo, 'e-boost'); });
+        if (goods.length) bandH = L.bh + 10 + goods.length * L.bop - 6;
+        const tree = B[b].tree, t = tierOf(b);
+        let prev = bn;
+        for (let k = 1; k <= MAXCOL; k++) {
+          const pid = k === 1 ? 'b' : `t${k}`;
+          const items = tree.filter(n => n.parent === pid).sort((a, z) => KIND_ORDER[a.kind] - KIND_ORDER[z.kind]);
+          if (!items.length) break;
+          const x = L.colX + (k - 1) * L.cp;
+          let tierNode = null;
+          if (k <= t + 1) {
+            items.forEach((n, r) => {
+              const s2 = nodeState(b, n), nd = { x, y: top + r * L.pitch, w: L.nw, h: L.nh, kind: 'node', b, n, s: s2 };
+              nodes.push(nd); curve(prev, nd, ecls(s2.st) + (n.kind === 'tier' ? ' e-spine' : ''));
+              if (n.kind === 'tier') tierNode = nd;
+            });
+            bandH = Math.max(bandH, items.length * L.pitch - 8);
+          } else {
+            const nd = { x, y: top, w: L.nw, h: L.nh, kind: 'stub', k, count: tree.filter(n => +n.tier >= k && n.parent !== 'b' && +n.parent.slice(1) >= k).length };
+            nodes.push(nd); curve(prev, nd, 'e-off');
+            break;
+          }
+          if (!tierNode) break;
+          prev = tierNode;
+        }
+        bands.push({ x: bx - 6, y: top - 5, w: L.colX + MAXCOL * L.cp - bx, h: bandH + 10 });
+      }
+      y = top + bandH + 12;
+      for (const kid of groupKids(b)) place(kid, depth + 1, bn);
+    };
+    for (const b of groupRoots(grp.name)) place(b, 0, gn);
+    y += 8;
+  }
+  return { nodes, edges, bands, anchors, W: L.colX + MAXCOL * L.cp + 10, H: y + 10 };
+}
+function nodeHTML(o, withBoosts) {
+  const pos = `left:${o.x}px;top:${o.y}px;width:${o.w}px;height:${o.h}px`;
+  if (o.kind === 'root') return `<div class="nd root" style="${pos}"><div class="r1"><b>Research</b><span class="k" style="color:var(--bar-muted)">root</span></div><div class="r2 sub">◆${free()} free of ${S.held} · ${S.gold} g · 7 groups</div></div>`;
+  if (o.kind === 'grp') {
+    const bs = ORDER.filter(b => groupOf(b) === o.grp.name), built = bs.filter(b => tierOf(b)).length, can = bs.reduce((a, b) => a + buyableCount(b), 0);
+    return `<div class="nd grp" style="${pos}" data-anchor="${esc(o.grp.name)}"><div class="r1"><b>${o.grp.name}</b><span class="k" style="color:#d8d0c0">${built} of ${bs.length} built</span></div><div class="r2 sub">${o.grp.sub} · ${can} to buy</div></div>`;
+  }
+  if (o.kind === 'stub') return `<div class="nd stub" style="${pos}"><div class="r1"><b>Tier ${o.k} and up</b></div><div class="r2">${o.count} more nodes</div><div class="r3 lockw">Show once Tier ${o.k} can be bought</div></div>`;
+  if (o.kind === 'relic') return tnode(pos, o.s.st, 'Relic slots', 'every building · once', o.s, o.s.key, '');
+  if (o.kind === 'bld') {
+    const s = o.s, bc = withBoosts ? '' : (tierOf(o.b) && madeGoods(o.b).length ? `<button type="button" class="chip x" data-tab="boosts" title="Open the Boosts tab">∞ ${madeGoods(o.b).length} boost${madeGoods(o.b).length > 1 ? 's' : ''}</button>` : '');
+    const r1h = `<div class="r1"><b title="${esc(o.b)}">${esc(o.b)}</b><span class="k">${tierOf(o.b) ? `T${tierOf(o.b)}` : ''}</span></div><div class="r2 sub">${esc(s.sub)}</div>`;
+    if (s.st === 'bought') return `<div class="nd bld st-bought" style="${pos}" data-node="b|${esc(o.b)}">${r1h}<div class="r3" style="color:var(--ok);font-weight:600">✓ ${s.line} ${bc}</div></div>`;
+    return `<div class="nd bld st-${s.st}" style="${pos}" data-node="b|${esc(o.b)}">${r1h}<div class="r3">${s.st === 'locked' ? `<span class="lockw">${esc(s.why)}</span>` : s.st === 'short' ? `${costHTML(s.cost)} <span class="why" title="${esc(s.why)}">short</span>` : `${costHTML(s.cost)}<button type="button" class="btn go sm" data-buy="${esc(s.key)}">${s.act}</button>`}</div></div>`;
+  }
+  if (o.kind === 'boost') {
+    const i = o.i, pips = `<span class="pips">${Array.from({ length: Math.min(i.c, 8) }, () => '<i></i>').join('')}${i.c > 8 ? `<em>+${i.c - 8}</em>` : ''}<i class="n"></i></span>`;
+    return `<div class="nd boost" style="${pos}" data-node="x|${esc(i.b)}|${esc(i.g)}" title="Endless: each copy +20% of ${i.g}'s base output; gold only, each next copy dearer">
+      <div class="r1"><b>∞ +20% ${esc(i.g)}</b><span class="k">${i.c} bought · ×${r1(i.mult)}</span></div>
+      <div class="r2">${pips}<span class="sub">${r1(i.now)}/wk → +${r1(i.gain)}/wk · ~${r1(i.payback)} wk</span></div>
+      <div class="r3"><span class="g">${i.cost} g</span><span class="nop">no ◆</span>${i.short ? `<span class="why" title="${esc(i.short)}">short</span>` : `<button type="button" class="btn go sm" data-buy="boost|${esc(i.b)}|${esc(i.g)}">Buy</button>`}</div></div>`;
+  }
+  const s = o.s;
+  return tnode(pos, s.st, s.label, s.sub, s, s.key, s.rep && s.c ? `×${s.c}` : '');
+}
+function tnode(pos, st, label, sub, s, key, badge) {
+  const r1h = `<div class="r1"><b title="${esc(label)}">${esc(label)}</b><span class="k">${badge ? `<b style="color:var(--ink);font-size:.72rem">${badge}</b> ` : ''}${esc(sub)}</span></div>`;
+  if (st === 'bought') return `<div class="nd st-bought" style="${pos}">${r1h}<div class="r2">${s.line}</div></div>`;
+  const seed = s.cost && s.cost.seed ? `+ seed ${s.cost.seed.units} ${s.cost.seed.good}` : '';
+  if (st === 'locked') return `<div class="nd st-locked" style="${pos}" title="${esc(seed)}">${r1h}<div class="r2">${costHTML(s.cost, { noSeed: true })}</div><div class="r3">${esc(s.why)}</div></div>`;
+  if (st === 'short') return `<div class="nd st-short" style="${pos}" title="${esc(seed)}">${r1h}<div class="r2">${costHTML(s.cost, { noSeed: true })}</div><div class="r3 why">${esc(s.why)}</div></div>`;
+  return `<div class="nd st-open" style="${pos}">${r1h}<div class="r2">${costHTML(s.cost, { noSeed: true })}</div><div class="r3"><span class="muted">${seed || (s.rep ? `copy ${s.c + 1}` : 'can buy')}</span><button type="button" class="btn go sm" data-buy="${esc(key)}">Buy</button></div></div>`;
+}
+function canvasHTML(withBoosts) {
+  const lay = layoutTree(withBoosts);
+  const heads = ['Opened by Build', 'Opened by Tier 2', 'Opened by Tier 3', 'Opened by Tier 4'].map((t, k) => `<span style="left:${L.colX + k * L.cp + 4}px">${t} →</span>`).join('');
+  return `
+    <div class="ctool">
+      <span class="seg" aria-label="Zoom"><button type="button" data-zoom="0.6" aria-pressed="${zoom === 0.6}">Overview</button><button type="button" data-zoom="1" aria-pressed="${zoom === 1}">100%</button></span>
+      <span class="muted">Jump to</span>${GROUPS.map(g => `<button type="button" class="jump" data-jump="${esc(g.name)}">${g.name}</button>`).join('')}
+      <span class="muted" style="font-size:.76rem">Drag to pan.</span>
+    </div>
+    <div class="cbox" id="cbox"><div class="zin" style="zoom:${zoom};width:${lay.W}px">
+      <div class="colhead" style="width:${lay.W}px"><span style="left:${L.rootX + 4}px">Research → groups → buildings${withBoosts ? ' (∞ boosts under each)' : ''}</span>${heads}</div>
+      <div class="canvas" style="width:${lay.W}px;height:${lay.H}px">
+        ${lay.bands.map(b => `<div class="band" style="left:${b.x}px;top:${b.y}px;width:${b.w}px;height:${b.h}px"></div>`).join('')}
+        <svg width="${lay.W}" height="${lay.H}" viewBox="0 0 ${lay.W} ${lay.H}" aria-hidden="true">${lay.edges.map(e => `<path class="${e.cls}" d="${e.d}"/>`).join('')}</svg>
+        ${lay.nodes.map(o => nodeHTML(o, withBoosts)).join('')}
+      </div>
+    </div></div>`;
+}
+function dockHTML() {
+  const list = allBoosts().sort((a, z) => a.payback - z.payback), maxPb = Math.max(...list.map(x => x.payback));
+  return `<aside class="dock"><header><h3>Gold sinks</h3><span class="muted" style="font-size:.78rem">Every output boost, fastest payback first. Gold only: none uses Prestige. ${list.length} open, ${list.filter(x => !x.short).length} affordable.</span></header>
+    <ol>${list.map(i => `<li class="sink">
+      <button type="button" class="nm" data-find="x|${esc(i.b)}|${esc(i.g)}" title="Show it in the tree">+20% ${esc(i.g)} <small>· ${esc(i.b)}</small></button>
+      <span class="pb">~${r1(i.payback)} wk<span class="pbar" style="width:${Math.round(i.payback / maxPb * 40)}px"></span></span>
+      <span class="ln">×${r1(i.mult)} → ×${r1(i.mult + BOOST.pct)} · +${r1(i.gain)} ${esc(i.g)}/wk</span>
+      <span class="ln"><span class="g" style="color:var(--ink);font-weight:600">${i.cost} g</span> · copy ${i.c + 1}${i.short ? ` · <span class="why">short</span>` : ''}</span>
+      ${i.short ? '' : `<button type="button" class="btn go sm" data-buy="boost|${esc(i.b)}|${esc(i.g)}">Buy</button>`}
+    </li>`).join('')}</ol></aside>`;
+}
+
+// ------------------------------------------------------------------ B: the Boosts table
+function boostsTableHTML() {
+  const list = allBoosts();
+  const sorters = { payback: (a, z) => a.payback - z.payback, cost: (a, z) => a.cost - z.cost, building: (a, z) => ORDER.indexOf(a.b) - ORDER.indexOf(z.b) };
+  list.sort(sorters[sortB]);
+  return `<div class="ctool"><span class="muted">Sort by</span><span class="seg">${[['payback', 'Payback'], ['cost', 'Next cost'], ['building', 'Building']].map(([k, t]) => `<button type="button" data-sort="${k}" aria-pressed="${sortB === k}">${t}</button>`).join('')}</span>
+    <span class="muted" style="font-size:.8rem">One endless boost per good a building makes: +20% of its base output per copy, gold only, each copy dearer. New yields add rows.</span></div>
+    <div class="tblwrap"><table class="bt"><thead><tr><th>Good</th><th>Building</th><th style="text-align:right">Bought</th><th style="text-align:right">Output now</th><th style="text-align:right">Next copy</th><th style="text-align:right">Gain</th><th style="text-align:right">Payback</th><th>Prestige</th><th></th></tr></thead>
+    <tbody>${list.map(i => `<tr><td class="gname">${esc(i.g)} <span class="chip">T${G[i.g].tier}</span></td><td>${esc(i.b)}</td><td class="n">${i.c}</td><td class="n">×${r1(i.mult)} · ${r1(i.now)}/wk</td><td class="n">${i.cost} g</td><td class="n">+${r1(i.gain)}/wk</td><td class="n">~${r1(i.payback)} wk</td><td><span class="nop">none</span></td>
+      <td>${i.short ? `<span class="why" title="${esc(i.short)}">short</span>` : `<button type="button" class="btn go sm" data-buy="boost|${esc(i.b)}|${esc(i.g)}">Buy</button>`}</td></tr>`).join('')}</tbody></table></div>`;
+}
+
+// ------------------------------------------------------------------ C: collapsible outline
+function orow(cls, key, open, name, sub, costH, actH, extra = '') {
+  const car = key ? `<button type="button" class="car" data-tog="${esc(key)}" aria-expanded="${open}" aria-label="${open ? 'Collapse' : 'Expand'} ${esc(name)}">${open ? '▾' : '▸'}</button>` : '<button type="button" class="car" disabled tabindex="-1"></button>';
+  return `<div class="orow ${cls}"${extra}>${car}<div class="mn"><b>${name}</b><span class="sub">${sub}</span></div><div class="cs">${costH}</div><div class="ac">${actH}</div></div>`;
+}
+function actFor(s, key, label = 'Buy') {
+  if (s.st === 'bought') return s.line || '✓ Bought';
+  if (s.st === 'locked') return `<span class="lockw">${esc(s.why)}</span>`;
+  if (s.st === 'short') return `<span class="why">${esc(s.why)}</span>`;
+  return `<button type="button" class="btn go sm" data-buy="${esc(key)}">${label}</button>`;
+}
+function cBuilding(b) {
+  const s = buildingState(b), t = tierOf(b), k = `b:${b}`, open = openC.has(k) && t > 0;
+  const goods = madeGoods(b), nOpen = t ? B[b].tree.filter(n => nodeState(b, n).st === 'open').length : 0;
+  const sum = t ? `${nOpen} can buy${goods.length ? ` · <span class="chip x" style="cursor:default">∞ ${goods.length} boost${goods.length > 1 ? 's' : ''} from ${Math.min(...goods.map(g => boostInfo(b, g).cost))} g</span>` : ''}` : esc(s.sub);
+  let h = `<li>${orow(`bld st-${s.st}`, t ? k : null, open, `${esc(b)}${t ? ` <span class="chip">T${t}</span>` : ''}`, sum, s.st === 'bought' ? '' : costHTML(s.cost), actFor(s, s.key, s.act))}`;
+  if (open) {
+    let inner = '';
+    if (goods.length) inner += `<li><div class="bxhead">∞ Output boosts · endless · gold only</div><ul class="bx">${goods.map(g => { const i = boostInfo(b, g);
+      return `<li>${orow('boost', null, false, `+20% ${esc(g)} <span class="chip">${i.c} bought · ×${r1(i.mult)}</span>`, `${r1(i.now)}/wk → +${r1(i.gain)}/wk · pays back ~${r1(i.payback)} wk`, `<span class="g">${i.cost} g</span> <span class="nop">no ◆</span>`, i.short ? `<span class="why">${esc(i.short)}</span>` : `<button type="button" class="btn go sm" data-buy="boost|${esc(b)}|${esc(g)}">Buy</button>`)}</li>`; }).join('')}</ul></li>`;
+    inner += cTree(b, 'b');
+    h += `<ul>${inner}</ul>`;
+  }
+  const kids = groupKids(b);
+  if (kids.length) h += `<ul>${kids.map(cBuilding).join('')}</ul>`;
+  return h + '</li>';
+}
+function cTree(b, pid) {
+  const items = B[b].tree.filter(n => n.parent === pid).sort((a, z) => (a.kind === 'tier') - (z.kind === 'tier') || KIND_ORDER[a.kind] - KIND_ORDER[z.kind]);
+  return items.map(n => {
+    const s = nodeState(b, n), isT = n.kind === 'tier', k = `t:${b}:${n.id}`;
+    const autoOpen = isT && (tierOf(b) >= n.tier - 1) && n.tier <= tierOf(b) + 1;
+    const hasKids = isT && B[b].tree.some(x => x.parent === n.id);
+    const open = hasKids && (openC.has(k) || (autoOpen && !openC.has(`-${k}`)));
+    const badge = s.rep && s.c ? ` <span class="chip">×${s.c}</span>` : '';
+    const cnt = hasKids && !open ? ` · ${B[b].tree.filter(x => x.parent === n.id).length} below` : '';
+    return `<li>${orow(`st-${s.st}`, hasKids ? (open ? `-${k}` : k) : null, open, `${esc(n.label)}${badge}`, `${esc(s.sub)}${cnt}`, s.st === 'bought' ? '' : costHTML(s.cost), actFor(s, s.key))}${open ? `<ul>${cTree(b, n.id)}</ul>` : ''}</li>`;
+  }).join('');
+}
+function renderC() {
+  const rs = relicState();
+  let h = `<div class="ctrls"><button type="button" class="btn sm" data-all="open">Open all groups</button><button type="button" class="btn sm" data-all="close">Close all</button><span class="muted" style="font-size:.8rem">Open a building to see its boosts and its own tree. Tiers nest: each tier holds what it opens.</span></div>
+    <ul class="ot"><li>${orow('grp', null, true, 'Research', `◆${free()} free of ${S.held} · ${S.gold} g`, '', '')}<ul>
+    <li>${orow(`st-${rs.st}`, null, false, 'Relic slots', 'every building · once', rs.st === 'bought' ? '' : costHTML(rs.cost), actFor(rs, rs.key))}</li>`;
+  for (const grp of GROUPS) {
+    const k = `g:${grp.name}`, open = openC.has(k), bs = ORDER.filter(b => groupOf(b) === grp.name);
+    const built = bs.filter(b => tierOf(b)).length, can = bs.reduce((a, b) => a + buyableCount(b), 0), nb = bs.reduce((a, b) => a + madeGoods(b).length, 0);
+    h += `<li>${orow('grp', k, open, grp.name, `${grp.sub}`, `<span class="chip">${built}/${bs.length} built</span> <span class="chip">${can} to buy</span>${nb ? ` <span class="chip">∞ ${nb} boosts</span>` : ''}`, '')}`;
+    if (open) h += `<ul>${groupRoots(grp.name).map(cBuilding).join('')}</ul>`;
+    h += '</li>';
+  }
+  return h + '</ul></li></ul>';
+}
+
+// ------------------------------------------------------------------ render and events
+const DESC = {
+  A: 'No tabs. One wide tree: Research, then groups, then buildings, each built one with its own tree in tier columns and its ∞ boosts hanging under it. The Gold sinks list sorts every boost by payback; click a name to find it.',
+  B: 'Two tabs. Tree: the same wide tree without the boosts. Boosts: one table of every good\'s boost.',
+  C: 'No tabs, collapsible. Starts as the seven groups; open a group, then a building, to see its boosts and its tree nested by tier.',
+};
+function render() {
+  const box = document.getElementById('cbox'), sx = box?.scrollLeft, sy = box?.scrollTop;
+  document.querySelectorAll('#vsw button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === V)));
+  document.getElementById('vdesc').textContent = DESC[V];
+  renderBar();
+  const view = document.getElementById('view');
+  if (V === 'A') view.innerHTML = `<div class="amain"><div style="display:grid;gap:8px;min-width:0">${canvasHTML(true)}</div>${dockHTML()}</div>`;
+  else if (V === 'B') view.innerHTML = `<div style="display:grid;gap:10px;min-width:0"><div class="tabs" role="tablist"><button type="button" role="tab" class="tab" data-tab="tree" aria-selected="${tabB === 'tree'}">Tree</button><button type="button" role="tab" class="tab" data-tab="boosts" aria-selected="${tabB === 'boosts'}">Boosts<span class="badge">${allBoosts().length}</span></button></div>${tabB === 'tree' ? canvasHTML(false) : boostsTableHTML()}</div>`;
+  else view.innerHTML = renderC();
+  const nb = document.getElementById('cbox');
+  if (nb && sx != null) { nb.scrollLeft = sx; nb.scrollTop = sy; }
+  wirePan();
+}
+function findNode(key) {
+  const el = document.querySelector(`[data-node="${CSS.escape(key)}"]`), box = document.getElementById('cbox');
+  if (!el || !box) return;
+  const z = zoom, top = parseFloat(el.style.top) * z, left = parseFloat(el.style.left) * z;
+  box.scrollTo({ top: Math.max(0, top - box.clientHeight / 3), left: Math.max(0, left - 40), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return;
+  const d = t.dataset;
+  if (d.v) { V = d.v; try { localStorage.setItem('e0122.v', V); } catch {} render(); return; }
+  if (d.buy) { buy(d.buy); return; }
+  if (d.tab) { V = 'B'; tabB = d.tab; render(); return; }
+  if (d.zoom) { zoom = +d.zoom; render(); return; }
+  if (d.sort) { sortB = d.sort; render(); return; }
+  if (d.find) { findNode(d.find); return; }
+  if (d.jump) { const box = document.getElementById('cbox'), el = document.querySelector(`[data-anchor="${CSS.escape(d.jump)}"]`); if (box && el) box.scrollTo({ top: parseFloat(el.style.top) * zoom, left: 0 }); return; }
+  if (d.tog) { const k = d.tog; if (k.startsWith('-')) { openC.delete(k.slice(1)); openC.add(k); } else if (k.startsWith('t:')) { openC.delete(`-${k}`); if (openC.has(k)) openC.delete(k); else openC.add(k); } else if (openC.has(k)) openC.delete(k); else openC.add(k); render(); return; }
+  if (d.all) { if (d.all === 'open') GROUPS.forEach(g => openC.add(`g:${g.name}`)); else openC = new Set(); render(); return; }
+  if (t.id === 'reset') { S = sample(); openC = new Set(['g:Gatherers']); toast('Sample base reset to week 20'); render(); }
+});
+function wirePan() {
+  const box = document.getElementById('cbox'); if (!box) return;
+  let sx, sy, x0, y0, on = false;
+  box.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.target.closest('button')) return; on = true; x0 = e.clientX; y0 = e.clientY; sx = box.scrollLeft; sy = box.scrollTop; box.classList.add('drag'); });
+  box.addEventListener('pointermove', e => { if (!on) return; box.scrollLeft = sx - (e.clientX - x0); box.scrollTop = sy - (e.clientY - y0); });
+  const end = () => { on = false; box.classList.remove('drag'); };
+  box.addEventListener('pointerup', end); box.addEventListener('pointerleave', end);
+}
+function start(data) {
+  if (data && data.S) { S = data.S; V = data.V || V; tabB = data.tabB || tabB; openC = new Set(data.openC || []); }
+  else { try { const v = localStorage.getItem('e0122.v'); if (v && DESC[v]) V = v; } catch {} }
+  const q = location.hash.slice(1); if (DESC[q]) V = q;
+  render();
+}
+window.claude?.hot?.snapshot?.(() => ({ S, V, tabB, openC: [...openC] }));
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+</script>
