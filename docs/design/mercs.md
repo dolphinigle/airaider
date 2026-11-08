@@ -87,7 +87,7 @@ Built: the Food ladder (D-0426, D-0439), and the Drink ladder, the count from ga
 
 ### Rolling a merc's skills
 One reveal call builds the merc (D-0298, D-0304):
-1. **Battle count:** 0 / 1 / 2 at 50 / 10 / 40% (sketch). Of the 3 starter mercs, the player's character is rolled at 4★, stands first in the roster and is the one sure to fight, with two real battle skills; the other two are 1★ and roll their battle count like any recruit (D-0331, replacing D-0298's 2 starters who can fight).
+1. **Battle count:** 0 / 1 / 2 at 50 / 10 / 40% (sketch). Of the 3 starter mercs, the player's character rolls with a Guaranteed 4★ battle skill lean (D-0464 item 6, D-0472; was rolled at 4★), stands first in the roster and is the one sure to fight, with two real battle skills; the other two are plain recruits (no leans) and roll their battle count like any recruit (D-0331, replacing D-0298's 2 starters who can fight).
 2. **Starred-skill slots:** 2: 5%, 3: 55%, 4: 37%, 5: 2.7%, 6: 0.29%, 7: 0.01% (D-0345, replacing D-0298's count sketch). Mean 3.3831 slots; 92% roll 3–4. It ignores the merc's star. Battle skills, one or two, take one slot together (D-0298). Two battle skills therefore make the actual rolled-skill total one higher: 2–8 overall, averaging 3.7831 under the normal battle-count roll. Default 1★ common skills and weak abilities are outside this budget. Existing mercs retain their skills; this affects new rolls.
 3. **Each slot's star** is rolled from one fixed curve over 1½★–5★, weight q^steps with q = 0.4, tilted by nothing (D-0464 item 1); a skill lean that applied takes a slot first and rolls on the same curve with every star below the lean removed (a floor: a Guaranteed 4★ lean rolls 4★ 64%, 4½★ 26%, 5★ 10%, D-0466 item 3).
 4. **One wild skill, completely random,** sits outside the deal (D-0298, D-0304).
@@ -239,7 +239,7 @@ Every relic has the same shape (D-0299, D-0427):
 - **Found-quality count:** a Material rolls 1 or 2 found qualities; the split is the balancer's. Claude's reading of D-0427.
 - **Cell wants** follow the thrall, as a room's follow its merc. Claude's reading.
 - **Thralls draw no wage** (Claude's reading of D-0299 and D-0308); a captive has none (D-0428).
-- **Sell prices:** a captive's follows its best BASE skill, R × (1 + 0.15 × (best BASE skill − 1)), so training raises it a little; a thrall's follows its level, as shipped; relics go by star and level; the balancer prices all of them (Claude's reading of D-0428, D-0404 item 4; BT-011).
+- **Sell prices:** a captive's follows its worth and its best BASE skill, R(1★) × its worth × (1 + 0.15 × (best BASE skill − 1)), so training raises it a little; a thrall's follows its worth and its level, as shipped; the worth is built from its skills' stars, never its unit star (D-0464 item 2, D-0472 item 6; [balance.md](balance.md) "Sell floor"); relics go by star and level; the balancer prices all of them (Claude's reading of D-0428, D-0404 item 4; BT-011).
 - **Passing a revealed recruit** leaves nothing; a revealed captive not kept can still be sold. Claude's reading of D-0301 and D-0304.
 - **Faces** (mercs, captives and thralls) come from their sheet's splash; initials remain only as a fallback for a missing file (D-0327).
 - **Terror below the level's need** caps a thrall's skills as low Morale caps a merc's. Claude's reading of D-0299 ("works the same way").

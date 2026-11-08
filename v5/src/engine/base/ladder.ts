@@ -16,7 +16,7 @@ export type RungKind = 'recruit' | 'captive' | 'relic' | 'gold' | 'goods';
 export interface Rung {
   index: number; at: number; kind: RungKind;
   amount: number;          // gold, or goods units (WP before rungFor names the good)
-  star: number;            // a ticket's floor star, a relic's Material star; 0 for gold and goods
+  star: number;            // a ticket's quality (a unit's promised lean star), a relic's Material star; 0 for gold and goods
   good?: string;           // the goods rung's good
   prize: boolean;          // D-0426 item 4: a big prize (rung 0 and every `prize` place in the cycle)
   text: string;            // what it pays, for the screens and the report

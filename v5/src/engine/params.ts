@@ -65,7 +65,7 @@ export const P = {
   captives: {
     pens: 4,                 // D-0428 sketch (D-0404 item 2): 4 pens when the Captives' Yard is built ...
     pensPerTier: 4,          //   ... + 4 a Yard tier above 1 (Claude's reading: the pens belong to the Yard)
-    sell: { mult: 1, perSkill: 0.15 }, // D-0428 (D-0404 item 4): a captive sells at mult x R(its star, its Unknown's level) x (1 + 0.15 x (best BASE skill - 1))
+    sell: { mult: 1, perSkill: 0.15 }, // D-0428 (D-0404 item 4): a captive sells at mult x R(1★, its Unknown's level) x unitWorth (its skills' stars, D-0472 item 6) x (1 + 0.15 x (best BASE skill - 1)); a captive Unknown's value x mult
     pitSeats: 2,             // D-0428 open (BT-011): captives the Training Pit teaches at once (Claude's reading: as many as its Trainee slots), each the Pit's full output
     xpPerWp: 30,             // D-0428 open (BT-011): skill XP a week per WP of the Pit's output (the Training Ground's P.training.xpPerWp), through the star cap
     upgradeFee: 50,          // D-0428 item 7 (BT-011): gold to upgrade a captive to a thrall (plus a free Captive Quarters cell); about one captive's floor at 2½★
@@ -227,7 +227,7 @@ export const P = {
       first: 32, linear: 11, quad: 0.5, afterFirst: 16, round: 1, firstStar: 3, // BT-001/BT-005 (E-0102): 32 is above a lone staffed Library (26 to 28) so the baseline never completes it, reached with the second Prestige source in weeks 2 to 4; afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
       cycle: ['gold', 'goods', 'gold', 'prize'] as ('gold' | 'goods' | 'prize')[], // D-0426 item 4 (Claude's reading): three small rungs, then a prize (was gold, wood, captive, gold, wood, recruit)
       prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[], // D-0426 item 4, D-0443 (D-0366: no Material on the ladder): the n-th prize rung pays prizes[n % 3]; a captive pays a recruit while no pens stand (D-0428)
-      prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a ticket's floor, a relic's Material); +½★ each full round of the prizes, up to 4★
+      prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's Material); +½★ each full round of the prizes, up to 4★
       gold: [20, 6] as [number, number],   // gold at rung k: a + b k
       goods: [6, 2] as [number, number],   // D-0426 item 4 (was wood): WP of goods at rung k (a + b k), paid in the base's next cost rung's material (P.base.costMaterials at its top tier; wood at T1)
     },
@@ -296,7 +296,7 @@ export const P = {
     abilities: 2,            // D-0331: every merc has exactly two abilities; weak abilities fill what its battle skills leave
     wantRaceStyle: 0.5,      // mercs.md: a room's Style want is the merc's race's Style about half the time (D-0299)
     wantSkillShare: 0.5,     // sketch: a room's quality want is a Skill this often, else an Element (D-0299, D-0303)
-    marketRowPerOutput: 1,   // sketch: the Market wares' floor-star row (P.quest.innRows) rises one per this much Trader output above 1 (D-0300)
+    marketRowPerOutput: 1,   // sketch: the Market wares' quality-star row (the lean budget, D-0472 item 1) (P.quest.innRows) rises one per this much Trader output above 1 (D-0300)
     marketGoodsQty: 5,       // sketch: units in one goods ware
     marketStandingQty: [5, 8, 12, 16], // E-0039 r4 (ruling e): units in each always-stocked ware (T1 goods, build materials up to the Market's tier), by Market tier
                              // r5: from Market T2 also the need items' goods up to its tier (gold buys Morale without a production chain)
@@ -307,10 +307,10 @@ export const P = {
     marketSmallGoodTier: 1,  // D-0329 ("SMALL amount of items"): standing goods up to this tier sell without a Trader (tier 1: wood,
                              //   water, vegetables, flax, herbs, linen); exit check: all standing goods made 26 of 34 wares buyable without one
     premiumPerTier: 1,       // D-0329 (sketch): premium tickets on the stall per Market tier (a Trader at work to buy)
-    premiumRows: 2,          // D-0329 (sketch +1 to +2): a premium ticket's floor-star row sits this many rows above the week's wares,
+    premiumRows: 2,          // D-0329 (sketch +1 to +2): a premium ticket's quality-star row sits this many rows above the week's wares,
                              //   at the roster's top level (the wares: its median)
-    premiumStarUp: 0.5,      // D-0329 "better than the week's wares": the premium floor star is its row's roll plus this (capped 4.5★, never
-                             //   a 5★ floor), so no premium is the plain 1★ (exit check: two rows up alone rolled 1★ 74% of the time)
+    premiumStarUp: 0.5,      // D-0329 "better than the week's wares": the premium quality star is its row's roll plus this (capped 4.5★, never
+                             //   5★), so no premium is the plain 1★ (exit check: two rows up alone rolled 1★ 74% of the time)
     marketOwnGoods: 0.75,    // E-0039 r2 sketch: a goods ware is one the base uses or builds with this often (quests.md Open details "Market quality")
   },
 
@@ -491,12 +491,12 @@ export const P = {
     gateMinChance: 0.5,      //   a check is a gate (fail ends the quest) only if the board's squad passes it at least this often
                              //   (r7: was 0.3; gates at 48% ended 3 hards in playtest 5, the only hard losses once squad 3 came)
     unknownPairDeal: 3,      // combat.md: an Unknown family deals about 3 Weak/Resist pairs or none
-    // balance.md: Inn floor-star rows (v4), % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★; row = 1 + the Inn's output above 1 (innRowPerOutput)
+    // balance.md: Inn quality-star rows (v4; the lean budget, D-0472 item 1), % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★; row = 1 + the Inn's output above 1 (innRowPerOutput)
     innRows: [
       [90, 8, 2], [82, 12, 5, 1], [74, 15, 7, 3, 1], [66, 17, 9, 5, 2, 1], [58, 19, 11, 6, 4, 1.5, 0.5], [50, 21, 13, 8, 5, 2, 1], [43, 22, 14, 10, 6, 3.5, 1.5],
     ] as number[][],
     innRecruits: 1,          // balance.md: 1 recruit Stranger per staffed week
-    innRowPerOutput: 1,      // D-0300 (sketch, as P.roster.marketRowPerOutput): the Inn's floor-star row rises one a point of its output above 1
+    innRowPerOutput: 1,      // D-0300 (sketch, as P.roster.marketRowPerOutput): the Inn's quality-star row rises one a point of its output above 1
     marketMarkup: 2,         // balance.md: the Market buys at 2 × value, Unknowns and goods alike
     premiumMarkup: 4,        // D-0329 (sketch 3–5×): a premium ticket's price × its value, above the usual markup (the late gold sink)
   },

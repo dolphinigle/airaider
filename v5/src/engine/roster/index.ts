@@ -584,7 +584,7 @@ function rowStar(s: GameState, steps: number): number {
 
 /**
  * D-0300: the Inn's output (last week's E × its Recruiter's W: tiers, toggles, effectiveness nodes, a relic and the Recruiter's
- * Leadership, attribute counted by D-0325) raises the Strangers' floor star, one row a P.quest.innRowPerOutput above 1, as the
+ * Leadership, attribute counted by D-0325) raises the Strangers' quality star (their lean budget, D-0466 item 7), one row a P.quest.innRowPerOutput above 1, as the
  * Market's Trader does. Was its tier and toggles alone, which left the Recruiter's skill and the effectiveness nodes out.
  */
 export const innFloorStar = (s: GameState): number => rowStar(s, (buildingOutput(s, 'Inn') - 1) / P.quest.innRowPerOutput);
@@ -596,7 +596,7 @@ export const traderAtWork = (s: GameState): boolean => {
   return (s.base.buildings.Market?.jobs[0]?.workers ?? []).some(id => !away.has(id));
 };
 
-/** The Market Unknowns' floor-star row steps: one up per P.roster.marketRowPerOutput of Trader output above 1 (D-0300: quality, never price). */
+/** The Market Unknowns' quality-star row steps: one up per P.roster.marketRowPerOutput of Trader output above 1 (D-0300: quality, never price). */
 const marketSteps = (s: GameState): number => Math.max(0, (buildingOutput(s, 'Market') - 1) / P.roster.marketRowPerOutput);
 
 /**
@@ -643,7 +643,7 @@ export function restockMarket(s: GameState): Ware[] {
       out.push(ticketWare(newTicket(s, kind, rowStar(s, marketSteps(s)), level, 'market'), needsTrader));
     }
   }
-  // D-0329: premium tickets, the late gold sink: at the roster's top level, the floor-star row P.roster.premiumRows above the wares'
+  // D-0329: premium tickets, the late gold sink: at the roster's top level, the quality-star row P.roster.premiumRows above the wares'
   // and P.roster.premiumStarUp on top, so a premium is always better than the same row's plain ware (never a 5★ floor)
   for (let i = 0; i < ro.premiumPerTier * mt; i++) {
     const kind = drawKind(s);

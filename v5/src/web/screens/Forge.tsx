@@ -64,7 +64,7 @@ export function Forge({ s, cs, send }: ScreenProps) {
                 <label htmlFor="fsk">2. Skill quality</label>
                 <span className="row">
                   <select id="fsk" className="csel" value={d.skill ?? ''} onChange={e => { const v = e.target.value; const c = pick(v ? `fsk${RELIC_SKILLS.indexOf(v) + 1}` : 'fsk0'); if (c) send(c); }}>
-                    <option value="">left to chance (usually a leaning, 1★)</option>
+                    <option value="">left to chance (usually a Skill lean, 1★)</option>
                     {RELIC_SKILLS.map(k => <option key={k} value={k}>{k}{skillLean(p.material, k) ? ' (Skill lean: cheaper)' : ''}</option>)}
                   </select>
                   <select aria-label="Skill quality stars" className="csel" value={d.stars} disabled={!d.skill} onChange={e => { const c = pick(`fst${e.target.value}`); if (c) send(c); }}>

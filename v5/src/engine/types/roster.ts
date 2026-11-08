@@ -165,7 +165,7 @@ export interface Relic {
   text: string;            // the Material's line (D-0304: the reveal never contradicts it), or the AI's flavor line
 }
 
-/** The forge screen's picks so far (forge.md rules 2–4): what `fgo` would forge. `skill` null: unaimed (random, usually a leaning). */
+/** The forge screen's picks so far (forge.md rules 2–4): what `fgo` would forge. `skill` null: unaimed (random, usually a Skill lean). */
 export interface ForgeDraft { material: string; type: RelicType; skill: string | null; stars: number }
 
 export interface RosterState {

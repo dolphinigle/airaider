@@ -172,7 +172,7 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
   s.quest.plan = { quest: null, squad: [] };
   s.quest.board = makeBoard(s); // quests.md Open details: unpicked quests vanish; the board rerolls every week
   ev.push({ t: 'board', text: `Week ${s.week}: three quests on the board.` });
-  // D-0300: a staffed Inn (output last week) yields recruit Strangers; output raises their floor star (roster's rows), not their count
+  // D-0300: a staffed Inn (output last week) yields recruit Strangers; output raises their quality star (roster's rows; the lean budget), not their count
   if (buildingOutput(s, 'Inn') > 0 && !quietRoad(s)) { // D-0406: Quiet Road, nobody comes
     for (let i = 0; i < P.quest.innRecruits; i++) {
       const t = newTicket(s, 'recruit', innFloorStar(s), 1, 'inn');

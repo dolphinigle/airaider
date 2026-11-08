@@ -218,7 +218,7 @@ function rollTraits(r: RngState): RelicTrait[] {
 
 /**
  * The draw the forge and a Prestige relic share (forge.md rules 3, 4, 6): Craftsmanship from the bell curve around `expected`
- * (sd), the Skill quality (the named one, else usually a leaning), maybe a bonus second one, 0–2 unaimed traits. The relic joins
+ * (sd), the Skill quality (the named one, else usually a Skill lean), maybe a bonus second one, 0–2 unaimed traits. The relic joins
  * the stock with its `forge` AI request (name and flavor line).
  */
 function strike(s: GameState, g: Material, type: RelicType, skill: string | null, stars: number, expected: number, sd: number): Relic {
@@ -295,7 +295,7 @@ export function forgeChoices(s: GameState): Choice[] {
     const b = bestForger(s, type), n = askedBy(s, type);
     draftChoice(`fty${i + 1}`, `Type ${type} (${typeCostText(g, type)}), best ${b.name} ${b.skill} ${b.level}${n.open ? `, ${n.open} empty slot${n.open > 1 ? 's' : ''} take it` : n.all ? `, ${n.all} taken slot${n.all > 1 ? 's' : ''} take it` : ', no open slot takes it'}`, { ...d, type });
   });
-  if (d.skill) draftChoice('fsk0', 'Skill quality left to chance (usually a leaning, 1★)', { ...d, skill: null, stars: 1 });
+  if (d.skill) draftChoice('fsk0', 'Skill quality left to chance (usually a Skill lean, 1★)', { ...d, skill: null, stars: 1 });
   RELIC_SKILLS.forEach((k, i) => { if (k !== d.skill) draftChoice(`fsk${i + 1}`, `Skill quality ${k}${skillLean(g, k) ? ` (${STRENGTH_WORD[skillLeans(g).find(l => l.name === k)!.strength]} Skill lean: cheaper)` : ''} ${starText(d.skill ? d.stars : 1)}`, { ...d, skill: k, stars: d.skill ? d.stars : 1 }); });
   if (d.skill) for (let st = 1; st <= forgeStarCap(g); st++) if (st !== d.stars) draftChoice(`fst${st}`, `${d.skill} at ${starText(st)}`, { ...d, stars: st });
   const p = forgePreview(s, d)!;
@@ -328,7 +328,7 @@ export function forgeLines(s: GameState): string[] {
   if (!d || !p) return [...out, 'Pick a Material below (fm<n>).'];
   const g = p.material;
   out.push(
-    `Forging ${g.name} ${starText(g.star)}: Type ${d.type} (${typeCostText(g, d.type)}) · Skill quality ${d.skill ? `${d.skill} ${starText(d.stars)} (up to ${starText(forgeStarCap(g))})` : 'left to chance (usually a leaning, 1★)'}`,
+    `Forging ${g.name} ${starText(g.star)}: Type ${d.type} (${typeCostText(g, d.type)}) · Skill quality ${d.skill ? `${d.skill} ${starText(d.stars)} (up to ${starText(forgeStarCap(g))})` : 'left to chance (usually a Skill lean, 1★)'}`,
     `  Skill used: ${p.forger.unit ? `${p.forger.name}, ${p.forger.skill} ${p.forger.level}` : `nobody holds ${p.forger.skill}`} · threshold ${forgeThreshold(g)} for a ${starText(g.star)} Material${p.short ? `: ${p.short} short, so each cost is x${round1(p.mult)} and the spread is wider` : ': met, more skill adds nothing'}`,
     ...p.lines.map(l => `  ${l.label}: −${round1(l.cost * p.mult)}★`),
     ...(p.lines.length ? [] : ['  No picks: no Craftsmanship cost.']),
