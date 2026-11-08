@@ -131,3 +131,6 @@ Tooling (built, stage S5, D-0438): `bench --ignore` plays the player who ignores
 ## Balance-pass context
 
 The broader round-11 bench and auto-player follow-up remain in [NOW.md](NOW.md). Use the accepted progress criteria in [design/balance.md](design/balance.md); collect further playtest feedback here. Latest work order is D-0363: new-feature proposal/review, agreed feature implementation, fast balance pass, designer playtest. The old full round-11 sweep does not override that sequence.
+
+### BT-012 — Units are grown, not replaced (D-0468)
+Measure, per auto-player run: the share of the starting roster alive and in the squad at the end, dismissals and deaths per run, and the weeks for a Lv 1 high-star recruit to match a veteran of the same skill (should be long, never shorter than the training cost warrants). Acceptance: most starting characters last the run; a better recruit never makes a veteran worth dismissing; an ignoring player is not forced to swap units to progress. Related: D-0464 (potential rises over the game), Skill Star-up (D-0308).

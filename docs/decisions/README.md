@@ -474,4 +474,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0465](D-0465-d-0457-build-readings-tenths-attributes-rolled-in-one-draw-h.md) | D-0457 build readings: tenths attributes rolled in one draw, half stars rounded, one decimal at the edge | accepted | claude | 2026-11-08 |
 | [D-0466](D-0466-tickets-are-one-system-for-units-and-materials-a-ticket-is-i.md) | Tickets are one system for units and Materials: a ticket is its leans, a starred lean is a floor, the ticket star is computed from the leans | proposed | designer | 2026-11-08 |
 | [D-0467](D-0467-ai-text-is-flavor-every-fact-a-player-needs-is-shown-as-data.md) | AI text is flavor: every fact a player needs is shown as data beside it, never inferred from prose | accepted | designer | 2026-11-08 |
+| [D-0468](D-0468-players-hate-replacing-units-replacing-materials-and-relics-.md) | Players hate replacing units; replacing Materials and relics is accepted: design so a unit worth keeping can always grow | accepted | designer | 2026-11-08 |
 <!-- index:end -->

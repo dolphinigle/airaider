@@ -16,5 +16,6 @@
 - **The squad is picked for the quest.** Each quest asks for its own answers, never one squad for everything (D-0289).
 - **Home and quests feed each other.** Home jobs maintain and build; quests bring what home can't. The player needs both (D-0289, from Song of Syx).
 - **Wealth is the motive, Power is the number.** The player plays to grow rich; most things funnel into a merc's Power (D-0289).
+- **Units are grown, never replaced** (D-0468): like RimWorld, the starting characters usually survive to the end and the fun is seeing them grow; growth is the hard part. Replacing Materials and relics is fine.
 - **Fights play themselves.** The choice is who goes, not what they do in the fight (D-0289).
 - **Mechanics carry the fun**, AI adds small story on top (D-0004). **Dark world, light voice** (D-0006).

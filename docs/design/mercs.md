@@ -1,6 +1,8 @@
 # Mercs, captives, thralls and relics
 The merc card (level, XP, Morale, stars, attributes, skills, traits, injuries, relic slots), recruiting and dismissing, captives as pen stock and thralls with Terror, and the one relic shape for all eight Types.
 
+**Principle (D-0468): players hate replacing units; replacing Materials and relics is accepted.** Starting characters should usually survive to the end game; the fun is their growth and growth is hard. No recruit should make a veteran obsolete, and any unit worth keeping has a way to grow.
+
 Every number on this page is a starting sketch that testing may change (D-0321). Tickets, Unknowns and the reveal: [quests.md](quests.md). Needs, Terror goods, housing and Jobs: [base.md](base.md). Abilities, mods and HP in a fight: [combat.md](combat.md). Prestige from relics: [prestige.md](prestige.md). How Materials are forged into relics: [forge.md](forge.md). Images and AI calls: [ui-ai.md](ui-ai.md).
 
 ## Progression rules in force (D-0390, D-0389, D-0405)
