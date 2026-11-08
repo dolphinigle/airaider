@@ -66,7 +66,7 @@ const roster = await page.locator('section.screen').innerText();
 check(/leaving 2\/3/.test(roster) && /hungry 1\/3/.test(roster), 'the Roster shows the hunger chips');
 await shot('roster');
 await click('tr.click:has-text("leaving")');
-await page.waitForSelector('text=Food (D-0426)');
+await page.waitForSelector('text=Food (D-0426, D-0449)');
 check(/will leave next week if Food is short again/.test(await page.locator('section.screen').innerText()), 'the merc card shows the Hungry thought');
 await shot('merc-hungry');
 await toBase();

@@ -495,7 +495,8 @@ function roomRelicMorale(s: GameState, u: Merc): number {
 
 /**
  * Step 5 (D-0291, D-0299, D-0300): Morale (a thrall's Terror) = the sum of its need (dread) scores + its room relic; mercs add
- * their traits (D-0298) and take the Food penalty at zero Food (D-0307: no other need has one). moraleLevel = the highest
+ * their traits (D-0298) and take the Food penalty at zero Food Morale (D-0307: no other need has one), so a ration eaten before
+ * the Mess Hall serves still takes it (D-0456 item 2). moraleLevel = the highest
  * level that score supports (it caps every trained skill, D-0298).
  */
 export function setMorale(s: GameState, ev: GameEvent[]): void {
