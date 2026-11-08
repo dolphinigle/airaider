@@ -1,6 +1,6 @@
 ---
 id: D-0464
-title: A unit's star is read from its skill stars, not the other way round; the ticket star guarantees a skill, the Inn and board quality tilt the roll (RimWorld potential)
+title: A unit's star is read from its skill stars, not the other way round; the ticket star guarantees a skill, higher-star tickets grow common as the game goes (RimWorld potential)
 status: proposed          # proposed | accepted | rejected | superseded
 date: 2026-11-08
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
