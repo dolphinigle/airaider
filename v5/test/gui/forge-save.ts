@@ -15,7 +15,7 @@ const [a, b] = s.roster.mercs as [Merc, Merc];
 a.skills.Smithing = { star: 3, level: 4, xp: 0 };
 b.skills.Crafting = { star: 2, level: 2, xp: 0 };
 b.skills.Cooking = { star: 3, level: 5, xp: 0 };
-for (const [star, level] of [[4, 9], [3, 6], [2, 4]] as const) s.roster.materials.push(newMaterial(s, star, level, `Unidentified material ${'★'.repeat(star)}: a strange find`));
+for (const [star, level] of [[4, 9], [3, 6], [2, 4]] as const) s.roster.materials.push(newMaterial(s, star, level, `Unidentified material ${'★'.repeat(star)}: a strange find`, [{ group: 'Trait', kind: 'Type', name: 'Tool', strength: 'probably' }, { group: 'Skill', name: 'Smithing', strength: 'guaranteed' }]));
 // a loose relic of the first building slot's Type, for the Stock screen's placement panel
 const ask = s.base.buildings['Work Yard']!.relicAsk[0]!;
 const loose: Relic = {
@@ -24,4 +24,4 @@ const loose: Relic = {
 };
 s.roster.relics.push(loose);
 writeFileSync(process.argv[2]!, JSON.stringify(s));
-console.log(`${s.roster.materials.map(g => `${g.name} ${g.star}★ ${g.affinities.join('/')}`).join(' · ')} · loose ${loose.type}`);
+console.log(`${s.roster.materials.map(g => `${g.name} ${g.star}★ ${g.leans.map(l => l.name).join('/')}`).join(' · ')} · loose ${loose.type}`);

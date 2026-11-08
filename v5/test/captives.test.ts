@@ -7,7 +7,7 @@ import { ALL_SKILLS, COMMON_SKILLS, GENDERS, JOBS, RACES, type SkillName } from 
 import { canWork, claimRungs, makeBuilding, rung, rungFor } from '../src/engine/base';
 import { captiveBuyerPrice, captiveDear, captiveMatches, captiveReach, dealBoard } from '../src/engine/contracts';
 import {
-  PIT, YARD, baseLevel, bestBase, captivePrice, drawKind, floorOf, lessonWeeks, newMerc, newTicket, penCap, pitOutput, restockMarket, sellables, ticketKinds, unknownValue,
+  PIT, YARD, unitStar, unitWorth, baseLevel, bestBase, captivePrice, drawKind, floorOf, lessonWeeks, newMerc, newTicket, penCap, pitOutput, restockMarket, sellables, ticketKinds, unknownValue,
 } from '../src/engine/roster';
 import { makeBoard } from '../src/engine/quest';
 import { idleUnits, resolveWeek } from '../src/engine/week';
@@ -28,9 +28,9 @@ function yard(seed = 5): GameState {
   s.base.buildings[YARD] = makeBuilding(YARD, 9);
   return s;
 }
-/** A captive put straight into the pens (the reveal and keep path has its own test). */
+/** A captive put straight into the pens (the reveal and keep path has its own test); `star` above 1: a Guaranteed Smithing lean at it (D-0466). */
 function pen(s: GameState, star = 1, dropLevel = 3): Merc {
-  const c = newMerc(s, { captive: true, star, dropLevel });
+  const c = newMerc(s, { captive: true, leans: star > 1 ? [{ group: 'Skill', name: 'Smithing', star, strength: 'guaranteed' }] : [], dropLevel });
   s.roster.pens.push(c);
   return c;
 }
@@ -136,7 +136,7 @@ describe('D-0428: Training Pit lessons (skill XP only)', () => {
     expect(after.level).toBe(before.level);
     expect(after.xp).toBe(0);
     expect(after.traits).toEqual(before.traits);
-    expect(after.star).toBe(before.star);
+    expect(unitStar(after)).toBe(unitStar(before));
     expect(Object.keys(after.skills).sort()).toEqual(Object.keys(before.skills).sort());
     for (const k of Object.keys(before.skills) as SkillName[]) if (k !== 'Cooking') expect(after.skills[k]).toEqual(before.skills[k]);
     expect(r.s.report!.lines.some(l => /Training Pit: .* \(captive\) Cooking \+\d+ XP/.test(l))).toBe(true);
@@ -165,14 +165,14 @@ describe('D-0428: Training Pit lessons (skill XP only)', () => {
 });
 
 describe('D-0428: the captive price', () => {
-  it('R x (1 + 0.15 x (best BASE skill - 1)); training raises it; the pens screen sells at it', () => {
+  it('R(1★) x its skills\' worth (D-0464 item 2) x (1 + 0.15 x (best BASE skill - 1)); training raises it; the pens screen sells at it', () => {
     let s = yard();
     const c = pen(s, 2.5, 6);
     for (const k of Object.keys(c.skills) as SkillName[]) c.skills[k]!.level = 1;
-    expect(captivePrice(c)).toBe(Math.round(P.captives.sell.mult * unknownValue(2.5, 6)));
+    expect(captivePrice(c)).toBe(Math.round(P.captives.sell.mult * unknownValue(1, 6) * unitWorth(c)));
     c.skills.Lore = { star: 3, level: 4, xp: 0 };
     expect(bestBase(c)).toBe(4);
-    const price = Math.round(P.captives.sell.mult * unknownValue(2.5, 6) * (1 + P.captives.sell.perSkill * 3));
+    const price = Math.round(P.captives.sell.mult * unknownValue(1, 6) * unitWorth(c) * (1 + P.captives.sell.perSkill * 3));
     expect(captivePrice(c)).toBe(price);
     s = on(s, 'pens');
     const sell = pick(s, x => x.cmd.t === 'sell' && x.cmd.id === c.id);
@@ -218,8 +218,8 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
       expect(captiveDear(s, o).map(c => c.name), o.text).toEqual([]);
     }
     expect(asks.some(o => o.cond)).toBe(true);
-    const floor = floorOf(2, 4, 3);
-    expect(floor).toBe(P.captives.sell.mult * unknownValue(2, 4) * (1 + P.captives.sell.perSkill * 2));
+    const floor = floorOf(2, 4, 3); // D-0464 item 2: a worth of 2 R(1★)s (its skills' stars)
+    expect(floor).toBe(P.captives.sell.mult * unknownValue(1, 4) * 2 * (1 + P.captives.sell.perSkill * 2));
     expect(captiveBuyerPrice(floor, false, 1)).toBe(Math.round(floor * P.contracts.captiveMult));
     expect(captiveBuyerPrice(floor, true, 1)).toBeGreaterThan(captiveBuyerPrice(floor, false, 1));
   });
@@ -239,7 +239,7 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
       }
     }
     expect(n).toBeGreaterThan(20);
-    expect([a, b, c].every(x => x.star === 2)).toBe(true);
+    expect([a, b, c].every(x => unitStar(x) >= 2)).toBe(true);
     // a captive kept after the deal and worth more than the price is not a fill (it sells for more at the Market)
     const o: CaptiveOffer = { id: 'o951', kind: 'captive', status: 'open', client: 'a collector', text: 'a collector wants a captive.', skill: 'Lore', level: 1, cond: null, price: captivePrice(a), until: s.week };
     expect(captiveMatches(s, o).map(x => x.id)).not.toContain(a.id);
@@ -367,7 +367,7 @@ describe('D-0428: the upgrade to a thrall', () => {
     s = play(s, up);
     const t = s.roster.thralls[0]!;
     expect(s.roster.pens).toHaveLength(0);
-    expect(t).toMatchObject({ id: before.id, name: before.name, star: before.star, thrall: true, level: 1, xp: 0 });
+    expect(t).toMatchObject({ id: before.id, name: before.name, skills: before.skills, thrall: true, level: 1, xp: 0 });
     expect(t.captive).toBeUndefined();
     expect(t.pitSkill).toBeUndefined();
     expect(t.skills).toEqual(before.skills);
@@ -416,7 +416,7 @@ describe('D-0428: the text UI', () => {
     for (const c of others) delete c.skills.Cooking;
     const o: CaptiveOffer = { id: 'o952', kind: 'captive', status: 'open', client: 'a spice merchant', text: 'a spice merchant wants a cook.', skill: 'Cooking', level: 3, cond: null, price: 400, until: s.week + 3 };
     s.contracts = { week: s.week, offers: [o], taken: { supply: 0, loan: 0, relic: 0, captive: 0, gold: 0 }, closed: '' };
-    s.roster.met.push(newMerc(s, { captive: true, star: 1, dropLevel: 3 }));
+    s.roster.met.push(newMerc(s, { captive: true, dropLevel: 3 }));
     s = on(s, 'pens');
     const text = renderScreen(s, choices(s));
     expect(text).toContain(`Upgrade: ${s.base.buildings[QUARTERS]!.rooms.filter(r => !r.occupant).length}`);

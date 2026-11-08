@@ -19,7 +19,10 @@ function pensBase(stars: number[], seed = 11): { s: GameState; caps: Merc[] } {
   const s = newGame({ seed });
   s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 14; s.gold = 30;
   s.base.buildings[YARD] = makeBuilding(YARD, 9);
-  const caps = stars.map(star => newMerc(s, { captive: true, star, dropLevel: 3 }));
+  // D-0466: a star above 1 is a Guaranteed skill lean at it (its best skill star at least that); a 1★ one keeps only plain 1½★ skills
+  // (D-0464: a unit's star is its best skill star)
+  const caps = stars.map(star => newMerc(s, { captive: true, leans: star > 1 ? [{ group: 'Skill', name: 'Smithing', star, strength: 'guaranteed' }] : [], dropLevel: 3 }));
+  for (const [i, c] of caps.entries()) if (stars[i] === 1) for (const k of Object.values(c.skills)) if (k!.star > 1.5) k!.star = 1.5;
   s.roster.pens.push(...caps);
   return { s, caps };
 }
@@ -122,7 +125,7 @@ describe('D-0428 S5: the auto-player with the pens', () => {
     stall(s, 'captive', false);
     expect(freePens(s)).toBeGreaterThan(0);
     expect(bought(playUntil(clone(s), () => false, 200).picked)).toBe(true);
-    while (freePens(s) > 0) s.roster.pens.push(newMerc(s, { captive: true, star: 3, dropLevel: 3 }));
+    while (freePens(s) > 0) s.roster.pens.push(newMerc(s, { captive: true, leans: [{ group: 'Skill', name: 'Smithing', star: 3, strength: 'guaranteed' }], dropLevel: 3 }));
     expect(bought(playUntil(s, () => false, 200).picked)).toBe(false);
   });
 });

@@ -18,7 +18,7 @@ import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent,
 import { chance, float, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
 import { activeNodes, buildingOutput, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
-import { baseLevel, captiveFloorAt, captiveMatches, captivePrice, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pitOutput, unknownValue } from '../roster';
+import { unitStar, baseLevel, captiveFloorAt, captiveMatches, captivePrice, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pitOutput, unknownValue } from '../roster';
 import { starText } from '../text';
 import { OFFICE, loansOf, offerById } from './read';
 
@@ -245,7 +245,7 @@ export function contractsChoices(s: GameState): Choice[] {
         const floor = captivePrice(c);
         out.push({
           id: `cc${n}u${idNum(c.id)}`, group: 'contracts', cmd: { t: 'offer', offer: o.id, unit: c.id },
-          label: `Sell ${c.name} ${starText(c.star)} (${o.skill} ${baseLevel(c, o.skill as SkillName)}) to ${o.client} for ${o.price} gold, for good (Market floor ${floor})${c.pitSkill ? `; their ${c.pitSkill} lesson ends` : ''}`,
+          label: `Sell ${c.name} ${starText(unitStar(c))} (${o.skill} ${baseLevel(c, o.skill as SkillName)}) to ${o.client} for ${o.price} gold, for good (Market floor ${floor})${c.pitSkill ? `; their ${c.pitSkill} lesson ends` : ''}`,
           preview: { gold: o.price, leaves: c.name, floor, unit: c.id, matches: captiveMatches(s, o).map(x => x.name) },
         });
       }

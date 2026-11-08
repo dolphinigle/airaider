@@ -7,7 +7,7 @@
 
 import type { Choice } from '../../engine/types';
 import { RELIC_SKILLS, RELIC_TYPES, TYPE_SKILLS } from '../../engine/data';
-import { P, askedBy, baseLevel, bestForger, draftRelic, forgeOpen, forgePreview, forgeStarCap, lastForged, normDraft, starText } from '../../engine/index';
+import { P, askedBy, baseLevel, bestForger, draftRelic, forgeOpen, forgePreview, forgeStarCap, lastForged, normDraft, skillLean, starText, typeCostText } from '../../engine/index';
 import { byId, r1 } from '../look';
 import { ChoiceBtn } from '../ui';
 import { ScreenHead } from './common';
@@ -52,7 +52,7 @@ export function Forge({ s, cs, send }: ScreenProps) {
                 <select id="fty" className="csel" value={d.type} onChange={e => { const c = pick(`fty${RELIC_TYPES.indexOf(e.target.value as never) + 1}`); if (c) send(c); }}>
                   {RELIC_TYPES.map(t => {
                     const b = bestForger(s, t), n = askedBy(s, t);
-                    return <option key={t} value={t}>{t}{p.material.affinities.includes(t) ? ' · free' : ' · +½★'} · {n.open ? `${n.open} empty slot${n.open > 1 ? 's' : ''}` : n.all ? `${n.all} taken slot${n.all > 1 ? 's' : ''}` : 'no slot'} · {b.name} {b.skill} {b.level}</option>;
+                    return <option key={t} value={t}>{t} · {typeCostText(p.material, t)} · {n.open ? `${n.open} empty slot${n.open > 1 ? 's' : ''}` : n.all ? `${n.all} taken slot${n.all > 1 ? 's' : ''}` : 'no slot'} · {b.name} {b.skill} {b.level}</option>;
                   })}
                 </select>
               </div>
@@ -65,7 +65,7 @@ export function Forge({ s, cs, send }: ScreenProps) {
                 <span className="row">
                   <select id="fsk" className="csel" value={d.skill ?? ''} onChange={e => { const v = e.target.value; const c = pick(v ? `fsk${RELIC_SKILLS.indexOf(v) + 1}` : 'fsk0'); if (c) send(c); }}>
                     <option value="">left to chance (usually a leaning, 1★)</option>
-                    {RELIC_SKILLS.map(k => <option key={k} value={k}>{k}{p.material.leans.includes(k) ? ' (leans: cheaper)' : ''}</option>)}
+                    {RELIC_SKILLS.map(k => <option key={k} value={k}>{k}{skillLean(p.material, k) ? ' (Skill lean: cheaper)' : ''}</option>)}
                   </select>
                   <select aria-label="Skill quality stars" className="csel" value={d.stars} disabled={!d.skill} onChange={e => { const c = pick(`fst${e.target.value}`); if (c) send(c); }}>
                     {Array.from({ length: forgeStarCap(p.material) }, (_, i) => <option key={i} value={i + 1}>{starText(i + 1)}</option>)}

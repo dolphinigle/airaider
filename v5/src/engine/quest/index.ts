@@ -11,7 +11,7 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power } from '../fight';
-import { buyWare, effLevelText, innFloorStar, maxHp, pensOpen, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
+import { buyWare, effLevelText, innFloorStar, ticketShown, maxHp, pensOpen, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
 import { awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { eventMarket, merchantStall, quietRoad } from '../events/read';
@@ -94,7 +94,7 @@ export function questChoices(s: GameState): Choice[] {
   if (s.phase === 'plan' && sc === 'market') {
     q.market.forEach((w, i) => {
       const o = wareOffer(s, w); // D-0329: the small stock without a Trader, the full stall with one
-      if (!o.why) out.push({ id: `w${i + 1}`, label: `Buy ${w.premium ? 'premium ' : ''}${w.ticket ? w.ticket.text : `${o.qty} ${w.good}`} for ${o.price} gold`, group: 'buy', cmd: { t: 'buyWare', ware: w.id }, preview: { price: o.price, qty: o.qty } });
+      if (!o.why) out.push({ id: `w${i + 1}`, label: `Buy ${w.premium ? 'premium ' : ''}${w.ticket ? ticketShown(w.ticket) : `${o.qty} ${w.good}`} for ${o.price} gold`, group: 'buy', cmd: { t: 'buyWare', ware: w.id }, preview: { price: o.price, qty: o.qty } });
     });
   }
   if (s.phase === 'plan' && (sc === 'market' || sc === 'unknowns' || sc === 'pens')) {
@@ -178,7 +178,7 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
       const t = newTicket(s, 'recruit', innFloorStar(s), 1, 'inn');
       s.roster.tickets.push(t);
       tally(s, 'unknown');
-      ev.push({ t: 'info', text: `The Inn: ${t.text}.` });
+      ev.push({ t: 'info', text: `The Inn: ${ticketShown(t)}.` });
     }
   }
   // D-0320: the Market restocks weekly once built (quests.md Open details: no stall before the Market stands)

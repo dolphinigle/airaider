@@ -280,7 +280,7 @@ describe('D-0406: Need Drain and Need Met Free', () => {
     force(s, 'need.food.free');
     s.week = 13;
     drawEvents(s, []);
-    expect(s.events.active.some(a => a.id === 'need.food.free')).toBe(false);
+    expect(s.events.active.some(a => a.id === 'need.food.free' && a.week !== 13)).toBe(false); // gone unless the new deal drew it again
     expect(feed(null).used).toBeGreaterThan(0); // a plain week draws again
     // and through the weekly path: the free week's event is not in force once the next week begins
     let g = newGame({ seed: 6 }), guard = 0;

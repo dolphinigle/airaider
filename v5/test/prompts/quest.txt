@@ -5,16 +5,17 @@ You write text for a gritty fantasy mercenary game. Plain, concrete words. The g
 Voice: a plain notice a town crier shouts, one breath. Lines from other quests, for the voice only:
 "Bandits infest a deep cave rumoured full of riches!" "Hunt the wolf that drags off the miller's goats!"
 
-A quest card on the company's board. Foes: the undead. Place: the old mill. A hard job.
-The card may mention scarecrow or masks, as plain things in the place.
+A quest card on the company's board. Foes: something nobody can name. Place: the quarry. A fair job.
+The card may mention teeth or masks, as plain things in the place.
 
-mods: the two fight twists that fit these foes best, from: Thorns (foes that hurt whoever hits them), Single target (one big foe), Evasive (foes that are hard to hit), Swarm (many weak foes). Pick Swarm or Single target, not both.
+mods: the fight twist that fits these foes best, from: Regenerating (foes that heal), Single target (one big foe), Evasive (foes that are hard to hit), Swarm (many weak foes).
 checks: the two skills the squad must use on the way, fitting the place, from: Doctor (wounds and sickness), Nature (plants and weather).
-foes: three names, one per kind of foe the squad fights: singular, one to three words, as "Bone Hound", fitting the place and the twists.
-boss: the name of the boss in the last fight, one to three words, built on the word Glutton.
+pair: what these strange foes are weak to and resist, from: "no weakness, no resistance", "weak to fire, resists chaos", "weak to fire, resists lightning", "weak to fire, resists physical".
+foes: two names, one per kind of foe the squad fights: singular, one to three words, as "Bone Hound", fitting the place and the twists.
+boss: the name of the boss in the last fight, one to three words, built on the word Hermit.
 title: the card's headline, two to four plain words naming the foes, the place or the prize.
-hook: the card's text, one plain clause under fourteen words ending in "!": the foes, the place, and the job: take back something stolen.
-drops: a line for each find the squad can bring home (a common recruit (a person), a common recruit (a person), in this order): under ten words on how it looks and where it waits, shaped "a [look] [person or thing] from [a spot there]". Call a person by their trade or their look.
+hook: the card's text, one plain clause under fourteen words ending in "!": the foes, the place, and the job: rescue someone taken.
+drops: a line for each find the squad can bring home (a common recruit (a person)): under ten words on how it looks and where it waits, shaped "a [look] [person or thing] from [a spot there]". Call a person by their trade or their look.
 
 === schema
 {
@@ -23,6 +24,7 @@ drops: a line for each find the squad can bring home (a common recruit (a person
  "required": [
   "mods",
   "checks",
+  "pair",
   "foes",
   "boss",
   "title",
@@ -35,14 +37,14 @@ drops: a line for each find the squad can bring home (a common recruit (a person
    "items": {
     "type": "string",
     "enum": [
-     "Thorns",
+     "Regenerating",
      "Single target",
      "Evasive",
      "Swarm"
     ]
    },
-   "minItems": 2,
-   "maxItems": 2
+   "minItems": 1,
+   "maxItems": 1
   },
   "checks": {
    "type": "array",
@@ -56,13 +58,22 @@ drops: a line for each find the squad can bring home (a common recruit (a person
    "minItems": 2,
    "maxItems": 2
   },
+  "pair": {
+   "type": "string",
+   "enum": [
+    "no weakness, no resistance",
+    "weak to fire, resists chaos",
+    "weak to fire, resists lightning",
+    "weak to fire, resists physical"
+   ]
+  },
   "foes": {
    "type": "array",
    "items": {
     "type": "string"
    },
-   "minItems": 3,
-   "maxItems": 3
+   "minItems": 2,
+   "maxItems": 2
   },
   "boss": {
    "type": "string"
@@ -78,8 +89,8 @@ drops: a line for each find the squad can bring home (a common recruit (a person
    "items": {
     "type": "string"
    },
-   "minItems": 2,
-   "maxItems": 2
+   "minItems": 1,
+   "maxItems": 1
   }
  }
 }

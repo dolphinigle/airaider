@@ -48,7 +48,8 @@ describe('D-0367: the Prestige ladder', () => {
     s.base.prestige.held = rung(0).at;
     expect(pay(s)).toHaveLength(1);
     const t =s.roster.tickets.at(-1)!;
-    expect(t).toMatchObject({ kind: 'recruit', star: 3, from: 'prestige' });
+    expect(t).toMatchObject({ kind: 'recruit', from: 'prestige' });
+    expect(t.star).toBeGreaterThanOrEqual(3); // D-0466: computed from its leans; the rung's star is a Guaranteed lean
     expect(rungsPaid(s)).toBe(1);
     s.base.prestige.held = 10;
     expect(pay(s)).toEqual([]);

@@ -128,7 +128,8 @@ describe('D-0390: support falls after the level was earned', () => {
     const left = s.history.at(-1)!;
     expect(left.xpBlocked).toBe(s.roster.mercs.filter(m => xpBar(m).blocked).length);
     expect(xpBar(s.roster.mercs[0]!).frozen).toBe(true);
-    expect(xpBar(s.roster.mercs[1]!).blocked).toBe(false);
+    const m1 = s.roster.mercs[1]!; // a ready click unless the week left its Morale below Lv 2's need
+    expect(xpBar(m1).blocked).toBe(m1.morale < P.morale.forLevel[2]!);
     expect(left.xpBlocked).toBeGreaterThanOrEqual(1);
     expect(s.roster.mercs[0]!.xp).toBe(10);                                          // frozen: nothing gained, nothing lost
   });

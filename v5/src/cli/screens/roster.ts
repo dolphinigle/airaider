@@ -4,7 +4,7 @@ import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ABILITIES, ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import {
   P, voiceExamples, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
-  relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext,
+  relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar,
   equipText, hungerStatus, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText,
 } from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
@@ -13,7 +13,8 @@ import { mercLine, r1, type Render } from './common';
 export function metLines(s: GameState): string[] {
   const ro = s.roster;
   if (!ro.met.length) return [];
-  const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(m.star)}: ${unitSummary(m)}\n     ${m.backstory}${m.persona ? `\n     ${m.persona}` : ''}`)];
+  // D-0466, D-0467: the ticket's leans as given, each with its roll (the reveal output)
+  const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(unitStar(m))}: ${unitSummary(m)}\n     Ticket leans: ${leanResultsText(m.leans)}\n     ${m.backstory}${m.persona ? `\n     ${m.persona}` : ''}`)];
   if (ro.met.some(m => !m.captive) && freeRooms(s) <= 0) out.push(`  ${housingFull(s, 'room')}`);
   if (ro.met.some(m => m.captive) && freePens(s) <= 0) out.push(`  ${pensFull(s)}`); // D-0428: a captive Stranger is kept into a pen
   return out;
@@ -33,7 +34,7 @@ function mercCard(s: GameState, m: Merc): string[] {
   const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k)); // D-0332: battle skills sit in the skills list too
   return [
     mercLine(s, m),
-    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(m.star)} · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · next level needs ${m.thrall ? 'Terror' : 'Morale'} ${P.morale.forLevel[m.level + 1] ?? '-'} (has ${r1(m.morale)}) · wage ${wage(m)} · joined week ${m.joined}`,
+    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · next level needs ${m.thrall ? 'Terror' : 'Morale'} ${P.morale.forLevel[m.level + 1] ?? '-'} (has ${r1(m.morale)}) · wage ${wage(m)} · joined week ${m.joined}`,
     ...(xpBar(m).why ? [`  XP bar (D-0390, one level held): ${xpBar(m).why}`] : []),
     ...hungerStatus(m).map(h => `  ${h.text} (D-0426, D-0449)`),
     `  ${m.backstory}`,
@@ -54,7 +55,7 @@ function mercCard(s: GameState, m: Merc): string[] {
 function captiveCard(s: GameState, c: Merc): string[] {
   const row = (k: SkillName): string => { const v = c.skills[k]!; return `${k} ${starText(v.star)} L${v.level} /cap ${starCap(v.star)} ${skillAttr(k)} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}`; };
   return [
-    `${c.name} ${starText(c.star)}: ${unitSummary(c)}`,
+    `${c.name} ${starText(unitStar(c))}: ${unitSummary(c)}`,
     `  ${captiveStatus(s, c)}`,
     `  ${c.backstory}`,
     ...(c.persona ? [`  ${c.persona}`] : []),
@@ -94,7 +95,8 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
   },
   unknowns: s => {
     const ro = s.roster, out: string[] = [];
-    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} · Lv ${t.level} · from ${t.from}${rareTicket(t) ? ' · RARE FIND' : ''}`)); // D-0426 item 4
+    // D-0466, D-0467: each Unknown's leans as data beside its flavor line; a unit ticket's star is computed from them, a Material's is inherent
+    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} · Lv ${t.level} · from ${t.from}${rareTicket(t) ? ' · RARE FIND' : ''} · ${ticketValue(t)}g\n     leans: ${leansText(t.leans)}${t.kind === 'material' ? ` · base star ${starText(t.star)} (the reveal can climb it)` : ''}`)); // D-0426 item 4
     out.push(...metLines(s));
     if (ro.materials.length) out.push(`Materials (${forgeOpen(s) ? 'forge them at the Smithy (base: forge)' : 'forge them once a Smithy stands'}, or sell at the Market):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
     if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${starText(x.star)} (${relicSummary(x)})${x.slot ? ' · placed' : ''}`));

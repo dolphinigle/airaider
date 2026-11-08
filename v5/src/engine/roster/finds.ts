@@ -9,15 +9,16 @@ import { P } from '../params';
 import type { FindAt, FindKind, GameEvent, GameState, Ticket } from '../types';
 import { starText } from '../text';
 import { materialSummary } from './forge';
+import { leanResultsText, leansText } from './tickets';
 import { relicSummary, unitSummary } from './index';
 
 const WORD: Record<FindKind, string> = { recruit: 'recruit', captive: 'captive', material: 'Material', relic: 'relic' };
 /** A star as a number for a headline and a rung's prize ("4★", "3½★"; the screens' ★★★★ rows stay for lists). */
 export const starNum = (n: number): string => `${Math.floor(n)}${n % 1 ? '½' : ''}★`;
 
-/** A rare Unknown (D-0426 item 4): every material one, a recruit or captive whose floor star is P.finds.ticketStar or more. */
+/** A rare Unknown (D-0426 item 4): every material one, a recruit or captive whose star (computed from its leans, D-0466) is P.finds.ticketStar or more. */
 export const rareTicket = (t: Pick<Ticket, 'kind' | 'star'>): boolean => t.kind === 'material' || t.star >= P.finds.ticketStar;
-/** A rare reveal (D-0426 item 4): every Material and relic, a recruit or captive met at P.finds.revealStar or more. */
+/** A rare reveal (D-0426 item 4): every Material and relic, a recruit or captive whose best skill star (D-0464's readout) is P.finds.revealStar or more. */
 export const rareReveal = (kind: FindKind, star: number): boolean => kind === 'material' || kind === 'relic' || star >= P.finds.revealStar;
 
 /** The engine's headline for a find: "A rare find: a material Unknown!", "A 3½★ recruit!", "A Prestige prize: a 3★ relic!". */
@@ -44,11 +45,12 @@ export const rareDrops = (tickets: readonly Ticket[]): { ticket: Ticket; headlin
 export function findView(s: GameState, f: { kind: FindKind; ref: string }): { name: string; lines: string[]; where: string } | null {
   const ro = s.roster;
   const t = ro.tickets.find(x => x.id === f.ref);
-  if (t) return { name: t.text, lines: [`Lv ${t.level}, floor ${starText(t.star)} (the reveal climbs from it, never below)`], where: 'Unknowns: meet or identify it' };
+  // D-0466: a unit ticket's star is computed from its leans; a Material's is inherent and the reveal can climb it
+  if (t) return { name: t.text, lines: [`Lv ${t.level}, ${t.kind === 'material' ? `base star ${starText(t.star)} (the reveal climbs from it, never below)` : `star ${starText(t.star)} from its leans`}`, `Leans: ${leansText(t.leans)}`], where: 'Unknowns: meet or identify it' };
   const m = [...ro.met, ...ro.pens, ...ro.mercs, ...ro.thralls].find(x => x.id === f.ref);
   if (m) {
     const where = ro.met.includes(m) ? (m.captive ? 'just met: keep it in a pen, sell it or let it go' : 'just met: hire it or let it go') : ro.pens.includes(m) ? 'in the pens' : ro.thralls.includes(m) ? 'in the cells' : 'on the roster';
-    return { name: m.name, lines: [unitSummary(m), ...(m.backstory ? [m.backstory] : [])], where };
+    return { name: m.name, lines: [unitSummary(m), `Ticket leans: ${leanResultsText(m.leans)}`, ...(m.backstory ? [m.backstory] : [])], where };
   }
   const g = ro.materials.find(x => x.id === f.ref);
   if (g) return { name: `${g.name} ${starText(g.star)}`, lines: [materialSummary(g), ...(g.text ? [g.text] : [])], where: s.base.buildings.Smithy ? 'Materials: forge it at the Smithy' : 'Materials: forge it once a Smithy stands' };

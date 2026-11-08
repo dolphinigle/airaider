@@ -1,11 +1,11 @@
 // Text views of the quest module's screens: board, run, reward, market (quest agent's file).
 
 import type { Drop, GameState, Quest, QuestNode } from '../../engine/types';
-import { P, checkPreview, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, traderAtWork, wareOffer, merchantStall, isHalt } from '../../engine/index';
+import { P, checkPreview, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, merchantStall, isHalt } from '../../engine/index';
 import { mercLine, unitName, type Render } from './common';
 import { metLines } from './roster';
 
-const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : d.ticket.text);
+const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : ticketShown(d.ticket)); // D-0466: its leans as data
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
 
 function nodeText(n: QuestNode): string {
@@ -57,7 +57,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     return [
       `${run.quest.title} · ${run.quest.difficulty} Lv ${run.quest.level} ${starText(run.quest.star)} · ${line}`,
       `Squad: ${run.squad.map(id => `${unitName(s, id)} ${run.deaths.includes(id) ? 'DEAD' : `${run.hp[id]} HP`}${run.injuries[id]?.length ? ` (+${run.injuries[id]!.length} inj)` : ''}`).join(' · ')}`,
-      `Banked: ${run.banked.gold} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.map(t => `, ${t.text}`).join('')}`,
+      `Banked: ${run.banked.gold} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.map(t => `, ${ticketShown(t)}`).join('')}`,
       ...run.log.slice(-8).map(l => '  ' + l),
       ...nextCheck(s),
     ];
@@ -68,8 +68,8 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const goods = Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`).join(', ');
     return [
       `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns`,
-      ...run.banked.tickets.map(t => `  Unknown: ${t.text}`),
-      ...rareDrops(run.banked.tickets).map(x => `  *** ${x.headline.toUpperCase()} *** ${x.ticket.text} (Lv ${x.ticket.level})`), // D-0426 item 4: the rare find's moment
+      ...run.banked.tickets.map(t => `  Unknown: ${ticketShown(t)}`),
+      ...rareDrops(run.banked.tickets).map(x => `  *** ${x.headline.toUpperCase()} *** ${ticketShown(x.ticket)} (Lv ${x.ticket.level})`), // D-0426 item 4: the rare find's moment
       ...run.squad.map(id => `  ${unitName(s, id)}${run.deaths.includes(id) ? ' DIED' : ''}${run.injuries[id]?.length ? ` · injured: ${run.injuries[id]!.join(', ')}` : ''}${run.skillUse[id]?.length ? ` · used ${[...new Set(run.skillUse[id])].join(', ')}` : ''}`),
       ...run.log.map(l => '  · ' + l),
       ...metLines(s),
@@ -83,7 +83,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     if (isHalt(s)) out.push(`Winter (D-0426): food costs ×${P.calendar.winterFoodMult} this week (no food is gathered).`);
     out.push(...m.map((w, i) => {
       const o = wareOffer(s, w), more = !trader && w.small ? ` (${w.qty} with the Trader, ${w.price} gold)` : '';
-      return `  ${i + 1}. ${w.premium ? 'PREMIUM ' : ''}${w.ticket ? `${w.ticket.text} · Lv ${w.ticket.level}` : `${o.qty} ${w.good}`} · ${o.price} gold${more}${o.why ? ` · ${o.why.toUpperCase()}` : ''}`;
+      return `  ${i + 1}. ${w.premium ? 'PREMIUM ' : ''}${w.ticket ? `${ticketShown(w.ticket)} · Lv ${w.ticket.level}` : `${o.qty} ${w.good}`} · ${o.price} gold${more}${o.why ? ` · ${o.why.toUpperCase()}` : ''}`;
     }));
     return out;
   },

@@ -124,7 +124,7 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
 
   it('a met recruit takes the AI\'s skill picks from its deal, then asks for its abilities; a hired one keeps its skills', () => {
     let s = newGame({ seed: 3 });
-    s.roster.tickets.push({ id: 'tx', kind: 'recruit', star: 3, level: 1, text: 'Stranger ★★★ (recruit): a tall woman with a crossbow', from: 'inn', week: 1 });
+    s.roster.tickets.push({ id: 'tx', kind: 'recruit', star: 3, level: 1, leans: [], text: 'Stranger ★★★ (recruit): a tall woman with a crossbow', from: 'inn', week: 1 });
     s.screen = { name: 'unknowns' };
     s = step(s, choices(s).find(c => c.cmd.t === 'reveal' && c.cmd.ticket === 'tx')!.cmd).state;
     const req = aiRequests(s).find(r => r.kind === 'recruit' && !r.fixed)!;
@@ -132,7 +132,7 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     const m0 = s.roster.met[0]!, out = fakeOut(promptFor(req).schema as Sc, '', true) as Record<string, unknown>;
     const s2 = step(s, { t: 'aiText', id: req.id, out }).state, m = s2.roster.met[0]!;
     if (req.work.n) for (const k of out.work as string[]) expect(m.skills[k as keyof typeof m.skills]).toBeTruthy();
-    expect(m.skills[req.wild as keyof typeof m.skills]).toBeTruthy();
+    for (const k of req.known) expect(m.skills[k as keyof typeof m.skills]).toBeTruthy(); // D-0466: the given facts (the wild, a lean's skill) stand
     expect(m.name).not.toBe(m0.name);
     expect(m.backstory).toBe('A cold wind moves through the reeds.');
     expect(s2.rng).toEqual(s.rng); // ui-ai.md checklist 18

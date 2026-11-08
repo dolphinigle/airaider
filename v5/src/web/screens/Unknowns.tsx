@@ -4,11 +4,11 @@
 // Materials (forged at the Smithy's forge, D-0427) and relics.
 
 import type { GameState, Merc } from '../../engine/types';
-import { freePens, freeRooms, housingFull, penCap, pensFull, rareTicket, relicSummary, starText, ticketValue, unitSummary, wage } from '../../engine/index';
+import { freePens, freeRooms, housingFull, penCap, pensFull, rareTicket, relicSummary, starText, ticketValue, unitSummary, wage, unitStar } from '../../engine/index';
 import { KIND_ICON, byId, cap, findChoice } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
-import { MaterialCard, Rest, relicWhere } from './parts';
+import { LeanChips, MaterialCard, Rest, relicWhere } from './parts';
 import type { ScreenProps } from './props';
 
 const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive (kept in a pen)', material: 'material (forge at the Smithy)' };
@@ -20,7 +20,7 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
     <div className="metcard">
       <Splash m={m} name={m.name} className="metsplash" />
       <div>
-        <b>{m.name}</b> <Stars n={m.star} /> <span className="note">{m.captive ? 'captive · no wage' : `Lv ${m.level} · wage ${wage(m)}g/wk`}</span>
+        <b>{m.name}</b> <Stars n={unitStar(m)} /> <span className="note">{m.captive ? 'captive · no wage' : `Lv ${m.level} · wage ${wage(m)}g/wk`}</span>
         <p className="note">{unitSummary(m)}</p>
         <Profile m={m} />
         <Poses m={m} />
@@ -42,15 +42,15 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen">
       <ScreenHead title="Unknowns" crumb={`Base › Unknowns · ${ro.tickets.length} to reveal`} cs={cs} send={send} right={all && <ChoiceBtn c={all} send={send} kind="small go">Meet and identify all {ro.tickets.length}</ChoiceBtn>} />
-      <p className="note">Strangers to meet and things to identify (D-0304). A reveal is instant and climbs from the star shown; the line never lies. Recruits never sell; captive Strangers (kept into a pen once met), relics and materials sell at their floor.</p>
+      <p className="note">Strangers to meet and things to identify (D-0304). A reveal is instant: each lean applies at its strength, and a starred lean that applies is a floor (D-0466). A Material's star is inherent and can climb. Recruits never sell; captive Strangers (kept into a pen once met), relics and materials sell at their floor.</p>
       {ro.tickets.length ? (
         <div className="scroll"><table className="tbl">
-          <thead><tr><th>Unknown</th><th>Kind</th><th>Lv</th><th>From</th><th>Floor</th><th /></tr></thead>
+          <thead><tr><th>Unknown</th><th>Kind</th><th>Lv</th><th>From</th><th>Value</th><th /></tr></thead>
           <tbody>{ro.tickets.map(t => {
             const rv = findChoice(cs, 'reveal', c => c.ticket === t.id), sell = sellOf(t.id);
             return (
               <tr key={t.id}>
-                <td>{KIND_ICON[t.kind]} {t.text}{rareTicket(t) && <span className="chip rare" title="A rare find (D-0426)"> ✨ rare</span>}</td>
+                <td>{KIND_ICON[t.kind]} {t.text}{rareTicket(t) && <span className="chip rare" title="A rare find (D-0426)"> ✨ rare</span>}<div><LeanChips leans={t.leans ?? []} /></div></td>
                 <td>{KIND_WORD[t.kind]} <span className="stars">{starText(t.star)}</span></td>
                 <td className="num">{t.level}</td>
                 <td className="note">{cap(t.from)}, wk {t.week}</td>
@@ -91,7 +91,7 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
             <h3>Kept thralls</h3>
             {ro.thralls.map(m => {
               const sell = sellOf(m.id);
-              return <div key={m.id} className="irow"><span className="row"><Face m={m} /> <b>{m.name}</b> <Stars n={m.star} /> <span className="note">Lv {m.level}</span></span>{sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}</div>;
+              return <div key={m.id} className="irow"><span className="row"><Face m={m} /> <b>{m.name}</b> <Stars n={unitStar(m)} /> <span className="note">Lv {m.level}</span></span>{sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}</div>;
             })}
           </div>
         )}

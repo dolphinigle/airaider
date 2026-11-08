@@ -25,6 +25,9 @@ export {
   hungerStatus, leavingMercs, restHp, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,
   PIT, YARD, bestBase, buyerFit, captiveBuyers, captiveLesson, captivePrice, captiveStatus, captiveWants, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitSeatsFree, pitStudents, upgradeBlock, upgradeLine,
+  // D-0466, D-0464 (roster/tickets.ts): leans, strengths, the curve and floor, the computed ticket star, words for the chips; the unit star readout
+  STRENGTHS, STRENGTH_WORD, curveText, firstType, leanChance, leanName, leanResultText, leanResultsText, leanText, leansText, plainTicketValue, skillLean, skillLeans, starCurve, ticketShown,
+  typeCost, typeCostText, typeLean, typeLeans, unitStar, unitTicketStar, unitWorth,
   ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
 } from './roster';
 export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';

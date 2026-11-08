@@ -1,5 +1,5 @@
-// engine/roster/forge: Materials and the relic forge (D-0427; docs/design/forge.md). A Material is the find (its found qualities,
-// Type affinities and Skill leanings never change); the forge is the last, legible step: pick the Type first, optionally name
+// engine/roster/forge: Materials and the relic forge (D-0427; docs/design/forge.md). A Material is the find (its found qualities
+// and its ticket's Type and Skill leans never change, D-0466); the forge is the last, legible step: pick the Type first, optionally name
 // the forged Skill quality and its stars, see the expected Craftsmanship, its spread and the gold cost, then commit. Picks always
 // land and cost Craftsmanship; Craftsmanship is drawn from a bell curve around the shown value; the roster's best relevant skill
 // is a threshold, not a slope (BT-010). Every number is P.forge (placeholders from the E-0103 mock for the balancer).
@@ -9,10 +9,11 @@
 import { P } from '../params';
 import { chance, float, int, pick, weighted, type RngState } from '../rng';
 import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TRAITS, RELIC_TYPES, TYPE_SKILLS, type QualityGroup, type RelicTrait, type RelicType, type WorkSkill } from '../data';
-import type { Choice, ForgeDraft, GameEvent, GameState, Material, Quality, Relic, TicketKind } from '../types';
+import type { Choice, ForgeDraft, GameEvent, GameState, Lean, LeanResult, Material, Quality, Relic, TicketKind } from '../types';
 import { err, idNum, newId, round1, tally } from '../util';
 import { forgeRequest, materialLead, materialName, relicName, starText, ticketLine } from '../text';
-import { baseLevel, levelStarCap, rollStar } from './index';
+import { baseLevel, climbStar, levelStarCap } from './index';
+import { STRENGTH_WORD, dealMaterialLeans, leanChance, leanResultsText, rollCurve, rollLeans } from './tickets';
 import { fitLines, openSlots, relicIn, slotAsk, slotName } from '../base';
 import { pensOpen } from './captives';
 
@@ -40,31 +41,61 @@ function pickSome<T>(r: RngState, xs: readonly T[], n: number): T[] {
   return out;
 }
 
-/** The found qualities: 1–2 from Element, Style and Attribute, one per group, stars tilted by the star and capped by the level. */
-export function rollFound(r: RngState, star: number, level: number): Quality[] {
-  const f = P.forge, n = weighted(r, f.foundCount.map((_, i) => i + 1), k => f.foundCount[k - 1]!);
-  return pickSome(r, FOUND_GROUPS as readonly QualityGroup[], n).map(group => ({ group, value: pick(r, QUALITY_VALUES[group]), star: rollStar(r, star, 1, levelStarCap(level)) }));
+/**
+ * The found qualities (D-0427, D-0466 items 3, 6): 1–2 from Element, Style and Attribute, one per group; each found-quality lean
+ * that applied is one of them, its star on the one curve from 1★ with the stars below the lean removed (a floor); the rest roll
+ * free on the one curve (D-0464). Every star is capped by the level (D-0299's table).
+ */
+export function rollFound(r: RngState, level: number, leans: readonly LeanResult[] = []): Quality[] {
+  const f = P.forge, cap = levelStarCap(level), hit = leans.filter(l => l.hit && l.star != null && l.group !== 'Skill' && l.group !== 'Trait');
+  const n = Math.max(hit.length, weighted(r, f.foundCount.map((_, i) => i + 1), k => f.foundCount[k - 1]!));
+  const out: Quality[] = hit.map(l => ({ group: l.group as QualityGroup, value: l.name, star: rollCurve(r, l.star!, cap, 1) }));
+  const free = (FOUND_GROUPS as readonly QualityGroup[]).filter(g => !out.some(q => q.group === g));
+  for (const group of pickSome(r, free, n - out.length)) out.push({ group, value: pick(r, QUALITY_VALUES[group]), star: rollCurve(r, 1, cap, 1) });
+  return out;
 }
 
-/** D-0427: an identified Material from a material Unknown at its climbed star (the reveal). */
-export function rollMaterial(r: RngState, star: number, level: number): Pick<Material, 'qualities' | 'affinities' | 'leans'> {
-  const f = P.forge, qualities = rollFound(r, star, level);
-  const affinities = pickSome(r, RELIC_TYPES, int(r, f.affinities[0]!, f.affinities[1]!));
-  const leans = pickSome(r, RELIC_SKILLS, int(r, f.leans[0]!, f.leans[1]!));
-  return { qualities, affinities, leans };
+/**
+ * D-0427, D-0466: a Material's rolls at its reveal: its found-quality leans' strengths first (a Type or Skill lean is not rolled:
+ * it keeps its strength for the forge, item 5), then its inherent star's climb (the pull ladder, D-0304, item 8: the leans do
+ * not change), then the found qualities. `climb` false: no ladder (a Prestige prize relic: its star is the rung's).
+ */
+export function rollMaterial(r: RngState, star: number, level: number, leans: readonly Lean[], climb = true): Pick<Material, 'star' | 'qualities' | 'leans'> {
+  const rolled = leans.map(l => (l.star != null && l.group !== 'Skill' ? rollLeans(r, [l])[0]! : { ...l, hit: true }));
+  const top = climb ? climbStar(r, star) : star, qualities = rollFound(r, level, rolled);
+  const got = (l: LeanResult): LeanResult => { const q = qualities.find(x => x.group === l.group && x.value === l.name); return l.star != null && q ? { ...l, got: q.star } : l; };
+  return { star: top, qualities, leans: rolled.map(got) };
 }
 
-/** D-0427: a Material, made at the reveal of a material Unknown. Its fallback name is its lead found quality and a stuff noun. */
-export function newMaterial(s: GameState, star: number, level: number, text: string): Material {
-  const id = newId(s, 'g'), rolled = rollMaterial(s.rng, star, level);
-  return { id, name: materialName(s, id, materialLead(rolled.qualities)), star, level, ...rolled, text };
+/** D-0427: a Material, made at the reveal of a material Unknown (its inherent star, level, line and leans). Its fallback name is its lead found quality and a stuff noun. */
+export function newMaterial(s: GameState, star: number, level: number, text: string, leans: readonly Lean[] = []): Material {
+  const id = newId(s, 'g'), rolled = rollMaterial(s.rng, star, level, leans);
+  return { id, name: materialName(s, id, materialLead(rolled.qualities)), level, ...rolled, text };
 }
+
+/** D-0466 item 5: a Material's Type leans and Skill leans (unstarred: they keep their strength for the forge). */
+export const typeLeans = (g: Pick<Material, 'leans'>): LeanResult[] => (g.leans ?? []).filter(l => l.group === 'Trait' && l.kind === 'Type');
+export const skillLeans = (g: Pick<Material, 'leans'>): LeanResult[] => (g.leans ?? []).filter(l => l.group === 'Skill');
+/** The chance of the Material's lean on a Type (0: none). */
+export const typeLean = (g: Pick<Material, 'leans'>, type: RelicType): number => Math.max(0, ...typeLeans(g).filter(l => l.name === type).map(leanChance));
+/** The chance of the Material's lean on a Skill (0: none). */
+export const skillLean = (g: Pick<Material, 'leans'>, skill: string): number => Math.max(0, ...skillLeans(g).filter(l => l.name === skill).map(leanChance));
+/** D-0466 item 5: what forging a Material as a Type costs in Craftsmanship: P.forge.offType × (1 − its Type lean's chance). */
+export const typeCost = (g: Pick<Material, 'leans'>, type: RelicType): number => P.forge.offType * (1 - typeLean(g, type));
+/** A Type pick's words: "Guaranteed Type lean: free", "Probably Type lean: −0.1★", "no Type lean: −0.5★". */
+export function typeCostText(g: Pick<Material, 'leans'>, type: RelicType): string {
+  const l = typeLeans(g).filter(x => x.name === type).sort((a, b) => leanChance(b) - leanChance(a))[0], c = typeCost(g, type);
+  return `${l ? `${STRENGTH_WORD[l.strength]} Type lean` : 'no Type lean'}: ${c > 0 ? `−${round1(c)}★` : 'free'}`;
+}
+/** The Material's first Type: its strongest Type lean, else the first Type. */
+export const firstType = (g: Pick<Material, 'leans'>): RelicType =>
+  (typeLeans(g).slice().sort((a, b) => leanChance(b) - leanChance(a))[0]?.name as RelicType | undefined) ?? RELIC_TYPES[0]!;
 
 /** A quality as the screens write it: "Style: Tribal 4★". */
 export const qualityText = (q: Quality): string => `${q.group}: ${q.value} ${starText(q.star)}`;
-/** A Material in one line for the screens: its level, found qualities, Type affinities and leanings. */
+/** A Material in one line for the screens: its level, found qualities, and its leans with their strengths (D-0466, D-0467). */
 export const materialSummary = (g: Material): string =>
-  `L${g.level}, ${g.qualities.map(qualityText).join(', ')}; Types ${g.affinities.join('/')}; leans ${g.leans.join('/')}`;
+  `L${g.level}, ${g.qualities.map(qualityText).join(', ')}; leans ${leanResultsText(g.leans, true)}`;
 
 // ------------------------------------------------------------ the forge's numbers (forge.md rules 2–7)
 
@@ -102,10 +133,10 @@ export function normDraft(s: GameState, d: ForgeDraft | null | undefined): Forge
   const g = d && s.roster.materials.find(x => x.id === d.material);
   if (!d || !g) return null;
   const skill = d.skill && RELIC_SKILLS.includes(d.skill) ? d.skill : null;
-  return { material: g.id, type: RELIC_TYPES.includes(d.type) ? d.type : g.affinities[0]!, skill, stars: skill ? Math.max(1, Math.min(forgeStarCap(g), Math.round(d.stars))) : 1 };
+  return { material: g.id, type: RELIC_TYPES.includes(d.type) ? d.type : firstType(g), skill, stars: skill ? Math.max(1, Math.min(forgeStarCap(g), Math.round(d.stars))) : 1 };
 }
-/** A Material's first draft: its first affinity, the Skill left to chance. */
-export const firstDraft = (g: Material): ForgeDraft => ({ material: g.id, type: g.affinities[0]!, skill: null, stars: 1 });
+/** A Material's first draft: its strongest Type lean (D-0466 item 5), the Skill left to chance. */
+export const firstDraft = (g: Material): ForgeDraft => ({ material: g.id, type: firstType(g), skill: null, stars: 1 });
 
 /**
  * forge.md rules 4–5, 7: what a draft would forge, before committing (both UIs and the choices' previews read this). The
@@ -116,9 +147,10 @@ export function forgePreview(s: GameState, d: ForgeDraft): ForgePreview | null {
   const draft = normDraft(s, d), g = draft && s.roster.materials.find(x => x.id === draft.material);
   if (!draft || !g) return null;
   const f = P.forge, aimed = draft.skill !== null, lines: ForgePreview['lines'] = [];
-  if (!g.affinities.includes(draft.type)) lines.push({ label: `${draft.type} is off the Material's affinities`, cost: f.offType });
+  const tc = typeCost(g, draft.type);
+  if (tc > 0) lines.push({ label: `Type ${draft.type} (${typeCostText(g, draft.type)})`, cost: tc });
   if (draft.skill) {
-    const lean = g.leans.includes(draft.skill), c = f.namedSkill - (lean ? f.leanDiscount : 0) + f.perStar * (draft.stars - 1);
+    const leanP = skillLean(g, draft.skill), lean = leanP > 0, c = f.namedSkill - f.leanDiscount * leanP + f.perStar * (draft.stars - 1);
     if (c > 0) lines.push({ label: `Skill quality ${draft.skill} ${starText(draft.stars)}${lean ? ' (it leans this way: cheaper)' : ''}`, cost: c });
   }
   const forger = bestForger(s, draft.type), threshold = forgeThreshold(g), short = Math.max(0, threshold - forger.level);
@@ -192,10 +224,11 @@ function rollTraits(r: RngState): RelicTrait[] {
 function strike(s: GameState, g: Material, type: RelicType, skill: string | null, stars: number, expected: number, sd: number): Relic {
   const r = s.rng, f = P.forge;
   const craftsmanship = Math.max(f.floor, Math.min(5, half(expected + sd * gauss(r))));
-  const first = skill ?? (chance(r, f.leanFollow) ? pick(r, g.leans) : pick(r, RELIC_SKILLS));
+  // D-0466 item 5: an unaimed Skill quality follows a Skill lean (picked by its strength's chance) P.forge.leanFollow of the time
+  const sl = skillLeans(g), first = skill ?? (sl.length && chance(r, f.leanFollow) ? weighted(r, sl, leanChance).name : pick(r, RELIC_SKILLS));
   const qualities: Quality[] = [...g.qualities.map(q => ({ ...q })), { group: 'Skill', value: first, star: skill ? stars : 1 }];
   if (chance(r, f.bonusSkill)) { // forge.md rule 3: sometimes a bonus second Skill quality at 1★
-    const other = g.leans.filter(x => x !== first);
+    const other = sl.map(l => l.name).filter(x => x !== first);
     qualities.push({ group: 'Skill', value: other.length && chance(r, f.bonusLean) ? pick(r, other) : pick(r, RELIC_SKILLS.filter(x => x !== first)), star: 1 });
   }
   const traits = rollTraits(r);
@@ -226,16 +259,17 @@ function forge(s: GameState, p: ForgePreview, ev: GameEvent[]): void {
 }
 
 /**
- * D-0426 item 4 (prestige.md "The ladder"): a Prestige prize relic, finished: a Material rolled at `star` and `level`, struck as the
- * forge strikes an unaimed draft with no picks (expected Craftsmanship its star, the base spread; no gold, no Smithy, no skill
- * threshold). Its Type is one an empty open slot asks among its affinities, else one an empty slot asks, else its first affinity,
- * so it can go into a slot at once (D-0426 item 5). Claude's reading.
+ * D-0426 item 4 (prestige.md "The ladder"): a Prestige prize relic, finished: a Material at `star` and `level` (leans dealt as a
+ * Material ticket's, D-0466; no ladder: the rung's star stands), struck as the forge strikes an unaimed draft with no picks
+ * (expected Craftsmanship its star, the base spread; no gold, no Smithy, no skill threshold). Its Type is one an empty open slot
+ * asks among its Type leans, else one an empty slot asks, else its strongest Type lean, so it can go into a slot at once (D-0426
+ * item 5). Claude's reading.
  */
 export function prizeRelic(s: GameState, star: number, level: number): Relic {
-  const id = newId(s, 'g'), rolled = rollMaterial(s.rng, star, level);
-  const g: Material = { id, name: materialName(s, id, materialLead(rolled.qualities)), star, level, ...rolled, text: ticketLine(s, { id, kind: 'material', star }) };
+  const id = newId(s, 'g'), leans = dealMaterialLeans(s.rng, star, levelStarCap(level)), rolled = rollMaterial(s.rng, star, level, leans, false);
+  const g: Material = { id, name: materialName(s, id, materialLead(rolled.qualities)), level, ...rolled, text: ticketLine(s, { id, kind: 'material', star, leans }) };
   const asks = openSlots(s).filter(x => !relicIn(s, x)).flatMap(x => slotAsk(s, x));
-  const type = g.affinities.find(a => asks.includes(a)) ?? asks[0] ?? g.affinities[0]!;
+  const type = (typeLeans(g).map(l => l.name as RelicType).find(a => asks.includes(a))) ?? asks[0] ?? firstType(g);
   return strike(s, g, type, null, 1, g.star, P.forge.spread.base);
 }
 
@@ -259,10 +293,10 @@ export function forgeChoices(s: GameState): Choice[] {
   RELIC_TYPES.forEach((type, i) => {
     if (type === d.type) return;
     const b = bestForger(s, type), n = askedBy(s, type);
-    draftChoice(`fty${i + 1}`, `Type ${type}${g.affinities.includes(type) ? ' (an affinity: free)' : ' (off affinity: +½★ cost)'}, best ${b.name} ${b.skill} ${b.level}${n.open ? `, ${n.open} empty slot${n.open > 1 ? 's' : ''} take it` : n.all ? `, ${n.all} taken slot${n.all > 1 ? 's' : ''} take it` : ', no open slot takes it'}`, { ...d, type });
+    draftChoice(`fty${i + 1}`, `Type ${type} (${typeCostText(g, type)}), best ${b.name} ${b.skill} ${b.level}${n.open ? `, ${n.open} empty slot${n.open > 1 ? 's' : ''} take it` : n.all ? `, ${n.all} taken slot${n.all > 1 ? 's' : ''} take it` : ', no open slot takes it'}`, { ...d, type });
   });
   if (d.skill) draftChoice('fsk0', 'Skill quality left to chance (usually a leaning, 1★)', { ...d, skill: null, stars: 1 });
-  RELIC_SKILLS.forEach((k, i) => { if (k !== d.skill) draftChoice(`fsk${i + 1}`, `Skill quality ${k}${g.leans.includes(k) ? ' (leans: cheaper)' : ''} ${starText(d.skill ? d.stars : 1)}`, { ...d, skill: k, stars: d.skill ? d.stars : 1 }); });
+  RELIC_SKILLS.forEach((k, i) => { if (k !== d.skill) draftChoice(`fsk${i + 1}`, `Skill quality ${k}${skillLean(g, k) ? ` (${STRENGTH_WORD[skillLeans(g).find(l => l.name === k)!.strength]} Skill lean: cheaper)` : ''} ${starText(d.skill ? d.stars : 1)}`, { ...d, skill: k, stars: d.skill ? d.stars : 1 }); });
   if (d.skill) for (let st = 1; st <= forgeStarCap(g); st++) if (st !== d.stars) draftChoice(`fst${st}`, `${d.skill} at ${starText(st)}`, { ...d, stars: st });
   const p = forgePreview(s, d)!;
   if (!p.why) out.push({ id: 'fgo', label: `Forge it: ${g.name} as a ${d.type}, ${d.skill ? `${d.skill} ${starText(d.stars)}` : 'Skill quality left to chance'}: ${previewText(p)}`, group: 'forge', cmd: { t: 'forge', ...d }, preview: previewOf(p) });
@@ -294,7 +328,7 @@ export function forgeLines(s: GameState): string[] {
   if (!d || !p) return [...out, 'Pick a Material below (fm<n>).'];
   const g = p.material;
   out.push(
-    `Forging ${g.name} ${starText(g.star)}: Type ${d.type}${g.affinities.includes(d.type) ? ' (an affinity)' : ' (off affinity)'} · Skill quality ${d.skill ? `${d.skill} ${starText(d.stars)} (up to ${starText(forgeStarCap(g))})` : 'left to chance (usually a leaning, 1★)'}`,
+    `Forging ${g.name} ${starText(g.star)}: Type ${d.type} (${typeCostText(g, d.type)}) · Skill quality ${d.skill ? `${d.skill} ${starText(d.stars)} (up to ${starText(forgeStarCap(g))})` : 'left to chance (usually a leaning, 1★)'}`,
     `  Skill used: ${p.forger.unit ? `${p.forger.name}, ${p.forger.skill} ${p.forger.level}` : `nobody holds ${p.forger.skill}`} · threshold ${forgeThreshold(g)} for a ${starText(g.star)} Material${p.short ? `: ${p.short} short, so each cost is x${round1(p.mult)} and the spread is wider` : ': met, more skill adds nothing'}`,
     ...p.lines.map(l => `  ${l.label}: −${round1(l.cost * p.mult)}★`),
     ...(p.lines.length ? [] : ['  No picks: no Craftsmanship cost.']),

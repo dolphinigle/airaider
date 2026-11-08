@@ -11,6 +11,7 @@ import type { Merc } from '../../engine/types';
 import { ALL_SKILLS } from '../../engine/data';
 import {
   P, PIT, YARD, bestBase, buyerFit, captiveBuyers, captiveLesson, captivePrice, captiveWants, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitStudents, starCap, upgradeBlock, upgradeLine, weeksText,
+  unitStar,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice, r1 } from '../look';
 import { ChoiceBtn, Face, Stars } from '../ui';
@@ -31,7 +32,7 @@ function CaptiveTile({ s, cs, send, c }: Pick<ScreenProps, 's' | 'cs' | 'send'> 
   return (
     <div className="jcard pcard">
       <div className="jhead">
-        <span className="row"><Face m={c} /><span><b>{c.name}</b> <Stars n={c.star} /></span></span>
+        <span className="row"><Face m={c} /><span><b>{c.name}</b> <Stars n={unitStar(c)} /></span></span>
         <span className="chip gold" title={`Market floor: best BASE skill ${bestBase(c)}`}>sells {captivePrice(c)}g</span>
       </div>
       <p className="note small">{traitIcon('race', traitOf(c, 'race'))} {traitOf(c, 'race')} · {traitIcon('gender', traitOf(c, 'gender'))} {traitOf(c, 'gender')} · 📜 {traitOf(c, 'background')} · from a Lv {c.dropLevel} Unknown</p>

@@ -134,8 +134,10 @@ describe('E-0039 playtest r4 fixes', () => {
       const ev: GameEvent[] = []; applyBaseCommand(s, cmd, ev);
       expect(ev.filter(e => e.t === 'error')).toEqual([]);
     }
-    const mk = (id: string) => ({ id, name: `Relic ${id}`, type: 'Decor' as const, star: 1, level: 1, craftsmanship: 1, qualities: [], traits: [], slot: null, text: '' });
-    s.roster.relics.push(mk('r501') as never, mk('r502') as never);
+    // each relic of the Type its room asks (D-0427: rooms' asks are dealt with their merc)
+    const ask = (i: number) => s.roster.mercs.find(m => m.id === s.base.buildings.Dormitory!.rooms[i]!.occupant)!.roomAsk[0]!;
+    const mk = (id: string, i: number) => ({ id, name: `Relic ${id}`, type: ask(i), star: 1, level: 1, craftsmanship: 1, qualities: [], traits: [], slot: null, text: '' });
+    s.roster.relics.push(mk('r501', 0) as never, mk('r502', 1) as never);
     s = step(s, { t: 'open', screen: 'dorm' }).state;
     const ids = choices(s).filter(c => c.cmd.t === 'placeRelic').map(c => c.id);
     expect(ids).toContain('rel501r1'); expect(ids).toContain('rel502r2');

@@ -9,7 +9,7 @@ import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode,
 import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
-import { abilityLevel, drawKind, kindWeight, newTicket, ticketKinds, ticketValue } from '../roster';
+import { abilityLevel, drawKind, kindWeight, newTicket, plainTicketValue, ticketKinds, ticketValue } from '../roster';
 import { buildingOutput, goodValue, ownGoods } from '../base';
 import { questStamp } from '../events/read';
 import { checkChance } from './run';
@@ -128,19 +128,18 @@ const unitGold = (good: string): number => goodValue(good) * P.base.wpToGold;
 /** A goods bundle's budget value: its home value at the goods discount (D-0305: a quest pays 2× in goods). */
 const goodsValue = (good: string, qty: number): number => Math.round(qty * unitGold(good) * P.quest.goodsDiscount);
 
-/** A drop's floor star (balance.md): 1★, +½★ at 25% + 10% a quest star above 1, another +½★ at 5% a quest star. */
+/** A drop's quality star (balance.md; D-0466: its lean budget): 1★, +½★ at 25% + 10% a quest star above 1, another +½★ at 5% a quest star. */
 function dropStar(s: GameState, questStar: number): number {
   const d = P.quest.dropHalfStar;
   if (!chance(s.rng, d.base + d.perStar * (questStar - 1))) return 1;
   return chance(s.rng, d.second * questStar) ? 2 : 1.5;
 }
 
-/** An Unknown drop of `kind`, shrunk to 1★ if it overdraws `left`; null if even 1★ doesn't fit. */
+/** An Unknown drop of `kind` (its value from its leans, D-0466), a plain one (no leans) if it overdraws `left`; null if even a plain one doesn't fit. */
 function ticketDrop(s: GameState, kind: TicketKind, q: Quest, left: number): Drop | null {
-  let star = dropStar(s, q.star);
-  if (ticketValue({ kind, star, level: q.level }) > left) star = 1;
-  if (ticketValue({ kind, star, level: q.level }) > left) return null;
-  const ticket = newTicket(s, kind, star, q.level, 'quest');
+  if (plainTicketValue(kind, q.level) > left) return null;
+  let ticket = newTicket(s, kind, dropStar(s, q.star), q.level, 'quest');
+  if (ticketValue(ticket) > left) ticket = newTicket(s, kind, 1, q.level, 'quest', [], false);
   return { kind: 'ticket', ticket, value: ticketValue(ticket) };
 }
 
@@ -279,7 +278,7 @@ function wantedDrop(s: GameState, board: Quest[]): { quest: Quest; drop: Drop } 
   }
   if (!kinds.length) return null;
   const kind = pick(s.rng, kinds);
-  const fits = board.filter(q => ticketValue({ kind, star: 1, level: q.level }) <= q.budget);
+  const fits = board.filter(q => plainTicketValue(kind, q.level) <= q.budget);
   if (!fits.length) return null;
   const quest = pick(s.rng, fits), drop = ticketDrop(s, kind, quest, quest.budget)!;
   return { quest, drop };

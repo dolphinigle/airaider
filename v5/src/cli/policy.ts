@@ -21,7 +21,7 @@ import {
   P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
-  rungsPaid, bestForger, firstDraft, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
+  rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD,
 } from '../engine/index';
@@ -83,7 +83,10 @@ export const HABITS = {
   // the gold avenues (D-0409): which of the War Room and the Contracts Office a player specs into (BT-009). The
   // weights are the bench's --profile switch (PROFILES below); a weight of 0 leaves that avenue's building unresearched and its upgrades unbought
   avenue: { warRoom: 0.75, office: 0.75 } as AvenueWeights,
-  prestigeHoldSlot: 98,   // a Prestige building whose Prestige holds up what is in use ranks above the need servers (Food 96)
+  // a Prestige building whose Prestige holds up what is in use ranks above the need servers (Food 96) and, X1 (D-0472), above the ration
+  // makers (rationSlot 100): without it the newest buys dim, the water yield among them, so the maker it lights makes nothing (seed 3 after
+  // D-0466's new rolls: two home hands went to the Farm and the Work Yard, the Library stood empty, held fell to 1 and three mercs left over Drink)
+  prestigeHoldSlot: 101,
   ladderPush: 25,         // D-0367: a Prestige building's research or build ranks this much higher while the ladder's first rungs are unpaid (the visible opening goal pulls a player to the Prestige source)
   starvedNeed: 99,        // BT-002: research of the maker of a good the built Mess Hall's first item lacks (above every other research but the Mess Hall's 100)
   ladderPushRungs: 1,     // ... for the first this many rungs
@@ -100,7 +103,7 @@ export const HABITS = {
   captiveReplace: 1,      // a met captive replaces the weakest captive no buyer wants when the pens are full and it scores this much higher
   upgradeReserve: 2,      // upgrades a captive to a thrall only with a free cell and gold past the fee of this many gold reserves
   // D-0426 (the calendar's winter halts food gathering; a merc short of Food P.food.leaveAt weeks in a row leaves)
-  foodSlot: 97,           // D-0426: the Mess Hall's Server; D-0451 (D-0456 item 1): an unstaffed Mess Hall falls back to the ration, so the Server is Morale, not the merc's stay: below prestigeHoldSlot 98 and the ration makers (rationSlot)
+  foodSlot: 97,           // D-0426: the Mess Hall's Server; D-0451 (D-0456 item 1): an unstaffed Mess Hall falls back to the ration, so the Server is Morale, not the merc's stay: below prestigeHoldSlot and the ration makers (rationSlot)
   winterAhead: 6,         // starts stockpiling a halted food good this many weeks before the halt (make-until targets, ticks, the Farm's hand, Market buys)
   winterMargin: 1.5,      // ... until the stock covers this many times its use from now to the halt's last week
   foodBasePush: 60,       // ... their research and build score this much more, and the player saves its gold (and Prestige) for them past HABITS.saveWeeks
@@ -109,7 +112,7 @@ export const HABITS = {
   // Food and Drink short three weeks in a row and a merc leaves; every Medicine good out and the wounded stay wounded)
   rationPush: { Drink: 70, Medicine: 45, Hygiene: 30, Clothing: 25 } as Record<string, number>, // the research, build or yield node that first makes a need's ration good scores this much more (Food: foodBasePush)
   rationSlot: { Food: 100, Drink: 100, Medicine: 90, Hygiene: 80, Clothing: 72 } as Record<string, number>, // a ration good's maker's first hand, while the good runs low, ranks just below this
-  rationCostSlot: 97.5,   // W1 (E-0128): the maker of a good a leave need's first ration maker still costs (wood for the water yield): its first hand ranks here until that maker is bought (above the Mess Hall's Server foodSlot 97, Morale only; below a Prestige hold 98 and the ration makers)
+  rationCostSlot: 97.5,   // W1 (E-0128): the maker of a good a leave need's first ration maker still costs (wood for the water yield): its first hand ranks here until that maker is bought (above the Mess Hall's Server foodSlot 97, Morale only; below the ration makers and a Prestige hold)
   rationShortSlot: { Medicine: 92 } as Record<string, number>, // ... and just below this while its need holds under twice rationBuyFor weeks of the draw: above the goal's makers (90; E-0124 seed 3's only Hunter carried wood while the herbs ran out; always above them starved the wood, E-0125)
   rationBuyWeeks: { Food: 2, Drink: 2, Medicine: 1.5, Hygiene: 1.5, Clothing: 1.5 } as Record<string, number>, // buys a ration good at the Market when stock plus last week's making is under this many weeks of the draw (rationBuyFor: Hygiene and Clothing only once their core building stands)
   rationDropBonus: 1,     // a quest's drop of a ration good under rationBuyWeeks x 2 weeks of the draw counts this many times its value again (D-0452 item 3: quests that pay them)
@@ -204,6 +207,11 @@ const useOf = (s: GameState, g: string): number => Math.max(s.base.flows[g]?.use
  */
 const rationBuyFor = (s: GameState, need: string): number =>
   (LEAVE_NEEDS as readonly string[]).includes(need) || need === 'Medicine' || s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]] ? HABITS.rationBuyWeeks[need] ?? 0 : 0;
+/** D-0458: a good drawn only by a ration that costs nothing short now (rationBuyFor 0) and used by nothing else last week. */
+const freeRationOnly = (s: GameState, g: string): boolean => {
+  const d = rationDraws(s).get(g);
+  return !!d && rationBuyFor(s, d.need) === 0 && !(s.base.flows[g]?.used ?? 0) && ![...Object.entries(NEED_OF)].some(([b, need]) => s.base.buildings[b] && needItems(need).some(i => i.tier === 1 && i.goods.includes(g)));
+};
 /** Weeks of a need's draw its ration goods hold now, with last week's making (Infinity: nothing drawn). */
 function rationWeeks(s: GameState, need: string): number {
   let draw = 0, have = 0;
@@ -337,10 +345,10 @@ function drinkBaseGold(s: GameState): number {
 /** The gold the basic rations' first makers still cost (the food base and the Drink maker), kept from other buys. */
 const rationBaseGold = (s: GameState): number => foodBaseGold(s) + drinkBaseGold(s);
 
-/** How much a merc is worth keeping: level, star, battle skills, its best work skill star; injuries count against it. */
+/** How much a merc is worth keeping: level, its best skill star (D-0464: the star a player reads), battle skills, its best work skill star; injuries count against it. */
 export function mercScore(m: Merc): number {
   const work = Object.entries(m.skills).filter(([k]) => !isBattleSkill(k)).map(([, v]) => v!.star).sort((a, b) => b - a);
-  return 1.5 * m.level + 3 * m.star + 1.5 * m.battle.length + (work[0] ?? 1) - 2 * m.injuries.length;
+  return 1.5 * m.level + 3 * unitStar(m) + 1.5 * m.battle.length + (work[0] ?? 1) - 2 * m.injuries.length;
 }
 
 /** Fewer fighters fit to go (at most HABITS.maxInjuriesToGo injuries) than the squad needs, plus one to rotate. */
@@ -976,9 +984,9 @@ function contractsAct(s: GameState): Act | null {
 
 // ------------------------------------------------------------ the pens (D-0428; BT-011)
 
-/** How much a captive is worth keeping: its star, its best skill's star and its best BASE level. */
+/** How much a captive is worth keeping: its best skill's star (D-0464: the star a player reads), its skills' worth (the sale price's) and its best BASE level. */
 function captiveScore(c: Merc): number {
-  return 3 * c.star + Math.max(1, ...Object.values(c.skills).map(k => k?.star ?? 1)) + 0.5 * bestBase(c);
+  return 3 * unitStar(c) + unitWorth(c) + 0.5 * bestBase(c);
 }
 /** How good a thrall a captive makes: its best work skill's star, then that skill's BASE level (a thrall works Jobs, D-0428 item 7). */
 function thrallScore(c: Merc): number {
@@ -1027,7 +1035,7 @@ function lessonPlan(s: GameState): Map<string, SkillName> {
 function pensAct(s: GameState): Act | null {
   if (HABITS.ignoreOptional || !pensOpen(s) || !s.roster.pens.length) return null;
   const at: Target = { screen: 'pens' }, pens = s.roster.pens, wanted = buyerWants(s);
-  const weak = pens.find(c => c.star < HABITS.keepCaptiveStar && !wanted.has(c.id));
+  const weak = pens.find(c => unitStar(c) < HABITS.keepCaptiveStar && !wanted.has(c.id));
   if (weak) { const a = sellCaptive(s, weak); if (a) return a; }
   if (s.gold - P.captives.upgradeFee >= HABITS.upgradeReserve * goldReserve(s)) {
     const best = pens.filter(c => !wanted.has(c.id)).sort((a, b) => thrallScore(b) - thrallScore(a) || captiveScore(b) - captiveScore(a))[0];
@@ -1214,20 +1222,21 @@ function equipValue(s: GameState, r: Relic, unit: string): number {
 }
 
 /**
- * D-0427: forge the best Material when spare gold covers it, unaimed (cheap and simple), into the Type among its affinities
- * whose best roster skill is highest (an affinity is free). Two steps on the forge screen: set the draft, then forge.
+ * D-0427: forge the best Material when spare gold covers it, unaimed (cheap and simple), into the Type among its Type leans
+ * (D-0466: cheaper by strength) whose best roster skill is highest. Two steps on the forge screen: set the draft, then forge.
  */
 function forgeAct(s: GameState): Act | null {
   if (!s.roster.materials.length || !forgeOpen(s) || HABITS.ignoreOptional) return null; // BT-011: the ignoring player never forges
   const mat = [...s.roster.materials].sort((a, b) => b.star - a.star)[0]!;
-  // D-0427: slots take only the Types they ask, so forge into a Type an empty open slot takes: an affinity one first (free), else
-  // the asked Type with the best roster skill (an off-affinity Type costs half a star); with no empty slot, the best affinity
+  // D-0427: slots take only the Types they ask, so forge into a Type an empty open slot takes: a Type lean one first (cheaper), else
+  // the asked Type with the best roster skill (a Type with no lean costs half a star); with no empty slot, the best Type lean
   const asked = new Set(openSlots(s).filter(x => !relicIn(s, x) && !s.roster.relics.some(r => !r.slot && fitsSlot(s, r, x))).flatMap(x => slotAsk(s, x)));
   const bySkill = (xs: RelicType[]): RelicType[] => [...xs].sort((a, b) => bestForger(s, b).level - bestForger(s, a).level);
-  const type = bySkill(mat.affinities.filter(t => asked.has(t)))[0] ?? bySkill([...asked])[0] ?? bySkill(mat.affinities)[0]!;
+  const leaned = typeLeans(mat).map(l => l.name as RelicType);
+  const type = bySkill(leaned.filter(t => asked.has(t)))[0] ?? bySkill([...asked])[0] ?? bySkill(leaned)[0] ?? firstType(mat);
   // a free aim: an empty slot of that Type wants a Skill the Material leans toward, so naming it at 1 star costs no Craftsmanship
   const skill = openSlots(s).filter(x => !relicIn(s, x) && slotAsk(s, x).includes(type))
-    .flatMap(x => slotWants(s, x)).find(w => w.group === 'Skill' && mat.leans.includes(w.value))?.value ?? null;
+    .flatMap(x => slotWants(s, x)).find(w => w.group === 'Skill' && skillLean(mat, w.value) >= 1)?.value ?? null;
   const want = { material: mat.id, type, skill, stars: 1 }, p = forgePreview(s, want);
   if (!p || p.why || s.gold - p.gold < goldReserve(s) * 2) return null;
   // one listed step at a time, as a player clicks: the Material (fm, its first draft), then its Type (fty), the Skill (fsk), forge (fgo)
@@ -1736,8 +1745,9 @@ function marketAct(s: GameState): Act | null {
     const id = c.cmd.ware, w = s.quest.market.find(x => x.id === id)!, price = Number(c.preview?.price ?? w.price);
     if (w.good && lacks.has(w.good) && s.gold - price >= goldReserve(s) * 2 + (goal?.gold ?? 0)) return { at, cmd: c.cmd };
     // a used good the base is out of, keeping the gold a gold-short goal saves (E-0044: with the small stock open every week
-    // this bought ~110 g of goods a week while Tier 4 steps waited on gold)
-    if (w.good && used.has(w.good) && (s.stock[w.good] ?? 0) < 1 && s.gold - price >= goldReserve(s) * 2 + saving) return { at, cmd: c.cmd };
+    // this bought ~110 g of goods a week while Tier 4 steps waited on gold); D-0458 (D-0456 item 1): a good only a ration whose
+    // shortage costs nothing draws (linen before the Laundry) is not a use (X1: the rule held only while the goal saved gold)
+    if (w.good && used.has(w.good) && !freeRationOnly(s, w.good) && (s.stock[w.good] ?? 0) < 1 && s.gold - price >= goldReserve(s) * 2 + saving) return { at, cmd: c.cmd };
     // spare gold stocks what the base uses and builds with (a cost material up to a few builds' worth)
     if (w.good && price <= spare && ((used.has(w.good) && low(w.good)) || (nowGoods(s).has(w.good) && (s.stock[w.good] ?? 0) < HABITS.materialStock))) return { at, cmd: c.cmd };
     if (w.ticket && !w.premium && price <= spare && plainHouses(w.ticket.kind)) return { at, cmd: c.cmd };

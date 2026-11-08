@@ -10,6 +10,7 @@ import type { Merc } from '../../engine/types';
 import { ABILITIES, ATTRS, COMMON_SKILLS, TRAIT_ATTRS, isBattleSkill, type Attr, type SkillName } from '../../engine/data';
 import {
   P, hungerStatus, abilityLevel, attrFrom10, attrTenths, attrBonus, signedTenths, tenths, captiveStatus, effLevel, findCaptive, fightMerc, levelWhy, maxHp, modLabel, power, skillAttr, skillBar, starCap, starText, trainedLevel, wage, worthOf, xpBar, xpToNext,
+  unitStar,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice, pct, r1 } from '../look';
 import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
@@ -58,14 +59,14 @@ function CaptiveCard({ s, cs, send, m }: Pick<ScreenProps, 's' | 'cs' | 'send'> 
   const skills = (Object.keys(m.skills) as SkillName[]).sort((a, b) => m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level);
   return (
     <section className="screen">
-      <ScreenHead title={<>{m.name} <Stars n={m.star} /></>} crumb="Pens › captive card" cs={cs} send={send} right={<ChoiceBtn c={byId(cs, 'pens')} send={send} kind="small">🔒 Pens</ChoiceBtn>} />
+      <ScreenHead title={<>{m.name} <Stars n={unitStar(m)} /></>} crumb="Pens › captive card" cs={cs} send={send} right={<ChoiceBtn c={byId(cs, 'pens')} send={send} kind="small">🔒 Pens</ChoiceBtn>} />
       <div className="mcard">
         <Art m={m} />
         <div className="box sheet">
           <div className="mhead">
             <Face m={m} big />
             <div>
-              <h2>{m.name} <Stars n={m.star} /></h2>
+              <h2>{m.name} <Stars n={unitStar(m)} /></h2>
               <p className="note">{captiveStatus(s, m)}</p>
               <Profile m={m} voice />
             </div>
@@ -103,14 +104,14 @@ export function MercCard({ s, cs, send }: ScreenProps) {
   const xpPct = xpToNext(m) === Infinity ? 100 : Math.min(100, (100 * m.xp) / xpToNext(m));
   return (
     <section className="screen">
-      <ScreenHead title={<>{m.name} <Stars n={m.star} /></>} crumb={`Roster › ${m.thrall ? 'thrall' : 'merc'} card`} cs={cs} send={send} />
+      <ScreenHead title={<>{m.name} <Stars n={unitStar(m)} /></>} crumb={`Roster › ${m.thrall ? 'thrall' : 'merc'} card`} cs={cs} send={send} />
       <div className="mcard">
         <Art m={m} />
         <div className="box sheet">
           <div className="mhead">
             <Face m={m} big />
             <div>
-              <h2>{m.name} <Stars n={m.star} /></h2>
+              <h2>{m.name} <Stars n={unitStar(m)} /></h2>
               <p className="note">Lv {m.level} {m.thrall ? 'thrall' : 'merc'} · {jobText(s, m.id)} · joined week {m.joined}</p>
               <Profile m={m} voice />
             </div>

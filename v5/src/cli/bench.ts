@@ -2,7 +2,7 @@
 // the progress metrics. `npm run -s cli -- bench --seeds 4 --weeks 120 [--set quest.goodsDiscount=0.4,base.wpToGold=8]`.
 // Reads the engine's history lines (one per week) plus what it sees between steps (gold in and out, the goal at End week).
 
-import { FOOD_GOODS, P, RATION_GOOD, boostFactor, boostTotals, choices, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, xpToNext } from '../engine/index';
+import { FOOD_GOODS, P, RATION_GOOD, boostFactor, boostTotals, choices, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { GOODS } from '../engine/data';
 import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, setIgnoreOptional, setProfile, stallGoldPerWp, wantedGoal } from './policy';
@@ -78,7 +78,9 @@ interface ForgeSeen { gold: number; level: number; threshold: number; held: numb
 
 /** D-0426 item 4: what a seed found: Unknowns gained by kind and source, the first Material's week, the pens' first week and the
  *  captive Unknowns gained after it, the rare-find moments (`find` events) by where and kind, the relics a Prestige prize paid. */
-interface FindsSeen { tickets: Record<string, Record<string, number>>; firstMaterial: number | null; smithyWeek: number | null; pensWeek: number | null; captivesAfterPens: number; captivesBefore: number; events: Record<string, number> }
+interface FindsSeen { tickets: Record<string, Record<string, number>>; firstMaterial: number | null; smithyWeek: number | null; pensWeek: number | null; captivesAfterPens: number; captivesBefore: number; events: Record<string, number>; leans: LeansSeen }
+/** D-0466, D-0464 (X1 bench columns): Unknowns gained and their leans, each rolled lean's strength and whether it applied, and the best skill star of each merc at hire. */
+interface LeansSeen { tickets: number; leans: number; rolls: Record<string, { n: number; hit: number }>; hired: number[] }
 /**
  * D-0449 to D-0452: the rations seen on a seed: mercs gone over Food and over Drink (and how many of them in a winter week), the weeks
  * each ration good ended at zero, the weeks every Medicine good ended out and a merc ended carrying a wound (unhealed), the squad's
@@ -159,7 +161,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   const rations: RationsSeen = { food: 0, drink: 0, winterLeft: 0, out: Object.fromEntries(Object.values(RATION_GOOD).map(g => [g, 0])), medOut: 0, unhealed: 0, starts: [], quests: 0, wins: 0, woundedStarts: 0, woundedWins: 0 };
   let woundedGoer = false;
   const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
-  const finds: FindsSeen = { tickets: {}, firstMaterial: null, smithyWeek: null, pensWeek: null, captivesAfterPens: 0, captivesBefore: 0, events: {} }, ticketSeen = new Set<string>();
+  const finds: FindsSeen = { tickets: {}, firstMaterial: null, smithyWeek: null, pensWeek: null, captivesAfterPens: 0, captivesBefore: 0, events: {}, leans: { tickets: 0, leans: 0, rolls: {}, hired: [] } }, ticketSeen = new Set<string>(), metSeen = new Set<string>();
   while (s.history.length < weeks) {
     if (oddsWeek !== s.week && s.phase === 'plan' && s.quest.board.length) { odds = boardOdds(s); oddsWeek = s.week; oddsSize = s.quest.board[0]?.size ?? 1; }
     const cs = choices(s), c = autoPick(s, cs);
@@ -188,7 +190,13 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       by[t.from] = (by[t.from] ?? 0) + 1;
       if (t.kind === 'material' && finds.firstMaterial == null) finds.firstMaterial = r.state.week;
       if (t.kind === 'captive') { if (finds.pensWeek != null) finds.captivesAfterPens++; else finds.captivesBefore++; }
+      finds.leans.tickets++; finds.leans.leans += t.leans?.length ?? 0;
     }
+    // D-0466: each lean rolled at a reveal (a met Stranger's; a Material's starred ones), by strength
+    const rolled = [...r.state.roster.met.filter(m => !metSeen.has(m.id)).flatMap(m => { metSeen.add(m.id); return m.leans ?? []; }),
+      ...r.state.roster.materials.filter(g => !metSeen.has(g.id)).flatMap(g => { metSeen.add(g.id); return g.leans.filter(l => l.star != null && l.group !== 'Skill'); })];
+    for (const l of rolled) { const x = (finds.leans.rolls[l.strength] ??= { n: 0, hit: 0 }); x.n++; if (l.hit) x.hit++; }
+    for (const e of r.events) if (e.t === 'hire') { const m = r.state.roster.mercs.find(x => x.id === e.unit); if (m) finds.leans.hired.push(unitStar(m)); }
     for (const e of r.events) if (e.t === 'find') { const k = `${e.at} ${e.kind}`; finds.events[k] = (finds.events[k] ?? 0) + 1; }
     for (const e of r.events) if (e.t === 'check') { checks.push(e.chance); if (e.passed) passed++; }
     // D-0428, BT-011: the pens' signals: Pit lesson XP (a captive's xp event), captive sales, Captive buyer deals
@@ -438,8 +446,15 @@ function findsTable(runs: SeedRun[]): string {
       `seed ${r.seed}: Unknowns gained: recruit ${n(f.tickets.recruit)} (${src(f.tickets.recruit)}) · captive ${n(f.tickets.captive)} (${src(f.tickets.captive)}) · material ${n(f.tickets.material)} (${src(f.tickets.material)})`,
       `  Materials found ${n(f.tickets.material)} (first week ${f.firstMaterial ?? '-'}; Smithy from week ${f.smithyWeek ?? '- (never built)'}) · relic prizes ${f.events['prize relic'] ?? 0} · captives after the pens (week ${f.pensWeek ?? '-'}) ${f.captivesAfterPens}, before ${f.captivesBefore} · rungs ${r.weeks.at(-1)?.rungs ?? 0} · gold at the end ${r.weeks.at(-1)?.log.gold ?? 0}`,
       `  rare-find moments: ${Object.entries(f.events).sort().map(([k, v]) => `${k} ${v}`).join(', ') || 'none'}`,
+      `  ${leansLine([f.leans])}`,
     ].join('\n');
-  }).join('\n');
+  }).join('\n') + `\nall seeds: ${leansLine(runs.map(r => r.finds.leans))}`;
+}
+/** D-0466, D-0464 (X1): leans per Unknown, each strength's hit rate (rolled at the reveal), the peak skill star of the mercs hired. */
+function leansLine(xs: LeansSeen[]): string {
+  const t = xs.reduce((a, x) => a + x.tickets, 0), l = xs.reduce((a, x) => a + x.leans, 0), hired = xs.flatMap(x => x.hired);
+  const rate = (k: string): string => { const n = xs.reduce((a, x) => a + (x.rolls[k]?.n ?? 0), 0), h = xs.reduce((a, x) => a + (x.rolls[k]?.hit ?? 0), 0); return `${k} ${h}/${n}${n ? ` (${pct(h / n)})` : ''}`; };
+  return `leans: ${t} Unknowns, ${r1(l / Math.max(1, t))} leans each · hit rates ${['guaranteed', 'probably', 'maybe'].map(rate).join(', ')} · peak skill star at hire: ${hired.length} hired, median ${median(hired)}★, mean ${r1(hired.reduce((a, x) => a + x, 0) / Math.max(1, hired.length))}★, 3★+ ${pct(hired.filter(x => x >= 3).length / Math.max(1, hired.length))}, 4★+ ${pct(hired.filter(x => x >= 4).length / Math.max(1, hired.length))}`;
 }
 
 /**

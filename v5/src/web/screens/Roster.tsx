@@ -5,7 +5,7 @@
 import { useState } from 'react';
 import type { GameState, Merc } from '../../engine/types';
 import { isWorkSkill } from '../../engine/data';
-import { P, captivesHeld, hungerStatus, maxHp, power, skillLevel, trainedLevel, xpToNext } from '../../engine/index';
+import { P, captivesHeld, hungerStatus, maxHp, power, skillLevel, trainedLevel, xpToNext, unitStar } from '../../engine/index';
 import { SKILL_ICON, findChoice, r1 } from '../look';
 import { ChoiceBtn, Face, SkillChip, Stars } from '../ui';
 import { ScreenHead } from './common';
@@ -26,7 +26,7 @@ function Row({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
   return (
     <tr className={open ? 'click' : ''} onClick={() => open && send(open)}>
       <td><Face m={m} away={away} /></td>
-      <td className="who"><b>{m.name}</b> <Stars n={m.star} />{m.thrall && <span className="chip warn">thrall</span>}{away && <span className="chip gold">away</span>}</td>
+      <td className="who"><b>{m.name}</b> <Stars n={unitStar(m)} />{m.thrall && <span className="chip warn">thrall</span>}{away && <span className="chip gold">away</span>}</td>
       <td className="num">{m.level}<span className="note small"> · {m.xp}/{xpToNext(m) === Infinity ? '–' : xpToNext(m)}</span></td>
       <td className="num">{m.thrall ? '–' : power(s, m)}</td>
       <td className="num">{m.hp}/{maxHp(m)}{m.wound ? <span className="chip warn" title="D-0451: every Medicine good was out when the squad came home: this HP carries until a week with Medicine in stock"> unhealed</span> : null}</td>
@@ -42,7 +42,7 @@ function Row({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
 
 export function Roster({ s, cs, send }: ScreenProps) {
   const [key, setKey] = useState<Key>('level');
-  const val = (m: Merc): number | string => (key === 'name' ? m.name : key === 'level' ? m.level * 1000 + m.xp : key === 'power' ? (m.thrall ? -1 : power(s, m)) : key === 'morale' ? m.morale : m.star);
+  const val = (m: Merc): number | string => (key === 'name' ? m.name : key === 'level' ? m.level * 1000 + m.xp : key === 'power' ? (m.thrall ? -1 : power(s, m)) : key === 'morale' ? m.morale : unitStar(m));
   const sort = (xs: Merc[]): Merc[] => [...xs].sort((a, b) => { const x = val(a), y = val(b); return typeof x === 'string' ? x.localeCompare(String(y)) : (y as number) - x; });
   const head = <tr><th /><th>Who</th><th>Lv · XP</th><th>Power</th><th>HP</th><th>Morale</th><th>Battle</th><th>Best skills</th><th>Job</th><th /><th /></tr>;
   return (

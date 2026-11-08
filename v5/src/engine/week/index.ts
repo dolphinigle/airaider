@@ -10,7 +10,7 @@
 
 import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { consumeNeeds, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
-import { canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, newWeekRoster, payWages, pensOpen, trainCaptives, weeklyXp, xpBar } from '../roster';
+import { canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, NEED_BUILDING, type LeaveNeed } from '../data';
 import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary } from '../stock';
 import { needFree } from '../events/read';
@@ -365,7 +365,7 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     skillSum: all.reduce((a, m) => a + Object.values(m.skills).reduce((x, k) => x + (k?.level ?? 0), 0), 0),
     xpBlocked: ms.filter(m => xpBar(m).blocked).length,
     moraleAvg: avg(ms.map(m => m.morale)), moraleLevelAvg: avg(ms.map(m => m.moraleLevel)), moraleMax: ms.length ? Math.max(...ms.map(m => m.morale)) : 0,
-    moraleUp: r.morale.filter(m => m.after > m.before + 1e-9).length, starAvg: avg(ms.map(m => m.star)),
+    moraleUp: r.morale.filter(m => m.after > m.before + 1e-9).length, starAvg: avg(ms.map(unitStar)), // D-0464 item 2: the readout (best skill star)
     materials: s.roster.materials.length, // D-0427
     relicsPlaced: s.roster.relics.filter(x => x.slot).length,
     goodsMade: Object.values(r.made).reduce((a, b) => a + b, 0), goodsUsed: Object.values(r.used).reduce((a, b) => a + b, 0),

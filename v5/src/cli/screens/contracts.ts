@@ -3,7 +3,7 @@
 import type { GameState, Offer } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
-  OFFICE, P, baseLevel, captiveDear, captiveMatches, captiveNear, captivePrice, boardSize, closedReason, loanCandidates, loanCost, payFactor, relicMatches, starText, supplyUnit, unknownValue, weekPlan, effLevelText,
+  OFFICE, P, unitStar, baseLevel, captiveDear, captiveMatches, captiveNear, captivePrice, boardSize, closedReason, loanCandidates, loanCost, payFactor, relicMatches, starText, supplyUnit, unknownValue, weekPlan, effLevelText,
 } from '../../engine/index';
 import { r1, type Render } from './common';
 
@@ -24,7 +24,7 @@ export function offerLines(s: GameState, o: Offer, n: number): string[] {
     return [`${head}: ${o.text}${taken}${state}`, ...(o.status === 'open' ? [`       ${cands.length ? `can go: ${cands.join(', ')}` : `nobody has ${o.skill} ${o.level} (BASE level)`}`] : [])];
   }
   if (o.kind === 'captive') { // D-0428: the captives that fill it, else the ones that could train toward it at the Pit
-    const fill = o.status === 'open' ? captiveMatches(s, o).map(c => `${c.name} ${starText(c.star)} (${o.skill} ${baseLevel(c, o.skill as never)}, floor ${captivePrice(c)})`) : [];
+    const fill = o.status === 'open' ? captiveMatches(s, o).map(c => `${c.name} ${starText(unitStar(c))} (${o.skill} ${baseLevel(c, o.skill as never)}, floor ${captivePrice(c)})`) : [];
     const near = o.status === 'open' ? captiveNear(s, o).map(c => `${c.name} (${o.skill} ${baseLevel(c, o.skill as never)} of ${o.level})`) : [];
     const dear = o.status === 'open' ? captiveDear(s, o).map(c => `${c.name} (floor ${captivePrice(c)})`) : [];
     return [`${head}: ${o.text}${state}`, ...(o.status === 'open' ? [`       ${fill.length ? `fills it: ${fill.join(', ')}` : `no captive in the pens fills it${near.length ? `; train toward it at the Training Pit by week ${o.until}: ${near.join(', ')}` : ''}`}${dear.length ? `; worth more at the Market than ${o.price}: ${dear.join(', ')}` : ''}`] : [])];

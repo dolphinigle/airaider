@@ -2,14 +2,14 @@
 You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a human man, once a witch.
-Traits: Fat, Tall, Sharp-eyed, Humble, Calm, Optimist.
-They already know Negotiation (talk and bargains).
-battle: the fighting style that fits them best, from: Fire Magic (fire spells), Single Weapon (one blade).
-skins: for the fighting style you picked, the name their card shows beside it, one or two plain words: their school of magic or their weapon.
-room: the style they prefer for their room, from: Japanese, Tropical, Ancient.
-background: their exact former trade in one or two words, a specific kind of witch.
-name: a given name that fits them, starting with Ma.
+A character's card: a wolfkin woman, once an artisan.
+Traits: Fickle, Craven.
+They already know Doctor (wounds and sickness), Lore (old writing and riddles).
+They fight with Polearm (a spear or halberd).
+skins: for the fighting style above, the name their card shows beside it, one or two plain words: their weapon.
+room: the style they prefer for their room, from: Medieval, Tribal, Classical.
+background: their exact former trade in one or two words, a specific kind of artisan.
+name: a given name that fits them, starting with Go.
 persona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.
 speech: their phrasing or delivery habit, if distinctive; otherwise empty.
 speechExamples: two different short remarks in their voice, each at most twelve words.
@@ -26,7 +26,6 @@ Bio: A border guide who led caravans and smugglers through the marshes, selling 
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "battle",
   "skins",
   "room",
   "background",
@@ -37,18 +36,6 @@ Bio: A border guide who led caravans and smugglers through the marshes, selling 
   "bio"
  ],
  "properties": {
-  "battle": {
-   "type": "array",
-   "items": {
-    "type": "string",
-    "enum": [
-     "Fire Magic",
-     "Single Weapon"
-    ]
-   },
-   "minItems": 1,
-   "maxItems": 1
-  },
   "skins": {
    "type": "array",
    "items": {
@@ -62,8 +49,7 @@ Bio: A border guide who led caravans and smugglers through the marshes, selling 
      "skill": {
       "type": "string",
       "enum": [
-       "Fire Magic",
-       "Single Weapon"
+       "Polearm"
       ]
      },
      "skin": {
@@ -77,9 +63,9 @@ Bio: A border guide who led caravans and smugglers through the marshes, selling 
   "room": {
    "type": "string",
    "enum": [
-    "Japanese",
-    "Tropical",
-    "Ancient"
+    "Medieval",
+    "Tribal",
+    "Classical"
    ]
   },
   "background": {

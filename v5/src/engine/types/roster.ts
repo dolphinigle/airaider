@@ -51,7 +51,7 @@ export interface Merc {
   thrall: boolean;
   captive?: boolean;       // D-0428: a captive, free stock in the pens (or a met captive Stranger waiting): no Job, Terror, wage, needs, level or XP; absent on mercs and thralls
   pitSkill?: SkillName;    // D-0428: a captive's Training Pit lesson, the one skill it learns (absent: none); the Pit's Trainer output becomes skill XP
-  star: Star;              // nudges probabilities, not a budget (D-0298)
+  // D-0464 item 2: no stored star. A unit's star is its best skill star, a derived readout for display and flavor only (roster's unitStar)
   level: number;           // 1–20 (D-0291)
   xp: number;              // toward the next level; the bar holds one full bar and no more (D-0390)
   hp: number;              // between quests max (D-0305), less `wound`; max from level and CON (roster's maxHp)
@@ -76,6 +76,7 @@ export interface Merc {
   backstory: string;       // D-0341: short life-so-far bio (older saves keep their original text)
   joined: number;          // week hired or kept
   ticket: string | null;   // the ticket it was revealed from (its text line)
+  leans?: LeanResult[];    // D-0466: the ticket's leans as given, each with its strength roll and where a skill lean's star landed (the reveal shows them); absent or [] for a plain one
   dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a thrall's sale floor (balance.md)
   hunger?: number;         // D-0426: Food-short weeks in a row (absent or 0: fed last week); a merc leaves at P.food.leaveAt; mercs only
   thirst?: number;         // D-0449: Drink-short weeks in a row, the same ladder as hunger
@@ -92,10 +93,10 @@ export interface WornEffect { relic: string; skills: Partial<Record<SkillName, n
 
 /** D-0298 steps 3–6, D-0299: the reveal's rolls and deals, kept so the AI's picks rebuild the skills without the game's rng. */
 export interface MercDeal {
-  wild: SkillName;         // the wild skill (outside the deal)
+  wild: SkillName | null;  // the wild skill (outside the deal); null when the ticket's skill leans took every non-battle slot (D-0466)
   work: SkillName[]; workN: number;     // non-battle deal, and how many the merc takes from it
   battle: BattleSkill[]; battleN: number; // battle deal, and how many
-  workStars: number[]; battleStars: number[]; // the rolled stars (the wild's first), handed to the picks
+  workStars: number[]; battleStars: number[]; // the free slots' rolled stars (the wild's first), handed to the picks; a lean's skill keeps its own (D-0466: outside the deal)
   styles: string[];        // the room's Style deal (the first is the engine's pick)
   picked: { work: SkillName[]; battle: BattleSkill[] }; // the picks standing now (the engine's, or the AI's once its reply lands)
 }
@@ -106,13 +107,27 @@ export type TicketKind = 'recruit' | 'captive' | 'material';
 export type FindKind = TicketKind | 'relic';
 export type FindAt = 'drop' | 'reveal' | 'prize';
 
-/** D-0304: an Unknown. The star is a floor; the reveal climbs from it. The player-facing text never says "ticket". */
+/** D-0466 item 2: how sure a lean is (P.tickets.strength: Guaranteed 100%, Probably 75%, Maybe 40%). */
+export type Strength = 'guaranteed' | 'probably' | 'maybe';
+/** D-0466 item 1: a lean's group: Skill (a unit's with a star; a Material's without), Trait (any non-skill: race, gender, body, a Material's Type), and a Material's found qualities (starred). */
+export type LeanGroup = 'Skill' | 'Trait' | 'Element' | 'Style' | 'Attribute';
+/** D-0466: one lean, shown as data (D-0467): (group, name, optional star, strength). `kind` names a Trait lean's kind. */
+export interface Lean { group: LeanGroup; name: string; star?: Star; strength: Strength; kind?: 'race' | 'gender' | 'body' | 'Type' }
+/** A unit's lean after its reveal (D-0466 item 3): `hit` its strength roll; `got` the star a skill lean's skill landed on (absent: not held). */
+export interface LeanResult extends Lean { hit: boolean; got?: Star }
+
+/**
+ * D-0466: an Unknown is its leans (shown as chips with strengths, D-0467). A unit ticket's star is computed from its leans, a
+ * label only (D-0464 item 2); a Material ticket's star is inherent (it becomes Craftsmanship) and the reveal climbs it (the pull
+ * ladder, D-0304; units have none). The player-facing text never says "ticket"; `text` is flavor beside the leans.
+ */
 export interface Ticket {
   id: string;
   kind: TicketKind;
-  star: Star;
+  star: Star;              // unit: computed from the leans (display only); Material: inherent, the reveal's ladder climbs it
   level: number;
-  text: string;            // the line the reveal never contradicts (D-0304)
+  leans: Lean[];           // D-0466: rolled first; the reveal keeps them (a floor for a starred lean that applies)
+  text: string;            // the kind and star prefix and the flavor line (the AI's or the templates'); never a fact the leans lack (D-0467)
   from: 'inn' | 'quest' | 'market' | 'start' | 'prestige';
   week: number;
 }
@@ -121,18 +136,18 @@ export interface Ticket {
 export interface Quality { group: QualityGroup; value: string; star: Star }
 
 /**
- * D-0427 (forge.md rule 1): a Material, an unfinished relic. Its base star becomes Craftsmanship at the forge; 1–2 found
- * qualities (Element, Style, Attribute; never Skill); several Type affinities (a Type picked from them is free) and 1–2 Skill
- * leanings (a leaning Skill is cheaper to aim at, and an unaimed forge usually follows one). The found qualities never change.
+ * D-0427 (forge.md rule 1), D-0466: a Material, an unfinished relic. Its base star becomes Craftsmanship at the forge; 1–2 found
+ * qualities (Element, Style, Attribute; never Skill). Its ticket's leans stay on it: Type leans (a Type's Craftsmanship cost by
+ * strength, D-0466 item 5) and Skill leans (no star: cheaper to aim at by strength; an unaimed forge usually follows one), and the
+ * found-quality leans as given (a floor where it applied). The found qualities never change.
  */
 export interface Material {
   id: string;
   name: string;
   star: Star;              // the base star (the reveal's climbed star)
   level: number;           // the Unknown's level: caps quality stars (D-0299's table)
-  qualities: Quality[];    // found: 1–2, at most one per group, no Skill
-  affinities: RelicType[]; // 1–3 Types it leans toward
-  leans: string[];         // 1–2 Skill leanings (RELIC_SKILLS values)
+  qualities: Quality[];    // found: 1–2, at most one per group, no Skill (a found-quality lean that applied among them, at its floor or above)
+  leans: LeanResult[];     // D-0466: its ticket's leans: Type and Skill leans keep their strength for the forge (hit true, never rolled); a found-quality lean's hit is its roll
   text: string;            // the Unknown's line it was identified from (the reveal never contradicts it), or the AI's flavor line
 }
 

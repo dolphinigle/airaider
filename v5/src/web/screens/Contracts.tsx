@@ -3,7 +3,7 @@
 // every button sends a listed choice; every number is the engine's (the offer's stamped terms, the choices' previews).
 
 import { JOBS } from '../../engine/data';
-import { OFFICE, P, baseLevel, boardSize, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, loanCandidates, payFactor, relicMatches, starText, unknownValue } from '../../engine/index';
+import { OFFICE, P, baseLevel, boardSize, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, loanCandidates, payFactor, relicMatches, starText, unknownValue, unitStar } from '../../engine/index';
 import type { Offer } from '../../engine/types';
 import { goodIcon, r1 } from '../look';
 import { ChoiceBtn, Face } from '../ui';
@@ -43,7 +43,7 @@ function OfferCard({ s, cs, send, o, n }: Pick<ScreenProps, 's' | 'cs' | 'send'>
       <p>{o.text}</p>
       {o.status === 'open' && (held.length
         ? <div className="row"><ChoiceSelect list={pick} send={send} label={`Sell a captive for offer ${n}`} placeholder="+ Sell a captive…" render={c => c.label.replace(/^Sell /, '').replace(/ to .* for /, ' for ')} />
-          <span className="note">{held.map(c => `${c.name} ${starText(c.star)} (Market floor ${captivePrice(c)})`).join(' · ')}</span></div>
+          <span className="note">{held.map(c => `${c.name} ${starText(unitStar(c))} (Market floor ${captivePrice(c)})`).join(' · ')}</span></div>
         : <p className="note">No captive in the pens fills it{near.length ? `; train toward it at the Training Pit by week ${o.until}: ${near.map(c => `${c.name} (${o.skill} ${baseLevel(c, o.skill as never)})`).join(', ')}` : ''}.</p>)}
       {o.status === 'open' && dear.length > 0 && <p className="note">Worth more at the Market than {o.price}: {dear.map(c => `${c.name} (floor ${captivePrice(c)})`).join(', ')}.</p>}
     </>;

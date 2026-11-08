@@ -54,7 +54,9 @@ describe('W1 (E-0128): the Work Yard keeps a Laborer until the water yield is bo
       while (s.week <= 10 && guard++ < 6000) {
         const c = autoPick(s, choices(s))!;
         if (waterBy == null && c.cmd.t === 'endWeek') {
-          if (!s.base.buildings['Work Yard']!.jobs[0]!.workers.some(w => !awayIds(s).includes(w))) bare.push(s.week); // a goer's slot idles (D-0320)
+          // a goer's slot idles (D-0320). X1 (D-0472): a bare week counts while the wood is short of the yield's cost and a week's draw
+          // (2 units); with wood to spare two home hands go to the Library and the Farm (D-0466's rolls made seed 5's week 2 such a week)
+          if ((s.stock.wood ?? 0) < 2 && !s.base.buildings['Work Yard']!.jobs[0]!.workers.some(w => !awayIds(s).includes(w))) bare.push(s.week);
           if ((s.stock.wood ?? 0) < 1) dry.push(s.week); // the yield costs 1 WP of wood (a unit)
         }
         s = step(s, c.cmd).state;

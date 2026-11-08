@@ -14,8 +14,9 @@ export const P = {
     // (balance.md: the Library costs 2) plus about 7 weeks of the Hygiene ration (the Work Yard keeps gathering it)
     stock: { wood: 9, vegetables: 1.8, water: 1.8, herbs: 3, linen: 3 } as Record<string, number>,
     starters: 3,             // D-0298: 3 starter mercs
-    starterStar: 1,          // D-0309 (Claude): Lv 1, rolled like recruits
-    founderStar: 4,          // D-0331: one starter (the player's character) is 4★, first in the roster, the one sure to have a battle skill
+    // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ battle skill lean (was a 4★ unit);
+    // the other starters are plain recruits (no leans). The lean's skill is a random battle skill (Claude's reading)
+    founderLean: { star: 4, strength: 'guaranteed' as const },
     founderBattle: 2 as const, // D-0331 (designer: "the 4* rolls TWO battle skills"): the founder's real battle skills
     starterSkills: ['Lore', 'Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter); D-0363/BT-001: Lore too, the Library's Scribe is the opening's one Prestige source once no building gives it for standing (a roster with no Scribe could earn none)
     buildings: ['Dormitory', 'Work Yard', 'War Room'], // D-0349: built at tier 1
@@ -275,7 +276,6 @@ export const P = {
     intSkill: 0.01,          // D-0334 (was D-0298's INT ±1% merc XP): every non-battle skill works at × (1 + 0.01 × (INT − 10)), on top of skillAttr
     battleCount: [50, 10, 40], // D-0298 sketch: 0 / 1 / 2 battle skills
     starredCount: [[2, 5], [3, 55], [4, 37], [5, 2.7], [6, 0.29], [7, 0.01]] as [number, number][], // D-0345: 3.3831 slots on average; 1–2 battle skills share one slot
-    starTiltQ: { base: 0.4, per: 4 }, // D-0298 sketch: weight q^steps, q = 0.4 × 4^((merc★ − 1)/4)
     dealFactor: 2,           // D-0298: deal ≈ 2 × the remaining count
     backgroundSkew: 1.5,     // mercs.md Open details: a background's skills ×1.5 in the deal
     bodyCount: [70, 27, 3],  // D-0298 sketch: 0 / 1 / 2 body traits
@@ -289,7 +289,7 @@ export const P = {
     healPerDoctorWp: 2.5,    // E-0039 r4: a Doctor's output heals this many injury WP a point (1.7–2.8 WP a week against 9–12 benched a fighter 5 weeks an injury)
     healPatientShare: 0.4,   // E-0039 r4 (Claude's reading, ruling d): a Patient heals this share of an injury a week with no Doctor, × the Infirmary's mods
                              // r5: 0.2 → 0.4 (playtest 4: no Doctor among ~30 Strangers, the two best fighters benched 8–13 weeks)
-    ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step
+    ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step; D-0466 item 8: a Material's inherent star only (units have no ladder)
     levelStarCap: [[5, 1], [7, 1.5], [9, 2], [11, 2.5], [13, 3], [15, 3.5], [17, 4], [19, 4.5], [999, 5]] as [number, number][], // D-0299/D-0304: level ≤ n → max quality star
     veryLooksChance: 0.25,   // sketch: a Looks body trait is the Very step (±2 CHA) this often
     abilityDeal: 3,          // D-0293 / combat.md: the engine deals three abilities per battle skill; one is picked (D-0331: three weak ones per weak slot)
@@ -316,18 +316,17 @@ export const P = {
 
   // ------------------------------------------------------------ the relic forge (D-0427, forge.md; placeholders from the E-0103 mock for the balancer)
   forge: {
-    foundCount: [50, 50],    // forge.md rule 1 (E-0103 mock): a Material's found qualities, 1 / 2 (weights); stars by rollStar, capped by its level
-    affinities: [1, 3],      // forge.md rule 1 (E-0103 mock): Type affinities, uniform from..to
-    leans: [1, 2],           // forge.md rule 1 (E-0103 mock): Skill leanings, uniform from..to
-    offType: 0.5,            // forge.md rule 4: a Type outside the Material's affinities costs half a star of Craftsmanship
+    foundCount: [50, 50],    // forge.md rule 1 (E-0103 mock): a Material's found qualities, 1 / 2 (weights; at least its applied quality leans); stars on the one curve from 1★ (D-0464), capped by its level
+    // D-0466 item 5: the Type affinities and Skill leanings are the ticket's Type and Skill leans now (P.tickets.materialBudget)
+    offType: 0.5,            // forge.md rule 4, D-0466 item 5: a Type costs this x (1 - its Type lean's chance) of Craftsmanship: Guaranteed free, Probably cheap, none dear (Claude's reading)
     namedSkill: 0.5,         // forge.md rule 4: naming the Skill quality costs half a star ...
-    leanDiscount: 0.5,       //   ... less this for a Skill the Material leans toward
+    leanDiscount: 0.5,       //   ... less this x the chance of its Skill lean (D-0466 item 5: by strength) for a Skill the Material leans toward
     perStar: 0.5,            //   ... and each target star above 1 half a star more
     threshold: { perStar: 2, plus: -1, max: 9 }, // forge.md rule 5 (E-0103 mock): the roster skill a Material needs = min(max, round(2 x base star - 1))
     shortCost: 0.1,          // forge.md rule 5 (E-0103 mock): each level short of the threshold makes the picks' cost x (1 + this); over-leveling gives nothing (BT-010)
     spread: { base: 0.35, aimed: 0.1, perShort: 0.04 }, // forge.md rule 4 (E-0103 mock): the bell curve's sd in stars; an aimed Skill and each level short widen it
     floor: 0.5,              // E-0103 mock: Craftsmanship never falls below half a star, never above 5
-    leanFollow: 0.7,         // forge.md rule 3 (E-0103 mock): an unaimed Skill quality is one the Material leans toward this often, else any
+    leanFollow: 0.7,         // forge.md rule 3 (E-0103 mock): an unaimed Skill quality is one the Material leans toward this often (weighted by strength, D-0466), else any
     bonusSkill: 0.25,        // forge.md rule 3: a bonus second Skill quality at 1 star this often (a leaning other than the first 60% of the time)
     bonusLean: 0.6,          // E-0103 mock
     traitCount: [40, 45, 15], // forge.md rule 6: 0 / 1 / 2 unaimed traits (weights)
@@ -364,10 +363,53 @@ export const P = {
     buildingWantGroups: ['Element', 'Skill', 'Attribute'] as readonly ('Element' | 'Skill' | 'Attribute')[],
   },
 
+  // ------------------------------------------------------------ tickets: one system for Strangers, captives and Materials (D-0466, D-0464, D-0467; roster/tickets.ts)
+  // Every number a placeholder for the balancer (D-0321); the budgets, groups and star ranges are the E-0127 mock's (the designer played
+  // it: "ok its good. go and implement").
+  tickets: {
+    curveQ: 0.4,             // D-0464 item 1: the one fixed curve: a star from 1½★ (a found quality: 1★) to 5★ in half steps, weight q^steps, tilted by nothing
+    // D-0466 item 2: a lean's strength, the chance it applies (shown by word on the chip)
+    strength: { guaranteed: 1, probably: 0.75, maybe: 0.4 } as Record<'guaranteed' | 'probably' | 'maybe', number>,
+    // D-0466 items 2, 7 (E-0127 mock tiers): a unit ticket's lean budget by its quality (the board's, Inn's, Market's or drop's star roll:
+    // tier = its whole star, a quality of 1 is a plain ticket with no leans): lean count [n, weight], strength weights, lean star range [lo, hi]
+    unitBudget: [
+      { count: [[0, 70], [1, 30]], strength: [1, 3, 6], star: [1.5, 2.5] },
+      { count: [[0, 25], [1, 55], [2, 20]], strength: [2, 4, 4], star: [2, 3] },
+      { count: [[1, 45], [2, 40], [3, 15]], strength: [3, 4, 3], star: [2.5, 3.5] },
+      { count: [[1, 20], [2, 50], [3, 30]], strength: [4, 4, 2], star: [3, 4.5] },
+      { count: [[2, 45], [3, 40], [4, 15]], strength: [5, 3, 2], star: [3.5, 5] },
+    ] as { count: [number, number][]; strength: [number, number, number]; star: [number, number] }[],
+    // D-0466 item 4 (E-0127 mock tiers): a Material ticket's lean budget by its inherent star's tier (whole star, 1 to 5); quality-lean stars
+    // are clamped by its level's cap (D-0299)
+    materialBudget: [
+      { count: [[0, 40], [1, 45], [2, 15]], strength: [1, 3, 6], star: [1.5, 2.5] },
+      { count: [[1, 50], [2, 40], [3, 10]], strength: [2, 4, 4], star: [1.5, 3] },
+      { count: [[1, 30], [2, 45], [3, 25]], strength: [3, 4, 3], star: [2, 3.5] },
+      { count: [[2, 45], [3, 40], [4, 15]], strength: [4, 4, 2], star: [2.5, 4.5] },
+      { count: [[2, 25], [3, 45], [4, 30]], strength: [5, 3, 2], star: [3, 5] },
+    ] as { count: [number, number][]; strength: [number, number, number]; star: [number, number] }[],
+    leanStarDecay: 0.6,      // E-0127 mock: a lean's star in its tier's range, weight 0.6^steps from the range's low end
+    skillShare: 0.62,        // E-0127 mock: a unit lean is a Skill lean this often, else a Trait lean
+    battleShare: 0.35,       // E-0127 mock: a Skill lean is a battle skill this often (at most two battle-skill leans)
+    traitKinds: { race: 4, gender: 3, body: 3 } as Record<'race' | 'gender' | 'body', number>, // E-0127 mock: a Trait lean's kind (a body lean never on the Looks axis: Claude's reading)
+    materialGroups: { Type: 35, quality: 40, Skill: 25 } as Record<'Type' | 'quality' | 'Skill', number>, // E-0127 mock: a Material lean's group
+    materialPerGroup: 2,     // E-0127 mock: at most two Type leans, two found-quality leans (one per group), two Skill leans
+    extraLean: 0.5,          // D-0466 item 4: a unit ticket's computed star: the best starred lean's 1 + (★ − 1) × its chance, + ½★ per further Guaranteed or Probably lean, cap 5★
+    // D-0466 item 4 (Claude's reading): a ticket's value = R(base★, L) + R(1★, L) × Σ chance × worth; a starred lean's worth is R(★)/R(1★) − 1,
+    // an unstarred lean's this (the E-0127 mock's trait lean was half its base). base★: a Material's inherent star, a unit's 1★
+    unstarredWorth: 0.5,
+    // D-0464 item 2 (Claude's reading): a unit's sale value from its skills' stars, R(1★, L) × (1 + skillWorth × Σ (R(★)/R(1★) − 1)) over its
+    // starred skills (replacing R(its star)); 0.11 puts a free-rolled unit near the old plain unit's mean value (E-0129)
+    skillWorth: 0.11,
+  },
+
   // ------------------------------------------------------------ rare finds and their reveal (D-0426 item 4: "RELICS and MATERIALS should be RARE drops and hence exciting", "HIGH STAR TICKETS are rare and exciting"; roster/finds.ts)
   finds: {
-    ticketStar: 2,           // Claude's reading: an Unknown whose floor star is this or more is a rare find when it comes home (a quest drop's floor reaches 2★ about 1 in 80 at 1★ quests); every material Unknown is one
-    revealStar: 3,           // Claude's reading: a recruit or captive met at this star or more (the reveal's climbed star) is a rare reveal; every Material identified is one, and every relic a Prestige rung pays
+    ticketStar: 2,           // Claude's reading: an Unknown whose star is this or more is a rare find when it comes home (D-0466: a unit ticket's star computed from its leans); every material Unknown is one
+    // Claude's reading: a recruit or captive met at this star or more is a rare reveal; every Material identified is one, and every relic a
+    // Prestige rung pays. D-0464 item 2: the star read is the unit's best skill star now, about a star above the old unit star (at 3 a fifth
+    // of plain reveals would be rare: a free unit holds a 3★+ skill about 20% of the time, a 4★+ about 3%), so 3 -> 4
+    revealStar: 4,
   },
 
   // ------------------------------------------------------------ quests, board, tickets, Market (quests.md, D-0305; balance.md "Quests")

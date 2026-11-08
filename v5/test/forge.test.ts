@@ -6,15 +6,18 @@ import { aiRequests, choices, newGame, P, step } from '../src/engine';
 import { RELIC_NODE, makeBuilding, slotFits } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 import {
-  bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, forgePreview, forgeStarCap, forgeThreshold, levelStarCap, newMaterial, newTicket, restockMarket, sellables, ticketKinds,
+  bestForger, dealMaterialLeans, skillLeans, typeLeans, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, forgePreview, forgeStarCap, forgeThreshold, levelStarCap, newMaterial, newTicket, restockMarket, sellables, ticketKinds,
   traitMorale, traitPrestige, traitSlot,
 } from '../src/engine/roster';
 import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TRAITS, RELIC_TYPES, TYPE_SKILLS } from '../src/engine/data';
-import type { AiRequest, ForgeDraft, GameEvent, GameState, Material, Relic } from '../src/engine/types';
+import type { AiRequest, ForgeDraft, GameEvent, GameState, LeanResult, Material, Relic, Strength } from '../src/engine/types';
 import { round1 } from '../src/engine/util';
 import { materialLead, materialName, materialRequest } from '../src/engine/text';
 import { materialPrompt } from '../src/ai/prompts/material';
 
+/** D-0466: a Material's Type lean and Skill lean (unrolled: they keep their strength for the forge). */
+const T = (name: string, strength: Strength = 'guaranteed'): LeanResult => ({ group: 'Trait', kind: 'Type', name, strength, hit: true });
+const K = (name: string, strength: Strength = 'guaranteed'): LeanResult => ({ group: 'Skill', name, strength, hit: true });
 /** A planning game with a Smithy and gold, on the forge screen, holding one Material. */
 function forgeGame(seed = 1, mat: Partial<Material> = {}): { s: GameState; g: Material } {
   const s = newGame({ seed });
@@ -42,8 +45,8 @@ function forgeIt(s: GameState, d: ForgeDraft): { s: GameState; ev: GameEvent[] }
 
 describe('D-0427: Materials', () => {
   const s0 = newGame({ seed: 3 });
-  const mats = Array.from({ length: 300 }, (_, i) => newMaterial(s0, 1 + (i % 9) * 0.5, 1 + (i % 20), 'x'));
-  it('forge.md rule 1: 1-2 found qualities from Element, Style and Attribute (one per group, never Skill), stars under the level cap; 1-3 Types; 1-2 leanings', () => {
+  const mats = Array.from({ length: 300 }, (_, i) => { const star = 1 + (i % 9) * 0.5, level = 1 + (i % 20); return newMaterial(s0, star, level, 'x', dealMaterialLeans(s0.rng, star, levelStarCap(level))); });
+  it('forge.md rule 1, D-0466: 1-2 found qualities from Element, Style and Attribute (one per group, never Skill), stars under the level cap; at most 2 Type leans and 2 Skill leans', () => {
     const groups = new Set<string>();
     for (const g of mats) {
       expect(g.qualities.length).toBeGreaterThanOrEqual(1); expect(g.qualities.length).toBeLessThanOrEqual(2);
@@ -53,10 +56,12 @@ describe('D-0427: Materials', () => {
         expect(q.star).toBeLessThanOrEqual(levelStarCap(g.level));
         groups.add(q.group);
       }
-      expect(g.affinities.length).toBeGreaterThanOrEqual(1); expect(g.affinities.length).toBeLessThanOrEqual(3);
-      for (const t of g.affinities) expect(RELIC_TYPES as readonly string[]).toContain(t);
-      expect(g.leans.length).toBeGreaterThanOrEqual(1); expect(g.leans.length).toBeLessThanOrEqual(2);
-      for (const k of g.leans) expect(RELIC_SKILLS).toContain(k);
+      expect(typeLeans(g).length).toBeLessThanOrEqual(P.tickets.materialPerGroup);
+      for (const t of typeLeans(g)) expect(RELIC_TYPES as readonly string[]).toContain(t.name);
+      expect(skillLeans(g).length).toBeLessThanOrEqual(P.tickets.materialPerGroup);
+      for (const k of skillLeans(g)) { expect(RELIC_SKILLS).toContain(k.name); expect(k.star).toBeUndefined(); }
+      // a found-quality lean that applied is one of its found qualities, at its floor (clamped by the cap) or above
+      for (const l of g.leans.filter(x => x.star != null && x.hit)) expect(g.qualities.find(q => q.group === l.group && q.value === l.name)!.star).toBeGreaterThanOrEqual(Math.min(l.star!, levelStarCap(g.level)));
     }
     expect([...groups].sort()).toEqual(['Attribute', 'Element', 'Style']);
   });
@@ -103,7 +108,7 @@ describe('D-0427: the forge numbers (forge.md rules 4, 5, 7)', () => {
     expect(forgeStarCap({ star: 3.5, level: 20 })).toBe(3);
   });
   it('an unaimed forge into an affinity costs nothing: expected = the Material star; the spread is the base sd', () => {
-    const { s, g } = forgeGame(1, { star: 3, affinities: ['Tool'], leans: ['Mining'] });
+    const { s, g } = forgeGame(1, { star: 3, leans: [T('Tool'), K('Mining')] });
     skillAll(s, 9);
     const p = forgePreview(s, firstDraft(g))!;
     expect(p.lines).toEqual([]);
@@ -113,7 +118,7 @@ describe('D-0427: the forge numbers (forge.md rules 4, 5, 7)', () => {
     expect(p.why).toBeNull();
   });
   it('each pick lowers the expected value: off-affinity Type, a named Skill, each star above 1; a leaning is cheaper; aiming costs more gold', () => {
-    const { s, g } = forgeGame(1, { star: 4, level: 20, affinities: ['Tool'], leans: ['Mining'] });
+    const { s, g } = forgeGame(1, { star: 4, level: 20, leans: [T('Tool'), K('Mining')] });
     skillAll(s, 9);
     const base: ForgeDraft = { material: g.id, type: 'Tool', skill: null, stars: 1 };
     const e = (d: Partial<ForgeDraft>): number => forgePreview(s, { ...base, ...d })!.expected;
@@ -129,7 +134,7 @@ describe('D-0427: the forge numbers (forge.md rules 4, 5, 7)', () => {
     expect(forgePreview(s, { ...base, skill: 'Doctor' })!.sd).toBeGreaterThan(forgePreview(s, base)!.sd);
   });
   it('BT-010: the best roster skill is a threshold: short of it the cost grows and the spread widens; past it nothing changes', () => {
-    const { s, g } = forgeGame(1, { star: 4, level: 20, affinities: ['Tool'], leans: ['Mining'] });
+    const { s, g } = forgeGame(1, { star: 4, level: 20, leans: [T('Tool'), K('Mining')] });
     const d: ForgeDraft = { material: g.id, type: 'Tool', skill: 'Doctor', stars: 2 };
     const at = (lv: number) => { skillAll(s, lv); return forgePreview(s, d)!; };
     const thr = forgeThreshold(g), low = at(thr - 4), met = at(thr), over = at(thr + 8);
@@ -202,7 +207,7 @@ describe('D-0427: forging (forge.md rules 2, 3, 6, 9)', () => {
     const got: number[] = [];
     let exp = 0;
     for (let seed = 1; seed <= 300; seed++) {
-      const { s, g } = forgeGame(seed, { star: 3, level: 20, affinities: ['Tool'] });
+      const { s, g } = forgeGame(seed, { star: 3, level: 20, leans: [T('Tool')] });
       skillAll(s, 9);
       const d: ForgeDraft = { material: g.id, type: 'Tool', skill: 'Lore', stars: 2 };
       exp = forgePreview(s, d)!.expected;
@@ -283,7 +288,7 @@ describe('D-0427: relic traits are mild', () => {
 describe('D-0427: the auto-player forges by listed steps, the screen text names the reason', () => {
   it('forges a Material into its best-skilled affinity even when that is not the first one (fm, then fty, then fgo)', async () => {
     const { autoPick } = await import('../src/cli/policy');
-    const made = forgeGame(3, { affinities: ['Tool', 'Literature'] }), g = made.g;
+    const made = forgeGame(3, { leans: [T('Tool'), T('Literature')] }), g = made.g;
     let s = made.s;
     for (const m of s.roster.mercs) { m.skills.Lore = { star: 3, level: 9, xp: 0 }; m.skills.Smithing = { star: 3, level: 1, xp: 0 }; }
     for (let i = 0; i < 300 && s.phase === 'plan' && s.roster.materials.some(x => x.id === g.id); i++) {
@@ -352,7 +357,7 @@ describe('D-0426 item 5: the relic assignment (forge reveal and Stock, both UIs)
     s.base.relicSlots = true;
     s.base.prestige.entries.push({ id: 'pe998', kind: 'research', building: '', node: RELIC_NODE, label: RELIC_NODE, cost: 0, disabled: false, eff: 1, week: 1 });
     const ask = s.base.buildings['Work Yard']!.relicAsk[0]!;
-    g.affinities = [ask];
+    g.leans = [T(ask), K('Mining')];
     return { s, g, ask };
   }
   it('the forge keeps the new relic as its reveal, lists its place choices only (no take-outs), and the next draft clears it', () => {
@@ -405,8 +410,8 @@ describe('D-0426 item 5: the relic assignment (forge reveal and Stock, both UIs)
     expect(wy).toMatchObject({ fits: true, score: 2, now: 0, gain: 2, cur: null });
     for (const f of fs) expect(f.ask.length).toBeGreaterThan(0);
     for (const f of fs.filter(x => x.slot.kind === 'equip')) expect(f.score).toBeNull();
-    const aimed = draftRelic(s, { ...firstDraft(g), skill: g.leans[0]!, stars: 1 })!, plain = draftRelic(s, firstDraft(g))!;
-    expect(aimed.qualities.filter(q => q.group === 'Skill').map(q => q.value)).toEqual([g.leans[0]]);
+    const aimed = draftRelic(s, { ...firstDraft(g), skill: skillLeans(g)[0]!.name, stars: 1 })!, plain = draftRelic(s, firstDraft(g))!;
+    expect(aimed.qualities.filter(q => q.group === 'Skill').map(q => q.value)).toEqual([skillLeans(g)[0]!.name]);
     expect(plain.qualities.some(q => q.group === 'Skill')).toBe(false);
     expect(plain.craftsmanship).toBe(round1(forgePreview(s, firstDraft(g))!.expected));
   });

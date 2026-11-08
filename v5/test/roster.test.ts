@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import {
   artKey, attrTenths, canLevelUp, effLevel, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newTicket, sellables, sellThing,
-  skillLevel, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, weakBases,
+  skillLevel, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, weakBases, starCurve, unitStar, unitTicketStar, unitWorth,
 } from '../src/engine/roster';
 import { fightMerc } from '../src/engine/fight';
 import { consumeNeeds, makeBuilding, runHomeWork } from '../src/engine/base';
@@ -14,10 +14,10 @@ import {
 import type { Command, GameEvent, GameState, Merc, Relic, Run } from '../src/engine/types';
 
 const game = (seed = 1): GameState => newGame({ seed });
-/** Many fresh mercs (and thralls) from one game's rng. */
+/** Many fresh mercs (and thralls) from one game's rng; `star` above 1: each with a Guaranteed Smithing lean, stepping up from it (D-0466). */
 function many(n: number, star = 1, thrall = false): Merc[] {
-  const s = game(99);
-  return Array.from({ length: n }, (_, i) => newMerc(s, { star: star + (i % 9) * 0.5 > 5 ? star : star + (i % 9) * 0.5, thrall }));
+  const s = game(99), at = (i: number): number => (star + (i % 9) * 0.5 > 5 ? star : star + (i % 9) * 0.5);
+  return Array.from({ length: n }, (_, i) => newMerc(s, { leans: star > 1 ? [{ group: 'Skill', name: 'Smithing', star: at(i), strength: 'guaranteed' }] : [], thrall }));
 }
 /** Send a listed choice by id; fails the test if it is not listed or errors. */
 function by(s: GameState, id: string): { s: GameState; ev: GameEvent[] } {
@@ -168,11 +168,14 @@ describe('mercs.md checklist: rolling a merc', () => {
       expect(new Set(b.mods.map(x => x.mod + (x.type ?? ''))).size).toBe(b.mods.length);
     }
   });
-  it('the merc star tilts skill stars up', () => {
-    const lo = many(300, 1).flatMap(m => Object.values(m.skills).map(v => v!.star).filter(x => x > 1));
-    const s = game(5), hi = Array.from({ length: 300 }, () => newMerc(s, { star: 4 })).flatMap(m => Object.values(m.skills).map(v => v!.star).filter(x => x > 1));
+  it('D-0464 item 1: every free skill star rolls on one fixed curve; a lean on one skill tilts no other', () => {
     const avg = (xs: number[]): number => xs.reduce((a, b) => a + b, 0) / xs.length;
-    expect(avg(hi)).toBeGreaterThan(avg(lo) + 0.5);
+    const free = (ms: Merc[]): number[] => ms.flatMap(m => Object.entries(m.skills).filter(([k, v]) => k !== 'Smithing' && v!.star > 1).map(([, v]) => v!.star));
+    const s = game(5), lo = free(many(600, 1)), hi = free(Array.from({ length: 600 }, () => newMerc(s, { leans: [{ group: 'Skill', name: 'Smithing', star: 5, strength: 'guaranteed' }] })));
+    const curveMean = starCurve().reduce((a, [x, p]) => a + x * p, 0);
+    expect(Math.abs(avg(lo) - avg(hi))).toBeLessThan(0.1);
+    // the free stars sit near the curve's mean (a minimum-star skill can be raised to its minimum, D-0298)
+    expect(Math.abs(avg(lo) - curveMean)).toBeLessThan(0.15);
   });
   it('M11: attributes roll 5.0–15.0 in whole tenths; only traits and injuries shift them', () => {
     for (const m of ms) for (const v of Object.values(m.attrs)) { expect(Number.isInteger(v)).toBe(true); expect(v).toBeGreaterThanOrEqual(50); expect(v).toBeLessThanOrEqual(150); }
@@ -309,7 +312,7 @@ describe('mercs.md checklist: relics', () => {
     expect(t.roster.tickets.map(x => x.kind)).toEqual(['recruit']);
     expect(sellThing(t, 'ticket', t.roster.tickets[0]!.id, [])).toBe(false);
   });
-  it('balance.md sell floor: a revealed thrall sells at P.quest.thrallSell.mult × R(its star, the Unknown\'s level), rising with its own level', async () => {
+  it('balance.md sell floor, D-0464 item 2: a revealed captive sells at R(1★, the Unknown\'s level) × its skills\' worth; a thrall\'s rises with its own level', async () => {
     const { thrallPrice, unknownValue } = await import('../src/engine/roster');
     let s = onScreen(game(), 'unknowns');
     const tk = newTicket(s, 'captive', 1, 10, 'quest');
@@ -317,8 +320,8 @@ describe('mercs.md checklist: relics', () => {
     s = by(s, `rv${tk.id.replace(/^\D+/, '')}`).s;
     const c = s.roster.met[0]!;
     expect(c.dropLevel).toBe(10);
-    expect(sellables(s).find(x => x.id === c.id)!.price).toBe(Math.round(P.quest.thrallSell.mult * unknownValue(c.star, 10)));
-    expect(thrallPrice({ ...c, level: 5 })).toBe(Math.round(P.quest.thrallSell.mult * unknownValue(c.star, 10) * (1 + P.quest.thrallSell.perLevel * 4)));
+    expect(sellables(s).find(x => x.id === c.id)!.price).toBe(Math.round(P.captives.sell.mult * unknownValue(1, 10) * unitWorth(c)));
+    expect(thrallPrice({ ...c, level: 5 })).toBe(Math.round(P.quest.thrallSell.mult * unknownValue(1, 10) * unitWorth(c) * (1 + P.quest.thrallSell.perLevel * 4)));
   });
 });
 
@@ -327,7 +330,8 @@ describe('quests.md checklist: tickets and the reveal', () => {
     const s = game();
     for (const k of ['recruit', 'captive', 'material'] as const) {
       const t = newTicket(s, k, 1.5, 4, 'quest');
-      expect(t).toMatchObject({ kind: k, star: 1.5, level: 4 });
+      // D-0466 item 4: a Material's star is inherent (its quality); a unit ticket's is computed from its leans
+      expect(t).toMatchObject({ kind: k, star: k === 'material' ? 1.5 : unitTicketStar(t.leans), level: 4 });
       expect(t.text.toLowerCase()).not.toContain('ticket');
     }
     // D-0304: the reveal never contradicts the line: a Stranger's fallback words never name a thing, an item's never a person
@@ -352,7 +356,7 @@ describe('quests.md checklist: tickets and the reveal', () => {
     expect(s.roster.tickets).toHaveLength(0);
     expect(r.ev.filter(e => e.t === 'reveal')).toHaveLength(3);
     expect(s.roster.met.map(m => !!m.captive).sort()).toEqual([false, true]); // D-0428: a captive ticket's Stranger is a captive
-    expect(s.roster.met.every(m => m.star >= 1)).toBe(true);
+    expect(s.roster.met.every(m => unitStar(m) >= 1)).toBe(true);
     expect(s.roster.relics).toHaveLength(0); // D-0427: no relic Unknown; a relic is a forged Material
     expect(s.roster.materials[0]!.star).toBeGreaterThanOrEqual(3);
     expect(s.roster.materials[0]!.level).toBe(12);
@@ -502,7 +506,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
       expect(p.length).toBe(P.roster.premiumPerTier * tier);
       for (const w of p) {
         expect(w.ticket!.level).toBe(top); // the roster's top level (the wares: its median)
-        expect(w.ticket!.star).toBeGreaterThanOrEqual(1 + P.roster.premiumStarUp); // never the plain 1★ (exit check)
+        expect(w.ticket!.star).toBeGreaterThanOrEqual(1 + P.roster.premiumStarUp); // never the plain 1★ (exit check; a unit's promises its star, D-0466)
         expect(w.price).toBe(Math.round(P.quest.premiumMarkup * ticketValue(w.ticket!)));
         expect(w.price).toBeGreaterThan(P.quest.marketMarkup * ticketValue(w.ticket!));
       }
@@ -579,14 +583,17 @@ describe('D-0331: one 4★ starter; weak abilities fill every merc to two', () =
     expect(at()).toBe(skillLevel(m, w.base));
     expect(at()).toBe(4);
   });
-  it('a new game\'s first merc is a 4★ with two battle skills; the other two are 1★ and roll their battle count like any recruit', () => {
+  it('D-0464 item 6: a new game\'s first merc has a Guaranteed 4★ battle skill lean and two battle skills; the other two are plain and roll their battle count like any recruit', () => {
     const others: number[] = [];
     for (let seed = 1; seed <= 40; seed++) {
       const [a, b, c] = game(seed).roster.mercs;
-      expect(a!.star).toBe(P.start.founderStar);
+      const l = a!.leans![0]!;
+      expect(l).toMatchObject({ group: 'Skill', star: P.start.founderLean.star, strength: 'guaranteed', hit: true });
+      expect(isBattleSkill(l.name)).toBe(true);
+      expect(a!.skills[l.name as SkillName]!.star).toBeGreaterThanOrEqual(P.start.founderLean.star);
       expect(a!.battle.length).toBe(P.start.founderBattle);
       expect(a!.weak).toEqual([]);
-      expect([b!.star, c!.star]).toEqual([P.start.starterStar, P.start.starterStar]);
+      expect([b!.leans, c!.leans]).toEqual([undefined, undefined]);
       others.push(b!.battle.length, c!.battle.length);
     }
     expect(others).toContain(0);

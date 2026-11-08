@@ -7,7 +7,7 @@ import type { SkillName } from '../data';
 import type { Drop, GameEvent, GameState, Merc, Quest, Run } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
 import { fightMerc, makeFoes, runFight, startHp } from '../fight';
-import { attrFrom10, effLevel, hasTrait, injure, maxHp, pushFind, rareTicket } from '../roster';
+import { attrFrom10, effLevel, hasTrait, injure, maxHp, pushFind, rareTicket, ticketShown } from '../roster';
 import { aiLine, runRequest } from '../text';
 import { ensureDialogue, speakNode } from './dialogue';
 
@@ -36,7 +36,7 @@ export function checker(mercs: Merc[], skill: SkillName): Merc | undefined {
   return mercs.reduce<Merc | undefined>((best, m) => (!best || effLevel(m, skill) > effLevel(best, skill) + 1e-9 ? m : best), undefined);
 }
 
-export const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : d.ticket.text);
+export const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : ticketShown(d.ticket)); // D-0466: its leans as data
 
 /** End week with a full plan: the squad departs (D-0305). Sets s.quest.run; the week module sets the phase. */
 export function startRun(s: GameState, ev: GameEvent[]): void {
@@ -209,5 +209,5 @@ export function bankRun(s: GameState, ev: GameEvent[]): void {
   if (run.result === 'win') s.quest.completed++;
   ev.push({ t: 'info', text: `Quest rewards banked: ${paid} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.length ? `, ${run.banked.tickets.length} Unknowns` : ''}.` });
   // D-0426 item 4: a rare Unknown come home (a material one, a high-star recruit or captive) gets its moment (the Reward screen shows it too)
-  for (const t of run.banked.tickets) if (rareTicket(t)) pushFind(ev, 'drop', t.kind, t.star, t.id, `${t.text} (Lv ${t.level}; see Unknowns).`);
+  for (const t of run.banked.tickets) if (rareTicket(t)) pushFind(ev, 'drop', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}; see Unknowns).`);
 }

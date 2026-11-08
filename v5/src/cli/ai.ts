@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { aiRequests, newGame, step } from '../engine/index';
-import type { AiRequest, GameEvent, GameState } from '../engine/types';
+import type { AiRequest, GameEvent, GameState, Lean } from '../engine/types';
 import { newMaterial, newMerc } from '../engine/roster';
 import { abilitiesRequest, forgeRequest, materialRequest, recruitRequest, weakRequest } from '../engine/text';
 import { AI_MODES, promptFor, settle, type AiMode, type AiOptions } from '../ai/index';
@@ -57,13 +57,17 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   const take = (st: GameState): void => { for (const r of aiRequests(st)) if (!out.has(sampleKey(r)) || (r.kind === 'quest' && r.drops.length > (out.get('quest') as typeof r).drops.length)) out.set(sampleKey(r), r); };
   take(s);
   // a met recruit (not a starter: its skills are picked) and its battle skill's ability call
-  const x = clone(s), m = newMerc(x, { star: 2, battle: 1, ticket: 'Stranger (recruit) ★★: a scarred deserter from the salt marsh' });
+  // D-0466: its ticket's leans (Guaranteed, so they apply): a skill, a battle skill and a race, given to the call as facts
+  const leans: Lean[] = [{ group: 'Skill', name: 'Doctor', star: 2, strength: 'guaranteed' }, { group: 'Skill', name: 'Polearm', star: 2, strength: 'guaranteed' }, { group: 'Trait', kind: 'race', name: 'wolfkin', strength: 'guaranteed' }];
+  const x = clone(s), m = newMerc(x, { leans, battle: 1, ticket: 'Stranger (recruit) ★★: a scarred deserter from the salt marsh' });
   x.roster.met.push(m);
   x.ai.requests = [];
   recruitRequest(x, m, false); // the reveal's own hook (roster's reveal calls it the same way)
   if (m.battle[0]) abilitiesRequest(x, m, m.battle[0]);
   if (m.weak[0]) weakRequest(x, m, m.weak[0]); // D-0331: a one-skill fighter's weak ability
-  const mat = newMaterial(x, 2, 3, 'Unidentified material ★★: a bundle of oily hides');
+  const mat = newMaterial(x, 2, 8, 'Unidentified material ★★: a bundle of oily hides', [
+    { group: 'Element', name: 'Fire', star: 1.5, strength: 'guaranteed' }, { group: 'Trait', kind: 'Type', name: 'Tool', strength: 'probably' }, { group: 'Skill', name: 'Mining', strength: 'guaranteed' },
+  ]);
   // two found qualities, so the sample shows a picked one beside the wild one (mercs.md: the merc picker)
   if (mat.qualities.length < 2) mat.qualities.push({ group: mat.qualities[0]!.group === 'Style' ? 'Element' : 'Style', value: mat.qualities[0]!.group === 'Style' ? 'Fire' : 'Tribal', star: 1 });
   x.roster.materials.push(mat); materialRequest(x, mat);
@@ -73,7 +77,7 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   x.roster.relics.push(relic); forgeRequest(x, relic, mat.name);
   x.ai.requests.forEach(r => out.set(sampleKey(r), r));
   // D-0428: a captive ticket's Stranger, met (the reveal's hook, as for a recruit); its Persona and Bio stay neutral (D-0340)
-  const y = clone(s), c = newMerc(y, { captive: true, star: 2, dropLevel: 4, ticket: 'Stranger (captive) ★★: a chained smuggler from the river docks' });
+  const y = clone(s), c = newMerc(y, { captive: true, leans: [{ group: 'Skill', name: 'Roguery', star: 2, strength: 'guaranteed' }], dropLevel: 4, ticket: 'Stranger (captive) ★★: a chained smuggler from the river docks' });
   y.roster.met.push(c);
   y.ai.requests = [];
   recruitRequest(y, c, false);

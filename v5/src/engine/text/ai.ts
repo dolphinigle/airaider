@@ -15,14 +15,14 @@ import { P } from '../params';
 import { ensureDialogue, shortUtterance } from '../quest/dialogue';
 import { seedRng } from '../rng';
 import {
-  ABILITIES, BODY_AXES, BUILDINGS, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES,
+  ABILITIES, ALL_SKILLS, BODY_AXES, BUILDINGS, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES,
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, BattleSkillState, BuildingState, WeakAbilityState, Command, GameEvent, GameState, Material, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
+  AbilityMod, AiRequest, BattleSkillState, BuildingState, WeakAbilityState, Command, GameEvent, GameState, Lean, Material, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
 } from '../types';
 import { allUnits, hash, hashPick, voiceExamples } from '../util';
-import { canLevelUp, handStars, rebaseWeak, rollBattleSkill } from '../roster';
+import { canLevelUp, handStars, rebaseWeak, rollBattleSkill, skillLeans, typeLeans } from '../roster';
 import { ATOMS, BOSS_WORDS, GOALS, INITIALS, STUFF, hashDeal } from './atoms';
 import { materialLead, materialName, questPlace, ticketPrefix } from './index';
 
@@ -93,7 +93,7 @@ export function questRequest(s: GameState, q: Quest): void {
     family: q.family, difficulty: q.difficulty, place: d.place, atoms: d.atoms,
     mods: { deal: d.mods, n: q.mods.length }, checks: { deal: d.skills, n: Math.min(checks, d.skills.length) },
     pairs: q.family === 'Unknown' ? d.pairs.map(pairWords) : null, foes: q.foeNames.length,
-    drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star) })),
+    drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star), leans: leanWords(t.leans) })),
     goal: hashPick(`${s.seed}:${q.id}:goal`, GOALS), bossWord: hashPick(`${s.seed}:${q.id}:boss`, BOSS_WORDS),
     fallback: {
       title: q.title, hook: q.hook, mods: q.mods, checks: q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])).slice(0, d.skills.length), foes: q.foeNames,
@@ -101,6 +101,11 @@ export function questRequest(s: GameState, q: Quest): void {
     },
   });
 }
+/** D-0466, D-0467: a ticket's Guaranteed leans in words for the model (no stars: it never sees a number): "Doctor", "wolfkin", "Tool", "fire". */
+const leanWords = (ls: readonly Lean[] | undefined): string[] =>
+  (ls ?? []).filter(l => l.strength === 'guaranteed').map(l => (l.group === 'Trait' || l.group === 'Skill' ? l.name : qualityWords({ group: l.group, value: l.name })));
+/** a found quality that came from one of the Material's leans that applied (D-0466) */
+const leanQuality = (g: Material, q: { group: string; value: string }): boolean => (g.leans ?? []).some(l => l.hit && l.star != null && l.group === q.group && l.name === q.value);
 /** a quest's Unknown drops in node order (the card's drop lines) */
 const questTickets = (q: Quest): Ticket[] => q.nodes.flatMap(n => (n.drop?.kind === 'ticket' ? [n.drop.ticket] : []));
 
@@ -127,7 +132,10 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, fixed,
     race: traitOf(m, 'race'), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
     traits: m.traits.filter(t => ['body', 'mark', 'personality', 'mood'].includes(t.kind)).map(t => t.name),
-    found: m.ticket ? foundWords(m.ticket) : '', wild: d.wild,
+    found: m.ticket ? foundWords(m.ticket) : '',
+    // D-0466: the leans that applied are given facts (never in a deal); the AI writes flavor around them
+    known: [...ALL_SKILLS.filter(k => !isBattleSkill(k) && m.skills[k] && (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)), ...(d.wild ? [d.wild] : [])],
+    fights: m.battle.map(b => b.skill).filter(k => (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)),
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
     styles: d.styles, initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS),
@@ -180,11 +188,12 @@ const qualityWords = (q: { group: string; value: string }): string =>
  * id, the engine's pick first, P.ai.materialDeal), and the model picks from the deal, names it and writes its flavor line.
  */
 export function materialRequest(s: GameState, g: Material): void {
-  const [wild, ...rest] = g.qualities;
+  // D-0466: a found-quality lean that applied is a given fact (never dealt); the first other one is the wild, the rest are dealt
+  const given = g.qualities.filter(q => leanQuality(g, q)), [wild, ...rest] = g.qualities.filter(q => !leanQuality(g, q));
   const picks = rest.map(q => ({ group: q.group, deal: [q.value, ...hashDeal(`${s.seed}:${g.id}:${q.group}`, QUALITY_VALUES[q.group].filter(v => v !== q.value), P.ai.materialDeal - 1)] }));
   put(s, {
-    id: `material:${g.id}`, kind: 'material', ref: g.id, week: s.week, found: foundWords(g.text), qualities: wild ? [qualityWords(wild)] : [], picks,
-    leans: [...g.leans], types: g.affinities.map(x => x.toLowerCase()), stuff: hashPick(`${s.seed}:${g.id}:stuff`, STUFF),
+    id: `material:${g.id}`, kind: 'material', ref: g.id, week: s.week, found: foundWords(g.text), qualities: [...given, ...(wild ? [wild] : [])].map(qualityWords), picks,
+    leans: skillLeans(g).map(l => l.name), types: typeLeans(g).map(l => l.name.toLowerCase()), stuff: hashPick(`${s.seed}:${g.id}:stuff`, STUFF),
     fallback: { name: g.name, line: g.text, ...Object.fromEntries(rest.map(q => [q.group.toLowerCase(), q.value])) },
   });
 }
@@ -324,9 +333,9 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       if (req.work.n) f('work', pickN(out.work, req.work.deal, req.work.n));
       if (req.battle.n) f('battle', pickN(out.battle, req.battle.deal, req.battle.n));
       f('room', pickOne(out.room, req.styles));
-      if (req.battle.deal.length) {
+      if (req.battle.deal.length || req.fights?.length) {
         const xs = Array.isArray(out.skins) ? out.skins : [], skins: Record<string, string> = {};
-        xs.forEach((x, i) => { const o = obj(x), k = pickOne(o.skill, req.battle.deal), v = nameOf(o.skin, 24); if (k && v) skins[k] = v; else bad.push(`skins.${i + 1}`); });
+        xs.forEach((x, i) => { const o = obj(x), k = pickOne(o.skill, [...(req.fights ?? []), ...req.battle.deal]), v = nameOf(o.skin, 24); if (k && v) skins[k] = v; else bad.push(`skins.${i + 1}`); });
         ok.skins = skins;
       }
       f('background', nameOf(out.background, 24));
@@ -500,7 +509,7 @@ function repick(s: GameState, m: Merc, work: SkillName[], battle: BattleSkill[])
     if ((COMMON_SKILLS as readonly string[]).includes(k)) m.skills[k] = { star: 1, level: 1, xp: 0 }; else delete m.skills[k];
   }
   for (const k of d.picked.battle) delete m.skills[k];
-  const ws = [d.wild, ...work];
+  const ws = [...(d.wild ? [d.wild] : []), ...work]; // D-0466: a lean's skill is outside the picks and stays
   handStars(r, ws, d.workStars.slice(0, ws.length)).forEach((st, i) => { m.skills[ws[i]!] = { star: st, level: 1, xp: 0 }; });
   const bs = handStars(r, battle, d.battleStars);
   battle.forEach((b, i) => { m.skills[b] = { star: bs[i]!, level: 1, xp: 0 }; });

@@ -17,7 +17,8 @@ import { err, idNum, round1, tally } from '../util';
 import { starText } from '../text';
 import { activeNodes, activeSlots, freeCells, houseUnit, housingFull, jobOutput } from '../base';
 import { awayIds } from '../contracts/read';
-import { baseLevel, gainSkillXp, lessonWeeks, maxHp, unknownValue } from './index';
+import { baseLevel, gainSkillXp, lessonWeeks, maxHp, unitStar, unitWorth } from './index';
+import { unknownValue } from './tickets';
 
 export const YARD = "Captives' Yard";
 export const PIT = 'Training Pit';
@@ -45,14 +46,14 @@ export function pensFull(s: GameState): string {
 
 /** D-0428: a unit's best BASE skill level (every skill, battle ones included). */
 export const bestBase = (m: Merc): number => Math.max(1, ...Object.values(m.skills).map(k => k?.level ?? 0));
-/** D-0428 (D-0404 item 4; balance.md "Sell floor"): R(its star, its Unknown's level) x (1 + 0.15 x (best BASE skill - 1)), so training raises it a little. */
+/** D-0428 (D-0404 item 4; balance.md "Sell floor"): R(1★, its Unknown's level) x its worth from its skills' stars (D-0464 item 2) x (1 + 0.15 x (best BASE skill - 1)), so training raises it a little. */
 export function captivePrice(c: Merc): number {
   return Math.round(captiveFloorAt(c, 1));
 }
 /** The same floor, unrounded, once one of the captive's skills stands at `ask` (its best BASE skill then at least that): a Captive buyer's price base (D-0428 item 6). */
-export const captiveFloorAt = (c: Merc, ask: number): number => floorOf(c.star, c.dropLevel, Math.max(bestBase(c), ask));
-/** The floor of a captive of this star, from an Unknown of this level, whose best BASE skill is `best`. */
-export const floorOf = (star: number, level: number, best: number): number => P.captives.sell.mult * unknownValue(star, level) * (1 + P.captives.sell.perSkill * (best - 1));
+export const captiveFloorAt = (c: Merc, ask: number): number => floorOf(unitWorth(c), c.dropLevel, Math.max(bestBase(c), ask));
+/** The floor of a captive of this worth (roster's unitWorth: R(1★)s from its skills' stars; 1 a plain one), from an Unknown of this level, whose best BASE skill is `best`. */
+export const floorOf = (worth: number, level: number, best: number): number => P.captives.sell.mult * unknownValue(1, level) * worth * (1 + P.captives.sell.perSkill * (best - 1));
 
 // ------------------------------------------------------------ Captive buyers (the Contracts Office's, read here: they ask for the pens' captives)
 
@@ -160,7 +161,7 @@ export function captiveChoices(s: GameState): Choice[] {
   if (s.base.buildings['Captive Quarters'] && freeCells(s) > 0 && s.gold >= fee) {
     for (const c of s.roster.pens ?? []) out.push({
       id: `cup${idNum(c.id)}`, group: 'enthrall', cmd: { t: 'enthrall', unit: c.id },
-      label: `Upgrade ${c.name} ${starText(c.star)} to a thrall for ${fee} gold (a free cell; one-way: works Jobs under Terror from Lv 1)`,
+      label: `Upgrade ${c.name} ${starText(unitStar(c))} to a thrall for ${fee} gold (a free cell; one-way: works Jobs under Terror from Lv 1)`,
       preview: { fee, gold: s.gold - fee, cellsFree: freeCells(s) - 1 },
     });
   }
@@ -208,7 +209,7 @@ export function applyCaptiveCommand(s: GameState, cmd: { t: 'pitLesson'; unit: s
 /** D-0428 (ui-ai.md Pens: "opens its card"): a captive card's status line, both UIs: in the pens, its sale price, its Pit lesson. No Level, XP, wage or Morale: a captive never works. */
 export function captiveStatus(s: GameState, c: Merc): string {
   const l = captiveLesson(s, c);
-  return `Captive ${starText(c.star)} in the pens (${YARD}), from a Lv ${c.dropLevel} Unknown · sells ${captivePrice(c)}g (best BASE skill ${bestBase(c)}) · ${c.pitSkill ? `${PIT} lesson: ${c.pitSkill}${l.why ? ` (paused: ${l.why})` : ` +${l.xp} XP a week, ${weeksText(l.weeks)}`}` : 'no lesson'}. Train, sell or upgrade it on Pens.`;
+  return `Captive ${starText(unitStar(c))} in the pens (${YARD}), from a Lv ${c.dropLevel} Unknown · sells ${captivePrice(c)}g (best BASE skill ${bestBase(c)}) · ${c.pitSkill ? `${PIT} lesson: ${c.pitSkill}${l.why ? ` (paused: ${l.why})` : ` +${l.xp} XP a week, ${weeksText(l.weeks)}`}` : 'no lesson'}. Train, sell or upgrade it on Pens.`;
 }
 
 /** D-0438: the upgrade's state on the Pens screen, both UIs: the free cells, the fee, the gold. */
@@ -247,7 +248,7 @@ export function pensLines(s: GameState): string[] {
   ro.pens.forEach((c, i) => {
     const skills = ALL_SKILLS.filter(k => c.skills[k]).map(k => `${k} ${starText(c.skills[k]!.star)} ${c.skills[k]!.level}${c.skills[k]!.xp ? ` (${round1(c.skills[k]!.xp)}/${P.roster.skillXpToNext[c.skills[k]!.level] ?? '-'} XP)` : ''}`);
     const l = captiveLesson(s, c);
-    out.push(`  ${i + 1}. ${c.name} ${starText(c.star)} · sells ${captivePrice(c)}g (best BASE skill ${bestBase(c)}) · ${c.pitSkill ? `lesson: ${c.pitSkill}${l.why ? ` (paused: ${l.why})` : ` +${l.xp} XP a week, ${weeksText(l.weeks)}`}` : 'no lesson'}`,
+    out.push(`  ${i + 1}. ${c.name} ${starText(unitStar(c))} · sells ${captivePrice(c)}g (best BASE skill ${bestBase(c)}) · ${c.pitSkill ? `lesson: ${c.pitSkill}${l.why ? ` (paused: ${l.why})` : ` +${l.xp} XP a week, ${weeksText(l.weeks)}`}` : 'no lesson'}`,
       `     skills (BASE levels): ${skills.join(', ')}`,
       `     traits: ${c.traits.map(t => t.name).join(', ')}`,
       ...captiveWants(s, c).map(w => `     Captive buyer: ${w}`));

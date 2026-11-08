@@ -2,7 +2,7 @@
 // home (gold paid, goods, Unknowns), skill XP from use; the player may meet a Stranger now (the engine lists reveal / hire / keep / pass here).
 
 import type { GameState, Merc } from '../../engine/types';
-import { canLevelUp, freePens, freeRooms, housingFull, maxHp, penCap, pensFull, rareDrops, unitSummary, wage } from '../../engine/index';
+import { canLevelUp, freePens, freeRooms, housingFull, maxHp, penCap, pensFull, rareDrops, unitSummary, wage, unitStar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon } from '../look';
 import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
@@ -19,7 +19,7 @@ function Victor({ s, id }: { s: GameState; id: string }) {
     <figure className={`vcard${dead ? ' dead' : ''}`}>
       <Splash m={m} name={name} className="vsplash" pose={dead ? 'hurt' : run.result === 'win' ? 'celebrate' : 'idle'} />
       <figcaption>
-        <b>{name}</b> {m && <Stars n={m.star} />}
+        <b>{name}</b> {m && <Stars n={unitStar(m)} />}
         <span className={`chip ${cls}`}>{chip}</span>
         {m && <small>Lv {m.level} · HP {m.hp}/{maxHp(m)} · XP {m.xp}</small>}
       </figcaption>
@@ -33,7 +33,7 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
     <div className="metcard">
       <Splash m={m} name={m.name} className="metsplash" />
       <div>
-        <b>{m.name}</b> <Stars n={m.star} /> <span className="note">{m.captive ? 'captive · no wage' : `Lv ${m.level} · wage ${wage(m)}`}</span>
+        <b>{m.name}</b> <Stars n={unitStar(m)} /> <span className="note">{m.captive ? 'captive · no wage' : `Lv ${m.level} · wage ${wage(m)}`}</span>
         <p className="note">{unitSummary(m)}</p>
         <Profile m={m} />
         <Poses m={m} />

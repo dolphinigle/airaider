@@ -37,7 +37,8 @@ export function questPrompt(r: QuestReq): AiPrompt {
   );
   Object.assign(props, { foes: arr(str, r.foes), boss: str, title: str, hook: str });
   if (r.drops.length) {
-    const finds = list(r.drops.map(d => an(`${d.star === 'plain' ? 'common' : d.star} ${KIND[d.kind] ?? d.kind}`))); // "plain" reads as the style word here
+    // "plain" reads as the style word here; D-0466: a find's Guaranteed leans are given facts the line may name
+    const finds = list(r.drops.map(d => `${an(`${d.star === 'plain' ? 'common' : d.star} ${KIND[d.kind] ?? d.kind}`)}${d.leans?.length ? ` known for ${list(d.leans.map(k => gloss(k)))}` : ''}`));
     lines.push(`drops: a line for each find the squad can bring home (${finds}${r.drops.length > 1 ? ', in this order' : ''}): under ten words on how it looks and where it waits, shaped "a [look] [person or thing] from [a spot there]". Call a person by their trade or their look.`);
     props.drops = arr(str, r.drops.length);
   }

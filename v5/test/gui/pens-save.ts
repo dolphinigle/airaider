@@ -22,12 +22,12 @@ s.base.buildings[OFFICE] = makeBuilding(OFFICE, 9);
 broker.skills.Negotiation = { star: 3, level: 3, xp: 0 };
 s.base.buildings[OFFICE]!.jobs[0]!.workers = [broker.id];
 s.base.output[OFFICE] = 2.4;
-for (const [star, level] of [[1, 3], [2, 4], [3, 6]] as const) s.roster.pens.push(newMerc(s, { captive: true, star, dropLevel: level }));
+for (const [star, level] of [[1, 3], [2, 4], [3, 6]] as const) s.roster.pens.push(newMerc(s, { captive: true, leans: (star > 1 ? [{ group: 'Skill' as const, name: 'Smithing', star, strength: 'guaranteed' as const }] : []), dropLevel: level }));
 // as if trained at the Pit already: a skill above BASE 1, so a Captive buyer built on it can be filled now (asks start at 2)
 const [, two, three] = s.roster.pens as [Merc, Merc, Merc];
 two.skills.Nature = { ...two.skills.Nature!, level: 2, xp: 0 };
 three.skills.Mining = { ...three.skills.Mining!, level: 3, xp: 0 };
-s.roster.met.push(newMerc(s, { captive: true, star: 2, dropLevel: 4 }));
+s.roster.met.push(newMerc(s, { captive: true, leans: [{ group: 'Skill', name: 'Smithing', star: 2, strength: 'guaranteed' }], dropLevel: 4 }));
 // deal until a Captive buyer stands that a captive fills now (the board is random; the seed is fixed, so this is deterministic)
 const fillable = (): boolean => s.contracts.offers.some(o => o.kind === 'captive' && captiveMatches(s, o).length > 0);
 for (let i = 0; i < 400 && !fillable(); i++) dealBoard(s, []);

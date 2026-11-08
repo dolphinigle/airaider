@@ -5,9 +5,10 @@
 // order things happen; randomness only from s.rng. Choices: one per legal action on the screens this module owns
 // (roster, merc, unknowns, and the reveals on reward), ids from its prefixes (ARCHITECTURE.md "Choice ids").
 //
-// One picker for every reveal (D-0304): the engine rolls the numbers (star by the ladder, counts, stars tilted by the star and
-// capped by the level), adds one wild pick, deals about 2 × the rest, and picks from the deal. With the AI off (stage 6 adds
-// it) the engine's own pick from the deal stands.
+// One picker for every reveal (D-0304): the engine rolls the numbers (the ticket's leans first, D-0466; counts; stars on the one
+// fixed curve, a lean that applies a floor, D-0464; a Material's on its level's cap), adds one wild pick, deals about 2 × the
+// rest, and picks from the deal. With the AI off the engine's own pick from the deal stands. A unit's star is a readout of its
+// best skill star, display and flavor only (D-0464 item 2): no rule reads it (unitStar).
 
 import { P, levelRow, workW } from '../params';
 import { chance, float, int, pick, shuffle, weighted, type RngState } from '../rng';
@@ -18,16 +19,18 @@ import {
   type WorkSkill,
 } from '../data';
 import type {
-  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WeakAbilityState, WorkLine, WornEffect,
+  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Lean, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WeakAbilityState, WorkLine, WornEffect,
 } from '../types';
 import { allUnits, clamp, err, findUnit, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
 import { applyForgeCommand, drawKind, forgeChoices, forgeOpen, materialSummary, newMaterial, qualityText, traitSell, traitText } from './forge';
 import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText, styleDeal, ticketLine } from '../text';
+import { dealMaterialLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketShown, ticketValue, unitTicketStar, unknownValue } from './tickets';
 
 export * from './forge';
 export * from './captives';
 export * from './hunger';
 export * from './finds';
+export * from './tickets';
 import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { medicineOut } from '../stock';
@@ -191,17 +194,9 @@ export function levelStarCap(level: number): number {
 }
 
 /**
- * D-0298: a star from `lo`..5★ in half steps, weight q^steps with q = 0.4 × 4^((tilt★ − 1)/4), so a higher merc (Material)
- * star tilts it up; then capped at `cap` (a Material's level cap, D-0299, D-0304).
+ * D-0304, D-0466 item 8: the pull ladder, a Material's only (units have none): the reveal climbs its inherent star, stopping at
+ * each step at its chance; never below it. Its leans do not change.
  */
-export function rollStar(r: RngState, tilt: number, lo: number, cap = 5): number {
-  const q = P.roster.starTiltQ.base * Math.pow(P.roster.starTiltQ.per, (tilt - 1) / 4);
-  const stars: number[] = [];
-  for (let x = lo; x <= 5; x += 0.5) stars.push(x);
-  return Math.min(cap, weighted(r, stars, x => Math.pow(q, (x - lo) / 0.5)));
-}
-
-/** D-0304: the pull ladder: the reveal climbs from the floor star, stopping at each step at its chance; never below the floor. */
 export function climbStar(r: RngState, floor: number): number {
   let st = floor;
   while (st < 5) {
@@ -214,10 +209,15 @@ export function climbStar(r: RngState, floor: number): number {
 
 // ------------------------------------------------------------ making mercs (mercs.md "Rolling a merc's skills", "Traits")
 
-export interface NewMercOpts { thrall?: boolean; captive?: boolean; star?: number; battle?: 0 | 1 | 2; level?: number; ticket?: string | null; dropLevel?: number }
+/** `leans`: the ticket's leans as given (D-0466); rolled first, at the reveal. */
+export interface NewMercOpts { thrall?: boolean; captive?: boolean; leans?: readonly Lean[]; battle?: 0 | 1 | 2; level?: number; ticket?: string | null; dropLevel?: number }
 
-/** D-0298: the star a skill must be held at; a starred skill is 1½★ or more. */
-const minStar = (skill: SkillName): number => Math.max(1.5, SKILL_MIN_STAR[skill] ?? 1.5);
+/**
+ * D-0464 item 2: a unit's star, its best skill star: a readout for display and flavor only. No rule, price, odds, cap or board
+ * reads it; the mechanics read the skills themselves (the battle skill's own star for its mods, the skills' stars for the price,
+ * the highest-star skill for the art).
+ */
+export const unitStar = (m: Pick<Merc, 'skills'>): number => Math.max(1, ...Object.values(m.skills).map(k => k?.star ?? 1));
 
 function pickSome<T>(r: RngState, xs: readonly T[], n: number): T[] {
   const pool = xs.slice(), out: T[] = [];
@@ -304,10 +304,15 @@ export function rebaseWeak(m: Merc): void {
   m.weak.forEach((w, i) => { w.base = bases[i]!; });
 }
 
-/** D-0298 Traits: race, gender, background, 0–2 body (one per axis), a mark at 40%, 1–3 personality (never both ends), a mood. */
-function rollTraits(r: RngState, race: Race, gender: string, background: string): Trait[] {
+/**
+ * D-0298 Traits: race, gender, background, 0–2 body (one per axis), a mark at 40%, 1–3 personality (never both ends), a mood.
+ * D-0466: `body` holds the body leans that applied: each on its axis, the count at least theirs, the rest rolled.
+ */
+function rollTraits(r: RngState, race: Race, gender: string, background: string, body: readonly string[] = []): Trait[] {
   const p = P.roster, traits: Trait[] = [{ kind: 'race', name: race }, { kind: 'gender', name: gender }, { kind: 'background', name: background }];
-  for (const axis of pickSome(r, BODY_AXES, weighted(r, [0, 1, 2], n => p.bodyCount[n]!))) {
+  for (const name of body) traits.push({ kind: 'body', name });
+  const free = BODY_AXES.filter(a => !a.some(x => body.includes(x)));
+  for (const axis of pickSome(r, free, Math.max(0, weighted(r, [0, 1, 2], n => p.bodyCount[n]!) - body.length))) {
     let name = pick(r, axis);
     if (axis[0] === 'Handsome') { // Looks: four steps, Beautiful by gender (D-0298)
       const very = chance(r, p.veryLooksChance);
@@ -397,49 +402,64 @@ function rollWants(r: RngState, race: Race): Want[] {
 
 /**
  * Build a merc (or thrall: the same generator, D-0299) at Lv 1 with every trained skill at 1 (mercs.md Open details).
- * mercs.md "Rolling a merc's skills": 1 battle count 50/10/40; 2 starred count (battle skills share one slot); 3 each slot's
- * star tilted by the merc's star (each battle skill its own); 4 one wild non-battle skill; 5 the deal (2 × the rest, background
- * ×1.5, minimum stars held back); 6 the engine picks the rest from the deal and hands out the stars.
+ * D-0466 item 1: the ticket's leans roll first, each at its strength's chance. mercs.md "Rolling a merc's skills": 1 battle count
+ * 50/10/40 (at least the battle-skill leans that applied); 2 starred count (battle skills share one slot); the skill leans that
+ * applied take their slots first (a slot is added where they outnumber them), each star on the one curve with the stars below the
+ * lean removed (a floor, D-0466 item 3); 3 every other slot's star on the one fixed curve (D-0464 item 1); 4 one wild non-battle
+ * skill; 5 the deal (2 × the rest, background ×1.5, minimum stars held back); 6 the engine picks the rest from the deal and hands
+ * out the stars. A race, gender or body lean that applied sets that trait.
  */
 export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   // D-0428: a captive is made as a thrall-to-be (its `c` id, its cell's slot Type, no equipped slot), so the upgrade keeps it whole
   const held = !!(opts.thrall || opts.captive);
-  const r = s.rng, p = P.roster, id = newId(s, held ? 'c' : 'm'), star = opts.star ?? 1;
+  const r = s.rng, p = P.roster, id = newId(s, held ? 'c' : 'm');
+  const leans = rollLeans(r, opts.leans ?? []), hit = leans.filter(l => l.hit);                             // D-0466: the leans first
+  const trait = (k: string): string | undefined => hit.find(l => l.group === 'Trait' && l.kind === k)?.name;
   const attrs = Object.fromEntries(ATTRS.map(a => [a, rollAttr(r)])) as Record<Attr, number>;
-  const race = pick(r, RACES), gender = pick(r, GENDERS), background = pick(r, Object.keys(BACKGROUNDS));
+  const race = (trait('race') as Race | undefined) ?? pick(r, RACES), gender = trait('gender') ?? pick(r, GENDERS), background = pick(r, Object.keys(BACKGROUNDS));
   const skew = BACKGROUNDS[background] ?? [];
+  const lw = hit.filter(l => l.group === 'Skill' && isWorkSkill(l.name)).map(l => l.name as WorkSkill);
+  const lb = hit.filter(l => l.group === 'Skill' && isBattleSkill(l.name)).map(l => l.name as BattleSkill).slice(0, 2);
+  const leanFloor = (k: SkillName): number => Math.max(hit.find(l => l.group === 'Skill' && l.name === k)?.star ?? 1.5, minStar(k));
 
-  const nBattle = opts.battle ?? weighted(r, [0, 1, 2] as const, n => p.battleCount[n]!);                    // 1
+  const nBattle = Math.max(lb.length, opts.battle ?? weighted(r, [0, 1, 2] as const, n => p.battleCount[n]!)); // 1
   const count = weighted(r, p.starredCount, x => x[1])[0];                                                   // 2
-  const restN = Math.max(0, count - 1 - (nBattle ? 1 : 0));                                                  // wild + combat slot
-  const workStars = Array.from({ length: restN + 1 }, () => rollStar(r, star, 1.5));                        // 3
-  const battleStars = Array.from({ length: nBattle }, () => rollStar(r, star, 1.5));
-  const wild = pick(r, WORK_SKILLS);                                                                         // 4
-  const workDeal = dealSkills(r, WORK_SKILLS.filter(k => k !== wild), p.dealFactor * restN, workStars, skew, [wild]); // 5
-  const battleDeal = dealSkills(r, BATTLE_SKILLS, p.dealFactor * nBattle, battleStars, skew);
-  const work = [wild, ...pickSome(r, workDeal, restN)];                                                      // 6
-  const battle = pickSome(r, battleDeal, nBattle) as BattleSkill[];
+  const slots = Math.max(1, count - (nBattle ? 1 : 0), lw.length), freeN = slots - lw.length;               // non-battle slots, the leans' first
+  const restN = Math.max(0, freeN - 1);                                                                      // wild + combat slot
+  const leanStars = [...lw, ...lb].map(k => rollCurve(r, leanFloor(k)));                                       // D-0466 item 3: a floor
+  const workStars = Array.from({ length: freeN }, () => rollCurve(r));                                       // 3
+  const battleStars = Array.from({ length: nBattle - lb.length }, () => rollCurve(r));
+  const taken: SkillName[] = [...lw, ...lb];
+  const wild = freeN ? pick(r, WORK_SKILLS.filter(k => !taken.includes(k))) : null;                         // 4
+  const workDeal = dealSkills(r, WORK_SKILLS.filter(k => k !== wild && !taken.includes(k)), p.dealFactor * restN, workStars, skew, wild ? [wild] : []); // 5
+  const battleDeal = dealSkills(r, BATTLE_SKILLS.filter(k => !taken.includes(k)), p.dealFactor * (nBattle - lb.length), battleStars, skew);
+  const work = [...(wild ? [wild] : []), ...pickSome(r, workDeal, restN)];                                   // 6
+  const picked = pickSome(r, battleDeal, nBattle - lb.length) as BattleSkill[], battle = [...lb, ...picked];
 
   const skills: Merc['skills'] = {};
   for (const c of COMMON_SKILLS) skills[c] = { star: 1, level: 1, xp: 0 };                                    // D-0298: every merc, 1★
+  [...lw, ...lb].forEach((k, i) => { skills[k] = { star: leanStars[i]!, level: 1, xp: 0 }; });
   handStars(r, work, workStars.slice(0, work.length)).forEach((st, i) => { skills[work[i]!] = { star: st, level: 1, xp: 0 }; });
-  const bStars = handStars(r, battle, battleStars);
-  battle.forEach((b, i) => { skills[b] = { star: bStars[i]!, level: 1, xp: 0 }; });
+  const pStars = handStars(r, picked, battleStars);
+  picked.forEach((b, i) => { skills[b] = { star: pStars[i]!, level: 1, xp: 0 }; });
+  const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits, then the room's wants
-  const battleStates = battle.map((b, i) => rollBattleSkill(r, b, bStars[i]!)), traits = rollTraits(r, race, gender, background), wants = rollWants(r, race);
+  const battleStates = battle.map(b => rollBattleSkill(r, b, skills[b]!.star)), traits = rollTraits(r, race, gender, background, body), wants = rollWants(r, race);
   const weak = rollWeak(r, { skills, battle: battleStates });                                               // D-0331: two abilities
   // D-0427, D-0431: its room's (a thrall's cell's) slot Type and its equipped slot's, dealt last so the earlier draws keep their order
   const roomAsk = dealAsk(r, held ? 'cell' : 'room'), equipAsk = held ? [] : dealAsk(r, 'equip');
 
   const m: Merc = {
-    id, name: fallbackName(s, id), thrall: !!opts.thrall, ...(opts.captive ? { captive: true } : {}), star, level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
+    id, name: fallbackName(s, id), thrall: !!opts.thrall, ...(opts.captive ? { captive: true } : {}), level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
     battle: battleStates, weak, traits, injuries: [],
     morale: 0, needs: {}, moraleLevel: 1, wants, roomAsk, equipAsk, persona: '', backstory: backstoryLine(s, id, background, race, held),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
-    // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts); the room's Style deal is hashed
+    ...(leans.length ? { leans: leans.map(l => (l.group === 'Skill' && skills[l.name as SkillName] ? { ...l, got: skills[l.name as SkillName]!.star } : l)) } : {}),
+    // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts); the room's Style deal is hashed.
+    // D-0466: a lean's skill is outside the deal (a given fact), so the AI's picks never move it
     deal: {
-      wild, work: workDeal, workN: work.length - 1, battle: battleDeal as BattleSkill[], battleN: battle.length, workStars, battleStars,
-      styles: [wants[0]!.value, ...styleDeal(`${s.seed}:${id}`, race, wants[0]!.value)], picked: { work: work.slice(1), battle: [...battle] },
+      wild, work: workDeal, workN: work.length - (wild ? 1 : 0), battle: battleDeal as BattleSkill[], battleN: picked.length, workStars, battleStars,
+      styles: [wants[0]!.value, ...styleDeal(`${s.seed}:${id}`, race, wants[0]!.value)], picked: { work: work.slice(wild ? 1 : 0), battle: [...picked] },
     },
   };
   m.hp = maxHp(m);
@@ -447,15 +467,17 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
 }
 
 /**
- * D-0298, D-0309, D-0331: the 3 starter mercs, rolled like recruits. The first is the founder (the player's character): rolled
- * at P.start.founderStar (4★), first in the roster, and the only one sure to fight (two real battle skills);
- * the others roll their battle count like any recruit (D-0331 replaces D-0298's "2 of the 3 starters can fight").
+ * D-0298, D-0309, D-0331, D-0464 item 6: the 3 starter mercs, rolled like recruits. The first is the founder (the player's
+ * character): rolled with a Guaranteed 4★ battle skill lean (P.start.founderLean, a random battle skill), first in the roster,
+ * and the only one sure to fight (two real battle skills); the others are plain recruits (no leans) and roll their battle count
+ * like any recruit (D-0331 replaces D-0298's "2 of the 3 starters can fight").
  */
 export function starters(s: GameState): Merc[] {
   const out: Merc[] = [];
   for (let i = 0; i < P.start.starters; i++) {
-    const founder = i === 0;
-    const m = newMerc(s, { star: founder ? P.start.founderStar : P.start.starterStar, battle: founder ? P.start.founderBattle : undefined });
+    const founder = i === 0, f = P.start.founderLean;
+    const leans: Lean[] = founder ? [{ group: 'Skill', name: pick(s.rng, BATTLE_SKILLS.filter(k => minStar(k) <= f.star)), star: f.star, strength: f.strength }] : [];
+    const m = newMerc(s, { leans, battle: founder ? P.start.founderBattle : undefined });
     m.joined = 1;
     out.push(m);
   }
@@ -484,29 +506,29 @@ const traitSlotOf = (r: Relic): number => (r.traits ?? []).reduce((a, t) => a + 
 // ------------------------------------------------------------ tickets, values, sales (quests.md "Tickets", "The Market")
 
 /**
- * Make an Unknown (D-0304): a kind, a floor star, a level and its fallback text line (text's ticketLine). The quest module
- * calls it for drops, the Inn and the Market; whoever puts it into s.roster.tickets counts tally 'unknown' (a node's or a
- * ware's ticket is not gained until banked or bought).
+ * Make an Unknown (D-0304, D-0466): a kind, its quality (the star the board, Inn, Market, drop or rung rolled: the lean budget),
+ * a level, its leans dealt from s.rng, and its fallback flavor line (text's ticketLine, from the leans). A unit ticket's star is
+ * computed from its leans (a label only); a Material's is the quality itself (inherent, its leans' budget). `leans`: given ones
+ * on top of the dealt (a Prestige prize's promise); `deal` false: none dealt (a drop shrunk to fit its budget). The quest module calls it for drops, the Inn and the Market; whoever puts it
+ * into s.roster.tickets counts tally 'unknown' (a node's or a ware's ticket is not gained until banked or bought).
  */
-export function newTicket(s: GameState, kind: TicketKind, star: number, level: number, from: Ticket['from']): Ticket {
-  const id = newId(s, 't');
-  return { id, kind, star, level, from, week: s.week, text: ticketLine(s, { id, kind, star }) };
+export function newTicket(s: GameState, kind: TicketKind, quality: number, level: number, from: Ticket['from'], given: readonly Lean[] = [], deal = true): Ticket {
+  const dealt = !deal ? [] : kind === 'material' ? dealMaterialLeans(s.rng, quality, levelStarCap(level)) : dealUnitLeans(s.rng, quality);
+  const leans = [...given, ...dealt.filter(l => !given.some(g => g.name === l.name || (g.kind && g.kind === l.kind && l.kind !== 'body')))];
+  const star = kind === 'material' ? quality : unitTicketStar(leans), id = newId(s, 't');
+  return { id, kind, star, level, leans, from, week: s.week, text: ticketLine(s, { id, kind, star, leans }) };
 }
 
-/** balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold. */
-export function unknownValue(star: number, level: number): number {
-  const v = P.quest.unknownValue;
-  return Math.round(v.base * Math.pow(v.perHalfStar, (star - 1) * 2) * (1 + v.perLevel * (Math.max(1, level) - 1)));
-}
+/**
+ * D-0464 item 2 (Claude's reading): a unit's worth in R(1★)s, built from its skills' stars: 1 + P.tickets.skillWorth × Σ over its
+ * starred skills of R(★)/R(1★) − 1 (replacing R(its star)). Its thrall, captive and buyer prices read it.
+ */
+export const unitWorth = (m: Pick<Merc, 'skills'>): number => 1 + P.tickets.skillWorth * Object.values(m.skills).reduce((a, k) => a + (k && k.star > 1 ? starWorth(k.star) : 0), 0);
 
-/** quests.md, balance.md: a ticket's value at its floor star (a captive ticket's × P.captives.sell.mult, D-0428); the budget and the Market price from it. */
-export const ticketValue = (t: Pick<Ticket, 'kind' | 'star' | 'level'>): number =>
-  Math.round(unknownValue(t.star, t.level) * (t.kind === 'captive' ? P.captives.sell.mult : 1));
-
-/** balance.md "Sell floor": a kept thrall sells at P.quest.thrallSell.mult × R(its star, the Unknown's level) × (1 + 0.15(its level − 1)) (D-0428). */
+/** balance.md "Sell floor": a kept thrall sells at P.quest.thrallSell.mult × R(1★, the Unknown's level) × its worth (skills' stars, D-0464) × (1 + 0.15(its level − 1)) (D-0428). */
 export function thrallPrice(c: Merc): number {
   const k = P.quest.thrallSell;
-  return Math.round(k.mult * unknownValue(c.star, c.dropLevel) * (1 + k.perLevel * (c.level - 1)));
+  return Math.round(k.mult * unknownValue(1, c.dropLevel) * unitWorth(c) * (1 + k.perLevel * (c.level - 1)));
 }
 
 export type SellKind = 'relic' | 'thrall' | 'captive' | 'material' | 'ticket';
@@ -522,11 +544,11 @@ export function sellables(s: GameState): Sellable[] {
   // what a sale takes from the base is named (E-0039 playtest r3: a relic placed in the Garden read like a loose one)
   const where = (r: Relic): string => (!r.slot ? '' : ` (placed in ${slotName(s, r.slot)})`);
   for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: Math.round(unknownValue(x.star, x.level) * traitSell(x)) });
-  for (const c of ro.thralls) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(c.star)} (thrall)`, price: thrallPrice(c) });
-  for (const c of ro.pens ?? []) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(c.star)} (captive)`, price: captivePrice(c) });
-  for (const c of ro.met.filter(m => m.captive)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(c.star)} (met Stranger, a captive if kept)`, price: captivePrice(c) });
+  for (const c of ro.thralls) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(unitStar(c))} (thrall)`, price: thrallPrice(c) });
+  for (const c of ro.pens ?? []) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (captive)`, price: captivePrice(c) });
+  for (const c of ro.met.filter(m => m.captive)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (met Stranger, a captive if kept)`, price: captivePrice(c) });
   for (const g of ro.materials) out.push({ kind: 'material', id: g.id, name: `${g.name} ${starText(g.star)} (Material)`, price: unknownValue(g.star, g.level) });
-  for (const t of ro.tickets) if (t.kind !== 'recruit') out.push({ kind: 'ticket', id: t.id, name: t.text, price: ticketValue(t) });
+  for (const t of ro.tickets) if (t.kind !== 'recruit') out.push({ kind: 'ticket', id: t.id, name: ticketShown(t), price: ticketValue(t) });
   return out;
 }
 
@@ -549,7 +571,7 @@ export function sellThing(s: GameState, kind: SellKind, id: string, ev: GameEven
   return true;
 }
 
-/** A floor star from v4's rows (P.quest.innRows, balance.md "Tickets") at `steps` output steps above 1, clamped to the table; never a 5★ floor. */
+/** A ticket quality from v4's rows (P.quest.innRows, balance.md "Tickets") at `steps` output steps above 1, clamped to the table; never 5★ (D-0466: the lean budget). */
 function rowStar(s: GameState, steps: number): number {
   const rows = P.quest.innRows, row = rows[Math.max(0, Math.min(rows.length - 1, Math.floor(steps)))]!;
   return weighted(s.rng, row.map((_, i) => 1 + 0.5 * i), x => row[(x - 1) * 2]!);
@@ -621,7 +643,8 @@ export function restockMarket(s: GameState): Ware[] {
   for (let i = 0; i < ro.premiumPerTier * mt; i++) {
     const kind = drawKind(s);
     const star = Math.min(4.5, rowStar(s, marketSteps(s) + ro.premiumRows) + ro.premiumStarUp);
-    out.push({ ...ticketWare(newTicket(s, kind, star, top, 'market'), true, q.premiumMarkup), premium: true });
+    // a unit premium promises its star (roster's promiseLean, D-0464 item 3 with D-0466), so it is never the plain 1★; a Material's star is inherent
+    out.push({ ...ticketWare(newTicket(s, kind, star, top, 'market', kind === 'material' ? [] : [promiseLean(s.rng, star)]), true, q.premiumMarkup), premium: true });
   }
   return out;
 }
@@ -649,30 +672,36 @@ export function buyWare(s: GameState, wareId: string, ev: GameEvent[]): boolean 
   if (w.ticket) { s.roster.tickets.push(w.ticket); tally(s, 'unknown'); }
   if (w.good) s.stock[w.good] = (s.stock[w.good] ?? 0) + o.qty;
   tally(s, 'buy');
-  ev.push({ t: 'market', text: `Bought ${w.ticket ? w.ticket.text : `${o.qty} ${w.good}`} for ${o.price} gold (gold ${s.gold}).` });
+  ev.push({ t: 'market', text: `Bought ${w.ticket ? ticketShown(w.ticket) : `${o.qty} ${w.good}`} for ${o.price} gold (gold ${s.gold}).` });
   return true;
 }
 
 // ------------------------------------------------------------ the reveal (D-0304: instant, one picker)
 
-/** Meet or Identify one Unknown: a recruit or a captive ticket's Stranger waits in roster.met; a material is identified into a Material (D-0427). */
+/**
+ * Meet or Identify one Unknown: a recruit or a captive ticket's Stranger waits in roster.met; a material is identified into a
+ * Material (D-0427). D-0466: the leans roll first and the result lists each as given with its roll; a Stranger has no ladder (its
+ * star is read from its skills), a Material's inherent star climbs the ladder (D-0304, item 8).
+ */
 function reveal(s: GameState, t: Ticket, ev: GameEvent[]): void {
-  const ro = s.roster, star = climbStar(s.rng, t.star); // D-0304: the star climbs from the floor, never below
+  const ro = s.roster;
   ro.tickets = ro.tickets.filter(x => x.id !== t.id);
-  let result: string;
+  let result: string, star: number;
   if (t.kind === 'recruit' || t.kind === 'captive') {
-    const m = newMerc(s, { captive: t.kind === 'captive', star, ticket: t.text, dropLevel: t.level }); // D-0428: a captive, kept into a pen
+    const m = newMerc(s, { captive: t.kind === 'captive', leans: t.leans ?? [], ticket: t.text, dropLevel: t.level }); // D-0428: a captive, kept into a pen
     ro.met.push(m);
     recruitRequest(s, m, false); // ui-ai.md: one reveal call per ticket
-    result = `${m.name} ${starText(star)}: ${unitSummary(m)}`;
+    star = unitStar(m);
+    result = `${m.name} ${starText(star)}: ${unitSummary(m)} · leans ${leanResultsText(m.leans)}`;
   } else {
-    const g = newMaterial(s, star, t.level, t.text);
+    const g = newMaterial(s, t.star, t.level, t.text, t.leans ?? []);
     ro.materials.push(g);
     materialRequest(s, g);
     tally(s, 'identify');
-    result = `${g.name} ${starText(star)} (${materialSummary(g)})${forgeOpen(s) ? '' : ' (forge it once a Smithy stands)'}`;
+    star = g.star;
+    result = `${g.name} ${starText(star)}${star > t.star ? ` (climbed from ${starText(t.star)})` : ''} (${materialSummary(g)})${forgeOpen(s) ? '' : ' (forge it once a Smithy stands)'}`;
   }
-  ev.push({ t: 'reveal', ticket: t.id, kind: t.kind, result, text: `${t.kind === 'recruit' || t.kind === 'captive' ? 'Met' : 'Identified'} ${t.text} → ${result}` });
+  ev.push({ t: 'reveal', ticket: t.id, kind: t.kind, result, text: `${t.kind === 'recruit' || t.kind === 'captive' ? 'Met' : 'Identified'} ${ticketShown(t)} → ${result}` });
   // D-0426 item 4: a rare reveal (every Material, a high-star recruit or captive) gets its moment in both UIs
   if (rareReveal(t.kind, star)) pushFind(ev, 'reveal', t.kind, star, t.kind === 'material' ? ro.materials.at(-1)!.id : ro.met.at(-1)!.id, result);
 }
@@ -823,10 +852,10 @@ export function rosterChoices(s: GameState): Choice[] {
   // D-0304: reveals and the hire / keep / pass that follow, on the Unknowns screen and on the Reward screen
   if ((plan && sc === 'unknowns') || (s.phase === 'reward' && sc === 'reward')) {
     // ids from the thing's own id, not its place: a chain (keep, then sell) must not slide onto the next item (E-0039 playtest r4)
-    ro.tickets.forEach(t => out.push({ id: `rv${idNum(t.id)}`, label: `${KIND_VERB[t.kind]}: ${t.text}`, group: 'reveal', cmd: { t: 'reveal', ticket: t.id }, preview: { kind: t.kind, star: t.star, level: t.level } }));
+    ro.tickets.forEach(t => out.push({ id: `rv${idNum(t.id)}`, label: `${KIND_VERB[t.kind]}: ${ticketShown(t)}`, group: 'reveal', cmd: { t: 'reveal', ticket: t.id }, preview: { kind: t.kind, star: t.star, level: t.level, leans: t.leans.length } }));
     if (ro.tickets.length > 1) out.push({ id: 'rvall', label: `Meet and identify all ${ro.tickets.length} Unknowns`, group: 'reveal', cmd: { t: 'reveal', ticket: 'all' } });
     ro.met.forEach(m => {
-      const who = `${m.name} ${starText(m.star)} (${unitSummary(m)})`, n = idNum(m.id);
+      const who = `${m.name} ${starText(unitStar(m))} (${unitSummary(m)})`, n = idNum(m.id);
       if (!m.captive && freeRooms(s) > 0) out.push({ id: `hire${n}`, label: `Hire ${who}, wage ${wage(m)}`, group: 'met', cmd: { t: 'hire', unit: m.id }, preview: { wage: wage(m) } });
       // D-0428: a captive Stranger is kept into a free pen (free stock); full pens: sell one or pass (pensFull says so)
       if (m.captive && freePens(s) > 0) out.push({ id: `keep${n}`, label: `Keep ${who} in the pens (${s.roster.pens.length + 1}/${penCapOf(s)}; sells for ${captivePrice(m)}g)`, group: 'met', cmd: { t: 'keep', unit: m.id }, preview: { price: captivePrice(m), pens: s.roster.pens.length + 1 } });

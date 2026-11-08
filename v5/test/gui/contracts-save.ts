@@ -17,7 +17,7 @@ s.base.buildings[OFFICE]!.jobs[0]!.workers = [broker.id];
 s.base.output[OFFICE] = 2.4;
 s.stock = { wood: 60, planks: 12 };
 s.base.buildings[YARD] = makeBuilding(YARD, 10);
-for (const star of [1, 2]) s.roster.pens.push(newMerc(s, { captive: true, star, dropLevel: 3 }));
+for (const star of [1, 2]) s.roster.pens.push(newMerc(s, { captive: true, leans: (star > 1 ? [{ group: 'Skill' as const, name: 'Smithing', star, strength: 'guaranteed' as const }] : []), dropLevel: 3 }));
 dealBoard(s, []);
 writeFileSync(process.argv[2]!, JSON.stringify(s));
 console.log(s.contracts.offers.map(o => o.text).join('\n'));

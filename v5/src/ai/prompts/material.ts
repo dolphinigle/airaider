@@ -1,6 +1,6 @@
 // The Material reveal (D-0427; mercs.md: identified with the merc picker, D-0299, D-0304): one call when a Material is
-// identified. The engine rolled its stars, its Types and leanings and one wild found quality; it deals the other found
-// qualities' values; the model picks from them, names it and writes its flavor line.
+// identified. The engine rolled its stars and one wild found quality (its ticket's leans that applied are given facts too,
+// D-0466, with its Type and Skill leans); it deals the other found qualities' values; the model picks from them, names it and writes its flavor line.
 
 import type { MaterialReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
@@ -14,7 +14,8 @@ export function materialPrompt(r: MaterialReq): AiPrompt {
   const lines = [
     r.found ? `A rare material for the company's forge, first seen as ${r.found}.` : `A rare material for the company's forge, a kind of ${r.stuff}.`,
     ...(r.qualities.length ? [`It carries ${list(r.qualities)}.`] : []),
-    `The forge could make it into ${r.types.map(typeWord).join(', or ')}; it suits ${r.leans.map(m => gloss(m)).join(' or ')} work.`,
+    ...(r.types.length ? [`The forge could make it into ${r.types.map(typeWord).join(', or ')}.`] : []),
+    ...(r.leans.length ? [`It suits ${r.leans.map(m => gloss(m)).join(' or ')} work.`] : []),
     '',
   ];
   for (const q of picks) {

@@ -16,7 +16,7 @@ import { chance, pick, weighted } from '../rng';
 import { NEED_BUILDING } from '../data';
 import type { GameEvent, GameState, Ticket } from '../types';
 import { buildingOutput, freeRooms, goodValue, needServing, ownGoods } from '../base';
-import { drawKind, innFloorStar, newTicket, pushFind, rareTicket } from '../roster';
+import { drawKind, innFloorStar, newTicket, pushFind, rareTicket, ticketShown } from '../roster';
 import { tally } from '../util';
 import { isHalt } from '../calendar';
 import { EVENTS, EVENT_BY_ID, type EventDef, type EventKey } from './data';
@@ -84,7 +84,7 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
     s.roster.tickets.push(t);
     tally(s, 'unknown');
     if (rareTicket(t)) finds.push(t);
-    return t.text;
+    return ticketShown(t);
   };
   const give = (n: number): string[] => Array.from({ length: n }, () => free(newTicket(s, 'recruit', innFloorStar(s), 1, 'inn')));
   switch (e.kind) {
@@ -125,7 +125,7 @@ export function drawEvents(s: GameState, ev: GameEvent[]): void {
     s.events.active.push({ id: d.id, week: w, ...(note ? { note } : {}) });
     s.events.past.push({ week: w, id: d.id, target: d.target, good: d.good });
     ev.push({ t: 'event', event: d.id, text: `${d.good ? 'Good' : 'Bad'} news, ${d.title}: ${d.flavor}${note ? ` ${note}` : ''}` });
-    for (const t of found) pushFind(ev, 'drop', t.kind, t.star, t.id, `${t.text} (Lv ${t.level}; see Unknowns).`);
+    for (const t of found) pushFind(ev, 'drop', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}; see Unknowns).`);
   }
 }
 

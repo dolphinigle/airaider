@@ -20,7 +20,7 @@ export interface QuestReq extends ReqBase {
   checks: { deal: string[]; n: number };        // check skills: pick n from the deal
   pairs: string[] | null;                        // Unknown only: the Weak/Resist pairs in words ("weak to fire, resists frost", "no weakness")
   foes: number;                                  // how many foe names (2–3)
-  drops: { kind: string; star: string }[];       // the Unknowns it drops, in node order (star as a word: plain, fine, rare)
+  drops: { kind: string; star: string; leans: string[] }[]; // the Unknowns it drops, in node order (star as a word: plain, fine, rare; leans: its Guaranteed leans in words, given facts the line may name, D-0466, D-0467)
   goal: string; bossWord: string;                // hashed atoms for the hook's job and the boss's name (E-0040: variety)
 }
 
@@ -40,7 +40,8 @@ export interface RecruitReq extends ReqBase {
   kind: 'recruit';
   thrall: boolean; fixed: boolean;
   race: string; gender: string; background: string; traits: string[]; found: string;
-  wild: string;                                  // the wild skill, outside the deal
+  known: string[];                               // D-0466: given facts outside the deal: the skill leans that applied, then the wild skill
+  fights: string[];                              // D-0466: the battle-skill leans that applied (given, outside the deal)
   work: { deal: string[]; n: number };           // non-battle skills: pick n
   battle: { deal: string[]; n: number };         // battle skills: pick n (0: none)
   styles: string[];                              // their room's Style: pick one
@@ -62,7 +63,8 @@ export interface AbilitiesReq extends ReqBase {
 /**
  * An identified Material (D-0427; mercs.md, the merc picker of D-0299, D-0304): `qualities` is the wild found quality in words
  * (fully random, not picked); each of `picks` deals the values of one other found quality's group, the engine's pick first;
- * the model picks from them, names it and writes a flavor line. `leans` its Skill leanings, `types` its Type affinities.
+ * the model picks from them, names it and writes a flavor line. D-0466: a found-quality lean that applied is a given fact in `qualities`;
+ * `leans` its Skill leans, `types` its Type leans (names only: the strengths are chips, D-0467).
  */
 export interface MaterialReq extends ReqBase {
   kind: 'material'; found: string; qualities: string[]; picks: { group: string; deal: string[] }[]; leans: string[]; types: string[]; stuff: string;

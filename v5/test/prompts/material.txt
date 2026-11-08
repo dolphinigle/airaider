@@ -3,10 +3,10 @@ You write text for a gritty fantasy mercenary game. Plain, concrete words. The g
 
 === user
 A rare material for the company's forge, first seen as a bundle of oily hides.
-It carries the Rustic look.
-The forge could make it into a piece of gear to wear or wield, or a restraint; it suits Intimidation (threats) work.
+It carries fire power, the Tribal look.
+The forge could make it into a tool.
+It suits Mining (digging and rock) work.
 
-element: the power it carries, from: Fire, Holy, Ice.
 name: what the forge shelf calls it, one to three plain words: the stuff it is, with a word for its look or what it carries.
 line: the flavor text under the name, one short sentence on how it looks or feels, plain and a little wry.
 
@@ -15,19 +15,10 @@ line: the flavor text under the name, one short sentence on how it looks or feel
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "element",
   "name",
   "line"
  ],
  "properties": {
-  "element": {
-   "type": "string",
-   "enum": [
-    "Fire",
-    "Holy",
-    "Ice"
-   ]
-  },
   "name": {
    "type": "string"
   },

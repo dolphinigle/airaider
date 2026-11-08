@@ -8,7 +8,7 @@
 import { P } from '../params';
 import { GOODS } from '../data';
 import type { GameEvent, GameState } from '../types';
-import { newTicket, pensOpen, prizeRelic, pushFind, starNum } from '../roster';
+import { newTicket, pensOpen, prizeRelic, promiseLean, pushFind, starNum, ticketShown } from '../roster';
 import { tally } from '../util';
 import { starText } from '../text';
 
@@ -104,11 +104,13 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
       where = ` (see Stock): ${x.name}, a ${x.type}, Craftsmanship ${starText(x.craftsmanship)}`;
       find = () => pushFind(ev, 'prize', 'relic', r.star, x.id, `${x.name}, a ${x.type} (Craftsmanship ${starText(x.craftsmanship)}): place it from Stock.`);
     } else {
-      const t = newTicket(s, r.kind, r.star, medianLevel(s), 'prestige');
+      // roster's promiseLean (Claude's reading of D-0464 item 3 with D-0466): a "3★ recruit" prize carries a Guaranteed 3★ skill lean, so its
+      // computed star is at least the rung's; the rest of its leans are dealt at that quality as any ticket's
+      const t = newTicket(s, r.kind, r.star, medianLevel(s), 'prestige', [promiseLean(s.rng, r.star)]);
       s.roster.tickets.push(t);
       tally(s, 'unknown');
       where = ' (see Unknowns)';
-      if (r.prize) find = () => pushFind(ev, 'prize', t.kind, t.star, t.id, `${t.text} (Lv ${t.level}): reveal it on Unknowns.`);
+      if (r.prize) find = () => pushFind(ev, 'prize', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}): reveal it on Unknowns.`);
     }
     const text = `Prestige ${r.at} reached: ${r.text}${where}.`;
     lines.push(text);

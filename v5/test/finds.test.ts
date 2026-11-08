@@ -4,7 +4,7 @@
 // a gated prize's fallback),
 // the reveal moments (`find` events) in both UIs, the War Room without a Material target, and the old save's migration.
 import { describe, expect, it } from 'vitest';
-import { P, choices, newGame, nextRung, step, topBar } from '../src/engine';
+import { P, choices, newGame, nextRung, step, topBar, unitStar } from '../src/engine';
 import { claimRungs, makeBuilding, openSlots, relicIn, rung, rungAt, rungFor, slotAsk } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 import { bankRun } from '../src/engine/quest/run';
@@ -117,7 +117,8 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     const t = newGame({ seed: 3 }), ev2: GameEvent[] = [];
     t.base.prestige.rungs = 0; t.base.prestige.held = rungAt(0);
     claimRungs(t, ev2);
-    expect(t.roster.tickets.at(-1)).toMatchObject({ kind: 'recruit', star: 3, from: 'prestige' });
+    expect(t.roster.tickets.at(-1)).toMatchObject({ kind: 'recruit', from: 'prestige' });
+    expect(t.roster.tickets.at(-1)!.star).toBeGreaterThanOrEqual(3); // D-0466: computed from its leans, the rung's star promised by a Guaranteed lean
     expect(finds(ev2)[0]).toMatchObject({ at: 'prize', kind: 'recruit', ref: t.roster.tickets.at(-1)!.id });
   });
 
@@ -152,7 +153,7 @@ describe('D-0426 item 4: each rare find gets a reveal moment', () => {
   it('identifying a material Unknown and meeting a high-star Stranger push a find; a plain 1★ recruit met below the bar does not', () => {
     let s = plan(newGame({ seed: 5 }), 'unknowns');
     s.base.buildings.Smithy = makeBuilding('Smithy', 9);
-    const m = newTicket(s, 'material', 2, 4, 'quest'), hi = newTicket(s, 'recruit', 3, 4, 'quest');
+    const m = newTicket(s, 'material', 2, 4, 'quest'), hi = newTicket(s, 'recruit', 3, 4, 'quest', [{ group: 'Skill', name: 'Lore', star: 5, strength: 'guaranteed' }]); // D-0464: its best skill star 5
     s.roster.tickets.push(m, hi);
     let r = step(s, { t: 'reveal', ticket: m.id });
     const f = finds(r.events)[0]!;
@@ -166,7 +167,7 @@ describe('D-0426 item 4: each rare find gets a reveal moment', () => {
       const x = plan(newGame({ seed }), 'unknowns'), lo = newTicket(x, 'recruit', 1, 1, 'inn');
       x.roster.tickets.push(lo);
       const y = step(x, { t: 'reveal', ticket: lo.id });
-      const star = y.state.roster.met.at(-1)!.star;
+      const star = unitStar(y.state.roster.met.at(-1)!); // D-0464 item 2: the best skill star
       expect(finds(y.events).length, `seed ${seed} met at ${star}`).toBe(star >= P.finds.revealStar ? 1 : 0);
     }
   });

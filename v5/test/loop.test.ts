@@ -5,7 +5,7 @@
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { applyBaseCommand, makeBuilding } from '../src/engine/base';
-import { injure, maxHp, newMaterial, restockMarket, wage } from '../src/engine/roster';
+import { firstType, injure, maxHp, newMaterial, restockMarket, wage } from '../src/engine/roster';
 import type { Command, GameEvent, GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
 
@@ -144,7 +144,7 @@ describe('loop.md checklist: the week', () => {
     s0.quest.market = restockMarket(s0);
     const mat = newMaterial(s0, 1, 1, 'x');
     s0.roster.materials.push(mat);
-    s0.roster.draft = { material: mat.id, type: mat.affinities[0]!, skill: null, stars: 1 }; // D-0427: the forge screen's picks
+    s0.roster.draft = { material: mat.id, type: firstType(mat), skill: null, stars: 1 }; // D-0427: the forge screen's picks
     s0.base.research.push('Garden');
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
     const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research'), on(s, 'building', 'Farm'), on(s, 'forge'), on(s, 'market'), on(s, 'unknowns')];

@@ -137,7 +137,7 @@ export interface WeekLog {
   moraleLevelAvg: number;  // average level the mercs' Morale supports
   moraleMax: number;       // highest merc Morale
   moraleUp: number;        // units whose Morale (Terror) rose this week: balance.md §2's small event "any merc's Morale above last week's"
-  starAvg: number;         // mean merc star (the roster's quality over time)
+  starAvg: number;         // mean merc star, the readout (best skill star, D-0464 item 2): the roster's quality over time
   materials?: number;      // D-0427: identified Materials held after the week (absent on a line from before the forge)
   relicsPlaced: number;    // relics in open slots
   goodsMade: number;       // total units made this week

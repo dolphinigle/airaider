@@ -3,8 +3,8 @@
 // the engine's read helpers.
 
 import { useState, type ReactNode } from 'react';
-import type { BuildingState, Choice, GameState, Material, Merc, Quality, Relic, RelicSlotRef, Want } from '../../engine/types';
-import { RELIC_NODE, askText, equipText, relicIn, relicSummary, slotFits, slotName, slotOpen, slotScore, slotWants, starText, traitText, unfitText, type GoodLine, type SlotFit } from '../../engine/index';
+import type { BuildingState, Choice, GameState, Lean, Material, Merc, Quality, Relic, RelicSlotRef, Want } from '../../engine/types';
+import { RELIC_NODE, askText, equipText, relicIn, relicSummary, slotFits, slotName, slotOpen, slotScore, slotWants, starText, traitText, unfitText, STRENGTH_WORD, leanChance, leanText, skillLeans, typeCostText, typeLeans, type GoodLine, type SlotFit } from '../../engine/index';
 import { buildingImg, goodIcon, r1 } from '../look';
 import { ChoiceBtn, type Send } from '../ui';
 import './base.css';
@@ -100,14 +100,18 @@ export const relicWhere = (s: GameState, r: Relic): string => (!r.slot ? 'not pl
 export function QChip({ q, hit }: { q: Quality; hit?: boolean }) {
   return <span className={`chip q${hit ? ' hit' : ''}`}>{q.group}: {q.value} <span className="stars">{starText(q.star)}</span></span>;
 }
-/** A Material's chips (forge.md rule 1): its found qualities, then its Type affinities and Skill leanings. */
+/** A Material's chips (forge.md rule 1, D-0466): its found qualities, then its Type and Skill leans with their strengths (the forge's cost by strength). */
 export function MaterialChips({ g }: { g: Material }) {
   return (
     <>
       <div className="qchips">{g.qualities.map((q, i) => <QChip key={i} q={q} />)}</div>
-      <div className="qchips">{g.affinities.map(t => <span key={t} className="chip aff" title="A Type affinity: forging it as this Type costs nothing">Type: {t}</span>)}{g.leans.map(k => <span key={k} className="chip lean" title="A Skill leaning: naming this Skill is cheaper; an unaimed forge usually follows it">leans {k}</span>)}</div>
+      <div className="qchips">{typeLeans(g).map(l => <span key={l.name} className="chip aff" title={`A Type lean: forging it as this Type costs less by its strength (${typeCostText(g, l.name as never)})`}>{leanText(l)}</span>)}{skillLeans(g).map(l => <span key={l.name} className="chip lean" title="A Skill lean: naming this Skill is cheaper by its strength; an unaimed forge usually follows one">{leanText(l)}</span>)}</div>
     </>
   );
+}
+/** D-0466, D-0467: a ticket's leans as chips, each with its strength word. */
+export function LeanChips({ leans }: { leans: readonly Lean[] }) {
+  return <span className="qchips">{leans.length ? leans.map((l, i) => <span key={i} className={`chip lean s-${l.strength}`} title={`${STRENGTH_WORD[l.strength]}: ${Math.round(leanChance(l) * 100)}% it applies${l.star != null ? '; its star rolls from the lean up' : ''}`}>{leanText(l)}</span>) : <span className="chip">no leans</span>}</span>;
 }
 /** A Material as a card (the forge shelf, Stock, Unknowns); a button when it picks it. */
 export function MaterialCard({ g, sel, onPick, children }: { g: Material; sel?: boolean; onPick?: () => void; children?: ReactNode }) {

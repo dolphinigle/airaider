@@ -4,7 +4,7 @@
 
 import type { Choice, Drop, GameState, Merc, Quest } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { canLevelUp, checkPreview, estimateQuest, oddsText, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, starText, targetingOpen, xpToNext } from '../../engine/index';
+import { canLevelUp, checkPreview, estimateQuest, oddsText, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, starText, targetingOpen, xpToNext, unitStar } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, cap, findChoice, goodIcon, pct, r1 } from '../look';
 import { ChoiceBtn, Face, Stars } from '../ui';
 import { EventBannerBox, LibraryGuide, ScreenHead } from './common';
@@ -64,7 +64,7 @@ function Pick({ s, m, at, size, cs, send }: { s: GameState; m: Merc; at: number;
       <button type="button" className="pickmain" disabled={!action} onClick={() => action && send(action)} aria-pressed={on} title={action?.label ?? 'The squad is full'}>
         <span className="pickhead">
           <Face m={m} big />
-          <span className="pickidentity"><b>{m.name}</b><span><Stars n={m.star} /> <span className="note">Lv {m.level}</span></span></span>
+          <span className="pickidentity"><b>{m.name}</b><span><Stars n={unitStar(m)} /> <span className="note">Lv {m.level}</span></span></span>
           {on && <span className="order">{at === 0 ? 'front' : `#${at + 1}`}{size > 1 && at === 0 ? ' · takes the hits' : ''}</span>}
         </span>
         <span className="pickstats">

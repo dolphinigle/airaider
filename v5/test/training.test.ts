@@ -293,12 +293,16 @@ describe('D-0405: screens and saves', () => {
 
 describe('D-0405: the auto-player teaches', () => {
   it('staffs the Trainer slot, gives free places a lesson, stops a finished one, and the students learn', () => {
-    const { s: s0, trainer, student } = ground();
+    const { s: s0, student } = ground();
     let s = s0;
     s.base.buildings[TRAINING]!.jobs[0]!.workers = [];
+    // X1 (D-0464 item 6, D-0466): the founder (mercs[0]) now quests nearly every week (its Guaranteed 4★ battle skill against plain
+    // recruits), so the trainer is a starter who stays home (seed 5: no battle skill) and the founder learns with the student
+    const trainer = s.roster.mercs[2]!;
+    expect(trainer.battle).toEqual([]);
     trainer.skills.Leadership = { star: 4, level: 6, xp: 0 };
     trainer.skills.Cooking = { star: 4, level: 4, xp: 0 };
-    s.roster.mercs[2]!.skills.Cooking = { star: 4, level: 1, xp: 0 };
+    s.roster.mercs[0]!.skills.Cooking = { star: 4, level: 1, xp: 0 };
     // D-0428: no captive Unknown drops before the pens, so the opening no longer sells captive Strangers; gold covers the wages
     // of this setup's Lv 12 mercs (the test is about teaching, not the opening's gold)
     s.gold = 3000;

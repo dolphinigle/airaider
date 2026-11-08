@@ -76,14 +76,14 @@ The card shows, before the pick (D-0305, D-0310):
   - material tickets are **Unidentified** items you **Identify** (D-0427).
 - **"Ticket" is the design name; the game says what the unknown is** ("Stranger ★★ (recruit): a scarred deserter from the salt marsh"). The inventory tab is **Unknowns** (D-0304).
 - **A ticket carries a kind, a star, a level and a text line.** The text is the AI's entry point, and the reveal never contradicts it (D-0300, D-0304).
-- **The star is a first impression: a floor.** The reveal climbs v4's pull ladder from it and can surprise upward, never downward (D-0289, D-0304). Stop chances at each step (sketch, v4): 1★ 50% · 1½★ 60% · 2★ 70% · 2½★ 52% · 3★ 70% · 3½★ 75% · 4★ 80% · 4½★ 85% · 5★ 100%.
+- **A ticket is its leans** (D-0466, D-0467): (group, name, optional star, strength: Guaranteed 100%, Probably 75%, Maybe 40%), shown as chips beside the flavor text; the engine rolls them first and the AI writes flavor around them. A starred lean that applies is a floor on the one fixed curve (stars below it removed, D-0464). The board's, Inn's, Market's or drop's star roll is the ticket's quality: it sets how many leans and how strong (a 1★ quality is a plain ticket, no leans). A unit ticket's star is computed from its leans, a label only (D-0464 item 2); a Material's star is inherent (it becomes Craftsmanship) and only a Material's reveal climbs v4's pull ladder, upward, never downward (D-0304, D-0466 item 8); Strangers and captives have none. Build readings: D-0472. Stop chances at each step (sketch, v4): 1★ 50% · 1½★ 60% · 2★ 70% · 2½★ 52% · 3★ 70% · 3½★ 75% · 4★ 80% · 4½★ 85% · 5★ 100%.
 - **Sources** (D-0300, D-0304): recruit Strangers from the Inn, quests and the Market; captive and material Unknowns from quests and the Market only, each only once the feature that uses it is unlocked (D-0426). **Captive tickets appear only once the pens are built** (the Captives' Yard, Claude's reading) and are common from then on; a good captive is the rare part (D-0428). Materials stay rare and gated by the forge (D-0427). No home Job makes them.
 
 ### The reveal
 
 - **Revealing is instant in game time;** the only wait is the AI. Several run at once while the player does other things (D-0289, D-0304).
 - **Every reveal is one operation with one picker** (D-0304):
-  1. The engine rolls the numbers: the star (the ladder), how many graded picks, each pick's stars (tilted by the star, capped by the level), the always-there parts, and **one wild pick, completely random**.
+  1. The engine rolls the numbers: the leans first (D-0466), a Material's star (the ladder), how many graded picks, each pick's stars (one fixed curve, a lean that applied a floor, D-0464; a Material's capped by the level), the always-there parts, and **one wild pick, completely random**.
   2. The engine deals about 2 × the remaining count from the kind's pool, plain random, filtered by its rules; binary traits are dealt with a hidden rarity weight.
   3. **One AI call** reads the ticket's text and seed nouns, picks from the deals and names the thing. Without the AI, the engine's deal stands.
 - **What each kind rolls:** mercs and captives, Materials: [mercs.md](mercs.md). What a Material becomes: Materials, below.
