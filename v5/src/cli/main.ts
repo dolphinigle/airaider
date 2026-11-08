@@ -9,7 +9,7 @@ import type { Choice, GameEvent, GameState } from '../engine/types';
 import { autoPick, setIgnoreOptional } from './policy';
 import { applySets, bench } from './bench';
 import { calib, curve } from './calib';
-import { eventLine, renderScreen, textChoices } from './screen';
+import { eventLine, openByName, renderScreen, textChoices } from './screen';
 import { aiOptions, printAiLog, renderPrompts, settleAi } from './ai';
 import type { AiOptions } from '../ai/index';
 
@@ -105,11 +105,9 @@ async function main(): Promise<void> {
       // D-0462 item 8: `show research <group|building|boosts …|all>`: a render filter for the text view, not engine state
       const view = name === 'research' && rest.length > 1 ? rest.slice(1) : undefined;
       if (name && name !== s.screen.name) {
-        const cs = textChoices(s), home = s.screen.from ?? (s.phase === 'plan' ? 'base' : s.phase); // `show base` from a base screen: back
-        const c = (name === home ? cs.find(x => x.cmd.t === 'back') : undefined)
-          ?? cs.find(x => x.cmd.t === 'open' && x.cmd.screen === name && !x.cmd.id) ?? cs.find(x => x.id === name && x.cmd.t === 'open');
-        if (!c) { console.log(`! Can't open "${name}" from ${s.phase}/${s.screen.name}.`); return; }
-        s = await settled(apply(s, c, false));
+        const t = await openByName(s, name, (x, c) => settled(apply(x, c, false)));
+        if (!t) { console.log(`! Can't open "${name}" from ${s.phase}/${s.screen.name}.`); return; }
+        s = t;
         save(path, s);
       }
       console.log(flags.json === 'true' ? JSON.stringify(s, null, 1) : renderScreen(s, textChoices(s), view));

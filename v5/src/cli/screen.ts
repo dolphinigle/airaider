@@ -94,5 +94,25 @@ export function renderScreen(s: GameState, cs: Choice[], view?: string[]): strin
 const CARD_SCREENS = new Set(['building', 'dorm', 'cells']);
 export const textChoices = (s: GameState): Choice[] => choices(s).filter(c => !(CARD_SCREENS.has(s.screen.name) && c.cmd.t === 'buy'));
 
+/**
+ * `show <screen>` (ui-ai.md Open details): open a screen by name with the listed choices the GUI sends: `back` for the screen's
+ * home, or its open choice; from a planning sub-screen with neither (the Dormitory's or Captive Quarters' grid: their hint names
+ * `show research <building>`), `back` and then that screen's open choice, as the GUI's Housing tile links to Research (D-0463
+ * item 7). `go` applies one choice. Null when no listed choice reaches it.
+ */
+export async function openByName(s: GameState, name: string, go: (s: GameState, c: Choice) => Promise<GameState>): Promise<GameState | null> {
+  const direct = (t: GameState): Choice | undefined => {
+    const cs = textChoices(t), home = t.screen.from ?? (t.phase === 'plan' ? 'base' : t.phase);
+    return (name === home ? cs.find(x => x.cmd.t === 'back') : undefined)
+      ?? cs.find(x => x.cmd.t === 'open' && x.cmd.screen === name && !x.cmd.id) ?? cs.find(x => x.id === name && x.cmd.t === 'open');
+  };
+  const c = direct(s);
+  if (c) return go(s, c);
+  const back = s.phase === 'plan' ? textChoices(s).find(x => x.cmd.t === 'back') : undefined;
+  if (!back) return null;
+  const t = await go(s, back), then = direct(t);
+  return then ? go(t, then) : null;
+}
+
 /** One event as a line (empty to skip). */
 export const eventLine = (e: GameEvent): string => (e.t === 'error' ? `! ${e.text}` : e.t === 'speech' ? `💬 ${e.text}` : e.text);

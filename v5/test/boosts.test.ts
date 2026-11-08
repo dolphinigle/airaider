@@ -5,7 +5,7 @@ import { P, boostCost, boostFactor, boostGoods, boostTotals, boostView, choices,
 import { applyBaseCommand, runHomeWork } from '../src/engine/base';
 import { BUILDINGS, GOODS } from '../src/engine/data';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
-import { renderScreen, textChoices } from '../src/cli/screen';
+import { openByName, renderScreen, textChoices } from '../src/cli/screen';
 import { autoPick } from '../src/cli/policy';
 
 function run(s: GameState, cmd: BaseCommand): GameEvent[] {
@@ -316,7 +316,19 @@ describe('the text UI\'s Research (D-0462: the collapsed outline and its views)'
     for (const g of ['Morale', 'Captives', 'Gatherers', 'Workshops', 'Prestige buildings', 'Quest and other']) expect(all).toContain(`== ${g} (`);
     expect(all).toMatch(/Gold sinks, best payback first \(all 3;/);
     expect((all.match(/Opened by Build:/g) ?? []).length).toBe(Object.keys(s.base.buildings).length);
-    expect(show(s, ['nope'])).toMatch(/! No Research view "nope"/);
+    // the old full listing: a folded tier's nodes print too, under its stub (the GUI's stub opens it)
+    const folded = treeView(s, s.base.buildings['Work Yard']!).filter(t => !t.opened && t.nodes.length);
+    expect(folded.length).toBeGreaterThan(0);
+    for (const t of folded) {
+      expect(all).toContain(`${foldText(t)} (not yet bought):`);
+      for (const v of t.nodes) expect(all).toContain(`${v.node.label}`);
+    }
+    expect(show(s, ['gatherers'])).not.toContain('(not yet bought):'); // a group's view keeps the stub alone
+    const bad = show(s, ['nope']); // D-0463 item 9: the error line, then the default view
+    expect(bad).toMatch(/! No Research view "nope"/);
+    expect(bad).not.toContain('Opened by Build:');
+    expect(bad).toMatch(/Gold sinks, best payback first: top/);
+    expect(bad).toMatch(/\(show research <group> opens/);
   });
 
   it('before the Library it still lists the builds, the rest closed; the cards list no buys and point to Research', () => {
@@ -331,6 +343,17 @@ describe('the text UI\'s Research (D-0462: the collapsed outline and its views)'
     const dorm = { ...s, screen: { name: 'dorm' as const, from: 'base' as const } };
     expect(textChoices(dorm).some(c => c.cmd.t === 'buy')).toBe(false);
     expect(renderScreen(dorm, textChoices(dorm))).toMatch(/next room: .* bought on Research \(show research Dormitory\)/);
+  });
+
+  it('the grid\'s hint works: `show research` from the Dormitory goes back to the base, then opens Research (the GUI tile\'s two choices)', async () => {
+    const s = late(), dorm = { ...s, screen: { name: 'dorm' as const, from: 'base' as const } };
+    expect(textChoices(dorm).some(c => c.cmd.t === 'open' && c.cmd.screen === 'research')).toBe(false);
+    const sent: string[] = [];
+    const t = await openByName(dorm, 'research', async (x, c) => { sent.push(c.cmd.t); return step(x, c.cmd).state; });
+    expect(sent).toEqual(['back', 'open']);
+    expect(t!.screen.name).toBe('research');
+    expect(show(t!, ['Dormitory'])).toMatch(/== Dormitory \(Morale\) ==/);
+    expect(await openByName(dorm, 'nowhere', async (x, c) => step(x, c.cmd).state)).toBeNull();
   });
 });
 

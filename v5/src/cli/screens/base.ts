@@ -251,15 +251,18 @@ function nodeLine(s: GameState, building: string, v: NodeView, cs: Choice[]): st
   const state = v.state === 'bought' ? '✓ bought · cost' : v.state === 'buy' && buy ? `[${buy.id}] buy` : 'next';
   return `${n.kind === 'yield' ? 'Yield: ' : ''}${n.label}${what} T${n.tier}${own}${dark} · ${state} ${costText(v.cost, v.state === 'bought' ? undefined : s)}${v.noPrestige ? ' · no ◆' : ''}${v.why ? ` (${v.why})` : ''}`;
 }
-/** A built building's panel (D-0462 item 3): its boosts, its tree nested by tier with the fold stub, and what it unlocks. */
-function panelLines(s: GameState, r: OutlineRow, cs: Choice[], pad: string): string[] {
+/**
+ * A built building's panel (D-0462 item 3): its boosts, its tree nested by tier with the fold stub, and what it unlocks. `full`
+ * (the `all` view, D-0462 item 8: the old full listing) prints a folded tier's nodes too, under its stub, as the GUI's stub opens it.
+ */
+function panelLines(s: GameState, r: OutlineRow, cs: Choice[], pad: string, full = false): string[] {
   const out: string[] = [];
   if (!r.b) return [`${pad}(not built: its tree opens once it stands)`, ...(r.children.length ? [`${pad}Unlocks: ${r.children.join(', ')}`] : [])];
   if (r.boosts.length) out.push(`${pad}Output boosts · endless · gold only:`, ...r.boosts.map(v => `${pad}  ${boostLine(v, cs, false)}`));
   treeView(s, r.b).forEach((t, k) => {
     const p = pad + '  '.repeat(k);
-    if (!t.opened) { out.push(`${p}${foldText(t)}`); return; }
-    out.push(`${p}${t.label}:`, ...t.nodes.map(v => `${p}  ${nodeLine(s, r.name, v, cs)}`));
+    if (!t.opened && !full) { out.push(`${p}${foldText(t)}`); return; }
+    out.push(t.opened ? `${p}${t.label}:` : `${p}${foldText(t)} (not yet bought):`, ...t.nodes.map(v => `${p}  ${nodeLine(s, r.name, v, cs)}`));
   });
   if (r.children.length) out.push(`${pad}Unlocks: ${r.children.join(', ')}`);
   return out;
@@ -283,7 +286,8 @@ function researchView(view: string[] | undefined): ResearchView {
  * panel, the whole sink list, or everything. The ids are the GUI's (ru bo rs bd rsrelic dis en rsb).
  */
 const RESEARCH_SCREEN: Render = (s, viewArg) => {
-  const inUse = prestigeInUse(s), held = s.base.prestige.held, lib = libraryOpen(s), cs = choices(s), view = researchView(viewArg);
+  const inUse = prestigeInUse(s), held = s.base.prestige.held, lib = libraryOpen(s), cs = choices(s), asked = researchView(viewArg);
+  const view: Exclude<ResearchView, { kind: 'bad' }> = asked.kind === 'bad' ? { kind: 'outline' } : asked; // D-0462 item 8: an unknown word prints the default view after the error
   const out: string[] = [];
   if (lib) {
     const proj = projectDims(s, 0);
@@ -292,7 +296,7 @@ const RESEARCH_SCREEN: Render = (s, viewArg) => {
     if (sources) out.push(`  Sources last count: ${sources}`);
   } else out.push(`Research is closed: build the Library first (it opens Prestige, research, the upgrades and the output boosts). Gold ${s.gold}.`);
   out.push('Every purchase is here: research costs ◆ only and opens Build (goods and gold); a built building\'s upgrades cost ◆, goods and gold (an unlimited Job\'s slot no ◆); output boosts gold only. ◆ is limited: endless buys never use it.');
-  if (view.kind === 'bad') out.push(`! No Research view "${view.text}": name a group (${RESEARCH_GROUPS.map(groupLabel).join(', ')}), a building, boosts [cost|building] [affordable], or all.`);
+  if (asked.kind === 'bad') out.push(`! No Research view "${asked.text}": name a group (${RESEARCH_GROUPS.map(groupLabel).join(', ')}), a building, boosts [cost|building] [affordable], or all.`);
   const groups = researchOutline(s);
   if (view.kind === 'building') {
     const r = groups.flatMap(g => g.rows).find(x => x.name === view.name)!;
@@ -315,7 +319,7 @@ const RESEARCH_SCREEN: Render = (s, viewArg) => {
     for (const r of g.rows) {
       const pad = '  ' + '  '.repeat(r.depth);
       out.push(`${pad}${rowLine(s, r, cs)}`);
-      if (view.kind !== 'outline' && r.b) out.push(...panelLines(s, r, cs, pad + '    '));
+      if (view.kind !== 'outline' && r.b) out.push(...panelLines(s, r, cs, pad + '    ', view.kind === 'all'));
     }
   }
   const bv = sinkList(s);

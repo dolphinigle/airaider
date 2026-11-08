@@ -48,7 +48,7 @@ Engine fixes mechanics/results, AI invents client purpose and presentation; one 
 | Screen | Shows | The player |
 |---|---|---|
 | Job board | One card per building Job: its slots, who fills them and their level in the Job's skill with the level it works at (no stars; D-0325); away mercs marked; an alert when a need goes short; who has no Job. | Fills or empties a slot from a menu sorted by the level each unit works at. Jobs are standing and carry over every week (D-0320, D-0325). |
-| Building card | The four tier images, the current one marked; Job slots; production checklist; relic slot; toggles; the upgrade tree in tier columns. | Buys a node, flips a toggle, ticks goods and sets their make-until targets, slots a relic, sets a theme, disables a Prestige building (D-0303, D-0307, D-0308, D-0320, D-0324). |
+| Building card | The four tier images, the current one marked; Job slots; production checklist; relic slot; toggles; an Upgrades box ("k can buy · ∞ m boosts", "Upgrades on Research"), no upgrade list (D-0462). | Flips a toggle, ticks goods and sets their make-until targets, slots a relic, sets a theme, disables a Prestige building; buys no node: it links to Research (D-0303, D-0307, D-0308, D-0320, D-0324, D-0462). |
 | Dormitory | A grid of rooms: each room's image, its merc's face, its relic slot. | Slots a relic; buys a room (adds a tile) (D-0318). |
 | Captive Quarters | A grid of cells: image, thrall, relic slot. Terror lives on Needs. | Slots a relic; buys a cell (D-0318, D-0320, D-0428). |
 | Pens | Every captive held and the pen cap: star, skills with stars and BASE levels, traits, sale price, its Training Pit lesson if any; the Pit's seats and pace; the open Captive buyers and who fills each (D-0428). Opens from the base, the Captives' Yard's card and a captive's card (D-0438). | Sells a captive; sets its Pit lesson (train); upgrades it to a thrall (a free cell and the gold fee shown); opens its card (D-0428). |
@@ -168,7 +168,7 @@ None.
 5. The quest run shows the squad on the left, foes or check props entering from the right, the walk pose while travelling and the celebrate pose after a win or passed check (D-0319, D-0320).
 6. The quest run never waits for a click; Retreat is available at any time (D-0305, D-0320).
 7. The Job board lists each Job's slots with menus sorted by the Job's skill level and shows no stars (D-0320).
-8. The Building card shows all four tier images with the current one marked, and the upgrade tree in tier columns (D-0303, D-0317, D-0320).
+8. The Building card shows all four tier images with the current one marked, and links to its upgrade tree on Research, where it shows in tier columns (D-0303, D-0317, D-0320, D-0462).
 9. Clicking the Dormitory or Captive Quarters opens a grid with one tile per room or cell, each with its occupant and relic slot (D-0318).
 9a. The Pens screen, its sell, train and upgrade actions, and the Captive buyer on the Contracts screen play in the text UI on the same engine commands as the GUI (D-0428).
 10. `new --seed N` with the AI off gives the same game for the same seed and commands (D-0208, D-0322).
