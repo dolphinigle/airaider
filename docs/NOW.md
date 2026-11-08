@@ -42,7 +42,7 @@
 
 **Standing rules:** the designer judges design only; never touch ports 5174/3211/5175/3212 or v5/saves; tests and bench use 5199/5198 with AI off; one heavy process at a time (4 cores); stage files by name (other agents leave uncommitted files); ultracode is on (use Workflow for substantive work, Opus agents).
 
-**Open small items:** `stash@{0}` in the night worktree (old bench.ts diff and the unfinished E-0103 leftovers, patches in the scratchpad) still not dropped; designer questions below (Trainer skill, Market pricing, Broker skill, late Material prize); the Clothing starting stock is linen (D-0452 reading). **Queued code change (D-0457, designer):** relic Attribute quality becomes fractional (stored as whole tenths: attr 5 a star cap 20, skill 4 a star cap 20; one-decimal display at the edge only; no floats in state); do it after the D-0449 build ends, or fold it into the balance pass setup.
+**Open small items:** `stash@{0}` in the night worktree (old bench.ts diff and the unfinished E-0103 leftovers, patches in the scratchpad) still not dropped; designer questions below (Trainer skill, Market pricing, Broker skill, late Material prize); the Clothing starting stock is linen (D-0452 reading). **Queued code change (D-0457, designer):** relic Attribute quality becomes fractional (stored as whole tenths: attr 5 a star cap 20, skill 4 a star cap 20; one-decimal display at the edge only; no floats in state; rolled merc attributes are tenths too, the D-0298 bell curve smoothed, shifts and injuries in tenths); do it after the D-0449 build ends, or fold it into the balance pass setup.
 
 ## PLAN (2026-11-08; read this first after /compact)
 
