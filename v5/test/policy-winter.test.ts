@@ -85,6 +85,30 @@ describe('W1 review: the Work Yard\'s slot copy (the water maker\'s second Labor
   }
 });
 
+describe('W1 review: a maker held back by the leave makers\' gold does not hold back its need\'s stall bundle', () => {
+  // W1 review: rationAct skipped a need's stall goods while its first maker "could be bought now", but buyAct held that maker back
+  // for the Farm's and the water yield's gold, so neither was bought (seeds 4 and 7: the Hunter's Lodge for herbs at 60 gold, after
+  // the Library). One rule (keepsGold) now says what can be bought now for both.
+  for (const seed of [4, 7]) {
+    it(`seed ${seed}: with the Hunter's Lodge researched and the leave makers' gold not spare, the herbs are bought and the Lodge waits`, () => {
+      let s = newGame({ seed });
+      s.screen = { name: 'base' }; s.base.research.push("Hunter's Lodge"); s.stock.wood = 10; s.stock.herbs = 0; s.gold = 60;
+      const w: Ware = { id: 'm901', kind: 'goods', ticket: null, good: 'herbs', qty: 3, price: 2, sold: false, needsTrader: false, premium: false, small: null };
+      s.quest.market = [w];
+      const bought: string[] = [];
+      for (let i = 0; i < 120; i++) {
+        const c = autoPick(s, choices(s));
+        if (!c || c.cmd.t === 'endWeek') break;
+        if (c.cmd.t === 'buyWare') bought.push(c.cmd.ware);
+        if (c.cmd.t === 'build') bought.push(c.cmd.building);
+        s = step(s, c.cmd).state;
+      }
+      expect(bought).toContain('m901');
+      expect(bought).not.toContain("Hunter's Lodge");
+    });
+  }
+});
+
 describe('D-0458 review: the Hygiene and Clothing rations are bought once their building stands', () => {
   /** Plays the auto-player's picks this week (End week stops it); true when it bought the linen ware. */
   const buysLinen = (laundry: boolean): boolean => {

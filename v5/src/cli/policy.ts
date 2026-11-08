@@ -1598,6 +1598,23 @@ export function stallGoldPerWp(s: GameState, materials: string[]): number | null
 export const goodsShortWp = (s: GameState, c: { wp: number; materials: string[] }): number =>
   Math.max(0, c.wp - c.materials.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValueOf(g), 0));
 
+/**
+ * W1 (E-0128): the gold a purchase leaves untouched. What keeps a merc from leaving (the Food ration's maker, a leave need's
+ * first ration maker) spends freely; the Mess Hall's build (Morale only) or another need's first ration maker (D-0451: the
+ * Hunter's Lodge for herbs, the Market or the Farm as linen's or flax's maker) keeps the leave makers' gold, without its own
+ * need's part (the Work Yard's slot copy is the only Drink maker left once the yield stands); every other buy keeps the whole
+ * food and drink base's gold (D-0440). E-0126: seed 3's Mess Hall and Market, seed 5's Hunter's Lodge spent the water yield's gold.
+ */
+function keepGold(s: GameState, c: Candidate): number {
+  const fb = foodBaseGoal(s), foodBuild = (c.kind === 'build' || c.kind === 'research') && foodBaseDue(s).has(c.building);
+  // a slot copy is a second hand, not a first maker (seed 10 bought the Work Yard's with the Farm's gold)
+  if ((c.ration && (LEAVE_NEEDS as readonly string[]).includes(c.ration) && !c.node?.startsWith('slot')) || (foodBuild && c.building !== 'Mess Hall')) return 0;
+  if (c.ration || foodBuild) return (fb ? foodMakerGold(s) : 0) + (c.ration === 'Drink' ? 0 : drinkBaseGold(s));
+  return (fb ? foodBaseGold(s) : 0) + drinkBaseGold(s); // once they can be bought (the Library first)
+}
+/** Does spending `gold` on this purchase leave the gold reserve and its keepGold? One rule for buyAct and rationAct's makerNow. */
+const keepsGold = (s: GameState, c: Candidate, gold: number): boolean => s.gold - gold >= goldReserve(s) + keepGold(s, c);
+
 /** The best affordable purchase; a close top goal holds back what it lacks (the player saves for it). */
 function buyAct(s: GameState): Act | null {
   const cs = candidates(s);
@@ -1621,18 +1638,11 @@ function buyAct(s: GameState): Act | null {
   // buys but those that earn Prestige; spent a point at a time on slots, a slow riser never reached a 4-point re-enable
   if (top?.short.includes('Prestige')) reserved.add('Prestige');
   // D-0440: the food base is saved for however far off (past HABITS.saveWeeks): its Prestige, and below its gold nothing else buys
-  const fb = foodBaseGoal(s), fbGold = (fb ? foodBaseGold(s) : 0) + drinkBaseGold(s); // once they can be bought (the Library first)
+  const fb = foodBaseGoal(s);
   if (fb?.short.includes('Prestige')) reserved.add('Prestige');
-  // W1 (E-0128): what keeps a merc from leaving (the Food ration's maker, the Drink ration's first maker) comes before what is Morale
-  // or another need's ration (E-0126: seed 3's Mess Hall and the Market as linen's maker, seed 5's Hunter's Lodge, spent the water yield's gold)
-  // a candidate never keeps its own need's part (the Work Yard's slot copy is the only Drink maker left once the yield stands)
-  const leaveGold = (need?: string): number => (fb ? foodMakerGold(s) : 0) + (need === 'Drink' ? 0 : drinkBaseGold(s));
-  const keepsMercs = (c: Candidate): boolean => (!!c.ration && (LEAVE_NEEDS as readonly string[]).includes(c.ration) && !c.node?.startsWith('slot')) || (c.kind === 'build' && c.building !== 'Mess Hall' && foodBaseDue(s).has(c.building)); // a slot copy is a second hand, not a first maker (seed 10 bought the Work Yard's with the Farm's gold)
   for (const c of cs) {
     if (c.short.length) continue;
-    // nothing else spends the food and drink base's gold; a Morale-only food base build (the Mess Hall) or another need's first ration maker (D-0451) keeps the leave makers' part
-    const keep = keepsMercs(c) ? 0 : c.ration || (c.kind === 'build' && foodBaseDue(s).has(c.building)) ? leaveGold(c.ration) : fbGold;
-    if (keep > 0 && c.gold > 0 && s.gold - c.gold < goldReserve(s) + keep) continue;
+    if (c.gold > 0 && !keepsGold(s, c, c.gold)) continue;
     // saving for the goal holds back other buys of what it lacks, except buys that make its goods (or earn its Prestige)
     if (c !== top && !c.serves && ((reserved.has('gold') && c.gold > 0) || (reserved.has('Prestige') && c.prestige > 0 && category(c.building) !== 'Prestige'))) continue;
     const act = candidateAct(c);
@@ -1734,7 +1744,8 @@ function rationAct(s: GameState): Act | null {
   const at: Target = { screen: 'market' };
   // W1 (E-0128): a need whose first maker can be bought now buys the maker, not a stall bundle (seed 13 paid 100 gold for 5
   // vegetables in week 3 with the Farm's research free and its build 25 gold, and could not buy the water yield until week 8)
-  const makerNow = new Set(candidates(s).filter(c => !c.short.length && !c.node?.startsWith('slot') && (c.kind !== 'research' || s.gold - goldReserve(s) >= buildCost(c.building).gold)) // a research only with its build's gold in hand
+  // "can be bought now" is buyAct's own rule (keepsGold): a maker held back by the leave makers' gold does not hold back its stall bundle
+  const makerNow = new Set(candidates(s).filter(c => !c.short.length && !c.node?.startsWith('slot') && keepsGold(s, c, c.kind === 'research' ? buildCost(c.building).gold : c.gold)) // a research only with its build's gold (and keep) in hand
     .flatMap(c => [c.ration, (c.kind === 'research' || c.kind === 'build') && c.building !== 'Mess Hall' && foodBaseDue(s).has(c.building) ? 'Food' : undefined])); // the Farm also carries Clothing (flax)
   for (const [g, { need, draw }] of draws) {
     if (makerNow.has(need)) continue;
