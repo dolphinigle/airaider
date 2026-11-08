@@ -5,7 +5,7 @@ status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-08
 decided-by: claude        # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
-superseded-by: D-0461     # items 3 and 6 only (the boost splits WP as unboosted; the payback rebases on madePlain); the rest stands
+superseded-by: D-0461     # items 3 and 6 only (the boost splits WP as unboosted; the payback rebases on madePlain); items 9 and 10 (the text Research listing, the GUI's interim boosts list): D-0462; the rest stands
 evidence: []              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
