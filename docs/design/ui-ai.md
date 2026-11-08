@@ -84,6 +84,9 @@ No Relics or Training screen: relics live in Stock and in slots; training buildi
 - **Tests, labs and balance runs use off or the Claude stand-ins, never the OpenAI key** (D-0322).
 - **Parallel calls:** at most 2 Sonnet calls at once (D-0211, D-0323); at most 3 Haiku calls and 4 `claude` processes in all (v4's queues, carried over by D-0322).
 
+## Principle: AI text is flavor, facts are data (D-0467)
+Anything a player needs to decide (what a ticket leans toward and how strongly, what a quest asks, what an item does) is shown by the engine as data: chips, labels, numbers. The AI text accompanies the data as flavor and never carries a fact the data lacks; players dislike having to infer from AI text. The engine rolls the facts first, the AI is given them and may name them, and the text is checked only for not contradicting them. Screens that show only prose are defects to fix.
+
 ## The AI calls
 
 **The engine stays pure:** it builds each AI request with the inputs it dealt and a fallback, and uses the fallback meanwhile; the transport lives outside the engine: the CLI calls directly, the GUI through the AI proxy on port 3212 (D-0208, D-0322, D-0323).

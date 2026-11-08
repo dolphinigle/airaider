@@ -4,7 +4,7 @@ title: Tickets are one system for units and Materials: a ticket is its leans, a 
 status: proposed          # proposed | accepted | rejected | superseded
 date: 2026-11-08
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
-supersedes:               # on acceptance: with D-0464, the star-as-floor and pull ladder for Strangers of D-0304; the Material star tilt of D-0299
+supersedes:               # on acceptance: with D-0464, the star-as-floor and pull ladder for Strangers of D-0304 (the Material ladder stays); the Material star tilt of D-0299
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0103, E-0030]  # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
@@ -24,17 +24,24 @@ Designer, verbatim (2026-11-08, in order):
 
 > in fact the system should be unified.
 
+> yea dont have to read facts out of prose is very good. the leans should have a "strength" too eg "guarnteed" "probably" etc. the text becomes flavor text. as a principle (write it down), players dislike having to INFER from ai text, its verya nnoying. AI text should be the FLAVOR that accompanies it. (2) not just one trait i think, e.g., sometiems it can be solid like male wolfkin. (3) material "type affinity" should be reworked to type leans, with similar weightings. type is a TRAIT. material and unit tickets should have the same principles, so we dont have to think twice about them.
+
+> the main diff between material ticket and unit ticket is material ticket has INHERENT star on it
+
+> so likely pull ladder keep for materials but not for units?
+
 Claude's reading (PROPOSED; numbers are placeholders for the balancer, D-0321):
 
-1. **A ticket is its leans.** One generator rolls a ticket's leans first; the AI writes the ticket text to them and each lean also shows as a chip beside the text. A lean is (group, name, optional star). Groups by kind: a unit or captive (Stranger): Skill with a star (0 to 2), plus at most one Trait, Gender or Race; a Material: found qualities with stars (Element, Style, Attribute), Type affinities and Skill leanings (no star). One lean component, one chip UI, one reveal for both.
-2. **A starred lean is a floor, not a center.** The named thing is guaranteed, and its star rolls from the one fixed curve (D-0464 item 1) with every star below the lean removed and the rest renormalized (designer's truncation, D-0464 item 3). At q = 0.4 a "4★ Doctoring" lean rolls 4★ 64%, 4½★ 26%, 5★ 10% (Claude's calculation). A centered spread would put about a third of results under the ticket's own words; a floor makes the lean both the promise and the most likely result, and surprises only upward.
-3. **An unstarred lean is "likely"** (a trait, gender, race, a Material's Type affinity or Skill leaning): placeholder 75%, shown as "likely" on its chip.
-4. **The ticket star is computed from the leans:** the highest starred lean's star, plus ½★ for each further strong lean (a second starred lean at 3★ or more, or a rare trait), capped at 5★. Price, the board's richness and a Material's base star (its Craftsmanship) read it. After the reveal, a unit's star is its best skill star (D-0464 item 2).
-5. **The rest rolls normally:** all other slots (a unit's other skill slots, a Material's other found qualities) roll from the fixed curve and are filled by the existing deal and AI picks, so the reveal still has surprises; a Material keeps its level cap on quality stars (mercs.md Materials), clamping a lean that would exceed it.
-6. **Progression:** the board, Inn and Market give more leans and stronger leans over the game (D-0464 item 1). A plain 1★ ticket has no leans and rolls fully free.
-7. **The Strangers' pull ladder** (D-0304) is dropped (Claude's lean, open below): the upside comes from the tail above each floor. Materials lose the ladder the same way.
-8. **Captives** use the same Stranger ticket (D-0428).
-9. Forge.md, mercs.md, quests.md, combat.md follow on acceptance.
+1. **A ticket is its leans, shown as data** (D-0467: the AI text is flavor, never the source of a fact). One generator rolls a ticket's leans first; each shows as a chip beside the text with its group, name, star if it has one, and a **strength**. The AI is given the leans as facts and writes flavor around them. A lean is (group, name, optional star, strength). The groups are the same for both kinds, with the same principles: **Skill** (with a star), **Trait** (any non-skill: a trait, gender, race and, for a Material, a Type; Type is a trait), and for a Material also the **found qualities** (Element, Style, Attribute, with stars).
+2. **Strength** is how sure the lean is (designer: "guaranteed", "probably", etc.): placeholder **Guaranteed 100%, Probably 75%, Maybe 40%**, shown by word on the chip. A ticket carries any number of leans of any group within its budget (not just one trait): "male wolfkin" is two solid trait leans (gender and race), "4★ Doctoring, probably 3★ Two-handed" is two skill leans of different strength.
+3. **A starred lean is a floor, not a center.** If the lean applies (its strength roll), the named thing is on the unit and its star rolls from the one fixed curve (D-0464 item 1) with every star below the lean removed and the rest renormalized (designer's truncation, D-0464 item 3). At q = 0.4 a Guaranteed "4★ Doctoring" rolls 4★ 64%, 4½★ 26%, 5★ 10% (Claude's calculation). A centered spread would put about a third of results under the ticket's own words; a floor makes the lean both the promise and the most likely result, and surprises only upward. An unstarred lean (a trait, gender, race, a Material's Type or Skill lean) simply applies at its strength.
+4. **The one difference between the two kinds is where the star comes from** (designer: "material ticket has INHERENT star on it"). A **Material ticket has an inherent base star** (it becomes the Craftsmanship, forge.md): rolled with the ticket, shown on it, and it sets the lean budget (how many leans and how strong, with the found qualities capped by the ticket's level as today). A **unit ticket's star is computed from its leans**: the highest starred lean's star weighted by its strength, plus ½★ for each further strong lean (capped at 5★), which is the ticket's price and board richness; after the reveal a unit's star is its best skill star (D-0464 item 2). Same leans, same strengths, same chips, same reveal; only this direction differs.
+5. **A Material's Type affinities become Type leans** (designer): trait leans with strengths on the Type, replacing the several Type affinities; its Skill leanings become Skill leans (strength, no star, since the forge adds the Skill quality and its star). The forge's rule that a Type outside the affinities costs half a star becomes a cost by strength (Guaranteed Type free, Probably cheap, none dear): the balancer's numbers (forge.md rule 4).
+6. **The rest rolls normally:** all other slots (a unit's other skill slots, a Material's other found qualities) roll from the fixed curve and are filled by the existing deal and AI picks, so the reveal still has surprises; the Material's level cap on quality stars clamps a lean that would exceed it.
+7. **Progression:** the board, Inn and Market give more leans and stronger leans over the game (D-0464 item 1). A plain 1★ unit ticket has no leans and rolls fully free.
+8. **The pull ladder stays for Materials, not for units** (Claude's reading of the designer's question, "so likely pull ladder keep for materials but not for units?"): a Material has an inherent star, so the reveal can still climb it by v4's stop chances (D-0304) and surprise upward, never downward; its leans do not change. A unit's star is computed from its leans and then read from its skills (item 4), so Strangers and captives have no ladder; their upside is the tail above each floor.
+9. **Captives** use the same Stranger ticket (D-0428).
+10. Forge.md, mercs.md, quests.md, combat.md follow on acceptance.
 
 ## Consequences
 
@@ -49,6 +56,6 @@ Claude's reading (PROPOSED; numbers are placeholders for the balancer, D-0321):
 
 ## Not decided (open holes)
 
-- Whether the Strangers' pull ladder is dropped (Claude's lean: yes).
+- Whether the Material ladder climbs only the inherent star (Claude's lean) or also lifts a lean.
 - Whether a second starred lean is a full floor (Claude's lean: yes) or softer.
-- The "likely" chance, the star formula's extras and how many leans a ticket carries by tier (the balancer).
+- The strength percentages, the star formula's extras, the lean budget by tier and a Material's budget from its star (the balancer).
