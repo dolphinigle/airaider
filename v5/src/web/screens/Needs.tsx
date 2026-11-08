@@ -4,7 +4,7 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { P, SHORTAGE_RULE, drainMult, needFree, needServing, servedItems, needItems, rationItems, accessLock, awayIds } from '../../engine/index';
+import { P, SHORTAGE_RULE, drainMult, needFree, needServing, servedItems, needItems, rationItems, accessLock, hasAccess, needNotes, awayIds } from '../../engine/index';
 import { findChoice, goodIcon, r1 } from '../look';
 import { Face } from '../ui';
 import { ScreenHead } from './common';
@@ -33,7 +33,8 @@ function NeedRow({ s, need, cs, send, tab }: { s: GameState; need: string; tab?:
     <tr className={tab === need ? 'sel' : ''}>
       <td><b>{NEED_ICON[need]} {need}</b></td>
       <td>{name}</td>
-      <td><span className={`chip ${st.ok ? 'ok' : 'warn'}`}>{st.text}</span>{drain > 1 && !free && <span className="chip warn" title="D-0406 Need Drain">EVENT: draws ×{drain}</span>}</td>
+      <td><span className={`chip ${st.ok ? 'ok' : 'warn'}`}>{st.text}</span>{drain > 1 && !free && <span className="chip warn" title="D-0406 Need Drain">EVENT: draws ×{drain}</span>}
+        {needNotes(s, need).map((x, k) => <div key={k} className="note small">{x}</div>)}</td>
       <td>
         {served.length ? served.map((i, k) => <span key={k} className="chip served">T{i.tier} {i.label}{i.goods.length ? `: ${i.goods.map(g => `${goodIcon(g)} ${r1(s.stock[g] ?? 0)}`).join(' / ')}` : ''}</span>) : <span className="note">nothing yet</span>}
         {all.length > served.length && <span className="note small" title={all.filter(i => !served.some(x => x.label === i.label && x.tier === i.tier)).map(i => `T${i.tier} ${i.label}`).join(', ')}> +{all.length - served.length} more on its card</span>}
@@ -59,7 +60,7 @@ function Access({ s, need, cs, send }: { s: GameState; need: string } & Pick<Scr
             <td><span className="row"><Face m={m} /> {m.name}</span></td>
             <td className="num">{r1(m.needs[need] ?? 0)}</td>
             {goods.map(g => {
-              const c = findChoice(cs, 'access', x => x.unit === m.id && x.good === g), on = !(s.base.noAccess[m.id] ?? []).includes(g);
+              const c = findChoice(cs, 'access', x => x.unit === m.id && x.good === g), on = hasAccess(s, m.id, g); // D-0450: a floor-kept ration good reads on
               const locked = on ? accessLock(s, m.id, g) ?? undefined : undefined; // D-0450: the last good of a basic need stays on, greyed with why
               return <td key={g}><input type="checkbox" checked={on} disabled={!c} title={locked} aria-label={`${g} for ${m.name}`} onChange={() => c && send(c)} /></td>;
             })}

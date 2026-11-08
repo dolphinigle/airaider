@@ -38,14 +38,14 @@ export { nextRung, rung, rungAt, rungFor, rungsPaid } from './base';
 export type { Rung, RungView } from './base';
 export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
-  SHORTAGE_RULE, accessLock, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
+  SHORTAGE_RULE, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
   askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits,
 } from './base';
 export type { SlotFit } from './base';
 export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, oddsText, power, quickQuest, restOfRun, worthOf } from './fight';
-export { hungerPreview, idleUnits, mainScreen, medicineNote, prestigeBreakdown, previewWeek, rationView, topBar, weekPlan } from './week';
+export { hungerPreview, idleUnits, mainScreen, medicineNote, needNotes, prestigeBreakdown, previewWeek, rationView, topBar, weekPlan } from './week';
 export type { HungerLine, RationView, PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan, WeekPreview } from './week';
 export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, relicMatches, relicPrice, supplyUnit } from './contracts';
 export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';

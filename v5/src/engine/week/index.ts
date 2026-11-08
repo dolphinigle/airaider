@@ -11,8 +11,9 @@
 import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { consumeNeeds, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, newWeekRoster, payWages, pensOpen, trainCaptives, weeklyXp, xpBar } from '../roster';
-import { BASIC_NEEDS, type LeaveNeed } from '../data';
-import { MEDICINE_GOODS, medicineOut } from '../stock';
+import { BASIC_NEEDS, NEED_BUILDING, type LeaveNeed } from '../data';
+import { MEDICINE_GOODS, RATION_GOOD, medicineOut } from '../stock';
+import { needFree } from '../events/read';
 import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
 import { reportRequest } from '../text';
@@ -258,6 +259,24 @@ export function medicineNote(s: GameState): string | null {
   if (!medicineOut(s)) return null;
   const hurt = s.roster.mercs.filter(m => m.wound).map(m => `${m.name} HP ${m.hp}/${maxHp(m)}`);
   return `No medicine: the wounded stay wounded (every Medicine good is out of stock: ${MEDICINE_GOODS.slice(0, 3).join(', ')} or another; the squad will not heal on coming home unless the quest brings some${hurt.length ? `; wounded now: ${hurt.join(', ')}` : ''})`;
+}
+
+/**
+ * D-0449..D-0451: a need's ration notes for the Needs screen, the same words in both UIs: a basic need whose building is not built
+ * or not serving this week (dark, or no worker home) draws its ration with no Morale; Entertainment has no ration; Food and Drink
+ * short weeks make a merc leave; the Medicine shortage. Empty for a need with nothing to say.
+ */
+export function needNotes(s: GameState, need: string): string[] {
+  const bname = NEED_BUILDING[need as keyof typeof NEED_BUILDING], b = s.base.buildings[bname], away = new Set(awayIds(s));
+  const serves = !!b && b.eff > 0 && (needFree(s, need) || !b.jobs.length || b.jobs.some(j => j.workers.some(w => !away.has(w)))); // D-0406: met free serves with nobody home
+  const out: string[] = [], g = RATION_GOOD[need];
+  if (g && !serves) {
+    const have = s.stock[g] ?? 0;
+    out.push(`RATION ONLY: each merc draws ${P.morale.basketQ} ${g} a week (stock ${Math.round(have * 10) / 10}${have > 1e-9 ? '' : ': OUT, nothing drawn'}), no Morale until the ${bname} is built and staffed`);
+  } else if (need === 'Entertainment' && !serves) out.push('no ration (Entertainment only through the Common Room; may be fully off)');
+  if (need === 'Food' || need === 'Drink') out.push(`${P.food.leaveAt} short weeks in a row and a merc leaves`);
+  else if (need === 'Medicine' && medicineOut(s)) out.push('NO MEDICINE: the wounded stay wounded (D-0451)');
+  return out;
 }
 
 export interface RationView { need: string; goods: string[]; stock: number; change: number; weeks: number | null }

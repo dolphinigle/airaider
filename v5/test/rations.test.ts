@@ -2,7 +2,7 @@
 // Morale before the building (D-0449, D-0451), the floor (D-0450), the Drink leave ladder and no forage grace (D-0449), and the
 // Medicine shortage (D-0451). mercs.md "Food and Drink leave", base.md "Morale: the six needs", loop.md step 2.
 import { describe, expect, it } from 'vitest';
-import { P, RATION_GOOD, choices, estimateQuest, medicineOut, newGame, rationView, step, weekPlan } from '../src/engine';
+import { P, RATION_GOOD, choices, estimateQuest, hasAccess, medicineOut, needNotes, newGame, rationView, step, weekPlan } from '../src/engine';
 import { accessLock, applyBaseCommand, consumeNeeds, makeBuilding, needItems, noFed, setMorale, treeOf } from '../src/engine/base';
 import { MEDICINE_GOODS } from '../src/engine/stock';
 import { startHp } from '../src/engine/fight';
@@ -123,6 +123,48 @@ describe('D-0450: the floor', () => {
     expect(off.events.filter(e => e.t === 'error')).toEqual([]);
     expect(accessLock(off.state, m.id, 'meat')).toMatch(/last Food good/);
     expect(accessLock(off.state, m.id, 'woodenware')).toBeNull(); // a durable never holds the floor
+  });
+  it('the floor holds where the goods are drawn: the item with a merc\'s last ticked good switched off or gone, the ration good comes back on', () => {
+    let s: GameState = { ...newGame({ seed: 5 }), screen: { name: 'needs', id: 'Food', from: 'base' } };
+    staffedMessHall(s);
+    const m = s.roster.mercs[1]!, b = s.base.buildings['Mess Hall']!, t2 = treeOf('Mess Hall').find(n => n.kind === 'tier' && n.tier === 2)!;
+    const meat = needItems('Food').find(i => i.label === 'Meat')!.node!;
+    b.nodes[t2.id] = 1; b.nodes[meat] = 1; b.tier = 2;
+    s.stock.vegetables = 50; s.stock.meat = 50;
+    s = step(s, { t: 'access', unit: m.id, good: 'vegetables', on: false }).state;
+    expect(hasAccess(s, m.id, 'vegetables')).toBe(false);
+    // the building's toggle switches Meat off: the merc's untick of vegetables no longer holds (D-0450)
+    const toggle = (x: GameState, on: boolean): GameState => { // the building's own command (its screen lists it)
+      const y = JSON.parse(JSON.stringify(x)) as GameState, ev: GameEvent[] = [];
+      applyBaseCommand(y, { t: 'toggle', building: 'Mess Hall', toggle: meat, on }, ev);
+      expect(ev.filter(e => e.t === 'error')).toEqual([]);
+      return y;
+    };
+    const off = toggle(s, false);
+    expect(hasAccess(off, m.id, 'vegetables')).toBe(true);
+    expect(accessLock(off, m.id, 'vegetables')).toMatch(/last Food good/);
+    expect(choices(off).some(c => c.cmd.t === 'access' && c.cmd.unit === m.id && c.cmd.good === 'vegetables')).toBe(false);
+    for (const x of [off, (() => { const d = JSON.parse(JSON.stringify(s)) as GameState; d.base.buildings['Mess Hall']!.nodes[meat] = 0; return d; })()]) { // toggled off; the node gone (as dark or Disabled)
+      x.base.output = { 'Mess Hall': 1 };
+      const fed = noFed(), veg = x.stock.vegetables!;
+      consumeNeeds(x, [], fed);
+      expect(fed.Food[m.id]).toBe(1);
+      expect(x.stock.vegetables!).toBeLessThan(veg);
+      expect((x.roster.mercs.find(y => y.id === m.id)!.needs.Food ?? 0)).toBeGreaterThan(0);
+    }
+    // Meat back on: the old untick holds again
+    const back = toggle(off, true);
+    expect(hasAccess(back, m.id, 'vegetables')).toBe(false);
+  });
+  it('the Needs notes, the same words in both UIs: ration only before the building, the leave ladder, no medicine', () => {
+    const s = newGame({ seed: 5 });
+    expect(needNotes(s, 'Food')).toEqual([expect.stringMatching(/^RATION ONLY: each merc draws .* vegetables a week .*no Morale until the Mess Hall is built and staffed/), `${P.food.leaveAt} short weeks in a row and a merc leaves`]);
+    expect(needNotes(s, 'Entertainment')[0]).toMatch(/no ration/);
+    expect(needNotes(s, 'Medicine').some(x => /NO MEDICINE/.test(x))).toBe(false);
+    for (const g of MEDICINE_GOODS) s.stock[g] = 0;
+    expect(needNotes(s, 'Medicine')).toContain('NO MEDICINE: the wounded stay wounded (D-0451)');
+    staffedMessHall(s);
+    expect(needNotes(s, 'Food')).toEqual([`${P.food.leaveAt} short weeks in a row and a merc leaves`]);
   });
   it('Entertainment and the thralls\' dreads have no floor', () => {
     const s = newGame({ seed: 5 }), m = s.roster.mercs[0]!;

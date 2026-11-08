@@ -17,7 +17,7 @@ import {
 } from './rules';
 import { NEED_OF, RELIC_NODE, baseSlots, buildCost, copyTier, goodValue, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
-import { accessLock, needItems, needServing, prestigeSources, projectedPrestigeOutput, rationItems, unlockedGoods } from './week';
+import { accessLock, hasAccess, needItems, needServing, prestigeSources, projectedPrestigeOutput, rationItems, unlockedGoods } from './week';
 
 // ------------------------------------------------------------ reads the screens share
 
@@ -421,7 +421,7 @@ function needsChoices(s: GameState, tab: string | undefined): Choice[] {
   const goods = [...new Set(rationItems(s, tab).flatMap(i => i.goods))];
   const units = dread ? s.roster.thralls : s.roster.mercs, acc: Choice[] = [];
   for (const m of units) for (const g of goods) {
-    const on = !(s.base.noAccess[m.id] ?? []).includes(g);
+    const on = hasAccess(s, m.id, g); // D-0450: a floor-kept ration good reads on
     if (on && accessLock(s, m.id, g)) continue;
     acc.push({ id: '', label: `${on ? 'Untick' : 'Tick'} ${g} for ${m.name}`, group: 'access', cmd: { t: 'access', unit: m.id, good: g, on: !on } });
   }

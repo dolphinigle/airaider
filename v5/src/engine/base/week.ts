@@ -10,6 +10,7 @@ import { traitMorale, traitPrestige } from '../roster';
 import { drainMult, needFree, outputMult, surgeonMult } from '../events/read';
 import { loanedOut } from '../contracts/read';
 import { haltsGood } from '../calendar';
+import { RATION_GOOD } from '../stock';
 import {
   activeNodes, activeSlots, activeTier, applyEff, buildingMods, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
   slotWants, workerMods, workerW, nodeEffs, tierWeight,
@@ -298,7 +299,7 @@ export function servedItems(s: GameState, need: string, allOn = false): ReturnTy
 /** The good a unit draws for an item: the first of its goods it has access to and that the stock holds, else the first it has
  *  access to (an empty one: the item stays in the basket and counts for nothing this week); null if it has access to none. */
 const itemGood = (s: GameState, u: Merc, goods: string[]): string | null => {
-  const ok = goods.filter(g => !(s.base.noAccess[u.id] ?? []).includes(g));
+  const ok = goods.filter(g => hasAccess(s, u.id, g));
   return ok.find(g => (s.stock[g] ?? 0) > EPS) ?? ok[0] ?? null;
 };
 
@@ -319,13 +320,26 @@ export function rationItems(s: GameState, need: string): NeedItem[] {
  * five basic needs' tab goods (rationItems). Entertainment may be fully off; thralls' dreads have no floor.
  */
 export function accessLock(s: GameState, unit: string, good: string): string | null {
-  const m = s.roster.mercs.find(x => x.id === unit), off = s.base.noAccess[unit] ?? [];
-  if (!m || off.includes(good)) return null;
+  const m = s.roster.mercs.find(x => x.id === unit);
+  if (!m || !hasAccess(s, unit, good)) return null;
   for (const need of BASIC_NEEDS) {
-    const goods = [...new Set(rationItems(s, need).flatMap(i => i.goods))].filter(isConsumed);
-    if (goods.includes(good) && !goods.some(g => g !== good && !off.includes(g))) return `${good} is ${m.name}'s last ${need} good: a basic need stays on (D-0450)`;
+    const goods = rationGoods(s, need);
+    if (goods.includes(good) && !goods.some(g => g !== good && hasAccess(s, unit, g))) return `${good} is ${m.name}'s last ${need} good: a basic need stays on (D-0450)`;
   }
   return null;
+}
+/** A basic need's consumed tab goods (rationItems less the durables). */
+const rationGoods = (s: GameState, need: string): string[] => [...new Set(rationItems(s, need).flatMap(i => i.goods))].filter(isConsumed);
+/**
+ * Does a unit have a good on? (its access tick, D-0300) D-0450's floor, held where the goods are drawn and shown, not only at the
+ * checkbox: a merc whose ticked goods of a basic need all left the tab (a building toggle, a Disable, a node gone dark) keeps
+ * that need's ration good on (RATION_GOOD, the tier-1 good, always served), whatever its old untick says.
+ */
+export function hasAccess(s: GameState, unit: string, good: string): boolean {
+  const off = s.base.noAccess[unit] ?? [];
+  if (!off.includes(good)) return true;
+  if (!s.roster.mercs.some(m => m.id === unit)) return false;
+  return BASIC_NEEDS.some(need => RATION_GOOD[need] === good && !rationGoods(s, need).some(g => !off.includes(g)));
 }
 
 // ration: a basic need drawn with no Morale (its building not serving: D-0451); eff: the item's node efficiency (D-0292)

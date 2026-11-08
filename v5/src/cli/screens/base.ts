@@ -2,9 +2,9 @@
 // file). Reads state and the engine's read helpers only; no rules here (ui-ai.md "Screens", D-0317, D-0318, D-0320).
 
 import type { BuildingState, GameState, Merc } from '../../engine/types';
-import { BASIC_NEEDS, BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
+import { BUILDINGS, DREADS, JOBS, NEEDS, RESEARCH } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, RATION_GOOD, accessLock, medicineOut, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
+  P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState, prestigeInUse, projectDims,
   materialSummary, relicSummary, relicIn, relicNodeReady, relicSlotsOpen, researchOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, previewWeek, fitLines, NEED_OF, RELIC_NODE,
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
@@ -168,13 +168,10 @@ const NEEDS_SCREEN: Render = s => {
     const free = needFree(s, need) && !!b && b.eff > 0, staffed = free || !b?.jobs.length || b.jobs.some(j => j.workers.some(w => !away(s).has(w))); // D-0406: met free serves with nobody home
     const state = !s.base.research.includes(bname) ? 'not researched' : !b ? 'not built' : b.eff <= 0 ? 'NOT SERVING (dark: Prestige short)' : !staffed ? 'NOT SERVING (no worker home this week)' : free ? 'serving this week, met free by the event' : `serving this week, ${pct(b.eff)}${needServing(s, need) ? '' : ' (not last week)'}`;
     const items = b ? servedItems(s, need, free).map(i => `T${i.tier} ${i.label}${i.goods.length ? ` (${i.goods.map(g => `${g} ${r1(s.stock[g] ?? 0)}`).join('/')})` : ''}`).join(', ') : '';
-    // D-0451: a basic need draws its ration with no building, its tier-1 good, and gives no Morale until the building serves
-    const basic = (BASIC_NEEDS as readonly string[]).includes(need), serves = !!b && b.eff > 0 && staffed;
-    const ration = basic && !serves ? ` · RATION ONLY: each merc draws ${P.morale.basketQ} ${RATION_GOOD[need]} a week (stock ${r1(s.stock[RATION_GOOD[need]!] ?? 0)}${(s.stock[RATION_GOOD[need]!] ?? 0) > 1e-9 ? '' : ': OUT, nothing drawn'}), no Morale until the ${bname} is built and staffed`
-      : !basic && need === 'Entertainment' && !serves ? ' · no ration (Entertainment only through the Common Room; may be fully off)' : '';
-    const leave = need === 'Food' || need === 'Drink' ? ` · ${P.food.leaveAt} short weeks in a row and a merc leaves` : need === 'Medicine' && medicineOut(s) ? ' · NO MEDICINE: the wounded stay wounded (D-0451)' : '';
+    // D-0449..D-0451: the ration, leave and Medicine notes (the engine's needNotes, the GUI's Needs row says the same)
+    const notes = needNotes(s, need).map(x => ` · ${x}`).join('');
     const ev = needFree(s, need) ? ' · EVENT: met free this week, every item on, nothing drawn' : drainMult(s, need) > 1 ? ` · EVENT: draws ×${drainMult(s, need)} this week` : '';
-    return `${need} · ${bname}: ${state}${items ? ` · ${items}` : ''}${ration}${leave}${ev}`;
+    return `${need} · ${bname}: ${state}${items ? ` · ${items}` : ''}${notes}${ev}`;
   };
   out.push('Needs (mercs):', ...NEEDS.map(n => '  ' + line(n)));
   if (s.roster.thralls.length || s.base.buildings['Captive Quarters']) out.push('Dreads (thralls):', ...DREADS.map(n => '  ' + line(n)));
@@ -190,7 +187,7 @@ const NEEDS_SCREEN: Render = s => {
     const sign = (x: number): string => `${x > 0 ? '+' : ''}${r1(x)}`;
     const scores = [...Object.entries(m.needs).map(([k, v]) => `${k} ${r1(v)}`), ...(traits ? [`traits ${sign(traits)}`] : []), ...(Math.abs(rest) >= 0.05 ? [`relic/Food penalty ${sign(rest)}`] : [])].join(', ') || 'none';
     // D-0450: [#] marks a good that cannot be switched off (the merc's last good of a basic need)
-    const acc = tab ? [...new Set(rationItems(s, tab).flatMap(i => i.goods))].map(g => `${(s.base.noAccess[m.id] ?? []).includes(g) ? '[ ]' : accessLock(s, m.id, g) ? '[#]' : '[x]'} ${g}`).join(' ') || '(no goods)' : '';
+    const acc = tab ? [...new Set(rationItems(s, tab).flatMap(i => i.goods))].map(g => `${!hasAccess(s, m.id, g) ? '[ ]' : accessLock(s, m.id, g) ? '[#]' : '[x]'} ${g}`).join(' ') || '(no goods)' : '';
     out.push(`  ${m.name} Lv${m.level}: ${m.thrall ? 'Terror' : 'Morale'} ${r1(m.morale)} (supports Lv${m.moraleLevel}${next != null ? `; Lv${m.level + 1} needs ${next}` : ''}) · ${tab ? acc : scores}`);
   }
   return out;

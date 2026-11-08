@@ -22,7 +22,7 @@ import {
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
-  FOOD_GOODS, isHalt, nextHalt, loanedOut,
+  FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess,
 } from '../engine/index';
 import { BUILDINGS, GOODS, JOBS, LEDGER, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -163,7 +163,7 @@ function foodDraws(s: GameState): Map<string, number> {
   const items = (due ? needItems('Food').filter(i => i.tier === 1) : servedItems(s, 'Food')).filter(i => i.goods.length);
   for (const i of items) for (const g of i.goods) {
     if (!FOOD_GOODS.has(g)) continue;
-    const eaters = s.roster.mercs.filter(m => !(s.base.noAccess[m.id] ?? []).includes(g)).length;
+    const eaters = s.roster.mercs.filter(m => hasAccess(s, m.id, g)).length;
     out.set(g, (out.get(g) ?? 0) + (eaters * P.morale.basketQ) / items.length / i.goods.length);
   }
   return out;
@@ -915,7 +915,7 @@ function accessAct(s: GameState): Act | null {
     if (need === 'Keep' || need === 'Discipline') continue;
     const goods = new Set(servedItems(s, need).flatMap(i => i.goods));
     for (const m of s.roster.mercs) for (const g of goods) {
-      const isOff = (s.base.noAccess[m.id] ?? []).includes(g), wantOff = !!want.get(m.id)?.has(g);
+      const isOff = !hasAccess(s, m.id, g), wantOff = !!want.get(m.id)?.has(g);
       if (isOff === wantOff) continue;
       const at = { screen: 'needs' as const, id: need }, cmd = { t: 'access' as const, unit: m.id, good: g, on: isOff };
       const act = listed(s, at, cmd); // D-0450: the last good of a basic need has no untick choice: try the next
