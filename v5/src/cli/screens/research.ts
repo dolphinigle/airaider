@@ -11,7 +11,7 @@
 import type { GameState } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
 import {
-  GOALS, buildingTree, buyPreviewText, choices, laneOf, libraryOpen, needsBar, prestigeInUse, previewBuy, readyCount, readyList, relicNode, researchMap,
+  GOALS, buildingTree, buyPreviewText, gaugeScale, choices, laneOf, libraryOpen, needsBar, prestigeInUse, previewBuy, readyCount, readyList, relicNode, researchMap,
   topBar, treeNodes, upkeep, upkeepState, type CostItem, type Goal, type RNode, type RTree,
 } from '../../engine/index';
 import { r1, type Render } from './common';
@@ -42,14 +42,15 @@ const keyText = (t: RTree): string => {
   if (t.key.kind === 'need') return `${t.key.icon} ${t.key.label} ${t.key.value >= 0 ? '+' : ''}${v} ${t.key.unit}`;
   if (t.key.kind === 'housing') return `${t.key.icon} ${v} ${t.key.label}`;
   if (t.key.kind === 'goods') return `${t.key.icon} ${v} a week`;
-  return `${t.key.icon} ${v}${t.key.kind === 'work' ? ' work a week' : ''}`;
+  if (t.key.kind === 'service') return `${t.key.icon} ${t.key.label} ${v}${t.key.unit.startsWith('%') ? t.key.unit : ` ${t.key.unit}`}`;
+  return `${t.key.icon} ${v}`;
 };
 
 /** A building's tree, the GUI's centre column line for line. */
 function treeLines(s: GameState, t: RTree): string[] {
   const out = [`${t.icon} ${t.building.toUpperCase()}${t.state === 'built' ? ` · ${t.stepName}` : ''} · ${t.role}`];
-  const key = keyText(t);
-  out.push([key, `${t.ready} ready`, t.gate ? `research ${t.gate}` : ''].filter(Boolean).join(' · '));
+  const key = keyText(t), full = t.state === 'built' ? `${t.stepName}: full at ${r1(gaugeScale(s, t.building))}` : '';
+  out.push([key, full, `${t.ready} ready`, t.gate ? `research ${t.gate}` : ''].filter(Boolean).join(' · '));
   for (const r of t.rows) {
     if (r.step) out.push(nodeLine(r.step).replace(`${r.step.icon} `, ''));
     else out.push(r.name);

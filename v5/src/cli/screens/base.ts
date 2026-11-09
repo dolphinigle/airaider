@@ -8,7 +8,7 @@ import {
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, previewWeek, stockView, fitLines, NEED_OF,
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
-  choices, researchOutline,
+  choices, buildingTree,
   buildingKey, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
@@ -132,8 +132,8 @@ const BUILDING: Render = s => {
     out.push(`  Captive lessons: ${seated.length}/${P.captives.pitSeats} seats, about ${Math.round(pitOutput(s) * P.captives.xpPerWp)} skill XP a week each (${P.captives.xpPerWp} a WP of the Trainer's output): ${seated.map(c => `${c.name} ${c.pitSkill} ${c.skills[c.pitSkill!]?.level ?? '?'}${captiveLesson(s, c).why ? ` (paused: ${captiveLesson(s, c).why})` : ''}`).join(', ') || 'none'}${s.roster.pens.length ? '' : ' (no captives in the pens)'}`);
   }
   // D-0453, D-0462 item 7: every purchase is on Research; the card sums up what can be bought there now
-  const row = researchOutline(s).flatMap(g => g.rows).find(r => r.name === b.name)!;
-  out.push(`  Upgrades on Research (show research ${b.name}): ${row.canBuy} can buy · ∞ ${row.boosts.length} boost${row.boosts.length === 1 ? '' : 's'}${row.boosts.length ? ` (${row.boosts.map(v => `${v.good} ×${v.factor}`).join(', ')})` : ''}`);
+  const ready = buildingTree(s, b.name).ready; // the same count as Research's rail and the Base tile's ▲N
+  out.push(`  Upgrades${ready ? ` ▲${ready}` : ''} (show research ${b.name})`);
   const es = s.base.prestige.entries.filter(e => e.building === b.name);
   if (es.length) out.push(`  In use: ${es.map(e => `${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}`).join(' · ')}`);
   return out;

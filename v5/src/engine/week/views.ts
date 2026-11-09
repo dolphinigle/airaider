@@ -44,6 +44,9 @@ function projectWeek(s: GameState): Projection {
   return p;
 }
 
+/** The state after this week as planned now (the projection's copy; a read, never stepped further). */
+export const projectedState = (s: GameState): GameState => projectWeek(s).projected;
+
 // ------------------------------------------------------------ Morale and the level gate
 
 /** Each merc's and thrall's Morale (a thrall's Terror) after this week as it is planned now (a unit that leaves this week included). */

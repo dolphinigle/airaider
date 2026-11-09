@@ -9,7 +9,7 @@ import { useEffect, useMemo, useRef, useState, type MouseEvent as ReactMouseEven
 import type { BuildingState, Choice, GameEvent, GameState, Merc } from '../../engine/types';
 import type { HungerLine } from '../../engine/index';
 import { BUILDINGS, JOBS } from '../../engine/data';
-import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, awayIds, buildCost, buildable, buildingKey, choices, costView, eventBanner, goodGlyph, idleUnits, jobOf, loansOf, relicIn, skillGlyph, slotOpen } from '../../engine/index';
+import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, awayIds, buildCost, buildable, buildingKey, buildingTree, choices, laneOf, costView, eventBanner, goodGlyph, idleUnits, jobOf, loansOf, relicIn, skillGlyph, slotOpen } from '../../engine/index';
 import { buildingImg, byId, findChoice, unitById } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Dock, Drawer, IconBtn, NodeCard, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec, type NodeState } from '../kit';
@@ -17,6 +17,7 @@ import { EventBannerBox, LibraryGuide } from './common';
 import { Rest } from './parts';
 import { boardOf, dropKey, legalDrops, planDrop, type DropAt } from './jobdrag';
 import type { ScreenProps } from './props';
+import { focusResearch } from '../researchView';
 import './base-grid.css';
 
 /** The doors with no cell of their own (ui-language.md: names in the tips). */
@@ -103,10 +104,15 @@ function Tile({ s, b, cs, send, hit, dnd, narrow }: { s: GameState; b: BuildingS
     ...(key.eff != null ? [{ kind: 'lowEff' as const, tip: ['Efficiency', `${Math.round(key.eff * 100)}%: Prestige short`] }] : []),
     ...(relicOpen ? [{ kind: 'relic' as const, tip: ['Open relic slot', `takes ${b.relicAsk.join(' or ')}`] }] : []),
   ];
+  // research-screen.md "Ties to the Base grid": ▲N when something in its tree can be bought, straight to Research on it
+  const up = buildingTree(s, b.name).ready, rs = up ? byId(cs, 'research') : undefined;
   return (
     <div className={`tile bcell${hit ? ' evt' : ''}`} onClick={() => door && send(door)} data-building={b.name}>
       <button type="button" className="pic" data-door={own ? own.id : undefined} {...tip([b.name])}><CellArt name={b.name} tier={b.tier} /></button>
-      {badges.length > 0 && <span className="bc-badges">{badges.map(x => <Badge key={x.kind} kind={x.kind} tip={x.tip} />)}</span>}
+      {(badges.length > 0 || rs) && <span className="bc-badges">
+        {rs && <button type="button" className="bc-up" data-testid="tile-up" onClick={e => { e.stopPropagation(); focusResearch(laneOf(b.name), b.name); send(rs); }}
+          {...tip(['Upgrades', `▲${up} can be bought now`, 'Open Research on it'])}>▲{up}</button>}
+        {badges.map(x => <Badge key={x.kind} kind={x.kind} tip={x.tip} />)}</span>}
       <span className="bc-out"><OutputChip s={s} b={b} /></span>
       <span className="bc-foot">
         {groups.some(Boolean) && <span className="bc-slots">{groups}{hidden > 0 && <span className="bc-more" {...tip([`${hidden} more`, 'on the card and the Job board'])}>+{hidden}</span>}</span>}

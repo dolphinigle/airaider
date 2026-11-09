@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 import {
   LANE_BUILDINGS, buildingTree, choices, everyNode, newGame, needsBar, prestigeBar, previewBuy, readyList, researchMap, step, treeNodes, upkeep, type RNode,
 } from '../src/engine';
-import { keyInfo, keyValue } from '../src/engine/week/research';
+import { gaugeScale, keyInfo, keyValue } from '../src/engine/week/research';
 import { BUILDINGS, JOBS } from '../src/engine/data';
 import { canWork } from '../src/engine/base/rules';
 import { BUILDING_NAMES_DATA } from '../src/engine/data/names';
@@ -32,7 +32,7 @@ function rich(): GameState {
 }
 
 /** D-0491 and research-screen.md "Wording rules": what no node line, name or cost line may say. */
-const BANNED = [/\bTier\b/, /\bT[1-4]\b/, /WP of/, /\bseed\b/i, /no ◆/, /×0/, /x1\.\d/, /Effectiveness/, /\bslot\b/i];
+const BANNED = [/\bTier\b/, /\bT[1-4]\b/, /WP of/, /\bseed\b/i, /no ◆/, /×0/, /x1\.\d/, /Effectiveness/, /\bslot\b/i, /% work\b/, /\bwork a week\b/, /more work of/, /Prestige work/, /\bWP\b/];
 
 describe('every building\'s tree (D-0491: roleplaying step names, effect lines from data)', () => {
   it('has hand-written names for all 39 buildings: a role line and three named steps, never "Tier"', () => {
@@ -69,13 +69,13 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
   it('makes effect lines from data: a step "+15% …", a need item "+2 Food a merc while meat is in stock", a place "+1 place (n → n+1)", a yield "also …"', () => {
     const s = rich(), mess = buildingTree(s, 'Mess Hall'), farm = buildingTree(s, 'Farm');
     const find = (t: ReturnType<typeof buildingTree>, key: string): RNode => treeNodes(t).find(n => n.key === key)!;
-    expect(find(mess, 't2').line).toBe('+15% work · opens 4 dishes');
+    expect(find(mess, 't2').line).toBe('+15% Food · opens 4 dishes');
     expect(find(mess, 'toggle:Meat')).toMatchObject({ name: 'Roast Meat', line: '+2 Food a merc while meat is in stock', effect: { lever: 'base', scope: 'need:Food', amount: 2, cond: 'stock' } });
     expect(find(mess, 'toggle:Woodenware').line).toBe('+2 Food a merc · woodenware lasts');
     expect(find(farm, 'slot0').line).toMatch(/^\+1 place \(\d+ → \d+\)$/);
     expect(find(farm, 'yield:flax').line).toBe('also grows flax');
     expect(find(farm, 'gold:vegetables').line).toMatch(/^vegetables \+20% a level/);
-    expect(find(buildingTree(s, 'Library'), 't2').line).toBe('+13 ◆ · +15% Prestige work · opens Oil Lamps');
+    expect(find(buildingTree(s, 'Library'), 't2').line).toBe('+13 ◆ · +15% Prestige · opens Oil Lamps');
     expect(find(buildingTree(s, 'Infirmary'), 'slot1').line).toBe('+1 Patient place (1 → 2)'); // two Jobs: the Job's name stays
   });
 });
@@ -156,5 +156,31 @@ describe('the map and the needs bar', () => {
     expect(nb.needs.map(n => n.need)).toEqual(['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment']);
     expect(nb.needs.filter(n => n.lowest)).toHaveLength(1);
     expect(nb.needs.find(n => n.need === 'Drink')!.line).toMatch(/^Drink: research ◆\d+$/);
+  });
+});
+
+describe('the key-number gauge (research-screen.md "The WP gauge")', () => {
+  it('its full mark is the value with the current step\'s nodes all owned, frozen per step: an extra bought never moves it, a named step does', () => {
+    const s = rich();
+    const server = s.roster.mercs.find(m => canWork(m, JOBS['Mess Hall']![0]!))!;
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== server.id);
+    run(s, { t: 'assign', unit: server.id, building: 'Mess Hall', job: 0 });
+    run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
+    const full = gaugeScale(s, 'Mess Hall');
+    expect(full).toBeGreaterThanOrEqual(keyValue(s, 'Mess Hall'));
+    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!;
+    const after = step(s, meat.cmd!).state;
+    expect(keyValue(after, 'Mess Hall')).toBeGreaterThan(keyValue(s, 'Mess Hall'));
+    expect(gaugeScale(after, 'Mess Hall')).toBeCloseTo(full, 6);
+    expect(full).toBeGreaterThan(keyValue(s, 'Mess Hall')); // the bar is not full while the step's dishes are unbought
+  });
+  it('a Quests building\'s key number is in its own unit, never "work"', () => {
+    for (const b of ['War Room', 'Inn', 'Market', 'Training Ground', 'Training Pit', 'Contracts Office']) {
+      const k = keyInfo(b);
+      expect(k.kind, b).toBe('service');
+      for (const re of BANNED) { expect(k.label, b).not.toMatch(re); expect(k.unit, b).not.toMatch(re); }
+    }
+    const s = rich();
+    for (const b of LANE_BUILDINGS) expect(Number.isFinite(keyValue(s, b)), b).toBe(true);
   });
 });

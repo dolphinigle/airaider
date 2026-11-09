@@ -4,7 +4,8 @@
 // works the same without storage.
 
 import { useSyncExternalStore } from 'react';
-import type { Goal } from '../engine/index';
+import { choices, type Goal } from '../engine/index';
+import type { Choice, Command, StepResult } from '../engine/types';
 
 export interface ResearchView {
   building: string | null; // the building on view (null: the engine's default, defaultBuilding)
@@ -45,3 +46,19 @@ export function focusResearch(_group: string, building: string, _boost?: string)
 }
 /** Research opened with an "I want more" goal on (a merc's Morale bar: Morale). */
 export const focusResearchGoal = (goal: Goal): void => setView({ goal, map: false, building: null, pick: null });
+
+/**
+ * Research is a listed door of the base screen and of a building card: from a screen that does not list it (the Needs screen, a
+ * merc card), walk there through listed choices only (back until it is listed, at most four hops), as the Needs screen walks to a
+ * merc card. Call focusResearch or focusResearchGoal first.
+ */
+export function walkToResearch(cs: Choice[], act: (cmd: Command) => StepResult | null): void {
+  let now = cs;
+  for (let hop = 0; hop < 4; hop++) {
+    const rs = now.find(c => c.id === 'research' && c.cmd.t === 'open');
+    if (rs) { act(rs.cmd); return; }
+    const back = now.find(c => c.cmd.t === 'back'), r = back ? act(back.cmd) : null;
+    if (!r) return;
+    now = choices(r.state);
+  }
+}

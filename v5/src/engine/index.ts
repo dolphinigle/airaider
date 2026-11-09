@@ -64,7 +64,7 @@ export { buildingKey, costView, levelGate, levelSummary, moraleParts, needScore,
 export type { BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, MoraleParts, NeedScore, PrestigeBar, PrestigeRung } from './week/views';
 // research-screen.md (week/research.ts): the Research screen's view models (building trees, the map, Ready now, the needs bar, buy previews, upkeep)
 export {
-  GOALS, LANES, LANE_BUILDINGS, buildingTree, cardLine, defaultBuilding, everyNode, goalsOf, keyInfo, keyValue, laneOf, namesOf, needsBar, previewBuy, buyPreviewText, readyCount, readyList,
+  GOALS, LANES, LANE_BUILDINGS, buildingTree, cardLine, defaultBuilding, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, needsBar, previewBuy, buyPreviewText, readyCount, readyList,
   relicNode, researchMap, sourceOf, stepName, treeNodes, upkeep, upkeepState,
 } from './week/research';
 export type { Branch, BuyPreview, Goal, KeyInfo, KeyKind, Lane, MapCard, MapLane, NeedChip, NeedsBar, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';

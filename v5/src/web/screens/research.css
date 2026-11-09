@@ -208,3 +208,9 @@ img.grey { filter: grayscale(1) opacity(.65); }
 }
 @media (prefers-reduced-motion: reduce) { .rs-node, .rs-reveal { transition: none; animation: none; } }
 .k-drawer .rs-sname { display: none; }
+
+/* "I want more" on (research-screen.md "States"): matching nodes and buildings keep full colour and wear the goal icon; the rest fade
+   by 40% and stay clickable (the attribute is set only while a chip is on, so the rail's phone sheet fades too) */
+.rs-node[data-goal-match="0"], .rs-card[data-goal-match="0"], .rs-rb[data-goal-match="0"] { opacity: .6; }
+.rs-gmark { margin-left: 4px; font-size: .85em; }
+.rs-kend { grid-column: 1 / -1; justify-self: end; margin-top: -2px; font-size: var(--t-xs); color: var(--muted); }

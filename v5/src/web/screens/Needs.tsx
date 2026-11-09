@@ -6,12 +6,13 @@
 import { useEffect, useState } from 'react';
 import type { Choice, GameEvent, GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { NEED_GLYPH, P, SHORTAGE_RULE, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleParts, needItems, needScore, needNotes, rationItems, servedItems, needFree, type LevelGate } from '../../engine/index';
+import { NEED_GLYPH, P, SHORTAGE_RULE, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleParts, needItems, needScore, needNotes, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate } from '../../engine/index';
 import { buildingImg, byId, findChoice } from '../look';
 import { Badge, Chip, Delta, Drawer, Gauge, Panel, Pips, PortraitCard, Tabs, num, tip } from '../kit';
 import { ScreenHead } from './common';
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
+import { focusResearch, focusResearchGoal, walkToResearch } from '../researchView';
 import './needs.css';
 
 const isDread = (need: string): boolean => (DREADS as readonly string[]).includes(need);
@@ -140,8 +141,12 @@ function GoodRow({ s, need, good, cs, act, toast, send }: { s: GameState; need: 
 
 function NeedDrawer({ s, need, onClose, ...p }: { s: GameState; need: string; onClose: () => void } & Pick<ScreenProps, 'cs' | 'act' | 'toast' | 'send'>) {
   const goods = [...new Set(rationItems(s, need).flatMap(i => i.goods))]; // D-0451: before the building, the ration good
+  // research-screen.md "Links in": a need opens its building on Research (its ▲N: what can be bought there now)
+  const home = NEED_BUILDING[need as keyof typeof NEED_BUILDING], up = home ? buildingTree(s, home).ready : 0;
   return (
     <Drawer open onClose={onClose} title={need} icon={NEED_GLYPH[need]} testid="need-drawer">
+      {home && <button type="button" className="btn small nd-up" data-testid="need-research" onClick={() => { focusResearch(laneOf(home), home); walkToResearch(p.cs, p.act); }}
+        {...tip(['Upgrades', home, up ? `▲${up} can be bought now` : 'Open its tree on Research'], { named: true })}>🌳 {home}{up ? ` ▲${up}` : ''}</button>}
       {goods.length
         ? goods.map(g => <GoodRow key={`${need}-${g}`} s={s} need={need} good={g} {...p} />)
         : <p className="nd-empty">🔒 Build the {NEED_BUILDING[need as keyof typeof NEED_BUILDING]}</p>}
@@ -190,8 +195,10 @@ function MercGate({ s, m, g, cs, send, act }: { s: GameState; m: Merc; g: LevelG
     <div className={`lv-row${g.ready ? ' ready' : ''}${g.blockedBy === 'morale' ? ' blocked' : ''}`} data-testid="lv-row">
       <PortraitCard m={m} size="sm" c={open} send={send} />
       <div className="lv-body">
-        <Gauge size="md" tone="morale" value={g.morale} max={gateMax(g)} ghost={g.projected}
-          target={g.need != null ? { at: g.need, icon: num(g.need) } : undefined} tip={gateTip} />
+        <button type="button" className="lv-gbtn" data-testid="lv-research" onClick={() => { focusResearchGoal('Morale'); walkToResearch(cs, act); }}>
+          <Gauge size="md" tone="morale" value={g.morale} max={gateMax(g)} ghost={g.projected}
+            target={g.need != null ? { at: g.need, icon: num(g.need) } : undefined} tip={[...gateTip, 'Press: Research with Morale on']} />
+        </button>
         <div className="lv-nums">
           {scored ? <Delta from={g.morale} to={g.projected} /> : <><span className="lv-new">new</span>{Math.abs(g.projected) >= 0.05 && <span className="lv-proj">→ {num(g.projected)}</span>}</>}
           {Math.abs(own) >= 0.05 && <Chip size="sm" icon="±" n={sg(own)} tone={own > 0 ? 'ok' : 'bad'} tip={ownTip} />}

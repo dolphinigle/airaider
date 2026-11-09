@@ -48,7 +48,7 @@ for (const width of [1280, 1024, 420]) {
     }).slice(0, 8).map(el => `${el.tagName.toLowerCase()}.${[...el.classList].join('.')} "${(el.textContent ?? '').slice(0, 50)}" ${el.scrollWidth}>${el.clientWidth}`));
     check(!bad.length, `${what}: no label cut short${bad.length ? ` (${bad.join(' | ')})` : ''}`);
   };
-  const noTier = async what => check(!/\bTier\b|\bT[1-4]\b|\bseed\b|no ◆/.test(await page.locator('.research').innerText()), `${what}: no "Tier", "seed" or "no ◆"`);
+  const noTier = async what => check(!/\bTier\b|\bT[1-4]\b|\bseed\b|no ◆|% work\b|\bwork a week\b|\bWP\b/.test(await page.locator('.research').innerText()), `${what}: no "Tier", "seed", "no ◆" or "work"`);
   /** open a building's tree: the rail (desktop) or the switcher's drawer (phone) */
   const openBuilding = async b => {
     if (phone) { await click('[data-testid="rs-all"]'); await page.locator(`[data-testid="rs-railsheet"] [data-rail="${b}"]`).first().click(); }
@@ -56,12 +56,27 @@ for (const width of [1280, 1024, 420]) {
     await page.waitForSelector(`[data-testid="rs-tree"][data-building="${b}"]`);
   };
   const gold = () => page.locator('[data-testid="rs-top"] .k-chip .k-n').first().innerText();
+  /** Back until the base grid shows */
+  const toBase = async () => { for (let i = 0; i < 4 && !(await page.locator('.tile').count()); i++) { await click('.shead button:has-text("Back"), .shead button:has-text("←")'); await page.waitForTimeout(150); } };
 
   await page.goto(URL);
   await page.evaluate(s => { localStorage.setItem('airaider.v5.save', s); localStorage.removeItem('airaider.v5.research'); }, SAVE);
   await page.reload();
   await click('button:has-text("Continue")');
   await page.waitForSelector('.tile');
+
+  // 0. a Base tile's ▲N badge opens Research on that building (research-screen.md "Ties to the Base grid")
+  const up = page.locator('[data-testid="tile-up"]').first();
+  check(await up.count() > 0, 'a Base tile shows its ▲N badge');
+  if (await up.count()) {
+    const b = await up.evaluate(el => el.closest('[data-building]')?.getAttribute('data-building'));
+    await up.click();
+    await page.waitForSelector(`[data-testid="rs-tree"][data-building="${b}"]`);
+    check(true, `the ▲N badge on the ${b} tile opens Research on the ${b}`);
+    await click('.shead button:has-text("Back")');
+    await page.waitForSelector('.tile');
+    await page.evaluate(() => localStorage.removeItem('airaider.v5.research'));
+  }
   await click('[data-door="research"]');
   await page.waitForSelector('.research');
 
@@ -107,6 +122,11 @@ for (const width of [1280, 1024, 420]) {
   await click('.rs-goal[data-goal="Morale"]');
   await page.waitForSelector('[data-testid="rs-needsbar"]');
   check((await page.locator('[data-testid="rs-needsbar"] .rs-need').count()) === 6, 'Morale shows the six needs');
+  if (phone) { await click('[data-testid="rs-all"]'); await page.waitForSelector('[data-testid="rs-railsheet"] [data-rail]'); } // the rail is a sheet on a phone
+  const faded = page.locator('[data-goal-match="0"]').first(), lit = page.locator('[data-goal-match="1"]');
+  check(await faded.count() > 0 && Math.abs(Number(await faded.evaluate(el => getComputedStyle(el).opacity)) - 0.6) < 0.01, 'with Morale on, what does not serve it fades to 60%');
+  check(await lit.count() > 0 && (await page.locator('[data-goal-match="1"] .rs-gmark').count()) > 0, 'what serves Morale keeps its colour and wears the 🙂 goal icon');
+  if (phone) await page.keyboard.press('Escape');
   await noSideScroll('the needs bar');
   await shot('morale');
   await click('.rs-goal[data-goal="Morale"]');
@@ -136,6 +156,7 @@ for (const width of [1280, 1024, 420]) {
   // 8. another building from the rail; the Mess Hall's step pictures
   await openBuilding('Mess Hall');
   check((await page.locator('[data-testid="rs-tree"] .rs-node.lg img').count()) >= 3, 'the Mess Hall\'s steps show their pictures');
+  check(/: full$/.test(await page.locator('[data-testid="rs-kend"]').innerText()), 'the key-number gauge\'s end is labelled with the step ("<step>: full")');
   await noClip('the Mess Hall');
   await noSideScroll('the Mess Hall');
   await shot('messhall', true);
@@ -156,6 +177,95 @@ for (const width of [1280, 1024, 420]) {
     await click('[data-testid="room-next"] button:has-text("Upgrades on Research")');
     await page.waitForSelector('[data-testid="rs-tree"][data-building="Dormitory"]');
     check(true, 'the Dormitory tile opens Research on the Dormitory');
+  }
+
+  // 10. a Research buy picks the building's Build node next; a Build buy plays the reveal card (desktop: the side panel's Buy)
+  if (!phone) {
+    if (!(await page.locator('.research').count())) { await toBase(); await click('[data-door="research"]'); await page.waitForSelector('.research'); }
+    const rnode = page.locator('[data-testid="rs-tree"] .rs-node.st-ready[data-node="research"]');
+    const bnode = page.locator('[data-testid="rs-tree"] .rs-node.st-ready[data-node="build"]');
+    let built = false;
+    for (const b of await page.locator('.rs-rb.st-researched').evaluateAll(els => els.map(e => e.getAttribute('data-rail')))) {
+      await click(`[data-rail="${b}"]`);
+      await page.waitForSelector(`[data-testid="rs-tree"][data-building="${b}"]`);
+      if (!(await bnode.count())) continue;
+      await bnode.first().click();
+      await click('[data-testid="rs-side"] .rs-buy');
+      await page.waitForSelector('[data-testid="rs-reveal"]');
+      check(/stands!/.test(await page.locator('[data-testid="rs-reveal"]').innerText()), `building the ${b} plays its reveal card`);
+      await shot('reveal');
+      await click('[data-testid="rs-reveal"]');
+      built = true;
+      break;
+    }
+    if (!built) console.log('(no researched building is affordable to build in this save: the reveal is checked after a Research buy, if any)');
+    let found = false;
+    for (const b of await page.locator('.rs-rb.st-open').evaluateAll(els => els.map(e => e.getAttribute('data-rail')))) {
+      await click(`[data-rail="${b}"]`);
+      await page.waitForSelector(`[data-testid="rs-tree"][data-building="${b}"]`);
+      if (!(await rnode.count())) continue;
+      found = true;
+      await rnode.first().click();
+      await click('[data-testid="rs-side"] .rs-buy');
+      await page.waitForSelector('[data-testid="rs-tree"] .rs-node[data-node="build"][aria-pressed="true"]');
+      check(true, `researching the ${b} picks its Build node next`);
+      if (!built && await page.locator('[data-testid="rs-side"] .rs-buy').count()) {
+        await click('[data-testid="rs-side"] .rs-buy');
+        await page.waitForSelector('[data-testid="rs-reveal"]');
+        check(/stands!/.test(await page.locator('[data-testid="rs-reveal"]').innerText()), `building the ${b} plays its reveal card`);
+        await shot('reveal');
+        await click('[data-testid="rs-reveal"]');
+      } else console.log(`(the ${b}'s Build is not affordable here: no reveal check)`);
+      break;
+    }
+    if (!found) console.log('(no building ready to research in this save: no Research/Build pick check)');
+  }
+
+  // 11. a merc's Morale gauge on the Needs screen opens Research with Morale on (research-screen.md "Links in")
+  await toBase();
+  await click('[data-door="needs"] button');
+  const lvg = page.locator('[data-testid="lv-research"]').first();
+  if (await lvg.count()) {
+    await lvg.click();
+    await page.waitForSelector('.rs-goal[data-goal="Morale"][aria-pressed="true"]');
+    check(true, 'a merc\'s Morale gauge opens Research with Morale on');
+    await click('.rs-goal[data-goal="Morale"]');
+  } else check(false, 'the Needs screen shows the mercs\' Morale gauges');
+  await ctx.close();
+}
+
+// 12. the reveal card (research-screen.md "Picking a node"): the same late base made rich (gold, materials and Prestige), so an open
+// building can be researched and then built from the side panel: Research picks its Build node, Build plays "Your X stands!"
+{
+  console.log('--- reveal (a rich copy of the save)');
+  const rich = JSON.parse(SAVE);
+  rich.gold = 1e6;
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'tools', 'rope', 'linen', 'glass']) rich.stock[g] = (rich.stock[g] ?? 0) + 2000;
+  rich.base.prestige.held += 2000;
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  await ctx.route(u => new globalThis.URL(u).pathname.startsWith('/ai/'), r => r.abort());
+  await ctx.addInitScript(() => { try { localStorage.setItem('airaider.v5.ai', 'off'); } catch { /* */ } });
+  const page = await ctx.newPage();
+  page.on('pageerror', e => errors.push(String(e)));
+  await page.goto(URL);
+  await page.evaluate(s => { localStorage.setItem('airaider.v5.save', s); localStorage.removeItem('airaider.v5.research'); }, JSON.stringify(rich));
+  await page.reload();
+  await page.locator('button:has-text("Continue")').first().click();
+  await page.waitForSelector('.tile');
+  await page.locator('[data-door="research"]').first().click();
+  await page.waitForSelector('.research');
+  const b = (await page.locator('.rs-rb.st-open').evaluateAll(els => els.map(e => e.getAttribute('data-rail'))))[0];
+  if (!b) check(false, 'a building is open to research in the rich copy');
+  else {
+    await page.locator(`[data-rail="${b}"]`).first().click();
+    await page.locator('[data-testid="rs-tree"] .rs-node[data-node="research"]').first().click();
+    await page.locator('[data-testid="rs-side"] .rs-buy').first().click();
+    await page.waitForSelector('[data-testid="rs-tree"] .rs-node[data-node="build"][aria-pressed="true"]');
+    check(true, `researching the ${b} picks its Build node next`);
+    await page.locator('[data-testid="rs-side"] .rs-buy').first().click();
+    await page.waitForSelector('[data-testid="rs-reveal"]');
+    check(/stands!/.test(await page.locator('[data-testid="rs-reveal"]').innerText()), `building the ${b} plays its reveal card ("Your ${b} stands!")`);
+    const f = join(OUT, 'rs1280-99-reveal.png'); await page.screenshot({ path: f }); console.log(f);
   }
   await ctx.close();
 }

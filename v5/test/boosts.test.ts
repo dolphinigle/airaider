@@ -284,7 +284,7 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
     expect(one).not.toMatch(/Tier|\bT[1-4]\b|seed|no ◆/);
     const mess = show(s, ['mess', 'hall']);
     expect(mess).toMatch(/^ {4}\[#\] .+ Roast Meat: \+2 Food a merc while meat is in stock · ! no meat yet \(Pasture, Hunter's Lodge, Market 🪙\d+ each\) · after Long Tables$/m);
-    expect(mess).toMatch(/^\[#\] Stone Hall: \+15% work · opens 3 dishes · after Long Tables$/m);
+    expect(mess).toMatch(/^\[#\] Stone Hall: \+15% Food · opens 3 dishes · after Long Tables$/m);
   });
 
   it('`look <id>` prints the side panel in its order: name, effect, the before and after, needs, costs, the buy; map, want and upkeep views; a bad word errs', () => {

@@ -15,7 +15,11 @@ import { activeNodes, activeSlots, materialWp, prestigeFree, shortOf } from '../
 import { boostId, boostView, buildId, buyId, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
 import { HOUSING, NEED_OF, RELIC_NODE, baseSlots, boostGoods, buildCost, goodValue, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed, unlockedGoods } from '../base/week';
-import { buildingKey, costView, levelGate, needScore, previewMorale, prestigeBar, type CostItem } from './views';
+import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
+import { starOdds } from '../quest/board';
+import { payFactor } from '../contracts/index';
+import { awayNow, trainerOutput, trainersOf } from '../base/training';
+import { innSteps, marketSteps, rowMeanStar } from '../roster/index';
 import { choices, step } from '../index';
 
 const EPS = 1e-9;
@@ -59,19 +63,47 @@ export const namesOf = (name: string): BuildingNames => BUILDING_NAMES_DATA[name
 /** A building's step name at a tier: the building's own name at tier 1, then its three named steps (D-0491: never "Tier N"). */
 export const stepName = (name: string, tier: number): string => (tier <= 1 ? name : namesOf(name).steps[tier - 2]?.name ?? name);
 
-export type KeyKind = 'need' | 'goods' | 'prestige' | 'housing' | 'work';
-/** What a building's one key number is, in its own unit (research-screen.md "The WP gauge"). */
+export type KeyKind = 'need' | 'goods' | 'prestige' | 'housing' | 'service';
+/** What a building's one key number is, in its own unit (research-screen.md "The WP gauge"): a need a merc, goods a week, the ◆ it
+ *  holds, rooms or cells, and for a Quests building what its work raises (the board's 2★ odds, a recruit's or an Unknown's mean
+ *  star, a lesson's XP, the contracts' pay). Never "work" or "WP". */
 export interface KeyInfo { kind: KeyKind; label: string; icon: string; unit: string }
+const SERVICE_KEY: Record<string, Omit<KeyInfo, 'kind'>> = {
+  'War Room': { label: '2★ quest odds', icon: '⭐', unit: '%' },
+  Inn: { label: 'recruit ★', icon: '⭐', unit: 'on average' },
+  Market: { label: 'Unknowns ★', icon: '⭐', unit: 'on average' },
+  'Training Ground': { label: 'XP', icon: '✦', unit: 'a student a week' },
+  'Training Pit': { label: 'XP', icon: '✦', unit: 'a captive a week' },
+  'Contracts Office': { label: 'contract pay', icon: '🪙', unit: '% more' },
+};
 export function keyInfo(name: string): KeyInfo {
   const need = NEED_OF[name];
   if (need) return { kind: 'need', label: need, icon: NEED_GLYPH[need] ?? RESOURCE_GLYPH.morale, unit: isDread(need) ? 'a thrall' : 'a merc' };
   if (isHousing(name)) return { kind: 'housing', label: name === 'Dormitory' ? 'rooms' : 'cells', icon: name === 'Dormitory' ? RESOURCE_GLYPH.room : RESOURCE_GLYPH.cell, unit: '' };
   if (isProduction(name)) return { kind: 'goods', label: 'goods', icon: goodGlyph(BUILDINGS[name]?.base.goods[0] ?? ''), unit: 'a week' };
   if (isPrestigeBuilding(name)) return { kind: 'prestige', label: 'Prestige', icon: RESOURCE_GLYPH.prestige, unit: '' };
-  return { kind: 'work', label: 'work', icon: RESOURCE_GLYPH.work, unit: 'a week' };
+  return { kind: 'service', ...(SERVICE_KEY[name] ?? { label: 'output', icon: '⚙️', unit: 'a week' }) };
 }
-/** The word a percentage on this building multiplies: "output" (goods), "work" (need, service), "Prestige work". */
-const multWord = (name: string): string => (isProduction(name) ? 'output' : isPrestigeBuilding(name) ? 'Prestige work' : 'work');
+/** The word a percentage on this building multiplies: its need ("+15% Food"), "Prestige", or "output" (goods and Quests buildings,
+ *  whose key number the work raises in steps, not by the same percentage). */
+const multWord = (name: string): string => (NEED_OF[name] ?? (isPrestigeBuilding(name) ? 'Prestige' : 'output'));
+
+/** A Quests building's key number this week as planned (the projection's output, read by the engine's own rules). */
+function serviceValue(s: GameState, name: string): number {
+  const p = projectedState(s);
+  switch (name) {
+    case 'War Room': return Math.round(starOdds(p) * 100);
+    case 'Inn': return r1(rowMeanStar(innSteps(p)));
+    case 'Market': return r1(rowMeanStar(marketSteps(p)));
+    case 'Training Ground': {
+      const away = new Set(awayNow(s)), ts = trainersOf(s).filter(m => !away.has(m.id));
+      return ts.length ? r1(ts.reduce((a, m) => a + P.training.xpPerWp * trainerOutput(s, m), 0) / ts.length) : 0;
+    }
+    case 'Training Pit': return pitXp(s);
+    case 'Contracts Office': return Math.round((payFactor(p) - 1) * 100);
+    default: return buildingKey(s, name).value;
+  }
+}
 
 /** A goods building's main good: the good it makes most this week (the engine's key number), else its first starting good. */
 export const mainGood = (s: GameState, name: string): string | undefined => (s.base.buildings[name] ? buildingKey(s, name).goods[0]?.good : undefined) ?? BUILDINGS[name]?.base.goods[0];
@@ -81,9 +113,51 @@ export function keyValue(s: GameState, name: string, good?: string): number {
   if (!b) return 0;
   if (k.kind === 'need') return needScore(s, NEED_OF[name]!).projected;
   if (k.kind === 'housing') return b.rooms.length;
+  if (k.kind === 'service') return serviceValue(s, name);
   const bk = buildingKey(s, name);
   if (k.kind === 'goods') { const g = good ?? mainGood(s, name); return g ? bk.goods.find(x => x.good === g)?.units ?? 0 : bk.value; }
   return bk.value;
+}
+
+/**
+ * The key-number gauge's full mark (research-screen.md "The scale", Claude's reading): the key number with every node the current
+ * step has opened (its extras, the earlier steps' too; not the places, not the next step, not an extra whose goods are neither in
+ * stock nor made) owned and switched on, at today's staffing and stock; housing: the rooms or cells the current step allows. It is frozen per step: a buy of an extra never moves it, a named
+ * step sets the next one. Never below today's value. Cached per state, building and good.
+ */
+const SCALES = new WeakMap<GameState, Map<string, number>>();
+export function gaugeScale(s: GameState, name: string, good?: string): number {
+  const b = s.base.buildings[name];
+  if (!b) return 0;
+  const memo = SCALES.get(s) ?? new Map<string, number>();
+  SCALES.set(s, memo);
+  const id = `${name}/${good ?? ''}`, hit = memo.get(id);
+  if (hit != null) return hit;
+  const now = keyValue(s, name, good);
+  let full: number;
+  if (isHousing(name)) full = HOUSING[name]?.[b.tier - 1] ?? b.rooms.length;
+  else {
+    const nodes = { ...b.nodes }, toggles = { ...b.toggles }, entries = [...s.base.prestige.entries];
+    for (const n of treeOf(name)) {
+      if (n.kind === 'tier' || n.kind === 'slot' || n.kind === 'room') continue;
+      const row = n.parent === 'b' ? 1 : Number(n.parent.slice(1));
+      if (!(row <= b.tier)) continue;
+      // a node whose goods are neither in stock nor made would serve nothing (and a need's unserved item lowers its share): left out
+      const goods = n.consumes ?? (n.item ? needItems(n.item).find(i => i.node === n.id)?.goods : undefined) ?? [];
+      if (!(b.nodes[n.id] ?? 0) && goodsNote(s, goods).note) continue;
+      const had = nodes[n.id] ?? 0, want = n.max ?? 1;
+      if (had >= want) continue;
+      nodes[n.id] = want;
+      if (n.kind === 'toggle') toggles[n.id] = true;
+      // each copy as a buy holds it (an entry running at full), holding no ◆ so the mark never dims the rest
+      for (let c = had + 1; c <= want; c++) entries.push({ id: `scale:${n.id}#${c}`, kind: 'upgrade', building: name, node: want === 1 ? n.id : `${n.id}#${c}`, label: n.label, cost: 0, disabled: false, eff: 1, week: s.week });
+    }
+    const x: GameState = { ...s, base: { ...s.base, prestige: { ...s.base.prestige, entries }, buildings: { ...s.base.buildings, [name]: { ...b, nodes, toggles } } } };
+    full = keyValue(x, name, good);
+  }
+  const v = Math.max(full, now);
+  memo.set(id, v);
+  return v;
 }
 
 // ------------------------------------------------------------ the node view
@@ -446,7 +520,7 @@ export function researchMap(s: GameState): MapLane[] {
     const prices = open.filter(r => r.section === l.name && r.ready).map(r => r.cost);
     const cards = sec.nodes.map((nd): MapCard => {
       const t = buildingTree(s, nd.id), r = open.find(x => x.id === nd.id);
-      const keyLine = t.state === 'built' ? `${t.key.kind === 'goods' ? `${t.key.icon} ` : `${t.key.label} `}${n1(t.key.value)}${t.key.unit ? ` ${t.key.unit}` : ''}`.trim() : cardLine(nd.id);
+      const keyLine = t.state === 'built' ? `${t.key.kind === 'goods' ? `${t.key.icon} ` : `${t.key.label} `}${n1(t.key.value)}${!t.key.unit ? '' : t.key.unit.startsWith('%') ? t.key.unit : ` ${t.key.unit}`}`.trim() : cardLine(nd.id);
       const badge = t.state === 'built' ? (t.ready ? `▲${t.ready}` : '')
         : t.state === 'researched' ? (t.ready ? 'ready to build' : 'to build')
           : t.state === 'open' ? `◆${r?.cost ?? 0}` : '🔒';
@@ -523,7 +597,7 @@ export function needsBar(s: GameState): NeedsBar {
 export interface BuyPreview {
   ok: boolean;                                     // false: the buy can't be stepped now (short of ◆, or locked): no numbers
   topped: boolean;                                 // the gold or goods it is short of were lent for the preview only
-  key: { label: string; icon: string; unit: string; before: number; after: number };
+  key: { label: string; icon: string; unit: string; good: string | null; before: number; after: number };
   goods: { good: string; icon: string; before: number; after: number }[]; // a goods building's goods this week
   morale: { before: number; after: number };       // the mercs' mean Morale after this week as planned
   levelling: number;                               // mercs that reach their next level's mark after the buy (and not before)
@@ -552,7 +626,7 @@ export function previewBuy(s: GameState, n: RNode): BuyPreview {
   PREVIEWS.set(s, memo);
   const id = `${n.building}/${n.key}`, hit = memo.get(id);
   if (hit) return hit;
-  const name = n.building, k = name ? keyInfo(name) : { label: '', icon: '', unit: '', kind: 'work' as const };
+  const name = n.building, k = name ? keyInfo(name) : { label: '', icon: '', unit: '', kind: 'service' as const };
   const good = n.key.startsWith('gold:') ? n.key.slice(5) : (n.cmd?.t === 'buy' ? treeOf(name).find(x => x.id === (n.cmd as { node: string }).node)?.good : undefined)
     ?? (name && k.kind === 'goods' ? mainGood(s, name) : undefined);
   const t = n.state === 'ready' ? s : n.state === 'short' ? lend(s, n.cost) : s;
@@ -577,7 +651,7 @@ export function previewBuy(s: GameState, n: RNode): BuyPreview {
   }));
   const p: BuyPreview = {
     ok: !!after, topped: !!after && t !== s,
-    key: { label: k.kind === 'goods' && good ? good : k.label, icon: k.kind === 'goods' && good ? goodGlyph(good) : k.icon, unit: k.unit, before: a.key, after: z.key },
+    key: { label: k.kind === 'goods' && good ? good : k.label, icon: k.kind === 'goods' && good ? goodGlyph(good) : k.icon, unit: k.unit, good: k.kind === 'goods' ? good ?? null : null, before: a.key, after: z.key },
     goods, morale: { before: a.morale, after: z.morale }, levelling: [...z.lv].filter(id => !a.lv.has(id)).length,
     held: { before: a.held, after: z.held }, free: { before: a.free, after: z.free },
   };
@@ -590,7 +664,7 @@ export function buyPreviewText(p: BuyPreview): string {
   if (!p.ok) return '';
   const parts: string[] = [];
   const ch = (a: number, z: number): boolean => Math.abs(a - z) > 0.05;
-  const keyText = `${p.key.label} ${n1(p.key.before)} → ${n1(p.key.after)}${p.key.unit ? ` ${p.key.unit}` : ''}`;
+  const keyText = `${p.key.label} ${n1(p.key.before)} → ${n1(p.key.after)}${!p.key.unit ? '' : p.key.unit.startsWith('%') ? p.key.unit : ` ${p.key.unit}`}`;
   if (p.key.label && ch(p.key.before, p.key.after)) parts.push(keyText);
   if (ch(p.morale.before, p.morale.after)) parts.push(`Morale ${n1(p.morale.before)} → ${n1(p.morale.after)}`);
   if (p.levelling) parts.push(`${p.levelling} reach${p.levelling === 1 ? 'es' : ''} their next level`);
