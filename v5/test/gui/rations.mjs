@@ -45,16 +45,18 @@ const toBase = async () => { await click('.shead button:has-text("←")'); await
 await page.goto(URL);
 await page.evaluate(() => localStorage.removeItem('airaider.v5.save'));
 await page.reload();
+await click('[data-testid="options-btn"]'); // the seed is in the ⚙ Options drawer
 await page.fill('input.seed', '7');
-await click('button:has-text("New game")');
+await page.keyboard.press('Escape');
+await click('[data-testid="new-game"]');
 await page.waitForSelector('.qcard');
 check((await panel.count()) === 1 && await panel.isVisible(), 'the resource panel is on the board');
 const box = await panel.boundingBox(), stage = await page.locator('.stagecol').boundingBox();
 check(!!box && !!stage && box.x < 40 && box.x + box.width <= stage.x + 1, 'the panel is at the top left, beside the screen, not over it');
 for (const need of ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine']) check((await page.locator(`[data-testid="ration-${need}"]`).count()) === 1, `the panel has the ${need} ration row`);
-const txt = await panel.innerText();
+const txt = `${await panel.innerText()} ${(await panel.locator('[data-tip]').evaluateAll(es => es.map(e => e.getAttribute('data-tip')))).join(' ')}`; // the names and weeks are in the tips
 check(/Food/.test(txt) && /Water/.test(txt) && /Herbs/.test(txt) && /Linen/.test(txt) && /Wood/.test(txt), 'the rows name Food, Water, Herbs, Linen and Wood');
-check(/[−+]\d/.test(txt) && /wk/.test(txt), "the rows show this week's change and the weeks of stock left");
+check(/[−+▲▼]\d/.test(txt) && /wk/.test(txt), "the rows show this week's change and the weeks of stock left");
 await shot('board-panel');
 await click('button:has-text("Skip this week")');
 await page.waitForSelector('.tile');
@@ -63,14 +65,14 @@ await shot('base-panel');
 // 2. pressed: each row's details (made, used, after, where it is made) on a second line, the panel's width unchanged; pressed again: hidden
 const w1 = (await panel.boundingBox()).width;
 await click('[data-testid="respanel"] .rp-head');
-await page.waitForSelector('[data-testid="respanel"] .rp-more');
-const open = await panel.innerText();
+await page.waitForSelector('[data-testid="goods-table"] .rp-more'); // the per-good table opens in a drawer
+const open = await page.locator('[data-testid="goods-table"]').innerText();
 check(/made/.test(open) && /used/.test(open) && /Work Yard/.test(open), 'pressed, the rows show their details (made, used, after, where it is made)');
 const box2 = await panel.boundingBox(), stage2 = await page.locator('.stagecol').boundingBox();
 check(!!box2 && Math.abs(box2.width - w1) < 1 && !!stage2 && box2.x + box2.width <= stage2.x + 1, `the details keep the panel's width (${Math.round(w1)} → ${Math.round(box2?.width ?? 0)} px), never over the screen`);
 await shot('base-panel-open');
-await click('[data-testid="respanel"] .rp-head');
-check((await page.locator('[data-testid="respanel"] .rp-more').count()) === 0, 'pressed again, the details hide');
+await page.keyboard.press('Escape'); // the drawer closes
+check((await page.locator('[data-testid="goods-table"] .rp-more').count()) === 0, 'pressed again, the details hide');
 
 // 3. one week from the base (nobody away): the stock moves
 const before = await page.locator('[data-testid="ration-Drink"]').innerText();
@@ -128,7 +130,7 @@ const pb = await panel.boundingBox(), sb = await page.locator('.stagecol').bound
 check(!!pb && !!sb && pb.y + pb.height <= sb.y + 1 && pb.width <= 390, 'at phone width the panel sits above the screen');
 await shot('phone-panel');
 await click('[data-testid="respanel"] .rp-head');
-await page.waitForSelector('[data-testid="respanel"] .rp-more');
+await page.waitForSelector('[data-testid="goods-table"] .rp-more');
 const docW = await page.evaluate(() => document.documentElement.scrollWidth);
 check(docW <= 391, `the details stay inside the panel, no page-wide scroll (page ${docW}px)`);
 await shot('phone-panel-open');
