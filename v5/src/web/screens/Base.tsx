@@ -37,14 +37,15 @@ interface Dnd {
   tap: (unit: string | null, at: DropAt, e: ReactMouseEvent) => void;
 }
 
-/** A face that drags and taps (a slot's worker or a bench face), or an empty slot (`free` of them collapsed into one) that takes one. */
-function DragSlot({ s, at, unit, free = 1, label, away, dnd }: { s: GameState; at: DropAt; unit?: string; free?: number; label: string; away?: boolean; dnd: Dnd }) {
+/** A face that drags and taps (a slot's worker or a bench face), or an empty slot (`free` of them collapsed into one) that takes one;
+ *  an empty slot tapped with nothing held opens `open` (the building's card, base.md). */
+function DragSlot({ s, at, unit, free = 1, label, away, dnd, open }: { s: GameState; at: DropAt; unit?: string; free?: number; label: string; away?: boolean; dnd: Dnd; open?: () => void }) {
   const key = dropKey(at), mine = !!unit && dnd.held === unit, ok = mine ? null : dnd.legal?.get(key); // null: the drop changes nothing
   const m = unit ? unitById(s, unit) : undefined;
   return (
     <Slot state={m ? 'filled' : 'empty'} size="xs" drop={at} unit={unit} label={label} icon={!m && free > 1 ? `+${free}` : undefined}
       lit={ok === true} dim={ok === false} over={dnd.over === key} held={mine}
-      onPointerDown={unit ? dnd.grab(unit) : undefined} onClick={e => dnd.tap(unit ?? null, at, e)}>
+      onPointerDown={unit ? dnd.grab(unit) : undefined} onClick={e => { if (!unit && !dnd.held && open) { e.stopPropagation(); open(); } else dnd.tap(unit ?? null, at, e); }}>
       {m && <PortraitCard m={m} size="xs" level={false} dim={away} badges={away ? [{ kind: 'away', tip: ['Away this week'] }] : undefined} tip={[label]} />}
     </Slot>
   );
@@ -92,13 +93,13 @@ function Tile({ s, b, cs, send, hit, dnd, narrow }: { s: GameState; b: BuildingS
         {multi && <span className="bc-job" {...tip([jn])}>{jobIcon(b.name, k)}</span>}
         {shown.map(w => <DragSlot key={w} s={s} at={{ building: b.name, job: k, unit: w }} unit={w} away={away.has(w)} dnd={dnd}
           label={`${unitById(s, w)?.name ?? w}: ${where}${away.has(w) ? ' (away this week)' : ''}. Drag or tap to move`} />)}
-        {free > 0 && <DragSlot s={s} at={{ building: b.name, job: k }} free={free} dnd={dnd} label={`${free} free ${multi ? `${jn} slot${free > 1 ? 's' : ''}` : `slot${free > 1 ? 's' : ''}`} at ${b.name}`} />}
+        {free > 0 && <DragSlot s={s} at={{ building: b.name, job: k }} free={free} dnd={dnd} open={card ? () => send(card) : undefined} label={`${free} free ${multi ? `${jn} slot${free > 1 ? 's' : ''}` : `slot${free > 1 ? 's' : ''}`} at ${b.name}`} />}
       </span>
     );
   });
   const badges: BadgeSpec[] = [
     ...(key.idle ? [{ kind: 'idle' as const, tip: ['Idle', key.workers.length ? 'every worker is away' : 'nobody works here'] }] : []),
-    ...(key.short ? [{ kind: 'short' as const, tip: ['Not served', `${key.short} not served this week`] }] : []),
+    // a need not served shows as the output chip's ❗ (its tip names it), no second badge
     ...(key.eff != null ? [{ kind: 'lowEff' as const, tip: ['Efficiency', `${Math.round(key.eff * 100)}%: Prestige short`] }] : []),
     ...(relicOpen ? [{ kind: 'relic' as const, tip: ['Open relic slot', `takes ${b.relicAsk.join(' or ')}`] }] : []),
   ];
@@ -215,7 +216,7 @@ function useJobDrag({ s, cs, act, toast }: Pick<ScreenProps, 's' | 'cs' | 'act' 
   const tap = (unit: string | null, at: DropAt, e: ReactMouseEvent): void => {
     if (hold) { e.stopPropagation(); if (hold.unit === unit) { setHold(null); setOver(null); } else drop(hold.unit, at); }
     else if (unit) { e.stopPropagation(); setHold({ unit, drag: false }); }
-    // an empty slot with nothing picked up: the cell's click opens the building, as before
+    // an empty slot with nothing picked up: DragSlot opens the building's card itself
   };
 
   const m = hold?.drag ? unitById(s, hold.unit) : undefined;

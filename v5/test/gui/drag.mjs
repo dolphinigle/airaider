@@ -137,6 +137,15 @@ await page.locator('.tile:has-text("Farm") button.pic').first().click();
 await page.waitForSelector('.tierstrip');
 check((await save()).screen.name === 'building', 'the tile\'s picture opens the building card');
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile');
+// an empty slot with nothing held opens the card, also on a building whose picture opens its own screen (base.md, D-0485)
+const ownEmpty = page.locator('.tile:has(button.pic[data-door]) .k-slot.s-empty').first();
+if (await ownEmpty.count()) {
+  const bn = await ownEmpty.evaluate(e => e.closest('.tile')?.getAttribute('data-building'));
+  await ownEmpty.click(); await page.waitForTimeout(300);
+  const sc = (await save()).screen;
+  check(sc.name === 'building', `an empty slot on ${bn} (own screen) opens its card, not the screen (${sc.name})`);
+  await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile');
+} else console.log('skip: no empty slot on a building with its own screen in this save');
 await page.locator('[data-door="jobs"]').click(); await page.waitForSelector('.jgrid');
 check((await page.locator('.jcard').count()) >= 5, 'the Job board still shows its cards');
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile');

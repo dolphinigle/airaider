@@ -90,6 +90,7 @@
     box-sizing: border-box; padding: var(--s1) var(--s2); background: var(--dark); border-color: var(--dark-2); border-radius: var(--r-lg) var(--r-lg) 0 0; }
   .bmap { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: var(--s2); gap: var(--s1); }
   .bmap .bcell { width: auto; height: auto; aspect-ratio: 1; }
+  .bc-badges { flex-direction: column; } /* down the left edge, clear of the output chip at the top right */
   .bc-plaque { min-height: 22px; padding: 1px var(--s1); }
   .bc-plaque b { font-size: var(--t-xs); }
   .bc-plaque { overflow: visible; }
