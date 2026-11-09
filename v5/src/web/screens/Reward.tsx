@@ -83,12 +83,14 @@ function Checks({ s }: { s: GameState }) {
 
 /** A skill the merc used on the run: its icon and a mini XP gauge (skillBar: level, the XP held, the next level's). */
 function SkillXp({ m, k }: { m: Merc; k: string }) {
-  const b = skillBar(m, k as SkillName);
-  const lines = [`${k} ${b.level}`, b.need != null ? `XP ${num(b.xp)} of ${num(b.need)}` : 'top level', b.frozen ? 'XP stops: above what Morale supports' : b.full ? 'bar full: held for the next level' : null];
+  const b = skillBar(m, k as SkillName), held = !!m.skills[k as SkillName]; // a check tried in a skill the merc lacks earns no XP
+  const lines = held
+    ? [`${k} ${b.level}`, b.need != null ? `XP ${num(b.xp)} of ${num(b.need)}` : 'top level', b.frozen ? 'XP stops: above what Morale supports' : b.full ? 'bar full: held for the next level' : null]
+    : [k, 'not learned: no XP'];
   return (
-    <span className="rw-skill" {...tip(lines)}>
+    <span className={`rw-skill${held ? '' : ' unheld'}`} {...tip(lines)}>
       <span className="rw-sic" aria-hidden="true">{SKILL_ICON[k] ?? '✦'}</span>
-      <Gauge size="sm" tone="xp" value={b.need == null ? 1 : b.xp} max={b.need ?? 1} />
+      <Gauge size="sm" tone="xp" value={!held ? 0 : b.need == null ? 1 : b.xp} max={b.need ?? 1} />
     </span>
   );
 }
