@@ -1,17 +1,6 @@
-/* Emoji icons ship with the game (Noto Color Emoji, SIL OFL 1.1), so every OS draws them alike: an older system emoji font lacks the
-   newer ones (🪵 wood, 🪨 stone and materials, 🪢 rope, 🫒 oil). Emoji ranges only, so letters and digits stay in the text fonts. */
-@font-face { font-family: "Game Emoji"; src: url("/fonts/NotoColorEmoji.ttf") format("truetype"); font-display: swap;
-  unicode-range: U+00A9, U+00AE, U+200D, U+203C-3299, U+FE0F, U+1F000-1FAFF; }
 /* airaider v5 GUI. From docs/ui-mock.html (palette, components), made gamier: a dark top bar, chunky buttons, cards that lift.
-   Readability rules (designer): no rotated text; contrast per surface; readability over atmosphere. */
-:root {
-  --bg: #efe9dc; --panel: #fbfaf7; --ink: #23201b; --muted: #645d52; --line: #d8d2c6; --edge: #b9b1a2;
-  --brass: #8a6a1f; --brass-soft: #f1e6c8; --gold: #e8c25a; --ok: #2f7a4f; --ok-soft: #e1f0e6; --warn: #a64f15; --warn-soft: #f6e3d6; --blood: #a3332b;
-  --face-size: 56px; --face-large: 128px;
-  --bar: #2a221a; --bar-ink: #f6eedc; --bar-muted: #cdbb92;
-  --display: "Spectral SC", Georgia, "Game Emoji", serif; --body: "Source Sans 3", system-ui, "Game Emoji", sans-serif; --mono: "JetBrains Mono", ui-monospace, "Game Emoji", monospace;
-  color-scheme: light;
-}
+   Readability rules (designer): no rotated text; contrast per surface; readability over atmosphere.
+   The tokens (colours, sizes, fonts) live in tokens.css, loaded first. */
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 html { background: var(--bg); min-height: 100%; }
@@ -73,7 +62,6 @@ button { font: inherit; color: inherit; }
 .rp-note { padding: 0 10px 2px 26px; font-size: .76rem; color: var(--muted); }
 .rp-more { grid-column: 1 / -1; font: .74rem var(--body); color: var(--muted); white-space: normal; overflow-wrap: anywhere; line-height: 1.25; padding-bottom: 1px; }
 .tbl tr.focusrow td { background: var(--brass-soft); box-shadow: inset 0 2px 0 var(--brass), inset 0 -2px 0 var(--brass); }
-.tbl.compact { font-size: .8rem; } .tbl.compact th, .tbl.compact td { padding: 3px 6px; }
 @media (max-width: 700px) {
   .stagewrap.withres { grid-template-columns: minmax(0, 1fr); }
   .respanel { position: static; width: auto; max-height: none; }
@@ -92,13 +80,13 @@ button { font: inherit; color: inherit; }
 .bar-end { margin-left: auto; display: flex; flex-wrap: wrap; max-width: 100%; gap: 10px; align-items: center; }
 .gamebar .btn { background: #4a3c2c; color: var(--bar-ink); border-color: #8d7650; box-shadow: 0 2px 0 #1a140e; }
 .ai-menu { display: inline-flex; gap: 4px; align-items: center; background: #4a3c2c; border: 1px solid #8d7650; border-radius: 6px; padding: 3px 6px; color: var(--bar-ink); }
-.ai-menu.on { border-color: var(--gold); }
+.ai-menu.on { border-color: var(--gold-l); }
 .ai-menu select { background: transparent; color: var(--bar-ink); border: 0; font: 600 .85rem var(--body); }
 .ai-menu select option { color: #23201b; }
 .ai-dots::after { content: '…'; animation: breathe 1.2s ease-in-out infinite; }
 @keyframes breathe { 50% { opacity: .3; } }
 .snd { display: inline-flex; gap: 4px; align-items: center; }
-.snd-vol { width: 70px; accent-color: var(--gold); }
+.snd-vol { width: 70px; accent-color: var(--gold-l); }
 .snd .btn-small { background: #4a3c2c; color: var(--bar-ink); border: 1px solid #8d7650; border-radius: 6px; padding: 3px 7px; cursor: pointer; }
 .menuwrap { position: relative; }
 .menu { position: absolute; right: 0; top: calc(100% + 6px); background: var(--panel); color: var(--ink); border: 1px solid var(--edge); border-radius: 8px; padding: 10px; display: grid; gap: 6px; min-width: 200px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
@@ -132,6 +120,7 @@ button { font: inherit; color: inherit; }
 .badge { background: var(--blood); color: #fff; border-radius: 9px; font: 700 .7rem var(--body); padding: 0 6px; margin-left: 5px; }
 .seg { display: inline-flex; border: 1px solid var(--edge); border-radius: 7px; overflow: hidden; }
 .seg button { font: 600 .82rem var(--body); padding: 5px 11px; border: 0; background: var(--panel); color: var(--ink); cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--edge); }
 .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
 .seg button:disabled { opacity: .45; cursor: not-allowed; }
 .stars { color: var(--brass); letter-spacing: -.05em; white-space: nowrap; }
@@ -400,7 +389,7 @@ img.cell { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000
 /* D-0353: the Prestige total opens its sources without changing top-bar contrast. */
 .prestige-stat { border: 0; padding: 0; background: transparent; color: inherit; text-align: left; cursor: pointer; }
 .prestige-stat:disabled { cursor: default; }
-.prestige-stat:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
+.prestige-stat:focus-visible { outline: 2px solid var(--gold-l); outline-offset: 4px; border-radius: 2px; }
 
 .source-expand { border: 0; padding: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; font-weight: 600; }
 .source-expand:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
