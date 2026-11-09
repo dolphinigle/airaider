@@ -137,7 +137,7 @@ await shot('stock-food', false);
 // from a sub-screen (the Roster): back to the base, then the Stock
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
-await click('.door:has-text("Roster")');
+await click('[data-door="roster"]');
 await page.waitForSelector('table');
 await click(`[data-testid="good-${good}"]`);
 await page.waitForSelector('tr.focusrow');

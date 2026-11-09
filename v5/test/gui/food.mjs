@@ -37,6 +37,8 @@ const load = async file => {
   await click('button:has-text("Continue")');
   await page.waitForSelector('.tile');
 };
+/** An element's words: its text and every tip in it (the End-week dock's warnings are icon chips with their sentence in the tip). */
+const tips = loc => loc.first().evaluate(e => [e.innerText, ...[e, ...e.querySelectorAll('[data-tip]')].map(x => x.getAttribute('data-tip') ?? '')].join(' '));
 const toBase = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); };
 
 await load('food-forecast.json');
@@ -47,20 +49,20 @@ check((await fc.count()) === 1 && /Winter in 3 weeks \(weeks 9 to 11\)/.test(awa
 await page.locator('header.gamebar').screenshot({ path: join(OUT, `f${String(++n).padStart(2, '0')}-topbar-forecast.png`) });
 console.log(join(OUT, `f${String(n).padStart(2, '0')}-topbar-forecast.png`));
 const leave = page.locator('[data-testid="leaving"]');
-check((await leave.count()) === 1 && /WILL LEAVE if Food is short this week \(2 short weeks in a row; this week looks short\)/.test(await leave.innerText()), 'End week warns the merc will leave');
+check((await leave.count()) === 1 && /WILL LEAVE if Food is short this week \(2 short weeks in a row; this week looks short\)/.test(await tips(leave)), 'End week warns the merc will leave');
 const endbar = page.locator('.endbar');
-check(/Hungry: /.test(await endbar.innerText()) && /Winter in 3 weeks/.test(await endbar.innerText()), 'End week lists the hungry merc and the forecast');
+check(/Hungry: /.test(await tips(endbar)) && /Winter in 3 weeks/.test(await tips(endbar)), 'End week lists the hungry merc and the forecast');
 await endbar.screenshot({ path: join(OUT, `f${String(++n).padStart(2, '0')}-endweek-warning.png`) });
 console.log(join(OUT, `f${String(n).padStart(2, '0')}-endweek-warning.png`));
 await shot('base');
 
-await click('.door:has-text("Week plan")');
+await click('[data-door="weekplan"]');
 await page.waitForSelector('text=Warnings');
 const plan = await page.locator('section.screen').innerText();
 check(/WILL LEAVE/.test(plan) && /Hungry \(Food short last week\)/.test(plan) && /Winter in 3 weeks/.test(plan) && /Autumn, week 7 of 12/.test(plan), 'the Week plan warns (leaving, hungry, the forecast) and names the season');
 await shot('weekplan');
 await toBase();
-await click('.door:has-text("Roster")');
+await click('[data-door="roster"]');
 await page.waitForSelector('table');
 const roster = await page.locator('section.screen').innerText();
 check(/leaving 2\/3/.test(roster) && /hungry 1\/3/.test(roster), 'the Roster shows the hunger chips');
@@ -79,14 +81,14 @@ const fc2 = page.locator('[data-testid="forecast"]');
 check((await fc2.count()) === 1 && /Winter now/i.test(await fc2.innerText()) && /no food is gathered/.test(await fc2.innerText()), 'the top bar names the winter while it lasts');
 await page.locator('header.gamebar').screenshot({ path: join(OUT, `f${String(++n).padStart(2, '0')}-topbar-winter.png`) });
 console.log(join(OUT, `f${String(n).padStart(2, '0')}-topbar-winter.png`));
-await click('.door:has-text("Market")');
+await click('[data-door="market"]');
 await page.waitForSelector('text=Winter (D-0426)');
 check(true, 'the Market says food costs more in winter');
 await shot('market-winter');
 
 await load('food-medicine.json');
 const med = page.locator('[data-testid="medicine"]');
-check((await med.count()) === 1 && /No medicine: the wounded stay wounded/.test(await med.innerText()), "End week's bar says the wounded stay wounded (D-0451)");
+check((await med.count()) === 1 && /No medicine: the wounded stay wounded/.test(await tips(med)), "End week's bar says the wounded stay wounded (D-0451)");
 await page.locator('.endbar').screenshot({ path: join(OUT, `f${String(++n).padStart(2, '0')}-endweek-medicine.png`) });
 console.log(join(OUT, `f${String(n).padStart(2, '0')}-endweek-medicine.png`));
 

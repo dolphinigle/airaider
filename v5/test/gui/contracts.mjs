@@ -35,7 +35,7 @@ await page.reload();
 await click('button:has-text("Continue")');
 await page.waitForSelector('.tile');
 await shot('base');
-await click('.door:has-text("Contracts Office")');
+await click('[data-door="contracts"]');
 await page.waitForSelector('text=Broker');
 await shot('contracts');
 const accept = page.locator('button:has-text("Deliver")').first();
@@ -43,12 +43,12 @@ if (await accept.count() && await accept.isEnabled()) { await accept.click(); aw
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
 // D-0428: the Pens door opens the Pens screen (test/gui/pens.mjs drives it)
-await click('.door:has-text("Pens")');
+await click('[data-door="pens"]');
 await page.waitForSelector('text=Captives are free stock');
 await shot('pens');
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
-await click('.door:has-text("Week plan")');
+await click('[data-door="weekplan"]');
 await page.waitForSelector('text=Units');
 await shot('weekplan');
 const fix = page.locator('button:has-text("▸")').first();

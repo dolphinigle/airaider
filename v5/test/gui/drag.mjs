@@ -54,14 +54,14 @@ const clearToasts = async () => {};
 // 1. wide: the bench and the slots
 await open({ width: 1366, height: 1500 });
 const bench = page.locator('[data-testid="bench"]');
-check((await bench.locator('.dslot.full').count()) >= 1, 'the bench shows the worker with no Job');
-check((await page.locator('.tile .dslot.full').count()) >= 5 && (await page.locator('.tile .dslot.open').count()) >= 1, 'the tiles show their Job slots: workers\' faces and empty slots');
+check((await bench.locator('.k-slot.s-filled').count()) >= 1, 'the bench shows the worker with no Job');
+check((await page.locator('.tile .k-slot.s-filled').count()) >= 5 && (await page.locator('.tile .k-slot.s-empty').count()) >= 1, 'the tiles show their Job slots: workers\' faces and empty slots');
 await shot('base-wide');
 
 // 2. a bench face dragged onto a free lit slot takes the Job (the Job board's assign)
-const free = bench.locator('.dslot.full').first(), who = await unitAt(free);
+const free = bench.locator('.k-slot.s-filled').first(), who = await unitAt(free);
 await lift(free);
-const lit = page.locator('.tile .dslot.open.can'), unlit = page.locator('.tile .dslot.cant');
+const lit = page.locator('.tile .k-slot.s-empty.lit'), unlit = page.locator('.tile .k-slot.dim');
 check((await page.locator('.dragghost').count()) === 1, 'a drag ghost follows the pointer');
 check((await lit.count()) >= 1 && (await unlit.count()) >= 1, 'while dragging, the slots the Job board allows are lit and the rest dimmed');
 await shot('dragging');
@@ -75,9 +75,9 @@ await clearToasts();
 
 // 3. an unlit slot refuses with the engine's reason and nothing changes
 const before = JSON.stringify(s.base.buildings);
-const mover = page.locator('.tile .dslot.full').first(), home = await mover.evaluate(e => e.closest('.tile').dataset.building);
+const mover = page.locator('.tile .k-slot.s-filled').first(), home = await mover.evaluate(e => e.closest('.tile').dataset.building);
 await lift(mover);
-const no = page.locator(`.tile:not([data-building="${home}"]) .dslot.cant`).first();
+const no = page.locator(`.tile:not([data-building="${home}"]) .k-slot.dim`).first();
 if (await no.count()) {
   await release(no);
   s = await save();
@@ -89,11 +89,11 @@ await clearToasts();
 
 // 4. a worker dropped onto a worker swaps them (both lit moves, the Job board's unassign and assign choices)
 let swapped = false;
-for (let i = 0; i < (await page.locator('.tile .dslot.full').count()) && !swapped; i++) {
-  const a = page.locator('.tile .dslot.full').nth(i), ua = await unitAt(a);
+for (let i = 0; i < (await page.locator('.tile .k-slot.s-filled').count()) && !swapped; i++) {
+  const a = page.locator('.tile .k-slot.s-filled').nth(i), ua = await unitAt(a);
   s = await save(); const ja = jobOf(s, ua);
   await lift(a);
-  const b = page.locator('.tile .dslot.full.can').first();
+  const b = page.locator('.tile .k-slot.s-filled.lit').first();
   if (!(await b.count())) { await page.mouse.up(); await page.waitForTimeout(100); continue; }
   const ub = await unitAt(b); s = await save(); const jb = jobOf(s, ub);
   await release(b);
@@ -105,23 +105,23 @@ check(swapped, 'a lit occupied slot to swap with');
 await clearToasts();
 
 // 5. a worker dropped on the bench gives up the Job
-const w = page.locator('.tile .dslot.full').first(), uw = await unitAt(w);
+const w = page.locator('.tile .k-slot.s-filled').first(), uw = await unitAt(w);
 await lift(w);
 check(await bench.evaluate(e => e.classList.contains('can')), 'the bench is lit while a worker is dragged');
-await release(bench.locator('h3'));
+await release(bench.locator('.bb-ic'));
 s = await save();
-check(jobOf(s, uw) === null && (await bench.locator(`.dslot[data-u="${uw}"]`).count()) === 1, 'a worker dropped on the bench has no Job and sits on the bench');
+check(jobOf(s, uw) === null && (await bench.locator(`.k-slot[data-u="${uw}"]`).count()) === 1, 'a worker dropped on the bench has no Job and sits on the bench');
 check(/has no Job/.test(await toasts()), 'the bench drop says they have no Job');
 await clearToasts();
 
 // 6. tap, then tap: the same move without dragging (keyboard and touch too); Esc cancels
-await bench.locator(`.dslot[data-u="${uw}"]`).click();
-check((await page.locator('.tile .dslot.can').count()) >= 1 && /Moving/.test(await bench.innerText()), 'a tap picks the face up and lights where it may go');
+await bench.locator(`.k-slot[data-u="${uw}"]`).click();
+check((await page.locator('.tile .k-slot.lit').count()) >= 1 && /Moving/.test(await bench.innerText()), 'a tap picks the face up and lights where it may go');
 await page.keyboard.press('Escape');
 await page.waitForTimeout(100);
-check((await page.locator('.dslot.can').count()) === 0, 'Esc puts it down');
-await bench.locator(`.dslot[data-u="${uw}"]`).click();
-const tapTo = page.locator('.tile .dslot.open.can').first(), tapWhere = await tapTo.evaluate(e => `${e.dataset.b}#${e.dataset.k}`);
+check((await page.locator('.k-slot.lit').count()) === 0, 'Esc puts it down');
+await bench.locator(`.k-slot[data-u="${uw}"]`).click();
+const tapTo = page.locator('.tile .k-slot.s-empty.lit').first(), tapWhere = await tapTo.evaluate(e => `${e.dataset.b}#${e.dataset.k}`);
 await tapTo.click();
 await page.waitForTimeout(200);
 s = await save();
@@ -130,17 +130,26 @@ await clearToasts();
 
 // 7. a face dropped nowhere snaps back; the picture still opens the building; the Job board and the Week plan still open
 const keep = JSON.stringify((await save()).base.buildings);
-await lift(page.locator('.tile .dslot.full').first());
-await release(page.locator('.doors'));
+await lift(page.locator('.tile .k-slot.s-filled').first());
+await release(page.locator('[data-testid="doors"]'));
 check(JSON.stringify((await save()).base.buildings) === keep && (await page.locator('.dragghost').count()) === 0, 'a face dropped off any slot snaps back');
 await page.locator('.tile:has-text("Farm") button.pic').first().click();
 await page.waitForSelector('.tierstrip');
 check((await save()).screen.name === 'building', 'the tile\'s picture opens the building card');
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile');
-await page.locator('.door:has-text("Job board")').click(); await page.waitForSelector('.jgrid');
+// an empty slot with nothing held opens the card, also on a building whose picture opens its own screen (base.md, D-0485)
+const ownEmpty = page.locator('.tile:has(button.pic[data-door]) .k-slot.s-empty').first();
+if (await ownEmpty.count()) {
+  const bn = await ownEmpty.evaluate(e => e.closest('.tile')?.getAttribute('data-building'));
+  await ownEmpty.click(); await page.waitForTimeout(300);
+  const sc = (await save()).screen;
+  check(sc.name === 'building', `an empty slot on ${bn} (own screen) opens its card, not the screen (${sc.name})`);
+  await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile');
+} else console.log('skip: no empty slot on a building with its own screen in this save');
+await page.locator('[data-door="jobs"]').click(); await page.waitForSelector('.jgrid');
 check((await page.locator('.jcard').count()) >= 5, 'the Job board still shows its cards');
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile');
-await page.locator('.door:has-text("Week plan")').click(); await page.waitForTimeout(300);
+await page.locator('[data-door="weekplan"]').click(); await page.waitForTimeout(300);
 check((await save()).screen.name === 'weekplan', 'the Week plan still opens');
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile');
 await page.context().close();
@@ -150,14 +159,14 @@ await open({ width: 420, height: 2400 }, true);
 await shot('base-phone');
 const wide = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
 check(!wide, 'no horizontal scroll at phone width');
-const tb = page.locator('[data-testid="bench"] .dslot.full').first(), tu = await unitAt(tb);
+const tb = page.locator('[data-testid="bench"] .k-slot.s-filled').first(), tu = await unitAt(tb);
 const cdp = await page.context().newCDPSession(page);
 const touch = (type, p) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: p ? [{ x: p.x, y: p.y }] : [] });
 const a = await center(tb);
 await touch('touchStart', a);
 for (let i = 1; i <= 4; i++) await touch('touchMove', { x: a.x + 4 * i, y: a.y + 4 * i });
 await page.waitForTimeout(150);
-const tt = page.locator('.tile .dslot.open.can').first();
+const tt = page.locator('.tile .k-slot.s-empty.lit').first();
 check((await tt.count()) === 1, 'a touch drag lights the slots too');
 await shot('dragging-phone', false);
 const ttw = await tt.evaluate(e => `${e.dataset.b}#${e.dataset.k}`);

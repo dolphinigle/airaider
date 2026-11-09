@@ -52,7 +52,7 @@ await shot('board-squad');
 await click('button:has-text("Confirm")');
 await page.waitForSelector('.tile');
 // staff two Jobs through the Job board's "+ Assign" menus
-await click('.door:has-text("Job board")');
+await click('[data-door="jobs"]');
 await page.waitForSelector('.jcard');
 for (let i = 0; i < 2; i++) {
   const sel = page.locator('.jcard select.csel').first();
@@ -65,6 +65,7 @@ await page.waitForSelector('.tile');
 await shot('base');
 await click('.tile.add');
 await shot('base-build');
+await page.keyboard.press('Escape'); // the Build palette is a drawer
 await click('button:has-text("End week")');
 await page.waitForSelector('.qstage');
 await page.waitForTimeout(2600);
@@ -87,7 +88,7 @@ await page.waitForSelector('.qcard');
 await shot('board-week2');
 await click('button:has-text("Skip this week")');
 await page.waitForSelector('.tile');
-await click('.door:has-text("Job board")');
+await click('[data-door="jobs"]');
 await page.waitForSelector('.jcard');
 await shot('jobs');
 await click('.shead button:has-text("←")'); // ← Back (its destination in the tip)

@@ -34,7 +34,7 @@ await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSy
 await page.reload();
 await page.locator('button:has-text("Continue")').first().click();
 await page.waitForSelector('.tile');
-await page.locator('.door:has-text("Roster")').first().click();
+await page.locator('[data-door="roster"]').first().click();
 await page.locator('tr.click').first().click(); // the Roster's rows open the merc card
 await page.waitForSelector('.starups');
 const box = page.locator('.starups');
