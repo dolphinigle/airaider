@@ -2,15 +2,14 @@
 You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: an elf woman, once a thug.
-Traits: Nimble, Scarred, Honest, Brave.
-They already know Performance (song and show).
-work: the two other skills that fit them best, from: Roguery (locks, traps and sneaking), Cooking (food), Athletics (climbing and running), Survival (tracking and the wild).
-battle: the fighting style that fits them best, from: Animal Companion (a beast at their side), Polearm (a spear or halberd).
-skins: for the fighting style you picked, the name their card shows beside it, one or two plain words: their beast or their weapon.
-room: the style they prefer for their room, from: Japanese, Elven, Medieval.
-background: their exact former trade in one or two words, a specific kind of thug.
-name: a given name that fits them, starting with Um.
+A character's card: a wolfkin woman, once an artisan.
+Traits: Fickle, Craven.
+They already know Doctor (wounds and sickness), Lore (old writing and riddles).
+They fight with Polearm (a spear or halberd).
+skins: for the fighting style above, the name their card shows beside it, one or two plain words: their weapon.
+room: the style they prefer for their room, from: Medieval, Tribal, Classical.
+background: their exact former trade in one or two words, a specific kind of artisan.
+name: a given name that fits them, starting with Go.
 persona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.
 speech: their phrasing or delivery habit, if distinctive; otherwise empty.
 speechExamples: two different short remarks in their voice, each at most twelve words.
@@ -27,8 +26,6 @@ Bio: A border guide who led caravans and smugglers through the marshes, selling 
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "work",
-  "battle",
   "skins",
   "room",
   "background",
@@ -39,32 +36,6 @@ Bio: A border guide who led caravans and smugglers through the marshes, selling 
   "bio"
  ],
  "properties": {
-  "work": {
-   "type": "array",
-   "items": {
-    "type": "string",
-    "enum": [
-     "Roguery",
-     "Cooking",
-     "Athletics",
-     "Survival"
-    ]
-   },
-   "minItems": 2,
-   "maxItems": 2
-  },
-  "battle": {
-   "type": "array",
-   "items": {
-    "type": "string",
-    "enum": [
-     "Animal Companion",
-     "Polearm"
-    ]
-   },
-   "minItems": 1,
-   "maxItems": 1
-  },
   "skins": {
    "type": "array",
    "items": {
@@ -78,7 +49,6 @@ Bio: A border guide who led caravans and smugglers through the marshes, selling 
      "skill": {
       "type": "string",
       "enum": [
-       "Animal Companion",
        "Polearm"
       ]
      },
@@ -93,9 +63,9 @@ Bio: A border guide who led caravans and smugglers through the marshes, selling 
   "room": {
    "type": "string",
    "enum": [
-    "Japanese",
-    "Elven",
-    "Medieval"
+    "Medieval",
+    "Tribal",
+    "Classical"
    ]
   },
   "background": {

@@ -18,7 +18,7 @@ describe('ui-ai.md checklist 4: the top bar', () => {
     expect(b.week).toBe(s.week);
     expect(b.gold).toBe(s.gold);
     expect(b.levelCap).toBe(Math.min(...s.roster.mercs.map(m => m.moraleLevel)));
-    expect(b.terror).toBe(s.roster.captives.length ? expect.any(Number) : null);
+    expect(b.terror).toEqual(s.roster.thralls.length ? expect.any(Number) : null);
     for (const name of ['base', 'jobs', 'roster', 'needs', 'stock'] as const) {
       const h = header({ ...s, screen: { name } });
       for (const k of ['Week', 'Gold', 'Prestige', 'Morale', 'Terror', 'Level cap']) expect(h, `${name}: ${k}`).toContain(k);
@@ -34,13 +34,14 @@ describe('ui-ai.md checklist 7: the Job board', () => {
       if (x.screen.name !== 'base') x = step(x, choices(x).find(c => c.id === 'skip' || c.id === 'base')!.cmd).state;
       return step(x, choices(x).find(c => c.id === 'jobs')!.cmd).state;
     };
-    const s = [4, 3, 5, 2].map(jobsAt).find(x => choices(x).some(c => c.cmd.t === 'assign')) ?? jobsAt(4);
+    let s = [4, 3, 5, 2].map(jobsAt).find(x => choices(x).some(c => c.cmd.t === 'assign'));
+    if (!s) { s = jobsAt(4); for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = []; } // every slot filled: free them all
     const assign = choices(s).filter(c => c.cmd.t === 'assign');
     expect(assign.length).toBeGreaterThan(0);
     const groups = new Map<string, number[]>();
     for (const c of assign) {
       if (c.cmd.t !== 'assign') continue;
-      const { unit, building, job } = c.cmd, m = s.roster.mercs.find(x => x.id === unit) ?? s.roster.captives.find(x => x.id === unit)!;
+      const { unit, building, job } = c.cmd, m = s.roster.mercs.find(x => x.id === unit) ?? s.roster.thralls.find(x => x.id === unit)!;
       const sk = JOBS[building]![job]!.skill;
       expect(c.label).not.toMatch(/★/);
       if (sk) groups.set(`${building}:${job}`, [...(groups.get(`${building}:${job}`) ?? []), effLevel(m, sk)]);

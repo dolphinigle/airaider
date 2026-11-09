@@ -64,13 +64,13 @@
   },
   {
    "name": "Captives",
-   "note": "Housing and the captives' dreads; captives come around tier 2. The two dreads are parallel.",
+   "note": "Housing and the thralls' dreads; thralls come around tier 2 (D-0428). The two dreads are parallel.",
    "ramp": false,
    "nodes": [
     {
      "id": "Captive Quarters",
      "parents": [],
-     "subtitle": "Captive cells · T2",
+     "subtitle": "Thrall cells · T2",
      "start": false
     },
     {
@@ -94,7 +94,7 @@
      "parents": [
       "Captive Quarters"
      ],
-     "subtitle": "Captive XP",
+     "subtitle": "Thrall XP",
      "start": false
     }
    ]
@@ -262,7 +262,7 @@
      "parents": [
       "Library"
      ],
-     "subtitle": "Mercs' gear",
+     "subtitle": "Equipped relics",
      "start": false
     },
     {
@@ -286,7 +286,7 @@
      "parents": [
       "Library"
      ],
-     "subtitle": "Captive gladiators",
+     "subtitle": "Thrall gladiators",
      "start": false
     }
    ]
@@ -322,6 +322,12 @@
       "Inn"
      ],
      "subtitle": "Merc XP",
+     "start": false
+    },
+    {
+     "id": "Contracts Office",
+     "parents": [],
+     "subtitle": "Weekly offers · Broker",
      "start": false
     }
    ]

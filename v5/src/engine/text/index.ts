@@ -2,12 +2,12 @@
 // Fallback text never draws from the game's rng: it hashes ids and the seed (ui-ai.md: the rng stream is the same with
 // the AI on or off).
 
-import type { GameState, Quest, Ticket } from '../types';
+import type { GameState, Lean, Quest, Ticket } from '../types';
 import { hash, hashPick } from '../util';
 
 export {
   abilitiesRequest, weakRequest, aiLine, aiRequests, applyAiText, auditAi, checkReply, forgeRequest, line, materialRequest, modLabel, NAME, plainEffect, pruneAi,
-  questDeal, questRequest, recruitRequest, reportRequest, relicDeal, relicRequest, runRequest, starWord, styleDeal, themeRequest,
+  questDeal, questRequest, recruitRequest, reportRequest, runRequest, starWord, styleDeal, themeRequest,
 } from './ai';
 export { ATOMS, INITIALS, STUFF, hashDeal } from './atoms';
 
@@ -15,11 +15,11 @@ const FIRST = ['Ash', 'Bryn', 'Cato', 'Dara', 'Edda', 'Fenn', 'Gale', 'Hale', 'I
 const LAST = ['Ashford', 'Blackwell', 'Crane', 'Dunmore', 'Ember', 'Fallow', 'Greaves', 'Holt', 'Ironside', 'Marsh', 'Northway', 'Pike', 'Rook', 'Stone', 'Thorne', 'Vale'];
 
 /**
- * A merc's or captive's fallback name, stable for its id and the game's seed. A name already held by a unit in the fort or
+ * A merc's or thrall's fallback name, stable for its id and the game's seed. A name already held by a unit in the fort or
  * among the met Strangers is skipped (E-0039 playtest r2: 25 × 16 names gave two "Jory Northway" within 13 weeks).
  */
 export function fallbackName(s: GameState, key: string): string {
-  const taken = new Set([...s.roster.mercs, ...s.roster.captives, ...s.roster.met].map(m => m.name));
+  const taken = new Set([...s.roster.mercs, ...s.roster.thralls, ...(s.roster.pens ?? []), ...s.roster.met].map(m => m.name));
   let name = '';
   for (let i = 0; i < 50 && (!name || taken.has(name)); i++) {
     const k = i ? `${key}:${i}` : key;
@@ -55,15 +55,49 @@ export function questFoes(s: GameState, q: Pick<Quest, 'id' | 'family'>): { foeN
 }
 
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
-const KIND_WORD: Record<Ticket['kind'], string> = { recruit: 'Stranger (recruit)', captive: 'Stranger (captive)', relic: 'Unidentified relic', material: 'Unidentified material' };
-// D-0304: the reveal never contradicts the line, so a Stranger is a person and an Unidentified item a thing
-const PEOPLE = ['a scarred deserter', 'a quiet wanderer', 'a sharp-eyed drifter', 'a sullen brute'];
-const THINGS = ['a worn trinket', 'a strange bundle', 'a dented crate', 'a tarnished heirloom'];
+const KIND_WORD: Record<Ticket['kind'], string> = { recruit: 'Stranger (recruit)', captive: 'Stranger (captive)', material: 'Unidentified material' };
+// D-0304: the reveal never contradicts the line, so a Stranger is a person and an Unidentified item a thing. D-0467: a ticket with no
+// Guaranteed lean gets a plain noun that names no trait, skill, background, race, gender, Type or quality (test/pull.test.ts checks)
+export const PEOPLE = ['a drifter', 'a traveller', 'a wanderer', 'a newcomer'];
+export const THINGS = ['a wrapped parcel', 'a strange bundle', 'a dented crate', 'a sealed sack'];
 
-/** A ticket's fallback line (D-0304: the game says what the unknown is; never "ticket"). */
-export function ticketLine(s: GameState, t: Pick<Ticket, 'id' | 'kind' | 'star'>): string {
-  const nouns = t.kind === 'recruit' || t.kind === 'captive' ? PEOPLE : THINGS;
-  return `${ticketPrefix(t)}: ${hashPick(`${s.seed}:${t.id}:n`, nouns)}`;
+// D-0466, D-0467: the templates' flavor for a ticket's leans (the E-0127 mock's; the AI writes its own on the quest card call).
+// Flavor only: it names nothing the leans lack, and the chips beside it carry every fact.
+const SKILL_FLAVOR: Record<string, string> = {
+  Cooking: 'smells of woodsmoke and onions', Crafting: 'whittles while waiting', Tailoring: 'a needle tucked in the collar', Survival: 'boots caked with mud from three roads',
+  Negotiation: 'talked the barkeep down twice', Intimidation: 'the room hushes when they stand', Artistry: 'paint under the nails', Leadership: 'the table waits for their word',
+  Lore: 'a stack of borrowed books', Smithing: 'forearms freckled by sparks', Roguery: 'a purse that is not their own', 'Animal Handling': 'a dog that will not leave their side',
+  Doctor: 'smells of camphor and clean linen', Alchemy: 'singed eyebrows and a fizzing vial', Nature: 'pockets full of seeds', Athletics: 'never takes the stairs one at a time',
+  Mining: 'grey dust ground into the knuckles', 'Two-handed': 'a greatsword wrapped in sacking', Polearm: 'a spear propped by the door', 'Weapon and Shield': 'a dented shield on the back',
+  'Dual Wield': 'two curved blades at the hips', 'Single Weapon': 'a well-kept sabre', Unarmed: 'knuckles like walnuts', Shooting: 'a bow case and a squint',
+  Throwing: 'a bandolier of knives', Berserk: 'a wild grin and a broken chain', 'Fire Magic': 'the candle leans toward them', 'Frost Magic': 'their cup frosts over',
+  'Lightning Magic': 'hair that will not lie flat', 'Animal Companion': 'a hawk on one shoulder', 'Holy Magic': 'a worn prayer cord', 'Dark Magic': 'shadows that sit a little too close',
+};
+const RACE_FLAVOR: Record<string, string> = { wolfkin: 'a tail swishing under the cloak', catfolk: 'ears flicking at every sound', elf: 'long ears under the hood', dragonkin: 'scales glinting at the throat', orc: 'tusks and a broad grin', human: 'a plain human face' };
+const BODY_FLAVOR: Record<string, string> = {
+  Strong: 'lifts the bench to sweep under it', Weak: 'thin wrists', Tough: 'shrugs off the cold', Frail: 'a cough in the cold', Nimble: 'never spills a drop', Clumsy: 'already knocked over a stool',
+  Clever: 'answers before the question ends', Dim: 'a slow, friendly stare', Tall: 'ducks under every beam', Short: 'feet that do not reach the floor', Fat: 'a third bowl of stew', Skinny: 'all elbows',
+};
+const TYPE_FLAVOR: Record<string, string> = { Furniture: 'cut for a joiner', Decor: 'made to catch the light', Tool: 'heavy, made for working', Literature: 'pages waiting for ink', Baubles: 'small enough to pocket', Restraint: 'cold links and buckles', Equipment: 'cut to be worn', Provision: 'packed in salt and wax' };
+const ELEMENT_FLAVOR: Record<string, string> = { Fire: 'warm to the touch', Ice: 'cold as a winter well', Thunder: 'it crackles faintly', Holy: 'it hums like a bell', Dark: 'it drinks the lamplight', Physical: 'dense and unyielding' };
+const ATTR_FLAVOR: Record<string, string> = { STR: 'a weight that steadies the arm', DEX: 'light and quick in the hand', INT: 'patterns that pull at the mind', CHA: 'it catches every glance', CON: 'hard as old roots' };
+/** Every lean's template flavor by the lean's name (a test checks no line names another trait, skill, race, gender or quality). */
+export const LEAN_FLAVOR: Record<string, string>[] = [SKILL_FLAVOR, RACE_FLAVOR, BODY_FLAVOR, TYPE_FLAVOR, ELEMENT_FLAVOR, ATTR_FLAVOR];
+const leanFlavor = (l: Lean): string | undefined =>
+  l.group === 'Skill' ? (l.star != null ? SKILL_FLAVOR[l.name] : `${/^[aeiou]/i.test(l.name) ? 'an' : 'a'} ${l.name.toLowerCase()} hand would want it`) : l.group === 'Trait' ? (l.kind === 'Type' ? TYPE_FLAVOR[l.name] : l.kind === 'race' ? RACE_FLAVOR[l.name] : BODY_FLAVOR[l.name])
+    : l.group === 'Element' ? ELEMENT_FLAVOR[l.name] : l.group === 'Attribute' ? ATTR_FLAVOR[l.name] : `worked in the ${l.name} manner`;
+
+/**
+ * A ticket's fallback line (D-0304: the game says what the unknown is; never "ticket"): its prefix, then flavor from its leans
+ * (D-0466, D-0467: the templates' words for up to three Guaranteed ones, a person by a Guaranteed gender lean), or a plain noun with none.
+ */
+export function ticketLine(s: GameState, t: Pick<Ticket, 'id' | 'kind' | 'star' | 'leans'>): string {
+  // Claude's reading: only the Guaranteed leans get words, so the reveal never contradicts the line (D-0304); the others are chips alone
+  const person = t.kind === 'recruit' || t.kind === 'captive', leans = (t.leans ?? []).filter(l => l.strength === 'guaranteed');
+  if (!leans.length) return `${ticketPrefix(t)}: ${hashPick(`${s.seed}:${t.id}:n`, person ? PEOPLE : THINGS)}`;
+  const g = leans.find(l => l.kind === 'gender'), bits = leans.filter(l => l !== g).slice(0, 3).map(leanFlavor).filter(Boolean);
+  const who = person ? (g ? (g.name === 'man' ? 'a man' : 'a woman') : 'a stranger') : hashPick(`${s.seed}:${t.id}:n`, THINGS);
+  return `${ticketPrefix(t)}: ${who}${bits.length ? `, ${bits.join('; ')}` : ''}`;
 }
 /** A ticket line's fixed part (kind and star); the AI writes the words after it. */
 export const ticketPrefix = (t: Pick<Ticket, 'kind' | 'star'>): string => `${KIND_WORD[t.kind]} ${STAR(t.star)}`;
@@ -74,21 +108,28 @@ export const starText = STAR;
 const PLACE_FROM = ['the salt marsh', 'the north road', 'a border village', 'the river towns', 'the hill farms', 'the old capital', 'a fishing port', 'the ash woods'];
 const TURNS = ['left after a bad season', 'is looking for steady pay', 'owes money to the wrong people', 'wants a roof and a meal', 'was thrown out by kin', 'is running from something'];
 
-/** A very short backstory for a revealed merc or captive (D-0309), from its background and race. */
-export function backstoryLine(s: GameState, id: string, background: string, race: string, captive: boolean): string {
+/** A very short backstory for a revealed merc or thrall (D-0309), from its background and race. */
+export function backstoryLine(s: GameState, id: string, background: string, race: string, thrall: boolean): string {
   const from = hashPick(`${s.seed}:${id}:b`, PLACE_FROM), a = /^[aeiou]/i.test(race) ? 'An' : 'A';
-  return captive ? `${a} ${race} ${background.toLowerCase()} taken near ${from}.` : `${a} ${race} ${background.toLowerCase()} from ${from}; ${hashPick(`${s.seed}:${id}:t`, TURNS)}.`;
+  return thrall ? `${a} ${race} ${background.toLowerCase()} taken near ${from}.` : `${a} ${race} ${background.toLowerCase()} from ${from}; ${hashPick(`${s.seed}:${id}:t`, TURNS)}.`;
 }
 
 const RELIC_ADJ = ['Old', 'Worn', 'Fine', 'Carved', 'Gilded', 'Plain', 'Painted', 'Heavy'];
-/** A relic's fallback name from its Style (if any), subtype and Type (D-0299). */
-export function relicName(s: GameState, id: string, type: string, subtype: string | null, style: string | null): string {
-  return `${style ?? hashPick(`${s.seed}:${id}:a`, RELIC_ADJ)} ${subtype ?? type}`;
+/** D-0427 (E-0103 mock): a few plain nouns per Type for a forged relic's fallback name. */
+const RELIC_NOUN: Record<string, string[]> = {
+  Furniture: ['Chair', 'Table', 'Bed', 'Lamp'], Decor: ['Tapestry', 'Statue', 'Vase'], Tool: ['Pick', 'Hammer', 'Awl', 'Scythe'],
+  Literature: ['Codex', 'Scroll', 'Map'], Baubles: ['Charm', 'Brooch', 'Curio'], Restraint: ['Chains', 'Cage', 'Collar'],
+  Equipment: ['Cuirass', 'Blade', 'Cloak', 'Shield'], Provision: ['Feast', 'Elixir', 'Salve', 'Stew'],
+};
+/** A forged relic's fallback name (D-0427): its Style (else Element, else a plain adjective) and a noun of its Type. */
+export function relicName(s: GameState, id: string, type: string, lead: string | null): string {
+  return `${lead ?? hashPick(`${s.seed}:${id}:a`, RELIC_ADJ)} ${hashPick(`${s.seed}:${id}:n`, RELIC_NOUN[type] ?? [type])}`;
 }
 
-const KIT_ADJ = ['Worn', 'Patched', 'Sturdy', 'Fine', 'Masterwork', 'Storied'];
-const KIT_NOUN = ['Mercenary Outfit', 'Traveler\'s Gear', 'Scout Kit', 'Field Harness', 'Guard Uniform', 'Hunter\'s Garb'];
-/** A material's (kit's) fallback name: the whole outfit, its adjective from the star (D-0304). */
-export function gearName(s: GameState, id: string, star: number): string {
-  return `${KIT_ADJ[Math.min(KIT_ADJ.length - 1, Math.floor(star) - 1)]} ${hashPick(`${s.seed}:${id}:k`, KIT_NOUN)}`;
+const MATERIAL_NOUN = ['ironbark slab', 'bone lot', 'silk bolt', 'clay crate', 'glass shards', 'salvage hoard', 'reed bundle', 'ore chunk'];
+/** A Material's fallback name (D-0427, E-0103 mock): its lead found quality's value and a stuff noun ("Tribal ironbark slab"). */
+export function materialName(s: GameState, id: string, lead: string): string {
+  return `${lead} ${hashPick(`${s.seed}:${id}:k`, MATERIAL_NOUN)}`;
 }
+/** The found quality a Material's fallback name leads with: its first Element or Style, else its first quality. */
+export const materialLead = (qs: readonly { group: string; value: string }[]): string => (qs.find(q => q.group !== 'Attribute') ?? qs[0])?.value ?? '';

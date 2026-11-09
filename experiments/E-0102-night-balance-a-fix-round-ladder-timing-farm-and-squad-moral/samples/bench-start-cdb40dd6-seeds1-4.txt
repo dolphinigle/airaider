@@ -1,0 +1,62 @@
+bench: 4 seeds (1–4) × 120 weeks · profile spread (warRoom 0.75, office 0.75, hall 0.75)
+seed 1: 120 wk in 345.6s · no-progress 1 (1%), longest stall 1 · big drought 1
+  gap<4wk 99% in wk 1-120 (99% all) · walls (of 119 blocked wk) Prestige 9% gold 30% goods 61% (of it bought at the stall 54%)
+  waits on: Mess Hall: Tier 4 (gold+goods) 7wk · Tavern: Tier 4 (gold+goods) 5wk · Mess Hall: Tier 3 (gold+goods) 4wk
+  Morale-walled 7% of mercs (fighters 9%), longest 16 wk · piles: gold 1 wk, stock 1 wk · deaths 0
+  big events per 30 wk: 192 219 169 170 · end: 20 mercs, 16 captives, top Lv 17, Prestige 1882/1819, gold 4393
+  gold in a week by avenue: quest 1350 (87%) · requests 21.5 (1%) · craft 107.8 (7%) · other 71.2 (5%) = 1550.5 gold; home production 447.9 gold-equivalent in goods
+seed 2: 120 wk in 159.7s · no-progress 1 (1%), longest stall 1 · big drought 1
+  gap<4wk 86% in wk 1-120 (86% all) · walls (of 119 blocked wk) Prestige 8% gold 45% goods 47% (of it bought at the stall 42%)
+  waits on: Dormitory: Tier 4 (gold+goods) 12wk · Captive Quarters: Tier 4 (gold) 10wk · Dormitory: Tier 3 (gold+goods) 5wk
+  Morale-walled 10% of mercs (fighters 11%), longest 12 wk · piles: gold 0 wk, stock 3 wk · deaths 0
+  big events per 30 wk: 111 204 161 109 · end: 20 mercs, 12 captives, top Lv 14, Prestige 1332/1077, gold 464
+  gold in a week by avenue: quest 402.7 (71%) · requests 9.8 (2%) · craft 103 (18%) · other 49.1 (9%) = 564.6 gold; home production 182.3 gold-equivalent in goods
+seed 3: 120 wk in 245.2s · no-progress 0 (0%), longest stall 0 · big drought 1
+  gap<4wk 95% in wk 1-120 (95% all) · walls (of 120 blocked wk) Prestige 6% gold 36% goods 58% (of it bought at the stall 50%)
+  waits on: Mess Hall: Tier 4 (gold+goods) 9wk · Dormitory: Tier 4 (gold+goods) 6wk · research Museum (Prestige) 3wk
+  Morale-walled 7% of mercs (fighters 9%), longest 14 wk · piles: gold 1 wk, stock 1 wk · deaths 5
+  big events per 30 wk: 153 226 166 140 · end: 20 mercs, 15 captives, top Lv 15, Prestige 1620/1412, gold 2132
+  gold in a week by avenue: quest 807.2 (83%) · requests 4.5 (0%) · craft 104.2 (11%) · other 56.9 (6%) = 972.7 gold; home production 374.8 gold-equivalent in goods
+seed 4: 120 wk in 109s · no-progress 0 (0%), longest stall 0 · big drought 1
+  gap<4wk 85% in wk 1-120 (85% all) · walls (of 117 blocked wk) Prestige 13% gold 56% goods 32% (of it bought at the stall 29%)
+  waits on: Dormitory: Room (gold) 9wk · Dormitory: Tier 4 (gold+goods) 5wk · Mess Hall: Tier 4 (gold) 5wk
+  Morale-walled 12% of mercs (fighters 12%), longest 14 wk · piles: gold 0 wk, stock 3 wk · deaths 1
+  big events per 30 wk: 74 168 173 123 · end: 17 mercs, 12 captives, top Lv 13, Prestige 1182/987, gold 1720
+  gold in a week by avenue: quest 388.7 (79%) · requests 10.1 (2%) · craft 54.7 (11%) · other 40.8 (8%) = 494.2 gold; home production 142.9 gold-equivalent in goods
+
+Medians over seeds (gap: weeks to the auto-player's next wanted purchase):
+ wk mercs capt topLv meanLv star Morale MoLv walled xpShort PrHeld PrUse gold goldIn wages stockWP usedWP bldg upgr resch relics gear gap
+  1     3    0     1      1    2     -2    1      1       0     26     0   32      3     6       5      0    4    0     4      0    0  99
+  5     5    0     2    1.2  2.1   -1.7  1.2      5       0     71    28   39     44    12       8      0    7    2     8      0    0 0.1
+ 10     8    0     2    1.3  1.8   -0.3  1.3      2       0    109    66   72     62    16    22.3    0.9   13    4    14      0    0 0.3
+ 20    10    2     3    2.8  1.9    3.6  5.5      0       5    164   155  196    187    30    53.3    1.3   19   13    19      0    0 0.9
+ 30    12    4     5    3.6    2    5.2  8.3      0       7    277   215  184    124    47    88.5    6.5   23   28    23      0    0 0.1
+ 45    14    6     9    5.4  1.9   21.3   11      0      11    394   340 1062   1106    77     147   13.6   24   70    24      5    1 0.5
+ 60    16    9    11    6.9    2   28.3   12      0      13    722   591  971    600   115   355.1   16.8   31  106    32      8    3 0.1
+ 90    17   11    14    8.8    2   46.8   14      0      13   1236   895 1991   1836   159   482.4   39.4   34  181    35     13  5.5 0.2
+120    20   12    14     10    2   52.2   14      1      14   1332  1077 1720    862   215   578.4     72   38  203    38     16  6.5   0
+
+Quests:
+easy    124 taken · win 98% · retreat 0 · wipe 3 · failed check 0
+medium  100 taken · win 92% · retreat 1 · wipe 5 · failed check 2
+hard    249 taken · win 96% · retreat 2 · wipe 6 · failed check 3
+board odds wk 1-10: easy 95.7% mean (>=90% 98%, 60-90 3%, 30-60 0%, <30 0%; downs 0) · medium 77.4% mean (>=90% 63%, 60-90 18%, 30-60 5%, <30 15%; downs 0.2) · hard 35.2% mean (>=90% 20%, 60-90 13%, 30-60 8%, <30 60%; downs 0.8)
+board odds wk 11-25: easy 94.5% mean (>=90% 98%, 60-90 0%, 30-60 0%, <30 2%; downs 0.1) · medium 79.2% mean (>=90% 65%, 60-90 18%, 30-60 8%, <30 8%; downs 0.7) · hard 55.9% mean (>=90% 38%, 60-90 12%, 30-60 17%, <30 33%; downs 1.3)
+board odds wk 26-40: easy 89.7% mean (>=90% 87%, 60-90 7%, 30-60 3%, <30 3%; downs 0.2) · medium 61.4% mean (>=90% 53%, 60-90 5%, 30-60 7%, <30 35%; downs 1.1) · hard 53.3% mean (>=90% 45%, 60-90 7%, 30-60 7%, <30 42%; downs 1.3)
+board odds wk 41-80: easy 94.8% mean (>=90% 98%, 60-90 1%, 30-60 1%, <30 1%; downs 0.1) · medium 68.6% mean (>=90% 56%, 60-90 14%, 30-60 4%, <30 26%; downs 1.4) · hard 57.4% mean (>=90% 49%, 60-90 9%, 30-60 3%, <30 39%; downs 1.8)
+board odds wk 81+: easy 91.4% mean (>=90% 92%, 60-90 2%, 30-60 3%, <30 3%; downs 0.3) · medium 61.7% mean (>=90% 51%, 60-90 8%, 30-60 12%, <30 29%; downs 1.7) · hard 52.1% mean (>=90% 47%, 60-90 3%, 30-60 6%, <30 44%; downs 2)
+no quest 7 of 480 weeks (1%)
+checks 817: passed 44%, mean odds 46% · odds <20% 11%, 20-50% 44%, 50%+ 44%
+Contracts Office: built on 4 of 4 seeds · weeks with a deal 43 · supply 38, loan 5, relic 2 taken · 5498 gold (11.5 a week over all weeks)
+Artisans' Hall: built on 4 of 4 seeds · crafts delivered 379 · 44359 gold (92.4 a week over all weeks)
+
+Gold in a week by avenue (mean over seeds; home production is goods made, valued at the WP peg):
+weeks    quest requests    craft    other   total   home(goods as gold)
+1-30        161.4      3.9       14     52.5   231.7       35.5
+31-60       705.5      7.4     78.6     74.8   866.3        161
+61-90        1032     15.6    129.4     52.4  1229.4      405.4
+91-120     1049.6     18.9    147.7     38.5  1254.7        546
+
+Pass lines (balance.md §2): no 3 no-progress weeks in a row: yes · under 1 in 10 without progress: yes · no big drought over 8: yes · gap<4 in 80% of wk 1-120: yes · fighters walled under half the game: yes
+  · no currency the wall over 60%: NO (top share by seed 61% 47% 58% 56%) · Morale-walled 10–40%: NO (9%) · no pile over 10 wk: yes (1 3 1 3) · growth to the end: yes
+speed: 179.1 s per 100 weeks (39695 steps)

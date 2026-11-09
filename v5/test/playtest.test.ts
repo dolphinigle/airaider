@@ -9,11 +9,11 @@ import { line } from '../src/engine/text/ai';
 import type { FightInput, FightMerc, Foe, GameEvent, GameState } from '../src/engine/types';
 
 describe('E-0039 playtest r2 fixes', () => {
-  it('a fallback name skips a name already held in the fort, among captives or met Strangers', () => {
+  it('a fallback name skips a name already held in the fort, among thralls or met Strangers', () => {
     const s = newGame({ seed: 102 });
     const first = fallbackName(s, 'mX');
     expect(fallbackName(s, 'mX')).toBe(first); // stable while free
-    for (const list of [s.roster.mercs, s.roster.captives, s.roster.met]) {
+    for (const list of [s.roster.mercs, s.roster.thralls, s.roster.met]) {
       const holder = { ...s.roster.mercs[0]!, name: first };
       list.push(holder);
       expect(fallbackName(s, 'mX')).not.toBe(first);
@@ -45,6 +45,7 @@ describe('E-0039 playtest r2 fixes', () => {
     const ev: GameEvent[] = [];
     applyBaseCommand(s, { t: 'build', building: 'Library' }, ev);
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
+    s.base.prestige.held = 40; // D-0363: a standing base holds no Prestige
     s.screen = { name: 'research' };
     const rs = choices(s).filter(c => c.cmd.t === 'research' && c.id !== 'rsrelic');
     expect(rs.length).toBeGreaterThan(0);
@@ -133,8 +134,10 @@ describe('E-0039 playtest r4 fixes', () => {
       const ev: GameEvent[] = []; applyBaseCommand(s, cmd, ev);
       expect(ev.filter(e => e.t === 'error')).toEqual([]);
     }
-    const mk = (id: string) => ({ id, name: `Relic ${id}`, type: 'Decor', subtype: 'Statue', star: 1, level: 1, craftsmanship: 1, qualities: [], slot: null, text: '' });
-    s.roster.relics.push(mk('r501') as never, mk('r502') as never);
+    // each relic of the Type its room asks (D-0427: rooms' asks are dealt with their merc)
+    const ask = (i: number) => s.roster.mercs.find(m => m.id === s.base.buildings.Dormitory!.rooms[i]!.occupant)!.roomAsk[0]!;
+    const mk = (id: string, i: number) => ({ id, name: `Relic ${id}`, type: ask(i), star: 1, level: 1, craftsmanship: 1, qualities: [], traits: [], slot: null, text: '' });
+    s.roster.relics.push(mk('r501', 0) as never, mk('r502', 1) as never);
     s = step(s, { t: 'open', screen: 'dorm' }).state;
     const ids = choices(s).filter(c => c.cmd.t === 'placeRelic').map(c => c.id);
     expect(ids).toContain('rel501r1'); expect(ids).toContain('rel502r2');
@@ -160,7 +163,7 @@ describe('E-0039 playtest r4 fixes', () => {
     const { newTicket } = await import('../src/engine/roster');
     let s = planBase(4);
     s = step(s, { t: 'open', screen: 'unknowns' }).state;
-    for (const k of ['relic', 'relic', 'recruit', 'recruit'] as const) s.roster.tickets.push(newTicket(s, k, 1, 1, 'quest'));
+    for (const k of ['material', 'material', 'recruit', 'recruit'] as const) s.roster.tickets.push(newTicket(s, k, 1, 1, 'quest'));
     const before = new Map(choices(s).map(c => [c.id, JSON.stringify(c.cmd)]));
     s = step(s, { t: 'reveal', ticket: s.roster.tickets[0]!.id }).state; // the first goes: the rest keep their ids
     for (const c of choices(s)) if (before.has(c.id) && c.cmd.t === 'reveal') expect(JSON.stringify(c.cmd)).toBe(before.get(c.id));
@@ -180,7 +183,7 @@ describe('E-0039 playtest r5 fixes', () => {
   it('a Stranger summary shows the attributes (D-0325: they scale every skill), so keep / hire is an informed choice', async () => {
     const { unitSummary } = await import('../src/engine');
     const m = newGame({ seed: 5 }).roster.mercs[0]!;
-    expect(unitSummary(m)).toMatch(/STR \d+ DEX \d+ INT \d+ CHA \d+ CON \d+$/);
+    expect(unitSummary(m)).toMatch(/STR \d+\.\d DEX \d+\.\d INT \d+\.\d CHA \d+\.\d CON \d+\.\d$/); // D-0457: one decimal
   });
 
   it('the board names the next squad size and how far the roster is from it; nothing once squad 3 is reached', async () => {
@@ -216,8 +219,13 @@ describe('E-0039 playtest r5 fixes', () => {
 
   it('the heal after a won fight is whole HP (the run line read 235.75 HP)', () => {
     const doId = (st: GameState, id: string): GameState => step(st, choices(st).find(c => c.id === id)!.cmd).state;
-    let s = doId(doId(doId(doId(newGame({ seed: 7 }), 'q1'), 'fill'), 'ok'), 'end');
-    for (let i = 0; i < 6 && s.quest.run && !s.quest.run.result; i++) s = doId(s, 'go');
+    // BT-003 (E-0101): the founder alone meets stronger foes, so look for a seed whose first quest wins a fight
+    let s = newGame({ seed: 1 });
+    for (let seed = 1; seed <= 16; seed++) {
+      s = doId(doId(doId(doId(newGame({ seed }), 'q1'), 'fill'), 'ok'), 'end');
+      for (let i = 0; i < 6 && s.quest.run && !s.quest.run.result; i++) s = doId(s, 'go');
+      if (s.quest.run!.fightsWon > 0) break;
+    }
     expect(s.quest.run!.fightsWon).toBeGreaterThan(0);
     for (const hp of Object.values(s.quest.run!.hp)) expect(Number.isInteger(hp)).toBe(true);
   });
@@ -343,7 +351,7 @@ describe('E-0042 playtest round 7 fixes', () => {
       work: [{ unit: m.id, building: 'Smithy', job: 'Smith', wp: 1, made: {} }, { unit: m.id, building: 'Training Ground', job: 'Trainer', wp: 1, made: {} }] };
     const out = renderScreen(s, []);
     expect(out).toMatch(/Smith @ Smithy\): 1 WP → made nothing/);
-    expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → trains the Trainees/);
+    expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → teaches its students/);
     expect(out).not.toMatch(/its effect/);
   });
 });
@@ -366,16 +374,16 @@ describe('E-0043 playtest round 8 fixes', () => {
 });
 
 describe('E-0043 playtest round 9 fixes', () => {
-  it('the report says a Trainee is training, never the Trainer\'s "trains the Trainees" (the GUI already said "training")', async () => {
+  it('the report says a Student learns a skill, never the Trainer\'s "teaches its students" (D-0405)', async () => {
     const { renderScreen } = await import('../src/cli/screen');
     const s = newGame({ seed: 109 }), [a, b] = s.roster.mercs;
     s.phase = 'report'; s.screen = { name: 'report' };
     s.report = { week: 1, quest: null, bubbles: [], made: {}, used: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
-      work: [{ unit: a!.id, building: 'Training Ground', job: 'Trainer', wp: 1, made: {} }, { unit: b!.id, building: 'Training Ground', job: 'Trainee', wp: 1, made: {}, note: 'trainee' }] };
+      work: [{ unit: a!.id, building: 'Training Ground', job: 'Trainer', wp: 1, made: {} }, { unit: b!.id, building: 'Training Ground', job: 'Student', wp: 1, made: {}, note: 'lesson', skill: 'Cooking' }] };
     const out = renderScreen(s, []);
-    expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → trains the Trainees/);
-    expect(out).toMatch(/Trainee @ Training Ground\): 1 WP → training/);
-    expect(out.match(/trains the Trainees/g)).toHaveLength(1);
+    expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → teaches its students/);
+    expect(out).toMatch(/Student @ Training Ground\): 1 WP → learns Cooking/);
+    expect(out.match(/teaches its students/g)).toHaveLength(1);
   });
 
   it('Send names a need left unserved again without "Morale about −0" (its score was already 0 last week)', async () => {

@@ -7,9 +7,10 @@
 
 import { useEffect, useRef, useState } from 'react';
 import type { Foe, GameEvent, GameState, Merc } from '../../engine/types';
-import { checkPreview, choices, maxHp, nextFight, restOfRun, starText, step } from '../../engine/index';
-import { PROPS, RANGED_SKILLS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
-import { Face, HpBar, Sprite } from '../ui';
+import { checkPreview, choices, maxHp, nextFight, oddsText, restOfRun, step } from '../../engine/index';
+import { KIND_ICON, PROPS, RANGED_SKILLS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
+import { TicketChips } from '../icons';
+import { Face, HpBar, Sprite, Stars } from '../ui';
 import { sfx } from '../sound';
 import type { ScreenProps } from './props';
 
@@ -43,7 +44,7 @@ function NextNode({ s }: { s: GameState }) {
     const f = nextFight(s);
     if (!f) return null;
     const e = f.estimate;
-    return <span title={f.foes.map(x => `${x.name}${x.boss ? ' (boss)' : ''} ${x.hp} HP, hits ${x.hit} every ${x.timer}s`).join(' · ')}> · next: {n.boss ? 'boss fight' : 'fight'}, {f.foes.length} foes · odds <b>{pct(e.win)}</b> ({e.note}) · about {e.seconds}s · costs about {e.hpLost} HP · the rest: {f.rest.note}</span>;
+    return <span title={f.foes.map(x => `${x.name}${x.boss ? ' (boss)' : ''} ${x.hp} HP, hits ${x.hit} every ${x.timer}s`).join(' · ')}> · next: {n.boss ? 'boss fight' : 'fight'}, {f.foes.length} foes · odds <b>{oddsText(e)}</b> ({e.note}) · about {e.seconds}s · costs about {e.hpLost} HP · the rest: {f.rest.note}</span>;
   }
   const before = run.quest.nodes.slice(0, run.at).filter(x => x.kind === 'check').length;
   const c = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)))[before];
@@ -239,12 +240,12 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   if (!run) return <section className="screen"><p>No quest is running.</p><button type="button" className="btn" onClick={() => hold(false)}>Continue</button></section>;
   const q = run.quest, retreat = byId(cs, 'retreat');
   const setSpeed = (n: 1 | 2 | 4): void => setPrefs(p => ({ ...p, speed: n }));
-  const banked = [`🪙 ${run.banked.gold}`, ...Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`), ...run.banked.tickets.map(t => t.text)];
+  const banked = [`🪙 ${run.banked.gold}`, ...Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`)]; // D-0467: each ticket's leans beside it as chips (X2 review: icons, not the text UI's words)
   const mercsShown = actors.filter(a => a.side === 'merc');
   return (
     <section className="screen run">
       <div className="shead">
-        <div className="row"><h2>{q.title}</h2><span className="crumb">{cap(q.difficulty)} · Lv {q.level} {starText(q.star)} · {q.family}{q.weak ? ` · weak ${q.weak}, resists ${q.resist}` : ''}</span></div>
+        <div className="row"><h2>{q.title}</h2><span className="crumb">{cap(q.difficulty)} · Lv {q.level} <Stars n={q.star} size="xs" /> · {q.family}{q.weak ? ` · weak ${q.weak}, resists ${q.resist}` : ''}</span></div>
         <div className="prog" aria-label="The quest's line">
           {q.nodes.map((n, i) => <span key={i} className={i < (ended ? run.at : nodeNow) ? 'done' : !ended && i === nodeNow ? 'now' : ''}>{n.kind === 'fight' ? (n.boss ? '☠ Boss' : '⚔ Fight') : `${SKILL_ICON[n.skill] ?? ''} ${n.skill}`}{n.drop ? ' 🎁' : ''}</span>)}
         </div>
@@ -270,7 +271,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
         {pops.filter(p => p.id === 'stage').map(p => <span key={p.key} className={`dmg center ${p.cls}`}>{p.text}</span>)}
       </div>
       <div className="row spread">
-        <span className="note">Banked: {banked.join(' · ')}{!ended && <NextNode s={view} />}</span>
+        <span className="note">Banked: {banked.join(' · ')}{run.banked.tickets.map(t => <span key={t.id}> · <TicketChips t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} /></span>)}{!ended && <NextNode s={view} />}</span>
         <div className="row">
           <span className="seg" aria-label="Speed">{([1, 2, 4] as const).map(n => <button key={n} type="button" aria-pressed={prefs.speed === n} onClick={() => setSpeed(n)}>{n}×</button>)}</span>
           <button type="button" className="btn small" disabled={ended} onClick={() => { ctl.current.skip = true; }}>Skip ▸▸</button>

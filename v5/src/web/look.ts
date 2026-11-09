@@ -3,15 +3,11 @@
 // engine's state, choices() or its read helpers.
 
 import type { Choice, Command, GameState, Merc } from '../engine/types';
-import { artKey } from '../engine/index';
+import { BATTLE_GLYPH, SKILL_GLYPH, artKey } from '../engine/index';
 import UNIT_ART from './unit-art.json';
 
-export const SKILL_ICON: Record<string, string> = {
-  'Two-handed': '🪓', Polearm: '🔱', 'Weapon and Shield': '🛡️', 'Dual Wield': '⚔️', 'Single Weapon': '🗡️', Unarmed: '👊', Shooting: '🏹', Throwing: '🎯',
-  'Fire Magic': '🔥', 'Frost Magic': '❄️', 'Lightning Magic': '⚡', 'Holy Magic': '✨', 'Dark Magic': '🌑', 'Animal Companion': '🐺', Berserk: '💢',
-  Nature: '🌿', Athletics: '🏃', Mining: '⛏️', Cooking: '🍳', Crafting: '🔨', Tailoring: '🧵', Survival: '🧭', Performance: '🎻', Negotiation: '🤝',
-  Leadership: '📯', Intimidation: '😠', Lore: '📜', Smithing: '⚒️', Roguery: '🗝️', 'Animal Handling': '🐾', Doctor: '⚕️', Alchemy: '⚗️',
-};
+/** X2: the skills' glyphs from the engine's one icon registry (data/icons.ts). */
+export const SKILL_ICON: Record<string, string> = { ...SKILL_GLYPH, ...BATTLE_GLYPH };
 export const TYPE_ICON: Record<string, string> = { Physical: '🗡️', Fire: '🔥', Frost: '❄️', Lightning: '⚡', Chaos: '🌀' };
 export const FAMILY_ICON: Record<string, string> = { Humanoid: '🧑', Beast: '🐗', Undead: '💀', Construct: '⚙️', Eldritch: '👁️', Unknown: '❓' };
 export const MOD_ICON: Record<string, string> = { Swarm: '🐜', 'Single target': '🎯', Evasive: '💨', Thorns: '🌵', Regenerating: '💚', Boss: '👑' };
@@ -33,7 +29,7 @@ export const buildingImg = (name: string, tier: number): string => `img/building
 // ------------------------------------------------------------ unit art (D-0327: a fixed set, cut by scripts/cut-unit-sheets.py)
 
 export type Pose = 'idle' | 'walk' | 'attack' | 'hurt' | 'celebrate' | 'work';
-/** A merc's or captive's sheet: the engine's artKey (race, gender, top skill); null keeps the silhouette and initials. */
+/** A merc's or thrall's sheet: the engine's artKey (race, gender, top skill); null keeps the silhouette and initials. */
 export const mercImg = (m: Pick<Merc, 'skills' | 'traits'> | undefined, pose: Pose | 'face' | 'splash'): string | null => {
   const k = m ? artKey(m) : null;
   return k ? `img/units/${k}-${pose}.webp` : null;
@@ -83,5 +79,5 @@ export function findChoice(cs: Choice[], t: Command['t'], match: (cmd: Record<st
 }
 export const byId = (cs: Choice[], id: string): Choice | undefined => cs.find(c => c.id === id);
 
-export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.captives];
-export const unitById = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.captives, ...s.roster.met].find(m => m.id === id);
+export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
+export const unitById = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].find(m => m.id === id);

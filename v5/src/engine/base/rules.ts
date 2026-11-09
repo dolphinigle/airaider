@@ -3,9 +3,9 @@
 // Design: base.md ("Work points and output", "Jobs and worker slots", "Relic slots"), prestige.md ("Spending, shortfall and Disable").
 
 import { P, workW } from '../params';
-import { COMMON_SKILLS, JOBS, type JobDef } from '../data';
+import { COMMON_SKILLS, JOBS, type JobDef, type RelicType } from '../data';
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want } from '../types';
-import { effLevel, hasTrait } from '../roster';
+import { effLevel, equipEffect, hasTrait, maxHp, slotScore } from '../roster';
 import { allUnits } from '../util';
 import { baseSlots, copyTier, goodValue, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
 
@@ -112,8 +112,12 @@ export const activeSlots = (act: Record<string, number>, job: number, building: 
 /** The one relic-slot upgrade, bought and enabled, opens every building's slot (base.md Open details). */
 export const relicSlotsOpen = (s: GameState): boolean =>
   s.base.relicSlots && s.base.prestige.entries.some(e => e.node === RELIC_NODE && !e.disabled);
-/** Is this slot open? Buildings: the global node (housing has its slots in its rooms); rooms/cells: the housing relic node. */
+/**
+ * Is this slot open? Buildings: the global node (housing has its slots in its rooms); rooms/cells: the housing relic node; a merc's
+ * equipped slot: always, for every merc on the roster (D-0431: it comes with the merc's Dormitory room, no upgrade; base.md checklist 15).
+ */
 export function slotOpen(s: GameState, slot: RelicSlotRef): boolean {
+  if (slot.kind === 'equip') return s.roster.mercs.some(m => m.id === slot.unit);
   if (slot.kind === 'building') return !!s.base.buildings[slot.building] && !isHousing(slot.building) && relicSlotsOpen(s);
   const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters'];
   return !!h && slot.index < h.rooms.length && (activeNodes(s, h).relic ?? 0) > 0;
@@ -122,29 +126,71 @@ export const sameSlot = (a: RelicSlotRef, b: RelicSlotRef): boolean => JSON.stri
 /** The relic in a slot, if any (Relic.slot is the one source of truth, types/base.ts). */
 export const relicIn = (s: GameState, slot: RelicSlotRef): Relic | undefined => s.roster.relics.find(r => r.slot && sameSlot(r.slot, slot));
 
-/** The wants of a slot: a building's own, a room's or cell's from its occupant (D-0299). */
+/** The wants of a slot: a building's own, a room's or cell's from its occupant (D-0299); an equipped slot wants nothing (its effect is its qualities, D-0431). */
 export function slotWants(s: GameState, slot: RelicSlotRef): Want[] {
+  if (slot.kind === 'equip') return [];
   if (slot.kind === 'building') return s.base.buildings[slot.building]?.relicWants ?? [];
   const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters'];
   const occ = h?.rooms[slot.index]?.occupant;
   return (occ && allUnits(s).find(u => u.id === occ)?.wants) || [];
 }
-/** mercs.md: score = Craftsmanship stars + every wanted quality's stars + the Type and subtype matches (P.roster.relicMatch each). */
-export function slotScore(r: Relic, wants: Want[]): number {
-  let score = r.craftsmanship;
-  for (const w of wants) {
-    if (w.group === 'Type' && w.value === r.type) score += P.roster.relicMatch;
-    else if (w.group === 'Subtype' && w.value === r.subtype) score += P.roster.relicMatch;
-    else score += r.qualities.filter(q => q.group === w.group && q.value === w.value).reduce((a, q) => a + q.star, 0);
-  }
-  return score;
+/** The unit whose room or cell the slot is (null: an empty room, or a building); an equipped slot's merc. */
+export function slotUnit(s: GameState, slot: RelicSlotRef): Merc | undefined {
+  if (slot.kind === 'equip') return s.roster.mercs.find(m => m.id === slot.unit);
+  if (slot.kind === 'building') return undefined;
+  const occ = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters']?.rooms[slot.index]?.occupant;
+  return occ ? allUnits(s).find(u => u.id === occ) : undefined;
 }
+/**
+ * D-0427 (forge.md rule 10): the Type(s) a slot takes: a building's dealt ask, a room's or cell's from its occupant (an empty room
+ * asks nothing, so nothing can be placed there), an equipped slot's from its merc.
+ */
+export function slotAsk(s: GameState, slot: RelicSlotRef): RelicType[] {
+  if (slot.kind === 'building') return s.base.buildings[slot.building]?.relicAsk ?? [];
+  const u = slotUnit(s, slot);
+  return (slot.kind === 'equip' ? u?.equipAsk : u?.roomAsk) ?? [];
+}
+/** D-0427: a relic fits a slot only if its Type is one the slot asks for (mercs.md checklist 25). */
+export const fitsSlot = (s: GameState, relic: Relic, slot: RelicSlotRef): boolean => slotAsk(s, slot).includes(relic.type);
+/** "Decor or Tool" (or "nothing: nobody lives here"). */
+export function askText(s: GameState, slot: RelicSlotRef): string {
+  const a = slotAsk(s, slot);
+  return a.length ? a.join(' or ') : slot.kind === 'room' || slot.kind === 'cell' ? 'nothing (nobody lives here)' : 'nothing';
+}
+/** Why the loose relics that do not fit a slot do not ("Iron Gibbet is a Restraint; this slot takes Decor or Tool"), for both UIs. */
+export function unfitText(s: GameState, slot: RelicSlotRef): string {
+  const off = s.roster.relics.filter(r => !r.slot && !fitsSlot(s, r, slot));
+  if (!off.length) return '';
+  return `Does not fit (this slot takes ${askText(s, slot)}): ${off.map(r => `${r.name} (${r.type})`).join(', ')}`;
+}
+
+/**
+ * D-0431: keep each merc's `worn` (its equipped relic's effect, roster equipEffect) in step with Relic.slot: step() calls it after
+ * every command. A merc with nothing equipped has none; a thrall never has one. Its HP moves by
+ * the max HP's change (a CON quality), so a merc at max stays at max and none is left above it (D-0432).
+ */
+export function syncWorn(s: GameState): void {
+  const by = new Map<string, Relic>();
+  for (const r of s.roster.relics) if (r.slot?.kind === 'equip') by.set(r.slot.unit, r);
+  for (const m of [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met]) {
+    const r = m.thrall ? undefined : by.get(m.id), before = maxHp(m);
+    if (r) m.worn = equipEffect(r);
+    else if (m.worn) delete m.worn;
+    // D-0432: HP follows a CON change by the max's change (D-0305: max between quests stays max), never above the max nor below 1
+    const d = maxHp(m) - before;
+    if (d && m.hp) m.hp = Math.max(1, Math.min(maxHp(m), m.hp + d));
+  }
+}
+
+/** mercs.md: the slot score lives with the relic (roster's slotScore: Craftsmanship, wanted qualities, a Type match, trait points, D-0427). */
+export { slotScore };
 /**
  * D-0292: an entry's efficiency scales everything it unlocked, so a relic works at its slot's node: the global Relic slots
  * node for a building's slot, the housing's relic node for a room or cell (prestige.md "Spending, shortfall and Disable"); 0 closed.
  */
 export function slotEff(s: GameState, slot: RelicSlotRef): number {
   if (!slotOpen(s, slot)) return 0;
+  if (slot.kind === 'equip') return 1; // D-0431: no node opens it, so nothing dims it
   const housing = slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters';
   const e = s.base.prestige.entries.find(x => (slot.kind === 'building' ? x.node === RELIC_NODE : x.building === housing && x.node === 'relic'));
   return e ? e.eff : 1;
@@ -158,14 +204,14 @@ export const relicsInUse = (s: GameState): Relic[] => s.roster.relics.filter(r =
 export function buildingMods(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): number {
   if (isHousing(b.name)) return 0; // D-0300: housing has no effectiveness upgrades
   const relic = relicIn(s, { kind: 'building', building: b.name });
-  const rel = relic && relicSlotsOpen(s) ? Math.min(P.base.relicModCap, P.base.relicModPerPoint * slotScore(relic, b.relicWants)) * slotEff(s, relic.slot!) : 0;
+  const rel = relic && relicSlotsOpen(s) ? Math.min(P.base.relicModCap, P.base.relicModPerPoint * slotScore(relic, slotWants(s, relic.slot!))) * slotEff(s, relic.slot!) : 0;
   const ne = nodeEffs(s, b); // D-0292: each upgrade's mod at its own efficiency
   return (act.eff ? P.base.eff1Mod * (ne.eff ?? 1) : 0) + P.base.tierStepMod * (tierWeight(act, ne) - 1) + P.base.toggleMod * togglesRun + rel;
 }
 
 /**
  * D-0302: W = 1 + 0.35 × (skill − 1), at the Job's skill as D-0325 reads it (effective level × the attribute's 5% a point (D-0346),
- * after the Morale cap, gear decimals unrounded: roster `effLevel`), floor 1.
+ * after the Morale cap, unrounded: roster `effLevel`), floor 1.
  */
 export function workerW(m: Merc, j: JobDef): number {
   return j.skill ? workW(Math.max(1, effLevel(m, j.skill))) : 0;
@@ -178,13 +224,14 @@ export function workerMods(m: Merc, _j: JobDef, b: BuildingState): number {
 }
 
 /**
- * D-0298, D-0299, D-0305: can this unit take this Job? merc-only / captive-only, a specific or battle skill held (a common
+ * D-0298, D-0299, D-0305: can this unit take this Job? merc-only / thrall-only, a specific or battle skill held (a common
  * skill: anyone), the Patient Job takes injured mercs, a Trainee Job its kind.
  */
 export function canWork(m: Merc, j: JobDef): boolean {
-  if (j.who === 'merc' && m.captive) return false;
-  if (j.who === 'captive' && !m.captive) return false;
-  if (j.kind === 'patient') return !m.captive && m.injuries.length > 0;
+  if (m.captive) return false; // D-0428: a captive in the pens holds no Job (never idles a merc or fills a labor slot, E-0028)
+  if (j.who === 'merc' && m.thrall) return false;
+  if (j.who === 'thrall' && !m.thrall) return false;
+  if (j.kind === 'patient') return !m.thrall && m.injuries.length > 0;
   if (j.kind === 'trainee') return true;
   return !j.skill || (COMMON_SKILLS as readonly string[]).includes(j.skill) || !!m.skills[j.skill]; // D-0298: a common skill, anyone
 }

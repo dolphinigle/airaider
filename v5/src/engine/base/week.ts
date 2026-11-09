@@ -3,15 +3,21 @@
 // "Morale: the six needs", "Terror"), prestige.md ("Where Prestige comes from", "Spending, shortfall and Disable").
 
 import { P } from '../params';
-import { BUILDINGS, DREADS, GOODS, NEEDS } from '../data';
+import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
 import type { BuildingState, GameEvent, GameState, Merc, PrestigeDetail, WorkLine } from '../types';
 import { allUnits, round1 } from '../util';
-import { gearQuality } from '../roster';
+import { traitMorale, traitPrestige } from '../roster';
+import { drainMult, needFree, outputMult, surgeonMult } from '../events/read';
+import { loanedOut } from '../contracts/read';
+import { haltsGood } from '../calendar';
+import { RATION_GOOD } from '../stock';
 import {
   activeNodes, activeSlots, activeTier, applyEff, buildingMods, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
   slotWants, workerMods, workerW, nodeEffs, tierWeight,
 } from './rules';
-import { NEED_OF, WORK_ORDER, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NodeDef } from './tree';
+import { TRAINING, lessonLines, taughtStudents } from './training';
+import { claimRungs } from './ladder';
+import { NEED_OF, WORK_ORDER, boostFactor, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
 const EPS = 1e-9;
@@ -39,17 +45,22 @@ const outputToggles = (s: GameState, b: BuildingState, act: Record<string, numbe
  * Toggles run only if the stock covers their input (D-0308); production makes ticked goods lowest stock first (D-0300);
  * the Infirmary's Doctor heals Patients (D-0305). Sets base.flows (made) and base.output. `away`: the squad (slots idle, D-0320).
  */
-export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): WorkLine[] {
+export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): WorkLine[] {
+  const away = [...away0, ...loanedOut(s).filter(u => !away0.includes(u))]; // D-0405: the mercs on a Merc loan are away too (their Job slots idle)
   const gone = new Set(away), lines: WorkLine[] = [];
+  const taught = taughtStudents(s, away); // D-0405: a taught student's home Job idles this week
   s.base.flows = {};
   s.base.output = {};
+  s.base.made = {};
+  s.base.madeMore = {};
+  s.base.madePlain = {};
   for (const name of WORK_ORDER) {
     const b = s.base.buildings[name];
     if (!b) continue;
     const act = activeNodes(s, b), jobs = jobsOf(name);
     // present workers in the worker Job (the first `activeSlots` hold the usable slots)
     const wi = jobs.findIndex(j => j.kind === 'worker');
-    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id));
+    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id) && !taught.has(m.id));
     const powers = present.map(m => workerW(m, jobs[wi]!) * (1 + workerMods(m, jobs[wi]!, b)));
     const raw = powers.reduce((a, x) => a + x, 0);
     // toggles: input worth half the extra output they add (base.md Open details), only when staffed and the stock covers it
@@ -69,15 +80,21 @@ export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): Work
     const E = 1 + buildingMods(s, b, act, run);
     const out = jobs.length ? raw * E * b.eff : E * b.eff; // D-0300: a building without a Job outputs E alone
     s.base.output[name] = out;
-    const made = isProduction(name) && out > 0 ? produce(s, b, act, out) : {};
+    // D-0406: an Output event scales the goods a production building makes, never its work output (work output is exempt)
+    const { made, plain, more } = isProduction(name) && out > 0 ? produce(s, b, act, out * outputMult(s, name)) : { made: {}, plain: {}, more: {} };
+    if (Object.keys(made).length) s.base.made[name] = made; // D-0453: the boosts' payback reads last week's making per building
+    if (Object.keys(plain).length) s.base.madePlain[name] = plain; // ... and the units its WP made before the boosts
+    if (Object.keys(more).length) s.base.madeMore[name] = more; // ... capped where the target or inputs, not WP, bound it
     present.forEach((m, i) => {
       const share = raw > 0 ? powers[i]! / raw : 0;
       lines.push({ unit: m.id, building: name, job: jobs[wi]!.name, wp: out * share, made: Object.fromEntries(Object.entries(made).map(([g, n]) => [g, n * share])) });
     });
+    if (name === TRAINING) lines.push(...lessonLines(s, present, powers, out, away)); // D-0405: each taught student gets the trainer's share of the output
     jobs.forEach((j, k) => {
       if (j.kind === 'worker') return;
       const units = b.jobs[k]!.workers.slice(0, activeSlots(act, k, b.name)).filter(id => !gone.has(id));
-      if (j.kind === 'patient') for (const id of units) lines.push(heal(s, b, id, (out * P.roster.healPerDoctorWp) / units.length, E * b.eff, ev));
+      const surgeon = surgeonMult(s); // D-0406: Visiting Surgeon, the Infirmary heals ×2 this week
+      if (j.kind === 'patient') for (const id of units) lines.push(heal(s, b, id, (out * P.roster.healPerDoctorWp * surgeon) / units.length, E * b.eff * surgeon, ev));
       // mercs.md Open details: Trainee XP scales with the training building's output; each Trainee's line carries the full output
       if (j.kind === 'trainee') for (const id of units) lines.push({ unit: id, building: name, job: j.name, wp: out, made: {}, note: 'trainee' });
     });
@@ -89,12 +106,20 @@ export function runHomeWork(s: GameState, away: string[], ev: GameEvent[]): Work
  * D-0300, D-0302, D-0324: lowest stock first among the ticked, unlocked goods below their make-until target (a good with no
  * target always counts), again and again until the week's WP is spent; a unit costs its own work and consumes its recipe's
  * inputs; the last step is fractional and stops at the target; a good whose inputs are short is skipped; among recipes, the
- * first with inputs in stock is used (base.md Open details "Production picks").
+ * first with inputs in stock is used (base.md Open details "Production picks"). D-0453: the WP are handed out exactly as an
+ * unboosted building would (each good at its plain unit work), so every good's share stays; then each boosted good's units from
+ * those WP (`plain`) grow by its boostFactor, capped at its target's room and at the units its recipe's inputs left in stock cover
+ * (inputs per unit unchanged), so only that good's units at that building scale; the WP (E, events' outputMult) and the other
+ * goods are untouched. `more`: for each good made, the most extra units the building could have made of it with more output (the
+ * boosts' payback caps its gain there): 0 when its target or short inputs stopped it (or WP were left over), else its target's
+ * room and the units its inputs in stock cover; absent: unbounded.
  */
-function produce(s: GameState, b: BuildingState, act: Record<string, number>, wp: number): Record<string, number> {
+function produce(s: GameState, b: BuildingState, act: Record<string, number>, wp: number): { made: Record<string, number>; plain: Record<string, number>; more: Record<string, number> } {
   const unlocked = new Set(unlockedGoods(s, b, act)), targets = b.targets ?? {};
-  const goods = b.ticks.filter(g => unlocked.has(g)), made: Record<string, number> = {}, skip = new Set<string>();
+  // D-0426: in a halt week (winter) a halt building gathers none of its food goods; its WP go to its other ticked goods
+  const goods = b.ticks.filter(g => unlocked.has(g) && !haltsGood(s, b.name, g)), made: Record<string, number> = {}, skip = new Set<string>();
   const room = (g: string): number => (targets[g] == null ? Infinity : targets[g]! - (s.stock[g] ?? 0));
+  const used: Record<string, { recipe: string[]; units: number }[]> = {}; // each good's units by the recipe that made them
   for (let guard = 0; wp > EPS && guard < 10000; guard++) {
     const g = goods.filter(x => !skip.has(x) && room(x) > EPS).sort((x, y) => (s.stock[x] ?? 0) - (s.stock[y] ?? 0))[0];
     if (!g) break;
@@ -106,9 +131,30 @@ function produce(s: GameState, b: BuildingState, act: Record<string, number>, wp
     s.stock[g] = (s.stock[g] ?? 0) + step;
     flow(s, g, 'made', step);
     add(made, g, step);
+    const u = (used[g] ??= []), at = u.find(x => x.recipe.join() === recipe.join());
+    if (at) at.units += step; else u.push({ recipe, units: step });
     wp -= step * work;
   }
-  return made;
+  const plain = { ...made }; // D-0453: the units the WP made alone; each boost adds to its own good from here
+  for (const g of Object.keys(plain)) {
+    const f = boostFactor(b.boosts?.[g] ?? 0);
+    for (const { recipe, units } of f > 1 ? used[g]! : []) {
+      const extra = Math.max(0, Math.min(units * (f - 1), room(g), ...recipe.map(x => s.stock[x] ?? 0)));
+      if (extra <= EPS) continue;
+      for (const x of recipe) { s.stock[x] = (s.stock[x] ?? 0) - extra; flow(s, x, 'drawn', extra); }
+      s.stock[g] = (s.stock[g] ?? 0) + extra;
+      flow(s, g, 'made', extra);
+      add(made, g, extra);
+    }
+  }
+  const more: Record<string, number> = {};
+  for (const g of Object.keys(made)) {
+    if (wp > EPS || skip.has(g) || room(g) <= EPS) { more[g] = 0; continue; } // not bound by WP: a boost makes no more
+    const recipes = GOODS[g]?.sources.find(x => x.building === b.name)?.recipes ?? [];
+    const cap = Math.min(room(g), recipes.length ? Math.max(...recipes.map(r => Math.min(...r.map(x => s.stock[x] ?? 0)))) : Infinity);
+    if (cap < Infinity) more[g] = Math.max(0, cap);
+  }
+  return { made, plain, more };
 }
 
 /**
@@ -139,15 +185,21 @@ function heal(s: GameState, b: BuildingState, id: string, wp: number, mult: numb
 
 /** A Prestige building's unique-bonus stat (prestige.md table; the Salon and Zoo have none in v5, D-0300). */
 function bonusStat(s: GameState, name: string): number | null {
-  const worn = (m: Merc): number => { const g = m.gear.locker.find(x => x.id === m.gear.worn); return g ? gearQuality(g) : 0; };
   const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
+  // prestige.md (D-0427, D-0428, Claude's reading): the Colosseum reads the Craftsmanship of the relics in the thralls' cells, an
+  // empty cell 0; the Armory that of the mercs' equipped relics, an empty equipped slot 0 (D-0431)
+  const cellCraft = (m: Merc): number => {
+    const i = s.base.buildings['Captive Quarters']?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
+    const r = i >= 0 && slotOpen(s, { kind: 'cell', index: i }) ? relicIn(s, { kind: 'cell', index: i }) : undefined;
+    return r?.craftsmanship ?? 0;
+  };
   switch (name) {
     case 'Library': return prestigeInUse(s); // prestige.md Open details: "Prestige spent" is Prestige in use
-    case 'Colosseum': return avg(s.roster.captives.map(worn));
-    case 'Armory': return avg(s.roster.mercs.map(worn));
-    case 'Museum': { // average quality of relics in use; an empty open slot counts 0
+    case 'Colosseum': return avg(s.roster.thralls.map(cellCraft));
+    case 'Armory': return avg(s.roster.mercs.map(m => relicIn(s, { kind: 'equip', unit: m.id })?.craftsmanship ?? 0));
+    case 'Museum': { // average quality of relics in use; an empty open slot counts 0; the equipped slots are the Armory's (D-0431)
       const slots = openSlotCount(s);
-      return slots ? relicsInUse(s).reduce((a, r) => a + r.star, 0) / slots : 0;
+      return slots ? relicsInUse(s).filter(r => r.slot!.kind !== 'equip').reduce((a, r) => a + r.star, 0) / slots : 0;
     }
     case 'Garden': return Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * goodValue(g), 0);
     case 'Guild Hall': { // quests completed, this week's included (its history line is written after the recount)
@@ -172,11 +224,11 @@ function openSlotCount(s: GameState): number {
  * week). runHomeWork's formula without its side effects: a toggle counts if the stock covers it now.
  */
 export function projectedPrestigeOutput(s: GameState, away: string[]): Record<string, number> {
-  const gone = new Set(away), out: Record<string, number> = {};
+  const gone = new Set([...away, ...loanedOut(s)]), out: Record<string, number> = {}, taught = taughtStudents(s, [...gone]);
   for (const b of Object.values(s.base.buildings)) {
     if (!isPrestigeBuilding(b.name)) continue;
     const act = activeNodes(s, b), jobs = jobsOf(b.name), wi = jobs.findIndex(j => j.kind === 'worker');
-    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id));
+    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id) && !taught.has(m.id));
     const raw = present.reduce((a, m) => a + workerW(m, jobs[wi]!) * (1 + workerMods(m, jobs[wi]!, b)), 0);
     const ne = nodeEffs(s, b);
     const run = raw > 0 ? outputToggles(s, b, act).filter(t => t.consumes!.some(g => (s.stock[g] ?? 0) + EPS >= (P.base.toggleInputShare * raw * P.base.toggleMod * b.eff) / goodValue(g))).reduce((a, t) => a + (ne[t.id] ?? 1), 0) : 0;
@@ -191,17 +243,17 @@ export function prestigeContributions(s: GameState, output: Record<string, numbe
   const pr = P.prestige, bs = Object.values(s.base.buildings);
   const upgradeEntries = s.base.prestige.entries.filter(e => e.kind === 'upgrade' && !e.disabled); // D-0292, D-0308: each upgrade owned
   const src: Record<string, number> = {
-    buildings: bs.length * pr.perBuilding,
+    ...(pr.perBuilding ? { buildings: bs.length * pr.perBuilding } : {}), // D-0363: no blanket Prestige for a standing building (perBuilding 0); a tuning run may set it back
     upgrades: upgradeEntries.length * pr.perUpgrade,
-    relics: relicsInUse(s).reduce((a, r) => a + r.star * slotEff(s, r.slot!), 0) * pr.perRelicStar, // balance.md: a placed relic gives its star (× its slot node's efficiency, D-0292)
+    relics: relicsInUse(s).reduce((a, r) => a + (r.star * pr.perRelicStar + traitPrestige(r)) * slotEff(s, r.slot!), 0), // balance.md: a placed relic gives its star (× its slot node's efficiency, D-0292); Gleaming +1 (D-0427)
   };
   const details: Record<string, PrestigeDetail[]> = {
-    buildings: bs.map(b => ({ id: b.name, name: b.name, amount: pr.perBuilding })),
+    ...(pr.perBuilding ? { buildings: bs.map(b => ({ id: b.name, name: b.name, amount: pr.perBuilding })) } : {}),
     upgrades: upgradeEntries.map(e => ({ id: e.id, name: e.label, amount: pr.perUpgrade })),
     relics: relicsInUse(s).map(r => {
       const slot = r.slot!;
-      const where = slot.kind === 'building' ? slot.building : `${slot.kind === 'room' ? 'Dormitory room' : 'Captive cell'} ${slot.index + 1}`;
-      return { id: r.id, name: `${r.name} · ${where}`, amount: r.star * slotEff(s, slot) * pr.perRelicStar };
+      const where = slot.kind === 'building' ? slot.building : slot.kind === 'equip' ? `equipped by ${allUnits(s).find(u => u.id === slot.unit)?.name ?? 'a merc'}` : `${slot.kind === 'room' ? 'Dormitory room' : 'Captive Quarters cell'} ${slot.index + 1}`;
+      return { id: r.id, name: `${r.name} · ${where}`, amount: (r.star * pr.perRelicStar + traitPrestige(r)) * slotEff(s, slot) };
     }),
   };
   for (const b of bs) {
@@ -238,6 +290,7 @@ export function recountPrestige(s: GameState, ev: GameEvent[]): void {
   s.base.prestige.sources = Object.fromEntries(Object.entries(src).map(([k, v]) => [k, round1(v)]));
   const before = s.base.prestige.held;
   s.base.prestige.held = Math.floor(Object.values(src).reduce((a, b) => a + b, 0) + EPS);
+  claimRungs(s, ev); // D-0367: the Prestige ladder pays every rung held now reaches
   applyEff(s);
   const inUse = prestigeInUse(s);
   // name what dims, so a Morale or output drop has its cause on the report (E-0039 playtest r4)
@@ -269,46 +322,101 @@ export function needServing(s: GameState, need: string): boolean {
   if (!b || b.eff <= 0) return false;
   return jobsOf(name).length === 0 || (s.base.output[name] ?? 0) > 0;
 }
-/** The items a need's building serves now: tier-1 with Build, later ones bought, active and switched on (base.md). */
-export function servedItems(s: GameState, need: string): ReturnType<typeof needItems> {
+/** The items a need's building serves now: tier-1 with Build, later ones bought, active and switched on (base.md). `allOn`: D-0406's Need Met Free, every owned item counts whatever its toggle says. */
+export function servedItems(s: GameState, need: string, allOn = false): ReturnType<typeof needItems> {
   const name = Object.keys(NEED_OF).find(b => NEED_OF[b] === need)!;
   const b = s.base.buildings[name];
   if (!b) return [];
   const act = activeNodes(s, b);
-  return needItems(need).filter(i => !i.node || (act[i.node] && b.toggles[i.node] !== false));
+  return needItems(need).filter(i => !i.node || (act[i.node] && (allOn || b.toggles[i.node] !== false)));
 }
 /** The good a unit draws for an item: the first of its goods it has access to and that the stock holds, else the first it has
  *  access to (an empty one: the item stays in the basket and counts for nothing this week); null if it has access to none. */
 const itemGood = (s: GameState, u: Merc, goods: string[]): string | null => {
-  const ok = goods.filter(g => !(s.base.noAccess[u.id] ?? []).includes(g));
+  const ok = goods.filter(g => hasAccess(s, u.id, g));
   return ok.find(g => (s.stock[g] ?? 0) > EPS) ?? ok[0] ?? null;
 };
 
-interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number; eff: number }[]; q: number } // eff: the item's node efficiency (D-0292)
+const isBasic = (need: string): boolean => (BASIC_NEEDS as readonly string[]).includes(need);
+/** D-0450: a good a ration consumes: not a durable (Woodenware, Pottery, Glassware and tools are drawn at P.base.durableRate and never count toward fed). */
+export const isConsumed = (good: string): boolean => !P.base.durableGoods.includes(good);
+/**
+ * D-0450, D-0451 (Claude's reading): the items whose goods a need's access tab lists: its core building's served items once it
+ * is built; before that, a basic need's tier-1 item (data RATION_GOOD: vegetables, water, wood, linen, herbs), which its
+ * ration draws with no building; Entertainment none.
+ */
+export function rationItems(s: GameState, need: string): NeedItem[] {
+  if (s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]]) return servedItems(s, need);
+  return isBasic(need) ? needItems(need).filter(i => i.tier === 1) : [];
+}
+/**
+ * D-0450: why a merc's good cannot be switched off (null: it can): it is the last consumed good the merc has ticked among one of
+ * the five basic needs' tab goods (rationItems), or that need's ration good with every other tab good unticked. "Ticked" reads the
+ * raw untick list, as hasAccess's floor does, so the two agree: a good another need's floor keeps on does not free this one, and
+ * every untick listed changes what the merc draws (a good the floor keeps on is always locked). Entertainment may be fully off;
+ * thralls' dreads have no floor.
+ */
+export function accessLock(s: GameState, unit: string, good: string): string | null {
+  const m = s.roster.mercs.find(x => x.id === unit);
+  if (!m || !hasAccess(s, unit, good)) return null;
+  const off = s.base.noAccess[unit] ?? [];
+  for (const need of BASIC_NEEDS) {
+    const goods = rationGoods(s, need);
+    if ((goods.includes(good) || RATION_GOOD[need] === good) && !goods.some(g => g !== good && !off.includes(g))) return `${good} is ${m.name}'s last ${need} good: a basic need stays on (D-0450)`;
+  }
+  return null;
+}
+/** A basic need's consumed tab goods (rationItems less the durables). */
+const rationGoods = (s: GameState, need: string): string[] => [...new Set(rationItems(s, need).flatMap(i => i.goods))].filter(isConsumed);
+/**
+ * Does a unit have a good on? (its access tick, D-0300) D-0450's floor, held where the goods are drawn and shown, not only at the
+ * checkbox: a merc whose ticked goods of a basic need all left the tab (a building toggle, a Disable, a node gone dark) keeps
+ * that need's ration good on (RATION_GOOD, the tier-1 good, always served), whatever its old untick says.
+ */
+export function hasAccess(s: GameState, unit: string, good: string): boolean {
+  const off = s.base.noAccess[unit] ?? [];
+  if (!off.includes(good)) return true;
+  if (!s.roster.mercs.some(m => m.id === unit)) return false;
+  return BASIC_NEEDS.some(need => RATION_GOOD[need] === good && !rationGoods(s, need).some(g => !off.includes(g)));
+}
 
-/** Each unit's baskets this week (base.md "Split baskets", D-0302); every item's cover starts whole (consumeNeeds shares a short good out). */
+// ration: a basic need drawn with no Morale (its building not serving: D-0451); eff: the item's node efficiency (D-0292)
+interface Basket { unit: Merc; need: string; items: { tier: number; good: string | null; cover: number; eff: number }[]; q: number; free?: boolean; ration?: boolean }
+
+/**
+ * Each unit's baskets this week (base.md "Split baskets", D-0302); every item's cover starts whole (consumeNeeds shares a short
+ * good out). D-0451: a merc's basic need whose building is not serving still draws its ration, the tier-1 good whatever the
+ * access ticks (the floor keeps it on, D-0450), and gives no Morale; Entertainment and the dreads only through their building.
+ */
 function baskets(s: GameState, serving: (s: GameState, need: string) => boolean = needServing): Basket[] {
   const out: Basket[] = [];
   for (const u of allUnits(s)) {
-    for (const need of u.captive ? DREADS : NEEDS) {
-      if (!serving(s, need)) continue;
+    for (const need of u.thrall ? DREADS : NEEDS) {
+      const nb = s.base.buildings[NEED_BUILDING[need]];
+      // D-0406 Need Met Free: the built need is met this week with every owned item ON and nothing drawn from the stock
+      const free = !u.thrall && needFree(s, need) && !!nb && nb.eff > 0;
+      const served = free || serving(s, need);
+      if (!served && (u.thrall || !isBasic(need))) continue;
       const items: Basket['items'] = [];
-      const ne = nodeEffs(s, s.base.buildings[Object.keys(NEED_OF).find(x => NEED_OF[x] === need)!]!);
-      for (const i of servedItems(s, need)) {
-        const eff = i.node ? (ne[i.node] ?? 1) : 1;
-        if (!i.goods.length) { items.push({ tier: i.tier, good: null, cover: 1, eff }); continue; } // a room or service (Common Room, Den)
-        const g = itemGood(s, u, i.goods);
-        if (g) items.push({ tier: i.tier, good: g, cover: 1, eff });
-      }
+      if (served) {
+        const ne = nodeEffs(s, nb!);
+        for (const i of servedItems(s, need, free)) {
+          const eff = i.node ? (ne[i.node] ?? 1) : 1;
+          if (!i.goods.length) { items.push({ tier: i.tier, good: null, cover: 1, eff }); continue; } // a room or service (Common Room, Den)
+          const g = free ? i.goods[0]! : itemGood(s, u, i.goods);
+          if (g) items.push({ tier: i.tier, good: g, cover: 1, eff });
+        }
+      } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, good: i.goods[0]!, cover: 1, eff: 1 });
       // D-0298: Fat eats +25% food, Skinny −25% (the Food basket only)
       const eats = need === 'Food' ? 1 + u.traits.reduce((a, t) => a + (P.roster.traitFood[t.name] ?? 0), 0) : 1;
-      out.push({ unit: u, need, items, q: P.morale.basketQ * (u.captive ? P.morale.dreadFactor : 1) * eats });
+      out.push({ unit: u, need, items, q: P.morale.basketQ * (u.thrall ? P.morale.dreadFactor : 1) * eats * drainMult(s, need), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
     }
   }
   return out;
 }
 /** Units of each good a basket asks for: Q split evenly across the goods items the unit gets; durables at 1/4 (balance.md). */
 function draws(b: Basket): Record<string, number> {
+  if (b.free) return {}; // D-0406: met free, nothing drawn
   const goods = b.items.filter(i => i.good), out: Record<string, number> = {};
   for (const i of goods) add(out, i.good!, (b.q / goods.length) * (P.base.durableGoods.includes(i.good!) ? P.base.durableRate : 1));
   return out;
@@ -328,7 +436,7 @@ function shareOut(s: GameState, bs: Basket[], have: (g: string) => number): { co
   for (const b of bs) for (const [g, n] of Object.entries(draws(b))) add(demand, g, n);
   const cover: Record<string, number> = {};
   for (const [g, n] of Object.entries(demand)) cover[g] = n > EPS ? Math.min(1, Math.max(0, have(g)) / n) : 1;
-  for (const b of bs) for (const i of b.items) if (i.good) i.cover = cover[i.good] ?? 1;
+  for (const b of bs) if (!b.free) for (const i of b.items) if (i.good) i.cover = cover[i.good] ?? 1;
   return { cover, demand };
 }
 
@@ -351,22 +459,41 @@ export function needsShort(s: GameState): { good: string; have: number; need: nu
   });
 }
 
+/** D-0426, D-0449: each merc's share of its Food and of its Drink basket consumed this week (consumeNeeds fills it; 1 fed). */
+export type FedShares = Record<LeaveNeed, Record<string, number>>;
+export const noFed = (): FedShares => ({ Food: {}, Drink: {} });
+
 /**
- * Step 4 (D-0300, D-0302): every unit's need (captive: dread) baskets draw from the one stock, only through each need's
- * staffed core building. A short good is shared out (shareOut). Records each unit's per-need score in unit.needs; returns
- * every good used this week (recipes, toggles, baskets).
+ * Step 4 (D-0300, D-0302, D-0451): every unit's need (thrall: dread) baskets draw from the one stock: a merc's five basic needs
+ * always (as a ration with no Morale while the building is not serving), Entertainment and the dreads only through their
+ * staffed core building. A short good is shared out (shareOut). Records each unit's per-need score in unit.needs for the needs
+ * served (a ration scores nothing, D-0449 item 3); fills `fed` (D-0426, D-0449); returns every good used this week (recipes,
+ * toggles, baskets).
  */
-export function consumeNeeds(s: GameState, ev: GameEvent[]): Record<string, number> {
+export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Record<string, number> {
   const bs = baskets(s), { cover } = shareOut(s, bs, g => s.stock[g] ?? 0);
   for (const [g, c] of Object.entries(cover)) if (c < 1 - EPS) ev.push({ t: 'shortage', good: g, text: `Not enough ${g} for everyone: each gets ${Math.round(c * 100)}% of their share this week.` });
   for (const u of allUnits(s)) u.needs = {};
+  if (fed) for (const need of LEAVE_NEEDS) { fed[need] = {}; for (const m of s.roster.mercs) fed[need][m.id] = 0; }
   for (const b of bs) {
     for (const [g, n] of Object.entries(draws(b))) { const x = n * (cover[g] ?? 1); s.stock[g] = Math.max(0, (s.stock[g] ?? 0) - x); flow(s, g, 'used', x); }
-    b.unit.needs[b.need] = needScore(s, b);
+    if (!b.ration) b.unit.needs[b.need] = needScore(s, b);
+    if (fed && !b.unit.thrall && (LEAVE_NEEDS as readonly string[]).includes(b.need)) fed[b.need as LeaveNeed][b.unit.id] = fedShare(b);
   }
   const used: Record<string, number> = {};
   for (const [g, f] of Object.entries(s.base.flows)) if (f.used > 0) used[g] = f.used;
   return used;
+}
+
+/**
+ * D-0426, D-0449 (mercs.md "Food and Drink leave"): the share of its Food (Drink) basket's consumed goods a merc got this week, 0
+ * to 1. Each item counts equally (its share of the basket never moves, base.md "Shortage"); a durable (Woodenware, Pottery,
+ * Glassware) is not eaten and not counted; a basket met free (D-0406 Feast Day) is whole; a basket with no consumed item is 0.
+ */
+function fedShare(b: Basket): number {
+  if (b.free) return 1;
+  const food = b.items.filter(i => i.good && isConsumed(i.good));
+  return food.length ? food.reduce((a, i) => a + i.cover, 0) / food.length : 0;
 }
 
 /**
@@ -395,30 +522,32 @@ export function moraleLevelFor(morale: number): number {
 
 /** A room's (cell's) relic adds slot score ÷ 3 to its occupant (balance.md; mercs.md "What the score does"). */
 function roomRelicMorale(s: GameState, u: Merc): number {
-  const h = s.base.buildings[u.captive ? 'Captive Quarters' : 'Dormitory'];
+  const h = s.base.buildings[u.thrall ? 'Captive Quarters' : 'Dormitory'];
   const i = h?.rooms.findIndex(r => r.occupant === u.id) ?? -1;
   if (i < 0) return 0;
-  const slot = { kind: u.captive ? 'cell' : 'room', index: i } as const;
+  const slot = { kind: u.thrall ? 'cell' : 'room', index: i } as const;
   const r = slotOpen(s, slot) ? relicIn(s, slot) : undefined;
-  return r ? slotScore(r, slotWants(s, slot)) * P.morale.roomRelicPerPoint * slotEff(s, slot) : 0; // D-0292: × its node's efficiency
+  // D-0292: × its node's efficiency; D-0427: Blessed adds its Morale in a merc's room
+  return r ? (slotScore(r, slotWants(s, slot)) * P.morale.roomRelicPerPoint + (slot.kind === 'room' ? traitMorale(r) : 0)) * slotEff(s, slot) : 0;
 }
 
 /**
- * Step 5 (D-0291, D-0299, D-0300): Morale (a captive's Terror) = the sum of its need (dread) scores + its room relic; mercs add
- * their traits (D-0298) and take the Food penalty at zero Food (D-0307: no other need has one). moraleLevel = the highest
+ * Step 5 (D-0291, D-0299, D-0300): Morale (a thrall's Terror) = the sum of its need (dread) scores + its room relic; mercs add
+ * their traits (D-0298) and take the Food penalty at zero Food Morale (D-0307: no other need has one), so a ration eaten before
+ * the Mess Hall serves still takes it (D-0456 item 2). moraleLevel = the highest
  * level that score supports (it caps every trained skill, D-0298).
  */
 export function setMorale(s: GameState, ev: GameEvent[]): void {
   for (const m of allUnits(s)) {
     let v = Object.values(m.needs).reduce((a, b) => a + b, 0) + roomRelicMorale(s, m);
-    if (!m.captive) {
+    if (!m.thrall) {
       v += m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0);
       if (!((m.needs.Food ?? 0) > 0)) v += P.morale.foodPenalty;
     }
     m.morale = Math.round(v * 100) / 100;
     const before = m.moraleLevel;
     m.moraleLevel = moraleLevelFor(m.morale);
-    ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: m.moraleLevel, text: `${m.name}: ${m.captive ? 'Terror' : 'Morale'} ${round1(m.morale)} (supports Lv ${m.moraleLevel}${m.moraleLevel !== before ? `, was ${before}` : ''}).` });
+    ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: m.moraleLevel, text: `${m.name}: ${m.thrall ? 'Terror' : 'Morale'} ${round1(m.morale)} (supports Lv ${m.moraleLevel}${m.moraleLevel !== before ? `, was ${before}` : ''}).` });
   }
 }
 

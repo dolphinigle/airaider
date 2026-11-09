@@ -1,0 +1,125 @@
+// GUI check, the Pens (D-0428): loads a save with the Captives' Yard's pens holding three captives, the Training Pit with a Trainer,
+// a free cell, the Contracts Office with a Captive buyer a captive fills, and a captive Stranger met (made with
+// `npx tsx test/gui/pens-save.ts <path>`). Drives the Pens screen (a lesson, a sale, an upgrade, a captive's card and back), the buyer
+// on the Contracts screen, the keep on Unknowns, the Yard's and the Pit's cards, then phone width; screenshots to --out (default test/screens/).
+//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/pens.mjs --save <path> [--out <dir>] [--url http://localhost:5199/]
+// The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
+import { chromium } from 'playwright';
+import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
+import { homedir } from 'node:os';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
+const URL = arg('--url', 'http://localhost:5199/'), SAVE = arg('--save'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
+mkdirSync(OUT, { recursive: true });
+const save = readFileSync(SAVE, 'utf8');
+const cache = join(homedir(), '.cache', 'ms-playwright');
+const shell = existsSync(cache) ? readdirSync(cache).filter(d => d.startsWith('chromium_headless_shell-')).sort().reverse()
+  .map(d => join(cache, d, 'chrome-headless-shell-linux64', 'chrome-headless-shell')).find(existsSync) : undefined;
+let browser;
+try { browser = await chromium.launch(); } catch { browser = await chromium.launch({ executablePath: process.env.PW_CHROME ?? shell }); }
+const ctx = await browser.newContext({ viewport: { width: 1366, height: 900 } });
+await ctx.route(u => new globalThis.URL(u).pathname.startsWith('/ai/'), r => r.abort()); // the AI proxy only (not src/ai/)
+await ctx.addInitScript(() => { try { localStorage.setItem('airaider.v5.ai', 'off'); } catch { /* */ } });
+const page = await ctx.newPage();
+const errors = [], fails = [];
+page.on('console', m => { if (m.type() === 'error' && !/ai\/|Failed to load resource/.test(m.text())) errors.push(m.text()); });
+page.on('pageerror', e => errors.push(String(e)));
+let n = 0;
+const shot = async name => { const f = join(OUT, `p${String(++n).padStart(2, '0')}-${name}.png`); await page.screenshot({ path: f, fullPage: true }); console.log(f); };
+const click = sel => page.locator(sel).first().click();
+const state = () => page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save') ?? '{}'));
+const check = (ok, what) => { if (!ok) { fails.push(what); console.log(`FAIL: ${what}`); } else console.log(`ok: ${what}`); };
+const toBase = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); };
+
+await page.goto(URL);
+await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
+await page.reload();
+await click('button:has-text("Continue")');
+await page.waitForSelector('.tile');
+await click('.door:has-text("Pens")');
+await page.waitForSelector('text=Captives are free stock');
+await shot('pens');
+let st = await state();
+const pens0 = st.roster.pens.length;
+check(pens0 === 3 && (await page.locator('.pcard').count()) === 3, 'three captive cards on the Pens screen');
+
+// a lesson: the first card's Pit select, its first skill
+const sel = page.locator('.pcard select.csel').first();
+await sel.selectOption({ index: 1 });
+await page.waitForSelector('text=Lesson:');
+st = await state();
+check(st.roster.pens.some(c => c.pitSkill), 'a Pit lesson set from the card');
+await shot('pens-lesson');
+
+// a sale: the first card's Sell (the weak 1-star captive)
+const gold0 = st.gold;
+await click('.pcard >> nth=0 >> button:has-text("Sell ·")');
+await page.waitForFunction(k => JSON.parse(localStorage.getItem('airaider.v5.save')).roster.pens.length === k, pens0 - 1);
+st = await state();
+check(st.gold > gold0 && st.roster.pens.length === pens0 - 1, 'a captive sold from the Pens');
+
+// an upgrade: the last card (the 3-star one is the buyer's; upgrade the other)
+const thralls0 = st.roster.thralls.length;
+const up = page.locator('.pcard button:has-text("Upgrade to a thrall")').first();
+check(await up.isEnabled(), 'the upgrade is listed (a free cell and the fee)');
+await up.click();
+await page.waitForFunction(k => JSON.parse(localStorage.getItem('airaider.v5.save')).roster.thralls.length === k, thralls0 + 1);
+st = await state();
+check(st.roster.thralls.length === thralls0 + 1 && st.roster.pens.length === pens0 - 2, 'a captive upgraded to a thrall');
+await shot('pens-upgraded');
+
+// the captive's card and its way back to the Pens
+await click('.pcard >> nth=0 >> button:has-text("Card")');
+await page.waitForSelector('text=Skills (BASE levels)');
+await shot('captive-card');
+await click('button:has-text("🔒 Pens")');
+await page.waitForSelector('text=Captives are free stock');
+await toBase();
+
+// the Captive buyer on the Contracts screen: sell the captive that fills it
+await click('.door:has-text("Contracts Office")');
+await page.waitForSelector('text=Captive buyer');
+await shot('contracts-buyers');
+const pick = page.locator('select[aria-label^="Sell a captive for offer"]').first();
+check(await pick.count() > 0, 'a Captive buyer lists the captive that fills it');
+if (await pick.count()) {
+  await pick.selectOption({ index: 1 });
+  await page.waitForFunction(() => (JSON.parse(localStorage.getItem('airaider.v5.save')).contracts.taken.captive ?? 0) === 1);
+  st = await state();
+  check(st.contracts.taken.captive === 1 && st.roster.pens.length === pens0 - 3, 'a captive sold to a Captive buyer');
+  await shot('contracts-sold');
+}
+await toBase();
+
+// Unknowns: the met captive Stranger, kept into a pen
+await click('.door:has-text("Unknowns")');
+await page.waitForSelector('text=Just met');
+await shot('unknowns-met');
+await click('button:has-text("Keep in a pen")');
+await page.waitForFunction(() => JSON.parse(localStorage.getItem('airaider.v5.save')).roster.met.length === 0);
+st = await state();
+check(st.roster.pens.length === pens0 - 2, 'the met captive kept into a pen');
+await toBase();
+
+// the Yard's card opens the Pens; the Pit's card lists the lessons
+await click(".tile:has-text(\"Captives' Yard\")");
+await page.waitForSelector('text=Open the Pens');
+await shot('yard-card');
+await click('button:has-text("Open the Pens")');
+await page.waitForSelector('text=Captives are free stock');
+await toBase();
+await click('.tile:has-text("Training Pit")');
+await page.waitForSelector('text=Captive lessons');
+await shot('pit-card');
+await toBase();
+await click('.door:has-text("Pens")');
+await page.waitForSelector('text=Captives are free stock');
+await page.setViewportSize({ width: 390, height: 800 });
+await shot('pens-phone');
+await browser.close();
+if (errors.length) console.log('CONSOLE ERRORS:\n' + errors.join('\n'));
+if (errors.length || fails.length) process.exit(1);
+console.log('ok: every step happened, no console errors');

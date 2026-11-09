@@ -28,6 +28,15 @@ page.on('pageerror', e => errors.push(String(e)));
 let n = 0;
 const shot = async (name, full = true) => { const f = join(OUT, `${String(++n).padStart(2, '0')}-${name}.png`); await page.screenshot({ path: f, fullPage: full }); console.log(f); };
 const click = (sel, opts) => page.locator(sel).first().click(opts);
+// X2: a reveal opens the pull screen (one ticket: the careful reveal); Skip to the end, then Keep
+const closePull = async () => {
+  const ov = page.locator('[data-testid="pull"]');
+  if (!(await ov.count())) return;
+  const skip = ov.locator('button:has-text("Skip")');
+  if (await skip.count() && await skip.isEnabled()) await skip.click();
+  await ov.locator('button:has-text("Keep")').click();
+  await ov.waitFor({ state: 'detached' });
+};
 
 await page.goto(URL);
 await page.evaluate(() => localStorage.removeItem('airaider.v5.save'));
@@ -69,7 +78,7 @@ await click('button:has-text("See the reward")');
 await page.waitForSelector('.victory2');
 await shot('reward');
 const meet = page.locator('.victory2 ~ .box button:has-text("Meet"), .box button:has-text("Identify")').first();
-if (await meet.count()) { await meet.click(); await page.waitForTimeout(300); await shot('reward-met'); }
+if (await meet.count()) { await meet.click(); await page.waitForTimeout(300); await shot('reward-pull'); await closePull(); await shot('reward-met'); }
 await click('button:has-text("Base report")');
 await page.waitForSelector('.made');
 await shot('report');

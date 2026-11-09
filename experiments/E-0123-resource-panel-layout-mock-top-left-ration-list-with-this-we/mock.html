@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resource panel mock</title>
+<style>
+:root { --bg:#efe9dc; --panel:#fbfaf7; --ink:#23201b; --muted:#645d52; --line:#d8d2c6; --bar:#2a221a; --bar-ink:#f6eedc; --ok:#2f7a4f; --warn:#a64f15; --blood:#a3332b; }
+* { box-sizing: border-box; } body { margin:0; background:var(--bg); color:var(--ink); font: 15px system-ui, sans-serif; }
+.bar { position:sticky; top:0; z-index:5; background:linear-gradient(180deg,#3a2f23,var(--bar)); color:var(--bar-ink); padding:8px 18px; display:flex; gap:24px; flex-wrap:wrap; border-bottom:3px solid #b8892a; }
+.bar b { font-family: ui-monospace, monospace; }
+h2 { margin: 18px 16px 6px; font-size: 1rem; }
+/* variant A: a left column beside the screen, sticky under the bar; expanding widens it in place */
+.layA { display:grid; grid-template-columns: auto minmax(0,1fr); gap:14px; padding:14px 16px; }
+.res { position: sticky; top: 56px; align-self:start; background:var(--panel); border:1px solid var(--line); border-radius:8px; width:230px; font-size:.86rem; cursor:pointer; }
+.res.open { width: 560px; }
+.res .hd { display:flex; justify-content:space-between; padding:6px 10px; border-bottom:1px solid var(--line); font-weight:600; }
+.res .row { display:grid; grid-template-columns: 1fr auto auto; gap:8px; padding:3px 10px; align-items:baseline; }
+.res .row .n { font-family: ui-monospace, monospace; font-variant-numeric: tabular-nums; text-align:right; }
+.res .row .d { font-family: ui-monospace, monospace; font-size:.8rem; text-align:right; min-width: 74px; }
+.d.up { color: var(--ok); } .d.down { color: var(--muted); } .d.out { color: #fff; background: var(--blood); border-radius: 4px; padding: 0 4px; }
+.res .sep { border-top:1px solid var(--line); margin:4px 0; }
+.res table { width:100%; border-collapse:collapse; font-size:.8rem; } .res td, .res th { padding:2px 6px; border-top:1px solid var(--line); text-align:right; } .res td:first-child, .res th:first-child, .res td:last-child { text-align:left; }
+.screen { background:var(--panel); border:1px solid var(--line); border-radius:8px; min-height: 420px; padding: 14px; color: var(--muted); }
+/* variant B: a strip under the bar */
+.strip { display:flex; flex-wrap:wrap; gap:4px 14px; padding:6px 16px; background:#fbfaf7; border-bottom:1px solid var(--line); font-size:.85rem; }
+@media (max-width: 700px) { .layA { grid-template-columns: minmax(0,1fr); } .res, .res.open { width: auto; position: static; } }
+</style></head><body>
+<div class="bar"><span>📅 Week <b>4</b></span><span>🪙 Gold <b>131</b></span><span>◆ Prestige <b>29 · 22 used</b></span><span>🙂 Morale <b>2.1</b></span><span>🌱 Spring · wk 4/12</span></div>
+
+<h2>A · left column (collapsed)</h2>
+<div class="layA">
+  <aside class="res" title="Press for every good">
+    <div class="hd"><span>Rations · this week</span><span>▸</span></div>
+    <div class="row"><span>🥕 Food (vegetables)</span><span class="n">2.1</span><span class="d up">+0.4</span></div>
+    <div class="row"><span>💧 Drink (water)</span><span class="n">0.2</span><span class="d out">−0.6 · 0 wk</span></div>
+    <div class="row"><span>🌿 Medicine (herbs)</span><span class="n">3.2</span><span class="d down">−0.6 · 5 wk</span></div>
+    <div class="row"><span>🧵 Clothing (linen)</span><span class="n">1.2</span><span class="d out">−0.6 · 2 wk</span></div>
+    <div class="row"><span>🪵 Hygiene (wood)</span><span class="n">0.4</span><span class="d up">+0.4</span></div>
+    <div class="sep"></div>
+    <div class="row"><span>Food</span><span class="n">2.1</span><span class="d up">+0.4</span></div>
+    <div class="row"><span>Work Yard</span><span class="n">0.6</span><span class="d down">−0.2 · 3 wk</span></div>
+    <div class="row"><span>Hunter's Lodge</span><span class="n">3.2</span><span class="d down">−0.6</span></div>
+  </aside>
+  <section class="screen">The base screen (buildings, End week bar)…</section>
+</div>
+
+<h2>A · left column (expanded in place)</h2>
+<div class="layA">
+  <aside class="res open">
+    <div class="hd"><span>Stock · this week</span><span>▾</span></div>
+    <table><tr><th>Good</th><th>Stock</th><th>Made</th><th>Used</th><th>Net</th><th>After</th><th>Made at</th></tr>
+    <tr><td>🥕 vegetables T1</td><td>2.1</td><td>1.0</td><td>0.6</td><td class="d up">+0.4</td><td>2.5</td><td>Farm</td></tr>
+    <tr><td>💧 water T1</td><td>0.2</td><td>–</td><td>0.6</td><td class="d out">−0.6</td><td>0</td><td>Work Yard</td></tr>
+    <tr><td>🪵 wood T1</td><td>0.4</td><td>1.0</td><td>0.6</td><td class="d up">+0.4</td><td>0.8</td><td>Work Yard</td></tr>
+    </table>
+  </aside>
+  <section class="screen">The base screen (pushed right, never covered)…</section>
+</div>
+
+<h2>B · strip under the bar</h2>
+<div class="strip"><span>🥕 Food 2.1 <b class="d up">+0.4</b></span><span>💧 Drink 0.2 <b class="d out">−0.6 · 0 wk</b></span><span>🌿 Medicine 3.2 −0.6</span><span>🧵 linen 1.2 −0.6</span><span>🪵 wood 0.4 +0.4</span><span>· Food 2.1 · Work Yard 0.6 · Hunter's Lodge 3.2</span></div>
+<div style="padding:14px 16px"><section class="screen">The base screen…</section></div>
+</body></html>

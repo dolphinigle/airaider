@@ -2,7 +2,7 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { choices, newGame, P, plainEffect, step } from '../src/engine';
 import { estimateFight, estimateQuest, fightMerc, makeFoes, power, runFight, SPECS, worthOf } from '../src/engine/fight';
-import { attr, maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
+import { attrFrom10, attrTenths, maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
 import { ABILITIES, ABILITY_DATA, ATTRS, BATTLE_SKILLS, FAMILY_TYPES, SKILL_ABILITIES, SKILL_ATTR, WEAK_IDS, type BattleMod, type DamageType } from '../src/engine/data';
 import { seedRng } from '../src/engine/rng';
 import { eventLine } from '../src/cli/screen';
@@ -203,7 +203,7 @@ describe('combat.md checklist: hits, levels and the budget', () => {
     expect(fa).toHaveLength(2);
     expect(fa.every(a => a.weak && a.damageType === 'Physical' && a.mods.length === 0)).toBe(true);
     // D-0332 (replacing D-0331's "no attribute factor"): the base skill's level × its attribute factor
-    expect(fa[0]!.level).toBeCloseTo(5 * (1 + P.roster.skillAttr * (attr(m, SKILL_ATTR[w0!.base]) - 10)), 6);
+    expect(fa[0]!.level).toBeCloseTo(5 * (1 + P.roster.skillAttr * attrFrom10(m, SKILL_ATTR[w0!.base])), 6);
     expect(fa[0]!.skill).toBe(w0!.base);
     expect(fa[1]!.skill).toBe(w1!.base);
     expect(fa[0]!.hit).toBeCloseTo((ABILITIES[w0!.ability]!.pctPerSec / 100) * ABILITIES[w0!.ability]!.cooldown * fa[0]!.baseDps, 6);
@@ -214,19 +214,13 @@ describe('combat.md checklist: hits, levels and the budget', () => {
     expect(r.skillUse[m.id]).toEqual([]);
   });
 
-  it('C10: damage scales with the ability\'s skill level, gear decimals included', () => {
+  it('C10: damage scales with the ability\'s skill level', () => {
     const s = newGame({ seed: 2 }), m = gameMerc(s, ['dual-wield/quick-strike'], 5);
-    m.attrs.DEX += 10 - attr(m, 'DEX'); // Dual Wield's attribute at 10: the factor is 1 (D-0332, tested below)
+    m.attrs.DEX += 100 - attrTenths(m, 'DEX'); // Dual Wield's attribute at 10: the factor is 1 (D-0332, tested below)
     const at = (lv: number): number => { m.skills['Dual Wield']!.level = lv; return fightMerc(s, m, 100).abilities[0]!.hit; };
     expect(at(4)).toBeGreaterThan(at(3));
-    const h3 = at(3), h4 = at(4);
     m.skills['Dual Wield']!.level = 3;
-    m.gear.locker.push({ id: 'g1', name: 'kit', star: 1, level: 5, mods: [{ skill: 'Dual Wield', star: 1 }], forged: true, owner: m.id, flavor: '' });
-    m.gear.worn = 'g1';
-    const fa = fightMerc(s, m, 100).abilities[0]!;
-    expect(fa.level).toBeCloseTo(3 + P.gear.modPerStar, 6);
-    expect(fa.hit).toBeGreaterThan(h3);
-    expect(fa.hit).toBeLessThan(h4);
+    expect(fightMerc(s, m, 100).abilities[0]!.level).toBeCloseTo(3, 6); // D-0427: no kit decimals
   });
 
   it('D-0332: every battle skill has an attribute; its ability fights at the factored level; STR still adds damage fight-wide', () => {
@@ -238,13 +232,13 @@ describe('combat.md checklist: hits, levels and the budget', () => {
     });
     const s = newGame({ seed: 2 }), m = gameMerc(s, ['two-handed/heavy-strike'], 5);
     m.skills['Two-handed']!.level = 4;
-    m.attrs.STR += 10 - attr(m, 'STR');
+    m.attrs.STR += 100 - attrTenths(m, 'STR');
     const at10 = fightMerc(s, m, 100).abilities[0]!;
     expect(at10.level).toBeCloseTo(4, 6);
-    m.attrs.STR += 3; // STR 13: the level × 1.3, and the fight-wide +1% a point on top
+    m.attrs.STR += 30; // STR 13: the level × 1.3, and the fight-wide +1% a point on top
     const at13 = fightMerc(s, m, 100), ab = at13.abilities[0]!;
     expect(ab.level).toBeCloseTo(4 * (1 + 3 * P.roster.skillAttr), 6);
-    expect(at13.damageMult).toBeCloseTo(fightMerc(s, { ...m, attrs: { ...m.attrs, STR: m.attrs.STR - 3 } }, 100).damageMult + 3 * P.fight.attrDamage, 6);
+    expect(at13.damageMult).toBeCloseTo(fightMerc(s, { ...m, attrs: { ...m.attrs, STR: m.attrs.STR - 30 } }, 100).damageMult + 3 * P.fight.attrDamage, 6);
     expect(ab.hit).toBeGreaterThan(at10.hit * (1 + 3 * P.fight.attrDamage)); // more than STR's fight-wide share alone
   });
 
@@ -506,7 +500,7 @@ describe('combat.md checklist: foes and battle mods', () => {
     const q = newGame({ seed: 9 }).quest.board[2]!;
     q.size = 2; q.star = 2; q.level = 8; q.difficulty = 'easy'; q.mods = []; // E-0039 r7: no difficulty or mod threat (balance-r7.test)
     q.nodes = [{ kind: 'fight', foes: 4, boss: false, gold: 0, drop: null }, { kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
-    const row = P.fight.table[7]!, g = 2 * P.quest.starFoeFactor;
+    const row = P.fight.table[7]!, g = 2 * P.quest.starFoeFactor * P.quest.sizeThreat[1]!; // BT-003: a squad of 2's foes
     const plain = makeFoes(q, 0);
     expect(new Set(plain.map(f => `${f.hp}/${f.hit}/${f.timer}`)).size).toBe(1);
     expect(plain.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(row.foeHp * g, -1);
@@ -652,12 +646,12 @@ describe('Power and the estimate', () => {
   it('Power: 0 with no ability; about 20 for a bare Lv 1 merc with two abilities, 10 with two weak ones (D-0331); grows with level and mods', () => {
     const s = newGame({ seed: 5 });
     const idle = newMerc(s, { battle: 0 });
-    idle.attrs = { STR: 10, DEX: 10, INT: 10, CHA: 10, CON: 10 }; idle.traits = [];
+    idle.attrs = { STR: 100, DEX: 100, INT: 100, CHA: 100, CON: 100 }; idle.traits = [];
     expect(idle.weak).toHaveLength(2);
     expect(power(s, idle)).toBe(10);
     expect(power(s, { ...idle, weak: [] })).toBe(0);
     const m = gameMerc(s, ['dual-wield/quick-strike', 'two-handed/heavy-strike']);
-    m.attrs = { STR: 10, DEX: 10, INT: 10, CHA: 10, CON: 10 }; m.traits = [];
+    m.attrs = { STR: 100, DEX: 100, INT: 100, CHA: 100, CON: 100 }; m.traits = [];
     expect(power(s, m)).toBe(20);
     const hi = gameMerc(s, ['dual-wield/quick-strike', 'two-handed/heavy-strike'], 8);
     hi.attrs = m.attrs; hi.traits = [];
@@ -687,7 +681,7 @@ describe('Power and the estimate', () => {
     const s = newGame({ seed: 6 }), q = s.quest.board[2]!, fighter = s.roster.mercs.find(m => m.battle.length)!;
     const e = estimateQuest(s, q, [fighter.id]);
     expect(e.fights.length).toBe(q.nodes.filter(n => n.kind === 'fight').length);
-    expect(e.win).toBeLessThanOrEqual(Math.min(...e.fights.map(f => f.win)));
+    expect(e.win).toBeLessThanOrEqual(Math.min(...e.fights.filter(f => (f.sims?.of ?? 0) > 0).map(f => f.win))); // a fight no run reached shows 0, not a bound
   });
 
   it('runs cheaply: 1,000 three-merc fights well under a few seconds', () => {

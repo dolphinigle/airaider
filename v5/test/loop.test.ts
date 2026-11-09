@@ -5,7 +5,7 @@
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { applyBaseCommand, makeBuilding } from '../src/engine/base';
-import { injure, maxHp, newMaterial, restockMarket, wage } from '../src/engine/roster';
+import { firstType, injure, maxHp, newMaterial, restockMarket, wage } from '../src/engine/roster';
 import type { Command, GameEvent, GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
 
@@ -21,13 +21,14 @@ const send = (s: GameState, cmd: Command): GameState => {
   expect(r.events.filter(e => e.t === 'error')).toEqual([]);
   return r.state;
 };
-const on = (s: GameState, name: 'base' | 'market' | 'unknowns' | 'research' | 'building' | 'merc', id?: string): GameState =>
+const on = (s: GameState, name: 'base' | 'market' | 'unknowns' | 'research' | 'building' | 'merc' | 'forge', id?: string): GameState =>
   ({ ...s, screen: name === 'base' ? { name } : { name, ...(id ? { id } : {}), from: 'base' } });
 
 /** A new game whose first two mercs work the Farm and the Work Yard. */
 function staffed(seed = 7): GameState {
   const s = newGame({ seed }), [a, b] = s.roster.mercs;
-  s.base.buildings.Farm!.jobs[0]!.workers = [a!.id];
+  s.base.buildings.Farm = makeBuilding('Farm', 3); // the Farm needs Library research (D-0352), so a new game does not start with it
+  s.base.buildings.Farm.jobs[0]!.workers = [a!.id];
   s.base.buildings['Work Yard']!.jobs[0]!.workers = [b!.id];
   return s;
 }
@@ -117,6 +118,7 @@ describe('loop.md checklist: the week', () => {
   it('L14, L15: deep in debt with no need served for weeks, nobody leaves; wages are still paid each week', () => {
     let s = staffed();
     s.gold = -500;
+    for (const g of ['vegetables', 'water']) s.stock[g] = 100; // the Food and Drink rations hold (only they make a merc leave, D-0449)
     const ids = s.roster.mercs.map(m => m.id).sort();
     for (let w = 0; w < 8; w++) {
       const g0 = s.gold, pay = s.roster.mercs.reduce((a, m) => a + wage(m), 0);
@@ -136,14 +138,16 @@ describe('loop.md checklist: the week', () => {
     applyBaseCommand(s0, { t: 'build', building: 'Library' }, ev);
     s0.base.prestige.held = 1000;
     s0.base.buildings.Smithy = makeBuilding('Smithy', 9);
+    s0.base.buildings.Farm = makeBuilding('Farm', 8); // D-0352: the Farm needs research, so the opening has no Farm and the rich-buyer case builds it
     s0.base.buildings.Market = makeBuilding('Market', 10);
     s0.base.buildings.Market.jobs[0]!.workers = [s0.roster.mercs[2]!.id];
     s0.quest.market = restockMarket(s0);
-    s0.roster.materials.push(newMaterial(s0, 1, 1, 'x'));
+    const mat = newMaterial(s0, 1, 1, 'x');
+    s0.roster.materials.push(mat);
+    s0.roster.draft = { material: mat.id, type: firstType(mat), skill: null, stars: 1 }; // D-0427: the forge screen's picks
     s0.base.research.push('Garden');
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
-    const m = s0.roster.mercs[0]!.id;
-    const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research'), on(s, 'building', 'Farm'), on(s, 'merc', m), on(s, 'market'), on(s, 'unknowns')];
+    const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research'), on(s, 'building', 'Farm'), on(s, 'forge'), on(s, 'market'), on(s, 'unknowns')];
     const tags = (s: GameState): Set<string> => new Set(screens(s).flatMap(x => choices(x).map(c => c.cmd.t)));
     const rich = tags(s0);
     for (const t of ['build', 'buy', 'forge', 'buyWare', 'research', 'sell']) expect(rich.has(t), `${t} listed when rich`).toBe(true);
@@ -155,7 +159,7 @@ describe('loop.md checklist: the week', () => {
     const sent = (sc: GameState, t: string): boolean => { const c = choices(screens(s0).find(x => x.screen.name === sc.screen.name && x.screen.id === sc.screen.id)!).find(x => x.cmd.t === t)!; return step(sc, c.cmd).events.some(e => e.t === 'error'); };
     expect(sent(on(debt, 'base'), 'build')).toBe(true);
     expect(sent(on(debt, 'building', 'Farm'), 'buy')).toBe(true);
-    expect(sent(on(debt, 'merc', m), 'forge')).toBe(true);
+    expect(sent(on(debt, 'forge'), 'forge')).toBe(true);
     expect(sent(on(debt, 'market'), 'buyWare')).toBe(true);
   });
 
@@ -179,12 +183,18 @@ describe('loop.md "The opening"', () => {
     expect(s.gold - c.gold).toBeGreaterThanOrEqual(4 * w);
     expect(s.stock.wood! * 1).toBeGreaterThanOrEqual(c.wp); // wood is 1 WP a unit
   });
-  it('the starting base and the Library\'s own Prestige cover the Mess Hall research (Open details "Starting Prestige")', () => {
+  it('the staffed Library\'s own Prestige covers the Mess Hall research after the first week (D-0363: a standing base holds none)', () => {
     let s = by(newGame({ seed: 1 }), 'skip');
+    expect(s.base.prestige.held).toBe(0);
     s = by(s, 'research'); // closed before the Library
     expect(choices(s).some(c => c.cmd.t === 'research')).toBe(false);
     s = by(s, 'back');
     s = by(s, choices(s).find(c => c.cmd.t === 'build' && (c.cmd as { building: string }).building === 'Library')!.id);
+    const scribe = s.roster.mercs.slice(1).find(m => m.skills.Lore)!; // the starters always include a Scribe who stays home (BT-001)
+    expect(scribe).toBeDefined();
+    s = step(s, { t: 'open', screen: 'building', id: 'Library' }).state;
+    s = step(s, choices(s).find(c => c.cmd.t === 'assign' && c.cmd.unit === scribe.id)!.cmd).state;
+    s = by(s, 'back');
     for (const id of ['end', 'next', 'skip', 'research']) s = by(s, id);
     expect(choices(s).some(c => c.cmd.t === 'research' && (c.cmd as { building: string }).building === 'Mess Hall')).toBe(true);
   });

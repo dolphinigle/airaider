@@ -1,6 +1,6 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Retreat, Inn, Market).
 import { describe, expect, it } from 'vitest';
-import { attr, choices, effLevel, newGame, P, skillAttr, step } from '../src/engine';
+import { attrTenths, choices, effLevel, newGame, P, skillAttr, step } from '../src/engine';
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { applyBaseCommand, goodValue, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
@@ -63,7 +63,7 @@ describe('the board (quests.md "The board")', () => {
   it('levels are set from the strongest squad (easy −1, medium and hard +1; E-0039 r6), never a pushover', () => {
     const s = newGame({ seed: 6 });
     levelUp(s, 8);
-    for (const u of s.roster.mercs) for (const x of ATTRS) u.attrs[x] += 10 - attr(u, x); // D-0332: attributes at 10, so the squad fights at Lv 8
+    for (const u of s.roster.mercs) for (const x of ATTRS) u.attrs[x] += 100 - attrTenths(u, x); // D-0332: attributes at 10, so the squad fights at Lv 8
     const [e, m, h] = makeBoard(s);
     expect([e!.level, m!.level, h!.level]).toEqual([7, 9, 9]);
   });
@@ -139,6 +139,8 @@ describe('the value budget (quests.md "The value budget")', () => {
 
 describe('the War Room (quests.md "The War Room")', () => {
   const t2 = (s: GameState): GameState => { const x = clone(s); x.base.buildings['War Room']!.tier = 2; return x; };
+  /** D-0428: captive Unknowns are dealt only once the pens (the Captives' Yard) stand. */
+  const pens = (s: GameState): GameState => { s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 20); return s; };
 
   it('7. targeting set this week changes only next week\'s board, where one quest carries the wanted drop inside its budget', () => {
     let s = t2(newGame({ seed: 11 }));
@@ -158,10 +160,10 @@ describe('the War Room (quests.md "The War Room")', () => {
   });
 
   it('7b. a wanted Unknown kind lands on one quest every board, inside its budget', () => {
-    for (const b of boards(t2(newGame({ seed: 12 })), 30, x => { x.quest.target = { kinds: ['relic'], good: null }; })) {
+    for (const b of boards(t2(pens(newGame({ seed: 12 }))), 30, x => { x.quest.target = { kinds: ['captive'], good: null }; })) {
       const hit = b.filter(q => q.targeted);
       expect(hit).toHaveLength(1);
-      expect(hit[0]!.nodes.some(n => n.drop?.kind === 'ticket' && n.drop.ticket.kind === 'relic')).toBe(true);
+      expect(hit[0]!.nodes.some(n => n.drop?.kind === 'ticket' && n.drop.ticket.kind === 'captive')).toBe(true);
       for (const q of b) expect(questValue(q)).toBe(q.budget);
     }
   });
@@ -171,9 +173,10 @@ describe('the War Room (quests.md "The War Room")', () => {
     s = doId(s, 'skip');
     s = doCmd(s, choices(s).find(c => c.cmd.t === 'open' && c.cmd.id === 'War Room')!.cmd);
     expect(ids(s).filter(i => i.startsWith('tg'))).toEqual([]);
-    s.quest.target = { kinds: ['relic'], good: 'wood' };
+    s.quest.target = { kinds: ['captive'], good: 'wood' };
     expect(makeBoard(clone(s)).some(q => q.targeted)).toBe(false);
-    expect(ids(t2(s)).filter(i => i.startsWith('tg')).length).toBeGreaterThan(5);
+    expect(ids(t2(s)).filter(i => i.startsWith('tg')).length).toBe(3); // gold, recruit, goods (+ captive once the pens stand, D-0428; + material once a Smithy stands, D-0427)
+    expect(ids(t2(pens(s))).filter(i => i.startsWith('tg')).length).toBe(4);
   });
 
   it('7c. any wanted good, however dear, lands inside one quest\'s budget and leaves no fight gold below 0', () => {
@@ -195,11 +198,11 @@ describe('the War Room (quests.md "The War Room")', () => {
   });
 
   it('8. ticked kinds tilt the kind of the other drops, never the exact item or its roll', () => {
-    const s = t2(newGame({ seed: 14 }));
+    const s = t2(pens(newGame({ seed: 14 })));
     levelUp(s, 10);
-    const relics = (bs: Quest[][]) => bs.flat().flatMap(q => q.nodes.flatMap(n => (n.drop?.kind === 'ticket' && n.drop.ticket.kind === 'relic' ? [n.drop.ticket] : [])));
-    const plain = relics(boards(s, 60));
-    const tilted = relics(boards(s, 60, x => { x.quest.target = { kinds: ['relic'], good: null }; }));
+    const captives = (bs: Quest[][]) => bs.flat().flatMap(q => q.nodes.flatMap(n => (n.drop?.kind === 'ticket' && n.drop.ticket.kind === 'captive' ? [n.drop.ticket] : [])));
+    const plain = captives(boards(s, 60));
+    const tilted = captives(boards(s, 60, x => { x.quest.target = { kinds: ['captive'], good: null }; }));
     expect(tilted.length).toBeGreaterThan(plain.length);
     expect(new Set(tilted.map(t => t.star)).size).toBeGreaterThan(1); // the star is still rolled
     expect(new Set(tilted.map(t => t.text)).size).toBeGreaterThan(1);
@@ -261,19 +264,18 @@ describe('a run (quests.md "A run")', () => {
     const m = s.roster.mercs[0]!, a = skillAttr('Lore');
     for (const L of [3, 8, 14]) {
       m.level = L; m.moraleLevel = 20;
-      for (const k of Object.keys(m.attrs) as (keyof typeof m.attrs)[]) m.attrs[k] = 10;
+      for (const k of Object.keys(m.attrs) as (keyof typeof m.attrs)[]) m.attrs[k] = 100;
       m.traits = []; m.injuries = [];
-      m.gear = { worn: null, locker: [] };
       m.skills.Lore = { star: 3, level: L, xp: 0 };
       const three = checkChance(m, 'Lore', L);
       m.skills.Lore = { star: 1, level: L, xp: 0 };
       expect(checkChance(m, 'Lore', L)).toBeCloseTo(three); // stars do not count
-      m.attrs[a] = 12; // D-0346: +10% skill level at two points above 10
+      m.attrs[a] = 120; // D-0346: +10% skill level at two points above 10
       expect(effLevel(m, 'Lore')).toBeCloseTo(L * 1.1 * (1 + 2 * P.roster.intSkill)); // Lore is INT's: D-0334's 1% a point on top
       const good = checkChance(m, 'Lore', L);
       expect(good).toBeGreaterThan(three);
       expect(good).toBeGreaterThanOrEqual(0.65);
-      m.attrs[a] = 8;
+      m.attrs[a] = 80;
       expect(checkChance(m, 'Lore', L)).toBeLessThan(three); // below 10 lowers it the same way
       m.skills.Lore = undefined;
       expect(checkChance(m, 'Lore', L)).toBeLessThanOrEqual(0.1);
@@ -326,7 +328,7 @@ describe('a run (quests.md "A run")', () => {
     const s = newGame({ seed: 25 });
     const q = clone(s.quest.board[0]!);
     const m = s.roster.mercs[0]!;
-    m.attrs.CHA = 15;
+    m.attrs.CHA = 150;
     m.traits = m.traits.filter(t => t.name !== 'Temperate' && t.name !== 'Greedy').concat({ kind: 'personality', name: 'Greedy' });
     const x = withRun(s, q, [m.id]);
     x.quest.run!.banked.gold = 100;
@@ -351,7 +353,7 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
     }
   });
 
-  it('23. no home Job makes captive, relic or material Unknowns: over played weeks they come only from quests (and the Market)', () => {
+  it('23. no home Job makes captive or material Unknowns: over played weeks they come only from quests (and the Market)', () => {
     let s = newGame({ seed: 34 });
     s.base.output.Inn = 1;
     for (let guard = 0; s.week < 9 && guard < 3000; guard++) {
@@ -366,7 +368,7 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
 
   it('28. the full stall needs a Trader at work (D-0329: the small stock does not); selling works without one', () => {
     let s = newGame({ seed: 32 });
-    s.roster.tickets.push({ id: 't999', kind: 'relic', star: 1, level: 1, text: 'Unidentified relic ★: a worn trinket', from: 'quest', week: 1 });
+    s.roster.tickets.push({ id: 't999', kind: 'material', star: 1, level: 1, leans: [], text: 'Unidentified material ★: a worn trinket', from: 'quest', week: 1 });
     s.quest.market = [{ id: 'wz', kind: 'goods', ticket: null, good: 'wood', qty: 5, price: 10, sold: false, needsTrader: true, premium: false, small: null }];
     s = doCmd(doId(s, 'skip'), { t: 'open', screen: 'market' });
     expect(ids(s)).toContain('sell999');
@@ -377,19 +379,16 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
     expect(s.roster.tickets.some(t => t.id === 't999')).toBe(false);
   });
 
-  it('27, 30. forged gear, goods, mercs and recruit Strangers never sell; an identified material does', () => {
-    const s = newGame({ seed: 35 }), m = s.roster.mercs[0]!;
-    const kit = { ...newMaterial(s, 2, 3, 'x'), forged: true, owner: m.id };
-    m.gear = { worn: kit.id, locker: [kit] };
+  it('27, 30. goods, mercs and recruit Strangers never sell; an identified Material does (D-0427)', () => {
+    const s = newGame({ seed: 35 });
     const mat = newMaterial(s, 2, 3, 'y');
     s.roster.materials.push(mat);
     s.stock.wood = 50;
     const ids = sellables(s).map(x => x.id);
     expect(ids).toContain(mat.id);
-    expect(ids).not.toContain(kit.id);
     for (const x of s.roster.mercs) expect(ids).not.toContain(x.id);
     expect(ids).not.toContain('wood');
-    expect(sellables(s).every(x => ['relic', 'captive', 'material', 'ticket'].includes(x.kind))).toBe(true);
+    expect(sellables(s).every(x => ['relic', 'thrall', 'material', 'ticket'].includes(x.kind))).toBe(true);
   });
 
   it('17. only a Patient (2 slots at most) loses injuries, the oldest first; an injured merc at another Job keeps them', () => {

@@ -4,13 +4,13 @@
 import type { BattleMod, DamageType } from '../data/content';
 import type { AbilityMod } from './roster';
 
-/** One equipped ability as the fight sees it: everything precomputed from the merc (level, attributes, gear, traits). */
+/** One equipped ability as the fight sees it: everything precomputed from the merc (level, attributes, traits). */
 export interface FightAbility {
   id: string;              // AbilityDef id
   name: string;
   skill: string;           // its battle skill (for skill XP); a weak ability: its base skill (D-0331)
   weak?: boolean;          // D-0331: a weak ability (half budget, no mods)
-  level: number;           // the skill's effective level (trained + gear decimals, after the Morale cap) (D-0304)
+  level: number;           // the skill's effective level (trained, after the Morale cap)
   baseDps: number;         // base damage a second per 100%/s at that level (balance.md mercDps; combat.md Open details "Base damage"),
                            // × the merc's damage multiplier (STR, Tall/Short); the hit = %/s × cooldown × baseDps (D-0306)
   damageType: DamageType;  // after any conversion mod
@@ -61,14 +61,17 @@ export interface FightResult {
  * effective damage a second × its HP; foePower the same for the foes; ratio = power ÷ foePower (= time to wipe ÷ time to
  * kill); win = a rough win chance; seconds = time to kill; hpLost = the squad HP the fight is expected to cost.
  */
-export interface FightEstimate { power: number; foePower: number; ratio: number; win: number; seconds: number; hpLost: number; note: string }
+export interface FightEstimate { power: number; foePower: number; ratio: number; win: number; seconds: number; hpLost: number; note: string; sims?: Sims }
+
+/** BT-003: the simulated runs behind a shown win chance: `won` of `of`. An unbroken streak (or none) says so instead of a rounded percentage. */
+export interface Sims { won: number; of: number }
 
 /**
  * A quest's odds (E-0043 round 8a: the real fight played out, HP carried, downed mercs back at 1 HP, D-0324's heal, the 4th
  * injury kills): win = the share of runs that clear every fight; fights = each fight's odds given the run reached it;
  * downs = injuries a run on average; hurt = the share of runs where someone goes down; dies = the share where someone dies.
  */
-export interface QuestEstimate { win: number; fights: FightEstimate[]; downs: number; hurt: number; dies: number; note: string }
+export interface QuestEstimate { win: number; fights: FightEstimate[]; downs: number; hurt: number; dies: number; note: string; sims?: Sims }
 
 export type FightEvent =
   | { t: 'hit'; at: number; from: string; to: string; ability?: string; skill?: string; type?: DamageType; amount: number; hp: number; crit?: boolean; dodged?: boolean; thorns?: boolean; text: string }

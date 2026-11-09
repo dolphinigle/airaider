@@ -19,13 +19,13 @@ Every number here is a starting sketch for `v5/src/engine/params.ts`; tests move
 
 ## Current playtest priority (D-0369)
 
-Balancing must give the player a clear desirable next goal and rewards they want because useful purchases are within reach. Tune gold income and wanted uses together; do not substitute higher fees for worthwhile purchases. Compare home jobs, prospective requests and quests by net value and opportunity cost, including roster growth and consumed goods. Prestige remains the visible aspiration; exact milestone spacing and small rewards are balancer-owned (D-0367). The six request types/variants are saved in [requests.md](requests.md), D-0379; operation and reward roles remain proposed in D-0389. Use the same WP/gold value system, comparing net rewards after goods/material/forge costs and foregone personnel/asset use; variable competition and relic price curves must be compared with fixed offers. No request completion Prestige faucet proposed. Income and useful purchases must be tuned together, preserving the big quest's role. D-0389 retains merc/thrall real EXP levels with support-limited effective HP and real-level wages; independent skill/trainer-WP and earned-Docile prisoner preparation require new calibration. The XP bar holds one level of overflow and real level stays within support (D-0390); several chosen ways to earn gold are proposed in D-0391; skill requirements read BASE learned levels, not modifiers. Prior unit-level removal/body-only HP/skill-priced wages is withdrawn. Current baseline curves below are starting sketches, not validation of the new effective-HP model. Prisoners are sale-only, Thralls workforce; costly acquisition leanings and steep talent soft caps preserve the hunt. See [training.md](training.md). The focused handoff is BT-005/006/007 in [balancer-todo.md](../balancer-todo.md); no economic values have changed.
+Balancing must give the player a clear desirable next goal and rewards they want because useful purchases are within reach. Tune gold income and wanted uses together; do not substitute higher fees for worthwhile purchases. Compare home jobs, prospective requests and quests by net value and opportunity cost, including roster growth and consumed goods. Prestige remains the visible aspiration; exact milestone spacing and small rewards are balancer-owned (D-0367). The Contracts Office board's four kinds are in [requests.md](requests.md) (D-0405, D-0428). Use the same WP/gold value system, comparing net rewards after goods/material/forge costs and foregone personnel/asset use; variable competition and relic price curves must be compared with fixed offers. No request completion Prestige faucet proposed. Income and useful purchases must be tuned together, preserving the big quest's role. D-0389 retains merc/thrall real EXP levels with support-limited effective HP and real-level wages; independent skill/trainer-WP needs new calibration, and so do D-0428's captive numbers (pen cap, Pit lesson rate and seats, skill-based captive price, Captive buyer premium and rate, thrall upgrade fee; BT-011). The XP bar holds one level of overflow and real level stays within support (D-0390); several chosen ways to earn gold are proposed in D-0391; skill requirements read BASE learned levels, not modifiers. Prior unit-level removal/body-only HP/skill-priced wages is withdrawn. Current baseline curves below are starting sketches, not validation of the new effective-HP model. Captives are free pen stock that train, sell or upgrade, thralls the cell-limited workforce (D-0428); steep talent soft caps preserve the hunt. Captives and the forge are semi-optional: ignoring both must still reach every Prestige rung, only slower (BT-011). See [training.md](training.md). The focused handoff is BT-005/006/007 in [balancer-todo.md](../balancer-todo.md); no economic values have changed.
 
 ## 2. Progress metrics (what the bench computes)
 
 **Events, logged per week by the engine:**
-- **Big:** a recruit hired (or kept over a dismissed merc); a merc or captive level-up click; a building built; an upgrade bought (tier, toggle, yield, slot, room, cell, the relic-slot node); a research bought.
-- **Small:** an Unknown gained (any source, the Inn included); a relic identified or placed, or gear forged; Prestige held above last week's; any merc's Morale above last week's.
+- **Big:** a recruit hired (or kept over a dismissed merc); a merc or thrall level-up click; a building built; an upgrade bought (tier, toggle, yield, slot, room, cell, the relic-slot node); a research bought.
+- **Small:** an Unknown gained (any source, the Inn included); a Material identified or forged, or a relic placed; Prestige held above last week's; any merc's Morale above last week's.
 
 **Per week:**
 - **Progress week:** at least one event. **No-progress week:** none.
@@ -56,7 +56,7 @@ All sketches; the decision named is the one each number serves.
 |---|---|
 | Worker output W(skill) | 1 + 0.35 × (skill − 1): 1.0 at 1, 3.8 at 9, 5.55 at 14, 7.65 at 20; the skill at the level its attribute makes it, × (1 + 0.05 × (attribute − 10)) (D-0346: Lv 9 with a 13 works at 10.35, W 4.27) |
 | Building mods | +5% the tier-1 effectiveness upgrade; +15% each tier step (T2–T4); +8% each running toggle; relic +1% a score point, cap +15% |
-| Worker mods | Diligent +10% (Lazy −10%), a wanted trait +10% (the attribute and gear decimals act on the skill level inside W) |
+| Worker mods | Diligent +10% (Lazy −10%), a wanted trait +10% (the attribute acts on the skill level inside W) |
 | Make-until target step | the listed "make until" choice raises a good's target by 40 WP of it (40 wood, 10 iron), rounded up to 5 (D-0324) |
 | Toggle input | goods worth half the extra output it adds |
 | Service points (need buildings) | building output × 0.4, added to each served merc's need score |
@@ -67,30 +67,33 @@ All sketches; the decision named is the one each number serves.
 |---|---|---|---|---|
 | 1 | 1.00 | 2 | 20 | 0 |
 | 2 | 1.35 | 3 | 32 | 0 |
-| 3 | 1.70 | 4 | 48 | 1 |
-| 4 | 2.05 | 4 | 68 | 1 |
-| 5 | 2.40 | 5 | 92 | 1.5 |
-| 6 | 2.75 | 6 | 120 | 2 |
-| 7 | 3.10 | 7 | 152 | 3 |
-| 8 | 3.45 | 8 | 188 | 4 |
+| 3 | 1.70 | 4 | 48 | 1.5 |
+| 4 | 2.05 | 4 | 68 | 2.5 |
+| 5 | 2.40 | 5 | 92 | 3 |
+| 6 | 2.75 | 6 | 120 | 3.5 |
+| 7 | 3.10 | 7 | 152 | 4 |
+| 8 | 3.45 | 8 | 188 | 4.5 |
 | **9** | 3.80 | 9 | 228 | **5** (every need through T1 ≈ 6 + service) |
-| 10 | 4.15 | 11 | 272 | 8 |
-| 11 | 4.50 | 12 | 320 | 14 |
-| 12 | 4.85 | 13 | 372 | 21 |
-| 13 | 5.20 | 14 | 428 | 31 |
+| 10 | 4.15 | 11 | 272 | 12 |
+| 11 | 4.50 | 12 | 320 | 21 |
+| 12 | 4.85 | 13 | 372 | 30 |
+| 13 | 5.20 | 14 | 428 | 41 |
 | **14** | 5.55 | 15 | 488 | **44** (through T2 ≈ 42 + service) |
-| 15 | 5.90 | 17 | 552 | 55 |
-| 16 | 6.25 | 18 | 620 | 67 |
-| 17 | 6.60 | 20 | 692 | 80 |
+| 15 | 5.90 | 17 | 552 | 60 |
+| 16 | 6.25 | 18 | 620 | 73 |
+| 17 | 6.60 | 20 | 692 | 87 |
 | **18** | 6.95 | 21 | 768 | **95** (through T3 ≈ 90 + service) |
 | 19 | 7.30 | 22 | 848 | 125 |
 | **20** | 7.65 | 24 | – | **165** (through T4 ≈ 158 + service) |
 
-- **XP formula:** 20 + 10(L − 1) + 2(L − 1)²; 6,308 XP from Lv 1 to 20. **Merc XP a week:** home work 10 × (1 + 0.05 × (level − 1)) (E-0039 round 2: at a flat 10 home mercs ran 4–5 levels behind their Morale); Trainee 20 (a merc Trainee also drills each battle skill: 20 skill XP a week × the training output, E-0043 round 8b); a quest goer 20 / 30 / 45 (easy / medium / hard) × (1 + 0.1 × (quest level − 1)). INT no longer moves merc XP; it adds 1% a point to every non-battle skill's working level (D-0334, replacing D-0298's INT ±1% merc XP).
+- **XP formula:** 20 + 10(L − 1) + 2(L − 1)²; 6,308 XP from Lv 1 to 20. **Merc XP a week:** home work 15 (E-0102: was 10) × (1 + 0.05 × (level − 1)) (E-0039 round 2: at a flat 10 home mercs ran 4–5 levels behind their Morale); Trainee 30, was 20 (a merc Trainee also drills each battle skill: 20 skill XP a week × the training output, E-0043 round 8b); a quest goer 30 / 45 / 68 (easy / medium / hard; E-0102 ×1.5, was 20 / 30 / 45) × (1 + 0.1 × (quest level − 1)). INT no longer moves merc XP; it adds 1% a point to every non-battle skill's working level (D-0334, replacing D-0298's INT ±1% merc XP).
 - **Skill XP** (the same table): a worker's Job skill 10 a week; each battle skill 10 a fight it fights (E-0039: at 4 the battle skills fell about 5 levels behind merc levels); a check's skill 20 (E-0039 round 3: at 5, skills with no Job, such as Roguery, never left level 1, so a check was a coin flip nobody could improve).
-- **Wage** = round(2 × W(level) × (1 + 0.03 × (level − 1))) gold a week: a fifth of the merc's bare work at Lv 1, rising a little a level as quest pay does (E-0039: a flat fifth let gold pile late; round 2: 0.05 walled gold once goods cost less); Temperate −20%, Greedy +20%. Captives draw none.
-- **Morale:** each served item gives its tier (1–4) in points; service points on top; Food at zero −2. Traits ±1–2, room relic +score ÷ 3.
-- **Morale between the anchors** (E-0039 round 3): Lv 10–13 take 8 / 14 / 21 / 31 (were 12 / 18 / 25 / 34), so the first tier-2 items lift a level; the step from 5 to 12 was a cliff the top fighter sat at for weeks. The anchors (Lv 9 / 14 / 18 / 20, D-0300) stay.
+- **Wage** = round(2 × W(level) × (1 + 0.03 × (level − 1))) gold a week: a fifth of the merc's bare work at Lv 1, rising a little a level as quest pay does (E-0039: a flat fifth let gold pile late; round 2: 0.05 walled gold once goods cost less); Temperate −20%, Greedy +20%. Thralls and captives draw none (D-0428).
+- **Morale:** each served item gives its tier (1–4) in points; service points on top; Food Morale at zero −2 (the ration alone included, D-0456 item 2). Traits ±1–2, room relic +score ÷ 3.
+- **Food, Drink and the calendar (D-0426, D-0449, placeholders):** a merc leaves on its 3rd short Food week in a row (fed = its whole Food basket; one leaves a week at most), counted from game week 1 with no forage grace; Drink takes the same ladder on its basket (D-0449, built). A 12-week year, winter weeks 9 to 11 of the first year (3 weeks), forecast 4 weeks ahead, the Market's food ×2 in winter. The bench prints the mercs left over Food or Drink and the Food stock before each winter; the opening and the first winter are to be re-benched (E-0105's winter survival re-checked against the starting stock).
+- **The basic five rations and the needs floor (D-0450, D-0451, built):** every merc draws a weekly ration of Food, Drink, Hygiene, Clothing and Medicine from week 1 with no building (tier-1 goods before the building: vegetables, water, wood, linen, herbs), and keeps at least one good on for each (Entertainment is exempt and may be fully off), so the floor consumption runs from week 1. The baskets stay as D-0302 sizes them; the bench checks goods supply against them, and that the Hygiene ration's wood does not eat the opening's first buildings (BT-006, D-0452).
+- **Lv 3 to 8 (BT-002, E-0101):** 1.5 / 2.5 / 3 / 3.5 / 4 / 4.5 (were 1 / 1 / 1.5 / 2 / 3 / 4). Lv 2 stays an early success (Food served, 0); a tier-1 item with its service is about 1.4, so the first Mess Hall carries a merc to Lv 2, a second need building to Lv 4, three tier-1 needs to Lv 7 and all six to the Lv 9 anchor.
+- **Morale between the anchors** (E-0039 round 3; E-0101 moved them back most of the way, to 11 / 18 / 26 / 36, and Lv 15-17 to 58 / 71 / 84; E-0102 to 12 / 21 / 30 / 41 and 60 / 73 / 87, with XP x1.5, so the Morale-walled share reaches 10%): Lv 10–13 took 8 / 14 / 21 / 31 (were 12 / 18 / 25 / 34), so the first tier-2 items lift a level; the step from 5 to 12 was a cliff the top fighter sat at for weeks. The anchors (Lv 9 / 14 / 18 / 20, D-0300) stay.
 
 ### Baskets, Morale and Terror (D-0299, D-0300, D-0302)
 
@@ -98,21 +101,21 @@ All sketches; the decision named is the one each number serves.
 |---|---|
 | Basket Q (per need, per merc, per week) | **0.15 units**, split across the goods that merc gets; a short good is shared out by the part the stock covers and keeps its share (E-0043 round 8b) |
 | Basket by need tier served (all items) | a unit averages 1 / 1.75 / 2.7 / 4.3 WP at T1 / T2 / T3 / T4, so a merc's need costs 0.15 / 0.26 / 0.41 / 0.65 WP a week |
-| Captive dread basket | 2Q per dread (Keep, Discipline) = 4Q, two thirds of a merc's 6Q |
-| Terror | each served dread item gives 2 × its tier; Discipline adds the Captive masters' service; Keep adds the Yard's effectiveness |
+| Thrall dread basket | 2Q per dread (Keep, Discipline) = 4Q, two thirds of a merc's 6Q; captives in the pens draw none (D-0428) |
+| Terror | each served dread item gives 2 × its tier; Discipline adds the Thrall masters' service; Keep adds the Yard's effectiveness |
 | Terror needed per level | the Morale column above |
 
 ### Prestige (D-0292, D-0300, D-0307)
 
 | Source | Prestige held |
 |---|---|
-| Each building standing | 3 |
-| Each upgrade owned (each slot copy, room and cell) | 1 |
+| ~~Each building standing~~ | 0: removed (D-0363, BT-001; was 3) |
+| Each upgrade owned that holds Prestige (each capped slot copy, room and cell; not an unlimited Job's slot, D-0455, nor an output boost, D-0453) | 1 |
 | Each relic placed | its star (1–5) |
-| A **staffed** Prestige building | 10 × its tier + 20 × Σ worker W × (1 + building mods) ÷ the Job's max slots |
+| A **staffed** Prestige building | 13 × its tier + 26 × Σ worker W × (1 + building mods) ÷ the Job's max slots (BT-001, E-0101: was 10 and 20, the offset for the removed blanket 3) |
 | Unique bonus (not walked) | 20% × the building's max × x ÷ (x + k), k = the stat around week 120 |
 
-A maxed, well-staffed Prestige building holds about 220 plus its bonus (replaces prestige.md's "about 80"). Unstaffed, it holds nothing (D-0300).
+The Prestige ladder (D-0366, D-0367, E-0101): rung k at 30 + 11k + 0.5k² held, plus 16 from rung 1 on (30, 58, 70, 84, 98, 114 …; D-0478, E-0143: was 32; 30 is still above a lone staffed Library at 26 to 28 in weeks 1-4, so the baseline never pays it, and the Library plus two Prestige-holding buys reach it in weeks 2 to 4; the 16 puts rung 1 beyond the second Prestige source's lump), the first a 3★ recruit Unknown, then gold, goods, gold and a prize in a cycle, the prizes a relic, a captive and a recruit at 3★ rising ½★ a round to 4★, no Material (D-0426 item 4, D-0443 after D-0366, [prestige.md](prestige.md) "The ladder"; a captive prize pays a recruit before the pens); paid once, on the weekly recount. A maxed, well-staffed Prestige building holds about 220 plus its bonus (replaces prestige.md's "about 80"). Unstaffed, it holds nothing (D-0300).
 
 | Prestige cost | Value |
 |---|---|
@@ -121,7 +124,8 @@ A maxed, well-staffed Prestige building holds about 220 plus its bonus (replaces
 | Research, Captives / Production / Quest | 2 + 2 × depth + nodes bought in that section |
 | Tier step to T2 / T3 / T4 | 3 / 6 / 10 |
 | Any other node at T1 / T2 / T3 / T4 (yield, toggle, special, effectiveness) | 1 / 2 / 4 / 6 |
-| Job slot | 1 + copies already bought |
+| Job slot | 1 + copies already bought; an unlimited Job's slot 0 (D-0455, built: unlimited upgrades cost no Prestige) |
+| Output boost | 0, always (D-0453, built) |
 | Room or cell | 1 + copies bought past the start |
 | Relic-slot node | 3 |
 
@@ -140,13 +144,24 @@ From T2 up the goods are 0.6–0.75 × E-0038's (E-0039 round 2: goods walled 50
 - **Materials pay one rung below:** a tier-N cost is paid in the ladder's tier N−1 materials (T1 and T2 in wood; T3 in planks or stone; T4 in iron or clay). Each further slot copy +50%, room or cell copy +25%.
 - **Seed** for a raw gatherable's yield: 3 units of the good (Market price if not in stock).
 
+### Output boosts (D-0453, accepted, built; every number a placeholder for the balancer)
+
+| | Value |
+|---|---|
+| Output per copy | +20% of that good's base output at that building: factor 1 + 0.2 × copies^p, p 1 (additive; p under 1 is diminishing, the balancer's) |
+| First copy | 80 / 160 / 320 / 640 g by the good's tier T1–T4 (the E-0122 mock's) |
+| Each next copy | × 1.25 |
+| Prestige, goods | none; no cap |
+
+BT-008's band: the next copy about 4 to 8 weeks of that tier's surplus, no steep exponential. The auto-player buys one only from gold its goal does not need, the fastest payback first (at last week's making, within 30 weeks); the bench prints copies, gold and each good's end factor. Open for the balancer: percent, growth, diminishing or not, production inflation against the need baskets and the Prestige ladder (D-0453 item 5).
+
 ### Housing (D-0300, D-0318)
 
-Dormitory 4 rooms at start, up to 8 / 12 / 16 / 20 by tier; Captive Quarters 2 cells, up to 4 / 8 / 12 / 16 (E-0039: hands, not goods, walled every need building at 6 / 10). Captive buildings are wanted once a need reaches tier 2, or sooner when the rooms are full.
+Dormitory 4 rooms at start, up to 8 / 12 / 16 / 20 by tier; Captive Quarters 2 cells (thralls, the few), up to 4 / 8 / 12 / 16 (E-0039: hands, not goods, walled every need building at 6 / 10). Captives' Yard pens (captives, the plenty, free): 4 when built, +4 a tier (sketch, D-0428, BT-011). Captive buildings are wanted once a need reaches tier 2, or sooner when the rooms are full.
 
 ### Quests (D-0305, D-0321)
 
-**Budget (WP)** = squad size × difficulty (easy 2.5, medium 4, hard 6) × W(min(level, 15)) × (1 + 0.05 × (level − 1)) × (1 + 0.15 × (star − 1)): a quest pays 2.5–6 weeks of its squad's bare home work (E-0039 round 2: medium 3.5 → 4 as its level rose by one, 0.04 → 0.05 a level; round 4: hard 5 → 6 as it moved to the medium's level, so its odds, about 54% against 76%, are worth taking). Per goer at 1★, in gold:
+**Budget (WP)** = squad size × difficulty (easy 2.5, medium 4, hard 6) × W(min(level, 15)) × (1 + 0.05 × (level − 1)) × (1 + 0.4 × (star − 1)) (D-0477, E-0139: was 0.15; a star is the richer quest): a quest pays 2.5–6 weeks of its squad's bare home work (E-0039 round 2: medium 3.5 → 4 as its level rose by one, 0.04 → 0.05 a level; round 4: hard 5 → 6 as it moved to the medium's level, so its odds, about 54% against 76%, are worth taking). Per goer at 1★, in gold:
 
 | Quest level | 1 | 3 | 5 | 7 | 9 | 12 | 14 | 16 | 18 | 20 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -154,12 +169,13 @@ Dormitory 4 rooms at start, up to 8 / 12 / 16 / 20 by tier; Captive Quarters 2 c
 | Medium | 40 | 75 | 115 | 161 | 213 | 301 | 366 | 413 | 437 | 460 |
 | Hard | 60 | 113 | 173 | 242 | 319 | 451 | 550 | 619 | 655 | 690 |
 
-- **Drops:** easy 1, medium 2, hard 3. A quarter are goods bundles: 20% of the medium's budget at the quest's level (round 5: of its own budget, hard's bulk goods ate its gold), counted at 50%, so the bundle is worth 40% of the budget at home (the **goods discount**: 2×). The rest are Unknowns: recruit 30%, captive 20%, relic 25%, material 25%. Floor 1★, +½★ at 25% + 10% a quest star above 1, another +½★ at 5% a quest star. The rest of the budget is gold.
+- **Drops:** easy 1, medium 2, hard 3. A quarter are goods bundles: 20% of the medium's budget at the quest's level (round 5: of its own budget, hard's bulk goods ate its gold), counted at 50%, so the bundle is worth 40% of the budget at home (the **goods discount**: 2×). D-0426 item 4: a plain slot pays gold 30% of the time (`P.quest.goldDropShare`), so Unknowns are 45% of the slots; their kinds are recruit 30, captive 20, Material 2 by weight (relic Unknowns are gone, D-0427). Materials are rare and gated by the forge (D-0426, D-0427); captive Unknowns are gated by the pens and common once they exist (D-0428); the split is the balancer's (BT-011). Quality (the lean budget, D-0472 item 1) 1★, +½★ at 25% + 10% a quest star above 1, another +½★ at 5% a quest star. The rest of the budget is gold.
 - **Squad size:** 2 once the second-best fighter reaches Lv 2, 3 once the third-best reaches Lv 6 (E-0039 round 4: off the top fighter's level, Lv 4 / 10 in round 3, squad 3 came with a third fighter at Lv 2–5).
-- **Quest level** follows the strongest squad's fighting level (each merc's best battle skill, gear decimals and attribute factor in, D-0332), not its merc level, taken as the level whose strength (HP × damage, the foe table's merc columns) is the squad's mean strength (E-0039 round 7: the plain mean let a Lv 6 third fighter pull the board from Lv 9 to Lv 7 under two Lv 11–12 fighters): easy at it − 1, medium and hard at it + 1 (E-0039 round 6: with D-0324's heal after each fight the same squads won medium 96% and hard 88% at + 0, at + 1 86% and 68%); hard is 4 fights with 2 battle mods, never Regenerating with Single target or Evasive (round 5: those stall pairs set hard at 0% or ~100% by its mods more than its level; quests.md Open details). **A part level by difficulty** (E-0039 round 7; E-0043 round 8b): medium's foes × 1.1 and hard's × 1.0 in HP and damage (a whole level is 1.2 on each; round 7's 1.18 / 1.08 were set on the analytic estimate, and on the played-out odds left hard under 10% on 40–60% of boards and medium on 40%, at every squad size, `cli curve`): one whole level moved the board's hard odds for the board squad from 92% to 10% at the median (`board.ts`, 4 seeds, weeks 20–120), and these read medium 92%, hard 70% (playtest 5 asked for top-squad hard at 60–80%). The auto-player, choosing by expected value, then took easy 45% of weeks, medium 29%, hard 26%, and won 99%, 90% and 95% of them (round 7's exit bench). **The fighter curve** (`npm run -s cli -- curve`, E-0043 round 8b) prints the board's odds for the auto-player's squad by week band, squad size and difficulty: the mean, the share at 50% or more, the share under 10%, and the boards around each squad-size step.
+- **Quest level** follows the strongest squad's fighting level (each merc's best battle skill, attribute factor in, D-0332), not its merc level, taken as the level whose strength (HP × damage, the foe table's merc columns) is the squad's mean strength (E-0039 round 7: the plain mean let a Lv 6 third fighter pull the board from Lv 9 to Lv 7 under two Lv 11–12 fighters): easy at it − 1, medium and hard at it + 1 (E-0039 round 6: with D-0324's heal after each fight the same squads won medium 96% and hard 88% at + 0, at + 1 86% and 68%); hard is 4 fights with 2 battle mods, never Regenerating with Single target or Evasive (round 5: those stall pairs set hard at 0% or ~100% by its mods more than its level; quests.md Open details). **A part level by difficulty** (E-0039 round 7; E-0043 round 8b): medium's foes × 1.1 and hard's × 1.0 in HP and damage (a whole level is 1.2 on each; round 7's 1.18 / 1.08 were set on the analytic estimate, and on the played-out odds left hard under 10% on 40–60% of boards and medium on 40%, at every squad size, `cli curve`): one whole level moved the board's hard odds for the board squad from 92% to 10% at the median (`board.ts`, 4 seeds, weeks 20–120), and these read medium 92%, hard 70% (playtest 5 asked for top-squad hard at 60–80%). The auto-player, choosing by expected value, then took easy 45% of weeks, medium 29%, hard 26%, and won 99%, 90% and 95% of them (round 7's exit bench). **The fighter curve** (`npm run -s cli -- curve`, E-0043 round 8b) prints the board's odds for the auto-player's squad by week band, squad size and difficulty: the mean, the share at 50% or more, the share under 10%, and the boards around each squad-size step.
+- **Board threat (BT-003, D-0423, D-0424; E-0101, E-0102):** the foes' HP and damage also take a part level by difficulty, easy 1 / medium 0.94 / hard 0.92 (E-0101 had 1 / 1 / 0.95; a 0.03 step moves a card's shown odds by about 6 points), and by squad size 1 / 2 / 3, 1.4 / 1.12 / 1 (the founder alone out-fights the table). The shown odds of the squad a player would send read, over 8 seeds x 120 weeks, easy about 90 to 95%, medium 50 to 83% and hard 37 to 75% by 15-week band (seeds vary by 20 to 30 points). The cards are bimodal (a hard card is a sure win or out of reach far more often than in between; a larger fight luck, `formSpread` 0.7, and a smaller Weak/Resist swing did not change it), so a chooser who takes the best card it likely wins takes sure ones: the taken win rates stay 88 to 98%. The board shows the spread; what a careful player picks is theirs.
 - **Checks** (D-0324, D-0346, D-0325: stars never count; the attribute does): level = effective skill level × (1 + 0.05 × (attribute − 10)); pass = 70% + 65% × (level ÷ quest level − 1), clamped 5–95%: trained to the quest level 70%, with a 12–13 attribute about 77–80%, half the level 38%, no skill 5% (E-0039 round 6; rounds 4–5 counted the stars). The check-skill deal leads with up to 3 skills the board's squad answers (passes 50%+), drawn at random among all it answers, then skills someone on the roster answers, never a skill nobody holds (E-0043 round 8b: the random fill made 5% checks a recurring 48–84 g tax); each check takes a squad skill 70% of the time, else one of the rest (bring a specialist); a check fails the quest only if that squad passes it 50% or more (round 7: the top 3 by odds made nearly every check Nature or Athletics and gates at 48% were the only hard losses, playtest 5; round 5: about 3 in 4 checks asked a skill nobody in the squad held). A pass adds 10% of the budget; a fail cuts half that, 5% (E-0043 round 8b: a fair stake); the cut comes off the banked gold first.
 - **Wipe:** keeps what was banked, like a Retreat (E-0039 round 4, ruling c; was 20% of the gold).
-- **Quest star:** 1★; the War Room's effectiveness adds odds of 2★ and 3★ (each tier step about +15% for a star).
+- **Quest star:** 1★; the War Room's effectiveness adds odds of 2★ and 3★ (each tier step +20% for a star; D-0477, was 15%). A star raises the foes' HP and damage ×1.05 (D-0477, E-0138: was ×1.1, half a level, which made the War Room spec a trap) and the budget +40%; a drop's ½★ odds are 25% + 30% a quest star above 1, the second ½★ 15% a quest star (D-0477: was 10% and 5%), so the quest star carries the tickets' rise over the game.
 
 **Unknown value** R(★, L) = 20 gold × 1.6 a half star above 1★ × (1 + 0.15 × (L − 1)):
 
@@ -169,12 +185,12 @@ Dormitory 4 rooms at start, up to 8 / 12 / 16 / 20 by tier; Captive Quarters 2 c
 | 10 | 47 | 75 | 120 | 193 | 308 | 493 | 789 | 1,262 | 2,019 |
 | 20 | 77 | 123 | 197 | 315 | 505 | 807 | 1,292 | 2,067 | 3,307 |
 
-- **Sell floor:** an Unknown sells at R of its floor star; a revealed relic or material at R of its star and level; a captive (Unknown or revealed) at R, × (1 + 0.15 × (captive level − 1)) once revealed (E-0039 round 3: at 1.5 × R an early captive sold for about four quests' gold).
+- **Sell floor:** an Unknown sells at its ticket value, built from its leans: R(base★, L) + R(1★, L) × Σ chance × worth, a starred lean's worth R(★)/R(1★) − 1, an unstarred one 0.5, base★ 1 for a unit and the inherent star for a Material (a captive Unknown × the captive multiplier, 1; D-0472 item 5); a revealed relic or material at R of its star and level; a revealed captive at R(1★) × unitWorth × (1 + 0.15 × (best BASE skill − 1)), unitWorth = 1 + 0.11 × Σ (R(★)/R(1★) − 1) over its starred skills (D-0472 item 6; Claude's reading of D-0428, from D-0404 item 4; BT-011); a thrall at R(1★) × unitWorth × (1 + 0.15 × (thrall level − 1)), as shipped; R at the Unknown's level; the unit star prices nothing (D-0464 item 2) (E-0039 round 3: at 1.5 × R an early captive worker sold for about four quests' gold). A Captive buyer pays a fixed premium above the Market floor (D-0428; BT-011).
 - **Market:** buys at 2 × value, Unknowns and goods alike (a T1 unit 20 gold, a T4 unit 160); about 7 wares a week plus one plain 1★ recruit Stranger, and always every tier-1 good (wood first), the build materials up to its tier and, from Market T2, the goods of the built need buildings' items up to its tier, in bundles of 5 / 8 / 12 / 16 units by Market tier (E-0039 round 4, ruling e; round 5: gold buys Morale without a production chain). About 30% of the wares are 5-unit goods bundles, three in four of them a good the base uses or builds with (its served goods and the build materials up to its next tier step); quest goods drops lean the same way (E-0039 round 2: gold piled while the base waited on wood, and the Market showed a given good about once in 30 weeks). **Without a Trader (D-0329)** only the small stock sells: the plain 1★ recruit, the first 2 of the week's wares and the standing goods in 5-unit bundles. **Premium tickets** (with a Trader at work): 1 per Market tier, at the roster's top level, the floor-star row 2 above the wares' plus ½★ (never the plain 1★), at 4 × value, the late gold sink (sketch 3–5×; E-0044).
 
 ### Foes by quest level (D-0297, D-0315)
 
-Bare merc at level L (CON 10): HP 100 × 1.2^(L−1); base damage 10 × 1.2^(L−1) a second per 100%/s of ability. The foe table scales with g(L) = 1.2^(L−1) × lead(L) × 1.1^(quest star − 1), with **lead(L) = 1 + 0.02 × (L − 3)** past Lv 3: the foes run ahead of skill alone, 14% at Lv 10, 30% at Lv 18, for gear, Morale and the answers (10–40%) to close.
+Bare merc at level L (CON 10): HP 100 × 1.2^(L−1); base damage 10 × 1.2^(L−1) a second per 100%/s of ability. The foe table scales with g(L) = 1.2^(L−1) × lead(L) × 1.05^(quest star − 1) (D-0477: was 1.1), with **lead(L) = 1 + 0.02 × (L − 3)** past Lv 3: the foes run ahead of skill alone, 14% at Lv 10, 30% at Lv 18, for relics, Morale and the answers (10–40%) to close.
 
 | Quest level | 1 | 3 | 5 | 8 | 10 | 12 | 14 | 16 | 18 | 20 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -188,24 +204,27 @@ A fight's foes share the totals (2–4 foes; Swarm 5, Single target 1); a boss t
 
 **The analytic estimate** (`estimateFight`, `quickQuest`) is calibrated against the sim (E-0039 round 4, `calib.ts` on real auto-player squads; refit in round 7 with the mods' threat in), `P.fight.estimateCal` = [fight length, foe damage a second], sim ÷ the raw estimate: by squad size 1 / 2 / 3: [1.11, 0.99] / [1.15, 0.97] / [1.1, 0.59]; then × each battle mod: Swarm [1.04, 1.09], Single target [0.96, 1.06], Evasive [1.08, 1.19], Thorns [1.01, 1.12], Regenerating [1.24, 1.15] (each mod's foe damage set so the quest estimate meets the sim by mod, `modwin.ts`: at the fight fit Swarm and Regenerating hards read 74–80% against the sim's 56–60%). Win chance = 1 / (1 + (ratio ÷ 1.5)^−3); a quest carries 1.1 × each fight's HP loss to the next, then D-0324's 15% heal (E-0039 round 6). A Regenerating fight stalls (counted lost) when the squad's damage on one foe can't outpace the toughest foe's regeneration alone (round 7: a boss with Immune Physical + Regenerating read 93% and stalled). Refit with `calib.ts` and `modwin.ts` whenever the foes, abilities or mods change.
 
-### Tickets, gear, forge (D-0289, D-0300, D-0304)
+### Tickets and the forge (D-0289, D-0300, D-0427)
 
-- **Inn:** 1 recruit Stranger per staffed week. Floor-star row = 1 + the Inn's output above 1, a row a point, as the Market's Trader (D-0300: output = E × the Recruiter's W, so tiers, toggles, effectiveness nodes, a relic and the Recruiter's Leadership, attribute counted by D-0325, all count; the audit found tiers and toggles alone) (v4's rows, % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★): I 90/8/2 · II 82/12/5/1 · III 74/15/7/3/1 · IV 66/17/9/5/2/1 · V 58/19/11/6/4/1.5/0.5 · VI 50/21/13/8/5/2/1 · VII 43/22/14/10/6/3.5/1.5. Never a 5★ floor.
-- **Pull ladder** stop chances: as quests.md (v4).
-- **Gear mod:** +0.6 skill levels a star (+3 at 5★); mod counts as quests.md; forge outcomes 70 / 20 / 5 / 5%.
-- **Forge cost** = 30 gold × (1 + 0.15 × (L − 1)) × 1.3^(★ − 1): 30 at L1 1★, 119 at L10 3★, 330 at L20 5★.
+- **Inn:** 1 recruit Stranger per staffed week. Quality-star row (the lean budget, D-0472 item 1) = 1 + the Inn's output above 1, a row a point, as the Market's Trader (D-0300: output = E × the Recruiter's W, so tiers, toggles, effectiveness nodes, a relic and the Recruiter's Leadership, attribute counted by D-0325, all count; the audit found tiers and toggles alone) (v4's rows, % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★): I 90/8/2 · II 82/12/5/1 · III 74/15/7/3/1 · IV 66/17/9/5/2/1 · V 58/19/11/6/4/1.5/0.5 · VI 50/21/13/8/5/2/1 · VII 43/22/14/10/6/3.5/1.5. Never a 5★ quality.
+- **Pull ladder** stop chances: as quests.md (v4); Materials only, units have none (D-0466 item 8).
+- **Forge cost** starts at 30 gold × (1 + 0.15 × (L − 1)) × 1.3^(★ − 1): 30 at L1 1★, 119 at L10 3★, 330 at L20 5★, plus the picks' share (balancer; [forge.md](forge.md), D-0427).
 
-### Injuries, healing, captives (D-0299, D-0305)
+### Injuries, healing, captives and thralls (D-0299, D-0305, D-0428)
 
 - **Heal after each fight** (D-0324): each merc in the squad regains 15% of max HP after every won fight of a run (the downed from 1 HP), capped at max; injuries stay.
+- **HP heals fully when the squad comes home** (D-0305, D-0450), at no Herb cost; only injuries carry between quests, **except the Medicine shortage** (D-0451, built): from week 1, if every Medicine good is out of stock when the squad comes home, the wounded do not heal that week and their HP carries (Week plan and home report: "no medicine: the wounded stay wounded"). The balancer keeps it rare for a sensible player: the bench counts the unhealed weeks (BT-006). Open (the balancer's, D-0451): whether "out" means every Medicine good or only Herbs, and whether all or part of the wounded stay wounded.
 - **Healing:** one injury needs 2 + the merc's level WP. A Patient heals 0.4 of an injury a week with no Doctor (round 5, was 0.2); the Doctor adds 2.5 × the Infirmary's output, split by the Patients (max 2); the Infirmary's mods (tiers, effectiveness, toggles) scale both (E-0039 round 4, ruling d: at 1 × output, 1.7–2.8 WP a week against 9–12 an injury). A Lv 10 fighter's injury heals in about 1–2 weeks with a Lv 5–10 Doctor, about 2–3 with none.
-- **Captives:** no wage; their only upkeep is the dread baskets (4Q); Terror needs the Morale table. Captive Unknowns are 20% of Unknown drops.
+- **Thralls:** no wage; their only upkeep is the dread baskets (4Q); Terror needs the Morale table. **Captives:** no wage and no upkeep in the pens (D-0428). Captive Unknowns weigh 20 of the Unknown drops' 52 (with the pens), dealt only once the pens are built (D-0428).
+- **Semi-optional (D-0428, BT-011):** an auto-player that never builds the pens and never forges must still reach every Prestige rung, later than one that uses them. The upgrade fee, the Captive buyer's premium and rate, and the Pit lesson rate are BT-011's.
 
 ### Starting state (D-0309)
 
-60 gold and 6 WP of wood: the Library (2 WP + 25 g) in week 1 plus about 4 weeks of wages (3 Lv 1 mercs at 2 gold). The opening Prestige (the 3 starting buildings at 3 each, 9; D-0349) covers the Mess Hall research (4) and the first Prestige research (5).
+100 gold and 16 wood (D-0478, E-0143, E-0144: was 60 gold and 9 wood): the Library, the Farm, the water yield, the Mess Hall and the second Prestige building (2 WP + 25 g each, the yield 1 WP + 15 g) in weeks 1 to 4 plus the Hygiene ration and a few weeks of wages; at 9 wood and 60 gold the Mess Hall came in weeks 8-12 on poor seeds (Morale -2 through the first winter) and the first rung in weeks 5-11. **Opening stock (D-0452, built):** one tier-1 ration good per basic need: Food (vegetables), Water, Herbs, Clothing (linen) and Wood (Hygiene's hot bath, in the 16), for the opening weeks before the Farm, a water source, the Work Yard, the Hunter's Lodge and a linen source keep the rations up; placeholders until the balancer sets them (runway for a sensible player, but the starting Jobs matter): vegetables 1.8 and water 1.8 (about 4 weeks of the starters' 0.45 a week, out first), herbs 3 and linen 3 (about 7 weeks), wood 16 (D-0478: the opening's builds plus the Hygiene ration; the Work Yard keeps gathering it) (params `P.start.stock`), and the 3 starters' five rations come out of it from week 1. Whether the Clothing ration is linen or basic clothes is a placeholder (D-0452 item 3). The opening Prestige (the 3 starting buildings at 3 each, 9; D-0349) covers the Mess Hall research (4) and the first Prestige research (5).
 
 ## 4. The rough path (a sketch, never a target; D-0321 principle 2)
+
+This walk predates D-0428: its captives are the shipped captive workers, today's thralls.
 
 A sensible player, walked with `walk.mjs` (iteration 17): one quest a week (hard every third week, easy while a goer has 2 injuries); a goal list per tier (rooms, then Prestige buildings, the relic-slot node and Market at tier 2, Prestige tiers and toggles, need buildings and items with the production they need, captives from tier 2, quest buildings); a worker pulled for a material chain; one Prestige building per 5 workers; idle gold staffs the Trader, buys up to 4 relics a week and buys missing goods at the Market. Combat is not simmed: win odds 92 / 78 / 55% by difficulty.
 
@@ -246,7 +265,7 @@ A sensible player, walked with `walk.mjs` (iteration 17): one quest a week (hard
 - **Weeks 90–180:** tier 3 opens; growth slows to about 1 level in 30 weeks for the top merc.
 - **Weeks 180–240:** Lv 17–18; the first tier-4 items wait on Prestige and gold (median need tier still 3 at week 240); goods pile.
 
-**Risks the walk found** (for the bench): manpower, not goods, is the wall (one worker per need building and per Prestige building; rooms and captive cells gate growth); Prestige is a held level, so every non-Prestige buy is net negative and an early wrong buy can lock the opening until Disable; gold peaks mid-game (median about 10k) and goods pile late (about 1.9k WP) because tier 4 runs late; Prestige dips when its workers quest; a run whose two fighters are injured lives on easy quests until the Infirmary stands.
+**Risks the walk found** (for the bench): manpower, not goods, is the wall (one worker per need building and per Prestige building; rooms and thrall cells gate growth); Prestige is a held level, so every non-Prestige buy is net negative and an early wrong buy can lock the opening until Disable; gold peaks mid-game (median about 10k) and goods pile late (about 1.9k WP) because tier 4 runs late; Prestige dips when its workers quest; a run whose two fighters are injured lives on easy quests until the Infirmary stands.
 
 ## Next fast pass — after the new-feature stage (D-0363)
 

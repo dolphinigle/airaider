@@ -5,18 +5,23 @@
 import { P, levelValue, workW } from '../params';
 import { chance, int, pick, shuffle, weighted } from '../rng';
 import { BATTLE_MODS, DAMAGE_TYPES, FAMILIES, FAMILY_TYPES, GOODS, WORK_SKILLS, type BattleMod, type DamageType, type Family, type SkillName } from '../data';
-import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode, TicketKind } from '../types';
+import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode, TargetKind, TicketKind } from '../types';
 import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
-import { abilityLevel, newTicket, ticketValue } from '../roster';
+import { abilityLevel, drawKind, kindWeight, newTicket, plainTicketValue, ticketKinds, ticketValue } from '../roster';
 import { buildingOutput, goodValue, ownGoods } from '../base';
+import { questStamp } from '../events/read';
 import { checkChance } from './run';
 
 export const DIFFS: Difficulty[] = ['easy', 'medium', 'hard'];
-export const TICKET_KINDS: TicketKind[] = ['recruit', 'captive', 'relic', 'material'];
-export type TargetKind = 'gold' | TicketKind | 'goods';
-export const TARGET_KINDS: TargetKind[] = ['gold', ...TICKET_KINDS, 'goods'];
+/** A plain drop slot's kinds: gold, goods or an Unknown of a kind dealt now (roster's ticketKinds: D-0427 no relic, a Material only once the forge stands, D-0428 a captive only once the pens stand). */
+export type DropKind = 'gold' | TicketKind | 'goods';
+/**
+ * The War Room's targetable reward kinds (D-0305). D-0426 item 4 (Claude's reading): a Material is a rare find, never ordered, so
+ * it is not a target (a ticked Material guaranteed one a week); it drops only from the plain kind roll.
+ */
+export const TARGET_KINDS: TargetKind[] = ['gold', 'recruit', 'captive', 'goods'];
 
 /**
  * Squad size by the game's progress, 1 → 2 → 3 (D-0293), never above the roster. balance.md (E-0039 r4): size n once the
@@ -87,8 +92,8 @@ const strengthAt = (level: number): number => levelValue(level, 'mercHp') * leve
  * quests.md Open details: the level of the strongest squad of the card's size (by Power, then level), as the level whose
  * strength is the squad's mean strength (E-0039 r7: the plain mean of levels let a weak third fighter pull the board two
  * levels below the top two, and squad 3 made the game easy, playtest 5; foes are sized per member, so the board matches
- * the squad's total strength). A merc's fighting level is its best battle skill's ability level (trained, gear decimals
- * and attribute factor in; D-0298, D-0304, D-0332), else its level: merc levels also grow from home work, battle skills only from fights.
+ * the squad's total strength). A merc's fighting level is its best battle skill's ability level (trained, its
+ * attribute factor in; D-0298, D-0332), else its level: merc levels also grow from home work, battle skills only from fights.
  */
 export function squadLevel(s: GameState, size: number): number {
   const top = boardSquad(s, size);
@@ -123,19 +128,18 @@ const unitGold = (good: string): number => goodValue(good) * P.base.wpToGold;
 /** A goods bundle's budget value: its home value at the goods discount (D-0305: a quest pays 2× in goods). */
 const goodsValue = (good: string, qty: number): number => Math.round(qty * unitGold(good) * P.quest.goodsDiscount);
 
-/** A drop's floor star (balance.md): 1★, +½★ at 25% + 10% a quest star above 1, another +½★ at 5% a quest star. */
+/** A drop's quality star (balance.md; D-0466: its lean budget): 1★, +½★ at 25% + 10% a quest star above 1, another +½★ at 5% a quest star. */
 function dropStar(s: GameState, questStar: number): number {
   const d = P.quest.dropHalfStar;
   if (!chance(s.rng, d.base + d.perStar * (questStar - 1))) return 1;
   return chance(s.rng, d.second * questStar) ? 2 : 1.5;
 }
 
-/** An Unknown drop of `kind`, shrunk to 1★ if it overdraws `left`; null if even 1★ doesn't fit. */
+/** An Unknown drop of `kind` (its value from its leans, D-0466), a plain one (no leans) if it overdraws `left`; null if even a plain one doesn't fit. */
 function ticketDrop(s: GameState, kind: TicketKind, q: Quest, left: number): Drop | null {
-  let star = dropStar(s, q.star);
-  if (ticketValue({ kind, star, level: q.level }) > left) star = 1;
-  if (ticketValue({ kind, star, level: q.level }) > left) return null;
-  const ticket = newTicket(s, kind, star, q.level, 'quest');
+  if (plainTicketValue(kind, q.level) > left) return null;
+  let ticket = newTicket(s, kind, dropStar(s, q.star), q.level, 'quest');
+  if (ticketValue(ticket) > left) ticket = newTicket(s, kind, 1, q.level, 'quest', [], false);
   return { kind: 'ticket', ticket, value: ticketValue(ticket) };
 }
 
@@ -163,12 +167,16 @@ function wantedGoods(good: string, q: Quest): Drop {
   return { kind: 'goods', good, qty, value: goodsValue(good, qty) };
 }
 
-/** The kind roll for a plain drop (balance.md weights), tilted by the War Room's ticked kinds (D-0305: kind only, never the item). */
-function dropKind(s: GameState, tilt: TargetKind[]): TargetKind {
-  const q = P.quest, unknown = 1 - q.goodsDropShare, total = Object.values(q.unknownKinds).reduce((a, b) => a + b, 0);
-  const base = (k: TargetKind): number =>
-    k === 'gold' ? (tilt.includes('gold') ? q.targetGoldWeight : 0) : k === 'goods' ? q.goodsDropShare : (unknown * (q.unknownKinds[k] ?? 0)) / total;
-  return weighted(s.rng, TARGET_KINDS, k => base(k) * (k !== 'gold' && tilt.includes(k) ? q.targetTilt : 1));
+/**
+ * The kind roll for a plain drop: gold P.quest.goldDropShare, goods goodsDropShare, the rest an Unknown by the dealt kinds' weights
+ * (D-0426 item 4: drops are mostly gold and goods, a Material rare), tilted by the War Room's ticked kinds (D-0305: kind only, never
+ * the item; ticked gold adds targetGoldWeight).
+ */
+function dropKind(s: GameState, tilt: readonly string[]): DropKind {
+  const q = P.quest, unknown = 1 - q.goodsDropShare - q.goldDropShare, kinds = ticketKinds(s), total = kinds.reduce((a, k) => a + kindWeight(s, k), 0);
+  const base = (k: DropKind): number =>
+    k === 'gold' ? q.goldDropShare + (tilt.includes('gold') ? q.targetGoldWeight : 0) : k === 'goods' ? q.goodsDropShare : (unknown * kindWeight(s, k)) / total;
+  return weighted(s.rng, ['gold', ...kinds, 'goods'] as DropKind[], k => base(k) * (k !== 'gold' && tilt.includes(k) ? q.targetTilt : 1));
 }
 
 /** One quest's skeleton: level, star, family, mods, the node line (D-0305, D-0310). Drops and gold come after (fillRewards). */
@@ -234,7 +242,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
  * split evenly over the fights (quests.md Open details "Gold on the line"). `wanted`: the War Room's targeted drop, rolled
  * first. Drops sit on nodes; the boss's node always holds one (quests.md Open details "Drop count").
  */
-function fillRewards(s: GameState, q: Quest, wanted: Drop | null, tilt: TargetKind[]): void {
+function fillRewards(s: GameState, q: Quest, wanted: Drop | null, tilt: readonly string[]): void {
   const drops: Drop[] = [];
   let left = q.budget;
   if (wanted) { drops.push(wanted); left -= wanted.value; q.targeted = true; }
@@ -243,7 +251,7 @@ function fillRewards(s: GameState, q: Quest, wanted: Drop | null, tilt: TargetKi
     const kind = dropKind(s, tilt);
     if (kind === 'gold') continue;
     let d = kind === 'goods' ? goodsDrop(s, q, left, goods) : ticketDrop(s, kind, q, left);
-    if (!d && kind === 'goods') d = ticketDrop(s, pick(s.rng, TICKET_KINDS), q, left); // no good fits: an Unknown instead
+    if (!d && kind === 'goods') d = ticketDrop(s, drawKind(s), q, left); // no good fits: an Unknown instead, by the kinds' weights (a Material stays rare)
     if (d) { drops.push(d); left -= d.value; }
   }
   const order = shuffle(s.rng, drops);
@@ -261,7 +269,7 @@ function fillRewards(s: GameState, q: Quest, wanted: Drop | null, tilt: TargetKi
 function wantedDrop(s: GameState, board: Quest[]): { quest: Quest; drop: Drop } | null {
   const t = s.quest.target;
   if (!targetingOpen(s)) return null;
-  const kinds = TICKET_KINDS.filter(k => t.kinds.includes(k));
+  const kinds = ticketKinds(s).filter(k => t.kinds.includes(k as TargetKind)); // D-0426 item 4: never a Material (not a target kind)
   if (t.good && GOODS[t.good]) {
     const good = t.good, fits = board.filter(q => wantedGoods(good, q).value <= q.budget);
     if (!fits.length) return null;
@@ -270,7 +278,7 @@ function wantedDrop(s: GameState, board: Quest[]): { quest: Quest; drop: Drop } 
   }
   if (!kinds.length) return null;
   const kind = pick(s.rng, kinds);
-  const fits = board.filter(q => ticketValue({ kind, star: 1, level: q.level }) <= q.budget);
+  const fits = board.filter(q => plainTicketValue(kind, q.level) <= q.budget);
   if (!fits.length) return null;
   const quest = pick(s.rng, fits), drop = ticketDrop(s, kind, quest, quest.budget)!;
   return { quest, drop };
@@ -286,6 +294,8 @@ export function makeBoard(s: GameState): Quest[] {
   const wanted = wantedDrop(s, board);
   const tilt = targetingOpen(s) ? s.quest.target.kinds : [];
   for (const q of board) fillRewards(s, q, wanted?.quest === q ? wanted.drop : null, tilt);
+  const stamp = questStamp(s); // D-0406: Quest Danger / Boon, stamped on each card so the odds, the foes and the gold all read the same
+  for (const q of board) Object.assign(q, stamp);
   for (const q of board) questRequest(s, q); // ui-ai.md: one quest card call per board quest
   return board;
 }
@@ -293,4 +303,4 @@ export function makeBoard(s: GameState): Quest[] {
 /** Sum of a quest's drop values and gold: equals its budget as generated (quests.md checklist 4). */
 export const questValue = (q: Quest): number =>
   q.nodes.reduce((a, n) => a + (n.drop?.value ?? 0) + (n.kind === 'fight' ? n.gold : 0), 0);
-export const questGold = (q: Quest): number => q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0);
+export const questGold = (q: Quest): number => Math.round(q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0) * (q.goldMult ?? 1)); // D-0406: Favourable Omens

@@ -1,55 +1,59 @@
 // Building card (D-0303, D-0307, D-0308, D-0317, D-0320; the mock's S.building): the four tier images with the current one
 // marked; what it does, efficiency and last week's output; its Jobs (assign / remove); the production checklist; toggles; the
-// relic slot; the War Room's targeting; a theme (AI on); the upgrade tree in tier columns (Buy); its Prestige entries (Disable).
+// relic slot; the War Room's targeting; a theme (AI on); its Prestige entries (Disable); what Research can buy for it, with the link
+// there (D-0462 item 7: the card has no upgrade list; every upgrade and boost is bought on Research).
 
 import { useState } from 'react';
 import type { GameState } from '../../engine/types';
 import { BUILDINGS, JOBS } from '../../engine/data';
-import { NEED_OF, activeNodes, activeTier, costText, nodeState, treeOf, unlockedGoods } from '../../engine/index';
-import { nodeCost } from '../../engine/base/tree';
-import { findChoice, goodIcon, r1 } from '../look';
-import { ChoiceBtn } from '../ui';
+import { NEED_OF, P, PIT, YARD, activeNodes, activeTier, captiveLesson, penCap, pitOutput, pitStudents, researchOutline, treeOf, unlockedGoods } from '../../engine/index';
+import { focusResearch } from '../researchView';
+import { SKILL_ICON, byId, findChoice, goodIcon, r1 } from '../look';
+import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
 import { JobCard } from './Jobs';
-import { BuildingPic, RelicSlot, Rest } from './kit';
+import { BuildingPic, ChoiceSelect, RelicSlot, Rest } from './parts';
 import type { ScreenProps } from './props';
 
-const KIND_SUB: Record<string, string> = { eff: 'effectiveness', tier: 'building tier', slot: 'worker slot', room: 'one more', yield: 'yield', toggle: 'toggle', special: 'special', relic: 'relic slot' };
-
-function Tree({ s, name, cs, send }: { s: GameState; name: string } & Pick<ScreenProps, 'cs' | 'send'>) {
-  const b = s.base.buildings[name]!, act = activeNodes(s, b), tree = treeOf(name);
-  const label = (id: string): string => (id === 'b' ? name : tree.find(n => n.id === id)?.label ?? id);
+/** D-0428: the Captives' Yard's pens (the door to the Pens screen) and the Training Pit's captive lessons (set, switch, stop). */
+function CaptiveBox({ s, name, cs, send }: { s: GameState; name: string } & Pick<ScreenProps, 'cs' | 'send'>) {
+  const pens = byId(cs, 'pens');
+  if (name === YARD) return (
+    <div className="box">
+      <h3>Pens</h3>
+      <p>{s.roster.pens.length}/{penCap(s)} captives (+{P.captives.pensPerTier} pens a tier). Captives cost nothing and never work: train, sell, fill a Captive buyer or upgrade them to thralls.</p>
+      <ChoiceBtn c={pens} send={send} kind="small go">🔒 Open the Pens</ChoiceBtn>
+    </div>
+  );
+  if (name !== PIT) return null;
+  const seated = pitStudents(s), train = cs.filter(c => c.cmd.t === 'pitLesson' && c.cmd.skill), xp = Math.round(pitOutput(s) * P.captives.xpPerWp);
   return (
     <div className="box">
-      <div className="row spread"><h3>Upgrade tree</h3><span className="note small">the same tree Research opens (D-0307) · ◆ Prestige + materials + gold</span></div>
-      <div className="utree"><div className="ucols">
-        {[1, 2, 3, 4].map(t => (
-          <div key={t} className="ucol">
-            <span className="uh">Tier {t}{t === b.tier ? ' · now' : ''}</span>
-            {t === 1 && <div className="unode owned"><b>{name}</b><small>built</small></div>}
-            {tree.filter(n => n.tier === t).map(n => {
-              const st = nodeState(s, b, n, act), buy = findChoice(cs, 'buy', c => c.building === name && c.node === n.id);
-              const shownCost = st.blocked === 'maxed' ? nodeCost(name, n, Math.max(0, st.copies - 1)) : st.cost;
-              const on = act[n.id] ?? 0, dark = on < st.copies;
-              const owned = st.copies > 0 && (n.max === 1 || st.blocked === 'maxed');
-              const cls = dark ? 'owned off' : owned ? 'owned' : buy ? 'avail' : st.copies ? 'owned part' : 'locked';
-              const what = n.good && n.good !== n.label ? `${goodIcon(n.good)} ${n.good}` : n.consumes ? `uses ${n.consumes.join(' or ')}` : KIND_SUB[n.kind] ?? n.kind;
-              const count = n.max === 1 ? (st.copies ? (dark ? 'dark' : '✓ owned') : '') : `${st.copies}${n.max != null ? ` / ${n.max}` : ''}${dark ? ` (${on} on)` : ''}`;
-              return (
-                <button key={n.id} type="button" className={`unode ${cls}${n.kind === 'tier' ? ' tiernode' : ''}${n.max !== 1 ? ' repeat' : ''}`} disabled={!buy}
-                  title={buy ? buy.label : st.blocked ?? ''} onClick={() => buy && send(buy)}>
-                  <b>{n.label}</b>
-                  <small>{what}{count ? ` · ${count}` : ''}</small>
-                  <span className="cost">{st.blocked === 'maxed' ? 'Cost: ' : buy ? 'Buy: ' : 'Next: '}{costText(shownCost, s)}</span>
-                  {st.blocked && st.blocked !== 'maxed' && <i>{st.blocked}</i>}
-                  {n.parent !== 'b' && <i>↳ {label(n.parent)}</i>}
-                </button>
-              );
-            })}
-          </div>
-        ))}
-      </div></div>
-      <div className="legend"><span>green: owned</span><span>gold: buy now (click)</span><span>dashed: not yet (reason shown)</span><span>▲ tier step</span><span>stacked: repeatable</span></div>
+      <h3>Captive lessons</h3>
+      <p className="note">{seated.length}/{P.captives.pitSeats} seats · the Trainer's {r1(pitOutput(s))} WP = {xp} skill XP a week for each captive in a lesson ({P.captives.xpPerWp} XP a WP). Skill XP only: a captive has no level.</p>
+      {seated.map(c => {
+        const l = captiveLesson(s, c), stop = findChoice(cs, 'pitLesson', x => x.unit === c.id && x.skill === null);
+        return <div key={c.id} className="jslot"><Face m={c} /><div><b>{c.name}</b><span className="lvl">{SKILL_ICON[c.pitSkill!] ?? ''} {c.pitSkill} {c.skills[c.pitSkill!]?.level} · {l.why ? `paused: ${l.why}` : `+${l.xp} XP a week`}</span></div><ChoiceBtn c={stop} send={send} kind="small">Stop</ChoiceBtn></div>;
+      })}
+      <ChoiceSelect list={train} send={send} label="Train a captive" placeholder="+ Train a captive's skill…" render={c => c.label.replace(/ at the Training Pit/, '')} />
+      {!s.roster.pens.length && <p className="note small">No captives in the pens{s.base.buildings[YARD] ? '' : ` (build the ${YARD})`}.</p>}
+    </div>
+  );
+}
+
+/**
+ * D-0453, D-0462 item 7: the card buys nothing: its upgrades and output boosts are bought on Research. It sums up what can be
+ * bought there now and links to Research with this building open and in view.
+ */
+function UpgradesBox({ s, name, cs, send }: { s: GameState; name: string } & Pick<ScreenProps, 'cs' | 'send'>) {
+  const row = researchOutline(s).flatMap(g => g.rows).find(r => r.name === name), go = byId(cs, 'research');
+  if (!row) return null;
+  return (
+    <div className="box" data-testid="card-upgrades">
+      <h3>Upgrades</h3>
+      <p><b>{row.canBuy}</b> can buy · ∞ <b>{row.boosts.length}</b> boost{row.boosts.length === 1 ? '' : 's'}{row.best != null ? `, best pays back in ${row.best} wk` : ''}</p>
+      <ChoiceBtn c={go} send={c => { focusResearch(row.group, name); send(c); }} kind="small go">Upgrades on Research ▸</ChoiceBtn>
+      <p className="note small">Every upgrade (◆, goods and gold) and output boost (gold only, no ◆) is bought on Research.</p>
     </div>
   );
 }
@@ -172,14 +176,14 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
             <div className="box">
               <h3>Relic slot</h3>
               <RelicSlot s={s} cs={cs} send={send} slot={{ kind: 'building', building: name }} />
-              {!cs.some(c => c.cmd.t === 'placeRelic' || c.cmd.t === 'unplaceRelic') && !s.base.relicSlots && <p className="note">Closed: research Relic slots (once a building reaches tier 2).</p>}
             </div>
           )}
+          <UpgradesBox s={s} name={name} cs={cs} send={send} />
+          <CaptiveBox s={s} name={name} cs={cs} send={send} />
           {aiOn && name !== 'Dormitory' ? <Theme s={s} name={name} send={send} /> : null}
         </div>
       </div>
-      <Tree s={s} name={name} cs={cs} send={send} />
-      <Rest cs={cs} send={send} handled={['buy', 'toggle', 'tick', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil']} />
+      <Rest cs={cs} send={send} handled={['buy', 'toggle', 'tick', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson']} skip={['research']} />
     </section>
   );
 }

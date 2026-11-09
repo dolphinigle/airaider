@@ -1,23 +1,23 @@
 // Roster checklist tests: docs/design/mercs.md "Build checklist" (M1–M28) and the roster items of quests.md's (Q18–Q30).
 import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { choices, newGame, P, step, upgradeSave } from '../src/engine';
+import { choices, newGame, P, step } from '../src/engine';
 import {
-  artKey, attr, canLevelUp, effLevel, effLevelText, forgeCost, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newRelic, newTicket, sellables, sellThing,
-  skillLevel, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, weakBases,
+  artKey, attrTenths, canLevelUp, effLevel, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newTicket, sellables, sellThing,
+  skillLevel, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, weakBases, starCurve, unitStar, unitTicketStar, unitWorth,
 } from '../src/engine/roster';
 import { fightMerc } from '../src/engine/fight';
 import { consumeNeeds, makeBuilding, runHomeWork } from '../src/engine/base';
 import {
   ABILITIES, BATTLE_SKILLS, COMMON_SKILLS, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_ATTR, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
 } from '../src/engine/data';
-import type { Command, GameEvent, GameState, Merc, Run } from '../src/engine/types';
+import type { Command, GameEvent, GameState, Merc, Relic, Run } from '../src/engine/types';
 
 const game = (seed = 1): GameState => newGame({ seed });
-/** Many fresh mercs (and captives) from one game's rng. */
-function many(n: number, star = 1, captive = false): Merc[] {
-  const s = game(99);
-  return Array.from({ length: n }, (_, i) => newMerc(s, { star: star + (i % 9) * 0.5 > 5 ? star : star + (i % 9) * 0.5, captive }));
+/** Many fresh mercs (and thralls) from one game's rng; `star` above 1: each with a Guaranteed Smithing lean, stepping up from it (D-0466). */
+function many(n: number, star = 1, thrall = false): Merc[] {
+  const s = game(99), at = (i: number): number => (star + (i % 9) * 0.5 > 5 ? star : star + (i % 9) * 0.5);
+  return Array.from({ length: n }, (_, i) => newMerc(s, { leans: star > 1 ? [{ group: 'Skill', name: 'Smithing', star: at(i), strength: 'guaranteed' }] : [], thrall }));
 }
 /** Send a listed choice by id; fails the test if it is not listed or errors. */
 function by(s: GameState, id: string): { s: GameState; ev: GameEvent[] } {
@@ -47,52 +47,56 @@ describe('mercs.md checklist: levels, XP and Morale', () => {
     for (const sk of Object.values(after.skills)) expect(sk!.level).toBeLessThanOrEqual(20);
   });
 
-  it('M2/L12: full XP levels only on the click and only with the Morale the next level needs; blocked XP keeps accruing', () => {
+  it('M2/L12: full XP levels only on the click and only with the Morale the next level needs; blocked XP is held at one full bar (D-0390)', () => {
     let s = game();
     const m = s.roster.mercs[0]!;
-    m.level = 9; m.xp = 300; m.morale = P.morale.forLevel[10]! - 1; // Lv 10 needs 12
+    m.level = 9; m.xp = P.roster.xpToNext[9]! - 5; m.morale = P.morale.forLevel[10]! - 1; // Lv 10 needs 12
     s = onMerc(s, m.id);
     expect(listed(s, { t: 'levelUp' })).toBe(false);
     expect(step(s, { t: 'levelUp', unit: m.id }).events[0]!.t).toBe('error');
     weeklyXp(s, [{ unit: m.id, building: 'Farm', job: 'Farmer', wp: 1, made: {} }], false, []);
-    expect(s.roster.mercs[0]!.xp).toBeGreaterThan(300); // nothing lost, still filling
-    expect(s.roster.mercs[0]!.level).toBe(9);           // no auto level
+    expect(s.roster.mercs[0]!.xp).toBe(P.roster.xpToNext[9]!); // filled the bar and stopped
+    expect(s.roster.mercs[0]!.level).toBe(9);                  // no auto level
     s.roster.mercs[0]!.morale = P.morale.forLevel[10]!;
-    const xp = s.roster.mercs[0]!.xp;
     const r = by(s, 'lv');
     expect(r.s.roster.mercs[0]!.level).toBe(10);
-    expect(r.s.roster.mercs[0]!.xp).toBe(xp - P.roster.xpToNext[9]!); // the excess banks
+    expect(r.s.roster.mercs[0]!.xp).toBe(0);                   // nothing banked past the bar
   });
 
-  it('M3/L13: Morale for a lower level caps every trained skill there; level and HP stay; the cap lifts', () => {
+  it('M3/L13: Morale for a lower level caps every trained skill and the HP there (D-0390); level and wage stay; the cap lifts', () => {
     const s = game(), m = s.roster.mercs[0]!;
     m.level = 8;
     for (const sk of Object.values(m.skills)) sk!.level = 8;
-    const hp = maxHp(m);
+    m.moraleLevel = 20;
+    const hp = maxHp(m), pay = wage(m);
     m.moraleLevel = 3;
     for (const k of Object.keys(m.skills) as SkillName[]) expect(skillLevel(m, k)).toBe(3);
-    expect(maxHp(m)).toBe(hp);
+    expect(maxHp(m)).toBeLessThan(hp);                 // HP follows the working level
     expect(m.level).toBe(8);
+    expect(wage(m)).toBe(pay);                         // the wage follows the real level
     m.moraleLevel = 20;
     for (const k of Object.keys(m.skills) as SkillName[]) expect(skillLevel(m, k)).toBe(8);
+    expect(maxHp(m)).toBe(hp);
   });
 
-  it('M4: merc XP from work, the Trainee Job and the quest; skill XP only in the skill used', () => {
+  it('M4: merc XP from work, the Training Pit Trainee Job and the quest; skill XP only in the skill used', () => {
     const s = game(), [a, b, c] = s.roster.mercs as [Merc, Merc, Merc];
-    for (const m of [a, b, c]) { m.attrs.INT = 10; m.traits = m.traits.filter(t => !TRAIT_ATTRS[t.name]?.INT && t.kind !== 'race'); }
+    for (const m of [a, b, c]) { m.attrs.INT = 100; m.traits = m.traits.filter(t => !TRAIT_ATTRS[t.name]?.INT && t.kind !== 'race'); }
+    for (const m of [a, b, c]) m.morale = 1e9; // D-0390: support is not what this test is about
     const before = JSON.parse(JSON.stringify(a.skills)) as Merc['skills'];
     weeklyXp(s, [
       { unit: a.id, building: 'Farm', job: 'Farmer', wp: 1, made: {} },
-      { unit: b.id, building: 'Training Ground', job: 'Trainee', wp: 1, made: {} },
+      { unit: b.id, building: 'Training Pit', job: 'Trainee', wp: 1, made: {} },
     ], false, []);
     expect(a.xp).toBe(P.roster.workXp);
-    expect(b.xp).toBe(P.roster.traineeXp);
+    expect(b.xp).toBe(Math.min(P.roster.traineeXp, P.roster.xpToNext[1]!)); // the Lv 1 bar (20) holds one level of overflow at most (D-0390)
     expect(c.xp).toBe(0);
     for (const k of Object.keys(a.skills)) expect(a.skills[k as SkillName]!.xp > 0).toBe(k === 'Nature'); // the Farmer's skill only
     expect(before.Nature!.xp).toBe(0);
     const q = s.quest.board[1]!;
     s.quest.run = { quest: q, squad: [c.id], at: q.nodes.length, hp: {}, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: { [c.id]: ['Athletics', 'fight:Cooking'] }, log: [], result: 'win' } as Run;
-    c.skills.Cooking ??= { star: 1, level: 1, xp: 0 };
+    c.level = 5; // the bar holds a level's worth (D-0390): room for a quest's XP
+    c.skills.Cooking ??= { star: 1, level: 4, xp: 0 }; c.skills.Cooking.level = 4; c.skills.Athletics!.level = 4;
     const cook = c.skills.Cooking.xp;
     weeklyXp(s, [], true, []);
     expect(c.xp).toBe(Math.round(P.roster.questXp.medium! * (1 + P.roster.questXpPerLevel * (q.level - 1))));
@@ -102,7 +106,7 @@ describe('mercs.md checklist: levels, XP and Morale', () => {
 
   it('M5: skill XP is cut to 20% for the first level past the star cap and 2% for the next', () => {
     const m = game().roster.mercs[0]!, ev: GameEvent[] = [];
-    m.level = 20;
+    m.level = 20; m.morale = 1e9;
     m.skills.Mining = { star: 1, level: 5, xp: 0 }; // 1★ cap 5
     gainSkillXp(m, 'Mining', 10, ev);
     expect(m.skills.Mining!.xp).toBeCloseTo(2);
@@ -124,12 +128,10 @@ describe('mercs.md checklist: levels, XP and Morale', () => {
     expect(starCap(5)).toBe(20);
   });
 
-  it('M7/Q26: effective level = trained + gear decimals, unrounded; caps touch only the trained part', () => {
+  it('M7: effective level = the trained level after its caps (D-0427: no kit decimals)', () => {
     const s = game(), m = s.roster.mercs[0]!;
     m.level = 4; m.skills.Mining = { star: 1, level: 4, xp: 0 }; m.moraleLevel = 2;
-    const kit = { id: 'g1', name: 'Kit', star: 2, level: 1, mods: [{ skill: 'Mining' as SkillName, star: 1.5 }], forged: true, owner: m.id, flavor: '' };
-    m.gear = { worn: kit.id, locker: [kit] };
-    expect(skillLevel(m, 'Mining')).toBeCloseTo(2 + 1.5 * P.gear.modPerStar); // 2.9, not rounded
+    expect(skillLevel(m, 'Mining')).toBe(2); // Morale's cap
   });
 });
 
@@ -166,18 +168,21 @@ describe('mercs.md checklist: rolling a merc', () => {
       expect(new Set(b.mods.map(x => x.mod + (x.type ?? ''))).size).toBe(b.mods.length);
     }
   });
-  it('the merc star tilts skill stars up', () => {
-    const lo = many(300, 1).flatMap(m => Object.values(m.skills).map(v => v!.star).filter(x => x > 1));
-    const s = game(5), hi = Array.from({ length: 300 }, () => newMerc(s, { star: 4 })).flatMap(m => Object.values(m.skills).map(v => v!.star).filter(x => x > 1));
+  it('D-0464 item 1: every free skill star rolls on one fixed curve; a lean on one skill tilts no other', () => {
     const avg = (xs: number[]): number => xs.reduce((a, b) => a + b, 0) / xs.length;
-    expect(avg(hi)).toBeGreaterThan(avg(lo) + 0.5);
+    const free = (ms: Merc[]): number[] => ms.flatMap(m => Object.entries(m.skills).filter(([k, v]) => k !== 'Smithing' && v!.star > 1).map(([, v]) => v!.star));
+    const s = game(5), lo = free(many(600, 1)), hi = free(Array.from({ length: 600 }, () => newMerc(s, { leans: [{ group: 'Skill', name: 'Smithing', star: 5, strength: 'guaranteed' }] })));
+    const curveMean = starCurve().reduce((a, [x, p]) => a + x * p, 0);
+    expect(Math.abs(avg(lo) - avg(hi))).toBeLessThan(0.1);
+    // the free stars sit near the curve's mean (a minimum-star skill can be raised to its minimum, D-0298)
+    expect(Math.abs(avg(lo) - curveMean)).toBeLessThan(0.15);
   });
-  it('M11: attributes roll 5–15; only traits and injuries shift them', () => {
-    for (const m of ms) for (const v of Object.values(m.attrs)) { expect(v).toBeGreaterThanOrEqual(5); expect(v).toBeLessThanOrEqual(15); }
+  it('M11: attributes roll 5.0–15.0 in whole tenths; only traits and injuries shift them', () => {
+    for (const m of ms) for (const v of Object.values(m.attrs)) { expect(Number.isInteger(v)).toBe(true); expect(v).toBeGreaterThanOrEqual(50); expect(v).toBeLessThanOrEqual(150); }
     const m = { ...ms[0]!, traits: [] as Merc['traits'] };
-    expect(attr(m, 'STR')).toBe(m.attrs.STR);
+    expect(attrTenths(m, 'STR')).toBe(m.attrs.STR);
     const hurt = { ...m, injuries: [{ name: 'Broken Arm', attr: 'STR' as const, wp: 0, week: 1 }] };
-    expect(attr(hurt, 'STR')).toBe(m.attrs.STR - 4);
+    expect(attrTenths(hurt, 'STR')).toBe(m.attrs.STR - 40);
   });
   it('M12/M13: one race, gender, background; 1–3 personality, never both ends; backgrounds shift no attribute', () => {
     for (const m of ms) {
@@ -189,17 +194,17 @@ describe('mercs.md checklist: rolling a merc', () => {
       expect(TRAIT_ATTRS[m.traits.find(t => t.kind === 'background')!.name]).toBeUndefined();
     }
   });
-  it('M28: with the AI off the engine alone builds valid captives too (the same generator)', () => {
-    for (const c of many(50, 1, true)) { expect(c.captive).toBe(true); expect(c.backstory).not.toBe(''); expect(c.level).toBe(1); expect(c.hp).toBe(maxHp(c)); }
+  it('M28: with the AI off the engine alone builds valid thralls too (the same generator)', () => {
+    for (const c of many(50, 1, true)) { expect(c.thrall).toBe(true); expect(c.backstory).not.toBe(''); expect(c.level).toBe(1); expect(c.hp).toBe(maxHp(c)); }
   });
 });
 
-describe('mercs.md checklist: injuries, dismissal, captives', () => {
+describe('mercs.md checklist: injuries, dismissal, thralls', () => {
   it('M14: each injury is −4 to one attribute; the 4th kills and frees the room', () => {
     const s = game(), m = s.roster.mercs[0]!, ev: GameEvent[] = [];
     for (let i = 0; i < 3; i++) expect(injure(s, m.id, ev)).toBe(false);
     expect(m.injuries).toHaveLength(3);
-    for (const inj of m.injuries) expect(attr(m, inj.attr)).toBeLessThanOrEqual(attr({ ...m, injuries: [] }, inj.attr) - 4);
+    for (const inj of m.injuries) expect(attrTenths(m, inj.attr)).toBeLessThanOrEqual(attrTenths({ ...m, injuries: [] }, inj.attr) - 40);
     expect(injure(s, m.id, ev)).toBe(true);
     expect(s.roster.mercs.find(x => x.id === m.id)).toBeUndefined();
     expect(s.roster.fallen.at(-1)).toMatchObject({ id: m.id, cause: 'injury' });
@@ -215,47 +220,47 @@ describe('mercs.md checklist: injuries, dismissal, captives', () => {
     expect(s.tally.dismiss).toBe(1);
     expect(sellables(s).some(x => s.roster.mercs.some(m => m.id === x.id))).toBe(false);
   });
-  it('M17: a recruit is hired only into a free room, a captive kept only into a free cell', () => {
+  it('M17: a recruit is hired only into a free room, a Stranger from a captive ticket kept (as a captive, D-0428) only into a free pen', () => {
     let s = onScreen(game(), 'unknowns');
     s.roster.tickets.push(newTicket(s, 'recruit', 1, 1, 'inn'), newTicket(s, 'captive', 1, 1, 'quest'));
     s = by(s, 'rvall').s;
     expect(s.roster.met).toHaveLength(2);
     const rec = s.roster.met.find(m => !m.captive)!;
-    expect(listed(s, { t: 'keep' })).toBe(false); // no Captive Quarters yet
+    expect(listed(s, { t: 'keep' })).toBe(false); // no Captives' Yard (no pens) yet
     s.base.buildings.Dormitory!.rooms = s.base.buildings.Dormitory!.rooms.slice(0, 3); // full: 3 mercs, 3 rooms
     expect(listed(s, { t: 'hire' })).toBe(false);
     expect(step(s, { t: 'hire', unit: rec.id }).events[0]!.t).toBe('error');
     s.base.buildings.Dormitory!.rooms.push({ variant: 0, occupant: null });
-    s.base.buildings['Captive Quarters'] = makeBuilding('Captive Quarters', 9);
+    s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 9);
     const hireId = choices(s).find(c => c.cmd.t === 'hire')!.id;
     s = by(s, hireId).s;
     expect(s.roster.mercs.map(m => m.id)).toContain(rec.id);
     expect(s.base.buildings.Dormitory!.rooms.some(r => r.occupant === rec.id)).toBe(true);
     s = by(s, choices(s).find(c => c.cmd.t === 'keep')!.id).s;
-    expect(s.roster.captives).toHaveLength(1);
-    expect(s.base.buildings['Captive Quarters']!.rooms.some(r => r.occupant === s.roster.captives[0]!.id)).toBe(true);
+    expect(s.roster.pens).toHaveLength(1);
+    expect(s.roster.thralls).toHaveLength(0); // a thrall comes only from an upgrade (D-0428)
     expect(s.tally).toMatchObject({ hire: 1, keep: 1 });
   });
-  it('M19/M20: a captive is never on a squad choice; it levels only on the click, gated by Terror', () => {
+  it('M19/M20: a thrall is never on a squad choice; it levels only on the click, gated by Terror', () => {
     let s = game();
-    const c = newMerc(s, { captive: true });
-    s.roster.captives.push(c);
+    const c = newMerc(s, { thrall: true });
+    s.roster.thralls.push(c);
     s.quest.plan.quest = s.quest.board[0]!.id;
     expect(choices(s).some(x => x.cmd.t === 'squad' && x.cmd.unit === s.roster.mercs[0]!.id)).toBe(true); // squad choices are listed
     expect(choices(s).some(x => x.cmd.t === 'squad' && x.cmd.unit === c.id)).toBe(false);
     c.xp = 100; c.morale = -1; // Terror short of Lv 2's 0
     s = onScreen(s, 'roster');
     expect(listed(s, { t: 'levelUp', unit: c.id } as Partial<Command>)).toBe(false);
-    s.roster.captives[0]!.morale = 0;
-    s = by(s, 'lvc1').s;
-    expect(s.roster.captives[0]!.level).toBe(2);
+    s.roster.thralls[0]!.morale = 0;
+    s = by(s, 'lvth1').s;
+    expect(s.roster.thralls[0]!.level).toBe(2);
     expect(s.tally.levelUp).toBe(1);
   });
-  it('captives draw no wage; mercs pay wages into debt', () => {
+  it('thralls draw no wage; mercs pay wages into debt', () => {
     const s = game();
     s.gold = 0;
-    const c = newMerc(s, { captive: true });
-    s.roster.captives.push(c);
+    const c = newMerc(s, { thrall: true });
+    s.roster.thralls.push(c);
     expect(wage(c)).toBe(0);
     const paid = payWages(s, []);
     expect(paid).toBe(s.roster.mercs.reduce((a, m) => a + wage(m), 0));
@@ -282,68 +287,57 @@ describe('mercs.md checklist: injuries, dismissal, captives', () => {
 });
 
 describe('mercs.md checklist: relics', () => {
-  const s = game(7);
-  const rs = Array.from({ length: 300 }, (_, i) => newRelic(s, 1 + (i % 9) * 0.5, 1 + (i % 20), 'x'));
-  it('M22/M23/M24: Type, star, static level, Craftsmanship; ≤1 quality a group; quality stars under the level cap; no battle skill', () => {
-    for (const r of rs) {
-      expect(r.type).toBeTruthy(); expect(r.craftsmanship).toBeGreaterThanOrEqual(1);
-      expect(r.qualities.length).toBeGreaterThanOrEqual(1); expect(r.qualities.length).toBeLessThanOrEqual(3);
-      expect(new Set(r.qualities.map(q => q.group)).size).toBe(r.qualities.length);
-      for (const q of r.qualities) {
-        expect(q.star).toBeLessThanOrEqual(levelStarCap(r.level));
-        if (q.group === 'Skill') { expect(RELIC_SKILLS).toContain(q.value); expect((BATTLE_SKILLS as readonly string[]).includes(q.value)).toBe(false); }
-      }
-      if (r.type === 'Tool') expect(r.subtype).toBeNull();
-    }
+  const relic = (o: Partial<Relic> = {}): Relic => ({ id: 'r900', name: 'Old Chair', type: 'Furniture', star: 2, level: 5, craftsmanship: 2, qualities: [], traits: [], slot: null, text: 'x', ...o });
+  it('M26: a slot\'s score counts Craftsmanship, every wanted quality\'s stars and trait points; Type is a gate, not a score term (D-0427)', () => {
+    const r = relic({ craftsmanship: 2, type: 'Decor', qualities: [{ group: 'Style', value: 'Gothic', star: 1.5 }, { group: 'Skill', value: 'Lore', star: 1 }, { group: 'Attribute', value: 'STR', star: 2 }] });
+    expect(slotScore(r, [])).toBe(2);
+    expect(slotScore(r, [{ group: 'Style', value: 'Gothic' }, { group: 'Skill', value: 'Doctor' }])).toBe(3.5);
+    expect(slotScore(r, [{ group: 'Attribute', value: 'STR' }, { group: 'Skill', value: 'Lore' }])).toBe(2 + 2 + 1);
+    expect(slotScore({ ...r, traits: ['Sturdy', 'Storied'] }, [])).toBe(2 + P.forge.traits.Sturdy!.slot! + P.forge.traits.Storied!.slot!);
     expect(levelStarCap(12)).toBe(3);
     expect(levelStarCap(5)).toBe(1);
     expect(levelStarCap(20)).toBe(5);
   });
-  it('M26: a slot\'s score counts Craftsmanship plus every wanted quality\'s stars (and Type/subtype matches)', () => {
-    const r = { ...rs[0]!, craftsmanship: 2, type: 'Decor' as const, subtype: 'Statue', qualities: [{ group: 'Style' as const, value: 'Gothic', star: 1.5 }, { group: 'Skill' as const, value: 'Lore', star: 1 }] };
-    expect(slotScore(r, [])).toBe(2);
-    expect(slotScore(r, [{ group: 'Style', value: 'Gothic' }, { group: 'Skill', value: 'Doctor' }])).toBe(3.5);
-    expect(slotScore(r, [{ group: 'Type', value: 'Decor' }, { group: 'Subtype', value: 'Statue' }, { group: 'Skill', value: 'Lore' }])).toBe(2 + 2 * P.roster.relicMatch + 1);
-  });
-  it('M21/L17: relics, captives, materials and non-recruit Unknowns sell any time, even in debt; recruit Strangers never', () => {
+  it('M21/L17: relics, thralls, materials and non-recruit Unknowns sell any time, even in debt; recruit Strangers never', () => {
     const t = game();
     t.gold = -50;
-    t.roster.relics.push(newRelic(t, 2, 5, 'x'));
-    t.roster.captives.push(newMerc(t, { captive: true }));
+    t.roster.relics.push(relic());
+    t.roster.thralls.push(newMerc(t, { thrall: true }));
     t.roster.materials.push(newMaterial(t, 2, 5, 'x'));
-    t.roster.tickets.push(newTicket(t, 'relic', 1, 1, 'quest'), newTicket(t, 'recruit', 1, 1, 'inn'));
+    t.roster.tickets.push(newTicket(t, 'material', 1, 1, 'quest'), newTicket(t, 'recruit', 1, 1, 'inn'));
     const sell = sellables(t);
-    expect(sell.map(x => x.kind).sort()).toEqual(['captive', 'material', 'relic', 'ticket']);
+    expect(sell.map(x => x.kind).sort()).toEqual(['material', 'relic', 'thrall', 'ticket']);
     for (const x of sell) expect(sellThing(t, x.kind, x.id, [])).toBe(true);
     expect(t.gold).toBe(-50 + sell.reduce((a, x) => a + x.price, 0));
     expect(t.roster.tickets.map(x => x.kind)).toEqual(['recruit']);
     expect(sellThing(t, 'ticket', t.roster.tickets[0]!.id, [])).toBe(false);
   });
-  it('balance.md sell floor: a revealed captive sells at P.quest.captiveSell.mult × R(its star, the Unknown\'s level), rising with its own level', async () => {
-    const { captivePrice, unknownValue } = await import('../src/engine/roster');
+  it('balance.md sell floor, D-0464 item 2: a revealed captive sells at R(1★, the Unknown\'s level) × its skills\' worth; a thrall\'s rises with its own level', async () => {
+    const { thrallPrice, unknownValue } = await import('../src/engine/roster');
     let s = onScreen(game(), 'unknowns');
     const tk = newTicket(s, 'captive', 1, 10, 'quest');
     s.roster.tickets.push(tk);
     s = by(s, `rv${tk.id.replace(/^\D+/, '')}`).s;
     const c = s.roster.met[0]!;
     expect(c.dropLevel).toBe(10);
-    expect(sellables(s).find(x => x.id === c.id)!.price).toBe(Math.round(P.quest.captiveSell.mult * unknownValue(c.star, 10)));
-    expect(captivePrice({ ...c, level: 5 })).toBe(Math.round(P.quest.captiveSell.mult * unknownValue(c.star, 10) * (1 + P.quest.captiveSell.perLevel * 4)));
+    expect(sellables(s).find(x => x.id === c.id)!.price).toBe(Math.round(P.captives.sell.mult * unknownValue(1, 10) * unitWorth(c)));
+    expect(thrallPrice({ ...c, level: 5 })).toBe(Math.round(P.quest.thrallSell.mult * unknownValue(1, 10) * unitWorth(c) * (1 + P.quest.thrallSell.perLevel * 4)));
   });
 });
 
 describe('quests.md checklist: tickets and the reveal', () => {
   it('Q18: every Unknown has a kind, star, level and text, and the text never says "ticket"', () => {
     const s = game();
-    for (const k of ['recruit', 'captive', 'relic', 'material'] as const) {
+    for (const k of ['recruit', 'captive', 'material'] as const) {
       const t = newTicket(s, k, 1.5, 4, 'quest');
-      expect(t).toMatchObject({ kind: k, star: 1.5, level: 4 });
+      // D-0466 item 4: a Material's star is inherent (its quality); a unit ticket's is computed from its leans
+      expect(t).toMatchObject({ kind: k, star: k === 'material' ? 1.5 : unitTicketStar(t.leans), level: 4 });
       expect(t.text.toLowerCase()).not.toContain('ticket');
     }
     // D-0304: the reveal never contradicts the line: a Stranger's fallback words never name a thing, an item's never a person
-    const words = (kinds: readonly ('recruit' | 'captive' | 'relic' | 'material')[]): Set<string> =>
+    const words = (kinds: readonly ('recruit' | 'captive' | 'material')[]): Set<string> =>
       new Set(Array.from({ length: 60 }, (_, i) => newTicket(s, kinds[i % kinds.length]!, 1, 1, 'quest').text.split(': ')[1]!));
-    const people = words(['recruit', 'captive']), things = words(['relic', 'material']);
+    const people = words(['recruit', 'captive']), things = words(['material']);
     expect([...people].filter(w => things.has(w))).toEqual([]);
   });
   it('Q19: a reveal never yields a star below the floor, and sometimes climbs', () => {
@@ -354,19 +348,19 @@ describe('quests.md checklist: tickets and the reveal', () => {
   });
   it('Q20/Q21: reveals take no game time, run several at once, and with the AI off the engine\'s deal stands', () => {
     let s = onScreen(game(), 'unknowns');
-    const ts = [newTicket(s, 'recruit', 1, 1, 'inn'), newTicket(s, 'captive', 1, 1, 'quest'), newTicket(s, 'relic', 2, 9, 'quest'), newTicket(s, 'material', 3, 12, 'market')];
+    const ts = [newTicket(s, 'recruit', 1, 1, 'inn'), newTicket(s, 'captive', 1, 1, 'quest'), newTicket(s, 'material', 3, 12, 'market')];
     s.roster.tickets.push(...ts);
     const r = by(s, 'rvall');
     s = r.s;
     expect(s.week).toBe(1); expect(s.phase).toBe('plan');
     expect(s.roster.tickets).toHaveLength(0);
-    expect(r.ev.filter(e => e.t === 'reveal')).toHaveLength(4);
-    expect(s.roster.met.map(m => m.captive).sort()).toEqual([false, true]);
-    expect(s.roster.met.every(m => m.star >= 1)).toBe(true);
-    expect(s.roster.relics[0]!.star).toBeGreaterThanOrEqual(2);
-    expect(s.roster.relics[0]!.level).toBe(9);
+    expect(r.ev.filter(e => e.t === 'reveal')).toHaveLength(3);
+    expect(s.roster.met.map(m => !!m.captive).sort()).toEqual([false, true]); // D-0428: a captive ticket's Stranger is a captive
+    expect(s.roster.met.every(m => unitStar(m) >= 1)).toBe(true);
+    expect(s.roster.relics).toHaveLength(0); // D-0427: no relic Unknown; a relic is a forged Material
     expect(s.roster.materials[0]!.star).toBeGreaterThanOrEqual(3);
-    expect(s.tally.identify).toBe(2);
+    expect(s.roster.materials[0]!.level).toBe(12);
+    expect(s.tally.identify).toBe(1);
     // M27 (D-0327): a met Stranger shows its fixed-set sheet at once, no image call
     expect(s.roster.met.every(m => artKey(m) !== null)).toBe(true);
   });
@@ -381,84 +375,13 @@ describe('quests.md checklist: tickets and the reveal', () => {
   });
 });
 
-describe('quests.md checklist: gear and forging', () => {
-  const s0 = game(3);
-  const mats = Array.from({ length: 300 }, (_, i) => newMaterial(s0, 1 + (i % 9) * 0.5, 1 + (i % 20), 'x'));
-  it('Q26: every identified material has at least 1 mod, each under the level cap', () => {
-    for (const g of mats) {
-      expect(g.mods.length).toBeGreaterThanOrEqual(1);
-      expect(g.forged).toBe(false);
-      for (const x of g.mods) expect(x.star).toBeLessThanOrEqual(levelStarCap(g.level));
-    }
-  });
-  it('Q24: forging needs a built Smithy and gold (not in debt), no worker; it binds the kit to the merc (M15)', () => {
-    let s = game();
-    const m = s.roster.mercs[0]!, g = newMaterial(s, 2, 5, 'x');
-    s.roster.materials.push(g);
-    s = onMerc(s, m.id);
-    expect(listed(s, { t: 'forge' })).toBe(false); // no Smithy
-    s.base.buildings.Smithy = makeBuilding('Smithy', 9);
-    s.gold = forgeCost(g) - 1;
-    expect(listed(s, { t: 'forge' })).toBe(false); // short of gold
-    s.gold = forgeCost(g) + 10;
-    s = by(s, `forge${g.id.replace(/^\D+/, '')}`).s;
-    const kit = s.roster.mercs[0]!.gear.locker[0]!;
-    expect(kit).toMatchObject({ id: g.id, forged: true, owner: m.id });
-    expect(s.roster.mercs[0]!.gear.worn).toBe(g.id);
-    expect(s.gold).toBe(10);
-    expect(s.roster.materials).toHaveLength(0);
-    expect(s.tally.forge).toBe(1);
-    expect(sellables(s).some(x => x.id === g.id)).toBe(false); // Q27: forged gear never sells
-  });
-  it('Q25/M16: a forge rolls exactly one outcome, never destroys the piece, never past 5★; the +½★ may pass the level cap', () => {
-    const outcomes: Record<string, number> = {};
-    let passedCap = false;
-    for (let seed = 1; seed <= 300; seed++) {
-      let s = game(seed);
-      const m = s.roster.mercs[0]!, g = newMaterial(s, 5, 1, 'x'); // level 1: mods capped at 1★
-      s.roster.materials.push(g);
-      s.base.buildings.Smithy = makeBuilding('Smithy', 9);
-      s.gold = 1000;
-      s = onMerc(s, m.id);
-      const r = by(s, `forge${g.id.replace(/^\D+/, '')}`);
-      const forged = r.ev.filter(e => e.t === 'forge');
-      expect(forged).toHaveLength(1);
-      const o = (forged[0] as { outcome: string }).outcome;
-      outcomes[o] = (outcomes[o] ?? 0) + 1;
-      const kit = r.s.roster.mercs[0]!.gear.locker[0]!;
-      expect(kit.mods.length).toBeGreaterThanOrEqual(g.mods.length);
-      for (const x of kit.mods) { expect(x.star).toBeLessThanOrEqual(5); expect(x.star).toBeGreaterThanOrEqual(1); }
-      if (kit.mods.some(x => x.star > levelStarCap(1))) passedCap = true;
-    }
-    expect(Object.keys(outcomes).sort()).toEqual(['addMod', 'asIs', 'down', 'up']);
-    expect(outcomes.asIs!).toBeGreaterThan(150);
-    expect(passedCap).toBe(true);
-  });
-  it('M15: one kit worn, a locker of 4; a full locker blocks forging until a spare is scrapped; wear swaps', () => {
-    let s = game();
-    const m = s.roster.mercs[0]!;
-    s.base.buildings.Smithy = makeBuilding('Smithy', 9);
-    s.gold = 10000;
-    for (let i = 0; i < 5; i++) s.roster.materials.push(newMaterial(s, 1, 1, 'x'));
-    s = onMerc(s, m.id);
-    for (let i = 0; i < 4; i++) s = by(s, `forge${s.roster.materials[0]!.id.replace(/^\D+/, '')}`).s;
-    expect(s.roster.mercs[0]!.gear.locker).toHaveLength(4);
-    expect(listed(s, { t: 'forge' })).toBe(false);
-    s = by(s, `wear${s.roster.mercs[0]!.gear.locker[1]!.id.replace(/^\D+/, '')}`).s;
-    expect(s.roster.mercs[0]!.gear.worn).toBe(s.roster.mercs[0]!.gear.locker[1]!.id);
-    s = by(s, `scrap${s.roster.mercs[0]!.gear.locker[0]!.id.replace(/^\D+/, '')}`).s;
-    expect(s.roster.mercs[0]!.gear.locker).toHaveLength(3);
-    expect(listed(s, { t: 'forge' })).toBe(true);
-  });
-});
-
 describe('the roster in a played game', () => {
   it('every roster choice on every screen is accepted (unknowns, merc, roster) and the state stays plain JSON', () => {
     let s = onScreen(game(4), 'unknowns');
     s.base.buildings.Smithy = makeBuilding('Smithy', 9);
     s.base.buildings['Captive Quarters'] = makeBuilding('Captive Quarters', 10);
     s.gold = 500;
-    for (const k of ['recruit', 'captive', 'relic', 'material', 'material'] as const) s.roster.tickets.push(newTicket(s, k, 1, 6, 'quest'));
+    for (const k of ['recruit', 'captive', 'material', 'material'] as const) s.roster.tickets.push(newTicket(s, k, 1, 6, 'quest'));
     s = by(s, 'rvall').s;
     for (const c of choices(s)) expect(step(s, c.cmd).events.filter(e => e.t === 'error'), c.id).toEqual([]);
     for (const m of s.roster.mercs) {
@@ -487,9 +410,11 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     const { restockMarket, buyWare, canBuyWare } = await import('../src/engine/roster');
     const s = game();
     s.base.buildings.Market = makeBuilding('Market', 9);
+    s.base.buildings.Smithy = makeBuilding('Smithy', 10); // D-0427: Materials only once the forge stands
+    s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 11); // D-0428: captive Unknowns only once the pens stand
     const kinds = new Set<string>();
     for (let i = 0; i < 30; i++) for (const w of restockMarket(s)) kinds.add(w.kind === 'goods' ? 'goods' : w.ticket!.kind);
-    expect([...kinds].sort()).toEqual(['captive', 'goods', 'material', 'recruit', 'relic']);
+    expect([...kinds].sort()).toEqual(['captive', 'goods', 'material', 'recruit']);
     s.quest.market = restockMarket(s);
     expect(s.quest.market[0]!.ticket).toMatchObject({ kind: 'recruit', star: 1 }); // the plain 1★ recruit always in stock
     s.gold = 1e6;
@@ -581,7 +506,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
       expect(p.length).toBe(P.roster.premiumPerTier * tier);
       for (const w of p) {
         expect(w.ticket!.level).toBe(top); // the roster's top level (the wares: its median)
-        expect(w.ticket!.star).toBeGreaterThanOrEqual(1 + P.roster.premiumStarUp); // never the plain 1★ (exit check)
+        expect(w.ticket!.star).toBeGreaterThanOrEqual(1 + P.roster.premiumStarUp); // never the plain 1★ (exit check; a unit's promises its star, D-0466)
         expect(w.price).toBe(Math.round(P.quest.premiumMarkup * ticketValue(w.ticket!)));
         expect(w.price).toBeGreaterThan(P.quest.marketMarkup * ticketValue(w.ticket!));
       }
@@ -606,7 +531,7 @@ describe('mercs.md checklist: art (D-0327)', () => {
     expect(topSkill({ skills: { Nature: st(1), Athletics: st(1), Mining: st(1) } })).toBe('Nature');
     expect(topSkill({ skills: { Alchemy: st(2.5), Cooking: st(2.5), Mining: st(1) } })).toBe('Cooking');
   });
-  it('M27: a captive uses its own sheet; a unit with no skills known has none', () => {
+  it('M27: a thrall uses its own sheet; a unit with no skills known has none', () => {
     const cap = many(20, 2, true);
     for (const c of cap) expect(artKey(c)).toMatch(/^(human|elf|wolfkin|catkin|dragonkin|orc)-(man|woman)\/[a-z0-9-]+$/);
     expect(artKey(unit('human', 'man', {}))).toBeNull();
@@ -624,7 +549,7 @@ describe('mercs.md checklist: art (D-0327)', () => {
 
 
 describe('D-0331: one 4★ starter; weak abilities fill every merc to two', () => {
-  it('every merc, captive and starter has exactly 2 abilities; its weak ones differ, come from their deal of three, and sit on its top non-battle skills', () => {
+  it('every merc, thrall and starter has exactly 2 abilities; its weak ones differ, come from their deal of three, and sit on its top non-battle skills', () => {
     for (const m of [...many(200), ...many(60, 1, true), ...starters(game(3)), ...game(4).roster.mercs]) {
       expect(m.battle.length + m.weak.length, m.id).toBe(P.roster.abilities);
       expect(new Set(m.weak.map(w => w.ability)).size).toBe(m.weak.length);
@@ -648,45 +573,31 @@ describe('D-0331: one 4★ starter; weak abilities fill every merc to two', () =
     m.skills.Athletics!.level = 1;
     expect(weakBases(m, 2)).toEqual(['Lore', 'Nature']);
   });
-  it('a weak ability fights at its base skill\'s effective level (gear decimals in), and a fight trains the base skill', () => {
+  it('a weak ability fights at its base skill\'s effective level, and a fight trains the base skill', () => {
     const s = game(6), m = newMerc(s, { battle: 1 }), w = m.weak[0]!;
     s.roster.mercs.push(m);
     m.level = 6; m.moraleLevel = 6; m.skills[w.base]!.level = 4;
     const a = SKILL_ATTR[w.base];
-    m.attrs[a] += 10 - attr(m, a); // the base skill's attribute at 10 (D-0332's factor, tested in fight.test.ts)
+    m.attrs[a] += 100 - attrTenths(m, a); // the base skill's attribute at 10 (D-0332's factor, tested in fight.test.ts)
     const at = (): number => fightMerc(s, m, maxHp(m)).abilities.find(a => a.weak && a.skill === w.base)!.level;
     expect(at()).toBe(skillLevel(m, w.base));
     expect(at()).toBe(4);
-    const kit = { id: 'gk', name: 'kit', star: 2, level: 10, mods: [{ skill: w.base, star: 2 }], forged: true, owner: m.id, flavor: '' };
-    m.gear = { worn: 'gk', locker: [kit] };
-    expect(at()).toBeCloseTo(4 + 2 * P.gear.modPerStar, 6);
   });
-  it('a new game\'s first merc is a 4★ with two battle skills; the other two are 1★ and roll their battle count like any recruit', () => {
+  it('D-0464 item 6: a new game\'s first merc has a Guaranteed 4★ battle skill lean and two battle skills; the other two are plain and roll their battle count like any recruit', () => {
     const others: number[] = [];
     for (let seed = 1; seed <= 40; seed++) {
       const [a, b, c] = game(seed).roster.mercs;
-      expect(a!.star).toBe(P.start.founderStar);
+      const l = a!.leans![0]!;
+      expect(l).toMatchObject({ group: 'Skill', star: P.start.founderLean.star, strength: 'guaranteed', hit: true });
+      expect(isBattleSkill(l.name)).toBe(true);
+      expect(a!.skills[l.name as SkillName]!.star).toBeGreaterThanOrEqual(P.start.founderLean.star);
       expect(a!.battle.length).toBe(P.start.founderBattle);
       expect(a!.weak).toEqual([]);
-      expect([b!.star, c!.star]).toEqual([P.start.starterStar, P.start.starterStar]);
+      expect([b!.leans, c!.leans]).toEqual([undefined, undefined]);
       others.push(b!.battle.length, c!.battle.length);
     }
     expect(others).toContain(0);
     expect(others).toContain(2);
-  });
-  it('an older save gets its weak abilities on load (the engine\'s pick, no draw from the game\'s rng); a current save is left as it is', () => {
-    const s = game(8);
-    expect(upgradeSave(s)).toBe(s);
-    const old = JSON.parse(JSON.stringify(s)) as GameState;
-    for (const m of old.roster.mercs) delete (m as Partial<Merc>).weak;
-    const up = upgradeSave(old);
-    expect(up.rng).toEqual(s.rng);
-    for (const m of up.roster.mercs) {
-      expect(m.battle.length + m.weak.length).toBe(2);
-      expect(m.weak.map(w => w.base)).toEqual(weakBases(m, m.weak.length));
-    }
-    expect(upgradeSave(old).roster.mercs.map(m => m.weak)).toEqual(up.roster.mercs.map(m => m.weak)); // the same fill every load
-    expect(choices(up).length).toBeGreaterThan(0);
   });
 });
 
@@ -694,23 +605,23 @@ describe('D-0334: INT raises non-battle skills 1% a point, not merc XP', () => {
   it('a non-battle skill works at × (1 + 1% a point of INT from 10) on top of its own attribute; a battle skill is untouched', () => {
     const s = game(), m = s.roster.mercs[0]!;
     m.traits = m.traits.filter(t => t.kind !== 'race' && !TRAIT_ATTRS[t.name]); m.injuries = [];
-    for (const k of Object.keys(m.attrs) as (keyof typeof m.attrs)[]) m.attrs[k] = 10;
-    m.level = 8; m.moraleLevel = 20; m.gear = { worn: null, locker: [] };
+    for (const k of Object.keys(m.attrs) as (keyof typeof m.attrs)[]) m.attrs[k] = 100;
+    m.level = 8; m.moraleLevel = 20;
     m.skills.Mining = { star: 1, level: 5, xp: 0 };
     m.skills.Polearm = { star: 2, level: 5, xp: 0 };
     expect(effLevel(m, 'Mining')).toBeCloseTo(5, 6);
-    m.attrs.INT = 14;
+    m.attrs.INT = 140;
     expect(effLevel(m, 'Mining')).toBeCloseTo(5 * (1 + 4 * P.roster.intSkill), 6);
     expect(effLevel(m, 'Polearm')).toBeCloseTo(5, 6);
-    m.attrs.STR = 12; // Mining's own attribute (D-0325) and INT's 1% multiply
+    m.attrs.STR = 120; // Mining's own attribute (D-0325) and INT's 1% multiply
     expect(effLevel(m, 'Mining')).toBeCloseTo(5 * 1.1 * (1 + 4 * P.roster.intSkill), 6);
-    expect(effLevelText(m, 'Mining')).toBe('5 (5.7 with STR 12, INT 14)');
-    m.attrs.INT = 7;
+    expect(effLevelText(m, 'Mining')).toBe('5 (5.7 with STR 12.0, INT 14.0)');
+    m.attrs.INT = 70;
     expect(effLevel(m, 'Mining')).toBeCloseTo(5 * 1.1 * (1 - 3 * P.roster.intSkill), 6);
   });
   it('merc XP does not read INT', () => {
     const s = game(), [a, b] = s.roster.mercs as [Merc, Merc];
-    a.attrs.INT = 4; b.attrs.INT = 17;
+    a.attrs.INT = 40; b.attrs.INT = 170;
     weeklyXp(s, [
       { unit: a.id, building: 'Farm', job: 'Farmer', wp: 1, made: {} },
       { unit: b.id, building: 'Farm', job: 'Farmer', wp: 1, made: {} },

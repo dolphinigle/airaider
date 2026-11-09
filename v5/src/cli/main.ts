@@ -4,12 +4,12 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { P, choices, newGame, step, upgradeSave } from '../engine/index';
+import { P, choices, newGame, pullCards, pullOrRevealText, step } from '../engine/index';
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { autoPick } from './policy';
+import { autoPick, setIgnoreOptional } from './policy';
 import { applySets, bench } from './bench';
 import { calib, curve } from './calib';
-import { eventLine, renderScreen } from './screen';
+import { eventLine, openByName, renderScreen, textChoices } from './screen';
 import { aiOptions, printAiLog, renderPrompts, settleAi } from './ai';
 import type { AiOptions } from '../ai/index';
 
@@ -17,9 +17,10 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
 const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli show [screen] [--json]            the open screen, or open a screen by name (jobs, needs …); --json: the whole state
+       cli show research [<group>|<building>|boosts [cost|building] [affordable]|all]   Research's outline, a group's or a building's panels, the gold sinks, or everything (D-0462)
        cli do <id or number...>              apply choices in a row, then show
-       cli auto --weeks N [--quiet false]    the auto-player plays N whole weeks
-       cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2)
+       cli auto --weeks N [--quiet false] [--ignore]   the auto-player plays N whole weeks (--ignore: it ignores the pens and the forge, BT-011)
+       cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2] [--profile spread|quest|requests] [--ignore]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2); the profile is the auto-player's gold-avenue spec (BT-009); --ignore plays a player who ignores the pens and the forge (BT-011)
        cli calib --seeds N --weeks N [--every 3] [--runs 40] [--node-runs 6] [--from S] [--set k=v]   shown odds against the real run (calibration bins)
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest, D-0303)
@@ -42,7 +43,7 @@ function parseArgs(argv: string[]): { cmd: string; rest: string[]; flags: Record
 
 const load = (path: string): GameState => {
   if (!existsSync(path)) throw new Error(`No save at ${path}. Run: npm run -s cli -- new --seed 7`);
-  return upgradeSave(JSON.parse(readFileSync(path, 'utf8')) as GameState); // D-0331: an older save gets its weak abilities
+  return JSON.parse(readFileSync(path, 'utf8')) as GameState; // D-0449: no save migration (the designer: "ignore OLD SAVES")
 };
 const save = (path: string, s: GameState): void => { mkdirSync(dirname(path), { recursive: true }); writeFileSync(path, JSON.stringify(s)); };
 
@@ -53,11 +54,20 @@ const find = (cs: Choice[], key: string): Choice | undefined => cs.find(c => c.i
 let FULL_FIGHTS = false;
 const BLOW = new Set(['hit', 'heal', 'token']);
 const printEvent = (e: GameEvent): void => { if (!FULL_FIGHTS && BLOW.has(e.t)) return; const l = eventLine(e); if (l) console.log(l); };
-function apply(s: GameState, c: Choice, print = true): GameState {
+/**
+ * One choice, then the AI's answers (--ai). X2 review: a reveal's result prints after the AI has settled, from the settled state,
+ * as the GUI reads its cards live by ref, so a renamed Stranger or a repicked skill shows as it landed.
+ */
+async function play(s: GameState, c: Choice, print = true): Promise<GameState> {
   const r = step(s, c.cmd);
-  if (print) { console.log(`> [${c.id}] ${c.label}`); for (const e of r.events) printEvent(e); }
-  else for (const e of r.events) if (e.t === 'error') console.log(`! ERROR: ${e.text}`);
-  return r.state;
+  if (!print) { for (const e of r.events) if (e.t === 'error') console.log(`! ERROR: ${e.text}`); return settled(r.state, false); }
+  console.log(`> [${c.id}] ${c.label}`);
+  // X2 (E-0127, text-UI parity): a reveal prints as the GUI shows it: one ticket step by step, several as the result screen
+  const pulled = r.events.some(e => e.t === 'reveal');
+  for (const e of r.events) if (!pulled || e.t !== 'reveal') printEvent(e);
+  const done = await settled(r.state);
+  for (const l of pullOrRevealText(pullCards(done, r.events), done.screen.name)) console.log(l);
+  return done;
 }
 /** --ai: the AI answers every waiting request after a step (ui-ai.md "The text UI") */
 let AI: AiOptions | null = null;
@@ -72,7 +82,7 @@ async function autoWeeks(s: GameState, weeks: number, quiet: boolean): Promise<G
     if (!c) { console.log(`! STUCK: no choice at week ${s.week} ${s.phase}/${s.screen.name}`); break; }
     if (++guard > P.week.maxStepsPerWeek) { console.log(`! STUCK: week ${s.week} did not end after ${guard - 1} picks (${s.phase}/${s.screen.name})`); break; }
     const week = s.week;
-    s = await settled(apply(s, c, !quiet), !quiet); picks++;
+    s = await play(s, c, !quiet); picks++;
     if (s.week !== week) {
       guard = 0;
       const h = s.history.at(-1)!;
@@ -96,41 +106,42 @@ async function main(): Promise<void> {
       s = await settled(newGame({ seed: Number(flags.seed ?? 1) }));
       save(path, s);
       console.log(`seed ${s.seed}`);
-      console.log(renderScreen(s, choices(s)));
+      console.log(renderScreen(s, textChoices(s)));
       return;
     case 'show': {
       s = load(path);
       const name = rest[0]; // ui-ai.md Open details: `show <screen>` opens any screen by name (the same 'open' choice the GUI sends)
+      // D-0462 item 8: `show research <group|building|boosts …|all>`: a render filter for the text view, not engine state
+      const view = name === 'research' && rest.length > 1 ? rest.slice(1) : undefined;
       if (name && name !== s.screen.name) {
-        const cs = choices(s), home = s.screen.from ?? (s.phase === 'plan' ? 'base' : s.phase); // `show base` from a base screen: back
-        const c = (name === home ? cs.find(x => x.cmd.t === 'back') : undefined)
-          ?? cs.find(x => x.cmd.t === 'open' && x.cmd.screen === name && !x.cmd.id) ?? cs.find(x => x.id === name && x.cmd.t === 'open');
-        if (!c) { console.log(`! Can't open "${name}" from ${s.phase}/${s.screen.name}.`); return; }
-        s = await settled(apply(s, c, false));
+        const t = await openByName(s, name, (x, c) => play(x, c, false));
+        if (!t) { console.log(`! Can't open "${name}" from ${s.phase}/${s.screen.name}.`); return; }
+        s = t;
         save(path, s);
       }
-      console.log(flags.json === 'true' ? JSON.stringify(s, null, 1) : renderScreen(s, choices(s)));
+      console.log(flags.json === 'true' ? JSON.stringify(s, null, 1) : renderScreen(s, textChoices(s), view));
       return;
     }
     case 'do':
       s = load(path);
       if (!rest.length) throw new Error('do <choice id or number> [...]');
       for (const key of rest) {
-        const c = find(choices(s), key);
+        const c = find(textChoices(s), key);
         if (!c) { console.log(`! No choice "${key}" now.`); break; }
-        s = await settled(apply(s, c));
+        s = await play(s, c);
       }
       save(path, s);
-      console.log(renderScreen(s, choices(s)));
+      console.log(renderScreen(s, textChoices(s)));
       return;
     case 'auto':
       applySets(flags.set);
+      setIgnoreOptional(flags.ignore === 'true'); // BT-011: the player who ignores the pens and the forge
       s = await autoWeeks(load(path), Number(flags.weeks ?? 1), flags.quiet !== 'false');
       save(path, s);
-      console.log(renderScreen(s, choices(s)));
+      console.log(renderScreen(s, textChoices(s)));
       return;
     case 'bench':
-      bench(Number(flags.seeds ?? 4), Number(flags.weeks ?? 120), flags.set, Number(flags.from ?? 1));
+      bench(Number(flags.seeds ?? 4), Number(flags.weeks ?? 120), flags.set, Number(flags.from ?? 1), flags.profile, flags.ignore === 'true');
       return;
     case 'curve':
       curve(Number(flags.seeds ?? 3), Number(flags.weeks ?? 120), { every: Number(flags.every ?? 2), from: Number(flags.from ?? 1), set: flags.set });
@@ -145,7 +156,7 @@ async function main(): Promise<void> {
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
       save(path, s);
-      console.log(renderScreen(s, choices(s)));
+      console.log(renderScreen(s, textChoices(s)));
       return;
     }
     case 'retreat': { // D-0326: a Retreat pressed mid-fight, at a chosen second (text parity with the GUI's Retreat button)
@@ -155,7 +166,7 @@ async function main(): Promise<void> {
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
       save(path, s);
-      console.log(renderScreen(s, choices(s)));
+      console.log(renderScreen(s, textChoices(s)));
       return;
     }
     case 'target': { // D-0324: a make-until target, any number, outside choices (text parity with the Building card's box)
@@ -165,7 +176,7 @@ async function main(): Promise<void> {
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
       save(path, s);
-      console.log(renderScreen(s, choices(s)));
+      console.log(renderScreen(s, textChoices(s)));
       return;
     }
     case 'ailog': printAiLog(flags); return;

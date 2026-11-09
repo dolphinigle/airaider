@@ -6,8 +6,8 @@ import { chance } from '../rng';
 import type { SkillName } from '../data';
 import type { Drop, GameEvent, GameState, Merc, Quest, Run } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
-import { fightMerc, makeFoes, runFight } from '../fight';
-import { attr, effLevel, hasTrait, injure, maxHp } from '../roster';
+import { fightMerc, makeFoes, runFight, startHp } from '../fight';
+import { attrFrom10, effLevel, hasTrait, injure, maxHp, pushFind, rareTicket, ticketShown } from '../roster';
 import { aiLine, runRequest } from '../text';
 import { ensureDialogue, speakNode } from './dialogue';
 
@@ -17,7 +17,7 @@ export const living = (s: GameState, run: Run): Merc[] => run.squad.filter(id =>
 /** D-0298: squad CHA (+1% a point from 10, summed) and Temperate/Greedy adjust the quest's gold, on top of the budget. */
 export function goldMult(mercs: Merc[]): number {
   const q = P.quest;
-  const m = mercs.reduce((a, x) => a + q.chaGold * (attr(x, 'CHA') - 10) + Object.entries(q.traitGold).reduce((t, [k, v]) => t + (hasTrait(x, k) ? v : 0), 0), 1);
+  const m = mercs.reduce((a, x) => a + q.chaGold * attrFrom10(x, 'CHA') + Object.entries(q.traitGold).reduce((t, [k, v]) => t + (hasTrait(x, k) ? v : 0), 0), 1);
   return Math.max(0, m);
 }
 
@@ -36,14 +36,14 @@ export function checker(mercs: Merc[], skill: SkillName): Merc | undefined {
   return mercs.reduce<Merc | undefined>((best, m) => (!best || effLevel(m, skill) > effLevel(best, skill) + 1e-9 ? m : best), undefined);
 }
 
-export const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : d.ticket.text);
+export const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : ticketShown(d.ticket)); // D-0466: its leans as data
 
 /** End week with a full plan: the squad departs (D-0305). Sets s.quest.run; the week module sets the phase. */
 export function startRun(s: GameState, ev: GameEvent[]): void {
   const quest = s.quest.board.find(x => x.id === s.quest.plan.quest)!;
   const squad = s.quest.plan.squad.filter(id => findMerc(s, id));
   s.quest.run = {
-    quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, findMerc(s, id)!.hp])),
+    quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, startHp(s, findMerc(s, id)!)])), // D-0406: Dread Fog starts the squad at half HP
     banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result: null, paid: null,
   };
   const text = `The squad sets out: ${quest.title}.`;
@@ -200,7 +200,7 @@ export function retreatRun(s: GameState, ev: GameEvent[], at?: number): void {
 export function bankRun(s: GameState, ev: GameEvent[]): void {
   const run = s.quest.run;
   if (!run || !run.result || run.paid != null) return;
-  const paid = Math.round(run.banked.gold * goldMult(living(s, run)));
+  const paid = Math.round(run.banked.gold * goldMult(living(s, run)) * (run.quest.goldMult ?? 1)); // D-0406: Favourable Omens
   run.paid = paid;
   s.gold += paid;
   for (const [g, n] of Object.entries(run.banked.goods)) s.stock[g] = (s.stock[g] ?? 0) + n;
@@ -208,4 +208,6 @@ export function bankRun(s: GameState, ev: GameEvent[]): void {
   tally(s, 'unknown', run.banked.tickets.length);
   if (run.result === 'win') s.quest.completed++;
   ev.push({ t: 'info', text: `Quest rewards banked: ${paid} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.length ? `, ${run.banked.tickets.length} Unknowns` : ''}.` });
+  // D-0426 item 4: a rare Unknown come home (a material one, a high-star recruit or captive) gets its moment (the Reward screen shows it too)
+  for (const t of run.banked.tickets) if (rareTicket(t)) pushFind(ev, 'drop', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}; see Unknowns).`);
 }

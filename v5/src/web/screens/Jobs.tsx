@@ -4,11 +4,11 @@
 
 import type { BuildingState, GameState } from '../../engine/types';
 import { BUILDINGS, JOBS } from '../../engine/data';
-import { NEED_OF, effLevelText, idleUnits, jobOf, jobOutput } from '../../engine/index';
+import { NEED_OF, effLevelText, idleUnits, jobOf, jobOutput, awayIds } from '../../engine/index';
 import { SKILL_ICON, findChoice, goodIcon, r1 } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
-import { ChoiceSelect, Rest, byPos, unitOf } from './kit';
+import { ChoiceSelect, Rest, byPos, unitOf } from './parts';
 import type { ScreenProps } from './props';
 
 /** What a Job's work does, in words from the ledger (show only). */
@@ -17,6 +17,7 @@ export function jobMakes(b: BuildingState, k: number): string {
   if (!j || !def) return '';
   if (j.kind === 'patient') return 'rests to heal injuries';
   if (j.kind === 'trainee') return 'trains: XP from the building';
+  if (b.name === 'Training Ground') return 'teaches its students (the Training Ground screen sets the programs)';
   if (NEED_OF[b.name]) return `serves ${NEED_OF[b.name]}`;
   if (def.category === 'Prestige') return 'adds Prestige';
   if (b.name === 'Inn') return 'recruits: Strangers at the Inn each week';
@@ -26,7 +27,7 @@ export function jobMakes(b: BuildingState, k: number): string {
 }
 
 export function JobCard({ s, b, k, cs, send }: { s: GameState; b: BuildingState; k: number } & Pick<ScreenProps, 'cs' | 'send'>) {
-  const j = JOBS[b.name]![k]!, js = b.jobs[k]!, away = new Set(s.quest.plan.squad);
+  const j = JOBS[b.name]![k]!, js = b.jobs[k]!, away = new Set(awayIds(s));
   const assign = cs.filter(c => c.cmd.t === 'assign' && c.cmd.building === b.name && c.cmd.job === k);
   const needShort = !!NEED_OF[b.name] && !js.workers.some(w => !away.has(w));
   return (
@@ -35,7 +36,7 @@ export function JobCard({ s, b, k, cs, send }: { s: GameState; b: BuildingState;
         <b>{b.name} <span className="chip">T{b.tier}</span></b>
         <span className="note">{j.name}{j.skill ? ` · ${SKILL_ICON[j.skill] ?? ''} ${j.skill}` : ''} · {js.workers.length}/{js.slots}{j.max != null ? ` (max ${j.max})` : ''}</span>
       </div>
-      {js.slots === 0 && <p className="note small">{j.note}. Buy the slot in the building's upgrade tree.</p>}
+      {js.slots === 0 && <p className="note small">{j.note}. Buy the slot on Research (the building's tree).</p>}
       {Array.from({ length: Math.max(js.slots, js.workers.length) }, (_, i) => {
         const id = js.workers[i], m = id ? unitOf(s, id) : undefined;
         if (!id) return <div key={i} className="jslot open"><span className="empty" /><span className="note">empty slot</span></div>;
@@ -63,7 +64,7 @@ export function JobCard({ s, b, k, cs, send }: { s: GameState; b: BuildingState;
 }
 
 export function Jobs({ s, cs, send }: ScreenProps) {
-  const away = new Set(s.quest.plan.squad), idle = idleUnits(s);
+  const away = new Set(awayIds(s)), idle = idleUnits(s);
   const bs = byPos(s).filter(b => b.jobs.length);
   const needIdle = bs.filter(b => NEED_OF[b.name] && !b.jobs.some(j => j.workers.some(w => !away.has(w))));
   const out = Object.entries(s.base.flows).filter(([g, f]) => (s.stock[g] ?? 0) < 0.05 && f.used > 0).map(([g]) => g);

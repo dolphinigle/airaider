@@ -4,7 +4,7 @@
 
 import type { GameState, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF } from '../../engine/index';
+import { NEED_OF, P, isHalt } from '../../engine/index';
 import { byId, goodIcon, mercImg, r1, unitById } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { ScreenHead } from './common';
@@ -13,8 +13,11 @@ import type { ScreenProps } from './props';
 /** What a Job that makes no goods did (the text UI's report says the same). */
 function effect(s: GameState, w: WorkLine): string {
   if (w.note === 'patient') return 'resting in the Infirmary (healing)';
+  if (w.note === 'lesson') return `learns ${w.skill}`; // D-0405
   if (w.note === 'trainee') return 'training';
+  if (w.building === 'Training Ground') return 'teaches its students';
   if (NEED_OF[w.building]) return `serves ${NEED_OF[w.building]}`;
+  if (isHalt(s) && P.calendar.haltBuildings.includes(w.building)) return 'gathers no food in winter'; // D-0426 (the CLI's report says the same)
   if (BUILDINGS[w.building]?.category === 'Prestige') return `Prestige ${r1(s.base.prestige.sources[w.building] ?? 0)}`;
   return ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens the full stall and its premium tickets' } as Record<string, string>)[w.building] ?? 'worked';
 }
@@ -27,6 +30,7 @@ export function Report({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen">
       <ScreenHead title={`Base report, week ${r.week}`} crumb={r.quest ? `quest: ${r.quest.title} (${r.quest.outcome})` : 'no quest this week'} cs={cs} send={send} />
+      {r.events?.length ? <p className="note"><b>Events this week:</b> {r.events.join(', ')}</p> : null}
       {r.bubbles.length > 0 && (
         <div className="talk">{r.bubbles.map((b, i) => <div key={i} className="bubble"><Face m={unitById(s, b.unit)} name={name(b.unit)} /><div><p><b>{name(b.unit)}</b> {b.line}</p></div></div>)}</div>
       )}
@@ -54,7 +58,7 @@ export function Report({ s, cs, send }: ScreenProps) {
           <div className="kv"><span>Wages</span><span className="mono">🪙 {r.wages}</span></div>
           <div className="kv"><span>Prestige</span><span className="mono">◆ {r.prestige.held} held · {r.prestige.inUse} in use</span></div>
           <div className="morale">{r.morale.map(m => (
-            <span key={m.unit} className={`chip${m.after > m.before + 1e-9 ? ' ok' : m.after < m.before - 1e-9 ? ' warn' : ''}`} title={unitById(s, m.unit)?.captive ? 'Terror' : 'Morale'}>
+            <span key={m.unit} className={`chip${m.after > m.before + 1e-9 ? ' ok' : m.after < m.before - 1e-9 ? ' warn' : ''}`} title={unitById(s, m.unit)?.thrall ? 'Terror' : 'Morale'}>
               {name(m.unit).split(' ')[0]} {r1(m.before)}→{r1(m.after)} · cap Lv {m.level}
             </span>
           ))}</div>

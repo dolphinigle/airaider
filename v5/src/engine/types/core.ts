@@ -8,6 +8,8 @@ import type { RosterCommand, RosterEvent, RosterState } from './roster';
 import type { QuestCommand, QuestEvent, QuestState } from './quest';
 import type { FightEvent } from './fight';
 import type { AiState, TextCommand } from './text';
+import type { EventsState } from './events';
+import type { ContractsCommand, ContractsEvent, ContractsState } from './contracts';
 
 // ------------------------------------------------------------ the weekly path (loop.md, ui-ai.md, D-0320)
 
@@ -17,8 +19,8 @@ import type { AiState, TextCommand } from './text';
  */
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
-  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige';
-/** `id`: the open building's name (building), the merc's or captive's id (merc), the research tab or building tree (research). */
+  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'forge' | 'pens';
+/** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). `forge` (D-0427): the Smithy's forge. `pens` (D-0428): the captives in the Captives' Yard. */
 export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
 
 /**
@@ -40,16 +42,22 @@ export interface GameState {
   gold: number;            // may go below 0: wages are paid into debt (D-0298)
   stock: Stock;            // goods on hand (decimals; no cap, no spoilage, D-0301)
   base: BaseState;         // buildings, research, Prestige, access (base.ts)
-  roster: RosterState;     // mercs, captives, Unknowns, relics, materials (roster.ts)
+  roster: RosterState;     // mercs, thralls, Unknowns, relics, materials (roster.ts)
   quest: QuestState;       // board, plan, run, War Room target, Market (quest.ts)
   ai: AiState;             // AI requests waiting (text.ts); empty until stage 6
+  events: EventsState;     // D-0406: this week's events and the recent ones (the director, engine/events)
+  contracts: ContractsState; // D-0405: the Contracts Office board (engine/contracts)
+  calendar: CalendarState; // D-0426: the year's seasons (engine/calendar.ts)
   report: WeekReport | null; // the last resolved week, shown on the Base report
   history: WeekLog[];      // one line per resolved week: the bench's progress metrics (D-0321)
   tally: Tally;            // this week's progress events (balance.md §2), counted by each module with util.tally(); reset each week
-  nextId: number;          // id counter for everything the game makes (mercs, tickets, relics, gear, quests, wares)
+  nextId: number;          // id counter for everything the game makes (mercs, tickets, relics, Materials, quests, wares)
 }
 
 export interface NewGameOpts { seed: number }
+
+/** D-0426: the calendar. `startAt`: the week of the year that game week 1 falls on (stamped from P.calendar at a new game, so a save keeps its seasons). */
+export interface CalendarState { startAt: number }
 
 // ------------------------------------------------------------ commands, choices, events
 
@@ -61,7 +69,7 @@ export type WeekCommand =
   | { t: 'continue' };                             // reward → report → next week's board
 
 /** Every player action, tagged by `t`. index.ts routes each tag to its module (ROUTE). */
-export type Command = WeekCommand | BaseCommand | RosterCommand | QuestCommand | TextCommand;
+export type Command = WeekCommand | BaseCommand | RosterCommand | QuestCommand | TextCommand | ContractsCommand;
 export type CommandTag = Command['t'];
 
 /** One legal action: a complete command plus what the player must see before picking it (D-0323). */
@@ -73,15 +81,15 @@ export interface Choice {
   preview?: Record<string, unknown>; // numbers the player sees first (cost, odds, Prestige after, dims …); computed by the engine
 }
 
-export interface CoreEvent { t: 'info' | 'error' | 'screen' | 'week'; text: string; week?: number }
+export interface CoreEvent { t: 'info' | 'error' | 'screen' | 'week' | 'event'; text: string; week?: number; event?: string }
 /** Emitted in the order things happen; every event has a ready `text` line (CLI, log); the GUI animates from the fields. */
-export type GameEvent = CoreEvent | BaseEvent | RosterEvent | QuestEvent | FightEvent;
+export type GameEvent = CoreEvent | BaseEvent | RosterEvent | QuestEvent | FightEvent | ContractsEvent;
 export interface StepResult { state: GameState; events: GameEvent[] }
 
 // ------------------------------------------------------------ the week report (Base report screen, D-0320)
 
 /** What one worker made this week (the report's middle part). */
-export interface WorkLine { unit: string; building: string; job: string; wp: number; made: Record<string, number>; note?: string }
+export interface WorkLine { unit: string; building: string; job: string; wp: number; made: Record<string, number>; note?: string; skill?: string; trainer?: string; target?: number }
 
 export interface WeekReport {
   week: number;                          // the week this reports on
@@ -94,19 +102,21 @@ export interface WeekReport {
   wages: number;
   prestige: { held: number; inUse: number };
   lines: string[];                       // anything else worth a line (level-ups ready, deaths, Inn recruits …)
+  events?: string[];                     // D-0406: the titles of this week's events (absent on an old save's report)
 }
 
 // ------------------------------------------------------------ history (the bench reads this; D-0321 progress metrics)
 
 /**
  * balance.md §2 "Events, logged per week by the engine". Each module counts its own with util.tally(s, key):
- * big:   hire, keep (roster) · levelUp (roster, mercs and captives) · build, upgrade, research (base)
+ * big:   hire, keep (roster) · levelUp (roster, mercs and thralls) · build, upgrade, research (base)
  * small: unknown (any Unknown gained: quest, Inn, Market) · identify (relic or material revealed) · place (relic placed, base)
- *        · forge (roster)
- * other: dismiss, death (roster), sell, buy (quest)
+ *        · forge (roster: a Material forged into a relic, D-0427) · enthrall (roster: a captive upgraded to a thrall, D-0428)
+ *        · starUp (roster: a skill raised ½★, D-0474)
+ * other: boost (base: an output boost copy, D-0453; not counted as progress by the bench: an endless buy) · dismiss, death, leave (roster: a merc left over Food or Drink, D-0426, D-0449), sell, buy (quest), contract (an accepted Supply or Relic buyer offer, a resolved Merc loan: contracts)
  * Prestige held up and Morale up are read from the history lines, not tallied.
  */
-export type TallyKey = 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'dismiss' | 'death' | 'sell' | 'buy';
+export type TallyKey = 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'enthrall' | 'dismiss' | 'death' | 'leave' | 'sell' | 'buy' | 'contract' | 'boost' | 'starUp';
 export type Tally = Partial<Record<TallyKey, number>>;
 
 export interface WeekLog {
@@ -118,17 +128,18 @@ export interface WeekLog {
   buildings: number;       // buildings standing
   upgrades: number;        // upgrade-tree copies owned (rooms included)
   mercs: number;
-  captives: number;
+  thralls: number;          // D-0428 (was captives)
+  pens?: number;            // D-0428: captives held in the pens after the week (absent on a line from before the pens)
   levelSum: number;        // sum of merc levels
   levelMax: number;
-  skillSum: number;        // sum of trained skill levels, mercs and captives
-  xpBlocked: number;       // mercs with full XP whose Morale blocks the click
+  skillSum: number;        // sum of trained skill levels, mercs and thralls
+  xpBlocked: number;       // mercs whose XP Morale/Terror holds back (D-0390): a full bar whose click it blocks, or a level above what it supports (no XP accrues)
   moraleAvg: number;
   moraleLevelAvg: number;  // average level the mercs' Morale supports
   moraleMax: number;       // highest merc Morale
   moraleUp: number;        // units whose Morale (Terror) rose this week: balance.md §2's small event "any merc's Morale above last week's"
-  starAvg: number;         // mean merc star (the roster's quality over time)
-  gearSum: number;         // forged kits worn, summed quality (gear progress)
+  starAvg: number;         // mean merc star, the readout (best skill star, D-0464 item 2): the roster's quality over time
+  materials?: number;      // D-0427: identified Materials held after the week (absent on a line from before the forge)
   relicsPlaced: number;    // relics in open slots
   goodsMade: number;       // total units made this week
   goodsUsed: number;       // total units used this week (piles: stock above 20 weeks of use)
@@ -136,4 +147,7 @@ export interface WeekLog {
   wages: number;           // gold paid this week (piles: gold above 20 weeks of wages)
   quest: { difficulty: string; level: number; outcome: string } | null;
   tally: Tally;            // the week's progress events (balance.md §2)
+  events?: string[];       // D-0406: the ids of this week's events (absent on an old save's line)
+  hard?: boolean;          // D-0406: a hard week (a lost quest, an injury, a death or debt): the director's calm reads it
+  contracts?: { supply: number; loan: number; relic: number; captive?: number; gold: number }; // D-0405: the Contracts Office's takings this week (absent: none, or an old line)
 }

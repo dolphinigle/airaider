@@ -1,0 +1,57 @@
+bench: 3 seeds (1–3) × 60 weeks · profile spread (warRoom 0.75, office 0.75) · IGNORE: no pens, no forge (BT-011)
+seed 1: 60 wk in 28.9s · no-progress 0 (0%), longest stall 0 · big drought 0
+  gap<4wk 82% in wk 1-120 (82% all) · walls (of 55 blocked wk) Prestige 31% gold 20% goods 49% (of it bought at the stall 7%)
+  waits on: build Shrine (goods) 4wk · build Farm (gold+goods) 3wk · build Mine (goods) 3wk
+  Morale-walled 8% of mercs (fighters 8%), longest 12 wk · piles: gold 2 wk, stock 5 wk · deaths 3
+  big events per 30 wk: 221 165 · end: 16 mercs, 0 thralls, top Lv 13, Prestige 770/710, gold 4023
+  gold in a week by avenue: quest 733.7 (93%) · requests 16.9 (2%) · other 38 (5%) = 788.6 gold; home production 72.3 gold-equivalent in goods
+  Prestige ladder (D-0367, BT-011): 31 rungs paid by week 60 (first paid: 1@wk2 2@wk2 3@wk7 4@wk8 5@wk9 6@wk10 7@wk12 8@wk12 9@wk15 10@wk17 11@wk17 12@wk17 13@wk18 14@wk19 15@wk23 16@wk23 17@wk26 18@wk30 19@wk30 20@wk32 21@wk33 22@wk34 23@wk35 24@wk38 25@wk45 26@wk47 27@wk48 28@wk48 29@wk48 30@wk48 31@wk52)
+seed 2: 60 wk in 20.4s · no-progress 0 (0%), longest stall 0 · big drought 1
+  gap<4wk 83% in wk 1-120 (83% all) · walls (of 60 blocked wk) Prestige 23% gold 35% goods 42% (of it bought at the stall 35%)
+  waits on: Laundry: Tier 3 (goods) 4wk · Bathhouse: Tier 3 (goods) 4wk · Mess Hall: Tier 2 (gold) 3wk
+  Morale-walled 10% of mercs (fighters 13%), longest 14 wk · piles: gold 1 wk, stock 5 wk · deaths 2
+  big events per 30 wk: 177 152 · end: 17 mercs, 0 thralls, top Lv 11, Prestige 719/631, gold 3525
+  gold in a week by avenue: quest 578.7 (94%) · requests 0 (0%) · other 34.3 (6%) = 613 gold; home production 33.6 gold-equivalent in goods
+  Prestige ladder (D-0367, BT-011): 28 rungs paid by week 60 (first paid: 1@wk2 2@wk2 3@wk2 4@wk3 5@wk3 6@wk6 7@wk11 8@wk12 9@wk12 10@wk12 11@wk12 12@wk16 13@wk16 14@wk17 15@wk23 16@wk23 17@wk29 18@wk30 19@wk30 20@wk30 21@wk35 22@wk35 23@wk35 24@wk35 25@wk44 26@wk44 27@wk54 28@wk60)
+seed 3: 60 wk in 23.4s · no-progress 0 (0%), longest stall 0 · big drought 2
+  gap<4wk 63% in wk 1-120 (63% all) · walls (of 60 blocked wk) Prestige 55% gold 10% goods 35% (of it bought at the stall 10%)
+  waits on: Bathhouse: Herbal bath (Prestige) 9wk · Dormitory: Room (goods) 6wk · Dormitory: Room (Prestige+goods) 6wk
+  Morale-walled 13% of mercs (fighters 26%), longest 19 wk · piles: gold 3 wk, stock 8 wk · deaths 0
+  big events per 30 wk: 166 142 · end: 17 mercs, 0 thralls, top Lv 12, Prestige 752/613, gold 2841
+  gold in a week by avenue: quest 698.3 (93%) · requests 0 (0%) · other 50.3 (7%) = 748.6 gold; home production 46.2 gold-equivalent in goods
+  Prestige ladder (D-0367, BT-011): 29 rungs paid by week 60 (first paid: 1@wk2 2@wk2 3@wk2 4@wk8 5@wk8 6@wk9 7@wk9 8@wk9 9@wk18 10@wk19 11@wk20 12@wk26 13@wk28 14@wk36 15@wk37 16@wk46 17@wk47 18@wk47 19@wk49 20@wk52 21@wk52 22@wk54 23@wk54 24@wk54 25@wk55 26@wk56 27@wk56 28@wk60 29@wk60)
+
+Medians over seeds (gap: weeks to the auto-player's next wanted purchase):
+wk mercs thrl topLv meanLv star Morale MoLv walled xpShort PrHeld PrUse gold goldIn wages stockWP usedWP bldg upgr resch relics mats forged placed forgeG pens cXP cSold cBuy cUp cGold rungs gap
+ 1     3    0     1      1    2   -1.3  1.3      1       0     26     0   69     40     6     6.9      0    4    0     4      0    0      0      0      0    0   0     0    0   0     0     0  99
+ 5     8    0     2    1.8  1.9    1.5  2.8      1       3     56    43   60     36    20    11.6    1.1    8    5    10      0    0      0      0      0    0   0     0    0   0     0     3 0.4
+10    10    0     5    2.9  1.9    2.2  3.8      3       1    125   109  315    267    35    32.9    1.5   14   11    15      0    0      0      0      0    0   0     0    0   0     0     6 0.6
+20    12    0     7    4.3  2.3    6.8  8.9      0      10    260   253  610    529    54   103.9    2.8   19   29    20      0    0      0      0      0    0   0     0    0   0     0    14 1.5
+30    14    0    10    6.2  2.3    9.5  9.1      0      10    409   354 2443    528    85     179    4.3   21   48    21      0    0      0      0      0    0   0     0    0   0     0    19   2
+45    15    0    11    7.5  2.2   20.7 10.3      2      11    533   503 2503   1234   114   433.2      9   28   61    28      0    0      0      0      0    0   0     0    0   0     0    25   4
+60    17    0    12    8.5  2.2   25.9   11      0      10    752   631 3525   1673   148   651.1     11   31  118    31      0    0      0      0      0    0   0     0    0   0     0    29 0.9
+
+Quests:
+easy     12 taken · win 100% · retreat 0 · wipe 0 · failed check 0
+medium   35 taken · win 100% · retreat 0 · wipe 0 · failed check 0
+hard    133 taken · win 97% · retreat 1 · wipe 3 · failed check 0
+no quest 0 of 180 weeks (0%)
+Contracts Office: built on 3 of 3 seeds · weeks with a deal 7 · supply 7, loan 1, relic 0, captive 0 taken · 1016 gold (5.6 a week over all weeks)
+
+The forge (D-0427, BT-010):
+Smithy built on 3 of 3 seeds · first forge week (median) - · relics forged 0 (0 0 0 by seed), aimed at a Skill 0% · placed 0 · Materials held at the end 0 0 0
+gold on forging 0 (0% of the gold spent at home), 0 a forge
+BT-010 hoarding signals: a Material held before its forge - · best skill at the forge vs the threshold: met 0% (over by 3+ 0%), short 1-2 0%, short 3+ 0%
+
+The pens (D-0428, BT-011):
+Captives' Yard built on 0 of 3 seeds · first captive held (median week) - · captives held at the end 0 0 0 · thralls at the end 0 0 0
+trained at the Pit 0 skill XP (0 0 0 by seed) · sold 0 (0 gold) · to a Captive buyer 0 (0 gold) · upgraded 0 · captive tickets bought at the Market 0 (0 gold) · gold from captives net of those 0 (0 a week over all weeks)
+
+Gold in a week by avenue (mean over seeds; home production is goods made, valued at the WP peg):
+weeks    quest requests    other   total   home(goods as gold)
+1-30          392      0.2     14.1   406.2       40.7
+31-60       948.5     11.1     67.7  1027.2       60.6
+
+Pass lines (balance.md §2): no 3 no-progress weeks in a row: yes · under 1 in 10 without progress: yes · no big drought over 8: yes · gap<4 in 80% of wk 1-120: NO · fighters walled under half the game: yes
+  · no currency the wall over 60%: yes (top share by seed 49% 42% 55%) · Morale-walled 10–40%: yes (10%) · no pile over 10 wk: yes (5 5 8) · growth to the end: yes
+speed: 40.4 s per 100 weeks (10740 steps)

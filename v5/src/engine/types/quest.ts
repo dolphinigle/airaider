@@ -2,7 +2,7 @@
 // Rules: docs/design/quests.md; fights: combat.md.
 
 import type { BattleMod, DamageType, Family, SkillName } from '../data/content';
-import type { Star, Ticket, TicketKind } from './roster';
+import type { Star, Ticket } from './roster';
 
 export type Difficulty = 'easy' | 'medium' | 'hard';
 
@@ -38,6 +38,10 @@ export interface Quest {
   bossName: string;
   targeted: boolean;       // carries the War Room's wanted drop (D-0305)
   deal?: QuestDeal;        // what the engine dealt for the quest card call (D-0310); the engine's own picks stand without the AI
+  // D-0406: the week's event stamped on the card when the board is made (Quest Danger / Boon); absent = no change
+  foeMult?: number;        // foes' HP and damage factor (Foul Weather 1.25, Blood Moon 1.4, Hero's Welcome 0.85)
+  foeExtra?: number;       // extra foes in every fight (Blood Moon 1), at the same strength each
+  goldMult?: number;       // the quest's gold factor (Favourable Omens 1.25)
 }
 
 /** D-0310: the quest card's deals (the AI picks from these) and its word atoms (variety, hashed from the id, never the rng). */
@@ -88,8 +92,9 @@ export interface Run {
   paid?: number | null;    // gold paid home at banking, after the wipe cut, squad CHA and Temperate/Greedy (D-0298); the Reward screen
 }
 
-/** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. */
-export interface WarRoomTarget { kinds: ('gold' | TicketKind | 'goods')[]; good: string | null }
+/** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-0426 item 4: never a Material (a rare find). */
+export type TargetKind = 'gold' | 'recruit' | 'captive' | 'goods';
+export interface WarRoomTarget { kinds: TargetKind[]; good: string | null }
 
 /**
  * A Market ware (D-0300, D-0305): an Unknown or a goods bundle at a markup. D-0329: `needsTrader` wares sell only with a
@@ -119,10 +124,10 @@ export type QuestCommand =
   | { t: 'skipQuest' }                                          // D-0305: no quest; board → base grid
   | { t: 'go' } | { t: 'goAll' }                                // run: the next node / every node (ui-ai.md Open details)
   | { t: 'retreat'; at?: number }                              // D-0305: any time in a run, never asked; at = the second the next fight is cut at (D-0326)
-  | { t: 'target'; kind: 'gold' | TicketKind | 'goods'; on: boolean } // War Room T2 (D-0305)
+  | { t: 'target'; kind: TargetKind; on: boolean } // War Room T2 (D-0305; D-0426 item 4: no Material)
   | { t: 'targetGood'; good: string | null }
   | { t: 'buyWare'; ware: string }                              // the small stock, or the full stall with a Trader at work (D-0300, D-0329)
-  | { t: 'sell'; kind: 'relic' | 'captive' | 'material' | 'ticket'; id: string }; // always works (D-0301, D-0320)
+  | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'material' | 'ticket'; id: string }; // always works (D-0301, D-0320); captive: D-0428
 
 export type QuestEvent =
   | { t: 'speech'; unit: string; line: string; index: number; moment: 'before' | 'after'; text: string }

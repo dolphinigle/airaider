@@ -2,16 +2,22 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { canLevelUp, maxHp, power, skillLevel, starText, xpToNext } from '../../engine/index';
+import { P, canLevelUp, hungerStatus, maxHp, power, skillLevel, starText, unitStar, xpBar, xpToNext } from '../../engine/index';
 
-/** A renderer: the screen's lines (header and choices are added by screen.ts). */
-export type Render = (s: GameState) => string[];
+/** A renderer: the screen's lines (header and choices are added by screen.ts); `view` is a CLI render filter (`show research <view>`, D-0462 item 8), never engine state. */
+export type Render = (s: GameState, view?: string[]) => string[];
 
 export const r1 = (x: number): string => String(Math.round(x * 10) / 10);
 export const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
-export const unitName = (s: GameState, id: string): string => [...s.roster.mercs, ...s.roster.captives, ...s.roster.met].find(m => m.id === id)?.name ?? id;
+export const unitName = (s: GameState, id: string): string => [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].find(m => m.id === id)?.name ?? id;
 
 /** A grouped merc summary with all skills in two columns (D-0337, D-0338). */
+/** D-0390: the XP bar's state in a word: LEVEL UP (click ready), HELD (bar full, Morale/Terror short), STOPPED (earned above support). */
+export function xpTag(m: Merc): string {
+  const b = xpBar(m);
+  return b.frozen ? ' STOPPED' : b.blocked ? ' FULL, HELD' : canLevelUp(m) ? ' LEVEL UP' : '';
+}
+
 export function mercLine(s: GameState, m: Merc, n?: number): string {
   // D-0331: weak abilities beside the battle skills (half power, on a non-battle skill)
   const bs = [...m.battle.map(b => `${b.skill} ${starText(m.skills[b.skill]?.star ?? 1)} (${b.name})`), ...m.weak.map(w => `weak ${w.base} ${starText(m.skills[w.base]?.star ?? 1)}${Math.floor(skillLevel(m, w.base))} (${w.name})`)].join(', ') || 'no ability';
@@ -19,5 +25,5 @@ export function mercLine(s: GameState, m: Merc, n?: number): string {
   const skillRows: string[] = [];
   for (let i = 0; i < work.length; i += 2) skillRows.push(`     ${work[i]!.padEnd(34)}${work[i + 1] ?? ''}`);
   const job = Object.values(s.base.buildings).flatMap(b => b.jobs.map((j, i) => ({ b, i, j }))).find(x => x.j.workers.includes(m.id));
-  return `${n != null ? `#${n} ` : ''}${m.name} ${starText(m.star)} Lv${m.level} XP ${m.xp}/${xpToNext(m)}${canLevelUp(m) ? ' LEVEL UP' : ''} · HP ${m.hp}/${maxHp(m)} · Power ${power(s, m)} · ${m.captive ? 'Terror' : 'Morale'} ${r1(m.morale)} (cap Lv${m.moraleLevel})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''} · ${job ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : 'no Job'}\n     Battle: ${bs}\n     Skills ([B] = battle):\n${skillRows.join('\n')}`;
+  return `${n != null ? `#${n} ` : ''}${m.name} ${starText(unitStar(m))} Lv${m.level} XP ${m.xp}/${xpToNext(m)}${xpTag(m)} · HP ${m.hp}/${maxHp(m)}${m.wound ? ' (wounded: no medicine, D-0451)' : ''} · Power ${power(s, m)} · ${m.thrall ? 'Terror' : 'Morale'} ${r1(m.morale)} (cap Lv${m.moraleLevel})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''}${hungerStatus(m).map(h => ` · ${h.need === 'Food' ? 'HUNGRY' : 'THIRSTY'}${h.leaving ? ', LEAVING' : ''} ${h.streak}/${P.food.leaveAt}`).join('')} · ${job ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : 'no Job'}\n     Battle: ${bs}\n     Skills ([B] = battle):\n${skillRows.join('\n')}`;
 }

@@ -135,10 +135,12 @@ describe('history and tally (balance.md §2)', () => {
 });
 
 describe('params follow docs/design/balance.md', () => {
-  it('the opening: 60 gold, 6 wood, Prestige from 3 buildings', () => {
+  it('the opening: 100 gold (D-0478, E-0143: was 60), build wood plus the five ration goods (D-0452), Prestige from 3 buildings', () => {
     const s = newGame({ seed: 1 });
-    expect(s.gold).toBe(60);
-    expect(s.stock).toEqual({ wood: 6 });
+    expect(s.gold).toBe(100);
+    expect(s.stock).toEqual(P.start.stock);
+    expect(Object.keys(s.stock).sort()).toEqual(['herbs', 'linen', 'vegetables', 'water', 'wood']);
+    expect(s.stock.wood).toBeGreaterThanOrEqual(6);
     expect(s.base.prestige.held).toBe(3 * P.prestige.perBuilding);
   });
   it('W, wages and XP', () => {
@@ -149,15 +151,16 @@ describe('params follow docs/design/balance.md', () => {
   });
   it('quest budgets per goer at 1★ match the table', () => {
     expect(questBudget(1, 'easy', 1, 1)).toBe(25);
-    expect(questBudget(1, 'medium', 9, 1)).toBe(213);
-    expect(questBudget(1, 'hard', 20, 1)).toBe(690); // E-0039 r4: hard 6
+    expect(questBudget(1, 'medium', 9, 1)).toBe(239); // BT-003 (E-0101): medium 4.5 (213 at 4)
+    expect(questBudget(1, 'hard', 20, 1)).toBe(863); // E-0039 r4: hard 6 (690); BT-003 (E-0101): 7.5
   });
   it('a fight\'s foes share the level row\'s totals, a boss taking two shares', () => {
     const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, star: 1, size: 2 as const, difficulty: 'easy' as const, mods: [] }; // E-0039 r7: no difficulty or mod threat
     q.nodes = [{ kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
     const foes = makeFoes(q, 0, s.rng);
-    expect(foes.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(2941 * 2, -1);
+    const k = P.quest.sizeThreat[1]!; // BT-003: a squad of 2's foes
+    expect(foes.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(2941 * 2 * k, -1);
     expect(foes.find(f => f.boss)!.hp).toBeCloseTo(2 * foes.find(f => !f.boss)!.hp, -1);
-    expect(foes.reduce((a, f) => a + f.hit / f.timer, 0)).toBeCloseTo(3.53 * 2, 1);
+    expect(foes.reduce((a, f) => a + f.hit / f.timer, 0)).toBeCloseTo(3.53 * 2 * k, 1);
   });
 });

@@ -18,7 +18,7 @@ export type BattleSkill = (typeof BATTLE_SKILLS)[number];
 export const COMMON_SKILLS = ['Nature', 'Athletics', 'Mining'] as const;
 /** D-0298: held only with a star of 1½★ or more. */
 export const SPECIFIC_SKILLS = [
-  'Cooking', 'Crafting', 'Tailoring', 'Survival', 'Performance', 'Negotiation', 'Leadership', 'Intimidation', 'Lore', 'Smithing',
+  'Cooking', 'Crafting', 'Tailoring', 'Survival', 'Artistry', 'Negotiation', 'Leadership', 'Intimidation', 'Lore', 'Smithing',
   'Roguery', 'Animal Handling', 'Doctor', 'Alchemy',
 ] as const;
 export type WorkSkill = (typeof COMMON_SKILLS)[number] | (typeof SPECIFIC_SKILLS)[number];
@@ -39,13 +39,13 @@ export const SKILL_ATTR: Record<SkillName, Attr> = {
   'Holy Magic': 'CHA', 'Dark Magic': 'CHA', 'Animal Companion': 'CHA',
   // D-0298: the work skills
   Nature: 'INT', Athletics: 'CON', Mining: 'STR',
-  Cooking: 'CON', Crafting: 'DEX', Tailoring: 'DEX', Survival: 'DEX', Performance: 'CHA', Negotiation: 'CHA', Leadership: 'CHA',
+  Cooking: 'CON', Crafting: 'DEX', Tailoring: 'DEX', Survival: 'DEX', Artistry: 'CHA', Negotiation: 'CHA', Leadership: 'CHA',
   Intimidation: 'STR', Lore: 'INT', Smithing: 'STR', Roguery: 'DEX', 'Animal Handling': 'CHA', Doctor: 'INT', Alchemy: 'INT',
 };
 
 /** D-0298: minimum star to hold a skill (absent = no minimum beyond the kind's: common 1★, specific 1½★). */
 export const SKILL_MIN_STAR: Partial<Record<SkillName, number>> = {
-  Performance: 2, Leadership: 2, Lore: 2, Smithing: 2, Roguery: 2, 'Animal Handling': 2, Doctor: 2, Alchemy: 3,
+  Artistry: 2, Leadership: 2, Lore: 2, Smithing: 2, Roguery: 2, 'Animal Handling': 2, Doctor: 2, Alchemy: 3,
   'Fire Magic': 2, 'Frost Magic': 2, 'Lightning Magic': 2, 'Animal Companion': 2, 'Holy Magic': 3, 'Dark Magic': 3,
 };
 
@@ -58,9 +58,9 @@ export type TraitKind = 'race' | 'gender' | 'background' | 'body' | 'mark' | 'pe
 
 export const RACES = ['human', 'wolfkin', 'catfolk', 'elf', 'dragonkin', 'orc'] as const;
 export type Race = (typeof RACES)[number];
-/** D-0298: race attribute shifts. */
+/** D-0298: race attribute shifts, in whole tenths (D-0457: +1 is 10). */
 export const RACE_ATTRS: Record<Race, Partial<Record<Attr, number>>> = {
-  human: {}, wolfkin: { DEX: 1, INT: -1 }, catfolk: { CHA: 1, CON: -1 }, elf: { INT: 1, STR: -1 }, dragonkin: { CON: 1, DEX: -1 }, orc: { STR: 1, CHA: -1 },
+  human: {}, wolfkin: { DEX: 10, INT: -10 }, catfolk: { CHA: 10, CON: -10 }, elf: { INT: 10, STR: -10 }, dragonkin: { CON: 10, DEX: -10 }, orc: { STR: 10, CHA: -10 },
 };
 export const GENDERS = ['man', 'woman'] as const;
 
@@ -68,7 +68,7 @@ export const GENDERS = ['man', 'woman'] as const;
 export const BACKGROUNDS: Record<string, SkillName[]> = {
   Soldier: ['Polearm', 'Weapon and Shield', 'Leadership'], Farmer: ['Nature', 'Animal Handling', 'Cooking'], Hunter: ['Shooting', 'Survival', 'Animal Handling'],
   Thief: ['Dual Wield', 'Roguery'], Sailor: ['Single Weapon', 'Athletics'], Laborer: ['Two-handed', 'Athletics', 'Mining'], Thug: ['Unarmed', 'Intimidation'],
-  Bandit: ['Throwing', 'Intimidation', 'Survival'], Merchant: ['Negotiation', 'Roguery'], Entertainer: ['Performance', 'Throwing', 'Negotiation'],
+  Bandit: ['Throwing', 'Intimidation', 'Survival'], Merchant: ['Negotiation', 'Roguery'], Entertainer: ['Artistry', 'Throwing', 'Negotiation'],
   Cook: ['Cooking', 'Crafting'], Mercenary: ['Two-handed', 'Intimidation'], Monk: ['Unarmed', 'Lore', 'Nature'], Priest: ['Holy Magic', 'Doctor', 'Lore'],
   Apprentice: ['Fire Magic', 'Frost Magic', 'Lightning Magic', 'Lore'], Smith: ['Two-handed', 'Smithing', 'Mining'], Physician: ['Doctor', 'Alchemy'],
   Scholar: ['Lore', 'Alchemy'], Artisan: ['Crafting', 'Tailoring'], Officer: ['Leadership', 'Single Weapon'], Knight: ['Weapon and Shield', 'Leadership'],
@@ -85,14 +85,14 @@ export const PERSONALITY_PAIRS: [string, string][] = [
   ['Brave', 'Craven'], ['Calm', 'Wrathful'], ['Humble', 'Proud'], ['Patient', 'Reckless'], ['Gregarious', 'Quiet'], ['Kind', 'Cruel'],
   ['Stubborn', 'Fickle'], ['Zealous', 'Cynical'], ['Chaste', 'Lustful'], ['Honest', 'Deceitful'], ['Temperate', 'Greedy'], ['Diligent', 'Lazy'],
 ];
-/** Attribute shifts of the traits that have them (D-0298 Traits). Effects beyond attributes (wage, output, Morale, damage) are read by name. */
+/** Attribute shifts of the traits that have them (D-0298 Traits), in whole tenths (D-0457: +1 is 10). Effects beyond attributes (wage, output, Morale, damage) are read by name. */
 export const TRAIT_ATTRS: Record<string, Partial<Record<Attr, number>>> = {
-  Strong: { STR: 1 }, Weak: { STR: -1 }, Tough: { CON: 1 }, Frail: { CON: -1 }, Nimble: { DEX: 1 }, Clumsy: { DEX: -1 }, Clever: { INT: 1 }, Dim: { INT: -1 },
-  Fat: { CON: 1 }, Skinny: { CON: -1 }, Handsome: { CHA: 1 }, 'Very Handsome': { CHA: 2 }, Beautiful: { CHA: 1 }, 'Very Beautiful': { CHA: 2 }, Ugly: { CHA: -1 }, 'Very Ugly': { CHA: -2 },
-  Brave: { STR: 1, DEX: -1 }, Craven: { DEX: 1, STR: -1 }, Calm: { CON: 1, STR: -1 }, Wrathful: { STR: 1, CON: -1 }, Humble: { CON: 1, CHA: -1 }, Proud: { CHA: 1, CON: -1 },
-  Patient: { CON: 1, DEX: -1 }, Reckless: { DEX: 1, CON: -1 }, Gregarious: { CHA: 1, INT: -1 }, Quiet: { INT: 1, CHA: -1 }, Kind: { CHA: 1, STR: -1 }, Cruel: { STR: 1, CHA: -1 },
-  Stubborn: { STR: 1, INT: -1 }, Fickle: { INT: 1, STR: -1 }, Zealous: { CON: 1, INT: -1 }, Cynical: { INT: 1, CON: -1 }, Chaste: { INT: 1, DEX: -1 }, Lustful: { DEX: 1, INT: -1 },
-  Honest: { CHA: 1, DEX: -1 }, Deceitful: { DEX: 1, CHA: -1 },
+  Strong: { STR: 10 }, Weak: { STR: -10 }, Tough: { CON: 10 }, Frail: { CON: -10 }, Nimble: { DEX: 10 }, Clumsy: { DEX: -10 }, Clever: { INT: 10 }, Dim: { INT: -10 },
+  Fat: { CON: 10 }, Skinny: { CON: -10 }, Handsome: { CHA: 10 }, 'Very Handsome': { CHA: 20 }, Beautiful: { CHA: 10 }, 'Very Beautiful': { CHA: 20 }, Ugly: { CHA: -10 }, 'Very Ugly': { CHA: -20 },
+  Brave: { STR: 10, DEX: -10 }, Craven: { DEX: 10, STR: -10 }, Calm: { CON: 10, STR: -10 }, Wrathful: { STR: 10, CON: -10 }, Humble: { CON: 10, CHA: -10 }, Proud: { CHA: 10, CON: -10 },
+  Patient: { CON: 10, DEX: -10 }, Reckless: { DEX: 10, CON: -10 }, Gregarious: { CHA: 10, INT: -10 }, Quiet: { INT: 10, CHA: -10 }, Kind: { CHA: 10, STR: -10 }, Cruel: { STR: 10, CHA: -10 },
+  Stubborn: { STR: 10, INT: -10 }, Fickle: { INT: 10, STR: -10 }, Zealous: { CON: 10, INT: -10 }, Cynical: { INT: 10, CON: -10 }, Chaste: { INT: 10, DEX: -10 }, Lustful: { DEX: 10, INT: -10 },
+  Honest: { CHA: 10, DEX: -10 }, Deceitful: { DEX: 10, CHA: -10 },
 };
 /** Body axes (D-0298): one trait per axis at most. */
 export const BODY_AXES: [string, string][] = [
@@ -101,7 +101,7 @@ export const BODY_AXES: [string, string][] = [
 export const MARKS = ['Sharp-eyed', 'Scarred'] as const;
 export const MOODS = ['Depressive', 'Pessimist', 'Optimist', 'Sanguine'] as const;
 
-/** D-0298, D-0305: injury traits, each −P.roster.injuryAttr to one attribute until treated. */
+/** D-0298, D-0305: injury traits, each P.roster.injuryAttrTenths to one attribute until treated. */
 export const INJURIES: Record<string, Attr> = {
   'Broken Arm': 'STR', 'Torn Muscle': 'STR', 'Bad Back': 'STR', 'Twisted Ankle': 'DEX', 'Sprained Wrist': 'DEX', Concussion: 'INT', 'Ringing Ears': 'INT',
   'Black Eye': 'CHA', Shaken: 'CHA', 'Cracked Ribs': 'CON', 'Deep Gash': 'CON', Fever: 'CON',
@@ -144,23 +144,40 @@ export const WEAK_ABILITY_TABLE = [
 
 // ------------------------------------------------------------ relics (mercs.md Relics, D-0299)
 
-export const RELIC_TYPES = ['Furniture', 'Decor', 'Tool', 'Literature', 'Baubles', 'Restraint', 'Equipment'] as const;
+/** D-0427: eight Types, no subtypes (Type is widened instead); Provision is the new wider Type (a Meal, a brew, a remedy). */
+export const RELIC_TYPES = ['Furniture', 'Decor', 'Tool', 'Literature', 'Baubles', 'Restraint', 'Equipment', 'Provision'] as const;
 export type RelicType = (typeof RELIC_TYPES)[number];
-export const RELIC_SUBTYPES: Record<RelicType, string[]> = {
-  Furniture: ['Bed', 'Seat', 'Table', 'Storage', 'Workbench', 'Light'], Decor: ['Painting', 'Statue', 'Tapestry', 'Trophy', 'Tabletop', 'Greenery'],
-  Tool: [], Literature: ['Book', 'Scroll', 'Map', 'Tablet'], Baubles: ['Toy', 'Charm', 'Curio', 'Tableware', 'Treasure', 'Accessory'],
-  Restraint: ['Cage', 'Chains', 'Punishment', 'Bindings'], Equipment: ['Weapon', 'Armor', 'Clothes'],
-};
 export const STYLES = ['Elven', 'Tribal', 'Arabesque', 'Ancient', 'Martial', 'Rustic', 'Medieval', 'Japanese', 'Tropical', 'Classical', 'Gothic'] as const;
 export const ELEMENTS = ['Fire', 'Ice', 'Thunder', 'Holy', 'Dark', 'Physical'] as const;
 /** D-0299: the Skill quality group: the 17 non-battle skills plus the Combat and Magic umbrellas. */
 export const RELIC_SKILLS: readonly string[] = [...WORK_SKILLS, 'Combat', 'Magic'];
-export type QualityGroup = 'Skill' | 'Element' | 'Style';
+/** D-0427: Attribute is a new quality group (STR DEX INT CHA CON, with stars), found on a Material like Element and Style. */
+export type QualityGroup = 'Skill' | 'Element' | 'Style' | 'Attribute';
+/** D-0427 (forge.md rule 1): the groups a Material's found qualities come from; never Skill (the forge adds that). */
+export const FOUND_GROUPS = ['Element', 'Style', 'Attribute'] as const;
+/** Each quality group's values (D-0299, D-0427). */
+export const QUALITY_VALUES: Record<QualityGroup, readonly string[]> = { Skill: RELIC_SKILLS, Element: ELEMENTS, Style: STYLES, Attribute: ATTRS };
+/**
+ * forge.md rule 2 (Claude's lean, D-0427): the skills each Type reads; the forge takes the roster's best of them. The ledger's
+ * skill is Doctor (forge.md writes Doctoring).
+ */
+export const TYPE_SKILLS: Record<RelicType, readonly WorkSkill[]> = {
+  Equipment: ['Smithing', 'Tailoring'], Tool: ['Smithing'], Restraint: ['Smithing'], Decor: ['Artistry', 'Tailoring'], Furniture: ['Crafting'],
+  Baubles: ['Crafting', 'Artistry'], Literature: ['Lore'], Provision: ['Cooking', 'Alchemy', 'Doctor'],
+};
+/** forge.md rule 6 (D-0427, Claude's examples): the unaimed relic traits, binary and mild; weights and effects are P.forge.traits. */
+export const RELIC_TRAITS = ['Sturdy', 'Gleaming', 'Blessed', 'Heirloom', 'Warding', 'Storied'] as const;
+export type RelicTrait = (typeof RELIC_TRAITS)[number];
 
 // ------------------------------------------------------------ needs and dreads (base.md)
 
 export const NEEDS = ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment'] as const;
 export type Need = (typeof NEEDS)[number];
+/** D-0450, D-0451: the five basic needs, always on: every merc draws a weekly ration of each from the stock with no building, and keeps at least one good of each on (Entertainment is exempt). */
+export const BASIC_NEEDS = ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine'] as const;
+/** D-0426, D-0449: the needs a merc leaves over (the same Hungry / Thirsty ladder). */
+export const LEAVE_NEEDS = ['Food', 'Drink'] as const;
+export type LeaveNeed = (typeof LEAVE_NEEDS)[number];
 export const DREADS = ['Keep', 'Discipline'] as const;
 export type Dread = (typeof DREADS)[number];
 /** D-0300: each need's (dread's) one core building. */

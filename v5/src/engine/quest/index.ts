@@ -11,9 +11,11 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power } from '../fight';
-import { buyWare, effLevelText, innFloorStar, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
+import { buyWare, effLevelText, innFloorStar, ticketShown, maxHp, pensOpen, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
 import { awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
+import { eventMarket, merchantStall, quietRoad } from '../events/read';
+import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult, retreatRun } from './run';
 import type { Quest } from '../types';
@@ -43,9 +45,9 @@ export function newQuestState(): QuestState {
 }
 
 const mercNo = (s: GameState, id: string): number => s.roster.mercs.findIndex(m => m.id === id) + 1;
-/** Mercs free to go (D-0299: captives never quest; D-0308: a merc with no battle skill may go, for checks). */
-const goers = (s: GameState) => s.roster.mercs;
-const KIND_LABEL: Record<string, string> = { gold: 'gold', recruit: 'recruit Strangers', captive: 'captive Strangers', relic: 'Unidentified relics', material: 'Unidentified materials', goods: 'goods' };
+/** Mercs free to go (D-0299: thralls never quest; D-0308: a merc with no battle skill may go, for checks). */
+const goers = (s: GameState) => s.roster.mercs.filter(m => !isLoaned(s, m.id)); // a merc on a Merc loan (D-0405) is away already
+const KIND_LABEL: Record<string, string> = { gold: 'gold', recruit: 'recruit Strangers', captive: 'captive Strangers', goods: 'goods' };
 
 /** Choices on the board (pick, squad, skip), the run (go, go all, retreat), the Market, Unknowns (sell) and the War Room card (target). */
 export function questChoices(s: GameState): Choice[] {
@@ -77,7 +79,7 @@ export function questChoices(s: GameState): Choice[] {
           out.push({ id: `x${n}`, label: `Remove ${m.name}`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'remove' } });
           if (at > 0) out.push({ id: `u${n}`, label: `Move ${m.name} up to ${at}`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'up' } });
         } else if (plan.squad.length < sel.size) {
-          out.push({ id: `a${n}`, label: `Add ${m.name} (Power ${power(s, m)}, HP ${m.hp}, injuries ${m.injuries.length}/${P.roster.maxInjuries})`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'add' }, preview: { power: power(s, m), injuries: m.injuries.length } });
+          out.push({ id: `a${n}`, label: `Add ${m.name} (Power ${power(s, m)}, HP ${m.hp}/${maxHp(m)}${m.wound ? ' wounded: no medicine' : ''}, injuries ${m.injuries.length}/${P.roster.maxInjuries})`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'add' }, preview: { power: power(s, m), injuries: m.injuries.length, hp: m.hp, maxHp: maxHp(m) } });
         }
       }
     }
@@ -92,17 +94,19 @@ export function questChoices(s: GameState): Choice[] {
   if (s.phase === 'plan' && sc === 'market') {
     q.market.forEach((w, i) => {
       const o = wareOffer(s, w); // D-0329: the small stock without a Trader, the full stall with one
-      if (!o.why) out.push({ id: `w${i + 1}`, label: `Buy ${w.premium ? 'premium ' : ''}${w.ticket ? w.ticket.text : `${o.qty} ${w.good}`} for ${o.price} gold`, group: 'buy', cmd: { t: 'buyWare', ware: w.id }, preview: { price: o.price, qty: o.qty } });
+      if (!o.why) out.push({ id: `w${i + 1}`, label: `Buy ${w.premium ? 'premium ' : ''}${w.ticket ? ticketShown(w.ticket) : `${o.qty} ${w.good}`} for ${o.price} gold`, group: 'buy', cmd: { t: 'buyWare', ware: w.id }, preview: { price: o.price, qty: o.qty } });
     });
   }
-  if (s.phase === 'plan' && (sc === 'market' || sc === 'unknowns')) {
-    sellables(s).forEach(x => out.push({ id: `sell${idNum(x.id)}`, label: `Sell ${x.name} for ${x.price} gold`, group: 'sell', cmd: { t: 'sell', kind: x.kind, id: x.id }, preview: { price: x.price } }));
+  if (s.phase === 'plan' && (sc === 'market' || sc === 'unknowns' || sc === 'pens')) {
+    // D-0428: the pens screen sells its captives (the Market and Unknowns sell everything that sells)
+    sellables(s).filter(x => sc !== 'pens' || (x.kind === 'captive' && s.roster.pens.some(c => c.id === x.id))).forEach(x => out.push({ id: `sell${idNum(x.id)}`, label: `Sell ${x.name} for ${x.price} gold`, group: 'sell', cmd: { t: 'sell', kind: x.kind, id: x.id }, preview: { price: x.price } }));
   }
   // D-0305: War Room T2 targeting on its building card: tick reward kinds; with goods ticked, name one wanted good
   if (s.phase === 'plan' && sc === 'building' && s.screen.id === 'War Room' && targetingOpen(s)) {
     const t = q.target;
     let n = 0;
     for (const k of TARGET_KINDS) {
+      if (k === 'captive' && !pensOpen(s)) continue;   // D-0428: no captive drops before the pens stand
       const on = t.kinds.includes(k);
       out.push({ id: `tg${++n}`, label: `${on ? 'Untick' : 'Tick'} ${KIND_LABEL[k]} for next week's board (now ${on ? 'on' : 'off'})`, group: 'target', cmd: { t: 'target', kind: k, on: !on } });
     }
@@ -168,16 +172,17 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
   s.quest.plan = { quest: null, squad: [] };
   s.quest.board = makeBoard(s); // quests.md Open details: unpicked quests vanish; the board rerolls every week
   ev.push({ t: 'board', text: `Week ${s.week}: three quests on the board.` });
-  // D-0300: a staffed Inn (output last week) yields recruit Strangers; output raises their floor star (roster's rows), not their count
-  if (buildingOutput(s, 'Inn') > 0) {
+  // D-0300: a staffed Inn (output last week) yields recruit Strangers; output raises their quality star (roster's rows; the lean budget), not their count
+  if (buildingOutput(s, 'Inn') > 0 && !quietRoad(s)) { // D-0406: Quiet Road, nobody comes
     for (let i = 0; i < P.quest.innRecruits; i++) {
       const t = newTicket(s, 'recruit', innFloorStar(s), 1, 'inn');
       s.roster.tickets.push(t);
       tally(s, 'unknown');
-      ev.push({ t: 'info', text: `The Inn: ${t.text}.` });
+      ev.push({ t: 'info', text: `The Inn: ${ticketShown(t)}.` });
     }
   }
   // D-0320: the Market restocks weekly once built (quests.md Open details: no stall before the Market stands)
-  s.quest.market = s.base.buildings.Market ? restockMarket(s) : [];
+  // D-0406: Washed-Out Road halves the stall; the Travelling Merchant sets one up even with no Market, open to all
+  s.quest.market = s.base.buildings.Market || merchantStall(s) ? eventMarket(s, restockMarket(s)) : [];
   if (s.quest.market.length) ev.push({ t: 'market', text: `The Market restocks: ${s.quest.market.length} wares.` });
 }

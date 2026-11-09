@@ -3017,11 +3017,11 @@
   },
   {
    "name": "Captives",
-   "note": "The captives' dreads (D-0299) and housing. Each dread has one core building at tier 1 and is double a merc need; captives come around tier 2."
+   "note": "The thralls' dreads (D-0299) and housing (D-0428: the shipped captive is the thrall). Each dread has one core building at tier 1 and is double a merc need; thralls come around tier 2."
   },
   {
    "name": "Quest and other",
-   "note": "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets and gear are designed later (NOW item 9)."
+   "note": "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets: quests.md; the forge: forge.md (D-0427)."
   }
  ],
  "buildings": [
@@ -3077,7 +3077,7 @@
    "jobs": [
     {
      "name": "Gladiator",
-     "skill": "Athletics; captives only",
+     "skill": "Athletics; thralls only",
      "slots": 3,
      "note": "slot 2 at T2, slot 3 at T3"
     }
@@ -3112,7 +3112,7 @@
      ]
     }
    ],
-   "prestigeBonus": "average quality of the captives' gear",
+   "prestigeBonus": "average Craftsmanship of the relics in the thralls' cells (D-0427, D-0428)",
    "note": ""
   },
   {
@@ -3202,7 +3202,7 @@
      ]
     }
    ],
-   "prestigeBonus": "average quality of the mercs' gear",
+   "prestigeBonus": "average Craftsmanship of the relics the mercs have equipped (D-0427)",
    "note": ""
   },
   {
@@ -3932,7 +3932,7 @@
    ],
    "base": {
     "goods": [],
-    "text": "Forging from the start: turns a material ticket into gear, instantly and with no worker (no reason to hoard materials for a good smith). Metalwork unlocks around tier 3."
+    "text": "The forge stands once the Smithy is built: it turns a Material into a relic for gold, instantly and with no worker; pick the Type, optionally a Skill quality (D-0427). Metalwork unlocks around tier 3."
    },
    "upgrades": [
     {
@@ -4815,7 +4815,7 @@
    "jobs": [
     {
      "name": "Entertainer",
-     "skill": "Performance",
+     "skill": "Artistry",
      "slots": 4,
      "note": ""
     }
@@ -4912,7 +4912,7 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "The captives' cells. Housing, no Job, no consumption, no effectiveness upgrades: only cells and the cell-relic upgrade. Build: 2 cells. Each cell is an upgrade that adds 1 to the fort's max captives. Captives start around tier 2 (balancer)."
+    "text": "The thralls' cells. Housing, no Job, no consumption, no effectiveness upgrades: only cells and the cell-relic upgrade. Build: 2 cells. Each cell is an upgrade that adds 1 to the fort's max thralls. Thralls start around tier 2 (balancer)."
    },
    "upgrades": [
     {
@@ -5102,7 +5102,7 @@
    "status": "settled",
    "jobs": [
     {
-     "name": "Captive master",
+     "name": "Thrall master",
      "skill": "Intimidation",
      "slots": 4,
      "note": ""
@@ -5261,24 +5261,18 @@
     {
      "name": "Trainer",
      "skill": "Leadership",
-     "slots": 1,
-     "note": ""
-    },
-    {
-     "name": "Trainee",
-     "skill": "any merc",
-     "slots": 2,
-     "note": ""
+     "slots": 3,
+     "note": "slot 2 at T2, slot 3 at T3"
     }
    ],
    "base": {
     "goods": [],
-    "text": "XP for the mercs in the Trainee Job; the trainers' output sets how much."
+    "text": "Trainer slots with attached student places (D-0405): each staffed Trainer opens one student place; the student learns a skill they hold, up to the trainer's own BASE level in it. The trainer's output sets the pace; the trainer's week is teaching and the student's home Job idles."
    },
    "upgrades": [
     {
      "kind": "special",
-     "name": "Trainee slot 2",
+     "name": "Student place 2",
      "tier": 2
     },
     {
@@ -5322,14 +5316,14 @@
     },
     {
      "name": "Trainee",
-     "skill": "any captive",
+     "skill": "any thrall",
      "slots": 2,
      "note": ""
     }
    ],
    "base": {
     "goods": [],
-    "text": "The captives' training ground: XP for the captives in the Trainee Job."
+    "text": "The thralls' training ground: XP for the thralls in the Trainee Job."
    },
    "upgrades": [
     {
@@ -5379,7 +5373,7 @@
    ],
    "base": {
     "goods": [],
-    "text": "Buy recruit, material, captive and relic tickets, and goods at a markup (D-0305). Output raises the quality of wares, never a discount. Selling relics, captives and gear always works."
+    "text": "Buy recruit, captive and material Unknowns, and goods at a markup (D-0305, D-0427). Output raises the quality of wares, never a discount. Selling relics, thralls and Materials always works."
    },
    "upgrades": [
     {
@@ -5409,6 +5403,37 @@
    ],
    "prestigeBonus": "",
    "note": ""
+  },
+  {
+   "category": "Quest and other",
+   "name": "Contracts Office",
+   "status": "draft",
+   "jobs": [
+    {
+     "name": "Broker",
+     "skill": "Negotiation",
+     "slots": 2,
+     "note": "slot 2 at T3"
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "A board of three offers a week (D-0405): Supply (named home stock for gold above its value, below the Market's price), Merc loan (a merc with the named BASE skill, away the whole week, for a fee and skill XP) and Relic buyer (a relic of the named Type, for a fixed price). The Broker's work points raise what the offers pay (D-0409: research it in the Library tree; every upgrade holds Prestige)."
+   },
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Fourth offer",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Fifth offer",
+     "tier": 3
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "Offers are dealt at the start of a week from the Broker's last week of work; with no Broker the board stays empty."
   }
  ]
 }

@@ -1,0 +1,122 @@
+// D-0422 (D-0363, D-0366, D-0367; BT-001, BT-003, BT-005): the Prestige ladder, no Prestige for a standing base, the Scribe starter,
+// the odds text and the squad-size threat.
+import { describe, expect, it } from 'vitest';
+import { P, choices, newGame, nextRung, oddsText, rung, rungFor, rungsPaid, step, topBar } from '../src/engine';
+import { claimRungs } from '../src/engine/base';
+import { makeFoes } from '../src/engine/fight';
+import type { GameEvent, GameState } from '../src/engine/types';
+import { autoPick } from '../src/cli/policy';
+
+const pay = (s: GameState): string[] => claimRungs(s, [] as GameEvent[]);
+
+describe('D-0363: no Prestige for a standing base', () => {
+  it('a new game holds none and lists no "Buildings standing" source', () => {
+    for (const seed of [1, 2, 3]) {
+      const s = newGame({ seed });
+      expect(s.base.prestige.held).toBe(0);
+      expect(s.base.prestige.sources.buildings).toBeUndefined();
+    }
+  });
+  it('the starters always include a Scribe (Lore) who is not the founder, so the Library can be staffed from week 1', () => {
+    for (let seed = 1; seed <= 40; seed++) {
+      const ms = newGame({ seed }).roster.mercs;
+      expect(ms.slice(1).some(m => m.skills.Lore), `seed ${seed}`).toBe(true);
+    }
+  });
+});
+
+describe('D-0367: the Prestige ladder', () => {
+  it('rungs rise with held; the first is a 3★ recruit Unknown, then gold and goods with a prize every fourth rung (D-0426 item 4)', () => {
+    const ks = Array.from({ length: 30 }, (_, k) => rung(k));
+    for (let k = 1; k < ks.length; k++) expect(ks[k]!.at).toBeGreaterThan(ks[k - 1]!.at);
+    expect(ks[0]).toMatchObject({ at: 30, kind: 'recruit', star: 3 }); // D-0478 (E-0143): rung 0 at 30, was 32
+    expect(ks[1]!.at - ks[0]!.at).toBeGreaterThanOrEqual(P.prestige.ladder.afterFirst); // E-0102: rung 1 sits beyond the second Prestige source's lump
+    expect(ks.slice(1, 9).map(r => r.kind)).toEqual(['gold', 'goods', 'gold', 'relic', 'gold', 'goods', 'gold', 'captive']);
+    expect(ks[29]!.at).toBeGreaterThan(500);
+  });
+
+  it('a start holds below the first rung (the baseline never pays it) and the top bar names the goal', () => {
+    const s = newGame({ seed: 1 });
+    expect(nextRung(s)).toMatchObject({ at: 30, left: 30 }); // D-0478
+    expect(rungsPaid(s)).toBe(0);
+    expect(topBar(s).goal).toMatchObject({ at: 30 });
+    expect(pay(s)).toEqual([]);
+  });
+
+  it('crossing a rung pays it once: a ticket from "prestige", or gold, or goods (wood at a tier-1 base); a fall in held takes nothing back and re-crossing pays nothing', () => {
+    const s = newGame({ seed: 1 });
+    s.base.prestige.held = rung(0).at;
+    expect(pay(s)).toHaveLength(1);
+    const t =s.roster.tickets.at(-1)!;
+    expect(t).toMatchObject({ kind: 'recruit', from: 'prestige' });
+    expect(t.star).toBeGreaterThanOrEqual(3); // D-0466: computed from its leans; the rung's star is a Guaranteed lean
+    expect(rungsPaid(s)).toBe(1);
+    s.base.prestige.held = 10;
+    expect(pay(s)).toEqual([]);
+    const gold = s.gold;
+    s.base.prestige.held = rung(0).at;
+    expect(pay(s)).toEqual([]);
+    expect(s.gold).toBe(gold);
+    s.base.prestige.held = rung(1).at;
+    expect(pay(s)).toHaveLength(1);
+    expect(s.gold).toBe(gold + rung(1).amount);
+    s.base.prestige.held = rung(2).at;
+    const wood = s.stock.wood ?? 0;
+    pay(s);
+    expect(s.stock.wood).toBe(wood + rungFor(s, 2).amount);
+  });
+
+  it('one big jump pays every rung it crosses, in order', () => {
+    const s = newGame({ seed: 2 });
+    s.base.prestige.held = rung(4).at + 1;
+    const lines = pay(s);
+    expect(lines).toHaveLength(5);
+    expect(lines[0]).toContain(`Prestige ${rung(0).at} reached`);
+    expect(lines[4]).toContain(`Prestige ${rung(4).at} reached`);
+    expect(rungsPaid(s)).toBe(5);
+  });
+
+  it('an older save without the count pays nothing for the rungs its held already passed, silently', () => {
+    const s = newGame({ seed: 3 });
+    s.base.prestige.held = rung(5).at + 1;
+    delete s.base.prestige.rungs;
+    expect(rungsPaid(s)).toBe(6);
+    expect(pay(s)).toEqual([]);
+    s.base.prestige.held = rung(6).at;
+    expect(pay(s)).toHaveLength(1);
+  });
+
+  it('a staffed Library alone never pays the first rung (E-0102: it holds 26 to 28; D-0478: against 30); the auto-player earns it with its own buys within 10 weeks', () => {
+    let s = newGame({ seed: 1 });
+    const lines: string[] = [];
+    let guard = 0, afterWeek1 = -1;
+    while (s.history.length < 10 && guard++ < 6000) {
+      s = step(s, autoPick(s, choices(s))!.cmd).state;
+      if (s.history.length === 1 && afterWeek1 < 0) afterWeek1 = rungsPaid(s);
+      for (const l of s.report?.lines ?? []) if (/^Prestige \d+ reached/.test(l) && !lines.includes(l)) lines.push(l);
+    }
+    expect(afterWeek1).toBe(0);
+    expect(lines[0]).toMatch(/^Prestige 30 reached: a 3★ recruit Unknown \(see Unknowns\)\.$/);
+    expect(rungsPaid(s)).toBeGreaterThanOrEqual(1);
+  });
+});
+
+describe('BT-003: the odds read as sims, and a small squad meets stronger foes', () => {
+  it('oddsText: an unbroken streak is shown as the sims it came from, a mixed result as a percentage with its sample', () => {
+    expect(oddsText({ win: 0.98, sims: { won: 24, of: 24 } })).toBe('24 of 24 sims won');
+    expect(oddsText({ win: 0.02, sims: { won: 0, of: 24 } })).toBe('0 of 24 sims won');
+    expect(oddsText({ win: 0.5, sims: { won: 32, of: 64 } })).toBe('50% (32 of 64 sims)');
+    expect(oddsText({ win: 0.71 })).toBe('71%');
+  });
+  it('the foes of a squad of 1 are P.quest.sizeThreat[0] x a squad of 1 of the table, per member', () => {
+    const s = newGame({ seed: 1 }), q = { ...s.quest.board[0]!, level: 5, star: 1, size: 1 as const, difficulty: 'easy' as const, mods: [] };
+    q.nodes = [{ kind: 'fight', foes: 2, boss: false, gold: 0, drop: null }];
+    const one = makeFoes(q, 0).reduce((a, f) => a + f.hp, 0);
+    const three = makeFoes({ ...q, size: 3 as const }, 0).reduce((a, f) => a + f.hp, 0);
+    expect(one / (three / 3)).toBeCloseTo(P.quest.sizeThreat[0]! / P.quest.sizeThreat[2]!, 1);
+    expect(P.quest.sizeThreat[0]!).toBeGreaterThan(P.quest.sizeThreat[2]!);
+  });
+  it('the board pays for risk: budget 2.5 / 4.5 / 7.5 by difficulty', () => {
+    expect(P.quest.budgetDifficulty).toEqual({ easy: 2.5, medium: 4.5, hard: 7.5 });
+  });
+});

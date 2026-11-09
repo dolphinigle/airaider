@@ -1,5 +1,5 @@
-import { describe, expect, it } from 'vitest';
-import { choices, newGame, prestigeBreakdown, previewWeek, step, type GameState } from '../src/engine';
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { P, choices, newGame, prestigeBreakdown, previewWeek, step, type GameState } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { JOBS } from '../src/engine/data';
 
@@ -12,12 +12,18 @@ function fixture(buildings = ['Work Yard', 'Workshop', 'Library']): GameState {
     const skill = JOBS[name]![0]!.skill;
     m.skills[skill as keyof typeof m.skills] = { star: 3, level: 3, xp: 0 };
     m.moraleLevel = 20;
-    m.attrs = { STR: 10, DEX: 10, CON: 10, INT: 10, CHA: 10 };
+    m.attrs = { STR: 100, DEX: 100, CON: 100, INT: 100, CHA: 100 };
     m.traits = m.traits.filter(t => t.kind === 'race' || t.kind === 'gender');
     b.jobs[0]!.workers = [m.id];
   });
   return s;
 }
+
+// D-0363 removed the blanket Prestige for a standing building (P.prestige.perBuilding is 0); these tests are about the itemized view,
+// which still lists the source when a tuning run sets it back, so they switch it on
+const blanket = P.prestige.perBuilding;
+beforeEach(() => { P.prestige.perBuilding = 3; });
+afterEach(() => { P.prestige.perBuilding = blanket; });
 
 describe('expected weekly home results (D-0350)', () => {
   it('D-0353: sources match the held snapshot and next resolution without changing the save', () => {

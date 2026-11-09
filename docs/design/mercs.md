@@ -1,38 +1,62 @@
-# Mercs, captives and relics
-The merc card (level, XP, Morale, stars, attributes, skills, traits, injuries, gear), recruiting and dismissing, captives with Terror, and the one relic shape for all seven Types.
+# Mercs, captives, thralls and relics
+The merc card (level, XP, Morale, stars, attributes, skills, traits, injuries, relic slots), recruiting and dismissing, captives as pen stock and thralls with Terror, and the one relic shape for all eight Types.
 
-Every number on this page is a starting sketch that testing may change (D-0321). Tickets, Unknowns and the reveal: [quests.md](quests.md). Needs, Terror goods, housing and Jobs: [base.md](base.md). Abilities, mods and HP in a fight: [combat.md](combat.md). Prestige from relics: [prestige.md](prestige.md). Images and AI calls: [ui-ai.md](ui-ai.md).
+**Principle (D-0468): players hate replacing units; replacing Materials and relics is accepted.** Starting characters should usually survive to the end game; the fun is their growth and growth is hard. No recruit should make a veteran obsolete, and any unit worth keeping has a way to grow.
 
-## Accepted next progression direction (D-0389)
+Every number on this page is a starting sketch that testing may change (D-0321). Tickets, Unknowns and the reveal: [quests.md](quests.md). Needs, Terror goods, housing and Jobs: [base.md](base.md). Abilities, mods and HP in a fight: [combat.md](combat.md). Prestige from relics: [prestige.md](prestige.md). How Materials are forged into relics: [forge.md](forge.md). Images and AI calls: [ui-ai.md](ui-ai.md).
 
-Read the consolidated [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md) and [training.md](training.md). Mercs/Thralls retain real EXP levels; effective level/HP is support-limited, wages use real level. **D-0390 corrects the cap rule:** real level (and each skill level) never exceeds what Morale/Terror supports when levelling; the XP bar holds at most one level of overflow, then stops; if support later falls, earned level stays, effective level/HP/usable skill follow support, wages use real level. Skills use BASE XP-earned levels independently of unit level. Prisoners have skill progression only, no Terror ceiling, and need earned Docile before skill lessons. Docile preparation requires Intimidation; other lessons do not require it but benefit. No rolled Docile, general trait courses or skill/effective-level wages. **Rules below are the current shipped baseline until implementation**, not proof the new caps/HP/preparation already exist.
+## Progression rules in force (D-0390, D-0389, D-0405)
+
+Read [D-0390](../decisions/D-0390-cap-the-xp-bank-at-one-level-of-overflow-build-a-thin-reques.md) first (it amends D-0389 where they differ), then [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md) for what it did not amend, [D-0428](../decisions/D-0428-captives-are-free-stock-in-pens-that-train-skills-sell-to-bu.md) for captives and thralls, and [training.md](training.md).
+- **Real level and effective level.** A merc has a real level and real XP. The level it works and fights at is its **effective level**, which follows what its Morale supports; HP and usable skill follow the effective level, and **wages use the real level** (never the effective level or a skill).
+- **The XP bar holds one level of overflow** (D-0390), for the real level and for every skill: it fills for the next level and then stops, nothing banks past one full bar. A level is never gained above what Morale supports at the click. If Morale later falls, the earned level and its XP stay, the effective level and usable skills drop to what Morale supports, wages stay at the real level, and no more XP accrues until Morale catches up. D-0389's "cap 5, real 6" example is void.
+- **Skills are an independent track** (D-0389): each skill has its own BASE level (permanent, XP-earned, before attribute and output modifiers), XP and star. A skill is not capped by the merc's level; Morale support caps its usable part and the star soft-caps it. Contracts Office asks (loans, the Captive buyer) and training goals read the **BASE** level, so an attribute cannot stand in for training (D-0428).
+- **Training** is trainer slots with attached student places, a trainer teaching only up to its own BASE level (D-0405, [training.md](training.md)). Contracts Office offers ask BASE skill levels ([requests.md](requests.md)).
+- **Captives and thralls** (D-0428; Captives and thralls, below): a thrall follows the real and effective level rules above with Terror in place of Morale; a captive in the pens has no level and earns skill XP only. D-0389's Docile, prisoner orders, thrall loans and competitions stay out, and so do War Room leanings (D-0390 point 5, D-0405, D-0428).
+- The XP overflow and the support-limited effective level (HP, usable skills) are **built** (D-0390, implementation choices in [D-0413](../decisions/D-0413-d-0390-implementation-one-full-bar-stopped-above-support-hp-.md)): the bar holds one full bar and a unit above its support gains no XP; the card shows `FULL, HELD` / `STOPPED`. Skills still level only up to the merc's level until the training rework (D-0405) makes them independent.
 
 ## The merc card
 
-A merc has a name, a star, a level with XP, Morale, five attributes, skills (each with a star and a level), traits, injuries and gear (D-0298, D-0304). The card shows all of it, with v4's emoji icons (D-0320). Persona adds a distinctive character hook beyond the listed traits (D-0343); Bio summarizes their life up to now, rooted in their former trade. Traits ground the Persona; the writing adds a particular way of acting, relating or a surprising side; Bio/history uses an A/An noun-phrase introduction (D-0343, superseding D-0342's descriptor-list interpretation); current captive/company status stays in the UI (D-0340). Both are short; the card and reveal show Bio first, then Persona, without labels, in GUI and CLI (D-0344). They come from the same recruit AI call and each keeps its own fallback if validation fails. Older saves may have only Bio, stored under the original backstory field. D-0358 also accepts optional speech-pattern guidance and two distinct short example remarks (D-0361) in the same recruit artifact; ordinary speech needs no distinctive quirk. Those fields guide quest bubbles without replacing Persona or Bio (D-0359); full merc details and CLI show the guidance/examples when present, while older saves keep ordinary speech without forced regeneration.
+A merc has a name, a star, a level with XP, Morale, five attributes, skills (each with a star and a level), traits, injuries, a room relic and one equipped relic (D-0298, D-0304, D-0427). The card shows all of it, with v4's emoji icons (D-0320). Persona adds a distinctive character hook beyond the listed traits (D-0343); Bio summarizes their life up to now, rooted in their former trade. Traits ground the Persona; the writing adds a particular way of acting, relating or a surprising side; Bio/history uses an A/An noun-phrase introduction (D-0343, superseding D-0342's descriptor-list interpretation); current captive, thrall or company status stays in the UI (D-0340). Both are short; the card and reveal show Bio first, then Persona, without labels, in GUI and CLI (D-0344). They come from the same recruit AI call and each keeps its own fallback if validation fails. Older saves may have only Bio, stored under the original backstory field. D-0358 also accepts optional speech-pattern guidance and two distinct short example remarks (D-0361) in the same recruit artifact; ordinary speech needs no distinctive quirk. Those fields guide quest bubbles without replacing Persona or Bio (D-0359); full merc details and CLI show the guidance/examples when present, while older saves keep ordinary speech without forced regeneration.
 
 ### Star
-- **The merc's star (1★–5★, half steps) nudges probabilities; it is not a budget.** It tilts the skill-star roll upward and skews the ability mod count upward; a low-star merc can still roll a great skill (D-0298, D-0308).
-- The star comes from the ticket: the ticket's star is the floor, with v4's pull ladder climbing from it (D-0304). Detail: [quests.md](quests.md).
+- **A unit's star is its best skill star, for display and flavor only** (D-0464 item 2, designer: "yea unit star is just best skill star -- as principle, unit star is for 'display/flavor purpose only'", "and should have NO IN GAME EFFECT, unlike material stars"). No rule, price, odds, cap or board reads it: the mod count reads the battle skill's own star, the sale price is built from the skills' stars, the art keys on the highest-star skill, the skill caps read each skill's star. (Was: the merc's star tilted the skill-star roll, D-0298 item 3, superseded by D-0464.)
+- A ticket is its leans (D-0466): a skill lean that applies is a floor on that skill's star; units have no pull ladder (only Materials keep it). The player's character rolls with a Guaranteed 4★ battle skill lean; the two other starters are plain (D-0464 item 6). Detail: [quests.md](quests.md). Build readings: D-0472.
 
 ### Level, XP and the level-up click
 - **Levels run 1 to 20,** for mercs and skills alike; reaching 20 should be monumental (D-0291).
 - **Merc XP and skill XP are separate** (D-0298). Merc XP comes from quests and from home work; skill XP comes from use: a worker's Job skill, both battle skills in a fight, a check's tested skill (D-0291, D-0298, D-0308).
-- **Levelling up is a click, gated by Morale:** when a merc's XP is full, the player levels it up only if its Morale meets the next level's need. XP keeps filling while Morale is short, and none is lost; nothing decays (D-0298, D-0308).
-- **The merc's level** caps every skill's trained level, sets HP (about +20% a level, sketch) and raises the Morale need and the wage (D-0291, D-0297, D-0298). Morale per level: [base.md](base.md); wages are paid weekly, even into debt: [loop.md](loop.md).
-- **The Training Ground's Trainee Job** gives a merc XP only while it sits in that Job (D-0300). Detail: [base.md](base.md).
+- **Levelling up is a click, gated by Morale:** when a merc's XP bar is full, the player levels it up only if its Morale meets the next level's need. While Morale is short the bar stays full and stops there: XP never banks past one level of overflow, and nothing already earned decays (D-0298, D-0308, D-0390).
+- **The merc's level** sets HP (about +20% a level, sketch, read at the effective level) and raises the Morale need; the wage follows the real level (D-0291, D-0297, D-0298, D-0390). It does not cap skills: a skill's own level, star and Morale support do (D-0389). Morale per level: [base.md](base.md); wages are paid weekly, even into debt: [loop.md](loop.md).
+- **The Training Ground** teaches through trainer slots and student places (D-0405, D-0414, [training.md](training.md)). The Training Pit's Trainee Job gives character XP to thralls only (D-0300, D-0428); detail: [base.md](base.md).
+
+### Skill Star-up (D-0308, D-0468; readings D-0474)
+No unit is a dead end (D-0468 item 3: "Skill Star-up (D-0308) and training give a path for any unit"). D-0308 had deferred it to after v5 ("defer postgame"); D-0468 (designer, 2026-11-08) makes it the lever that keeps a unit worth keeping, and D-0464 left its price open within the frame "gold and goods, not Prestige, each step dearer".
+- **Any held skill of a merc or thrall rises ½★ a step, up to 5★,** once the **Library** stands (D-0474, Claude's reading: learning, on every player's path, not the semi-optional Training Pit). Captives in the pens have none (they are stock, D-0428).
+- **The cost is gold and goods, never Prestige, each step dearer:** gold 80 for the step to 1½★, ×1.6 each half star above (2,147 g to 5★); goods 4 WP for the first, ×1.6 the same way, paid in the base's cost-rung materials of the target's tier (1½–2★ wood, 2½–3★ wood, 3½–4★ planks or stone, 4½–5★ iron or clay). Placeholders for the balancer (BT-012). Nothing refunds it (D-0308 Q28).
+- **The skill keeps its level and XP;** the new star lifts its soft cap (4 levels a star plus 1) and its XP rate past the cap, and its worth (the sale price of a thrall or captive is built from the skills' stars). The unit's star, a readout of its best skill star, follows (D-0464 item 2). A battle skill's ability and mods stay as dealt.
+- **Both UIs:** the merc card lists each skill below 5★ with its next star and cost ("Raise Doctor to 3★: 16.4 WP of wood · 328 g"), the buy when it can be paid, otherwise what is short.
 
 ### Morale below the level's need
-- **A merc whose Morale supports only a lower level works and fights with every skill's trained level capped at that level.** HP and the merc's level stay; it lifts as soon as Morale recovers (D-0298).
-- **Nobody leaves** over unmet needs or unpaid wages; gold just goes negative (D-0291, D-0298).
+- **A merc whose Morale supports only a lower level L works and fights at effective level L:** HP and every skill's usable trained level are capped at L. The earned real level, its XP and the wage stay; the cap lifts as soon as Morale recovers (D-0298, D-0390).
+- **Nobody leaves** over unpaid wages or any need other than Food and Drink; gold just goes negative (D-0291, D-0298). A merc short of Food or of Drink several weeks in a row leaves (D-0426, D-0449; the ladder below).
+
+### Food and Drink leave (D-0426, D-0449)
+Built: the Food ladder (D-0426, D-0439), and the Drink ladder, the count from game week 1 and the rations drawn without their building (D-0449, D-0451).
+- **Always on:** Food and Drink are requirements from week 1. Every merc takes a weekly ration of each from stock, with no building needed, and no access setting can switch either off. The same always-on ration and floor hold for Hygiene, Clothing and Medicine from week 1, but they never make a merc leave; Entertainment may be fully off (D-0450, D-0451, built). A ration gives no Morale until its need's core building (the Mess Hall for Food, the Tavern for Drink) is built and staffed ([base.md](base.md) "Morale: the six needs"). A new game opens with a starting stock of Food, Water, Herbs, Clothing (linen) and Wood (D-0452, built).
+- **The ladder, the same for each:** a merc that eats less than its whole Food basket, or drinks less than its whole Drink basket, in a week is short of it. The 1st short week it is **Hungry** or **Thirsty** (a thought on its card, the Roster and the report); the 2nd short week in a row End week and the Week plan warn that it **will leave next week**; the 3rd short week in a row it **leaves for good**. A fully fed (or watered) week resets that count. The other needs stay a score (D-0307). Thralls and captives have no Food or Drink requirement (D-0428).
+- **The count starts at game week 1,** for every merc, Mess Hall and Tavern or not: there is no forage grace (D-0449, amending D-0426 items 1 and 2). The calendar and its winter food halt stay ([base.md](base.md) "Calendar").
+- **Claude's readings (numbers in params `P.food`, the balancer's):** the ladder length 3; "fed" is eating at least `fedShare` (1, all) of the basket's food goods (each food item its equal share, base.md "Shortage"; Woodenware and Pottery are not eaten and not counted; a need met free counts as fed); Drink reads the same way on its basket's drink goods; at most one merc leaves a week, the longest streak first, ties the lowest level (the others stay warned).
+- **Leaving** is the dismissal path: out of its Job and room, its equipped relic back to the stock, its lessons and loan dropped, on the report with a clear line and in the Roster's Gone list ("left: Food short" or "left: Drink short"); it is not a death.
 
 ### Attributes
 - **Five: STR, DEX, INT, CHA, CON,** fixed at recruitment, never raised by levels (D-0293, D-0298).
 - **Rolled each on its own, 5–15 on v4's bell curve:** 5 and 15 0.1%, 6 and 14 1%, 7 and 13 5%, 8 and 12 14%, 9 and 11 19%, 10 21.8% (D-0298). Traits then shift them (below).
+- **Fractional, kept in whole tenths** (D-0457): the whole value drawn from the curve is spread evenly over its tenths (a 10 becomes 9.5 to 10.4), clamped to 5.0–15.0, so the mean and tails stay and the steps go. Every part (the roll, race and trait shifts, injuries, the relic's Attribute quality) is stored as whole tenths (a 10 is 100, an injury −40); every formula reads the attribute unrounded, and the cards show one decimal: "CON 11.3", with the relic "CON 11.3 (11.8 with the relic)".
 - **Minor effects, 1% a point from 10** (sketch) (D-0298, D-0320):
   - STR +damage; DEX +attack speed (shorter cooldowns); CON +HP%; CHA +quest gold, summed over the squad (D-0298).
   - INT +1% a point to every non-battle skill's working level, on top of the skill's own attribute factor below, at home and in checks; merc XP no longer reads INT (D-0334, replacing D-0298's +merc XP). A weak ability fights at its base skill's level without it (Claude's reading).
-- **Every skill has an attribute, and it changes the skill's level everywhere the skill is used:** at home (work points and Job output), in checks, and in the fight as its ability's level (D-0346, D-0325, D-0324, D-0332). The level it works at = effective skill level × (1 + 5% × (attribute − 10)): Athletics 5 with CON 12 works at 5.5; a 15 is +25%; points below 10 lower it the same way (Claude's reading). This replaces D-0298's "+1% worker output a point". Battle skills follow the same rule, three per attribute (table below); STR, DEX and CON keep their small fight-wide effects above as well (D-0332). The card shows both: "Cooking 5 (5.5 with CON 12)", and INT's 1% when it moves a non-battle skill: "Cooking 5 (5.7 with CON 12, INT 14)" (D-0334).
+- **Every skill has an attribute, and it changes the skill's level everywhere the skill is used:** at home (work points and Job output), in checks, and in the fight as its ability's level (D-0346, D-0325, D-0324, D-0332). The level it works at = effective skill level × (1 + 5% × (attribute − 10)): Athletics 5 with CON 12 works at 5.5; a 15 is +25%; points below 10 lower it the same way (Claude's reading). This replaces D-0298's "+1% worker output a point". Battle skills follow the same rule, three per attribute (table below); STR, DEX and CON keep their small fight-wide effects above as well (D-0332). The card shows both: "Cooking 5 (5.5 with CON 12.0)", and INT's 1% when it moves a non-battle skill: "Cooking 5 (5.7 with CON 12.0, INT 14.0)" (D-0334, D-0457: one decimal).
 
 ### Skills
 - **Three kinds** (D-0296, D-0298); the list can grow with buildings.
@@ -57,22 +81,22 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
   | 3★ | Alchemy | Holy Magic, Dark Magic |
 
 - **Skill stars run 1★–5★ in half steps.** An unstarred common skill sits at 1★; a starred skill is 1½★ or more (D-0291, D-0298).
-- **Star caps on the trained level (soft):** 4 levels a star plus 1, floor 5: 1★ 5, 1½★ 7, 2★ 9, 2½★ 11, 3★ 13, 3½★ 15, 4★ 17, 4½★ 19, 5★ none. A skill's trained level is at most the merc's level and grows past its star cap only slowly (D-0291, D-0298).
+- **Star caps on the trained level (soft):** 4 levels a star plus 1, floor 5: 1★ 5, 1½★ 7, 2★ 9, 2½★ 11, 3★ 13, 3½★ 15, 4★ 17, 4½★ 19, 5★ none. A skill's trained level grows past its star cap only slowly, and its usable part never exceeds what Morale supports (D-0291, D-0298, D-0389).
 - **Past the star cap, skill XP falls steeply:** −80% for the first level past it, −98% for the next, and so on (sketch), so a skill gets one, rarely two, levels past its star (D-0298).
-- **A skill at the merc's level keeps its XP** and levels when the merc does (D-0298).
-- **Effective skill level = trained level (whole, from XP) + gear mods (decimal).** Every formula that reads a skill level (ability damage, work output, check odds) takes the decimal unrounded, × the attribute's factor above (D-0325, D-0332). The merc-level, star and Morale caps apply to the trained part only (D-0298, D-0304).
+- **A skill's XP bar holds one level of overflow,** like the merc's: full for the next level, it stops there until Morale supports the click (D-0390).
+- **Effective skill level = trained level (whole, from XP).** Every formula that reads a skill level (ability damage, work output, check odds) takes it × the attribute's factor above, unrounded (D-0325, D-0332). The star and Morale-support caps apply to the trained level (D-0298, D-0389). Requirements (Contracts Office asks, training goals) read the BASE trained level before the attribute (D-0389, D-0428). What an equipped relic's Skill quality adds is open ([forge.md](forge.md), D-0427).
 - **Battle skills:** 0, 1 or 2 per merc, one locked ability each; an ability's level is its skill's, attribute factor in (D-0293, D-0298, D-0308, D-0332). The card lists them in the skills table beside the work skills, with their attribute, marked as battle skills; the abilities section stays (D-0332). Abilities and mods: [combat.md](combat.md).
 - **Every merc has exactly 2 abilities** (D-0331). Each one its battle skills leave missing is a **weak ability**: a one-skill fighter gets 1, a merc with no battle skill gets 2. A weak ability:
   - is one of five generic abilities at half budget (50%/s), Physical, with no mods ([combat.md](combat.md));
   - is based on a non-battle skill: the first on the merc's highest-star non-battle skill, the second on the next; ties go to the higher trained level, then to the skill list's order;
-  - fights at that skill's effective level (trained + gear decimals) × its attribute factor (D-0332, replacing D-0331's "without the factor"), so a 5★ Miner hits harder than a 1★ one;
+  - fights at that skill's effective level × its attribute factor (D-0332, replacing D-0331's "without the factor"), so a 5★ Miner hits harder than a 1★ one;
   - trains its base skill in fights at the fight's rate, as a battle skill does; work and checks train it as before.
 
 ### Rolling a merc's skills
 One reveal call builds the merc (D-0298, D-0304):
-1. **Battle count:** 0 / 1 / 2 at 50 / 10 / 40% (sketch). Of the 3 starter mercs, the player's character is rolled at 4★, stands first in the roster and is the one sure to fight, with two real battle skills; the other two are 1★ and roll their battle count like any recruit (D-0331, replacing D-0298's 2 starters who can fight).
+1. **Battle count:** 0 / 1 / 2 at 50 / 10 / 40% (sketch). Of the 3 starter mercs, the player's character rolls with a Guaranteed 4★ battle skill lean (D-0464 item 6, D-0472; was rolled at 4★), stands first in the roster and is the one sure to fight, with two real battle skills; the other two are plain recruits (no leans) and roll their battle count like any recruit (D-0331, replacing D-0298's 2 starters who can fight).
 2. **Starred-skill slots:** 2: 5%, 3: 55%, 4: 37%, 5: 2.7%, 6: 0.29%, 7: 0.01% (D-0345, replacing D-0298's count sketch). Mean 3.3831 slots; 92% roll 3–4. It ignores the merc's star. Battle skills, one or two, take one slot together (D-0298). Two battle skills therefore make the actual rolled-skill total one higher: 2–8 overall, averaging 3.7831 under the normal battle-count roll. Default 1★ common skills and weak abilities are outside this budget. Existing mercs retain their skills; this affects new rolls.
-3. **Each slot's star** is rolled from a distribution over 1½★–5★ tilted by the merc's star; working weight q^steps with q = 0.4 × 4^((merc★ − 1)/4), sketch (D-0298).
+3. **Each slot's star** is rolled from one fixed curve over 1½★–5★, weight q^steps with q = 0.4, tilted by nothing (D-0464 item 1); a skill lean that applied takes a slot first and rolls on the same curve with every star below the lean removed (a floor: a Guaranteed 4★ lean rolls 4★ 64%, 4½★ 26%, 5★ 10%, D-0466 item 3).
 4. **One wild skill, completely random,** sits outside the deal (D-0298, D-0304).
 5. **The deal:** about 2 × the remaining count, plain random, slightly skewed by the background; it holds no more minimum-star skills than there are rolled stars that meet them. Battle skills are dealt in the same call when the merc has the combat slot (about 4 for 2) (D-0298).
 6. **The AI picks** count − 1 from the deal, in no order, and names the merc. The engine hands the rolled stars to the picks at random (stars are rolled per skill, as in v4; no AI ordering, D-0308), swapping only where a minimum isn't met; a pick still below its minimum is raised to it. Without the AI, the engine picks from the deal at random (D-0298, D-0304, D-0308).
@@ -119,105 +143,117 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 ### Injuries and death
 - **A merc at 0 HP is out of the fight and takes 1 injury;** it returns in the next fight from 1 HP plus the fixed heal after each fight (D-0305, D-0324). Detail: [combat.md](combat.md), [quests.md](quests.md).
 - **Each injury is an injury trait at −4 to one attribute,** kept until treated (D-0298, D-0305): Broken Arm, Torn Muscle, Bad Back STR; Twisted Ankle, Sprained Wrist DEX; Concussion, Ringing Ears INT; Black Eye, Shaken CHA; Cracked Ribs, Deep Gash, Fever CON.
+- **HP between quests:** HP is full when the squad comes home, at no cost: no Herbs are spent per HP (D-0305, D-0450). **The one exception is the Medicine shortage** (D-0451, built): from week 1, Infirmary or not, if every Medicine good is out of stock when the squad comes home, the wounded do not heal that week and their HP carries into the next week; the Week plan and the home report say "no medicine: the wounded stay wounded". A week with any Medicine good in stock heals everyone fully. The fight start HP, the shown odds and the squad picker read the carried HP. The balancer keeps it rare for a sensible player (the starting Herbs, D-0452; BT-006).
 - **At most 3 injuries; the 4th kills** (D-0305). Death and dismissing are the only losses (D-0291).
 - **The Infirmary's Patient Job heals injuries:** each injury needs work points from the Doctor's output, more for a higher-level merc; one injury at a time, the worst (oldest) first; with no Doctor a Patient heals slowly on its own (D-0305; Claude's reading, E-0039). Detail: [base.md](base.md), [quests.md](quests.md).
 
-### Gear on the merc
-- **One kit worn, no slots; a locker of 4 (1 worn, 3 spare),** swapped freely between quests (D-0304).
-- **A kit is the whole outfit** ("Worn Mercenary Outfit"): a star, an item level and skill mods, no subtype, no Craftsmanship (D-0304).
-- **A mod adds a decimal skill level** to any skill, battle or not ("+0.9 Doctor"), growing with its stars to about +3 at 5★ (sketch) (D-0304).
-- **The item level caps the mods' stars** (the relic cap table below); the kit's star tilts them. Mod count starts from v4's odds, with a 1★ piece always 1 mod (v4's 0-mod chance dropped: a 0-mod piece does nothing); the table is in [quests.md](quests.md) (D-0304, sketch).
-- **Forging:** an identified material is sold, or forged for gold at the Smithy (built, no worker) onto one merc. The forge rolls one outcome: as is (most); +1 random mod; one mod +½★, even past the level cap (rare); one mod −½★ (rare). It never destroys the piece; 5★ stays the hard cap (D-0300, D-0304).
-- **Forged gear is bound to its merc and never sells** (D-0304). **Gear quality** is its highest mod star (D-0304).
-- **Captives wear kits too** (D-0300, D-0304).
+### Relics on the merc
+- **A merc has a room relic slot (raises Morale) and one equipped relic slot,** both Type-gated; the AI picks the Types (D-0427). Slot rules: Relic slots and the rating, below.
+- **An Attribute quality on the equipped relic applies to that merc** (D-0427): +0.5 to that attribute a star, cap +2, kept in tenths (D-0457, placeholder). What a Skill quality on it does is open ([forge.md](forge.md)).
+- **A thrall's cell has one relic slot** (D-0300, D-0427, D-0428).
 
 ## Recruiting and dismissing
 - **Recruits arrive as Strangers** (recruit tickets) from the Inn, quests and the Market; Meet reveals them instantly, several at once (D-0300, D-0304, D-0320). Detail: [quests.md](quests.md).
 - **After the reveal the player hires or passes.** Hiring needs a free Dormitory room (one room per merc) (D-0300).
 - **The roster grows by finding better recruits;** some are junk and the player dismisses them (D-0291, D-0321).
-- **Dismissing removes a merc for good** and frees its room. Mercs never sell (D-0291, D-0301).
+- **Dismissing removes a merc for good** and frees its room. Mercs never sell (D-0291, D-0301). A Contracts Office merc loan sends a merc away for a week and it returns (D-0405).
 
-## Captives
+## Captives and thralls (D-0428)
 
-**Accepted request extension, not implemented:** D-0389 keeps Prisoners for sale only and Thralls for work/loans; Docile is earned by Intimidation-led WP preparation and gates prisoner skill lessons. Prisoners have no Terror skill cap. D-0389 consolidates role/progression/trainer rules, earned Docile and remaining induction/capacity tuning; merc/thrall character EXP is retained. Pool/training rules are not implemented; remaining numerical defaults are identified separately in D-0389. Current shipped captive rules follow below; existing captives are not automatically reclassified.
-- **A captive is a merc that can't go on quests:** the same generator, battle skills included (D-0299).
-- **Captives come as captive tickets** (Strangers you Meet) from quests and the Market; after the reveal the player keeps or passes. Keeping needs a free cell (D-0300, D-0304).
-- **Captives work Jobs and level from their work XP;** the Training Pit's Trainee Job adds XP (D-0299, D-0300).
-- **Terror replaces Morale:** it gates the captive's level-up click the same way, and a captive has no needs of its own (D-0299, D-0308). Terror's dreads and goods: [base.md](base.md).
-- **Worker slots are merc-only, captive-only or either;** a captive fills only the last two (D-0299).
-- **Captives sell for gold** (D-0291, D-0301). Market: [quests.md](quests.md).
-- **Captives never become mercs, escape or revolt in v5** (D-0308).
-- **Captives come into play around base tier 2;** the balancer sets when (D-0300).
+Two states of one person: a **captive** is stock in the pens, a **thrall** is a worker in a cell. Captive to thrall is the only direction (one-way, no demotion). "Thrall" is the shipped captive system renamed; "captive" means only the one in the pens (D-0428). Both are **semi-optional**: a player who ignores them still reaches every Prestige rung, only slower (D-0428, BT-011).
+
+### Captives (the pens)
+- **Found like a merc:** captive tickets (Strangers you Meet) from quests and the Market, the same generator (stars, skills, attributes, traits, race, gender, battle skills included); finding one is common, a good one is rare (D-0299, D-0428).
+- **Captive tickets appear only once the pens are built** (D-0428). Detail: [quests.md](quests.md).
+- **The pens hold captives for free, up to a cap** that grows with the tier (sketch: 4 when built, +4 a tier). Claude's reading: the pens belong to the Captives' Yard (D-0428; [base.md](base.md)). After the reveal the player keeps a captive into a free pen, sells it or passes (D-0300, D-0304, D-0428).
+- **A captive does not work, quest or hold a Job,** and has no Terror, wage, needs, level or character XP; holding it costs nothing (D-0428).
+- **Skill training:** at the Training Pit a trainer's work points become skill XP in one chosen skill the captive holds; skill XP only, with no Terror ceiling; the star soft cap applies, and training never changes traits, stars or the rolled skill set (D-0389 sections 3 to 5, D-0428; [training.md](training.md)).
+- **Selling:** a captive sells for gold at any time, at a price that follows its best BASE skill (D-0301, D-0428; Open details).
+- **Captive buyer:** a Contracts Office offer asks for a captive with a BASE skill at a level, optionally a gender, a race or one of its traits; the captive leaves for good at a fixed price above the Market floor (D-0428; [requests.md](requests.md)).
+- **Upgrade to thrall:** needs a free cell in Captive Quarters and a gold fee (the balancer's, BT-011); instant and one-way. The thrall keeps its identity, stars, skills (BASE levels), traits and trained skill XP, starts at Lv 1 with 0 XP, and works under Terror from then on, its usable skills following Terror support (D-0389 section 2, D-0428).
+- **No new trait group and no quality:** no temperament traits, no Obedience or Clarity, no Docile, and captives never use the forge (D-0428; [forge.md](forge.md) rule 12).
+
+### Thralls (the cells)
+- **A thrall is a merc that can't go on quests:** the shipped captive system under its new name (D-0299, D-0428).
+- **One cell each, and cells are the few:** Captive Quarters' cells cap the thralls (2 to start, up to 4 / 8 / 12 / 16 by tier, [base.md](base.md)); pens are the plenty. A thrall comes only from upgrading a captive (D-0300, D-0428).
+- **Thralls work Jobs and level from their work XP;** the Training Pit's Trainee Job adds character XP (D-0299, D-0300, D-0428).
+- **Terror replaces Morale:** it gates the thrall's level-up click the same way, and a thrall has no needs of its own (D-0299, D-0308). Terror's dreads and goods: [base.md](base.md).
+- **Worker slots are merc-only, thrall-only or either;** a thrall fills only the last two. Every slot the shipped game kept for captives (the Colosseum's Gladiator, the Training Pit's Trainee) is thrall-only (D-0299, D-0428).
+- **A thrall's cell has one relic slot** (D-0300, D-0427).
+- **Thralls sell for gold** by their level, as shipped (D-0291, D-0301, D-0428). Market: [quests.md](quests.md).
+- **Thralls never become mercs or captives, escape or revolt in v5** (D-0308, D-0428).
+- **Saves:** a captive already in a cell becomes a thrall on load and keeps everything; a save with no pens has no captives until the player builds them (D-0428).
+- **The Captives group comes into play around base tier 2;** the balancer sets when (D-0300).
 
 ## Relics
 
 ### The one shape
-Every Type has the same shape (D-0299):
+Every relic has the same shape (D-0299, D-0427):
 
 | Part | Rule |
 |---|---|
-| **Type** | Required: Furniture, Decor, Tool, Literature, Baubles, Restraint, Equipment ("Decorative Equipment" in game) |
-| **Subtype** | Optional, from the Type's list; Tool has none |
-| **Star** | Rolled at the drop; tilts the quality stars, as a merc's star tilts skill stars |
-| **Level** | The quest level it dropped from; static; it only caps quality stars |
-| **Craftsmanship** | Always there, always star-rolled |
-| **Rolled qualities, 1–3** | At most one from each group, written "Group: Value": **Skill** (19: the 17 non-battle skills, Combat, Magic), **Element** (6: Enchanted: Fire, Ice, Thunder, Holy, Dark, Physical), **Style** (11) |
+| **Type** | Required, one of eight: Furniture, Decor, Tool, Literature, Baubles, Restraint, Equipment ("Decorative Equipment" in game), Provision. No subtypes |
+| **Level** | The ticket level the Material came from; static; it only caps quality stars |
+| **Craftsmanship** | Always there; from the Material's base star, lowered by the forge's picks, drawn from a bell curve |
+| **Qualities, 2–4** | Written "Group: Value". Found on the Material (1–2): **Element** (6: Enchanted: Fire, Ice, Thunder, Holy, Dark, Physical), **Style** (11), **Attribute** (5: STR, DEX, INT, CHA, CON). Forged (1–2): **Skill** (19: the 17 non-battle skills, Combat, Magic) |
+| **Traits, 0–2** | Binary, no star, mild; the forge rolls them, unaimed |
 
-- **Subtypes** (D-0299): Furniture: Bed, Seat, Table, Storage, Workbench, Light. Decor: Painting, Statue, Tapestry, Trophy, Tabletop, Greenery. Literature: Book, Scroll, Map, Tablet. Baubles: Toy, Charm, Curio, Tableware, Treasure, Accessory. Restraint: Cage, Chains, Punishment, Bindings. Equipment: Weapon, Armor, Clothes.
 - **Styles, each linked to races** (D-0299): Elven (elf), Tribal (wolfkin), Arabesque (catfolk), Ancient (dragonkin), Martial (orc), Rustic (northern human), Medieval (western human), Japanese (eastern human), Tropical (southern human), Classical, Gothic. A Style's stars are its beauty.
 - **Combat and Magic are relic-only umbrellas** over the battle skills; no relic rolls a battle skill itself; skill minimum stars don't apply (D-0299).
 - **Each quality has a display name and an AI name;** a Style's name is both (D-0299).
-- **Level cap on quality stars** (one table for relics and gear): level ≤5 1★, ≤7 1½★, ≤9 2★, ≤11 2½★, ≤13 3★, ≤15 3½★, ≤17 4★, ≤19 4½★, 20+ 5★ (D-0299, D-0304).
-- **Relics have no effects of their own and no mods;** only a slot gives them a use (D-0299).
+- **Level cap on quality stars:** level ≤5 1★, ≤7 1½★, ≤9 2★, ≤11 2½★, ≤13 3★, ≤15 3½★, ≤17 4★, ≤19 4½★, 20+ 5★ (D-0299). Claude's reading: a Material keeps the level of the ticket it came from, which caps its found qualities' stars ([forge.md](forge.md) does not say).
+- **Relics have effects through their slot** (D-0427): an Attribute quality on a merc's equipped relic applies to that merc, and a trait carries a mild effect. What a Skill quality does on an equipped merc, and an Attribute quality in a building slot, are open ([forge.md](forge.md)).
 
-### Rolling a relic
-- **The same picker as mercs** (D-0299, D-0304): the engine rolls the count of rolled qualities (1–3) and each one's star (tilted by the relic's star, capped by its level); one quality is completely random; the AI picks the rest and the subtype (or none) from an engine deal and names the relic from its Type, subtype and the ticket's text. Without the AI, the engine's deal stands.
-- Relics arrive as Unidentified relics (tickets) and are identified instantly (D-0304). Detail: [quests.md](quests.md).
+### Where relics come from
+- **Raw relics no longer drop** (D-0427). A Material is found rarely, once the forge is unlocked (D-0426), as an Unidentified item that is identified instantly ([quests.md](quests.md)), then forged into a relic ([forge.md](forge.md)).
+- **A Material is identified with the same picker as mercs** (D-0299, D-0304): the engine rolls the count of found qualities (1 to 2) and each one's star (on the one fixed curve from 1★, a found-quality lean that applied a floor, capped by its level; D-0464, D-0466); one is completely random; the AI picks the rest from an engine deal and names it from the ticket's text. Without the AI, the engine's deal stands. A Material never holds a Skill quality; the forge adds it (D-0427).
 
 ### Relic slots and the rating
-- **Where:** one relic slot per building, one per merc room, one per captive cell (D-0300, D-0303). When each opens: [base.md](base.md).
-- **Any relic fits any slot.** Type, subtype and qualities are wants; each match raises the slot's score (D-0300).
-- **Score = Craftsmanship stars + the stars of every wanted quality the relic has,** plus the Type and subtype matches; more is better, nothing caps at a grade (D-0299, D-0300).
-- **What a slot wants** (D-0299, D-0303):
+- **Where:** one relic slot per building and one per thrall's cell (D-0428); a merc has two, a room relic slot (raises Morale) and one equipped relic slot (D-0300, D-0303, D-0427). When each opens: [base.md](base.md).
+- **Slots are Type-gated** (D-0427): each asks for one Type or two ("A or B"), picked by the engine or the AI (with the AI off, the engine deals it), and takes only a relic of that Type.
+- **Score = Craftsmanship stars + the stars of every wanted quality the relic has,** plus trait bonuses; more is better, nothing caps at a grade (D-0299, D-0300, D-0427).
+- **What a slot wants** (D-0299, D-0303, D-0427): a Type to fit (a gate, not a want), then wants that raise the score:
   - A building's slot: its Job's skill, the Style its theme sets, and one random want from the engine.
-  - A merc's room: follows the merc; the AI picks one Style and one quality from a deal (the merc's race's Style dealt about half the time), and the engine adds one random want.
-- **What the score does:** in a building, a small building mod (a trinket); in a room, that merc's Morale; in a cell, that captive's Terror (D-0299, D-0300, D-0303). Each placed relic also adds a little Prestige: [prestige.md](prestige.md) (D-0292).
+  - A merc's room: follows the merc; the AI picks the Type, one Style and one quality from a deal (the merc's race's Style dealt about half the time), and the engine adds one random want. The merc's equipped slot is gated to a Type the AI picks the same way.
+- **What the score does:** in a building, a small building mod (a trinket); in a room, that merc's Morale; in an equipped slot, an Attribute quality applies to that merc; in a cell, that thrall's Terror (D-0299, D-0300, D-0303, D-0427, D-0428). Each placed relic also adds a little Prestige: [prestige.md](prestige.md) (D-0292).
 - **Relics move freely between slots;** nothing rewards rotating them (D-0292).
-- **Relics sell for gold,** the emergency gold (D-0291, D-0301).
+- **Relics sell for gold,** the emergency gold (D-0291, D-0301); a Contracts Office relic buyer asks a Type and optionally a quality or trait, and may pay a fixed price above that floor for a matching relic (D-0405, D-0427).
 
 ## Images
-- **Unit art is a fixed set shipped with the game:** a merc shows the sheet of its race, gender and highest-star skill, and a captive shows the sheet of its own race, gender and top skill (D-0327, which supersedes D-0316). A game never generates unit images.
+- **Unit art is a fixed set shipped with the game:** a merc shows the sheet of its race, gender and highest-star skill, and a captive or thrall shows the sheet of its own race, gender and top skill (D-0327, which supersedes D-0316; D-0428). A game never generates unit images.
 - **Berserk's art row ships** (D-0333; E-0041's table redo, 12 sheets): a unit whose top skill is Berserk shows its Berserk sheet. A skill with no art row falls back to the unit's next-highest skill (`ART_PENDING`, empty now). Claude's reading (build).
 - **Berserk's look** (designer, 2026-11-03, for the 12 sheets' prompts): "for berserker they should either wield two handed or bare-handed. in particular for dragonkin and wolfkin males can just use claw or bites. wolfkin berserker in particular should be as skimpy as possible -- its a berserker after all." So: a two-handed weapon or bare hands; dragonkin and wolfkin men may fight with claws or bites; the wolfkin Berserk sheets are as skimpy as possible (within the SFW art rules).
 - **The reveal shows the sheet at once,** the splash plus six poses (D-0319), in every AI mode (D-0327). Detail: [ui-ai.md](ui-ai.md).
 
 ## Not in v5
-- Skill Star-up, the item that raises a skill's star (D-0308).
 - Trait choice at level-ups; the incapable and renown trait classes (D-0298).
-- Path of Exile-style currencies: relic star and quality rerolls, Hone, Kit Mod Reroll (D-0299, D-0304).
-- Captive rerolls, captive-to-merc conversion, escapes and revolts (D-0299, D-0308).
-- A Fear dread for captives (D-0299).
+- Rerolls of a finished relic, and Hone (D-0299). Material currencies come later, after the core settles ([forge.md](forge.md), D-0427).
+- Gear, kits and a locker: no item worn for skill mods (D-0427).
+- Captive or thrall rerolls, conversion to a merc, a thrall going back to the pens, escapes and revolts (D-0299, D-0308, D-0428).
+- A Fear dread for thralls (D-0299, D-0428).
+- Captive forging, captive quality bars (Obedience, Clarity), temperament traits and Docile (D-0428); thrall loans, competitions and prisoner loans (D-0405, D-0428).
 - Training Ground skill focus (D-0300).
 - Race preferences in needs (D-0300).
 - Relationships, faith, evolving stories and the AI game master (D-0291, D-0298).
 - Tier 5, the step past level 20 (D-0300).
 
 ## Open details
-- **Recruit level:** recruits and captives join at Lv 1 with every trained skill at 1; the ticket's level applies to relics and gear only. Claude's reading.
+- **Recruit level:** recruits join at Lv 1 and captives arrive with every trained skill at 1 (a captive has no level; a thrall starts at Lv 1, D-0428); the ticket's level applies to Materials only. Claude's reading.
 - **Two battle skills' stars:** the combat slot counts once, but each battle skill gets its own star from the distribution and must meet its minimum. Claude's reading.
 - **The wild skill** is drawn from the non-battle skills; battle skills come only through the combat slot. Claude's reading.
 - **Background skew:** a background's listed skills are weighted ×1.5 in the deal. Claude's reading.
-- **Rolled-quality count for relics:** 1 / 2 / 3 at 40 / 40 / 20% (sketch). Claude's reading.
-- **Type and subtype match:** each adds 1 to the slot score (sketch). Claude's reading.
-- **Cell wants** follow the captive, as a room's follow its merc. Claude's reading.
-- **Captives draw no wage.** Claude's reading of D-0299 and D-0308.
-- **Sell prices** for captives and relics go by star and level, priced by the balancer. Claude's reading.
+- **Found-quality count:** a Material rolls 1 or 2 found qualities; the split is the balancer's. Claude's reading of D-0427.
+- **Cell wants** follow the thrall, as a room's follow its merc. Claude's reading.
+- **Thralls draw no wage** (Claude's reading of D-0299 and D-0308); a captive has none (D-0428).
+- **Sell prices:** a captive's follows its worth and its best BASE skill, R(1★) × its worth × (1 + 0.15 × (best BASE skill − 1)), so training raises it a little; a thrall's follows its worth and its level, as shipped; the worth is built from its skills' stars, never its unit star (D-0464 item 2, D-0472 item 6; [balance.md](balance.md) "Sell floor"); relics go by star and level; the balancer prices all of them (Claude's reading of D-0428, D-0404 item 4; BT-011).
 - **Passing a revealed recruit** leaves nothing; a revealed captive not kept can still be sold. Claude's reading of D-0301 and D-0304.
-- **Faces** (mercs and captives) come from their sheet's splash; initials remain only as a fallback for a missing file (D-0327).
-- **Terror below the level's need** caps a captive's skills as low Morale caps a merc's. Claude's reading of D-0299 ("works the same way").
-- **Trainee XP** is merc XP, scaled by the training building's output; a merc Trainee also drills each battle skill (20 skill XP a week × the output, about two fights' worth), so a fighter who never quests can catch up (D-0291's catch-up building). Claude's reading of D-0300 (E-0043 round 8b; E-0042: battle skills grew only by fighting, so a new third fighter came to squad 3 at Lv 6 with Power 31).
-- **XP edge cases:** a goer on a retreat or wipe gets quest XP by the share of nodes passed; a Patient gets no XP that week; each Trainee's XP is the Trainee XP × the training building's full output (Trainees don't split it); a skill at the merc's level banks at most one level's XP. Claude's reading (build).
-- **Relic Craftsmanship** is rolled from the relic's star and is not capped by its level (the level caps quality stars only). Claude's reading (build).
+- **Faces** (mercs, captives and thralls) come from their sheet's splash; initials remain only as a fallback for a missing file (D-0327).
+- **Terror below the level's need** caps a thrall's skills as low Morale caps a merc's. Claude's reading of D-0299 ("works the same way").
+- **Pens:** Claude's reading puts them in the Captives' Yard (no new building); the pen cap and its tier steps are the balancer's (D-0428, BT-011).
+- **Not decided (D-0428):** the upgrade fee, the Captive buyer's premium and how often it appears, the skill price slope, how many captives the Training Pit trains at once and its rate (BT-011); the new screens' text and ids.
+- **Trainee XP** (the Training Pit's Trainee Job, thralls only, D-0428) is character XP, scaled by the Pit's output (Claude's reading of D-0300). The Training Ground has no Trainee Job since D-0414: its students are programs ([training.md](training.md)).
+- **XP edge cases:** a goer on a retreat or wipe gets quest XP by the share of nodes passed; a Patient gets no XP that week; each Trainee's XP is the Trainee XP × the training building's full output (Trainees don't split it); merc XP and each skill's XP bank at most one level of overflow (D-0390). Claude's reading (build).
+- **Relic Craftsmanship** is drawn at the forge around the Material's base star less the picks' cost, and is not capped by level (the level caps quality stars only; [forge.md](forge.md)). Claude's reading (build).
 - **Looks:** a Looks body trait is the Very step (±2 CHA) 25% of the time (sketch). Claude's reading (build).
 - **Weak abilities' base skills** are set when the merc is built and set again once its skill picks change (a starter's opening skill, the AI's picks); after that they stay, so a renamed ability keeps its skill. A save from before D-0331 gets its weak abilities on load (the engine's pick, generic names). Claude's reading (build).
 
@@ -225,35 +261,40 @@ Every Type has the same shape (D-0299):
 None.
 
 ## Build checklist
-1. A merc's level never exceeds 20, and no skill's trained level exceeds the merc's level (D-0291).
-2. With full XP, a merc levels up only on the player's click and only if its Morale meets the next level's need; while blocked, XP keeps accruing and is never lost (D-0298, D-0308).
-3. A merc whose Morale supports a lower level L has every skill's trained level capped at L; its merc level and HP are unchanged, and the cap lifts when Morale recovers (D-0298).
-4. Merc XP comes from quests, home work and the Trainee Job; skill XP only from using that skill, the Trainee Job's drill counting as use of the battle skills (D-0298, D-0300, D-0308; E-0043 round 8b).
+1. A merc's level never exceeds 20, and no skill's trained level exceeds 20; a skill is not capped by the merc's level (D-0291, D-0389).
+2. With a full XP bar, a merc levels up only on the player's click and only if its Morale meets the next level's need; while blocked, the bar holds one level of overflow and takes no more, and earned XP is never lost (D-0298, D-0308, D-0390). The same holds for every skill's bar.
+3. A merc whose Morale supports a lower level L works at effective level L: HP and every skill's usable level are capped at L; its real level, XP and wage are unchanged, and the cap lifts when Morale recovers (D-0298, D-0390).
+4. Merc XP comes from quests, home work and training; skill XP only from using that skill or being taught it (D-0298, D-0308, D-0405).
 5. A skill's XP gain is cut to 20% for the first level past its star cap and to 2% for the next (D-0298).
 6. Star caps follow the table: 1★ 5, 2★ 9, 3★ 13, 4★ 17, 5★ none (D-0298).
-7. Effective skill level = trained level + gear mods, read unrounded by every formula; caps touch only the trained part (D-0298, D-0304).
+7. Effective skill level = trained level, read by every formula × its attribute factor; caps touch the trained level; requirements read the BASE trained level (D-0298, D-0389, D-0427).
+7a. Wages use the real level, never the effective level or a skill (D-0389, D-0390).
 8. Every merc has Nature, Athletics and Mining at 1★ or more; a specific skill appears only with a star of 1½★ or more (D-0298).
 9. No merc holds a skill below that skill's minimum star (D-0298).
 10. A merc has 0, 1 or 2 battle skills (D-0298); a new game's first starter is 4★ with two battle skills, the other two 1★ with a battle count rolled like any recruit's (D-0331).
-10a. Every merc and captive has exactly 2 abilities: its battle skills' plus weak ones; its two weak abilities differ, and each sits on a non-battle skill in star order (D-0331).
-10b. A weak ability's level is its base skill's effective level (trained + gear decimals) × its attribute factor (D-0331, D-0332); a fight gives its base skill the fight's skill XP (D-0331).
-11. Attributes are 5–15 at roll, fixed for life except through traits and injuries; each attribute's effect is linear in its distance from 10 (D-0298, D-0320).
+10a. Every merc, captive and thrall has exactly 2 abilities: its battle skills' plus weak ones; its two weak abilities differ, and each sits on a non-battle skill in star order (D-0331).
+10b. A weak ability's level is its base skill's effective level × its attribute factor (D-0331, D-0332); a fight gives its base skill the fight's skill XP (D-0331).
+11. Attributes are 5.0–15.0 at roll, stored as whole tenths, fixed for life except through traits, injuries and the equipped relic; each attribute's effect is linear in its unrounded distance from 10 (D-0298, D-0320, D-0457).
 11a. Every skill works, at home, in checks and as its ability's level in the fight, at its effective level × (1 + 0.05 × (its attribute − 10)) (D-0346, D-0325, D-0332).
 11b. Every battle skill has an attribute, and the card's skills table lists battle skills with it (D-0332).
 12. A merc has exactly one race, one gender and one background, 1–3 personality traits and never both ends of a pair (D-0298).
 13. A background has no gameplay effect beyond the skill deal (D-0298).
 14. A merc at 0 HP takes 1 injury; each injury is −4 to one attribute until the Infirmary heals it; the 4th injury kills (D-0298, D-0305).
-15. A merc wears one kit and holds at most 4; forged gear is bound to its merc and can't be sold (D-0304).
-16. No gear mod exceeds 5★; a forge's +½★ may pass the item level cap (D-0304).
-17. A recruit can be hired only into a free Dormitory room, and a captive kept only into a free cell (D-0300).
+14a. HP is full when the squad comes home, unless every Medicine good is out of stock: then the wounded keep their HP into next week, shown as "no medicine: the wounded stay wounded" (D-0305, D-0451, built).
+15. A merc has a room relic slot and one equipped relic slot, both Type-gated; a thrall's cell has one relic slot (D-0300, D-0427, D-0428).
+16. An Attribute quality on a merc's equipped relic applies to that merc, a fractional amount a star kept in tenths (D-0427, D-0457).
+17. A recruit can be hired only into a free Dormitory room, a captive kept only into a free pen, and a captive upgraded to a thrall only into a free cell for its gold fee (D-0300, D-0428).
 18. Dismissing removes the merc for good; no action sells a merc (D-0291, D-0301).
-19. A captive can never be put on a quest squad or into a merc-only slot (D-0299).
-20. A captive levels up only on the player's click, gated by its Terror (D-0299).
-21. Captives and relics sell for gold at any time (D-0301, D-0320).
-22. Every relic has a Type, a star, a static level and Craftsmanship, and at most one quality from each of Skill, Element and Style (D-0299).
+19. A thrall can never be put on a quest squad or into a merc-only slot; a captive never quests, works or holds a Job (D-0299, D-0428).
+20. A thrall levels up only on the player's click, gated by its Terror; a captive has no level or character XP and gains skill XP only from Training Pit lessons (D-0299, D-0428).
+21. Captives, thralls and relics sell for gold at any time (D-0301, D-0320, D-0428).
+21a. Captive to thrall is one-way; the thrall keeps its identity, stars, BASE skills, traits and trained skill XP, and starts at Lv 1 with 0 XP (D-0428).
+21b. Every Job slot the shipped game kept for captives takes thralls only (D-0428).
+22. Every relic has one Type of eight, Craftsmanship, a static level, 2 to 4 qualities (found Element, Style, Attribute; forged Skill) and 0 to 2 traits (D-0299, D-0427).
 23. No relic quality star exceeds the level cap (level 12 → at most 3★) (D-0299).
 24. No relic rolls a battle skill as a Skill quality; Combat and Magic stand in (D-0299).
-25. Any relic can be placed in any relic slot; matches only change its score (D-0300).
-26. A slot's score counts Craftsmanship stars plus every wanted quality's stars (D-0299).
-27. A merc or captive shows the fixed-set sheet for its race, gender and top skill, in every mode; a game never requests a unit image (D-0327).
-28. With the AI off, the engine alone builds a valid merc, captive, relic and kit from its own deal (D-0298, D-0299, D-0304).
+25. A relic fits a slot only if its Type is one the slot asks for; matches of qualities only change its score (D-0427).
+26. A slot's score counts Craftsmanship stars plus every wanted quality's stars plus trait bonuses; Type is a gate, not a score term (D-0299, D-0427).
+27. A merc, captive or thrall shows the fixed-set sheet for its race, gender and top skill, in every mode; a game never requests a unit image (D-0327).
+28. With the AI off, the engine alone builds a valid merc, captive and Material from its own deal, and deals each slot's Type (D-0298, D-0299, D-0304, D-0427).
+29. With the Library built, any held skill of a merc or thrall below 5★ can be raised ½★ for gold and goods (never Prestige), each step dearer than the last; the skill keeps its level and XP; a captive cannot (D-0308, D-0468, D-0474).

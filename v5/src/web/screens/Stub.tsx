@@ -12,12 +12,12 @@ import type { ScreenProps } from './props';
 export const STUB_TITLE: Record<ScreenName, string> = {
   board: 'Quest board', base: 'Base', run: 'Quest run', reward: 'Reward', report: 'Base report',
   jobs: 'Job board', building: 'Building card', dorm: 'Dormitory', cells: 'Captive Quarters', roster: 'Roster', merc: 'Merc card',
-  unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research', prestige: 'Prestige sources',
+  unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research', prestige: 'Prestige sources', training: 'Training Ground', contracts: 'Contracts Office', weekplan: 'Week plan', forge: 'Forge', pens: 'Pens',
 };
 
 export function Stub({ s, cs, send }: ScreenProps) {
   const sc = s.screen, title = STUB_TITLE[sc.name] ?? sc.name;
-  const who = sc.name === 'merc' ? [...s.roster.mercs, ...s.roster.captives].find(m => m.id === sc.id)?.name : sc.id;
+  const who = sc.name === 'merc' ? [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === sc.id)?.name : sc.id;
   return (
     <section className="screen" data-stub={sc.name}>
       <ScreenHead title={who ? `${title}: ${who}` : title} crumb="Base ›" cs={cs} send={send} />

@@ -6,4 +6,6 @@ export * from './roster';
 export * from './quest';
 export * from './fight';
 export * from './text';
+export * from './events';
+export * from './contracts';
 export type { RngState } from '../rng';

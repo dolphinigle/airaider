@@ -2,17 +2,20 @@
 // choice: pick a card (selectQuest), tick a merc (squad add/remove/up), Fill, Skip, Confirm. Odds and check goers are the engine's
 // estimate (estimateQuest, checkPreview); the GUI only shows them.
 
+import type { ReactNode } from 'react';
 import type { Choice, Drop, GameState, Merc, Quest } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { canLevelUp, checkPreview, estimateQuest, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, starText, targetingOpen, xpToNext } from '../../engine/index';
+import { canLevelUp, checkPreview, estimateQuest, oddsText, goldMult, jobOf, maxHp, nextSquadStep, power, questGold, starText, targetingOpen, xpToNext, unitStar } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, cap, findChoice, goodIcon, pct, r1 } from '../look';
 import { ChoiceBtn, Face, Stars } from '../ui';
-import { LibraryGuide, ScreenHead } from './common';
+import { EventBannerBox, LibraryGuide, ScreenHead } from './common';
+import { TicketLine, starNum } from '../icons';
 import type { ScreenProps } from './props';
 
 const DIFF: Record<string, string> = { easy: 'e', medium: 'm', hard: 'h' };
 
-export const dropLine = (d: Drop): string => (d.kind === 'goods' ? `${goodIcon(d.good)} ${d.qty} ${d.good}` : `${KIND_ICON[d.ticket.kind] ?? '❔'} ${d.ticket.text}`);
+/** A drop as the card lists it; a ticket with its leans as chips (D-0467, as the text UI's ticketShown). */
+export const dropLine = (d: Drop): ReactNode => (d.kind === 'goods' ? `${goodIcon(d.good)} ${d.qty} ${d.good}` : <TicketLine t={d.ticket} kindIcon={KIND_ICON[d.ticket.kind] ?? '❔'} />);
 
 /** The squad an estimate is shown for: the plan's for the picked quest, else the strongest by Power (as the text UI's board odds). */
 function squadFor(s: GameState, q: Quest): string[] {
@@ -33,7 +36,7 @@ function QuestCard({ s, q, picked, onPick }: { s: GameState; q: Quest; picked: b
   const who = sq.map(id => s.roster.mercs.find(m => m.id === id)?.name.split(' ')[0]).join(', ');
   return (
     <button type="button" className={`qcard${picked ? ' sel' : ''}`} onClick={onPick} disabled={!picked && !onPick} aria-pressed={picked}>
-      <span className={`diff ${DIFF[q.difficulty]}`}>{cap(q.difficulty)} · Lv {q.level} {starText(q.star)} · {q.nodes.length} events · squad {q.size}</span>
+      <span className={`diff ${DIFF[q.difficulty]}`}>{cap(q.difficulty)} · Lv {q.level} <Stars n={q.star} size="xs" tip={[`Quest star ${starNum(q.star)}`]} /> · {q.nodes.length} events · squad {q.size}</span>
       <h3>{q.title}</h3>
       <p className="hook">{q.hook}</p>
       <div className="track mini">{q.nodes.map((n, i) => <span key={i} className={`nd ${n.kind === 'fight' ? (n.boss ? 'boss' : 'fight') : 'check'}`} title={n.kind === 'fight' ? `${n.boss ? 'Boss fight' : 'Fight'}: ${n.foes} foes, ${n.gold}g` : `${n.skill} check: pass +${n.pass.amount}g / fail ${n.fail.kind === 'fail' ? 'ends the quest' : `−${n.fail.amount}g`}`}>{n.kind === 'fight' ? (n.boss ? '☠' : '⚔') : SKILL_ICON[n.skill] ?? '?'}{n.drop ? <i>🎁</i> : null}</span>)}</div>
@@ -43,7 +46,7 @@ function QuestCard({ s, q, picked, onPick }: { s: GameState; q: Quest; picked: b
       <div className="kv"><span>Checks</span><span>{checks.length ? checks.map((c, i) => <span key={i} className={`chip${c.fail.kind === 'fail' ? ' warn' : ''}`} title={c.fail.kind === 'fail' ? 'Failing it ends the quest' : `pass +${c.pass.amount}g / fail −${c.fail.amount}g`}>{SKILL_ICON[c.skill]} {c.skill}{c.fail.kind === 'fail' ? ' ☠' : ''}</span>) : <span className="note">none</span>}</span></div>
       <div className="kv"><span>Drops</span><span className="drops">{drops.length ? drops.map((d, i) => <span key={i}>{dropLine(d)}</span>) : <span className="note">none</span>}</span></div>
       <div className="kv"><span>Gold</span><span className="mono">🪙 {questGold(q)} <span className="note">· budget {q.budget}</span></span></div>
-      <div className="kv odds" title={`per fight ${est.fights.map(f => `${pct(f.win)} ${f.note}`).join(' · ')}`}><span>Odds{who ? ` (${who})` : ''}</span><span className={`mono ${est.win >= 0.8 ? 'good' : est.win >= 0.5 ? 'mid' : 'bad'}`}>{pct(est.win)}</span></div>
+      <div className="kv odds" title={`per fight ${est.fights.map(f => `${oddsText(f)} ${f.note}`).join(' · ')}`}><span>Odds{who ? ` (${who})` : ''}</span><span className={`mono ${est.win >= 0.8 ? 'good' : est.win >= 0.5 ? 'mid' : 'bad'}`}>{oddsText(est)}</span></div>
       {est.hurt >= 0.05 && <div className="kv" title={est.note}><span>Injuries</span><span className="mono bad">🩹 someone goes down in {pct(est.hurt)} of runs · about {est.downs} a run{est.dies >= 0.01 ? ` · ☠ ${pct(est.dies)}` : ''}</span></div>}
       {q.targeted && <span className="chip gold">War Room target</span>}
     </button>
@@ -64,12 +67,13 @@ function Pick({ s, m, at, size, cs, send }: { s: GameState; m: Merc; at: number;
       <button type="button" className="pickmain" disabled={!action} onClick={() => action && send(action)} aria-pressed={on} title={action?.label ?? 'The squad is full'}>
         <span className="pickhead">
           <Face m={m} big />
-          <span className="pickidentity"><b>{m.name}</b><span><Stars n={m.star} /> <span className="note">Lv {m.level}</span></span></span>
+          <span className="pickidentity"><b>{m.name}</b><span><Stars n={unitStar(m)} /> <span className="note">Lv {m.level}</span></span></span>
           {on && <span className="order">{at === 0 ? 'front' : `#${at + 1}`}{size > 1 && at === 0 ? ' · takes the hits' : ''}</span>}
         </span>
         <span className="pickstats">
           <span><span className="note">Power</span><b>{power(s, m)}</b></span>
-          <span><span className="note">HP</span><b>{m.hp}/{maxHp(m)}</b></span>
+          <span><span className="note">HP</span><b className={m.wound ? 'bad' : undefined}>{m.hp}/{maxHp(m)}</b></span>
+          {m.wound ? <span className="bad" data-testid="unhealed" title="D-0451: every Medicine good was out when the squad came home: this HP carries until a week with Medicine in stock">✚ unhealed (no medicine)</span> : null}
           <span><span className="note">XP</span><b>{m.xp}/{xpToNext(m)}</b></span>
           <span><span className="note">Morale</span><b>{r1(m.morale)}</b></span>
           <span><span className="note">Level cap</span><b>{m.moraleLevel}</b></span>
@@ -110,8 +114,9 @@ export function Board({ s, cs, send }: ScreenProps) {
   const est = sel && plan.squad.length ? estimateQuest(s, sel, plan.squad) : null;
   return (
     <section className="screen">
-      <ScreenHead title="Quest board" crumb={`Week ${s.week} · the War Room`} cs={cs} send={send} right={roster && <ChoiceBtn c={roster} send={send} kind="small">Roster</ChoiceBtn>} />
+      <ScreenHead title="Quest board" crumb={`Week ${s.week} · the War Room`} cs={cs} send={send} right={<>{byId(cs, 'weekplan') && <ChoiceBtn c={byId(cs, 'weekplan')} send={send} kind="small">Week plan</ChoiceBtn>}{roster && <ChoiceBtn c={roster} send={send} kind="small">Roster</ChoiceBtn>}</>} />
       <LibraryGuide s={s} cs={cs} send={send} />
+      <EventBannerBox s={s} />
       <p className="note">Three quests, easy to hard. Pick one and its squad, or skip and keep everyone home. Squad mercs are away for the week; their Jobs stay.</p>
       <div className="cards3">
         {s.quest.board.map(q => {
@@ -126,7 +131,7 @@ export function Board({ s, cs, send }: ScreenProps) {
           {checks.length > 0 && (
             <div className="row">{checks.map((c, i) => <span key={i} className={`chip${c.chance < 0.5 ? ' warn' : ' ok'}`}>{SKILL_ICON[c.skill]} {c.skill}: {c.name} at {c.level} · {pct(c.chance)}{c.failsQuest ? ' · fail ends it' : ''}</span>)}</div>
           )}
-          {est && <p className="note">Estimate: {est.note}{est.fights.length ? ` · per fight ${est.fights.map(f => pct(f.win)).join(' · ')}` : ''}</p>}
+          {est && <p className="note">Estimate: {est.note}{est.fights.length ? ` · per fight ${est.fights.map(f => oddsText(f)).join(' · ')}` : ''}</p>}
           {ok && <SendCost ok={ok} />}
           <div className="row end">
             <ChoiceBtn c={skip} send={send}>Skip this week</ChoiceBtn>

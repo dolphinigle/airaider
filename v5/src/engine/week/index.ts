@@ -9,17 +9,29 @@
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
 import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
-import { consumeNeeds, liftDims, libraryOpen, needsShort, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds } from '../base';
-import { canLevelUp, homeComing, newWeekRoster, payWages, weeklyXp, xpToNext } from '../roster';
+import { consumeNeeds, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
+import { BASIC_NEEDS, GOODS, NEED_BUILDING, type LeaveNeed } from '../data';
+import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary } from '../stock';
+import { needFree } from '../events/read';
+import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
 import { reportRequest } from '../text';
-import { clone, err } from '../util';
+import { drawEvents, eventTitles, isHardWeek } from '../events';
+import { weekPlan } from './plan';
+import { awayIds, dealBoard, loanedOut, resolveContracts } from '../contracts';
+import { clone, err, idNum } from '../util';
+import { P } from '../params';
+
+export { weekPlan } from './plan';
+export type { PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan } from './plan';
 
 export interface WeekPreview {
   wages: number;
   gold: { before: number; after: number; change: number };
   prestige: { before: number; held: number; change: number; inUse: number; sources: Record<string, number>; details: Record<string, PrestigeDetail[]>; dims: { label: string; eff: number }[] };
   goods: { good: string; before: number; made: number; used: number; net: number; after: number }[];
+  fed: FedShares;          // D-0426, D-0449: each merc's projected share of its Food and of its Drink basket this week (1 fed; below P.food.fedShare short)
 }
 
 /** D-0350: resolve deterministic home work/upkeep on a copy; quest rewards and casualties remain unknown. */
@@ -29,14 +41,15 @@ export function previewWeek(s: GameState): WeekPreview {
   const away = q && s.quest.plan.squad.length === q.size ? s.quest.plan.squad : [];
   projected.quest.run = null;
   const ev: GameEvent[] = [];
-  homeComing(projected, ev);
+  homeComing(projected, [], ev);
   liftDims(projected, away);
   runHomeWork(projected, away, ev);
   recountPrestige(projected, ev);
-  consumeNeeds(projected, ev);
+  const fed = noFed();
+  consumeNeeds(projected, ev, fed);
   const wages = payWages(projected, ev);
   return {
-    wages, gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
+    fed, wages, gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
     prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, details: projected.base.prestige.sourceDetails ?? {}, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
     goods: Object.entries(projected.base.flows).filter(([, f]) => f.made > 1e-9 || f.used > 1e-9).sort(([a], [b]) => a.localeCompare(b)).map(([good, f]) => ({
       good, before: s.stock[good] ?? 0, made: f.made, used: f.used, net: f.made - f.used, after: projected.stock[good] ?? 0,
@@ -70,15 +83,15 @@ export function prestigeBreakdown(s: GameState) {
 }
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
-const BASE_SCREENS: ScreenName[] = ['jobs', 'dorm', 'cells', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
+const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'forge', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'needs', 'stock', 'market', 'research'];
 const LABEL: Partial<Record<ScreenName, string>> = {
-  jobs: 'Job board', dorm: 'Dormitory', cells: 'Captive Quarters', roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
+  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge (Smithy)', dorm: 'Dormitory', cells: 'Captive Quarters', pens: "Pens (Captives' Yard)", roster: 'Roster', unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
 };
 
 /** The phase's main screen, where `back` returns. */
 export const mainScreen = (s: GameState): ScreenName => s.screen.from ?? (s.phase === 'plan' ? 'base' : s.phase);
 
-/** Navigation choices for the current screen (ids: end, next, back, the screen names, b<n> buildings, m<n> mercs, c<n> captives). */
+/** Navigation choices for the current screen (ids: end, next, back, the screen names (a building card: research too), b<n> buildings, m<n> mercs, th<n> thralls, cpo<captive id number> a captive's card on the pens). */
 export function weekChoices(s: GameState): Choice[] {
   const out: Choice[] = [], sc = s.screen.name;
   if (s.phase === 'plan') {
@@ -86,12 +99,21 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });
-      for (const name of BASE_SCREENS) if (name !== 'cells' || s.base.buildings['Captive Quarters']) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Captive Quarters']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office']) && (name !== 'forge' || s.base.buildings.Smithy) && (name !== 'pens' || pensOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
-    if (sc === 'roster') s.roster.captives.forEach((m, i) => out.push({ id: `c${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
+    if (sc === 'roster') s.roster.thralls.forEach((m, i) => out.push({ id: `th${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
+    // D-0428 (ui-ai.md Pens): each captive's card opens from the pens (its id number: the list shrinks as captives leave)
+    if (sc === 'pens' && pensOpen(s)) (s.roster.pens ?? []).forEach(c => out.push({ id: `cpo${idNum(c.id)}`, label: `Open ${c.name}'s card`, group: 'open', cmd: { t: 'open', screen: 'merc', id: c.id } }));
+    // D-0428 (ui-ai.md Pens): the pens also open from the Captives' Yard's card and from a captive's card (its way back)
+    if (pensOpen(s) && ((sc === 'building' && s.screen.id === "Captives' Yard") || (sc === 'merc' && (s.roster.pens ?? []).some(c => c.id === s.screen.id)))) out.push({ id: 'pens', label: LABEL.pens!, group: 'open', cmd: { t: 'open', screen: 'pens' } });
+    // D-0453 item 1: a building's card links to Research, where its upgrades and boosts are bought
+    if (sc === 'building' && s.base.buildings[s.screen.id ?? '']) out.push({ id: 'research', label: `Research (buy ${s.screen.id}'s upgrades and boosts)`, group: 'open', cmd: { t: 'open', screen: 'research' } });
     if (sc === 'board') out.push({ id: 'roster', label: 'Roster', group: 'open', cmd: { t: 'open', screen: 'roster' } });
+    if (sc === 'board') out.push({ id: 'weekplan', label: 'Week plan: who does what this week', group: 'open', cmd: { t: 'open', screen: 'weekplan' } });
+    // the Week plan's fix links: one open choice per warning that says where it is fixed (D-0405 slice B)
+    if (sc === 'weekplan') weekPlan(s).warnings.forEach((w, i) => { if (w.fix) out.push({ id: `wf${i + 1}`, label: `${w.fix.label}: ${w.text}`, group: 'fix', cmd: { t: 'open', screen: w.fix.screen, ...(w.fix.id ? { id: w.fix.id } : {}) } }); });
     if (sc !== 'base' && sc !== 'board') out.push({ id: 'back', label: `Back to the ${mainScreen(s) === 'board' ? 'quest board' : 'base'}`, cmd: { t: 'back' } });
   }
   if (s.phase === 'reward' && sc === 'reward') out.push({ id: 'next', label: 'On to the base report', cmd: { t: 'continue' } });
@@ -147,16 +169,21 @@ export function settle(s: GameState, ev: GameEvent[]): void {
  * step 1 banks the ended run. Writes s.report and one s.history line; the week advances on leaving the report (startNextWeek).
  */
 export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void {
-  const gold0 = s.gold, morale0 = new Map([...s.roster.mercs, ...s.roster.captives].map(m => [m.id, m.morale]));
+  const gold0 = s.gold, morale0 = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.morale]));
   if (away.length && s.quest.run?.result) bankRun(s, ev); // 1. the quest's rewards banked (D-0305)
-  homeComing(s, ev);                              // 2. HP full, injuries stay (D-0305)
-  liftDims(s, away);                              // 3a. a restaffed shortfall lifts its dims (prestige.md Open details)
-  const work: WorkLine[] = runHomeWork(s, away, ev); // 3. home work (D-0302, D-0320)
+  const homeLines = homeComing(s, away, ev);      // 2. HP full, injuries stay (D-0305); no medicine in stock: no HP heals (D-0451)
+  const gone = [...away, ...loanedOut(s).filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
+  liftDims(s, gone);                              // 3a. a restaffed shortfall lifts its dims (prestige.md Open details)
+  const work: WorkLine[] = runHomeWork(s, away, ev); // 3. home work (D-0302, D-0320; runHomeWork adds the loans itself)
   recountPrestige(s, ev);                         // 3b. Prestige held from what ran (prestige.md Open details)
-  const used = consumeNeeds(s, ev);               // 4. need and dread baskets (D-0300, D-0302)
+  const fed = noFed();
+  const used = consumeNeeds(s, ev, fed);          // 4. need and dread baskets; the five basic rations always (D-0300, D-0302, D-0451)
+  const hungerLines = hungerWeek(s, fed, ev);     // 4b. D-0426, D-0449: Food- and Drink-short streaks; a merc short P.food.leaveAt weeks in a row leaves
   setMorale(s, ev);                               // 5. Morale and Terror from consumption (D-0291, D-0300)
   const wages = payWages(s, ev);                  // 6. wages, even into debt (D-0298)
   weeklyXp(s, work, away.length > 0, ev);         // 7. XP from quest and work (D-0291, D-0298)
+  const pitLines = trainCaptives(s, ev);          // 7a. D-0428: captives' Training Pit lessons (skill XP only, from this week's Pit output)
+  const contractLines = resolveContracts(s, ev);  // 7b. Merc loans pay their fee and skill XP (D-0405); the Supply and Relic deals made this week are listed
 
   const made: Record<string, number> = {};
   for (const w of work) for (const [g, n] of Object.entries(w.made)) made[g] = (made[g] ?? 0) + n;
@@ -165,21 +192,24 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     week: s.week,
     quest: run ? { quest: run.quest.id, title: run.quest.title, outcome: run.result ?? '' } : null,
     bubbles: [], work, made, used,
-    morale: [...s.roster.mercs, ...s.roster.captives].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
+    morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
     wages, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
+    events: eventTitles(s),                         // D-0406: this week's events, named on the report
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...homeLines, ...hungerLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   s.report = report;
   reportRequest(s);                               // D-0320: the report's speech bubbles, one AI call (none with the AI off)
   s.history.push(weekLog(s, report));
 }
 
-/** Step 8, on leaving the Base report: the week advances; next week's board (War Room target as set), the Inn's Strangers, the Market's restock (D-0303, D-0305, D-0320). */
+/** Step 8, on leaving the Base report: the week advances; the week's events are dealt (D-0406); next week's board (War Room target as set), the Inn's Strangers, the Market's restock (D-0303, D-0305, D-0320). */
 export function startNextWeek(s: GameState, ev: GameEvent[]): void {
   s.week++;
   s.tally = {};
   newWeekRoster(s);
+  drawEvents(s, ev);                              // D-0406: this week's events, before the board, Inn and Market are made
   nextWeekQuest(s, ev);
+  dealBoard(s, ev);                               // D-0405: the Contracts Office's offers, from the Broker's last week of work
   s.phase = 'plan';
   s.screen = { name: 'board' };
   ev.push({ t: 'week', week: s.week, text: `Week ${s.week} begins.` });
@@ -194,55 +224,155 @@ export function startNextWeek(s: GameState, ev: GameEvent[]): void {
 function endChoice(s: GameState): Choice {
   const expected = previewWeek(s);
   const p = libraryOpen(s) ? expected.prestige : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = needsShort(s);
+  const lessons = lessonNote(s);
+  const hunger = hungerPreview(s, expected), cal = calendarView(s), medicine = medicineNote(s);
   const notes = [
+    ...hunger.filter(h => h.leaving).map(h => `LEAVING: ${h.name} goes if ${h.need} is short this week (${h.streak} short weeks in a row${h.shortNow ? '; this week looks short' : `; this week looks ${h.need === 'Food' ? 'fed' : 'watered'}`})`),
+    ...(['Food', 'Drink'] as const).flatMap(n => (hunger.some(h => h.need === n && !h.leaving) ? [`${n === 'Food' ? 'Hungry' : 'Thirsty'}: ${hunger.filter(h => h.need === n && !h.leaving).map(h => h.name).join(', ')}`] : [])),
+    ...(medicine ? [medicine] : []),
+    ...(cal.forecast ? [cal.forecast] : []),
     ...(idle ? [`${idle} with no Job`] : []),
+    ...(lessons ? [lessons] : []),
     ...(unserved.length ? [`NOT SERVED: ${unserved.map(u => `${u.need} (${u.building}: nobody home)`).join(', ')}`] : []),
     ...(short.length ? [`SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}${x.recipes ? ` (after recipes take ${x.recipes})` : ''}`).join(', ')} (unless this week's work makes it)`] : []),
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];
-  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected } };
+  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, medicine, forecast: cal.forecast } };
+}
+
+export interface HungerLine { unit: string; name: string; need: LeaveNeed; streak: number; leaving: boolean; shortNow: boolean; text: string }
+/**
+ * D-0426, D-0449: the hungry and thirsty mercs before End week (End week's label and preview, the Week plan): one line per merc
+ * and short need, its streak, whether one more short week makes it leave, and whether this week's projection (previewWeek's
+ * consumption; quest drops unknown) is short of that need.
+ */
+export function hungerPreview(s: GameState, expected: WeekPreview = previewWeek(s)): HungerLine[] {
+  return s.roster.mercs.flatMap(m => hungerStatus(m).map(h => ({
+    unit: m.id, name: m.name, need: h.need, streak: h.streak, leaving: h.leaving,
+    shortNow: (expected.fed[h.need][m.id] ?? 0) + 1e-9 < P.food.fedShare, text: h.text,
+  })));
+}
+
+/**
+ * D-0451: the Medicine shortage before End week (End week's label, the Week plan): every Medicine good is out of stock now, so
+ * the squad coming home and the wounded do not heal this week. null while any Medicine good is in stock.
+ */
+export function medicineNote(s: GameState): string | null {
+  if (!medicineOut(s)) return null;
+  const hurt = s.roster.mercs.filter(m => m.wound).map(m => `${m.name} HP ${m.hp}/${maxHp(m)}`);
+  return `No medicine: the wounded stay wounded (every Medicine good is out of stock: ${MEDICINE_GOODS.slice(0, 3).join(', ')} or another; the squad will not heal on coming home unless the quest brings some${hurt.length ? `; wounded now: ${hurt.join(', ')}` : ''})`;
+}
+
+/**
+ * D-0449..D-0451: a need's ration notes for the Needs screen, the same words in both UIs: a basic need whose building is not built
+ * or not serving this week (dark, or no worker home) draws its ration with no Morale; Entertainment has no ration; Food and Drink
+ * short weeks make a merc leave; the Medicine shortage. Empty for a need with nothing to say.
+ */
+export function needNotes(s: GameState, need: string): string[] {
+  const bname = NEED_BUILDING[need as keyof typeof NEED_BUILDING], b = s.base.buildings[bname], away = new Set(awayIds(s));
+  const serves = !!b && b.eff > 0 && (needFree(s, need) || !b.jobs.length || b.jobs.some(j => j.workers.some(w => !away.has(w)))); // D-0406: met free serves with nobody home
+  const out: string[] = [], g = RATION_GOOD[need];
+  if (g && !serves) {
+    const have = s.stock[g] ?? 0;
+    out.push(`RATION ONLY: each merc draws ${P.morale.basketQ} ${g} a week (stock ${Math.round(have * 10) / 10}${have > 1e-9 ? '' : ': OUT, nothing drawn'}), no Morale until the ${bname} is built and staffed`);
+  } else if (need === 'Entertainment' && !serves) out.push('no ration (Entertainment only through the Common Room; may be fully off)');
+  if (need === 'Food' || need === 'Drink') out.push(`${P.food.leaveAt} short weeks in a row and a merc leaves`);
+  else if (need === 'Medicine' && medicineOut(s)) out.push('NO MEDICINE: the wounded stay wounded (D-0451)');
+  return out;
+}
+
+export interface RationView { need: string; goods: string[]; stock: number; change: number; weeks: number | null; low: boolean; out: boolean; note: string | null }
+/**
+ * D-0451, D-0452: the five basic rations, the text UI's and the GUI's resource view: each basic need's consumed tab goods
+ * (base's rationItems: its ration good before the building, the served goods after), their stock now, the expected change this
+ * week (previewWeek: made less used; quest rewards unknown; `expected` null: none) and, while falling, about how many weeks the stock lasts.
+ * The stock, change, weeks and `low` are the drawn goods' alone (the herbs clock, D-0452 item 2). `out`: the need is out (its
+ * goods' stock is 0; Medicine: medicineOut, every Medicine good out, so the wounded stay wounded, D-0451). `note`: Medicine's
+ * drawn goods are out while another Medicine good in stock still heals (the goods named), else null.
+ */
+export function rationView(s: GameState, expected: WeekPreview | null = previewWeek(s)): RationView[] {
+  const net = new Map((expected?.goods ?? []).map(g => [g.good, g.net])); // null: the stock alone (outside planning)
+  return BASIC_NEEDS.map(need => {
+    const goods = [...new Set(rationItems(s, need).flatMap(i => i.goods))].filter(isConsumed);
+    const stock = goods.reduce((a, g) => a + (s.stock[g] ?? 0), 0), change = goods.reduce((a, g) => a + (net.get(g) ?? 0), 0);
+    const weeks = lastsWeeks(stock, change), out = need === 'Medicine' ? medicineOut(s) : stock <= 1e-9;
+    const heals = need === 'Medicine' && !out && stock <= 1e-9 ? MEDICINE_GOODS.filter(g => (s.stock[g] ?? 0) > 1e-9) : [];
+    return { need, goods, stock, change, weeks, low: isLow(stock, weeks), out, note: heals.length ? `${goods.join('/') || 'ration'} out; ${heals.join(', ')} in stock still heal the wounded` : null };
+  });
+}
+/** Whole weeks a stock lasts at a falling weekly change (null: not falling). */
+const lastsWeeks = (stock: number, change: number): number | null => (change < -1e-9 ? Math.floor(stock / -change + 1e-9) : null);
+/** D-0451, D-0452: out, or emptied within P.food.lowWeeks at this week's change (the GUI's red, the text UI's LOW). */
+const isLow = (stock: number, weeks: number | null): boolean => stock <= 1e-9 || (weeks != null && weeks <= P.food.lowWeeks);
+
+export interface GoodLine { good: string; tier: number; stock: number; made: number; used: number; net: number; after: number; weeks: number | null; low: boolean; madeAt: string }
+export interface StockGroupView { name: string; total: number; change: number; weeks: number | null; low: boolean; goods: GoodLine[] }
+/**
+ * D-0348, D-0451, D-0452: the stock as both UIs show it: every good in stock or in this week's forecast (previewWeek: made, used, net,
+ * after; quest rewards unknown; `expected` null: the stock alone), lowest tier first, where it is made and how many weeks it lasts,
+ * and the top bar's groups (stockSummary's) with their totals and expected change. The GUI's resource panel, the Stock screens and
+ * the text UI's header read it; `rationView` is its five-ration part.
+ */
+export function stockView(s: GameState, expected: WeekPreview | null = previewWeek(s)): { goods: GoodLine[]; groups: StockGroupView[] } {
+  const f = new Map((expected?.goods ?? []).map(g => [g.good, g]));
+  const goods = [...new Set([...Object.keys(s.stock), ...f.keys()])].filter(g => (s.stock[g] ?? 0) > 0.05 || f.has(g))
+    .sort((a, b) => (GOODS[a]?.tier ?? 9) - (GOODS[b]?.tier ?? 9) || a.localeCompare(b))
+    .map((good): GoodLine => {
+      const x = f.get(good), stock = s.stock[good] ?? 0, net = x?.net ?? 0, weeks = lastsWeeks(stock, net);
+      return { good, tier: GOODS[good]?.tier ?? 0, stock, made: x?.made ?? 0, used: x?.used ?? 0, net, after: x?.after ?? stock, weeks, low: (x?.used ?? 0) > 0 && isLow(stock, weeks), madeAt: madeAt(good) };
+    });
+  const groups = stockSummary(s).map((g): StockGroupView => {
+    const change = g.goods.reduce((a, x) => a + (f.get(x.name)?.net ?? 0), 0), weeks = lastsWeeks(g.total, change);
+    return { name: g.name, total: g.total, change, weeks, low: weeks != null && weeks <= P.food.lowWeeks, goods: goods.filter(x => stockGroupOf(x.good) === g.name) };
+  });
+  return { goods, groups };
 }
 
 /**
  * D-0320's top bar, the same in both UIs: Week, Gold, Prestige (null until the Library opens it), Morale (the mercs' mean),
- * Terror (the captives' mean; null with no captive), Level cap (the lowest level the mercs' Morale supports).
+ * Terror (the thralls' mean; null with no thrall), Level cap (the lowest level the mercs' Morale supports); D-0426: the calendar
+ * (season, week of the year, the halt now or forecast within P.calendar.forecastWeeks).
  */
-export function topBar(s: GameState): { week: number; gold: number; prestige: { held: number; inUse: number } | null; morale: number; terror: number | null; levelCap: number } {
-  const ms = s.roster.mercs, cs = s.roster.captives, mean = (xs: number[]): number => Math.round(xs.reduce((a, b) => a + b, 0) / xs.length * 10) / 10;
+export function topBar(s: GameState): { week: number; gold: number; prestige: { held: number; inUse: number } | null; goal: ReturnType<typeof nextRung>; morale: number; terror: number | null; levelCap: number; calendar: CalendarView } {
+  const ms = s.roster.mercs, cs = s.roster.thralls, mean = (xs: number[]): number => Math.round(xs.reduce((a, b) => a + b, 0) / xs.length * 10) / 10;
   return {
     week: s.week, gold: s.gold, prestige: libraryOpen(s) ? { held: s.base.prestige.held, inUse: prestigeInUse(s) } : null,
+    goal: nextRung(s), // D-0367: the visible Prestige goal, from week one; D-0426 item 4: what it pays, and the next big prize (`next`) when it is a small rung
     morale: ms.length ? mean(ms.map(m => m.morale)) : 0, terror: cs.length ? mean(cs.map(m => m.morale)) : null,
     levelCap: ms.length ? Math.min(...ms.map(m => m.moraleLevel)) : 0,
+    calendar: calendarView(s), // D-0426: season, week of the year and the winter forecast
   };
 }
 
 /** Units with no Job and not away: flagged before End week (loop.md Open details). */
 export function idleUnits(s: GameState): string[] {
   const working = new Set(Object.values(s.base.buildings).flatMap(b => b.jobs.flatMap(j => j.workers)));
-  const away = new Set(s.quest.plan.squad);
-  return [...s.roster.mercs, ...s.roster.captives].filter(m => !working.has(m.id) && !away.has(m.id)).map(m => m.id);
+  const away = new Set(awayIds(s)); // the squad and the mercs on loan (D-0405)
+  return [...s.roster.mercs, ...s.roster.thralls].filter(m => !working.has(m.id) && !away.has(m.id)).map(m => m.id);
 }
 
 /** One history line: the bench's progress metrics (D-0321). */
 export function weekLog(s: GameState, r: WeekReport): WeekLog {
-  const ms = s.roster.mercs, all = [...ms, ...s.roster.captives];
+  const ms = s.roster.mercs, all = [...ms, ...s.roster.thralls];
   const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
   const run = r.quest ? s.quest.run : null;
   return {
     week: s.week, gold: s.gold, prestigeHeld: s.base.prestige.held, prestigeInUse: prestigeInUse(s),
     research: s.base.research.length, buildings: Object.keys(s.base.buildings).length,
     upgrades: Object.values(s.base.buildings).reduce((a, b) => a + Object.values(b.nodes).reduce((x, y) => x + y, 0), 0),
-    mercs: ms.length, captives: s.roster.captives.length,
+    mercs: ms.length, thralls: s.roster.thralls.length, pens: s.roster.pens?.length ?? 0, // D-0428
     levelSum: ms.reduce((a, m) => a + m.level, 0), levelMax: ms.reduce((a, m) => Math.max(a, m.level), 0),
     skillSum: all.reduce((a, m) => a + Object.values(m.skills).reduce((x, k) => x + (k?.level ?? 0), 0), 0),
-    xpBlocked: ms.filter(m => m.xp >= xpToNext(m) && !canLevelUp(m)).length,
+    xpBlocked: ms.filter(m => xpBar(m).blocked).length,
     moraleAvg: avg(ms.map(m => m.morale)), moraleLevelAvg: avg(ms.map(m => m.moraleLevel)), moraleMax: ms.length ? Math.max(...ms.map(m => m.morale)) : 0,
-    moraleUp: r.morale.filter(m => m.after > m.before + 1e-9).length, starAvg: avg(ms.map(m => m.star)),
-    gearSum: ms.reduce((a, m) => a + (m.gear.locker.find(g => g.id === m.gear.worn)?.mods.reduce((x, y) => Math.max(x, y.star), 0) ?? 0), 0),
+    moraleUp: r.morale.filter(m => m.after > m.before + 1e-9).length, starAvg: avg(ms.map(unitStar)), // D-0464 item 2: the readout (best skill star)
+    materials: s.roster.materials.length, // D-0427
     relicsPlaced: s.roster.relics.filter(x => x.slot).length,
     goodsMade: Object.values(r.made).reduce((a, b) => a + b, 0), goodsUsed: Object.values(r.used).reduce((a, b) => a + b, 0),
     stockUnits: Object.values(s.stock).reduce((a, b) => a + b, 0), wages: r.wages,
     quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '' } : null,
     tally: { ...s.tally },
+    events: (s.events?.active ?? []).map(a => a.id), hard: isHardWeek(s),
+    ...(s.contracts && s.contracts.taken.gold + s.contracts.taken.supply + s.contracts.taken.loan + s.contracts.taken.relic + (s.contracts.taken.captive ?? 0) > 0 ? { contracts: { ...s.contracts.taken } } : {}),
   };
 }

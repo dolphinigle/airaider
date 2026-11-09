@@ -7,23 +7,24 @@
 // with the AI on or off; only the AI's own picks change play, by design (v4's contract, D-0322).
 //
 // Picks land only while the artifact is unused (ui-ai.md Open details "a late reply lands its text fields but never its picks"):
-// a quest still on the plan's board, a Stranger still met, a starter before the first End week, a relic not yet placed.
+// a quest still on the plan's board, a Stranger still met, a starter before the first End week. A Material's and a forged relic's
+// calls only word them (D-0427: the forge's picks are the player's).
 // Every request expires when its week ends, and is dropped earlier when its artifact is gone (pruneAi).
 
 import { P } from '../params';
 import { ensureDialogue, shortUtterance } from '../quest/dialogue';
 import { seedRng } from '../rng';
 import {
-  ABILITIES, BODY_AXES, BUILDINGS, COMMON_SKILLS, ELEMENTS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, RACE_STYLES, RELIC_SKILLS, STYLES,
-  type BattleMod, type BattleSkill, type DamageType, type QualityGroup, type Race, type SkillName,
+  ABILITIES, ALL_SKILLS, BODY_AXES, BUILDINGS, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES,
+  type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, BattleSkillState, BuildingState, WeakAbilityState, Command, GameEvent, GameState, Gear, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
+  AbilityMod, AiRequest, BattleSkillState, BuildingState, WeakAbilityState, Command, GameEvent, GameState, Lean, Material, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
 } from '../types';
 import { allUnits, hash, hashPick, voiceExamples } from '../util';
-import { canLevelUp, handStars, rebaseWeak, rollBattleSkill } from '../roster';
+import { canLevelUp, handStars, rebaseWeak, rollBattleSkill, skillLeans, typeLeans } from '../roster';
 import { ATOMS, BOSS_WORDS, GOALS, INITIALS, STUFF, hashDeal } from './atoms';
-import { questPlace, ticketPrefix } from './index';
+import { materialLead, materialName, questPlace, ticketPrefix } from './index';
 
 type Req<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
 
@@ -38,7 +39,7 @@ export const aiRequests = (s: GameState): AiRequest[] => s.ai.requests;
 
 // ------------------------------------------------------------ words for the model (no numbers, no engine symbols)
 
-/** a ticket line's own words: "Stranger ★★ (recruit): a scarred deserter" → "a scarred deserter" */
+/** a ticket line's own words: "Stranger (recruit) ★★: a drifter" → "a drifter" */
 const foundWords = (text: string): string => {
   const i = text.indexOf(': ');
   return (i >= 0 ? text.slice(i + 2) : text).replace(/[★½\d]/g, '').replace(/\s+/g, ' ').trim();
@@ -80,17 +81,6 @@ export function styleDeal(key: string, race: Race, own: string): string[] {
   const kin = RACE_STYLES[race].filter(x => x !== own), out = kin.length ? [hashPick(`${key}:kin`, kin)] : [];
   return [...out, ...hashDeal(`${key}:style`, STYLES.filter(x => x !== own && !out.includes(x)), P.ai.styleDeal - 1 - out.length)];
 }
-const QUALITY_POOL: Record<QualityGroup, readonly string[]> = { Skill: RELIC_SKILLS, Element: ELEMENTS, Style: STYLES };
-/** D-0299, D-0304: a relic's subtype deal and each non-wild quality's value deal, the engine's pick first (quality 0 is the wild one). */
-export function relicDeal(s: GameState, id: string, subtype: string | null, subs: readonly string[], qualities: Relic['qualities']): NonNullable<Relic['deal']> {
-  const n = P.ai.relicDeal;
-  const subtypes = subs.length ? [subtype, ...hashDeal<string | null>(`${s.seed}:${id}:sub`, [...subs, null].filter(x => x !== subtype), n - 1)] : [];
-  return {
-    subtypes,
-    qualities: qualities.map((q, i) => (i === 0 ? [] : [q.value, ...hashDeal(`${s.seed}:${id}:q${i}`, QUALITY_POOL[q.group].filter(v => v !== q.value), n - 1)])),
-  };
-}
-
 // ------------------------------------------------------------ requests (the hook points call these where the artifact is made)
 
 /** D-0310: each new board quest (quest/board.ts makeBoard). */
@@ -103,7 +93,7 @@ export function questRequest(s: GameState, q: Quest): void {
     family: q.family, difficulty: q.difficulty, place: d.place, atoms: d.atoms,
     mods: { deal: d.mods, n: q.mods.length }, checks: { deal: d.skills, n: Math.min(checks, d.skills.length) },
     pairs: q.family === 'Unknown' ? d.pairs.map(pairWords) : null, foes: q.foeNames.length,
-    drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star) })),
+    drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star), leans: leanWords(t.leans), is: isWords(t.leans) })),
     goal: hashPick(`${s.seed}:${q.id}:goal`, GOALS), bossWord: hashPick(`${s.seed}:${q.id}:boss`, BOSS_WORDS),
     fallback: {
       title: q.title, hook: q.hook, mods: q.mods, checks: q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])).slice(0, d.skills.length), foes: q.foeNames,
@@ -111,6 +101,14 @@ export function questRequest(s: GameState, q: Quest): void {
     },
   });
 }
+/** D-0466, D-0467: a ticket's Guaranteed leans in words for the model (no stars: it never sees a number): "Doctor", "wolfkin", "Tool", "fire". */
+const leanWords = (ls: readonly Lean[] | undefined): string[] =>
+  (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group !== 'Trait').map(l => (l.group === 'Skill' ? l.name : qualityWords({ group: l.group, value: l.name })));
+/** X2 (the zero-context prompt check: a race read as a skill): the Guaranteed Trait leans apart, what the find is ("wolfkin", "woman", "tool"). */
+const isWords = (ls: readonly Lean[] | undefined): string[] =>
+  (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group === 'Trait').map(l => l.name.toLowerCase());
+/** a found quality that came from one of the Material's leans that applied (D-0466) */
+const leanQuality = (g: Material, q: { group: string; value: string }): boolean => (g.leans ?? []).some(l => l.hit && l.star != null && l.group === q.group && l.name === q.value);
 /** a quest's Unknown drops in node order (the card's drop lines) */
 const questTickets = (q: Quest): Ticket[] => q.nodes.flatMap(n => (n.drop?.kind === 'ticket' ? [n.drop.ticket] : []));
 
@@ -134,10 +132,13 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
   if (!d) return;
   const key = `${s.seed}:${m.id}`;
   put(s, {
-    id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, captive: m.captive, fixed,
+    id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, fixed,
     race: traitOf(m, 'race'), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
     traits: m.traits.filter(t => ['body', 'mark', 'personality', 'mood'].includes(t.kind)).map(t => t.name),
-    found: m.ticket ? foundWords(m.ticket) : '', wild: d.wild,
+    found: m.ticket ? foundWords(m.ticket) : '',
+    // D-0466: the leans that applied are given facts (never in a deal); the AI writes flavor around them
+    known: [...ALL_SKILLS.filter(k => !isBattleSkill(k) && m.skills[k] && (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)), ...(d.wild ? [d.wild] : [])],
+    fights: m.battle.map(b => b.skill).filter(k => (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)),
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
     styles: d.styles, initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS),
@@ -179,37 +180,32 @@ export function weakRequest(s: GameState, m: Merc, w: WeakAbilityState): void {
   });
 }
 
-/** D-0299: an identified relic (roster's reveal). */
-export function relicRequest(s: GameState, x: Relic): void {
-  const d = x.deal;
-  if (!d) return;
+/** a quality in words for the model: "holy power", "the Tribal look", "toughness", "help with Mining" (no stars: the model never sees a number) */
+const ATTR_WORD: Record<string, string> = { STR: 'strength', DEX: 'deftness', INT: 'wits', CHA: 'charm', CON: 'toughness' };
+const qualityWords = (q: { group: string; value: string }): string =>
+  q.group === 'Style' ? `the ${q.value} look` : q.group === 'Element' ? `${q.value.toLowerCase()} power` : q.group === 'Attribute' ? ATTR_WORD[q.value] ?? q.value : `help with ${q.value}`;
+
+/**
+ * D-0427 (mercs.md: a Material is identified with the merc picker, D-0299, D-0304): an identified Material (roster's reveal).
+ * Its first found quality is the wild one (fully random); every other found quality's value is dealt (hashed from the seed and
+ * id, the engine's pick first, P.ai.materialDeal), and the model picks from the deal, names it and writes its flavor line.
+ */
+export function materialRequest(s: GameState, g: Material): void {
+  // D-0466: a found-quality lean that applied is a given fact (never dealt); the first other one is the wild, the rest are dealt
+  const given = g.qualities.filter(q => leanQuality(g, q)), [wild, ...rest] = g.qualities.filter(q => !leanQuality(g, q));
+  const picks = rest.map(q => ({ group: q.group, deal: [q.value, ...hashDeal(`${s.seed}:${g.id}:${q.group}`, QUALITY_VALUES[q.group].filter(v => v !== q.value), P.ai.materialDeal - 1)] }));
   put(s, {
-    id: `relic:${x.id}`, kind: 'relic', ref: x.id, week: s.week, type: x.type, found: foundWords(x.text),
-    subtypes: d.subtypes.map(v => v ?? 'none'),
-    qualities: x.qualities.flatMap((q, i) => (i === 0 ? [] : [{ group: q.group, deal: d.qualities[i] ?? [q.value] }])),
-    fixed: x.qualities[0] ? [x.qualities[0].value] : [],
-    fallback: { name: x.name, subtype: x.subtype ?? 'none', qualities: x.qualities.map(q => q.value) },
+    id: `material:${g.id}`, kind: 'material', ref: g.id, week: s.week, found: foundWords(g.text), qualities: [...given, ...(wild ? [wild] : [])].map(qualityWords), picks,
+    leans: skillLeans(g).map(l => l.name), types: typeLeans(g).map(l => l.name.toLowerCase()), stuff: hashPick(`${s.seed}:${g.id}:stuff`, STUFF),
+    fallback: { name: g.name, line: g.text, ...Object.fromEntries(rest.map(q => [q.group.toLowerCase(), q.value])) },
   });
 }
 
-/** D-0304: an identified material (roster's reveal). */
-export function materialRequest(s: GameState, g: Gear): void {
+/** D-0427: a forged relic (roster's forge): its name and flavor line; every pick is already made. */
+export function forgeRequest(s: GameState, x: Relic, material: string): void {
   put(s, {
-    id: `material:${g.id}`, kind: 'material', ref: g.id, week: s.week, found: foundWords(g.flavor), mods: g.mods.map(x => x.skill),
-    stuff: hashPick(`${s.seed}:${g.id}:stuff`, STUFF), fallback: { name: g.name, line: g.flavor },
-  });
-}
-
-/** D-0304 (v4's kit call): a forged kit (roster's forge); `note` is the forge's outcome line, turned into words here. */
-export function forgeRequest(s: GameState, m: Merc, g: Gear, note: string): void {
-  const skill = note.match(/^\+1 mod: (.+)$/)?.[1] ?? note.match(/^(.+) [+−]½★$/)?.[1];
-  const outcome = note.startsWith('+1 mod') ? `The forge woke a new knack in it: ${skill}` : note.includes('+½') ? `The forge sharpened its ${skill}`
-    : note.includes('−½') ? `The forge dulled its ${skill}` : 'It came out of the forge as it went in';
-  const b = m.battle[0];
-  put(s, {
-    id: `forge:${g.id}`, kind: 'forge', ref: g.id, week: s.week, material: g.name, mods: g.mods.map(x => x.skill), outcome,
-    who: `${traitOf(m, 'race')} ${traitOf(m, 'gender')}, once a ${traitOf(m, 'background').toLowerCase()}`,
-    weapon: b ? (b.skin ?? b.skill) : 'Unarmed', fallback: { name: g.name, line: g.flavor },
+    id: `forge:${x.id}`, kind: 'forge', ref: x.id, week: s.week, material, type: x.type.toLowerCase(), qualities: x.qualities.map(qualityWords),
+    traits: x.traits.map(t => t.toLowerCase()), fallback: { name: x.name, line: x.text },
   });
 }
 
@@ -340,9 +336,9 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       if (req.work.n) f('work', pickN(out.work, req.work.deal, req.work.n));
       if (req.battle.n) f('battle', pickN(out.battle, req.battle.deal, req.battle.n));
       f('room', pickOne(out.room, req.styles));
-      if (req.battle.deal.length) {
+      if (req.battle.deal.length || req.fights?.length) {
         const xs = Array.isArray(out.skins) ? out.skins : [], skins: Record<string, string> = {};
-        xs.forEach((x, i) => { const o = obj(x), k = pickOne(o.skill, req.battle.deal), v = nameOf(o.skin, 24); if (k && v) skins[k] = v; else bad.push(`skins.${i + 1}`); });
+        xs.forEach((x, i) => { const o = obj(x), k = pickOne(o.skill, [...(req.fights ?? []), ...req.battle.deal]), v = nameOf(o.skin, 24); if (k && v) skins[k] = v; else bad.push(`skins.${i + 1}`); });
         ok.skins = skins;
       }
       f('background', nameOf(out.background, 24));
@@ -366,13 +362,11 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       f('name', nameOf(out.name, 28, 3));
       break;
     }
-    case 'relic': {
-      if (req.subtypes.length) f('subtype', pickOne(out.subtype, req.subtypes));
-      for (const q of req.qualities) f(q.group.toLowerCase(), pickOne(out[q.group.toLowerCase()], q.deal));
-      f('name', nameOf(out.name, 32, 3));
+    case 'material': case 'forge': {
+      if (req.kind === 'material') for (const q of req.picks ?? []) f(q.group.toLowerCase(), pickOne(out[q.group.toLowerCase()], q.deal));
+      f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, 150, { min: 8 }));
       break;
     }
-    case 'material': case 'forge': f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, 150, { min: 8 })); break;
     case 'report': req.speakers.forEach((_, i) => f(`n${i + 1}`, line(out[`n${i + 1}`], 100, { min: 4 }))); break;
     case 'theme': {
       f('title', nameOf(out.title, 28, 3));
@@ -389,14 +383,14 @@ export const auditAi = (req: AiRequest, out: Record<string, unknown>): string[] 
 
 // ------------------------------------------------------------ applying (never draws from s.rng)
 
-/** a unit anywhere: hired, kept or met */
-const anyUnit = (s: GameState, id: string): Merc | undefined => allUnits(s).find(u => u.id === id) ?? s.roster.met.find(u => u.id === id);
+/** a unit anywhere: hired, kept, in the pens (D-0428) or met */
+const anyUnit = (s: GameState, id: string): Merc | undefined => allUnits(s).find(u => u.id === id) ?? s.roster.pens?.find(u => u.id === id) ?? s.roster.met.find(u => u.id === id);
 /** picks still land: a Stranger met and not yet taken, or a starter before the first End week */
 const picksOpen = (s: GameState, m: Merc): boolean =>
   s.roster.met.some(x => x.id === m.id) || (m.ticket === null && s.history.length === 0 && s.phase === 'plan');
 /** a name no other unit wears */
 const freeName = (s: GameState, id: string, n: unknown): n is string =>
-  typeof n === 'string' && ![...allUnits(s), ...s.roster.met].some(u => u.id !== id && u.name.toLowerCase() === n.toLowerCase());
+  typeof n === 'string' && ![...allUnits(s), ...(s.roster.pens ?? []), ...s.roster.met].some(u => u.id !== id && u.name.toLowerCase() === n.toLowerCase());
 const say = (ev: GameEvent[], text: string): void => { ev.push({ t: 'info', text: `✍ ${text}` }); };
 /** a foe name as the fight screen shows it: each word capitalized */
 const titled = (n: string): string => n.replace(/(^|[\s-])(\p{Ll})/gu, (_, a: string, c: string) => a + c.toUpperCase());
@@ -414,8 +408,7 @@ export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>
     case 'run': return applyRun(s, req, ok, ev);
     case 'recruit': return applyRecruit(s, req, ok, ev);
     case 'abilities': return applyAbilities(s, req, ok, ev);
-    case 'relic': return applyRelic(s, req, ok, ev);
-    case 'material': case 'forge': return applyGear(s, req, ok, ev);
+    case 'material': case 'forge': return applyFind(s, req, ok, ev);
     case 'theme': return applyTheme(s, req, ok, ev);
     case 'report': return applyReport(s, req, ok);
   }
@@ -519,11 +512,12 @@ function repick(s: GameState, m: Merc, work: SkillName[], battle: BattleSkill[])
     if ((COMMON_SKILLS as readonly string[]).includes(k)) m.skills[k] = { star: 1, level: 1, xp: 0 }; else delete m.skills[k];
   }
   for (const k of d.picked.battle) delete m.skills[k];
-  const ws = [d.wild, ...work];
+  const ws = [...(d.wild ? [d.wild] : []), ...work]; // D-0466: a lean's skill is outside the picks and stays
   handStars(r, ws, d.workStars.slice(0, ws.length)).forEach((st, i) => { m.skills[ws[i]!] = { star: st, level: 1, xp: 0 }; });
   const bs = handStars(r, battle, d.battleStars);
   battle.forEach((b, i) => { m.skills[b] = { star: bs[i]!, level: 1, xp: 0 }; });
-  m.battle = battle.map((b, i) => m.battle.find(x => x.skill === b) ?? rollBattleSkill(r, b, bs[i]!));
+  const leanB = m.battle.filter(x => !d.picked.battle.includes(x.skill)); // D-0466, D-0472 item 3: a lean's battle skill stays, state and all
+  m.battle = [...leanB, ...battle.map((b, i) => m.battle.find(x => x.skill === b) ?? rollBattleSkill(r, b, bs[i]!))];
   d.picked = { work: [...work], battle: [...battle] };
   rebaseWeak(m); // D-0331: the weak abilities sit on the top non-battle skills the picks leave
 }
@@ -557,23 +551,25 @@ function applyWeak(s: GameState, req: Req<'abilities'>, ok: Record<string, unkno
   say(ev, `${m.name}'s ${w.base}: ${w.name} (${ABILITIES[w.ability]?.name ?? w.ability}, weak).`);
 }
 
-function applyRelic(s: GameState, req: Req<'relic'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
-  const x = s.roster.relics.find(r => r.id === req.ref);
-  if (!x) return;
-  if (!x.slot) { // picks: only while the relic sits in no slot
-    if (typeof ok.subtype === 'string') x.subtype = ok.subtype === 'none' ? null : ok.subtype;
-    x.qualities.forEach((q, i) => { const v = ok[q.group.toLowerCase()]; if (i > 0 && typeof v === 'string') q.value = v; });
-  }
-  if (typeof ok.name === 'string') x.name = ok.name;
-  say(ev, `The relic is ${x.name}: ${[x.subtype ?? x.type, ...x.qualities.map(q => q.value)].join(', ')}.`);
-}
-
-function applyGear(s: GameState, req: Req<'material'> | Req<'forge'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
-  const g = req.kind === 'material' ? s.roster.materials.find(x => x.id === req.ref) : allUnits(s).flatMap(u => u.gear.locker).find(x => x.id === req.ref);
+/**
+ * D-0427: a Material's or forged relic's name and line land whenever they come. A Material's picks (mercs.md, ui-ai.md: they
+ * land before it is forged) land while it is held: forging or selling it removes it, so a late reply finds nothing to change.
+ * A pick changes a found quality's value only (its group and star stay); a fallback name follows a changed lead value.
+ */
+function applyFind(s: GameState, req: Req<'material'> | Req<'forge'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
+  const g = req.kind === 'material' ? s.roster.materials.find(x => x.id === req.ref) : s.roster.relics.find(x => x.id === req.ref);
   if (!g) return;
+  if (req.kind === 'material') {
+    const m = g as Material, named = m.name === materialName(s, m.id, materialLead(m.qualities));
+    for (const p of req.picks ?? []) {
+      const q = m.qualities.find(x => x.group === p.group), v = ok[p.group.toLowerCase()];
+      if (q && typeof v === 'string') q.value = v;
+    }
+    if (named) m.name = materialName(s, m.id, materialLead(m.qualities));
+  }
   if (typeof ok.name === 'string') g.name = ok.name;
-  if (typeof ok.line === 'string') g.flavor = ok.line;
-  say(ev, `${req.kind === 'forge' ? 'Forged' : 'The material is'} ${g.name}: ${g.flavor}`);
+  if (typeof ok.line === 'string') g.text = ok.line;
+  say(ev, `${req.kind === 'forge' ? 'Forged' : 'The Material is'} ${g.name}: ${g.text}`);
 }
 
 function applyTheme(s: GameState, req: Req<'theme'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
@@ -608,9 +604,8 @@ function alive(s: GameState, r: AiRequest): boolean {
     case 'run': return s.quest.run?.quest.id === r.ref;
     case 'recruit': return !!anyUnit(s, r.ref);
     case 'abilities': { const u = anyUnit(s, r.ref); return r.weak ? !!u?.weak.some(w => w.base === r.skill) : !!u?.battle.some(b => b.skill === r.skill); }
-    case 'relic': return s.roster.relics.some(x => x.id === r.ref);
     case 'material': return s.roster.materials.some(x => x.id === r.ref);
-    case 'forge': return allUnits(s).some(u => u.gear.locker.some(g => g.id === r.ref));
+    case 'forge': return s.roster.relics.some(x => x.id === r.ref);
     case 'theme': return s.base.buildings[r.building]?.theme?.text === r.theme;
     case 'report': return s.report?.week === Number(r.ref);
   }

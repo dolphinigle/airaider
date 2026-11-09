@@ -4,11 +4,11 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { P, SHORTAGE_RULE, needServing, servedItems, needItems } from '../../engine/index';
+import { P, SHORTAGE_RULE, drainMult, needFree, needServing, servedItems, needItems, rationItems, accessLock, hasAccess, needNotes, awayIds } from '../../engine/index';
 import { findChoice, goodIcon, r1 } from '../look';
 import { Face } from '../ui';
 import { ScreenHead } from './common';
-import { Rest } from './kit';
+import { Rest } from './parts';
 import type { ScreenProps } from './props';
 
 const NEED_ICON: Record<string, string> = { Food: '🍲', Drink: '🍺', Hygiene: '🛁', Clothing: '🧥', Medicine: '💊', Entertainment: '🎻', Keep: '🥣', Discipline: '⛓️' };
@@ -16,23 +16,25 @@ const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0)
 
 /** The need's state this week, read from the state (the text UI's Needs screen says the same). */
 function needState(s: GameState, need: string): { text: string; ok: boolean } {
-  const name = NEED_BUILDING[need as keyof typeof NEED_BUILDING], b = s.base.buildings[name], away = new Set(s.quest.plan.squad);
+  const name = NEED_BUILDING[need as keyof typeof NEED_BUILDING], b = s.base.buildings[name], away = new Set(awayIds(s));
   if (!s.base.research.includes(name)) return { text: 'not researched', ok: false };
   if (!b) return { text: 'not built', ok: false };
   if (b.eff <= 0) return { text: 'dark: Prestige short', ok: false };
+  if (needFree(s, need)) return { text: 'met free by the week\'s event: every item on, nothing drawn', ok: true }; // D-0406: serves with nobody home too
   if (b.jobs.length && !b.jobs.some(j => j.workers.some(w => !away.has(w)))) return { text: 'no worker home this week', ok: false };
   return { text: `serving${b.eff < 1 ? ` at ${Math.round(b.eff * 100)}%` : ''}${needServing(s, need) ? '' : ' (not last week)'}`, ok: true };
 }
 
 function NeedRow({ s, need, cs, send, tab }: { s: GameState; need: string; tab?: string } & Pick<ScreenProps, 'cs' | 'send'>) {
-  const name = NEED_BUILDING[need as keyof typeof NEED_BUILDING], st = needState(s, need), served = s.base.buildings[name] ? servedItems(s, need) : [];
-  const all = needItems(need), units = (DREADS as readonly string[]).includes(need) ? s.roster.captives : s.roster.mercs;
+  const name = NEED_BUILDING[need as keyof typeof NEED_BUILDING], st = needState(s, need), free = needFree(s, need), drain = drainMult(s, need), served = s.base.buildings[name] ? servedItems(s, need, free) : [];
+  const all = needItems(need), units = (DREADS as readonly string[]).includes(need) ? s.roster.thralls : s.roster.mercs;
   const open = findChoice(cs, 'open', c => c.screen === 'needs' && c.id === need);
   return (
     <tr className={tab === need ? 'sel' : ''}>
       <td><b>{NEED_ICON[need]} {need}</b></td>
       <td>{name}</td>
-      <td><span className={`chip ${st.ok ? 'ok' : 'warn'}`}>{st.text}</span></td>
+      <td><span className={`chip ${st.ok ? 'ok' : 'warn'}`}>{st.text}</span>{drain > 1 && !free && <span className="chip warn" title="D-0406 Need Drain">EVENT: draws ×{drain}</span>}
+        {needNotes(s, need).map((x, k) => <div key={k} className="note small">{x}</div>)}</td>
       <td>
         {served.length ? served.map((i, k) => <span key={k} className="chip served">T{i.tier} {i.label}{i.goods.length ? `: ${i.goods.map(g => `${goodIcon(g)} ${r1(s.stock[g] ?? 0)}`).join(' / ')}` : ''}</span>) : <span className="note">nothing yet</span>}
         {all.length > served.length && <span className="note small" title={all.filter(i => !served.some(x => x.label === i.label && x.tier === i.tier)).map(i => `T${i.tier} ${i.label}`).join(', ')}> +{all.length - served.length} more on its card</span>}
@@ -44,8 +46,8 @@ function NeedRow({ s, need, cs, send, tab }: { s: GameState; need: string; tab?:
 }
 
 function Access({ s, need, cs, send }: { s: GameState; need: string } & Pick<ScreenProps, 'cs' | 'send'>) {
-  const goods = [...new Set(servedItems(s, need).flatMap(i => i.goods))];
-  const units: Merc[] = (DREADS as readonly string[]).includes(need) ? s.roster.captives : s.roster.mercs;
+  const goods = [...new Set(rationItems(s, need).flatMap(i => i.goods))]; // D-0451: before the building, the ration good
+  const units: Merc[] = (DREADS as readonly string[]).includes(need) ? s.roster.thralls : s.roster.mercs;
   if (!goods.length) return <div className="box"><h3>{NEED_ICON[need]} {need}: access</h3><p className="note">Nothing served by goods yet.</p></div>;
   return (
     <div className="box">
@@ -58,12 +60,14 @@ function Access({ s, need, cs, send }: { s: GameState; need: string } & Pick<Scr
             <td><span className="row"><Face m={m} /> {m.name}</span></td>
             <td className="num">{r1(m.needs[need] ?? 0)}</td>
             {goods.map(g => {
-              const c = findChoice(cs, 'access', x => x.unit === m.id && x.good === g), on = !(s.base.noAccess[m.id] ?? []).includes(g);
-              return <td key={g}><input type="checkbox" checked={on} disabled={!c} aria-label={`${g} for ${m.name}`} onChange={() => c && send(c)} /></td>;
+              const c = findChoice(cs, 'access', x => x.unit === m.id && x.good === g), on = hasAccess(s, m.id, g); // D-0450: a floor-kept ration good reads on
+              const locked = on ? accessLock(s, m.id, g) ?? undefined : undefined; // D-0450: the last good of a basic need stays on, greyed with why
+              return <td key={g} title={locked}><input type="checkbox" checked={on} disabled={!c} title={locked} aria-label={`${g} for ${m.name}`} onChange={() => c && send(c)} />{locked ? <span className="lock" aria-label={locked}> 🔒</span> : null}</td>;
             })}
           </tr>
         ))}</tbody>
       </table></div>
+      {units.some(m => goods.some(g => hasAccess(s, m.id, g) && accessLock(s, m.id, g))) && <p className="note small" data-testid="locknote">🔒 a merc's last good of a basic need cannot be switched off: Food, Drink, Hygiene, Clothing and Medicine always draw a ration (D-0450); Entertainment may be fully off.</p>}
     </div>
   );
 }
@@ -91,7 +95,7 @@ function Scores({ s, units, list, word }: { s: GameState; units: Merc[]; list: r
 }
 
 export function Needs({ s, cs, send }: ScreenProps) {
-  const tab = s.screen.id, ms = s.roster.mercs, cps = s.roster.captives;
+  const tab = s.screen.id, ms = s.roster.mercs, cps = s.roster.thralls;
   const cap = ms.length ? Math.min(...ms.map(m => m.moraleLevel)) : 0;
   const dreads = cps.length > 0 || !!s.base.buildings['Captive Quarters'];
   const out = Object.entries(s.base.flows).filter(([g, f]) => (s.stock[g] ?? 0) < 0.05 && f.used > 0).map(([g]) => g);
@@ -109,7 +113,7 @@ export function Needs({ s, cs, send }: ScreenProps) {
           {cps.length ? <>
             <div className="kv"><span>Terror (average)</span><span className="mono">{r1(avg(cps.map(m => m.morale)))}</span></div>
             <div className="kv"><span>Dreads</span><span>{DREADS.join(' · ')}</span></div>
-          </> : <p className="note">No captives: Terror and the dreads start with the first one kept.</p>}
+          </> : <p className="note">No thralls: Terror and the dreads start with the first one kept.</p>}
         </div>
       </div>
       {(out.length > 0 || lacking.length > 0) && (
@@ -125,7 +129,7 @@ export function Needs({ s, cs, send }: ScreenProps) {
       {tab && <Access s={s} need={tab} cs={cs} send={send} />}
       <h3>Last week, per merc</h3>
       <Scores s={s} units={ms} list={NEEDS} word="Morale" />
-      {cps.length > 0 && <><h3>Per captive</h3><Scores s={s} units={cps} list={DREADS} word="Terror" /></>}
+      {cps.length > 0 && <><h3>Per thrall</h3><Scores s={s} units={cps} list={DREADS} word="Terror" /></>}
       <Rest cs={cs} send={send} handled={['open', 'access']} />
     </section>
   );

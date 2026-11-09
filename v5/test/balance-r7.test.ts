@@ -2,7 +2,7 @@
 // even-threat battle mods (D-0310), and the estimate's stall on a Regenerating foe the squad can't outpace.
 // quests.md and combat.md Open details (Claude's readings).
 import { describe, expect, it } from 'vitest';
-import { attr, choices, estimateFight, fightMerc, makeFoes, maxHp, newGame, P, step } from '../src/engine';
+import { attrTenths, choices, estimateFight, fightMerc, makeFoes, maxHp, newGame, P, step } from '../src/engine';
 import { SKILL_ATTR } from '../src/engine/data';
 import type { GameState, Merc, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
@@ -19,7 +19,7 @@ function played(seed: number, week: number): GameState {
 function fightAt(m: Merc, lv: number, like: Merc): void {
   if (!m.battle.length) m.battle = [clone(like.battle[0]!)];
   m.level = lv; m.moraleLevel = lv;
-  for (const b of m.battle) { m.skills[b.skill] = { star: 1, level: lv, xp: 0 }; m.attrs[SKILL_ATTR[b.skill]] += 10 - attr(m, SKILL_ATTR[b.skill]); }
+  for (const b of m.battle) { m.skills[b.skill] = { star: 1, level: lv, xp: 0 }; m.attrs[SKILL_ATTR[b.skill]] += 100 - attrTenths(m, SKILL_ATTR[b.skill]); }
 }
 
 describe('E-0039 r7: the board level follows the squad\'s strength', () => {

@@ -3,38 +3,57 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, stockSummary, topBar } from '../engine/index';
+import { NEED_OF, P, bannerLines, choices, isHalt, rationView, stockView, topBar } from '../engine/index';
 import { BUILDINGS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
 import { ROSTER_SCREENS } from './screens/roster';
 import { QUEST_SCREENS } from './screens/quest';
 import { FIGHT_EXTRAS } from './screens/fight';
+import { CONTRACT_SCREENS } from './screens/contracts';
 
 export { mercLine } from './screens/common';
 
-/** D-0320 top bar: Week, Gold, Prestige, Morale, Terror, Level cap. */
+/** D-0320 top bar: Week, Gold, Prestige, Morale, Terror, Level cap; D-0426: the season, week of the year and the winter forecast. */
 export function header(s: GameState): string {
   const b = topBar(s), p = b.prestige;
   const pres = p ? `Prestige ${p.held} (in use ${p.inUse}, free ${p.held - p.inUse})` : 'Prestige closed (build the Library)';
-  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · Morale ${r1(b.morale)} · Terror ${b.terror == null ? '- (no captives)' : r1(b.terror)} · Level cap ${b.levelCap}\nGoods: ${stockSummary(s).map(g => `${g.name} ${r1(g.total)}`).join(' · ')}`;
+  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · Next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''} · Morale ${r1(b.morale)} · Terror ${b.terror == null ? '- (no thralls)' : r1(b.terror)} · Level cap ${b.levelCap}\n${b.calendar.label}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\n${goodsLine(s)}`;
+}
+
+/**
+ * D-0451, D-0452: the five basic rations (the GUI's resource panel, text parity): each need's stock of the goods its ration draws
+ * and, while planning, the change this week expects (previewWeek) and about how many weeks it lasts; OUT when the need is out
+ * (Medicine: every Medicine good, so nobody heals) and rationView's note (another Medicine good still heals).
+ */
+function rationLine(s: GameState): string {
+  const plan = s.phase === 'plan', rs = rationView(s, plan ? undefined : null);
+  return `Rations: ${rs.map(r => `${r.need} ${r1(r.stock)} ${r.goods.join('/')}${plan ? ` (${sign(r.change)} this week${r.weeks != null ? `, ~${r.weeks} wk` : ''})` : ''}${r.out ? ' OUT' : r.low && (plan || r.stock <= 1e-9) ? ' LOW' : ''}${r.note ? ` (${r.note})` : ''}`).join(' · ')}`;
+}
+const sign = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r1(Math.abs(n))}`; // the magnitude rounded, as the GUI's
+/** D-0348, D-0451: the stock groups (the GUI resource panel's group rows): each total and, while planning, this week's expected change. */
+function goodsLine(s: GameState): string {
+  const plan = s.phase === 'plan', { groups } = stockView(s, plan ? undefined : null);
+  return `Goods: ${groups.map(g => `${g.name} ${r1(g.total)}${plan && Math.abs(g.change) > 0.05 ? ` (${sign(g.change)}${g.weeks != null ? `, ~${g.weeks} wk` : ''}${g.low ? ' LOW' : ''})` : ''}`).join(' · ')}`;
 }
 
 /** What a Job that makes no goods did this week, for the report (E-0039 playtest: "→ nothing" hid service and Prestige). */
-function effectOf(s: GameState, building: string, w?: { unit: string; note?: string }): string {
+function effectOf(s: GameState, building: string, w?: { unit: string; note?: string; skill?: string }): string {
   if (w?.note === 'patient') { // E-0039 playtest r3: a Patient read "serves Medicine"; show the healing left (D-0305, balance.md)
     const m = s.roster.mercs.find(u => u.id === w.unit), inj = m?.injuries[0];
     if (!m || !inj) return 'healed';
     return `heals ${inj.name} ${r1(inj.wp)}/${P.roster.healWpBase + P.roster.healWpPerLevel * m.level} WP (${m.injuries.length} injur${m.injuries.length > 1 ? 'ies' : 'y'} left)`;
   }
   // E-0043 playtest r9: a Trainee's line read "trains the Trainees" (the Trainer's words); the GUI says "training" (text parity)
+  if (w?.note === 'lesson') return `learns ${w.skill} (its XP shows in the week's XP lines)`; // D-0405
   if (w?.note === 'trainee') return 'training (its XP shows in the week\'s XP lines)';
   if (NEED_OF[building]) return `serves ${NEED_OF[building]}`;
+  if (isHalt(s) && P.calendar.haltBuildings.includes(building)) return 'gathers no food in winter (D-0426; its other ticked goods go on)';
   if (BUILDINGS[building]?.category === 'Prestige') return `Prestige ${r1(s.base.prestige.sources[building] ?? 0)}`;
   // a gatherer or workshop whose work made no goods says so (E-0042 r7: a T1 Smithy's Smith read "→ its effect" for weeks)
   const cat = BUILDINGS[building]?.category;
   if (cat === 'Gatherers' || cat === 'Workshops') return 'made nothing (no ticked good it can make now: see its card)';
-  return ({ Inn: 'recruits (Strangers at the Inn next week)', Market: 'opens the full stall and its premium tickets', 'Training Ground': 'trains the Trainees', 'Training Pit': 'trains the Trainees' } as Record<string, string>)[building] ?? 'its effect';
+  return ({ Inn: 'recruits (Strangers at the Inn next week)', Market: 'opens the full stall and its premium tickets', 'Training Ground': 'teaches its students', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[building] ?? 'its effect';
 }
 
 const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
@@ -43,6 +62,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
     if (!r) return ['(no report)'];
     return [
       `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})` : ' · no quest'}`,
+      ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
       ...r.bubbles.map(b => `  "${b.line}" (${unitName(s, b.unit)})`),
       ...r.work.map(w => `  ${unitName(s, w.unit)} (${w.job} @ ${w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
@@ -53,15 +73,45 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   },
 };
 
-const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS };
+const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS, ...CONTRACT_SCREENS };
 
 /** The whole screen: header, the screen's lines (generic fallback: the screen name), numbered choices. */
-export function renderScreen(s: GameState, cs: Choice[]): string {
-  const body = [...(RENDER[s.screen.name] ?? (() => [`(${s.screen.name}: no text view yet)`]))(s), ...(FIGHT_EXTRAS[s.screen.name]?.(s) ?? [])];
+export function renderScreen(s: GameState, cs: Choice[], view?: string[]): string {
+  const body = [...(RENDER[s.screen.name] ?? (() => [`(${s.screen.name}: no text view yet)`]))(s, view), ...(FIGHT_EXTRAS[s.screen.name]?.(s) ?? [])];
   const list = cs.map((c, i) => `${String(i + 1).padStart(2)}. [${c.id}] ${c.label}`);
   const guide = !s.base.buildings.Library && ['board', 'base'].includes(s.screen.name)
     ? ['Build the Library next. It opens Prestige and research for more rooms.'] : [];
-  return [header(s), ...guide, ...body, '', ...(list.length ? list : ['(no choices)'])].join('\n');
+  // D-0406: the week's event banner, on the screens where the week is planned
+  const banner = s.phase === 'plan' && ['board', 'base'].includes(s.screen.name) ? bannerLines(s) : [];
+  return [header(s), ...guide, ...banner, ...body, '', ...(list.length ? list : ['(no choices)'])].join('\n');
+}
+
+/**
+ * The choices the text UI lists and accepts (by id or number): the engine's, less the upgrade buys of a building card and of the
+ * Dormitory's and Captive Quarters' grids (D-0453, D-0462 item 7: every purchase is bought on Research, `show research`; the GUI
+ * cards list none either).
+ */
+const CARD_SCREENS = new Set(['building', 'dorm', 'cells']);
+export const textChoices = (s: GameState): Choice[] => choices(s).filter(c => !(CARD_SCREENS.has(s.screen.name) && c.cmd.t === 'buy'));
+
+/**
+ * `show <screen>` (ui-ai.md Open details): open a screen by name with the listed choices the GUI sends: `back` for the screen's
+ * home, or its open choice; from a planning sub-screen with neither (the Dormitory's or Captive Quarters' grid: their hint names
+ * `show research <building>`), `back` and then that screen's open choice, as the GUI's Housing tile links to Research (D-0463
+ * item 7). `go` applies one choice. Null when no listed choice reaches it.
+ */
+export async function openByName(s: GameState, name: string, go: (s: GameState, c: Choice) => Promise<GameState>): Promise<GameState | null> {
+  const direct = (t: GameState): Choice | undefined => {
+    const cs = textChoices(t), home = t.screen.from ?? (t.phase === 'plan' ? 'base' : t.phase);
+    return (name === home ? cs.find(x => x.cmd.t === 'back') : undefined)
+      ?? cs.find(x => x.cmd.t === 'open' && x.cmd.screen === name && !x.cmd.id) ?? cs.find(x => x.id === name && x.cmd.t === 'open');
+  };
+  const c = direct(s);
+  if (c) return go(s, c);
+  const back = s.phase === 'plan' ? textChoices(s).find(x => x.cmd.t === 'back') : undefined;
+  if (!back) return null;
+  const t = await go(s, back), then = direct(t);
+  return then ? go(t, then) : null;
 }
 
 /** One event as a line (empty to skip). */

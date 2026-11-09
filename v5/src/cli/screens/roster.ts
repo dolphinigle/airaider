@@ -1,69 +1,112 @@
 // Text views of the roster module's screens: roster, merc card, unknowns (roster agent's file).
 
-import type { GameState, Merc } from '../../engine/types';
-import { ABILITIES, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
-import { P, voiceExamples, abilityLevel, attr, effLevel, levelWhy, forgeCost, freeCells, freeRooms, gearBonus, housingFull, gearSummary, relicSummary, sellables, skillAttr, starCap, starText, trainedLevel, unitSummary, wage, xpToNext } from '../../engine/index';
+import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
+import { ABILITIES, ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
+import {
+  P, voiceExamples, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
+  relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
+  equipText, hungerStatus, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines,
+} from '../../engine/index';
 import { mercLine, r1, type Render } from './common';
 
 /** Met Strangers, and why one can't be hired or kept now (E-0039 playtest: the hire choice just vanished when the rooms were full). */
 export function metLines(s: GameState): string[] {
   const ro = s.roster;
   if (!ro.met.length) return [];
-  const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(m.star)}: ${unitSummary(m)}\n     ${m.backstory}${m.persona ? `\n     ${m.persona}` : ''}`)];
+  // D-0466, D-0467: the ticket's leans as given, each with its roll (the reveal output); who they are, as the GUI's met card draws it (X2 review)
+  const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(unitStar(m))}: ${unitSummary(m)}\n     Who they are: ${whoText(m)}\n     Ticket leans: ${leanResultsText(m.leans)}\n     ${m.backstory}${m.persona ? `\n     ${m.persona}` : ''}`)];
   if (ro.met.some(m => !m.captive) && freeRooms(s) <= 0) out.push(`  ${housingFull(s, 'room')}`);
-  if (ro.met.some(m => m.captive) && freeCells(s) <= 0) out.push(`  ${housingFull(s, 'cell')}`);
+  if (ro.met.some(m => m.captive) && freePens(s) <= 0) out.push(`  ${pensFull(s)}`); // D-0428: a captive Stranger is kept into a pen
   return out;
 }
 
 const skillRow = (m: Merc, k: SkillName): string => {
-  const v = m.skills[k]!, g = gearBonus(m, k), t = trainedLevel(m, k);
+  const v = m.skills[k]!, t = trainedLevel(m, k);
+  const sb = skillBar(m, k);
   const capped = t < v.level ? ` (Morale cap ${t})` : '';
   // D-0325, D-0332, D-0334: every skill shows its attribute and the level it works at ("works at 6 with CON 12", INT's 1% on a non-battle skill); a battle skill's is the level its ability fights at (floored at 1)
-  const a = skillAttr(k), eff = isBattleSkill(k) ? abilityLevel(m, k) : effLevel(m, k), at = ` ${a}${r1(eff) !== r1(t + g) ? ` (works at ${r1(eff)} with ${levelWhy(m, k)})` : ''}`;
-  return `${k} ${starText(v.star)} L${v.level}${capped}${g ? ` +${r1(g)} gear` : ''} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}`;
+  const a = skillAttr(k), eff = isBattleSkill(k) ? abilityLevel(m, k) : effLevel(m, k), at = ` ${a}${r1(eff) !== r1(t) ? ` (works at ${r1(eff)} with ${levelWhy(m, k)})` : ''}`;
+  return `${k} ${starText(v.star)} L${v.level}${capped} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}${sb.frozen ? ' STOPPED' : sb.full ? ' HELD' : ''}`;
 };
 
 /** The merc card (ui-ai.md screen table): everything on the card as text. */
 function mercCard(s: GameState, m: Merc): string[] {
-  const kit = m.gear.locker.find(g => g.id === m.gear.worn);
   const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k)); // D-0332: battle skills sit in the skills list too
   return [
     mercLine(s, m),
-    `  ${m.captive ? 'Captive' : 'Merc'} ${starText(m.star)} · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · next level needs ${m.captive ? 'Terror' : 'Morale'} ${P.morale.forLevel[m.level + 1] ?? '-'} (has ${r1(m.morale)}) · wage ${wage(m)} · joined week ${m.joined}`,
+    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · next level needs ${m.thrall ? 'Terror' : 'Morale'} ${P.morale.forLevel[m.level + 1] ?? '-'} (has ${r1(m.morale)}) · wage ${wage(m)} · joined week ${m.joined}`,
+    ...(xpBar(m).why ? [`  XP bar (D-0390, one level held): ${xpBar(m).why}`] : []),
+    ...hungerStatus(m).map(h => `  ${h.text} (D-0426, D-0449)`),
     `  ${m.backstory}`,
     ...(m.persona ? [`  ${m.persona}`] : []),
     ...(m.speech ? [`  Voice: ${m.speech}`] : []),
     ...voiceExamples(m).map(text => `  “${text}”`),
-    `  Attributes: ${ATTRS.map(a => `${a} ${attr(m, a)}${attr(m, a) !== m.attrs[a] ? ` (${m.attrs[a]})` : ''}`).join(' ')}`,
+    `  Attributes: ${ATTRS.map(a => `${a} ${attrText(m, a)}${attrTenths(m, a, false) !== m.attrs[a] ? `, rolled ${tenths(m.attrs[a])}` : ''}`).join(' · ')}`, // D-0457: one decimal, the relic's part apart
     `  Battle skills: ${held.filter(isBattleSkill).map(k => { const b = m.battle.find(x => x.skill === k); return `${skillRow(m, k)}${b ? ` → ${b.name}${b.mods.length ? ' {' + b.mods.map(x => (x.mod === 'to' ? `to ${x.type}` : x.mod)).join(', ') + '}' : ''}` : ''}`; }).join(' · ') || 'none'}`,
     ...(m.weak.length ? [`  Weak abilities (half power, D-0331): ${m.weak.map(w => `${w.name}${w.name !== ABILITIES[w.ability]?.name ? ` (${ABILITIES[w.ability]?.name ?? w.ability})` : ''} on ${w.base} ${starText(m.skills[w.base]?.star ?? 1)} Lv ${r1(abilityLevel(m, w.base))}`).join(' · ')}`] : []),
     `  Work skills: ${work.map(k => skillRow(m, k)).join(' · ')}`,
+    ...starUpLines(s, m), // D-0308, D-0468, D-0474: every skill's next ½★ and its cost (the listed su<k> choices buy it)
     `  Traits: ${m.traits.map(t => `${t.name} (${t.kind})`).join(', ')}`,
-    `  Injuries: ${m.injuries.map(i => `${i.name} ${i.attr} ${P.roster.injuryAttr}`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries})`,
-    `  Gear: ${kit ? `${kit.name} ${starText(kit.star)} (${gearSummary(kit)})` : 'none worn'} · locker ${m.gear.locker.length}/${P.roster.lockerSize}${m.gear.locker.filter(g => g !== kit).map(g => ` · spare ${g.name} (${gearSummary(g)})`).join('')}`,
-    `  Room wants: ${m.wants.map(w => `${w.group}: ${w.value}`).join(', ')}`,
-    ...(s.roster.materials.length ? [`  Materials to forge (Smithy ${s.base.buildings.Smithy ? 'built' : 'not built'}): ${s.roster.materials.map(g => `${g.name} ${starText(g.star)} ${forgeCost(g)}g`).join(', ')}`] : []),
+    `  Injuries: ${m.injuries.map(i => `${i.name} ${i.attr} ${signedTenths(P.roster.injuryAttrTenths)}`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries})`,
+    ...slotLines(s, m),
   ];
+}
+
+/** D-0428: a captive's card (opened from the pens): its summary (abilities, attributes), status, Bio and Persona, every skill at its BASE level, traits. */
+function captiveCard(s: GameState, c: Merc): string[] {
+  const row = (k: SkillName): string => { const v = c.skills[k]!; return `${k} ${starText(v.star)} L${v.level} /cap ${starCap(v.star)} ${skillAttr(k)} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}`; };
+  return [
+    `${c.name} ${starText(unitStar(c))}: ${unitSummary(c)}`,
+    `  ${captiveStatus(s, c)}`,
+    `  ${c.backstory}`,
+    ...(c.persona ? [`  ${c.persona}`] : []),
+    ...(c.speech ? [`  Voice: ${c.speech}`] : []),
+    ...voiceExamples(c).map(text => `  “${text}”`),
+    `  Skills (BASE levels): ${ALL_SKILLS.filter(k => c.skills[k]).map(row).join(' · ')}`,
+    `  Traits: ${c.traits.map(t => `${t.name} (${t.kind})`).join(', ')}`,
+  ];
+}
+
+/** D-0427, D-0431: the merc card's two relic slots (a thrall's one: its cell's): the Type each takes, the wants, the relic in it, what does not fit. */
+function slotLines(s: GameState, m: Merc): string[] {
+  const h = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory'], i = h?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
+  const where = m.thrall ? 'Cell' : 'Room', out: string[] = [];
+  const room: RelicSlotRef | null = i >= 0 ? { kind: m.thrall ? 'cell' : 'room', index: i } : null;
+  const rr = room && relicIn(s, room);
+  out.push(`  ${where} relic slot (${room ? `${where.toLowerCase()} ${i + 1}` : `no ${where.toLowerCase()}`}${room && !slotOpen(s, room) ? ', not open yet' : ''}; raises ${m.thrall ? 'Terror' : 'Morale'}): takes ${m.roomAsk.join(' or ') || 'nothing'}; wants ${m.wants.map(w => `${w.group} ${w.value}`).join(', ') || '-'}: ${rr ? `${rr.name} ${starText(rr.star)} ${rr.type}, score ${r1(slotScore(rr, slotWants(s, room!)))}` : 'empty'}`);
+  if (room && slotOpen(s, room) && !rr && unfitText(s, room)) out.push(`    ${unfitText(s, room)}`);
+  if (!m.thrall) {
+    const eq: RelicSlotRef = { kind: 'equip', unit: m.id }, er = relicIn(s, eq);
+    out.push(`  Equipped relic slot (its Skill and Attribute qualities work on ${m.name}): takes ${m.equipAsk.join(' or ')}: ${er ? `${er.name} ${starText(er.star)} ${er.type} (${equipText(er, m)})` : 'empty'}`);
+    if (!er && unfitText(s, eq)) out.push(`    ${unfitText(s, eq)}`);
+  }
+  return out;
 }
 
 export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   roster: s => [
     ...s.roster.mercs.map((m, i) => mercLine(s, m, i + 1)),
-    ...(s.roster.captives.length ? ['Captives:', ...s.roster.captives.map((m, i) => mercLine(s, m, i + 1))] : []),
-    ...(s.roster.fallen.length ? [`Gone: ${s.roster.fallen.map(f => `${f.name} (${f.cause}, week ${f.week})`).join(', ')}`] : []),
+    ...(s.roster.thralls.length ? ['Thralls:', ...s.roster.thralls.map((m, i) => mercLine(s, m, i + 1))] : []),
+    ...(captivesHeld(s) ? [captivesHeld(s)] : []), // D-0438: the captives held, as the GUI's Roster
+    ...(s.roster.fallen.length ? [`Gone: ${s.roster.fallen.map(f => `${f.name} (${f.cause === 'hunger' ? 'left: Food short' : f.cause === 'thirst' ? 'left: Drink short' : f.cause}, week ${f.week})`).join(', ')}`] : []),
   ],
   merc: s => {
-    const m = [...s.roster.mercs, ...s.roster.captives].find(x => x.id === s.screen.id);
-    return m ? mercCard(s, m) : ['(gone)'];
+    const m = [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === s.screen.id), c = m ? undefined : findCaptive(s, s.screen.id ?? '');
+    return m ? mercCard(s, m) : c ? captiveCard(s, c) : ['(gone)']; // D-0428: a captive's card opens from the pens
   },
   unknowns: s => {
     const ro = s.roster, out: string[] = [];
-    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} · Lv ${t.level} · from ${t.from}`));
+    // D-0466, D-0467: each Unknown's leans as data beside its flavor line; a unit ticket's star is computed from them, a Material's is inherent
+    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} · Lv ${t.level} · from ${t.from}${rareTicket(t) ? ' · RARE FIND' : ''} · ${ticketValue(t)}g\n     leans: ${leansText(t.leans)}${t.kind === 'material' ? ` · base star ${starText(t.star)} (the reveal can climb it)` : ''}`)); // D-0426 item 4
+    if (ro.tickets.length) out.push(`  (how sure a lean is: ${STRENGTHS.map(k => `${STRENGTH_GLYPH[k]} ${strengthText(k)}`).join(' · ')}; a starred lean that applies is a floor: its star rolls from it up)`); // X2: the GUI's Icon key, in words
     out.push(...metLines(s));
-    if (ro.materials.length) out.push(`Materials (forge from a merc card${s.base.buildings.Smithy ? '' : ' once a Smithy stands'}, or sell at the Market):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${gearSummary(g)}) · forge ${forgeCost(g)} gold`));
+    if (ro.materials.length) out.push(`Materials (${forgeOpen(s) ? 'forge them at the Smithy (base: forge)' : 'forge them once a Smithy stands'}, or sell at the Market):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
     if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${starText(x.star)} (${relicSummary(x)})${x.slot ? ' · placed' : ''}`));
     const sell = sellables(s);
     if (sell.length) out.push(`Sells for: ${sell.map(x => `${x.name} ${x.price}g`).join(' · ')}`);
     return out;
   },
+  forge: forgeLines, // D-0427 (forge.md): the engine words the forge screen; the GUI's Forge screen prints the same lines
+  pens: pensLines,   // D-0428: the engine words the pens screen (both UIs print it)
 };
+
