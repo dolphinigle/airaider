@@ -1,0 +1,130 @@
+/* The merc card as a hero sheet (Merc.tsx; ui-language.md): the splash column, the sheet's head with the ⚔ Power emblem, the level
+   block (XP, Morale with its gold target tick), vitals, attribute tiles, ability tiles, skill bars, the trait grid and the relic
+   sockets. Tokens only (tokens.css); the kit parts keep their own look (kit.css). `.mcard.mc` outranks base.css's old `.mcard`. */
+
+.mcard.mc { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--s4); align-items: start; }
+
+/* ---------------------------------------------------------------- the splash column */
+.mc-art { position: sticky; top: calc(var(--res-top, 0px) + var(--s3)); display: grid; gap: var(--s2); }
+.mc-splash { position: relative; display: block; width: 100%; padding: 0; margin: 0; border: 1px solid var(--edge); border-radius: var(--r-lg);
+  background: none; cursor: pointer; box-shadow: var(--sh1); overflow: hidden; }
+.mc-splash:disabled { cursor: default; }
+.mc-splash:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.mc-splashimg { width: 100%; aspect-ratio: 3 / 4; max-height: calc(100vh - var(--res-top, 0px) - var(--s6)); border-radius: var(--r-lg);
+  background: radial-gradient(circle at 50% 40%, var(--brass-soft), var(--bg)); }
+/* the poses' idle loop: six cells stacked in the corner, each shown for a sixth of the loop */
+.mc-loop { position: absolute; right: var(--s2); bottom: var(--s2); width: var(--face-md); height: var(--face-md); border-radius: var(--r);
+  background: color-mix(in srgb, var(--panel) 80%, transparent); border: 1px solid var(--edge); overflow: hidden; pointer-events: none; }
+.mc-loop img { position: absolute; left: 0; bottom: 0; height: 100%; width: auto; opacity: 0; animation: mc-pose 7.2s steps(1, end) infinite; }
+@keyframes mc-pose { 0% { opacity: 1; } 16.66% { opacity: 0; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .mc-loop img { animation: none; } .mc-loop img:first-child { opacity: 1; } }
+.mc-strip { display: flex; flex-wrap: wrap; gap: var(--s1); justify-content: center; padding: var(--s2); background: var(--card);
+  border: 1px solid var(--edge); border-radius: var(--r-lg); }
+.mc-strip img { height: var(--face-md); width: auto; }
+
+/* ---------------------------------------------------------------- the sheet */
+.mc-sheet { display: grid; gap: var(--s3); min-width: 0; padding: var(--s3) var(--s4); background: var(--card); border: 1px solid var(--edge);
+  border-radius: var(--r-lg); box-shadow: var(--sh1); }
+.mc-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); }
+.mc-lvbadge { display: grid; place-items: center; width: 44px; height: 44px; border-radius: var(--r-pill); background: var(--dark); color: var(--gold-l);
+  border: 2px solid var(--gold); font: 700 var(--t-lg) var(--mono); box-shadow: var(--sh1); }
+.mc-who { display: inline-flex; flex-wrap: wrap; gap: var(--s1); }
+.mc-bio { margin: 0; min-width: 0; font: italic 400 var(--t-sm) var(--body); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mc-emblem { margin-left: auto; display: inline-flex; align-items: center; gap: var(--s2); padding: var(--s1) var(--s4) var(--s1) var(--s3);
+  background: var(--dark); color: var(--dark-ink); border: 2px solid var(--gold); border-radius: var(--r-pill); box-shadow: var(--sh1); }
+.mc-eic { font-size: var(--i-lg); line-height: 1; font-family: "Game Emoji", var(--body); }
+.mc-en { font: 700 var(--t-2xl)/1 var(--mono); font-variant-numeric: tabular-nums; color: var(--gold-l); }
+.mc-gl { flex: none; width: var(--i-md); text-align: center; font-size: var(--i-sm); line-height: 1; font-family: "Game Emoji", var(--body); }
+
+/* the level block: XP over Morale, the button at the right */
+.mc-level { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--s2) var(--s2); padding: var(--s3);
+  background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r-lg); }
+.mc-level > .k-gauge { grid-column: 2; }
+.mc-morale { grid-column: 2; min-width: 0; }
+.mc-lvbtn { grid-column: 3; grid-row: 1 / span 2; display: grid; justify-items: end; }
+.mc-morale .k-tick { width: 4px; margin-left: -2px; top: -4px; bottom: -4px; background: var(--gold); box-shadow: 0 0 0 1px var(--dark); }
+.mc-morale .k-fill::after { content: ""; position: absolute; right: -3px; top: -3px; bottom: -3px; width: 6px; border-radius: var(--r-pill);
+  background: var(--k-hue); box-shadow: 0 0 0 1.5px var(--panel); }
+.mc-lock { display: inline-flex; align-items: center; gap: var(--s1); padding: var(--s1) var(--s3); border: 1px dashed var(--edge); border-radius: var(--r);
+  background: var(--sunk); font: 700 var(--t-sm) var(--mono); color: var(--ink); white-space: nowrap; }
+.btn.mc-glow { animation: k-glow 1.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .btn.mc-glow { animation: none; } }
+
+/* vitals */
+.mc-vitals { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); }
+.mc-hp { flex: 1 1 200px; display: inline-flex; align-items: center; gap: var(--s1); min-width: 0; }
+
+/* attributes */
+.mc-attrs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--s2); }
+.mc-attr { display: grid; justify-items: center; gap: 2px; padding: var(--s2) var(--s1); background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); }
+.mc-aic { font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); }
+.mc-attr b { font: 700 var(--t-lg) var(--mono); font-variant-numeric: tabular-nums; }
+
+/* abilities */
+.mc-abils { display: flex; flex-wrap: wrap; align-items: stretch; gap: var(--s2); }
+.mc-abil { flex: 1 1 200px; display: flex; align-items: center; gap: var(--s2); padding: var(--s2); min-width: 0; background: var(--panel);
+  border: 1px solid var(--edge); border-left: 4px solid var(--bad); border-radius: var(--r); }
+.mc-abil.weak { flex: 0 1 150px; padding: var(--s1) var(--s2); border-left-color: var(--edge); background: var(--sunk); filter: grayscale(.6); }
+.mc-abic { display: grid; place-items: center; flex: none; width: var(--i-xl); height: var(--i-xl); border-radius: var(--r-pill); background: var(--card);
+  border: 2px solid var(--bad); font-size: var(--i-md); font-family: "Game Emoji", var(--body); }
+.mc-abil.weak .mc-abic { width: var(--i-lg); height: var(--i-lg); font-size: var(--i-sm); border-color: var(--edge); }
+.mc-abody { display: grid; gap: 2px; min-width: 0; }
+.mc-aname { font: 600 var(--t-md) var(--body); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mc-abil.weak .mc-aname { font-size: var(--t-sm); }
+.mc-arow { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
+.mc-lvb { display: inline-grid; place-items: center; min-width: 22px; height: 20px; padding: 0 var(--s1); border-radius: var(--r-pill); background: var(--dark);
+  color: var(--gold-l); font: 700 var(--t-xs) var(--mono); }
+.mc-mod { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: var(--r-sm); background: var(--brass-soft); border: 1px solid var(--gold);
+  font-size: var(--t-xs); font-family: "Game Emoji", var(--body); }
+.mc-half .k-bn { color: var(--ink); }
+
+/* skills: one bar each, battle skills with a red edge */
+.mc-skills { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--s1) var(--s4); }
+.mc-skill { display: flex; align-items: center; gap: var(--s2); min-width: 0; padding: 2px 0 2px var(--s2); border-left: 4px solid transparent; }
+.mc-skill.battle { border-left-color: var(--bad); }
+.mc-sk { flex: 1; display: flex; align-items: center; gap: var(--s2); min-width: 0; }
+.mc-sic { flex: none; width: var(--i-lg); text-align: center; font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); }
+.mc-sk .sr { width: 62px; }
+.mc-sbars { flex: 1; display: grid; gap: 2px; min-width: 0; }
+.mc-sbars .k-gauge { min-width: 0; }
+.mc-xpline { display: block; padding-right: var(--s5); }
+.mc-xpline .k-gauge { --gh: 3px; }
+.mc-su { flex: none; width: 32px; display: inline-grid; place-items: center; }
+.mc-suconf { display: grid; gap: var(--s2); justify-items: start; }
+.mc-suto { display: inline-flex; align-items: center; gap: var(--s1); }
+
+/* traits and injuries */
+.mc-traits { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.mc-trait { display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--r); background: var(--panel); border: 1px solid var(--edge);
+  font-size: var(--i-md); font-family: "Game Emoji", var(--body); }
+.mc-trait.inj { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); font: 700 var(--t-lg) var(--body); }
+.mc-injpips { display: inline-flex; align-items: center; gap: var(--s1); font: 700 var(--t-sm) var(--body); color: var(--bad); }
+.mc-ip { width: 10px; height: 10px; border-radius: var(--r-pill); border: 1.5px solid var(--bad); }
+.mc-ip.on { background: var(--bad); }
+.mc-ip.skull { width: auto; height: auto; border: 0; font-size: var(--t-sm); opacity: .5; font-family: "Game Emoji", var(--body); }
+.mc-ip.skull.on { opacity: 1; background: none; }
+
+/* relics */
+.mc-relics { display: flex; flex-wrap: wrap; gap: var(--s4); align-items: center; }
+.mc-rel { display: inline-flex; align-items: center; gap: var(--s2); }
+.mc-lesson { font-size: var(--i-lg); font-family: "Game Emoji", var(--body); }
+.mc-askic { position: absolute; font-size: var(--i-md); opacity: .45; font-family: "Game Emoji", var(--body); }
+.k-slot.s-locked .mc-askic + * { display: none; }
+.k-slot.s-locked:has(.mc-askic) > .k-slot-ic { position: absolute; right: 2px; bottom: 2px; font-size: var(--i-sm); opacity: 1; }
+
+/* the ⋯ menu */
+.mc-menu { display: grid; gap: var(--s2); justify-items: start; }
+.mc-sure { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+
+/* ---------------------------------------------------------------- phone */
+@media (max-width: 800px) {
+  .mcard.mc { grid-template-columns: minmax(0, 1fr); gap: var(--s3); }
+  .mc-art { position: static; }
+  .mc-splashimg { aspect-ratio: auto; height: 40vh; max-height: 40vh; }
+  .mc-sheet { padding: var(--s3); }
+  .mc-emblem { margin-left: 0; }
+  .mc-level { grid-template-columns: auto minmax(0, 1fr); }
+  .mc-lvbtn { grid-column: 1 / -1; grid-row: auto; justify-items: stretch; }
+  .mc-attrs { gap: var(--s1); }
+  .mc-skills { grid-template-columns: minmax(0, 1fr); }
+}
