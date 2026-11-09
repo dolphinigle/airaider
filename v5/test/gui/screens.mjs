@@ -92,8 +92,10 @@ await click('button:has-text("Confirm")'); await page.waitForSelector('.tile');
 await click('button:has-text("End week")');
 await page.waitForSelector('.qstage'); await page.waitForTimeout(3000); await shot('run', false);
 await click('.seg button:has-text("4×")'); await click('button:has-text("Skip")');
-await page.waitForSelector('button:has-text("See the reward")', { timeout: 180000 });
-await click('button:has-text("See the reward")'); await page.waitForSelector('.victory2'); await shot('reward');
+// Skip quest plays every node and goes straight to the reward (c253f60b); a run that ends on its own pauses on "See the reward"
+await page.waitForSelector('.victory2, button:has-text("See the reward")', { timeout: 180000 });
+if (!(await page.locator('.victory2').count())) await click('button:has-text("See the reward")');
+await page.waitForSelector('.victory2'); await shot('reward');
 await click('button:has-text("Base report")'); await page.waitForSelector('.made'); await shot('report');
 
 // phone width: the densest screens
