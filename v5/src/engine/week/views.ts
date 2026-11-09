@@ -1,0 +1,224 @@
+// engine/week/views.ts: read helpers for the GUI's gauges, key numbers and costs (ui-language.md sections 5, 6 and 9: the designer's
+// "hidden information"). Pure reads: no rule of their own, no s.rng draw, the state never changed. Each reads the same projected
+// copy previewWeek builds (projectHome) with setMorale run on it, made once per state object (a WeakMap), so a render that calls
+// them for every tile stays cheap. previewWeek itself is untouched: the auto-player and the bench keep calling it as before.
+// D-0492 (docs/design/wp-model.md): when the work-point refactor lands, only buildingKey changes.
+
+import type { GameState, Merc } from '../types';
+import { P } from '../params';
+import { NEED_OF, activeNodes, activeSlots, buildingOutput, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, seedGold, setMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
+import { jobsOf, materialWp } from '../base/rules';
+import { goodValue, isPrestigeBuilding } from '../base/tree';
+import { canLevelUp, pitOutput, xpBar, type XpBar } from '../roster';
+import { loanedOut } from '../contracts/read';
+import { needFree } from '../events/read';
+import { NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph } from '../data';
+import { allUnits, round1 } from '../util';
+import { projectHome, type HomeProjection } from './index';
+
+const EPS = 1e-9;
+const n1 = (x: number): string => String(round1(x) || 0); // one decimal at most, never "-0" (ui-language.md section 4)
+
+// ------------------------------------------------------------ the projection (made once per state)
+
+interface Projection extends HomeProjection {
+  morale: Record<string, number>; // each merc's and thrall's Morale (Terror) after this week's setMorale on the copy
+  gone: Set<string>;              // who is away from their Job slots this week: the full squad, the mercs on loan, taught students
+}
+const memo = new WeakMap<GameState, Projection>();
+
+/**
+ * previewWeek's projected copy (projectHome: homeComing, liftDims, home work, the Prestige recount, consumption, wages), then
+ * setMorale on it: the week as it is planned now, with quest rewards and casualties unknown. Memoized per state object: a state is
+ * read as immutable (step() always returns a new one).
+ */
+function projectWeek(s: GameState): Projection {
+  const hit = memo.get(s);
+  if (hit) return hit;
+  const h = projectHome(s);
+  setMorale(h.projected, []);
+  const away = [...h.away, ...loanedOut(s).filter(u => !h.away.includes(u))]; // as runHomeWork reads it (D-0405)
+  const gone = new Set([...away, ...taughtStudents(s, away)]);
+  const p: Projection = { ...h, morale: Object.fromEntries(allUnits(h.projected).map(u => [u.id, u.morale])), gone };
+  memo.set(s, p);
+  return p;
+}
+
+// ------------------------------------------------------------ Morale and the level gate
+
+/** Each merc's and thrall's Morale (a thrall's Terror) after this week as it is planned now (a unit that leaves this week included). */
+export function previewMorale(s: GameState): Record<string, number> {
+  return projectWeek(s).morale;
+}
+
+export interface LevelGate {
+  level: number;
+  stat: 'Morale' | 'Terror';
+  morale: number;            // now (as last set at End week)
+  need: number | null;       // the Morale (Terror) the next level needs (canLevelUp's gate); null at the top level
+  projected: number;         // after this week as planned (previewMorale)
+  xp: XpBar;
+  xpFull: boolean;
+  ready: boolean;            // canLevelUp: the level-up choice is listed
+  blockedBy: 'xp' | 'morale' | null; // what stops it: the XP bar (not full), else Morale short (or XP frozen above what Morale supports); null when ready or at the top
+}
+/** A unit's level gate for the Morale gauge's next-level tick and the level-up button's missing piece (ui-language.md section 5). */
+export function levelGate(s: GameState, m: Merc): LevelGate {
+  const xp = xpBar(m), ready = canLevelUp(m), top = m.level >= P.roster.maxLevel;
+  const need = top ? null : (P.morale.forLevel[m.level + 1] ?? null);
+  const blockedBy = ready || top ? null : xp.frozen ? 'morale' : !xp.full ? 'xp' : 'morale';
+  return { level: m.level, stat: m.thrall ? 'Terror' : 'Morale', morale: m.morale, need, projected: previewMorale(s)[m.id] ?? m.morale, xp, xpFull: xp.full, ready, blockedBy };
+}
+
+export interface LevelSummary {
+  ready: string[];                                                          // can level up now (the top bar's "▲N can level")
+  blocked: { id: string; need: number; morale: number; projected: number }[]; // XP bar full, Morale (Terror) short of the next level
+}
+/** The mercs and thralls that can level now, and those whose full XP bar waits on Morale (Terror), each with the Morale it needs. */
+export function levelSummary(s: GameState): LevelSummary {
+  const ready: string[] = [], blocked: LevelSummary['blocked'] = [];
+  for (const m of allUnits(s)) {
+    const g = levelGate(s, m);
+    if (g.ready) ready.push(m.id);
+    else if (g.xpFull && g.need != null) blocked.push({ id: m.id, need: g.need, morale: g.morale, projected: g.projected });
+  }
+  return { ready, blocked };
+}
+
+// ------------------------------------------------------------ a building's one key number (ui-language.md section 6)
+
+export type BuildingKind = 'goods' | 'prestige' | 'need' | 'service' | 'housing' | 'none';
+export interface BuildingKey {
+  name: string;
+  kind: BuildingKind;         // 'none': not built
+  icon: string;               // the key number's icon: the main good's, ◆, the need's, ⚒️ (work), 🛏️/⛓️ (rooms, cells)
+  value: number;              // this week's projection in its unit: the top good's units (goods[0]), Prestige, work (need, service), rooms filled (housing)
+  last: number;               // last week in the same unit
+  wp: number;                 // this week's projected work (the building's output)
+  lastWp: number;             // last week's (buildingOutput)
+  goods: { good: string; icon: string; units: number; last: number }[]; // a goods building's goods this week, most first (ticked goods it makes none of: 0)
+  need: string | null;        // a need building's need (dread)
+  serves: boolean | null;     // a need building: does it serve its need this week (staffed and running, or met free); else null
+  workers: string[];          // the worker Job's workers
+  slots: number;              // the worker Job's usable slots (housing: its rooms or cells)
+  away: string[];             // workers away from the slots this week (the full squad, on loan, taught)
+  idle: boolean;              // has a Job and nobody working this week
+  short: string | null;       // the need it fails to serve this week, or null
+  eff?: number;               // the efficiency this week's work runs at, only when below 1
+  tip: string[];              // the name, then last week, the workers, the efficiency
+}
+
+/** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */
+export function buildingKey(s: GameState, name: string): BuildingKey {
+  const b = s.base.buildings[name];
+  if (!b) return { name, kind: 'none', icon: '', value: 0, last: 0, wp: 0, lastWp: 0, goods: [], need: null, serves: null, workers: [], slots: 0, away: [], idle: false, short: null, tip: [name] };
+  const p = projectWeek(s), pb = p.projected.base;
+  const need = NEED_OF[name] ?? null;
+  const kind: BuildingKind = isHousing(name) ? 'housing' : isProduction(name) ? 'goods' : isPrestigeBuilding(name) ? 'prestige' : need ? 'need' : 'service';
+  const jobs = jobsOf(name), wi = jobs.findIndex(j => j.kind === 'worker');
+  const slots = isHousing(name) ? b.rooms.length : wi < 0 ? 0 : activeSlots(activeNodes(s, b), wi, name);
+  const workers = wi < 0 ? [] : [...b.jobs[wi]!.workers];
+  const inSlots = workers.slice(0, slots), away = inSlots.filter(id => p.gone.has(id)), working = inSlots.length - away.length;
+  const wp = pb.output[name] ?? 0, lastWp = buildingOutput(s, name), ran = p.ranEff[name] ?? b.eff;
+  let icon: string = RESOURCE_GLYPH.work, value = wp, last = lastWp, goods: BuildingKey['goods'] = [], serves: boolean | null = null;
+  if (kind === 'goods') {
+    const made = pb.made[name] ?? {}, before = s.base.made[name] ?? {}, unlocked = new Set(unlockedGoods(s, b));
+    const names = [...new Set([...Object.keys(made), ...Object.keys(before), ...b.ticks.filter(g => unlocked.has(g))])];
+    goods = names.map(g => ({ good: g, icon: goodGlyph(g), units: made[g] ?? 0, last: before[g] ?? 0 })).sort((x, y) => y.units - x.units || y.last - x.last);
+    value = goods[0]?.units ?? 0; // the top good's units under its own icon; every good's are in goods[] (the tile's chip row)
+    last = goods[0]?.last ?? 0;
+    icon = goods[0]?.icon ?? goodGlyph(b.ticks[0] ?? '');
+  } else if (kind === 'prestige') {
+    icon = RESOURCE_GLYPH.prestige;
+    value = pb.prestige.sources[name] ?? 0;
+    last = s.base.prestige.sources[name] ?? 0;
+  } else if (kind === 'need') {
+    icon = NEED_GLYPH[need!] ?? RESOURCE_GLYPH.work;
+    const nb = p.projected.base.buildings[name];
+    serves = needServing(p.projected, need!) || (needFree(s, need!) && !!nb && nb.eff > 0); // D-0406: met free serves with nobody home
+  } else if (kind === 'housing') {
+    icon = name === 'Dormitory' ? RESOURCE_GLYPH.room : RESOURCE_GLYPH.cell;
+    value = last = b.rooms.filter(r => r.occupant).length;
+  }
+  const idle = jobs.length > 0 && working === 0;
+  const short = serves === false ? need : null;
+  const unit = kind === 'goods' ? '' : kind === 'prestige' ? ' Prestige' : kind === 'housing' ? '' : ' work';
+  const tip = [
+    name,
+    kind === 'housing' ? `${value} of ${slots} ${name === 'Dormitory' ? 'rooms' : 'cells'} filled`
+      : kind === 'goods' && goods.length > 1 ? `this week ${goods.map(g => `${g.icon} ${n1(g.units)}`).join(' · ')}` : `this week ${icon} ${n1(value)}${unit}`,
+    ...(kind === 'housing' ? [] : [kind === 'goods' && goods.length > 1 ? `last week ${goods.map(g => `${g.icon} ${n1(g.last)}`).join(' · ')}` : `last week ${icon} ${n1(last)}${unit}`]),
+    ...(jobs.length ? [`${working} of ${slots} working${away.length ? ` · ${away.length} away` : ''}`] : []),
+    ...(ran < 1 - EPS ? [`efficiency ${Math.round(ran * 100)}%`] : []),
+    ...(short ? [`${short} not served this week`] : []),
+  ];
+  return { name, kind, icon, value, last, wp, lastWp, goods, need, serves, workers, slots, away, idle, short, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
+}
+
+// ------------------------------------------------------------ Prestige on its bar to the next rung (ui-language.md section 6)
+
+export interface PrestigeRung { index: number; at: number; kind: RungKind; icon: string; reward: string; prize: boolean; paid: boolean }
+export interface PrestigeBar {
+  open: boolean;              // libraryOpen: Prestige is shown at all
+  held: number; inUse: number; free: number;
+  projected: number;          // held after this week as planned (previewWeek's prestige.held)
+  dims: { label: string; eff: number }[]; // the in-use entries the projection dims, with their efficiency
+  rungs: PrestigeRung[];      // the ladder from the last paid rung up to two past the next
+  next: ReturnType<typeof nextRung>;
+}
+/** Prestige held, in use, free, the projection and the ladder's rungs around the next one (the top bar's track, the Prestige screen). */
+export function prestigeBar(s: GameState): PrestigeBar {
+  const pp = projectWeek(s).projected.base.prestige, paid = rungsPaid(s), inUse = prestigeInUse(s), rungs: PrestigeRung[] = [];
+  for (let k = Math.max(0, paid - 1); k <= paid + 2; k++) {
+    const r = rungFor(s, k);
+    rungs.push({ index: k, at: r.at, kind: r.kind, icon: r.kind === 'goods' ? goodGlyph(r.good ?? '') : RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: r.note ? `${r.text} (${r.note})` : r.text, prize: r.prize, paid: k < paid });
+  }
+  return {
+    open: libraryOpen(s), held: s.base.prestige.held, inUse, free: s.base.prestige.held - inUse, projected: pp.held,
+    dims: pp.entries.filter(e => !e.disabled && e.eff < 1 - EPS).map(e => ({ label: e.label, eff: e.eff })), rungs, next: nextRung(s),
+  };
+}
+
+// ------------------------------------------------------------ a cost as chips (ui-language.md section 3 "Cost")
+
+/** One chip of a cost: the kit's Cost part (v5/src/web/kit/chips.tsx) takes these. `need` and `have` in the item's own unit. */
+export interface CostItem { kind: 'gold' | 'prestige' | 'goods' | 'seed'; icons: string[]; need: number; have: number; short: boolean; tip: string[] }
+const haveLine = (have: number, need: number, word = 'have'): string => `${word} ${n1(have)}${need > have + EPS ? ` · short ${n1(need - have)}` : ''}`;
+const anyOf = (goods: string[]): string => `any of ${goods.slice(0, -1).join(', ')} or ${goods.at(-1)}`;
+
+/**
+ * A cost as chips: Prestige (against free), gold (the seed's Market price for its missing units included, as pay() takes it), the
+ * materials (one good: in its units, at the value pay() draws it at; several: their work value with each good's icon, against
+ * materialWp), the seed good (its units against the stock; what the stock lacks the Market sells for gold, so it is short only when
+ * that gold is). Short as shortOf reads it.
+ */
+export function costView(s: GameState, c: Cost): CostItem[] {
+  const out: CostItem[] = [], sg = seedGold(s, c);
+  if (c.prestige) {
+    const free = prestigeFree(s);
+    out.push({ kind: 'prestige', icons: [RESOURCE_GLYPH.prestige], need: c.prestige, have: free, short: c.prestige > free + EPS, tip: ['Prestige', haveLine(free, c.prestige, 'free')] });
+  }
+  if (c.gold + sg > 0) {
+    const need = c.gold + sg;
+    out.push({ kind: 'gold', icons: [RESOURCE_GLYPH.gold], need, have: s.gold, short: need > s.gold, tip: ['Gold', haveLine(s.gold, need), ...(sg ? [`${sg} of it buys the missing ${c.seed!.good} at the Market`] : [])] });
+  }
+  if (c.wp > EPS && c.materials.length) {
+    if (c.materials.length === 1) {
+      const g = c.materials[0]!, need = c.wp / goodValue(g), have = s.stock[g] ?? 0;
+      out.push({ kind: 'goods', icons: [goodGlyph(g)], need, have, short: need > have + EPS, tip: [g, haveLine(have, need)] });
+    } else {
+      const have = materialWp(s, c.materials);
+      out.push({ kind: 'goods', icons: c.materials.map(goodGlyph), need: c.wp, have, short: c.wp > have + EPS, tip: ['Build materials', `${haveLine(have, c.wp)} work`, anyOf(c.materials)] });
+    }
+  }
+  if (c.seed) {
+    const { good, units } = c.seed, have = s.stock[good] ?? 0;
+    out.push({ kind: 'seed', icons: [goodGlyph(good)], need: units, have, short: units > have + EPS && c.gold + sg > s.gold, tip: [`${good} (the seed)`, haveLine(have, units), ...(sg ? [`the Market sells the rest for ${sg} gold`] : [])] });
+  }
+  return out;
+}
+
+// ------------------------------------------------------------ the Training Pit
+
+/** The Training Pit's skill XP a week for each captive in a lesson (D-0428: the Trainers' work at home this week × P.captives.xpPerWp). */
+export const pitXp = (s: GameState): number => Math.round(pitOutput(s) * P.captives.xpPerWp);

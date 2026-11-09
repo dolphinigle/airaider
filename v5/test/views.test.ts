@@ -1,0 +1,183 @@
+// week/views.ts (ui-language.md sections 5, 6 and 9): the GUI's gauge and cost reads agree with what End week then does, and read
+// without changing the state or drawing from s.rng.
+import { describe, expect, it } from 'vitest';
+import {
+  P, buildingKey, canLevelUp, choices, clone, costView, levelGate, levelSummary, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
+} from '../src/engine';
+import { buildCost, goodValue, shortOf } from '../src/engine/base';
+import { materialWp } from '../src/engine/base/rules';
+import { BUILDINGS, GOOD_GLYPH, GOOD_NAMES, LEDGER } from '../src/engine/data';
+import { allUnits } from '../src/engine/util';
+import { autoPick } from '../src/cli/policy';
+
+/** The auto-player plays whole weeks (the CLI's `auto`), back on the next week's board. */
+function auto(s: GameState, weeks: number): GameState {
+  const end = s.week + weeks;
+  for (let guard = 0; s.week < end || s.phase !== 'plan' || s.screen.name !== 'board'; guard++) {
+    if (guard > 20000) throw new Error(`stuck at week ${s.week} ${s.phase}/${s.screen.name}`);
+    const c = autoPick(s, choices(s));
+    if (!c) throw new Error(`no choice at week ${s.week} ${s.phase}/${s.screen.name}`);
+    s = step(s, c.cmd).state;
+  }
+  return s;
+}
+
+/** Seed 7 played 10 weeks, then a quest-less week planned on the base screen. */
+function planned(): GameState {
+  const s = clone(auto(newGame({ seed: 7 }), 10));
+  s.quest.plan = { quest: null, squad: [] };
+  s.screen = { name: 'base' };
+  return s;
+}
+const s0 = planned();
+
+/** What End week leaves for a building, in buildingKey's unit (a goods building: its top good's units). */
+function outputAfter(after: GameState, name: string, kind: string, top?: string): number {
+  if (kind === 'goods') return top ? after.base.made[name]?.[top] ?? 0 : 0;
+  if (kind === 'prestige') return after.base.prestige.sources[name] ?? 0;
+  if (kind === 'housing') return after.base.buildings[name]!.rooms.filter(r => r.occupant).length;
+  return after.base.output[name] ?? 0;
+}
+
+describe('week/views: the projection agrees with End week', () => {
+  const s = s0, before = JSON.stringify(s);
+  const morale = previewMorale(s), bar = prestigeBar(s), keys = Object.keys(s.base.buildings).map(n => buildingKey(s, n));
+  const after = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;
+
+  it('ends a quest-less week on the report', () => {
+    expect(after.phase).toBe('report');
+    expect(after.week).toBe(s.week);
+  });
+  it("every merc's and thrall's previewMorale is its Morale (Terror) after the week", () => {
+    const units = allUnits(after);
+    expect(units.length).toBeGreaterThan(0);
+    for (const m of units) expect(morale[m.id], m.name).toBeCloseTo(m.morale, 9);
+  });
+  it("every buildingKey value is the building's output after the week", () => {
+    expect(keys.some(k => k.kind === 'goods')).toBe(true);
+    for (const k of keys) {
+      expect(k.value, `${k.name} (${k.kind})`).toBeCloseTo(outputAfter(after, k.name, k.kind, k.goods[0]?.good), 9);
+      if (k.kind === 'goods') {
+        expect(k.icon, `${k.name} icon`).toBe(k.goods[0]!.icon);
+        expect(k.goods.every(g => g.units <= k.value + 1e-9), `${k.name}: the key number is the top good's`).toBe(true);
+      }
+      expect(k.wp, `${k.name} work`).toBeCloseTo(after.base.output[k.name] ?? 0, 9);
+      for (const g of k.goods) expect(g.units, `${k.name} ${g.good}`).toBeCloseTo(after.base.made[k.name]?.[g.good] ?? 0, 9);
+      if (k.kind === 'need') expect(k.short == null).toBe(k.serves === true);
+      expect(k.tip[0]).toBe(k.name);
+      expect(k.tip.join(' ')).not.toMatch(/\bWP\b|D-\d{4}/);
+    }
+  });
+  it("prestigeBar.projected is the Prestige held after the week, and previewWeek's", () => {
+    expect(bar.projected).toBe(after.base.prestige.held);
+    expect(bar.projected).toBe(previewWeek(s).prestige.held);
+    expect(bar.free).toBe(bar.held - bar.inUse);
+    expect(bar.rungs.length).toBeGreaterThanOrEqual(3);
+    expect(bar.rungs.find(r => !r.paid)!.at).toBe(bar.next.at);
+  });
+  it('reads without changing the state or the rng', () => {
+    const rng = JSON.stringify(s.rng);
+    for (const m of allUnits(s)) { levelGate(s, m); }
+    levelSummary(s); pitXp(s); prestigeBar(s); previewMorale(s);
+    for (const n of Object.keys(BUILDINGS)) { buildingKey(s, n); costView(s, buildCost(n)); }
+    expect(JSON.stringify(s.rng)).toBe(rng);
+    expect(JSON.stringify(s)).toBe(before);
+  });
+  it('is made once per state object', () => {
+    expect(previewMorale(s)).toBe(morale);
+  });
+});
+
+describe('week/views: costs, the level gate, the Pit', () => {
+  it("a one-good cost's units times the good's value are the work it asks; several goods show the work", () => {
+    const s = clone(s0);
+    s.stock = { wood: 3, planks: 1, stone: 2 };
+    let one = 0, several = 0;
+    for (const n of Object.keys(BUILDINGS)) {
+      const c = buildCost(n), items = costView(s, c), mats = items.find(i => i.kind === 'goods');
+      if (c.wp > 0) {
+        expect(mats, n).toBeDefined();
+        if (c.materials.length === 1) { one++; expect(mats!.need * goodValue(c.materials[0]!)).toBeCloseTo(c.wp, 9); expect(mats!.have).toBe(s.stock[c.materials[0]!] ?? 0); }
+        else { several++; expect(mats!.need).toBe(c.wp); expect(mats!.have).toBeCloseTo(materialWp(s, c.materials), 9); expect(mats!.icons.length).toBe(c.materials.length); }
+        if (mats!.short) expect(mats!.tip.join(' ')).toMatch(/short/);
+      }
+      // red as shortOf reads it, every chip (the seed's missing units the Market sells: red only when that gold is short)
+      expect(items.some(i => i.short), n).toBe(shortOf(s, c).length > 0);
+    }
+    expect(one).toBeGreaterThan(0);
+    expect(several).toBeGreaterThan(0);
+    // a seed the stock lacks (a research yield step's cost): the Market sells the rest, so its chip is red only when that gold is short
+    const seeded = { prestige: 0, gold: 0, wp: 0, materials: [], seed: { good: 'wood', units: 5 }, tier: 1 };
+    for (const gold of [1e6, 0]) {
+      s.gold = gold;
+      const items = costView(s, seeded), chip = items.find(i => i.kind === 'seed')!;
+      expect(chip.need).toBeGreaterThan(chip.have);
+      expect(chip.short).toBe(gold === 0);
+      expect(items.some(i => i.short)).toBe(shortOf(s, seeded).length > 0);
+    }
+  });
+  it("levelGate.need is canLevelUp's gate", () => {
+    const s = clone(s0);
+    for (const m of allUnits(s)) {
+      const g = levelGate(s, m);
+      expect(g.ready).toBe(canLevelUp(m));
+      if (m.level < P.roster.maxLevel) expect(g.need).toBe(P.morale.forLevel[m.level + 1]);
+    }
+    const m = s.roster.mercs[0]!, need = P.morale.forLevel[m.level + 1]!;
+    m.xp = P.roster.xpToNext[m.level]!;
+    m.morale = need - 0.01;
+    expect(levelGate(s, m)).toMatchObject({ need, ready: false, xpFull: true, blockedBy: 'morale' });
+    expect(levelSummary(s).blocked.find(b => b.id === m.id)).toMatchObject({ need });
+    m.morale = need;
+    expect(levelGate(s, m)).toMatchObject({ ready: canLevelUp(m), blockedBy: null });
+    expect(levelGate(s, m).ready).toBe(true);
+    expect(levelSummary(s).ready).toContain(m.id);
+    m.xp = 0;
+    expect(levelGate(s, m).blockedBy).toBe(m.level > (levelGate(s, m).xp.support) ? 'morale' : 'xp');
+  });
+  it("a full squad's workers are away from their building's slots (and only then)", () => {
+    const s = clone(s0), q = s.quest.board[0]!;
+    const worker = Object.values(s.base.buildings).flatMap(b => (b.jobs[0]?.workers ?? []).map(id => ({ id, b: b.name })))[0]!;
+    const others = s.roster.mercs.map(m => m.id).filter(id => id !== worker.id).slice(0, q.size - 1);
+    s.quest.plan = { quest: q.id, squad: [worker.id, ...others.slice(0, Math.max(0, q.size - 2))] }; // one short: nobody away
+    expect(buildingKey(s, worker.b).away).not.toContain(worker.id);
+    const full = clone(s);
+    full.quest.plan.squad = [worker.id, ...others];
+    expect(full.quest.plan.squad.length).toBe(q.size);
+    expect(buildingKey(full, worker.b).away).toContain(worker.id);
+    expect(buildingKey(full, worker.b).wp).toBeLessThan(buildingKey(s, worker.b).wp + 1e-9);
+  });
+  it("pitXp is the Pit's work times the XP a work point", () => {
+    expect(pitXp(s0)).toBe(Math.round(pitOutput(s0) * P.captives.xpPerWp));
+  });
+});
+
+describe('week/views: a building making two goods', () => {
+  it("shows its top good's units under that good's icon, every good's in goods[]", () => {
+    const s = clone(s0);
+    s.base.buildings['Work Yard']!.ticks = ['wood', 'water'];
+    const k = buildingKey(s, 'Work Yard'), after = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;
+    const made = after.base.made['Work Yard'] ?? {};
+    expect(Object.values(made).filter(x => x > 0).length).toBe(2);
+    const top = Object.entries(made).sort((x, y) => y[1] - x[1])[0]!;
+    expect(k.goods[0]!.good).toBe(top[0]);
+    expect(k.icon).toBe(GOOD_GLYPH[top[0]]);
+    expect(k.value).toBeCloseTo(top[1], 9);
+    for (const g of k.goods) expect(g.units, g.good).toBeCloseTo(made[g.good] ?? 0, 9);
+  });
+});
+
+describe('data/icons: every good has its own picture', () => {
+  it('every ledger good has a glyph, and no two goods share one', () => {
+    expect(GOOD_NAMES.filter(g => !GOOD_GLYPH[g])).toEqual([]);
+    const seen = new Map<string, string>();
+    for (const g of GOOD_NAMES) {
+      expect(seen.get(GOOD_GLYPH[g]!), `${g} shares ${GOOD_GLYPH[g]}`).toBeUndefined();
+      seen.set(GOOD_GLYPH[g]!, g);
+    }
+  });
+  it('the build materials all differ (the Build cost chip)', () => {
+    const mats = Object.keys(LEDGER.buildMaterials);
+    expect(new Set(mats.map(m => GOOD_GLYPH[m])).size).toBe(mats.length);
+  });
+});
