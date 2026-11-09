@@ -521,7 +521,7 @@ export function moraleLevelFor(morale: number): number {
 }
 
 /** A room's (cell's) relic adds slot score ÷ 3 to its occupant (balance.md; mercs.md "What the score does"). */
-function roomRelicMorale(s: GameState, u: Merc): number {
+export function roomRelicMorale(s: GameState, u: Merc): number {
   const h = s.base.buildings[u.thrall ? 'Captive Quarters' : 'Dormitory'];
   const i = h?.rooms.findIndex(r => r.occupant === u.id) ?? -1;
   if (i < 0) return 0;

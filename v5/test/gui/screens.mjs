@@ -74,7 +74,7 @@ const cap = page.locator('h3:has-text("Thralls") + .scroll tr.click').first();
 if (await cap.count()) { await cap.click(); await page.waitForSelector('.mcard'); await shot('merc-thrall'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
 await door('Unknowns', 'h2:has-text("Unknowns")'); await shot('unknowns'); await back();
 await door('Needs', 'h2:has-text("Needs")'); await shot('needs');
-await click('button:has-text("Access")'); await page.waitForSelector('h3:has-text("who gets")'); await shot('needs-tab'); await back();
+await click('[data-testid="need-Food"]'); await page.waitForSelector('[data-testid="need-drawer"]'); await shot('needs-tab'); await page.keyboard.press('Escape'); await back(); // a need's dial opens its Drawer
 await door('Stock', 'h2:has-text("Stock")'); await shot('stock');
 await click('.seg button:has-text("Relics")'); await shot('stock-relics');
 await click('.seg button:has-text("Materials")'); await shot('stock-materials'); await back();
