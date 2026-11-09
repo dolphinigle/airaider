@@ -75,7 +75,7 @@ for (const g of ['water', 'vegetables', 'linen']) check((await page.locator(`[da
 await shot('base-group-open', false);
 // every group open: the panel stays narrow and scrolls inside itself
 for (let i = 0; i < nHeads; i++) { const h = heads().nth(i); if ((await h.getAttribute('aria-expanded')) === 'false') await h.click(); }
-// D-0483: a header is its own goods' (no group of ration goods alone): every open group lists a good of its own
+// D-0484: a header is its own goods' (no group of ration goods alone): every open group lists a good of its own
 const bare = await page.locator('[data-testid="goods"] .rp-group').evaluateAll(gs => gs.filter(g => !g.querySelector('.rp-good')).map(g => g.getAttribute('data-testid')));
 check(bare.length === 0, `every group holds a good beyond the rations (${bare.join(', ') || 'none bare'})`);
 const pw = (await page.locator('[data-testid="respanel"]').boundingBox()).width;
@@ -182,7 +182,7 @@ await page.waitForTimeout(250);
 const PW = await width();
 const pb = await page.locator('[data-testid="respanel"]').boundingBox(), sb = await page.locator('.stagecol').boundingBox();
 check(!!pb && !!sb && pb.y + pb.height <= sb.y + 1, 'at 420 px the panel sits above the screen');
-await heads().first().click(); // the first group this save shows (a group of ration goods alone is left out, D-0483)
+await heads().first().click(); // the first group this save shows (a group of ration goods alone is left out, D-0484)
 await sameWidth(PW, 'at 420 px, a group pressed');
 await click('[data-testid="respanel"] .rp-head');
 await sameWidth(PW, 'at 420 px, the details shown');

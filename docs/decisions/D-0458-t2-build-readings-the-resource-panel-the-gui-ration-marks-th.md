@@ -5,7 +5,7 @@ status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-08
 decided-by: claude        # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
-superseded-by: D-0483     # item 2 only (the panel's press: Goods groups with arrows and a details line, not the in-place GoodsTable); the rest stands
+superseded-by: D-0483     # item 2 (the panel's press: Goods groups with arrows and a details line, not the in-place GoodsTable); D-0484 (via D-0483) replaces item 1's group rows and item 3's CLI Goods line and its engine read (goodsView); the rest stands
 evidence: [E-0123, E-0124]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---

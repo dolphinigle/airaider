@@ -192,7 +192,7 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
   const toStock = stockOpener(s, cs, act, send);
   const change = (c: number, weeks: number | null, low: boolean, out: boolean) => !plan ? null
     : <span className={`rp-d${low ? ' low' : c > 1e-9 ? ' up' : ''}`}>{out && c <= 1e-9 ? 'OUT' : signed(c)}{weeks != null ? ` · ${weeks} wk` : ''}</span>;
-  const groups = goodsView(s, expected); // the Goods: the stock beyond the rations, each header over its own goods (D-0483)
+  const groups = goodsView(s, expected); // the Goods: the stock beyond the rations, each header over its own goods (D-0484)
   const setGroup = (name: string, on: boolean, short: boolean): void => setPicked(p => {
     const n = { ...p, [name]: { open: on, short } };
     try { localStorage.setItem(GROUPS, JSON.stringify(n)); } catch { /* storage off: the panel still works this session */ }

@@ -5,7 +5,7 @@ status: accepted
 date: 2026-11-04
 decided-by: designer
 supersedes: []
-superseded-by:
+superseded-by: D-0484     # the implementation detail "always show Food" only (the Food ration row shows it; a Food goods group only while it holds a non-ration food); the rest stands
 evidence: [E-0063]
 sources: []
 ---

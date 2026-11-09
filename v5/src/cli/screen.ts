@@ -32,7 +32,7 @@ function rationLine(s: GameState): string {
 }
 const sign = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r1(Math.abs(n))}`; // the magnitude rounded, as the GUI's
 /**
- * D-0348, D-0483: the Goods beyond the rations (goodsView, the GUI left bar's group headers): each group's own goods' total and, while
+ * D-0348, D-0484: the Goods beyond the rations (goodsView, the GUI left bar's group headers): each group's own goods' total and, while
  * planning, this week's expected change, the soonest weeks left and LOW while one of them is short; the ration goods only on the line above.
  */
 function goodsLine(s: GameState): string {

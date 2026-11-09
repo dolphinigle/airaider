@@ -317,7 +317,7 @@ describe('D-0451, D-0452: the stock view (the resource panel, the Stock screens,
     // outside planning (null): the stock alone, no change
     expect(stockView(s, null).goods.every(x => x.net === 0)).toBe(true);
   });
-  it('D-0483: the Goods are the stock beyond the rations: a header counts its own goods alone, a group of ration goods alone is left out', () => {
+  it('D-0484: the Goods are the stock beyond the rations: a header counts its own goods alone, a group of ration goods alone is left out', () => {
     const s = newGame({ seed: 7 }); // the opening holds the five ration goods only: no Goods group
     expect(goodsView(s)).toEqual([]);
     s.stock.fruit = 3; // Food beside the vegetables ration: the header is the fruit's, the vegetables named, never counted

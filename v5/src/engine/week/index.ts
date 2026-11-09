@@ -330,7 +330,7 @@ export function stockView(s: GameState, expected: WeekPreview | null = previewWe
 
 export interface GoodsGroupView { name: string; total: number; change: number; weeks: number | null; low: boolean; goods: GoodLine[]; rations: string[] }
 /**
- * D-0483: the Goods, the stock beyond the five rations (the GUI's left bar under the Rations, the text UI's Goods header line):
+ * D-0484 (D-0483): the Goods, the stock beyond the five rations (the GUI's left bar under the Rations, the text UI's Goods header line):
  * stockView's groups less the goods a ration row holds (rationView's, shown once, there), a good no group holds under Other. Each
  * group's total, change and `low` are its own goods' alone: total and change summed, `weeks` the soonest of its goods', `low` while
  * any of them is. `rations`: the group's goods that sit in the Rations (named, never counted). A group whose goods are all rations

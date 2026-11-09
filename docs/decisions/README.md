@@ -354,7 +354,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0345](D-0345-rolled-skill-slots-concentrate-on-three-and-four.md) | Rolled skill slots concentrate on three and four | accepted | designer | 2026-11-04 |
 | [D-0346](D-0346-skill-attributes-scale-effective-level-by-five-percent-per-p.md) | Skill attributes scale effective level by five percent per point | accepted | designer | 2026-11-04 |
 | [D-0347](D-0347-the-first-recruiter-slot-requires-inn-tier-two.md) | The first Recruiter slot requires Inn tier two | superseded → D-0349 | designer | 2026-11-04 |
-| [D-0348](D-0348-the-top-bar-shows-summed-key-goods-categories.md) | The top bar shows summed key goods categories | accepted | designer | 2026-11-04 |
+| [D-0348](D-0348-the-top-bar-shows-summed-key-goods-categories.md) | The top bar shows summed key goods categories | accepted → D-0484 | designer | 2026-11-04 |
 | [D-0349](D-0349-the-opening-has-three-buildings-and-the-inn-is-built-before-.md) | The opening has three buildings and the Inn is built before staffing | superseded → D-0352 | designer | 2026-11-04 |
 | [D-0350](D-0350-show-expected-home-results-before-ending-the-week.md) | Show expected home results before ending the week | superseded → D-0351 | designer | 2026-11-04 |
 | [D-0351](D-0351-show-the-weekly-forecast-in-stock-instead-of-base.md) | Show the weekly forecast in Stock instead of Base | accepted | designer | 2026-11-04 |
@@ -489,5 +489,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0480](D-0480-opening-stock-wood-16-to-22-and-herbs-3-to-4-5-medicine-out-.md) | "Opening stock: wood 16 to 22 and herbs 3 to 4.5 (Medicine out stays rare, the opening wood wall)" | accepted | claude | 2026-11-09 |
 | [D-0481](D-0481-auto-player-the-starting-crew-is-never-dismissed.md) | "Auto-player: the starting crew is never dismissed" | accepted | claude | 2026-11-09 |
 | [D-0482](D-0482-auto-player-leave-need-rationing-counts-the-recipes-draw-and.md) | "Auto-player: leave-need rationing counts the recipes' draw and reads the Week plan's fed shares before End week" | accepted | claude | 2026-11-09 |
-| [D-0483](D-0483-the-left-bar-s-goods-stock-groups-with-arrows-that-open-thei.md) | "The left bar's Goods: stock groups with arrows that open their goods, short groups open by themselves, a row opens the Stock, the head toggles a details line at one fixed width" | accepted | claude | 2026-11-09 |
+| [D-0483](D-0483-the-left-bar-s-goods-stock-groups-with-arrows-that-open-thei.md) | "The left bar's Goods: stock groups with arrows that open their goods, short groups open by themselves, a row opens the Stock, the head toggles a details line at one fixed width" | accepted → D-0484 | claude | 2026-11-09 |
+| [D-0484](D-0484-the-left-bar-s-goods-are-the-stock-beyond-the-rations-goodsv.md) | "The left bar's Goods are the stock beyond the rations: goodsView's groups, each header over its own goods, a group of ration goods alone left out, read by the CLI header's Goods line too" | accepted | claude | 2026-11-09 |
 <!-- index:end -->
