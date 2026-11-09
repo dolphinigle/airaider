@@ -3,8 +3,8 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, bannerLines, choices, goodsView, isHalt, rationView, topBar } from '../engine/index';
-import { BUILDINGS } from '../engine/data';
+import { NEED_OF, P, bannerLines, choices, goodsView, isHalt, levelSummary, prestigeBar, rationView, topBar } from '../engine/index';
+import { BUILDINGS, JOBS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
 import { ROSTER_SCREENS } from './screens/roster';
@@ -14,11 +14,17 @@ import { CONTRACT_SCREENS } from './screens/contracts';
 
 export { mercLine } from './screens/common';
 
-/** D-0320 top bar: Week, Gold, Prestige, Morale, Terror, Level cap; D-0426: the season, week of the year and the winter forecast. */
+/**
+ * D-0320 top bar: Week, Gold, Prestige held (in use, free; while planning, → the projection after this week), the next rung, Morale
+ * and how many can level (levelSummary, the GUI's "▲N can level"), Terror only with thralls, Level cap; D-0426: the season, week of
+ * the year and the winter forecast.
+ */
 export function header(s: GameState): string {
-  const b = topBar(s), p = b.prestige;
-  const pres = p ? `Prestige ${p.held} (in use ${p.inUse}, free ${p.held - p.inUse})` : 'Prestige closed (build the Library)';
-  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · Next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''} · Morale ${r1(b.morale)} · Terror ${b.terror == null ? '- (no thralls)' : r1(b.terror)} · Level cap ${b.levelCap}\n${b.calendar.label}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\n${goodsLine(s)}`;
+  const b = topBar(s), p = b.prestige, plan = s.phase === 'plan';
+  const pres = p ? `Prestige ${p.held} (${p.inUse} in use, ${p.held - p.inUse} free)${plan ? ` → ${prestigeBar(s).projected}` : ''}` : 'Prestige closed (build the Library)';
+  const goal = `next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''}`;
+  const lv = levelSummary(s).ready.length;
+  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres}; ${goal} · Morale ${r1(b.morale)} · ${lv} can level${b.terror == null ? '' : ` · Terror ${r1(b.terror)}`} · Level cap ${b.levelCap}\n${b.calendar.label}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\n${goodsLine(s)}`;
 }
 
 /**
@@ -59,18 +65,37 @@ function effectOf(s: GameState, building: string, w?: { unit: string; note?: str
   return ({ Inn: 'recruits (Strangers at the Inn next week)', Market: 'opens the full stall and its premium tickets', 'Training Ground': 'teaches its students', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[building] ?? 'its effect';
 }
 
+const arrow = (d: number): string => (d > 0.05 ? ` ▲${r1(d)}` : d < -0.05 ? ` ▼${r1(-d)}` : '');
+const plus = (d: number): string => `${d > 0 ? '+' : d < 0 ? '−' : '±'}${Math.abs(d)}`;
+/**
+ * The report's first line (the GUI's result strip): gold with the week's change (the report's gold as the week resolved, so the
+ * planning's buys are not counted), Prestige and the mercs' mean Morale with their change (the week's history lines), and how many
+ * can level now (levelSummary). An old save's report, or a week with no line before it, prints the totals alone.
+ */
+function resultLine(s: GameState): string {
+  const r = s.report!, h = s.history.find(x => x.week === r.week), was = s.history.find(x => x.week === r.week - 1);
+  const gold = r.gold ? `gold ${plus(r.gold.after - r.gold.before)}` : `gold ${s.gold}`; // the week's own change, as the report's Gold line
+  const pres = `◆ ${r.prestige.held}${was ? ` (${plus(r.prestige.held - was.prestigeHeld)})` : ''}`;
+  const morale = h ? `Morale ${r1(h.moraleAvg)}${was ? arrow(h.moraleAvg - was.moraleAvg) : ''}` : '';
+  return `Result: ${[gold, pres, morale, `${levelSummary(s).ready.length} can level`].filter(Boolean).join(' · ')}`;
+}
+
 const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   report: s => {
     const r = s.report;
     if (!r) return ['(no report)'];
+    // a Job's name only where the building shows more than one role this week (a single-Job building names none; the
+    // Training Ground's Trainer and its lesson Students keep theirs), the rule the Base and Job board follow
+    const roles = (b: string) => new Set([...(JOBS[b] ?? []).map(j => j.name), ...r.work.filter(w => w.building === b).map(w => w.job)]).size;
     return [
+      resultLine(s),
       `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})` : ' · no quest'}`,
       ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
       ...r.bubbles.map(b => `  "${b.line}" (${unitName(s, b.unit)})`),
-      ...r.work.map(w => `  ${unitName(s, w.unit)} (${w.job} @ ${w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
+      ...r.work.map(w => `  ${unitName(s, w.unit)} (${roles(w.building) > 1 ? `${w.job} @ ${w.building}` : w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
       `  Morale: ${r.morale.map(m => `${unitName(s, m.unit)} ${r1(m.before)}→${r1(m.after)} (Lv${m.level})`).join(', ')}`,
-      `  Wages ${r.wages} · Prestige ${r.prestige.held} (in use ${r.prestige.inUse})`,
+      `  Wages ${r.wages} · Prestige ${r.prestige.held} (${r.prestige.inUse} in use, ${r.prestige.held - r.prestige.inUse} free)`,
       ...r.lines.map(l => '  ' + l),
     ];
   },

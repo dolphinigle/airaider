@@ -7,7 +7,7 @@ import {
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   equipText, hungerStatus, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines,
 } from '../../engine/index';
-import { mercLine, r1, type Render } from './common';
+import { gateText, mercLine, r1, type Render } from './common';
 
 /** Met Strangers, and why one can't be hired or kept now (E-0039 playtest: the hire choice just vanished when the rooms were full). */
 export function metLines(s: GameState): string[] {
@@ -34,7 +34,7 @@ function mercCard(s: GameState, m: Merc): string[] {
   const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k)); // D-0332: battle skills sit in the skills list too
   return [
     mercLine(s, m),
-    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · next level needs ${m.thrall ? 'Terror' : 'Morale'} ${P.morale.forLevel[m.level + 1] ?? '-'} (has ${r1(m.morale)}) · wage ${wage(m)} · joined week ${m.joined}`,
+    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · ${gateText(s, m)} · wage ${wage(m)} · joined week ${m.joined}`,
     ...(xpBar(m).why ? [`  XP bar (D-0390, one level held): ${xpBar(m).why}`] : []),
     ...hungerStatus(m).map(h => `  ${h.text} (D-0426, D-0449)`),
     `  ${m.backstory}`,
