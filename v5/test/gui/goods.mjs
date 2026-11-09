@@ -140,12 +140,26 @@ await click(`[data-testid="good-${good}"]`);
 await page.waitForSelector('tr.focusrow');
 check((await page.locator(`tr.focusrow[data-good="${good}"]`).count()) === 1, 'from the Roster, a good opens the Stock on it');
 
-// 6. a short good: its group opens by itself, the row in red
+// 6. a short good: its group opens by itself, the row in red (6b: and a stored pick does not hide it)
 await load('goods-short.json');
 if (SHORT) {
   const row = page.locator(`[data-testid="good-${SHORT}"]`);
   check((await row.count()) === 1 && (await row.evaluate(e => e.classList.contains('low'))), `the short good (${SHORT}) shows without a press, marked low`);
   await shot('short-open', false);
+  // 6b. a stored pick does not hide a short: a group the player closed while calm opens by itself once a good in it runs short, and a
+  // short group the player closes keeps a red header (the pick is stamped with the short state it was made in; nothing cleared here)
+  const sg = (await row.locator('xpath=ancestor::div[starts-with(@data-testid,"group-")][1]').getAttribute('data-testid')).replace(/^group-/, '');
+  await page.evaluate(g => localStorage.setItem('airaider.v5.goodsgroups', JSON.stringify({ [g]: { open: false, short: false } })), sg);
+  await page.reload();
+  await click('button:has-text("Continue")');
+  await page.waitForSelector('[data-testid="goods"]');
+  check((await page.locator(`[data-testid="good-${SHORT}"]`).count()) === 1, `closed while calm, the ${sg} group opens by itself for the short ${SHORT}`);
+  await click(`[data-testid="group-${sg}"] .rp-ghead`);
+  await page.reload();
+  await click('button:has-text("Continue")');
+  await page.waitForSelector('[data-testid="goods"]');
+  const sh = page.locator(`[data-testid="group-${sg}"] .rp-ghead`);
+  check((await sh.getAttribute('aria-expanded')) === 'false' && (await sh.evaluate(e => e.classList.contains('low'))), `closed while short, the ${sg} group stays closed after a reload with its header red`);
 } else check(false, 'no --short good passed (goods-save.ts prints it)');
 
 // 7. the board: the rows are plain (the Stock is not a step away), and it still renders
