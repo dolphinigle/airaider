@@ -4,7 +4,7 @@
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { NEED_OF, P, bannerLines, choices, goodsView, isHalt, levelSummary, prestigeBar, rationView, topBar } from '../engine/index';
-import { BUILDINGS } from '../engine/data';
+import { BUILDINGS, JOBS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
 import { ROSTER_SCREENS } from './screens/roster';
@@ -84,12 +84,15 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   report: s => {
     const r = s.report;
     if (!r) return ['(no report)'];
+    // a Job's name only where the building shows more than one role this week (a single-Job building names none; the
+    // Training Ground's Trainer and its lesson Students keep theirs), the rule the Base and Job board follow
+    const roles = (b: string) => new Set([...(JOBS[b] ?? []).map(j => j.name), ...r.work.filter(w => w.building === b).map(w => w.job)]).size;
     return [
       resultLine(s),
       `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})` : ' · no quest'}`,
       ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
       ...r.bubbles.map(b => `  "${b.line}" (${unitName(s, b.unit)})`),
-      ...r.work.map(w => `  ${unitName(s, w.unit)} (${w.job} @ ${w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
+      ...r.work.map(w => `  ${unitName(s, w.unit)} (${roles(w.building) > 1 ? `${w.job} @ ${w.building}` : w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
       `  Morale: ${r.morale.map(m => `${unitName(s, m.unit)} ${r1(m.before)}→${r1(m.after)} (Lv${m.level})`).join(', ')}`,
       `  Wages ${r.wages} · Prestige ${r.prestige.held} (${r.prestige.inUse} in use, ${r.prestige.held - r.prestige.inUse} free)`,

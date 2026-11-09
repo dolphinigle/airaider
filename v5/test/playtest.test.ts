@@ -352,8 +352,8 @@ describe('E-0042 playtest round 7 fixes', () => {
     s.report = { week: 1, quest: null, bubbles: [], made: {}, used: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
       work: [{ unit: m.id, building: 'Smithy', job: 'Smith', wp: 1, made: {} }, { unit: m.id, building: 'Training Ground', job: 'Trainer', wp: 1, made: {} }] };
     const out = renderScreen(s, []);
-    expect(out).toMatch(/Smith @ Smithy\): 1 WP → made nothing/);
-    expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → teaches its students/);
+    expect(out).toMatch(/\(Smithy\): 1 WP → made nothing/); // a single-Job building names no Job (2026-11-09)
+    expect(out).toMatch(/\(Training Ground\): 1 WP → teaches its students/);
     expect(out).not.toMatch(/its effect/);
   });
 });

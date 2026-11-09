@@ -36,7 +36,7 @@ function workerText(s: GameState, b: BuildingState, k: number, id: string, gone:
   const def = JOBS[b.name]![k]!, m = unit(s, id), off = gone.has(id) ? ' (away)' : '';
   if (!m || !def.skill) return `${m?.name ?? id}${off}`;
   const lv = r1(trainedLevel(m, def.skill)), eff = r1(effLevel(m, def.skill));
-  const wp = def.kind === 'worker' ? ` · ${r1(jobOutput(s, id, b.name, k))} WP` : '';
+  const wp = def.kind === 'worker' && !off ? ` · ${r1(jobOutput(s, id, b.name, k))} WP` : ''; // an away worker adds nothing this week
   return `${m.name} ${skillGlyph(def.skill)}${lv}${wp}${eff !== lv ? ` · works at ${eff} with ${levelWhy(m, def.skill)}` : ''}${off}`;
 }
 
@@ -63,7 +63,12 @@ function keyText(k: BuildingKey): string {
   if (k.kind === 'service' && (k.slots || k.wp)) return `${k.icon} ${r1(k.wp)}`;
   return '';
 }
-const keyOf = (s: GameState, b: BuildingState): string => { const k = buildingKey(s, b.name); return k.idle ? '' : keyText(k); };
+/** The key number, or, when every assigned worker is away (squad, loan, lesson), that it makes nothing this week (buildingKey's idle and away). */
+const keyOf = (s: GameState, b: BuildingState): string => {
+  const k = buildingKey(s, b.name);
+  if (!k.idle) return keyText(k);
+  return b.jobs.some(j => j.workers.length) ? `makes nothing this week${k.away.length ? ` (${k.away.length} away)` : ''}` : '';
+};
 
 const BASE: Render = s => {
   const out = byPos(s).map((b, i) => {
