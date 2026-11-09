@@ -53,7 +53,7 @@ function KeyNumber({ s, name }: { s: GameState; name: string }) {
     ? <span className={`bs-big${k.serves ? '' : ' short'}`}><span className="bs-ic" aria-hidden="true">{k.serves ? k.icon : '❗'}</span><span className="bs-word">{k.serves ? `serves ${k.need}` : `${k.need} not served`}</span></span>
     : k.kind === 'housing'
       ? <span className="bs-big"><span className="bs-ic" aria-hidden="true">{k.icon}</span><span className="bs-n">{k.value}/{k.slots}</span></span>
-      : <span className="bs-big"><span className="bs-ic" aria-hidden="true">{k.icon}</span><span className="bs-n">{k.kind === 'service' ? '' : '+'}<CountUp n={k.value} /></span><span className="bs-unit">/ wk</span>
+      : <span className="bs-big"><span className="bs-ic" aria-hidden="true">{k.icon}</span><span className="bs-n">{k.kind === 'goods' ? '+' : ''}<CountUp n={k.value} /></span>{k.kind !== 'prestige' && <span className="bs-unit">/ wk</span>}
         {Math.abs(k.value - k.last) > 0.05 && <span className={`bs-d ${k.value > k.last ? 'up' : 'down'}`} {...tip(['Against last week', `${num(k.last)} → ${num(k.value)}`])}>{signed(k.value - k.last)}</span>}</span>;
   const [value, last] = k.kind === 'need' ? [k.wp, k.lastWp] : [k.value, k.last];
   const tone = k.kind === 'prestige' ? 'prestige' : k.kind === 'need' ? 'morale' : 'ok';

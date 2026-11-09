@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import {
   P, buildingKey, canLevelUp, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, moraleParts, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
 } from '../src/engine';
-import { buildCost, goodValue, makeBuilding, shortOf } from '../src/engine/base';
+import { buildCost, goodValue, makeBuilding, shortOf, treeOf } from '../src/engine/base';
 import type { Relic, Want } from '../src/engine/types';
 import { materialWp } from '../src/engine/base/rules';
 import { BUILDINGS, DREADS, GOOD_GLYPH, GOOD_NAMES, LEDGER } from '../src/engine/data';
@@ -209,6 +209,29 @@ describe('week/views: a good stopped for want of an input', () => {
     const s = kitchen(50), k = buildingKey(s, 'Kitchen');
     expect(k.blocked).toEqual([]);
     expect(k.value).toBeGreaterThan(0);
+  });
+  it('is empty when the good reached its target and was then eaten, with its inputs in stock', () => {
+    // a Tailor making linen (flax) to 1; linen is a ration good, so the week's needs eat some after it is made
+    const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
+    const b = makeBuilding('Tailor', 30);
+    b.ticks = ['linen']; b.targets = { linen: 1 }; b.jobs[0]!.workers = [id];
+    s.base.buildings.Tailor = b;
+    s.stock.flax = 50; s.stock.linen = 0;
+    const g = previewWeek(s).goods.find(x => x.good === 'linen')!;
+    expect(g.made).toBeCloseTo(1, 9); // made up to its target ...
+    expect(g.after).toBeLessThan(1 - 1e-6); // ... then eaten back under it by the week's end
+    expect(buildingKey(s, 'Tailor').blocked).toEqual([]);
+  });
+  it('names a ticked good whose input is missing while another ticked good takes all the work', () => {
+    const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
+    const b = makeBuilding('Workshop', 30), rope = treeOf('Workshop').find(n => n.kind === 'yield' && n.good === 'rope')!;
+    for (let n: typeof rope | undefined = rope; n; n = treeOf('Workshop').find(x => x.id === n!.parent)) b.nodes[n.id] = 1;
+    b.ticks = ['woodenware', 'rope']; b.targets = { rope: 5 }; b.jobs[0]!.workers = [id];
+    s.base.buildings.Workshop = b;
+    s.stock.wood = 500; s.stock.flax = 0; s.stock.rope = 0; s.stock.woodenware = 1;
+    const k = buildingKey(s, 'Workshop'), made = previewWeek(s).goods.find(x => x.good === 'woodenware')!;
+    expect(made.made).toBeGreaterThan(0); // the woodenware took the week's work
+    expect(k.blocked).toEqual([{ good: 'rope', icon: GOOD_GLYPH.rope, needs: ['flax'], icons: [GOOD_GLYPH.flax] }]);
   });
   it('is empty for a building that is not a goods building', () => {
     for (const n of Object.keys(s0.base.buildings)) if (buildingKey(s0, n).kind !== 'goods') expect(buildingKey(s0, n).blocked, n).toEqual([]);
