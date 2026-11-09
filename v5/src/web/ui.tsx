@@ -6,7 +6,7 @@ import { useState, type ReactNode } from 'react';
 import type { Choice, Merc } from '../engine/types';
 import { isBattleSkill, type SkillName } from '../engine/data';
 import { SkillStar, StarRow, type StarSize } from './icons';
-import { tip } from './kit/tip';
+import { tip, type TipLines } from './kit/tip';
 import { BATTLE_CM, SKILL_ICON, SPLASH_CM, initials, mercImg, postureFactor, unitCm, type Pose } from './look';
 
 export type Send = (c: Choice) => void;
@@ -84,11 +84,11 @@ export function HpBar({ hp, max, foe }: { hp: number; max: number; foe?: boolean
 
 /** A button for one listed choice; disabled (with a reason) when the engine did not list it. Its tip (kit/tip.ts): `title`, else the
  * choice's label when the button shows other words; disabled, the reason. A tip that would repeat the button's own text is left out. */
-export function ChoiceBtn({ c, send, kind, children, why, title }: { c: Choice | undefined; send: Send; kind?: string; children?: ReactNode; why?: string; title?: string }) {
+export function ChoiceBtn({ c, send, kind, children, why, title, more }: { c: Choice | undefined; send: Send; kind?: string; children?: ReactNode; why?: string; title?: string; more?: TipLines }) {
   const shown = children ?? c?.label ?? why;
   const line = c ? (title ?? c.label) : why;
   return (
-    <button type="button" className={`btn${kind ? ' ' + kind : ''}`} disabled={!c} {...tip([line !== shown && line], { named: true })} onClick={() => c && send(c)}>
+    <button type="button" className={`btn${kind ? ' ' + kind : ''}`} disabled={!c} {...tip([line !== shown && line, ...(more ?? [])], { named: true })} onClick={() => c && send(c)}>
       {shown}
     </button>
   );

@@ -4,14 +4,14 @@
 // tick and this week's ghost, Level up or the missing piece); vitals; five attribute tiles; ability tiles (weak ones half size);
 // one bar a skill with its ⬆ star-up; traits and injuries as an icon grid; the room (cell) and equipped relic sockets; Dismiss and
 // every other listed choice in the ⋯ menu. Thralls use the same card (Terror for Morale). Numbers come from engine reads
-// (levelGate, moraleParts, xpBar, skillBar, power, fightMerc, attrText, starUpRows, costView, hungerStatus, captivePrice).
+// (levelGate, levelUpPreview, moraleParts, xpBar, skillBar, power, fightMerc, attrText, attrEffects, starUpRows, costView, hungerStatus, captivePrice).
 
 import { useState } from 'react';
 import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ABILITIES, ATTRS, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import {
-  P, ELEMENT_GLYPH, TYPE_GLYPH, abilityLevel, attrBonus, attrFrom10, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
-  findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
+  P, ELEMENT_GLYPH, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
+  findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, voiceExamples, wage, worthOf, type StarUpRow,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
@@ -93,13 +93,13 @@ function Bio({ m, voice = false }: { m: Merc; voice?: boolean }) {
 function LevelBlock({ s, m, lv, send }: { s: GameState; m: Merc; lv?: Choice; send: Send }) {
   const g = levelGate(s, m), x = g.xp, terror = g.stat === 'Terror', icon = terror ? '⛓' : '🙂';
   const parts = moraleParts(s, m);
-  const needSum = Object.values(parts.needs).reduce((a, b) => a + b, 0);
   const short = g.need != null && g.morale < g.need;
   const moraleTip = [
     g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, g.need != null ? `Lv ${m.level + 1} needs ${num(g.need)}` : 'top level',
-    `${terror ? 'dreads' : 'needs'} ${num(needSum)}${parts.traits.length ? ` · traits ${sign(round1(parts.traits.reduce((a, t) => a + t.v, 0)))}` : ''}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.food ? ` · no Food ${sign(round1(parts.food))}` : ''}`,
+    `${terror ? 'dreads' : 'needs'} ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.food ? ` · no Food ${sign(round1(parts.food))}` : ''}`,
     terror ? 'Shared: the cells\' dreads serve every thrall alike' : null,
   ];
+  const up = g.ready ? levelUpPreview(s, m) : null, d = (ic: string, [a, b]: [number, number]): string => `${ic} ${num(a)} → ${num(b)}`;
   const missing = g.blockedBy === 'xp' ? `✦ ${num(x.xp)} / ${num(x.need ?? 0)}` : g.blockedBy === 'morale' && g.need != null ? `${icon} ${num(g.morale)} / ${num(g.need)}` : null;
   return (
     <div className="mc-level" data-testid="level-block">
@@ -112,7 +112,7 @@ function LevelBlock({ s, m, lv, send }: { s: GameState; m: Merc; lv?: Choice; se
           target={g.need ?? undefined} label={g.need == null ? num(g.morale) : short ? `${num(g.morale)} / ${num(g.need)}` : `${num(g.morale)} ✓`} tip={moraleTip} />
       </span>
       <span className="mc-lvbtn">
-        {g.ready && lv ? <ChoiceBtn c={lv} send={send} kind="go mc-glow">⤒ Level up</ChoiceBtn>
+        {g.ready && lv ? <ChoiceBtn c={lv} send={send} kind="go mc-glow" more={up ? [d('❤', up.hp), !m.thrall && d('🪙', up.wage), !m.thrall && d('⚔', up.power)] : undefined}>⤒ Level up</ChoiceBtn>
           : missing ? <span className="mc-lock" data-testid="level-lock" {...tip([`Lv ${m.level + 1}`, x.why || (g.blockedBy === 'xp' ? 'XP not full yet' : `needs ${g.stat} ${num(g.need ?? 0)}`)])}>🔒 {missing}</span>
             : null}
       </span>
@@ -137,7 +137,7 @@ function Vitals({ m }: { m: Merc }) {
 function Attrs({ m }: { m: Merc }) {
   return (
     <div className="mc-attrs" data-testid="attrs">{ATTRS.map((a: Attr) => {
-      const d = round1(attrBonus(m, a) * 100), k = round1(P.roster.skillAttr * attrFrom10(m, a) * 100), own = attrTenths(m, a, false);
+      const e = attrEffects(m, a), d = round1(e.own * 100), k = round1(e.skills * 100), own = attrTenths(m, a, false);
       return (
         <span key={a} className="mc-attr" {...tip([a, attrText(m, a), `${sign(d)}% ${ATTR_DOES[a]}`, `${sign(k)}% its skills`, own !== m.attrs[a] ? `rolled ${tenths(m.attrs[a])}` : null])}>
           <span className="mc-aic" aria-hidden="true">{ATTR_ICON[a]}</span><b>{tenths(attrTenths(m, a))}</b>
