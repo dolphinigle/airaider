@@ -106,13 +106,13 @@ await toBase();
 
 // the Yard's card opens the Pens; the Pit's card lists the lessons
 await click(".tile:has-text(\"Captives' Yard\") .bc-menu button"); // the cell opens the Pens; its ⋯ the card
-await page.waitForSelector('text=Open the Pens');
+await page.waitForSelector('[data-testid="yard-pens"]');
 await shot('yard-card');
-await click('button:has-text("Open the Pens")');
+await click('[data-testid="yard-pens"] button:has-text("Open")');
 await page.waitForSelector('text=Captives are free stock');
 await toBase();
 await click('.tile:has-text("Training Pit")');
-await page.waitForSelector('text=Captive lessons');
+await page.waitForSelector('[data-testid="pit-lessons"]');
 await shot('pit-card');
 await toBase();
 await click('[data-door="pens"]');

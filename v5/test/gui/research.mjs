@@ -148,10 +148,10 @@ for (const width of [1280, 1024, 420]) {
   await click('[data-building="Mine"] .lnk:has-text("card")');
   await page.waitForSelector('[data-testid="card-upgrades"]');
   check((await page.locator('.unode, .rnode, .utree').count()) === 0, 'the building card has no upgrade list');
-  check(/can buy · ∞ \d+ boost/.test(await page.locator('[data-testid="card-upgrades"]').innerText()), 'the card sums up "k can buy · ∞ m boosts"');
+  check(/can buy · ∞ \d+ boost/.test(await page.locator('[data-testid="card-upgrades"] button').getAttribute('data-tip')), 'the card sums up "k can buy · ∞ m boosts" (the 🌳 Upgrades tip)');
   await noSideScroll('the building card');
   await shot('card');
-  await click('[data-testid="card-upgrades"] button:has-text("Upgrades on Research")');
+  await click('[data-testid="card-upgrades"] button'); // 🌳 Upgrades
   await page.waitForSelector('[data-panel="Mine"]');
   await page.waitForTimeout(200);
   check(await page.locator('[data-building="Mine"]').evaluate(el => { const r = el.getBoundingClientRect(); return r.top >= 0 && r.bottom <= window.innerHeight; }), '"Upgrades on Research" opens Research with the Mine open and in view');

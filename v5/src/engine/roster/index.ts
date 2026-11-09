@@ -505,6 +505,11 @@ export function slotScore(relic: Relic, wants: Want[]): number {
   for (const w of wants) score += relic.qualities.filter(q => q.group === w.group && q.value === w.value).reduce((a, q) => a + q.star, 0);
   return score;
 }
+/** A relic against a slot's wants (D-0299): which wants it holds (slotScore's match), how many, of how many, and its slot score (the fit). */
+export function slotFit(relic: Relic, wants: Want[]): { held: boolean[]; hits: number; of: number; score: number } {
+  const held = wants.map(w => relic.qualities.some(q => q.group === w.group && q.value === w.value));
+  return { held, hits: held.filter(Boolean).length, of: wants.length, score: slotScore(relic, wants) };
+}
 const traitSlotOf = (r: Relic): number => (r.traits ?? []).reduce((a, t) => a + (P.forge.traits[t]?.slot ?? 0), 0);
 
 // ------------------------------------------------------------ tickets, values, sales (quests.md "Tickets", "The Market")

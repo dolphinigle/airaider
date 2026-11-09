@@ -40,7 +40,7 @@ export function newBase(): BaseState {
   P.start.buildings.forEach((b, i) => { buildings[b] = makeBuilding(b, i); });
   return {
     buildings, research: [...START_RESEARCH], relicSlots: false,
-    lessons: [], prestige: { held: 0, entries: [], sources: {} }, noAccess: {}, flows: {}, output: {}, made: {}, madePlain: {}, madeMore: {},
+    lessons: [], prestige: { held: 0, entries: [], sources: {} }, noAccess: {}, flows: {}, output: {}, made: {}, madePlain: {}, madeMore: {}, starved: {},
   };
 }
 
