@@ -143,9 +143,10 @@ for (const width of [1280, 1024, 420]) {
   // 9. the tree's ⋯ opens the building card; its "Upgrades on Research" opens Research on that building again
   await click('[data-testid="rs-card"] button');
   await page.waitForSelector('[data-testid="card-upgrades"]');
-  await click('[data-testid="card-upgrades"] button:has-text("Upgrades on Research")');
+  check((await page.locator('.unode, .rnode, .utree').count()) === 0, 'the building card has no upgrade list');
+  await click('[data-testid="card-upgrades"] button'); // 🌳 Upgrades
   await page.waitForSelector('[data-testid="rs-tree"][data-building="Mess Hall"]');
-  check(true, '"Upgrades on Research" on the Mess Hall\'s card opens Research on the Mess Hall');
+  check(true, 'the 🌳 Upgrades button on the Mess Hall\'s card opens Research on the Mess Hall');
   await click('.shead button:has-text("Back")');
   await page.waitForSelector('.tile');
   const dorm = page.locator('[data-door="dorm"]');

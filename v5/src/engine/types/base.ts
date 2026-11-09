@@ -99,6 +99,9 @@ export interface BaseState {
   /** D-0453: per building and good made last week, the most extra units more output could have made (0: its make-until target or
    * short inputs, not WP, stopped it; absent: unbounded), set by runHomeWork: boostView caps a boost's gain there. */
   madeMore: Record<string, Record<string, number>>;
+  /** Per building, the ticked goods produce skipped last week for short inputs (below target, WP left when tried), each with the
+   * inputs short then, set by runHomeWork: the Building card's '⚠ needs' badge reads it off the projection (absent in an older save). */
+  starved?: Record<string, Record<string, string[]>>;
 }
 
 // ------------------------------------------------------------ commands (engine/base)

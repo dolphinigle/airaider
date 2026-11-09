@@ -2,9 +2,10 @@
 // without changing the state or drawing from s.rng.
 import { describe, expect, it } from 'vitest';
 import {
-  P, buildingKey, canLevelUp, choices, clone, costView, levelGate, levelSummary, moraleParts, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
+  P, buildingKey, canLevelUp, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, moraleParts, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
 } from '../src/engine';
-import { buildCost, goodValue, shortOf } from '../src/engine/base';
+import { buildCost, goodValue, makeBuilding, shortOf, treeOf } from '../src/engine/base';
+import type { Relic, Want } from '../src/engine/types';
 import { materialWp } from '../src/engine/base/rules';
 import { BUILDINGS, DREADS, GOOD_GLYPH, GOOD_NAMES, LEDGER } from '../src/engine/data';
 import { allUnits } from '../src/engine/util';
@@ -185,6 +186,64 @@ describe('week/views: a building making two goods', () => {
     expect(k.icon).toBe(GOOD_GLYPH[top[0]]);
     expect(k.value).toBeCloseTo(top[1], 9);
     for (const g of k.goods) expect(g.units, g.good).toBeCloseTo(made[g.good] ?? 0, 9);
+  });
+});
+
+describe('week/views: a good stopped for want of an input', () => {
+  /** s0 with a Kitchen making gruel (grain and water) to 20, worked by the Work Yard's first worker. */
+  function kitchen(grain: number): GameState {
+    const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
+    const b = makeBuilding('Kitchen', 30);
+    b.ticks = ['gruel']; b.targets = { gruel: 20 }; b.jobs[0]!.workers = [id];
+    s.base.buildings.Kitchen = b;
+    s.stock.water = 50; s.stock.grain = grain; s.stock.gruel = 0;
+    return s;
+  }
+  it('names the missing input while the work is left over, and End week makes none', () => {
+    const s = kitchen(0), k = buildingKey(s, 'Kitchen');
+    expect(k.blocked).toEqual([{ good: 'gruel', icon: GOOD_GLYPH.gruel, needs: ['grain'], icons: [GOOD_GLYPH.grain] }]);
+    const after = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;
+    expect(after.base.made.Kitchen?.gruel ?? 0).toBe(0);
+  });
+  it('is empty when the inputs are in stock, and the gruel is made', () => {
+    const s = kitchen(50), k = buildingKey(s, 'Kitchen');
+    expect(k.blocked).toEqual([]);
+    expect(k.value).toBeGreaterThan(0);
+  });
+  it('is empty when the good reached its target and was then eaten, with its inputs in stock', () => {
+    // a Tailor making linen (flax) to 1; linen is a ration good, so the week's needs eat some after it is made
+    const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
+    const b = makeBuilding('Tailor', 30);
+    b.ticks = ['linen']; b.targets = { linen: 1 }; b.jobs[0]!.workers = [id];
+    s.base.buildings.Tailor = b;
+    s.stock.flax = 50; s.stock.linen = 0;
+    const g = previewWeek(s).goods.find(x => x.good === 'linen')!;
+    expect(g.made).toBeCloseTo(1, 9); // made up to its target ...
+    expect(g.after).toBeLessThan(1 - 1e-6); // ... then eaten back under it by the week's end
+    expect(buildingKey(s, 'Tailor').blocked).toEqual([]);
+  });
+  it('names a ticked good whose input is missing while another ticked good takes all the work', () => {
+    const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
+    const b = makeBuilding('Workshop', 30), rope = treeOf('Workshop').find(n => n.kind === 'yield' && n.good === 'rope')!;
+    for (let n: typeof rope | undefined = rope; n; n = treeOf('Workshop').find(x => x.id === n!.parent)) b.nodes[n.id] = 1;
+    b.ticks = ['woodenware', 'rope']; b.targets = { rope: 5 }; b.jobs[0]!.workers = [id];
+    s.base.buildings.Workshop = b;
+    s.stock.wood = 500; s.stock.flax = 0; s.stock.rope = 0; s.stock.woodenware = 1;
+    const k = buildingKey(s, 'Workshop'), made = previewWeek(s).goods.find(x => x.good === 'woodenware')!;
+    expect(made.made).toBeGreaterThan(0); // the woodenware took the week's work
+    expect(k.blocked).toEqual([{ good: 'rope', icon: GOOD_GLYPH.rope, needs: ['flax'], icons: [GOOD_GLYPH.flax] }]);
+  });
+  it('is empty for a building that is not a goods building', () => {
+    for (const n of Object.keys(s0.base.buildings)) if (buildingKey(s0, n).kind !== 'goods') expect(buildingKey(s0, n).blocked, n).toEqual([]);
+  });
+});
+
+describe('roster/slotFit: a relic against a slot\'s wants', () => {
+  it("counts the wants it holds by slotScore's match and gives slotScore as the fit", () => {
+    const r = { craftsmanship: 2, traits: [], qualities: [{ group: 'Skill', value: 'Lore', star: 2 }, { group: 'Attribute', value: 'STR', star: 1 }] } as unknown as Relic;
+    const wants = [{ group: 'Skill', value: 'Lore' }, { group: 'Skill', value: 'Athletics' }] as unknown as Want[];
+    expect(slotFit(r, wants)).toEqual({ held: [true, false], hits: 1, of: 2, score: slotScore(r, wants) });
+    expect(slotFit(r, [])).toEqual({ held: [], hits: 0, of: 0, score: slotScore(r, []) });
   });
 });
 
