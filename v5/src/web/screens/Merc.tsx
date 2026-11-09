@@ -144,7 +144,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
           <div className="kv">
             <span>XP</span>
             <span className="row end">
-              <span className="bar" title={`${m.xp} / ${xpToNext(m)}`}><i style={{ width: `${xpPct}%` }} /></span>
+              <span className="xpbar" title={`${m.xp} / ${xpToNext(m)}`}><i style={{ width: `${xpPct}%` }} /></span>
               <span className="mono">{m.xp}/{xpToNext(m) === Infinity ? 'max' : xpToNext(m)}</span>
               <ChoiceBtn c={lv} send={send} kind="small go" why={!full ? 'XP not full yet' : `Needs ${mor} ${need ?? '–'}`}>⤒ Level up{lv ? ` to ${m.level + 1}` : ''}</ChoiceBtn>
               {bar.frozen ? <span className="chip warn" title={bar.why}>XP stopped: {mor} {r1(m.morale)} supports Lv {bar.support}</span>

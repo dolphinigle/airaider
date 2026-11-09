@@ -1,20 +1,21 @@
-// GUI check, the unit art (stage 8, D-0327): from a mid-game save (the auto-player's, made with the CLI into saves/, as screens.mjs),
+// GUI check, the unit art (stage 8, D-0327): from a mid-game save (the auto-player's, made with the CLI into --save, as screens.mjs),
 // the Roster (faces), a Merc card (splash and pose gallery), a battle mid-fight (an attack pose, and a bolt when the squad shoots
 // or casts), the Reward and the week's Report (work poses). Fails if any <img> on those screens did not load (naturalWidth 0).
 // Seed 3 at week 30 fields a squad of 3 with two archers and a fire caster. Screenshots: roster, merc, battle, reward, report.png.
-//   npx vite --port 5199 --strictPort &   (then)   node test/gui/art.mjs [--url http://localhost:5199] [--seed 3] [--weeks 30] [--out DIR]
+//   npx vite --port 5199 --strictPort &   (then)   node test/gui/art.mjs [--url http://localhost:5199] [--seed 3] [--weeks 30] [--out DIR] [--save PATH]
+// The save defaults to <out>/gui-art-<seed>-<weeks>.json (never saves/) and is reused when it already exists.
 // The AI stays off (the proxy is blocked): no model calls, no key. Exits 1 on a broken image or a console error.
 import { chromium } from 'playwright';
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { homedir } from 'node:os';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const URL = arg('--url', 'http://localhost:5199/'), SEED = arg('--seed', '3'), WEEKS = arg('--weeks', '30');
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const OUT = arg('--out', join(ROOT, 'test', 'screens', 'art')), SAVE = join(ROOT, 'saves', `gui-art-${SEED}-${WEEKS}.json`);
+const OUT = resolve(arg('--out', join(ROOT, 'test', 'screens', 'art'))), SAVE = resolve(arg('--save', join(OUT, `gui-art-${SEED}-${WEEKS}.json`)));
 mkdirSync(OUT, { recursive: true });
 mkdirSync(dirname(SAVE), { recursive: true });
 if (!existsSync(SAVE)) {
