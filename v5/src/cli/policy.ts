@@ -1074,10 +1074,14 @@ function wantedAccess(s: GameState): Map<string, Set<string>> {
   const walled = (m: Merc): boolean => m.level < P.roster.maxLevel && m.xp >= (P.roster.xpToNext[m.level] ?? Infinity);
   const order0 = [...s.roster.mercs].sort((a, b) => Number(walled(b)) - Number(walled(a)) || b.battle.length - a.battle.length || b.level - a.level);
   // D-0426: short Food is shared to the hungriest first, so nobody stays short P.food.leaveAt weeks in a row while others eat
+  // E-0135: Drink takes the same ladder (D-0449), so its rationing too: the thirstiest first
   const hungry = [...order0].sort((a, b) => (b.hunger ?? 0) - (a.hunger ?? 0));
+  const thirsty = [...order0].sort((a, b) => (b.thirst ?? 0) - (a.thirst ?? 0));
   for (const need of Object.values(NEED_OF)) {
     if (need === 'Keep' || need === 'Discipline') continue;
-    const order = need === 'Food' ? hungry : order0;
+    const leave = (LEAVE_NEEDS as readonly string[]).includes(need);
+    const order = need === 'Food' ? hungry : need === 'Drink' ? thirsty : order0;
+    const eaten = (g: string): boolean => need === 'Food' ? FOOD_GOODS.has(g) : isConsumed(g);
     const items = servedItems(s, need).filter(i => i.goods.length);
     if (!items.length) continue;
     for (const g of new Set(items.flatMap(i => i.goods))) {
@@ -1085,11 +1089,11 @@ function wantedAccess(s: GameState): Map<string, Set<string>> {
       // D-0446 (E-0112): a Food good is rationed from the stock on hand only: a keeper short of even part of its share is a short
       // week (P.food.fedShare 1), and last week's making need not come again (a Farm or Kitchen on another good: seed 3 lost 7 mercs
       // in weeks 64-70 with 46 vegetables in stock, every merc 3% short of fruit)
-      const supply = (s.stock[g] ?? 0) + (need === 'Food' && FOOD_GOODS.has(g) ? 0 : s.base.flows[g]?.made ?? 0);
+      const supply = (s.stock[g] ?? 0) + (leave && eaten(g) ? 0 : s.base.flows[g]?.made ?? 0);
       const keep = Math.floor(supply / draw + 1e-9);
       // all can have it, or nobody could (D-0426: an empty Food good comes off every basket while another Food good is in stock, so its
       // empty share does not leave everyone hungry: an item's share never moves while it stays ticked, base.md "Shortage")
-      const other = need === 'Food' && items.some(i => !i.goods.includes(g) && i.goods.some(x => FOOD_GOODS.has(x) && (s.stock[x] ?? 0) > 0.3));
+      const other = leave && items.some(i => !i.goods.includes(g) && i.goods.some(x => eaten(x) && (s.stock[x] ?? 0) > 0.3));
       if (keep >= order.length || (keep <= 0 && !other)) continue;
       for (const m of order.slice(keep)) { const set = off.get(m.id) ?? new Set<string>(); set.add(g); off.set(m.id, set); }
     }

@@ -161,7 +161,7 @@ Dormitory 4 rooms at start, up to 8 / 12 / 16 / 20 by tier; Captive Quarters 2 c
 
 ### Quests (D-0305, D-0321)
 
-**Budget (WP)** = squad size × difficulty (easy 2.5, medium 4, hard 6) × W(min(level, 15)) × (1 + 0.05 × (level − 1)) × (1 + 0.15 × (star − 1)): a quest pays 2.5–6 weeks of its squad's bare home work (E-0039 round 2: medium 3.5 → 4 as its level rose by one, 0.04 → 0.05 a level; round 4: hard 5 → 6 as it moved to the medium's level, so its odds, about 54% against 76%, are worth taking). Per goer at 1★, in gold:
+**Budget (WP)** = squad size × difficulty (easy 2.5, medium 4, hard 6) × W(min(level, 15)) × (1 + 0.05 × (level − 1)) × (1 + 0.4 × (star − 1)) (D-0477, E-0139: was 0.15; a star is the richer quest): a quest pays 2.5–6 weeks of its squad's bare home work (E-0039 round 2: medium 3.5 → 4 as its level rose by one, 0.04 → 0.05 a level; round 4: hard 5 → 6 as it moved to the medium's level, so its odds, about 54% against 76%, are worth taking). Per goer at 1★, in gold:
 
 | Quest level | 1 | 3 | 5 | 7 | 9 | 12 | 14 | 16 | 18 | 20 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -175,7 +175,7 @@ Dormitory 4 rooms at start, up to 8 / 12 / 16 / 20 by tier; Captive Quarters 2 c
 - **Board threat (BT-003, D-0423, D-0424; E-0101, E-0102):** the foes' HP and damage also take a part level by difficulty, easy 1 / medium 0.94 / hard 0.92 (E-0101 had 1 / 1 / 0.95; a 0.03 step moves a card's shown odds by about 6 points), and by squad size 1 / 2 / 3, 1.4 / 1.12 / 1 (the founder alone out-fights the table). The shown odds of the squad a player would send read, over 8 seeds x 120 weeks, easy about 90 to 95%, medium 50 to 83% and hard 37 to 75% by 15-week band (seeds vary by 20 to 30 points). The cards are bimodal (a hard card is a sure win or out of reach far more often than in between; a larger fight luck, `formSpread` 0.7, and a smaller Weak/Resist swing did not change it), so a chooser who takes the best card it likely wins takes sure ones: the taken win rates stay 88 to 98%. The board shows the spread; what a careful player picks is theirs.
 - **Checks** (D-0324, D-0346, D-0325: stars never count; the attribute does): level = effective skill level × (1 + 0.05 × (attribute − 10)); pass = 70% + 65% × (level ÷ quest level − 1), clamped 5–95%: trained to the quest level 70%, with a 12–13 attribute about 77–80%, half the level 38%, no skill 5% (E-0039 round 6; rounds 4–5 counted the stars). The check-skill deal leads with up to 3 skills the board's squad answers (passes 50%+), drawn at random among all it answers, then skills someone on the roster answers, never a skill nobody holds (E-0043 round 8b: the random fill made 5% checks a recurring 48–84 g tax); each check takes a squad skill 70% of the time, else one of the rest (bring a specialist); a check fails the quest only if that squad passes it 50% or more (round 7: the top 3 by odds made nearly every check Nature or Athletics and gates at 48% were the only hard losses, playtest 5; round 5: about 3 in 4 checks asked a skill nobody in the squad held). A pass adds 10% of the budget; a fail cuts half that, 5% (E-0043 round 8b: a fair stake); the cut comes off the banked gold first.
 - **Wipe:** keeps what was banked, like a Retreat (E-0039 round 4, ruling c; was 20% of the gold).
-- **Quest star:** 1★; the War Room's effectiveness adds odds of 2★ and 3★ (each tier step about +15% for a star).
+- **Quest star:** 1★; the War Room's effectiveness adds odds of 2★ and 3★ (each tier step +20% for a star; D-0477, was 15%). A star raises the foes' HP and damage ×1.05 (D-0477, E-0138: was ×1.1, half a level, which made the War Room spec a trap) and the budget +40%; a drop's ½★ odds are 25% + 30% a quest star above 1, the second ½★ 15% a quest star (D-0477: was 10% and 5%), so the quest star carries the tickets' rise over the game.
 
 **Unknown value** R(★, L) = 20 gold × 1.6 a half star above 1★ × (1 + 0.15 × (L − 1)):
 
@@ -190,7 +190,7 @@ Dormitory 4 rooms at start, up to 8 / 12 / 16 / 20 by tier; Captive Quarters 2 c
 
 ### Foes by quest level (D-0297, D-0315)
 
-Bare merc at level L (CON 10): HP 100 × 1.2^(L−1); base damage 10 × 1.2^(L−1) a second per 100%/s of ability. The foe table scales with g(L) = 1.2^(L−1) × lead(L) × 1.1^(quest star − 1), with **lead(L) = 1 + 0.02 × (L − 3)** past Lv 3: the foes run ahead of skill alone, 14% at Lv 10, 30% at Lv 18, for relics, Morale and the answers (10–40%) to close.
+Bare merc at level L (CON 10): HP 100 × 1.2^(L−1); base damage 10 × 1.2^(L−1) a second per 100%/s of ability. The foe table scales with g(L) = 1.2^(L−1) × lead(L) × 1.05^(quest star − 1) (D-0477: was 1.1), with **lead(L) = 1 + 0.02 × (L − 3)** past Lv 3: the foes run ahead of skill alone, 14% at Lv 10, 30% at Lv 18, for relics, Morale and the answers (10–40%) to close.
 
 | Quest level | 1 | 3 | 5 | 8 | 10 | 12 | 14 | 16 | 18 | 20 |
 |---|---|---|---|---|---|---|---|---|---|---|

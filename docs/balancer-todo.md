@@ -104,7 +104,7 @@ Raise one-time upgrade and building costs and make the repeatable ones (worker s
 
 ### BT-009 — Gold avenues: spec into quests or requests
 
-**Priority:** core · **Status:** B2: loan habit (D-0445, E-0111) lifts the requests player's office from 28 to 49 gold a week (5%, E-0113); every profile passes the progress lines, the currency line fails on gold for 1-2 of 4 seeds; the office as a rival avenue waits on the designer (NOW.md) · **Reported:** 2026-11-06
+**Priority:** core · **Status:** B2 on the new baseline (D-0477, E-0139): the War Room star is the richer quest, so the all-in quest player out-earns spread (938 against 837 quest gold a week, seeds 1-4) for level rungs (163 against 167); the requests player 167 rungs on 773 quest + 48 office gold a week; every profile passes the progress lines, the currency line fails on seed 1 for spread and requests. Before: loan habit (D-0445, E-0111) lifts the requests player's office from 28 to 49 gold a week (5%, E-0113); every profile passes the progress lines, the currency line fails on gold for 1-2 of 4 seeds; the office as a rival avenue waits on the designer (NOW.md) · **Reported:** 2026-11-06
 
 Designer, verbatim: "the game should open up avenues for making gold and balancer should take this into account: either 'spec' into quest, requests, or craft. both speccing to one and ignoring the rest and speccing a little into evertyhing should work. speccing costs both prestige but mostly gold -- we want to make gold feels valuable by having clear sinks." Crafting was then dropped (D-0425: "lets drop crafting altogether for now"), so two avenues remain.
 
