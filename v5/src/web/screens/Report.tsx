@@ -1,76 +1,228 @@
-// Base report (D-0320; ui-ai.md "The weekly path"): speech bubbles at the top (none with the AI off), what each worker made with
-// their working pose (a face until the character has art), what the base consumed and what that did to Morale, Prestige and the
-// level cap. Everything is read from s.report, which the engine wrote when the week resolved.
+// Base report (D-0320; ui-ai.md "The weekly path"; ui-language.md): the week as result tiles. 'Week N' with the quest's result
+// chip; three tiles (🪙 the gold change, ◆ the Prestige gauge from prestigeBar with its change, 🙂 the mercs' mean Morale with its
+// change and '▲N can level' from levelSummary; ⛓ Terror as a fourth when thralls exist); the goods' net change; alerts as face
+// chips (level-ups, hunger and thirst streaks); the AI's speech bubbles (none with the AI off); then the work as building tiles
+// (art, worker faces, output chips) with a 'Worker of the week' spotlight in the work pose. Per-merc Morale is in a Drawer.
+// Everything is read from s.report (the engine wrote it when the week resolved), the week's history lines and engine reads.
 
-import type { GameState, WorkLine } from '../../engine/types';
+import { useState } from 'react';
+import type { GameState, Merc, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, isHalt } from '../../engine/index';
-import { byId, goodIcon, mercImg, r1, unitById } from '../look';
+import { NEED_OF, P, RESOURCE_GLYPH, hungerStatus, isHalt, levelSummary, prestigeBar } from '../../engine/index';
+import { SKILL_ICON, buildingImg, byId, goodIcon, mercImg, r1, unitById } from '../look';
 import { ChoiceBtn, Face } from '../ui';
-import { Chip } from '../kit';
-import { ScreenHead } from './common';
+import { Chip, Delta, Drawer, Gauge, PortraitCard, ScreenHead, signed, num, tip, type Tone } from '../kit';
+import { Rest } from './parts';
 import type { ScreenProps } from './props';
+import './results.css';
 
 /** The week's quest, as it ended (the engine's run result). */
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'retreated', wipe: 'wiped out', failed: 'failed' };
+const EPS = 0.05;
+const P_ICON = RESOURCE_GLYPH.prestige;
+const mean = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
+const positive = (o: Record<string, number>) => Object.entries(o).filter(([, n]) => n > EPS);
 
-/** What a Job that makes no goods did (the text UI's report says the same). */
-function effect(s: GameState, w: WorkLine): string {
-  if (w.note === 'patient') return 'resting in the Infirmary (healing)';
-  if (w.note === 'lesson') return `learns ${w.skill}`; // D-0405
-  if (w.note === 'trainee') return 'training';
-  if (w.building === 'Training Ground') return 'teaches its students';
-  if (NEED_OF[w.building]) return `serves ${NEED_OF[w.building]}`;
-  if (isHalt(s) && P.calendar.haltBuildings.includes(w.building)) return 'gathers no food in winter'; // D-0426 (the CLI's report says the same)
-  if (BUILDINGS[w.building]?.category === 'Prestige') return `Prestige ${r1(s.base.prestige.sources[w.building] ?? 0)}`;
-  return ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens the full stall and its premium tickets' } as Record<string, string>)[w.building] ?? 'worked';
+/** What a Job that makes no goods did, as an icon chip with the line in its tip (the text UI's report says the same). */
+function effectChip(s: GameState, w: WorkLine): { key: string; icon: string; text?: string; tone?: Tone; tip: string[] } | null {
+  if (w.note === 'patient') return { key: 'patient', icon: '🛌', tip: ['Patients', 'resting in the Infirmary (healing)'] };
+  if (w.note === 'lesson') return { key: `lesson-${w.skill}`, icon: SKILL_ICON[w.skill ?? ''] ?? '🎓', tip: ['Lesson', `learns ${w.skill}`] }; // D-0405
+  if (w.note === 'trainee') return { key: 'trainee', icon: '🎓', tip: ['Trainees', 'training'] };
+  if (w.building === 'Training Ground') return { key: 'teach', icon: '🎓', tip: ['Training Ground', 'teaches its students'] };
+  const need = NEED_OF[w.building];
+  if (need) return { key: 'need', icon: '✓', text: `${need} served`, tone: 'ok', tip: [w.building, `serves ${need}`] };
+  if (isHalt(s) && P.calendar.haltBuildings.includes(w.building)) return { key: 'halt', icon: '❄', tip: ['Winter', 'gathers no food in winter'] }; // D-0426
+  if (BUILDINGS[w.building]?.category === 'Prestige') return { key: 'prestige', icon: P_ICON, text: num(s.base.prestige.sources[w.building] ?? 0), tone: 'prestige', tip: [w.building, `part of ${P_ICON} held`] };
+  const said = ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens the full stall and its premium tickets' } as Record<string, string>)[w.building];
+  return said ? { key: 'said', icon: '✓', tip: [w.building, said] } : null;
+}
+
+/** The building's art at its current step, the ground pattern while the file is missing. */
+function Art({ name, tier }: { name: string; tier: number }) {
+  const src = buildingImg(name, tier), [bad, setBad] = useState('');
+  return bad === src ? <span className="wr-noart" aria-hidden="true" /> : <img src={src} alt="" draggable={false} onError={() => setBad(src)} />;
+}
+
+/** One building that worked this week: art, its output chips, the workers' faces (each one's work in the tip). */
+function WorkTile({ s, name, lines }: { s: GameState; name: string; lines: WorkLine[] }) {
+  const made: Record<string, number> = {};
+  for (const w of lines) for (const [g, n] of Object.entries(w.made)) made[g] = (made[g] ?? 0) + n;
+  const goods = positive(made).sort((a, b) => b[1] - a[1]);
+  const effects = new Map<string, NonNullable<ReturnType<typeof effectChip>>>();
+  if (!goods.length) for (const w of lines) { const e = effectChip(s, w); if (e && !effects.has(e.key)) effects.set(e.key, e); }
+  const jobs = new Set(lines.map(w => w.job)).size;
+  const quiet = !goods.length && !effects.size;
+  return (
+    <div className={`wr-btile${quiet ? ' quiet' : ''}`} data-testid="work-tile" data-building={name}>
+      <span className="wr-bart"><Art name={name} tier={s.base.buildings[name]?.tier ?? 1} /></span>
+      <span className="wr-bout">
+        {goods.map(([g, n]) => <Chip key={g} size="sm" icon={goodIcon(g)} n={n} tip={[g, 'made this week']} />)}
+        {[...effects.values()].map(e => <Chip key={e.key} size="sm" icon={e.icon} text={e.text} tone={e.tone} tip={e.tip} />)}
+      </span>
+      <span className="wr-bfoot">
+        <span className="wr-faces">{lines.map((w, i) => {
+          const m = unitById(s, w.unit), who = m?.name ?? w.unit;
+          const lt = [who, jobs > 1 ? w.job : null, `${r1(w.wp)} work`, ...positive(w.made).map(([g, n]) => `${goodIcon(g)} ${r1(n)} ${g}`)];
+          return m ? <PortraitCard key={i} m={m} size="xs" level={false} tip={lt} /> : <span key={i} className="wr-who" {...tip(lt)}>{who.split(' ')[0]}</span>;
+        })}</span>
+        <b className="wr-bname">{name}</b>
+      </span>
+    </div>
+  );
+}
+
+/** The top producers in their work pose (the ones with art), each with what they made. */
+function Spotlight({ s, work }: { s: GameState; work: WorkLine[] }) {
+  const top = work.filter(w => positive(w.made).length && mercImg(unitById(s, w.unit), 'work')).sort((a, b) => b.wp - a.wp).slice(0, 3);
+  if (!top.length) return null;
+  return (
+    <div className="wr-spot" data-testid="spotlight" {...tip(['Worker of the week', 'the most work this week'])}>
+      <span className="wr-spot-h" aria-hidden="true">🏅</span>
+      {top.map((w, i) => {
+        const m = unitById(s, w.unit)!;
+        return (
+          <figure key={i} className="wr-spot-c" {...tip([m.name, w.building, `${r1(w.wp)} work`])}>
+            <img className="cell" src={mercImg(m, 'work')!} alt={`${m.name} at work`} />
+            <figcaption><b>{m.name.split(' ')[0]}</b>{positive(w.made).map(([g, n]) => <Chip key={g} size="sm" icon={goodIcon(g)} n={n} tip={[g]} />)}</figcaption>
+          </figure>
+        );
+      })}
+    </div>
+  );
+}
+
+/** One result tile: the icon, the big number, its change and whatever sits under it. */
+function Tile({ icon, n, delta, tone, tipLines, testid, children }: { icon: string; n: string; delta?: number; tone: Tone; tipLines: (string | false | null | undefined)[]; testid: string; children?: React.ReactNode }) {
+  return (
+    <div className={`wr-tile t-${tone}`} data-testid={testid}>
+      <span className="wr-tkey" tabIndex={0} {...tip(tipLines)}>
+        <span className="wr-tic" aria-hidden="true">{icon}</span><b className="wr-tn">{n}</b>
+        {delta != null && Math.abs(delta) >= EPS && <span className={`k-d ${delta > 0 ? 'up' : 'down'}`}>{signed(delta)}</span>}
+      </span>
+      {children}
+    </div>
+  );
+}
+
+/** Per merc Morale (a thrall's Terror) before and after the week, in a Drawer. */
+function MoraleList({ s }: { s: GameState }) {
+  const r = s.report!;
+  return (
+    <div className="wr-mlist">{r.morale.map(x => {
+      const m = unitById(s, x.unit);
+      return (
+        <span key={x.unit} className={`wr-mrow${m?.thrall ? ' thrall' : ''}`}>
+          {m ? <PortraitCard m={m} size="xs" level={false} /> : null}
+          <b>{m?.name ?? x.unit}</b>
+          <span {...tip([m?.thrall ? 'Terror' : 'Morale', `${r1(x.before)} → ${r1(x.after)}`, `supports Lv ${x.level}`])}><Delta from={x.before} to={x.after} unit={m?.thrall ? '⛓' : '🙂'} /></span>
+        </span>
+      );
+    })}</div>
+  );
+}
+
+/** Face chips for what needs a look: who can level, who is going hungry or thirsty (the rule in the tip). */
+function Alerts({ s }: { s: GameState }) {
+  const ready = levelSummary(s).ready.map(id => unitById(s, id)).filter((m): m is Merc => !!m);
+  const hungry = s.roster.mercs.flatMap(m => hungerStatus(m).map(h => ({ m, h })));
+  if (!ready.length && !hungry.length) return null;
+  return (
+    <div className="wr-alerts" data-testid="alerts">
+      {ready.map(m => (
+        <span key={m.id} className="wr-face lv" {...tip([m.name, 'can level up'])}>
+          <PortraitCard m={m} size="xs" level={false} badges={[{ kind: 'level', tip: ['Can level up'] }]} tip={[m.name, 'can level up']} />
+        </span>
+      ))}
+      {hungry.map(({ m, h }) => (
+        <span key={`${m.id}${h.need}`} className={`wr-face ${h.leaving ? 'bad' : 'warn'}`} {...tip([m.name, h.text])}>
+          <PortraitCard m={m} size="xs" level={false} badges={[{ kind: h.need === 'Food' ? 'hungry' : 'thirsty', n: h.streak, tip: [h.text] }]} tip={[m.name, h.text]} />
+          <span className="wr-ft">{h.need === 'Food' ? 'Hungry' : 'Thirsty'} {h.streak}/{P.food.leaveAt}</span>
+        </span>
+      ))}
+    </div>
+  );
 }
 
 export function Report({ s, cs, send }: ScreenProps) {
   const r = s.report, next = byId(cs, 'next');
-  if (!r) return <section className="screen"><ScreenHead title="Base report" cs={cs} send={send} /><ChoiceBtn c={next} send={send} kind="go" /></section>;
-  const goods = (o: Record<string, number>) => Object.entries(o).filter(([, n]) => n > 0.05);
+  const [moraleOpen, setMoraleOpen] = useState(false);
+  const cta = <div className="row end"><ChoiceBtn c={next} send={send} kind="go big">Next week ▸</ChoiceBtn></div>;
+  if (!r) return <section className="screen wr">{cta}</section>;
+  const h = s.history.find(x => x.week === r.week), was = s.history.find(x => x.week === r.week - 1);
+
+  // 🪙 the week's own change (the report's gold as the week resolved, as the CLI's result line), its parts in the tip
+  const run = r.quest && s.quest.run?.quest.id === r.quest.quest ? s.quest.run : null;
+  const questGold = run ? run.paid ?? run.banked.gold : 0;
+  const goldD = r.gold ? r.gold.after - r.gold.before : null;
+  const rest = goldD == null ? 0 : goldD - questGold + r.wages;
+  const goldTip = ['Gold this week', r.gold && `🪙 ${r.gold.before} → ${r.gold.after}`, run && `quest +${num(questGold)}`, `wages −${num(r.wages)}`,
+    Math.abs(rest) >= 0.5 && `loans and the rest ${rest > 0 ? '+' : '−'}${num(Math.abs(rest))}`];
+
+  // ◆ Prestige held with its change and the gauge (in use hatched, free bright, the next rung as the tick)
+  const pb = prestigeBar(s), held = r.prestige.held, free = held - r.prestige.inUse, presD = was ? held - was.prestigeHeld : undefined;
+  const pmax = Math.max(pb.next.at, held, 1) * 1.05;
+  const presTip = ['Prestige', `held ${num(held)} · in use ${num(r.prestige.inUse)} · free ${num(free)}`, was && `last week ${num(was.prestigeHeld)}`, pb.open && `next rung ${P_ICON} ${num(pb.next.at)}: ${pb.next.reward}`];
+
+  // 🙂 the mercs' mean Morale (the week's history line, as the CLI's result line) and who can level
+  const thrallIds = new Set(s.roster.thralls.map(t => t.id));
+  const mercRows = r.morale.filter(x => !thrallIds.has(x.unit)), thrallRows = r.morale.filter(x => thrallIds.has(x.unit));
+  const moraleNow = h ? h.moraleAvg : mean(mercRows.map(x => x.after));
+  const moraleD = h && was ? h.moraleAvg - was.moraleAvg : undefined;
+  const lv = levelSummary(s);
+  const lvNames = lv.ready.map(id => unitById(s, id)?.name ?? id);
+  const terrorNow = mean(thrallRows.map(x => x.after)), terrorD = terrorNow - mean(thrallRows.map(x => x.before));
+
+  // goods: one chip per good with its net change this week
+  const goods = [...new Set([...Object.keys(r.made), ...Object.keys(r.used)])]
+    .map(g => ({ g, made: r.made[g] ?? 0, used: r.used[g] ?? 0, net: (r.made[g] ?? 0) - (r.used[g] ?? 0) }))
+    .filter(x => Math.abs(x.net) >= EPS).sort((a, b) => a.net - b.net);
+
+  // the work, building by building in the report's order
+  const byBuilding = new Map<string, WorkLine[]>();
+  for (const w of r.work) byBuilding.set(w.building, [...(byBuilding.get(w.building) ?? []), w]);
+
+  // the lines the tiles and chips do not already show (deaths, leaves, prizes, contracts, lessons …), behind one 📜 line
+  const shown = new Set([...s.roster.mercs.map(m => `${m.name} can level up.`), ...s.roster.mercs.flatMap(m => hungerStatus(m).map(x => `${m.name}: ${x.text}.`))]);
+  const notes = r.lines.filter((l, i) => !(i === 0 && /^Gold -?\d+ → -?\d+\.$/.test(l)) && !shown.has(l));
   const name = (id: string): string => unitById(s, id)?.name ?? id;
+
   return (
-    <section className="screen">
-      <ScreenHead title={`Base report, week ${r.week}`} cs={cs} send={send}
-        right={r.quest && <Chip icon="⚔" text={`${r.quest.title} · ${OUTCOME[r.quest.outcome] ?? r.quest.outcome}`} tone={r.quest.outcome === 'win' ? 'ok' : 'bad'} tip={["This week's quest", r.quest.title, OUTCOME[r.quest.outcome] ?? r.quest.outcome]} />} />
-      {r.events?.length ? <p className="note"><b>Events this week:</b> {r.events.join(', ')}</p> : null}
+    <section className="screen wr">
+      <ScreenHead title={`Week ${r.week}`} cs={cs} send={send}
+        right={r.quest && <Chip icon="⚔" text={OUTCOME[r.quest.outcome] ?? r.quest.outcome} tone={r.quest.outcome === 'win' ? 'ok' : 'bad'} tip={["This week's quest", r.quest.title]} />} />
+      {r.events?.length ? <div className="wr-events">{r.events.map(e => <Chip key={e} size="sm" icon="📣" text={e} tip={['This week\'s event', e]} />)}</div> : null}
+      <div className="wr-tiles" data-testid="result-tiles">
+        <Tile testid="tile-gold" icon="🪙" tone="gold" n={goldD == null ? num(s.gold) : `${goldD >= 0 ? '+' : '−'}${num(Math.abs(goldD))}`} tipLines={goldTip}>
+          {r.gold && <span className="wr-tsub mono">{num(r.gold.after)}</span>}
+        </Tile>
+        <Tile testid="tile-prestige" icon={P_ICON} tone="prestige" n={num(held)} delta={presD} tipLines={presTip}>
+          {pb.open && <Gauge size="md" tone="prestige" value={held} max={pmax} target={{ at: pb.next.at, icon: pb.next.prize ? '🎁' : undefined }}
+            segments={[{ n: Math.min(r.prestige.inUse, held), hatch: true }, { n: Math.max(0, free) }]} tip={presTip} />}
+          {pb.open && <span className="wr-tsub">{num(free)} free</span>}
+        </Tile>
+        <Tile testid="tile-morale" icon="🙂" tone="morale" n={num(moraleNow)} delta={moraleD} tipLines={['Morale', 'the mercs\' mean', was && h && `last week ${num(was.moraleAvg)}`]}>
+          <span className="wr-tsub">
+            {lv.ready.length > 0 && <span className="wr-lv" data-testid="can-level-n" {...tip(['Can level up', ...lvNames])}>▲{lv.ready.length} can level</span>}
+            <button type="button" className="btn small wr-mbtn" data-testid="morale-drawer" onClick={() => setMoraleOpen(true)}>🙂 Morale ▸</button>
+          </span>
+        </Tile>
+        {thrallRows.length > 0 && <Tile testid="tile-terror" icon="⛓" tone="terror" n={num(terrorNow)} delta={terrorD} tipLines={['Terror', 'the thralls\' mean']} />}
+      </div>
+      {goods.length > 0 && (
+        <div className="wr-goods" data-testid="goods-net">{goods.map(x => (
+          <Chip key={x.g} size="sm" icon={goodIcon(x.g)} n={`${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`} short={x.net < 0} tip={[x.g, `made ${num(x.made)}`, `used ${num(x.used)}`]} />
+        ))}</div>
+      )}
+      <Alerts s={s} />
       {r.bubbles.length > 0 && (
         <div className="talk">{r.bubbles.map((b, i) => <div key={i} className="bubble"><Face m={unitById(s, b.unit)} name={name(b.unit)} /><div><p><b>{name(b.unit)}</b> {b.line}</p></div></div>)}</div>
       )}
-      <h3>What home made</h3>
-      <div className="made">
-        {r.work.length ? r.work.map((w, i) => {
-          const m = unitById(s, w.unit), img = mercImg(m, 'work'), made = goods(w.made);
-          return (
-            <div key={i} className={`mrow${!made.length && !w.note && !NEED_OF[w.building] ? ' dim' : ''}`}>
-              {img ? <img className="work cell" src={img} alt={`${name(w.unit)} at work`} /> : <Face m={m} name={name(w.unit)} big />}
-              <div><b>{name(w.unit)}</b> <span className="note">· {w.job} @ {w.building} · {r1(w.wp)} WP</span>
-                <div>{made.length ? made.map(([g, n]) => <span key={g} className="chip">{goodIcon(g)} {r1(n)} {g}</span>) : <span className="note">{effect(s, w)}</span>}</div></div>
-            </div>
-          );
-        }) : <p className="note">Nobody worked this week.</p>}
-      </div>
-      <div className="two">
-        <div className="box">
-          <h3>Made · used</h3>
-          <div className="kv"><span>Made</span><span>{goods(r.made).map(([g, n]) => <span key={g} className="chip">{goodIcon(g)} {r1(n)} {g}</span>)}{!goods(r.made).length && <span className="note">nothing</span>}</span></div>
-          <div className="kv"><span>Used</span><span>{goods(r.used).map(([g, n]) => <span key={g} className="chip warn">{goodIcon(g)} {r1(n)} {g}</span>)}{!goods(r.used).length && <span className="note">nothing</span>}</span></div>
-        </div>
-        <div className="box">
-          <h3>So</h3>
-          <div className="kv"><span>Wages</span><span className="mono">🪙 {r.wages}</span></div>
-          <div className="kv"><span>Prestige</span><span className="mono">◆ {r.prestige.held} held · {r.prestige.inUse} in use</span></div>
-          <div className="morale">{r.morale.map(m => (
-            <span key={m.unit} className={`chip${m.after > m.before + 1e-9 ? ' ok' : m.after < m.before - 1e-9 ? ' warn' : ''}`} title={unitById(s, m.unit)?.thrall ? 'Terror' : 'Morale'}>
-              {name(m.unit).split(' ')[0]} {r1(m.before)}→{r1(m.after)} · cap Lv {m.level}
-            </span>
-          ))}</div>
-          {r.lines.map((l, i) => <p key={i} className="note">{l}</p>)}
-        </div>
-      </div>
-      <div className="row end"><ChoiceBtn c={next} send={send} kind="go big">{`Plan week ${s.week + 1} ▸`}</ChoiceBtn></div>
+      <Spotlight s={s} work={r.work} />
+      {byBuilding.size > 0 && <div className="wr-work" data-testid="work-tiles">{[...byBuilding].map(([b, lines]) => <WorkTile key={b} s={s} name={b} lines={lines} />)}</div>}
+      {notes.length > 0 && <details className="rw-log"><summary {...tip(['This week\'s notes', `${notes.length} lines`])}>📜 {notes.length}</summary><div className="log">{notes.map((l, i) => <div key={i}>{l}</div>)}</div></details>}
+      <Drawer open={moraleOpen} onClose={() => setMoraleOpen(false)} title="Morale" icon="🙂" testid="morale-list"><MoraleList s={s} /></Drawer>
+      <Rest cs={cs} send={send} handled={['continue']} />
+      {cta}
     </section>
   );
 }

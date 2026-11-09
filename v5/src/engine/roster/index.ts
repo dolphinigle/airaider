@@ -181,11 +181,14 @@ export function xpBar(m: Merc): XpBar {
 }
 /** D-0390: a skill's top level now: never above the merc's level (D-0291) or what Morale (Terror) supports. D-0428: a captive has no level and no Terror ceiling (the star soft cap still cuts its XP). */
 const skillTop = (m: Merc): number => (m.captive ? P.roster.maxLevel : Math.min(m.level, P.roster.maxLevel, supportLevel(m)));
-/** D-0390: a skill's bar for the screens: held (full, waiting) or stopped (earned above support). */
-export function skillBar(m: Merc, skill: SkillName): { full: boolean; frozen: boolean } {
+/**
+ * D-0390: a skill's bar for the screens: held (full, waiting) or stopped (earned above support), with its level, the XP it holds
+ * and the XP its next level takes (need null: not held, or at the top level), so a screen draws the bar without reading P.
+ */
+export function skillBar(m: Merc, skill: SkillName): { full: boolean; frozen: boolean; level: number; xp: number; need: number | null } {
   const sk = m.skills[skill];
-  if (!sk || sk.level >= P.roster.maxLevel) return { full: false, frozen: false };
-  return { full: sk.xp >= skillXpNeed(sk.level) * P.roster.xpBank, frozen: sk.level > skillTop(m) };
+  if (!sk || sk.level >= P.roster.maxLevel) return { full: false, frozen: false, level: sk?.level ?? 0, xp: sk?.xp ?? 0, need: null };
+  return { full: sk.xp >= skillXpNeed(sk.level) * P.roster.xpBank, frozen: sk.level > skillTop(m), level: sk.level, xp: sk.xp, need: skillXpNeed(sk.level) };
 }
 const skillXpNeed = (level: number): number => P.roster.skillXpToNext[level] ?? Infinity;
 

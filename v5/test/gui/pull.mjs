@@ -141,10 +141,10 @@ await click('.cbox button:has-text("Keep")');
 await page.waitForSelector('[data-testid="pull"]', { state: 'detached' });
 
 // ---- the Reward's drops as one pull
-await load('pull-reward.json', 'text=Brought home');
-check((await page.locator('.drops .tline').count()) === 3, 'the Reward lists its three drops as ticket lines');
+await load('pull-reward.json', '[data-testid="loot"]');
+check((await page.locator('[data-testid="loot"] [data-testid="ticket-card"]').count()) === 3, 'the Reward lists its three drops as face-down ticket cards');
 await shot('reward');
-await click('button:has-text("Pull all")');
+await click('[data-testid="loot"] button:has-text("Open all")');
 await page.waitForSelector('[data-testid="pull-grid"]');
 await click('button:has-text("Skip")');
 await page.waitForSelector('[data-testid="pull-summary"]');

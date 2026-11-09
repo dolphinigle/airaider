@@ -1,29 +1,118 @@
-// Reward (D-0320, D-0304; ui-ai.md "The weekly path"): the squad's splash on a victory banner with each merc's result, what came
-// home (gold paid, goods, Unknowns), skill XP from use; the player may meet a Stranger now (the engine lists reveal / hire / keep / pass here).
+// Reward (D-0320, D-0304; ui-ai.md "The weekly path"; ui-language.md): the result banner, then the loot strip (gold paid counting
+// up, goods, this quest's Unknowns as face-down cards with Open), the checks row (Run.checks: each check's skill, ✓ or ✗ and who
+// tried it), then the squad as splash cards with corner badges (injuries, died, can level) and the skills each used with a mini XP
+// gauge (skillBar). The run log stays one collapsed 📜 line. The player may meet a Stranger now (the engine lists reveal / hire /
+// keep / pass here). Every number is the run's or an engine read's; every button sends a listed choice.
 
-import type { GameState, Merc } from '../../engine/types';
-import { canLevelUp, freePens, freeRooms, housingFull, maxHp, penCap, pensFull, rareDrops, ticketNo, wage, unitStar, abilityText, attrsText } from '../../engine/index';
-import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon } from '../look';
+import { useEffect, useState } from 'react';
+import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
+import type { SkillName } from '../../engine/data';
+import { canLevelUp, freePens, freeRooms, housingFull, penCap, pensFull, rareDrops, skillBar, wage, unitStar, abilityText, attrsText } from '../../engine/index';
+import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
 import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
-import { ScreenHead } from './common';
 import { Rest } from './parts';
-import { IconKey, LeanChips, TicketLine, UnitIcons } from '../icons';
+import { LeanChips, TicketStar, BaseStar, UnitIcons } from '../icons';
 import type { ScreenProps } from './props';
-import { Badge, Panel } from '../kit';
+import { Badge, Chip, CountUp, Gauge, NodeChip, Panel, PortraitCard, num, tip, type BadgeSpec } from '../kit';
+import './results.css';
 
 const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squad retreats', wipe: 'Wiped out', failed: 'Quest failed' };
+const outcome = (o: { kind: string; amount: number }): string => (o.kind === 'fail' ? 'the quest ends' : `${o.kind === 'shrink' ? '−' : '+'}🪙 ${o.amount}`);
+const nameOf = (s: GameState, id: string): string => unitById(s, id)?.name ?? s.roster.fallen.find(f => f.id === id)?.name ?? id;
 
-function Victor({ s, id }: { s: GameState; id: string }) {
-  const run = s.quest.run!, m = s.roster.mercs.find(x => x.id === id);
-  const name = m?.name ?? s.roster.fallen.find(f => f.id === id)?.name ?? id, dead = run.deaths.includes(id), inj = run.injuries[id] ?? [];
-  const [chip, cls] = dead ? ['Died', 'warn'] : inj.length ? [`Injured: ${inj.join(', ')}`, 'warn'] : m && canLevelUp(m) ? ['Level up ready', 'ok'] : ['Unhurt', ''];
+/** A ticket face down (the pull screen's card back): kind icon, its star, the leans it promises; Open is its listed reveal choice. */
+function TicketCard({ t, c, send, rare }: { t: Ticket; c?: Choice; send: ScreenProps['send']; rare?: boolean }) {
+  const mat = t.kind === 'material';
   return (
-    <figure className={`vcard${dead ? ' dead' : ''}`}>
-      <Splash m={m} name={name} className="vsplash" pose={dead ? 'hurt' : run.result === 'win' ? 'celebrate' : 'idle'} />
+    <div className={`rw-ticket${c ? '' : ' opened'}${rare ? ' rare' : ''}`} data-testid="ticket-card" {...tip([c?.label ?? 'Opened', `Lv ${t.level}`])}>
+      {rare && <span className="rw-tbadge"><Badge kind="new" tip={['Rare find']} /></span>}
+      <span className="rw-tkind" aria-hidden="true">{KIND_ICON[t.kind] ?? '❔'}</span>
+      {mat ? <BaseStar n={t.star} /> : <TicketStar kind={t.kind} star={t.star} size="xs" />}
+      <LeanChips leans={t.leans ?? []} material={mat} />
+      {c ? <ChoiceBtn c={c} send={send} kind="small">Open</ChoiceBtn> : <span className="rw-topen" aria-label="opened">✓</span>}
+    </div>
+  );
+}
+
+/** The loot strip: gold paid (counting up from zero, the CHA factor in its tip), goods, this quest's Unknowns, the waiting ones. */
+function Loot({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
+  const run = s.quest.run!, paid = run.paid ?? run.banked.gold;
+  const [shown, setShown] = useState(0);
+  useEffect(() => setShown(paid), [paid]);
+  const [more, setMore] = useState(false);
+  const rv = (id: string): Choice | undefined => findChoice(cs, 'reveal', c => c.ticket === id);
+  const all = byId(cs, 'rvall');
+  const mine = new Set(run.banked.tickets.map(t => t.id));
+  const rare = new Set(rareDrops(run.banked.tickets).map(x => x.ticket.id));
+  const waiting = s.roster.tickets.filter(t => !mine.has(t.id) && rv(t.id));
+  const goldTip = ['Gold paid home', `🪙 ${run.banked.gold} banked on the road`,
+    paid !== run.banked.gold ? `🪙 ${paid} after ${run.result === 'wipe' ? 'the wipe cut, ' : ''}the squad's CHA and traits` : null];
+  return (
+    <div className="rw-loot" data-testid="loot">
+      <span className="k-chip lg t-gold rw-gold" role="img" {...tip(goldTip)}><span className="k-ic" aria-hidden="true">🪙</span><span className="k-n">+<CountUp n={shown} float={false} /></span></span>
+      {Object.entries(run.banked.goods).map(([g, n]) => <Chip key={g} icon={goodIcon(g)} n={n} tip={[g, 'brought home']} />)}
+      {run.banked.tickets.map(t => <TicketCard key={t.id} t={t} c={rv(t.id)} send={send} rare={rare.has(t.id)} />)}
+      {more && waiting.map(t => <TicketCard key={t.id} t={t} c={rv(t.id)} send={send} />)}
+      {waiting.length > 0 && <span data-testid="waiting"><Chip icon="🎴" n={waiting.length} text={more ? 'waiting ▴' : 'more waiting ▸'} onClick={() => setMore(x => !x)}
+        tip={['Unknowns waiting', 'from earlier weeks; open them here or on Unknowns']} /></span>}
+      {all && <ChoiceBtn c={all} send={send} kind="small go">Open all</ChoiceBtn>}
+    </div>
+  );
+}
+
+/** One node per check as it resolved: the skill's icon ringed with its odds, ✓ or ✗, the goer's face; odds and effect in the tip. */
+function Checks({ s }: { s: GameState }) {
+  const run = s.quest.run!, cs = run.checks ?? [];
+  if (!cs.length) return null;
+  return (
+    <div className="rw-checks" data-testid="checks">
+      {cs.map((c, i) => {
+        const n = run.quest.nodes[c.node], m = unitById(s, c.unit), who = nameOf(s, c.unit);
+        const lines = [`${SKILL_ICON[c.skill] ?? ''} ${c.skill} check: ${c.pass ? 'passed' : 'failed'}`, `${who} at ${pct(c.chance)}`,
+          n?.kind === 'check' ? (c.pass ? `pass: ${outcome(n.pass)}` : `fail: ${outcome(n.fail)}`) : null, c.ends ? '☠ it ended the quest' : null];
+        return (
+          <span key={i} className={`rw-check ${c.pass ? 'pass' : 'fail'}`} data-pass={c.pass ? '1' : '0'}>
+            <NodeChip icon={SKILL_ICON[c.skill] ?? '?'} state="done" pct={c.chance * 100} corner={c.pass ? '✓' : '✗'} mark={c.ends ? '☠' : undefined} tip={lines} />
+            {m ? <PortraitCard m={m} size="xs" level={false} tip={lines} /> : <span className="rw-who">{who.split(' ')[0]}</span>}
+          </span>
+        );
+      })}
+    </div>
+  );
+}
+
+/** A skill the merc used on the run: its icon and a mini XP gauge (skillBar: level, the XP held, the next level's). */
+function SkillXp({ m, k }: { m: Merc; k: string }) {
+  const b = skillBar(m, k as SkillName);
+  const lines = [`${k} ${b.level}`, b.need != null ? `XP ${num(b.xp)} of ${num(b.need)}` : 'top level', b.frozen ? 'XP stops: above what Morale supports' : b.full ? 'bar full: held for the next level' : null];
+  return (
+    <span className="rw-skill" {...tip(lines)}>
+      <span className="rw-sic" aria-hidden="true">{SKILL_ICON[k] ?? '✦'}</span>
+      <Gauge size="sm" tone="xp" value={b.need == null ? 1 : b.xp} max={b.need ?? 1} />
+    </span>
+  );
+}
+
+/** A squad member's splash card: corner badges (🩹 injuries, ☠ died, ⤒ can level), the name, the skills used with their XP bars. */
+function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
+  const run = s.quest.run!, m = s.roster.mercs.find(x => x.id === id);
+  const name = nameOf(s, id), dead = run.deaths.includes(id), inj = run.injuries[id] ?? [];
+  const badges: BadgeSpec[] = [
+    ...(inj.length ? [{ kind: 'hurt' as const, n: inj.length, tip: ['Injured', ...inj] }] : []),
+    ...(m && !dead && canLevelUp(m) ? [{ kind: 'level' as const, tip: ['Can level up'] }] : []),
+  ];
+  const used = [...new Set(run.skillUse[id] ?? [])];
+  return (
+    <figure className={`rw-card${dead ? ' dead' : ''}`} data-testid="victor">
+      <span className="rw-badges">
+        {dead && <span className="k-badge b-bad" role="img" {...tip(['Died', ...inj])}><span className="k-bg" aria-hidden="true">☠</span></span>}
+        {badges.map(b => <Badge key={b.kind} kind={b.kind} n={b.n} tip={b.tip} />)}
+      </span>
+      <Splash m={m} name={name} className="rw-splash" pose={dead ? 'hurt' : run.result === 'win' ? 'celebrate' : 'idle'} />
       <figcaption>
-        <b>{name}</b> {m && <Stars n={unitStar(m)} />}
-        <span className={`chip ${cls}`}>{chip}</span>
-        {m && <small>Lv {m.level} · HP {m.hp}/{maxHp(m)} · XP {m.xp}</small>}
+        <b className="rw-name">{name}</b>
+        {m && used.length > 0 && <span className="rw-skills">{used.map(k => <SkillXp key={k} m={m} k={k} />)}</span>}
+        {say && <span className="rw-say" {...tip([say])}>{say}</span>}
       </figcaption>
     </figure>
   );
@@ -35,15 +124,15 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
     <div className="metcard">
       <Splash m={m} name={m.name} className="metsplash" />
       <div>
-        <b>{m.name}</b> <Stars n={unitStar(m)} /> <span className="note">{m.captive ? 'captive · no wage' : `Lv ${m.level} · wage ${wage(m)}`}</span>
+        <b>{m.name}</b> <Stars n={unitStar(m)} /> {m.captive ? <Chip size="sm" icon="⛓" tip={['Captive', 'no wage']} /> : <Chip size="sm" icon="🪙" n={wage(m)} tip={['Wage', `Lv ${m.level}`]} />}
         <div><UnitIcons m={m} /></div>
         <p className="note">{abilityText(m)} · {attrsText(m)}</p>
-        <div className="row"><span className="note small">Ticket leans:</span><LeanChips leans={m.leans ?? []} /></div>
+        <div className="row"><LeanChips leans={m.leans ?? []} /></div>
         <Profile m={m} />
         <Poses m={m} />
         <div className="row">
           {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why={housingFull(s, 'room')}>Hire</ChoiceBtn>}
-          {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why={pensFull(s)}>Keep in a pen · {s.roster.pens.length}/{penCap(s)}</ChoiceBtn>}
+          {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why={pensFull(s)}>{`Keep ⛓ ${s.roster.pens.length}/${penCap(s)}`}</ChoiceBtn>}
           <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>
         </div>
       </div>
@@ -53,55 +142,32 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
 
 export function Reward({ s, cs, send }: ScreenProps) {
   const run = s.quest.run, next = byId(cs, 'next');
-  if (!run) return <section className="screen"><ScreenHead title="Reward" cs={cs} send={send} /><p className="note">No quest this week.</p><ChoiceBtn c={next} send={send} kind="go" /></section>;
-  const goods = Object.entries(run.banked.goods);
-  const reveals = cs.filter(c => c.cmd.t === 'reveal');
-  const xp = run.squad.map(id => ({ id, skills: [...new Set(run.skillUse[id] ?? [])] })).filter(x => x.skills.length);
-  const name = (id: string): string => s.roster.mercs.find(m => m.id === id)?.name ?? s.roster.fallen.find(f => f.id === id)?.name ?? id;
+  const cta = <div className="row end"><ChoiceBtn c={next} send={send} kind="go big">Continue ▸</ChoiceBtn></div>;
+  if (!run) return <section className="screen rw">{cta}</section>;
+  const win = run.result === 'win';
   return (
-    <section className="screen">
-      <ScreenHead title="Reward" cs={cs} send={send} />
-      <div className={`victory2 ${run.result === 'win' ? 'win' : 'loss'}`}>
+    <section className="screen rw">
+      <div className={`victory2 rw-banner ${win ? 'win' : 'loss'}`}>
         <div className="vtitle">{TITLE[run.result ?? ''] ?? run.result}</div>
-        <div className="vsub">⚔ {run.quest.title}</div>
-        <div className="vrow">{run.squad.map(id => <Victor key={id} s={s} id={id} />)}</div>
+        <div className="vsub">{run.quest.title}</div>
       </div>
+      <Loot s={s} cs={cs} send={send} />
       {rareDrops(run.banked.tickets).map(x => ( // D-0426 item 4: a rare find's moment (the engine's headline)
-        <Panel key={x.ticket.id} className={`find rare-drop ${x.ticket.kind}`} testid="rare-drop"
-          icon={<span className="find-icon">{KIND_ICON[x.ticket.kind]}<Badge kind="new" tip={['Rare find']} /></span>} title={x.headline}>
-          <div className="find-body"><TicketLine t={x.ticket} kindIcon="" /><p className="find-where">Lv {x.ticket.level} · meet or identify it below or on Unknowns</p></div>
-        </Panel>
+        <Panel key={x.ticket.id} className={`find rare-drop rw-rare ${x.ticket.kind}`} testid="rare-drop"
+          icon={<span className="find-icon">{KIND_ICON[x.ticket.kind]}<Badge kind="new" tip={['Rare find', `Lv ${x.ticket.level}`]} /></span>} title={x.headline} />
       ))}
-      <div className="two">
-        <div className="box">
-          <h3>Brought home</h3>
-          <div className="kv"><span>Gold</span><span className="mono">🪙 {run.paid ?? run.banked.gold}{run.paid != null && run.paid !== run.banked.gold ? ` (${run.banked.gold} banked × the squad's CHA)` : ''}</span></div>
-          <div className="kv"><span>Goods</span><span>{goods.length ? goods.map(([g, n]) => <span key={g} className="chip">{goodIcon(g)} {n} {g}</span>) : <span className="note">none</span>}</span></div>
-          <div className="kv"><span>Unknowns</span><span className="drops">{run.banked.tickets.length ? run.banked.tickets.map(t => <TicketLine key={t.id} t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} />) : <span className="note">none</span>}</span></div>
-        </div>
-        <div className="box">
-          <h3>Skill XP</h3>
-          {xp.length ? xp.map(x => <p key={x.id}><b>{name(x.id)}</b> · {x.skills.map(k => `${SKILL_ICON[k] ?? ''} ${k}`).join(', ')}</p>) : <p className="note">none</p>}
-        </div>
-      </div>
-      {(reveals.length > 0 || s.roster.met.length > 0) && (
-        <div className="box">
-          <div className="row spread"><h3>Meet the Strangers now</h3><IconKey /></div>
-          {/* X2 review (D-0473): each Unknown as its ticket line beside its Meet / Identify, as on Unknowns (the choice label is the text UI's words) */}
-          {reveals.filter(c => c.id === 'rvall').map(c => <div key={c.id} className="row"><ChoiceBtn c={c} send={send} kind="small go">{`Pull all ${reveals.length - 1}`}</ChoiceBtn></div>)}
-          {reveals.filter(c => c.id !== 'rvall').map(c => {
-            const t = s.roster.tickets.find(x => x.id === (c.cmd as { ticket: string }).ticket);
-            const btn = <ChoiceBtn c={c} send={send} kind="small">{t?.kind === 'material' ? 'Identify' : 'Meet'}</ChoiceBtn>;
-            return t ? <TicketLine key={c.id} t={t} no={ticketNo(s, t.id)} kindIcon={KIND_ICON[t.kind] ?? '❔'} after={btn} /> : <div key={c.id} className="row">{btn}</div>;
-          })}
+      <Checks s={s} />
+      <div className="rw-squad">{run.squad.map(id => <Victor key={id} s={s} id={id} />)}</div>
+      {s.roster.met.length > 0 && (
+        <Panel className="rw-met" testid="met">
           {s.roster.met.some(m => !m.captive) && freeRooms(s) <= 0 && <p className="warnline">{housingFull(s, 'room')}</p>}
           {s.roster.met.some(m => m.captive) && freePens(s) <= 0 && <p className="warnline">{pensFull(s)}</p>}
           {s.roster.met.map(m => <Met key={m.id} s={s} m={m} cs={cs} send={send} />)}
-        </div>
+        </Panel>
       )}
-      <details className="box"><summary className="uh">The run, as it went ({run.log.length} lines)</summary><div className="log">{run.log.map((l, i) => <div key={i}>{l}</div>)}</div></details>
+      <details className="rw-log"><summary {...tip(['The run, as it went', `${run.log.length} lines`])}>📜 {run.log.length}</summary><div className="log">{run.log.map((l, i) => <div key={i}>{l}</div>)}</div></details>
       <Rest cs={cs} send={send} handled={['reveal', 'hire', 'keep', 'pass', 'continue']} />
-      <div className="row end"><ChoiceBtn c={next} send={send} kind="go big">Base report ▸</ChoiceBtn></div>
+      {cta}
     </section>
   );
 }

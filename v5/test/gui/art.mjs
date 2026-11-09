@@ -77,8 +77,8 @@ await page.waitForSelector('button:has-text("See the reward")', { timeout: 18000
 await click('button:has-text("See the reward")');
 const reward = await page.waitForSelector('.victory2', { timeout: 10000 }).catch(() => null);
 if (reward) await shot('reward'); else console.log('reward: not reached');
-await click('button:has-text("Base report")');
-await page.waitForSelector('.made');
+await click('button:has-text("Continue ▸")');
+await page.waitForSelector('[data-testid="result-tiles"]');
 await shot('report');
 
 await browser.close();
