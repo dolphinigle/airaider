@@ -134,7 +134,7 @@ await lift(page.locator('.tile .k-slot.s-filled').first());
 await release(page.locator('[data-testid="doors"]'));
 check(JSON.stringify((await save()).base.buildings) === keep && (await page.locator('.dragghost').count()) === 0, 'a face dropped off any slot snaps back');
 await page.locator('.tile:has-text("Farm") button.pic').first().click();
-await page.waitForSelector('.tierstrip');
+await page.waitForSelector('[data-testid="building-card"]');
 check((await save()).screen.name === 'building', 'the tile\'s picture opens the building card');
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile');
 // an empty slot with nothing held opens the card, also on a building whose picture opens its own screen (base.md, D-0485)

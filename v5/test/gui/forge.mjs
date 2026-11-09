@@ -40,6 +40,16 @@ await click('button:has-text("Continue")');
 await page.waitForSelector('.tile');
 await shot('base');
 
+// the Smithy card (its cell's ⋯ opens the card; the cell opens the forge) links to the forge
+await click('.tile:has-text("Smithy") .bc-menu button');
+await page.waitForSelector('[data-testid="building-card"]');
+if (!(await page.locator('[data-testid="card-forge"] button').count())) fails.push('the Smithy card has no Forge link');
+else {
+  await click('[data-testid="card-forge"] button');
+  try { await page.waitForSelector('[data-screen="forge"]', { timeout: 4000 }); } catch { fails.push('the Smithy card\'s Forge link did not open the forge'); }
+}
+while (!(await page.locator('.tile').count())) { await click('.shead button:has-text("←")'); await page.waitForTimeout(150); }
+
 // the forge: pick the first Material, a Type an empty slot takes, a Skill quality and stars, forge
 await click('[data-door="forge"]');
 await page.waitForSelector('[data-screen="forge"]');
@@ -100,6 +110,7 @@ await page.waitForSelector('.tile');
 await click('[data-door="roster"]');
 await page.locator('.tbl tr.click, .rcard, tr.click').first().click();
 await expectText('Equipped relic', 'merc card');
+if ((await page.locator('[data-testid="relic-socket"]').count()) < 2) fails.push('merc card: the room and equipped relic sockets are not both shown');
 await shot('merc-slots');
 
 // Unknowns (the Materials box) and the forge at phone width

@@ -59,7 +59,7 @@ for (const b of ['Work Yard', 'Mess Hall', 'War Room', 'Dormitory']) {
   const tile = page.locator(`.tile:has(b:text-is("${b}"))`).first();
   if (!(await tile.count())) continue;
   await tile.click();
-  await page.waitForSelector('.tierstrip, .grid.rooms');
+  await page.waitForSelector('[data-testid="building-card"], .grid.rooms');
   await shot(`building-${b.toLowerCase().replace(/\W+/g, '-')}`);
   await back();
 }
@@ -84,7 +84,7 @@ await click('[data-group="Morale"] > button'); await shot('research-morale');
 const built = page.locator('[data-group="Morale"] .rrow.bld.st-built button.rname').first();
 if (await built.count()) { await built.click(); await shot('research-building'); }
 const card = page.locator('[data-group="Morale"] .rrow.bld .lnk:has-text("card")').first();
-if (await card.count()) { await card.click(); await page.waitForSelector('.tierstrip'); await shot('research-card'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
+if (await card.count()) { await card.click(); await page.waitForSelector('[data-testid="building-card"]'); await shot('research-card'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
 
 // the weekly path from here: board, run, reward, report
 await click('[data-door="board"]'); await page.waitForSelector('.qcard');

@@ -4,10 +4,11 @@
 
 import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Lean, Material, Merc, Quality, Relic, RelicSlotRef, Want } from '../../engine/types';
-import { ATTR_GLYPH, RELIC_NODE, askText, equipText, relicIn, relicSummary, slotFits, slotName, slotOpen, slotScore, slotWants, traitGlyph, traitText, unfitText, skillLeans, typeCostText, typeLeans, type GoodLine, type SlotFit } from '../../engine/index';
+import { ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, equipText, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotScore, slotWants, traitGlyph, traitText, unfitText, skillLeans, typeCostText, typeLeans, type GoodLine, type SlotFit } from '../../engine/index';
 import { LeanChip, QualityStar, StarRow, starNum, tipProps } from '../icons';
 import { buildingImg, goodIcon, r1 } from '../look';
 import { ChoiceBtn, Stars, type Send } from '../ui';
+import { Badge, Chip, Gauge, Popover, Slot, tip } from '../kit';
 export { LeanChips } from '../icons';
 import './base.css';
 
@@ -18,11 +19,11 @@ export const sameSlot = (a: RelicSlotRef | null | undefined, b: RelicSlotRef): b
  * Every listed choice this screen does not draw elsewhere (text parity, D-0201): anything the engine offers here stays one
  * click away even when a screen has no widget for it yet.
  */
-export function Rest({ cs, send, handled, title = 'More actions', skip = [] }: { cs: Choice[]; send: Send; handled: string[]; title?: string; skip?: string[] }) {
+export function Rest({ cs, send, handled, title = 'More actions', skip = [], open }: { cs: Choice[]; send: Send; handled: string[]; title?: string; skip?: string[]; open?: boolean }) {
   const rest = cs.filter(c => c.id !== 'back' && !skip.includes(c.id) && !handled.includes(c.cmd.t));
   if (!rest.length) return null;
   return (
-    <details className="box rest">
+    <details className="box rest" open={open}>
       <summary className="uh">{title} ({rest.length})</summary>
       <div className="row">{rest.map(c => <button key={c.id} type="button" className="btn small" title={`[${c.id}]`} onClick={() => send(c)}>{c.label}</button>)}</div>
     </details>
@@ -58,30 +59,77 @@ export const wantText = (w: Want[]): string => w.map(x => x.value).join(', ') ||
 /** The entries a relic move would dim next week (the engine's projection in the choice's preview, D-0292). */
 const dimsOf = (c: Choice | undefined): { label: string; eff: number }[] => (c?.preview as { dims?: { label: string; eff: number }[] } | undefined)?.dims ?? [];
 
-/** A relic slot (building, room, cell or a merc's equipped slot, D-0300, D-0427): the Type it takes, the relic and its score (equipped: its effect), take it out, or place one (the engine's choices and their projections; only relics that fit are offered). */
-export function RelicSlot({ s, cs, send, slot, compact }: { s: GameState; cs: Choice[]; send: Send; slot: RelicSlotRef; compact?: boolean }) {
-  if (!slotOpen(s, slot)) return compact
-    ? <span className="row"><span className="slotrelic" title="No relic slot yet">–</span><span className="note small">relic slot not open · takes {askText(s, slot)}</span></span>
-    : <span className="note small">{slot.kind === 'building'
-      ? `Relic slot closed: research ${RELIC_NODE} (opens once a building reaches tier 2); it will take ${askText(s, slot)}.`
-      : `Relic slot not open yet (an upgrade of the ${slot.kind === 'cell' ? 'Captive Quarters' : 'Dormitory'}, bought on Research); it will take ${askText(s, slot)}.`}</span>;
+/** The fit of a relic in a slot (D-0299): how many of the slot's wants it holds, ✓ when every one (display only: a count of matches). */
+function Fit({ r, wants, score }: { r: Relic; wants: Want[]; score: number }) {
+  if (!wants.length) return null;
+  const hits = wants.filter(w => r.qualities.some(q => q.group === w.group && q.value === w.value)).length;
+  const lines = ['Fit', `${hits} of ${wants.length} wants`, `fit ${r1(score)}`];
+  return hits === wants.length
+    ? <span className="rs-ok" {...tip(lines)}>✓</span>
+    : <span className="rs-fit"><Gauge size="sm" tone="ok" value={hits} max={wants.length} tip={lines} /></span>;
+}
+
+/** One place or swap choice in the socket's Popover: the relic's Type, name and stars, its fit and the gain over the relic there now. */
+function PlaceRow({ s, c, slot, send, done }: { s: GameState; c: Choice; slot: RelicSlotRef; send: Send; done: () => void }) {
+  const cmd = c.cmd as { relic: string }, r = s.roster.relics.find(x => x.id === cmd.relic);
+  const pv = c.preview as { score?: number | null; gain?: number | null } | undefined, dims = dimsOf(c);
+  const m = slot.kind === 'equip' ? s.roster.mercs.find(x => x.id === slot.unit) : undefined;
+  return (
+    <button type="button" className="rs-pick" data-testid="relic-pick" {...tip([c.label, ...(dims.length ? [`dims next week: ${dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}`] : [])], { named: true })} onClick={() => { done(); send(c); }}>
+      <span className="rs-pic" aria-hidden="true">{r ? TYPE_GLYPH[r.type] ?? '🏺' : '🏺'}</span>
+      <span className="rs-pname">{r?.name ?? cmd.relic}</span>
+      {r && <StarRow n={r.craftsmanship} size="xs" tip={false} />}
+      {pv?.score != null && <Chip size="sm" icon="🎯" n={pv.score} tip={['Fit', `${r1(pv.score)}`]} />}
+      {pv?.gain != null && pv.gain !== 0 && <Chip size="sm" delta={pv.gain} tip={['Gain over the relic there now', `${pv.gain > 0 ? '+' : ''}${r1(pv.gain)}`]} />}
+      {slot.kind === 'equip' && r && <span className="rs-eff">{equipText(r, m)}</span>}
+      {dims.length > 0 && <Badge kind="lowEff" tip={['Dims next week', ...dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`)]} />}
+    </button>
+  );
+}
+
+/**
+ * A relic socket (building, room, cell or a merc's equipped slot, D-0300, D-0427; ui-language.md "RelicSocket"): a Slot with the
+ * placed relic's Type icon and Craftsmanship stars, or the asked Type's icon faint when empty; the wants as icons in the tip; the fit
+ * as ✓ or a mini Gauge; place and swap from a Popover of the listed choices with their fit and gain chips; take out as × (the listed
+ * choice). A closed slot shows nothing, or with `closed` a locked Slot with the reason in its tip.
+ */
+export function RelicSocket({ s, cs, send, slot, closed }: { s: GameState; cs: Choice[]; send: Send; slot: RelicSlotRef; closed?: boolean }) {
+  const [at, setAt] = useState<HTMLElement | null>(null);
+  const ask = slotAsk(s, slot), askIcon = ask[0] ? TYPE_GLYPH[ask[0]] ?? '🏺' : '🏺'; // the first asked Type's icon; every one is in the tip
+  if (!slotOpen(s, slot)) return closed ? <span className="rsock" data-testid="relic-socket">
+    <Slot state="locked" size="sm" label="Relic slot" tip={['Relic slot not open', slot.kind === 'building' ? `opens with ${RELIC_NODE}` : 'opens with an upgrade on Research', `takes ${askText(s, slot)}`]} />
+  </span> : null;
   const r = relicIn(s, slot), wants = slotWants(s, slot);
   const place = cs.filter(c => c.cmd.t === 'placeRelic' && sameSlot(c.cmd.slot, slot));
   const take = cs.find(c => c.cmd.t === 'unplaceRelic' && r && c.cmd.relic === r.id);
+  const m = slot.kind === 'equip' ? s.roster.mercs.find(x => x.id === slot.unit) : undefined;
+  const score = r ? slotScore(r, wants) : 0, unfit = unfitText(s, slot);
+  const lines = [
+    r ? `${TYPE_GLYPH[r.type] ?? '🏺'} ${r.name}` : 'Empty relic slot',
+    `takes ${ask.map(t => `${TYPE_GLYPH[t] ?? ''} ${t}`).join(' or ') || askText(s, slot)}`,
+    wants.length ? `wants ${wants.map(w => `${qualityGlyph(w.group, w.value)} ${w.value}`).join(' ')}` : null,
+    r ? (slot.kind === 'equip' ? equipText(r, m) : `fit ${r1(score)}`) : null,
+    place.length ? (r ? 'Tap to swap' : 'Tap to place') : !r ? 'No loose relic fits' : null,
+  ];
+  const open = place.length ? (e: { currentTarget: HTMLElement }) => setAt(e.currentTarget) : undefined;
   return (
-    <div className={`relicslot${compact ? ' compact' : ''}`}>
-      <div className="row">
-        <span className={`slotrelic${r ? ' full' : ''}`} title={r ? relicSummary(r) : 'Empty relic slot'}>{r ? '🏺' : '+'}</span>
-        {r ? <span><b>{r.name}</b> <Stars n={r.star} /> <span className="note">{slot.kind === 'equip' ? equipText(r, s.roster.mercs.find(m => m.id === slot.unit)) : `score ${Math.round(slotScore(r, wants) * 10) / 10}`}</span></span>
-          : <span className="note">empty</span>}
-        {take && <ChoiceBtn c={take} send={send} kind="small">Take out</ChoiceBtn>}
-      </div>
-      {dimsOf(take).length > 0 && <span className="warnline small">Taking it out dims next week: {dimsOf(take).map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}</span>}
-      <span className="note small">takes {askText(s, slot)}{slot.kind === 'equip' ? ' · its Skill and Attribute qualities work on the merc' : ` · wants ${wantText(wants)}`}</span>
-      {unfitText(s, slot) && <span className="note small">{unfitText(s, slot)}</span>}
-      <ChoiceSelect list={place} send={send} label="Place a relic" placeholder={r ? 'Swap in a relic…' : 'Place a relic…'} render={c => c.label.replace(/^Place /, '')} />
-    </div>
+    <span className="rsock" data-testid="relic-socket">
+      {r
+        ? <Slot state="filled" size="sm" label={lines[0]!} tip={lines} onClick={open}><span className="rs-in"><span className="rs-ic" aria-hidden="true">{TYPE_GLYPH[r.type] ?? '🏺'}</span><StarRow n={r.craftsmanship} size="xs" tip={false} /></span></Slot>
+        : <Slot state={place.length ? 'empty' : 'ghost'} size="sm" icon={askIcon} label={lines[0]!} tip={lines} onClick={open} />}
+      {r && <Fit r={r} wants={wants} score={score} />}
+      {take && <button type="button" className="rs-x" aria-label={`Take ${r!.name} out`} {...tip([take.label], { named: true })} onClick={() => send(take)}>×</button>}
+      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={r ? 'Swap' : 'Place'} testid="relic-pop">
+        <div className="rs-picks">{place.map(c => <PlaceRow key={c.id} s={s} c={c} slot={slot} send={send} done={() => setAt(null)} />)}</div>
+        {unfit && <span className="note small">{unfit}</span>}
+      </Popover>
+    </span>
   );
+}
+
+/** The old name (Merc, Housing): the socket, a closed one as a locked Slot with its reason. `compact` is accepted and changes nothing. */
+export function RelicSlot(p: { s: GameState; cs: Choice[]; send: Send; slot: RelicSlotRef; compact?: boolean }) {
+  return <RelicSocket s={p.s} cs={p.cs} send={p.send} slot={p.slot} closed />;
 }
 
 // ------------------------------------------------------------ traits and attributes (v4's emoji, ui-ai.md "Icons")
