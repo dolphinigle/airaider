@@ -6,7 +6,7 @@
 import { useEffect, useState } from 'react';
 import type { Choice, GameEvent, GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { NEED_GLYPH, P, SHORTAGE_RULE, accessLock, buildingKey, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, needItems, needNotes, rationItems, servedItems, needFree, type LevelGate } from '../../engine/index';
+import { NEED_GLYPH, P, SHORTAGE_RULE, accessLock, buildingKey, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleParts, needItems, needNotes, rationItems, servedItems, needFree, type LevelGate } from '../../engine/index';
 import { buildingImg, findChoice } from '../look';
 import { Badge, Chip, Delta, Drawer, Gauge, Panel, Pips, PortraitCard, Tabs, num, tip } from '../kit';
 import { ScreenHead } from './common';
@@ -160,8 +160,12 @@ const order = (a: { m: Merc; g: LevelGate }, b: { m: Merc; g: LevelGate }): numb
 };
 
 function MercGate({ s, m, g, cs, send }: { s: GameState; m: Merc; g: LevelGate } & Pick<ScreenProps, 'cs' | 'send'>) {
-  const scored = m.joined < s.week; // hired or kept this week: no End week has scored it yet
-  const needSum = Object.values(m.needs).reduce((a, b) => a + b, 0), own = m.morale - needSum; // display: what the need scores leave
+  // no End week has scored it yet: no scores and no Morale since it joined (a merc kept on the Reward joined last week's number)
+  const scored = !(m.joined >= s.week - 1 && m.morale === 0 && !Object.keys(m.needs).length);
+  const mp = moraleParts(s, m), own = mp.own, sg = (x: number): string => `${x > 0 ? '+' : '−'}${num(Math.abs(x))}`;
+  const ownTip = ['Own Morale', 'after this week',
+    ...mp.traits.map(t => `${t.name} ${sg(t.v)}`), Math.abs(mp.relic) >= 0.05 ? `room relic ${sg(mp.relic)}` : null,
+    mp.food ? `Food at zero ${sg(mp.food)}` : null];
   const lv = findChoice(cs, 'levelUp', c => c.unit === m.id), open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id);
   const gateTip = [
     'Morale', `now ${num(g.morale)} → ${num(g.projected)} after this week`,
@@ -176,8 +180,7 @@ function MercGate({ s, m, g, cs, send }: { s: GameState; m: Merc; g: LevelGate }
           target={g.need != null ? { at: g.need, icon: num(g.need) } : undefined} tip={gateTip} />
         <div className="lv-nums">
           {scored ? <Delta from={g.morale} to={g.projected} /> : <><span className="lv-new">new</span>{Math.abs(g.projected) >= 0.05 && <span className="lv-proj">→ {num(g.projected)}</span>}</>}
-          {Math.abs(own) >= 0.05 && <Chip size="sm" icon="±" n={`${own > 0 ? '+' : '−'}${num(Math.abs(own))}`} tone={own > 0 ? 'ok' : 'bad'}
-            tip={['Own Morale', 'traits and room relic', ...Object.entries(m.needs).map(([n, v]) => `${NEED_GLYPH[n] ?? ''} ${n} ${num(v)}`), `own ${own > 0 ? '+' : '−'}${num(Math.abs(own))}`]} />}
+          {Math.abs(own) >= 0.05 && <Chip size="sm" icon="±" n={sg(own)} tone={own > 0 ? 'ok' : 'bad'} tip={ownTip} />}
           {g.ready
             ? (lv ? <button type="button" className="lv-go" onClick={() => send(lv)} {...tip(['Level up', `to Lv ${g.level + 1}`], { named: true })}><Badge kind="level" /> can level</button>
               : <span className="lv-go" {...tip(['Can level up', 'on the board, the Roster or the merc card'])}><Badge kind="level" /> can level</span>)

@@ -2,7 +2,7 @@
 // without changing the state or drawing from s.rng.
 import { describe, expect, it } from 'vitest';
 import {
-  P, buildingKey, canLevelUp, choices, clone, costView, levelGate, levelSummary, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
+  P, buildingKey, canLevelUp, choices, clone, costView, levelGate, levelSummary, moraleParts, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
 } from '../src/engine';
 import { buildCost, goodValue, shortOf } from '../src/engine/base';
 import { materialWp } from '../src/engine/base/rules';
@@ -52,6 +52,14 @@ describe('week/views: the projection agrees with End week', () => {
     const units = allUnits(after);
     expect(units.length).toBeGreaterThan(0);
     for (const m of units) expect(morale[m.id], m.name).toBeCloseTo(m.morale, 9);
+  });
+  it("moraleParts' need scores and own modifiers add up to the Morale (Terror) after the week", () => {
+    for (const m of allUnits(after)) {
+      const p = moraleParts(s, allUnits(s).find(u => u.id === m.id)!), needs = Object.values(p.needs).reduce((a, b) => a + b, 0);
+      expect(p.total, m.name).toBeCloseTo(m.morale, 9);
+      expect(needs + p.own, m.name).toBeCloseTo(m.morale, 1); // setMorale rounds to two decimals
+      expect(p.food, m.name).toBe(m.thrall || (m.needs.Food ?? 0) > 0 ? 0 : P.morale.foodPenalty);
+    }
   });
   it("every buildingKey value is the building's output after the week", () => {
     expect(keys.some(k => k.kind === 'goods')).toBe(true);
