@@ -1,20 +1,21 @@
 // GUI check, every screen (stage 7, part 2): loads a mid-game save (the auto-player's, made with the CLI) and visits every
 // screen of docs/ui-mock.html: the base screens (Job board, Building cards, Dormitory, Captive Quarters, Roster, Merc card,
 // Unknowns, Needs and a need's tab, Stock's tabs, Market, Research's outline, a building and its card), then one week (board, run, reward, report).
-// Screenshots go to test/screens/ (gitignored), named NN-screen.png; one phone-width pass at the end.
-//   npx vite --port 5199 --strictPort &   (then)   node test/gui/screens.mjs [--url http://localhost:5199] [--seed 7] [--weeks 40]
+// Screenshots go to --out (default test/screens/, gitignored), named NN-screen.png; one phone-width pass at the end. The save the CLI
+// makes goes to --save (default <out>/gui-mid-<seed>-<weeks>.json), never saves/, and is reused when it already exists.
+//   npx vite --port 5199 --strictPort &   (then)   node test/gui/screens.mjs [--url http://localhost:5199] [--seed 7] [--weeks 40] [--out DIR] [--save PATH]
 // The AI stays off (the proxy is blocked): no model calls, no key. Prints console errors; exits 1 on any.
 import { chromium } from 'playwright';
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { homedir } from 'node:os';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const URL = arg('--url', 'http://localhost:5199/'), SEED = arg('--seed', '7'), WEEKS = arg('--weeks', '40');
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const OUT = join(ROOT, 'test', 'screens'), SAVE = join(ROOT, 'saves', `gui-mid-${SEED}-${WEEKS}.json`);
+const OUT = resolve(arg('--out', join(ROOT, 'test', 'screens'))), SAVE = resolve(arg('--save', join(OUT, `gui-mid-${SEED}-${WEEKS}.json`)));
 mkdirSync(OUT, { recursive: true });
 mkdirSync(dirname(SAVE), { recursive: true });
 
