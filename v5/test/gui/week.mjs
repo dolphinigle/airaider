@@ -80,12 +80,12 @@ await shot('run-end', false);
 await click('button:has-text("See the reward")');
 await page.waitForSelector('.victory2');
 await shot('reward');
-const meet = page.locator('.victory2 ~ .box button:has-text("Meet"), .box button:has-text("Identify")').first();
+const meet = page.locator('[data-testid="ticket-card"] button:has-text("Open")').first();
 if (await meet.count()) { await meet.click(); await page.waitForTimeout(300); await shot('reward-pull'); await closePull(); await shot('reward-met'); }
-await click('button:has-text("Base report")');
-await page.waitForSelector('.made');
+await click('button:has-text("Continue ▸")');
+await page.waitForSelector('[data-testid="result-tiles"]');
 await shot('report');
-await click('button:has-text("Plan week")');
+await click('button:has-text("Next week ▸")');
 await page.waitForSelector('[data-testid="poster"]');
 await shot('board-week2');
 await click('[data-testid="skip"]');

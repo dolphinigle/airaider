@@ -73,7 +73,7 @@ describe('D-0390: the support gate', () => {
     const sk = m.skills.Mining!;
     expect(sk.level).toBe(4);                                  // Morale supports 4 although the merc is Lv 8
     expect(sk.xp).toBe(P.roster.skillXpToNext[4]);              // one full bar for Lv 5, no more
-    expect(skillBar(m, 'Mining')).toMatchObject({ full: true, frozen: false });
+    expect(skillBar(m, 'Mining')).toMatchObject({ full: true, frozen: false, level: 4, xp: P.roster.skillXpToNext[4], need: P.roster.skillXpToNext[4] });
     gainSkillXp(m, 'Mining', 1e6, ev);
     expect(sk.xp).toBe(P.roster.skillXpToNext[4]);
     // support rises: the waiting skill levels at the week's XP step with no new use

@@ -78,7 +78,7 @@ const wide = await page.evaluate(() => document.documentElement.scrollWidth > wi
 check(!wide, 'no horizontal scroll at phone width');
 await page.setViewportSize({ width: 1366, height: 900 });
 
-await load('finds-reward.json', 'text=Brought home');
+await load('finds-reward.json', '[data-testid="loot"]');
 const drops = page.locator('[data-testid="rare-drop"]');
 check((await drops.count()) === 1 && /A rare find: a material Unknown!/.test(await drops.innerText()), 'the Reward screen highlights the rare drop (one, the material Unknown)');
 await shot('reward-rare');

@@ -97,10 +97,10 @@ await click('.seg button:has-text("4×")'); await click('button:has-text("Skip")
 await page.waitForSelector('.victory2, button:has-text("See the reward")', { timeout: 180000 });
 if (!(await page.locator('.victory2').count())) await click('button:has-text("See the reward")');
 await page.waitForSelector('.victory2'); await shot('reward');
-await click('button:has-text("Base report")'); await page.waitForSelector('.made'); await shot('report');
+await click('button:has-text("Continue ▸")'); await page.waitForSelector('[data-testid="result-tiles"]'); await shot('report');
 
 // phone width: the densest screens
-await click('button:has-text("Plan week")'); await page.waitForSelector('[data-testid="poster"]');
+await click('button:has-text("Next week ▸")'); await page.waitForSelector('[data-testid="poster"]');
 await click('[data-testid="skip"]'); await page.waitForSelector('.tile');
 await page.setViewportSize({ width: 390, height: 844 });
 await door('Job board', '.jcard'); await shot('phone-jobs'); await back();

@@ -79,9 +79,9 @@ check((await page.locator('[data-testid="goods-table"] .rp-more').count()) === 0
 // 3. one week from the base (nobody away): the stock moves
 const before = await page.locator('[data-testid="ration-Drink"]').innerText();
 await click('button:has-text("End week")');
-await page.waitForSelector('button:has-text("Plan week")');
+await page.waitForSelector('button:has-text("Next week ▸")');
 await shot('report-panel');
-await click('button:has-text("Plan week")');
+await click('button:has-text("Next week ▸")');
 await page.waitForSelector('[data-testid="poster"]');
 const after = await page.locator('[data-testid="ration-Drink"]').innerText();
 check(before !== after, `the Drink row moved after a week (${before.replace(/\s+/g, ' ')} → ${after.replace(/\s+/g, ' ')})`);
