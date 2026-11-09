@@ -6,7 +6,7 @@
 // Materials, relics and thralls sell on the Market (the engine lists every `sell` there too), are kept in Stock and the Forge, and
 // on this screen sit behind one '💰 Sell…' Drawer, so every listed choice stays reachable here.
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { ABILITIES, ATTRS } from '../../engine/data';
 import {
@@ -122,6 +122,7 @@ export function Unknowns({ s, cs, send }: ScreenProps) {
   // what the shelf and the met cards sell themselves; the rest (relics, thralls, Materials, penned captives) sits in the drawer
   const onCards = new Set([...ro.tickets.map(t => t.id), ...ro.met.map(m => m.id)]);
   const rest = cs.filter(c => c.cmd.t === 'sell' && !onCards.has((c.cmd as { id: string }).id));
+  useEffect(() => { if (!rest.length) setSelling(false); }, [rest.length]); // the last sale closes the drawer for good
   const recruits = ro.met.some(m => !m.captive), captives = ro.met.some(m => m.captive);
   return (
     <section className="screen un" data-testid="unknowns">

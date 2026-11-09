@@ -200,10 +200,12 @@ function CarefulCard({ c, steps, n }: { c: PullCard; steps: RevealStep[]; n: num
   const shown = steps.slice(0, n), cur = shown[n - 1];
   const mat = c.kind === 'material';
   const stamped = new Map<number, number>(), floors = new Set<string>();
-  shown.forEach(x => { if (x.k === 'lean') stamped.set(c.promised.indexOf(x.lean as LeanResult), x.chance); if (x.k === 'floor') floors.add(x.lean.name); });
+  // revealSteps gives one 'lean' step per promised lean, in order: the k-th lean step stamps promised[k] (no object identity, the state is cloned each step)
+  let li = 0;
+  shown.forEach(x => { if (x.k === 'lean') stamped.set(li++, x.chance); if (x.k === 'floor') floors.add(x.lean.name); });
   const free = shown.some(x => x.k === 'free'), who = shown.some(x => x.k === 'who'), final = shown.some(x => x.k === 'card');
   const ladder = shown.filter((x): x is Extract<RevealStep, { k: 'ladder' }> => x.k === 'ladder').at(-1);
-  const curLean = cur?.k === 'lean' ? c.promised.indexOf(cur.lean as LeanResult) : -1;
+  const curLean = cur?.k === 'lean' ? li - 1 : -1;
   const skills = c.skills.filter(k => final || free || (k.lean && floors.has(k.name)));
   const star = mat ? (final ? c.got : ladder ? (ladder.climbed ? ladder.star + 0.5 : ladder.star) : null) : final ? c.got : null;
   return (
