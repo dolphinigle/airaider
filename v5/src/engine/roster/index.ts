@@ -598,7 +598,15 @@ function rowStar(s: GameState, steps: number): number {
  * Leadership, attribute counted by D-0325) raises the Strangers' quality star (their lean budget, D-0466 item 7), one row a P.quest.innRowPerOutput above 1, as the
  * Market's Trader does. Was its tier and toggles alone, which left the Recruiter's skill and the effectiveness nodes out.
  */
-export const innFloorStar = (s: GameState): number => rowStar(s, (buildingOutput(s, 'Inn') - 1) / P.quest.innRowPerOutput);
+export const innFloorStar = (s: GameState): number => rowStar(s, innSteps(s));
+/** The Inn's quality-star row steps: one up per P.quest.innRowPerOutput of its output above 1 (D-0300). */
+export const innSteps = (s: GameState): number => (buildingOutput(s, 'Inn') - 1) / P.quest.innRowPerOutput;
+/** A star row's mean quality star (rowStar's draw read as its expectation, no rng): the Research screen's Inn and Market key number. */
+export function rowMeanStar(steps: number): number {
+  const rows = P.quest.innRows, row = rows[Math.max(0, Math.min(rows.length - 1, Math.floor(steps)))]!;
+  const w = row.reduce((a, x) => a + x, 0);
+  return w > 0 ? row.reduce((a, x, i) => a + (1 + 0.5 * i) * x, 0) / w : 1;
+}
 
 /** D-0300, D-0329: the full stall and its premium tickets need the Market's Trader in its Job; the small stock and selling never do. */
 /** A Trader at work this week: one not away on the planned quest (an away worker's slot idles, as every Job's; playtest round 6). */
@@ -608,7 +616,7 @@ export const traderAtWork = (s: GameState): boolean => {
 };
 
 /** The Market Unknowns' quality-star row steps: one up per P.roster.marketRowPerOutput of Trader output above 1 (D-0300: quality, never price). */
-const marketSteps = (s: GameState): number => Math.max(0, (buildingOutput(s, 'Market') - 1) / P.roster.marketRowPerOutput);
+export const marketSteps = (s: GameState): number => Math.max(0, (buildingOutput(s, 'Market') - 1) / P.roster.marketRowPerOutput);
 
 /**
  * The week's stall (D-0300, D-0305, D-0320, D-0329; balance.md "Market"): P.start.marketWares wares, P.roster.marketGoodsShare goods

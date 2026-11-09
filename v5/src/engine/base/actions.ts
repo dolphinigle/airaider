@@ -1,6 +1,6 @@
 // engine/base/actions.ts: the base screens' choices and the BaseCommands. Screens: base (+ Build), research (D-0453: every
-// purchase: research, builds, every building's tree, the output boosts), building (its card and mini tree), jobs, dorm, cells,
-// needs (one tab per need), stock (read only). Ids: bd rs ru bo up tog tick as un acc rel unrel dis en (ARCHITECTURE.md "Choice
+// purchase: research, builds, every building's tree, the output boosts, D-0491's gold levels), building (its card and mini tree), jobs, dorm, cells,
+// needs (one tab per need), stock (read only). Ids: bd rs ru bo gb up tog tick as un acc rel unrel dis en (ARCHITECTURE.md "Choice
 // ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
 
 import { P } from '../params';
@@ -16,7 +16,7 @@ import {
   activeNodes, activeSlots, activeTier, applyEff, askText, buildingMods, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
   slotAsk, slotOpen, slotScore, slotWants, workerMods, workerW,
 } from './rules';
-import { NEED_OF, RELIC_NODE, baseSlots, boostCost, boostFactor, boostGoods, buildCost, copyTier, goodValue, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
+import { NEED_OF, RELIC_NODE, baseSlots, boostCost, boostFactor, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, hasAccess, needItems, needServing, prestigeSources, projectedPrestigeOutput, rationItems, unlockedGoods } from './week';
 
@@ -107,11 +107,38 @@ export function boostView(s: GameState): BoostView[] {
       const blocked = !libraryOpen(s) ? 'build the Library first' : cost.gold > s.gold ? `short of gold (${cost.gold} g, have ${s.gold})` : null;
       out.push({
         building: name, good, tier: cost.tier, copies, factor: round2(factor), next: round2(next), cost, made: round1(made), nextMade: round1(nextMade),
-        gainGold: round1(gainGold), payback: gainGold > 1e-9 ? round1(cost.gold / gainGold) : null, capped, blocked, id: `bo${BUILDING_NAMES.indexOf(name) + 1}g${k + 1}`,
+        gainGold: round1(gainGold), payback: gainGold > 1e-9 ? round1(cost.gold / gainGold) : null, capped, blocked, id: boostId(name, k),
       });
     });
   }
   return out;
+}
+/** D-0491: one building's gold branch (a building neither production nor housing), as both UIs and the auto-player read it. */
+export interface GoldLevelView {
+  building: string;
+  levels: number;          // bought so far
+  cap: number | null;      // at its tier (a Prestige building: P.base.goldBranch.prestigeCap a named step); null: none
+  cost: Cost;              // the next level: gold only
+  blocked: string | null;  // 'build the Library first' | 'capped' (its next named step raises the cap) | 'short of gold (...)' | null
+  id: string;              // its choice id on Research: gb<building's ledger place>
+}
+/** D-0491: the gold branch of every built building that has one, in ledger order. */
+export function goldLevelView(s: GameState): GoldLevelView[] {
+  const out: GoldLevelView[] = [];
+  for (const name of BUILDING_NAMES) {
+    const b = s.base.buildings[name];
+    if (!b || !hasGoldBranch(name)) continue;
+    const levels = b.goldLevels ?? 0, cap = goldLevelCap(name, b.tier), cost = goldLevelCost(levels);
+    const blocked = !libraryOpen(s) ? 'build the Library first' : cap != null && levels >= cap ? 'capped' : cost.gold > s.gold ? `short of gold (${cost.gold} g, have ${s.gold})` : null;
+    out.push({ building: name, levels, cap, cost, blocked, id: goldLevelId(name) });
+  }
+  return out;
+}
+function goldLevelChoices(s: GameState): Choice[] {
+  return goldLevelView(s).filter(v => !v.blocked).map(v => ({
+    id: v.id, label: `Gold level ${v.levels + 1} at ${v.building} (+${Math.round(P.base.goldBranch.pct * 100)}% its output; ${v.cost.gold} g, no Prestige)`,
+    group: 'boost', cmd: { t: 'goldLevel', building: v.building }, preview: { gold: v.cost.gold, prestige: 0, levels: v.levels, cap: v.cap },
+  }));
 }
 const round2 = (x: number): number => Math.round(x * 100) / 100;
 /** D-0453: the boosts bought so far over the base (copies) and the gold they cost (each copy at its price then: boostCost is a pure function of the copy). */
@@ -231,7 +258,7 @@ export function baseChoices(s: GameState): Choice[] {
   const sc = s.screen;
   switch (sc.name) {
     case 'base': return buildChoices(s);
-    case 'research': return [...researchChoices(s), ...buildChoices(s), ...treeBuyChoices(s), ...boostChoices(s), ...entryChoices(s, () => true), ...treeChoices(s)];
+    case 'research': return [...researchChoices(s), ...buildChoices(s), ...treeBuyChoices(s), ...boostChoices(s), ...goldLevelChoices(s), ...entryChoices(s, () => true), ...treeChoices(s)];
     case 'building': return sc.id && s.base.buildings[sc.id] ? buildingChoices(s, s.base.buildings[sc.id]!) : [];
     case 'jobs': return jobsChoices(s);
     case 'training': return s.base.buildings[TRAINING] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[TRAINING]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[TRAINING]!])] : trainingChoices(s);
@@ -251,16 +278,24 @@ function buildChoices(s: GameState): Choice[] {
     const cost = buildCost(name), res = s.base.prestige.entries.find(e => e.kind === 'research' && e.building === name);
     if (shortOf(s, cost).length || res?.disabled) return [];
     // ids stable across builds: the building's place in the ledger (E-0039 playtest r3)
-    return [{ id: `bd${BUILDING_NAMES.indexOf(name) + 1}`, label: `Build ${name} (${costText(cost)})`, group: 'build', cmd: { t: 'build', building: name }, preview: { ...cost } }];
+    return [{ id: buildId(name), label: `Build ${name} (${costText(cost)})`, group: 'build', cmd: { t: 'build', building: name }, preview: { ...cost } }];
   });
 }
 
 const RESEARCH_ORDER = RESEARCH.sections.flatMap(sec => sec.nodes.map(n => n.id));
+/** The choice ids both UIs show for one building's buys (stable across buys: the building's ledger place, its research place, its
+ * node's place in treeOf), so a read helper can name the id a listed choice will carry. */
+export const buildId = (name: string): string => `bd${BUILDING_NAMES.indexOf(name) + 1}`;
+export const researchId = (name: string): string => `rs${RESEARCH_ORDER.indexOf(name) + 1}`;
+/** D-0491: the retired Effectiveness node held place 1 of every tree but housing's; its number is not reused, so ids stay as they were. */
+export const buyId = (name: string, nodeIndex: number): string => `ru${BUILDING_NAMES.indexOf(name) + 1}n${nodeIndex + 1 + (isHousing(name) ? 0 : 1)}`;
+export const goldLevelId = (name: string): string => `gb${BUILDING_NAMES.indexOf(name) + 1}`;
+export const boostId = (name: string, goodIndex: number): string => `bo${BUILDING_NAMES.indexOf(name) + 1}g${goodIndex + 1}`;
 function researchChoices(s: GameState): Choice[] {
   if (!libraryOpen(s)) return [];
   const free = prestigeFree(s), out: Choice[] = [];
   researchOpen(s).forEach(r => { // ids stable across research: the node's place in the tree (E-0039 playtest r3)
-    if (r.ready && r.cost <= free) out.push({ id: `rs${RESEARCH_ORDER.indexOf(r.id) + 1}`, label: `Research ${r.id} (${r.section}, ◆${r.cost}; then build ${costText(buildCost(r.id))}${jobHint(r.id)})`, group: 'research', cmd: { t: 'research', building: r.id }, preview: { prestige: r.cost, freeAfter: free - r.cost } });
+    if (r.ready && r.cost <= free) out.push({ id: researchId(r.id), label: `Research ${r.id} (${r.section}, ◆${r.cost}; then build ${costText(buildCost(r.id))}${jobHint(r.id)})`, group: 'research', cmd: { t: 'research', building: r.id }, preview: { prestige: r.cost, freeAfter: free - r.cost } });
   });
   const rc = relicNodeCost();
   if (relicNodeReady(s) && !shortOf(s, rc).length) out.push({ id: 'rsrelic', label: `Research ${RELIC_NODE}: a relic slot in every building (${costText(rc)})`, group: 'research', cmd: { t: 'research', building: RELIC_NODE }, preview: { ...rc } });
@@ -279,7 +314,7 @@ function treeBuyChoices(s: GameState): Choice[] {
     const act = activeNodes(s, b);
     treeOf(name).forEach((n, i) => {
       const st = nodeState(s, b, n, act);
-      if (!st.blocked) out.push({ id: `ru${BUILDING_NAMES.indexOf(name) + 1}n${i + 1}`, label: `Buy ${name}: ${nodeLabel(b, n, st.copies)} (${costText(st.cost, s)})`, group: 'upgrade', cmd: { t: 'buy', building: name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
+      if (!st.blocked) out.push({ id: buyId(name, i), label: `Buy ${name}: ${nodeLabel(b, n, st.copies)} (${costText(st.cost, s)})`, group: 'upgrade', cmd: { t: 'buy', building: name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
     });
   }
   return out;
@@ -619,6 +654,16 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       b.boosts = { ...(b.boosts ?? {}), [cmd.good]: v.copies + 1 };
       tally(s, 'boost');
       ev.push({ t: 'upgraded', building: b.name, node: `boost:${cmd.good}`, text: `${b.name}: ${cmd.good} output ×${v.factor} → ×${v.next} (boost ${v.copies + 1}, ${v.cost.gold} g; no Prestige).` });
+      return;
+    }
+    case 'goldLevel': { // D-0491: gold only, no Prestige entry (never dims, no Disable); a Prestige building capped a named step
+      const b = s.base.buildings[cmd.building], v = goldLevelView(s).find(x => x.building === cmd.building);
+      if (!b || !v) return err(ev, `${cmd.building} has no gold levels.`);
+      if (v.blocked) return err(ev, `${cmd.building} gold level: ${v.blocked === 'capped' ? `capped at ${v.cap} until its next step` : v.blocked}.`);
+      s.gold -= v.cost.gold;
+      b.goldLevels = v.levels + 1;
+      tally(s, 'boost');
+      ev.push({ t: 'upgraded', building: b.name, node: 'gold', text: `${b.name}: gold level ${v.levels + 1} (+${Math.round(P.base.goldBranch.pct * 100)}% its output; ${v.cost.gold} g, no Prestige).` });
       return;
     }
     case 'disable': case 'enable': {

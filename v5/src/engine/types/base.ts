@@ -39,6 +39,7 @@ export interface BuildingState {
   ticks: string[];         // production checklist: the goods it may make (D-0300); lowest stock first (makeBuilding ticks the base goods)
   targets?: Record<string, number>; // D-0324: make-until targets by good; a ticked good at or over its target is not made (absent: none)
   boosts?: Record<string, number>;  // D-0453: output boosts bought here, by good → copies (endless, gold only; absent: none); tree.ts boostFactor
+  goldLevels?: number;     // D-0491: gold-branch levels bought here (a building that is neither production nor housing; gold only; absent: none); rules.ts buildingMods
   relicWants: Want[];      // its one relic slot's wants: Job skill, the Job skill's attribute, theme Style, one random (D-0299, D-0303, D-0431); the relic: Relic.slot
   relicAsk: RelicType[];   // D-0427: the Type(s) its slot takes ("A or B"), dealt when built (D-0431); [] for housing (its slots are its rooms')
   rooms: RoomState[];      // Dormitory rooms or Captive Quarters cells; [] for every other building
@@ -110,6 +111,7 @@ export type BaseCommand =
   | { t: 'build'; building: string }                          // goods + gold, no Prestige; research first (D-0301, D-0307)
   | { t: 'buy'; building: string; node: string }               // an upgrade-tree node: Prestige + goods + gold (D-0307; D-0455: an unlimited Job's slot no Prestige)
   | { t: 'boost'; building: string; good: string }             // D-0453: one more copy of a good's output boost at a building: gold only
+  | { t: 'goldLevel'; building: string }                      // D-0491: one more level of a building's gold branch (not production, not housing): gold only
   | { t: 'research'; building: string }                       // Prestige only; unlocks Build (D-0307)
   | { t: 'disable'; entry: string } | { t: 'enable'; entry: string } // D-0307
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300

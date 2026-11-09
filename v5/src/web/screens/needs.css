@@ -102,3 +102,7 @@ button.lv-go { cursor: pointer; }
   .pr-key { font-size: var(--t-xl); }
   .pr-later { margin-left: 0; }
 }
+
+/* the Morale gauge opens Research with Morale on; a need's drawer opens its building there (research-screen.md "Links in") */
+.lv-gbtn { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.nd-up { margin-bottom: var(--s2); }

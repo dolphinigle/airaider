@@ -7,6 +7,7 @@ import { NEED_OF, P, bannerLines, choices, goodsView, isHalt, levelSummary, pres
 import { BUILDINGS, JOBS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
+import { RESEARCH_INLINE } from './screens/research';
 import { ROSTER_SCREENS } from './screens/roster';
 import { QUEST_SCREENS } from './screens/quest';
 import { FIGHT_EXTRAS } from './screens/fight';
@@ -106,7 +107,9 @@ const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_S
 /** The whole screen: header, the screen's lines (generic fallback: the screen name), numbered choices. */
 export function renderScreen(s: GameState, cs: Choice[], view?: string[]): string {
   const body = [...(RENDER[s.screen.name] ?? (() => [`(${s.screen.name}: no text view yet)`]))(s, view), ...(FIGHT_EXTRAS[s.screen.name]?.(s) ?? [])];
-  const list = cs.map((c, i) => `${String(i + 1).padStart(2)}. [${c.id}] ${c.label}`);
+  // Research prints its buys and upkeep switches inline with their ids (research-screen.md "Text UI"): its list keeps the rest,
+  // each with its own number in the full list, so `do <n>` still means the same choice
+  const list = cs.flatMap((c, i) => (s.screen.name === 'research' && (RESEARCH_INLINE.has(c.cmd.t) || (c.cmd.t === 'open' && c.cmd.screen === 'building')) ? [] : [`${String(i + 1).padStart(2)}. [${c.id}] ${c.label}`]));
   const guide = !s.base.buildings.Library && ['board', 'base'].includes(s.screen.name)
     ? ['Build the Library next. It opens Prestige and research for more rooms.'] : [];
   // D-0406: the week's event banner, on the screens where the week is planned

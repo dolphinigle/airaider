@@ -89,7 +89,8 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(s.stock.wood).toBeCloseTo(wood - buildCost('Mess Hall').wp);
     expect(prestigeInUse(s)).toBe(inUse);
     const g2 = s.gold;
-    run(s, { t: 'buy', building: 'Farm', node: 'eff' });
+    s.stock.flax = 10; // its seed (D-0305)
+    run(s, { t: 'buy', building: 'Farm', node: 'yield:flax' });
     expect(prestigeInUse(s)).toBe(inUse + P.prestige.otherNode[0]!);
     expect(s.gold).toBeLessThan(g2);
   });
@@ -194,13 +195,12 @@ describe('work and production (B9–B14, B28)', () => {
     a!.traits.push({ kind: 'personality', name: 'Diligent' });
     a!.attrs.INT = 130; // Nature's attribute: D-0325, level 5 works at 5 × 1.15 = 5.75, × 1.03 for INT's own 1% a point (D-0334)
     run(s, { t: 'buy', building: 'Farm', node: 'slot0' });
-    run(s, { t: 'buy', building: 'Farm', node: 'eff' });
     run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
     run(s, { t: 'assign', unit: b!.id, building: 'Farm', job: 0 });
     week(s);
     const W = workW(5);
     expect(W).toBeCloseTo(2.4);
-    expect(s.base.output.Farm).toBeCloseTo((workW(5 * (1 + 3 * P.roster.skillAttr) * (1 + 3 * P.roster.intSkill)) * (1 + P.base.diligentMod) + W) * (1 + P.base.eff1Mod));
+    expect(s.base.output.Farm).toBeCloseTo((workW(5 * (1 + 3 * P.roster.skillAttr) * (1 + 3 * P.roster.intSkill)) * (1 + P.base.diligentMod) + W));
   });
   it('B9: a merc on the quest produces nothing that week and keeps its slot', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 1 });
@@ -462,7 +462,7 @@ describe('housing, relics, theme (B15–B17, B27)', () => {
     const s = rich(), free = freeRooms(s);
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
     expect(freeRooms(s)).toBe(free + 1);
-    expect(treeOf('Dormitory').some(n => n.kind === 'eff')).toBe(false);
+    expect(treeOf('Dormitory').some(n => n.id === 'eff')).toBe(false);
     expect(JOBS.Dormitory).toEqual([]);
     while (s.base.buildings.Dormitory!.rooms.length < P.base.dormRooms[1]!) run(s, { t: 'buy', building: 'Dormitory', node: 'room' }); // the T1 max
     expect(refused(s, { t: 'buy', building: 'Dormitory', node: 'room' })).toBe(true);
@@ -581,7 +581,8 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(prestigeFree(s)).toBe(2);
     expect(refused(s, { t: 'research', building: 'Mess Hall' })).toBe(true);
     expect(refused(s, { t: 'buy', building: 'Farm', node: 't2' })).toBe(true);
-    run(s, { t: 'buy', building: 'Farm', node: 'eff' });
+    s.stock.flax = 10; // its seed (D-0305)
+    run(s, { t: 'buy', building: 'Farm', node: 'yield:flax' });
   });
   it('P8, P9: the newest entry dims in proportion to the shortfall; past its cost the rest carries back', () => {
     const s = rich();
@@ -609,7 +610,8 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });
     run(s, { t: 'buy', building: 'Farm', node: 't2' });
     run(s, { t: 'buy', building: 'Farm', node: 'toggle:Watering' });
-    run(s, { t: 'buy', building: 'Farm', node: 'eff' });
+    s.stock.flax = 10; // its seed (D-0305)
+    run(s, { t: 'buy', building: 'Farm', node: 'yield:flax' });
     const t2 = s.base.prestige.entries.find(e => e.node === 't2')!, inUse = prestigeInUse(s), gold = s.gold;
     run(s, { t: 'disable', entry: t2.id });
     expect(prestigeInUse(s)).toBe(inUse - t2.cost);
@@ -617,7 +619,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const act = activeNodes(s, s.base.buildings.Farm!);
     expect(act.t2).toBeUndefined();
     expect(act['toggle:Watering']).toBeUndefined(); // after t2 in the tree: dark
-    expect(act.eff).toBe(1);
+    expect(act['yield:flax']).toBe(1); // under Build, not t2: lit
     expect(s.base.buildings.Farm!.tier).toBe(2); // stays built
     run(s, { t: 'enable', entry: t2.id });
     expect(s.gold).toBe(gold);
@@ -832,6 +834,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;
     s = step(s, choices(s).find(c => c.cmd.t === 'build' && c.cmd.building === 'Library')!.cmd).state; // the Library
     s.base.prestige.held = 40; // D-0363: a standing base holds no Prestige; the tree's buys need a held level
+    s.gold = 1000; // D-0491: its first buy is its next named step now (no ◆1 Effectiveness node)
     s = step(s, choices(s).find(c => c.id === 'research')!.cmd).state;
     const open = choices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Library')!;
     expect(open.id).toMatch(/^rsb\d+$/);
