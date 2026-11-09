@@ -87,9 +87,9 @@ const card = page.locator('[data-group="Morale"] .rrow.bld .lnk:has-text("card")
 if (await card.count()) { await card.click(); await page.waitForSelector('[data-testid="building-card"]'); await shot('research-card'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
 
 // the weekly path from here: board, run, reward, report
-await click('[data-door="board"]'); await page.waitForSelector('.qcard');
-await click('.qcard >> nth=0'); await click('button:has-text("Fill the squad")'); await shot('board');
-await click('button:has-text("Confirm")'); await page.waitForSelector('.tile');
+await click('[data-door="board"]'); await page.waitForSelector('[data-testid="poster"]');
+await click('[data-testid="poster"] >> nth=0'); await click('[data-testid="squad-fill"]'); await shot('board');
+await click('[data-testid="squad-send"]'); await page.waitForSelector('.tile');
 await click('button:has-text("End week")');
 await page.waitForSelector('.qstage'); await page.waitForTimeout(3000); await shot('run', false);
 await click('.seg button:has-text("4×")'); await click('button:has-text("Skip")');
@@ -100,8 +100,8 @@ await page.waitForSelector('.victory2'); await shot('reward');
 await click('button:has-text("Base report")'); await page.waitForSelector('.made'); await shot('report');
 
 // phone width: the densest screens
-await click('button:has-text("Plan week")'); await page.waitForSelector('.qcard');
-await click('button:has-text("Skip this week")'); await page.waitForSelector('.tile');
+await click('button:has-text("Plan week")'); await page.waitForSelector('[data-testid="poster"]');
+await click('[data-testid="skip"]'); await page.waitForSelector('.tile');
 await page.setViewportSize({ width: 390, height: 844 });
 await door('Job board', '.jcard'); await shot('phone-jobs'); await back();
 await door('Roster', '.tbl'); await click('.tbl tr.click'); await page.waitForSelector('.mcard'); await shot('phone-merc');
