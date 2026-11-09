@@ -1,0 +1,142 @@
+/* Quest board (ui-language.md): the contract posters, the shrunk quest tabs, the roster grid of portrait tiles, the sticky squad
+   bar and the merc Drawer. Tokens only (tokens.css); the kit parts keep their own look (kit.css). */
+
+/* ---------------------------------------------------------------- posters */
+.qb-posters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); align-items: stretch; }
+.qb-poster { position: relative; display: grid; grid-template-rows: auto auto auto auto 1fr; gap: var(--s2); min-width: 0; padding: var(--s3);
+  text-align: left; font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh1);
+  transition: transform var(--m-fast) var(--ease), box-shadow var(--m-fast) var(--ease), border-color var(--m-fast) var(--ease); }
+button.qb-poster { cursor: pointer; }
+button.qb-poster:hover { transform: translateY(-3px); box-shadow: var(--sh2); border-color: var(--gold); }
+button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.qb-poster.sel { border: 2px solid var(--gold); }
+.qb-poster.targeted { border-color: var(--gold); }
+
+.qb-band { display: flex; align-items: center; gap: var(--s2); min-height: 22px; }
+.qb-skulls .k-pip.ic { opacity: .25; }
+.qb-skulls .k-pip.ic.on { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: var(--r-pill); background: var(--bad); opacity: 1; }
+.qb-tri { font: 700 var(--t-xs)/1 var(--body); }
+.qb-tri.up { color: var(--ok); } .qb-tri.down { color: var(--bad); }
+.qb-size { margin-left: auto; display: inline-flex; align-items: center; gap: 2px; font: 700 var(--t-sm) var(--mono); }
+.qb-size span { font-family: "Game Emoji", var(--body); }
+
+.qb-art { position: relative; display: block; height: 170px; border-radius: var(--r); overflow: hidden; background: var(--dark); box-shadow: inset 0 0 0 1px var(--edge); }
+.qb-foe { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; -webkit-user-drag: none; user-select: none; }
+.qb-foe.idle { object-position: 50% 15%; transform: scale(1.4); transform-origin: 50% 15%; }
+.qb-fam { position: absolute; left: var(--s1); bottom: var(--s1); display: grid; place-items: center; width: 28px; height: 28px; border-radius: var(--r-pill);
+  background: var(--dark); border: 1px solid var(--dark-muted); font-size: var(--i-sm); font-family: "Game Emoji", var(--body); }
+.qb-types { position: absolute; top: var(--s1); left: var(--s1); display: flex; gap: var(--s1); }
+.qb-mods { position: absolute; top: var(--s1); right: var(--s1); display: flex; gap: var(--s1); }
+.qb-types .k-chip, .qb-mods .k-chip { background: var(--panel); }
+.qb-ribbon { position: absolute; right: var(--s1); bottom: var(--s1); display: grid; place-items: center; width: 32px; height: 32px; border-radius: var(--r-pill);
+  background: var(--focus); border: 2px solid var(--dark); font-size: var(--i-md); font-family: "Game Emoji", var(--body); box-shadow: var(--sh1); }
+
+.qb-text { display: grid; gap: 2px; min-width: 0; }
+.qb-title { font: 700 var(--t-lg)/1.2 var(--display); color: var(--ink); }
+.qb-hook { font: italic 400 var(--t-sm)/1.3 var(--body); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.qb-path { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.qb-path .k-nchip { flex: none; }
+
+.qb-foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); align-self: end; padding-top: var(--s2); border-top: 1px solid var(--hair); }
+.qb-gold { display: inline-flex; align-items: center; gap: var(--s1); font: 700 var(--t-xl)/1 var(--mono); color: var(--gold); font-variant-numeric: tabular-nums; }
+.qb-gold span, .qb-dgold span, .qb-qgold span { font-family: "Game Emoji", var(--body); font-size: var(--i-md); }
+.qb-drops { display: inline-flex; flex-wrap: wrap; gap: var(--s2); }
+.qb-drop { display: inline-flex; align-items: center; gap: 2px; font: 700 var(--t-xs) var(--mono); }
+.qb-drop > span:first-child { font-family: "Game Emoji", var(--body); font-size: var(--i-sm); }
+.qb-risk { margin-left: auto; display: inline-flex; align-items: center; gap: var(--s2); }
+.qb-risk .k-chip .k-ic { font-size: var(--i-md); }
+.qb-risk .k-chip { background: var(--panel); }
+.qb-risk .k-chip.t-bad { border-width: 2px; box-shadow: 0 0 0 2px var(--bad-soft); }
+
+/* the picked poster, wide: the art left, the rest right */
+.qb-top { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: var(--s3); align-items: start; }
+.qb-poster.wide { grid-template-columns: 220px minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; column-gap: var(--s3); }
+.qb-poster.wide .qb-art { grid-column: 1; grid-row: 1 / span 4; height: 100%; min-height: 150px; }
+.qb-poster.wide > :not(.qb-art) { grid-column: 2; }
+.qb-tabs { display: grid; gap: var(--s2); }
+.qb-qtab { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "pips gold ring" "title title ring"; align-items: center; gap: var(--s1) var(--s2);
+  padding: var(--s2) var(--s3); min-height: 40px; text-align: left; font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--edge);
+  border-radius: var(--r); box-shadow: var(--sh1); cursor: pointer; transition: border-color var(--m-fast) var(--ease); }
+.qb-qtab:hover:not(:disabled) { border-color: var(--gold); }
+.qb-qtab:disabled { cursor: not-allowed; opacity: .6; }
+.qb-qtab:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.qb-qtab .k-pips { grid-area: pips; }
+.qb-qtitle { grid-area: title; font: 600 var(--t-sm)/1.2 var(--display); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qb-qgold { grid-area: gold; display: inline-flex; align-items: center; gap: 2px; font: 700 var(--t-sm) var(--mono); color: var(--gold); }
+.qb-qgold span { font-size: var(--i-sm); }
+.qb-qtab .k-ring { grid-area: ring; }
+
+/* ---------------------------------------------------------------- the roster grid */
+.qb-sort { display: flex; align-items: center; justify-content: flex-end; }
+.qb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: var(--s3) var(--s2); }
+.qb-tile { position: relative; display: grid; justify-items: center; align-content: start; gap: var(--s1); padding: var(--s2) var(--s1); min-width: 0;
+  border: 1px solid transparent; border-radius: var(--r); }
+.qb-tile.on { background: var(--card); border-color: var(--gold); }
+.qb-tile .k-pc { max-width: 100%; }
+.qb-tile.unhealed .k-pc-bars .k-fill { background: var(--bad); }
+.qb-order { position: absolute; left: calc(50% + 34px); top: calc(var(--s2) + 76px); z-index: 2; display: grid; place-items: center; min-width: 22px; height: 22px; padding: 0 3px; box-sizing: border-box;
+  border-radius: var(--r-pill); background: var(--dark); color: var(--dark-ink); font: 700 var(--t-xs) var(--mono); }
+.qb-lv { position: absolute; left: calc(50% - 58px); top: calc(var(--s2) - 8px); z-index: 2; padding: 0; border: 0; background: none; cursor: pointer; }
+.qb-lv .k-badge { width: 26px; height: 26px; }
+.qb-lv:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; border-radius: var(--r-pill); }
+.qb-info { position: absolute; right: var(--s1); bottom: var(--s1); width: 28px; height: 28px; padding: 0; display: grid; place-items: center; border: 1px solid var(--hair);
+  border-radius: var(--r-pill); background: var(--panel); color: var(--muted); font: 700 var(--t-md)/1 var(--body); cursor: pointer; opacity: .75; }
+.qb-tile:hover .qb-info, .qb-info:focus-visible { opacity: 1; border-color: var(--edge); }
+.qb-fit { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px; min-height: 22px; padding-right: 24px; padding-left: 24px; }
+.qb-unhealed { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: var(--r-pill); background: var(--bad-soft); border: 1.5px solid var(--bad);
+  color: var(--bad); font: 700 var(--t-sm)/1 var(--body); }
+
+/* ---------------------------------------------------------------- the squad bar */
+.qb-dock { margin: 0 calc(-1 * var(--s4)) calc(-1 * var(--s4)); justify-content: flex-start; }
+.qb-slots { display: inline-flex; align-items: flex-end; gap: var(--s3); }
+.qb-slot { position: relative; display: inline-flex; align-items: center; gap: var(--s1); }
+.qb-slot .k-slot.s-filled { background: none; border: 0; }
+.qb-slot .k-slot:not(.s-filled) { background: var(--dark-2); border-color: var(--dark-muted); }
+.qb-slot .k-slot-ic.plus { color: var(--dark-muted); }
+.qb-dock .k-slot.s-locked { background: var(--dark-track); border-color: var(--dark-2); }
+.qb-front { position: absolute; left: -8px; top: -10px; z-index: 2; font-size: var(--i-md); font-family: "Game Emoji", var(--body); }
+.qb-up { width: 28px; height: 40px; padding: 0; border: 1px solid var(--edge); border-radius: var(--r); background: var(--dark-2); color: var(--dark-ink);
+  font: 700 var(--t-md)/1 var(--body); cursor: pointer; }
+.qb-up:hover { border-color: var(--gold-l); }
+.qb-up:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+.qb-sum { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); flex: 1 1 auto; min-width: 0; }
+.qb-dock .k-pct { color: var(--dark-ink); }
+.qb-dock .k-rtrack { stroke: var(--dark-track); }
+.qb-dgold { display: inline-flex; align-items: center; gap: var(--s1); font: 700 var(--t-xl)/1 var(--mono); color: var(--gold-l); font-variant-numeric: tabular-nums; }
+.qb-verbs { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin-left: auto; }
+
+/* ---------------------------------------------------------------- the merc Drawer */
+.qb-dhead { display: flex; gap: var(--s3); align-items: flex-start; }
+.qb-dstats { display: grid; gap: var(--s2); flex: 1 1 auto; min-width: 0; justify-items: start; }
+.qb-dstats .k-gauge { width: 100%; }
+.qb-djob { color: var(--muted); font-size: var(--t-sm); }
+.qb-dlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s2); }
+.qb-dskill { display: grid; gap: 2px; padding: var(--s1) var(--s2); border: 1px solid var(--hair); border-radius: var(--r-sm); background: var(--panel); font-size: var(--t-sm); }
+.qb-dskill.battle { border-color: var(--gold); }
+.qb-dskill.weak { color: var(--muted); }
+.qb-dskill > span { color: var(--muted); font-size: var(--t-xs); }
+
+/* ---------------------------------------------------------------- phone */
+@media (max-width: 1100px) {
+  .qb-posters { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .qb-top { grid-template-columns: minmax(0, 1fr); }
+  .qb-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .qb-qtab { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "pips ring" "gold ring" "title title"; }
+}
+@media (max-width: 700px) {
+  .qb-posters { grid-template-columns: minmax(0, 1fr); }
+  .qb-art { height: min(150px, 40vh); }
+  .qb-poster.wide { grid-template-columns: minmax(0, 1fr); }
+  .qb-poster.wide .qb-art { grid-column: 1; grid-row: auto; height: 120px; min-height: 0; }
+  .qb-poster.wide > :not(.qb-art) { grid-column: 1; }
+  .qb-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) var(--s1); }
+  .qb-fit { padding-inline: 0 26px; }
+  .qb-info { right: 0; bottom: 0; }
+  .qb-dock { margin: 0 calc(-1 * var(--s3)) calc(-1 * var(--s3)); gap: var(--s2); }
+  .qb-slots { gap: var(--s2); }
+  .qb-up { width: 24px; }
+  .qb-sum { flex: 0 1 auto; }
+  .qb-dgold { font-size: var(--t-lg); }
+  .qb-dhead { flex-direction: column; align-items: center; }
+}

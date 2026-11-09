@@ -51,7 +51,7 @@ await click('[data-testid="options-btn"]'); // the seed is in the ⚙ Options dr
 await page.fill('input.seed', '7');
 await page.keyboard.press('Escape');
 await click('[data-testid="new-game"]');
-await page.waitForSelector('.qcard');
+await page.waitForSelector('[data-testid="poster"]');
 check((await panel.count()) === 1 && await panel.isVisible(), 'the resource panel is on the board');
 const box = await panel.boundingBox(), stage = await page.locator('.stagecol').boundingBox();
 check(!!box && !!stage && box.x < 40 && box.x + box.width <= stage.x + 1, 'the panel is at the top left, beside the screen, not over it');
@@ -60,7 +60,7 @@ const txt = `${await panel.innerText()} ${(await panel.locator('[data-tip]').eva
 check(/Food/.test(txt) && /Water/.test(txt) && /Herbs/.test(txt) && /Linen/.test(txt) && /Wood/.test(txt), 'the rows name Food, Water, Herbs, Linen and Wood');
 check(/[−+▲▼]\d/.test(txt) && /wk/.test(txt), "the rows show this week's change and the weeks of stock left");
 await shot('board-panel');
-await click('button:has-text("Skip this week")');
+await click('[data-testid="skip"]');
 await page.waitForSelector('.tile');
 await shot('base-panel');
 
@@ -82,12 +82,12 @@ await click('button:has-text("End week")');
 await page.waitForSelector('button:has-text("Plan week")');
 await shot('report-panel');
 await click('button:has-text("Plan week")');
-await page.waitForSelector('.qcard');
+await page.waitForSelector('[data-testid="poster"]');
 const after = await page.locator('[data-testid="ration-Drink"]').innerText();
 check(before !== after, `the Drink row moved after a week (${before.replace(/\s+/g, ' ')} → ${after.replace(/\s+/g, ' ')})`);
 
 // 4. the opening at week 3 (the auto-player's game)
-await load('rations-week3.json', '.qcard');
+await load('rations-week3.json', '[data-testid="poster"]');
 await shot('week3-board');
 
 // 5. a thirst warning
@@ -114,11 +114,12 @@ check((await locked.count()) >= 1 && /last Drink good/.test(await tips(locked)),
 await shot('needs-locked');
 
 // 6. a no-medicine week
-await load('rations-medicine.json', '.qcard');
+await load('rations-medicine.json', '[data-testid="poster"]');
 check((await page.locator('[data-testid="ration-Medicine"].low').count()) === 1, 'the Medicine row is OUT');
+await click('[data-testid="poster"] >> nth=0'); await page.waitForSelector('[data-testid="roster-grid"]'); // the picker opens on a picked poster (no merc cards before)
 check((await page.locator('[data-testid="unhealed"]').count()) >= 2, 'the squad picker marks the wounded unhealed');
 await shot('medicine-board');
-await click('button:has-text("Skip this week")');
+await click('[data-testid="skip"]');
 await page.waitForSelector('.tile');
 const med = page.locator('[data-testid="medicine"]');
 check((await med.count()) === 1 && /No medicine: the wounded stay wounded/.test(await tips(med)), "End week's bar says the wounded stay wounded");

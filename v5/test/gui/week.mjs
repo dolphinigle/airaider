@@ -46,12 +46,12 @@ await click('[data-testid="options-btn"]'); // the seed is in the ⚙ Options dr
 await page.fill('input.seed', SEED);
 await page.keyboard.press('Escape');
 await click('[data-testid="new-game"]'); // New company
-await page.waitForSelector('.qcard');
+await page.waitForSelector('[data-testid="poster"]');
 await shot('board');
-await click('.qcard >> nth=0');
-await click('button:has-text("Fill the squad")');
+await click('[data-testid="poster"] >> nth=0');
+await click('[data-testid="squad-fill"]');
 await shot('board-squad');
-await click('button:has-text("Confirm")');
+await click('[data-testid="squad-send"]');
 await page.waitForSelector('.tile');
 // staff two Jobs through the Job board's "+ Assign" menus
 await click('[data-door="jobs"]');
@@ -86,9 +86,9 @@ await click('button:has-text("Base report")');
 await page.waitForSelector('.made');
 await shot('report');
 await click('button:has-text("Plan week")');
-await page.waitForSelector('.qcard');
+await page.waitForSelector('[data-testid="poster"]');
 await shot('board-week2');
-await click('button:has-text("Skip this week")');
+await click('[data-testid="skip"]');
 await page.waitForSelector('.tile');
 await click('[data-door="jobs"]');
 await page.waitForSelector('.jcard');
