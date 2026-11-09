@@ -34,8 +34,9 @@ export const mercImg = (m: Pick<Merc, 'skills' | 'traits'> | undefined, pose: Po
   const k = m ? artKey(m) : null;
   return k ? `img/units/${k}-${pose}.webp` : null;
 };
-/** A foe family's sheet (D-0310, D-0323): a boss wears its family's -boss sheet; no splash, celebrate or work cells, so those show idle. */
-export const foeImg = (family: string, pose: Pose, boss = false): string =>
+/** A foe family's sheet (D-0310, D-0323): a boss wears its family's -boss sheet; no splash, celebrate or work cells, so those show idle.
+ * 'face' is the 256px head crop of the idle cell (scripts/cut-foe-faces.py), for the quest posters. */
+export const foeImg = (family: string, pose: Pose | 'face', boss = false): string =>
   `img/units/foes/${(family || 'Unknown').toLowerCase()}${boss ? '-boss' : ''}-${pose === 'celebrate' || pose === 'work' ? 'idle' : pose}.webp`;
 
 /** Heights in cm, top of head (E-0041 prompt.mjs HEIGHTS): the GUI scales sprites and splashes by them. Looks only. */
