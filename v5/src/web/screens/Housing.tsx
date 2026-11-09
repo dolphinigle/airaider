@@ -7,6 +7,7 @@ import { P, activeNodes, activeTier, choices, costText, dreadStatus, nodeState, 
 import { BUILDINGS } from '../../engine/data';
 import { byId, r1 } from '../look';
 import { focusResearch } from '../researchView';
+import { Chip, Pips } from '../kit';
 import { Face } from '../ui';
 import { ScreenHead } from './common';
 import { RelicSlot, Rest, unitOf } from './parts';
@@ -29,10 +30,15 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
     if (go) send(go);
   };
   const cap = (dorm ? P.base.dormRooms : P.base.cells)[activeTier(activeNodes(s, h))];
+  const used = h.rooms.filter(r => r.occupant).length;
   const relicOpen = (activeNodes(s, h).relic ?? 0) > 0;
   return (
     <section className="screen">
-      <ScreenHead title={dorm ? 'Dormitory' : 'Captive Quarters'} crumb={`Base › ${name} · T${h.tier} · ${h.rooms.filter(r => r.occupant).length}/${h.rooms.length} ${kind}s${cap != null ? ` (up to ${cap} at this tier)` : ''}`} cs={cs} send={send} />
+      <ScreenHead title={name} cs={cs} send={send} right={<span className="row">
+        <Pips n={used} max={h.rooms.length} icon={dorm ? '🛏️' : '⛓️'} tone={used >= h.rooms.length ? 'warn' : 'plain'} tip={[`${Kind}s in use`, `${used} of ${h.rooms.length}`]} />
+        <Pips n={h.tier} max={4} tip={[name, `step ${h.tier} of 4`]} />
+        {cap != null && <Chip icon={dorm ? '🛏️' : '⛓️'} text={`max ${cap}`} tip={[`${Kind}s this step allows`, `up to ${cap}`]} />}
+      </span>} />
       <p className="note">{dorm ? 'One tile per room: each holds one merc, so rooms cap the roster.' : `One tile per cell: each holds one thrall. Terror caps each thrall's level as Morale does: ${dreadStatus(s).map(d => `${d.dread} from the ${d.building} ${d.serving ? 'served' : d.built ? 'built, not serving (its goods or worker)' : 'not built'}`).join(' · ')}.`} {relicOpen ? `A relic in a ${kind} adds to its occupant's ${dorm ? 'Morale' : 'Terror'}.` : `${Kind} relic slots open with an upgrade of the ${name} on Research.`}</p>
       <div className="grid rooms">
         {h.rooms.map((r, i) => {

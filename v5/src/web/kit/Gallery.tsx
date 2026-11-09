@@ -1,14 +1,18 @@
 // The kit gallery (open the GUI with #kit): every part in every state, on the light page and on a dark surface (.on-dark), at any
 // width. Sample numbers come from the SAMPLE constant below, never from P or a game: this page shows looks, not rules.
 
-import { useState, type ReactNode } from 'react';
-import type { Choice } from '../../engine/types';
+import { useRef, useState, type ReactNode } from 'react';
+import type { Choice, Merc } from '../../engine/types';
 import { ChoiceBtn, Face, HpBar } from '../ui';
 import { tip } from './tip';
 import { Chip, Cost, Delta, type CostItem } from './chips';
 import { Gauge, Pips, Ring } from './meters';
 import { BADGE_KINDS, Badge } from './badges';
 import { IconBtn, Stepper, Tabs, Toggle } from './controls';
+import { Dock, Drawer, Modal, Panel, Popover, ScreenHead } from './frames';
+import { ToastLayer, pushToast } from './toast';
+import { PortraitCard, Slot } from './portrait';
+import { NodeCard, NodeChip } from './node';
 import './kit.css';
 
 const cost = (kind: CostItem['kind'], icons: string[], need: number, have: number, name: string): CostItem => {
@@ -30,6 +34,24 @@ export const SAMPLE = {
   badges: { hurt: 2, hungry: 1, thirsty: 2, count: 3 } as Partial<Record<string, number>>,
   stepper: 20, tabs: { goods: 12, rations: 0, relics: 3 },
   face: 'Brenna Ash',
+} as const;
+
+/** A made-up unit for the portrait looks: a name, a race and gender and one skill (the face art's key), a level. Never a real save. */
+const unit = (id: string, name: string, race: string, gender: string, skill: string, star: number, level: number, thrall = false): Merc => ({
+  id, name, thrall, level, xp: 0, hp: 30, attrs: {}, skills: { [skill]: { star, level, xp: 0 } }, battle: [], weak: [],
+  traits: [{ kind: 'race', name: race }, { kind: 'gender', name: gender }], injuries: [], morale: 20, needs: {}, moraleLevel: level, wants: [], roomAsk: [], equipAsk: [],
+  backstory: '', joined: 1, ticket: null, dropLevel: 1,
+}) as unknown as Merc;
+
+/** The frames' sample units and numbers (made up, as SAMPLE). */
+export const UNITS = {
+  brenna: unit('g1', 'Brenna Ash', 'human', 'woman', 'Doctor', 3, 7),
+  odo: unit('g2', 'Odo Vane', 'orc', 'man', 'Two-handed', 4.5, 12),
+  sel: unit('g3', 'Sel Marrow', 'elf', 'woman', 'Holy Magic', 5, 18),
+  pim: unit('g4', 'Pim Hollow', 'catfolk', 'woman', 'Cooking', 1, 2),
+  kar: unit('g5', 'Kar Dunmere', 'dragonkin', 'man', 'Smithing', 2, 4, true),
+  bars: { hp: { hp: 34, max: 50 }, xp: { xp: 7, need: 10 }, morale: { morale: 25, need: 30, projected: 28 }, terror: { morale: 14, need: 12, projected: 11 } },
+  nodes: { art: 'img/buildings/farm-t1.jpg', artShort: 'img/buildings/library-t2.jpg' },
 } as const;
 
 const demo = (id: string, label: string): Choice => ({ id, label, cmd: { t: 'back' } });
@@ -54,7 +76,18 @@ export function Gallery() {
   const [tab, setTab] = useState('goods');
   const [on, setOn] = useState(true);
   const [step, setStep] = useState<number>(SAMPLE.stepper);
-  const m = SAMPLE.morale, pr = SAMPLE.prestige;
+  const m = SAMPLE.morale, pr = SAMPLE.prestige, U = UNITS;
+  const [drawer, setDrawer] = useState(false);
+  const [modal, setModal] = useState(false);
+  const [pop, setPop] = useState(false);
+  const [sel, setSel] = useState(false);
+  const popAt = useRef<HTMLButtonElement>(null);
+  const toasts = (k: 'one' | 'three' | 'level' | 'loss') => {
+    if (k === 'one') pushToast({ icon: '🪙', n: 12, text: 'Gold', kind: 'gold' });
+    else if (k === 'three') for (let i = 0; i < 3; i++) pushToast({ icon: '🪙', n: 12, text: 'Gold', kind: 'gold' });
+    else if (k === 'level') pushToast({ icon: '⤒', text: 'Level up!', tone: 'gold' });
+    else pushToast({ icon: '🍞', n: -1, text: 'Bread' });
+  };
   return (
     <div className="k-gal" data-testid="kit-gallery">
       <header className="k-gal-head">
@@ -131,6 +164,98 @@ export function Gallery() {
           <Row cap="labels only"><Tabs value={tab} onChange={setTab} items={[{ key: 'goods', label: 'Goods' }, { key: 'rations', label: 'Rations' }, { key: 'relics', label: 'Relics' }]} /></Row>
         </>}</Sec>
 
+        <Sec title="Panel">{() => <>
+          <Panel title="Workers" icon="🧰" right={<Chip icon="🪵" n={SAMPLE.out} tip={['Wood this week']} />}><span className="k-gal-cap">a card with its header</span></Panel>
+          <Panel tone="warn" title="Short" icon="⚠"><span className="k-gal-cap">warn</span></Panel>
+          <Panel tone="dark" title="Dark" icon="◆"><Gauge value={pr.free} max={pr.max} tone="prestige" size="sm" tip={['Prestige free']} /></Panel>
+          <Panel><span className="k-gal-cap">no header</span></Panel>
+        </>}</Sec>
+
+        <Sec title="ScreenHead">{() => <>
+          <ScreenHead title="Roster" icon="👥" crumb="Base › Roster · 9 mercs" back={demo('back', 'Back to the base')} send={send} right={<IconBtn icon="📜" tip={['Log']} onClick={() => setSent('log')} />} />
+          <ScreenHead title="Market" send={send} />
+        </>}</Sec>
+
+        <section className="k-gal-sec" data-testid="gal-overlays">
+          <h2>Drawer, Modal, Popover</h2>
+          <div className="k-gal-items">
+            <button type="button" className="btn small" data-testid="gal-open-drawer" onClick={() => setDrawer(true)}>Open drawer</button>
+            <button type="button" className="btn small" data-testid="gal-open-modal" onClick={() => setModal(true)}>Open modal</button>
+            <button type="button" ref={popAt} className="btn small" data-testid="gal-open-pop" onClick={() => setPop(v => !v)}>Open popover</button>
+          </div>
+          <Drawer open={drawer} onClose={() => setDrawer(false)} title="Brenna Ash" icon="👤" testid="gal-drawer">
+            <PortraitCard m={U.brenna} size="lg" bars={U.bars} keyNumber={<Chip icon="⚔" n={41} size="lg" tip={['Power']} />} badges={[{ kind: 'level' }]} />
+            <Panel title="Skills" icon="✦"><Gauge value={SAMPLE.xp.now} max={SAMPLE.xp.max} tone="xp" label={`${SAMPLE.xp.now}/${SAMPLE.xp.max}`} tip={['XP']} /></Panel>
+            <ChoiceBtn c={demo('kd2', 'Let go Brenna Ash')} send={send} kind="small danger">Let go</ChoiceBtn>
+          </Drawer>
+          <Modal open={modal} onClose={() => setModal(false)} title="Icon key" testid="gal-modal">
+            <div className="k-gal-items">{BADGE_KINDS.map(k => <Badge key={k} kind={k} n={SAMPLE.badges[k]} />)}</div>
+            <button type="button" className="btn small">A second stop for Tab</button>
+          </Modal>
+          <Popover anchor={popAt} open={pop} onClose={() => setPop(false)} title="Assign" testid="gal-pop">
+            {[U.brenna, U.odo, U.pim].map(u => <button key={u.id} type="button" className="k-gal-pick" onClick={() => { setSent(`assign ${u.name}`); setPop(false); }}>
+              <PortraitCard m={u} size="xs" /><span>{u.name}</span><Chip size="sm" icon="⚒️" n={u.level * 1.5} tip={['Work']} /></button>)}
+          </Popover>
+        </section>
+
+        <section className="k-gal-sec" data-testid="gal-dock">
+          <h2>Dock and Toast</h2>
+          <div className="k-gal-items">
+            <button type="button" className="btn small" data-testid="gal-toast-one" onClick={() => toasts('one')}>+12 🪙</button>
+            <button type="button" className="btn small" data-testid="gal-toast-three" onClick={() => toasts('three')}>+12 🪙 ×3 at once</button>
+            <button type="button" className="btn small" data-testid="gal-toast-level" onClick={() => toasts('level')}>Level up</button>
+            <button type="button" className="btn small" data-testid="gal-toast-loss" onClick={() => toasts('loss')}>−1 🍞</button>
+          </div>
+          <div className="k-gal-dockbox">
+            <p className="k-gal-cap">The dock sticks to the bottom of what scrolls; the content above it never hides under it.</p>
+            {Array.from({ length: 4 }, (_, i) => <p key={i} className="k-gal-cap">Row {i + 1}</p>)}
+            <Dock testid="gal-dock-bar">
+              <Chip icon="🍞" n={-1.3} short tip={['Bread short']} /><Chip icon="◆" n={889} tone="prestige" tip={['Prestige']} /><Delta from={889} to={904} />
+              <span className="k-gal-grow" /><ChoiceBtn c={demo('end', 'End week')} send={send} kind="go">End week</ChoiceBtn>
+            </Dock>
+          </div>
+        </section>
+
+        <Sec title="PortraitCard">{() => <>
+          <Row cap="xs, sm, md, lg"><PortraitCard m={U.pim} size="xs" badges={[{ kind: 'idle' }]} bars={{ hp: U.bars.hp }} />
+            <PortraitCard m={U.brenna} size="sm" badges={[{ kind: 'level' }, { kind: 'hurt', n: 1 }]} bars={{ hp: U.bars.hp, morale: U.bars.morale }} keyNumber={<Chip size="sm" icon="⚔" n={41} tip={['Power']} />} />
+            <PortraitCard m={U.odo} size="md" badges={[{ kind: 'hungry', n: 2 }, { kind: 'hurt', n: 2 }, { kind: 'warn' }]} bars={{ hp: U.bars.hp, xp: U.bars.xp, morale: U.bars.morale }} keyNumber={<Chip icon="⚔" n={88} tip={['Power']} />} stars />
+            <PortraitCard m={U.sel} size="lg" bars={{ hp: U.bars.hp, xp: U.bars.xp, morale: U.bars.morale }} keyNumber={<Chip size="lg" icon="⚔" n={140} tip={['Power']} />} stars /></Row>
+          <Row cap="away, selected, thrall, toggle"><PortraitCard m={U.odo} dim badges={[{ kind: 'away' }]} />
+            <PortraitCard m={U.brenna} selected={sel} onClick={() => setSel(v => !v)} />
+            <PortraitCard m={U.kar} badges={[{ kind: 'thrall' }]} bars={{ terror: U.bars.terror }} />
+            <PortraitCard m={U.pim} name="Pim" c={demo('open-pim', 'Open Pim Hollow')} send={send} /></Row>
+        </>}</Sec>
+
+        <Sec title="Slot">{() => <>
+          <Row cap="empty, filled, locked, ghost"><Slot state="empty" label="Empty slot" onClick={() => setSent('slot')} />
+            <Slot state="filled" unit="g1" label="Brenna Ash"><PortraitCard m={U.brenna} name={false} /></Slot>
+            <Slot state="locked" tip={['Locked', 'Research Job slots']} />
+            <Slot state="ghost" icon="🔧" tip={['Wants a Tool relic']} /></Row>
+          <Row cap="drag: lit, over, dim, held"><Slot state="empty" lit label="A legal drop" drop={{ building: 'Farm', job: 0 }} onClick={() => setSent('drop')} />
+            <Slot state="empty" lit over label="Under the pointer" drop={{ building: 'Farm', job: 0 }} />
+            <Slot state="filled" dim unit="g3" drop={{ building: 'Library', job: 0, unit: 'g3' }} label="Refused"><PortraitCard m={U.sel} name={false} /></Slot>
+            <Slot state="filled" held unit="g2" drop="bench" label="Picked up"><PortraitCard m={U.odo} name={false} /></Slot></Row>
+          <Row cap="xs, md"><Slot state="empty" size="xs" label="Empty" onClick={() => setSent('slot')} /><Slot state="ghost" size="md" icon="🛏" tip={['A room']} /></Row>
+        </>}</Sec>
+
+        <Sec title="NodeCard">{() => <>
+          <Row cap="ready, short, locked, owned, current">
+            <NodeCard art={U.nodes.art} title="Farm" effect={<Chip size="sm" icon="🌾" n={12} delta={3} tip={['Grain this week']} />} cost={SAMPLE.costOk} state="ready" c={demo('build-farm', 'Build the Farm')} send={send} />
+            <NodeCard art={U.nodes.artShort} title="Library" effect={<Chip size="sm" icon="◆" n={4.9} tone="prestige" tip={['Prestige']} />} cost={SAMPLE.costShort.slice(0, 2)} state="short" send={send} why="Not enough gold" />
+            <NodeCard icon="📚" title="Scribes" effect={<Chip size="sm" icon="◆" n={2} tone="prestige" tip={['Prestige']} />} cost={SAMPLE.costOk} state="locked" why="Needs the Library" size="sm" />
+            <NodeCard icon="🍲" title="Mess Hall" effect={<Chip size="sm" icon="🍲" n={3.3} text="served" tone="ok" tip={['Meals served']} />} state="owned" size="sm" />
+            <NodeCard icon="🎓" title="Drills" effect={<Chip size="sm" icon="✦" n={1.5} tone="xp" tip={['XP a week']} />} state="current" badge={{ kind: 'new' }} size="sm" onClick={() => setSent('drills')} />
+          </Row>
+        </>}</Sec>
+
+        <Sec title="NodeChip">{() => <>
+          <Row cap="done, current, ahead, locked"><NodeChip icon="⚔" state="done" tip={['Fight', 'won']} /><NodeChip icon="🌿" state="current" tip={['Check', 'here']} />
+            <NodeChip icon="⚔" state="ahead" corner="🎁" tip={['Fight', 'drops an Unknown']} /><NodeChip icon="☠" state="locked" tip={['Boss']} /></Row>
+          <Row cap="odds, small"><NodeChip icon="⚔" pct={86} tip={['Fight', '86%']} /><NodeChip icon="🌿" pct={55} tip={['Check', '55%']} /><NodeChip icon="☠" pct={22} corner="🎁" tip={['Boss', '22%']} />
+            <NodeChip icon="⚔" size="sm" state="done" tip={['Fight']} /><NodeChip icon="🌿" size="sm" tip={['Check']} /></Row>
+        </>}</Sec>
+
         <Sec title="Shared (ui.tsx)">{() => <>
           <Row cap="face"><span data-testid="gal-face"><Face name={SAMPLE.face} big /></span><Face name="Odo Vane" away big /></Row>
           <Row cap="hp bar"><span className="k-gal-hp"><HpBar hp={SAMPLE.hp.now} max={SAMPLE.hp.max} /></span><span className="k-gal-hp"><HpBar hp={SAMPLE.foe.now} max={SAMPLE.foe.max} foe /></span></Row>
@@ -140,6 +265,7 @@ export function Gallery() {
           <Row cap="tip"><span className="k-gal-tipdemo" tabIndex={0} {...tip(['Prestige ◆ free', 'held 15 − in use 6', 'Free Prestige keeps buildings at full speed.'])}>hover me</span></Row>
         </>}</Sec>
       </div>
+      <ToastLayer />
     </div>
   );
 }

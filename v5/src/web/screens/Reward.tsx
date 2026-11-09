@@ -59,9 +59,10 @@ export function Reward({ s, cs, send }: ScreenProps) {
   const name = (id: string): string => s.roster.mercs.find(m => m.id === id)?.name ?? s.roster.fallen.find(f => f.id === id)?.name ?? id;
   return (
     <section className="screen">
-      <ScreenHead title="Reward" crumb={`${run.quest.title}: ${run.result}`} cs={cs} send={send} />
+      <ScreenHead title="Reward" cs={cs} send={send} />
       <div className={`victory2 ${run.result === 'win' ? 'win' : 'loss'}`}>
         <div className="vtitle">{TITLE[run.result ?? ''] ?? run.result}</div>
+        <div className="vsub">⚔ {run.quest.title}</div>
         <div className="vrow">{run.squad.map(id => <Victor key={id} s={s} id={id} />)}</div>
       </div>
       {rareDrops(run.banked.tickets).map(x => ( // D-0426 item 4: a rare find's moment (the engine's headline)

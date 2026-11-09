@@ -7,8 +7,12 @@ import { BUILDINGS } from '../../engine/data';
 import { NEED_OF, P, isHalt } from '../../engine/index';
 import { byId, goodIcon, mercImg, r1, unitById } from '../look';
 import { ChoiceBtn, Face } from '../ui';
+import { Chip } from '../kit';
 import { ScreenHead } from './common';
 import type { ScreenProps } from './props';
+
+/** The week's quest, as it ended (the engine's run result). */
+const OUTCOME: Record<string, string> = { win: 'won', retreat: 'retreated', wipe: 'wiped out', failed: 'failed' };
 
 /** What a Job that makes no goods did (the text UI's report says the same). */
 function effect(s: GameState, w: WorkLine): string {
@@ -29,7 +33,8 @@ export function Report({ s, cs, send }: ScreenProps) {
   const name = (id: string): string => unitById(s, id)?.name ?? id;
   return (
     <section className="screen">
-      <ScreenHead title={`Base report, week ${r.week}`} crumb={r.quest ? `quest: ${r.quest.title} (${r.quest.outcome})` : 'no quest this week'} cs={cs} send={send} />
+      <ScreenHead title={`Base report, week ${r.week}`} cs={cs} send={send}
+        right={r.quest && <Chip icon="⚔" text={`${r.quest.title} · ${OUTCOME[r.quest.outcome] ?? r.quest.outcome}`} tone={r.quest.outcome === 'win' ? 'ok' : 'bad'} tip={["This week's quest", r.quest.title, OUTCOME[r.quest.outcome] ?? r.quest.outcome]} />} />
       {r.events?.length ? <p className="note"><b>Events this week:</b> {r.events.join(', ')}</p> : null}
       {r.bubbles.length > 0 && (
         <div className="talk">{r.bubbles.map((b, i) => <div key={i} className="bubble"><Face m={unitById(s, b.unit)} name={name(b.unit)} /><div><p><b>{name(b.unit)}</b> {b.line}</p></div></div>)}</div>

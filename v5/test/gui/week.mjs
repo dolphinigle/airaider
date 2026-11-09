@@ -60,7 +60,7 @@ for (let i = 0; i < 2; i++) {
   await sel.selectOption({ index: 1 });
   await page.waitForTimeout(150);
 }
-await click('button:has-text("base")');
+await click('.shead button:has-text("←")'); // ← Back (its destination in the tip)
 await page.waitForSelector('.tile');
 await shot('base');
 await click('.tile.add');
@@ -90,7 +90,7 @@ await page.waitForSelector('.tile');
 await click('.door:has-text("Job board")');
 await page.waitForSelector('.jcard');
 await shot('jobs');
-await click('button:has-text("base")');
+await click('.shead button:has-text("←")'); // ← Back (its destination in the tip)
 await page.setViewportSize({ width: 390, height: 844 });
 await page.waitForSelector('.tile');
 await shot('base-phone');
