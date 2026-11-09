@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, bannerLines, choices, isHalt, rationView, stockView, topBar } from '../engine/index';
+import { NEED_OF, P, bannerLines, choices, goodsView, isHalt, rationView, topBar } from '../engine/index';
 import { BUILDINGS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -31,10 +31,13 @@ function rationLine(s: GameState): string {
   return `Rations: ${rs.map(r => `${r.need} ${r1(r.stock)} ${r.goods.join('/')}${plan ? ` (${sign(r.change)} this week${r.weeks != null ? `, ~${r.weeks} wk` : ''})` : ''}${r.out ? ' OUT' : r.low && (plan || r.stock <= 1e-9) ? ' LOW' : ''}${r.note ? ` (${r.note})` : ''}`).join(' · ')}`;
 }
 const sign = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r1(Math.abs(n))}`; // the magnitude rounded, as the GUI's
-/** D-0348, D-0451: the stock groups (the GUI resource panel's group rows): each total and, while planning, this week's expected change. */
+/**
+ * D-0348, D-0483: the Goods beyond the rations (goodsView, the GUI left bar's group headers): each group's own goods' total and, while
+ * planning, this week's expected change, the soonest weeks left and LOW while one of them is short; the ration goods only on the line above.
+ */
 function goodsLine(s: GameState): string {
-  const plan = s.phase === 'plan', { groups } = stockView(s, plan ? undefined : null);
-  return `Goods: ${groups.map(g => `${g.name} ${r1(g.total)}${plan && Math.abs(g.change) > 0.05 ? ` (${sign(g.change)}${g.weeks != null ? `, ~${g.weeks} wk` : ''}${g.low ? ' LOW' : ''})` : ''}`).join(' · ')}`;
+  const plan = s.phase === 'plan', groups = goodsView(s, plan ? undefined : null);
+  return `Goods: ${groups.map(g => `${g.name} ${r1(g.total)}${plan && (Math.abs(g.change) > 0.05 || g.low) ? ` (${sign(g.change)}${g.weeks != null ? `, ~${g.weeks} wk` : ''}${g.low ? ' LOW' : ''})` : ''}`).join(' · ') || 'nothing beyond the rations yet'}`;
 }
 
 /** What a Job that makes no goods did this week, for the report (E-0039 playtest: "→ nothing" hid service and Prestige). */

@@ -328,6 +328,28 @@ export function stockView(s: GameState, expected: WeekPreview | null = previewWe
   return { goods, groups };
 }
 
+export interface GoodsGroupView { name: string; total: number; change: number; weeks: number | null; low: boolean; goods: GoodLine[]; rations: string[] }
+/**
+ * D-0483: the Goods, the stock beyond the five rations (the GUI's left bar under the Rations, the text UI's Goods header line):
+ * stockView's groups less the goods a ration row holds (rationView's, shown once, there), a good no group holds under Other. Each
+ * group's total, change and `low` are its own goods' alone: total and change summed, `weeks` the soonest of its goods', `low` while
+ * any of them is. `rations`: the group's goods that sit in the Rations (named, never counted). A group whose goods are all rations
+ * is left out.
+ */
+export function goodsView(s: GameState, expected: WeekPreview | null = previewWeek(s)): GoodsGroupView[] {
+  const inRations = new Set(rationView(s, expected).flatMap(r => r.goods)), { goods, groups } = stockView(s, expected);
+  const grouped = new Set(groups.flatMap(g => g.goods.map(x => x.good))), loose = goods.filter(x => !grouped.has(x.good));
+  const all = groups.map(g => ({ name: g.name, goods: g.name === 'Other' ? [...g.goods, ...loose] : g.goods }));
+  if (loose.length && !groups.some(g => g.name === 'Other')) all.push({ name: 'Other', goods: loose });
+  return all.flatMap(({ name, goods: xs }): GoodsGroupView[] => {
+    const rows = xs.filter(x => !inRations.has(x.good)), ws = rows.flatMap(x => (x.weeks == null ? [] : [x.weeks]));
+    return rows.length ? [{
+      name, total: rows.reduce((a, x) => a + x.stock, 0), change: rows.reduce((a, x) => a + x.net, 0), weeks: ws.length ? Math.min(...ws) : null,
+      low: rows.some(x => x.low), goods: rows, rations: xs.filter(x => inRations.has(x.good)).map(x => x.good),
+    }] : [];
+  });
+}
+
 /**
  * D-0320's top bar, the same in both UIs: Week, Gold, Prestige (null until the Library opens it), Morale (the mercs' mean),
  * Terror (the thralls' mean; null with no thrall), Level cap (the lowest level the mercs' Morale supports); D-0426: the calendar

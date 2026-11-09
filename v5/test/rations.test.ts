@@ -2,7 +2,7 @@
 // Morale before the building (D-0449, D-0451), the floor (D-0450), the Drink leave ladder and no forage grace (D-0449), and the
 // Medicine shortage (D-0451). mercs.md "Food and Drink leave", base.md "Morale: the six needs", loop.md step 2.
 import { describe, expect, it } from 'vitest';
-import { P, RATION_GOOD, choices, estimateQuest, hasAccess, medicineOut, needNotes, newGame, previewWeek, rationView, step, stockView, weekPlan } from '../src/engine';
+import { P, RATION_GOOD, choices, estimateQuest, goodsView, hasAccess, medicineOut, needNotes, newGame, previewWeek, rationView, step, stockView, weekPlan } from '../src/engine';
 import { accessLock, applyBaseCommand, consumeNeeds, makeBuilding, needItems, noFed, setMorale, treeOf } from '../src/engine/base';
 import { MEDICINE_GOODS } from '../src/engine/stock';
 import { startHp } from '../src/engine/fight';
@@ -316,6 +316,21 @@ describe('D-0451, D-0452: the stock view (the resource panel, the Stock screens,
     expect(rationView(s, e).find(r => r.need === 'Drink')!.low).toBe(true);
     // outside planning (null): the stock alone, no change
     expect(stockView(s, null).goods.every(x => x.net === 0)).toBe(true);
+  });
+  it('D-0483: the Goods are the stock beyond the rations: a header counts its own goods alone, a group of ration goods alone is left out', () => {
+    const s = newGame({ seed: 7 }); // the opening holds the five ration goods only: no Goods group
+    expect(goodsView(s)).toEqual([]);
+    s.stock.fruit = 3; // Food beside the vegetables ration: the header is the fruit's, the vegetables named, never counted
+    const e = previewWeek(s), food = goodsView(s, e).find(g => g.name === 'Food')!;
+    expect(food).toMatchObject({ total: 3, change: 0, weeks: null, low: false, rations: ['vegetables'] });
+    expect(food.goods.map(x => x.good)).toEqual(['fruit']);
+    expect(goodsView(s, e).flatMap(g => g.goods).some(x => rationView(s, e).some(r => r.goods.includes(x.good)))).toBe(false);
+    // the vegetables running low do not mark the Food header; the fruit running low does, with its own weeks left
+    const veg = rationView(s, { ...e, goods: e.goods.map(x => (x.good === 'vegetables' ? { ...x, net: -5 } : x)) }).find(r => r.need === 'Food')!;
+    expect(veg.low).toBe(true);
+    expect(goodsView(s, { ...e, goods: e.goods.map(x => (x.good === 'vegetables' ? { ...x, used: 5, net: -5 } : x)) })[0]!.low).toBe(false);
+    const short = goodsView(s, { ...e, goods: [...e.goods, { good: 'fruit', before: 3, made: 0, used: 2, net: -2, after: 1 }] })[0]!;
+    expect(short).toMatchObject({ name: 'Food', total: 3, change: -2, weeks: 1, low: true });
   });
   it('the Medicine row shows the drawn goods (the herbs clock); OUT and the healing note follow medicineOut', () => {
     const s = newGame({ seed: 1 });

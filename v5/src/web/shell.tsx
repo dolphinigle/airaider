@@ -3,7 +3,7 @@
 
 import { useCallback, useEffect, useRef, useState, type Dispatch, type SetStateAction } from 'react';
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { choices, findView, mainScreen, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type FindView, type GoodLine } from '../engine/index';
+import { choices, findView, goodsView, mainScreen, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type FindView, type GoodLine } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { SoundControl } from './sound';
@@ -173,9 +173,10 @@ function stockOpener(s: GameState, cs?: Choice[], act?: ScreenProps['act'], send
 }
 /**
  * The RimWorld-style resource list at the top left, always visible (E-0123): the five basic rations (rationView), then the Goods:
- * stockView's groups (Food, each maker building, Essences, Other), each a header with its total and an arrow that opens its goods in
- * place (every good held or in this week's forecast that is not a ration row's: count, this week's net and the weeks it lasts, red
- * when the engine says `low`). A group opens by itself while it or one of its goods is short, its header red even when closed; a group
+ * goodsView's groups (Food, each maker building, Essences, Other, less the ration rows' goods), each a header with its own goods'
+ * total, change and soonest weeks left and an arrow that opens them in place (every good held or in this week's forecast that is not a
+ * ration row's: count, this week's net and the weeks it lasts, red when the engine says `low`); a group of ration goods alone is left
+ * out. A group opens by itself while one of its goods is short, its header red even when closed; a group
  * the player opened or closed stays so (localStorage) until its short state changes. A row opens the Stock screen on its good. While planning each row shows this week's expected change
  * (previewWeek: made less used) and the weeks it lasts, red when out or within P.food.lowWeeks. The head shows or hides each row's
  * details (made, used, after, where it is made) on a second line. One fixed width whatever is open (the designer: "it shouldnt change
@@ -191,11 +192,7 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
   const toStock = stockOpener(s, cs, act, send);
   const change = (c: number, weeks: number | null, low: boolean, out: boolean) => !plan ? null
     : <span className={`rp-d${low ? ' low' : c > 1e-9 ? ' up' : ''}`}>{out && c <= 1e-9 ? 'OUT' : signed(c)}{weeks != null ? ` · ${weeks} wk` : ''}</span>;
-  // the Goods: every group's goods less the ration rows' goods (shown once, above); a good no shown group holds goes under Other
-  const inRations = new Set(rations.flatMap(r => r.goods)), grouped = new Set(view.groups.flatMap(g => g.goods.map(x => x.good)));
-  const loose = view.goods.filter(x => !grouped.has(x.good) && !inRations.has(x.good));
-  const groups = [...view.groups.map(g => ({ g, rows: g.goods.filter(x => !inRations.has(x.good)), rationGoods: g.goods.filter(x => inRations.has(x.good)).map(x => x.good) })),
-    ...(loose.length ? [{ g: null, rows: loose, rationGoods: [] as string[] }] : [])];
+  const groups = goodsView(s, expected); // the Goods: the stock beyond the rations, each header over its own goods (D-0483)
   const setGroup = (name: string, on: boolean, short: boolean): void => setPicked(p => {
     const n = { ...p, [name]: { open: on, short } };
     try { localStorage.setItem(GROUPS, JSON.stringify(n)); } catch { /* storage off: the panel still works this session */ }
@@ -233,20 +230,19 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
         </div>
         <div className="rp-goods" data-testid="goods">
           <div className="rp-sub">Goods</div>
-          {groups.map(({ g, rows, rationGoods }) => {
-            const name = g?.name ?? 'Other goods', low = (g?.low ?? false) || rows.some(x => x.low);
-            const pick = picked[name], isOpen = pick && pick.short === low ? pick.open : low, can = rows.length + rationGoods.length > 0;
-            const head = <><span className="rp-name"><span className="rp-arrow" aria-hidden>{can ? (isOpen ? '▾' : '▸') : ''}</span>{name}</span>
-              {g ? <><b className="rp-n">{r1(g.total)}</b>{change(g.change, g.weeks, g.low, g.total <= 1e-9)}</> : null}</>;
+          {groups.length === 0 && <div className="rp-note">Nothing beyond the Rations yet</div>}
+          {groups.map(g => {
+            const pick = picked[g.name], isOpen = pick && pick.short === g.low ? pick.open : g.low;
             return (
-              <div key={name} className={`rp-group${isOpen && can ? ' open' : ''}`} data-testid={`group-${name}`}>
-                {can
-                  ? <button type="button" className={`rp-row rp-ghead${low ? ' low' : ''}`} aria-expanded={isOpen} onClick={() => setGroup(name, !isOpen, low)}
-                    title={`${name}: ${rows.length} good${rows.length === 1 ? '' : 's'}${rationGoods.length ? ` and ${rationGoods.join(', ')} (a ration, above)` : ''} · press to ${isOpen ? 'close' : 'open'}`}>{head}</button>
-                  : <div className="rp-row rp-ghead" title={`${name}: nothing in stock`}>{head}</div>}
-                {isOpen && can && <div className="rp-list">
-                  {rows.map(goodRow)}
-                  {rationGoods.length > 0 && <div className="rp-note">+ {rationGoods.map(cap).join(', ')} in Rations above</div>}
+              <div key={g.name} className={`rp-group${isOpen ? ' open' : ''}`} data-testid={`group-${g.name}`}>
+                <button type="button" className={`rp-row rp-ghead${g.low ? ' low' : ''}`} aria-expanded={isOpen} onClick={() => setGroup(g.name, !isOpen, g.low)}
+                  title={`${g.name}: ${g.goods.length} good${g.goods.length === 1 ? '' : 's'}${g.rations.length ? ` (and ${g.rations.join(', ')} in the Rations above)` : ''} · press to ${isOpen ? 'close' : 'open'}`}>
+                  <span className="rp-name"><span className="rp-arrow" aria-hidden>{isOpen ? '▾' : '▸'}</span>{g.name}</span>
+                  <b className="rp-n">{r1(g.total)}</b>{change(g.change, g.weeks, g.low, g.total <= 1e-9)}
+                </button>
+                {isOpen && <div className="rp-list">
+                  {g.goods.map(goodRow)}
+                  {g.rations.length > 0 && <div className="rp-note">+ {g.rations.map(cap).join(', ')} in Rations above</div>}
                 </div>}
               </div>
             );

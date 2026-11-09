@@ -1,6 +1,6 @@
 // GUI check, the left bar's Goods (designer feedback: "resources should be on left bar like in rimworld with the arrow you can click to
 // expand", "goods i meant"): loads the saves `npx tsx test/gui/goods-save.ts <dir>` writes. Under the Rations, the Goods groups
-// (stockView's) are headers with an arrow, collapsed by default; one opens to its goods (count, this week's net, weeks left), a ration's
+// (goodsView's: the stock beyond the rations) are headers with an arrow, collapsed by default; one opens to its goods (count, this week's net, weeks left), a ration's
 // good is never listed twice, the open state survives a reload, Enter on a focused header toggles it, a good opens the Stock screen lit
 // on that good (from the base, from a sub-screen, on the Stock itself), a short good's group opens by itself, the board's rows are
 // plain, then phone width (420 px, no page-wide scroll). The panel's width never changes on a press (the designer: "it shouldnt change
@@ -75,6 +75,9 @@ for (const g of ['water', 'vegetables', 'linen']) check((await page.locator(`[da
 await shot('base-group-open', false);
 // every group open: the panel stays narrow and scrolls inside itself
 for (let i = 0; i < nHeads; i++) { const h = heads().nth(i); if ((await h.getAttribute('aria-expanded')) === 'false') await h.click(); }
+// D-0483: a header is its own goods' (no group of ration goods alone): every open group lists a good of its own
+const bare = await page.locator('[data-testid="goods"] .rp-group').evaluateAll(gs => gs.filter(g => !g.querySelector('.rp-good')).map(g => g.getAttribute('data-testid')));
+check(bare.length === 0, `every group holds a good beyond the rations (${bare.join(', ') || 'none bare'})`);
 const pw = (await page.locator('[data-testid="respanel"]').boundingBox()).width;
 check(pw <= 260, `with every group open the panel stays narrow (${Math.round(pw)} px)`);
 await sameWidth(W, 'every group open');
@@ -179,7 +182,7 @@ await page.waitForTimeout(250);
 const PW = await width();
 const pb = await page.locator('[data-testid="respanel"]').boundingBox(), sb = await page.locator('.stagecol').boundingBox();
 check(!!pb && !!sb && pb.y + pb.height <= sb.y + 1, 'at 420 px the panel sits above the screen');
-await click(`[data-testid="group-${target}"] .rp-ghead`);
+await heads().first().click(); // the first group this save shows (a group of ration goods alone is left out, D-0483)
 await sameWidth(PW, 'at 420 px, a group pressed');
 await click('[data-testid="respanel"] .rp-head');
 await sameWidth(PW, 'at 420 px, the details shown');
