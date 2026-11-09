@@ -70,6 +70,14 @@ export function attrText(m: Merc, a: Attr): string {
 export const hasTrait = (m: Merc, name: string): boolean => m.traits.some(t => t.name === name);
 /** D-0298, D-0320: an attribute's minor effect, linear in its distance from 10 (1% a point, sketch; D-0457: unrounded). */
 export const attrBonus = (m: Merc, a: Attr): number => P.roster.attrEffect * attrFrom10(m, a);
+/** An attribute's effect for the screens' tips, as fractions read from the rules' own params: `own`, its small effect (STR damage,
+ * DEX attack speed, CON HP, D-0298, D-0332; INT non-battle skills, D-0334; CHA quest gold, D-0298), and `skills`, its pair skills'
+ * factor (D-0346: a skill works at × (1 + 5% a point from 10)). */
+export function attrEffects(m: Merc, a: Attr): { own: number; skills: number } {
+  const d = attrFrom10(m, a), F = P.fight;
+  const per: Record<Attr, number> = { STR: F.attrDamage, DEX: F.attrCooldown, CON: F.attrHp, INT: P.roster.intSkill, CHA: P.quest.chaGold };
+  return { own: per[a] * d, skills: P.roster.skillAttr * d };
+}
 
 /** D-0298: soft star cap on the trained level: 4 a star plus 1, floor 5; 5★ none. */
 export function starCap(star: number): number {

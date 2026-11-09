@@ -2,7 +2,7 @@
 // without changing the state or drawing from s.rng.
 import { describe, expect, it } from 'vitest';
 import {
-  P, buildingKey, canLevelUp, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, moraleParts, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
+  P, attrEffects, attrTenths, buildingKey, canLevelUp, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, levelUpPreview, maxHp, moraleParts, power, wage, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
 } from '../src/engine';
 import { buildCost, goodValue, makeBuilding, shortOf, treeOf } from '../src/engine/base';
 import type { Relic, Want } from '../src/engine/types';
@@ -259,5 +259,33 @@ describe('data/icons: every good has its own picture', () => {
   it('the build materials all differ (the Build cost chip)', () => {
     const mats = Object.keys(LEDGER.buildMaterials);
     expect(new Set(mats.map(m => GOOD_GLYPH[m])).size).toBe(mats.length);
+  });
+});
+
+describe('views/levelUpPreview and roster/attrEffects: the merc card\'s previews', () => {
+  it('levelUpPreview gives what the level-up click then leaves', () => {
+    const s = clone(s0), m = s.roster.mercs[0]!;
+    s.screen = { name: 'merc', id: m.id };
+    m.xp = P.roster.xpToNext[m.level]!;
+    m.morale = P.morale.forLevel[m.level + 1]!;
+    const before = JSON.stringify(s), u = levelUpPreview(s, m)!;
+    expect(JSON.stringify(s)).toBe(before); // a pure read
+    expect(u.wage[0]).toBe(wage(m));
+    expect(u.hp[0]).toBe(maxHp(m));
+    expect(u.power[0]).toBe(power(s, m));
+    const after = step(s, { t: 'levelUp', unit: m.id }).state, n = after.roster.mercs.find(x => x.id === m.id)!;
+    expect(n.level).toBe(m.level + 1);
+    expect(u).toEqual({ level: n.level, wage: [wage(m), wage(n)], hp: [maxHp(m), maxHp(n)], power: [power(s, m), power(after, n)] });
+    m.xp = 0;
+    expect(levelUpPreview(s, m)).toBeNull();
+  });
+  it("attrEffects reads each attribute's own rule param and the skill factor", () => {
+    const m = clone(s0.roster.mercs[0]!);
+    for (const a of ['STR', 'DEX', 'CON', 'INT', 'CHA'] as const) {
+      m.attrs[a] = 120 - (attrTenths(m, a) - m.attrs[a]); // reads 12.0
+      const e = attrEffects(m, a), per = { STR: P.fight.attrDamage, DEX: P.fight.attrCooldown, CON: P.fight.attrHp, INT: P.roster.intSkill, CHA: P.quest.chaGold }[a];
+      expect(e.own).toBeCloseTo(per * 2);
+      expect(e.skills).toBeCloseTo(P.roster.skillAttr * 2);
+    }
   });
 });

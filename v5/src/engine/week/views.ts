@@ -9,11 +9,12 @@ import { P } from '../params';
 import { NEED_OF, activeNodes, activeSlots, buildingOutput, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
-import { canLevelUp, pitOutput, xpBar, type XpBar } from '../roster';
+import { applyRosterCommand, canLevelUp, maxHp, pitOutput, wage, xpBar, type XpBar } from '../roster';
+import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { needFree } from '../events/read';
 import { DREADS, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph } from '../data';
-import { allUnits, round1 } from '../util';
+import { allUnits, clone, round1 } from '../util';
 import { projectHome, type HomeProjection } from './index';
 
 const EPS = 1e-9;
@@ -71,6 +72,17 @@ export function levelGate(s: GameState, m: Merc): LevelGate {
   const need = top ? null : (P.morale.forLevel[m.level + 1] ?? null);
   const blockedBy = ready || top ? null : xp.frozen ? 'morale' : !xp.full ? 'xp' : 'morale';
   return { level: m.level, stat: m.thrall ? 'Terror' : 'Morale', morale: m.morale, need, projected: previewMorale(s)[m.id] ?? m.morale, xp, xpFull: xp.full, ready, blockedBy };
+}
+
+/** The level-up click's effect before it is taken (the designer, 2026-11-09: every action shows its effect before and after): the
+ * wage, max HP and Power now and after the click, read off a copy that takes it (roster's levelUp). null when it is not legal now. */
+export interface LevelUpPreview { level: number; wage: [number, number]; hp: [number, number]; power: [number, number] }
+export function levelUpPreview(s: GameState, m: Merc): LevelUpPreview | null {
+  if (!canLevelUp(m)) return null;
+  const c = clone(s), u = allUnits(c).find(x => x.id === m.id);
+  if (!u) return null;
+  applyRosterCommand(c, { t: 'levelUp', unit: m.id }, []);
+  return { level: u.level, wage: [wage(m), wage(u)], hp: [maxHp(m), maxHp(u)], power: [power(s, m), power(c, u)] };
 }
 
 /** A unit's Morale (a thrall's Terror) after this week as planned, in setMorale's parts: its need (dread) scores, and its own
