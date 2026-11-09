@@ -1,9 +1,10 @@
 // Roster (D-0320; ui-language.md): a portrait-card grid in tabs (Mercs, Thralls, the Captives link to the pens when listed, else a
-// count chip), sorted by an icon Tab (view only). Each card: the face (its open choice), star row, level, ⚔ Power, an HP bar, an XP
-// bar that turns into a glowing ⤒ when the level-up choice is listed (a 🔒 with the Morale it waits on when the bar is full and Morale
-// is short), status Badges (away, injuries, hunger and thirst, red when leaving, level above what Morale supports, no Job) and its
-// Job as the building's small art. Hover shows the battle abilities and the two best skills as icon chips. The fallen sit in a
-// Drawer. Numbers are the engine's (power, maxHp, levelGate's XP bar and gate, hungerStatus, jobOf, awayIds).
+// count chip), sorted by an icon Tab (view only). Each card: the face (its open choice), star row, level, ⚔ Power, an HP bar, a
+// Morale (a thrall's Terror) bar with the next level's need as its tick and this week's projection as its ghost, an XP bar that
+// turns into a glowing ⤒ when the level-up choice is listed (a 🔒 with the Morale it waits on when the bar is full and Morale is
+// short), status Badges (away, injuries, hunger and thirst, red when leaving, level above what Morale supports, no Job) and its Job
+// as the building's small art. Hover shows the battle abilities and the two best skills as icon chips. The fallen sit in a Drawer.
+// Numbers are the engine's (power, maxHp, levelGate's XP bar, gate and projection, hungerStatus, jobOf, awayIds).
 
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
@@ -74,7 +75,7 @@ function Card({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; 
   const jobName = job && (JOBS[job.building]?.length ?? 0) > 1 ? JOBS[job.building]?.[job.job]?.name : null;
   return (
     <div className={`ro-card${m.wound ? ' unhealed' : ''}`} data-testid="roster-card" data-unit={m.id}>
-      <PortraitCard m={m} size="md" stars dim={away} badges={badgesOf(s, m, away, xp.frozen ? xp.why : '')} bars={{ hp: { hp: m.hp, max: mx } }}
+      <PortraitCard m={m} size="md" stars dim={away} badges={badgesOf(s, m, away, xp.frozen ? xp.why : '')} bars={{ hp: { hp: m.hp, max: mx }, [g.stat === 'Morale' ? 'morale' : 'terror']: g }}
         keyNumber={m.thrall ? undefined : <Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />}
         c={open} send={send} tip={[]} />
       <span className="ro-foot">

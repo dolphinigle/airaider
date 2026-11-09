@@ -12,7 +12,10 @@
 .ro-card { position: relative; display: grid; justify-items: center; align-content: start; gap: var(--s1); padding: var(--s3) var(--s2) var(--s2); min-width: 0;
   background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); }
 .ro-card .k-pc { max-width: 100%; }
-.ro-card.unhealed .k-pc-bars .k-fill { background: var(--bad); }
+.ro-card.unhealed .k-pc-bars > .t-hp .k-fill { background: var(--bad); }
+/* away: only the picture fades, so the status badges in the face's corner keep their colour (kit request: the same scoping in kit.css) */
+.ro-card .k-pc.dim .k-pc-face { opacity: 1; filter: none; }
+.ro-card .k-pc.dim .k-pc-img, .ro-card .k-pc.dim .k-pc-ini { opacity: .5; filter: grayscale(.7); }
 .ro-card .k-pc.md { width: 100%; }
 .ro-foot { display: grid; grid-template-columns: 28px minmax(0, 1fr) 28px; align-items: center; gap: var(--s1); width: 100%; min-height: 28px; }
 .ro-xp { grid-column: 2; display: flex; justify-content: center; min-width: 0; }
