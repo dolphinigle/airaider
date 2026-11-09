@@ -34,6 +34,14 @@ export function checkPreview(s: GameState, quest: Quest, squad: string[]): { ski
   });
 }
 
+/** Read helper (board odds, both UIs): the squad a quest's odds are shown for: the plan's when it is for this quest, else the
+ *  strongest by Power, a merc resting as a Patient left out (E-0039 playtest r3/r4: the board's odds counted the bench). */
+export function shownSquad(s: GameState, quest: Quest): string[] {
+  const plan = s.quest.plan;
+  if (plan.quest === quest.id && plan.squad.length) return plan.squad;
+  return [...s.roster.mercs].filter(m => !resting(s, m.id)).sort((a, b) => power(s, b) - power(s, a)).slice(0, quest.size).map(m => m.id);
+}
+
 /** Read helper (board odds): the chance the squad passes every check whose failure ends the quest. The fight odds
  *  leave these out, so a "100% to clear" quest with a 5% gate read as sure (E-0039 playtest r4). */
 export function gateChance(s: GameState, quest: Quest, squad: string[]): number {

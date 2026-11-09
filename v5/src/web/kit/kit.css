@@ -424,6 +424,8 @@ button.k-slot:not(.s-filled):hover .k-slot-ic.plus { color: var(--gold); }
 .k-nchip.ringed { border-color: transparent; }
 .k-nring { position: absolute; inset: -4px; width: calc(100% + 8px); height: calc(100% + 8px); pointer-events: none; }
 .k-nchip-corner { position: absolute; top: -8px; right: -8px; font-size: var(--t-xs); line-height: 1; font-family: "Game Emoji", var(--body); }
+.k-nchip-mark { position: absolute; top: -8px; left: -8px; display: grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; background: var(--bad); color: var(--panel);
+  font-size: 10px; line-height: 1; font-family: "Game Emoji", var(--body); box-shadow: 0 0 0 1.5px var(--panel); }
 :is(.on-dark, .k-dark) .k-nchip { background: var(--dark-2); }
 :is(.on-dark, .k-dark) .k-nchip.c-done { background: var(--dark-2); border-color: var(--hp-l); }
 :is(.on-dark, .k-dark) .k-nchip.c-locked { background: var(--dark-track); }

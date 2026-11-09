@@ -44,14 +44,16 @@ export function NodeCard({ art, icon, title, effect, cost, state, badge, c, send
 
 export type ChipState = 'done' | 'current' | 'ahead' | 'locked';
 /** A 28 to 36px round node for paths (the quest track on the board and in the run: ⚔ 🌿 ☠): `done` passed, `current` here,
- * `ahead` to come, `locked` out of reach. `corner` puts a glyph in its corner (🎁 on a drop node); `pct` rings it with its odds. */
-export function NodeChip({ icon, state = 'ahead', corner, pct, size = 'md', tip: t }: { icon: ReactNode; state?: ChipState; corner?: ReactNode; pct?: number; size?: 'sm' | 'md'; tip: TipLines }) {
+ * `ahead` to come, `locked` out of reach. `corner` puts a glyph in its corner (🎁 on a drop node), `mark` a warning glyph in a red badge at its top left (☠ on a check
+ * whose failure ends the quest); `pct` rings it with its odds. */
+export function NodeChip({ icon, state = 'ahead', corner, mark, pct, size = 'md', tip: t }: { icon: ReactNode; state?: ChipState; corner?: ReactNode; mark?: ReactNode; pct?: number; size?: 'sm' | 'md'; tip: TipLines }) {
   const p = pct == null ? null : Math.max(0, Math.min(100, pct)), r = 18, cf = 2 * Math.PI * r;
   return (
     <span className={`k-nchip ${size} c-${state}${p != null ? ` ringed t-${ringTone(p)}` : ''}`} role="img" {...tip(t)}>
       {p != null && <svg className="k-nring" viewBox="0 0 40 40" aria-hidden="true"><circle className="k-rtrack" cx="20" cy="20" r={r} /><circle className="k-rfill" cx="20" cy="20" r={r} strokeDasharray={`${(cf * p) / 100} ${cf}`} transform="rotate(-90 20 20)" /></svg>}
       <span className="k-nchip-ic" aria-hidden="true">{icon}</span>
       {corner != null && <span className="k-nchip-corner" aria-hidden="true">{corner}</span>}
+      {mark != null && <span className="k-nchip-mark" aria-hidden="true">{mark}</span>}
     </span>
   );
 }

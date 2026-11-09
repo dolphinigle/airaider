@@ -7,12 +7,12 @@ import { useState, type ReactNode } from 'react';
 import type { Choice, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
-  NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, goldMult, jobOf, levelGate, loansOf, maxHp, nextSquadStep, power, questGold,
-  targetingOpen, ticketShown, xpToNext,
+  NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, levelGate, loansOf, maxHp, nextSquadStep, power, questGold,
+  shownSquad, targetingOpen, ticketShown, xpToNext,
 } from '../../engine/index';
 import { BATTLE_MOD } from '../../ai/prompts/common';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
-import { StarRow, TicketStar, WhoIcons, starNum } from '../icons';
+import { StarRow, TicketChips, WhoIcons, starNum } from '../icons';
 import { Badge, Chip, Dock, Drawer, Gauge, NodeChip, Panel, Pips, PortraitCard, Ring, ScreenHead, Slot, Tabs, num, tip, type BadgeSpec } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
 import { Rest } from './parts';
@@ -36,22 +36,18 @@ function jobLine(s: GameState, id: string): string {
   return (JOBS[j.building]?.length ?? 0) > 1 ? jobText(s, id) : j.building;
 }
 
-/** The squad an estimate is shown for: the plan's for the picked quest, else the strongest by Power (as the text UI's board odds). */
-function squadFor(s: GameState, q: Quest): string[] {
-  const plan = s.quest.plan;
-  if (plan.quest === q.id && plan.squad.length) return plan.squad;
-  return [...s.roster.mercs].sort((a, b) => power(s, b) - power(s, a)).slice(0, q.size).map(m => m.id);
-}
+/** The squad an estimate is shown for: the engine's shownSquad, the same squad the text UI's board odds rate. */
+const squadFor = (s: GameState, q: Quest): string[] => shownSquad(s, q);
 const mercOf = (s: GameState, id: string): Merc | undefined => s.roster.mercs.find(m => m.id === id);
 const first = (s: GameState, ids: string[]): string => ids.map(id => mercOf(s, id)?.name.split(' ')[0]).filter(Boolean).join(', ');
 
 /** A drop in words for a tip: goods with their icon, an Unknown with its kind icon and its leans (D-0466, ticketShown). */
 const dropTip = (d: Drop): string => (d.kind === 'goods' ? `${goodIcon(d.good)} ${d.qty} ${d.good}` : `${KIND_ICON[d.ticket.kind] ?? '❔'} ${ticketShown(d.ticket)}`);
-/** A drop as an icon: goods as its icon and count, an Unknown as its kind icon and star row. */
+/** A drop as an icon: goods as its icon and count, an Unknown as its kind icon, star row and lean chips (D-0467). */
 function DropIcon({ d }: { d: Drop }) {
   return d.kind === 'goods'
     ? <span className="qb-drop" {...tip([`${d.qty} ${d.good}`])}><span aria-hidden="true">{goodIcon(d.good)}</span><b>{d.qty}</b></span>
-    : <span className="qb-drop" {...tip([ticketShown(d.ticket)])}><span aria-hidden="true">{KIND_ICON[d.ticket.kind] ?? '❔'}</span><TicketStar kind={d.ticket.kind} star={d.ticket.star} size="xs" /></span>;
+    : <span className="qb-drop t"><TicketChips t={d.ticket} kindIcon={KIND_ICON[d.ticket.kind] ?? '❔'} /></span>;
 }
 const outcome = (o: { kind: string; amount: number }): string => (o.kind === 'fail' ? 'the quest ends' : `${o.kind === 'shrink' ? '−' : '+'}🪙 ${o.amount}`);
 
@@ -72,7 +68,8 @@ function Path({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
         const ck = checks[c++];
         const lines = [`${SKILL_ICON[n.skill] ?? ''} ${n.skill} check`, ck?.unit ? `${ck.name} at ${ck.level}: ${pct(ck.chance)}` : 'nobody in the squad has it',
           `pass: ${outcome(n.pass)}`, `fail: ${outcome(n.fail)}`, drop];
-        return <NodeChip key={i} size="sm" icon={SKILL_ICON[n.skill] ?? '?'} corner={n.drop ? '🎁' : undefined} pct={ck ? ck.chance * 100 : undefined} tip={lines} />;
+        const gate = ck?.failsQuest ? ['☠ a failed check ends the quest', ...lines] : lines;
+        return <NodeChip key={i} size="sm" icon={SKILL_ICON[n.skill] ?? '?'} corner={n.drop ? '🎁' : undefined} mark={ck?.failsQuest ? '☠' : undefined} pct={ck ? ck.chance * 100 : undefined} tip={gate} />;
       })}
     </span>
   );
@@ -88,7 +85,7 @@ function FoeArt({ q }: { q: Quest }) {
 /** A contract poster: the difficulty band, the foe art with Weak / Resist and the mods, the title and hook, the path, the payout. */
 function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picked: boolean; c?: Choice; send: Send; wide?: boolean }) {
   const sq = squadFor(s, q), est = estimateQuest(s, q, sq), drops = q.nodes.flatMap(n => (n.drop ? [n.drop] : []));
-  const sims = est.sims?.of ? `from ${est.sims.of} test fights` : null, who = first(s, sq);
+  const sims = est.sims?.of ? `from ${est.sims.of} test fights` : null, who = first(s, sq), gate = gateChance(s, q, sq);
   const body = <>
     <span className="qb-band">
       <span className="qb-skulls"><Pips n={SKULLS[q.difficulty] ?? 1} max={3} icon="☠" tone="bad" tip={[`${q.difficulty === 'easy' ? 'Easy' : q.difficulty === 'medium' ? 'Medium' : 'Hard'}`, `Level ${q.level}`]} /></span>
@@ -96,7 +93,7 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
       <span className="qb-size" {...tip([`Squad of ${q.size}`])}><span aria-hidden="true">👤</span><b>{q.size}</b></span>
     </span>
     <span className="qb-art">
-      <FoeArt q={q} />
+      <FoeArt key={q.family} q={q} />
       <span className="qb-fam" {...tip([q.family, `boss ${q.bossName}`])}>{FAMILY_ICON[q.family]}</span>
       <span className="qb-types">
         {q.weak && <Chip size="sm" tone="ok" icon={<><span className="qb-tri up">▲</span>{TYPE_ICON[q.weak]}</>} tip={[`Weak: ${q.weak}`, `${q.weak} hits harder`]} />}
@@ -118,8 +115,10 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
           tip={['Injuries', `someone goes down in ${pct(est.hurt)} of runs`, `about ${num(est.downs)} a run`, sims]} />}
         {est.dies >= 0.01 && <Chip icon="☠" tone={est.dies >= DEATH_RED ? 'bad' : 'plain'}
           tip={['Deaths', `a merc dies in ${pct(est.dies)} of runs`, sims]} />}
+        {gate < 1 && <span data-testid="gate"><Chip icon="⛔" text={pct(gate)} tone="bad"
+          tip={['Checks that end the quest', `passes the checks that end it ${pct(gate)}`, 'the win odds leave these out']} /></span>}
         <span data-testid="win"><Ring size="sm" pct={est.win * 100} tip={[`Win ${pct(est.win)}`, who ? `with ${who}` : null,
-          est.fights.length ? `per fight ${est.fights.map(x => pct(x.win)).join(' · ')}` : null, sims]} /></span>
+          est.fights.length ? `per fight ${est.fights.map(x => pct(x.win)).join(' · ')}` : null, gate < 1 ? `passes the checks that end it ${pct(gate)}` : null, sims]} /></span>
       </span>
     </span>
   </>;
@@ -131,13 +130,13 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
 
 /** A shrunk poster while another quest is picked: its skulls, title, gold and win; a press picks it. */
 function QuestTab({ s, q, c, send }: { s: GameState; q: Quest; c?: Choice; send: Send }) {
-  const est = estimateQuest(s, q, squadFor(s, q));
+  const sq = squadFor(s, q), est = estimateQuest(s, q, sq), gate = gateChance(s, q, sq);
   return (
     <button type="button" className="qb-qtab" data-testid="quest-tab" data-diff={q.difficulty} disabled={!c} onClick={() => c && send(c)} {...tip([q.title, c?.label ?? 'not enough mercs free'], { named: true })}>
       <span className="qb-skulls"><Pips n={SKULLS[q.difficulty] ?? 1} max={3} icon="☠" tone="bad" tip={[`Level ${q.level}`]} /></span>
       <span className="qb-qtitle">{q.title}</span>
       <span className="qb-qgold"><span aria-hidden="true">🪙</span>{num(questGold(q))}</span>
-      <Ring size="sm" pct={est.win * 100} tip={[`Win ${pct(est.win)}`]} />
+      <Ring size="sm" pct={est.win * 100} tip={[`Win ${pct(est.win)}`, gate < 1 ? `passes the checks that end it ${pct(gate)}` : null]} />
     </button>
   );
 }
