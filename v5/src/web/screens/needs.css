@@ -1,0 +1,103 @@
+/* Needs and Prestige (ui-language.md sections 5 and 6): the need dials, the access Drawer, the level-up strip, the Prestige track and
+   its source tiles. Tokens only (tokens.css); the kit parts keep their own look (kit.css). */
+
+/* ---------------------------------------------------------------- the need dials */
+.nd-row { display: flex; flex-wrap: wrap; gap: var(--s3); justify-content: flex-start; }
+.ndial { position: relative; display: grid; justify-items: center; gap: var(--s1); padding: var(--s2); min-width: 76px; border: 1px solid var(--edge);
+  border-radius: var(--r); background: var(--panel); color: var(--ink); font: inherit; cursor: pointer; transition: transform var(--m-fast) var(--ease); }
+.ndial:hover { transform: translateY(-2px); }
+.ndial:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.ndial.sel { box-shadow: 0 0 0 2px var(--focus); }
+.ndial.short { border-color: var(--bad); background: var(--bad-soft); }
+.nd-ring { position: relative; display: inline-grid; }
+.nd-icon { position: absolute; left: -6px; top: -6px; font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); }
+.nd-badge { position: absolute; right: -8px; top: -6px; }
+.nd-thumb { position: relative; display: block; width: 56px; height: 40px; border-radius: var(--r-sm); overflow: hidden; background: var(--sunk); box-shadow: inset 0 0 0 1px var(--edge); }
+.nd-thumb img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.nd-thumb.locked img { filter: grayscale(1); opacity: .45; }
+.nd-lock { position: absolute; inset: 0; display: grid; place-items: center; }
+
+/* ---------------------------------------------------------------- the access Drawer */
+.nd-good { display: grid; gap: var(--s2); padding: var(--s2) 0; border-bottom: 1px solid var(--hair); }
+.nd-ghead { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.nd-gname { flex: 1 1 auto; font: 600 var(--t-sm) var(--body); }
+.nd-strip { display: flex; flex-wrap: wrap; gap: var(--s2); padding: var(--s1) 0; }
+.nd-strip .k-pc .k-corner { top: -6px; right: -6px; }
+.nd-empty { color: var(--muted); }
+
+/* ---------------------------------------------------------------- the level-up strip */
+.lv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--s2); }
+.lv-row { display: flex; align-items: center; gap: var(--s3); padding: var(--s2) var(--s3); min-width: 0; background: var(--card); border: 1px solid var(--edge);
+  border-radius: var(--r); box-shadow: var(--sh1); }
+.lv-row.blocked { border-color: var(--bad); }
+.lv-row.ready { border-color: var(--gold); box-shadow: 0 0 0 1px var(--focus), var(--sh1); }
+.lv-body { display: grid; gap: var(--s1); flex: 1; min-width: 0; padding-top: var(--s4); }
+.lv-body .k-gauge.flagged { padding-top: 0; }
+.lv-body .k-flag { font: 700 var(--t-xs) var(--mono); color: var(--ink); }
+.lv-nums { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); font: 600 var(--t-sm) var(--mono); }
+.lv-new { color: var(--muted); font: italic 400 var(--t-sm) var(--body); }
+.lv-proj { color: var(--morale); }
+.lv-go { display: inline-flex; align-items: center; gap: var(--s1); padding: var(--s1) var(--s2) var(--s1) var(--s1); border: 1px solid var(--gold); border-radius: var(--r-pill);
+  background: var(--card); color: var(--gold); font: 700 var(--t-xs) var(--body); }
+button.lv-go { cursor: pointer; }
+.lv-thralls { gap: var(--s2); }
+.lv-tgauge { display: flex; align-items: center; gap: var(--s2); padding-top: var(--s4); }
+.lv-tgauge .k-gauge.flagged { padding-top: 0; }
+.lv-tgauge .k-flag { font: 700 var(--t-xs) var(--mono); color: var(--ink); }
+.lv-ticon { font-size: var(--i-md); font-family: "Game Emoji", var(--body); }
+.lv-faces { display: flex; flex-wrap: wrap; gap: var(--s2); }
+
+/* ---------------------------------------------------------------- Prestige: the track */
+.pr-head { gap: var(--s3); }
+.pr-top { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s3); flex-wrap: wrap; }
+.pr-dia { color: var(--prestige); }
+.pr-proj { display: inline-flex; align-items: baseline; gap: var(--s1); font: 700 var(--t-lg) var(--mono); }
+.pr-key { display: inline-flex; align-items: baseline; gap: var(--s1); font: 700 var(--t-2xl) var(--mono); color: var(--prestige); }
+.pr-key.neg b { color: var(--bad); }
+.pr-word { font: 600 var(--t-sm) var(--body); color: var(--muted); }
+.pr-track { position: relative; padding-top: calc(var(--s6) + var(--s3)); }
+.pr-rungs { position: absolute; left: 0; right: 0; top: 0; height: 40px; }
+.pr-rung { position: absolute; bottom: 0; transform: translateX(-50%); display: grid; justify-items: center; gap: 1px; padding: var(--s1);
+  border-radius: var(--r-sm); font: 600 var(--t-xs) var(--mono); color: var(--muted); }
+.pr-rung::after { content: ""; position: absolute; left: 50%; bottom: -6px; width: 2px; height: 6px; margin-left: -1px; background: var(--edge); }
+.pr-ricon { font-size: var(--i-sm); line-height: 1; font-family: "Game Emoji", var(--body); }
+.pr-rung.paid { opacity: .55; }
+.pr-rung.prize { color: var(--ink); }
+.pr-rung.next { background: var(--focus); color: var(--ink); box-shadow: var(--sh1); }
+.pr-rung.next::after { background: var(--ink); }
+.pr-next { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); padding: var(--s2) var(--s3); border-radius: var(--r); background: var(--panel);
+  border: 1px solid var(--edge); font: 600 var(--t-sm) var(--body); }
+.pr-next.prize { border-color: var(--gold); }
+.pr-next b { font-family: var(--mono); }
+.pr-gift { font-family: "Game Emoji", var(--body); }
+.pr-left { color: var(--prestige); font-family: var(--mono); }
+.pr-later { margin-left: auto; color: var(--muted); font-family: var(--mono); }
+
+/* ---------------------------------------------------------------- Prestige: the source tiles */
+.pr-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: var(--s3); }
+.pr-tile { position: relative; display: grid; grid-template-rows: auto auto auto; gap: var(--s1); padding: 0 0 var(--s2); overflow: hidden; background: var(--card);
+  border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); color: var(--ink); font: inherit; text-align: center; }
+.pr-tile.press { cursor: pointer; }
+.pr-tile:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.pr-art { position: relative; display: grid; place-items: center; height: 84px; overflow: hidden; background: var(--sunk); }
+.pr-art img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.pr-art.locked { filter: grayscale(1); opacity: .5; }
+.pr-gicon { font-size: var(--i-xl); font-family: "Game Emoji", var(--body); }
+.pr-plaque { font: 600 var(--t-sm) var(--body); padding: 0 var(--s1); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pr-n { font: 700 var(--t-lg) var(--mono); }
+.pr-chip { position: absolute; top: var(--s1); right: var(--s1); }
+.pr-chip .k-chip { background: var(--ok-soft); }
+.pr-lockline { display: inline-flex; align-items: center; justify-content: center; gap: var(--s1); font: 600 var(--t-sm) var(--body); color: var(--muted); }
+
+/* ---------------------------------------------------------------- phone (ui-language.md section 8) */
+@media (max-width: 700px) {
+  .nd-row { gap: var(--s2); justify-content: center; }
+  .ndial { min-width: 0; padding: var(--s1); }
+  .nd-thumb { width: 48px; height: 32px; }
+  .lv-grid { grid-template-columns: 1fr; }
+  .pr-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); }
+  .pr-art { height: 64px; }
+  .pr-rung:not(.next) :is(.pr-rat, .pr-ricon) { display: none; } /* the rungs crowd at 420px: the next one keeps its prize, the rest a tick */
+  .pr-key { font-size: var(--t-xl); }
+  .pr-later { margin-left: 0; }
+}
