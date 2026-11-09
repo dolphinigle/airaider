@@ -89,11 +89,11 @@ else {
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
 await click('[data-door="stock"]');
-await expectText('Placed relic', 'stock relics');
+try { await page.waitForSelector('[data-testid="relic-card"] [data-testid="relic-where"]', { timeout: 4000 }); } catch { fails.push('stock relics: no placed relic card shown'); }
 await shot('stock-relics');
 // the loose relic's card: Place here into an empty slot, or Swap one out when the forged relic took the only one
 const loose = before.roster.relics.find(r => !r.slot);
-const stockPlace = page.locator(`.relcard:has-text("${loose.name}") .fitrow button`).first();
+const stockPlace = page.locator(`[data-testid="relic-card"]:has-text("${loose.name}") [data-testid="fit-slot"]`).first();
 if (!(await stockPlace.count()) || !(await stockPlace.isEnabled())) fails.push('stock: no Place or Swap button for the loose relic');
 else {
   await stockPlace.click();
@@ -108,7 +108,7 @@ await shot('stock-materials');
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
 await click('[data-door="roster"]');
-await page.locator('.tbl tr.click, .rcard, tr.click').first().click();
+await page.locator('[data-testid="roster-card"] .k-pc.press').first().click();
 try { await page.waitForSelector('[data-tip^="Equipped relic"]', { timeout: 4000 }); } catch { fails.push('merc card: "Equipped relic" not shown'); } // the socket's tip
 if ((await page.locator('[data-testid="relic-socket"]').count()) < 2) fails.push('merc card: the room and equipped relic sockets are not both shown');
 await shot('merc-slots');

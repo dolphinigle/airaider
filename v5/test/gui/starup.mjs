@@ -35,7 +35,7 @@ await page.reload();
 await page.locator('button:has-text("Continue")').first().click();
 await page.waitForSelector('.tile');
 await page.locator('[data-door="roster"]').first().click();
-await page.locator('tr.click').first().click(); // the Roster's rows open the merc card
+await page.locator('[data-testid="roster-card"] .k-pc.press').first().click(); // the Roster's cards open the merc card
 await page.waitForSelector('[data-testid="skills"] [data-testid="starup"]');
 const box = page.locator('[data-testid="skills"]');
 const rows = box.locator('[data-testid="starup"]'); // the ⬆ at each skill bar's end

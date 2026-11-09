@@ -76,8 +76,8 @@ await door('Unknowns', 'h2:has-text("Unknowns")'); await shot('unknowns'); await
 await door('Needs', 'h2:has-text("Needs")'); await shot('needs');
 await click('[data-testid="need-Food"]'); await page.waitForSelector('[data-testid="need-drawer"]'); await shot('needs-tab'); await page.keyboard.press('Escape'); await back(); // a need's dial opens its Drawer
 await door('Stock', 'h2:has-text("Stock")'); await shot('stock');
-await click('.seg button:has-text("Relics")'); await shot('stock-relics');
-await click('.seg button:has-text("Materials")'); await shot('stock-materials'); await back();
+await click('[role="tab"]:has-text("Relics")'); await shot('stock-relics');
+await click('[role="tab"]:has-text("Materials")'); await shot('stock-materials'); await back();
 await door('Market', 'h2:has-text("Market")'); await shot('market'); await back();
 await door('Research', '.research'); await shot('research'); // research-screen.md: a building's tree, Ready now, the side panel
 await click('.rs-goal[data-goal="Morale"]'); await shot('research-morale'); await click('.rs-goal[data-goal="Morale"]');
