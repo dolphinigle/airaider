@@ -273,18 +273,25 @@ export function pay(s: GameState, c: Cost): void {
   for (const g of Object.keys(s.stock)) if (Math.abs(s.stock[g]!) < 1e-9) s.stock[g] = 0;
 }
 /**
- * A cost as one line: "◆3 · 2 WP wood · 25 g · seed 3 flax". With the state, it adds the WP of those materials in stock when
- * short, and the seed's gold at the Market price (E-0039 playtest r2: a 15 g yield upgrade took 75 g, its 60 g seed shown nowhere).
+ * A cost as one line in game words (D-0491, ui-language.md section 4): "◆3 · wood 2 · 25 g · water 3 (seed, in stock)". One
+ * material shows its units (the work cost at the good's value, as pay() draws it); several show their work worth ("iron/clay worth
+ * 42.8"). With the state, it adds what is held when short, and the seed's gold at the Market price (E-0039 playtest r2: a 15 g
+ * yield upgrade took 75 g, its 60 g seed shown nowhere).
  */
 export function costText(c: Cost, s?: GameState): string {
   const parts: string[] = [], r1 = (x: number): number => Math.round(x * 10) / 10;
   if (c.prestige) parts.push(`◆${c.prestige}`);
-  const have = s ? materialWp(s, c.materials) : Infinity;
-  if (c.wp) parts.push(`${r1(c.wp)} WP of ${c.materials.join('/')}${have < c.wp - 1e-9 ? ` (have ${r1(have)})` : ''}`);
+  if (c.wp && c.materials.length === 1) {
+    const g = c.materials[0]!, need = c.wp / goodValue(g), have = s ? s.stock[g] ?? 0 : Infinity;
+    parts.push(`${g} ${r1(need)}${have < need - 1e-9 ? ` (have ${r1(have)})` : ''}`);
+  } else if (c.wp) {
+    const have = s ? materialWp(s, c.materials) : Infinity;
+    parts.push(`${c.materials.join('/') || 'work'} worth ${r1(c.wp)}${have < c.wp - 1e-9 ? ` (have ${r1(have)})` : ''}`);
+  }
   if (c.gold) parts.push(`${c.gold} g`);
   if (c.seed) {
     const sg = s ? seedGold(s, c) : 0;
-    parts.push(`seed ${c.seed.units} ${c.seed.good} ${!s ? '(any short at the Market price)' : sg ? `(short: +${sg} g at the Market price)` : '(in stock)'}`);
+    parts.push(`${c.seed.good} ${c.seed.units} (seed${!s ? '; any short at the Market price' : sg ? `; short: +${sg} g at the Market price` : ', in stock'})`);
   }
   return parts.join(' · ') || 'free';
 }

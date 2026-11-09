@@ -10,31 +10,71 @@ import {
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
   boostTotals, boostView, choices, RESEARCH_GROUPS, RESEARCH_ORDER, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView,
   type BoostView, type NodeView, type OutlineRow,
+  buildingKey, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
 import { relicNodeCost } from '../../engine/base/tree';
-import { r1, unitName, type Render } from './common';
+import { gateText, r1, unitName, type Render } from './common';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
 const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
 const away = (s: GameState): Set<string> => new Set(awayIds(s)); // the planned squad and the mercs on a Merc loan (D-0405)
 const unit = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === id);
 
-/** One building's Jobs: "Farmer 1/2 [Pell 1.4]" (level in the Job's skill, no stars, D-0320; away marked). */
+/** D-0491, ui-language.md section 4: a building's step as Pips ("●●○○"), never a tier number. */
+const STEPS = 4;
+const pips = (tier: number): string => '●'.repeat(tier) + '○'.repeat(Math.max(0, STEPS - tier));
+/** A single-Job building names no Job (the designer, 2026-11-09: "Work Yard: Laborer ... why is the laborer even necessary here?"). */
+const singleJob = (b: BuildingState): boolean => (JOBS[b.name]?.length ?? 0) === 1;
+
+/**
+ * One worker in a Job: "Ulla Dunmore 🏃4 · 2.1 WP · works at 3.8 with CON 9.7, INT 7.3" (the Job skill's glyph and level, no stars,
+ * D-0320; the work it adds a week, jobOutput; the attribute math as a tail when the level it works at differs, D-0325); away marked.
+ */
+function workerText(s: GameState, b: BuildingState, k: number, id: string, gone: Set<string>): string {
+  const def = JOBS[b.name]![k]!, m = unit(s, id), off = gone.has(id) ? ' (away)' : '';
+  if (!m || !def.skill) return `${m?.name ?? id}${off}`;
+  const lv = r1(trainedLevel(m, def.skill)), eff = r1(effLevel(m, def.skill));
+  const wp = def.kind === 'worker' && !off ? ` · ${r1(jobOutput(s, id, b.name, k))} WP` : ''; // an away worker adds nothing this week
+  return `${m.name} ${skillGlyph(def.skill)}${lv}${wp}${eff !== lv ? ` · works at ${eff} with ${levelWhy(m, def.skill)}` : ''}${off}`;
+}
+
+/** One building's Jobs: "9/9 [Ulla Dunmore 🏃4 · 2.1 WP; …]", a Job's name only where the building has more than one. */
 function jobsLine(s: GameState, b: BuildingState): string {
-  const gone = away(s);
+  const gone = away(s), one = singleJob(b);
   return b.jobs.map((j, k) => {
-    const def = JOBS[b.name]![k]!;
-    const who = j.workers.map(w => { const m = unit(s, w); return `${m?.name ?? w}${def.skill && m ? ` ${effLevelText(m, def.skill)}` : ''}${gone.has(w) ? ' (away)' : ''}`; });
-    return `${def.name} ${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${j.slots === 0 ? ` [${def.note}]` : ''}${who.length ? ` [${who.join(', ')}]` : ''}`;
+    const def = JOBS[b.name]![k]!, who = j.workers.map(w => workerText(s, b, k, w, gone));
+    return `${one ? '' : `${def.name} `}${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${j.slots === 0 ? ` [${def.note}]` : ''}${who.length ? ` [${who.join('; ')}]` : ''}`;
   }).join(' · ');
 }
+
+/**
+ * A building's key number this week (buildingKey, ui-language.md section 6): goods made in their units ("🪵 +12.1 · 💧 +5.7"),
+ * its Prestige ("◆ 126.3 ▲0.8"), a need building's work and whether it serves, a service's work. Housing and a Job-less building: none.
+ */
+function keyText(k: BuildingKey): string {
+  if (k.kind === 'goods') {
+    const made = k.goods.filter(g => g.units > 0.05);
+    return made.length ? made.map(g => `${g.icon} +${r1(g.units)}`).join(' · ') : `${k.icon} +0`;
+  }
+  if (k.kind === 'prestige') { const d = k.value - k.last; return `${k.icon} ${r1(k.value)}${d > 0.05 ? ` ▲${r1(d)}` : d < -0.05 ? ` ▼${r1(-d)}` : ''}`; } // its Prestige after this week, with the change
+  if (k.kind === 'need') return `${k.icon} ${r1(k.wp)} ${k.serves ? 'served' : 'NOT SERVED'}`;
+  if (k.kind === 'service' && (k.slots || k.wp)) return `${k.icon} ${r1(k.wp)}`;
+  return '';
+}
+/** The key number, or, when every assigned worker is away (squad, loan, lesson), that it makes nothing this week (buildingKey's idle and away). */
+const keyOf = (s: GameState, b: BuildingState): string => {
+  const k = buildingKey(s, b.name);
+  if (!k.idle) return keyText(k);
+  return b.jobs.some(j => j.workers.length) ? `makes nothing this week${k.away.length ? ` (${k.away.length} away)` : ''}` : '';
+};
 
 const BASE: Render = s => {
   const out = byPos(s).map((b, i) => {
     const jobs = jobsLine(s, b), extra = b.rooms.length ? ` · ${b.rooms.filter(r => r.occupant).length}/${b.rooms.length} ${b.name === 'Dormitory' ? 'rooms' : 'cells'}` : '';
-    return `b${i + 1} ${b.name} T${b.tier}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${jobs ? ' · ' + jobs : ''}${extra}${b.jobs.some(j => j.slots > 0) && !b.jobs.some(j => j.workers.length) ? ' · IDLE (no worker: makes nothing)' : ''}`;
+    const idle = b.jobs.some(j => j.slots > 0) && !b.jobs.some(j => j.workers.length), key = idle ? '' : keyOf(s, b);
+    return `b${i + 1} ${b.name} ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${jobs ? ' · ' + jobs : ''}${extra}${idle ? ' · IDLE (no worker: makes nothing)' : ''}${key ? ` · ${key}` : ''}`;
   });
   const idle = idleUnits(s);
   if (idle.length) out.push(`No Job: ${idle.map(id => unitName(s, id)).join(', ')}`);
@@ -51,7 +91,7 @@ const BASE: Render = s => {
 };
 
 const JOBS_BOARD: Render = s => {
-  const out = byPos(s).filter(b => b.jobs.length).map(b => `${b.name} T${b.tier}: ${jobsLine(s, b)}`);
+  const out = byPos(s).filter(b => b.jobs.length).map(b => { const key = keyOf(s, b); return `${b.name} ${pips(b.tier)}: ${jobsLine(s, b)}${key ? ` · ${key}` : ''}`; });
   const idle = idleUnits(s);
   out.push(idle.length ? `No Job: ${idle.map(id => unitName(s, id)).join(', ')}` : 'Everyone has a Job.');
   const short = Object.entries(s.base.flows).filter(([g]) => (s.stock[g] ?? 0) < 0.05 && (s.base.flows[g]?.used ?? 0) > 0).map(([g]) => g);
@@ -63,13 +103,15 @@ const JOBS_BOARD: Render = s => {
 const BUILDING: Render = s => {
   const b = s.base.buildings[s.screen.id ?? ''], def = BUILDINGS[s.screen.id ?? ''];
   if (!b || !def) return [`${s.screen.id}: not built`];
-  const act = activeNodes(s, b), tier = activeTier(act);
+  const act = activeNodes(s, b), tier = activeTier(act), k = buildingKey(s, b.name);
   const out = [
-    `${b.name} (${def.category}) · tier ${b.tier}${tier < b.tier ? ` (runs at T${tier})` : ''} · images [${[1, 2, 3, 4].map(t => (t === b.tier ? `*T${t}*` : `T${t}`)).join(' ')}] · efficiency ${pct(b.eff)} · output last week ${r1(s.base.output[b.name] ?? 0)}`,
+    `${b.name} (${def.category}) ${pips(b.tier)}${tier < b.tier ? ` (runs at ${pips(tier)})` : ''}${b.eff < 1 ? ` · efficiency ${pct(b.eff)}` : ''} · output ${r1(k.wp)} WP this week (${r1(s.base.output[b.name] ?? 0)} last week)`,
+    // buildingKey: the key number this week and last, the workers, the efficiency the week runs at (the GUI tile's tip)
+    ...(b.jobs.length || k.kind === 'housing' ? [`  ${k.tip.slice(1).join(' · ')}`] : []),
     // E-0039 playtest r2: the Prestige buildings' data text is empty; say what they do
     `  ${def.base.text || (def.category === 'Prestige' ? 'Its Job\'s work adds Prestige held each week.' : '')}${b.theme ? ` · theme "${b.theme.text}"` : ''}`,
   ];
-  if (b.jobs.length) out.push(`  Jobs: ${jobsLine(s, b)}`);
+  if (b.jobs.length) out.push(`  ${singleJob(b) ? 'Workers' : 'Jobs'}: ${jobsLine(s, b)}`);
   else out.push('  No Job: it runs on its effectiveness alone.');
   if (unlockedGoods(s, b).length && ['Gatherers', 'Workshops'].includes(def.category)) {
     // D-0324: a ticked good with a target is made only below it ("wood 23/100")
@@ -83,7 +125,7 @@ const BUILDING: Render = s => {
     const r = relicIn(s, slot), wants = slotWants(s, slot);
     out.push(`  Relic slot (takes ${askText(s, slot)}; wants ${wants.map(w => `${w.group} ${w.value}`).join(', ') || '-'}): ${r ? `${r.name} ${r.star}★ ${r.type}, score ${r1(slotScore(r, wants))}` : 'empty'}`);
     if (unfitText(s, slot)) out.push(`    ${unfitText(s, slot)}`);
-  } else if (!b.rooms.length) out.push(`  Relic slot: closed (research ${RELIC_NODE}; it will take ${askText(s, slot)})`);
+  } // a closed slot prints nothing (ui-language.md section 4: no empty rows); Research lists the slot's node
   if (b.rooms.length) out.push(`  ${b.name === 'Dormitory' ? 'Rooms' : 'Cells'}: ${b.rooms.length} (see ${b.name === 'Dormitory' ? 'dorm' : 'cells'})`);
   if (b.name === YARD) out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`); // D-0428
   if (b.name === PIT) { // D-0428: the Pit's captive lessons (cpt / cpx choices below)
@@ -103,7 +145,7 @@ const TRAINING_SCREEN: Render = s => {
   const b = s.base.buildings['Training Ground'];
   if (!b) return ['Training Ground: not built'];
   const trainers = trainersOf(s), per = placesPerTrainer(s), picked = s.screen.id ? s.roster.mercs.find(m => m.id === s.screen.id) : undefined;
-  const out = [`Training Ground T${b.tier}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''} · trainer slots ${b.jobs[0]?.workers.length ?? 0}/${b.jobs[0]?.slots ?? 0} · ${per} student place${per > 1 ? 's' : ''} per trainer · a trainer teaches a skill only up to the trainer's own BASE level; ${P.training.xpPerWp} XP a week per WP of the trainer's output (working the skill gives ${P.roster.skillXpWork})`];
+  const out = [`Training Ground ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''} · trainer slots ${b.jobs[0]?.workers.length ?? 0}/${b.jobs[0]?.slots ?? 0} · ${per} student place${per > 1 ? 's' : ''} per trainer · a trainer teaches a skill only up to the trainer's own BASE level; ${P.training.xpPerWp} XP a week per WP of the trainer's output (working the skill gives ${P.roster.skillXpWork})`];
   if (picked) {
     const have = Object.keys(picked.skills).map(k => `${k} ${baseLevel(picked, k as never)}`).join(', ');
     out.push(`Pick a lesson for ${picked.name} (holds ${have}); each option below is a trainer, a skill they know better than ${picked.name}, and a target from the next level up to the trainer's level (the trainer's level first; the target can be changed later with the Set target choices).`);
@@ -130,7 +172,7 @@ const housing = (name: 'Dormitory' | 'Captive Quarters'): Render => s => {
   const h = s.base.buildings[name];
   if (!h) return [`${name}: not built`];
   const kind = name === 'Dormitory' ? 'room' : 'cell', cap = (name === 'Dormitory' ? P.base.dormRooms : P.base.cells)[activeTier(activeNodes(s, h))]!;
-  const out = [`${name} T${h.tier}: ${h.rooms.length} ${kind}s (up to ${cap} at this tier) · ${h.rooms.filter(r => r.occupant).length} occupied`];
+  const out = [`${name} ${pips(h.tier)}: ${h.rooms.length} ${kind}s (up to ${cap} at this tier) · ${h.rooms.filter(r => r.occupant).length} occupied`];
   h.rooms.forEach((r, i) => {
     const slot = { kind, index: i } as const, rel = relicIn(s, slot);
     const relic = slotOpen(s, slot) ? `relic slot takes ${askText(s, slot)}: ${rel ? `${rel.name} ${rel.star}★ ${rel.type} (score ${r1(slotScore(rel, slotWants(s, slot)))})` : 'empty'}` : `no relic slot yet (takes ${askText(s, slot)})`;
@@ -175,9 +217,9 @@ const NEEDS_SCREEN: Render = s => {
   const warn = shortWarning(s);
   if (warn) out.push(warn);
   const units = tab ? ((DREADS as readonly string[]).includes(tab) ? s.roster.thralls : s.roster.mercs) : [...s.roster.mercs, ...s.roster.thralls];
-  out.push(tab ? `${tab} tab (access per unit; [#] the last good of a basic need: always on, D-0450):` : 'Scores last week (next level needs):');
+  out.push(tab ? `${tab} tab (access per unit; [#] the last good of a basic need: always on, D-0450):` : 'Scores last week (Morale / what the next level needs):');
   for (const m of units) {
-    const next = P.morale.forLevel[m.level + 1];
+    const gate = gateText(s, m); // the designer, 2026-11-09: the Morale the next level needs and this week's projection
     // E-0039 playtest: the parts that are not needs, so the scores add up to the Morale (traits; room relic and the Food penalty)
     const needSum = Object.values(m.needs).reduce((a, b) => a + b, 0);
     const traits = m.thrall ? 0 : m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0), rest = m.morale - needSum - traits;
@@ -185,7 +227,7 @@ const NEEDS_SCREEN: Render = s => {
     const scores = [...Object.entries(m.needs).map(([k, v]) => `${k} ${r1(v)}`), ...(traits ? [`traits ${sign(traits)}`] : []), ...(Math.abs(rest) >= 0.05 ? [`relic/Food penalty ${sign(rest)}`] : [])].join(', ') || 'none';
     // D-0450: [#] marks a good that cannot be switched off (the merc's last good of a basic need)
     const acc = tab ? [...new Set(rationItems(s, tab).flatMap(i => i.goods))].map(g => `${!hasAccess(s, m.id, g) ? '[ ]' : accessLock(s, m.id, g) ? '[#]' : '[x]'} ${g}`).join(' ') || '(no goods)' : '';
-    out.push(`  ${m.name} Lv${m.level}: ${m.thrall ? 'Terror' : 'Morale'} ${r1(m.morale)} (supports Lv${m.moraleLevel}${next != null ? `; Lv${m.level + 1} needs ${next}` : ''}) · ${tab ? acc : scores}`);
+    out.push(`  ${m.name} Lv${m.level}: ${gate} · supports Lv${m.moraleLevel} · ${tab ? acc : scores}`);
   }
   return out;
 };
