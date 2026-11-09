@@ -234,7 +234,7 @@ const NEEDS_SCREEN: Render = s => {
 const STOCK: Render = s => {
   const e = previewWeek(s), { goods: lines, groups } = stockView(s, e); // D-0451: the GUI resource panel's detailed list, the same read
   const signed = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r1(Math.abs(n))}`;
-  const line = (g: (typeof lines)[number]): string => `    ${g.good} (T${g.tier}): ${r1(g.stock)} · made ${r1(g.made)} · used ${r1(g.used)} · net ${signed(g.net)} · after ${r1(g.after)}${g.weeks != null ? ` · ~${g.weeks} wk` : ''}${g.low ? (g.stock <= 1e-9 ? ' · OUT' : ' · LOW') : ''} · from ${g.madeAt}`;
+  const line = (g: (typeof lines)[number]): string => `    ${g.good} (T${g.tier}): ${r1(g.stock)} · made ${r1(g.made)} · used ${r1(g.used)} · net ${signed(g.net)} · after ${r1(g.after)}${g.weeks != null ? ` · ~${g.weeks} wk` : ''}${g.low ? (g.stock <= 1e-9 ? ' · OUT' : ' · LOW') : ''} · from ${g.madeAt}${g.usedAt ? ` · used by ${g.usedAt}` : ''}`;
   // the GUI left bar's Goods groups (stockView's), each with its total and change, its goods under it
   const grouped = new Set(groups.flatMap(g => g.goods.map(x => x.good))), loose = lines.filter(g => !grouped.has(g.good));
   const out = [

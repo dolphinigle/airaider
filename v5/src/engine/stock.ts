@@ -1,5 +1,5 @@
 // D-0348: display-only sums of stock units, shared by both top bars.
-import { BASIC_NEEDS, GOODS, LEDGER } from './data';
+import { BASIC_NEEDS, BUILDINGS, GOODS, LEDGER, NEED_BUILDING } from './data';
 import type { GameState } from './types';
 
 /** The Food group (D-0348): the top bar's Food sum, D-0426's winter halt (calendar.ts) and the hunger ladder's food goods. */
@@ -19,6 +19,17 @@ const ORDER = ['Food', ...LEDGER.buildings.filter(b => ['Gatherers', 'Workshops'
 /** Where a good is made, from the ledger: its production buildings and the buildings with its yield upgrade, else quest drops and the Market (both UIs' Stock lists). */
 export const madeAt = (g: string): string =>
   LEDGER.buildings.filter(b => (['Gatherers', 'Workshops'].includes(b.category) && b.base.goods.includes(g)) || b.upgrades.some(u => u.kind === 'yield' && u.good === g)).map(b => b.name).join(', ') || 'drops, Market';
+/** The built buildings that draw on a good, from the ledger (their recipes, toggles, Prestige items and need items), after the
+ *  basic need whose ration it is; '' when nothing uses it (both UIs' Stock lists, beside madeAt). */
+export function usedAt(s: Pick<GameState, 'base'>, g: string): string {
+  const uses = (b: string): boolean =>
+    Object.values(GOODS).some(x => x.sources.some(src => src.building === b && src.recipes.some(r => r.includes(g))))
+    || !!BUILDINGS[b]?.upgrades.some(u => u.kind === 'toggle' && u.consumes.includes(g))
+    || !!LEDGER.prestige[b]?.some(i => i.goods.includes(g))
+    || Object.entries(NEED_BUILDING).some(([n, nb]) => nb === b && (LEDGER.needs[n] ?? LEDGER.dreads[n] ?? []).some(i => i.goods.includes(g)));
+  const rations = Object.entries(RATION_GOOD).filter(([, x]) => x === g).map(([n]) => `${n} ration`);
+  return [...rations, ...Object.keys(s.base.buildings).filter(uses)].join(', ');
+}
 /** The display group a good sums into (the top bar's groups). */
 export const stockGroupOf = (good: string): string => groupOf(good);
 export interface StockGroup { name: string; total: number; goods: { name: string; amount: number }[] }

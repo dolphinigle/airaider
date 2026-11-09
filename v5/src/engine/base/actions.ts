@@ -236,6 +236,10 @@ function withRelicAt(s: GameState, relic: string, slot: RelicSlotRef | null): Ga
   return { ...s, roster: { ...s.roster, relics } };
 }
 
+/** D-0292: next week's projected Prestige held and the dims if a relic leaves its slot (the unrel choice's preview; a placed
+ *  relic's sale at the Market pulls it out the same way, so both UIs show it before the sale). */
+export const unplacePreview = (s: GameState, relic: string): { held: number; dims: { label: string; eff: number }[] } => projectDims(withRelicAt(s, relic, null), 0);
+
 /** Every relic slot that is open now: buildings (the global node), rooms and cells (their housing node). */
 export function openSlots(s: GameState): RelicSlotRef[] {
   const out: RelicSlotRef[] = [];
@@ -461,7 +465,7 @@ function relicChoices(s: GameState, slots: RelicSlotRef[], which: (r: Relic) => 
         group: 'relic', cmd: { t: 'placeRelic', relic: r.id, slot }, preview: { ...p, ask: f.ask, score: f.score, gain: f.gain },
       });
     }
-    if (cur && takeOut) { const p = projectDims(withRelicAt(s, cur.id, null), 0); take.push({ id: `unrel${idNum(cur.id)}`, label: `Take ${cur.name} out of ${slotName(s, slot)}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'unplaceRelic', relic: cur.id }, preview: p }); }
+    if (cur && takeOut) { const p = unplacePreview(s, cur.id); take.push({ id: `unrel${idNum(cur.id)}`, label: `Take ${cur.name} out of ${slotName(s, slot)}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'unplaceRelic', relic: cur.id }, preview: p }); }
   }
   return [...place, ...take];
 }

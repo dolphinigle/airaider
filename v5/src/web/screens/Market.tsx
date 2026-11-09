@@ -9,7 +9,7 @@
 import { useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, Ticket, Ware } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { P, TYPE_GLYPH, awayIds, choices, isHalt, marketMult, merchantStall, slotName, ticketNo, unitStar } from '../../engine/index';
+import { P, TYPE_GLYPH, awayIds, choices, isHalt, marketMult, merchantStall, projectDims, slotName, ticketNo, unitStar, unplacePreview } from '../../engine/index';
 import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
 import { ChoiceBtn } from '../ui';
@@ -128,17 +128,21 @@ const BAG: { key: BagKey; icon: string; label: string }[] = [
 ];
 const bagOf = (c: Choice): BagKey => { const k = (c.cmd as { kind: string }).kind; return k === 'thrall' || k === 'captive' ? 'unit' : (k as BagKey); };
 
-/** The price button; a placed relic first asks in a small Popover (the sale pulls it out of its slot). */
-function SellBtn({ c, send, placed }: { c: Choice; send: Send; placed?: string }) {
+/** The price button; a placed relic first asks in a small Popover (the sale pulls it out of its slot), with the projected
+ *  Prestige held before and after and the dims it causes (the engine's unplacePreview, as the unrel choice). */
+function SellBtn({ s, c, send, placed }: { s: GameState; c: Choice; send: Send; placed?: string }) {
   const [open, setOpen] = useState(false);
   const at = useRef<HTMLSpanElement>(null);
   const price = `🪙${String(c.preview?.price ?? '')}`;
   if (!placed) return <ChoiceBtn c={c} send={send} kind="small">{price}</ChoiceBtn>;
+  const held = projectDims(s, 0).held, p = unplacePreview(s, (c.cmd as { id: string }).id);
   return (
     <span ref={at}>
       <button type="button" className="btn small" {...tip([c.label], { named: true })} onClick={() => setOpen(o => !o)}>{price}</button>
       <Popover anchor={at} open={open} onClose={() => setOpen(false)} title="Sell?" testid="sell-confirm">
-        <div className="mk-confirm"><span>📌 {placed}</span><ChoiceBtn c={c} send={c2 => { setOpen(false); send(c2); }} kind="small danger">Sell {price}</ChoiceBtn></div>
+        <div className="mk-confirm"><span>📌 {placed}</span>
+          <span data-testid="sell-effect">◆ {num(held)} → {num(p.held)}{p.dims.map(d => ` · 🔻 ${d.label} ${Math.round(d.eff * 100)}%`).join('')}</span>
+          <ChoiceBtn c={c} send={c2 => { setOpen(false); send(c2); }} kind="small danger">Sell {price}</ChoiceBtn></div>
       </Popover>
     </span>
   );
@@ -171,7 +175,7 @@ function BagItem({ s, c, send }: { s: GameState; c: Choice; send: Send }) {
   return (
     <div className="mk-item" data-testid="bag-item">
       <span className="mk-ibody" role="img" tabIndex={0} {...tip(lines)}>{pic}</span>
-      <SellBtn c={c} send={send} placed={placed} />
+      <SellBtn s={s} c={c} send={send} placed={placed} />
     </div>
   );
 }

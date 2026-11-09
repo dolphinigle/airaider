@@ -1,10 +1,10 @@
 // Stock (D-0308, D-0320; ui-language.md): an icon warehouse in three Tabs. Goods: a tile per good (a big icon, the stock, a ▲/▼
 // arrow, a weeks pip only when low, red under two weeks) grouped under the building that makes it (madeAt: its picture and name
-// once); made, used and after in the tip. Relics: inventory cards (the Type, Craftsmanship stars, quality
+// once); made, used, after and the buildings that use it (usedAt) in the tip. Relics: inventory cards (the Type, Craftsmanship stars, quality
 // icon chips, trait chips with their effect in the tip, a footer of where it sits); a loose relic glows and shows its best fitting
 // slots (slotFits) as thumbnails with fit, gain and the projected Prestige (the choice's preview), each the listed place or swap choice (D-0426 item 5). Materials: the same
 // cards (the level found at in the tip) and ⚒ Forge when that choice is listed. The left bar's Goods rows open it lit on a good
-// (`focusStock`, D-0484). Numbers are the engine's: stockView, previewWeek, slotFits, slotFit, equipText, projectDims.
+// (`focusStock`, D-0484). Numbers are the engine's: stockView (usedAt too), previewWeek, slotFits, slotFit, equipText, projectDims.
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Material, Relic, RelicSlotRef } from '../../engine/types';
@@ -39,6 +39,7 @@ function GoodTile({ g, lit }: { g: GoodLine; lit: boolean }) {
     cap(g.good),
     `stock ${num(g.stock)}`,
     (g.made || g.used) ? `made ${num(g.made)} · used ${num(g.used)} · after ${num(g.after)}` : null,
+    g.usedAt ? `used by ${g.usedAt}` : null,
     g.low ? (g.stock <= 1e-9 ? 'out' : `lasts ${weeks} wk at this week's use`) : null,
   ];
   return (
