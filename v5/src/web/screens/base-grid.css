@@ -92,7 +92,9 @@
   .bmap .bcell { width: auto; height: auto; aspect-ratio: 1; }
   .bc-plaque { min-height: 22px; padding: 1px var(--s1); }
   .bc-plaque b { font-size: var(--t-xs); }
+  .bc-plaque { overflow: visible; }
   .bc-menu .k-ibtn.sm { --bs: 22px; }
+  .bc-menu .k-ibtn.sm::after { content: ""; position: absolute; inset: -9px; } /* a 40px tap target round the 22px glyph (ui-language.md section 8) */
   .bdock { margin: 0 calc(-1 * var(--s3)); }
   .bdock .btn.big { padding: var(--s2) var(--s3); font-size: var(--t-md); order: 1; }
   .bdock .bd-warn { order: 2; flex-basis: 100%; justify-content: flex-start; }
