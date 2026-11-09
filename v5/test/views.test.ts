@@ -6,7 +6,7 @@ import {
 } from '../src/engine';
 import { buildCost, goodValue, shortOf } from '../src/engine/base';
 import { materialWp } from '../src/engine/base/rules';
-import { BUILDINGS } from '../src/engine/data';
+import { BUILDINGS, GOOD_GLYPH, GOOD_NAMES, LEDGER } from '../src/engine/data';
 import { allUnits } from '../src/engine/util';
 import { autoPick } from '../src/cli/policy';
 
@@ -31,9 +31,9 @@ function planned(): GameState {
 }
 const s0 = planned();
 
-/** What End week leaves for a building, in buildingKey's unit. */
-function outputAfter(after: GameState, name: string, kind: string): number {
-  if (kind === 'goods') return Object.values(after.base.made[name] ?? {}).reduce((a, x) => a + x, 0);
+/** What End week leaves for a building, in buildingKey's unit (a goods building: its top good's units). */
+function outputAfter(after: GameState, name: string, kind: string, top?: string): number {
+  if (kind === 'goods') return top ? after.base.made[name]?.[top] ?? 0 : 0;
   if (kind === 'prestige') return after.base.prestige.sources[name] ?? 0;
   if (kind === 'housing') return after.base.buildings[name]!.rooms.filter(r => r.occupant).length;
   return after.base.output[name] ?? 0;
@@ -56,7 +56,11 @@ describe('week/views: the projection agrees with End week', () => {
   it("every buildingKey value is the building's output after the week", () => {
     expect(keys.some(k => k.kind === 'goods')).toBe(true);
     for (const k of keys) {
-      expect(k.value, `${k.name} (${k.kind})`).toBeCloseTo(outputAfter(after, k.name, k.kind), 9);
+      expect(k.value, `${k.name} (${k.kind})`).toBeCloseTo(outputAfter(after, k.name, k.kind, k.goods[0]?.good), 9);
+      if (k.kind === 'goods') {
+        expect(k.icon, `${k.name} icon`).toBe(k.goods[0]!.icon);
+        expect(k.goods.every(g => g.units <= k.value + 1e-9), `${k.name}: the key number is the top good's`).toBe(true);
+      }
       expect(k.wp, `${k.name} work`).toBeCloseTo(after.base.output[k.name] ?? 0, 9);
       for (const g of k.goods) expect(g.units, `${k.name} ${g.good}`).toBeCloseTo(after.base.made[k.name]?.[g.good] ?? 0, 9);
       if (k.kind === 'need') expect(k.short == null).toBe(k.serves === true);
@@ -145,5 +149,35 @@ describe('week/views: costs, the level gate, the Pit', () => {
   });
   it("pitXp is the Pit's work times the XP a work point", () => {
     expect(pitXp(s0)).toBe(Math.round(pitOutput(s0) * P.captives.xpPerWp));
+  });
+});
+
+describe('week/views: a building making two goods', () => {
+  it("shows its top good's units under that good's icon, every good's in goods[]", () => {
+    const s = clone(s0);
+    s.base.buildings['Work Yard']!.ticks = ['wood', 'water'];
+    const k = buildingKey(s, 'Work Yard'), after = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;
+    const made = after.base.made['Work Yard'] ?? {};
+    expect(Object.values(made).filter(x => x > 0).length).toBe(2);
+    const top = Object.entries(made).sort((x, y) => y[1] - x[1])[0]!;
+    expect(k.goods[0]!.good).toBe(top[0]);
+    expect(k.icon).toBe(GOOD_GLYPH[top[0]]);
+    expect(k.value).toBeCloseTo(top[1], 9);
+    for (const g of k.goods) expect(g.units, g.good).toBeCloseTo(made[g.good] ?? 0, 9);
+  });
+});
+
+describe('data/icons: every good has its own picture', () => {
+  it('every ledger good has a glyph, and no two goods share one', () => {
+    expect(GOOD_NAMES.filter(g => !GOOD_GLYPH[g])).toEqual([]);
+    const seen = new Map<string, string>();
+    for (const g of GOOD_NAMES) {
+      expect(seen.get(GOOD_GLYPH[g]!), `${g} shares ${GOOD_GLYPH[g]}`).toBeUndefined();
+      seen.set(GOOD_GLYPH[g]!, g);
+    }
+  });
+  it('the build materials all differ (the Build cost chip)', () => {
+    const mats = Object.keys(LEDGER.buildMaterials);
+    expect(new Set(mats.map(m => GOOD_GLYPH[m])).size).toBe(mats.length);
   });
 });

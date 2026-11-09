@@ -92,7 +92,7 @@ export interface BuildingKey {
   name: string;
   kind: BuildingKind;         // 'none': not built
   icon: string;               // the key number's icon: the main good's, ◆, the need's, ⚒️ (work), 🛏️/⛓️ (rooms, cells)
-  value: number;              // this week's projection in its unit: goods units made (all goods), Prestige, work (need, service), rooms filled (housing)
+  value: number;              // this week's projection in its unit: the top good's units (goods[0]), Prestige, work (need, service), rooms filled (housing)
   last: number;               // last week in the same unit
   wp: number;                 // this week's projected work (the building's output)
   lastWp: number;             // last week's (buildingOutput)
@@ -125,8 +125,8 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
     const made = pb.made[name] ?? {}, before = s.base.made[name] ?? {}, unlocked = new Set(unlockedGoods(s, b));
     const names = [...new Set([...Object.keys(made), ...Object.keys(before), ...b.ticks.filter(g => unlocked.has(g))])];
     goods = names.map(g => ({ good: g, icon: goodGlyph(g), units: made[g] ?? 0, last: before[g] ?? 0 })).sort((x, y) => y.units - x.units || y.last - x.last);
-    value = goods.reduce((a, g) => a + g.units, 0);
-    last = goods.reduce((a, g) => a + g.last, 0);
+    value = goods[0]?.units ?? 0; // the top good's units under its own icon; every good's are in goods[] (the tile's chip row)
+    last = goods[0]?.last ?? 0;
     icon = goods[0]?.icon ?? goodGlyph(b.ticks[0] ?? '');
   } else if (kind === 'prestige') {
     icon = RESOURCE_GLYPH.prestige;

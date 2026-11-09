@@ -48,14 +48,18 @@ export const NO_LEANS_GLYPH = '🎲';
 
 /**
  * The goods', needs' and resources' glyphs (ui-language.md sections 3 and 6), for the engine's read helpers that hand the GUI an icon
- * with each number (week/views.ts). The goods' table is the GUI's look.ts one, moved here so both read one registry; an unlisted good
+ * with each number (week/views.ts) and the GUI's look.ts. Every ledger good has its own glyph (views.test checks it); an unknown name
  * shows the crate.
  */
 export const GOOD_GLYPH: Record<string, string> = {
-  vegetables: '🥕', grain: '🌾', flax: '🌱', fruit: '🍎', flowers: '🌸', milk: '🥛', wool: '🐑', honey: '🍯', meat: '🍖', hides: '🟫', herbs: '🌿', fish: '🐟',
-  wood: '🪵', water: '💧', sand: '⏳', 'iron ore': '🪨', gems: '💎', coal: '⚫', stone: '🪨', planks: '🪵', rope: '🪢', parchment: '📜', salt: '🧂', clay: '🟤',
-  pottery: '🏺', linen: '🧻', leather: '🟫', iron: '⛓️', steel: '🔩', jewelry: '💍', oil: '🫒', soap: '🧼', spirits: '🥃', potion: '🧪', medicines: '💊',
-  meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', bandages: '🩹', ink: '🖋️', games: '🎲', boots: '🥾', cloak: '🧥',
+  vegetables: '🥕', grain: '🌾', flax: '🌱', fruit: '🍎', flowers: '🌸', milk: '🥛', wool: '🐑', honey: '🍯', meat: '🍖', hides: '🟫', fertilizer: '🪱',
+  beasts: '🐗', herbs: '🌿', fish: '🐟', wood: '🪵', water: '💧', sand: '⏳', 'iron ore': '⛰️', gems: '💎', coal: '⚫', stone: '🪨', woodenware: '🥄',
+  planks: '🪜', rope: '🪢', 'practice weapons': '🗡️', games: '🎲', parchment: '📜', salt: '🧂', clay: '🟤', pottery: '🏺', linen: '🧻', leather: '👜',
+  'basic clothes': '👕', boots: '🥾', cloak: '🧥', 'belts and clasps': '🧷', 'fine clothes': '👗', 'fine boots': '👢', bandages: '🩹', iron: '🧲', steel: '🔩',
+  jewelry: '💍', 'iron tools': '🛠️', 'steel tools': '🪛', glassware: '🫙', cages: '🪤', oil: '🫒', soap: '🧼', dye: '🎨', salve: '🧴', spirits: '🥃',
+  potion: '🧪', medicines: '💊', liqueur: '🍸', ink: '🖋️', meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', juice: '🧃', tea: '🫖',
+  beer: '🍻', wine: '🍷', gruel: '🍚', 'frost essence': '❄️', 'holy essence': '🌟', 'dark essence': '🌑', 'fire essence': '🔥', 'lightning essence': '⚡',
+  'strong fertilizer': '🪴',
 };
 export const goodGlyph = (good: string): string => GOOD_GLYPH[good] ?? '📦';
 /** The six needs and the two dreads (the GUI's Needs screen table). */
