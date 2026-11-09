@@ -1,7 +1,7 @@
 // Text views of the quest module's screens: board, run, reward, market (quest agent's file).
 
 import type { Drop, GameState, Quest, QuestNode } from '../../engine/types';
-import { P, checkPreview, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, merchantStall, isHalt } from '../../engine/index';
+import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, merchantStall, isHalt } from '../../engine/index';
 import { mercLine, unitName, type Render } from './common';
 import { metLines } from './roster';
 
@@ -38,6 +38,12 @@ function nextCheck(s: GameState): string[] {
   return c ? [`Next check (node ${run.at + 1}): ${c.skill} by ${c.name} (${c.skill} ${c.level}) ${pct(c.chance)} ${nodeText(n).replace(/^.*\(/, '(')}`] : [];
 }
 
+/** The Reward screen's checks summary (the designer, NOW.md: "the reward for quest should have summary of failed/success checks too"). */
+function checksLine(s: GameState): string[] {
+  const cs = s.quest.run?.checks ?? [];
+  return cs.length ? [`Checks: ${cs.map(c => `${skillGlyph(c.skill)} ${c.skill} ${unitName(s, c.unit)} ${pct(c.chance)} ${c.pass ? 'passed' : 'failed'}`).join(' · ')}`] : [];
+}
+
 export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   board: s => {
     const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
@@ -68,6 +74,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const goods = Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`).join(', ');
     return [
       `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns`,
+      ...checksLine(s),
       ...run.banked.tickets.map(t => `  Unknown: ${ticketShown(t)}`),
       ...rareDrops(run.banked.tickets).map(x => `  *** ${x.headline.toUpperCase()} *** ${ticketShown(x.ticket)} (Lv ${x.ticket.level})`), // D-0426 item 4: the rare find's moment
       ...run.squad.map(id => `  ${unitName(s, id)}${run.deaths.includes(id) ? ' DIED' : ''}${run.injuries[id]?.length ? ` · injured: ${run.injuries[id]!.join(', ')}` : ''}${run.skillUse[id]?.length ? ` · used ${[...new Set(run.skillUse[id])].join(', ')}` : ''}`),
