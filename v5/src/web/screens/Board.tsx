@@ -67,7 +67,7 @@ function Pick({ s, m, at, size, cs, send }: { s: GameState; m: Merc; at: number;
       <button type="button" className="pickmain" disabled={!action} onClick={() => action && send(action)} aria-pressed={on} title={action?.label ?? 'The squad is full'}>
         <span className="pickhead">
           <Face m={m} big />
-          <span className="pickidentity"><b>{m.name}</b><span><Stars n={unitStar(m)} /> <span className="note">Lv {m.level}</span></span></span>
+          <span className="pickidentity"><b>{m.name}</b><span><Stars n={unitStar(m)} /> <span className="note">Lv {m.level}</span></span><WhoIcons m={m} /></span>
           {on && <span className="order">{at === 0 ? 'front' : `#${at + 1}`}{size > 1 && at === 0 ? ' · takes the hits' : ''}</span>}
         </span>
         <span className="pickstats">
