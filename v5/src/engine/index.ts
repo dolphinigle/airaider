@@ -60,8 +60,8 @@ export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, oddsText,
 export { goodsView, hungerPreview, idleUnits, mainScreen, medicineNote, needNotes, prestigeBreakdown, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan, WeekPreview } from './week';
 // ui-language.md sections 5, 6 and 9 (week/views.ts): the gauges' and costs' reads (the projection with Morale, the level gate, a building's key number, the Prestige track, a cost's chips, the Pit's XP)
-export { buildingKey, costView, levelGate, levelSummary, moraleParts, pitXp, prestigeBar, previewMorale } from './week/views';
-export type { BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, MoraleParts, PrestigeBar, PrestigeRung } from './week/views';
+export { buildingKey, costView, levelGate, levelSummary, moraleParts, needScore, pitXp, prestigeBar, previewMorale } from './week/views';
+export type { BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, MoraleParts, NeedScore, PrestigeBar, PrestigeRung } from './week/views';
 export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, relicMatches, relicPrice, supplyUnit } from './contracts';
 export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventChip, EventDef } from './events';

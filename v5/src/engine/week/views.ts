@@ -12,7 +12,7 @@ import { goodValue, isPrestigeBuilding } from '../base/tree';
 import { canLevelUp, pitOutput, xpBar, type XpBar } from '../roster';
 import { loanedOut } from '../contracts/read';
 import { needFree } from '../events/read';
-import { NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph } from '../data';
+import { DREADS, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph } from '../data';
 import { allUnits, round1 } from '../util';
 import { projectHome, type HomeProjection } from './index';
 
@@ -86,6 +86,17 @@ export function moraleParts(s: GameState, m: Merc): MoraleParts {
   const traits = u.thrall ? [] : u.traits.flatMap(t => (P.morale.traitMorale[t.name] ? [{ name: t.name, v: P.morale.traitMorale[t.name]! }] : []));
   const relic = roomRelicMorale(p.projected, u), food = !u.thrall && !((u.needs.Food ?? 0) > 0) ? P.morale.foodPenalty : 0;
   return { needs: { ...u.needs }, traits, relic, food, own: traits.reduce((a, t) => a + t.v, 0) + relic + food, total: p.morale[m.id] ?? u.morale };
+}
+
+export interface NeedScore {
+  now: number;       // the mean score as last set at End week, over the mercs (a dread: the thralls)
+  projected: number; // the same mean after this week as planned (moraleParts' scores; a unit that leaves this week keeps its own)
+}
+/** A need's (dread's) mean score now and after this week as planned: the Needs screen's dial (ui-language.md section 10.3). */
+export function needScore(s: GameState, need: string): NeedScore {
+  const units = (DREADS as readonly string[]).includes(need) ? s.roster.thralls : s.roster.mercs;
+  const mean = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
+  return { now: mean(units.map(m => m.needs[need] ?? 0)), projected: mean(units.map(m => moraleParts(s, m).needs[need] ?? 0)) };
 }
 
 export interface LevelSummary {

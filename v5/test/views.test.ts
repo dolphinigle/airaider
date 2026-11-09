@@ -2,11 +2,11 @@
 // without changing the state or drawing from s.rng.
 import { describe, expect, it } from 'vitest';
 import {
-  P, buildingKey, canLevelUp, choices, clone, costView, levelGate, levelSummary, moraleParts, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
+  P, buildingKey, canLevelUp, choices, clone, costView, levelGate, levelSummary, moraleParts, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
 } from '../src/engine';
 import { buildCost, goodValue, shortOf } from '../src/engine/base';
 import { materialWp } from '../src/engine/base/rules';
-import { BUILDINGS, GOOD_GLYPH, GOOD_NAMES, LEDGER } from '../src/engine/data';
+import { BUILDINGS, DREADS, GOOD_GLYPH, GOOD_NAMES, LEDGER } from '../src/engine/data';
 import { allUnits } from '../src/engine/util';
 import { autoPick } from '../src/cli/policy';
 
@@ -59,6 +59,19 @@ describe('week/views: the projection agrees with End week', () => {
       expect(p.total, m.name).toBeCloseTo(m.morale, 9);
       expect(needs + p.own, m.name).toBeCloseTo(m.morale, 1); // setMorale rounds to two decimals
       expect(p.food, m.name).toBe(m.thrall || (m.needs.Food ?? 0) > 0 ? 0 : P.morale.foodPenalty);
+    }
+  });
+  it("needScore is each need's mean score now and after the week", () => {
+    const mean = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
+    const needs = [...new Set(allUnits(after).flatMap(m => Object.keys(m.needs)))];
+    expect(needs.length).toBeGreaterThan(0);
+    for (const need of needs) {
+      const dread = (DREADS as readonly string[]).includes(need);
+      const was = dread ? s.roster.thralls : s.roster.mercs, ids = new Set(was.map(m => m.id));
+      const now = (dread ? after.roster.thralls : after.roster.mercs).filter(m => ids.has(m.id));
+      const v = needScore(s, need);
+      expect(v.now, need).toBeCloseTo(mean(was.map(m => m.needs[need] ?? 0)), 9);
+      if (now.length === was.length) expect(v.projected, need).toBeCloseTo(mean(now.map(m => m.needs[need] ?? 0)), 9);
     }
   });
   it("every buildingKey value is the building's output after the week", () => {
