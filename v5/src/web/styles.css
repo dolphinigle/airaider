@@ -47,12 +47,10 @@ button { font: inherit; color: inherit; }
 /* D-0451, D-0452 (E-0123 variant A): the resource panel, a column left of the screen, sticky under the top bar; never over the screen */
 .stagewrap.withres { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: start; }
 .stagecol { min-width: 0; }
-.respanel { position: sticky; top: var(--res-top, 64px); width: 250px; max-height: calc(100vh - var(--res-top, 64px) - 12px); overflow: auto; background: var(--panel); border: 1px solid var(--edge); border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,.08); font-size: .86rem; color: var(--ink); }
-.respanel.open { width: min(620px, 46vw); }
+.respanel { position: sticky; top: var(--res-top, 64px); width: 250px; box-sizing: border-box; overflow-x: hidden; max-height: calc(100vh - var(--res-top, 64px) - 12px); overflow-y: auto; background: var(--panel); border: 1px solid var(--edge); border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,.08); font-size: .86rem; color: var(--ink); }
 .rp-head { display: flex; width: 100%; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 10px; border: 0; border-bottom: 1px solid var(--line); background: var(--brass-soft); color: var(--ink); font: 700 .8rem var(--body); letter-spacing: .04em; cursor: pointer; text-align: left; }
 .rp-head:hover { background: #ead9ad; }
-.rp-body { cursor: pointer; padding: 3px 0; }
-.respanel.open .rp-body { cursor: default; padding: 0; }
+.rp-body { padding: 3px 0; }
 .rp-rows.groups { border-top: 1px solid var(--line); margin-top: 3px; padding-top: 3px; }
 .rp-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; align-items: baseline; padding: 2px 10px; }
 .rp-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -61,13 +59,35 @@ button { font: inherit; color: inherit; }
 .rp-d.up { color: var(--ok); }
 .rp-d.low { color: #fff; background: var(--blood); border-radius: 4px; padding: 0 4px; font-weight: 700; }
 .rp-row.low .rp-name { color: var(--blood); font-weight: 700; }
+/* the left bar's Goods (designer feedback "goods i meant"): stockView's groups, each a header with an arrow that opens its goods */
+.respanel button.rp-row { width: 100%; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.respanel button.rp-row:hover, .respanel button.rp-row:focus-visible { background: var(--brass-soft); }
+.respanel button.rp-row:focus-visible { outline: 2px solid var(--brass); outline-offset: -2px; }
+.rp-all { font: 600 .74rem var(--body); letter-spacing: 0; color: var(--muted); white-space: nowrap; }
+.rp-goods { border-top: 1px solid var(--line); margin-top: 3px; padding-top: 2px; }
+.rp-sub { font: 700 .7rem var(--body); letter-spacing: .09em; text-transform: uppercase; color: var(--muted); padding: 2px 10px 1px; }
+.rp-ghead { font-weight: 600; }
+.rp-arrow { display: inline-block; width: 1.1em; color: var(--brass); font-size: .8em; }
+.rp-list { padding-bottom: 2px; }
+.rp-good { padding-left: 26px; }
+.rp-note { padding: 0 10px 2px 26px; font-size: .76rem; color: var(--muted); }
+.rp-more { grid-column: 1 / -1; font: .74rem var(--body); color: var(--muted); white-space: normal; overflow-wrap: anywhere; line-height: 1.25; padding-bottom: 1px; }
+.tbl tr.focusrow td { background: var(--brass-soft); box-shadow: inset 0 2px 0 var(--brass), inset 0 -2px 0 var(--brass); }
 .tbl.compact { font-size: .8rem; } .tbl.compact th, .tbl.compact td { padding: 3px 6px; }
 @media (max-width: 700px) {
   .stagewrap.withres { grid-template-columns: minmax(0, 1fr); }
-  .respanel, .respanel.open { position: static; width: auto; max-height: none; }
-  .respanel:not(.open) .rp-rows { display: flex; flex-wrap: wrap; gap: 0 4px; }
-  .respanel:not(.open) .rp-row { grid-template-columns: auto auto auto; gap: 5px; padding: 1px 8px; }
-  .respanel:not(.open) .rp-d { min-width: 0; }
+  .respanel { position: static; width: auto; max-height: none; }
+  .respanel:not(.details) .rp-rows { display: flex; flex-wrap: wrap; gap: 0 4px; }
+  .respanel:not(.details) .rp-row { grid-template-columns: auto auto auto; gap: 5px; padding: 1px 8px; }
+  .respanel:not(.details) .rp-d { min-width: 0; }
+  /* the Goods: the group headers as chips in a row; an open group takes a full line with its goods as chips */
+  .respanel:not(.details) .rp-goods { display: flex; flex-wrap: wrap; gap: 0 4px; align-items: baseline; }
+  .respanel:not(.details) .rp-sub { flex-basis: 100%; }
+  .respanel:not(.details) .rp-group.open { flex-basis: 100%; }
+  .respanel:not(.details) .rp-list { display: flex; flex-wrap: wrap; gap: 0 4px; padding-left: 16px; }
+  .respanel:not(.details) button.rp-row { width: auto; }
+  .respanel:not(.details) .rp-good { padding-left: 8px; }
+  .respanel:not(.details) .rp-note { flex-basis: 100%; padding-left: 8px; }
 }
 .bar-end { margin-left: auto; display: flex; flex-wrap: wrap; max-width: 100%; gap: 10px; align-items: center; }
 .gamebar .btn { background: #4a3c2c; color: var(--bar-ink); border-color: #8d7650; box-shadow: 0 2px 0 #1a140e; }

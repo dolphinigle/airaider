@@ -184,15 +184,16 @@ export const signed = (n: number): string => (n > 1e-9 ? `+${r1(n)}` : n < -1e-9
 
 /**
  * D-0348, D-0451: every good with its stock and this week's forecast (made, used, net, after), how many weeks it lasts and where it
- * is made: the engine's stockView lines. The Stock screen and the resource panel's expanded list (the same read in the text UI's Stock).
+ * is made: the engine's stockView lines. The Stock screen (the same read in the text UI's Stock; the left bar shows them by group).
+ * `focus`: the good the left bar's Goods list opened the Stock on, lit and scrolled to.
  */
-export function GoodsTable({ goods, compact }: { goods: GoodLine[]; compact?: boolean }) {
+export function GoodsTable({ goods, compact, focus }: { goods: GoodLine[]; compact?: boolean; focus?: string | null }) {
   if (!goods.length) return <p className="note">No goods.</p>;
   return (
     <div className="scroll"><table className={`tbl${compact ? ' compact' : ''}`}>
       <thead><tr><th>Good</th><th className="num">Stock</th><th className="num">Made / wk</th><th className="num">Used / wk</th><th className="num">Net</th><th className="num">After</th><th>Made at</th></tr></thead>
       <tbody>{goods.map(g => (
-        <tr key={g.good} className={g.low ? 'warnrow' : ''}>
+        <tr key={g.good} data-good={g.good} className={`${g.low ? 'warnrow' : ''}${focus === g.good ? ' focusrow' : ''}`}>
           <td className="nw">{goodIcon(g.good)} {g.good} <span className="note small">T{g.tier || '?'}</span></td>
           <td className="num"><b>{r1(g.stock)}</b></td>
           <td className="num">{g.made ? r1(g.made) : '–'}</td>

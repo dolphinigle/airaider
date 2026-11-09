@@ -191,14 +191,18 @@ const NEEDS_SCREEN: Render = s => {
 };
 
 const STOCK: Render = s => {
-  const e = previewWeek(s), { goods: lines } = stockView(s, e); // D-0451: the GUI resource panel's detailed list, the same read
+  const e = previewWeek(s), { goods: lines, groups } = stockView(s, e); // D-0451: the GUI resource panel's detailed list, the same read
   const signed = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r1(Math.abs(n))}`;
+  const line = (g: (typeof lines)[number]): string => `    ${g.good} (T${g.tier}): ${r1(g.stock)} · made ${r1(g.made)} · used ${r1(g.used)} · net ${signed(g.net)} · after ${r1(g.after)}${g.weeks != null ? ` · ~${g.weeks} wk` : ''}${g.low ? (g.stock <= 1e-9 ? ' · OUT' : ' · LOW') : ''} · from ${g.madeAt}`;
+  // the GUI left bar's Goods groups (stockView's), each with its total and change, its goods under it
+  const grouped = new Set(groups.flatMap(g => g.goods.map(x => x.good))), loose = lines.filter(g => !grouped.has(g.good));
   const out = [
     'Expected this week (current Jobs and upkeep; quest rewards and casualties may change the result):',
     `  Prestige held ${e.prestige.before} → ${e.prestige.held} (${signed(e.prestige.change)}), ${e.prestige.inUse} in use`,
     `  Gold ${e.gold.before} → ${e.gold.after} (wages −${e.wages})`,
-    'Goods (stock · forecast made / wk · used / wk · net · after · weeks it lasts · where made):',
-    ...lines.map(g => `  ${g.good} (T${g.tier}): ${r1(g.stock)} · made ${r1(g.made)} · used ${r1(g.used)} · net ${signed(g.net)} · after ${r1(g.after)}${g.weeks != null ? ` · ~${g.weeks} wk` : ''}${g.low ? (g.stock <= 1e-9 ? ' · OUT' : ' · LOW') : ''} · from ${g.madeAt}`),
+    'Goods by group (stock · forecast made / wk · used / wk · net · after · weeks it lasts · where made):',
+    ...groups.filter(g => g.goods.length).flatMap(g => [`  ${g.name} ${r1(g.total)} (${signed(g.change)} this week${g.weeks != null ? `, ~${g.weeks} wk` : ''}${g.low ? ', LOW' : ''}):`, ...g.goods.map(line)]),
+    ...(loose.length ? ['  Other goods:', ...loose.map(line)] : []),
   ];
   if (!lines.length) out.push('  (no goods)');
   out.push(`Relics (${relicSlotsOpen(s) ? 'building slots open' : 'building slots closed'}):`);

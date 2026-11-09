@@ -2,13 +2,15 @@
 // the save menu (export, import, back to the title), the start screen (new game with a seed, continue, import) and the toasts.
 
 import { useCallback, useEffect, useRef, useState, type Dispatch, type SetStateAction } from 'react';
-import type { GameEvent, GameState } from '../engine/types';
-import { findView, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type FindView } from '../engine/index';
+import type { Choice, GameEvent, GameState } from '../engine/types';
+import { choices, findView, mainScreen, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type FindView, type GoodLine } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { SoundControl } from './sound';
-import { KIND_ICON, goodIcon, r1 } from './look';
-import { GoodsTable, MaterialCard, RelicCard, signed } from './screens/parts';
+import { KIND_ICON, byId, goodIcon, r1 } from './look';
+import { MaterialCard, RelicCard, signed } from './screens/parts';
+import { focusStock } from './screens/Stock';
+import type { ScreenProps } from './screens/props';
 import { LeanChips, TicketLine, UnitIcons } from './icons';
 import { Stars } from './ui';
 import { AiLog } from './ai-log';
@@ -131,45 +133,113 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: Game
 
 // ------------------------------------------------------------ D-0451, D-0452: the resource panel (E-0123 variant A)
 
-const PANEL = 'airaider.v5.respanel'; // a per-viewer convenience: the panel's open or closed state
-const label = (need: string, goods: string[]): string => (need === 'Food' ? 'Food' : goods.length === 1 ? goods[0]!.charAt(0).toUpperCase() + goods[0]!.slice(1) : need);
+const PANEL = 'airaider.v5.respanel'; // a per-viewer convenience: the details shown or hidden ('open' / 'closed')
+const GROUPS = 'airaider.v5.goodsgroups'; // the same: each Goods group the player opened or closed (absent: open only while short)
+const cap = (g: string): string => g.charAt(0).toUpperCase() + g.slice(1);
+const label = (need: string, goods: string[]): string => (need === 'Food' ? 'Food' : goods.length === 1 ? cap(goods[0]!) : need);
+const readGroups = (): Record<string, boolean> => {
+  try { const v: unknown = JSON.parse(localStorage.getItem(GROUPS) ?? '{}'); return v && typeof v === 'object' ? v as Record<string, boolean> : {}; } catch { return {}; }
+};
+const isStock = (c: Choice): boolean => c.cmd.t === 'open' && c.cmd.screen === 'stock';
 /**
- * The RimWorld-style resource list at the top left, always visible (E-0123): the five basic rations (rationView) and the stock groups
- * (stockView), each with its stock and, while planning, this week's expected change (previewWeek: made less used) and the weeks it
- * lasts, red when out or within P.food.lowWeeks. Pressing it opens the per-good list in place (the Stock screen's table) and closes it
- * again. A column beside the screen, never over it; under 700 px it sits above the screen. Replaces the top bar's goods line.
+ * Where a row of the panel goes: the Stock screen lit on that good, through the choices listed now (the base's `stock`; from a base
+ * sub-screen `back`, then the base's `stock`, as the Housing tile reaches Research). Null where the Stock is not a step away (the board,
+ * a run, the reward and the report): the rows are plain there.
  */
-export function ResourcePanel({ s }: { s: GameState }) {
+function stockOpener(s: GameState, cs?: Choice[], act?: ScreenProps['act'], send?: ScreenProps['send']): ((good: string) => void) | null {
+  if (!cs || !send || s.phase !== 'plan') return null;
+  if (s.screen.name === 'stock') return focusStock;
+  const direct = cs.find(isStock);
+  if (direct) return good => { focusStock(good); send(direct); };
+  const back = byId(cs, 'back');
+  if (!back || !act || mainScreen(s) !== 'base') return null;
+  return good => {
+    const r = act(back.cmd), go = r && choices(r.state).find(isStock);
+    if (go) { focusStock(good); send(go); }
+  };
+}
+/**
+ * The RimWorld-style resource list at the top left, always visible (E-0123): the five basic rations (rationView), then the Goods:
+ * stockView's groups (Food, each maker building, Essences, Other), each a header with its total and an arrow that opens its goods in
+ * place (every good held or in this week's forecast that is not a ration row's: count, this week's net and the weeks it lasts, red
+ * when the engine says `low`). A group opens by itself while it or one of its goods is short; a group the player opened or closed
+ * stays so (localStorage). A row opens the Stock screen on its good. While planning each row shows this week's expected change
+ * (previewWeek: made less used) and the weeks it lasts, red when out or within P.food.lowWeeks. The head shows or hides each row's
+ * details (made, used, after, where it is made) on a second line. One fixed width whatever is open (the designer: "it shouldnt change
+ * width"); a column beside the screen, never over it; under 700 px it sits above the screen.
+ * The text UI prints the same reads: the header's Rations and Goods lines, the Stock screen's goods by group.
+ */
+export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[]; act?: ScreenProps['act']; send?: ScreenProps['send'] }) {
   const [open, setOpen] = useState(() => { try { return localStorage.getItem(PANEL) === 'open'; } catch { return false; } });
   const toggle = (): void => setOpen(o => { try { localStorage.setItem(PANEL, o ? 'closed' : 'open'); } catch { /* storage off */ } return !o; });
+  const [picked, setPicked] = useState(readGroups);
   const plan = s.phase === 'plan', expected = plan ? previewWeek(s) : null; // outside planning: the stock alone
   const rations = rationView(s, expected), view = stockView(s, expected);
+  const toStock = stockOpener(s, cs, act, send);
   const change = (c: number, weeks: number | null, low: boolean, out: boolean) => !plan ? null
     : <span className={`rp-d${low ? ' low' : c > 1e-9 ? ' up' : ''}`}>{out && c <= 1e-9 ? 'OUT' : signed(c)}{weeks != null ? ` · ${weeks} wk` : ''}</span>;
+  // the Goods: every group's goods less the ration rows' goods (shown once, above); a good no shown group holds goes under Other
+  const inRations = new Set(rations.flatMap(r => r.goods)), grouped = new Set(view.groups.flatMap(g => g.goods.map(x => x.good)));
+  const loose = view.goods.filter(x => !grouped.has(x.good) && !inRations.has(x.good));
+  const groups = [...view.groups.map(g => ({ g, rows: g.goods.filter(x => !inRations.has(x.good)), rationGoods: g.goods.filter(x => inRations.has(x.good)).map(x => x.good) })),
+    ...(loose.length ? [{ g: null, rows: loose, rationGoods: [] as string[] }] : [])];
+  const setGroup = (name: string, on: boolean): void => setPicked(p => {
+    const n = { ...p, [name]: on };
+    try { localStorage.setItem(GROUPS, JSON.stringify(n)); } catch { /* storage off: the panel still works this session */ }
+    return n;
+  });
+  const lines = new Map(view.goods.map(x => [x.good, x]));
+  // the details (the head's toggle): a second line under a row, made, used and after this week and where it is made, in the same width
+  const detail = (xs: GoodLine[]) => open && xs.length > 0 && <span className="rp-more">
+    {plan ? `made ${r1(xs.reduce((a, x) => a + x.made, 0))} · used ${r1(xs.reduce((a, x) => a + x.used, 0))} · after ${r1(xs.reduce((a, x) => a + x.after, 0))} · ` : ''}{[...new Set(xs.map(x => x.madeAt))].join('; ')}
+  </span>;
+  const goodRow = (x: GoodLine) => {
+    const out = x.low && x.stock <= 1e-9, tip = `${cap(x.good)} (tier ${x.tier || '?'}): ${r1(x.stock)} in stock${plan ? ` · made ${r1(x.made)}, used ${r1(x.used)}, after ${r1(x.after)} this week` : ''} · from ${x.madeAt}${out ? ' · OUT' : x.low ? ' · running out' : ''}${toStock ? ' · press for the Stock' : ''}`;
+    const body = <><span className="rp-name">{goodIcon(x.good)} {cap(x.good)}</span><b className="rp-n">{r1(x.stock)}</b>{change(x.net, x.weeks, x.low, out)}{detail([x])}</>;
+    return toStock
+      ? <button key={x.good} type="button" className={`rp-row rp-good${x.low ? ' low' : ''}`} data-testid={`good-${x.good}`} title={tip} onClick={() => toStock(x.good)}>{body}</button>
+      : <div key={x.good} className={`rp-row rp-good${x.low ? ' low' : ''}`} data-testid={`good-${x.good}`} title={tip}>{body}</div>;
+  };
+  // one width always (the designer: "it shouldnt change width"): the details and an open group stay inside the column
   return (
-    <aside className={`respanel${open ? ' open' : ''}`} aria-label="Resources" data-testid="respanel">
-      <button type="button" className="rp-head" aria-expanded={open} onClick={toggle} title={open ? 'Press to close the list' : 'Press for every good: made, used, net, after, where it is made'}>
-        <span>{open ? 'Stock' : 'Rations'}{plan ? ' · this week' : ''}</span><span aria-hidden>{open ? '▾' : '▸'}</span>
+    <aside className={`respanel${open ? ' details' : ''}`} aria-label="Resources" data-testid="respanel">
+      <button type="button" className="rp-head" aria-expanded={open} onClick={toggle} title={open ? 'Press to hide each good\'s made, used, after and where it is made' : 'Press to show each good\'s made, used, after and where it is made'}>
+        <span>Rations{plan ? ' · this week' : ''}</span><span className="rp-all">{open ? 'details ▾' : 'details ▸'}</span>
       </button>
-      {open ? <div className="rp-body"><GoodsTable goods={view.goods} compact /></div> : (
-        <div className="rp-body" onClick={toggle}>
-          <div className="rp-rows">
-            {rations.map(r => (
-              <div key={r.need} className={`rp-row${r.low ? ' low' : ''}`} data-testid={`ration-${r.need}`} title={`${r.need}: ${r.goods.join(', ') || 'none'} · each merc draws a ration a week (D-0451)${r.need === 'Medicine' ? ` · heals the wounded: ${r.out ? 'no, every Medicine good is out' : 'yes'}` : ''}${r.note ? ` · ${r.note}` : ''}${r.low ? ' · running out' : ''}`}>
-                <span className="rp-name">{goodIcon(r.goods[0] ?? '')} {label(r.need, r.goods)}</span>
-                <b className="rp-n">{r1(r.stock)}</b>{change(r.change, r.weeks, r.low, r.out)}
-              </div>
-            ))}
-          </div>
-          <div className="rp-rows groups">
-            {view.groups.map(g => (
-              <div key={g.name} className={`rp-row${g.low ? ' low' : ''}`} title={g.goods.map(x => `${x.good}: ${r1(x.stock)}${plan ? ` (${signed(x.net)})` : ''}`).join('\n') || g.name}>
-                <span className="rp-name">{g.name}</span><b className="rp-n">{r1(g.total)}</b>{change(g.change, g.weeks, g.low, g.total <= 1e-9)}
-              </div>
-            ))}
-          </div>
+      <div className="rp-body">
+        <div className="rp-rows">
+          {rations.map(r => {
+            const tip = `${r.need}: ${r.goods.join(', ') || 'none'} · each merc draws a ration a week (D-0451)${r.need === 'Medicine' ? ` · heals the wounded: ${r.out ? 'no, every Medicine good is out' : 'yes'}` : ''}${r.note ? ` · ${r.note}` : ''}${r.low ? ' · running out' : ''}`;
+            const body = <><span className="rp-name">{goodIcon(r.goods[0] ?? '')} {label(r.need, r.goods)}</span><b className="rp-n">{r1(r.stock)}</b>{change(r.change, r.weeks, r.low, r.out)}
+              {detail(r.goods.flatMap(g => lines.get(g) ?? []))}</>;
+            const g = r.goods[0];
+            return toStock && g
+              ? <button key={r.need} type="button" className={`rp-row${r.low ? ' low' : ''}`} data-testid={`ration-${r.need}`} title={`${tip} · press for the Stock`} onClick={() => toStock(g)}>{body}</button>
+              : <div key={r.need} className={`rp-row${r.low ? ' low' : ''}`} data-testid={`ration-${r.need}`} title={tip}>{body}</div>;
+          })}
         </div>
-      )}
+        <div className="rp-goods" data-testid="goods">
+          <div className="rp-sub">Goods</div>
+          {groups.map(({ g, rows, rationGoods }) => {
+            const name = g?.name ?? 'Other goods', low = (g?.low ?? false) || rows.some(x => x.low);
+            const isOpen = picked[name] ?? low, can = rows.length + rationGoods.length > 0;
+            const head = <><span className="rp-name"><span className="rp-arrow" aria-hidden>{can ? (isOpen ? '▾' : '▸') : ''}</span>{name}</span>
+              {g ? <><b className="rp-n">{r1(g.total)}</b>{change(g.change, g.weeks, g.low, g.total <= 1e-9)}</> : null}</>;
+            return (
+              <div key={name} className={`rp-group${isOpen && can ? ' open' : ''}`} data-testid={`group-${name}`}>
+                {can
+                  ? <button type="button" className={`rp-row rp-ghead${g?.low ? ' low' : ''}`} aria-expanded={isOpen} onClick={() => setGroup(name, !isOpen)}
+                    title={`${name}: ${rows.length} good${rows.length === 1 ? '' : 's'}${rationGoods.length ? ` and ${rationGoods.join(', ')} (a ration, above)` : ''} · press to ${isOpen ? 'close' : 'open'}`}>{head}</button>
+                  : <div className="rp-row rp-ghead" title={`${name}: nothing in stock`}>{head}</div>}
+                {isOpen && can && <div className="rp-list">
+                  {rows.map(goodRow)}
+                  {rationGoods.length > 0 && <div className="rp-note">+ {rationGoods.map(cap).join(', ')} in Rations above</div>}
+                </div>}
+              </div>
+            );
+          })}
+        </div>
+      </div>
     </aside>
   );
 }

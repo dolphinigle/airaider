@@ -1,7 +1,8 @@
 // Stock (D-0308, D-0320; the mock's S.stock): every good with its stock, this week's forecast making and use, and where it is made; the
 // relics, where they sit, and where a loose one fits, with Place / Swap (D-0426 item 5); the Materials waiting for the forge (D-0427). Tabs are a view choice.
+// The left bar's Goods rows open it lit on a good (`focusStock`).
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { GameState } from '../../engine/types';
 import { previewWeek, relicSlotsOpen, stockView } from '../../engine/index';
 import { r1 } from '../look';
@@ -38,10 +39,32 @@ function Materials({ s }: { s: GameState }) {
 
 const TABS = ['Goods', 'Relics', 'Materials'] as const;
 
+// The left bar's Goods list opens the Stock on a good (view state only, never game state): the good waits here until the Stock
+// mounts, or goes straight to a Stock already open.
+let pendingFocus: string | null = null;
+const focusSubs = new Set<(good: string) => void>();
+export function focusStock(good: string): void {
+  if (focusSubs.size) focusSubs.forEach(f => f(good));
+  else pendingFocus = good;
+}
+
 export function Stock({ s, cs, send }: ScreenProps) {
   const expected = previewWeek(s);
-  // D-0426 item 5: a loose relic opens the Relics tab, so a new one is placed from here at once
-  const [tab, setTab] = useState<(typeof TABS)[number]>(() => (s.roster.relics.some(r => !r.slot) ? 'Relics' : 'Goods'));
+  // read here, cleared in the effect below (React's strict mode runs this initializer twice)
+  const [focus, setFocus] = useState<{ good: string; n: number } | null>(() => (pendingFocus ? { good: pendingFocus, n: 0 } : null));
+  // D-0426 item 5: a loose relic opens the Relics tab, so a new one is placed from here at once (unless a good was asked for)
+  const [tab, setTab] = useState<(typeof TABS)[number]>(() => (!focus && s.roster.relics.some(r => !r.slot) ? 'Relics' : 'Goods'));
+  useEffect(() => {
+    const on = (good: string): void => { setTab('Goods'); setFocus(f => ({ good, n: (f?.n ?? 0) + 1 })); };
+    pendingFocus = null;
+    focusSubs.add(on);
+    return () => { focusSubs.delete(on); };
+  }, []);
+  useEffect(() => { // after App's scroll to the top of a new screen
+    if (!focus) return;
+    const t = setTimeout(() => document.querySelector(`tr[data-good="${CSS.escape(focus.good)}"]`)?.scrollIntoView({ block: 'center', behavior: 'smooth' }), 80);
+    return () => clearTimeout(t);
+  }, [focus]);
   const n = { Goods: Object.values(s.stock).filter(x => x > 0.05).length, Relics: s.roster.relics.length, Materials: s.roster.materials.length };
   return (
     <section className="screen">
@@ -53,7 +76,7 @@ export function Stock({ s, cs, send }: ScreenProps) {
           <span className="chip">◆ Prestige held {expected.prestige.before} → <b>{expected.prestige.held}</b> ({expected.prestige.change > 0 ? '+' : ''}{r1(expected.prestige.change)}) · {expected.prestige.inUse} in use</span>
           <span className="chip">🪙 Gold {expected.gold.before} → <b>{expected.gold.after}</b> · wages −{expected.wages}</span>
         </div>
-        <GoodsTable goods={stockView(s, expected).goods} />
+        <GoodsTable goods={stockView(s, expected).goods} focus={focus?.good} />
       </> : tab === 'Relics' ? <Relics s={s} cs={cs} send={send} /> : <Materials s={s} />}
       <Rest cs={cs} send={send} handled={['placeRelic']} />
     </section>

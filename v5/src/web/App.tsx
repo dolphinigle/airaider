@@ -121,7 +121,7 @@ export function App() {
       <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined} />
       <main className="stagewrap withres">
         {/* D-0451, D-0452 (E-0123): the resource panel; during a run it reads the week as it stood at departure, like the top bar */}
-        <ResourcePanel s={showRun ? runBar.current ?? game : game} />
+        <ResourcePanel s={showRun ? runBar.current ?? game : game} {...(showRun ? {} : { cs, act, send })} />
         <div className="stagecol">
           {!showRun && <FindBanner s={game} finds={finds} onClose={i => setFinds(f => f.filter((_, k) => k !== i))} />}
           {showRun

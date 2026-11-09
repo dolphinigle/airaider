@@ -1,5 +1,5 @@
 // GUI check, the basic rations and the resource panel (D-0449 to D-0452, E-0123): a new game's panel (the five rations and the stock
-// groups, collapsed, pressed open into the per-good list, pressed closed), one week played from the board, then the saves
+// groups, collapsed, pressed for each row's details in the same width, pressed again), one week played from the board, then the saves
 // `npx tsx test/gui/rations-save.ts <dir>` writes: the opening at week 3, a thirst warning (the Drink row OUT, End week, the Week plan),
 // a no-medicine week (End week, the squad picker's and the Roster's unhealed marks, the Needs screen's Medicine tab with its locked
 // goods), then phone width.
@@ -60,16 +60,17 @@ await click('button:has-text("Skip this week")');
 await page.waitForSelector('.tile');
 await shot('base-panel');
 
-// 2. pressed open: the per-good list in place; pressed again: closed
+// 2. pressed: each row's details (made, used, after, where it is made) on a second line, the panel's width unchanged; pressed again: hidden
+const w1 = (await panel.boundingBox()).width;
 await click('[data-testid="respanel"] .rp-head');
-await page.waitForSelector('[data-testid="respanel"] table');
+await page.waitForSelector('[data-testid="respanel"] .rp-more');
 const open = await panel.innerText();
-check(/Made at/i.test(open) && /water/.test(open) && /Work Yard/.test(open), 'pressed, the panel opens the per-good list (made, used, net, after, where it is made)');
+check(/made/.test(open) && /used/.test(open) && /Work Yard/.test(open), 'pressed, the rows show their details (made, used, after, where it is made)');
 const box2 = await panel.boundingBox(), stage2 = await page.locator('.stagecol').boundingBox();
-check(!!box2 && !!stage2 && box2.x + box2.width <= stage2.x + 1, 'the open list pushes the screen right, never over it');
+check(!!box2 && Math.abs(box2.width - w1) < 1 && !!stage2 && box2.x + box2.width <= stage2.x + 1, `the details keep the panel's width (${Math.round(w1)} → ${Math.round(box2?.width ?? 0)} px), never over the screen`);
 await shot('base-panel-open');
 await click('[data-testid="respanel"] .rp-head');
-check((await page.locator('[data-testid="respanel"] table').count()) === 0, 'pressed again, the list closes');
+check((await page.locator('[data-testid="respanel"] .rp-more').count()) === 0, 'pressed again, the details hide');
 
 // 3. one week from the base (nobody away): the stock moves
 const before = await page.locator('[data-testid="ration-Drink"]').innerText();
@@ -127,9 +128,9 @@ const pb = await panel.boundingBox(), sb = await page.locator('.stagecol').bound
 check(!!pb && !!sb && pb.y + pb.height <= sb.y + 1 && pb.width <= 390, 'at phone width the panel sits above the screen');
 await shot('phone-panel');
 await click('[data-testid="respanel"] .rp-head');
-await page.waitForSelector('[data-testid="respanel"] table');
+await page.waitForSelector('[data-testid="respanel"] .rp-more');
 const docW = await page.evaluate(() => document.documentElement.scrollWidth);
-check(docW <= 391, `the open list scrolls inside the panel, no page-wide scroll (page ${docW}px)`);
+check(docW <= 391, `the details stay inside the panel, no page-wide scroll (page ${docW}px)`);
 await shot('phone-panel-open');
 
 await browser.close();
