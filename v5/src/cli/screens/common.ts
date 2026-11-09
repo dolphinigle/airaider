@@ -2,7 +2,7 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { P, canLevelUp, hungerStatus, maxHp, power, skillLevel, starText, unitStar, xpBar, xpToNext } from '../../engine/index';
+import { P, canLevelUp, hungerStatus, levelGate, maxHp, power, skillLevel, starText, unitStar, xpBar, xpToNext } from '../../engine/index';
 
 /** A renderer: the screen's lines (header and choices are added by screen.ts); `view` is a CLI render filter (`show research <view>`, D-0462 item 8), never engine state. */
 export type Render = (s: GameState, view?: string[]) => string[];
@@ -10,6 +10,16 @@ export type Render = (s: GameState, view?: string[]) => string[];
 export const r1 = (x: number): string => String(Math.round(x * 10) / 10);
 export const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
 export const unitName = (s: GameState, id: string): string => [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].find(m => m.id === id)?.name ?? id;
+
+
+/**
+ * The Morale (Terror) the next level needs, as the GUI's gauge with its tick: "Morale 25.4 / 30 for Lv 12 (→ 26 this week)" (the
+ * designer, 2026-11-09; levelGate; the projection while planning).
+ */
+export function gateText(s: GameState, m: Merc): string {
+  const g = levelGate(s, m);
+  return `${g.stat} ${r1(g.morale)}${g.need != null ? ` / ${g.need} for Lv ${g.level + 1}` : ' (top level)'}${s.phase === 'plan' ? ` (→ ${r1(g.projected)} this week)` : ''}`;
+}
 
 /** A grouped merc summary with all skills in two columns (D-0337, D-0338). */
 /** D-0390: the XP bar's state in a word: LEVEL UP (click ready), HELD (bar full, Morale/Terror short), STOPPED (earned above support). */

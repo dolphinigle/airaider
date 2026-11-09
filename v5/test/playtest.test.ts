@@ -33,9 +33,11 @@ describe('E-0039 playtest r2 fixes', () => {
     s.stock.water = 3;
     s.stock.wood = 10;
     const ok = costText(c, s);
-    expect(ok).toContain('(in stock)');
+    expect(ok).toContain('water 3 (seed, in stock)'); // D-0491: game words, the good first ("seed 3 water" read as weird)
+    expect(ok).toContain('wood 4'); // one material in its units, not "4 WP of wood"
     expect(ok).not.toContain('have');
     expect(costText(c)).toContain('any short at the Market price'); // without the state: the old line
+    expect(costText({ ...c, materials: ['iron', 'clay'] })).toContain('iron/clay worth 4'); // several: their work worth
   });
 
   it('a research choice names the build it opens', () => {

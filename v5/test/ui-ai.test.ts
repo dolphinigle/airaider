@@ -21,7 +21,9 @@ describe('ui-ai.md checklist 4: the top bar', () => {
     expect(b.terror).toEqual(s.roster.thralls.length ? expect.any(Number) : null);
     for (const name of ['base', 'jobs', 'roster', 'needs', 'stock'] as const) {
       const h = header({ ...s, screen: { name } });
-      for (const k of ['Week', 'Gold', 'Prestige', 'Morale', 'Terror', 'Level cap']) expect(h, `${name}: ${k}`).toContain(k);
+      for (const k of ['Week', 'Gold', 'Prestige', 'Morale', 'can level', 'Level cap']) expect(h, `${name}: ${k}`).toContain(k);
+      if (s.roster.thralls.length) expect(h).toContain('Terror'); // Terror only with thralls (ui-language.md section 6)
+      else expect(h).not.toContain('Terror');
     }
   });
 });
