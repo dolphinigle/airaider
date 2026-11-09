@@ -40,10 +40,10 @@ const load = async file => {
 const toBase = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); };
 
 await load('food-forecast.json');
-const bar = page.locator('header.gamebar');
-check(/Autumn · wk 7\/12/.test(await bar.innerText()), 'the top bar shows the season and week of the year (Autumn, week 7 of 12)');
-const fc = page.locator('[data-testid="forecast"]');
-check((await fc.count()) === 1 && /Winter in 3 weeks \(weeks 9 to 11\)/.test(await fc.innerText()), 'the top bar forecasts the winter (in 3 weeks, weeks 9 to 11)');
+const cal = page.locator('header.gamebar [data-testid="calendar"]'); // the calendar medallion: its tip names the season and the forecast
+const calTip = async () => (await cal.getAttribute('data-tip')) ?? '';
+check((await cal.count()) === 1 && /Autumn, week 7 of 12/.test(await calTip()), 'the top bar shows the season and week of the year (Autumn, week 7 of 12)');
+check(/Winter in 3 weeks \(weeks 9 to 11\)/.test(await calTip()) && (await cal.evaluate(e => e.classList.contains('near'))) && (await cal.locator('.tb-pip.w').count()) >= 1, 'the top bar forecasts the winter (in 3 weeks, weeks 9 to 11: the calendar flags it, its winter pips blue)');
 await page.locator('header.gamebar').screenshot({ path: join(OUT, `f${String(++n).padStart(2, '0')}-topbar-forecast.png`) });
 console.log(join(OUT, `f${String(n).padStart(2, '0')}-topbar-forecast.png`));
 const leave = page.locator('[data-testid="leaving"]');
@@ -75,8 +75,7 @@ await shot('base-phone');
 await page.setViewportSize({ width: 1366, height: 900 });
 
 await load('food-winter.json');
-const fc2 = page.locator('[data-testid="forecast"]');
-check((await fc2.count()) === 1 && /Winter now/i.test(await fc2.innerText()) && /no food is gathered/.test(await fc2.innerText()), 'the top bar names the winter while it lasts');
+check((await cal.count()) === 1 && /Winter: no food is gathered/.test(await calTip()) && (await cal.evaluate(e => e.classList.contains('now'))), 'the top bar names the winter while it lasts');
 await page.locator('header.gamebar').screenshot({ path: join(OUT, `f${String(++n).padStart(2, '0')}-topbar-winter.png`) });
 console.log(join(OUT, `f${String(n).padStart(2, '0')}-topbar-winter.png`));
 await click('.door:has-text("Market")');

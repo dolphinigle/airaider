@@ -5,7 +5,7 @@
 
 import { useEffect, useRef, useState, type Dispatch, type ReactNode, type SetStateAction } from 'react';
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { choices, findView, goodsView, levelGate, levelSummary, mainScreen, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
+import { NEED_GLYPH, choices, findView, goodsView, levelGate, levelSummary, mainScreen, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { SoundControl } from './sound';
@@ -102,7 +102,8 @@ function Calendar({ week, c }: { week: number; c: CalendarView }) {
  * next rung; before the Library, ◆ and the first rung's prize. It opens the Prestige screen (its listed choice). */
 function PrestigeBlock({ pb, onPrestige }: { pb: PrestigeBar; onPrestige?: () => void }) {
   const g = pb.next, d = pb.projected - pb.held;
-  const max = Math.max(g.at, pb.projected, pb.held, 1) * 1.15; // display scale: the rung's tick stands inside the bar
+  const short = pb.open && pb.free < 0; // held below in use: the newest entries run dimmed (D-0292, D-0308)
+  const max = Math.max(g.at, pb.projected, pb.held, pb.open ? pb.inUse : 0, 1) * 1.15; // display scale: the rung's tick stands inside the bar
   const lines = [
     'Prestige',
     pb.open ? `held ${num(pb.held)} · in use ${num(pb.inUse)} · free ${num(pb.free)}` : `held ${num(pb.held)} · the Library puts it to use`,
@@ -115,12 +116,12 @@ function PrestigeBlock({ pb, onPrestige }: { pb: PrestigeBar; onPrestige?: () =>
     <span className="tb-pnum">
       <span className="tb-ic" aria-hidden="true">◆</span>
       {pb.open
-        ? <><b className="tb-big"><CountUp n={Math.max(0, pb.free)} /></b><span className="tb-word">free</span></>
+        ? <><b className={`tb-big${short ? ' neg' : ''}`}><CountUp n={pb.free} /></b><span className="tb-word">{short ? 'short' : 'free'}</span></>
         : <span className="tb-first">🎁 {g.reward}</span>}
       {Math.abs(d) >= 0.05 && <span className={`k-d ${d > 0 ? 'up' : 'down'}`}>{signed(d)}</span>}
     </span>
     <Gauge size="sm" tone="prestige" onDark value={pb.held} max={max} ghost={pb.projected} target={{ at: g.at, icon: '🎁' }}
-      segments={pb.open ? [{ n: Math.min(pb.inUse, pb.held), hatch: true }, { n: Math.max(0, pb.free) }] : undefined} />
+      segments={pb.open ? [{ n: Math.min(pb.inUse, pb.held), hatch: true }, { n: Math.max(0, pb.free) }, { n: Math.max(0, -pb.free), hatch: true, tone: 'bad' }] : undefined} />
   </>;
   return onPrestige
     ? <button type="button" className="tb-block tb-pres" data-testid="prestige" onClick={onPrestige} {...tip(lines)}>{body}</button>
@@ -273,12 +274,12 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
   });
 
   const rationRows = rations.map(r => {
-    const g = r.goods[0], name = label(r.need, r.goods);
+    const g = r.goods[0], name = label(r.need, r.goods), one = r.goods.length === 1; // a ration of several goods shows its need's glyph
     const lines = [name, `${r1(r.stock)} in stock`, ...weekLine(plan, r.change, r.weeks), r.goods.length > 1 && r.goods.map(cap).join(', '),
       'each merc draws a ration a week', r.need === 'Medicine' && (r.out ? 'every Medicine good is out: the wounded stay wounded' : 'heals the wounded'), r.note, toStock && g && 'Press for the Stock'];
     return (
       <Row key={r.need} press={toStock && g ? () => toStock(g) : null} className={`rp-row rp-ration${r.low ? ' low' : ''}`} testid={`ration-${r.need}`} lines={lines}>
-        <span className="rp-ic" aria-hidden="true">{goodIcon(g ?? '')}</span><b className="rp-n">{r1(r.stock)}</b>
+        <span className="rp-ic" aria-hidden="true">{one ? goodIcon(g!) : NEED_GLYPH[r.need] ?? goodIcon('')}</span><b className="rp-n">{r1(r.stock)}</b>
         {plan && <Change c={r.change} />}<Weeks w={r.weeks} low={r.low} />{r.out && <span className="rp-out">OUT</span>}
       </Row>
     );
@@ -434,13 +435,13 @@ export function FindBanner({ s, finds, onClose }: { s: GameState; finds: Find[];
 /** Events that make no text toast: the fight's beats, the pull's reveal, the ones drawn as typed toasts below, and the week's
  * bookkeeping the rail and the screens already show. */
 const NO_TEXT = new Set<GameEvent['t']>(['hit', 'heal', 'token', 'down', 'fightEnd', 'screen', 'reveal', 'speech', 'week', 'find', 'produced', 'consumed',
-  'shortage', 'injury', 'levelUp', 'xp', 'morale', 'wage', 'sell', 'contract', 'questEnd', 'starUp']);
+  'shortage', 'injury', 'levelUp', 'xp', 'morale', 'wage', 'sell', 'contract', 'questEnd']);
 const EVENT_ICON: Partial<Record<GameEvent['t'], string>> = {
   built: '🏗️', upgraded: '⬆️', researched: '📚', disabled: '⏸️', enabled: '▶️', prestige: '◆', hire: '🤝', keep: '🤝', pass: '👋', dismiss: '👋',
-  death: '☠️', leave: '🚪', enthrall: '⛓️', forge: '⚒️', skillUp: '✦', info: 'ℹ️', error: '⚠️', event: '📜', board: '📋', depart: '🥾', node: '🧭',
+  death: '☠️', leave: '🚪', enthrall: '⛓️', forge: '⚒️', skillUp: '✦', starUp: '✦', info: 'ℹ️', error: '⚠️', event: '📜', board: '📋', depart: '🥾', node: '🧭',
   check: '🎲', drop: '🎁', market: '🛒',
 };
-const TONE: Partial<Record<GameEvent['t'], Tone>> = { error: 'bad', death: 'bad', leave: 'bad', hire: 'ok', built: 'ok', upgraded: 'ok', researched: 'ok' };
+const TONE: Partial<Record<GameEvent['t'], Tone>> = { error: 'bad', death: 'bad', leave: 'bad', hire: 'ok', built: 'ok', upgraded: 'ok', researched: 'ok', starUp: 'ok' };
 
 /**
  * One step's toasts (ui-language.md "Toast"), made from the typed fields: gold (the step's change of the state's gold, which also

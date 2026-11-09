@@ -48,7 +48,7 @@ const unitAt = loc => loc.getAttribute('data-u');
 const save = () => page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')));
 const jobOf = (s, u) => { for (const b of Object.values(s.base.buildings)) { const k = b.jobs.findIndex(j => j.workers.includes(u)); if (k >= 0) return `${b.name}#${k}`; } return null; };
 /** The newest two toasts (the shell keeps up to six for five seconds; the page's own nodes are left alone). */
-const toasts = async () => (await page.locator('.toast').allInnerTexts()).slice(-2).join(' | ');
+const toasts = async () => (await page.locator('[data-testid="toasts"] .k-toast').allInnerTexts()).slice(-2).join(' | ');
 const clearToasts = async () => {};
 
 // 1. wide: the bench and the slots
@@ -82,7 +82,7 @@ if (await no.count()) {
   await release(no);
   s = await save();
   check(JSON.stringify(s.base.buildings) === before, 'a drop on an unlit slot changes nothing (the face snaps back)');
-  check(/can't work as|no free slot|student/.test(await toasts()) && (await page.locator('.toast').last().evaluate(e => e.classList.contains('bad'))), 'the refusal shows the engine\'s reason as a toast');
+  check(/can't work as|no free slot|student/.test(await toasts()) && (await page.locator('[data-testid="toasts"] .k-toast').last().evaluate(e => e.classList.contains('t-bad'))), 'the refusal shows the engine\'s reason as a toast');
   await shot('refused', false);
 } else { await page.mouse.up(); check(false, 'an unlit slot to refuse on'); }
 await clearToasts();
