@@ -82,7 +82,7 @@ check((await cal.count()) === 1 && /Winter: no food is gathered/.test(await calT
 await page.locator('header.gamebar').screenshot({ path: join(OUT, `f${String(++n).padStart(2, '0')}-topbar-winter.png`) });
 console.log(join(OUT, `f${String(n).padStart(2, '0')}-topbar-winter.png`));
 await click('[data-door="market"]');
-await page.waitForSelector('text=Winter (D-0426)');
+await page.waitForSelector('[data-testid="market-winter"]');
 check(true, 'the Market says food costs more in winter');
 await shot('market-winter');
 

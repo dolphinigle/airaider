@@ -4,12 +4,12 @@
 // button (w<n>, wareOffer's price; greyed with the engine's reason in its tip); the wares that need the Trader on a second shelf
 // under one lock banner; ↻ the weekly restock. The bag: Tabs of what sells now (relics, thralls and captives, Materials, Unknowns),
 // each a tile with its price button (sell<n>); a placed relic shows 📌 and asks to confirm in a Popover. No Market built: a locked
-// shop sign, and the bag still sells. Goods never sell.
+// shop sign, and the bag still sells. Goods never sell. In winter a ❄ Chip in the head says food costs more (the CLI's winter line).
 
 import { useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, Ticket, Ware } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { TYPE_GLYPH, awayIds, choices, marketMult, merchantStall, slotName, ticketNo, unitStar } from '../../engine/index';
+import { P, TYPE_GLYPH, awayIds, choices, isHalt, marketMult, merchantStall, slotName, ticketNo, unitStar } from '../../engine/index';
 import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
 import { ChoiceBtn } from '../ui';
@@ -203,6 +203,7 @@ export function Market({ s, cs, send, act }: ScreenProps) {
       <div className="mk-head">
         <span className="mk-hl">
           {b && <TraderSlot s={s} cs={cs} send={send} />}
+          {isHalt(s) && <span data-testid="market-winter"><Chip icon="❄️" text={`🍞 ×${num(P.calendar.winterFoodMult)}`} tone="warn" tip={['Winter', `food costs ×${num(P.calendar.winterFoodMult)} this week`, 'no food is gathered']} /></span>}
           {merchantStall(s) && <Chip icon="🧳" text="Merchant" tip={['Travelling Merchant', 'every ware sells this week, no Trader needed']} />}
           {(b || s.quest.market.length > 0) && <Chip icon="↻" tip={['Restock', 'new wares when the week turns']} />}
         </span>

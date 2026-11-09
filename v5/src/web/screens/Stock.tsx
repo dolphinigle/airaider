@@ -1,15 +1,15 @@
 // Stock (D-0308, D-0320; ui-language.md): an icon warehouse in three Tabs. Goods: a tile per good (a big icon, the stock, a ▲/▼
 // arrow, a weeks pip only when low, red under two weeks) grouped under the building that makes it (madeAt: its picture and name
-// once); made, used, after and the buildings that use it in the tip. Relics: inventory cards (the Type, Craftsmanship stars, quality
+// once); made, used and after in the tip. Relics: inventory cards (the Type, Craftsmanship stars, quality
 // icon chips, trait chips with their effect in the tip, a footer of where it sits); a loose relic glows and shows its best fitting
-// slots (slotFits) as thumbnails with fit and gain Chips, each the listed place or swap choice (D-0426 item 5). Materials: the same
+// slots (slotFits) as thumbnails with fit, gain and the projected Prestige (the choice's preview), each the listed place or swap choice (D-0426 item 5). Materials: the same
 // cards (the level found at in the tip) and ⚒ Forge when that choice is listed. The left bar's Goods rows open it lit on a good
-// (`focusStock`, D-0484). Numbers are the engine's: stockView, previewWeek, slotFits, slotFit, equipText.
+// (`focusStock`, D-0484). Numbers are the engine's: stockView, previewWeek, slotFits, slotFit, equipText, projectDims.
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Material, Relic, RelicSlotRef } from '../../engine/types';
-import { BUILDINGS, GOODS, LEDGER, NEED_BUILDING } from '../../engine/data';
-import { RATION_GOOD, TYPE_GLYPH, equipText, previewWeek, slotFit, slotFits, slotName, slotWants, stockView, traitText, type GoodLine, type SlotFit } from '../../engine/index';
+import { BUILDINGS } from '../../engine/data';
+import { TYPE_GLYPH, equipText, previewWeek, projectDims, slotFit, slotFits, slotName, slotWants, stockView, traitText, type GoodLine, type SlotFit } from '../../engine/index';
 import { buildingImg, cap, goodIcon } from '../look';
 import { StarRow, starNum } from '../icons';
 import { Chip, CountUp, IconBtn, Popover, PortraitCard, ScreenHead, Tabs, num, tip, type TipLines } from '../kit';
@@ -22,17 +22,6 @@ type Tab = 'Goods' | 'Relics' | 'Materials';
 
 // ------------------------------------------------------------ Goods
 
-/** The built buildings that draw on a good (the ledger's recipes, toggles, Prestige items and need items), and the ration it is. */
-function usersOf(s: GameState, good: string): string[] {
-  const uses = (b: string): boolean =>
-    Object.values(GOODS).some(x => x.sources.some(src => src.building === b && src.recipes.some(r => r.includes(good))))
-    || !!BUILDINGS[b]?.upgrades.some(u => u.kind === 'toggle' && u.consumes.includes(good))
-    || !!LEDGER.prestige[b]?.some(i => i.goods.includes(good))
-    || Object.entries(NEED_BUILDING).some(([n, nb]) => nb === b && (LEDGER.needs[n] ?? LEDGER.dreads[n] ?? []).some(i => i.goods.includes(good)));
-  const rations = Object.entries(RATION_GOOD).filter(([, g]) => g === good).map(([n]) => `${n} ration`);
-  return [...rations, ...Object.keys(s.base.buildings).filter(uses)];
-}
-
 /** A building's small picture at its current step (step 1 while unbuilt); its initial while the file is missing. */
 function BuildingThumb({ s, name, size = 'sm' }: { s: GameState; name: string; size?: 'sm' | 'md' }) {
   const src = buildingImg(name, s.base.buildings[name]?.tier ?? 1), [bad, setBad] = useState('');
@@ -43,14 +32,13 @@ function BuildingThumb({ s, name, size = 'sm' }: { s: GameState; name: string; s
   );
 }
 
-function GoodTile({ s, g, lit }: { s: GameState; g: GoodLine; lit: boolean }) {
-  const weeks = g.weeks ?? 0, red = g.low && weeks < 2, users = usersOf(s, g.good);
+function GoodTile({ g, lit }: { g: GoodLine; lit: boolean }) {
+  const weeks = g.weeks ?? 0, red = g.low && weeks < 2;
   const arrow = g.net > 0.05 ? '▲' : g.net < -0.05 ? '▼' : '';
   const lines: TipLines = [
     cap(g.good),
     `stock ${num(g.stock)}`,
     (g.made || g.used) ? `made ${num(g.made)} · used ${num(g.used)} · after ${num(g.after)}` : null,
-    users.length ? `used by ${users.join(', ')}` : null,
     g.low ? (g.stock <= 1e-9 ? 'out' : `lasts ${weeks} wk at this week's use`) : null,
   ];
   return (
@@ -76,7 +64,7 @@ function Goods({ s, goods, focus }: { s: GameState; goods: GoodLine[]; focus: st
               {bs.length ? bs.map(b => <BuildingThumb key={b} s={s} name={b} />) : <span className="st-thumb sm st-thic" aria-hidden="true">🎁</span>}
               <span className="st-gname">{at === 'drops, Market' ? 'Drops, Market' : at}</span>
             </header>
-            <div className="st-tiles">{gs.map(g => <GoodTile key={g.good} s={s} g={g} lit={focus === g.good} />)}</div>
+            <div className="st-tiles">{gs.map(g => <GoodTile key={g.good} g={g} lit={focus === g.good} />)}</div>
           </section>
         );
       })}
@@ -111,14 +99,20 @@ function TraitChip({ t }: { t: Relic['traits'][number] }) {
   return <Chip size="sm" icon="✨" text={t} tip={[t, eff]} />;
 }
 
-/** One fitting slot of a loose relic: its picture, the fit and the gain over the relic there now; it sends the place or swap choice. */
-function FitThumb({ s, f, c, send, done }: { s: GameState; f: SlotFit; c: Choice; send: Send; done?: () => void }) {
-  const lines = [f.name, f.effect, f.cur ? `swaps out ${f.cur.name}` : 'empty slot', f.score != null ? `fit ${num(f.score)}${f.cur && f.gain != null ? `, ${f.gain >= 0 ? '+' : ''}${num(f.gain)} over now` : ''}` : null];
+/** One fitting slot of a loose relic: its picture, the fit, the gain over the relic there now and the Prestige held after placing
+ *  (the choice's preview, against `held`, the same projection without the move); the dims it causes in the tip. It sends the place or swap choice. */
+function FitThumb({ s, f, c, held, send, done }: { s: GameState; f: SlotFit; c: Choice; held: number; send: Send; done?: () => void }) {
+  const pv = c.preview as { held?: number; dims?: { label: string; eff: number }[] } | undefined;
+  const after = pv?.held, dp = after != null ? after - held : 0;
+  const lines = [f.name, f.effect, f.cur ? `swaps out ${f.cur.name}` : 'empty slot', f.score != null ? `fit ${num(f.score)}${f.cur && f.gain != null ? `, ${f.gain >= 0 ? '+' : ''}${num(f.gain)} over now` : ''}` : null,
+    after != null && dp !== 0 ? `◆ Prestige ${num(held)} → ${num(after)}` : null,
+    ...(pv?.dims ?? []).map(d => `next week dims: ${d.label} ${Math.round(d.eff * 100)}%`)];
   return (
     <button type="button" className="st-fit" data-testid="fit-slot" {...tip(lines)} onClick={() => { done?.(); send(c); }}>
       <SlotThumb s={s} slot={f.slot} />
       {f.score != null && <Chip size="sm" icon="🎯" n={f.score} />}
       {f.cur && f.gain != null && f.gain !== 0 && <Chip size="sm" delta={f.gain} />}
+      {dp !== 0 && <Chip size="sm" icon="◆" tone="prestige" delta={dp} />}
       {f.cur && <span className="st-swap" aria-hidden="true">⇄</span>}
     </button>
   );
@@ -133,14 +127,15 @@ function Fits({ s, r, cs, send }: { s: GameState; r: Relic; cs: Choice[]; send: 
     const c = cs.find(x => x.cmd.t === 'placeRelic' && x.cmd.relic === r.id && sameSlot(x.cmd.slot, f.slot));
     return c ? [{ f, c }] : [];
   });
+  const held = projectDims(s, 0).held;
   if (!fits.length) return <span className="st-nofit" {...tip(['No open slot takes it', `a ${r.type} slot opens with Research`])}>🚫</span>;
   const more = fits.slice(FIT_SHOWN);
   return (
     <div className="st-fits">
-      {fits.slice(0, FIT_SHOWN).map(({ f, c }) => <FitThumb key={c.id} s={s} f={f} c={c} send={send} />)}
+      {fits.slice(0, FIT_SHOWN).map(({ f, c }) => <FitThumb key={c.id} s={s} f={f} c={c} held={held} send={send} />)}
       {more.length > 0 && <span ref={at}><IconBtn icon={`+${more.length}`} size="sm" tip={['More slots', `${more.length} more fit`]} onClick={() => setOpen(o => !o)} />
         <Popover anchor={at} open={open} onClose={() => setOpen(false)} title="Place" testid="fit-more">
-          <div className="st-fits">{more.map(({ f, c }) => <FitThumb key={c.id} s={s} f={f} c={c} send={send} done={() => setOpen(false)} />)}</div>
+          <div className="st-fits">{more.map(({ f, c }) => <FitThumb key={c.id} s={s} f={f} c={c} held={held} send={send} done={() => setOpen(false)} />)}</div>
         </Popover></span>}
     </div>
   );

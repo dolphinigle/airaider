@@ -109,6 +109,12 @@
 .mk-confirm { display: grid; gap: var(--s2); justify-items: start; font: 400 var(--t-sm) var(--body); }
 .mk-screen .k-panel .k-ptitle { min-width: 0; max-width: 100%; }
 
+@media (prefers-reduced-motion: reduce) {
+  .st-card.loose { animation: none; }
+  .st-fit, .st-good { transition: none; }
+  .st-fit:hover { transform: none; }
+}
+
 @media (max-width: 700px) {
   .st-cards { grid-template-columns: minmax(0, 1fr); }
   .st-groups { gap: var(--s2); }
