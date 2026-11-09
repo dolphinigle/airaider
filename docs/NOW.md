@@ -77,6 +77,22 @@ CLI read of seed 105 (20 weeks): the header's "Next ◆N (k to go): reward" and 
 
 **B5 targeted fixes, loop 1 (2026-11-09): E-0148 to E-0154, decisions D-0479 to D-0482, code at 986bf8aa.** Habits (policy.ts): D-0479 ration stall buys read this week's making, the soonest-out need first, and keep the other leave maker's gold (held-out seed 101's thirst came from a Food bundle bought over the water yield); D-0481 the starting crew is never dismissed; D-0482 leave rationing counts the recipes' draw and reads the Week plan's fed shares before End week (whole-roster short weeks after week 50: 25 to 0). Numbers (params.ts): D-0480 start wood 22 and herbs 4.5 (the opening's Medicine shortage was the wood wall plus a 5-week herb clock: no-medicine weeks 1-12 over seeds 1-40 73 to 19). Rejected: no ration push for free rations (E-0151, no effect), no Captive Quarters while rooms are full (E-0152, normal 13 rungs slower by week 40), ladder rung 0 at 29 (E-0154). Confirm E-0153 (seeds 1-8 and fresh 201-208 x 120): currency line 45-59% normal, 45-54% requests; 0 Food/Drink leaves, 0 opening leaves; Medicine 5/2 and 13/7 no-medicine/unhealed weeks; starters alive 14/24 and 16/24 (all lost to injury deaths); first rung wk 2-4 7/8 and 6/8; rungs 354 and 340; idle gold 4-5%. Still failing: BT-011 on fresh seeds (ignore earlier on rungs 6-10, ratio 0.94, ahead or level at week 120 on 2 of 8, ignore idle gold 13%, ignore currency line 61% on 2 seeds) and deaths 3.8 per 100 weeks for the requests profile (normal 3.0 and 2.4). The bench is 54% slower (412 s per 100 weeks: the preview reads). Next: the independent re-bench round 2 on held-out seeds 101-108 at 986bf8aa.
 
+**B4 independent re-bench round 2 (2026-11-10): E-0155, held-out seeds 101-108 at 9c124ec7, no changes. Verdict FAIL.** B5's survival fixes hold:
+- 0 Food/Drink leaves, 0 opening leaves and 0 short merc-weeks in every run;
+- Medicine rare (unhealed at most 3 weeks a seed);
+- starters alive 20 of 24 (was 11), 8 of 9 at week 240;
+- deaths 1.0-1.8 per 100 weeks;
+- quest pay by star 1.8x and 2.3x;
+- BT-010 holds; no crash, NaN or STUCK.
+
+Fails:
+- the currency line: normal 3 of 8 seeds (63-67%), quest spec 2 of 4, ignore 1 of 8, 3 x 240 1 of 3 (77%); shallow Tier 4 gold walls;
+- BT-009: the quest spec earns 14% less quest gold than spread on 101-104 (635 against 740 a week; it takes easy quests 70% of weeks 91-120);
+- BT-011: the ignoring player is earlier on rungs 6-15 and ahead at week 120 on seed 107; its idle gold is 13%;
+- the first rung lands in weeks 2-4 on only 5 of 8 seeds. On seeds 101 and 105 the auto-player sends the only Scribe on a quest despite the "Prestige held −28 next week" warning, which is a habit.
+
+By hand (seed 105): the opening's goals are clear (BT-005). The water yield still takes the Drink stock. After an off-policy opening, the auto-player went 16 weeks without researching a second Prestige building while 1.9k gold sat idle.
+
 **Remaining, in order:**
 1. **Balance (D-0426 item 6), the main work:** quest rewards that feel exciting (near visible gold sinks, reward size and variance: BT-005, BT-006, BT-008, BT-003 spread, BT-009 two avenues), a survivable but felt first winter, no hoarding (BT-010), pens and forge semi-optional (BT-011: the ignoring player reaches every rung, later), the balance.md pass lines. Each run an experiment, re-benched on other seeds.
 2. **Then the designer playtests the night branch** (its GUI on a separate port, never 5175), and the branch is merged on the designer's word.
