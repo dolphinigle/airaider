@@ -143,6 +143,17 @@ function Alerts({ s }: { s: GameState }) {
   );
 }
 
+
+/** A report line that changes the roster or pays out (a merc leaves or dies, a Prestige prize, a contract's result, no medicine): its icon; null for the routine lines. */
+function newsIcon(l: string): string | null {
+  if (/ LEFT: /.test(l)) return '🚪';
+  if (/\b(dies|died)\b/.test(l)) return '☠';
+  if (/^Prestige \d+ reached: /.test(l)) return '🎁';
+  if (/^Contracts: /.test(l)) return '📜';
+  if (/^No medicine: /.test(l)) return '🩹';
+  return null;
+}
+
 export function Report({ s, cs, send }: ScreenProps) {
   const r = s.report, next = byId(cs, 'next');
   const [moraleOpen, setMoraleOpen] = useState(false);
@@ -181,9 +192,12 @@ export function Report({ s, cs, send }: ScreenProps) {
   const byBuilding = new Map<string, WorkLine[]>();
   for (const w of r.work) byBuilding.set(w.building, [...(byBuilding.get(w.building) ?? []), w]);
 
-  // the lines the tiles and chips do not already show (deaths, leaves, prizes, contracts, lessons …), behind one 📜 line
+  // the lines the tiles and chips do not already show (deaths, leaves, prizes, contracts, lessons …)
   const shown = new Set([...s.roster.mercs.map(m => `${m.name} can level up.`), ...s.roster.mercs.flatMap(m => hungerStatus(m).map(x => `${m.name}: ${x.text}.`))]);
-  const notes = r.lines.filter((l, i) => !(i === 0 && /^Gold -?\d+ → -?\d+\.$/.test(l)) && !shown.has(l));
+  const lines = r.lines.filter((l, i) => !(i === 0 && /^Gold -?\d+ → -?\d+\.$/.test(l)) && !shown.has(l));
+  // the lines that change the roster or pay out stay open, each with its icon; the routine ones (lessons, Pit, fed again) go behind 📜
+  const news = lines.map(l => ({ l, icon: newsIcon(l) })).filter((x): x is { l: string; icon: string } => x.icon != null);
+  const notes = lines.filter(l => newsIcon(l) == null);
   const name = (id: string): string => unitById(s, id)?.name ?? id;
 
   return (
@@ -219,6 +233,7 @@ export function Report({ s, cs, send }: ScreenProps) {
       )}
       <Spotlight s={s} work={r.work} />
       {byBuilding.size > 0 && <div className="wr-work" data-testid="work-tiles">{[...byBuilding].map(([b, lines]) => <WorkTile key={b} s={s} name={b} lines={lines} />)}</div>}
+      {news.length > 0 && <div className="wr-news" data-testid="report-news">{news.map((x, i) => <div key={i} className="wr-new"><span aria-hidden="true">{x.icon}</span> {x.l.replace(/ \(D-\d+\)/g, '')}</div>)}</div>}
       {notes.length > 0 && <details className="rw-log"><summary {...tip(['This week\'s notes', `${notes.length} lines`])}>📜 {notes.length}</summary><div className="log">{notes.map((l, i) => <div key={i}>{l}</div>)}</div></details>}
       <Drawer open={moraleOpen} onClose={() => setMoraleOpen(false)} title="Morale" icon="🙂" testid="morale-list"><MoraleList s={s} /></Drawer>
       <Rest cs={cs} send={send} handled={['continue']} />

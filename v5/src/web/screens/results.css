@@ -57,6 +57,9 @@
 /* ---------------------------------------------------------------- Base report */
 .wr { display: grid; gap: var(--s3); }
 .wr-events { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.wr-news { display: grid; gap: var(--s1); }
+.wr-new { font: 600 var(--t-sm) var(--body); color: var(--ink); }
+.wr-new > span { font-family: "Game Emoji", var(--body); }
 .wr-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--s3); }
 .wr-tile { display: grid; align-content: start; gap: var(--s2); padding: var(--s3); background: var(--card); border: 1px solid var(--edge);
   border-top: 4px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh1); min-width: 0; }

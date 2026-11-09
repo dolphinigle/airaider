@@ -101,7 +101,7 @@ function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
     ...(inj.length ? [{ kind: 'hurt' as const, n: inj.length, tip: ['Injured', ...inj] }] : []),
     ...(m && !dead && canLevelUp(m) ? [{ kind: 'level' as const, tip: ['Can level up'] }] : []),
   ];
-  const used = [...new Set(run.skillUse[id] ?? [])];
+  const used = [...new Set((run.skillUse[id] ?? []).map(u => u.replace(/^fight:/, '')))]; // a weak ability trains its base skill (D-0331)
   return (
     <figure className={`rw-card${dead ? ' dead' : ''}`} data-testid="victor">
       <span className="rw-badges">
