@@ -54,7 +54,7 @@ await click('button:has-text("Continue")');
 await page.waitForSelector('.tile');
 await shot('base');
 
-await door('Job board', '.jcard'); await shot('jobs'); await back();
+await door('Job board', '[data-testid="job-tile"]'); await shot('jobs'); await back();
 for (const b of ['Work Yard', 'Mess Hall', 'War Room', 'Dormitory']) {
   const tile = page.locator(`.tile:has(b:text-is("${b}"))`).first();
   if (!(await tile.count())) continue;
@@ -102,7 +102,7 @@ await click('button:has-text("Continue ▸")'); await page.waitForSelector('[dat
 await click('button:has-text("Next week ▸")'); await page.waitForSelector('[data-testid="poster"]');
 await click('[data-testid="skip"]'); await page.waitForSelector('.tile');
 await page.setViewportSize({ width: 390, height: 844 });
-await door('Job board', '.jcard'); await shot('phone-jobs'); await back();
+await door('Job board', '[data-testid="job-tile"]'); await shot('phone-jobs'); await back();
 await door('Roster', '[data-testid="roster-cards"]'); await click('[data-testid="roster-card"] .k-pc.press'); await page.waitForSelector('.mcard'); await shot('phone-merc');
 await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
 await door('Research', '.research'); await shot('phone-research'); await back();

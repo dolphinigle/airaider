@@ -53,13 +53,14 @@ await click('[data-testid="squad-fill"]');
 await shot('board-squad');
 await click('[data-testid="squad-send"]');
 await page.waitForSelector('.tile');
-// staff two Jobs through the Job board's "+ Assign" menus
+// staff two Jobs through the Job board's '+' slots (each opens the picker of the listed assign choices)
 await click('[data-door="jobs"]');
-await page.waitForSelector('.jcard');
+await page.waitForSelector('[data-testid="job-tile"]');
 for (let i = 0; i < 2; i++) {
-  const sel = page.locator('.jcard select.csel').first();
-  if (!(await sel.count())) break;
-  await sel.selectOption({ index: 1 });
+  const plus = page.locator('[data-testid="job-plus"]').first();
+  if (!(await plus.count())) break;
+  await plus.click();
+  await page.locator('[data-testid="assign-pick"]').first().click();
   await page.waitForTimeout(150);
 }
 await click('.shead button:has-text("←")'); // ← Back (its destination in the tip)
@@ -91,7 +92,7 @@ await shot('board-week2');
 await click('[data-testid="skip"]');
 await page.waitForSelector('.tile');
 await click('[data-door="jobs"]');
-await page.waitForSelector('.jcard');
+await page.waitForSelector('[data-testid="job-tile"]');
 await shot('jobs');
 await click('.shead button:has-text("←")'); // ← Back (its destination in the tip)
 await page.setViewportSize({ width: 390, height: 844 });
