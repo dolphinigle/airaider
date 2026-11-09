@@ -41,6 +41,8 @@
 
 .bc-badges { position: absolute; top: var(--s1); left: var(--s1); display: inline-flex; gap: 2px; pointer-events: auto; }
 .bc-badges.right { left: auto; right: var(--s1); }
+.bc-up { min-height: 20px; padding: 0 6px; border-radius: 10px; border: 1px solid var(--edge); background: var(--gold-l); color: var(--dark); font-weight: 700; font-size: var(--t-xs); line-height: 1; cursor: pointer; box-shadow: var(--sh1); }
+.bc-up:hover, .bc-up:focus-visible { filter: brightness(1.1); }
 .bc-out { position: absolute; top: var(--s1); right: var(--s1); display: inline-flex; max-width: calc(100% - var(--s2)); }
 .bc-out .k-chip { box-shadow: var(--sh1); }
 .bc-foot { position: absolute; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s1); pointer-events: none; }

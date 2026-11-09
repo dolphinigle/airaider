@@ -1,389 +1,438 @@
-// Research (D-0453, D-0462; evidence E-0122; rules D-0455, payback D-0461): one screen, no tabs, no zoom, no canvas. A sticky
-// toolbar (the Prestige meter, gold, next week's projection, Open all / Close all / Hide bought); the outline (the relic-slot node,
-// the six groups in a collapsible research tree, each built building's panel with its boost strip, its tree by tier and what it
-// unlocks; the Prestige in use row); and the Gold sinks dock (beside the outline at 1200 px and wider, above it below that).
-// Every buy is a listed engine choice with the text UI's id (ru bo rs bd rsrelic dis en rsb). The view state is the browser's
-// (researchView.ts), never the game's. The engine's read helpers (researchOutline, treeView, sinkList) give every row and number.
+// Research (docs/design/research-screen.md; D-0491, D-0492, D-0453): one screen, no tabs. A top bar (gold, the Prestige gauge that
+// opens the upkeep drawer, the next prize, Map), the "I want more" chips (Morale shows the six needs), the Ready now strip, the rail
+// of buildings by lane, the centre (one building's tree: Build, each named step with its extras, the gold row; or the research
+// map), and the side panel (the picked node, its before and after from the engine, what it needs, its costs, Buy). Every number and
+// word comes from the engine's view models (week/research.ts); every buy is a listed engine choice with the text UI's id.
 
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKey } from 'react';
 import type { Choice, GameState } from '../../engine/types';
-import type { BoostView, NodeView, OutlineGroup, OutlineRow, TierView } from '../../engine/index';
-import type { Cost } from '../../engine/base/tree';
 import {
-  P, RELIC_NODE, costText, foldText, libraryOpen, prestigeInUse, projectDims, relicNodeCost, relicNodeReady, researchOutline, shortOf, sinkList, sinkPayback, treeView,
+  GOALS, LANE_BUILDINGS, buildingTree, gaugeScale, namesOf, defaultBuilding, libraryOpen, needsBar, prestigeBar, previewBuy, readyCount, readyList, relicNode, researchMap, treeNodes, upkeep, upkeepState,
+  type BuyPreview, type Goal, type MapCard, type RNode, type RTree,
 } from '../../engine/index';
-import { byId, findChoice, goodIcon, pct, r1 } from '../look';
+import { buildingImg, byId } from '../look';
 import { ChoiceBtn } from '../ui';
-import { ScreenHead } from './common';
+import { Badge, Chip, Cost, Delta, Drawer, Gauge, IconBtn, Panel, Pips, ScreenHead, num, tip, useNarrow } from '../kit';
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
-import { clearFocus, peekFocus, setView, toggleBuilding, toggleGroup, useResearchView, type ResearchView } from '../researchView';
+import { getView, setView, useResearchView } from '../researchView';
+import './research.css';
 
 type Send = ScreenProps['send'];
-const WIDE_PANE = 880, NODE_W = 212, COL_GAP = 14; // D-0462 item 3: web layout values, not game tunables
+const MARK: Record<RNode['state'], string> = { owned: '✓', ready: '▲', short: '', locked: '🔒', off: '⏸' };
+const STATE_WORD: Record<RNode['state'], string> = { owned: 'Owned', ready: 'Can buy now', short: 'Short', locked: 'Locked', off: 'Switched off' };
+const pickId = (n: RNode): string => `${n.building}/${n.key}`;
+const GOAL_ICON = Object.fromEntries(GOALS.map(g => [g.goal, g.icon])) as Record<Goal, string>;
+/** With an "I want more" chip on (research-screen.md "States"): matches keep full colour and show the goal icon, the rest fade. */
+const goalAttr = (goal: Goal | null, goals: Goal[]): { 'data-goal-match'?: '1' | '0' } => (goal ? { 'data-goal-match': goals.includes(goal) ? '1' : '0' } : {});
+const GoalMark = ({ goal, goals }: { goal: Goal | null; goals: Goal[] }) => (goal && goals.includes(goal) ? <span className="rs-gmark" aria-hidden="true">{GOAL_ICON[goal]}</span> : null);
+/** A step's or a building's picture: the building's art at that step (D-0317 sheets), grey until built. */
+const art = (b: string, tier: number): string => buildingImg(b, Math.max(1, Math.min(4, tier)));
 
-/** The cost split (D-0462 item 4): a violet ◆n chip, then the goods and gold in brass. */
-function CostSplit({ c, s, muted }: { c: Cost; s?: GameState; muted?: boolean }) {
-  const rest = costText({ ...c, prestige: 0 }, s);
+/** A building's picture at a step, grey until built; a building with no art yet shows its glyph instead. */
+function BArt({ b, tier, grey, className }: { b: string; tier: number; grey?: boolean; className?: string }) {
+  const src = art(b, tier), [bad, setBad] = useState('');
+  if (bad === src) return <span className={`rs-noart${className ? ` ${className}` : ''}`} aria-hidden="true">{namesOf(b).icon}</span>;
+  return <img className={`${className ?? ''}${grey ? ' grey' : ''}`.trim() || undefined} src={src} alt="" draggable={false} onError={() => setBad(src)} />;
+}
+
+/** The node a pick names, in its building's tree (or the relic-slot research). */
+function findPick(s: GameState, id: string | null): RNode | null {
+  if (!id) return null;
+  const [b, key] = [id.slice(0, id.indexOf('/')), id.slice(id.indexOf('/') + 1)];
+  if (!b) { const rn = relicNode(s); return rn.key === key ? rn : null; }
+  return treeNodes(buildingTree(s, b)).find(n => n.key === key) ?? null;
+}
+
+/** A node's tip lines: its name, its effect, then its gate or what it is short of, then where a missing good comes from. */
+const nodeTip = (n: RNode): string[] => [n.name, n.line, ...(n.state === 'locked' && n.gate ? [n.gate] : n.why), ...(n.note ? [`${n.note}: ${n.sources.join(', ')}`] : []), ...(n.flavour ? [n.flavour] : [])];
+
+/** One node of a tree (research-screen.md "Node anatomy"): its icon (a step's picture), name, effect line, price chips while it can
+ *  be bought or is short, its gate when locked, at most two badges (the state mark; an amber note, or a gold level's pips). */
+function NodeTile({ n, on, pick, size = 'md', goal = null }: { n: RNode; on: boolean; pick: (n: RNode) => void; size?: 'lg' | 'md' | 'pill'; goal?: Goal | null }) {
+  const priced = n.state === 'ready' || n.state === 'short';
   return (
-    <span className={`rcost${muted ? ' muted' : ''}`}>
-      {c.prestige > 0 && <span className="pchip">◆{c.prestige}</span>}
-      {rest !== 'free' && <span className="gpart">{rest}</span>}
-      {c.prestige <= 0 && rest === 'free' && <span className="gpart">free</span>}
-    </span>
-  );
-}
-const NoP = () => <span className="nop" title="Costs no Prestige (◆ is limited; endless buys never use it, D-0453, D-0455)">no ◆</span>;
-const Caret = ({ open }: { open: boolean }) => <span className="caret" aria-hidden>{open ? '▾' : '▸'}</span>;
-
-/** The toolbar's Prestige meter: held · in use · free, the in-use share as a violet bar. */
-function Meter({ s }: { s: GameState }) {
-  const held = s.base.prestige.held, inUse = prestigeInUse(s), free = held - inUse;
-  return (
-    <div className="pmeter" data-testid="pmeter">
-      <span className="lbl">Prestige ◆</span>
-      <span className="big"><b>{held}</b> held · <b>{inUse}</b> in use · <b className={free < 0 ? 'bad' : ''}>{free}</b> free</span>
-      <span className="ptrack" aria-hidden><i style={{ width: `${held > 0 ? Math.min(100, (100 * inUse) / held) : 0}%` }} /></span>
-    </div>
-  );
-}
-
-/** One output boost in a building's strip (D-0462 item 3a): full good name, copies and factor, output now → next, gold, gain, payback, no ◆, Buy. */
-function BoostRow({ v, cs, buy, hi }: { v: BoostView; cs: Choice[]; buy: (c: Choice, boost?: string) => void; hi: boolean }) {
-  const c = byId(cs, v.id);
-  return (
-    <div className={`rboost${hi ? ' hi' : ''}`} data-boost={v.id}>
-      <span className="f nm">{goodIcon(v.good)} +{pct(P.base.boost.pct)} {v.good}</span>
-      <span className="f mono">×{v.copies} · ×{v.factor} → ×{v.next}</span>
-      <span className="f mono">{r1(v.made)} → {r1(v.nextMade)} /wk</span>
-      <span className="f mono">next {v.cost.gold} g</span>
-      <span className="f mono">+{v.gainGold} g/wk</span>
-      <span className={`f${v.payback == null ? ' muted' : ''}`}>{sinkPayback(v)}</span>
-      <NoP />
-      <ChoiceBtn c={c} send={x => buy(x, v.id)} kind="small go" why={v.blocked ?? ''}>Buy</ChoiceBtn>
-      {v.blocked && <span className="f why">{v.blocked}</span>}
-    </div>
-  );
-}
-
-/** One tree node (D-0462 item 4): label, T<n>, copies (2/4 capped, ×3 unlimited), state, the split cost, no ◆ on an unlimited Job's slot. */
-function NodeItem({ s, v, buyC, buy, card }: { s: GameState; v: NodeView; buyC: Choice | undefined; buy: (c: Choice) => void; card: boolean }) {
-  const n = v.node;
-  const copies = n.max === 1 ? '' : n.max != null ? `${v.copies}/${n.max}` : `×${v.copies}`;
-  const dark = v.copies > 0 && v.on < v.copies ? (n.max === 1 ? 'dark' : `${v.on} on`) : '';
-  const what = n.good && n.good !== n.label ? `${goodIcon(n.good)} ${n.good}` : n.consumes ? `uses ${n.consumes.join(' or ')}` : '';
-  return (
-    <div className={`rnode st-${v.state}${card ? ' card' : ''}${n.kind === 'tier' ? ' step' : ''}`} data-node={`${n.id}`}>
-      <div className="l1">
-        <b>{n.kind === 'yield' ? `Yield: ${n.label}` : n.label}</b>
-        <span className="t">T{n.tier}</span>
-        {copies && <span className="mono cp">{copies}</span>}
-        {v.noPrestige && <NoP />}
-      </div>
-      {(what || dark) && <div className="sub">{what}{what && dark ? ' · ' : ''}{dark && <span className="why">{dark}</span>}</div>}
-      <div className="l2">
-        {v.state === 'bought' ? <span className="got">✓ bought</span>
-          : v.state === 'buy' ? <button type="button" className="btn small go" disabled={!buyC} title={buyC?.label} onClick={() => buyC && buy(buyC)}>Buy <CostSplit c={v.cost} s={s} /></button>
-            : <><CostSplit c={v.cost} s={s} muted={v.state === 'locked'} /><span className={v.state === 'short' ? 'why' : 'lockw'}>{v.why}</span></>}
-      </div>
-    </div>
-  );
-}
-
-/** A tier's nodes with Hide bought's fold (the maxed ones as one "k bought" line). */
-function TierNodes({ s, b, t, cs, buy, hide, card }: { s: GameState; b: string; t: TierView; cs: Choice[]; buy: (c: Choice) => void; hide: boolean; card: boolean }) {
-  const shown = hide ? t.nodes.filter(v => v.state !== 'bought') : t.nodes, got = t.nodes.length - shown.length;
-  return <>
-    {shown.map(v => <NodeItem key={v.node.id} s={s} v={v} card={card} buy={buy} buyC={findChoice(cs, 'buy', c => c.building === b && c.node === v.node.id)} />)}
-    {hide && got > 0 && <div className="rbought">✓ {got} bought</div>}
-  </>;
-}
-const tierSummary = (t: TierView): string => {
-  const got = t.nodes.filter(v => v.state === 'bought').length, buy = t.nodes.filter(v => v.state === 'buy').length, short = t.nodes.filter(v => v.state === 'short').length;
-  return [`${t.nodes.length} node${t.nodes.length === 1 ? '' : 's'}`, got ? `${got} bought` : '', buy ? `${buy} to buy` : '', short ? `${short} short` : ''].filter(Boolean).join(' · ');
-};
-
-/** An open building's tree (D-0462 item 3b): A's tier columns when wide, C's nesting (Tier 2 › Tier 3 › Tier 4) when narrow. */
-function TreePart({ s, r, cs, buy, view, paneWide }: { s: GameState; r: OutlineRow; cs: Choice[]; buy: (c: Choice) => void; view: ResearchView; paneWide: boolean }) {
-  const tiers = treeView(s, r.b!);
-  // opening a building opens the tiers that have something to buy; the rest stay folded (the reader opens them)
-  const [over, setOver] = useState<Record<number, boolean>>(() => Object.fromEntries(tiers.map(t => [t.tier, t.toBuy])));
-  const isOpen = (t: TierView): boolean => {
-    if (view.hideBought && t.nodes.every(v => v.state === 'bought')) return false; // Hide bought closes the fully bought tiers
-    return over[t.tier] ?? t.toBuy;
-  };
-  const flip = (t: TierView): void => setOver(o => ({ ...o, [t.tier]: !isOpen(t) }));
-  const ref = useRef<HTMLDivElement>(null), [w, setW] = useState(0);
-  useLayoutEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    setW(el.clientWidth);
-    const ro = new ResizeObserver(() => setW(el.clientWidth));
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, []);
-  const wide = paneWide && w >= tiers.length * NODE_W + (tiers.length - 1) * COL_GAP;
-  const head = (t: TierView) => (
-    <button type="button" className={`rthead${t.opened ? '' : ' stub'}`} aria-expanded={isOpen(t)} onClick={() => flip(t)}>
-      <Caret open={isOpen(t)} />{t.opened ? <><span>{t.label}</span><span className="note small">{tierSummary(t)}</span></> : <span>{foldText(t)}</span>}
+    <button type="button" className={`rs-node ${size} st-${n.state}${on ? ' on' : ''}${n.idle ? ' idle' : ''}`} data-node={n.key} data-state={n.state} aria-pressed={on} {...goalAttr(goal, n.goals)}
+      onClick={() => pick(n)} {...tip(nodeTip(n), { named: true })}>
+      {size === 'lg' && n.tier != null && n.building
+        ? <span className="rsx-pic"><BArt b={n.building} tier={n.tier} /></span>
+        : <span className="rsx-ic" aria-hidden="true">{n.icon}</span>}
+      <span className="rs-nbody">
+        <span className="rs-nname">{n.name}</span>
+        <span className="rs-line">{n.line}</span>
+        {priced && n.chips.length > 0 && <span className="rs-chips"><Cost items={n.chips} size="sm" /></span>}
+        {n.state === 'locked' && n.gate && <span className="rs-gate">{n.gate}</span>}
+      </span>
+      <span className="rs-marks">
+        <GoalMark goal={goal} goals={n.goals} />
+        {n.branch === 'gold' ? <span className="rs-lv">Lv {n.copies}</span> : MARK[n.state] && <span className={`rs-mark m-${n.state}`} aria-hidden="true">{MARK[n.state]}</span>}
+        {n.note && <span className="rs-note" aria-hidden="true">!</span>}
+      </span>
     </button>
   );
-  if (wide) return (
-    <div ref={ref} className="rtree wide" style={{ '--cols': tiers.length } as CSSProperties} data-testid="tree-wide">
-      {tiers.map(t => (
-        <div key={t.tier} className="rtcol">
-          {head(t)}
-          {isOpen(t) && <div className="rtbody"><TierNodes s={s} b={r.name} t={t} cs={cs} buy={buy} hide={view.hideBought} card /></div>}
+}
+
+/** The before and after, from the engine's preview (the state stepped by the buy): the key number as a gauge with its ghost. */
+function PreviewBox({ s, p, n }: { s: GameState; p: BuyPreview; n: RNode }) {
+  if (!p.ok) return null;
+  const k = p.key, full = n.building ? gaugeScale(s, n.building, k.good ?? undefined) : 0, top = Math.max(full, k.before, k.after, 1);
+  const changed = (a: number, z: number): boolean => Math.abs(a - z) > 0.05;
+  return (
+    <div className="rs-preview" data-testid="rs-preview">
+      {k.label && (
+        <div className="rs-pkey">
+          <span className="rs-plabel">{k.icon} {k.label}{k.unit ? ` ${k.unit}` : ''}</span>
+          <Gauge value={k.before} ghost={k.after} max={top} tone={n.goals.includes('Morale') ? 'morale' : n.goals.includes('Prestige') ? 'prestige' : 'gold'} size="lg"
+            label={<Delta from={k.before} to={k.after} />} tip={[`${k.label} now ${num(k.before)}`, `after ${num(k.after)}`, n.building ? `full at this step: ${num(full)}` : null]} />
         </div>
+      )}
+      {p.goods.length > 1 && <div className="rs-pgoods">{p.goods.filter(g => changed(g.before, g.after)).map(g => <Chip key={g.good} icon={g.icon} n={g.after} delta={g.after - g.before} size="sm" tip={[g.good, `${num(g.before)} → ${num(g.after)} a week`]} />)}</div>}
+      {changed(p.morale.before, p.morale.after) && <div className="rs-pline">🙂 Morale a merc <Delta from={p.morale.before} to={p.morale.after} /></div>}
+      {p.levelling > 0 && <div className="rs-pline ok">⤒ {p.levelling} reach their next level</div>}
+      {p.held.before !== p.held.after && <div className="rs-pline">◆ held <Delta from={p.held.before} to={p.held.after} /> <span className="rs-when">counts at End week</span></div>}
+      {p.free.before !== p.free.after && <div className="rs-pline">◆ free <Delta from={p.free.before} to={p.free.after} /></div>}
+      {p.topped && <div className="rs-when">with the gold and goods it is short of</div>}
+    </div>
+  );
+}
+
+/** The side panel (research-screen.md "Picking a node"), in the text UI's order: name, effect, the before and after, what it needs,
+ *  the costs, the button (a verb and its price, or the reasons it can't be bought, one a line). */
+function SidePanel({ s, cs, send, n, tree, open, away }: { s: GameState; cs: Choice[]; send: Send; n: RNode | null; tree: RTree | null; open: (b: string) => void; away: boolean }) {
+  if (!n) return <Panel className="rs-side" testid="rs-side"><p className="rs-empty">Pick anything to see what it does.</p></Panel>;
+  const p = previewBuy(s, n), c = n.choice ? byId(cs, n.choice) : undefined;
+  const where = n.building ? [n.building, n.branch !== 'step' && n.row > 0 && n.branch !== 'gold' ? tree?.rows.find(r => r.tier === n.row + 1)?.name : n.branch === 'gold' ? 'gold, again and again' : null].filter(Boolean).join(' · ') : 'every building';
+  const parentStep = tree && n.row > 0 && n.branch !== 'step' && n.branch !== 'gold' ? tree.rows.find(r => r.tier === n.row + 1)?.step : null;
+  const verb = n.branch === 'research' ? 'Research' : n.branch === 'build' ? 'Build' : 'Buy';
+  return (
+    <Panel className="rs-side" testid="rs-side">
+      <div className="rs-shead">
+        <span className="rs-sic" aria-hidden="true">{n.icon}</span>
+        <div><h3 className="rs-sname">{n.name}</h3><span className="rs-where">{where}</span></div>
+        <span className={`rs-state st-${n.state}`}>{STATE_WORD[n.state]}</span>
+      </div>
+      {n.flavour && <p className="rs-flavour">{n.flavour}</p>}
+      <p className="rs-sline">{n.line}</p>
+      <PreviewBox s={s} p={p} n={n} />
+      {(parentStep || n.gate || n.note) && (
+        <ul className="rs-needs" aria-label="Needs">
+          {parentStep && <li className={parentStep.state === 'owned' ? 'ok' : 'no'}>{parentStep.state === 'owned' ? '✓' : '🔒'} {parentStep.name}</li>}
+          {n.state === 'locked' && n.gate && !parentStep && <li className="no">🔒 {n.gate}</li>}
+          {n.note && <li className="warn">! {n.note}: {n.sources.join(', ')}</li>}
+        </ul>
+      )}
+      {n.chips.length > 0 && n.state !== 'owned' && <div className="rs-costs"><Cost items={n.chips} /></div>}
+      {n.state === 'owned' ? <p className="rs-owned">✓ Owned</p>
+        : c ? <ChoiceBtn c={c} send={send} kind="go rs-buy">{verb} <Cost items={n.chips} size="sm" /></ChoiceBtn>
+          : <ul className="rs-why" data-testid="rs-why">{(n.why.length ? n.why : ['Not now']).map((w, i) => <li key={i}>{w}</li>)}</ul>}
+      {n.building && away && <button type="button" className="btn small" data-testid="rs-open" onClick={() => open(n.building)}>Open {n.building} ▸</button>}
+    </Panel>
+  );
+}
+
+/** One building's tree (research-screen.md "Desktop, building view"): the header with its picture, role and key number, then one
+ *  row per step (the step tile left, the extras it opens right), then the gold row. */
+function TreeView({ s, t, pickKey, pick, preview, cs, send, goal }: { s: GameState; t: RTree; pickKey: string | null; pick: (n: RNode) => void; preview: BuyPreview | null; cs: Choice[]; send: Send; goal: Goal | null }) {
+  const k = t.key, built = t.state === 'built';
+  const card = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === t.building);
+  // the preview's key is this tree's key number only when it reads the same good (a gold level on another good has its own)
+  const same = !!preview?.ok && !!preview.key.label && (k.kind !== 'goods' || preview.key.icon === k.icon);
+  const after = same ? preview!.key.after : null, full = built ? gaugeScale(s, t.building) : 0, top = Math.max(full, k.value, after ?? 0, 1);
+  return (
+    <div className="rs-tree" data-testid="rs-tree" data-building={t.building}>
+      <header className="rs-thead">
+        <BArt className="rs-tart" b={t.building} tier={t.tier || 1} grey={!built} />
+        <div className="rs-tinfo">
+          <h3 className="rs-tname">{t.building}{built && t.tier > 1 && <span className="rs-step"> · {t.stepName}</span>}
+            {card && <span className="rs-tcard" data-testid="rs-card"><IconBtn icon="⋯" size="sm" tip={[`${t.building}: card`]} c={card} send={send} /></span>}</h3>
+          <p className="rs-role">{t.role}</p>
+          {built && (
+            <div className="rs-key">
+              <span className="rs-klabel">{k.icon} {k.kind === 'goods' ? 'a week' : `${k.label}${k.unit ? ` ${k.unit}` : ''}`}</span>
+              <Gauge value={k.value} max={top} ghost={after ?? undefined} tone={k.kind === 'need' ? 'morale' : k.kind === 'prestige' ? 'prestige' : 'gold'} size="md"
+                label={after != null && Math.abs(after - k.value) > 0.05 ? <Delta from={k.value} to={after} /> : num(k.value)} tip={[`${k.label} this week ${num(k.value)}`, `${t.stepName}: full at ${num(full)}`]} />
+              <span className="rs-kend" data-testid="rs-kend">{t.stepName}: full</span>
+              {k.atTarget && <span className="rs-attarget" data-testid="rs-attarget" {...tip(['At target', 'Its make-until target stops it this week', 'The number is what it can make'])}>at target</span>}
+              <Pips n={t.tier} max={4} tip={[t.stepName]} />
+            </div>
+          )}
+          {t.ready > 0 && <span className="rs-ready-n"><Badge kind="count" n={t.ready} tip={[`${t.ready} can be bought now`]} /> ready</span>}
+        </div>
+      </header>
+      {t.rows.map(r => (
+        <section key={r.tier} className={`rs-row${r.step && r.step.state === 'owned' ? ' got' : ''}`} data-row={r.tier}>
+          <div className="rs-rstep">
+            {r.step ? <NodeTile n={r.step} size="lg" on={pickKey === pickId(r.step)} pick={pick} goal={goal} />
+              : <div className="rs-node lg st-base"><span className="rsx-pic"><BArt b={t.building} tier={1} grey={!built} /></span><span className="rs-nbody"><span className="rs-nname">{t.building}</span></span></div>}
+          </div>
+          <div className="rs-extras">{r.nodes.map(n => <NodeTile key={n.key} n={n} on={pickKey === pickId(n)} pick={pick} goal={goal} />)}</div>
+        </section>
+      ))}
+      {t.gold.length > 0 && (
+        <section className="rs-row gold" data-row="gold">
+          <h4 className="rs-gtitle">🪙 Gold, again and again</h4>
+          <div className="rs-extras">{t.gold.map(n => <NodeTile key={n.key} n={n} size="pill" on={pickKey === pickId(n)} pick={pick} goal={goal} />)}</div>
+        </section>
+      )}
+    </div>
+  );
+}
+
+/** The research map (research-screen.md "map view"): the five lanes, each building's card in its column (your start, next, later). */
+function MapView({ s, pickB, pickCard, goal }: { s: GameState; pickB: string | null; pickCard: (c: MapCard) => void; goal: Goal | null }) {
+  const lanes = useMemo(() => researchMap(s), [s]);
+  const rn = relicNode(s);
+  return (
+    <div className="rs-map" data-testid="rs-map">
+      <div className="rs-mcols" aria-hidden="true"><span /><span>Your start</span><span>Next</span><span>Later</span></div>
+      {lanes.map(l => (
+        <section key={l.name} className="rs-lane" data-lane={l.name}>
+          <h4 className="rs-lhead">{l.icon} {l.label}{l.next != null && <span className="rs-ramp">next research ◆{l.next}, each one +{l.ramp}</span>}</h4>
+          <div className="rs-lcols">
+            {[0, 1, 2].map(d => (
+              <div key={d} className="rs-lcol">
+                {l.cards.filter(c => Math.min(2, c.depth) === d).map(c => (
+                  <button key={c.building} type="button" className={`rs-card st-${c.state}${pickB === c.building ? ' on' : ''}`} data-card={c.building} onClick={() => pickCard(c)} {...goalAttr(goal, c.goals)}
+                    {...tip([c.building, c.line, c.state === 'locked' ? `after ${c.parent ?? ''}` : c.badge], { named: true })}>
+                    <BArt b={c.building} tier={c.tier || 1} grey={c.state !== 'built'} />
+                    <span className="rs-cbody"><span className="rs-cname">{c.building}<GoalMark goal={goal} goals={c.goals} /></span><span className="rs-cline">{c.line}{c.badge && <b className={`rs-cbadge${c.ready ? ' hot' : ''}`}> · {c.badge}</b>}</span></span>
+                  </button>
+                ))}
+                {l.name === 'Prestige' && d === 1 && (
+                  <button type="button" className={`rs-card st-${rn.state === 'owned' ? 'built' : rn.state === 'locked' ? 'locked' : 'open'}${pickB === '' ? ' on' : ''}`} data-card="relic" {...goalAttr(goal, rn.goals)}
+                    onClick={() => pickCard({ building: '', lane: 'Prestige', depth: 1, parent: 'Library', icon: rn.icon, state: 'open', tier: 0, stepName: '', line: rn.line, research: 0, ready: 0, badge: '', goals: ['Prestige'] })}>
+                    <span className="rs-cic" aria-hidden="true">{rn.icon}</span>
+                    <span className="rs-cbody"><span className="rs-cname">{rn.name}</span><span className="rs-cline">{rn.line}</span></span>
+                  </button>
+                )}
+              </div>
+            ))}
+          </div>
+        </section>
       ))}
     </div>
   );
-  const nest = (k: number): ReactNode => {
-    const t = tiers[k];
-    if (!t) return null;
-    return (
-      <div className="rtier">
-        {head(t)}
-        <div className="rtbody">
-          {isOpen(t) && <TierNodes s={s} b={r.name} t={t} cs={cs} buy={buy} hide={view.hideBought} card={false} />}
-          {nest(k + 1)}
-        </div>
-      </div>
-    );
-  };
-  return <div ref={ref} className="rtree narrow" data-testid="tree-narrow">{nest(0)}</div>;
 }
 
-interface Ctx { s: GameState; cs: Choice[]; send: Send; buy: (c: Choice, boost?: string) => void; view: ResearchView; paneWide: boolean; hiBoost: string | null; hiRow: string | null; rows: Map<string, OutlineRow> }
-
-/** One building row (D-0462 item 2), its panel when open, then the buildings it unlocks in the same group, indented under it. */
-function BuildingNode({ r, x }: { r: OutlineRow; x: Ctx }) {
-  const { s, cs, send, buy, view } = x;
-  const open = !!r.b && view.buildings.includes(r.name);
-  const res = findChoice(cs, 'research', c => c.building === r.name), bd = findChoice(cs, 'build', c => c.building === r.name);
-  const card = findChoice(cs, 'open', c => c.screen === 'building' && c.id === r.name);
-  let body: ReactNode;
-  if (r.b) {
-    body = <>
-      <span className="chip">Tier {r.tier}{r.runTier < r.tier ? ` (runs at T${r.runTier})` : ''}</span>
-      {r.b.eff < 1 && <span className="chip warn">{pct(r.b.eff)}</span>}
-      {r.entry?.disabled && <span className="chip warn">research disabled</span>}
-      <span className={`chip${r.canBuy ? ' gold' : ''}`}>{r.canBuy} can buy</span>
-      {r.boosts.length > 0 && <span className="chip boostc">∞ {r.boosts.length} boost{r.boosts.length === 1 ? '' : 's'}{r.best != null ? `, best pays back in ${r.best} wk` : ', none made last week'}</span>}
-      {card && <button type="button" className="lnk" title={`[${card.id}] ${card.label}`} onClick={e => { e.stopPropagation(); send(card); }}>card</button>}
-    </>;
-  } else if (r.state === 'researched') {
-    body = <>
-      <span className="note">researched, not built</span>
-      <ChoiceBtn c={bd} send={c => buy(c)} kind="small go" why={r.why ?? ''}>Build <CostSplit c={r.build} s={s} /></ChoiceBtn>
-      {r.why && <span className="why">{r.why}</span>}
-    </>;
-  } else if (r.state === 'open') {
-    body = <>
-      <ChoiceBtn c={res} send={c => buy(c)} kind="small go" why={r.why ?? ''}>Research <span className="pchip">◆{r.cost}</span></ChoiceBtn>
-      {r.why && <span className="why">{r.why}</span>}
-      <span className="note small">then build <CostSplit c={r.build} s={s} /></span>
-    </>;
-  } else body = <span className="lockw">research {r.lockedBy ?? '?'} first · <span className="pchip">◆{r.cost}</span></span>;
+/** The rail (research-screen.md "Navigation"): Map, then every building in the five lanes, each with its thumbnail and one mark. */
+function Rail({ s, current, map, open, toggleMap, goal }: { s: GameState; current: string; map: boolean; open: (b: string) => void; toggleMap: () => void; goal: Goal | null }) {
+  const lanes = useMemo(() => researchMap(s), [s]);
   return (
-    <div className="rbnode">
-      <div className={`rrow bld st-${r.state}${x.hiRow === r.name ? ' hi' : ''}`} data-building={r.name}>
-        {r.b ? <button type="button" className="rname" aria-expanded={open} onClick={() => toggleBuilding(r.name)}><Caret open={open} /><b>{r.name}</b></button>
-          : <span className="rname"><span className="caret" aria-hidden /> <b>{r.name}</b></span>}
-        <span className="rstate">{body}</span>
-      </div>
-      {open && (
-        <div className="rkids panel" data-panel={r.name}>
-          {r.boosts.length > 0 && (
-            <div className="rstrip">
-              <span className="uh">Output boosts · endless · gold only</span>
-              {r.boosts.map(v => <BoostRow key={v.id} v={v} cs={cs} buy={buy} hi={x.hiBoost === v.id} />)}
-            </div>
-          )}
-          <TreePart s={s} r={r} cs={cs} buy={c => buy(c)} view={view} paneWide={x.paneWide} />
-        </div>
-      )}
-      {r.children.length > 0 && (
-        <div className="rkids">
-          {open && <span className="uh unl">Unlocks</span>}
-          {r.children.map(c => <BuildingNode key={c} r={x.rows.get(c)!} x={x} />)}
-        </div>
-      )}
-    </div>
-  );
-}
-
-function GroupNode({ g, x }: { g: OutlineGroup; x: Ctx }) {
-  const open = x.view.groups.includes(g.name);
-  return (
-    <div className="rgroup" data-group={g.name}>
-      <button type="button" className="rrow grp" aria-expanded={open} onClick={() => toggleGroup(g.name)}>
-        <Caret open={open} /><b>{g.label}</b>
-        <span className="note">{g.built}/{g.total} built · {g.canBuy} can buy · ∞ {g.boosts} boost{g.boosts === 1 ? '' : 's'} ({g.affordable} affordable)</span>
-      </button>
-      {open && <div className="rkids top">{g.rows.filter(r => r.depth === 0).map(r => <BuildingNode key={r.name} r={r} x={x} />)}</div>}
-    </div>
-  );
-}
-
-/** The Gold sinks dock (D-0462 item 5): sorted by payback (default), next cost or building; Affordable only; a click finds the boost. */
-function Dock({ s, cs, buy, view, flash, find, listRef }: { s: GameState; cs: Choice[]; buy: (c: Choice, boost?: string) => void; view: ResearchView; flash: string | null; find: (v: BoostView) => void; listRef: React.RefObject<HTMLOListElement> }) {
-  const all = sinkList(s, view.sort, false), list = view.affordable ? all.filter(v => !v.blocked) : all, aff = all.filter(v => !v.blocked).length;
-  const sorts: [ResearchView['sort'], string][] = [['payback', 'Payback'], ['cost', 'Next cost'], ['building', 'Building']];
-  return (
-    <aside className={`rdock${view.dockClosed ? ' closed' : ''}`} data-testid="dock">
-      <header>
-        <button type="button" className="rdhead" aria-expanded={!view.dockClosed} onClick={() => setView(v => ({ dockClosed: !v.dockClosed }))}>
-          <Caret open={!view.dockClosed} /><h3>Gold sinks</h3><span className="note small">{view.dockClosed ? 'show' : 'hide'}</span>
-        </button>
-        {!view.dockClosed && <>
-          <p className="note">Gold only: none uses Prestige. {all.length} open, {aff} affordable.</p>
-          <div className="row">
-            <span className="seg" role="group" aria-label="Sort">{sorts.map(([k, l]) => <button key={k} type="button" aria-pressed={view.sort === k} onClick={() => setView({ sort: k })}>{l}</button>)}</span>
-            <label className="toggle small"><input type="checkbox" checked={view.affordable} onChange={() => setView(v => ({ affordable: !v.affordable }))} /> Affordable only</label>
-          </div>
-        </>}
-      </header>
-      {!view.dockClosed && (
-        <ol className="rsinks" ref={listRef} data-testid="sinks">
-          {list.map(v => (
-            <li key={v.id} className={flash === v.id ? 'flash' : ''} data-sink={v.id}>
-              <span className="fs">
-                <button type="button" className="lnk f nm" onClick={() => find(v)}>{goodIcon(v.good)} {v.good}</button>
-                <button type="button" className="lnk f" onClick={() => find(v)}>{v.building}</button>
-                <span className="f mono">×{v.copies}</span>
-                <span className="f mono">next {v.cost.gold} g</span>
-                <span className="f mono">+{v.gainGold} g/wk</span>
-                <span className={`f${v.payback == null ? ' muted' : ''}`}>{v.payback != null ? <>payback <b className="mono">{v.payback} wk</b></> : v.made > 0 ? 'no gain last week' : 'not made last week'}</span>
-                {v.blocked && <span className="f why">{v.blocked}</span>}
-              </span>
-              <ChoiceBtn c={byId(cs, v.id)} send={c => buy(c, v.id)} kind="small go" why={v.blocked ?? ''}>Buy</ChoiceBtn>
-            </li>
+    <nav className="rs-rail" aria-label="Buildings" data-testid="rs-rail">
+      <button type="button" className={`rs-rmap${map ? ' on' : ''}`} aria-pressed={map} onClick={toggleMap}>🗺️ Map</button>
+      {lanes.map(l => (
+        <div key={l.name} className="rs-rlane">
+          <span className="rs-rlname">{l.icon} {l.label}</span>
+          {l.cards.map(c => (
+            <button key={c.building} type="button" className={`rs-rb st-${c.state}${!map && current === c.building ? ' on' : ''}`} data-rail={c.building} onClick={() => open(c.building)} {...goalAttr(goal, c.goals)}
+              {...tip([c.building, c.line, c.state === 'locked' ? `after ${c.parent ?? ''}` : c.state === 'open' ? `research ◆${c.research}` : c.ready ? `${c.ready} ready` : null], { named: true })}
+              aria-current={!map && current === c.building ? 'true' : undefined}>
+              <BArt b={c.building} tier={c.tier || 1} grey={c.state !== 'built'} />
+              <span className="rs-rbname">{c.building}<GoalMark goal={goal} goals={c.goals} /></span>
+              {c.badge && <span className={`rs-rbadge${c.state === 'built' && c.ready ? ' hot' : ''}`}>{c.badge}</span>}
+            </button>
           ))}
-          {!list.length && <li className="note">{all.length ? 'None affordable now.' : 'None yet: a built gatherer or workshop opens one for each good it makes.'}</li>}
-        </ol>
-      )}
-    </aside>
+        </div>
+      ))}
+    </nav>
+  );
+}
+
+/** "I want more: Morale": the six needs (research-screen.md "Navigation"), the mean Morale now and after, and who is below the mark. */
+function NeedsStrip({ s, open }: { s: GameState; open: (b: string) => void }) {
+  const nb = needsBar(s);
+  return (
+    <div className="rs-needsbar" data-testid="rs-needsbar">
+      {nb.needs.map(n => (
+        <button key={n.need} type="button" className={`rs-need st-${n.state}${n.lowest ? ' low' : ''}`} onClick={() => open(n.building)} {...tip([n.need, n.line, n.lowest ? 'lowest' : null], { named: true })}>
+          <span aria-hidden="true">{n.icon}</span> {n.line}
+        </button>
+      ))}
+      <span className="rs-nmorale">🙂 <Delta from={nb.morale.now} to={nb.morale.projected} /> · {nb.below} of {nb.mercs} below their next level</span>
+    </div>
+  );
+}
+
+/** One Ready now card: icon, name, its building, one before → after, price chips and the buy (research-screen.md "First glance"). */
+function ReadyCard({ s, cs, send, n, on, pick }: { s: GameState; cs: Choice[]; send: Send; n: RNode; on: boolean; pick: (n: RNode) => void }) {
+  const p = previewBuy(s, n), c = n.choice ? byId(cs, n.choice) : undefined;
+  return (
+    <div className={`rs-rcard${on ? ' on' : ''}`} data-ready={n.choice ?? ''} role="group" aria-label={n.name}>
+      <button type="button" className="rs-rcpick" onClick={() => pick(n)} {...tip(nodeTip(n), { named: true })}>
+        <span className="rsx-ic" aria-hidden="true">{n.icon}</span>
+        <span className="rs-nbody">
+          <span className="rs-nname">{n.name}</span>
+          <span className="rs-where">{n.building || 'Research'}</span>
+          {p.ok && p.key.label && Math.abs(p.key.after - p.key.before) > 0.05
+            ? <span className="rs-line">{p.key.icon} <Delta from={p.key.before} to={p.key.after} unit={p.key.unit ? ` ${p.key.unit}` : undefined} /></span>
+            : p.ok && p.held.before !== p.held.after ? <span className="rs-line">◆ held <Delta from={p.held.before} to={p.held.after} /></span>
+              : <span className="rs-line">{n.line}</span>}
+        </span>
+        {n.note && <span className="rs-note" aria-hidden="true">!</span>}
+      </button>
+      <ChoiceBtn c={c} send={send} kind="small go">{n.branch === 'research' ? 'Research' : n.branch === 'build' ? 'Build' : 'Buy'} <Cost items={n.chips} size="sm" /></ChoiceBtn>
+    </div>
   );
 }
 
 export function Research({ s, cs, send }: ScreenProps) {
-  const view = useResearchView();
-  const groups = useMemo(() => researchOutline(s), [s]);
-  const rows = useMemo(() => new Map(groups.flatMap(g => g.rows).map(r => [r.name, r])), [groups]);
-  const lib = libraryOpen(s), proj = lib ? projectDims(s, 0) : null;
-  const [flash, setFlash] = useState<string | null>(null), [hiBoost, setHiBoost] = useState<string | null>(null), [hiRow, setHiRow] = useState<string | null>(null);
-  const timers = useRef<number[]>([]);
-  const later = (f: () => void, ms: number): void => { timers.current.push(window.setTimeout(f, ms)); };
-  useEffect(() => () => timers.current.forEach(t => window.clearTimeout(t)), []);
+  const view = useResearchView(), narrow = useNarrow();
+  const known = view.building != null && LANE_BUILDINGS.includes(view.building);
+  const current = known ? view.building! : defaultBuilding(s, view.goal);
+  const tree = useMemo(() => buildingTree(s, current), [s, current]);
+  const ready = useMemo(() => readyList(s, view.goal), [s, view.goal]);
+  const all = useMemo(() => readyCount(s), [s]);
+  const picked = useMemo(() => findPick(s, view.pick), [s, view.pick]);
+  const preview = useMemo(() => (picked && picked.building === current ? previewBuy(s, picked) : null), [s, picked, current]);
+  const pb = prestigeBar(s), lib = libraryOpen(s);
+  const [reveal, setReveal] = useState<{ img: string | null; text: string } | null>(null);
+  const [railOpen, setRailOpen] = useState(false);
+  const last = useRef<{ id: string; was: RNode['state']; building: string; branch: RNode['branch']; name: string } | null>(null);
 
-  // the outline pane's width picks the tree's form (A's columns at 880 px and wider, C's nesting below)
-  const paneRef = useRef<HTMLDivElement>(null), [paneWide, setPaneWide] = useState(false);
-  useLayoutEffect(() => {
-    const el = paneRef.current;
-    if (!el) return;
-    const look = (): void => setPaneWide(el.clientWidth >= WIDE_PANE);
-    look();
-    const ro = new ResizeObserver(look);
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, []);
-  // the toolbar's height places the sticky dock under it
-  const toolRef = useRef<HTMLDivElement>(null), [toolH, setToolH] = useState(0);
-  useLayoutEffect(() => {
-    const el = toolRef.current;
-    if (!el) return;
-    const ro = new ResizeObserver(() => setToolH(el.offsetHeight));
-    setToolH(el.offsetHeight);
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, []);
+  const open = (b: string): void => { setView({ building: b, map: false, pick: null }); setRailOpen(false); };
+  const pick = (n: RNode): void => setView(v => ({ pick: v.pick === pickId(n) && !narrow ? null : pickId(n), ...(n.building && n.building !== current ? { building: n.building, map: false } : {}) }));
+  const toggleMap = (): void => setView(v => ({ map: !v.map }));
 
-  const scrollTo = (sel: string): void => { later(() => document.querySelector(sel)?.scrollIntoView({ block: 'center' }), 30); };
-  // "Upgrades on Research" from a building card: that building open and in view (after the App's scroll to the top)
-  useEffect(() => {
-    const f = peekFocus();
-    if (!f) return;
-    later(() => { document.querySelector(`[data-building="${CSS.escape(f.building)}"]`)?.scrollIntoView({ block: 'center' }); clearFocus(); }, 30);
-    setHiRow(f.building);
-    later(() => setHiRow(null), 1500);
-  }, []);
-
-  /** a buy: the listed choice; the dock and the outline keep their scroll, the bought boost's dock row flashes in its new place */
-  const buy = (c: Choice, boost?: string): void => {
+  // a buy: the node flips; the next node of its building is picked (so repeat buys are one click each); a named step or a new
+  // building plays its reveal card
+  const buy = (c: Choice): void => {
+    const n = [...treeNodes(tree), ...ready, relicNode(s)].find(x => x.choice === c.id);
+    if (n) last.current = { id: pickId(n), was: n.state, building: n.building, branch: n.branch, name: n.name };
     send(c);
-    if (boost) { setFlash(boost); later(() => setFlash(f => (f === boost ? null : f)), 1500); }
   };
-  /** a dock row's good or building: open its group and building, scroll to its boost row and light it for 1.5 s */
-  const find = (v: BoostView): void => {
-    const r = rows.get(v.building);
-    if (r) { toggleGroup(r.group, true); toggleBuilding(r.name, true); } // a child building shows under its parent, open or not
-    setHiBoost(v.id);
-    scrollTo(`[data-boost="${v.id}"]`);
-    later(() => setHiBoost(h => (h === v.id ? null : h)), 1500);
-  };
-  const listRef = useRef<HTMLOListElement>(null);
+  useEffect(() => {
+    const l = last.current;
+    if (!l) return;
+    last.current = null;
+    const n = findPick(s, l.id), b = l.building, firstReady = (): RNode | undefined => treeNodes(buildingTree(s, b || current)).find(x => x.state === 'ready');
+    // a Research or a Build buy takes its node out of the tree: Research picks the Build node next, Build plays the reveal
+    if (!n) {
+      if (!b) return;
+      const t = buildingTree(s, b);
+      if (l.branch === 'research') { const bd = treeNodes(t).find(x => x.branch === 'build'); setView({ pick: bd ? pickId(bd) : null }); return; }
+      if (l.branch === 'build' && t.state === 'built') setReveal({ img: art(b, t.tier || 1), text: `Your ${b} stands!` });
+      const next = firstReady();
+      setView({ pick: next ? pickId(next) : null });
+      return;
+    }
+    if (n.branch === 'step' && n.state === 'owned' && b) {
+      const t = buildingTree(s, b);
+      setReveal({ img: art(b, t.tier || 1), text: `Your ${b} is now a ${n.name}!` });
+    }
+    if (n.state === 'owned' || n.state === 'locked') {
+      const next = firstReady();
+      setView({ pick: next ? pickId(next) : null });
+    }
+  }, [s]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    if (!reveal) return;
+    const t = window.setTimeout(() => setReveal(null), 2600);
+    return () => window.clearTimeout(t);
+  }, [reveal]);
 
-  const allOpen = (): void => setView({ groups: groups.map(g => g.name), buildings: groups.flatMap(g => g.rows.filter(r => r.b).map(r => r.name)) });
-  const relic = byId(cs, 'rsrelic'), rc = relicNodeCost(), rsh = shortOf(s, rc), libBuild = findChoice(cs, 'build', c => c.building === 'Library');
-  const aff = sinkList(s).filter(v => !v.blocked).length;
-  const x: Ctx = { s, cs, send, buy, view, paneWide, hiBoost, hiRow, rows };
-  const entries = s.base.prestige.entries;
+  // keys (research-screen.md "Navigation"): M toggles the map, Esc clears the pick, Enter buys the picked node, arrows move the pick
+  const onKey = (e: ReactKey<HTMLElement>): void => {
+    if ((e.target as HTMLElement).closest('input, textarea, select')) return;
+    if (e.key === 'm' || e.key === 'M') { e.preventDefault(); toggleMap(); }
+    else if (e.key === 'Escape' && getView().pick) { setView({ pick: null }); }
+    else if (e.key === 'Enter' && picked?.choice && !(e.target as HTMLElement).closest('button')) { const c = byId(cs, picked.choice); if (c) { e.preventDefault(); buy(c); } }
+    else if ((e.key === 'ArrowRight' || e.key === 'ArrowLeft') && !view.map && !(e.target as HTMLElement).closest('button')) {
+      const ns = treeNodes(tree), i = picked ? ns.findIndex(x => pickId(x) === pickId(picked)) : -1;
+      const j = Math.max(0, Math.min(ns.length - 1, i + (e.key === 'ArrowRight' ? 1 : -1)));
+      if (ns[j]) { e.preventDefault(); setView({ pick: pickId(ns[j]!) }); }
+    }
+  };
+
+  const sendBuy: Send = c => (c.cmd.t === 'research' || c.cmd.t === 'build' || c.cmd.t === 'buy' || c.cmd.t === 'boost' || c.cmd.t === 'goldLevel' ? buy(c) : send(c));
+  const side = <SidePanel s={s} cs={cs} send={sendBuy} n={picked} tree={picked?.building ? buildingTree(s, picked.building) : null} open={open} away={view.map || (!!picked && picked.building !== current)} />;
+  const rows = upkeep(s);
 
   return (
-    <section className="screen research" style={{ '--rtool': `${toolH}px` } as CSSProperties}>
-      <ScreenHead title="Research" crumb="Base › Library · every purchase: research, Build, upgrades, output boosts" cs={cs} send={send} />
-      {!lib && <div className="alert">Research is closed: build the Library first (it opens Prestige, research, the upgrades and the output boosts). {libBuild ? <ChoiceBtn c={libBuild} send={send} kind="small go">{libBuild.label}</ChoiceBtn> : null}</div>}
-      <div className="rtool" ref={toolRef} data-testid="rtool">
-        <Meter s={s} />
-        <div className="stat"><span>Gold</span><b>{s.gold} g</b></div>
-        {proj && <div className="stat proj"><span>Next week</span><b>◆{proj.held} held</b>{proj.dims.length > 0 && <em>would dim: {proj.dims.map(d => `${d.label} ${pct(d.eff)}`).join(', ')}</em>}</div>}
-        <div className="row tbtns">
-          <button type="button" className="btn small" onClick={allOpen}>Open all</button>
-          <button type="button" className="btn small" onClick={() => setView({ groups: [], buildings: [], inUse: false })}>Close all</button>
-          <button type="button" className="btn small" aria-pressed={view.hideBought} onClick={() => setView(v => ({ hideBought: !v.hideBought }))}>{view.hideBought ? '✓ ' : ''}Hide bought</button>
-          {view.dockClosed && <button type="button" className="btn small go" onClick={() => setView({ dockClosed: false })}>Gold sinks ({aff})</button>}
+    <section className="screen research" onKeyDown={onKey} data-testid="research">
+      <ScreenHead title="Research" icon="🌳" cs={cs} send={send} right={
+        <div className="rs-top" data-testid="rs-top">
+          <Chip icon="🪙" n={s.gold} size="lg" tone="gold" tip={['Gold', `${s.gold} now`]} />
+          {lib ? (
+            <button type="button" className="rs-pgauge" data-testid="rs-prestige" onClick={() => setView({ upkeep: true })}
+              {...tip(['Prestige', `${pb.free} free of ${pb.held} held · ${pb.inUse} in use`, `after this week ${pb.projected}`, 'Press for the upkeep list'], { named: true })}>
+              <span className="rs-pnum">◆ {pb.free} <small>free of {pb.held}</small></span>
+              <Gauge value={pb.held} max={Math.max(pb.held, pb.projected, pb.next.at, 1) * 1.05} ghost={pb.projected} target={{ at: pb.next.at, icon: '🎁' }}
+                segments={[{ n: Math.min(pb.inUse, pb.held), hatch: true, tone: 'prestige', tip: ['in use'] }, { n: Math.max(0, pb.free), tone: 'prestige' }]} tone="prestige" size="sm" />
+            </button>
+          ) : <Chip icon="◆" text="build the Library" size="md" tone="prestige" tip={['Prestige', 'The Library opens research and Prestige']} />}
+          <Chip icon="🎁" n={`◆${pb.next.at}`} text={pb.next.reward} size="sm" tip={['Next prize', `at ◆${pb.next.at}: ${pb.next.reward}`, `${pb.next.left} to go`]} />
+          <button type="button" className={`btn small rs-maptg${view.map ? ' on' : ''}`} aria-pressed={view.map} data-testid="rs-maptoggle" onClick={toggleMap} {...tip(['Research map', 'M'], { named: true })}>🗺️ Map</button>
+        </div>
+      } />
+
+      <div className="rs-goals" role="group" aria-label="I want more">
+        <span className="rs-glabel">I want more</span>
+        {GOALS.map(g => (
+          <button key={g.goal} type="button" className={`rs-goal${view.goal === g.goal ? ' on' : ''}`} aria-pressed={view.goal === g.goal} data-goal={g.goal}
+            onClick={() => setView(v => ({ goal: v.goal === g.goal ? null : g.goal, building: null, pick: null }))}>{g.icon} {g.goal}</button>
+        ))}
+      </div>
+      {view.goal === 'Morale' && <NeedsStrip s={s} open={open} />}
+
+      <div className="rs-ready" data-testid="rs-ready">
+        <span className="rs-rtitle">Ready now <Badge kind="count" n={all} tip={[`${all} can be bought now`]} /></span>
+        <div className="rs-rlist">
+          {ready.slice(0, 5).map(n => <ReadyCard key={pickId(n)} s={s} cs={cs} send={sendBuy} n={n} on={view.pick === pickId(n)} pick={pick} />)}
+          {!ready.length && <span className="rs-empty">{lib ? 'Nothing to buy this week' : '📚 Build the Library first'}</span>}
         </div>
       </div>
-      <p className="note small">Research costs ◆ only and opens Build (goods and gold). A built building's upgrades cost ◆, goods and gold; an unlimited Job's slot and every output boost cost no ◆ (◆ is limited: endless buys never use it).</p>
-      <div className={`rlay${view.dockClosed ? ' dockclosed' : ''}`}>
-        <Dock s={s} cs={cs} buy={buy} view={view} flash={flash} find={find} listRef={listRef} />
-        <div className="rout" ref={paneRef} data-testid="outline">
-          <div className="rrow relic" data-building={RELIC_NODE}>
-            <span className="rname"><span className="caret" aria-hidden /> <b>{RELIC_NODE}</b></span>
-            <span className="rstate">
-              {s.base.relicSlots ? <span className="got">✓ owned: a relic slot in every building</span> : <>
-                {relicNodeReady(s)
-                  ? <ChoiceBtn c={relic} send={c => buy(c)} kind="small go" why={rsh.length ? `short of ${rsh.join(', ')}` : ''}>Research <CostSplit c={rc} s={s} /></ChoiceBtn>
-                  : <CostSplit c={rc} muted />}
-                {!relicNodeReady(s) ? <span className="lockw">opens once any building reaches tier 2</span> : !relic && rsh.length ? <span className="why">short of {rsh.join(', ')}</span> : null}
-              </>}
-            </span>
-          </div>
-          {groups.map(g => <GroupNode key={g.name} g={g} x={x} />)}
-          {lib && (
-            <div className="rgroup" data-group="in-use">
-              <button type="button" className="rrow grp" aria-expanded={view.inUse} onClick={() => setView(v => ({ inUse: !v.inUse }))}>
-                <Caret open={view.inUse} /><b>Prestige in use ({entries.length})</b><span className="note">oldest first · a shortfall dims the newest first</span>
-              </button>
-              {view.inUse && (
-                <ol className="rkids top inuse">{entries.map((e, i) => {
-                  const c = findChoice(cs, e.disabled ? 'enable' : 'disable', y => y.entry === e.id), free = s.base.prestige.held - prestigeInUse(s);
-                  return (
-                    <li key={e.id}>
-                      <span className="n">{i + 1}</span><span>{e.label}</span><span className="pchip">◆{e.cost}</span>
-                      <span className={`e${!e.disabled && e.eff < 1 ? ' low' : ''}`}>{e.disabled ? 'off' : pct(e.eff)}</span>
-                      <ChoiceBtn c={c} send={send} kind="small tg" why={e.disabled ? `needs ◆${e.cost} free (${free} free)` : ''}>{e.disabled ? 'Enable' : 'Disable'}</ChoiceBtn>
-                      {e.disabled && !c && <span className="why">needs ◆{e.cost} free</span>}
-                    </li>
-                  );
-                })}</ol>
-              )}
-            </div>
-          )}
+
+      {narrow && (
+        <div className="rs-switch">
+          <button type="button" className="btn small" onClick={() => setRailOpen(true)} data-testid="rs-all">🏛️ {view.map ? 'Map' : current} ▾</button>
         </div>
+      )}
+      <div className={`rs-body${view.goal ? ' goal' : ''}`}>
+        {!narrow && <Rail s={s} current={current} map={view.map} open={open} toggleMap={toggleMap} goal={view.goal} />}
+        <div className="rs-centre">
+          {view.map
+            ? <MapView s={s} goal={view.goal} pickB={picked ? picked.building : null} pickCard={c => {
+              if (!c.building) { const rn = relicNode(s); setView({ pick: pickId(rn) }); return; }
+              if (picked?.building === c.building && view.map) { open(c.building); return; }
+              const t = buildingTree(s, c.building), first = treeNodes(t).find(x => x.state === 'ready') ?? t.rows[0]?.nodes[0] ?? t.rows[0]?.step;
+              setView({ building: c.building, pick: first ? pickId(first) : null });
+            }} />
+            : <TreeView s={s} t={tree} pickKey={view.pick} pick={pick} preview={preview} cs={cs} send={send} goal={view.goal} />}
+        </div>
+        {!narrow && side}
       </div>
-      <Rest cs={cs} send={send} handled={['research', 'build', 'open', 'disable', 'enable', 'buy', 'boost']} />
+      {narrow && <Drawer open={!!picked} onClose={() => setView({ pick: null })} title={picked?.name ?? ''} testid="rs-sheet">{side}</Drawer>}
+      {narrow && (
+        <Drawer open={railOpen} onClose={() => setRailOpen(false)} title="Buildings" testid="rs-railsheet">
+          <Rail s={s} current={current} map={view.map} open={open} toggleMap={() => { toggleMap(); setRailOpen(false); }} goal={view.goal} />
+        </Drawer>
+      )}
+
+      <Drawer open={view.upkeep} onClose={() => setView({ upkeep: false })} title="Prestige upkeep" icon="◆" testid="rs-upkeep">
+        <p className="rs-unote">◆ {pb.inUse} in use of {pb.held}. If you fall short, the newest switch off first.</p>
+        <ul className="rs-ulist">
+          {rows.map(r => {
+            const c = r.choice ? byId(cs, r.choice) : undefined;
+            return (
+              <li key={r.id} className={r.disabled ? 'off' : r.eff < 1 ? 'dim' : ''}>
+                <span className="rs-uic" aria-hidden="true">{r.icon}</span>
+                <span className="rs-uname">{r.name}{r.building && !r.name.includes(r.building) && <small> · {r.building}</small>}{upkeepState(r) && <small className="rs-ust"> · {upkeepState(r)}</small>}</span>
+                <span className="rs-ucost">◆{r.cost}</span>
+                <ChoiceBtn c={c} send={send} kind="small" why={r.disabled ? `Needs ◆${r.cost} free` : ''}>{r.switchOn === 'off' ? 'Switch off' : 'Switch on'}</ChoiceBtn>
+              </li>
+            );
+          })}
+          {!rows.length && <li className="rs-empty">◆ Nothing holds Prestige yet</li>}
+        </ul>
+      </Drawer>
+
+      {reveal && (
+        <button type="button" className="rs-reveal" onClick={() => setReveal(null)} data-testid="rs-reveal" aria-live="polite">
+          {reveal.img && <img src={reveal.img} alt="" draggable={false} />}
+          <span>{reveal.text}</span>
+        </button>
+      )}
+      <Rest cs={cs} send={send} handled={['research', 'build', 'open', 'disable', 'enable', 'buy', 'boost', 'goldLevel']} />
     </section>
   );
 }

@@ -92,7 +92,6 @@ export const HABITS = {
   starvedNeed: 99,        // BT-002: research of the maker of a good the built Mess Hall's first item lacks (above every other research but the Mess Hall's 100)
   ladderPushRungs: 1,     // ... for the first this many rungs
   avenueTier: 60,         // an avenue building's tier step ranks here at weight 1 (the weight scales it); its "special" upgrades one more
-  avenueEff: 34,          // ... its effectiveness step
   avenueFocus: 1,         // a weight at or above this is an all-in avenue: its building is researched sooner and its Jobs staffed first
   avenueFocusBonus: 20,   // ... research score added for an all-in avenue
   // D-0428 (captives in the pens, BT-011): a simple sensible player's pen habits
@@ -1408,14 +1407,13 @@ function slotFull(s: GameState, b: string, job: number): boolean {
 
 /**
  * An upgrade of the War Room or the Contracts Office, scored by the avenue's weight (the player's spec, D-0409,
- * BT-009): a tier step, a special upgrade or effectiveness is worth a set amount times the weight, weight 0 is never bought; null
+ * BT-009): a tier step or a special upgrade is worth a set amount times the weight (D-0491: no effectiveness node), weight 0 is never bought; null
  * leaves the node to the general rules (slots and rooms).
  */
 function avenueNode(s: GameState, b: string, kind: string, staffed: boolean): number | null {
   const w = avenueWeight(b);
   if (w <= 0) return 0;
   const own = staffed ? 1 : 0.3; // an avenue building nobody works makes nothing
-  if (kind === 'eff') return (staffed ? HABITS.avenueEff : 0) * w;
   if (kind === 'special') return (HABITS.avenueTier + 4) * w * own;
   if (kind === 'tier') return HABITS.avenueTier * w * own;
   return null;
@@ -1435,7 +1433,6 @@ function nodeScore(s: GameState, b: string, kind: string, n: { good?: string; it
     // a staffed need building's next tier opens the next items: the Morale past each tier's levels (D-0300)
     case 'tier': return b === 'Dormitory' ? (freeRooms(s) <= 0 ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
       : b === 'Captive Quarters' ? (freeCells(s) <= 0 && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 55 : 20) : staffed ? 35 : 15;
-    case 'eff': return staffed ? 28 : 0;
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now
     case 'toggle': {
@@ -1522,7 +1519,7 @@ function reachWeeks(s: GameState, c: Candidate): number {
   return Math.max(0, w);
 }
 /**
- * Does this buy of a maker building bring the wall's goods closer? Research, Build, a slot or effectiveness; the yield of a
+ * Does this buy of a maker building bring the wall's goods closer? Research, Build, a slot; the yield of a
  * wall good; a tier step that a still-locked yield of a wall good waits on (planks and stone open at a maker's tier 2).
  */
 function pushes(s: GameState, c: Candidate, goods: Set<string>): boolean {
@@ -1530,7 +1527,6 @@ function pushes(s: GameState, c: Candidate, goods: Set<string>): boolean {
   const n = treeOf(c.building).find(x => x.id === c.node);
   if (!n) return false;
   if (n.kind === 'slot') return spareHands(s) > 0 && slotFull(s, c.building, n.job ?? 0);
-  if (n.kind === 'eff') return staffedBuildings(s).has(c.building);
   // E-0039 r6: a wall good or one of its recipe inputs (iron ore for iron: the base never smelted iron, the stall sold it all)
   const feeds = (x: string): boolean => goods.has(x) || [...goods].some(g => GOODS[g]?.sources.some(src => src.recipes.some(r => r.includes(x))));
   if (n.kind === 'yield') return !!n.good && feeds(n.good);

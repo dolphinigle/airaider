@@ -10,7 +10,7 @@ import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
-import { PIT, RESOURCE_GLYPH, YARD, activeNodes, activeTier, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, researchOutline, skillGlyph, treeOf, unlockedGoods } from '../../engine/index';
+import { PIT, RESOURCE_GLYPH, YARD, activeNodes, activeTier, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, unlockedGoods } from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
@@ -261,10 +261,9 @@ function Captives({ s, name, cs, send }: { s: GameState; name: string; cs: Choic
 /** 🌳 Upgrades: the card's `research` choice, opening Research on this building; the count of what it can buy now as a Badge. */
 function Upgrades({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
   const go = byId(cs, 'research');
-  const row = researchOutline(s).flatMap(g => g.rows).find(r => r.name === name);
-  if (!go || !row) return null;
-  const lines = ['Upgrades', `${row.canBuy} can buy · ∞ ${row.boosts.length} boost${row.boosts.length === 1 ? '' : 's'}`, row.best != null ? `best pays back in ${row.best} wk` : null];
-  return <span data-testid="card-upgrades"><IconBtn icon="🌳" tip={lines} badge={row.canBuy} c={go} send={c => { focusResearch(row.group, name); send(c); }} /></span>;
+  if (!go) return null;
+  const ready = buildingTree(s, name).ready; // the same count as Research's rail and the Base tile's ▲N
+  return <span data-testid="card-upgrades"><IconBtn icon="🌳" tip={['Upgrades', ready ? `▲${ready} can be bought now` : 'nothing to buy now']} badge={ready || undefined} c={go} send={c => { focusResearch(laneOf(name), name); send(c); }} /></span>;
 }
 
 export function Building({ s, cs, send, aiOn }: ScreenProps) {

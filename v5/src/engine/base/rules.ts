@@ -200,13 +200,13 @@ export const relicsInUse = (s: GameState): Relic[] => s.roster.relics.filter(r =
 
 // ------------------------------------------------------------ building mods and worker output (D-0302, D-0303)
 
-/** Building mods (they add up, D-0302): the tier-1 effectiveness node, each tier step, running toggles (`togglesRun`: their node efficiencies summed), the relic (capped). */
+/** Building mods (they add up, D-0302): the gold levels (D-0491, never dimmed: they hold no Prestige), each tier step, running toggles (`togglesRun`: their node efficiencies summed), the relic (capped). */
 export function buildingMods(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): number {
   if (isHousing(b.name)) return 0; // D-0300: housing has no effectiveness upgrades
   const relic = relicIn(s, { kind: 'building', building: b.name });
   const rel = relic && relicSlotsOpen(s) ? Math.min(P.base.relicModCap, P.base.relicModPerPoint * slotScore(relic, slotWants(s, relic.slot!))) * slotEff(s, relic.slot!) : 0;
   const ne = nodeEffs(s, b); // D-0292: each upgrade's mod at its own efficiency
-  return (act.eff ? P.base.eff1Mod * (ne.eff ?? 1) : 0) + P.base.tierStepMod * (tierWeight(act, ne) - 1) + P.base.toggleMod * togglesRun + rel;
+  return P.base.goldBranch.pct * (b.goldLevels ?? 0) + P.base.tierStepMod * (tierWeight(act, ne) - 1) + P.base.toggleMod * togglesRun + rel;
 }
 
 /**
