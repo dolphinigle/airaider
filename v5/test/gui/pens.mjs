@@ -73,9 +73,9 @@ await shot('pens-upgraded');
 
 // the captive's card and its way back to the Pens
 await click('.pcard >> nth=0 >> button:has-text("Card")');
-await page.waitForSelector('text=Skills (BASE levels)');
+await page.waitForSelector('[data-testid="captive-card"]');
 await shot('captive-card');
-await click('button:has-text("🔒 Pens")');
+await click('[data-testid="captive-lesson"] button'); // the lesson Slot opens the Pens
 await page.waitForSelector('text=Captives are free stock');
 await toBase();
 
