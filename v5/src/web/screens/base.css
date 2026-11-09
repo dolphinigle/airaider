@@ -97,7 +97,9 @@
 .research { --pr: #4d3f8f; --pr-soft: #e9e5f6; --pr-bar: #8f7fe0; --guide: #c9c0ad; }
 .research .chip { white-space: normal; }
 .rtool { position: sticky; top: calc(var(--res-top, 64px) - 6px); z-index: 6; display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; background: linear-gradient(180deg, #3a2f23, var(--bar)); color: var(--bar-ink); border-radius: 9px; padding: 8px 14px; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
-.rtool .stat b { font-size: 1rem; }
+.rtool .stat { display: grid; line-height: 1.15; }
+.rtool .stat span { font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: var(--bar-muted); }
+.rtool .stat b { font-family: var(--mono); font-size: 1rem; font-weight: 500; color: #fff; font-variant-numeric: tabular-nums; }
 .rtool .stat.proj em { font: italic 400 .78rem var(--body); color: #ffd7a8; }
 .rtool .tbtns { margin-left: auto; }
 .rtool .btn { background: #4a3c2c; color: var(--bar-ink); border-color: #8d7650; box-shadow: 0 2px 0 #1a140e; }

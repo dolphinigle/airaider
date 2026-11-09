@@ -224,19 +224,19 @@ export function installSound(): void {
   }, true);
 }
 
-// ------------------------------------------------------------ the control: mute toggle + volume
+// ------------------------------------------------------------ the control: mute toggle + volume (in the ⚙ settings drawer, shell.tsx)
 
 export function SoundControl() {
   const p = useSoundPrefs();
   const off = p.muted || p.volume <= 0;
   return (
     <span className={`snd ${off ? 'off' : ''}`}>
-      <button className="btn-small snd-btn" data-sfx="" aria-pressed={off} aria-label={off ? 'Sound off: turn on' : 'Sound on: mute'}
-        title={off ? 'Sound off (click to turn on)' : 'Sound on (click to mute)'}
+      <button type="button" className="btn small snd-btn" data-sfx="" aria-pressed={off} aria-label={off ? 'Sound off: turn on' : 'Sound on: mute'}
+        data-tip={off ? 'Sound off\nPress to turn on' : 'Sound on\nPress to mute'}
         onClick={() => { setSoundPrefs({ muted: !off, volume: p.volume <= 0 ? 0.5 : p.volume }); if (off) setTimeout(() => sfx('click'), 30); }}>
         <span className="emo">{off ? '🔇' : p.volume < 0.4 ? '🔈' : p.volume < 0.75 ? '🔉' : '🔊'}</span>
       </button>
-      <input type="range" className="snd-vol" min={0} max={100} step={5} value={Math.round(p.volume * 100)} aria-label="Volume" title={`Volume ${Math.round(p.volume * 100)}%`}
+      <input type="range" className="snd-vol" min={0} max={100} step={5} value={Math.round(p.volume * 100)} aria-label="Volume" data-tip={`Volume\n${Math.round(p.volume * 100)}%`}
         onChange={e => setSoundPrefs({ volume: Number(e.target.value) / 100, muted: false })}
         onPointerUp={() => sfx('click')} onKeyUp={() => sfx('click')} />
     </span>

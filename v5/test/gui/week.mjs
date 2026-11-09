@@ -42,8 +42,10 @@ await page.goto(URL);
 await page.evaluate(() => localStorage.removeItem('airaider.v5.save'));
 await page.reload();
 await shot('start');
+await click('[data-testid="options-btn"]'); // the seed is in the ⚙ Options drawer
 await page.fill('input.seed', SEED);
-await click('button:has-text("New game")');
+await page.keyboard.press('Escape');
+await click('[data-testid="new-game"]'); // New company
 await page.waitForSelector('.qcard');
 await shot('board');
 await click('.qcard >> nth=0');
