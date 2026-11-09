@@ -186,7 +186,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 - **Only for show:** there are always enough tiles; where a building sits never changes play. No adjacency (D-0291, D-0317).
 - **One building per tile,** placed anywhere and moved for free; the grid grows as buildings are added. "+ Build" lists what research has unlocked (D-0317, D-0320).
-- **A tile shows the building's current tier image, its name and its workers' faces;** clicking a worker reassigns them. The Job board is the main place to assign (D-0317, D-0320). Built: clicking a tile, faces included, opens its card, whose Jobs assign and unassign (Claude's reading of D-0320: work on the grid is optional).
+- **A tile shows the building's current tier image, its name and its workers' faces;** clicking a worker reassigns them. The Job board is the main place to assign (D-0317, D-0320). Built: each tile shows its Job slots, and a bench holds the mercs and thralls with no Job; a face is dragged, or tapped and then a slot or the bench tapped, and each drop sends the Job board's own unassign and assign choices, a refused one showing the engine's reason. The tile's picture, or an empty slot with nothing held, opens its card, whose Jobs assign and unassign too (D-0485).
 - **Each building has one four-tier image sheet, made once and reused** for every game; an AI theme never redraws it (D-0317).
 - **Text UI:** the grid is a list of buildings with their tier and workers; the Dormitory lists rooms with each merc and relic (D-0317, D-0318).
 
