@@ -205,7 +205,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     quest: run ? { quest: run.quest.id, title: run.quest.title, outcome: run.result ?? '' } : null,
     bubbles: [], work, made, used,
     morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
-    wages, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
+    wages, gold: { before: gold0, after: s.gold }, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
     lines: [`Gold ${gold0} → ${s.gold}.`, ...homeLines, ...hungerLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };

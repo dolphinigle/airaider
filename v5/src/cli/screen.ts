@@ -68,12 +68,13 @@ function effectOf(s: GameState, building: string, w?: { unit: string; note?: str
 const arrow = (d: number): string => (d > 0.05 ? ` ▲${r1(d)}` : d < -0.05 ? ` ▼${r1(-d)}` : '');
 const plus = (d: number): string => `${d > 0 ? '+' : d < 0 ? '−' : '±'}${Math.abs(d)}`;
 /**
- * The report's first line (the GUI's result strip): gold and Prestige with the week's change, the mercs' mean Morale and its change
- * (the week's history lines), and how many can level now (levelSummary). A week with no line before it prints the totals alone.
+ * The report's first line (the GUI's result strip): gold with the week's change (the report's gold as the week resolved, so the
+ * planning's buys are not counted), Prestige and the mercs' mean Morale with their change (the week's history lines), and how many
+ * can level now (levelSummary). An old save's report, or a week with no line before it, prints the totals alone.
  */
 function resultLine(s: GameState): string {
   const r = s.report!, h = s.history.find(x => x.week === r.week), was = s.history.find(x => x.week === r.week - 1);
-  const gold = h && was ? `gold ${plus(h.gold - was.gold)}` : `gold ${s.gold}`;
+  const gold = r.gold ? `gold ${plus(r.gold.after - r.gold.before)}` : `gold ${s.gold}`; // the week's own change, as the report's Gold line
   const pres = `◆ ${r.prestige.held}${was ? ` (${plus(r.prestige.held - was.prestigeHeld)})` : ''}`;
   const morale = h ? `Morale ${r1(h.moraleAvg)}${was ? arrow(h.moraleAvg - was.moraleAvg) : ''}` : '';
   return `Result: ${[gold, pres, morale, `${levelSummary(s).ready.length} can level`].filter(Boolean).join(' · ')}`;
