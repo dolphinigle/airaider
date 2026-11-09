@@ -34,7 +34,7 @@ const closePull = async () => {
   if (!(await ov.count())) return;
   const skip = ov.locator('button:has-text("Skip")');
   if (await skip.count() && await skip.isEnabled()) await skip.click();
-  await ov.locator('button:has-text("Keep")').click();
+  await ov.locator('[data-testid="pull-close"]').click(); // 'Meet them ▸' or 'Continue ▸' (the UI pass)
   await ov.waitFor({ state: 'detached' });
 };
 

@@ -108,7 +108,7 @@ await shot('stock-materials');
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
 await click('[data-door="roster"]');
-await page.locator('.tbl tr.click, .rcard, tr.click').first().click();
+await page.locator('.tbl tr.click, [data-testid="roster-card"] button, tr.click').first().click(); // the roster stage's portrait cards
 try { await page.waitForSelector('[data-tip^="Equipped relic"]', { timeout: 4000 }); } catch { fails.push('merc card: "Equipped relic" not shown'); } // the socket's tip
 if ((await page.locator('[data-testid="relic-socket"]').count()) < 2) fails.push('merc card: the room and equipped relic sockets are not both shown');
 await shot('merc-slots');
@@ -118,7 +118,7 @@ await click('.shead button:has-text("←")');
 await click('.shead button:has-text("←")').catch(() => {});
 await page.waitForSelector('.tile');
 await click('[data-door="unknowns"]');
-await page.waitForSelector('text=Materials');
+await page.waitForSelector('[data-testid="unknowns"]');
 await shot('unknowns');
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
