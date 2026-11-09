@@ -11,6 +11,7 @@ import { ChoiceBtn, Face, SkillChip, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { jobText } from './Board';
 import { Rest } from './parts';
+import { WhoIcons } from '../icons';
 import type { ScreenProps } from './props';
 
 type Key = 'name' | 'level' | 'power' | 'morale' | 'star';
@@ -26,7 +27,7 @@ function Row({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
   return (
     <tr className={open ? 'click' : ''} onClick={() => open && send(open)}>
       <td><Face m={m} away={away} /></td>
-      <td className="who"><b>{m.name}</b> <Stars n={unitStar(m)} />{m.thrall && <span className="chip warn">thrall</span>}{away && <span className="chip gold">away</span>}</td>
+      <td className="who"><b>{m.name}</b> <Stars n={unitStar(m)} />{m.thrall && <span className="chip warn">thrall</span>}{away && <span className="chip gold">away</span>}<div><WhoIcons m={m} /></div></td>
       <td className="num">{m.level}<span className="note small"> · {m.xp}/{xpToNext(m) === Infinity ? '–' : xpToNext(m)}</span></td>
       <td className="num">{m.thrall ? '–' : power(s, m)}</td>
       <td className="num">{m.hp}/{maxHp(m)}{m.wound ? <span className="chip warn" title="D-0451: every Medicine good was out when the squad came home: this HP carries until a week with Medicine in stock"> unhealed</span> : null}</td>

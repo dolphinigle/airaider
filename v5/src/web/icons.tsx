@@ -122,6 +122,11 @@ export function UnitIcons({ m }: { m: Merc }) {
   const { skills, traits } = unitIcons(m);
   return <span className="chips">{skills.map(k => <SkillStar key={k.name} name={k.name} star={k.star} battle={k.battle} lean={k.lean} />)}{traits.map(t => <TraitIcon key={t.name} kind={t.kind} name={t.name} lean={t.lean} />)}</span>;
 }
+/** Who a unit is as icons only (race, gender, body, marks), for under a name on the merc card and the roster; names on hover. */
+export function WhoIcons({ m }: { m: Merc }) {
+  const { traits } = unitIcons(m);
+  return traits.length ? <span className="sks who-icons">{traits.map(t => <TraitIcon key={t.name} kind={t.kind} name={t.name} lean={t.lean} />)}</span> : null;
+}
 /** A ticket in one inline run (a line of other things, the Run's banked line): kind icon, its star, its lean chips; no flavor. */
 export const TicketChips = ({ t, kindIcon, no }: { t: { kind: string; star: number; leans?: Lean[] }; kindIcon: string; no?: number }) => (
   <span className="chips"><TicketNo no={no} /><span aria-hidden="true">{kindIcon}</span>{t.kind === 'material' ? <BaseStar n={t.star} /> : <TicketStar kind={t.kind} star={t.star} size="xs" />}<LeanChips leans={t.leans ?? []} material={t.kind === 'material'} /></span>

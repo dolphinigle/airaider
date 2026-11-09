@@ -17,6 +17,7 @@ import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
 import { ScreenHead } from './common';
 import { jobText } from './Board';
 import { ATTR_DOES, ATTR_ICON, RelicSlot, Rest, traitIcon, unitOf } from './parts';
+import { WhoIcons } from '../icons';
 import type { ScreenProps } from './props';
 
 const round1 = (x: number): number => Math.round(x * 10) / 10;
@@ -135,6 +136,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
             <Face m={m} big />
             <div>
               <h2>{m.name} <Stars n={unitStar(m)} /></h2>
+              <WhoIcons m={m} />
               <p className="note">Lv {m.level} {m.thrall ? 'thrall' : 'merc'} · {jobText(s, m.id)} · joined week {m.joined}</p>
               <Profile m={m} voice />
             </div>
