@@ -45,3 +45,6 @@ v5/saves/
 
 # v5 GUI check screenshots (test/gui)
 v5/test/screens/
+
+# a symlinked node_modules (worktrees) is a file, which "node_modules/" does not match
+/v5/node_modules
