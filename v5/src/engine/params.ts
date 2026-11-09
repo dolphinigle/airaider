@@ -14,7 +14,10 @@ export const P = {
     // (balance.md: the Library costs 2) plus about 7 weeks of the Hygiene ration (the Work Yard keeps gathering it)
     // D-0478 (E-0143, E-0144): wood 9 to 16: the 9 paid the Library, the Farm and the water yield, and the Mess Hall and the second Prestige
     // building then waited on one Laborer splitting wood and water (wood at 0 from week 2 to 11 on poor seeds); 16 also pays those two
-    stock: { wood: 16, vegetables: 1.8, water: 1.8, herbs: 3, linen: 3 } as Record<string, number>,
+    // D-0480 (E-0151, B5): wood 16 to 22 and herbs 3 to 4.5: on seeds 1-40 x 12 wood still hit 0 in weeks 1-8 on 16 of 40 (the Hunter's
+    // Lodge, the Market and every tier-1 build wait on 2 WP of it) and Medicine was out 73 weeks (39 unhealed); with both 19 (9) and
+    // wood-walled 5 of 40, first rung unchanged (weeks 2-4 on 33 of 40, never week 1)
+    stock: { wood: 22, vegetables: 1.8, water: 1.8, herbs: 4.5, linen: 3 } as Record<string, number>,
     starters: 3,             // D-0298: 3 starter mercs
     // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ battle skill lean (was a 4★ unit);
     // the other starters are plain recruits (no leans). The lean's skill is a random battle skill (Claude's reading)

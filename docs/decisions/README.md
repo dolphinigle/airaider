@@ -485,4 +485,8 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0476](D-0476-output-boost-curve-kept-20-a-copy-additive-price-x1-25-a-cop.md) | "Output boost curve kept: +20% a copy additive, price x1.25 a copy from the tier base, no cap (the leftover gold sink)" | accepted | claude | 2026-11-09 |
 | [D-0477](D-0477-a-war-room-star-is-the-richer-quest-budget-40-a-star-foes-x1.md) | "A War Room star is the richer quest: budget +40% a star, foes x1.05 a star, drop half-stars +30% / +15% a star, star odds 20% a tier step" | accepted | claude | 2026-11-09 |
 | [D-0478](D-0478-opening-start-100-gold-and-16-wood-the-ladder-s-rung-0-at-30.md) | "Opening start: 100 gold and 16 wood, the ladder's rung 0 at 30 Prestige" | accepted | claude | 2026-11-09 |
+| [D-0479](D-0479-auto-player-ration-stall-buys-read-this-week-s-making-the-so.md) | "Auto-player: ration stall buys read this week's making, the soonest-out need first, and keep the other leave maker's gold" | accepted | claude | 2026-11-09 |
+| [D-0480](D-0480-opening-stock-wood-16-to-22-and-herbs-3-to-4-5-medicine-out-.md) | "Opening stock: wood 16 to 22 and herbs 3 to 4.5 (Medicine out stays rare, the opening wood wall)" | accepted | claude | 2026-11-09 |
+| [D-0481](D-0481-auto-player-the-starting-crew-is-never-dismissed.md) | "Auto-player: the starting crew is never dismissed" | accepted | claude | 2026-11-09 |
+| [D-0482](D-0482-auto-player-leave-need-rationing-counts-the-recipes-draw-and.md) | "Auto-player: leave-need rationing counts the recipes' draw and reads the Week plan's fed shares before End week" | accepted | claude | 2026-11-09 |
 <!-- index:end -->

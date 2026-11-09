@@ -24,7 +24,7 @@ import {
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD,
-  shortOf, starUpOpen, starUpRows, type StarUpRow,
+  shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -124,6 +124,8 @@ export const HABITS = {
   // D-0474 (D-0308, D-0468): Skill Star-up, the units' sink: a used skill (its Job's, a fighter's battle skill) the star holds back
   starUpCapGap: 2,        // raises a used skill's star once its BASE level is within this many levels of its star cap
   starUpKeepWeeks: 2,     // ... keeping the gold reserve, the ration base's, the top goal's (starUpAct: for a skill at its cap only while saving for it) and this many weeks of wages
+  // B5 (E-0150, BT-012, D-0468: players HATE replacing units): the starting crew is never dismissed for a better recruit (a room is bought, or the recruit passes)
+  keepStarters: true,
 };
 
 /** The bench's --profile weights (BT-009, D-0409): how much a player specs into each gold avenue's building and upgrades. */
@@ -408,7 +410,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return levelAct(s) ?? prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s);
+  return levelAct(s) ?? prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s) ?? shareGuardAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -665,7 +667,7 @@ function unknownsAct(s: GameState): Act | null {
     const hire = find(cs, { t: 'hire', unit: m.id });
     if (hire) return { at, cmd: hire.cmd };
     const room = roomAct(s);
-    const weakest = [...ro.mercs].filter(x => !s.quest.plan.squad.includes(x.id)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
+    const weakest = [...ro.mercs].filter(x => !s.quest.plan.squad.includes(x.id) && !keptStarter(x)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
     // short of fit fighters, a fighter is worth more than any home hand (no squad, no quest gold)
     const need = m.battle.length && fighterShort(s) ? HABITS.fighterNeedBonus : 0;
     const better = weakest && mercScore(m) + HABITS.onlyWorkerBonus * gapsFilled(s, m) + need > keepScore(s, weakest) + HABITS.replaceMargin;
@@ -677,6 +679,9 @@ function unknownsAct(s: GameState): Act | null {
   }
   return null;
 }
+
+/** B5 (E-0150, BT-012): a merc of the starting crew (with the game from week 1, no ticket), never dismissed while HABITS.keepStarters. */
+const keptStarter = (m: Merc): boolean => HABITS.keepStarters && m.joined <= 1 && m.ticket === null;
 
 /** The Dormitory's next room, if it can be bought now (gold reserve kept). */
 function roomAct(s: GameState): Act | null {
@@ -1089,7 +1094,9 @@ function wantedAccess(s: GameState): Map<string, Set<string>> {
       // D-0446 (E-0112): a Food good is rationed from the stock on hand only: a keeper short of even part of its share is a short
       // week (P.food.fedShare 1), and last week's making need not come again (a Farm or Kitchen on another good: seed 3 lost 7 mercs
       // in weeks 64-70 with 46 vegetables in stock, every merc 3% short of fruit)
-      const supply = (s.stock[g] ?? 0) + (leave && eaten(g) ? 0 : s.base.flows[g]?.made ?? 0);
+      // B5 (E-0149): the recipes draw before the baskets (base.md; the Week plan's "Short for the needs" reads the same), so a leave
+      // good's supply is the stock less last week's recipe draw (seed 1 week 92: the Tavern's juice ate the fruit, all 20 mercs short)
+      const supply = leave && eaten(g) ? Math.max(0, (s.stock[g] ?? 0) - (s.base.flows[g]?.drawn ?? 0)) : (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0);
       const keep = Math.floor(supply / draw + 1e-9);
       // all can have it, or nobody could (D-0426: an empty Food good comes off every basket while another Food good is in stock, so its
       // empty share does not leave everyone hungry: an item's share never moves while it stays ticked, base.md "Shortage")
@@ -1098,7 +1105,38 @@ function wantedAccess(s: GameState): Map<string, Set<string>> {
       for (const m of order.slice(keep)) { const set = off.get(m.id) ?? new Set<string>(); set.add(g); off.set(m.id, set); }
     }
   }
+  for (const k of SHARE_OFF.get(`${s.seed}:${s.week}`) ?? []) { const [u, g] = k.split('|') as [string, string]; const set = off.get(u) ?? new Set<string>(); set.add(g); off.set(u, set); }
   return off;
+}
+
+/**
+ * B5 (E-0149): the Week plan's last read before End week. The rationing above estimates each good's share; the preview knows it.
+ * While the preview shows a merc short of Food or Drink and a good of that need runs dry this week, that good comes off the
+ * least-short merc who keeps another good of the need in stock, one merc at a time (seed 5 week 58: 0.9 bread for 20 mercs,
+ * each got 90% and all 20 were short; 25 such whole-roster weeks over seeds 1-8 x 120 after week 50). Kept for the week.
+ */
+const SHARE_OFF = new Map<string, Set<string>>();
+function shareGuardAct(s: GameState): Act | null {
+  if (s.phase !== 'plan' || !s.roster.mercs.length) return null;
+  const key = `${s.seed}:${s.week}`;
+  for (const k of SHARE_OFF.keys()) if (k !== key && k.startsWith(`${s.seed}:`)) SHARE_OFF.delete(k);
+  const pv = previewWeek(s);
+  for (const need of LEAVE_NEEDS) {
+    const short = s.roster.mercs.filter(m => (pv.fed[need][m.id] ?? 1) + 1e-9 < P.food.fedShare);
+    if (!short.length) continue;
+    const eaten = (g: string): boolean => need === 'Food' ? FOOD_GOODS.has(g) : isConsumed(g);
+    const goods = [...new Set(servedItems(s, need).flatMap(i => i.goods))].filter(eaten);
+    const dry = goods.filter(g => { const x = pv.goods.find(y => y.good === g); return !!x && x.used > 1e-9 && x.after < 0.05; });
+    const streak = (m: Merc): number => (need === 'Food' ? m.hunger : m.thirst) ?? 0;
+    for (const g of dry) for (const m of [...short].sort((a, b) => streak(a) - streak(b))) {
+      if (!hasAccess(s, m.id, g) || !goods.some(x => x !== g && hasAccess(s, m.id, x) && (s.stock[x] ?? 0) > 0.3)) continue;
+      const act = listed(s, { screen: 'needs', id: need }, { t: 'access', unit: m.id, good: g, on: false });
+      if (!act) continue;
+      const set = SHARE_OFF.get(key) ?? new Set<string>(); set.add(`${m.id}|${g}`); SHARE_OFF.set(key, set);
+      return act;
+    }
+  }
+  return null;
 }
 function accessAct(s: GameState): Act | null {
   const want = wantedAccess(s);
@@ -1803,7 +1841,7 @@ function premiumBuys(s: GameState, t: { kind: string; star: number; level: numbe
   if (price > s.gold - goalGold - HABITS.premiumWeeks * weeklyWages(s)) return false;
   if (t.kind === 'recruit') {
     if (freeRooms(s) > 0) return true;
-    const weakest = s.roster.mercs.filter(m => !s.quest.plan.squad.includes(m.id)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
+    const weakest = s.roster.mercs.filter(m => !s.quest.plan.squad.includes(m.id) && !keptStarter(m)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
     // mercScore's level and star part: a recruit joins at Lv 1 whatever the ticket's level (the level prices the ticket, E-0113: at the
     // ticket's level the bot bought 3-star premiums at 1,152 gold and let them go)
     return !!weakest && keepScore(s, weakest) + HABITS.replaceMargin < 1.5 + 3 * t.star;
@@ -1832,7 +1870,9 @@ function rationAct(s: GameState): Act | null {
   // "can be bought now" is buyAct's own rule (keepsGold): a maker held back by the leave makers' gold does not hold back its stall bundle
   const makerNow = new Set(candidates(s).filter(c => !c.short.length && !c.node?.startsWith('slot') && keepsGold(s, c, c.kind === 'research' ? buildCost(c.building).gold : c.gold)) // a research only with its build's gold (and keep) in hand
     .flatMap(c => [c.ration, (c.kind === 'research' || c.kind === 'build') && c.building !== 'Mess Hall' && foodBaseDue(s).has(c.building) ? 'Food' : undefined])); // the Farm also carries Clothing (flax)
-  for (const [g, { need, draw }] of draws) {
+  // B5 (E-0148): the need that runs out soonest first (seed 101 spent its gold on a Food bundle while Drink was the one short this week)
+  const cover = (g: string, draw: number): number => ((s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0)) / Math.max(1e-9, draw);
+  for (const [g, { need, draw }] of [...draws].sort((a, b) => cover(a[0], a[1].draw) - cover(b[0], b[1].draw))) {
     if (makerNow.has(need)) continue;
     const made = isHalt(s) && halted(g) ? 0 : s.base.flows[g]?.made ?? 0;
     const weeks = rationBuyFor(s, need);
@@ -1841,9 +1881,24 @@ function rationAct(s: GameState): Act | null {
     if ((s.stock[g] ?? 0) + made >= want || (need === 'Medicine' && rationWeeks(s, need) >= weeks)) continue;
     const c = peek(s, at).find(x => x.cmd.t === 'buyWare' && s.quest.market.find(w => w.id === (x.cmd as { ware: string }).ware)?.good === g);
     const keep = goldReserve(s) * (need === 'Food' || need === 'Drink' ? 1 : 2);
-    if (c && s.gold - Number(c.preview?.price ?? 0) >= keep) return { at, cmd: c.cmd };
+    if (!c || s.gold - Number(c.preview?.price ?? 0) < keep) continue;
+    // B5 (E-0148): before paying the stall, the Jobs settle (a new maker's hand) and this week's making is read as the Week plan
+    // projects it (last week's making knows nothing of a maker built this week)
+    if (jobsAct(s)) continue;
+    const now = (s.stock[g] ?? 0) + (isHalt(s) && halted(g) ? 0 : projectedMade(s, g));
+    if (now >= want) continue;
+    // ... a bundle that only stocks ahead (this week's draw is covered) keeps the gold the other leave need's first maker still
+    // costs (seed 101: the Food bundle took the water yield's gold, the yield waited three weeks and a starter left over Drink)
+    const other = need === 'Food' ? drinkBaseGold(s) : need === 'Drink' ? (foodBaseGoal(s) ? foodMakerGold(s) : 0) : 0;
+    if (now >= draw && s.gold - Number(c.preview?.price ?? 0) < keep + other) continue;
+    return { at, cmd: c.cmd };
   }
   return null;
+}
+
+/** B5 (E-0148): units of a good this week's home work makes, as the Week plan's preview projects it (Stock's "made"). */
+function projectedMade(s: GameState, g: string): number {
+  return previewWeek(s).goods.find(x => x.good === g)?.made ?? 0;
 }
 
 /** Once War Room targeting opens: tick recruits (the main gacha, D-0291). */
