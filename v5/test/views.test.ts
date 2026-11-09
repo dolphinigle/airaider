@@ -97,11 +97,20 @@ describe('week/views: costs, the level gate, the Pit', () => {
         else { several++; expect(mats!.need).toBe(c.wp); expect(mats!.have).toBeCloseTo(materialWp(s, c.materials), 9); expect(mats!.icons.length).toBe(c.materials.length); }
         if (mats!.short) expect(mats!.tip.join(' ')).toMatch(/short/);
       }
-      // red as shortOf reads it (the seed's chip is the stock's: the Market fills it for gold, on the gold chip)
-      expect(items.filter(i => i.kind !== 'seed').some(i => i.short), n).toBe(shortOf(s, c).length > 0);
+      // red as shortOf reads it, every chip (the seed's missing units the Market sells: red only when that gold is short)
+      expect(items.some(i => i.short), n).toBe(shortOf(s, c).length > 0);
     }
     expect(one).toBeGreaterThan(0);
     expect(several).toBeGreaterThan(0);
+    // a seed the stock lacks (a research yield step's cost): the Market sells the rest, so its chip is red only when that gold is short
+    const seeded = { prestige: 0, gold: 0, wp: 0, materials: [], seed: { good: 'wood', units: 5 }, tier: 1 };
+    for (const gold of [1e6, 0]) {
+      s.gold = gold;
+      const items = costView(s, seeded), chip = items.find(i => i.kind === 'seed')!;
+      expect(chip.need).toBeGreaterThan(chip.have);
+      expect(chip.short).toBe(gold === 0);
+      expect(items.some(i => i.short)).toBe(shortOf(s, seeded).length > 0);
+    }
   });
   it("levelGate.need is canLevelUp's gate", () => {
     const s = clone(s0);

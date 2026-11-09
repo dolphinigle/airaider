@@ -189,7 +189,8 @@ const anyOf = (goods: string[]): string => `any of ${goods.slice(0, -1).join(', 
 /**
  * A cost as chips: Prestige (against free), gold (the seed's Market price for its missing units included, as pay() takes it), the
  * materials (one good: in its units, at the value pay() draws it at; several: their work value with each good's icon, against
- * materialWp), the seed good (its units against the stock; what the stock lacks the Market sells for gold). Short as shortOf reads it.
+ * materialWp), the seed good (its units against the stock; what the stock lacks the Market sells for gold, so it is short only when
+ * that gold is). Short as shortOf reads it.
  */
 export function costView(s: GameState, c: Cost): CostItem[] {
   const out: CostItem[] = [], sg = seedGold(s, c);
@@ -212,7 +213,7 @@ export function costView(s: GameState, c: Cost): CostItem[] {
   }
   if (c.seed) {
     const { good, units } = c.seed, have = s.stock[good] ?? 0;
-    out.push({ kind: 'seed', icons: [goodGlyph(good)], need: units, have, short: units > have + EPS, tip: [`${good} (the seed)`, haveLine(have, units), ...(sg ? [`the Market sells the rest for ${sg} gold`] : [])] });
+    out.push({ kind: 'seed', icons: [goodGlyph(good)], need: units, have, short: units > have + EPS && c.gold + sg > s.gold, tip: [`${good} (the seed)`, haveLine(have, units), ...(sg ? [`the Market sells the rest for ${sg} gold`] : [])] });
   }
   return out;
 }
