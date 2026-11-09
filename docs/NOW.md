@@ -63,6 +63,20 @@ No crash, no STUCK, no error event, no NaN, no negative stock; nobody left over 
 
 **B3 progression and optional content (2026-11-09): E-0143 to E-0146, decision D-0478.** D-0478 (numbers): the opening's wall was wood (the start's 9 paid the Library, the Farm and the water yield; the Mess Hall and the second Prestige building then waited on one Laborer), so `start.stock.wood` 9 to 16, `start.gold` 60 to 100 and the ladder's rung 0 32 to 30: first rung in weeks 2-4 on 7 of 8 tuning seeds (was 2; seeds 9-40 27 of 32, was 3), never week 1; Mess Hall by week 4 on 8 of 8; Morale median at week 12 1.6-3.3 on 7 of 8 (was -2 on 4); first winter felt (Food stock 4.8-16.5 at its start, 0-400 gold of Market goods) with no hungry merc-week; over 8 x 120 rungs 328 to 347 (median 40 to 43) and the currency line passes on 8 of 8 (45-58%). BT-011 on it: the ignoring player pays rungs 1-20 at the normal week (ratio 0.95-1.0) and rungs 21-60 11-23% later, behind at week 120 on 8 of 8 (my bound: tie at most before rung 20, 10-40% later after). Costs: idle gold 2% to 7% (goods-walled Tier 3/4 steps; the late surplus comes sooner), deaths 1.7 to 2.5 per 100 weeks (hard 63% of quests). Rejected: pens at build tier 1 (E-0144: gold walls 2 seeds, deaths 3.2), a boost-for-walled-goods habit (E-0145: fired on 2 seeds, idle gold unchanged), a death-aware chooser deathCost 3 (E-0146: deaths 24 to 16 but starters alive unchanged at 14/24, rungs 347 to 339, gold walls a seed). BT-012 reading (new who-left log, E-0145): dismissals are rookie churn (82, all but one Lv 1-5 within 15 weeks of hire); starters are lost to deaths of Lv 10-14 veterans on hard quests. Forge: 26 forges over 8 x 120 (first at week 40 median), Materials held 1 week at most, the forger at the threshold 100% (BT-010 holds). Pens: held between weeks (5-16 captives at the end), 84 Captive buyers filled, 118 upgrades, but Pit lessons 122 skill XP (Training Pit unstaffed 98%: its Trainer is Intimidation; designer question). Held-out seeds 101-108 untouched.
 
+**B4 independent re-bench round 1 (2026-11-09): E-0147, held-out seeds 101-108 at 6ed333e8, no changes. Verdict FAIL.** Fails:
+- the currency line, on gold: 2 of 8 normal seeds (62, 61%) and 2 of 4 requests seeds (65, 61%);
+- the opening: on seed 101 water is out in weeks 3-5 and a 4★ starter leaves over Drink in week 5, in every profile;
+- Food leaves: 1 more in 8 x 120 (seed 106, around week 112) and 5 in 3 x 240 (seed 102, weeks 230-240, whole roster hungry);
+- BT-012: starters alive 11 of 24 (8 lost to deaths of Lv 9-14 veterans);
+- BT-011: the ignoring player is earlier on rungs 6-10 (ratio 0.88) and ahead at week 120 on seed 104;
+- the first rung in weeks 2-4 on 4 of 8 (seed 101 in week 9).
+
+Holds: every other progress line, quest pay (2★ 2.0x and 3★ 2.8x the 1★, CV 0.5-0.6), deaths 2.0 per 100 weeks, the first winter (0 hungry merc-weeks), BT-010, the quest spec +24% gold over spread at equal rungs, and no crash, NaN or STUCK.
+
+CLI read of seed 105 (20 weeks): the header's "Next ◆N (k to go): reward" and the Week plan's fix links give a clear next goal each week (BT-005). But gold sat at 377-840 while linen was OUT in weeks 6-19. The calendar line reads one week ahead of the header.
+
+Next: a balancer round on the opening's water and Drink valve and the late Food supply, then re-bench on fresh held-out seeds.
+
 **Remaining, in order:**
 1. **Balance (D-0426 item 6), the main work:** quest rewards that feel exciting (near visible gold sinks, reward size and variance: BT-005, BT-006, BT-008, BT-003 spread, BT-009 two avenues), a survivable but felt first winter, no hoarding (BT-010), pens and forge semi-optional (BT-011: the ignoring player reaches every rung, later), the balance.md pass lines. Each run an experiment, re-benched on other seeds.
 2. **Then the designer playtests the night branch** (its GUI on a separate port, never 5175), and the branch is merged on the designer's word.
