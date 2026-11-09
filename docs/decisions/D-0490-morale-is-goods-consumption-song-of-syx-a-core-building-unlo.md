@@ -50,3 +50,9 @@ Claude's reading: effectiveness times workforce is the output rule of the produc
 ## Options considered
 
 - Keep "staffed" as a gate: rejected by the designer.
+
+### Corrected later (2026-11-09, designer, verbatim)
+
+> i was incorec,t worker on morale adds base WP not effectivenss. btw pls ensure you record these concepts.
+
+Item 3 above ("workers on the building only raise its effectiveness") is the statement the designer calls incorrect: on a Morale building a worker adds base WP. See D-0492 and [design/wp-model.md](../design/wp-model.md).

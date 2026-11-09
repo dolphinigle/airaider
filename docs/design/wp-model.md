@@ -1,0 +1,33 @@
+# The work-point model
+
+Every building has one key number, the work points (WP) it produces: WP = Base WP × Effectiveness. How the two parts fill differs by building kind (D-0492, refining D-0490).
+
+## The concept (designer, D-0492)
+
+- **One number per building:** the WP it produces. The UI shows it first, as a gauge, on the tile and the card; the rest is on hover. A before/after preview shows what a purchase would change.
+- **WP = Base WP × Effectiveness.** *Base WP* is what the building has to work with; *Effectiveness* is how well it turns that into output. Some effectiveness is specific (it multiplies only one part, for example one good or one source).
+- **Upgrades:** each building has its own upgrade tree (D-0491). Branches raise Base WP, raise Effectiveness, or unlock things; a node says which. The repeatable, gold-only branch raises Effectiveness.
+
+## By kind of building
+
+| Kind | Base WP | Effectiveness | What a worker does |
+|---|---|---|---|
+| **Production** (gatherers, workshops) | Zero without workers; the workers' work (W) fills it | Most upgrades and mods raise this: the usual way a production building grows | Adds W to Base WP |
+| **Prestige** | Per building: some buildings raise Base WP, some raise Effectiveness. The card says which. A built building keeps a base value unstaffed (D-0490) | Per building | Per building |
+| **Morale** (need buildings) | Goods consumption mostly feeds Base WP directly: what the mercs eat, drink, wear and use each week, by tier, variety and quantity. Supplying Food through the Mess Hall gives Base WP, not Effectiveness. The building keeps its base value unstaffed (D-0490) | Raised by upgrades, but rarely and at a high price: Morale comes mainly from consumption | A worker adds Base WP (designer, correcting D-0490 item 3, which said a worker raised Effectiveness) |
+
+## Rules
+
+1. A Morale or Prestige building stands for something as soon as it is built; staffing adds to it (D-0490).
+2. A Morale building's core job is to unlock its need; the goods consumed give the Morale (D-0490, Song of Syx; [base.md](base.md) "Morale: the six needs").
+3. The number each rule produces is the engine's, tuned by the balancer (BT-014); the sizes of a Morale worker's addition and of an Effectiveness upgrade on a Morale building are open for it.
+4. The refactor keeps today's numbers at the default settings (a golden check), then the balancer re-benches.
+5. Effect lines on Research nodes are made from data: each node says whether it raises Base WP or Effectiveness, by how much, and of what.
+
+## Today's engine (before the refactor)
+
+Output = Σ W × (1 + worker mods) × (1 + building mods) × the Prestige-short efficiency; Prestige buildings produce nothing unstaffed; Morale scores items by tier × the building's efficiency plus service points of ¼ of the workers' output ([base.md](base.md)). The refactor makes one function, `buildingWp`, return `{ base, eff, wp, parts }` for every building so output, Prestige, Morale and both UIs read the same figure.
+
+## Source
+
+Designer rulings, verbatim, in [D-0492](../decisions/D-0492-one-work-point-model-for-every-building-base-wp-times-effect.md).

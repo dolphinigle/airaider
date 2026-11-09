@@ -47,3 +47,9 @@ Status: ACCEPTED 2026-11-09 (designer, verbatim).
 ## Options considered
 
 - Keep effectiveness as one flat multiplier everywhere: rejected by the designer.
+
+### Later the same day (designer, verbatim)
+
+> i was incorec,t worker on morale adds base WP not effectivenss. btw pls ensure you record these concepts.
+
+Claude's reading: this confirms rule 4 above (a worker on a Morale building adds Base WP) and that D-0490 item 3 was the incorrect statement. The concepts are recorded in [design/wp-model.md](../design/wp-model.md), with base.md pointing to it.
