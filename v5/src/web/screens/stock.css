@@ -1,0 +1,122 @@
+/* Stock and Market (ui-language.md sections 3 and 8): the warehouse's goods tiles under their maker building, the relic and Material
+   inventory cards with their fitting-slot thumbnails, the shop's head row, ware shelves, lock banner, bag tiles and the locked sign.
+   Tokens only (tokens.css); the kit parts keep their own look (kit.css). */
+
+.st-screen .k-shead, .mk-screen .k-shead { row-gap: var(--s2); }
+.st-empty { margin: 0; padding: var(--s4) 0; color: var(--muted); font: 400 var(--t-md) var(--body); }
+
+/* ---------------------------------------------------------------- building thumbnails */
+.st-thumb { display: inline-grid; place-items: center; flex: none; overflow: hidden; border-radius: var(--r-sm); background: var(--sunk); box-shadow: inset 0 0 0 1px var(--edge); }
+.st-thumb.sm { width: var(--face-xs); height: var(--face-xs); }
+.st-thumb.md { width: var(--face-sm); height: var(--face-sm); }
+.st-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.st-thini { font: 700 var(--t-sm) var(--display); color: var(--muted); }
+.st-thic { font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); }
+
+/* ---------------------------------------------------------------- goods: groups of tiles */
+.st-groups { display: flex; flex-wrap: wrap; gap: var(--s3); align-items: flex-start; }
+.st-group { flex: 1 1 auto; max-width: 100%; box-sizing: border-box; display: grid; gap: var(--s2); padding: var(--s2) var(--s3) var(--s3); background: var(--card); border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh1); min-width: 0; }
+.st-ghead { display: flex; align-items: center; gap: var(--s2); min-width: 0; }
+.st-gname { font: 600 var(--t-sm) var(--display); color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.st-tiles { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.st-good { position: relative; display: grid; justify-items: center; align-content: center; gap: 2px; width: 64px; min-height: 64px; padding: var(--s1); box-sizing: border-box;
+  background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); transition: box-shadow var(--m-fast) var(--ease); }
+.st-good:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.st-gic { font-size: var(--i-lg); line-height: 1; font-family: "Game Emoji", var(--body); }
+.st-gn { display: inline-flex; align-items: baseline; gap: 2px; font: 700 var(--t-sm)/1 var(--mono); color: var(--ink); }
+.st-arr { font-size: var(--t-xs); }
+.st-arr.up { color: var(--ok); }
+.st-arr.down { color: var(--bad); }
+.st-wk { position: absolute; top: -8px; right: -8px; padding: 1px var(--s1); border-radius: var(--r-pill); background: var(--warn-soft); border: 1.5px solid var(--warn); color: var(--warn);
+  font: 700 var(--t-xs)/1.2 var(--mono); white-space: nowrap; }
+.st-good.red { border: 2px solid var(--bad); box-shadow: 0 0 0 2px var(--bad-soft); }
+.st-good.red .st-wk { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); }
+.st-good.lit { border: 2px solid var(--gold); box-shadow: 0 0 0 3px var(--focus); }
+
+/* ---------------------------------------------------------------- relic and Material cards */
+.st-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--s3); align-items: start; }
+.st-card { position: relative; display: grid; gap: var(--s2); padding: var(--s3); min-width: 0; background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); }
+.st-card.loose { border: 2px solid var(--gold); animation: k-glow 1.6s ease-in-out infinite; }
+.st-top { display: flex; align-items: center; gap: var(--s3); min-width: 0; }
+.st-pic { position: relative; display: grid; place-items: center; flex: none; width: var(--face-sm); height: var(--face-sm); border-radius: var(--r); background: var(--sunk); border: 1px solid var(--edge); }
+.st-picic { font-size: var(--i-xl); line-height: 1; font-family: "Game Emoji", var(--body); }
+.st-type { position: absolute; right: -6px; bottom: -6px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: var(--r-pill); background: var(--panel); border: 1.5px solid var(--edge);
+  font-size: var(--t-sm); line-height: 1; font-family: "Game Emoji", var(--body); box-shadow: var(--sh1); }
+.st-id { display: grid; gap: var(--s1); min-width: 0; }
+.st-name { font: 600 var(--t-md)/1.2 var(--display); color: var(--ink); overflow-wrap: anywhere; }
+.st-chips { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
+.st-mchips { display: grid; gap: var(--s1); }
+.st-mchips .qchips { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.st-foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); padding-top: var(--s2); border-top: 1px solid var(--hair); min-height: 40px; }
+.st-where { display: inline-flex; align-items: center; gap: var(--s2); }
+.st-pin { font-size: var(--i-sm); line-height: 1; font-family: "Game Emoji", var(--body); }
+.st-fits { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.st-fit { position: relative; display: inline-flex; align-items: center; gap: var(--s1); min-height: 40px; padding: var(--s1) var(--s2) var(--s1) var(--s1); background: var(--panel); color: var(--ink);
+  border: 1.5px solid var(--ok); border-radius: var(--r); font: inherit; cursor: pointer; transition: transform var(--m-fast) var(--ease), border-color var(--m-fast) var(--ease); }
+.st-fit:hover { transform: translateY(-1px); border-color: var(--gold); background: var(--ok-soft); }
+.st-fit:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.st-swap { font: 700 var(--t-sm)/1 var(--body); color: var(--warn); }
+.st-nofit { font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); opacity: .7; }
+
+/* ---------------------------------------------------------------- Market: the head row */
+.mk-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s2) var(--s3); min-width: 0; }
+.mk-hl { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.mk-trader { display: inline-flex; }
+.mk-trader .k-slot.s-filled { width: var(--face-sm); height: var(--face-sm); }
+.mk-fan { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.mk-fancards { display: inline-flex; padding-left: var(--s3); }
+.mk-fancards > .mk-back { margin-left: calc(-1 * var(--s3)); box-shadow: var(--sh1); }
+.mk-fancards > .mk-back:nth-child(odd) { transform: translateY(-2px); }
+.mk-fann { font: 700 var(--t-md) var(--mono); color: var(--ink); }
+
+/* an Unknown's card back (the pull screen's): the kind icon over its star row, on a dark card */
+.mk-back { display: inline-grid; justify-items: center; align-content: center; gap: 2px; flex: none; border-radius: var(--r-sm); background: var(--dark-2); border: 2px solid var(--gold-l); }
+.mk-back.md { width: 56px; height: 64px; }
+.mk-back.sm { width: 32px; height: 40px; border-width: 1.5px; }
+.mk-bkind { font-size: var(--i-lg); line-height: 1; font-family: "Game Emoji", var(--body); }
+.mk-back.sm .mk-bkind { font-size: var(--i-sm); }
+.mk-back.sm .sr { display: none; }
+
+/* ---------------------------------------------------------------- Market: the stall */
+.mk-shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: var(--s3); padding: var(--s1) 0; }
+.mk-ware { display: flex; min-width: 0; }
+.mk-ware > .k-node { width: 100%; }
+.mk-ware .k-node-pic { height: 72px; }
+.mk-ware .k-node-title { font: 700 var(--t-sm) var(--mono); }
+.mk-ware .k-node-title .chips { display: flex; flex-wrap: wrap; gap: 2px; }
+.mk-ware .k-node-eff .btn { min-width: 64px; }
+.mk-ware.prem > .k-node { border: 2px solid var(--gold); box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus) 60%, transparent), var(--sh1); }
+.mk-ware.prem .k-node-pic { background: linear-gradient(160deg, var(--focus), var(--gold)); }
+.mk-qty { font: 700 var(--t-md) var(--mono); color: var(--ink); }
+.mk-lock { display: flex; align-items: center; gap: var(--s2); margin-top: var(--s3); padding: var(--s2) var(--s3); border-radius: var(--r); background: var(--sunk); border: 1px dashed var(--edge);
+  font: 600 var(--t-sm) var(--body); color: var(--ink); }
+.mk-shelf.dim .k-node { opacity: .85; }
+
+/* ---------------------------------------------------------------- Market: no Market built */
+.mk-sign { position: relative; display: grid; place-items: center; height: 160px; overflow: hidden; border-radius: var(--r-lg); background: var(--sunk); border: 2px dashed var(--edge); }
+.mk-sign img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(.9); opacity: .45; }
+.mk-signtx { position: relative; display: inline-flex; align-items: center; gap: var(--s2); padding: var(--s2) var(--s4); border-radius: var(--r-pill); background: var(--panel); border: 1px solid var(--edge);
+  font: 600 var(--t-lg) var(--display); color: var(--ink); box-shadow: var(--sh1); }
+
+/* ---------------------------------------------------------------- Market: the bag */
+.mk-bag { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: var(--s3); }
+.mk-item { display: grid; justify-items: center; align-content: start; gap: var(--s2); padding: var(--s2); min-width: 0; background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); }
+.mk-ibody { display: grid; justify-items: center; gap: var(--s1); }
+.mk-ibody:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.mk-ipic { position: relative; display: grid; place-items: center; width: var(--face-sm); height: var(--face-sm); border-radius: var(--r); background: var(--sunk); border: 1px solid var(--edge); }
+.mk-ipin { position: absolute; top: -8px; left: -8px; }
+.mk-item .btn { min-width: 64px; }
+.mk-confirm { display: grid; gap: var(--s2); justify-items: start; font: 400 var(--t-sm) var(--body); }
+.mk-screen .k-panel .k-ptitle { min-width: 0; max-width: 100%; }
+
+@media (max-width: 700px) {
+  .st-cards { grid-template-columns: minmax(0, 1fr); }
+  .st-groups { gap: var(--s2); }
+  .st-group { padding: var(--s2); }
+  /* the Trader's shelf: one row that scrolls sideways inside the panel, never the page */
+  .mk-shelf.dim { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 112px; overflow-x: auto; overscroll-behavior-x: contain; padding-bottom: var(--s2); }
+  .mk-shelf { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); }
+  .mk-bag { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); }
+  .mk-ware .k-node-eff { padding: 0 var(--s1); }
+  .mk-ware .k-node-eff .btn, .mk-item .btn { min-width: 0; width: 100%; padding-left: var(--s1); padding-right: var(--s1); }
+}

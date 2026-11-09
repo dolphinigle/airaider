@@ -1,96 +1,215 @@
-// Market (D-0300, D-0304, D-0320, D-0329; the mock's S.market): the Trader slot (without one only the small stock sells; the
-// Trader opens the full stall and its premium tickets, and their work raises the stall's quality, never its price), the week's
-// stall (Unknowns of each kind and goods at a markup; what needs the Trader greyed with the engine's reason) with Buy, and
-// everything that sells now (relics, thralls, identified Materials, captive / material Unknowns) with Sell. Goods never sell.
+// Market (D-0300, D-0304, D-0320, D-0329; ui-language.md): a shop. The head row: the Trader Slot (the face, or empty with 🤝; its tip
+// the rule, a press the Market's card where that is listed) and the Unknowns fan with Pull all (rvall, or the one rv). The stall: a
+// shelf of ware NodeCards (a good's icon and ×qty, or an Unknown's card back; premium ones in a gold frame), each with its price
+// button (w<n>, wareOffer's price; greyed with the engine's reason in its tip); the wares that need the Trader on a second shelf
+// under one lock banner; ↻ the weekly restock. The bag: Tabs of what sells now (relics, thralls and captives, Materials, Unknowns),
+// each a tile with its price button (sell<n>); a placed relic shows 📌 and asks to confirm in a Popover. No Market built: a locked
+// shop sign, and the bag still sells. Goods never sell.
 
+import { useRef, useState, type ReactNode } from 'react';
+import type { Choice, GameState, Merc, Ticket, Ware } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { P, choices, isHalt, merchantStall, awayIds, ticketNo, unitStar } from '../../engine/index';
+import { TYPE_GLYPH, awayIds, choices, marketMult, merchantStall, slotName, ticketNo, unitStar } from '../../engine/index';
 import { traderAtWork, wareOffer } from '../../engine/roster';
-import { KIND_ICON, findChoice, goodIcon } from '../look';
-import { ChoiceBtn, Face, Stars } from '../ui';
-import { ScreenHead } from './common';
-import { Rest, relicWhere, unitOf } from './parts';
-import { IconKey, TicketChips, TicketLine } from '../icons';
+import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
+import { ChoiceBtn } from '../ui';
+import { IconKey, LeanChips, StarRow, TicketStar, starNum } from '../icons';
+import { Badge, Chip, NodeCard, Panel, Popover, PortraitCard, ScreenHead, Slot, Tabs, num, tip, type NodeState, type TipLines } from '../kit';
+import { MoreMenu } from './Stock';
 import type { ScreenProps } from './props';
+import './stock.css';
+
+type Send = ScreenProps['send'];
+
+/** An Unknown face down: its kind icon and its star (a Material's real base star; a unit ticket's label from its leans). */
+function TicketBack({ t, size = 'md' }: { t: Pick<Ticket, 'kind' | 'star'>; size?: 'sm' | 'md' }) {
+  return (
+    <span className={`mk-back ${size}`} aria-hidden="true">
+      <span className="mk-bkind">{KIND_ICON[t.kind] ?? '❔'}</span>
+      <TicketStar kind={t.kind} star={t.star} size="xs" />
+    </span>
+  );
+}
+const ticketTip = (t: Ticket, no?: number): string[] => [`${no ? `#${no} ` : ''}${cap(t.kind)} Unknown ${starNum(t.star)}`, `Lv ${t.level}`, t.text];
+
+// ------------------------------------------------------------ the head row
+
+/** The Market's Job as one Slot: the Trader's face (dimmed while away), or empty with 🤝; the rule in its tip. */
+function TraderSlot({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
+  const b = s.base.buildings.Market, job = JOBS.Market?.[0], id = b?.jobs[0]?.workers[0];
+  const m = id ? [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === id) : undefined;
+  const away = !!id && awayIds(s).includes(id);
+  const open = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Market');
+  const lines: TipLines = [
+    job?.name ?? 'Trader', m ? `${m.name}${away ? ', away on the quest' : ''}` : 'empty', `🤝 ${job?.skill ?? 'Negotiation'}`,
+    'A Trader at work opens the full stall; their work raises its quality, never its price.', open ? 'Tap to open the Market' : null,
+  ];
+  return (
+    <span className="mk-trader" data-testid="market-trader">
+      <Slot state={m ? 'filled' : 'empty'} size="sm" icon="🤝" label={job?.name ?? 'Trader'} tip={lines} onClick={open ? () => send(open) : undefined}>
+        {m && <PortraitCard m={m} size="sm" name={false} dim={away} tip={[]} />}
+      </Slot>
+    </span>
+  );
+}
+
+/** The waiting Unknowns as a fan of card backs, ×n and Pull all (the listed reveal); the met Strangers wait on the Unknowns screen. */
+function Fan({ s, cs, send, act }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'>) {
+  const reveal = cs.find(c => c.cmd.t === 'reveal'), ts = s.roster.tickets, met = s.roster.met.length, back = cs.find(c => c.id === 'back');
+  if (!reveal && !met) return null;
+  const toUnknowns = (): void => { const r = act(back!.cmd); const u = r && choices(r.state).find(c => c.cmd.t === 'open' && c.cmd.screen === 'unknowns'); if (u) act(u.cmd); };
+  return (
+    <span className="mk-fan" data-testid="market-pull">
+      {ts.length > 0 && <span className="mk-fancards" {...tip([`${ts.length} Unknown${ts.length === 1 ? '' : 's'} waiting`, 'bought here, brought home, from the Inn'])}>
+        {ts.slice(0, 5).map(t => <TicketBack key={t.id} t={t} size="sm" />)}
+      </span>}
+      {ts.length > 0 && <span className="mk-fann">❓×{ts.length}</span>}
+      {reveal && <ChoiceBtn c={reveal} send={send} kind="small go">{ts.length > 1 ? 'Pull all' : 'Open'}</ChoiceBtn>}
+      {met > 0 && back && <button type="button" className="btn small" {...tip([`${met} Stranger${met === 1 ? '' : 's'} met`, 'waiting on Unknowns'], { named: true })} onClick={toUnknowns}>🧑×{met} ›</button>}
+    </span>
+  );
+}
+
+// ------------------------------------------------------------ the stall
+
+function WareCard({ s, w, c, send }: { s: GameState; w: Ware; c: Choice | undefined; send: Send }) {
+  const o = wareOffer(s, w), trading = traderAtWork(s), t = w.ticket;
+  const state: NodeState = w.sold ? 'owned' : c ? 'ready' : 'short';
+  const winter = w.good ? marketMult(s, w.good) : 1;
+  const lines: TipLines = t ? ticketTip(t) : [
+    `${cap(w.good ?? '')} ×${num(o.qty)}`, !trading && w.small ? `${w.qty} with the Trader` : null, winter > 1 ? `winter price ×${num(winter)}` : null,
+  ];
+  return (
+    <span className={`mk-ware${w.premium ? ' prem' : ''}`}>
+      <NodeCard size="sm" state={state} testid={`ware-${w.kind}`} tip={w.premium ? [...lines, 'Premium'] : lines}
+        icon={t ? <TicketBack t={t} /> : goodIcon(w.good ?? '')}
+        badge={w.premium && !w.sold ? { kind: 'new', tip: ['Premium', 'a better star than the plain wares'] } : undefined}
+        title={t ? <LeanChips leans={t.leans} material={t.kind === 'material'} /> : <span className="mk-qty">×{num(o.qty)}</span>}
+        effect={w.sold ? undefined : <ChoiceBtn c={c} send={send} kind={`small${c ? ' go' : ''}`} why={o.why ?? 'Not now'}>🪙{o.price}</ChoiceBtn>} />
+    </span>
+  );
+}
+
+function Stall({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
+  const trading = traderAtWork(s), traders = s.base.buildings.Market?.jobs[0]?.workers.length ?? 0;
+  const ws = s.quest.market, locked = ws.filter(w => !w.sold && w.needsTrader && !trading), open = ws.filter(w => !locked.includes(w));
+  const card = (w: Ware) => <WareCard key={w.id} s={s} w={w} c={findChoice(cs, 'buyWare', x => x.ware === w.id)} send={send} />;
+  return (
+    <Panel testid="market-stall">
+      {ws.length ? <>
+        {open.length > 0 && <div className="mk-shelf">{open.map(card)}</div>}
+        {locked.length > 0 && <>
+          <div className="mk-lock" data-testid="market-lock" {...tip(['Needs the Trader', traders ? 'the Trader is away on the quest this week' : 'put a worker on the Market\'s Job'])}>
+            🔒 {locked.length} more: {traders ? 'the Trader is away' : 'put a Trader to work'}
+          </div>
+          <div className="mk-shelf dim">{locked.map(card)}</div>
+        </>}
+      </> : <p className="st-empty">🛒 Empty until the week turns</p>}
+    </Panel>
+  );
+}
+
+/** No Market built: the shop sign, locked. */
+function Sign() {
+  return (
+    <div className="mk-sign" data-testid="market-sign" {...tip(['Market', 'Research and build it to open the stall', 'Selling works without it'])}>
+      <img src={buildingImg('Market', 1)} alt="" draggable={false} onError={e => { e.currentTarget.style.visibility = 'hidden'; }} />
+      <span className="mk-signtx"><Badge kind="lock" tip={['Locked', 'Research and build the Market']} /> Build the Market</span>
+    </div>
+  );
+}
+
+// ------------------------------------------------------------ the bag
+
+type BagKey = 'relic' | 'unit' | 'material' | 'ticket';
+const BAG: { key: BagKey; icon: string; label: string }[] = [
+  { key: 'relic', icon: '🏺', label: 'Relics' }, { key: 'unit', icon: '⛓', label: 'Thralls and captives' },
+  { key: 'material', icon: '🪨', label: 'Materials' }, { key: 'ticket', icon: '❓', label: 'Unknowns' },
+];
+const bagOf = (c: Choice): BagKey => { const k = (c.cmd as { kind: string }).kind; return k === 'thrall' || k === 'captive' ? 'unit' : (k as BagKey); };
+
+/** The price button; a placed relic first asks in a small Popover (the sale pulls it out of its slot). */
+function SellBtn({ c, send, placed }: { c: Choice; send: Send; placed?: string }) {
+  const [open, setOpen] = useState(false);
+  const at = useRef<HTMLSpanElement>(null);
+  const price = `🪙${String(c.preview?.price ?? '')}`;
+  if (!placed) return <ChoiceBtn c={c} send={send} kind="small">{price}</ChoiceBtn>;
+  return (
+    <span ref={at}>
+      <button type="button" className="btn small" {...tip([c.label], { named: true })} onClick={() => setOpen(o => !o)}>{price}</button>
+      <Popover anchor={at} open={open} onClose={() => setOpen(false)} title="Sell?" testid="sell-confirm">
+        <div className="mk-confirm"><span>📌 {placed}</span><ChoiceBtn c={c} send={c2 => { setOpen(false); send(c2); }} kind="small danger">Sell {price}</ChoiceBtn></div>
+      </Popover>
+    </span>
+  );
+}
+
+function BagItem({ s, c, send }: { s: GameState; c: Choice; send: Send }) {
+  const cmd = c.cmd as { kind: string; id: string }, ro = s.roster;
+  let pic: ReactNode = null, lines: TipLines = [c.label], placed: string | undefined;
+  if (cmd.kind === 'relic') {
+    const r = ro.relics.find(x => x.id === cmd.id);
+    if (r) {
+      placed = r.slot ? slotName(s, r.slot) : undefined;
+      lines = [r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}`, `Craftsmanship ${starNum(r.craftsmanship)} · Material ${starNum(r.star)}`, placed && `placed: ${placed}`];
+      pic = <><span className="mk-ipic"><span className="st-picic" aria-hidden="true">🏺</span><span className="st-type" aria-hidden="true">{TYPE_GLYPH[r.type] ?? '🏺'}</span>
+        {placed && <span className="mk-ipin"><Badge kind="pin" tip={['Placed', placed]} /></span>}</span><StarRow n={r.craftsmanship} size="xs" tip={false} /></>;
+    }
+  } else if (cmd.kind === 'thrall' || cmd.kind === 'captive') {
+    const m: Merc | undefined = [...ro.thralls, ...ro.pens, ...ro.met].find(x => x.id === cmd.id);
+    if (m) {
+      lines = [m.name, cmd.kind === 'thrall' ? `thrall, Lv ${m.level}` : ro.met.includes(m) ? 'met Stranger, a captive if kept' : 'captive', starNum(unitStar(m))];
+      pic = <PortraitCard m={m} size="sm" name={false} stars tip={[]} />;
+    }
+  } else if (cmd.kind === 'material') {
+    const g = ro.materials.find(x => x.id === cmd.id);
+    if (g) { lines = [g.name, `Base star ${starNum(g.star)}`, `found at Lv ${g.level}`]; pic = <><span className="mk-ipic"><span className="st-picic" aria-hidden="true">🪨</span></span><StarRow n={g.star} size="xs" tip={false} /></>; }
+  } else if (cmd.kind === 'ticket') {
+    const t = ro.tickets.find(x => x.id === cmd.id);
+    if (t) { lines = [...ticketTip(t, ticketNo(s, t.id)), 'sells at its floor']; pic = <TicketBack t={t} />; }
+  }
+  return (
+    <div className="mk-item" data-testid="bag-item">
+      <span className="mk-ibody" role="img" tabIndex={0} {...tip(lines)}>{pic}</span>
+      <SellBtn c={c} send={send} placed={placed} />
+    </div>
+  );
+}
+
+function Bag({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
+  const sells = cs.filter(c => c.cmd.t === 'sell');
+  const n = (k: BagKey): number => sells.filter(c => bagOf(c) === k).length;
+  const first = BAG.find(b => n(b.key))?.key ?? 'relic';
+  const [pick, setPick] = useState<BagKey | null>(null);
+  const tab = pick && n(pick) ? pick : first;
+  return (
+    <Panel testid="market-bag" icon="🎒" title={<Tabs items={BAG.map(b => ({ key: b.key, icon: b.icon, label: b.label, count: n(b.key) }))} value={tab} onChange={k => setPick(k as BagKey)} />}>
+      {sells.length
+        ? <div className="mk-bag">{sells.filter(c => bagOf(c) === tab).map(c => <BagItem key={c.id} s={s} c={c} send={send} />)}</div>
+        : <p className="st-empty">🎒 Nothing to sell yet</p>}
+    </Panel>
+  );
+}
+
+// ------------------------------------------------------------ the screen
 
 export function Market({ s, cs, send, act }: ScreenProps) {
-  const b = s.base.buildings.Market, job = JOBS.Market?.[0], traders = b?.jobs[0]?.workers ?? [];
-  const away = new Set(awayIds(s)), trading = traderAtWork(s), merchant = merchantStall(s); // an away Trader's slot idles this week; D-0406: the Travelling Merchant's stall needs no Trader, even with no Market built
-  const sells = cs.filter(c => c.cmd.t === 'sell');
-  // X2 (E-0127): the Unknowns bought here (with every other one) open as one pull; the met Strangers then wait on Unknowns
-  const reveal = cs.find(c => c.cmd.t === 'reveal'), tickets = s.roster.tickets.length, met = s.roster.met.length;
-  const back = cs.find(c => c.id === 'back');
+  const b = s.base.buildings.Market;
+  const open = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Market');
   return (
-    <section className="screen">
-      <ScreenHead title="Market" crumb="Base › Market" cs={cs} send={send} right={<IconKey />} />
-      {(reveal || met > 0) && (
-        <div className="box" data-testid="market-pull">
-          <div className="row spread"><span>{tickets ? `${tickets} Unknown${tickets === 1 ? '' : 's'} waiting (bought here, brought home, from the Inn)` : ''}{met ? `${tickets ? ' · ' : ''}${met} Stranger${met === 1 ? '' : 's'} met, waiting on Unknowns` : ''}</span>
-          <span className="row">{reveal && <ChoiceBtn c={reveal} send={send} kind="small go">{tickets > 1 ? `Pull all ${tickets}` : 'Meet or identify it'}</ChoiceBtn>}
-            {met > 0 && back && <button type="button" className="btn small" onClick={() => { const r = act(back.cmd); const u = r && choices(r.state).find(c => c.cmd.t === 'open' && c.cmd.screen === 'unknowns'); if (u) act(u.cmd); }}>Unknowns ›</button>}</span></div>
-          {/* X2 review (E-0127): each waiting Unknown with its place number, the pull cards' "Ticket #n" */}
-          {tickets > 0 && <div className="row" style={{ columnGap: 16 }}>{s.roster.tickets.map((t, i) => <TicketChips key={t.id} t={t} no={i + 1} kindIcon={KIND_ICON[t.kind] ?? '❔'} />)}</div>}
-        </div>
-      )}
-      <div className="two">
-        <div className="box">
-          <div className="kv"><span>{job?.name ?? 'Trader'} (🤝 {job?.skill ?? 'Negotiation'})</span>
-            <span className="row end">{traders.length ? traders.map(id => <span key={id} className="row"><Face m={unitOf(s, id)} away={away.has(id)} /> {unitOf(s, id)?.name}</span>) : <><span className="empty" /> none</>}</span></div>
-          {isHalt(s) && <p className="warnline">Winter (D-0426): food costs ×{P.calendar.winterFoodMult} this week; no food is gathered.</p>}
-          <p className="note">{merchant ? `The Travelling Merchant is in town this week: ${b ? 'every ware sells with no Trader needed' : 'a one-week stall, no Market built'}. Selling always works.` : b ? 'Without a Trader only the small stock sells. A Trader on the Market\'s Job (the Job board or the Market\'s card) opens the full stall and its premium tickets; their work raises the stall\'s quality, never the price. Selling always works.' : 'No Market built: selling only. Research and build the Market to open the stall.'}</p>
-        </div>
-        <div className="box">
-          <div className="kv"><span>Gold</span><span className="mono">🪙 {s.gold}</span></div>
-          <div className="kv"><span>The stall</span><span>{s.quest.market.length ? `${s.quest.market.filter(w => !w.sold).length} wares · restocks weekly` : 'empty'}</span></div>
-        </div>
+    <section className="screen mk-screen">
+      <ScreenHead title="Market" cs={cs} send={send}
+        right={<><IconKey /><MoreMenu cs={cs} send={send} handled={['buyWare', 'sell', 'reveal']} skip={open ? [open.id] : []} testid="market-more" /></>} />
+      <div className="mk-head">
+        <span className="mk-hl">
+          {b && <TraderSlot s={s} cs={cs} send={send} />}
+          {merchantStall(s) && <Chip icon="🧳" text="Merchant" tip={['Travelling Merchant', 'every ware sells this week, no Trader needed']} />}
+          {(b || s.quest.market.length > 0) && <Chip icon="↻" tip={['Restock', 'new wares when the week turns']} />}
+        </span>
+        <Fan s={s} cs={cs} send={send} act={act} />
       </div>
-      {(b || s.quest.market.length > 0) && (
-        <div className="box">
-          <div className="row spread"><h3>{merchant ? 'The Travelling Merchant\'s stall this week' : 'The stall this week'}</h3>{!trading && !merchant && <span className="chip warn">{traders.length ? 'small stock only: the Trader is away on the quest' : 'small stock only: no Trader'}</span>}</div>
-          {s.quest.market.length ? <div className="scroll"><table className="tbl">
-            <thead><tr><th>Ware</th><th>Kind</th><th className="num">Price</th><th /></tr></thead>
-            <tbody>{s.quest.market.map(w => {
-              const c = findChoice(cs, 'buyWare', x => x.ware === w.id), o = wareOffer(s, w); // D-0329: the engine's offer and reason
-              const locked = w.needsTrader && !trading;
-              return (
-                <tr key={w.id} className={w.sold || locked ? 'dimrow' : ''}>
-                  <td>{w.ticket ? <TicketLine t={w.ticket} kindIcon={KIND_ICON[w.ticket.kind] ?? '❔'} after={w.premium && <span className="chip">premium</span>} /> : `${goodIcon(w.good ?? '')} ${o.qty} ${w.good}`}{!trading && w.small && <span className="note small"> ({w.qty} with the Trader)</span>}</td>
-                  <td className="note">{w.ticket ? `${w.ticket.kind} Unknown · Lv ${w.ticket.level}` : 'goods'}{locked && <> · {o.why}</>}</td>
-                  <td className="num">{o.price}g</td>
-                  <td>{w.sold ? <span className="chip">sold</span> : <ChoiceBtn c={c} send={send} kind="small go" why={o.why ?? 'Not now'}>{c ? 'Buy' : o.why}</ChoiceBtn>}</td>
-                </tr>
-              );
-            })}</tbody>
-          </table></div> : <p className="note">Nothing on the stall this week; it restocks when the week turns.</p>}
-        </div>
-      )}
-      <div className="box">
-        <h3>Sell</h3>
-        {sells.length ? <div className="scroll"><table className="tbl">
-          <thead><tr><th>Item</th><th>Kind</th><th className="num">Price</th><th /></tr></thead>
-          <tbody>{sells.map(c => {
-            // X2 review (D-0473 item 3): each thing drawn from itself, its star a row and a ticket's leans as chips (the label is the text UI's words)
-            const cmd = c.cmd as { kind: string; id: string }, ro = s.roster;
-            const m = cmd.kind === 'thrall' || cmd.kind === 'captive' ? [...ro.thralls, ...ro.pens, ...ro.met].find(x => x.id === cmd.id) : undefined;
-            const t = cmd.kind === 'ticket' ? ro.tickets.find(x => x.id === cmd.id) : undefined, r = cmd.kind === 'relic' ? ro.relics.find(x => x.id === cmd.id) : undefined;
-            const g = cmd.kind === 'material' ? ro.materials.find(x => x.id === cmd.id) : undefined;
-            return (
-              <tr key={c.id}>
-                <td>{t ? <TicketLine t={t} no={ticketNo(s, t.id)} kindIcon={KIND_ICON[t.kind] ?? '❔'} />
-                  : m ? <span className="row"><Face m={m} /> {m.name} <Stars n={unitStar(m)} />{ro.met.includes(m) && <span className="note small">met Stranger, a captive if kept</span>}</span>
-                  : r ? <span className="row">🏺 {r.name} <Stars n={r.star} />{r.slot && <span className="note small">placed in {relicWhere(s, r)}</span>}</span>
-                  : g ? <span className="row">🪨 {g.name} <Stars n={g.star} /></span>
-                  : c.label.replace(/^Sell /, '').replace(/ for \d+ gold$/, '')}</td>
-                <td className="note">{cmd.kind === 'ticket' ? 'Unknown, at its floor' : cmd.kind}</td>
-                <td className="num">{String(c.preview?.price ?? '')}g</td>
-                <td><ChoiceBtn c={c} send={send} kind="small">Sell</ChoiceBtn></td>
-              </tr>
-            );
-          })}</tbody>
-        </table></div> : <p className="note">Nothing to sell.</p>}
-        <p className="note small">Relics, thralls and identified Materials sell, always; recruit Strangers, mercs and goods never do (D-0300, D-0301, D-0304, D-0427).</p>
-      </div>
-      <Rest cs={cs} send={send} handled={['buyWare', 'sell', 'reveal']} />
+      {b || s.quest.market.length ? <Stall s={s} cs={cs} send={send} /> : <Sign />}
+      <Bag s={s} cs={cs} send={send} />
     </section>
   );
 }
