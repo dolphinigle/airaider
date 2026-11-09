@@ -1,0 +1,99 @@
+/* The Base map (ui-language.md; the designer's "a grid like in loop hero"): square art cells with overlays only on a ground
+   pattern, a slim door dock (left on desktop, a strip above the End-week dock on a phone), the bench strip and the End-week Dock.
+   Tokens only (tokens.css); the kit parts keep their own look (kit.css). */
+
+.bscreen { --cell: 168px; gap: var(--s3); padding-bottom: 0; }
+.bscreen > * { min-width: 0; }
+.bguide .box { padding: var(--s2) var(--s3); }
+.bguide .box .row { flex-wrap: nowrap; gap: var(--s3); min-width: 0; }
+.bguide .box .row > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--t-sm); }
+
+.bwrap { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s3); align-items: start; }
+.bdoors { position: sticky; top: var(--res-top, 64px); display: flex; flex-direction: column; gap: var(--s2); padding: var(--s2); background: var(--card);
+  border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh1); }
+.bscreen .door { display: inline-grid; padding: 0; border: 0; background: none; box-shadow: none; border-radius: var(--r); }
+.bscreen .door:hover { background: none; }
+.bmain { display: grid; gap: var(--s3); min-width: 0; }
+
+/* the bench: the units with no Job, a drop target that takes a Job away */
+.bbench { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); min-height: 48px; padding: var(--s1) var(--s3); background: var(--card);
+  border: 2px dashed var(--edge); border-radius: var(--r-lg); }
+.bbench .bb-ic { font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); }
+.bbench .bb-note { font: 600 var(--t-sm) var(--body); color: var(--muted); }
+.bbench.can { border-color: var(--ok); }
+.bbench.can.over { background: var(--ok-soft); }
+
+/* the map: fixed square cells on the ground, in the base's own order (a building never moves) */
+.bmap { display: grid; grid-template-columns: repeat(auto-fill, var(--cell)); gap: var(--s2); justify-content: start; padding: var(--s3); border-radius: var(--r-lg);
+  background-color: color-mix(in srgb, var(--sunk) 70%, var(--bg));
+  background-image: radial-gradient(color-mix(in srgb, var(--edge) 22%, transparent) 1px, transparent 1.5px),
+    repeating-linear-gradient(45deg, color-mix(in srgb, var(--hair) 50%, transparent) 0 1px, transparent 1px 14px);
+  background-size: 18px 18px, auto; border: 1px solid var(--hair); }
+.bmap .bcell { position: relative; display: block; width: var(--cell); height: var(--cell); aspect-ratio: 1; padding: 0; margin: 0; overflow: visible; text-align: left;
+  border: 0; border-radius: var(--r); background: var(--sunk); box-shadow: var(--sh1); cursor: pointer; transition: transform var(--m-fast) var(--ease), box-shadow var(--m-fast) var(--ease); }
+.bmap .bcell:hover:not(:disabled) { transform: translateY(-2px); border-color: transparent; box-shadow: var(--sh2); }
+.bmap .bcell.evt { outline: 3px solid var(--focus); outline-offset: 2px; }
+.bmap .bcell > .pic { position: absolute; inset: 0; display: block; width: 100%; height: 100%; aspect-ratio: auto; padding: 0; margin: 0; border: 1px solid var(--edge);
+  border-radius: var(--r); overflow: hidden; background: var(--sunk); cursor: pointer; }
+.bmap .bcell > .pic img { width: 100%; height: 100%; object-fit: cover; display: block; -webkit-user-drag: none; user-select: none; }
+.bmap .bcell > .pic:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.bc-noart { display: block; width: 100%; height: 100%; background: repeating-linear-gradient(45deg, var(--hair) 0 2px, var(--card) 2px 12px); }
+
+.bc-badges { position: absolute; top: var(--s1); left: var(--s1); display: inline-flex; gap: 2px; pointer-events: auto; }
+.bc-badges.right { left: auto; right: var(--s1); }
+.bc-out { position: absolute; top: var(--s1); right: var(--s1); display: inline-flex; max-width: calc(100% - var(--s2)); }
+.bc-out .k-chip { box-shadow: var(--sh1); }
+.bc-foot { position: absolute; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s1); pointer-events: none; }
+.bc-foot > * { min-width: 0; }
+.bc-slots { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 2px var(--s1); padding: 0 var(--s1); pointer-events: none; }
+.bc-slots > *, .bc-plaque > * { pointer-events: auto; }
+.bc-grp { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 2px; pointer-events: none; }
+.bc-grp > * { pointer-events: auto; }
+.bc-slots .k-slot.xs:not(.s-filled) { background: color-mix(in srgb, var(--panel) 85%, transparent); }
+.bc-slots .k-slot.xs .k-slot-ic.plus { font: 700 var(--t-sm)/1 var(--mono); color: var(--ink); }
+.bc-job { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: var(--r-pill); background: var(--dark); color: var(--dark-ink);
+  font-size: var(--t-xs); line-height: 1; font-family: "Game Emoji", var(--body); }
+.bc-more { display: inline-grid; place-items: center; min-width: 24px; height: 22px; padding: 0 var(--s1); border-radius: var(--r-pill); background: var(--dark);
+  color: var(--dark-ink); font: 700 var(--t-xs) var(--mono); align-self: center; }
+.bc-plaque { overflow: hidden; display: flex; align-items: center; gap: var(--s1); min-height: 26px; padding: 2px var(--s2); border-radius: 0 0 var(--r) var(--r);
+  background: color-mix(in srgb, var(--dark) 88%, transparent); color: var(--dark-ink); }
+.bc-plaque b { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 600 var(--t-sm)/1.2 var(--display); color: var(--dark-ink); }
+.bc-menu { display: inline-flex; margin-right: calc(-1 * var(--s1)); }
+.bc-menu .k-ibtn.sm { --bs: 24px; background: var(--dark-2); color: var(--dark-ink); border-color: var(--edge); box-shadow: none; }
+
+/* the + plot */
+.bmap .bplot { display: grid; place-items: center; background: color-mix(in srgb, var(--panel) 60%, transparent); border: 2px dashed var(--edge); box-shadow: none; }
+.bmap .bplot:hover:not(:disabled) { border-color: var(--gold); }
+.bmap .bplot:disabled { cursor: not-allowed; opacity: 1; }
+.bp-ic { font: 700 var(--t-2xl)/1 var(--body); color: var(--muted); font-family: "Game Emoji", var(--body); }
+.bmap .bplot:hover .bp-ic { color: var(--gold); }
+
+/* the Build palette */
+.bpal { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3); }
+.bpal .k-node { width: 100%; }
+
+/* the End-week Dock */
+.bdock { margin: 0 calc(-1 * var(--s4)); justify-content: flex-start; }
+.bdock .bd-grp, .bdock .bd-warn { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); min-width: 0; }
+.bdock .bd-warn { flex: 1 1 auto; justify-content: flex-end; }
+.bdock .bd-leave { display: inline-flex; }
+.bdock .bd-leave .k-pc-face { box-shadow: 0 0 0 2px var(--hp-foe-l); }
+.bdock > .btn { margin-left: auto; }
+.bghost .k-pc { filter: drop-shadow(var(--sh2)); }
+
+/* phone (ui-language.md section 8): three cells a row, the doors a strip above the dock */
+@media (max-width: 700px) {
+  .bscreen { --cell: auto; }
+  .bwrap { display: flex; flex-direction: column; gap: var(--s2); }
+  .bmain { order: 1; width: 100%; }
+  .bdoors { order: 2; position: sticky; top: auto; bottom: var(--k-dock-h, 64px); z-index: var(--z-dock); flex-direction: row; justify-content: space-between; width: 100%;
+    box-sizing: border-box; padding: var(--s1) var(--s2); background: var(--dark); border-color: var(--dark-2); border-radius: var(--r-lg) var(--r-lg) 0 0; }
+  .bmap { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: var(--s2); gap: var(--s1); }
+  .bmap .bcell { width: auto; height: auto; aspect-ratio: 1; }
+  .bc-plaque { min-height: 22px; padding: 1px var(--s1); }
+  .bc-plaque b { font-size: var(--t-xs); }
+  .bc-menu .k-ibtn.sm { --bs: 22px; }
+  .bdock { margin: 0 calc(-1 * var(--s3)); }
+  .bdock .btn.big { padding: var(--s2) var(--s3); font-size: var(--t-md); order: 1; }
+  .bdock .bd-warn { order: 2; flex-basis: 100%; justify-content: flex-start; }
+}

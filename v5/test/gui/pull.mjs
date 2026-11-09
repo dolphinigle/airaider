@@ -42,7 +42,7 @@ const grey = async name => { await page.evaluate(() => { document.documentElemen
 
 // ---- Unknowns: chips, star rows, flavor, tooltip, Icon key
 await load('pull-unknowns.json', '.tile');
-await click('.door:has-text("Unknowns")');
+await click('[data-door="unknowns"]');
 await page.waitForSelector('.k-stitle:text-is("Unknowns")'); // the crumb ("8 to reveal") is gone: the title
 check((await page.locator('.tline').count()) === 8, 'eight Unknowns, each as a ticket line');
 check((await page.locator('.tline .ln').count()) >= 8, 'lean chips on the tickets');
@@ -96,7 +96,7 @@ await shot('unknowns-met');
 
 // ---- a merc card's and the Forge's star rows
 await load('pull-unknowns.json', '.tile');
-await click('.door:has-text("Roster")');
+await click('[data-door="roster"]');
 await page.waitForSelector('.tbl');
 await shot('roster');
 await click('.tbl tbody tr >> nth=0');
@@ -106,7 +106,7 @@ await shot('merc-card');
 
 // ---- the Market: wares with chips and the pull button
 await load('pull-unknowns.json', '.tile');
-await click('.door:has-text("Market")');
+await click('[data-door="market"]');
 await page.waitForSelector('[data-testid="market-pull"]');
 check((await page.locator('.tbl .tline').count()) > 0, 'the Market lists its Unknown wares as ticket lines');
 await shot('market');
@@ -123,7 +123,7 @@ await page.waitForSelector('[data-testid="pull"]', { state: 'detached' });
 
 // ---- the careful single reveal
 await load('pull-one.json', '.tile');
-await click('.door:has-text("Unknowns")');
+await click('[data-door="unknowns"]');
 await page.waitForSelector('.k-stitle:text-is("Unknowns")'); // the crumb ("8 to reveal") is gone: the title
 await click('button:has-text("Meet")');
 await page.waitForSelector('[data-testid="careful-frames"]');
@@ -154,14 +154,14 @@ await click('[data-testid="pull-summary"] button:has-text("Keep")');
 
 // ---- the Forge
 await load('pull-unknowns.json', '.tile');
-await click('.door:has-text("Unknowns")');
+await click('[data-door="unknowns"]');
 await page.waitForSelector('.k-stitle:text-is("Unknowns")'); // the crumb ("8 to reveal") is gone: the title
 await click('button:has-text("Meet and identify all")');
 await page.waitForSelector('[data-testid="pull-grid"]');
 await click('button:has-text("Skip")');
 await click('[data-testid="pull-summary"] button:has-text("Keep")');
 await click('.shead button:has-text("←")'); // ← Back (its destination in the tip)
-const forge = page.locator('.door:has-text("Forge")');
+const forge = page.locator('[data-door="forge"]');
 if (await forge.count()) {
   await forge.first().click();
   await page.waitForTimeout(300);

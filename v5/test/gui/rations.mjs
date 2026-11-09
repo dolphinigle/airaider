@@ -39,6 +39,8 @@ const load = async (file, wait = '.tile') => {
   await click('button:has-text("Continue")');
   await page.waitForSelector(wait);
 };
+/** An element's words: its text and every tip in it (the End-week dock's warnings are icon chips with their sentence in the tip). */
+const tips = loc => loc.first().evaluate(e => [e.innerText, ...[e, ...e.querySelectorAll('[data-tip]')].map(x => x.getAttribute('data-tip') ?? '')].join(' '));
 const toBase = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); };
 
 // 1. a new game: the panel at the top left, collapsed, the five rations and the groups, each with this week's change
@@ -90,15 +92,15 @@ await shot('week3-board');
 await load('rations-thirst.json');
 check(/OUT/.test(await page.locator('[data-testid="ration-Drink"]').innerText()) && (await page.locator('[data-testid="ration-Drink"].low').count()) === 1, 'the Drink row says OUT, in red');
 const leave = page.locator('[data-testid="leaving"]');
-check((await leave.count()) === 1 && /WILL LEAVE if Drink is short this week/.test(await leave.innerText()), 'End week warns the merc will leave over Drink');
-check(/Thirsty: /.test(await page.locator('.endbar').innerText()), 'End week lists the thirsty merc');
+check((await leave.count()) === 1 && /WILL LEAVE if Drink is short this week/.test(await tips(leave)), 'End week warns the merc will leave over Drink');
+check(/Thirsty: /.test(await tips(page.locator('.endbar'))), 'End week lists the thirsty merc');
 await shot('thirst-base');
-await click('.door:has-text("Week plan")');
+await click('[data-door="weekplan"]');
 await page.waitForSelector('text=Warnings');
 check(/Thirsty \(Drink short last week\)/.test(await page.locator('section.screen').innerText()), 'the Week plan lists the thirsty');
 await shot('thirst-weekplan');
 await toBase();
-await click('.door:has-text("Needs")');
+await click('[data-door="needs"]');
 await page.waitForSelector('text=Food');
 check(/RATION ONLY/.test(await page.locator('section.screen').innerText()), 'the Needs screen says the needs draw a ration with no Morale before their buildings');
 await click('section.screen tr:has-text("Drink") button:has-text("Access")');
@@ -114,8 +116,8 @@ await shot('medicine-board');
 await click('button:has-text("Skip this week")');
 await page.waitForSelector('.tile');
 const med = page.locator('[data-testid="medicine"]');
-check((await med.count()) === 1 && /No medicine: the wounded stay wounded/.test(await med.innerText()), "End week's bar says the wounded stay wounded");
-await click('.door:has-text("Roster")');
+check((await med.count()) === 1 && /No medicine: the wounded stay wounded/.test(await tips(med)), "End week's bar says the wounded stay wounded");
+await click('[data-door="roster"]');
 await page.waitForSelector('table');
 check(/unhealed/.test(await page.locator('section.screen').innerText()), 'the Roster marks the wounded unhealed');
 await shot('medicine-roster');

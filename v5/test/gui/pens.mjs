@@ -39,7 +39,7 @@ await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
 await page.reload();
 await click('button:has-text("Continue")');
 await page.waitForSelector('.tile');
-await click('.door:has-text("Pens")');
+await click('[data-door="pens"]');
 await page.waitForSelector('text=Captives are free stock');
 await shot('pens');
 let st = await state();
@@ -80,7 +80,7 @@ await page.waitForSelector('text=Captives are free stock');
 await toBase();
 
 // the Captive buyer on the Contracts screen: sell the captive that fills it
-await click('.door:has-text("Contracts Office")');
+await click('[data-door="contracts"]');
 await page.waitForSelector('text=Captive buyer');
 await shot('contracts-buyers');
 const pick = page.locator('select[aria-label^="Sell a captive for offer"]').first();
@@ -95,7 +95,7 @@ if (await pick.count()) {
 await toBase();
 
 // Unknowns: the met captive Stranger, kept into a pen
-await click('.door:has-text("Unknowns")');
+await click('[data-door="unknowns"]');
 await page.waitForSelector('text=Just met');
 await shot('unknowns-met');
 await click('button:has-text("Keep in a pen")');
@@ -105,7 +105,7 @@ check(st.roster.pens.length === pens0 - 2, 'the met captive kept into a pen');
 await toBase();
 
 // the Yard's card opens the Pens; the Pit's card lists the lessons
-await click(".tile:has-text(\"Captives' Yard\")");
+await click(".tile:has-text(\"Captives' Yard\") .bc-menu button"); // the cell opens the Pens; its ⋯ the card
 await page.waitForSelector('text=Open the Pens');
 await shot('yard-card');
 await click('button:has-text("Open the Pens")');
@@ -115,7 +115,7 @@ await click('.tile:has-text("Training Pit")');
 await page.waitForSelector('text=Captive lessons');
 await shot('pit-card');
 await toBase();
-await click('.door:has-text("Pens")');
+await click('[data-door="pens"]');
 await page.waitForSelector('text=Captives are free stock');
 await page.setViewportSize({ width: 390, height: 800 });
 await shot('pens-phone');

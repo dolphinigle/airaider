@@ -55,7 +55,7 @@ check((await prize.count()) === 1 && /prize ◆100: a 3★ relic/.test(await pri
 await page.locator('header.gamebar').screenshot({ path: join(OUT, `n${String(++n).padStart(2, '0')}-topbar-prize.png`) });
 console.log(join(OUT, `n${String(n).padStart(2, '0')}-topbar-prize.png`));
 
-await click('.door:has-text("Unknowns")');
+await click('[data-door="unknowns"]');
 await page.waitForSelector('.k-stitle:text-is("Unknowns")'); // the crumb ("8 to reveal") is gone: the title
 check((await page.locator('.chip.rare').count()) === 2, 'the Unknowns list marks both rare Unknowns');
 check((await page.locator('[data-testid="finds"]').count()) === 0, 'no find card before a reveal');

@@ -52,7 +52,7 @@ for (const width of [1280, 1024, 420]) {
   await page.reload();
   await click('button:has-text("Continue")');
   await page.waitForSelector('.tile');
-  await click('.door:has-text("Research")');
+  await click('[data-door="research"]');
   await page.waitForSelector('.research');
 
   // 1. first visit: every group closed; the toolbar holds the meter, gold, the projection and the buttons
@@ -160,7 +160,7 @@ for (const width of [1280, 1024, 420]) {
   // 8. the Dormitory's room tile: the next room's cost and the link to Research
   await click('.shead button:has-text("←")');
   await page.waitForSelector('.tile');
-  const dorm = page.locator('.door:has-text("Dormitory")');
+  const dorm = page.locator('[data-door="dorm"]');
   if (await dorm.count()) {
     await dorm.first().click();
     await page.waitForSelector('[data-testid="room-next"]');

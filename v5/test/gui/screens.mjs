@@ -44,7 +44,8 @@ let n = 0;
 const shot = async (name, full = true) => { const f = join(OUT, `s${String(++n).padStart(2, '0')}-${name}.png`); await page.screenshot({ path: f, fullPage: full }); console.log(f); };
 const click = (sel, opts) => page.locator(sel).first().click(opts);
 const back = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); };
-const door = async (label, wait) => { await click(`.door:has-text("${label}")`); await page.waitForSelector(wait); };
+const DOOR = { 'Job board': 'jobs', Dormitory: 'dorm', 'Captive Quarters': 'cells', Pens: 'pens', Roster: 'roster', Unknowns: 'unknowns', Needs: 'needs', Stock: 'stock', Market: 'market', Research: 'research' };
+const door = async (label, wait) => { await click(`[data-door="${DOOR[label]}"]`); await page.waitForSelector(wait); }; // a dock door or a cell that opens its screen
 
 await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
@@ -63,8 +64,8 @@ for (const b of ['Work Yard', 'Mess Hall', 'War Room', 'Dormitory']) {
   await back();
 }
 await door('Dormitory', '.grid.rooms'); await shot('dorm'); await back();
-if (await page.locator('.door:has-text("Captive Quarters")').count()) { await door('Captive Quarters', '.grid.rooms'); await shot('cells'); await back(); }
-if (await page.locator('.door:has-text("Pens")').count()) { await door('Pens', '.k-stitle:text-is("Pens")'); await shot('pens'); await back(); } // D-0428: once the Captives' Yard stands
+if (await page.locator('[data-door="cells"]').count()) { await door('Captive Quarters', '.grid.rooms'); await shot('cells'); await back(); }
+if (await page.locator('[data-door="pens"]').count()) { await door('Pens', '.k-stitle:text-is("Pens")'); await shot('pens'); await back(); } // D-0428: once the Captives' Yard stands
 await door('Roster', '.tbl'); await shot('roster');
 await click('.tbl tr.click'); await page.waitForSelector('.mcard'); await shot('merc');
 await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
@@ -86,7 +87,7 @@ const card = page.locator('[data-group="Morale"] .rrow.bld .lnk:has-text("card")
 if (await card.count()) { await card.click(); await page.waitForSelector('.tierstrip'); await shot('research-card'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
 
 // the weekly path from here: board, run, reward, report
-await click('button:has-text("Quest board")'); await page.waitForSelector('.qcard');
+await click('[data-door="board"]'); await page.waitForSelector('.qcard');
 await click('.qcard >> nth=0'); await click('button:has-text("Fill the squad")'); await shot('board');
 await click('button:has-text("Confirm")'); await page.waitForSelector('.tile');
 await click('button:has-text("End week")');

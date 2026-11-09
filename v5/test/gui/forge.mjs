@@ -41,7 +41,7 @@ await page.waitForSelector('.tile');
 await shot('base');
 
 // the forge: pick the first Material, a Type an empty slot takes, a Skill quality and stars, forge
-await click('.door:has-text("Forge")');
+await click('[data-door="forge"]');
 await page.waitForSelector('[data-screen="forge"]');
 await shot('forge-shelf');
 await click('button.matcard');
@@ -78,7 +78,7 @@ else {
 // Stock: the loose relic opens the Relics tab; place it
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
-await click('.door:has-text("Stock")');
+await click('[data-door="stock"]');
 await expectText('Placed relic', 'stock relics');
 await shot('stock-relics');
 // the loose relic's card: Place here into an empty slot, or Swap one out when the forged relic took the only one
@@ -97,7 +97,7 @@ await shot('stock-materials');
 // the merc card: both relic slots with their asked Types
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
-await click('.door:has-text("Roster")');
+await click('[data-door="roster"]');
 await page.locator('.tbl tr.click, .rcard, tr.click').first().click();
 await expectText('Equipped relic', 'merc card');
 await shot('merc-slots');
@@ -106,12 +106,12 @@ await shot('merc-slots');
 await click('.shead button:has-text("←")');
 await click('.shead button:has-text("←")').catch(() => {});
 await page.waitForSelector('.tile');
-await click('.door:has-text("Unknowns")');
+await click('[data-door="unknowns"]');
 await page.waitForSelector('text=Materials');
 await shot('unknowns');
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
-await click('.door:has-text("Forge")');
+await click('[data-door="forge"]');
 await page.waitForSelector('[data-screen="forge"]');
 await click('button.matcard');
 await page.setViewportSize({ width: 390, height: 800 });

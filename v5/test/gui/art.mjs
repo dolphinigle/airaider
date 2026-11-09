@@ -56,13 +56,13 @@ await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
 await page.reload();
 await click('button:has-text("Continue")');
 await page.waitForSelector('.tile');
-await click('.door:has-text("Roster")'); await page.waitForSelector('.tbl');
+await click('[data-door="roster"]'); await page.waitForSelector('.tbl');
 await shot('roster');
 await click('.tbl tr.click'); await page.waitForSelector('.mcard');
 await shot('merc');
 await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
 
-await click('button:has-text("Quest board")'); await page.waitForSelector('.qcard');
+await click('[data-door="board"]'); await page.waitForSelector('.qcard');
 await click('.qcard:has-text("Hard"), .qcard:has-text("Medium")'); await click('button:has-text("Fill the squad")'); // a longer fight
 await click('button:has-text("Confirm")'); await page.waitForSelector('.tile');
 await click('button:has-text("End week")');
