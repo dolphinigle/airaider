@@ -64,7 +64,7 @@ export { buildingKey, costView, levelGate, levelSummary, pitXp, prestigeBar, pre
 export type { BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, PrestigeBar, PrestigeRung } from './week/views';
 export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, relicMatches, relicPrice, supplyUnit } from './contracts';
 export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
-export type { EventBanner, EventDef } from './events';
+export type { EventBanner, EventChip, EventDef } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, plainEffect, starText } from './text';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */

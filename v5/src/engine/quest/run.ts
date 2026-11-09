@@ -44,7 +44,7 @@ export function startRun(s: GameState, ev: GameEvent[]): void {
   const squad = s.quest.plan.squad.filter(id => findMerc(s, id));
   s.quest.run = {
     quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, startHp(s, findMerc(s, id)!)])), // D-0406: Dread Fog starts the squad at half HP
-    banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result: null, paid: null,
+    banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result: null, paid: null, checks: [],
   };
   const text = `The squad sets out: ${quest.title}.`;
   s.quest.run.log.push(text);
@@ -141,6 +141,8 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   if (out.kind === 'grow') { run.banked.gold += out.amount; what = `reward +${out.amount} gold`; }
   else if (out.kind === 'shrink') what = `reward −${shrink(run, out.amount)} gold`;
   else { run.result = 'failed'; what = 'the quest fails'; }
+  // the Reward screen's checks summary, from the values above (no rule reads it, no rng draw)
+  (run.checks ??= []).push({ node: idx, skill: node.skill, unit: m.id, chance: p, pass: passed, ends: run.result === 'failed' });
   const text = `${m.name} ${passed ? 'passes' : 'fails'} the ${node.skill} check (${Math.round(p * 100)}%): ${what}.`;
   aiLine(run, ev, passed ? 'pass' : 'fail', idx, m.name); // D-0309: the AI's line for what the merc did, before the engine's numbers
   run.log.push(text);

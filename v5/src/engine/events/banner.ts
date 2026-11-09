@@ -4,7 +4,7 @@
 // Pure reads of the state, recomputed each time so the stock and staffing in the answer are today's.
 
 import { P } from '../params';
-import { BUILDINGS, NEED_BUILDING } from '../data';
+import { BUILDINGS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, goodGlyph } from '../data';
 import type { GameState } from '../types';
 import { SHORTAGE_RULE, servedItems, unlockedGoods } from '../base';
 import { power } from '../fight';
@@ -20,7 +20,11 @@ export interface EventBanner {
   effects: string[];
   answer: string[];
   target: { building?: string; need?: string; goods?: string[]; screen?: 'market' | 'unknowns' | 'board' | 'stock' };
+  /** The effects as icon chips for the GUI ('⚔️ Foes +25%', '🌾 Farm +10%', '🍺 ×2 use', '📅 1 wk'), from the same event data as `effects`. */
+  chips: EventChip[];
 }
+
+export interface EventChip { icon: string; text: string; tone: 'good' | 'bad' }
 
 const r1 = (x: number): string => String(Math.round(x * 10) / 10);
 const pct = (x: number): string => `${Math.round(Math.abs(x) * 100)}%`;
@@ -101,11 +105,49 @@ function lines(s: GameState, d: EventDef, note?: string): Pick<EventBanner, 'eff
   }
 }
 
+/** A lasting event's length (every event in force ends with the week). */
+const WEEK_CHIP = (tone: EventChip['tone']): EventChip => ({ icon: '📅', text: '1 wk', tone });
+const FOES = '⚔️', MARKET = '🛒', UNKNOWN = '🎟️';
+
+/**
+ * The banner's chips: each effect as an icon and a short signed number, read from the same event data and params as `lines`.
+ * A one-shot gift (an Unknown, a recruit, a bundle of goods) has its count and no week chip; a lasting effect ends with "1 wk".
+ */
+function chips(s: GameState, d: EventDef, note?: string): EventChip[] {
+  const E = P.events, e = d.effect, tone: EventChip['tone'] = d.good ? 'good' : 'bad';
+  const c = (icon: string, text: string, t: EventChip['tone'] = tone): EventChip => ({ icon, text, tone: t });
+  const last = (...xs: EventChip[]): EventChip[] => [...xs, WEEK_CHIP(tone)];
+  switch (e.kind) {
+    case 'output': {
+      const b = s.base.buildings[e.building], made = b ? unlockedGoods(s, b) : BUILDINGS[e.building]?.base.goods ?? [];
+      return last(c(made[0] ? goodGlyph(made[0]) : RESOURCE_GLYPH.work, `${e.building} ${sign(e.dir)}${pct(E[e.tier])}`));
+    }
+    case 'drain': return last(c(NEED_GLYPH[e.need] ?? '📦', `×${r1(E.drainMult)} use`));
+    case 'free': return last(c(NEED_GLYPH[e.need] ?? '📦', 'Free'));
+    case 'freeRecruit': return [c(UNKNOWN, '+1 recruit')];
+    case 'caravan': return [c(UNKNOWN, `+${E.caravanTickets} recruit`)];
+    case 'freeUnknown': return [c(UNKNOWN, '+1 Unknown')];
+    case 'freeGoods': {
+      const m = /^(\d+) (.+) added to the stock\.$/.exec(note ?? ''); // the note dealNow wrote: "<qty> <good> added to the stock."
+      return [m ? c(goodGlyph(m[2]!), `+${m[1]} ${m[2]}`) : c('📦', '+goods')];
+    }
+    case 'foulWeather': return last(c(FOES, `Foes +${pct(E.foulWeather)}`));
+    case 'bloodMoon': return last(c(FOES, `Foes +${pct(E.bloodMoon)}`), c(FOES, `+${E.bloodMoonExtraFoes} foe a fight`));
+    case 'dreadFog': return last(c('❤️', `Start HP −${pct(1 - E.dreadFogHp)}`));
+    case 'omens': return last(c(RESOURCE_GLYPH.gold, `Quest gold +${pct(E.omensGold)}`));
+    case 'hero': return last(c(FOES, `Foes ${sign(E.heroFoes)}${pct(E.heroFoes)}`));
+    case 'washedRoad': return last(c(MARKET, `Wares −${pct(1 - E.washedRoadKeep)}`), c(UNKNOWN, 'No premium'));
+    case 'merchant': return last(c(MARKET, 'Full stall, no Trader'));
+    case 'quietRoad': return last(c('🧑', 'Inn: 0 Strangers'));
+    case 'surgeon': return last(c('🩺', `Healing ×${r1(E.surgeonMult)}`));
+  }
+}
+
 /** This week's banner entries (empty when no event is in force). Fixed order: the events as dealt. */
 export function eventBanner(s: GameState): EventBanner[] {
   return (s.events?.active ?? []).flatMap(a => {
     const d = EVENT_BY_ID[a.id];
-    return d ? [{ id: d.id, tag: d.good ? 'GOOD' as const : 'BAD' as const, title: d.title, flavor: d.flavor, ...lines(s, d, a.note) }] : [];
+    return d ? [{ id: d.id, tag: d.good ? 'GOOD' as const : 'BAD' as const, title: d.title, flavor: d.flavor, ...lines(s, d, a.note), chips: chips(s, d, a.note) }] : [];
   });
 }
 

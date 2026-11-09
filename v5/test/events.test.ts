@@ -467,6 +467,30 @@ describe('D-0406: the banner (text UI and GUI read the same lines)', () => {
       if (!e.good) expect(b!.answer[0], e.id).toMatch(/^Answer:/);
     }
   });
+  it('every event gives icon chips (a signed number each), toned by the event, with no decision id and no WP; the text lines are unchanged', () => {
+    const s = mid(2, 40);
+    for (const e of EVENTS) {
+      force(s, e.id);
+      const [b] = eventBanner(s);
+      expect(b!.chips.length, e.id).toBeGreaterThan(0);
+      for (const c of b!.chips) {
+        expect(c.icon.length, e.id).toBeGreaterThan(0);
+        expect(c.text.length, e.id).toBeGreaterThan(0);
+        expect(c.text, e.id).not.toMatch(/D-\d{4}|\bWP\b/);
+        expect(c.icon, e.id).not.toMatch(/D-\d{4}|\bWP\b/);
+        expect(c.tone, e.id).toBe(e.good ? 'good' : 'bad');
+      }
+      expect(bannerLines(s).join('\n')).not.toMatch(/📅/); // the CLI keeps its words
+    }
+    const chips = (id: string, note?: string): string[] => { force(s, id); if (note) s.events.active[0]!.note = note; return eventBanner(s)[0]!.chips.map(c => `${c.icon} ${c.text}`); };
+    expect(chips('danger.foul')).toEqual(['⚔️ Foes +25%', '📅 1 wk']);
+    expect(chips('out.farm.up.mild')[0]).toMatch(/^\S+ Farm \+10%$/);
+    expect(chips('out.farm.down.strong')[0]).toMatch(/ Farm −50%$/);
+    expect(chips('need.drink.drain')[0]).toBe('🍺 ×2 use');
+    expect(chips('boon.omens')[0]).toBe('🪙 Quest gold +25%');
+    expect(chips('boon.hero')[0]).toBe('⚔️ Foes −15%');
+    expect(chips('free.goods', '12 wood added to the stock.')).toEqual(['🪵 +12 wood']);
+  });
   it('the numbers in the lines are the params', () => {
     const s = mid(2, 40);
     const line = (id: string): string => bannerLines(force(s, id)).join('\n');
