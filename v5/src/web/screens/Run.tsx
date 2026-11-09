@@ -78,7 +78,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   const [walking, setWalking] = useState(false);
   const [ended, setEnded] = useState(!!run0?.result);
   // fight: a fight is on screen (D-0326: Retreat cuts it at `cut`, its current second: the last event's second plus the time since)
-  const ctl = useRef({ retreat: false, skip: false, speed: prefs.speed as number, fight: false, at: 0, wall: 0, cut: null as number | null });
+  const ctl = useRef({ retreat: false, skip: false, all: false, speed: prefs.speed as number, fight: false, at: 0, wall: 0, cut: null as number | null });
   ctl.current.speed = prefs.speed;
   const seq = useRef(1);
   const logEnd = useRef<HTMLDivElement | null>(null);
@@ -224,7 +224,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
           if (r) await play(cur, r.state, r.events, foes);
         }
         if (!r || r.state === cur) break;
-        ctl.current.skip = false;
+        ctl.current.skip = ctl.current.all; // Skip quest keeps skipping every node and the pause before the reward
         cur = r.state;
       }
       if (tk.dead) return;
@@ -274,7 +274,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
         <span className="note">Banked: {banked.join(' · ')}{run.banked.tickets.map(t => <span key={t.id}> · <TicketChips t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} /></span>)}{!ended && <NextNode s={view} />}</span>
         <div className="row">
           <span className="seg" aria-label="Speed">{([1, 2, 4] as const).map(n => <button key={n} type="button" aria-pressed={prefs.speed === n} onClick={() => setSpeed(n)}>{n}×</button>)}</span>
-          <button type="button" className="btn small" disabled={ended} onClick={() => { ctl.current.skip = true; }}>Skip ▸▸</button>
+          <button type="button" className="btn small" disabled={ended} title="Play the whole quest at once and go to the reward" onClick={() => { ctl.current.skip = true; ctl.current.all = true; }}>Skip quest ▸▸</button>
           {ended
             ? <button type="button" className="btn go" onClick={() => hold(false)}>See the reward ▸</button>
             : <button type="button" className="btn danger" disabled={!retreat || ctl.current.retreat} title={retreat?.label} onClick={() => {
