@@ -5,6 +5,7 @@ import { Fragment, useEffect, useState } from 'react';
 import type { GuiAi } from '../ai/browser';
 import { logTotals, prettyJson } from '../ai/log';
 import type { AiCallRecord } from '../ai/types';
+import { Modal } from './kit/frames';
 
 const SIZES = [50, 200, 1000] as const;
 const hms = (iso: string): string => new Date(iso).toLocaleTimeString([], { hour12: false });
@@ -32,11 +33,6 @@ export function AiLog({ ai, onClose }: { ai: GuiAi; onClose: () => void }) {
     void ai.history(n).then(r => { if (live) setRecs(r); });
     return () => { live = false; };
   }, [ai, n, ai.logged]);
-  useEffect(() => {
-    const k = (e: KeyboardEvent): void => { if (e.key === 'Escape') onClose(); };
-    window.addEventListener('keydown', k);
-    return () => window.removeEventListener('keydown', k);
-  }, [onClose]);
   useEffect(() => { // the running rows' elapsed seconds
     if (!running.length) return;
     const t = setInterval(() => tick(x => x + 1), 1000);
@@ -51,16 +47,8 @@ export function AiLog({ ai, onClose }: { ai: GuiAi; onClose: () => void }) {
   const flip = (k: string): void => setOpen(s => { const x = new Set(s); if (x.has(k)) x.delete(k); else x.add(k); return x; });
 
   return (
-    <div className="al-ov" onClick={onClose}>
-      <div className="ailog-panel" role="dialog" aria-label="AI log" onClick={ev => ev.stopPropagation()}>
-        <div className="al-head">
-          <span className="al-ico">🧾</span>
-          <div className="al-t">
-            <div className="al-name">AI log</div>
-            <div className="al-sub">Every AI call: what was asked, what came back. Newest first; click a row for the prompt and the answer.</div>
-          </div>
-          <button className="btn small" onClick={onClose} aria-label="Close">✕</button>
-        </div>
+    <Modal open onClose={onClose} title="AI log" icon="🧾" wide testid="ai-log">
+      <div className="ailog-panel">
         <div className="al-bar">
           <label>Kind <select value={kind} onChange={e => setKind(e.target.value)}>
             <option value="">all</option>
@@ -125,8 +113,8 @@ export function AiLog({ ai, onClose }: { ai: GuiAi; onClose: () => void }) {
             </table>
           </div>
         )}
-        <div className="al-hint">Esc or click outside to close · same log as <code>npm run -s cli -- ailog --full</code></div>
+        <div className="al-hint">CLI: <code>npm run -s cli -- ailog --full</code></div>
       </div>
-    </div>
+    </Modal>
   );
 }

@@ -66,9 +66,9 @@
 #tip b { font-size: .9rem; }
 #tip[hidden] { display: none; }
 /* icon key */
-.keyov { position: fixed; inset: 0; z-index: 120; overflow: auto; background: rgba(10, 8, 14, .62); padding: 16px; }
-.keybox { max-width: 980px; margin: 0 auto; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
-.keybox section { display: grid; gap: 6px; }
+.keybody { display: grid; gap: var(--s3); }
+.keybody section { display: grid; gap: var(--s1); }
+.keybody h3 { margin: 0; font: 600 var(--t-sm) var(--body); }
 .kgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 6px 12px; }
 .kitem { display: flex; align-items: center; gap: 8px; font-size: .86rem; min-height: 36px; }
 .kitem > .sv { width: 26px; height: 26px; }

@@ -37,6 +37,7 @@ await page.goto(URL);
 await page.locator('.ai-log-btn').first().click();
 await page.locator('.ailog-panel').waitFor();
 if (await page.locator('.al-row').count() !== 2) fail('start screen: expected 2 rows');
+if (await page.locator('.k-modal[data-testid="ai-log"] .ailog-panel').count() !== 1) fail('the AI log is not on the kit Modal');
 await page.locator('.al-row').first().click();
 if (!(await page.locator('.al-detail pre').first().textContent())?.includes('You name a mercenary')) fail('row detail: no SYSTEM text');
 await page.screenshot({ path: join(OUT, 'ailog-start.png') });
