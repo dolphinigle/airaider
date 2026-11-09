@@ -9,7 +9,7 @@ import { canLevelUp, checkPreview, estimateQuest, oddsText, goldMult, jobOf, max
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, cap, findChoice, goodIcon, pct, r1 } from '../look';
 import { ChoiceBtn, Face, Stars } from '../ui';
 import { EventBannerBox, LibraryGuide, ScreenHead } from './common';
-import { TicketLine, starNum } from '../icons';
+import { TicketLine, WhoIcons, starNum } from '../icons';
 import type { ScreenProps } from './props';
 
 const DIFF: Record<string, string> = { easy: 'e', medium: 'm', hard: 'h' };
