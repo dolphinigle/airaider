@@ -484,4 +484,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0475](D-0475-drink-is-rationed-from-the-stock-on-hand-like-food-auto-play.md) | Drink is rationed from the stock on hand like Food (auto-player habit, D-0446 extended) | accepted | claude | 2026-11-09 |
 | [D-0476](D-0476-output-boost-curve-kept-20-a-copy-additive-price-x1-25-a-cop.md) | "Output boost curve kept: +20% a copy additive, price x1.25 a copy from the tier base, no cap (the leftover gold sink)" | accepted | claude | 2026-11-09 |
 | [D-0477](D-0477-a-war-room-star-is-the-richer-quest-budget-40-a-star-foes-x1.md) | "A War Room star is the richer quest: budget +40% a star, foes x1.05 a star, drop half-stars +30% / +15% a star, star odds 20% a tier step" | accepted | claude | 2026-11-09 |
+| [D-0478](D-0478-opening-start-100-gold-and-16-wood-the-ladder-s-rung-0-at-30.md) | "Opening start: 100 gold and 16 wood, the ladder's rung 0 at 30 Prestige" | accepted | claude | 2026-11-09 |
 <!-- index:end -->

@@ -29,7 +29,7 @@ describe('D-0367: the Prestige ladder', () => {
   it('rungs rise with held; the first is a 3★ recruit Unknown, then gold and goods with a prize every fourth rung (D-0426 item 4)', () => {
     const ks = Array.from({ length: 30 }, (_, k) => rung(k));
     for (let k = 1; k < ks.length; k++) expect(ks[k]!.at).toBeGreaterThan(ks[k - 1]!.at);
-    expect(ks[0]).toMatchObject({ at: 32, kind: 'recruit', star: 3 });
+    expect(ks[0]).toMatchObject({ at: 30, kind: 'recruit', star: 3 }); // D-0478 (E-0143): rung 0 at 30, was 32
     expect(ks[1]!.at - ks[0]!.at).toBeGreaterThanOrEqual(P.prestige.ladder.afterFirst); // E-0102: rung 1 sits beyond the second Prestige source's lump
     expect(ks.slice(1, 9).map(r => r.kind)).toEqual(['gold', 'goods', 'gold', 'relic', 'gold', 'goods', 'gold', 'captive']);
     expect(ks[29]!.at).toBeGreaterThan(500);
@@ -37,9 +37,9 @@ describe('D-0367: the Prestige ladder', () => {
 
   it('a start holds below the first rung (the baseline never pays it) and the top bar names the goal', () => {
     const s = newGame({ seed: 1 });
-    expect(nextRung(s)).toMatchObject({ at: 32, left: 32 });
+    expect(nextRung(s)).toMatchObject({ at: 30, left: 30 }); // D-0478
     expect(rungsPaid(s)).toBe(0);
-    expect(topBar(s).goal).toMatchObject({ at: 32 });
+    expect(topBar(s).goal).toMatchObject({ at: 30 });
     expect(pay(s)).toEqual([]);
   });
 
@@ -86,7 +86,7 @@ describe('D-0367: the Prestige ladder', () => {
     expect(pay(s)).toHaveLength(1);
   });
 
-  it('a staffed Library alone never pays the first rung (E-0102: it holds 26 to 28 against 32); the auto-player earns it from the second Prestige source within 10 weeks', () => {
+  it('a staffed Library alone never pays the first rung (E-0102: it holds 26 to 28; D-0478: against 30); the auto-player earns it with its own buys within 10 weeks', () => {
     let s = newGame({ seed: 1 });
     const lines: string[] = [];
     let guard = 0, afterWeek1 = -1;
@@ -96,7 +96,7 @@ describe('D-0367: the Prestige ladder', () => {
       for (const l of s.report?.lines ?? []) if (/^Prestige \d+ reached/.test(l) && !lines.includes(l)) lines.push(l);
     }
     expect(afterWeek1).toBe(0);
-    expect(lines[0]).toMatch(/^Prestige 32 reached: a 3★ recruit Unknown \(see Unknowns\)\.$/);
+    expect(lines[0]).toMatch(/^Prestige 30 reached: a 3★ recruit Unknown \(see Unknowns\)\.$/);
     expect(rungsPaid(s)).toBeGreaterThanOrEqual(1);
   });
 });

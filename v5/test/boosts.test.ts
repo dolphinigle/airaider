@@ -381,8 +381,9 @@ describe('the Research outline (D-0462, engine read helpers)', () => {
 });
 
 describe('the auto-player sinks spare gold into boosts (D-0453)', () => {
-  it('buys boosts within 20 weeks on seed 2 and keeps every pick legal', () => {
-    let s = newGame({ seed: 2 }), guard = 0;
+  // D-0478 (E-0144): the new opening moved seed 2's first boost past week 120 (it spends the spare gold on its goal); seed 8's comes in week 9
+  it('buys boosts within 20 weeks on seed 8 and keeps every pick legal', () => {
+    let s = newGame({ seed: 8 }), guard = 0;
     while (s.week <= 20 && guard++ < 20000) {
       const c = autoPick(s, choices(s))!;
       const r = step(s, c.cmd);

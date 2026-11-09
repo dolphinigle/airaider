@@ -7,12 +7,14 @@
 export const P = {
   // ------------------------------------------------------------ the opening (loop.md "The opening", D-0309; balance.md "Starting state")
   start: {
-    gold: 60,                // balance.md: the Library (25 g) in week 1 + about 4 weeks of wages (3 Lv 1 mercs at 2 g)
+    gold: 100,               // D-0478 (E-0143, E-0144; BT-001, BT-002): was 60 (the Library's 25 g + about 4 weeks of wages); the poor seeds' opening waited on 25 g builds, so the Mess Hall came in weeks 8-12 and Morale sat at -2 through the first winter
     // D-0452: one tier-1 ration good per basic need (data RATION_GOOD), a clock that runs down on purpose. Placeholders for the balancer
     // (BT-005, BT-006): a ration is P.morale.basketQ (0.15) a merc a week, so the 3 starters draw 0.45 of each a week: vegetables and
     // water about 4 weeks (they run out first: mercs leave over them), herbs and linen about 7; wood is the 6 WP build wood
     // (balance.md: the Library costs 2) plus about 7 weeks of the Hygiene ration (the Work Yard keeps gathering it)
-    stock: { wood: 9, vegetables: 1.8, water: 1.8, herbs: 3, linen: 3 } as Record<string, number>,
+    // D-0478 (E-0143, E-0144): wood 9 to 16: the 9 paid the Library, the Farm and the water yield, and the Mess Hall and the second Prestige
+    // building then waited on one Laborer splitting wood and water (wood at 0 from week 2 to 11 on poor seeds); 16 also pays those two
+    stock: { wood: 16, vegetables: 1.8, water: 1.8, herbs: 3, linen: 3 } as Record<string, number>,
     starters: 3,             // D-0298: 3 starter mercs
     // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ battle skill lean (was a 4★ unit);
     // the other starters are plain recruits (no leans). The lean's skill is a random battle skill (Claude's reading)
@@ -224,7 +226,7 @@ export const P = {
     // frequent rungs (gold, goods) and every `prize` rung one of the big prizes in `prizes` order (D-0426: "a 3-star+ ticket, a relic" at
     // known milestones; D-0366: captive tickets, no Material: materials stay a later chase, D-0443). Balancer-owned numbers.
     ladder: {
-      first: 32, linear: 11, quad: 0.5, afterFirst: 16, round: 1, firstStar: 3, // BT-001/BT-005 (E-0102): 32 is above a lone staffed Library (26 to 28) so the baseline never completes it, reached with the second Prestige source in weeks 2 to 4; afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
+      first: 30, linear: 11, quad: 0.5, afterFirst: 16, round: 1, firstStar: 3, // BT-001/BT-005 (E-0102; D-0478, E-0143: was 32): 30 is above a lone staffed Library (26 to 28 in weeks 1-4) so the baseline never completes it; the Library plus two Prestige-holding buys (rooms, slot copies) reach it in weeks 2 to 4 (27 of 32 seeds; at 32 the second Prestige building, which waits on a Nature hand, set it at weeks 5-11); afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
       cycle: ['gold', 'goods', 'gold', 'prize'] as ('gold' | 'goods' | 'prize')[], // D-0426 item 4 (Claude's reading): three small rungs, then a prize (was gold, wood, captive, gold, wood, recruit)
       prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[], // D-0426 item 4, D-0443 (D-0366: no Material on the ladder): the n-th prize rung pays prizes[n % 3]; a captive pays a recruit while no pens stand (D-0428)
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's Material); +½★ each full round of the prizes, up to 4★
