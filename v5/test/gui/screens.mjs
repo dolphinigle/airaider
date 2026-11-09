@@ -79,12 +79,11 @@ await door('Stock', 'h2:has-text("Stock")'); await shot('stock');
 await click('.seg button:has-text("Relics")'); await shot('stock-relics');
 await click('.seg button:has-text("Materials")'); await shot('stock-materials'); await back();
 await door('Market', 'h2:has-text("Market")'); await shot('market'); await back();
-await door('Research', '.research'); await shot('research'); // D-0462: one outline, the Gold sinks dock
-await click('[data-group="Morale"] > button'); await shot('research-morale');
-const built = page.locator('[data-group="Morale"] .rrow.bld.st-built button.rname').first();
-if (await built.count()) { await built.click(); await shot('research-building'); }
-const card = page.locator('[data-group="Morale"] .rrow.bld .lnk:has-text("card")').first();
-if (await card.count()) { await card.click(); await page.waitForSelector('.tierstrip'); await shot('research-card'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
+await door('Research', '.research'); await shot('research'); // research-screen.md: a building's tree, Ready now, the side panel
+await click('.rs-goal[data-goal="Morale"]'); await shot('research-morale'); await click('.rs-goal[data-goal="Morale"]');
+await click('[data-testid="rs-maptoggle"]'); await page.waitForSelector('[data-testid="rs-map"]'); await shot('research-map'); await click('[data-testid="rs-maptoggle"]');
+const card = page.locator('[data-testid="rs-card"] button').first();
+if (await card.count()) { await card.click(); await page.waitForSelector('[data-testid="card-upgrades"]'); await shot('research-card'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
 
 // the weekly path from here: board, run, reward, report
 await click('[data-door="board"]'); await page.waitForSelector('.qcard');

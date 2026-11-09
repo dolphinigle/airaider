@@ -1,0 +1,160 @@
+// The Research screen's view models (docs/design/research-screen.md; engine week/research.ts): every building's tree by named
+// steps, the wording rules over every node of all 39 trees in both UIs, choice ids that match the engine's listed choices both ways,
+// the buy preview equal to the state the buy makes, the map, Ready now, the needs bar and the upkeep list.
+import { describe, expect, it } from 'vitest';
+import {
+  LANE_BUILDINGS, buildingTree, choices, everyNode, newGame, needsBar, prestigeBar, previewBuy, readyList, researchMap, step, treeNodes, upkeep, type RNode,
+} from '../src/engine';
+import { keyInfo, keyValue } from '../src/engine/week/research';
+import { BUILDINGS, JOBS } from '../src/engine/data';
+import { canWork } from '../src/engine/base/rules';
+import { BUILDING_NAMES_DATA } from '../src/engine/data/names';
+import { applyBaseCommand } from '../src/engine/base';
+import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
+import { renderScreen, textChoices } from '../src/cli/screen';
+
+function run(s: GameState, cmd: BaseCommand): void {
+  const ev: GameEvent[] = [];
+  applyBaseCommand(s, cmd, ev);
+  expect(ev.filter(e => e.t === 'error')).toEqual([]);
+}
+/** Planning on Research with the Library, the Mess Hall (a Server in it) and the Farm, plenty of gold, goods and Prestige. */
+function rich(): GameState {
+  const s = newGame({ seed: 2 });
+  s.phase = 'plan';
+  s.gold = 5000;
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s.stock[g] = 200;
+  run(s, { t: 'build', building: 'Library' });
+  s.base.prestige.held = 200;
+  for (const b of ['Mess Hall', 'Farm']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
+  s.stock.meat = 30;
+  return { ...s, screen: { name: 'research' } };
+}
+
+/** D-0491 and research-screen.md "Wording rules": what no node line, name or cost line may say. */
+const BANNED = [/\bTier\b/, /\bT[1-4]\b/, /WP of/, /\bseed\b/i, /no ◆/, /×0/, /x1\.\d/, /Effectiveness/, /\bslot\b/i];
+
+describe('every building\'s tree (D-0491: roleplaying step names, effect lines from data)', () => {
+  it('has hand-written names for all 39 buildings: a role line and three named steps, never "Tier"', () => {
+    expect(Object.keys(BUILDINGS).sort()).toEqual(Object.keys(BUILDING_NAMES_DATA).sort());
+    for (const [b, nm] of Object.entries(BUILDING_NAMES_DATA)) {
+      expect(nm.role, b).not.toBe('');
+      expect(nm.steps.map(x => x.name).every(Boolean), b).toBe(true);
+      expect(new Set(nm.steps.map(x => x.name)).size, b).toBe(3);
+      for (const x of nm.steps) for (const re of BANNED) expect(x.name, b).not.toMatch(re);
+    }
+  });
+
+  it('lays out each tree as Build, then each named step with the extras it opens, then the gold row; every node is named and has a line', () => {
+    const s = rich();
+    for (const b of LANE_BUILDINGS) {
+      const t = buildingTree(s, b);
+      expect(t.rows[0]!.tier, b).toBe(1);
+      for (const r of t.rows.slice(1)) { expect(r.step, `${b} row ${r.tier}`).not.toBeNull(); expect(r.name).toBe(BUILDING_NAMES_DATA[b]!.steps[r.tier - 2]!.name); }
+      for (const n of treeNodes(t)) { expect(n.name, `${b} ${n.key}`).not.toBe(''); expect(n.line, `${b} ${n.key}`).not.toBe(''); }
+      if (t.state !== 'built') expect(t.rows[0]!.nodes.some(n => n.branch === 'build'), b).toBe(true);
+    }
+  });
+
+  it('keeps every node\'s words to the wording rules, in the engine\'s lines and in the text UI of all 39 trees', () => {
+    const s = rich(), lines = everyNode(s).flatMap(n => [n.name, n.line, n.gate ?? '', ...n.why]);
+    for (const l of lines) for (const re of BANNED) expect(l).not.toMatch(re);
+    for (const l of everyNode(s)) expect(l.line, l.name).not.toMatch(/uses (\w[\w ]*): .*\1 /); // never "Meat uses meat"
+    for (const b of LANE_BUILDINGS) {
+      const text = renderScreen(s, textChoices(s), [b]).split('\n').filter(l => /^(\[|    \[)/.test(l)).join('\n');
+      for (const re of BANNED) expect(text, b).not.toMatch(re);
+    }
+  });
+
+  it('makes effect lines from data: a step "+15% …", a need item "+2 Food a merc while meat is in stock", a place "+1 place (n → n+1)", a yield "also …"', () => {
+    const s = rich(), mess = buildingTree(s, 'Mess Hall'), farm = buildingTree(s, 'Farm');
+    const find = (t: ReturnType<typeof buildingTree>, key: string): RNode => treeNodes(t).find(n => n.key === key)!;
+    expect(find(mess, 't2').line).toBe('+15% work · opens 4 dishes');
+    expect(find(mess, 'toggle:Meat')).toMatchObject({ name: 'Roast Meat', line: '+2 Food a merc while meat is in stock', effect: { lever: 'base', scope: 'need:Food', amount: 2, cond: 'stock' } });
+    expect(find(mess, 'toggle:Woodenware').line).toBe('+2 Food a merc · woodenware lasts');
+    expect(find(farm, 'slot0').line).toMatch(/^\+1 place \(\d+ → \d+\)$/);
+    expect(find(farm, 'yield:flax').line).toBe('also grows flax');
+    expect(find(farm, 'gold:vegetables').line).toMatch(/^vegetables \+20% a level/);
+    expect(find(buildingTree(s, 'Library'), 't2').line).toBe('+13 ◆ · +15% Prestige work · opens Oil Lamps');
+    expect(find(buildingTree(s, 'Infirmary'), 'slot1').line).toBe('+1 Patient place (1 → 2)'); // two Jobs: the Job's name stays
+  });
+});
+
+describe('choice ids both ways (D-0320 parity: every listed buy is on the screen, every ready node is listed)', () => {
+  it('a ready node\'s id is a listed choice with its command; every listed research, build, buy and boost choice is a ready node', () => {
+    const s = rich(), cs = choices(s), nodes = everyNode(s);
+    const ready = nodes.filter(n => n.state === 'ready');
+    expect(ready.length).toBeGreaterThan(10);
+    for (const n of ready) {
+      const c = cs.find(x => x.id === n.choice);
+      expect(c, `${n.building} ${n.name}`).toBeDefined();
+      expect(c!.cmd, `${n.building} ${n.name}`).toEqual(n.cmd);
+    }
+    const buys = cs.filter(c => ['research', 'build', 'buy', 'boost'].includes(c.cmd.t));
+    for (const c of buys) expect(ready.some(n => n.choice === c.id), c.id).toBe(true);
+    for (const n of nodes.filter(x => x.state !== 'ready')) expect(n.choice).toBeNull();
+  });
+
+  it('Ready now holds at most one buy per building, a goal\'s buys first', () => {
+    const s = rich(), rl = readyList(s);
+    expect(new Set(rl.map(n => n.building || 'relic')).size).toBe(rl.length);
+    const m = readyList(s, 'Morale');
+    expect(m[0]!.goals).toContain('Morale');
+  });
+
+  it('the upkeep rows are the in-use list newest first, each with its listed switch', () => {
+    const s = rich(), rows = upkeep(s), cs = choices(s);
+    expect(rows.length).toBe(s.base.prestige.entries.length);
+    expect(rows[0]!.id).toBe(s.base.prestige.entries.at(-1)!.id);
+    for (const r of rows) if (r.choice) expect(cs.some(c => c.id === r.choice), r.choice).toBe(true);
+  });
+});
+
+describe('the buy preview (research-screen.md "Honesty": the engine\'s own numbers)', () => {
+  it('equals the state the buy makes: the key number, Prestige held after this week and Prestige free', () => {
+    const s = rich();
+    for (const n of everyNode(s).filter(x => x.state === 'ready').slice(0, 12)) {
+      const p = previewBuy(s, n), t = step(s, n.cmd!).state;
+      expect(p.ok, n.name).toBe(true);
+      expect(p.held.after, n.name).toBe(prestigeBar(t).projected);
+      expect(p.free.after, n.name).toBe(t.base.prestige.held - t.base.prestige.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0));
+      if (n.building && keyInfo(n.building).kind !== 'goods') expect(p.key.after, n.name).toBeCloseTo(keyValue(t, n.building), 6);
+    }
+  });
+
+  it('Roast Meat with meat in stock raises Food a merc and the mercs\' mean Morale; a short buy previews with the gold lent', () => {
+    const s = rich();
+    const server = s.roster.mercs.find(m => canWork(m, JOBS['Mess Hall']![0]!))!;
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== server.id);
+    run(s, { t: 'assign', unit: server.id, building: 'Mess Hall', job: 0 });
+    run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
+    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!;
+    expect(meat.state).toBe('ready');
+    expect(meat.note).toBeNull();
+    const p = previewBuy(s, meat);
+    expect(p.key.label).toBe('Food');
+    expect(p.key.after).toBeGreaterThan(p.key.before);
+    expect(p.morale.after).toBeGreaterThan(p.morale.before);
+    const poor = { ...s, gold: 10 };
+    const short = treeNodes(buildingTree(poor, 'Mess Hall')).find(n => n.key === 'toggle:Fish')!;
+    expect(short.state).toBe('short');
+    expect(short.why.join(' ')).toMatch(/Need \d+ more gold/);
+    const q = previewBuy(poor, short);
+    expect(q.ok && q.topped).toBe(true);
+  });
+});
+
+describe('the map and the needs bar', () => {
+  it('the map has the five research lanes with every building once; each lane states its next price and its ramp', () => {
+    const s = rich(), m = researchMap(s);
+    expect(m.map(l => l.label)).toEqual(['Morale', 'Captives', 'Production', 'Prestige', 'Quests']);
+    expect(m.flatMap(l => l.cards.map(c => c.building)).sort()).toEqual([...LANE_BUILDINGS].sort());
+    expect(m.find(l => l.name === 'Morale')!.ramp).toBe(3);
+  });
+  it('the needs bar has the six needs, a lowest, and the Morale now and after', () => {
+    const nb = needsBar(rich());
+    expect(nb.needs.map(n => n.need)).toEqual(['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment']);
+    expect(nb.needs.filter(n => n.lowest)).toHaveLength(1);
+    expect(nb.needs.find(n => n.need === 'Drink')!.line).toMatch(/^Drink: research ◆\d+$/);
+  });
+});

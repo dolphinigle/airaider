@@ -250,8 +250,8 @@ describe('E-0042 playtest round 6 fixes', () => {
     run(s, [{ t: 'build', building: 'Library' }, { t: 'buy', building: 'Dormitory', node: 't2' }]);
     s.gold = 5;
     s = step(s, { t: 'open', screen: 'research' }).state;
-    const line = renderScreen(s, choices(s)).split('\n').find(l => l.startsWith('Relic slots:'))!;
-    expect(line).toMatch(/open · ◆\d+ .* g \(short of gold\)/);
+    const line = renderScreen(s, choices(s), ['map']).split('\n').find(l => l.includes('Relic Shelves'))!;
+    expect(line).toMatch(/\[\$\] 🏺 Relic Shelves: every building holds a relic · ◆\d+ · 🪙 \d+ \(have 5\) .* · Need \d+ more gold$/);
     expect(choices(s).some(c => c.id === 'rsrelic')).toBe(false);
   });
 
