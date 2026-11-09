@@ -35,11 +35,12 @@ export function checkPreview(s: GameState, quest: Quest, squad: string[]): { ski
 }
 
 /** Read helper (board odds, both UIs): the squad a quest's odds are shown for: the plan's when it is for this quest, else the
- *  strongest by Power, a merc resting as a Patient left out (E-0039 playtest r3/r4: the board's odds counted the bench). */
+ *  squad Auto-pick (fillSquad) would send: mercs free to go (none on a Merc loan), Patients last, then by Power
+ *  (E-0039 playtest r3/r4: the board's odds counted the bench). */
 export function shownSquad(s: GameState, quest: Quest): string[] {
   const plan = s.quest.plan;
   if (plan.quest === quest.id && plan.squad.length) return plan.squad;
-  return [...s.roster.mercs].filter(m => !resting(s, m.id)).sort((a, b) => power(s, b) - power(s, a)).slice(0, quest.size).map(m => m.id);
+  return autoOrder(s, goers(s)).slice(0, quest.size).map(m => m.id);
 }
 
 /** Read helper (board odds): the chance the squad passes every check whose failure ends the quest. The fight odds
@@ -55,6 +56,12 @@ export function newQuestState(): QuestState {
 const mercNo = (s: GameState, id: string): number => s.roster.mercs.findIndex(m => m.id === id) + 1;
 /** Mercs free to go (D-0299: thralls never quest; D-0308: a merc with no battle skill may go, for checks). */
 const goers = (s: GameState) => s.roster.mercs.filter(m => !isLoaned(s, m.id)); // a merc on a Merc loan (D-0405) is away already
+/** Auto-pick's order (fillSquad, shownSquad): Patients last (playtest round 6: Fill sent a merc one injury from death off its
+ *  Infirmary bed), then the strongest by Power, then the fewest injuries. */
+const autoOrder = (s: GameState, ms: GameState['roster']['mercs']) => {
+  const rest = (id: string): number => (resting(s, id) ? 1 : 0);
+  return [...ms].sort((a, b) => rest(a.id) - rest(b.id) || power(s, b) - power(s, a) || a.injuries.length - b.injuries.length);
+};
 const KIND_LABEL: Record<string, string> = { gold: 'gold', recruit: 'recruit Strangers', captive: 'captive Strangers', goods: 'goods' };
 
 /** Choices on the board (pick, squad, skip), the run (go, go all, retreat), the Market, Unknowns (sell) and the War Room card (target). */
@@ -144,9 +151,7 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     }
     case 'fillSquad': {
       const size = q.board.find(x => x.id === plan.quest)?.size ?? 0;
-      // as the board's odds pick: Patients last (playtest round 6: Fill sent a merc one injury from death off its Infirmary bed)
-      const rest = (id: string): number => (resting(s, id) ? 1 : 0);
-      const free = goers(s).filter(m => !plan.squad.includes(m.id)).sort((a, b) => rest(a.id) - rest(b.id) || power(s, b) - power(s, a) || a.injuries.length - b.injuries.length);
+      const free = autoOrder(s, goers(s).filter(m => !plan.squad.includes(m.id))); // as the board's odds pick (shownSquad)
       while (plan.squad.length < size && free.length) plan.squad.push(free.shift()!.id);
       return;
     }
