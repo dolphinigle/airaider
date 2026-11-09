@@ -124,8 +124,8 @@ await page.waitForSelector('.tile');
 const med = page.locator('[data-testid="medicine"]');
 check((await med.count()) === 1 && /No medicine: the wounded stay wounded/.test(await tips(med)), "End week's bar says the wounded stay wounded");
 await click('[data-door="roster"]');
-await page.waitForSelector('table');
-check(/unhealed/.test(await page.locator('section.screen').innerText()), 'the Roster marks the wounded unhealed');
+await page.waitForSelector('[data-testid="roster-cards"]');
+check((await page.locator('[data-testid="roster-cards"] [data-testid="unhealed"]').count()) >= 1, 'the Roster marks the wounded unhealed');
 await shot('medicine-roster');
 await toBase();
 

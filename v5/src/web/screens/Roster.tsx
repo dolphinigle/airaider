@@ -1,70 +1,143 @@
-// Roster (D-0320; the mock's S.roster): every merc and thrall in one table: level and XP, Power, HP, Morale or Terror with
-// the level it supports, battle skill, best work skills with stars and levels, standing Job, injuries. Sort by a column (view
-// only); a row opens the merc card; level-ups ready show their click.
+// Roster (D-0320; ui-language.md): a portrait-card grid in tabs (Mercs, Thralls, the Captives link to the pens when listed), sorted
+// by an icon Tab (view only). Each card: the face (its open choice), star row, level, ⚔ Power, an HP bar, an XP bar that turns into
+// a glowing ⤒ when the level-up choice is listed (a 🔒 with the Morale it waits on when the bar is full and Morale is short), status
+// Badges (away, injuries, hunger and thirst, level above what Morale supports, no Job) and its Job as the building's small art. Hover
+// shows the battle abilities and the two best skills as icon chips. The fallen sit in a Drawer. Numbers are the engine's (power,
+// maxHp, levelGate's XP bar and gate, hungerStatus, jobOf, awayIds).
 
 import { useState } from 'react';
-import type { GameState, Merc } from '../../engine/types';
-import { isWorkSkill } from '../../engine/data';
-import { P, captivesHeld, hungerStatus, maxHp, power, skillLevel, trainedLevel, xpToNext, unitStar } from '../../engine/index';
-import { SKILL_ICON, findChoice, r1 } from '../look';
-import { ChoiceBtn, Face, SkillChip, Stars } from '../ui';
-import { ScreenHead } from './common';
-import { jobText } from './Board';
+import type { Choice, GameState, Merc } from '../../engine/types';
+import { JOBS, isWorkSkill } from '../../engine/data';
+import { P, awayIds, hungerStatus, jobOf, levelGate, maxHp, power, skillLevel, trainedLevel, unitStar } from '../../engine/index';
+import { SKILL_ICON, buildingImg, findChoice, initials } from '../look';
+import { Chip, Drawer, Gauge, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
 import { Rest } from './parts';
-import { WhoIcons } from '../icons';
 import type { ScreenProps } from './props';
+import './roster.css';
 
-type Key = 'name' | 'level' | 'power' | 'morale' | 'star';
-const KEYS: [Key, string][] = [['level', 'Level'], ['power', 'Power'], ['morale', 'Morale'], ['star', 'Star'], ['name', 'Name']];
+type Send = ScreenProps['send'];
+type Key = 'level' | 'power' | 'morale' | 'star' | 'name';
+type Side = 'mercs' | 'thralls';
 
 /** A merc's best work skills: by star, then trained level (show only). */
 export const bestWork = (m: Merc, n = 2): string[] =>
   Object.entries(m.skills).filter(([k]) => isWorkSkill(k)).sort((a, b) => b[1]!.star - a[1]!.star || b[1]!.level - a[1]!.level).slice(0, n).map(([k]) => k);
 
-function Row({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
-  const open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id), lv = findChoice(cs, 'levelUp', c => c.unit === m.id);
-  const away = s.quest.plan.squad.includes(m.id);
+/** The building's art at its current step; its initial while the file is missing. */
+function JobArt({ name, tier }: { name: string; tier: number }) {
+  const src = buildingImg(name, tier), [bad, setBad] = useState('');
+  return bad === src ? <span className="ro-jini" aria-hidden="true">{name[0]}</span> : <img src={src} alt="" draggable={false} onError={() => setBad(src)} />;
+}
+
+/** The status badges, most urgent first (the card shows two, then `+`). */
+function badgesOf(s: GameState, m: Merc, away: boolean, frozen: string): BadgeSpec[] {
+  const bs: BadgeSpec[] = [];
+  if (away) bs.push({ kind: 'away', tip: ['Away', 'on the quest or on loan this week'] });
+  if (m.injuries.length) bs.push({ kind: 'hurt', n: m.injuries.length, tip: ['Injuries', ...m.injuries.map(i => i.name)] });
+  for (const h of hungerStatus(m)) {
+    const word = h.need === 'Food' ? 'Hungry' : 'Thirsty';
+    bs.push({ kind: h.need === 'Food' ? 'hungry' : 'thirsty', n: h.streak, tip: [`${word}${h.leaving ? ', leaving' : ''} ${h.streak}/${P.food.leaveAt}`, h.text] });
+  }
+  if (frozen) bs.push({ kind: 'warn', tip: ['Level above Morale', frozen] });
+  if (!away && !jobOf(s, m.id)) bs.push({ kind: 'idle', tip: ['No Job', 'idle at home this week'] });
+  return bs;
+}
+
+/** The hover card: the two battle abilities (a weak one half-size and grey, with ½) and the two best work skills. */
+function Peek({ m }: { m: Merc }) {
   return (
-    <tr className={open ? 'click' : ''} onClick={() => open && send(open)}>
-      <td><Face m={m} away={away} /></td>
-      <td className="who"><b>{m.name}</b> <Stars n={unitStar(m)} />{m.thrall && <span className="chip warn">thrall</span>}{away && <span className="chip gold">away</span>}<div><WhoIcons m={m} /></div></td>
-      <td className="num">{m.level}<span className="note small"> · {m.xp}/{xpToNext(m) === Infinity ? '–' : xpToNext(m)}</span></td>
-      <td className="num">{m.thrall ? '–' : power(s, m)}</td>
-      <td className="num">{m.hp}/{maxHp(m)}{m.wound ? <span className="chip warn" title="D-0451: every Medicine good was out when the squad came home: this HP carries until a week with Medicine in stock"> unhealed</span> : null}</td>
-      <td className="num">{r1(m.morale)} <span className="note small">Lv {m.moraleLevel}</span></td>
-      <td>{m.battle.map(b => <SkillChip key={b.skill} skill={b.skill} star={m.skills[b.skill]?.star} level={trainedLevel(m, b.skill)} />)}{m.weak.map(w => <span key={`weak:${w.base}`} className="skc" title={`${w.name}: a weak ability on ${w.base}, half power (D-0331)`}>{SKILL_ICON[w.base] ?? '•'} {w.name} <span className="note small">weak · {w.base} {Math.floor(skillLevel(m, w.base))}</span></span>)}</td>
-      <td><div className="skrow">{bestWork(m).map(k => <SkillChip key={k} skill={k} star={m.skills[k as keyof typeof m.skills]?.star} level={trainedLevel(m, k as Parameters<typeof trainedLevel>[1])} />)}</div></td>
-      <td className="note">{jobText(s, m.id)}</td>
-      <td>{m.injuries.length ? <span className="chip warn" title={m.injuries.map(i => i.name).join(', ')}>✚ {m.injuries.length}/3</span> : null}{hungerStatus(m).map(h => <span key={h.need} className="chip warn" title={h.text}>{h.need === 'Food' ? '🍽' : '💧'} {h.leaving ? 'leaving' : h.need === 'Food' ? 'hungry' : 'thirsty'} {h.streak}/{P.food.leaveAt}</span>)}</td>
-      <td onClick={e => e.stopPropagation()}>{lv && <ChoiceBtn c={lv} send={send} kind="small go">⤒ Lv {m.level + 1}</ChoiceBtn>}</td>
-    </tr>
+    <span className="ro-peek" aria-hidden="true">
+      <span className="ro-prow">
+        {m.battle.map(b => <Chip key={b.skill} size="sm" icon={SKILL_ICON[b.skill] ?? '•'} n={trainedLevel(m, b.skill)} tip={[b.skill, `${m.skills[b.skill]?.star ?? 0}★`]} />)}
+        {m.weak.map(w => (
+          <span key={`weak:${w.base}`} className="ro-weak" {...tip([w.name, `weak: half power, on ${w.base} ${Math.floor(skillLevel(m, w.base))}`])}>
+            <span className="ro-wic">{SKILL_ICON[w.base] ?? '•'}</span>½
+          </span>
+        ))}
+      </span>
+      <span className="ro-prow">
+        {bestWork(m).map(k => {
+          const sk = k as Parameters<typeof trainedLevel>[1];
+          return <Chip key={k} size="sm" icon={SKILL_ICON[k] ?? '•'} n={trainedLevel(m, sk)} tip={[k, `${m.skills[sk]?.star ?? 0}★`]} />;
+        })}
+      </span>
+    </span>
   );
 }
 
+/** One unit's card. */
+function Card({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; cs: Choice[]; send: Send }) {
+  const open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id), lv = findChoice(cs, 'levelUp', c => c.unit === m.id);
+  const g = levelGate(s, m), xp = g.xp, mx = maxHp(m), job = jobOf(s, m.id);
+  const stat = g.stat === 'Morale' ? '🙂' : '⛓';
+  const held = !lv && xp.full && g.need != null && g.blockedBy === 'morale' && !xp.frozen;
+  const jobName = job && (JOBS[job.building]?.length ?? 0) > 1 ? JOBS[job.building]?.[job.job]?.name : null;
+  return (
+    <div className={`ro-card${m.wound ? ' unhealed' : ''}`} data-testid="roster-card" data-unit={m.id}>
+      <PortraitCard m={m} size="md" stars dim={away} badges={badgesOf(s, m, away, xp.frozen ? xp.why : '')} bars={{ hp: { hp: m.hp, max: mx } }}
+        keyNumber={m.thrall ? undefined : <Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />}
+        c={open} send={send} tip={[]} />
+      <span className="ro-foot">
+        {job && <span className="ro-job" {...tip([job.building, jobName])}><JobArt name={job.building} tier={s.base.buildings[job.building]?.tier ?? 1} /></span>}
+        <span className="ro-xp">{lv
+          ? <button type="button" className="ro-lv" data-testid="roster-lv" onClick={() => send(lv)} {...tip(['Level up', lv.label], { named: true })}>⤒ {m.level + 1}</button>
+          : held
+            ? <Chip size="sm" icon="🔒" n={`${num(g.morale)}/${num(g.need!)}`} tone="warn"
+              tip={[`${stat} Lv ${m.level + 1} waits on ${g.stat}`, `needs ${num(g.need!)}, has ${num(g.morale)}`, `after this week ${num(g.projected)}`]} />
+            : <Gauge size="sm" tone="xp" value={xp.need == null ? 1 : xp.xp} max={xp.need ?? 1}
+              tip={['XP', xp.need == null ? 'top level' : `${num(xp.xp)} of ${num(xp.need)}`, xp.why || null]} />}</span>
+        {m.wound ? <span className="ro-unhealed" data-testid="unhealed" {...tip(['✚ Unhealed', `${m.wound} HP short of max`, 'every Medicine good was out when the squad came home; it carries until a week with Medicine in stock'])}>✚</span> : null}
+      </span>
+      <Peek m={m} />
+    </div>
+  );
+}
+
+const CAUSE: Record<string, { icon: string; word: string }> = {
+  injury: { icon: '🪦', word: 'died' }, dismissed: { icon: '🚪', word: 'dismissed' }, hunger: { icon: '🚪', word: 'left: Food short' }, thirst: { icon: '🚪', word: 'left: Drink short' },
+};
+
 export function Roster({ s, cs, send }: ScreenProps) {
   const [key, setKey] = useState<Key>('level');
+  const [side, setSide] = useState<Side>('mercs');
+  const [fallen, setFallen] = useState(false);
+  const ro = s.roster, away = new Set(awayIds(s));
+  const pens = findChoice(cs, 'open', c => c.screen === 'pens');
   const val = (m: Merc): number | string => (key === 'name' ? m.name : key === 'level' ? m.level * 1000 + m.xp : key === 'power' ? (m.thrall ? -1 : power(s, m)) : key === 'morale' ? m.morale : unitStar(m));
   const sort = (xs: Merc[]): Merc[] => [...xs].sort((a, b) => { const x = val(a), y = val(b); return typeof x === 'string' ? x.localeCompare(String(y)) : (y as number) - x; });
-  const head = <tr><th /><th>Who</th><th>Lv · XP</th><th>Power</th><th>HP</th><th>Morale</th><th>Battle</th><th>Best skills</th><th>Job</th><th /><th /></tr>;
+  const shown = side === 'thralls' && ro.thralls.length ? ro.thralls : ro.mercs;
+  const units = [
+    { key: 'mercs', icon: '🧑', label: 'Mercs', count: ro.mercs.length },
+    ...(ro.thralls.length ? [{ key: 'thralls', icon: '⛓', label: 'Thralls', count: ro.thralls.length }] : []),
+    ...(pens ? [{ key: 'captives', icon: '🔒', label: 'Captives ▸', count: ro.pens?.length ?? 0, tip: ['Captives', 'open the pens'] }] : []),
+  ];
+  const sorts = [
+    { key: 'level', icon: '⤒', tip: ['Sort by level'] }, { key: 'power', icon: '⚔', tip: ['Sort by Power'] }, { key: 'morale', icon: '🙂', tip: ['Sort by Morale'] },
+    { key: 'star', icon: '★', tip: ['Sort by stars'] }, { key: 'name', icon: 'A–Z', tip: ['Sort by name'] },
+  ];
   return (
-    <section className="screen">
-      <ScreenHead title="Roster" crumb={`Base › Roster · ${s.roster.mercs.length} mercs${s.roster.thralls.length ? `, ${s.roster.thralls.length} thralls` : ''}`} cs={cs} send={send}
-        right={<span className="seg" aria-label="Sort by">{KEYS.map(([k, l]) => <button key={k} type="button" aria-pressed={key === k} onClick={() => setKey(k)}>{l}</button>)}</span>} />
-      <div className="scroll"><table className="tbl">
-        <thead>{head}</thead>
-        <tbody>{sort(s.roster.mercs).map(m => <Row key={m.id} s={s} m={m} cs={cs} send={send} />)}</tbody>
-      </table></div>
-      {s.roster.thralls.length > 0 && (
-        <>
-          <h3>Thralls</h3>
-          <div className="scroll"><table className="tbl">
-            <thead><tr><th /><th>Who</th><th>Lv · XP</th><th>Power</th><th>HP</th><th>Terror</th><th>Battle</th><th>Best skills</th><th>Job</th><th /><th /></tr></thead>
-            <tbody>{sort(s.roster.thralls).map(m => <Row key={m.id} s={s} m={m} cs={cs} send={send} />)}</tbody>
-          </table></div>
-        </>
-      )}
-      {captivesHeld(s) && <p className="note">🔒 {captivesHeld(s)}</p>}
-      {s.roster.fallen.length > 0 && <p className="note">Gone: {s.roster.fallen.map(f => `${f.name} (${f.cause === 'injury' ? 'died' : f.cause === 'hunger' ? 'left: Food short' : f.cause === 'thirst' ? 'left: Drink short' : 'dismissed'}, week ${f.week})`).join(' · ')}</p>}
+    <section className="screen roster" data-testid="roster">
+      <ScreenHead title="Roster" cs={cs} send={send} right={<Tabs items={sorts} value={key} onChange={k => setKey(k as Key)} />} />
+      <div className="ro-bar">
+        <Tabs items={units} value={shown === ro.thralls ? 'thralls' : 'mercs'} onChange={k => (k === 'captives' ? pens && send(pens) : setSide(k as Side))} />
+        {ro.fallen.length > 0 && <button type="button" className="ro-fbtn" data-testid="fallen" onClick={() => setFallen(true)}>▸ Fallen ({ro.fallen.length})</button>}
+      </div>
+      <div className="ro-grid" data-testid="roster-cards">
+        {sort(shown).map(m => <Card key={m.id} s={s} m={m} away={away.has(m.id)} cs={cs} send={send} />)}
+      </div>
+      <Drawer open={fallen} onClose={() => setFallen(false)} title="Fallen" icon="🪦" testid="fallen-drawer">
+        <div className="ro-fallen">
+          {[...ro.fallen].reverse().map(f => {
+            const c = CAUSE[f.cause] ?? { icon: '🚪', word: f.cause };
+            return (
+              <span key={f.id} className="ro-ghost" {...tip([f.name, `${c.word}, week ${f.week}`])}>
+                <span className="ro-gface" aria-hidden="true">{initials(f.name)}<span className="ro-gmark">{c.icon}</span></span>
+                <span className="ro-gname">{f.name}</span>
+              </span>
+            );
+          })}
+        </div>
+      </Drawer>
       <Rest cs={cs} send={send} handled={['open', 'levelUp']} />
     </section>
   );

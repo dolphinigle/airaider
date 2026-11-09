@@ -1,0 +1,54 @@
+/* Roster (ui-language.md sections 3 and 8): the unit tabs, the portrait-card grid (4 to 6 a row on desktop, 2 on a phone), the
+   hover card and the Fallen drawer. Tokens only (tokens.css); the kit parts keep their own look (kit.css). */
+
+.ro-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s2); }
+.ro-fbtn { padding: var(--s1) var(--s3); border: 1px solid var(--edge); border-radius: var(--r-pill); background: var(--card); color: var(--muted);
+  font: 600 var(--t-sm) var(--body); cursor: pointer; }
+.ro-fbtn:hover { color: var(--ink); }
+.ro-fbtn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* ---------------------------------------------------------------- the grid */
+.ro-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(184px, 1fr)); gap: var(--s3); }
+.ro-card { position: relative; display: grid; justify-items: center; align-content: start; gap: var(--s1); padding: var(--s3) var(--s2) var(--s2); min-width: 0;
+  background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); }
+.ro-card .k-pc { max-width: 100%; }
+.ro-card.unhealed .k-pc-bars .k-fill { background: var(--bad); }
+.ro-card .k-pc.md { width: 100%; }
+.ro-foot { display: grid; grid-template-columns: 28px minmax(0, 1fr) 28px; align-items: center; gap: var(--s1); width: 100%; min-height: 28px; }
+.ro-xp { grid-column: 2; display: flex; justify-content: center; min-width: 0; }
+.ro-xp > .k-gauge { flex: 0 1 var(--face-md); min-width: 0; gap: 0; }
+.ro-xp > .k-gauge .k-track { min-width: 0; }
+.ro-xp > .k-chip { max-width: 100%; }
+.ro-lv { flex: 0 1 var(--face-md); min-width: 0; height: 24px; padding: 0 var(--s2); border: 1.5px solid var(--gold-l); border-radius: var(--r-pill); background: var(--dark); color: var(--gold-l);
+  font: 700 var(--t-sm)/1 var(--mono); cursor: pointer; animation: k-glow 1.6s ease-in-out infinite; }
+.ro-lv:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.ro-unhealed { grid-column: 3; justify-self: end; display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: var(--r-pill); background: var(--bad-soft); border: 1.5px solid var(--bad);
+  color: var(--bad); font: 700 var(--t-xs)/1 var(--body); }
+.ro-job { grid-column: 1; grid-row: 1; width: 28px; height: 28px; overflow: hidden; border-radius: var(--r-sm); background: var(--sunk); box-shadow: inset 0 0 0 1px var(--edge); }
+.ro-job img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ro-jini { display: grid; place-items: center; width: 100%; height: 100%; font: 700 var(--t-xs) var(--display); color: var(--muted); }
+
+/* ---------------------------------------------------------------- the hover card (desktop) */
+.ro-peek { display: none; }
+@media (hover: hover) and (min-width: 701px) {
+  .ro-peek { position: absolute; left: 0; right: 0; top: calc(100% + var(--s1)); z-index: 5; display: none; gap: var(--s1); padding: var(--s2);
+    background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh2); pointer-events: none; }
+  .ro-card:hover .ro-peek, .ro-card:focus-within .ro-peek { display: grid; }
+}
+.ro-prow { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s1); }
+.ro-weak { display: inline-flex; align-items: center; gap: 1px; padding: 0 var(--s1); border: 1px dashed var(--edge); border-radius: var(--r-pill); color: var(--muted);
+  font: 700 var(--t-xs) var(--mono); }
+.ro-wic { font-size: var(--t-xs); font-family: "Game Emoji", var(--body); filter: grayscale(1); opacity: .7; }
+
+/* ---------------------------------------------------------------- the Fallen drawer */
+.ro-fallen { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: var(--s3) var(--s2); }
+.ro-ghost { display: grid; justify-items: center; gap: var(--s1); min-width: 0; }
+.ro-gface { position: relative; display: grid; place-items: center; width: var(--face-sm); height: var(--face-sm); border-radius: var(--r); background: var(--sunk);
+  border: 2px solid var(--edge); font: 700 var(--t-md) var(--display); color: var(--muted); }
+.ro-gmark { position: absolute; right: -6px; bottom: -6px; font-size: var(--i-sm); line-height: 1; font-family: "Game Emoji", var(--body); }
+.ro-gname { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 600 var(--t-xs) var(--body); color: var(--muted); }
+
+/* ---------------------------------------------------------------- phone */
+@media (max-width: 700px) {
+  .ro-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); }
+}
