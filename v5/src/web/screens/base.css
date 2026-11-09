@@ -272,3 +272,29 @@ button.matcard:hover { border-color: var(--brass); }
 /* D-0474: the merc card's Skill Star-up box: one row a skill, the buy then its cost and what waits (wraps on a phone) */
 .starups { display: flex; flex-direction: column; gap: 6px; margin: 4px 0 8px; }
 .starups .starup { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+
+/* the Base screen's Job slots (the designer's "drag workers in/around the fort"): a face drags or is tapped, a lit slot takes it.
+   The tile is a box (its picture the button that opens the building), so its slots can be buttons of their own. */
+.tile.shut { cursor: default; }
+.tile.shut:hover { transform: none; box-shadow: none; border-color: var(--line); }
+.tile button.pic { width: 100%; border: 0; padding: 0; margin: 0; font: inherit; color: inherit; cursor: pointer; }
+.tile button.pic:disabled { cursor: default; }
+.tile button.pic:focus-visible { outline: 3px solid var(--brass); outline-offset: -3px; }
+.jgrp { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.jgrp small { flex: 0 0 100%; font: 600 .7rem var(--body); color: var(--muted); }
+.dslot { position: relative; display: inline-grid; justify-items: center; gap: 2px; padding: 0; margin: 0; border: 0; background: none; border-radius: 7px; cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.dslot.full { cursor: grab; touch-action: none; }
+.dslot img { -webkit-user-drag: none; }
+.dslot:focus-visible { outline: 3px solid var(--brass); outline-offset: 2px; }
+.dslot.held { outline: 3px solid var(--brass); outline-offset: 2px; }
+.dslot.held .face { opacity: .5; }
+.dslot.can { outline: 3px solid var(--ok); outline-offset: 2px; }
+.dslot.can .empty { border-color: var(--ok); background: var(--ok-soft); }
+.dslot.cant { opacity: .4; cursor: not-allowed; }
+.dslot.can.over { outline-width: 4px; box-shadow: 0 0 0 7px var(--ok-soft); }
+.bench .dslot .bname { font: 600 .74rem var(--body); color: var(--ink); max-width: calc(var(--face-size) + 12px); overflow-wrap: anywhere; text-align: center; line-height: 1.1; }
+.box.bench { display: grid; gap: 6px; }
+.box.bench.can { border: 2px dashed var(--ok); }
+.box.bench.can.over { background: var(--ok-soft); }
+.dragghost { position: fixed; left: 0; top: 0; z-index: 40; pointer-events: none; margin: calc(var(--face-size) / -2) 0 0 calc(var(--face-size) / -2); filter: drop-shadow(0 6px 10px rgba(0,0,0,.35)); }
+.dragghost .face { opacity: .95; }

@@ -16,7 +16,7 @@ import type { GameState, ScreenName } from '../src/engine/types';
 const force = (s: GameState, ...ids: string[]): GameState => { s.events.active = ids.map(id => ({ id, week: s.week })); return s; };
 const gui = (C: typeof Market, s: GameState): string => {
   const cs = choices(s);
-  return renderToStaticMarkup(createElement(C, { s, cs, send: () => {}, act: () => null, prefs: {} as never, setPrefs: () => {}, aiOn: false }));
+  return renderToStaticMarkup(createElement(C, { s, cs, send: () => {}, act: () => null, toast: () => {}, prefs: {} as never, setPrefs: () => {}, aiOn: false }));
 };
 const onScreen = (s: GameState, name: ScreenName): GameState => { const t = clone(s); t.screen = { name, from: 'base' }; return t; };
 

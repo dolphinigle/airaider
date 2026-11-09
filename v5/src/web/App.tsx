@@ -111,7 +111,7 @@ export function App() {
 
   const cs = choices(game);
   const prestige = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'prestige');
-  const props: ScreenProps = { s: game, cs, send, act, prefs, setPrefs, aiOn: ai.mode !== 'off' };
+  const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off' };
   const showRun = game.phase === 'run' || runHold;
   const View = SCREENS[game.screen.name];
   if (!showRun) runBar.current = null;

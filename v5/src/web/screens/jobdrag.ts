@@ -1,0 +1,68 @@
+// The Base screen's drag-and-drop Jobs (D-0485; designer feedback: "need to be able to drag workers in/around the fort"): GUI sugar over
+// the Job board's own choices. A drop is planned as the Job board's listed choices (`unassign`, `assign`), each one checked
+// listed in turn on a copy of the state (step is pure); a move the board does not list is refused with the engine's own words.
+
+import type { Choice, Command, GameEvent, GameState } from '../../engine/types';
+import { choices, clone, jobOf, step } from '../../engine/index';
+import { applyBaseCommand } from '../../engine/base';
+
+/** Where a face is dropped: a Job slot (its building, Job and the worker in it, if any) or the bench (no Job). */
+export type DropAt = { building: string; job: number; unit?: string } | 'bench';
+/** A drop's plan: the Job board's choices in order, or the engine's reason it is refused; null when the drop changes nothing. */
+export type Plan = { ok: true; steps: Choice[] } | { ok: false; why: string } | null;
+
+export const dropKey = (at: DropAt): string => (at === 'bench' ? 'bench' : `${at.building}|${at.job}|${at.unit ?? ''}`);
+
+const sameCmd = (c: Command, cmd: Command): boolean => {
+  if (c.t !== cmd.t || !('unit' in c) || !('unit' in cmd) || c.unit !== cmd.unit) return false;
+  return c.t !== 'assign' || cmd.t !== 'assign' || (c.building === cmd.building && c.job === cmd.job);
+};
+
+/** The engine's own refusal of a command the Job board does not list (applied to a copy that is thrown away). */
+function refusal(s: GameState, cmd: Command): string {
+  const ev: GameEvent[] = [];
+  applyBaseCommand(clone(s), cmd as Parameters<typeof applyBaseCommand>[1], ev);
+  return ev.find(e => e.t === 'error')?.text ?? 'The Job board does not offer that move.';
+}
+
+/** The state with the Job board open through its listed door (the Base screen's `jobs` choice). */
+export const boardOf = (s: GameState, door: Choice): GameState => step(s, door.cmd).state;
+
+/**
+ * The Job board's commands for one drop (`board`: the state with the Job board open): to the bench, the unit's `unassign`; to a
+ * free slot, its `unassign` (when it works) then its `assign`; onto a worker, a swap: both `unassign`s, the unit's `assign` there,
+ * the worker's `assign` into the unit's old Job (from the bench, the worker goes to the bench).
+ */
+export function planDrop(board: GameState, unit: string, to: DropAt): Plan {
+  const from = jobOf(board, unit), cmds: Command[] = [];
+  if (to === 'bench') {
+    if (!from) return null;
+    cmds.push({ t: 'unassign', unit });
+  } else {
+    if (to.unit === unit || (from && from.building === to.building && from.job === to.job)) return null;
+    if (from) cmds.push({ t: 'unassign', unit });
+    if (to.unit) cmds.push({ t: 'unassign', unit: to.unit });
+    cmds.push({ t: 'assign', unit, building: to.building, job: to.job });
+    if (to.unit && from) cmds.push({ t: 'assign', unit: to.unit, building: from.building, job: from.job });
+  }
+  let sim = board;
+  const steps: Choice[] = [];
+  for (const cmd of cmds) {
+    const c = choices(sim).find(x => sameCmd(x.cmd, cmd));
+    if (!c) return { ok: false, why: refusal(sim, cmd) };
+    steps.push(c);
+    sim = step(sim, c.cmd).state;
+  }
+  return { ok: true, steps };
+}
+
+/** Which drop targets the unit may fill now (dropKey → true; false when refused, null when the drop changes nothing), each one
+ *  planned on the Job board's listed choices. */
+export function legalDrops(board: GameState, unit: string, targets: DropAt[]): Map<string, boolean | null> {
+  const out = new Map<string, boolean | null>();
+  for (const at of targets) {
+    const k = dropKey(at);
+    if (!out.has(k)) { const p = planDrop(board, unit, at); out.set(k, p ? p.ok : null); }
+  }
+  return out;
+}
