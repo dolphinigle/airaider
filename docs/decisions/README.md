@@ -489,4 +489,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0480](D-0480-opening-stock-wood-16-to-22-and-herbs-3-to-4-5-medicine-out-.md) | "Opening stock: wood 16 to 22 and herbs 3 to 4.5 (Medicine out stays rare, the opening wood wall)" | accepted | claude | 2026-11-09 |
 | [D-0481](D-0481-auto-player-the-starting-crew-is-never-dismissed.md) | "Auto-player: the starting crew is never dismissed" | accepted | claude | 2026-11-09 |
 | [D-0482](D-0482-auto-player-leave-need-rationing-counts-the-recipes-draw-and.md) | "Auto-player: leave-need rationing counts the recipes' draw and reads the Week plan's fed shares before End week" | accepted | claude | 2026-11-09 |
+| [D-0490](D-0490-morale-is-goods-consumption-song-of-syx-a-core-building-unlo.md) | Morale is goods consumption (Song of Syx); a core building unlocks its need and workers raise its effectiveness | accepted | designer | 2026-11-09 |
+| [D-0491](D-0491-each-building-has-its-own-upgrade-tree-with-roleplaying-name.md) | Each building has its own upgrade tree with roleplaying names; the Effectiveness node is gone and effectiveness is a gold-only repeatable branch | accepted | designer | 2026-11-09 |
 <!-- index:end -->
