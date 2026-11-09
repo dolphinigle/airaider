@@ -47,6 +47,7 @@ button.tb-block:hover { background: var(--dark-2); }
 .tb-lvl { align-self: center; display: inline-flex; align-items: center; gap: 3px; padding: 0 var(--s2); min-height: 20px; border-radius: var(--r-pill);
   background: var(--dark-2); border: 1.5px solid var(--gold-l); color: var(--gold-l); font: 700 var(--t-xs) var(--mono); animation: k-glow 1.6s ease-in-out infinite; }
 .tb-lvl .tb-word { font: 600 var(--t-xs) var(--body); color: var(--gold-l); }
+.tb-lg-phone { display: none; }
 .tb-block .k-gauge { min-width: 0; }
 .tb-block .k-gauge.flagged { padding-top: var(--s3); }
 .gamebar > .k-chip { flex: none; }
@@ -136,10 +137,14 @@ button.rp-good { font: inherit; cursor: pointer; }
 /* ---------------------------------------------------------------- phone (at most 700px; checked at 420): one bar row, one ration strip */
 @media (max-width: 700px) {
   .gamebar { gap: var(--s1); padding: var(--s1) var(--s3); min-height: 48px; justify-content: space-between; }
-  .tb-pips, .tb-word { display: none; }
+  .tb-pips, .tb-lw, .tb-lg-wide { display: none; }
+  .tb-word { font-size: var(--t-xs); }
+  .tb-lg-phone { display: inline; } /* without its words the count takes the level badge's glyph, so it never reads as the ▲ change */
   .tb-med { width: 32px; height: 32px; }
   .tb-med b { font-size: var(--t-sm); }
   .tb-pres, .tb-mor { min-width: 0; }
+  .tb-pnum { gap: 2px; }
+  button.tb-block { padding: 0; }
   .tb-pnum .k-d { font-size: var(--t-xs); }
   .tb-big, .tb-mid { font-size: var(--t-md); }
   .tb-ic { font-size: var(--i-sm); }

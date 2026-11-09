@@ -100,15 +100,17 @@ function Calendar({ week, c }: { week: number; c: CalendarView }) {
 
 /** The Prestige headline: ◆ free big, a gauge (in use hatched, free bright) with the projected held as a ghost and a 🎁 tick at the
  * next rung; before the Library, ◆ and the first rung's prize. It opens the Prestige screen (its listed choice). */
-function PrestigeBlock({ pb, onPrestige }: { pb: PrestigeBar; onPrestige?: () => void }) {
-  const g = pb.next, d = pb.projected - pb.held;
+function PrestigeBlock({ pb, live, onPrestige }: { pb: PrestigeBar; live: boolean; onPrestige?: () => void }) {
+  // the projection only while the week is still ahead (planning, or the run's departure snapshot); on the Reward and the Report
+  // the week has resolved, so a projection would add a phantom second week (the rail shows the stock alone there too)
+  const g = pb.next, projected = live ? pb.projected : pb.held, d = projected - pb.held;
   const short = pb.open && pb.free < 0; // held below in use: the newest entries run dimmed (D-0292, D-0308)
-  const max = Math.max(g.at, pb.projected, pb.held, pb.open ? pb.inUse : 0, 1) * 1.15; // display scale: the rung's tick stands inside the bar
+  const max = Math.max(g.at, projected, pb.held, pb.open ? pb.inUse : 0, 1) * 1.15; // display scale: the rung's tick stands inside the bar
   const lines = [
     'Prestige',
     pb.open ? `held ${num(pb.held)} · in use ${num(pb.inUse)} · free ${num(pb.free)}` : `held ${num(pb.held)} · the Library puts it to use`,
-    `after this week ${num(pb.held)} → ${num(pb.projected)}`,
-    ...pb.dims.map(x => `${x.label} at ${Math.round(x.eff * 100)}%`),
+    live && `after this week ${num(pb.held)} → ${num(projected)}`,
+    ...(live ? pb.dims : []).map(x => `${x.label} at ${Math.round(x.eff * 100)}%`),
     `At ◆${g.at}: ${g.reward}${g.prize ? ' 🎁' : ''}`,
     g.next && `🎁 prize ◆${g.next.at}: ${g.next.reward}`,
   ];
@@ -120,7 +122,7 @@ function PrestigeBlock({ pb, onPrestige }: { pb: PrestigeBar; onPrestige?: () =>
         : <span className="tb-first">🎁 {g.reward}</span>}
       {Math.abs(d) >= 0.05 && <span className={`k-d ${d > 0 ? 'up' : 'down'}`}>{signed(d)}</span>}
     </span>
-    <Gauge size="sm" tone="prestige" onDark value={pb.held} max={max} ghost={pb.projected} target={{ at: g.at, icon: '🎁' }}
+    <Gauge size="sm" tone="prestige" onDark value={pb.held} max={max} ghost={live ? projected : undefined} target={{ at: g.at, icon: '🎁' }}
       segments={pb.open ? [{ n: Math.min(pb.inUse, pb.held), hatch: true }, { n: Math.max(0, pb.free) }, { n: Math.max(0, -pb.free), hatch: true, tone: 'bad' }] : undefined} />
   </>;
   return onPrestige
@@ -130,8 +132,8 @@ function PrestigeBlock({ pb, onPrestige }: { pb: PrestigeBar; onPrestige?: () =>
 
 /** Morale: the mercs' mean with this week's projection as the gauge's ghost, and "▲N can level" (the tip: who, and for the blocked
  * the Morale each needs). The lowest level cap is one tip line. */
-function MoraleBlock({ s, mean, levelCap, lv }: { s: GameState; mean: number; levelCap: number; lv: LevelSummary }) {
-  const ms = s.roster.mercs, pm = previewMorale(s);
+function MoraleBlock({ s, live, mean, levelCap, lv }: { s: GameState; live: boolean; mean: number; levelCap: number; lv: LevelSummary }) {
+  const ms = s.roster.mercs, pm: Record<string, number> = live ? previewMorale(s) : {}; // live: as PrestigeBlock
   // display only: the mean of the engine's per-merc projection (previewMorale), as topBar takes the mean of the Morale now
   const proj = ms.length ? Math.round(ms.reduce((a, m) => a + (pm[m.id] ?? m.morale), 0) / ms.length * 10) / 10 : 0;
   const needs = ms.map(m => levelGate(s, m).need ?? 0);
@@ -146,19 +148,19 @@ function MoraleBlock({ s, mean, levelCap, lv }: { s: GameState; mean: number; le
   return (
     <div className="tb-block tb-mor" data-testid="morale">
       <span className="tb-pnum">
-        <span className="tb-mval" tabIndex={0} {...tip(['Morale', "the mercs' mean", `after this week ${num(mean)} → ${num(proj)}`, `lowest level cap Lv ${levelCap}`,
+        <span className="tb-mval" tabIndex={0} {...tip(['Morale', "the mercs' mean", live && `after this week ${num(mean)} → ${num(proj)}`, `lowest level cap Lv ${levelCap}`,
           ...lv.blocked.map(b => `${name(b.id)}: 🙂 ${num(b.morale)} → needs ${num(b.need)}`)])}>
           <span className="tb-ic" aria-hidden="true">🙂</span><b className="tb-mid">{num(mean)}</b>
         </span>
-        {ready > 0 && <span className="tb-lvl" data-testid="can-level" tabIndex={0} {...tip(lvTip)}>▲{ready}<span className="tb-word"> can level</span></span>}
+        {ready > 0 && <span className="tb-lvl" data-testid="can-level" tabIndex={0} {...tip(lvTip)}><span className="tb-lg-wide">▲</span><span className="tb-lg-phone" aria-hidden="true">⤒</span>{ready}<span className="tb-word tb-lw"> can level</span></span>}
       </span>
-      <Gauge size="sm" tone="morale" onDark value={mean} max={max} ghost={proj} />
+      <Gauge size="sm" tone="morale" onDark value={mean} max={max} ghost={live ? proj : undefined} />
     </div>
   );
 }
 
 export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; onPrestige?: () => void }) {
-  const b = topBar(s), pb = prestigeBar(s), lv = levelSummary(s);
+  const b = topBar(s), pb = prestigeBar(s), lv = levelSummary(s), live = s.phase === 'plan' || s.phase === 'run';
   const [menu, setMenu] = useState(false);
   // the sticky resource rail sits just under the bar (E-0123)
   const bar = useRef<HTMLElement | null>(null);
@@ -176,8 +178,8 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: Game
     <header className="gamebar on-dark" ref={bar} data-testid="topbar">
       <Calendar week={b.week} c={b.calendar} />
       <Chip icon="🪙" n={b.gold} tone="gold" short={b.gold < 0} tip={['Gold', b.gold < 0 ? 'In debt: wages were paid into debt' : null]} />
-      <PrestigeBlock pb={pb} onPrestige={onPrestige} />
-      <MoraleBlock s={s} mean={b.morale} levelCap={b.levelCap} lv={lv} />
+      <PrestigeBlock pb={pb} live={live} onPrestige={onPrestige} />
+      <MoraleBlock s={s} live={live} mean={b.morale} levelCap={b.levelCap} lv={lv} />
       {b.terror != null && <Chip icon="⛓" n={b.terror} tone="terror" tip={['Terror', "the thralls' mean"]} />}
       <span className="tb-end">
         {aiBusy > 0 && ai.mode !== 'off' && <span className="sh-busy" {...tip(['AI writing', `${aiBusy} waiting`])}>✍<span className="ai-dots" /></span>}
