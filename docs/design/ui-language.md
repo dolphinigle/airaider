@@ -1,0 +1,238 @@
+# UI design language
+
+The shared look and words every GUI screen is built from: principles, tokens, the kit of parts, wording rules and phone rules (designer playtest 2026-11-09: gamified, not a spreadsheet; less text; no hidden information).
+
+
+The shared look and wording every GUI screen is built from. It answers the designer's playtest (2026-11-09, verbatim): "i think game is fun just a lot of UI issues.", "pls fix the ui, you have until tmr. it should be more gamified. right now it feels like a spreadsheet", "game ui should be gamified, not a spreadsheet simulator like it is now", "too much text overall", "for example: \"Work Yard: Laborer\" in base. why is the laborer even necessary here?", "the prestige/morale thing is very unclear", "the BUILDING SCREN should be revamped... a grid like in loop hero", "it should increase the PROJECTED prestige", "morale esp need to show the desired morale for next level up".
+
+Sources: D-0467 (facts are data, icons first), D-0491 (no "Tier N", roleplaying step names, gamey wording), D-0492 (one key number per building), D-0485 (drag Jobs ride the Job board's choices), D-0320/D-0322 (one engine, two UIs), ui-ai.md, the memory rules (gamified not spreadsheet, readability, no rotated text, contrast per surface, Steam desktop at full resolution, text-UI parity). The Research screen has its own spec (`docs/design/research-screen.md`) and uses this page's tokens, kit and words.
+
+## 1. Principles
+
+1. **Pictures first.** A screen reads by art, portraits, icons, numbers and bars. Words are for names, titles and the one verb on a button.
+2. **One key number per thing**, shown big; everything else goes on hover (the tip) or into a drawer. See the table in section 6.
+3. **Show the consequence at once.** Any number an action changes shows its projection the moment the action is taken (`889 → 904`, a ghost segment on a gauge). The engine already projects (previewWeek, the End-week preview, choice previews); the UI shows them everywhere.
+4. **Every number says where it comes from on hover**: the engine's breakdown lines, short.
+5. **Cut text first.** If the icon, the picture or the context already says it, the word goes. No heading that restates the screen, no crumbs, no intro paragraphs, no rule sentences, no decision ids, no "Tier N", no rows that say none, zero or a dash, no "100%" for the normal state. Exceptions show as badges, the normal case shows nothing.
+6. **Facts are data, the AI is flavor** (D-0467). Facts are engine icons and numbers. An AI line is one faint italic line, never needed to decide anything.
+7. **Readability over atmosphere.** No rotated or skewed text. Text contrast is at least 4.5:1 on its own surface (3:1 for text 19px bold or larger). Bars, ticks and structural edges are at least 3:1 against what they sit on. Nothing smaller than 12px.
+8. **The engine owns numbers.** Components display. They never compute a rule. Data comes from state, a choice's `preview`, or an engine read helper. If a number is missing, add a read helper to the engine; never write the formula in the GUI.
+9. **Parity.** Every GUI action sends a listed choice, so the CLI can do it too. The CLI prints the same facts as text. `Rest` stays the last fallback on every screen, so nothing the engine lists becomes unreachable.
+10. **Phone works.** At 420px nothing scrolls sideways, and every action is reachable.
+
+## 2. Tokens (`v5/src/web/tokens.css`)
+
+One `:root` block. No raw hex, px font size or radius outside this file and `kit/kit.css`. The light parchment theme stays; dark surfaces are scoped with `.on-dark`.
+
+### Surfaces and ink
+
+| token | value | use |
+|---|---|---|
+| `--bg` | `#efe9dc` | page, behind panels |
+| `--panel` | `#fbfaf7` | a screen's main frame, drawers |
+| `--card` | `#f4efe4` | a card inside a panel (with `--edge` and `--sh1`, so it separates) |
+| `--sunk` | `#e4ddd0` | bar tracks, empty slots, inputs |
+| `--edge` | `#8c8170` | structural edges: cards, slots, tracks (3.1:1 on `--bg`) |
+| `--hair` | `#d8d2c6` | decorative dividers only, never the only separation |
+| `--ink` | `#23201b` | text |
+| `--muted` | `#645d52` | secondary text (5.4:1 on `--bg`) |
+| `--dark` | `#2a221a` | top bar, docks, overlays (`.on-dark`) |
+| `--dark-2` | `#3a2f24` | raised surface on dark, dark buttons |
+| `--dark-ink` | `#f6eedc` | text on dark |
+| `--dark-muted` | `#cdbb92` | secondary text on dark (8.3:1) |
+| `--dark-track` | `#4a3f33` | bar tracks on dark |
+
+### Status
+
+| token | value | soft | use |
+|---|---|---|---|
+| `--ok` | `#2f7a4f` | `--ok-soft #e1f0e6` | good, served, passed, ▲ |
+| `--warn` | `#a64f15` | `--warn-soft #f6e3d6` | needs attention |
+| `--bad` | `#a3332b` | `--bad-soft #f6dcd8` | short, failed, ▼, red rings |
+| `--focus` | `#e8c25a` | | focus ring, the one primary call to action |
+
+### Resource hues (bars, chips, gauges)
+
+Each fill reaches 3:1 against `--sunk`. The `-l` variant is for dark surfaces (3:1 against `--dark-track`).
+
+| resource | token | light-surface fill | dark-surface fill |
+|---|---|---|---|
+| Gold 🪙 | `--gold` | `#8a6a1f` | `--gold-l #e8c25a` |
+| Prestige ◆ (everywhere, Research too) | `--prestige` | `#5b4bb7` | `--prestige-l #a99cf0` |
+| Morale 🙂 | `--morale` | `#1f6f73` | `--morale-l #6fd0c8` |
+| Terror ⛓ | `--terror` | `#6e2f63` | `--terror-l #d08cc4` |
+| HP ❤ (own units) | `--hp` | `#2f7a4f` | `--hp-l #6fd08a` |
+| HP (foes) | `--hp-foe` | `#b0362c` | `--hp-foe-l #f07a6a` |
+| XP ✦ | `--xp` | `#8a6a1f` | `--xp-l #e8c25a` |
+
+Star tiers keep icons.css's five colours (bronze, green, blue, purple, gold). The portrait frame reads the same tier colour.
+
+### Scale
+
+- **Spacing:** `--s1 4px`, `--s2 8px`, `--s3 12px`, `--s4 16px`, `--s5 24px`, `--s6 32px`. No other gap or padding.
+- **Radius:** `--r-sm 4px` (chips, badges), `--r 8px` (cards, slots, buttons), `--r-lg 12px` (panels, drawers, posters), `--r-pill 999px`.
+- **Type** (root 15px): `--t-xs .8rem` (12px, badges and tips only), `--t-sm .875rem`, `--t-md 1rem`, `--t-lg 1.25rem`, `--t-xl 1.6rem`, `--t-2xl 2.2rem` (the key number). Weights 400, 600, 700. Six sizes only.
+- **Fonts:** `--display` "Spectral SC" (screen titles, card names), `--body` "Source Sans 3", `--mono` "JetBrains Mono" (every number, tabular). All three ship in `public/fonts` (OFL) beside the emoji font; no Google Fonts link (an offline Steam build must look the same).
+- **Icons:** `--i-sm 16px`, `--i-md 20px`, `--i-lg 28px`, `--i-xl 40px`. The glyphs come from the engine registry (`engine/data/icons.ts`) and `look.ts`. Emoji render through the shipped Noto font.
+- **Faces:** `--face-xs 32px` (pips, phone chips), `--face-sm 56px` (slots), `--face-md 96px` (grid tiles), `--face-lg 128px` (cards).
+- **Elevation:** `--sh1 0 1px 0 rgba(35,32,27,.10), 0 1px 3px rgba(35,32,27,.14)` (cards); `--sh2 0 8px 24px rgba(35,32,27,.24)` (drawers, popovers, the dock).
+- **Layers:** dock 100, drawer 800, modal 850, toast 900, tip 1000.
+- **Motion:** `--m-fast 120ms`, `--m 200ms`, `--m-slow 400ms`, easing `cubic-bezier(.2,.8,.2,1)`.
+
+## 3. The kit (`v5/src/web/kit/`)
+
+Every screen is built from these parts. A part is pure presentation: it takes engine-made values and listed choices. Choice-aware parts take `c?: Choice` and `send`; with no choice they are disabled, with the reason as their tip (as `ChoiceBtn` is today). `kit/Gallery.tsx` (open the GUI with `#kit`) shows every part in every state, on light and dark, at 1366 and 420.
+
+### Tip (tooltip): `tip(lines: string[]) → props`
+The one hover system: `data-tip` on the existing `#tip` layer (instant on hover and focus, long-press on touch, first line bold). It replaces every native `title=` (Face, HpBar, stats, tiles, ChoiceBtn reasons). Line 1 is the name; the next lines are the number's source, then at most one short rule sentence.
+
+### Chip: `<Chip icon n? text? delta? tone? short? size="sm|md|lg" tip? onClick? />`
+An icon and a mono number (`🪙 120`, `🪵 12`, `◆ 2`). `delta` adds a signed ▲/▼ number in `--ok`/`--bad`. `short` turns the number and edge `--bad`. The name is in the tip. Pill, `--card` fill, `--edge`, `--r-pill`. This is the resource chip, the effect chip and the output chip.
+
+### Cost: `<Cost items={CostItem[]} />`
+A row of Chips from the engine's `costView(s, cost)`: gold, Prestige, goods (in units when the cost takes one good; the goods' icons with their work value when it takes several), a seed good. Each item is red when short, with "have 2 · short 4" in its tip. Costs are never sentences.
+
+### Delta: `<Delta from to unit? />`
+`889 → 904` with the arrow in `--ok` or `--bad`. When a value changes on screen, it counts up over `--m-slow` and a small `+15` floats up and fades out.
+
+### Gauge: `<Gauge value max target? ghost? segments? tone label? size="sm|md|lg" onDark? tip? />`
+A horizontal bar with one number. The track is `--sunk` with an `--edge` hairline, `--r-pill`, 6/8/12px tall. The fill is the resource hue. `target` draws a 2px `--ink` tick that stands 2px proud of the track, with an optional flag icon (the Morale a level needs, the next Prestige rung 🎁). `ghost` is the projected value: a hatched extension in the same hue at 50%, or a red-hatched cut when lower. `segments` stacks parts (Prestige in use hatched, free bright). `label` is the one number at the bar's end, as the engine formats it. Used for Morale toward the next level, Prestige, XP, HP, stock against its target, a need's score and have/need asks.
+
+### Ring: `<Ring pct tone="auto" size label? tip? />`
+A round dial with its % centred in mono bold. Auto tone (display bands only): green from 70, amber 40 to 69, red under 40. Used for quest win chance, check odds and the rest-of-quest chance.
+
+### Pips: `<Pips n max icon? tone? />`
+Dots for counts with a cap: slots filled, the 3-week leave danger, building steps (●●○○ in place of "Tier 2"), pens. More than 8 collapse to `●●●●● +4`.
+
+### Badge: `<Badge kind n? tip />`
+A 20px round corner icon, from one registry (`kit/badges.tsx`). Screens never invent another status glyph.
+
+| kind | glyph | meaning |
+|---|---|---|
+| away | 🥾 | on the quest or on loan (the face dims too) |
+| idle | 💤 | no Job, or a building with nobody working |
+| hurt | 🩹 + n | injuries; ☠ on the pip that kills |
+| hungry / thirsty | 🍽 / 🥤 + streak | Food or Drink short weeks |
+| level | ⤒ | can level up now (glows) |
+| lock | 🔒 | locked, with the reason in the tip |
+| warn | ⚠ | needs attention |
+| short | ❗ | a need or good not served (red ring) |
+| lowEff | 🔻 | efficiency under 100% |
+| relic | 🏺 | an open relic socket |
+| thrall | ⛓ | a thrall |
+| pin | 📌 | placed (a relic that would be pulled out) |
+| new | ✨ | rare or new |
+| count | n | a red number (doors, tabs) |
+
+### Buttons
+- `ChoiceBtn` stays the one choice button. Its label is one verb, optionally with an icon or a Cost (`Build 🪵2 🪙25`, `Sell 🪙57`). Kinds: `plain`, `go` (the one primary action per screen: gold gradient), `danger`, `on-dark`.
+- `<IconBtn icon tip badge? c? send? onClick? kind size />`: a square icon-only button with a tooltip and an optional count Badge (doors, ⚙, 📜 log, ⋯ menu, ×).
+- `<Stepper value minusC? plusC? onEdit? />`: − value +, each side a listed choice. Clicking the value opens a small number input for a free-number command (`makeUntil`).
+- `<Toggle on icon tip c send />`: an icon switch in place of a checkbox (a ticked good, a building toggle, Access).
+
+### Tabs: `<Tabs items={[{key, icon, label?, count?}]} value onChange />`
+One segmented control in place of both `.seg` rules. On a phone the labels drop to icons and counts.
+
+### Panel: `<Panel title? icon? right? tone="plain|dark|warn" />`
+The one framed box: `--card` on `--panel` (or `--panel` on `--bg`), `--edge`, `--r-lg`, `--sh1`. The optional header is the icon and a Title-case name at `--t-sm` 600, never all caps or letter-spaced. It replaces `.box`, `.jcard`, `.relcard`, `.matcard`, `.bsk` and the rest.
+
+### ScreenHead: `<ScreenHead title icon? right? />`
+← Back, then the screen's game name (Spectral SC, `--t-lg`), then the right-side buttons. No crumb, no week (the top bar shows it). The `crumb` prop is accepted and ignored until every screen drops it.
+
+### Drawer: `<Drawer open onClose title />`
+A side sheet on desktop (420px, right, `--panel`, `--sh2`), a bottom sheet on a phone (up to 85vh, a grab handle). Esc and the backdrop close it. It holds detail: a merc card from the squad picker, Prestige in use, Access toggles, the per-good table, the run log, settings.
+
+### Modal: `<Modal open onClose title wide? />`
+The one overlay, for the Icon key and the AI log. The pull stage keeps its own dark stage, restyled on these tokens.
+
+### Popover: `<Popover anchor open onClose />`
+Anchored to the slot or button that opened it. It holds pickers (assign a worker, place a relic, choose a lesson). On a phone it becomes a bottom sheet.
+
+### Dock: `<Dock />`
+A sticky bottom bar (`--dark`, `--sh2`, `.on-dark`): the base's End-week bar, the squad bar, the idle tray. It reserves its height so content never hides under it, and respects the phone's safe area.
+
+### Toast: `pushToast({ icon, text, n?, tone })`
+Bottom-right on desktop and bottom-centre on a phone, above the dock, 4s. An icon, a signed number (`+12 🪙`, `−1 🍞`, `Level up!`) and a short line. Same-kind toasts within 1s merge into one (`+36 🪙 ×3`). Made from the events' typed fields, never by parsing `text`.
+
+### PortraitCard: `<PortraitCard m size="xs|sm|md|lg" level? stars? badges? bars? keyNumber? name? selected? dim? onClick? tip? />`
+The unit token. The face crop sits in a frame whose colour is the unit's best star tier, with a round level badge at the bottom-left, up to two Badges at the top-right (then `+`), thin bars under the face (`hp`, `xp`, `morale`, `terror`), then the name (sm and up) and the key number. A unit away dims. xs is 32px (pips, chips), sm 56, md 96 (grid tiles), lg 128 (cards). Clicking it opens the unit (its listed open choice) unless the screen uses it as a toggle.
+
+### Slot: `<Slot state="empty|filled|locked|ghost" size icon? lit? dim? onClick? children? tip? />`
+A portrait-sized socket. Empty is a dashed `--edge` outline with `+`. Filled holds a PortraitCard or a relic. Locked shows 🔒 with the reason in the tip. Ghost shows the asked thing faintly (a buyer's ask, a slot's wanted Type). `lit` and `dim` are the drag states from `jobdrag.ts` (D-0485). It is used for job, squad, relic, room, seat and trainer slots, which today are native `<select>` menus.
+
+### NodeCard and NodeChip
+- `<NodeCard art|icon title effect? cost? state="locked|ready|short|owned|current" badge? onClick? size />`: a card with its picture, a name, one effect line of Chips, and a Cost. `short` greys the card and reddens the short chip; `locked` shows 🔒; `owned` shows a ✓ corner. It is used for the Build palette, Research nodes (research-screen.md), contract notices and Market wares.
+- `<NodeChip icon state? badge? tip />`: a 28 to 36px round node for paths: the quest track on the board and in the run (⚔ 🌿 ☠, 🎁 corner on a drop node, a Ring when it has odds).
+
+### Domain parts (built in their stages, on the kit)
+- **BuildingTile** (Base, Jobs, Report): square art full-bleed, a name plaque, one output Chip top-right, worker pips or drag slots bottom-left, status Badges.
+- **JobSlots** (`screens/JobSlots.tsx`; Building, Jobs): one row of Slots per Job, each filled slot a face with a skill-level badge and its small WP; `+` opens a Popover of the listed assign choices; × is the unassign choice. The Job's name and icon show only when the building has two or more Jobs.
+- **RelicSocket** (`parts.tsx`; Building, Merc, Housing): a Slot with the relic's stars, or the asked Type's icon when empty; the wants are icons in the tip; place and swap choices in a Popover with their fit and gain chips.
+- **TicketCard** (Unknowns, Reward, Market): the pull screen's card back: kind icon, star row, lean chips.
+
+## 4. Wording rules
+
+- **Sentence case.** No all-caps labels, no letter-spaced micro labels. A section header is an icon plus a Title-case word at `--t-sm` 600, and only when a screen has more than one section of the same kind.
+- **Buttons are verbs**: Build, Hire, Let go, Keep, Sell, Send, Skip, Auto-pick, Open, Open all, Place, Swap, Take out, Forge, Teach, Stop, Deliver, Upgrade, Level up, End week, Continue, Next week. Cost and destination go in a Chip or the tip, never in the label ("Confirm · about 🪙 771 → base" becomes "Send ▸").
+- **Never shown:** "Tier N" or "T1" (use step Pips, and the step's roleplaying name from D-0491's data once it exists); decision ids; "WP" outside a tip ("work" in tips); "BASE level" (say skill level); "sims" (tips say "from 64 test fights"); "budget"; "score" (say fit); "Efficiency" at 100%; a Job's name for a single-Job building; the week or the screen name in a heading; "Kind" columns; "none", "0" or "–" rows; "Good news / Bad news" (the border colour says it).
+- **One word per thing, everywhere** (Research included): Prestige ◆ held, **in use** and **free** (free is the key number); Morale 🙂; Terror ⛓; Unknown, Stranger, captive, thrall, Material, relic; Job (never "Job:" as a label); Upgrades 🌳 (the link to a building's tree on Research).
+- **Numbers:** as the engine formats them (one decimal at most, util's `tenths`); a signed change is `▲3.5` or `▼1.3`; a projection is `now → next`; the weeks a stock lasts show only when low (`3 wk`).
+- **Tips:** name, then the number's sources, then at most one plain sentence. No parentheses chains.
+- **Empty states:** an icon, at most six words, and the action that fills it ("📚 More in Research ▸").
+- **AI lines:** one italic `--muted` line, cut to one line with the whole line in the tip; never the only place a fact is shown.
+
+## 5. Projections and hover sources (the designer's "hidden information")
+
+- **Prestige:** every Job change on a Prestige building moves the projected Prestige at once, in the top bar's ghost segment, the building's output Chip and the Prestige screen. The source is the engine projection (`projectedPrestigeOutput`, previewWeek).
+- **Morale:** each merc's Morale gauge has a tick at the Morale its next level needs and a ghost for this week's projection (engine read `levelGate`, `previewMorale`). The level-up button shows the missing piece (`🔒 🙂 25 / 30`).
+- **A building's output:** its Chip shows this week's projection; its tip shows last week, workers and efficiency (`buildingKey`).
+- **End week:** the dock's warning chips come from the End-week choice's preview (away needs, hunger, medicine, Prestige `889 → 904`).
+
+## 6. One key number per thing
+
+| thing | key number (shown big) | on hover or in the drawer |
+|---|---|---|
+| Building | output this week in its own unit: `🪵 +17.8`, `◆ +4.9`, `🍲 3.3` (served) | last week, workers, efficiency, base and effectiveness (D-0492) |
+| Merc | ⚔ Power | dodge, damage taken, crit, abilities, skills |
+| Captive | 💰 price | skills, lesson |
+| Quest | win % Ring (then 🪙 gold) | per-fight odds, injury and death shares, the test-fight sample |
+| Good | stock (▼ only when falling; weeks only when low) | made, used, after, where made |
+| Prestige | ◆ free, on a bar to the next rung 🎁 | held, in use, projected, the rung's prize |
+| Morale | per merc: a gauge with the next-level tick; base: the mean and ▲N can level | the need scores, traits, room relic |
+| Need | its score gauge, a red ring when not served | served goods with stock, the building's state |
+| Unknown, relic, Material | star row | leans, qualities, value |
+| Week | the number in the calendar medallion | season, week of the year, winter forecast |
+
+## 7. Motion
+
+- Gauges ease to new values over `--m`. Numbers that change count up over `--m-slow`, with a floating `+n`.
+- Drawers and toasts slide in over `--m`. Hover and focus states change over `--m-fast`.
+- A unit that can level glows (a 1.6s pulse on the ⤒ badge). A short need's ring pulses once when it first turns red.
+- The pull stage keeps its flip rhythm. The battle keeps its own animations (events only, D-0208).
+- `prefers-reduced-motion`: no transitions, no count-up, no pulse; the end state shows at once.
+
+## 8. Phone (at most 700px; checked at 420px)
+
+- No horizontal page scroll (the capture's `wide` flag must be false). An inner strip may scroll sideways (the ration strip, a shelf), never the page.
+- Side gutter 12px. Tap targets at least 40px. A long-press shows the tip.
+- Top bar: one row of icon and number Chips (week, gold, ◆ free, 🙂, ⛓ when thralls exist) with 3px gauges under them, plus ⚙. The resource rail becomes one ration strip under the bar, and the goods sit behind a 📦 button that opens a Drawer.
+- Drawers and Popovers become bottom sheets. Docks pin to the bottom.
+- Grids: the base 3 tiles per row, portrait grids 3 per row (2 on the Roster), posters and notice cards one per row at full width.
+- No tables. Anything still tabular becomes stacked cards.
+- Splash art at most 40vh, so the loot or the sheet starts on the first screen.
+
+## 9. Engine and parity contract
+
+- The GUI reads only: state, `choices()` and their `preview`s, and exported read helpers (`buildingKey`, `levelGate`, `levelSummary`, `previewMorale`, `prestigeBar`, `costView`, `pitXp`, `Run.checks`, the event banner's `chips`, plus the existing ones).
+- A missing number means a new read helper in `src/engine`, with a test. Reading `P` for a rule (for example `P.morale.forLevel`) in the GUI is a bug.
+- Every widget sends a listed choice; free numbers go through the existing outside-choice commands (`makeUntil`, `retreat` at a second).
+- The CLI prints the same facts. Wording cuts in the GUI (Job names, tier numbers, costs as goods) are mirrored in the CLI's lines, and the CLI keeps every number.
+
+## 10. Done means (each screen)
+
+1. It is built from the kit and the tokens only (no new raw hex, font size or radius).
+2. Its text is down by the stage's target (the capture's character count against the baseline in the UI-audit manifest).
+3. Its key number and its projections are visible without hover. Every number has a tip with its source.
+4. At 1366 and 420 the implementer has read the screenshots, there is no horizontal scroll, and the contrast holds on every surface.
+5. Every listed choice is still reachable, and the CLI shows the same facts.
+6. Every existing GUI test still passes (selectors moved to `data-testid` where the redesign changed them).
