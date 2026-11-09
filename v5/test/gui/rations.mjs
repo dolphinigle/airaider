@@ -103,11 +103,14 @@ check(/Thirsty \(Drink short last week\)/.test(await page.locator('section.scree
 await shot('thirst-weekplan');
 await toBase();
 await click('[data-door="needs"]');
-await page.waitForSelector('text=Food');
-check(/RATION ONLY/.test(await page.locator('section.screen').innerText()), 'the Needs screen says the needs draw a ration with no Morale before their buildings');
-await click('section.screen tr:has-text("Drink") button:has-text("Access")');
-await page.waitForSelector('text=who gets which good');
-check((await page.locator('[data-testid="locknote"]').count()) >= 1 && (await page.locator('section.screen input[type="checkbox"]:disabled').count()) >= 1, 'the last good of a basic need is greyed with its reason (D-0450)');
+await page.waitForSelector('[data-testid="need-Food"]');
+check(/Ration only/i.test(await tips(page.locator('[data-testid="need-dials"]'))), 'the Needs screen says the needs draw a ration with no Morale before their buildings'); // the locked dial's tip
+await click('[data-testid="need-Drink"]');
+await page.waitForSelector('[data-testid="need-drawer"]');
+const lockedTab = page.locator('[data-testid="need-drawer"] [role="tab"]:has-text("custom")'); // custom shows each merc's face
+if (!(await page.locator('[data-testid="need-drawer"] [data-testid="locked-good"]').count())) await lockedTab.first().click();
+const locked = page.locator('[data-testid="need-drawer"] [data-testid="locked-good"]');
+check((await locked.count()) >= 1 && /last Drink good/.test(await tips(locked)), 'the last good of a basic need is greyed with its reason (D-0450)');
 await shot('needs-locked');
 
 // 6. a no-medicine week
