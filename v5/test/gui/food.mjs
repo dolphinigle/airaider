@@ -66,6 +66,7 @@ await click('[data-door="roster"]');
 await page.waitForSelector('[data-testid="roster-cards"]');
 const roster = await tips(page.locator('[data-testid="roster-cards"]'));
 check(/leaving 2\/3/i.test(roster) && /hungry 1\/3/i.test(roster), 'the Roster shows the hunger chips');
+check(await page.locator('[data-testid="roster-cards"] .k-badge.b-bad[data-tip*="leaving"]').count() > 0 && await page.locator('[data-testid="roster-cards"] .k-badge.b-warn[data-tip*="Hungry 1/3"]').count() > 0, 'a leaving merc\'s hunger badge is red, a hungry one\'s amber');
 await shot('roster');
 await click('[data-testid="roster-card"]:has([data-tip*="leaving"]) .k-pc.press');
 await page.waitForSelector('text=Food (D-0426, D-0449)');

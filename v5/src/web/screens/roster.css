@@ -1,8 +1,8 @@
 /* Roster (ui-language.md sections 3 and 8): the unit tabs, the portrait-card grid (4 to 6 a row on desktop, 2 on a phone), the
    hover card and the Fallen drawer. Tokens only (tokens.css); the kit parts keep their own look (kit.css). */
 
-.ro-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s2); }
-.ro-fbtn { padding: var(--s1) var(--s3); border: 1px solid var(--edge); border-radius: var(--r-pill); background: var(--card); color: var(--muted);
+.ro-bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.ro-fbtn { margin-left: auto; padding: var(--s1) var(--s3); border: 1px solid var(--edge); border-radius: var(--r-pill); background: var(--card); color: var(--muted);
   font: 600 var(--t-sm) var(--body); cursor: pointer; }
 .ro-fbtn:hover { color: var(--ink); }
 .ro-fbtn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }

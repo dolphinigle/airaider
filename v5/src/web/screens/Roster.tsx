@@ -1,9 +1,9 @@
-// Roster (D-0320; ui-language.md): a portrait-card grid in tabs (Mercs, Thralls, the Captives link to the pens when listed), sorted
-// by an icon Tab (view only). Each card: the face (its open choice), star row, level, ⚔ Power, an HP bar, an XP bar that turns into
-// a glowing ⤒ when the level-up choice is listed (a 🔒 with the Morale it waits on when the bar is full and Morale is short), status
-// Badges (away, injuries, hunger and thirst, level above what Morale supports, no Job) and its Job as the building's small art. Hover
-// shows the battle abilities and the two best skills as icon chips. The fallen sit in a Drawer. Numbers are the engine's (power,
-// maxHp, levelGate's XP bar and gate, hungerStatus, jobOf, awayIds).
+// Roster (D-0320; ui-language.md): a portrait-card grid in tabs (Mercs, Thralls, the Captives link to the pens when listed, else a
+// count chip), sorted by an icon Tab (view only). Each card: the face (its open choice), star row, level, ⚔ Power, an HP bar, an XP
+// bar that turns into a glowing ⤒ when the level-up choice is listed (a 🔒 with the Morale it waits on when the bar is full and Morale
+// is short), status Badges (away, injuries, hunger and thirst, red when leaving, level above what Morale supports, no Job) and its
+// Job as the building's small art. Hover shows the battle abilities and the two best skills as icon chips. The fallen sit in a
+// Drawer. Numbers are the engine's (power, maxHp, levelGate's XP bar and gate, hungerStatus, jobOf, awayIds).
 
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
@@ -36,7 +36,7 @@ function badgesOf(s: GameState, m: Merc, away: boolean, frozen: string): BadgeSp
   if (m.injuries.length) bs.push({ kind: 'hurt', n: m.injuries.length, tip: ['Injuries', ...m.injuries.map(i => i.name)] });
   for (const h of hungerStatus(m)) {
     const word = h.need === 'Food' ? 'Hungry' : 'Thirsty';
-    bs.push({ kind: h.need === 'Food' ? 'hungry' : 'thirsty', n: h.streak, tip: [`${word}${h.leaving ? ', leaving' : ''} ${h.streak}/${P.food.leaveAt}`, h.text] });
+    bs.push({ kind: `${h.need === 'Food' ? 'hungry' : 'thirsty'}${h.leaving ? 'Leaving' : ''}` as const, n: h.streak, tip: [`${word}${h.leaving ? ', leaving' : ''} ${h.streak}/${P.food.leaveAt}`, h.text] });
   }
   if (frozen) bs.push({ kind: 'warn', tip: ['Level above Morale', frozen] });
   if (!away && !jobOf(s, m.id)) bs.push({ kind: 'idle', tip: ['No Job', 'idle at home this week'] });
@@ -102,14 +102,14 @@ export function Roster({ s, cs, send }: ScreenProps) {
   const [side, setSide] = useState<Side>('mercs');
   const [fallen, setFallen] = useState(false);
   const ro = s.roster, away = new Set(awayIds(s));
-  const pens = findChoice(cs, 'open', c => c.screen === 'pens');
+  const pens = findChoice(cs, 'open', c => c.screen === 'pens'), held = ro.pens?.length ?? 0;
   const val = (m: Merc): number | string => (key === 'name' ? m.name : key === 'level' ? m.level * 1000 + m.xp : key === 'power' ? (m.thrall ? -1 : power(s, m)) : key === 'morale' ? m.morale : unitStar(m));
   const sort = (xs: Merc[]): Merc[] => [...xs].sort((a, b) => { const x = val(a), y = val(b); return typeof x === 'string' ? x.localeCompare(String(y)) : (y as number) - x; });
   const shown = side === 'thralls' && ro.thralls.length ? ro.thralls : ro.mercs;
   const units = [
     { key: 'mercs', icon: '🧑', label: 'Mercs', count: ro.mercs.length },
     ...(ro.thralls.length ? [{ key: 'thralls', icon: '⛓', label: 'Thralls', count: ro.thralls.length }] : []),
-    ...(pens ? [{ key: 'captives', icon: '🔒', label: 'Captives ▸', count: ro.pens?.length ?? 0, tip: ['Captives', 'open the pens'] }] : []),
+    ...(pens ? [{ key: 'captives', icon: '🔒', label: 'Captives ▸', count: held, tip: ['Captives', 'open the pens'] }] : []),
   ];
   const sorts = [
     { key: 'level', icon: '⤒', tip: ['Sort by level'] }, { key: 'power', icon: '⚔', tip: ['Sort by Power'] }, { key: 'morale', icon: '🙂', tip: ['Sort by Morale'] },
@@ -120,6 +120,7 @@ export function Roster({ s, cs, send }: ScreenProps) {
       <ScreenHead title="Roster" cs={cs} send={send} right={<Tabs items={sorts} value={key} onChange={k => setKey(k as Key)} />} />
       <div className="ro-bar">
         <Tabs items={units} value={shown === ro.thralls ? 'thralls' : 'mercs'} onChange={k => (k === 'captives' ? pens && send(pens) : setSide(k as Side))} />
+        {!pens && held > 0 && <span data-testid="roster-captives"><Chip icon="🔒" n={held} tip={['Captives', `${num(held)} held in the pens`, 'open the pens from the base']} /></span>}
         {ro.fallen.length > 0 && <button type="button" className="ro-fbtn" data-testid="fallen" onClick={() => setFallen(true)}>▸ Fallen ({ro.fallen.length})</button>}
       </div>
       <div className="ro-grid" data-testid="roster-cards">
