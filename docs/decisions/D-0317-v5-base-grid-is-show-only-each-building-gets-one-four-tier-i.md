@@ -33,3 +33,11 @@ D-0309 item 4: the base grid is in v5, designed after the foes. D-0291 put build
 
 - D-0309 item 4 is done, which closes the gap check; next the designer picks UI mock or Balance first.
 - The 39 beat files (four tier lines each) are written from the ledger's building cards and material guide at build time.
+
+### Later (2026-11-09, designer, verbatim)
+
+> what about the grid-based base building? so like in loop hero, when you decide to build something you have to pick a location
+
+> yes its show only
+
+Claude's reading: D-0317 stands (show only, no adjacency). The Build flow asks for a spot on the grid, tiles move by dragging, and workers drag onto buildings; none of it changes any number.

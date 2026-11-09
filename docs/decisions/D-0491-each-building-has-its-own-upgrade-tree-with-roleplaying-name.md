@@ -42,3 +42,9 @@ Status: ACCEPTED 2026-11-09 (the designer's own rulings, verbatim below). Claude
 ## Options considered
 
 - Keep Effectiveness beside the boosts: rejected by the designer.
+
+### Later the same day (designer, verbatim)
+
+> many places are not gamified but most crucially the research screen. pls check civilization research screen, rimworld, etc. the one you have right now is not readable at all and confuses the heck out of me
+
+Claude's reading: the Research screen is rebuilt as a game screen modelled on real references (Civilization's tech tree, RimWorld's research tab and the like), not a table of costs. Other screens follow the gamified principle after it; Research goes first. A games survey with screenshots-in-words comes before the design (Research depth rule).
