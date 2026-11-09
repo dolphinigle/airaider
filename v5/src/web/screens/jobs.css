@@ -42,6 +42,7 @@
 .jb.compact .k-slot.s-filled { border-radius: var(--r-pill); }
 .jb.compact .jb-skill { left: -5px; bottom: -6px; height: 16px; padding: 0 3px; border-width: 1px; }
 .jb.compact .jb-w .jb-x { top: -9px; right: -9px; width: 20px; height: 20px; font-size: var(--t-xs); }
+@media (hover: none) { .jb.compact .jb-w:not(.open) .jb-x { opacity: 0; pointer-events: none; } } /* touch: × only after the face is tapped */
 .jb-more { display: inline-grid; place-items: center; min-width: var(--face-xs); height: var(--face-xs); padding: 0 var(--s1); box-sizing: border-box; border: 1px solid var(--edge);
   border-radius: var(--r-pill); background: var(--sunk); color: var(--ink); font: 700 var(--t-xs) var(--mono); cursor: pointer; box-shadow: none; }
 .jb-more:hover { border-color: var(--gold); background: var(--sunk); }
@@ -63,4 +64,7 @@
   .jtray-faces { flex-wrap: nowrap; overflow-x: auto; padding: var(--s1) 0; }
   .jtray-faces > * { flex: none; }
   .jb.compact .jb-w .jb-x { width: 32px; height: 32px; }
+  .jtray .k-slot.s-filled { touch-action: pan-x; } /* a sideways swipe scrolls the strip; a pull up starts the drag */
+  .jb-more { min-width: 40px; height: 40px; }
+  .js-head { min-height: 40px; }
 }

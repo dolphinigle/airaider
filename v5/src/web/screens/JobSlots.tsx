@@ -48,7 +48,7 @@ function darkTip(s: GameState, b: BuildingState, k: number): string[] {
 }
 
 /**
- * One filled slot: the face (dimmed with 🥾 when away), the skill badge, the week's work under it, × on hover or after a tap. `dark`:
+ * One filled slot: the face (dimmed with 🥾 when away), the skill badge, the week's work under it, × on hover or after a tap (none while a tray face is held). `dark`:
  * the worker sits past the slots usable this week (activeSlots), so works nothing: dimmed, no work number.
  */
 function Worker({ s, b, k, id, away, dark, cs, send, compact, hold }: { s: GameState; b: BuildingState; k: number; id: string; away: boolean; dark: boolean; cs: Choice[]; send: Send; compact?: boolean; hold?: SlotHold }) {
@@ -69,7 +69,7 @@ function Worker({ s, b, k, id, away, dark, cs, send, compact, hold }: { s: GameS
         {sk && m && <SkillBadge skill={sk} level={trainedLevel(m, sk)} />}
       </Slot>
       {wp != null && !compact && <span className="jb-wp" {...tip(['Work a week', `${num(wp)}`])}>{num(wp)}</span>}
-      {un && <button type="button" className="jb-x" aria-label={`Unassign ${m?.name ?? id}`} {...tip([`Unassign ${m?.name ?? id}`], { named: true })} onClick={() => send(un)}>×</button>}
+      {un && !hold?.unit && <button type="button" className="jb-x" aria-label={`Unassign ${m?.name ?? id}`} {...tip([`Unassign ${m?.name ?? id}`], { named: true })} onClick={() => send(un)}>×</button>}
     </span>
   );
 }
