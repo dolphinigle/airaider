@@ -8,6 +8,7 @@
 
 import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
+import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
 import { PIT, RESOURCE_GLYPH, YARD, activeNodes, activeTier, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, researchOutline, skillGlyph, treeOf, unlockedGoods } from '../../engine/index';
 import { focusResearch } from '../researchView';
@@ -42,6 +43,9 @@ function Steps({ b, runs }: { b: BuildingState; runs: number }) {
 /** The display scale of the key Gauge: the larger of this week and last week stands at 80% (display only). */
 const keyMax = (a: number, b: number): number => Math.max(1, a, b) * 1.25;
 
+/** A good stopped for want of an input, in game words ('🍚 gruel needs 🌾 grain'): buildingKey's blocked. */
+const blockedLine = (x: BuildingKey['blocked'][number]): string => `${x.icon} ${x.good} needs ${x.needs.map((g, i) => `${x.icons[i]} ${g}`).join(' and ')}`;
+
 /** The one key number (ui-language.md section 6) in big type over its Gauge: last week filled, this week's projection as the ghost. */
 function KeyNumber({ s, name }: { s: GameState; name: string }) {
   const k = buildingKey(s, name);
@@ -58,6 +62,7 @@ function KeyNumber({ s, name }: { s: GameState; name: string }) {
       <div className="bs-keyrow">
         {big}
         {k.eff != null && <Badge kind="lowEff" tip={['Efficiency', `${Math.round(k.eff * 100)}%`, 'Prestige short or an entry disabled']} />}
+        {k.blocked.length > 0 && <span data-testid="key-blocked"><Badge kind="warn" tip={['Out of inputs', ...k.blocked.map(blockedLine)]} /></span>}
       </div>
       {k.kind === 'housing'
         ? <Gauge size="lg" tone="morale" value={k.value} max={Math.max(1, k.slots)} tip={k.tip} />
@@ -84,7 +89,7 @@ function Toggles({ name, cs, send }: { name: string; cs: Choice[]; send: Send })
 const MAKE_RULE = 'Makes the lowest-stock ticked good below its target until the week\'s work is spent; with no target, as stock allows.';
 
 /** One production row: the tick Toggle, the stock Gauge with the target tick, the target Stepper (+ is mk<n>, the number opens makeUntil) and × (mk<n>x). */
-function GoodRow({ s, b, g, cs, send }: { s: GameState; b: BuildingState; g: string; cs: Choice[]; send: Send }) {
+function GoodRow({ s, b, g, cs, send, blocked }: { s: GameState; b: BuildingState; g: string; cs: Choice[]; send: Send; blocked?: BuildingKey['blocked'][number] }) {
   const tick = findChoice(cs, 'tick', x => x.good === g), on = b.ticks.includes(g);
   const up = findChoice(cs, 'makeUntil', x => x.good === g && x.n != null), clear = findChoice(cs, 'makeUntil', x => x.good === g && x.n == null);
   const stock = s.stock[g] ?? 0, target = b.targets?.[g];
@@ -93,7 +98,8 @@ function GoodRow({ s, b, g, cs, send }: { s: GameState; b: BuildingState; g: str
     <div className={`bs-good${on ? '' : ' off'}`} data-testid="good-row" data-good={g}>
       <Toggle on={on} icon={goodGlyph(g)} c={tick} send={send} tip={[g, on ? 'Made here: tap to stop' : 'Not made: tap to make']} />
       <Gauge size="md" tone="ok" value={stock} max={Math.max(1, stock, target ?? 0) * 1.25} target={target} label={num(stock)}
-        tip={[g, `stock ${num(stock)}`, target != null ? `make until ${num(target)}` : 'no target', MAKE_RULE]} />
+        tip={[g, `stock ${num(stock)}`, target != null ? `make until ${num(target)}` : 'no target', blocked ? blockedLine(blocked) : null, MAKE_RULE]} />
+      {blocked && <span className="bs-need" data-testid="good-blocked" {...tip(['Out of inputs', blockedLine(blocked)])}><Badge kind="warn" tip={['Out of inputs', blockedLine(blocked)]} /><span className="bs-needic" aria-hidden="true">{blocked.icons.join('')}</span></span>}
       {on && <span className="bs-target"><Stepper value={target ?? '–'} plusC={up} send={send} onEdit={edit} tip={['Make until', target != null ? num(target) : 'no target', 'Tap the number to type one']} /></span>}
       {clear && <button type="button" className="bs-x" aria-label={`Clear the ${g} target`} {...tip([clear.label], { named: true })} onClick={() => send(clear)}>×</button>}
     </div>
@@ -103,7 +109,8 @@ function GoodRow({ s, b, g, cs, send }: { s: GameState; b: BuildingState; g: str
 function Production({ s, b, cs, send }: { s: GameState; b: BuildingState; cs: Choice[]; send: Send }) {
   const goods = unlockedGoods(s, b);
   if (!goods.length || !cs.some(c => c.cmd.t === 'tick')) return null;
-  return <Panel className="bs-prod" testid="production">{goods.map(g => <GoodRow key={g} s={s} b={b} g={g} cs={cs} send={send} />)}</Panel>;
+  const blocked = buildingKey(s, b.name).blocked;
+  return <Panel className="bs-prod" testid="production">{goods.map(g => <GoodRow key={g} s={s} b={b} g={g} cs={cs} send={send} blocked={blocked.find(x => x.good === g)} />)}</Panel>;
 }
 
 /** The War Room's Hunt for: a Toggle per reward kind (the tg choices), then with goods on, a Toggle per wanted good. */
@@ -191,7 +198,7 @@ function Menu({ s, name, cs, send, aiOn }: { s: GameState; name: string; cs: Cho
 
 /** D-0428: the Captives' Yard's pens (faces on Pips, the door to the Pens screen) and the Training Pit's captive lessons. */
 function Captives({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
-  const [at, setAt] = useState<HTMLElement | null>(null);
+  const [at, setAt] = useState<HTMLElement | null>(null), [who, setWho] = useState<string | null>(null);
   if (name === YARD) {
     const pens = byId(cs, 'pens'), n = s.roster.pens.length, cap = penCap(s);
     return (
@@ -205,27 +212,36 @@ function Captives({ s, name, cs, send }: { s: GameState; name: string; cs: Choic
   }
   if (name !== PIT) return null;
   const seated = pitStudents(s), free = pitSeatsFree(s), xp = pitXp(s);
+  // every lesson choice (Train for a captive in the pens, Switch for a seated one); a free seat's '+' lists the unseated captives',
+  // a seated captive's face its own Switch choices (listed even with every seat taken)
   const train = cs.filter(c => c.cmd.t === 'pitLesson' && (c.cmd as { skill: string | null }).skill);
+  const sat = new Set(seated.map(c => c.id)), unitOf = (c: Choice): string => (c.cmd as { unit: string }).unit;
+  const fresh = train.filter(c => !sat.has(unitOf(c))), shown = who ? train.filter(c => unitOf(c) === who) : fresh;
+  const openFor = (el: HTMLElement, id: string | null): void => { setWho(id); setAt(el); };
   return (
     <Panel title="Captive lessons" icon="🎓" right={<Chip size="sm" icon="✦" n={xp} text="/ wk" tone="xp" tip={['Skill XP a week', `${xp} for each captive in a lesson`, 'Skill XP only: a captive has no level']} />} testid="pit-lessons">
       <div className="bs-crow">
         {seated.map(c => {
           const l = captiveLesson(s, c), stop = findChoice(cs, 'pitLesson', x => x.unit === c.id && x.skill === null), sk = c.pitSkill!;
+          const sw = train.some(x => unitOf(x) === c.id);
           return (
             <span key={c.id} className="bs-seat" data-testid="pit-seat">
-              <PortraitCard m={c} size="sm" level={false} name={false} tip={[c.name, `${skillGlyph(sk)} ${sk} ${c.skills[sk]?.level ?? ''}`, l.why ? `paused: ${l.why}` : `+${l.xp} XP a week`]}
-                badges={l.why ? [{ kind: 'warn', tip: ['Paused', l.why] }] : undefined} />
+              {(() => {
+                const face = <PortraitCard m={c} size="sm" level={false} name={false} tip={[c.name, `${skillGlyph(sk)} ${sk} ${c.skills[sk]?.level ?? ''}`, l.why ? `paused: ${l.why}` : `+${l.xp} XP a week`, sw ? 'Tap to switch the skill' : null]}
+                  badges={l.why ? [{ kind: 'warn', tip: ['Paused', l.why] }] : undefined} />;
+                return sw ? <button type="button" className="bs-seatbtn" data-testid="pit-switch" aria-label={`Switch ${c.name}'s lesson`} onClick={e => openFor(e.currentTarget, c.id)}>{face}</button> : face;
+              })()}
               <span className="bs-seatsk">{skillGlyph(sk)}{c.skills[sk]?.level}</span>
               {stop && <button type="button" className="jb-x" aria-label={`Stop ${c.name}'s lesson`} {...tip([stop.label], { named: true })} onClick={() => send(stop)}>×</button>}
             </span>
           );
         })}
-        {Array.from({ length: free }, (_, i) => train.length
-          ? <Slot key={i} state="empty" size="sm" label="Train a captive" testid="pit-plus" onClick={e => setAt(e.currentTarget)} />
+        {Array.from({ length: free }, (_, i) => fresh.length
+          ? <Slot key={i} state="empty" size="sm" label="Train a captive" testid="pit-plus" onClick={e => openFor(e.currentTarget, null)} />
           : <span key={i} className="jb-off"><Slot state="empty" size="sm" label={s.roster.pens.length ? 'No skill to teach' : 'No captives in the pens'} /></span>)}
       </div>
-      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title="Train" testid="pit-pop">
-        <div className="jb-picks">{train.map(c => {
+      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={who ? 'Switch' : 'Train'} testid="pit-pop">
+        <div className="jb-picks">{shown.map(c => {
           const cmd = c.cmd as { unit: string; skill: string }, m = s.roster.pens.find(x => x.id === cmd.unit), pv = c.preview as { level?: number; xp?: number; why?: string } | undefined;
           return (
             <button key={c.id} type="button" className="jb-pick" {...tip([c.label], { named: true })} onClick={() => { setAt(null); send(c); }}>

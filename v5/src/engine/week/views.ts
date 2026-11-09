@@ -8,11 +8,13 @@ import type { GameState, Merc } from '../types';
 import { P } from '../params';
 import { NEED_OF, activeNodes, activeSlots, buildingOutput, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, seedGold, setMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp } from '../base/rules';
-import { goodValue, isPrestigeBuilding } from '../base/tree';
+import { goodValue, isPrestigeBuilding, unitWork } from '../base/tree';
+import { haltsGood } from '../calendar';
+import { outputMult } from '../events/read';
 import { canLevelUp, pitOutput, xpBar, type XpBar } from '../roster';
 import { loanedOut } from '../contracts/read';
 import { needFree } from '../events/read';
-import { NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph } from '../data';
+import { GOODS, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph } from '../data';
 import { allUnits, round1 } from '../util';
 import { projectHome, type HomeProjection } from './index';
 
@@ -104,6 +106,7 @@ export interface BuildingKey {
   away: string[];             // workers away from the slots this week (the full squad, on loan, taught)
   idle: boolean;              // has a Job and nobody working this week
   short: string | null;       // the need it fails to serve this week, or null
+  blocked: { good: string; icon: string; needs: string[]; icons: string[] }[]; // a goods building: each ticked good it stops making with work left over, and the inputs it ran out of
   eff?: number;               // the efficiency this week's work runs at, only when below 1
   tip: string[];              // the name, then last week, the workers, the efficiency
 }
@@ -111,7 +114,7 @@ export interface BuildingKey {
 /** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */
 export function buildingKey(s: GameState, name: string): BuildingKey {
   const b = s.base.buildings[name];
-  if (!b) return { name, kind: 'none', icon: '', value: 0, last: 0, wp: 0, lastWp: 0, goods: [], need: null, serves: null, workers: [], slots: 0, away: [], idle: false, short: null, tip: [name] };
+  if (!b) return { name, kind: 'none', icon: '', value: 0, last: 0, wp: 0, lastWp: 0, goods: [], need: null, serves: null, workers: [], slots: 0, away: [], idle: false, short: null, blocked: [], tip: [name] };
   const p = projectWeek(s), pb = p.projected.base;
   const need = NEED_OF[name] ?? null;
   const kind: BuildingKind = isHousing(name) ? 'housing' : isProduction(name) ? 'goods' : isPrestigeBuilding(name) ? 'prestige' : need ? 'need' : 'service';
@@ -142,6 +145,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
   }
   const idle = jobs.length > 0 && working === 0;
   const short = serves === false ? need : null;
+  const blocked = kind === 'goods' ? blockedGoods(s, p.projected, name) : [];
   const unit = kind === 'goods' ? '' : kind === 'prestige' ? ' Prestige' : kind === 'housing' ? '' : ' work';
   const tip = [
     name,
@@ -152,7 +156,35 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
     ...(ran < 1 - EPS ? [`efficiency ${Math.round(ran * 100)}%`] : []),
     ...(short ? [`${short} not served this week`] : []),
   ];
-  return { name, kind, icon, value, last, wp, lastWp, goods, need, serves, workers, slots, away, idle, short, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
+  return { name, kind, icon, value, last, wp, lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
+}
+
+/**
+ * The goods a production building stopped making for want of an input this week (produce's skip, read off the projection): a
+ * ticked, unlocked good not halted, below its target at the week's end, while the building had work left over (its output less
+ * the work its goods took at their plain unit work). With work left and room left, only short inputs stop a good. Its inputs: those
+ * of its recipe with the fewest short, short meaning under one unit at the week's start or end (another building may make or eat
+ * it in between); every input of its first recipe when none reads short.
+ */
+function blockedGoods(s: GameState, projected: GameState, name: string): BuildingKey['blocked'] {
+  const b = s.base.buildings[name], pb = projected.base;
+  if (!b) return [];
+  const plain = pb.madePlain[name] ?? {};
+  const left = (pb.output[name] ?? 0) * outputMult(s, name) - Object.entries(plain).reduce((a, [g, u]) => a + u * unitWork(g), 0);
+  if (left <= 1e-6) return [];
+  const unlocked = new Set(unlockedGoods(s, b)), targets = b.targets ?? {};
+  const out: BuildingKey['blocked'] = [];
+  for (const g of b.ticks) {
+    if (!unlocked.has(g) || haltsGood(s, name, g)) continue;
+    if (targets[g] != null && targets[g]! - (projected.stock[g] ?? 0) <= EPS) continue;
+    const recipes = GOODS[g]?.sources.find(x => x.building === name)?.recipes ?? [];
+    if (!recipes.length) continue;
+    const shortIn = (r: string[]): string[] => r.filter(x => Math.min(s.stock[x] ?? 0, projected.stock[x] ?? 0) < 1 - EPS);
+    const best = recipes.map(shortIn).sort((x, y) => x.length - y.length)[0]!;
+    const needs = best.length ? best : recipes[0]!;
+    out.push({ good: g, icon: goodGlyph(g), needs, icons: needs.map(goodGlyph) });
+  }
+  return out;
 }
 
 // ------------------------------------------------------------ Prestige on its bar to the next rung (ui-language.md section 6)

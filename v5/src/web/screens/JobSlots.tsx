@@ -8,7 +8,7 @@ import { useState } from 'react';
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import type { SkillName } from '../../engine/data/content';
 import { JOBS } from '../../engine/data';
-import { awayIds, effLevelText, jobOf, jobOutput, skillGlyph, trainedLevel } from '../../engine/index';
+import { activeNodes, activeSlots, awayIds, effLevelText, jobOf, jobOutput, skillGlyph, trainedLevel } from '../../engine/index';
 import { findChoice, unitById } from '../look';
 import { Badge, Chip, Popover, PortraitCard, Slot, num, tip, type BadgeSpec } from '../kit';
 import type { ScreenProps } from './props';
@@ -26,19 +26,29 @@ function SkillBadge({ skill, level }: { skill: SkillName; level: number }) {
   return <span className="jb-skill" aria-hidden="true"><span className="jb-sk-ic">{skillGlyph(skill)}</span>{num(level)}</span>;
 }
 
-/** One filled slot: the face (dimmed with 🥾 when away), the skill badge, the week's work under it, × on hover or after a tap. */
-function Worker({ s, b, k, id, away, cs, send }: { s: GameState; b: BuildingState; k: number; id: string; away: boolean; cs: Choice[]; send: Send }) {
+/** The tip of a bought slot whose upgrade is dark (D-0307: disabled, dimmed to 0% by a Prestige shortfall, or after a dark upgrade): it holds nobody's work. */
+function darkTip(s: GameState, b: BuildingState, k: number): string[] {
+  const es = s.base.prestige.entries.filter(e => e.kind === 'upgrade' && e.building === b.name && e.node?.split('#')[0] === `slot${k}`);
+  return ['Slot dark', ...(es.some(e => e.disabled) ? ['Its upgrade is disabled', 'Enable it under ◆ in use'] : es.some(e => e.eff <= 0) ? ['Prestige short: its upgrade runs at 0%'] : ['An upgrade before it is dark'])];
+}
+
+/**
+ * One filled slot: the face (dimmed with 🥾 when away), the skill badge, the week's work under it, × on hover or after a tap. `dark`:
+ * the worker sits past the slots usable this week (activeSlots), so works nothing: dimmed, no work number.
+ */
+function Worker({ s, b, k, id, away, dark, cs, send }: { s: GameState; b: BuildingState; k: number; id: string; away: boolean; dark: boolean; cs: Choice[]; send: Send }) {
   const [open, setOpen] = useState(false);
   const m = unitById(s, id), j = JOBS[b.name]![k]!;
   const un = findChoice(cs, 'unassign', c => c.unit === id);
-  const wp = j.kind === 'worker' ? jobOutput(s, id, b.name, k) : null;
+  const wp = j.kind === 'worker' && !dark ? jobOutput(s, id, b.name, k) : null;
   const sk = j.skill && m ? j.skill : null;
-  const lines = [m?.name ?? id, sk && m ? `${skillGlyph(sk)} ${sk} ${effLevelText(m, sk)}` : j.name, wp != null ? `${num(wp)} work a week` : null, away ? 'Away this week: the slot idles' : null];
-  const badges: BadgeSpec[] = away ? [{ kind: 'away', tip: ['Away this week'] }] : [];
+  const dt = dark ? darkTip(s, b, k) : [];
+  const lines = [m?.name ?? id, sk && m ? `${skillGlyph(sk)} ${sk} ${effLevelText(m, sk)}` : j.name, wp != null ? `${num(wp)} work a week` : null, away ? 'Away this week: the slot idles' : null, ...dt];
+  const badges: BadgeSpec[] = dark ? [{ kind: 'lock', tip: dt }] : away ? [{ kind: 'away', tip: ['Away this week'] }] : [];
   return (
-    <span className={`jb-w${open ? ' open' : ''}`} data-testid="job-worker" data-unit={id}>
+    <span className={`jb-w${open ? ' open' : ''}${dark ? ' dark' : ''}`} data-testid="job-worker" data-unit={id}>
       <Slot state="filled" size="sm" label={lines[0]!} tip={lines} onClick={() => setOpen(o => !o)}>
-        {m ? <PortraitCard m={m} size="sm" level={false} name={false} dim={away} badges={badges} tip={lines} /> : null}
+        {m ? <PortraitCard m={m} size="sm" level={false} name={false} dim={away || dark} badges={badges} tip={lines} /> : null}
         {sk && m && <SkillBadge skill={sk} level={trainedLevel(m, sk)} />}
       </Slot>
       {wp != null && <span className="jb-wp" {...tip(['Work a week', `${num(wp)}`])}>{num(wp)}</span>}
@@ -64,22 +74,28 @@ function Pick({ s, c, j, send, done }: { s: GameState; c: Choice; j: (typeof JOB
   );
 }
 
-/** One Job's row: its icon and name (two or more Jobs only), the workers, then a '+' per free slot (greyed with the reason when nobody can). */
+/**
+ * One Job's row: its icon and name (two or more Jobs only), the workers, then a '+' per free usable slot (greyed with the reason when
+ * nobody can), then the bought slots whose upgrade is dark as locked Slots. Usable slots are the engine's activeSlots (what the week
+ * and the assign choices count); a worker past them is drawn dark.
+ */
 function JobRow({ s, b, k, multi, cs, send }: { s: GameState; b: BuildingState; k: number; multi: boolean; cs: Choice[]; send: Send }) {
   const j = JOBS[b.name]![k]!, js = b.jobs[k]!, away = new Set(awayIds(s));
   const assign = cs.filter(c => c.cmd.t === 'assign' && c.cmd.building === b.name && c.cmd.job === k);
   const [at, setAt] = useState<HTMLElement | null>(null);
-  const free = Math.max(0, js.slots - js.workers.length);
+  const usable = activeSlots(activeNodes(s, b), k, b.name);
+  const free = Math.max(0, usable - js.workers.length), dark = Math.max(0, js.slots - Math.max(usable, js.workers.length));
   const nobody = j.skill ? `Nobody free knows ${skillGlyph(j.skill)} ${j.skill}` : 'Nobody free';
   return (
     <div className="jb-row" data-testid="job-row" data-job={k}>
       {multi && <span className="jb-job" {...tip([j.name, j.skill ? `${skillGlyph(j.skill)} ${j.skill}` : null])}><span className="jb-jic" aria-hidden="true">{jobIcon(b.name, k)}</span>{j.name}</span>}
       <span className="jb-slots">
-        {js.workers.map(id => <Worker key={id} s={s} b={b} k={k} id={id} away={away.has(id)} cs={cs} send={send} />)}
+        {js.workers.map((id, i) => <Worker key={id} s={s} b={b} k={k} id={id} away={away.has(id)} dark={i >= usable} cs={cs} send={send} />)}
         {Array.from({ length: free }, (_, i) => assign.length
           ? <Slot key={`f${i}`} state="empty" size="sm" label={`Assign ${j.name}`} testid="job-plus"
             onClick={e => setAt(e.currentTarget)} />
           : <span key={`f${i}`} className="jb-off"><Slot state="empty" size="sm" label={nobody} tip={[nobody]} /></span>)}
+        {Array.from({ length: dark }, (_, i) => <Slot key={`d${i}`} state="locked" size="sm" label="Slot dark" tip={darkTip(s, b, k)} testid="job-dark" />)}
         {js.slots === 0 && js.workers.length === 0 && <Slot state="locked" size="sm" label={j.name} tip={[j.name, j.note, 'The slot is an upgrade: 🌳 Upgrades']} />}
       </span>
       <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={multi ? j.name : 'Assign'} testid="assign-pop">
