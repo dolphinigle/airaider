@@ -56,9 +56,9 @@ await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
 await page.reload();
 await click('button:has-text("Continue")');
 await page.waitForSelector('.tile');
-await click('[data-door="roster"]'); await page.waitForSelector('.tbl');
+await click('[data-door="roster"]'); await page.waitForSelector('[data-testid="roster-cards"]');
 await shot('roster');
-await click('.tbl tr.click'); await page.waitForSelector('.mcard');
+await click('[data-testid="roster-card"] .k-pc.press'); await page.waitForSelector('.mcard');
 await shot('merc');
 await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
 

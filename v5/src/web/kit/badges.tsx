@@ -13,6 +13,8 @@ export const BADGES = {
   hurt: { glyph: '🩹', name: 'Hurt', tone: 'bad' },              // + n injuries
   hungry: { glyph: '🍽', name: 'Hungry', tone: 'warn' },         // + the Food-short streak
   thirsty: { glyph: '🥤', name: 'Thirsty', tone: 'warn' },       // + the Drink-short streak
+  hungryLeaving: { glyph: '🍽', name: 'Leaving: Food short', tone: 'bad' },    // the streak one short week from leaving (red ring)
+  thirstyLeaving: { glyph: '🥤', name: 'Leaving: Drink short', tone: 'bad' },  // the same for Drink
   level: { glyph: '⤒', name: 'Can level up', tone: 'level' },    // glows
   lock: { glyph: '🔒', name: 'Locked', tone: 'plain' },          // the reason in the tip
   warn: { glyph: '⚠', name: 'Needs attention', tone: 'warn' },

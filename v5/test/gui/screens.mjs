@@ -66,12 +66,12 @@ for (const b of ['Work Yard', 'Mess Hall', 'War Room', 'Dormitory']) {
 await door('Dormitory', '.grid.rooms'); await shot('dorm'); await back();
 if (await page.locator('[data-door="cells"]').count()) { await door('Captive Quarters', '.grid.rooms'); await shot('cells'); await back(); }
 if (await page.locator('[data-door="pens"]').count()) { await door('Pens', '.k-stitle:text-is("Pens")'); await shot('pens'); await back(); } // D-0428: once the Captives' Yard stands
-await door('Roster', '.tbl'); await shot('roster');
-await click('.tbl tr.click'); await page.waitForSelector('.mcard'); await shot('merc');
+await door('Roster', '[data-testid="roster-cards"]'); await shot('roster');
+await click('[data-testid="roster-card"] .k-pc.press'); await page.waitForSelector('.mcard'); await shot('merc');
 await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
-await door('Roster', '.tbl');
-const cap = page.locator('h3:has-text("Thralls") + .scroll tr.click').first();
-if (await cap.count()) { await cap.click(); await page.waitForSelector('.mcard'); await shot('merc-thrall'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
+await door('Roster', '[data-testid="roster-cards"]');
+const thTab = page.locator('[role="tab"]:has-text("Thralls")'), cap = page.locator('[data-testid="roster-card"] .k-pc.press').first();
+if (await thTab.count()) { await thTab.click(); await cap.click(); await page.waitForSelector('.mcard'); await shot('merc-thrall'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
 await door('Unknowns', 'h2:has-text("Unknowns")'); await shot('unknowns'); await back();
 await door('Needs', 'h2:has-text("Needs")'); await shot('needs');
 await click('[data-testid="need-Food"]'); await page.waitForSelector('[data-testid="need-drawer"]'); await shot('needs-tab'); await page.keyboard.press('Escape'); await back(); // a need's dial opens its Drawer
@@ -103,7 +103,7 @@ await click('button:has-text("Next week ▸")'); await page.waitForSelector('[da
 await click('[data-testid="skip"]'); await page.waitForSelector('.tile');
 await page.setViewportSize({ width: 390, height: 844 });
 await door('Job board', '.jcard'); await shot('phone-jobs'); await back();
-await door('Roster', '.tbl'); await click('.tbl tr.click'); await page.waitForSelector('.mcard'); await shot('phone-merc');
+await door('Roster', '[data-testid="roster-cards"]'); await click('[data-testid="roster-card"] .k-pc.press'); await page.waitForSelector('.mcard'); await shot('phone-merc');
 await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
 await door('Research', '.research'); await shot('phone-research'); await back();
 
