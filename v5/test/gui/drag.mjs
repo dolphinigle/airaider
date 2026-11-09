@@ -146,8 +146,8 @@ if (await ownEmpty.count()) {
   check(sc.name === 'building', `an empty slot on ${bn} (own screen) opens its card, not the screen (${sc.name})`);
   await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile');
 } else console.log('skip: no empty slot on a building with its own screen in this save');
-await page.locator('[data-door="jobs"]').click(); await page.waitForSelector('.jgrid');
-check((await page.locator('.jcard').count()) >= 5, 'the Job board still shows its cards');
+await page.locator('[data-door="jobs"]').click(); await page.waitForSelector('[data-testid="jobs"]');
+check((await page.locator('[data-testid="job-tile"]').count()) >= 5, 'the Job board still shows its tiles');
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile');
 await page.locator('[data-door="weekplan"]').click(); await page.waitForTimeout(300);
 check((await save()).screen.name === 'weekplan', 'the Week plan still opens');
