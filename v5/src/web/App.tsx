@@ -32,6 +32,7 @@ import { Pens } from './screens/Pens';
 import type { ScreenProps } from './screens/props';
 import { TipLayer } from './icons';
 import { PullScreen } from './pull';
+import { Gallery } from './kit/Gallery';
 
 export const SAVE = 'airaider.v5.save';
 const PREFS = 'airaider.v5.prefs';
@@ -56,7 +57,15 @@ const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {
 
 const QUIET = new Set<GameEvent['t']>(['hit', 'heal', 'token', 'down', 'fightEnd', 'screen', 'find', 'reveal']); // X2: a reveal shows on the pull screen // D-0426 item 4: a find shows in its own card (FindBanner), not a toast
 
+/** The page's hash: `#kit` opens the kit gallery (ui-language.md section 3) in place of the game. */
+function useHash(): string {
+  const [h, setH] = useState(() => (typeof location === 'undefined' ? '' : location.hash));
+  useEffect(() => { const on = () => setH(location.hash); window.addEventListener('hashchange', on); return () => window.removeEventListener('hashchange', on); }, []);
+  return h;
+}
+
 export function App() {
+  const hash = useHash();
   const [prefs, setPrefs] = useState<Prefs>(() => ({ ...DEFAULT_PREFS, ...(load<Prefs>(PREFS) ?? {}) }));
   const [game, setGame] = useState<GameState | null>(null);
   const gameRef = useRef<GameState | null>(null);
@@ -107,6 +116,7 @@ export function App() {
   // node, so the live state's gold, Morale and level cap would show the outcome before the fight on screen has played
   const runBar = useRef<GameState | null>(null);
 
+  if (hash === '#kit') return <div className="app"><Gallery /><TipLayer /></div>;
   if (!game) return <StartScreen prefs={prefs} setPrefs={setPrefs} onBegin={begin} onResume={resume} ai={ai} />;
 
   const cs = choices(game);
