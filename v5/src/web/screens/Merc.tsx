@@ -12,7 +12,7 @@ import { ABILITIES, ATTRS, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, ty
 import {
   P, ELEMENT_GLYPH, TYPE_GLYPH, abilityLevel, attrBonus, attrFrom10, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
-  tenths, trainedLevel, unitStar, wage, worthOf, type StarUpRow,
+  tenths, trainedLevel, unitStar, voiceExamples, wage, worthOf, type StarUpRow,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
 import { SKILL_ICON, byId, mercImg, pct, r1, type Pose } from '../look';
@@ -76,6 +76,15 @@ function PowerEmblem({ s, m }: { s: GameState; m: Merc }) {
       <span className="mc-eic" aria-hidden="true">⚔</span><b className="mc-en">{power(s, m)}</b>
     </span>
   );
+}
+
+/** D-0344 and ui-language.md 4 (AI lines): the Bio, then the Persona, as one italic muted line cut to one line; the tip holds the
+ * whole Bio and Persona, then (the merc card) the Voice and its example remarks. Nothing when the unit has none (older saves). */
+function Bio({ m, voice = false }: { m: Merc; voice?: boolean }) {
+  const line = [m.backstory, m.persona].filter(Boolean).join(' ');
+  if (!line) return null;
+  const lines = [m.backstory, m.persona, voice && m.speech && `Voice: ${m.speech}`, ...(voice ? voiceExamples(m).map(t => `“${t}”`) : [])];
+  return <p className="mc-bio" data-testid="merc-bio" {...tip(lines)}>{line}</p>;
 }
 
 // ------------------------------------------------------------ the level block
@@ -320,6 +329,7 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
               </Slot>
             </span>
           </div>
+          <Bio m={m} voice />
           <Attrs m={m} />
           <Skills s={s} cs={cs} send={send} m={m} />
           <Traits s={s} m={m} />
@@ -347,6 +357,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
             <Who s={s} m={m} />
             {!m.thrall && <PowerEmblem s={s} m={m} />}
           </div>
+          <Bio m={m} voice />
           <LevelBlock s={s} m={m} lv={lv} send={send} />
           <Vitals m={m} />
           <Attrs m={m} />
