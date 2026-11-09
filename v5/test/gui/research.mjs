@@ -48,7 +48,7 @@ for (const width of [1280, 1024, 420]) {
     }).slice(0, 8).map(el => `${el.tagName.toLowerCase()}.${[...el.classList].join('.')} "${(el.textContent ?? '').slice(0, 50)}" ${el.scrollWidth}>${el.clientWidth}`));
     check(!bad.length, `${what}: no label cut short${bad.length ? ` (${bad.join(' | ')})` : ''}`);
   };
-  const noTier = async what => check(!/\bTier\b|\bT[1-4]\b|\bseed\b|no ◆|% work\b|\bwork a week\b|\bWP\b/.test(await page.locator('.research').innerText()), `${what}: no "Tier", "seed", "no ◆" or "work"`);
+  const noTier = async what => check(!/\bTier\b|\bT[1-4]\b|\bseed\b|no ◆|% work\b|\bwork a week\b|more work of|\bWP\b|Good Order|Effectiveness/.test(await page.locator('.research').innerText()), `${what}: no "Tier", "seed", "no ◆", "work" or an Effectiveness node`);
   /** open a building's tree: the rail (desktop) or the switcher's drawer (phone) */
   const openBuilding = async b => {
     if (phone) { await click('[data-testid="rs-all"]'); await page.locator(`[data-testid="rs-railsheet"] [data-rail="${b}"]`).first().click(); }
@@ -64,6 +64,13 @@ for (const width of [1280, 1024, 420]) {
   await page.reload();
   await click('button:has-text("Continue")');
   await page.waitForSelector('.tile');
+  // research.css loads on every screen: its classes must not restyle another screen's (the relic socket's place row, parts.tsx)
+  const pickH = await page.evaluate(() => {
+    const b = document.createElement('button'); b.className = 'rs-pick'; b.setAttribute('data-testid', 'relic-pick');
+    const ic = document.createElement('span'); ic.className = 'rs-pic'; ic.textContent = '🏺'; b.append(ic, 'Iron Gibbet');
+    document.body.append(b); const h = b.getBoundingClientRect().height; b.remove(); return h;
+  });
+  check(pickH < 48, `a relic-pick row stays one line tall (${Math.round(pickH)} px)`);
 
   // 0. a Base tile's ▲N badge opens Research on that building (research-screen.md "Ties to the Base grid")
   const up = page.locator('[data-testid="tile-up"]').first();
@@ -144,6 +151,8 @@ for (const width of [1280, 1024, 420]) {
   await page.waitForSelector('[data-testid="rs-tree"][data-building="Farm"]');
   check(true, 'a map card pressed twice (on a phone: its sheet\'s Open) opens its building\'s tree');
   check((await page.locator('[data-row="gold"] .rs-node').count()) > 0, 'the Farm\'s tree has its gold row');
+  { const g = await page.locator('[data-row="gold"]').innerText(); const key = await page.locator('[data-testid="rs-tree"] .rs-key').innerText();
+    check(!/[1-9]/.test(key) || /→ [1-9]/.test(g), 'a Farm that can make goods shows a gold level\'s gain (at its target too), not "0 → 0"'); }
   await noTier('the Farm');
 
   // 7. the Prestige gauge opens the upkeep drawer with its switches
@@ -156,6 +165,7 @@ for (const width of [1280, 1024, 420]) {
   // 8. another building from the rail; the Mess Hall's step pictures
   await openBuilding('Mess Hall');
   check((await page.locator('[data-testid="rs-tree"] .rs-node.lg img').count()) >= 3, 'the Mess Hall\'s steps show their pictures');
+  check((await page.locator('[data-row="gold"] .rs-node[data-node="goldlv"]').count()) === 1, 'the Mess Hall\'s gold row has its one gold level (D-0491)');
   check(/: full$/.test(await page.locator('[data-testid="rs-kend"]').innerText()), 'the key-number gauge\'s end is labelled with the step ("<step>: full")');
   await noClip('the Mess Hall');
   await noSideScroll('the Mess Hall');

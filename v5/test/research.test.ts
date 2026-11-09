@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 import {
   LANE_BUILDINGS, buildingTree, choices, everyNode, newGame, needsBar, prestigeBar, previewBuy, readyList, researchMap, step, treeNodes, upkeep, type RNode,
 } from '../src/engine';
-import { gaugeScale, keyInfo, keyValue } from '../src/engine/week/research';
+import { atTarget, gaugeScale, keyInfo, keyValue, sourceOf } from '../src/engine/week/research';
 import { BUILDINGS, JOBS } from '../src/engine/data';
 import { canWork } from '../src/engine/base/rules';
 import { BUILDING_NAMES_DATA } from '../src/engine/data/names';
@@ -59,6 +59,13 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
   it('keeps every node\'s words to the wording rules, in the engine\'s lines and in the text UI of all 39 trees', () => {
     const s = rich(), lines = everyNode(s).flatMap(n => [n.name, n.line, n.gate ?? '', ...n.why]);
     for (const l of lines) for (const re of BANNED) expect(l).not.toMatch(re);
+    // a base short of building materials with a named step owned: two-material costs ("planks or stone") come up short too
+    const poor = rich();
+    run(poor, { t: 'buy', building: 'Mess Hall', node: 't2' });
+    for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) poor.stock[g] = 0.5;
+    const whys = everyNode(poor).flatMap(n => [n.line, n.gate ?? '', ...n.why]);
+    expect(whys.some(l => /^Need planks or stone worth [\d.]+ more$/.test(l))).toBe(true);
+    for (const l of whys) for (const re of BANNED) expect(l).not.toMatch(re);
     for (const l of everyNode(s)) expect(l.line, l.name).not.toMatch(/uses (\w[\w ]*): .*\1 /); // never "Meat uses meat"
     for (const b of LANE_BUILDINGS) {
       const text = renderScreen(s, textChoices(s), [b]).split('\n').filter(l => /^(\[|    \[)/.test(l)).join('\n');
@@ -75,6 +82,11 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
     expect(find(farm, 'slot0').line).toMatch(/^\+1 place \(\d+ → \d+\)$/);
     expect(find(farm, 'yield:flax').line).toBe('also grows flax');
     expect(find(farm, 'gold:vegetables').line).toMatch(/^vegetables \+20% a level/);
+    expect(find(mess, 'goldlv')).toMatchObject({ name: 'Hearty Portions', line: 'Food +5% a level', branch: 'gold', cmd: { t: 'goldLevel', building: 'Mess Hall' } });
+    expect(find(buildingTree(s, 'Library'), 'goldlv')).toMatchObject({ name: 'Gilded Shelves', line: 'Prestige +5% a level · up to Lv 5 at Library', max: 5 });
+    expect(treeNodes(farm).some(n => n.key === 'goldlv')).toBe(false); // production: one gold card per good instead
+    expect(treeNodes(buildingTree(s, 'Dormitory')).some(n => n.branch === 'gold')).toBe(false);
+    for (const b of LANE_BUILDINGS) expect(treeNodes(buildingTree(s, b)).some(n => n.key === 'eff'), b).toBe(false); // D-0491
     expect(find(buildingTree(s, 'Library'), 't2').line).toBe('+13 ◆ · +15% Prestige · opens Oil Lamps');
     expect(find(buildingTree(s, 'Infirmary'), 'slot1').line).toBe('+1 Patient place (1 → 2)'); // two Jobs: the Job's name stays
   });
@@ -90,7 +102,7 @@ describe('choice ids both ways (D-0320 parity: every listed buy is on the screen
       expect(c, `${n.building} ${n.name}`).toBeDefined();
       expect(c!.cmd, `${n.building} ${n.name}`).toEqual(n.cmd);
     }
-    const buys = cs.filter(c => ['research', 'build', 'buy', 'boost'].includes(c.cmd.t));
+    const buys = cs.filter(c => ['research', 'build', 'buy', 'boost', 'goldLevel'].includes(c.cmd.t));
     for (const c of buys) expect(ready.some(n => n.choice === c.id), c.id).toBe(true);
     for (const n of nodes.filter(x => x.state !== 'ready')) expect(n.choice).toBeNull();
   });
@@ -141,6 +153,36 @@ describe('the buy preview (research-screen.md "Honesty": the engine\'s own numbe
     expect(short.why.join(' ')).toMatch(/Need \d+ more gold/);
     const q = previewBuy(poor, short);
     expect(q.ok && q.topped).toBe(true);
+  });
+});
+
+describe('no source, and a goods building at its make-until target', () => {
+  it('a good counts as made only when this week as planned makes some: a maker that stands idle leaves the amber note', () => {
+    const s = rich();
+    for (const j of s.base.buildings.Farm!.jobs) j.workers = [];
+    s.stock.vegetables = 0;
+    expect(sourceOf(s, 'vegetables').made).toBe(false);
+    const farmer = s.roster.mercs.find(m => canWork(m, JOBS.Farm![0]!))!;
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== farmer.id);
+    run(s, { t: 'assign', unit: farmer.id, building: 'Farm', job: 0 });
+    expect(sourceOf({ ...s }, 'vegetables').made).toBe(true); // a new state object: the projection is cached per state
+  });
+  it('at its target a goods building still shows what it can make, flagged at target; its gold level previews a real gain', () => {
+    const s = rich();
+    const farmer = s.roster.mercs.find(m => canWork(m, JOBS.Farm![0]!))!;
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== farmer.id);
+    run(s, { t: 'assign', unit: farmer.id, building: 'Farm', job: 0 });
+    const free = keyValue(s, 'Farm', 'vegetables');
+    expect(free).toBeGreaterThan(0);
+    expect(atTarget(s, 'Farm', 'vegetables')).toBe(false);
+    s.base.buildings.Farm!.targets = { vegetables: s.stock.vegetables ?? 0 };
+    const t = { ...s };
+    expect(atTarget(t, 'Farm', 'vegetables')).toBe(true);
+    expect(keyValue(t, 'Farm', 'vegetables')).toBeCloseTo(free, 6);
+    const g = treeNodes(buildingTree(t, 'Farm')).find(n => n.key === 'gold:vegetables')!;
+    expect(g.line).not.toMatch(/: 0 → 0 /);
+    const p = previewBuy(t, g);
+    expect(p.key.after).toBeGreaterThan(p.key.before);
   });
 });
 

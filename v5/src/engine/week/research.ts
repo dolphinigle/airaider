@@ -9,12 +9,12 @@
 
 import { P } from '../params';
 import { BUILDINGS, GOODS, JOBS, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph } from '../data';
-import { BUILDING_NAMES_DATA, EFF_NAME, RELIC_NAME, type BuildingNames } from '../data/names';
+import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/names';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, materialWp, prestigeFree, shortOf } from '../base/rules';
-import { boostId, boostView, buildId, buyId, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { HOUSING, NEED_OF, RELIC_NODE, baseSlots, boostGoods, buildCost, goodValue, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, type Cost, type NodeDef } from '../base/tree';
-import { isConsumed, unlockedGoods } from '../base/week';
+import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
+import { HOUSING, NEED_OF, RELIC_NODE, baseSlots, boostFactor, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from '../base/tree';
+import { isConsumed } from '../base/week';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
 import { starOdds } from '../quest/board';
 import { payFactor } from '../contracts/index';
@@ -105,18 +105,39 @@ function serviceValue(s: GameState, name: string): number {
   }
 }
 
-/** A goods building's main good: the good it makes most this week (the engine's key number), else its first starting good. */
+/**
+ * A goods building's units of a good this week as planned, and whether its make-until target stops it (Claude's reading of "its
+ * output before the make-until stop: WP x effectiveness in its good's units"): a good its target binds (target set, stock plus
+ * this week's making at or over it) counts what the building's whole work this week (the projection's output, its effectiveness
+ * in it) makes of that good alone, at its boosts, capped by the recipe inputs in stock; any other good, the projection's units.
+ * So a building at its target still shows what its work and its buys can make. Read off the End-week projection (cached there).
+ */
+export function goodsWeek(s: GameState, name: string, good: string): { units: number; atTarget: boolean } {
+  const b = s.base.buildings[name], p = projectedState(s), made = p.base.made[name]?.[good] ?? 0;
+  const target = b?.targets?.[good];
+  if (!b || target == null || (s.stock[good] ?? 0) + made + 0.05 < target) return { units: made, atTarget: false };
+  const recipes = GOODS[good]?.sources.find(x => x.building === name)?.recipes ?? [];
+  const inputs = recipes.length ? Math.max(...recipes.map(r => (r.length ? Math.min(...r.map(x => s.stock[x] ?? 0)) : Infinity))) : Infinity;
+  const all = Math.min(inputs, ((p.base.output[name] ?? 0) / unitWork(good)) * boostFactor(b.boosts?.[good] ?? 0));
+  return { units: Math.max(made, all), atTarget: all > made + 0.05 };
+}
+/** A goods building's main good: the good it makes most this week (the engine's key number), else last week's, else its first starting good. */
 export const mainGood = (s: GameState, name: string): string | undefined => (s.base.buildings[name] ? buildingKey(s, name).goods[0]?.good : undefined) ?? BUILDINGS[name]?.base.goods[0];
-/** The building's key number this week as planned (the End-week projection), in its own unit. */
+/** The building's key number this week as planned (the End-week projection), in its own unit; a goods building's main good as
+ *  goodsWeek reads it, so a building at its target still shows its work. */
 export function keyValue(s: GameState, name: string, good?: string): number {
   const k = keyInfo(name), b = s.base.buildings[name];
   if (!b) return 0;
   if (k.kind === 'need') return needScore(s, NEED_OF[name]!).projected;
   if (k.kind === 'housing') return b.rooms.length;
   if (k.kind === 'service') return serviceValue(s, name);
-  const bk = buildingKey(s, name);
-  if (k.kind === 'goods') { const g = good ?? mainGood(s, name); return g ? bk.goods.find(x => x.good === g)?.units ?? 0 : bk.value; }
-  return bk.value;
+  if (k.kind === 'goods') { const g = good ?? mainGood(s, name); return g ? goodsWeek(s, name, g).units : buildingKey(s, name).value; }
+  return buildingKey(s, name).value;
+}
+/** A goods building stopped by its make-until target this week on its main good (or `good`). */
+export function atTarget(s: GameState, name: string, good?: string): boolean {
+  const g = good ?? mainGood(s, name);
+  return !!g && !!s.base.buildings[name] && keyInfo(name).kind === 'goods' && goodsWeek(s, name, g).atTarget;
 }
 
 /**
@@ -174,7 +195,7 @@ export interface REffect {
   opens: string[];         // node keys a step opens
 }
 export interface RNode {
-  key: string;             // stable in the building: 'research' | 'build' | a tree node id | 'item:<label>' | 'gold:<good>' | 'relic'
+  key: string;             // stable in the building: 'research' | 'build' | a tree node id | 'item:<label>' | 'gold:<good>' | 'goldlv' | 'relic'
   building: string;        // '' for the relic-slot research
   branch: Branch;
   row: number;             // 0 the Build row, 1-3 the named steps, 4 the gold row
@@ -200,14 +221,15 @@ export interface RNode {
   goals: Goal[];
 }
 
-/** Where a good comes from: the buildings that make it (built ones marked) and the Market's price a unit (sourceOf). */
+/** Where a good comes from: the buildings that make it (built ones marked), the Market's price a unit, and whether this week as
+ *  planned makes any (the End-week projection's units, so a maker that stands but makes 0 does not count). */
 export function sourceOf(s: GameState, good: string): { makers: { building: string; built: boolean }[]; market: number; made: boolean } {
-  const g = GOODS[good];
+  const g = GOODS[good], pm = projectedState(s).base.made;
   const makers = (g?.sources ?? []).map(x => ({ building: x.building, built: !!s.base.buildings[x.building] }));
-  const made = makers.some(m => { const b = s.base.buildings[m.building]; return !!b && unlockedGoods(s, b).includes(good); });
+  const made = makers.some(m => (pm[m.building]?.[good] ?? 0) > EPS);
   return { makers, market: Math.ceil(P.quest.marketMarkup * goodValue(good) * P.base.wpToGold), made };
 }
-/** The amber "no <good> yet" note and its sources for a node that consumes goods none of which is in stock or made. */
+/** The amber "no <good> yet" note and its sources for a node that consumes goods none of which is in stock or made this week. */
 function goodsNote(s: GameState, goods: string[]): { note: string | null; sources: string[] } {
   if (!goods.length || goods.some(g => (s.stock[g] ?? 0) > EPS || sourceOf(s, g).made)) return { note: null, sources: [] };
   const g = goods[0]!, src = sourceOf(s, g);
@@ -222,7 +244,7 @@ function shortWhy(s: GameState, c: Cost): string[] {
     const gap = n1(it.need - it.have);
     if (it.kind === 'prestige') out.push(`Need ${gap} more ◆ free`);
     else if (it.kind === 'gold') out.push(`Need ${gap} more gold`);
-    else if (it.kind === 'goods') out.push(c.materials.length === 1 ? `Need ${gap} more ${c.materials[0]}` : `Need ${gap} more work of ${list(c.materials)}`);
+    else if (it.kind === 'goods') out.push(c.materials.length === 1 ? `Need ${gap} more ${c.materials[0]}` : `Need ${list(c.materials)} worth ${gap} more`);
     else out.push(`Need more ${c.seed?.good ?? 'goods'}`);
   }
   if (!out.length && shortOf(s, c).length) out.push(`Short of ${shortOf(s, c).join(', ')}`);
@@ -240,20 +262,19 @@ export interface RTree {
   state: 'built' | 'researched' | 'open' | 'locked';
   tier: number;            // the tier it stands at (0: not built)
   stepName: string;        // its current step's name
-  key: KeyInfo & { value: number };
+  key: KeyInfo & { value: number; atTarget: boolean }; // atTarget: a goods building its make-until target stops this week
   rows: RRow[];            // Build, then each named step (a step's extras in its row)
-  gold: RNode[];           // the gold-only repeatable branch (production buildings: one per good)
+  gold: RNode[];           // the gold-only repeatable branch (production buildings: one per good; others but housing: one, D-0491)
   ready: number;           // nodes that can be bought now
   parent: string | null;   // its research parent
   children: string[];      // the buildings its research opens
   gate: string | null;     // not yet open to research: what opens it
 }
 
-/** A tree node's name: the data's name for its ledger label, the effectiveness node's, a step's, a place's. */
+/** A tree node's name: the data's name for its ledger label, a step's, a place's. */
 function nodeName(name: string, n: NodeDef): string {
   const nm = namesOf(name);
   if (n.kind === 'tier') return stepName(name, n.tier);
-  if (n.kind === 'eff') return EFF_NAME.name;
   if (n.kind === 'slot') return JOBS[name]!.length > 1 ? `${JOBS[name]![n.job!]!.name} place` : 'Extra place';
   if (n.kind === 'room') return name === 'Dormitory' ? 'New room' : 'New cell';
   return nm.items?.[n.id] ?? nm.items?.[n.label] ?? cap(n.label);
@@ -263,7 +284,6 @@ const nodeIcon = (name: string, n: NodeDef): string => {
   if (n.kind === 'slot') return JOBS[name]![n.job!]!.kind === 'patient' ? '🛏️' : '👤';
   if (n.kind === 'room') return name === 'Dormitory' ? RESOURCE_GLYPH.room : RESOURCE_GLYPH.cell;
   if (n.kind === 'relic') return '🏺';
-  if (n.kind === 'eff') return '🧹';
   if (n.kind === 'yield') return goodGlyph(n.good!);
   if (n.consumes?.length) return goodGlyph(n.consumes[0]!);
   if (n.item) return NEED_GLYPH[n.item] ?? '✨';
@@ -296,7 +316,6 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       if (opened) parts.push(opened);
       return { effect: e('eff', 'building', pct, '%', null, opens.map(o => o.id)), line: parts.join(' · ') };
     }
-    case 'eff': { const pct = Math.round(P.base.eff1Mod * 100); return { effect: e('eff', 'building', pct, '%'), line: `+${pct}% ${multWord(name)}` }; }
     case 'slot': {
       const now = placesNow(name, n, b), many = JOBS[name]!.length > 1, job = JOBS[name]![n.job!]!;
       return { effect: e('place', 'building', 1, 'places'), line: `+1 ${many ? `${job.name} ` : ''}place (${now} → ${now + 1})` };
@@ -407,7 +426,6 @@ function makeTree(s: GameState, name: string): RTree {
     v.max = n.max;
     v.cmd = { t: 'buy', building: name, node: n.id };
     if (n.kind === 'tier') { v.tier = n.tier; v.flavour = nm.steps[n.tier - 2]?.flavour ?? null; }
-    if (n.kind === 'eff') v.flavour = EFF_NAME.flavour;
     if (n.consumes?.length && b) { Object.assign(v, goodsNote(s, n.consumes)); v.idle = !!v.note; }
     if (!b) {
       v.cost = nodeCost(name, n, 0); v.chips = []; v.gate = 'after Build'; v.why = [`Build ${name} first`];
@@ -433,7 +451,9 @@ function makeTree(s: GameState, name: string): RTree {
   const bv = new Map(boostView(s).filter(x => x.building === name).map(x => [x.good, x]));
   const gold = boostGoods(name).map((good, k): RNode => {
     const v = bv.get(good), pct = Math.round(P.base.boost.pct * 100);
-    const line = v ? `${good} +${pct}% a level: ${n1(v.made)} → ${n1(v.nextMade)} a week` : `${good} +${pct}% a level`;
+    // in goodsWeek's units, so a good at its target still shows the level's gain
+    const now = b ? goodsWeek(s, name, good).units : 0, next = v ? now * boostFactor(v.copies + 1) / boostFactor(v.copies) : now;
+    const line = v ? `${good} +${pct}% a level: ${n1(now)} → ${n1(next)} a week` : `${good} +${pct}% a level`;
     const n = base(`gold:${good}`, 'gold', 4, nm.gold ? `${nm.gold}: ${good}` : cap(good), goodGlyph(good), { effect: { lever: 'eff', scope: `good:${good}`, amount: pct, unit: '%', cond: null, opens: [] }, line });
     n.repeat = true; n.max = null; n.goals = ['Goods']; n.cmd = { t: 'boost', building: name, good };
     if (!v) {
@@ -442,18 +462,41 @@ function makeTree(s: GameState, name: string): RTree {
       n.why = [cap(n.gate.startsWith('after ') ? `${n.gate.slice(6)} first` : n.gate)];
       return n;
     }
-    n.copies = v.copies; n.cost = v.cost; n.chips = costView(s, v.cost); n.idle = v.made <= EPS;
+    n.copies = v.copies; n.cost = v.cost; n.chips = costView(s, v.cost); n.idle = now <= EPS;
     if (!v.blocked) { n.state = 'ready'; n.choice = boostId(name, k); }
     else if (/^short of gold/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
     else { n.gate = v.blocked; n.why = [cap(v.blocked)]; }
     return n;
   });
 
+  // D-0491: every other building but housing has one gold node: +pct to its output a level, gold only; a Prestige building's levels
+  // are capped a named step (goldLevelCap)
+  if (hasGoldBranch(name)) {
+    const v = goldLevelView(s).find(x => x.building === name), pct = Math.round(P.base.goldBranch.pct * 100);
+    const capNow = b ? goldLevelCap(name, b.tier) : goldLevelCap(name, 1);
+    const line = `${multWord(name)} +${pct}% a level${capNow != null ? ` · up to Lv ${capNow} at ${stepName(name, Math.max(1, b?.tier ?? 1))}` : ''}`;
+    const n = base('goldlv', 'gold', 4, nm.gold ?? 'Gold levels', '🪙', { effect: { lever: 'eff', scope: 'building', amount: pct, unit: '%', cond: null, opens: [] }, line });
+    n.repeat = true; n.max = capNow; n.cmd = { t: 'goldLevel', building: name };
+    if (!v) { n.cost = goldLevelCost(0); n.gate = 'after Build'; n.why = [`Build ${name} first`]; }
+    else {
+      n.copies = v.levels; n.cost = v.cost; n.chips = costView(s, v.cost);
+      n.idle = (projectedState(s).base.output[name] ?? 0) <= EPS; // nobody works it this week: a level adds nothing yet
+      if (!v.blocked) { n.state = 'ready'; n.choice = goldLevelId(name); }
+      else if (v.blocked === 'capped') {
+        const next = (b?.tier ?? 1) + 1;
+        if (next > 4) { n.state = 'owned'; n.cost = null; n.chips = []; }
+        else { n.gate = `after ${stepName(name, next)}`; n.why = [`${stepName(name, next)} first`]; }
+      } else if (/^short of gold/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
+      else { n.gate = v.blocked; n.why = [cap(v.blocked)]; }
+    }
+    gold.push(n);
+  }
+
   const all = [...rows.flatMap(r => [...(r.step ? [r.step] : []), ...r.nodes]), ...gold];
   const tier = b?.tier ?? 0, k = keyInfo(name);
   return {
     building: name, lane: laneOf(name), icon: nm.icon, role: nm.role, state: st, tier, stepName: stepName(name, Math.max(1, tier)),
-    key: { ...k, ...(k.kind === 'goods' && mainGood(s, name) ? { icon: goodGlyph(mainGood(s, name)!) } : {}), value: keyValue(s, name) }, rows: rows.filter(r => r.step || r.nodes.length || r.tier === 1), gold,
+    key: { ...k, ...(k.kind === 'goods' && mainGood(s, name) ? { icon: goodGlyph(mainGood(s, name)!) } : {}), value: keyValue(s, name), atTarget: atTarget(s, name) }, rows: rows.filter(r => r.step || r.nodes.length || r.tier === 1), gold,
     ready: all.filter(n => n.state === 'ready').length, parent: parentRes[0] ?? null,
     children: RESEARCH.sections.flatMap(sec => sec.nodes.filter(x => x.parents.includes(name)).map(x => x.id)),
     gate: st === 'locked' ? `after ${lockedGate ?? 'its parent'}` : null,

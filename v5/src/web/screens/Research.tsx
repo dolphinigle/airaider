@@ -55,8 +55,8 @@ function NodeTile({ n, on, pick, size = 'md', goal = null }: { n: RNode; on: boo
     <button type="button" className={`rs-node ${size} st-${n.state}${on ? ' on' : ''}${n.idle ? ' idle' : ''}`} data-node={n.key} data-state={n.state} aria-pressed={on} {...goalAttr(goal, n.goals)}
       onClick={() => pick(n)} {...tip(nodeTip(n), { named: true })}>
       {size === 'lg' && n.tier != null && n.building
-        ? <span className="rs-pic"><BArt b={n.building} tier={n.tier} /></span>
-        : <span className="rs-ic" aria-hidden="true">{n.icon}</span>}
+        ? <span className="rsx-pic"><BArt b={n.building} tier={n.tier} /></span>
+        : <span className="rsx-ic" aria-hidden="true">{n.icon}</span>}
       <span className="rs-nbody">
         <span className="rs-nname">{n.name}</span>
         <span className="rs-line">{n.line}</span>
@@ -152,6 +152,7 @@ function TreeView({ s, t, pickKey, pick, preview, cs, send, goal }: { s: GameSta
               <Gauge value={k.value} max={top} ghost={after ?? undefined} tone={k.kind === 'need' ? 'morale' : k.kind === 'prestige' ? 'prestige' : 'gold'} size="md"
                 label={after != null && Math.abs(after - k.value) > 0.05 ? <Delta from={k.value} to={after} /> : num(k.value)} tip={[`${k.label} this week ${num(k.value)}`, `${t.stepName}: full at ${num(full)}`]} />
               <span className="rs-kend" data-testid="rs-kend">{t.stepName}: full</span>
+              {k.atTarget && <span className="rs-attarget" data-testid="rs-attarget" {...tip(['At target', 'Its make-until target stops it this week', 'The number is what it can make'])}>at target</span>}
               <Pips n={t.tier} max={4} tip={[t.stepName]} />
             </div>
           )}
@@ -162,7 +163,7 @@ function TreeView({ s, t, pickKey, pick, preview, cs, send, goal }: { s: GameSta
         <section key={r.tier} className={`rs-row${r.step && r.step.state === 'owned' ? ' got' : ''}`} data-row={r.tier}>
           <div className="rs-rstep">
             {r.step ? <NodeTile n={r.step} size="lg" on={pickKey === pickId(r.step)} pick={pick} goal={goal} />
-              : <div className="rs-node lg st-base"><span className="rs-pic"><BArt b={t.building} tier={1} grey={!built} /></span><span className="rs-nbody"><span className="rs-nname">{t.building}</span></span></div>}
+              : <div className="rs-node lg st-base"><span className="rsx-pic"><BArt b={t.building} tier={1} grey={!built} /></span><span className="rs-nbody"><span className="rs-nname">{t.building}</span></span></div>}
           </div>
           <div className="rs-extras">{r.nodes.map(n => <NodeTile key={n.key} n={n} on={pickKey === pickId(n)} pick={pick} goal={goal} />)}</div>
         </section>
@@ -258,7 +259,7 @@ function ReadyCard({ s, cs, send, n, on, pick }: { s: GameState; cs: Choice[]; s
   return (
     <div className={`rs-rcard${on ? ' on' : ''}`} data-ready={n.choice ?? ''} role="group" aria-label={n.name}>
       <button type="button" className="rs-rcpick" onClick={() => pick(n)} {...tip(nodeTip(n), { named: true })}>
-        <span className="rs-ic" aria-hidden="true">{n.icon}</span>
+        <span className="rsx-ic" aria-hidden="true">{n.icon}</span>
         <span className="rs-nbody">
           <span className="rs-nname">{n.name}</span>
           <span className="rs-where">{n.building || 'Research'}</span>
@@ -342,7 +343,7 @@ export function Research({ s, cs, send }: ScreenProps) {
     }
   };
 
-  const sendBuy: Send = c => (c.cmd.t === 'research' || c.cmd.t === 'build' || c.cmd.t === 'buy' || c.cmd.t === 'boost' ? buy(c) : send(c));
+  const sendBuy: Send = c => (c.cmd.t === 'research' || c.cmd.t === 'build' || c.cmd.t === 'buy' || c.cmd.t === 'boost' || c.cmd.t === 'goldLevel' ? buy(c) : send(c));
   const side = <SidePanel s={s} cs={cs} send={sendBuy} n={picked} tree={picked?.building ? buildingTree(s, picked.building) : null} open={open} away={view.map || (!!picked && picked.building !== current)} />;
   const rows = upkeep(s);
 
@@ -431,7 +432,7 @@ export function Research({ s, cs, send }: ScreenProps) {
           <span>{reveal.text}</span>
         </button>
       )}
-      <Rest cs={cs} send={send} handled={['research', 'build', 'open', 'disable', 'enable', 'buy', 'boost']} />
+      <Rest cs={cs} send={send} handled={['research', 'build', 'open', 'disable', 'enable', 'buy', 'boost', 'goldLevel']} />
     </section>
   );
 }

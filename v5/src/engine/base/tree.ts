@@ -59,7 +59,7 @@ export function needItems(need: string): NeedItem[] {
 export interface NodeDef {
   id: string;
   label: string;
-  kind: 'eff' | 'tier' | 'slot' | 'room' | 'yield' | 'toggle' | 'special' | 'relic';
+  kind: 'tier' | 'slot' | 'room' | 'yield' | 'toggle' | 'special' | 'relic';
   tier: number;            // the building tier it opens at (D-0303)
   parent: string;          // 'b' (Build) or a tier node (D-0307: tier nodes chain t2 → t3 → t4)
   max: number | null;      // copies allowed (1 plain; null unlimited, D-0300)
@@ -91,8 +91,9 @@ function slotTiers(building: string, j: JobDef, max: number): number[] {
 /**
  * A building's mini tree (D-0303, D-0307), from its ledger card. Order: parents before children.
  * - housing: tier steps (no effectiveness), the repeatable room/cell, the room-/cell-relic node (D-0300, D-0318);
- * - others: the tier-1 effectiveness node, tier steps t2–t4 (each its tier's effectiveness upgrade, base.md Open details),
- *   one repeatable slot node per Job, then each card yield/toggle/special at its tier.
+ * - others: tier steps t2–t4 (each its tier's effectiveness upgrade, base.md Open details), one repeatable slot node per Job,
+ *   then each card yield/toggle/special at its tier. D-0491: no Effectiveness node (its choice-id place is retired, actions.ts
+ *   buyId); the gold-only repeatable branch lives outside the tree (boosts on production buildings, gold levels elsewhere).
  */
 const TREES = new Map<string, NodeDef[]>();
 /** The tree, built once per building (data only; callers treat it as read-only). */
@@ -116,7 +117,6 @@ function buildTree(name: string): NodeDef[] {
     out.push({ id: 'relic', label: relic?.name ?? 'Relic slots', kind: 'relic', tier: relic?.tier ?? 2, parent: tierParent(relic?.tier ?? 2), max: 1 });
     return out;
   }
-  out.push({ id: 'eff', label: 'Effectiveness', kind: 'eff', tier: 1, parent: 'b', max: 1 });
   for (let t = 2; t <= 4; t++) out.push({ id: `t${t}`, label: `Tier ${t}`, kind: 'tier', tier: t, parent: tierParent(t - 1), max: 1 });
   (JOBS[name] ?? []).forEach((j, k) => {
     const initial = baseSlots(name, k);
@@ -207,6 +207,19 @@ export function boostCost(good: string, copies: number): Cost {
   const tier = GOODS[good]?.tier ?? 1, bc = P.base.boost;
   return { prestige: 0, gold: Math.round(bc.baseGold[tier - 1]! * Math.pow(bc.growth, copies)), wp: 0, materials: [], seed: null, tier };
 }
+
+// ------------------------------------------------------------ the gold branch elsewhere (D-0491)
+
+/** D-0491: a building with gold levels: neither production (its per-good boosts are its gold branch) nor housing (no effectiveness). */
+export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && !isProduction(name) && !isHousing(name);
+/** D-0491: the next gold level's cost: gold only (never Prestige or goods), P.base.goldBranch's first price, each next ×growth. */
+export function goldLevelCost(levels: number): Cost {
+  const g = P.base.goldBranch;
+  return { prestige: 0, gold: Math.round(g.baseGold * Math.pow(g.growth, Math.max(0, levels))), wp: 0, materials: [], seed: null, tier: 1 };
+}
+/** The cap on a building's gold levels at its tier: a Prestige building P.base.goldBranch.prestigeCap a named step it stands at
+ *  (Build the first; the brief's settled lean, so endless gold never buys endless Prestige, D-0453); null: no cap. */
+export const goldLevelCap = (name: string, tier: number): number | null => (isPrestigeBuilding(name) ? P.base.goldBranch.prestigeCap * Math.max(1, tier) : null);
 
 // ------------------------------------------------------------ research (prestige.md "The research tree")
 

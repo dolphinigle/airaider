@@ -13,14 +13,12 @@ export interface BuildingNames {
   steps: [StepName, StepName, StepName]; // tier 2, 3, 4
   card?: string;                      // the research card's line (else made from what it serves or makes)
   noun?: string;                      // what its extras are called ("dishes"), for "opens 4 dishes"
-  gold?: string;                      // the gold-only repeatable branch on a production building (one card per good)
+  gold?: string;                      // the gold-only repeatable branch (D-0491): a production building's (one card per good), else its one node
   verb?: string;                      // a yield's verb: "also grows flax"
   items?: Record<string, string>;     // a ledger upgrade's label (or a need item's label) → its player name
   specials?: Record<string, string>;  // a ledger special's label → its effect line (specials only)
 }
 
-/** The tier-1 effectiveness node the engine still holds (D-0491 removes it; the removal is the engine stage's). */
-export const EFF_NAME: StepName = { name: 'Good Order', flavour: 'Swept floors, oiled hinges, a tidy ledger.' };
 /** The relic-slot research (every building's relic slot). */
 export const RELIC_NAME: StepName = { name: 'Relic Shelves', flavour: 'A niche in every wall, waiting for a treasure.' };
 
@@ -34,7 +32,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     card: 'Rooms for your mercs', items: { 'Room relics (each room gets a relic slot)': 'Keepsake Shelves' },
   },
   'Mess Hall': {
-    icon: '🍲', role: 'Mercs eat here. What they eat is their Food Morale.', build: 'Lay the tables.', noun: 'dishes',
+    icon: '🍲', gold: 'Hearty Portions', role: 'Mercs eat here. What they eat is their Food Morale.', build: 'Lay the tables.', noun: 'dishes',
     steps: [s('Long Tables', 'Room for the whole company at once.'), s('Stone Hall', 'Flagstones and a real hearth.'), s('Feast Hall', 'Banners on the beams, songs every night.')],
     items: {
       'Raw vegetables': 'Raw Vegetables', Meat: 'Roast Meat', Fish: 'Fish Fry', Fruit: 'Fruit Bowls', Woodenware: 'Wooden Bowls', Meal: 'Cooked Meals',
@@ -42,7 +40,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     },
   },
   Tavern: {
-    icon: '🍺', role: 'Mercs drink here. What they drink is their Drink Morale.', build: 'Roll in a barrel.', noun: 'drinks',
+    icon: '🍺', gold: 'Deeper Kegs', role: 'Mercs drink here. What they drink is their Drink Morale.', build: 'Roll in a barrel.', noun: 'drinks',
     steps: [s('Taproom', 'A long bar and a lot of stools.'), s('Alehouse', 'Casks in the cellar, a fire in the grate.'), s('Grand Inn Bar', 'Polished brass and a bard on Fridays.')],
     items: {
       Water: 'Well Water', Milk: 'Fresh Milk', Juice: 'Pressed Juice', Woodenware: 'Wooden Cups', Beer: 'House Ale', Wine: 'Red Wine', Tea: 'Hot Tea',
@@ -50,7 +48,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     },
   },
   Bathhouse: {
-    icon: '🛁', role: 'Mercs wash here. Their baths and kit are their Hygiene Morale.', build: 'Heat the first tub.', noun: 'comforts',
+    icon: '🛁', gold: 'Hotter Water', role: 'Mercs wash here. Their baths and kit are their Hygiene Morale.', build: 'Heat the first tub.', noun: 'comforts',
     steps: [s('Sauna', 'Hot stones and a cold plunge.'), s('Tiled Baths', 'Warm tiles, clean water.'), s('Marble Thermae', "A bath fit for a lord's guard.")],
     items: {
       'Hot bath': 'Hot Bath', Soap: 'Soap Bars', 'Basic clothes': 'Clean Robes', 'Very hot bath': 'Coal Stove', 'Barber (iron or steel tools)': "Barber's Chair",
@@ -58,7 +56,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     },
   },
   Laundry: {
-    icon: '🧥', role: 'Mercs get their kit mended here. What they wear is their Clothing Morale.', build: 'String a washing line.', noun: 'garments',
+    icon: '🧥', gold: 'Stronger Lye', role: 'Mercs get their kit mended here. What they wear is their Clothing Morale.', build: 'String a washing line.', noun: 'garments',
     steps: [s('Wash House', 'Tubs, paddles and a drying yard.'), s('Tailor Room', 'Needles, thread and a patient hand.'), s('Outfitters', 'Every merc dressed like a captain.')],
     items: {
       Linen: 'Linen Shirts', 'Basic clothes': 'Work Clothes', Boots: 'Sturdy Boots', Washing: 'Wash Day', 'Belts and clasps': 'Belts and Clasps',
@@ -66,7 +64,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     },
   },
   Infirmary: {
-    icon: '💊', role: 'Mercs are patched up here. Their care is their Medicine Morale.', build: 'A cot and a bucket.', noun: 'remedies',
+    icon: '💊', gold: 'Clean Linens', role: 'Mercs are patched up here. Their care is their Medicine Morale.', build: 'A cot and a bucket.', noun: 'remedies',
     steps: [s('Sick Ward', 'Clean beds in a row.'), s('Surgery', 'A table, a saw, steady hands.'), s('Hospice', 'Quiet halls where wounds close.')],
     items: {
       Herbs: 'Herb Poultice', Bandages: 'Clean Bandages', Salve: 'Healing Salve', Splints: 'Splints', Potions: 'Potions', Surgery: 'Field Surgery',
@@ -74,7 +72,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     },
   },
   'Common Room': {
-    icon: '🎻', role: 'Mercs unwind here. The fun on offer is their Entertainment Morale.', build: 'Benches, a fire, a fiddle.', noun: 'pastimes',
+    icon: '🎻', gold: 'Livelier Nights', role: 'Mercs unwind here. The fun on offer is their Entertainment Morale.', build: 'Benches, a fire, a fiddle.', noun: 'pastimes',
     steps: [s('Gaming Hall', 'Dice, cards and loud arguments.'), s('Fight Club', 'A ring of rope and a lot of shouting.'), s('Playhouse', 'A stage, a curtain, a full house.')],
     items: { 'Common Room': 'Fireside Songs', Den: 'The Den', Games: 'Dice and Cards', 'Brawling Cage': 'Brawling Cage', Theatre: 'Theatre Nights', Magicians: 'Magic Shows' },
     specials: { Den: 'a back room for the rowdy ones' },
@@ -86,7 +84,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     card: 'Cells for thralls', items: { 'Cell relics (each cell gets a relic slot)': 'Cell Charms' },
   },
   "Captives' Yard": {
-    icon: '🥣', role: 'Thralls are kept fed and fit here. Their keep is their Terror.', build: 'A fence and a trough.', noun: 'rations',
+    icon: '🥣', gold: 'Tighter Watch', role: 'Thralls are kept fed and fit here. Their keep is their Terror.', build: 'A fence and a trough.', noun: 'rations',
     steps: [s('Work Pen', 'A yard with a gate and a roof.'), s('Labour Camp', 'Huts, a kitchen, a bell.'), s('Thrall Village', 'They almost forget the walls.')],
     items: {
       Water: 'Water Trough', Gruel: 'Gruel Pot', 'Basic clothes': 'Rough Smocks', Herbs: 'Herb Pouches', Linen: 'Linen Blankets', Soap: 'Lye Soap', Bandages: 'Bandages',
@@ -95,7 +93,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     },
   },
   'Torture Chamber': {
-    icon: '🔗', role: 'Thrall masters keep the thralls in line here. Their dread is Terror.', build: 'A cold room under the keep.', noun: 'tools',
+    icon: '🔗', gold: 'Sharper Irons', role: 'Thrall masters keep the thralls in line here. Their dread is Terror.', build: 'A cold room under the keep.', noun: 'tools',
     steps: [s('Dungeon', 'Chains on the walls.'), s('Inquisitory', 'Questions, and the means to ask them.'), s('Black Keep', 'Nobody speaks of it above ground.')],
     items: {
       Rope: 'Rope Binds', Meat: 'Raw Meat', Leather: 'Leather Straps', 'Iron tools': 'Iron Irons', 'Practice weapons': 'Practice Blades', Cages: 'Hanging Cages',
@@ -103,7 +101,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     },
   },
   'Training Pit': {
-    icon: '🥊', role: 'Captives learn skills here before they are sold or kept.', build: 'Dig a sandy pit.',
+    icon: '🥊', gold: 'Longer Lessons', role: 'Captives learn skills here before they are sold or kept.', build: 'Dig a sandy pit.',
     steps: [s('Sparring Pit', 'Ropes round the edge, sand in the pit.'), s('Cage Arena', 'Bars all round and a crowd above.'), s('Beast Pit', 'Something with teeth waits behind the gate.')],
     items: { Ropes: 'Ring Ropes', 'Cage Fights': 'Cage Fights', 'Beast Bouts': 'Beast Bouts' },
   },
@@ -181,70 +179,70 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   },
   // ---------------------------------------------------------------- Prestige
   Library: {
-    icon: '📚', role: "Scribes keep the company's records. Your first Prestige, and it opens research.", build: 'Shelves, a desk, a lamp.',
+    icon: '📚', gold: 'Gilded Shelves', role: "Scribes keep the company's records. Your first Prestige, and it opens research.", build: 'Shelves, a desk, a lamp.',
     steps: [s('Reading Room', 'Chairs, a fire, quiet.'), s('Scriptorium', 'Desks in rows; the scratch of pens.'), s('Grand Archive', 'Every deed of the company, shelved.')],
     card: 'Opens research and Prestige', items: { Lamplight: 'Oil Lamps', Copying: 'Copy Desks', Annals: 'The Annals' },
   },
   Garden: {
-    icon: '🌷', role: 'Gardeners tend a garden visitors admire.', build: 'A bed of flowers.',
+    icon: '🌷', gold: 'Trimmed Hedges', role: 'Gardeners tend a garden visitors admire.', build: 'A bed of flowers.',
     steps: [s('Rose Walk', 'Gravel paths between the beds.'), s('Water Garden', 'Fountains and a lily pond.'), s('Hanging Gardens', 'Terraces spilling green.')],
     items: { 'Running Water': 'Running Water', Fertilizing: 'Compost Heaps', 'Rich Soil': 'Rich Soil' },
   },
   'Guild Hall': {
-    icon: '🏛️', role: 'Stewards host the guild masters here.', build: 'A hall with a long table.',
+    icon: '🏛️', gold: 'Polished Brass', role: 'Stewards host the guild masters here.', build: 'A hall with a long table.',
     steps: [s('Meeting Hall', 'Benches and a speaking stone.'), s('Guildhouse', 'Banners of every trade.'), s('Grand Exchange', 'Deals struck under a painted ceiling.')],
     items: { Carpets: 'Fine Carpets', 'Guest Ale': 'Guest Ale', Sweetmeats: 'Sweetmeats' },
   },
   Museum: {
-    icon: '🏺', role: 'Curators show off your relics to visitors.', build: 'A glass case and a plinth.',
+    icon: '🏺', gold: 'Better Lighting', role: 'Curators show off your relics to visitors.', build: 'A glass case and a plinth.',
     steps: [s('Gallery', 'Paintings in gilt frames.'), s('Exhibition Hall', 'Crowds file past the cases.'), s('Grand Museum', 'Treasures of a hundred campaigns.')],
     items: { Draping: 'Velvet Drapes', Preserving: 'Preserving', Vitrines: 'Glass Vitrines' },
   },
   Armory: {
-    icon: '🛡️', role: 'A Quartermaster keeps a hall of arms that impresses guests.', build: 'Racks on the wall.',
+    icon: '🛡️', gold: 'Oiled Racks', role: 'A Quartermaster keeps a hall of arms that impresses guests.', build: 'Racks on the wall.',
     steps: [s('Arms Room', 'Shields in rows.'), s('Weapon Hall', 'Every blade polished to a mirror.'), s('Hall of Trophies', "Captured banners and a dragon's skull.")],
     items: { Oiling: 'Oiled Blades', Scouring: 'Scouring', Refitting: 'Refitting' },
   },
   Salon: {
-    icon: '🍷', role: 'Courtiers entertain the nobility here.', build: 'Two chairs and a decanter.',
+    icon: '🍷', gold: 'Finer Wine', role: 'Courtiers entertain the nobility here.', build: 'Two chairs and a decanter.',
     steps: [s('Parlour', 'Cushions, candles, gossip.'), s('Drawing Room', 'Music from the next room.'), s('Grand Salon', 'Every noble wants an invitation.')],
     items: { 'Gaming Tables': 'Gaming Tables', 'Wine Service': 'Wine Service', Banquet: 'Banquets' },
   },
   Zoo: {
-    icon: '🦁', role: 'Keepers show strange beasts to paying crowds.', build: 'A cage and a curious beast.',
+    icon: '🦁', gold: 'Bigger Pens', role: 'Keepers show strange beasts to paying crowds.', build: 'A cage and a curious beast.',
     steps: [s('Menagerie', 'A row of cages and a ticket stall.'), s('Beast Garden', 'Moats instead of bars.'), s('Royal Zoo', 'Beasts from the edge of the map.')],
     items: { Grazing: 'Grazing', Feeding: 'Feeding Time', 'New Stock': 'New Stock' },
   },
   Colosseum: {
-    icon: '🏟️', role: 'Gladiators fight for the crowd here.', build: 'A sand ring and some benches.',
+    icon: '🏟️', gold: 'Grander Games', role: 'Gladiators fight for the crowd here.', build: 'A sand ring and some benches.',
     steps: [s('Arena', 'Tiered seats round the sand.'), s('Amphitheatre', 'Ten thousand voices at once.'), s('Grand Colosseum', 'The whole city comes to watch.')],
     items: { Cutmen: 'Cutmen', 'Armed Bouts': 'Armed Bouts', 'Beast Fights': 'Beast Fights' },
   },
   // ---------------------------------------------------------------- Quests
   'War Room': {
-    icon: '🗺️', role: 'Plan quests here. Its work brings harder, richer quests.', build: 'A table and a map.',
+    icon: '🗺️', gold: 'Better Maps', role: 'Plan quests here. Its work brings harder, richer quests.', build: 'A table and a map.',
     steps: [s('Map Room', 'Pins, string and tired scouts.'), s('Strategy Hall', 'A sand table of the whole region.'), s('High Command', 'Messengers come and go all day.')],
     card: 'Richer quests', items: { 'Reward targeting (pick gold, relic, captive or material)': 'Scout Reports' },
     specials: { 'Reward targeting (pick gold, relic, captive or material)': 'choose what quests pay' },
   },
   Market: {
-    icon: '🛒', role: 'A Trader buys and sells goods and Unknowns here.', build: 'A stall and an awning.',
+    icon: '🛒', gold: 'Louder Criers', role: 'A Trader buys and sells goods and Unknowns here.', build: 'A stall and an awning.',
     steps: [s('Bazaar', 'Stalls in a row.'), s('Trading Post', 'Wagons from three kingdoms.'), s('Merchant Quarter', 'Gold changes hands by the hour.')],
     card: 'Buy goods and Unknowns', items: { Awnings: 'Awnings', Scales: 'Honest Scales', 'Display Cases': 'Display Cases' },
   },
   Inn: {
-    icon: '🏨', role: 'A Recruiter finds new mercs here.', build: 'A room with a bed for strangers.',
+    icon: '🏨', gold: 'Warmer Welcome', role: 'A Recruiter finds new mercs here.', build: 'A room with a bed for strangers.',
     steps: [s('Roadside Inn', 'A sign, a stable, a warm meal.'), s('Coaching Inn', 'Coaches stop here every day.'), s('Grand Hostel', 'Every sword for hire passes through.')],
     card: 'Finds recruits', items: { Hearth: 'Big Hearth', 'Guest Ale': 'Guest Ale', 'Fine Rooms': 'Fine Rooms' },
   },
   'Training Ground': {
-    icon: '🎯', role: 'Trainers teach mercs the skills they hold.', build: 'Posts, dummies and a yard.',
+    icon: '🎯', gold: 'Harder Drills', role: 'Trainers teach mercs the skills they hold.', build: 'Posts, dummies and a yard.',
     steps: [s('Drill Yard', 'Lines painted in the dust.'), s('Fencing School', 'Masters with long memories.'), s('War Academy', 'Veterans teach the next war.')],
     card: 'Teaches skills', items: { 'Student place 2': 'Second Bench', Manuals: 'Manuals', 'Armed Drills': 'Armed Drills', 'Steel Drills': 'Steel Drills' },
     specials: { 'Student place 2': '+1 student place' },
   },
   'Contracts Office': {
-    icon: '📜', role: 'Brokers take work for the company: supply runs, loans, relic buyers.', build: 'A desk and a notice board.',
+    icon: '📜', gold: 'Thicker Ledgers', role: 'Brokers take work for the company: supply runs, loans, relic buyers.', build: 'A desk and a notice board.',
     steps: [s('Notice Board', 'Pinned offers flap in the wind.'), s('Brokerage', 'Clerks, ledgers and a strongbox.'), s('Trade Bureau', 'Every contract in the land comes here first.')],
     card: 'Takes contracts', items: { 'Fourth offer': 'Fourth Offer', 'Fifth offer': 'Fifth Offer' },
     specials: { 'Fourth offer': '+1 offer a week', 'Fifth offer': '+1 offer a week' },

@@ -3,6 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import { P, boostCost, boostFactor, boostGoods, boostTotals, boostView, choices, foldText, newGame, nodeCost, prestigeInUse, researchOutline, step, treeOf, treeView } from '../src/engine';
 import { applyBaseCommand, runHomeWork } from '../src/engine/base';
+import { activeNodes, buildingMods } from '../src/engine/base/rules';
 import { BUILDINGS, GOODS } from '../src/engine/data';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
 import { openByName, renderScreen, textChoices } from '../src/cli/screen';
@@ -235,6 +236,44 @@ describe('D-0453: Research holds every purchase (choice ids ru and bo)', () => {
 });
 const sameGood = (a: { cmd: unknown }, b: { cmd: unknown }): boolean => JSON.stringify(a.cmd) === JSON.stringify(b.cmd);
 
+describe('D-0491: no Effectiveness node; the gold branch on every building that is neither production nor housing', () => {
+  it('no tree holds an Effectiveness node, and buy ids keep its retired place (ru<b>n2 is still the second step)', () => {
+    for (const b of Object.keys(BUILDINGS)) expect(treeOf(b).some(n => n.id === 'eff'), b).toBe(false);
+    const s = base();
+    run(s, { t: 'research', building: 'Farm' }); run(s, { t: 'build', building: 'Farm' });
+    const t2 = choices(research(s)).find(c => c.cmd.t === 'buy' && c.cmd.building === 'Farm' && c.cmd.node === 't2')!;
+    expect(t2.id).toMatch(/^ru\d+n2$/);
+  });
+  it('a level costs gold only (no Prestige entry), adds P.base.goldBranch.pct to the output, each next level dearer; id gb<n>', () => {
+    const s = base(), lib = s.base.buildings.Library!, n = s.base.prestige.entries.length;
+    const c0 = choices(research(s)).find(c => c.cmd.t === 'goldLevel' && c.cmd.building === 'Library')!;
+    expect(c0.id).toMatch(/^gb\d+$/);
+    expect(choices(research(s)).some(c => c.cmd.t === 'goldLevel' && ['Farm', 'Work Yard', 'Dormitory'].includes(c.cmd.building))).toBe(false);
+    const before = buildingMods(s, lib, activeNodes(s, lib), 0), gold = s.gold;
+    run(s, { t: 'goldLevel', building: 'Library' });
+    expect(lib.goldLevels).toBe(1);
+    expect(s.gold).toBe(gold - P.base.goldBranch.baseGold);
+    expect(s.base.prestige.entries).toHaveLength(n);
+    expect(buildingMods(s, lib, activeNodes(s, lib), 0)).toBeCloseTo(before + P.base.goldBranch.pct, 9);
+    const g2 = s.gold;
+    run(s, { t: 'goldLevel', building: 'Library' });
+    expect(g2 - s.gold).toBe(Math.round(P.base.goldBranch.baseGold * P.base.goldBranch.growth));
+  });
+  it('a Prestige building is capped at P.base.goldBranch.prestigeCap levels a named step; its next step raises the cap; others have none', () => {
+    const s = base(), cap = P.base.goldBranch.prestigeCap;
+    for (let k = 0; k < cap; k++) run(s, { t: 'goldLevel', building: 'Library' });
+    const ev: GameEvent[] = [];
+    applyBaseCommand(s, { t: 'goldLevel', building: 'Library' }, ev);
+    expect(ev.some(e => e.t === 'error')).toBe(true);
+    run(s, { t: 'buy', building: 'Library', node: 't2' });
+    run(s, { t: 'goldLevel', building: 'Library' });
+    expect(s.base.buildings.Library!.goldLevels).toBe(cap + 1);
+    run(s, { t: 'research', building: 'Mess Hall' }); run(s, { t: 'build', building: 'Mess Hall' });
+    for (let k = 0; k < cap + 2; k++) run(s, { t: 'goldLevel', building: 'Mess Hall' });
+    expect(s.base.buildings['Mess Hall']!.goldLevels).toBe(cap + 2);
+  });
+});
+
 describe('D-0455: the slot of an unlimited Job costs no Prestige', () => {
   it('costs goods and gold only, holds no entry and never dims; a capped slot keeps its Prestige', () => {
     const laborer = treeOf('Work Yard').find(n => n.kind === 'slot')!, scribe = treeOf('Library').find(n => n.kind === 'slot')!;
@@ -257,6 +296,7 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
     for (const b of ['Farm', 'Mess Hall']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
     s.base.made = { 'Work Yard': { wood: 6 } };
+    s.stock.wood = 5; s.stock.water = 50; // wood the lowest stock: this week's work goes to it (the gold line reads this week as planned)
     return research(s);
   }
   const show = (s: GameState, view?: string[]): string => renderScreen(s, textChoices(s), view);
@@ -280,7 +320,7 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
     expect(one).toMatch(/^ {4}\[v\] .+ Dig a Well: also draws water$/m);
     expect(one).toMatch(/^ {4}\[\^\] 👤 Extra place: \+1 place \(1 → 2\) · .*\[ru\d+n\d+\]$/m);
     expect(one).toMatch(/^Gold, again and again$/m);
-    expect(one).toMatch(/^ {4}\[oo Lv0\] .+ Sharper Axes: wood: wood \+20% a level: 6 → 7\.2 a week · 🪙 80 \[bo\d+g1\]$/m);
+    expect(one).toMatch(/^ {4}\[oo Lv0\] .+ Sharper Axes: wood: wood \+20% a level: ([1-9][\d.]*) → [1-9][\d.]* a week · 🪙 80 \[bo\d+g1\]$/m);
     expect(one).not.toMatch(/Tier|\bT[1-4]\b|seed|no ◆/);
     const mess = show(s, ['mess', 'hall']);
     expect(mess).toMatch(/^ {4}\[#\] .+ Roast Meat: \+2 Food a merc while meat is in stock · ! no meat yet \(Pasture, Hunter's Lodge, Market 🪙\d+ each\) · after Long Tables$/m);

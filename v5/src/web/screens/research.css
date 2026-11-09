@@ -97,9 +97,9 @@ img.grey { filter: grayscale(1) opacity(.65); }
 .rs-node.lg .rs-nbody { padding: 0 var(--s2); }
 .rs-node.pill { width: 248px; border-radius: var(--r-pill); padding: var(--s1) var(--s3); border-style: double; border-width: 3px; border-color: var(--gold); }
 .rs-node.st-base { cursor: default; }
-.rs-pic { display: block; height: 96px; overflow: hidden; background: var(--sunk); }
-.rs-pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.rs-ic { font-size: var(--i-lg); line-height: 1; font-family: "Game Emoji", var(--body); }
+.rsx-pic { display: block; height: 96px; overflow: hidden; background: var(--sunk); }
+.rsx-pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.rsx-ic { font-size: var(--i-lg); line-height: 1; font-family: "Game Emoji", var(--body); }
 .rs-nbody { display: grid; gap: 2px; min-width: 0; }
 .rs-nname { font: 700 var(--t-sm) var(--body); overflow-wrap: break-word; padding-right: calc(var(--s6) + var(--s3)); }
 .rs-node.lg .rs-nname { padding-right: 0; }
@@ -122,7 +122,7 @@ img.grey { filter: grayscale(1) opacity(.65); }
 .rs-node.st-ready { border: 2px solid var(--ok); box-shadow: 0 0 0 3px var(--ok-soft); }
 .rs-node.st-short { border-color: var(--edge); }
 .rs-node.st-locked { background: var(--sunk); border-style: dashed; }
-.rs-node.st-locked .rs-pic img { filter: grayscale(1) opacity(.7); }
+.rs-node.st-locked .rsx-pic img { filter: grayscale(1) opacity(.7); }
 .rs-node.st-off { background: repeating-linear-gradient(135deg, var(--card) 0 6px, var(--sunk) 6px 12px); }
 .rs-node.idle .rs-line { color: var(--muted); }
 
@@ -197,7 +197,7 @@ img.grey { filter: grayscale(1) opacity(.65); }
 @media (max-width: 700px) {
   .rs-row { grid-template-columns: minmax(0, 1fr); }
   .rs-node, .rs-extras > .rs-node, .rs-extras > .rs-node.pill { width: 100%; max-width: none; flex-basis: 100%; }
-  .rs-pic { height: 72px; }
+  .rsx-pic { height: 72px; }
   .rs-thead { grid-template-columns: 72px minmax(0, 1fr); }
   .rs-tart { width: 72px; height: 72px; }
   .rs-key { grid-template-columns: minmax(0, 1fr) auto; }
@@ -214,3 +214,5 @@ img.grey { filter: grayscale(1) opacity(.65); }
 .rs-node[data-goal-match="0"], .rs-card[data-goal-match="0"], .rs-rb[data-goal-match="0"] { opacity: .6; }
 .rs-gmark { margin-left: 4px; font-size: .85em; }
 .rs-kend { grid-column: 1 / -1; justify-self: end; margin-top: -2px; font-size: var(--t-xs); color: var(--muted); }
+/* a goods building its make-until target stops this week: the gauge shows what it can make, this pill says it is stopped */
+.rs-attarget { grid-column: 1 / -1; justify-self: start; margin-top: -2px; padding: 0 var(--s2); border-radius: 999px; font-size: var(--t-xs); font-weight: 600; color: var(--warn); background: var(--warn-soft); }

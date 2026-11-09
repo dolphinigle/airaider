@@ -58,7 +58,7 @@ await door('Job board', '.jcard'); await shot('jobs'); await back();
 for (const b of ['Work Yard', 'Mess Hall', 'War Room', 'Dormitory']) {
   const tile = page.locator(`.tile:has(b:text-is("${b}"))`).first();
   if (!(await tile.count())) continue;
-  await tile.click();
+  await tile.locator(`b:text-is("${b}")`).first().click(); // its name: worker faces on the picture open their own menus
   await page.waitForSelector('[data-testid="building-card"], .grid.rooms');
   await shot(`building-${b.toLowerCase().replace(/\W+/g, '-')}`);
   await back();

@@ -41,7 +41,7 @@ const keyText = (t: RTree): string => {
   if (t.state !== 'built') return '';
   if (t.key.kind === 'need') return `${t.key.icon} ${t.key.label} ${t.key.value >= 0 ? '+' : ''}${v} ${t.key.unit}`;
   if (t.key.kind === 'housing') return `${t.key.icon} ${v} ${t.key.label}`;
-  if (t.key.kind === 'goods') return `${t.key.icon} ${v} a week`;
+  if (t.key.kind === 'goods') return `${t.key.icon} ${v} a week${t.key.atTarget ? ' (at target)' : ''}`;
   if (t.key.kind === 'service') return `${t.key.icon} ${t.key.label} ${v}${t.key.unit.startsWith('%') ? t.key.unit : ` ${t.key.unit}`}`;
   return `${t.key.icon} ${v}`;
 };
@@ -161,4 +161,4 @@ export const RESEARCH_SCREEN: Render = (s, viewArg) => {
 };
 
 /** The choice ids the Research text view prints inline (the buys and the upkeep switches): its numbered list keeps only the rest. */
-export const RESEARCH_INLINE = new Set(['research', 'build', 'buy', 'boost', 'disable', 'enable']);
+export const RESEARCH_INLINE = new Set(['research', 'build', 'buy', 'boost', 'goldLevel', 'disable', 'enable']);
