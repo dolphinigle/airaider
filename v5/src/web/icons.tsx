@@ -11,17 +11,18 @@ import type { IconShape } from '../engine/index';
 import {
   BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, leanIcon, leanShape, leanTip, qualityGlyph, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons,
 } from '../engine/index';
+import { tip } from './kit/tip';
 import './icons.css';
 
 /** A star as words, for tooltips only: "4½★". */
 export const starNum = (n: number): string => `${Math.floor(n + 1e-9) || ''}${n - Math.floor(n + 1e-9) > 0.25 ? '½' : ''}★`;
 const tierOf = (n: number): number => (n >= 5 - 1e-9 ? 5 : n >= 4 - 1e-9 ? 4 : n >= 3 - 1e-9 ? 3 : n >= 2 - 1e-9 ? 2 : 1);
 
-/** Tooltip props: the lines (first bold), focusable, an image role and an aria-label with the same words. */
+/** Tooltip props for an icon: kit/tip.ts's `tip` (the #tip layer's `data-tip`, an aria-label with the same words), focusable, an image role. */
 export function tipProps(lines: (string | false | null | undefined)[], focus = true): Record<string, unknown> {
-  const t = lines.filter(Boolean) as string[];
-  return { 'data-tip': t.join('\n'), 'aria-label': t.join('. '), role: 'img', ...(focus ? { tabIndex: 0 } : {}) };
+  return { ...tip(lines), role: 'img', ...(focus ? { tabIndex: 0 } : {}) };
 }
+export { tip, TIP_ATTR } from './kit/tip';
 
 const STAR_D = 'M12 2l2.9 6.26 6.85.74-5.1 4.63 1.42 6.75L12 16.9l-6.07 3.48 1.42-6.75L2.25 9l6.85-.74z';
 const Star = ({ empty }: { empty?: boolean }) => <svg viewBox="0 0 24 24" className={empty ? 'e' : undefined} aria-hidden="true"><path d={STAR_D} /></svg>;

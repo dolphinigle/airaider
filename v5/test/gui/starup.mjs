@@ -42,7 +42,7 @@ const rows = box.locator('.starup');
 check((await rows.count()) >= 3, 'the Skill Star-up box lists each skill below 5★');
 const enabled = box.locator('button:not([disabled])');
 const disabled = box.locator('button[disabled]');
-check((await enabled.count()) >= 1 && /Raise .* to/.test((await enabled.first().getAttribute('title')) ?? ''), 'a cheap step can be bought ("Raise <skill> to <star>: cost")');
+check((await enabled.count()) >= 1 && /Raise .* to/.test((await enabled.first().getAttribute('data-tip')) ?? ''), 'a cheap step can be bought ("Raise <skill> to <star>: cost")');
 check((await disabled.count()) >= 1 && /short of/.test(await box.innerText()), 'a dear step waits and says what is short');
 await shot('merc-starup');
 const goldBefore = await page.locator('header.gamebar').innerText();

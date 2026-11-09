@@ -6,6 +6,7 @@ import { useState, type ReactNode } from 'react';
 import type { Choice, Merc } from '../engine/types';
 import { isBattleSkill, type SkillName } from '../engine/data';
 import { SkillStar, StarRow, type StarSize } from './icons';
+import { tip } from './kit/tip';
 import { BATTLE_CM, SKILL_ICON, SPLASH_CM, initials, mercImg, postureFactor, unitCm, type Pose } from './look';
 
 export type Send = (c: Choice) => void;
@@ -15,12 +16,13 @@ export function Stars({ n, size = 'sm', tip }: { n: number; size?: StarSize; tip
   return n ? <StarRow n={n} size={size} tip={tip} focus /> : null;
 }
 
-/** A square face: the head crop of its fixed-set sheet (D-0320, D-0327), initials while it has none or the file is missing; thralls in the warn tone. */
+/** A square face: the head crop of its fixed-set sheet (D-0320, D-0327), initials while it has none or the file is missing; thralls in the warn tone.
+ * Its tip (kit/tip.ts): the name, then "Away on the quest" when away; `title` replaces the first line. */
 export function Face({ m, name, away, big, title }: { m?: Merc; name?: string; away?: boolean; big?: boolean; title?: string }) {
   const n = m?.name ?? name ?? '?', src = mercImg(m, 'face'), [bad, setBad] = useState('');
   const cls = `face${m?.thrall ? ' cap' : ''}${away ? ' away' : ''}${big ? ' big' : ''}`;
-  const t = title ?? `${n}${away ? ' (away on the quest)' : ''}`;
-  return src && bad !== src ? <img className={cls} src={src} alt={n} title={t} onError={() => setBad(src)} /> : <span className={cls} title={t}>{initials(n)}</span>;
+  const t = tip([title ?? n, !title && away && 'Away on the quest']);
+  return src && bad !== src ? <img className={cls} src={src} alt={n} {...t} onError={() => setBad(src)} /> : <span className={cls} role="img" {...t}>{initials(n)}</span>;
 }
 
 /** D-0344: unlabelled Bio, then Persona. Older saves can have only Bio. */
@@ -48,7 +50,7 @@ export function Splash({ m, name, className, pose }: { m?: Merc; name: string; c
 /** The sheet's six poses in a row (Merc card, the reveal: D-0319, D-0327); nothing while the unit has no sheet. */
 const POSES: Pose[] = ['idle', 'walk', 'attack', 'hurt', 'celebrate', 'work'];
 export function Poses({ m }: { m?: Merc }) {
-  return mercImg(m, 'idle') ? <div className="poses">{POSES.map(p => <img key={p} className="cell" src={mercImg(m, p)!} alt={p} title={p} />)}</div> : null;
+  return mercImg(m, 'idle') ? <div className="poses">{POSES.map(p => <img key={p} className="cell" src={mercImg(m, p)!} alt={p} {...tip([p])} />)}</div> : null;
 }
 
 /** A skill as its icon, star row and level (the name and star in the tooltip, X2). */
@@ -77,14 +79,17 @@ export function Sprite({ m, pose, name }: { m?: Merc; pose: Pose; name?: string 
 
 export function HpBar({ hp, max, foe }: { hp: number; max: number; foe?: boolean }) {
   const w = max > 0 ? Math.max(0, Math.min(100, (100 * hp) / max)) : 0;
-  return <div className={`hpb${foe ? ' foe' : ''}`} title={`${Math.round(hp)} / ${max} HP`}><i style={{ width: `${w}%` }} /></div>;
+  return <div className={`hpb${foe ? ' foe' : ''}`} role="img" {...tip(['HP', `${Math.round(hp)} / ${max}`])}><i style={{ width: `${w}%` }} /></div>;
 }
 
-/** A button for one listed choice; disabled (with a reason) when the engine did not list it. */
+/** A button for one listed choice; disabled (with a reason) when the engine did not list it. Its tip (kit/tip.ts): `title`, else the
+ * choice's label when the button shows other words; disabled, the reason. A tip that would repeat the button's own text is left out. */
 export function ChoiceBtn({ c, send, kind, children, why, title }: { c: Choice | undefined; send: Send; kind?: string; children?: ReactNode; why?: string; title?: string }) {
+  const shown = children ?? c?.label ?? why;
+  const line = c ? (title ?? c.label) : why;
   return (
-    <button type="button" className={`btn${kind ? ' ' + kind : ''}`} disabled={!c} title={c ? (title ?? c.label) : why} onClick={() => c && send(c)}>
-      {children ?? c?.label ?? why}
+    <button type="button" className={`btn${kind ? ' ' + kind : ''}`} disabled={!c} {...tip([line !== shown && line], { named: true })} onClick={() => c && send(c)}>
+      {shown}
     </button>
   );
 }
@@ -99,7 +104,7 @@ export function ChoiceList({ cs, send, skip = [] }: { cs: Choice[]; send: Send; 
       {[...groups].map(([g, list]) => (
         <div key={g} className="cgroup">
           <span className="uh">{g}</span>
-          <div className="row">{list.map(c => <button key={c.id} type="button" className="btn small" onClick={() => send(c)} title={`[${c.id}]`}>{c.label}</button>)}</div>
+          <div className="row">{list.map(c => <button key={c.id} type="button" className="btn small" onClick={() => send(c)} {...tip([`[${c.id}]`], { named: true })}>{c.label}</button>)}</div>
         </div>
       ))}
     </div>
