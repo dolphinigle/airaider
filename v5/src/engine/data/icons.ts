@@ -46,6 +46,24 @@ export const STRENGTH_GLYPH: Record<'guaranteed' | 'probably' | 'maybe', string>
 export const BASE_GLYPH = '🏅';
 export const NO_LEANS_GLYPH = '🎲';
 
+/**
+ * The goods', needs' and resources' glyphs (ui-language.md sections 3 and 6), for the engine's read helpers that hand the GUI an icon
+ * with each number (week/views.ts). The goods' table is the GUI's look.ts one, moved here so both read one registry; an unlisted good
+ * shows the crate.
+ */
+export const GOOD_GLYPH: Record<string, string> = {
+  vegetables: '🥕', grain: '🌾', flax: '🌱', fruit: '🍎', flowers: '🌸', milk: '🥛', wool: '🐑', honey: '🍯', meat: '🍖', hides: '🟫', herbs: '🌿', fish: '🐟',
+  wood: '🪵', water: '💧', sand: '⏳', 'iron ore': '🪨', gems: '💎', coal: '⚫', stone: '🪨', planks: '🪵', rope: '🪢', parchment: '📜', salt: '🧂', clay: '🟤',
+  pottery: '🏺', linen: '🧻', leather: '🟫', iron: '⛓️', steel: '🔩', jewelry: '💍', oil: '🫒', soap: '🧼', spirits: '🥃', potion: '🧪', medicines: '💊',
+  meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', bandages: '🩹', ink: '🖋️', games: '🎲', boots: '🥾', cloak: '🧥',
+};
+export const goodGlyph = (good: string): string => GOOD_GLYPH[good] ?? '📦';
+/** The six needs and the two dreads (the GUI's Needs screen table). */
+export const NEED_GLYPH: Record<string, string> = { Food: '🍲', Drink: '🍺', Hygiene: '🛁', Clothing: '🧥', Medicine: '💊', Entertainment: '🎻', Keep: '🥣', Discipline: '⛓️' };
+/** The resources (ui-language.md "Resource hues"), a building's work, housing's rooms and cells, and the Prestige ladder's prizes. */
+export const RESOURCE_GLYPH = { gold: '🪙', prestige: '◆', morale: '🙂', terror: '⛓', xp: '✦', work: '⚒️', room: '🛏️', cell: '⛓️', materials: '🧱' } as const;
+export const RUNG_GLYPH: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', gold: '🪙' };
+
 /** The icon tile's group (its border colour and shape in the GUI): skill (blue circle), battle (red circle), trait (rose rounded square), found quality (teal square), Material Type (brass dashed square), base star (gold double ring). */
 export type IconShape = 'skill' | 'battle' | 'trait' | 'quality' | 'type' | 'base' | 'none';
 

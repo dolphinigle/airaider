@@ -34,8 +34,12 @@ export interface WeekPreview {
   fed: FedShares;          // D-0426, D-0449: each merc's projected share of its Food and of its Drink basket this week (1 fed; below P.food.fedShare short)
 }
 
-/** D-0350: resolve deterministic home work/upkeep on a copy; quest rewards and casualties remain unknown. */
-export function previewWeek(s: GameState): WeekPreview {
+/** The projected copy previewWeek reads (and week/views.ts, which adds setMorale on it): `away` the squad when the plan is full;
+ *  `ranEff` each building's efficiency as this week's work runs (after liftDims, before the recount resets it). */
+export interface HomeProjection { projected: GameState; away: string[]; fed: FedShares; wages: number; ranEff: Record<string, number> }
+/** D-0350: resolve deterministic home work/upkeep on a copy (homeComing, liftDims, home work, the Prestige recount, consumption,
+ *  wages); quest rewards and casualties remain unknown. The state passed in is never changed and no s.rng draw reaches it. */
+export function projectHome(s: GameState): HomeProjection {
   const projected = { ...clone({ ...s, history: [] }), history: s.history };
   const q = s.quest.board.find(q => q.id === s.quest.plan.quest);
   const away = q && s.quest.plan.squad.length === q.size ? s.quest.plan.squad : [];
@@ -43,11 +47,19 @@ export function previewWeek(s: GameState): WeekPreview {
   const ev: GameEvent[] = [];
   homeComing(projected, [], ev);
   liftDims(projected, away);
+  const ranEff: Record<string, number> = {};
+  for (const b of Object.values(projected.base.buildings)) ranEff[b.name] = b.eff;
   runHomeWork(projected, away, ev);
   recountPrestige(projected, ev);
   const fed = noFed();
   consumeNeeds(projected, ev, fed);
   const wages = payWages(projected, ev);
+  return { projected, away, fed, wages, ranEff };
+}
+
+/** D-0350: resolve deterministic home work/upkeep on a copy; quest rewards and casualties remain unknown. */
+export function previewWeek(s: GameState): WeekPreview {
+  const { projected, fed, wages } = projectHome(s);
   return {
     fed, wages, gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
     prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, details: projected.base.prestige.sourceDetails ?? {}, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
