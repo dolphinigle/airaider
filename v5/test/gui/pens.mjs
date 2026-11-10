@@ -81,12 +81,12 @@ await toBase();
 
 // the Captive buyer on the Contracts screen: sell the captive that fills it
 await click('[data-door="contracts"]');
-await page.waitForSelector('text=Captive buyer');
+await page.waitForSelector('[data-testid="offer"][data-kind="captive"]');
 await shot('contracts-buyers');
-const pick = page.locator('select[aria-label^="Sell a captive for offer"]').first();
+const pick = page.locator('[data-testid="offer"][data-kind="captive"] [data-testid="buyer-fill"]').first();
 check(await pick.count() > 0, 'a Captive buyer lists the captive that fills it');
 if (await pick.count()) {
-  await pick.selectOption({ index: 1 });
+  await pick.click();
   await page.waitForFunction(() => (JSON.parse(localStorage.getItem('airaider.v5.save')).contracts.taken.captive ?? 0) === 1);
   st = await state();
   check(st.contracts.taken.captive === 1 && st.roster.pens.length === pens0 - 3, 'a captive sold to a Captive buyer');
