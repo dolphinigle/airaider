@@ -67,6 +67,8 @@ export const HABITS = {
   prestigeJobCost: 0.25,  // ... win chance it gives up for each Prestige building's Job whose every possible worker is on the squad, while Prestige held is the wall (idlePrestigeJobs)
   prestigeWallFree: 0.05, // ... Prestige is the wall when the free part of held is under this share of it (plus 5)
   awayPrestigeCost: 0.1,  // ... and, scaled by the share of Prestige held that the squad's absence drops, for the Prestige the leaving costs (the ladder's goal)
+  awayDimCost: 0.5,       // B5 loop 2 (E-0156): ... and this much, scaled by the share of Prestige in use the absence leaves unheld, for a squad whose absence drops held under in use (the board's "Prestige held −N next week": every upkeep item dims, newest first; held-out seeds 101 and 105 sent the only Scribe in week 3, 29 to 3)
+  dimLine: 0.5,           // ... counted only when the absence darkens at least this share of what is in use (most of the base): a partial dim for a week is the price of the best squad (counting every dim cost 23 rungs over seeds 1-8 x 120, E-0156)
   fighterNeedBonus: 10,   // keep score added to a fighter recruit while fit fighters are short of a squad
   roomWageWeeks: 5,       // a room or housing tier step costing more gold than this many weeks of wages is no longer a top buy
   itemStock: 5,           // units of a need item's good in stock that make its toggle a top buy
@@ -91,6 +93,7 @@ export const HABITS = {
   ladderPush: 25,         // D-0367: a Prestige building's research or build ranks this much higher while the ladder's first rungs are unpaid (the visible opening goal pulls a player to the Prestige source)
   starvedNeed: 99,        // BT-002: research of the maker of a good the built Mess Hall's first item lacks (above every other research but the Mess Hall's 100)
   ladderPushRungs: 1,     // ... for the first this many rungs
+  idlePrestigePush: true, // B5 loop 2 (E-0158): ... and while gold piles past the reserve and pileWeeks of wages (the next rung waits on Prestige)
   avenueTier: 60,         // an avenue building's tier step ranks here at weight 1 (the weight scales it); its "special" upgrades one more
   avenueEff: 34,          // ... its effectiveness step
   avenueFocus: 1,         // a weight at or above this is an all-in avenue: its building is researched sooner and its Jobs staffed first
@@ -467,6 +470,18 @@ function soleJobs(s: GameState, m: Merc): number {
   return n;
 }
 
+/**
+ * B5 loop 2 (E-0156): the share of the Prestige in use that a squad's absence leaves unheld next week (0 when held stays at or
+ * over in use, or is under it already, or the share is under HABITS.dimLine): the upkeep items it dims (D-0292, newest first).
+ * The board shows the drop beside Go.
+ */
+function dimShare(s: GameState, drop: number): number {
+  const free = prestigeFree(s), inUse = s.base.prestige.held - free;
+  if (free < 0 || drop <= free || inUse <= 0) return 0;
+  const share = Math.min(1, (drop - free) / inUse);
+  return share >= HABITS.dimLine ? share : 0;
+}
+
 /** Every way to pick k of xs (xs is short: the top few fighters). */
 function combos<T>(xs: T[], k: number): T[][] {
   if (k === 0) return [[]];
@@ -498,7 +513,7 @@ function takesServers(s: GameState, squad: string[]): boolean {
  * The squad a player would send on this quest: among the top few fighters, the combination the estimate likes best (it reads
  * the quest's Weak/Resist and mods through each merc's abilities), less a little for each Job at home only a goer can work.
  */
-export function bestSquad(s: GameState, q: GameState['quest']['board'][number], risky: boolean): { squad: string[]; win: number; downs: number; checks: number; dies: number } | null {
+export function bestSquad(s: GameState, q: GameState['quest']['board'][number], risky: boolean): { squad: string[]; win: number; downs: number; checks: number; dies: number; dim: number } | null {
   const pool = fitFighters(s, risky).slice(0, HABITS.squadPool);
   // the best hand for each of the quest's checks may go too (a check-taker trades fight odds for check odds)
   const cap = risky ? P.roster.maxInjuries - 1 : HABITS.maxInjuriesToGo;
@@ -508,7 +523,7 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
     if (m && !pool.includes(m)) pool.push(m);
   }
   const fill = pickSquad(s, q.size, risky).filter(id => !pool.some(m => m.id === id));
-  type Pick = { squad: string[]; win: number; downs: number; checks: number; dies: number; v: number };
+  type Pick = { squad: string[]; win: number; downs: number; checks: number; dies: number; dim: number; v: number };
   const tries = pool.length >= q.size ? combos(pool, q.size) : [pool];
   // E-0043 r8a: the shown odds play the fight out (costly), so the analytic estimate ranks every combination first and the
   // shown odds judge the best few
@@ -516,11 +531,12 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
     // each check: +reward at its odds, −reward (or the whole quest, if it can fail it) otherwise, as a share of the budget
     const checks = checkPreview(s, q, squad).reduce((a, c) => a + c.chance * P.quest.checkReward - (1 - c.chance) * (c.failsQuest ? 1 : P.quest.checkReward * P.quest.checkStake), 0);
     const away = awayCost(s, squad), held = Math.max(1, s.base.prestige.held);
+    const dim = dimShare(s, away.prestige);
     // BT-002/BT-001 (E-0068): a squad that takes the only hand off a need building or a Prestige building costs the whole base that week
     // D-0426: a squad with every hand who could serve it leaves each merc a short week (a third in a row and one leaves)
-    const home = HABITS.awayNeedCost * away.needs.length + (takesServers(s, squad) || takesMakers(s, squad) ? HABITS.awayFoodCost : 0) + HABITS.awayPrestigeCost * Math.min(1, away.prestige / held) + HABITS.prestigeJobCost * idlePrestigeJobs(s, squad);
+    const home = HABITS.awayNeedCost * away.needs.length + (takesServers(s, squad) || takesMakers(s, squad) ? HABITS.awayFoodCost : 0) + HABITS.awayPrestigeCost * Math.min(1, away.prestige / held) + HABITS.prestigeJobCost * idlePrestigeJobs(s, squad) + HABITS.awayDimCost * dim;
     const v = e.win * (1 + checks) - HABITS.soleJobCost * squad.reduce((a, id) => a + soleJobs(s, s.roster.mercs.find(m => m.id === id)!), 0) - home;
-    return { squad, win: e.win, downs: e.downs, checks, dies: e.dies ?? 0, v };
+    return { squad, win: e.win, downs: e.downs, checks, dies: e.dies ?? 0, dim, v };
   };
   const quick: Pick[] = [];
   for (const c of tries) {
@@ -562,7 +578,7 @@ export function chooseQuest(s: GameState): { quest: string; squad: string[]; win
       if (!e) continue;
       if (!risky) seen[q.difficulty] = { win: e.win, downs: e.downs };
       if (e.win < (risky ? HABITS.riskyWin : HABITS.minWin) || (risky && e.downs >= 0.5)) continue;
-      const value = e.win * (q.budget * (1 + e.checks) + rationDropValue(s, q)) - e.downs * HABITS.injuryCost * easy - e.dies * HABITS.deathCost * easy;
+      const value = e.win * (q.budget * (1 + e.checks) + rationDropValue(s, q)) - e.downs * HABITS.injuryCost * easy - e.dies * HABITS.deathCost * easy - e.dim * HABITS.awayDimCost * q.budget;
       if (!best || value > best.value) best = { quest: q.id, squad: e.squad, win: e.win, value };
       break; // the safer squad, when it qualifies
     }
@@ -1560,7 +1576,13 @@ function wallMakers(s: GameState, goals: Candidate[]): Set<string> {
 }
 
 /** D-0367: while the ladder's first rungs are unpaid, what opens or builds a Prestige source ranks higher (E-0068: the bot values the visible goal). */
-const ladderPush = (s: GameState, building: string): number => (rungsPaid(s) < HABITS.ladderPushRungs && category(building) === 'Prestige' ? HABITS.ladderPush : 0);
+/**
+ * A Prestige building's research or build is pushed while the ladder's first rungs are unpaid and, B5 loop 2 (E-0158), while gold
+ * piles (past the reserve and HABITS.pileWeeks of wages): the next rung waits on Prestige, so a player with gold to spare adds a
+ * Prestige source (E-0155 by hand: 16 weeks at "Next ◆58", 1,888 gold idle, the Garden never researched).
+ */
+const ladderPush = (s: GameState, building: string): number =>
+  (category(building) === 'Prestige' && (rungsPaid(s) < HABITS.ladderPushRungs || (HABITS.idlePrestigePush && s.gold - goldReserve(s) > HABITS.pileWeeks * weeklyWages(s))) ? HABITS.ladderPush : 0);
 
 function rawCandidates(s: GameState): Candidate[] {
   const out: Candidate[] = [], wanted = wantedGoods(s);

@@ -489,4 +489,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0480](D-0480-opening-stock-wood-16-to-22-and-herbs-3-to-4-5-medicine-out-.md) | "Opening stock: wood 16 to 22 and herbs 3 to 4.5 (Medicine out stays rare, the opening wood wall)" | accepted | claude | 2026-11-09 |
 | [D-0481](D-0481-auto-player-the-starting-crew-is-never-dismissed.md) | "Auto-player: the starting crew is never dismissed" | accepted | claude | 2026-11-09 |
 | [D-0482](D-0482-auto-player-leave-need-rationing-counts-the-recipes-draw-and.md) | "Auto-player: leave-need rationing counts the recipes' draw and reads the Week plan's fed shares before End week" | accepted | claude | 2026-11-09 |
+| [D-0483](D-0483-b5-loop-2-a-squad-whose-absence-darkens-most-of-the-base-cos.md) | "Auto-player: a squad whose absence darkens most of the base costs its share (habit)" | accepted | claude | 2026-11-10 |
+| [D-0484](D-0484-auto-player-idle-gold-pushes-a-prestige-building.md) | "Auto-player: while gold piles, a Prestige building's research and build get the ladder push (habit)" | accepted | claude | 2026-11-10 |
 <!-- index:end -->
