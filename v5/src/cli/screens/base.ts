@@ -8,7 +8,7 @@ import {
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, previewWeek, stockView, fitLines, NEED_OF,
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
-  choices, buildingTree,
+  choices, buildingTree, basePlots,
   buildingKey, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
@@ -73,10 +73,13 @@ const BASE: Render = s => {
   const out = byPos(s).map((b, i) => {
     const jobs = jobsLine(s, b), extra = b.rooms.length ? ` · ${b.rooms.filter(r => r.occupant).length}/${b.rooms.length} ${b.name === 'Dormitory' ? 'rooms' : 'cells'}` : '';
     const idle = b.jobs.some(j => j.slots > 0) && !b.jobs.some(j => j.workers.length), key = idle ? '' : keyOf(s, b);
-    return `b${i + 1} ${b.name} ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${jobs ? ' · ' + jobs : ''}${extra}${idle ? ' · IDLE (no worker: makes nothing)' : ''}${key ? ` · ${key}` : ''}`;
+    const plot = b.pos !== i ? ` (plot ${b.pos + 1})` : ''; // a plot shows only off the list's own order (D-0317, show only)
+    return `b${i + 1} ${b.name}${plot} ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${jobs ? ' · ' + jobs : ''}${extra}${idle ? ' · IDLE (no worker: makes nothing)' : ''}${key ? ` · ${key}` : ''}`;
   });
   const idle = idleUnits(s);
   if (idle.length) out.push(`No Job: ${idle.map(id => unitName(s, id)).join(', ')}`);
+  const free = basePlots(s).filter(p => !p.building).map(p => p.plot + 1);
+  out.push(`Free plots: ${free.join(', ')} (cli move <building> <plot>: show only, a plot changes no number)`);
   const bl = buildable(s);
   // E-0039 playtest r2: an unaffordable build said nothing of what it lacked (its choice just stayed off the list)
   if (bl.length) out.push(`+ Build: ${bl.map(n => { const c = buildCost(n), sh = shortOf(s, c); return `${n} (${costText(c, s)}${sh.length ? `; short of ${sh.join(', ')}` : ''})`; }).join(' · ')}`);

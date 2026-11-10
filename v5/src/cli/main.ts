@@ -26,6 +26,7 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest, D-0303)
        cli retreat [second]                  retreat from the run; with a second, the next fight plays up to it and the squad leaves there (D-0326)
        cli target <building> <good> <n|off>  make a ticked good until n in stock (D-0324; quote a building name with spaces)
+       cli move <building> <plot>            move a building to a base plot, swapping with the one there (show only, D-0317)
        cli ailog [--n 20] [--full] [--provider haiku]   the AI call log (saves/ai-calls.jsonl)
        cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
        any command: --save path (default saves/cli.json) · --ai off|luna|sonnet|haiku|codex-luna|codex-sol (default off: the AI answers after each step)
@@ -173,6 +174,16 @@ async function main(): Promise<void> {
       s = load(path);
       const [building, good, n] = rest;
       const r = step(s, { t: 'makeUntil', building: building ?? '', good: good ?? '', n: n == null || n === 'off' ? null : Number(n) });
+      for (const e of r.events) printEvent(e);
+      s = await settled(r.state);
+      save(path, s);
+      console.log(renderScreen(s, textChoices(s)));
+      return;
+    }
+    case 'move': { // D-0317: a building to a plot (show only), any plot, outside choices (text parity with the Base map's drag)
+      s = load(path);
+      const [building, plot] = rest;
+      const r = step(s, { t: 'place', building: building ?? '', plot: Number(plot) - 1 });
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
       save(path, s);

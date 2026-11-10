@@ -45,7 +45,7 @@ export interface BuildingState {
   rooms: RoomState[];      // Dormitory rooms or Captive Quarters cells; [] for every other building
   theme: BuildingTheme | null;
   eff: number;             // 0..1: its research entry's efficiency, on all its output; upgrades scale their own nodes (rules nodeEffs, D-0292, prestige.md)
-  pos: number;             // base grid order, show only (D-0317)
+  pos: number;             // base grid plot, show only (D-0317): the place command moves it; it changes no number
 }
 
 /** One Prestige-paid thing in the in-use list (prestige.md). Oldest first; Enable moves it to the end. */
@@ -117,6 +117,7 @@ export type BaseCommand =
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300
   | { t: 'tick'; building: string; good: string; on: boolean }     // production checklist (D-0300)
   | { t: 'makeUntil'; building: string; good: string; n: number | null } // D-0324: make until n in stock (null clears); any n: outside choices
+  | { t: 'place'; building: string; plot: number }               // D-0317, the designer 2026-11-09: a building to a base plot (swaps with the one there); any plot: outside choices
   | { t: 'assign'; unit: string; building: string; job: number }   // Job board (D-0320); job = index into JOBS[building]
   | { t: 'unassign'; unit: string }
   | { t: 'lesson'; student: string; trainer: string; skill: string; target: number } // D-0405: set (or replace) a student's program

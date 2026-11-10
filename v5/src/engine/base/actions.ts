@@ -591,6 +591,29 @@ export function makeBuilding(name: string, pos: number, wants: Want[] = hashWant
   };
 }
 
+/** Free plots the base map always shows past its last building (show only, D-0317): room to build at or move to. */
+export const SPARE_PLOTS = 3;
+
+/** Each building's plot: its pos, or (two sharing a pos, as a hand-made save can) the next free plot after it, in pos then name order. */
+function plotsOf(s: GameState): Map<string, number> {
+  const out = new Map<string, number>(), taken = new Set<number>();
+  for (const b of Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos || x.name.localeCompare(y.name))) {
+    let p = Math.max(0, Math.round(b.pos));
+    while (taken.has(p)) p++;
+    taken.add(p); out.set(b.name, p);
+  }
+  return out;
+}
+
+/** The base map's plots in order (D-0317, the designer 2026-11-09 "when you decide to build something you have to pick a location",
+ *  "yes its show only"): every plot up to the last building's and SPARE_PLOTS more, each with its building or null. Show only: a
+ *  plot changes no number (work order is the ledger's, base.md); it orders the map and the b<n> lists. */
+export function basePlots(s: GameState): { plot: number; building: string | null }[] {
+  const at = new Map([...plotsOf(s)].map(([name, plot]) => [plot, name] as const));
+  const last = Math.max(-1, ...at.keys());
+  return Array.from({ length: last + 1 + SPARE_PLOTS }, (_, plot) => ({ plot, building: at.get(plot) ?? null }));
+}
+
 /** Apply a BaseCommand (already checked against choices(); 'theme' comes outside choices and is checked here). */
 export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]): void {
   switch (cmd.t) {
@@ -693,6 +716,18 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (!b || !activeNodes(s, b)[cmd.toggle]) return err(ev, 'No such toggle.');
       b.toggles[cmd.toggle] = cmd.on;
       return info(ev, `${b.name}: ${treeOf(b.name).find(n => n.id === cmd.toggle)?.label} ${cmd.on ? 'on' : 'off'}.`);
+    }
+    case 'place': { // D-0317 (show only): a building to a plot; a building already there takes the moved one's plot
+      const b = s.base.buildings[cmd.building];
+      const last = basePlots(s).length - 1;
+      if (!b) return err(ev, `${cmd.building} is not built.`);
+      for (const [name, plot] of plotsOf(s)) s.base.buildings[name]!.pos = plot; // the plots as the map shows them
+      if (!Number.isInteger(cmd.plot) || cmd.plot < 0 || cmd.plot > last) return err(ev, `Plot ${cmd.plot + 1} is off the map (plots 1 to ${last + 1}).`);
+      if (b.pos === cmd.plot) return;
+      const other = Object.values(s.base.buildings).find(x => x.pos === cmd.plot);
+      if (other) other.pos = b.pos;
+      b.pos = cmd.plot;
+      return info(ev, other ? `${b.name} and ${other.name} swap plots.` : `${b.name} moves to plot ${cmd.plot + 1}.`);
     }
     case 'makeUntil': { // D-0324: any whole number ≥ 0 (outside choices, checked here); setting one ticks the good
       const b = s.base.buildings[cmd.building];
