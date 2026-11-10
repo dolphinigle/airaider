@@ -13,6 +13,7 @@ import type { SkillName } from '../../engine/data/content';
 import { JOBS } from '../../engine/data';
 import { activeNodes, activeSlots, awayIds, effLevelText, jobOf, jobOutput, skillGlyph, trainedLevel } from '../../engine/index';
 import { findChoice, unitById } from '../look';
+import { StarRow } from '../icons';
 import { Badge, Chip, Popover, PortraitCard, Slot, num, tip, type BadgeSpec } from '../kit';
 import { dropKey, type DropAt } from './jobdrag';
 import type { ScreenProps } from './props';
@@ -83,7 +84,7 @@ function Pick({ s, c, j, send, done }: { s: GameState; c: Choice; j: (typeof JOB
     <button type="button" className="jb-pick" data-testid="assign-pick" {...tip([c.label], { named: true })} onClick={() => { done(); send(c); }}>
       {m && <PortraitCard m={m} size="xs" level={false} dim={away} />}
       <span className="jb-pname">{m?.name ?? cmd.unit}</span>
-      {j.skill && m && <span className="jb-plv">{skillGlyph(j.skill)}{num(trainedLevel(m, j.skill))}</span>}
+      {j.skill && m && <span className="jb-plv">{skillGlyph(j.skill)}{num(trainedLevel(m, j.skill))}<StarRow n={m.skills[j.skill as SkillName]?.star ?? 0} size="sm" tip={['Stars', `${j.skill}: how far this merc can grow it`]} /></span>}
       {pv?.wp != null && j.kind === 'worker' && <Chip size="sm" icon="⚒️" n={pv.wp} tip={['Work a week', `${num(pv.wp)}`, pv.level != null && j.skill ? `works at ${j.skill} ${num(pv.level)}` : null]} />}
       {pv?.from != null && pv.to != null && j.kind === 'worker' && <span className="jb-after" data-testid="assign-after" {...tip(['Building work a week', `${num(pv.from)} → ${num(pv.to)}`])}>{num(pv.from)} → {num(pv.to)}</span>}
       {away && <Badge kind="away" tip={['Away this week', 'the slot idles until the squad is back']} />}
