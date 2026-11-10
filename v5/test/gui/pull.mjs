@@ -166,7 +166,7 @@ const forge = page.locator('[data-door="forge"]');
 if (await forge.count()) {
   await forge.first().click();
   await page.waitForTimeout(300);
-  const pickM = page.locator('.matcard').first();
+  const pickM = page.locator('[data-testid="forge-mat"]').first();
   if (await pickM.count()) { await pickM.click(); await page.waitForTimeout(300); }
   check((await page.locator('.sr').count()) > 0, 'the Forge shows its stars as star rows');
   await shot('forge');
