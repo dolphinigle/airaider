@@ -480,7 +480,7 @@ export const P = {
     unknownValue: { base: 20, perHalfStar: 1.6, perLevel: 0.15 },
     thrallSell: { mult: 1, perLevel: 0.15 }, // D-0428 (was captiveSell): balance.md: a thrall sells at R, × (1 + 0.15(level − 1)) once revealed (E-0039 r3: was 1.5 × R; an early thrall, then a captive, sold for 4 quests' gold)
     warRoomStarPerTier: 0.2, // balance.md: quest star 1★; each War Room tier step adds +20% odds for a star (2★, 3★). B2 (D-0477; E-0136, E-0139): was 0.15
-    starFoeFactor: 1.05,     // balance.md: g(L) × 1.05^(quest star − 1) on foe HP and damage. B2 (D-0477, BT-009; E-0138): was 1.1 (v4), half a quest level a star, so the all-in quest player's hard cards fell under its take line and it earned less than spreading (683 against 728 quest gold a week, E-0136); at 1.05 (a quarter level) 803 against 737
+    starFoeFactor: 1.0,      // D-0507 item 3, D-0518 (E-0172): a War Room star makes a card richer only (its budget, budgetPerStar), never its foes harder, so a quest spec is never punished for starring. Was 1.05: balance.md: g(L) × 1.05^(quest star − 1) on foe HP and damage. B2 (D-0477, BT-009; E-0138): was 1.1 (v4), half a quest level a star, so the all-in quest player's hard cards fell under its take line and it earned less than spreading (683 against 728 quest gold a week, E-0136); at 1.05 (a quarter level) 803 against 737
     foeCount: [2, 4],        // D-0295: most fights 2–4 foes
     modsPerQuest: { easy: 1, medium: 1, hard: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)
     immuneChance: 0.1,       // D-0310 sketch: on hard quests, Resist → Immune

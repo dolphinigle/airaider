@@ -514,4 +514,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0509](D-0509-the-wp-golden-is-regenerated-for-d-0508-the-contracts-board-.md) | the WP golden is regenerated for D-0508 (the Contracts board dealt without a Broker), its only cause | accepted | claude | 2026-11-10 |
 | [D-0510](D-0510-a-merc-is-short-of-food-or-drink-only-under-60-of-its-share-.md) | A merc is short of Food or Drink only under 60% of its share, and the auto-player no longer rations Food or Drink per merc | accepted | claude | 2026-11-10 |
 | [D-0512](D-0512-the-bench-prints-the-pressure-metrics-and-the-gold-wall-depth-line-replaces-the-60-currency-line.md) | The bench prints the pressure metrics, and the gold wall depth line replaces the 60% currency line | accepted | claude | 2026-11-10 |
+| [D-0518](D-0518-a-war-room-star-makes-a-quest-card-richer-only-starfoefactor-1-0.md) | A War Room star makes a quest card richer only (quest.starFoeFactor 1.05 -> 1.0) | accepted | claude | 2026-11-10 |
 <!-- index:end -->
