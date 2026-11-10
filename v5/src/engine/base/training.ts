@@ -36,6 +36,12 @@ export function placesPerTrainer(s: GameState): number {
   const b = s.base.buildings[TRAINING];
   return b && (activeNodes(s, b)[STUDENT_NODE] ?? 0) > 0 ? P.training.placesUpgraded : P.training.places;
 }
+/** Student places per trainer that the "Student place 2" upgrade would still add (0 once it runs): the GUI's locked seat. */
+export const placesLocked = (s: GameState): number => Math.max(0, P.training.placesUpgraded - placesPerTrainer(s));
+/** The pace rule in words, for the screens' tips: "Each student gets 30 XP a week per work of the trainer". */
+export const paceRule = (): string => `Each student gets ${P.training.xpPerWp} XP a week per work of the trainer`;
+/** A trainer's pace as its sum, for the tips: "2.4 work a week × 30 XP". */
+export const paceText = (s: GameState, trainer: Merc): string => `${round1(trainerOutput(s, trainer))} work a week × ${P.training.xpPerWp} XP`;
 /** Free student places on one staffed trainer (0 if the unit is not a staffed trainer). */
 export function placesLeft(s: GameState, trainer: string): number {
   if (!trainersOf(s).some(t => t.id === trainer)) return 0;

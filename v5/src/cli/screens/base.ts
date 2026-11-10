@@ -10,7 +10,7 @@ import {
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
   choices, buildingTree,
   buildingKey, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
-  drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
+  assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
@@ -163,6 +163,13 @@ const TRAINING_SCREEN: Render = s => {
   for (const l of stale) out.push(`  Unattached: ${lessonLine(s, l)}`);
   const free = studentsOf(s).filter(m => !lessonFor(s, m.id) && trainers.some(t => placesLeft(s, t.id) > 0 && teachable(m, t).length));
   if (free.length) out.push(`Could learn now: ${free.map(m => m.name).join(', ')}`);
+  // what a Trainer assign costs before it is pressed: the Job it leaves and the projected Prestige (the GUI's trainer picker shows the same)
+  const moves = choices(s).filter(c => c.cmd.t === 'assign' && c.cmd.building === 'Training Ground').flatMap(c => {
+    if (c.cmd.t !== 'assign') return [];
+    const fx = assignEffect(s, c.cmd.unit, c.cmd.building, c.cmd.job);
+    return fx.leaves || fx.prestige ? [`${c.id} ${unitName(s, c.cmd.unit)}${fx.leaves ? ` leaves ${fx.leaves}` : ''}${fx.prestige ? `, Prestige next week ${fx.held} → ${fx.after}` : ''}`] : [];
+  });
+  if (moves.length) out.push(`A Trainer assign moves the unit: ${moves.join('; ')}`);
   out.push('A taught student\'s home Job idles that week and the trainer does nothing else; a paused program costs nothing (the student keeps working).');
   return out;
 };

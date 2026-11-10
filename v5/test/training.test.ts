@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import {
-  TRAINING, activeLessons, awayCost, evictUnit, lessonStatus, lessonSummary, makeBuilding, placesLeft, placesPerTrainer, runHomeWork, trainerOutput, trainersOf, unstaffedNeeds,
+  TRAINING, activeLessons, awayCost, evictUnit, lessonStatus, lessonSummary, makeBuilding, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, runHomeWork, trainerOutput, trainersOf, unstaffedNeeds,
 } from '../src/engine/base';
 import { baseLevel, lessonWeeks, weeklyXp } from '../src/engine/roster';
 import { resolveWeek } from '../src/engine/week';
@@ -39,9 +39,13 @@ describe('D-0405: student places', () => {
     const { s, trainer } = ground();
     expect(trainersOf(s).map(m => m.id)).toEqual([trainer.id]);
     expect(placesPerTrainer(s)).toBe(P.training.places);
+    expect(placesLocked(s)).toBe(P.training.placesUpgraded - P.training.places);
     expect(placesLeft(s, trainer.id)).toBe(1);
+    expect(paceRule()).toContain(`${P.training.xpPerWp} XP a week per work`);
+    expect(paceText(s, trainer)).toBe(`${Math.round(trainerOutput(s, trainer) * 10) / 10} work a week × ${P.training.xpPerWp} XP`);
     s.base.buildings[TRAINING]!.nodes.t2 = 1; s.base.buildings[TRAINING]!.nodes['special:Student place 2'] = 1; s.base.buildings[TRAINING]!.tier = 2;
     expect(placesPerTrainer(s)).toBe(P.training.placesUpgraded);
+    expect(placesLocked(s)).toBe(0);
     expect(placesLeft(s, trainer.id)).toBe(2);
     s.base.buildings[TRAINING]!.jobs[0]!.workers = [];
     expect(placesLeft(s, trainer.id)).toBe(0);

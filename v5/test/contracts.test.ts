@@ -4,7 +4,7 @@ import { choices, newGame, P, step } from '../src/engine';
 import { autoPick, setProfile } from '../src/cli/policy';
 import { BUILDINGS, GOODS, JOBS, RESEARCH_NODES } from '../src/engine/data';
 import { buildCost, evictUnit, lessonFor, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
-import { OFFICE, awayIds, boardSize, closedReason, dealBoard, frameValue, loanCandidates, loanedOut, payFactor, relicPrice, resolveContracts, supplyUnit } from '../src/engine/contracts';
+import { OFFICE, awayIds, boardSize, closedReason, dealBoard, frameValue, loanCandidates, loanedOut, payFactor, payRule, relicPrice, resolveContracts, supplyUnit } from '../src/engine/contracts';
 import { baseLevel, unknownValue } from '../src/engine/roster';
 import { resolveWeek, startNextWeek, weekPlan } from '../src/engine/week';
 import { renderScreen } from '../src/cli/screen';
@@ -127,6 +127,7 @@ describe('D-0405: the weekly board', () => {
     expect(payFactor(s)).toBeCloseTo(1 + P.contracts.payPerWp * 3);
     s.base.output[OFFICE] = 500;
     expect(payFactor(s)).toBe(P.contracts.payCap);
+    expect(payRule()).toBe(`×(1 + ${Math.round(P.contracts.payPerWp * 100)}% a work above 1), at most ×${P.contracts.payCap}`);
     // a better Broker deals richer offers from the same seed
     const lo = office(7, false).s, hi = office(7, false).s;
     lo.base.output[OFFICE] = 1; hi.base.output[OFFICE] = 6;

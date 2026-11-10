@@ -36,7 +36,7 @@ await click('button:has-text("Continue")');
 await page.waitForSelector('.tile');
 await shot('base');
 await click('[data-door="contracts"]');
-await page.waitForSelector('text=Broker');
+await page.waitForSelector('[data-testid="contracts"]');
 await shot('contracts');
 const accept = page.locator('button:has-text("Deliver")').first();
 if (await accept.count() && await accept.isEnabled()) { await accept.click(); await shot('contracts-accepted'); }
