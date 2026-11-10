@@ -75,7 +75,7 @@ await page.waitForTimeout(2600);
 await shot('run-travel', false);
 await page.waitForTimeout(2500);
 await shot('run-fight', false);
-await click('.seg button:has-text("4×")');
+await click('[data-testid="run-speed"] button:has-text("4×")');
 await page.waitForSelector('button:has-text("See the reward")', { timeout: 180000 });
 await shot('run-end', false);
 await click('button:has-text("See the reward")');

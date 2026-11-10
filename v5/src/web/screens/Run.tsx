@@ -4,15 +4,19 @@
 // checks end in the celebrate pose. Nothing waits for a click: the screen plays each node as the engine resolves it (`go`, kept
 // once it has played) and Retreat is a button any time: pressed while a fight plays, it sends `retreat` with the fight's current
 // second instead, which cuts that fight there (D-0326; the text UI's `retreat <second>`); between nodes it sends `retreat`. Animation comes only from the events' fields (D-0208).
+// The look (ui-language.md, UI pass "run"): a full-width theatre. On top the title and stars, the path bar (NodeChips, the squad's
+// token on the node it stands on, 🎁 on drop nodes), the speed Tabs, Skip, Retreat and 📜; on the stage the beats banner and, top
+// right, the loot counter and the rest-of-quest Ring; below it the party bar; the log sits in a Drawer.
 
-import { useEffect, useRef, useState } from 'react';
-import type { Foe, GameEvent, GameState, Merc } from '../../engine/types';
-import { checkPreview, choices, maxHp, nextFight, oddsText, restOfRun, step } from '../../engine/index';
+import { memo, useEffect, useRef, useState } from 'react';
+import type { Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
+import { checkPreview, choices, maxHp, nextFight, restClear, step } from '../../engine/index';
 import { KIND_ICON, PROPS, RANGED_SKILLS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
-import { TicketChips } from '../icons';
 import { Face, HpBar, Sprite, Stars } from '../ui';
+import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, type ChipState } from '../kit';
 import { sfx } from '../sound';
 import type { ScreenProps } from './props';
+import './run.css';
 
 interface Actor {
   id: string; name: string; side: 'merc' | 'foe' | 'prop'; hp: number; max: number; pose: Pose; down: boolean; x: number;
@@ -36,21 +40,106 @@ function mercActors(s: GameState): Actor[] {
   });
 }
 
-/** What comes next, as the text UI's run screen shows it (fight odds from nextFight; a check's goer and odds from checkPreview). */
-function NextNode({ s }: { s: GameState }) {
+/** The fight tokens as icons (sim.ts token kinds); the words in each icon's tip (tokenLabel). Display only. */
+const TOKEN_GLYPH: Record<string, string> = { noHeal: '🚫✚', haste: '⏩', weak: '🥀', 'weak+': '🥀+', strength: '💪', 'strength+': '💪+', 'block+': '🛡️+' };
+const tokenGlyph = (t: string): string => TOKEN_GLYPH[t] ?? '✳️';
+
+function Tokens({ list }: { list: readonly string[] }) {
+  return list.length ? <span className="r-toks">{list.map(t => <span key={t} className="r-tok" {...tip([cap(tokenLabel(t))])}>{tokenGlyph(t)}</span>)}</span> : null;
+}
+
+/** A foe line's names, numbered copies folded ("Raider ×2, Bandit"); the boss first with its ☠. */
+function foeNames(foes: readonly Foe[]): string {
+  const n = new Map<string, number>();
+  for (const f of foes) { const k = f.boss ? `☠ ${f.name}` : f.name.replace(/ \d+$/, ''); n.set(k, (n.get(k) ?? 0) + 1); }
+  return [...n].sort((a, b) => Number(b[0].startsWith('☠')) - Number(a[0].startsWith('☠'))).map(([k, c]) => (c > 1 ? `${k} ×${c}` : k)).join(', ');
+}
+/** A check's pass or fail as the path's tips and the Ring's tip say it (the engine's CheckOutcome, D-0305). */
+const outcome = (o: { kind: 'grow' | 'shrink' | 'fail'; amount: number }): string => (o.kind === 'fail' ? 'ends the quest' : `${o.kind === 'grow' ? '+' : '−'}${o.amount} 🪙`);
+/** An HP cost in round words: about 596 reads ~600 (display rounding only). */
+const roughHp = (n: number): number => (n >= 100 ? Math.round(n / 50) * 50 : Math.round(n / 10) * 10);
+
+/** The rest-of-quest Ring (top right of the stage): the odds of clearing the rest, every fight left (restOfRun; nextFight before
+ * a fight) times the checks ahead that end the quest (restClear, the CLI's same line); at a check node the check's own
+ * odds, the rest in its tip. Its tip says in plain words what comes next. */
+const Odds = memo(function Odds({ s }: { s: GameState }) {
   const run = s.quest.run, n = run?.quest.nodes[run.at];
   if (!run || run.result || !n) return null;
-  if (n.kind === 'fight') {
-    const f = nextFight(s);
-    if (!f) return null;
-    const e = f.estimate;
-    return <span title={f.foes.map(x => `${x.name}${x.boss ? ' (boss)' : ''} ${x.hp} HP, hits ${x.hit} every ${x.timer}s`).join(' · ')}> · next: {n.boss ? 'boss fight' : 'fight'}, {f.foes.length} foes · odds <b>{oddsText(e)}</b> ({e.note}) · about {e.seconds}s · costs about {e.hpLost} HP · the rest: {f.rest.note}</span>;
+  const nf = n.kind === 'fight' ? nextFight(s) : null;
+  const { rest, check: ck, gate: gateAfter, clear } = nf ? restClear(s, nf.rest) : restClear(s); // the gates after the next node
+  const lines: (string | null)[] = [];
+  if (nf) {
+    const e = nf.estimate;
+    lines.push(`Next: ${foeNames(nf.foes)}`, `about ${Math.round(e.seconds)} s, expect to lose ~${roughHp(e.hpLost)} HP`);
+  } else if (ck && n.kind === 'check') {
+    lines.push(ck.unit ? `${ck.name.split(' ')[0]} tries it` : 'nobody in the squad has it', `pass ${outcome(n.pass)}, fail ${outcome(n.fail)}`);
   }
-  const before = run.quest.nodes.slice(0, run.at).filter(x => x.kind === 'check').length;
-  const c = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)))[before];
-  const rest = restOfRun(s); // E-0043 playtest r9: the fights behind a check, from the HP now (the text UI's run screen too)
-  return c ? <span> · next: {SKILL_ICON[c.skill] ?? ''} {c.skill} check by {c.name} ({c.skill} {c.level}) <b>{pct(c.chance)}</b> (pass +{n.pass.amount}g / fail {n.fail.kind === 'fail' ? 'ends the quest' : `−${n.fail.amount}g`}){rest ? ` · the rest: ${rest.note}` : ''}</span> : null;
+  if (clear == null && !ck) return null;
+  const odds = ck ? ck.chance : clear!;
+  const head = ck ? `Next: ${SKILL_ICON[ck.skill] ?? ''} ${ck.skill} check ${pct(ck.chance)}` : `Clear the rest: ${pct(clear!)}`;
+  const after = ck && clear != null ? `then clear the rest: ${pct(clear)}` : null;
+  const gateLine = gateAfter < 1 ? `the checks ahead that end it pass ${pct(gateAfter)}` : null;
+  const risk = rest ? [rest.hurt >= 0.05 ? `someone goes down in ${pct(rest.hurt)} of runs` : null, rest.dies >= 0.01 ? `a merc dies in ${pct(rest.dies)} of runs` : null] : [];
+  const from = rest?.sims?.of ? `${rest.fights.length} ${rest.fights.length === 1 ? 'fight' : 'fights'} left, from ${rest.sims.of} test runs` : null;
+  return <span className="r-odds" data-testid="run-odds"><Ring size="sm" pct={odds * 100} tip={[head, ...lines, after, rest ? `win the fights ${pct(rest.win)}` : null, gateLine, from, ...risk]} /></span>;
+}); // memo: it changes only when a node has played out (view), not at every hit
+
+/** The path bar: one NodeChip per node, done / failed / here / ahead, 🎁 on a drop node, ☠ on a check whose failure ends the
+ * quest, the squad's token (the front merc's face) over the node it stands on (once the quest is over, the last node played).
+ * A node is failed when its check failed (run.checks) or the run ended on it lost: a fight lost, cut or stalled (fewer fights
+ * won than played), or a check with no record that the run ended on (nobody left to try it). Each chip's tip: what the node is and pays. */
+const PathBar = memo(function PathBar({ s, run, at, ended }: { s: GameState; run: RunT; at: number; ended: boolean }) {
+  const q = run.quest, living = run.squad.filter(id => !run.deaths.includes(id));
+  const preview = checkPreview(s, q, living), front = s.roster.mercs.find(m => m.id === living[0]);
+  const played = ended ? run.at : at, here = ended ? Math.max(0, run.at - 1) : at;
+  const fightsPlayed = q.nodes.slice(0, played).filter(n => n.kind === 'fight').length;
+  const lostFight = run.fightsWon < fightsPlayed ? q.nodes.slice(0, played).map(n => n.kind).lastIndexOf('fight') : -1; // a lost fight ends the run: the last one played
+  let k = 0;
+  return (
+    <span className="r-path" data-testid="run-path" aria-label="The quest's path">
+      {q.nodes.map((n, i) => {
+        const done = n.kind === 'check' ? run.checks?.find(c => c.node === i) : undefined;
+        // a check fails on positive evidence only: its record says so, or the run ended on it with none (nobody left to try it, or
+        // an older save's quest-ending failure); a played check with no record (a save from before run.checks) reads done
+        const endedHere = i === run.at - 1 && (run.result === 'wipe' || run.result === 'failed');
+        const failed = i < played && (n.kind === 'fight' ? i === lostFight : done ? !done.pass : endedHere);
+        const state: ChipState = failed ? 'failed' : i < played ? 'done' : !ended && i === at ? 'current' : 'ahead';
+        const drop = n.drop ? '🎁 a drop' : null;
+        let chip;
+        if (n.kind === 'fight') {
+          chip = <NodeChip size="sm" state={state} icon={n.boss ? '☠' : '⚔'} corner={n.drop ? '🎁' : undefined} mark={failed ? '✗' : undefined}
+            tip={[n.boss ? `☠ Boss: ${q.bossName}` : '⚔ Fight', failed ? 'lost' : state === 'done' ? 'won' : null, `${n.foes} foes`, `🪙 ${n.gold} when won`, drop]} />;
+        } else {
+          const c = preview[k]; k++;
+          chip = <NodeChip size="sm" state={state} icon={SKILL_ICON[n.skill] ?? '?'} corner={n.drop ? '🎁' : undefined} mark={failed ? '✗' : state !== 'done' && c?.failsQuest ? '☠' : undefined}
+            tip={[`${SKILL_ICON[n.skill] ?? ''} ${n.skill} check`, done ? (done.pass ? 'passed' : 'failed') : failed ? (run.result === 'failed' ? 'failed' : 'nobody left to try it') : state === 'done' ? 'played' : c?.unit ? `${c.name} ${pct(c.chance)}` : 'nobody in the squad has it',
+              `pass ${outcome(n.pass)}`, `fail ${outcome(n.fail)}`, drop]} />;
+        }
+        return (
+          <span key={i} className={`r-node${i === here ? ' here' : ''}${state === 'done' ? ' done' : failed ? ' failed' : ''}`}>
+            {chip}
+            {i === here && front && <span className="r-squad" aria-hidden="true"><Face m={front} /></span>}
+          </span>
+        );
+      })}
+    </span>
+  );
+});
+
+/** The loot counter (top right of the stage): gold banked so far, ticking as each node banks it, and 🎁 the drops; the list in the tip. */
+function Loot({ banked }: { banked: RunT['banked'] }) {
+  const goods = Object.entries(banked.goods), drops = goods.length + banked.tickets.length;
+  const lines = ['Loot so far', `🪙 ${banked.gold} gold`, ...goods.map(([g, q]) => `${q} ${g}`), ...banked.tickets.map(t => `${KIND_ICON[t.kind] ?? '❔'} ${t.star}★ ${t.kind} Unknown`)];
+  return (
+    <span className="r-loot" data-testid="run-loot" role="img" {...tip(lines)}>
+      <span className="r-lt"><span className="r-ic">🪙</span><CountUp n={banked.gold} /></span>
+      {drops > 0 && <span className="r-lt"><span className="r-ic">🎁</span>{drops}</span>}
+    </span>
+  );
 }
+
+/** A log line as the drawer shows it: the node headers ("Node 1/5: …") left out and the fight seconds cut (the CLI keeps both). */
+const shownLine = (t: string): string | null => (/^Node \d+\/\d+:/.test(t) ? null : t.replace(/^\d+(\.\d+)?s\s+/, ''));
 
 /** Keep an edge merc's bubble inside the stage while its tail still points back to them. */
 function fitSpeech(el: HTMLDivElement | null): void {
@@ -77,12 +166,14 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   const [ground, setGround] = useState(0);
   const [walking, setWalking] = useState(false);
   const [ended, setEnded] = useState(!!run0?.result);
+  const [loot, setLoot] = useState<RunT['banked']>(() => run0?.banked ?? { gold: 0, goods: {}, tickets: [] }); // ticks at each bank beat
+  const [logOpen, setLogOpen] = useState(false);
   // fight: a fight is on screen (D-0326: Retreat cuts it at `cut`, its current second: the last event's second plus the time since)
   const ctl = useRef({ retreat: false, skip: false, all: false, speed: prefs.speed as number, fight: false, at: 0, wall: 0, cut: null as number | null });
   ctl.current.speed = prefs.speed;
   const seq = useRef(1);
   const logEnd = useRef<HTMLDivElement | null>(null);
-  useEffect(() => { logEnd.current?.scrollIntoView({ block: 'nearest' }); }, [log]);
+  useEffect(() => { logEnd.current?.scrollIntoView({ block: 'nearest' }); }, [log, logOpen]);
 
   useEffect(() => {
     const tk = { dead: false };
@@ -125,12 +216,13 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
         setNodeNow(idx);
         if (node.kind === 'fight' && foes) {
           await travel(foes.map((f, j) => ({ id: f.id, name: f.name, side: 'foe', hp: f.hp, max: f.maxHp, pose: 'idle', down: false, x: foeX(j, foes.length), boss: f.boss, family: run.quest.family, tokens: [] })));
-          setBanner(node.boss ? `${run.quest.bossName} and ${foes.length - 1} more` : foes.map(f => f.name).join(', '));
+          if (node.boss) setBanner(`Boss: ${run.quest.bossName}`); // the banner shows beats only; the foes' names are on hover
         } else if (node.kind === 'check') {
           await travel([{ id: 'prop', name: node.skill, side: 'prop', hp: 0, max: 0, pose: 'idle', down: false, x: 66, prop: checkProp(node.skill), tokens: [] }]);
         }
       }
       ctl.current.wall = performance.now();
+      const bank = (): void => { const b = after.quest.run?.banked; if (b) setLoot(b); }; // the loot counter ticks at the node's bank beat
       let last = from;
       for (const [k, e] of events.entries()) {
         if (tk.dead) return -1;
@@ -159,13 +251,13 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
             break;
           }
           case 'heal': patch(e.unit, () => ({ hp: e.hp, ...(e.hp > 0 ? { down: false } : {}) })); pop(e.unit, `+${e.amount}`, 'heal'); break;
-          case 'token': patch(e.unit, a => ({ tokens: [...a.tokens.filter(t => t !== e.token), e.token] })); pop(e.unit, cap(tokenLabel(e.token)), 'good'); break;
+          case 'token': patch(e.unit, a => ({ tokens: [...a.tokens.filter(t => t !== e.token), e.token] })); pop(e.unit, `${tokenGlyph(e.token)} ${cap(tokenLabel(e.token))}`, 'good'); break;
           case 'down': patch(e.unit, () => ({ down: true, hp: 0, pose: 'hurt' })); say(e.text, e.side === 'merc' ? 'bad' : ''); if (e.side === 'merc') sfx('death'); break;
           case 'fightEnd': {
             const won = e.outcome === 'win';
             setBanner(won ? 'Victory' : e.outcome === 'wipe' ? 'Wiped out' : e.outcome === 'stall' ? 'Stalled: the squad pulls back' : 'Retreat');
             say(e.text, won ? 'good' : 'bad');
-            if (won) { poseAll('merc', 'celebrate'); sfx('win'); } else sfx('loss');
+            if (won) { poseAll('merc', 'celebrate'); sfx('win'); bank(); } else sfx('loss');
             await sleep(900);
             poseAll('merc', 'idle');
             break;
@@ -179,22 +271,23 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
             if (e.passed) { patch('prop', a => (a.prop === 'chest' ? { prop: 'open' } : {})); pop('prop', 'Pass', 'good'); poseAll('merc', 'celebrate'); sfx('success'); }
             else { flash(e.unit, 'hurt', 500); pop('prop', 'Fail', 'bad'); sfx('failure'); }
             setBanner(e.passed ? 'Success' : 'Failed');
+            bank();
             say(e.text, e.passed ? 'good' : 'bad');
             await sleep(900);
             poseAll('merc', 'idle');
             break;
           }
-          case 'drop': pop('stage', `🎁 ${e.drop.kind === 'goods' ? `${e.drop.qty} ${e.drop.good}` : 'an Unknown'}`, 'good'); say(e.text, 'good'); sfx('coins', { n: 3 }); break;
+          case 'drop': bank(); pop('stage', `🎁 ${e.drop.kind === 'goods' ? `${e.drop.qty} ${e.drop.good}` : 'an Unknown'}`, 'good'); say(e.text, 'good'); sfx('coins', { n: 3 }); break;
           case 'injury': pop(e.unit, '🩹', 'bad'); say(e.text, 'bad'); break;
           case 'death': say(e.text, 'bad'); break;
-          case 'info': setBanner(e.text); say(e.text, 'ai'); break;
+          case 'info': say(e.text, 'ai'); break; // the AI's narration (D-0309) goes to the log; the banner shows beats only
           case 'questEnd': setBanner(e.result === 'win' ? 'Quest complete' : e.result === 'retreat' ? 'The squad retreats' : e.result === 'wipe' ? 'Wiped out' : 'Quest failed'); say(e.text); break;
           default: say(e.text);
         }
       }
       ctl.current.fight = false;
       await sleep(250);
-      if (!tk.dead) { setBanner(''); setView(after); if (after.quest.run) setActors(as => as.map(a => (a.side === 'merc' ? { ...a, hp: a.down ? a.hp : after.quest.run!.hp[a.id] ?? a.hp } : a))); }
+      if (!tk.dead) { setBanner(''); setView(after); bank(); if (after.quest.run) setActors(as => as.map(a => (a.side === 'merc' ? { ...a, hp: a.down ? a.hp : after.quest.run!.hp[a.id] ?? a.hp } : a))); }
       return -1;
     };
 
@@ -239,25 +332,40 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   const run = view.quest.run;
   if (!run) return <section className="screen"><p>No quest is running.</p><button type="button" className="btn" onClick={() => hold(false)}>Continue</button></section>;
   const q = run.quest, retreat = byId(cs, 'retreat');
-  const setSpeed = (n: 1 | 2 | 4): void => setPrefs(p => ({ ...p, speed: n }));
-  const banked = [`🪙 ${run.banked.gold}`, ...Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`)]; // D-0467: each ticket's leans beside it as chips (X2 review: icons, not the text UI's words)
+  const speeds = ([1, 2, 4] as const).map(n => ({ key: String(n), label: `${n}×`, tip: [`Speed ${n}×`] }));
   const mercsShown = actors.filter(a => a.side === 'merc');
+  const lines = log.flatMap(l => { const t = shownLine(l.text); return t == null ? [] : [{ ...l, text: t }]; });
+  const about = [q.title, `${cap(q.difficulty)} · level ${q.level} · ${q.family}`, q.weak ? `weak to ${q.weak}, resists ${q.resist}` : null];
   return (
     <section className="screen run">
-      <div className="shead">
-        <div className="row"><h2>{q.title}</h2><span className="crumb">{cap(q.difficulty)} · Lv {q.level} <Stars n={q.star} size="xs" /> · {q.family}{q.weak ? ` · weak ${q.weak}, resists ${q.resist}` : ''}</span></div>
-        <div className="prog" aria-label="The quest's line">
-          {q.nodes.map((n, i) => <span key={i} className={i < (ended ? run.at : nodeNow) ? 'done' : !ended && i === nodeNow ? 'now' : ''}>{n.kind === 'fight' ? (n.boss ? '☠ Boss' : '⚔ Fight') : `${SKILL_ICON[n.skill] ?? ''} ${n.skill}`}{n.drop ? ' 🎁' : ''}</span>)}
-        </div>
+      <div className="r-top" data-testid="run-top">
+        <span className="r-title" {...tip(about)}><h2>{q.title}</h2><Stars n={q.star} size="xs" /></span>
+        <PathBar s={view} run={run} at={nodeNow} ended={ended} />
+        <span className="r-ctl">
+          <span data-testid="run-speed"><Tabs items={speeds} value={String(prefs.speed)} onChange={k => setPrefs(p => ({ ...p, speed: Number(k) as 1 | 2 | 4 }))} /></span>
+          <button type="button" className="btn small" disabled={ended} {...tip(['Skip', 'Play the whole quest at once and go to the reward'], { named: true })} onClick={() => { ctl.current.skip = true; ctl.current.all = true; }}>Skip ▸▸</button>
+          {ended
+            ? <button type="button" className="btn go" onClick={() => hold(false)}>See the reward ▸</button>
+            : <button type="button" className="btn danger small" disabled={!retreat || ctl.current.retreat} {...tip([retreat?.label ?? 'Retreat'], { named: true })} onClick={() => {
+              const c = ctl.current;
+              c.retreat = true;
+              // D-0326: mid-fight, the fight's current second (past the last event shown, so everything shown stands); else before the next node
+              if (c.fight) c.cut = Math.round(Math.max(c.at + 0.1, c.wall ? c.at + ((performance.now() - c.wall) * c.speed) / MS_PER_SIM_SECOND : 0) * 10) / 10;
+              else c.skip = true;
+            }}>Retreat</button>}
+          <span data-testid="run-log-btn"><IconBtn icon="📜" tip={['Log', 'What happened so far']} onClick={() => setLogOpen(true)} /></span>
+        </span>
       </div>
       <div className={`qstage${walking ? ' walking' : ''}`} style={{ ['--dur' as string]: `${(ctl.current.skip ? 0 : TRAVEL_MS) / prefs.speed}ms` }}>
         <div className="qground" style={{ backgroundPositionX: `${ground}px` }} />
         <div className="banner">{speech ? '' : banner}</div>
+        <div className="r-hud">{!ended && <Odds s={view} />}<Loot banked={loot} /></div>
         {actors.map(a => (
           <div key={a.id} className={`actor ${a.side}${a.boss ? ' boss' : ''}${a.down ? ' down' : ''} pose-${a.pose}`} style={{ left: `${a.x}%` }}>
             {speech?.unit === a.id && <div ref={fitSpeech} className="qspeech" role="status" aria-label={`${a.name} says`}><span>{speech.text}</span></div>}
+            {a.side !== 'prop' && <span className={`aname${a.boss ? ' r-boss' : ' r-hov'}`}>{a.boss ? `☠ ${a.name}` : a.name.split(' ')[0]}</span>}
+            {a.side !== 'prop' && <Tokens list={a.tokens} />}
             {a.side !== 'prop' && <HpBar hp={a.hp} max={a.max} foe={a.side === 'foe'} />}
-            {a.side !== 'prop' && <span className="aname">{a.name.split(' ')[0]}{a.tokens.length ? ` · ${a.tokens.map(tokenLabel).join(', ')}` : ''}</span>}
             {a.side === 'merc' ? <Sprite m={a.merc} pose={a.pose} name={a.name} />
               : a.side === 'foe' ? <img className="cell" src={foeImg(a.family ?? '', a.pose, a.boss)} alt={a.name} />
                 : <img src={PROPS[a.prop ?? 'stone']} alt={a.name} />}
@@ -270,35 +378,29 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
         })}
         {pops.filter(p => p.id === 'stage').map(p => <span key={p.key} className={`dmg center ${p.cls}`}>{p.text}</span>)}
       </div>
-      <div className="row spread">
-        <span className="note">Banked: {banked.join(' · ')}{run.banked.tickets.map(t => <span key={t.id}> · <TicketChips t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} /></span>)}{!ended && <NextNode s={view} />}</span>
-        <div className="row">
-          <span className="seg" aria-label="Speed">{([1, 2, 4] as const).map(n => <button key={n} type="button" aria-pressed={prefs.speed === n} onClick={() => setSpeed(n)}>{n}×</button>)}</span>
-          <button type="button" className="btn small" disabled={ended} title="Play the whole quest at once and go to the reward" onClick={() => { ctl.current.skip = true; ctl.current.all = true; }}>Skip quest ▸▸</button>
-          {ended
-            ? <button type="button" className="btn go" onClick={() => hold(false)}>See the reward ▸</button>
-            : <button type="button" className="btn danger" disabled={!retreat || ctl.current.retreat} title={retreat?.label} onClick={() => {
-              const c = ctl.current;
-              c.retreat = true;
-              // D-0326: mid-fight, the fight's current second (past the last event shown, so everything shown stands); else before the next node
-              if (c.fight) c.cut = Math.round(Math.max(c.at + 0.1, c.wall ? c.at + ((performance.now() - c.wall) * c.speed) / MS_PER_SIM_SECOND : 0) * 10) / 10;
-              else c.skip = true;
-            }}>Retreat</button>}
-        </div>
-      </div>
-      <div className="two">
-        <div className="box">
-          {mercsShown.map(a => (
-            <div key={a.id} className={`hprow${a.down ? ' down' : ''}`}>
+      <div className="r-party" data-testid="run-party">
+        {mercsShown.map(a => {
+          const inj = run.injuries[a.id]?.length ?? 0;
+          return (
+            <div key={a.id} className={`r-pm${a.down ? ' down' : ''}`} data-testid="run-party-merc">
               <Face m={a.merc} name={a.name} />
-              <div><b>{a.name}</b><HpBar hp={a.hp} max={a.max} /></div>
-              <span className="mono">{Math.round(a.hp)}/{a.max}{a.down ? ' · down' : ''}{run.injuries[a.id]?.length ? ` · 🩹${run.injuries[a.id]!.length}` : ''}</span>
+              <span className="r-pn">{a.name.split(' ')[0]}</span>
+              <Gauge size="md" tone="hp" value={a.hp} max={a.max} label={Math.round(a.hp)} tip={['HP', `${Math.round(a.hp)} of ${a.max}`, a.down && 'down: back at 1 HP in the next fight']} />
+              <span className="r-pi">
+                <Tokens list={a.tokens} />
+                {inj > 0 && <span className="r-inj" {...tip(['Injuries this quest', ...(run.injuries[a.id] ?? [])])}>🩹{inj}</span>}
+              </span>
             </div>
-          ))}
-          {run.deaths.map(id => <div key={id} className="hprow down"><span className="note">{s.roster.fallen.find(f => f.id === id)?.name ?? id} died</span></div>)}
-        </div>
-        <div className="box"><h3>Log</h3><div className="log">{log.map(l => <div key={l.key} className={l.cls}>{l.text}</div>)}<div ref={logEnd} /></div></div>
+          );
+        })}
+        {run.deaths.map(id => {
+          const f = s.roster.fallen.find(x => x.id === id);
+          return <div key={id} className="r-pm dead" data-testid="run-party-merc"><Face name={f?.name ?? id} title={`${f?.name ?? id} died`} /><span className="r-pn">{(f?.name ?? id).split(' ')[0]}</span><span className="r-dead" {...tip(['Died'])}>☠</span></div>;
+        })}
       </div>
+      <Drawer open={logOpen} onClose={() => setLogOpen(false)} title="Log" icon="📜" testid="run-log">
+        <div className="r-log">{lines.map(l => <div key={l.key} className={l.cls}>{l.text}</div>)}<div ref={logEnd} /></div>
+      </Drawer>
     </section>
   );
 }

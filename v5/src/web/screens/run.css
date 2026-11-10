@@ -1,0 +1,78 @@
+/* The quest run as a full-width theatre (ui-language.md, UI pass "run"): the top row (title and stars, the path bar, speed, Skip,
+   Retreat, 📜), the stage's HUD (loot counter and the rest-of-quest Ring), the foes' tokens and hover name tags, the party bar and
+   the log drawer. Tokens only (tokens.css); the stage's own animation rules stay in styles.css (the integrate stage moves them). */
+
+.run { gap: var(--s3); }
+
+/* ---------------------------------------------------------------- the top row */
+.run .r-top { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); }
+.run .r-title { display: inline-flex; align-items: center; gap: var(--s2); min-width: 0; }
+.run .r-title h2 { margin: 0; font: 700 var(--t-lg)/1.2 var(--display); color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.run .r-ctl { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin-left: auto; }
+
+/* the path bar: NodeChips joined by a line (green once passed), the squad's token over the node it stands on */
+.run .r-path { display: flex; align-items: center; gap: var(--s4); padding-top: var(--s6); flex: 1 1 auto; justify-content: center; }
+.run .r-node { position: relative; display: inline-grid; place-items: center; }
+.run .r-node + .r-node::before { content: ''; position: absolute; right: 100%; top: 50%; width: var(--s4); height: 2px; margin-top: -1px; background: var(--edge); }
+.run .r-node.done + .r-node::before { background: var(--ok); }
+.run .r-node.done + .r-node.failed::before { background: var(--bad); }
+.run .r-squad { position: absolute; bottom: calc(100% + var(--s2)); left: 50%; transform: translateX(-50%); display: grid; place-items: center; }
+.run .r-squad .face { width: 22px; height: 22px; border-radius: var(--r-pill); border: 2px solid var(--focus); box-shadow: var(--sh1); }
+
+/* ---------------------------------------------------------------- the stage HUD: rest-of-quest Ring and loot counter */
+.run .r-hud { position: absolute; top: var(--s2); right: var(--s2); z-index: 5; display: flex; align-items: center; gap: var(--s2); }
+.run .r-odds { display: inline-grid; place-items: center; padding: 2px; border-radius: var(--r-pill); background: var(--panel); box-shadow: var(--sh1); }
+.run .r-loot { display: inline-flex; align-items: center; gap: var(--s3); min-height: 32px; padding: 0 var(--s3); border-radius: var(--r-pill);
+  background: var(--dark); color: var(--dark-ink); font: 700 var(--t-md) var(--mono); font-variant-numeric: tabular-nums; box-shadow: var(--sh1); }
+.run .r-lt { position: relative; display: inline-flex; align-items: center; gap: var(--s1); }
+.run .r-ic { font-family: "Game Emoji", var(--body); font-size: var(--i-sm); }
+.run .r-loot .k-count { color: var(--gold-l); }
+
+/* ---------------------------------------------------------------- actors: HP bar, tokens, name tags (hover; the boss always) */
+.run .actor .hpb { width: clamp(44px, 6.5vw, 96px); }
+.run .actor .aname { position: absolute; bottom: calc(100% + var(--s5)); left: 50%; transform: translateX(-50%); z-index: 4;
+  font: 600 var(--t-sm) var(--body); color: var(--dark-ink); background: var(--dark); border-radius: var(--r-sm); padding: 0 var(--s1); }
+.run .actor .aname.r-hov { display: none; }
+.run .actor:hover .aname.r-hov { display: inline-block; }
+.run .actor .aname.r-boss { color: var(--focus); border: 1px solid var(--focus); }
+.run .r-toks { display: inline-flex; gap: 2px; }
+.run .r-tok { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 2px; border-radius: var(--r-sm); font: 700 var(--t-xs)/1 "Game Emoji", var(--body); }
+.run .actor .r-toks { position: absolute; bottom: calc(100% + 2px); left: 50%; transform: translateX(-50%); }
+.run .actor .r-tok { background: var(--dark); color: var(--dark-ink); }
+
+/* ---------------------------------------------------------------- the party bar (a card per merc) */
+.run .r-party { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--s2); }
+.run .r-pm { display: grid; grid-template-columns: auto auto minmax(60px, 1fr) auto; align-items: center; gap: var(--s2); padding: var(--s2);
+  background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); min-width: 0; }
+.run .r-pm .face { width: var(--face-sm); height: var(--face-sm); }
+.run .r-pn { font: 600 var(--t-sm) var(--body); color: var(--ink); white-space: nowrap; }
+.run .r-pm .k-gauge .k-glabel { font: 700 var(--t-sm) var(--mono); }
+.run .r-pi { display: inline-flex; align-items: center; gap: var(--s1); }
+.run .r-pi .r-tok { background: var(--sunk); color: var(--ink); }
+.run .r-inj { font: 700 var(--t-sm) var(--mono); color: var(--bad); white-space: nowrap; }
+.run .r-pm.down .face, .run .r-pm.dead .face { filter: grayscale(1); opacity: .6; }
+.run .r-pm.dead { grid-template-columns: auto auto 1fr; }
+.run .r-dead { justify-self: end; font-family: "Game Emoji", var(--body); font-size: var(--i-md); }
+
+/* ---------------------------------------------------------------- the log drawer */
+.r-log { display: grid; gap: var(--s1); font: 400 var(--t-sm)/1.45 var(--body); color: var(--muted); }
+.r-log .good { color: var(--ok); }
+.r-log .bad { color: var(--bad); }
+.r-log .ai { color: var(--ink); font-style: italic; }
+
+/* ---------------------------------------------------------------- phone */
+@media (max-width: 700px) {
+  .run .r-top { gap: var(--s2); }
+  .run .r-path { order: 3; flex-basis: 100%; gap: var(--s3); padding-top: var(--s6); }
+  .run .r-node + .r-node::before { width: var(--s3); }
+  .run .r-ctl { margin-left: 0; }
+  .run .qstage { margin-inline: calc(-1 * var(--s4)); border-radius: 0; border-inline: 0; height: 280px; --sh: 100px; }
+  .run .actor .hpb { width: 36px; }
+  .run .actor.foe .hpb { width: 28px; }
+  .run .actor .aname, .run .actor:hover .aname.r-hov { display: none; }
+  .run .banner { top: 52px; max-width: 86%; }
+  .run .r-hud { top: var(--s1); right: var(--s1); }
+  .run .r-party { grid-template-columns: minmax(0, 1fr); gap: var(--s1); }
+  .run .r-pm { padding: var(--s1) var(--s2); }
+  .run .r-pm .face { width: var(--face-xs); height: var(--face-xs); }
+}

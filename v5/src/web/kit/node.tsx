@@ -42,8 +42,8 @@ export function NodeCard({ art, icon, title, effect, cost, state, badge, c, send
     : <div className={cls} {...tip(lines)} data-testid={testid} data-state={state}>{body}</div>;
 }
 
-export type ChipState = 'done' | 'current' | 'ahead' | 'locked';
-/** A 28 to 36px round node for paths (the quest track on the board and in the run: ⚔ 🌿 ☠): `done` passed, `current` here,
+export type ChipState = 'done' | 'failed' | 'current' | 'ahead' | 'locked';
+/** A 28 to 36px round node for paths (the quest track on the board and in the run: ⚔ 🌿 ☠): `done` passed, `failed` lost or failed (a --bad edge), `current` here,
  * `ahead` to come, `locked` out of reach. `corner` puts a glyph in its corner (🎁 on a drop node), `mark` a warning glyph in a red badge at its top left (☠ on a check
  * whose failure ends the quest); `pct` rings it with its odds. */
 export function NodeChip({ icon, state = 'ahead', corner, mark, pct, size = 'md', tip: t }: { icon: ReactNode; state?: ChipState; corner?: ReactNode; mark?: ReactNode; pct?: number; size?: 'sm' | 'md'; tip: TipLines }) {

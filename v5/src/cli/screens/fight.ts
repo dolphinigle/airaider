@@ -3,7 +3,7 @@
 // next fight's foes and odds. Merc card: the combat sheet (abilities with hit, cooldown, type, mods). Reads engine helpers only.
 
 import type { GameState, Merc } from '../../engine/types';
-import { estimateQuest, fightMerc, gateChance, maxHp, nextFight, oddsText, power, restOfRun, shownSquad, worthOf } from '../../engine/index';
+import { estimateQuest, fightMerc, gateChance, maxHp, nextFight, oddsText, power, restClear, shownSquad, worthOf } from '../../engine/index';
 import { r1, unitName, type Render } from './common';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -29,11 +29,17 @@ export const FIGHT_EXTRAS: Partial<Record<GameState['screen']['name'], Render>> 
   }),
   run: s => {
     const f = nextFight(s);
-    if (!f) { const r = restOfRun(s); return r ? [`  the rest of the quest: ${r.note}`] : []; } // a check is next (E-0043 playtest r9)
+    // the GUI Ring's main number (restClear): the fights left times the checks after the next node that end the quest
+    const rc = f ? restClear(s, f.rest) : restClear(s);
+    const clear = rc.clear == null ? '' : ` · ${rc.check ? 'then ' : ''}clear the rest: ${pct(rc.clear)}${rc.gate < 1 ? ` (the checks ahead that end it pass ${pct(rc.gate)})` : ''}`;
+    if (!f) { // a check is next (E-0043 playtest r9)
+      const line = `${rc.rest ? `the rest of the quest: ${rc.rest.note}` : ''}${clear}`.replace(/^ · /, '');
+      return line ? [`  ${line}`] : [];
+    }
     const e = f.estimate;
     return [
       `Next fight (node ${f.node + 1}): ${f.foes.map(x => `${x.name}${x.boss ? ' (boss)' : ''} ${x.hp} HP, hits ${x.hit} every ${x.timer}s`).join(' · ')}`,
-      `  odds ${oddsText(e)} (${e.note}) · about ${e.seconds}s · costs about ${e.hpLost} HP · the rest of the quest: ${f.rest.note}`,
+      `  odds ${oddsText(e)} (${e.note}) · about ${e.seconds}s · costs about ${e.hpLost} HP · the rest of the quest: ${f.rest.note}${clear}`,
       `  (command \`retreat <second>\`: this fight plays up to that second, then the squad leaves, D-0326)`,
     ];
   },
