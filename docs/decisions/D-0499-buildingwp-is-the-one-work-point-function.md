@@ -6,7 +6,7 @@ date: 2026-11-10
 decided-by: claude
 supersedes: []
 superseded-by:
-evidence: [E-0161]
+evidence: [E-0161, E-0162]
 sources: []
 ---
 

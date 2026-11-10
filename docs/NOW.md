@@ -6,6 +6,10 @@
 
 **Vision:** a turn-based RimWorld with Song of Syx balancing and autobattler combat ([vision.md](vision.md), D-0290). Pitch (D-0289): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." Itch: squad building by finding better recruits, one 100+ hour game (~15 minutes a week, ~240 weeks). **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
+## WP refactor (branch `code/wp-refactor`, from main 52efdf5d; built 2026-11-10, not merged)
+
+D-0498's go. **Step A** (commit e6ceaeba, D-0499): `buildingWp(s, name) → { base, eff, wp, work, parts }` in `engine/base/wp.ts` is the one work-point function; `runHomeWork` stores it (`base.wp`, `base.output`), and Prestige, the Morale service points, `jobOutput`, `buildingOutput` and `buildingKey` read it; the golden check (E-0161) passed byte for byte. **Step B** (D-0500 to D-0502, E-0162): a built Prestige building holds a standing base of `P.prestige.standingBase` 0.1 WP unstaffed and a worker adds to it (an unstaffed Library gives about 1.3 Prestige; the tier part and unique bonus still need a worker); `PRESTIGE_RAISES` says Library, Museum, Armory raise Effectiveness and Colosseum, Garden, Guild Hall, Salon, Zoo raise Base WP; the tile and card tips show "work base x effectiveness", the parts and what upgrades raise. With `standingBase` 0 the new code replays the old golden exactly; `wp-golden.json` is regenerated (E-0162). Terror keeps the staffed gate (D-0498). **Next:** the balancer re-bench with the new golden (BT-014; tune `standingBase` and the Morale worker's size), the designer's review of `PRESTIGE_RAISES` in play, then merge. Two `views.test.ts` tests (two goods tile, assign preview "Scribe: no free slot") already failed on main at 52efdf5d and are untouched.
+
 ## Current state (2026-11-10): the UI pass is built
 
 **The designer's read (2026-11-09, verbatim): "i think game is fun just a lot of UI issues."** and "pls fix the ui, you have until tmr. it should be more gamified. right now it feels like a spreadsheet". The UI pass answers it: every GUI screen rebuilt on one design language ([design/ui-language.md](design/ui-language.md)), recorded in **D-0493** (the designer's quotes, what was built, each stage's readings, the proposed items).
@@ -27,7 +31,7 @@
 3. Research opens on a building's tree (the Library in week 1, else the building with a Ready-now buy), the research map one press away; a Prestige building's gold-only branch capped at 5 levels a named step (research-screen.md's two open questions, Claude's leans for now).
 4. Still open from before: the equipped relic slot lock (D-0431), BT-011's bound, free Clothing and Hygiene rations, the late idle-gold sink, the Training Pit's teaching skill, Trainer, Market and Broker skills.
 
-**Not built in this pass:** the WP-model engine refactor (D-0492: Prestige and Morale buildings keep a base value unstaffed; D-0490's engine part); the Dormitory and Captive Quarters room and cell art sheets (the pre-approved $0.02 was not spent; the tiles show placeholder stripes); the opening's Prestige 0 goal (BT-014).
+**Not built in this pass (built later on `code/wp-refactor`, above):** the WP-model engine refactor (D-0492: Prestige and Morale buildings keep a base value unstaffed; D-0490's engine part); the Dormitory and Captive Quarters room and cell art sheets (the pre-approved $0.02 was not spent; the tiles show placeholder stripes); the opening's Prestige 0 goal (BT-014).
 
 **Other live specs:** [design/mercs.md](design/mercs.md), [design/base.md](design/base.md), [design/loop.md](design/loop.md), [design/forge.md](design/forge.md), [design/wp-model.md](design/wp-model.md), [balancer-todo.md](balancer-todo.md), [future-todo.md](future-todo.md).
 

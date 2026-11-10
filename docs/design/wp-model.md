@@ -13,7 +13,7 @@ Every building has one key number, the work points (WP) it produces: WP = Base W
 | Kind | Base WP | Effectiveness | What a worker does |
 |---|---|---|---|
 | **Production** (gatherers, workshops) | Zero without workers; the workers' work (W) fills it | Most upgrades and mods raise this: the usual way a production building grows | Adds W to Base WP |
-| **Prestige** | Per building: some buildings raise Base WP, some raise Effectiveness. The card says which. A built building keeps a base value unstaffed (D-0490) | Per building | Per building |
+| **Prestige** | Per building: some buildings raise Base WP, some raise Effectiveness. The card says which. A built building keeps a base value unstaffed (D-0490, D-0500) | Per building (`PRESTIGE_RAISES`, D-0501) | Per building |
 | **Morale** (need buildings) | Goods consumption mostly feeds Base WP directly: what the mercs eat, drink, wear and use each week, by tier, variety and quantity. Supplying Food through the Mess Hall gives Base WP, not Effectiveness. The building keeps its base value unstaffed (D-0490) | Raised by upgrades, but rarely and at a high price: Morale comes mainly from consumption | A worker adds Base WP (designer, correcting D-0490 item 3, which said a worker raised Effectiveness) |
 
 ## Rules
@@ -21,15 +21,20 @@ Every building has one key number, the work points (WP) it produces: WP = Base W
 1. A Morale or Prestige building stands for something as soon as it is built; staffing adds to it (D-0490).
 2. A Morale building's core job is to unlock its need; the goods consumed give the Morale (D-0490, Song of Syx; [base.md](base.md) "Morale: the six needs").
 3. The number each rule produces is the engine's, tuned by the balancer (BT-014); the sizes of a Morale worker's addition and of an Effectiveness upgrade on a Morale building are open for it.
-4. The refactor keeps today's numbers at the default settings (a golden check), then the balancer re-benches.
+4. The refactor kept today's numbers at the default settings (a golden check, E-0161) except the Prestige standing base (E-0162); the balancer re-benches (BT-014).
 5. Effect lines on Research nodes are made from data: each node says whether it raises Base WP or Effectiveness, by how much, and of what.
 
-## Today's engine (before the refactor)
+## Today's engine (built: D-0499 to D-0502)
 
-Built already (D-0495): a Morale building (the five needs, not the Terror dreads) serves its goods the moment it is built and lit, with nobody home; a worker adds the service points.
+One function, `buildingWp(s, name)` in `engine/base/wp.ts`, returns `{ base, eff, wp, work, parts }` for every building, `wp = base × eff`:
 
+- **Base:** the workers' work Σ W × (1 + worker mods) (a production building: zero without workers); a building without a Job stands for 1; a built Prestige building adds its standing value `P.prestige.standingBase` (0.1 WP, D-0500) to its workers' work, and a Base-raising Prestige building (Colosseum, Garden, Guild Hall, Salon, Zoo: `PRESTIGE_RAISES`, D-0501) grows that standing value with each tier step.
+- **Eff:** (1 + building mods: gold levels, tier steps, running toggles, relic) × the building's Prestige-short efficiency. Prestige dimming scales everything the building makes, standing value included.
+- **parts:** one line per present worker (or the Standing line), each non-zero mod, and the Prestige-short factor, base first: the tooltip lists them.
 
-Output = Σ W × (1 + worker mods) × (1 + building mods) × the Prestige-short efficiency; Prestige buildings produce nothing unstaffed; Morale scores items by tier × the building's efficiency plus service points of ¼ of the workers' output ([base.md](base.md)). The refactor makes one function, `buildingWp`, return `{ base, eff, wp, parts }` for every building so output, Prestige, Morale and both UIs read the same figure.
+Who reads it: `runHomeWork` stores it each week (`base.wp`, `base.output` = `wp`); the Prestige share (`prestigeContributions`: the work part is `buildingPerW` × wp ÷ the Job's max slots, so an unstaffed Prestige building gives its standing base's share; the per-tier part and the unique bonus need a worker); next week's projection (`projectedPrestigeWp`, with the toggles the stock covers); the Morale service points (`servicePoints`: wp × `servicePerWp`; the goods consumed stay each merc's own item points in `needScore`, because they differ for every merc); `buildingOutput`'s pre-week fallback; the Job board's per-worker preview (`workerWp`); `buildingKey` (tile and card: `base`, `effMult`, `parts`, `raises`).
+
+Terror (the dreads' buildings) keeps the staffed gate (D-0498). No save compatibility: `base.wp` is new and required.
 
 ## Source
 

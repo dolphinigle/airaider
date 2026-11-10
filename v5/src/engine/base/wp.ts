@@ -3,12 +3,13 @@
 // Morale service points read it, buildingKey and both UIs show it, so the same figure appears everywhere.
 
 import { P } from '../params';
+import { PRESTIGE_RAISES } from '../data';
 import type { BuildingState, GameState, Merc, Wp, WpPart } from '../types';
 import { allUnits } from '../util';
 import { loanedOut } from '../contracts/read';
 import { taughtStudents } from './training';
-import { activeNodes, activeSlots, buildingModParts, jobsOf, nodeEffs, sumMods, workerMods, workerW } from './rules';
-import { goodValue, treeOf, type NodeDef } from './tree';
+import { activeNodes, activeSlots, buildingModParts, jobsOf, nodeEffs, sumMods, tierWeight, workerMods, workerW } from './rules';
+import { goodValue, isPrestigeBuilding, treeOf, type NodeDef } from './tree';
 
 const EPS = 1e-9;
 
@@ -53,7 +54,8 @@ export interface WpOpts {
 /**
  * A building's work points now (D-0492): { base, eff, wp, parts }, wp = base × eff.
  * Base: the workers' work Σ W × (1 + worker mods) (a production building has none without workers); a building without a Job
- * stands for 1 (D-0300: it outputs E alone). Eff: (1 + building mods: gold levels, tier steps, running toggles, relic) × the building's
+ * stands for 1 (D-0300: it outputs E alone); a built Prestige building adds its standing value (`standingBase`: D-0490, it holds
+ * something unstaffed, and a worker adds to it). Eff: (1 + building mods: gold levels, tier steps, running toggles, relic) × the building's
  * Prestige-short efficiency (D-0292). Pure: no state changes.
  */
 export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
@@ -63,14 +65,21 @@ export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
   const st = o.staff ?? staffOf(s, b, o.ctx ?? wpCtx(s), act);
   const mods = buildingModParts(s, b, act, o.run ?? projectedRun(s, b, act, st.raw));
   const E = 1 + sumMods(mods);
-  const base = hasJob ? st.raw : 1;
+  const standing = isPrestigeBuilding(name) ? standingOf(s, b, act) : 0;
+  const base = hasJob ? standing + st.raw : 1;
   const job = jobs.find(j => j.kind === 'worker');
   const parts: WpPart[] = [
+    ...(standing > 0 ? [{ label: 'Standing', kind: 'base', value: standing, source: PRESTIGE_RAISES[name] === 'base' ? 'built; grows with each tier step' : 'built, nobody needed' } as WpPart] : []),
     ...(hasJob ? st.present.map((m, i): WpPart => ({ label: m.name, kind: 'base', value: st.powers[i]!, source: `${job!.name} work` })) : [{ label: 'Standing', kind: 'base', value: 1, source: 'the building itself' } as WpPart]),
     ...mods.filter(p => p.value !== 0).map((p): WpPart => ({ ...p, kind: 'eff' })),
     ...(b.eff < 1 - EPS ? [{ label: 'Prestige short', kind: 'eff', value: b.eff, source: `dimmed to ${Math.round(b.eff * 100)}%` } as WpPart] : []),
   ];
   return { base, eff: E * b.eff, wp: base * E * b.eff, work: hasJob ? st.raw : 0, parts };
+}
+
+/** A built Prestige building's Base WP with nobody working (D-0500, D-0501): P.prestige.standingBase, times the tier steps run when the building raises Base WP. */
+function standingOf(s: GameState, b: BuildingState, act: Record<string, number>): number {
+  return P.prestige.standingBase * (PRESTIGE_RAISES[b.name] === 'base' ? tierWeight(act, nodeEffs(s, b)) : 1);
 }
 
 /** One worker's share of a Job's work points as runHomeWork would count it now, toggles not counted (the Job board's and Building card's preview). */

@@ -208,6 +208,7 @@ describe('the key-number gauge (research-screen.md "The WP gauge")', () => {
     for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== server.id);
     run(s, { t: 'assign', unit: server.id, building: 'Mess Hall', job: 0 });
     run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
+    for (const e of s.base.prestige.entries) e.cost = 0; // the mark is the undimmed value: no Prestige shortage (the standing base of D-0500 moved a knife-edge one)
     const full = gaugeScale(s, 'Mess Hall');
     expect(full).toBeGreaterThanOrEqual(keyValue(s, 'Mess Hall'));
     const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!;

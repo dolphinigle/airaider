@@ -6,7 +6,7 @@
 // order things happen; randomness only from s.rng. Choices: one per legal action on the screens this module owns
 // (base, jobs, building, dorm, cells, needs, research), ids from its prefixes (ARCHITECTURE.md "Choice ids").
 //
-// Files: training.ts (the Training Ground's trainer slots, student places and programs, D-0414), tree.ts (data-derived: trees, costs, goods' values, need items), rules.ts (reading state: active nodes, mods,
+// Files: training.ts (the Training Ground's trainer slots, student places and programs, D-0414), tree.ts (data-derived: trees, costs, goods' values, need items), wp.ts (buildingWp, D-0499: the one work-point function), rules.ts (reading state: active nodes, mods,
 // efficiency, eligibility, relic slots), week.ts (the week hooks), actions.ts (choices and commands).
 
 import { P } from '../params';

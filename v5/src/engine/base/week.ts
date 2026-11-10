@@ -251,10 +251,11 @@ export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.
   };
   for (const b of bs) {
     if (!isPrestigeBuilding(b.name)) continue;
-    const out = wps[b.name]?.wp ?? 0;
-    if (out <= 0) continue; // D-0300: unstaffed, it holds nothing
+    const w = wps[b.name], out = w?.wp ?? 0;
+    if (out <= 0) continue; // dimmed to 0%, or not run yet
     const max = jobsOf(b.name)[0]?.max ?? 1;
-    const tier = pr.buildingPerTier * tierWeight(activeNodes(s, b), nodeEffs(s, b)) * b.eff, work = (pr.buildingPerW * out) / max;
+    // D-0500: unstaffed it holds only the share of its standing base (a work-point share); the tier part is a worker's (D-0300)
+    const tier = w!.work > 0 ? pr.buildingPerTier * tierWeight(activeNodes(s, b), nodeEffs(s, b)) * b.eff : 0, work = (pr.buildingPerW * out) / max;
     const main = tier + work; // each tier step at its node's efficiency (D-0292)
     const x = bonusStat(s, b.name), k = pr.bonusK[b.name];
     // D-0300: soft-capped near 20% of the building's max, never its biggest source (capped at the building's own Prestige)
