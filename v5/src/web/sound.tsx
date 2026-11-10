@@ -231,10 +231,10 @@ export function SoundControl() {
   const off = p.muted || p.volume <= 0;
   return (
     <span className={`snd ${off ? 'off' : ''}`}>
-      <button type="button" className="btn small snd-btn" data-sfx="" aria-pressed={off} aria-label={off ? 'Sound off: turn on' : 'Sound on: mute'}
+      <button type="button" className="btn small" data-sfx="" aria-pressed={off} aria-label={off ? 'Sound off: turn on' : 'Sound on: mute'}
         data-tip={off ? 'Sound off\nPress to turn on' : 'Sound on\nPress to mute'}
         onClick={() => { setSoundPrefs({ muted: !off, volume: p.volume <= 0 ? 0.5 : p.volume }); if (off) setTimeout(() => sfx('click'), 30); }}>
-        <span className="emo">{off ? '🔇' : p.volume < 0.4 ? '🔈' : p.volume < 0.75 ? '🔉' : '🔊'}</span>
+        <span>{off ? '🔇' : p.volume < 0.4 ? '🔈' : p.volume < 0.75 ? '🔉' : '🔊'}</span>
       </button>
       <input type="range" className="snd-vol" min={0} max={100} step={5} value={Math.round(p.volume * 100)} aria-label="Volume" data-tip={`Volume\n${Math.round(p.volume * 100)}%`}
         onChange={e => setSoundPrefs({ volume: Number(e.target.value) / 100, muted: false })}

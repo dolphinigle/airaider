@@ -68,6 +68,7 @@ function NeedDial({ s, need, selected, onOpen }: { s: GameState; need: string; s
     ...(b ? k.tip.slice(1) : []),
     ...goods,
     served.length > 6 ? `+${served.length - 6} more` : null,
+    free ? `met free by the week's event: every item on, nothing drawn` : null, // D-0406
     drain > 1 && !free ? `this week's event: draws ×${num(drain)}` : null,
     ...needNotes(s, need).map(gameWords),
   ];
@@ -77,6 +78,7 @@ function NeedDial({ s, need, selected, onOpen }: { s: GameState; need: string; s
         <ScoreDial frac={all.length ? served.length / all.length : 0} score={num(sc.projected)} tone={short ? 'bad' : isDread(need) ? 'terror' : 'morale'} />
         <span className="nd-icon" aria-hidden="true">{icon}</span>
         {short && <span className="nd-badge"><Badge kind="short" tip={[`${need} not served`]} /></span>}
+        {!short && free && <span className="nd-badge"><Badge kind="new" tip={[`${need} met free this week`]} /></span>}
         {!short && drain > 1 && !free && <span className="nd-badge"><Badge kind="warn" tip={[`draws ×${num(drain)} this week`]} /></span>}
       </span>
       {moved && <span className="nd-delta"><Delta from={sc.now} to={sc.projected} /></span>}

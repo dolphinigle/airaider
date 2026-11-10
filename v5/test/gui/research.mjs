@@ -56,6 +56,8 @@ for (const width of [1280, 1024, 420]) {
     await page.waitForSelector(`[data-testid="rs-tree"][data-building="${b}"]`);
   };
   const gold = () => page.locator('[data-testid="rs-top"] .k-chip .k-n').first().innerText();
+  /** the Library's cell opens Research: its plaque (on a phone the worker slots cover the picture's centre) */
+  const openLibrary = () => page.locator('[data-building="Library"] .bc-plaque b').first().click();
   /** Back until the base grid shows */
   const toBase = async () => { for (let i = 0; i < 4 && !(await page.locator('.tile').count()); i++) { await click('.shead button:has-text("Back"), .shead button:has-text("←")'); await page.waitForTimeout(150); } };
 
@@ -84,7 +86,7 @@ for (const width of [1280, 1024, 420]) {
     await page.waitForSelector('.tile');
     await page.evaluate(() => localStorage.removeItem('airaider.v5.research'));
   }
-  await click('[data-door="research"]');
+  await openLibrary();
   await page.waitForSelector('.research');
 
   // 1. the first glance: a building's tree, the Ready strip, the Prestige gauge, the goals
@@ -191,7 +193,7 @@ for (const width of [1280, 1024, 420]) {
 
   // 10. a Research buy picks the building's Build node next; a Build buy plays the reveal card (desktop: the side panel's Buy)
   if (!phone) {
-    if (!(await page.locator('.research').count())) { await toBase(); await click('[data-door="research"]'); await page.waitForSelector('.research'); }
+    if (!(await page.locator('.research').count())) { await toBase(); await openLibrary(); await page.waitForSelector('.research'); }
     const rnode = page.locator('[data-testid="rs-tree"] .rs-node.st-ready[data-node="research"]');
     const bnode = page.locator('[data-testid="rs-tree"] .rs-node.st-ready[data-node="build"]');
     let built = false;
@@ -262,7 +264,7 @@ for (const width of [1280, 1024, 420]) {
   await page.reload();
   await page.locator('button:has-text("Continue")').first().click();
   await page.waitForSelector('.tile');
-  await page.locator('[data-door="research"]').first().click();
+  await page.locator('[data-building="Library"] .bc-plaque b').first().click(); // the plaque: the worker slots cover the picture on a phone
   await page.waitForSelector('.research');
   const b = (await page.locator('.rs-rb.st-open').evaluateAll(els => els.map(e => e.getAttribute('data-rail'))))[0];
   if (!b) check(false, 'a building is open to research in the rich copy');
