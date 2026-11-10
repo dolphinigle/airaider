@@ -37,6 +37,14 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 - **Art specs:** reread the earlier runs' prompt lessons (E-0041 README, findings.md) before writing any.
 - **Compaction or handover:** when the designer says "ready to compact" (or a session must end mid-task), write the live state to `docs/NOW.md` (task in flight, open questions, next step, files and IDs in play), commit, then reply "ready". On resuming, re-read NOW.md and the files it names before acting.
 - Throwaway prototype: design-learning per hour beats robustness. Fun before balance.
+- **The pressure principle (designer, 2026-11-10):** like RimWorld and Song of Syx, the player is never really comfortable: there is always something to do, to want, to fix. A balance pass that ends with the player idle, rich or safe has failed, whatever the pass lines say.
+
+## Who thinks, who builds (designer, 2026-11-10)
+- **The coordinator (the main Claude session) only coordinates**: it holds the goal, briefs agents, checks their returns against the goal, records, merges and talks to the designer. It does not do the thinking work or the bulk implementation itself.
+- **Fable (the newest available, the designer calls it 5.2; `model: 'fable'` on the Agent tool) does the THINKING**: every design, plan, structure, balance-lever review, critique, mock or test design and "what should we do about X". The designer: "it is noticeably better at designing." Ask Fable whenever there is a design or plan to make or check, before building it. It is expensive, so give it read-only briefs with a clear question and a word limit; it returns designs, rulings to recommend, mocks and test plans, never edits the repo or runs benches. Resume the same Fable agent with SendMessage for follow-ups (it keeps its context).
+- **Opus does the IMPLEMENTING and the manual work**: writing code and tests, benches, GUI scripts, records upkeep, merges of agreed work, as workflow agents or subagents (omit `model`). Opus builds what a Fable design says; a Fable review checks the result when the design was subtle.
+- Sonnet and Haiku stay the lab writer standing in for GPT (never judges).
+- A design is the designer's ruling only when they accept it (decision records); Fable's output is a recommendation that Claude records as `decided-by: claude` when the designer left it to Claude, and puts to the designer when it is a core design change.
 
 ## Playtesting and the text UI
 - **Every player-facing feature ships in the text UI** (`v5/src/cli/`) in the same change as the GUI. Playtest by playing the text UI (`npm run -s cli -- …`), never by simulating a UI you can't drive. If the text UI can't show something, fix the text UI.
