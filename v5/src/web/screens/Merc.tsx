@@ -6,7 +6,7 @@
 // every other listed choice in the ⋯ menu. Thralls use the same card (Terror for Morale). Numbers come from engine reads
 // (levelGate, levelUpPreview, moraleParts, xpBar, skillBar, power, fightMerc, attrText, attrEffects, starUpRows, costView, hungerStatus, captivePrice).
 
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ABILITIES, ATTRS, JOBS, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import {
@@ -345,7 +345,7 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
  * XP and Morale toward the next level, HP, the five attributes, the skill bars, traits and injuries. Display only; `open` is the full
  * card, `onClose` the × of a pinned one. The same parts as the card, nothing new to compute.
  */
-export function MercInspect({ s, m, open, onClose }: { s: GameState; m: Merc; open?: () => void; onClose?: () => void }) {
+export function MercInspect({ s, m, open, onClose, actions }: { s: GameState; m: Merc; open?: () => void; onClose?: () => void; actions?: ReactNode }) {
   const job = jobOf(s, m.id), away = awayIds(s).includes(m.id), noCs: Choice[] = [];
   return (
     <div className={`mi tier${Math.min(5, unitStar(m))}`} data-testid="inspect" data-unit={m.id}>
@@ -368,7 +368,7 @@ export function MercInspect({ s, m, open, onClose }: { s: GameState; m: Merc; op
         <Attrs m={m} />
         <Skills s={s} cs={noCs} send={() => undefined} m={m} max={4} />
         <Traits s={s} m={m} />
-        {open && <button type="button" className="btn sm mi-open" data-testid="inspect-open" onClick={open}>Open card ▸</button>}
+        {(actions || open) && <div className="mi-acts">{actions}{open && <button type="button" className="btn sm mi-open" data-testid="inspect-open" onClick={open}>Open card ▸</button>}</div>}
       </div>
     </div>
   );

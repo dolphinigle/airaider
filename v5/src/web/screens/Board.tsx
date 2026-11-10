@@ -7,16 +7,17 @@ import { useState, type ReactNode } from 'react';
 import type { Choice, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
-  NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, levelGate, loansOf, maxHp, nextSquadStep, power, questGold,
-  shownSquad, targetingOpen, ticketShown, xpToNext,
+  NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, loansOf, maxHp, nextSquadStep, power, questGold,
+  shownSquad, targetingOpen, ticketShown,
 } from '../../engine/index';
 import { BATTLE_MOD } from '../../ai/prompts/common';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
-import { StarRow, TicketChips, WhoIcons, starNum } from '../icons';
-import { Badge, Chip, Dock, Drawer, Gauge, NodeChip, Panel, Pips, PortraitCard, Ring, ScreenHead, Slot, Tabs, num, tip, type BadgeSpec } from '../kit';
+import { StarRow, TicketChips, starNum } from '../icons';
+import { Badge, Chip, Dock, NodeChip, Pips, PortraitCard, Ring, ScreenHead, Slot, Tabs, num, tip, type BadgeSpec } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
+import { Inspector, hoverProps, useInspect, type Inspect } from './Inspector';
 import './board.css';
 
 type Send = ScreenProps['send'];
@@ -30,11 +31,6 @@ export function jobText(s: GameState, id: string): string {
 }
 
 /** The drawer's Job line: the building alone when it has one Job (its name says nothing more), else the Job @ the building. */
-function jobLine(s: GameState, id: string): string {
-  const j = jobOf(s, id);
-  if (!j) return '💤 no Job';
-  return (JOBS[j.building]?.length ?? 0) > 1 ? jobText(s, id) : j.building;
-}
 
 /** The squad an estimate is shown for: the engine's shownSquad, the same squad the text UI's board odds rate. */
 const squadFor = (s: GameState, q: Quest): string[] => shownSquad(s, q);
@@ -163,8 +159,8 @@ const mercActs = (cs: Choice[], m: Merc, on: boolean): MercActs => ({
 const typesOf = (s: GameState, m: Merc): Set<string> => new Set(fightMerc(s, m, m.hp).abilities.filter(a => !a.weak).map(a => a.damageType));
 
 /** One roster tile: the face, its level and stars, the HP bar, ⚔ Power, the quest fit (Weak type, each check skill's level). */
-function Tile({ s, m, q, at, acts, goes, send, away, onInfo }: {
-  s: GameState; m: Merc; q: Quest; at: number; acts: MercActs; goes: Set<string>; send: Send; away: boolean; onInfo: () => void;
+function Tile({ s, m, q, at, acts, goes, send, away, onInfo, ins }: {
+  s: GameState; m: Merc; q: Quest; at: number; acts: MercActs; goes: Set<string>; send: Send; away: boolean; onInfo: () => void; ins: Inspect;
 }) {
   const on = at >= 0, mx = maxHp(m), skills = [...new Set(q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])))];
   const fitsWeak = !!q.weak && typesOf(s, m).has(q.weak);
@@ -173,9 +169,9 @@ function Tile({ s, m, q, at, acts, goes, send, away, onInfo }: {
   if (m.injuries.length) badges.push({ kind: 'hurt', n: m.injuries.length, tip: ['Injuries', ...m.injuries.map(x => x.name)] });
   if (!jobOf(s, m.id) && !away) badges.push({ kind: 'idle', tip: ['No Job', 'idle at home this week'] });
   const lines = [m.name, `Level ${m.level} · ⚔ Power ${power(s, m)}`, `❤ ${m.hp} of ${mx}`, m.wound ? '✚ unhealed: no medicine' : null,
-    on ? (at === 0 ? 'front: takes the hits' : `slot ${at + 1}`) : null, acts.toggle?.label ?? (away ? 'on loan' : on ? null : 'the squad is full'), 'right-click: details'];
+    on ? (at === 0 ? 'front: takes the hits' : `slot ${at + 1}`) : null, acts.toggle?.label ?? (away ? 'on loan' : on ? null : 'the squad is full'), 'hover: the card · right-click or ⋯: pin it'];
   return (
-    <div className={`qb-tile${on ? ' on' : ''}${m.wound ? ' unhealed' : ''}${away ? ' away' : ''}`} data-testid="merc-tile" data-merc={m.id}
+    <div className={`qb-tile${on ? ' on' : ''}${m.wound ? ' unhealed' : ''}${away ? ' away' : ''}`} data-testid="merc-tile" data-merc={m.id} {...hoverProps(ins, m.id)}
       onContextMenu={e => { e.preventDefault(); onInfo(); }}>
       <PortraitCard m={m} size="md" stars selected={on} dim={away} badges={badges} bars={{ hp: { hp: m.hp, max: mx } }}
         keyNumber={<Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />}
@@ -193,47 +189,6 @@ function Tile({ s, m, q, at, acts, goes, send, away, onInfo }: {
         })}
       </span>
     </div>
-  );
-}
-
-/** The old Pick content as a Drawer: abilities, skills, Morale toward the next level, Job; with the tile's own choices. */
-function MercDrawer({ s, m, acts, onClose, send }: { s: GameState; m: Merc | undefined; acts: MercActs; onClose: () => void; send: Send }) {
-  if (!m) return null;
-  const g = levelGate(s, m), mx = maxHp(m);
-  const battle = new Set<string>(m.battle.map(b => b.skill));
-  const skills = Object.entries(m.skills).sort((a, b) => Number(battle.has(b[0])) - Number(battle.has(a[0])) || (b[1]?.star ?? 0) - (a[1]?.star ?? 0) || (b[1]?.level ?? 0) - (a[1]?.level ?? 0));
-  const gmax = Math.max(1, g.need ?? 0, g.morale, g.projected) * 1.25;
-  return (
-    <Drawer open onClose={onClose} title={m.name} testid="merc-drawer">
-      <div className="qb-dhead">
-        <PortraitCard m={m} size="lg" stars name={false} bars={{ hp: { hp: m.hp, max: mx }, xp: { xp: m.xp, need: xpToNext(m) } }} />
-        <span className="qb-dstats">
-          <Chip size="lg" icon="⚔" n={power(s, m)} tip={['⚔ Power']} />
-          <Chip icon="❤" n={`${m.hp}/${mx}`} short={!!m.wound} tip={['HP', m.wound ? '✚ unhealed: no medicine' : null]} />
-          <WhoIcons m={m} />
-          <Gauge tone="morale" value={g.morale} max={gmax} ghost={g.projected} target={g.need ?? undefined} label={g.need != null && g.morale < g.need ? `🙂 ${num(g.morale)} / ${num(g.need)}` : `🙂 ${num(g.morale)}${g.need != null ? ' ✓' : ''}`}
-            tip={['Morale', `now ${num(g.morale)}, after this week ${num(g.projected)}`, g.need != null ? `Lv ${m.level + 1} needs ${num(g.need)}` : 'top level']} />
-          <span className="qb-djob">{jobLine(s, m.id)}</span>
-        </span>
-      </div>
-      <Panel title="Abilities" icon="⚔">
-        <span className="qb-dlist">
-          {m.battle.map(b => <span className="qb-dskill" key={b.skill}><b>{SKILL_ICON[b.skill]} {b.skill}</b><span>{b.name}</span></span>)}
-          {m.weak.map(w => <span className="qb-dskill weak" key={`w:${w.base}`} {...tip(['Weak ability', 'half power'])}><b>{SKILL_ICON[w.base]} {w.base}</b><span>{w.name} · weak</span></span>)}
-        </span>
-      </Panel>
-      <Panel title="Skills" icon="📜">
-        <span className="qb-dlist">{skills.map(([k, v]) => <span className={`qb-dskill${battle.has(k) ? ' battle' : ''}`} key={k}>
-          <b>{SKILL_ICON[k]} {k}</b><span><StarRow n={v?.star ?? 0} size="xs" /> Lv {Math.floor(v?.level ?? 0)}</span>
-        </span>)}</span>
-      </Panel>
-      <div className="row">
-        {acts.toggle && <Act c={acts.toggle} send={send} testid="drawer-toggle">{acts.toggle.cmd.t === 'squad' && (acts.toggle.cmd as { op?: string }).op === 'remove' ? 'Remove' : 'Add'}</Act>}
-        {acts.up && <Act c={acts.up} send={send} testid="drawer-up">↑ Forward</Act>}
-        {acts.lv && <Act c={acts.lv} send={send} testid="drawer-lv">⤒ Level up</Act>}
-        {acts.open && <Act c={acts.open} send={send} testid="drawer-card">Open card</Act>}
-      </div>
-    </Drawer>
   );
 }
 
@@ -295,24 +250,35 @@ function SquadBar({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; se
 
 function Picker({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; send: Send }) {
   const [sort, setSort] = useState<Sort>('power');
-  const [info, setInfo] = useState<string | null>(null);
+  const ins = useInspect();
   const plan = s.quest.plan, loaned = new Set(loansOf(s).map(o => o.unit));
   const goes = new Set(checkPreview(s, q, plan.squad).flatMap(c => (c.unit ? [`${c.skill}:${c.unit}`] : [])));
   const list = [...s.roster.mercs].sort((a, b) => (sort === 'fit' ? fitScore(s, b, q) - fitScore(s, a, q) : 0) || power(s, b) - power(s, a));
-  const im = info ? mercOf(s, info) : undefined;
-  return (
+  const im = ins.unit ? mercOf(s, ins.unit) : undefined, ia = im ? mercActs(cs, im, plan.squad.includes(im.id)) : undefined;
+  // the card's own verbs (the old details drawer's): Add or Remove, Forward, Level up; Open card is the card's own button
+  const actions = im && ia && (
     <>
-      <div className="qb-sort">
-        <Tabs value={sort} onChange={k => setSort(k as Sort)} items={[{ key: 'power', icon: '⚔', label: 'Power' }, { key: 'fit', icon: '🎯', label: 'Fit', tip: ['Fit', 'the Weak type, then the check skills'] }]} />
-      </div>
-      <div className="qb-grid" data-testid="roster-grid">
-        {list.map(m => {
-          const at = plan.squad.indexOf(m.id);
-          return <Tile key={m.id} s={s} m={m} q={q} at={at} acts={mercActs(cs, m, at >= 0)} goes={goes} send={send} away={loaned.has(m.id)} onInfo={() => setInfo(m.id)} />;
-        })}
-      </div>
-      {im && <MercDrawer s={s} m={im} acts={mercActs(cs, im, plan.squad.includes(im.id))} onClose={() => setInfo(null)} send={send} />}
+      {ia.toggle && <Act c={ia.toggle} send={send} kind="small" testid="inspect-toggle">{ia.toggle.cmd.t === 'squad' && (ia.toggle.cmd as { op?: string }).op === 'remove' ? 'Remove' : 'Add'}</Act>}
+      {ia.up && <Act c={ia.up} send={send} kind="small" testid="inspect-up">↑ Forward</Act>}
+      {ia.lv && <Act c={ia.lv} send={send} kind="small go" testid="inspect-lv">⤒ Level up</Act>}
     </>
+  );
+  return (
+    <div className="insp-wrap">
+      <div className="qb-pick">
+        <div className="qb-sort">
+          <Tabs value={sort} onChange={k => setSort(k as Sort)} items={[{ key: 'power', icon: '⚔', label: 'Power' }, { key: 'fit', icon: '🎯', label: 'Fit', tip: ['Fit', 'the Weak type, then the check skills'] }]} />
+        </div>
+        <div className="qb-grid" data-testid="roster-grid">
+          {list.map(m => {
+            const at = plan.squad.indexOf(m.id);
+            return <Tile key={m.id} s={s} m={m} q={q} at={at} acts={mercActs(cs, m, at >= 0)} goes={goes} send={send} away={loaned.has(m.id)} ins={ins} onInfo={() => ins.look(m.id, true)} />;
+          })}
+        </div>
+      </div>
+      <Inspector s={s} unit={ins.unit} pinned={ins.pinned} onClose={ins.close} actions={actions}
+        open={ia?.open ? () => send(ia.open!) : undefined} />
+    </div>
   );
 }
 

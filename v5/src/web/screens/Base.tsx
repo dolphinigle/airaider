@@ -15,7 +15,7 @@ import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Dock, Drawer, IconBtn, NodeCard, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec, type NodeState } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
 import { Rest } from './parts';
-import { MercInspect } from './Merc';
+import { Inspector, hoverProps, useInspect } from './Inspector';
 import { boardOf, dropKey, legalDrops, planDrop, type DropAt } from './jobdrag';
 import type { ScreenProps } from './props';
 import { focusResearch } from '../researchView';
@@ -54,7 +54,7 @@ function DragSlot({ s, at, unit, free = 1, label, away, dnd, open }: { s: GameSt
     </Slot>
   );
   // a mouse over a face shows its card (display: contents keeps the slot's layout)
-  return unit ? <span className="dsl-look" onPointerEnter={e => { if (e.pointerType === 'mouse') dnd.look(unit); }} onPointerLeave={e => { if (e.pointerType === 'mouse') dnd.look(null); }}>{slot}</span> : slot;
+  return unit ? <span className="dsl-look" {...hoverProps(dnd, unit)}>{slot}</span> : slot;
 }
 
 /** A Job's icon on a building with more than one Job (never its name on the cell; the name is in the tip). */
@@ -167,14 +167,7 @@ function targetAt(x: number, y: number): DropAt | null {
  */
 function useJobDrag({ s, cs, act, toast }: Pick<ScreenProps, 's' | 'cs' | 'act' | 'toast'>): Dnd & { ghost: ReactNode; inspect: { unit: string | null; pinned: boolean; close: () => void } } {
   const [hold, setHold] = useState<{ unit: string; drag: boolean } | null>(null);
-  const [pin, setPin] = useState<string | null>(null), [hov, setHov] = useState<string | null>(null);
-  const look = (unit: string | null, pinIt?: boolean): void => { if (pinIt) setPin(unit); else setHov(unit); };
-  useEffect(() => {
-    if (!pin) return;
-    const esc = (e: KeyboardEvent): void => { if (e.key === 'Escape') setPin(null); };
-    window.addEventListener('keydown', esc);
-    return () => window.removeEventListener('keydown', esc);
-  }, [pin]);
+  const ins = useInspect();
   const [over, setOver] = useState<string | null>(null);
   const live = useRef({ s, cs }); live.current = { s, cs };
   const ghost = useRef<HTMLDivElement | null>(null), pos = useRef({ x: 0, y: 0 });
@@ -242,8 +235,8 @@ function useJobDrag({ s, cs, act, toast }: Pick<ScreenProps, 's' | 'cs' | 'act' 
 
   const m = hold?.drag ? unitById(s, hold.unit) : undefined;
   return {
-    held: hold?.unit ?? null, legal, over, grab, tap, look,
-    inspect: { unit: hold?.drag ? null : hov ?? pin, pinned: !hov && !!pin, close: () => setPin(null) },
+    held: hold?.unit ?? null, legal, over, grab, tap, look: ins.look,
+    inspect: { unit: hold?.drag ? null : ins.unit, pinned: ins.pinned, close: ins.close },
     ghost: m ? <div className="dragghost bghost" ref={ghost} style={{ transform: `translate(${pos.current.x}px, ${pos.current.y}px)` }} aria-hidden><PortraitCard m={m} size="xs" level={false} /></div> : null,
   };
 }
@@ -450,28 +443,17 @@ function EmptyPlot({ plot, plots, onBuild }: { plot: number; plots: Plots; onBui
   );
 }
 
-/** The merc card beside the map (the designer: "like in yugioh"): a mouse over a face previews it (it never blocks the map); a tap
- *  pins it (× or Esc closes); on a phone only a tap shows it, in a drawer. "Open card" goes through the Roster door, as the rail's
- *  rows go through the Stock's. */
-function Inspector({ s, cs, send, act, unit, pinned, onClose, narrow }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'> & { unit: string | null; pinned: boolean; onClose: () => void; narrow: boolean }) {
-  const m = unit ? unitById(s, unit) as Merc | undefined : undefined;
-  if (narrow && (!m || !pinned)) return null;
-  if (!m) return <aside className="binspect empty" aria-hidden="true"><span className="mi-hint">🪪 Hover or tap a merc to see its card</span></aside>;
-  const door = byId(cs, 'roster');
-  const open = door ? () => {
-    const r = act(door.cmd), go = r && choices(r.state).find(c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === m.id);
-    if (go) send(go);
-  } : undefined;
-  const card = <MercInspect s={s} m={m} open={open} onClose={pinned ? onClose : undefined} />;
-  if (narrow) return <Drawer open onClose={onClose} title={m.name} icon="🪪" testid="inspect-drawer">{card}</Drawer>;
-  return <aside className={`binspect${pinned ? ' pinned' : ''}`} aria-label={`${m.name}: card`}>{card}</aside>;
-}
-
 export function BaseGrid({ s, cs, send, act, toast, aiWait }: ScreenProps) {
   const [building, setBuilding] = useState(false);
   const [at, setAt] = useState<number | null>(null); // the empty plot the palette was opened from
   const narrow = useNarrow();
   const dnd = useJobDrag({ s, cs, act, toast });
+  // "Open card" goes through the Roster door, as the rail's rows go through the Stock's
+  const door = byId(cs, 'roster'), pinnedId = dnd.inspect.unit;
+  const openCard = door && pinnedId ? () => {
+    const r = act(door.cmd), go = r && choices(r.state).find(c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === pinnedId);
+    if (go) send(go);
+  } : undefined;
   const plots = usePlots({ s, act, toast });
   const map = basePlots(s);
   const hitBuildings = new Set(eventBanner(s).map(b => b.target.building)); // D-0406: the banner's building is outlined
@@ -501,7 +483,7 @@ export function BaseGrid({ s, cs, send, act, toast, aiWait }: ScreenProps) {
           </div>
           <Rest cs={cs} send={send} handled={['build', 'endWeek']} skip={[...shown]} />
         </div>
-      <Inspector s={s} cs={cs} send={send} act={act} unit={dnd.inspect.unit} pinned={dnd.inspect.pinned} onClose={dnd.inspect.close} narrow={narrow} />
+        <Inspector s={s} unit={dnd.inspect.unit} pinned={dnd.inspect.pinned} onClose={dnd.inspect.close} open={openCard} />
       </div>
       {(plots.placing || plots.moving) && <div className="bplace" data-testid="placing" role="status">
         <span>{plots.placing ? `🔨 ${(plots.placing.cmd as { building?: string }).building ?? ''}: pick a plot` : `✥ ${plots.moving}: pick a plot`}</span>
