@@ -11,7 +11,7 @@ import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ABILITIES, ATTRS, JOBS, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import {
   P, ELEMENT_GLYPH, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
-  findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
+  findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, voiceExamples, wage, worthOf, type StarUpRow,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
@@ -89,10 +89,32 @@ function Bio({ m, voice = false }: { m: Merc; voice?: boolean }) {
 
 // ------------------------------------------------------------ the level block
 
+/** D-0541 (RimWorld's mood list): where the Morale (Terror) after this week comes from, one row a source (moraleSources), the
+ * total, and the next level's need with the shortfall. Opened by the level block's gauge, on the card and the inspector alike. */
+function MoraleList({ s, m, at, onClose }: { s: GameState; m: Merc; at: HTMLElement | null; onClose: () => void }) {
+  const ms = at ? moraleSources(s, m) : null;
+  const sg = (v: number): string => (Math.abs(v) < 0.05 ? '0' : `${v > 0 ? '+' : '−'}${num(Math.abs(v))}`);
+  return (
+    <Popover anchor={at} open={!!at} onClose={onClose} title={ms?.stat ?? 'Morale'} testid="morale-list">
+      {ms && <div className="mc-ml">
+        {ms.rows.map(r => (
+          <div key={`${r.kind}-${r.label}`} className={`mc-mlrow ${r.value > 0.04 ? 'up' : r.value < -0.04 ? 'down' : 'zero'}`} data-testid="morale-row" {...tip([r.label, ...r.tip])}>
+            <span className="mc-mlic" aria-hidden="true">{r.icon}</span>
+            <span className="mc-mlname">{r.label}{r.value <= 0.04 && r.value >= -0.04 && r.tip[0] ? <small className="mc-mlwhy">{r.tip[0]}</small> : null}</span>
+            <b className="mc-mlv">{sg(r.value)}</b>
+          </div>
+        ))}
+        <div className="mc-mlrow total" data-testid="morale-total" {...tip(['Total', 'after this week as planned', `now ${num(ms.now)}`])}><span className="mc-mlic" aria-hidden="true">{ms.stat === 'Terror' ? '⛓' : '🙂'}</span><span className="mc-mlname">Total</span><b className="mc-mlv">{num(ms.total)}</b></div>
+        <div className="mc-mlneed" data-testid="morale-need">{ms.need == null ? 'Top level' : `Lv ${ms.level + 1} needs ${num(ms.need)}${ms.short > 0 ? ` · ${num(ms.short)} short` : ' ✓'}`}</div>
+      </div>}
+    </Popover>
+  );
+}
+
 /** XP, then Morale (Terror) toward the next level: its target tick, this week's ghost; Level up glowing, or 🔒 with the missing piece. */
 function LevelBlock({ s, m, lv, send }: { s: GameState; m: Merc; lv?: Choice; send: Send }) {
   const g = levelGate(s, m), x = g.xp, terror = g.stat === 'Terror', icon = terror ? '⛓' : '🙂';
-  const parts = moraleParts(s, m);
+  const parts = moraleParts(s, m), [at, setAt] = useState<HTMLElement | null>(null);
   const short = g.need != null && g.morale < g.need;
   const moraleTip = [
     g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, g.need != null ? `Lv ${m.level + 1} needs ${num(g.need)}` : 'top level',
@@ -107,10 +129,11 @@ function LevelBlock({ s, m, lv, send }: { s: GameState; m: Merc; lv?: Choice; se
       <Gauge tone="xp" value={x.need == null ? 1 : x.xp} max={x.need ?? 1} label={x.need == null ? 'top' : x.full ? 'full' : `${num(x.xp)} / ${num(x.need)}`}
         tip={['XP', x.need == null ? 'top level' : `${num(x.xp)} of ${num(x.need)} for Lv ${m.level + 1}`, x.why || null]} />
       <span className="mc-gl" aria-hidden="true">{icon}</span>
-      <span className={`mc-morale${terror ? ' terror' : ''}`} data-testid="morale-gauge">
+      <button type="button" className={`mc-morale${terror ? ' terror' : ''}`} data-testid="morale-gauge" aria-label={`${g.stat}: where it comes from`} onClick={e => setAt(e.currentTarget)}>
         <Gauge tone={terror ? 'terror' : 'morale'} size="lg" value={g.morale} max={gateMax(g.need, g.morale, g.projected)} ghost={g.projected}
           target={g.need ?? undefined} label={g.need == null ? num(g.morale) : short ? `${num(g.morale)} / ${num(g.need)}` : `${num(g.morale)} ✓`} tip={moraleTip} />
-      </span>
+      </button>
+      <MoraleList s={s} m={m} at={at} onClose={() => setAt(null)} />
       <span className="mc-lvbtn">
         {g.ready && lv ? <ChoiceBtn c={lv} send={send} kind="go mc-glow" more={up ? [d('❤', up.hp), !m.thrall && d('🪙', up.wage), !m.thrall && d('⚔', up.power)] : undefined}>⤒ Level up</ChoiceBtn>
           : missing ? <span className="mc-lock" data-testid="level-lock" {...tip([`Lv ${m.level + 1}`, x.why || (g.blockedBy === 'xp' ? 'XP not full yet' : `needs ${g.stat} ${num(g.need ?? 0)}`)])}>🔒 {missing}</span>

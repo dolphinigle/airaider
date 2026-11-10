@@ -5,7 +5,7 @@ import { ABILITIES, ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../
 import {
   P, voiceExamples, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
-  equipText, hungerStatus, levelUpPreview, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines,
+  equipText, hungerStatus, levelUpPreview, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
 
@@ -37,6 +37,17 @@ function levelUpLine(s: GameState, m: Merc): string[] {
   return [`  Level up to ${u.level}: ${[d('HP', u.hp), ...(m.thrall ? [] : [d('wage', u.wage), d('Power', u.power)])].join(' · ')}`];
 }
 
+/** D-0541: the GUI's Morale list (RimWorld's mood tab) as text: one row a source after this week, the total, the next level's need. */
+function moraleLines(s: GameState, m: Merc): string[] {
+  const ms = moraleSources(s, m), sg = (v: number): string => (Math.abs(v) < 0.05 ? '0' : `${v > 0 ? '+' : '-'}${r1(Math.abs(v))}`);
+  const tips = (r: MoraleRow): string => r.tip.join(', ');
+  return [
+    `  ${ms.stat} after this week, where it comes from:`,
+    ...ms.rows.map(r => `    ${r.icon} ${r.label} ${sg(r.value)}${tips(r) ? ` (${tips(r)})` : ''}`),
+    `    Total ${r1(ms.total)}${ms.need == null ? ' (top level)' : ` · Lv ${ms.level + 1} needs ${r1(ms.need)}${ms.short > 0 ? ` (${r1(ms.short)} short)` : ' ✓'}`}`,
+  ];
+}
+
 /** The merc card (ui-ai.md screen table): everything on the card as text. */
 function mercCard(s: GameState, m: Merc): string[] {
   const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k)); // D-0332: battle skills sit in the skills list too
@@ -44,6 +55,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     mercLine(s, m),
     `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · ${gateText(s, m)} · wage ${wage(m)} · joined week ${m.joined}`,
     ...(xpBar(m).why ? [`  XP bar (D-0390, one level held): ${xpBar(m).why}`] : []),
+    ...moraleLines(s, m),
     ...levelUpLine(s, m),
     ...hungerStatus(m).map(h => `  ${h.text} (D-0426, D-0449)`),
     `  ${m.backstory}`,

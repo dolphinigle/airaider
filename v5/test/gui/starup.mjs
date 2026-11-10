@@ -1,5 +1,5 @@
 // GUI check, Skill Star-up (D-0474, D-0308, D-0468): loads the save `npx tsx test/gui/starup-save.ts <dir>` writes. Opens the first
-// merc's card from the Roster: the Skill Star-up box shows each skill's next star and cost, a dear step waits (short of gold or
+// merc's card from the Roster: the Morale gauge opens the Morale list (D-0541, also from the board's pinned card); the Skill Star-up box shows each skill's next star and cost, a dear step waits (short of gold or
 // goods), a cheap one is bought (its toast, the gold drops); then phone width.
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/starup.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
@@ -37,6 +37,19 @@ await page.waitForSelector('.tile');
 await page.locator('[data-door="roster"]').first().click();
 await page.locator('[data-testid="roster-card"] .k-pc.press').first().click(); // the Roster's cards open the merc card
 await page.waitForSelector('[data-testid="skills"] [data-testid="starup"]');
+// D-0541: the Morale gauge opens the Morale list (RimWorld's mood tab): a row a source, the total, the next level's need
+await page.locator('[data-testid="morale-gauge"]').first().click();
+const ml = page.locator('[data-testid="morale-list"]');
+await ml.waitFor();
+check((await ml.locator('[data-testid="morale-row"]').count()) >= 6, 'the Morale list has a row a need');
+check(/not built/.test(await ml.innerText()), 'a need with no building shows why it is 0');
+check(/Total/.test(await ml.locator('[data-testid="morale-total"]').innerText()), 'the Morale list ends with the total');
+check(/Lv \d+ needs|Top level/.test(await ml.locator('[data-testid="morale-need"]').innerText()), "the Morale list names the next level's need");
+await page.waitForTimeout(300); // the popover's fade-in
+await shot('merc-morale-list', false);
+await page.keyboard.press('Escape');
+await page.waitForTimeout(150);
+check((await ml.count()) === 0, 'Esc closes the Morale list');
 const box = page.locator('[data-testid="skills"]');
 const rows = box.locator('[data-testid="starup"]'); // the ⬆ at each skill bar's end
 check((await rows.count()) >= 3, 'the Skill Star-up box lists each skill below 5★');
@@ -53,6 +66,19 @@ const goldAfter = await page.locator('header.gamebar').innerText();
 check(goldBefore !== goldAfter, 'buying a step spends gold (the top bar changes)');
 check(/rises to/.test(await page.locator('body').innerText()), 'the step lands (its toast)');
 await shot('merc-starup-bought');
+// the same list from the quest board's pinned inspector card (one component)
+await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('airaider.v5.save')); s.screen = { name: 'board' }; localStorage.setItem('airaider.v5.save', JSON.stringify(s)); });
+await page.reload();
+await page.locator('button:has-text("Continue")').first().click();
+await page.locator('button[data-testid="poster"]').first().click(); // pick a quest: the squad picker's tiles show
+await page.locator('[data-testid="tile-info"]').first().click();     // the tile's ⋯ pins its merc's card
+const ins = page.locator('[data-testid="inspect"]');
+await ins.waitFor();
+await ins.locator('[data-testid="morale-gauge"]').click();
+check((await page.locator('[data-testid="morale-list"] [data-testid="morale-row"]').count()) >= 6, 'the pinned inspector card opens the same Morale list');
+await page.waitForTimeout(300);
+await shot('board-inspect-morale-list', false);
+await page.keyboard.press('Escape');
 await page.setViewportSize({ width: 390, height: 844 });
 await shot('merc-starup-phone');
 const wide = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
