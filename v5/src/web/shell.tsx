@@ -3,7 +3,7 @@
 // and one ⚙ that opens the settings drawer: the AI writer (D-0322), the AI log, sound and the saves), the resource rail (the rations
 // and the Goods, D-0483 and D-0484), the start screen, a rare find's card and the toasts made from the events' typed fields.
 
-import { useEffect, useRef, useState, type Dispatch, type ReactNode, type SetStateAction } from 'react';
+import { Fragment, useEffect, useRef, useState, type Dispatch, type ReactNode, type SetStateAction } from 'react';
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { NEED_GLYPH, choices, findView, goodsView, levelGate, levelSummary, mainScreen, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
@@ -275,15 +275,39 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
     return n;
   });
 
+  const line = new Map(view.goods.map(x => [x.good, x]));
+  // A drawn good as a named row under its ration: icon, name, stock, this week's change, the weeks left only when low.
+  const goodRow = (good: string) => {
+    const x = line.get(good), stock = x?.stock ?? s.stock[good] ?? 0, low = !!x?.low || stock <= 1e-9;
+    return (
+      <Row key={good} press={toStock ? () => toStock(good) : null} className={`rp-row rp-sub-row${low ? ' low' : ''}`} testid={`rgood-${good}`}
+        lines={[cap(good), `${r1(stock)} in stock`, ...(x ? weekLine(plan, x.net, x.weeks) : []), x && `from ${x.madeAt}`, toStock && 'Press for the Stock']}>
+        <span className="rp-ic" aria-hidden="true">{goodIcon(good)}</span><span className="rp-name">{cap(good)}</span>
+        <b className="rp-n">{r1(stock)}</b>{plan && x && <Change c={x.net} />}{x && <Weeks w={x.weeks} low={x.low} />}
+      </Row>
+    );
+  };
   const rationRows = rations.map(r => {
     const g = r.goods[0], name = label(r.need, r.goods), one = r.goods.length === 1; // a ration of several goods shows its need's glyph
     const lines = [name, `${r1(r.stock)} in stock`, ...weekLine(plan, r.change, r.weeks), r.goods.length > 1 && r.goods.map(cap).join(', '),
       'each merc draws a ration a week', r.need === 'Medicine' && (r.out ? 'every Medicine good is out: the wounded stay wounded' : 'heals the wounded'), r.note, toStock && g && 'Press for the Stock'];
-    return (
-      <Row key={r.need} press={toStock && g ? () => toStock(g) : null} className={`rp-row rp-ration${r.low ? ' low' : ''}`} testid={`ration-${r.need}`} lines={lines}>
+    const row = (
+      <Row press={toStock && g ? () => toStock(g) : null} className={`rp-row rp-ration${r.low ? ' low' : ''}`} testid={`ration-${r.need}`} lines={lines}>
         <span className="rp-ic" aria-hidden="true">{one ? goodIcon(g!) : NEED_GLYPH[r.need] ?? goodIcon('')}</span><b className="rp-n">{r1(r.stock)}</b>
         {plan && <Change c={r.change} />}<Weeks w={r.weeks} low={r.low} />{r.out && <span className="rp-out">OUT</span>}
       </Row>
+    );
+    if (narrow || !r.goods.length) return <Fragment key={r.need}>{row}</Fragment>; // the strip is one line; its goods are in the 📦 drawer
+    const key = `ration-${r.need}`, pick = picked[key], isOpen = pick && pick.short === r.low ? pick.open : r.low; // opens by itself while short (as the Goods groups do)
+    return (
+      <div key={r.need} className={`rp-rgroup${isOpen ? ' open' : ''}`} data-testid={`rgroup-${r.need}`}>
+        {row}
+        <button type="button" className="rp-rtoggle" aria-expanded={isOpen} data-testid={`rtoggle-${r.need}`} onClick={() => setGroup(key, !isOpen, r.low)}
+          {...tip([`${name}: ${r.goods.map(cap).join(', ')}`, isOpen ? 'Press to close' : 'Press to see each good'])}>
+          <span aria-hidden="true">{isOpen ? '▾' : '▸'}</span>
+        </button>
+        {isOpen && <div className="rp-rlist">{r.goods.map(goodRow)}</div>}
+      </div>
     );
   });
   const goodChip = (x: GoodLine) => (

@@ -77,6 +77,13 @@ button.tb-block:hover { background: var(--dark-2); }
 .rp-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .rp-n { font: 700 var(--t-sm) var(--mono); font-variant-numeric: tabular-nums; text-align: right; }
 .rp-ration .rp-n { text-align: left; }
+.rp-rgroup { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+.rp-rgroup > .rp-rlist { grid-column: 1 / -1; }
+.rp-rtoggle { width: 28px; min-height: 28px; border: 0; background: none; color: var(--gold); font: inherit; cursor: pointer; }
+.rp-rtoggle:hover, .rp-rtoggle:focus-visible { background: var(--brass-soft); }
+.rp-rlist { display: grid; padding: 0 0 var(--s1) var(--s2); background: var(--brass-soft); }
+.rp-sub-row { grid-template-columns: var(--i-md) minmax(0, 1fr) auto auto auto; gap: var(--s1); padding-inline: var(--s2); font-size: var(--t-sm); }
+.rp-sub-row .rp-n { text-align: right; }
 .rp-d { font: 600 var(--t-xs) var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .rp-d.up { color: var(--ok); }
 .rp-d.down { color: var(--bad); }
