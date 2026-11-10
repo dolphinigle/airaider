@@ -8,7 +8,7 @@
 import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import type { SkillName } from '../../engine/data';
-import { canLevelUp, freePens, freeRooms, housingFull, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText } from '../../engine/index';
+import { canLevelUp, levelNote, freePens, freeRooms, housingFull, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
 import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { Rest } from './parts';
@@ -96,6 +96,20 @@ function SkillXp({ m, k }: { m: Merc; k: string }) {
   );
 }
 
+/** Ready to level up (glowing), or held by Morale (the numbers and next week's projection); nothing while the XP bar is still filling. */
+function LevelLine({ s, m }: { s: GameState; m: Merc }) {
+  const n = levelNote(s, m);
+  if (!n.state) return null;
+  const ready = n.state === 'ready';
+  return (
+    <span className={`rw-lvl ${ready ? 'ready' : 'held'}`} data-testid={ready ? 'lvl-ready' : 'lvl-held'}
+      {...tip(ready ? [n.line, 'press Level up on the Merc card'] : [n.line, `${n.stat} comes from the goods the base serves`])}>
+      <span aria-hidden="true">{ready ? '⤒' : '🔒'}</span>
+      {ready ? 'Ready to level up' : <>Needs {n.stat} {num(n.need ?? 0)}<span className="rw-lvl-next"> · has {num(n.morale)}{n.projected > n.morale + 0.05 && ` → ${num(n.projected)}`}</span></>}
+    </span>
+  );
+}
+
 /** A squad member's splash card: corner badges (🩹 injuries, ☠ died, ⤒ can level), their comment in a speech bubble under the art, the name, the skills used with their XP bars. */
 function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
   const run = s.quest.run!, m = s.roster.mercs.find(x => x.id === id);
@@ -115,6 +129,7 @@ function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
       {say && <span className="rw-say" data-testid="reward-say" role="status" aria-label={`${name} says`}>{say}</span>}
       <figcaption>
         <b className="rw-name">{name}</b>
+        {m && !dead && <LevelLine s={s} m={m} />}
         {m && used.length > 0 && <span className="rw-skills">{used.map(k => <SkillXp key={k} m={m} k={k} />)}</span>}
       </figcaption>
     </figure>
@@ -161,6 +176,16 @@ export function Reward({ s, cs, send }: ScreenProps) {
       ))}
       <Checks s={s} />
       {/* each living merc's short comment (the designer, 2026-11-09): the run call's line, else the stock line */}
+      {(() => {
+        const notes = run.squad.filter(id => !run.deaths.includes(id)).map(id => s.roster.mercs.find(x => x.id === id)).filter((m): m is Merc => !!m).map(m => ({ m, n: levelNote(s, m) }));
+        const ready = notes.filter(x => x.n.state === 'ready'), held = notes.filter(x => x.n.state === 'held');
+        return ready.length + held.length > 0 && (
+          <div className="rw-lvsum" data-testid="lvl-summary" role="status">
+            {ready.length > 0 && <span className="ready" {...tip(ready.map(x => x.m.name))}>⤒ {ready.length} ready to level up</span>}
+            {held.length > 0 && <span className="held" {...tip(held.map(x => x.n.line))}>🔒 {held.length} held by {held[0]!.n.stat}</span>}
+          </div>
+        );
+      })()}
       <div className="rw-squad">{run.squad.map(id => <Victor key={id} s={s} id={id} say={rewardComment(s, run, id) ?? undefined} />)}</div>
       {s.roster.met.length > 0 && (
         <Panel className="rw-met" testid="met">

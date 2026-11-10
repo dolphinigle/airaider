@@ -133,3 +133,12 @@
   .wr-spot-c img { height: 96px; width: 100%; }
   .rw-skills { gap: var(--s1); }
 }
+
+/* the level-up line: ready (glowing) or held by Morale (the designer, 2026-11-10) */
+.rw-lvl { display: inline-flex; align-items: center; gap: var(--s1); padding: 1px var(--s2); border-radius: var(--r-pill); font: 700 var(--t-sm) var(--body); }
+.rw-lvl.ready { background: var(--ok-soft); color: var(--ok); box-shadow: 0 0 0 1px var(--ok); }
+.rw-lvl.held { background: var(--warn-soft, var(--sunk)); color: var(--bad); box-shadow: 0 0 0 1px var(--bad); }
+.rw-lvl-next { color: var(--muted); font-weight: 600; }
+.rw-lvsum { display: flex; flex-wrap: wrap; gap: var(--s3); justify-content: center; font: 700 var(--t-md) var(--body); }
+.rw-lvsum .ready { color: var(--ok); }
+.rw-lvsum .held { color: var(--bad); }

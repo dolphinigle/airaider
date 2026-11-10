@@ -15,6 +15,7 @@ import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Dock, Drawer, IconBtn, NodeCard, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec, type NodeState } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
 import { Rest } from './parts';
+import { MercInspect } from './Merc';
 import { boardOf, dropKey, legalDrops, planDrop, type DropAt } from './jobdrag';
 import type { ScreenProps } from './props';
 import { focusResearch } from '../researchView';
@@ -36,6 +37,8 @@ interface Dnd {
   over: string | null;
   grab: (unit: string) => (e: ReactPointerEvent) => void;
   tap: (unit: string | null, at: DropAt, e: ReactMouseEvent) => void;
+  /** the inspector: a face hovered (mouse) or tapped (pinned) shows its merc card */
+  look: (unit: string | null, pin?: boolean) => void;
 }
 
 /** A face that drags and taps (a slot's worker or a bench face), or an empty slot (`free` of them collapsed into one) that takes one;
@@ -43,13 +46,15 @@ interface Dnd {
 function DragSlot({ s, at, unit, free = 1, label, away, dnd, open }: { s: GameState; at: DropAt; unit?: string; free?: number; label: string; away?: boolean; dnd: Dnd; open?: () => void }) {
   const key = dropKey(at), mine = !!unit && dnd.held === unit, ok = mine ? null : dnd.legal?.get(key); // null: the drop changes nothing
   const m = unit ? unitById(s, unit) : undefined;
-  return (
+  const slot = (
     <Slot state={m ? 'filled' : 'empty'} size="xs" drop={at} unit={unit} label={label} icon={!m && free > 1 ? `+${free}` : undefined}
       lit={ok === true} dim={ok === false} over={dnd.over === key} held={mine}
-      onPointerDown={unit ? dnd.grab(unit) : undefined} onClick={e => { if (!unit && !dnd.held && open) { e.stopPropagation(); open(); } else dnd.tap(unit ?? null, at, e); }}>
+      onPointerDown={unit ? dnd.grab(unit) : undefined} onClick={e => { if (unit) dnd.look(unit, true); if (!unit && !dnd.held && open) { e.stopPropagation(); open(); } else dnd.tap(unit ?? null, at, e); }}>
       {m && <PortraitCard m={m} size="xs" level={false} dim={away} badges={away ? [{ kind: 'away', tip: ['Away this week'] }] : undefined} tip={[label]} />}
     </Slot>
   );
+  // a mouse over a face shows its card (display: contents keeps the slot's layout)
+  return unit ? <span className="dsl-look" onPointerEnter={e => { if (e.pointerType === 'mouse') dnd.look(unit); }} onPointerLeave={e => { if (e.pointerType === 'mouse') dnd.look(null); }}>{slot}</span> : slot;
 }
 
 /** A Job's icon on a building with more than one Job (never its name on the cell; the name is in the tip). */
@@ -160,8 +165,16 @@ function targetAt(x: number, y: number): DropAt | null {
  * The drag-and-drop over the Job board's choices: pointer events on the window (mouse and touch), so a re-render mid-drag (an AI
  * reply) never loses the drop; a tap picks a face up instead. A drop opens the Job board, sends the planned choices, and goes back.
  */
-function useJobDrag({ s, cs, act, toast }: Pick<ScreenProps, 's' | 'cs' | 'act' | 'toast'>): Dnd & { ghost: ReactNode } {
+function useJobDrag({ s, cs, act, toast }: Pick<ScreenProps, 's' | 'cs' | 'act' | 'toast'>): Dnd & { ghost: ReactNode; inspect: { unit: string | null; pinned: boolean; close: () => void } } {
   const [hold, setHold] = useState<{ unit: string; drag: boolean } | null>(null);
+  const [pin, setPin] = useState<string | null>(null), [hov, setHov] = useState<string | null>(null);
+  const look = (unit: string | null, pinIt?: boolean): void => { if (pinIt) setPin(unit); else setHov(unit); };
+  useEffect(() => {
+    if (!pin) return;
+    const esc = (e: KeyboardEvent): void => { if (e.key === 'Escape') setPin(null); };
+    window.addEventListener('keydown', esc);
+    return () => window.removeEventListener('keydown', esc);
+  }, [pin]);
   const [over, setOver] = useState<string | null>(null);
   const live = useRef({ s, cs }); live.current = { s, cs };
   const ghost = useRef<HTMLDivElement | null>(null), pos = useRef({ x: 0, y: 0 });
@@ -229,7 +242,8 @@ function useJobDrag({ s, cs, act, toast }: Pick<ScreenProps, 's' | 'cs' | 'act' 
 
   const m = hold?.drag ? unitById(s, hold.unit) : undefined;
   return {
-    held: hold?.unit ?? null, legal, over, grab, tap,
+    held: hold?.unit ?? null, legal, over, grab, tap, look,
+    inspect: { unit: hold?.drag ? null : hov ?? pin, pinned: !hov && !!pin, close: () => setPin(null) },
     ghost: m ? <div className="dragghost bghost" ref={ghost} style={{ transform: `translate(${pos.current.x}px, ${pos.current.y}px)` }} aria-hidden><PortraitCard m={m} size="xs" level={false} /></div> : null,
   };
 }
@@ -436,6 +450,23 @@ function EmptyPlot({ plot, plots, onBuild }: { plot: number; plots: Plots; onBui
   );
 }
 
+/** The merc card beside the map (the designer: "like in yugioh"): a mouse over a face previews it (it never blocks the map); a tap
+ *  pins it (× or Esc closes); on a phone only a tap shows it, in a drawer. "Open card" goes through the Roster door, as the rail's
+ *  rows go through the Stock's. */
+function Inspector({ s, cs, send, act, unit, pinned, onClose, narrow }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'> & { unit: string | null; pinned: boolean; onClose: () => void; narrow: boolean }) {
+  const m = unit ? unitById(s, unit) as Merc | undefined : undefined;
+  if (narrow && (!m || !pinned)) return null;
+  if (!m) return <aside className="binspect empty" aria-hidden="true"><span className="mi-hint">🪪 Hover or tap a merc to see its card</span></aside>;
+  const door = byId(cs, 'roster');
+  const open = door ? () => {
+    const r = act(door.cmd), go = r && choices(r.state).find(c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === m.id);
+    if (go) send(go);
+  } : undefined;
+  const card = <MercInspect s={s} m={m} open={open} onClose={pinned ? onClose : undefined} />;
+  if (narrow) return <Drawer open onClose={onClose} title={m.name} icon="🪪" testid="inspect-drawer">{card}</Drawer>;
+  return <aside className={`binspect${pinned ? ' pinned' : ''}`} aria-label={`${m.name}: card`}>{card}</aside>;
+}
+
 export function BaseGrid({ s, cs, send, act, toast, aiWait }: ScreenProps) {
   const [building, setBuilding] = useState(false);
   const [at, setAt] = useState<number | null>(null); // the empty plot the palette was opened from
@@ -470,6 +501,7 @@ export function BaseGrid({ s, cs, send, act, toast, aiWait }: ScreenProps) {
           </div>
           <Rest cs={cs} send={send} handled={['build', 'endWeek']} skip={[...shown]} />
         </div>
+      <Inspector s={s} cs={cs} send={send} act={act} unit={dnd.inspect.unit} pinned={dnd.inspect.pinned} onClose={dnd.inspect.close} narrow={narrow} />
       </div>
       {(plots.placing || plots.moving) && <div className="bplace" data-testid="placing" role="status">
         <span>{plots.placing ? `🔨 ${(plots.placing.cmd as { building?: string }).building ?? ''}: pick a plot` : `✥ ${plots.moving}: pick a plot`}</span>

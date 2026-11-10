@@ -8,9 +8,9 @@
 
 import { useState } from 'react';
 import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
-import { ABILITIES, ATTRS, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
+import { ABILITIES, ATTRS, JOBS, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import {
-  P, ELEMENT_GLYPH, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
+  P, ELEMENT_GLYPH, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, voiceExamples, wage, worthOf, type StarUpRow,
 } from '../../engine/index';
@@ -208,8 +208,8 @@ function StarUp({ s, r, c, send }: { s: GameState; r: StarUpRow; c?: Choice; sen
   );
 }
 
-function Skills({ s, cs, send, m }: Cs & { m: Merc }) {
-  const keys = (Object.keys(m.skills) as SkillName[]).sort((a, b) => Number(isBattleSkill(b)) - Number(isBattleSkill(a)) || m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level);
+function Skills({ s, cs, send, m, max }: Cs & { m: Merc; max?: number }) {
+  const keys = (Object.keys(m.skills) as SkillName[]).sort((a, b) => Number(isBattleSkill(b)) - Number(isBattleSkill(a)) || m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level).slice(0, max);
   const rows = new Map(starUpRows(s, m).map(r => [r.skill, r]));
   const open = starUpOpen(s);
   return (
@@ -336,6 +336,41 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
         </div>
       </div>
     </section>
+  );
+}
+
+/**
+ * The inspector (the designer 2026-11-10: "in the base screen, when clicking a merc it should show the details somewhere, maybe like
+ * in yugioh"): the merc as a card, hovered or tapped anywhere a face shows: the splash, name and stars, Level, Power, the Job it holds,
+ * XP and Morale toward the next level, HP, the five attributes, the skill bars, traits and injuries. Display only; `open` is the full
+ * card, `onClose` the × of a pinned one. The same parts as the card, nothing new to compute.
+ */
+export function MercInspect({ s, m, open, onClose }: { s: GameState; m: Merc; open?: () => void; onClose?: () => void }) {
+  const job = jobOf(s, m.id), away = awayIds(s).includes(m.id), noCs: Choice[] = [];
+  return (
+    <div className={`mi tier${Math.min(5, unitStar(m))}`} data-testid="inspect" data-unit={m.id}>
+      <header className="mi-head">
+        <span className="mc-lvbadge" {...tip([`Level ${m.level}`, m.thrall ? 'thrall' : 'merc'])}>{m.level}</span>
+        <b className="mi-name">{m.name}</b>
+        <StarRow n={unitStar(m)} size="xs" tip={false} />
+        {!m.thrall && <PowerEmblem s={s} m={m} />}
+        {onClose && <button type="button" className="mi-x" aria-label="Close" {...tip(['Close'])} onClick={onClose}>✕</button>}
+      </header>
+      <Splash m={m} name={m.name} className="mi-art" />
+      <div className="mi-body">
+        <div className="mi-job" data-testid="inspect-job">
+          <span aria-hidden="true">{away ? '⚔️' : job ? '⚒️' : '💤'}</span>
+          <span>{away ? 'Away this week' : job ? `${job.building}${(JOBS[job.building]?.length ?? 0) > 1 ? ` · ${JOBS[job.building]![job.job]?.name ?? ''}` : ''}` : 'No Job'}</span>
+          <Who s={s} m={m} />
+        </div>
+        <LevelBlock s={s} m={m} send={() => undefined} />
+        <Vitals m={m} />
+        <Attrs m={m} />
+        <Skills s={s} cs={noCs} send={() => undefined} m={m} max={4} />
+        <Traits s={s} m={m} />
+        {open && <button type="button" className="btn sm mi-open" data-testid="inspect-open" onClick={open}>Open card ▸</button>}
+      </div>
+    </div>
   );
 }
 
