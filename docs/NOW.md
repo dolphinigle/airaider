@@ -99,6 +99,20 @@ By hand (seed 105): the opening's goals are clear (BT-005). The water yield stil
 - Rejected: starFoeFactor 1.02 (E-0157): the quest spec lost on gold (1164 to 1056 a week), rungs (372 to 350) and deaths (2.8 to 3.5). At 1.05 BT-009 holds on the tuning seeds (+26% quest gold over spread, 8 of 8) and on fresh 201-208 (+24%, 6 of 8). The held-out -14% is that seed set's weaker squads.
 - Confirm E-0159 (fresh 201-208 x 120): no regression against E-0153 (rungs 342 against 340, 0 leaves, deaths 2.4, first rung 6/8, starters 16/24). Still failing: BT-011 (ignore earlier on rungs 6-20, ahead at week 120 on 2 of 8, idle gold 11%) and the currency line for ignore (3 of 8 at 61-64%) and quest (1 of 8 at 62%). Both are designer questions below; the first rung on held-out 101/105 waits for the re-bench.
 
+**B4 independent re-bench round 3 (2026-11-10): E-0160, held-out seeds 101-108 at 3739707e, no changes. Verdict FAIL.**
+
+Fails:
+- the currency line, on seed 103 only: normal 67%, quest spec 71%, 3 x 240 77%. The walls are a median 1.05 weeks of income (Mess Hall and Tavern Tier 4 steps). Seeds 102 and 108 sit at 60%.
+- BT-009: the quest spec earns 10% less quest gold than spread on 101-104 (748 against 835 a week) and pays 158 rungs against 168. It takes easy cards in 53% of weeks 91-120.
+
+Fixed since round 2:
+- BT-011 by the medians: ratio 1.0 / 1.0 / 1.03 / 1.12 on rungs 1-20, the ignoring player behind at week 120 on 8 of 8, its idle gold 9%. Seed 107 still leads to rung 30.
+- the first rung lands in weeks 2-4 on 6 of 8 seeds. Seed 105 is fixed by D-0483; seed 101's week-3 Scribe crash (held Prestige 26 to 3) survives it.
+- the ignoring player's currency line passes on 8 of 8.
+- the by-hand Prestige wedge is gone (D-0484): Prestige 78 to 136 in weeks 5-20.
+
+Holding: 0 Food/Drink leaves and 0 short merc-weeks; Medicine rare; deaths 1.4-2.1 per 100 weeks; starters alive 18 of 24; BT-010 holds; quest pay rises with the star (1.8x for 2★, 2.1x for 3★); no crash, NaN or STUCK.
+
 **Remaining, in order:**
 1. **Balance (D-0426 item 6), the main work:** quest rewards that feel exciting (near visible gold sinks, reward size and variance: BT-005, BT-006, BT-008, BT-003 spread, BT-009 two avenues), a survivable but felt first winter, no hoarding (BT-010), pens and forge semi-optional (BT-011: the ignoring player reaches every rung, later), the balance.md pass lines. Each run an experiment, re-benched on other seeds.
 2. **Then the designer playtests the night branch** (its GUI on a separate port, never 5175), and the branch is merged on the designer's word.
