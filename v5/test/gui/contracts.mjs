@@ -49,9 +49,9 @@ await shot('pens');
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
 await click('[data-door="weekplan"]');
-await page.waitForSelector('text=Units');
+await page.waitForSelector('[data-testid="weekplan-lanes"]');
 await shot('weekplan');
-const fix = page.locator('button:has-text("▸")').first();
+const fix = page.locator('[data-testid="weekplan-alerts"] button:has-text("▸")').first();
 if (await fix.count()) { await fix.click(); await shot('weekplan-fix'); }
 await page.setViewportSize({ width: 390, height: 800 });
 await shot('phone');

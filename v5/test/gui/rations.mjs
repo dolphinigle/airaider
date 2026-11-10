@@ -98,8 +98,8 @@ check((await leave.count()) === 1 && /WILL LEAVE if Drink is short this week/.te
 check(/Thirsty: /.test(await tips(page.locator('.endbar'))), 'End week lists the thirsty merc');
 await shot('thirst-base');
 await click('[data-door="weekplan"]');
-await page.waitForSelector('text=Warnings');
-check(/Thirsty \(Drink short last week\)/.test(await page.locator('section.screen').innerText()), 'the Week plan lists the thirsty');
+await page.waitForSelector('[data-testid="weekplan-alerts"]');
+check(/Thirsty \(Drink short last week\)/.test(await tips(page.locator('[data-testid="weekplan-screen"]'))), 'the Week plan lists the thirsty');
 await shot('thirst-weekplan');
 await toBase();
 await click('[data-door="needs"]');

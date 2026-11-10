@@ -24,7 +24,7 @@ import { clone, err, idNum } from '../util';
 import { P } from '../params';
 
 export { weekPlan } from './plan';
-export type { PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan } from './plan';
+export type { PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan } from './plan';
 
 export interface WeekPreview {
   wages: number;

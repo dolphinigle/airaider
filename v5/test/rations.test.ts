@@ -215,6 +215,8 @@ describe('D-0449: the Drink ladder, from week 1, no forage grace', () => {
     const warn = weekPlan(base).warnings.filter(w => /WILL LEAVE if Drink/.test(w.text));
     expect(warn).toHaveLength(s.roster.mercs.length);
     expect(warn[0]!.fix).toMatchObject({ screen: 'stock' }); // no Tavern: the Stock (buy or make water)
+    expect(warn[0]).toMatchObject({ kind: 'leaving', need: 'Drink', n: P.food.leaveAt - 1, of: P.food.leaveAt }); // the card's '🥤 2/3'
+    expect(warn[0]!.units).toHaveLength(1);
     const r = by(by(base, 'end'), 'next');
     expect(r.roster.mercs).toHaveLength(3 - P.food.leavePerWeek);
     expect(r.roster.fallen.at(-1)).toMatchObject({ cause: 'thirst' });
