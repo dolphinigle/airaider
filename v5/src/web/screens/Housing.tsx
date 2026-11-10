@@ -1,67 +1,92 @@
-// Dormitory and Captive Quarters (D-0318, D-0300; the mock's S.dorm / S.cells): a grid with one tile per room or cell, its
-// image (the mock's placeholder until the room sheet ships, D-0318), its occupant's face and Morale or Terror, and its relic
-// slot (place, swap, take out). The "+ Room" / "+ Cell" tile names the next one's cost and links to Research, where it is bought
-// (D-0462 item 7).
+// Dormitory and Captive Quarters (D-0318, D-0300; ui-language.md, the housing-pens stage): a grid of small square bed tiles, one per
+// room or cell. Each tile is its occupant's PortraitCard over the room's placeholder art (the emoji stripe until the room sheet
+// ships, D-0318), with the level badge, the Morale (Terror) gauge from levelGate with the next level's tick and this week's ghost,
+// and ⤒ when the level-up is listed; a press opens the unit (through listed choices: back, the Roster door, its open). A room
+// relic socket shows once room relics are open; until then one 🔒 line links to Research. The "+ Room" / "+ Cell" tile shows the
+// next one's Cost (costView) and a 🌳 link to Research, where it is bought (D-0462 item 7). The cells add the two dread chips
+// (dreadStatus), each opening its building. Every press is a listed choice or a walk through listed choices.
 
-import { P, activeNodes, activeTier, choices, costText, dreadStatus, nodeState, treeOf } from '../../engine/index';
+import type { Choice, Merc } from '../../engine/types';
+import { NEED_GLYPH, activeNodes, choices, costView, dreadStatus, housingCap, levelGate, nodeState, treeOf } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
-import { byId, r1 } from '../look';
-import { focusResearch } from '../researchView';
-import { Chip, Pips } from '../kit';
-import { Face } from '../ui';
-import { ScreenHead } from './common';
-import { RelicSlot, Rest, unitOf } from './parts';
+import { byId, findChoice } from '../look';
+import { focusResearch, walkToResearch } from '../researchView';
+import { Chip, Cost, IconBtn, PortraitCard, ScreenHead, Slot, tip, type BadgeSpec } from '../kit';
+import { RelicSocket, Rest, unitOf } from './parts';
 import type { ScreenProps } from './props';
+import './housing.css';
 
+type Act = ScreenProps['act'];
 const VARIANT = ['🛏️', '🪟', '🕯️', '🪴'];
+
+/** Walk from this screen through listed choices only: back (to the base), then the choice `find` picks there, else the `via` door
+ * and `find` again (the Needs screen's walk to a merc card). */
+export function walkTo(cs: Choice[], act: Act, find: (now: Choice[]) => Choice | undefined, via?: string): void {
+  const back = byId(cs, 'back');
+  let r = back ? act(back.cmd) : null;
+  for (let hop = 0; r && hop < 2; hop++) {
+    const now = choices(r.state), c = find(now);
+    if (c) { act(c.cmd); return; }
+    const door = via ? byId(now, via) : undefined;
+    r = door ? act(door.cmd) : null;
+  }
+}
+const openUnit = (cs: Choice[], act: Act, id: string): void => walkTo(cs, act, now => findChoice(now, 'open', x => x.screen === 'merc' && x.id === id), 'roster');
+const openBuilding = (cs: Choice[], act: Act, name: string): void => walkTo(cs, act, now => findChoice(now, 'open', x => x.screen === 'building' && x.id === name));
+export const toResearch = (cs: Choice[], act: Act, name: string): void => { focusResearch(BUILDINGS[name]?.category ?? '', name); walkToResearch(cs, act); };
+const stepWords = (why: string): string => why.replace(/\bT(\d)\b/g, 'step $1');
+
+function Bed({ s, cs, send, act, m, index, dorm, relicOpen }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'> & { m: Merc | undefined; index: number; dorm: boolean; relicOpen: boolean }) {
+  const art = dorm ? VARIANT[index % 4] : '⛓️';
+  const g = m ? levelGate(s, m) : null;
+  const badges: BadgeSpec[] = g?.ready ? [{ kind: 'level', tip: ['Can level up', `Lv ${g.level} → ${g.level + 1}`] }] : [];
+  return (
+    <div className={`hs-bed${dorm ? '' : ' cell'}${m ? '' : ' free'}`} data-testid="bed">
+      <span className="hs-art" aria-hidden="true">{art}</span>
+      {m && g
+        ? <PortraitCard m={m} size="md" badges={badges} bars={{ [g.stat === 'Terror' ? 'terror' : 'morale']: g }} onClick={() => openUnit(cs, act, m.id)} />
+        : <Slot state="ghost" size="md" icon={dorm ? '🛏️' : '⛓️'} label={dorm ? 'Free room' : 'Free cell'} tip={[dorm ? 'Free room' : 'Free cell', dorm ? 'a hired merc moves in' : 'an upgraded captive moves in']} />}
+      {relicOpen && <span className="hs-relic"><RelicSocket s={s} cs={cs} send={send} slot={{ kind: dorm ? 'room' : 'cell', index }} /></span>}
+    </div>
+  );
+}
 
 export function Housing({ s, cs, send, act }: ScreenProps) {
   const dorm = s.screen.name === 'dorm', name = dorm ? 'Dormitory' : 'Captive Quarters', h = s.base.buildings[name];
-  const kind = dorm ? 'room' : 'cell', Kind = dorm ? 'Room' : 'Cell';
-  if (!h) return <section className="screen"><ScreenHead title={name} cs={cs} send={send} /><p className="note">Not built yet.</p></section>;
-  const node = treeOf(name).find(n => n.kind === 'room'), st = node ? nodeState(s, h, node) : null;
-  // D-0462 item 7: rooms and cells are bought on Research; this tile links there with the building open (back to the base, then
-  // its Research door: both listed choices)
-  const back = byId(cs, 'back');
-  const toResearch = (): void => {
-    if (!back) return;
-    focusResearch(BUILDINGS[name]!.category, name);
-    const r = act(back.cmd), go = r && choices(r.state).find(c => c.cmd.t === 'open' && c.cmd.screen === 'research');
-    if (go) send(go);
-  };
-  const cap = (dorm ? P.base.dormRooms : P.base.cells)[activeTier(activeNodes(s, h))];
-  const used = h.rooms.filter(r => r.occupant).length;
-  const relicOpen = (activeNodes(s, h).relic ?? 0) > 0;
+  const Kind = dorm ? 'Room' : 'Cell', icon = dorm ? '🛏️' : '⛓️';
+  if (!h) return <section className="screen hs"><ScreenHead title={name} cs={cs} send={send} /><p className="note">🔒 Not built yet</p></section>;
+  const act0 = activeNodes(s, h), node = treeOf(name).find(n => n.kind === 'room'), st = node ? nodeState(s, h, node, act0) : null;
+  const cap = housingCap(s, name);
+  const used = h.rooms.filter(r => r.occupant).length, full = used >= h.rooms.length;
+  const relicOpen = (act0.relic ?? 0) > 0;
+  const research = byId(cs, 'back') ? () => toResearch(cs, act, name) : undefined;
+  const maxed = st?.blocked === 'maxed';
   return (
-    <section className="screen">
-      <ScreenHead title={name} cs={cs} send={send} right={<span className="row">
-        <Pips n={used} max={h.rooms.length} icon={dorm ? '🛏️' : '⛓️'} tone={used >= h.rooms.length ? 'warn' : 'plain'} tip={[`${Kind}s in use`, `${used} of ${h.rooms.length}`]} />
-        <Pips n={h.tier} max={4} tip={[name, `step ${h.tier} of 4`]} />
-        {cap != null && <Chip icon={dorm ? '🛏️' : '⛓️'} text={`max ${cap}`} tip={[`${Kind}s this step allows`, `up to ${cap}`]} />}
-      </span>} />
-      <p className="note">{dorm ? 'One tile per room: each holds one merc, so rooms cap the roster.' : `One tile per cell: each holds one thrall. Terror caps each thrall's level as Morale does: ${dreadStatus(s).map(d => `${d.dread} from the ${d.building} ${d.serving ? 'served' : d.built ? 'built, not serving (its goods or worker)' : 'not built'}`).join(' · ')}.`} {relicOpen ? `A relic in a ${kind} adds to its occupant's ${dorm ? 'Morale' : 'Terror'}.` : `${Kind} relic slots open with an upgrade of the ${name} on Research.`}</p>
-      <div className="grid rooms">
-        {h.rooms.map((r, i) => {
-          const m = r.occupant ? unitOf(s, r.occupant) : undefined;
-          return (
-            <div key={i} className={`tile room${m ? '' : ' free'}${dorm ? '' : ' cell'}`}>
-              <div className="pic"><span className="picname"><span className="vart" aria-hidden>{dorm ? VARIANT[r.variant % 4] : '⛓️'}</span>{dorm ? 'bedroom' : 'cell'} {r.variant + 1}</span></div>
-              <div className="cap">
-                <b>{Kind} {i + 1}</b>
-                {m ? (
-                  <div className="row"><Face m={m} /><span><b>{m.name}</b><br /><span className="note small">{m.thrall ? 'Terror' : 'Morale'} {r1(m.morale)} · Lv {m.level}</span></span></div>
-                ) : <span className="note small">free</span>}
-                <RelicSlot s={s} cs={cs} send={send} slot={{ kind, index: i }} compact />
-              </div>
-            </div>
-          );
+    <section className="screen hs">
+      <ScreenHead title={name} cs={cs} send={send} right={
+        <Chip icon={icon} n={`${used}/${h.rooms.length}`} tone={full ? 'warn' : 'plain'}
+          tip={[`${Kind}s`, `${h.rooms.length} built, ${used} taken`, `up to ${cap} at this step`, dorm ? 'Each room holds one merc, so rooms cap the roster.' : 'Each cell holds one thrall.']} />
+      } />
+      {(!dorm || !relicOpen) && <div className="hs-top">
+        {!dorm && dreadStatus(s).map(d => {
+          const mark = d.serving ? '✓' : d.built ? '⚠' : '🔒';
+          return <Chip key={d.dread} icon={NEED_GLYPH[d.dread] ?? '⛓️'} text={`${d.dread} ${mark}`} tone={d.serving ? 'ok' : d.built ? 'warn' : 'bad'}
+            tip={[d.dread, `from the ${d.building}`, d.serving ? 'served' : d.built ? 'built, not serving: its goods or worker' : 'not built', 'Terror caps each thrall\'s level as Morale does.']}
+            onClick={() => (d.built ? openBuilding(cs, act, d.building) : toResearch(cs, act, d.building))} />;
         })}
-        <div className="tile add" data-testid="room-next">
-          <div className="pic"><span className="plus">+ {Kind}</span></div>
-          <div className="cap">
-            <span className="note small">next {kind}: {st ? costText(st.cost, s) : ''}{st?.blocked ? ` · ${st.blocked}` : ''}</span>
-            <button type="button" className="btn small go" disabled={!back} onClick={toResearch}>Upgrades on Research ▸</button>
-          </div>
+        {!relicOpen && (
+          <button type="button" className="hs-lock" disabled={!research} onClick={research} data-testid="room-relics"
+            {...tip([`${Kind} relics`, `${Kind} relic slots open with an upgrade on Research`, `a relic adds to its occupant's ${dorm ? 'Morale' : 'Terror'}`], { named: true })}>
+            🔒 {Kind} relics <span aria-hidden="true">🌳</span>
+          </button>
+        )}
+      </div>}
+      <div className="grid rooms hs-grid">
+        {h.rooms.map((r, i) => <Bed key={i} s={s} cs={cs} send={send} act={act} m={r.occupant ? unitOf(s, r.occupant) : undefined} index={i} dorm={dorm} relicOpen={relicOpen} />)}
+        <div className="hs-bed hs-add" data-testid="room-next">
+          <span className="hs-plus" {...tip([`Next ${Kind.toLowerCase()}`, maxed ? `every ${Kind.toLowerCase()} is built` : st?.blocked ? stepWords(st.blocked) : 'bought on Research'])}>+ {Kind}</span>
+          {st && !maxed && <Cost items={costView(s, st.cost)} size="sm" />}
+          <span data-testid="room-research"><IconBtn icon="🌳" tip={['Upgrades', `the ${name} on Research`]} onClick={research} /></span>
         </div>
       </div>
       <Rest cs={cs} send={send} handled={['buy', 'placeRelic', 'unplaceRelic']} />
