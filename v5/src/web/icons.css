@@ -57,6 +57,7 @@
 .sr.t5 { --sc: #ffc531; --sd: #9a6400; --k: 1.3; }
 .sr.t5 svg { filter: drop-shadow(0 0 3px rgba(255, 197, 49, .85)); animation: shine 1.8s ease-in-out infinite; }
 @keyframes shine { 0%, 100% { filter: drop-shadow(0 0 2px rgba(255, 197, 49, .6)); } 50% { filter: drop-shadow(0 0 7px rgba(255, 236, 150, 1)) brightness(1.18); } }
+@media (prefers-reduced-motion: reduce) { .sr.t5 svg { animation: none; } }
 .hs { position: relative; display: inline-block; flex: none; }
 .hs > svg.e { fill-opacity: .18; }
 .hs > span { position: absolute; top: 0; bottom: 0; left: 0; width: 50%; overflow: hidden; }
