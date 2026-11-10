@@ -48,11 +48,11 @@
 .rw-skill .k-gauge { width: 100%; min-width: 0; gap: 0; }
 .rw-skill .k-track { min-width: 0; }
 .rw-sic { font-size: var(--i-sm); line-height: 1; font-family: "Game Emoji", var(--body); }
-/* the merc's comment: the run's speech bubble (styles.css .qspeech), its tail pointing up at the art */
-.rw-say { position: relative; margin: -34px var(--s1) 0; padding: 6px 10px; border: 2px solid #493a29; border-radius: 12px; background: #fff9eb; color: #241c14;
-  font: 600 var(--t-sm)/1.3 var(--body); text-align: center; z-index: 1; box-shadow: 0 3px 9px #0003; }
-.rw-say::before { content: ''; position: absolute; bottom: 100%; left: 50%; width: 10px; height: 10px; background: #fff9eb; border-left: 2px solid #493a29; border-top: 2px solid #493a29;
-  transform: translate(-50%, 6px) rotate(45deg); }
+/* the merc's comment: the run's speech bubble (the --bubble tokens, as styles.css .qspeech), its tail pointing up at the art */
+.rw-say { position: relative; margin: calc(-1 * var(--s6)) var(--s1) 0; padding: var(--s1) var(--s2); border: 2px solid var(--bubble-line); border-radius: var(--r-bubble); background: var(--bubble-bg); color: var(--bubble-ink);
+  font: 600 var(--t-sm)/1.3 var(--body); text-align: center; z-index: 1; box-shadow: var(--sh-bubble); }
+.rw-say::before { content: ''; position: absolute; bottom: 100%; left: 50%; width: var(--s2); height: var(--s2); background: var(--bubble-bg); border-left: 2px solid var(--bubble-line); border-top: 2px solid var(--bubble-line);
+  transform: translate(-50%, 5px) rotate(45deg); }
 
 .rw-met { display: grid; gap: var(--s3); }
 .rw-log summary { cursor: pointer; font: 600 var(--t-sm) var(--body); color: var(--muted); }
