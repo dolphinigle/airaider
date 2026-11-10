@@ -8,15 +8,15 @@
 // Place and Swap (the listed rel choices). Every number is the engine's (forgePreview, the choices' previews, bestForger, askedBy,
 // slotFits, lastForged, forgeLines); every button a listed choice; Rest keeps the rest reachable.
 
-import type { Choice, GameState, Merc, Relic, RelicSlotRef } from '../../engine/types';
+import type { Choice, GameState, Material, Merc, Relic, RelicSlotRef } from '../../engine/types';
 import { RELIC_SKILLS, RELIC_TYPES } from '../../engine/data';
 import {
   TYPE_GLYPH, askedBy, bestForger, draftRelic, equipText, forgeLines, forgeOpen, forgePreview, lastForged, normDraft, qualityGlyph,
-  skillGlyph, skillLean, skillLeans, slotFit, slotFits, slotWants, traitText, typeCostText, type ForgePreview, type SlotFit,
+  skillGlyph, skillLean, skillLeans, slotFit, slotFits, slotWants, traitText, typeCostText, typeLeans, type ForgePreview, type SlotFit,
 } from '../../engine/index';
 import { KIND_ICON, buildingImg, byId, r1 } from '../look';
 import { ChoiceBtn } from '../ui';
-import { QualityStar, StarRow, starNum } from '../icons';
+import { LeanChip, QualityStar, StarRow, starNum } from '../icons';
 import { Badge, Chip, PortraitCard, ScreenHead, Stepper, tip } from '../kit';
 import { Rest, relicWhere, sameSlot, unitOf } from './parts';
 import type { ScreenProps } from './props';
@@ -68,11 +68,24 @@ function Shelf({ s, cs, send, on }: { s: GameState; cs: Choice[]; send: Send; on
             {...tip([g.name, `Base star ${starNum(g.star)}, level ${g.level}`, e.expected != null && `forged as is: about ${e.expected}★ for 🪙${e.gold}`, g.text])} onClick={() => c && send(c)}>
             <span className="fg-mi" aria-hidden="true">{MAT}</span>
             <StarRow n={g.star} tip={false} />
-            <span className="fg-qs">{g.qualities.map((q, i) => <QualityStar key={i} group={q.group} value={q.value} star={q.star} />)}</span>
+            <MatChips g={g} />
           </button>
         );
       })}
     </div>
+  );
+}
+
+/** A Material's chips as icons (forge.md rule 1, D-0466 item 5, D-0472 item 7): its found qualities (a lean's dot on the leaned
+ * ones), then its Type and Skill leans with their strength badges, the Type's forge cost in the tip. */
+function MatChips({ g }: { g: Material }) {
+  const lean = g.leans.filter(l => l.star != null).map(l => `${l.group}:${l.name}`);
+  return (
+    <span className="fg-qs">
+      {g.qualities.map((q, i) => <QualityStar key={i} group={q.group} value={q.value} star={q.star} lean={lean.includes(`${q.group}:${q.value}`)} />)}
+      {typeLeans(g).map(l => <LeanChip key={`t${l.name}`} l={l} material extra={`At the forge: ${typeCostText(g, l.name as never)}`} />)}
+      {skillLeans(g).map(l => <LeanChip key={`s${l.name}`} l={l} material />)}
+    </span>
   );
 }
 
@@ -87,7 +100,7 @@ function Anvil({ s, cs, send, p }: { s: GameState; cs: Choice[]; send: Send; p: 
       <span className="fg-mi big" aria-hidden="true">{MAT}</span>
       <span className="fg-mname">{g.name}</span>
       <StarRow n={g.star} tip={[`Base star ${starNum(g.star)}`, 'it becomes Craftsmanship']} focus />
-      <span className="fg-qs">{g.qualities.map((q, i) => <QualityStar key={i} group={q.group} value={q.value} star={q.star} />)}</span>
+      <MatChips g={g} />
     </div>
 
     <div className="fg-key">
