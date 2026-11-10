@@ -175,7 +175,7 @@ function Tile({ s, m, q, at, acts, goes, send, away, onInfo, ins }: {
       onContextMenu={e => { e.preventDefault(); onInfo(); }}>
       <PortraitCard m={m} size="md" stars selected={on} dim={away} badges={badges} bars={{ hp: { hp: m.hp, max: mx } }}
         keyNumber={<Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />}
-        onClick={acts.toggle ? () => send(acts.toggle!) : undefined} tip={lines} testid={`tile-${m.id}`} />
+        onClick={() => { ins.look(m.id, true); if (acts.toggle) send(acts.toggle); }} tip={lines} testid={`tile-${m.id}`} />
       {on && <span className="qb-order" aria-hidden="true">{at === 0 ? '🛡' : at + 1}</span>}
       {acts.lv && <button type="button" className="qb-lv" data-testid="tile-lv" onClick={() => send(acts.lv!)} {...tip(['Level up', acts.lv.label], { named: true })}><Badge kind="level" /></button>}
       <button type="button" className="qb-info" data-testid="tile-info" onClick={onInfo} {...tip(['Details'], { named: true })} aria-label={`Details: ${m.name}`}>⋯</button>
@@ -248,36 +248,22 @@ function SquadBar({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; se
   );
 }
 
-function Picker({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; send: Send }) {
+function Picker({ s, q, cs, send, ins }: { s: GameState; q: Quest; cs: Choice[]; send: Send; ins: Inspect }) {
   const [sort, setSort] = useState<Sort>('power');
-  const ins = useInspect();
   const plan = s.quest.plan, loaned = new Set(loansOf(s).map(o => o.unit));
   const goes = new Set(checkPreview(s, q, plan.squad).flatMap(c => (c.unit ? [`${c.skill}:${c.unit}`] : [])));
   const list = [...s.roster.mercs].sort((a, b) => (sort === 'fit' ? fitScore(s, b, q) - fitScore(s, a, q) : 0) || power(s, b) - power(s, a));
-  const im = ins.unit ? mercOf(s, ins.unit) : undefined, ia = im ? mercActs(cs, im, plan.squad.includes(im.id)) : undefined;
-  // the card's own verbs (the old details drawer's): Add or Remove, Forward, Level up; Open card is the card's own button
-  const actions = im && ia && (
-    <>
-      {ia.toggle && <Act c={ia.toggle} send={send} kind="small" testid="inspect-toggle">{ia.toggle.cmd.t === 'squad' && (ia.toggle.cmd as { op?: string }).op === 'remove' ? 'Remove' : 'Add'}</Act>}
-      {ia.up && <Act c={ia.up} send={send} kind="small" testid="inspect-up">↑ Forward</Act>}
-      {ia.lv && <Act c={ia.lv} send={send} kind="small go" testid="inspect-lv">⤒ Level up</Act>}
-    </>
-  );
   return (
-    <div className="insp-wrap">
-      <div className="qb-pick">
-        <div className="qb-sort">
-          <Tabs value={sort} onChange={k => setSort(k as Sort)} items={[{ key: 'power', icon: '⚔', label: 'Power' }, { key: 'fit', icon: '🎯', label: 'Fit', tip: ['Fit', 'the Weak type, then the check skills'] }]} />
-        </div>
-        <div className="qb-grid" data-testid="roster-grid">
-          {list.map(m => {
-            const at = plan.squad.indexOf(m.id);
-            return <Tile key={m.id} s={s} m={m} q={q} at={at} acts={mercActs(cs, m, at >= 0)} goes={goes} send={send} away={loaned.has(m.id)} ins={ins} onInfo={() => ins.look(m.id, true)} />;
-          })}
-        </div>
+    <div className="qb-pick">
+      <div className="qb-sort">
+        <Tabs value={sort} onChange={k => setSort(k as Sort)} items={[{ key: 'power', icon: '⚔', label: 'Power' }, { key: 'fit', icon: '🎯', label: 'Fit', tip: ['Fit', 'the Weak type, then the check skills'] }]} />
       </div>
-      <Inspector s={s} unit={ins.unit} pinned={ins.pinned} onClose={ins.close} actions={actions}
-        open={ia?.open ? () => send(ia.open!) : undefined} />
+      <div className="qb-grid" data-testid="roster-grid">
+        {list.map(m => {
+          const at = plan.squad.indexOf(m.id);
+          return <Tile key={m.id} s={s} m={m} q={q} at={at} acts={mercActs(cs, m, at >= 0)} goes={goes} send={send} away={loaned.has(m.id)} ins={ins} onInfo={() => ins.look(m.id, true)} />;
+        })}
+      </div>
     </div>
   );
 }
@@ -285,10 +271,20 @@ function Picker({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; send
 // ------------------------------------------------------------ the screen
 
 export function Board({ s, cs, send }: ScreenProps) {
+  const ins = useInspect();
   const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
   const skip = byId(cs, 'skip'), wp = byId(cs, 'weekplan'), pick = (q: Quest) => findChoice(cs, 'selectQuest', x => x.quest === q.id);
   const t = s.quest.target, targetOn = targetingOpen(s) && (t.kinds.length > 0 || !!t.good);
   // what the screen shows itself; the rest of the list stays reachable in Rest
+  // the pinned or hovered merc's card verbs: Add or Remove, Forward, Level up (Open card is the card's own button)
+  const cardM = sel && ins.unit ? mercOf(s, ins.unit) : undefined, cardAct = cardM ? mercActs(cs, cardM, plan.squad.includes(cardM.id)) : undefined;
+  const cardActions = cardM && cardAct && (
+    <>
+      {cardAct.toggle && <Act c={cardAct.toggle} send={send} kind="small" testid="inspect-toggle">{cardAct.toggle.cmd.t === 'squad' && (cardAct.toggle.cmd as { op?: string }).op === 'remove' ? 'Remove' : 'Add'}</Act>}
+      {cardAct.up && <Act c={cardAct.up} send={send} kind="small" testid="inspect-up">↑ Forward</Act>}
+      {cardAct.lv && <Act c={cardAct.lv} send={send} kind="small go" testid="inspect-lv">⤒ Level up</Act>}
+    </>
+  );
   const shown = new Set(['weekplan', 'skip', 'ok', 'fill']);
   if (sel) for (const m of s.roster.mercs) { const a = mercActs(cs, m, plan.squad.includes(m.id)); for (const c of [a.lv, a.open]) if (c) shown.add(c.id); }
   return (
@@ -303,11 +299,16 @@ export function Board({ s, cs, send }: ScreenProps) {
       <EventBannerBox s={s} cs={cs} send={send} />
       {sel ? (
         <>
-          <div className="qb-top">
-            <Poster s={s} q={sel} picked wide send={send} />
-            <span className="qb-tabs">{s.quest.board.filter(q => q.id !== sel.id).map(q => <QuestTab key={q.id} s={s} q={q} c={pick(q)} send={send} />)}</span>
+          <div className="insp-wrap">
+            <div className="qb-main">
+              <div className="qb-top">
+                <Poster s={s} q={sel} picked wide send={send} />
+                <span className="qb-tabs">{s.quest.board.filter(q => q.id !== sel.id).map(q => <QuestTab key={q.id} s={s} q={q} c={pick(q)} send={send} />)}</span>
+              </div>
+              <Picker s={s} q={sel} cs={cs} send={send} ins={ins} />
+            </div>
+            <Inspector s={s} unit={ins.unit} pinned={ins.pinned} onClose={ins.close} actions={cardActions} open={cardAct?.open ? () => send(cardAct.open!) : undefined} />
           </div>
-          <Picker s={s} q={sel} cs={cs} send={send} />
           <Rest cs={cs} send={send} handled={HANDLED} skip={[...shown]} />
           <SquadBar s={s} q={sel} cs={cs} send={send} />
         </>
