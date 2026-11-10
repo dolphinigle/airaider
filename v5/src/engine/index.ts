@@ -71,7 +71,8 @@ export type { Branch, BuyPreview, Goal, KeyInfo, KeyKind, Lane, MapCard, MapLane
 export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, payRule, relicMatches, relicPrice, supplyUnit } from './contracts';
 export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventChip, EventDef } from './events';
-export { aiRequests, auditAi, checkReply, modLabel, plainEffect, starText } from './text';
+export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, plainEffect, starText } from './text';
+export { rewardComment } from './quest/dialogue';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts'> = {

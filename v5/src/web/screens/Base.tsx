@@ -294,7 +294,7 @@ function Leaving({ s, h }: { s: GameState; h: HungerLine }) {
 }
 
 /** The End-week Dock: the squad and the quest, the idle, the preview's warnings as icon chips, then End week. */
-function EndDock({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
+function EndDock({ s, cs, send, wait }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { wait?: boolean }) {
   const end = byId(cs, 'end'), board = byId(cs, 'board'), jobs = byId(cs, 'jobs');
   const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
   const pv = end?.preview as EndPreview | undefined;
@@ -324,12 +324,14 @@ function EndDock({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
         {pv?.prestige && <Chip size="sm" icon={RESOURCE_GLYPH.prestige} n={`${num(s.base.prestige.held)} → ${num(pv.prestige.held)}`} tone="prestige"
           tip={['Prestige next week', `now ${num(s.base.prestige.held)}, about ${num(pv.prestige.held)} after this week`, pv.prestige.dims.length ? `dims ${pv.prestige.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : null]} />}
       </span>
-      <ChoiceBtn c={end} send={send} kind="go big" title={end?.label}>End week ▸</ChoiceBtn>
+      {wait // the squad's lines are still being written: End week goes on once they are back (at most 20 s)
+        ? <button type="button" className="btn go big" disabled data-testid="end-wait" {...tip(['Writing the squad\'s lines', 'End week goes on by itself'], { named: true })}><span className="bd-spin" aria-hidden="true" /> End week</button>
+        : <ChoiceBtn c={end} send={send} kind="go big" title={end?.label}>End week ▸</ChoiceBtn>}
     </Dock>
   );
 }
 
-export function BaseGrid({ s, cs, send, act, toast }: ScreenProps) {
+export function BaseGrid({ s, cs, send, act, toast, aiWait }: ScreenProps) {
   const [building, setBuilding] = useState(false);
   const narrow = useNarrow();
   const dnd = useJobDrag({ s, cs, act, toast });
@@ -358,7 +360,7 @@ export function BaseGrid({ s, cs, send, act, toast }: ScreenProps) {
         </div>
       </div>
       <BuildPalette s={s} cs={cs} send={send} open={building} onClose={() => setBuilding(false)} />
-      <EndDock s={s} cs={cs} send={send} />
+      <EndDock s={s} cs={cs} send={send} wait={aiWait} />
       {dnd.ghost}
     </section>
   );

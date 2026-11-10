@@ -11,5 +11,6 @@ export interface ScreenProps {
   toast: (events: GameEvent[]) => void;          // show events as toasts (a chain of `act`s, or a refused drag's reason as an error)
   prefs: Prefs;
   setPrefs: Dispatch<SetStateAction<Prefs>>;
+  aiWait?: boolean;                              // End week is waiting for the planned run's AI call (a spinner on the button)
   aiOn: boolean;                                 // an AI mode is on: free-text AI commands (a building theme) are offered (ui-ai.md Open details)
 }

@@ -97,7 +97,11 @@ export interface Run {
   text?: RunText;          // the run call's lines (D-0309); absent = the engine's lines alone
   paid?: number | null;    // gold paid home at banking, after the wipe cut, squad CHA and Temperate/Greedy (D-0298); the Reward screen
   checks?: CheckResult[];  // each check as it resolved, in node order (the Reward screen's summary); optional for older saves
+  comments?: Record<string, RewardComment>; // the run call's Reward line per merc (designer 2026-11-09); absent: the hashed stock line (rewardComment)
 }
+
+/** A merc's short Reward-screen comment for each way a run ends (flavor only, D-0467): `win` a cleared quest, `loss` the rest. */
+export interface RewardComment { win?: string; loss?: string }
 
 /** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-0426 item 4: never a Material (a rare find). */
 export type TargetKind = 'gold' | 'recruit' | 'captive' | 'goods';

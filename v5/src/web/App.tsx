@@ -39,6 +39,8 @@ export const SAVE = 'airaider.v5.save';
 const PREFS = 'airaider.v5.prefs';
 export interface Prefs { seed: number; speed: 1 | 2 | 4 }
 const DEFAULT_PREFS: Prefs = { seed: 7, speed: 1 };
+/** End week waits at most this long for the planned run's AI call; then the stock lines stand (ui-ai.md: AI text is flavor) */
+const END_WAIT_MS = 20000;
 
 export const load = <T,>(k: string): T | null => { try { const s = localStorage.getItem(k); return s ? (JSON.parse(s) as T) : null; } catch { return null; } };
 const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage off: play on */ } };
@@ -83,19 +85,35 @@ export function App() {
   // the toasts (ui-language.md "Toast"): icon and signed-number toasts from the events' typed fields and the state before and after
   const toast = useCallback((events: GameEvent[], before?: GameState | null, after?: GameState | null) => stepToasts(events, before, after), []);
 
-  /** apply one command to the latest state; returns the step's result (the run screen animates from it) */
+  /** apply one command to the latest state; returns the step's result (the run screen animates from it). An AI reply already
+   *  back for a request the step made (the planned run's call, asked at Confirm) lands in the same step. */
   const act = useCallback((cmd: Command): StepResult | null => {
     const g = gameRef.current;
     if (!g) return null;
-    const r = step(g, cmd);
+    let r = step(g, cmd);
+    for (const c of ai.take(r.state)) { const x = step(r.state, c); r = { state: x.state, events: [...r.events, ...x.events] }; }
     gameRef.current = r.state;
     setGame(r.state);
     const found = r.events.filter((e): e is Find => e.t === 'find');
     if (found.length) setFinds(f => [...f, ...found]);
     if (r.events.some(e => e.t === 'reveal')) setPull(r.events); // the engine has revealed it all; the screen only presents it
     return r;
-  }, []);
-  const send = useCallback((c: Choice) => { const before = gameRef.current; const r = act(c.cmd); if (r) toast(r.events, before, r.state); }, [act, toast]);
+  }, [ai]);
+  const sendNow = useCallback((c: Choice) => { const before = gameRef.current; const r = act(c.cmd); if (r) toast(r.events, before, r.state); }, [act, toast]);
+  // End week waits for the planned run's AI call (the designer, 2026-11-09), at most END_WAIT_MS; with the AI off nothing waits
+  const [aiWait, setAiWait] = useState(false);
+  const waiting = useRef(false);
+  const send = useCallback((c: Choice) => {
+    const g = gameRef.current;
+    if (c.cmd.t !== 'endWeek' || !g || !ai.pending(g)) { sendNow(c); return; }
+    if (waiting.current) return;
+    waiting.current = true; setAiWait(true);
+    void ai.wait(g, END_WAIT_MS).then(() => {
+      waiting.current = false; setAiWait(false);
+      const now = gameRef.current, again = now && choices(now).find(x => x.cmd.t === 'endWeek'); // still listed: the player may have moved on
+      if (again && now.screen.name === g.screen.name) sendNow(again);
+    });
+  }, [ai, sendNow]);
 
   const closePull = useCallback(() => setPull(null), []);
   const begin = (seed: number): void => { setRunHold(false); setFinds([]); setGame(newGame({ seed })); setPrefs(p => ({ ...p, seed })); };
@@ -113,7 +131,7 @@ export function App() {
 
   const cs = choices(game);
   const prestige = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'prestige');
-  const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off' };
+  const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off', aiWait };
   const showRun = game.phase === 'run' || runHold;
   const View = SCREENS[game.screen.name];
   if (!showRun) runBar.current = null;

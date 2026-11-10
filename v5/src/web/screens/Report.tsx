@@ -1,6 +1,7 @@
 // Base report (D-0320; ui-ai.md "The weekly path"; ui-language.md): the week as result tiles. 'Week N' with the quest's result
 // chip; three tiles (🪙 the gold change, ◆ the Prestige gauge from prestigeBar with its change, 🙂 the mercs' mean Morale with its
-// change and '▲N can level' from levelSummary; ⛓ Terror as a fourth when thralls exist); the goods' net change; alerts as face
+// change and '▲N can level' from levelSummary; ⛓ Terror as a fourth when thralls exist); each good's overall plus or minus
+// this week (report.net: the stock before and after the week resolved); alerts as face
 // chips (level-ups, hunger and thirst streaks); the AI's speech bubbles (none with the AI off); then the work as building tiles
 // (art, worker faces, output chips) with a 'Worker of the week' spotlight in the work pose. Per-merc Morale is in a Drawer.
 // Everything is read from s.report (the engine wrote it when the week resolved), the week's history lines and engine reads.
@@ -186,9 +187,11 @@ export function Report({ s, cs, send }: ScreenProps) {
   const lvNames = lv.ready.map(id => unitById(s, id)?.name ?? id);
   const terrorNow = mean(thrallRows.map(x => x.after)), terrorD = terrorNow - mean(thrallRows.map(x => x.before));
 
-  // goods: one chip per good with its net change this week
-  const goods = [...new Set([...Object.keys(r.made), ...Object.keys(r.used)])]
-    .map(g => ({ g, made: r.made[g] ?? 0, used: r.used[g] ?? 0, net: (r.made[g] ?? 0) - (r.used[g] ?? 0) }))
+  // goods: one chip per good with its overall change this week (the engine's stock before and after: the quest's goods, made,
+  // used; an old save's report has made − used), the losses first
+  const brought = run?.banked.goods ?? {};
+  const goods = [...new Set([...Object.keys(r.net ?? {}), ...Object.keys(r.made), ...Object.keys(r.used)])]
+    .map(g => ({ g, made: r.made[g] ?? 0, used: r.used[g] ?? 0, quest: brought[g] ?? 0, net: r.net ? r.net[g] ?? 0 : (r.made[g] ?? 0) - (r.used[g] ?? 0) }))
     .filter(x => Math.abs(x.net) >= EPS).sort((a, b) => a.net - b.net);
 
   // the work, building by building in the report's order
@@ -226,8 +229,9 @@ export function Report({ s, cs, send }: ScreenProps) {
         {thrallRows.length > 0 && <Tile testid="tile-terror" icon="⛓" tone="terror" n={num(terrorNow)} delta={terrorD} tipLines={['Terror', 'the thralls\' mean']} />}
       </div>
       {goods.length > 0 && (
-        <div className="wr-goods" data-testid="goods-net">{goods.map(x => (
-          <Chip key={x.g} size="sm" icon={goodIcon(x.g)} n={`${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`} short={x.net < 0} tip={[x.g, `made ${num(x.made)}`, `used ${num(x.used)}`]} />
+        <div className="wr-goods" data-testid="goods-net" {...tip(['Goods this week', 'each good\'s stock change'])}>{goods.map(x => (
+          <span key={x.g} data-good={x.g} data-net={x.net > 0 ? 'up' : 'down'}><Chip size="sm" icon={goodIcon(x.g)} n={`${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`} tone={x.net > 0 ? 'ok' : 'bad'}
+            tip={[`${x.g} ${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`, x.quest > EPS && `from the quest +${num(x.quest)}`, x.made > EPS && `made +${num(x.made)}`, x.used > EPS && `used −${num(x.used)}`]} /></span>
         ))}</div>
       )}
       <Alerts s={s} />

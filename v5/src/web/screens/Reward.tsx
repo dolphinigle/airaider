@@ -1,13 +1,14 @@
 // Reward (D-0320, D-0304; ui-ai.md "The weekly path"; ui-language.md): the result banner, then the loot strip (gold paid counting
 // up, goods, this quest's Unknowns as face-down cards with Open), the checks row (Run.checks: each check's skill, ✓ or ✗ and who
-// tried it), then the squad as splash cards with corner badges (injuries, died, can level) and the skills each used with a mini XP
+// tried it), then the squad as splash cards with corner badges (injuries, died, can level), each living merc's short comment in a bubble
+// (rewardComment: the run call's line, else a stock line) and the skills each used with a mini XP
 // gauge (skillBar). The run log stays one collapsed 📜 line. The player may meet a Stranger now (the engine lists reveal / hire /
 // keep / pass here). Every number is the run's or an engine read's; every button sends a listed choice.
 
 import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import type { SkillName } from '../../engine/data';
-import { canLevelUp, freePens, freeRooms, housingFull, penCap, pensFull, rareDrops, skillBar, wage, unitStar, abilityText, attrsText } from '../../engine/index';
+import { canLevelUp, freePens, freeRooms, housingFull, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
 import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { Rest } from './parts';
@@ -95,7 +96,7 @@ function SkillXp({ m, k }: { m: Merc; k: string }) {
   );
 }
 
-/** A squad member's splash card: corner badges (🩹 injuries, ☠ died, ⤒ can level), the name, the skills used with their XP bars. */
+/** A squad member's splash card: corner badges (🩹 injuries, ☠ died, ⤒ can level), their comment in a speech bubble under the art, the name, the skills used with their XP bars. */
 function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
   const run = s.quest.run!, m = s.roster.mercs.find(x => x.id === id);
   const name = nameOf(s, id), dead = run.deaths.includes(id), inj = run.injuries[id] ?? [];
@@ -111,10 +112,10 @@ function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
         {badges.map(b => <Badge key={b.kind} kind={b.kind} n={b.n} tip={b.tip} />)}
       </span>
       <Splash m={m} name={name} className="rw-splash" pose={dead ? 'hurt' : run.result === 'win' ? 'celebrate' : 'idle'} />
+      {say && <span className="rw-say" data-testid="reward-say" role="status" aria-label={`${name} says`}>{say}</span>}
       <figcaption>
         <b className="rw-name">{name}</b>
         {m && used.length > 0 && <span className="rw-skills">{used.map(k => <SkillXp key={k} m={m} k={k} />)}</span>}
-        {say && <span className="rw-say" {...tip([say])}>{say}</span>}
       </figcaption>
     </figure>
   );
@@ -159,7 +160,8 @@ export function Reward({ s, cs, send }: ScreenProps) {
           icon={<span className="find-icon">{KIND_ICON[x.ticket.kind]}<Badge kind="new" tip={['Rare find', `Lv ${x.ticket.level}`]} /></span>} title={x.headline} />
       ))}
       <Checks s={s} />
-      <div className="rw-squad">{run.squad.map(id => <Victor key={id} s={s} id={id} />)}</div>
+      {/* each living merc's short comment (the designer, 2026-11-09): the run call's line, else the stock line */}
+      <div className="rw-squad">{run.squad.map(id => <Victor key={id} s={s} id={id} say={rewardComment(s, run, id) ?? undefined} />)}</div>
       {s.roster.met.length > 0 && (
         <Panel className="rw-met" testid="met">
           {s.roster.met.some(m => !m.captive) && freeRooms(s) <= 0 && <p className="warnline">{housingFull(s, 'room')}</p>}

@@ -79,6 +79,10 @@
 .bdock .bd-grp, .bdock .bd-warn { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); min-width: 0; }
 .bdock .bd-warn { flex: 1 1 auto; justify-content: flex-end; }
 .bdock .bd-leave { display: inline-flex; }
+/* End week waiting for the planned run's AI call: a small spinner in the button */
+.bdock .bd-spin { display: inline-block; width: 1em; height: 1em; margin-right: .35em; vertical-align: -0.15em; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: bd-spin .8s linear infinite; }
+@keyframes bd-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .bdock .bd-spin { animation-duration: 2.4s; } }
 .bdock .bd-leave .k-pc-face { box-shadow: 0 0 0 2px var(--hp-foe-l); }
 .bdock > .btn { margin-left: auto; }
 .bghost .k-pc { filter: drop-shadow(var(--sh2)); }

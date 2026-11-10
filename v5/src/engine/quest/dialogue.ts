@@ -1,6 +1,6 @@
 // D-0358: presentation-only selection, short fallbacks and actual-speaker delivery. Never draws gameplay RNG.
 import { P } from '../params';
-import type { EncounterDialogue, GameEvent, GameState, Run, SpeechLine } from '../types';
+import type { EncounterDialogue, GameEvent, GameState, RewardComment, Run, SpeechLine } from '../types';
 import { findMerc, hash, hashPick } from '../util';
 
 export function dialogueNodes(seed: number, quest: string, count: number): number[] {
@@ -28,6 +28,22 @@ export function ensureDialogue(s: GameState, run: Run): void {
     };
     run.dialogue[i] = d;
   }
+}
+
+/** The Reward screen's stock lines (designer 2026-11-09: a short comment from each merc), hashed per run and merc. */
+const STOCK_WIN = ['We earned this one.', 'Good work, all of you.', 'That went well.', 'I could use a drink.', 'Easy money.', 'Home, then.'];
+const STOCK_LOSS = ['We live to try again.', 'Next time.', 'That could have gone better.', 'At least we got out.', 'I need a rest.', 'We were not ready.'];
+export function stockComment(seed: number, quest: string, unit: string): Required<RewardComment> {
+  const key = `${seed}:${quest}:${unit}:reward`;
+  return { win: hashPick(`${key}:win`, STOCK_WIN), loss: hashPick(`${key}:loss`, STOCK_LOSS) };
+}
+
+/** A merc's Reward comment for how the run ended: the run call's line, else the stock line; none for a merc who died or a run still going.
+ *  Flavor only (D-0467): it reads nothing back into play. */
+export function rewardComment(s: GameState, run: Run, unit: string): string | null {
+  if (!run.result || run.deaths.includes(unit) || !run.squad.includes(unit)) return null;
+  const k = run.result === 'win' ? 'win' : 'loss';
+  return run.comments?.[unit]?.[k] ?? stockComment(s.seed, run.quest.id, unit)[k];
 }
 
 /** One short utterance; interjections/fragments are valid. Reject bad fields, never rewrite the model. */
