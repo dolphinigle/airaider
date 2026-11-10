@@ -72,7 +72,7 @@ const caught = sel => page.waitForFunction(q => !!document.querySelector(q), sel
 const got = (await caught('.qstage .bolt')) ? 'attack+bolt' : (await caught('.actor.merc.pose-attack')) ? 'attack' : '';
 await shot('battle', false, false);
 console.log(`battle caught: ${got || 'no attack pose'}`);
-await click('.seg button:has-text("4×")');
+await click('[data-testid="run-speed"] button:has-text("4×")');
 await page.waitForSelector('button:has-text("See the reward")', { timeout: 180000 });
 await click('button:has-text("See the reward")');
 const reward = await page.waitForSelector('.victory2', { timeout: 10000 }).catch(() => null);
