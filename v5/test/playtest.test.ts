@@ -112,7 +112,7 @@ describe('E-0039 playtest r3 fixes', () => {
 describe('E-0039 playtest r4 fixes', () => {
   const planBase = (seed: number): GameState => step(newGame({ seed }), { t: 'skipQuest' }).state;
 
-  it('End week names a need building with nobody home this week (its only worker away or unassigned)', () => {
+  it('D-0495: a need building with nobody home this week still serves; End week names no unserved need', () => {
     let s = planBase(4);
     s.gold = 1e4; s.stock.wood = 100;
     const m = s.roster.mercs[0]!;
@@ -124,8 +124,8 @@ describe('E-0039 playtest r4 fixes', () => {
     }
     const end = (st: GameState) => choices(st).find(c => c.id === 'end')!;
     expect(end(s).label).not.toContain('NOT SERVED');
-    s.quest.plan.squad = [m.id]; // the Server goes on the quest
-    expect(end(s).label).toContain('NOT SERVED: Food (Mess Hall: nobody home)');
+    s.quest.plan.squad = [m.id]; // the Server goes on the quest: the Mess Hall serves from its goods all the same
+    expect(end(s).label).not.toContain('NOT SERVED');
   });
 
   it('relic placement ids name the relic and the slot, so a chain of placements stays on target', () => {
@@ -388,7 +388,7 @@ describe('E-0043 playtest round 9 fixes', () => {
     expect(out.match(/teaches its students/g)).toHaveLength(1);
   });
 
-  it('Send names a need left unserved again without "Morale about −0" (its score was already 0 last week)', async () => {
+  it('D-0495: sending the Mess Hall\'s only worker leaves no need unserved (the building serves unstaffed)', async () => {
     const { awayCost } = await import('../src/engine/base');
     const s = newGame({ seed: 109 }), cook = s.roster.mercs[0]!;
     const ev: GameEvent[] = [];
@@ -401,10 +401,7 @@ describe('E-0043 playtest round 9 fixes', () => {
     applyBaseCommand(s, { t: 'assign', unit: cook.id, building: 'Mess Hall', job: 0 }, ev);
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
     for (const m of s.roster.mercs) m.needs = {}; // Food went unserved last week too
-    const [n] = awayCost(s, [cook.id]).needs;
-    expect(n).toMatchObject({ need: 'Food', building: 'Mess Hall', morale: 0 });
-    expect(n!.text).toMatch(/Food unserved again, nobody home at the Mess Hall/);
-    expect(n!.text).not.toMatch(/−0/);
+    expect(awayCost(s, [cook.id]).needs).toEqual([]);
   });
 
   it('a full Dormitory or Captive Quarters names the next step: buy one, or the tier that opens the next (never "buy a cell" with none to buy)', async () => {

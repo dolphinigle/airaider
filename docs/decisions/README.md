@@ -497,4 +497,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0492](D-0492-one-work-point-model-for-every-building-base-wp-times-effect.md) | One work-point model for every building (base WP times effectiveness); production raises effectiveness, Prestige varies by building, Morale is consumption into base WP | accepted | designer | 2026-11-09 |
 | [D-0493](D-0493-ui-design-language-and-the-gamified-screens.md) | UI design language and the gamified screens | accepted | claude | 2026-11-10 |
 | [D-0494](D-0494-rail-rations-expand-merc-inspector-reward-level-line.md) | The rail's rations expand to their goods, the Base's merc inspector card, the Reward screen's level-up line | accepted | claude | 2026-11-10 |
+| [D-0495](D-0495-a-morale-building-serves-unstaffed-d-0490-built.md) | A Morale building serves unstaffed, its goods give the Morale and a worker adds service points (D-0490 built) | accepted | claude | 2026-11-10 |
 <!-- index:end -->

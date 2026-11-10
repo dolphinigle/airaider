@@ -344,15 +344,15 @@ describe('D-0405: a lesson and the home Job it idles', () => {
     expect(lines.map(w => w.note)).toEqual(['patient']); // healing, no Student line
   });
 
-  it('a need building staffed only by a taught student shows NOT SERVED on End week and in the Send note; a paused lesson does not', () => {
+  it('a need building staffed only by a taught student shows no NOT SERVED (D-0495: it serves unstaffed); the lesson still names the Job it idles', () => {
     const { s, trainer, student } = ground();
     s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 7);
     s.base.buildings['Mess Hall']!.jobs[0]!.workers = [student.id];
     const end = (x: GameState): Choice => choices(x).find(c => c.id === 'end')!;
     expect(end(s).label).not.toContain('NOT SERVED');
     s.base.lessons = [{ student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 }];
-    expect(unstaffedNeeds(s)).toEqual([{ need: 'Food', building: 'Mess Hall' }]);
-    expect(end(s).label).toContain('NOT SERVED: Food (Mess Hall: nobody home)');
+    expect(unstaffedNeeds(s)).toEqual([]);
+    expect(end(s).label).not.toContain('NOT SERVED');
     expect(end(s).label).toContain(`${student.name} idles Mess Hall`); // the lesson names the Job it idles
     // the same worker, with the trainer on the quest (lesson paused): the Mess Hall runs and nothing is flagged
     expect(awayCost(s, [trainer.id]).needs).toEqual([]);
@@ -360,7 +360,7 @@ describe('D-0405: a lesson and the home Job it idles', () => {
     const cook = s.roster.mercs[2]!;
     s.base.buildings['Mess Hall']!.jobs[0]!.workers = [student.id, cook.id];
     expect(unstaffedNeeds(s)).toEqual([]);
-    expect(awayCost(s, [cook.id]).needs.map(n => n.building)).toEqual(['Mess Hall']);
+    expect(awayCost(s, [cook.id]).needs).toEqual([]);
   });
 });
 

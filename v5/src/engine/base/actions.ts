@@ -166,17 +166,10 @@ export function projectDims(s: GameState, delta: number): { held: number; dims: 
   return { held, dims: dimsAt(s, held) };
 }
 
-/** Needs whose building stands lit but has no worker home this week (the squad's slots idle, D-0320): flagged on End week,
- *  since one unserved week drops every merc's Morale level at once (E-0039 playtest r4). */
-export function unstaffedNeeds(s: GameState): { need: string; building: string }[] {
-  const away = new Set(s.phase === 'plan' ? awayIds(s) : []); // the planned squad and the mercs on loan (D-0405)
-  const taught = taughtStudents(s, awayNow(s)); // D-0405: a taught student's home Job idles, so they serve nothing this week
-  return Object.entries(NEED_OF).flatMap(([building, need]) => {
-    const b = s.base.buildings[building];
-    if (!b || b.eff <= 0 || !b.jobs.length || !(NEEDS as readonly string[]).includes(need) || needFree(s, need)) return []; // D-0406: a need met free serves with nobody home
-    return b.jobs.some(j => j.workers.some(w => !away.has(w) && !taught.has(w))) ? [] : [{ need, building }];
-  });
-}
+/** D-0495: always none. A need's building serves from the moment it stands lit, with nobody home too (the designer's D-0490 and D-0492:
+ *  a Morale building keeps its base value unstaffed; a worker adds service points), so no week leaves a need unserved for want of a
+ *  worker. Kept for the UIs and the End-week preview that listed them. */
+export function unstaffedNeeds(_s: GameState): { need: string; building: string }[] { return []; }
 
 /**
  * The line both UIs show when a met Stranger has no room or cell (E-0043 playtest r9: "buy a cell (cells)" showed when every
@@ -207,20 +200,7 @@ export function dreadStatus(s: GameState): { dread: string; building: string; bu
  * are standing (D-0320): the squad's slots idle, so the player plans who goes and who serves.
  */
 export function awayCost(s: GameState, squad: string[]): { needs: { need: string; building: string; morale: number; text: string }[]; prestige: number } {
-  const gone = new Set([...squad, ...loanedOut(s)]), ms = s.roster.mercs, taught = taughtStudents(s, [...gone]); // D-0405: taught students' home Jobs idle too
-  const needs = Object.entries(NEED_OF).flatMap(([building, need]) => {
-    const b = s.base.buildings[building];
-    if (!b || b.eff <= 0 || !b.jobs.length || !(NEEDS as readonly string[]).includes(need) || needFree(s, need)) return []; // D-0406: a need met free serves with nobody home
-    const workers = b.jobs.flatMap(j => j.workers);
-    if (!workers.some(w => gone.has(w)) || workers.some(w => !gone.has(w) && !taught.has(w))) return [];
-    const loss = ms.length ? ms.reduce((a, m) => a + (m.needs[need] ?? 0) + (need === 'Food' && (m.needs.Food ?? 0) > 0 ? -P.morale.foodPenalty : 0), 0) / ms.length : 0;
-    const morale = Math.round(loss * 10) / 10;
-    // E-0043 playtest r9: a need left unserved last week too scored 0, so the note read "Morale about −0 each", as if leaving it
-    // cost nothing; it says the need stays out instead. One string for both UIs.
-    const text = morale > 0 ? `${need} unserved, nobody home at the ${building}: Morale about −${morale} each`
-      : `${need} unserved again, nobody home at the ${building}: Morale stays without it`;
-    return [{ need, building, morale, text }];
-  });
+  const needs: { need: string; building: string; morale: number; text: string }[] = []; // D-0495: a need's building serves with nobody home, so the squad leaving costs no need
   const held = (away: string[]): number => Object.values(prestigeSources(s, projectedPrestigeOutput(s, away))).reduce((a, b) => a + b, 0);
   return { needs, prestige: libraryOpen(s) ? Math.max(0, Math.floor(held([]) - held(squad) + 1e-9)) : 0 }; // projectedPrestigeOutput adds the loans itself, so both sides count them
 }

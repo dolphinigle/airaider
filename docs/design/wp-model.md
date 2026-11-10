@@ -26,6 +26,9 @@ Every building has one key number, the work points (WP) it produces: WP = Base W
 
 ## Today's engine (before the refactor)
 
+Built already (D-0495): a Morale building (the five needs, not the Terror dreads) serves its goods the moment it is built and lit, with nobody home; a worker adds the service points.
+
+
 Output = Σ W × (1 + worker mods) × (1 + building mods) × the Prestige-short efficiency; Prestige buildings produce nothing unstaffed; Morale scores items by tier × the building's efficiency plus service points of ¼ of the workers' output ([base.md](base.md)). The refactor makes one function, `buildingWp`, return `{ base, eff, wp, parts }` for every building so output, Prestige, Morale and both UIs read the same figure.
 
 ## Source

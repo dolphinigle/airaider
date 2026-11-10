@@ -323,12 +323,17 @@ export function liftDims(s: GameState, away: string[]): void {
 
 // ------------------------------------------------------------ step 4: consumption (needs and dreads)
 
-/** Is a need's (dread's) core building serving this week? Built, running, staffed (the Captives' Yard has no Job) (D-0300). */
+/**
+ * Is a need's (dread's) core building serving this week? Built and lit (D-0495, the designer's D-0490 and D-0492: a Morale building
+ * keeps its base value unstaffed; it stands for its need as soon as it is built, the goods consumed give the Morale, and a worker
+ * only adds its service points, `servicePerWp` × its output; before D-0495 a Job staffed by someone home was also required, D-0300).
+ */
 export function needServing(s: GameState, need: string): boolean {
   const name = Object.keys(NEED_OF).find(b => NEED_OF[b] === need)!;
   const b = s.base.buildings[name];
   if (!b || b.eff <= 0) return false;
-  return jobsOf(name).length === 0 || (s.base.output[name] ?? 0) > 0;
+  // a dread's building (Terror, the thralls' side) keeps the D-0300 gate: staffed (the ruling is about the Morale buildings; the Captives' Yard has no Job)
+  return !(DREADS as readonly string[]).includes(need) || jobsOf(name).length === 0 || (s.base.output[name] ?? 0) > 0;
 }
 /** The items a need's building serves now: tier-1 with Build, later ones bought, active and switched on (base.md). `allOn`: D-0406's Need Met Free, every owned item counts whatever its toggle says. */
 export function servedItems(s: GameState, need: string, allOn = false): ReturnType<typeof needItems> {

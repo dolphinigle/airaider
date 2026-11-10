@@ -279,16 +279,16 @@ export function medicineNote(s: GameState): string | null {
 
 /**
  * D-0449..D-0451: a need's ration notes for the Needs screen, the same words in both UIs: a basic need whose building is not built
- * or not serving this week (dark, or no worker home) draws its ration with no Morale; Entertainment has no ration; Food and Drink
+ * or not serving this week (not built, or dark) draws its ration with no Morale; Entertainment has no ration; Food and Drink
  * short weeks make a merc leave; the Medicine shortage. Empty for a need with nothing to say.
  */
 export function needNotes(s: GameState, need: string): string[] {
-  const bname = NEED_BUILDING[need as keyof typeof NEED_BUILDING], b = s.base.buildings[bname], away = new Set(awayIds(s));
-  const serves = !!b && b.eff > 0 && (needFree(s, need) || !b.jobs.length || b.jobs.some(j => j.workers.some(w => !away.has(w)))); // D-0406: met free serves with nobody home
+  const bname = NEED_BUILDING[need as keyof typeof NEED_BUILDING], b = s.base.buildings[bname];
+  const serves = !!b && b.eff > 0; // D-0495: built and lit; staffed or not
   const out: string[] = [], g = RATION_GOOD[need];
   if (g && !serves) {
     const have = s.stock[g] ?? 0;
-    out.push(`RATION ONLY: each merc draws ${P.morale.basketQ} ${g} a week (stock ${Math.round(have * 10) / 10}${have > 1e-9 ? '' : ': OUT, nothing drawn'}), no Morale until the ${bname} is built and staffed`);
+    out.push(`RATION ONLY: each merc draws ${P.morale.basketQ} ${g} a week (stock ${Math.round(have * 10) / 10}${have > 1e-9 ? '' : ': OUT, nothing drawn'}), no Morale until the ${bname} is built`);
   } else if (need === 'Entertainment' && !serves) out.push('no ration (Entertainment only through the Common Room; may be fully off)');
   if (need === 'Food' || need === 'Drink') out.push(`${P.food.leaveAt} short weeks in a row and a merc leaves`);
   else if (need === 'Medicine' && medicineOut(s)) out.push('NO MEDICINE: the wounded stay wounded (D-0451)');

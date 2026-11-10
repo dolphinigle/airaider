@@ -356,15 +356,17 @@ describe('Morale and Terror (B21–B26)', () => {
     week(s);
     for (const m of s.roster.mercs) expect(m.needs).toEqual({});
   });
-  it('B22, B25: Morale from Food only while the Mess Hall is staffed; zero Food gives the penalty, other needs none', () => {
+  it('B22, B25, D-0495: Food Morale comes from the goods once the Mess Hall stands, a worker adds its service points; zero Food gives the penalty, other needs none', () => {
     const { s, ms } = fed();
     week(s);
     const f = P.morale.itemPoints[0]! + s.base.output['Mess Hall']! * P.morale.servicePerWp;
     for (const m of ms) expect(m.morale).toBeCloseTo(f);
     run(s, { t: 'unassign', unit: ms[0]!.id });
     week(s);
-    for (const m of ms) expect(m.morale).toBe(P.morale.foodPenalty);
-    expect(s.stock.vegetables).toBeCloseTo(100 - 2 * ms.length * P.morale.basketQ); // unstaffed, the ration is still drawn, scoring nothing (D-0449, D-0451)
+    for (const m of ms) expect(m.morale).toBeCloseTo(P.morale.itemPoints[0]!); // unstaffed: the goods alone (D-0490, D-0492), no service points
+    expect(s.stock.vegetables).toBeCloseTo(100 - 2 * ms.length * P.morale.basketQ);
+    s.stock.vegetables = 0; week(s);
+    for (const m of ms) expect(m.morale).toBe(P.morale.foodPenalty); // no Food at all: the penalty
   });
   it('B23: the basket is a fixed Q split over the goods a merc gets; a new good raises Morale, not the volume', () => {
     const { s, ms } = fed();

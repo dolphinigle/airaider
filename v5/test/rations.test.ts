@@ -78,17 +78,21 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     expect(s.roster.mercs.every(m => fed.Drink[m.id] === 0 && fed.Food[m.id] === 1)).toBe(true);
     expect(Object.values(s.stock).every(x => x >= 0)).toBe(true);
   });
-  it('Morale counts once the core building stands and is staffed; built but unstaffed it is a ration only', () => {
+  it('Morale counts once the core building stands, staffed or not (D-0495); a worker adds its service points', () => {
     const s = newGame({ seed: 3 });
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
-    s.base.output = {};
+    expect(s.roster.mercs.every(m => m.needs.Food == null)).toBe(true); // no building: a ration only
     consumeNeeds(s, []);
     expect(s.roster.mercs.every(m => m.needs.Food == null)).toBe(true);
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
+    s.base.output = {};
     const veg = s.stock.vegetables!;
-    s.base.output = { 'Mess Hall': 1 }; // staffed and serving (needServing reads the week's output)
-    consumeNeeds(s, []);
-    expect(s.roster.mercs.every(m => (m.needs.Food ?? 0) > 0)).toBe(true);
+    consumeNeeds(s, []); // built and unstaffed: the goods give Morale
+    const bare = s.roster.mercs[0]!.needs.Food ?? 0;
+    expect(bare).toBeGreaterThan(0);
     expect(s.stock.vegetables!).toBeLessThan(veg);
+    s.base.output = { 'Mess Hall': 4 }; // a worker adds service points
+    consumeNeeds(s, []);
+    expect(s.roster.mercs[0]!.needs.Food ?? 0).toBeGreaterThan(bare);
   });
   it('thralls draw no ration (they keep their dreads only); captives in the pens draw nothing', () => {
     const s = newGame({ seed: 4 }), m = s.roster.mercs.pop()!;
@@ -185,7 +189,7 @@ describe('D-0450: the floor', () => {
   });
   it('the Needs notes, the same words in both UIs: ration only before the building, the leave ladder, no medicine', () => {
     const s = newGame({ seed: 5 });
-    expect(needNotes(s, 'Food')).toEqual([expect.stringMatching(/^RATION ONLY: each merc draws .* vegetables a week .*no Morale until the Mess Hall is built and staffed/), `${P.food.leaveAt} short weeks in a row and a merc leaves`]);
+    expect(needNotes(s, 'Food')).toEqual([expect.stringMatching(/^RATION ONLY: each merc draws .* vegetables a week .*no Morale until the Mess Hall is built/), `${P.food.leaveAt} short weeks in a row and a merc leaves`]);
     expect(needNotes(s, 'Entertainment')[0]).toMatch(/no ration/);
     expect(needNotes(s, 'Medicine').some(x => /NO MEDICINE/.test(x))).toBe(false);
     for (const g of MEDICINE_GOODS) s.stock[g] = 0;

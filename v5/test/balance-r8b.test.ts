@@ -1,4 +1,4 @@
-// E-0043 round 8b: Send names what it leaves unserved at home; checks are answerable with a fair stake.
+// E-0043 round 8b: Send names what it leaves unserved at home (D-0495: no need is left unserved for want of a worker); checks are answerable with a fair stake.
 import { describe, expect, it } from 'vitest';
 import { P, awayCost, choices, newGame, step } from '../src/engine';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
@@ -7,7 +7,7 @@ import { checkChance } from '../src/engine/quest/run';
 import { WORK_SKILLS, type SkillName } from '../src/engine/data';
 
 describe('E-0043 r8b: Send says what the squad leaves at home', () => {
-  it('a need whose only worker goes is named with the Morale each merc loses; a worker who stays home clears it', () => {
+  it('D-0495: a need whose only worker goes costs nothing (the building serves unstaffed), and Send names no need', () => {
     let s: GameState = newGame({ seed: 4 });
     s.gold = 1e4; s.stock.wood = 100;
     const cook = s.roster.mercs.find(m => m.battle.length)!;
@@ -21,7 +21,7 @@ describe('E-0043 r8b: Send says what the squad leaves at home', () => {
     base({ t: 'assign', unit: cook.id, building: 'Mess Hall', job: 0 });
     for (const m of s.roster.mercs) m.needs = { Food: 1.4 };
     const cost = awayCost(s, [cook.id]);
-    expect(cost.needs).toEqual([{ need: 'Food', building: 'Mess Hall', morale: 3.4, text: expect.stringMatching(/Morale about −3\.4 each/) }]); // its score plus the Food penalty
+    expect(cost.needs).toEqual([]);
     expect(awayCost(s, s.roster.mercs.filter(m => m.id !== cook.id).map(m => m.id)).needs).toEqual([]);
     // on the board's Send
     s.screen = { name: 'board' };
@@ -30,7 +30,7 @@ describe('E-0043 r8b: Send says what the squad leaves at home', () => {
     go({ t: 'squad', unit: cook.id, op: 'add' });
     for (const m of s.roster.mercs.filter(m => m.id !== cook.id && m.battle.length).slice(0, q.size - 1)) go({ t: 'squad', unit: m.id, op: 'add' });
     const ok = choices(s).find(c => c.id === 'ok')!;
-    expect(ok.label).toMatch(/Food unserved, nobody home at the Mess Hall: Morale about −3\.4 each/);
+    expect(ok.label).not.toMatch(/unserved/);
   });
 });
 

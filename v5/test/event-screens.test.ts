@@ -91,10 +91,10 @@ describe('D-0406: a need met free on the Needs screens and the warnings', () => 
     expect(out).toContain('met free by the event');
     expect(out).not.toMatch(/Food · Mess Hall: NOT SERVING/);
   });
-  it('NOT SERVED ignores a need the event meets free, and warns without it', () => {
+  it('NOT SERVED never shows for want of a worker (D-0495), with or without the event that meets the need free', () => {
     const s = freeWeek();
     const endNote = (t: GameState): string => (choices(onScreen(t, 'base')).find(c => c.cmd.t === 'endWeek')?.label ?? '');
-    expect(endNote(s)).toContain('NOT SERVED');
+    expect(endNote(s)).not.toContain('NOT SERVED');
     expect(endNote(force(clone(s), 'need.food.free'))).not.toContain('NOT SERVED: Food');
   });
 });
