@@ -1,6 +1,6 @@
 // engine/week/plan.ts: the Week Plan view (D-0405 build slice B): one list of every unit and what it does this week (on the quest,
 // working at <building>/<job>, teaching, studying, on loan, resting, idle) with the warnings that need a fix (units with no Job,
-// needs unserved or short, paused lessons, a squad not full, an empty Broker seat, a Prestige dim) and where each fix is.
+// needs unserved or short, paused lessons, a squad not full, a Prestige dim) and where each fix is.
 // A pure read of the state: no rules here, nothing changes. Both UIs render it (the CLI `weekplan` screen, the GUI Week plan).
 
 import { JOBS } from '../data';
@@ -22,7 +22,7 @@ export interface PlanRow { unit: string; name: string; thrall: boolean; kind: Pl
 /** Where a warning is fixed: the screen to open (and its id, a building's name). The UIs match it to the listed `open` choice. */
 export interface PlanFix { screen: ScreenName; id?: string; label: string }
 /** What a warning is about, for the GUI's alert cards (the same facts as `text`, as data: D-0467). */
-export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'medicine' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'broker' | 'offers' | 'prestige';
+export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'medicine' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'offers' | 'prestige';
 /**
  * A warning: its sentence (`text`, both UIs' words) and the same facts as fields: `units` the unit ids involved, `need` and
  * `building`, `goods` short goods with have and need, `n` of `of` (a hunger streak of the leave ladder, a squad of its size, open
@@ -90,7 +90,6 @@ export function weekPlan(s: GameState): WeekPlan {
   if (quest && !full) warnings.push({ text: `The squad for ${quest.title} is ${plan.squad.length}/${quest.size}: no quest this week unless it is filled`, fix: { screen: 'board', label: 'Quest board' }, kind: 'squad', units: [...plan.squad], n: plan.squad.length, of: quest.size });
   const office = s.base.buildings[OFFICE];
   if (office) {
-    if (!office.jobs[0]?.workers.length) warnings.push({ text: 'The Contracts Office has no Broker: no offers will come next week', fix: { screen: 'building', id: OFFICE, label: `Open ${OFFICE}` }, kind: 'broker', building: OFFICE });
     const open = (s.contracts?.offers ?? []).filter(o => o.status === 'open').length;
     if (open) warnings.push({ text: `${open} offer${open > 1 ? 's' : ''} still open on the Contracts board (they vanish at End week)`, fix: { screen: 'contracts', label: 'Contracts Office' }, kind: 'offers', n: open });
   }
