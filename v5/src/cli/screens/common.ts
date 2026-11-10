@@ -2,7 +2,7 @@
 
 import type { GameState, Merc } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { P, canLevelUp, hungerStatus, levelGate, maxHp, power, skillLevel, starText, unitStar, xpBar, xpToNext } from '../../engine/index';
+import { P, canLevelUp, hungerStatus, levelGate, maxHp, moraleArrowText, power, skillLevel, starText, unitStar, xpBar, xpToNext } from '../../engine/index';
 
 /** A renderer: the screen's lines (header and choices are added by screen.ts); `view` is a CLI render filter (`show research <view>`, D-0462 item 8), never engine state. */
 export type Render = (s: GameState, view?: string[]) => string[];
@@ -13,12 +13,12 @@ export const unitName = (s: GameState, id: string): string => [...s.roster.mercs
 
 
 /**
- * The Morale (Terror) the next level needs, as the GUI's gauge with its tick: "Morale 25.4 / 30 for Lv 12 (→ 26 this week)" (the
- * designer, 2026-11-09; levelGate; the projection while planning).
+ * The Morale (Terror) the next level needs, as the GUI's gauge with its tick: "Morale 25.4 → 26 / 30 for Lv 12" (the designer,
+ * 2026-11-09; levelGate; D-0542: now → after this week, one number when they match).
  */
 export function gateText(s: GameState, m: Merc): string {
   const g = levelGate(s, m);
-  return `${g.stat} ${r1(g.morale)}${g.need != null ? ` / ${g.need} for Lv ${g.level + 1}` : ' (top level)'}${s.phase === 'plan' ? ` (→ ${r1(g.projected)} this week)` : ''}`;
+  return `${g.stat} ${moraleArrowText(g.morale, g.projected)}${g.need != null ? ` / ${g.need} for Lv ${g.level + 1}` : ' (top level)'}`;
 }
 
 /** A grouped merc summary with all skills in two columns (D-0337, D-0338). */
@@ -35,5 +35,5 @@ export function mercLine(s: GameState, m: Merc, n?: number): string {
   const skillRows: string[] = [];
   for (let i = 0; i < work.length; i += 2) skillRows.push(`     ${work[i]!.padEnd(34)}${work[i + 1] ?? ''}`);
   const job = Object.values(s.base.buildings).flatMap(b => b.jobs.map((j, i) => ({ b, i, j }))).find(x => x.j.workers.includes(m.id));
-  return `${n != null ? `#${n} ` : ''}${m.name} ${starText(unitStar(m))} Lv${m.level} XP ${m.xp}/${xpToNext(m)}${xpTag(m)} · HP ${m.hp}/${maxHp(m)}${m.wound ? ' (wounded: no medicine, D-0451)' : ''} · Power ${power(s, m)} · ${m.thrall ? 'Terror' : 'Morale'} ${r1(m.morale)} (cap Lv${m.moraleLevel})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''}${hungerStatus(m).map(h => ` · ${h.need === 'Food' ? 'HUNGRY' : 'THIRSTY'}${h.leaving ? ', LEAVING' : ''} ${h.streak}/${P.food.leaveAt}`).join('')} · ${job ? (JOBS[job.b.name]!.length > 1 ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : job.b.name) : 'no Job'}\n     Battle: ${bs}\n     Skills ([B] = battle):\n${skillRows.join('\n')}`;
+  return `${n != null ? `#${n} ` : ''}${m.name} ${starText(unitStar(m))} Lv${m.level} XP ${m.xp}/${xpToNext(m)}${xpTag(m)} · HP ${m.hp}/${maxHp(m)}${m.wound ? ' (wounded: no medicine, D-0451)' : ''} · Power ${power(s, m)} · ${m.thrall ? 'Terror' : 'Morale'} ${moraleArrowText(m.morale, levelGate(s, m).projected)} (cap Lv${m.moraleLevel})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''}${hungerStatus(m).map(h => ` · ${h.need === 'Food' ? 'HUNGRY' : 'THIRSTY'}${h.leaving ? ', LEAVING' : ''} ${h.streak}/${P.food.leaveAt}`).join('')} · ${job ? (JOBS[job.b.name]!.length > 1 ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : job.b.name) : 'no Job'}\n     Battle: ${bs}\n     Skills ([B] = battle):\n${skillRows.join('\n')}`;
 }

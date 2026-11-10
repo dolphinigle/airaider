@@ -1,5 +1,5 @@
 // GUI check, Skill Star-up (D-0474, D-0308, D-0468): loads the save `npx tsx test/gui/starup-save.ts <dir>` writes. Opens the first
-// merc's card from the Roster: the Morale gauge opens the Morale list (D-0541, also from the board's pinned card); the Skill Star-up box shows each skill's next star and cost, a dear step waits (short of gold or
+// merc's card from the Roster (each tile and the card's gauge show Morale now → after, D-0542): the Morale gauge opens the Morale list (D-0541, also from the board's pinned card); the Skill Star-up box shows each skill's next star and cost, a dear step waits (short of gold or
 // goods), a cheap one is bought (its toast, the gold drops); then phone width.
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/starup.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
@@ -35,8 +35,17 @@ await page.reload();
 await page.locator('button:has-text("Continue")').first().click();
 await page.waitForSelector('.tile');
 await page.locator('[data-door="roster"]').first().click();
+// D-0542: each Roster tile shows its Morale (Terror) as now → after this week, beside ⚔ Power
+await page.waitForSelector('[data-testid="roster-card"]');
+const cards = page.locator('[data-testid="roster-card"]'), arrows = page.locator('[data-testid="roster-card"] [data-testid="morale-arrow"]');
+check((await cards.count()) > 0 && (await arrows.count()) === (await cards.count()), 'each Roster tile shows its Morale now → after');
+console.log(`  roster arrows: ${(await arrows.allInnerTexts()).join(' | ')}`);
+await shot('roster-morale-arrow');
 await page.locator('[data-testid="roster-card"] .k-pc.press').first().click(); // the Roster's cards open the merc card
 await page.waitForSelector('[data-testid="skills"] [data-testid="starup"]');
+const ga = page.locator('[data-testid="morale-gauge"] [data-testid="morale-arrow"]');
+check((await ga.count()) === 1, 'the merc card Morale gauge label shows now → after');
+console.log(`  merc gauge label: ${await page.locator('[data-testid="morale-gauge"] .k-glabel').innerText()}`);
 // D-0541: the Morale gauge opens the Morale list (RimWorld's mood tab): a row a source, the total, the next level's need
 await page.locator('[data-testid="morale-gauge"]').first().click();
 const ml = page.locator('[data-testid="morale-list"]');

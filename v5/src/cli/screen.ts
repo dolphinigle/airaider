@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, bannerLines, choices, goodsView, isHalt, levelNote, levelSummary, prestigeBar, rationView, topBar } from '../engine/index';
+import { NEED_OF, P, bannerLines, choices, goodsView, isHalt, levelNote, levelSummary, moraleArrowText, prestigeBar, rationView, topBar } from '../engine/index';
 import { BUILDINGS, JOBS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -115,7 +115,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       ...r.work.map(w => `  ${unitName(s, w.unit)} (${roles(w.building) > 1 ? `${w.job} @ ${w.building}` : w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
       ...(r.net ? [`  Stock this week: ${Object.entries(r.net).filter(([, n]) => Math.abs(n) >= 0.05).sort((a, b) => a[1] - b[1]).map(([g, n]) => `${g} ${n > 0 ? '+' : '−'}${r1(Math.abs(n))}`).join(', ') || 'no change'}`] : []),
-      `  Morale: ${r.morale.map(m => `${unitName(s, m.unit)} ${r1(m.before)}→${r1(m.after)} (Lv${m.level})`).join(', ')}`,
+      `  Morale: ${r.morale.map(m => `${unitName(s, m.unit)} ${moraleArrowText(m.before, m.after)} (Lv${m.level})`).join(', ')}`,
       `  Wages ${r.wages} · Prestige ${r.prestige.held} (${r.prestige.inUse} in use, ${r.prestige.held - r.prestige.inUse} free)`,
       ...r.lines.map(l => '  ' + l),
     ];

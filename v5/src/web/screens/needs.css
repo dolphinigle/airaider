@@ -38,6 +38,7 @@
 .lv-nums { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); font: 600 var(--t-sm) var(--mono); }
 .lv-new { color: var(--muted); font: italic 400 var(--t-sm) var(--body); }
 .lv-proj { color: var(--morale); }
+.lv-marr { font: 700 var(--t-md) var(--mono); white-space: nowrap; }
 .lv-go { display: inline-flex; align-items: center; gap: var(--s1); padding: var(--s1) var(--s2) var(--s1) var(--s1); border: 1px solid var(--gold); border-radius: var(--r-pill);
   background: var(--card); color: var(--gold); font: 700 var(--t-xs) var(--body); }
 button.lv-go { cursor: pointer; }
