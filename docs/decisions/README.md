@@ -501,4 +501,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0496](D-0496-b5-loop-2-a-squad-whose-absence-darkens-most-of-the-base-cos.md) | "Auto-player: a squad whose absence darkens most of the base costs its share (habit)" | accepted | claude | 2026-11-10 |
 | [D-0497](D-0497-auto-player-idle-gold-pushes-a-prestige-building.md) | "Auto-player: while gold piles, a Prestige building's research and build get the ladder push (habit)" | accepted | claude | 2026-11-10 |
 | [D-0498](D-0498-the-terror-buildings-keep-the-staffed-gate-no-save-compatibility.md) | The Terror buildings keep the staffed gate; no save compatibility before the first release; the work-point refactor goes ahead | accepted | claude | 2026-11-10 |
+| [D-0507](D-0507-world-level-yes-provisions-no-war-room-stars-richer-only.md) | A world level the squad does not set (yes), provisions (no), War Room stars richer only with a later 4th card | accepted | designer | 2026-11-10 |
 <!-- index:end -->
