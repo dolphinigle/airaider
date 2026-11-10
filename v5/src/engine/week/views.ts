@@ -14,7 +14,7 @@ import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { needFree } from '../events/read';
 import { DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, PRESTIGE_RAISES, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph, traitGlyph } from '../data';
-import { allUnits, clone, round1 } from '../util';
+import { allUnits, clone, moraleArrowText, round1 } from '../util';
 import { figText } from '../base/wp';
 import { projectHome, type HomeProjection } from './index';
 
@@ -101,7 +101,7 @@ export function levelGate(s: GameState, m: Merc): LevelGate {
 /**
  * The Reward screen's level-up line (the designer, 2026-11-10: "the reward screen should clearly say if someone is ready for level UP
  * or if someone ready for level up but not enough morale"): `ready` (the level-up is listed), `held` (the XP is there or stopped
- * above what Morale supports, but Morale is short: the numbers now, the target and next week's projection) or null (the XP bar is still
+ * above what Morale supports, but Morale is short: Morale now → after this week (D-0542) and the target) or null (the XP bar is still
  * filling, nothing to say). Both UIs print `line`.
  */
 export interface LevelNote { state: 'ready' | 'held' | null; line: string; morale: number; need: number | null; projected: number; stat: 'Morale' | 'Terror' }
@@ -110,7 +110,7 @@ export function levelNote(s: GameState, m: Merc): LevelNote {
   const base = { morale: g.morale, need: g.need, projected: g.projected, stat: g.stat };
   if (g.ready) return { ...base, state: 'ready', line: `Ready to level up (Lv ${m.level + 1})` };
   if (g.blockedBy === 'morale' && g.need != null) {
-    return { ...base, state: 'held', line: `Level-up held: ${g.stat} ${r(g.morale)} of ${r(g.need)} for Lv ${m.level + 1}${g.projected > g.morale + 0.05 ? `, ${r(g.projected)} next week` : ''}` };
+    return { ...base, state: 'held', line: `Level-up held: ${g.stat} ${moraleArrowText(g.morale, g.projected)} of ${r(g.need)} for Lv ${m.level + 1}` }; // D-0542: now → after this week
   }
   return { ...base, state: null, line: '' };
 }

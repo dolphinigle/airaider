@@ -14,7 +14,7 @@ import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { Rest } from './parts';
 import { LeanChips, TicketStar, BaseStar, UnitIcons } from '../icons';
 import type { ScreenProps } from './props';
-import { Badge, Chip, CountUp, Gauge, NodeChip, Panel, PortraitCard, num, tip, type BadgeSpec } from '../kit';
+import { Badge, Chip, CountUp, Gauge, MoraleArrow, NodeChip, Panel, PortraitCard, num, tip, type BadgeSpec } from '../kit';
 import './results.css';
 
 const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squad retreats', wipe: 'Wiped out', failed: 'Quest failed' };
@@ -105,7 +105,7 @@ function LevelLine({ s, m }: { s: GameState; m: Merc }) {
     <span className={`rw-lvl ${ready ? 'ready' : 'held'}`} data-testid={ready ? 'lvl-ready' : 'lvl-held'}
       {...tip(ready ? [n.line, 'press Level up on the Merc card'] : [n.line, `${n.stat} comes from the goods the base serves`])}>
       <span aria-hidden="true">{ready ? '⤒' : '🔒'}</span>
-      {ready ? 'Ready to level up' : <>Needs {n.stat} {num(n.need ?? 0)}<span className="rw-lvl-next"> · has {num(n.morale)}{n.projected > n.morale + 0.05 && ` → ${num(n.projected)}`}</span></>}
+      {ready ? 'Ready to level up' : <>Needs {n.stat} {num(n.need ?? 0)}<span className="rw-lvl-next"> · has <MoraleArrow now={n.morale} after={n.projected} /></span></>}
     </span>
   );
 }

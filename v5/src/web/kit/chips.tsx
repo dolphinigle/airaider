@@ -2,6 +2,7 @@
 // Display only: every number comes from state, a choice's preview or an engine read helper (costView makes the CostItems).
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { moraleArrow } from '../../engine/index';
 import { tip } from './tip';
 import './kit.css';
 
@@ -57,7 +58,7 @@ export function CountUp({ n, float = true }: { n: number; float?: boolean }) {
 
 export interface ChipProps {
   icon?: ReactNode;
-  n?: number | string;      // a number (formatted here: one decimal at most) or an engine-formatted string
+  n?: number | string | ReactNode; // a number (formatted here: one decimal at most), an engine-formatted string or a MoraleArrow
   text?: string;            // a short word after the number, when the icon cannot say it
   delta?: number;           // a signed change: ▲ in --ok, ▼ in --bad
   tone?: Tone;
@@ -101,6 +102,18 @@ export function Delta({ from, to, unit }: { from: number; to: number; unit?: Rea
       <span className="k-arr" aria-label={dir === 'up' ? 'rises to' : dir === 'down' ? 'falls to' : 'stays'}>→</span>
       <span className="k-to"><CountUp n={to} /></span>
       {unit != null && <span className="k-unit">{unit}</span>}
+    </span>
+  );
+}
+
+/** D-0542: a unit's Morale (Terror) as Prestige's 'held → after': `4.2 → 5.1`, the after value in --ok (rises) or --bad (falls); one
+ * number when the two match at one decimal. The parts are the engine's moraleArrow, which the text UI prints too. */
+export function MoraleArrow({ now, after }: { now: number; after: number }) {
+  const p = moraleArrow(now, after);
+  if (p.after == null) return <span className="k-marr same" data-testid="morale-arrow">{num(p.now)}</span>;
+  return (
+    <span className={`k-marr ${p.dir}`} data-testid="morale-arrow" aria-label={`${num(p.now)}, ${p.dir === 'up' ? 'rises' : 'falls'} to ${num(p.after)} after this week`}>
+      {num(p.now)}<span className="k-marr-a" aria-hidden="true"> → </span><span className="k-marr-to">{num(p.after)}</span>
     </span>
   );
 }

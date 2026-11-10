@@ -185,7 +185,7 @@ A portrait-sized socket. Empty is a dashed `--edge` outline with `+`. Filled hol
 ## 5. Projections and hover sources (the designer's "hidden information")
 
 - **Prestige:** every Job change on a Prestige building moves the projected Prestige at once, in the top bar's ghost segment, the building's output Chip and the Prestige screen. The source is the engine projection (`projectedPrestigeOutput`, previewWeek).
-- **Morale:** each merc's Morale gauge has a tick at the Morale its next level needs and a ghost for this week's projection (engine read `levelGate`, `previewMorale`). The level-up button shows the missing piece (`🔒 🙂 25 / 30`).
+- **Morale:** each merc's Morale gauge has a tick at the Morale its next level needs and a ghost for this week's projection (engine read `levelGate`, `previewMorale`). The level-up button shows the missing piece (`🔒 🙂 25 / 30`). Wherever a unit's Morale (Terror) stands as a number it reads like Prestige, now → after this week (`4.2 → 5.1`, the after value green when it rises, red when it falls, one number when they match; engine `moraleArrow`, kit `MoraleArrow`, D-0542).
 - **A building's output:** its Chip shows this week's projection; its tip shows last week, workers and efficiency (`buildingKey`).
 - **End week:** the dock's warning chips come from the End-week choice's preview (away needs, hunger, medicine, Prestige `889 → 904`).
 

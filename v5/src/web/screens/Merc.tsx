@@ -18,7 +18,7 @@ import { MOD } from '../../ai/prompts/common';
 import { SKILL_ICON, byId, mercImg, pct, r1, type Pose } from '../look';
 import { ChoiceBtn, Splash, type Send } from '../ui';
 import { StarRow, TraitIcon } from '../icons';
-import { Badge, Chip, Cost, Gauge, IconBtn, Popover, ScreenHead, Slot, num, tip } from '../kit';
+import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, ScreenHead, Slot, num, tip } from '../kit';
 import { ATTR_DOES, ATTR_ICON, RelicSocket, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './merc.css';
@@ -104,7 +104,7 @@ function MoraleList({ s, m, at, onClose }: { s: GameState; m: Merc; at: HTMLElem
             <b className="mc-mlv">{sg(r.value)}</b>
           </div>
         ))}
-        <div className="mc-mlrow total" data-testid="morale-total" {...tip(['Total', 'after this week as planned', `now ${num(ms.now)}`])}><span className="mc-mlic" aria-hidden="true">{ms.stat === 'Terror' ? '⛓' : '🙂'}</span><span className="mc-mlname">Total</span><b className="mc-mlv">{num(ms.total)}</b></div>
+        <div className="mc-mlrow total" data-testid="morale-total" {...tip(['Total', 'after this week as planned', `now ${num(ms.now)}`])}><span className="mc-mlic" aria-hidden="true">{ms.stat === 'Terror' ? '⛓' : '🙂'}</span><span className="mc-mlname">Total</span><b className="mc-mlv"><MoraleArrow now={ms.now} after={ms.total} /></b></div>
         <div className="mc-mlneed" data-testid="morale-need">{ms.need == null ? 'Top level' : `Lv ${ms.level + 1} needs ${num(ms.need)}${ms.short > 0 ? ` · ${num(ms.short)} short` : ' ✓'}`}</div>
       </div>}
     </Popover>
@@ -131,7 +131,7 @@ function LevelBlock({ s, m, lv, send }: { s: GameState; m: Merc; lv?: Choice; se
       <span className="mc-gl" aria-hidden="true">{icon}</span>
       <button type="button" className={`mc-morale${terror ? ' terror' : ''}`} data-testid="morale-gauge" aria-label={`${g.stat}: where it comes from`} onClick={e => setAt(e.currentTarget)}>
         <Gauge tone={terror ? 'terror' : 'morale'} size="lg" value={g.morale} max={gateMax(g.need, g.morale, g.projected)} ghost={g.projected}
-          target={g.need ?? undefined} label={g.need == null ? num(g.morale) : short ? `${num(g.morale)} / ${num(g.need)}` : `${num(g.morale)} ✓`} tip={moraleTip} />
+          target={g.need ?? undefined} label={<><MoraleArrow now={g.morale} after={g.projected} />{g.need == null ? '' : short ? ` / ${num(g.need)}` : ' ✓'}</>} tip={moraleTip} />
       </button>
       <MoraleList s={s} m={m} at={at} onClose={() => setAt(null)} />
       <span className="mc-lvbtn">

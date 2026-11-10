@@ -1,5 +1,5 @@
 // Roster (D-0320; ui-language.md): a portrait-card grid in tabs (Mercs, Thralls, the Captives link to the pens when listed, else a
-// count chip), sorted by an icon Tab (view only). Each card: the face (its open choice), star row, level, ⚔ Power, an HP bar, a
+// count chip), sorted by an icon Tab (view only). Each card: the face (its open choice), star row, level, ⚔ Power and 🙂 Morale now → after (D-0542), an HP bar, a
 // Morale (a thrall's Terror) bar with the next level's need as its tick and this week's projection as its ghost, an XP bar that
 // turns into a glowing ⤒ when the level-up choice is listed (a 🔒 with the Morale it waits on when the bar is full and Morale is
 // short), status Badges (away, injuries, hunger and thirst, red when leaving, level above what Morale supports, no Job) and its Job
@@ -11,7 +11,7 @@ import type { Choice, GameState, Merc } from '../../engine/types';
 import { JOBS, isWorkSkill } from '../../engine/data';
 import { P, awayIds, hungerStatus, jobOf, levelGate, maxHp, power, skillLevel, trainedLevel, unitStar } from '../../engine/index';
 import { SKILL_ICON, buildingImg, findChoice, initials } from '../look';
-import { Chip, Drawer, Gauge, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
+import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
 import './roster.css';
@@ -76,7 +76,9 @@ function Card({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; 
   return (
     <div className={`ro-card${m.wound ? ' unhealed' : ''}`} data-testid="roster-card" data-unit={m.id}>
       <PortraitCard m={m} size="md" stars dim={away} badges={badgesOf(s, m, away, xp.frozen ? xp.why : '')} bars={{ hp: { hp: m.hp, max: mx }, [g.stat === 'Morale' ? 'morale' : 'terror']: g }}
-        keyNumber={m.thrall ? undefined : <Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />}
+        keyNumber={<span className="ro-key">{!m.thrall && <Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />}
+          <Chip size="sm" icon={stat} tone={m.thrall ? 'terror' : 'morale'} n={<MoraleArrow now={g.morale} after={g.projected} />}
+            tip={[g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, g.need != null ? `Lv ${m.level + 1} needs ${num(g.need)}` : 'top level']} /></span>}
         c={open} send={send} tip={[]} />
       <span className="ro-foot">
         {job && <span className="ro-job" {...tip([job.building, jobName])}><JobArt name={job.building} tier={s.base.buildings[job.building]?.tier ?? 1} /></span>}

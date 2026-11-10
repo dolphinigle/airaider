@@ -5,7 +5,7 @@ import { ABILITIES, ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../
 import {
   P, voiceExamples, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
-  equipText, hungerStatus, levelUpPreview, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines,
+  equipText, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
 
@@ -44,7 +44,7 @@ function moraleLines(s: GameState, m: Merc): string[] {
   return [
     `  ${ms.stat} after this week, where it comes from:`,
     ...ms.rows.map(r => `    ${r.icon} ${r.label} ${sg(r.value)}${tips(r) ? ` (${tips(r)})` : ''}`),
-    `    Total ${r1(ms.total)}${ms.need == null ? ' (top level)' : ` · Lv ${ms.level + 1} needs ${r1(ms.need)}${ms.short > 0 ? ` (${r1(ms.short)} short)` : ' ✓'}`}`,
+    `    Total ${moraleArrowText(ms.now, ms.total)}${ms.need == null ? ' (top level)' : ` · Lv ${ms.level + 1} needs ${r1(ms.need)}${ms.short > 0 ? ` (${r1(ms.short)} short)` : ' ✓'}`}`,
   ];
 }
 

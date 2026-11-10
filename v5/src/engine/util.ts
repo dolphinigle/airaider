@@ -54,6 +54,20 @@ export const round1 = (x: number): number => Math.round(x * 10) / 10;
 export const tenths = (t: number): string => (t / 10).toFixed(1);
 /** D-0457: a signed tenths shift for display (5 → "+0.5", -40 → "−4.0"). */
 export const signedTenths = (t: number): string => (t > 0 ? `+${tenths(t)}` : t < 0 ? `−${tenths(-t)}` : '±0');
+/**
+ * D-0542 (Prestige's 'held → after', for a unit's Morale or Terror): now and after this week as both UIs print it, '4.2 → 5.1'.
+ * Rounded to one decimal; `after` is null when the two match there (one number, no arrow), `dir` colours the after value.
+ */
+export interface ArrowParts { now: number; after: number | null; dir: 'up' | 'down' | 'same' }
+export function moraleArrow(now: number, after: number): ArrowParts {
+  const a = round1(now) || 0, b = round1(after) || 0; // || 0: no "-0"
+  return a === b ? { now: a, after: null, dir: 'same' } : { now: a, after: b, dir: b > a ? 'up' : 'down' };
+}
+/** The text UI's form of moraleArrow: "4.2 → 5.1", or "4.2" when the two match at one decimal. */
+export const moraleArrowText = (now: number, after: number): string => {
+  const p = moraleArrow(now, after);
+  return p.after == null ? String(p.now) : `${p.now} → ${p.after}`;
+};
 export const sum = (xs: number[]): number => xs.reduce((a, b) => a + b, 0);
 export const clamp = (x: number, lo: number, hi: number): number => Math.max(lo, Math.min(hi, x));
 

@@ -8,7 +8,7 @@ import type { Choice, GameEvent, GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
 import { NEED_GLYPH, P, SHORTAGE_RULE, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleParts, needItems, needScore, needNotes, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate } from '../../engine/index';
 import { buildingImg, byId, findChoice } from '../look';
-import { Badge, Chip, Delta, Drawer, Gauge, Panel, Pips, PortraitCard, Tabs, num, tip } from '../kit';
+import { Badge, Chip, Delta, Drawer, Gauge, MoraleArrow, Panel, Pips, PortraitCard, Tabs, num, tip } from '../kit';
 import { ScreenHead } from './common';
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
@@ -202,7 +202,7 @@ function MercGate({ s, m, g, cs, send, act }: { s: GameState; m: Merc; g: LevelG
             target={g.need != null ? { at: g.need, icon: num(g.need) } : undefined} tip={[...gateTip, 'Press: Research with Morale on']} />
         </button>
         <div className="lv-nums">
-          {scored ? <Delta from={g.morale} to={g.projected} /> : <><span className="lv-new">new</span>{Math.abs(g.projected) >= 0.05 && <span className="lv-proj">→ {num(g.projected)}</span>}</>}
+          {scored ? <span className="lv-marr"><MoraleArrow now={g.morale} after={g.projected} /></span> : <><span className="lv-new">new</span>{Math.abs(g.projected) >= 0.05 && <span className="lv-proj">→ {num(g.projected)}</span>}</>}
           {Math.abs(own) >= 0.05 && <Chip size="sm" icon="±" n={sg(own)} tone={own > 0 ? 'ok' : 'bad'} tip={ownTip} />}
           {g.ready
             ? (lv ? <button type="button" className="lv-go" onClick={() => send(lv)} {...tip(['Level up', `to Lv ${g.level + 1}`], { named: true })}><Badge kind="level" /> can level</button>
@@ -230,7 +230,7 @@ function Thralls({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
         <span className="lv-ticon" aria-hidden="true">⛓</span>
         <Gauge size="md" tone="terror" value={terror} max={max} ghost={proj} target={top != null ? { at: top, icon: num(top) } : undefined}
           tip={['Terror', `now ${num(terror)} → ${num(proj)} after this week`, top != null ? `the highest next level needs ${num(top)}` : 'top level']} />
-        <Delta from={terror} to={proj} />
+        <span className="lv-marr"><MoraleArrow now={terror} after={proj} /></span>
       </div>
       <div className="lv-faces">
         {gs.map(({ m, g }) => {

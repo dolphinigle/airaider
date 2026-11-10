@@ -14,7 +14,7 @@ import { applyAiText, pruneAi, recruitRequest } from './text';
 
 export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
-export { clone, signedTenths, tenths, voiceExamples } from './util';
+export { clone, moraleArrow, moraleArrowText, signedTenths, tenths, voiceExamples, type ArrowParts } from './util';
 export { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockSummary, usedAt } from './stock';
 export { FOOD_GOODS, calendarView, haltsGood, isHalt, marketMult, nextHalt, seasonAt, yearWeek } from './calendar';
 export type { CalendarView } from './calendar';

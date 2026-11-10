@@ -64,6 +64,11 @@ div#tip b { font-size: var(--t-sm); font-weight: 700; }
 .k-delta .k-arr { font-family: var(--body); font-weight: 700; }
 .k-delta.up .k-arr { color: var(--ok); } .k-delta.down .k-arr { color: var(--bad); } .k-delta.same .k-arr { color: var(--muted); }
 :is(.on-dark, .k-dark) .k-delta.up .k-arr { color: var(--hp-l); } :is(.on-dark, .k-dark) .k-delta.down .k-arr { color: var(--hp-foe-l); }
+/* D-0542 MoraleArrow: now → after, the after value green when it rises, red when it falls (the light fills on a dark surface) */
+.k-marr { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.k-marr-a { font-family: var(--body); color: var(--muted); }
+.k-marr.up .k-marr-to { color: var(--ok); } .k-marr.down .k-marr-to { color: var(--bad); }
+:is(.on-dark, .k-dark) .k-marr.up .k-marr-to { color: var(--hp-l); } :is(.on-dark, .k-dark) .k-marr.down .k-marr-to { color: var(--hp-foe-l); }
 .k-delta .k-unit { font-family: var(--body); font-weight: 600; color: var(--muted); }
 .k-count { position: relative; display: inline-block; }
 .k-float { position: absolute; left: 100%; bottom: 60%; margin-left: 2px; font: 700 var(--t-xs) var(--mono); pointer-events: none; animation: k-float 1s var(--ease) forwards; }

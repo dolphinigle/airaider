@@ -18,7 +18,7 @@ describe('levelNote', () => {
     const n = levelNote(s, m);
     expect(P.morale.forLevel[m.level + 1]).toBeGreaterThan(0);
     expect(n.state).toBe('held');
-    expect(n.line).toMatch(/held: Morale 0 of/);
+    expect(n.line).toMatch(/held: Morale 0( → -?[\d.]+)? of/); // D-0542: now → after this week
   });
   it('is ready when both are there', () => {
     const s = clone(s0), m = s.roster.mercs[0]!;

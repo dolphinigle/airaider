@@ -13,7 +13,7 @@ import { BUILDINGS } from '../../engine/data';
 import { NEED_OF, P, RESOURCE_GLYPH, hungerStatus, isHalt, levelNote, levelSummary, prestigeBar } from '../../engine/index';
 import { SKILL_ICON, buildingImg, byId, goodIcon, mercImg, r1, unitById } from '../look';
 import { ChoiceBtn, Face } from '../ui';
-import { Chip, Delta, Drawer, Gauge, PortraitCard, ScreenHead, signed, num, tip, type Tone } from '../kit';
+import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num, tip, type Tone } from '../kit';
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
 import './results.css';
@@ -119,7 +119,7 @@ function MoraleList({ s }: { s: GameState }) {
         <span key={x.unit} className={`wr-mrow${m?.thrall ? ' thrall' : ''}`}>
           {m ? <PortraitCard m={m} size="xs" level={false} /> : null}
           <b>{m?.name ?? x.unit}</b>
-          <span {...tip([m?.thrall ? 'Terror' : 'Morale', `${r1(x.before)} → ${r1(x.after)}`, `supports Lv ${x.level}`])}><Delta from={x.before} to={x.after} unit={m?.thrall ? '⛓' : '🙂'} /></span>
+          <span className="wr-marr" {...tip([m?.thrall ? 'Terror' : 'Morale', `${r1(x.before)} → ${r1(x.after)}`, `supports Lv ${x.level}`])}><MoraleArrow now={x.before} after={x.after} /> {m?.thrall ? '⛓' : '🙂'}</span>
         </span>
       );
     })}</div>
