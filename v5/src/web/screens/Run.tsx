@@ -59,55 +59,66 @@ const outcome = (o: { kind: 'grow' | 'shrink' | 'fail'; amount: number }): strin
 /** An HP cost in round words: about 596 reads ~600 (display rounding only). */
 const roughHp = (n: number): number => (n >= 100 ? Math.round(n / 50) * 50 : Math.round(n / 10) * 10);
 
-/** The rest-of-quest Ring (top right of the stage): the odds of clearing every fight left (restOfRun; nextFight before a fight), or
- * a lone check's odds when no fight is left; its tip says in plain words what comes next. */
+/** The rest-of-quest Ring (top right of the stage): the odds of clearing the rest, every fight left (restOfRun; nextFight before
+ * a fight) times the checks ahead that end the quest (the board's gateChance, from run.at on); at a check node the check's own
+ * odds, the rest in its tip. Its tip says in plain words what comes next. */
 const Odds = memo(function Odds({ s }: { s: GameState }) {
   const run = s.quest.run, n = run?.quest.nodes[run.at];
   if (!run || run.result || !n) return null;
   const nf = n.kind === 'fight' ? nextFight(s) : null;
   const rest = nf?.rest ?? restOfRun(s);
   const lines: (string | null)[] = [];
-  let ck: ReturnType<typeof checkPreview>[number] | undefined;
+  const preview = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)));
+  const first = run.quest.nodes.slice(0, run.at).filter(x => x.kind === 'check').length; // preview index of the first check ahead
+  const ck = n.kind === 'check' ? preview[first] : undefined;
+  const gateAfter = preview.slice(first + (ck ? 1 : 0)).filter(c => c.failsQuest).reduce((p, c) => p * c.chance, 1);
+  const clear = rest ? rest.win * gateAfter : gateAfter < 1 ? gateAfter : null; // odds of clearing what comes after the check, or all left
   if (nf) {
     const e = nf.estimate;
     lines.push(`Next: ${foeNames(nf.foes)}`, `about ${Math.round(e.seconds)} s, expect to lose ~${roughHp(e.hpLost)} HP`);
-  } else if (n.kind === 'check') {
-    const before = run.quest.nodes.slice(0, run.at).filter(x => x.kind === 'check').length;
-    ck = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)))[before];
-    lines.push(`Next: ${SKILL_ICON[n.skill] ?? ''} ${n.skill} check${ck?.unit ? ` · ${ck.name.split(' ')[0]} ${pct(ck.chance)}` : ''}`,
-      `pass ${outcome(n.pass)}, fail ${outcome(n.fail)}`);
+  } else if (ck && n.kind === 'check') {
+    lines.push(ck.unit ? `${ck.name.split(' ')[0]} tries it` : 'nobody in the squad has it', `pass ${outcome(n.pass)}, fail ${outcome(n.fail)}`);
   }
-  if (!rest && !ck) return null;
-  const head = rest ? `Clear the rest: ${pct(rest.win)}` : `${n.kind === 'check' ? n.skill : ''} check: ${pct(ck!.chance)}`;
+  if (clear == null && !ck) return null;
+  const odds = ck ? ck.chance : clear!;
+  const head = ck ? `Next: ${SKILL_ICON[ck.skill] ?? ''} ${ck.skill} check ${pct(ck.chance)}` : `Clear the rest: ${pct(clear!)}`;
+  const after = ck && clear != null ? `then clear the rest: ${pct(clear)}` : null;
+  const gateLine = gateAfter < 1 ? `the checks ahead that end it pass ${pct(gateAfter)}` : null;
   const risk = rest ? [rest.hurt >= 0.05 ? `someone goes down in ${pct(rest.hurt)} of runs` : null, rest.dies >= 0.01 ? `a merc dies in ${pct(rest.dies)} of runs` : null] : [];
   const from = rest?.sims?.of ? `${rest.fights.length} ${rest.fights.length === 1 ? 'fight' : 'fights'} left, from ${rest.sims.of} test runs` : null;
-  return <span className="r-odds" data-testid="run-odds"><Ring size="sm" pct={(rest ? rest.win : ck!.chance) * 100} tip={[head, ...lines, from, ...risk]} /></span>;
+  return <span className="r-odds" data-testid="run-odds"><Ring size="sm" pct={odds * 100} tip={[head, ...lines, after, rest ? `win the fights ${pct(rest.win)}` : null, gateLine, from, ...risk]} /></span>;
 }); // memo: it changes only when a node has played out (view), not at every hit
 
-/** The path bar: one NodeChip per node, done / here / ahead, 🎁 on a drop node, ☠ on a check whose failure ends the quest, the
- * squad's token (the front merc's face) over the node it stands on. Each chip's tip: what the node is and pays. */
+/** The path bar: one NodeChip per node, done / failed / here / ahead, 🎁 on a drop node, ☠ on a check whose failure ends the
+ * quest, the squad's token (the front merc's face) over the node it stands on (once the quest is over, the last node played).
+ * A node is failed when its check failed (run.checks) or the run ended on it lost: a fight lost, cut or stalled (fewer fights
+ * won than played), or a check with nobody left to try it. Each chip's tip: what the node is and pays. */
 const PathBar = memo(function PathBar({ s, run, at, ended }: { s: GameState; run: RunT; at: number; ended: boolean }) {
   const q = run.quest, living = run.squad.filter(id => !run.deaths.includes(id));
   const preview = checkPreview(s, q, living), front = s.roster.mercs.find(m => m.id === living[0]);
-  const here = ended ? Math.min(run.at, q.nodes.length - 1) : at;
+  const played = ended ? run.at : at, here = ended ? Math.max(0, run.at - 1) : at;
+  const fightsPlayed = q.nodes.slice(0, played).filter(n => n.kind === 'fight').length;
+  const lostFight = run.fightsWon < fightsPlayed ? q.nodes.slice(0, played).map(n => n.kind).lastIndexOf('fight') : -1; // a lost fight ends the run: the last one played
   let k = 0;
   return (
     <span className="r-path" data-testid="run-path" aria-label="The quest's path">
       {q.nodes.map((n, i) => {
-        const state: ChipState = i < (ended ? run.at : at) ? 'done' : !ended && i === at ? 'current' : 'ahead';
+        const done = n.kind === 'check' ? run.checks?.find(c => c.node === i) : undefined;
+        const failed = i < played && (n.kind === 'fight' ? i === lostFight : !done?.pass);
+        const state: ChipState = failed ? 'failed' : i < played ? 'done' : !ended && i === at ? 'current' : 'ahead';
         const drop = n.drop ? '🎁 a drop' : null;
         let chip;
         if (n.kind === 'fight') {
-          chip = <NodeChip size="sm" state={state} icon={n.boss ? '☠' : '⚔'} corner={n.drop ? '🎁' : undefined}
-            tip={[n.boss ? `☠ Boss: ${q.bossName}` : '⚔ Fight', `${n.foes} foes`, `🪙 ${n.gold} when won`, drop]} />;
+          chip = <NodeChip size="sm" state={state} icon={n.boss ? '☠' : '⚔'} corner={n.drop ? '🎁' : undefined} mark={failed ? '✗' : undefined}
+            tip={[n.boss ? `☠ Boss: ${q.bossName}` : '⚔ Fight', failed ? 'lost' : state === 'done' ? 'won' : null, `${n.foes} foes`, `🪙 ${n.gold} when won`, drop]} />;
         } else {
-          const c = preview[k], done = run.checks?.[k]; k++;
-          chip = <NodeChip size="sm" state={state} icon={SKILL_ICON[n.skill] ?? '?'} corner={n.drop ? '🎁' : undefined} mark={state !== 'done' && c?.failsQuest ? '☠' : undefined}
-            tip={[`${SKILL_ICON[n.skill] ?? ''} ${n.skill} check`, done ? (done.pass ? 'passed' : 'failed') : c?.unit ? `${c.name} ${pct(c.chance)}` : 'nobody in the squad has it',
+          const c = preview[k]; k++;
+          chip = <NodeChip size="sm" state={state} icon={SKILL_ICON[n.skill] ?? '?'} corner={n.drop ? '🎁' : undefined} mark={failed ? '✗' : state !== 'done' && c?.failsQuest ? '☠' : undefined}
+            tip={[`${SKILL_ICON[n.skill] ?? ''} ${n.skill} check`, done ? (done.pass ? 'passed' : 'failed') : failed ? 'nobody left to try it' : c?.unit ? `${c.name} ${pct(c.chance)}` : 'nobody in the squad has it',
               `pass ${outcome(n.pass)}`, `fail ${outcome(n.fail)}`, drop]} />;
         }
         return (
-          <span key={i} className={`r-node${i === here ? ' here' : ''}${state === 'done' ? ' done' : ''}`}>
+          <span key={i} className={`r-node${i === here ? ' here' : ''}${state === 'done' ? ' done' : failed ? ' failed' : ''}`}>
             {chip}
             {i === here && front && <span className="r-squad" aria-hidden="true"><Face m={front} /></span>}
           </span>
@@ -271,7 +282,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
           case 'drop': bank(); pop('stage', `🎁 ${e.drop.kind === 'goods' ? `${e.drop.qty} ${e.drop.good}` : 'an Unknown'}`, 'good'); say(e.text, 'good'); sfx('coins', { n: 3 }); break;
           case 'injury': pop(e.unit, '🩹', 'bad'); say(e.text, 'bad'); break;
           case 'death': say(e.text, 'bad'); break;
-          case 'info': setBanner(e.text); say(e.text, 'ai'); break;
+          case 'info': say(e.text, 'ai'); break; // the AI's narration (D-0309) goes to the log; the banner shows beats only
           case 'questEnd': setBanner(e.result === 'win' ? 'Quest complete' : e.result === 'retreat' ? 'The squad retreats' : e.result === 'wipe' ? 'Wiped out' : 'Quest failed'); say(e.text); break;
           default: say(e.text);
         }
