@@ -1,0 +1,87 @@
+// D-0540: the Base report's 'XP this week' (the designer, 2026-11-10: "the end of week screen should also show exp gained by units,
+// etc, preferably the dialogue should comment on some of those randomly"): the report records each unit's merc XP gained
+// (weeklyXp's own amount: 0 with the bar full or frozen) and its week; 2–3 stock comments go to the most notable weeks, the same
+// on a replay.
+import { describe, expect, it } from 'vitest';
+import { P, choices, jobOf, newGame, reportComments, step, xpToNext } from '../src/engine';
+import { resolveWeek } from '../src/engine/week';
+import { clone } from '../src/engine/util';
+import type { GameState, ReportXp } from '../src/engine/types';
+import { autoPick } from '../src/cli/policy';
+
+/** The auto-player plays until the base of week `week`, End week not yet pressed. */
+function planAt(week: number): GameState {
+  let s = newGame({ seed: 7 });
+  for (let i = 0; i < 2000 && !(s.week === week && s.phase === 'plan' && s.screen.name === 'base'); i++) s = step(s, autoPick(s, choices(s))!.cmd).state;
+  return s;
+}
+
+describe('report XP (D-0540)', () => {
+  const s0 = planAt(3);
+  const resolve = (s: GameState): GameState => { resolveWeek(s, [], []); return s; };
+
+  it('records each unit\'s XP change, its bar and what it did', () => {
+    const s = clone(s0), before = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.xp]));
+    resolve(s);
+    const xp = s.report!.xp!;
+    for (const m of [...s.roster.mercs, ...s.roster.thralls]) {
+      const x = xp[m.id]!;
+      expect(x.got).toBe(m.xp - before.get(m.id)!);
+      expect([x.before, x.after]).toEqual([before.get(m.id)!, m.xp]);
+      expect(x.need).toBe(xpToNext(m));
+    }
+    expect(Object.values(xp).some(x => x.got > 0)).toBe(true);
+    for (const w of s.report!.work) expect(['work', 'lesson', 'patient']).toContain(xp[w.unit]!.did);
+  });
+
+  it('a full bar and a frozen bar gain 0', () => {
+    const s = clone(s0), [a, b] = s.roster.mercs as [typeof s.roster.mercs[0], typeof s.roster.mercs[0]];
+    a.xp = xpToNext(a) * P.roster.xpBank;            // the bar holds one full bar and takes no more (D-0390)
+    b.level = 4; b.morale = 0; b.xp = 0;             // earned above what Morale supports: frozen
+    resolve(s);
+    expect(s.report!.xp![a.id]!.got).toBe(0);
+    expect(s.report!.xp![b.id]!.got).toBe(0);
+    expect(s.report!.xp![b.id]!.about).toBe('held');
+  });
+
+  it('comments are the same on a replay, 2 or 3 of them', () => {
+    const r1 = resolve(clone(s0)).report!.comments!, r2 = resolve(clone(s0)).report!.comments!;
+    expect(r1).toEqual(r2);
+    expect(r1.length).toBeGreaterThanOrEqual(Math.min(2, s0.roster.mercs.length));
+    expect(r1.length).toBeLessThanOrEqual(3);
+    for (const c of r1) expect(c.line.length).toBeGreaterThan(0);
+  });
+
+  it('a unit that levelled or was injured is chosen over units with nothing notable', () => {
+    const s = clone(s0), ids = s.roster.mercs.map(m => m.id);
+    expect(ids.length).toBeGreaterThanOrEqual(4);
+    const row = (about: ReportXp['about'], got = 10): ReportXp => ({ got, before: 0, after: got, need: 50, did: 'work', about });
+    const xp: Record<string, ReportXp> = Object.fromEntries(ids.map(id => [id, row('work', 30)]));
+    xp[ids[ids.length - 1]!] = row('ready', 1);
+    xp[ids[ids.length - 2]!] = row('hurt', 0);
+    const picked = reportComments(s, s.week, xp).map(c => c.unit);
+    expect(picked.slice(0, 2)).toEqual([ids[ids.length - 1], ids[ids.length - 2]]);
+    expect(picked.length).toBe(2);                    // the third would be routine work: left out
+  });
+
+  it('a bar newly full this week is about the level-up', () => {
+    const s = clone(s0), m = s.roster.mercs.find(x => jobOf(s, x.id))!;
+    m.level = 1; m.xp = xpToNext(m) - 1;            // Lv 2 needs no Morale (P.morale.forLevel[2] is 0)
+    resolve(s);
+    const x = s.report!.xp![m.id]!;
+    expect(x.got).toBeGreaterThan(0);
+    expect(x.about).toBe('ready');
+    expect(s.report!.comments!.map(c => c.unit)).toContain(m.id);
+  });
+});
+
+describe('report comments, one report', () => {
+  it('two units with the same kind of week never say the same line', () => {
+    const s = newGame({ seed: 7 }), ids = s.roster.mercs.map(m => m.id);
+    const xp: Record<string, ReportXp> = Object.fromEntries(ids.map(id => [id, { got: 0, before: 0, after: 0, need: 20, did: 'idle' as const, about: 'idle' as const }]));
+    for (let week = 1; week <= 30; week++) {
+      const lines = reportComments(s, week, xp).map(c => c.line);
+      expect(new Set(lines).size).toBe(lines.length);
+    }
+  });
+});

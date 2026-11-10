@@ -1,6 +1,6 @@
 // D-0358: presentation-only selection, short fallbacks and actual-speaker delivery. Never draws gameplay RNG.
 import { P } from '../params';
-import type { EncounterDialogue, GameEvent, GameState, RewardComment, Run, SpeechLine } from '../types';
+import type { EncounterDialogue, GameEvent, GameState, ReportAbout, ReportComment, ReportXp, RewardComment, Run, SpeechLine } from '../types';
 import { findMerc, hash, hashPick } from '../util';
 
 export function dialogueNodes(seed: number, quest: string, count: number): number[] {
@@ -44,6 +44,42 @@ export function rewardComment(s: GameState, run: Run, unit: string): string | nu
   if (!run.result || run.deaths.includes(unit) || !run.squad.includes(unit)) return null;
   const k = run.result === 'win' ? 'win' : 'loss';
   return run.comments?.[unit]?.[k] ?? stockComment(s.seed, run.quest.id, unit)[k];
+}
+
+/**
+ * D-0540: the Base report's stock comments (the designer, 2026-11-10: "preferably the dialogue should comment on some of those"),
+ * keyed by what the unit's week was about; flavor only (D-0467): the facts are the numbers on its face.
+ */
+const REPORT_LINES: Record<ReportAbout, readonly string[]> = {
+  ready: ['I feel sharper already.', 'Time I moved up.', 'I have learned a thing or two.', 'Ready for more.', 'Watch what I can do now.'],
+  held: ['I have more in me. Not today.', 'My heart is not in it.', 'Give me a reason to try harder.', 'I know I can do better.', 'Cheer me up first.'],
+  hurt: ['It only hurts when I breathe.', 'Stitch me up, please.', 'That one will leave a scar.', 'Not my best week.', 'Someone get me a bandage.'],
+  hungry: ['When do we eat?', 'My belly is empty.', 'I could eat a horse.', 'Water, anyone?', 'A full plate would be nice.'],
+  win: STOCK_WIN,
+  loss: STOCK_LOSS,
+  lesson: ['I learned something today.', 'My teacher is hard on me.', 'Practice, practice.', 'It is starting to make sense.', 'Again tomorrow.'],
+  loan: ['Strange work for strangers.', 'Their coin spends the same.', 'Glad to be back.', 'They worked me hard out there.', 'Good to see home.'],
+  patient: ['The bed is soft at least.', 'I am healing.', 'Let me sleep.', 'Better every day.', 'The healer has cold hands.'],
+  idle: ['Nothing to do again.', 'I counted the ceiling beams.', 'Give me a job.', 'A quiet week.', 'I am getting bored.'],
+  work: ['Honest work.', 'My back aches.', 'Another week, another pile.', 'The work got done.', 'Good tools make good work.'],
+};
+/** How notable each kind of week is: the report comments on the top units (ties: the bigger XP gain, then the hash). */
+const REPORT_RANK: Record<ReportAbout, number> = { ready: 10, hurt: 9, held: 8, hungry: 7, win: 6, loss: 6, lesson: 4, loan: 3, patient: 3, idle: 2, work: 1 };
+const reportKey = (seed: number, week: number, unit: string): string => `${seed}:${week}:${unit}:report`;
+/** D-0540: a unit's report line for what its week was about (hashed per seed, week and unit, so a reload shows the same); a line
+ *  in `used` is passed over for the table's next, so two units in one report never say the same. */
+export function reportComment(seed: number, week: number, unit: string, about: ReportAbout, used: ReadonlySet<string> = new Set()): string {
+  const xs = REPORT_LINES[about], at = hash(reportKey(seed, week, unit)) % xs.length;
+  return xs.map((_, i) => xs[(at + i) % xs.length]!).find(l => !used.has(l)) ?? xs[at]!;
+}
+/** D-0540: the 2–3 mercs whose week was most notable, each with its line; a third only when its week is more than routine work. */
+export function reportComments(s: GameState, week: number, xp: Record<string, ReportXp>): ReportComment[] {
+  const ids = s.roster.mercs.map(m => m.id).filter(id => xp[id]);
+  const tie = (id: string): number => hash(reportKey(s.seed, week, id));
+  const top = ids.sort((a, b) => REPORT_RANK[xp[b]!.about] - REPORT_RANK[xp[a]!.about] || xp[b]!.got - xp[a]!.got || tie(a) - tie(b) || (a < b ? -1 : 1))
+    .filter((id, i) => i < 2 || (i < 3 && REPORT_RANK[xp[id]!.about] > REPORT_RANK.work));
+  const used = new Set<string>();
+  return top.map(unit => { const line = reportComment(s.seed, week, unit, xp[unit]!.about, used); used.add(line); return { unit, about: xp[unit]!.about, line }; });
 }
 
 /** One short utterance; interjections/fragments are valid. Reject bad fields, never rewrite the model. */

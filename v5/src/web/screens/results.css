@@ -142,3 +142,13 @@
 .rw-lvsum { display: flex; flex-wrap: wrap; gap: var(--s3); justify-content: center; font: 700 var(--t-md) var(--body); }
 .rw-lvsum .ready { color: var(--ok); }
 .rw-lvsum .held { color: var(--bad); }
+
+/* D-0540: 'XP this week': one small face per unit with +N, its XP bar and the level marker; a stock comment under 2–3 of them */
+.wr-xp { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--s2) var(--s3); }
+.wr-xp-h { flex-basis: 100%; font: 700 var(--t-sm) var(--body); color: var(--muted); }
+.wr-xpc { display: grid; justify-items: center; align-content: start; gap: 2px; margin: 0; width: 112px; }
+.wr-xpc.ready .k-pc { box-shadow: 0 0 0 2px var(--ok), 0 0 10px var(--ok); border-radius: var(--r-pill, 8px); }
+.wr-xpc .k-gauge { width: 100%; min-width: 0; }
+.wr-xpn { font: 700 var(--t-sm) var(--body); color: var(--gold); }
+.wr-xpc .rw-lvl { padding: 0 var(--s1); font-size: var(--t-xs, 11px); }
+.wr-xpsay { margin: var(--s2) 0 0; width: 100%; box-sizing: border-box; font-size: var(--t-xs, 11px); }
