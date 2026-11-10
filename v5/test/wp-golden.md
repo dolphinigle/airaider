@@ -1,6 +1,6 @@
 # WP golden: where a building's numbers come from today (E-0161)
 
-Line numbers are at commit 52efdf5d (before the WP refactor; the refactor landed as D-0499 to D-0502, so the functions named below that it replaced are `runHomeWork`'s formula, `projectedPrestigeOutput` (now `projectedPrestigeWp`) and `jobOutput`'s). Since step B (E-0162) `wp-golden.json` holds the numbers WITH the Prestige standing base (`standingBase` 0.1); the step-A file is at git e6ceaeba and `WP_GOLDEN_STANDING=0` replays it. Golden check: `v5/test/wp-golden.test.ts`, file `wp-golden.json`, generator `wp-golden-gen.ts`.
+Line numbers are at commit 52efdf5d (before the WP refactor; the refactor landed as D-0499 to D-0502, so the functions named below that it replaced are `runHomeWork`'s formula, `projectedPrestigeOutput` (now `projectedPrestigeWp`) and `jobOutput`'s). Since step B (E-0162) `wp-golden.json` holds the numbers WITH the Prestige standing base (`standingBase` 0.1); the step-A file is at git e6ceaeba and `WP_GOLDEN_STANDING=0` replays it (up to each seed's Contracts Office week: since D-0509 the file also holds D-0508's board dealt without a Broker). Golden check: `v5/test/wp-golden.test.ts`, file `wp-golden.json`, generator `wp-golden-gen.ts`.
 
 ## A building's output (the work points, today the "key number")
 

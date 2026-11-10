@@ -32,6 +32,20 @@ function planned(): GameState {
 }
 const s0 = planned();
 
+/**
+ * Puts `n` units who can work `building`'s Job `job` on it (taking them off any other Job), so a test sets the layout it needs
+ * instead of reading the auto-player's: the units already on it first, then the rest of the roster in order.
+ */
+function staff(s: GameState, building: string, job: number, n: number): string[] {
+  const def = JOBS[building]![job]!, on = s.base.buildings[building]!.jobs[job]!;
+  const fit = [...on.workers.map(id => allUnits(s).find(m => m.id === id)!), ...allUnits(s).filter(m => !on.workers.includes(m.id))].filter(m => canWork(m, def));
+  const ids = fit.slice(0, n).map(m => m.id);
+  expect(ids.length, `${building}: ${n} units who can work it`).toBe(n);
+  for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(id => !ids.includes(id));
+  on.workers = ids;
+  return ids;
+}
+
 /** What End week leaves for a building, in buildingKey's unit (a goods building: its top good's units). */
 function outputAfter(after: GameState, name: string, kind: string, top?: string): number {
   if (kind === 'goods') return top ? after.base.made[name]?.[top] ?? 0 : 0;
@@ -176,8 +190,14 @@ describe('week/views: costs, the level gate, the Pit', () => {
 
 describe('week/views: a building making two goods', () => {
   it("shows its top good's units under that good's icon, every good's in goods[]", () => {
-    const s = clone(s0);
-    s.base.buildings['Work Yard']!.ticks = ['wood', 'water'];
+    // set explicitly: two Laborers, the water yield bought, both goods ticked; the wood's target stops it part way through the
+    // week's work (lowest stock goes first, D-0300), so the water takes the rest and the two goods' units differ
+    const s = clone(s0), yard = s.base.buildings['Work Yard']!;
+    staff(s, 'Work Yard', 0, 2);
+    yard.nodes['yield:water'] = 1;
+    yard.ticks = ['wood', 'water'];
+    yard.targets = { wood: 0.5, water: 50 };
+    s.stock.wood = 0; s.stock.water = 0;
     const k = buildingKey(s, 'Work Yard'), after = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;
     const made = after.base.made['Work Yard'] ?? {};
     expect(Object.values(made).filter(x => x > 0).length).toBe(2);
@@ -294,8 +314,10 @@ describe('week/views: an assign before it is pressed', () => {
   it('names the Job the unit leaves and the projected Prestige before and after, as the top bar reads them after the step', () => {
     const s = clone(s0);
     s.base.buildings['Training Ground'] = makeBuilding('Training Ground', 99);
-    // a Library worker: the assign shows the gain before it is pressed, and moving that worker away the loss (D-0492)
-    const m0 = s.roster.mercs.find(m => !s.base.buildings.Library!.jobs[0]!.workers.includes(m.id))!;
+    // a Library worker: the assign shows the gain before it is pressed, and moving that worker away the loss (D-0492);
+    // the Library's slots are emptied first, so the assign has a free slot whatever the auto-played weeks left there
+    for (const j of s.base.buildings.Library!.jobs) j.workers = [];
+    const m0 = s.roster.mercs[0]!;
     for (const j of [JOBS.Library![0]!, JOBS['Training Ground']![0]!]) if (j.skill && !canWork(m0, j)) m0.skills[j.skill as keyof typeof m0.skills] = { star: 3, level: 3, xp: 0 };
     const unit = m0.id, before = JSON.stringify(s);
     const gain = assignEffect(s, unit, 'Library', 0);
