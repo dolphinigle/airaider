@@ -1,0 +1,88 @@
+// engine/base/wp.ts: the work-point model in one place (D-0492, docs/design/wp-model.md): every building's key number is
+// WP = Base WP × Effectiveness, returned by buildingWp. runHomeWork stores it (base.output, base.wp), the Prestige sources and the
+// Morale service points read it, buildingKey and both UIs show it, so the same figure appears everywhere.
+
+import { P } from '../params';
+import type { BuildingState, GameState, Merc, Wp, WpPart } from '../types';
+import { allUnits } from '../util';
+import { loanedOut } from '../contracts/read';
+import { taughtStudents } from './training';
+import { activeNodes, activeSlots, buildingModParts, jobsOf, nodeEffs, sumMods, workerMods, workerW } from './rules';
+import { goodValue, treeOf, type NodeDef } from './tree';
+
+const EPS = 1e-9;
+
+/** Who is away or taught this week (loans included): the Jobs they hold idle (D-0320, D-0405). */
+export interface WpCtx { gone: Set<string>; taught: Set<string> }
+/** `away`: the units leaving on the quest. A merc on a loan is away too, and a taught student's home Job idles. */
+export function wpCtx(s: GameState, away: string[] = []): WpCtx {
+  const all = [...away, ...loanedOut(s).filter(u => !away.includes(u))];
+  return { gone: new Set(all), taught: taughtStudents(s, all) };
+}
+
+/** The workers present in a building's worker Job and their power W × (1 + worker mods): the base the workers fill (D-0302). */
+export interface Staff { present: Merc[]; powers: number[]; raw: number }
+export function staffOf(s: GameState, b: BuildingState, ctx: WpCtx, act = activeNodes(s, b)): Staff {
+  const jobs = jobsOf(b.name), wi = jobs.findIndex(j => j.kind === 'worker');
+  // present workers in the worker Job (the first `activeSlots` hold the usable slots)
+  const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !ctx.gone.has(m.id) && !ctx.taught.has(m.id));
+  const powers = present.map(m => workerW(m, jobs[wi]!) * (1 + workerMods(m, jobs[wi]!, b)));
+  return { present, powers, raw: powers.reduce((a, x) => a + x, 0) };
+}
+
+/** The building's output toggles it owns and has switched on (need and dread items are served, not run: base.md). */
+export const outputToggles = (s: GameState, b: BuildingState, act: Record<string, number>): NodeDef[] =>
+  treeOf(b.name).filter(n => n.kind === 'toggle' && !n.item && act[n.id] && b.toggles[n.id]);
+
+/** The toggles that would run if the week started now (no side effects; runHomeWork draws the stock one by one instead): their node efficiencies summed. */
+function projectedRun(s: GameState, b: BuildingState, act: Record<string, number>, raw: number): number {
+  if (raw <= 0) return 0;
+  const ne = nodeEffs(s, b);
+  return outputToggles(s, b, act)
+    .filter(t => t.consumes!.some(g => (s.stock[g] ?? 0) + EPS >= (P.base.toggleInputShare * raw * P.base.toggleMod * b.eff) / goodValue(g)))
+    .reduce((a, t) => a + (ne[t.id] ?? 1), 0);
+}
+
+export interface WpOpts {
+  ctx?: WpCtx;                      // who is away or taught (default: nobody)
+  act?: Record<string, number>;     // the building's active nodes, if the caller has them
+  staff?: Staff;                    // the building's workers, if the caller has them
+  run?: number;                     // the running toggles' node efficiencies, if the caller ran them (runHomeWork); default: those the stock covers now
+}
+
+/**
+ * A building's work points now (D-0492): { base, eff, wp, parts }, wp = base × eff.
+ * Base: the workers' work Σ W × (1 + worker mods) (a production building has none without workers); a building without a Job
+ * stands for 1 (D-0300: it outputs E alone). Eff: (1 + building mods: gold levels, tier steps, running toggles, relic) × the building's
+ * Prestige-short efficiency (D-0292). Pure: no state changes.
+ */
+export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
+  const b = s.base.buildings[name];
+  if (!b) return { base: 0, eff: 0, wp: 0, work: 0, parts: [] };
+  const act = o.act ?? activeNodes(s, b), jobs = jobsOf(name), hasJob = jobs.length > 0;
+  const st = o.staff ?? staffOf(s, b, o.ctx ?? wpCtx(s), act);
+  const mods = buildingModParts(s, b, act, o.run ?? projectedRun(s, b, act, st.raw));
+  const E = 1 + sumMods(mods);
+  const base = hasJob ? st.raw : 1;
+  const job = jobs.find(j => j.kind === 'worker');
+  const parts: WpPart[] = [
+    ...(hasJob ? st.present.map((m, i): WpPart => ({ label: m.name, kind: 'base', value: st.powers[i]!, source: `${job!.name} work` })) : [{ label: 'Standing', kind: 'base', value: 1, source: 'the building itself' } as WpPart]),
+    ...mods.filter(p => p.value !== 0).map((p): WpPart => ({ ...p, kind: 'eff' })),
+    ...(b.eff < 1 - EPS ? [{ label: 'Prestige short', kind: 'eff', value: b.eff, source: `dimmed to ${Math.round(b.eff * 100)}%` } as WpPart] : []),
+  ];
+  return { base, eff: E * b.eff, wp: base * E * b.eff, work: hasJob ? st.raw : 0, parts };
+}
+
+/** One worker's share of a Job's work points as runHomeWork would count it now, toggles not counted (the Job board's and Building card's preview). */
+export function workerWp(s: GameState, m: Merc, building: string, job: number): number {
+  const b = s.base.buildings[building], j = jobsOf(building)[job];
+  if (!b || !j || j.kind !== 'worker') return 0;
+  const E = 1 + sumMods(buildingModParts(s, b, activeNodes(s, b), 0));
+  return workerW(m, j) * (1 + workerMods(m, j, b)) * E * b.eff;
+}
+
+/** A Morale building's service points for each merc it serves (base.md "Morale building output"): its work points × P.morale.servicePerWp; the Captives' Yard (no Job) adds its output as it stands. */
+export function servicePoints(s: GameState, name: string): number {
+  const out = s.base.output[name] ?? 0; // last stored buildingWp figure (runHomeWork)
+  return jobsOf(name).length ? out * P.morale.servicePerWp : out;
+}

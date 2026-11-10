@@ -13,12 +13,13 @@ import { themeRequest } from '../text';
 import { needFree } from '../events/read';
 import { awayIds, loanedOut } from '../contracts/read';
 import {
-  activeNodes, activeSlots, activeTier, applyEff, askText, buildingMods, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
-  slotAsk, slotOpen, slotScore, slotWants, workerMods, workerW,
+  activeNodes, activeSlots, activeTier, applyEff, askText, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
+  slotAsk, slotOpen, slotScore, slotWants,
 } from './rules';
 import { NEED_OF, RELIC_NODE, baseSlots, boostCost, boostFactor, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
-import { accessLock, hasAccess, needItems, needServing, prestigeSources, projectedPrestigeOutput, rationItems, unlockedGoods } from './week';
+import { accessLock, hasAccess, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, unlockedGoods } from './week';
+import { workerWp } from './wp';
 
 // ------------------------------------------------------------ reads the screens share
 
@@ -161,7 +162,7 @@ export const boostText = (v: BoostView): string =>
  * Keeper off its Job dimmed the base with no warning while the projection read last week's output).
  */
 export function projectDims(s: GameState, delta: number): { held: number; dims: { label: string; eff: number }[] } {
-  const src = prestigeSources(s, projectedPrestigeOutput(s, s.phase === 'plan' ? awayIds(s) : []));
+  const src = prestigeSources(s, projectedPrestigeWp(s, s.phase === 'plan' ? awayIds(s) : []));
   const held = Math.floor(Object.values(src).reduce((a, b) => a + b, 0) + delta + 1e-9);
   return { held, dims: dimsAt(s, held) };
 }
@@ -201,8 +202,8 @@ export function dreadStatus(s: GameState): { dread: string; building: string; bu
  */
 export function awayCost(s: GameState, squad: string[]): { needs: { need: string; building: string; morale: number; text: string }[]; prestige: number } {
   const needs: { need: string; building: string; morale: number; text: string }[] = []; // D-0495: a need's building serves with nobody home, so the squad leaving costs no need
-  const held = (away: string[]): number => Object.values(prestigeSources(s, projectedPrestigeOutput(s, away))).reduce((a, b) => a + b, 0);
-  return { needs, prestige: libraryOpen(s) ? Math.max(0, Math.floor(held([]) - held(squad) + 1e-9)) : 0 }; // projectedPrestigeOutput adds the loans itself, so both sides count them
+  const held = (away: string[]): number => Object.values(prestigeSources(s, projectedPrestigeWp(s, away))).reduce((a, b) => a + b, 0);
+  return { needs, prestige: libraryOpen(s) ? Math.max(0, Math.floor(held([]) - held(squad) + 1e-9)) : 0 }; // projectedPrestigeWp adds the loans itself, so both sides count them
 }
 
 /**
@@ -351,7 +352,7 @@ const jobLabel = (s: GameState, m: Merc, b: string, k: number): string => {
 export function jobOutput(s: GameState, unit: string, building: string, job: number): number {
   const b = s.base.buildings[building], j = JOBS[building]?.[job], m = findUnit(s, unit);
   if (!b || !j || !m || j.kind !== 'worker') return 0;
-  return round1(workerW(m, j) * (1 + workerMods(m, j, b)) * (1 + buildingMods(s, b, activeNodes(s, b), 0)) * b.eff);
+  return round1(workerWp(s, m, building, job));
 }
 
 /** Assign choices for one building's free slots: every eligible unit not already there, best in the Job's skill first (D-0320). */

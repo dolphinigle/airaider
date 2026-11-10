@@ -202,12 +202,23 @@ export const relicsInUse = (s: GameState): Relic[] => s.roster.relics.filter(r =
 
 /** Building mods (they add up, D-0302): the gold levels (D-0491, never dimmed: they hold no Prestige), each tier step, running toggles (`togglesRun`: their node efficiencies summed), the relic (capped). */
 export function buildingMods(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): number {
-  if (isHousing(b.name)) return 0; // D-0300: housing has no effectiveness upgrades
+  return sumMods(buildingModParts(s, b, act, togglesRun));
+}
+/** The building mods one by one, in the order they add (gold levels, tier steps, running toggles, relic): wp.ts lists them as the building's Effectiveness parts. */
+export function buildingModParts(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): { label: string; value: number; source: string }[] {
+  if (isHousing(b.name)) return []; // D-0300: housing has no effectiveness upgrades
   const relic = relicIn(s, { kind: 'building', building: b.name });
   const rel = relic && relicSlotsOpen(s) ? Math.min(P.base.relicModCap, P.base.relicModPerPoint * slotScore(relic, slotWants(s, relic.slot!))) * slotEff(s, relic.slot!) : 0;
   const ne = nodeEffs(s, b); // D-0292: each upgrade's mod at its own efficiency
-  return P.base.goldBranch.pct * (b.goldLevels ?? 0) + P.base.tierStepMod * (tierWeight(act, ne) - 1) + P.base.toggleMod * togglesRun + rel;
+  return [
+    { label: 'Gold levels', value: P.base.goldBranch.pct * (b.goldLevels ?? 0), source: `${b.goldLevels ?? 0} gold level${b.goldLevels === 1 ? '' : 's'}` },
+    { label: 'Tier steps', value: P.base.tierStepMod * (tierWeight(act, ne) - 1), source: `tier ${activeTier(act)}` },
+    { label: 'Switched-on goods', value: P.base.toggleMod * togglesRun, source: 'goods consumed for more output' },
+    { label: 'Relic', value: rel, source: relic ? relic.name : 'no relic' },
+  ];
 }
+/** The mods' sum, left to right (the order the parts list them). */
+export const sumMods = (parts: { value: number }[]): number => parts.reduce((a, p) => a + p.value, 0);
 
 /**
  * D-0302: W = 1 + 0.35 × (skill − 1), at the Job's skill as D-0325 reads it (effective level × the attribute's 5% a point (D-0346),

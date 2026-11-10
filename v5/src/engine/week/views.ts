@@ -4,9 +4,9 @@
 // them for every tile stays cheap. previewWeek itself is untouched: the auto-player and the bench keep calling it as before.
 // D-0492 (docs/design/wp-model.md): when the work-point refactor lands, only buildingKey changes.
 
-import type { GameEvent, GameState, Merc } from '../types';
+import type { GameEvent, GameState, Merc, WpPart } from '../types';
 import { P } from '../params';
-import { NEED_OF, activeNodes, applyBaseCommand, jobOf, activeSlots, buildingOutput, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
+import { NEED_OF, activeNodes, applyBaseCommand, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
 import { applyRosterCommand, canLevelUp, maxHp, pitOutput, wage, xpBar, type XpBar } from '../roster';
@@ -178,7 +178,10 @@ export interface BuildingKey {
   icon: string;               // the key number's icon: the main good's, ◆, the need's, ⚒️ (work), 🛏️/⛓️ (rooms, cells)
   value: number;              // this week's projection in its unit: the top good's units (goods[0]), Prestige, work (need, service), rooms filled (housing)
   last: number;               // last week in the same unit
-  wp: number;                 // this week's projected work (the building's output)
+  wp: number;                 // this week's projected work (the building's output): buildingWp's wp
+  base: number;               // ... its Base WP (what the workers' work and the building itself fill) and Effectiveness, wp = base × eff (D-0492)
+  effMult: number;
+  parts: WpPart[];            // ... and the lines that make them up, base first, for the tooltip
   lastWp: number;             // last week's (buildingOutput)
   goods: { good: string; icon: string; units: number; last: number }[]; // a goods building's goods this week, most first (ticked goods it makes none of: 0)
   need: string | null;        // a need building's need (dread)
@@ -196,7 +199,7 @@ export interface BuildingKey {
 /** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */
 export function buildingKey(s: GameState, name: string): BuildingKey {
   const b = s.base.buildings[name];
-  if (!b) return { name, kind: 'none', icon: '', value: 0, last: 0, wp: 0, lastWp: 0, goods: [], need: null, serves: null, workers: [], slots: 0, away: [], idle: false, short: null, blocked: [], tip: [name] };
+  if (!b) return { name, kind: 'none', icon: '', value: 0, last: 0, wp: 0, base: 0, effMult: 0, parts: [], lastWp: 0, goods: [], need: null, serves: null, workers: [], slots: 0, away: [], idle: false, short: null, blocked: [], tip: [name] };
   const p = projectWeek(s), pb = p.projected.base;
   const need = NEED_OF[name] ?? null;
   const kind: BuildingKind = isHousing(name) ? 'housing' : isProduction(name) ? 'goods' : isPrestigeBuilding(name) ? 'prestige' : need ? 'need' : 'service';
@@ -204,7 +207,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
   const slots = isHousing(name) ? b.rooms.length : wi < 0 ? 0 : activeSlots(activeNodes(s, b), wi, name);
   const workers = wi < 0 ? [] : [...b.jobs[wi]!.workers];
   const inSlots = workers.slice(0, slots), away = inSlots.filter(id => p.gone.has(id)), working = inSlots.length - away.length;
-  const wp = pb.output[name] ?? 0, lastWp = buildingOutput(s, name), ran = p.ranEff[name] ?? b.eff;
+  const w = pb.wp[name] ?? buildingWp(p.projected, name), wp = w.wp, lastWp = buildingOutput(s, name), ran = p.ranEff[name] ?? b.eff;
   let icon: string = RESOURCE_GLYPH.work, value = wp, last = lastWp, goods: BuildingKey['goods'] = [], serves: boolean | null = null;
   if (kind === 'goods') {
     const made = pb.made[name] ?? {}, before = s.base.made[name] ?? {}, unlocked = new Set(unlockedGoods(s, b));
@@ -239,7 +242,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
     ...(ran < 1 - EPS ? [`efficiency ${Math.round(ran * 100)}%`] : []),
     ...(short ? [`${short} not served this week`] : []),
   ];
-  return { name, kind, icon, value, last, wp, lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
+  return { name, kind, icon, value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
 }
 
 /**
