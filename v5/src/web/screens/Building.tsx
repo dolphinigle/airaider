@@ -10,7 +10,7 @@ import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
-import { PIT, RESOURCE_GLYPH, YARD, activeNodes, activeTier, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, unlockedGoods } from '../../engine/index';
+import { PIT, RESOURCE_GLYPH, YARD, activeNodes, assignAdd, figText, workNote, activeTier, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, unlockedGoods } from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
@@ -47,8 +47,8 @@ const keyMax = (a: number, b: number): number => Math.max(1, a, b) * 1.25;
 const blockedLine = (x: BuildingKey['blocked'][number]): string => `${x.icon} ${x.good} needs ${x.needs.map((g, i) => `${x.icons[i]} ${g}`).join(' and ')}`;
 
 /** The one key number (ui-language.md section 6) in big type over its Gauge: last week filled, this week's projection as the ghost. */
-function KeyNumber({ s, name }: { s: GameState; name: string }) {
-  const k = buildingKey(s, name);
+function KeyNumber({ s, name, cs }: { s: GameState; name: string; cs: Choice[] }) {
+  const k = buildingKey(s, name), note = workNote(k, assignAdd(cs, name));
   const big = k.kind === 'need'
     ? <span className={`bs-big${k.serves ? '' : ' short'}`}><span className="bs-ic" aria-hidden="true">{k.serves ? k.icon : '❗'}</span><span className="bs-word">{k.serves ? `serves ${k.need}` : `${k.need} not served`}</span></span>
     : k.kind === 'housing'
@@ -67,6 +67,13 @@ function KeyNumber({ s, name }: { s: GameState; name: string }) {
       {k.kind === 'housing'
         ? <Gauge size="lg" tone="morale" value={k.value} max={Math.max(1, k.slots)} tip={k.tip} />
         : <Gauge size="lg" tone={tone} value={last} ghost={value} max={keyMax(value, last)} tip={k.tip} />}
+      {k.kind !== 'housing' && k.kind !== 'none' && (
+        <div className="bs-work" data-testid="work-line" {...tip(['Work a week', k.workText, ...k.parts.slice(0, 6).map(p => `${p.kind === 'base' ? '+' + figText(p.value) : p.label === 'Prestige short' ? '×' + p.value.toFixed(2) : '+' + Math.round(p.value * 100) + '%'} ${p.label} (${p.source})`)])}>
+          <span aria-hidden="true">{RESOURCE_GLYPH.work}</span><b>{figText(k.wp)}</b><span className="bs-wsplit">base {figText(k.base)} × {k.effMult.toFixed(2)}</span>
+          {Math.abs(k.wp - k.lastWp) > 0.005 && <span className={`bs-d ${k.wp > k.lastWp ? 'up' : 'down'}`} {...tip(['Against last week', `${figText(k.lastWp)} → ${figText(k.wp)}`])}>{k.wp > k.lastWp ? '+' : '−'}{figText(Math.abs(k.wp - k.lastWp))}</span>}
+        </div>
+      )}
+      {note && <p className="bs-note" data-testid="work-note">{note}</p>}
       {k.kind === 'goods' && k.goods.length > 1 && (
         <div className="bs-goods">{k.goods.map(g => <Chip key={g.good} size="sm" icon={g.icon} n={g.units} tip={[g.good, `this week ${num(g.units)}`, `last week ${num(g.last)}`]} />)}</div>
       )}
@@ -278,7 +285,7 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
       <div className="bs-hero">
         <span className="bs-art" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}><Art name={name} tier={b.tier} /></span>
         <Panel className="bs-headline">
-          <KeyNumber s={s} name={name} />
+          <KeyNumber s={s} name={name} cs={cs} />
           {(relic || cs.some(c => c.cmd.t === 'toggle')) && <div className="bs-mods"><Toggles name={name} cs={cs} send={send} />{relic}</div>}
         </Panel>
       </div>

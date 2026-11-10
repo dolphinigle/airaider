@@ -15,6 +15,7 @@ import { activeNodes, activeSlots, materialWp, prestigeFree, shortOf } from '../
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
 import { HOUSING, NEED_OF, RELIC_NODE, baseSlots, boostFactor, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
+import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, type Raise } from '../base/wp';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
 import { starOdds } from '../quest/board';
 import { payFactor } from '../contracts/index';
@@ -84,9 +85,8 @@ export function keyInfo(name: string): KeyInfo {
   if (isPrestigeBuilding(name)) return { kind: 'prestige', label: 'Prestige', icon: RESOURCE_GLYPH.prestige, unit: '' };
   return { kind: 'service', ...(SERVICE_KEY[name] ?? { label: 'output', icon: '⚙️', unit: 'a week' }) };
 }
-/** The word a percentage on this building multiplies: its need ("+15% Food"), "Prestige", or "output" (goods and Quests buildings,
- *  whose key number the work raises in steps, not by the same percentage). */
-const multWord = (name: string): string => (NEED_OF[name] ?? (isPrestigeBuilding(name) ? 'Prestige' : 'output'));
+/** The word a percentage on this building is "of": its need ("+15% Food effectiveness"), "Prestige", or "output" (wp.ts ofWord). */
+const multWord = ofWord;
 
 /** A Quests building's key number this week as planned (the projection's output, read by the engine's own rules). */
 function serviceValue(s: GameState, name: string): number {
@@ -187,7 +187,8 @@ export type RState = 'owned' | 'ready' | 'short' | 'locked' | 'off';
 export type Branch = 'research' | 'build' | 'step' | 'extra' | 'place' | 'gold';
 /** A node's effect as data (research-screen.md "Per node: derived by the engine"): what it raises, by how much, of what. */
 export interface REffect {
-  lever: 'base' | 'eff' | 'opens' | 'place' | 'special';
+  lever: 'base' | 'eff' | 'opens' | 'place' | 'special'; // the part it raises (Base WP or Effectiveness: raises[0]), else what kind of node it is
+  raises: Raise[];         // what it raises, from wp.ts raisesOf (the one place a node kind says Base or Effectiveness): the line is made from it
   scope: string;           // 'building' | 'good:<g>' | 'need:<n>' | 'prestige' | 'housing'
   amount: number;          // in the unit below (a percentage as 15, not 0.15)
   unit: string;            // '%' | 'points' | 'places' | '◆' | ''
@@ -300,7 +301,8 @@ function placesNow(name: string, n: NodeDef, b: BuildingState | undefined): numb
 /** The effect of a tree node as data, and its effect line (research-screen.md "How an effect line is made"). */
 function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | undefined): { effect: REffect; line: string } {
   const tree = treeOf(name), nm = namesOf(name), need = NEED_OF[name];
-  const e = (lever: REffect['lever'], scope: string, amount: number, unit: string, cond: REffect['cond'] = null, opens: string[] = []): REffect => ({ lever, scope, amount, unit, cond, opens });
+  const rs = raisesOf(name, n);
+  const e = (lever: REffect['lever'], scope: string, amount: number, unit: string, cond: REffect['cond'] = null, opens: string[] = []): REffect => ({ lever: rs[0]?.part ?? lever, scope, amount, unit, cond, opens, raises: rs });
   switch (n.kind) {
     case 'tier': {
       const opens = tree.filter(x => x.parent === n.id && x.kind !== 'tier');
@@ -311,7 +313,7 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
         const caps = HOUSING[name]!, word = name === 'Dormitory' ? 'rooms' : 'cells';
         return { effect: e('place', 'housing', caps[n.tier]! - caps[n.tier - 1]!, 'places', null, opens.map(o => o.id)), line: [`${word} up to ${caps[n.tier]}`, opened].filter(Boolean).join(' · ') };
       }
-      const pct = Math.round(P.base.tierStepMod * 100), parts = [`+${pct}% ${multWord(name)}`];
+      const pct = Math.round(P.base.tierStepMod * 100), parts = [raisesText(rs)];
       if (isPrestigeBuilding(name)) parts.unshift(`+${P.prestige.buildingPerTier} ◆`);
       if (opened) parts.push(opened);
       return { effect: e('eff', 'building', pct, '%', null, opens.map(o => o.id)), line: parts.join(' · ') };
@@ -328,17 +330,17 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
     case 'yield': return { effect: e('opens', `good:${n.good}`, 0, ''), line: `also ${nm.verb ?? 'makes'} ${n.good}` };
     case 'toggle': case 'special': {
       if (n.item) {
-        const item = needItems(n.item).find(i => i.node === n.id), pts = (P.morale.itemPoints[(item?.tier ?? n.tier) - 1] ?? 0) * (isDread(n.item) ? P.morale.dreadFactor : 1);
+        const item = needItems(n.item).find(i => i.node === n.id), pts = rs[0]!.amount;
         const goods = n.consumes ?? item?.goods ?? [];
         const durable = goods.length > 0 && goods.every(g => !isConsumed(g));
         const unit = isDread(n.item) ? 'a thrall' : 'a merc';
         const cond = !goods.length ? '' : durable ? ` · ${goods.length > 1 ? 'tools last' : `${goods[0]} lasts`}` : ` while ${list(goods)} ${goods.length > 1 ? 'are' : 'is'} in stock`;
         const extra = nm.specials?.[n.label] ? ` · ${nm.specials[n.label]}` : '';
-        return { effect: e('base', `need:${n.item}`, pts, 'points', goods.length ? (durable ? 'lasts' : 'stock') : null), line: `+${pts} ${n.item} ${unit}${cond}${extra}` };
+        return { effect: e('base', `need:${n.item}`, pts, 'points', goods.length ? (durable ? 'lasts' : 'stock') : null), line: `${raisesText(rs)} ${unit}${cond}${extra}` };
       }
       if (n.kind === 'special') return { effect: e('special', 'building', 0, ''), line: nm.specials?.[n.label] ?? cap(n.label) };
       const pct = Math.round(P.base.toggleMod * 100);
-      return { effect: e('eff', 'building', pct, '%', 'stock'), line: `uses ${list(n.consumes ?? [])}: +${pct}% ${multWord(name)}` };
+      return { effect: e('eff', 'building', pct, '%', 'stock'), line: `uses ${list(n.consumes ?? [])}: ${raisesText(rs)}` };
     }
   }
 }
@@ -351,8 +353,8 @@ function itemNode(s: GameState, name: string, label: string, goods: string[], ti
   const gn = built ? goodsNote(s, goods) : { note: null, sources: [] };
   return {
     key: `item:${label}`, building: name, branch: 'extra', row: 0, name: namesOf(name).items?.[label] ?? label, icon: goods[0] ? goodGlyph(goods[0]) : NEED_GLYPH[need] ?? '✨', tier: null, flavour: null,
-    effect: { lever: 'base', scope: `need:${need}`, amount: pts, unit: 'points', cond: goods.length ? (durable ? 'lasts' : 'stock') : null, opens: [] },
-    line: `+${pts} ${need} ${unit}${cond}`, state: built ? 'owned' : 'locked', repeat: false, copies: built ? 1 : 0, max: 1, cost: null, chips: [], choice: null, cmd: null,
+    effect: { lever: 'base', scope: `need:${need}`, amount: pts, unit: 'points', cond: goods.length ? (durable ? 'lasts' : 'stock') : null, opens: [], raises: [itemRaise(need, tier)] },
+    line: `${raisesText([itemRaise(need, tier)])} ${unit}${cond}`, state: built ? 'owned' : 'locked', repeat: false, copies: built ? 1 : 0, max: 1, cost: null, chips: [], choice: null, cmd: null,
     gate: built ? null : 'comes with Build', why: built ? [] : ['Comes with Build'], ...gn, idle: !!gn.note, goals: goalsOf(name),
   };
 }
@@ -393,7 +395,7 @@ function makeTree(s: GameState, name: string): RTree {
   // the Build row: Research (until researched) and Build (until built)
   if (st !== 'built' && st !== 'researched') {
     const r = researchOpen(s).find(x => x.id === name), cost = r?.cost ?? 0;
-    const fx = { effect: { lever: 'opens' as const, scope: 'building', amount: 0, unit: '', cond: null, opens: ['build'] }, line: cardLine(name) };
+    const fx = { effect: { lever: 'opens' as const, scope: 'building', amount: 0, unit: '', cond: null, opens: ['build'], raises: [] }, line: cardLine(name) };
     const n = base('research', 'research', 0, `Research ${name}`, nm.icon, fx);
     n.cost = { prestige: cost, gold: 0, wp: 0, materials: [], seed: null, tier: 1 };
     n.chips = costView(s, n.cost);
@@ -406,7 +408,7 @@ function makeTree(s: GameState, name: string): RTree {
   }
   if (st !== 'built') {
     const cost = buildCost(name), entry = s.base.prestige.entries.find(e => e.kind === 'research' && e.building === name);
-    const n = base('build', 'build', 0, `Build ${name}`, nm.icon, { effect: { lever: 'opens', scope: 'building', amount: 0, unit: '', cond: null, opens: [] }, line: buildLine(name) });
+    const n = base('build', 'build', 0, `Build ${name}`, nm.icon, { effect: { lever: 'opens', scope: 'building', amount: 0, unit: '', cond: null, opens: [], raises: [] }, line: buildLine(name) });
     n.tier = 1; n.flavour = nm.build; n.cost = cost; n.chips = costView(s, cost); n.cmd = { t: 'build', building: name };
     if (st !== 'researched') { n.gate = 'after its research'; n.why = [`Research ${name} first`]; }
     else if (entry?.disabled) { n.gate = 'its research is switched off'; n.why = ['Switch its research back on (Prestige upkeep)']; }
@@ -453,8 +455,8 @@ function makeTree(s: GameState, name: string): RTree {
     const v = bv.get(good), pct = Math.round(P.base.boost.pct * 100);
     // in goodsWeek's units, so a good at its target still shows the level's gain
     const now = b ? goodsWeek(s, name, good).units : 0, next = v ? now * boostFactor(v.copies + 1) / boostFactor(v.copies) : now;
-    const line = v ? `${good} +${pct}% a level: ${n1(now)} → ${n1(next)} a week` : `${good} +${pct}% a level`;
-    const n = base(`gold:${good}`, 'gold', 4, nm.gold ? `${nm.gold}: ${good}` : cap(good), goodGlyph(good), { effect: { lever: 'eff', scope: `good:${good}`, amount: pct, unit: '%', cond: null, opens: [] }, line });
+    const gr = effRaise(good, pct), line = `${raisesText([gr])} a level${v ? `: ${n1(now)} → ${n1(next)} a week` : ''}`;
+    const n = base(`gold:${good}`, 'gold', 4, nm.gold ? `${nm.gold}: ${good}` : cap(good), goodGlyph(good), { effect: { lever: 'eff', scope: `good:${good}`, amount: pct, unit: '%', cond: null, opens: [], raises: [gr] }, line });
     n.repeat = true; n.max = null; n.goals = ['Goods']; n.cmd = { t: 'boost', building: name, good };
     if (!v) {
       const y = treeOf(name).find(x => x.kind === 'yield' && x.good === good);
@@ -474,8 +476,8 @@ function makeTree(s: GameState, name: string): RTree {
   if (hasGoldBranch(name)) {
     const v = goldLevelView(s).find(x => x.building === name), pct = Math.round(P.base.goldBranch.pct * 100);
     const capNow = b ? goldLevelCap(name, b.tier) : goldLevelCap(name, 1);
-    const line = `${multWord(name)} +${pct}% a level${capNow != null ? ` · up to Lv ${capNow} at ${stepName(name, Math.max(1, b?.tier ?? 1))}` : ''}`;
-    const n = base('goldlv', 'gold', 4, nm.gold ?? 'Gold levels', '🪙', { effect: { lever: 'eff', scope: 'building', amount: pct, unit: '%', cond: null, opens: [] }, line });
+    const lr = effRaise(multWord(name), pct), line = `${raisesText([lr])} a level${capNow != null ? ` · up to Lv ${capNow} at ${stepName(name, Math.max(1, b?.tier ?? 1))}` : ''}`;
+    const n = base('goldlv', 'gold', 4, nm.gold ?? 'Gold levels', '🪙', { effect: { lever: 'eff', scope: 'building', amount: pct, unit: '%', cond: null, opens: [], raises: [lr] }, line });
     n.repeat = true; n.max = capNow; n.cmd = { t: 'goldLevel', building: name };
     if (!v) { n.cost = goldLevelCost(0); n.gate = 'after Build'; n.why = [`Build ${name} first`]; }
     else {
@@ -530,7 +532,7 @@ export function relicNode(s: GameState): RNode {
   const c = relicNodeCost(), owned = s.base.relicSlots, ready = relicNodeReady(s), sh = shortOf(s, c);
   const n: RNode = {
     key: 'relic', building: '', branch: 'research', row: 0, name: RELIC_NAME.name, icon: '🏺', tier: null, flavour: RELIC_NAME.flavour,
-    effect: { lever: 'special', scope: 'building', amount: 0, unit: '', cond: null, opens: [] }, line: 'every building holds a relic',
+    effect: { lever: 'special', scope: 'building', amount: 0, unit: '', cond: null, opens: [], raises: [] }, line: 'every building holds a relic',
     state: owned ? 'owned' : 'locked', repeat: false, copies: owned ? 1 : 0, max: 1, cost: owned ? null : c, chips: owned ? [] : costView(s, c),
     choice: null, cmd: { t: 'research', building: RELIC_NODE }, gate: null, why: [], note: null, sources: [], idle: false, goals: ['Prestige'],
   };
@@ -637,11 +639,13 @@ export function needsBar(s: GameState): NeedsBar {
 
 // ------------------------------------------------------------ the preview: a buy's before and after (the engine's own numbers)
 
+export interface WorkFig { base: number; eff: number; wp: number }
 export interface BuyPreview {
   ok: boolean;                                     // false: the buy can't be stepped now (short of ◆, or locked): no numbers
   topped: boolean;                                 // the gold or goods it is short of were lent for the preview only
   key: { label: string; icon: string; unit: string; good: string | null; before: number; after: number };
   goods: { good: string; icon: string; before: number; after: number }[]; // a goods building's goods this week
+  work: { before: WorkFig | null; after: WorkFig | null }; // the building's work (WP = Base WP x Effectiveness) this week as planned; null: no building or housing
   morale: { before: number; after: number };       // the mercs' mean Morale after this week as planned
   levelling: number;                               // mercs that reach their next level's mark after the buy (and not before)
   held: { before: number; after: number };         // Prestige held after this week ("counts at End week")
@@ -682,8 +686,9 @@ export function previewBuy(s: GameState, n: RNode): BuyPreview {
     const ms = x.roster.mercs, pm = previewMorale(x);
     const lv = new Set(ms.filter(m => { const g = levelGate(x, m); return g.need != null && g.projected + EPS >= g.need; }).map(m => m.id));
     const bk = name && x.base.buildings[name] && k.kind === 'goods' ? buildingKey(x, name).goods : [];
+    const kk = name && x.base.buildings[name] && !isHousing(name) ? buildingKey(x, name) : null;
     return {
-      key: name ? keyValue(x, name, good) : 0, goods: bk, lv,
+      key: name ? keyValue(x, name, good) : 0, goods: bk, lv, work: kk ? { base: kk.base, eff: kk.effMult, wp: kk.wp } : null,
       morale: ms.length ? ms.reduce((a, m) => a + (pm[m.id] ?? m.morale), 0) / ms.length : 0,
       held: prestigeBar(x).projected, free: prestigeFree(x),
     };
@@ -695,11 +700,22 @@ export function previewBuy(s: GameState, n: RNode): BuyPreview {
   const p: BuyPreview = {
     ok: !!after, topped: !!after && t !== s,
     key: { label: k.kind === 'goods' && good ? good : k.label, icon: k.kind === 'goods' && good ? goodGlyph(good) : k.icon, unit: k.unit, good: k.kind === 'goods' ? good ?? null : null, before: a.key, after: z.key },
-    goods, morale: { before: a.morale, after: z.morale }, levelling: [...z.lv].filter(id => !a.lv.has(id)).length,
+    goods, work: { before: a.work, after: z.work }, morale: { before: a.morale, after: z.morale }, levelling: [...z.lv].filter(id => !a.lv.has(id)).length,
     held: { before: a.held, after: z.held }, free: { before: a.free, after: z.free },
   };
   memo.set(id, p);
   return p;
+}
+
+/** The building's work before and after as words ("work 2.4 → 3.1 (effectiveness ×1.15 → ×1.30)"), the side that moved named; '' when it did not move. */
+export function workChange(p: BuyPreview): string {
+  const a = p.work.before, z = p.work.after;
+  if (!a || !z || Math.abs(a.wp - z.wp) < 0.005) return '';
+  const side = [
+    Math.abs(a.base - z.base) > 0.005 ? `base ${figText(a.base)} → ${figText(z.base)}` : '',
+    Math.abs(a.eff - z.eff) > 0.005 ? `effectiveness ×${a.eff.toFixed(2)} → ×${z.eff.toFixed(2)}` : '',
+  ].filter(Boolean).join(', ');
+  return `work ${figText(a.wp)} → ${figText(z.wp)}${side ? ` (${side})` : ''}`;
 }
 
 /** A preview as one line, the same words in both UIs: "Food +1.4 → +3.4 a merc · Morale 4.1 → 6.1 · 2 reach their next level · ◆ 184 → 201 at End week". */
@@ -709,6 +725,8 @@ export function buyPreviewText(p: BuyPreview): string {
   const ch = (a: number, z: number): boolean => Math.abs(a - z) > 0.05;
   const keyText = `${p.key.label} ${n1(p.key.before)} → ${n1(p.key.after)}${!p.key.unit ? '' : p.key.unit.startsWith('%') ? p.key.unit : ` ${p.key.unit}`}`;
   if (p.key.label && ch(p.key.before, p.key.after)) parts.push(keyText);
+  const wk = workChange(p);
+  if (wk) parts.push(wk);
   if (ch(p.morale.before, p.morale.after)) parts.push(`Morale ${n1(p.morale.before)} → ${n1(p.morale.after)}`);
   if (p.levelling) parts.push(`${p.levelling} reach${p.levelling === 1 ? 'es' : ''} their next level`);
   if (p.held.before !== p.held.after) parts.push(`◆ held ${p.held.before} → ${p.held.after} at End week`);

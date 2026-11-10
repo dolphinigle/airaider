@@ -36,6 +36,12 @@ Who reads it: `runHomeWork` stores it each week (`base.wp`, `base.output` = `wp`
 
 Terror (the dreads' buildings) keeps the staffed gate (D-0498). No save compatibility: `base.wp` is new and required.
 
+## Readouts (built: D-0503 to D-0505)
+
+- **Effect lines** (rule 5): `raisesOf(building, node)` in `engine/base/wp.ts` is the one place a node kind says Base or Effectiveness; `REffect.raises` carries it and both UIs print the line: "+15% Food effectiveness · opens 4 dishes", "+2 base Food a merc while meat is in stock", "+15% Prestige effectiveness · +0.1 base work" (a Base-raising Prestige step), "+20% wood effectiveness a level" (gold). Places, rooms, yields and specials raise neither, and say what they do.
+- **Card and tile:** a work line under the key Gauge ("4.2 base 3.1 × 1.34"; the parts on hover), plus one note: a Prestige building "Holds 0.13 work on its own; a worker adds +5.1", a Morale building "The goods the mercs use feed its base; a worker adds to it" (a dread's: "Runs only with a worker; ..."). The text UI's building card prints the same `workText` and note.
+- **Before and after:** a buy's preview carries the work before and after and names the half that moved ("work 2.4 → 3.1 (effectiveness ×1.15 → ×1.30)"; Research GUI and `show research look`); an assign choice previews the building's work from → to (the Job picker, the text card's "A free worker adds").
+
 ## Source
 
 Designer rulings, verbatim, in [D-0492](../decisions/D-0492-one-work-point-model-for-every-building-base-wp-times-effect.md).

@@ -161,6 +161,7 @@ Rules:
 - **While gold piles past the reserve and 15 weeks of wages, a Prestige building's research and build get the ladder push: it unwedges a Prestige-stalled base and is neutral on the bench.** From the E-0155 by-hand save (seed 105 wk 21) Prestige 82 to 121 by week 25; seeds 1-8 x 120 348 against 349 rungs, fires on 2 seeds. Touches D-0497, D-0422, BT-005. (E-0158)
 - **A full auto-player replay (seeds 1-6, 60 weeks, AI off) is bit-for-bit deterministic, so it can serve as a golden file for engine refactors: hash per snapshot, full values at a few weeks for a readable diff (v5/test/wp-golden.test.ts).** (E-0161)
 - **The Prestige unstaffed base value (standingBase 0.1) is the only change from the pre-refactor engine: with it set to 0 the step-B code replays the E-0161 golden byte for byte on 6 seeds x 60 weeks; with 0.1 the staffed Library gains 0.1 WP and 1.3 Prestige from week 1 and the auto-player's game diverges from there.** (E-0162)
+- **A node's Base-or-Effectiveness half is one function of its kind (raisesOf), so the Research line, its test and both UIs cannot drift; the lint can assert the word from the data.** Display only: the golden did not move. (E-0163)
 ## Doesn't work
 
 - **A Persona that restates personality descriptors duplicates Traits instead of adding a character concept.** E-0056 successfully produced descriptors, but the designer rejected that goal. Persona should add a distinctive pattern, relationship or surprising side grounded in the traits; E-0057 tests that direction. (E-0056, E-0057, D-0343)

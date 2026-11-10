@@ -316,15 +316,15 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
   it('`show research <building>`: the tree by named steps (never "Tier"), each node\'s state marker, effect line, cost and id, the gold row', () => {
     const s = late(), one = show(s, ['work', 'yard']);
     expect(one).toMatch(/WORK YARD · Work Yard · Laborers cut wood here/);
-    expect(one).toMatch(/^\[\^\] Timber Sheds: \+15% output · opens Work Boots · ◆3 · 🪙 150 · .*\[ru\d+n2\]$/m);
+    expect(one).toMatch(/^\[\^\] Timber Sheds: \+15% output effectiveness · opens Work Boots · ◆3 · 🪙 150 · .*\[ru\d+n2\]$/m);
     expect(one).toMatch(/^ {4}\[v\] .+ Dig a Well: also draws water$/m);
     expect(one).toMatch(/^ {4}\[\^\] 👤 Extra place: \+1 place \(1 → 2\) · .*\[ru\d+n\d+\]$/m);
     expect(one).toMatch(/^Gold, again and again$/m);
-    expect(one).toMatch(/^ {4}\[oo Lv0\] .+ Sharper Axes: wood: wood \+20% a level: ([1-9][\d.]*) → [1-9][\d.]* a week · 🪙 80 \[bo\d+g1\]$/m);
+    expect(one).toMatch(/^ {4}\[oo Lv0\] .+ Sharper Axes: wood: \+20% wood effectiveness a level: ([1-9][\d.]*) → [1-9][\d.]* a week · 🪙 80 \[bo\d+g1\]$/m);
     expect(one).not.toMatch(/Tier|\bT[1-4]\b|seed|no ◆/);
     const mess = show(s, ['mess', 'hall']);
-    expect(mess).toMatch(/^ {4}\[#\] .+ Roast Meat: \+2 Food a merc while meat is in stock · ! no meat yet \(Pasture, Hunter's Lodge, Market 🪙\d+ each\) · after Long Tables$/m);
-    expect(mess).toMatch(/^\[#\] Stone Hall: \+15% Food · opens 3 dishes · after Long Tables$/m);
+    expect(mess).toMatch(/^ {4}\[#\] .+ Roast Meat: \+2 base Food a merc while meat is in stock · ! no meat yet \(Pasture, Hunter's Lodge, Market 🪙\d+ each\) · after Long Tables$/m);
+    expect(mess).toMatch(/^\[#\] Stone Hall: \+15% Food effectiveness · opens 3 dishes · after Long Tables$/m);
   });
 
   it('`look <id>` prints the side panel in its order: name, effect, the before and after, needs, costs, the buy; map, want and upkeep views; a bad word errs', () => {

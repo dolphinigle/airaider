@@ -15,6 +15,7 @@ import { loanedOut } from '../contracts/read';
 import { needFree } from '../events/read';
 import { DREADS, NEED_GLYPH, PRESTIGE_RAISES, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph } from '../data';
 import { allUnits, clone, round1 } from '../util';
+import { figText } from '../base/wp';
 import { projectHome, type HomeProjection } from './index';
 
 const EPS = 1e-9;
@@ -183,6 +184,8 @@ export interface BuildingKey {
   effMult: number;
   raises: 'base' | 'eff' | null; // a Prestige building: the half its upgrades grow, Base WP or Effectiveness (D-0501; content.ts PRESTIGE_RAISES); else null
   parts: WpPart[];            // ... and the lines that make them up, base first, for the tooltip
+  unstaffed: number | null;   // a Prestige building: the work it holds with nobody on it (its standing base x effectiveness, D-0500); else null
+  workText: string;           // "work 2.8: base 2.4 x effectiveness 1.15" (housing: ''), the same words in the tile's tip, the card and the text UI
   lastWp: number;             // last week's (buildingOutput)
   goods: { good: string; icon: string; units: number; last: number }[]; // a goods building's goods this week, most first (ticked goods it makes none of: 0)
   need: string | null;        // a need building's need (dread)
@@ -197,6 +200,25 @@ export interface BuildingKey {
   tip: string[];              // the name, then last week, the workers, the efficiency
 }
 
+/** A building's work as one line: the figure, then its Base and its Effectiveness (D-0492: WP = Base WP x Effectiveness). */
+export const workText = (w: { base: number; eff: number; wp: number }): string => `work ${figText(w.wp)}: base ${figText(w.base)} × effectiveness ${(Math.round(w.eff * 100) / 100).toFixed(2)}`;
+
+/**
+ * The card's one line on what feeds a building's work (D-0492, wp-model.md; D-0504): a Prestige building holds a base unstaffed and a
+ * worker adds to it (`add`: what the best free worker would add, from the card's assign choices); a Morale building's goods feed its base
+ * and a worker adds to it; a dread's building runs only with a worker (D-0498). null for the rest.
+ */
+export function workNote(k: BuildingKey, add: number | null = null): string | null {
+  if (k.kind === 'prestige') return `Holds ${figText(k.unstaffed ?? 0)} work on its own; a worker adds${add != null && add > 0 ? ` +${figText(add)}` : ' to it'}.`;
+  if (k.kind === 'need') return k.need === 'Keep' || k.need === 'Discipline' ? 'Runs only with a worker; the goods fed to the thralls feed its base.' : `The goods the mercs use feed its base; a worker adds to it${add != null && add > 0 ? ` (+${figText(add)})` : ''}.`;
+  return null;
+}
+/** What the best free worker would add to a building's work: the largest `wp` among its assign choices (the engine lists them best first), null with none. */
+export function assignAdd(cs: readonly { cmd: { t: string; building?: string }; preview?: unknown }[], building: string): number | null {
+  const ws = cs.filter(c => c.cmd.t === 'assign' && c.cmd.building === building).map(c => (c.preview as { wp?: number } | undefined)?.wp ?? 0);
+  return ws.length ? Math.max(...ws) : null;
+}
+
 /** One work-point part as a tooltip line: "+1.2 Mira (Scribe work)", "+15% Tier steps (tier 2)", "×0.80 Prestige short (dimmed to 80%)". */
 const partLine = (p: WpPart): string =>
   p.kind === 'base' ? `+${n1(p.value)} ${p.label} (${p.source})` : p.label === 'Prestige short' ? `×${p.value.toFixed(2)} ${p.label} (${p.source})` : `+${Math.round(p.value * 100)}% ${p.label} (${p.source})`;
@@ -204,7 +226,7 @@ const partLine = (p: WpPart): string =>
 /** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */
 export function buildingKey(s: GameState, name: string): BuildingKey {
   const b = s.base.buildings[name];
-  if (!b) return { name, kind: 'none', icon: '', value: 0, last: 0, wp: 0, base: 0, effMult: 0, raises: null, parts: [], lastWp: 0, goods: [], need: null, serves: null, workers: [], slots: 0, away: [], idle: false, short: null, blocked: [], tip: [name] };
+  if (!b) return { name, kind: 'none', icon: '', value: 0, last: 0, wp: 0, base: 0, effMult: 0, raises: null, parts: [], unstaffed: null, workText: '', lastWp: 0, goods: [], need: null, serves: null, workers: [], slots: 0, away: [], idle: false, short: null, blocked: [], tip: [name] };
   const p = projectWeek(s), pb = p.projected.base;
   const need = NEED_OF[name] ?? null;
   const kind: BuildingKind = isHousing(name) ? 'housing' : isProduction(name) ? 'goods' : isPrestigeBuilding(name) ? 'prestige' : need ? 'need' : 'service';
@@ -238,18 +260,19 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
   const blocked = kind === 'goods' ? blockedGoods(p.projected, name) : [];
   const unit = kind === 'goods' ? '' : kind === 'prestige' ? ' Prestige' : kind === 'housing' ? '' : ' work';
   const raises = kind === 'prestige' ? PRESTIGE_RAISES[name] ?? 'eff' : null;
+  const unstaffed = kind === 'prestige' ? (w.parts.find(p => p.label === 'Standing')?.value ?? 0) * w.eff : null;
   const tip = [
     name,
     kind === 'housing' ? `${value} of ${slots} ${name === 'Dormitory' ? 'rooms' : 'cells'} filled`
       : kind === 'goods' && goods.length > 1 ? `this week ${goods.map(g => `${g.icon} ${n1(g.units)}`).join(' · ')}` : `this week ${icon} ${n1(value)}${unit}`,
     ...(kind === 'housing' ? [] : [kind === 'goods' && goods.length > 1 ? `last week ${goods.map(g => `${g.icon} ${n1(g.last)}`).join(' · ')}` : `last week ${icon} ${n1(last)}${unit}`]),
     ...(kind === 'prestige' ? [`part of ${RESOURCE_GLYPH.prestige} held`, `upgrades raise its ${raises === 'base' ? 'base work' : 'effectiveness'}`] : []),
-    ...(kind === 'housing' ? [] : [`work ${n1(w.base)} × ${(Math.round(w.eff * 100) / 100).toFixed(2)}`, ...w.parts.slice(0, 6).map(partLine)]),
+    ...(kind === 'housing' ? [] : [workText(w), ...w.parts.slice(0, 6).map(partLine)]),
     ...(jobs.length ? [`${working} of ${slots} working${away.length ? ` · ${away.length} away` : ''}`] : []),
     ...(ran < 1 - EPS ? [`efficiency ${Math.round(ran * 100)}%`] : []),
     ...(short ? [`${short} not served this week`] : []),
   ];
-  return { name, kind, icon, value, last, wp, base: w.base, effMult: w.eff, raises, parts: w.parts, lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
+  return { name, kind, icon, value, last, wp, base: w.base, effMult: w.eff, raises, parts: w.parts, unstaffed, workText: kind === 'housing' ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
 }
 
 /**

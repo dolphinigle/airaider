@@ -9,7 +9,7 @@ import { allUnits } from '../util';
 import { loanedOut } from '../contracts/read';
 import { taughtStudents } from './training';
 import { activeNodes, activeSlots, buildingModParts, jobsOf, nodeEffs, sumMods, tierWeight, workerMods, workerW } from './rules';
-import { goodValue, isPrestigeBuilding, treeOf, type NodeDef } from './tree';
+import { NEED_OF, goodValue, isDread, isHousing, isPrestigeBuilding, needItems, treeOf, type NodeDef } from './tree';
 
 const EPS = 1e-9;
 
@@ -95,3 +95,45 @@ export function servicePoints(s: GameState, name: string): number {
   const out = s.base.output[name] ?? 0; // last stored buildingWp figure (runHomeWork)
   return jobsOf(name).length ? out * P.morale.servicePerWp : out;
 }
+
+// ------------------------------------------------------------ what an upgrade raises (D-0492 rule 5, D-0503)
+
+/** One thing a node raises: Base WP or Effectiveness, by how much, of what. amount: a percentage as 15 (unit '%'), work points (unit 'work'), or Morale points a merc (unit 'points'). */
+export interface Raise { part: 'base' | 'eff'; of: string; amount: number; unit: '%' | 'work' | 'points' }
+
+/** The word a building's work and percentages are "of": its need ("Food"), "Prestige", else "output". */
+export const ofWord = (name: string): string => NEED_OF[name] ?? (isPrestigeBuilding(name) ? 'Prestige' : 'output');
+
+/** A need or dread item's points a merc (a thrall): the goods consumed feed the Morale building's Base (D-0492, wp-model.md). */
+export const itemPoints = (need: string, tier: number): number => (P.morale.itemPoints[tier - 1] ?? 0) * (isDread(need) ? P.morale.dreadFactor : 1);
+/** The raise of a need item at a tier: Base. */
+export const itemRaise = (need: string, tier: number): Raise => ({ part: 'base', of: need, amount: itemPoints(need, tier), unit: 'points' });
+/** An Effectiveness raise of a percentage (a gold level, a toggle, a tier step). */
+export const effRaise = (of: string, pct: number): Raise => ({ part: 'eff', of, amount: pct, unit: '%' });
+
+/**
+ * What a tree node raises, in ONE place (the Research effect lines and the text UI read it; nothing is hand-labelled):
+ * - tier step: Effectiveness +tierStepMod (every building but housing), and on a Base-raising Prestige building (PRESTIGE_RAISES) also its standing Base +standingBase (wp.ts standingOf);
+ * - output toggle (consumes goods): Effectiveness +toggleMod; need or dread item: Base +item points (the goods consumed feed Base);
+ * - slot, room, relic, yield, special: nothing (a place, an unlock).
+ */
+export function raisesOf(name: string, n: NodeDef): Raise[] {
+  const of = ofWord(name);
+  if (n.kind === 'tier') {
+    if (isHousing(name)) return [];
+    return [effRaise(of, Math.round(P.base.tierStepMod * 100)), ...(isPrestigeBuilding(name) && PRESTIGE_RAISES[name] === 'base' ? [{ part: 'base', of: 'work', amount: P.prestige.standingBase, unit: 'work' } as Raise] : [])];
+  }
+  if (n.kind === 'toggle' || n.kind === 'special') {
+    if (n.item) { const it = needItems(n.item).find(i => i.node === n.id); return [itemRaise(n.item, it?.tier ?? n.tier)]; }
+    return n.kind === 'toggle' ? [effRaise(of, Math.round(P.base.toggleMod * 100))] : [];
+  }
+  return [];
+}
+
+/** A figure for the work readouts: two decimals under 1 (a Prestige building's 0.1 stand), one above. */
+export const figText = (x: number): string => String(Math.abs(x) < 1 && x !== 0 ? Math.round(x * 100) / 100 : Math.round(x * 10) / 10);
+const numText = figText;
+/** "+15% Food effectiveness", "+2 base Food", "+0.1 base work": a raise in game words (never "WP"). */
+export const raiseText = (r: Raise): string => (r.part === 'eff' ? `+${numText(r.amount)}% ${r.of} effectiveness` : `+${numText(r.amount)} base ${r.of}`);
+/** The raises as one phrase joined with " · " ('' for none). */
+export const raisesText = (rs: readonly Raise[]): string => rs.map(raiseText).join(' · ');

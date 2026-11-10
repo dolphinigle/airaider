@@ -337,7 +337,7 @@ With an "I want more" chip on, matching nodes and buildings keep full colour and
 ## Wording rules
 
 1. Never show "Tier", "T1" to "T4", or "runs at T1". A step is its roleplaying name and picture; its place in the column is its order.
-2. Every node has a name plus one effect line made from data, always with a number in the building's own unit: "+2 Food a merc", "+15% Food", "+1 place (2 -> 3)", "wood 4.7 -> 5.6 a week". Use "+N" for base and "+N%" for a multiplier. Never write "x1.15".
+2. Every node has a name plus one effect line made from data, always with a number in the building's own unit, and it says which half of work it raises (D-0503): "+2 base Food a merc", "+15% Food effectiveness", "+1 place (2 -> 3)", "+20% wood effectiveness a level: 4.7 -> 5.6 a week". Use "+N base ..." for Base and "+N% ... effectiveness" (lower case) for a multiplier. Never write "x1.15" in a line.
 3. Costs are icon chips in real units (WP divided by the good's value): "◆2  wd 1.5  $60", "pl or st 7.5". Never "WP of", "25 g", "have 0" in a sentence, or a "no ◆" badge: a gold-only price simply has no ◆ chip.
 4. A starting good is a goods chip ("wa 3"). If you are short, the Market top-up is added to the gold on the Buy button ("BUY ◆1 wd1 $39"), and the hover says "$15 + $24 for the missing 1.2 water". The word "seed" is gone.
 5. Prestige is "tied up", never spent. It is one gauge ("42 free of 184"), the chip tip says "ties up ◆2 while it runs; switch it off to free it", and the upkeep drawer holds the list.
@@ -498,13 +498,13 @@ Each card shows its research price with the lane's ramp, and the Build price in 
 
 | Kind | Template | Example |
 |---|---|---|
-| step | `+{pct}% {key}` [· `+{base} ◆`] · `opens {n} {noun}` | "+15% Food · opens 4 dishes" |
-| extra on a need building | `+{itemPoints} {Need} a merc` + `while {good} is in stock` or `{good} lasts` | "+2 Food a merc while meat is in stock" |
-| extra elsewhere | `uses {good}: +{toggleMod}% {key}` | "uses boots: +8% yard work" |
+| step | `+{pct}% {key} effectiveness` [· `+{n} base work` on a Base-raising Prestige building] [· `+{base} ◆`] · `opens {n} {noun}` | "+15% Food effectiveness · opens 4 dishes" |
+| extra on a need building | `+{itemPoints} base {Need} a merc` + `while {good} is in stock` or `{good} lasts` | "+2 Food a merc while meat is in stock" |
+| extra elsewhere | `uses {good}: +{toggleMod}% {key} effectiveness` | "uses boots: +8% output effectiveness" |
 | yield | `also {verb} {good}` | "also draws water" |
 | place / bed / cell | `+1 place ({n} -> {n+1})`, with the Job name only when there are several Jobs | "+1 place (2 -> 3)" |
-| gold, production | `{good} +{pct}% a level: {now} -> {next} a week` | "wood +20% a level: 4.7 -> 5.6 a week" |
-| gold, other | `{key} +{pct}% a level` | "Food +5% a level" |
+| gold, production | `+{pct}% {good} effectiveness a level: {now} -> {next} a week` | "+20% wood effectiveness a level: 4.7 -> 5.6 a week" |
+| gold, other | `+{pct}% {key} effectiveness a level` | "+5% Food effectiveness a level" |
 | research card | from the research node's subtitle and NEED_OF | "Opens Hygiene" |
 | special | the hand-written line | "choose what quests pay" |
 

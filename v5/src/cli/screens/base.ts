@@ -9,7 +9,7 @@ import {
   unlockedGoods, prestigeBreakdown, previewWeek, stockView, fitLines, NEED_OF,
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
   choices, buildingTree, basePlots,
-  buildingKey, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
+  assignAdd, buildingKey, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
@@ -105,15 +105,20 @@ const JOBS_BOARD: Render = s => {
 const BUILDING: Render = s => {
   const b = s.base.buildings[s.screen.id ?? ''], def = BUILDINGS[s.screen.id ?? ''];
   if (!b || !def) return [`${s.screen.id}: not built`];
-  const act = activeNodes(s, b), tier = activeTier(act), k = buildingKey(s, b.name);
+  const act = activeNodes(s, b), tier = activeTier(act), k = buildingKey(s, b.name), cs = choices(s);
+  const note = workNote(k, assignAdd(cs, b.name));
   const out = [
-    `${b.name} (${def.category}) ${pips(b.tier)}${tier < b.tier ? ` (runs at ${pips(tier)})` : ''}${b.eff < 1 ? ` · efficiency ${pct(b.eff)}` : ''} · output ${r1(k.wp)} WP this week (${r1(s.base.output[b.name] ?? 0)} last week)`,
+    `${b.name} (${def.category}) ${pips(b.tier)}${tier < b.tier ? ` (runs at ${pips(tier)})` : ''}${b.eff < 1 ? ` · efficiency ${pct(b.eff)}` : ''}${k.workText ? ` · ${k.workText} this week (${r1(s.base.output[b.name] ?? 0)} last week)` : ''}`,
+    ...(note ? [`  ${note}`] : []),
     // buildingKey: the key number this week and last, the workers, the efficiency the week runs at (the GUI tile's tip)
-    ...(b.jobs.length || k.kind === 'housing' ? [`  ${k.tip.slice(1).join(' · ')}`] : []),
+    ...(b.jobs.length || k.kind === 'housing' ? [`  ${k.tip.slice(1).filter(l => l !== k.workText).join(' · ')}`] : []),
     // E-0039 playtest r2: the Prestige buildings' data text is empty; say what they do
     `  ${def.base.text || (def.category === 'Prestige' ? 'Its Job\'s work adds Prestige held each week.' : '')}${b.theme ? ` · theme "${b.theme.text}"` : ''}`,
   ];
   if (b.jobs.length) out.push(`  ${singleJob(b) ? 'Workers' : 'Jobs'}: ${jobsLine(s, b)}`);
+  // the projected work if the best free workers were added (the GUI's assign picker shows the same before and after)
+  const adds = cs.filter(c => c.cmd.t === 'assign' && c.cmd.building === b.name && c.cmd.job === (JOBS[b.name]!.findIndex(j => j.kind === 'worker'))).slice(0, 3).map(c => ({ c, p: c.preview as { wp?: number; from?: number; to?: number } }));
+  if (adds.length && adds[0]!.p.to != null) out.push(`  A free worker adds: ${adds.map(({ c, p }) => `${unitName(s, (c.cmd as { unit: string }).unit)} +${r1(p.wp ?? 0)} (work ${r1(p.from ?? 0)} → ${r1(p.to ?? 0)}) [${c.id}]`).join(' · ')}`);
   else out.push('  No Job: it runs on its effectiveness alone.');
   if (unlockedGoods(s, b).length && ['Gatherers', 'Workshops'].includes(def.category)) {
     // D-0324: a ticked good with a target is made only below it ("wood 23/100")

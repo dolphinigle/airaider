@@ -505,4 +505,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0500](D-0500-a-built-prestige-building-holds-a-standing-base-unstaffed.md) | A built Prestige building holds a standing base of 0.1 WP unstaffed, a worker adds to it (D-0490 built) | accepted | claude | 2026-11-10 |
 | [D-0501](D-0501-each-prestige-building-raises-base-wp-or-effectiveness.md) | Each Prestige building raises Base WP or Effectiveness, set in PRESTIGE_RAISES | accepted | claude | 2026-11-10 |
 | [D-0502](D-0502-the-tiles-and-cards-show-work-as-base-and-effectiveness.md) | The tiles and cards show a building's work as base x effectiveness with its parts, and say what a Prestige building's upgrades raise | accepted | claude | 2026-11-10 |
+| [D-0503](D-0503-every-research-effect-line-names-the-half-it-raises-base-or-.md) | Every Research effect line names the half it raises, Base or Effectiveness, made from raisesOf | accepted | claude | 2026-11-10 |
+| [D-0504](D-0504-the-building-card-shows-work-as-base-x-effectiveness-with-on.md) | The building card shows work as base x effectiveness with one note on what feeds it | accepted | claude | 2026-11-10 |
+| [D-0505](D-0505-a-purchase-or-an-assignment-previews-the-building-s-work-bef.md) | A purchase or an assignment previews the building's work before and after | accepted | claude | 2026-11-10 |
 <!-- index:end -->
