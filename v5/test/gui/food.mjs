@@ -57,8 +57,8 @@ console.log(join(OUT, `f${String(n).padStart(2, '0')}-endweek-warning.png`));
 await shot('base');
 
 await click('[data-door="weekplan"]');
-await page.waitForSelector('text=Warnings');
-const plan = await page.locator('section.screen').innerText();
+await page.waitForSelector('[data-testid="weekplan-alerts"]');
+const plan = await tips(page.locator('[data-testid="weekplan-screen"]'));
 check(/WILL LEAVE/.test(plan) && /Hungry \(Food short last week\)/.test(plan) && /Winter in 3 weeks/.test(plan) && /Autumn, week 7 of 12/.test(plan), 'the Week plan warns (leaving, hungry, the forecast) and names the season');
 await shot('weekplan');
 await toBase();
@@ -69,8 +69,8 @@ check(/leaving 2\/3/i.test(roster) && /hungry 1\/3/i.test(roster), 'the Roster s
 check(await page.locator('[data-testid="roster-cards"] .k-badge.b-bad[data-tip*="leaving"]').count() > 0 && await page.locator('[data-testid="roster-cards"] .k-badge.b-warn[data-tip*="Hungry 1/3"]').count() > 0, 'a leaving merc\'s hunger badge is red, a hungry one\'s amber');
 await shot('roster');
 await click('[data-testid="roster-card"]:has([data-tip*="leaving"]) .k-pc.press');
-await page.waitForSelector('text=Food (D-0426, D-0449)');
-check(/will leave next week if Food is short again/.test(await page.locator('section.screen').innerText()), 'the merc card shows the Hungry thought');
+await page.waitForSelector('[data-testid="level-block"]');
+check(/will leave next week if Food is short again/.test(await tips(page.locator('section.screen'))), 'the merc card shows the Hungry thought');
 await shot('merc-hungry');
 await toBase();
 await page.setViewportSize({ width: 390, height: 800 });

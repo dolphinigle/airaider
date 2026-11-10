@@ -1,35 +1,85 @@
 // Screen chrome shared by every screen: the title row (the kit's ScreenHead: ← Back, the title, the right slot; a `crumb` shows
 // nothing, ui-language.md section 3), the Library guide and the week's event banner.
+import { useEffect, useState } from 'react';
 import type { ScreenProps } from './props';
-import { eventBanner } from '../../engine/index';
+import { eventBanner, type EventBanner } from '../../engine/index';
+import type { Choice, GameState } from '../../engine/types';
 import { ChoiceBtn } from '../ui';
+import { Chip, tip } from '../kit';
+import './weekplan.css';
 export { ScreenHead } from '../kit/frames';
 
-/** D-0349: show the next step until the Library is built. */
+/** D-0349: show the next step until the Library is built: the Library's icon, three words, and its Build (or the way to the base). */
 export function LibraryGuide({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
   if (s.base.buildings.Library) return null;
   const build = cs.find(c => c.cmd.t === 'build' && c.cmd.building === 'Library');
   const base = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'base');
-  return <div className="box"><div className="row spread">
-    <span><b>Build the Library next.</b> It opens Prestige and research for more rooms.</span>
-    {build ? <ChoiceBtn c={build} send={send} kind="go">Build Library</ChoiceBtn> : base ? <ChoiceBtn c={base} send={send}>Go to base</ChoiceBtn> : null}
+  return <div className="box libguide" data-testid="library-guide"><div className="row spread">
+    <span {...tip(['Build the Library next', 'It opens Prestige and research for more rooms'])}><span className="lg-ic" aria-hidden="true">📚</span><b>Library next</b></span>
+    {build ? <ChoiceBtn c={build} send={send} kind="go">Build ▸</ChoiceBtn> : base ? <ChoiceBtn c={base} send={send}>Base ▸</ChoiceBtn> : null}
   </div></div>;
 }
 
-/** D-0406: the week's events at the start of the week: tag, title, flavour, the plain-number effect lines and the answer line. */
-export function EventBannerBox({ s }: { s: ScreenProps['s'] }) {
-  const banner = eventBanner(s);
+/** An event's big icon (display only): the fixed events by id, the building and need events by their first effect chip's icon. */
+const EVENT_ICON: Record<string, string> = {
+  'danger.moon': '🌕', 'danger.foul': '⛈️', 'danger.fog': '🌫️', 'boon.omens': '🌟', 'boon.hero': '🎉', 'market.washed': '🌧️', 'market.merchant': '🛒',
+  'inn.caravan': '🐫', 'inn.quiet': '🛤️', 'infirmary.surgeon': '🩺', 'free.recruit': '🗡️', 'free.goods': '📦', 'free.unknown': '🎁',
+};
+const eventIcon = (b: EventBanner): string => EVENT_ICON[b.id] ?? b.chips[0]?.icon ?? (b.tag === 'GOOD' ? '✨' : '⚠');
+/** The event's tip: its title, the effect lines, the answer lines and the flavour (the engine's words; the card shows chips). */
+const eventTip = (b: EventBanner): string[] => [b.title, ...b.effects, ...b.answer, b.flavor];
+/** The banner's Go: the listed open choice of its target screen, else of its building's card (none when this screen lists neither). */
+function goChoice(b: EventBanner, cs: Choice[]): Choice | undefined {
+  const open = (f: (cmd: { screen: string; id?: string }) => boolean) => cs.find(c => c.cmd.t === 'open' && f(c.cmd as { screen: string; id?: string }));
+  return (b.target.screen ? open(x => x.screen === b.target.screen) : undefined) ?? (b.target.building ? open(x => x.screen === 'building' && x.id === b.target.building) : undefined);
+}
+
+/** The week the banner was put away in (per save: its seed and week), in localStorage behind try/catch (a blocked store shows it open). */
+const SEEN_KEY = 'airaider.v5.banner';
+const weekKey = (s: GameState): string => `${s.seed}:${s.week}`;
+function seen(s: GameState): boolean { try { return localStorage.getItem(SEEN_KEY) === weekKey(s); } catch { return false; } }
+function markSeen(key: string): void { try { localStorage.setItem(SEEN_KEY, key); } catch { /* the store is blocked: it shows open again */ } }
+
+/**
+ * D-0406: the week's events. On the first view of the week a card per event: its big icon, the title, the effect chips (the
+ * engine's `chips`), a good or bad border and one Go ▸ to the screen its answer points at (a listed open choice); the effect,
+ * answer and flavour lines behind ⓘ. Got it, or leaving the screen, folds it to a pill for the rest of the week (press it to
+ * open it again).
+ */
+export function EventBannerBox({ s, cs, send }: { s: ScreenProps['s']; cs?: Choice[]; send?: ScreenProps['send'] }) {
+  const banner = eventBanner(s), key = weekKey(s);
+  // the week it is folded for: read once on mount (a stored week folds it), so a new week opens it again by itself
+  const [shutFor, setShutFor] = useState<string | null>(() => (seen(s) ? key : null));
+  const shut = shutFor === key;
+  useEffect(() => () => { if (banner.length) markSeen(key); }, [key, banner.length]); // leaving the screen puts it away for the week
   if (!banner.length) return null;
-  return (
-    <div className="evbanner">
+  if (shut) return (
+    <div className="evpills" data-testid="event-pills">
       {banner.map(b => (
-        <div key={b.id} className={`box evt ${b.tag === 'GOOD' ? 'good' : 'bad'}`}>
-          <div className="row"><span className={`evtag ${b.tag === 'GOOD' ? 'good' : 'bad'}`}>{b.tag === 'GOOD' ? 'Good news' : 'Bad news'}</span><h3>{b.title}</h3></div>
-          <p className="note">{b.flavor}</p>
-          {b.effects.map((x, i) => <p key={i}>{x}</p>)}
-          {b.answer.map((x, i) => <p key={i} className="note">{x}</p>)}
-        </div>
+        <button key={b.id} type="button" className={`evpill ${b.tag === 'GOOD' ? 'good' : 'bad'}`} {...tip(eventTip(b))} onClick={() => setShutFor(null)}>
+          <span className="ev-pic" aria-hidden="true">{eventIcon(b)}</span>{b.title}
+        </button>
       ))}
+    </div>
+  );
+  return (
+    <div className="evbanner" data-testid="event-banner">
+      {banner.map(b => {
+        const go = cs ? goChoice(b, cs) : undefined;
+        return (
+          <div key={b.id} className={`evcard ${b.tag === 'GOOD' ? 'good' : 'bad'}`} data-testid="event-card">
+            <span className="ev-big" aria-hidden="true">{eventIcon(b)}</span>
+            <div className="ev-mid">
+              <h3 className="ev-title">{b.title}<span className="ev-i" tabIndex={0} role="img" {...tip(eventTip(b))}>ⓘ</span></h3>
+              <span className="ev-chips">{b.chips.map((c, i) => <Chip key={i} size="sm" icon={c.icon} text={c.text} tone={c.tone === 'good' ? 'ok' : 'bad'} tip={[b.title, ...b.effects]} />)}</span>
+            </div>
+            <span className="ev-acts">
+              {go && send && <ChoiceBtn c={go} send={send} kind="small go">Go ▸</ChoiceBtn>}
+              <button type="button" className="btn small" onClick={() => { markSeen(key); setShutFor(key); }}>Got it</button>
+            </span>
+          </div>
+        );
+      })}
     </div>
   );
 }

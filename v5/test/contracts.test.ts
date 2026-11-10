@@ -398,6 +398,11 @@ describe('D-0405: the Week plan', () => {
     expect(p.rows.find(r => r.unit === b.id)).toMatchObject({ kind: 'idle', what: 'no Job' });
     expect(p.warnings.some(w => /No Job/.test(w.text) && w.fix?.screen === 'jobs')).toBe(true);
     expect(p.warnings.some(w => /offers? still open/.test(w.text) && w.fix?.screen === 'contracts')).toBe(true);
+    // the same facts as fields, for the GUI's alert cards and lanes (no text parsing)
+    expect(p.warnings.find(w => w.kind === 'idle')!.units).toContain(b.id);
+    expect(p.warnings.find(w => w.kind === 'offers')!.n).toBe(s.contracts.offers.filter(o => o.status === 'open').length);
+    expect(p.warnings.every(w => !!w.kind)).toBe(true);
+    expect(p.rows.find(r => r.unit === a.id)).toMatchObject({ building: 'Mess Hall', job: 'Server' });
     // the screen lists a fix choice per warning with a link, and following one opens that screen
     let t = open(s, 'weekplan');
     const fix = choices(t).filter(c => /^wf\d+$/.test(c.id));

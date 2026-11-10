@@ -342,7 +342,7 @@ export function BaseGrid({ s, cs, send, act, toast }: ScreenProps) {
   return (
     <section className="screen bscreen">
       <div className="bguide"><LibraryGuide s={s} cs={cs} send={send} /></div>
-      <EventBannerBox s={s} />
+      <EventBannerBox s={s} cs={cs} send={send} />
       <div className="bwrap">
         <nav className="bdoors" data-testid="doors" aria-label="Doors">
           {doors.map(d => <span key={d.id} className="door" data-door={d.id}><IconBtn icon={d.icon} tip={[d.label]} c={d.c} send={send}

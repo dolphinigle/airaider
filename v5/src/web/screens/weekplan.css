@@ -1,0 +1,65 @@
+/* The Week plan (alert cards and activity lanes), the week's event banner and pill, the Library guide: tokens only
+   (ui-language.md sections 2 and 8). */
+
+/* ------------------------------------------------------------ Week plan: alerts */
+.wp-alerts { display: flex; flex-wrap: wrap; gap: var(--s2); margin: 0 0 var(--s4); }
+.wp-alert { display: inline-flex; align-items: center; gap: var(--s2); min-height: 44px; padding: var(--s1) var(--s2) var(--s1) var(--s3);
+  background: var(--card); border: 1px solid var(--edge); border-left: 4px solid var(--warn); border-radius: var(--r); box-shadow: var(--sh1); max-width: 100%; }
+.wp-alert.bad { border-left-color: var(--bad); background: var(--bad-soft); }
+.wp-alert.warn { background: var(--warn-soft); }
+.wp-aic { font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); }
+.wp-atitle { font: 700 var(--t-sm) var(--body); color: var(--ink); white-space: nowrap; }
+.wp-afaces, .wp-agoods { display: inline-flex; align-items: center; gap: var(--s1); flex-wrap: wrap; min-width: 0; }
+.wp-good { font-size: var(--i-sm); line-height: 1; font-family: "Game Emoji", var(--body); }
+.wp-more { font: 700 var(--t-xs) var(--mono); color: var(--muted); }
+.wp-down { font: 700 var(--t-sm) "Game Emoji", var(--body); color: var(--bad); }
+.wp-alert .btn { margin-left: var(--s1); white-space: nowrap; }
+
+/* ------------------------------------------------------------ Week plan: lanes */
+.wp-lanes { display: grid; gap: var(--s3); }
+.wp-lane { display: grid; grid-template-columns: 140px 1fr; align-items: start; gap: var(--s3); padding: var(--s2) var(--s3);
+  background: var(--card); border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh1); }
+.wp-lane.idle { border-color: var(--gold); border-width: 2px; }
+.wp-lhead { display: flex; align-items: center; gap: var(--s2); padding-top: var(--s2); font: 600 var(--t-sm) var(--body); color: var(--ink); }
+.wp-lhead > span:first-child { font-size: var(--i-md); font-family: "Game Emoji", var(--body); }
+.wp-ln { font: 700 var(--t-md) var(--mono); color: var(--muted); margin-left: auto; }
+.wp-lane.idle .wp-ln { color: var(--gold); }
+.wp-lfaces { display: flex; flex-wrap: wrap; gap: var(--s2); min-width: 0; }
+.wp-face { position: relative; display: inline-flex; }
+.wp-bic { position: absolute; left: -3px; top: -3px; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: var(--r-pill);
+  background: var(--panel); border: 1px solid var(--edge); box-shadow: var(--sh1); font-size: var(--t-xs); line-height: 1; font-family: "Game Emoji", var(--body); pointer-events: none; }
+
+/* ------------------------------------------------------------ the week's event: the card, then the pill */
+.evbanner { display: grid; gap: var(--s2); margin: 0 0 var(--s3); }
+.evcard { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--s3); padding: var(--s2) var(--s3);
+  background: var(--panel); border: 2px solid var(--warn); border-radius: var(--r-lg); box-shadow: var(--sh1); }
+.evcard.good { border-color: var(--ok); background: var(--ok-soft); }
+.evcard.bad { border-color: var(--bad); background: var(--bad-soft); }
+.ev-big { font-size: var(--i-xl); line-height: 1; font-family: "Game Emoji", var(--body); }
+.ev-mid { display: grid; gap: var(--s1); min-width: 0; }
+.ev-title { margin: 0; display: flex; align-items: center; gap: var(--s2); font: 700 var(--t-md) var(--display); color: var(--ink); }
+.ev-i { font: 600 var(--t-sm) var(--body); color: var(--muted); cursor: help; }
+.ev-chips { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.ev-acts { display: inline-flex; gap: var(--s2); align-items: center; }
+.evpills { display: flex; flex-wrap: wrap; gap: var(--s2); margin: 0 0 var(--s3); }
+.evpill { display: inline-flex; align-items: center; gap: var(--s1); min-height: 32px; padding: 0 var(--s3); border-radius: var(--r-pill);
+  border: 2px solid var(--warn); background: var(--card); color: var(--ink); font: 600 var(--t-sm) var(--body); cursor: pointer; box-shadow: var(--sh1); }
+.evpill.good { border-color: var(--ok); } .evpill.bad { border-color: var(--bad); }
+.evpill:hover { border-color: var(--focus); }
+.evpill:focus-visible, .ev-i:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+.evpill .ev-pic { font-size: var(--i-sm); font-family: "Game Emoji", var(--body); }
+
+/* ------------------------------------------------------------ the Library guide */
+.libguide .lg-ic { font-size: var(--i-md); margin-right: var(--s2); font-family: "Game Emoji", var(--body); vertical-align: middle; }
+
+/* ------------------------------------------------------------ phone */
+@media (max-width: 700px) {
+  .wp-alert { flex-wrap: wrap; }
+  .wp-lane { grid-template-columns: 1fr; gap: var(--s2); }
+  .wp-lhead { padding-top: 0; }
+  .wp-lane { padding: var(--s2); }
+  .wp-lfaces { gap: var(--s1); }
+  .evcard { grid-template-columns: auto 1fr; }
+  .ev-acts { grid-column: 1 / -1; justify-content: flex-end; }
+  .ev-big { font-size: var(--i-lg); }
+}

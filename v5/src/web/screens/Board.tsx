@@ -334,7 +334,7 @@ export function Board({ s, cs, send }: ScreenProps) {
         {!sel && <Act c={skip} send={send} kind="small" testid="skip" tipLines={skip ? [skip.label] : undefined}>Skip</Act>}
       </>} />
       <LibraryGuide s={s} cs={cs} send={send} />
-      <EventBannerBox s={s} />
+      <EventBannerBox s={s} cs={cs} send={send} />
       {sel ? (
         <>
           <div className="qb-top">
