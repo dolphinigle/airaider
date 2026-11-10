@@ -130,9 +130,8 @@ function Head({ s }: { s: GameState }) {
           <Chip size="sm" icon={icon} n={`Lv ${baseLevel(m, 'Negotiation')}`} tip={['Negotiation', effLevelText(m, 'Negotiation')]} />
         </span>
       ))}
-      {!brokers.length && <Chip size="sm" icon={icon} n="—" short tip={['No Broker', 'assign one on the Job board']} />}
       <Chip size="sm" n={`pay ×${pay.toFixed(2)}`} tone={pay > 1 ? 'ok' : 'plain'}
-        tip={['Pay', `the Broker's work last week ${r1(out)}`, payRule(), `${boardSize(s)} notices a week`]} />
+        tip={brokers.length ? ['Pay', `the Broker's work last week ${r1(out)}`, payRule(), `${boardSize(s)} notices a week`] : ['Pay', 'a Broker adds pay', payRule(), `${boardSize(s)} notices a week`]} />
       {taken.length > 0 && <span className="ct-stamps" data-testid="taken">
         {taken.map(k => <span key={k} className="ct-stamp" {...tip([`${KIND[k].name} taken`, `${c.taken[k]} this week`])}>{KIND[k].icon}{c.taken[k] > 1 ? `×${c.taken[k]}` : ''}</span>)}
         {c.taken.gold > 0 && gold(c.taken.gold, ['Taken this week', `${c.taken.gold} gold`])}
@@ -150,7 +149,6 @@ export function Contracts({ s, cs, send }: ScreenProps) {
       <ScreenHead title="Contracts Office" cs={cs} send={send} right={<Head s={s} />} />
       {c.closed && <p className="ct-closed" data-testid="closed">📜 {c.closed}</p>}
       <div className="ct-board">{c.offers.map((o, i) => <Notice key={o.id} s={s} cs={cs} send={send} o={o} n={i + 1} />)}</div>
-      {!c.closed && !c.offers.length && <p className="ct-closed">📜 No notices this week</p>}
       <Rest cs={cs} send={send} handled={['offer', 'declineOffer', 'cancelLoan', 'open']} />
     </section>
   );

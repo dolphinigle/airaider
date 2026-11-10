@@ -80,7 +80,7 @@ export const HABITS = {
   unmadeWeeks: 8,         // ... a material nobody makes yet reckoned this many weeks off
   questGoldShare: 0.7,    // the share of a quest's budget a player counts on as gold (the rest is drops)
   targetSlack: 0.7,       // a make-until target is lowered once what is enough falls under this share of it (D-0324)
-  brokerSlot: 58,         // the Contracts Office's Broker ranks here (below the Inn and the needs, above a hand that would only idle); a second Broker 30
+  brokerSlot: 58,         // the Contracts Office's Broker (he raises the pay, D-0508) ranks here (below the Inn and the needs, above a hand that would only idle); a second Broker 30
   loanSlot: 50,           // B2 (E-0111): a Merc loan takes a hand whose wanted slot ranks under this (staffing counts such a hand as spare)
   contractKeepWeeks: 2,   // a Supply offer is filled only from stock beyond this many weeks of use (and beyond a cost material's stock)
   // the gold avenues (D-0409): which of the War Room and the Contracts Office a player specs into (BT-009). The
@@ -788,7 +788,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   if (b === 'Market') return (x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold) || premiumWanted(s, x.goalGold) ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : 15;
   if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? HABITS.pitSlot : 20; // D-0428: the Trainer's WP are the captives' lessons
   if (b === 'Training Ground') return 20;
-  if (b === 'Contracts Office') return copy ? 30 : HABITS.brokerSlot; // D-0405: the Broker's week is what deals the offers (E-0068: the bot must value the new gate)
+  if (b === 'Contracts Office') return copy ? 30 : HABITS.brokerSlot; // D-0508: the board is dealt unstaffed; the Broker only raises the pay (x1.5 at most), a hand worth staffing above a hand that would idle
   return 20;
 }
 

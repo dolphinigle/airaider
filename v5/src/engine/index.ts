@@ -9,7 +9,7 @@ import { applyWeekCommand, settle, weekChoices } from './week';
 import { applyBaseCommand, baseChoices, houseUnit, isHousing, newBase, recountPrestige, syncWorn } from './base';
 import { applyRosterCommand, dealAsk, newRoster, rosterChoices, starters } from './roster';
 import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './quest';
-import { applyContractsCommand, contractsChoices, newContracts } from './contracts';
+import { OFFICE, applyContractsCommand, contractsChoices, dealBoard, newContracts } from './contracts';
 import { applyAiText, pruneAi, recruitRequest } from './text';
 
 export * from './types';
@@ -117,7 +117,10 @@ export function step(input: GameState, cmd: Command): StepResult {
   const s: GameState = { ...clone({ ...input, history: [] }), history: input.history.slice() }, ev: GameEvent[] = [];
   switch (ROUTE[cmd.t]) {
     case 'week': applyWeekCommand(s, cmd as Extract<Command, { t: 'open' | 'back' | 'endWeek' | 'continue' }>, ev); break;
-    case 'base': applyBaseCommand(s, cmd as Parameters<typeof applyBaseCommand>[1], ev); break;
+    case 'base':
+      applyBaseCommand(s, cmd as Parameters<typeof applyBaseCommand>[1], ev);
+      if (cmd.t === 'build' && cmd.building === OFFICE && !ev.some(e => e.t === 'error')) dealBoard(s, ev); // D-0508: the board is there the moment the office stands
+      break;
     case 'roster': applyRosterCommand(s, cmd as Parameters<typeof applyRosterCommand>[1], ev); break;
     case 'quest': applyQuestCommand(s, cmd as Parameters<typeof applyQuestCommand>[1], ev); break;
     case 'contracts': applyContractsCommand(s, cmd as Parameters<typeof applyContractsCommand>[1], ev); break;

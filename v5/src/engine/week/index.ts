@@ -223,7 +223,7 @@ export function startNextWeek(s: GameState, ev: GameEvent[]): void {
   newWeekRoster(s);
   drawEvents(s, ev);                              // D-0406: this week's events, before the board, Inn and Market are made
   nextWeekQuest(s, ev);
-  dealBoard(s, ev);                               // D-0405: the Contracts Office's offers, from the Broker's last week of work
+  dealBoard(s, ev);                               // D-0405, D-0508: the Contracts Office board, dealt every week the office stands lit
   s.phase = 'plan';
   s.screen = { name: 'board' };
   ev.push({ t: 'week', week: s.week, text: `Week ${s.week} begins.` });

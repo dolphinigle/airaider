@@ -341,7 +341,7 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
     const keep = clone(s);
     keep.contracts.offers = [{ ...late, until: keep.week + 1 }];
     keep.week++;
-    keep.base.buildings[OFFICE]!.jobs[0]!.workers = []; // the office deals nothing this week: the standing buyer stays
+    keep.base.buildings[OFFICE]!.eff = 0; // the office is dark and deals nothing this week (D-0508: a missing Broker no longer closes it): the standing buyer stays
     dealBoard(keep, []);
     expect(keep.contracts.offers.map(x => x.id)).toEqual(['o951']);
     expect(keep.contracts.closed).not.toBe('');

@@ -1,5 +1,5 @@
 // engine/contracts: the Contracts Office board (D-0405, D-0409; design/requests.md). Three offers a week, each a Supply, a Merc
-// loan or a Relic buyer, dealt when the week begins from the Broker's last week of work (startNextWeek calls `dealBoard`).
+// loan or a Relic buyer, dealt every week while the Office stands lit, with no Broker needed (D-0508; startNextWeek calls `dealBoard`).
 //   Supply       deliver named home stock for gold above its value and below the Market's price. Delivered and paid on accept.
 //   Merc loan    a merc whose BASE skill is at least the ask is away the whole week (its home Job idles); paid the fee and the
 //                skill XP when the week resolves (`resolveContracts`, after the XP step). Cancel before End week gives the merc back.
@@ -7,8 +7,8 @@
 //   Captive buyer (D-0428) a captive from the pens with the asked BASE skill level (and the asked gender, race or trait, if any)
 //                leaves for good for a fixed price above its floor. Paid on accept. Dealt only once the pens stand. It stays on the
 //                board P.contracts.captiveWeeks weeks (D-0435), the rest of the board going each week, so a captive can be trained toward it.
-// Terms are stamped when the offer is dealt: reassigning the Broker, accepting or reloading never changes them. The Broker's
-// output (WP, last week's) scales what offers pay (P.contracts.payPerWp, capped). Thrall loans, prisoner orders and
+// Terms are stamped when the offer is dealt: reassigning the Broker, accepting or reloading never changes them. A Broker
+// RAISES THE PAY (D-0508): his or her output (WP, last week's) scales what offers pay (P.contracts.payPerWp, capped); with none the factor is 1. Thrall loans, prisoner orders and
 // competitions stay cut (D-0428). Choice ids: ca<n> accept a Supply, cl<n>m<merc> loan merc m, cr<n>r<relic> sell relic r,
 // cc<n>u<captive id number> sell a captive to a Captive buyer (D-0428), cx<n> cancel a loan, cd<n> decline (n = the offer's place on the board).
 
@@ -36,9 +36,10 @@ const clientOf = (s: GameState, id: string): string => hashPick(`${s.seed}:${id}
 
 // ------------------------------------------------------------ reads
 
-/** The Broker's pay factor from last week's output: x (1 + payPerWp * (output - 1)), between 1 and payCap (D-0405: output scales offers and pay). */
+/** The Broker's pay factor from last week's output: x (1 + payPerWp * (output - 1)), between 1 and payCap (D-0405, D-0508); 1 with no Broker. */
 export function payFactor(s: GameState): number {
   const c = P.contracts;
+  if (!s.base.buildings[OFFICE]?.jobs[0]?.workers.length) return 1;
   return Math.max(1, Math.min(c.payCap, 1 + c.payPerWp * (buildingOutput(s, OFFICE) - 1)));
 }
 /** The pay rule in words, for the screens' tips: "×(1 + 8% a work above 1), at most ×1.5". */
@@ -48,13 +49,11 @@ export function boardSize(s: GameState): number {
   const b = s.base.buildings[OFFICE], act = b ? activeNodes(s, b) : {};
   return P.contracts.offers + (act['special:Fourth offer'] ? 1 : 0) + (act['special:Fifth offer'] ? 1 : 0);
 }
-/** Why the office offers nothing this week ('' when it does), for both screens. */
+/** Why the office offers nothing this week (D-0508: only that it is unbuilt or dark; no Broker is needed) ('' when it does), for both screens. */
 export function closedReason(s: GameState): string {
   const b = s.base.buildings[OFFICE];
   if (!b) return 'The Contracts Office is not built (research it in the Library tree, then build it).';
   if (b.eff <= 0) return 'The Contracts Office is dark (its Prestige is short): enable it again.';
-  if (!b.jobs[0]?.workers.length) return 'No Broker: assign a unit with Negotiation to the Broker Job. Offers come from a Broker\'s week of work.';
-  if (buildingOutput(s, OFFICE) <= 0) return 'The Broker did no work last week (away or idle): offers come the week after a Broker works.';
   return '';
 }
 
@@ -186,8 +185,7 @@ export const standingBuyers = (s: GameState, week: number): CaptiveOffer[] =>
 const placeWeight = (k: string): number => P.contracts.kindWeights[k]! / (k === 'captive' ? P.contracts.captiveWeeks : 1);
 
 /**
- * Week start (startNextWeek, after the events): the old board goes and the new one is dealt, a Broker's last week of work
- * deciding whether there is one. D-0435: an open Captive buyer stays until its last week (first on the board, taking one of its
+ * Week start (startNextWeek, after the events): the old board goes and the new one is dealt (no Broker needed, D-0508; his or her last week of work raises the pay). D-0435: an open Captive buyer stays until its last week (first on the board, taking one of its
  * places), whether or not the office deals this week. Draws from s.rng only when it deals, so a game with no office plays as it did without this module.
  */
 export function dealBoard(s: GameState, ev: GameEvent[]): void {

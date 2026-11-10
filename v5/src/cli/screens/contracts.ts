@@ -38,11 +38,10 @@ const CONTRACTS: Render = s => {
   if (!b) return [closedReason(s)];
   const c = s.contracts, broker = b.jobs[0]?.workers.map(id => s.roster.mercs.find(m => m.id === id)).filter(Boolean) ?? [];
   const out = [
-    `${OFFICE} T${b.tier}${b.eff < 1 ? ` eff ${Math.round(b.eff * 100)}%` : ''} · Broker ${broker.length ? broker.map(m => `${m!.name} (${JOBS[OFFICE]![0]!.skill} ${effLevelText(m!, 'Negotiation')})`).join(', ') : '(none)'} · output last week ${r1(s.base.output[OFFICE] ?? 0)} WP = pay x${payFactor(s).toFixed(2)} (+${Math.round(P.contracts.payPerWp * 100)}% a WP above 1, cap x${P.contracts.payCap}) · ${boardSize(s)} offers a week`,
+    `${OFFICE} T${b.tier}${b.eff < 1 ? ` eff ${Math.round(b.eff * 100)}%` : ''} · Broker ${broker.length ? broker.map(m => `${m!.name} (${JOBS[OFFICE]![0]!.skill} ${effLevelText(m!, 'Negotiation')})`).join(', ') : '(none: a Broker adds pay)'} · pay x${payFactor(s).toFixed(2)}${broker.length ? ` (output last week ${r1(s.base.output[OFFICE] ?? 0)} WP, +${Math.round(P.contracts.payPerWp * 100)}% a WP above 1, cap x${P.contracts.payCap})` : ''} · ${boardSize(s)} offers a week`,
     `Supply, Relic and Captive buyer deals are delivered and paid when you accept; a Merc loan sends the merc away the whole week (their home Job idles) and pays the fee and skill XP at End week. Offers vanish at End week; a Captive buyer stands until its last week (${P.contracts.captiveWeeks} weeks), so a captive can train toward it at the Training Pit.`,
   ];
   if (c.closed) out.push(c.closed);
-  else if (!c.offers.length) out.push(`No board this week (dealt for week ${c.week}).`);
   c.offers.forEach((o, i) => out.push(...offerLines(s, o, i + 1)));
   if (c.taken.gold) out.push(`Taken this week: ${c.taken.supply} supply, ${c.taken.loan} loan, ${c.taken.relic} relic, ${c.taken.captive ?? 0} captive · ${c.taken.gold} gold`);
   return out;

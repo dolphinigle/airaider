@@ -62,17 +62,19 @@ describe('D-0405, D-0409: the office, the Broker Job and the research gate', () 
     expect(choices(t).some(c => c.cmd.t === 'build' && c.cmd.building === OFFICE)).toBe(true);
   });
 
-  it('an unbuilt or unstaffed office deals nothing and says why; a Broker who worked deals the board', () => {
+  it('an unbuilt or dark office deals nothing and says why; a lit one deals the board with no Broker (D-0508)', () => {
     const s = newGame({ seed: 5 });
     dealBoard(s, []);
     expect(s.contracts.offers).toEqual([]);
     expect(closedReason(s)).toMatch(/not built/);
     const o = office(5, false);
     o.s.base.buildings[OFFICE]!.jobs[0]!.workers = [];
-    expect(closedReason(o.s)).toMatch(/No Broker/);
-    o.s.base.buildings[OFFICE]!.jobs[0]!.workers = [o.broker.id];
     o.s.base.output[OFFICE] = 0;
-    expect(closedReason(o.s)).toMatch(/did no work/);
+    expect(closedReason(o.s)).toBe(''); // no Broker, no work last week: still open
+    o.s.base.buildings[OFFICE]!.eff = 0;
+    expect(closedReason(o.s)).toMatch(/dark/);
+    o.s.base.buildings[OFFICE]!.eff = 1;
+    o.s.base.buildings[OFFICE]!.jobs[0]!.workers = [o.broker.id];
     o.s.base.output[OFFICE] = 1.5;
     expect(closedReason(o.s)).toBe('');
     const rng0 = JSON.stringify(newGame({ seed: 5 }).rng);
@@ -95,7 +97,46 @@ describe('D-0405: the weekly board', () => {
     expect([...kinds].sort()).toEqual(['loan', 'relic', 'supply']);
   });
 
-  it('startNextWeek deals the new board from the Broker\'s last week; the old board is gone', () => {
+  it('the board is dealt unstaffed: no Broker, no last-week output, three offers at the base pay (D-0508)', () => {
+    const { s } = office(5, false);
+    s.base.buildings[OFFICE]!.jobs[0]!.workers = [];
+    delete s.base.output[OFFICE];
+    dealBoard(s, []);
+    expect(s.contracts.closed).toBe('');
+    expect(s.contracts.offers).toHaveLength(3);
+    expect(payFactor(s)).toBe(1);
+    // the same through the week start, and the moment the office is built
+    s.phase = 'report'; s.screen = { name: 'report' };
+    startNextWeek(s, []);
+    expect(s.contracts.offers).toHaveLength(3);
+    let t = newGame({ seed: 1 });
+    t.base.buildings.Library = makeBuilding('Library', 9);
+    t.base.prestige.held = 200; t.base.research.push(OFFICE); t.gold = 900; t.stock = { wood: 50, planks: 30, stone: 30 };
+    t = { ...t, screen: { name: 'base' } };
+    const built = step(t, { t: 'build', building: OFFICE });
+    expect(built.events.filter(e => e.t === 'error')).toEqual([]);
+    expect(built.state.contracts.offers).toHaveLength(3);
+    expect(built.state.contracts.week).toBe(built.state.week);
+  });
+
+  it('a Broker\'s output raises the pay of the offers dealt, never above the cap; unstaffed is the base', () => {
+    const base = office(7, false).s, staffed = office(7, false).s, huge = office(7, false).s;
+    base.base.buildings[OFFICE]!.jobs[0]!.workers = [];
+    staffed.base.output[OFFICE] = 4; huge.base.output[OFFICE] = 500;
+    for (const x of [base, staffed, huge]) dealBoard(x, []);
+    expect(payFactor(base)).toBe(1);
+    expect(payFactor(staffed)).toBeCloseTo(1 + P.contracts.payPerWp * 3);
+    expect(payFactor(huge)).toBe(P.contracts.payCap);
+    const gold = (x: GameState): number => x.contracts.offers.reduce((a, o) => a + (o.kind === 'supply' ? o.price / o.qty : o.kind === 'loan' ? o.fee : o.price), 0);
+    expect(gold(staffed)).toBeGreaterThan(gold(base));
+    expect(gold(huge)).toBeGreaterThanOrEqual(gold(staffed));
+    // unstaffed or maxed, no Supply reaches the Market's price
+    for (const x of [base, huge]) for (const o of x.contracts.offers) if (o.kind === 'supply') {
+      expect(o.price / o.qty).toBeLessThan(P.quest.marketMarkup * P.base.goodValueWp[GOODS[o.good]!.tier - 1]! * P.base.wpToGold);
+    }
+  });
+
+  it('startNextWeek deals the new board; the old board is gone, with or without a Broker', () => {
     const { s } = office(5, false);
     s.phase = 'report'; s.screen = { name: 'report' };
     startNextWeek(s, []);
@@ -103,8 +144,8 @@ describe('D-0405: the weekly board', () => {
     expect(s.contracts.week).toBe(s.week);
     s.base.output[OFFICE] = 0;
     startNextWeek(s, []);
-    expect(s.contracts.offers).toEqual([]);
-    expect(s.contracts.closed).toMatch(/did no work/);
+    expect(s.contracts.offers).toHaveLength(3);
+    expect(s.contracts.closed).toBe('');
   });
 
   it('the Fourth and Fifth offer upgrades add one each', () => {
@@ -372,6 +413,10 @@ describe('D-0405: the week report, history and screens', () => {
     expect(text).toMatch(/Contracts Office T1/);
     expect(text).toMatch(/Broker .*Negotiation/);
     expect(text).toMatch(/pay x1\.\d\d/);
+    s.base.buildings[OFFICE]!.jobs[0]!.workers = [];
+    const bare = renderScreen(open(s, 'contracts'), choices(open(s, 'contracts')));
+    expect(bare).toMatch(/a Broker adds pay/);
+    expect(bare).not.toMatch(/No Broker|did no work|No board/);
     for (let i = 1; i <= 3; i++) expect(text).toMatch(new RegExp(`\\n  ${i}\\. (Supply|Merc loan|Relic buyer)`));
   });
 

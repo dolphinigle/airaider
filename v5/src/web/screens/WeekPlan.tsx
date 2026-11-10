@@ -32,7 +32,7 @@ function fixWord(w: PlanWarning): string {
     case 'training': return 'Train';
     case 'board': return 'Squad';
     case 'prestige': return 'Prestige';
-    case 'building': return w.kind === 'unstaffed' || w.kind === 'broker' ? 'Staff' : 'Open';
+    case 'building': return w.kind === 'unstaffed' ? 'Staff' : 'Open';
     default: return 'Open';
   }
 }
@@ -52,7 +52,6 @@ function head(w: PlanWarning): { icon: string; title: string; tone: 'bad' | 'war
     case 'lesson': return { icon: '🎓', title: 'Paused', tone: 'warn' };
     case 'trainer': return { icon: '🎓', title: 'Free place', tone: 'warn' };
     case 'squad': return { icon: '⚔️', title: `${w.n ?? 0}/${w.of ?? 0}`, tone: 'bad' };
-    case 'broker': return { icon: '📜', title: 'No Broker', tone: 'warn' };
     case 'offers': return { icon: '📜', title: `${w.n ?? 0} expire`, tone: 'warn' };
     case 'prestige': return { icon: '◆', title: `${w.dims?.length ?? 0} dim`, tone: 'warn' };
   }
