@@ -74,6 +74,12 @@ export interface Plan { quest: string | null; squad: string[] }
 
 export type RunResult = 'win' | 'retreat' | 'wipe' | 'failed';
 
+/**
+ * One check as it resolved (the Reward screen's checks summary): the node's index, its skill, the merc who tried it, the odds,
+ * the outcome, and whether that outcome ended the quest (a failed check whose fail is "the quest fails"). Display only.
+ */
+export interface CheckResult { node: number; skill: string; unit: string; chance: number; pass: boolean; ends: boolean }
+
 /** A quest in progress (and, once ended, the Reward screen's record). */
 export interface Run {
   quest: Quest;
@@ -90,7 +96,12 @@ export interface Run {
   dialogue?: Record<string, EncounterDialogue>; // D-0358: selected nodes; optional for older saves
   text?: RunText;          // the run call's lines (D-0309); absent = the engine's lines alone
   paid?: number | null;    // gold paid home at banking, after the wipe cut, squad CHA and Temperate/Greedy (D-0298); the Reward screen
+  checks?: CheckResult[];  // each check as it resolved, in node order (the Reward screen's summary); optional for older saves
+  comments?: Record<string, RewardComment>; // the run call's Reward line per merc (designer 2026-11-09); absent: the hashed stock line (rewardComment)
 }
+
+/** A merc's short Reward-screen comment for each way a run ends (flavor only, D-0467): `win` a cleared quest, `loss` the rest. */
+export interface RewardComment { win?: string; loss?: string }
 
 /** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-0426 item 4: never a Material (a rare find). */
 export type TargetKind = 'gold' | 'recruit' | 'captive' | 'goods';

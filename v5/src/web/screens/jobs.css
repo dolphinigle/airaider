@@ -1,0 +1,70 @@
+/* The Job board (ui-language.md): foldable sections by kind, dense building tiles (thumbnail, name, one output Gauge, compact
+   JobSlots), the idle tray as a Dock. Tokens only (tokens.css); the kit parts keep their own look (kit.css). */
+
+.jboard { gap: var(--s3); }
+.jboard > * { min-width: 0; }
+
+/* a section: an icon header that folds it */
+.js-sec { display: grid; gap: var(--s2); }
+.js-head { display: inline-flex; align-items: center; gap: var(--s2); justify-self: start; min-height: 32px; padding: var(--s1) var(--s2); border: 0; border-radius: var(--r);
+  background: none; color: var(--ink); font: 600 var(--t-sm) var(--body); cursor: pointer; box-shadow: none; }
+.js-head:hover { background: var(--card); }
+.js-head:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+.js-ic { font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); }
+.js-chev { color: var(--muted); font-size: var(--t-xs); }
+
+/* the tiles */
+.jt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 248px), 1fr)); gap: var(--s2); }
+.jt { display: grid; grid-template-columns: var(--i-xl) minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: var(--s1) var(--s2); align-content: start; min-width: 0;
+  padding: var(--s2); background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); }
+.jt-pic { grid-row: 1 / span 2; width: var(--i-xl); height: var(--i-xl); border-radius: var(--r-sm); overflow: hidden; background: var(--sunk); border: 1px solid var(--edge); box-sizing: border-box; }
+.jt-pic img { display: block; width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; user-select: none; }
+.jt-noart { display: grid; place-items: center; width: 100%; height: 100%; font-size: var(--i-md); font-family: "Game Emoji", var(--body); }
+.jt-head { display: flex; align-items: center; gap: var(--s1); min-width: 0; }
+.jt-name { flex: 1; min-width: 0; font: 600 var(--t-sm)/1.2 var(--display); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jt-gauge { display: flex; align-items: center; min-width: 0; }
+.jt-out { display: inline-flex; align-items: center; gap: 2px; }
+.jt-u { font-size: var(--t-xs); font-family: "Game Emoji", var(--body); }
+.jt > .jb { grid-column: 1 / -1; }
+
+/* a need not served: a red edge that pulses a few times, then holds */
+.jt.short { border-color: var(--bad); box-shadow: 0 0 0 2px var(--bad-soft), var(--sh1); animation: jt-pulse 1.4s var(--ease) 3; }
+@keyframes jt-pulse { 50% { box-shadow: 0 0 0 5px var(--bad-soft), 0 0 0 6px var(--bad), var(--sh1); } }
+@media (prefers-reduced-motion: reduce) { .jt.short { animation: none; } }
+
+/* compact JobSlots (JobSlots.tsx `compact`): round xs faces and slots, the Job's icon before its row */
+.jb.compact { gap: var(--s1); }
+.jb.compact .jb-row { display: flex; align-items: center; gap: var(--s2); min-width: 0; }
+.jb.compact .jb-slots { gap: var(--s2); align-items: center; }
+.jb.compact .jb-job { flex: none; }
+.jb.compact .jb-w .k-pc { width: var(--pcs); }
+.jb.compact .k-slot, .jb.compact .k-pc.xs .k-pc-face, .jb.compact .k-pc.xs .k-pc-img { border-radius: var(--r-pill); }
+.jb.compact .k-slot.s-filled { border-radius: var(--r-pill); }
+.jb.compact .jb-skill { left: -5px; bottom: -6px; height: 16px; padding: 0 3px; border-width: 1px; }
+.jb.compact .jb-w .jb-x { top: -9px; right: -9px; width: 20px; height: 20px; font-size: var(--t-xs); }
+@media (hover: none) { .jb.compact .jb-w:not(.open) .jb-x { opacity: 0; pointer-events: none; } } /* touch: × only after the face is tapped */
+.jb-more { display: inline-grid; place-items: center; min-width: var(--face-xs); height: var(--face-xs); padding: 0 var(--s1); box-sizing: border-box; border: 1px solid var(--edge);
+  border-radius: var(--r-pill); background: var(--sunk); color: var(--ink); font: 700 var(--t-xs) var(--mono); cursor: pointer; box-shadow: none; }
+.jb-more:hover { border-color: var(--gold); background: var(--sunk); }
+.jb-more:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+
+/* the idle tray: the units with no Job */
+.jtray { flex-wrap: nowrap; }
+.jtray-ic { font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); }
+.jtray-faces { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); flex: 1; min-width: 0; }
+.jtray .k-slot.s-filled { border-radius: var(--r-pill); }
+.jtray .k-pc.xs .k-pc-face, .jtray .k-pc.xs .k-pc-img { border-radius: var(--r-pill); }
+.jtray-note { flex: none; font: 600 var(--t-sm) var(--body); color: var(--dark-muted); }
+.jghost .k-pc { filter: drop-shadow(var(--sh2)); }
+.jghost .k-pc.xs .k-pc-face, .jghost .k-pc.xs .k-pc-img { border-radius: var(--r-pill); }
+
+/* phone: one column of tiles, the tray a bottom sheet strip that scrolls sideways */
+@media (max-width: 700px) {
+  .jt-grid { grid-template-columns: minmax(0, 1fr); }
+  .jtray-faces { flex-wrap: nowrap; overflow-x: auto; padding: var(--s1) 0; }
+  .jtray-faces > * { flex: none; }
+  .jb.compact .jb-w .jb-x { width: 32px; height: 32px; }
+  .jtray .k-slot.s-filled { touch-action: pan-x; } /* a sideways swipe scrolls the strip; a pull up starts the drag */
+  .jb-more { min-width: 40px; height: 40px; }
+  .js-head { min-height: 40px; }
+}

@@ -39,12 +39,13 @@ export interface BuildingState {
   ticks: string[];         // production checklist: the goods it may make (D-0300); lowest stock first (makeBuilding ticks the base goods)
   targets?: Record<string, number>; // D-0324: make-until targets by good; a ticked good at or over its target is not made (absent: none)
   boosts?: Record<string, number>;  // D-0453: output boosts bought here, by good → copies (endless, gold only; absent: none); tree.ts boostFactor
+  goldLevels?: number;     // D-0491: gold-branch levels bought here (a building that is neither production nor housing; gold only; absent: none); rules.ts buildingMods
   relicWants: Want[];      // its one relic slot's wants: Job skill, the Job skill's attribute, theme Style, one random (D-0299, D-0303, D-0431); the relic: Relic.slot
   relicAsk: RelicType[];   // D-0427: the Type(s) its slot takes ("A or B"), dealt when built (D-0431); [] for housing (its slots are its rooms')
   rooms: RoomState[];      // Dormitory rooms or Captive Quarters cells; [] for every other building
   theme: BuildingTheme | null;
   eff: number;             // 0..1: its research entry's efficiency, on all its output; upgrades scale their own nodes (rules nodeEffs, D-0292, prestige.md)
-  pos: number;             // base grid order, show only (D-0317)
+  pos: number;             // base grid plot, show only (D-0317): the place command moves it; it changes no number
 }
 
 /** One Prestige-paid thing in the in-use list (prestige.md). Oldest first; Enable moves it to the end. */
@@ -99,6 +100,9 @@ export interface BaseState {
   /** D-0453: per building and good made last week, the most extra units more output could have made (0: its make-until target or
    * short inputs, not WP, stopped it; absent: unbounded), set by runHomeWork: boostView caps a boost's gain there. */
   madeMore: Record<string, Record<string, number>>;
+  /** Per building, the ticked goods produce skipped last week for short inputs (below target, WP left when tried), each with the
+   * inputs short then, set by runHomeWork: the Building card's '⚠ needs' badge reads it off the projection (absent in an older save). */
+  starved?: Record<string, Record<string, string[]>>;
 }
 
 // ------------------------------------------------------------ commands (engine/base)
@@ -107,11 +111,13 @@ export type BaseCommand =
   | { t: 'build'; building: string }                          // goods + gold, no Prestige; research first (D-0301, D-0307)
   | { t: 'buy'; building: string; node: string }               // an upgrade-tree node: Prestige + goods + gold (D-0307; D-0455: an unlimited Job's slot no Prestige)
   | { t: 'boost'; building: string; good: string }             // D-0453: one more copy of a good's output boost at a building: gold only
+  | { t: 'goldLevel'; building: string }                      // D-0491: one more level of a building's gold branch (not production, not housing): gold only
   | { t: 'research'; building: string }                       // Prestige only; unlocks Build (D-0307)
   | { t: 'disable'; entry: string } | { t: 'enable'; entry: string } // D-0307
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300
   | { t: 'tick'; building: string; good: string; on: boolean }     // production checklist (D-0300)
   | { t: 'makeUntil'; building: string; good: string; n: number | null } // D-0324: make until n in stock (null clears); any n: outside choices
+  | { t: 'place'; building: string; plot: number }               // D-0317, the designer 2026-11-09: a building to a base plot (swaps with the one there); any plot: outside choices
   | { t: 'assign'; unit: string; building: string; job: number }   // Job board (D-0320); job = index into JOBS[building]
   | { t: 'unassign'; unit: string }
   | { t: 'lesson'; student: string; trainer: string; skill: string; target: number } // D-0405: set (or replace) a student's program

@@ -33,9 +33,11 @@ describe('E-0039 playtest r2 fixes', () => {
     s.stock.water = 3;
     s.stock.wood = 10;
     const ok = costText(c, s);
-    expect(ok).toContain('(in stock)');
+    expect(ok).toContain('water 3 (seed, in stock)'); // D-0491: game words, the good first ("seed 3 water" read as weird)
+    expect(ok).toContain('wood 4'); // one material in its units, not "4 WP of wood"
     expect(ok).not.toContain('have');
     expect(costText(c)).toContain('any short at the Market price'); // without the state: the old line
+    expect(costText({ ...c, materials: ['iron', 'clay'] })).toContain('iron/clay worth 4'); // several: their work worth
   });
 
   it('a research choice names the build it opens', () => {
@@ -248,8 +250,8 @@ describe('E-0042 playtest round 6 fixes', () => {
     run(s, [{ t: 'build', building: 'Library' }, { t: 'buy', building: 'Dormitory', node: 't2' }]);
     s.gold = 5;
     s = step(s, { t: 'open', screen: 'research' }).state;
-    const line = renderScreen(s, choices(s)).split('\n').find(l => l.startsWith('Relic slots:'))!;
-    expect(line).toMatch(/open · ◆\d+ .* g \(short of gold\)/);
+    const line = renderScreen(s, choices(s), ['map']).split('\n').find(l => l.includes('Relic Shelves'))!;
+    expect(line).toMatch(/\[\$\] 🏺 Relic Shelves: every building holds a relic · ◆\d+ · 🪙 \d+ \(have 5\) .* · Need \d+ more gold$/);
     expect(choices(s).some(c => c.id === 'rsrelic')).toBe(false);
   });
 
@@ -350,8 +352,8 @@ describe('E-0042 playtest round 7 fixes', () => {
     s.report = { week: 1, quest: null, bubbles: [], made: {}, used: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
       work: [{ unit: m.id, building: 'Smithy', job: 'Smith', wp: 1, made: {} }, { unit: m.id, building: 'Training Ground', job: 'Trainer', wp: 1, made: {} }] };
     const out = renderScreen(s, []);
-    expect(out).toMatch(/Smith @ Smithy\): 1 WP → made nothing/);
-    expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → teaches its students/);
+    expect(out).toMatch(/\(Smithy\): 1 WP → made nothing/); // a single-Job building names no Job (2026-11-09)
+    expect(out).toMatch(/\(Training Ground\): 1 WP → teaches its students/);
     expect(out).not.toMatch(/its effect/);
   });
 });

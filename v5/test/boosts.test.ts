@@ -3,6 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import { P, boostCost, boostFactor, boostGoods, boostTotals, boostView, choices, foldText, newGame, nodeCost, prestigeInUse, researchOutline, step, treeOf, treeView } from '../src/engine';
 import { applyBaseCommand, runHomeWork } from '../src/engine/base';
+import { activeNodes, buildingMods } from '../src/engine/base/rules';
 import { BUILDINGS, GOODS } from '../src/engine/data';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
 import { openByName, renderScreen, textChoices } from '../src/cli/screen';
@@ -235,6 +236,44 @@ describe('D-0453: Research holds every purchase (choice ids ru and bo)', () => {
 });
 const sameGood = (a: { cmd: unknown }, b: { cmd: unknown }): boolean => JSON.stringify(a.cmd) === JSON.stringify(b.cmd);
 
+describe('D-0491: no Effectiveness node; the gold branch on every building that is neither production nor housing', () => {
+  it('no tree holds an Effectiveness node, and buy ids keep its retired place (ru<b>n2 is still the second step)', () => {
+    for (const b of Object.keys(BUILDINGS)) expect(treeOf(b).some(n => n.id === 'eff'), b).toBe(false);
+    const s = base();
+    run(s, { t: 'research', building: 'Farm' }); run(s, { t: 'build', building: 'Farm' });
+    const t2 = choices(research(s)).find(c => c.cmd.t === 'buy' && c.cmd.building === 'Farm' && c.cmd.node === 't2')!;
+    expect(t2.id).toMatch(/^ru\d+n2$/);
+  });
+  it('a level costs gold only (no Prestige entry), adds P.base.goldBranch.pct to the output, each next level dearer; id gb<n>', () => {
+    const s = base(), lib = s.base.buildings.Library!, n = s.base.prestige.entries.length;
+    const c0 = choices(research(s)).find(c => c.cmd.t === 'goldLevel' && c.cmd.building === 'Library')!;
+    expect(c0.id).toMatch(/^gb\d+$/);
+    expect(choices(research(s)).some(c => c.cmd.t === 'goldLevel' && ['Farm', 'Work Yard', 'Dormitory'].includes(c.cmd.building))).toBe(false);
+    const before = buildingMods(s, lib, activeNodes(s, lib), 0), gold = s.gold;
+    run(s, { t: 'goldLevel', building: 'Library' });
+    expect(lib.goldLevels).toBe(1);
+    expect(s.gold).toBe(gold - P.base.goldBranch.baseGold);
+    expect(s.base.prestige.entries).toHaveLength(n);
+    expect(buildingMods(s, lib, activeNodes(s, lib), 0)).toBeCloseTo(before + P.base.goldBranch.pct, 9);
+    const g2 = s.gold;
+    run(s, { t: 'goldLevel', building: 'Library' });
+    expect(g2 - s.gold).toBe(Math.round(P.base.goldBranch.baseGold * P.base.goldBranch.growth));
+  });
+  it('a Prestige building is capped at P.base.goldBranch.prestigeCap levels a named step; its next step raises the cap; others have none', () => {
+    const s = base(), cap = P.base.goldBranch.prestigeCap;
+    for (let k = 0; k < cap; k++) run(s, { t: 'goldLevel', building: 'Library' });
+    const ev: GameEvent[] = [];
+    applyBaseCommand(s, { t: 'goldLevel', building: 'Library' }, ev);
+    expect(ev.some(e => e.t === 'error')).toBe(true);
+    run(s, { t: 'buy', building: 'Library', node: 't2' });
+    run(s, { t: 'goldLevel', building: 'Library' });
+    expect(s.base.buildings.Library!.goldLevels).toBe(cap + 1);
+    run(s, { t: 'research', building: 'Mess Hall' }); run(s, { t: 'build', building: 'Mess Hall' });
+    for (let k = 0; k < cap + 2; k++) run(s, { t: 'goldLevel', building: 'Mess Hall' });
+    expect(s.base.buildings['Mess Hall']!.goldLevels).toBe(cap + 2);
+  });
+});
+
 describe('D-0455: the slot of an unlimited Job costs no Prestige', () => {
   it('costs goods and gold only, holds no entry and never dims; a capped slot keeps its Prestige', () => {
     const laborer = treeOf('Work Yard').find(n => n.kind === 'slot')!, scribe = treeOf('Library').find(n => n.kind === 'slot')!;
@@ -250,96 +289,75 @@ describe('D-0455: the slot of an unlimited Job costs no Prestige', () => {
   });
 });
 
-describe('the text UI\'s Research (D-0462: the collapsed outline and its views)', () => {
+describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the buildings by lane, a building\'s tree and its views)', () => {
   /** The fixture: the Library, the Work Yard with its water yield, last week's wood made, the Farm and Mess Hall researched and built. */
   function late(): GameState {
     const s = base();
     for (const b of ['Farm', 'Mess Hall']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
     s.base.made = { 'Work Yard': { wood: 6 } };
+    s.stock.wood = 5; s.stock.water = 50; // wood the lowest stock: this week's work goes to it (the gold line reads this week as planned)
     return research(s);
   }
   const show = (s: GameState, view?: string[]): string => renderScreen(s, textChoices(s), view);
 
-  it('`show research`: the rules line, the relic slot, the six groups with their chips, a building a line (children indented), the top gold sinks, the in-use list', () => {
+  it('`show research`: the top line, I want more, Ready now with ids and previews, the buildings by lane; the buys are inline, not in the list', () => {
     const s = late(), text = show(s);
-    expect(text).toMatch(/Every purchase is here: research costs ◆ only/);
-    expect(text).toMatch(/^Relic slots: /m);
-    const heads = [...text.matchAll(/^== (.+?) \((\d+)\/(\d+) built · (\d+) can buy · ∞ (\d+) boosts?, (\d+) affordable\) ==$/gm)].map(m => m[1]);
-    expect(heads).toEqual(['Morale', 'Captives', 'Gatherers', 'Workshops', 'Prestige buildings', 'Quest and other']);
-    expect(text).toMatch(/^ {2}Work Yard · built T1 · \d+ can buy · ∞ 2 boosts, best pays back in 6\.7 wk · card \[rsb\d+\]$/m);
-    expect(text).toMatch(/^ {4}Hunter's Lodge · \[rs\d+\] research ◆\d+; then build /m); // under its parent, two spaces in
-    expect(text).toMatch(/^ {2}Tailor · \[rs\d+\] research ◆\d+; then build /m); // its parent, the Farm, sits in Gatherers: Tailor stays a root of Workshops
-    expect(text).toMatch(/Gold sinks, best payback first: top 3 \(show research boosts lists all 3\):/);
-    expect(text).toMatch(/\[bo\d+g1\] \+20% wood at Work Yard ×0 \(×1 → ×1\.2\) · 6 → 7\.2 \/wk · next 80 g · \+12 g\/wk · pays back in 6\.7 wk · no ◆/);
-    expect(text).toMatch(/Prestige in use \(\d+, oldest first/);
-    expect(text).not.toMatch(/\[ru\d+n\d+\] buy/); // the trees open only in a group's or a building's view
+    expect(text).toMatch(/^RESEARCH · 🪙 \d+ · ◆ \d+ free of \d+ · next prize at ◆\d+/m);
+    expect(text).toMatch(/^I want more: .*Morale.*Quests \(show research want <goal>\)$/m);
+    expect(text).toMatch(/^READY NOW \(5 of \d+\)$/m);
+    expect(text).toMatch(/^ {2}\[\^\] .+ \[(rs|bd|ru|bo)[\w]+\]$/m);
+    for (const l of ['Morale', 'Captives', 'Production', 'Prestige', 'Quests']) expect(text).toMatch(new RegExp(`^ {2}\\S+ ${l}`, 'm'));
+    expect(text).toMatch(/Work Yard ▲\d+/);
+    expect(text).not.toMatch(/^ *\d+\. \[(ru|bo|rs\d|bd|dis|en)/m); // the buys print inline with their ids
+    expect(text).toMatch(/^ *\d+\. \[back\]/m);
   });
 
-  it('a locked building names its parent building and its ◆; the group counts leave the boosts apart', () => {
-    const s = research(newGame({ seed: 1 }));
-    s.phase = 'plan'; run(s, { t: 'build', building: 'Library' });
-    const text = show(s), work = researchOutline(s).find(g => g.name === 'Workshops')!;
-    expect(text).toMatch(/Shrine · locked: research Kitchen first · ◆\d+/);
-    const gath = researchOutline(s).find(g => g.name === 'Gatherers')!;
-    expect(gath.canBuy).toBe(gath.rows.reduce((a, r) => a + r.canBuy, 0));
-    expect(work.boosts).toBe(0);
+  it('`show research <building>`: the tree by named steps (never "Tier"), each node\'s state marker, effect line, cost and id, the gold row', () => {
+    const s = late(), one = show(s, ['work', 'yard']);
+    expect(one).toMatch(/WORK YARD · Work Yard · Laborers cut wood here/);
+    expect(one).toMatch(/^\[\^\] Timber Sheds: \+15% output · opens Work Boots · ◆3 · 🪙 150 · .*\[ru\d+n2\]$/m);
+    expect(one).toMatch(/^ {4}\[v\] .+ Dig a Well: also draws water$/m);
+    expect(one).toMatch(/^ {4}\[\^\] 👤 Extra place: \+1 place \(1 → 2\) · .*\[ru\d+n\d+\]$/m);
+    expect(one).toMatch(/^Gold, again and again$/m);
+    expect(one).toMatch(/^ {4}\[oo Lv0\] .+ Sharper Axes: wood: wood \+20% a level: ([1-9][\d.]*) → [1-9][\d.]* a week · 🪙 80 \[bo\d+g1\]$/m);
+    expect(one).not.toMatch(/Tier|\bT[1-4]\b|seed|no ◆/);
+    const mess = show(s, ['mess', 'hall']);
+    expect(mess).toMatch(/^ {4}\[#\] .+ Roast Meat: \+2 Food a merc while meat is in stock · ! no meat yet \(Pasture, Hunter's Lodge, Market 🪙\d+ each\) · after Long Tables$/m);
+    expect(mess).toMatch(/^\[#\] Stone Hall: \+15% Food · opens 3 dishes · after Long Tables$/m);
   });
 
-  it('`show research <group>` adds each built building\'s panel: its boosts, its tree nested by tier with the fold stub, and Unlocks', () => {
-    const s = late(), text = show(s, ['gatherers']);
-    expect(text).toContain('== Gatherers (');
-    expect(text).not.toContain('== Morale (');
-    expect(text).toMatch(/Output boosts · endless · gold only:\n\s+\[bo\d+g1\] \+20% wood ×0/);
-    expect(text).toMatch(/Opened by Build:\n/);
-    expect(text).toMatch(/Laborer slot T1 ×\d+ · \[ru\d+n\d+\] buy .* · no ◆/);
-    expect(text).toMatch(/Opened by Tier 2: \d+ more nodes?/);
-    expect(text).toMatch(/Opened by Tier 4: 1 more node$/m); // the plural is right
-    expect(text).toMatch(/Unlocks: Hunter's Lodge, Mine/);
-    expect(show(s, ['Prestige', 'buildings'])).toContain('== Prestige buildings (');
-  });
-
-  it('`show research <building>` prints one panel; `boosts [cost|building] [affordable]` the sink list; `all` everything', () => {
+  it('`look <id>` prints the side panel in its order: name, effect, the before and after, needs, costs, the buy; map, want and upkeep views; a bad word errs', () => {
     const s = late();
-    const one = show(s, ['work', 'yard']);
-    expect(one).toMatch(/== Work Yard \(Gatherers\) ==/);
-    expect(one).toMatch(/Opened by Build:/);
-    expect(one).not.toContain('== Morale (');
-    const boosts = show(s, ['boosts']);
-    expect(boosts).toMatch(/Gold sinks \(gold only: none uses Prestige; 3 open, 3 affordable; 0 g spent so far\), by best payback/);
-    expect(boosts.indexOf('+20% wood at')).toBeLessThan(boosts.indexOf('+20% water at')); // water: none made last week, last
-    expect(show(s, ['boosts', 'cost'])).toMatch(/by next cost/);
-    s.gold = 50;
-    expect(show(s, ['boosts', 'building', 'affordable'])).toMatch(/by building, affordable only:\n {2}\(none affordable now\)/);
-    s.gold = 1e6;
-    const all = show(s, ['all']);
-    for (const g of ['Morale', 'Captives', 'Gatherers', 'Workshops', 'Prestige buildings', 'Quest and other']) expect(all).toContain(`== ${g} (`);
-    expect(all).toMatch(/Gold sinks, best payback first \(all 3;/);
-    expect((all.match(/Opened by Build:/g) ?? []).length).toBe(Object.keys(s.base.buildings).length);
-    // the old full listing: a folded tier's nodes print too, under its stub (the GUI's stub opens it)
-    const folded = treeView(s, s.base.buildings['Work Yard']!).filter(t => !t.opened && t.nodes.length);
-    expect(folded.length).toBeGreaterThan(0);
-    for (const t of folded) {
-      expect(all).toContain(`${foldText(t)} (not yet bought):`);
-      for (const v of t.nodes) expect(all).toContain(`${v.node.label}`);
-    }
-    expect(show(s, ['gatherers'])).not.toContain('(not yet bought):'); // a group's view keeps the stub alone
-    const bad = show(s, ['nope']); // D-0463 item 9: the error line, then the default view
+    const look = show(s, ['look', 'Timber', 'Sheds']);
+    expect(look).toMatch(/TIMBER SHEDS · Work Yard · \[\^\]/);
+    expect(look).toMatch(/^"Dry wood stacks faster\."$/m);
+    expect(look).toMatch(/^After: \w+ [\d.]+ → [\d.]+ a week/m);
+    expect(look).toMatch(/^Costs: ◆3 \(free \d+\) · 🪙 150 \(have \d+\)/m);
+    expect(look).toMatch(/^Buy: do ru\d+n2$/m);
+    const map = show(s, ['map']);
+    expect(map).toMatch(/^🙂 MORALE · next research ◆\d+, each one \+3$/m);
+    expect(map).toMatch(/└ \[v\] .+ Mess Hall · Food/);
+    expect(map).toMatch(/Relic Shelves: every building holds a relic/);
+    const want = show(s, ['want', 'morale']);
+    expect(want).toMatch(/^NEEDS: 🍲 Food .* · 🎻 Entertainment: research ◆\d+/m);
+    expect(want).toMatch(/^Morale a merc [\d.-]+ → [\d.-]+ after this week · \d+ of \d+ below their next level's mark$/m);
+    const up = show(s, ['upkeep']);
+    expect(up).toMatch(/^PRESTIGE UPKEEP · ◆ \d+ in use of \d+ · if you fall short, the newest switch off first$/m);
+    expect(up).toMatch(/^ {2}◆\d+ .+ Dig a Well · Work Yard \[dis\d+\] switch off$/m);
+    const bad = show(s, ['nope']);
     expect(bad).toMatch(/! No Research view "nope"/);
-    expect(bad).not.toContain('Opened by Build:');
-    expect(bad).toMatch(/Gold sinks, best payback first: top/);
-    expect(bad).toMatch(/\(show research <group> opens/);
+    expect(bad).toMatch(/^READY NOW/m);
   });
 
-  it('before the Library it still lists the builds, the rest closed; the cards list no buys and point to Research', () => {
-    const closed = newGame({ seed: 1 }), shut = show(research(closed));
-    expect(shut).toMatch(/Research is closed: build the Library first/);
-    expect(shut).toContain('== Gatherers (');
+  it('before the Library: Ready now names it; the cards list no buys and point to Research', () => {
+    const shut = show(research(newGame({ seed: 1 })));
+    expect(shut).toMatch(/◆ closed \(build the Library\)/);
+    expect(shut).toMatch(/^ {2}\[\^\] .+ Build Library · Library: Opens research and Prestige .* \[bd\d+\]$/m);
     const s = late();
     const card = { ...s, screen: { name: 'building' as const, id: 'Work Yard', from: 'base' as const } };
     expect(textChoices(card).some(c => c.cmd.t === 'buy')).toBe(false);
     expect(choices(card).some(c => c.cmd.t === 'buy')).toBe(true); // the engine still offers the card's up<n>; neither UI lists it (D-0462 item 7)
-    expect(renderScreen(card, textChoices(card))).toMatch(/Upgrades on Research \(show research Work Yard\): \d+ can buy · ∞ 2 boosts/);
     const dorm = { ...s, screen: { name: 'dorm' as const, from: 'base' as const } };
     expect(textChoices(dorm).some(c => c.cmd.t === 'buy')).toBe(false);
     expect(renderScreen(dorm, textChoices(dorm))).toMatch(/next room: .* bought on Research \(show research Dormitory\)/);
@@ -352,7 +370,7 @@ describe('the text UI\'s Research (D-0462: the collapsed outline and its views)'
     const t = await openByName(dorm, 'research', async (x, c) => { sent.push(c.cmd.t); return step(x, c.cmd).state; });
     expect(sent).toEqual(['back', 'open']);
     expect(t!.screen.name).toBe('research');
-    expect(show(t!, ['Dormitory'])).toMatch(/== Dormitory \(Morale\) ==/);
+    expect(show(t!, ['Dormitory'])).toMatch(/DORMITORY · Dormitory · Mercs sleep here/);
     expect(await openByName(dorm, 'nowhere', async (x, c) => step(x, c.cmd).state)).toBeNull();
   });
 });

@@ -1,0 +1,321 @@
+// week/views.ts (ui-language.md sections 5, 6 and 9): the GUI's gauge and cost reads agree with what End week then does, and read
+// without changing the state or drawing from s.rng.
+import { describe, expect, it } from 'vitest';
+import {
+  P, assignEffect, attrEffects, attrTenths, buildingKey, canLevelUp, canWork, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, levelUpPreview, maxHp, moraleParts, power, wage, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
+} from '../src/engine';
+import { applyBaseCommand, buildCost, goodValue, makeBuilding, shortOf, treeOf } from '../src/engine/base';
+import type { GameEvent, Relic, Want } from '../src/engine/types';
+import { materialWp } from '../src/engine/base/rules';
+import { BUILDINGS, DREADS, GOOD_GLYPH, GOOD_NAMES, JOBS, LEDGER } from '../src/engine/data';
+import { allUnits } from '../src/engine/util';
+import { autoPick } from '../src/cli/policy';
+
+/** The auto-player plays whole weeks (the CLI's `auto`), back on the next week's board. */
+function auto(s: GameState, weeks: number): GameState {
+  const end = s.week + weeks;
+  for (let guard = 0; s.week < end || s.phase !== 'plan' || s.screen.name !== 'board'; guard++) {
+    if (guard > 20000) throw new Error(`stuck at week ${s.week} ${s.phase}/${s.screen.name}`);
+    const c = autoPick(s, choices(s));
+    if (!c) throw new Error(`no choice at week ${s.week} ${s.phase}/${s.screen.name}`);
+    s = step(s, c.cmd).state;
+  }
+  return s;
+}
+
+/** Seed 7 played 10 weeks, then a quest-less week planned on the base screen. */
+function planned(): GameState {
+  const s = clone(auto(newGame({ seed: 7 }), 10));
+  s.quest.plan = { quest: null, squad: [] };
+  s.screen = { name: 'base' };
+  return s;
+}
+const s0 = planned();
+
+/** What End week leaves for a building, in buildingKey's unit (a goods building: its top good's units). */
+function outputAfter(after: GameState, name: string, kind: string, top?: string): number {
+  if (kind === 'goods') return top ? after.base.made[name]?.[top] ?? 0 : 0;
+  if (kind === 'prestige') return after.base.prestige.sources[name] ?? 0;
+  if (kind === 'housing') return after.base.buildings[name]!.rooms.filter(r => r.occupant).length;
+  return after.base.output[name] ?? 0;
+}
+
+describe('week/views: the projection agrees with End week', () => {
+  const s = s0, before = JSON.stringify(s);
+  const morale = previewMorale(s), bar = prestigeBar(s), keys = Object.keys(s.base.buildings).map(n => buildingKey(s, n));
+  const after = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;
+
+  it('ends a quest-less week on the report', () => {
+    expect(after.phase).toBe('report');
+    expect(after.week).toBe(s.week);
+  });
+  it("every merc's and thrall's previewMorale is its Morale (Terror) after the week", () => {
+    const units = allUnits(after);
+    expect(units.length).toBeGreaterThan(0);
+    for (const m of units) expect(morale[m.id], m.name).toBeCloseTo(m.morale, 9);
+  });
+  it("moraleParts' need scores and own modifiers add up to the Morale (Terror) after the week", () => {
+    for (const m of allUnits(after)) {
+      const p = moraleParts(s, allUnits(s).find(u => u.id === m.id)!), needs = Object.values(p.needs).reduce((a, b) => a + b, 0);
+      expect(p.total, m.name).toBeCloseTo(m.morale, 9);
+      expect(needs + p.own, m.name).toBeCloseTo(m.morale, 1); // setMorale rounds to two decimals
+      expect(p.food, m.name).toBe(m.thrall || (m.needs.Food ?? 0) > 0 ? 0 : P.morale.foodPenalty);
+    }
+  });
+  it("needScore is each need's mean score now and after the week", () => {
+    const mean = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
+    const needs = [...new Set(allUnits(after).flatMap(m => Object.keys(m.needs)))];
+    expect(needs.length).toBeGreaterThan(0);
+    for (const need of needs) {
+      const dread = (DREADS as readonly string[]).includes(need);
+      const was = dread ? s.roster.thralls : s.roster.mercs, ids = new Set(was.map(m => m.id));
+      const now = (dread ? after.roster.thralls : after.roster.mercs).filter(m => ids.has(m.id));
+      const v = needScore(s, need);
+      expect(v.now, need).toBeCloseTo(mean(was.map(m => m.needs[need] ?? 0)), 9);
+      if (now.length === was.length) expect(v.projected, need).toBeCloseTo(mean(now.map(m => m.needs[need] ?? 0)), 9);
+    }
+  });
+  it("every buildingKey value is the building's output after the week", () => {
+    expect(keys.some(k => k.kind === 'goods')).toBe(true);
+    for (const k of keys) {
+      expect(k.value, `${k.name} (${k.kind})`).toBeCloseTo(outputAfter(after, k.name, k.kind, k.goods[0]?.good), 9);
+      if (k.kind === 'goods') {
+        expect(k.icon, `${k.name} icon`).toBe(k.goods[0]!.icon);
+        expect(k.goods.every(g => g.units <= k.value + 1e-9), `${k.name}: the key number is the top good's`).toBe(true);
+      }
+      expect(k.wp, `${k.name} work`).toBeCloseTo(after.base.output[k.name] ?? 0, 9);
+      for (const g of k.goods) expect(g.units, `${k.name} ${g.good}`).toBeCloseTo(after.base.made[k.name]?.[g.good] ?? 0, 9);
+      if (k.kind === 'need') expect(k.short == null).toBe(k.serves === true);
+      expect(k.tip[0]).toBe(k.name);
+      expect(k.tip.join(' ')).not.toMatch(/\bWP\b|D-\d{4}/);
+    }
+  });
+  it("prestigeBar.projected is the Prestige held after the week, and previewWeek's", () => {
+    expect(bar.projected).toBe(after.base.prestige.held);
+    expect(bar.projected).toBe(previewWeek(s).prestige.held);
+    expect(bar.free).toBe(bar.held - bar.inUse);
+    expect(bar.rungs.length).toBeGreaterThanOrEqual(3);
+    expect(bar.rungs.find(r => !r.paid)!.at).toBe(bar.next.at);
+  });
+  it('reads without changing the state or the rng', () => {
+    const rng = JSON.stringify(s.rng);
+    for (const m of allUnits(s)) { levelGate(s, m); }
+    levelSummary(s); pitXp(s); prestigeBar(s); previewMorale(s);
+    for (const n of Object.keys(BUILDINGS)) { buildingKey(s, n); costView(s, buildCost(n)); }
+    expect(JSON.stringify(s.rng)).toBe(rng);
+    expect(JSON.stringify(s)).toBe(before);
+  });
+  it('is made once per state object', () => {
+    expect(previewMorale(s)).toBe(morale);
+  });
+});
+
+describe('week/views: costs, the level gate, the Pit', () => {
+  it("a one-good cost's units times the good's value are the work it asks; several goods show the work", () => {
+    const s = clone(s0);
+    s.stock = { wood: 3, planks: 1, stone: 2 };
+    let one = 0, several = 0;
+    for (const n of Object.keys(BUILDINGS)) {
+      const c = buildCost(n), items = costView(s, c), mats = items.find(i => i.kind === 'goods');
+      if (c.wp > 0) {
+        expect(mats, n).toBeDefined();
+        if (c.materials.length === 1) { one++; expect(mats!.need * goodValue(c.materials[0]!)).toBeCloseTo(c.wp, 9); expect(mats!.have).toBe(s.stock[c.materials[0]!] ?? 0); }
+        else { several++; expect(mats!.need).toBe(c.wp); expect(mats!.have).toBeCloseTo(materialWp(s, c.materials), 9); expect(mats!.icons.length).toBe(c.materials.length); }
+        if (mats!.short) expect(mats!.tip.join(' ')).toMatch(/short/);
+      }
+      // red as shortOf reads it, every chip (the seed's missing units the Market sells: red only when that gold is short)
+      expect(items.some(i => i.short), n).toBe(shortOf(s, c).length > 0);
+    }
+    expect(one).toBeGreaterThan(0);
+    expect(several).toBeGreaterThan(0);
+    // a seed the stock lacks (a research yield step's cost): the Market sells the rest, so its chip is red only when that gold is short
+    const seeded = { prestige: 0, gold: 0, wp: 0, materials: [], seed: { good: 'wood', units: 5 }, tier: 1 };
+    for (const gold of [1e6, 0]) {
+      s.gold = gold;
+      const items = costView(s, seeded), chip = items.find(i => i.kind === 'seed')!;
+      expect(chip.need).toBeGreaterThan(chip.have);
+      expect(chip.short).toBe(gold === 0);
+      expect(items.some(i => i.short)).toBe(shortOf(s, seeded).length > 0);
+    }
+  });
+  it("levelGate.need is canLevelUp's gate", () => {
+    const s = clone(s0);
+    for (const m of allUnits(s)) {
+      const g = levelGate(s, m);
+      expect(g.ready).toBe(canLevelUp(m));
+      if (m.level < P.roster.maxLevel) expect(g.need).toBe(P.morale.forLevel[m.level + 1]);
+    }
+    const m = s.roster.mercs[0]!, need = P.morale.forLevel[m.level + 1]!;
+    m.xp = P.roster.xpToNext[m.level]!;
+    m.morale = need - 0.01;
+    expect(levelGate(s, m)).toMatchObject({ need, ready: false, xpFull: true, blockedBy: 'morale' });
+    expect(levelSummary(s).blocked.find(b => b.id === m.id)).toMatchObject({ need });
+    m.morale = need;
+    expect(levelGate(s, m)).toMatchObject({ ready: canLevelUp(m), blockedBy: null });
+    expect(levelGate(s, m).ready).toBe(true);
+    expect(levelSummary(s).ready).toContain(m.id);
+    m.xp = 0;
+    expect(levelGate(s, m).blockedBy).toBe(m.level > (levelGate(s, m).xp.support) ? 'morale' : 'xp');
+  });
+  it("a full squad's workers are away from their building's slots (and only then)", () => {
+    const s = clone(s0), q = s.quest.board[0]!;
+    const worker = Object.values(s.base.buildings).flatMap(b => (b.jobs[0]?.workers ?? []).map(id => ({ id, b: b.name })))[0]!;
+    const others = s.roster.mercs.map(m => m.id).filter(id => id !== worker.id).slice(0, q.size - 1);
+    s.quest.plan = { quest: q.id, squad: [worker.id, ...others.slice(0, Math.max(0, q.size - 2))] }; // one short: nobody away
+    expect(buildingKey(s, worker.b).away).not.toContain(worker.id);
+    const full = clone(s);
+    full.quest.plan.squad = [worker.id, ...others];
+    expect(full.quest.plan.squad.length).toBe(q.size);
+    expect(buildingKey(full, worker.b).away).toContain(worker.id);
+    expect(buildingKey(full, worker.b).wp).toBeLessThan(buildingKey(s, worker.b).wp + 1e-9);
+  });
+  it("pitXp is the Pit's work times the XP a work point", () => {
+    expect(pitXp(s0)).toBe(Math.round(pitOutput(s0) * P.captives.xpPerWp));
+  });
+});
+
+describe('week/views: a building making two goods', () => {
+  it("shows its top good's units under that good's icon, every good's in goods[]", () => {
+    const s = clone(s0);
+    s.base.buildings['Work Yard']!.ticks = ['wood', 'water'];
+    const k = buildingKey(s, 'Work Yard'), after = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;
+    const made = after.base.made['Work Yard'] ?? {};
+    expect(Object.values(made).filter(x => x > 0).length).toBe(2);
+    const top = Object.entries(made).sort((x, y) => y[1] - x[1])[0]!;
+    expect(k.goods[0]!.good).toBe(top[0]);
+    expect(k.icon).toBe(GOOD_GLYPH[top[0]]);
+    expect(k.value).toBeCloseTo(top[1], 9);
+    for (const g of k.goods) expect(g.units, g.good).toBeCloseTo(made[g.good] ?? 0, 9);
+  });
+});
+
+describe('week/views: a good stopped for want of an input', () => {
+  /** s0 with a Kitchen making gruel (grain and water) to 20, worked by the Work Yard's first worker. */
+  function kitchen(grain: number): GameState {
+    const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
+    const b = makeBuilding('Kitchen', 30);
+    b.ticks = ['gruel']; b.targets = { gruel: 20 }; b.jobs[0]!.workers = [id];
+    s.base.buildings.Kitchen = b;
+    s.stock.water = 50; s.stock.grain = grain; s.stock.gruel = 0;
+    return s;
+  }
+  it('names the missing input while the work is left over, and End week makes none', () => {
+    const s = kitchen(0), k = buildingKey(s, 'Kitchen');
+    expect(k.blocked).toEqual([{ good: 'gruel', icon: GOOD_GLYPH.gruel, needs: ['grain'], icons: [GOOD_GLYPH.grain] }]);
+    const after = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;
+    expect(after.base.made.Kitchen?.gruel ?? 0).toBe(0);
+  });
+  it('is empty when the inputs are in stock, and the gruel is made', () => {
+    const s = kitchen(50), k = buildingKey(s, 'Kitchen');
+    expect(k.blocked).toEqual([]);
+    expect(k.value).toBeGreaterThan(0);
+  });
+  it('is empty when the good reached its target and was then eaten, with its inputs in stock', () => {
+    // a Tailor making linen (flax) to 1; linen is a ration good, so the week's needs eat some after it is made
+    const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
+    const b = makeBuilding('Tailor', 30);
+    b.ticks = ['linen']; b.targets = { linen: 1 }; b.jobs[0]!.workers = [id];
+    s.base.buildings.Tailor = b;
+    s.stock.flax = 50; s.stock.linen = 0;
+    const g = previewWeek(s).goods.find(x => x.good === 'linen')!;
+    expect(g.made).toBeCloseTo(1, 9); // made up to its target ...
+    expect(g.after).toBeLessThan(1 - 1e-6); // ... then eaten back under it by the week's end
+    expect(buildingKey(s, 'Tailor').blocked).toEqual([]);
+  });
+  it('names a ticked good whose input is missing while another ticked good takes all the work', () => {
+    const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
+    const b = makeBuilding('Workshop', 30), rope = treeOf('Workshop').find(n => n.kind === 'yield' && n.good === 'rope')!;
+    for (let n: typeof rope | undefined = rope; n; n = treeOf('Workshop').find(x => x.id === n!.parent)) b.nodes[n.id] = 1;
+    b.ticks = ['woodenware', 'rope']; b.targets = { rope: 5 }; b.jobs[0]!.workers = [id];
+    s.base.buildings.Workshop = b;
+    s.stock.wood = 500; s.stock.flax = 0; s.stock.rope = 0; s.stock.woodenware = 1;
+    const k = buildingKey(s, 'Workshop'), made = previewWeek(s).goods.find(x => x.good === 'woodenware')!;
+    expect(made.made).toBeGreaterThan(0); // the woodenware took the week's work
+    expect(k.blocked).toEqual([{ good: 'rope', icon: GOOD_GLYPH.rope, needs: ['flax'], icons: [GOOD_GLYPH.flax] }]);
+  });
+  it('is empty for a building that is not a goods building', () => {
+    for (const n of Object.keys(s0.base.buildings)) if (buildingKey(s0, n).kind !== 'goods') expect(buildingKey(s0, n).blocked, n).toEqual([]);
+  });
+});
+
+describe('roster/slotFit: a relic against a slot\'s wants', () => {
+  it("counts the wants it holds by slotScore's match and gives slotScore as the fit", () => {
+    const r = { craftsmanship: 2, traits: [], qualities: [{ group: 'Skill', value: 'Lore', star: 2 }, { group: 'Attribute', value: 'STR', star: 1 }] } as unknown as Relic;
+    const wants = [{ group: 'Skill', value: 'Lore' }, { group: 'Skill', value: 'Athletics' }] as unknown as Want[];
+    expect(slotFit(r, wants)).toEqual({ held: [true, false], hits: 1, of: 2, score: slotScore(r, wants) });
+    expect(slotFit(r, [])).toEqual({ held: [], hits: 0, of: 0, score: slotScore(r, []) });
+  });
+});
+
+describe('data/icons: every good has its own picture', () => {
+  it('every ledger good has a glyph, and no two goods share one', () => {
+    expect(GOOD_NAMES.filter(g => !GOOD_GLYPH[g])).toEqual([]);
+    const seen = new Map<string, string>();
+    for (const g of GOOD_NAMES) {
+      expect(seen.get(GOOD_GLYPH[g]!), `${g} shares ${GOOD_GLYPH[g]}`).toBeUndefined();
+      seen.set(GOOD_GLYPH[g]!, g);
+    }
+  });
+  it('the build materials all differ (the Build cost chip)', () => {
+    const mats = Object.keys(LEDGER.buildMaterials);
+    expect(new Set(mats.map(m => GOOD_GLYPH[m])).size).toBe(mats.length);
+  });
+});
+
+describe('views/levelUpPreview and roster/attrEffects: the merc card\'s previews', () => {
+  it('levelUpPreview gives what the level-up click then leaves', () => {
+    const s = clone(s0), m = s.roster.mercs[0]!;
+    s.screen = { name: 'merc', id: m.id };
+    m.xp = P.roster.xpToNext[m.level]!;
+    m.morale = P.morale.forLevel[m.level + 1]!;
+    const before = JSON.stringify(s), u = levelUpPreview(s, m)!;
+    expect(JSON.stringify(s)).toBe(before); // a pure read
+    expect(u.wage[0]).toBe(wage(m));
+    expect(u.hp[0]).toBe(maxHp(m));
+    expect(u.power[0]).toBe(power(s, m));
+    const after = step(s, { t: 'levelUp', unit: m.id }).state, n = after.roster.mercs.find(x => x.id === m.id)!;
+    expect(n.level).toBe(m.level + 1);
+    expect(u).toEqual({ level: n.level, wage: [wage(m), wage(n)], hp: [maxHp(m), maxHp(n)], power: [power(s, m), power(after, n)] });
+    m.xp = 0;
+    expect(levelUpPreview(s, m)).toBeNull();
+  });
+  it("attrEffects reads each attribute's own rule param and the skill factor", () => {
+    const m = clone(s0.roster.mercs[0]!);
+    for (const a of ['STR', 'DEX', 'CON', 'INT', 'CHA'] as const) {
+      m.attrs[a] = 120 - (attrTenths(m, a) - m.attrs[a]); // reads 12.0
+      const e = attrEffects(m, a), per = { STR: P.fight.attrDamage, DEX: P.fight.attrCooldown, CON: P.fight.attrHp, INT: P.roster.intSkill, CHA: P.quest.chaGold }[a];
+      expect(e.own).toBeCloseTo(per * 2);
+      expect(e.skills).toBeCloseTo(P.roster.skillAttr * 2);
+    }
+  });
+});
+
+describe('week/views: an assign before it is pressed', () => {
+  it('names the Job the unit leaves and the projected Prestige before and after, as the top bar reads them after the step', () => {
+    const s = clone(s0);
+    s.base.buildings['Training Ground'] = makeBuilding('Training Ground', 99);
+    // a Library worker: the assign shows the gain before it is pressed, and moving that worker away the loss (D-0492)
+    const m0 = s.roster.mercs.find(m => !s.base.buildings.Library!.jobs[0]!.workers.includes(m.id))!;
+    for (const j of [JOBS.Library![0]!, JOBS['Training Ground']![0]!]) if (j.skill && !canWork(m0, j)) m0.skills[j.skill as keyof typeof m0.skills] = { star: 3, level: 3, xp: 0 };
+    const unit = m0.id, before = JSON.stringify(s);
+    const gain = assignEffect(s, unit, 'Library', 0);
+    expect(JSON.stringify(s)).toBe(before); // a read: the state is not changed
+    const s1 = clone(s), ev: GameEvent[] = [];
+    applyBaseCommand(s1, { t: 'assign', unit, building: 'Library', job: 0 }, ev); // the assign command as the Job board sends it
+    expect(ev.filter(e => e.t === 'error')).toEqual([]);
+    expect(gain.held).toBe(prestigeBar(s).projected);
+    expect(gain.after).toBe(prestigeBar(s1).projected); // the top bar's ghost after the press
+    expect(gain.prestige).toBe(gain.after - gain.held);
+    expect(gain.prestige).toBeGreaterThan(0);
+    const loss = assignEffect(s1, unit, 'Training Ground', 0);
+    expect(loss.leaves).toBe('Library');
+    expect(loss.held).toBe(gain.after);
+    expect(loss.prestige).toBeLessThan(0);
+    // a refused assign (a unit that cannot work the Job) moves nobody
+    const no = [...s.roster.mercs, ...s.roster.thralls].find(m => !canWork(m, JOBS['Training Ground']![0]!));
+    if (no) expect(assignEffect(s, no.id, 'Training Ground', 0)).toEqual({ leaves: null, held: gain.held, after: gain.held, prestige: 0 });
+    // a unit with no Job leaves nothing
+    const idle = s.roster.mercs.find(m => !Object.values(s.base.buildings).some(b => b.jobs.some(j => j.workers.includes(m.id))));
+    if (idle) expect(assignEffect(s, idle.id, 'Training Ground', 0).leaves).toBeNull();
+  });
+});

@@ -1,104 +1,158 @@
-// Unknowns (D-0291, D-0304, D-0320; the mock's S.unknowns): every unknown recruit, captive and material with its star (the floor)
-// and its line; Meet / Identify one or all (instant); sell a captive or material Unknown, or a met captive, at floor (recruit
-// Strangers never sell; a met captive is kept into a pen of the Captives' Yard, D-0428, the pen count shown); the Strangers just met (their sheet: splash and poses, D-0327), to hire, keep or let go; identified
-// Materials (forged at the Smithy's forge, D-0427) and relics.
+// Unknowns (D-0291, D-0304, D-0320, D-0466, D-0467; ui-language.md): a shelf of standing ticket cards (kind icon, star row, lean
+// chips, ✨ for a rare one, the '#n' corner; value and origin in the tip) with Open (its `rv`) and a 💰 sell corner (its `sell`) for
+// the kinds that sell, and one '✨ Open all (n)' (`rvall`); then the recruit coach: a card per Stranger just met (splash, name,
+// star row, skill and who-they-are icons, battle ability icons, the five attributes as icon numbers, the leans with ✓/✗) with Hire
+// 🪙wage/wk and Let go, or Keep in pen and Sell for a captive; a blocked Hire shows '🛏 No room' with housingFull in its tip. The
+// Materials, relics and thralls sell on the Market (the engine lists every `sell` there too), are kept in Stock and the Forge, and
+// on this screen sit behind one '💰 Sell…' Drawer, so every listed choice stays reachable here.
 
-import type { GameState, Merc } from '../../engine/types';
-import { freePens, freeRooms, housingFull, penCap, pensFull, rareTicket, ticketFlavor, ticketValue, wage, unitStar, abilityText, attrsText } from '../../engine/index';
-import { KIND_ICON, byId, cap, findChoice } from '../look';
-import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
-import { ScreenHead } from './common';
-import { MaterialCard, RelicChips, Rest, relicWhere } from './parts';
-import { IconKey, LeanChips, TicketLine, UnitIcons } from '../icons';
+import { useEffect, useState } from 'react';
+import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
+import { ABILITIES, ATTRS } from '../../engine/data';
+import {
+  attrTenths, attrsText, freePens, freeRooms, housingFull, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
+  unitStar, wage,
+} from '../../engine/index';
+import { KIND_ICON, SKILL_ICON, byId, findChoice } from '../look';
+import { ChoiceBtn, Splash } from '../ui';
+import { Icon, IconKey, LeanChips, StarRow, TicketStar, UnitIcons, starNum } from '../icons';
+import { Badge, Chip, Drawer, IconBtn, ScreenHead, tip } from '../kit';
+import { ATTR_DOES, ATTR_ICON, Rest } from './parts';
 import type { ScreenProps } from './props';
+import './unknowns.css';
 
-const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive (kept in a pen)', material: 'material (forge at the Smithy)' };
+const FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize' };
+const price = (c?: Choice): string => String(c?.preview?.price ?? '');
 
-function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
+/** A standing ticket card on the shelf: '#n', ✨ when rare, the kind icon, its star row, the lean chips; Open and the 💰 corner. */
+function ShelfTicket({ t, no, rv, sell, rare, send }: { t: Ticket; no: number; rv?: Choice; sell?: Choice; rare: boolean; send: ScreenProps['send'] }) {
+  const mat = t.kind === 'material';
+  const lines = [`${pullKindName(t.kind)} #${no}`, `Lv ${t.level} · worth 🪙 ${ticketValue(t)}`, `from ${FROM[t.from] ?? t.from}, week ${t.week}`, ticketFlavor(t)];
+  return (
+    <div className={`un-tk${rare ? ' rare' : ''}`} data-testid="shelf-ticket" data-kind={t.kind} data-rare={rare ? '1' : '0'}>
+      <span className="un-no">#{no}</span>
+      {rare && <span className="un-rare"><Badge kind="new" tip={['Rare find']} /></span>}
+      <span className="un-kind" role="img" aria-label={pullKindName(t.kind)} {...tip(lines)}>{KIND_ICON[t.kind] ?? '❔'}</span>
+      <TicketStar kind={t.kind} star={t.star} size="md" />
+      <LeanChips leans={t.leans ?? []} material={mat} />
+      <span className="un-tfoot">
+        <span data-testid={rv?.id ?? 'open-none'}><ChoiceBtn c={rv} send={send} kind="small go" why="Not now">Open</ChoiceBtn></span>
+        {sell && <span className="un-sell" data-testid={sell.id}><IconBtn icon="💰" size="sm" c={sell} send={send} tip={[`Sell for 💰 ${price(sell)}`, 'its floor value']} /></span>}
+      </span>
+    </div>
+  );
+}
+
+/** The five attributes as icon numbers; the line in words in the tip. */
+function Attrs({ m }: { m: Merc }) {
+  return (
+    <span className="un-attrs" role="img" aria-label="Attributes" {...tip(['Attributes', attrsText(m), ...ATTRS.map(a => `${ATTR_ICON[a] ?? ''} ${a}: ${ATTR_DOES[a] ?? ''}`)])}>
+      {ATTRS.map(a => <span key={a} className="un-attr"><span aria-hidden="true">{ATTR_ICON[a]}</span><b>{tenths(attrTenths(m, a))}</b></span>)}
+    </span>
+  );
+}
+
+/** Battle abilities as icons (a weak one half size); the name and what it does in the tip. */
+function Abilities({ m }: { m: Merc }) {
+  if (!m.battle.length && !m.weak.length) return null;
+  return (
+    <span className="un-abils">
+      <span className="un-abl" aria-hidden="true">⚔</span>
+      {m.battle.map(b => <Icon key={b.skill} shape="battle" glyph={SKILL_ICON[b.skill] ?? '⚔'} tip={[b.name, `battle ability on ${b.skill}`, ABILITIES[b.ability]?.effect ?? '']} />)}
+      {m.weak.map(w => <span key={`w${w.base}`} className="un-weak"><Icon shape="battle" glyph={SKILL_ICON[w.base] ?? '•'} tip={[w.name, `weak ability on ${w.base}: half power`, ABILITIES[w.ability]?.effect ?? '']} /></span>)}
+    </span>
+  );
+}
+
+/** The recruit coach: one Stranger just met, what it is at a glance and the big choices. */
+function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
   const hire = findChoice(cs, 'hire', c => c.unit === m.id), keep = findChoice(cs, 'keep', c => c.unit === m.id), pass = findChoice(cs, 'pass', c => c.unit === m.id);
   const sell = findChoice(cs, 'sell', c => c.id === m.id);
+  const room = housingFull(s, 'room'), pen = pensFull(s);
   return (
-    <div className="metcard">
-      <Splash m={m} name={m.name} className="metsplash" />
-      <div>
-        <b>{m.name}</b> <Stars n={unitStar(m)} /> <span className="note">{m.captive ? 'captive · no wage' : `Lv ${m.level} · wage ${wage(m)}g/wk`}</span>
-        <div><UnitIcons m={m} /></div>
-        <p className="note">{abilityText(m)} · {attrsText(m)}</p>
-        <div className="row"><span className="note small">Ticket leans:</span><LeanChips leans={m.leans ?? []} /></div>
-        <Profile m={m} />
-        <Poses m={m} />
-        {m.ticket && <p className="note small">from the ticket: <i>{ticketFlavor({ text: m.ticket })}</i></p>}
-        <div className="row">
-          {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why="No free Dormitory room: buy a room or dismiss a merc">Hire</ChoiceBtn>}
-          {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why={pensFull(s)}>Keep in a pen</ChoiceBtn>}
-          {sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}
-          <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>
+    <div className={`un-met${m.captive ? ' cap' : ''}`} data-testid="met-card">
+      <Splash m={m} name={m.name} className="un-splash" />
+      <div className="un-mbody">
+        <div className="un-mhead">
+          <span className="un-lv" role="img" aria-label={`Level ${m.level}`} {...tip([`Level ${m.level}`])}>{m.level}</span>
+          <b className="un-mname">{m.name}</b>
+          <StarRow n={unitStar(m)} size="md" tip={[`Unit star ${starNum(unitStar(m))}`, 'its best skill star']} focus />
+          {m.captive && <span {...tip(['Captive', 'no wage; kept in a pen'])} role="img" aria-label="Captive" className="un-capi">⛓</span>}
+        </div>
+        <UnitIcons m={m} />
+        <Abilities m={m} />
+        <Attrs m={m} />
+        {(m.leans ?? []).length > 0 && <LeanChips leans={m.leans ?? []} />}
+        <div className="un-acts">
+          {!m.captive && <ChoiceBtn c={hire} send={send} kind="go big" why={room}>{`Hire 🪙${wage(m)}/wk`}</ChoiceBtn>}
+          {!m.captive && !hire && <span data-testid="no-room"><Chip icon="🛏" text="No room" tone="bad" tip={['No room', room]} /></span>}
+          {m.captive && <ChoiceBtn c={keep} send={send} kind="go big" why={pen}>Keep in pen</ChoiceBtn>}
+          {m.captive && !keep && <span data-testid="no-pen"><Chip icon="⛓" text="No pen" tone="bad" tip={['No pen', pen]} /></span>}
+          {sell && <ChoiceBtn c={sell} send={send} kind="big">{`Sell 💰${price(sell)}`}</ChoiceBtn>}
+          <ChoiceBtn c={pass} send={send} kind="big">Let go</ChoiceBtn>
         </div>
       </div>
     </div>
   );
 }
 
+/** One leftover sale in the drawer: the thing drawn from itself (a face, 🏺 or 🪨, its star row) and Sell 💰n. */
+function SellRow({ s, c, send }: { s: GameState; c: Choice; send: ScreenProps['send'] }) {
+  const cmd = c.cmd as { kind: string; id: string }, ro = s.roster;
+  const m = [...ro.thralls, ...ro.pens, ...ro.met].find(x => x.id === cmd.id);
+  const r = ro.relics.find(x => x.id === cmd.id), g = ro.materials.find(x => x.id === cmd.id), t = ro.tickets.find(x => x.id === cmd.id);
+  const name = m?.name ?? r?.name ?? g?.name ?? (t ? pullKindName(t.kind) : c.label);
+  const star = m ? unitStar(m) : r?.star ?? g?.star ?? t?.star;
+  const icon = m ? (m.thrall ? '⛓' : '🔒') : r ? '🏺' : g ? '🪨' : t ? KIND_ICON[t.kind] ?? '❔' : '💰';
+  return (
+    <div className="un-srow" data-testid={c.id}>
+      <span className="un-sic" aria-hidden="true">{icon}</span>
+      <span className="un-sname" {...tip([c.label])}>{name}</span>
+      {star != null && <StarRow n={star} size="xs" tip={false} />}
+      <ChoiceBtn c={c} send={send} kind="small">{`Sell 💰${price(c)}`}</ChoiceBtn>
+    </div>
+  );
+}
+
 export function Unknowns({ s, cs, send }: ScreenProps) {
   const ro = s.roster, all = byId(cs, 'rvall');
+  const [selling, setSelling] = useState(false);
   const sellOf = (id: string) => findChoice(cs, 'sell', c => c.id === id);
+  const rare = (t: Ticket) => rareTicket(t);
+  // what the shelf and the met cards sell themselves; the rest (relics, thralls, Materials, penned captives) sits in the drawer
+  const onCards = new Set([...ro.tickets.map(t => t.id), ...ro.met.map(m => m.id)]);
+  const rest = cs.filter(c => c.cmd.t === 'sell' && !onCards.has((c.cmd as { id: string }).id));
+  useEffect(() => { if (!rest.length) setSelling(false); }, [rest.length]); // the last sale closes the drawer for good
+  const recruits = ro.met.some(m => !m.captive), captives = ro.met.some(m => m.captive);
   return (
-    <section className="screen">
-      <ScreenHead title="Unknowns" crumb={`Base › Unknowns · ${ro.tickets.length} to reveal`} cs={cs} send={send} right={<span className="row"><IconKey />{all && <ChoiceBtn c={all} send={send} kind="small go">Meet and identify all {ro.tickets.length}</ChoiceBtn>}</span>} />
-      <p className="note">Strangers to meet and things to identify (D-0304). A reveal is instant: each lean applies at its strength, and a starred lean that applies is a floor (D-0466). A Material's star is inherent and can climb. Recruits never sell; captive Strangers (kept into a pen once met), relics and materials sell at their floor.</p>
-      {ro.tickets.length ? (
-        <div className="scroll"><table className="tbl">
-          <thead><tr><th>Unknown</th><th>Kind</th><th>Lv</th><th>From</th><th>Value</th><th /></tr></thead>
-          <tbody>{ro.tickets.map((t, i) => {
-            const rv = findChoice(cs, 'reveal', c => c.ticket === t.id), sell = sellOf(t.id);
-            return (
-              <tr key={t.id}>
-                <td><TicketLine t={t} no={i + 1} kindIcon={KIND_ICON[t.kind] ?? '❔'} after={rareTicket(t) && <span className="chip rare" title="A rare find (D-0426)"> ✨ rare</span>} /></td>
-                <td>{KIND_WORD[t.kind]}</td>
-                <td className="num">{t.level}</td>
-                <td className="note">{cap(t.from)}, wk {t.week}</td>
-                <td className="num">{ticketValue(t)}g</td>
-                <td><span className="row end"><ChoiceBtn c={rv} send={send} kind="small go">{t.kind === 'recruit' || t.kind === 'captive' ? 'Meet' : 'Identify'}</ChoiceBtn>{sell && <ChoiceBtn c={sell} send={send} kind="small">Sell</ChoiceBtn>}</span></td>
-              </tr>
-            );
-          })}</tbody>
-        </table></div>
-      ) : <p className="note">No Unknowns. Quests drop them; a staffed Inn brings Strangers each week; the Market sells them.</p>}
-      {ro.met.length > 0 && (
-        <div className="box">
-          <h3>Just met</h3>
-          {ro.met.some(m => !m.captive) && freeRooms(s) <= 0 && <p className="warnline">{housingFull(s, 'room')}</p>}
-          {ro.met.some(m => m.captive) && (freePens(s) <= 0 ? <p className="warnline">{pensFull(s)}</p> : <p className="note">🔒 Pens {ro.pens.length}/{penCap(s)}: {freePens(s)} free.</p>)}
-          {ro.met.map(m => <Met key={m.id} s={s} m={m} cs={cs} send={send} />)}
-        </div>
-      )}
-      <div className="two">
-        <div className="box">
-          <h3>Materials</h3>
-          {ro.materials.length ? ro.materials.map(g => {
-            const sell = sellOf(g.id);
-            return <MaterialCard key={g.id} g={g}>{sell && <span className="row end"><ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn></span>}</MaterialCard>;
-          }) : <p className="note">None identified.</p>}
-          <p className="note small">Forge one into a relic at the Smithy's forge (Base › Forge){s.base.buildings.Smithy ? '' : ' once a Smithy stands'}.</p>
-        </div>
-        <div className="box">
-          <h3>Relics</h3>
-          {ro.relics.length ? ro.relics.map(r => {
-            const sell = sellOf(r.id);
-            return <div key={r.id} className="irow"><span><b>🏺 {r.name}</b> <Stars n={r.star} /> <span className="note">{r.type} · L{r.level}</span> <RelicChips r={r} /> <span className="note">{relicWhere(s, r)}</span></span>{sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}</div>;
-          }) : <p className="note">None yet.</p>}
-          <p className="note small">Each slot takes the Type it asks; place a loose relic from the Stock screen (Relics), a building card, a room or the merc card.</p>
-        </div>
-        {ro.thralls.length > 0 && (
-          <div className="box">
-            <h3>Kept thralls</h3>
-            {ro.thralls.map(m => {
-              const sell = sellOf(m.id);
-              return <div key={m.id} className="irow"><span className="row"><Face m={m} /> <b>{m.name}</b> <Stars n={unitStar(m)} /> <span className="note">Lv {m.level}</span></span>{sell && <ChoiceBtn c={sell} send={send} kind="small">Sell · {String(sell.preview?.price ?? '')}g</ChoiceBtn>}</div>;
-            })}
-          </div>
-        )}
+    <section className="screen un" data-testid="unknowns">
+      <ScreenHead title="Unknowns" cs={cs} send={send} right={<span className="row">
+        <IconKey />
+        {rest.length > 0 && <button type="button" className="btn small" data-testid="sell-open" onClick={() => setSelling(true)} {...tip(['Sell…', 'relics, thralls, captives and Materials; the Market sells them too'])}>💰 Sell… {rest.length}</button>}
+        {all && <span className="un-all" data-testid="rvall"><ChoiceBtn c={all} send={send} kind="go">{`✨ Open all (${ro.tickets.length})`}</ChoiceBtn></span>}
+      </span>} />
+      <div className={`un-shelf${ro.tickets.length ? '' : ' none'}`} data-testid="shelf">
+        {ro.tickets.length ? ro.tickets.map((t, i) => (
+          <ShelfTicket key={t.id} t={t} no={i + 1} rv={findChoice(cs, 'reveal', c => c.ticket === t.id)} sell={sellOf(t.id)} rare={rare(t)} send={send} />
+        )) : <span className="un-src">
+          <span role="img" aria-label="Quests" {...tip(['Quests', 'drop Unknowns'])}>⚔</span>
+          <span role="img" aria-label="Inn" {...tip(['The Inn', 'staffed, it brings Strangers each week'])}>🍺</span>
+          <span role="img" aria-label="Market" {...tip(['The Market', 'sells Unknowns'])}>🛒</span>
+        </span>}
       </div>
+      {ro.met.length > 0 && (
+        <section className="un-metlist" data-testid="met">
+          <header className="un-mh">
+            <h3 className="k-ptitle">Just met</h3>
+            {recruits && <Chip icon="🛏" n={Math.max(0, freeRooms(s))} text="free" tone={freeRooms(s) > 0 ? 'plain' : 'bad'} tip={['Free Dormitory rooms', freeRooms(s) > 0 ? 'a hire takes one' : housingFull(s, 'room')]} />}
+            {captives && <Chip icon="⛓" n={Math.max(0, freePens(s))} text="free" tone={freePens(s) > 0 ? 'plain' : 'bad'} tip={['Free pens', `${ro.pens.length}/${penCap(s)} held`, freePens(s) > 0 ? 'a keep takes one' : pensFull(s)]} />}
+          </header>
+          {ro.met.map(m => <MetCard key={m.id} s={s} m={m} cs={cs} send={send} />)}
+        </section>
+      )}
+      <Drawer open={selling && rest.length > 0} onClose={() => setSelling(false)} title="Sell" icon="💰" testid="sell-drawer">
+        <div className="un-slist">{rest.map(c => <SellRow key={c.id} s={s} c={c} send={send} />)}</div>
+      </Drawer>
       <Rest cs={cs} send={send} handled={['reveal', 'hire', 'keep', 'pass', 'sell']} />
     </section>
   );

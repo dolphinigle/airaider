@@ -15,16 +15,16 @@ import { applyAiText, pruneAi, recruitRequest } from './text';
 export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, signedTenths, tenths, voiceExamples } from './util';
-export { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockSummary } from './stock';
+export { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockSummary, usedAt } from './stock';
 export { FOOD_GOODS, calendarView, haltsGood, isHalt, marketMult, nextHalt, seasonAt, yearWeek } from './calendar';
 export type { CalendarView } from './calendar';
 // read helpers for the UIs (they never compute rules themselves)
 export {
-  abilityLevel, abilityText, artKey, attrsText, attrTenths, attrFrom10, attrText, attrBonus, rollAttr, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotScore, starCap,
+  abilityLevel, abilityText, artKey, attrEffects, attrsText, attrTenths, attrFrom10, attrText, attrBonus, rollAttr, canLevelUp, effLevel, effLevelText, equipEffect, equipText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillLevel, slotFit, slotScore, starCap,
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeThreshold, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
   hungerStatus, leavingMercs, restHp, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,
-  PIT, YARD, bestBase, buyerFit, captiveBuyers, captiveLesson, captivePrice, captiveStatus, captiveWants, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitSeatsFree, pitStudents, upgradeBlock, upgradeLine,
+  PIT, YARD, bestBase, buyerFit, buyerWeeks, captiveBuyers, captiveLesson, captivePrice, captiveStatus, captiveWants, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitSeatsFree, pitStudents, upgradeBlock, upgradeFee, upgradeLine,
   // D-0466, D-0464 (roster/tickets.ts): leans, strengths, the curve and floor, the computed ticket star, words for the chips; the unit star readout
   STRENGTHS, STRENGTH_WORD, curveText, firstType, leanChance, leanName, leanResultText, leanResultsText, leanText, leansText, plainTicketValue, skillLean, skillLeans, starCurve, ticketShown,
   // X2 (E-0127): the icon registry's lean reads (data/icons.ts holds the glyphs), tooltips, the flavor line; the pull result and careful reveal (roster/pull.ts)
@@ -35,39 +35,50 @@ export {
   starUpCost, starUpId, starUpLabel, starUpLines, starUpOpen, starUpRows, starUpTier,
   ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
 } from './roster';
-export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';
+export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';
 export type { LessonStatus } from './base';
 export type { StarUpRow } from './roster';
 export type { FindView, ForgePreview, Forger, PullCard, PullSkill, PullQuality, PullTrait, PullSummary, PullBest, RevealStep } from './roster';
 // X2: the one icon registry (glyph data; the GUI draws tiles, the CLI prints glyphs beside the words)
+export { GOOD_GLYPH, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph } from './data';
 export { ATTR_GLYPH, BASE_GLYPH, BATTLE_GLYPH, ELEMENT_GLYPH, GENDER_GLYPH, ICON_SETS, NO_LEANS_GLYPH, RACE_GLYPH, SKILL_GLYPH, STRENGTH_GLYPH, STYLE_GLYPH, TRAIT_GLYPH, TRAIT_KIND_GLYPH, TYPE_GLYPH, qualityGlyph, skillGlyph, traitGlyph } from './data';
 export type { IconShape } from './data';
 export { nextRung, rung, rungAt, rungFor, rungsPaid } from './base';
 export type { Rung, RungView } from './base';
-export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
+export { basePlots, buildingOutput, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
   SHORTAGE_RULE, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
-  askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostFactor, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost,
+  askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostFactor, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost, unplacePreview,
 } from './base';
 export type { BoostView, SlotFit } from './base';
 // D-0462: the Research outline both UIs draw (read only)
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './base';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './base';
-export { checkChance, checkPreview, gateChance, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
+export { checkChance, checkPreview, gateChance, restClear, shownSquad, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen } from './quest';
 export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, oddsText, power, quickQuest, restOfRun, worthOf } from './fight';
 export { goodsView, hungerPreview, idleUnits, mainScreen, medicineNote, needNotes, prestigeBreakdown, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
-export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan, WeekPreview } from './week';
-export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, relicMatches, relicPrice, supplyUnit } from './contracts';
+export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';
+// ui-language.md sections 5, 6 and 9 (week/views.ts): the gauges' and costs' reads (the projection with Morale, the level gate, a building's key number, the Prestige track, a cost's chips, the Pit's XP)
+export { assignEffect, buildingKey, costView, levelGate, levelSummary, levelUpPreview, moraleParts, needScore, pitXp, prestigeBar, previewMorale } from './week/views';
+export type { AssignEffect, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleParts, NeedScore, PrestigeBar, PrestigeRung } from './week/views';
+// research-screen.md (week/research.ts): the Research screen's view models (building trees, the map, Ready now, the needs bar, buy previews, upkeep)
+export {
+  GOALS, LANES, LANE_BUILDINGS, buildingTree, cardLine, defaultBuilding, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, needsBar, previewBuy, buyPreviewText, readyCount, readyList,
+  relicNode, researchMap, sourceOf, stepName, treeNodes, upkeep, upkeepState,
+} from './week/research';
+export type { Branch, BuyPreview, Goal, KeyInfo, KeyKind, Lane, MapCard, MapLane, NeedChip, NeedsBar, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';
+export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, payRule, relicMatches, relicPrice, supplyUnit } from './contracts';
 export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
-export type { EventBanner, EventDef } from './events';
-export { aiRequests, auditAi, checkReply, modLabel, plainEffect, starText } from './text';
+export type { EventBanner, EventChip, EventDef } from './events';
+export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, plainEffect, starText } from './text';
+export { rewardComment } from './quest/dialogue';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
-  build: 'base', buy: 'base', boost: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', tick: 'base', assign: 'base', unassign: 'base',
-  lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base',
+  build: 'base', buy: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', tick: 'base', assign: 'base', unassign: 'base',
+  lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base', place: 'base',
   levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forgeDraft: 'roster', forge: 'roster', pitLesson: 'roster', enthrall: 'roster', starUp: 'roster',
   selectQuest: 'quest', squad: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest', retreat: 'quest',
   target: 'quest', targetGood: 'quest', buyWare: 'quest', sell: 'quest',
@@ -75,7 +86,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
-const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil']); // free text; D-0324's make-until target takes any number
+const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'place']); // free text; D-0324's make-until target and a base plot take any number
 
 /** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {

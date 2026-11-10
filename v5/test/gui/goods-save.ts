@@ -14,8 +14,8 @@ while (s.week < 31) { const c = autoPick(s, choices(s)); if (!c) break; s = step
 while (s.screen.name !== 'base') { const skip = choices(s).find(c => c.id === 'skip') ?? choices(s).find(c => c.id === 'back'); if (!skip) break; s = step(s, skip.cmd).state; }
 writeFileSync(join(dir, 'goods-base.json'), JSON.stringify(s));
 
-// a good used this week that no ration row holds (a recipe input, a building's upkeep): played on until one is
-const usedGood = (x: typeof s) => { const rations = new Set(rationView(x).flatMap(r => r.goods)); return stockView(x, previewWeek(x)).goods.find(g => g.used > 0.05 && !rations.has(g.good)); };
+// a good used this week (more than made) that no ration row holds (a recipe input, a building's upkeep): played on until one is
+const usedGood = (x: typeof s) => { const rations = new Set(rationView(x).flatMap(r => r.goods)); return stockView(x, previewWeek(x)).goods.find(g => g.used > g.made + 0.05 && !rations.has(g.good)); }; // used more than made this week, so a cut stock runs low
 let t = JSON.parse(JSON.stringify(s)) as typeof s;
 while (t.week < 120 && !(t.phase === 'plan' && t.screen.name === 'base' && usedGood(t))) { const c = autoPick(t, choices(t)); if (!c) break; t = step(t, c.cmd).state; }
 const used = usedGood(t);

@@ -98,8 +98,10 @@ export interface WeekReport {
   work: WorkLine[];
   made: Record<string, number>;          // goods made, all buildings
   used: Record<string, number>;          // goods consumed (needs, dreads, toggles, recipes)
+  net?: Record<string, number>;          // each good's stock change over the week's resolution: the quest's goods, made, used (absent on an old save's report)
   morale: { unit: string; before: number; after: number; level: number }[]; // Morale/Terror and the level it supports
   wages: number;
+  gold?: { before: number; after: number }; // gold as the week resolves and after it (absent on an old save's report)
   prestige: { held: number; inUse: number };
   lines: string[];                       // anything else worth a line (level-ups ready, deaths, Inn recruits …)
   events?: string[];                     // D-0406: the titles of this week's events (absent on an old save's report)

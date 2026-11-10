@@ -34,7 +34,7 @@ const closePull = async () => {
   if (!(await ov.count())) return;
   const skip = ov.locator('button:has-text("Skip")');
   if (await skip.count() && await skip.isEnabled()) await skip.click();
-  await ov.locator('button:has-text("Keep")').click();
+  await ov.locator('[data-testid="pull-close"]').click(); // 'Meet them ▸' or 'Continue ▸' (the UI pass)
   await ov.waitFor({ state: 'detached' });
 };
 
@@ -42,55 +42,59 @@ await page.goto(URL);
 await page.evaluate(() => localStorage.removeItem('airaider.v5.save'));
 await page.reload();
 await shot('start');
+await click('[data-testid="options-btn"]'); // the seed is in the ⚙ Options drawer
 await page.fill('input.seed', SEED);
-await click('button:has-text("New game")');
-await page.waitForSelector('.qcard');
+await page.keyboard.press('Escape');
+await click('[data-testid="new-game"]'); // New company
+await page.waitForSelector('[data-testid="poster"]');
 await shot('board');
-await click('.qcard >> nth=0');
-await click('button:has-text("Fill the squad")');
+await click('[data-testid="poster"] >> nth=0');
+await click('[data-testid="squad-fill"]');
 await shot('board-squad');
-await click('button:has-text("Confirm")');
+await click('[data-testid="squad-send"]');
 await page.waitForSelector('.tile');
-// staff two Jobs through the Job board's "+ Assign" menus
-await click('.door:has-text("Job board")');
-await page.waitForSelector('.jcard');
+// staff two Jobs through the Job board's '+' slots (each opens the picker of the listed assign choices)
+await click('[data-door="jobs"]');
+await page.waitForSelector('[data-testid="job-tile"]');
 for (let i = 0; i < 2; i++) {
-  const sel = page.locator('.jcard select.csel').first();
-  if (!(await sel.count())) break;
-  await sel.selectOption({ index: 1 });
+  const plus = page.locator('[data-testid="job-plus"]').first();
+  if (!(await plus.count())) break;
+  await plus.click();
+  await page.locator('[data-testid="assign-pick"]').first().click();
   await page.waitForTimeout(150);
 }
-await click('button:has-text("base")');
+await click('.shead button:has-text("←")'); // ← Back (its destination in the tip)
 await page.waitForSelector('.tile');
 await shot('base');
 await click('.tile.add');
 await shot('base-build');
+await page.keyboard.press('Escape'); // the Build palette is a drawer
 await click('button:has-text("End week")');
 await page.waitForSelector('.qstage');
 await page.waitForTimeout(2600);
 await shot('run-travel', false);
 await page.waitForTimeout(2500);
 await shot('run-fight', false);
-await click('.seg button:has-text("4×")');
+await click('[data-testid="run-speed"] button:has-text("4×")');
 await page.waitForSelector('button:has-text("See the reward")', { timeout: 180000 });
 await shot('run-end', false);
 await click('button:has-text("See the reward")');
 await page.waitForSelector('.victory2');
 await shot('reward');
-const meet = page.locator('.victory2 ~ .box button:has-text("Meet"), .box button:has-text("Identify")').first();
+const meet = page.locator('[data-testid="ticket-card"] button:has-text("Open")').first();
 if (await meet.count()) { await meet.click(); await page.waitForTimeout(300); await shot('reward-pull'); await closePull(); await shot('reward-met'); }
-await click('button:has-text("Base report")');
-await page.waitForSelector('.made');
+await click('button:has-text("Continue ▸")');
+await page.waitForSelector('[data-testid="result-tiles"]');
 await shot('report');
-await click('button:has-text("Plan week")');
-await page.waitForSelector('.qcard');
+await click('button:has-text("Next week ▸")');
+await page.waitForSelector('[data-testid="poster"]');
 await shot('board-week2');
-await click('button:has-text("Skip this week")');
+await click('[data-testid="skip"]');
 await page.waitForSelector('.tile');
-await click('.door:has-text("Job board")');
-await page.waitForSelector('.jcard');
+await click('[data-door="jobs"]');
+await page.waitForSelector('[data-testid="job-tile"]');
 await shot('jobs');
-await click('button:has-text("base")');
+await click('.shead button:has-text("←")'); // ← Back (its destination in the tip)
 await page.setViewportSize({ width: 390, height: 844 });
 await page.waitForSelector('.tile');
 await shot('base-phone');

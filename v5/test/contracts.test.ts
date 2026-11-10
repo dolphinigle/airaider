@@ -4,7 +4,7 @@ import { choices, newGame, P, step } from '../src/engine';
 import { autoPick, setProfile } from '../src/cli/policy';
 import { BUILDINGS, GOODS, JOBS, RESEARCH_NODES } from '../src/engine/data';
 import { buildCost, evictUnit, lessonFor, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
-import { OFFICE, awayIds, boardSize, closedReason, dealBoard, frameValue, loanCandidates, loanedOut, payFactor, relicPrice, resolveContracts, supplyUnit } from '../src/engine/contracts';
+import { OFFICE, awayIds, boardSize, closedReason, dealBoard, frameValue, loanCandidates, loanedOut, payFactor, payRule, relicPrice, resolveContracts, supplyUnit } from '../src/engine/contracts';
 import { baseLevel, unknownValue } from '../src/engine/roster';
 import { resolveWeek, startNextWeek, weekPlan } from '../src/engine/week';
 import { renderScreen } from '../src/cli/screen';
@@ -127,6 +127,7 @@ describe('D-0405: the weekly board', () => {
     expect(payFactor(s)).toBeCloseTo(1 + P.contracts.payPerWp * 3);
     s.base.output[OFFICE] = 500;
     expect(payFactor(s)).toBe(P.contracts.payCap);
+    expect(payRule()).toBe(`×(1 + ${Math.round(P.contracts.payPerWp * 100)}% a work above 1), at most ×${P.contracts.payCap}`);
     // a better Broker deals richer offers from the same seed
     const lo = office(7, false).s, hi = office(7, false).s;
     lo.base.output[OFFICE] = 1; hi.base.output[OFFICE] = 6;
@@ -398,6 +399,11 @@ describe('D-0405: the Week plan', () => {
     expect(p.rows.find(r => r.unit === b.id)).toMatchObject({ kind: 'idle', what: 'no Job' });
     expect(p.warnings.some(w => /No Job/.test(w.text) && w.fix?.screen === 'jobs')).toBe(true);
     expect(p.warnings.some(w => /offers? still open/.test(w.text) && w.fix?.screen === 'contracts')).toBe(true);
+    // the same facts as fields, for the GUI's alert cards and lanes (no text parsing)
+    expect(p.warnings.find(w => w.kind === 'idle')!.units).toContain(b.id);
+    expect(p.warnings.find(w => w.kind === 'offers')!.n).toBe(s.contracts.offers.filter(o => o.status === 'open').length);
+    expect(p.warnings.every(w => !!w.kind)).toBe(true);
+    expect(p.rows.find(r => r.unit === a.id)).toMatchObject({ building: 'Mess Hall', job: 'Server' });
     // the screen lists a fix choice per warning with a link, and following one opens that screen
     let t = open(s, 'weekplan');
     const fix = choices(t).filter(c => /^wf\d+$/.test(c.id));
@@ -441,7 +447,7 @@ describe('E-0068: the auto-player values the office', () => {
     setProfile('requests'); // the office's own avenue: the Trader (who also uses Negotiation) stays out of this test
     const blanket = P.prestige.perBuilding;
     P.prestige.perBuilding = 12; // D-0363: a standing base holds no Prestige in the game; this fixture is an established base whose held 200 stays backed (the real one earns it from staffed Prestige buildings)
-    let s = newGame({ seed: 8 }); // B2 (D-0475's Drink rationing, D-0477's quest stars) changed the stream again: seeds 3, 4, 6 never staff it, seed 8 staffs it and takes 6 (seeds 1, 2, 5, 7 also pass). D-0427 and D-0431 changed the rng stream (D-0431: seeds 2, 3, 4 left the Broker unstaffed to week 24); D-0426 item 4's drop mix and ladder changed it again (seed 1 staffed the Broker 3 weeks in 24, so seed 2), and D-0443's prize cycle again (seeds 2, 4, 6 never staff it; seed 1 staffs it 17 weeks and takes 2), and T2's ration makers again (D-0449 to D-0452: seed 1 never staffs it; seed 6 staffs it 12 weeks and takes 9); the Broker staffing is BT work, not this test
+    let s = newGame({ seed: 1 }); // D-0491 (no Effectiveness node: the auto-player's buys shift) moved it again: seed 8 left the Broker unstaffed, seed 1 staffs it. B2 (D-0475's Drink rationing, D-0477's quest stars) changed the stream again: seeds 3, 4, 6 never staff it, seed 8 staffs it and takes 6 (seeds 1, 2, 5, 7 also pass). D-0427 and D-0431 changed the rng stream (D-0431: seeds 2, 3, 4 left the Broker unstaffed to week 24); D-0426 item 4's drop mix and ladder changed it again (seed 1 staffed the Broker 3 weeks in 24, so seed 2), and D-0443's prize cycle again (seeds 2, 4, 6 never staff it; seed 1 staffs it 17 weeks and takes 2), and T2's ration makers again (D-0449 to D-0452: seed 1 never staffs it; seed 6 staffs it 12 weeks and takes 9); the Broker staffing is BT work, not this test
     // a base that can afford it: the Library built, Prestige to spend, gold and wood in hand
     s.base.buildings.Library = makeBuilding('Library', 9);
     s.base.prestige.held = 200;

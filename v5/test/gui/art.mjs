@@ -1,20 +1,21 @@
-// GUI check, the unit art (stage 8, D-0327): from a mid-game save (the auto-player's, made with the CLI into saves/, as screens.mjs),
+// GUI check, the unit art (stage 8, D-0327): from a mid-game save (the auto-player's, made with the CLI into --save, as screens.mjs),
 // the Roster (faces), a Merc card (splash and pose gallery), a battle mid-fight (an attack pose, and a bolt when the squad shoots
 // or casts), the Reward and the week's Report (work poses). Fails if any <img> on those screens did not load (naturalWidth 0).
 // Seed 3 at week 30 fields a squad of 3 with two archers and a fire caster. Screenshots: roster, merc, battle, reward, report.png.
-//   npx vite --port 5199 --strictPort &   (then)   node test/gui/art.mjs [--url http://localhost:5199] [--seed 3] [--weeks 30] [--out DIR]
+//   npx vite --port 5199 --strictPort &   (then)   node test/gui/art.mjs [--url http://localhost:5199] [--seed 3] [--weeks 30] [--out DIR] [--save PATH]
+// The save defaults to <out>/gui-art-<seed>-<weeks>.json (never saves/) and is reused when it already exists.
 // The AI stays off (the proxy is blocked): no model calls, no key. Exits 1 on a broken image or a console error.
 import { chromium } from 'playwright';
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { homedir } from 'node:os';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const URL = arg('--url', 'http://localhost:5199/'), SEED = arg('--seed', '3'), WEEKS = arg('--weeks', '30');
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const OUT = arg('--out', join(ROOT, 'test', 'screens', 'art')), SAVE = join(ROOT, 'saves', `gui-art-${SEED}-${WEEKS}.json`);
+const OUT = resolve(arg('--out', join(ROOT, 'test', 'screens', 'art'))), SAVE = resolve(arg('--save', join(OUT, `gui-art-${SEED}-${WEEKS}.json`)));
 mkdirSync(OUT, { recursive: true });
 mkdirSync(dirname(SAVE), { recursive: true });
 if (!existsSync(SAVE)) {
@@ -55,15 +56,15 @@ await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
 await page.reload();
 await click('button:has-text("Continue")');
 await page.waitForSelector('.tile');
-await click('.door:has-text("Roster")'); await page.waitForSelector('.tbl');
+await click('[data-door="roster"]'); await page.waitForSelector('[data-testid="roster-cards"]');
 await shot('roster');
-await click('.tbl tr.click'); await page.waitForSelector('.mcard');
+await click('[data-testid="roster-card"] .k-pc.press'); await page.waitForSelector('.mcard');
 await shot('merc');
 await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
 
-await click('button:has-text("Quest board")'); await page.waitForSelector('.qcard');
-await click('.qcard:has-text("Hard"), .qcard:has-text("Medium")'); await click('button:has-text("Fill the squad")'); // a longer fight
-await click('button:has-text("Confirm")'); await page.waitForSelector('.tile');
+await click('[data-door="board"]'); await page.waitForSelector('[data-testid="poster"]');
+await click('[data-testid="poster"][data-diff="hard"], [data-testid="poster"][data-diff="medium"]'); await click('[data-testid="squad-fill"]'); // a longer fight
+await click('[data-testid="squad-send"]'); await page.waitForSelector('.tile');
 await click('button:has-text("End week")');
 await page.waitForSelector('.qstage .actor.foe', { timeout: 30000 });
 // catch a merc mid-attack with a bolt in flight (else any attack pose), and shoot at once: the pose lasts a quarter second
@@ -71,13 +72,13 @@ const caught = sel => page.waitForFunction(q => !!document.querySelector(q), sel
 const got = (await caught('.qstage .bolt')) ? 'attack+bolt' : (await caught('.actor.merc.pose-attack')) ? 'attack' : '';
 await shot('battle', false, false);
 console.log(`battle caught: ${got || 'no attack pose'}`);
-await click('.seg button:has-text("4×")');
+await click('[data-testid="run-speed"] button:has-text("4×")');
 await page.waitForSelector('button:has-text("See the reward")', { timeout: 180000 });
 await click('button:has-text("See the reward")');
 const reward = await page.waitForSelector('.victory2', { timeout: 10000 }).catch(() => null);
 if (reward) await shot('reward'); else console.log('reward: not reached');
-await click('button:has-text("Base report")');
-await page.waitForSelector('.made');
+await click('button:has-text("Continue ▸")');
+await page.waitForSelector('[data-testid="result-tiles"]');
 await shot('report');
 
 await browser.close();

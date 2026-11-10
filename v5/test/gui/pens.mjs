@@ -39,31 +39,31 @@ await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
 await page.reload();
 await click('button:has-text("Continue")');
 await page.waitForSelector('.tile');
-await click('.door:has-text("Pens")');
-await page.waitForSelector('text=Captives are free stock');
+await click('[data-door="pens"]');
+await page.waitForSelector('[data-testid="pens"]');
 await shot('pens');
 let st = await state();
 const pens0 = st.roster.pens.length;
-check(pens0 === 3 && (await page.locator('.pcard').count()) === 3, 'three captive cards on the Pens screen');
+check(pens0 === 3 && (await page.locator('[data-testid="captive"]').count()) === 3, 'three captive cards on the Pens screen');
 
-// a lesson: the first card's Pit select, its first skill
-const sel = page.locator('.pcard select.csel').first();
-await sel.selectOption({ index: 1 });
-await page.waitForSelector('text=Lesson:');
+// a lesson: the first card's lesson Slot, its first skill in the picker
+await click('[data-testid="captive"] [data-testid="lesson"] .k-slot');
+await click('[data-testid="lesson-pop"] .pn-pick');
+await page.waitForSelector('[data-testid="lesson"]:not([data-on=""])');
 st = await state();
 check(st.roster.pens.some(c => c.pitSkill), 'a Pit lesson set from the card');
 await shot('pens-lesson');
 
 // a sale: the first card's Sell (the weak 1-star captive)
 const gold0 = st.gold;
-await click('.pcard >> nth=0 >> button:has-text("Sell ·")');
+await click('[data-testid="captive"] >> nth=0 >> button:has-text("Sell")');
 await page.waitForFunction(k => JSON.parse(localStorage.getItem('airaider.v5.save')).roster.pens.length === k, pens0 - 1);
 st = await state();
 check(st.gold > gold0 && st.roster.pens.length === pens0 - 1, 'a captive sold from the Pens');
 
 // an upgrade: the last card (the 3-star one is the buyer's; upgrade the other)
 const thralls0 = st.roster.thralls.length;
-const up = page.locator('.pcard button:has-text("Upgrade to a thrall")').first();
+const up = page.locator('[data-testid="captive"] button:has-text("⛓")').first();
 check(await up.isEnabled(), 'the upgrade is listed (a free cell and the fee)');
 await up.click();
 await page.waitForFunction(k => JSON.parse(localStorage.getItem('airaider.v5.save')).roster.thralls.length === k, thralls0 + 1);
@@ -72,21 +72,21 @@ check(st.roster.thralls.length === thralls0 + 1 && st.roster.pens.length === pen
 await shot('pens-upgraded');
 
 // the captive's card and its way back to the Pens
-await click('.pcard >> nth=0 >> button:has-text("Card")');
-await page.waitForSelector('text=Skills (BASE levels)');
+await click('[data-testid="captive-face"] >> nth=0');
+await page.waitForSelector('[data-testid="captive-card"]');
 await shot('captive-card');
-await click('button:has-text("🔒 Pens")');
-await page.waitForSelector('text=Captives are free stock');
+await click('[data-testid="captive-lesson"] button'); // the lesson Slot opens the Pens
+await page.waitForSelector('[data-testid="pens"]');
 await toBase();
 
 // the Captive buyer on the Contracts screen: sell the captive that fills it
-await click('.door:has-text("Contracts Office")');
-await page.waitForSelector('text=Captive buyer');
+await click('[data-door="contracts"]');
+await page.waitForSelector('[data-testid="offer"][data-kind="captive"]');
 await shot('contracts-buyers');
-const pick = page.locator('select[aria-label^="Sell a captive for offer"]').first();
+const pick = page.locator('[data-testid="offer"][data-kind="captive"] [data-testid="buyer-fill"]').first();
 check(await pick.count() > 0, 'a Captive buyer lists the captive that fills it');
 if (await pick.count()) {
-  await pick.selectOption({ index: 1 });
+  await pick.click();
   await page.waitForFunction(() => (JSON.parse(localStorage.getItem('airaider.v5.save')).contracts.taken.captive ?? 0) === 1);
   st = await state();
   check(st.contracts.taken.captive === 1 && st.roster.pens.length === pens0 - 3, 'a captive sold to a Captive buyer');
@@ -95,28 +95,28 @@ if (await pick.count()) {
 await toBase();
 
 // Unknowns: the met captive Stranger, kept into a pen
-await click('.door:has-text("Unknowns")');
+await click('[data-door="unknowns"]');
 await page.waitForSelector('text=Just met');
 await shot('unknowns-met');
-await click('button:has-text("Keep in a pen")');
+await click('button:has-text("Keep in pen")');
 await page.waitForFunction(() => JSON.parse(localStorage.getItem('airaider.v5.save')).roster.met.length === 0);
 st = await state();
 check(st.roster.pens.length === pens0 - 2, 'the met captive kept into a pen');
 await toBase();
 
 // the Yard's card opens the Pens; the Pit's card lists the lessons
-await click(".tile:has-text(\"Captives' Yard\")");
-await page.waitForSelector('text=Open the Pens');
+await click(".tile:has-text(\"Captives' Yard\") .bc-menu button"); // the cell opens the Pens; its ⋯ the card
+await page.waitForSelector('[data-testid="yard-pens"]');
 await shot('yard-card');
-await click('button:has-text("Open the Pens")');
-await page.waitForSelector('text=Captives are free stock');
+await click('[data-testid="yard-pens"] button:has-text("Open")');
+await page.waitForSelector('[data-testid="pens"]');
 await toBase();
 await click('.tile:has-text("Training Pit")');
-await page.waitForSelector('text=Captive lessons');
+await page.waitForSelector('[data-testid="pit-lessons"]');
 await shot('pit-card');
 await toBase();
-await click('.door:has-text("Pens")');
-await page.waitForSelector('text=Captives are free stock');
+await click('[data-door="pens"]');
+await page.waitForSelector('[data-testid="pens"]');
 await page.setViewportSize({ width: 390, height: 800 });
 await shot('pens-phone');
 await browser.close();

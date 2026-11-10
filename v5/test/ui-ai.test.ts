@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { choices, effLevel, newGame, step, topBar } from '../src/engine/index';
 import type { Command, GameState } from '../src/engine/types';
 import { JOBS } from '../src/engine/data';
-import { header } from '../src/cli/screen';
+import { header, renderScreen } from '../src/cli/screen';
 import { autoPick } from '../src/cli/policy';
 
 const play = (seed: number, weeks: number): GameState => {
@@ -21,7 +21,9 @@ describe('ui-ai.md checklist 4: the top bar', () => {
     expect(b.terror).toEqual(s.roster.thralls.length ? expect.any(Number) : null);
     for (const name of ['base', 'jobs', 'roster', 'needs', 'stock'] as const) {
       const h = header({ ...s, screen: { name } });
-      for (const k of ['Week', 'Gold', 'Prestige', 'Morale', 'Terror', 'Level cap']) expect(h, `${name}: ${k}`).toContain(k);
+      for (const k of ['Week', 'Gold', 'Prestige', 'Morale', 'can level', 'Level cap']) expect(h, `${name}: ${k}`).toContain(k);
+      if (s.roster.thralls.length) expect(h).toContain('Terror'); // Terror only with thralls (ui-language.md section 6)
+      else expect(h).not.toContain('Terror');
     }
   });
 });
@@ -47,5 +49,25 @@ describe('ui-ai.md checklist 7: the Job board', () => {
       if (sk) groups.set(`${building}:${job}`, [...(groups.get(`${building}:${job}`) ?? []), effLevel(m, sk)]);
     }
     for (const lv of groups.values()) expect(lv).toEqual([...lv].sort((a, b) => b - a));
+  });
+});
+
+describe('the report\'s Result line', () => {
+  it('counts the week\'s own gold change: a buy made while planning is not charged to the week', () => {
+    let s = play(7, 8);
+    for (let i = 0; i < 4000 && !(s.phase === 'plan' && s.screen.name === 'base'); i++) s = step(s, autoPick(s, choices(s))!.cmd as Command).state;
+    const g0 = s.gold, week = s.week;
+    s = step(s, { t: 'open', screen: 'research' }).state;
+    const buy = choices(s).find(c => c.cmd.t === 'buy' && Number((c.preview as { gold?: number } | undefined)?.gold) > 0);
+    expect(buy, 'a gold buy to make while planning').toBeTruthy();
+    s = step(s, buy!.cmd).state;
+    expect(s.gold).toBeLessThan(g0);
+    s = step(s, { t: 'endWeek' }).state;
+    for (let i = 0; i < 4000 && !(s.screen.name === 'report' && s.report?.week === week); i++) s = step(s, autoPick(s, choices(s))!.cmd as Command).state;
+    const r = s.report!, text = renderScreen(s, []);
+    const m = r.lines[0]?.match(/^Gold (\d+) → (\d+)\.$/);
+    expect(m, 'the report\'s Gold line').toBeTruthy();
+    const d = Number(m![2]) - Number(m![1]);
+    expect(text).toContain(`Result: gold ${d > 0 ? '+' : d < 0 ? '−' : '±'}${Math.abs(d)} ·`);
   });
 });

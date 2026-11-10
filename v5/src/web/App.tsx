@@ -6,7 +6,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { aiRequests, choices, newGame, step } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
-import { FindBanner, ResourcePanel, TopBar, StartScreen, Toasts, type Find, type Toast } from './shell';
+import { FindBanner, ResourcePanel, TopBar, StartScreen, stepToasts, type Find } from './shell';
+import { ToastLayer } from './kit';
 import { Board } from './screens/Board';
 import { BaseGrid } from './screens/Base';
 import { Run } from './screens/Run';
@@ -32,11 +33,14 @@ import { Pens } from './screens/Pens';
 import type { ScreenProps } from './screens/props';
 import { TipLayer } from './icons';
 import { PullScreen } from './pull';
+import { Gallery } from './kit/Gallery';
 
 export const SAVE = 'airaider.v5.save';
 const PREFS = 'airaider.v5.prefs';
 export interface Prefs { seed: number; speed: 1 | 2 | 4 }
 const DEFAULT_PREFS: Prefs = { seed: 7, speed: 1 };
+/** End week waits at most this long for the planned run's AI call; then the stock lines stand (ui-ai.md: AI text is flavor) */
+const END_WAIT_MS = 20000;
 
 export const load = <T,>(k: string): T | null => { try { const s = localStorage.getItem(k); return s ? (JSON.parse(s) as T) : null; } catch { return null; } };
 const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage off: play on */ } };
@@ -54,17 +58,21 @@ const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {
   jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, weekplan: WeekPlan, forge: Forge, pens: Pens,
 };
 
-const QUIET = new Set<GameEvent['t']>(['hit', 'heal', 'token', 'down', 'fightEnd', 'screen', 'find', 'reveal']); // X2: a reveal shows on the pull screen // D-0426 item 4: a find shows in its own card (FindBanner), not a toast
+/** The page's hash: `#kit` opens the kit gallery (ui-language.md section 3) in place of the game. */
+function useHash(): string {
+  const [h, setH] = useState(() => (typeof location === 'undefined' ? '' : location.hash));
+  useEffect(() => { const on = () => setH(location.hash); window.addEventListener('hashchange', on); return () => window.removeEventListener('hashchange', on); }, []);
+  return h;
+}
 
 export function App() {
+  const hash = useHash();
   const [prefs, setPrefs] = useState<Prefs>(() => ({ ...DEFAULT_PREFS, ...(load<Prefs>(PREFS) ?? {}) }));
   const [game, setGame] = useState<GameState | null>(null);
   const gameRef = useRef<GameState | null>(null);
   const [runHold, setRunHold] = useState(false); // the run screen stays while its last events play (the engine has moved to the Reward)
-  const [toasts, setToasts] = useState<Toast[]>([]);
   const [finds, setFinds] = useState<Find[]>([]); // D-0426 item 4: the rare finds not yet closed (shown once the run has played out)
   const [pull, setPull] = useState<GameEvent[] | null>(null); // X2 (E-0127): a step's reveal events: the result screen or the careful reveal, over every screen
-  const toastId = useRef(1);
   useEffect(() => store(PREFS, prefs), [prefs]);
   useEffect(() => { gameRef.current = game; if (game) store(SAVE, game); }, [game]);
 
@@ -74,27 +82,38 @@ export function App() {
   useEffect(() => { if (game) ai.feed(game); }, [game, ai]);
   const aiBusy = ai.enabled && game ? aiRequests(game).length : 0;
 
-  const toast = useCallback((events: GameEvent[]) => {
-    const lines = events.filter(e => !QUIET.has(e.t) && e.text).slice(-6);
-    if (!lines.length) return;
-    const add = lines.map(e => ({ id: toastId.current++, text: e.text, bad: e.t === 'error' }));
-    setToasts(t => [...t, ...add].slice(-6));
-    setTimeout(() => setToasts(t => t.filter(x => !add.some(a => a.id === x.id))), 5000);
-  }, []);
+  // the toasts (ui-language.md "Toast"): icon and signed-number toasts from the events' typed fields and the state before and after
+  const toast = useCallback((events: GameEvent[], before?: GameState | null, after?: GameState | null) => stepToasts(events, before, after), []);
 
-  /** apply one command to the latest state; returns the step's result (the run screen animates from it) */
+  /** apply one command to the latest state; returns the step's result (the run screen animates from it). An AI reply already
+   *  back for a request the step made (the planned run's call, asked at Confirm) lands in the same step. */
   const act = useCallback((cmd: Command): StepResult | null => {
     const g = gameRef.current;
     if (!g) return null;
-    const r = step(g, cmd);
+    let r = step(g, cmd);
+    for (const c of ai.take(r.state)) { const x = step(r.state, c); r = { state: x.state, events: [...r.events, ...x.events] }; }
     gameRef.current = r.state;
     setGame(r.state);
     const found = r.events.filter((e): e is Find => e.t === 'find');
     if (found.length) setFinds(f => [...f, ...found]);
     if (r.events.some(e => e.t === 'reveal')) setPull(r.events); // the engine has revealed it all; the screen only presents it
     return r;
-  }, []);
-  const send = useCallback((c: Choice) => { const r = act(c.cmd); if (r) toast(r.events); }, [act, toast]);
+  }, [ai]);
+  const sendNow = useCallback((c: Choice) => { const before = gameRef.current; const r = act(c.cmd); if (r) toast(r.events, before, r.state); }, [act, toast]);
+  // End week waits for the planned run's AI call (the designer, 2026-11-09), at most END_WAIT_MS; with the AI off nothing waits
+  const [aiWait, setAiWait] = useState(false);
+  const waiting = useRef(false);
+  const send = useCallback((c: Choice) => {
+    const g = gameRef.current;
+    if (c.cmd.t !== 'endWeek' || !g || !ai.pending(g)) { sendNow(c); return; }
+    if (waiting.current) return;
+    waiting.current = true; setAiWait(true);
+    void ai.wait(g, END_WAIT_MS).then(() => {
+      waiting.current = false; setAiWait(false);
+      const now = gameRef.current, again = now && choices(now).find(x => x.cmd.t === 'endWeek'); // still listed: the player may have moved on
+      if (again && now.screen.name === g.screen.name) sendNow(again);
+    });
+  }, [ai, sendNow]);
 
   const closePull = useCallback(() => setPull(null), []);
   const begin = (seed: number): void => { setRunHold(false); setFinds([]); setGame(newGame({ seed })); setPrefs(p => ({ ...p, seed })); };
@@ -107,11 +126,12 @@ export function App() {
   // node, so the live state's gold, Morale and level cap would show the outcome before the fight on screen has played
   const runBar = useRef<GameState | null>(null);
 
-  if (!game) return <StartScreen prefs={prefs} setPrefs={setPrefs} onBegin={begin} onResume={resume} ai={ai} />;
+  if (hash === '#kit') return <div className="app"><Gallery /><TipLayer /></div>;
+  if (!game) return <><StartScreen prefs={prefs} setPrefs={setPrefs} onBegin={begin} onResume={resume} ai={ai} /><TipLayer /></>;
 
   const cs = choices(game);
   const prestige = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'prestige');
-  const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off' };
+  const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off', aiWait };
   const showRun = game.phase === 'run' || runHold;
   const View = SCREENS[game.screen.name];
   if (!showRun) runBar.current = null;
@@ -119,9 +139,9 @@ export function App() {
   return (
     <div className="app">
       <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined} />
-      <main className="stagewrap withres">
-        {/* D-0451, D-0452 (E-0123): the resource panel; during a run it reads the week as it stood at departure, like the top bar */}
-        <ResourcePanel s={showRun ? runBar.current ?? game : game} {...(showRun ? {} : { cs, act, send })} />
+      <main className={`stagewrap${showRun ? '' : ' withres'}`}>
+        {/* D-0451, D-0452 (E-0123): the resource rail; hidden while the run plays, so the battle takes the full width */}
+        {!showRun && <ResourcePanel s={game} cs={cs} act={act} send={send} />}
         <div className="stagecol">
           {!showRun && <FindBanner s={game} finds={finds} onClose={i => setFinds(f => f.filter((_, k) => k !== i))} />}
           {showRun
@@ -129,7 +149,7 @@ export function App() {
             : View ? <View key={`${game.screen.name}:${game.screen.id ?? ""}`} {...props} /> : <Stub {...props} />}
         </div>
       </main>
-      <Toasts list={toasts} />
+      <ToastLayer />
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
       <TipLayer />
     </div>

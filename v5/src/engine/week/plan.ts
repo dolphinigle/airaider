@@ -11,15 +11,27 @@ import {
 import { OFFICE, loansOf } from '../contracts/read';
 import { hungerPreview, idleUnits, medicineNote, previewWeek } from './index';
 import { NEED_BUILDING } from '../data';
+import { P } from '../params';
 import { maxHp } from '../roster';
 import { calendarView } from '../calendar';
 import { allUnits, findUnit } from '../util';
 
 export type PlanKind = 'quest' | 'loan' | 'teach' | 'study' | 'work' | 'rest' | 'idle';
-export interface PlanRow { unit: string; name: string; thrall: boolean; kind: PlanKind; what: string; note?: string }
+/** `building`/`job`: where a unit works or rests (its home Job), for the GUI's building badge (the same as `what` says). */
+export interface PlanRow { unit: string; name: string; thrall: boolean; kind: PlanKind; what: string; note?: string; building?: string; job?: string }
 /** Where a warning is fixed: the screen to open (and its id, a building's name). The UIs match it to the listed `open` choice. */
 export interface PlanFix { screen: ScreenName; id?: string; label: string }
-export interface PlanWarning { text: string; fix?: PlanFix }
+/** What a warning is about, for the GUI's alert cards (the same facts as `text`, as data: D-0467). */
+export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'medicine' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'broker' | 'offers' | 'prestige';
+/**
+ * A warning: its sentence (`text`, both UIs' words) and the same facts as fields: `units` the unit ids involved, `need` and
+ * `building`, `goods` short goods with have and need, `n` of `of` (a hunger streak of the leave ladder, a squad of its size, open
+ * offers, the weeks until a winter halt: 0 while it halts), `dims` the Prestige sources that dim.
+ */
+export interface PlanWarning {
+  text: string; fix?: PlanFix; kind: PlanWarnKind; units?: string[]; need?: string; building?: string;
+  goods?: { good: string; have: number; need: number }[]; n?: number; of?: number; dims?: { label: string; eff: number }[];
+}
 export interface WeekPlan { rows: PlanRow[]; warnings: PlanWarning[]; counts: Record<PlanKind, number>; calendar: string; forecast: string | null } // D-0426: the season line and the winter forecast
 
 export function weekPlan(s: GameState): WeekPlan {
@@ -39,9 +51,10 @@ export function weekPlan(s: GameState): WeekPlan {
     if (home && b && def) {
       const usable = b.jobs[home.job]!.workers.indexOf(m.id) < activeSlots(activeNodes(s, b), home.job, b.name);
       const paused = lessonsOf(s).filter(l => l.student === m.id || l.trainer === m.id).map(l => lessonStatus(s, l, undefined, false)).find(st => !st.teaching && !st.reason.startsWith('target reached'));
-      if (def.kind === 'patient') return { ...base, kind: 'rest' as const, what: `resting in the ${home.building}` };
-      if (!usable) return { ...base, kind: 'idle' as const, what: `no usable slot at ${home.building}/${def.name} (the slot is dark or not bought)` };
-      return { ...base, kind: 'work' as const, what: `working at ${home.building}/${def.name}`, ...(paused ? { note: `lesson paused: ${paused.reason}` } : {}) };
+      const at = { building: home.building, job: def.name };
+      if (def.kind === 'patient') return { ...base, ...at, kind: 'rest' as const, what: `resting in the ${home.building}` };
+      if (!usable) return { ...base, ...at, kind: 'idle' as const, what: `no usable slot at ${home.building}/${def.name} (the slot is dark or not bought)` };
+      return { ...base, ...at, kind: 'work' as const, what: `working at ${home.building}/${def.name}`, ...(paused ? { note: `lesson paused: ${paused.reason}` } : {}) };
     }
     const paused = lessonsOf(s).filter(l => l.student === m.id || l.trainer === m.id).map(l => lessonStatus(s, l, undefined, false)).find(st => !st.teaching && !st.reason.startsWith('target reached'));
     return { ...base, kind: 'idle' as const, what: trainerIds.has(m.id) ? 'trainer with no student' : 'no Job', ...(paused ? { note: `lesson paused: ${paused.reason}` } : {}) };
@@ -52,38 +65,38 @@ export function weekPlan(s: GameState): WeekPlan {
   // (its worker, its items) once built, else at the Stock (buy or make the ration good)
   const hunger = hungerPreview(s);
   const fixAt = (need: string): PlanFix => { const b = NEED_BUILDING[need as keyof typeof NEED_BUILDING]; return s.base.buildings[b] ? { screen: 'building', id: b, label: `Open ${b}` } : { screen: 'stock', label: 'Stock' }; };
-  for (const h of hunger.filter(x => x.leaving)) warnings.push({ text: `${h.name} WILL LEAVE if ${h.need} is short this week (${h.streak} short weeks in a row; ${h.shortNow ? 'this week looks short' : `this week looks ${h.need === 'Food' ? 'fed' : 'watered'}`})`, fix: fixAt(h.need) });
+  for (const h of hunger.filter(x => x.leaving)) warnings.push({ text: `${h.name} WILL LEAVE if ${h.need} is short this week (${h.streak} short weeks in a row; ${h.shortNow ? 'this week looks short' : `this week looks ${h.need === 'Food' ? 'fed' : 'watered'}`})`, fix: fixAt(h.need), kind: 'leaving', units: [h.unit], need: h.need, n: h.streak, of: P.food.leaveAt });
   for (const need of ['Food', 'Drink'] as const) {
     const xs = hunger.filter(h => h.need === need && !h.leaving);
-    if (xs.length) warnings.push({ text: `${need === 'Food' ? 'Hungry' : 'Thirsty'} (${need} short last week): ${xs.map(h => `${h.name}${h.shortNow ? ', short again this week' : ''}`).join('; ')}`, fix: fixAt(need) });
+    if (xs.length) warnings.push({ text: `${need === 'Food' ? 'Hungry' : 'Thirsty'} (${need} short last week): ${xs.map(h => `${h.name}${h.shortNow ? ', short again this week' : ''}`).join('; ')}`, fix: fixAt(need), kind: need === 'Food' ? 'hungry' : 'thirsty', units: xs.map(h => h.unit), need });
   }
   const medicine = medicineNote(s); // D-0451: every Medicine good out of stock: no HP heals this week
-  if (medicine) warnings.push({ text: medicine, fix: fixAt('Medicine') });
+  if (medicine) warnings.push({ text: medicine, fix: fixAt('Medicine'), kind: 'medicine', need: 'Medicine', units: s.roster.mercs.filter(m => m.wound).map(m => m.id) });
   const cal = calendarView(s);
-  if (cal.forecast) warnings.push({ text: cal.forecast, fix: { screen: 'stock', label: 'Stock' } });
-  const idle = idleUnits(s).map(id => findUnit(s, id)?.name ?? id);
-  if (idle.length) warnings.push({ text: `No Job (makes nothing this week): ${idle.join(', ')}`, fix: { screen: 'jobs', label: 'Job board' } });
-  for (const u of unstaffedNeeds(s)) warnings.push({ text: `${u.need} NOT SERVED: nobody home at the ${u.building}; every merc's Morale falls`, fix: { screen: 'building', id: u.building, label: `Open ${u.building}` } });
+  if (cal.forecast) warnings.push({ text: cal.forecast, fix: { screen: 'stock', label: 'Stock' }, kind: 'forecast', n: cal.next?.inWeeks ?? 0 });
+  const idleIds = idleUnits(s), idle = idleIds.map(id => findUnit(s, id)?.name ?? id);
+  if (idle.length) warnings.push({ text: `No Job (makes nothing this week): ${idle.join(', ')}`, fix: { screen: 'jobs', label: 'Job board' }, kind: 'idle', units: idleIds });
+  for (const u of unstaffedNeeds(s)) warnings.push({ text: `${u.need} NOT SERVED: nobody home at the ${u.building}; every merc's Morale falls`, fix: { screen: 'building', id: u.building, label: `Open ${u.building}` }, kind: 'unstaffed', need: u.need, building: u.building });
   const short = needsShort(s);
-  if (short.length) warnings.push({ text: `Short for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}`).join(', ')} (unless this week's work makes it)`, fix: { screen: 'stock', label: 'Stock' } });
+  if (short.length) warnings.push({ text: `Short for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}`).join(', ')} (unless this week's work makes it)`, fix: { screen: 'stock', label: 'Stock' }, kind: 'short', goods: short.map(x => ({ good: x.good, have: x.have, need: x.need })) });
   for (const l of lessonsOf(s)) {
     const st = lessonStatus(s, l, undefined, false);
-    if (!st.teaching && !st.reason.startsWith('target reached')) warnings.push({ text: `${findUnit(s, l.student)?.name ?? '?'}'s ${l.skill} lesson is paused: ${st.reason}`, fix: { screen: 'training', label: 'Training Ground' } });
+    if (!st.teaching && !st.reason.startsWith('target reached')) warnings.push({ text: `${findUnit(s, l.student)?.name ?? '?'}'s ${l.skill} lesson is paused: ${st.reason}`, fix: { screen: 'training', label: 'Training Ground' }, kind: 'lesson', units: [l.student, l.trainer] });
   }
   if (s.base.buildings['Training Ground']) {
     const open = trainersOf(s).filter(t => placesLeft(s, t.id) > 0 && studentsOf(s).some(m => !lessonsOf(s).some(l => l.student === m.id) && teachable(m, t).length));
-    if (open.length) warnings.push({ text: `${open.map(t => t.name).join(', ')} ${open.length > 1 ? 'have' : 'has'} a free student place and someone who could learn`, fix: { screen: 'training', label: 'Training Ground' } });
+    if (open.length) warnings.push({ text: `${open.map(t => t.name).join(', ')} ${open.length > 1 ? 'have' : 'has'} a free student place and someone who could learn`, fix: { screen: 'training', label: 'Training Ground' }, kind: 'trainer', units: open.map(t => t.id) });
   }
-  if (quest && !full) warnings.push({ text: `The squad for ${quest.title} is ${plan.squad.length}/${quest.size}: no quest this week unless it is filled`, fix: { screen: 'board', label: 'Quest board' } });
+  if (quest && !full) warnings.push({ text: `The squad for ${quest.title} is ${plan.squad.length}/${quest.size}: no quest this week unless it is filled`, fix: { screen: 'board', label: 'Quest board' }, kind: 'squad', units: [...plan.squad], n: plan.squad.length, of: quest.size });
   const office = s.base.buildings[OFFICE];
   if (office) {
-    if (!office.jobs[0]?.workers.length) warnings.push({ text: 'The Contracts Office has no Broker: no offers will come next week', fix: { screen: 'building', id: OFFICE, label: `Open ${OFFICE}` } });
+    if (!office.jobs[0]?.workers.length) warnings.push({ text: 'The Contracts Office has no Broker: no offers will come next week', fix: { screen: 'building', id: OFFICE, label: `Open ${OFFICE}` }, kind: 'broker', building: OFFICE });
     const open = (s.contracts?.offers ?? []).filter(o => o.status === 'open').length;
-    if (open) warnings.push({ text: `${open} offer${open > 1 ? 's' : ''} still open on the Contracts board (they vanish at End week)`, fix: { screen: 'contracts', label: 'Contracts Office' } });
+    if (open) warnings.push({ text: `${open} offer${open > 1 ? 's' : ''} still open on the Contracts board (they vanish at End week)`, fix: { screen: 'contracts', label: 'Contracts Office' }, kind: 'offers', n: open });
   }
   if (s.base.prestige.entries.length || prestigeInUse(s) > 0) {
     const dims = previewWeek(s).prestige.dims;
-    if (dims.length) warnings.push({ text: `Prestige next week dims ${dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}`, fix: { screen: 'prestige', label: 'Prestige sources' } });
+    if (dims.length) warnings.push({ text: `Prestige next week dims ${dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}`, fix: { screen: 'prestige', label: 'Prestige sources' }, kind: 'prestige', dims });
   }
   const counts = { quest: 0, loan: 0, teach: 0, study: 0, work: 0, rest: 0, idle: 0 } as Record<PlanKind, number>;
   for (const r of rows) counts[r.kind]++;

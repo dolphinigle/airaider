@@ -65,6 +65,8 @@ function dialoguePrompt(r: RunReq): AiPrompt {
       : obj({ before: bubble(true, 1), pass: bubble(true, solo ? 1 : 2), fail: bubble(true, solo ? 1 : 2) });
     return `${key}: ${node.kind === 'fight' ? node.boss ? `final fight with ${r.boss}` : `fight with ${r.foes.join(', ')}` : `${node.skill} obstacle; failure ${node.endsQuest ? 'ends the quest' : 'costs reward and the quest continues'}`}.`;
   });
+  const line = (): Schema => obj({ win: str, loss: str });
+  props.reward = obj(Object.fromEntries(party.map(m => [m.id, line()])));
   return { name: 'quest_run', system: [
     'Write mercenary speech bubbles for a fantasy quest. Plain spoken words, one short sentence or interjection per bubble, at most twelve words.',
     'before: one bubble about the immediate obstacle. win: one or two replies after victory. pass/fail: separate replies after the check result; the engine shows only the actual branch. A solo merc has one bubble per moment.',
@@ -72,6 +74,8 @@ function dialoguePrompt(r: RunReq): AiPrompt {
     'Two examples from another quest, for the writing level:',
     "Combat, bandit captain: before Lior: I'll get his attention. / win Isolde: You actually thought that through? / Lior: You sound surprised.",
     "Crafting, jammed winch: before actor: Give me a moment with this winch. / pass actor: There, try it now. / Umber: You make that look easy. / fail actor: The teeth are stripped. / Lior: We'll find another way in.",
+    'reward: for each merc ID, what that merc says on the way home. win: after the quest is done. loss: after the squad pulls out or the quest fails. One short sentence each, in their own voice.',
+    'Reward example from another quest: Lior win: Drinks are on Isolde tonight. / Lior loss: We walked in blind, that is all.',
   ].join('\n\n'), user: [
     `Quest: ${r.title}. ${r.hook}`,
     `Place: ${r.place}. Foes: ${FAMILY[r.family] ?? r.family}.`,

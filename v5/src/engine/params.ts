@@ -125,7 +125,6 @@ export const P = {
     wpBase: 1,               // balance.md / D-0302: W = wpBase + wpPerLevel × (skill − 1)
     wpPerLevel: 0.35,        //   1.0 at 1, 3.8 at 9, 5.55 at 14, 7.65 at 20
     // building mods (D-0302; balance.md "Work output"): they add up, then multiply the workers' sum
-    eff1Mod: 0.05,           // balance.md: the tier-1 effectiveness upgrade
     tierStepMod: 0.15,       // balance.md: each tier step T2–T4
     toggleMod: 0.08,         // balance.md: each running toggle
     relicModPerPoint: 0.01,  // balance.md: relic +1% a slot-score point
@@ -146,7 +145,7 @@ export const P = {
     cost: {
       build: [[2, 25], [3, 120], [12, 400], [36, 1200]],
       tierStep: [[0, 0], [3, 150], [15, 500], [48, 1600]], // index 1–3: the step to T2 / T3 / T4
-      other: [[1, 15], [1.5, 60], [6, 200], [18, 600]],     // yield, toggle, special, effectiveness
+      other: [[1, 15], [1.5, 60], [6, 200], [18, 600]],     // yield, toggle, special (D-0491: the effectiveness node is gone)
       slot: [[1, 10], [1, 40], [4, 120], [9, 300]],         // Job slot, room or cell
     } as Record<string, [number, number][]>,
     // base.md Open details "Material rung" / balance.md: a tier-N cost is paid in the ladder's tier N−1 materials (T1, T2 wood)
@@ -159,6 +158,15 @@ export const P = {
       power: 1,              // D-0453 (Claude's reading): factor = 1 + pct × copies^power; 1 additive, under 1 diminishing (tree.ts boostFactor)
       baseGold: [80, 160, 320, 640], // D-0453 (E-0122 mock's placeholder): the first copy's gold by the good's tier T1–T4
       growth: 1.25,          // D-0453 ("increasingly expensive"): each next copy costs this many times the last (tree.ts boostCost). D-0476 (E-0135, E-0137): pct, power 1 (not diminishing: the price growth already lowers the return per gold) and growth kept; the boosts sink the gold the goal does not need
+    },
+    // D-0491: the gold-only repeatable branch on every building that is not production (its per-good boosts above are its
+    // branch) nor housing (no effectiveness): each level +pct to the building's mods; placeholders for the balancer
+    // (research-screen.md "Engine tree changes": $120, then x1.25 a level, +5% a level)
+    goldBranch: {
+      pct: 0.05,             // each level +5% of the building's output (added to its mods, rules.ts buildingMods)
+      baseGold: 120,         // the first level's gold
+      growth: 1.25,          // each next level costs this many times the last
+      prestigeCap: 5,        // a Prestige building's levels are capped at this many a named step it stands at (Build counts as the first; the 2026-11-09 brief's settled lean)
     },
     slotCopyStep: 0.5,       // balance.md: each further slot copy +50% (D-0300: unlimited Jobs, each costlier)
     roomCopyStep: 0.25,      // balance.md: each further room or cell copy +25%

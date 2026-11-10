@@ -41,6 +41,7 @@ One `:root` block. No raw hex, px font size or radius outside this file and `kit
 | `--dark-ink` | `#f6eedc` | text on dark |
 | `--dark-muted` | `#cdbb92` | secondary text on dark (8.3:1) |
 | `--dark-track` | `#4a3f33` | bar tracks on dark |
+| `--bubble-bg`, `--bubble-ink`, `--bubble-line` | `#fff9eb`, `#241c14`, `#493a29` | a merc's speech bubble (the run's speech, the Reward comment), with `--r-bubble` (`--r-lg`) and `--sh-bubble` |
 
 ### Status
 
@@ -179,7 +180,7 @@ A portrait-sized socket. Empty is a dashed `--edge` outline with `+`. Filled hol
 - **Numbers:** as the engine formats them (one decimal at most, util's `tenths`); a signed change is `▲3.5` or `▼1.3`; a projection is `now → next`; the weeks a stock lasts show only when low (`3 wk`).
 - **Tips:** name, then the number's sources, then at most one plain sentence. No parentheses chains.
 - **Empty states:** an icon, at most six words, and the action that fills it ("📚 More in Research ▸").
-- **AI lines:** one italic `--muted` line, cut to one line with the whole line in the tip; never the only place a fact is shown.
+- **AI lines:** one italic `--muted` line, cut to one line with the whole line in the tip; never the only place a fact is shown. A merc's own spoken line (the run's speech, the Reward comment: the designer's "dialogue", 2026-11-09) is the exception: a speech bubble (the `--bubble` tokens) at the merc's art, short enough to show whole, so it needs no tip.
 
 ## 5. Projections and hover sources (the designer's "hidden information")
 

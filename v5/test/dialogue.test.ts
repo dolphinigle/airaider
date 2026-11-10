@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { aiRequests, checkReply, newGame, type GameEvent, type RunReq } from '../src/engine';
+import { aiRequests, checkReply, newGame, planRunRequest, rewardComment, step, type GameEvent, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
 import { dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
 import { applyAiText } from '../src/engine/text';
@@ -99,5 +99,49 @@ describe('D-0358 sparse dialogue', () => {
     expect(checkReply(req, { speechExamples: ['Ouch!', 'Keep your head down.'] }).ok.speechExamples).toEqual(['Ouch!', 'Keep your head down.']);
     expect(checkReply(req, { speechExamples: ['Ouch!', 'Ouch!'] }).bad).toContain('speechExamples');
     expect(checkReply(req, { speechExamples: ['Only one.'] }).bad).toContain('speechExamples');
+  });
+
+  it('the planned run call matches the departure request, and is never queued (designer 2026-11-09)', () => {
+    const s = newGame({ seed: 179772 });
+    expect(planRunRequest(s)).toBeNull();
+    s.quest.plan = { quest: s.quest.board[0]!.id, squad: s.roster.mercs.slice(0, s.quest.board[0]!.size).map(m => m.id) };
+    const before = clone(s), planned = planRunRequest(s)!;
+    expect(s).toEqual(before); // read only
+    expect(aiRequests(s).some(r => r.kind === 'run')).toBe(false);
+    startRun(s, []);
+    expect(aiRequests(s).find(r => r.kind === 'run')).toEqual(planned);
+  });
+
+  it('Reward comments: one per living merc, stock lines without the AI, the AI line once it lands, never a number changed', () => {
+    const s = game(), run = s.quest.run!, req = aiRequests(s).find(r => r.kind === 'run') as RunReq, [a, b, c] = run.squad;
+    const twin = clone(s);
+    const out = { reward: { [a!]: { win: 'Drinks on me tonight.', loss: 'We walked in blind.' }, [b!]: { win: 'Ouch! That hurt.', loss: 'Next time.' } } };
+    const checked = checkReply(req, out);
+    expect(checked.ok[`reward.${a}.win`]).toBe('Drinks on me tonight.');
+    expect(checked.bad).toContain(`reward.${b}.win`); // two utterances: the stock line stays
+    applyAiText(s, { t: 'aiText', id: req.id, out }, []);
+    expect(rewardComment(s, run, a!)).toBeNull(); // no result yet
+    for (let i = 0; i < 12 && !run.result; i++) { advanceRun(s, []); advanceRun(twin, []); }
+    expect(s.rng).toEqual(twin.rng);
+    expect(run.banked).toEqual(twin.quest.run!.banked);
+    const k = run.result === 'win' ? 'win' : 'loss';
+    for (const id of [a!, b!, c!]) {
+      if (run.deaths.includes(id)) { expect(rewardComment(s, run, id)).toBeNull(); continue; }
+      const line = rewardComment(s, run, id)!;
+      expect(line).toBeTruthy();
+      expect(rewardComment(twin, twin.quest.run!, id)).toBeTruthy(); // the stock line with the AI off
+      if (id === a) expect(line).toBe(k === 'win' ? 'Drinks on me tonight.' : 'We walked in blind.');
+    }
+  });
+
+  it('the report carries each good\'s overall stock change for the week', () => {
+    let s = newGame({ seed: 7 });
+    s.quest.plan = { quest: null, squad: [] };
+    s.screen = { name: 'base' };
+    const stock0 = { ...s.stock };
+    s = step(s, { t: 'endWeek' }).state;
+    const net = s.report!.net!;
+    expect(net).toBeTruthy();
+    for (const g of new Set([...Object.keys(stock0), ...Object.keys(s.stock)])) expect(net[g] ?? 0).toBeCloseTo((s.stock[g] ?? 0) - (stock0[g] ?? 0), 6);
   });
 });

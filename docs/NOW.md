@@ -6,24 +6,34 @@
 
 **Vision:** a turn-based RimWorld with Song of Syx balancing and autobattler combat ([vision.md](vision.md), D-0290). Pitch (D-0289): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." Itch: squad building by finding better recruits, one 100+ hour game (~15 minutes a week, ~240 weeks). **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
-## Current state (2026-11-08)
+## Current state (2026-11-10): the UI pass is built
 
-**The playtest problem:** little gameplay between weeks. The answer, all designer-accepted: several chosen ways to earn gold (War Room quests, a Contracts Office board), trainer/student training, weekly events, the XP overflow rule, then the redesign of 2026-11-07 (forge, captives, Food and the calendar, rare finds). The designer's rulings are quoted verbatim in the decisions; read the decision, not a summary here.
+**The designer's read (2026-11-09, verbatim): "i think game is fun just a lot of UI issues."** and "pls fix the ui, you have until tmr. it should be more gamified. right now it feels like a spreadsheet". The UI pass answers it: every GUI screen rebuilt on one design language ([design/ui-language.md](design/ui-language.md)), recorded in **D-0493** (the designer's quotes, what was built, each stage's readings, the proposed items).
 
-**Built on the night branch (worktree `../airaider-night`, branch `code/night-2026-11-07`; not merged to main; the designer has played none of it):**
-- Overnight jobs: D-0390 XP overflow (D-0413), D-0405 Training Ground trainer slots (D-0414 to D-0416) and Contracts Office with Broker and Week plan (D-0418), D-0406 weekly events (D-0417), D-0410 Artistry rename (D-0411), balance stream A (D-0422 to D-0424).
-- Phase 1: the shipped captive renamed thrall (D-0428), the forge with Gear and kits removed (D-0427, [design/forge.md](design/forge.md)), Type-gated slots with each merc's equipped slot and relic effects, the GUI Forge screen and relic assignment (D-0426 item 5). Readings D-0429 to D-0433.
-- Phase 2: D-0428 captives: pens in the Captives' Yard, gated captive Unknowns, Training Pit lessons, skill price, the Contracts Office Captive buyer, upgrade to thrall, the GUI Pens screen, the BT-011 ignore switch. Readings D-0434 to D-0438.
-- Phase 3: D-0426 items 1 to 4: the Food leave ladder, the 12-week calendar with a winter food halt and forecast, the auto-player's winter and food-base habits, rare gated drops with a reveal moment, the Prestige carrot ladder (prizes relic, captive, recruit). Readings D-0439 to D-0443.
-- Each stage: CLI and GUI together, save migrations with old-shape fixtures, a review fix round.
+**Where:** branch `ui/night-feedback`, worktree `/home/irvan/airaider-ui` (24 stages from two lanes merged, then the integrate stage). Not merged to `main` yet: the orchestrator merges it; then the designer plays from `/home/irvan/airaider` as usual (`npm run gui:lan`, 5175/3212). Saves carry over (every new field is optional).
 
-**Not built:** D-0426 item 6, the balance pass. **Dropped:** crafting and the Artisans' Hall (D-0425; spec kept in [design/crafting.md](design/crafting.md), code at tag `archive/crafting-2026-11-07`). **Still cut:** Docile, prisoner orders, thrall loans, competitions, leanings, captive forging, new traits.
+**Built (both UIs):**
+- Tokens, shipped fonts, a kit of parts with a `#kit` gallery; one tooltip system; icons for every good.
+- Projections everywhere: assigning a worker moves the building's gauge, the top bar's ◆ ghost and `held → after`; every merc's Morale bar has a gold tick at its next level's need and this week's ghost; Level up, a trainer assign and a relic sale show their effect before they are pressed.
+- Base: a Loop Hero style map of plots; Build asks which plot; a tile drags to another plot (show only, changes no number; CLI `move <building> <plot>`); one output chip per building, worker faces that drag, the End-week dock with the warnings and ◆ now → next. No Job name on a single-Job building, no tier numbers anywhere.
+- Top bar as a resource bar (◆ free on a gauge, `⤒N can level`), a ⚙ drawer; Jobs as building tiles with an idle tray; Building card around one number; Needs dials and a level-up strip; Prestige track with prizes; Board posters and a sticky squad bar; the Run as a theatre with a path bar; the Reward's checks row and each merc's comment in a speech bubble; the Base report as result tiles with the net goods row; Roster cards; the Merc card as a hero sheet; Stock, Market, Housing, Pens, Forge, Unknowns and the pull, Training, Contracts, Week plan and the event card; Research rebuilt from [design/research-screen.md](design/research-screen.md) with D-0491's tree shape in the engine.
+- AI timing: the run's AI call goes out when the squad is confirmed; End week waits for it (at most 20 s; never with the AI off).
 
-**Other live specs:** [design/mercs.md](design/mercs.md), [design/base.md](design/base.md), [design/loop.md](design/loop.md), [design/forge.md](design/forge.md), [balancer-todo.md](balancer-todo.md) (BT-001 to BT-011), [future-todo.md](future-todo.md).
+**Screens to look at:** the integrate capture, 1366 px and 420 px for every screen, is in `/tmp/claude-1000/-home-irvan-airaider/1dd9a94e-ddca-4618-b9e0-9d12ba16f503/scratchpad/uiplan/integrate/shots/` (`desktop-<screen>-<new|early|mid>.png`, `phone-…`; `shots.json` holds each one's character count). The GUI tests' own shots sit beside it in `…/integrate/gui/`.
 
-**Artifacts (private, claude.ai):** Contracts Office and training page (D-0405) https://claude.ai/artifact/6ED6gtqqJf7xVYu5YYvbrS. Open in Chrome with `google-chrome <url>`.
+**Waits on the designer (D-0493 proposed items):**
+1. The GUI top bar drops the Level cap stat for a `⤒N can level` badge, the lowest cap as a tip line (the CLI header keeps `Level cap N`). OK?
+2. The words "in use" and "free" for Prestige everywhere.
+3. Research opens on a building's tree (the Library in week 1, else the building with a Ready-now buy), the research map one press away; a Prestige building's gold-only branch capped at 5 levels a named step (research-screen.md's two open questions, Claude's leans for now).
+4. Still open from before: the equipped relic slot lock (D-0431), BT-011's bound, free Clothing and Hygiene rations, the late idle-gold sink, the Training Pit's teaching skill, Trainer, Market and Broker skills.
 
-## COMPACTION CHECKPOINT (2026-11-09 night, the designer asked for /compact): resume here
+**Not built in this pass:** the WP-model engine refactor (D-0492: Prestige and Morale buildings keep a base value unstaffed; D-0490's engine part); the Dormitory and Captive Quarters room and cell art sheets (the pre-approved $0.02 was not spent; the tiles show placeholder stripes); the opening's Prestige 0 goal (BT-014).
+
+**Other live specs:** [design/mercs.md](design/mercs.md), [design/base.md](design/base.md), [design/loop.md](design/loop.md), [design/forge.md](design/forge.md), [design/wp-model.md](design/wp-model.md), [balancer-todo.md](balancer-todo.md), [future-todo.md](future-todo.md).
+
+**Resume protocol:** check `git -C /home/irvan/airaider log --oneline | head`, `git -C /home/irvan/airaider-ui log --oneline | head` and `git -C /home/irvan/airaider-night log --oneline | head` before acting; never message a running workflow agent; kill servers by port only; 4 cores, one heavy process at a time.
+
+## Queue and running work (from the 2026-11-09 checkpoint; the UI pass above is now merged)
 
 **Designer's read after playing (2026-11-09, verbatim): "i think game is fun just a lot of UI issues."** So the game's loop works; UI is the bottleneck. UI work (Research screen first, D-0491; Base screen grid and drag; Goods; Reward comments) goes ahead of further balance work. Research screen design workflow `wjf8wxk2d` (run `wf_4374de40-02b`, script `research-screen-design.js`) writes `docs/design/research-screen.md`. The work-point concepts are in [design/wp-model.md](design/wp-model.md) (D-0492); the engine refactor waits for the machine to free up.
 
@@ -51,6 +61,7 @@
 **Open questions for the designer:** BT-011 bound (ignoring player later on every rung or only by week 120), free Clothing and Hygiene rations when they run out (D-0450), the late idle-gold sink, Training Pit's Intimidation trainer, Trainer/Market/Broker skills, the Base screen map, the equipped-slot lock.
 
 **Housekeeping:** `stash@{0}` in the night worktree; E-0128 seed 5 no margin; supersede-link hygiene D-0438/D-0448; stale E-0122 lines; GUI long-press tooltips untested on a device.
+
 
 ## PLAN (2026-11-08; read this first after /compact)
 

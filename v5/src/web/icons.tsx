@@ -11,17 +11,20 @@ import type { IconShape } from '../engine/index';
 import {
   BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, leanIcon, leanShape, leanTip, qualityGlyph, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons,
 } from '../engine/index';
+import { tip } from './kit/tip';
+import { Modal } from './kit/frames';
 import './icons.css';
 
 /** A star as words, for tooltips only: "4½★". */
 export const starNum = (n: number): string => `${Math.floor(n + 1e-9) || ''}${n - Math.floor(n + 1e-9) > 0.25 ? '½' : ''}★`;
-const tierOf = (n: number): number => (n >= 5 - 1e-9 ? 5 : n >= 4 - 1e-9 ? 4 : n >= 3 - 1e-9 ? 3 : n >= 2 - 1e-9 ? 2 : 1);
+/** A star's tier, 1 to 5 (the colour band of icons.css's .t1 to .t5): the star rows and the PortraitCard frame. Display only. */
+export const tierOf = (n: number): number => (n >= 5 - 1e-9 ? 5 : n >= 4 - 1e-9 ? 4 : n >= 3 - 1e-9 ? 3 : n >= 2 - 1e-9 ? 2 : 1);
 
-/** Tooltip props: the lines (first bold), focusable, an image role and an aria-label with the same words. */
+/** Tooltip props for an icon: kit/tip.ts's `tip` (the #tip layer's `data-tip`, an aria-label with the same words), focusable, an image role. */
 export function tipProps(lines: (string | false | null | undefined)[], focus = true): Record<string, unknown> {
-  const t = lines.filter(Boolean) as string[];
-  return { 'data-tip': t.join('\n'), 'aria-label': t.join('. '), role: 'img', ...(focus ? { tabIndex: 0 } : {}) };
+  return { ...tip(lines), role: 'img', ...(focus ? { tabIndex: 0 } : {}) };
 }
+export { tip, TIP_ATTR } from './kit/tip';
 
 const STAR_D = 'M12 2l2.9 6.26 6.85.74-5.1 4.63 1.42 6.75L12 16.9l-6.07 3.48 1.42-6.75L2.25 9l6.85-.74z';
 const Star = ({ empty }: { empty?: boolean }) => <svg viewBox="0 0 24 24" className={empty ? 'e' : undefined} aria-hidden="true"><path d={STAR_D} /></svg>;
@@ -185,44 +188,34 @@ export function TipLayer() {
 
 export function IconKey({ dark }: { dark?: boolean }) {
   const [open, setOpen] = useState(false);
-  useEffect(() => {
-    if (!open) return;
-    const k = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
-    document.addEventListener('keydown', k);
-    return () => document.removeEventListener('keydown', k);
-  }, [open]);
   const it = (vis: ReactNode, name: string) => <div className="kitem" key={name}>{vis}<span>{name}</span></div>;
   return (
     <>
       <button type="button" className={`${dark ? 'sbtn' : 'btn small'} keybtn`} onClick={() => setOpen(true)}>Icon key</button>
-      {open && (
-        <div className="keyov" role="dialog" aria-modal="true" aria-label="Icon key" onClick={e => { if (e.target === e.currentTarget) setOpen(false); }}>
-          <div className="keybox">
-            <div className="row spread"><h2>Icon key</h2><button type="button" className="btn small" autoFocus onClick={() => setOpen(false)}>Close</button></div>
-            <p className="note">Hover, focus or long-press any icon for its name. A tile's border shape is its group.</p>
-            <section><h3>How sure a lean is</h3><div className="kgrid">{STRENGTHS.map(k => it(<StrengthIcon s={k} />, strengthText(k)))}</div></section>
-            <section><h3>Stars (colour and size by tier; a half star is half filled)</h3><div className="kgrid">{[1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5].map(n => it(<StarRow n={n} tip={false} />, starNum(n)))}</div></section>
-            <section><h3>Tile border and shape = group</h3><div className="kgrid">
-              {it(<Icon shape="skill" glyph={skillGlyph('Doctor')} />, 'Skill: blue circle')}
-              {it(<Icon shape="battle" glyph={skillGlyph('Two-handed')} />, 'Battle skill: red circle')}
-              {it(<Icon shape="trait" glyph={traitGlyph('body', 'Strong')} />, 'Trait (race, gender, body, mark): rose rounded square')}
-              {it(<Icon shape="quality" glyph={qualityGlyph('Element', 'Fire')} />, 'Found quality (Element, Style, Attribute): teal square')}
-              {it(<Icon shape="type" glyph="🔧" />, 'Material Type: brass dashed square')}
-              {it(<Icon shape="base" glyph={BASE_GLYPH} />, 'Base star, becomes Craftsmanship: gold double ring')}
-            </div></section>
-            <section><h3>Marks</h3><div className="kgrid">
-              {it(<span className="ln hit" aria-hidden="true"><span className="cm"><HitMark hit /></span><StrengthIcon s="guaranteed" /><Icon shape="skill" glyph={skillGlyph('Doctor')} /><StarRow n={3} size="xs" tip={false} /></span>, 'Lean hit (tick in the corner)')}
-              {it(<span className="ln miss" aria-hidden="true"><span className="cm"><HitMark hit={false} /></span><StrengthIcon s="probably" /><Icon shape="skill" glyph={skillGlyph('Cooking')} /></span>, 'Lean missed (struck through)')}
-              {it(<span className="luck" aria-hidden="true">🍀</span>, 'Missed, but the free rolls gave it anyway')}
-              {it(<span className="row" aria-hidden="true"><StarRow n={4} size="xs" tip={false} /><span className="upm">▲</span></span>, 'After a hit: where the stars landed; ▲ above the lean\'s floor')}
-              {it(<Icon shape="skill" glyph={skillGlyph('Smithing')} lean />, 'Gold dot: came from a lean')}
-              {it(<Icon shape="none" glyph={NO_LEANS_GLYPH} />, 'No leans: rolls fully free')}
-              {it(<span className="upb" aria-hidden="true">⤴</span>, 'A Material climbed above its base star')}
-            </div></section>
-            {ICON_SETS.map(set => <section key={set.label}><h3>{set.label}</h3><div className="kgrid">{set.names.map(n => it(<Icon shape={set.shape} glyph={set.glyph(n)} />, n.charAt(0).toUpperCase() + n.slice(1)))}</div></section>)}
-          </div>
+      <Modal open={open} onClose={() => setOpen(false)} title="Icon key" wide testid="icon-key">
+        <div className="keybody">
+          <section><h3>How sure a lean is</h3><div className="kgrid">{STRENGTHS.map(k => it(<StrengthIcon s={k} />, strengthText(k)))}</div></section>
+          <section><h3>Stars</h3><div className="kgrid">{[1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5].map(n => it(<StarRow n={n} tip={false} />, starNum(n)))}</div></section>
+          <section><h3>Tile shapes</h3><div className="kgrid">
+            {it(<Icon shape="skill" glyph={skillGlyph('Doctor')} />, 'Skill')}
+            {it(<Icon shape="battle" glyph={skillGlyph('Two-handed')} />, 'Battle skill')}
+            {it(<Icon shape="trait" glyph={traitGlyph('body', 'Strong')} />, 'Trait')}
+            {it(<Icon shape="quality" glyph={qualityGlyph('Element', 'Fire')} />, 'Found quality')}
+            {it(<Icon shape="type" glyph="🔧" />, 'Material Type')}
+            {it(<Icon shape="base" glyph={BASE_GLYPH} />, 'Base star (becomes Craftsmanship)')}
+          </div></section>
+          <section><h3>Marks</h3><div className="kgrid">
+            {it(<span className="ln hit" aria-hidden="true"><span className="cm"><HitMark hit /></span><StrengthIcon s="guaranteed" /><Icon shape="skill" glyph={skillGlyph('Doctor')} /><StarRow n={3} size="xs" tip={false} /></span>, 'Lean hit')}
+            {it(<span className="ln miss" aria-hidden="true"><span className="cm"><HitMark hit={false} /></span><StrengthIcon s="probably" /><Icon shape="skill" glyph={skillGlyph('Cooking')} /></span>, 'Lean missed')}
+            {it(<span className="luck" aria-hidden="true">🍀</span>, 'Missed, rolled anyway')}
+            {it(<span className="row" aria-hidden="true"><StarRow n={4} size="xs" tip={false} /><span className="upm">▲</span></span>, 'Landed above the lean')}
+            {it(<Icon shape="skill" glyph={skillGlyph('Smithing')} lean />, 'From a lean')}
+            {it(<Icon shape="none" glyph={NO_LEANS_GLYPH} />, 'No leans')}
+            {it(<span className="upb" aria-hidden="true">⤴</span>, 'Climbed above its base star')}
+          </div></section>
+          {ICON_SETS.map(set => <section key={set.label}><h3>{set.label}</h3><div className="kgrid">{set.names.map(n => it(<Icon shape={set.shape} glyph={set.glyph(n)} />, n.charAt(0).toUpperCase() + n.slice(1)))}</div></section>)}
         </div>
-      )}
+      </Modal>
     </>
   );
 }

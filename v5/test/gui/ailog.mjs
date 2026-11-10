@@ -1,4 +1,4 @@
-// GUI check: the AI log (🧾 beside the ✍ AI menu, as v4's) opens on the start screen and in game, lists a faked log, opens a row.
+// GUI check: the AI log (🧾 under the ✍ AI writer, as v4's; in the start screen's ⚙ Options and the top bar's ⚙ drawer) opens on the start screen and in game, lists a faked log, opens a row.
 //   npx vite --port 5199 --strictPort &   (then)   node test/gui/ailog.mjs [--url http://localhost:5199]
 // The proxy is faked (route.fulfill): no model calls, no key. Exits 1 on a console error or a missing piece.
 import { chromium } from 'playwright';
@@ -34,16 +34,20 @@ page.on('console', m => { if (m.type() === 'error' && !/ai\/|Failed to load reso
 page.on('pageerror', e => errors.push(String(e)));
 const fail = m => { console.log('FAIL', m); errors.push(m); };
 await page.goto(URL);
-await page.locator('.ai-log-btn').first().click();
+await page.locator('[data-testid="options-btn"]').click();
+await page.locator('[data-testid="options"] .ai-log-btn').click();
 await page.locator('.ailog-panel').waitFor();
 if (await page.locator('.al-row').count() !== 2) fail('start screen: expected 2 rows');
+if (await page.locator('.k-modal[data-testid="ai-log"] .ailog-panel').count() !== 1) fail('the AI log is not on the kit Modal');
 await page.locator('.al-row').first().click();
 if (!(await page.locator('.al-detail pre').first().textContent())?.includes('You name a mercenary')) fail('row detail: no SYSTEM text');
 await page.screenshot({ path: join(OUT, 'ailog-start.png') });
 await page.keyboard.press('Escape');
 if (await page.locator('.ailog-panel').count()) fail('Esc did not close the log');
-await page.getByRole('button', { name: /New game/ }).click();
-await page.locator('.gamebar .ai-log-btn').click();
+await page.keyboard.press('Escape'); // the Options drawer
+await page.getByRole('button', { name: /New company/ }).click();
+await page.locator('[data-testid="settings-btn"] button').click();
+await page.locator('[data-testid="settings"] .ai-log-btn').click();
 await page.locator('.ailog-panel').waitFor();
 await page.screenshot({ path: join(OUT, 'ailog-game.png') });
 console.log(errors.length ? `errors:\n${errors.join('\n')}` : 'ok: the AI log opens on the start screen and in game');

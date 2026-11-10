@@ -35,7 +35,7 @@ const closePull = async () => {
   if (!(await ov.count())) return;
   const skip = ov.locator('button:has-text("Skip")');
   if (await skip.count() && await skip.isEnabled()) await skip.click();
-  await ov.locator('button:has-text("Keep")').click();
+  await ov.locator('[data-testid="pull-close"]').click(); // 'Meet them ▸' or 'Continue ▸' (the UI pass)
   await ov.waitFor({ state: 'detached' });
 };
 const check = (ok, what) => { if (!ok) { fails.push(what); console.log(`FAIL: ${what}`); } else console.log(`ok: ${what}`); };
@@ -48,18 +48,19 @@ const load = async (file, wait) => {
 };
 
 await load('finds-unknowns.json', '.tile');
-const goal = page.locator('[data-testid="next-goal"]');
-check(/◆72: 10 wood/.test(await goal.innerText()), 'the top bar names the next rung and what it pays (◆72: 10 wood)');
-const prize = page.locator('[data-testid="next-prize"]');
-check((await prize.count()) === 1 && /prize ◆100: a 3★ relic/.test(await prize.innerText()), 'the top bar names the next prize (◆100: a 3★ relic)');
+const goal = page.locator('[data-testid="prestige"]'); // the Prestige block: the next rung and the prize in its tip, the 🎁 tick on its gauge
+// the rungs as D-0478 (c0cffb89) moved them: rung 1 at 70, the first prize at 98 (this check read 72 and 100 since then)
+check(/◆70: 10 wood/.test(await goal.getAttribute('data-tip')) && (await goal.locator('.k-tick').count()) === 1, 'the top bar names the next rung and what it pays (◆70: 10 wood), its tick on the gauge');
+const prize = goal;
+check((await prize.count()) === 1 && /prize ◆98: a 3★ relic/.test(await prize.getAttribute('data-tip')), 'the top bar names the next prize (◆98: a 3★ relic)');
 await page.locator('header.gamebar').screenshot({ path: join(OUT, `n${String(++n).padStart(2, '0')}-topbar-prize.png`) });
 console.log(join(OUT, `n${String(n).padStart(2, '0')}-topbar-prize.png`));
 
-await click('.door:has-text("Unknowns")');
-await page.waitForSelector('text=to reveal');
-check((await page.locator('.chip.rare').count()) === 2, 'the Unknowns list marks both rare Unknowns');
+await click('[data-door="unknowns"]');
+await page.waitForSelector('.k-stitle:text-is("Unknowns")'); // the crumb ("8 to reveal") is gone: the title
+check((await page.locator('[data-testid="shelf-ticket"][data-rare="1"] .k-badge').count()) === 2, 'the Unknowns shelf marks both rare Unknowns');
 check((await page.locator('[data-testid="finds"]').count()) === 0, 'no find card before a reveal');
-await click('tr:has-text("material") button:has-text("Identify")');
+await click('[data-testid="shelf-ticket"][data-kind="material"] [data-testid^="rv"] button');
 await closePull();
 await page.waitForSelector('[data-testid="finds"]');
 const card = await page.locator('[data-testid="finds"]').innerText();
@@ -67,7 +68,7 @@ check(/A \d(½)?★ Material!/.test(card) && /forge it at the Smithy/.test(card)
 await shot('find-material');
 await click('[data-testid="finds"] button:has-text("Got it")');
 check((await page.locator('[data-testid="finds"]').count()) === 0, 'Got it closes the find card');
-await click('tr:has-text("recruit") button:has-text("Meet")');
+await click('[data-testid="shelf-ticket"][data-kind="recruit"] [data-testid^="rv"] button');
 await closePull();
 await page.waitForSelector('[data-testid="finds"]');
 check(/A \d(½)?★ recruit!/.test(await page.locator('[data-testid="finds"]').innerText()) && /just met: hire it or let it go/.test(await page.locator('[data-testid="finds"]').innerText()), 'meeting the Guaranteed 4★ recruit opens its find card');
@@ -77,7 +78,7 @@ const wide = await page.evaluate(() => document.documentElement.scrollWidth > wi
 check(!wide, 'no horizontal scroll at phone width');
 await page.setViewportSize({ width: 1366, height: 900 });
 
-await load('finds-reward.json', 'text=Brought home');
+await load('finds-reward.json', '[data-testid="loot"]');
 const drops = page.locator('[data-testid="rare-drop"]');
 check((await drops.count()) === 1 && /A rare find: a material Unknown!/.test(await drops.innerText()), 'the Reward screen highlights the rare drop (one, the material Unknown)');
 await shot('reward-rare');

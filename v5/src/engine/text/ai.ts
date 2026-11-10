@@ -12,16 +12,16 @@
 // Every request expires when its week ends, and is dropped earlier when its artifact is gone (pruneAi).
 
 import { P } from '../params';
-import { ensureDialogue, shortUtterance } from '../quest/dialogue';
+import { ensureDialogue, shortUtterance, stockComment } from '../quest/dialogue';
 import { seedRng } from '../rng';
 import {
   ABILITIES, ALL_SKILLS, BODY_AXES, BUILDINGS, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES,
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, BattleSkillState, BuildingState, WeakAbilityState, Command, GameEvent, GameState, Lean, Material, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
+  AbilityMod, AiRequest, RunReq, BattleSkillState, BuildingState, WeakAbilityState, Command, GameEvent, GameState, Lean, Material, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
 } from '../types';
-import { allUnits, hash, hashPick, voiceExamples } from '../util';
+import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
 import { canLevelUp, handStars, rebaseWeak, rollBattleSkill, skillLeans, typeLeans } from '../roster';
 import { ATOMS, BOSS_WORDS, GOALS, INITIALS, STUFF, hashDeal } from './atoms';
 import { materialLead, materialName, questPlace, ticketPrefix } from './index';
@@ -114,16 +114,36 @@ const questTickets = (q: Quest): Ticket[] => q.nodes.flatMap(n => (n.drop?.kind 
 
 /** D-0309: at departure (quest/run.ts startRun). */
 export function runRequest(s: GameState, run: Run): void {
-  const q = run.quest, d = q.deal;
   ensureDialogue(s, run);
-  put(s, {
+  put(s, runReq(s, run));
+}
+
+/**
+ * The run call as departure would make it from the plan as it stands (null without a full plan), never queued: the GUI starts
+ * it once the plan is confirmed and hands its reply to the real request at End week when the two prompts match (the designer,
+ * 2026-11-09: "when player ASSIGNS the unit to the quest it should call the AI then so it can precompute for later"). Read only.
+ */
+export function planRunRequest(s: GameState): RunReq | null {
+  const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
+  if (s.phase !== 'plan' || !q || plan.squad.length !== q.size) return null;
+  const run = { quest: q, squad: plan.squad.filter(id => findMerc(s, id)) } as Run; // a throwaway: ensureDialogue writes its dialogue only
+  ensureDialogue(s, run);
+  return runReq(s, run);
+}
+
+function runReq(s: GameState, run: Run): RunReq {
+  const q = run.quest, d = q.deal;
+  return {
     id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
     title: q.title, hook: q.hook, family: q.family, place: d?.place ?? '', atoms: d?.atoms ?? [], foes: q.foeNames, boss: q.bossName,
     nodes: q.nodes.map(n => (n.kind === 'fight' ? { kind: 'fight' as const, boss: n.boss } : { kind: 'check' as const, skill: n.skill, endsQuest: n.fail.kind === 'fail' })),
     party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => ({ id: m.id, name: m.name, persona: m.persona ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) })),
     speaking: Object.keys(run.dialogue ?? {}).map(Number),
-    fallback: Object.fromEntries(Object.entries(run.dialogue ?? {}).map(([i, d]) => [`n${Number(i) + 1}`, d])),
-  });
+    fallback: {
+      ...Object.fromEntries(Object.entries(run.dialogue ?? {}).map(([i, d]) => [`n${Number(i) + 1}`, d])),
+      reward: Object.fromEntries(run.squad.map(id => [id, stockComment(s.seed, q.id, id)])),
+    },
+  };
 }
 
 /** D-0298, D-0304, D-0309: a met Stranger (roster's reveal) or a starter (fixed: the engine's skill picks stand, as v4's). */
@@ -322,6 +342,9 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
             f(`${k}.${phase}`, valid.length && !(n.kind === 'check' && phase !== 'before' && valid[0]?.speaker !== 'actor') ? valid : null);
           }
         }
+        // the Reward screen's comment per merc (designer 2026-11-09), one for a cleared quest and one for the rest
+        const reward = obj(out.reward);
+        for (const m of req.party) for (const k of ['win', 'loss']) f(`reward.${m.id}.${k}`, shortUtterance(obj(reward[m.id])[k]));
         break;
       }
       for (const k of ['start', 'win', 'retreat', 'wipe']) f(k, line(out[k], 150, { min: 4 }));
@@ -459,6 +482,10 @@ function applyRun(s: GameState, req: Req<'run'>, ok: Record<string, unknown>, ev
         const value = ok[`n${idx + 1}.${phase}`];
         if (Array.isArray(value)) d[phase] = value as { speaker: string; text: string }[];
       }
+    }
+    if (!run.result) for (const m of req.party) for (const k of ['win', 'loss'] as const) { // a reply landing after the Reward showed keeps its stock lines
+      const v = ok[`reward.${m.id}.${k}`];
+      if (typeof v === 'string') ((run.comments ??= {})[m.id] ??= {})[k] = v;
     }
     return;
   }

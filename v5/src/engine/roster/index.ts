@@ -70,6 +70,14 @@ export function attrText(m: Merc, a: Attr): string {
 export const hasTrait = (m: Merc, name: string): boolean => m.traits.some(t => t.name === name);
 /** D-0298, D-0320: an attribute's minor effect, linear in its distance from 10 (1% a point, sketch; D-0457: unrounded). */
 export const attrBonus = (m: Merc, a: Attr): number => P.roster.attrEffect * attrFrom10(m, a);
+/** An attribute's effect for the screens' tips, as fractions read from the rules' own params: `own`, its small effect (STR damage,
+ * DEX attack speed, CON HP, D-0298, D-0332; INT non-battle skills, D-0334; CHA quest gold, D-0298), and `skills`, its pair skills'
+ * factor (D-0346: a skill works at × (1 + 5% a point from 10)). */
+export function attrEffects(m: Merc, a: Attr): { own: number; skills: number } {
+  const d = attrFrom10(m, a), F = P.fight;
+  const per: Record<Attr, number> = { STR: F.attrDamage, DEX: F.attrCooldown, CON: F.attrHp, INT: P.roster.intSkill, CHA: P.quest.chaGold };
+  return { own: per[a] * d, skills: P.roster.skillAttr * d };
+}
 
 /** D-0298: soft star cap on the trained level: 4 a star plus 1, floor 5; 5★ none. */
 export function starCap(star: number): number {
@@ -181,11 +189,14 @@ export function xpBar(m: Merc): XpBar {
 }
 /** D-0390: a skill's top level now: never above the merc's level (D-0291) or what Morale (Terror) supports. D-0428: a captive has no level and no Terror ceiling (the star soft cap still cuts its XP). */
 const skillTop = (m: Merc): number => (m.captive ? P.roster.maxLevel : Math.min(m.level, P.roster.maxLevel, supportLevel(m)));
-/** D-0390: a skill's bar for the screens: held (full, waiting) or stopped (earned above support). */
-export function skillBar(m: Merc, skill: SkillName): { full: boolean; frozen: boolean } {
+/**
+ * D-0390: a skill's bar for the screens: held (full, waiting) or stopped (earned above support), with its level, the XP it holds
+ * and the XP its next level takes (need null: not held, or at the top level), so a screen draws the bar without reading P.
+ */
+export function skillBar(m: Merc, skill: SkillName): { full: boolean; frozen: boolean; level: number; xp: number; need: number | null } {
   const sk = m.skills[skill];
-  if (!sk || sk.level >= P.roster.maxLevel) return { full: false, frozen: false };
-  return { full: sk.xp >= skillXpNeed(sk.level) * P.roster.xpBank, frozen: sk.level > skillTop(m) };
+  if (!sk || sk.level >= P.roster.maxLevel) return { full: false, frozen: false, level: sk?.level ?? 0, xp: sk?.xp ?? 0, need: null };
+  return { full: sk.xp >= skillXpNeed(sk.level) * P.roster.xpBank, frozen: sk.level > skillTop(m), level: sk.level, xp: sk.xp, need: skillXpNeed(sk.level) };
 }
 const skillXpNeed = (level: number): number => P.roster.skillXpToNext[level] ?? Infinity;
 
@@ -505,6 +516,11 @@ export function slotScore(relic: Relic, wants: Want[]): number {
   for (const w of wants) score += relic.qualities.filter(q => q.group === w.group && q.value === w.value).reduce((a, q) => a + q.star, 0);
   return score;
 }
+/** A relic against a slot's wants (D-0299): which wants it holds (slotScore's match), how many, of how many, and its slot score (the fit). */
+export function slotFit(relic: Relic, wants: Want[]): { held: boolean[]; hits: number; of: number; score: number } {
+  const held = wants.map(w => relic.qualities.some(q => q.group === w.group && q.value === w.value));
+  return { held, hits: held.filter(Boolean).length, of: wants.length, score: slotScore(relic, wants) };
+}
 const traitSlotOf = (r: Relic): number => (r.traits ?? []).reduce((a, t) => a + (P.forge.traits[t]?.slot ?? 0), 0);
 
 // ------------------------------------------------------------ tickets, values, sales (quests.md "Tickets", "The Market")
@@ -590,7 +606,15 @@ function rowStar(s: GameState, steps: number): number {
  * Leadership, attribute counted by D-0325) raises the Strangers' quality star (their lean budget, D-0466 item 7), one row a P.quest.innRowPerOutput above 1, as the
  * Market's Trader does. Was its tier and toggles alone, which left the Recruiter's skill and the effectiveness nodes out.
  */
-export const innFloorStar = (s: GameState): number => rowStar(s, (buildingOutput(s, 'Inn') - 1) / P.quest.innRowPerOutput);
+export const innFloorStar = (s: GameState): number => rowStar(s, innSteps(s));
+/** The Inn's quality-star row steps: one up per P.quest.innRowPerOutput of its output above 1 (D-0300). */
+export const innSteps = (s: GameState): number => (buildingOutput(s, 'Inn') - 1) / P.quest.innRowPerOutput;
+/** A star row's mean quality star (rowStar's draw read as its expectation, no rng): the Research screen's Inn and Market key number. */
+export function rowMeanStar(steps: number): number {
+  const rows = P.quest.innRows, row = rows[Math.max(0, Math.min(rows.length - 1, Math.floor(steps)))]!;
+  const w = row.reduce((a, x) => a + x, 0);
+  return w > 0 ? row.reduce((a, x, i) => a + (1 + 0.5 * i) * x, 0) / w : 1;
+}
 
 /** D-0300, D-0329: the full stall and its premium tickets need the Market's Trader in its Job; the small stock and selling never do. */
 /** A Trader at work this week: one not away on the planned quest (an away worker's slot idles, as every Job's; playtest round 6). */
@@ -600,7 +624,7 @@ export const traderAtWork = (s: GameState): boolean => {
 };
 
 /** The Market Unknowns' quality-star row steps: one up per P.roster.marketRowPerOutput of Trader output above 1 (D-0300: quality, never price). */
-const marketSteps = (s: GameState): number => Math.max(0, (buildingOutput(s, 'Market') - 1) / P.roster.marketRowPerOutput);
+export const marketSteps = (s: GameState): number => Math.max(0, (buildingOutput(s, 'Market') - 1) / P.roster.marketRowPerOutput);
 
 /**
  * The week's stall (D-0300, D-0305, D-0320, D-0329; balance.md "Market"): P.start.marketWares wares, P.roster.marketGoodsShare goods

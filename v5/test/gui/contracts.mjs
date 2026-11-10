@@ -35,23 +35,23 @@ await page.reload();
 await click('button:has-text("Continue")');
 await page.waitForSelector('.tile');
 await shot('base');
-await click('.door:has-text("Contracts Office")');
-await page.waitForSelector('text=Broker');
+await click('[data-door="contracts"]');
+await page.waitForSelector('[data-testid="contracts"]');
 await shot('contracts');
 const accept = page.locator('button:has-text("Deliver")').first();
 if (await accept.count() && await accept.isEnabled()) { await accept.click(); await shot('contracts-accepted'); }
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
 // D-0428: the Pens door opens the Pens screen (test/gui/pens.mjs drives it)
-await click('.door:has-text("Pens")');
-await page.waitForSelector('text=Captives are free stock');
+await click('[data-door="pens"]');
+await page.waitForSelector('[data-testid="pens"]');
 await shot('pens');
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
-await click('.door:has-text("Week plan")');
-await page.waitForSelector('text=Units');
+await click('[data-door="weekplan"]');
+await page.waitForSelector('[data-testid="weekplan-lanes"]');
 await shot('weekplan');
-const fix = page.locator('button:has-text("▸")').first();
+const fix = page.locator('[data-testid="weekplan-alerts"] button:has-text("▸")').first();
 if (await fix.count()) { await fix.click(); await shot('weekplan-fix'); }
 await page.setViewportSize({ width: 390, height: 800 });
 await shot('phone');

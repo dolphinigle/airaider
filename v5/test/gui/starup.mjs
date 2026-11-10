@@ -34,19 +34,20 @@ await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSy
 await page.reload();
 await page.locator('button:has-text("Continue")').first().click();
 await page.waitForSelector('.tile');
-await page.locator('.door:has-text("Roster")').first().click();
-await page.locator('tr.click').first().click(); // the Roster's rows open the merc card
-await page.waitForSelector('.starups');
-const box = page.locator('.starups');
-const rows = box.locator('.starup');
+await page.locator('[data-door="roster"]').first().click();
+await page.locator('[data-testid="roster-card"] .k-pc.press').first().click(); // the Roster's cards open the merc card
+await page.waitForSelector('[data-testid="skills"] [data-testid="starup"]');
+const box = page.locator('[data-testid="skills"]');
+const rows = box.locator('[data-testid="starup"]'); // the ⬆ at each skill bar's end
 check((await rows.count()) >= 3, 'the Skill Star-up box lists each skill below 5★');
 const enabled = box.locator('button:not([disabled])');
 const disabled = box.locator('button[disabled]');
-check((await enabled.count()) >= 1 && /Raise .* to/.test((await enabled.first().getAttribute('title')) ?? ''), 'a cheap step can be bought ("Raise <skill> to <star>: cost")');
-check((await disabled.count()) >= 1 && /short of/.test(await box.innerText()), 'a dear step waits and says what is short');
+check((await enabled.count()) >= 1 && /Raise .* to/.test((await enabled.first().getAttribute('data-tip')) ?? ''), 'a cheap step can be bought ("Raise <skill> to <star>: cost")');
+check((await disabled.count()) >= 1 && /short of/.test((await disabled.first().getAttribute('data-tip')) ?? ''), 'a dear step waits and says what is short');
 await shot('merc-starup');
 const goldBefore = await page.locator('header.gamebar').innerText();
 await enabled.first().click();
+await page.locator('[data-testid="starup-ok"] button').click(); // the confirm with its Cost
 await page.waitForTimeout(300);
 const goldAfter = await page.locator('header.gamebar').innerText();
 check(goldBefore !== goldAfter, 'buying a step spends gold (the top bar changes)');

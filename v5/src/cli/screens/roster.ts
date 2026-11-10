@@ -5,9 +5,9 @@ import { ABILITIES, ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../
 import {
   P, voiceExamples, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
-  equipText, hungerStatus, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines,
+  equipText, hungerStatus, levelUpPreview, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines,
 } from '../../engine/index';
-import { mercLine, r1, type Render } from './common';
+import { gateText, mercLine, r1, type Render } from './common';
 
 /** Met Strangers, and why one can't be hired or kept now (E-0039 playtest: the hire choice just vanished when the rooms were full). */
 export function metLines(s: GameState): string[] {
@@ -29,13 +29,22 @@ const skillRow = (m: Merc, k: SkillName): string => {
   return `${k} ${starText(v.star)} L${v.level}${capped} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}${sb.frozen ? ' STOPPED' : sb.full ? ' HELD' : ''}`;
 };
 
+/** What the level-up click changes, as the GUI's Level up tip (levelUpPreview): "Level up to 5: HP 120 → 144 · wage 12 → 13 · Power 104 → 110". */
+function levelUpLine(s: GameState, m: Merc): string[] {
+  const u = levelUpPreview(s, m);
+  if (!u) return [];
+  const d = (k: string, [a, b]: [number, number]): string => `${k} ${a} → ${b}`;
+  return [`  Level up to ${u.level}: ${[d('HP', u.hp), ...(m.thrall ? [] : [d('wage', u.wage), d('Power', u.power)])].join(' · ')}`];
+}
+
 /** The merc card (ui-ai.md screen table): everything on the card as text. */
 function mercCard(s: GameState, m: Merc): string[] {
   const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k)); // D-0332: battle skills sit in the skills list too
   return [
     mercLine(s, m),
-    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · next level needs ${m.thrall ? 'Terror' : 'Morale'} ${P.morale.forLevel[m.level + 1] ?? '-'} (has ${r1(m.morale)}) · wage ${wage(m)} · joined week ${m.joined}`,
+    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · ${gateText(s, m)} · wage ${wage(m)} · joined week ${m.joined}`,
     ...(xpBar(m).why ? [`  XP bar (D-0390, one level held): ${xpBar(m).why}`] : []),
+    ...levelUpLine(s, m),
     ...hungerStatus(m).map(h => `  ${h.text} (D-0426, D-0449)`),
     `  ${m.backstory}`,
     ...(m.persona ? [`  ${m.persona}`] : []),

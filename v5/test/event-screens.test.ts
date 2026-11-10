@@ -34,8 +34,8 @@ describe('D-0406: the Travelling Merchant on both UIs', () => {
     expect(s.quest.market.length).toBeGreaterThan(5);
     const html = gui(Market, s);
     expect(html).toContain('Travelling Merchant');
-    expect(html).toContain('The Travelling Merchant&#x27;s stall this week');
-    expect((html.match(/>Buy</g) ?? []).length).toBeGreaterThanOrEqual(1);
+    expect(html).toContain('every ware sells this week, no Trader needed'); // the head chip's tip (D-0493: the stall's sentence is a tip)
+    expect((html.match(/Buy [^"]* for \d+ gold/g) ?? []).length).toBeGreaterThanOrEqual(1);
     expect(html).not.toContain('small stock only');
   });
   it('no Market built: the text UI lists the wares and names the Merchant', () => {
@@ -57,7 +57,7 @@ describe('D-0406: the Travelling Merchant on both UIs', () => {
     s.base.buildings.Market = makeBuilding('Market', 3); s.base.buildings.Market.jobs[0]!.workers = [];
     nextWeekQuest(s, []);
     const t = onScreen(s, 'market');
-    expect(gui(Market, t)).toContain('small stock only: no Trader');
+    expect(gui(Market, t)).toContain('Needs the Trader'); // D-0493: the Trader's wares under one 🔒 banner
     expect(renderScreen(t, choices(t))).toContain('small stock only');
   });
   it('a ware can be bought with no Market built (the Buy choice exists)', () => {
@@ -82,9 +82,9 @@ describe('D-0406: a need met free on the Needs screens and the warnings', () => 
     expect(gui(Needs, onScreen(s, 'needs'))).not.toContain('met free');
     const f = force(clone(s), 'need.food.free'), d = force(clone(s), 'need.food.drain');
     const html = gui(Needs, onScreen(f, 'needs'));
-    expect(html).toContain('met free by the week');
+    expect(html).toContain('met free by the week&#x27;s event');
     expect(html).not.toContain('no worker home');
-    expect(gui(Needs, onScreen(d, 'needs'))).toContain('EVENT: draws ×2');
+    expect(gui(Needs, onScreen(d, 'needs'))).toContain('this week&#x27;s event: draws ×2');
   });
   it('text Needs says met free and not NOT SERVING', () => {
     const f = force(freeWeek(), 'need.food.free'), out = renderScreen(onScreen(f, 'needs'), choices(f));

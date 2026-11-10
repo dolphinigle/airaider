@@ -39,85 +39,93 @@ const load = async (file, wait = '.tile') => {
   await click('button:has-text("Continue")');
   await page.waitForSelector(wait);
 };
+/** An element's words: its text and every tip in it (the End-week dock's warnings are icon chips with their sentence in the tip). */
+const tips = loc => loc.first().evaluate(e => [e.innerText, ...[e, ...e.querySelectorAll('[data-tip]')].map(x => x.getAttribute('data-tip') ?? '')].join(' '));
 const toBase = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); };
 
 // 1. a new game: the panel at the top left, collapsed, the five rations and the groups, each with this week's change
 await page.goto(URL);
 await page.evaluate(() => localStorage.removeItem('airaider.v5.save'));
 await page.reload();
+await click('[data-testid="options-btn"]'); // the seed is in the ⚙ Options drawer
 await page.fill('input.seed', '7');
-await click('button:has-text("New game")');
-await page.waitForSelector('.qcard');
+await page.keyboard.press('Escape');
+await click('[data-testid="new-game"]');
+await page.waitForSelector('[data-testid="poster"]');
 check((await panel.count()) === 1 && await panel.isVisible(), 'the resource panel is on the board');
 const box = await panel.boundingBox(), stage = await page.locator('.stagecol').boundingBox();
 check(!!box && !!stage && box.x < 40 && box.x + box.width <= stage.x + 1, 'the panel is at the top left, beside the screen, not over it');
 for (const need of ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine']) check((await page.locator(`[data-testid="ration-${need}"]`).count()) === 1, `the panel has the ${need} ration row`);
-const txt = await panel.innerText();
+const txt = `${await panel.innerText()} ${(await panel.locator('[data-tip]').evaluateAll(es => es.map(e => e.getAttribute('data-tip')))).join(' ')}`; // the names and weeks are in the tips
 check(/Food/.test(txt) && /Water/.test(txt) && /Herbs/.test(txt) && /Linen/.test(txt) && /Wood/.test(txt), 'the rows name Food, Water, Herbs, Linen and Wood');
-check(/[−+]\d/.test(txt) && /wk/.test(txt), "the rows show this week's change and the weeks of stock left");
+check(/[−+▲▼]\d/.test(txt) && /wk/.test(txt), "the rows show this week's change and the weeks of stock left");
 await shot('board-panel');
-await click('button:has-text("Skip this week")');
+await click('[data-testid="skip"]');
 await page.waitForSelector('.tile');
 await shot('base-panel');
 
 // 2. pressed: each row's details (made, used, after, where it is made) on a second line, the panel's width unchanged; pressed again: hidden
 const w1 = (await panel.boundingBox()).width;
 await click('[data-testid="respanel"] .rp-head');
-await page.waitForSelector('[data-testid="respanel"] .rp-more');
-const open = await panel.innerText();
+await page.waitForSelector('[data-testid="goods-table"] .rp-more'); // the per-good table opens in a drawer
+const open = await page.locator('[data-testid="goods-table"]').innerText();
 check(/made/.test(open) && /used/.test(open) && /Work Yard/.test(open), 'pressed, the rows show their details (made, used, after, where it is made)');
 const box2 = await panel.boundingBox(), stage2 = await page.locator('.stagecol').boundingBox();
 check(!!box2 && Math.abs(box2.width - w1) < 1 && !!stage2 && box2.x + box2.width <= stage2.x + 1, `the details keep the panel's width (${Math.round(w1)} → ${Math.round(box2?.width ?? 0)} px), never over the screen`);
 await shot('base-panel-open');
-await click('[data-testid="respanel"] .rp-head');
-check((await page.locator('[data-testid="respanel"] .rp-more').count()) === 0, 'pressed again, the details hide');
+await page.keyboard.press('Escape'); // the drawer closes
+check((await page.locator('[data-testid="goods-table"] .rp-more').count()) === 0, 'pressed again, the details hide');
 
 // 3. one week from the base (nobody away): the stock moves
 const before = await page.locator('[data-testid="ration-Drink"]').innerText();
 await click('button:has-text("End week")');
-await page.waitForSelector('button:has-text("Plan week")');
+await page.waitForSelector('button:has-text("Next week ▸")');
 await shot('report-panel');
-await click('button:has-text("Plan week")');
-await page.waitForSelector('.qcard');
+await click('button:has-text("Next week ▸")');
+await page.waitForSelector('[data-testid="poster"]');
 const after = await page.locator('[data-testid="ration-Drink"]').innerText();
 check(before !== after, `the Drink row moved after a week (${before.replace(/\s+/g, ' ')} → ${after.replace(/\s+/g, ' ')})`);
 
 // 4. the opening at week 3 (the auto-player's game)
-await load('rations-week3.json', '.qcard');
+await load('rations-week3.json', '[data-testid="poster"]');
 await shot('week3-board');
 
 // 5. a thirst warning
 await load('rations-thirst.json');
 check(/OUT/.test(await page.locator('[data-testid="ration-Drink"]').innerText()) && (await page.locator('[data-testid="ration-Drink"].low').count()) === 1, 'the Drink row says OUT, in red');
 const leave = page.locator('[data-testid="leaving"]');
-check((await leave.count()) === 1 && /WILL LEAVE if Drink is short this week/.test(await leave.innerText()), 'End week warns the merc will leave over Drink');
-check(/Thirsty: /.test(await page.locator('.endbar').innerText()), 'End week lists the thirsty merc');
+check((await leave.count()) === 1 && /WILL LEAVE if Drink is short this week/.test(await tips(leave)), 'End week warns the merc will leave over Drink');
+check(/Thirsty: /.test(await tips(page.locator('.endbar'))), 'End week lists the thirsty merc');
 await shot('thirst-base');
-await click('.door:has-text("Week plan")');
-await page.waitForSelector('text=Warnings');
-check(/Thirsty \(Drink short last week\)/.test(await page.locator('section.screen').innerText()), 'the Week plan lists the thirsty');
+await click('[data-door="weekplan"]');
+await page.waitForSelector('[data-testid="weekplan-alerts"]');
+check(/Thirsty \(Drink short last week\)/.test(await tips(page.locator('[data-testid="weekplan-screen"]'))), 'the Week plan lists the thirsty');
 await shot('thirst-weekplan');
 await toBase();
-await click('.door:has-text("Needs")');
-await page.waitForSelector('text=Food');
-check(/RATION ONLY/.test(await page.locator('section.screen').innerText()), 'the Needs screen says the needs draw a ration with no Morale before their buildings');
-await click('section.screen tr:has-text("Drink") button:has-text("Access")');
-await page.waitForSelector('text=who gets which good');
-check((await page.locator('[data-testid="locknote"]').count()) >= 1 && (await page.locator('section.screen input[type="checkbox"]:disabled').count()) >= 1, 'the last good of a basic need is greyed with its reason (D-0450)');
+await click('[data-door="needs"]');
+await page.waitForSelector('[data-testid="need-Food"]');
+check(/Ration only/i.test(await tips(page.locator('[data-testid="need-dials"]'))), 'the Needs screen says the needs draw a ration with no Morale before their buildings'); // the locked dial's tip
+await click('[data-testid="need-Drink"]');
+await page.waitForSelector('[data-testid="need-drawer"]');
+const lockedTab = page.locator('[data-testid="need-drawer"] [role="tab"]:has-text("custom")'); // custom shows each merc's face
+if (!(await page.locator('[data-testid="need-drawer"] [data-testid="locked-good"]').count())) await lockedTab.first().click();
+const locked = page.locator('[data-testid="need-drawer"] [data-testid="locked-good"]');
+check((await locked.count()) >= 1 && /last Drink good/.test(await tips(locked)), 'the last good of a basic need is greyed with its reason (D-0450)');
 await shot('needs-locked');
 
 // 6. a no-medicine week
-await load('rations-medicine.json', '.qcard');
+await load('rations-medicine.json', '[data-testid="poster"]');
 check((await page.locator('[data-testid="ration-Medicine"].low').count()) === 1, 'the Medicine row is OUT');
+await click('[data-testid="poster"] >> nth=0'); await page.waitForSelector('[data-testid="roster-grid"]'); // the picker opens on a picked poster (no merc cards before)
 check((await page.locator('[data-testid="unhealed"]').count()) >= 2, 'the squad picker marks the wounded unhealed');
 await shot('medicine-board');
-await click('button:has-text("Skip this week")');
+await click('[data-testid="skip"]');
 await page.waitForSelector('.tile');
 const med = page.locator('[data-testid="medicine"]');
-check((await med.count()) === 1 && /No medicine: the wounded stay wounded/.test(await med.innerText()), "End week's bar says the wounded stay wounded");
-await click('.door:has-text("Roster")');
-await page.waitForSelector('table');
-check(/unhealed/.test(await page.locator('section.screen').innerText()), 'the Roster marks the wounded unhealed');
+check((await med.count()) === 1 && /No medicine: the wounded stay wounded/.test(await tips(med)), "End week's bar says the wounded stay wounded");
+await click('[data-door="roster"]');
+await page.waitForSelector('[data-testid="roster-cards"]');
+check((await page.locator('[data-testid="roster-cards"] [data-testid="unhealed"]').count()) >= 1, 'the Roster marks the wounded unhealed');
 await shot('medicine-roster');
 await toBase();
 
@@ -128,7 +136,7 @@ const pb = await panel.boundingBox(), sb = await page.locator('.stagecol').bound
 check(!!pb && !!sb && pb.y + pb.height <= sb.y + 1 && pb.width <= 390, 'at phone width the panel sits above the screen');
 await shot('phone-panel');
 await click('[data-testid="respanel"] .rp-head');
-await page.waitForSelector('[data-testid="respanel"] .rp-more');
+await page.waitForSelector('[data-testid="goods-table"] .rp-more');
 const docW = await page.evaluate(() => document.documentElement.scrollWidth);
 check(docW <= 391, `the details stay inside the panel, no page-wide scroll (page ${docW}px)`);
 await shot('phone-panel-open');

@@ -1,0 +1,172 @@
+/* The app frame (shell.tsx): the page grid, the top bar, the resource rail, the start screen, a rare find's card, the settings
+   drawer's pieces. Tokens only (tokens.css); the kit's parts (kit.css) draw the chips, gauges, drawers and toasts. */
+
+/* ---------------------------------------------------------------- the page */
+.app { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
+.stagewrap { max-width: 1600px; width: 100%; margin: 0 auto; padding: var(--s3) max(var(--s4), env(safe-area-inset-left, 0px)) var(--s6); }
+.stagewrap.withres { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s3); align-items: start; align-content: start; }
+.stagecol { min-width: 0; }
+
+/* ---------------------------------------------------------------- the top bar: icon and one number each, gauges for the progress resources */
+.gamebar { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: nowrap; gap: var(--s5); align-items: center; min-height: 56px;
+  padding: var(--s1) var(--s4); background: var(--dark); border-bottom: 2px solid var(--gold); box-shadow: var(--sh2); }
+.gamebar [data-tip] { cursor: default; }
+.gamebar :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--r-sm); }
+.tb-ic { font-family: "Game Emoji", var(--body); font-size: var(--i-md); line-height: 1; }
+.tb-word { font: 600 var(--t-sm) var(--body); color: var(--dark-muted); }
+
+/* the calendar medallion: the week, the season's glyph, the year's pips (the coming winter's blue while forecast) */
+.tb-cal { display: flex; align-items: center; gap: var(--s2); flex: none; }
+.tb-med { position: relative; display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--r-pill); background: var(--dark-2);
+  border: 2px solid var(--gold-l); }
+.tb-med b { font: 700 var(--t-md) var(--mono); font-variant-numeric: tabular-nums; color: var(--dark-ink); }
+.tb-sea { position: absolute; right: -6px; top: -6px; font-family: "Game Emoji", var(--body); font-size: var(--t-xs); line-height: 1; }
+.tb-sea::after { content: attr(data-glyph); } /* the season's glyph is a picture on the medallion (the tip names the season) */
+.tb-pips { display: grid; grid-template-columns: repeat(6, 8px); gap: 3px; }
+.tb-pip { position: relative; width: 8px; height: 8px; border-radius: var(--r-pill); border: 1.5px solid var(--dark-muted); }
+.tb-pip.past { background: var(--dark-muted); }
+.tb-pip.on { background: var(--gold-l); border-color: var(--gold-l); }
+.tb-pip.w { border-style: dotted; }
+.tb-cal.near .tb-pip.w { border: 1.5px solid var(--morale-l); background: var(--morale-l); }
+.tb-cal.near .tb-pip.w.on { box-shadow: 0 0 0 2px var(--gold-l); }
+
+/* Prestige (the headline) and Morale: the number over its gauge */
+.tb-block { display: grid; gap: 0; align-content: center; flex: none; color: var(--dark-ink); }
+button.tb-block { border: 0; padding: 0 var(--s1); margin: 0; background: transparent; font: inherit; text-align: left; cursor: pointer; border-radius: var(--r-sm); }
+button.tb-block:hover { background: var(--dark-2); }
+.tb-pres { min-width: 180px; }
+.tb-mor { min-width: 140px; }
+.tb-pnum { display: flex; align-items: baseline; gap: var(--s1); white-space: nowrap; line-height: 1.1; }
+.tb-pres .tb-ic { color: var(--prestige-l); font-family: var(--mono); }
+.tb-big { font: 700 var(--t-xl) var(--mono); font-variant-numeric: tabular-nums; color: var(--dark-ink); }
+.tb-big.neg { color: var(--hp-foe-l); }
+.tb-mid { font: 700 var(--t-lg) var(--mono); font-variant-numeric: tabular-nums; color: var(--dark-ink); }
+.tb-first { font: 600 var(--t-sm) var(--body); color: var(--gold-l); }
+.tb-pnum .k-d { font: 700 var(--t-sm) var(--mono); }
+.tb-mval { display: inline-flex; align-items: baseline; gap: var(--s1); }
+.tb-lvl { align-self: center; display: inline-flex; align-items: center; gap: 3px; padding: 0 var(--s2); min-height: 20px; border-radius: var(--r-pill);
+  background: var(--dark-2); border: 1.5px solid var(--gold-l); color: var(--gold-l); font: 700 var(--t-xs) var(--mono); animation: k-glow 1.6s ease-in-out infinite; }
+.tb-lvl .tb-word { font: 600 var(--t-xs) var(--body); color: var(--gold-l); }
+.tb-lg-phone { display: none; }
+.tb-block .k-gauge { min-width: 0; }
+.tb-block .k-gauge.flagged { padding-top: var(--s3); }
+.gamebar > .k-chip { flex: none; }
+.tb-end { margin-left: auto; display: flex; gap: var(--s2); align-items: center; flex: none; }
+
+/* the AI writing now: ✍ and a breathing ellipsis */
+.sh-busy { display: inline-flex; align-items: center; gap: 2px; font-family: "Game Emoji", var(--body); color: var(--gold-l); }
+.ai-dots::after { content: '…'; animation: breathe 1.2s ease-in-out infinite; }
+@keyframes breathe { 50% { opacity: .3; } }
+
+/* ---------------------------------------------------------------- the settings and options drawers */
+.sh-seg { flex-wrap: wrap; }
+.sh-seg button[aria-checked="true"] { background: var(--ink); color: var(--panel); }
+.sh-warn { font: 600 var(--t-sm) var(--body); color: var(--warn); }
+.sh-note { font: 600 var(--t-sm) var(--mono); color: var(--muted); }
+.snd { display: inline-flex; gap: var(--s2); align-items: center; }
+.snd-vol { width: 160px; accent-color: var(--gold); }
+.seed { width: 120px; font: 500 var(--t-md) var(--mono); padding: var(--s1) var(--s2); border: 1px solid var(--edge); border-radius: var(--r); background: var(--panel); color: var(--ink); }
+
+/* ---------------------------------------------------------------- the resource rail (D-0451, D-0452, D-0483, D-0484): a column left of the screen */
+.respanel { position: sticky; top: var(--res-top, 64px); width: 210px; overflow-x: hidden; max-height: calc(100vh - var(--res-top, 64px) - var(--s3)); overflow-y: auto;
+  background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); font-size: var(--t-sm); color: var(--ink); padding: var(--s1) 0; }
+.rp-rows { display: grid; }
+.rp-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: var(--s1) var(--s2); align-items: center; padding: 2px var(--s3); min-height: 28px; }
+.rp-ration { grid-template-columns: var(--i-lg) auto minmax(0, 1fr) auto auto; }
+.rp-ic { font-family: "Game Emoji", var(--body); font-size: var(--i-md); line-height: 1; }
+.rp-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.rp-n { font: 700 var(--t-sm) var(--mono); font-variant-numeric: tabular-nums; text-align: right; }
+.rp-ration .rp-n { text-align: left; }
+.rp-d { font: 600 var(--t-xs) var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rp-d.up { color: var(--ok); }
+.rp-d.down { color: var(--bad); }
+.rp-wk { font: 700 var(--t-xs) var(--mono); color: var(--bad); white-space: nowrap; }
+.rp-out { font: 700 var(--t-xs) var(--body); color: var(--panel); background: var(--bad); border-radius: var(--r-sm); padding: 0 var(--s1); }
+.rp-row.low .rp-n, .rp-row.low .rp-name { color: var(--bad); }
+.rp-goods button.rp-row, .rp-rows button.rp-row { width: 100%; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+button.rp-good { font: inherit; cursor: pointer; }
+:is(.rp-goods, .rp-rows) button.rp-row:hover, :is(.rp-goods, .rp-rows) button.rp-row:focus-visible { background: var(--brass-soft); }
+:is(.respanel, .rp-goods) button:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+.rp-tools { display: flex; justify-content: flex-end; padding: 0 var(--s2); border-bottom: 1px solid var(--hair); }
+.rp-head { display: inline-flex; align-items: center; gap: var(--s1); min-height: 28px; padding: 0 var(--s2); border: 1px solid var(--edge); border-radius: var(--r-pill);
+  background: var(--card); color: var(--ink); cursor: pointer; font: 700 var(--t-sm) var(--body); margin: var(--s1) 0; }
+.rp-head:hover { border-color: var(--gold); }
+.rp-chev { color: var(--gold); }
+.rp-goods { padding-top: var(--s1); }
+.rp-sub { font: 600 var(--t-sm) var(--body); color: var(--muted); padding: 2px var(--s3); }
+.rp-ghead { font-weight: 600; }
+.rp-arrow { display: inline-block; width: 1.1em; color: var(--gold); }
+.rp-list { display: flex; flex-wrap: wrap; gap: var(--s1); padding: var(--s1) var(--s3) var(--s2) var(--s5); }
+.rp-good.k-chip { background: var(--card); }
+.rp-good.low { border-color: var(--bad); }
+.rp-good .rp-d, .rp-good .rp-wk { margin-left: 2px; }
+.rp-note { padding: 2px var(--s3); font-size: var(--t-xs); color: var(--muted); }
+/* the per-good table in its drawer: stacked rows, never a wide table */
+.rp-table { display: grid; gap: 2px; }
+.rp-trow { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; gap: 0 var(--s2); align-items: baseline; padding: var(--s1) 0; border-bottom: 1px solid var(--hair); }
+.rp-trow.low .rp-tname, .rp-trow.low .rp-n { color: var(--bad); }
+.rp-tname { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rp-more { grid-column: 1 / -1; font-size: var(--t-xs); color: var(--muted); overflow-wrap: anywhere; line-height: 1.3; }
+.k-drawer .rp-goods { padding: 0; }
+.k-drawer .rp-sub { display: none; } /* the drawer's title says Goods */
+.k-drawer .rp-row { padding-inline: 0; }
+.k-drawer .rp-list { padding-left: var(--s4); }
+
+/* ---------------------------------------------------------------- a rare find's card (D-0426 item 4): above the screen, never over a button */
+.finds { display: grid; gap: var(--s2); margin: 0 0 var(--s3); }
+.find.k-panel { border: 2px solid var(--gold); background: var(--brass-soft); animation: k-toast-up var(--m) var(--ease); }
+.find.material.k-panel, .find.relic.k-panel { border-color: var(--prestige); }
+.find .k-ptitle { font-size: var(--t-md); }
+.find-icon { position: relative; display: inline-block; font-size: var(--i-lg); line-height: 1; }
+.find-icon .k-badge { position: absolute; right: -10px; top: -8px; }
+.find-body { display: grid; gap: 2px; min-width: 0; padding-left: var(--s6); }
+.find-where { font-size: var(--t-sm); color: var(--muted); }
+.sh-flav { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ---------------------------------------------------------------- the start screen */
+.start { min-height: 100vh; display: grid; place-items: center; padding: var(--s4); background: url(/img/ground.jpg) center bottom / cover, var(--dark); }
+.start-box { background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r-lg); padding: var(--s5) var(--s6); display: grid; gap: var(--s4);
+  justify-items: center; max-width: 480px; width: 100%; box-shadow: var(--sh2); }
+.title { font: 700 var(--t-2xl) var(--display); color: var(--ink); display: flex; align-items: center; gap: var(--s2); }
+.title-mark { font-family: "Game Emoji", var(--body); color: var(--gold); }
+.start-continue { width: 100%; justify-items: center; gap: var(--s3); }
+.sc-faces { display: flex; gap: var(--s2); }
+.sc-chips { display: flex; flex-wrap: wrap; gap: var(--s2); justify-content: center; }
+.start-continue .btn.huge { width: 100%; }
+
+/* ---------------------------------------------------------------- phone (at most 700px; checked at 420): one bar row, one ration strip */
+@media (max-width: 700px) {
+  .gamebar { gap: var(--s1); padding: var(--s1) var(--s2); min-height: 48px; justify-content: space-between; } /* s2 sides: a 3-digit Prestige delta still fits at 420 */
+  .tb-pips, .tb-lw, .tb-lg-wide { display: none; }
+  .tb-word { font-size: var(--t-xs); }
+  .tb-lg-phone { display: inline; } /* without its words the count takes the level badge's glyph, so it never reads as the ▲ change */
+  .tb-med { width: 32px; height: 32px; }
+  .tb-med b { font-size: var(--t-sm); }
+  .tb-pres, .tb-mor { min-width: 0; }
+  .tb-pnum { gap: 2px; }
+  button.tb-block { padding: 0; }
+  .tb-pnum .k-d { font-size: var(--t-xs); }
+  .tb-big, .tb-mid { font-size: var(--t-md); }
+  .tb-ic { font-size: var(--i-sm); }
+  .tb-first { font-size: var(--t-xs); max-width: 64px; overflow: hidden; text-overflow: ellipsis; }
+  .tb-block .k-gauge { --gh: 3px; }
+  .tb-block .k-gauge.flagged { padding-top: var(--s3); }
+  .tb-lvl { padding: 0 var(--s1); }
+  .gamebar > .k-chip { padding: 0 var(--s1); min-height: 24px; gap: 2px; }
+  .gamebar > .k-chip .k-n { font-size: var(--t-xs); }
+  .gamebar .k-ibtn { --bs: 36px; }
+  .tb-end { gap: var(--s1); }
+  .stagewrap { padding: var(--s2) var(--s3) var(--s6); }
+  .stagewrap.withres { grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
+  .respanel.strip { position: static; width: auto; max-height: none; overflow: visible; padding: 0; }
+  .rp-strip { display: flex; align-items: center; gap: var(--s1); padding: 2px var(--s1); }
+  .respanel.strip .rp-rows { display: flex; align-items: center; gap: var(--s1); overflow-x: auto; flex: 1 1 auto; min-width: 0; scrollbar-width: thin; }
+  .respanel.strip .rp-ration { display: inline-flex; gap: 2px; flex: none; padding: 0 var(--s1); min-height: 40px; width: auto; }
+  .respanel.strip .rp-ic { font-size: var(--i-sm); }
+  .respanel.strip .rp-head { flex: none; min-height: 36px; margin: 0; }
+  .respanel.strip [data-testid="goods-btn"] { flex: none; }
+  .start-box { padding: var(--s4); }
+}
+/* the coming winter's first week carries a ❄ (an icon, drawn by CSS so the bar's text stays its numbers) */
+.tb-pip.flag::after { content: '❄'; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font: var(--t-xs)/1 "Game Emoji", var(--body); color: var(--dark-muted); }
+.tb-cal.near .tb-pip.flag::after { color: var(--dark); }

@@ -12,22 +12,22 @@
 import { P } from '../params';
 import { START_RESEARCH } from '../data';
 import type { BaseState, BuildingState, GameState } from '../types';
-import { activeNodes, buildingMods, fitsSlot, relicIn } from './rules';
+import { activeNodes, activeTier, buildingMods, fitsSlot, relicIn } from './rules';
 import { makeBuilding } from './actions';
 export type { BoostView, SlotFit } from './actions';
 export type { FedShares } from './week';
 import { dropLessons } from './training';
 import { dropLoans } from '../contracts/read';
 
-export { applyBaseCommand, awayCost, baseChoices, boostText, boostTotals, boostView, paybackText, dreadStatus, fitLines, slotFits, housingFull, buildable, hashAsk, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unstaffedNeeds } from './actions';
-export { SHORTAGE_RULE, accessLock, hasAccess, isConsumed, noFed, rationItems, liftDims, recountPrestige, runHomeWork, consumeNeeds, needsShort, setMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeOutput } from './week';
+export { SPARE_PLOTS, applyBaseCommand, awayCost, baseChoices, basePlots, boostText, boostTotals, boostView, paybackText, dreadStatus, fitLines, slotFits, housingFull, buildable, hashAsk, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unplacePreview, unstaffedNeeds } from './actions';
+export { SHORTAGE_RULE, accessLock, hasAccess, isConsumed, noFed, rationItems, liftDims, recountPrestige, runHomeWork, consumeNeeds, needsShort, setMorale, roomRelicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeOutput } from './week';
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './outline';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './outline';
 export { claimRungs, nextRung, rung, rungAt, rungFor, rungsPaid } from './ladder';
 export type { Rung, RungKind, RungView } from './ladder';
 export { activeNodes, activeSlots, activeTier, nodeEffs, canWork, costText, ownGoods, pay, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW,
   askText, fitsSlot, slotAsk, slotUnit, syncWorn, unfitText } from './rules';
-export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, placesLeft, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
+export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
 export type { LessonStatus } from './training';
 export { RELIC_NODE, baseSlots, boostCost, boostFactor, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, isHousing, isProduction, needItems, nodeCost, treeOf, unitWork, NEED_OF } from './tree';
 export type { Cost } from './tree';
@@ -40,7 +40,7 @@ export function newBase(): BaseState {
   P.start.buildings.forEach((b, i) => { buildings[b] = makeBuilding(b, i); });
   return {
     buildings, research: [...START_RESEARCH], relicSlots: false,
-    lessons: [], prestige: { held: 0, entries: [], sources: {} }, noAccess: {}, flows: {}, output: {}, made: {}, madePlain: {}, madeMore: {},
+    lessons: [], prestige: { held: 0, entries: [], sources: {} }, noAccess: {}, flows: {}, output: {}, made: {}, madePlain: {}, madeMore: {}, starved: {},
   };
 }
 
@@ -59,6 +59,12 @@ export const resting = (s: GameState, unit: string): boolean => { const j = jobO
 /** Free rooms (mercs) and cells (thralls): the roster caps (D-0300: each room +1 max mercs, each cell +1 max thralls, D-0428). */
 export const freeRooms = (s: GameState): number => (s.base.buildings.Dormitory?.rooms.length ?? 0) - s.roster.mercs.length;
 export const freeCells = (s: GameState): number => (s.base.buildings['Captive Quarters']?.rooms.length ?? 0) - s.roster.thralls.length;
+/** The most rooms (Dormitory) or cells (Captive Quarters) the building's research step allows (P.base.dormRooms / P.base.cells), for both UIs; 0 if not built. */
+export function housingCap(s: GameState, name: 'Dormitory' | 'Captive Quarters'): number {
+  const h = s.base.buildings[name];
+  if (!h) return 0;
+  return (name === 'Dormitory' ? P.base.dormRooms : P.base.cells)[activeTier(activeNodes(s, h))] ?? h.rooms.length;
+}
 /** A unit's Morale (a thrall's Terror) as last set at End week, for the roster's level gate (D-0298, D-0299). */
 export const moraleOf = (s: GameState, unit: string): number => [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === unit)?.morale ?? 0;
 

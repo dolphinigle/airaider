@@ -20,7 +20,10 @@ vi.mock('../src/engine/fight', async orig => ({
 import { choices, maxHp, newGame, P, step } from '../src/engine';
 import type { GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
-import { advanceRun, checkPreview, startRun } from '../src/engine/quest';
+import { advanceRun, checkChance, checkPreview, checker, startRun } from '../src/engine/quest';
+import { living } from '../src/engine/quest/run';
+import { chance } from '../src/engine/rng';
+import { renderScreen } from '../src/cli/screen';
 import { SKILL_ATTR } from '../src/engine/data/content';
 
 /** A run on a 3-fight, 0-check quest with the first two mercs. */
@@ -123,5 +126,96 @@ describe('injuries and HP in a run (quests.md "Injuries and healing")', () => {
     const run = s.quest.run!;
     expect(run.result).toBe('wipe');
     expect(run.banked.gold).toBe(10);
+  });
+});
+
+describe('the run keeps each check as it resolved (the Reward screen\'s checks summary)', () => {
+  /** run2 with a check in front: pass grows, fail ends the quest. */
+  function withCheck(seed: number): ReturnType<typeof run2> {
+    const r = run2(seed);
+    r.s.quest.run!.quest.nodes.unshift({ kind: 'check', skill: 'Nature', pass: { kind: 'grow', amount: 5 }, fail: { kind: 'fail', amount: 0 }, drop: null });
+    return r;
+  }
+
+  it('a check records node, skill, merc, odds and pass, from the same draw the run used; rng advances exactly as the check alone draws', () => {
+    let seen = { pass: false, fail: false };
+    for (let seed = 1; seed < 60 && !(seen.pass && seen.fail); seed++) {
+      const { s } = withCheck(seed);
+      const run = s.quest.run!, m = checker(living(s, run), 'Nature')!, p = checkChance(m, 'Nature', run.quest.level);
+      const rng = [...s.rng] as typeof s.rng, expected = chance(rng, p); // the one draw the check makes
+      const ev: import('../src/engine/types').GameEvent[] = [];
+      advanceRun(s, ev);
+      expect(s.rng).toEqual(rng); // the record adds no draw
+      const c = run.checks!;
+      expect(c).toHaveLength(1);
+      expect(c[0]).toEqual({ node: 0, skill: 'Nature', unit: m.id, chance: p, pass: expected, ends: !expected });
+      const e = ev.find(x => x.t === 'check');
+      expect(e && e.t === 'check' && e.passed).toBe(expected);
+      expect(run.result).toBe(expected ? null : 'failed');
+      seen = { pass: seen.pass || expected, fail: seen.fail || !expected };
+    }
+    expect(seen).toEqual({ pass: true, fail: true });
+  });
+
+  it('a replay of the same seed and commands gives the same run, checks included; the Reward screen prints the Checks line', () => {
+    const play = () => {
+      const { s } = withCheck(7);
+      fight.script = [];
+      return step(s, choices(s).find(x => x.id === 'goall')!.cmd).state;
+    };
+    const a = play(), b = play();
+    expect(a.quest.run!.checks).toEqual(b.quest.run!.checks);
+    expect(a.rng).toEqual(b.rng);
+    expect(a.quest.run!.log).toEqual(b.quest.run!.log);
+    const c = a.quest.run!.checks![0]!, name = a.roster.mercs.find(m => m.id === c.unit)!.name;
+    expect(a.phase).toBe('reward');
+    expect(renderScreen(a, choices(a))).toContain(`Checks: 🌿 Nature ${name} ${Math.round(c.chance * 100)}% ${c.pass ? 'passed' : 'failed'}`);
+  });
+
+  it('an old save\'s run with no checks field still renders the Reward screen', () => {
+    const { s } = run2(45);
+    delete s.quest.run!.checks;
+    fight.script = [];
+    const r = step(s, choices(s).find(x => x.id === 'goall')!.cmd).state;
+    expect(r.quest.run!.checks).toBeUndefined();
+    expect(renderScreen(r, choices(r))).not.toContain('Checks:');
+  });
+});
+
+describe('restClear: the rest-of-quest odds both run screens show (the fights left times the quest-ending checks ahead)', () => {
+  /** run2 (3 fights) with a quest-ending check after each of the first two fights. */
+  function gated(seed: number): ReturnType<typeof run2> {
+    const r = run2(seed), nodes = r.s.quest.run!.quest.nodes;
+    const ck = (skill: 'Nature') => ({ kind: 'check' as const, skill, pass: { kind: 'grow' as const, amount: 5 }, fail: { kind: 'fail' as const, amount: 0 }, drop: null });
+    nodes.splice(2, 0, ck('Nature')); // fight, fight, check, fight
+    nodes.splice(1, 0, ck('Nature')); // fight, check, fight, check, fight
+    return r;
+  }
+
+  it('counts every quest-ending check after the next node, the next one apart; the CLI run line prints the same figure', async () => {
+    const { restClear } = await import('../src/engine/quest');
+    const { restOfRun } = await import('../src/engine/fight');
+    const { FIGHT_EXTRAS } = await import('../src/cli/screens/fight');
+    const { s } = gated(7);
+    const run = s.quest.run!, pv = checkPreview(s, run.quest, run.squad);
+    const both = pv.filter(c => c.failsQuest).reduce((p, c) => p * c.chance, 1);
+    expect(pv).toHaveLength(2);
+    expect(both).toBeLessThan(1);
+    expect(both).toBeGreaterThan(0);
+    const atFight = restClear(s);
+    expect(atFight.check).toBeNull();
+    expect(atFight.gate).toBeCloseTo(both);
+    expect(atFight.clear).toBeCloseTo(restOfRun(s)!.win * both);
+    const line = FIGHT_EXTRAS.run!(s).join('\n');
+    expect(line).toContain(`clear the rest: ${Math.round(atFight.clear! * 100)}%`);
+    expect(line).toContain(`the checks ahead that end it pass ${Math.round(both * 100)}%`);
+    run.at = 1; // the next node is the first check: it reads apart, the gate is the second check only
+    const atCheck = restClear(s);
+    expect(atCheck.check).toEqual(pv[0]);
+    expect(atCheck.gate).toBeCloseTo(pv[1]!.chance);
+    expect(atCheck.clear).toBeCloseTo(restOfRun(s)!.win * pv[1]!.chance);
+    expect(FIGHT_EXTRAS.run!(s).join('\n')).toContain(`then clear the rest: ${Math.round(atCheck.clear! * 100)}%`);
+    run.at = 4; run.result = 'win';
+    expect(restClear(s)).toEqual({ check: null, gate: 1, clear: null, rest: null });
   });
 });

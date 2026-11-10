@@ -1,0 +1,56 @@
+/* Unknowns (Unknowns.tsx; ui-language.md): the ticket shelf, the recruit coach's met cards, the Sell drawer's rows. Tokens only. */
+
+.un { display: grid; gap: var(--s4); }
+
+/* the shelf: standing ticket cards on a plank */
+.un-shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3); align-items: end;
+  padding: var(--s3) var(--s3) var(--s4); background: var(--sunk); border-radius: var(--r-lg) var(--r-lg) var(--r-sm) var(--r-sm);
+  border-bottom: 8px solid var(--dark-2); box-shadow: inset 0 -2px 0 var(--edge); }
+.un-shelf.none { display: flex; justify-content: center; min-height: 120px; align-items: center; }
+.un-src { display: inline-flex; gap: var(--s5); font-size: var(--i-xl); font-family: "Game Emoji", var(--body); line-height: 1; opacity: .8; }
+.un-tk { position: relative; display: grid; justify-items: center; gap: var(--s2); padding: var(--s5) var(--s2) var(--s2); min-width: 0;
+  background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); text-align: center; }
+.un-tk .chips { justify-content: center; }
+.un-tk.rare { border: 2px solid var(--focus); box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus) 35%, transparent), var(--sh1); }
+.un-no { position: absolute; top: var(--s1); left: var(--s2); font: 700 var(--t-xs) var(--mono); color: var(--muted); }
+.un-rare { position: absolute; top: var(--s1); right: var(--s1); }
+.un-kind { font-size: var(--i-xl); line-height: 1; font-family: "Game Emoji", var(--body); cursor: help; }
+.un-tfoot { display: flex; align-items: center; justify-content: center; gap: var(--s2); margin-top: auto; }
+.un-all .btn { box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus) 45%, transparent), 0 3px 0 var(--dark-2); animation: un-glow 2.2s ease-in-out infinite; }
+@keyframes un-glow { 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--focus) 25%, transparent), 0 3px 0 var(--dark-2); } }
+
+/* the recruit coach */
+.un-metlist { display: grid; gap: var(--s3); }
+.un-mh { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.un-mh .k-ptitle { margin: 0 var(--s2) 0 0; }
+.un-met { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: var(--s4); align-items: start; padding: var(--s3);
+  background: var(--card); border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh1); }
+.un-met.cap { border-color: var(--terror); }
+.un-splash { width: 100%; aspect-ratio: 3 / 4; border-radius: var(--r); background: radial-gradient(circle at 50% 40%, var(--panel), var(--sunk)); }
+.un-mbody { display: grid; gap: var(--s2); align-content: start; min-width: 0; }
+.un-mhead { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.un-mname { font: 700 var(--t-lg) var(--display); }
+.un-lv { display: inline-grid; place-items: center; min-width: 28px; height: 28px; padding: 0 var(--s1); border-radius: var(--r-pill); background: var(--dark); color: var(--dark-ink); font: 700 var(--t-sm) var(--mono); }
+.un-capi { font-size: var(--i-md); color: var(--terror); }
+.un-abils { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
+.un-abl { font-size: var(--i-sm); color: var(--muted); }
+.un-weak .ic { transform: scale(.8); }
+.un-attrs { display: inline-flex; flex-wrap: wrap; gap: var(--s1); cursor: help; }
+.un-attr { display: inline-flex; align-items: center; gap: var(--s1); min-height: 28px; padding: 0 var(--s2); border: 1px solid var(--edge); border-radius: var(--r-pill); background: var(--panel); }
+.un-attr span { font-family: "Game Emoji", var(--body); font-size: var(--i-sm); }
+.un-attr b { font: 700 var(--t-sm) var(--mono); }
+.un-acts { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin-top: var(--s1); }
+.un-acts .btn.big { min-height: 44px; padding: var(--s2) var(--s4); font-size: var(--t-md); }
+
+/* the Sell drawer */
+.un-slist { display: grid; gap: var(--s2); }
+.un-srow { display: flex; align-items: center; gap: var(--s2); padding: var(--s2); border: 1px solid var(--edge); border-radius: var(--r); background: var(--card); }
+.un-sic { font-family: "Game Emoji", var(--body); font-size: var(--i-md); }
+.un-sname { flex: 1; min-width: 0; font-weight: 600; overflow-wrap: anywhere; }
+
+@media (max-width: 700px) {
+  .un-shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); padding: var(--s2) var(--s2) var(--s3); }
+  .un-met { grid-template-columns: 112px minmax(0, 1fr); gap: var(--s3); }
+  .un-acts .btn.big { flex: 1 1 auto; }
+}
+@media (prefers-reduced-motion: reduce) { .un-all .btn { animation: none; } }

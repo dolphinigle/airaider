@@ -12,7 +12,7 @@ import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, We
 import { consumeNeeds, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, NEED_BUILDING, type LeaveNeed } from '../data';
-import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary } from '../stock';
+import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
 import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
@@ -24,7 +24,7 @@ import { clone, err, idNum } from '../util';
 import { P } from '../params';
 
 export { weekPlan } from './plan';
-export type { PlanFix, PlanKind, PlanRow, PlanWarning, WeekPlan } from './plan';
+export type { PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan } from './plan';
 
 export interface WeekPreview {
   wages: number;
@@ -34,8 +34,12 @@ export interface WeekPreview {
   fed: FedShares;          // D-0426, D-0449: each merc's projected share of its Food and of its Drink basket this week (1 fed; below P.food.fedShare short)
 }
 
-/** D-0350: resolve deterministic home work/upkeep on a copy; quest rewards and casualties remain unknown. */
-export function previewWeek(s: GameState): WeekPreview {
+/** The projected copy previewWeek reads (and week/views.ts, which adds setMorale on it): `away` the squad when the plan is full;
+ *  `ranEff` each building's efficiency as this week's work runs (after liftDims, before the recount resets it). */
+export interface HomeProjection { projected: GameState; away: string[]; fed: FedShares; wages: number; ranEff: Record<string, number> }
+/** D-0350: resolve deterministic home work/upkeep on a copy (homeComing, liftDims, home work, the Prestige recount, consumption,
+ *  wages); quest rewards and casualties remain unknown. The state passed in is never changed and no s.rng draw reaches it. */
+export function projectHome(s: GameState): HomeProjection {
   const projected = { ...clone({ ...s, history: [] }), history: s.history };
   const q = s.quest.board.find(q => q.id === s.quest.plan.quest);
   const away = q && s.quest.plan.squad.length === q.size ? s.quest.plan.squad : [];
@@ -43,11 +47,19 @@ export function previewWeek(s: GameState): WeekPreview {
   const ev: GameEvent[] = [];
   homeComing(projected, [], ev);
   liftDims(projected, away);
+  const ranEff: Record<string, number> = {};
+  for (const b of Object.values(projected.base.buildings)) ranEff[b.name] = b.eff;
   runHomeWork(projected, away, ev);
   recountPrestige(projected, ev);
   const fed = noFed();
   consumeNeeds(projected, ev, fed);
   const wages = payWages(projected, ev);
+  return { projected, away, fed, wages, ranEff };
+}
+
+/** D-0350: resolve deterministic home work/upkeep on a copy; quest rewards and casualties remain unknown. */
+export function previewWeek(s: GameState): WeekPreview {
+  const { projected, fed, wages } = projectHome(s);
   return {
     fed, wages, gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
     prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, details: projected.base.prestige.sourceDetails ?? {}, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
@@ -169,7 +181,7 @@ export function settle(s: GameState, ev: GameEvent[]): void {
  * step 1 banks the ended run. Writes s.report and one s.history line; the week advances on leaving the report (startNextWeek).
  */
 export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void {
-  const gold0 = s.gold, morale0 = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.morale]));
+  const gold0 = s.gold, stock0 = { ...s.stock }, morale0 = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.morale]));
   if (away.length && s.quest.run?.result) bankRun(s, ev); // 1. the quest's rewards banked (D-0305)
   const homeLines = homeComing(s, away, ev);      // 2. HP full, injuries stay (D-0305); no medicine in stock: no HP heals (D-0451)
   const gone = [...away, ...loanedOut(s).filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
@@ -188,12 +200,14 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const made: Record<string, number> = {};
   for (const w of work) for (const [g, n] of Object.entries(w.made)) made[g] = (made[g] ?? 0) + n;
   const run = away.length ? s.quest.run : null;
+  const net: Record<string, number> = {}; // the designer (2026-11-09): the report's overall plus and minus of each good
+  for (const g of new Set([...Object.keys(stock0), ...Object.keys(s.stock)])) { const d = (s.stock[g] ?? 0) - (stock0[g] ?? 0); if (Math.abs(d) > 1e-9) net[g] = d; }
   const report: WeekReport = {
     week: s.week,
     quest: run ? { quest: run.quest.id, title: run.quest.title, outcome: run.result ?? '' } : null,
-    bubbles: [], work, made, used,
+    bubbles: [], work, made, used, net,
     morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
-    wages, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
+    wages, gold: { before: gold0, after: s.gold }, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
     lines: [`Gold ${gold0} → ${s.gold}.`, ...homeLines, ...hungerLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
@@ -305,7 +319,7 @@ const lastsWeeks = (stock: number, change: number): number | null => (change < -
 /** D-0451, D-0452: out, or emptied within P.food.lowWeeks at this week's change (the GUI's red, the text UI's LOW). */
 const isLow = (stock: number, weeks: number | null): boolean => stock <= 1e-9 || (weeks != null && weeks <= P.food.lowWeeks);
 
-export interface GoodLine { good: string; tier: number; stock: number; made: number; used: number; net: number; after: number; weeks: number | null; low: boolean; madeAt: string }
+export interface GoodLine { good: string; tier: number; stock: number; made: number; used: number; net: number; after: number; weeks: number | null; low: boolean; madeAt: string; usedAt: string }
 export interface StockGroupView { name: string; total: number; change: number; weeks: number | null; low: boolean; goods: GoodLine[] }
 /**
  * D-0348, D-0451, D-0452: the stock as both UIs show it: every good in stock or in this week's forecast (previewWeek: made, used, net,
@@ -319,7 +333,7 @@ export function stockView(s: GameState, expected: WeekPreview | null = previewWe
     .sort((a, b) => (GOODS[a]?.tier ?? 9) - (GOODS[b]?.tier ?? 9) || a.localeCompare(b))
     .map((good): GoodLine => {
       const x = f.get(good), stock = s.stock[good] ?? 0, net = x?.net ?? 0, weeks = lastsWeeks(stock, net);
-      return { good, tier: GOODS[good]?.tier ?? 0, stock, made: x?.made ?? 0, used: x?.used ?? 0, net, after: x?.after ?? stock, weeks, low: (x?.used ?? 0) > 0 && isLow(stock, weeks), madeAt: madeAt(good) };
+      return { good, tier: GOODS[good]?.tier ?? 0, stock, made: x?.made ?? 0, used: x?.used ?? 0, net, after: x?.after ?? stock, weeks, low: (x?.used ?? 0) > 0 && isLow(stock, weeks), madeAt: madeAt(good), usedAt: usedAt(s, good) };
     });
   const groups = stockSummary(s).map((g): StockGroupView => {
     const change = g.goods.reduce((a, x) => a + (f.get(x.name)?.net ?? 0), 0), weeks = lastsWeeks(g.total, change);

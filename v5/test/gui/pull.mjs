@@ -42,31 +42,35 @@ const grey = async name => { await page.evaluate(() => { document.documentElemen
 
 // ---- Unknowns: chips, star rows, flavor, tooltip, Icon key
 await load('pull-unknowns.json', '.tile');
-await click('.door:has-text("Unknowns")');
-await page.waitForSelector('text=to reveal');
-check((await page.locator('.tline').count()) === 8, 'eight Unknowns, each as a ticket line');
-check((await page.locator('.tline .ln').count()) >= 8, 'lean chips on the tickets');
-check((await page.locator('.tline .sr').count()) >= 8, 'every ticket star is a star row');
-check((await page.locator('.tline .tflav').count()) === 8 && !/flavor/i.test(await page.locator('main').innerText()), 'an italic flavor line under each ticket, never labelled');
-check((await page.locator('.ln.base').count()) === 2, 'the two Material tickets show their base star chip');
-await page.locator('.tline .ln').nth(1).hover();
+await click('[data-door="unknowns"]');
+await page.waitForSelector('.k-stitle:text-is("Unknowns")'); // the crumb ("8 to reveal") is gone: the title
+const TK = '[data-testid="shelf-ticket"]'; // the UI pass: the Unknowns are standing ticket cards on a shelf
+check((await page.locator(TK).count()) === 8, 'eight Unknowns, each a ticket card on the shelf');
+check((await page.locator(`${TK} .ln`).count()) >= 8, 'lean chips on the tickets');
+check((await page.locator(`${TK} .sr`).count()) >= 8, 'every ticket star is a star row');
+check((await page.locator(`${TK} .un-kind`).evaluateAll(els => els.filter(e => (e.dataset.tip ?? '').split('\n').length >= 3).length)) === 8 && !/flavor/i.test(await page.locator('main').innerText()), 'each ticket\'s flavor, value and origin in its kind icon\'s tip, never labelled');
+check((await page.locator(`${TK}[data-kind="material"] .sr[data-tip^="Base star"]`).count()) === 2, 'the two Material tickets show their base star');
+await page.locator(`${TK} .ln`).nth(1).hover();
 await page.waitForTimeout(150);
 const tip = await page.locator('#tip').innerText().catch(() => '');
 check(/(Skill|Battle skill|Race|Gender|Body trait|Material Type|Element|Style|Attribute|No leans)/.test(tip), `a chip's tooltip names its group (${tip.replace(/\n/g, ' / ')})`);
 await shot('unknowns');
 await grey('unknowns-grey');
 await click('button:has-text("Icon key")');
-await page.waitForSelector('.keyov');
-check((await page.locator('.keyov .kitem').count()) > 100, 'the Icon key lists every icon');
+await page.waitForSelector('[data-testid="icon-key"]');
+check((await page.locator('[data-testid="icon-key"] .kitem').count()) > 100, 'the Icon key lists every icon');
+check((await page.locator('.k-modal[data-testid="icon-key"]').count()) === 1, 'the Icon key opens on the kit Modal');
 await shot('icon-key', false);
 await page.keyboard.press('Escape');
+await page.waitForTimeout(100);
+check((await page.locator('[data-testid="icon-key"]').count()) === 0, 'Esc closes the Icon key');
 
 // ---- the multi-pull
-await click('button:has-text("Meet and identify all")');
+await click('[data-testid="rvall"] button');
 await page.waitForSelector('[data-testid="pull-grid"]');
 const cards = page.locator('[data-testid="pull-grid"] .rcard');
 check((await cards.count()) === 8, 'the result screen deals eight cards');
-check(/Ticket #1/.test(await cards.first().innerText()), 'a face-down card shows its ticket number');
+check(/#1\b/.test(await cards.first().innerText()), 'a face-down card shows its ticket number');
 await shot('pull-facedown', false);
 await page.waitForTimeout(1600);
 await shot('pull-flipping', false);
@@ -74,7 +78,7 @@ await click('button:has-text("Skip")');
 await page.waitForSelector('[data-testid="pull-summary"]');
 check((await page.locator('.rcard[data-flipped="yes"]').count()) === 8, 'Skip flips every card');
 check((await page.locator('.rcard .bestlab').count()) === 1, 'one card is the best of the pull');
-check(/From ticket #\d/.test(await cards.first().innerText()) && /Ticket promised/i.test(await cards.first().innerText()), 'a flipped card says which ticket it came from and what it promised');
+check(/#\d/.test(await cards.first().innerText()) && (await cards.first().locator('.front .pc-prom .ln').count()) > 0, 'a flipped card shows which ticket it came from and what it promised');
 check((await page.locator('.rcard .ln.hit, .rcard .ln.miss').count()) > 0, 'hits ticked and misses struck on the cards');
 await page.waitForTimeout(900);
 await page.evaluate(() => document.querySelector('.pullov')?.scrollTo(0, 0));
@@ -86,28 +90,28 @@ await page.evaluate(() => document.querySelector('.pullov')?.scrollTo(0, 0));
 await shot('pull-result-420', false);
 await noScroll('the result screen at 420 px');
 await page.setViewportSize({ width: 1366, height: 900 });
-await click('[data-testid="pull-summary"] button:has-text("Keep")');
+await click('[data-testid="pull-summary"] [data-testid="pull-close"]');
 await page.waitForSelector('[data-testid="pull"]', { state: 'detached' });
-check((await page.locator('.metcard').count()) === 6, 'Keep closes it; the six Strangers met wait on Unknowns');
+check((await page.locator('[data-testid="met-card"]').count()) === 6, 'Meet them closes it; the six Strangers met wait on Unknowns');
 await shot('unknowns-met');
 
 // ---- a merc card's and the Forge's star rows
 await load('pull-unknowns.json', '.tile');
-await click('.door:has-text("Roster")');
-await page.waitForSelector('.tbl');
+await click('[data-door="roster"]');
+await page.waitForSelector('[data-testid="roster-card"]');
 await shot('roster');
-await click('.tbl tbody tr >> nth=0');
+await click('[data-testid="roster-card"] .k-pc.press >> nth=0');
 await page.waitForSelector('h2 .sr');
 check(true, 'the merc card shows the unit star as a star row');
 await shot('merc-card');
 
 // ---- the Market: wares with chips and the pull button
 await load('pull-unknowns.json', '.tile');
-await click('.door:has-text("Market")');
+await click('[data-door="market"]');
 await page.waitForSelector('[data-testid="market-pull"]');
-check((await page.locator('.tbl .tline').count()) > 0, 'the Market lists its Unknown wares as ticket lines');
+check((await page.locator('[data-testid="ware-ticket"]').count()) > 0, 'the Market lists its Unknown wares as ticket cards');
 await shot('market');
-const buy = page.locator('tr:has(.tline) button:has-text("Buy")').first();
+const buy = page.locator('[data-testid="ware-ticket"] button:not([disabled])').first();
 if (await buy.count()) { await buy.click(); await page.waitForTimeout(200); }
 await click('[data-testid="market-pull"] button:has-text("Pull all")');
 await page.waitForSelector('[data-testid="pull-grid"]');
@@ -115,14 +119,14 @@ await click('button:has-text("Flip all")');
 await page.waitForSelector('[data-testid="pull-summary"]', { timeout: 10000 });
 check(true, 'the Market opens the pull and Flip all flips every card');
 await shot('market-pull', false);
-await click('[data-testid="pull-summary"] button:has-text("Keep")');
+await click('[data-testid="pull-summary"] [data-testid="pull-close"]');
 await page.waitForSelector('[data-testid="pull"]', { state: 'detached' });
 
 // ---- the careful single reveal
 await load('pull-one.json', '.tile');
-await click('.door:has-text("Unknowns")');
-await page.waitForSelector('text=to reveal');
-await click('button:has-text("Meet")');
+await click('[data-door="unknowns"]');
+await page.waitForSelector('.k-stitle:text-is("Unknowns")'); // the crumb ("8 to reveal") is gone: the title
+await click('[data-testid="shelf"] [data-testid^="rv"] button');
 await page.waitForSelector('[data-testid="careful-frames"]');
 check((await page.locator('.frame').count()) === 1, 'the careful reveal starts with one step');
 await click('button:has-text("Next")');
@@ -131,38 +135,38 @@ check((await page.locator('.frame').count()) === 3, 'Next shows the next step');
 await shot('careful-steps', false);
 await click('.cbox button:has-text("Skip")');
 await page.waitForSelector('.finalcard');
-check((await page.locator('.frame .dist').count()) >= 1, 'a floor\'s odds show where the lean landed');
+check((await page.locator('.frame[data-k="floor"][data-tip*="%"]').count()) >= 1, 'a floor\'s odds show where the lean landed (its step\'s tip)');
 await page.waitForTimeout(600);
 await shot('careful-done', false);
-await click('.cbox button:has-text("Keep")');
+await click('.cbox [data-testid="pull-close"]');
 await page.waitForSelector('[data-testid="pull"]', { state: 'detached' });
 
 // ---- the Reward's drops as one pull
-await load('pull-reward.json', 'text=Brought home');
-check((await page.locator('.drops .tline').count()) === 3, 'the Reward lists its three drops as ticket lines');
+await load('pull-reward.json', '[data-testid="loot"]');
+check((await page.locator('[data-testid="loot"] [data-testid="ticket-card"]').count()) === 3, 'the Reward lists its three drops as face-down ticket cards');
 await shot('reward');
-await click('button:has-text("Pull all")');
+await click('[data-testid="loot"] button:has-text("Open all")');
 await page.waitForSelector('[data-testid="pull-grid"]');
 await click('button:has-text("Skip")');
 await page.waitForSelector('[data-testid="pull-summary"]');
 check((await page.locator('.rcard').count()) === 3, 'the week\'s drops open as one pull of three');
 await shot('reward-pull', false);
-await click('[data-testid="pull-summary"] button:has-text("Keep")');
+await click('[data-testid="pull-summary"] [data-testid="pull-close"]');
 
 // ---- the Forge
 await load('pull-unknowns.json', '.tile');
-await click('.door:has-text("Unknowns")');
-await page.waitForSelector('text=to reveal');
-await click('button:has-text("Meet and identify all")');
+await click('[data-door="unknowns"]');
+await page.waitForSelector('.k-stitle:text-is("Unknowns")'); // the crumb ("8 to reveal") is gone: the title
+await click('[data-testid="rvall"] button');
 await page.waitForSelector('[data-testid="pull-grid"]');
 await click('button:has-text("Skip")');
-await click('[data-testid="pull-summary"] button:has-text("Keep")');
-await click('button:has-text("base")');
-const forge = page.locator('.door:has-text("Forge")');
+await click('[data-testid="pull-summary"] [data-testid="pull-close"]');
+await click('.shead button:has-text("←")'); // ← Back (its destination in the tip)
+const forge = page.locator('[data-door="forge"]');
 if (await forge.count()) {
   await forge.first().click();
   await page.waitForTimeout(300);
-  const pickM = page.locator('.matcard').first();
+  const pickM = page.locator('[data-testid="forge-mat"]').first();
   if (await pickM.count()) { await pickM.click(); await page.waitForTimeout(300); }
   check((await page.locator('.sr').count()) > 0, 'the Forge shows its stars as star rows');
   await shot('forge');

@@ -1,230 +1,372 @@
-// Merc card (D-0298, D-0319, D-0320; the mock's S.merc, the character sheet look): the splash and its six poses (the fixed set's
-// sheet for its race, gender and top skill, D-0327); name, star, level, backstory; XP and the Level up click gated by Morale;
-// HP, wage, Morale; five attributes with their small effects; battle skills (star, level, cap, ability, its mods, the combat
-// sheet) and weak abilities (D-0331: base skill, its level, half power); skills, battle and work (D-0332: battle, common or specific by row
-// colour; star, level, cap, attribute and the level it works at); traits by kind; injuries; room and relic; Dismiss. Thralls
-// use the same card (Terror for Morale). D-0427 removed the kit and its locker; Materials are forged at the Smithy's forge.
+// Merc card as a hero sheet (D-0298, D-0319, D-0320; ui-language.md: one key number, the level bar with the Morale target, tips
+// for every source). The splash column (sticky; the poses play as an idle animation, the strip on tap); the sheet: the level Badge,
+// who icons and the ⚔ Power emblem (a captive: its 💰 price); the level block (XP, Morale toward the next level with its target
+// tick and this week's ghost, Level up or the missing piece); vitals; five attribute tiles; ability tiles (weak ones half size);
+// one bar a skill with its ⬆ star-up; traits and injuries as an icon grid; the room (cell) and equipped relic sockets; Dismiss and
+// every other listed choice in the ⋯ menu. Thralls use the same card (Terror for Morale). Numbers come from engine reads
+// (levelGate, levelUpPreview, moraleParts, xpBar, skillBar, power, fightMerc, attrText, attrEffects, starUpRows, costView, hungerStatus, captivePrice).
 
 import { useState } from 'react';
-import type { Choice, Merc } from '../../engine/types';
-import { ABILITIES, ATTRS, COMMON_SKILLS, TRAIT_ATTRS, isBattleSkill, type Attr, type SkillName } from '../../engine/data';
+import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
+import { ABILITIES, ATTRS, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import {
-  P, hungerStatus, abilityLevel, attrFrom10, attrTenths, attrBonus, signedTenths, tenths, captiveStatus, effLevel, findCaptive, fightMerc, levelWhy, maxHp, modLabel, power, skillAttr, skillBar, starCap, starText, trainedLevel, wage, worthOf, xpBar, xpToNext,
-  unitStar, starUpOpen, starUpRows,
+  P, ELEMENT_GLYPH, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
+  findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
+  tenths, trainedLevel, unitStar, voiceExamples, wage, worthOf, type StarUpRow,
 } from '../../engine/index';
-import { SKILL_ICON, byId, findChoice, pct, r1 } from '../look';
-import { ChoiceBtn, Profile, Face, Poses, Splash, Stars } from '../ui';
-import { ScreenHead } from './common';
-import { jobText } from './Board';
-import { ATTR_DOES, ATTR_ICON, RelicSlot, Rest, traitIcon, unitOf } from './parts';
-import { WhoIcons } from '../icons';
+import { MOD } from '../../ai/prompts/common';
+import { SKILL_ICON, byId, mercImg, pct, r1, type Pose } from '../look';
+import { ChoiceBtn, Splash, type Send } from '../ui';
+import { StarRow, TraitIcon } from '../icons';
+import { Badge, Chip, Cost, Gauge, IconBtn, Popover, ScreenHead, Slot, num, tip } from '../kit';
+import { ATTR_DOES, ATTR_ICON, RelicSocket, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
+import './merc.css';
 
-const round1 = (x: number): number => Math.round(x * 10) / 10;
-/** D-0457: an attribute's value, one decimal (the engine's tenths divided once here), and the relic's part on its own line: "11.3", "11.8 with the relic". */
-function AttrValue({ m, a }: { m: Merc; a: Attr }) {
-  const own = attrTenths(m, a, false), all = attrTenths(m, a);
-  return <><b className="mono">{tenths(own)}</b>{all !== own ? <small>{tenths(all)} with the relic</small> : null}</>;
-}
+type Cs = { s: GameState; cs: Choice[]; send: Send };
 const sign = (x: number): string => (x > 0 ? `+${x}` : x < 0 ? `−${Math.abs(x)}` : '±0');
+const round1 = (x: number): number => Math.round(x * 10) / 10;
+/** The Morale (Terror) gauge's display scale: the target tick inside the bar, at 80% when the need is the largest number (as the portrait bars). */
+const gateMax = (need: number | null, a: number, b: number): number => Math.max(1, need ?? 0, a, b) * 1.25;
+/** Ability mods as icons (display only; the words from the AI prompts' MOD table go in the tip). */
+const MOD_ICON: Record<string, string> = {
+  Potent: '💥', Leech: '🩸', Keen: '✴️', Quick: '⚡', Heavy: '🔨', Charging: '🐂', 'Slow Start': '⏳', Guarded: '🛡️', Evasive: '💨',
+  Cleaving: '🌀', Focused: '🔍', Accurate: '🎯', Warded: '🧿', Wounding: '🗡️', Slayer: '🐉',
+};
+const WHO = ['race', 'gender', 'background'];
 
+/** A trait's effect lines: its attribute shifts (race or trait data) and its Morale (moraleParts, the engine's projection parts). */
+function traitLines(m: Merc, t: Merc['traits'][number], mor: { name: string; v: number }[]): string[] {
+  const shifts = t.kind === 'race' ? RACE_ATTRS[t.name as Race] : TRAIT_ATTRS[t.name];
+  const sh = Object.entries(shifts ?? {}).map(([a, n]) => `${ATTR_ICON[a] ?? ''} ${a} ${signedTenths(n as number)}`).join(' · ');
+  const mo = mor.find(x => x.name === t.name)?.v;
+  return [sh, mo ? `🙂 Morale ${sign(round1(mo))}` : '', t.skin ? `shown as ${t.skin}` : ''].filter(Boolean);
+}
+
+// ------------------------------------------------------------ the splash column
+
+const POSES: Pose[] = ['idle', 'walk', 'attack', 'hurt', 'celebrate', 'work'];
+/** The splash; the six poses play as a small idle loop in its corner, and a tap shows them as a strip. */
 function Art({ m }: { m: Merc }) {
+  const [strip, setStrip] = useState(false);
+  const has = !!mercImg(m, 'idle');
   return (
-    <div className="box art">
-      <Splash m={m} name={m.name} className="splashimg" />
-      <Poses m={m} />
+    <div className="mc-art">
+      <button type="button" className="mc-splash" aria-pressed={strip} aria-label={`${m.name}: show the poses`} disabled={!has} onClick={() => setStrip(x => !x)}
+        {...tip(has ? [m.name, 'Tap for the poses'] : [m.name])}>
+        <Splash m={m} name={m.name} className="mc-splashimg" />
+        {has && <span className="mc-loop" aria-hidden="true">{POSES.map((p, i) => <img key={p} className="cell" src={mercImg(m, p)!} alt="" style={{ animationDelay: `${i * 1.2}s` }} />)}</span>}
+      </button>
+      {has && strip && <div className="mc-strip">{POSES.map(p => <img key={p} className="cell" src={mercImg(m, p)!} alt={p} {...tip([p])} />)}</div>}
     </div>
   );
 }
 
-/**
- * D-0474 (D-0308, D-0468): the merc card's Skill Star-up box: each skill below 5★ with its next ½★, the listed buy ("Raise Smithing
- * to ★★½") and its cost, or the cost and what is short; the engine's rows (starUpRows) and choices (su<k>), as the CLI prints them.
- */
-function StarUps({ s, cs, send, m }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { m: Merc }) {
-  if (!starUpOpen(s)) return <p className="note small">Skill Star-up opens with the Library: any skill rises ½★ a step for gold and goods, never Prestige.</p>;
-  const rows = starUpRows(s, m);
-  if (!rows.length) return <p className="note small">Every skill is at 5★.</p>;
+// ------------------------------------------------------------ the head: level, who, the key number
+
+function Who({ s, m }: { s: GameState; m: Merc }) {
+  const mor = m.thrall || m.captive ? [] : moraleParts(s, m).traits;
+  return <span className="mc-who">{m.traits.filter(t => WHO.includes(t.kind)).map(t => <TraitIcon key={t.name} kind={t.kind} name={t.name} extra={traitLines(m, t, mor).join(' · ')} />)}</span>;
+}
+
+function PowerEmblem({ s, m }: { s: GameState; m: Merc }) {
+  const fm = fightMerc(s, m, maxHp(m));
   return (
-    <div className="starups">
-      {rows.map(r => {
-        const c: Choice | undefined = byId(cs, r.id);
+    <span className="mc-emblem" data-testid="merc-power" {...tip(['⚔ Power', `dodge ${pct(fm.dodge)}`, `damage taken ${pct(fm.damageTaken)}`, `crit ${pct(fm.crit)}`])}>
+      <span className="mc-eic" aria-hidden="true">⚔</span><b className="mc-en">{power(s, m)}</b>
+    </span>
+  );
+}
+
+/** D-0344 and ui-language.md 4 (AI lines): the Bio, then the Persona, as one italic muted line cut to one line; the tip holds the
+ * whole Bio and Persona, then (the merc card) the Voice and its example remarks. Nothing when the unit has none (older saves). */
+function Bio({ m, voice = false }: { m: Merc; voice?: boolean }) {
+  const line = [m.backstory, m.persona].filter(Boolean).join(' ');
+  if (!line) return null;
+  const lines = [m.backstory, m.persona, voice && m.speech && `Voice: ${m.speech}`, ...(voice ? voiceExamples(m).map(t => `“${t}”`) : [])];
+  return <p className="mc-bio" data-testid="merc-bio" {...tip(lines)}>{line}</p>;
+}
+
+// ------------------------------------------------------------ the level block
+
+/** XP, then Morale (Terror) toward the next level: its target tick, this week's ghost; Level up glowing, or 🔒 with the missing piece. */
+function LevelBlock({ s, m, lv, send }: { s: GameState; m: Merc; lv?: Choice; send: Send }) {
+  const g = levelGate(s, m), x = g.xp, terror = g.stat === 'Terror', icon = terror ? '⛓' : '🙂';
+  const parts = moraleParts(s, m);
+  const short = g.need != null && g.morale < g.need;
+  const moraleTip = [
+    g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, g.need != null ? `Lv ${m.level + 1} needs ${num(g.need)}` : 'top level',
+    `${terror ? 'dreads' : 'needs'} ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.food ? ` · no Food ${sign(round1(parts.food))}` : ''}`,
+    terror ? 'Shared: the cells\' dreads serve every thrall alike' : null,
+  ];
+  const up = g.ready ? levelUpPreview(s, m) : null, d = (ic: string, [a, b]: [number, number]): string => `${ic} ${num(a)} → ${num(b)}`;
+  const missing = g.blockedBy === 'xp' ? `✦ ${num(x.xp)} / ${num(x.need ?? 0)}` : g.blockedBy === 'morale' && g.need != null ? `${icon} ${num(g.morale)} / ${num(g.need)}` : null;
+  return (
+    <div className="mc-level" data-testid="level-block">
+      <span className="mc-gl" aria-hidden="true">✦</span>
+      <Gauge tone="xp" value={x.need == null ? 1 : x.xp} max={x.need ?? 1} label={x.need == null ? 'top' : x.full ? 'full' : `${num(x.xp)} / ${num(x.need)}`}
+        tip={['XP', x.need == null ? 'top level' : `${num(x.xp)} of ${num(x.need)} for Lv ${m.level + 1}`, x.why || null]} />
+      <span className="mc-gl" aria-hidden="true">{icon}</span>
+      <span className={`mc-morale${terror ? ' terror' : ''}`} data-testid="morale-gauge">
+        <Gauge tone={terror ? 'terror' : 'morale'} size="lg" value={g.morale} max={gateMax(g.need, g.morale, g.projected)} ghost={g.projected}
+          target={g.need ?? undefined} label={g.need == null ? num(g.morale) : short ? `${num(g.morale)} / ${num(g.need)}` : `${num(g.morale)} ✓`} tip={moraleTip} />
+      </span>
+      <span className="mc-lvbtn">
+        {g.ready && lv ? <ChoiceBtn c={lv} send={send} kind="go mc-glow" more={up ? [d('❤', up.hp), !m.thrall && d('🪙', up.wage), !m.thrall && d('⚔', up.power)] : undefined}>⤒ Level up</ChoiceBtn>
+          : missing ? <span className="mc-lock" data-testid="level-lock" {...tip([`Lv ${m.level + 1}`, x.why || (g.blockedBy === 'xp' ? 'XP not full yet' : `needs ${g.stat} ${num(g.need ?? 0)}`)])}>🔒 {missing}</span>
+            : null}
+      </span>
+    </div>
+  );
+}
+
+// ------------------------------------------------------------ vitals and attributes
+
+function Vitals({ m }: { m: Merc }) {
+  const mx = maxHp(m);
+  return (
+    <div className="mc-vitals">
+      <span className="mc-hp"><span className="mc-gl" aria-hidden="true">❤</span>
+        <Gauge tone="hp" value={m.hp} max={mx} label={`${num(m.hp)}/${num(mx)}`} tip={['HP', `${num(m.hp)} of ${num(mx)}`, m.wound ? '✚ unhealed: no medicine' : null]} /></span>
+      {!m.thrall && <Chip icon="🪙" n={wage(m)} tip={['Wage', 'gold a week']} />}
+      {hungerStatus(m).map(h => <Badge key={h.need} kind={h.need === 'Food' ? 'hungry' : 'thirsty'} n={h.streak} tip={[h.need === 'Food' ? 'Hungry' : 'Thirsty', h.text]} />)}
+    </div>
+  );
+}
+
+function Attrs({ m }: { m: Merc }) {
+  return (
+    <div className="mc-attrs" data-testid="attrs">{ATTRS.map((a: Attr) => {
+      const e = attrEffects(m, a), d = round1(e.own * 100), k = round1(e.skills * 100), own = attrTenths(m, a, false);
+      return (
+        <span key={a} className="mc-attr" {...tip([a, attrText(m, a), `${sign(d)}% ${ATTR_DOES[a]}`, `${sign(k)}% its skills`, own !== m.attrs[a] ? `rolled ${tenths(m.attrs[a])}` : null])}>
+          <span className="mc-aic" aria-hidden="true">{ATTR_ICON[a]}</span><b>{tenths(attrTenths(m, a))}</b>
+        </span>
+      );
+    })}</div>
+  );
+}
+
+// ------------------------------------------------------------ battle
+
+function Abilities({ s, m }: { s: GameState; m: Merc }) {
+  const fm = fightMerc(s, m, maxHp(m));
+  if (!m.battle.length && !m.weak.length) return null;
+  return (
+    <div className="mc-abils" data-testid="abilities">
+      {m.battle.map(b => {
+        const v = m.skills[b.skill], ab = fm.abilities.find(x => x.id === b.ability && !x.weak), def = ABILITIES[b.ability];
         return (
-          <div key={r.skill} className="starup">
-            <ChoiceBtn c={c} send={send} kind="small" why={`${r.costText}: ${r.why ?? ''}`} title={`${c?.label ?? ''} · the skill keeps its level; never Prestige`}>⬆ {SKILL_ICON[r.skill] ?? '•'} {r.skill} to <Stars n={r.to} /></ChoiceBtn>
-            <span className="note small">{r.costText}{r.why ? ` · ${r.why}` : ''}</span>
-          </div>
+          <span key={b.skill} className="mc-abil" {...tip([b.name, `${b.skin ?? b.skill}${v ? ` · Lv ${trainedLevel(m, b.skill)}` : ''}`, def?.effect,
+            ab && `hits ${Math.round(ab.hit)} ${ab.damageType} every ${r1(ab.cooldown)}s`, ab && `fights at Lv ${r1(ab.level)} · worth ${r1(worthOf(ab.id))}%/s`,
+            b.mods.length ? b.mods.map(x => (x.mod === 'to' ? `to ${x.type}` : `${x.mod}: ${MOD[x.mod] ?? ''}`)).join(' · ') : null])}>
+            <span className="mc-abic" aria-hidden="true">{SKILL_ICON[b.skill] ?? '⚔'}</span>
+            <span className="mc-abody">
+              <b className="mc-aname">{b.name}</b>
+              <span className="mc-arow">{v && <StarRow n={v.star} size="xs" tip={false} />}<span className="mc-lvb">{trainedLevel(m, b.skill)}</span>
+                {b.mods.map((x, i) => <span key={i} className="mc-mod" aria-hidden="true">{x.mod === 'to' ? ELEMENT_GLYPH[x.type ?? ''] ?? '✨' : MOD_ICON[x.mod] ?? '✨'}</span>)}</span>
+            </span>
+          </span>
+        );
+      })}
+      {m.weak.map(w => {
+        const v = m.skills[w.base], ab = fm.abilities.find(x => x.weak && x.skill === w.base), def = ABILITIES[w.ability];
+        return (
+          <span key={`weak:${w.base}`} className="mc-abil weak" {...tip([w.name, `Weak ability: half power, on ${w.base} Lv ${r1(abilityLevel(m, w.base))}`, def?.effect,
+            ab && `hits ${Math.round(ab.hit)} ${ab.damageType} every ${r1(ab.cooldown)}s · worth ${r1(worthOf(ab.id))}%/s`])}>
+            <span className="mc-abic" aria-hidden="true">{SKILL_ICON[w.base] ?? '•'}</span>
+            <span className="mc-abody">
+              <b className="mc-aname">{w.name}</b>
+              <span className="mc-arow">{v && <StarRow n={v.star} size="xs" tip={false} />}<span className="k-badge b-plain mc-half"><span className="k-bn">½</span></span></span>
+            </span>
+          </span>
         );
       })}
     </div>
   );
 }
 
-function SkillRow({ m, k }: { m: Merc; k: SkillName }) {
-  const sb = skillBar(m, k);
-  const v = m.skills[k]!, t = trainedLevel(m, k), next = P.roster.skillXpToNext[v.level];
-  const attrName = skillAttr(k), eff = isBattleSkill(k) ? abilityLevel(m, k) : effLevel(m, k), common = (COMMON_SKILLS as readonly string[]).includes(k);
-  // D-0332: battle, specific or common by row colour (the legend under the table)
-  const [cls, why] = isBattleSkill(k) ? ['sk-battle', 'Battle skill: its ability fights at this level'] : common ? ['sk-common', 'Common skill: everyone has it'] : ['sk-specific', 'Specific skill: this merc\'s own'];
+// ------------------------------------------------------------ skills
+
+/** The ⬆ star-up at a bar's end: listed, it opens a confirm with the Cost (costView); not listed, grey with the reason. */
+function StarUp({ s, r, c, send }: { s: GameState; r: StarUpRow; c?: Choice; send: Send }) {
+  const [at, setAt] = useState<HTMLElement | null>(null);
+  const lines = [c?.label ?? `Raise ${r.skill}`, r.costText];
   return (
-    <tr className={cls} title={why}>
-      <td className="nw">{SKILL_ICON[k] ?? '•'} {k}</td>
-      <td><Stars n={v.star} /></td>
-      <td className="num">{t}{t < v.level ? <span className="note small" title="Morale caps the trained level"> (of {v.level})</span> : null}</td>
-      <td className="num">{v.star >= 5 ? '—' : starCap(v.star)}</td>
-      <td className="nw">{ATTR_ICON[attrName]} {attrName}{r1(eff) !== r1(t) ? <span className="note small"> works at {r1(eff)} with {levelWhy(m, k)}</span> : null}</td>
-      <td className="num note">{next != null ? `${r1(v.xp)}/${next}` : '–'}{sb.frozen ? <span className="chip warn" title="Earned above what Morale supports: no XP until it catches up"> stopped</span> : sb.full ? <span className="chip" title="Bar full for the next level: held, nothing more banks"> held</span> : null}</td>
-    </tr>
+    <span className="mc-su" data-testid="starup">
+      {c
+        ? <span onClick={e => setAt(e.currentTarget)}><IconBtn icon="⬆" size="sm" tip={lines} onClick={() => undefined} /></span>
+        : <IconBtn icon="⬆" size="sm" tip={[`Raise ${r.skill}`, r.costText]} send={send} why={r.why ?? undefined} />}
+      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={<>{SKILL_ICON[r.skill]} {r.skill}</>} testid="starup-pop">
+        <div className="mc-suconf">
+          <span className="mc-suto"><StarRow n={r.from} size="sm" tip={false} /> → <StarRow n={r.to} size="sm" tip={false} /></span>
+          <Cost items={costView(s, r.cost)} />
+          <span data-testid="starup-ok"><ChoiceBtn c={c} send={c ? x => { setAt(null); send(x); } : send} kind="go">⬆ Raise</ChoiceBtn></span>
+        </div>
+      </Popover>
+    </span>
   );
 }
 
-/** D-0428 (ui-ai.md Pens: "opens its card"): a captive's card: art, Bio and Persona, its status (price, lesson), attributes, every skill at its BASE level, traits. */
-function CaptiveCard({ s, cs, send, m }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { m: Merc }) {
-  const skills = (Object.keys(m.skills) as SkillName[]).sort((a, b) => m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level);
+function Skills({ s, cs, send, m }: Cs & { m: Merc }) {
+  const keys = (Object.keys(m.skills) as SkillName[]).sort((a, b) => Number(isBattleSkill(b)) - Number(isBattleSkill(a)) || m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level);
+  const rows = new Map(starUpRows(s, m).map(r => [r.skill, r]));
+  const open = starUpOpen(s);
+  return (
+    <div className="mc-skills" data-testid="skills">{keys.map(k => {
+      const v = m.skills[k]!, sb = skillBar(m, k), t = m.captive ? v.level : trainedLevel(m, k), cap = starCap(v.star);
+      const eff = isBattleSkill(k) ? abilityLevel(m, k) : effLevel(m, k), r = rows.get(k);
+      const lines = [
+        `${k} Lv ${v.level}${t < v.level ? ` (Morale holds it at ${t})` : ''}`,
+        `cap ${v.star >= 5 ? 'none' : cap}`,
+        `${ATTR_ICON[skillAttr(k)]} ${skillAttr(k)}${!m.captive && r1(eff) !== r1(t) ? `: works at ${r1(eff)} with ${levelWhy(m, k)}` : ''}`,
+        sb.need != null ? `XP ${r1(sb.xp)} / ${sb.need}` : 'top level',
+        sb.frozen ? 'XP stops: above what Morale supports' : sb.full ? 'bar full: held for the next level' : null,
+        isBattleSkill(k) ? 'Battle skill' : null,
+      ];
+      return (
+        <div key={k} className={`mc-skill${isBattleSkill(k) ? ' battle' : ''}`}>
+          <span className="mc-sk" {...tip(lines)}>
+            <span className="mc-sic" aria-hidden="true">{SKILL_ICON[k] ?? '•'}</span>
+            <StarRow n={v.star} size="xs" tip={false} />
+            <span className="mc-sbars">
+              <Gauge tone="plain" value={v.level} max={v.star >= 5 ? Math.max(v.level, 1) : Math.max(cap, v.level)} label={t < v.level ? `${t}/${v.level}` : `${v.level}`} />
+              <span className="mc-xpline"><Gauge tone="xp" size="sm" value={sb.need == null ? 0 : sb.xp} max={sb.need ?? 1} /></span>
+            </span>
+          </span>
+          {!m.captive && (r ? <StarUp s={s} r={r} c={byId(cs, r.id)} send={send} /> : open ? <span className="mc-su" /> : null)}
+        </div>
+      );
+    })}</div>
+  );
+}
+
+// ------------------------------------------------------------ traits, injuries, relics
+
+function Traits({ s, m }: { s: GameState; m: Merc }) {
+  const mor = m.thrall || m.captive ? [] : moraleParts(s, m).traits;
+  const rest = m.traits.filter(t => !WHO.includes(t.kind));
+  const max = P.roster.maxInjuries, n = m.injuries.length;
+  return (
+    <div className="mc-traits" data-testid="traits">
+      {rest.map((t, i) => <span key={i} className="mc-trait" {...tip([t.name, t.kind, ...traitLines(m, t, mor)])}><span aria-hidden="true">{traitIcon(t.kind, t.name)}</span></span>)}
+      {m.injuries.map((x, i) => <span key={`i${i}`} className="mc-trait inj" {...tip([`✚ ${x.name}`, `${x.attr} ${signedTenths(P.roster.injuryAttrTenths)} until healed`, 'the Infirmary heals it'])}><span aria-hidden="true">✚</span></span>)}
+      {n > 0 && <span className="mc-injpips" role="img" {...tip(['Injuries', `${n} of ${max}`, `the ${max === 3 ? 'third' : 'last'} one kills`])}>
+        ✚ {Array.from({ length: max }, (_, i) => i === max - 1 ? <span key={i} className={`mc-ip skull${i < n ? ' on' : ''}`}>☠</span> : <span key={i} className={`mc-ip${i < n ? ' on' : ''}`} />)}
+      </span>}
+    </div>
+  );
+}
+
+/** A room (cell) socket; a closed one locked with the asked Type's icon and 🔒, the reason in the tip. */
+function RoomSocket({ s, cs, send, m }: Cs & { m: Merc }) {
+  const housing = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory'], ri = housing?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
+  const where = m.thrall ? 'Captive Quarters' : 'Dormitory';
+  if (ri < 0) return <span className="rsock" data-testid="relic-socket"><Slot state="locked" size="sm" label="No room" tip={[m.thrall ? 'No cell' : 'No room']} /></span>;
+  const slot: RelicSlotRef = { kind: m.thrall ? 'cell' : 'room', index: ri };
+  if (slotOpen(s, slot)) return <RelicSocket s={s} cs={cs} send={send} slot={slot} />;
+  const ask = slotAsk(s, slot);
+  return (
+    <span className="rsock" data-testid="relic-socket">
+      <Slot state="locked" size="sm" label={`${m.thrall ? 'Cell' : 'Room'} relic slot`} tip={[`${m.thrall ? 'Cell' : 'Room'} relic slot`, `Unlocks with a ${where} upgrade`, ask.length ? `takes ${ask.map(t => `${TYPE_GLYPH[t] ?? ''} ${t}`).join(' or ')}` : null]}>
+        <span className="mc-askic" aria-hidden="true">{ask[0] ? TYPE_GLYPH[ask[0]] ?? '🏺' : '🏺'}</span>
+      </Slot>
+    </span>
+  );
+}
+
+function Relics({ s, cs, send, m }: Cs & { m: Merc }) {
+  return (
+    <div className="mc-relics">
+      <span className="mc-rel" {...tip([m.thrall ? 'Cell relic' : 'Room relic', `raises ${m.thrall ? 'Terror' : 'Morale'}`])}><span className="mc-gl" aria-hidden="true">{m.thrall ? '⛓️' : '🛏️'}</span><RoomSocket s={s} cs={cs} send={send} m={m} /></span>
+      {!m.thrall && <span className="mc-rel" {...tip(['Equipped relic', 'its Skill and Attribute qualities work on the merc'])}><span className="mc-gl" aria-hidden="true">🎒</span><RelicSocket s={s} cs={cs} send={send} slot={{ kind: 'equip', unit: m.id }} closed /></span>}
+    </div>
+  );
+}
+
+// ------------------------------------------------------------ the ⋯ menu
+
+/** Dismiss (two steps) and every listed choice this card draws no widget for (text parity). */
+function More({ cs, send, dm, name, handled }: { cs: Choice[]; send: Send; dm?: Choice; name: string; handled: string[] }) {
+  const [at, setAt] = useState<HTMLElement | null>(null);
+  const [sure, setSure] = useState(false);
+  const rest = cs.filter(c => c.id !== 'back' && !handled.includes(c.cmd.t));
+  if (!dm && !rest.length) return null;
+  return (
+    <>
+      <span className="mc-more" onClick={e => setAt(e.currentTarget)} data-testid="merc-more"><IconBtn icon="⋯" tip={['More']} onClick={() => undefined} /></span>
+      <Popover anchor={at} open={!!at} onClose={() => { setAt(null); setSure(false); }} title="More">
+        <div className="mc-menu">
+          {rest.map(c => <button key={c.id} type="button" className="btn small" {...tip([`[${c.id}]`], { named: true })} onClick={() => { setAt(null); send(c); }}>{c.label}</button>)}
+          {dm && (!sure
+            ? <button type="button" className="btn small danger" onClick={() => setSure(true)}>Dismiss…</button>
+            : <span className="mc-sure"><span className="warnline">Dismiss {name} for good?</span><ChoiceBtn c={dm} send={send} kind="small danger">Yes, dismiss</ChoiceBtn>
+              <button type="button" className="btn small" onClick={() => setSure(false)}>Keep</button></span>)}
+        </div>
+      </Popover>
+    </>
+  );
+}
+
+// ------------------------------------------------------------ the cards
+
+/** D-0428: a captive's card: the 💰 price in place of Power, no level block or vitals; the lesson Slot opens Pens. */
+function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
+  const pens = byId(cs, 'pens'), l = captiveLesson(s, m);
   return (
     <section className="screen">
-      <ScreenHead title={<>{m.name} <Stars n={unitStar(m)} /></>} crumb="Pens › captive card" cs={cs} send={send} right={<ChoiceBtn c={byId(cs, 'pens')} send={send} kind="small">🔒 Pens</ChoiceBtn>} />
-      <div className="mcard">
+      <ScreenHead title={<>{m.name} <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send} right={<More cs={cs} send={send} name={m.name} handled={['open']} />} />
+      <div className="mcard mc" data-testid="captive-card">
         <Art m={m} />
-        <div className="box sheet">
-          <div className="mhead">
-            <Face m={m} big />
-            <div>
-              <h2>{m.name} <Stars n={unitStar(m)} /></h2>
-              <p className="note">{captiveStatus(s, m)}</p>
-              <Profile m={m} voice />
-            </div>
+        <div className="mc-sheet">
+          <div className="mc-head">
+            <Who s={s} m={m} />
+            <span className="mc-emblem gold" data-testid="captive-price" {...tip(['💰 Price', 'its sale price in the pens'])}><span className="mc-eic" aria-hidden="true">💰</span><b className="mc-en">{captivePrice(m)}</b></span>
+            <span data-testid="captive-lesson">
+              <Slot state={m.pitSkill ? 'filled' : 'empty'} size="sm" icon="🎓" label="Lesson" onClick={pens ? () => send(pens) : undefined}
+                tip={['Lesson', m.pitSkill ? `${m.pitSkill}${l.why ? `: paused, ${l.why}` : `: +${l.xp} XP a week`}` : 'none', 'Tap to open the Pens']}>
+                {m.pitSkill && <span className="mc-lesson" aria-hidden="true">{SKILL_ICON[m.pitSkill] ?? '•'}</span>}
+              </Slot>
+            </span>
           </div>
-          <h3>Attributes</h3>
-          <div className="attrs">{ATTRS.map(a => <div key={a}><span>{ATTR_ICON[a]} {a}</span><AttrValue m={m} a={a} /><small>{ATTR_DOES[a]}</small></div>)}</div>
-          <h3>Skills (BASE levels)</h3>
-          <div className="scroll"><table className="tbl">
-            <thead><tr><th>Skill</th><th>Star</th><th>Lv</th><th>Cap</th><th>Attr</th><th>XP</th></tr></thead>
-            <tbody>{skills.map(k => { const v = m.skills[k]!, next = P.roster.skillXpToNext[v.level], a = skillAttr(k); return (
-              <tr key={k}><td className="nw">{SKILL_ICON[k] ?? '•'} {k}</td><td><Stars n={v.star} /></td><td className="num">{v.level}</td><td className="num">{v.star >= 5 ? '—' : starCap(v.star)}</td><td className="nw">{ATTR_ICON[a]} {a}</td><td className="num note">{next != null ? `${r1(v.xp)}/${next}` : '–'}</td></tr>
-            ); })}</tbody>
-          </table></div>
-          <h3>Traits</h3>
-          <div className="traits">{m.traits.map((t, i) => <span key={i} className="trait" title={t.kind}><b>{traitIcon(t.kind, t.name)} {t.skin ? `${t.name} → ${t.skin}` : t.name}</b><small>{t.kind}</small></span>)}</div>
+          <Bio m={m} voice />
+          <Attrs m={m} />
+          <Skills s={s} cs={cs} send={send} m={m} />
+          <Traits s={s} m={m} />
         </div>
       </div>
-      <Rest cs={cs} send={send} handled={['open']} />
     </section>
   );
 }
 
 export function MercCard({ s, cs, send }: ScreenProps) {
   const m = unitOf(s, s.screen.id ?? '');
-  const [sure, setSure] = useState(false);
   const captive = m ? undefined : findCaptive(s, s.screen.id ?? '');
   if (captive) return <CaptiveCard s={s} cs={cs} send={send} m={captive} />;
-  if (!m) return <section className="screen"><ScreenHead title="Merc card" cs={cs} send={send} /><p className="note">Gone.</p></section>;
-  const lv = byId(cs, 'lv'), dm = byId(cs, 'dm'), bar = xpBar(m), full = bar.full;
-  const need = P.morale.forLevel[m.level + 1], mor = m.thrall ? 'Terror' : 'Morale';
-  const fm = m.thrall ? null : fightMerc(s, m, maxHp(m));
-  // D-0332: the skills table lists every skill, battle skills first, then by star and level
-  const skills = (Object.keys(m.skills) as SkillName[]).sort((a, b) => Number(isBattleSkill(b)) - Number(isBattleSkill(a)) || m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level);
-  const housing = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory'], ri = housing?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
-  const xpPct = xpToNext(m) === Infinity ? 100 : Math.min(100, (100 * m.xp) / xpToNext(m));
+  if (!m) return <section className="screen"><ScreenHead title="Gone" cs={cs} send={send} /></section>;
+  const lv = byId(cs, 'lv'), dm = byId(cs, 'dm');
   return (
     <section className="screen">
-      <ScreenHead title={<>{m.name} <Stars n={unitStar(m)} /></>} crumb={`Roster › ${m.thrall ? 'thrall' : 'merc'} card`} cs={cs} send={send} />
-      <div className="mcard">
+      <ScreenHead title={<>{m.name} <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send}
+        right={<More cs={cs} send={send} dm={dm} name={m.name} handled={['levelUp', 'dismiss', 'placeRelic', 'unplaceRelic', 'starUp']} />} />
+      <div className="mcard mc">
         <Art m={m} />
-        <div className="box sheet">
-          <div className="mhead">
-            <Face m={m} big />
-            <div>
-              <h2>{m.name} <Stars n={unitStar(m)} /></h2>
-              <WhoIcons m={m} />
-              <p className="note">Lv {m.level} {m.thrall ? 'thrall' : 'merc'} · {jobText(s, m.id)} · joined week {m.joined}</p>
-              <Profile m={m} voice />
-            </div>
+        <div className="mc-sheet">
+          <div className="mc-head">
+            <span className="mc-lvbadge" {...tip([`Level ${m.level}`, m.thrall ? 'thrall' : 'merc'])}>{m.level}</span>
+            <Who s={s} m={m} />
+            {!m.thrall && <PowerEmblem s={s} m={m} />}
           </div>
-          <div className="kv">
-            <span>XP</span>
-            <span className="row end">
-              <span className="bar" title={`${m.xp} / ${xpToNext(m)}`}><i style={{ width: `${xpPct}%` }} /></span>
-              <span className="mono">{m.xp}/{xpToNext(m) === Infinity ? 'max' : xpToNext(m)}</span>
-              <ChoiceBtn c={lv} send={send} kind="small go" why={!full ? 'XP not full yet' : `Needs ${mor} ${need ?? '–'}`}>⤒ Level up{lv ? ` to ${m.level + 1}` : ''}</ChoiceBtn>
-              {bar.frozen ? <span className="chip warn" title={bar.why}>XP stopped: {mor} {r1(m.morale)} supports Lv {bar.support}</span>
-                : full && !lv && need != null ? <span className="chip warn" title="D-0390: the bar holds one full level and takes no more until the click">full, held · needs {mor} {need} (has {r1(m.morale)})</span> : null}
-            </span>
-          </div>
-          {hungerStatus(m).map(h => <div key={h.need} className="kv"><span>{h.need} (D-0426, D-0449)</span><span className="chip warn">{h.need === 'Food' ? '🍽' : '💧'} {h.text}</span></div>)}
-          <div className="kv"><span>HP · Wage · {mor}</span><span className="mono">{m.hp}/{maxHp(m)}{m.wound ? ' (wounded: no medicine)' : ''} · {m.thrall ? '–' : `${wage(m)}g/wk`} · {r1(m.morale)} (supports Lv {m.moraleLevel})</span></div>
-          {fm && <div className="kv"><span>Power · dodge · damage taken · crit</span><span className="mono">{power(s, m)} · {pct(fm.dodge)} · {pct(fm.damageTaken)} · {pct(fm.crit)}</span></div>}
-
-          <h3>Attributes</h3>
-          <div className="attrs">{ATTRS.map(a => {
-            // D-0325: its skills' level; D-0457: tenths, one decimal, the relic's part apart ("11.3 (11.8 with the relic)"); the % to one decimal
-            const own = attrTenths(m, a, false), d = round1(attrBonus(m, a) * 100), k = round1(P.roster.skillAttr * attrFrom10(m, a) * 100);
-            return <div key={a} title={own !== m.attrs[a] ? `rolled ${tenths(m.attrs[a])}` : undefined}><span>{ATTR_ICON[a]} {a}</span><AttrValue m={m} a={a} /><small>{sign(d)}% {ATTR_DOES[a]} · {sign(k)}% its skills</small></div>;
-          })}</div>
-
-          {(!m.thrall || m.battle.length + m.weak.length > 0) && <>
-            <h3>Battle</h3>
-            {m.battle.map(b => {
-              const v = m.skills[b.skill], ab = fm?.abilities.find(x => x.id === b.ability), def = ABILITIES[b.ability];
-              return (
-                <div key={b.skill} className="bsk">
-                  <div className="row spread"><span><b>{SKILL_ICON[b.skill]} {b.skin ?? b.skill}</b> {v && <Stars n={v.star} />}</span><span className="mono">Lv {trainedLevel(m, b.skill)}{v ? ` / cap ${v.star >= 5 ? '—' : starCap(v.star)}` : ''}</span></div>
-                  <div><b>{b.name}</b>{def ? <span className="note"> · {def.effect}</span> : null}</div>
-                  {ab && <div className="note small">fights at Lv {r1(ab.level)} · hits {Math.round(ab.hit)} {ab.damageType} every {r1(ab.cooldown)}s · worth {r1(worthOf(ab.id))}%/s</div>}
-                  {b.mods.length > 0 && <div className="row">{b.mods.map((x, i) => <span key={i} className="chip gold">{modLabel(x)}</span>)}</div>}
-                </div>
-              );
-            })}
-            {m.weak.map(w => { // D-0331: a weak ability, half power, on a non-battle skill (its level, no mods)
-              const v = m.skills[w.base], ab = fm?.abilities.find(x => x.weak && x.skill === w.base), def = ABILITIES[w.ability];
-              return (
-                <div key={`weak:${w.base}`} className="bsk">
-                  <div className="row spread"><span><b>{SKILL_ICON[w.base] ?? '•'} {w.base}</b> {v && <Stars n={v.star} />} <span className="chip" title="A weak ability (D-0331): half the power of a battle skill's, based on this skill and its level">weak · half power</span></span><span className="mono">Lv {r1(abilityLevel(m, w.base))}</span></div>
-                  <div><b>{w.name}</b>{def ? <span className="note"> · {def.name !== w.name ? `${def.name}: ` : ''}{def.effect}</span> : null}</div>
-                  {ab && <div className="note small">hits {Math.round(ab.hit)} {ab.damageType} every {r1(ab.cooldown)}s · worth {r1(worthOf(ab.id))}%/s</div>}
-                </div>
-              );
-            })}
-            {!m.battle.length && !m.weak.length && <p className="note">No ability: stands idle in a fight, goes for checks.</p>}
-          </>}
-
-          <h3>Skills</h3>
-          <div className="scroll"><table className="tbl">
-            <thead><tr><th>Skill</th><th>Star</th><th>Lv</th><th>Cap</th><th>Attr</th><th>XP</th></tr></thead>
-            <tbody>{skills.map(k => <SkillRow key={k} m={m} k={k} />)}</tbody>
-          </table></div>
-          <p className="note small sk-legend"><span className="sk-key sk-battle">battle</span> its ability fights at this level · <span className="sk-key sk-specific">specific</span> this merc's own · <span className="sk-key sk-common">common</span> everyone has it</p>
-
-          <h3 title="D-0308, D-0468: no unit is a dead end">Skill Star-up <span className="note small">½★ a step for gold and goods, each step dearer, never Prestige; the skill keeps its level</span></h3>
-          <StarUps s={s} cs={cs} send={send} m={m} />
-
-          <h3>Traits</h3>
-          <div className="traits">{m.traits.map((t, i) => {
-            const shift = Object.entries(TRAIT_ATTRS[t.name] ?? {}).map(([a, n]) => `${a} ${signedTenths(n as number)}`).join(', ');
-            const mo = P.morale.traitMorale[t.name];
-            return <span key={i} className="trait" title={t.kind}><b>{traitIcon(t.kind, t.name)} {t.skin ? `${t.name} → ${t.skin}` : t.name}</b><small>{t.kind}{shift ? ` · ${shift}` : ''}{mo ? ` · Morale ${sign(mo)}` : ''}</small></span>;
-          })}</div>
-          {m.injuries.length > 0 && <div className="traits">{m.injuries.map((x, i) => <span key={i} className="trait inj"><b>✚ {x.name}</b><small>{x.attr} {signedTenths(P.roster.injuryAttrTenths)} until healed (Infirmary)</small></span>)}<span className="note">{m.injuries.length}/{P.roster.maxInjuries}: the next one kills</span></div>}
-
-          <h3>Room · relic</h3>
-          {ri >= 0 ? <>
-            <p>{m.thrall ? 'Cell' : 'Room'} {ri + 1} · wants {m.wants.map(w => `${w.group} ${w.value}`).join(', ') || 'nothing'}</p>
-            <RelicSlot s={s} cs={cs} send={send} slot={{ kind: m.thrall ? 'cell' : 'room', index: ri }} />
-          </> : <p className="note">No room.</p>}
-          {!m.thrall && <>
-            <h3>Equipped relic</h3>
-            <RelicSlot s={s} cs={cs} send={send} slot={{ kind: 'equip', unit: m.id }} />
-          </>}
-
-          {dm && (
-            <div className="row end">
-              {!sure ? <button type="button" className="btn small danger" onClick={() => setSure(true)}>Dismiss…</button>
-                : <><span className="warnline">Dismiss {m.name} for good?</span><ChoiceBtn c={dm} send={send} kind="small danger">Yes, dismiss</ChoiceBtn><button type="button" className="btn small" onClick={() => setSure(false)}>Keep</button></>}
-            </div>
-          )}
+          <Bio m={m} voice />
+          <LevelBlock s={s} m={m} lv={lv} send={send} />
+          <Vitals m={m} />
+          <Attrs m={m} />
+          <Abilities s={s} m={m} />
+          <Skills s={s} cs={cs} send={send} m={m} />
+          <Traits s={s} m={m} />
+          <Relics s={s} cs={cs} send={send} m={m} />
         </div>
       </div>
-      <Rest cs={cs} send={send} handled={['levelUp', 'dismiss', 'placeRelic', 'unplaceRelic', 'starUp']} />
     </section>
   );
 }

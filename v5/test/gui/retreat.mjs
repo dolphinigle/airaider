@@ -30,12 +30,14 @@ const fail = msg => { console.error(`FAIL: ${msg}`); process.exit(1); };
 await page.goto(URL);
 await page.evaluate(() => localStorage.removeItem('airaider.v5.save'));
 await page.reload();
+await click('[data-testid="options-btn"]'); // the seed is in the ⚙ Options drawer
 await page.fill('input.seed', SEED);
-await click('button:has-text("New game")');
-await page.waitForSelector('.qcard');
-await click('.qcard >> nth=1');
-await click('button:has-text("Fill the squad")');
-await click('button:has-text("Confirm")');
+await page.keyboard.press('Escape');
+await click('[data-testid="new-game"]'); // New company
+await page.waitForSelector('[data-testid="poster"]');
+await click('[data-testid="poster"] >> nth=1');
+await click('[data-testid="squad-fill"]');
+await click('[data-testid="squad-send"]');
 await page.waitForSelector('.tile');
 await click('button:has-text("End week")');
 await page.waitForSelector('.qstage');

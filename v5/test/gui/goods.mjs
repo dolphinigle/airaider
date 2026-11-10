@@ -68,7 +68,7 @@ await sameWidth(W, 'a group opened');
 const rows = goodsOf(target);
 const first = await rows.first().innerText();
 check(/\d/.test(first), `a good row shows its count (${first.replace(/\s+/g, ' ')})`);
-check(/[−+]\d|\b0\b/.test(first), "a good row shows this week's net");
+check(/[−+▲▼]\d|\b0\b/.test(`${first} ${await rows.first().getAttribute('data-tip')}`), "a good row shows this week's net"); // ▲/▼ on the chip, 0 in its tip
 const rationGoods = await page.evaluate(() => [...document.querySelectorAll('[data-testid^="ration-"]')].map(e => e.getAttribute('title') ?? ''));
 check(rationGoods.length === 5, 'the five ration rows are still there');
 for (const g of ['water', 'vegetables', 'linen']) check((await page.locator(`[data-testid="good-${g}"]`).count()) === 0, `${g} (a ration row's good) is not listed again under Goods`);
@@ -84,12 +84,13 @@ await sameWidth(W, 'every group open');
 await shot('base-all-open', false);
 // the head shows each row's details (made, used, after, where it is made) on a second line, in the same width
 await click('[data-testid="respanel"] .rp-head');
-check((await page.locator('[data-testid="respanel"] .rp-more').count()) > 0 && /made .* used .* after/.test(await page.locator('[data-testid="respanel"] .rp-more').first().innerText()), 'the head shows each row\'s made, used and after on a second line');
+await page.waitForSelector('[data-testid="goods-table"] .rp-more'); // the per-good table opens in a drawer
+check((await page.locator('[data-testid="goods-table"] .rp-more').count()) > 0 && /made .* used .* after/.test(await page.locator('[data-testid="goods-table"] .rp-more').first().innerText()), 'the head shows each row\'s made, used and after on a second line');
 check((await page.locator('[data-testid="respanel"] table').count()) === 0, 'no wide table opens in the panel');
 await sameWidth(W, 'the details shown');
 await shot('base-details', false);
-await click('[data-testid="respanel"] .rp-head');
-check((await page.locator('[data-testid="respanel"] .rp-more').count()) === 0, 'pressed again, the details hide');
+await page.keyboard.press('Escape'); // the drawer closes
+check((await page.locator('[data-testid="goods-table"] .rp-more').count()) === 0, 'pressed again, the details hide');
 await shot('base-all-open-full');
 
 // 3. remembered: a reload keeps the open and closed groups
@@ -112,9 +113,9 @@ check((await h0.getAttribute('aria-expanded')) === 'true', 'Enter on a focused g
 // 5. a good opens the Stock screen lit on that good, from the base
 const good = (await goodsOf(target).first().getAttribute('data-testid')).replace(/^good-/, '');
 await goodsOf(target).first().click();
-await page.waitForSelector('tr[data-good]');
+await page.waitForSelector('[data-testid="stock-good"][data-good]');
 await page.waitForTimeout(400);
-check((await page.locator(`tr.focusrow[data-good="${good}"]`).count()) === 1, `the good opens the Stock screen with its row lit (${good})`);
+check((await page.locator(`[data-testid="stock-good"].lit[data-good="${good}"]`).count()) === 1, `the good opens the Stock screen with its row lit (${good})`);
 await sameWidth(W, 'a good pressed');
 await shot('stock-focus', false);
 // on the Stock itself: another good moves the light
@@ -125,23 +126,23 @@ check(!!other, 'a second good is listed to move the light to');
 if (other) {
   await click(`[data-testid="good-${other}"]`);
   await page.waitForTimeout(300);
-  check((await page.locator(`tr.focusrow[data-good="${other}"]`).count()) === 1 && (await page.locator('tr.focusrow').count()) === 1, `on the Stock, another good moves the light (${other})`);
+  check((await page.locator(`[data-testid="stock-good"].lit[data-good="${other}"]`).count()) === 1 && (await page.locator('[data-testid="stock-good"].lit').count()) === 1, `on the Stock, another good moves the light (${other})`);
 }
 // a ration row opens the Stock on its good too
 await click('[data-testid="ration-Drink"]');
 await page.waitForTimeout(300);
-check((await page.locator('tr.focusrow[data-good="water"]').count()) === 1, 'a ration row opens the Stock on its good');
+check((await page.locator('[data-testid="stock-good"].lit[data-good="water"]').count()) === 1, 'a ration row opens the Stock on its good');
 await click('[data-testid="ration-Food"]');
 await sameWidth(W, 'the Food row pressed');
 await shot('stock-food', false);
 // from a sub-screen (the Roster): back to the base, then the Stock
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
-await click('.door:has-text("Roster")');
-await page.waitForSelector('table');
+await click('[data-door="roster"]');
+await page.waitForSelector('[data-testid="roster-card"]');
 await click(`[data-testid="good-${good}"]`);
-await page.waitForSelector('tr.focusrow');
-check((await page.locator(`tr.focusrow[data-good="${good}"]`).count()) === 1, 'from the Roster, a good opens the Stock on it');
+await page.waitForSelector('[data-testid="stock-good"].lit');
+check((await page.locator(`[data-testid="stock-good"].lit[data-good="${good}"]`).count()) === 1, 'from the Roster, a good opens the Stock on it');
 
 // 6. a short good: its group opens by itself, the row in red (6b: and a stored pick does not hide it)
 await load('goods-short.json');
@@ -182,12 +183,14 @@ await page.waitForTimeout(250);
 const PW = await width();
 const pb = await page.locator('[data-testid="respanel"]').boundingBox(), sb = await page.locator('.stagecol').boundingBox();
 check(!!pb && !!sb && pb.y + pb.height <= sb.y + 1, 'at 420 px the panel sits above the screen');
+await click('[data-testid="goods-btn"] button'); // under 700 px the Goods are behind 📦, in a drawer
 await heads().first().click(); // the first group this save shows (a group of ration goods alone is left out, D-0484)
 await sameWidth(PW, 'at 420 px, a group pressed');
+await page.keyboard.press('Escape');
 await click('[data-testid="respanel"] .rp-head');
 await sameWidth(PW, 'at 420 px, the details shown');
 await shot('phone-details', false);
-await click('[data-testid="respanel"] .rp-head');
+await page.keyboard.press('Escape');
 const docW = await page.evaluate(() => document.documentElement.scrollWidth);
 check(docW <= 421, `no page-wide scroll at 420 px (${docW}px)`);
 await shot('phone', false);

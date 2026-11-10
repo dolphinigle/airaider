@@ -12,10 +12,14 @@ export const TYPE_ICON: Record<string, string> = { Physical: '🗡️', Fire: '�
 export const FAMILY_ICON: Record<string, string> = { Humanoid: '🧑', Beast: '🐗', Undead: '💀', Construct: '⚙️', Eldritch: '👁️', Unknown: '❓' };
 export const MOD_ICON: Record<string, string> = { Swarm: '🐜', 'Single target': '🎯', Evasive: '💨', Thorns: '🌵', Regenerating: '💚', Boss: '👑' };
 const GOOD_ICON: Record<string, string> = {
-  vegetables: '🥕', grain: '🌾', flax: '🌱', fruit: '🍎', flowers: '🌸', milk: '🥛', wool: '🐑', honey: '🍯', meat: '🍖', hides: '🟫', herbs: '🌿', fish: '🐟',
-  wood: '🪵', water: '💧', sand: '⏳', 'iron ore': '🪨', gems: '💎', coal: '⚫', stone: '🪨', planks: '🪵', rope: '🪢', parchment: '📜', salt: '🧂', clay: '🟤',
-  pottery: '🏺', linen: '🧻', leather: '🟫', iron: '⛓️', steel: '🔩', jewelry: '💍', oil: '🫒', soap: '🧼', spirits: '🥃', potion: '🧪', medicines: '💊',
-  meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', bandages: '🩹', ink: '🖋️', games: '🎲', boots: '🥾', cloak: '🧥',
+  vegetables: '🥕', grain: '🌾', flax: '🌱', fruit: '🍎', flowers: '🌸', milk: '🥛', wool: '🐑', honey: '🍯', meat: '🍖', hides: '🟫', fertilizer: '🪱',
+  beasts: '🐂', herbs: '🌿', fish: '🐟', wood: '🪵', water: '💧', sand: '⏳', 'iron ore': '🪨', gems: '💎', coal: '⚫', stone: '🧱', woodenware: '🧺',
+  planks: '🪜', rope: '🪢', 'practice weapons': '🤺', games: '🎲', parchment: '📜', salt: '🧂', clay: '🟤', pottery: '🏺', linen: '🧻', leather: '👜',
+  'basic clothes': '👕', boots: '🥾', cloak: '🧥', 'belts and clasps': '🔗', 'fine clothes': '👗', 'fine boots': '👢', bandages: '🩹', iron: '⛓️',
+  steel: '🔩', jewelry: '💍', 'iron tools': '🔨', 'steel tools': '🛠️', glassware: '🥂', cages: '🪤', oil: '🫒', soap: '🧼', dye: '🎨', salve: '🫙',
+  spirits: '🥃', potion: '🧪', medicines: '💊', liqueur: '🍸', ink: '🖋️', meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', juice: '🧃',
+  tea: '🍵', beer: '🍺', wine: '🍷', gruel: '🥣', 'frost essence': '🔵', 'holy essence': '⚪', 'dark essence': '🟣', 'fire essence': '🔴',
+  'lightning essence': '🟡', 'strong fertilizer': '🧫',
 };
 export const goodIcon = (g: string): string => GOOD_ICON[g] ?? '📦';
 export const KIND_ICON: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', material: '🪨' };
@@ -34,8 +38,9 @@ export const mercImg = (m: Pick<Merc, 'skills' | 'traits'> | undefined, pose: Po
   const k = m ? artKey(m) : null;
   return k ? `img/units/${k}-${pose}.webp` : null;
 };
-/** A foe family's sheet (D-0310, D-0323): a boss wears its family's -boss sheet; no splash, celebrate or work cells, so those show idle. */
-export const foeImg = (family: string, pose: Pose, boss = false): string =>
+/** A foe family's sheet (D-0310, D-0323): a boss wears its family's -boss sheet; no splash, celebrate or work cells, so those show idle.
+ * 'face' is the 256px head crop of the idle cell (scripts/cut-foe-faces.py), for the quest posters. */
+export const foeImg = (family: string, pose: Pose | 'face', boss = false): string =>
   `img/units/foes/${(family || 'Unknown').toLowerCase()}${boss ? '-boss' : ''}-${pose === 'celebrate' || pose === 'work' ? 'idle' : pose}.webp`;
 
 /** Heights in cm, top of head (E-0041 prompt.mjs HEIGHTS): the GUI scales sprites and splashes by them. Looks only. */
