@@ -184,7 +184,7 @@ for (const width of [1280, 1024, 420]) {
   if (await dorm.count()) {
     await dorm.first().click();
     await page.waitForSelector('[data-testid="room-next"]');
-    await click('[data-testid="room-next"] button:has-text("Upgrades on Research")');
+    await click('[data-testid="room-next"] [data-testid="room-research"] button');
     await page.waitForSelector('[data-testid="rs-tree"][data-building="Dormitory"]');
     check(true, 'the Dormitory tile opens Research on the Dormitory');
   }

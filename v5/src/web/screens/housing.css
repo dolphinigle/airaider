@@ -1,0 +1,86 @@
+/* Dormitory, Captive Quarters and Pens (ui-language.md sections 3 and 8; the housing-pens stage): the bed-tile grid, the dread
+   chips, the "+ Room" tile; the Pens' head strip, the Captive buyer cards and the captive cards. Tokens only (tokens.css); the kit
+   parts keep their own look (kit.css). */
+
+/* ---------------------------------------------------------------- Dormitory and Captive Quarters */
+.hs-top { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.hs-lock { display: inline-flex; align-items: center; gap: var(--s1); padding: var(--s1) var(--s3); border: 1px dashed var(--edge); border-radius: var(--r-pill);
+  background: var(--card); color: var(--muted); font: 600 var(--t-sm) var(--body); cursor: pointer; }
+.hs-lock:hover:not(:disabled) { color: var(--ink); border-style: solid; }
+.hs-lock:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+.grid.rooms.hs-grid { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: var(--s3); }
+.hs-bed { position: relative; display: grid; justify-items: center; align-content: start; gap: var(--s1); min-width: 0; aspect-ratio: 1 / 1.18; padding: var(--s3) var(--s2) var(--s2);
+  border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); overflow: hidden;
+  background: repeating-linear-gradient(135deg, var(--sunk) 0 2px, var(--card) 2px 14px); }
+.hs-bed.cell { background: repeating-linear-gradient(90deg, var(--sunk) 0 3px, var(--card) 3px 16px); }
+.hs-bed.free { box-shadow: none; }
+.hs-art { position: absolute; left: var(--s1); top: var(--s1); font-size: var(--i-md); line-height: 1; opacity: .55; pointer-events: none; }
+.hs-bed .k-pc { max-width: 100%; }
+.hs-bed .k-pc.md { width: 100%; }
+.hs-bed .k-pc.md .k-pc-name { max-width: 100%; font: 600 var(--t-sm)/1.2 var(--body); }
+.hs-bed .k-pc-name { background: color-mix(in srgb, var(--card) 85%, transparent); border-radius: var(--r-sm); padding: 0 var(--s1); }
+.hs-relic { position: absolute; right: var(--s1); top: var(--s1); }
+.hs-relic .k-slot.sm { --ss: var(--face-xs); }
+.hs-add { align-content: center; gap: var(--s2); background: var(--panel); border-style: dashed; box-shadow: none; }
+.hs-plus { font: 700 var(--t-lg) var(--display); color: var(--gold); }
+.hs-add .k-cost { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s1); }
+
+/* ---------------------------------------------------------------- Pens */
+.pn-info { display: inline-grid; place-items: center; width: 20px; height: 20px; margin-left: var(--s1); border-radius: var(--r-pill); border: 1px solid var(--edge);
+  font: 600 var(--t-xs)/1 var(--body); color: var(--muted); vertical-align: middle; cursor: help; }
+.pn-info:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.pn-strip { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+
+.pn-buyers { display: flex; flex-wrap: wrap; gap: var(--s3); margin-bottom: var(--s4); }
+.pn-buyers .k-node { width: 168px; }
+.pn-want { display: inline-flex; align-items: center; gap: var(--s1); font: 700 var(--t-md) var(--mono); }
+.pn-ask { display: inline-flex; align-items: flex-end; gap: var(--s1); }
+.pn-ask .pn-slv { font-size: var(--t-lg); }
+.pn-fit { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
+.pn-fc { position: relative; display: inline-flex; }
+.pn-fc > span[aria-hidden] { position: absolute; right: -4px; bottom: -4px; font-size: var(--t-xs); line-height: 1; }
+.pn-fc.ok > span[aria-hidden] { color: var(--ok); font-weight: 700; }
+
+.pn-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: var(--s3); }
+.pn-card { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s3); padding: var(--s3); min-width: 0;
+  background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); }
+.pn-face { display: grid; justify-items: center; }
+.pn-body { display: grid; align-content: start; gap: var(--s2); min-width: 0; }
+.pn-who, .pn-traits { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.pn-ti { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: var(--r-sm); background: var(--panel); border: 1px solid var(--hair);
+  box-shadow: inset 0 0 0 1px var(--edge); font-size: var(--i-sm); line-height: 1; }
+.pn-skills { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.pn-sk { display: inline-grid; justify-items: center; gap: var(--s1); min-width: 44px; padding: var(--s1); border-radius: var(--r-sm); background: var(--panel); border: 1px solid var(--edge); }
+.pn-sk.on { border-color: var(--xp); box-shadow: 0 0 0 2px color-mix(in srgb, var(--xp) 35%, transparent); }
+.pn-sic { font-size: var(--i-md); line-height: 1; }
+.pn-slv { font: 700 var(--t-sm)/1 var(--mono); color: var(--ink); }
+
+.pn-lesson { display: flex; align-items: center; gap: var(--s2); min-width: 0; }
+.pn-lic { font-size: var(--i-lg); line-height: 1; }
+.pn-lbar { flex: 1 1 auto; min-width: 0; }
+.pn-lbar .k-gauge { width: 100%; }
+.pn-lbar .k-track { min-width: 0; }
+.pn-x { width: 28px; height: 28px; flex: none; border: 1px solid var(--edge); border-radius: var(--r-pill); background: var(--panel); color: var(--bad); font: 700 var(--t-md)/1 var(--body); cursor: pointer; }
+.pn-x:hover { background: var(--bad-soft); }
+.pn-x:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.pn-picks { display: grid; gap: var(--s1); min-width: 260px; }
+.pn-pick { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto auto auto auto; align-items: center; gap: var(--s2); padding: var(--s1) var(--s2); text-align: left;
+  border: 1px solid var(--edge); border-radius: var(--r); background: var(--card); color: var(--ink); font: 400 var(--t-sm) var(--body); cursor: pointer; }
+.pn-pick:hover { border-color: var(--gold); }
+.pn-pick:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.pn-pname { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pn-acts { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.pn-empty { margin: var(--s4) 0; }
+
+/* ---------------------------------------------------------------- phone (ui-language.md section 8) */
+@media (max-width: 700px) {
+  .grid.rooms.hs-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); }
+  .hs-bed { padding: var(--s2) var(--s1) var(--s1); aspect-ratio: auto; }
+  .hs-bed .k-pc.md { --pcs: 84px; }
+  .pn-grid { grid-template-columns: minmax(0, 1fr); }
+  .pn-card { grid-template-columns: minmax(0, 1fr); justify-items: stretch; }
+  .pn-buyers .k-node { width: calc(50% - var(--s2)); }
+  .pn-pick { grid-template-columns: 24px minmax(0, 1fr) auto auto; }
+  .pn-pick .k-chip { grid-column: span 2; justify-self: start; }
+}
