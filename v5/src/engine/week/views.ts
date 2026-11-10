@@ -6,14 +6,14 @@
 
 import type { GameEvent, GameState, Merc, WpPart } from '../types';
 import { P } from '../params';
-import { NEED_OF, activeNodes, applyBaseCommand, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
+import { NEED_OF, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
 import { applyRosterCommand, canLevelUp, maxHp, pitOutput, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { needFree } from '../events/read';
-import { DREADS, NEED_GLYPH, PRESTIGE_RAISES, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph } from '../data';
+import { DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, PRESTIGE_RAISES, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph, traitGlyph } from '../data';
 import { allUnits, clone, round1 } from '../util';
 import { figText } from '../base/wp';
 import { projectHome, type HomeProjection } from './index';
@@ -142,6 +142,54 @@ export function moraleParts(s: GameState, m: Merc): MoraleParts {
   const traits = u.thrall ? [] : u.traits.flatMap(t => (P.morale.traitMorale[t.name] ? [{ name: t.name, v: P.morale.traitMorale[t.name]! }] : []));
   const relic = roomRelicMorale(p.projected, u), food = !u.thrall && !((u.needs.Food ?? 0) > 0) ? P.morale.foodPenalty : 0;
   return { needs: { ...u.needs }, traits, relic, food, own: traits.reduce((a, t) => a + t.v, 0) + relic + food, total: p.morale[m.id] ?? u.morale };
+}
+
+/** One line of a unit's Morale (Terror) breakdown, RimWorld's mood list (D-0541). */
+export interface MoraleRow { kind: 'need' | 'trait' | 'relic' | 'penalty'; label: string; icon: string; value: number; tip: string[] }
+export interface MoraleSources {
+  stat: 'Morale' | 'Terror';
+  rows: MoraleRow[];        // highest first: what gives the most, the 0 rows (a need not met, with why), then what takes
+  total: number;            // the projected Morale (Terror) after this week (moraleParts.total)
+  now: number;              // as last set at End week
+  level: number;            // the unit's level now
+  need: number | null;      // the Morale (Terror) level + 1 needs; null at the top level
+  short: number;            // need - total when short, else 0
+}
+/**
+ * D-0541 (the designer, 2026-11-11: "for a merc need to see where the morale is coming from like in rimworld"): moraleParts as one
+ * list of rows, after this week as planned: every need (a thrall: dread) with its score, the items it got in the tip, and a need at 0
+ * with the reason it is (its building not built, dark, no worker, its goods out or off); then traits, the room (cell) relic, the Food
+ * penalty. Sorted by value, highest first. Display only: the numbers are moraleParts'.
+ */
+export function moraleSources(s: GameState, m: Merc): MoraleSources {
+  const parts = moraleParts(s, m), p = projectWeek(s), ps = allUnits(p.projected).some(x => x.id === m.id) ? p.projected : s;
+  const terror = !!m.thrall, rows: MoraleRow[] = [];
+  const left = (g: string): number => (ps.stock[g] ?? 0) + (ps.base.flows[g]?.used ?? 0); // the stock the baskets drew from
+  for (const need of terror ? DREADS : NEEDS) {
+    const v = parts.needs[need] ?? 0, bname = NEED_BUILDING[need], b = ps.base.buildings[bname];
+    const free = !terror && needFree(ps, need) && !!b && b.eff > 0;
+    const items = servedItems(ps, need, free), counted: string[] = [], out: string[] = [];
+    for (const i of items) {
+      if (!i.goods.length) { counted.push(i.label); continue; }
+      const ok = i.goods.filter(g => hasAccess(ps, m.id, g));
+      const g = ok.find(x => left(x) > EPS);
+      if (g) counted.push(`${goodGlyph(g)} ${i.label}${i.goods.length > 1 ? ` (${g})` : ''}`);
+      else if (ok.length) { const w = ok.join('/'); out.push(`${w[0]!.toUpperCase()}${w.slice(1)} out`); }
+    }
+    let why: string | null = null;
+    if (!b) why = `${bname} not built`;
+    else if (b.eff <= 0) why = `${bname} dark (Prestige short)`;
+    else if (!free && !needServing(ps, need)) why = `${bname} has no worker`;
+    else if (v <= EPS) why = out[0] ?? (items.some(i => i.goods.length) ? `${terror ? 'their' : `${m.name}'s`} goods are off` : 'nothing reached them');
+    const tip = why ? [why] : [...(free ? ['met free this week'] : []), ...counted, ...out];
+    rows.push({ kind: 'need', label: need, icon: NEED_GLYPH[need] ?? '•', value: v, tip });
+  }
+  for (const t of parts.traits) rows.push({ kind: 'trait', label: t.name, icon: traitGlyph(m.traits.find(x => x.name === t.name)?.kind ?? 'personality', t.name), value: t.v, tip: [`trait: ${t.v > 0 ? '+' : ''}${n1(t.v)} ${terror ? 'Terror' : 'Morale'}`] });
+  if (Math.abs(parts.relic) >= 0.005) rows.push({ kind: 'relic', label: terror ? 'Cell relic' : 'Room relic', icon: RUNG_GLYPH.relic!, value: parts.relic, tip: [`the relic in ${terror ? 'its cell' : 'its room'}`] });
+  if (parts.food) rows.push({ kind: 'penalty', label: 'No Food', icon: NEED_GLYPH.Food!, value: parts.food, tip: ['Food Morale at zero'] });
+  rows.sort((a, b) => b.value - a.value); // stable: needs keep their order among equals
+  const g = levelGate(s, m);
+  return { stat: g.stat, rows, total: parts.total, now: m.morale, level: m.level, need: g.need, short: g.need != null ? Math.max(0, round1(g.need - parts.total)) : 0 };
 }
 
 export interface NeedScore {

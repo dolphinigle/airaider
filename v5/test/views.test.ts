@@ -2,7 +2,7 @@
 // without changing the state or drawing from s.rng.
 import { describe, expect, it } from 'vitest';
 import {
-  P, assignEffect, attrEffects, attrTenths, buildingKey, canLevelUp, canWork, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, levelUpPreview, maxHp, moraleParts, power, wage, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
+  P, assignEffect, attrEffects, attrTenths, buildingKey, canLevelUp, canWork, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, levelUpPreview, maxHp, moraleParts, moraleSources, power, wage, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
 } from '../src/engine';
 import { applyBaseCommand, buildCost, goodValue, makeBuilding, shortOf, treeOf } from '../src/engine/base';
 import type { GameEvent, Relic, Want } from '../src/engine/types';
@@ -121,6 +121,36 @@ describe('week/views: the projection agrees with End week', () => {
   });
   it('is made once per state object', () => {
     expect(previewMorale(s)).toBe(morale);
+  });
+});
+
+describe('week/views: moraleSources, the Morale list (D-0541)', () => {
+  it('lists every need (a thrall: dread), sorted highest first, the rows adding to the total', () => {
+    for (const m of allUnits(s0)) {
+      const ms = moraleSources(s0, m), p = moraleParts(s0, m);
+      expect(ms.total, m.name).toBe(p.total);
+      expect(ms.rows.reduce((a, r) => a + r.value, 0), m.name).toBeCloseTo(p.total, 1); // setMorale rounds to two decimals
+      expect(ms.rows.filter(r => r.kind === 'need').map(r => r.label).sort(), m.name).toEqual([...(m.thrall ? DREADS : ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment'])].sort());
+      for (let i = 1; i < ms.rows.length; i++) expect(ms.rows[i - 1]!.value, m.name).toBeGreaterThanOrEqual(ms.rows[i]!.value);
+      for (const r of ms.rows) if (r.kind === 'need' && r.value > 0) expect(r.tip.length, `${m.name} ${r.label}: the items it got`).toBeGreaterThan(0);
+      expect(ms.short, m.name).toBeCloseTo(ms.need == null ? 0 : Math.max(0, Math.round((ms.need - p.total) * 10) / 10), 9);
+    }
+  });
+  it('a need whose building is missing is a 0 row with the reason; Food at zero is the penalty row', () => {
+    const s = newGame({ seed: 7 }), ms = moraleSources(s, s.roster.mercs[0]!);
+    const food = ms.rows.find(r => r.label === 'Food')!;
+    expect(food.value).toBe(0);
+    expect(food.tip[0]).toBe('Mess Hall not built');
+    expect(ms.rows.find(r => r.kind === 'penalty')).toMatchObject({ label: 'No Food', value: P.morale.foodPenalty });
+    expect(ms.rows.at(-1)!.kind).toBe('penalty'); // the negative last
+  });
+  it('a served need whose goods are all out is a 0 row naming the good', () => {
+    const s = clone(s0), m = s.roster.mercs.find(x => (moraleParts(s0, x).needs.Food ?? 0) > 0)!;
+    for (const g of LEDGER.needs.Food!.flatMap(r => r.goods)) s.stock[g] = 0;
+    s.base.flows = {};
+    const food = moraleSources(s, m).rows.find(r => r.label === 'Food')!;
+    expect(food.value).toBe(0);
+    expect(food.tip[0]).toMatch(/ out$/);
   });
 });
 
