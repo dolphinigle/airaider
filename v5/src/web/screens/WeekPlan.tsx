@@ -1,8 +1,9 @@
 // Week plan (D-0405 slice B): what needs a fix this week as alert cards (an icon, a few words, the faces or goods involved and one
-// fix button: the listed wf<n> choice), then every unit in a lane per activity (faces; a working face wears its Job's icon). A pure
-// read of the engine's weekPlan(): each card's facts are the warning's fields, its sentence is the card's tip (D-0467).
+// fix button: the listed wf<n> choice), then every unit in a lane per activity (faces; a working face wears its building's key icon,
+// the one on its base tile). A pure read of the engine's weekPlan(): each card's facts are the warning's fields, its sentence is
+// the card's tip (D-0467).
 
-import { NEED_GLYPH, hungerPreview, weekPlan, type PlanKind, type PlanRow, type PlanWarning } from '../../engine/index';
+import { NEED_GLYPH, buildingKey, hungerPreview, weekPlan, type PlanKind, type PlanRow, type PlanWarning } from '../../engine/index';
 import type { Choice, Merc } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import { findChoice, goodIcon, unitById } from '../look';
@@ -10,7 +11,6 @@ import { Chip, PortraitCard, tip, type BadgeSpec } from '../kit';
 import { ChoiceBtn } from '../ui';
 import { ScreenHead } from './common';
 import { walkTo } from './Housing';
-import { jobIcon } from './JobSlots';
 import type { ScreenProps } from './props';
 import './weekplan.css';
 
@@ -61,9 +61,8 @@ function head(w: PlanWarning): { icon: string; title: string; tone: 'bad' | 'war
 /** Open a unit's card: it is not listed on this screen, so walk back and through listed choices only (the Roster door on the base). */
 const openUnit = (cs: Choice[], act: Act, id: string): void => walkTo(cs, act, now => findChoice(now, 'open', x => x.screen === 'merc' && x.id === id), 'roster');
 
-function Face({ m, row, onOpen, size = 'sm', badges = [] }: { m: Merc; row?: PlanRow; onOpen: () => void; size?: 'xs' | 'sm'; badges?: BadgeSpec[] }) {
+function Face({ m, row, mark, onOpen, size = 'sm', badges = [] }: { m: Merc; row?: PlanRow; mark?: string; onOpen: () => void; size?: 'xs' | 'sm'; badges?: BadgeSpec[] }) {
   const away = row?.kind === 'quest' || row?.kind === 'loan';
-  const k = row?.building ? (JOBS[row.building] ?? []).findIndex(j => j.name === row.job) : -1;
   const at = row?.building && (row.kind === 'work' || row.kind === 'rest') ? row.building : null;
   const where = at ? ((JOBS[at]?.length ?? 0) > 1 ? `${at}: ${row!.job}` : at) : row && row.kind !== 'quest' && (row.kind !== 'idle' || row.building) ? row.what : null;
   const lines = [m.name, where, row?.note];
@@ -71,7 +70,7 @@ function Face({ m, row, onOpen, size = 'sm', badges = [] }: { m: Merc; row?: Pla
   return (
     <span className="wp-face">
       <PortraitCard m={m} size={size} name={false} dim={away} badges={bs.length ? bs : undefined} onClick={onOpen} tip={lines} />
-      {at && <span className="wp-bic" aria-hidden="true">{jobIcon(at, Math.max(0, k))}</span>}
+      {at && mark && <span className="wp-bic" aria-hidden="true">{mark}</span>}
     </span>
   );
 }
@@ -99,6 +98,9 @@ export function WeekPlan({ s, cs, send, act }: ScreenProps) {
     const kind = h.need === 'Food' ? (h.leaving ? 'hungryLeaving' : 'hungry') : (h.leaving ? 'thirstyLeaving' : 'thirsty');
     marks.set(h.unit, [...(marks.get(h.unit) ?? []), { kind, n: h.streak, tip: [h.text] }]);
   }
+  // each building's key icon once (buildingKey: the icon its base tile's output chip shows)
+  const icons = new Map<string, string>();
+  const keyIcon = (b: string): string => icons.get(b) ?? (icons.set(b, buildingKey(s, b).icon), icons.get(b)!);
   return (
     <section className="screen wp-screen" data-testid="weekplan-screen">
       <ScreenHead title="Week plan" icon="🗓️" cs={cs} send={send} />
@@ -115,7 +117,7 @@ export function WeekPlan({ s, cs, send, act }: ScreenProps) {
             <section key={l.kind} className={`wp-lane${l.kind === 'idle' ? ' idle' : ''}`} data-testid={`lane-${l.kind}`}>
               <header className="wp-lhead" {...tip([l.name, `${rows.length}`])}><span aria-hidden="true">{l.icon}</span><span className="wp-lname">{l.name}</span><span className="wp-ln">{rows.length}</span></header>
               <div className="wp-lfaces">
-                {rows.map(r => { const m = unitById(s, r.unit); return m ? <Face key={r.unit} m={m} row={r} badges={marks.get(r.unit)} onOpen={() => openUnit(cs, act, r.unit)} /> : null; })}
+                {rows.map(r => { const m = unitById(s, r.unit); return m ? <Face key={r.unit} m={m} row={r} mark={r.building ? keyIcon(r.building) : undefined} badges={marks.get(r.unit)} onOpen={() => openUnit(cs, act, r.unit)} /> : null; })}
               </div>
             </section>
           );
