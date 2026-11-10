@@ -72,6 +72,8 @@ export const captiveDear = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.
 /** The open Captive buyers on the board, with their place number on it (the Contracts Office's cc<n> / cd<n> ids). */
 export const captiveBuyers = (s: GameState): { o: CaptiveOffer; n: number }[] =>
   (s.contracts?.offers ?? []).flatMap((o, i) => (o.kind === 'captive' && o.status === 'open' ? [{ o, n: i + 1 }] : []));
+/** D-0435: a Captive buyer's weeks left on the board (this week included) and the most it ever stands (P.contracts.captiveWeeks), for both UIs. */
+export const buyerWeeks = (s: GameState, o: CaptiveOffer): { left: number; max: number } => ({ left: Math.max(0, o.until - s.week + 1), max: P.contracts.captiveWeeks });
 /** D-0438: the Pens screen's line on one open Captive buyer, both UIs: who fills it now, else who could train toward it at the Pit. */
 export function buyerFit(s: GameState, o: CaptiveOffer): string {
   const fill = captiveMatches(s, o), near = captiveNear(s, o);
@@ -167,6 +169,9 @@ export function captiveChoices(s: GameState): Choice[] {
   }
   return out;
 }
+
+/** D-0428 item 7: the gold fee to upgrade a captive to a thrall, for both UIs (shown even while the upgrade is blocked). */
+export const upgradeFee = (): number => P.captives.upgradeFee;
 
 /** Why no upgrade choice is listed now ('' when they are), for both UIs. */
 export function upgradeBlock(s: GameState): string {

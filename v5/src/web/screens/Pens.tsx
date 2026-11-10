@@ -13,8 +13,8 @@ import { useState } from 'react';
 import type { CaptiveOffer, GameState, Merc } from '../../engine/types';
 import { ALL_SKILLS, type SkillName } from '../../engine/data';
 import {
-  P, PIT, YARD, buyerFit, captiveBuyers, captiveLesson, captiveMatches, captiveNear, captivePrice, captiveWants, freeCells, freePens, penCap, pensFull, pensLines,
-  pensOpen, pensWaiting, pitSeatsFree, pitStudents, pitXp, skillBar, starCap, traitGlyph, unitStar, upgradeBlock, upgradeLine, weeksText,
+  PIT, YARD, buyerFit, buyerWeeks, captiveBuyers, captiveLesson, captiveMatches, captiveNear, captivePrice, captiveWants, freeCells, freePens, penCap, pensFull, pensLines,
+  pensOpen, pensWaiting, pitSeatsFree, pitStudents, pitXp, skillBar, starCap, traitGlyph, unitStar, upgradeBlock, upgradeFee, upgradeLine, weeksText,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice } from '../look';
 import { StarRow } from '../icons';
@@ -93,7 +93,7 @@ function CaptiveCard({ s, cs, send, c }: Cs & { c: Merc }) {
   const open = cs.find(x => x.cmd.t === 'open' && x.cmd.screen === 'merc' && x.cmd.id === c.id);
   const skills = ALL_SKILLS.filter(k => c.skills[k]).sort((a, b) => c.skills[b]!.star - c.skills[a]!.star || c.skills[b]!.level - c.skills[a]!.level);
   const who = c.traits.filter(t => WHO.includes(t.kind)), traits = c.traits.filter(t => !WHO.includes(t.kind));
-  const pv = up?.preview as { fee?: number; cellsFree?: number } | undefined, fee = pv?.fee ?? P.captives.upgradeFee;
+  const pv = up?.preview as { fee?: number; cellsFree?: number } | undefined, fee = pv?.fee ?? upgradeFee();
   const price = captivePrice(c), block = upgradeBlock(s);
   return (
     <div className="pn-card" data-testid="captive">
@@ -117,7 +117,7 @@ function CaptiveCard({ s, cs, send, c }: Cs & { c: Merc }) {
 
 /** A Captive buyer as a small request card: the want, the price, who fills it (✓) or could train toward it, the weeks left. */
 function Buyer({ s, o, go }: { s: GameState; o: CaptiveOffer; go?: () => void }) {
-  const fill = captiveMatches(s, o), near = captiveNear(s, o), left = Math.max(0, o.until - s.week + 1);
+  const fill = captiveMatches(s, o), near = captiveNear(s, o), weeks = buyerWeeks(s, o);
   return (
     <NodeCard size="sm" icon={<span className="pn-ask">{SKILL_ICON[o.skill] ?? '📜'}<b className="pn-slv">{o.level}</b></span>} state={fill.length ? 'ready' : 'short'} onClick={go} testid="captive-buyer"
       tip={[o.client, `${o.skill} ${o.level}${o.cond ? `, ${o.cond.value}` : ''}`, buyerFit(s, o)]}
@@ -125,7 +125,7 @@ function Buyer({ s, o, go }: { s: GameState; o: CaptiveOffer; go?: () => void })
       effect={<span className="pn-fit">
         {fill.map(c => <span key={c.id} className="pn-fc ok"><PortraitCard m={c} size="xs" tip={[c.name, 'fills it now']} /><span aria-hidden="true">✓</span></span>)}
         {!fill.length && near.map(c => <span key={c.id} className="pn-fc"><PortraitCard m={c} size="xs" dim tip={[c.name, `train ${o.skill} to ${o.level}`]} /><span aria-hidden="true">🎯</span></span>)}
-        <Pips n={left} max={P.contracts.captiveWeeks} icon="⏳" tip={['Weeks left', `on the board through week ${o.until}`]} />
+        <Pips n={weeks.left} max={weeks.max} icon="⏳" tip={['Weeks left', `on the board through week ${o.until}`]} />
       </span>} />
   );
 }

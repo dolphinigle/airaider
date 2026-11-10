@@ -12,7 +12,7 @@
 import { P } from '../params';
 import { START_RESEARCH } from '../data';
 import type { BaseState, BuildingState, GameState } from '../types';
-import { activeNodes, buildingMods, fitsSlot, relicIn } from './rules';
+import { activeNodes, activeTier, buildingMods, fitsSlot, relicIn } from './rules';
 import { makeBuilding } from './actions';
 export type { BoostView, SlotFit } from './actions';
 export type { FedShares } from './week';
@@ -59,6 +59,12 @@ export const resting = (s: GameState, unit: string): boolean => { const j = jobO
 /** Free rooms (mercs) and cells (thralls): the roster caps (D-0300: each room +1 max mercs, each cell +1 max thralls, D-0428). */
 export const freeRooms = (s: GameState): number => (s.base.buildings.Dormitory?.rooms.length ?? 0) - s.roster.mercs.length;
 export const freeCells = (s: GameState): number => (s.base.buildings['Captive Quarters']?.rooms.length ?? 0) - s.roster.thralls.length;
+/** The most rooms (Dormitory) or cells (Captive Quarters) the building's research step allows (P.base.dormRooms / P.base.cells), for both UIs; 0 if not built. */
+export function housingCap(s: GameState, name: 'Dormitory' | 'Captive Quarters'): number {
+  const h = s.base.buildings[name];
+  if (!h) return 0;
+  return (name === 'Dormitory' ? P.base.dormRooms : P.base.cells)[activeTier(activeNodes(s, h))] ?? h.rooms.length;
+}
 /** A unit's Morale (a thrall's Terror) as last set at End week, for the roster's level gate (D-0298, D-0299). */
 export const moraleOf = (s: GameState, unit: string): number => [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === unit)?.morale ?? 0;
 

@@ -15,13 +15,14 @@
   background: repeating-linear-gradient(135deg, var(--sunk) 0 2px, var(--card) 2px 14px); }
 .hs-bed.cell { background: repeating-linear-gradient(90deg, var(--sunk) 0 3px, var(--card) 3px 16px); }
 .hs-bed.free { box-shadow: none; }
-.hs-art { position: absolute; left: var(--s1); top: var(--s1); font-size: var(--i-md); line-height: 1; opacity: .55; pointer-events: none; }
+.hs-art { position: absolute; right: var(--s1); top: var(--s1); font-size: var(--i-md); line-height: 1; opacity: .55; pointer-events: none; }
 .hs-bed .k-pc { max-width: 100%; }
 .hs-bed .k-pc.md { width: 100%; }
 .hs-bed .k-pc.md .k-pc-name { max-width: 100%; font: 600 var(--t-sm)/1.2 var(--body); }
 .hs-bed .k-pc-name { background: color-mix(in srgb, var(--card) 85%, transparent); border-radius: var(--r-sm); padding: 0 var(--s1); }
-.hs-relic { position: absolute; right: var(--s1); top: var(--s1); }
-.hs-relic .k-slot.sm { --ss: var(--face-xs); }
+/* the socket takes the tile's top-left corner: the face's top-right holds the ⤒ badge (kit .k-corner), its bottom-left the Lv */
+.hs-relic { position: absolute; left: var(--s1); top: var(--s1); z-index: 1; }
+.hs-relic .k-slot.sm { --pcs: var(--face-xs); }
 .hs-add { align-content: center; gap: var(--s2); background: var(--panel); border-style: dashed; box-shadow: none; }
 .hs-plus { font: 700 var(--t-lg) var(--display); color: var(--gold); }
 .hs-add .k-cost { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s1); }

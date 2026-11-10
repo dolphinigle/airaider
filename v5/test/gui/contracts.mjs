@@ -44,7 +44,7 @@ await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
 // D-0428: the Pens door opens the Pens screen (test/gui/pens.mjs drives it)
 await click('[data-door="pens"]');
-await page.waitForSelector('text=Captives are free stock');
+await page.waitForSelector('[data-testid="pens"]');
 await shot('pens');
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');

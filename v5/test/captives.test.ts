@@ -4,10 +4,10 @@
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { ALL_SKILLS, COMMON_SKILLS, GENDERS, JOBS, RACES, type SkillName } from '../src/engine/data';
-import { canWork, claimRungs, makeBuilding, rung, rungFor } from '../src/engine/base';
+import { canWork, claimRungs, housingCap, makeBuilding, rung, rungFor } from '../src/engine/base';
 import { captiveBuyerPrice, captiveDear, captiveMatches, captiveReach, dealBoard } from '../src/engine/contracts';
 import {
-  PIT, YARD, unitStar, unitWorth, baseLevel, bestBase, captivePrice, drawKind, floorOf, lessonWeeks, newMerc, newTicket, penCap, pitOutput, restockMarket, sellables, ticketKinds, unknownValue,
+  PIT, YARD, buyerWeeks, upgradeFee, unitStar, unitWorth, baseLevel, bestBase, captivePrice, drawKind, floorOf, lessonWeeks, newMerc, newTicket, penCap, pitOutput, restockMarket, sellables, ticketKinds, unknownValue,
 } from '../src/engine/roster';
 import { makeBoard } from '../src/engine/quest';
 import { idleUnits, resolveWeek } from '../src/engine/week';
@@ -455,5 +455,20 @@ describe('D-0428: a captive\'s card opens from the pens (ui-ai.md Pens)', () => 
     expect(card).toMatch(/Traits: /);
     expect(card).not.toMatch(/wage|Morale|Terror|Lv \d+ ·|XP \d/);
     expect(text).not.toContain('(gone)');
+  });
+});
+
+describe('the read helpers both UIs show (housing cap, upgrade fee, a buyer\'s weeks left)', () => {
+  it('housingCap is the step\'s room or cell maximum (0 unbuilt); upgradeFee is the fee; buyerWeeks counts this week in and stops at 0', () => {
+    const s = yard();
+    expect(housingCap(s, QUARTERS)).toBe(0);
+    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 14);
+    expect(housingCap(s, QUARTERS)).toBe(P.base.cells[1]); // a built step-1 building: the step-1 maximum
+    expect(housingCap(s, 'Dormitory')).toBe(P.base.dormRooms[1]);
+    expect(housingCap(s, QUARTERS)).toBeGreaterThanOrEqual(s.base.buildings[QUARTERS]!.rooms.length);
+    expect(upgradeFee()).toBe(P.captives.upgradeFee);
+    const o = { until: s.week + 2 } as CaptiveOffer;
+    expect(buyerWeeks(s, o)).toEqual({ left: 3, max: P.contracts.captiveWeeks });
+    expect(buyerWeeks({ ...s, week: s.week + 9 }, o).left).toBe(0);
   });
 });

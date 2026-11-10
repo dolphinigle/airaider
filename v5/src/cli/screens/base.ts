@@ -4,7 +4,7 @@
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import { BUILDINGS, DREADS, JOBS, LEDGER, NEEDS } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, idleUnits, libraryOpen, needServing, nodeState,
+  P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, previewWeek, stockView, fitLines, NEED_OF,
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
@@ -170,7 +170,7 @@ const TRAINING_SCREEN: Render = s => {
 const housing = (name: 'Dormitory' | 'Captive Quarters'): Render => s => {
   const h = s.base.buildings[name];
   if (!h) return [`${name}: not built`];
-  const kind = name === 'Dormitory' ? 'room' : 'cell', cap = (name === 'Dormitory' ? P.base.dormRooms : P.base.cells)[activeTier(activeNodes(s, h))]!;
+  const kind = name === 'Dormitory' ? 'room' : 'cell', cap = housingCap(s, name);
   const out = [`${name} ${pips(h.tier)}: ${h.rooms.length} ${kind}s (up to ${cap} at this tier) · ${h.rooms.filter(r => r.occupant).length} occupied`];
   h.rooms.forEach((r, i) => {
     const slot = { kind, index: i } as const, rel = relicIn(s, slot);

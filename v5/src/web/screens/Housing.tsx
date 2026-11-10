@@ -7,7 +7,7 @@
 // (dreadStatus), each opening its building. Every press is a listed choice or a walk through listed choices.
 
 import type { Choice, Merc } from '../../engine/types';
-import { NEED_GLYPH, P, activeNodes, activeTier, choices, costView, dreadStatus, levelGate, nodeState, treeOf } from '../../engine/index';
+import { NEED_GLYPH, activeNodes, choices, costView, dreadStatus, housingCap, levelGate, nodeState, treeOf } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
 import { byId, findChoice } from '../look';
 import { focusResearch, walkToResearch } from '../researchView';
@@ -56,7 +56,7 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
   const Kind = dorm ? 'Room' : 'Cell', icon = dorm ? '🛏️' : '⛓️';
   if (!h) return <section className="screen hs"><ScreenHead title={name} cs={cs} send={send} /><p className="note">🔒 Not built yet</p></section>;
   const act0 = activeNodes(s, h), node = treeOf(name).find(n => n.kind === 'room'), st = node ? nodeState(s, h, node, act0) : null;
-  const cap = (dorm ? P.base.dormRooms : P.base.cells)[activeTier(act0)] ?? h.rooms.length;
+  const cap = housingCap(s, name);
   const used = h.rooms.filter(r => r.occupant).length, full = used >= h.rooms.length;
   const relicOpen = (act0.relic ?? 0) > 0;
   const research = byId(cs, 'back') ? () => toResearch(cs, act, name) : undefined;
@@ -64,7 +64,7 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
   return (
     <section className="screen hs">
       <ScreenHead title={name} cs={cs} send={send} right={
-        <Chip icon={icon} n={`${used}/${cap}`} tone={full ? 'warn' : 'plain'}
+        <Chip icon={icon} n={`${used}/${h.rooms.length}`} tone={full ? 'warn' : 'plain'}
           tip={[`${Kind}s`, `${h.rooms.length} built, ${used} taken`, `up to ${cap} at this step`, dorm ? 'Each room holds one merc, so rooms cap the roster.' : 'Each cell holds one thrall.']} />
       } />
       {(!dorm || !relicOpen) && <div className="hs-top">
