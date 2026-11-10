@@ -12,7 +12,7 @@ import type { Choice, GameState, Merc, Relic, RelicSlotRef } from '../../engine/
 import { RELIC_SKILLS, RELIC_TYPES } from '../../engine/data';
 import {
   TYPE_GLYPH, askedBy, bestForger, draftRelic, equipText, forgeLines, forgeOpen, forgePreview, lastForged, normDraft, qualityGlyph,
-  skillGlyph, skillLean, skillLeans, slotFit, slotFits, slotWants, traitText, typeCost, typeCostText, type ForgePreview, type SlotFit,
+  skillGlyph, skillLean, skillLeans, slotFit, slotFits, slotWants, traitText, typeCostText, type ForgePreview, type SlotFit,
 } from '../../engine/index';
 import { KIND_ICON, buildingImg, byId, r1 } from '../look';
 import { ChoiceBtn } from '../ui';
@@ -150,9 +150,10 @@ function Expected({ p }: { p: ForgePreview }) {
 
 function TypeTile({ s, p, t, c, send }: { s: GameState; p: ForgePreview; t: (typeof RELIC_TYPES)[number]; c?: Choice; send: Send }) {
   const on = p.draft.type === t, n = askedBy(s, t), b = bestForger(s, t), e = pv(c);
-  const line = on ? p.lines.find(l => l.label.startsWith('Type')) : undefined, cost = line ? line.cost * p.mult : typeCost(p.material, t); // the picked one as the anvil's chip (× the forger's shortfall)
+  // the engine's preview of the draft with this Type: its Type line × its own forger's shortfall, the number the anvil's chip shows once picked
+  const q = on ? p : forgePreview(s, { ...p.draft, type: t }), line = q?.lines.find(l => l.label.startsWith('Type')), cost = q && line ? line.cost * q.mult : 0;
   const lines = [
-    t, typeCostText(p.material, t),
+    t, typeCostText(p.material, t), q?.short && cost > 0 ? `×${r1(q.mult)}: the forger is short` : null,
     n.open ? `${n.open} empty slot${n.open > 1 ? 's' : ''} take it` : n.all ? `${n.all} taken slot${n.all > 1 ? 's' : ''} take it` : 'no open slot takes it',
     `${skillGlyph(b.skill)} ${b.unit ? b.name : 'nobody'}, ${b.skill} ${b.level}${b.level >= p.threshold ? ' ✓' : ` (needs ${p.threshold})`}`,
     !on && e.expected != null ? `expected ${e.expected}★` : null,
