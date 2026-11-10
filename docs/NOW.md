@@ -10,7 +10,7 @@
 
 **The designer's read (2026-11-09, verbatim): "i think game is fun just a lot of UI issues."** and "pls fix the ui, you have until tmr. it should be more gamified. right now it feels like a spreadsheet". The UI pass answers it: every GUI screen rebuilt on one design language ([design/ui-language.md](design/ui-language.md)), recorded in **D-0493** (the designer's quotes, what was built, each stage's readings, the proposed items).
 
-**Where:** branch `ui/night-feedback`, worktree `/home/irvan/airaider-ui` (24 stages from two lanes merged, then the integrate stage). Not merged to `main` yet: the orchestrator merges it; then the designer plays from `/home/irvan/airaider` as usual (`npm run gui:lan`, 5175/3212). Saves carry over (every new field is optional).
+**Where:** merged into `main` at 02eaa776 (2026-11-10). The designer restarts `npm run gui:lan` from `/home/irvan/airaider/v5` and sends feedback. Trees still on disk: `airaider-ui` (branch `ui/night-feedback`, integration), `airaider-ui-a`, `airaider-ui-b` (lanes), `airaider-night` (balance workflow `wx4g71722` still running: B4 round 3, E-0160 in flight), `airaider-playtest` (frozen); delete the UI trees and the playtest tree once the designer confirms main. When the night branch is merged into main, its D-0483/D-0484 clash with the Goods records D-0483/D-0484: renumber the night ones (and their frontmatter ids and references); do not let it bring back a tracked `v5/node_modules` symlink.
 
 **Built (both UIs):**
 - Tokens, shipped fonts, a kit of parts with a `#kit` gallery; one tooltip system; icons for every good.
