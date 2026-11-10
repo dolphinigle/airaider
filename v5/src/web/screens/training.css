@@ -71,11 +71,13 @@
 .tg-none { margin: 0; color: var(--muted); font-size: var(--t-sm); }
 
 .tg-assign { display: grid; gap: var(--s1); min-width: 260px; }
-.tg-arow { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: var(--s2); padding: var(--s1) var(--s2); text-align: left;
+.tg-arow { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto auto auto; align-items: center; gap: var(--s1); padding: var(--s1) var(--s2); text-align: left;
   border: 1px solid var(--edge); border-radius: var(--r); background: var(--card); color: var(--ink); font: 400 var(--t-sm) var(--body); cursor: pointer; }
 .tg-arow:hover { border-color: var(--gold); }
 .tg-arow:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .tg-aname { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tg-leave { display: inline-flex; align-items: center; gap: 1px; color: var(--muted); }
+.tg-leave img { width: 24px; height: 20px; object-fit: cover; border-radius: var(--r); border: 1px solid var(--edge); }
 
 @media (max-width: 700px) {
   .tg-bench.k-panel { width: 100%; gap: var(--s3); padding: var(--s3); }

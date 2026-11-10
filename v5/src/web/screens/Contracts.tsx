@@ -6,7 +6,7 @@
 // (a ghost slot of the ask when none match); a Captive buyer's weeks left as ⏳ pips; ✕ declines. Every number is the engine's
 // (the offer's stamped terms, payFactor, loanCandidates, relicMatches, captiveMatches, the choices' previews); every press a listed choice.
 
-import { OFFICE, P, TYPE_GLYPH, baseLevel, boardSize, buyerWeeks, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, loanCandidates, payFactor, relicMatches, traitGlyph, unknownValue } from '../../engine/index';
+import { OFFICE, TYPE_GLYPH, baseLevel, boardSize, buyerWeeks, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, loanCandidates, payFactor, payRule, relicMatches, traitGlyph, unknownValue } from '../../engine/index';
 import type { SkillName } from '../../engine/data';
 import type { Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, goodIcon, r1 } from '../look';
@@ -132,7 +132,7 @@ function Head({ s }: { s: GameState }) {
       ))}
       {!brokers.length && <Chip size="sm" icon={icon} n="—" short tip={['No Broker', 'assign one on the Job board']} />}
       <Chip size="sm" n={`pay ×${pay.toFixed(2)}`} tone={pay > 1 ? 'ok' : 'plain'}
-        tip={['Pay', `the Broker's work last week ${r1(out)}`, `×(1 + ${Math.round(P.contracts.payPerWp * 100)}% a work above 1), at most ×${P.contracts.payCap}`, `${boardSize(s)} notices a week`]} />
+        tip={['Pay', `the Broker's work last week ${r1(out)}`, payRule(), `${boardSize(s)} notices a week`]} />
       {taken.length > 0 && <span className="ct-stamps" data-testid="taken">
         {taken.map(k => <span key={k} className="ct-stamp" {...tip([`${KIND[k].name} taken`, `${c.taken[k]} this week`])}>{KIND[k].icon}{c.taken[k] > 1 ? `×${c.taken[k]}` : ''}</span>)}
         {c.taken.gold > 0 && gold(c.taken.gold, ['Taken this week', `${c.taken.gold} gold`])}

@@ -4,9 +4,9 @@
 // them for every tile stays cheap. previewWeek itself is untouched: the auto-player and the bench keep calling it as before.
 // D-0492 (docs/design/wp-model.md): when the work-point refactor lands, only buildingKey changes.
 
-import type { GameState, Merc } from '../types';
+import type { GameEvent, GameState, Merc } from '../types';
 import { P } from '../params';
-import { NEED_OF, activeNodes, activeSlots, buildingOutput, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
+import { NEED_OF, activeNodes, applyBaseCommand, jobOf, activeSlots, buildingOutput, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
 import { applyRosterCommand, canLevelUp, maxHp, pitOutput, wage, xpBar, type XpBar } from '../roster';
@@ -47,6 +47,29 @@ function projectWeek(s: GameState): Projection {
 
 /** The state after this week as planned now (the projection's copy; a read, never stepped further). */
 export const projectedState = (s: GameState): GameState => projectWeek(s).projected;
+
+// ------------------------------------------------------------ an assign before it is pressed
+
+export interface AssignEffect {
+  leaves: string | null; // the building whose Job the unit leaves (null: no Job now, or another Job in the same building)
+  held: number;          // next week's projected Prestige held as planned now (the top bar's ghost)
+  after: number;         // the same with the assign made
+  prestige: number;      // after - held
+}
+/**
+ * What an assign does before it is pressed (ui-language.md: every action shows its projected effect at once): the Job the unit
+ * leaves (an assign moves it, one Job each) and next week's projected Prestige held before and after, on the same projection
+ * as the top bar. Reads a copy: the state is not changed. A refused assign (the unit cannot work it) shows no change.
+ */
+export function assignEffect(s: GameState, unit: string, building: string, job: number): AssignEffect {
+  const from = jobOf(s, unit), held = projectWeek(s).projected.base.prestige.held;
+  const c = { ...clone({ ...s, history: [] }), history: s.history };
+  const ev: GameEvent[] = [];
+  applyBaseCommand(c, { t: 'assign', unit, building, job }, ev);
+  if (ev.some(e => e.t === 'error')) return { leaves: null, held, after: held, prestige: 0 }; // a refused assign moves nobody
+  const after = projectWeek(c).projected.base.prestige.held;
+  return { leaves: from && from.building !== building ? from.building : null, held, after, prestige: after - held };
+}
 
 // ------------------------------------------------------------ Morale and the level gate
 

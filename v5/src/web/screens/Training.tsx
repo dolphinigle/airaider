@@ -11,10 +11,10 @@
 import { useEffect, useState } from 'react';
 import { ALL_SKILLS, JOBS, type SkillName } from '../../engine/data';
 import {
-  P, awayIds, baseLevel, effLevelText, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, skillBar, teachable, trainersOf, weeksText,
+  assignEffect, awayIds, baseLevel, effLevelText, lessonFor, lessonLine, lessonStatus, lessonsOf, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, skillBar, teachable, trainersOf, weeksText,
 } from '../../engine/index';
 import type { Choice, GameState, Lesson, Merc } from '../../engine/types';
-import { SKILL_ICON, byId, findChoice } from '../look';
+import { SKILL_ICON, buildingImg, byId, findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Gauge, Panel, Popover, PortraitCard, ScreenHead, Slot, Stepper, num, tip } from '../kit';
 import { Rest, unitOf } from './parts';
@@ -155,19 +155,25 @@ function LessonPicker({ s, cs, send, picked, trainer }: Cs & { picked: Merc; tra
   );
 }
 
-/** The assign choices for an empty bench: faces with their 🚩 level and work a week. */
+/** The assign choices for an empty bench: faces with their 🚩 level and work a week, the Job each leaves and the projected Prestige. */
 function TrainerPicker({ s, list, send }: { s: GameState; list: Choice[]; send: (c: Choice) => void }) {
   const away = new Set(awayIds(s));
   return (
     <div className="tg-assign">{list.map(c => {
-      const id = (c.cmd as { unit: string }).unit, m = unitOf(s, id), pv = c.preview as { level?: number; wp?: number } | undefined;
+      const cmd = c.cmd as { unit: string; building: string; job: number }, id = cmd.unit, m = unitOf(s, id), pv = c.preview as { level?: number; wp?: number } | undefined;
       if (!m) return null;
+      const fx = assignEffect(s, id, cmd.building, cmd.job), from = fx.leaves ? s.base.buildings[fx.leaves] : undefined;
       return (
         <button key={c.id} type="button" className="tg-arow" data-testid="trainer-pick" {...tip([c.label], { named: true })} onClick={() => send(c)}>
           <PortraitCard m={m} size="xs" dim={away.has(id)} badges={away.has(id) ? [{ kind: 'away' }] : undefined} />
           <span className="tg-aname">{m.name}</span>
           <Chip size="sm" icon={SKILL_ICON.Leadership} n={pv?.level ?? baseLevel(m, 'Leadership')} />
-          {pv?.wp != null && <Chip size="sm" icon="⚒" n={pv.wp} tip={['Work a week', `${pv.wp}`]} />}
+          {pv?.wp != null ? <Chip size="sm" icon="⚒" n={pv.wp} tip={['Work a week', `${pv.wp}`]} /> : <span />}
+          {from ? <span className="tg-leave" data-testid="trainer-leaves" {...tip(['Leaves', from.name], { named: true })}>
+            <span aria-hidden="true">⇠</span><img src={buildingImg(from.name, from.tier)} alt="" draggable={false} />
+          </span> : <span />}
+          {fx.prestige !== 0 ? <span data-testid="trainer-prestige"><Chip size="sm" icon="◆" tone="prestige" delta={fx.prestige}
+            tip={['Projected Prestige', `next week ${num(fx.held)} → ${num(fx.after)}`, from ? `${from.name} loses its worker` : null]} /></span> : <span />}
         </button>
       );
     })}</div>
@@ -188,11 +194,11 @@ export function Training({ s, cs, send, act }: ScreenProps) {
   }, [pickedId, pin.el, pin.trainer]);
   const b = s.base.buildings[TRAINING];
   const rules = [TRAINING, "A trainer teaches a skill the student holds, up to the trainer's own level in it.",
-    `Each student gets ${P.training.xpPerWp} XP a week per work of the trainer; the trainer's week is teaching and a taught student's home Job idles; a paused lesson costs nothing.`];
+    `${paceRule()}; the trainer's week is teaching and a taught student's home Job idles; a paused lesson costs nothing.`];
   const title = <>{TRAINING} <span className="tg-info" tabIndex={0} {...tip(rules)}>ⓘ</span></>;
   if (!b) return <section className="screen tg"><ScreenHead title={title} cs={cs} send={send} /><p className="note">🔒 Build the {TRAINING}</p></section>;
   const picked = pickedId ? s.roster.mercs.find(m => m.id === pickedId) : undefined;
-  const trainers = trainersOf(s), per = placesPerTrainer(s), away = new Set(awayIds(s));
+  const trainers = trainersOf(s), per = placesPerTrainer(s), locked = placesLocked(s), away = new Set(awayIds(s));
   const job = JOBS[TRAINING]![0]!, jsk = (job.skill ?? 'Leadership') as SkillName, slots = b.jobs[0]!.slots, max = job.max ?? 1;
   const assign = cs.filter(c => c.cmd.t === 'assign');
   const free = cs.filter(c => /^tn\d+$/.test(c.id));
@@ -208,7 +214,7 @@ export function Training({ s, cs, send, act }: ScreenProps) {
           const mine = lessonsOf(s).filter(l => l.trainer === t.id), left = placesLeft(s, t.id), pace = paceOf(s, t);
           const un = findChoice(cs, 'unassign', c => c.unit === t.id), isAway = away.has(t.id);
           const lv = baseLevel(t, jsk);
-          const lockedSeat = per < P.training.placesUpgraded && mine.length < P.training.placesUpgraded;
+          const lockedSeat = locked > 0 && mine.length < per + locked;
           return (
             <Panel key={t.id} className="tg-bench" testid="bench">
               <div className="tg-trainer">
@@ -218,7 +224,7 @@ export function Training({ s, cs, send, act }: ScreenProps) {
                   {un && <button type="button" className="tg-x" aria-label={`Unassign ${t.name}`} {...tip(['Unassign', un.label], { named: true })} onClick={() => send(un)}>×</button>}
                 </span>
                 <Chip size="sm" icon="✦" n={num(pace.xpWeek)} text="/ wk" tone="xp"
-                  tip={['XP a week, each student', `${num(pace.wp)} work a week × ${P.training.xpPerWp} XP`, `from ${jsk} ${effLevelText(t, jsk)}`]} />
+                  tip={['XP a week, each student', paceText(s, t), `from ${jsk} ${effLevelText(t, jsk)}`]} />
               </div>
               <div className="tg-seats">
                 {seats(mine)}

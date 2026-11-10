@@ -41,6 +41,8 @@ export function payFactor(s: GameState): number {
   const c = P.contracts;
   return Math.max(1, Math.min(c.payCap, 1 + c.payPerWp * (buildingOutput(s, OFFICE) - 1)));
 }
+/** The pay rule in words, for the screens' tips: "×(1 + 8% a work above 1), at most ×1.5". */
+export const payRule = (): string => `×(1 + ${Math.round(P.contracts.payPerWp * 100)}% a work above 1), at most ×${P.contracts.payCap}`;
 /** Offers on the board now: the base three plus the card's "Fourth offer" / "Fifth offer" upgrades that are on. */
 export function boardSize(s: GameState): number {
   const b = s.base.buildings[OFFICE], act = b ? activeNodes(s, b) : {};

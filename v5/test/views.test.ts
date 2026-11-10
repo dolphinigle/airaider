@@ -2,12 +2,12 @@
 // without changing the state or drawing from s.rng.
 import { describe, expect, it } from 'vitest';
 import {
-  P, attrEffects, attrTenths, buildingKey, canLevelUp, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, levelUpPreview, maxHp, moraleParts, power, wage, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
+  P, assignEffect, attrEffects, attrTenths, buildingKey, canLevelUp, canWork, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, levelUpPreview, maxHp, moraleParts, power, wage, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
 } from '../src/engine';
-import { buildCost, goodValue, makeBuilding, shortOf, treeOf } from '../src/engine/base';
-import type { Relic, Want } from '../src/engine/types';
+import { applyBaseCommand, buildCost, goodValue, makeBuilding, shortOf, treeOf } from '../src/engine/base';
+import type { GameEvent, Relic, Want } from '../src/engine/types';
 import { materialWp } from '../src/engine/base/rules';
-import { BUILDINGS, DREADS, GOOD_GLYPH, GOOD_NAMES, LEDGER } from '../src/engine/data';
+import { BUILDINGS, DREADS, GOOD_GLYPH, GOOD_NAMES, JOBS, LEDGER } from '../src/engine/data';
 import { allUnits } from '../src/engine/util';
 import { autoPick } from '../src/cli/policy';
 
@@ -287,5 +287,35 @@ describe('views/levelUpPreview and roster/attrEffects: the merc card\'s previews
       expect(e.own).toBeCloseTo(per * 2);
       expect(e.skills).toBeCloseTo(P.roster.skillAttr * 2);
     }
+  });
+});
+
+describe('week/views: an assign before it is pressed', () => {
+  it('names the Job the unit leaves and the projected Prestige before and after, as the top bar reads them after the step', () => {
+    const s = clone(s0);
+    s.base.buildings['Training Ground'] = makeBuilding('Training Ground', 99);
+    // a Library worker: the assign shows the gain before it is pressed, and moving that worker away the loss (D-0492)
+    const m0 = s.roster.mercs.find(m => !s.base.buildings.Library!.jobs[0]!.workers.includes(m.id))!;
+    for (const j of [JOBS.Library![0]!, JOBS['Training Ground']![0]!]) if (j.skill && !canWork(m0, j)) m0.skills[j.skill as keyof typeof m0.skills] = { star: 3, level: 3, xp: 0 };
+    const unit = m0.id, before = JSON.stringify(s);
+    const gain = assignEffect(s, unit, 'Library', 0);
+    expect(JSON.stringify(s)).toBe(before); // a read: the state is not changed
+    const s1 = clone(s), ev: GameEvent[] = [];
+    applyBaseCommand(s1, { t: 'assign', unit, building: 'Library', job: 0 }, ev); // the assign command as the Job board sends it
+    expect(ev.filter(e => e.t === 'error')).toEqual([]);
+    expect(gain.held).toBe(prestigeBar(s).projected);
+    expect(gain.after).toBe(prestigeBar(s1).projected); // the top bar's ghost after the press
+    expect(gain.prestige).toBe(gain.after - gain.held);
+    expect(gain.prestige).toBeGreaterThan(0);
+    const loss = assignEffect(s1, unit, 'Training Ground', 0);
+    expect(loss.leaves).toBe('Library');
+    expect(loss.held).toBe(gain.after);
+    expect(loss.prestige).toBeLessThan(0);
+    // a refused assign (a unit that cannot work the Job) moves nobody
+    const no = [...s.roster.mercs, ...s.roster.thralls].find(m => !canWork(m, JOBS['Training Ground']![0]!));
+    if (no) expect(assignEffect(s, no.id, 'Training Ground', 0)).toEqual({ leaves: null, held: gain.held, after: gain.held, prestige: 0 });
+    // a unit with no Job leaves nothing
+    const idle = s.roster.mercs.find(m => !Object.values(s.base.buildings).some(b => b.jobs.some(j => j.workers.includes(m.id))));
+    if (idle) expect(assignEffect(s, idle.id, 'Training Ground', 0).leaves).toBeNull();
   });
 });
