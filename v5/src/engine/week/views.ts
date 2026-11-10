@@ -221,7 +221,7 @@ export function assignAdd(cs: readonly { cmd: { t: string; building?: string }; 
 
 /** One work-point part as a tooltip line: "+1.2 Mira (Scribe work)", "+15% Tier steps (tier 2)", "×0.80 Prestige short (dimmed to 80%)". */
 const partLine = (p: WpPart): string =>
-  p.kind === 'base' ? `+${n1(p.value)} ${p.label} (${p.source})` : p.label === 'Prestige short' ? `×${p.value.toFixed(2)} ${p.label} (${p.source})` : `+${Math.round(p.value * 100)}% ${p.label} (${p.source})`;
+  p.kind === 'base' ? `+${figText(p.value)} ${p.label} (${p.source})` : p.label === 'Prestige short' ? `×${p.value.toFixed(2)} ${p.label} (${p.source})` : `+${Math.round(p.value * 100)}% ${p.label} (${p.source})`;
 
 /** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */
 export function buildingKey(s: GameState, name: string): BuildingKey {

@@ -508,4 +508,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0503](D-0503-every-research-effect-line-names-the-half-it-raises-base-or-.md) | Every Research effect line names the half it raises, Base or Effectiveness, made from raisesOf | accepted | claude | 2026-11-10 |
 | [D-0504](D-0504-the-building-card-shows-work-as-base-x-effectiveness-with-on.md) | The building card shows work as base x effectiveness with one note on what feeds it | accepted | claude | 2026-11-10 |
 | [D-0505](D-0505-a-purchase-or-an-assignment-previews-the-building-s-work-bef.md) | A purchase or an assignment previews the building's work before and after | accepted | claude | 2026-11-10 |
+| [D-0506](D-0506-the-assign-preview-reads-the-tile-s-projection-the-squad-s-s.md) | The assign preview reads the tile's projection: the squad's slots idle and a running toggle counts on both sides | accepted | claude | 2026-11-10 |
 <!-- index:end -->

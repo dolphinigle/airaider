@@ -14,12 +14,12 @@ import { needFree } from '../events/read';
 import { awayIds, loanedOut } from '../contracts/read';
 import {
   activeNodes, activeSlots, activeTier, applyEff, askText, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
-  slotAsk, slotOpen, slotScore, slotWants,
+  slotAsk, slotOpen, slotScore, slotWants, workerMods, workerW,
 } from './rules';
 import { NEED_OF, RELIC_NODE, baseSlots, boostCost, boostFactor, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, hasAccess, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, unlockedGoods } from './week';
-import { buildingWp, workerWp } from './wp';
+import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
 
 // ------------------------------------------------------------ reads the screens share
 
@@ -357,11 +357,17 @@ export function jobOutput(s: GameState, unit: string, building: string, job: num
 
 /** Assign choices for one building's free slots: every eligible unit not already there, best in the Job's skill first (D-0320). */
 function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNodes(s, b)): Choice[] {
-  const out: Choice[] = [], now = round1(buildingWp(s, b.name).wp); // the building's work now: each choice previews it after (D-0504)
+  // the building's work now and after the assign, read as the tile reads it: the squad's slots idle (D-0504, D-0505); toggles the stock covers count on both sides
+  const out: Choice[] = [], ctx = wpCtx(s, awayNow(s)), staff = staffOf(s, b, ctx, act), now = round1(buildingWp(s, b.name, { ctx, act, staff }).wp);
   jobsOf(b.name).forEach((j, k) => {
     if (b.jobs[k]!.workers.length >= activeSlots(act, k, b.name)) return;
+    const after = (m: Merc): number => {
+      if (j.kind !== 'worker' || ctx.gone.has(m.id) || ctx.taught.has(m.id)) return now; // a worker away or taught this week adds nothing
+      const power = workerW(m, j) * (1 + workerMods(m, j, b));
+      return round1(buildingWp(s, b.name, { ctx, act, staff: { present: [...staff.present, m], powers: [...staff.powers, power], raw: staff.raw + power } }).wp);
+    };
     units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && !(b.name === TRAINING && lessonFor(s, m.id))).sort((x, y) => skillOf(y, b.name, k) - skillOf(x, b.name, k))
-      .forEach(m => out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(m, b.name, k)), wp: jobOutput(s, m.id, b.name, k), from: now, to: round1(now + jobOutput(s, m.id, b.name, k)) } }));
+      .forEach(m => out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(m, b.name, k)), wp: jobOutput(s, m.id, b.name, k), from: now, to: after(m) } }));
   });
   return out;
 }
