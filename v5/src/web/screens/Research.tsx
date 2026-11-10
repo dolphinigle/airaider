@@ -7,7 +7,7 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKey } from 'react';
 import type { Choice, GameState } from '../../engine/types';
 import {
-  GOALS, LANE_BUILDINGS, buildingTree, gaugeScale, namesOf, defaultBuilding, libraryOpen, needsBar, prestigeBar, previewBuy, readyCount, readyList, relicNode, researchMap, treeNodes, upkeep, upkeepState,
+  GOALS, LANE_BUILDINGS, buildingTree, gaugeScale, namesOf, defaultBuilding, libraryOpen, needsBar, prestigeBar, previewBuy, workChange, readyCount, readyList, relicNode, researchMap, treeNodes, upkeep, upkeepState,
   type BuyPreview, type Goal, type MapCard, type RNode, type RTree,
 } from '../../engine/index';
 import { buildingImg, byId } from '../look';
@@ -87,6 +87,7 @@ function PreviewBox({ s, p, n }: { s: GameState; p: BuyPreview; n: RNode }) {
         </div>
       )}
       {p.goods.length > 1 && <div className="rs-pgoods">{p.goods.filter(g => changed(g.before, g.after)).map(g => <Chip key={g.good} icon={g.icon} n={g.after} delta={g.after - g.before} size="sm" tip={[g.good, `${num(g.before)} → ${num(g.after)} a week`]} />)}</div>}
+      {workChange(p) && <div className="rs-pline" data-testid="rs-pwork">⚒️ {workChange(p)}</div>}
       {changed(p.morale.before, p.morale.after) && <div className="rs-pline">🙂 Morale a merc <Delta from={p.morale.before} to={p.morale.after} /></div>}
       {p.levelling > 0 && <div className="rs-pline ok">⤒ {p.levelling} reach their next level</div>}
       {p.held.before !== p.held.after && <div className="rs-pline">◆ held <Delta from={p.held.before} to={p.held.after} /> <span className="rs-when">counts at End week</span></div>}

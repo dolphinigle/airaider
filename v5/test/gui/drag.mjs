@@ -133,7 +133,7 @@ const keep = JSON.stringify((await save()).base.buildings);
 await lift(page.locator('.tile .k-slot.s-filled').first());
 await release(page.locator('[data-testid="doors"]'));
 check(JSON.stringify((await save()).base.buildings) === keep && (await page.locator('.dragghost').count()) === 0, 'a face dropped off any slot snaps back');
-await page.locator('.tile:has-text("Farm") button.pic').first().click();
+await page.locator('.tile:has-text("Farm") button.pic').first().click({ position: { x: 60, y: 24 } }); // the Farm's worker faces cover the picture's centre
 await page.waitForSelector('[data-testid="building-card"]');
 check((await save()).screen.name === 'building', 'the tile\'s picture opens the building card');
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile');

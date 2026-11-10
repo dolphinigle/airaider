@@ -129,3 +129,8 @@
   .rsock .rs-x { position: absolute; }
   .jb-x::after, .rs-x::after, .bs-x::after { content: ''; position: absolute; inset: -4px; } /* a 40px tap area round the 32px glyph */
 }
+/* D-0492, D-0504: the work line (base x effectiveness) and the one-line note on what feeds it */
+.bs-work { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--s1); margin-top: var(--s1); font-size: var(--t-sm); }
+.bs-work b { font-family: var(--mono); }
+.bs-wsplit { color: var(--muted); }
+.bs-note { margin: var(--s1) 0 0; font-size: var(--t-sm); color: var(--muted); }

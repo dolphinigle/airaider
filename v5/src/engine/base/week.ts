@@ -4,7 +4,7 @@
 
 import { P } from '../params';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
-import type { BuildingState, GameEvent, GameState, Merc, PrestigeDetail, WorkLine } from '../types';
+import type { BuildingState, GameEvent, GameState, Merc, PrestigeDetail, WorkLine, Wp } from '../types';
 import { allUnits, round1 } from '../util';
 import { traitMorale, traitPrestige } from '../roster';
 import { drainMult, needFree, outputMult, surgeonMult } from '../events/read';
@@ -12,10 +12,11 @@ import { loanedOut } from '../contracts/read';
 import { haltsGood } from '../calendar';
 import { RATION_GOOD } from '../stock';
 import {
-  activeNodes, activeSlots, activeTier, applyEff, buildingMods, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
-  slotWants, workerMods, workerW, nodeEffs, tierWeight,
+  activeNodes, activeSlots, applyEff, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
+  slotWants, nodeEffs, tierWeight,
 } from './rules';
-import { TRAINING, lessonLines, taughtStudents } from './training';
+import { TRAINING, lessonLines } from './training';
+import { buildingWp, outputToggles, servicePoints, staffOf, wpCtx } from './wp';
 import { claimRungs } from './ladder';
 import { NEED_OF, WORK_ORDER, boostFactor, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
@@ -33,10 +34,6 @@ export function unlockedGoods(s: GameState, b: BuildingState, act = activeNodes(
   const def = BUILDINGS[b.name]!;
   return [...def.base.goods, ...treeOf(b.name).filter(n => n.kind === 'yield' && act[n.id]).map(n => n.good!)];
 }
-/** The building's output toggles it owns and has switched on (need and dread items are served, not run: base.md). */
-const outputToggles = (s: GameState, b: BuildingState, act: Record<string, number>): NodeDef[] =>
-  treeOf(b.name).filter(n => n.kind === 'toggle' && !n.item && act[n.id] && b.toggles[n.id]);
-
 // ------------------------------------------------------------ step 3: home work
 
 /**
@@ -47,10 +44,10 @@ const outputToggles = (s: GameState, b: BuildingState, act: Record<string, numbe
  */
 export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): WorkLine[] {
   const away = [...away0, ...loanedOut(s).filter(u => !away0.includes(u))]; // D-0405: the mercs on a Merc loan are away too (their Job slots idle)
-  const gone = new Set(away), lines: WorkLine[] = [];
-  const taught = taughtStudents(s, away); // D-0405: a taught student's home Job idles this week
+  const ctx = wpCtx(s, away0), gone = ctx.gone, lines: WorkLine[] = []; // ctx.taught: a taught student's home Job idles this week (D-0405)
   s.base.flows = {};
   s.base.output = {};
+  s.base.wp = {};
   s.base.made = {};
   s.base.madeMore = {};
   s.base.madePlain = {};
@@ -59,11 +56,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
     const b = s.base.buildings[name];
     if (!b) continue;
     const act = activeNodes(s, b), jobs = jobsOf(name);
-    // present workers in the worker Job (the first `activeSlots` hold the usable slots)
-    const wi = jobs.findIndex(j => j.kind === 'worker');
-    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id) && !taught.has(m.id));
-    const powers = present.map(m => workerW(m, jobs[wi]!) * (1 + workerMods(m, jobs[wi]!, b)));
-    const raw = powers.reduce((a, x) => a + x, 0);
+    const st = staffOf(s, b, ctx, act), { present, powers, raw } = st, wi = jobs.findIndex(j => j.kind === 'worker');
     // toggles: input worth half the extra output they add (base.md Open details), only when staffed and the stock covers it
     let run = 0;
     const ne = nodeEffs(s, b);
@@ -78,8 +71,8 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
         run += ne[t.id] ?? 1; // D-0292: a toggle adds its mod at its node's efficiency
       }
     }
-    const E = 1 + buildingMods(s, b, act, run);
-    const out = jobs.length ? raw * E * b.eff : E * b.eff; // D-0300: a building without a Job outputs E alone
+    const w = buildingWp(s, name, { ctx, act, staff: st, run }), out = w.wp; // D-0492: the one function for the building's work points
+    s.base.wp[name] = w;
     s.base.output[name] = out;
     // D-0406: an Output event scales the goods a production building makes, never its work output (work output is exempt)
     const { made, plain, more, starved } = isProduction(name) && out > 0 ? produce(s, b, act, out * outputMult(s, name)) : { made: {}, plain: {}, more: {}, starved: {} };
@@ -96,7 +89,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
       if (j.kind === 'worker') return;
       const units = b.jobs[k]!.workers.slice(0, activeSlots(act, k, b.name)).filter(id => !gone.has(id));
       const surgeon = surgeonMult(s); // D-0406: Visiting Surgeon, the Infirmary heals ×2 this week
-      if (j.kind === 'patient') for (const id of units) lines.push(heal(s, b, id, (out * P.roster.healPerDoctorWp * surgeon) / units.length, E * b.eff * surgeon, ev));
+      if (j.kind === 'patient') for (const id of units) lines.push(heal(s, b, id, (out * P.roster.healPerDoctorWp * surgeon) / units.length, w.eff * surgeon, ev));
       // mercs.md Open details: Trainee XP scales with the training building's output; each Trainee's line carries the full output
       if (j.kind === 'trainee') for (const id of units) lines.push({ unit: id, building: name, job: j.name, wp: out, made: {}, note: 'trainee' });
     });
@@ -227,27 +220,19 @@ function openSlotCount(s: GameState): number {
 }
 
 /**
- * Next week's output of each Prestige building if the Jobs stand as they are now and `away` goes on the quest (prestige.md
+ * Next week's work points of each Prestige building if the Jobs stand as they are now and `away` goes on the quest (prestige.md
  * Open details "When Prestige is counted": the projection reads this week's staffing, so moving a worker shows before End
- * week). runHomeWork's formula without its side effects: a toggle counts if the stock covers it now.
+ * week). buildingWp as runHomeWork stores it, without its side effects: a toggle counts if the stock covers it now.
  */
-export function projectedPrestigeOutput(s: GameState, away: string[]): Record<string, number> {
-  const gone = new Set([...away, ...loanedOut(s)]), out: Record<string, number> = {}, taught = taughtStudents(s, [...gone]);
-  for (const b of Object.values(s.base.buildings)) {
-    if (!isPrestigeBuilding(b.name)) continue;
-    const act = activeNodes(s, b), jobs = jobsOf(b.name), wi = jobs.findIndex(j => j.kind === 'worker');
-    const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !gone.has(m.id) && !taught.has(m.id));
-    const raw = present.reduce((a, m) => a + workerW(m, jobs[wi]!) * (1 + workerMods(m, jobs[wi]!, b)), 0);
-    const ne = nodeEffs(s, b);
-    const run = raw > 0 ? outputToggles(s, b, act).filter(t => t.consumes!.some(g => (s.stock[g] ?? 0) + EPS >= (P.base.toggleInputShare * raw * P.base.toggleMod * b.eff) / goodValue(g))).reduce((a, t) => a + (ne[t.id] ?? 1), 0) : 0;
-    out[b.name] = jobs.length ? raw * (1 + buildingMods(s, b, act, run)) * b.eff : (1 + buildingMods(s, b, act, 0)) * b.eff;
-  }
+export function projectedPrestigeWp(s: GameState, away: string[]): Record<string, Wp> {
+  const ctx = wpCtx(s, away), out: Record<string, Wp> = {};
+  for (const b of Object.values(s.base.buildings)) if (isPrestigeBuilding(b.name)) out[b.name] = buildingWp(s, b.name, { ctx });
   return out;
 }
 
-/** Prestige held from the base as it stands and what ran this week (balance.md "Prestige"); no state change. `output`: the
- * Prestige buildings' output to count (last week's by default; projectedPrestigeOutput for next week). */
-export function prestigeContributions(s: GameState, output: Record<string, number> = s.base.output): { sources: Record<string, number>; details: Record<string, PrestigeDetail[]> } {
+/** Prestige held from the base as it stands and what ran this week (balance.md "Prestige"); no state change. `wps`: the
+ * Prestige buildings' work points to count (this week's by default, as runHomeWork stored them; projectedPrestigeWp for next week). */
+export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.base.wp): { sources: Record<string, number>; details: Record<string, PrestigeDetail[]> } {
   const pr = P.prestige, bs = Object.values(s.base.buildings);
   const upgradeEntries = s.base.prestige.entries.filter(e => e.kind === 'upgrade' && !e.disabled); // D-0292, D-0308: each upgrade owned
   const src: Record<string, number> = {
@@ -266,10 +251,11 @@ export function prestigeContributions(s: GameState, output: Record<string, numbe
   };
   for (const b of bs) {
     if (!isPrestigeBuilding(b.name)) continue;
-    const out = output[b.name] ?? 0;
-    if (out <= 0) continue; // D-0300: unstaffed, it holds nothing
+    const w = wps[b.name], out = w?.wp ?? 0;
+    if (out <= 0) continue; // dimmed to 0%, or not run yet
     const max = jobsOf(b.name)[0]?.max ?? 1;
-    const tier = pr.buildingPerTier * tierWeight(activeNodes(s, b), nodeEffs(s, b)) * b.eff, work = (pr.buildingPerW * out) / max;
+    // D-0500: unstaffed it holds only the share of its standing base (a work-point share); the tier part is a worker's (D-0300)
+    const tier = w!.work > 0 ? pr.buildingPerTier * tierWeight(activeNodes(s, b), nodeEffs(s, b)) * b.eff : 0, work = (pr.buildingPerW * out) / max;
     const main = tier + work; // each tier step at its node's efficiency (D-0292)
     const x = bonusStat(s, b.name), k = pr.bonusK[b.name];
     // D-0300: soft-capped near 20% of the building's max, never its biggest source (capped at the building's own Prestige)
@@ -284,8 +270,8 @@ export function prestigeContributions(s: GameState, output: Record<string, numbe
   return { sources: src, details };
 }
 
-export function prestigeSources(s: GameState, output: Record<string, number> = s.base.output): Record<string, number> {
-  return prestigeContributions(s, output).sources;
+export function prestigeSources(s: GameState, wps: Record<string, Wp> = s.base.wp): Record<string, number> {
+  return prestigeContributions(s, wps).sources;
 }
 
 /**
@@ -314,7 +300,7 @@ export function recountPrestige(s: GameState, ev: GameEvent[]): void {
 export function liftDims(s: GameState, away: string[]): void {
   const held = s.base.prestige.held;
   if (prestigeInUse(s) <= held) return;
-  const proj = Math.floor(Object.values(prestigeSources(s, projectedPrestigeOutput(s, away))).reduce((a, b) => a + b, 0) + EPS);
+  const proj = Math.floor(Object.values(prestigeSources(s, projectedPrestigeWp(s, away))).reduce((a, b) => a + b, 0) + EPS);
   if (proj <= held) return;
   s.base.prestige.held = proj;
   applyEff(s);
@@ -519,9 +505,7 @@ function needScore(s: GameState, b: Basket): number {
   if (!b.items.some(i => i.cover > EPS) && servedItems(s, b.need).length) return 0; // nothing reached the unit: not served
   const f = isDread(b.need) ? P.morale.dreadFactor : 1;
   const points = b.items.reduce((a, i) => a + P.morale.itemPoints[i.tier - 1]! * f * i.cover * i.eff, 0) * bld.eff; // a short good counts for its part (shareOut); an item at its node's efficiency (D-0292)
-  const out = s.base.output[name] ?? 0;
-  const service = jobsOf(name).length ? out * P.morale.servicePerWp : out;
-  return Math.round((points + service) * 100) / 100;
+  return Math.round((points + servicePoints(s, name)) * 100) / 100;
 }
 
 // ------------------------------------------------------------ step 5: Morale and Terror

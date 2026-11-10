@@ -1,0 +1,48 @@
+// E-0161: the WP refactor's golden check (D-0498). Replays the auto-player on seeds 1-6 for 60 weeks and compares every week's start,
+// end and done snapshot hash with test/wp-golden.json (made by wp-golden-gen.ts from the tree before the refactor). Where the golden
+// holds full values (weeks 1, 2, 5, 10, 20, 40, 60) a mismatch prints the differing paths. Regenerated once, in step B (E-0162, D-0500). The intended change (the Prestige
+// unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
+// Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
+import { readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { P } from '../src/engine';
+import { KINDS, hashOf, playGolden, type Kind, type SeedGolden, type Snap } from './wp-golden-gen';
+
+const golden = JSON.parse(readFileSync(new URL('./wp-golden.json', import.meta.url), 'utf8')) as { meta: { weeks: number }; seeds: Record<string, SeedGolden> };
+// E-0162: WP_GOLDEN_STANDING=0 plays with the Prestige unstaffed base value off. Against the step-A golden (git e6ceaeba:v5/test/wp-golden.json) that
+// replays the pre-refactor numbers byte for byte, which proves the standing base is the only change; against the current file it must fail.
+if (process.env.WP_GOLDEN_STANDING != null) P.prestige.standingBase = Number(process.env.WP_GOLDEN_STANDING);
+const only = process.env.WP_GOLDEN_SEEDS?.split(',').map(x => x.trim()).filter(Boolean);
+
+/** Leaf paths where two snapshots differ: "buildings.Library.output: 4.7 -> 5.1". */
+function diff(a: unknown, b: unknown, path = '', out: string[] = []): string[] {
+  if (out.length >= 30) return out;
+  const isObj = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x);
+  if (isObj(a) && isObj(b)) { for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) diff(a[k], b[k], path ? `${path}.${k}` : k, out); }
+  else if (Array.isArray(a) && Array.isArray(b) && a.length === b.length) a.forEach((v, i) => diff(v, b[i], `${path}[${i}]`, out));
+  else if (JSON.stringify(a) !== JSON.stringify(b)) out.push(`${path}: ${JSON.stringify(a)} -> ${JSON.stringify(b)}`);
+  return out;
+}
+
+describe('E-0161 golden: the WP refactor keeps today\'s numbers', () => {
+  for (const seed of Object.keys(golden.seeds)) {
+    if (only && !only.includes(seed)) continue;
+    it(`seed ${seed}: ${golden.meta.weeks} weeks of output, eff, Prestige, Morale, needs, gold and stock match`, () => {
+      const want = golden.seeds[seed]!;
+      const { snaps, stuck } = playGolden(Number(seed), golden.meta.weeks);
+      expect(stuck).toEqual(want.stuck);
+      const bad: string[] = [];
+      for (const [w, rec] of Object.entries(want.weeks)) {
+        for (const k of KINDS as readonly Kind[]) {
+          const got: Snap | undefined = snaps[Number(w)]?.[k];
+          if (got && hashOf(got) === rec.hash[k]) continue;
+          const full = rec.full?.[k];
+          bad.push(`seed ${seed} week ${w} ${k}: ${!got ? 'missing' : full ? `differs\n    ${diff(full, got).join('\n    ')}` : 'hash differs (no full values kept for this week; npx tsx test/wp-golden-gen.ts --dump ' + seed + ' ' + w + ' ' + k + ' shows the new one)'}`);
+          if (bad.length >= 12) break;
+        }
+        if (bad.length >= 12) break;
+      }
+      if (bad.length) throw new Error('golden differs:\n' + bad.join('\n'));
+    }, 180_000);
+  }
+});

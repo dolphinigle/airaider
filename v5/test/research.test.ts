@@ -76,18 +76,18 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
   it('makes effect lines from data: a step "+15% …", a need item "+2 Food a merc while meat is in stock", a place "+1 place (n → n+1)", a yield "also …"', () => {
     const s = rich(), mess = buildingTree(s, 'Mess Hall'), farm = buildingTree(s, 'Farm');
     const find = (t: ReturnType<typeof buildingTree>, key: string): RNode => treeNodes(t).find(n => n.key === key)!;
-    expect(find(mess, 't2').line).toBe('+15% Food · opens 4 dishes');
-    expect(find(mess, 'toggle:Meat')).toMatchObject({ name: 'Roast Meat', line: '+2 Food a merc while meat is in stock', effect: { lever: 'base', scope: 'need:Food', amount: 2, cond: 'stock' } });
-    expect(find(mess, 'toggle:Woodenware').line).toBe('+2 Food a merc · woodenware lasts');
+    expect(find(mess, 't2').line).toBe('+15% Food effectiveness · opens 4 dishes');
+    expect(find(mess, 'toggle:Meat')).toMatchObject({ name: 'Roast Meat', line: '+2 base Food a merc while meat is in stock', effect: { lever: 'base', scope: 'need:Food', amount: 2, cond: 'stock', raises: [{ part: 'base', of: 'Food', amount: 2, unit: 'points' }] } });
+    expect(find(mess, 'toggle:Woodenware').line).toBe('+2 base Food a merc · woodenware lasts');
     expect(find(farm, 'slot0').line).toMatch(/^\+1 place \(\d+ → \d+\)$/);
     expect(find(farm, 'yield:flax').line).toBe('also grows flax');
-    expect(find(farm, 'gold:vegetables').line).toMatch(/^vegetables \+20% a level/);
-    expect(find(mess, 'goldlv')).toMatchObject({ name: 'Hearty Portions', line: 'Food +5% a level', branch: 'gold', cmd: { t: 'goldLevel', building: 'Mess Hall' } });
-    expect(find(buildingTree(s, 'Library'), 'goldlv')).toMatchObject({ name: 'Gilded Shelves', line: 'Prestige +5% a level · up to Lv 5 at Library', max: 5 });
+    expect(find(farm, 'gold:vegetables').line).toMatch(/^\+20% vegetables effectiveness a level/);
+    expect(find(mess, 'goldlv')).toMatchObject({ name: 'Hearty Portions', line: '+5% Food effectiveness a level', branch: 'gold', cmd: { t: 'goldLevel', building: 'Mess Hall' } });
+    expect(find(buildingTree(s, 'Library'), 'goldlv')).toMatchObject({ name: 'Gilded Shelves', line: '+5% Prestige effectiveness a level · up to Lv 5 at Library', max: 5 });
     expect(treeNodes(farm).some(n => n.key === 'goldlv')).toBe(false); // production: one gold card per good instead
     expect(treeNodes(buildingTree(s, 'Dormitory')).some(n => n.branch === 'gold')).toBe(false);
     for (const b of LANE_BUILDINGS) expect(treeNodes(buildingTree(s, b)).some(n => n.key === 'eff'), b).toBe(false); // D-0491
-    expect(find(buildingTree(s, 'Library'), 't2').line).toBe('+13 ◆ · +15% Prestige · opens Oil Lamps');
+    expect(find(buildingTree(s, 'Library'), 't2').line).toBe('+13 ◆ · +15% Prestige effectiveness · opens Oil Lamps');
     expect(find(buildingTree(s, 'Infirmary'), 'slot1').line).toBe('+1 Patient place (1 → 2)'); // two Jobs: the Job's name stays
   });
 });
@@ -208,6 +208,7 @@ describe('the key-number gauge (research-screen.md "The WP gauge")', () => {
     for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== server.id);
     run(s, { t: 'assign', unit: server.id, building: 'Mess Hall', job: 0 });
     run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
+    for (const e of s.base.prestige.entries) e.cost = 0; // the mark is the undimmed value: no Prestige shortage (the standing base of D-0500 moved a knife-edge one)
     const full = gaugeScale(s, 'Mess Hall');
     expect(full).toBeGreaterThanOrEqual(keyValue(s, 'Mess Hall'));
     const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!;

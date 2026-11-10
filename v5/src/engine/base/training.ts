@@ -14,7 +14,8 @@ import type { BaseCommand, Choice, GameEvent, GameState, Lesson, Merc, WorkLine 
 import { baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach } from '../roster';
 import { err, findUnit, info, round1 } from '../util';
 import { loanedOut } from '../contracts/read';
-import { activeNodes, activeSlots, buildingMods, jobsOf, workerMods, workerW } from './rules';
+import { activeNodes, activeSlots, jobsOf } from './rules';
+import { workerWp } from './wp';
 
 export const TRAINING = 'Training Ground';
 /** The Training Ground's upgrade that opens the second student place per trainer (the card's special "Student place 2"). */
@@ -58,11 +59,9 @@ export function awayNow(s: GameState): string[] {
   return [...squad, ...loanedOut(s).filter(u => !squad.includes(u))];
 }
 
-/** A trainer's output in WP a week as runHomeWork counts it (toggles not counted): W × (1 + worker mods) × (1 + building mods) × efficiency. */
+/** A trainer's output in WP a week as runHomeWork counts it (toggles not counted): the one per-worker figure, workerWp. */
 export function trainerOutput(s: GameState, trainer: Merc): number {
-  const b = s.base.buildings[TRAINING], j = JOBS[TRAINING]?.[0];
-  if (!b || !j) return 0;
-  return workerW(trainer, j) * (1 + workerMods(trainer, j, b)) * (1 + buildingMods(s, b, activeNodes(s, b), 0)) * b.eff;
+  return workerWp(s, trainer, TRAINING, 0);
 }
 
 /** The buildings where the unit holds a worker Job: the home Job a lesson idles for the week (D-0405). */

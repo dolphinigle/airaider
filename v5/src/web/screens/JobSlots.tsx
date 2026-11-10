@@ -76,7 +76,7 @@ function Worker({ s, b, k, id, away, dark, cs, send, compact, hold }: { s: GameS
 
 /** A row in the assign Popover: the face, the skill badge, the preview's work, away and busy-elsewhere badges. */
 function Pick({ s, c, j, send, done }: { s: GameState; c: Choice; j: (typeof JOBS)[string][number]; send: Send; done: () => void }) {
-  const cmd = c.cmd as { unit: string }, m = unitById(s, cmd.unit) as Merc | undefined, pv = c.preview as { level?: number; wp?: number } | undefined;
+  const cmd = c.cmd as { unit: string }, m = unitById(s, cmd.unit) as Merc | undefined, pv = c.preview as { level?: number; wp?: number; from?: number; to?: number } | undefined;
   const away = awayIds(s).includes(cmd.unit), now = m ? jobOf(s, m.id) : null;
   const where = now ? `${JOBS[now.building]?.[now.job]?.name ?? 'Job'} at ${now.building}` : null;
   return (
@@ -85,6 +85,7 @@ function Pick({ s, c, j, send, done }: { s: GameState; c: Choice; j: (typeof JOB
       <span className="jb-pname">{m?.name ?? cmd.unit}</span>
       {j.skill && m && <span className="jb-plv">{skillGlyph(j.skill)}{num(trainedLevel(m, j.skill))}</span>}
       {pv?.wp != null && j.kind === 'worker' && <Chip size="sm" icon="⚒️" n={pv.wp} tip={['Work a week', `${num(pv.wp)}`, pv.level != null && j.skill ? `works at ${j.skill} ${num(pv.level)}` : null]} />}
+      {pv?.from != null && pv.to != null && j.kind === 'worker' && <span className="jb-after" data-testid="assign-after" {...tip(['Building work a week', `${num(pv.from)} → ${num(pv.to)}`])}>{num(pv.from)} → {num(pv.to)}</span>}
       {away && <Badge kind="away" tip={['Away this week', 'the slot idles until the squad is back']} />}
       {where && <Badge kind="warn" tip={['Busy elsewhere', `moves from ${where}`]} />}
     </button>

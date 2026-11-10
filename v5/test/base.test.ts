@@ -681,7 +681,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(roots).toEqual(['Captive Quarters', 'Contracts Office', 'Dormitory', 'Farm', 'Inn', 'Library', 'War Room', 'Work Yard']); // D-0409: the Contracts Office is a root of the Quest tab like the Farm and the Inn
     expect(newGame({ seed: 1 }).base.research.sort()).toEqual(['Dormitory', 'Library', 'War Room', 'Work Yard']);
   });
-  it('P18, P19: Prestige buildings: toggles at T2–T4 only; unstaffed, no Prestige; staffed, per tier + per W × output ÷ max', () => {
+  it('P18, P19: Prestige buildings: toggles at T2–T4 only; unstaffed, only its standing base (D-0500); staffed, per tier + per W × output ÷ max', () => {
     for (const b of LEDGER.buildings.filter(x => x.category === 'Prestige')) {
       expect(b.upgrades.filter(u => u.kind === 'toggle').map(u => u.tier)).toEqual([2, 3, 4]);
       expect(BUILDINGS[b.name]!.jobs).toHaveLength(1);
@@ -707,11 +707,13 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 5 });
     build(s, 'Garden');
     week(s);
-    expect(s.base.prestige.sources.Garden).toBeUndefined();
+    // D-0500: unstaffed it holds only the standing base's share of Prestige (the tier part is a worker's)
+    expect(s.base.output.Garden).toBeCloseTo(P.prestige.standingBase);
+    expect(s.base.prestige.sources.Garden).toBeCloseTo(P.prestige.buildingPerW * P.prestige.standingBase, 1);
     run(s, { t: 'assign', unit: m.id, building: 'Garden', job: 0 });
     week(s);
     const out = s.base.output.Garden!;
-    expect(out).toBeCloseTo(workW(5));
+    expect(out).toBeCloseTo(P.prestige.standingBase + workW(5));
     expect(s.base.prestige.sources.Garden).toBeCloseTo(P.prestige.buildingPerTier + P.prestige.buildingPerW * out, 1);
   });
   it('P20: a Prestige toggle the stock can\'t cover does not run and adds nothing', () => {
@@ -740,7 +742,8 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(s.base.prestige.sources.Library! - main).toBeLessThanOrEqual(P.prestige.bonusShare * P.prestige.buildingMax);
   });
   it('P23, P25: every upgrade and every placed relic adds Prestige; moving a relic adds none by itself', () => {
-    const s = rich(), raw = (x: GameState) => Object.values(x.base.prestige.sources).reduce((a, b) => a + b, 0);
+    // the upgrades' and relics' sources only: a Prestige building's share (the Library's standing base) moves with its own dimming (D-0500)
+    const s = rich(), raw = (x: GameState) => (x.base.prestige.sources.upgrades ?? 0) + (x.base.prestige.sources.relics ?? 0);
     week(s);
     const h0 = raw(s);
     run(s, { t: 'buy', building: 'Farm', node: 't2' });

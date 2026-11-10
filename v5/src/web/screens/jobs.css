@@ -68,3 +68,5 @@
   .jb-more { min-width: 40px; height: 40px; }
   .js-head { min-height: 40px; }
 }
+/* D-0504: the building's work before and after the pick */
+.jb-after { font: 700 var(--t-sm) var(--mono); color: var(--ok); white-space: nowrap; }

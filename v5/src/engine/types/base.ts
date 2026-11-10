@@ -78,6 +78,13 @@ export interface PrestigeState {
  */
 export interface Lesson { student: string; trainer: string; skill: string; target: number }
 
+/** One line of a building's work-point sum, for the tooltips (D-0492, engine/base/wp.ts): a worker's work or a standing value (kind 'base'), a
+ * building mod or the Prestige-short dimming (kind 'eff'). An 'eff' value is the amount a mod adds to the multiplier (+0.15); the dimming is
+ * the factor itself (0.8). `source` says where it comes from, in game words. */
+export interface WpPart { label: string; kind: 'base' | 'eff'; value: number; source: string }
+/** A building's work points: wp = base × eff (D-0492); `work` is the workers' share of base (Σ W × (1 + worker mods)); `parts` lists base then eff. */
+export interface Wp { base: number; eff: number; wp: number; work: number; parts: WpPart[] }
+
 export interface BaseState {
   buildings: Record<string, BuildingState>; // built buildings by name
   lessons: Lesson[];       // the Training Ground's programs, one per student (D-0405)
@@ -92,6 +99,9 @@ export interface BaseState {
    * (quest, at startNextWeek), the Market's ware quality, the Training buildings' Trainee XP (roster).
    */
   output: Record<string, number>;
+  /** The same week's work points with their parts, per building: what buildingWp (engine/base/wp.ts) returned when runHomeWork stored `output`
+   * (output[name] === wp[name].wp). The projection's copy feeds the tiles' and cards' tooltips; Prestige reads it as `wp`. */
+  wp: Record<string, Wp>;
   /** D-0453: last week's goods made per building (building → good → units), set by runHomeWork: the boosts' payback reads it. */
   made: Record<string, Record<string, number>>;
   /** D-0453: the same units before the boosts (what last week's WP made alone, as an unboosted building splits them), set by

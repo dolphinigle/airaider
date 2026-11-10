@@ -169,6 +169,22 @@ for (const width of [1280, 1024, 420]) {
   check((await page.locator('[data-testid="rs-tree"] .rs-node.lg img').count()) >= 3, 'the Mess Hall\'s steps show their pictures');
   check((await page.locator('[data-row="gold"] .rs-node[data-node="goldlv"]').count()) === 1, 'the Mess Hall\'s gold row has its one gold level (D-0491)');
   check(/: full$/.test(await page.locator('[data-testid="rs-kend"]').innerText()), 'the key-number gauge\'s end is labelled with the step ("<step>: full")');
+  // D-0503: every effect line says which half of work it raises (Base or Effectiveness) and of what, made from the node's data
+  { const lines = await page.locator('[data-testid="rs-tree"] .rs-node .rs-line').allInnerTexts();
+    check(lines.some(l => /^\+\d+% Food effectiveness/.test(l)), 'a Mess Hall step says "+N% Food effectiveness"');
+    check(lines.some(l => /^\+\d+ base Food a merc/.test(l)), 'a Mess Hall extra says "+N base Food a merc" (the goods feed its base)');
+    check(lines.filter(l => /^\+\d/.test(l) && !/place|room|cell/.test(l)).every(l => /effectiveness|base/.test(l)), 'every raising line names Base or Effectiveness'); }
+  // D-0505: a step's side panel moves the work, with the half that moved named
+  { const step = page.locator('[data-testid="rs-tree"] .rs-node.lg.st-ready, [data-testid="rs-tree"] .rs-node.lg.st-short').first();
+    if (await step.count()) {
+      await step.click();
+      const sp = phone ? '[data-testid="rs-sheet"] [data-testid="rs-side"]' : '[data-testid="rs-side"]';
+      await page.waitForSelector(`${sp} .rs-shead`);
+      const w = page.locator(`${sp} [data-testid="rs-pwork"]`);
+      if (await w.count()) check(/^⚒️ work [\d.]+ → [\d.]+/.test((await w.innerText()).trim()), 'the picked step shows the building\'s work before → after');
+      else check(true, 'the picked step moves no work this week (nobody works it): no work line');
+      if (phone) await page.keyboard.press('Escape');
+    } }
   await noClip('the Mess Hall');
   await noSideScroll('the Mess Hall');
   await shot('messhall', true);
@@ -177,6 +193,9 @@ for (const width of [1280, 1024, 420]) {
   await click('[data-testid="rs-card"] button');
   await page.waitForSelector('[data-testid="card-upgrades"]');
   check((await page.locator('.unode, .rnode, .utree').count()) === 0, 'the building card has no upgrade list');
+  // D-0504: the card's work line (base x effectiveness) and the one-line note on what feeds a Morale building's base
+  check(/^[\d.]+\s*base [\d.]+ × \d\.\d\d/.test((await page.locator('[data-testid="work-line"]').innerText()).replace(/\s+/g, ' ').replace('⚒️', '').trim()), 'the card shows its work as "N base B × E"');
+  check(/goods .*feed its base; a worker adds to it/.test(await page.locator('[data-testid="work-note"]').innerText()), 'the Mess Hall card says its goods feed its base and a worker adds to it');
   await click('[data-testid="card-upgrades"] button'); // 🌳 Upgrades
   await page.waitForSelector('[data-testid="rs-tree"][data-building="Mess Hall"]');
   check(true, 'the 🌳 Upgrades button on the Mess Hall\'s card opens Research on the Mess Hall');
