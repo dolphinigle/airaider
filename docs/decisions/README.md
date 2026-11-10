@@ -498,4 +498,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0493](D-0493-ui-design-language-and-the-gamified-screens.md) | UI design language and the gamified screens | accepted | claude | 2026-11-10 |
 | [D-0494](D-0494-rail-rations-expand-merc-inspector-reward-level-line.md) | The rail's rations expand to their goods, the Base's merc inspector card, the Reward screen's level-up line | accepted | claude | 2026-11-10 |
 | [D-0495](D-0495-a-morale-building-serves-unstaffed-d-0490-built.md) | A Morale building serves unstaffed, its goods give the Morale and a worker adds service points (D-0490 built) | accepted | claude | 2026-11-10 |
+| [D-0496](D-0496-b5-loop-2-a-squad-whose-absence-darkens-most-of-the-base-cos.md) | "Auto-player: a squad whose absence darkens most of the base costs its share (habit)" | accepted | claude | 2026-11-10 |
+| [D-0497](D-0497-auto-player-idle-gold-pushes-a-prestige-building.md) | "Auto-player: while gold piles, a Prestige building's research and build get the ladder push (habit)" | accepted | claude | 2026-11-10 |
 <!-- index:end -->
