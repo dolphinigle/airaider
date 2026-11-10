@@ -87,6 +87,9 @@
   --z-dock: 100; --z-drawer: 800; --z-modal: 850; --z-toast: 900; --z-tip: 1000;
   --m-fast: 120ms; --m: 200ms; --m-slow: 400ms; --ease: cubic-bezier(.2,.8,.2,1);
 
+  /* a merc's spoken line (the run's speech, the Reward comment): a paper bubble with a dark edge */
+  --bubble-bg: #fff9eb; --bubble-ink: #241c14; --bubble-line: #493a29; --r-bubble: var(--r-lg); --sh-bubble: 0 3px 9px #0003;
+
   /* the older names, kept so the rules written before the tokens keep working until each screen moves to the kit */
   --line: var(--hair); --brass: var(--gold); --brass-soft: #f1e6c8; --blood: var(--bad);
   --bar: var(--dark); --bar-ink: var(--dark-ink); --bar-muted: var(--dark-muted);

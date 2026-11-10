@@ -7,7 +7,7 @@ import { hash, hashPick } from '../util';
 
 export {
   abilitiesRequest, weakRequest, aiLine, aiRequests, applyAiText, auditAi, checkReply, forgeRequest, line, materialRequest, modLabel, NAME, plainEffect, pruneAi,
-  questDeal, questRequest, recruitRequest, reportRequest, runRequest, starWord, styleDeal, themeRequest,
+  planRunRequest, questDeal, questRequest, recruitRequest, reportRequest, runRequest, starWord, styleDeal, themeRequest,
 } from './ai';
 export { ATOMS, INITIALS, STUFF, hashDeal } from './atoms';
 

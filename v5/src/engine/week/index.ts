@@ -181,7 +181,7 @@ export function settle(s: GameState, ev: GameEvent[]): void {
  * step 1 banks the ended run. Writes s.report and one s.history line; the week advances on leaving the report (startNextWeek).
  */
 export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void {
-  const gold0 = s.gold, morale0 = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.morale]));
+  const gold0 = s.gold, stock0 = { ...s.stock }, morale0 = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.morale]));
   if (away.length && s.quest.run?.result) bankRun(s, ev); // 1. the quest's rewards banked (D-0305)
   const homeLines = homeComing(s, away, ev);      // 2. HP full, injuries stay (D-0305); no medicine in stock: no HP heals (D-0451)
   const gone = [...away, ...loanedOut(s).filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
@@ -200,10 +200,12 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const made: Record<string, number> = {};
   for (const w of work) for (const [g, n] of Object.entries(w.made)) made[g] = (made[g] ?? 0) + n;
   const run = away.length ? s.quest.run : null;
+  const net: Record<string, number> = {}; // the designer (2026-11-09): the report's overall plus and minus of each good
+  for (const g of new Set([...Object.keys(stock0), ...Object.keys(s.stock)])) { const d = (s.stock[g] ?? 0) - (stock0[g] ?? 0); if (Math.abs(d) > 1e-9) net[g] = d; }
   const report: WeekReport = {
     week: s.week,
     quest: run ? { quest: run.quest.id, title: run.quest.title, outcome: run.result ?? '' } : null,
-    bubbles: [], work, made, used,
+    bubbles: [], work, made, used, net,
     morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
     wages, gold: { before: gold0, after: s.gold }, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
