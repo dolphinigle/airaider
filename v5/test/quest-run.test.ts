@@ -181,3 +181,41 @@ describe('the run keeps each check as it resolved (the Reward screen\'s checks s
     expect(renderScreen(r, choices(r))).not.toContain('Checks:');
   });
 });
+
+describe('restClear: the rest-of-quest odds both run screens show (the fights left times the quest-ending checks ahead)', () => {
+  /** run2 (3 fights) with a quest-ending check after each of the first two fights. */
+  function gated(seed: number): ReturnType<typeof run2> {
+    const r = run2(seed), nodes = r.s.quest.run!.quest.nodes;
+    const ck = (skill: 'Nature') => ({ kind: 'check' as const, skill, pass: { kind: 'grow' as const, amount: 5 }, fail: { kind: 'fail' as const, amount: 0 }, drop: null });
+    nodes.splice(2, 0, ck('Nature')); // fight, fight, check, fight
+    nodes.splice(1, 0, ck('Nature')); // fight, check, fight, check, fight
+    return r;
+  }
+
+  it('counts every quest-ending check after the next node, the next one apart; the CLI run line prints the same figure', async () => {
+    const { restClear } = await import('../src/engine/quest');
+    const { restOfRun } = await import('../src/engine/fight');
+    const { FIGHT_EXTRAS } = await import('../src/cli/screens/fight');
+    const { s } = gated(7);
+    const run = s.quest.run!, pv = checkPreview(s, run.quest, run.squad);
+    const both = pv.filter(c => c.failsQuest).reduce((p, c) => p * c.chance, 1);
+    expect(pv).toHaveLength(2);
+    expect(both).toBeLessThan(1);
+    expect(both).toBeGreaterThan(0);
+    const atFight = restClear(s);
+    expect(atFight.check).toBeNull();
+    expect(atFight.gate).toBeCloseTo(both);
+    expect(atFight.clear).toBeCloseTo(restOfRun(s)!.win * both);
+    const line = FIGHT_EXTRAS.run!(s).join('\n');
+    expect(line).toContain(`clear the rest: ${Math.round(atFight.clear! * 100)}%`);
+    expect(line).toContain(`the checks ahead that end it pass ${Math.round(both * 100)}%`);
+    run.at = 1; // the next node is the first check: it reads apart, the gate is the second check only
+    const atCheck = restClear(s);
+    expect(atCheck.check).toEqual(pv[0]);
+    expect(atCheck.gate).toBeCloseTo(pv[1]!.chance);
+    expect(atCheck.clear).toBeCloseTo(restOfRun(s)!.win * pv[1]!.chance);
+    expect(FIGHT_EXTRAS.run!(s).join('\n')).toContain(`then clear the rest: ${Math.round(atCheck.clear! * 100)}%`);
+    run.at = 4; run.result = 'win';
+    expect(restClear(s)).toEqual({ check: null, gate: 1, clear: null, rest: null });
+  });
+});

@@ -10,7 +10,7 @@
 import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
-import { power } from '../fight';
+import { power, restOfRun } from '../fight';
 import { buyWare, effLevelText, innFloorStar, ticketShown, maxHp, pensOpen, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
 import { awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
@@ -18,7 +18,7 @@ import { eventMarket, merchantStall, quietRoad } from '../events/read';
 import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult, retreatRun } from './run';
-import type { Quest } from '../types';
+import type { Quest, QuestEstimate } from '../types';
 
 export { makeBoard, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, TARGET_KINDS } from './board';
 export { advanceRun, bankRun, checkChance, checker, goldMult, retreatRun, startRun } from './run';
@@ -47,6 +47,21 @@ export function shownSquad(s: GameState, quest: Quest): string[] {
  *  leave these out, so a "100% to clear" quest with a 5% gate read as sure (E-0039 playtest r4). */
 export function gateChance(s: GameState, quest: Quest, squad: string[]): number {
   return checkPreview(s, quest, squad).filter(c => c.failsQuest).reduce((p, c) => p * c.chance, 1);
+}
+
+/** Read helper (the run screen, both UIs): the odds of clearing the rest of the run from run.at on. `check` is the next node's
+ *  check (its goer and odds) when the next node is one; `gate` the chance the squad (the living) passes every check after the
+ *  next node whose failure ends the quest; `clear` the fights left (restOfRun's win) times `gate`, or `gate` alone with no fight
+ *  left, null when nothing after the next node can end the quest. The fights' odds leave the gates out (E-0039 playtest r4).
+ *  `rest` may be passed when the caller has it already (nextFight's), to skip a second play-out. */
+export function restClear(s: GameState, rest: QuestEstimate | null = restOfRun(s)): { check: ReturnType<typeof checkPreview>[number] | null; gate: number; clear: number | null; rest: QuestEstimate | null } {
+  const run = s.quest.run;
+  if (!run || run.result) return { check: null, gate: 1, clear: null, rest: null };
+  const preview = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)));
+  const at = run.quest.nodes.flatMap((n, i) => (n.kind === 'check' ? [i] : [])); // each preview entry's node index
+  const check = run.quest.nodes[run.at]?.kind === 'check' ? preview[at.indexOf(run.at)] ?? null : null;
+  const gate = preview.filter((c, k) => at[k]! > run.at && c.failsQuest).reduce((p, c) => p * c.chance, 1);
+  return { check, gate, clear: rest ? rest.win * gate : gate < 1 ? gate : null, rest };
 }
 
 export function newQuestState(): QuestState {

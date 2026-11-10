@@ -10,7 +10,7 @@
 
 import { memo, useEffect, useRef, useState } from 'react';
 import type { Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
-import { checkPreview, choices, maxHp, nextFight, restOfRun, step } from '../../engine/index';
+import { checkPreview, choices, maxHp, nextFight, restClear, step } from '../../engine/index';
 import { KIND_ICON, PROPS, RANGED_SKILLS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
 import { Face, HpBar, Sprite, Stars } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, type ChipState } from '../kit';
@@ -60,19 +60,14 @@ const outcome = (o: { kind: 'grow' | 'shrink' | 'fail'; amount: number }): strin
 const roughHp = (n: number): number => (n >= 100 ? Math.round(n / 50) * 50 : Math.round(n / 10) * 10);
 
 /** The rest-of-quest Ring (top right of the stage): the odds of clearing the rest, every fight left (restOfRun; nextFight before
- * a fight) times the checks ahead that end the quest (the board's gateChance, from run.at on); at a check node the check's own
+ * a fight) times the checks ahead that end the quest (restClear, the CLI's same line); at a check node the check's own
  * odds, the rest in its tip. Its tip says in plain words what comes next. */
 const Odds = memo(function Odds({ s }: { s: GameState }) {
   const run = s.quest.run, n = run?.quest.nodes[run.at];
   if (!run || run.result || !n) return null;
   const nf = n.kind === 'fight' ? nextFight(s) : null;
-  const rest = nf?.rest ?? restOfRun(s);
+  const { rest, check: ck, gate: gateAfter, clear } = nf ? restClear(s, nf.rest) : restClear(s); // the gates after the next node
   const lines: (string | null)[] = [];
-  const preview = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)));
-  const first = run.quest.nodes.slice(0, run.at).filter(x => x.kind === 'check').length; // preview index of the first check ahead
-  const ck = n.kind === 'check' ? preview[first] : undefined;
-  const gateAfter = preview.slice(first + (ck ? 1 : 0)).filter(c => c.failsQuest).reduce((p, c) => p * c.chance, 1);
-  const clear = rest ? rest.win * gateAfter : gateAfter < 1 ? gateAfter : null; // odds of clearing what comes after the check, or all left
   if (nf) {
     const e = nf.estimate;
     lines.push(`Next: ${foeNames(nf.foes)}`, `about ${Math.round(e.seconds)} s, expect to lose ~${roughHp(e.hpLost)} HP`);
@@ -92,7 +87,7 @@ const Odds = memo(function Odds({ s }: { s: GameState }) {
 /** The path bar: one NodeChip per node, done / failed / here / ahead, 🎁 on a drop node, ☠ on a check whose failure ends the
  * quest, the squad's token (the front merc's face) over the node it stands on (once the quest is over, the last node played).
  * A node is failed when its check failed (run.checks) or the run ended on it lost: a fight lost, cut or stalled (fewer fights
- * won than played), or a check with nobody left to try it. Each chip's tip: what the node is and pays. */
+ * won than played), or a check with no record that the run ended on (nobody left to try it). Each chip's tip: what the node is and pays. */
 const PathBar = memo(function PathBar({ s, run, at, ended }: { s: GameState; run: RunT; at: number; ended: boolean }) {
   const q = run.quest, living = run.squad.filter(id => !run.deaths.includes(id));
   const preview = checkPreview(s, q, living), front = s.roster.mercs.find(m => m.id === living[0]);
@@ -104,7 +99,10 @@ const PathBar = memo(function PathBar({ s, run, at, ended }: { s: GameState; run
     <span className="r-path" data-testid="run-path" aria-label="The quest's path">
       {q.nodes.map((n, i) => {
         const done = n.kind === 'check' ? run.checks?.find(c => c.node === i) : undefined;
-        const failed = i < played && (n.kind === 'fight' ? i === lostFight : !done?.pass);
+        // a check fails on positive evidence only: its record says so, or the run ended on it with none (nobody left to try it, or
+        // an older save's quest-ending failure); a played check with no record (a save from before run.checks) reads done
+        const endedHere = i === run.at - 1 && (run.result === 'wipe' || run.result === 'failed');
+        const failed = i < played && (n.kind === 'fight' ? i === lostFight : done ? !done.pass : endedHere);
         const state: ChipState = failed ? 'failed' : i < played ? 'done' : !ended && i === at ? 'current' : 'ahead';
         const drop = n.drop ? '🎁 a drop' : null;
         let chip;
@@ -114,7 +112,7 @@ const PathBar = memo(function PathBar({ s, run, at, ended }: { s: GameState; run
         } else {
           const c = preview[k]; k++;
           chip = <NodeChip size="sm" state={state} icon={SKILL_ICON[n.skill] ?? '?'} corner={n.drop ? '🎁' : undefined} mark={failed ? '✗' : state !== 'done' && c?.failsQuest ? '☠' : undefined}
-            tip={[`${SKILL_ICON[n.skill] ?? ''} ${n.skill} check`, done ? (done.pass ? 'passed' : 'failed') : failed ? 'nobody left to try it' : c?.unit ? `${c.name} ${pct(c.chance)}` : 'nobody in the squad has it',
+            tip={[`${SKILL_ICON[n.skill] ?? ''} ${n.skill} check`, done ? (done.pass ? 'passed' : 'failed') : failed ? (run.result === 'failed' ? 'failed' : 'nobody left to try it') : state === 'done' ? 'played' : c?.unit ? `${c.name} ${pct(c.chance)}` : 'nobody in the squad has it',
               `pass ${outcome(n.pass)}`, `fail ${outcome(n.fail)}`, drop]} />;
         }
         return (
