@@ -1,0 +1,128 @@
+/* The forge (Forge.tsx; ui-language.md): the shelf, the anvil and the fits. Tokens only. */
+
+.fg { display: grid; grid-template-columns: minmax(160px, 200px) minmax(0, 1fr) minmax(200px, 280px); gap: var(--s4); align-items: start; }
+.fg.nofits { grid-template-columns: minmax(160px, 200px) minmax(0, 1fr); }
+.fg-empty { display: flex; align-items: center; gap: var(--s2); margin: 0; padding: var(--s4); color: var(--muted); font-weight: 600; }
+.fg-empty span { font-family: "Game Emoji", var(--body); font-size: var(--i-lg); }
+.fg-empty.small { padding: var(--s2); }
+.fg-empty.small span { font-size: var(--i-md); }
+
+/* the shelf: Material cards on a plank */
+.fg-shelf { display: grid; gap: var(--s2); padding: var(--s2) var(--s2) var(--s3); background: var(--sunk);
+  border-radius: var(--r-lg) var(--r-lg) var(--r-sm) var(--r-sm); border-bottom: 8px solid var(--dark-2); box-shadow: inset 0 -2px 0 var(--edge); }
+.fg-shelf.none { justify-items: center; min-height: 96px; align-content: center; opacity: .6; }
+.fg-mat { display: grid; justify-items: center; gap: var(--s1); padding: var(--s2); min-width: 0; color: var(--ink); cursor: pointer; font: inherit;
+  background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1);
+  transition: transform var(--m-fast) var(--ease), border-color var(--m-fast) var(--ease); }
+.fg-mat:hover:not(:disabled) { transform: translateY(-2px); border-color: var(--focus); }
+.fg-mat.on { border: 2px solid var(--focus); box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus) 35%, transparent), var(--sh1); }
+.fg-mat:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+.fg-mi { font-family: "Game Emoji", var(--body); font-size: var(--i-lg); line-height: 1; }
+.fg-mi.big { font-size: var(--i-xl); }
+.fg-qs { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--s1); }
+
+/* the anvil */
+.fg-anvil { display: grid; gap: var(--s4); padding: var(--s4); min-width: 0; background: radial-gradient(ellipse at 50% 0%, var(--panel), var(--card) 70%);
+  border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh1); }
+.fg-mhead { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.fg-mname { font: 700 var(--t-lg) var(--display); overflow-wrap: anywhere; }
+.fg-key { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--s4); padding: var(--s3) var(--s2);
+  background: var(--sunk); border-radius: var(--r); border-bottom: 6px solid var(--dark-2); }
+.fg-exp { display: grid; gap: var(--s2); cursor: help; }
+.fg-exp:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: var(--r-sm); }
+.fg-stars { position: relative; display: inline-flex; min-height: 34px; }
+.fg-stars .sr { --k: 1.25; }
+.fg-ghost { position: absolute; inset: 0 auto auto 0; opacity: .28; filter: grayscale(1); }
+.fg-ghost .sr svg { animation: none; filter: none; }
+.fg-band { position: relative; display: block; width: calc(5 * 33px); height: 8px; border-radius: var(--r-pill); background: var(--panel); border: 1px solid var(--edge); }
+.fg-range { position: absolute; top: 0; bottom: 0; border-radius: var(--r-pill); background: color-mix(in srgb, var(--gold) 45%, transparent); transition: left var(--m) var(--ease), width var(--m) var(--ease); }
+.fg-mark { position: absolute; top: -4px; bottom: -4px; width: 3px; margin-left: -1px; border-radius: var(--r-sm); background: var(--ink); transition: left var(--m) var(--ease); }
+.fg-costs { display: inline-flex; flex-wrap: wrap; gap: var(--s1); }
+
+.fg-pick { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: var(--s2) var(--s3); }
+.fg-cap { padding-top: var(--s3); font-size: var(--t-sm); font-weight: 600; color: var(--muted); min-width: 40px; }
+.fg-step { grid-column: 2; display: inline-flex; align-items: center; gap: var(--s2); }
+.fg-tiles { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.fg-tile { position: relative; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; color: var(--ink); cursor: pointer;
+  background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1);
+  transition: transform var(--m-fast) var(--ease), border-color var(--m-fast) var(--ease), box-shadow var(--m-fast) var(--ease); }
+.fg-tile.sk { width: 40px; height: 40px; }
+.fg-tile:hover:not(:disabled) { transform: translateY(-2px); border-color: var(--focus); }
+.fg-tile:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+.fg-tile.on { border: 2px solid var(--focus); background: var(--panel); box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus) 40%, transparent), var(--sh1); }
+.fg-tile.lean:not(.on) { border-color: var(--gold); box-shadow: 0 0 8px 1px color-mix(in srgb, var(--focus) 70%, transparent), var(--sh1); }
+.fg-tile:disabled:not(.on) { opacity: .45; cursor: default; }
+.fg-tg { font-family: "Game Emoji", var(--body); font-size: var(--i-lg); line-height: 1; }
+.fg-tile.sk .fg-tg { font-size: var(--i-md); }
+.fg-tb { position: absolute; top: -8px; right: -8px; }
+.fg-tc { position: absolute; bottom: -8px; left: 50%; transform: translateX(-50%); padding: 0 var(--s1); white-space: nowrap;
+  font: 700 var(--t-xs) var(--mono); color: var(--bad); background: var(--bad-soft); border: 1px solid var(--bad); border-radius: var(--r-pill); }
+.fg-tiles.types { row-gap: var(--s3); padding-bottom: var(--s1); }
+.fg-tiles.skills { row-gap: var(--s3); }
+
+.fg-foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); padding-top: var(--s3); border-top: 1px solid var(--hair); }
+.fg-who { display: inline-flex; align-items: center; gap: var(--s2); min-height: 40px; padding: var(--s1) var(--s3) var(--s1) var(--s1);
+  background: var(--card); border: 1px solid var(--ok); border-radius: var(--r-pill); cursor: help; }
+.fg-who.short { border: 2px solid var(--bad); background: var(--bad-soft); }
+.fg-who:focus-visible, .fg-dice:focus-visible, .fg-fhead:focus-visible, .fg-fpic:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+.fg-who .k-pc { flex: none; }
+.fg-wg { font-family: "Game Emoji", var(--body); font-size: var(--i-md); }
+.fg-wl { font: 700 var(--t-md) var(--mono); }
+.fg-ok { color: var(--ok); font-weight: 700; }
+.fg-short { font: 700 var(--t-sm) var(--mono); color: var(--bad); }
+.fg-dice { font-family: "Game Emoji", var(--body); font-size: var(--i-lg); line-height: 1; cursor: help; }
+.fg-go { margin-left: auto; }
+.fg-go .btn.big { min-height: 48px; padding: var(--s2) var(--s5); font-size: var(--t-lg); }
+.fg-why { flex-basis: 100%; text-align: right; color: var(--bad); font-weight: 600; font-size: var(--t-sm); }
+
+/* the new relic */
+.fg-relic { position: relative; display: grid; justify-items: center; gap: var(--s2); padding: var(--s5) var(--s4) var(--s4); text-align: center;
+  background: var(--card); border: 2px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh2); animation: fg-land var(--m-slow) var(--ease); }
+.fg-relic.up { border-color: var(--ok); }
+.fg-relic.down { border-color: var(--bad); }
+.fg-ribbon { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); padding: var(--s1) var(--s4); border-radius: var(--r-sm);
+  font: 700 var(--t-md) var(--display); color: var(--dark-ink); background: var(--dark-2); box-shadow: var(--sh1); white-space: nowrap; }
+.fg-relic.up .fg-ribbon { background: var(--ok); }
+.fg-relic.down .fg-ribbon { background: var(--bad); }
+.fg-rg { font-family: "Game Emoji", var(--body); font-size: var(--i-xl); line-height: 1; }
+.fg-where { display: inline-flex; align-items: center; gap: var(--s1); font-weight: 600; }
+@keyframes fg-land { from { transform: translateY(-24px) scale(.92); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* the fits */
+.fg-fits { display: grid; gap: var(--s2); padding: var(--s3); background: var(--card); border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh1); }
+.fg-fhead { justify-self: start; font-family: "Game Emoji", var(--body); font-size: var(--i-md); cursor: help; }
+.fg-fgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: var(--s3) var(--s2); }
+.fg-fit { display: grid; justify-items: center; align-content: start; gap: var(--s1); min-width: 0; opacity: .7; }
+.fg-fit.lit { opacity: 1; }
+.fg-fpic { position: relative; display: grid; place-items: center; width: var(--face-sm); height: var(--face-sm); border-radius: var(--r);
+  background: var(--sunk); border: 2px solid var(--edge); cursor: help; }
+.fg-fit.lit .fg-fpic { border-color: var(--ok); box-shadow: 0 0 0 3px var(--ok-soft); }
+.fg-fpic .k-pc { pointer-events: none; }
+.fg-bimg { width: 100%; height: 100%; object-fit: cover; border-radius: calc(var(--r) - 2px); }
+.fg-fnone { font-family: "Game Emoji", var(--body); font-size: var(--i-lg); }
+.fg-fk, .fg-fcur { position: absolute; display: grid; place-items: center; width: 22px; height: 22px; border-radius: var(--r-pill);
+  font-family: "Game Emoji", var(--body); font-size: var(--t-xs); background: var(--panel); border: 1px solid var(--edge); }
+.fg-fk { bottom: -6px; right: -6px; }
+.fg-fcur { top: -6px; left: -6px; opacity: .85; }
+.fg-wants { display: inline-flex; gap: var(--s1); font-family: "Game Emoji", var(--body); font-size: var(--t-xs); }
+.fg-wants span { opacity: .35; filter: grayscale(1); }
+.fg-wants span.hit { opacity: 1; filter: none; }
+
+@media (max-width: 700px) {
+  .fg, .fg.nofits { grid-template-columns: minmax(0, 1fr); gap: var(--s3); }
+  .fg-shelf { display: flex; overflow-x: auto; padding: var(--s2); }
+  .fg-shelf .fg-mat { flex: none; width: 128px; }
+  .fg-anvil { padding: var(--s3); gap: var(--s3); }
+  .fg-pick { grid-template-columns: minmax(0, 1fr); }
+  .fg-cap { padding-top: 0; }
+  .fg-step { grid-column: 1; }
+  .fg-tile { width: 44px; height: 44px; }
+  .fg-tile.sk { width: 40px; height: 40px; }
+  .fg-go { margin-left: 0; flex: 1 1 100%; }
+  .fg-go .btn.big { width: 100%; }
+  .fg-why { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fg-relic { animation: none; }
+  .fg-mat, .fg-tile, .fg-range, .fg-mark { transition: none; }
+}

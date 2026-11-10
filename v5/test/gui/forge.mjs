@@ -32,6 +32,14 @@ const shot = async name => { const f = join(OUT, `f${String(++n).padStart(2, '0'
 const click = sel => page.locator(sel).first().click();
 const expectText = async (text, what) => { try { await page.waitForSelector(`text=${text}`, { timeout: 4000 }); } catch { fails.push(`${what}: "${text}" not shown`); } };
 const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')));
+// the same state at phone width (420), then back: the shot, its character count and no sideways page scroll
+const phone = async name => {
+  await page.setViewportSize({ width: 420, height: 900 }); await page.waitForTimeout(200);
+  await shot(`${name}-phone`);
+  if (await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1)) fails.push(`${name} at phone width scrolls sideways`);
+  await page.setViewportSize({ width: 1440, height: 900 }); await page.waitForTimeout(200);
+};
+const chars = async what => console.log(`${what}: ${await page.evaluate(() => document.body.innerText.trim().length)} chars`);
 
 await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
@@ -54,28 +62,32 @@ while (!(await page.locator('.tile').count())) { await click('.shead button:has-
 await click('[data-door="forge"]');
 await page.waitForSelector('[data-screen="forge"]');
 await shot('forge-shelf');
-await click('button.matcard');
-await expectText('Expected Craftsmanship', 'draft');
-const typeWithSlot = await page.$eval('#fty', el => [...el.options].find(o => / empty slot/.test(o.text))?.value ?? null);
+await click('[data-testid="forge-mat"]');
+try { await page.waitForSelector('[data-testid="forge-expected"]', { timeout: 4000 }); } catch { fails.push('draft: the expected Craftsmanship not shown'); }
+const typeWithSlot = await page.$$eval('[data-testid="forge-type"]', els => els.find(e => Number(e.dataset.open) > 0)?.dataset.type ?? null);
 if (!typeWithSlot) fails.push('no Type an empty slot takes');
-else { await page.selectOption('#fty', typeWithSlot); await page.waitForFunction(t => document.querySelector('#fty')?.value === t, typeWithSlot); }
-const lean = await page.$eval('#fsk', el => [...el.options].find(o => /leans/.test(o.text))?.value ?? el.options[1].value);
-await page.selectOption('#fsk', lean);
-await page.waitForFunction(() => !document.querySelector('select[aria-label="Skill quality stars"]')?.disabled);
-const stars = await page.$eval('select[aria-label="Skill quality stars"]', el => el.options.length);
-if (stars > 1) await page.selectOption('select[aria-label="Skill quality stars"]', '2');
+else { await click(`[data-testid="forge-type"][data-type="${typeWithSlot}"]`); await page.waitForSelector(`[data-testid="forge-type"][data-type="${typeWithSlot}"][aria-pressed="true"]`); }
+const lean = await page.$$eval('[data-testid="forge-skill"]', els => (els.find(e => e.dataset.lean === '1' && e.dataset.skill) ?? els.find(e => e.dataset.skill))?.dataset.skill);
+await click(`[data-testid="forge-skill"][data-skill="${lean}"]`);
+await page.waitForSelector('[data-testid="forge-stars"]');
+const more = page.locator('[data-testid="forge-stars"] button[aria-label="More"]');
+if (await more.isEnabled()) { await more.click(); await page.waitForTimeout(200); }
 await shot('forge-draft');
+await chars('forge draft, desktop');
+await phone('forge-draft');
 const before = await saved();
-await click('button:has-text("Forge it")');
-await expectText('Just forged', 'reveal');
+await click('[data-testid="forge-go"] button');
+try { await page.waitForSelector('[data-testid="forge-relic"]', { timeout: 4000 }); } catch { fails.push('reveal: the new relic not shown'); }
 const after = await saved();
 if (after.roster.relics.length !== before.roster.relics.length + 1) fails.push('forge: no new relic');
 if (after.roster.materials.length !== before.roster.materials.length - 1) fails.push('forge: the Material was not used');
 const made = after.roster.relics.at(-1);
 if (made && made.type !== typeWithSlot) fails.push(`forge: made a ${made.type}, picked ${typeWithSlot}`);
 if (made && !made.qualities.some(q => q.group === 'Skill' && q.value === lean)) fails.push(`forge: the named Skill ${lean} is missing`);
+await page.waitForTimeout(500); // the new relic's landing
 await shot('forge-reveal');
-const place = page.locator('.fitrow button:has-text("Place here")').first();
+await phone('forge-reveal');
+const place = page.locator('[data-testid="fit-place"] button:has-text("Place")').first();
 if (!(await place.count()) || !(await place.isEnabled())) fails.push('forge: no Place button for the new relic');
 else {
   await place.click();
@@ -83,6 +95,7 @@ else {
   const placed = (await saved()).roster.relics.find(r => r.id === made.id);
   if (!placed?.slot) fails.push('forge: the new relic was not placed');
   await shot('forge-placed');
+  await phone('forge-placed');
 }
 
 // Stock: the loose relic opens the Relics tab; place it
@@ -124,7 +137,7 @@ await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
 await click('[data-door="forge"]');
 await page.waitForSelector('[data-screen="forge"]');
-await click('button.matcard');
+await click('[data-testid="forge-mat"]');
 await page.setViewportSize({ width: 390, height: 800 });
 await shot('forge-phone');
 await browser.close();
