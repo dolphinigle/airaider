@@ -98,9 +98,9 @@ await shot('unknowns-met');
 // ---- a merc card's and the Forge's star rows
 await load('pull-unknowns.json', '.tile');
 await click('[data-door="roster"]');
-await page.waitForSelector('[data-testid="roster-cards"]'); // the roster stage's portrait cards
+await page.waitForSelector('[data-testid="roster-card"]');
 await shot('roster');
-await click('[data-testid="roster-card"] button >> nth=0');
+await click('[data-testid="roster-card"] .k-pc.press >> nth=0');
 await page.waitForSelector('h2 .sr');
 check(true, 'the merc card shows the unit star as a star row');
 await shot('merc-card');
@@ -109,9 +109,9 @@ await shot('merc-card');
 await load('pull-unknowns.json', '.tile');
 await click('[data-door="market"]');
 await page.waitForSelector('[data-testid="market-pull"]');
-check((await page.locator('.tbl .tline').count()) > 0, 'the Market lists its Unknown wares as ticket lines');
+check((await page.locator('[data-testid="ware-ticket"]').count()) > 0, 'the Market lists its Unknown wares as ticket cards');
 await shot('market');
-const buy = page.locator('tr:has(.tline) button:has-text("Buy")').first();
+const buy = page.locator('[data-testid="ware-ticket"] button:not([disabled])').first();
 if (await buy.count()) { await buy.click(); await page.waitForTimeout(200); }
 await click('[data-testid="market-pull"] button:has-text("Pull all")');
 await page.waitForSelector('[data-testid="pull-grid"]');

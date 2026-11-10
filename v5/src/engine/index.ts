@@ -15,7 +15,7 @@ import { applyAiText, pruneAi, recruitRequest } from './text';
 export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, signedTenths, tenths, voiceExamples } from './util';
-export { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockSummary } from './stock';
+export { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockSummary, usedAt } from './stock';
 export { FOOD_GOODS, calendarView, haltsGood, isHalt, marketMult, nextHalt, seasonAt, yearWeek } from './calendar';
 export type { CalendarView } from './calendar';
 // read helpers for the UIs (they never compute rules themselves)
@@ -49,7 +49,7 @@ export { buildingOutput, freeCells, freeRooms, jobOf, jobOutput, resting, librar
 export {
   SHORTAGE_RULE, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
-  askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostFactor, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost,
+  askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostFactor, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost, unplacePreview,
 } from './base';
 export type { BoostView, SlotFit } from './base';
 // D-0462: the Research outline both UIs draw (read only)

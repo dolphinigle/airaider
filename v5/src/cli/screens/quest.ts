@@ -1,7 +1,7 @@
 // Text views of the quest module's screens: board, run, reward, market (quest agent's file).
 
 import type { Drop, GameState, Quest, QuestNode } from '../../engine/types';
-import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, merchantStall, isHalt } from '../../engine/index';
+import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, merchantStall, isHalt, projectDims, slotName, unplacePreview } from '../../engine/index';
 import { mercLine, unitName, type Render } from './common';
 import { metLines } from './roster';
 
@@ -92,6 +92,12 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
       const o = wareOffer(s, w), more = !trader && w.small ? ` (${w.qty} with the Trader, ${w.price} gold)` : '';
       return `  ${i + 1}. ${w.premium ? 'PREMIUM ' : ''}${w.ticket ? `${ticketShown(w.ticket)} · Lv ${w.ticket.level}` : `${o.qty} ${w.good}`} · ${o.price} gold${more}${o.why ? ` · ${o.why.toUpperCase()}` : ''}`;
     }));
+    // D-0292: a placed relic's sale takes it out of its slot; its projected effect is shown before the sale, as the GUI's confirm does
+    const held = projectDims(s, 0).held;
+    for (const r of s.roster.relics.filter(x => x.slot)) {
+      const p = unplacePreview(s, r.id), dims = p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ');
+      out.push(`  Selling ${r.name} takes it out of ${slotName(s, r.slot!)}: Prestige held next week ${held} → ${p.held}${dims ? ` · next week dims: ${dims}` : ''}`);
+    }
     // X2 (D-0473 item 6), as the GUI's Market box: the Unknowns that wait (rvall / rv opens the pull) and the met Strangers, who wait on Unknowns
     const tickets = s.roster.tickets.length, met = s.roster.met.length;
     if (tickets || met) out.push([tickets ? `${tickets} Unknown${tickets === 1 ? '' : 's'} waiting (bought here, brought home, from the Inn)` : '', met ? `${met} Stranger${met === 1 ? '' : 's'} met, waiting on Unknowns (back, then unknowns): hire, keep in a pen, or let go` : ''].filter(Boolean).join(' · '));

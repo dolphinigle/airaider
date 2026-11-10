@@ -12,7 +12,7 @@ import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, We
 import { consumeNeeds, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, NEED_BUILDING, type LeaveNeed } from '../data';
-import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary } from '../stock';
+import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
 import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, startRun } from '../quest';
@@ -317,7 +317,7 @@ const lastsWeeks = (stock: number, change: number): number | null => (change < -
 /** D-0451, D-0452: out, or emptied within P.food.lowWeeks at this week's change (the GUI's red, the text UI's LOW). */
 const isLow = (stock: number, weeks: number | null): boolean => stock <= 1e-9 || (weeks != null && weeks <= P.food.lowWeeks);
 
-export interface GoodLine { good: string; tier: number; stock: number; made: number; used: number; net: number; after: number; weeks: number | null; low: boolean; madeAt: string }
+export interface GoodLine { good: string; tier: number; stock: number; made: number; used: number; net: number; after: number; weeks: number | null; low: boolean; madeAt: string; usedAt: string }
 export interface StockGroupView { name: string; total: number; change: number; weeks: number | null; low: boolean; goods: GoodLine[] }
 /**
  * D-0348, D-0451, D-0452: the stock as both UIs show it: every good in stock or in this week's forecast (previewWeek: made, used, net,
@@ -331,7 +331,7 @@ export function stockView(s: GameState, expected: WeekPreview | null = previewWe
     .sort((a, b) => (GOODS[a]?.tier ?? 9) - (GOODS[b]?.tier ?? 9) || a.localeCompare(b))
     .map((good): GoodLine => {
       const x = f.get(good), stock = s.stock[good] ?? 0, net = x?.net ?? 0, weeks = lastsWeeks(stock, net);
-      return { good, tier: GOODS[good]?.tier ?? 0, stock, made: x?.made ?? 0, used: x?.used ?? 0, net, after: x?.after ?? stock, weeks, low: (x?.used ?? 0) > 0 && isLow(stock, weeks), madeAt: madeAt(good) };
+      return { good, tier: GOODS[good]?.tier ?? 0, stock, made: x?.made ?? 0, used: x?.used ?? 0, net, after: x?.after ?? stock, weeks, low: (x?.used ?? 0) > 0 && isLow(stock, weeks), madeAt: madeAt(good), usedAt: usedAt(s, good) };
     });
   const groups = stockSummary(s).map((g): StockGroupView => {
     const change = g.goods.reduce((a, x) => a + (f.get(x.name)?.net ?? 0), 0), weeks = lastsWeeks(g.total, change);

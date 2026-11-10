@@ -113,9 +113,9 @@ check((await h0.getAttribute('aria-expanded')) === 'true', 'Enter on a focused g
 // 5. a good opens the Stock screen lit on that good, from the base
 const good = (await goodsOf(target).first().getAttribute('data-testid')).replace(/^good-/, '');
 await goodsOf(target).first().click();
-await page.waitForSelector('tr[data-good]');
+await page.waitForSelector('[data-testid="stock-good"][data-good]');
 await page.waitForTimeout(400);
-check((await page.locator(`tr.focusrow[data-good="${good}"]`).count()) === 1, `the good opens the Stock screen with its row lit (${good})`);
+check((await page.locator(`[data-testid="stock-good"].lit[data-good="${good}"]`).count()) === 1, `the good opens the Stock screen with its row lit (${good})`);
 await sameWidth(W, 'a good pressed');
 await shot('stock-focus', false);
 // on the Stock itself: another good moves the light
@@ -126,12 +126,12 @@ check(!!other, 'a second good is listed to move the light to');
 if (other) {
   await click(`[data-testid="good-${other}"]`);
   await page.waitForTimeout(300);
-  check((await page.locator(`tr.focusrow[data-good="${other}"]`).count()) === 1 && (await page.locator('tr.focusrow').count()) === 1, `on the Stock, another good moves the light (${other})`);
+  check((await page.locator(`[data-testid="stock-good"].lit[data-good="${other}"]`).count()) === 1 && (await page.locator('[data-testid="stock-good"].lit').count()) === 1, `on the Stock, another good moves the light (${other})`);
 }
 // a ration row opens the Stock on its good too
 await click('[data-testid="ration-Drink"]');
 await page.waitForTimeout(300);
-check((await page.locator('tr.focusrow[data-good="water"]').count()) === 1, 'a ration row opens the Stock on its good');
+check((await page.locator('[data-testid="stock-good"].lit[data-good="water"]').count()) === 1, 'a ration row opens the Stock on its good');
 await click('[data-testid="ration-Food"]');
 await sameWidth(W, 'the Food row pressed');
 await shot('stock-food', false);
@@ -139,10 +139,10 @@ await shot('stock-food', false);
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');
 await click('[data-door="roster"]');
-await page.waitForSelector('table');
+await page.waitForSelector('[data-testid="roster-card"]');
 await click(`[data-testid="good-${good}"]`);
-await page.waitForSelector('tr.focusrow');
-check((await page.locator(`tr.focusrow[data-good="${good}"]`).count()) === 1, 'from the Roster, a good opens the Stock on it');
+await page.waitForSelector('[data-testid="stock-good"].lit');
+check((await page.locator(`[data-testid="stock-good"].lit[data-good="${good}"]`).count()) === 1, 'from the Roster, a good opens the Stock on it');
 
 // 6. a short good: its group opens by itself, the row in red (6b: and a stored pick does not hide it)
 await load('goods-short.json');
