@@ -512,4 +512,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0507](D-0507-world-level-yes-provisions-no-war-room-stars-richer-only.md) | A world level the squad does not set (yes), provisions (no), War Room stars richer only with a later 4th card | accepted | designer | 2026-11-10 |
 | [D-0508](D-0508-the-contracts-office-board-is-dealt-unstaffed-a-broker-only-.md) | The Contracts Office board is dealt unstaffed; a Broker only raises the pay | accepted | claude | 2026-11-10 |
 | [D-0509](D-0509-the-wp-golden-is-regenerated-for-d-0508-the-contracts-board-.md) | the WP golden is regenerated for D-0508 (the Contracts board dealt without a Broker), its only cause | accepted | claude | 2026-11-10 |
+| [D-0510](D-0510-a-merc-is-short-of-food-or-drink-only-under-60-of-its-share-.md) | A merc is short of Food or Drink only under 60% of its share, and the auto-player no longer rations Food or Drink per merc | accepted | claude | 2026-11-10 |
 <!-- index:end -->

@@ -412,7 +412,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return levelAct(s) ?? prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s) ?? shareGuardAct(s);
+  return levelAct(s) ?? prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -1084,75 +1084,42 @@ function pensAct(s: GameState): Act | null {
 // ------------------------------------------------------------ Needs access: a short good goes to the mercs it helps most
 
 /**
- * A good the week can't cover for everyone is served to nobody (base.md "Shortage"), so a player unticks it for some mercs
- * (D-0300's access checkboxes): the ones it helps least keep none, so the rest get it. Supply is the stock plus last week's
- * making; a merc's draw is the basket split across the need's served items with goods. Keepers: Morale-walled mercs first
- * (their XP waits on it), then fighters, then the higher level. Enough supply ticks everyone back.
+ * A good the week can't cover for everyone is shared out (base.md "Shortage"), so a player unticks it for some mercs (D-0300's
+ * access checkboxes): the ones it helps least keep none, so the rest get it. Supply is the stock plus last week's making; a
+ * merc's draw is the basket split across the need's served items with goods. Keepers: Morale-walled mercs first (their XP waits
+ * on it), then fighters, then the higher level. Enough supply ticks everyone back.
+ * D-0510 (E-0164): Food and Drink are never rationed per merc: their even share keeps every merc over P.food.fedShare, so the
+ * player leaves them ticked. Only a Food (Drink) good with none in stock comes off every basket while another good of the need is
+ * in stock (D-0426: an empty item keeps its share, base.md "Shortage", so a Bread item with no bread leaves 40 vegetables
+ * feeding everyone a half share).
  */
 function wantedAccess(s: GameState): Map<string, Set<string>> {
   const off = new Map<string, Set<string>>();
   const walled = (m: Merc): boolean => m.level < P.roster.maxLevel && m.xp >= (P.roster.xpToNext[m.level] ?? Infinity);
-  const order0 = [...s.roster.mercs].sort((a, b) => Number(walled(b)) - Number(walled(a)) || b.battle.length - a.battle.length || b.level - a.level);
-  // D-0426: short Food is shared to the hungriest first, so nobody stays short P.food.leaveAt weeks in a row while others eat
-  // E-0135: Drink takes the same ladder (D-0449), so its rationing too: the thirstiest first
-  const hungry = [...order0].sort((a, b) => (b.hunger ?? 0) - (a.hunger ?? 0));
-  const thirsty = [...order0].sort((a, b) => (b.thirst ?? 0) - (a.thirst ?? 0));
+  const order = [...s.roster.mercs].sort((a, b) => Number(walled(b)) - Number(walled(a)) || b.battle.length - a.battle.length || b.level - a.level);
   for (const need of Object.values(NEED_OF)) {
     if (need === 'Keep' || need === 'Discipline') continue;
     const leave = (LEAVE_NEEDS as readonly string[]).includes(need);
-    const order = need === 'Food' ? hungry : need === 'Drink' ? thirsty : order0;
     const eaten = (g: string): boolean => need === 'Food' ? FOOD_GOODS.has(g) : isConsumed(g);
     const items = servedItems(s, need).filter(i => i.goods.length);
     if (!items.length) continue;
     for (const g of new Set(items.flatMap(i => i.goods))) {
       const draw = (P.morale.basketQ / items.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
-      // D-0446 (E-0112): a Food good is rationed from the stock on hand only: a keeper short of even part of its share is a short
-      // week (P.food.fedShare 1), and last week's making need not come again (a Farm or Kitchen on another good: seed 3 lost 7 mercs
-      // in weeks 64-70 with 46 vegetables in stock, every merc 3% short of fruit)
-      // B5 (E-0149): the recipes draw before the baskets (base.md; the Week plan's "Short for the needs" reads the same), so a leave
-      // good's supply is the stock less last week's recipe draw (seed 1 week 92: the Tavern's juice ate the fruit, all 20 mercs short)
+      // B5 (E-0149): a leave good's supply is the stock less last week's recipe draw (the recipes draw before the baskets)
       const supply = leave && eaten(g) ? Math.max(0, (s.stock[g] ?? 0) - (s.base.flows[g]?.drawn ?? 0)) : (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0);
       const keep = Math.floor(supply / draw + 1e-9);
-      // all can have it, or nobody could (D-0426: an empty Food good comes off every basket while another Food good is in stock, so its
-      // empty share does not leave everyone hungry: an item's share never moves while it stays ticked, base.md "Shortage")
-      const other = leave && items.some(i => !i.goods.includes(g) && i.goods.some(x => eaten(x) && (s.stock[x] ?? 0) > 0.3));
-      if (keep >= order.length || (keep <= 0 && !other)) continue;
+      if (leave) {
+        const other = items.some(i => !i.goods.includes(g) && i.goods.some(x => eaten(x) && (s.stock[x] ?? 0) > 0.3));
+        if (keep <= 0 && other) for (const m of order) { const set = off.get(m.id) ?? new Set<string>(); set.add(g); off.set(m.id, set); }
+        continue;
+      }
+      if (keep >= order.length || keep <= 0) continue; // all can have it, or nobody could
       for (const m of order.slice(keep)) { const set = off.get(m.id) ?? new Set<string>(); set.add(g); off.set(m.id, set); }
     }
   }
-  for (const k of SHARE_OFF.get(`${s.seed}:${s.week}`) ?? []) { const [u, g] = k.split('|') as [string, string]; const set = off.get(u) ?? new Set<string>(); set.add(g); off.set(u, set); }
   return off;
 }
 
-/**
- * B5 (E-0149): the Week plan's last read before End week. The rationing above estimates each good's share; the preview knows it.
- * While the preview shows a merc short of Food or Drink and a good of that need runs dry this week, that good comes off the
- * least-short merc who keeps another good of the need in stock, one merc at a time (seed 5 week 58: 0.9 bread for 20 mercs,
- * each got 90% and all 20 were short; 25 such whole-roster weeks over seeds 1-8 x 120 after week 50). Kept for the week.
- */
-const SHARE_OFF = new Map<string, Set<string>>();
-function shareGuardAct(s: GameState): Act | null {
-  if (s.phase !== 'plan' || !s.roster.mercs.length) return null;
-  const key = `${s.seed}:${s.week}`;
-  for (const k of SHARE_OFF.keys()) if (k !== key && k.startsWith(`${s.seed}:`)) SHARE_OFF.delete(k);
-  const pv = previewWeek(s);
-  for (const need of LEAVE_NEEDS) {
-    const short = s.roster.mercs.filter(m => (pv.fed[need][m.id] ?? 1) + 1e-9 < P.food.fedShare);
-    if (!short.length) continue;
-    const eaten = (g: string): boolean => need === 'Food' ? FOOD_GOODS.has(g) : isConsumed(g);
-    const goods = [...new Set(servedItems(s, need).flatMap(i => i.goods))].filter(eaten);
-    const dry = goods.filter(g => { const x = pv.goods.find(y => y.good === g); return !!x && x.used > 1e-9 && x.after < 0.05; });
-    const streak = (m: Merc): number => (need === 'Food' ? m.hunger : m.thirst) ?? 0;
-    for (const g of dry) for (const m of [...short].sort((a, b) => streak(a) - streak(b))) {
-      if (!hasAccess(s, m.id, g) || !goods.some(x => x !== g && hasAccess(s, m.id, x) && (s.stock[x] ?? 0) > 0.3)) continue;
-      const act = listed(s, { screen: 'needs', id: need }, { t: 'access', unit: m.id, good: g, on: false });
-      if (!act) continue;
-      const set = SHARE_OFF.get(key) ?? new Set<string>(); set.add(`${m.id}|${g}`); SHARE_OFF.set(key, set);
-      return act;
-    }
-  }
-  return null;
-}
 function accessAct(s: GameState): Act | null {
   const want = wantedAccess(s);
   for (const need of Object.values(NEED_OF)) {
