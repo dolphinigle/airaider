@@ -105,7 +105,17 @@ export interface WeekReport {
   prestige: { held: number; inUse: number };
   lines: string[];                       // anything else worth a line (level-ups ready, deaths, Inn recruits …)
   events?: string[];                     // D-0406: the titles of this week's events (absent on an old save's report)
+  xp?: Record<string, ReportXp>;         // D-0540: each merc's and thrall's week, by unit id (absent on an old save's report)
+  comments?: ReportComment[];            // D-0540: 2–3 stock lines from the units with the most notable week (flavor only, D-0467)
 }
+
+/** D-0540: what a unit did this week, the key of its report comment. */
+export type ReportDid = 'quest' | 'work' | 'lesson' | 'patient' | 'loan' | 'idle';
+/** D-0540: what the report comments on, most notable first (reportAbout). */
+export type ReportAbout = 'ready' | 'hurt' | 'held' | 'hungry' | 'win' | 'loss' | 'lesson' | 'loan' | 'patient' | 'idle' | 'work';
+/** D-0540: a unit's merc XP this week (weeklyXp's `got`: 0 with the bar full or frozen), its bar before and after and the next level's need. */
+export interface ReportXp { got: number; before: number; after: number; need: number | null; did: ReportDid; at?: string; about: ReportAbout }
+export interface ReportComment { unit: string; about: ReportAbout; line: string }
 
 // ------------------------------------------------------------ history (the bench reads this; D-0321 progress metrics)
 

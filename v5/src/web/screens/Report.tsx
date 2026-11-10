@@ -4,12 +4,13 @@
 // this week (report.net: the stock before and after the week resolved); alerts as face
 // chips (level-ups, hunger and thirst streaks); the AI's speech bubbles (none with the AI off); then the work as building tiles
 // (art, worker faces, output chips) with a 'Worker of the week' spotlight in the work pose. Per-merc Morale is in a Drawer.
+// D-0540: 'XP this week', a face per unit with its XP gained and bar, 2–3 of them with a stock comment.
 // Everything is read from s.report (the engine wrote it when the week resolved), the week's history lines and engine reads.
 
 import { useState } from 'react';
 import type { GameState, Merc, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, RESOURCE_GLYPH, hungerStatus, isHalt, levelSummary, prestigeBar } from '../../engine/index';
+import { NEED_OF, P, RESOURCE_GLYPH, hungerStatus, isHalt, levelNote, levelSummary, prestigeBar } from '../../engine/index';
 import { SKILL_ICON, buildingImg, byId, goodIcon, mercImg, r1, unitById } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { Chip, Delta, Drawer, Gauge, PortraitCard, ScreenHead, signed, num, tip, type Tone } from '../kit';
@@ -147,6 +148,39 @@ function Alerts({ s }: { s: GameState }) {
   );
 }
 
+/** What the unit did this week, for the face's tip (D-0540). */
+const DID: Record<string, string> = { quest: 'on the quest', work: 'worked', lesson: 'a lesson', patient: 'resting in the Infirmary', loan: 'on loan', idle: 'no Job' };
+
+/**
+ * D-0540: 'XP this week': a face per merc that gained XP or holds a full bar (a thrall only when it gained), '+N' and its XP bar
+ * (this week's gain in green), the level-up marker (levelNote: ready, or held by Morale), and the week's 2–3 stock comments in a
+ * bubble under the face (flavor only, D-0467).
+ */
+function XpStrip({ s }: { s: GameState }) {
+  const r = s.report!, xp = r.xp;
+  if (!xp) return null;
+  const say = new Map((r.comments ?? []).map(c => [c.unit, c.line]));
+  const units = [...s.roster.mercs, ...s.roster.thralls].filter(m => { const x = xp[m.id]; return x && (x.got > 0 || say.has(m.id) || (!m.thrall && x.need != null && x.after >= x.need)); });
+  if (!units.length) return null;
+  return (
+    <div className="wr-xp" data-testid="xp-strip">
+      <span className="wr-xp-h" {...tip(['XP this week', "each unit's XP gained and its bar toward the next level"])}>XP this week</span>
+      {units.map(m => {
+        const x = xp[m.id]!, n = levelNote(s, m), max = x.need ?? Math.max(1, x.after);
+        const lines = [m.name, `${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''}`, `+${x.got} XP · ${x.after}${x.need != null ? ` / ${x.need}` : ''}`, n.line];
+        return (
+          <figure key={m.id} className={`wr-xpc${n.state ? ` ${n.state}` : ''}`} data-testid="xp-unit" data-unit={m.id}>
+            <PortraitCard m={m} size="xs" tip={lines} />
+            <b className="wr-xpn">+{x.got}</b>
+            <Gauge size="sm" tone="xp" value={x.after} max={max} segments={[{ n: Math.min(x.before, max) }, { n: Math.max(0, Math.min(x.after, max) - x.before), tone: 'ok' }]} tip={lines} />
+            {n.state && <span className={`rw-lvl ${n.state}`} {...tip([n.line])}><span aria-hidden="true">{n.state === 'ready' ? '⤒' : '🔒'}</span>{n.state === 'ready' ? 'ready' : 'held'}</span>}
+            {say.has(m.id) && <span className="rw-say wr-xpsay" data-testid="report-say">{say.get(m.id)}</span>}
+          </figure>
+        );
+      })}
+    </div>
+  );
+}
 
 /** A report line that changes the roster or pays out (a merc leaves or dies, a Prestige prize, a contract's result, no medicine): its icon; null for the routine lines. */
 function newsIcon(l: string): string | null {
@@ -235,6 +269,7 @@ export function Report({ s, cs, send }: ScreenProps) {
         ))}</div>
       )}
       <Alerts s={s} />
+      <XpStrip s={s} />
       {r.bubbles.length > 0 && (
         <div className="talk">{r.bubbles.map((b, i) => <div key={i} className="bubble"><Face m={unitById(s, b.unit)} name={name(b.unit)} /><div><p><b>{name(b.unit)}</b> {b.line}</p></div></div>)}</div>
       )}

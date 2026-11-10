@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, bannerLines, choices, goodsView, isHalt, levelSummary, prestigeBar, rationView, topBar } from '../engine/index';
+import { NEED_OF, P, bannerLines, choices, goodsView, isHalt, levelNote, levelSummary, prestigeBar, rationView, topBar } from '../engine/index';
 import { BUILDINGS, JOBS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -81,6 +81,24 @@ function resultLine(s: GameState): string {
   return `Result: ${[gold, pres, morale, `${levelSummary(s).ready.length} can level`].filter(Boolean).join(' · ')}`;
 }
 
+/**
+ * D-0540: the GUI's 'XP this week' strip: a line per unit that gained XP or holds a full bar (a thrall only when it gained), with
+ * what it did, its bar and the level marker (levelNote), then the week's stock comments in quotes (flavor only, D-0467).
+ */
+const DID: Record<string, string> = { quest: 'quest', work: 'worked', lesson: 'lesson', patient: 'patient', loan: 'on loan', idle: 'no Job' };
+function xpLines(s: GameState): string[] {
+  const r = s.report!, xp = r.xp;
+  if (!xp) return [];
+  const say = new Set((r.comments ?? []).map(c => c.unit));
+  const rows = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => {
+    const x = xp[m.id];
+    if (!x || !(x.got > 0 || say.has(m.id) || (!m.thrall && x.need != null && x.after >= x.need))) return [];
+    const n = levelNote(s, m);
+    return [`    ${m.name} +${x.got} XP (${x.after}${x.need != null ? `/${x.need}` : ''}; ${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''})${n.state === 'ready' ? ' READY to level up' : n.state === 'held' ? ` HELD: ${n.line}` : ''}`];
+  });
+  return rows.length ? ['  XP this week:', ...rows, ...(r.comments ?? []).map(c => `  "${c.line}" (${unitName(s, c.unit)})`)] : [];
+}
+
 const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   report: s => {
     const r = s.report;
@@ -93,6 +111,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})` : ' · no quest'}`,
       ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
       ...r.bubbles.map(b => `  "${b.line}" (${unitName(s, b.unit)})`),
+      ...xpLines(s),
       ...r.work.map(w => `  ${unitName(s, w.unit)} (${roles(w.building) > 1 ? `${w.job} @ ${w.building}` : w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
       ...(r.net ? [`  Stock this week: ${Object.entries(r.net).filter(([, n]) => Math.abs(n) >= 0.05).sort((a, b) => a[1] - b[1]).map(([g, n]) => `${g} ${n > 0 ? '+' : '−'}${r1(Math.abs(n))}`).join(', ') || 'no change'}`] : []),

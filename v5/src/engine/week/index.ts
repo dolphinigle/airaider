@@ -8,7 +8,8 @@
 //   phase 'run'    go / go all / retreat (quest module); when run.result is set, settle() banks it and resolves the week
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
-import type { Choice, GameEvent, GameState, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
+import type { Choice, GameEvent, GameState, ReportAbout, ReportDid, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
+import { reportComments } from '../quest/dialogue';
 import { consumeNeeds, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, NEED_BUILDING, type LeaveNeed } from '../data';
@@ -20,7 +21,7 @@ import { reportRequest } from '../text';
 import { drawEvents, eventTitles, isHardWeek } from '../events';
 import { weekPlan } from './plan';
 import { awayIds, dealBoard, loanedOut, resolveContracts } from '../contracts';
-import { clone, err, idNum } from '../util';
+import { allUnits, clone, err, idNum } from '../util';
 import { P } from '../params';
 
 export { weekPlan } from './plan';
@@ -193,6 +194,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const hungerLines = hungerWeek(s, fed, ev);     // 4b. D-0426, D-0449: Food- and Drink-short streaks; a merc short P.food.leaveAt weeks in a row leaves
   setMorale(s, ev);                               // 5. Morale and Terror from consumption (D-0291, D-0300)
   const wages = payWages(s, ev);                  // 6. wages, even into debt (D-0298)
+  const xp0 = new Map(allUnits(s).map(m => [m.id, m.xp]));
   weeklyXp(s, work, away.length > 0, ev);         // 7. XP from quest and work (D-0291, D-0298)
   const pitLines = trainCaptives(s, ev);          // 7a. D-0428: captives' Training Pit lessons (skill XP only, from this week's Pit output)
   const contractLines = resolveContracts(s, ev);  // 7b. Merc loans pay their fee and skill XP (D-0405); the Supply and Relic deals made this week are listed
@@ -209,11 +211,36 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
     wages, gold: { before: gold0, after: s.gold }, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
+    xp: reportXp(s, away, work, xp0),               // D-0540: each unit's XP this week and what it did
     lines: [`Gold ${gold0} → ${s.gold}.`, ...homeLines, ...hungerLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
+  report.comments = reportComments(s, s.week, report.xp!); // D-0540: stock lines from the most notable weeks (flavor, D-0467)
   s.report = report;
   reportRequest(s);                               // D-0320: the report's speech bubbles, one AI call (none with the AI off)
   s.history.push(weekLog(s, report));
+}
+
+/**
+ * D-0540: each merc's and thrall's week for the report: the merc XP weeklyXp added (step 7's before and after: 0 with the bar
+ * full or frozen), the bar after and the next level's need, what it did (its work line, the quest, a loan, or idle) and what the
+ * week was about, most notable first: the bar newly full and ready, hurt on the quest, held by Morale, hungry or thirsty, the
+ * quest's result, then what it did.
+ */
+function reportXp(s: GameState, away: string[], work: WorkLine[], xp0: Map<string, number>): Record<string, ReportXp> {
+  const run = away.length ? s.quest.run : null, loans = loanedOut(s), out: Record<string, ReportXp> = {};
+  for (const m of allUnits(s)) {
+    const before = xp0.get(m.id) ?? m.xp, bar = xpBar(m), w = work.find(x => x.unit === m.id);
+    const did: ReportDid = away.includes(m.id) ? 'quest' : loans.includes(m.id) ? 'loan' : !w ? 'idle' : w.note === 'lesson' ? 'lesson' : w.note === 'patient' ? 'patient' : 'work';
+    const at = did === 'lesson' ? w?.skill : did === 'work' || did === 'patient' ? w?.building : did === 'quest' ? run?.quest.title : undefined;
+    const about: ReportAbout = canLevelUp(m) && bar.need != null && before < bar.need ? 'ready'
+      : run?.injuries[m.id]?.length ? 'hurt'
+      : bar.blocked ? 'held'
+      : hungerStatus(m).length ? 'hungry'
+      : did === 'quest' ? (run?.result === 'win' ? 'win' : 'loss')
+      : did;
+    out[m.id] = { got: m.xp - before, before, after: m.xp, need: bar.need, did, ...(at ? { at } : {}), about };
+  }
+  return out;
 }
 
 /** Step 8, on leaving the Base report: the week advances; the week's events are dealt (D-0406); next week's board (War Room target as set), the Inn's Strangers, the Market's restock (D-0303, D-0305, D-0320). */
