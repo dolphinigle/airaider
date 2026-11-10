@@ -98,7 +98,7 @@ await toBase();
 await click('[data-door="unknowns"]');
 await page.waitForSelector('text=Just met');
 await shot('unknowns-met');
-await click('button:has-text("Keep in a pen")');
+await click('button:has-text("Keep in pen")');
 await page.waitForFunction(() => JSON.parse(localStorage.getItem('airaider.v5.save')).roster.met.length === 0);
 st = await state();
 check(st.roster.pens.length === pens0 - 2, 'the met captive kept into a pen');
