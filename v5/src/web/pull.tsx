@@ -1,44 +1,61 @@
-// X2 (the E-0127 ticket puller the designer approved): the reveal as a gacha pull. "you can 'pull' several tickets at once. it should
-// go to the 'result' screen, similar to gacha 'pull' results so its exciting" and "the flip should ALSO indicate what the ticket was
-// so unit know the pull is from which ticket". The engine has already revealed everything (the state is updated); this screen only
-// presents the step's reveal events (roster/pull.ts: the cards, the summary, the flip order, the careful steps):
-// - several at once: full-screen face-down cards that flip in a rising rhythm, the best last after a build-up; tap a card to flip
-//   it, Flip all, Skip; each card shows its ticket (number, kind, star, the leans promised; flipped: hits ticked, misses struck,
-//   then what came out); a summary strip and Keep. prefers-reduced-motion: every card at once.
-// - one ticket: the careful reveal, step by step (Next, Auto, Skip): each lean's strength, each floor's odds and where it landed,
-//   the free rolls, who they are or a Material's ladder, then the card.
+// X2 (the E-0127 ticket puller the designer approved), restyled for the UI pass (ui-language.md: pictures first, words in tips):
+// the reveal as a gacha pull. The engine has already revealed everything (the state is updated); this screen only presents the
+// step's reveal events (roster/pull.ts: the cards, the summary, the flip order, the careful steps):
+// - several at once: face-down cards (kind icon, star row, lean chips, '#n', a shimmer) that flip in a rising rhythm, the best last
+//   after a build-up; tap a card to flip it, Flip all, Skip; the front: the promised chips ticked or struck, a ▼ divider, the big
+//   star row, the name, skill and trait chips. Then the summary's emblems that apply (⭐ best, ✔ hits ✖ misses, ⤴ surprise) and
+//   'Meet them ▸' / 'Later' (both close it, as Keep did; Meet them also brings the met Strangers into view). prefers-reduced-motion:
+//   every card at once.
+// - one ticket: the careful reveal on one big card: each lean chip stamps ✓ or ✗ (its odds in the tip), a floor climbs a star row
+//   to where it landed ('▲ above the floor!'), free rolls and traits pop onto the card, a Material's ladder climbs its star; Next,
+//   Auto, Skip. Each step's words are its pip's tip (the CLI prints them).
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { GameEvent, GameState } from '../engine/types';
-import type { PullBest, PullCard, RevealStep } from '../engine/index';
+import type { GameEvent, GameState, LeanResult } from '../engine/types';
+import type { PullCard, RevealStep } from '../engine/index';
 import { BASE_GLYPH, leanIcon, leanShape, leanTip, pullCards, pullKindName, pullMetNote, pullOrder, pullRarity, pullSummary, revealSteps } from '../engine/index';
-import { BaseStar, HitMark, Icon, IconKey, LeanChip, LeanChips, QualityStar, SkillStar, StarRow, TicketStar, TraitIcon, starNum, tipProps } from './icons';
+import { HitMark, Icon, IconKey, LeanChip, LeanChips, QualityStar, SkillStar, StarRow, TicketStar, TraitIcon, starNum, tipProps } from './icons';
+import { KIND_ICON } from './look';
+import './pull.css';
 
 const reduced = (): boolean => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return false; } };
+const pc = (p: number): string => `${Math.round(p * 1000) / 10}%`;
 
-/** The face-down side: the ticket it is (number, kind, its star, the leans it promises). */
 /** The hidden face is inert: its chips take no focus and no tooltip. */
 const inert = (on?: boolean): Record<string, string> => (on ? { inert: '' } : {});
+/** A lean as the ticket gave it (no result yet): the careful card's chip before its stamp. */
+const bare = ({ hit: _h, got: _g, ...l }: LeanResult) => l;
 
+/** The card's corner: the kind icon and its '#n' (the ticket on the Unknowns shelf it came from). */
+function Corner({ c }: { c: PullCard }) {
+  return (
+    <span className="pc-corner" {...tipProps([`${pullKindName(c.kind)} #${c.no}`, `Lv ${c.level}`])}>
+      <span aria-hidden="true">{KIND_ICON[c.kind] ?? '❔'}</span><span className="pc-no">#{c.no}</span>
+    </span>
+  );
+}
+
+/** The face-down side: kind icon, star row, lean chips, '#n' small; a shimmer runs over it. */
 function Back({ c, hide }: { c: PullCard; hide?: boolean }) {
   return (
     <div className="pface back" {...inert(hide)}>
-      <div className="trow"><span className="tno">Ticket #{c.no}</span><span className="tlab">{pullKindName(c.kind)}</span></div>
-      <div className="trow"><span className="tlab">Pulled from</span><TicketStar kind={c.kind} star={c.star} size="md" /></div>
-      <div className="chips">{c.kind === 'material' && <BaseStar n={c.star} />}<LeanChips leans={c.promised.map(({ hit: _h, got: _g, ...l }) => l)} material={c.kind === 'material'} /></div>
-      <div className="tap">Tap to flip</div>
+      <span className="pc-no corner">#{c.no}</span>
+      <span className="pc-kind" role="img" aria-label={pullKindName(c.kind)} {...tipProps([pullKindName(c.kind), `Lv ${c.level}`])}>{KIND_ICON[c.kind] ?? '❔'}</span>
+      <TicketStar kind={c.kind} star={c.star} size="md" />
+      <LeanChips leans={c.promised.map(bare)} material={c.kind === 'material'} />
+      <span className="pc-shine" aria-hidden="true" />
     </div>
   );
 }
 
 /** What came out: a unit's star (display only), name, skills and who they are; a Material's star (climbed?), name, qualities. */
 function Got({ c }: { c: PullCard }) {
-  if (!c.found) return <p className="note">{c.result}</p>;
+  if (!c.found) return <p className="pc-gone" {...tipProps([c.result])}>{c.name || '…'}</p>;
   if (c.kind === 'material') return (
     <>
       <div className="gstar">
-        {c.up && <><StarRow n={c.star} size="sm" tip={[`Base star ${starNum(c.star)}`, 'where the ladder started']} focus /><span className="upb" {...tipProps(['Surprise upward', `the ladder climbed ${starNum(c.star)} → ${starNum(c.got)}`])}>⤴</span></>}
         <StarRow n={c.got} size="lg" tip={[`Craftsmanship ${starNum(c.got)}`, c.up ? `climbed from the base ${starNum(c.star)}: surprise upward` : 'stayed at the base star']} focus />
+        {c.up && <span className="upb" {...tipProps(['Surprise upward', `the ladder climbed ${starNum(c.star)} → ${starNum(c.got)}`])}>⤴</span>}
       </div>
       <div className="gname">{BASE_GLYPH} {c.name}</div>
       <div className="sks">{c.qualities.map((q, i) => <QualityStar key={i} group={q.group} value={q.value} star={q.star} lean={q.lean} />)}</div>
@@ -49,49 +66,60 @@ function Got({ c }: { c: PullCard }) {
       <div className="gstar"><StarRow n={c.got} size="lg" tip={[`Unit star ${starNum(c.got)}`, 'its best skill star, display only']} focus /></div>
       <div className="gname">{c.name}</div>
       <div className="sks">{c.skills.map(k => <SkillStar key={k.name} name={k.name} star={k.star} battle={k.battle} lean={k.lean} />)}</div>
-      <div className="sks">{c.traits.map(t => <TraitIcon key={t.name} kind={t.kind} name={t.name} lean={t.lean} />)}</div>
+      {c.traits.length > 0 && <div className="sks">{c.traits.map(t => <TraitIcon key={t.name} kind={t.kind} name={t.name} lean={t.lean} />)}</div>}
     </>
   );
 }
 
-/** The flipped side: "From ticket #n", what it promised (hits ticked, misses struck), then what you got. */
+/** The promised chips (✓ hits, ✗ misses struck), then ▼ and what came out. */
+const Promised = ({ c }: { c: PullCard }) =>
+  <div className="chips pc-prom"><LeanChips leans={c.promised} material={c.kind === 'material'} /></div>;
+const Divider = () => <div className="divl" aria-hidden="true"><span>▼</span></div>;
+
+/** The flipped side: '#n' corner, what it promised (hits ticked, misses struck), ▼, then what you got. */
 export function Front({ c, best, hide }: { c: PullCard; best?: boolean; hide?: boolean }) {
   return (
     <div className="pface front" {...inert(hide)}>
-      {best && <span className="bestlab">Best of the pull</span>}
-      <div className="trow"><span className="tno">From ticket #{c.no}</span><span className="fl"><span className="tlab">{pullKindName(c.kind)}</span><TicketStar kind={c.kind} star={c.star} size="xs" /></span></div>
-      <div className="tlab">Ticket promised</div>
-      <div className="chips">{c.kind === 'material' && <BaseStar n={c.star} />}<LeanChips leans={c.promised} material={c.kind === 'material'} /></div>
-      <div className="divl" />
-      <div className="tlab">You got</div>
+      <Corner c={c} />
+      {best && <span className="bestlab" role="img" aria-label="Best of the pull" {...tipProps(['Best of the pull'])}>⭐</span>}
+      <Promised c={c} />
+      <Divider />
       <Got c={c} />
     </div>
   );
 }
 
-/** One kind's side of the strip: its best star (the ticket in the tooltip) and its high stars counted. */
-function Side({ b, label, what, counted }: { b: PullBest; label: string; what: string; counted: string }) {
-  const cnt = (n: number, k: number) => <span className="cnt" {...tipProps([`${n} ${counted} at ${starNum(k)}${k < 5 ? ' or more' : ''}`])}>{n}<span aria-hidden="true">×</span><StarRow n={k} size="xs" tip={false} />{k < 5 && <span aria-hidden="true">+</span>}</span>;
-  return (
-    <>
-      <div><span className="k">Best {label}</span><span className="v"><StarRow n={b.best} size="md" tip={[`Best ${label} ${starNum(b.best)}`, `ticket #${b.bestNo}`]} focus /></span></div>
-      <div><span className="k">High {what}</span><span className="v">{cnt(b.high[0], 3)}{cnt(b.high[1], 4)}{cnt(b.high[2], 5)}</span></div>
-    </>
+/** The close buttons: 'Meet them ▸' and 'Later' when Strangers were met (where they wait in the tip), else 'Continue ▸'. Both
+ * close the overlay, as Keep did; Meet them then brings the screen's met Strangers into view (view only). */
+function Close({ note, onClose }: { note: string | null; onClose: () => void }) {
+  const meet = () => { onClose(); window.setTimeout(() => document.querySelector('[data-testid="met"]')?.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' }), 60); };
+  return note ? (
+    <div className="row pc-cta">
+      <button type="button" className="sbtn pri" data-testid="pull-close" autoFocus onClick={meet}>Meet them ▸</button>
+      <button type="button" className="sbtn" data-testid="pull-later" onClick={onClose} {...tipProps(['Later', note])}>Later</button>
+    </div>
+  ) : (
+    <div className="row pc-cta"><button type="button" className="sbtn pri" data-testid="pull-close" autoFocus onClick={onClose}>Continue ▸</button></div>
   );
 }
 
-function Summary({ cards, onKeep, note }: { cards: PullCard[]; onKeep: () => void; note: string | null }) {
+/** The summary's emblems, each only when it applies: ⭐ the best star per kind (its ticket and high counts in the tip), ✔ hits,
+ * ✖ misses, ⤴ the surprise climbs. */
+function Summary({ cards, onClose, note }: { cards: PullCard[]; onClose: () => void; note: string | null }) {
   const sm = pullSummary(cards);
+  const high = (h: [number, number, number], what: string) => `${what}: ${h[0]} at 3★+, ${h[1]} at 4★+, ${h[2]} at 5★`;
   return (
     <div className="summary" data-testid="pull-summary">
       <div className="sstrip">
-        {sm.unit && <Side b={sm.unit} label="unit star" what="skills" counted="unit skills" />}
-        {sm.material && <Side b={sm.material} label="Craftsmanship" what="Material stars" counted="Material qualities and Craftsmanship" />}
-        <div><span className="k">Leans</span><span className="v"><span className="cnt" {...tipProps([`${sm.hit} leans hit`])}><HitMark hit />{sm.hit}</span><span className="cnt" {...tipProps([`${sm.miss} leans missed`])}><HitMark hit={false} />{sm.miss}</span></span></div>
-        {sm.ups > 0 && <div><span className="k">Surprise upward</span><span className="v"><span className="upb" aria-hidden="true">⤴</span>{sm.up} of {sm.ups}</span></div>}
+        {sm.unit && <span className="emb" {...tipProps([`Best unit star ${starNum(sm.unit.best)}`, `ticket #${sm.unit.bestNo}`, high(sm.unit.high, 'unit skills')])}>
+          <span aria-hidden="true">⭐</span><StarRow n={sm.unit.best} size="md" tip={false} /></span>}
+        {sm.material && <span className="emb" {...tipProps([`Best Craftsmanship ${starNum(sm.material.best)}`, `ticket #${sm.material.bestNo}`, high(sm.material.high, 'Material stars')])}>
+          <span aria-hidden="true">⭐{BASE_GLYPH}</span><StarRow n={sm.material.best} size="md" tip={false} /></span>}
+        {sm.hit > 0 && <span className="emb" {...tipProps([`${sm.hit} lean${sm.hit === 1 ? '' : 's'} hit`])}><HitMark hit />{sm.hit}</span>}
+        {sm.miss > 0 && <span className="emb" {...tipProps([`${sm.miss} lean${sm.miss === 1 ? '' : 's'} missed`])}><HitMark hit={false} />{sm.miss}</span>}
+        {sm.up > 0 && <span className="emb" {...tipProps(['Surprise upward', `${sm.up} of ${sm.ups} Material ladders climbed`])}><span className="upb" aria-hidden="true">⤴</span>{sm.up}</span>}
       </div>
-      {note && <p className="note">{note}</p>}
-      <div className="row"><button type="button" className="sbtn pri" autoFocus onClick={onKeep}>Keep</button></div>
+      <Close note={note} onClose={onClose} />
     </div>
   );
 }
@@ -126,17 +154,16 @@ function MultiPull({ cards, onClose, note }: { cards: PullCard[]; onClose: () =>
     return clear;
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const done = flipped.every(Boolean);
-  const kinds = [...new Set(cards.map(c => pullKindName(c.kind)))].join(' and ');
   return (
     <div className="wrap">
       <div className="rhead">
-        <div><h2>Pull ×{cards.length}</h2><span className="sub">{kinds} · tap a card to flip it</span></div>
+        <h2 className="pc-count" {...tipProps([`Pull of ${cards.length}`, [...new Set(cards.map(c => pullKindName(c.kind)))].join(', '), 'tap a card to flip it'])}>×{cards.length}</h2>
         <div className="row"><IconKey dark /><button type="button" className="sbtn" disabled={done} onClick={() => flipRest(140)}>Flip all</button><button type="button" className="sbtn" disabled={done} onClick={() => flipRest(0)}>Skip</button></div>
       </div>
       <div className="rgrid" data-testid="pull-grid">
         {cards.map((c, i) => (
           <div key={c.ticket} className={`rcard r${pullRarity(c.got)}${flipped[i] ? ' flipped landed' : ''}${charging === i && !flipped[i] ? ' charging' : ''}`} data-flipped={flipped[i] ? 'yes' : 'no'}
-            role="button" tabIndex={0} aria-label={`Result for ticket ${c.no}${flipped[i] ? ', flipped' : ''}`}
+            role="button" tabIndex={0} aria-label={`${pullKindName(c.kind)} #${c.no}${flipped[i] ? `, ${c.name}` : ''}`}
             onClick={() => flip(i)} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(i); } }}>
             <div className="rin">
               <Back c={c} hide={flipped[i]} />
@@ -145,50 +172,92 @@ function MultiPull({ cards, onClose, note }: { cards: PullCard[]; onClose: () =>
           </div>
         ))}
       </div>
-      {done && <Summary cards={cards} onKeep={onClose} note={note} />}
+      {done && <Summary cards={cards} onClose={onClose} note={note} />}
     </div>
   );
 }
 
-/** One step of the careful reveal, drawn. */
-function Step({ x, c }: { x: RevealStep; c: PullCard }) {
-  switch (x.k) {
-    case 'start': return <div className="fl">Ticket #{c.no} <TicketStar kind={c.kind} star={c.star} /> <span>{c.promised.length ? `${c.promised.length} lean${c.promised.length === 1 ? '' : 's'}. First, each lean rolls its strength.` : 'No leans: everything rolls free.'}</span></div>;
-    case 'lean': return <div className="fl"><LeanChip l={x.lean} material={c.kind === 'material'} noLand /><span className="note">{Math.round(x.chance * 100)}% {c.kind === 'material' && x.lean.star == null ? '· kept for the forge' : x.lean.hit ? '→ it applies' : '→ missed'}</span></div>;
-    case 'floor': return (
-      <div>
-        <div className="fl"><Icon shape={leanShape(x.lean)} glyph={leanIcon(x.lean)} tip={leanTip(x.lean)} /> floor <StarRow n={x.floor} size="sm" focus />, rolls from</div>
-        <div className="dist">{x.dist.map(([s, p]) => <span key={s} className={s === x.got ? 'on' : ''}><StarRow n={s} size="xs" tip={[`${starNum(s)}: ${Math.round(p * 1000) / 10}%`]} focus />{Math.round(p * 1000) / 10}%</span>)}</div>
-        <div className="fl">→ lands <StarRow n={x.got} size="md" tip={[`Landed ${starNum(x.got)}`]} focus /> ({Math.round(x.p * 1000) / 10}%){x.got > x.floor && <span className="up">▲ above the floor!</span>}</div>
-      </div>
-    );
-    case 'free': return <div>{c.kind === 'material' ? 'Other found qualities' : 'Free rolls'}: {x.skills.length || x.qualities.length ? <div className="sks">{x.skills.map(k => <SkillStar key={k.name} name={k.name} star={k.star} battle={k.battle} />)}{x.qualities.map((q, i) => <QualityStar key={i} group={q.group} value={q.value} star={q.star} />)}</div> : 'none.'}</div>;
-    case 'who': return <div>Who they are: <div className="sks">{x.traits.map(t => <TraitIcon key={t.name} kind={t.kind} name={t.name} lean={t.lean} />)}</div></div>;
-    case 'ladder': return <div className="fl">Ladder at <StarRow n={x.star} size="sm" focus /> stop {Math.round(x.stop * 100)}% → {x.climbed ? <><span className="up">climbs to</span><StarRow n={x.star + 0.5} size="sm" focus /><span className="up">!</span></> : <b>stops</b>}</div>;
-    case 'card': return <div className={`rcard flipped r${pullRarity(c.got)} finalcard`}><div className="rin"><Front c={c} /></div></div>;
-  }
+/** A floor's star row climbing from the floor to where the lean landed, half a star at a time; the odds in its tip. */
+function Climb({ x }: { x: Extract<RevealStep, { k: 'floor' }> }) {
+  const [at, setAt] = useState(() => (reduced() ? x.got : x.floor));
+  useEffect(() => {
+    if (at >= x.got) return;
+    const t = window.setTimeout(() => setAt(a => Math.min(x.got, a + 0.5)), 260);
+    return () => clearTimeout(t);
+  }, [at, x.got]);
+  const lines = [`Landed ${starNum(x.got)} (${pc(x.p)})`, `floor ${starNum(x.floor)}`, ...x.dist.map(([st, p]) => `${starNum(st)}: ${pc(p)}`)];
+  return (
+    <div className="cfloor" data-testid="careful-floor">
+      <Icon shape={leanShape(x.lean)} glyph={leanIcon(x.lean)} tip={leanTip(x.lean)} />
+      <span className={`cf-stars${at >= x.got ? ' on' : ''}`} {...tipProps(lines)}><StarRow n={at} size="lg" tip={false} /></span>
+      {at >= x.got && x.got > x.floor && <span className="up">▲ above the floor!</span>}
+    </div>
+  );
 }
 
-/** One reveal: the careful step-by-step reveal. */
+/** The careful card, filled up to step n: stamped leans, the floor climbing, then free rolls, traits, the ladder, the name. */
+function CarefulCard({ c, steps, n }: { c: PullCard; steps: RevealStep[]; n: number }) {
+  const shown = steps.slice(0, n), cur = shown[n - 1];
+  const mat = c.kind === 'material';
+  const stamped = new Map<number, number>(), floors = new Set<string>();
+  // revealSteps gives one 'lean' step per promised lean, in order: the k-th lean step stamps promised[k] (no object identity, the state is cloned each step)
+  let li = 0;
+  shown.forEach(x => { if (x.k === 'lean') stamped.set(li++, x.chance); if (x.k === 'floor') floors.add(x.lean.name); });
+  const free = shown.some(x => x.k === 'free'), who = shown.some(x => x.k === 'who'), final = shown.some(x => x.k === 'card');
+  const ladder = shown.filter((x): x is Extract<RevealStep, { k: 'ladder' }> => x.k === 'ladder').at(-1);
+  const curLean = cur?.k === 'lean' ? li - 1 : -1;
+  const skills = c.skills.filter(k => final || free || (k.lean && floors.has(k.name)));
+  const star = mat ? (final ? c.got : ladder ? (ladder.climbed ? ladder.star + 0.5 : ladder.star) : null) : final ? c.got : null;
+  return (
+    <div className={`ccard rcard flipped r${final ? pullRarity(c.got) : 1}${final ? ' finalcard' : ''}`} data-testid="careful-card">
+      <div className="pface front">
+        <div className="pc-top"><Corner c={c} /><TicketStar kind={c.kind} star={c.star} size="xs" /></div>
+        <div className="chips pc-prom">
+          {c.promised.map((l, i) => {
+            const at = stamped.get(i);
+            return <span key={i} className={`cl-lean${at == null ? ' wait' : ''}${i === curLean ? ' stamp' : ''}`}>
+              {at == null ? <LeanChip l={bare(l)} material={mat} /> : <LeanChip l={l} material={mat} noLand={!floors.has(l.name)} extra={`${pc(at)} to apply`} />}
+            </span>;
+          })}
+          {!c.promised.length && <LeanChips leans={[]} />}
+        </div>
+        {cur?.k === 'floor' && <Climb key={n} x={cur} />}
+        <Divider />
+        <div className="gstar">
+          {star != null ? <StarRow n={star} size="lg" tip={[mat ? `Craftsmanship ${starNum(star)}` : `Unit star ${starNum(star)}`]} focus /> : <span className="cc-hold" aria-hidden="true">?</span>}
+          {mat && ladder?.climbed && <span className="upb pop" {...tipProps(['Surprise upward', `the ladder climbed to ${starNum(ladder.star + 0.5)}`])}>⤴</span>}
+        </div>
+        {final && <div className="gname pop">{mat ? `${BASE_GLYPH} ` : ''}{c.name}</div>}
+        {!mat && skills.length > 0 && <div className="sks">{skills.map(k => <span key={k.name} className="pop"><SkillStar name={k.name} star={k.star} battle={k.battle} lean={k.lean} /></span>)}</div>}
+        {!mat && (who || final) && c.traits.length > 0 && <div className="sks">{c.traits.map(t => <span key={t.name} className="pop"><TraitIcon kind={t.kind} name={t.name} lean={t.lean} /></span>)}</div>}
+        {mat && (free || final) && c.qualities.length > 0 && <div className="sks">{c.qualities.map((q, i) => <span key={i} className="pop"><QualityStar group={q.group} value={q.value} star={q.star} lean={q.lean} /></span>)}</div>}
+      </div>
+    </div>
+  );
+}
+
+/** One reveal: the careful reveal on one big card, step by step. */
 function Careful({ card, onClose, note }: { card: PullCard; onClose: () => void; note: string | null }) {
   const steps = useMemo(() => revealSteps(card), [card.ticket]); // eslint-disable-line react-hooks/exhaustive-deps
   const [n, setN] = useState(1), [auto, setAuto] = useState(false);
-  const end = useRef<HTMLDivElement>(null);
-  useEffect(() => { if (!auto || n >= steps.length) return; const t = window.setTimeout(() => setN(k => k + 1), reduced() ? 120 : 750); return () => clearTimeout(t); }, [auto, n, steps.length]);
-  useEffect(() => { end.current?.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'nearest' }); }, [n]);
+  useEffect(() => { if (!auto || n >= steps.length) return; const t = window.setTimeout(() => setN(k => k + 1), reduced() ? 120 : 900); return () => clearTimeout(t); }, [auto, n, steps.length]);
   const done = n >= steps.length;
   return (
     <div className="wrap cbox">
       <div className="rhead">
-        <div><h2>Careful reveal</h2><span className="sub">{pullKindName(card.kind)} · ticket #{card.no}</span></div>
+        <h2 className="pc-count" {...tipProps([`${pullKindName(card.kind)} #${card.no}`, 'the careful reveal'])}><span aria-hidden="true">{KIND_ICON[card.kind] ?? '❔'}</span> #{card.no}</h2>
         <div className="row"><IconKey dark />
-          <button type="button" className="sbtn" disabled={done} onClick={() => setN(k => k + 1)}>Next</button>
+          <button type="button" className="sbtn" data-testid="careful-next" disabled={done} onClick={() => setN(k => k + 1)}>Next</button>
           <button type="button" className="sbtn" disabled={done} aria-pressed={auto} onClick={() => setAuto(a => !a)}>Auto</button>
-          <button type="button" className="sbtn" disabled={done} onClick={() => setN(steps.length)}>Skip</button></div>
+          <button type="button" className="sbtn" data-testid="careful-skip" disabled={done} onClick={() => setN(steps.length)}>Skip</button></div>
       </div>
-      <div className="frames" data-testid="careful-frames">{steps.slice(0, n).map((x, i) => <div key={i} className={`frame${i === n - 1 ? ' new' : ''}`}><Step x={x} c={card} /></div>)}</div>
-      <div ref={end} />
-      {done && <div className="summary">{note && <p className="note">{note}</p>}<div className="row"><button type="button" className="sbtn pri" autoFocus onClick={onClose}>Keep</button></div></div>}
+      <CarefulCard c={card} steps={steps} n={n} />
+      <div className="frames" data-testid="careful-frames">
+        {steps.map((x, i) => i < n
+          ? <span key={i} className={`frame${i === n - 1 ? ' new' : ''}`} data-k={x.k} {...tipProps([x.text])} />
+          : <span key={i} className="todo" aria-hidden="true" />)}
+      </div>
+      {done && <div className="summary"><Close note={note} onClose={onClose} /></div>}
     </div>
   );
 }
@@ -197,14 +266,14 @@ function Careful({ card, onClose, note }: { card: PullCard; onClose: () => void;
 export function PullScreen({ s, events, onClose }: { s: GameState; events: GameEvent[]; onClose: () => void }) {
   const cards = pullCards(s, events), note = pullMetNote(cards, s.screen.name);
   useEffect(() => {
-    const k = (e: KeyboardEvent) => { if (e.key === 'Escape' && !document.querySelector('.keyov')) onClose(); };
+    const k = (e: KeyboardEvent) => { if (e.key === 'Escape' && !document.querySelector('.k-layer, .keyov')) onClose(); };
     document.addEventListener('keydown', k);
     const prev = document.body.style.overflow; document.body.style.overflow = 'hidden';
     return () => { document.removeEventListener('keydown', k); document.body.style.overflow = prev; };
   }, [onClose]);
   if (!cards.length) return null;
   return (
-    <div className="pullov dk" role="dialog" aria-modal="true" aria-label={cards.length > 1 ? 'Pull result' : 'Careful reveal'} data-testid="pull">
+    <div className="pullov on-dark dk" role="dialog" aria-modal="true" aria-label={cards.length > 1 ? 'Pull result' : 'Careful reveal'} data-testid="pull">
       <div className="stage">{cards.length > 1 ? <MultiPull cards={cards} onClose={onClose} note={note} /> : <Careful card={cards[0]!} onClose={onClose} note={note} />}</div>
     </div>
   );

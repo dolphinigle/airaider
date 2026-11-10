@@ -118,7 +118,7 @@ await click('.shead button:has-text("←")');
 await click('.shead button:has-text("←")').catch(() => {});
 await page.waitForSelector('.tile');
 await click('[data-door="unknowns"]');
-await page.waitForSelector('text=Materials');
+await page.waitForSelector('[data-testid="unknowns"]');
 await shot('unknowns');
 await click('.shead button:has-text("←")');
 await page.waitForSelector('.tile');

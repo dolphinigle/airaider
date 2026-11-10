@@ -35,7 +35,7 @@ const closePull = async () => {
   if (!(await ov.count())) return;
   const skip = ov.locator('button:has-text("Skip")');
   if (await skip.count() && await skip.isEnabled()) await skip.click();
-  await ov.locator('button:has-text("Keep")').click();
+  await ov.locator('[data-testid="pull-close"]').click(); // 'Meet them ▸' or 'Continue ▸' (the UI pass)
   await ov.waitFor({ state: 'detached' });
 };
 const check = (ok, what) => { if (!ok) { fails.push(what); console.log(`FAIL: ${what}`); } else console.log(`ok: ${what}`); };
@@ -58,9 +58,9 @@ console.log(join(OUT, `n${String(n).padStart(2, '0')}-topbar-prize.png`));
 
 await click('[data-door="unknowns"]');
 await page.waitForSelector('.k-stitle:text-is("Unknowns")'); // the crumb ("8 to reveal") is gone: the title
-check((await page.locator('.chip.rare').count()) === 2, 'the Unknowns list marks both rare Unknowns');
+check((await page.locator('[data-testid="shelf-ticket"][data-rare="1"] .k-badge').count()) === 2, 'the Unknowns shelf marks both rare Unknowns');
 check((await page.locator('[data-testid="finds"]').count()) === 0, 'no find card before a reveal');
-await click('tr:has-text("material") button:has-text("Identify")');
+await click('[data-testid="shelf-ticket"][data-kind="material"] [data-testid^="rv"] button');
 await closePull();
 await page.waitForSelector('[data-testid="finds"]');
 const card = await page.locator('[data-testid="finds"]').innerText();
@@ -68,7 +68,7 @@ check(/A \d(½)?★ Material!/.test(card) && /forge it at the Smithy/.test(card)
 await shot('find-material');
 await click('[data-testid="finds"] button:has-text("Got it")');
 check((await page.locator('[data-testid="finds"]').count()) === 0, 'Got it closes the find card');
-await click('tr:has-text("recruit") button:has-text("Meet")');
+await click('[data-testid="shelf-ticket"][data-kind="recruit"] [data-testid^="rv"] button');
 await closePull();
 await page.waitForSelector('[data-testid="finds"]');
 check(/A \d(½)?★ recruit!/.test(await page.locator('[data-testid="finds"]').innerText()) && /just met: hire it or let it go/.test(await page.locator('[data-testid="finds"]').innerText()), 'meeting the Guaranteed 4★ recruit opens its find card');
