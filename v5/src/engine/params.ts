@@ -449,17 +449,22 @@ export const P = {
     squadSize: [[1, 1], [2, 2], [6, 3]] as [number, number][],
     dialogueFraction: 0.5, // D-0358: half rounded up, always final; hashed presentation selection
     length: { easy: { fights: 2, checks: 1 }, medium: { fights: 3, checks: 2 }, hard: { fights: 4, checks: 2 } } as Record<string, { fights: number; checks: number }>, // quests.md sketch (D-0305); the boss is in the last fight
-    // quests.md Open details: quest level = the strongest squad's fighting level + this. E-0039 r4 (calib.ts, the sim on the
-    // auto-player's squads): easy −1 wins ~93%, medium +0 ~76%, hard +0 (4 fights, 2 mods) ~54%; at +1 / +2 (r2–r3) the
-    // medium read 59% and the hard 15%, so the board was "the medium" (r2 had moved medium 0 → +1 on the old estimate).
-    // r6: with D-0324's heal after each fight the same squads won medium +0 96%, hard +0 88% (sim, calib.ts); at +1 86% / 68%
-    levelOffset: { easy: -1, medium: 1, hard: 1 } as Record<string, number>,
+    // D-0507 item 1, D-0520, D-0521: the world level (the board's level) = round(worldBase + worldPerRung × Prestige rungs paid), clamped
+    // to [the board squad's fighting level − worldClampDown, + worldClampUp] and to 1..25 (E-0175: rungs grow about linearly while the
+    // squad's level flattens after week 60; a level over the squad costs 50-90 points of played-out odds, one under costs only pay, so
+    // the clamp is asymmetric: the easy card never sits above the squad's level)
+    worldBase: 5,            // D-0522 (E-0177 r3): Fable's 4 left the world under the competent squad in weeks 31-120 (cards a level easy, the hard sure 63-70% of takes, quest pay 123-127% of the squad-set board's); at 5 pay is 102-107% in weeks 31-120, the hard share 31-48%
+    worldPerRung: 0.2,
+    worldClampDown: 2,
+    worldClampUp: 1,
+    // quests.md: a card's level = the world level + this (D-0520, D-0521: one level a step; was −1 / +1 / +1 on the squad's fighting level, E-0039 r4, r6)
+    levelOffset: { easy: -1, medium: 0, hard: 1 } as Record<string, number>,
     // E-0039 r7: the foes' HP and damage × this by difficulty, a part level (a level is 1.2 on each; board.ts, the auto-player's
     // board squad's estimate, weeks 20–120, 4 seeds: at + 1 medium read 98% and hard 92% at the median, at + 2 81% and 10%;
     // medium 1.18 / hard 1.08: 92% and 70%, playtest 5's "top-squad hard at 60–80%")
     // E-0043 r8b (cli curve, the played-out odds, form 0.3): medium 1.18 → 1.1, hard 1.08 → 1: at r7's numbers hard sat out of
     // reach (< 10%) on 40–60% of boards and medium on 40%, for every squad size; now medium ~70%, hard ~50–60%, out of reach ~20–35%
-    difficultyThreat: { easy: 1, medium: 0.94, hard: 0.92 } as Record<string, number>, // BT-003 (E-0102): 1 / 1 / 0.95 left medium at 50-63% from week 26 and hard at 33-44% (verified on seeds 5-8); a threat step of 0.03 moves a card's shown odds by about 6 points; medium 0.97 -> 0.94 after seeds 5-8 read medium 48-57% in weeks 11-80 // BT-003 (E-0101): was 1 / 1.1 / 1; medium's 1.1 sat above hard's 1 though hard has two mods and four fights, so the ladder was flat
+    difficultyThreat: { easy: 1, medium: 0.97, hard: 0.92 } as Record<string, number>, // D-0522 (E-0177 r3): medium 0.94 -> 0.97: on the world level the medium card sits a level under the old board's (world + 0 against squad + 1), so its foes take back a part level (taken odds spread 8 of 8 seeds, was 5 of 8 at 0.94) // BT-003 (E-0102): 1 / 1 / 0.95 left medium at 50-63% from week 26 and hard at 33-44% (verified on seeds 5-8); a threat step of 0.03 moves a card's shown odds by about 6 points; medium 0.97 -> 0.94 after seeds 5-8 read medium 48-57% in weeks 11-80 // BT-003 (E-0101): was 1 / 1.1 / 1; medium's 1.1 sat above hard's 1 though hard has two mods and four fights, so the ladder was flat
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
     // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)
     sizeThreat: [1.4, 1.12, 1] as number[],

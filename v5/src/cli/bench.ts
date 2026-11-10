@@ -5,6 +5,8 @@
 import { FOOD_GOODS, P, RATION_GOOD, boostFactor, boostTotals, choices, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { GOODS } from '../engine/data';
+import { squadLevel } from '../engine/quest/board';
+import { writeFileSync } from 'node:fs';
 import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, setIgnoreOptional, setProfile, stallGoldPerWp, wantedGoal } from './policy';
 
 /** balance.md §2 pass lines (E-0039 r4, ruling b): the gap line's weeks; the fighters' Morale-walled share that fails a seed. */
@@ -61,6 +63,7 @@ interface WeekSeen {
   gold: { quest: number; requests: number; other: number }; // gold in this week by avenue (BT-009): quest pay, Contracts Office deals, the rest (sales, events)
   size: number;            // BT-003: the board's squad size that week
   odds: Partial<Record<Difficulty, { win: number; downs: number }>>; // BT-003: the shown odds of each card for the squad a player would send, when the week began
+  world: { med: number; band: number } | null; // D-0521 (E-0177): the board's medium level (the world level) and the board squad's fighting level, when the week began
   homeWp: number;          // goods the base made this week, in WP (home production: goods are not gold, the peg 1 WP = P.base.wpToGold shows its worth)
   forge: ForgeSeen[];      // D-0427, BT-010: each relic forged this week
   forged: number;          // relics forged so far (cumulative), the gold spent on forging so far, relics placed so far (tally place)
@@ -160,7 +163,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   const seen: WeekSeen[] = [], errors: string[] = [];
   let gained: Record<string, number> = {};
   let checks: number[] = [], passed = 0;
-  let odds: WeekSeen['odds'] = {}, oddsWeek = 0, oddsSize = 1;
+  let odds: WeekSeen['odds'] = {}, oddsWeek = 0, oddsSize = 1, world: WeekSeen['world'] = null;
   let goldIn = 0, goldSpent = 0, goal: WeekSeen['goal'] = null, stuck: string | null = null, guard = 0, steps = 0, weekErrors = 0, questGold = 0;
   let forges: ForgeSeen[] = [], forged = 0, forgeGold = 0, placed = 0;
   const pens: PensSeen = { xp: 0, sold: 0, soldGold: 0, buyer: 0, buyerGold: 0, upgraded: 0, bought: 0, boughtGold: 0 };
@@ -171,7 +174,11 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
   const finds: FindsSeen = { tickets: {}, firstMaterial: null, smithyWeek: null, pensWeek: null, captivesAfterPens: 0, captivesBefore: 0, events: {}, leans: { tickets: 0, leans: 0, rolls: {}, hired: [] } }, ticketSeen = new Set<string>(), metSeen = new Set<string>();
   while (s.history.length < weeks) {
-    if (oddsWeek !== s.week && s.phase === 'plan' && s.quest.board.length) { odds = boardOdds(s); oddsWeek = s.week; oddsSize = s.quest.board[0]?.size ?? 1; }
+    if (oddsWeek !== s.week && s.phase === 'plan' && s.quest.board.length) {
+      odds = boardOdds(s); oddsWeek = s.week; oddsSize = s.quest.board[0]?.size ?? 1;
+      const med = s.quest.board.find(q => q.difficulty === 'medium');
+      world = med ? { med: med.level, band: squadLevel(s, med.size) } : null;
+    }
     const cs = choices(s), c = autoPick(s, cs);
     if (!c) { stuck = `no choice at week ${s.week} ${s.phase}/${s.screen.name}`; break; }
     if (++guard > P.week.maxStepsPerWeek) { stuck = `week ${s.week} did not end after ${guard} picks (${s.phase}/${s.screen.name})`; break; }
@@ -263,8 +270,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       pens.upgraded += log.tally.enthrall ?? 0;
       const gateable = s.roster.mercs.filter(m => m.level < P.roster.maxLevel);
       const atGate = gateable.filter(m => m.level >= m.moraleLevel).length / Math.max(1, gateable.length);
-      seen.push({ atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, forge: forges, forged, forgeGold, placed, odds, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
-      checks = []; passed = 0; odds = {}; forges = [];
+      seen.push({ atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, forge: forges, forged, forgeGold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      checks = []; passed = 0; odds = {}; world = null; forges = [];
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
   }
@@ -540,13 +547,22 @@ function pressureTable(runs: SeedRun[], weeks: number): string {
   return rows.join('\n');
 }
 
-export function bench(seeds: number, weeks: number, sets: string | undefined, from = 1, profile?: string, ignore = false): void {
+/** D-0521 (E-0177): `--dump file.json` writes each seed's weeks in short (the board's odds, the world level, the quest taken, its pay, rungs) and the weeks of its deaths, for an experiment's own summary script. */
+function dumpRuns(runs: SeedRun[], file: string): void {
+  writeFileSync(file, JSON.stringify(runs.map(r => ({
+    seed: r.seed, deaths: r.final.roster.fallen.filter(f => f.cause === 'injury').map(f => f.week),
+    weeks: r.weeks.map(w => ({ w: w.week, o: Object.fromEntries(Object.entries(w.odds).map(([d, x]) => [d, x!.win])), q: w.log.quest?.difficulty ?? null, out: w.log.quest?.outcome ?? null, g: w.gold.quest, r: w.rungs, med: w.world?.med ?? null, band: w.world?.band ?? null })),
+  }))));
+}
+
+export function bench(seeds: number, weeks: number, sets: string | undefined, from = 1, profile?: string, ignore = false, dump?: string): void {
   const applied = applySets(sets);
   if (profile) setProfile(profile); // BT-009: the auto-player's avenue habits (policy knobs, never an engine change)
   setIgnoreOptional(ignore); // BT-011 (D-0428 item 9): the player who ignores the pens and the forge
   console.log(`bench: ${seeds} seeds (${from}–${from + seeds - 1}) × ${weeks} weeks · profile ${profile ?? 'spread'} (${Object.entries(HABITS.avenue).map(([k, v]) => `${k} ${v}`).join(', ')})${ignore ? ' · IGNORE: no pens, no forge (BT-011)' : ''}${applied.length ? ` · --set ${applied.join(', ')}` : ''}`);
   const runs: SeedRun[] = [];
   for (let seed = from; seed < from + seeds; seed++) runs.push(playSeed(seed, weeks));
+  if (dump) dumpRuns(runs, dump);
   for (const r of runs) console.log(seedLine(r));
   console.log('\nMedians over seeds (gap: weeks to the auto-player\'s next wanted purchase):');
   console.log(trackTable(runs, weeks));

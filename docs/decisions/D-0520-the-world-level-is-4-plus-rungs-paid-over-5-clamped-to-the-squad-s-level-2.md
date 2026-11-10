@@ -1,11 +1,11 @@
 ---
 id: D-0520
 title: The world level is round(4 + rungs paid / 5), clamped to the squad's fighting level +-2 (the size for D-0507 item 1; the engine stage builds it)
-status: accepted
+status: superseded
 date: 2026-11-11
 decided-by: claude
 supersedes: []
-superseded-by:
+superseded-by: D-0521
 evidence: [E-0175]
 sources: []
 ---

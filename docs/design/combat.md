@@ -14,7 +14,7 @@ Consolidated D-0389: mercs/Thralls keep real level/EXP, effective level = min(re
 - **The squad is 1, 2 or 3 mercs,** growing over the game; the quest sets the size (D-0293). Detail: [quests.md](quests.md).
 - **No per-quest loadout:** the player picks mercs, never their abilities (D-0293).
 - **Combat stays simple in v5:** one idea per ability, no synergies (D-0296).
-- **Power is a merc's computed combat number;** most combat stats funnel into it (D-0289). It shows on the Roster and the squad picker, and picks the board's squad, whose fighting level sets the quest level ([quests.md](quests.md)). Formula: Open details.
+- **Power is a merc's computed combat number;** most combat stats funnel into it (D-0289). It shows on the Roster and the squad picker, and picks the board's squad, whose fighting level clamps the quest board's world level ([quests.md](quests.md), D-0521). Formula: Open details.
 - **A wide roster wins:** no merc answers everything, and the battle mods come in opposed pairs (Swarm / Single target, Evasive / Thorns), so no merc covers every quest (D-0293, D-0295).
 
 ## The fight, second by second
