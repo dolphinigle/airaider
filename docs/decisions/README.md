@@ -496,4 +496,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0491](D-0491-each-building-has-its-own-upgrade-tree-with-roleplaying-name.md) | Each building has its own upgrade tree with roleplaying names; the Effectiveness node is gone and effectiveness is a gold-only repeatable branch | accepted | designer | 2026-11-09 |
 | [D-0492](D-0492-one-work-point-model-for-every-building-base-wp-times-effect.md) | One work-point model for every building (base WP times effectiveness); production raises effectiveness, Prestige varies by building, Morale is consumption into base WP | accepted | designer | 2026-11-09 |
 | [D-0493](D-0493-ui-design-language-and-the-gamified-screens.md) | UI design language and the gamified screens | accepted | claude | 2026-11-10 |
+| [D-0494](D-0494-rail-rations-expand-merc-inspector-reward-level-line.md) | The rail's rations expand to their goods, the Base's merc inspector card, the Reward screen's level-up line | accepted | claude | 2026-11-10 |
 <!-- index:end -->
