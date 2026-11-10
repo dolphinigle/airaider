@@ -4,7 +4,7 @@
 /* ---------------------------------------------------------------- the page */
 .app { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
 .stagewrap { max-width: 1600px; width: 100%; margin: 0 auto; padding: var(--s3) max(var(--s4), env(safe-area-inset-left, 0px)) var(--s6); }
-.stagewrap.withres { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s3); align-items: start; }
+.stagewrap.withres { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s3); align-items: start; align-content: start; }
 .stagecol { min-width: 0; }
 
 /* ---------------------------------------------------------------- the top bar: icon and one number each, gauges for the progress resources */
@@ -136,7 +136,7 @@ button.rp-good { font: inherit; cursor: pointer; }
 
 /* ---------------------------------------------------------------- phone (at most 700px; checked at 420): one bar row, one ration strip */
 @media (max-width: 700px) {
-  .gamebar { gap: var(--s1); padding: var(--s1) var(--s3); min-height: 48px; justify-content: space-between; }
+  .gamebar { gap: var(--s1); padding: var(--s1) var(--s2); min-height: 48px; justify-content: space-between; } /* s2 sides: a 3-digit Prestige delta still fits at 420 */
   .tb-pips, .tb-lw, .tb-lg-wide { display: none; }
   .tb-word { font-size: var(--t-xs); }
   .tb-lg-phone { display: inline; } /* without its words the count takes the level badge's glyph, so it never reads as the ▲ change */

@@ -40,6 +40,9 @@ function Seat({ s, cs, send, l, onChange }: Cs & { l: Lesson; onChange: (el: HTM
   const frac = sb.need ? Math.min(0.99, sb.xp / sb.need) : 0;
   const stop = findChoice(cs, 'endLesson', c => c.student === student.id);
   const change = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'training' && c.cmd.id === student.id);
+  // the listed retargets (tt: same trainer and skill, another target), nearest below and above the target now
+  const tts = cs.filter(c => /^tt/.test(c.id) && c.cmd.t === 'lesson' && c.cmd.student === student.id).sort((a, b) => pvOf(a).target - pvOf(b).target);
+  const minusC = tts.filter(c => pvOf(c).target < l.target).pop(), plusC = tts.find(c => pvOf(c).target > l.target);
   const lines = [student.name, lessonLine(s, l).replace(/^[^:]+: /, ''), change ? 'Tap to change' : null];
   const stopAt = st.reach < l.target ? st.reach : l.target;
   return (
@@ -56,6 +59,7 @@ function Seat({ s, cs, send, l, onChange }: Cs & { l: Lesson; onChange: (el: HTM
           {st.teaching && <Chip size="sm" icon="⏳" n={wk(st.weeks)} tip={['To the target', `${weeksText(st.weeks)} to Lv ${st.reach}`, `+${num(st.xpWeek)} XP a week`]} />}
         </span>
       </Slot>
+      {tts.length > 0 && <span className="tg-tstep" data-testid="seat-target"><Stepper value={`🎯${l.target}`} minusC={minusC} plusC={plusC} send={send} tip={['Target level', `${sk} Lv ${st.level} → ${l.target}`]} /></span>}
       {stop && <button type="button" className="tg-x" aria-label={`Stop ${student.name}'s lesson`} {...tip([stop.label], { named: true })} onClick={() => send(stop)}>×</button>}
     </span>
   );
@@ -81,9 +85,12 @@ function StudentPicker({ s, list, trainer, onPick }: { s: GameState; list: Choic
 /** The lesson picker for the picked student (the engine's picker: the tp choices): skill tiles, a target Stepper, Teach. */
 function LessonPicker({ s, cs, send, picked, trainer }: Cs & { picked: Merc; trainer?: string }) {
   const all = cs.filter(c => c.cmd.t === 'lesson' && /^tp/.test(c.id));
-  const own = trainer ? all.filter(c => pvOf(c).trainer === trainer) : [];
-  const opts = own.length ? own : all;
   const cur = lessonFor(s, picked.id);
+  // the trainers the listed tp choices name (each with a free seat, or the student's own); the row switches between them
+  const tids = [...new Set(all.map(c => pvOf(c).trainer))];
+  const [tr, setTr] = useState<string | undefined>(() => [trainer, cur?.trainer].find(x => x && tids.includes(x)) ?? tids[0]);
+  const own = tr ? all.filter(c => pvOf(c).trainer === tr) : [];
+  const opts = own.length ? own : all;
   // per skill, one option per target (the fastest trainer when several teach it), lowest target first
   const bySkill = new Map<string, Choice[]>();
   for (const c of opts) {
@@ -94,19 +101,28 @@ function LessonPicker({ s, cs, send, picked, trainer }: Cs & { picked: Merc; tra
   }
   for (const list of bySkill.values()) list.sort((a, b) => pvOf(a).target - pvOf(b).target);
   const skills = (Object.keys(picked.skills) as SkillName[]).sort((a, b) => Number(bySkill.has(b)) - Number(bySkill.has(a)) || ALL_SKILLS.indexOf(a) - ALL_SKILLS.indexOf(b));
-  const first = cur && bySkill.has(cur.skill) ? cur.skill : skills.find(k => bySkill.has(k)) ?? null;
-  const [skill, setSkill] = useState<string | null>(first);
+  const first = cur && cur.trainer === tr && bySkill.has(cur.skill) ? cur.skill : skills.find(k => bySkill.has(k)) ?? null;
+  const [want, setSkill] = useState<string | null>(first);
   const [pick, setPick] = useState<string | null>(null);
+  const skill = want && bySkill.has(want) ? want : first;
   const list = skill ? bySkill.get(skill) ?? [] : [];
-  const chosen = list.find(c => c.id === pick) ?? list.find(c => cur && cur.skill === skill && pvOf(c).target === cur.target) ?? list[list.length - 1];
+  const chosen = list.find(c => c.id === pick) ?? list.find(c => cur && cur.trainer === tr && cur.skill === skill && pvOf(c).target === cur.target) ?? list[list.length - 1];
   const i = chosen ? list.indexOf(chosen) : -1, pv = chosen ? pvOf(chosen) : null;
-  const t = pv ? unitOf(s, pv.trainer) : trainer ? unitOf(s, trainer) : undefined;
+  const t = pv ? unitOf(s, pv.trainer) : tr ? unitOf(s, tr) : undefined;
   const why = (k: SkillName): string => {
-    const tr = trainer ? unitOf(s, trainer) : undefined;
-    return tr ? `${tr.name}: ${k} ${baseLevel(tr, k) || 'none'}, not above Lv ${baseLevel(picked, k)}` : 'No trainer with a free seat knows it better';
+    const tm = tr ? unitOf(s, tr) : undefined;
+    return tm ? `${tm.name}: ${k} ${baseLevel(tm, k) || 'none'}, not above Lv ${baseLevel(picked, k)}` : 'No trainer with a free seat knows it better';
   };
+  const row = tids.length > 1 ? tids.map(id => unitOf(s, id)).filter((m): m is Merc => !!m) : [];
   return (
     <div className="tg-lesson" data-testid="lesson-picker">
+      {row.length > 0 && <div className="tg-trs" role="group" aria-label="Trainer">{row.map(m => (
+        <button key={m.id} type="button" className={`tg-tr${m.id === tr ? ' on' : ''}`} aria-pressed={m.id === tr} data-testid="lesson-trainer"
+          {...tip([m.name, cur?.trainer === m.id ? 'teaches this student now' : 'a free seat', ...teachable(picked, m).map(k => `${k} up to Lv ${baseLevel(m, k)}`)], { named: true })}
+          onClick={() => { setTr(m.id); setPick(null); }}>
+          <PortraitCard m={m} size="xs" name={false} level={false} />
+        </button>
+      ))}</div>}
       <div className="tg-tiles">{skills.map(k => {
         const lit = bySkill.has(k), on = k === skill;
         return (
@@ -126,7 +142,7 @@ function LessonPicker({ s, cs, send, picked, trainer }: Cs & { picked: Merc; tra
             <Stepper value={pv.target} minusC={list[i - 1]} plusC={list[i + 1]} send={c => setPick(c.id)} tip={['Target level', `from Lv ${pv.from}`, `up to Lv ${pvOf(list[list.length - 1]!).target}, the trainer's own level`]} />
           </span>
           <span className="tg-live">
-            {t && <PortraitCard m={t} size="xs" tip={[t.name, 'teaches it']} />}
+            {t && !row.length && <PortraitCard m={t} size="xs" tip={[t.name, 'teaches it']} />}
             <Chip size="sm" icon="✦" n={`+${num(pv.xpWeek)}`} text="/ wk" tone="xp" tip={['XP a week', `${num(pv.wp)} work a week from ${t?.name ?? 'the trainer'}`]} />
             <Chip size="sm" icon="⏳" n={wk(pv.weeks)} tip={['To the target', `${weeksText(pv.weeks)} to Lv ${pv.reach}`]} />
             {pv.cap && <Chip size="sm" icon="⚠" tone="warn" tip={['Capped', pv.cap]} />}

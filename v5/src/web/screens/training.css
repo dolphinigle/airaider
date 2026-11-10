@@ -14,7 +14,8 @@
 .tg-tface .tg-x { top: -8px; right: -12px; width: 24px; height: 24px; font-size: var(--t-sm); }
 .tg-seats { display: flex; flex-wrap: wrap; gap: var(--s3); min-width: 0; }
 
-.tg-seat { position: relative; display: inline-flex; }
+.tg-seat { position: relative; display: inline-grid; justify-items: center; gap: var(--s1); align-content: start; }
+.tg-tstep .k-stepv { min-width: 40px; }
 .tg-seat .k-slot.s-filled { cursor: pointer; touch-action: auto; padding: var(--s1) var(--s2) var(--s2); border: 1px solid var(--edge); border-radius: var(--r); background: var(--panel); box-shadow: var(--sh1); }
 .tg-seat .k-slot.s-filled:hover { border-color: var(--gold); }
 .tg-sbody { display: grid; justify-items: center; gap: var(--s1); width: var(--face-md); }
@@ -47,6 +48,11 @@
 
 .tg-lesson { display: grid; gap: var(--s3); width: 320px; max-width: 100%; }
 .tg-tiles { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.tg-trs { display: flex; flex-wrap: wrap; gap: var(--s1); padding-bottom: var(--s2); border-bottom: 1px solid var(--hair); }
+.tg-tr { display: inline-grid; place-items: center; padding: 2px; border: 1px solid var(--edge); border-radius: var(--r); background: var(--card); cursor: pointer; }
+.tg-tr:hover { border-color: var(--gold); }
+.tg-tr.on { border: 2px solid var(--xp); box-shadow: 0 0 0 2px color-mix(in srgb, var(--xp) 35%, transparent); background: var(--panel); }
+.tg-tr:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .tg-tile { position: relative; display: inline-grid; justify-items: center; gap: 2px; min-width: 44px; min-height: 44px; padding: var(--s1); border: 1px solid var(--edge); border-radius: var(--r-sm);
   background: var(--card); color: var(--ink); cursor: pointer; font: inherit; }
 .tg-tile:hover:not([aria-disabled="true"]) { border-color: var(--gold); }
