@@ -418,6 +418,7 @@ button.k-slot:not(.s-filled):hover .k-slot-ic.plus { color: var(--gold); }
 .k-nchip-ic { font-size: var(--i-sm); line-height: 1; font-family: "Game Emoji", var(--body); }
 .k-nchip.md .k-nchip-ic { font-size: var(--i-md); }
 .k-nchip.c-done { background: var(--ok-soft); border-color: var(--ok); }
+.k-nchip.c-failed { background: var(--bad-soft); border-color: var(--bad); }
 .k-nchip.c-current { background: var(--dark); border-color: var(--focus); box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus) 50%, transparent); }
 .k-nchip.c-locked { background: var(--sunk); border-style: dashed; }
 .k-nchip.c-locked .k-nchip-ic { opacity: .45; filter: grayscale(1); }
@@ -428,6 +429,7 @@ button.k-slot:not(.s-filled):hover .k-slot-ic.plus { color: var(--gold); }
   font-size: var(--t-xs); line-height: 1; font-family: "Game Emoji", var(--body); box-shadow: 0 0 0 1.5px var(--panel); }
 :is(.on-dark, .k-dark) .k-nchip { background: var(--dark-2); }
 :is(.on-dark, .k-dark) .k-nchip.c-done { background: var(--dark-2); border-color: var(--hp-l); }
+:is(.on-dark, .k-dark) .k-nchip.c-failed { background: var(--dark-2); border-color: var(--bad); }
 :is(.on-dark, .k-dark) .k-nchip.c-locked { background: var(--dark-track); }
 :is(.on-dark, .k-dark) .k-nchip.ringed { border-color: transparent; }
 
