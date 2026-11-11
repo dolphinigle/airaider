@@ -6,6 +6,10 @@
 
 **Vision:** a turn-based RimWorld with Song of Syx balancing and autobattler combat ([vision.md](vision.md), D-0290). Pitch (D-0289): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." Itch: squad building by finding better recruits, one 100+ hour game (~15 minutes a week, ~240 weeks). **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
+## Standing rules (survive /compact; read these first)
+
+All in [AGENTS.md](../AGENTS.md), loaded by CLAUDE.md every session: **(1) PROTOTYPE banner**: core game only, one number over a rule, delete over add, no polish or chores. **(2) Who thinks, who builds**: the main session only coordinates; Fable (`model: 'fable'`, read-only briefs, with the prototype banner) does every design, plan and review; Opus builders implement (`model: 'opus'` set explicitly: agents otherwise inherit this session's model). **(3) Briefing builders**: UI-only change = typecheck and tests, no golden, no bench; small rule = full suite and golden; economy or balance change = bench. **(4)** No save compatibility (D-0498). **(5)** Record the designer's words verbatim before building; stage files by name; run `node tools/rec.mjs index && node tools/rec.mjs check` before every commit. Memory has the same rules (prototype-core-game-only, fable-thinks-opus-builds, builder-check-levels, no-save-compat-yet).
+
 ## Report XP (branch `code/report-xp`, 2026-11-10)
 
 The designer: "the end of week screen should also show exp gained by units, etc, preferably the dialogue should comment on some of those randomly." Built (D-0540): the report records each unit's XP this week and its week; the Base report's 'XP this week' strip and the text report show it, with 2–3 stock comments chosen by what happened (ready, hurt, held, hungry, the quest, then work). **Next:** merge into main; the designer's read in play.
