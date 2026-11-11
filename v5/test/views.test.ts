@@ -73,7 +73,8 @@ describe('week/views: the projection agrees with End week', () => {
       const p = moraleParts(s, allUnits(s).find(u => u.id === m.id)!), needs = Object.values(p.needs).reduce((a, b) => a + b, 0);
       expect(p.total, m.name).toBeCloseTo(m.morale, 9);
       expect(needs + p.own, m.name).toBeCloseTo(m.morale, 1); // setMorale rounds to two decimals
-      expect(p.food, m.name).toBe(m.thrall || (m.needs.Food ?? 0) > 0 ? 0 : P.morale.foodPenalty);
+      expect(p.unmet, m.name).toEqual(m.thrall ? [] : (m.unmet ?? []).map(need => ({ need, v: -P.morale.unmetPenalty[need]! })));
+      if (!m.thrall) expect(m.unmet!.includes('Food'), m.name).toBe(!((m.needs.Food ?? 0) > 0));
     }
   });
   it("needScore is each need's mean score now and after the week", () => {
@@ -141,7 +142,7 @@ describe('week/views: moraleSources, the Morale list (D-0541)', () => {
     const food = ms.rows.find(r => r.label === 'Food')!;
     expect(food.value).toBe(0);
     expect(food.tip[0]).toBe('Mess Hall not built');
-    expect(ms.rows.find(r => r.kind === 'penalty')).toMatchObject({ label: 'No Food', value: P.morale.foodPenalty });
+    expect(ms.rows.find(r => r.kind === 'penalty')).toMatchObject({ label: 'No Food', value: -P.morale.unmetPenalty.Food! });
     expect(ms.rows.at(-1)!.kind).toBe('penalty'); // the negative last
   });
   it('a served need whose goods are all out is a 0 row naming the good', () => {

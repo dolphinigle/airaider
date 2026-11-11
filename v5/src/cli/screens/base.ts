@@ -6,7 +6,7 @@ import { BUILDINGS, DREADS, JOBS, LEDGER, NEEDS } from '../../engine/data';
 import {
   P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
-  unlockedGoods, prestigeBreakdown, previewWeek, stockView, fitLines, NEED_OF,
+  unlockedGoods, prestigeBreakdown, previewWeek, stockView, fitLines, NEED_OF, unmetMercs,
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
   choices, buildingTree, basePlots,
   assignAdd, buildingKey, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
@@ -214,7 +214,7 @@ function shortWarning(s: GameState): string | null {
 }
 
 const NEEDS_SCREEN: Render = s => {
-  const tab = s.screen.id, out: string[] = [];
+  const tab = s.screen.id, out: string[] = [], unmet = unmetMercs(s);
   const line = (need: string): string => {
     const bname = Object.keys(NEED_OF).find(b => NEED_OF[b] === need)!, b = s.base.buildings[bname];
     // this week: served at End week once built and lit, staffed or not (D-0495; a worker adds service points)
@@ -222,7 +222,7 @@ const NEEDS_SCREEN: Render = s => {
     const state = !s.base.research.includes(bname) ? 'not researched' : !b ? 'not built' : b.eff <= 0 ? 'NOT SERVING (dark: Prestige short)' : free ? 'serving this week, met free by the event' : `serving this week, ${pct(b.eff)}${needServing(s, need) ? '' : ' (not last week)'}`;
     const items = b ? servedItems(s, need, free).map(i => `T${i.tier} ${i.label}${i.goods.length ? ` (${i.goods.map(g => `${g} ${r1(s.stock[g] ?? 0)}`).join('/')})` : ''}`).join(', ') : '';
     // D-0449..D-0451: the ration, leave and Medicine notes (the engine's needNotes, the GUI's Needs row says the same)
-    const notes = needNotes(s, need).map(x => ` · ${x}`).join('');
+    const notes = needNotes(s, need, unmet[need]).map(x => ` · ${x}`).join(''); // D-0546: the mercs it leaves unmet this week
     const ev = needFree(s, need) ? ' · EVENT: met free this week, every item on, nothing drawn' : drainMult(s, need) > 1 ? ` · EVENT: draws ×${drainMult(s, need)} this week` : '';
     return `${need} · ${bname}: ${state}${items ? ` · ${items}` : ''}${notes}${ev}`;
   };
@@ -234,11 +234,11 @@ const NEEDS_SCREEN: Render = s => {
   out.push(tab ? `${tab} tab (access per unit; [#] the last good of a basic need: always on, D-0450):` : 'Scores last week (Morale / what the next level needs):');
   for (const m of units) {
     const gate = gateText(s, m); // the designer, 2026-11-09: the Morale the next level needs and this week's projection
-    // E-0039 playtest: the parts that are not needs, so the scores add up to the Morale (traits; room relic and the Food penalty)
+    // E-0039 playtest: the parts that are not needs, so the scores add up to the Morale (traits; room relic and the unmet needs' penalties, D-0546)
     const needSum = Object.values(m.needs).reduce((a, b) => a + b, 0);
     const traits = m.thrall ? 0 : m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0), rest = m.morale - needSum - traits;
     const sign = (x: number): string => `${x > 0 ? '+' : ''}${r1(x)}`;
-    const scores = [...Object.entries(m.needs).map(([k, v]) => `${k} ${r1(v)}`), ...(traits ? [`traits ${sign(traits)}`] : []), ...(Math.abs(rest) >= 0.05 ? [`relic/Food penalty ${sign(rest)}`] : [])].join(', ') || 'none';
+    const scores = [...Object.entries(m.needs).map(([k, v]) => `${k} ${r1(v)}`), ...(traits ? [`traits ${sign(traits)}`] : []), ...(Math.abs(rest) >= 0.05 ? [`relic/unmet ${sign(rest)}${m.unmet?.length ? ` (no ${m.unmet.join(', no ')})` : ''}`] : [])].join(', ') || 'none';
     // D-0450: [#] marks a good that cannot be switched off (the merc's last good of a basic need)
     const acc = tab ? [...new Set(rationItems(s, tab).flatMap(i => i.goods))].map(g => `${!hasAccess(s, m.id, g) ? '[ ]' : accessLock(s, m.id, g) ? '[#]' : '[x]'} ${g}`).join(' ') || '(no goods)' : '';
     out.push(`  ${m.name} Lv${m.level}: ${gate} · supports Lv${m.moraleLevel} · ${tab ? acc : scores}`);

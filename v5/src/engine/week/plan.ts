@@ -9,7 +9,7 @@ import {
   activeLessons, activeNodes, activeSlots, jobOf, lessonStatus, lessonsOf, needsShort, placesLeft, prestigeInUse, studentsOf, teachable, trainersOf, unstaffedNeeds,
 } from '../base';
 import { OFFICE, loansOf } from '../contracts/read';
-import { hungerPreview, idleUnits, medicineNote, previewWeek } from './index';
+import { hungerPreview, idleUnits, medicineNote, previewWeek, unmetText } from './index';
 import { NEED_BUILDING } from '../data';
 import { P } from '../params';
 import { maxHp } from '../roster';
@@ -77,8 +77,8 @@ export function weekPlan(s: GameState): WeekPlan {
   const idleIds = idleUnits(s), idle = idleIds.map(id => findUnit(s, id)?.name ?? id);
   if (idle.length) warnings.push({ text: `No Job (makes nothing this week): ${idle.join(', ')}`, fix: { screen: 'jobs', label: 'Job board' }, kind: 'idle', units: idleIds });
   for (const u of unstaffedNeeds(s)) warnings.push({ text: `${u.need} NOT SERVED: nobody home at the ${u.building}; every merc's Morale falls`, fix: { screen: 'building', id: u.building, label: `Open ${u.building}` }, kind: 'unstaffed', need: u.need, building: u.building });
-  const short = needsShort(s);
-  if (short.length) warnings.push({ text: `Short for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}`).join(', ')} (unless this week's work makes it)`, fix: { screen: 'stock', label: 'Stock' }, kind: 'short', goods: short.map(x => ({ good: x.good, have: x.have, need: x.need })) });
+  const short = needsShort(s), unmet = unmetText(previewWeek(s).unmet); // D-0546: the needs left unmet ride on the short warning
+  if (short.length || unmet) warnings.push({ text: [short.length ? `Short for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}`).join(', ')} (unless this week's work makes it)` : null, unmet].filter(Boolean).join('; '), fix: { screen: 'stock', label: 'Stock' }, kind: 'short', goods: short.map(x => ({ good: x.good, have: x.have, need: x.need })) });
   for (const l of lessonsOf(s)) {
     const st = lessonStatus(s, l, undefined, false);
     if (!st.teaching && !st.reason.startsWith('target reached')) warnings.push({ text: `${findUnit(s, l.student)?.name ?? '?'}'s ${l.skill} lesson is paused: ${st.reason}`, fix: { screen: 'training', label: 'Training Ground' }, kind: 'lesson', units: [l.student, l.trainer] });

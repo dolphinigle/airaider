@@ -6,7 +6,7 @@
 import { useEffect, useState } from 'react';
 import type { Choice, GameEvent, GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { NEED_GLYPH, P, SHORTAGE_RULE, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleParts, needItems, needScore, needNotes, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate } from '../../engine/index';
+import { NEED_GLYPH, P, SHORTAGE_RULE, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleParts, needItems, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate } from '../../engine/index';
 import { buildingImg, byId, findChoice } from '../look';
 import { Badge, Chip, Delta, Drawer, Gauge, MoraleArrow, Panel, Pips, PortraitCard, Tabs, num, tip } from '../kit';
 import { ScreenHead } from './common';
@@ -70,7 +70,7 @@ function NeedDial({ s, need, selected, onOpen }: { s: GameState; need: string; s
     served.length > 6 ? `+${served.length - 6} more` : null,
     free ? `met free by the week's event: every item on, nothing drawn` : null, // D-0406
     drain > 1 && !free ? `this week's event: draws ×${num(drain)}` : null,
-    ...needNotes(s, need).map(gameWords),
+    ...needNotes(s, need, unmetMercs(s)[need]).map(gameWords), // D-0546: the mercs it leaves unmet this week
   ];
   return (
     <button type="button" className={`ndial${short ? ' short' : ''}${selected ? ' sel' : ''}`} data-testid={`need-${need}`} {...tip(lines)} onClick={onOpen}>
@@ -186,7 +186,7 @@ function MercGate({ s, m, g, cs, send, act }: { s: GameState; m: Merc; g: LevelG
   const mp = moraleParts(s, m), own = mp.own, sg = (x: number): string => `${x > 0 ? '+' : '−'}${num(Math.abs(x))}`;
   const ownTip = ['Own Morale', 'after this week',
     ...mp.traits.map(t => `${t.name} ${sg(t.v)}`), Math.abs(mp.relic) >= 0.05 ? `room relic ${sg(mp.relic)}` : null,
-    mp.food ? `Food at zero ${sg(mp.food)}` : null];
+    ...mp.unmet.map(x => `no ${x.need} ${sg(x.v)}`)]; // D-0546
   const lv = findChoice(cs, 'levelUp', c => c.unit === m.id), open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id);
   const gateTip = [
     'Morale', `now ${num(g.morale)} → ${num(g.projected)} after this week`,
