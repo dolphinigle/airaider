@@ -15,6 +15,7 @@ import { P } from '../../v5/src/engine/params';
 import { startRun } from '../../v5/src/engine/quest';
 import { shortUtterance } from '../../v5/src/engine/quest/dialogue';
 import { QUIRKS } from '../../v5/src/engine/text/atoms';
+import { quirkSpeech } from '../../v5/src/engine/text';
 import { hash } from '../../v5/src/engine/util';
 
 const root = new URL('./', import.meta.url);
@@ -24,6 +25,8 @@ const MODELS = ['haiku', 'sonnet'] as const;
 // PREFIX=r2fix: the one fix round (the quirk sentences of run.ts and recruit.ts); a recruit without a quirk has the same prompt, so its
 // round-2 answer is copied in, not called again
 const PREFIX = process.env.PREFIX ?? 'r2';
+// PREFIX=r3: round 3 (persona line with a flaw, 180 characters; the run call's quirk gate, engine quirkSpeech, one quest in quirkEvery)
+const RUN_GATE = PREFIX === 'r3';
 type Model = typeof MODELS[number];
 const NEGATIVE = new Set(['Craven', 'Wrathful', 'Proud', 'Reckless', 'Cruel', 'Fickle', 'Cynical', 'Lustful', 'Deceitful', 'Greedy', 'Lazy']);
 const QUIRK_OF: Record<string, string> = { r05: QUIRKS[4]!, r12: QUIRKS[0]!, r19: QUIRKS[3]! }; // own name, ", friend", "boss"
@@ -93,9 +96,9 @@ async function pipeline(model: Model) {
   const reps = REPORTS.map(r => ({ id: `r2-report-w${r.week}`, req: { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: r.week, fallback: { lines: [] },
     speakers: r.speakers.map(([id, about]) => ({ unit: id, who: `${card(id).name} (${toneFor(card(id), r.week) || 'plain'})`, about })) } as ReportReq }));
   const runs = runBase.map(r => {
-    const ids = r.req.party!.map(p => p.id);
+    const ids = r.req.party!.map(p => p.id), seed = Number(r.id.split('-s')[1]);
     return { id: r.id, map: Object.fromEntries(ids.map((pid, j) => [pid, r.party[j]!])), req: { ...r.req, party: r.party.map((cid, j) => {
-      const c = card(cid); return { id: ids[j]!, name: c.name, persona: c.persona, speech: c.speech, speechExamples: c.speechExamples, traits: c.traits };
+      const c = card(cid); return { id: ids[j]!, name: c.name, persona: c.persona, speech: RUN_GATE ? quirkSpeech(c.speech, `${seed}:${r.req.ref}:${cid}:quirk`) : c.speech, speechExamples: c.speechExamples, traits: c.traits };
     }) } as RunReq };
   });
   const [repOut, runOut] = await Promise.all([Promise.all(reps.map(r => call(model, r.id, reportPrompt(r.req)))), Promise.all(runs.map(r => call(model, r.id, runPrompt(r.req))))]);
@@ -105,11 +108,11 @@ async function pipeline(model: Model) {
   runs.forEach((r, i) => {
     const out = runOut[i]; if (!out) return;
     for (const [k, v] of Object.entries(out)) {
-      if (k === 'reward') { for (const [pid, wl] of Object.entries(v as Record<string, Record<string, string>>)) for (const w of ['win', 'loss']) if (typeof wl?.[w] === 'string') lines.push({ situation: r.id, where: `reward ${w}`, card: r.map[pid]!, text: wl[w]! }); continue; }
+      if (k === 'reward') { for (const [pid, wl] of Object.entries(v as Record<string, Record<string, string>>)) for (const w of ['win', 'loss']) if (typeof wl?.[w] === 'string') lines.push({ situation: r.id, where: `reward ${w}`, card: r.map[pid]!, text: wl[w]!, ...(r.req.party!.find(p => p.id === pid)?.speech.includes(';') ? { bracketQuirk: true } : {}) }); continue; }
       for (const [phase, bs] of Object.entries(v as Record<string, { speaker: string; text: string }[]>)) for (const b of Array.isArray(bs) ? bs : []) {
         if (typeof b?.text !== 'string') continue;
         const cid = b.speaker === 'actor' ? '' : r.map[b.speaker] ?? '';
-        lines.push({ situation: r.id, where: `${k} ${phase}${b.speaker === 'actor' ? ' (actor)' : ''}`, card: cid, text: b.text });
+        lines.push({ situation: r.id, where: `${k} ${phase}${b.speaker === 'actor' ? ' (actor)' : ''}`, card: cid, text: b.text, ...(cid && r.req.party!.find(p => p.id === b.speaker)?.speech.includes(';') ? { bracketQuirk: true } : {}) });
       }
     }
   });

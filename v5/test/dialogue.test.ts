@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { aiRequests, checkReply, newGame, planRunRequest, rewardComment, step, type GameEvent, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
 import { dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
-import { applyAiText, recruitRequest, reportRequest } from '../src/engine/text';
+import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
 import { QUIRKS } from '../src/engine/text/atoms';
 import { P } from '../src/engine/params';
 import { clone } from '../src/engine/util';
@@ -102,6 +102,10 @@ describe('D-0358 sparse dialogue', () => {
     expect(checked.ok.speech).toBe('');
     expect(checked.ok.speechExample).toBe('Ouch!');
     expect(checkReply(req, { speechExample: 'I took 5 damage.' }).bad).toContain('speechExample');
+    // D-0548: a Persona may run to P.ai.personaChars (the belief and its flaw), one character more fails
+    const persona = (n: number): string => 'Wants coin'.padEnd(n, 'a');
+    expect(checkReply(req, { persona: persona(P.ai.personaChars) }).ok.persona).toBe(persona(P.ai.personaChars));
+    expect(checkReply(req, { persona: persona(P.ai.personaChars + 1) }).bad).toContain('persona');
     expect(checkReply(req, { speechExamples: ['Ouch!', 'Keep your head down.'] }).ok.speechExamples).toEqual(['Ouch!', 'Keep your head down.']);
     // D-0548: each valid example is kept, deduped; the field fails only when none is valid
     expect(checkReply(req, { speechExamples: ['Ouch!', 'ouch!'] }).ok.speechExamples).toEqual(['Ouch!']);
@@ -176,6 +180,21 @@ describe('D-0358 sparse dialogue', () => {
       t.ai.requests = [q];
       applyAiText(t, { t: 'aiText', id: q.id, out: { speech: 'gruff, dry' } }, []);
       expect(t.roster.mercs.find(x => x.id === q.ref)!.speech).toBe(`gruff, dry; ${QUIRKS[0]}`);
+    });
+    it('the run call sees a merc\'s quirk on about one quest in quirkEvery, the tone words on the rest', () => {
+      const quirk = 'calls everyone "boss"';
+      let kept = 0, cut = 0;
+      for (let seed = 1; seed <= 30; seed++) {
+        const s = newGame({ seed });
+        for (const m of s.roster.mercs) m.speech = `blunt; ${quirk}`;
+        s.quest.plan = { quest: s.quest.board[0]!.id, squad: s.roster.mercs.slice(0, s.quest.board[0]!.size).map(m => m.id) };
+        for (const p of planRun(s)?.party ?? []) {
+          expect(p.speech).toBe(quirkSpeech(`blunt; ${quirk}`, `${s.seed}:${s.quest.board[0]!.id}:${p.id}:quirk`));
+          if (p.speech.includes(';')) kept++; else { expect(p.speech).toBe('blunt'); cut++; }
+        }
+      }
+      expect(kept).toBeGreaterThan(0);
+      expect(kept).toBeLessThan(cut);
     });
     it('the report keeps a merc\'s quirk on about one week in quirkEvery, the tone words on the rest', () => {
       const s = game(), quirk = 'calls everyone "boss"';

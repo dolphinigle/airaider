@@ -642,7 +642,8 @@ export const P = {
     dialogueWords: 10,       // D-0358, D-0548: short utterances; the prompts ask three to eight words, ten keeps a near miss
     dialogueChars: 60,       // D-0548
     quirkChance: 0.1,        // D-0548 (designer: "RARELY they should add speech quirks (engine triggered only)"): a recruit's chance of a dealt quirk
-    quirkEvery: 3,           // D-0548: a quirk merc's report bubble carries the quirk on one week in this many (hashed)
+    quirkEvery: 3,           // D-0548: a quirk merc's report bubble carries the quirk on one week in this many, its run call on one quest in this many (hashed)
+    personaChars: 180,       // D-0548: a Persona's length cap (the belief and its flaw run longer than Bio's 140)
     dialogueReplies: 2,
     model: 'gpt-6-luna',     // D-0124: every Luna text call, reasoning effort low
     effort: 'low',           // D-0124

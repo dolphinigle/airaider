@@ -131,13 +131,19 @@ export function planRunRequest(s: GameState): RunReq | null {
   return runReq(s, run);
 }
 
+/** D-0548: a merc's speech as one call sees it: a quirk (after the semicolon) stays on one call in P.ai.quirkEvery, hashed by `key`,
+ *  else the tone words alone, so a rare quirk stays rare (the models use whatever quirk they are shown in most lines, E-0195). */
+export function quirkSpeech(speech: string, key: string): string {
+  return hash(key) % P.ai.quirkEvery === 0 ? speech : speech.split(';')[0]!.trim();
+}
+
 function runReq(s: GameState, run: Run): RunReq {
   const q = run.quest, d = q.deal;
   return {
     id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
     title: q.title, hook: q.hook, family: q.family, place: d?.place ?? '', atoms: d?.atoms ?? [], foes: q.foeNames, boss: q.bossName,
     nodes: q.nodes.map(n => (n.kind === 'fight' ? { kind: 'fight' as const, boss: n.boss } : { kind: 'check' as const, skill: n.skill, endsQuest: n.fail.kind === 'fail' })),
-    party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => ({ id: m.id, name: m.name, persona: m.persona ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) })),
+    party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => ({ id: m.id, name: m.name, persona: m.persona ?? '', speech: quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) })),
     speaking: Object.keys(run.dialogue ?? {}).map(Number),
     fallback: {
       ...Object.fromEntries(Object.entries(run.dialogue ?? {}).map(([i, d]) => [`n${Number(i) + 1}`, d])),
@@ -275,7 +281,7 @@ export function reportRequest(s: GameState): void {
     .filter((x, i) => i < min || (i < max && x.a[0] <= 4)); // two or three: a third only when it has news
   // D-0548: the speaker's tone in brackets; race, gender and trade stay out (the trade became the joke). A quirk (after the semicolon)
   // stays on one week in P.ai.quirkEvery, by hash, so it stays rare.
-  const tone = (m: Merc): string => (hash(`${s.seed}:${r.week}:${m.id}:quirk`) % P.ai.quirkEvery === 0 ? m.speech ?? '' : (m.speech ?? '').split(';')[0]!.trim());
+  const tone = (m: Merc): string => quirkSpeech(m.speech ?? '', `${s.seed}:${r.week}:${m.id}:quirk`);
   const speakers: Req<'report'>['speakers'] = picked.map(({ m, a }) => ({ unit: m.id, who: `${m.name} (${tone(m) || 'plain'})`, about: a[1] }));
   if (!speakers.length) return;
   put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: s.week, speakers, fallback: { lines: [] } });
@@ -368,7 +374,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       }
       f('background', nameOf(out.background, 24));
       f('name', nameOf(out.name, 24));
-      f('persona', line(out.persona, 140, { min: 8 }));
+      f('persona', line(out.persona, P.ai.personaChars, { min: 8 }));
       f('bio', line(out.bio, 140, { min: 8 }));
       if ('speech' in out) f('speech', out.speech === '' ? '' : line(out.speech, 140, { min: 3 }));
       if ('speechExamples' in out) {
