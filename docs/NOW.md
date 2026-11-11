@@ -6,6 +6,12 @@
 
 **Vision:** a turn-based RimWorld with Song of Syx balancing and autobattler combat ([vision.md](vision.md), D-0290). Pitch (D-0289): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." Itch: squad building by finding better recruits, one 100+ hour game (~15 minutes a week, ~240 weeks). **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
+## Designer ideas and requests, 2026-11-11 (events)
+
+**Build (done by a builder, D-0547):** "the weekly event should appear at the start of week screen like in darkest dungeon" (an event card announces the week's event when the week starts; it is dismissed and shown once per week).
+
+**IDEA, do NOT implement yet (verbatim):** "IDEA (dont implement yet): some event should involve certain mercs. ALSO when generating comments / dialogues from mercs for end of week, should also generate merc commenting on the event in the same and put the comment at the start of week screen". So, later: (1) some events name and involve particular mercs; (2) the end-of-week comment generation (the AI call that already writes the Reward/Report lines) also writes one merc's comment on the coming week's event in the same call, and the start-of-week event card shows it. Flavor only (D-0467). Not scheduled; to design with Fable when picked up.
+
 ## Standing rules (survive /compact; read these first)
 
 All in [AGENTS.md](../AGENTS.md), loaded by CLAUDE.md every session: **(1) PROTOTYPE banner**: core game only, one number over a rule, delete over add, no polish or chores. **(2) Who thinks, who builds**: the main session only coordinates; Fable (`model: 'fable'`, read-only briefs, with the prototype banner) does every design, plan and review; Opus builders implement (`model: 'opus'` set explicitly: agents otherwise inherit this session's model). **(3) Briefing builders**: UI-only change = FAST (designer: "ui stuff we want fast"): typecheck, the affected test file and one quick look, no full suite, no golden, no bench, no heavy-lock wait; small UI tweaks inline by the coordinator; small rule = full suite and golden; economy or balance change = bench. **(4)** No save compatibility (D-0498). **(5)** Record the designer's words verbatim before building; stage files by name; run `node tools/rec.mjs index && node tools/rec.mjs check` before every commit. Memory has the same rules (prototype-core-game-only, fable-thinks-opus-builds, builder-check-levels, no-save-compat-yet).
