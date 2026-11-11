@@ -787,6 +787,20 @@ function levelUp(s: GameState, m: Merc, ev: GameEvent[]): void {
 }
 
 /**
+ * D-0544 (the designer, 2026-11-11: "level up should be automatic"): at the end of the week every merc and thrall that can level
+ * up does, through the click's own levelUp, one level at a time while canLevelUp still holds. Returns each one's levels, from → to.
+ */
+export function autoLevelUps(s: GameState, ev: GameEvent[]): Record<string, { from: number; to: number }> {
+  const out: Record<string, { from: number; to: number }> = {};
+  for (const m of allUnits(s)) {
+    const from = m.level;
+    while (canLevelUp(m)) levelUp(s, m, ev);
+    if (m.level > from) out[m.id] = { from, to: m.level };
+  }
+  return out;
+}
+
+/**
  * Train a skill from its XP: never past the merc's level (hard, D-0291) or what Morale supports (D-0390). A skill at its top banks
  * one level's XP and waits (D-0298, D-0390); one earned above support (support fell) keeps its level and XP and gains nothing.
  */

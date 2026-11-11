@@ -51,7 +51,7 @@ export function rewardComment(s: GameState, run: Run, unit: string): string | nu
  * keyed by what the unit's week was about; flavor only (D-0467): the facts are the numbers on its face.
  */
 const REPORT_LINES: Record<ReportAbout, readonly string[]> = {
-  ready: ['I feel sharper already.', 'Time I moved up.', 'I have learned a thing or two.', 'Ready for more.', 'Watch what I can do now.'],
+  leveled: ['I feel sharper already.', 'Moved up at last.', 'I have learned a thing or two.', 'Ready for more.', 'Watch what I can do now.'],
   held: ['I have more in me. Not today.', 'My heart is not in it.', 'Give me a reason to try harder.', 'I know I can do better.', 'Cheer me up first.'],
   hurt: ['It only hurts when I breathe.', 'Stitch me up, please.', 'That one will leave a scar.', 'Not my best week.', 'Someone get me a bandage.'],
   hungry: ['When do we eat?', 'My belly is empty.', 'I could eat a horse.', 'Water, anyone?', 'A full plate would be nice.'],
@@ -64,7 +64,7 @@ const REPORT_LINES: Record<ReportAbout, readonly string[]> = {
   work: ['Honest work.', 'My back aches.', 'Another week, another pile.', 'The work got done.', 'Good tools make good work.'],
 };
 /** How notable each kind of week is: the report comments on the top units (ties: the bigger XP gain, then the hash). */
-const REPORT_RANK: Record<ReportAbout, number> = { ready: 10, hurt: 9, held: 8, hungry: 7, win: 6, loss: 6, lesson: 4, loan: 3, patient: 3, idle: 2, work: 1 };
+const REPORT_RANK: Record<ReportAbout, number> = { leveled: 10, hurt: 9, held: 8, hungry: 7, win: 6, loss: 6, lesson: 4, loan: 3, patient: 3, idle: 2, work: 1 };
 const reportKey = (seed: number, week: number, unit: string): string => `${seed}:${week}:${unit}:report`;
 /** D-0540: a unit's report line for what its week was about (hashed per seed, week and unit, so a reload shows the same); a line
  *  in `used` is passed over for the table's next, so two units in one report never say the same. */

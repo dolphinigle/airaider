@@ -3,10 +3,10 @@
 // state gives the same pick, so the tests, `auto` and the bench share it.
 //
 // How it plays a week:
-//   board   level-ups first, then the quest it can likely win that pays best (estimateQuest), with its strongest fit squad;
+//   board   the quest it can likely win that pays best (estimateQuest), with its strongest fit squad;
 //           else no quest.
 //   base    one task at a time, each found by peeking at a screen's choices (choices() with that screen open) and then
-//           walking there: level-ups · the rations at the Market (D-0449 to D-0452: a ration good short of its draw; Hygiene and Clothing once their building stands) ·
+//           walking there (level-ups are automatic at End week, D-0544): the rations at the Market (D-0449 to D-0452: a ration good short of its draw; Hygiene and Clothing once their building stands) ·
 //           Unknowns (reveal, hire, keep, replace junk, buy a room) · Jobs (a priority list of
 //           slots, best skill first) · the Contracts Office board · the pens (D-0428: sell weak captives, upgrade one to a
 //           thrall, Pit lessons) · relics · forging · selling surplus · the goal list (research, build, upgrades) ·
@@ -416,7 +416,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return levelAct(s) ?? prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s);
+  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -606,8 +606,6 @@ function rationDropValue(s: GameState, q: GameState['quest']['board'][number]): 
 }
 
 function boardPick(s: GameState, cs: Choice[]): Choice | undefined {
-  const lv = cs.find(c => c.cmd.t === 'levelUp');
-  if (lv) return lv;
   const plan = s.quest.plan;
   if (byId(cs, 'ok')) return byId(cs, 'ok');
   if (plan.quest) {
@@ -658,11 +656,6 @@ function prestigeAct(s: GameState): Act | null {
   if (s.base.prestige.held >= inUse) return null;
   const e = [...es].reverse().find(x => !x.disabled && !essential(s, x));
   return e ? listed(s, { screen: 'research' }, { t: 'disable', entry: e.id }) : null;
-}
-
-function levelAct(s: GameState): Act | null {
-  const c = peek(s, { screen: 'roster' }).find(x => x.cmd.t === 'levelUp');
-  return c ? { at: { screen: 'roster' }, cmd: c.cmd } : null;
 }
 
 /** Reveal every Unknown; hire recruits into free rooms (buying a room, or replacing the weakest merc, for a better one); keep captives (a captive ticket's Strangers, D-0428) into free pens; with the pens full, sell the weakest captive no buyer wants for a better one, else sell the Stranger. */

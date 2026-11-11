@@ -11,7 +11,7 @@
 import type { Choice, GameEvent, GameState, ReportAbout, ReportDid, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { reportComments } from '../quest/dialogue';
 import { consumeNeeds, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
-import { canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
+import { autoLevelUps, canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, NEED_BUILDING, type LeaveNeed } from '../data';
 import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
@@ -198,6 +198,8 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   weeklyXp(s, work, away.length > 0, ev);         // 7. XP from quest and work (D-0291, D-0298)
   const pitLines = trainCaptives(s, ev);          // 7a. D-0428: captives' Training Pit lessons (skill XP only, from this week's Pit output)
   const contractLines = resolveContracts(s, ev);  // 7b. Merc loans pay their fee and skill XP (D-0405); the Supply and Relic deals made this week are listed
+  const got = new Map(allUnits(s).map(m => [m.id, m.xp - (xp0.get(m.id) ?? m.xp)]));
+  const leveled = autoLevelUps(s, ev);            // 7c. D-0544: every unit that can level up does, after this week's wages (the new wage from next week)
 
   const made: Record<string, number> = {};
   for (const w of work) for (const [g, n] of Object.entries(w.made)) made[g] = (made[g] ?? 0) + n;
@@ -211,7 +213,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
     wages, gold: { before: gold0, after: s.gold }, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
-    xp: reportXp(s, away, work, xp0),               // D-0540: each unit's XP this week and what it did
+    xp: reportXp(s, away, work, xp0, got, leveled), // D-0540: each unit's XP this week and what it did; D-0544: its level-ups
     lines: [`Gold ${gold0} → ${s.gold}.`, ...homeLines, ...hungerLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   report.comments = reportComments(s, s.week, report.xp!); // D-0540: stock lines from the most notable weeks (flavor, D-0467)
@@ -221,24 +223,24 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
 }
 
 /**
- * D-0540: each merc's and thrall's week for the report: the merc XP weeklyXp added (step 7's before and after: 0 with the bar
- * full or frozen), the bar after and the next level's need, what it did (its work line, the quest, a loan, or idle) and what the
- * week was about, most notable first: the bar newly full and ready, hurt on the quest, held by Morale, hungry or thirsty, the
- * quest's result, then what it did.
+ * D-0540: each merc's and thrall's week for the report: the merc XP weeklyXp added (`got`: 0 with the bar full or frozen; `before`
+ * the XP before step 7), the bar after the week's level-ups and the next level's need, the level-ups (D-0544: `leveled`, from → to),
+ * what it did (its work line, the quest, a loan, or idle) and what the week was about, most notable first: a level-up, hurt on the
+ * quest, held by Morale, hungry or thirsty, the quest's result, then what it did.
  */
-function reportXp(s: GameState, away: string[], work: WorkLine[], xp0: Map<string, number>): Record<string, ReportXp> {
+function reportXp(s: GameState, away: string[], work: WorkLine[], xp0: Map<string, number>, got: Map<string, number>, leveled: Record<string, { from: number; to: number }>): Record<string, ReportXp> {
   const run = away.length ? s.quest.run : null, loans = loanedOut(s), out: Record<string, ReportXp> = {};
   for (const m of allUnits(s)) {
-    const before = xp0.get(m.id) ?? m.xp, bar = xpBar(m), w = work.find(x => x.unit === m.id);
+    const before = xp0.get(m.id) ?? m.xp, bar = xpBar(m), w = work.find(x => x.unit === m.id), lv = leveled[m.id];
     const did: ReportDid = away.includes(m.id) ? 'quest' : loans.includes(m.id) ? 'loan' : !w ? 'idle' : w.note === 'lesson' ? 'lesson' : w.note === 'patient' ? 'patient' : 'work';
     const at = did === 'lesson' ? w?.skill : did === 'work' || did === 'patient' ? w?.building : did === 'quest' ? run?.quest.title : undefined;
-    const about: ReportAbout = canLevelUp(m) && bar.need != null && before < bar.need ? 'ready'
+    const about: ReportAbout = lv ? 'leveled'
       : run?.injuries[m.id]?.length ? 'hurt'
       : bar.blocked ? 'held'
       : hungerStatus(m).length ? 'hungry'
       : did === 'quest' ? (run?.result === 'win' ? 'win' : 'loss')
       : did;
-    out[m.id] = { got: m.xp - before, before, after: m.xp, need: bar.need, did, ...(at ? { at } : {}), about };
+    out[m.id] = { got: got.get(m.id) ?? 0, before, after: m.xp, need: bar.need, did, ...(at ? { at } : {}), about, ...(lv ? { leveled: lv } : {}) };
   }
   return out;
 }
