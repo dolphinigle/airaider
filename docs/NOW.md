@@ -102,6 +102,10 @@ D-0498's go. **Step A** (commit e6ceaeba, D-0499): `buildingWp(s, name) → { ba
 
 **Fable balance review (2026-11-10, advice only):** [design/balance-review-2026-11-10.md](design/balance-review-2026-11-10.md): structure, lever audit, design critique ranked, the re-bench plan after the WP refactor, top unmeasured risks. Its design suggestions (no difficulty arc, a wrong currency line, no growing upkeep, dead rare-skill buildings) wait for the designer's ruling.
 
+## Designer feedback, 2026-11-11 (record first, then act)
+
+**Combat skills do not work (verbatim):** "the combat skills doesnt work. the reason: there really is no functional different from user perspective for the different weapon types." The player cannot tell, or feel, what a weapon type does: no visible, functional difference between combat skills / weapon types. This is core (combat and squad choice are the game). **Next:** Fable designs the fix (read-only, prototype rules: core game only, one rule over a system), then an Opus builder builds it; the designer reads it in play.
+
 ## The balance pass (merged from the night branch, 2026-11-10)
 
 The night branch's code diff against main was only `cli/policy.ts` (auto-player habits); its two clashing decisions are renumbered here: the squad-dim habit is **D-0496** (was D-0483), the idle-gold Prestige push **D-0497** (was D-0484). The balance ran before D-0495 and the D-0492 refactor, so re-bench after the refactor.
