@@ -18,7 +18,9 @@ Changes my mind: rungs at week 120 outside 10% of main on 3+ of 8 seeds; deaths 
 
 ## Setup
 
-Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
+- `run.sh`, serial under the heavy-process lock, AI off (bench default), normal player, no `--set`, `--dump` on every run: **new** this branch, **base** main 7aac1da9 (`git archive 7aac1da9 v5` into the scratchpad, node_modules symlinked), seeds 1-8 x 120.
+- `summarize.mjs <tag> <baseline>` (E-0192's, plus the wage bill line); Food/Drink leaves from the bench's seed lines (`raw/*.txt`).
+- `golden-check.mts` (`OLD=<base v5> npx tsx golden-check.mts`): the first week whose WP golden snapshot differs on seeds 1-6 x 60, the differing paths and each tree's level-ups that week and the week before. Output: `samples/golden-check.txt`.
 
 ## Result
 

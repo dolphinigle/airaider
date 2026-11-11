@@ -24,7 +24,7 @@ Balancing must give the player a clear desirable next goal and rewards they want
 ## 2. Progress metrics (what the bench computes)
 
 **Events, logged per week by the engine:**
-- **Big:** a recruit hired (or kept over a dismissed merc); a merc or thrall level-up click; a building built; an upgrade bought (tier, toggle, yield, slot, room, cell, the relic-slot node); a research bought.
+- **Big:** a recruit hired (or kept over a dismissed merc); a merc or thrall level-up (automatic at End week, D-0544); a building built; an upgrade bought (tier, toggle, yield, slot, room, cell, the relic-slot node); a research bought.
 - **Small:** an Unknown gained (any source, the Inn included); a Material identified or forged, or a relic placed; Prestige held above last week's; any merc's Morale above last week's.
 
 **Per week:**

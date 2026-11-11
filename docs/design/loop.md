@@ -33,7 +33,6 @@ The screens run in a fixed loop: **Quest board → Base grid (End week) → Ques
 - **Build or upgrade.** Building and upgrading are instant; there is no construction job (D-0291). Build costs goods and gold; upgrades cost goods, gold and Prestige (D-0301, D-0307).
 - **Research** with Prestige (D-0292, D-0307). Detail: [prestige.md](prestige.md).
 - **Needs and access:** which goods each merc gets (D-0300). Detail: [base.md](base.md).
-- **Level-up clicks** for mercs whose XP is full and Morale allows, and thralls whose Terror allows (D-0298, D-0299).
 - **Captives** (once the pens are built): keep into a pen, train one skill at the Training Pit, sell, fill a Captive buyer, or upgrade to a thrall for a free cell and a gold fee (D-0428). Detail: [mercs.md](mercs.md).
 - **Reveal Unknowns** (meet, identify), several at once, instant in game time; **forge** an identified Material into a relic for gold ([forge.md](forge.md), D-0304, D-0320, D-0427).
 - **Market:** buy Unknowns and goods (a small stock without a Trader; a Trader at work opens the full stall and its premium tickets, D-0329); sell relics, captives, thralls, unforged Materials, and captive and material Unknowns (at their floor value) (D-0301, D-0304, D-0320, D-0427, D-0428). Recruit Strangers never sell (D-0291, D-0300). Detail: [quests.md](quests.md).
@@ -51,6 +50,7 @@ Claude's reading of the order (the decisions fix the screens, not the steps). Af
 6. **Wages** are paid, even into debt (D-0291, D-0298).
 7. **XP:** merc XP from the quest and from work; skill XP from use (D-0291, D-0298, D-0308).
 7b. **Merc loans:** each Merc loan accepted at the Contracts Office pays its fee and skill XP (the loaned merc's home Job idled in step 3); Supply and Relic buyer deals were paid when accepted (D-0405, D-0418).
+7c. **Level-ups:** every merc and thrall whose XP bar is full and whose Morale (Terror) meets the next level's need levels up, after this week's wages, so the new wage starts next week (D-0544).
 8. **Next week:** a new board (War Room targeting applies to it), the Inn's recruit tickets, the Market's restock, the Contracts Office's offers (dealt unstaffed, a Broker raises the pay, D-0508) (D-0303, D-0305, D-0320, D-0418).
 
 ### Early weeks and later weeks
@@ -73,9 +73,9 @@ Brief; detail in [mercs.md](mercs.md) and [base.md](base.md).
 - **Mercs and work skills level 1 to 20;** reaching 20 should be monumental (D-0291).
 - **Merc XP and skill XP are separate** (D-0298). A skill's level is capped by the merc's level (hard) and its star (soft) (D-0291, D-0298), so the merc's level is the cap on everything.
 - **A skill's attribute scales the level it works at, everywhere it is used:** at home and in checks, × (1 + 5% a point above 10) (D-0346, D-0325). Detail: [mercs.md](mercs.md).
-- **Levelling up is a click, gated by Morale:** when a merc's XP is full, the player levels it up only if its Morale meets the next level's need. XP keeps filling while Morale is short; nothing is lost (D-0298, D-0308).
+- **Levelling up is automatic, gated by Morale:** when a merc's XP is full and its Morale meets the next level's need, it levels up at End week (D-0544). XP keeps filling while Morale is short; nothing is lost (D-0298, D-0308).
 - **A higher level needs more Morale** (D-0291). Every need filled through tier 1 / 2 / 3 / 4 is enough for about Lv 9 / 14 / 18 / 20 (sketch) (D-0300, D-0321).
-- **Thralls** have Terror in place of Morale, gating their own level-up click (D-0299, D-0428). Captives in the pens have no level; they grow only in skills, through Training Pit lessons (D-0428).
+- **Thralls** have Terror in place of Morale, gating their own level-ups (D-0299, D-0428, D-0544). Captives in the pens have no level; they grow only in skills, through Training Pit lessons (D-0428).
 
 Before End week, **Stock** shows this week’s forecast in its existing Made / wk and Used / wk columns, with Net and After columns (D-0351). Alongside it: Prestige held and change, wages and gold afterward, and each good’s production, use, net change and stock afterward. It follows current staffing, quest absences, targets, recipes, toggles and needs using the same home-resolution rules. Quest rewards and casualties can change the final outcome. GUI and CLI share the engine preview; reading it changes no save or RNG.
 
@@ -115,7 +115,7 @@ Before End week, **Stock** shows this week’s forecast in its existing Made / w
 ## Open details
 
 - **Week order:** as in "How the week resolves" (Claude's reading). Morale set at a week's end applies to the next week's work and fights.
-- **Excess XP:** XP past full is banked and carries into the next level after the click (Claude's reading of D-0298, D-0308).
+- **Excess XP:** the bar holds one level of overflow (D-0390); the automatic level-up spends one bar (D-0544).
 - **Squad size per quest:** set first on the quest card by the game's progress, 1 early, then 2, then 3; the quest's level then follows the world level, the base's Prestige rungs held near that squad's fighting level ([quests.md](quests.md), D-0521) (Claude's reading of D-0293); the counts are the balancer's.
 - **Unassigned mercs:** allowed; a merc with no Job and no quest makes nothing that week. The Base grid flags idle mercs before End week (Claude's reading of D-0291).
 - **Spending below 0 gold:** only wages draw gold; Prestige-only actions (research, Disable/Enable) and selling stay allowed (Claude's reading of D-0298, D-0307).

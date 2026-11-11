@@ -9,7 +9,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 
 Read [D-0390](../decisions/D-0390-cap-the-xp-bank-at-one-level-of-overflow-build-a-thin-reques.md) first (it amends D-0389 where they differ), then [D-0389](../decisions/D-0389-consolidate-prisoner-thrall-training-progression-acquisition.md) for what it did not amend, [D-0428](../decisions/D-0428-captives-are-free-stock-in-pens-that-train-skills-sell-to-bu.md) for captives and thralls, and [training.md](training.md).
 - **Real level and effective level.** A merc has a real level and real XP. The level it works and fights at is its **effective level**, which follows what its Morale supports; HP and usable skill follow the effective level, and **wages use the real level** (never the effective level or a skill).
-- **The XP bar holds one level of overflow** (D-0390), for the real level and for every skill: it fills for the next level and then stops, nothing banks past one full bar. A level is never gained above what Morale supports at the click. If Morale later falls, the earned level and its XP stay, the effective level and usable skills drop to what Morale supports, wages stay at the real level, and no more XP accrues until Morale catches up. D-0389's "cap 5, real 6" example is void.
+- **The XP bar holds one level of overflow** (D-0390), for the real level and for every skill: it fills for the next level and then stops, nothing banks past one full bar. A level is never gained above what Morale supports at End week (D-0544). If Morale later falls, the earned level and its XP stay, the effective level and usable skills drop to what Morale supports, wages stay at the real level, and no more XP accrues until Morale catches up. D-0389's "cap 5, real 6" example is void.
 - **Skills are an independent track** (D-0389): each skill has its own BASE level (permanent, XP-earned, before attribute and output modifiers), XP and star. A skill is not capped by the merc's level; Morale support caps its usable part and the star soft-caps it. Contracts Office asks (loans, the Captive buyer) and training goals read the **BASE** level, so an attribute cannot stand in for training (D-0428).
 - **Training** is trainer slots with attached student places, a trainer teaching only up to its own BASE level (D-0405, [training.md](training.md)). Contracts Office offers ask BASE skill levels ([requests.md](requests.md)).
 - **Captives and thralls** (D-0428; Captives and thralls, below): a thrall follows the real and effective level rules above with Terror in place of Morale; a captive in the pens has no level and earns skill XP only. D-0389's Docile, prisoner orders, thrall loans and competitions stay out, and so do War Room leanings (D-0390 point 5, D-0405, D-0428).
@@ -23,10 +23,10 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
 - **A unit's star is its best skill star, for display and flavor only** (D-0464 item 2, designer: "yea unit star is just best skill star -- as principle, unit star is for 'display/flavor purpose only'", "and should have NO IN GAME EFFECT, unlike material stars"). No rule, price, odds, cap or board reads it: the mod count reads the battle skill's own star, the sale price is built from the skills' stars, the art keys on the highest-star skill, the skill caps read each skill's star. (Was: the merc's star tilted the skill-star roll, D-0298 item 3, superseded by D-0464.)
 - A ticket is its leans (D-0466): a skill lean that applies is a floor on that skill's star; units have no pull ladder (only Materials keep it). The player's character rolls with a Guaranteed 4★ battle skill lean; the two other starters are plain (D-0464 item 6). Detail: [quests.md](quests.md). Build readings: D-0472.
 
-### Level, XP and the level-up click
+### Level, XP and the automatic level-up
 - **Levels run 1 to 20,** for mercs and skills alike; reaching 20 should be monumental (D-0291).
 - **Merc XP and skill XP are separate** (D-0298). Merc XP comes from quests and from home work; skill XP comes from use: a worker's Job skill, both battle skills in a fight, a check's tested skill (D-0291, D-0298, D-0308).
-- **Levelling up is a click, gated by Morale:** when a merc's XP bar is full, the player levels it up only if its Morale meets the next level's need. While Morale is short the bar stays full and stops there: XP never banks past one level of overflow, and nothing already earned decays (D-0298, D-0308, D-0390).
+- **Levelling up is automatic, gated by Morale** (D-0544; the designer, 2026-11-11: "level up should be automatic"): at End week, after the week's Morale and wages, every merc whose XP bar is full and whose Morale meets the next level's need levels up on its own (HP, skills and the next week's wage as the old click; the Base report shows `⤒ Lv 4 → 5`). The 'Level up' choice stays for a unit ready during planning, which play does not reach. While Morale is short the bar stays full and stops there: XP never banks past one level of overflow, and nothing already earned decays (D-0298, D-0308, D-0390).
 - **The merc's level** sets HP (about +20% a level, sketch, read at the effective level) and raises the Morale need; the wage follows the real level (D-0291, D-0297, D-0298, D-0390). It does not cap skills: a skill's own level, star and Morale support do (D-0389). Morale per level: [base.md](base.md); wages are paid weekly, even into debt: [loop.md](loop.md).
 - **The Training Ground** teaches through trainer slots and student places (D-0405, D-0414, [training.md](training.md)). The Training Pit's Trainee Job gives character XP to thralls only (D-0300, D-0428); detail: [base.md](base.md).
 
@@ -83,7 +83,7 @@ Built: the Food ladder (D-0426, D-0439), and the Drink ladder, the count from ga
 - **Skill stars run 1★–5★ in half steps.** An unstarred common skill sits at 1★; a starred skill is 1½★ or more (D-0291, D-0298).
 - **Star caps on the trained level (soft):** 4 levels a star plus 1, floor 5: 1★ 5, 1½★ 7, 2★ 9, 2½★ 11, 3★ 13, 3½★ 15, 4★ 17, 4½★ 19, 5★ none. A skill's trained level grows past its star cap only slowly, and its usable part never exceeds what Morale supports (D-0291, D-0298, D-0389).
 - **Past the star cap, skill XP falls steeply:** −80% for the first level past it, −98% for the next, and so on (sketch), so a skill gets one, rarely two, levels past its star (D-0298).
-- **A skill's XP bar holds one level of overflow,** like the merc's: full for the next level, it stops there until Morale supports the click (D-0390).
+- **A skill's XP bar holds one level of overflow,** like the merc's: full for the next level, it stops there until Morale supports the level (D-0390).
 - **Effective skill level = trained level (whole, from XP).** Every formula that reads a skill level (ability damage, work output, check odds) takes it × the attribute's factor above, unrounded (D-0325, D-0332). The star and Morale-support caps apply to the trained level (D-0298, D-0389). Requirements (Contracts Office asks, training goals) read the BASE trained level before the attribute (D-0389, D-0428). What an equipped relic's Skill quality adds is open ([forge.md](forge.md), D-0427).
 - **Battle skills:** 0, 1 or 2 per merc, one locked ability each; an ability's level is its skill's, attribute factor in (D-0293, D-0298, D-0308, D-0332). The card lists them in the skills table beside the work skills, with their attribute, marked as battle skills; the abilities section stays (D-0332). Abilities and mods: [combat.md](combat.md).
 - **Every merc has exactly 2 abilities** (D-0331). Each one its battle skills leave missing is a **weak ability**: a one-skill fighter gets 1, a merc with no battle skill gets 2. A weak ability:
@@ -177,7 +177,7 @@ Two states of one person: a **captive** is stock in the pens, a **thrall** is a 
 - **A thrall is a merc that can't go on quests:** the shipped captive system under its new name (D-0299, D-0428).
 - **One cell each, and cells are the few:** Captive Quarters' cells cap the thralls (2 to start, up to 4 / 8 / 12 / 16 by tier, [base.md](base.md)); pens are the plenty. A thrall comes only from upgrading a captive (D-0300, D-0428).
 - **Thralls work Jobs and level from their work XP;** the Training Pit's Trainee Job adds character XP (D-0299, D-0300, D-0428).
-- **Terror replaces Morale:** it gates the thrall's level-up click the same way, and a thrall has no needs of its own (D-0299, D-0308). Terror's dreads and goods: [base.md](base.md).
+- **Terror replaces Morale:** it gates the thrall's automatic level-up the same way (D-0544), and a thrall has no needs of its own (D-0299, D-0308). Terror's dreads and goods: [base.md](base.md).
 - **Worker slots are merc-only, thrall-only or either;** a thrall fills only the last two. Every slot the shipped game kept for captives (the Colosseum's Gladiator, the Training Pit's Trainee) is thrall-only (D-0299, D-0428).
 - **A thrall's cell has one relic slot** (D-0300, D-0427).
 - **Thralls sell for gold** by their level, as shipped (D-0291, D-0301, D-0428). Market: [quests.md](quests.md).
@@ -262,7 +262,7 @@ None.
 
 ## Build checklist
 1. A merc's level never exceeds 20, and no skill's trained level exceeds 20; a skill is not capped by the merc's level (D-0291, D-0389).
-2. With a full XP bar, a merc levels up only on the player's click and only if its Morale meets the next level's need; while blocked, the bar holds one level of overflow and takes no more, and earned XP is never lost (D-0298, D-0308, D-0390). The same holds for every skill's bar.
+2. With a full XP bar, a merc levels up at End week, after the week's wages, only if its Morale meets the next level's need (D-0544); while blocked, the bar holds one level of overflow and takes no more, and earned XP is never lost (D-0298, D-0308, D-0390). The same holds for every skill's bar.
 3. A merc whose Morale supports a lower level L works at effective level L: HP and every skill's usable level are capped at L; its real level, XP and wage are unchanged, and the cap lifts when Morale recovers (D-0298, D-0390).
 4. Merc XP comes from quests, home work and training; skill XP only from using that skill or being taught it (D-0298, D-0308, D-0405).
 5. A skill's XP gain is cut to 20% for the first level past its star cap and to 2% for the next (D-0298).
@@ -286,7 +286,7 @@ None.
 17. A recruit can be hired only into a free Dormitory room, a captive kept only into a free pen, and a captive upgraded to a thrall only into a free cell for its gold fee (D-0300, D-0428).
 18. Dismissing removes the merc for good; no action sells a merc (D-0291, D-0301).
 19. A thrall can never be put on a quest squad or into a merc-only slot; a captive never quests, works or holds a Job (D-0299, D-0428).
-20. A thrall levels up only on the player's click, gated by its Terror; a captive has no level or character XP and gains skill XP only from Training Pit lessons (D-0299, D-0428).
+20. A thrall levels up at End week like a merc, gated by its Terror (D-0544); a captive has no level or character XP and gains skill XP only from Training Pit lessons (D-0299, D-0428).
 21. Captives, thralls and relics sell for gold at any time (D-0301, D-0320, D-0428).
 21a. Captive to thrall is one-way; the thrall keeps its identity, stars, BASE skills, traits and trained skill XP, and starts at Lv 1 with 0 XP (D-0428).
 21b. Every Job slot the shipped game kept for captives takes thralls only (D-0428).

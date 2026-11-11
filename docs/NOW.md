@@ -10,6 +10,10 @@
 
 The designer: "the end of week screen should also show exp gained by units, etc, preferably the dialogue should comment on some of those randomly." Built (D-0540): the report records each unit's XP this week and its week; the Base report's 'XP this week' strip and the text report show it, with 2–3 stock comments chosen by what happened (ready, hurt, held, hungry, the quest, then work). **Next:** merge into main; the designer's read in play.
 
+## Automatic level-ups (branch `code/auto-levelup`, 2026-11-11, D-0544, E-0193)
+
+The designer: "level up should be automatic". Built: End week's new step 7c levels every merc and thrall whose bar is full and whose Morale (Terror) meets the next level's need, through the click's own `levelUp`, after this week's wages (the new wage from next week). The report's XP record gains `leveled: {from, to}`; the 'XP this week' strip shows a glowing `⤒ Lv 4 → 5` and `⤒ N levelled up`, the text report one line per level-up, and a level-up tops the stock comments. The 'Level up' command stays; the auto-player's level-up habit is deleted. **Next:** merge, then the designer's read in play.
+
 ## Morale list (branch `code/morale-breakdown`, 2026-11-11, D-0541)
 
 The designer: "for a merc need to see where the morale is coming from like in rimworld". Built: the merc card's (and the pinned inspector's) Morale gauge opens a list of every need, trait, room relic and the Food penalty with its +/− value, a need at 0 with why (not built, dark, no worker, a good out), the total and `Lv N needs X` with the shortfall; the CLI merc card prints the same rows (engine read `moraleSources`). No number changed. **Next:** merge, then the designer's read in play.
