@@ -34,6 +34,7 @@ import type { ScreenProps } from './screens/props';
 import { TipLayer } from './icons';
 import { PullScreen } from './pull';
 import { Gallery } from './kit/Gallery';
+import { UnitCardHost } from './unitcard';
 
 export const SAVE = 'airaider.v5.save';
 const PREFS = 'airaider.v5.prefs';
@@ -137,6 +138,7 @@ export function App() {
   if (!showRun) runBar.current = null;
   else if (!runBar.current) runBar.current = game;
   return (
+    <UnitCardHost s={game} act={act}>
     <div className="app">
       <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined} />
       <main className={`stagewrap${showRun ? '' : ' withres'}`}>
@@ -153,5 +155,6 @@ export function App() {
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
       <TipLayer />
     </div>
+    </UnitCardHost>
   );
 }

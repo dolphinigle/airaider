@@ -47,7 +47,7 @@ function Seat({ s, cs, send, l, onChange }: Cs & { l: Lesson; onChange: (el: HTM
   const stopAt = st.reach < l.target ? st.reach : l.target;
   return (
     <span className={`tg-seat${st.teaching ? '' : ' paused'}`} data-seat={student.id} data-testid="seat">
-      <Slot state="filled" size="md" label={`${student.name}: ${sk}`} tip={lines} onClick={e => change && onChange(e.currentTarget, l.trainer, change)}>
+      <Slot state="filled" size="md" label={`${student.name}: ${sk}`} tip={lines} onClick={change ? e => onChange(e.currentTarget, l.trainer, change) : undefined}>
         <span className="tg-sbody">
           <span className="tg-sface">
             <PortraitCard m={student} size="sm" name={false} level={false} tip={lines} />

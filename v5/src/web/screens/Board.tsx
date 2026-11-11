@@ -169,7 +169,7 @@ function Tile({ s, m, q, at, acts, goes, send, away, onInfo, ins }: {
   if (m.injuries.length) badges.push({ kind: 'hurt', n: m.injuries.length, tip: ['Injuries', ...m.injuries.map(x => x.name)] });
   if (!jobOf(s, m.id) && !away) badges.push({ kind: 'idle', tip: ['No Job', 'idle at home this week'] });
   const lines = [m.name, `Level ${m.level} · ⚔ Power ${power(s, m)}`, `❤ ${m.hp} of ${mx}`, m.wound ? '✚ unhealed: no medicine' : null,
-    on ? (at === 0 ? 'front: takes the hits' : `slot ${at + 1}`) : null, acts.toggle?.label ?? (away ? 'on loan' : on ? null : 'the squad is full'), 'hover: the card · right-click or ⋯: pin it'];
+    on ? (at === 0 ? 'front: takes the hits' : `slot ${at + 1}`) : null, acts.toggle?.label ?? (away ? 'on loan' : on ? null : 'the squad is full'), 'hover: the card · ⋯: pin it'];
   return (
     <div className={`qb-tile${on ? ' on' : ''}${m.wound ? ' unhealed' : ''}${away ? ' away' : ''}`} data-testid="merc-tile" data-merc={m.id} {...hoverProps(ins, m.id)}
       onContextMenu={e => { e.preventDefault(); onInfo(); }}>

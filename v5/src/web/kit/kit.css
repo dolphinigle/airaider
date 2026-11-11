@@ -249,6 +249,7 @@ div#tip b { font-size: var(--t-sm); font-weight: 700; }
 .k-modal { position: relative; width: min(720px, 100%); max-height: calc(100vh - 2 * var(--s4)); display: flex; flex-direction: column; background: var(--panel); color: var(--ink);
   border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh2); animation: k-pop-in var(--m) var(--ease); }
 .k-modal.wide { width: min(1180px, 100%); }
+.k-modal.narrow { width: min(380px, 100%); }
 
 /* ---------------------------------------------------------------- Popover: anchored on desktop, a bottom sheet on a phone */
 .k-pop { position: fixed; width: max-content; max-width: min(360px, calc(100vw - 2 * var(--s2))); max-height: min(60vh, 480px); display: flex; flex-direction: column;

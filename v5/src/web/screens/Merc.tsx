@@ -397,6 +397,29 @@ export function MercInspect({ s, m, open, onClose, actions }: { s: GameState; m:
   );
 }
 
+/** The inspector for a unit that is not in the roster (D-0545): a captive in the pens (its 💰 price) or a met Stranger. The
+ * captive card's own parts: no Job, no level block, no Power. */
+export function OtherInspect({ s, m, open }: { s: GameState; m: Merc; open?: () => void }) {
+  const noCs: Choice[] = [], penned = (s.roster.pens ?? []).some(c => c.id === m.id);
+  return (
+    <div className={`mi tier${Math.min(5, unitStar(m))}`} data-testid="inspect" data-unit={m.id}>
+      <header className="mi-head">
+        <b className="mi-name">{m.name}</b>
+        <StarRow n={unitStar(m)} size="xs" tip={false} />
+        {m.captive && <span className="mc-emblem gold" {...tip(['💰 Price', penned ? 'its sale price in the pens' : 'its price as a captive'])}><span className="mc-eic" aria-hidden="true">💰</span><b className="mc-en">{captivePrice(m)}</b></span>}
+      </header>
+      <Splash m={m} name={m.name} className="mi-art" />
+      <div className="mi-body">
+        <div className="mi-job"><span aria-hidden="true">{penned ? '⛓️' : '❔'}</span><span>{penned ? 'Captive in the pens' : 'Met Stranger'}</span><Who s={s} m={m} /></div>
+        <Attrs m={m} />
+        <Skills s={s} cs={noCs} send={() => undefined} m={m} max={4} />
+        <Traits s={s} m={m} />
+        {open && <div className="mi-acts"><button type="button" className="btn sm mi-open" data-testid="inspect-open" onClick={open}>Open card ▸</button></div>}
+      </div>
+    </div>
+  );
+}
+
 export function MercCard({ s, cs, send }: ScreenProps) {
   const m = unitOf(s, s.screen.id ?? '');
   const captive = m ? undefined : findCaptive(s, s.screen.id ?? '');

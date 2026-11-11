@@ -31,7 +31,6 @@ export function walkTo(cs: Choice[], act: Act, find: (now: Choice[]) => Choice |
     r = door ? act(door.cmd) : null;
   }
 }
-const openUnit = (cs: Choice[], act: Act, id: string): void => walkTo(cs, act, now => findChoice(now, 'open', x => x.screen === 'merc' && x.id === id), 'roster');
 const openBuilding = (cs: Choice[], act: Act, name: string): void => walkTo(cs, act, now => findChoice(now, 'open', x => x.screen === 'building' && x.id === name));
 export const toResearch = (cs: Choice[], act: Act, name: string): void => { focusResearch(BUILDINGS[name]?.category ?? '', name); walkToResearch(cs, act); };
 const stepWords = (why: string): string => why.replace(/\bT(\d)\b/g, 'step $1');
@@ -44,7 +43,7 @@ function Bed({ s, cs, send, act, m, index, dorm, relicOpen }: Pick<ScreenProps, 
     <div className={`hs-bed${dorm ? '' : ' cell'}${m ? '' : ' free'}`} data-testid="bed">
       <span className="hs-art" aria-hidden="true">{art}</span>
       {m && g
-        ? <PortraitCard m={m} size="md" badges={badges} bars={{ [g.stat === 'Terror' ? 'terror' : 'morale']: g }} onClick={() => openUnit(cs, act, m.id)} />
+        ? <PortraitCard m={m} size="md" badges={badges} bars={{ [g.stat === 'Terror' ? 'terror' : 'morale']: g }} />
         : <Slot state="ghost" size="md" icon={dorm ? '🛏️' : '⛓️'} label={dorm ? 'Free room' : 'Free cell'} tip={[dorm ? 'Free room' : 'Free cell', dorm ? 'a hired merc moves in' : 'an upgraded captive moves in']} />}
       {relicOpen && <span className="hs-relic"><RelicSocket s={s} cs={cs} send={send} slot={{ kind: dorm ? 'room' : 'cell', index }} /></span>}
     </div>
