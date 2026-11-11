@@ -55,23 +55,23 @@
 53. new prompt, Sonnet (run-s204-q4-p3, reward win, Dreya)
 54. new prompt, Haiku (rep07-retreat, report n1, r15)
 
-P1. Haiku, final prompt, r01
-P2. Haiku, final prompt, r02
-P3. Haiku, final prompt, r03
-P4. Haiku, final prompt, r04
-P5. Haiku, final prompt, r05
-P6. Haiku, final prompt, r06
-P7. Haiku, final prompt, r07
-P8. Haiku, final prompt, r08
-P9. Haiku, final prompt, r09
-P10. Haiku, final prompt, r10
-P11. Sonnet, final prompt, r11
-P12. Sonnet, final prompt, r12
-P13. Sonnet, final prompt, r13
-P14. Sonnet, final prompt, r14
-P15. Sonnet, final prompt, r15
-P16. Sonnet, final prompt, r16
-P17. Sonnet, final prompt, r17
-P18. Sonnet, final prompt, r18
-P19. Sonnet, final prompt, r19
-P20. Sonnet, final prompt, r20
+P1. Haiku, round 5 prompt, r01
+P2. Haiku, round 5 prompt, r02
+P3. Haiku, round 5 prompt, r03
+P4. Haiku, round 5 prompt, r04
+P5. Haiku, round 5 prompt, r05
+P6. Haiku, round 5 prompt, r06
+P7. Haiku, round 5 prompt, r07
+P8. Haiku, round 5 prompt, r08
+P9. Haiku, round 5 prompt, r09
+P10. Haiku, round 5 prompt, r10
+P11. Sonnet, round 5 prompt, r11
+P12. Sonnet, round 5 prompt, r12
+P13. Sonnet, round 5 prompt, r13
+P14. Sonnet, round 5 prompt, r14
+P15. Sonnet, round 5 prompt, r15
+P16. Sonnet, round 5 prompt, r16
+P17. Sonnet, round 5 prompt, r17
+P18. Sonnet, round 5 prompt, r18
+P19. Sonnet, round 5 prompt, r19
+P20. Sonnet, round 5 prompt, r20

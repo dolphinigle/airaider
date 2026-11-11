@@ -10,13 +10,18 @@ import type { AiPrompt } from '../types';
 import { hash } from '../../engine/util';
 import { an, arr, gloss, list, num, obj, str, strEnum, type Schema } from './common';
 
-/** D-0548 (Fable, persona-fable-2): the Persona's dealt first word. Cheap models vary only on dealt inputs; it is hashed from the
- *  request's own dealt atoms (no new field, no gameplay rng). */
-export const OPEN = ['Wants', 'Fears', 'Loves', 'Hates', 'Sure', 'Needs', 'Thinks', 'Misses'];
-export const personaOpener = (r: RecruitReq): string => OPEN[hash(`${r.ref}:${r.initial}:${r.atom}:persona`) % OPEN.length]!;
+/** D-0548 (Fable, persona-fable-3): the Persona's dealt shape, a pair of openers, or one opener for a one-sentence card ('' second).
+ *  Cheap models vary only on dealt inputs; it is hashed from the request's own dealt atoms (no new field, no gameplay rng). */
+export const SHAPES: [string, string][] = [
+  ['Wants', 'Thinks'], ['Sure', 'Once'], ['Loves', 'Distrusts'], ['Misses', 'Wants'],
+  ['Thinks', 'Proud of'], ['Hates', 'Treasures'], ['Needs', 'Never forgave'], ['Proud of', 'Fears'],
+  ['Trusts', 'Lost'], ['Wants', ''], ['Sure', ''], ['Loves', ''],
+];
+export const personaShape = (r: RecruitReq): [string, string] => SHAPES[hash(`${r.ref}:${r.initial}:${r.atom}:persona`) % SHAPES.length]!;
 
 export function recruitPrompt(r: RecruitReq): AiPrompt {
-  const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`;
+  const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`, [a, b] = personaShape(r);
+  const shape = b ? `two short sentences, under twenty-five words, the first starting "${a}", the second "${b}"` : `one short sentence, under fifteen words, starting "${a}"`;
   const lines = [
     `A character's card: ${an(who)}, once ${an(r.background.toLowerCase())}.`,
     `Traits: ${list(r.traits) || 'none'}.`,
@@ -44,14 +49,14 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     `room: the style they prefer for their room, from: ${list(r.styles)}.`,
     `background: their exact former trade in one or two words, a specific kind of ${r.background.toLowerCase()}.`,
     `name: a given name that fits them, starting with ${r.initial}.`,
-    `persona: two short sentences, under twenty-five words, starting "${personaOpener(r)}": what they want, fear or think inside, not what they do. Kind traits give a kind inner life with a small worry, harsh traits a harsh one, mixed traits a tug between them.`,
+    `persona: ${shape}: who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.`,
     'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting" or "formal, polite".',
     `speechExamples: ${num(P.ai.speechExamples)} plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist."${r.quirk ? ' Exactly one of them shows the quirk; the other is plain.' : ''}`,
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.',
     'Bio and speech fit in a hundred forty characters. Examples from other characters:',
-    'Persona (Kind, Diligent): Loves a full table and a job done right. Worries that she is too soft for this work.',
-    'Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Hates anyone who pities the weak.',
-    "Persona (Craven, Kind): Fears pain more than anything, his own or anyone else's. Wishes he were braver.",
+    'Persona (Kind, Diligent): Loves a full table and a job done right.',
+    'Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Once sold a partner for a horse and never looked back.',
+    'Persona (Brave, Greedy): Wants the hardest fight and the biggest share. Thinks most people give up too early.',
     'Bio: A veteran mercenary who spent his career defending the town and training younger fighters.',
     'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
   );

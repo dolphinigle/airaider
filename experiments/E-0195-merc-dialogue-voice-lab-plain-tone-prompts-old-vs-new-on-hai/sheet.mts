@@ -49,9 +49,9 @@ const items = [
   ...STOCK.map(x => ({ ...x, source: 'stock line (engine/quest/dialogue.ts)' })),
 ];
 const shuffled = order(items, x => `${x.source}:${x.text}`);
-// personas: round 4's cards (the final prompts, D-0548 items 8 and 9; the model's own persona text, also when the 140-character
+// personas: round 5's cards (Fable's dealt shapes, D-0548 item 8; the model's own persona text, also when the 180-character
 // check rejected it, which key.md marks), r01-r10 from Haiku and r11-r20 from Sonnet, with their traits
-const r2 = JSON.parse(readFileSync(new URL('samples/r4-cards.json', root), 'utf8')) as Record<string, { id: string; name: string; persona: string; personaRaw: string; speech: string; speechExamples: string[]; traits: string[] }[]>;
+const r2 = JSON.parse(readFileSync(new URL('samples/r5-cards.json', root), 'utf8')) as Record<string, { id: string; name: string; persona: string; personaRaw: string; speech: string; speechExamples: string[]; traits: string[] }[]>;
 const personas = [...r2.haiku!.slice(0, 10).map(c => ({ c, src: 'Haiku' })), ...r2.sonnet!.slice(10, 20).map(c => ({ c, src: 'Sonnet' }))];
 
 const sheet = [
@@ -73,7 +73,7 @@ const key = [
   '',
   ...shuffled.map((x, i) => `${i + 1}. ${x.source}`),
   '',
-  ...personas.map(({ c, src }, i) => `P${i + 1}. ${src}, final prompt, ${c.id}${c.persona ? '' : `, persona REJECTED by the 140-character check (${c.personaRaw.length})`}`),
+  ...personas.map(({ c, src }, i) => `P${i + 1}. ${src}, round 5 prompt, ${c.id}${c.persona ? '' : `, persona REJECTED by the 180-character check (${c.personaRaw.length})`}`),
   '',
 ].join('\n');
 writeFileSync(new URL('sheet.md', root), sheet);
