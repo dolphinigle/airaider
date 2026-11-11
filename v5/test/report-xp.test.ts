@@ -6,6 +6,7 @@ import { describe, expect, it } from 'vitest';
 import { P, choices, jobOf, newGame, reportComments, step, xpToNext } from '../src/engine';
 import { resolveWeek } from '../src/engine/week';
 import { clone } from '../src/engine/util';
+import { makeBuilding } from '../src/engine/base';
 import type { GameState, ReportXp } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
 
@@ -66,6 +67,7 @@ describe('report XP (D-0540)', () => {
 
   it('a bar newly full this week is about the level-up', () => {
     const s = clone(s0), m = s.roster.mercs.find(x => jobOf(s, x.id))!;
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50; // Food Morale counts (D-0495: unstaffed serves) so Morale is not under 0 whatever the fixture's play built
     m.level = 1; m.xp = xpToNext(m) - 1;            // Lv 2 needs no Morale (P.morale.forLevel[2] is 0)
     resolve(s);
     const x = s.report!.xp![m.id]!;
