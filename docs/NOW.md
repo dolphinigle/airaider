@@ -73,6 +73,17 @@ D-0498's go. **Step A** (commit e6ceaeba, D-0499): `buildingWp(s, name) → { ba
 
 **Pressure stage: tuning round 2 (branch `code/pressure`, D-0526, E-0183):** Morale to reach Lv 10-13 is 18 / 27 / 35 / 42 (was 12 / 21 / 30 / 41) and `wagePerLevel` is 0.06 (was 0.03; Fable's 0.08 overshot wages to 35% of quest pay late and starved late Morale, the gate 49-60%). On seeds 1-8 x 120 and 1-3 x 240: the Morale gate 32-41% in every band from week 61 (20% in weeks 31-60), wages 23-25% of quest pay from week 91, first rung 8/8, deaths 1.0 per 100 weeks, starters 21/24; rungs within 10% on 4 of 8 seeds (85-113%, mean 96%). The WP golden is regenerated (first difference: gold, the first Lv 4+ wage). **Open for the designer:** idle gold over 2000 after week 120 stays at 28% (53% in weeks 211-240): wages cannot sink it, so what gold buys late is a design question; two single whole-roster hungry weeks late (no ladder, no leave). **Open (tuning):** the gate in weeks 31-60 sits under the Lv 9 anchor.
 
+**Pressure stage: held-out re-bench (branch `code/pressure`, E-0189, D-0530):** seeds 111-118 were never tuned on (111-114 x 240, 115-118 x 120, plus the quest, requests and ignore profiles on 111-114 x 120).
+- **Pass:** wages 28% of quest pay after week 120; need chains hold 71-77% of the hands; fighters Morale-walled 10-16%; first rung weeks 2-4 on 7/8; deaths 2.2 per 100 weeks; starters 16/24; every bench pass line for the normal player; the quest spec out-earns spread (817 against 804 a week).
+- **Fail:**
+  - the Morale gate is 22% in weeks 31-60 (the Lv 9 anchor) and 51-52% in weeks 151-240 (late Morale is 68-84 here against 97-136 on the tuning seeds, untraced);
+  - idle gold over 2000 in 18% of weeks after 120 (6% when measured as over 2 weeks of income);
+  - rungs within 10% of the baseline on 6/8 (111 at 76%, 113 at 85%);
+  - the ignore player ahead at week 120 on 2/4 and idle in 19-39% of weeks 31-120.
+- **Fix round, D-0530:** five whole-roster single Hungry weeks (76 merc-weeks) traced to `P.food.fedShare` 0.6 against a two-item Food basket with one item thin. `fedShare` is now 0.5 and the hungry weeks are 0; nothing else moved and the WP golden passes unchanged.
+- **By hand (seed 113):** weeks 1-12 are tight (the Morale gate holds every XP bar from week 3, gold is spent weekly, linen and Medicine run out) with no idle moment. In weeks 100-120 there is always a level-up or a big buy, but many clicks are chores: per-merc unticks of Entertainment goods and milk, about 11 Job moves a week. The warning list repeats the same never-made goods and "3 offers still open on the Contracts board" every week.
+- **Open for the designer:** what gold buys after week 120; whether the late Morale gate at about 51% is the wanted pressure; cutting the per-merc untick for non-Food goods and the warnings that never clear.
+
 **Fable balance review (2026-11-10, advice only):** [design/balance-review-2026-11-10.md](design/balance-review-2026-11-10.md): structure, lever audit, design critique ranked, the re-bench plan after the WP refactor, top unmeasured risks. Its design suggestions (no difficulty arc, a wrong currency line, no growing upkeep, dead rare-skill buildings) wait for the designer's ruling.
 
 ## The balance pass (merged from the night branch, 2026-11-10)

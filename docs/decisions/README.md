@@ -520,4 +520,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0522](D-0522-the-world-level-base-is-5-and-medium-s-part-level-0-97-wp-golden-regenerated-for-the-world-level.md) | The world level's base is 5 (not 4) and medium's part level 0.97 (was 0.94); the WP golden is regenerated for the world level | accepted | claude | 2026-11-11 |
 | [D-0524](D-0524-the-bench-dump-carries-the-tuning-targets-inputs-morale-gate.md) | The bench dump carries the tuning targets' inputs (Morale gate, fighters walled, need-chain hands, hungry mercs, wages, gold, the goal, starters) | accepted | claude | 2026-11-11 |
 | [D-0526](D-0526-morale-forlevel-lv-10-13-18-27-35-42-and-wageperlevel-0-06-tuning-round-2.md) | Morale to reach Lv 10-13 is 18 / 27 / 35 / 42 and wages rise 6% a level (tuning round 2); WP golden regenerated | accepted | claude | 2026-11-11 |
+| [D-0530](D-0530-a-merc-is-fed-at-half-its-food-basket-fedshare-0-5.md) | A merc is fed at half its Food (Drink) basket (P.food.fedShare 0.6 -> 0.5) | accepted | claude | 2026-11-11 |
 <!-- index:end -->
