@@ -112,7 +112,7 @@ describe('loop.md checklist: the week', () => {
     for (const m of s.roster.mercs) m.morale = 999;
     s = by(s, 'end');
     // no need is open at the start: Morale is the traits plus the Food penalty, whatever it was
-    for (const m of s.roster.mercs) expect(m.morale).toBe(m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0) + P.morale.foodPenalty);
+    for (const m of s.roster.mercs) expect(m.morale).toBe(m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0) - P.morale.unmetPenalty.Food!);
   });
 
   it('L14, L15: deep in debt with no need served for weeks, nobody leaves; wages are still paid each week', () => {

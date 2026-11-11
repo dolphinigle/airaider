@@ -189,7 +189,10 @@ export const P = {
     basketQ: 0.15,           // balance.md: units per need, per merc, per week, split across the goods that merc gets (D-0302)
     itemPoints: [1, 2, 3, 4], // balance.md: a served item gives its tier in points
     servicePerWp: 0.4,       // balance.md: service points = need building output × 0.4, added to each served merc's need score (E-0039 r1: was ÷ 4)
-    foodPenalty: -2,         // balance.md: Food at zero −2 (D-0307)
+    // D-0546 (designer 2026-11-11: "it should give negative morale when unfulfilled"): the Morale a merc loses for each basic need its
+    // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others
+    // when the merc got none of their goods (a ration drawn counts as met, D-0451). Medicine is not listed (no penalty).
+    unmetPenalty: { Food: 2, Drink: 2, Hygiene: 1, Clothing: 1 } as Record<string, number>,
     dreadFactor: 2,          // balance.md / D-0299: a dread gives 2 × its item tier and draws 2Q (4Q for two, 2/3 of a merc's 6Q)
     roomRelicPerPoint: 1 / 3, // balance.md: room relic adds slot score ÷ 3 to its merc's Morale (cell: its thrall's Terror)
     // balance.md: Morale needed to reach level L (index L). Every need through T1/2/3/4 ≈ Lv 9/14/18/20 (D-0300). Terror uses it too.

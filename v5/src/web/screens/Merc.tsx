@@ -118,7 +118,7 @@ function LevelBlock({ s, m, lv, send }: { s: GameState; m: Merc; lv?: Choice; se
   const short = g.need != null && g.morale < g.need;
   const moraleTip = [
     g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, g.need != null ? `Lv ${m.level + 1} needs ${num(g.need)}` : 'top level',
-    `${terror ? 'dreads' : 'needs'} ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.food ? ` · no Food ${sign(round1(parts.food))}` : ''}`,
+    `${terror ? 'dreads' : 'needs'} ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.unmet.map(x => ` · no ${x.need} ${sign(round1(x.v))}`).join('')}`,
     terror ? 'Shared: the cells\' dreads serve every thrall alike' : null,
   ];
   const up = g.ready ? levelUpPreview(s, m) : null, d = (ic: string, [a, b]: [number, number]): string => `${ic} ${num(a)} → ${num(b)}`;

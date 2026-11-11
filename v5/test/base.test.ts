@@ -366,7 +366,7 @@ describe('Morale and Terror (B21–B26)', () => {
     for (const m of ms) expect(m.morale).toBeCloseTo(P.morale.itemPoints[0]!); // unstaffed: the goods alone (D-0490, D-0492), no service points
     expect(s.stock.vegetables).toBeCloseTo(100 - 2 * ms.length * P.morale.basketQ);
     s.stock.vegetables = 0; week(s);
-    for (const m of ms) expect(m.morale).toBe(P.morale.foodPenalty); // no Food at all: the penalty
+    for (const m of ms) expect(m.morale).toBe(-P.morale.unmetPenalty.Food!); // no Food at all: the penalty (D-0546: the other needs still met)
   });
   it('B23: the basket is a fixed Q split over the goods a merc gets; a new good raises Morale, not the volume', () => {
     const { s, ms } = fed();

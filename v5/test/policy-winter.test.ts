@@ -122,7 +122,7 @@ describe('W1 review 3 (D-0471): the pinch\'s next source keeps its gold and good
   }, 120_000);
 });
 
-describe('D-0458 review: the Hygiene and Clothing rations are bought once their building stands', () => {
+describe('D-0458 review, D-0546: the Hygiene and Clothing rations are bought, building or not (an unmet need costs Morale)', () => {
   /** Plays the auto-player's picks this week (End week stops it); true when it bought the linen ware. */
   const buysLinen = (laundry: boolean): boolean => {
     let s = newGame({ seed: 1 });
@@ -138,8 +138,8 @@ describe('D-0458 review: the Hygiene and Clothing rations are bought once their 
     }
     return false;
   };
-  it('no Laundry: a short linen ration costs nothing (no Morale before the building, D-0456 item 1), so it is not bought', () => {
-    expect(buysLinen(false)).toBe(false);
+  it('no Laundry: linen out leaves Clothing unmet, −1 Morale a merc (D-0546), so the stall\'s linen is bought', () => {
+    expect(buysLinen(false)).toBe(true);
   });
   it('the Laundry built: linen out costs Clothing Morale, so the stall\'s linen is bought', () => {
     expect(buysLinen(true)).toBe(true);

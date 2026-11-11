@@ -33,6 +33,19 @@ export interface WeekPreview {
   prestige: { before: number; held: number; change: number; inUse: number; sources: Record<string, number>; details: Record<string, PrestigeDetail[]>; dims: { label: string; eff: number }[] };
   goods: { good: string; before: number; made: number; used: number; net: number; after: number }[];
   fed: FedShares;          // D-0426, D-0449: each merc's projected share of its Food and of its Drink basket this week (1 fed; below P.food.fedShare short)
+  unmet: Record<string, string[]>; // D-0546: each basic need this week leaves unmet, and the mercs (names) it leaves unmet
+}
+
+/** D-0546: each basic need left unmet in a state's last consumption (Merc.unmet), with the mercs' names. */
+export function unmetByNeed(st: GameState): Record<string, string[]> {
+  const out: Record<string, string[]> = {};
+  for (const m of st.roster.mercs) for (const need of m.unmet ?? []) (out[need] ??= []).push(m.name);
+  return out;
+}
+/** D-0546: the End week and Week plan line on the needs left unmet this week, or null: "unmet: Drink −2 Morale (Ann, Bo), Hygiene −1 (3 mercs)". */
+export function unmetText(unmet: Record<string, string[]>): string | null {
+  const xs = Object.entries(unmet).filter(([, ns]) => ns.length).map(([need, ns], i) => `${need} −${P.morale.unmetPenalty[need] ?? 0}${i ? '' : ' Morale'} (${ns.length > 2 ? `${ns.length} mercs` : ns.join(', ')})`);
+  return xs.length ? `unmet: ${xs.join(', ')}` : null;
 }
 
 /** The projected copy previewWeek reads (and week/views.ts, which adds setMorale on it): `away` the squad when the plan is full;
@@ -62,7 +75,7 @@ export function projectHome(s: GameState): HomeProjection {
 export function previewWeek(s: GameState): WeekPreview {
   const { projected, fed, wages } = projectHome(s);
   return {
-    fed, wages, gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
+    fed, wages, unmet: unmetByNeed(projected), gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
     prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, details: projected.base.prestige.sourceDetails ?? {}, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
     goods: Object.entries(projected.base.flows).filter(([, f]) => f.made > 1e-9 || f.used > 1e-9).sort(([a], [b]) => a.localeCompare(b)).map(([good, f]) => ({
       good, before: s.stock[good] ?? 0, made: f.made, used: f.used, net: f.made - f.used, after: projected.stock[good] ?? 0,
@@ -283,7 +296,7 @@ function endChoice(s: GameState): Choice {
   const expected = previewWeek(s);
   const p = libraryOpen(s) ? expected.prestige : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = needsShort(s);
   const lessons = lessonNote(s);
-  const hunger = hungerPreview(s, expected), cal = calendarView(s), medicine = medicineNote(s);
+  const hunger = hungerPreview(s, expected), cal = calendarView(s), medicine = medicineNote(s), unmet = unmetText(expected.unmet);
   const notes = [
     ...hunger.filter(h => h.leaving).map(h => `LEAVING: ${h.name} goes if ${h.need} is short this week (${h.streak} short weeks in a row${h.shortNow ? '; this week looks short' : `; this week looks ${h.need === 'Food' ? 'fed' : 'watered'}`})`),
     ...(['Food', 'Drink'] as const).flatMap(n => (hunger.some(h => h.need === n && !h.leaving) ? [`${n === 'Food' ? 'Hungry' : 'Thirsty'}: ${hunger.filter(h => h.need === n && !h.leaving).map(h => h.name).join(', ')}`] : [])),
@@ -292,7 +305,7 @@ function endChoice(s: GameState): Choice {
     ...(idle ? [`${idle} with no Job`] : []),
     ...(lessons ? [lessons] : []),
     ...(unserved.length ? [`NOT SERVED: ${unserved.map(u => `${u.need} (${u.building}: nobody home)`).join(', ')}`] : []),
-    ...(short.length ? [`SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}${x.recipes ? ` (after recipes take ${x.recipes})` : ''}`).join(', ')} (unless this week's work makes it)`] : []),
+    ...(short.length || unmet ? [[short.length ? `SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}${x.recipes ? ` (after recipes take ${x.recipes})` : ''}`).join(', ')} (unless this week's work makes it)` : null, unmet].filter(Boolean).join('; ')] : []),
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];
   return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, medicine, forecast: cal.forecast } };
@@ -324,9 +337,10 @@ export function medicineNote(s: GameState): string | null {
 /**
  * D-0449..D-0451: a need's ration notes for the Needs screen, the same words in both UIs: a basic need whose building is not built
  * or not serving this week (not built, or dark) draws its ration with no Morale; Entertainment has no ration; Food and Drink
- * short weeks make a merc leave; the Medicine shortage. Empty for a need with nothing to say.
+ * short weeks make a merc leave; the Medicine shortage; D-0546: the mercs this week leaves the need unmet for (`unmet`, names: views'
+ * unmetMercs) and their penalty. Empty for a need with nothing to say.
  */
-export function needNotes(s: GameState, need: string): string[] {
+export function needNotes(s: GameState, need: string, unmet: string[] = []): string[] {
   const bname = NEED_BUILDING[need as keyof typeof NEED_BUILDING], b = s.base.buildings[bname];
   const serves = !!b && b.eff > 0; // D-0495: built and lit; staffed or not
   const out: string[] = [], g = RATION_GOOD[need];
@@ -336,6 +350,7 @@ export function needNotes(s: GameState, need: string): string[] {
   } else if (need === 'Entertainment' && !serves) out.push('no ration (Entertainment only through the Common Room; may be fully off)');
   if (need === 'Food' || need === 'Drink') out.push(`${P.food.leaveAt} short weeks in a row and a merc leaves`);
   else if (need === 'Medicine' && medicineOut(s)) out.push('NO MEDICINE: the wounded stay wounded (D-0451)');
+  if (unmet.length) out.push(`UNMET this week (${need === 'Food' ? 'no Food Morale' : 'none of its goods'}): −${P.morale.unmetPenalty[need] ?? 0} Morale each for ${unmet.length > 3 ? `${unmet.length} mercs` : unmet.join(', ')}`);
   return out;
 }
 

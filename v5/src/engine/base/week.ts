@@ -483,16 +483,26 @@ export const noFed = (): FedShares => ({ Food: {}, Drink: {} });
 export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Record<string, number> {
   const bs = baskets(s), { cover } = shareOut(s, bs, g => s.stock[g] ?? 0);
   for (const [g, c] of Object.entries(cover)) if (c < 1 - EPS) ev.push({ t: 'shortage', good: g, text: `Not enough ${g} for everyone: each gets ${Math.round(c * 100)}% of their share this week.` });
-  for (const u of allUnits(s)) u.needs = {};
+  for (const u of allUnits(s)) { u.needs = {}; if (!u.thrall) u.unmet = Object.keys(P.morale.unmetPenalty); } // a need with no basket is unmet
   if (fed) for (const need of LEAVE_NEEDS) { fed[need] = {}; for (const m of s.roster.mercs) fed[need][m.id] = 0; }
   for (const b of bs) {
     for (const [g, n] of Object.entries(draws(b))) { const x = n * (cover[g] ?? 1); s.stock[g] = Math.max(0, (s.stock[g] ?? 0) - x); flow(s, g, 'used', x); }
     if (!b.ration) b.unit.needs[b.need] = needScore(s, b);
     if (fed && !b.unit.thrall && (LEAVE_NEEDS as readonly string[]).includes(b.need)) fed[b.need as LeaveNeed][b.unit.id] = fedShare(b);
+    if (!b.unit.thrall && isMet(b)) b.unit.unmet = b.unit.unmet!.filter(n => n !== b.need);
   }
   const used: Record<string, number> = {};
   for (const [g, f] of Object.entries(s.base.flows)) if (f.used > 0) used[g] = f.used;
   return used;
+}
+
+/**
+ * D-0546: did a merc's basket meet its need this week? Food: it gives Food Morale (D-0307, D-0456 item 2: the ration alone does not,
+ * as before); any other need: it gives Morale or the merc got some of its goods (a ration drawn counts, D-0451; met free counts).
+ */
+function isMet(b: Basket): boolean {
+  if ((b.unit.needs[b.need] ?? 0) > EPS) return true;
+  return b.need !== 'Food' && (!!b.free || b.items.some(i => i.good && i.cover > EPS));
 }
 
 /**
@@ -541,16 +551,18 @@ export function roomRelicMorale(s: GameState, u: Merc): number {
 
 /**
  * Step 5 (D-0291, D-0299, D-0300): Morale (a thrall's Terror) = the sum of its need (dread) scores + its room relic; mercs add
- * their traits (D-0298) and take the Food penalty at zero Food Morale (D-0307: no other need has one), so a ration eaten before
- * the Mess Hall serves still takes it (D-0456 item 2). moraleLevel = the highest
- * level that score supports (it caps every trained skill, D-0298).
+ * their traits (D-0298) and lose P.morale.unmetPenalty for each basic need this week left unmet (D-0546, consumeNeeds' `unmet`:
+ * Food at zero Food Morale, a ration eaten before the Mess Hall serves included, D-0307, D-0456 item 2; Drink, Hygiene, Clothing
+ * when the merc got none of their goods). moraleLevel = the highest level that score supports (it caps every trained skill, D-0298).
  */
+export const unmetMorale = (m: Merc): { need: string; v: number }[] =>
+  m.thrall ? [] : (m.unmet ?? []).map(need => ({ need, v: -(P.morale.unmetPenalty[need] ?? 0) }));
 export function setMorale(s: GameState, ev: GameEvent[]): void {
   for (const m of allUnits(s)) {
     let v = Object.values(m.needs).reduce((a, b) => a + b, 0) + roomRelicMorale(s, m);
     if (!m.thrall) {
       v += m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0);
-      if (!((m.needs.Food ?? 0) > 0)) v += P.morale.foodPenalty;
+      v += unmetMorale(m).reduce((a, x) => a + x.v, 0);
     }
     m.morale = Math.round(v * 100) / 100;
     const before = m.moraleLevel;

@@ -45,7 +45,7 @@ function head(w: PlanWarning): { icon: string; title: string; tone: 'bad' | 'war
     case 'forecast': return { icon: '❄️', title: w.n ? `${w.n} wk` : 'Winter', tone: 'warn' };
     case 'idle': return { icon: '💤', title: `${w.units?.length ?? 0} idle`, tone: 'warn' };
     case 'unstaffed': return { icon: need, title: `${w.building} empty`, tone: 'bad' };
-    case 'short': return { icon: '📦', title: `${w.goods?.length ?? 0} short`, tone: 'warn' };
+    case 'short': return { icon: '📦', title: w.goods?.length ? `${w.goods.length} short` : 'unmet', tone: 'warn' };
     case 'lesson': return { icon: '🎓', title: 'Paused', tone: 'warn' };
     case 'trainer': return { icon: '🎓', title: 'Free place', tone: 'warn' };
     case 'squad': return { icon: '⚔️', title: `${w.n ?? 0}/${w.of ?? 0}`, tone: 'bad' };

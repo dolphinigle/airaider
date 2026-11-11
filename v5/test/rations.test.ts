@@ -2,7 +2,7 @@
 // Morale before the building (D-0449, D-0451), the floor (D-0450), the Drink leave ladder and no forage grace (D-0449), and the
 // Medicine shortage (D-0451). mercs.md "Food and Drink leave", base.md "Morale: the six needs", loop.md step 2.
 import { describe, expect, it } from 'vitest';
-import { P, RATION_GOOD, choices, estimateQuest, goodsView, hasAccess, medicineOut, needNotes, newGame, previewWeek, rationView, step, stockView, weekPlan } from '../src/engine';
+import { P, RATION_GOOD, choices, estimateQuest, goodsView, hasAccess, medicineOut, moraleSources, needNotes, newGame, previewWeek, rationView, step, stockView, unmetMercs, weekPlan } from '../src/engine';
 import { accessLock, applyBaseCommand, consumeNeeds, makeBuilding, needItems, noFed, setMorale, treeOf } from '../src/engine/base';
 import { MEDICINE_GOODS } from '../src/engine/stock';
 import { startHp } from '../src/engine/fight';
@@ -67,7 +67,8 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     expect(s.roster.mercs.every(m => fed.Food[m.id] === 1 && fed.Drink[m.id] === 1)).toBe(true); // but the mercs are fed and watered
     setMorale(s, ev);
     const m = s.roster.mercs[0]!, traits = m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0);
-    expect(m.morale).toBeCloseTo(traits + P.morale.foodPenalty, 6); // D-0307 as it was: no Food Morale, the penalty
+    expect(m.morale).toBeCloseTo(traits - P.morale.unmetPenalty.Food!, 6); // D-0307 as it was: no Food Morale, the penalty
+    expect(m.unmet).toEqual(['Food']); // D-0546: a ration drawn meets Drink, Hygiene and Clothing (no penalty), not Food
   });
   it('a need with none of its goods in stock draws nothing and leaves the merc short; no stock goes negative', () => {
     const s = newGame({ seed: 2 }), fed = noFed();
@@ -77,6 +78,24 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     expect(s.stock.herbs).toBe(0);
     expect(s.roster.mercs.every(m => fed.Drink[m.id] === 0 && fed.Food[m.id] === 1)).toBe(true);
     expect(Object.values(s.stock).every(x => x >= 0)).toBe(true);
+  });
+  it('D-0546: a basic need whose goods are all out is unmet: each takes its penalty (Medicine none); the Morale list, the Needs notes and End week say so', () => {
+    const s = newGame({ seed: 2 }), ev: GameEvent[] = [];
+    for (const g of ['water', 'wood', 'linen', 'herbs']) s.stock[g] = 0;
+    s.base.flows = {};
+    consumeNeeds(s, ev);
+    setMorale(s, ev);
+    const m = s.roster.mercs[0]!, traits = m.traits.reduce((a, t) => a + (P.morale.traitMorale[t.name] ?? 0), 0), u = P.morale.unmetPenalty;
+    expect(m.unmet).toEqual(['Food', 'Drink', 'Hygiene', 'Clothing']);
+    expect(m.morale).toBeCloseTo(traits - u.Food! - u.Drink! - u.Hygiene! - u.Clothing!, 6);
+    // the screens read the projection of the week as planned (the same stock, all four out)
+    const t = newGame({ seed: 2 });
+    for (const g of ['water', 'wood', 'linen', 'herbs']) t.stock[g] = 0;
+    const rows = moraleSources(t, t.roster.mercs[0]!).rows.filter(r => r.kind === 'penalty');
+    expect(rows.map(r => [r.label, r.value])).toEqual([['No Hygiene', -u.Hygiene!], ['No Clothing', -u.Clothing!], ['No Food', -u.Food!], ['No Drink', -u.Drink!]]);
+    expect(needNotes(t, 'Drink', unmetMercs(t).Drink).some(x => x.startsWith('UNMET this week (none of its goods): −2 Morale each'))).toBe(true);
+    expect(choices({ ...t, screen: { name: 'base' } }).find(c => c.id === 'end')!.label).toContain('unmet: Food −2 Morale');
+    expect(weekPlan(t).warnings.find(w => w.kind === 'short')!.text).toMatch(/unmet: Food −2 Morale \(.*\), Drink −2 \(.*\), Hygiene −1 \(.*\), Clothing −1 \(.*\)/);
   });
   it('Morale counts once the core building stands, staffed or not (D-0495); a worker adds its service points', () => {
     const s = newGame({ seed: 3 });

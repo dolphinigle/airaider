@@ -64,6 +64,7 @@ export interface Merc {
   injuries: Injury[];      // at most 3; the 4th kills (D-0305)
   morale: number;          // last week's Morale (Terror for a thrall) score (D-0291, D-0299)
   needs: Record<string, number>; // last week's score per need (per dread for a thrall): the Needs screen
+  unmet?: string[];        // D-0546: the basic needs last week left unmet (P.morale.unmetPenalty's keys; consumeNeeds sets it, setMorale reads it); mercs only
   moraleLevel: number;     // the highest level that score supports: caps every trained skill (D-0298)
   wants: Want[];           // its room's (cell's) relic wants (D-0299)
   roomAsk: RelicType[];    // D-0427: the Type(s) its room's (a thrall's cell's) relic slot takes, "A or B"; dealt when made (D-0431)
