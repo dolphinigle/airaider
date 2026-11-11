@@ -1,0 +1,96 @@
+=== system
+You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a wolfkin woman, once an artisan.
+Traits: Fickle, Craven.
+Speech quirk: often ends a line with ", friend".
+They already know Doctor (wounds and sickness), Lore (old writing and riddles).
+They fight with Polearm (a spear or halberd).
+skins: for the fighting style above, the name their card shows beside it, one or two plain words: their weapon.
+room: the style they prefer for their room, from: Medieval, Tribal, Classical.
+background: their exact former trade in one or two words, a specific kind of artisan.
+name: a given name that fits them, starting with Go.
+persona: two short sentences, under twenty-five words, starting "Sure": what they want, fear or think inside, not what they do. Kind traits give a kind inner life with a small worry, harsh traits a harsh one, mixed traits a tug between them.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting" or "formal, polite".
+speechExamples: two plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist." Exactly one of them shows the quirk; the other is plain.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Persona (Kind, Diligent): Loves a full table and a job done right. Worries that she is too soft for this work.
+Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Hates anyone who pities the weak.
+Persona (Craven, Kind): Fears pain more than anything, his own or anyone else's. Wishes he were braver.
+Bio: A veteran mercenary who spent his career defending the town and training younger fighters.
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "skins",
+  "room",
+  "background",
+  "name",
+  "persona",
+  "speech",
+  "speechExamples",
+  "bio"
+ ],
+ "properties": {
+  "skins": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "skill",
+     "skin"
+    ],
+    "properties": {
+     "skill": {
+      "type": "string",
+      "enum": [
+       "Polearm"
+      ]
+     },
+     "skin": {
+      "type": "string"
+     }
+    }
+   },
+   "minItems": 1,
+   "maxItems": 1
+  },
+  "room": {
+   "type": "string",
+   "enum": [
+    "Medieval",
+    "Tribal",
+    "Classical"
+   ]
+  },
+  "background": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "persona": {
+   "type": "string"
+  },
+  "speech": {
+   "type": "string"
+  },
+  "speechExamples": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "bio": {
+   "type": "string"
+  }
+ }
+}

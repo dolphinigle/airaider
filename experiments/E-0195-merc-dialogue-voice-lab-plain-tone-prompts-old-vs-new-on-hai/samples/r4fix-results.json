@@ -1,0 +1,68 @@
+{
+  "haiku": {
+    "startsDealt": 20,
+    "within180": 20,
+    "underWords25": 20,
+    "twoSentencesOrFewer": 20,
+    "labels": [],
+    "soClauses": [],
+    "maxChars": 129,
+    "kept": 20,
+    "personas": [
+      "r01 [Patient, Fickle, Diligent] harsh: Fickle open=Fears 123c 23w 2s | Fears she will slip back into stealing, yet wants a settled life. Thinks her patience is the only honest thing left in her.",
+      "r02 [Chaste, Reckless] harsh: Reckless open=Fears 129c 23w 2s | Fears her reckless streak will get her killed before she repays her debts. Wants a quiet life of stone, but keeps picking fights.",
+      "r03 [Craven] harsh: Craven open=Fears 108c 20w 2s | Fears that his nerve will fail when it matters most. Wants to see every danger coming before it reaches him.",
+      "r04 [Greedy] harsh: Greedy open=Wants 100c 19w 2s | Wants a fortune big enough to buy back her family's name. Fears that others see only a hungry beast.",
+      "r05 [Proud, Fickle] harsh: Proud, Fickle open=Hates 102c 20w 2s | Hates being called a mule by men who never lifted stone. Fears he cannot keep one crew or one promise.",
+      "r06 [Quiet, Honest, Proud] harsh: Proud open=Misses 126c 24w 2s | Misses the quiet of the temple but still believes the road will turn kind. Fears his pride will keep him from asking for help.",
+      "r07 [Kind, Lazy, Quiet] harsh: Lazy open=Misses 102c 19w 2s | Misses the calm of honest work with cloth and stone. Fears his old hands will never forget the poison.",
+      "r08 [Deceitful, Brave, Fickle] harsh: Deceitful, Fickle open=Wants 123c 24w 2s | Wants a quiet life far from the wars she served. Fears her courage is only luck, and she will betray anyone who trusts her.",
+      "r09 [Cruel, Brave] harsh: Cruel open=Wants 93c 17w 2s | Wants a heavy purse and nobody's pity. Fears her bravery is only cruelty dressed up as nerve.",
+      "r10 [Gregarious, Proud] harsh: Proud open=Wants 118c 23w 2s | Wants a crowd that cheers his name and rank no one disputes. Fears the cheering stops and he goes back to the orchard.",
+      "r11 [Greedy, Proud] harsh: Greedy, Proud open=Sure 121c 21w 2s | Sure that gold and respect are the only things worth chasing. Fears being seen as hungry, weak, or someone else's errand.",
+      "r12 [Craven, Diligent, Zealous] harsh: Craven open=Fears 118c 21w 2s | Fears her nerve will break when the blades come out. Wants to prove that honest, hard work still counts for something.",
+      "r13 [Gregarious, Stubborn, Reckless] harsh: Reckless open=Thinks 101c 19w 2s | Thinks the company is her family, and she will not lose it. Fears her temper will get someone killed.",
+      "r14 [Greedy, Proud, Quiet] harsh: Greedy, Proud open=Needs 115c 20w 2s | Needs enough coin to never be laughed at again. Fears the crowd's laughter has followed him into every fight since.",
+      "r15 [Diligent, Humble] pleasant open=Misses 112c 21w 2s | Misses the quiet woods of her old trade. Fears her clumsy hands will get someone killed, yet hopes for the best.",
+      "r16 [Temperate] pleasant open=Misses 107c 20w 2s | Misses the calm of the forge, where heat had a purpose. Fears his patience will snap before a bargain ends.",
+      "r17 [Temperate, Proud, Reckless] harsh: Proud, Reckless open=Sure 111c 22w 2s | Sure she is the steady one, and wants the others to see it. Fears her pride will someday outrun her good sense.",
+      "r18 [Diligent, Humble] pleasant open=Hates 102c 20w 2s | Hates the blood money that paid for his roof. Fears that good work will never wash the old stains off.",
+      "r19 [Cruel, Humble, Wrathful] harsh: Cruel, Wrathful open=Wants 104c 20w 2s | Wants peace, but only wounds ever feel honest. Fears that her cruelty is the one true thing left in her.",
+      "r20 [Quiet, Reckless] harsh: Reckless open=Needs 116c 21w 2s | Needs to feel useful again after losing the farm. Fears that his hope will get him killed before he proves anything."
+    ]
+  },
+  "sonnet": {
+    "startsDealt": 20,
+    "within180": 20,
+    "underWords25": 20,
+    "twoSentencesOrFewer": 20,
+    "labels": [],
+    "soClauses": [
+      "r02"
+    ],
+    "maxChars": 124,
+    "kept": 20,
+    "personas": [
+      "r01 [Patient, Fickle, Diligent] harsh: Fickle open=Fears 107c 21w 2s | Fears she will never be done running from her old life. Wants one quiet place, but expects it to slip away.",
+      "r02 [Chaste, Reckless] harsh: Reckless open=Fears 95c 18w 2s | Fears being called small, so she dares every fight. Wants no one close enough to see her scars.",
+      "r03 [Craven] harsh: Craven open=Fears 111c 20w 2s | Fears every blade, every beast, and every road past the last village. Sees too much to believe he will survive.",
+      "r04 [Greedy] harsh: Greedy open=Wants 119c 21w 2s | Wants every coin and favor she can spot before others do. Fears her sharp eyes will someday find nothing worth keeping.",
+      "r05 [Proud, Fickle] harsh: Proud, Fickle open=Hates 94c 20w 2s | Hates being told what to do, yet never keeps one want for long. Fears he is only a hired back.",
+      "r06 [Quiet, Honest, Proud] harsh: Proud open=Misses 109c 19w 2s | Misses the cloister's quiet mornings and believes better days are coming. Is too proud to admit he is lonely.",
+      "r07 [Kind, Lazy, Quiet] harsh: Lazy open=Misses 116c 21w 2s | Misses long, quiet afternoons with nothing to do. Worries that a little kindness now can never make up for the dead.",
+      "r08 [Deceitful, Brave, Fickle] harsh: Deceitful, Fickle open=Wants 101c 19w 2s | Wants to be forgiven for the lies she told to stay alive. Thinks nothing lasts, herself least of all.",
+      "r09 [Cruel, Brave] harsh: Cruel open=Wants 90c 17w 2s | Wants to see every weak thing pay for its softness. Thinks fear is only a coward's excuse.",
+      "r10 [Gregarious, Proud] harsh: Proud open=Wants 124c 24w 2s | Wants every camp fire to ring with praise for his shots. Fears that without his name being known, he was only ever a farmer.",
+      "r11 [Greedy, Proud] harsh: Greedy, Proud open=Sure 104c 21w 2s | Sure she is owed more than she was ever paid. Hates being thought a mere helper, and will not be pitied.",
+      "r12 [Craven, Diligent, Zealous] harsh: Craven open=Fears 102c 20w 2s | Fears the dark and the next blow, yet clings to her faith. Believes duty done well will keep her safe.",
+      "r13 [Gregarious, Stubborn, Reckless] harsh: Reckless open=Thinks 123c 23w 2s | Thinks no one should face the dark alone, and a crowd is the best prayer. Fears her stubborn pride will get friends killed.",
+      "r14 [Greedy, Proud, Quiet] harsh: Greedy, Proud open=Needs 92c 18w 2s | Needs coin in hand to feel safe. Cannot bear being pitied for his scars or laughed at again.",
+      "r15 [Diligent, Humble] pleasant open=Misses 106c 20w 2s | Misses the quiet hunt, when her eyes alone fed the clan. Fears her clumsy hands will cost a friend dearly.",
+      "r16 [Temperate] pleasant open=Misses 120c 23w 2s | Misses the ring of the anvil and a day of honest work. Worries that staying calm will cost him when others strike first.",
+      "r17 [Temperate, Proud, Reckless] harsh: Proud, Reckless open=Sure 93c 18w 2s | Sure her learning is worth more than any blade. Fears a quiet life will bury her name unread.",
+      "r18 [Diligent, Humble] pleasant open=Hates 91c 16w 2s | Hates idle hands and crooked seams. Worries he is only useful while his old strength lasts.",
+      "r19 [Cruel, Humble, Wrathful] harsh: Cruel, Wrathful open=Wants 115c 22w 2s | Wants to be punished for what she has done, yet makes others bleed first. Believes she is too ruined for any mercy.",
+      "r20 [Quiet, Reckless] harsh: Reckless open=Needs 108c 22w 2s | Needs to feel the world will not break him again. Fears quiet days, when his mind turns to the farm he lost."
+    ]
+  }
+}

@@ -2,7 +2,10 @@ import { describe, expect, it } from 'vitest';
 import { aiRequests, checkReply, newGame, planRunRequest, rewardComment, step, type GameEvent, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
 import { dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
-import { applyAiText } from '../src/engine/text';
+import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
+import { QUIRKS } from '../src/engine/text/atoms';
+import { OPEN, personaOpener, recruitPrompt } from '../src/ai/prompts/recruit';
+import { P } from '../src/engine/params';
 import { clone } from '../src/engine/util';
 
 function game(solo = false) {
@@ -24,9 +27,11 @@ describe('D-0358 sparse dialogue', () => {
     expect(new Set(Array.from({ length: 20 }, (_, i) => JSON.stringify(dialogueNodes(i, 'q9', 6)))).size).toBeGreaterThan(1);
   });
 
-  it('accepts short reactions and rejects multiple utterances, markup and long bubbles', () => {
-    for (const line of ['Ouch!', 'Huh?', 'Ow...', 'You sound surprised.', 'Hm']) expect(shortUtterance(line)).toBe(line);
-    for (const line of ['Ouch! That hurt.', 'Ouch!That hurt.', 'Stop. Wait.', '<b>Ouch!</b>', 'I took 5 damage.', 'one two three four five six seven eight nine ten eleven twelve thirteen']) expect(shortUtterance(line)).toBeNull();
+  it('accepts short reactions, two short sentences (D-0548) and strips wrapping quotes; rejects markup, digits and long bubbles', () => {
+    for (const line of ['Ouch!', 'Huh?', 'Ow...', 'You sound surprised.', 'Hm', 'Done. Pay me.', 'Well… fine.', 'Ouch! That hurt.']) expect(shortUtterance(line)).toBe(line);
+    expect(shortUtterance('"Done. Pay me."')).toBe('Done. Pay me.');
+    expect(shortUtterance('Stay close, Isolde.')).toBe('Stay close, Isolde.'); // another merc's first name is fine (D-0548)
+    for (const line of ['<b>Ouch!</b>', 'I took 5 damage.', 'one two three four five six seven eight nine ten eleven', 'Absolutely extraordinarily unbelievable circumstances, honestly, truly']) expect(shortUtterance(line)).toBeNull();
   });
 
   it('old active saves gain speech without changing gameplay RNG or effects', () => {
@@ -76,11 +81,13 @@ describe('D-0358 sparse dialogue', () => {
     const s = game(), req = aiRequests(s).find(r => r.kind === 'run') as RunReq;
     const run = s.quest.run!, idx = req.speaking!.at(-1)!, k = `n${idx + 1}`;
     const before = clone(run.dialogue![idx]);
-    const out = { [k]: { before: [{ speaker: run.squad[0], text: 'Ouch! That hurt.' }], win: [{ speaker: run.squad[0], text: 'Ouch!' }] } };
+    const out = { [k]: { before: [{ speaker: run.squad[0], text: 'I took 5 damage.' }], win: [{ speaker: run.squad[0], text: 'Ouch!' }] } };
     const rng = [...s.rng];
     applyAiText(s, { t: 'aiText', id: req.id, out }, []);
     expect(run.dialogue![idx]!.before).toEqual(before!.before);
     expect(run.dialogue![idx]!.win?.[0]?.text).toBe('Ouch!');
+    const other = s.roster.mercs.find(m => m.id === run.squad[1])!.name.split(' ')[0]!, named = `Good work, ${other}.`;
+    expect(checkReply(req, { [k]: { win: [{ speaker: run.squad[0], text: named }] } }).ok[`${k}.win`]).toEqual([{ speaker: run.squad[0], text: named }]);
     expect(s.rng).toEqual(rng);
     run.at = idx + 1;
     const saved = clone(run.dialogue);
@@ -95,10 +102,16 @@ describe('D-0358 sparse dialogue', () => {
     const checked = checkReply(req, { speech: '', speechExample: 'Ouch!' });
     expect(checked.ok.speech).toBe('');
     expect(checked.ok.speechExample).toBe('Ouch!');
-    expect(checkReply(req, { speechExample: 'Ouch! Stop that.' }).bad).toContain('speechExample');
+    expect(checkReply(req, { speechExample: 'I took 5 damage.' }).bad).toContain('speechExample');
+    // D-0548: a Persona may run to P.ai.personaChars (the belief and its flaw), one character more fails
+    const persona = (n: number): string => 'Wants coin'.padEnd(n, 'a');
+    expect(checkReply(req, { persona: persona(P.ai.personaChars) }).ok.persona).toBe(persona(P.ai.personaChars));
+    expect(checkReply(req, { persona: persona(P.ai.personaChars + 1) }).bad).toContain('persona');
     expect(checkReply(req, { speechExamples: ['Ouch!', 'Keep your head down.'] }).ok.speechExamples).toEqual(['Ouch!', 'Keep your head down.']);
-    expect(checkReply(req, { speechExamples: ['Ouch!', 'Ouch!'] }).bad).toContain('speechExamples');
-    expect(checkReply(req, { speechExamples: ['Only one.'] }).bad).toContain('speechExamples');
+    // D-0548: each valid example is kept, deduped; the field fails only when none is valid
+    expect(checkReply(req, { speechExamples: ['Ouch!', 'ouch!'] }).ok.speechExamples).toEqual(['Ouch!']);
+    expect(checkReply(req, { speechExamples: ['Only one.', 'I took 5 damage.'] }).ok.speechExamples).toEqual(['Only one.']);
+    expect(checkReply(req, { speechExamples: ['<b>No</b>', 'I took 5 damage.'] }).bad).toContain('speechExamples');
   });
 
   it('the planned run call matches the departure request, and is never queued (designer 2026-11-09)', () => {
@@ -115,10 +128,10 @@ describe('D-0358 sparse dialogue', () => {
   it('Reward comments: one per living merc, stock lines without the AI, the AI line once it lands, never a number changed', () => {
     const s = game(), run = s.quest.run!, req = aiRequests(s).find(r => r.kind === 'run') as RunReq, [a, b, c] = run.squad;
     const twin = clone(s);
-    const out = { reward: { [a!]: { win: 'Drinks on me tonight.', loss: 'We walked in blind.' }, [b!]: { win: 'Ouch! That hurt.', loss: 'Next time.' } } };
+    const out = { reward: { [a!]: { win: 'Drinks on me tonight.', loss: 'We walked in blind.' }, [b!]: { win: 'I took 5 damage.', loss: 'Next time.' } } };
     const checked = checkReply(req, out);
     expect(checked.ok[`reward.${a}.win`]).toBe('Drinks on me tonight.');
-    expect(checked.bad).toContain(`reward.${b}.win`); // two utterances: the stock line stays
+    expect(checked.bad).toContain(`reward.${b}.win`); // a digit: the stock line stays
     applyAiText(s, { t: 'aiText', id: req.id, out }, []);
     expect(rewardComment(s, run, a!)).toBeNull(); // no result yet
     for (let i = 0; i < 12 && !run.result; i++) { advanceRun(s, []); advanceRun(twin, []); }
@@ -143,5 +156,73 @@ describe('D-0358 sparse dialogue', () => {
     const net = s.report!.net!;
     expect(net).toBeTruthy();
     for (const g of new Set([...Object.keys(stock0), ...Object.keys(s.stock)])) expect(net[g] ?? 0).toBeCloseTo((s.stock[g] ?? 0) - (stock0[g] ?? 0), 6);
+  });
+
+  it('D-0548: the Persona opens with a dealt word, hashed from the request, the same on a rerun, varied across recruits', () => {
+    const seen = new Set<string>();
+    for (let seed = 1; seed <= 20; seed++) for (const r of aiRequests(newGame({ seed }))) {
+      if (r.kind !== 'recruit') continue;
+      const w = personaOpener(r);
+      expect(OPEN).toContain(w);
+      expect(recruitPrompt(r).user).toContain(`starting "${w}"`);
+      expect(personaOpener(aiRequests(newGame({ seed })).find(x => x.id === r.id) as typeof r)).toBe(w);
+      seen.add(w);
+    }
+    expect(seen.size).toBe(OPEN.length);
+  });
+  describe('D-0548 rare speech quirks (engine-dealt, hashed)', () => {
+    it('about one recruit in ten is dealt a quirk from the table, the same on a rerun, with no rng drawn', () => {
+      let dealt = 0, total = 0;
+      for (let seed = 1; seed <= 100; seed++) {
+        const s = newGame({ seed }), rng = [...s.rng];
+        for (const r of aiRequests(s)) if (r.kind === 'recruit') { total++; if (r.quirk) { dealt++; expect(QUIRKS).toContain(r.quirk); } }
+        s.ai.requests = []; recruitRequest(s, s.roster.mercs[0]!, true);
+        expect((aiRequests(newGame({ seed })).find(r => r.ref === s.roster.mercs[0]!.id) as { quirk?: string }).quirk).toBe((aiRequests(s)[0] as { quirk?: string }).quirk);
+        expect(s.rng).toEqual(rng);
+      }
+      expect(dealt / total).toBeGreaterThan(P.ai.quirkChance / 2);
+      expect(dealt / total).toBeLessThan(P.ai.quirkChance * 2);
+    });
+    it('the reply stores the tone words with the quirk after a semicolon; no quirk keeps the tone as written', () => {
+      const s = newGame({ seed: 7 }), req = aiRequests(s).find(r => r.kind === 'recruit')!;
+      if (req.kind !== 'recruit') throw new Error('no recruit request');
+      const m = s.roster.mercs.find(x => x.id === req.ref)!;
+      applyAiText(s, { t: 'aiText', id: req.id, out: { speech: 'gruff, dry' } }, []);
+      expect(m.speech).toBe(req.quirk ? `gruff, dry; ${req.quirk}` : 'gruff, dry');
+      const t = newGame({ seed: 7 }), q = { ...(aiRequests(t).find(r => r.kind === 'recruit')!), quirk: QUIRKS[0]! };
+      t.ai.requests = [q];
+      applyAiText(t, { t: 'aiText', id: q.id, out: { speech: 'gruff, dry' } }, []);
+      expect(t.roster.mercs.find(x => x.id === q.ref)!.speech).toBe(`gruff, dry; ${QUIRKS[0]}`);
+    });
+    it('the run call sees a merc\'s quirk on about one quest in quirkEvery, the tone words on the rest', () => {
+      const quirk = 'calls everyone "boss"';
+      let kept = 0, cut = 0;
+      for (let seed = 1; seed <= 30; seed++) {
+        const s = newGame({ seed });
+        for (const m of s.roster.mercs) m.speech = `blunt; ${quirk}`;
+        s.quest.plan = { quest: s.quest.board[0]!.id, squad: s.roster.mercs.slice(0, s.quest.board[0]!.size).map(m => m.id) };
+        for (const p of planRun(s)?.party ?? []) {
+          expect(p.speech).toBe(quirkSpeech(`blunt; ${quirk}`, `${s.seed}:${s.quest.board[0]!.id}:${p.id}:quirk`));
+          if (p.speech.includes(';')) kept++; else { expect(p.speech).toBe('blunt'); cut++; }
+        }
+      }
+      expect(kept).toBeGreaterThan(0);
+      expect(kept).toBeLessThan(cut);
+    });
+    it('the report keeps a merc\'s quirk on about one week in quirkEvery, the tone words on the rest', () => {
+      const s = game(), quirk = 'calls everyone "boss"';
+      for (const m of s.roster.mercs) m.speech = `blunt; ${quirk}`;
+      s.report = { week: 1, quest: null, bubbles: [], work: [] } as unknown as typeof s.report;
+      let kept = 0, cut = 0;
+      for (let week = 1; week <= 30; week++) {
+        s.report!.week = week; s.ai.requests = [];
+        reportRequest(s);
+        const req = aiRequests(s).find(r => r.kind === 'report');
+        if (req?.kind !== 'report') continue;
+        for (const x of req.speakers) if (x.who.endsWith(`(blunt; ${quirk})`)) kept++; else { expect(x.who).toMatch(/\(blunt\)$/); cut++; }
+      }
+      expect(kept).toBeGreaterThan(0);
+      expect(kept).toBeLessThan(cut);
+    });
   });
 });

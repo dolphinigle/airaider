@@ -1,0 +1,833 @@
+{
+  "recruits": [
+    {
+      "id": "r01",
+      "req": "recruit:s101:m1",
+      "race": "dragonkin",
+      "gender": "woman",
+      "background": "Thief",
+      "traits": [
+        "Clever",
+        "Short",
+        "Sharp-eyed",
+        "Patient",
+        "Fickle",
+        "Diligent",
+        "Depressive"
+      ],
+      "personality": [
+        "Patient",
+        "Fickle",
+        "Diligent"
+      ]
+    },
+    {
+      "id": "r02",
+      "req": "recruit:s101:m2",
+      "race": "elf",
+      "gender": "woman",
+      "background": "Artisan",
+      "traits": [
+        "Short",
+        "Scarred",
+        "Chaste",
+        "Reckless"
+      ],
+      "personality": [
+        "Chaste",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r03",
+      "req": "recruit:s101:m3",
+      "race": "dragonkin",
+      "gender": "man",
+      "background": "Scholar",
+      "traits": [
+        "Sharp-eyed",
+        "Craven"
+      ],
+      "personality": [
+        "Craven"
+      ]
+    },
+    {
+      "id": "r04",
+      "req": "recruit:s102:m1",
+      "race": "wolfkin",
+      "gender": "woman",
+      "background": "Noble",
+      "traits": [
+        "Sharp-eyed",
+        "Greedy"
+      ],
+      "personality": [
+        "Greedy"
+      ]
+    },
+    {
+      "id": "r05",
+      "req": "recruit:s102:m2",
+      "race": "wolfkin",
+      "gender": "man",
+      "background": "Laborer",
+      "traits": [
+        "Proud",
+        "Fickle"
+      ],
+      "personality": [
+        "Proud",
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r06",
+      "req": "recruit:s102:m3",
+      "race": "dragonkin",
+      "gender": "man",
+      "background": "Monk",
+      "traits": [
+        "Quiet",
+        "Honest",
+        "Proud",
+        "Optimist"
+      ],
+      "personality": [
+        "Quiet",
+        "Honest",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r07",
+      "req": "recruit:s103:m1",
+      "race": "orc",
+      "gender": "man",
+      "background": "Assassin",
+      "traits": [
+        "Kind",
+        "Lazy",
+        "Quiet"
+      ],
+      "personality": [
+        "Kind",
+        "Lazy",
+        "Quiet"
+      ]
+    },
+    {
+      "id": "r08",
+      "req": "recruit:s103:m2",
+      "race": "human",
+      "gender": "woman",
+      "background": "Soldier",
+      "traits": [
+        "Scarred",
+        "Deceitful",
+        "Brave",
+        "Fickle",
+        "Depressive"
+      ],
+      "personality": [
+        "Deceitful",
+        "Brave",
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r09",
+      "req": "recruit:s103:m3",
+      "race": "human",
+      "gender": "woman",
+      "background": "Hunter",
+      "traits": [
+        "Fat",
+        "Cruel",
+        "Brave"
+      ],
+      "personality": [
+        "Cruel",
+        "Brave"
+      ]
+    },
+    {
+      "id": "r10",
+      "req": "recruit:s104:m1",
+      "race": "elf",
+      "gender": "man",
+      "background": "Farmer",
+      "traits": [
+        "Gregarious",
+        "Proud"
+      ],
+      "personality": [
+        "Gregarious",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r11",
+      "req": "recruit:s104:m2",
+      "race": "human",
+      "gender": "woman",
+      "background": "Apprentice",
+      "traits": [
+        "Skinny",
+        "Greedy",
+        "Proud"
+      ],
+      "personality": [
+        "Greedy",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r12",
+      "req": "recruit:s104:m3",
+      "race": "catfolk",
+      "gender": "woman",
+      "background": "Laborer",
+      "traits": [
+        "Scarred",
+        "Craven",
+        "Diligent",
+        "Zealous"
+      ],
+      "personality": [
+        "Craven",
+        "Diligent",
+        "Zealous"
+      ]
+    },
+    {
+      "id": "r13",
+      "req": "recruit:s105:m1",
+      "race": "elf",
+      "gender": "woman",
+      "background": "Priest",
+      "traits": [
+        "Gregarious",
+        "Stubborn",
+        "Reckless"
+      ],
+      "personality": [
+        "Gregarious",
+        "Stubborn",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r14",
+      "req": "recruit:s105:m2",
+      "race": "catfolk",
+      "gender": "man",
+      "background": "Entertainer",
+      "traits": [
+        "Scarred",
+        "Greedy",
+        "Proud",
+        "Quiet"
+      ],
+      "personality": [
+        "Greedy",
+        "Proud",
+        "Quiet"
+      ]
+    },
+    {
+      "id": "r15",
+      "req": "recruit:s105:m3",
+      "race": "orc",
+      "gender": "woman",
+      "background": "Hunter",
+      "traits": [
+        "Clumsy",
+        "Strong",
+        "Sharp-eyed",
+        "Diligent",
+        "Humble",
+        "Optimist"
+      ],
+      "personality": [
+        "Diligent",
+        "Humble"
+      ]
+    },
+    {
+      "id": "r16",
+      "req": "recruit:s106:m1",
+      "race": "wolfkin",
+      "gender": "man",
+      "background": "Smith",
+      "traits": [
+        "Temperate"
+      ],
+      "personality": [
+        "Temperate"
+      ]
+    },
+    {
+      "id": "r17",
+      "req": "recruit:s106:m2",
+      "race": "catfolk",
+      "gender": "woman",
+      "background": "Scholar",
+      "traits": [
+        "Temperate",
+        "Proud",
+        "Reckless"
+      ],
+      "personality": [
+        "Temperate",
+        "Proud",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r18",
+      "req": "recruit:s106:m3",
+      "race": "orc",
+      "gender": "man",
+      "background": "Mercenary",
+      "traits": [
+        "Diligent",
+        "Humble"
+      ],
+      "personality": [
+        "Diligent",
+        "Humble"
+      ]
+    },
+    {
+      "id": "r19",
+      "req": "recruit:s107:m1",
+      "race": "wolfkin",
+      "gender": "woman",
+      "background": "Monk",
+      "traits": [
+        "Very Beautiful",
+        "Scarred",
+        "Cruel",
+        "Humble",
+        "Wrathful",
+        "Depressive"
+      ],
+      "personality": [
+        "Cruel",
+        "Humble",
+        "Wrathful"
+      ]
+    },
+    {
+      "id": "r20",
+      "req": "recruit:s107:m2",
+      "race": "wolfkin",
+      "gender": "man",
+      "background": "Farmer",
+      "traits": [
+        "Quiet",
+        "Reckless",
+        "Sanguine"
+      ],
+      "personality": [
+        "Quiet",
+        "Reckless"
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep01-win",
+      "speakers": [
+        {
+          "recruit": "r01",
+          "about": "won the job: Clear the river ford"
+        },
+        {
+          "recruit": "r02",
+          "about": "won the job: Clear the river ford"
+        }
+      ]
+    },
+    {
+      "id": "rep02-loss",
+      "speakers": [
+        {
+          "recruit": "r03",
+          "about": "failed the job: Secure the ash woods"
+        },
+        {
+          "recruit": "r04",
+          "about": "failed the job: Secure the ash woods"
+        },
+        {
+          "recruit": "r05",
+          "about": "had a quiet week at the base"
+        }
+      ]
+    },
+    {
+      "id": "rep03-hardfight",
+      "speakers": [
+        {
+          "recruit": "r06",
+          "about": "barely lived through the job: Hunt in the sunken chapel"
+        },
+        {
+          "recruit": "r07",
+          "about": "barely lived through the job: Hunt in the sunken chapel"
+        }
+      ]
+    },
+    {
+      "id": "rep04-injury",
+      "speakers": [
+        {
+          "recruit": "r08",
+          "about": "came home hurt (broken arm) from Rats at the Ford"
+        },
+        {
+          "recruit": "r09",
+          "about": "won the job: Rats at the Ford"
+        }
+      ]
+    },
+    {
+      "id": "rep05-levelup",
+      "speakers": [
+        {
+          "recruit": "r10",
+          "about": "is ready to grow stronger"
+        },
+        {
+          "recruit": "r11",
+          "about": "worked at the Smithy, making iron and tools"
+        },
+        {
+          "recruit": "r12",
+          "about": "worked at the Farm, making grain"
+        }
+      ]
+    },
+    {
+      "id": "rep06-quiet",
+      "speakers": [
+        {
+          "recruit": "r13",
+          "about": "had a quiet week at the base"
+        },
+        {
+          "recruit": "r14",
+          "about": "had a quiet week at the base"
+        }
+      ]
+    },
+    {
+      "id": "rep07-retreat",
+      "speakers": [
+        {
+          "recruit": "r15",
+          "about": "pulled back from the job: Secure the salt marsh"
+        },
+        {
+          "recruit": "r16",
+          "about": "came home hurt (deep cut) from Secure the salt marsh"
+        },
+        {
+          "recruit": "r17",
+          "about": "is ready to grow stronger"
+        }
+      ]
+    },
+    {
+      "id": "rep08-hungry",
+      "speakers": [
+        {
+          "recruit": "r18",
+          "about": "went without food this week"
+        },
+        {
+          "recruit": "r19",
+          "about": "worked at the Mess Hall, making stew"
+        }
+      ]
+    },
+    {
+      "id": "rep09-levelup-win",
+      "speakers": [
+        {
+          "recruit": "r20",
+          "about": "won the job: Break the bandit camp"
+        },
+        {
+          "recruit": "r01",
+          "about": "is ready to grow stronger"
+        },
+        {
+          "recruit": "r06",
+          "about": "worked at the Mine, making stone and ore"
+        }
+      ]
+    },
+    {
+      "id": "rep10-injury-quiet",
+      "speakers": [
+        {
+          "recruit": "r04",
+          "about": "came home hurt (cracked ribs) from Hunt in the old mill"
+        },
+        {
+          "recruit": "r13",
+          "about": "had a quiet week at the base"
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "id": "run-s201-q4-p2",
+      "title": "Raid the river ford",
+      "nodes": [
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Mining",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": true
+        }
+      ],
+      "speaking": [
+        1,
+        2
+      ],
+      "party": [
+        "r01",
+        "r02"
+      ]
+    },
+    {
+      "id": "run-s202-q5-p3",
+      "title": "Hunt in the river ford",
+      "nodes": [
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Cooking",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Athletics",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": true
+        }
+      ],
+      "speaking": [
+        2,
+        3,
+        4
+      ],
+      "party": [
+        "r03",
+        "r04",
+        "r05"
+      ]
+    },
+    {
+      "id": "run-s203-q6-p1",
+      "title": "Raid the river ford",
+      "nodes": [
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Nature",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Leadership",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": true
+        }
+      ],
+      "speaking": [
+        3,
+        4,
+        5
+      ],
+      "party": [
+        "r06"
+      ]
+    },
+    {
+      "id": "run-s204-q4-p3",
+      "title": "Secure the ash woods",
+      "nodes": [
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Negotiation",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": true
+        }
+      ],
+      "speaking": [
+        0,
+        2
+      ],
+      "party": [
+        "r07",
+        "r08",
+        "r09"
+      ]
+    },
+    {
+      "id": "run-s205-q5-p2",
+      "title": "Escort through the quarry",
+      "nodes": [
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Mining",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Crafting",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": true
+        }
+      ],
+      "speaking": [
+        0,
+        1,
+        4
+      ],
+      "party": [
+        "r10",
+        "r11"
+      ]
+    },
+    {
+      "id": "run-s206-q6-p3",
+      "title": "Escort through the north road",
+      "nodes": [
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Nature",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Athletics",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": true
+        }
+      ],
+      "speaking": [
+        2,
+        3,
+        5
+      ],
+      "party": [
+        "r12",
+        "r13",
+        "r14"
+      ]
+    },
+    {
+      "id": "run-s207-q4-p1",
+      "title": "Hunt in the old mill",
+      "nodes": [
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Leadership",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": true
+        }
+      ],
+      "speaking": [
+        1,
+        2
+      ],
+      "party": [
+        "r15"
+      ]
+    },
+    {
+      "id": "run-s208-q5-p2",
+      "title": "Hunt in the old mill",
+      "nodes": [
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Leadership",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Nature",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": true
+        }
+      ],
+      "speaking": [
+        0,
+        1,
+        4
+      ],
+      "party": [
+        "r16",
+        "r17"
+      ]
+    },
+    {
+      "id": "run-s209-q6-p3",
+      "title": "Hunt in the border fort",
+      "nodes": [
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Negotiation",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Cooking",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "fight",
+          "boss": true
+        }
+      ],
+      "speaking": [
+        2,
+        3,
+        5
+      ],
+      "party": [
+        "r18",
+        "r19",
+        "r20"
+      ]
+    },
+    {
+      "id": "run-s210-q4-p2",
+      "title": "Raid the border fort",
+      "nodes": [
+        {
+          "kind": "fight",
+          "boss": false
+        },
+        {
+          "kind": "check",
+          "skill": "Nature",
+          "endsQuest": false
+        },
+        {
+          "kind": "fight",
+          "boss": true
+        }
+      ],
+      "speaking": [
+        1,
+        2
+      ],
+      "party": [
+        "r02",
+        "r10"
+      ]
+    }
+  ]
+}

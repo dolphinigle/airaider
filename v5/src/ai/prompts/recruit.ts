@@ -7,13 +7,20 @@
 import { P } from '../../engine/params';
 import type { RecruitReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
+import { hash } from '../../engine/util';
 import { an, arr, gloss, list, num, obj, str, strEnum, type Schema } from './common';
+
+/** D-0548 (Fable, persona-fable-2): the Persona's dealt first word. Cheap models vary only on dealt inputs; it is hashed from the
+ *  request's own dealt atoms (no new field, no gameplay rng). */
+export const OPEN = ['Wants', 'Fears', 'Loves', 'Hates', 'Sure', 'Needs', 'Thinks', 'Misses'];
+export const personaOpener = (r: RecruitReq): string => OPEN[hash(`${r.ref}:${r.initial}:${r.atom}:persona`) % OPEN.length]!;
 
 export function recruitPrompt(r: RecruitReq): AiPrompt {
   const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`;
   const lines = [
     `A character's card: ${an(who)}, once ${an(r.background.toLowerCase())}.`,
     `Traits: ${list(r.traits) || 'none'}.`,
+    ...(r.quirk ? [`Speech quirk: ${r.quirk}.`] : []),
     ...(r.known.length ? [`They already know ${list(r.known.map(k => gloss(k)))}.`] : []),
     ...(r.fights.length ? [`They fight with ${list(r.fights.map(k => gloss(k)))}.`] : []),
   ];
@@ -37,16 +44,16 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     `room: the style they prefer for their room, from: ${list(r.styles)}.`,
     `background: their exact former trade in one or two words, a specific kind of ${r.background.toLowerCase()}.`,
     `name: a given name that fits them, starting with ${r.initial}.`,
-    'persona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.',
-    'speech: their phrasing or delivery habit, if distinctive; otherwise empty.',
-    `speechExamples: ${num(P.ai.speechExamples)} different short remarks in their voice, each at most twelve words.`,
+    `persona: two short sentences, under twenty-five words, starting "${personaOpener(r)}": what they want, fear or think inside, not what they do. Kind traits give a kind inner life with a small worry, harsh traits a harsh one, mixed traits a tug between them.`,
+    'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting" or "formal, polite".',
+    `speechExamples: ${num(P.ai.speechExamples)} plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist."${r.quirk ? ' Exactly one of them shows the quirk; the other is plain.' : ''}`,
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.',
-    'Persona, Bio and speech each fit within a hundred forty characters. Style examples from other characters:',
-    'Persona: Acts like a himbo, but is actually very smart underneath.',
-    'Persona: Treats every conversation like a business negotiation, even when flirting.',
-    "Persona: Appoints himself everyone's older brother and sulks when nobody needs him.",
+    'Bio and speech fit in a hundred forty characters. Examples from other characters:',
+    'Persona (Kind, Diligent): Loves a full table and a job done right. Worries that she is too soft for this work.',
+    'Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Hates anyone who pities the weak.',
+    "Persona (Craven, Kind): Fears pain more than anything, his own or anyone else's. Wishes he were braver.",
     'Bio: A veteran mercenary who spent his career defending the town and training younger fighters.',
-    'Bio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.',
+    'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
   );
   Object.assign(props, { room: strEnum(r.styles), background: str, name: str, persona: str, speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str });
   return { name: 'recruit', system: 'You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };

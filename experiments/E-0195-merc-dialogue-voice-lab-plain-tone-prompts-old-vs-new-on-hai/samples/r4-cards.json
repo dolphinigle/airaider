@@ -1,0 +1,1018 @@
+{
+  "haiku": [
+    {
+      "id": "r01",
+      "name": "Elkara",
+      "traits": [
+        "Patient",
+        "Fickle",
+        "Diligent"
+      ],
+      "harsh": [
+        "Fickle"
+      ],
+      "open": "Fears",
+      "persona": "Fears her patience is just cowardice wearing a better coat. Wants to see one job through to the end without walking away.",
+      "personaRaw": "Fears her patience is just cowardice wearing a better coat. Wants to see one job through to the end without walking away.",
+      "speech": "Dry, clipped, wary",
+      "speechExamples": [
+        "Keep your hands where I can see.",
+        "Not my problem. Leave it be."
+      ],
+      "startsDealt": true,
+      "chars": 121,
+      "words": 22,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r02",
+      "name": "Hesper",
+      "traits": [
+        "Chaste",
+        "Reckless"
+      ],
+      "harsh": [
+        "Reckless"
+      ],
+      "open": "Fears",
+      "persona": "Fears her reckless streak will get someone she cares about killed. Wants a clean life, though she has never once managed one.",
+      "personaRaw": "Fears her reckless streak will get someone she cares about killed. Wants a clean life, though she has never once managed one.",
+      "speech": "blunt, curt, dry",
+      "speechExamples": [
+        "Back off. I mean it.",
+        "Say that again. Slower."
+      ],
+      "startsDealt": true,
+      "chars": 125,
+      "words": 22,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r03",
+      "name": "Olvar",
+      "traits": [
+        "Craven"
+      ],
+      "harsh": [
+        "Craven"
+      ],
+      "open": "Fears",
+      "persona": "Fears being caught in a fight he cannot run from. Wants to prove his sharp eyes are worth more than his fear.",
+      "personaRaw": "Fears being caught in a fight he cannot run from. Wants to prove his sharp eyes are worth more than his fear.",
+      "speech": "dry, wary, terse",
+      "speechExamples": [
+        "Not that path. Too many tracks.",
+        "Keep your head down. They are close."
+      ],
+      "startsDealt": true,
+      "chars": 109,
+      "words": 22,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r04",
+      "name": "Umara",
+      "traits": [
+        "Greedy"
+      ],
+      "harsh": [
+        "Greedy"
+      ],
+      "open": "Wants",
+      "persona": "Wants every coin owed to her paid back in full. Fears that someone sharper will take her title and her ledger.",
+      "personaRaw": "Wants every coin owed to her paid back in full. Fears that someone sharper will take her title and her ledger.",
+      "speech": "sharp, clipped, sly",
+      "speechExamples": [
+        "Pay me first. Then we talk.",
+        "This coin is short, friend."
+      ],
+      "startsDealt": true,
+      "chars": 110,
+      "words": 21,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r05",
+      "name": "Tiran",
+      "traits": [
+        "Proud",
+        "Fickle"
+      ],
+      "harsh": [
+        "Proud",
+        "Fickle"
+      ],
+      "open": "Hates",
+      "persona": "Hates being treated as a beast of burden. Fears his pride will one day cost him the work he needs.",
+      "personaRaw": "Hates being treated as a beast of burden. Fears his pride will one day cost him the work he needs.",
+      "speech": "proud, restless, boastful",
+      "speechExamples": [
+        "Tiran will not carry that load.",
+        "Maybe I like this rain, actually."
+      ],
+      "startsDealt": true,
+      "chars": 98,
+      "words": 20,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r06",
+      "name": "Yarek",
+      "traits": [
+        "Quiet",
+        "Honest",
+        "Proud"
+      ],
+      "harsh": [
+        "Proud"
+      ],
+      "open": "Misses",
+      "persona": "Misses the quiet of the mountain temple. Fears his pride will cost him friends, but he still believes honest work wins trust.",
+      "personaRaw": "Misses the quiet of the mountain temple. Fears his pride will cost him friends, but he still believes honest work wins trust.",
+      "speech": "blunt, few words, proud",
+      "speechExamples": [
+        "I said what I saw. Nothing more.",
+        "No. I will not lie to you."
+      ],
+      "startsDealt": true,
+      "chars": 125,
+      "words": 22,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r07",
+      "name": "Harrok",
+      "traits": [
+        "Kind",
+        "Lazy",
+        "Quiet"
+      ],
+      "harsh": [
+        "Lazy"
+      ],
+      "open": "Misses",
+      "persona": "Misses a quiet life with a warm bed and mended cloth. Worries the old killer in him will wake when someone needs help.",
+      "personaRaw": "Misses a quiet life with a warm bed and mended cloth. Worries the old killer in him will wake when someone needs help.",
+      "speech": "Quiet, gentle, slow",
+      "speechExamples": [
+        "Fine. I will fix it.",
+        "Sit down, friend. Rest a while."
+      ],
+      "startsDealt": true,
+      "chars": 118,
+      "words": 23,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r08",
+      "name": "Drenna",
+      "traits": [
+        "Deceitful",
+        "Brave",
+        "Fickle"
+      ],
+      "harsh": [
+        "Deceitful",
+        "Fickle"
+      ],
+      "open": "Wants",
+      "persona": "Wants a clean start away from the men she betrayed. Fears no one will trust her again, and she deserves that.",
+      "personaRaw": "Wants a clean start away from the men she betrayed. Fears no one will trust her again, and she deserves that.",
+      "speech": "Dry, guarded, weary",
+      "speechExamples": [
+        "Fine. Say what you want.",
+        "Don't look at me like that."
+      ],
+      "startsDealt": true,
+      "chars": 109,
+      "words": 21,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r09",
+      "name": "Vesna",
+      "traits": [
+        "Cruel",
+        "Brave"
+      ],
+      "harsh": [
+        "Cruel"
+      ],
+      "open": "Wants",
+      "persona": "Wants the whole camp to fear her more than the wild. Dreads that her courage is just another way of being cruel.",
+      "personaRaw": "Wants the whole camp to fear her more than the wild. Dreads that her courage is just another way of being cruel.",
+      "speech": "Blunt, sneering, few words",
+      "speechExamples": [
+        "Your leg's broke. Walk it off.",
+        "Move, or I move you."
+      ],
+      "startsDealt": true,
+      "chars": 112,
+      "words": 22,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r10",
+      "name": "Lucan",
+      "traits": [
+        "Gregarious",
+        "Proud"
+      ],
+      "harsh": [
+        "Proud"
+      ],
+      "open": "Wants",
+      "persona": "Wants everyone to like him and to be respected above all. Fears that his pride will drive away the friends he loves.",
+      "personaRaw": "Wants everyone to like him and to be respected above all. Fears that his pride will drive away the friends he loves.",
+      "speech": "loud, warm, boasting",
+      "speechExamples": [
+        "I never miss, friend. Watch me.",
+        "Come on, have a drink!"
+      ],
+      "startsDealt": true,
+      "chars": 116,
+      "words": 22,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r11",
+      "name": "Kyla Dredge",
+      "traits": [
+        "Greedy",
+        "Proud"
+      ],
+      "harsh": [
+        "Greedy",
+        "Proud"
+      ],
+      "open": "Sure",
+      "persona": "Sure she is owed more than any lord will pay. Fears the pride she carries is all she will ever own.",
+      "personaRaw": "Sure she is owed more than any lord will pay. Fears the pride she carries is all she will ever own.",
+      "speech": "sharp, boasting, clipped",
+      "speechExamples": [
+        "Pay me first. Then we talk.",
+        "I was the best he ever trained."
+      ],
+      "startsDealt": true,
+      "chars": 99,
+      "words": 21,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r12",
+      "name": "Roska",
+      "traits": [
+        "Craven",
+        "Diligent",
+        "Zealous"
+      ],
+      "harsh": [
+        "Craven"
+      ],
+      "open": "Fears",
+      "persona": "Fears she will freeze when steel is drawn. Wants to prove her devotion is worth more than her nerves.",
+      "personaRaw": "Fears she will freeze when steel is drawn. Wants to prove her devotion is worth more than her nerves.",
+      "speech": "earnest, jumpy, plain",
+      "speechExamples": [
+        "Keep close now, friend.",
+        "Sorry. I will try harder."
+      ],
+      "startsDealt": true,
+      "chars": 101,
+      "words": 19,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r13",
+      "name": "Gorinel",
+      "traits": [
+        "Gregarious",
+        "Stubborn",
+        "Reckless"
+      ],
+      "harsh": [
+        "Reckless"
+      ],
+      "open": "Thinks",
+      "persona": "Thinks she can talk any stubborn fool into a fair deal. Fears her own temper will get her friends killed.",
+      "personaRaw": "Thinks she can talk any stubborn fool into a fair deal. Fears her own temper will get her friends killed.",
+      "speech": "loud, warm, stubborn",
+      "speechExamples": [
+        "Oh, come on, have a drink!",
+        "No. I said no, and I mean it."
+      ],
+      "startsDealt": true,
+      "chars": 105,
+      "words": 20,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r14",
+      "name": "Tarvo",
+      "traits": [
+        "Greedy",
+        "Proud",
+        "Quiet"
+      ],
+      "harsh": [
+        "Greedy",
+        "Proud"
+      ],
+      "open": "Needs",
+      "persona": "Needs coin enough to never fall again, yet hates taking it from anyone who pities him. Fears the crowd's laughter more than any blade.",
+      "personaRaw": "Needs coin enough to never fall again, yet hates taking it from anyone who pities him. Fears the crowd's laughter more than any blade.",
+      "speech": "Dry, clipped, sly",
+      "speechExamples": [
+        "Pay first. Then we talk.",
+        "Don't look at the scars."
+      ],
+      "startsDealt": true,
+      "chars": 134,
+      "words": 24,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r15",
+      "name": "Briska",
+      "traits": [
+        "Diligent",
+        "Humble"
+      ],
+      "harsh": [],
+      "open": "Misses",
+      "persona": "Misses the hunter's life, when her sharp eyes found every mark. Fears her clumsy hands will get someone killed, yet she keeps trying.",
+      "personaRaw": "Misses the hunter's life, when her sharp eyes found every mark. Fears her clumsy hands will get someone killed, yet she keeps trying.",
+      "speech": "Warm, eager, apologetic",
+      "speechExamples": [
+        "Sorry, I dropped the rope again!",
+        "Good news! The tracks lead north."
+      ],
+      "startsDealt": true,
+      "chars": 133,
+      "words": 23,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r16",
+      "name": "Rurik",
+      "traits": [
+        "Temperate"
+      ],
+      "harsh": [],
+      "open": "Misses",
+      "persona": "Misses the quiet forge and the steady work of his old life. Fears the fighting has hardened him into someone he cannot undo.",
+      "personaRaw": "Misses the quiet forge and the steady work of his old life. Fears the fighting has hardened him into someone he cannot undo.",
+      "speech": "calm, plain, dry",
+      "speechExamples": [
+        "Fine. I will carry it.",
+        "Hot iron does not wait for you."
+      ],
+      "startsDealt": true,
+      "chars": 124,
+      "words": 23,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r17",
+      "name": "Noemi",
+      "traits": [
+        "Temperate",
+        "Proud",
+        "Reckless"
+      ],
+      "harsh": [
+        "Proud",
+        "Reckless"
+      ],
+      "open": "Sure",
+      "persona": "Sure she wants a quiet life of study, but pride keeps dragging her into danger. Fears her learning will end in a ditch.",
+      "personaRaw": "Sure she wants a quiet life of study, but pride keeps dragging her into danger. Fears her learning will end in a ditch.",
+      "speech": "Dry, clipped, proud",
+      "speechExamples": [
+        "Hand me the map. I know better.",
+        "Reckless? No, I am simply certain."
+      ],
+      "startsDealt": true,
+      "chars": 119,
+      "words": 23,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r18",
+      "name": "Togrun",
+      "traits": [
+        "Diligent",
+        "Humble"
+      ],
+      "harsh": [],
+      "open": "Hates",
+      "persona": "Hates waste and loud boasting. Worries his plain work will never be enough to earn him a home.",
+      "personaRaw": "Hates waste and loud boasting. Worries his plain work will never be enough to earn him a home.",
+      "speech": "quiet, plain, careful",
+      "speechExamples": [
+        "Fine. I will mend it.",
+        "Sorry, I was slow today."
+      ],
+      "startsDealt": true,
+      "chars": 94,
+      "words": 18,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r19",
+      "name": "Olwen",
+      "traits": [
+        "Cruel",
+        "Humble",
+        "Wrathful"
+      ],
+      "harsh": [
+        "Cruel",
+        "Wrathful"
+      ],
+      "open": "Wants",
+      "persona": "Wants to be forgiven for a sin she still enjoys. Fears her cruelty proves the gods were right to cast her out.",
+      "personaRaw": "Wants to be forgiven for a sin she still enjoys. Fears her cruelty proves the gods were right to cast her out.",
+      "speech": "clipped, bitter, mocking",
+      "speechExamples": [
+        "Fine, boss. Walk ahead.",
+        "Leave the dead where they lie."
+      ],
+      "startsDealt": true,
+      "chars": 110,
+      "words": 22,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r20",
+      "name": "Stovan",
+      "traits": [
+        "Quiet",
+        "Reckless"
+      ],
+      "harsh": [
+        "Reckless"
+      ],
+      "open": "Needs",
+      "persona": "Needs his farm back, though he cannot go home. Fears he is good only at hurting people now.",
+      "personaRaw": "Needs his farm back, though he cannot go home. Fears he is good only at hurting people now.",
+      "speech": "Quiet, blunt, dry",
+      "speechExamples": [
+        "Fine. Stay behind me.",
+        "Rain's coming. Mind the road."
+      ],
+      "startsDealt": true,
+      "chars": 91,
+      "words": 18,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    }
+  ],
+  "sonnet": [
+    {
+      "id": "r01",
+      "name": "Elsbet",
+      "traits": [
+        "Patient",
+        "Fickle",
+        "Diligent"
+      ],
+      "harsh": [
+        "Fickle"
+      ],
+      "open": "Fears",
+      "persona": "Fears that her patience hides only emptiness. Wants one steady place to stay, yet expects to tire of it and leave.",
+      "personaRaw": "Fears that her patience hides only emptiness. Wants one steady place to stay, yet expects to tire of it and leave.",
+      "speech": "dry, quiet, weary",
+      "speechExamples": [
+        "I see the way in.",
+        "Don't count on me staying."
+      ],
+      "startsDealt": true,
+      "chars": 114,
+      "words": 21,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r02",
+      "name": "Helka",
+      "traits": [
+        "Chaste",
+        "Reckless"
+      ],
+      "harsh": [
+        "Reckless"
+      ],
+      "open": "Fears",
+      "persona": "Fears a quiet life of steady hands and nothing to prove. Wants to be seen as dangerous, not delicate.",
+      "personaRaw": "Fears a quiet life of steady hands and nothing to prove. Wants to be seen as dangerous, not delicate.",
+      "speech": "blunt, hasty, dry",
+      "speechExamples": [
+        "Move. I'll take the front.",
+        "Scars are cheaper than waiting."
+      ],
+      "startsDealt": true,
+      "chars": 101,
+      "words": 19,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r03",
+      "name": "Olric",
+      "traits": [
+        "Craven"
+      ],
+      "harsh": [
+        "Craven"
+      ],
+      "open": "Fears",
+      "persona": "Fears every fight will be his last. Wants to prove his mind is worth more than a sword.",
+      "personaRaw": "Fears every fight will be his last. Wants to prove his mind is worth more than a sword.",
+      "speech": "nervous, hushed, precise",
+      "speechExamples": [
+        "Wait, did you hear that?",
+        "Let us not rush in."
+      ],
+      "startsDealt": true,
+      "chars": 87,
+      "words": 18,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r04",
+      "name": "Umara",
+      "traits": [
+        "Greedy"
+      ],
+      "harsh": [
+        "Greedy"
+      ],
+      "open": "Wants",
+      "persona": "Wants every coin she can spot, and keeps count of them. Fears being seen as poor, with no name left to hide behind.",
+      "personaRaw": "Wants every coin she can spot, and keeps count of them. Fears being seen as poor, with no name left to hide behind.",
+      "speech": "sly, clipped, haggling",
+      "speechExamples": [
+        "What is it worth to you?",
+        "I saw that. Pay up."
+      ],
+      "startsDealt": true,
+      "chars": 115,
+      "words": 23,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r05",
+      "name": "Tirak",
+      "traits": [
+        "Proud",
+        "Fickle"
+      ],
+      "harsh": [
+        "Proud",
+        "Fickle"
+      ],
+      "open": "Hates",
+      "persona": "Hates being treated as a common hand. Wants to be admired, but tires of every goal once it is won.",
+      "personaRaw": "Hates being treated as a common hand. Wants to be admired, but tires of every goal once it is won.",
+      "speech": "proud, flighty",
+      "speechExamples": [
+        "Tirak does not carry other men's loads.",
+        "Never mind, I want something else."
+      ],
+      "startsDealt": true,
+      "chars": 98,
+      "words": 20,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r06",
+      "name": "Yarrek",
+      "traits": [
+        "Quiet",
+        "Honest",
+        "Proud"
+      ],
+      "harsh": [
+        "Proud"
+      ],
+      "open": "Misses",
+      "persona": "Misses the quiet of the mountain temple. Believes better days are coming, but fears his pride will not let him ask for help.",
+      "personaRaw": "Misses the quiet of the mountain temple. Believes better days are coming, but fears his pride will not let him ask for help.",
+      "speech": "calm, plain, a little proud",
+      "speechExamples": [
+        "I will carry it myself.",
+        "Tomorrow will be better. Truly."
+      ],
+      "startsDealt": true,
+      "chars": 124,
+      "words": 23,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r07",
+      "name": "Hargo",
+      "traits": [
+        "Kind",
+        "Lazy",
+        "Quiet"
+      ],
+      "harsh": [
+        "Lazy"
+      ],
+      "open": "Misses",
+      "persona": "Misses a warm bed and a quiet hearth with no one to fear. Worries his old victims' ghosts will follow his friends.",
+      "personaRaw": "Misses a warm bed and a quiet hearth with no one to fear. Worries his old victims' ghosts will follow his friends.",
+      "speech": "soft, slow, few words",
+      "speechExamples": [
+        "Mm. Sit down, rest a while.",
+        "No hurry. It will keep."
+      ],
+      "startsDealt": true,
+      "chars": 114,
+      "words": 22,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r08",
+      "name": "Dreya",
+      "traits": [
+        "Deceitful",
+        "Brave",
+        "Fickle"
+      ],
+      "harsh": [
+        "Deceitful",
+        "Fickle"
+      ],
+      "open": "Wants",
+      "persona": "Wants to feel something besides tired, but trusts no one enough to try. Sure every fight is already lost, and lying is easier than hoping.",
+      "personaRaw": "Wants to feel something besides tired, but trusts no one enough to try. Sure every fight is already lost, and lying is easier than hoping.",
+      "speech": "quiet, evasive, bleak",
+      "speechExamples": [
+        "Trust me. I never lie.",
+        "Nothing here is worth dying for."
+      ],
+      "startsDealt": true,
+      "chars": 138,
+      "words": 25,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r09",
+      "name": "Verna",
+      "traits": [
+        "Cruel",
+        "Brave"
+      ],
+      "harsh": [
+        "Cruel"
+      ],
+      "open": "Wants",
+      "persona": "Wants to see every beast and fool bleed for crossing her. Fears nothing, but hates being called slow.",
+      "personaRaw": "Wants to see every beast and fool bleed for crossing her. Fears nothing, but hates being called slow.",
+      "speech": "gruff, mocking, fearless",
+      "speechExamples": [
+        "Move, or I move you.",
+        "Bleed on your own time."
+      ],
+      "startsDealt": true,
+      "chars": 101,
+      "words": 18,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r10",
+      "name": "Lurien",
+      "traits": [
+        "Gregarious",
+        "Proud"
+      ],
+      "harsh": [
+        "Proud"
+      ],
+      "open": "Wants",
+      "persona": "Wants every hall to know his name and cheer it. Fears that without the farm, he is only a loud man with a bow.",
+      "personaRaw": "Wants every hall to know his name and cheer it. Fears that without the farm, he is only a loud man with a bow.",
+      "speech": "warm, loud, boastful",
+      "speechExamples": [
+        "Friends, sit! The first round is mine!",
+        "None shoot an apple better than I."
+      ],
+      "startsDealt": true,
+      "chars": 110,
+      "words": 24,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r11",
+      "name": "Kyra",
+      "traits": [
+        "Greedy",
+        "Proud"
+      ],
+      "harsh": [
+        "Greedy",
+        "Proud"
+      ],
+      "open": "Sure",
+      "persona": "Sure that her skill is worth far more than anyone pays her. Fears going hungry and being laughed at again.",
+      "personaRaw": "Sure that her skill is worth far more than anyone pays her. Fears going hungry and being laughed at again.",
+      "speech": "sharp, haughty, clipped",
+      "speechExamples": [
+        "Pay first, then I talk.",
+        "I am worth twice that."
+      ],
+      "startsDealt": true,
+      "chars": 106,
+      "words": 20,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r12",
+      "name": "Rona",
+      "traits": [
+        "Craven",
+        "Diligent",
+        "Zealous"
+      ],
+      "harsh": [
+        "Craven"
+      ],
+      "open": "Fears",
+      "persona": "Fears the dark tunnels and every blade. Clings to her faith and hard work, hoping the gods will spare her.",
+      "personaRaw": "Fears the dark tunnels and every blade. Clings to her faith and hard work, hoping the gods will spare her.",
+      "speech": "nervous, devout",
+      "speechExamples": [
+        "The gods will see us through, friend.",
+        "Let me check the knots again."
+      ],
+      "startsDealt": true,
+      "chars": 106,
+      "words": 20,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r13",
+      "name": "Goranel",
+      "traits": [
+        "Gregarious",
+        "Stubborn",
+        "Reckless"
+      ],
+      "harsh": [
+        "Reckless"
+      ],
+      "open": "Thinks",
+      "persona": "Thinks the gods only help those who dive in first. Fears her rashness will one day bury someone she loves.",
+      "personaRaw": "Thinks the gods only help those who dive in first. Fears her rashness will one day bury someone she loves.",
+      "speech": "loud, warm, stubborn",
+      "speechExamples": [
+        "Come, sit, drink with me!",
+        "No. We do it my way."
+      ],
+      "startsDealt": true,
+      "chars": 106,
+      "words": 20,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r14",
+      "name": "Tavik",
+      "traits": [
+        "Greedy",
+        "Proud",
+        "Quiet"
+      ],
+      "harsh": [
+        "Greedy",
+        "Proud"
+      ],
+      "open": "Needs",
+      "persona": "Needs to be paid what the crowd once gave freely. Fears that without applause, the scars are all anyone sees.",
+      "personaRaw": "Needs to be paid what the crowd once gave freely. Fears that without applause, the scars are all anyone sees.",
+      "speech": "quiet, curt, proud",
+      "speechExamples": [
+        "Coin first, then we talk.",
+        "Watch closely. I won't repeat it."
+      ],
+      "startsDealt": true,
+      "chars": 109,
+      "words": 20,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r15",
+      "name": "Brigga",
+      "traits": [
+        "Diligent",
+        "Humble"
+      ],
+      "harsh": [],
+      "open": "Misses",
+      "persona": "Misses the quiet woods and wants to prove her worth. Fears her clumsy hands will cost a friend dearly.",
+      "personaRaw": "Misses the quiet woods and wants to prove her worth. Fears her clumsy hands will cost a friend dearly.",
+      "speech": "humble, cheerful",
+      "speechExamples": [
+        "Sorry! I will fix it.",
+        "We will manage, you will see."
+      ],
+      "startsDealt": true,
+      "chars": 102,
+      "words": 19,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r16",
+      "name": "Rurik",
+      "traits": [
+        "Temperate"
+      ],
+      "harsh": [],
+      "open": "Misses",
+      "persona": "Misses the steady ring of the forge. Wants peace, but quietly wonders if his calm is only fear.",
+      "personaRaw": "Misses the steady ring of the forge. Wants peace, but quietly wonders if his calm is only fear.",
+      "speech": "calm, measured",
+      "speechExamples": [
+        "Let us talk this over first.",
+        "No need to shout, friend."
+      ],
+      "startsDealt": true,
+      "chars": 95,
+      "words": 18,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r17",
+      "name": "Nohra",
+      "traits": [
+        "Temperate",
+        "Proud",
+        "Reckless"
+      ],
+      "harsh": [
+        "Proud",
+        "Reckless"
+      ],
+      "open": "Sure",
+      "persona": "Sure no one here reads as well as she does. Calm outside, she still aches to leap before looking.",
+      "personaRaw": "Sure no one here reads as well as she does. Calm outside, she still aches to leap before looking.",
+      "speech": "calm, haughty, daring",
+      "speechExamples": [
+        "Calm yourself. I have read worse.",
+        "Stand back. I will open it."
+      ],
+      "startsDealt": true,
+      "chars": 97,
+      "words": 19,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r18",
+      "name": "Toruk",
+      "traits": [
+        "Diligent",
+        "Humble"
+      ],
+      "harsh": [],
+      "open": "Hates",
+      "persona": "Hates idle hands and unfinished work. Worries that his big hands are only good for breaking things, not mending.",
+      "personaRaw": "Hates idle hands and unfinished work. Worries that his big hands are only good for breaking things, not mending.",
+      "speech": "quiet, polite, humble",
+      "speechExamples": [
+        "Let me carry that for you.",
+        "It is no trouble, truly."
+      ],
+      "startsDealt": true,
+      "chars": 112,
+      "words": 19,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r19",
+      "name": "Olwen",
+      "traits": [
+        "Cruel",
+        "Humble",
+        "Wrathful"
+      ],
+      "harsh": [
+        "Cruel",
+        "Wrathful"
+      ],
+      "open": "Wants",
+      "persona": "Wants to punish those who earn it, then kneel and beg forgiveness. Thinks she is a ruined thing, and the gods agree.",
+      "personaRaw": "Wants to punish those who earn it, then kneel and beg forgiveness. Thinks she is a ruined thing, and the gods agree.",
+      "speech": "soft, bitter, weary",
+      "speechExamples": [
+        "Whatever you say, boss.",
+        "The road is long. Walk."
+      ],
+      "startsDealt": true,
+      "chars": 116,
+      "words": 22,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    },
+    {
+      "id": "r20",
+      "name": "Storn",
+      "traits": [
+        "Quiet",
+        "Reckless"
+      ],
+      "harsh": [
+        "Reckless"
+      ],
+      "open": "Needs",
+      "persona": "Needs to believe tomorrow will turn out fine, whatever he risks today. Fears the silence of his dead fields will follow him.",
+      "personaRaw": "Needs to believe tomorrow will turn out fine, whatever he risks today. Fears the silence of his dead fields will follow him.",
+      "speech": "quiet, easygoing",
+      "speechExamples": [
+        "Don't worry. It'll be fine.",
+        "Hm. Smells like rain coming."
+      ],
+      "startsDealt": true,
+      "chars": 124,
+      "words": 22,
+      "sentences": 2,
+      "label": false,
+      "soClause": false
+    }
+  ]
+}

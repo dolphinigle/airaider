@@ -1,0 +1,1277 @@
+{
+  "haiku-old": [
+    {
+      "id": "r01",
+      "name": "Elka",
+      "persona": "",
+      "speech": "Answers a question with a question about the price.",
+      "speechExamples": [],
+      "background": "Tomb robber",
+      "race": "dragonkin",
+      "gender": "woman",
+      "traits": [
+        "Patient",
+        "Fickle",
+        "Diligent"
+      ]
+    },
+    {
+      "id": "r02",
+      "name": "Helwen",
+      "persona": "Knocks on people like stone, checking for hollows. Picks fights just to see who holds.",
+      "speech": "Clipped and blunt, mostly short declaratives. Measures everything in loads, depths, and cracks.",
+      "speechExamples": [],
+      "background": "Stonemason",
+      "race": "elf",
+      "gender": "woman",
+      "traits": [
+        "Chaste",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r03",
+      "name": "Oldrik",
+      "persona": "Quietly corrects everyone's facts, then hides behind whoever argued with him.",
+      "speech": "Opens most sentences with \"Technically,\" and trails off when frightened.",
+      "speechExamples": [],
+      "background": "River Cartographer",
+      "race": "dragonkin",
+      "gender": "man",
+      "traits": [
+        "Craven"
+      ]
+    },
+    {
+      "id": "r04",
+      "name": "Umara",
+      "persona": "Keeps a silent ledger of every favor she grants and every debt owed to her, and collects on both without warning.",
+      "speech": "Ends every claim with a price, even when nobody asked her to name one.",
+      "speechExamples": [],
+      "background": "Salt Countess",
+      "race": "wolfkin",
+      "gender": "woman",
+      "traits": [
+        "Greedy"
+      ]
+    },
+    {
+      "id": "r05",
+      "name": "Tibor",
+      "persona": "Switches crews each season, then insists he left first before anyone could dismiss him.",
+      "speech": "Ends every boast with a short laugh, daring you to call him wrong.",
+      "speechExamples": [],
+      "background": "Wool sorter",
+      "race": "wolfkin",
+      "gender": "man",
+      "traits": [
+        "Proud",
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r06",
+      "name": "Yasu",
+      "persona": "Mends torn cloaks for strangers without asking, then refuses thanks, insisting the work was never a gift.",
+      "speech": "Short sentences. He pauses before answering, as if weighing each word. Never raises his voice.",
+      "speechExamples": [],
+      "background": "Bell monk",
+      "race": "dragonkin",
+      "gender": "man",
+      "traits": [
+        "Quiet",
+        "Honest",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r07",
+      "name": "Harruk",
+      "persona": "Mends the clothes of everyone he was once paid to kill, then naps in the same tavern corner afterward.",
+      "speech": "Speaks in short sentences, then stops mid-thought and waits for the other person to finish it.",
+      "speechExamples": [],
+      "background": "Poisoner",
+      "race": "orc",
+      "gender": "man",
+      "traits": [
+        "Kind",
+        "Lazy",
+        "Quiet"
+      ]
+    },
+    {
+      "id": "r08",
+      "name": "Dresna",
+      "persona": "Tells small lies to see who believes her, then goes quiet and sour when someone catches one.",
+      "speech": "Talks about the weather before anything personal. Clips her sentences short when she is hiding something.",
+      "speechExamples": [],
+      "background": "Border Scout",
+      "race": "human",
+      "gender": "woman",
+      "traits": [
+        "Deceitful",
+        "Brave",
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r09",
+      "name": "Veska",
+      "persona": "Charges her crew for every stitch she sews, and makes them count out the coins aloud while she watches.",
+      "speech": "Short, flat commands with no greeting. Softens only to ask where it hurts.",
+      "speechExamples": [],
+      "background": "Troll hunter",
+      "race": "human",
+      "gender": "woman",
+      "traits": [
+        "Cruel",
+        "Brave"
+      ]
+    },
+    {
+      "id": "r10",
+      "name": "Luvan",
+      "persona": "Brags about his orchard to every stranger, then insists on paying for every round he drinks.",
+      "speech": "Ends hard statements with a farmer's proverb, usually half-wrong.",
+      "speechExamples": [],
+      "background": "Orchard keeper",
+      "race": "elf",
+      "gender": "man",
+      "traits": [
+        "Gregarious",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r11",
+      "name": "Kyra",
+      "persona": "Keeps a mental ledger of every favor she's done and every debt owed to her. When someone thanks her, she quietly names the total.",
+      "speech": "Short, clipped lines. She names a price before any greeting.",
+      "speechExamples": [
+        "Tell me what it's worth to you first.",
+        "I learned poisons before manners, and I'm better for it."
+      ],
+      "background": "Apothecary apprentice",
+      "race": "human",
+      "gender": "woman",
+      "traits": [
+        "Greedy",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r12",
+      "name": "Rohni",
+      "persona": "Runs from any fight she can, then quietly overworks afterward to earn back her nerve, and never admits why.",
+      "speech": "Ends most statements with a question, checking that the group is still with her.",
+      "speechExamples": [],
+      "background": "Quarry hand",
+      "race": "catfolk",
+      "gender": "woman",
+      "traits": [
+        "Craven",
+        "Diligent",
+        "Zealous"
+      ]
+    },
+    {
+      "id": "r13",
+      "name": "Gorwen",
+      "persona": "Greets strangers like old friends, then quietly tallies every favor owed. Never forgets a debt, whether it is owed to her or by her.",
+      "speech": "Drops prayers mid-sentence and finishes them as threats.",
+      "speechExamples": [],
+      "background": "Plague chaplain",
+      "race": "elf",
+      "gender": "woman",
+      "traits": [
+        "Gregarious",
+        "Stubborn",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r14",
+      "name": "Tavik",
+      "persona": "Haggles over every favor, then quietly covers the bill of any performer who reminds him of his old troupe.",
+      "speech": "Speaks in short, clipped lines, then pauses as if waiting for applause that never comes.",
+      "speechExamples": [],
+      "background": "Knife thrower",
+      "race": "catfolk",
+      "gender": "man",
+      "traits": [
+        "Greedy",
+        "Proud",
+        "Quiet"
+      ]
+    },
+    {
+      "id": "r15",
+      "name": "Briga",
+      "persona": "Apologizes out loud to every arrow that misses, then tallies each miss in a worn notebook she keeps tucked in her belt.",
+      "speech": "Speaks slowly and softly in calm, plain sentences, then turns brisk and clipped the moment action starts.",
+      "speechExamples": [],
+      "background": "Bear hunter",
+      "race": "orc",
+      "gender": "woman",
+      "traits": [
+        "Diligent",
+        "Humble"
+      ]
+    },
+    {
+      "id": "r16",
+      "name": "Rurik",
+      "persona": "Never raises his voice. Tests every stranger's grip before he trusts them, and judges people the way he judges steel.",
+      "speech": "Slow, even delivery. He pauses before naming any price, as if weighing the words along with the metal.",
+      "speechExamples": [],
+      "background": "Bladesmith",
+      "race": "wolfkin",
+      "gender": "man",
+      "traits": [
+        "Temperate"
+      ]
+    },
+    {
+      "id": "r17",
+      "name": "Norelle",
+      "persona": "Corrects strangers' readings of old texts mid-argument, then ignores her own warnings and charges in, insisting she was right.",
+      "speech": "Ends claims with a dry question, as if quizzing the listener.",
+      "speechExamples": [],
+      "background": "Palimpsest scholar",
+      "race": "catfolk",
+      "gender": "woman",
+      "traits": [
+        "Temperate",
+        "Proud",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r18",
+      "name": "Torvak",
+      "persona": "Mends every torn cloak and cracked strap in camp, then refuses payment, insisting it was nothing much.",
+      "speech": "Speaks in short, flat sentences. Pauses before any word that might sound boastful, then goes around it.",
+      "speechExamples": [],
+      "background": "Pit fighter",
+      "race": "orc",
+      "gender": "man",
+      "traits": [
+        "Diligent",
+        "Humble"
+      ]
+    },
+    {
+      "id": "r19",
+      "name": "Olwen",
+      "persona": "Keeps a ledger of every debt, kindness, and wound. Refuses help until she has named its price, then makes the cost hurt.",
+      "speech": "Clipped, flat sentences. Swears by saints she no longer believes in, and never finishes a blessing.",
+      "speechExamples": [],
+      "background": "Penitent monk",
+      "race": "wolfkin",
+      "gender": "woman",
+      "traits": [
+        "Cruel",
+        "Humble",
+        "Wrathful"
+      ]
+    },
+    {
+      "id": "r20",
+      "name": "Storvan",
+      "persona": "Reads the sky before every fight and warns allies of coming rain, then charges in anyway.",
+      "speech": "Speaks in short, flat sentences, like a weather report.",
+      "speechExamples": [],
+      "background": "Hill shepherd",
+      "race": "wolfkin",
+      "gender": "man",
+      "traits": [
+        "Quiet",
+        "Reckless"
+      ]
+    }
+  ],
+  "haiku-new": [
+    {
+      "id": "r01",
+      "name": "Elka",
+      "persona": "Sharp-eyed and patient, but moody. Notices what others miss and works hard. Goes quiet and withdrawn when her mood drops.",
+      "speech": "Dry, terse, watchful",
+      "speechExamples": [
+        "Not that one. Look closer.",
+        "Rain again. Figures."
+      ],
+      "background": "Tomb robber",
+      "race": "dragonkin",
+      "gender": "woman",
+      "traits": [
+        "Patient",
+        "Fickle",
+        "Diligent"
+      ]
+    },
+    {
+      "id": "r02",
+      "name": "Hesper",
+      "persona": "Short-tempered and scarred. Keeps to herself and takes reckless risks. Chaste, and has no interest in company.",
+      "speech": "Blunt, terse, wry",
+      "speechExamples": [
+        "Stay back. I mean it.",
+        "Move, or I move you."
+      ],
+      "background": "Stonemason",
+      "race": "elf",
+      "gender": "woman",
+      "traits": [
+        "Chaste",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r03",
+      "name": "Olrin",
+      "persona": "Watchful and jumpy. Spots every detail first, then looks for the nearest way out.",
+      "speech": "Hesitant, precise, dry",
+      "speechExamples": [
+        "I saw tracks. Let us not follow.",
+        "Careful, that step is loose."
+      ],
+      "background": "Rune copyist",
+      "race": "dragonkin",
+      "gender": "man",
+      "traits": [
+        "Craven"
+      ]
+    },
+    {
+      "id": "r04",
+      "name": "Umara",
+      "persona": "Watchful and grasping. Notices every coin, every weakness, and every chance to take a bigger share.",
+      "speech": "Dry, sharp, shrewd",
+      "speechExamples": [
+        "Who pays for this? Not me.",
+        "Keep the change, obviously."
+      ],
+      "background": "Wine baroness",
+      "race": "wolfkin",
+      "gender": "woman",
+      "traits": [
+        "Greedy"
+      ]
+    },
+    {
+      "id": "r05",
+      "name": "Tiran",
+      "persona": "Proud and touchy. Changes his mind fast and hates being told what to do. Works hard when he feels like it.",
+      "speech": "Clipped, proud, restless",
+      "speechExamples": [
+        "I carry my own load.",
+        "Fine. Ask me again tomorrow."
+      ],
+      "background": "Dock porter",
+      "race": "wolfkin",
+      "gender": "man",
+      "traits": [
+        "Proud",
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r06",
+      "name": "Yaren",
+      "persona": "Quiet and honest. Proud of clean work and never lies about it. Still hopeful that things will get better.",
+      "speech": "Blunt, few words",
+      "speechExamples": [
+        "Truth? Your stew is bad.",
+        "I will fix it. Watch."
+      ],
+      "background": "Ink monk",
+      "race": "dragonkin",
+      "gender": "man",
+      "traits": [
+        "Quiet",
+        "Honest",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r07",
+      "name": "Hagur",
+      "persona": "Quiet and kind. Slow to act, but helps anyone who asks and never forgets a debt.",
+      "speech": "Slow, soft, few words",
+      "speechExamples": [
+        "Later. I am sitting down.",
+        "Thank you. That was kind of you."
+      ],
+      "background": "Poison assassin",
+      "race": "orc",
+      "gender": "man",
+      "traits": [
+        "Kind",
+        "Lazy",
+        "Quiet"
+      ]
+    },
+    {
+      "id": "r08",
+      "name": "Drenna",
+      "persona": "Brave in a fight, quick to lie to get out of one. Moods shift fast and often sink low.",
+      "speech": "Blunt, few words",
+      "speechExamples": [
+        "Not my problem. Move along.",
+        "Keep your hands off my pack."
+      ],
+      "background": "Pikeman",
+      "race": "human",
+      "gender": "woman",
+      "traits": [
+        "Deceitful",
+        "Brave",
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r09",
+      "name": "Vessa",
+      "persona": "Big and heavy-set. Cruel to foes and brave in the worst fights. Holds grudges and never forgets a debt.",
+      "speech": "Blunt, harsh, few words",
+      "speechExamples": [
+        "Move. Or I move you.",
+        "Blood on the floor. Clean it up."
+      ],
+      "background": "Troll hunter",
+      "race": "human",
+      "gender": "woman",
+      "traits": [
+        "Cruel",
+        "Brave"
+      ]
+    },
+    {
+      "id": "r10",
+      "name": "Lucan",
+      "persona": "Warm and loud. Talks to everyone and wants his name known. Proud of his work and quick to say so.",
+      "speech": "Cheerful, proud, chatty",
+      "speechExamples": [
+        "Sit down, friend, you look hungry!",
+        "I raised these sheep myself, you know."
+      ],
+      "background": "Sheep herder",
+      "race": "elf",
+      "gender": "man",
+      "traits": [
+        "Gregarious",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r11",
+      "name": "Kyra",
+      "persona": "Thin and sharp-eyed. Wants more than her share and never admits she is wrong. Good at finding prey and poisons.",
+      "speech": "Clipped, proud, sly",
+      "speechExamples": [
+        "Tracks are fresh. Pay first.",
+        "Do not touch my vials."
+      ],
+      "background": "Apothecary apprentice",
+      "race": "human",
+      "gender": "woman",
+      "traits": [
+        "Greedy",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r12",
+      "name": "Rozi",
+      "persona": "Wary and sour. Bears old scars and flinches at danger, yet works hard and pushes others with fierce zeal.",
+      "speech": "Blunt, wary, earnest",
+      "speechExamples": [
+        "Stay back. Ground's unsafe.",
+        "Keep your voice down. Things hear."
+      ],
+      "background": "Salt miner",
+      "race": "catfolk",
+      "gender": "woman",
+      "traits": [
+        "Craven",
+        "Diligent",
+        "Zealous"
+      ]
+    },
+    {
+      "id": "r13",
+      "name": "Goriel",
+      "persona": "Warm and loud. Talks to anyone, won't back down, and jumps in before thinking.",
+      "speech": "Warm, chatty, blunt",
+      "speechExamples": [
+        "Sit down, friend. Tell me everything.",
+        "No, I will not drop it."
+      ],
+      "background": "Plague chaplain",
+      "race": "elf",
+      "gender": "woman",
+      "traits": [
+        "Gregarious",
+        "Stubborn",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r14",
+      "name": "Tavik",
+      "persona": "Scarred, proud, and quiet. Greedy for coin. Says little and wants to be paid first.",
+      "speech": "Blunt, terse, guarded",
+      "speechExamples": [
+        "Pay first. Then I climb.",
+        "Not for less than gold."
+      ],
+      "background": "Knife juggler",
+      "race": "catfolk",
+      "gender": "man",
+      "traits": [
+        "Greedy",
+        "Proud",
+        "Quiet"
+      ]
+    },
+    {
+      "id": "r15",
+      "name": "Briga",
+      "persona": "Cheerful and eager. Spots what others miss, trips over her own feet, and works hard without complaint.",
+      "speech": "cheerful, plain, earnest",
+      "speechExamples": [
+        "Oh, I can fix that!",
+        "Sorry, my feet got tangled again."
+      ],
+      "background": "Snare hunter",
+      "race": "orc",
+      "gender": "woman",
+      "traits": [
+        "Diligent",
+        "Humble"
+      ]
+    },
+    {
+      "id": "r16",
+      "name": "Rurik",
+      "persona": "Calm and fair. Weighs every deal twice, keeps his word, and fixes what others break.",
+      "speech": "Blunt, measured, brief",
+      "speechExamples": [
+        "Fair price. Take it or leave it.",
+        "Bring the blade back. I will fix it."
+      ],
+      "background": "Bladesmith",
+      "race": "wolfkin",
+      "gender": "man",
+      "traits": [
+        "Temperate"
+      ]
+    },
+    {
+      "id": "r17",
+      "name": "Nasra",
+      "persona": "Calm and fair, though proud of her learning. Charges in without thinking and rarely looks back.",
+      "speech": "Dry, proud, clipped.",
+      "speechExamples": [
+        "I wrote the book on that. Read it.",
+        "Obviously the riddle means the river."
+      ],
+      "background": "Herbal archivist",
+      "race": "catfolk",
+      "gender": "woman",
+      "traits": [
+        "Temperate",
+        "Proud",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r18",
+      "name": "Toruk",
+      "persona": "Diligent and humble. Works hard, asks for little, and mends what others break.",
+      "speech": "Blunt, few words, patient",
+      "speechExamples": [
+        "Fine. I will mend it.",
+        "Easy, friend. Let me look at your horse."
+      ],
+      "background": "Caravan Guard",
+      "race": "orc",
+      "gender": "man",
+      "traits": [
+        "Diligent",
+        "Humble"
+      ]
+    },
+    {
+      "id": "r19",
+      "name": "Olwen",
+      "persona": "Beautiful, scarred, and cruel. Humble in manner but wrathful when crossed. Heavy with grief, keeps to the wild.",
+      "speech": "Blunt, few words, cold",
+      "speechExamples": [
+        "Name your price. Be quick.",
+        "I track what bleeds. Nothing else."
+      ],
+      "background": "Penitent monk",
+      "race": "wolfkin",
+      "gender": "woman",
+      "traits": [
+        "Cruel",
+        "Humble",
+        "Wrathful"
+      ]
+    },
+    {
+      "id": "r20",
+      "name": "Stellan",
+      "persona": "Quiet, but cheerful about trouble. Takes reckless chances and rarely worries about the cost.",
+      "speech": "Dry, short, calm",
+      "speechExamples": [
+        "Rain's coming. Get your cloak.",
+        "Relax. I've been shot at before."
+      ],
+      "background": "Sheep herder",
+      "race": "wolfkin",
+      "gender": "man",
+      "traits": [
+        "Quiet",
+        "Reckless"
+      ]
+    }
+  ],
+  "sonnet-old": [
+    {
+      "id": "r01",
+      "name": "Elyssa",
+      "persona": "Counts exits in every room and quietly pockets small trinkets, then returns them days later without a word, never sure why she took them.",
+      "speech": "Speaks softly and flat, trailing off mid-thought, then abruptly finishing with a dry, tired observation.",
+      "speechExamples": [],
+      "background": "Cat Burglar",
+      "race": "dragonkin",
+      "gender": "woman",
+      "traits": [
+        "Patient",
+        "Fickle",
+        "Diligent"
+      ]
+    },
+    {
+      "id": "r02",
+      "name": "Helwyn",
+      "persona": "Charges into danger first, then critiques the stonework of whatever she just broke into, and refuses help when hurt.",
+      "speech": "Short, blunt sentences. Judges things like a carver checking a flawed block, and never softens a threat.",
+      "speechExamples": [],
+      "background": "Stonecarver",
+      "race": "elf",
+      "gender": "woman",
+      "traits": [
+        "Chaste",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r03",
+      "name": "Olvar",
+      "persona": "Counts exits in every room and sits nearest the door, but cracks and fights savagely once cornered with no way out.",
+      "speech": "Hushed and hurried, correcting himself mid-sentence, and trailing off whenever someone looks at him too long.",
+      "speechExamples": [],
+      "background": "Cartographer",
+      "race": "dragonkin",
+      "gender": "man",
+      "traits": [
+        "Craven"
+      ]
+    },
+    {
+      "id": "r04",
+      "name": "Umbra",
+      "persona": "Appraises everyone's boots, rings and blades on first meeting, and quietly remembers who owes her, down to the last coin.",
+      "speech": "Speaks in clipped, courtly phrases and names a price for every favor, even small ones.",
+      "speechExamples": [],
+      "background": "Tax Baroness",
+      "race": "wolfkin",
+      "gender": "woman",
+      "traits": [
+        "Greedy"
+      ]
+    },
+    {
+      "id": "r05",
+      "name": "Tivas",
+      "persona": "Swears loyalty to whoever praised him last, then drifts to a new favorite once the praise runs dry.",
+      "speech": "Speaks in short, clipped boasts, often finishing with a grunt as if the matter were settled.",
+      "speechExamples": [],
+      "background": "Charcoal Burner",
+      "race": "wolfkin",
+      "gender": "man",
+      "traits": [
+        "Proud",
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r06",
+      "name": "Yarrek",
+      "persona": "Refuses to lie even to spare feelings, but always follows a hard truth with an offer to help fix it.",
+      "speech": "Speaks slowly in short, level sentences, pausing before answers. Never swears.",
+      "speechExamples": [],
+      "background": "Temple Guardian",
+      "race": "dragonkin",
+      "gender": "man",
+      "traits": [
+        "Quiet",
+        "Honest",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r07",
+      "name": "Harzug",
+      "persona": "Quietly leaves mended clothes and small kindnesses at his comrades' bedsides, then pretends he was asleep all day and knows nothing.",
+      "speech": "Speaks in low, short murmurs, often trailing off or yawning mid-sentence, as if talking costs him.",
+      "speechExamples": [],
+      "background": "Poisoner",
+      "race": "orc",
+      "gender": "man",
+      "traits": [
+        "Kind",
+        "Lazy",
+        "Quiet"
+      ]
+    },
+    {
+      "id": "r08",
+      "name": "Dreyna",
+      "persona": "Tells each person a different version of her war record, then forgets which one she gave. Quietly mends gear for those she lied to.",
+      "speech": "Flat, tired and dry. Trails off mid-thought, then changes the subject to the weather.",
+      "speechExamples": [],
+      "background": "Pike Sergeant",
+      "race": "human",
+      "gender": "woman",
+      "traits": [
+        "Deceitful",
+        "Brave",
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r09",
+      "name": "Veldra",
+      "persona": "Patches up the wounded she hurts herself, then bills them for the stitching and calls it fair.",
+      "speech": "Slow, flat and unhurried, with a thin smile, and she laughs only at someone else's pain.",
+      "speechExamples": [],
+      "background": "Bounty Hunter",
+      "race": "human",
+      "gender": "woman",
+      "traits": [
+        "Cruel",
+        "Brave"
+      ]
+    },
+    {
+      "id": "r10",
+      "name": "Lurien",
+      "persona": "Chats up every stranger and hands out advice nobody asked for, but never admits when his own advice has failed him.",
+      "speech": "Booming and warm, he drops orchard talk into everything and tells long stories before getting to the point.",
+      "speechExamples": [],
+      "background": "Orchard Keeper",
+      "race": "elf",
+      "gender": "man",
+      "traits": [
+        "Gregarious",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r11",
+      "name": "Kyrra",
+      "persona": "Pockets small things from every camp and corpse, then lectures others on honest dealing while counting her take.",
+      "speech": "Clipped and haughty. Names a price for everything, including advice, and sniffs when corrected.",
+      "speechExamples": [],
+      "background": "Apothecary's apprentice",
+      "race": "human",
+      "gender": "woman",
+      "traits": [
+        "Greedy",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r12",
+      "name": "Rolisa",
+      "persona": "Works harder than anyone to hide her fear, then volunteers to guard the rear so she can be first to run.",
+      "speech": "Prays under her breath before every sentence, then speaks fast, as if afraid the gods will cut her off.",
+      "speechExamples": [],
+      "background": "Quarry Hauler",
+      "race": "catfolk",
+      "gender": "woman",
+      "traits": [
+        "Craven",
+        "Diligent",
+        "Zealous"
+      ]
+    },
+    {
+      "id": "r13",
+      "name": "Golwen",
+      "persona": "Befriends everyone she meets, then bullies them into her plans, sure that she knows what is best for them.",
+      "speech": "Wraps threats and bargains in cheerful blessings, as if still giving a sermon.",
+      "speechExamples": [],
+      "background": "War Chaplain",
+      "race": "elf",
+      "gender": "woman",
+      "traits": [
+        "Gregarious",
+        "Stubborn",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r14",
+      "name": "Tazzik",
+      "persona": "Counts every coin twice and hides the extras in his boots, but never lets anyone see him count.",
+      "speech": "Speaks softly in short, flat sentences, then pauses as if waiting for applause that never comes.",
+      "speechExamples": [],
+      "background": "Knife Juggler",
+      "race": "catfolk",
+      "gender": "man",
+      "traits": [
+        "Greedy",
+        "Proud",
+        "Quiet"
+      ]
+    },
+    {
+      "id": "r15",
+      "name": "Brina",
+      "persona": "Trips over her own feet, then laughs first and thanks anyone who helps. Insists every mistake taught her something useful.",
+      "speech": "Speaks slowly and plainly, often noting what she spotted first, then apologizing for knocking something over.",
+      "speechExamples": [],
+      "background": "Stag Hunter",
+      "race": "orc",
+      "gender": "woman",
+      "traits": [
+        "Diligent",
+        "Humble"
+      ]
+    },
+    {
+      "id": "r16",
+      "name": "Rurik",
+      "persona": "Inspects everyone's gear before a fight and quietly fixes what's worn, never asking thanks. Gets uneasy when someone offers payment.",
+      "speech": "Slow and even, with short sentences. Often compares people and problems to metal: heat, grain, and temper.",
+      "speechExamples": [],
+      "background": "Blacksmith",
+      "race": "wolfkin",
+      "gender": "man",
+      "traits": [
+        "Temperate"
+      ]
+    },
+    {
+      "id": "r17",
+      "name": "Nooriel",
+      "persona": "Refuses to admit a riddle beat her, and will chase it up a cliff or into a fight rather than ask anyone for help.",
+      "speech": "Speaks slowly and evenly, then ends with a sharp riddle-like twist that shows she thinks she is cleverer than you.",
+      "speechExamples": [],
+      "background": "Epigrapher",
+      "race": "catfolk",
+      "gender": "woman",
+      "traits": [
+        "Temperate",
+        "Proud",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r18",
+      "name": "Torgak",
+      "persona": "Quietly mends everyone's torn gear and packs without being asked, then waves off thanks and gives the credit to someone else.",
+      "speech": "Speaks slowly and softly, in short plain sentences, and often ends with an offer to help.",
+      "speechExamples": [],
+      "background": "Siege Sapper",
+      "race": "orc",
+      "gender": "man",
+      "traits": [
+        "Diligent",
+        "Humble"
+      ]
+    },
+    {
+      "id": "r19",
+      "name": "Olwen",
+      "persona": "Tends wounded enemies after a fight, gently and in silence, then kills anyone who mocks her for it.",
+      "speech": "Speaks softly and slowly, like a prayer at a bedside, even when threatening someone.",
+      "speechExamples": [],
+      "background": "Hospice Monk",
+      "race": "wolfkin",
+      "gender": "woman",
+      "traits": [
+        "Cruel",
+        "Humble",
+        "Wrathful"
+      ]
+    },
+    {
+      "id": "r20",
+      "name": "Stovan",
+      "persona": "Walks into danger first without a word, then quietly checks everyone else made it through, pretending he only wanted the better spot.",
+      "speech": "Speaks rarely, in short flat sentences, and grins instead of answering when asked if a plan is dangerous.",
+      "speechExamples": [],
+      "background": "Orchard Keeper",
+      "race": "wolfkin",
+      "gender": "man",
+      "traits": [
+        "Quiet",
+        "Reckless"
+      ]
+    }
+  ],
+  "sonnet-new": [
+    {
+      "id": "r01",
+      "name": "Elvyra",
+      "persona": "Sharp and watchful. Works hard and waits for the right moment, but her mood and loyalties shift, and dark days leave her silent.",
+      "speech": "dry, quiet, tired",
+      "speechExamples": [
+        "Give it time. Something will open.",
+        "Never mind. It does not matter."
+      ],
+      "background": "Cat Burglar",
+      "race": "dragonkin",
+      "gender": "woman",
+      "traits": [
+        "Patient",
+        "Fickle",
+        "Diligent"
+      ]
+    },
+    {
+      "id": "r02",
+      "name": "Helwen",
+      "persona": "Small but hard to ignore. Scarred, cold to flirting, and quick to charge in without a plan.",
+      "speech": "blunt, gruff, few words",
+      "speechExamples": [
+        "Stand back. I will do it.",
+        "No. Not interested. Move on."
+      ],
+      "background": "Gem Cutter",
+      "race": "elf",
+      "gender": "woman",
+      "traits": [
+        "Chaste",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r03",
+      "name": "Olwen",
+      "persona": "Watchful and jumpy. Spots every threat first, then looks for the nearest way out. Talks big until trouble starts.",
+      "speech": "nervous, quick, wordy",
+      "speechExamples": [
+        "Surely we could just go around?",
+        "I saw it first. Let someone else."
+      ],
+      "background": "Map Scholar",
+      "race": "dragonkin",
+      "gender": "man",
+      "traits": [
+        "Craven"
+      ]
+    },
+    {
+      "id": "r04",
+      "name": "Umbria",
+      "persona": "Watchful and sly. Notices every flaw and every coin, and always wants a bigger share than she is owed.",
+      "speech": "crisp, haughty, sly",
+      "speechExamples": [
+        "That coin looks light. Count again.",
+        "I saw that. Pay up."
+      ],
+      "background": "Estate Steward",
+      "race": "wolfkin",
+      "gender": "woman",
+      "traits": [
+        "Greedy"
+      ]
+    },
+    {
+      "id": "r05",
+      "name": "Tivek",
+      "persona": "Proud and touchy about his skill. Changes his mind often, and swears he meant it all along.",
+      "speech": "gruff, boastful, restless",
+      "speechExamples": [
+        "I did it better last time.",
+        "Never mind. We go that way."
+      ],
+      "background": "Field hand",
+      "race": "wolfkin",
+      "gender": "man",
+      "traits": [
+        "Proud",
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r06",
+      "name": "Yarrik",
+      "persona": "Quiet and honest. Proud of his craft, yet hopeful. Says little, means it, and expects the best from people.",
+      "speech": "calm, brief, sincere",
+      "speechExamples": [
+        "I will say it plainly.",
+        "Dawn comes. We will manage."
+      ],
+      "background": "Temple Monk",
+      "race": "dragonkin",
+      "gender": "man",
+      "traits": [
+        "Quiet",
+        "Honest",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r07",
+      "name": "Hargan",
+      "persona": "Gentle and silent. Prefers rest to work, but helps anyone who asks and never complains.",
+      "speech": "soft, slow, few words",
+      "speechExamples": [
+        "Mm. Sit down. I will help.",
+        "Later. Let me rest first."
+      ],
+      "background": "Poison Assassin",
+      "race": "orc",
+      "gender": "man",
+      "traits": [
+        "Kind",
+        "Lazy",
+        "Quiet"
+      ]
+    },
+    {
+      "id": "r08",
+      "name": "Dreya",
+      "persona": "Scarred and moody. Brave in a fight, but lies easily and changes her mind often. Often sinks into dark silence.",
+      "speech": "flat, dry, tired",
+      "speechExamples": [
+        "Sure. I will come along.",
+        "Never mind. I changed my mind."
+      ],
+      "background": "Pike Sergeant",
+      "race": "human",
+      "gender": "woman",
+      "traits": [
+        "Deceitful",
+        "Brave",
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r09",
+      "name": "Verna",
+      "persona": "Heavy, fearless and merciless. Walks into danger without pause and shows no pity to the weak or the beaten.",
+      "speech": "cold, blunt, mocking",
+      "speechExamples": [
+        "Get up. Crying will not help you.",
+        "I have seen worse. Hold still."
+      ],
+      "background": "Bounty Hunter",
+      "race": "human",
+      "gender": "woman",
+      "traits": [
+        "Cruel",
+        "Brave"
+      ]
+    },
+    {
+      "id": "r10",
+      "name": "Lunaris",
+      "persona": "Warm and talkative. Makes friends fast, but hates being corrected and will not admit a mistake.",
+      "speech": "cheerful, chatty, boastful",
+      "speechExamples": [
+        "Did you see that shot? Perfect!",
+        "Ha, I told you I'd hit it!"
+      ],
+      "background": "Orchard Keeper",
+      "race": "elf",
+      "gender": "man",
+      "traits": [
+        "Gregarious",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r11",
+      "name": "Kyrra",
+      "persona": "Sharp and guarded. Counts every coin, hates being corrected, and never admits a mistake. Thin as a rake, but stubborn.",
+      "speech": "clipped, haughty, sly",
+      "speechExamples": [
+        "That share is mine. Pay up.",
+        "I know what I am doing."
+      ],
+      "background": "Apothecary apprentice",
+      "race": "human",
+      "gender": "woman",
+      "traits": [
+        "Greedy",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r12",
+      "name": "Rovena",
+      "persona": "Scarred and jumpy. Works hard and pushes zealously for the cause, but looks for the exit when a fight turns bad.",
+      "speech": "nervous, earnest, quick",
+      "speechExamples": [
+        "I will dig it. Just hurry, please.",
+        "Stay close. I will not run. Probably."
+      ],
+      "background": "Quarry Hauler",
+      "race": "catfolk",
+      "gender": "woman",
+      "traits": [
+        "Craven",
+        "Diligent",
+        "Zealous"
+      ]
+    },
+    {
+      "id": "r13",
+      "name": "Goriel",
+      "persona": "Loud and warm. Talks to everyone, digs in when argued with, and charges in before thinking.",
+      "speech": "loud, friendly, stubborn",
+      "speechExamples": [
+        "Come, sit, drink, tell me everything!",
+        "No. We do it my way."
+      ],
+      "background": "Temple Priestess",
+      "race": "elf",
+      "gender": "woman",
+      "traits": [
+        "Gregarious",
+        "Stubborn",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r14",
+      "name": "Tarvek",
+      "persona": "Quiet and proud. Rarely speaks, shows his scars without shame, and never works for less than he thinks he is worth.",
+      "speech": "quiet, proud, clipped",
+      "speechExamples": [
+        "Pay first. Then I work.",
+        "I have done harder than this."
+      ],
+      "background": "Knife Juggler",
+      "race": "catfolk",
+      "gender": "man",
+      "traits": [
+        "Greedy",
+        "Proud",
+        "Quiet"
+      ]
+    },
+    {
+      "id": "r15",
+      "name": "Brinna",
+      "persona": "Warm and hardworking. Trips over her own feet but spots everything, never complains, and always sees the bright side.",
+      "speech": "cheerful, humble, earnest",
+      "speechExamples": [
+        "Oops, I am fine! Truly!",
+        "I saw tracks past that ridge."
+      ],
+      "background": "Deer Hunter",
+      "race": "orc",
+      "gender": "woman",
+      "traits": [
+        "Diligent",
+        "Humble"
+      ]
+    },
+    {
+      "id": "r16",
+      "name": "Rurik",
+      "persona": "Calm and even-tempered. Weighs his words, settles quarrels, and works steadily without fuss.",
+      "speech": "calm, measured, plain",
+      "speechExamples": [
+        "Let us talk before anyone draws.",
+        "That blade can be mended."
+      ],
+      "background": "Blacksmith",
+      "race": "wolfkin",
+      "gender": "man",
+      "traits": [
+        "Temperate"
+      ]
+    },
+    {
+      "id": "r17",
+      "name": "Nokira",
+      "persona": "Calm on the surface but proud of her learning. Takes risks without a second thought and will not back down.",
+      "speech": "calm, dry, a little haughty",
+      "speechExamples": [
+        "I read it. You may follow me.",
+        "That ledge will hold. Probably."
+      ],
+      "background": "Epigrapher",
+      "race": "catfolk",
+      "gender": "woman",
+      "traits": [
+        "Temperate",
+        "Proud",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r18",
+      "name": "Torvak",
+      "persona": "Hardworking and modest. Takes on any task without complaint and never boasts about what he has done.",
+      "speech": "soft-spoken, plain, respectful",
+      "speechExamples": [
+        "I can mend that for you.",
+        "No need to thank me."
+      ],
+      "background": "Siege Mercenary",
+      "race": "orc",
+      "gender": "man",
+      "traits": [
+        "Diligent",
+        "Humble"
+      ]
+    },
+    {
+      "id": "r19",
+      "name": "Olwen",
+      "persona": "Strikingly beautiful and scarred. Humble and soft-spoken, but gloomy, and her wrath turns cruel when she is pushed.",
+      "speech": "quiet, grim, measured",
+      "speechExamples": [
+        "I am nobody. Do not thank me.",
+        "Stand back. I will end it."
+      ],
+      "background": "Cloister Monk",
+      "race": "wolfkin",
+      "gender": "woman",
+      "traits": [
+        "Cruel",
+        "Humble",
+        "Wrathful"
+      ]
+    },
+    {
+      "id": "r20",
+      "name": "Stoval",
+      "persona": "Quiet and calm. Says little, takes risks without fear, and stares down trouble with a easy, steady smile.",
+      "speech": "calm, quiet, few words",
+      "speechExamples": [
+        "Rain is coming. Better move.",
+        "I will take the shot."
+      ],
+      "background": "Sheep Herder",
+      "race": "wolfkin",
+      "gender": "man",
+      "traits": [
+        "Quiet",
+        "Reckless"
+      ]
+    }
+  ]
+}

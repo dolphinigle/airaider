@@ -23,7 +23,7 @@ import type {
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
 import { canLevelUp, handStars, rebaseWeak, rollBattleSkill, skillLeans, typeLeans } from '../roster';
-import { ATOMS, BOSS_WORDS, GOALS, INITIALS, STUFF, hashDeal } from './atoms';
+import { ATOMS, BOSS_WORDS, GOALS, INITIALS, QUIRKS, STUFF, hashDeal } from './atoms';
 import { materialLead, materialName, questPlace, ticketPrefix } from './index';
 
 type Req<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
@@ -131,13 +131,19 @@ export function planRunRequest(s: GameState): RunReq | null {
   return runReq(s, run);
 }
 
+/** D-0548: a merc's speech as one call sees it: a quirk (after the semicolon) stays on one call in P.ai.quirkEvery, hashed by `key`,
+ *  else the tone words alone, so a rare quirk stays rare (the models use whatever quirk they are shown in most lines, E-0195). */
+export function quirkSpeech(speech: string, key: string): string {
+  return hash(key) % P.ai.quirkEvery === 0 ? speech : speech.split(';')[0]!.trim();
+}
+
 function runReq(s: GameState, run: Run): RunReq {
   const q = run.quest, d = q.deal;
   return {
     id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
     title: q.title, hook: q.hook, family: q.family, place: d?.place ?? '', atoms: d?.atoms ?? [], foes: q.foeNames, boss: q.bossName,
     nodes: q.nodes.map(n => (n.kind === 'fight' ? { kind: 'fight' as const, boss: n.boss } : { kind: 'check' as const, skill: n.skill, endsQuest: n.fail.kind === 'fail' })),
-    party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => ({ id: m.id, name: m.name, persona: m.persona ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) })),
+    party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => ({ id: m.id, name: m.name, persona: m.persona ?? '', speech: quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) })),
     speaking: Object.keys(run.dialogue ?? {}).map(Number),
     fallback: {
       ...Object.fromEntries(Object.entries(run.dialogue ?? {}).map(([i, d]) => [`n${Number(i) + 1}`, d])),
@@ -151,6 +157,8 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
   const d = m.deal;
   if (!d) return;
   const key = `${s.seed}:${m.id}`;
+  // D-0548: a rare speech quirk, hashed (no gameplay rng)
+  const quirk = hash(`${key}:quirk`) % 100 < P.ai.quirkChance * 100 ? hashPick(`${key}:quirkPick`, QUIRKS) : undefined;
   put(s, {
     id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, fixed,
     race: traitOf(m, 'race'), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
@@ -161,7 +169,7 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     fights: m.battle.map(b => b.skill).filter(k => (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)),
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
-    styles: d.styles, initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS),
+    styles: d.styles, initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}),
     fallback: { name: m.name, persona: m.persona ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '' },
   });
 }
@@ -271,10 +279,10 @@ export function reportRequest(s: GameState): void {
   };
   const picked = s.roster.mercs.map(m => ({ m, a: about(m) })).sort((x, y) => x.a[0] - y.a[0])
     .filter((x, i) => i < min || (i < max && x.a[0] <= 4)); // two or three: a third only when it has news
-  const speakers: Req<'report'>['speakers'] = picked.map(({ m, a }) => {
-    const bg = traitOf(m, 'background').toLowerCase();
-    return { unit: m.id, who: `${m.name}, ${traitOf(m, 'race')} ${traitOf(m, 'gender')}, once ${/^[aeiou]/.test(bg) ? 'an' : 'a'} ${bg}`, about: a[1] };
-  });
+  // D-0548: the speaker's tone in brackets; race, gender and trade stay out (the trade became the joke). A quirk (after the semicolon)
+  // stays on one week in P.ai.quirkEvery, by hash, so it stays rare.
+  const tone = (m: Merc): string => quirkSpeech(m.speech ?? '', `${s.seed}:${r.week}:${m.id}:quirk`);
+  const speakers: Req<'report'>['speakers'] = picked.map(({ m, a }) => ({ unit: m.id, who: `${m.name} (${tone(m) || 'plain'})`, about: a[1] }));
   if (!speakers.length) return;
   put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: s.week, speakers, fallback: { lines: [] } });
 }
@@ -366,12 +374,14 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       }
       f('background', nameOf(out.background, 24));
       f('name', nameOf(out.name, 24));
-      f('persona', line(out.persona, 140, { min: 8 }));
+      f('persona', line(out.persona, P.ai.personaChars, { min: 8 }));
       f('bio', line(out.bio, 140, { min: 8 }));
       if ('speech' in out) f('speech', out.speech === '' ? '' : line(out.speech, 140, { min: 3 }));
       if ('speechExamples' in out) {
-        const xs = Array.isArray(out.speechExamples) ? out.speechExamples.map(shortUtterance) : [];
-        f('speechExamples', xs.length === P.ai.speechExamples && xs.every((x): x is string => !!x) && new Set(xs.map(x => x!.toLowerCase())).size === xs.length ? xs : null);
+        // D-0548: keep each valid example (deduped); one is enough, none rejects the field
+        const xs = (Array.isArray(out.speechExamples) ? out.speechExamples.map(shortUtterance) : []).filter((x): x is string => !!x)
+          .filter((x, i, a) => a.findIndex(y => y.toLowerCase() === x.toLowerCase()) === i).slice(0, P.ai.speechExamples);
+        f('speechExamples', xs.length ? xs : null);
       }
       if ('speechExample' in out) f('speechExample', out.speechExample === '' ? '' : shortUtterance(out.speechExample));
       break;
@@ -390,7 +400,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, 150, { min: 8 }));
       break;
     }
-    case 'report': req.speakers.forEach((_, i) => f(`n${i + 1}`, line(out[`n${i + 1}`], 100, { min: 4 }))); break;
+    case 'report': req.speakers.forEach((_, i) => f(`n${i + 1}`, shortUtterance(out[`n${i + 1}`]))); break;
     case 'theme': {
       f('title', nameOf(out.title, 28, 3));
       f('flavor', line(out.flavor, 150, { min: 8 }));
@@ -519,7 +529,7 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (open && typeof ok.room === 'string' && m.wants[0]?.group === 'Style') m.wants[0] = { group: 'Style', value: ok.room };
   if (freeName(s, m.id, ok.name)) m.name = ok.name;
   if (typeof ok.persona === 'string') m.persona = ok.persona;
-  if (typeof ok.speech === 'string') m.speech = ok.speech;
+  if (typeof ok.speech === 'string') m.speech = req.quirk ? `${ok.speech.split(';')[0]!.trim() || 'plain'}; ${req.quirk}` : ok.speech; // D-0548: tone words; quirk
   if (Array.isArray(ok.speechExamples)) m.speechExamples = ok.speechExamples as string[];
   if (typeof ok.speechExample === 'string') m.speechExample = ok.speechExample;
   if (typeof ok.bio === 'string') m.backstory = ok.bio;

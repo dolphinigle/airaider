@@ -1,0 +1,206 @@
+{
+  "haiku-old": {
+    "calls": {
+      "recruit": 20,
+      "report": 10,
+      "run": 10
+    },
+    "lines": 157,
+    "passShort": 127,
+    "passShare": 0.809,
+    "failing": [
+      "rep01-win report n2: Good stone in that ford, stacked badly. Makes my hands itch.",
+      "rep02-loss report n1: The river never lies, but I drew the ash woods like they were tame, and they were not.",
+      "rep02-loss report n2: I sold salt to lords for years, and the ash woods still would not haggle.",
+      "rep02-loss report n3: Quiet week. Nobody bled, nothing burned, and I slept like a dog in a dry ditch.",
+      "rep03-hardfight report n1: The bells down there never stopped, and I still hear them every time I try to sleep.",
+      "rep03-hardfight report n2: I'm the poisoner, and that chapel still managed to poison me.",
+      "rep04-injury report n1: Rats at the Ford snapped my arm like a dry stick, and I'm still sore about it.",
+      "rep04-injury report n2: I got the Ford job, and the rats never saw me coming.",
+      "rep05-levelup report n1: Sore all over from the drills, but I want to come out stronger than I went in.",
+      "rep05-levelup report n2: Hammered iron all week, and my hands still ring like an anvil. I like it more than mixing salves.",
+      "rep05-levelup report n3: Quarry dust in my fur, grain sacks on my back, and I'm too tired to care.",
+      "rep06-quiet report n1: No one coughed blood on me all week. I still flinched at every door.",
+      "rep06-quiet report n2: Nobody wanted a knife thrown all week. My hands don't know what to do with themselves.",
+      "rep07-retreat report n1: I walked off the marsh job before it could bury me, and the mud can keep the rest.",
+      "rep07-retreat report n2: Somebody's good steel opened my side, and I'd know that edge anywhere.",
+      "rep07-retreat report n3: I spent years reading other people's scraped-off words, and now I want to be the one holding the blade.",
+      "rep08-hungry report n1: Skipped the mess line again. Hunger is an old opponent, and I know all its moves.",
+      "rep08-hungry report n2: Stirred the stew pot all week. Monks never fed anyone this well.",
+      "rep09-levelup-win report n1: Got the bandit camp job, and my feet still ache from the walk up.",
+      "rep09-levelup-win report n2: I'm not strong enough yet, so I'll keep pushing until I am.",
+      "rep09-levelup-win report n3: Hauled stone and ore at the Mine all week, and my back hates me.",
+      "rep10-injury-quiet report n1: Hunt cracked my ribs in that old mill, and every breath still argues with me.",
+      "rep10-injury-quiet report n2: Nobody died this week, and I keep waiting for the bell to ring anyway.",
+      "run-s202-q5-p3 reward loss: Lost the ford and the coin, and I'm still owed both.",
+      "run-s204-q4-p3 reward win: Good work, all of you. Now I want a bed and a long sleep.",
+      "run-s204-q4-p3 reward win: Split the gold three ways, and I'll hear every coin counted.",
+      "run-s208-q5-p2 reward win: Good work tonight. I'll weigh the coin before I spend it.",
+      "run-s210-q4-p2 n2 pass: Cut the thorn low, the apple falls ripe, as they say.",
+      "run-s210-q4-p2 n3 win: Bruised fruit drops first, as my uncle says, and it did.",
+      "run-s210-q4-p2 reward loss: Bad harvest for us, but I'll pay for the ale anyway."
+    ],
+    "words": {
+      "mean": 8.8,
+      "median": 8,
+      "max": 19
+    },
+    "speechExamplesNonEmpty": {
+      "ownCheck": 1,
+      "newCheck": 18,
+      "of": 20
+    },
+    "rawExampleWords": 9.5,
+    "speechEmpty": 0,
+    "namesAnotherSpeaker": [
+      "run-s202-q5-p3",
+      "run-s206-q6-p3"
+    ]
+  },
+  "haiku-new": {
+    "calls": {
+      "recruit": 20,
+      "report": 10,
+      "run": 10
+    },
+    "lines": 157,
+    "passShort": 157,
+    "passShare": 1,
+    "failing": [],
+    "words": {
+      "mean": 5.9,
+      "median": 6,
+      "max": 8
+    },
+    "speechExamplesNonEmpty": {
+      "ownCheck": 20,
+      "newCheck": 20,
+      "of": 20
+    },
+    "rawExampleWords": 5.6,
+    "speechEmpty": 0,
+    "namesAnotherSpeaker": [
+      "run-s201-q4-p2",
+      "run-s202-q5-p3",
+      "run-s204-q4-p3",
+      "run-s205-q5-p2",
+      "run-s206-q6-p3",
+      "run-s208-q5-p2",
+      "run-s209-q6-p3",
+      "run-s210-q4-p2"
+    ]
+  },
+  "sonnet-old": {
+    "calls": {
+      "recruit": 20,
+      "report": 10,
+      "run": 10
+    },
+    "lines": 157,
+    "passShort": 113,
+    "passShare": 0.72,
+    "failing": [
+      "rep01-win report n1: Cold water, loose stones, and I still lost a boot. Ford's clear, though.",
+      "rep01-win report n2: Moved every rock by hand. Funny how none of them were worth carving.",
+      "rep02-loss report n1: I mapped every path in those woods, and the ash swallowed all of them.",
+      "rep02-loss report n2: I could have taxed those woods into order, but nobody warned me the trees would burn first.",
+      "rep03-hardfight report n1: Old temple guard, and a flooded chapel still nearly drowned me.",
+      "rep03-hardfight report n2: I know every poison there is, and that water still tried them all on me.",
+      "rep04-injury report n1: Rats at the Ford took my arm for a while, and the cot has my name on it now.",
+      "rep04-injury report n2: Rats at the Ford is done, the coin is in the chest, and my boots are still wet.",
+      "rep05-levelup report n1: Pruning trees taught me patience. Now I want to learn to hit back harder.",
+      "rep05-levelup report n2: Hammered iron all week and my arms still shake, but the tools came out straight.",
+      "rep05-levelup report n3: Hauled sacks of grain instead of stone. Lighter on the back, same dust in the throat.",
+      "rep06-quiet report n1: Nobody died this week, so I had no one to pray over, and I did not mind it.",
+      "rep06-quiet report n2: Nothing to dodge but the cook's ladle, and I even got that wrong once.",
+      "rep07-retreat report n1: Mud to the knees and no stag in sight, so I walked away from that marsh.",
+      "rep07-retreat report n2: The cut will mend, but the marsh got a good bite of me first.",
+      "rep07-retreat report n3: I've read enough old stones, now I'd like to hit something harder than a chisel.",
+      "rep08-hungry report n1: My belly's been digging tunnels all week, and it found nothing down there.",
+      "rep08-hungry report n2: Stirred that stew till my arm went numb, and still they asked for more.",
+      "rep09-levelup-win report n1: Burned their camp down to the dirt. Smells worse than my old cider shed.",
+      "rep09-levelup-win report n3: Dust in my teeth again, but the stone came up clean.",
+      "rep10-injury-quiet report n1: The old mill gave me a floor to land on and a rib to regret it.",
+      "rep10-injury-quiet report n2: Quiet week. I mended cloaks and listened to the rain, and no one died.",
+      "run-s202-q5-p3 n3 before: Three of them... and the ford's behind us. Good, that's one exit.",
+      "run-s202-q5-p3 n5 win: His sword is fine work. I claim it, for the price.",
+      "run-s202-q5-p3 reward win: Finished, then? Good. Let's leave before anyone changes their mind.",
+      "run-s203-q6-p1 n5 fail: They did not listen. That was my failing. I will mend it.",
+      "run-s203-q6-p1 reward win: The ford is clear. I would call that a fair day.",
+      "run-s203-q6-p1 reward loss: We failed. I will not call it otherwise, but we can return stronger.",
+      "run-s205-q5-p2 n1 before: Shades and spawn, friend! Like worms in a bad apple barrel.",
+      "run-s205-q5-p2 reward win: Gather round, folks, I'll tell you how I planned all that!",
+      "run-s207-q4-p1 n2 before: Everyone's scared, so I'll lead. Stay close and watch the beams.",
+      "run-s207-q4-p1 n2 pass: They're steady now. I noticed the floor first, so we avoid it.",
+      "run-s207-q4-p1 n2 fail: Sorry, I talked too fast. I learned something, though. Let's go on.",
+      "run-s207-q4-p1 n3 before: The Hunger is huge. I saw its eyes first. Oops, sorry, lantern.",
+      "run-s207-q4-p1 reward loss: I'm sorry we left, but I learned what the mill hides.",
+      "run-s208-q5-p2 n2 before: Hold together, all of you. We cross this floor as one.",
+      "run-s208-q5-p2 n5 before: So you are the Hunger. You feed on what you cannot name.",
+      "run-s208-q5-p2 reward win: Mill's quiet now. Let me mend that strap before we reach town.",
+      "run-s208-q5-p2 reward loss: We went in with cold iron. Next time, we bring heat.",
+      "run-s208-q5-p2 reward win: I solved it, you know. The answer was always the blade.",
+      "run-s208-q5-p2 reward loss: I was not beaten. The riddle simply has not finished asking.",
+      "run-s210-q4-p2 n2 before: Thick thorn-vines choke the gate. Something moves inside them.",
+      "run-s210-q4-p2 n3 win: Ha! Like a good harvest, it all falls in the end!",
+      "run-s210-q4-p2 reward loss: That fort was a bad orchard anyway. My plan was sound."
+    ],
+    "words": {
+      "mean": 9.4,
+      "median": 9,
+      "max": 19
+    },
+    "speechExamplesNonEmpty": {
+      "ownCheck": 0,
+      "newCheck": 18,
+      "of": 20
+    },
+    "rawExampleWords": 9.8,
+    "speechEmpty": 0,
+    "namesAnotherSpeaker": [
+      "run-s204-q4-p3",
+      "run-s205-q5-p2",
+      "run-s208-q5-p2",
+      "run-s209-q6-p3"
+    ]
+  },
+  "sonnet-new": {
+    "calls": {
+      "recruit": 20,
+      "report": 10,
+      "run": 10
+    },
+    "lines": 157,
+    "passShort": 156,
+    "passShare": 0.994,
+    "failing": [
+      "run-s202-q5-p3 n3 before: Three of them at the ford! Surely we could go around?"
+    ],
+    "words": {
+      "mean": 6.4,
+      "median": 6,
+      "max": 11
+    },
+    "speechExamplesNonEmpty": {
+      "ownCheck": 20,
+      "newCheck": 20,
+      "of": 20
+    },
+    "rawExampleWords": 5.8,
+    "speechEmpty": 0,
+    "namesAnotherSpeaker": [
+      "rep04-injury",
+      "rep05-levelup",
+      "rep07-retreat",
+      "rep10-injury-quiet",
+      "run-s201-q4-p2",
+      "run-s202-q5-p3",
+      "run-s204-q4-p3",
+      "run-s205-q5-p2",
+      "run-s206-q6-p3",
+      "run-s208-q5-p2",
+      "run-s209-q6-p3",
+      "run-s210-q4-p2"
+    ]
+  }
+}

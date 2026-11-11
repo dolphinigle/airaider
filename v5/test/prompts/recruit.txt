@@ -10,16 +10,16 @@ skins: for the fighting style above, the name their card shows beside it, one or
 room: the style they prefer for their room, from: Medieval, Tribal, Classical.
 background: their exact former trade in one or two words, a specific kind of artisan.
 name: a given name that fits them, starting with Go.
-persona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.
-speech: their phrasing or delivery habit, if distinctive; otherwise empty.
-speechExamples: two different short remarks in their voice, each at most twelve words.
+persona: two short sentences, under twenty-five words, starting "Sure": what they want, fear or think inside, not what they do. Kind traits give a kind inner life with a small worry, harsh traits a harsh one, mixed traits a tug between them.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting" or "formal, polite".
+speechExamples: two plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist."
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.
-Persona, Bio and speech each fit within a hundred forty characters. Style examples from other characters:
-Persona: Acts like a himbo, but is actually very smart underneath.
-Persona: Treats every conversation like a business negotiation, even when flirting.
-Persona: Appoints himself everyone's older brother and sulks when nobody needs him.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Persona (Kind, Diligent): Loves a full table and a job done right. Worries that she is too soft for this work.
+Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Hates anyone who pities the weak.
+Persona (Craven, Kind): Fears pain more than anything, his own or anyone else's. Wishes he were braver.
 Bio: A veteran mercenary who spent his career defending the town and training younger fighters.
-Bio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
 
 === schema
 {

@@ -83,13 +83,12 @@ export function reportComments(s: GameState, week: number, xp: Record<string, Re
   return top.map(unit => { const line = reportComment(s.seed, week, unit, xp[unit]!.about, used); used.add(line); return { unit, about: xp[unit]!.about, line }; });
 }
 
-/** One short utterance; interjections/fragments are valid. Reject bad fields, never rewrite the model. */
+/** One short utterance; interjections/fragments are valid, and so are two short sentences (D-0548: the word cap bounds length).
+ *  Wrapping quotes are stripped as line() does. Reject bad fields, never rewrite the model. */
 export function shortUtterance(value: unknown): string | null {
   if (typeof value !== 'string') return null;
-  const text = value.trim();
+  const text = value.trim().replace(/^["'“”]+|["'“”]+$/g, '');
   if (!text || text.length > P.ai.dialogueChars || text.split(/\s+/).length > P.ai.dialogueWords || /[\d\n\r{}<>*_`]/u.test(text)) return null;
-  // Terminal ellipses/emphatic punctuation are fine; a second utterance is not.
-  if (/[.!?…]+["'”’)]*\s*[^\s.!?…"'”’)]/u.test(text)) return null;
   return text;
 }
 

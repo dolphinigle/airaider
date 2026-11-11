@@ -11,6 +11,7 @@ import { AI_MODES, promptFor, settle, type AiMode, type AiOptions } from '../ai/
 import { logToFile, nodeTransport, tailLog, V5_ROOT } from '../ai/node';
 import { logTotals, prettyJson } from '../ai/log';
 import { clone } from '../engine/util';
+import { QUIRKS } from '../engine/text/atoms';
 
 /** --ai off|luna|sonnet|haiku|codex-luna|codex-sol → the options for settle, or null (off, or no transport: the fallbacks stand) */
 export function aiOptions(flag: string | undefined): AiOptions | null {
@@ -95,7 +96,9 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   // sample adds a find with two leans (a skill and a race) to show that variant of the call
   const qr = out.get('quest');
   if (qr?.kind === 'quest' && !qr.drops.some(d => d.leans?.length || d.is?.length)) out.set('quest', { ...qr, drops: [...qr.drops, { kind: 'recruit', star: 'fine', leans: ['Doctor'], is: ['wolfkin', 'woman'] }] });
-  return [...out.entries(), ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : [])];
+  // D-0548: a recruit with a dealt speech quirk (rare, so the sample adds one)
+  const rec = out.get('recruit'), quirkReq = rec?.kind === 'recruit' ? { ...rec, quirk: rec.quirk ?? QUIRKS[0]! } : undefined;
+  return [...out.entries(), ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : []), ...(quirkReq ? [['recruit-quirk', quirkReq] as [string, AiRequest]] : [])];
 }
 
 /** `prompts [--seed 7]`: render one prompt of each kind to test/prompts/<kind>.txt; prints each one's size in characters */

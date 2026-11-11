@@ -1,0 +1,5654 @@
+[
+  {
+    "text": "The ford's clear, and the mud still took my boot.",
+    "where": "report n1",
+    "speaker": "r01",
+    "situation": "rep01-win",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Good stone in that ford, stacked badly. Makes my hands itch.",
+    "where": "report n2",
+    "speaker": "r02",
+    "situation": "rep01-win",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "The river never lies, but I drew the ash woods like they were tame, and they were not.",
+    "where": "report n1",
+    "speaker": "r03",
+    "situation": "rep02-loss",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "I sold salt to lords for years, and the ash woods still would not haggle.",
+    "where": "report n2",
+    "speaker": "r04",
+    "situation": "rep02-loss",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Quiet week. Nobody bled, nothing burned, and I slept like a dog in a dry ditch.",
+    "where": "report n3",
+    "speaker": "r05",
+    "situation": "rep02-loss",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "The bells down there never stopped, and I still hear them every time I try to sleep.",
+    "where": "report n1",
+    "speaker": "r06",
+    "situation": "rep03-hardfight",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "I'm the poisoner, and that chapel still managed to poison me.",
+    "where": "report n2",
+    "speaker": "r07",
+    "situation": "rep03-hardfight",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Rats at the Ford snapped my arm like a dry stick, and I'm still sore about it.",
+    "where": "report n1",
+    "speaker": "r08",
+    "situation": "rep04-injury",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "I got the Ford job, and the rats never saw me coming.",
+    "where": "report n2",
+    "speaker": "r09",
+    "situation": "rep04-injury",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Sore all over from the drills, but I want to come out stronger than I went in.",
+    "where": "report n1",
+    "speaker": "r10",
+    "situation": "rep05-levelup",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Hammered iron all week, and my hands still ring like an anvil. I like it more than mixing salves.",
+    "where": "report n2",
+    "speaker": "r11",
+    "situation": "rep05-levelup",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Quarry dust in my fur, grain sacks on my back, and I'm too tired to care.",
+    "where": "report n3",
+    "speaker": "r12",
+    "situation": "rep05-levelup",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "No one coughed blood on me all week. I still flinched at every door.",
+    "where": "report n1",
+    "speaker": "r13",
+    "situation": "rep06-quiet",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Nobody wanted a knife thrown all week. My hands don't know what to do with themselves.",
+    "where": "report n2",
+    "speaker": "r14",
+    "situation": "rep06-quiet",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "I walked off the marsh job before it could bury me, and the mud can keep the rest.",
+    "where": "report n1",
+    "speaker": "r15",
+    "situation": "rep07-retreat",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Somebody's good steel opened my side, and I'd know that edge anywhere.",
+    "where": "report n2",
+    "speaker": "r16",
+    "situation": "rep07-retreat",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "I spent years reading other people's scraped-off words, and now I want to be the one holding the blade.",
+    "where": "report n3",
+    "speaker": "r17",
+    "situation": "rep07-retreat",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Skipped the mess line again. Hunger is an old opponent, and I know all its moves.",
+    "where": "report n1",
+    "speaker": "r18",
+    "situation": "rep08-hungry",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Stirred the stew pot all week. Monks never fed anyone this well.",
+    "where": "report n2",
+    "speaker": "r19",
+    "situation": "rep08-hungry",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Got the bandit camp job, and my feet still ache from the walk up.",
+    "where": "report n1",
+    "speaker": "r20",
+    "situation": "rep09-levelup-win",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "I'm not strong enough yet, so I'll keep pushing until I am.",
+    "where": "report n2",
+    "speaker": "r01",
+    "situation": "rep09-levelup-win",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Hauled stone and ore at the Mine all week, and my back hates me.",
+    "where": "report n3",
+    "speaker": "r06",
+    "situation": "rep09-levelup-win",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Hunt cracked my ribs in that old mill, and every breath still argues with me.",
+    "where": "report n1",
+    "speaker": "r04",
+    "situation": "rep10-injury-quiet",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Nobody died this week, and I keep waiting for the bell to ring anyway.",
+    "where": "report n2",
+    "speaker": "r13",
+    "situation": "rep10-injury-quiet",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Stone's hollow here. Cracks all through it.",
+    "where": "n2 before",
+    "speaker": "Helwen",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Three cracks deep. Seam's clean. Pull it.",
+    "where": "n2 pass",
+    "speaker": "Helwen",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Worth a cut of that ore, is it?",
+    "where": "n2 pass",
+    "speaker": "Elka",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Rock's solid to the core. Powder wasted.",
+    "where": "n2 fail",
+    "speaker": "Helwen",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "And who pays for the powder, then?",
+    "where": "n2 fail",
+    "speaker": "Elka",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Ignore the pack. Find the alpha and hit it.",
+    "where": "n3 before",
+    "speaker": "Elka",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Alpha's down. Pack's running. Ford's ours.",
+    "where": "n3 win",
+    "speaker": "Helwen",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "What's a wolf pelt fetch in town, though?",
+    "where": "n3 win",
+    "speaker": "Elka",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "What's the ford's ore bring at market, then?",
+    "where": "reward win",
+    "speaker": "Elka",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "So what did this cost us, exactly?",
+    "where": "reward loss",
+    "speaker": "Elka",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Ford's clear. Good stone, good load.",
+    "where": "reward win",
+    "speaker": "Helwen",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Seam was thin. We read it wrong.",
+    "where": "reward loss",
+    "speaker": "Helwen",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Technically, three of them, and they've already seen us.",
+    "where": "n3 before",
+    "speaker": "Oldrik",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Didn't even break a sweat. Ha.",
+    "where": "n3 win",
+    "speaker": "Tibor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Technically, that's three fewer to worry about.",
+    "where": "n3 win",
+    "speaker": "Oldrik",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Current's strong. I'll take the rope across.",
+    "where": "n4 before",
+    "speaker": "actor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Made it over. Ha.",
+    "where": "n4 pass",
+    "speaker": "actor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Technically, that was the easy half.",
+    "where": "n4 pass",
+    "speaker": "Oldrik",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Current knocked me flat. Didn't see that coming.",
+    "where": "n4 fail",
+    "speaker": "actor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "That rope cost me two silver, Tibor.",
+    "where": "n4 fail",
+    "speaker": "Umara",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Kill the captain, and his armor is mine.",
+    "where": "n5 before",
+    "speaker": "Umara",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Ha, told you we'd win.",
+    "where": "n5 win",
+    "speaker": "Tibor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Technically, he's dead. Can we leave now?",
+    "where": "n5 win",
+    "speaker": "Oldrik",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Technically, we survived, which is the important part.",
+    "where": "reward win",
+    "speaker": "Oldrik",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Technically, we ran, which is the sensible part.",
+    "where": "reward loss",
+    "speaker": "Oldrik",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Split it three ways, and I'll take the extra share.",
+    "where": "reward win",
+    "speaker": "Umara",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Lost the ford and the coin, and I'm still owed both.",
+    "where": "reward loss",
+    "speaker": "Umara",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Best crew I've ever been on. Ha.",
+    "where": "reward win",
+    "speaker": "Tibor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "I left this crew first, before it sank. Ha.",
+    "where": "reward loss",
+    "speaker": "Tibor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Those reeds are moving. Hold your ground.",
+    "where": "n4 before",
+    "speaker": "Yasu",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "They're down. Check the water before we move.",
+    "where": "n4 win",
+    "speaker": "Yasu",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "They're frightened. Someone needs to give orders.",
+    "where": "n5 before",
+    "speaker": "actor",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Stay in line. Cross at my word.",
+    "where": "n5 pass",
+    "speaker": "actor",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "They won't listen. We lose the reward.",
+    "where": "n5 fail",
+    "speaker": "actor",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "That thing has no face. Stand ready.",
+    "where": "n6 before",
+    "speaker": "Yasu",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "It's down. Not as hard as I feared.",
+    "where": "n6 win",
+    "speaker": "Yasu",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "We held the ford. That is enough.",
+    "where": "reward win",
+    "speaker": "Yasu",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "We did not hold it. Next time.",
+    "where": "reward loss",
+    "speaker": "Yasu",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Deserter and raider. Spread out. Now.",
+    "where": "n1 before",
+    "speaker": "Veska",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Lovely weather for a brawl, wasn't it?",
+    "where": "n1 win",
+    "speaker": "Dresna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Weather doesn't pay. Strip the bodies.",
+    "where": "n1 win",
+    "speaker": "Veska",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Warlord's at the fire. Hit him hard.",
+    "where": "n3 before",
+    "speaker": "Veska",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "He's done. Finally. Nobody else—",
+    "where": "n3 win",
+    "speaker": "Harruk",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "I wasn't scared. Hardly at all.",
+    "where": "n3 win",
+    "speaker": "Dresna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Good work, all of you. Now I want a bed and a long sleep.",
+    "where": "reward win",
+    "speaker": "Harruk",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Those men had families too, I think about that.",
+    "where": "reward loss",
+    "speaker": "Harruk",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Told you it would go fine, didn't I?",
+    "where": "reward win",
+    "speaker": "Dresna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "The weather turned on us, that's all it was.",
+    "where": "reward loss",
+    "speaker": "Dresna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Split the gold three ways, and I'll hear every coin counted.",
+    "where": "reward win",
+    "speaker": "Veska",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Bad crew, bad luck, and I'm not paying for either.",
+    "where": "reward loss",
+    "speaker": "Veska",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Those shades are spawning faster than my apple trees!",
+    "where": "n1 before",
+    "speaker": "Luvan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Shade's dead. Add that to what you owe me.",
+    "where": "n1 win",
+    "speaker": "Kyra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Sharp blade, sweet victory, as the orchard saying goes.",
+    "where": "n1 win",
+    "speaker": "Luvan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Collapsed seam blocks the cart path. Someone clear it quick.",
+    "where": "n2 before",
+    "speaker": "Luvan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Rock's loose. Pull it and go.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Clean as a fresh-picked apple, that one.",
+    "where": "n2 pass",
+    "speaker": "Luvan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Wedged too tight. The charge won't seat.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Lost coin, not lives. Keep moving.",
+    "where": "n2 fail",
+    "speaker": "Kyra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "That thing's got a mouth bigger than my cider barrel.",
+    "where": "n5 before",
+    "speaker": "Luvan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Dreaming Maw dead. Escort fee's double, remember.",
+    "where": "n5 win",
+    "speaker": "Kyra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Every round's on me tonight, no argument.",
+    "where": "n5 win",
+    "speaker": "Luvan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Good work, friends, and the cider's on me.",
+    "where": "reward win",
+    "speaker": "Luvan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "We lost the escort, and my pride with it.",
+    "where": "reward loss",
+    "speaker": "Luvan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Pay up, all of you. I'm keeping count.",
+    "where": "reward win",
+    "speaker": "Kyra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "That contract cost me more than it paid.",
+    "where": "reward loss",
+    "speaker": "Kyra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Gods watch over us, or I'll burn these thorns.",
+    "where": "n3 before",
+    "speaker": "actor",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Cleared. Mother keep you safe, or else.",
+    "where": "n3 pass",
+    "speaker": "actor",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "We're through, right? Nothing else waiting up there?",
+    "where": "n3 pass",
+    "speaker": "Rohni",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Thorns won. My hands are bleeding, that's all.",
+    "where": "n3 fail",
+    "speaker": "actor",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Less coin for this. Noted.",
+    "where": "n3 fail",
+    "speaker": "Tavik",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Tendrils are moving. Something's behind them, isn't it?",
+    "where": "n4 before",
+    "speaker": "Rohni",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Mother rest their souls, or I'll send the rest.",
+    "where": "n4 win",
+    "speaker": "Gorwen",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Everyone still breathing? Good, that's good?",
+    "where": "n4 win",
+    "speaker": "Rohni",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Big one. Mouth like a cave. Stay close.",
+    "where": "n6 before",
+    "speaker": "Tavik",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Mother's mercy, it's finally dead. Pay up, Tavik!",
+    "where": "n6 win",
+    "speaker": "Gorwen",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Applause? No? Fine. Pay me.",
+    "where": "n6 win",
+    "speaker": "Tavik",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "We're all breathing, so that counts as a win, right?",
+    "where": "reward win",
+    "speaker": "Rohni",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "We lost the road, and I'd run again, wouldn't I?",
+    "where": "reward loss",
+    "speaker": "Rohni",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Mother blessed us, and I'll collect what's owed.",
+    "where": "reward win",
+    "speaker": "Gorwen",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Mother forgive us, I'll remember who left us here.",
+    "where": "reward loss",
+    "speaker": "Gorwen",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Good coin for a walk through hell. Mostly.",
+    "where": "reward win",
+    "speaker": "Tavik",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Lost the contract. Lost the coin. Lost the road.",
+    "where": "reward loss",
+    "speaker": "Tavik",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Stay together, everyone, and hold the door.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Right, they're with me now.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Half of them bolted for the road.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Here it comes. Don't break formation.",
+    "where": "n3 before",
+    "speaker": "Briga",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Eleven hits, and I'm sorry for the rest.",
+    "where": "n3 win",
+    "speaker": "Briga",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Everyone's breathing, and the notebook's finally balanced.",
+    "where": "reward win",
+    "speaker": "Briga",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "I'm sorry, we never even saw it.",
+    "where": "reward loss",
+    "speaker": "Briga",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Three shapes moving, and none of them are wood. Ready?",
+    "where": "n1 before",
+    "speaker": "Norelle",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Their grip was weaker than their shape suggested.",
+    "where": "n1 win",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Still breathing, all of us. Impressive, don't you agree?",
+    "where": "n1 win",
+    "speaker": "Norelle",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "The line is breaking. Someone has to steady them.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Stand fast, all of you. We move together.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Calm voice, steady hands. Learned that where, exactly?",
+    "where": "n2 pass",
+    "speaker": "Norelle",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "They're scattering. Nobody listens tonight.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Then I'll charge ahead, and you'll follow, correct?",
+    "where": "n2 fail",
+    "speaker": "Norelle",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "This one wants all of us. Hold your ground.",
+    "where": "n5 before",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "It's finished. Check your wounds before anything else.",
+    "where": "n5 win",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Gone. The old texts were right, weren't they?",
+    "where": "n5 win",
+    "speaker": "Norelle",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Good work tonight. I'll weigh the coin before I spend it.",
+    "where": "reward win",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "We went in unprepared, and that cost us the job.",
+    "where": "reward loss",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Victory suits me. Still correct about the texts, yes?",
+    "where": "reward win",
+    "speaker": "Norelle",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "I charged in again, didn't I? I'll listen next time.",
+    "where": "reward loss",
+    "speaker": "Norelle",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Sky's turning gray over the wall. Rain's coming.",
+    "where": "n3 before",
+    "speaker": "Storvan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Took a few plates off. Nothing much.",
+    "where": "n3 win",
+    "speaker": "Torvak",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Saints preserve us... Somebody owes me for that.",
+    "where": "n3 win",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Fire's low. I'll get the stew going.",
+    "where": "n4 before",
+    "speaker": "actor",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Stew's hot. Eat before it cools.",
+    "where": "n4 pass",
+    "speaker": "actor",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Fine. I'll keep count of that.",
+    "where": "n4 pass",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Burnt it. Pot's black through.",
+    "where": "n4 fail",
+    "speaker": "actor",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Smoke's thick. We eat what's left.",
+    "where": "n4 fail",
+    "speaker": "Storvan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Sky's gone dark. The Warden's turning to face us.",
+    "where": "n6 before",
+    "speaker": "Storvan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "It's down. Check the joints for wear.",
+    "where": "n6 win",
+    "speaker": "Torvak",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Good. Now who pays for the damage?",
+    "where": "n6 win",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Everyone's stitched up. That's enough for me.",
+    "where": "reward win",
+    "speaker": "Torvak",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Pulled out clean. Didn't mend much, though.",
+    "where": "reward loss",
+    "speaker": "Torvak",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Good. Now the ledger's paid, every line of it.",
+    "where": "reward win",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Owed nothing, got nothing. Saints take—",
+    "where": "reward loss",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Clear sky tonight. Wouldn't have guessed.",
+    "where": "reward win",
+    "speaker": "Storvan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Saw the rain coming. Should've said louder.",
+    "where": "reward loss",
+    "speaker": "Storvan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Thornwall chokes the gate, roots running deep.",
+    "where": "n2 before",
+    "speaker": "Helwen",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Seam's soft, roots loose, we're through.",
+    "where": "n2 pass",
+    "speaker": "Helwen",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Cut the thorn low, the apple falls ripe, as they say.",
+    "where": "n2 pass",
+    "speaker": "Luvan",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Roots hold firm, and the rope snapped.",
+    "where": "n2 fail",
+    "speaker": "Helwen",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Dig deep, the thorns will fold, my father always swore.",
+    "where": "n2 fail",
+    "speaker": "Luvan",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Hit it at the cracks where the stone shows.",
+    "where": "n3 before",
+    "speaker": "Helwen",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Five cracks deep, and it's finally down.",
+    "where": "n3 win",
+    "speaker": "Helwen",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Bruised fruit drops first, as my uncle says, and it did.",
+    "where": "n3 win",
+    "speaker": "Luvan",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Stone holds, and so do I, which is enough.",
+    "where": "reward win",
+    "speaker": "Helwen",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Three loads of stone lost, and no way in.",
+    "where": "reward loss",
+    "speaker": "Helwen",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "First round's on me tonight, and I mean it.",
+    "where": "reward win",
+    "speaker": "Luvan",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "Bad harvest for us, but I'll pay for the ale anyway.",
+    "where": "reward loss",
+    "speaker": "Luvan",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "old"
+  },
+  {
+    "text": "\"Ford's clear now. Mud stays, though.\"",
+    "where": "report n1",
+    "speaker": "r01",
+    "situation": "rep01-win",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "\"Mud doesn't pay. Gold does.\"",
+    "where": "report n2",
+    "speaker": "r02",
+    "situation": "rep01-win",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "The ash woods weren't ours to hold.",
+    "where": "report n1",
+    "speaker": "r03",
+    "situation": "rep02-loss",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "We lost the woods. Ask who sent us.",
+    "where": "report n2",
+    "speaker": "r04",
+    "situation": "rep02-loss",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Quiet week for me. Some of us lost.",
+    "where": "report n3",
+    "speaker": "r05",
+    "situation": "rep02-loss",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Sunken chapel nearly killed me.",
+    "where": "report n1",
+    "speaker": "r06",
+    "situation": "rep03-hardfight",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Still here. Barely. Like you.",
+    "where": "report n2",
+    "speaker": "r07",
+    "situation": "rep03-hardfight",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "\"Arm's broken. Job's still paid.\"",
+    "where": "report n1",
+    "speaker": "r08",
+    "situation": "rep04-injury",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "\"Shares split. Arm's your problem.\"",
+    "where": "report n2",
+    "speaker": "r09",
+    "situation": "rep04-injury",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Good week! I'm ready to grow stronger.",
+    "where": "report n1",
+    "speaker": "r10",
+    "situation": "rep05-levelup",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Forged iron all week. Sharper than yours.",
+    "where": "report n2",
+    "speaker": "r11",
+    "situation": "rep05-levelup",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Fair. My grain's in. Keep blades ready.",
+    "where": "report n3",
+    "speaker": "r12",
+    "situation": "rep05-levelup",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Quiet week. I mended boots and slept.",
+    "where": "report n1",
+    "speaker": "r13",
+    "situation": "rep06-quiet",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Quiet suits me. Nobody bled.",
+    "where": "report n2",
+    "speaker": "r14",
+    "situation": "rep06-quiet",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "We pulled out early. Everybody's breathing!",
+    "where": "report n1",
+    "speaker": "r15",
+    "situation": "rep07-retreat",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Right call. Deep cut, but I'm standing.",
+    "where": "report n2",
+    "speaker": "r16",
+    "situation": "rep07-retreat",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Dull job. I'm ready to grow stronger.",
+    "where": "report n3",
+    "speaker": "r17",
+    "situation": "rep07-retreat",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "\"Nothing to eat. I waited.\"",
+    "where": "report n1",
+    "speaker": "r18",
+    "situation": "rep08-hungry",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "\"I made the stew. Eat it.\"",
+    "where": "report n2",
+    "speaker": "r19",
+    "situation": "rep08-hungry",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Camp is broken. Fair pay, mostly.",
+    "where": "report n1",
+    "speaker": "r20",
+    "situation": "rep09-levelup-win",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Ready to grow stronger. Still watching.",
+    "where": "report n2",
+    "speaker": "r01",
+    "situation": "rep09-levelup-win",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Mine work. Stone and ore, all week.",
+    "where": "report n3",
+    "speaker": "r06",
+    "situation": "rep09-levelup-win",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Cracked ribs, and the mill paid nothing.",
+    "where": "report n1",
+    "speaker": "r04",
+    "situation": "rep10-injury-quiet",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Quiet week here. Sit down, you idiot.",
+    "where": "report n2",
+    "speaker": "r13",
+    "situation": "rep10-injury-quiet",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Stone's wedged deep. Give me room.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "There. Path's clear now. Move.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Slow, but clean. Didn't expect that.",
+    "where": "n2 pass",
+    "speaker": "Hesper",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Stone won't budge. Ore's lost.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Leave it. Wolves won't wait.",
+    "where": "n2 fail",
+    "speaker": "Hesper",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Alpha's behind the rocks. Watch left.",
+    "where": "n3 before",
+    "speaker": "Elka",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "He's down. Stop staring, Elka.",
+    "where": "n3 win",
+    "speaker": "Hesper",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Not staring. Checking he stays down.",
+    "where": "n3 win",
+    "speaker": "Elka",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Patience paid. Good haul today.",
+    "where": "reward win",
+    "speaker": "Elka",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Wolves won. Not our day.",
+    "where": "reward loss",
+    "speaker": "Elka",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Fine. Your eyes helped, Elka.",
+    "where": "reward win",
+    "speaker": "Hesper",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Should have pushed harder. My fault.",
+    "where": "reward loss",
+    "speaker": "Hesper",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Shapes in the reeds. Too many.",
+    "where": "n3 before",
+    "speaker": "Olrin",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Check their pockets before the crows do.",
+    "where": "n3 win",
+    "speaker": "Umara",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "I did the work. Take what's left.",
+    "where": "n3 win",
+    "speaker": "Tiran",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "The far bank is steep and slick.",
+    "where": "n4 before",
+    "speaker": "Olrin",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Watch me. Up and across.",
+    "where": "n4 pass",
+    "speaker": "actor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Show-off. Now grab that rope.",
+    "where": "n4 pass",
+    "speaker": "Umara",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Slipped. Damned bank gave way.",
+    "where": "n4 fail",
+    "speaker": "actor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Half the toll money went downriver.",
+    "where": "n4 fail",
+    "speaker": "Olrin",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Their captain stands at the cart.",
+    "where": "n5 before",
+    "speaker": "Olrin",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Renegade's dead. Good riddance.",
+    "where": "n5 win",
+    "speaker": "Tiran",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "His purse first, Tiran. Obviously.",
+    "where": "n5 win",
+    "speaker": "Umara",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "We lived. I'll call that lucky.",
+    "where": "reward win",
+    "speaker": "Olrin",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Told you the ford was bad.",
+    "where": "reward loss",
+    "speaker": "Olrin",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Good haul. Tiran can carry it.",
+    "where": "reward win",
+    "speaker": "Umara",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Wasted day. Who pays us now?",
+    "where": "reward loss",
+    "speaker": "Umara",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "I carried more than my share.",
+    "where": "reward win",
+    "speaker": "Tiran",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Umara, your greed cost us this.",
+    "where": "reward loss",
+    "speaker": "Tiran",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Mimic, Shape, Lurker. Watch what moves.",
+    "where": "n4 before",
+    "speaker": "Yaren",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Clean work. Nothing left standing.",
+    "where": "n4 win",
+    "speaker": "Yaren",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "The squad needs a leader now.",
+    "where": "n5 before",
+    "speaker": "Yaren",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "They listen. Good. Now we move.",
+    "where": "n5 pass",
+    "speaker": "Yaren",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "I failed them. Quest goes on.",
+    "where": "n5 fail",
+    "speaker": "Yaren",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Nameless One. Nobody knows what it is.",
+    "where": "n6 before",
+    "speaker": "Yaren",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "It fell. Still no name for it.",
+    "where": "n6 win",
+    "speaker": "Yaren",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Clean job. I'll say that much.",
+    "where": "reward win",
+    "speaker": "Yaren",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "We did not finish. I will return.",
+    "where": "reward loss",
+    "speaker": "Yaren",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Deserter and a raider. Ahead. Move.",
+    "where": "n1 before",
+    "speaker": "Vessa",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Good. Strip their packs.",
+    "where": "n1 win",
+    "speaker": "Vessa",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Keep your hands off my pack.",
+    "where": "n1 win",
+    "speaker": "Drenna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Big one. Stay close, all of you.",
+    "where": "n3 before",
+    "speaker": "Hagur",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Warlord's down. Good riddance.",
+    "where": "n3 win",
+    "speaker": "Vessa",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Thank you, Vessa. I owe you.",
+    "where": "n3 win",
+    "speaker": "Hagur",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "We held the ash woods. Rest now.",
+    "where": "reward win",
+    "speaker": "Hagur",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Later. We will try again.",
+    "where": "reward loss",
+    "speaker": "Hagur",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Hagur, you owe me a drink.",
+    "where": "reward win",
+    "speaker": "Drenna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Told you this was a bad idea.",
+    "where": "reward loss",
+    "speaker": "Drenna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Good. Drenna lied less than usual.",
+    "where": "reward win",
+    "speaker": "Vessa",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Next time, Drenna, you hold the line.",
+    "where": "reward loss",
+    "speaker": "Vessa",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Shades and spawn ahead, friends!",
+    "where": "n1 before",
+    "speaker": "Lucan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Three down. I counted them first.",
+    "where": "n1 win",
+    "speaker": "Kyra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Ha! Fine team we make, Kyra!",
+    "where": "n1 win",
+    "speaker": "Lucan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "A collapsed shaft blocks our path.",
+    "where": "n2 before",
+    "speaker": "Lucan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Clear. Keep moving, quickly now.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Well done, that! Lovely work, all.",
+    "where": "n2 pass",
+    "speaker": "Lucan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Rock won't budge. Costs us the reward.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Less coin for us. Keep moving.",
+    "where": "n2 fail",
+    "speaker": "Kyra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Dreaming Maw wakes below. Stand firm!",
+    "where": "n5 before",
+    "speaker": "Lucan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Dead things don't dream, Lucan. Pay me.",
+    "where": "n5 win",
+    "speaker": "Kyra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Pay you? I'll pay you in stories!",
+    "where": "n5 win",
+    "speaker": "Lucan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Brilliant! Everyone will hear of this.",
+    "where": "reward win",
+    "speaker": "Lucan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Bad luck, friends. We'll rally soon.",
+    "where": "reward loss",
+    "speaker": "Lucan",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Fine work. Now, my share, Lucan.",
+    "where": "reward win",
+    "speaker": "Kyra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Wasted trip. Nobody pays for failure.",
+    "where": "reward loss",
+    "speaker": "Kyra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Bridge is gone. Rocks keep shifting.",
+    "where": "n3 before",
+    "speaker": "Rozi",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Rope's tied. Bring the cart across.",
+    "where": "n3 pass",
+    "speaker": "actor",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Show-off. Tavik, you earned that.",
+    "where": "n3 pass",
+    "speaker": "Goriel",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Rope snapped. Cart's lost to the gorge.",
+    "where": "n3 fail",
+    "speaker": "actor",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Then we go round. Keep moving.",
+    "where": "n3 fail",
+    "speaker": "Rozi",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Shades and tendrils, everywhere! Stay close!",
+    "where": "n4 before",
+    "speaker": "Goriel",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Clean work. Count that as hazard pay.",
+    "where": "n4 win",
+    "speaker": "Tavik",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Hazard pay? Rozi did most of it.",
+    "where": "n4 win",
+    "speaker": "Goriel",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Dreaming Maw ahead. Don't look at it.",
+    "where": "n6 before",
+    "speaker": "Rozi",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "We got her through. Every step counted.",
+    "where": "n6 win",
+    "speaker": "Rozi",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Friend, we did it! Drink with me.",
+    "where": "n6 win",
+    "speaker": "Goriel",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Still shaking. But we got through.",
+    "where": "reward win",
+    "speaker": "Rozi",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "We failed the escort. Bad road.",
+    "where": "reward loss",
+    "speaker": "Rozi",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Best road story yet, Rozi!",
+    "where": "reward win",
+    "speaker": "Goriel",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Chin up, Rozi. We'll try again.",
+    "where": "reward loss",
+    "speaker": "Goriel",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Coin's counted. Stop talking, Goriel.",
+    "where": "reward win",
+    "speaker": "Tavik",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "No job, no coin. Figures.",
+    "where": "reward loss",
+    "speaker": "Tavik",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Someone must lead. I'll try, then.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Good, everyone, stay with me.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "I froze. Sorry, everyone. Let's regroup.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Something's coming. Stay sharp, everyone!",
+    "where": "n3 before",
+    "speaker": "Briga",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "We did it. Everyone okay?",
+    "where": "n3 win",
+    "speaker": "Briga",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "We beat the Hunger! Let's go home.",
+    "where": "reward win",
+    "speaker": "Briga",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "We fell short. I'll train harder.",
+    "where": "reward loss",
+    "speaker": "Briga",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Something's moving in the rafters.",
+    "where": "n1 before",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Clean work. Check the wheel room.",
+    "where": "n1 win",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "I wrote the book on mimics.",
+    "where": "n1 win",
+    "speaker": "Nasra",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "They're frozen. Nobody wants to lead.",
+    "where": "n2 before",
+    "speaker": "Nasra",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Stay together. Lanterns up, now.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Fine. You lead, I'll follow.",
+    "where": "n2 pass",
+    "speaker": "Nasra",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "They scattered. Not worth chasing them.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Told you they'd bolt. Obviously.",
+    "where": "n2 fail",
+    "speaker": "Nasra",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "The Hunger is waiting below us.",
+    "where": "n5 before",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "It's done. The mill is quiet.",
+    "where": "n5 win",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Finally. My boots were full of it.",
+    "where": "n5 win",
+    "speaker": "Nasra",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Fair pay for a hard night.",
+    "where": "reward win",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "We weren't ready. Not yet.",
+    "where": "reward loss",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Rurik counted twice. Predictable.",
+    "where": "reward win",
+    "speaker": "Nasra",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Rurik was right. Infuriating.",
+    "where": "reward loss",
+    "speaker": "Nasra",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Golems and drones, coming through the gate.",
+    "where": "n3 before",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Their gears are scattered now.",
+    "where": "n3 win",
+    "speaker": "Toruk",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Relax. Nothing here ticks anymore.",
+    "where": "n3 win",
+    "speaker": "Stellan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "The fire's uneven. Give me a moment.",
+    "where": "n4 before",
+    "speaker": "actor",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Good. It's cooked through, finally.",
+    "where": "n4 pass",
+    "speaker": "actor",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Smells like a proper meal.",
+    "where": "n4 pass",
+    "speaker": "Stellan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Burned on one side. Raw on the other.",
+    "where": "n4 fail",
+    "speaker": "actor",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Relax. Nobody starves in one night.",
+    "where": "n4 fail",
+    "speaker": "Stellan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "The Warden Engine is awake. Stand ready.",
+    "where": "n6 before",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Its core is cracked. Good work.",
+    "where": "n6 win",
+    "speaker": "Toruk",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Reckless paid off, for once.",
+    "where": "n6 win",
+    "speaker": "Stellan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Good work, Olwen. The fort is quiet.",
+    "where": "reward win",
+    "speaker": "Toruk",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "We should have mended more first.",
+    "where": "reward loss",
+    "speaker": "Toruk",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Pay me what I'm owed, Toruk.",
+    "where": "reward win",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "I lost the trail here.",
+    "where": "reward loss",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Worth the risk. Let's do it again.",
+    "where": "reward win",
+    "speaker": "Stellan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Bad luck. Could've been worse.",
+    "where": "reward loss",
+    "speaker": "Stellan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "River's high. I'll rope it.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Rope's fast. Come on across.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Steady as my best ewe, I say!",
+    "where": "n2 pass",
+    "speaker": "Lucan",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "The current tore the rope loose.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Bags are gone. We'll manage, friend.",
+    "where": "n2 fail",
+    "speaker": "Lucan",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Here it comes, friends. Stay sharp!",
+    "where": "n3 before",
+    "speaker": "Lucan",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "It's dead. Don't gloat, Lucan.",
+    "where": "n3 win",
+    "speaker": "Hesper",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Gloat? I'm allowed to be proud!",
+    "where": "n3 win",
+    "speaker": "Lucan",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Good pay. Don't talk to me.",
+    "where": "reward win",
+    "speaker": "Hesper",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Stupid to come. We should've waited.",
+    "where": "reward loss",
+    "speaker": "Hesper",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Tell the whole border, I fought well!",
+    "where": "reward win",
+    "speaker": "Lucan",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Bad night. Hesper, we'll come back.",
+    "where": "reward loss",
+    "speaker": "Lucan",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "haiku",
+    "ver": "new"
+  },
+  {
+    "text": "Cold water, loose stones, and I still lost a boot. Ford's clear, though.",
+    "where": "report n1",
+    "speaker": "r01",
+    "situation": "rep01-win",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Moved every rock by hand. Funny how none of them were worth carving.",
+    "where": "report n2",
+    "speaker": "r02",
+    "situation": "rep01-win",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "I mapped every path in those woods, and the ash swallowed all of them.",
+    "where": "report n1",
+    "speaker": "r03",
+    "situation": "rep02-loss",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "I could have taxed those woods into order, but nobody warned me the trees would burn first.",
+    "where": "report n2",
+    "speaker": "r04",
+    "situation": "rep02-loss",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Nothing happened all week, and I'd happily do it again.",
+    "where": "report n3",
+    "speaker": "r05",
+    "situation": "rep02-loss",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Old temple guard, and a flooded chapel still nearly drowned me.",
+    "where": "report n1",
+    "speaker": "r06",
+    "situation": "rep03-hardfight",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "I know every poison there is, and that water still tried them all on me.",
+    "where": "report n2",
+    "speaker": "r07",
+    "situation": "rep03-hardfight",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Rats at the Ford took my arm for a while, and the cot has my name on it now.",
+    "where": "report n1",
+    "speaker": "r08",
+    "situation": "rep04-injury",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Rats at the Ford is done, the coin is in the chest, and my boots are still wet.",
+    "where": "report n2",
+    "speaker": "r09",
+    "situation": "rep04-injury",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Pruning trees taught me patience. Now I want to learn to hit back harder.",
+    "where": "report n1",
+    "speaker": "r10",
+    "situation": "rep05-levelup",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Hammered iron all week and my arms still shake, but the tools came out straight.",
+    "where": "report n2",
+    "speaker": "r11",
+    "situation": "rep05-levelup",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Hauled sacks of grain instead of stone. Lighter on the back, same dust in the throat.",
+    "where": "report n3",
+    "speaker": "r12",
+    "situation": "rep05-levelup",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Nobody died this week, so I had no one to pray over, and I did not mind it.",
+    "where": "report n1",
+    "speaker": "r13",
+    "situation": "rep06-quiet",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Nothing to dodge but the cook's ladle, and I even got that wrong once.",
+    "where": "report n2",
+    "speaker": "r14",
+    "situation": "rep06-quiet",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Mud to the knees and no stag in sight, so I walked away from that marsh.",
+    "where": "report n1",
+    "speaker": "r15",
+    "situation": "rep07-retreat",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "The cut will mend, but the marsh got a good bite of me first.",
+    "where": "report n2",
+    "speaker": "r16",
+    "situation": "rep07-retreat",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "I've read enough old stones, now I'd like to hit something harder than a chisel.",
+    "where": "report n3",
+    "speaker": "r17",
+    "situation": "rep07-retreat",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "My belly's been digging tunnels all week, and it found nothing down there.",
+    "where": "report n1",
+    "speaker": "r18",
+    "situation": "rep08-hungry",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Stirred that stew till my arm went numb, and still they asked for more.",
+    "where": "report n2",
+    "speaker": "r19",
+    "situation": "rep08-hungry",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Burned their camp down to the dirt. Smells worse than my old cider shed.",
+    "where": "report n1",
+    "speaker": "r20",
+    "situation": "rep09-levelup-win",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Enough sneaking past trouble. I want to hit it harder.",
+    "where": "report n2",
+    "speaker": "r01",
+    "situation": "rep09-levelup-win",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Dust in my teeth again, but the stone came up clean.",
+    "where": "report n3",
+    "speaker": "r06",
+    "situation": "rep09-levelup-win",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "The old mill gave me a floor to land on and a rib to regret it.",
+    "where": "report n1",
+    "speaker": "r04",
+    "situation": "rep10-injury-quiet",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Quiet week. I mended cloaks and listened to the rain, and no one died.",
+    "where": "report n2",
+    "speaker": "r13",
+    "situation": "rep10-injury-quiet",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Rock vein under the ford stones. Let me work it.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Ore's loose. Clean pull.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Good seam. Not a flawed block.",
+    "where": "n2 pass",
+    "speaker": "Helwyn",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "It crumbled... the good ore's gone.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Bad rock. We keep moving.",
+    "where": "n2 fail",
+    "speaker": "Elyssa",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Alpha's mine. Stay behind me.",
+    "where": "n3 before",
+    "speaker": "Helwyn",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "It's down. Three ways out, none needed.",
+    "where": "n3 win",
+    "speaker": "Elyssa",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Strong beast. Poor footing, though.",
+    "where": "n3 win",
+    "speaker": "Helwyn",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Quiet ford now... I think I kept a fang.",
+    "where": "reward win",
+    "speaker": "Elyssa",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "We should have left sooner. Always count the exits.",
+    "where": "reward loss",
+    "speaker": "Elyssa",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Good fight. The ford held better than expected.",
+    "where": "reward win",
+    "speaker": "Helwyn",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "We retreated. I hate it. Next time, no mercy.",
+    "where": "reward loss",
+    "speaker": "Helwyn",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Three of them... and the ford's behind us. Good, that's one exit.",
+    "where": "n3 before",
+    "speaker": "Olvar",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Cutthroat never stood a chance. Grunt.",
+    "where": "n3 win",
+    "speaker": "Tivas",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Their purses are light. I'll still count them.",
+    "where": "n3 win",
+    "speaker": "Umbra",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "The current is fast. Someone climb those slick rocks first.",
+    "where": "n4 before",
+    "speaker": "Umbra",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Across. Easy enough, once you stop thinking.",
+    "where": "n4 pass",
+    "speaker": "actor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Good, good. You didn't fall. I mean, well done.",
+    "where": "n4 pass",
+    "speaker": "Olvar",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "The rocks gave way. Our packs are soaked.",
+    "where": "n4 fail",
+    "speaker": "actor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Some coin washed off with it. That's a debt.",
+    "where": "n4 fail",
+    "speaker": "Umbra",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "That's the Captain. Mine, by right. Grunt.",
+    "where": "n5 before",
+    "speaker": "Tivas",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "He's down? Truly? I wasn't hiding. I was... positioning.",
+    "where": "n5 win",
+    "speaker": "Olvar",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "His sword is fine work. I claim it, for the price.",
+    "where": "n5 win",
+    "speaker": "Umbra",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Finished, then? Good. Let's leave before anyone changes their mind.",
+    "where": "reward win",
+    "speaker": "Olvar",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "I knew we should've left sooner. I said so. Quietly.",
+    "where": "reward loss",
+    "speaker": "Olvar",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "A fair haul, and every coin is accounted for.",
+    "where": "reward win",
+    "speaker": "Umbra",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "We leave empty-handed. Someone owes me for this.",
+    "where": "reward loss",
+    "speaker": "Umbra",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Told you I'd win it. Done. Grunt.",
+    "where": "reward win",
+    "speaker": "Tivas",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "The plan was bad. Not my fault. Grunt.",
+    "where": "reward loss",
+    "speaker": "Tivas",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Three shapes in the reeds. None of them honest.",
+    "where": "n4 before",
+    "speaker": "Yarrek",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "They are down. Their tricks did not save them.",
+    "where": "n4 win",
+    "speaker": "Yarrek",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Hold the line. We cross together, or not at all.",
+    "where": "n5 before",
+    "speaker": "actor",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Steady now. They follow. Good.",
+    "where": "n5 pass",
+    "speaker": "actor",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "They did not listen. That was my failing. I will mend it.",
+    "where": "n5 fail",
+    "speaker": "actor",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "No name, no face. Still, it bleeds, I think.",
+    "where": "n6 before",
+    "speaker": "Yarrek",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Nameless no longer. It fell, and the ford is ours.",
+    "where": "n6 win",
+    "speaker": "Yarrek",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "The ford is clear. I would call that a fair day.",
+    "where": "reward win",
+    "speaker": "Yarrek",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "We failed. I will not call it otherwise, but we can return stronger.",
+    "where": "reward loss",
+    "speaker": "Yarrek",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "A deserter and a raider. Neither looks ready to bleed.",
+    "where": "n1 before",
+    "speaker": "Veldra",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "That went quick. Looks like rain, doesn't it?",
+    "where": "n1 win",
+    "speaker": "Dreyna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Pity. I had stitching ready.",
+    "where": "n1 win",
+    "speaker": "Veldra",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "That's the warlord. Big. Cold out here, isn't it?",
+    "where": "n3 before",
+    "speaker": "Dreyna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Done, then... good. Can we sit now?",
+    "where": "n3 win",
+    "speaker": "Harzug",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Hold still, Harzug. That cut will cost you.",
+    "where": "n3 win",
+    "speaker": "Veldra",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Woods are quiet... good. I'm going to sleep.",
+    "where": "reward win",
+    "speaker": "Harzug",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Hm. Next time... maybe. Need a nap.",
+    "where": "reward loss",
+    "speaker": "Harzug",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Told you I'd win. Ash smells like rain.",
+    "where": "reward win",
+    "speaker": "Dreyna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "I've lost worse fights. Probably. Wind's picking up.",
+    "where": "reward loss",
+    "speaker": "Dreyna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Everyone owes me for stitches. I'll tally it.",
+    "where": "reward win",
+    "speaker": "Veldra",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Pulling out. They'll bleed later, and I'll smile.",
+    "where": "reward loss",
+    "speaker": "Veldra",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Shades and spawn, friend! Like worms in a bad apple barrel.",
+    "where": "n1 before",
+    "speaker": "Lurien",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Quiet now. Let me check what they dropped.",
+    "where": "n1 win",
+    "speaker": "Kyrra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Kyrra, that's called looting, and I'd advise against it.",
+    "where": "n1 win",
+    "speaker": "Lurien",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Rubble blocks the path. I'll clear it.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Path's open. Keep moving.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Fine work! Reminds me of pruning an old pear tree.",
+    "where": "n2 pass",
+    "speaker": "Lurien",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "The stone shifted. Some of the payment is buried.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "That cost us coin. I'll remember who swung.",
+    "where": "n2 fail",
+    "speaker": "Kyrra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "That Maw is huge. Hazard pay, I say.",
+    "where": "n5 before",
+    "speaker": "Kyrra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Down it goes, like a rotten oak in autumn!",
+    "where": "n5 win",
+    "speaker": "Lurien",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Good. The escort fee just doubled in my mind.",
+    "where": "n5 win",
+    "speaker": "Kyrra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Gather round, folks, I'll tell you how I planned all that!",
+    "where": "reward win",
+    "speaker": "Lurien",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "My advice was sound. The quarry simply wouldn't listen.",
+    "where": "reward loss",
+    "speaker": "Lurien",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Pay up in full, and I'll call it honest dealing.",
+    "where": "reward win",
+    "speaker": "Kyrra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "No pay, no pocketful. A thoroughly dishonest quarry.",
+    "where": "reward loss",
+    "speaker": "Kyrra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Blessed road, why is it flooded and twisted like this?",
+    "where": "n3 before",
+    "speaker": "actor",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Found a dry path. Bless this mud, we're through.",
+    "where": "n3 pass",
+    "speaker": "actor",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Good. Quick. Quiet.",
+    "where": "n3 pass",
+    "speaker": "Tazzik",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "We're lost in the bracken. The reward is slipping.",
+    "where": "n3 fail",
+    "speaker": "actor",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Bless us all, we press on regardless!",
+    "where": "n3 fail",
+    "speaker": "Golwen",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Gods keep us, tendrils and shadows! I'll guard the rear!",
+    "where": "n4 before",
+    "speaker": "Rolisa",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Bless you, horrors, you fell so nicely!",
+    "where": "n4 win",
+    "speaker": "Golwen",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Clean work. Nobody applauds.",
+    "where": "n4 win",
+    "speaker": "Tazzik",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Bless that great dreaming mouth, we'll wake it properly!",
+    "where": "n6 before",
+    "speaker": "Golwen",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Thank the gods, it's dead, it's truly dead!",
+    "where": "n6 win",
+    "speaker": "Rolisa",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Its teeth. Worth something. I'll carry them.",
+    "where": "n6 win",
+    "speaker": "Tazzik",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Gods be thanked, we lived, now let's walk faster.",
+    "where": "reward win",
+    "speaker": "Rolisa",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Holy powers, we ran, and I ran first, praise them.",
+    "where": "reward loss",
+    "speaker": "Rolisa",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Bless you all, I knew my plan was best!",
+    "where": "reward win",
+    "speaker": "Golwen",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Bless this setback, friends, next time you'll listen to me.",
+    "where": "reward loss",
+    "speaker": "Golwen",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Payment's fair. Don't ask me to count it.",
+    "where": "reward win",
+    "speaker": "Tazzik",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "No coin. Bad road. Forget it.",
+    "where": "reward loss",
+    "speaker": "Tazzik",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Everyone's scared, so I'll lead. Stay close and watch the beams.",
+    "where": "n2 before",
+    "speaker": "Brina",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "They're steady now. I noticed the floor first, so we avoid it.",
+    "where": "n2 pass",
+    "speaker": "Brina",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Sorry, I talked too fast. I learned something, though. Let's go on.",
+    "where": "n2 fail",
+    "speaker": "Brina",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "The Hunger is huge. I saw its eyes first. Oops, sorry, lantern.",
+    "where": "n3 before",
+    "speaker": "Brina",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "It's down. I tripped twice and learned plenty.",
+    "where": "n3 win",
+    "speaker": "Brina",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "We did it, and I only fell down three times.",
+    "where": "reward win",
+    "speaker": "Brina",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "I'm sorry we left, but I learned what the mill hides.",
+    "where": "reward loss",
+    "speaker": "Brina",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Three shapes in the dust. Steel up, Nooriel.",
+    "where": "n1 before",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Three faces, one hunger. Which of them was real?",
+    "where": "n1 win",
+    "speaker": "Nooriel",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "None mattered. Your blade held its temper, that's enough.",
+    "where": "n1 win",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Hold together, all of you. We cross this floor as one.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Good. Stay close and keep your heads.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Obedient as iron, and just as quiet.",
+    "where": "n2 pass",
+    "speaker": "Nooriel",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "They're not listening. The pack scatters.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Bad grain in the group. We lost some coin there.",
+    "where": "n2 fail",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "So you are the Hunger. You feed on what you cannot name.",
+    "where": "n5 before",
+    "speaker": "Nooriel",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "It's quenched. Cooled fast, and it cracked.",
+    "where": "n5 win",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Now it has a name: finished. Remember that one.",
+    "where": "n5 win",
+    "speaker": "Nooriel",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Mill's quiet now. Let me mend that strap before we reach town.",
+    "where": "reward win",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "We went in with cold iron. Next time, we bring heat.",
+    "where": "reward loss",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "I solved it, you know. The answer was always the blade.",
+    "where": "reward win",
+    "speaker": "Nooriel",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "I was not beaten. The riddle simply has not finished asking.",
+    "where": "reward loss",
+    "speaker": "Nooriel",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Shards and brass ahead. I'll take the front.",
+    "where": "n3 before",
+    "speaker": "Stovan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Your coat is torn. I can mend it.",
+    "where": "n3 win",
+    "speaker": "Torgak",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Later. Everyone still standing?",
+    "where": "n3 win",
+    "speaker": "Stovan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Supplies are scarce here. Let me cook something.",
+    "where": "n4 before",
+    "speaker": "actor",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "It's ready. Eat while it's warm.",
+    "where": "n4 pass",
+    "speaker": "actor",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Bless the hands that made it.",
+    "where": "n4 pass",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "I burned it. The pot's ruined, too.",
+    "where": "n4 fail",
+    "speaker": "actor",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Some of it is saved. I can help.",
+    "where": "n4 fail",
+    "speaker": "Torgak",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "The Warden Engine wakes. Be gentle, and be quick.",
+    "where": "n6 before",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "It's down. Anyone hurt?",
+    "where": "n6 win",
+    "speaker": "Stovan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Stovan led well. I'll patch you all up.",
+    "where": "n6 win",
+    "speaker": "Torgak",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "The fort is quiet now. I can mend your packs.",
+    "where": "reward win",
+    "speaker": "Torgak",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "We leave it be. I will fix what's torn.",
+    "where": "reward loss",
+    "speaker": "Torgak",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Rest now, little engines. The road home is gentle.",
+    "where": "reward win",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "We retreat. They will regret it, in time.",
+    "where": "reward loss",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Good spot to finish in. Nobody's missing.",
+    "where": "reward win",
+    "speaker": "Stovan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Not today. Everyone's here, so that's enough.",
+    "where": "reward loss",
+    "speaker": "Stovan",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Thick thorn-vines choke the gate. Something moves inside them.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Found the weak stem. It's parting now.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Like pruning an old apple bough, friend! Told you so.",
+    "where": "n2 pass",
+    "speaker": "Lurien",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "The vines pulled tight. We lost some supplies.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Well, the bough was rotten. Nobody could've known that.",
+    "where": "n2 fail",
+    "speaker": "Lurien",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "The Dreaming Maw is awake. Stay behind me.",
+    "where": "n3 before",
+    "speaker": "Helwyn",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Dead. Poor masonry in here, though. Cracked everywhere.",
+    "where": "n3 win",
+    "speaker": "Helwyn",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Ha! Like a good harvest, it all falls in the end!",
+    "where": "n3 win",
+    "speaker": "Lurien",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "The fort fell. The walls were shoddy anyway.",
+    "where": "reward win",
+    "speaker": "Helwyn",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "We pulled out. I'm not hurt. Don't ask.",
+    "where": "reward loss",
+    "speaker": "Helwyn",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Ah, a fine harvest! My advice carried us home.",
+    "where": "reward win",
+    "speaker": "Lurien",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "That fort was a bad orchard anyway. My plan was sound.",
+    "where": "reward loss",
+    "speaker": "Lurien",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "old"
+  },
+  {
+    "text": "Ford's clear. Nobody drowned. Mostly.",
+    "where": "report n1",
+    "speaker": "r01",
+    "situation": "rep01-win",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Mostly. Bury the rest. Then drink.",
+    "where": "report n2",
+    "speaker": "r02",
+    "situation": "rep01-win",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Sorry, sorry, the ash woods went badly, all of it!",
+    "where": "report n1",
+    "speaker": "r03",
+    "situation": "rep02-loss",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "The woods were lost. Not through my doing.",
+    "where": "report n2",
+    "speaker": "r04",
+    "situation": "rep02-loss",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Quiet week for me. Boots up, ale cold.",
+    "where": "report n3",
+    "speaker": "r05",
+    "situation": "rep02-loss",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "I'm still breathing. That's enough for me.",
+    "where": "report n1",
+    "speaker": "r06",
+    "situation": "rep03-hardfight",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Aye. Breathing's plenty. I still smell water.",
+    "where": "report n2",
+    "speaker": "r07",
+    "situation": "rep03-hardfight",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Arm's broken. The rats lost, though.",
+    "where": "report n1",
+    "speaker": "r08",
+    "situation": "rep04-injury",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "You bled nicely. Contract's ours, Dreya.",
+    "where": "report n2",
+    "speaker": "r09",
+    "situation": "rep04-injury",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Best week yet! I'm ready to get stronger!",
+    "where": "report n1",
+    "speaker": "r10",
+    "situation": "rep05-levelup",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Stronger? Bring me iron first, Lunaris.",
+    "where": "report n2",
+    "speaker": "r11",
+    "situation": "rep05-levelup",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "I made grain! Lots! Hope it's enough!",
+    "where": "report n3",
+    "speaker": "r12",
+    "situation": "rep05-levelup",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Quiet week? Best kind. Argue with me!",
+    "where": "report n1",
+    "speaker": "r13",
+    "situation": "rep06-quiet",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Quiet. Suited me. No argument from me.",
+    "where": "report n2",
+    "speaker": "r14",
+    "situation": "rep06-quiet",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "I turned back. The marsh beat us.",
+    "where": "report n1",
+    "speaker": "r15",
+    "situation": "rep07-retreat",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Brinna chose well. The cut is deep.",
+    "where": "report n2",
+    "speaker": "r16",
+    "situation": "rep07-retreat",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Rurik bleeds, I train. Fair trade.",
+    "where": "report n3",
+    "speaker": "r17",
+    "situation": "rep07-retreat",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "My belly stayed empty most days, friend.",
+    "where": "report n1",
+    "speaker": "r18",
+    "situation": "rep08-hungry",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "The pot is full now. Sit and eat.",
+    "where": "report n2",
+    "speaker": "r19",
+    "situation": "rep08-hungry",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "The bandit camp is broken.",
+    "where": "report n1",
+    "speaker": "r20",
+    "situation": "rep09-levelup-win",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Good. I'm tired, but ready to train.",
+    "where": "report n2",
+    "speaker": "r01",
+    "situation": "rep09-levelup-win",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "The mine gave good stone and ore.",
+    "where": "report n3",
+    "speaker": "r06",
+    "situation": "rep09-levelup-win",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Cracked ribs, yet the mill fared worse.",
+    "where": "report n1",
+    "speaker": "r04",
+    "situation": "rep10-injury-quiet",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Quiet here! Sit, Umbria. I'm fetching broth!",
+    "where": "report n2",
+    "speaker": "r13",
+    "situation": "rep10-injury-quiet",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Rock blocks the ford. Needs breaking.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "It's open. The ore is ours.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Good. Now let's move.",
+    "where": "n2 pass",
+    "speaker": "Helwen",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "The rock won't give. We lose some.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Never mind. We go on.",
+    "where": "n2 fail",
+    "speaker": "Elvyra",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Big wolf ahead. I will take him.",
+    "where": "n3 before",
+    "speaker": "Helwen",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Give it time, you said. Done.",
+    "where": "n3 win",
+    "speaker": "Elvyra",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Told you. No plan needed.",
+    "where": "n3 win",
+    "speaker": "Helwen",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Quiet work. Quiet pay. Fine.",
+    "where": "reward win",
+    "speaker": "Elvyra",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Never mind. It does not matter.",
+    "where": "reward loss",
+    "speaker": "Elvyra",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Told you, Elvyra. Charge works.",
+    "where": "reward win",
+    "speaker": "Helwen",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Should have charged harder. Next time.",
+    "where": "reward loss",
+    "speaker": "Helwen",
+    "situation": "run-s201-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Three of them at the ford! Surely we could go around?",
+    "where": "n3 before",
+    "speaker": "Olwen",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Check their pockets before anyone else does.",
+    "where": "n3 win",
+    "speaker": "Umbria",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Easy. I did better last time, though.",
+    "where": "n3 win",
+    "speaker": "Tivek",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "The current's fast. I'll cross the slick rocks.",
+    "where": "n4 before",
+    "speaker": "actor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Made it across. Come on, then.",
+    "where": "n4 pass",
+    "speaker": "actor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "I thought you'd drown. Truly, I did.",
+    "where": "n4 pass",
+    "speaker": "Olwen",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Slipped! The river took some of our coin.",
+    "where": "n4 fail",
+    "speaker": "actor",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Our coin! Fish it out, right now.",
+    "where": "n4 fail",
+    "speaker": "Umbria",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "That captain's mine. Never mind, you take him.",
+    "where": "n5 before",
+    "speaker": "Tivek",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "He's down? I saw him first, remember.",
+    "where": "n5 win",
+    "speaker": "Olwen",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Then I'll take his purse, Olwen.",
+    "where": "n5 win",
+    "speaker": "Umbria",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Home at last. I knew we'd manage.",
+    "where": "reward win",
+    "speaker": "Olwen",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "I said we should go around.",
+    "where": "reward loss",
+    "speaker": "Olwen",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Count it twice. My share is bigger, Olwen.",
+    "where": "reward win",
+    "speaker": "Umbria",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "No coin, no captain. Terrible work.",
+    "where": "reward loss",
+    "speaker": "Umbria",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Flawless. I meant to win all along.",
+    "where": "reward win",
+    "speaker": "Tivek",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "We retreat. Never mind, I planned that.",
+    "where": "reward loss",
+    "speaker": "Tivek",
+    "situation": "run-s202-q5-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Three shapes, and none are honest.",
+    "where": "n4 before",
+    "speaker": "Yarrik",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "They wore false faces. Now they're done.",
+    "where": "n4 win",
+    "speaker": "Yarrik",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Steady now. Follow me across the water.",
+    "where": "n5 before",
+    "speaker": "Yarrik",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Well done. The ford is ours.",
+    "where": "n5 pass",
+    "speaker": "Yarrik",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "I failed to lead them. Forgive me.",
+    "where": "n5 fail",
+    "speaker": "Yarrik",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "I will say it plainly. Here it is.",
+    "where": "n6 before",
+    "speaker": "Yarrik",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Nameless no longer. Dawn comes.",
+    "where": "n6 win",
+    "speaker": "Yarrik",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Dawn came. We managed it well.",
+    "where": "reward win",
+    "speaker": "Yarrik",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "We were not ready. Next time.",
+    "where": "reward loss",
+    "speaker": "Yarrik",
+    "situation": "run-s203-q6-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "A deserter and a raider. Easy.",
+    "where": "n1 before",
+    "speaker": "Verna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Sure. That went fine.",
+    "where": "n1 win",
+    "speaker": "Dreya",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Mm. Now we rest, Dreya.",
+    "where": "n1 win",
+    "speaker": "Hargan",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "The warlord himself. Try not to die.",
+    "where": "n3 before",
+    "speaker": "Dreya",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Get up, Warlord. Oh, you can't.",
+    "where": "n3 win",
+    "speaker": "Verna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Mm. Done now. Rest at last.",
+    "where": "n3 win",
+    "speaker": "Hargan",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Mm. The woods are quiet. Good.",
+    "where": "reward win",
+    "speaker": "Hargan",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Mm. Later. We rest, then return.",
+    "where": "reward loss",
+    "speaker": "Hargan",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Sure. Easy, Hargan. I never doubted.",
+    "where": "reward win",
+    "speaker": "Dreya",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Never mind. The woods can burn.",
+    "where": "reward loss",
+    "speaker": "Dreya",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "They begged, Dreya. Nobody listened.",
+    "where": "reward win",
+    "speaker": "Verna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "We retreated. I hate that, Hargan.",
+    "where": "reward loss",
+    "speaker": "Verna",
+    "situation": "run-s204-q4-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Shades and spawn! Stay close, Kyrra!",
+    "where": "n1 before",
+    "speaker": "Lunaris",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Did you see that? Perfect, every swing!",
+    "where": "n1 win",
+    "speaker": "Lunaris",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Spare me. Check them for coin.",
+    "where": "n1 win",
+    "speaker": "Kyrra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Rubble blocks the path. I'll clear it.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Done. The way is open.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Good. Nothing wasted, nothing lost.",
+    "where": "n2 pass",
+    "speaker": "Kyrra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "The rock shifted. Some cargo's lost.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Not my fault, the stone was bad!",
+    "where": "n2 fail",
+    "speaker": "Lunaris",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "That Maw is huge. Pay me double.",
+    "where": "n5 before",
+    "speaker": "Kyrra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Ha, I told you we'd win!",
+    "where": "n5 win",
+    "speaker": "Lunaris",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Fine work. Now, my share.",
+    "where": "n5 win",
+    "speaker": "Kyrra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "What a day! Drinks on me, Kyrra!",
+    "where": "reward win",
+    "speaker": "Lunaris",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "We nearly had it. Nearly, I say.",
+    "where": "reward loss",
+    "speaker": "Lunaris",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Drinks on you, then. Pay up first.",
+    "where": "reward win",
+    "speaker": "Kyrra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "No pay, no praise. Not my error.",
+    "where": "reward loss",
+    "speaker": "Kyrra",
+    "situation": "run-s205-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Something strange has grown across the road.",
+    "where": "n3 before",
+    "speaker": "actor",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "There, the way is clear.",
+    "where": "n3 pass",
+    "speaker": "actor",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Ha! Well done, friend!",
+    "where": "n3 pass",
+    "speaker": "Goriel",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "I fouled it. Some cargo is lost.",
+    "where": "n3 fail",
+    "speaker": "actor",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Costly. We keep moving.",
+    "where": "n3 fail",
+    "speaker": "Tarvek",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Tendrils and shadows! Stay close, please.",
+    "where": "n4 before",
+    "speaker": "Rovena",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Come again! I am barely warm!",
+    "where": "n4 win",
+    "speaker": "Goriel",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "I did not run, Goriel. Mostly.",
+    "where": "n4 win",
+    "speaker": "Rovena",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "That maw is huge. Worth every coin.",
+    "where": "n6 before",
+    "speaker": "Tarvek",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "It is dead? Truly dead? Good.",
+    "where": "n6 win",
+    "speaker": "Rovena",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Told you, Rovena! My way works!",
+    "where": "n6 win",
+    "speaker": "Goriel",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "We lived. I truly did not expect that.",
+    "where": "reward win",
+    "speaker": "Rovena",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Thank the gods we got out.",
+    "where": "reward loss",
+    "speaker": "Rovena",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Drinks all round, Rovena! I am buying!",
+    "where": "reward win",
+    "speaker": "Goriel",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Bah! We go back and finish it!",
+    "where": "reward loss",
+    "speaker": "Goriel",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Pay me first, Goriel. Then drink.",
+    "where": "reward win",
+    "speaker": "Tarvek",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "No pay for this. Never again.",
+    "where": "reward loss",
+    "speaker": "Tarvek",
+    "situation": "run-s206-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Everyone stay together! I will lead us.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "This way! I saw tracks past that ridge.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Oops, I lost the way. Sorry!",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Oh, that must be the Hunger. Steady!",
+    "where": "n3 before",
+    "speaker": "Brinna",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "We did it! Oops, I am fine!",
+    "where": "n3 win",
+    "speaker": "Brinna",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Truly, that went better than I hoped!",
+    "where": "reward win",
+    "speaker": "Brinna",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "We'll do better next time. Truly!",
+    "where": "reward loss",
+    "speaker": "Brinna",
+    "situation": "run-s207-q4-p1",
+    "multi": false,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Three of them. Stay together, Nokira.",
+    "where": "n1 before",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Whatever they were, they bled like anything.",
+    "where": "n1 win",
+    "speaker": "Nokira",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Rest a moment. More may come.",
+    "where": "n1 win",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Listen, everyone. We move on together.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Good. Hold the line and follow me.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Acceptable. I was about to say so.",
+    "where": "n2 pass",
+    "speaker": "Nokira",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "They are not listening. This costs us.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Then we press on with less.",
+    "where": "n2 fail",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "So this is The Hunger. Unremarkable.",
+    "where": "n5 before",
+    "speaker": "Nokira",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "It is done. Well fought, Nokira.",
+    "where": "n5 win",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Naturally. I did read the signs.",
+    "where": "n5 win",
+    "speaker": "Nokira",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Fair work. Let us go home, Nokira.",
+    "where": "reward win",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "We withdrew wisely. No shame in it.",
+    "where": "reward loss",
+    "speaker": "Rurik",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Rurik, I told you it was manageable.",
+    "where": "reward win",
+    "speaker": "Nokira",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "We retreat. Only this once, Rurik.",
+    "where": "reward loss",
+    "speaker": "Nokira",
+    "situation": "run-s208-q5-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Shards, a drone, and a guard. Easy.",
+    "where": "n3 before",
+    "speaker": "Stoval",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "That is all of them. Well done.",
+    "where": "n3 win",
+    "speaker": "Torvak",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Scrap. Nothing more, Torvak.",
+    "where": "n3 win",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "The fort kitchen is still stocked. I'll cook.",
+    "where": "n4 before",
+    "speaker": "actor",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "It's ready. Eat while it's hot.",
+    "where": "n4 pass",
+    "speaker": "actor",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Smells good. I'll take two.",
+    "where": "n4 pass",
+    "speaker": "Stoval",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "It burned. I'm sorry, the pot's ruined.",
+    "where": "n4 fail",
+    "speaker": "actor",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Hunger will not stop us. Move on.",
+    "where": "n4 fail",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "The Warden Engine. Stand back. I will end it.",
+    "where": "n6 before",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "It stopped. Rain would have been worse.",
+    "where": "n6 win",
+    "speaker": "Stoval",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "The fort is quiet now. Let's rest.",
+    "where": "n6 win",
+    "speaker": "Torvak",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "The fort is safe. No need to thank me.",
+    "where": "reward win",
+    "speaker": "Torvak",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "I could have mended more. Next time.",
+    "where": "reward loss",
+    "speaker": "Torvak",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Nobody should thank me, Torvak. Just walk.",
+    "where": "reward win",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "The machines remain. I will return, grimly.",
+    "where": "reward loss",
+    "speaker": "Olwen",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Good hunt. I would take that shot again.",
+    "where": "reward win",
+    "speaker": "Stoval",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Rain is coming, Olwen. Better move.",
+    "where": "reward loss",
+    "speaker": "Stoval",
+    "situation": "run-s209-q6-p3",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Thick thorns choke the gate. Nature's doing.",
+    "where": "n2 before",
+    "speaker": "actor",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Done. Path's clear.",
+    "where": "n2 pass",
+    "speaker": "actor",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Ha, I knew you'd manage it!",
+    "where": "n2 pass",
+    "speaker": "Lunaris",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Tangled worse now. Lost some coin.",
+    "where": "n2 fail",
+    "speaker": "actor",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Move on. Keep going.",
+    "where": "n2 fail",
+    "speaker": "Helwen",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Big mouth. I'll shut it.",
+    "where": "n3 before",
+    "speaker": "Helwen",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Did you see that? Perfect finish!",
+    "where": "n3 win",
+    "speaker": "Lunaris",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Charged in. Worked. Don't gloat, Lunaris.",
+    "where": "n3 win",
+    "speaker": "Helwen",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Done. Pay up. No talking.",
+    "where": "reward win",
+    "speaker": "Helwen",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Should have charged harder.",
+    "where": "reward loss",
+    "speaker": "Helwen",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "Ha, told you we'd win, Helwen!",
+    "where": "reward win",
+    "speaker": "Lunaris",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  },
+  {
+    "text": "That wasn't my fault, Helwen. Honestly.",
+    "where": "reward loss",
+    "speaker": "Lunaris",
+    "situation": "run-s210-q4-p2",
+    "multi": true,
+    "model": "sonnet",
+    "ver": "new"
+  }
+]

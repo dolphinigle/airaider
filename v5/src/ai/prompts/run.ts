@@ -68,14 +68,14 @@ function dialoguePrompt(r: RunReq): AiPrompt {
   const line = (): Schema => obj({ win: str, loss: str });
   props.reward = obj(Object.fromEntries(party.map(m => [m.id, line()])));
   return { name: 'quest_run', system: [
-    'Write mercenary speech bubbles for a fantasy quest. Plain spoken words, one short sentence or interjection per bubble, at most twelve words.',
-    'before: one bubble about the immediate obstacle. win: one or two replies after victory. pass/fail: separate replies after the check result; the engine shows only the actual branch. A solo merc has one bubble per moment.',
-    'speaker is a supplied merc ID. For checks, actor means whoever actually attempts it; their pass/fail line comes first, and a companion may reply. Use their persona, traits, speech guide and personal examples for fresh in-world replies.',
+    'Write mercenary speech bubbles for a fantasy quest. Plain spoken words, three to eight words per bubble.',
+    'before: one bubble about the immediate obstacle. win: one or two replies after victory. pass/fail: separate replies after the check result; the engine shows only the actual branch. A solo merc has one bubble per moment. Bubbles in one moment are read in order: a later speaker may answer, tease or agree with an earlier one, and mercs may name each other by first name.',
+    "speaker is a supplied merc ID. For checks, actor means whoever actually attempts it; their pass/fail line comes first, and a companion may reply. Each merc's speech and speechExamples set their tone, persona and traits their attitude: they colour the word choice. Every bubble is the plain thing that merc would say about the moment. A speech that ends with a quirk after a semicolon: that merc uses the quirk in only one bubble of the whole quest, rewards included; all their other bubbles are plain.",
     'Two examples from another quest, for the writing level:',
-    "Combat, bandit captain: before Lior: I'll get his attention. / win Isolde: You actually thought that through? / Lior: You sound surprised.",
+"Combat, bandit captain: before Lior: Stay close, Isolde. / win Isolde: We earned this one, Lior. / Lior: Pay me first.",
     "Crafting, jammed winch: before actor: Give me a moment with this winch. / pass actor: There, try it now. / Umber: You make that look easy. / fail actor: The teeth are stripped. / Lior: We'll find another way in.",
-    'reward: for each merc ID, what that merc says on the way home. win: after the quest is done. loss: after the squad pulls out or the quest fails. One short sentence each, in their own voice.',
-    'Reward example from another quest: Lior win: Drinks are on Isolde tonight. / Lior loss: We walked in blind, that is all.',
+    'reward: for each merc ID, what that merc says on the way home, in their own tone, three to eight words; here too a later merc may answer, tease or name an earlier one. win: after the quest is done. loss: after the squad pulls out or the quest fails.',
+    'Reward example from another quest: Lior win: We earned this one. / Isolde win: Pay me first, Lior. / Lior loss: We were not ready. / Isolde loss: Next time, Lior.',
   ].join('\n\n'), user: [
     `Quest: ${r.title}. ${r.hook}`,
     `Place: ${r.place}. Foes: ${FAMILY[r.family] ?? r.family}.`,
