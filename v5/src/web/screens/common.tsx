@@ -5,7 +5,7 @@ import type { ScreenProps } from './props';
 import { eventBanner, type EventBanner } from '../../engine/index';
 import type { Choice, GameState } from '../../engine/types';
 import { ChoiceBtn } from '../ui';
-import { Chip, tip } from '../kit';
+import { Chip, Modal, tip } from '../kit';
 import './weekplan.css';
 export { ScreenHead } from '../kit/frames';
 
@@ -39,6 +39,29 @@ const eventTip = (b: EventBanner): string[] => [...effectTip(b), ...b.answer.map
 function goChoice(b: EventBanner, cs: Choice[]): Choice | undefined {
   const open = (f: (cmd: { screen: string; id?: string }) => boolean) => cs.find(c => c.cmd.t === 'open' && f(c.cmd as { screen: string; id?: string }));
   return (b.target.screen ? open(x => x.screen === b.target.screen) : undefined) ?? (b.target.building ? open(x => x.screen === 'building' && x.id === b.target.building) : undefined);
+}
+
+/**
+ * D-0547: the week's events announced as one centred card when the week starts (Darkest Dungeon's event card): per event its big
+ * icon, the title, the flavour, the effect chips and the answer lines, stacked; one 'Begin the week ▸' (Esc or outside also close).
+ * The shell decides when it shows (once per week, on the first plan screen); the banner box stays as the reminder.
+ */
+export function EventIntro({ s, open, onClose }: { s: GameState; open: boolean; onClose: () => void }) {
+  const banner = eventBanner(s);
+  return (
+    <Modal open={open && banner.length > 0} onClose={onClose} title={`Week ${s.week}`} icon="📅" narrow testid="event-intro">
+      {banner.map(b => (
+        <div key={b.id} className={`evintro ${b.tag === 'GOOD' ? 'good' : 'bad'}`} data-testid="event-intro-card">
+          <span className="evi-art" aria-hidden="true">{eventIcon(b)}</span>
+          <h3 className="evi-title">{b.title}</h3>
+          <p className="evi-flavor">{b.flavor}</p>
+          <span className="ev-chips">{b.chips.map((c, i) => <Chip key={i} size="sm" icon={c.icon} text={c.text} tone={c.tone === 'good' ? 'ok' : 'bad'} tip={effectTip(b)} />)}</span>
+          {b.answer.map((a, i) => { const m = /^(Answer|Use it):\s*(.*)$/.exec(calm(a)); return <p key={i} className="evi-answer">{m ? <><b>{m[1]}:</b> {m[2]}</> : calm(a)}</p>; })}
+        </div>
+      ))}
+      <button type="button" className="btn go evi-go" data-testid="event-intro-go" onClick={onClose}>Begin the week ▸</button>
+    </Modal>
+  );
 }
 
 /** The week the banner was put away in (per save: its seed and week), in localStorage behind try/catch (a blocked store shows it open). */
