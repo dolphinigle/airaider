@@ -65,13 +65,13 @@ P7. Haiku, final prompt, r07
 P8. Haiku, final prompt, r08
 P9. Haiku, final prompt, r09
 P10. Haiku, final prompt, r10
-P11. Sonnet, final prompt, r11, persona REJECTED by the 140-character check (182)
-P12. Sonnet, final prompt, r12, persona REJECTED by the 140-character check (209)
+P11. Sonnet, final prompt, r11
+P12. Sonnet, final prompt, r12
 P13. Sonnet, final prompt, r13
-P14. Sonnet, final prompt, r14, persona REJECTED by the 140-character check (203)
+P14. Sonnet, final prompt, r14
 P15. Sonnet, final prompt, r15
-P16. Sonnet, final prompt, r16, persona REJECTED by the 140-character check (185)
-P17. Sonnet, final prompt, r17, persona REJECTED by the 140-character check (191)
+P16. Sonnet, final prompt, r16
+P17. Sonnet, final prompt, r17
 P18. Sonnet, final prompt, r18
 P19. Sonnet, final prompt, r19
-P20. Sonnet, final prompt, r20, persona REJECTED by the 140-character check (191)
+P20. Sonnet, final prompt, r20

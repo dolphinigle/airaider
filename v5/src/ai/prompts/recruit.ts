@@ -7,7 +7,13 @@
 import { P } from '../../engine/params';
 import type { RecruitReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
+import { hash } from '../../engine/util';
 import { an, arr, gloss, list, num, obj, str, strEnum, type Schema } from './common';
+
+/** D-0548 (Fable, persona-fable-2): the Persona's dealt first word. Cheap models vary only on dealt inputs; it is hashed from the
+ *  request's own dealt atoms (no new field, no gameplay rng). */
+export const OPEN = ['Wants', 'Fears', 'Loves', 'Hates', 'Sure', 'Needs', 'Thinks', 'Misses'];
+export const personaOpener = (r: RecruitReq): string => OPEN[hash(`${r.ref}:${r.initial}:${r.atom}:persona`) % OPEN.length]!;
 
 export function recruitPrompt(r: RecruitReq): AiPrompt {
   const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`;
@@ -38,14 +44,14 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     `room: the style they prefer for their room, from: ${list(r.styles)}.`,
     `background: their exact former trade in one or two words, a specific kind of ${r.background.toLowerCase()}.`,
     `name: a given name that fits them, starting with ${r.initial}.`,
-    'persona: who they are underneath: what they want or fear and the belief behind it, in one or two plain sentences starting with different words. Add a flaw that goes with it, not a kindness. An unpleasant belief stays unpleasant.',
+    `persona: two short sentences, under twenty-five words, starting "${personaOpener(r)}": what they want, fear or think inside, not what they do. Kind traits give a kind inner life with a small worry, harsh traits a harsh one, mixed traits a tug between them.`,
     'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting" or "formal, polite".',
     `speechExamples: ${num(P.ai.speechExamples)} plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist."${r.quirk ? ' Exactly one of them shows the quirk; the other is plain.' : ''}`,
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.',
-    'Persona fits in a hundred eighty characters, Bio and speech in a hundred forty. Examples from other characters:',
-    'Persona (Greedy, Deceitful): Wants enough coin never to need anyone again. Trusts a deal only while she is winning it.',
-    'Persona (Proud, Gregarious): Needs to be the best in the room and to be seen at it. Fears being forgotten.',
-    'Persona (Calm, Diligent): Thinks good work speaks for itself. Has no patience for talkers.',
+    'Bio and speech fit in a hundred forty characters. Examples from other characters:',
+    'Persona (Kind, Diligent): Loves a full table and a job done right. Worries that she is too soft for this work.',
+    'Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Hates anyone who pities the weak.',
+    "Persona (Craven, Kind): Fears pain more than anything, his own or anyone else's. Wishes he were braver.",
     'Bio: A veteran mercenary who spent his career defending the town and training younger fighters.',
     'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
   );

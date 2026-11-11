@@ -4,6 +4,7 @@ import { advanceRun, startRun } from '../src/engine/quest';
 import { dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
 import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
 import { QUIRKS } from '../src/engine/text/atoms';
+import { OPEN, personaOpener, recruitPrompt } from '../src/ai/prompts/recruit';
 import { P } from '../src/engine/params';
 import { clone } from '../src/engine/util';
 
@@ -157,6 +158,18 @@ describe('D-0358 sparse dialogue', () => {
     for (const g of new Set([...Object.keys(stock0), ...Object.keys(s.stock)])) expect(net[g] ?? 0).toBeCloseTo((s.stock[g] ?? 0) - (stock0[g] ?? 0), 6);
   });
 
+  it('D-0548: the Persona opens with a dealt word, hashed from the request, the same on a rerun, varied across recruits', () => {
+    const seen = new Set<string>();
+    for (let seed = 1; seed <= 20; seed++) for (const r of aiRequests(newGame({ seed }))) {
+      if (r.kind !== 'recruit') continue;
+      const w = personaOpener(r);
+      expect(OPEN).toContain(w);
+      expect(recruitPrompt(r).user).toContain(`starting "${w}"`);
+      expect(personaOpener(aiRequests(newGame({ seed })).find(x => x.id === r.id) as typeof r)).toBe(w);
+      seen.add(w);
+    }
+    expect(seen.size).toBe(OPEN.length);
+  });
   describe('D-0548 rare speech quirks (engine-dealt, hashed)', () => {
     it('about one recruit in ten is dealt a quirk from the table, the same on a rerun, with no rng drawn', () => {
       let dealt = 0, total = 0;
