@@ -2,7 +2,7 @@
 // mercImg (as Face), the frame colour the unit's best star tier (the engine's unitStar, icons.css's five tier colours), and every
 // bar is an engine value passed in (hp and its max, xpBar, a levelGate), never computed here.
 
-import { useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
+import { createContext, useContext, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
 import type { Choice, Merc } from '../../engine/types';
 import { unitStar, type LevelGate } from '../../engine/index';
 import { initials, mercImg } from '../look';
@@ -15,6 +15,46 @@ import './kit.css';
 
 type Send = (c: Choice) => void;
 export type PortraitSize = 'xs' | 'sm' | 'md' | 'lg';
+
+// ------------------------------------------------------------ the unit card popup's door (D-0545)
+
+/** The unit card popup (the app shell's UnitCardHost holds it; null outside the game: the start screen, the kit gallery). */
+export interface UnitCardApi { openUnit: (id: string) => void }
+export const UnitCardContext = createContext<UnitCardApi | null>(null);
+/** `openUnit(id)` shows that unit's card over the current screen (a no-op outside the game). */
+export function useUnitCard(): UnitCardApi { return useContext(UnitCardContext) ?? NO_CARD; }
+const NO_CARD: UnitCardApi = { openUnit: () => undefined };
+/** True inside a Slot that has its own press (assign, pick up, switch): a face there opens its card on right-click or hold only. */
+const InAction = createContext(false);
+/** The tip line a face with its own press adds (D-0545). */
+export const CARD_HINT = 'right-click or hold: card';
+const LONG_MS = 500, SLOP = 8;
+/** An interactive element around `el` (not `el` itself): its press owns the click. */
+const actionAbove = (el: HTMLElement): boolean => !!el.parentElement?.closest('button, a[href], [role="button"]');
+
+/** A press-and-hold on touch (and a right-click) opens the card; the click a hold ends with is swallowed, so the face's own press
+ * (or its slot's) does not also run. Movement past SLOP (a drag) cancels it. */
+function useCardPress(open: (() => void) | null, holdToo: boolean) {
+  const t = useRef(0);
+  if (!open) return {};
+  const swallow = (): void => {
+    const eat = (c: MouseEvent): void => { c.stopPropagation(); c.preventDefault(); };
+    window.addEventListener('click', eat, { capture: true, once: true });
+    setTimeout(() => window.removeEventListener('click', eat, { capture: true }), 600);
+  };
+  return {
+    onContextMenu: (e: ReactMouseEvent) => { e.preventDefault(); e.stopPropagation(); clearTimeout(t.current); open(); },
+    onPointerDown: (e: ReactPointerEvent<HTMLElement>) => {
+        if (e.pointerType !== 'touch' || (!holdToo && !actionAbove(e.currentTarget))) return; // a plain face opens on its tap
+        const x0 = e.clientX, y0 = e.clientY, id = e.pointerId;
+        const stop = (): void => { clearTimeout(t.current); window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', stop); window.removeEventListener('pointercancel', stop); };
+        const move = (ev: PointerEvent): void => { if (ev.pointerId === id && Math.hypot(ev.clientX - x0, ev.clientY - y0) > SLOP) stop(); };
+        clearTimeout(t.current);
+        t.current = window.setTimeout(() => { stop(); swallow(); open(); }, LONG_MS);
+        window.addEventListener('pointermove', move); window.addEventListener('pointerup', stop); window.addEventListener('pointercancel', stop);
+    },
+  };
+}
 
 /** A corner badge on a card or a slot. */
 export interface BadgeSpec { kind: BadgeKind; n?: number; tip?: string[] }
@@ -53,7 +93,9 @@ function FaceImg({ m }: { m: Pick<Merc, 'name' | 'skills' | 'traits'> }) {
 /**
  * The unit token: the face in a frame of its best star tier's colour, a round level badge bottom-left, up to two Badges top-right
  * (then `+`), thin bars under the face, then the name (sm and up) and the key number. `dim`: away (the face dims). With `c` and
- * `send` a press sends the unit's listed open choice; `onClick` makes it a screen's toggle instead.
+ * `send` a press sends that listed choice; `onClick` makes it a screen's toggle instead. D-0545: a face with no press of its own (or
+ * whose press only opened the unit's full card) opens the unit card popup on a click; a face with a press of its own, or inside a
+ * Slot or button that has one, keeps it and opens the popup on right-click or a press-and-hold, with CARD_HINT in its tip.
  */
 export function PortraitCard({ m, size = 'sm', level, stars, badges, bars, keyNumber, name, selected, dim, c, send, onClick, tip: t, testid }: {
   m: Merc; size?: PortraitSize; level?: number | false; stars?: boolean; badges?: readonly BadgeSpec[]; bars?: PortraitBars; keyNumber?: ReactNode;
@@ -65,7 +107,13 @@ export function PortraitCard({ m, size = 'sm', level, stars, badges, bars, keyNu
   const shown = typeof name === 'string' ? name : m.name;
   const cap = size === 'xs' ? 1 : 2, bs = badges ?? [], more = bs.length - cap;
   const cls = `k-pc ${size} tier${tier}${selected ? ' sel' : ''}${dim ? ' dim' : ''}`;
-  const lines = t ?? [m.name, lv != null && `Level ${lv}`, dim && 'Away'];
+  const card = useContext(UnitCardContext), inAction = useContext(InAction);
+  const cardOpen = !!c && c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === m.id; // the popup stands in for the full card's door
+  const own = cardOpen && card ? undefined : c && send ? () => send(c) : onClick;
+  const openCard = card ? () => card.openUnit(m.id) : null;
+  const held = useCardPress(openCard, !!own || inAction);
+  const base = t ?? [m.name, lv != null && `Level ${lv}`, dim && 'Away'];
+  const lines = openCard && (own || inAction) && base.some(x => typeof x === 'string' && x) ? [...base, CARD_HINT] : base;
   const body = <>
     <span className="k-pc-face">
       <FaceImg m={m} />
@@ -78,10 +126,13 @@ export function PortraitCard({ m, size = 'sm', level, stars, badges, bars, keyNu
     {stars && <StarRow n={star} size="xs" tip={false} />}
     {keyNumber != null && <span className="k-pc-key">{keyNumber}</span>}
   </>;
-  const press = c && send ? () => send(c) : onClick;
-  return press
-    ? <button type="button" className={`${cls} press`} aria-pressed={onClick && !c ? !!selected : undefined} {...tip(lines)} onClick={press} data-testid={testid}>{body}</button>
-    : <span className={cls} role="group" {...tip(lines)} data-testid={testid}>{body}</span>;
+  if (own) return <button type="button" className={`${cls} press`} aria-pressed={onClick && !c ? !!selected : undefined} {...tip(lines)} {...held} onClick={own} data-testid={testid}>{body}</button>;
+  if (openCard && !inAction) { // a plain face: a click opens the card, unless a press around it owns the click (then right-click does)
+    const go = (e: ReactMouseEvent<HTMLElement>): void => { if (!actionAbove(e.currentTarget)) { e.stopPropagation(); openCard(); } };
+    return <span className={`${cls} press`} role="button" tabIndex={0} {...tip(lines)} {...held} data-testid={testid} data-card={m.id} onClick={go}
+      onKeyDown={e => { if ((e.key === 'Enter' || e.key === ' ') && !actionAbove(e.currentTarget)) { e.preventDefault(); e.stopPropagation(); openCard(); } }}>{body}</span>;
+  }
+  return <span className={cls} role="group" {...tip(lines)} {...held} data-testid={testid}>{body}</span>;
 }
 
 // ------------------------------------------------------------ Slot
@@ -116,7 +167,7 @@ export function Slot({ state, size = 'sm', icon, lit, dim, over, held, drop, uni
     <button type="button" className={cls} aria-label={label} aria-pressed={state === 'filled' && unit ? !!held : undefined} aria-disabled={state === 'locked' || dim || undefined}
       {...tip(lines, { named: !!label })} data-testid={testid} {...data}
       onClick={onClick} onPointerDown={onPointerDown} onDragStart={e => e.preventDefault()}>
-      {inner}{state !== 'filled' && children}
+      <InAction.Provider value>{inner}{state !== 'filled' && children}</InAction.Provider>
     </button>
   );
 }

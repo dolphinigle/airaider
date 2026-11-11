@@ -144,8 +144,9 @@ export function Drawer({ open, onClose, title, icon, testid, children }: { open:
 
 // ------------------------------------------------------------ Modal
 
-/** The one overlay (the Icon key, the AI log): centred, `--panel` on a dimmed page, its title and ×; `wide` for a table. */
-export function Modal({ open, onClose, title, icon, wide, testid, children }: { open: boolean; onClose: () => void; title: ReactNode; icon?: ReactNode; wide?: boolean; testid?: string; children?: ReactNode }) {
+/** The one overlay (the Icon key, the AI log, a unit's card): centred, `--panel` on a dimmed page, its title and ×; `wide` for a
+ * table, `narrow` for one card. */
+export function Modal({ open, onClose, title, icon, wide, narrow, testid, children }: { open: boolean; onClose: () => void; title: ReactNode; icon?: ReactNode; wide?: boolean; narrow?: boolean; testid?: string; children?: ReactNode }) {
   const box = useRef<HTMLDivElement>(null);
   useOverlay(open, onClose, box, true);
   if (!open) return null;
@@ -153,7 +154,7 @@ export function Modal({ open, onClose, title, icon, wide, testid, children }: { 
   return portal(
     <div className="k-layer k-modal-layer">
       <div className="k-backdrop" onClick={onClose} aria-hidden="true" />
-      <div ref={box} className={`k-modal${wide ? ' wide' : ''}`} role="dialog" aria-modal="true" aria-label={name} tabIndex={-1} data-testid={testid}>
+      <div ref={box} className={`k-modal${wide ? ' wide' : ''}${narrow ? ' narrow' : ''}`} role="dialog" aria-modal="true" aria-label={name} tabIndex={-1} data-testid={testid}>
         <header className="k-ohead">{icon != null && <span className="k-ic" aria-hidden="true">{icon}</span>}<h2 className="k-otitle">{title}</h2><CloseX onClose={onClose} name={name} /></header>
         <div className="k-obody">{children}</div>
       </div>

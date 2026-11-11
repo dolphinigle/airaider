@@ -6,15 +6,12 @@
 import { NEED_GLYPH, buildingKey, hungerPreview, weekPlan, type PlanKind, type PlanRow, type PlanWarning } from '../../engine/index';
 import type { Choice, Merc } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { findChoice, goodIcon, unitById } from '../look';
+import { goodIcon, unitById } from '../look';
 import { Chip, PortraitCard, tip, type BadgeSpec } from '../kit';
 import { ChoiceBtn } from '../ui';
 import { ScreenHead } from './common';
-import { walkTo } from './Housing';
 import type { ScreenProps } from './props';
 import './weekplan.css';
-
-type Act = ScreenProps['act'];
 
 /** The lanes, in the order the brief lists them: icon and name (the name is the lane's tip and its one word). */
 const LANES: { kind: PlanKind; icon: string; name: string }[] = [
@@ -57,10 +54,8 @@ function head(w: PlanWarning): { icon: string; title: string; tone: 'bad' | 'war
   }
 }
 
-/** Open a unit's card: it is not listed on this screen, so walk back and through listed choices only (the Roster door on the base). */
-const openUnit = (cs: Choice[], act: Act, id: string): void => walkTo(cs, act, now => findChoice(now, 'open', x => x.screen === 'merc' && x.id === id), 'roster');
-
-function Face({ m, row, mark, onOpen, size = 'sm', badges = [] }: { m: Merc; row?: PlanRow; mark?: string; onOpen: () => void; size?: 'xs' | 'sm'; badges?: BadgeSpec[] }) {
+/** A unit's face: a click opens its card popup (D-0545). */
+function Face({ m, row, mark, size = 'sm', badges = [] }: { m: Merc; row?: PlanRow; mark?: string; size?: 'xs' | 'sm'; badges?: BadgeSpec[] }) {
   const away = row?.kind === 'quest' || row?.kind === 'loan';
   const at = row?.building && (row.kind === 'work' || row.kind === 'rest') ? row.building : null;
   const where = at ? ((JOBS[at]?.length ?? 0) > 1 ? `${at}: ${row!.job}` : at) : row && row.kind !== 'quest' && (row.kind !== 'idle' || row.building) ? row.what : null;
@@ -68,7 +63,7 @@ function Face({ m, row, mark, onOpen, size = 'sm', badges = [] }: { m: Merc; row
   const bs: BadgeSpec[] = [...(m.thrall ? [{ kind: 'thrall' as const, tip: ['Thrall'] }] : []), ...badges];
   return (
     <span className="wp-face">
-      <PortraitCard m={m} size={size} name={false} dim={away} badges={bs.length ? bs : undefined} onClick={onOpen} tip={lines} />
+      <PortraitCard m={m} size={size} name={false} dim={away} badges={bs.length ? bs : undefined} tip={lines} />
       {at && mark && <span className="wp-bic" aria-hidden="true">{mark}</span>}
     </span>
   );
@@ -81,7 +76,7 @@ function Alert({ w, fix, s, cs, act, send, calendar }: { w: PlanWarning; fix: Ch
     <div className={`wp-alert ${h.tone}`} data-testid={`alert-${w.kind}`} {...tip([w.text, w.kind === 'forecast' && calendar])}>
       <span className="wp-aic" aria-hidden="true">{h.icon}</span>
       <b className="wp-atitle">{h.title}</b>
-      {units.length > 0 && <span className="wp-afaces">{units.slice(0, 4).map(m => <Face key={m.id} m={m} size="xs" onOpen={() => openUnit(cs, act, m.id)} />)}{units.length > 4 && <span className="wp-more">+{units.length - 4}</span>}</span>}
+      {units.length > 0 && <span className="wp-afaces">{units.slice(0, 4).map(m => <Face key={m.id} m={m} size="xs" />)}{units.length > 4 && <span className="wp-more">+{units.length - 4}</span>}</span>}
       {w.goods && <span className="wp-agoods">{w.goods.map(g => <span key={g.good} className="wp-good" role="img" {...tip([g.good, `have ${g.have} of ${g.need}`])}>{goodIcon(g.good)}</span>)}</span>}
       {w.kind === 'unstaffed' && <span className="wp-down" role="img" {...tip(['Morale falls', `${w.need} not served`])}>🙂▼</span>}
       {fix && <ChoiceBtn c={fix} send={send} kind="small">{fixWord(w)} ▸</ChoiceBtn>}
@@ -116,7 +111,7 @@ export function WeekPlan({ s, cs, send, act }: ScreenProps) {
             <section key={l.kind} className={`wp-lane${l.kind === 'idle' ? ' idle' : ''}`} data-testid={`lane-${l.kind}`}>
               <header className="wp-lhead" {...tip([l.name, `${rows.length}`])}><span aria-hidden="true">{l.icon}</span><span className="wp-lname">{l.name}</span><span className="wp-ln">{rows.length}</span></header>
               <div className="wp-lfaces">
-                {rows.map(r => { const m = unitById(s, r.unit); return m ? <Face key={r.unit} m={m} row={r} mark={r.building ? keyIcon(r.building) : undefined} badges={marks.get(r.unit)} onOpen={() => openUnit(cs, act, r.unit)} /> : null; })}
+                {rows.map(r => { const m = unitById(s, r.unit); return m ? <Face key={r.unit} m={m} row={r} mark={r.building ? keyIcon(r.building) : undefined} badges={marks.get(r.unit)} /> : null; })}
               </div>
             </section>
           );

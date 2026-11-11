@@ -73,6 +73,7 @@ await shot('pens-upgraded');
 
 // the captive's card and its way back to the Pens
 await click('[data-testid="captive-face"] >> nth=0');
+await click('[data-testid="unit-popup"] [data-testid="inspect-open"]'); // D-0545: the face opens its card popup; Open card ▸ the full card
 await page.waitForSelector('[data-testid="captive-card"]');
 await shot('captive-card');
 await click('[data-testid="captive-lesson"] button'); // the lesson Slot opens the Pens

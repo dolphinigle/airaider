@@ -69,6 +69,7 @@ check(/leaving 2\/3/i.test(roster) && /hungry 1\/3/i.test(roster), 'the Roster s
 check(await page.locator('[data-testid="roster-cards"] .k-badge.b-bad[data-tip*="leaving"]').count() > 0 && await page.locator('[data-testid="roster-cards"] .k-badge.b-warn[data-tip*="Hungry 1/3"]').count() > 0, 'a leaving merc\'s hunger badge is red, a hungry one\'s amber');
 await shot('roster');
 await click('[data-testid="roster-card"]:has([data-tip*="leaving"]) .k-pc.press');
+await click('[data-testid="unit-popup"] [data-testid="inspect-open"]'); // D-0545: the face opens its card popup; Open card ▸ the full card
 await page.waitForSelector('[data-testid="level-block"]');
 check(/will leave next week if Food is short again/.test(await tips(page.locator('section.screen'))), 'the merc card shows the Hungry thought');
 await shot('merc-hungry');

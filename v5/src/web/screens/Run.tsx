@@ -13,7 +13,7 @@ import type { Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/
 import { checkPreview, choices, maxHp, nextFight, restClear, step } from '../../engine/index';
 import { KIND_ICON, PROPS, RANGED_SKILLS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
 import { Face, HpBar, Sprite, Stars } from '../ui';
-import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, type ChipState } from '../kit';
+import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
 import { sfx } from '../sound';
 import type { ScreenProps } from './props';
 import './run.css';
@@ -153,6 +153,7 @@ function fitSpeech(el: HTMLDivElement | null): void {
 }
 
 export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b: boolean) => void }) {
+  const card = useUnitCard(); // D-0545: a merc on the stage opens its card popup
   const first = useRef(s);
   const run0 = first.current.quest.run;
   const [view, setView] = useState<GameState>(s);            // the state after the last node played out (track, banked)
@@ -361,7 +362,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
         <div className="banner">{speech ? '' : banner}</div>
         <div className="r-hud">{!ended && <Odds s={view} />}<Loot banked={loot} /></div>
         {actors.map(a => (
-          <div key={a.id} className={`actor ${a.side}${a.boss ? ' boss' : ''}${a.down ? ' down' : ''} pose-${a.pose}`} style={{ left: `${a.x}%` }}>
+          <div key={a.id} className={`actor ${a.side}${a.boss ? ' boss' : ''}${a.down ? ' down' : ''} pose-${a.pose}`} style={{ left: `${a.x}%`, cursor: a.side === 'merc' ? 'pointer' : undefined }} data-card={a.side === 'merc' ? a.id : undefined} onClick={a.side === 'merc' ? () => card.openUnit(a.id) : undefined}>
             {speech?.unit === a.id && <div ref={fitSpeech} className="qspeech" role="status" aria-label={`${a.name} says`}><span>{speech.text}</span></div>}
             {a.side !== 'prop' && <span className={`aname${a.boss ? ' r-boss' : ' r-hov'}`}>{a.boss ? `☠ ${a.name}` : a.name.split(' ')[0]}</span>}
             {a.side !== 'prop' && <Tokens list={a.tokens} />}

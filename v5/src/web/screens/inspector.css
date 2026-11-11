@@ -25,6 +25,9 @@
 .mi .mc-en { font-size: var(--t-lg); }
 .mi .mc-attr b { font-size: var(--t-md); }
 .mi .mc-attrs { gap: var(--s1); }
+/* the card is narrow (the inspector column, the unit popup, D-0545): the level button goes under the bars, as on a phone */
+.mi .mc-level { grid-template-columns: auto minmax(0, 1fr); }
+.mi .mc-lvbtn { grid-column: 1 / -1; grid-row: auto; justify-items: stretch; }
 .mi .mc-attr { padding: var(--s1) 0; }
 .mi-head .k-stars, .mi-head .starrow { flex: none; }
 
