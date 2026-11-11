@@ -12,7 +12,7 @@ The designer: "the end of week screen should also show exp gained by units, etc,
 
 ## Automatic level-ups (branch `code/auto-levelup`, 2026-11-11, D-0544, E-0193)
 
-The designer: "level up should be automatic". Built: End week's new step 7c levels every merc and thrall whose bar is full and whose Morale (Terror) meets the next level's need, through the click's own `levelUp`, after this week's wages (the new wage from next week). The report's XP record gains `leveled: {from, to}`; the 'XP this week' strip shows a glowing `⤒ Lv 4 → 5` and `⤒ N levelled up`, the text report one line per level-up, and a level-up tops the stock comments. The 'Level up' command stays; the auto-player's level-up habit is deleted. **Next:** merge, then the designer's read in play.
+The designer: "level up should be automatic". Built: End week's new step 7c levels every merc and thrall whose bar is full and whose Morale (Terror) meets the next level's need, through the click's own `levelUp`, after this week's wages (the new wage from next week). The report's XP record gains `leveled: {from, to}`; the 'XP this week' strip shows a glowing `⤒ Lv 4 → 5` and `⤒ N levelled up`, the text report one line per level-up, and a level-up tops the stock comments. The 'Level up' command stays; the auto-player's level-up habit is deleted. E-0193 (seeds 1-8 x 120 against main): deaths 1.5 vs 1.6 per 100 weeks, first rung 8/8, 0 Food/Drink leaves, wages +5.8%; rungs at week 120 within 10% on 5/8 (mean 100%, path noise: the next board is dealt after the level-ups). The WP golden is regenerated. **Next:** merge (the `code/skill-levelups` branch touches the same report strip), then the designer's read in play.
 
 ## Morale list (branch `code/morale-breakdown`, 2026-11-11, D-0541)
 

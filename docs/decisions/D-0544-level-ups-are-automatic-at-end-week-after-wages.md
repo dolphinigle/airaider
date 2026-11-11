@@ -28,5 +28,7 @@ Until now a merc (or thrall) whose XP bar was full and whose Morale (Terror) met
 ## Consequences
 
 - No more level-up clicks. The 'can level' chips, the Reward's levelNote and the Needs level-up strip still show a unit held by Morale, which is the information the player acts on.
-- The level-up tally moves into the week that resolved it (it was counted in the next week's planning), so the history's `tally.levelUp` and the WP golden shift by one week. See E-0193 for the golden check and the bench.
+- The level-up tally moves into the week that resolved it (it was counted in the next week's planning).
+- Next week's quest board is dealt at End week's advance, after the level-ups, so it sees the new levels a planning step sooner than the click did. This is why the WP golden moves: on seeds 1-6 the first differing snapshot is always the week after an End-week level-up (seed 1 week 3: a Lv 3 two-merc quest on offer instead of main's easy one-merc quest). The golden is regenerated for that reason (E-0193).
+- Bench (E-0193, seeds 1-8 x 120 against main): deaths, the first rung and Food/Drink leaves hold, wages +5.8%, the Morale gate no worse but 2 points in weeks 1-30; rungs at week 120 within 10% of main on 5 of 8 seeds (mean 100%, misses both ways: the paths part from week 3). No number was tuned.
 - design/mercs.md (levels), design/loop.md (the week's steps, levels) and design/balance.md updated.
