@@ -48,6 +48,13 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 - Sonnet and Haiku stay the lab writer standing in for GPT (never judges).
 - A design is the designer's ruling only when they accept it (decision records); Fable's output is a recommendation that Claude records as `decided-by: claude` when the designer left it to Claude, and puts to the designer when it is a core design change.
 
+## Briefing builders: how much checking a change needs (designer-approved 2026-11-11)
+Benches and golden checks are slow (a bench is ~3 min per 100 weeks per seed, 8 seeds, plus a baseline; the WP golden test replays 6 games, ~5 min; everything heavy shares one lock). Match the check to the change; this is a prototype (see the banner):
+- **UI-only change** (screens, popups, labels, tooltips, text UI lines; no engine file touched): typecheck, the affected tests, and one quick look (a screenshot or one existing GUI script). **No golden check, no bench.** If you did not touch `v5/src/engine`, skip `test/wp-golden.test.ts` (`WP_GOLDEN_SEEDS=1 npx vitest run test/wp-golden.test.ts` is enough if a sanity run is wanted) and say so in the return.
+- **Small rule change** (an engine rule, a number whose effect is obvious, a habit deletion): typecheck, the full suite, and the golden check, regenerated only after checking the first differing week on each seed is the intended change. **No bench** unless the change moves the economy (gold, wages, Prestige income, Morale gates, XP).
+- **Economy or balance change** (anything that moves gold, wages, Prestige, Morale gates, XP, quest pay or the opening): the bench on the tuning seeds (1-8 x 120) against a baseline of main, and held-out seeds only for a final verdict.
+- Always: commit a WIP early (the machine can crash and `/tmp` is wiped), stage by name, one heavy process at a time under the shared lock, no save compatibility, no polish. Fixtures that auto-play N weeks drift when the auto-player changes: build the state a test needs explicitly.
+
 ## Playtesting and the text UI
 - **Every player-facing feature ships in the text UI** (`v5/src/cli/`) in the same change as the GUI. Playtest by playing the text UI (`npm run -s cli -- …`), never by simulating a UI you can't drive. If the text UI can't show something, fix the text UI.
 - **Browser scripts** (Playwright, port 5199) copy the header of `v5/test/gui/week.mjs`: route-abort or fulfill `/ai/` and set `localStorage['airaider.v5.ai'] = 'off'`. Vite forwards `/ai/` to the designer's live proxy on 3212, whose default is the paid model.
