@@ -239,7 +239,7 @@ function CarefulCard({ c, steps, n }: { c: PullCard; steps: RevealStep[]; n: num
 /** One reveal: the careful reveal on one big card, step by step. */
 function Careful({ card, onClose, note }: { card: PullCard; onClose: () => void; note: string | null }) {
   const steps = useMemo(() => revealSteps(card), [card.ticket]); // eslint-disable-line react-hooks/exhaustive-deps
-  const [n, setN] = useState(1), [auto, setAuto] = useState(false);
+  const [n, setN] = useState(1), [auto, setAuto] = useState(true); // the reveal starts at once (designer 2026-11-11: the open screen should immediately start); Auto pauses it
   useEffect(() => { if (!auto || n >= steps.length) return; const t = window.setTimeout(() => setN(k => k + 1), reduced() ? 120 : 900); return () => clearTimeout(t); }, [auto, n, steps.length]);
   const done = n >= steps.length;
   return (
