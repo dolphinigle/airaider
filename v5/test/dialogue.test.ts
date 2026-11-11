@@ -24,9 +24,11 @@ describe('D-0358 sparse dialogue', () => {
     expect(new Set(Array.from({ length: 20 }, (_, i) => JSON.stringify(dialogueNodes(i, 'q9', 6)))).size).toBeGreaterThan(1);
   });
 
-  it('accepts short reactions and rejects multiple utterances, markup and long bubbles', () => {
-    for (const line of ['Ouch!', 'Huh?', 'Ow...', 'You sound surprised.', 'Hm']) expect(shortUtterance(line)).toBe(line);
-    for (const line of ['Ouch! That hurt.', 'Ouch!That hurt.', 'Stop. Wait.', '<b>Ouch!</b>', 'I took 5 damage.', 'one two three four five six seven eight nine ten eleven twelve thirteen']) expect(shortUtterance(line)).toBeNull();
+  it('accepts short reactions, two short sentences (D-0548) and strips wrapping quotes; rejects markup, digits and long bubbles', () => {
+    for (const line of ['Ouch!', 'Huh?', 'Ow...', 'You sound surprised.', 'Hm', 'Done. Pay me.', 'Well… fine.', 'Ouch! That hurt.']) expect(shortUtterance(line)).toBe(line);
+    expect(shortUtterance('"Done. Pay me."')).toBe('Done. Pay me.');
+    expect(shortUtterance('Stay close, Isolde.')).toBe('Stay close, Isolde.'); // another merc's first name is fine (D-0548)
+    for (const line of ['<b>Ouch!</b>', 'I took 5 damage.', 'one two three four five six seven eight nine ten eleven', 'Absolutely extraordinarily unbelievable circumstances, honestly, truly']) expect(shortUtterance(line)).toBeNull();
   });
 
   it('old active saves gain speech without changing gameplay RNG or effects', () => {
@@ -76,11 +78,13 @@ describe('D-0358 sparse dialogue', () => {
     const s = game(), req = aiRequests(s).find(r => r.kind === 'run') as RunReq;
     const run = s.quest.run!, idx = req.speaking!.at(-1)!, k = `n${idx + 1}`;
     const before = clone(run.dialogue![idx]);
-    const out = { [k]: { before: [{ speaker: run.squad[0], text: 'Ouch! That hurt.' }], win: [{ speaker: run.squad[0], text: 'Ouch!' }] } };
+    const out = { [k]: { before: [{ speaker: run.squad[0], text: 'I took 5 damage.' }], win: [{ speaker: run.squad[0], text: 'Ouch!' }] } };
     const rng = [...s.rng];
     applyAiText(s, { t: 'aiText', id: req.id, out }, []);
     expect(run.dialogue![idx]!.before).toEqual(before!.before);
     expect(run.dialogue![idx]!.win?.[0]?.text).toBe('Ouch!');
+    const other = s.roster.mercs.find(m => m.id === run.squad[1])!.name.split(' ')[0]!, named = `Good work, ${other}.`;
+    expect(checkReply(req, { [k]: { win: [{ speaker: run.squad[0], text: named }] } }).ok[`${k}.win`]).toEqual([{ speaker: run.squad[0], text: named }]);
     expect(s.rng).toEqual(rng);
     run.at = idx + 1;
     const saved = clone(run.dialogue);
@@ -95,10 +99,12 @@ describe('D-0358 sparse dialogue', () => {
     const checked = checkReply(req, { speech: '', speechExample: 'Ouch!' });
     expect(checked.ok.speech).toBe('');
     expect(checked.ok.speechExample).toBe('Ouch!');
-    expect(checkReply(req, { speechExample: 'Ouch! Stop that.' }).bad).toContain('speechExample');
+    expect(checkReply(req, { speechExample: 'I took 5 damage.' }).bad).toContain('speechExample');
     expect(checkReply(req, { speechExamples: ['Ouch!', 'Keep your head down.'] }).ok.speechExamples).toEqual(['Ouch!', 'Keep your head down.']);
-    expect(checkReply(req, { speechExamples: ['Ouch!', 'Ouch!'] }).bad).toContain('speechExamples');
-    expect(checkReply(req, { speechExamples: ['Only one.'] }).bad).toContain('speechExamples');
+    // D-0548: each valid example is kept, deduped; the field fails only when none is valid
+    expect(checkReply(req, { speechExamples: ['Ouch!', 'ouch!'] }).ok.speechExamples).toEqual(['Ouch!']);
+    expect(checkReply(req, { speechExamples: ['Only one.', 'I took 5 damage.'] }).ok.speechExamples).toEqual(['Only one.']);
+    expect(checkReply(req, { speechExamples: ['<b>No</b>', 'I took 5 damage.'] }).bad).toContain('speechExamples');
   });
 
   it('the planned run call matches the departure request, and is never queued (designer 2026-11-09)', () => {
@@ -115,10 +121,10 @@ describe('D-0358 sparse dialogue', () => {
   it('Reward comments: one per living merc, stock lines without the AI, the AI line once it lands, never a number changed', () => {
     const s = game(), run = s.quest.run!, req = aiRequests(s).find(r => r.kind === 'run') as RunReq, [a, b, c] = run.squad;
     const twin = clone(s);
-    const out = { reward: { [a!]: { win: 'Drinks on me tonight.', loss: 'We walked in blind.' }, [b!]: { win: 'Ouch! That hurt.', loss: 'Next time.' } } };
+    const out = { reward: { [a!]: { win: 'Drinks on me tonight.', loss: 'We walked in blind.' }, [b!]: { win: 'I took 5 damage.', loss: 'Next time.' } } };
     const checked = checkReply(req, out);
     expect(checked.ok[`reward.${a}.win`]).toBe('Drinks on me tonight.');
-    expect(checked.bad).toContain(`reward.${b}.win`); // two utterances: the stock line stays
+    expect(checked.bad).toContain(`reward.${b}.win`); // a digit: the stock line stays
     applyAiText(s, { t: 'aiText', id: req.id, out }, []);
     expect(rewardComment(s, run, a!)).toBeNull(); // no result yet
     for (let i = 0; i < 12 && !run.result; i++) { advanceRun(s, []); advanceRun(twin, []); }

@@ -271,10 +271,8 @@ export function reportRequest(s: GameState): void {
   };
   const picked = s.roster.mercs.map(m => ({ m, a: about(m) })).sort((x, y) => x.a[0] - y.a[0])
     .filter((x, i) => i < min || (i < max && x.a[0] <= 4)); // two or three: a third only when it has news
-  const speakers: Req<'report'>['speakers'] = picked.map(({ m, a }) => {
-    const bg = traitOf(m, 'background').toLowerCase();
-    return { unit: m.id, who: `${m.name}, ${traitOf(m, 'race')} ${traitOf(m, 'gender')}, once ${/^[aeiou]/.test(bg) ? 'an' : 'a'} ${bg}`, about: a[1] };
-  });
+  // D-0548: the speaker's tone in brackets; race, gender and trade stay out (the trade became the joke)
+  const speakers: Req<'report'>['speakers'] = picked.map(({ m, a }) => ({ unit: m.id, who: `${m.name} (${m.speech || 'plain'})`, about: a[1] }));
   if (!speakers.length) return;
   put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: s.week, speakers, fallback: { lines: [] } });
 }
@@ -370,8 +368,10 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       f('bio', line(out.bio, 140, { min: 8 }));
       if ('speech' in out) f('speech', out.speech === '' ? '' : line(out.speech, 140, { min: 3 }));
       if ('speechExamples' in out) {
-        const xs = Array.isArray(out.speechExamples) ? out.speechExamples.map(shortUtterance) : [];
-        f('speechExamples', xs.length === P.ai.speechExamples && xs.every((x): x is string => !!x) && new Set(xs.map(x => x!.toLowerCase())).size === xs.length ? xs : null);
+        // D-0548: keep each valid example (deduped); one is enough, none rejects the field
+        const xs = (Array.isArray(out.speechExamples) ? out.speechExamples.map(shortUtterance) : []).filter((x): x is string => !!x)
+          .filter((x, i, a) => a.findIndex(y => y.toLowerCase() === x.toLowerCase()) === i).slice(0, P.ai.speechExamples);
+        f('speechExamples', xs.length ? xs : null);
       }
       if ('speechExample' in out) f('speechExample', out.speechExample === '' ? '' : shortUtterance(out.speechExample));
       break;
@@ -390,7 +390,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, 150, { min: 8 }));
       break;
     }
-    case 'report': req.speakers.forEach((_, i) => f(`n${i + 1}`, line(out[`n${i + 1}`], 100, { min: 4 }))); break;
+    case 'report': req.speakers.forEach((_, i) => f(`n${i + 1}`, shortUtterance(out[`n${i + 1}`]))); break;
     case 'theme': {
       f('title', nameOf(out.title, 28, 3));
       f('flavor', line(out.flavor, 150, { min: 8 }));

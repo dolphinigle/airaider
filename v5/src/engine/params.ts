@@ -639,8 +639,8 @@ export const P = {
   // ------------------------------------------------------------ AI (stage 6)
   ai: {
     speechExamples: 2,       // D-0361: personal voice samples per character
-    dialogueWords: 12,       // D-0358: short utterances, including interjections
-    dialogueChars: 100,
+    dialogueWords: 10,       // D-0358, D-0548: short utterances; the prompts ask three to eight words, ten keeps a near miss
+    dialogueChars: 60,       // D-0548
     dialogueReplies: 2,
     model: 'gpt-6-luna',     // D-0124: every Luna text call, reasoning effort low
     effort: 'low',           // D-0124

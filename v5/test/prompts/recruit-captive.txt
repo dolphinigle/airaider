@@ -10,14 +10,14 @@ skins: for each of the two fighting styles you picked, the name their card shows
 room: the style they prefer for their room, from: Ancient, Rustic, Tribal.
 background: their exact former trade in one or two words, a specific kind of thief.
 name: a given name that fits them, starting with Ti.
-persona: one specific pattern in how they act or relate to people, adding character beyond the listed traits.
-speech: their phrasing or delivery habit, if distinctive; otherwise empty.
-speechExamples: two different short remarks in their voice, each at most twelve words.
+persona: how they come across to the people around them, plain words built on their listed traits.
+speech: how they talk, two or three plain tone words, as "blunt, few words" or "cheerful, chatty" or "formal, polite".
+speechExamples: two plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist."
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.
 Persona, Bio and speech each fit within a hundred forty characters. Style examples from other characters:
-Persona: Acts like a himbo, but is actually very smart underneath.
-Persona: Treats every conversation like a business negotiation, even when flirting.
-Persona: Appoints himself everyone's older brother and sulks when nobody needs him.
+Persona: Quiet and steady. Keeps to herself and does the work.
+Persona: Loud and friendly. Laughs easily and talks to everyone.
+Persona: Polite and careful. Follows orders and checks things twice.
 Bio: A veteran mercenary who spent his career defending the town and training younger fighters.
 Bio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.
 

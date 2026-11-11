@@ -2,12 +2,13 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-The week ends at a mercenary company's base. Each speaker says one short line about their week, in their own voice, as a speech bubble by their face.
-Voice: tired soldiers at the end of a shift, a little wry. Lines from another company, for the voice only:
-"Another week, another blister." "That chapel still smells of smoke." "Bread was burnt again. Ate it anyway."
+The week ends at a mercenary company's base. Each speaker says one plain remark about their week, three to eight words, in the tone in brackets after their name, as a speech bubble by their face.
+The bubbles are read in order, so a later speaker may answer, tease or agree with an earlier one.
+Lines from another company, for the level only:
+Hale (blunt): "We earned this one." Moss (cheerful): "Pay me first, Hale!" Edda (formal): "A quiet week, thank you."
 
-n1: Ines Ashford, orc man, once a physician, who won the job: Hunt in the sunken chapel. One short sentence they say about it.
-n2: Yara Stone, dragonkin man, once an entertainer, who had a quiet week at the base. One short sentence they say about it.
+n1: Ines Ashford (plain), who won the job: Hunt in the sunken chapel.
+n2: Yara Stone (plain), who had a quiet week at the base.
 
 === schema
 {
