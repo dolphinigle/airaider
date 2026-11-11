@@ -104,7 +104,7 @@ D-0498's go. **Step A** (commit e6ceaeba, D-0499): `buildingWp(s, name) → { ba
 
 ## Designer feedback, 2026-11-11 (record first, then act)
 
-**Combat skills do not work (verbatim):** "the combat skills doesnt work. the reason: there really is no functional different from user perspective for the different weapon types." The player cannot tell, or feel, what a weapon type does: no visible, functional difference between combat skills / weapon types. This is core (combat and squad choice are the game). **Next:** Fable designs the fix (read-only, prototype rules: core game only, one rule over a system), then an Opus builder builds it; the designer reads it in play.
+**Combat skills do not work (verbatim):** "the combat skills doesnt work. the reason: there really is no functional different from user perspective for the different weapon types." The player cannot tell, or feel, what a weapon type does: no visible, functional difference between combat skills / weapon types. This is core (combat and squad choice are the game). **Status:** recorded only; the designer said "no need to act on it. just put it somewhere". Not scheduled. When it is picked up: Fable designs it (prototype rules, core game only), then Opus builds.
 
 ## The balance pass (merged from the night branch, 2026-11-10)
 
