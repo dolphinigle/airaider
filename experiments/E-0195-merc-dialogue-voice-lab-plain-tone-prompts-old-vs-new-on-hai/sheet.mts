@@ -1,8 +1,10 @@
 // E-0195: the designer's blind sheet from samples/lines.json and samples/cards.json (lab.mts). Picks are hashed (fixed salt), never
-// hand-chosen: 20 new-prompt lines per model (at most 2 per situation), 8 old-prompt lines (4 per model), 6 stock lines; shuffled
+// hand-chosen: 20 new-prompt lines per model (at most 2 per situation), 8 old-prompt lines (4 per model, from those failing the new
+// shortUtterance), 6 stock lines; shuffled
 // together, numbered with no source. Personas: recruits r01-r10 from Haiku's new cards, r11-r20 from Sonnet's. key.md maps it back.
 //   v5/node_modules/.bin/tsx experiments/E-0195-…/sheet.mts
 import { readFileSync, writeFileSync } from 'node:fs';
+import { shortUtterance } from '../../v5/src/engine/quest/dialogue';
 import { hash } from '../../v5/src/engine/util';
 
 const root = new URL('./', import.meta.url);
@@ -13,9 +15,10 @@ const SALT = 'E-0195';
 const order = <T>(xs: T[], key: (x: T) => string): T[] => [...xs].sort((a, b) => hash(`${SALT}:${key(a)}`) - hash(`${SALT}:${key(b)}`));
 const lineKey = (l: Line): string => `${l.model}:${l.ver}:${l.situation}:${l.where}:${l.speaker}:${l.text}`;
 
+// old lines: only those the new check rejects (the long, quippy class the designer called cheesy), still hashed, not hand-picked
 function pick(model: string, ver: string, n: number, perSituation: number): Line[] {
   const out: Line[] = [], seen: Record<string, number> = {};
-  for (const l of order(lines.filter(x => x.model === model && x.ver === ver), lineKey)) {
+  for (const l of order(lines.filter(x => x.model === model && x.ver === ver && (ver === 'new' || shortUtterance(x.text) === null)), lineKey)) {
     if ((seen[l.situation] ?? 0) >= perSituation) continue;
     seen[l.situation] = (seen[l.situation] ?? 0) + 1; out.push(l);
     if (out.length === n) break;
@@ -39,8 +42,8 @@ const STOCK: { text: string; context: string }[] = [
   { text: 'Watch the flank.', context: 'before an encounter' },
 ];
 const items = [
-  ...pick('haiku', 'new', 20, 2).map(l => ({ text: l.text, context: context(l), source: `new prompt, Haiku (${l.situation}, ${l.where}, ${l.speaker})` })),
-  ...pick('sonnet', 'new', 20, 2).map(l => ({ text: l.text, context: context(l), source: `new prompt, Sonnet (${l.situation}, ${l.where}, ${l.speaker})` })),
+  ...pick('haiku', 'new', 20, 2).map(l => ({ text: l.text, context: context(l), source: `new prompt, Haiku (${l.situation}, ${l.where}, ${l.speaker})${shortUtterance(l.text) ? '' : ', FAILS shortUtterance'}` })),
+  ...pick('sonnet', 'new', 20, 2).map(l => ({ text: l.text, context: context(l), source: `new prompt, Sonnet (${l.situation}, ${l.where}, ${l.speaker})${shortUtterance(l.text) ? '' : ', FAILS shortUtterance'}` })),
   ...pick('haiku', 'old', 4, 1).map(l => ({ text: l.text, context: context(l), source: `OLD prompt, Haiku (${l.situation}, ${l.where}, ${l.speaker})` })),
   ...pick('sonnet', 'old', 4, 1).map(l => ({ text: l.text, context: context(l), source: `OLD prompt, Sonnet (${l.situation}, ${l.where}, ${l.speaker})` })),
   ...STOCK.map(x => ({ ...x, source: 'stock line (engine/quest/dialogue.ts)' })),
