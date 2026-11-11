@@ -199,13 +199,14 @@ export const P = {
     // one more need's tier-1 item adds about 1.4, so a second need building answers Lv 4, three T1 needs Lv 7, all six T1 needs the Lv 9 anchor;
     // E-0102 (BT-002): Lv 10-13 steps 11 / 18 / 26 / 36 -> 12 / 21 / 30 / 41 and Lv 15-17 58 / 71 / 84 -> 60 / 73 / 87 (the Morale-walled share sat at 8-9% of mercs with the Farm fix, the line is 10-40%; anchors Lv 9, 14, 18 stay)
     // Lv 10-13 / 15-17 most of the way back toward E-0039 r3's 12 / 18 / 25 / 34 (8 / 14 / 21 / 31 left the Morale-walled share at 7-9% of mercs, the line is 10-40%); the anchors (Lv 9, 14, 18, 20) stay
-    forLevel: [0, 0, 0, 1.5, 2.5, 3, 3.5, 4, 4.5, 5, 12, 21, 30, 41, 44, 60, 73, 87, 95, 125, 165],
+    // D-0526 (E-0183, Fable's lever): Lv 10-13 12 / 21 / 30 / 41 -> 18 / 27 / 35 / 42 (the Morale gate sat at 15-20% in weeks 31-90, aim 25-40; Morale supported ~3 levels over the mean level); anchors Lv 9 and 14 stay
+    forLevel: [0, 0, 0, 1.5, 2.5, 3, 3.5, 4, 4.5, 5, 18, 27, 35, 42, 44, 60, 73, 87, 95, 125, 165],
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // D-0298
   },
 
   // ------------------------------------------------------------ D-0426 item 1, D-0449: Food and Drink are requirements (mercs.md "Food and Drink leave", loop.md rule 14; every number a placeholder for the balancer)
   food: {
-    fedShare: 1,             // D-0426 ("any fully fed week resets"), D-0449: a merc is fed (watered) when it eats (drinks) at least this share of its Food (Drink) basket's consumed goods (Woodenware, Pottery, Glassware: durables, not counted); counted from game week 1, no forage grace (D-0449)
+    fedShare: 0.5,           // D-0530 (E-0189): 0.6 -> 0.5, a two-item Food basket with one item near-empty is still fed (at 0.6 such a week, (1 + 0.1..0.2) / 2, made the whole roster Hungry with Food in stock); D-0510 (E-0164): 1 -> 0.6, short only well under its share (the even share of a short good, base.md "Shortage", no weekly un-tick chore); D-0426, D-0449: a merc is fed (watered) when it eats (drinks) at least this share of its Food (Drink) basket's consumed goods (Woodenware, Pottery, Glassware: durables, not counted); counted from game week 1, no forage grace (D-0449)
     leaveAt: 3,              // D-0426, D-0449: 1st short week a Hungry (Thirsty) thought, the week before this one a warning ("will leave next week"), this many short weeks in a row of either need the merc leaves
     leavePerWeek: 1,         // D-0426 (Claude's reading): at most this many leave in one week: the longest streak first, ties the lowest level (the rest stay warned)
     lowWeeks: 2,             // D-0451, D-0452 (T2 reading, the resource panel): a ration or stock group that this week's change empties in this many weeks or fewer shows as running out (red in the GUI, LOW in the text UI)
@@ -270,7 +271,7 @@ export const P = {
     questXpPerLevel: 0.1,
     xpBank: 1,               // D-0390: the XP bar (merc and every skill) holds this many levels' worth (the full bar for the next level) and takes no more; none at all while the earned level is above what Morale/Terror supports
     wagePerW: 2,             // balance.md: wage = round(2 × W(level) × (1 + wagePerLevel × (L − 1))) gold a week (a fifth of bare work at Lv 1)
-    wagePerLevel: 0.03,      // E-0039 round 1: wages rise with level like quest pay (late gold piled at a flat fifth); r2: 0.05 → 0.03 (gold walled 60–85% once goods cost less)
+    wagePerLevel: 0.06,      // D-0526 (E-0183): 0.03 -> 0.06 (wages sat at 16-18% of quest pay late, aim 25-30: now 23-25%; 0.08 overshot to 35% and starved late Morale); E-0039 round 1: wages rise with level like quest pay (late gold piled at a flat fifth); r2: 0.05 → 0.03 (gold walled 60–85% once goods cost less)
     traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298
     traitFood: { Fat: 0.25, Skinny: -0.25 } as Record<string, number>, // D-0298: Fat eats +25% food, Skinny −25% (its Food basket)
     // skill XP (D-0298): not in balance.md; sketches for the roster agent
@@ -449,17 +450,22 @@ export const P = {
     squadSize: [[1, 1], [2, 2], [6, 3]] as [number, number][],
     dialogueFraction: 0.5, // D-0358: half rounded up, always final; hashed presentation selection
     length: { easy: { fights: 2, checks: 1 }, medium: { fights: 3, checks: 2 }, hard: { fights: 4, checks: 2 } } as Record<string, { fights: number; checks: number }>, // quests.md sketch (D-0305); the boss is in the last fight
-    // quests.md Open details: quest level = the strongest squad's fighting level + this. E-0039 r4 (calib.ts, the sim on the
-    // auto-player's squads): easy −1 wins ~93%, medium +0 ~76%, hard +0 (4 fights, 2 mods) ~54%; at +1 / +2 (r2–r3) the
-    // medium read 59% and the hard 15%, so the board was "the medium" (r2 had moved medium 0 → +1 on the old estimate).
-    // r6: with D-0324's heal after each fight the same squads won medium +0 96%, hard +0 88% (sim, calib.ts); at +1 86% / 68%
-    levelOffset: { easy: -1, medium: 1, hard: 1 } as Record<string, number>,
+    // D-0507 item 1, D-0520, D-0521: the world level (the board's level) = round(worldBase + worldPerRung × Prestige rungs paid), clamped
+    // to [the board squad's fighting level − worldClampDown, + worldClampUp] and to 1..25 (E-0175: rungs grow about linearly while the
+    // squad's level flattens after week 60; a level over the squad costs 50-90 points of played-out odds, one under costs only pay, so
+    // the clamp is asymmetric: the easy card never sits above the squad's level)
+    worldBase: 5,            // D-0522 (E-0177 r3): Fable's 4 left the world under the competent squad in weeks 31-120 (cards a level easy, the hard sure 63-70% of takes, quest pay 123-127% of the squad-set board's); at 5 pay is 102-107% in weeks 31-120, the hard share 31-48%
+    worldPerRung: 0.2,
+    worldClampDown: 2,
+    worldClampUp: 1,
+    // quests.md: a card's level = the world level + this (D-0520, D-0521: one level a step; was −1 / +1 / +1 on the squad's fighting level, E-0039 r4, r6)
+    levelOffset: { easy: -1, medium: 0, hard: 1 } as Record<string, number>,
     // E-0039 r7: the foes' HP and damage × this by difficulty, a part level (a level is 1.2 on each; board.ts, the auto-player's
     // board squad's estimate, weeks 20–120, 4 seeds: at + 1 medium read 98% and hard 92% at the median, at + 2 81% and 10%;
     // medium 1.18 / hard 1.08: 92% and 70%, playtest 5's "top-squad hard at 60–80%")
     // E-0043 r8b (cli curve, the played-out odds, form 0.3): medium 1.18 → 1.1, hard 1.08 → 1: at r7's numbers hard sat out of
     // reach (< 10%) on 40–60% of boards and medium on 40%, for every squad size; now medium ~70%, hard ~50–60%, out of reach ~20–35%
-    difficultyThreat: { easy: 1, medium: 0.94, hard: 0.92 } as Record<string, number>, // BT-003 (E-0102): 1 / 1 / 0.95 left medium at 50-63% from week 26 and hard at 33-44% (verified on seeds 5-8); a threat step of 0.03 moves a card's shown odds by about 6 points; medium 0.97 -> 0.94 after seeds 5-8 read medium 48-57% in weeks 11-80 // BT-003 (E-0101): was 1 / 1.1 / 1; medium's 1.1 sat above hard's 1 though hard has two mods and four fights, so the ladder was flat
+    difficultyThreat: { easy: 1, medium: 0.97, hard: 0.92 } as Record<string, number>, // D-0522 (E-0177 r3): medium 0.94 -> 0.97: on the world level the medium card sits a level under the old board's (world + 0 against squad + 1), so its foes take back a part level (taken odds spread 8 of 8 seeds, was 5 of 8 at 0.94) // BT-003 (E-0102): 1 / 1 / 0.95 left medium at 50-63% from week 26 and hard at 33-44% (verified on seeds 5-8); a threat step of 0.03 moves a card's shown odds by about 6 points; medium 0.97 -> 0.94 after seeds 5-8 read medium 48-57% in weeks 11-80 // BT-003 (E-0101): was 1 / 1.1 / 1; medium's 1.1 sat above hard's 1 though hard has two mods and four fights, so the ladder was flat
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
     // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)
     sizeThreat: [1.4, 1.12, 1] as number[],
@@ -480,7 +486,7 @@ export const P = {
     unknownValue: { base: 20, perHalfStar: 1.6, perLevel: 0.15 },
     thrallSell: { mult: 1, perLevel: 0.15 }, // D-0428 (was captiveSell): balance.md: a thrall sells at R, × (1 + 0.15(level − 1)) once revealed (E-0039 r3: was 1.5 × R; an early thrall, then a captive, sold for 4 quests' gold)
     warRoomStarPerTier: 0.2, // balance.md: quest star 1★; each War Room tier step adds +20% odds for a star (2★, 3★). B2 (D-0477; E-0136, E-0139): was 0.15
-    starFoeFactor: 1.05,     // balance.md: g(L) × 1.05^(quest star − 1) on foe HP and damage. B2 (D-0477, BT-009; E-0138): was 1.1 (v4), half a quest level a star, so the all-in quest player's hard cards fell under its take line and it earned less than spreading (683 against 728 quest gold a week, E-0136); at 1.05 (a quarter level) 803 against 737
+    starFoeFactor: 1.0,      // D-0507 item 3, D-0518 (E-0172): a War Room star makes a card richer only (its budget, budgetPerStar), never its foes harder, so a quest spec is never punished for starring. Was 1.05: balance.md: g(L) × 1.05^(quest star − 1) on foe HP and damage. B2 (D-0477, BT-009; E-0138): was 1.1 (v4), half a quest level a star, so the all-in quest player's hard cards fell under its take line and it earned less than spreading (683 against 728 quest gold a week, E-0136); at 1.05 (a quarter level) 803 against 737
     foeCount: [2, 4],        // D-0295: most fights 2–4 foes
     modsPerQuest: { easy: 1, medium: 1, hard: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)
     immuneChance: 0.1,       // D-0310 sketch: on hard quests, Resist → Immune

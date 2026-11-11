@@ -8,7 +8,7 @@ import type { Choice, Drop, GameState, Merc, Quest, QuestNode } from '../../engi
 import { JOBS } from '../../engine/data';
 import {
   NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, loansOf, maxHp, nextSquadStep, power, questGold,
-  shownSquad, targetingOpen, ticketShown,
+  shownSquad, targetingOpen, ticketShown, worldView,
 } from '../../engine/index';
 import { BATTLE_MOD } from '../../ai/prompts/common';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
@@ -274,7 +274,7 @@ export function Board({ s, cs, send }: ScreenProps) {
   const ins = useInspect();
   const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
   const skip = byId(cs, 'skip'), wp = byId(cs, 'weekplan'), pick = (q: Quest) => findChoice(cs, 'selectQuest', x => x.quest === q.id);
-  const t = s.quest.target, targetOn = targetingOpen(s) && (t.kinds.length > 0 || !!t.good);
+  const t = s.quest.target, targetOn = targetingOpen(s) && (t.kinds.length > 0 || !!t.good), wv = worldView(s);
   // what the screen shows itself; the rest of the list stays reachable in Rest
   // the pinned or hovered merc's card verbs: Add or Remove, Forward, Level up (Open card is the card's own button)
   const cardM = sel && ins.unit ? mercOf(s, ins.unit) : undefined, cardAct = cardM ? mercActs(cs, cardM, plan.squad.includes(cardM.id)) : undefined;
@@ -290,6 +290,8 @@ export function Board({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen qb-screen">
       <ScreenHead title="Quest board" icon="⚔️" cs={cs} send={send} right={<>
+        {wv && <span data-testid="world-chip"><Chip icon="🛡" text={wv.line} tone={wv.band >= wv.threat ? 'ok' : 'warn'}
+          tip={['Threat', "The land's threat grows with your Prestige; quests are set to it."]} /></span>}
         {targetOn && <span data-testid="target-chip"><Chip icon="🎯" text={[...t.kinds.map(k => KIND_ICON[k] ?? (k === 'gold' ? '🪙' : k === 'goods' ? '📦' : k)), t.good ? goodIcon(t.good) : ''].join(' ')}
           tip={['War Room target', `next week: ${t.kinds.join(', ') || 'none'}${t.good ? `, wanted ${t.good}` : ''}`, 'set it on the War Room\'s card']} /></span>}
         {wp && <Act c={wp} send={send} kind="small" testid="weekplan">Week plan</Act>}

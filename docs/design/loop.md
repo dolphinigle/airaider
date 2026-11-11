@@ -116,7 +116,7 @@ Before End week, **Stock** shows this week’s forecast in its existing Made / w
 
 - **Week order:** as in "How the week resolves" (Claude's reading). Morale set at a week's end applies to the next week's work and fights.
 - **Excess XP:** XP past full is banked and carries into the next level after the click (Claude's reading of D-0298, D-0308).
-- **Squad size per quest:** set first on the quest card by the game's progress, 1 early, then 2, then 3; the quest's level then follows from the strongest squad of that size ([quests.md](quests.md)) (Claude's reading of D-0293); the counts are the balancer's.
+- **Squad size per quest:** set first on the quest card by the game's progress, 1 early, then 2, then 3; the quest's level then follows the world level, the base's Prestige rungs held near that squad's fighting level ([quests.md](quests.md), D-0521) (Claude's reading of D-0293); the counts are the balancer's.
 - **Unassigned mercs:** allowed; a merc with no Job and no quest makes nothing that week. The Base grid flags idle mercs before End week (Claude's reading of D-0291).
 - **Spending below 0 gold:** only wages draw gold; Prestige-only actions (research, Disable/Enable) and selling stay allowed (Claude's reading of D-0298, D-0307).
 - **Starting Prestige:** the starting base and the Library's own Prestige cover the Mess Hall research (Claude's reading of D-0292, D-0307).

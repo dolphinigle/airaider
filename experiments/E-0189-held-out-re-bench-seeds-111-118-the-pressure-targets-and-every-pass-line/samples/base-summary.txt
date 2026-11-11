@@ -1,0 +1,16 @@
+E-0189 base: seeds 111x120 112x120 113x120 114x120 115x120 116x120 117x120 118x120
+band     n   gate(25-40)  fWalled(<50)  needHands  hungry>12(0)  wage/pay(25-30 late)  gold>2000  idle>2000(<5 late)  idle>2wkInc  goalShortGold(>60 wk13-120)  questWin  deaths/100wk
+1-30     240         34%           26%        76%            13                   13%         1%                  0%           0%                          53%       93%             0
+31-60    240         16%            9%        75%             0                   15%        10%                  3%           3%                          72%       96%           2.5
+61-90    240         27%           15%        68%            37                   21%        20%                  4%           0%                          91%       97%           3.3
+91-120   240         34%           14%        70%             0                   25%        25%                  4%           1%                          91%       95%           0.8
+seed  rungs@120 (vs 23bdc7f1)  firstRung(2-4)  starters@120  goalShortGold wk13-120  fWalled wk1-120  deaths/100wk  hungry>12 (weeks)  hungry wk9-12
+111    50 (100% of 50)               3           1/3                     62%              13%             5              0 (-)              0
+112    42 (100% of 42)               6           3/3                     70%              16%           0.8              0 (-)              0
+113    40 (100% of 40)               3           3/3                     77%              21%           0.8    17 (wk89:17/17)              0
+114    42 (100% of 42)               2           3/3                     88%              15%           3.3    13 (wk21:13/13)              0
+115    40 (100% of 40)               3           3/3                     79%              13%           0.8              0 (-)              0
+116    40 (100% of 40)               3           3/3                     92%              19%           0.8              0 (-)              0
+117    41 (100% of 41)               3           2/3                     89%              13%           1.7              0 (-)              0
+118    39 (100% of 39)               3           3/3                     78%              19%             0    20 (wk77:20/20)              0
+lines: rungs within 10% 8/8 (mean 100%) · first rung wk 2-4 7/8 (>=6 of 8) · starters alive at 120 21/24 (>=14/24) · deaths wk 1-120 1.7/100wk, all weeks 1.7 (<=2.5) · goal short of gold >60% of wk 13-120 on 8/8 seeds · hungry merc-weeks wk 1-12 0

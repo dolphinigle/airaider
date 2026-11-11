@@ -1,6 +1,6 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Retreat, Inn, Market).
 import { describe, expect, it } from 'vitest';
-import { attrTenths, choices, effLevel, newGame, P, skillAttr, step } from '../src/engine';
+import { attrTenths, choices, effLevel, newGame, P, skillAttr, step, worldView } from '../src/engine';
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { applyBaseCommand, goodValue, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
@@ -60,12 +60,21 @@ describe('the board (quests.md "The board")', () => {
     expect(s.report?.quest).toBeNull();
   });
 
-  it('levels are set from the strongest squad (easy −1, medium and hard +1; E-0039 r6), never a pushover', () => {
+  it('levels are set from the world level (D-0521, D-0522: 5 + rungs / 5, clamped to the squad -2..+1; cards -1 / 0 / +1)', () => {
     const s = newGame({ seed: 6 });
     levelUp(s, 8);
     for (const u of s.roster.mercs) for (const x of ATTRS) u.attrs[x] += 100 - attrTenths(u, x); // D-0332: attributes at 10, so the squad fights at Lv 8
-    const [e, m, h] = makeBoard(s);
-    expect([e!.level, m!.level, h!.level]).toEqual([7, 9, 9]);
+    const levels = (rungs: number): number[] => { s.base.prestige.rungs = rungs; return makeBoard(s).map(q => q.level); };
+    expect(levels(0)).toEqual([5, 6, 7]);   // world 5, held at the squad - 2 (a strong squad on a poor base: a sure, poorer board)
+    expect(levels(15)).toEqual([7, 8, 9]);  // world 8 inside the clamp
+    expect(levels(20)).toEqual([8, 9, 10]); // world 9: the squad + 1, the top of the clamp (the easy card at the squad's level)
+    expect(levels(40)).toEqual([8, 9, 10]); // world 13, held at the squad + 1
+    s.base.prestige.rungs = 15;
+    s.quest.board = makeBoard(s);
+    expect(worldView(s)).toEqual({ threat: 8, band: 8, risesIn: 3, line: 'Threat Lv 8 · your band Lv 8 · rises in 3 rungs' }); // 18 rungs: round(8.6) = 9
+    s.base.prestige.rungs = 40;
+    s.quest.board = makeBoard(s);
+    expect(worldView(s)?.risesIn).toBeNull();
   });
 });
 

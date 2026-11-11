@@ -103,7 +103,7 @@ describe('D-0426: Food is a requirement (the leave ladder)', () => {
     expect(m.hunger).toBe(1);
     expect(hungerStatus(m)).toMatchObject([{ need: 'Food', streak: 1, leaving: false }]);
     expect(hungerStatus(m)[0]!.text).toMatch(/^Hungry/);
-    hungerWeek(s, fed(0.5), ev); // a partly fed week is short (P.food.fedShare 1)
+    hungerWeek(s, fed(P.food.fedShare / 2), ev); // a week well under its share is short (P.food.fedShare)
     expect(m.hunger).toBe(2);
     expect(hungerStatus(m)[0]!.leaving).toBe(true);
     expect(hungerStatus(m)[0]!.text).toMatch(/will leave next week/);

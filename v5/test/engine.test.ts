@@ -146,7 +146,7 @@ describe('params follow docs/design/balance.md', () => {
   it('W, wages and XP', () => {
     expect(workW(20)).toBeCloseTo(7.65);
     const m = newGame({ seed: 1 }).roster.mercs.find(x => !x.traits.some(t => t.name === 'Temperate' || t.name === 'Greedy'))!;
-    expect([1, 9, 14, 20].map(level => wage({ ...m, level }))).toEqual([2, 9, 15, 24]); // balance.md: 2 × W × (1 + 0.03(L − 1))
+    expect([1, 9, 14, 20].map(level => wage({ ...m, level }))).toEqual([2, 11, 20, 33]); // balance.md: 2 × W × (1 + 0.06(L − 1)) (D-0526)
     expect(P.roster.xpToNext.reduce((a, b) => a + b, 0)).toBe(6308);
   });
   it('quest budgets per goer at 1★ match the table', () => {
