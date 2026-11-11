@@ -213,12 +213,13 @@ function foodDraws(s: GameState): Map<string, number> {
 /** A good's weekly use: last week's, or its ration draw when that is more (a good out of stock was used for nothing last week, D-0451). */
 const useOf = (s: GameState, g: string): number => Math.max(s.base.flows[g]?.used ?? 0, rationDraws(s).get(g)?.draw ?? 0);
 /**
- * HABITS.rationBuyWeeks for a need, or 0 while its shortage costs nothing: a need that neither makes a merc leave (Food, Drink)
- * nor keeps the wounded wounded (Medicine) scores no Morale before its core building stands (D-0456 item 1), so its bare ration
- * is not bought; once the building stands its basket is Morale.
+ * HABITS.rationBuyWeeks for a need, or 0 while its shortage costs nothing: a need that neither makes a merc leave (Food, Drink),
+ * nor keeps the wounded wounded (Medicine), nor costs Morale when unmet (D-0546: P.morale.unmetPenalty, Hygiene and Clothing too)
+ * scores no Morale before its core building stands (D-0456 item 1), so its bare ration is not bought; once the building stands its
+ * basket is Morale.
  */
 const rationBuyFor = (s: GameState, need: string): number =>
-  (LEAVE_NEEDS as readonly string[]).includes(need) || need === 'Medicine' || s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]] ? HABITS.rationBuyWeeks[need] ?? 0 : 0;
+  (LEAVE_NEEDS as readonly string[]).includes(need) || need === 'Medicine' || (P.morale.unmetPenalty[need] ?? 0) > 0 || s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]] ? HABITS.rationBuyWeeks[need] ?? 0 : 0;
 /** D-0458: a good drawn only by a ration that costs nothing short now (rationBuyFor 0) and used by nothing else last week. */
 const freeRationOnly = (s: GameState, g: string): boolean => {
   const d = rationDraws(s).get(g);

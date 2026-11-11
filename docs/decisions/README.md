@@ -528,4 +528,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0543](D-0543-the-base-report-shows-the-week-s-skill-level-ups.md) | the Base report shows the week's skill level-ups | accepted | claude | 2026-11-11 |
 | [D-0544](D-0544-level-ups-are-automatic-at-end-week-after-wages.md) | Level-ups are automatic at End week, after wages | accepted | claude | 2026-11-11 |
 | [D-0545](D-0545-a-unit-s-card-opens-as-a-popup-from-any-unit-face.md) | A unit's card opens as a popup from any unit face | accepted | claude | 2026-11-11 |
+| [D-0546](D-0546-an-unmet-basic-need-gives-negative-morale-one-penalty-table-.md) | "an unmet basic need gives negative Morale: one penalty table for Food, Drink, Hygiene and Clothing" | accepted | claude | 2026-11-11 |
 <!-- index:end -->
