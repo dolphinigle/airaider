@@ -530,5 +530,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0545](D-0545-a-unit-s-card-opens-as-a-popup-from-any-unit-face.md) | A unit's card opens as a popup from any unit face | accepted | claude | 2026-11-11 |
 | [D-0546](D-0546-an-unmet-basic-need-gives-negative-morale-one-penalty-table-.md) | "an unmet basic need gives negative Morale: one penalty table for Food, Drink, Hygiene and Clothing" | accepted | claude | 2026-11-11 |
 | [D-0547](D-0547-the-week-s-events-open-as-a-centred-card-at-the-start-of-the-week.md) | The week's events open as a centred card at the start of the week | accepted | claude | 2026-11-11 |
-| [D-0548](D-0548-merc-speech-is-plain-tone-words-and-three-to-eight-word-line.md) | Merc speech is plain tone words and three-to-eight-word lines; bubbles may answer and name each other | accepted | claude | 2026-11-12 |
+| [D-0548](D-0548-merc-speech-is-plain-tone-words-and-three-to-eight-word-line.md) | Merc speech is plain tone words and three-to-eight-word lines; bubbles may answer and name each other; persona states the traits unsoftened; rare dealt quirks | accepted | claude | 2026-11-12 |
 <!-- index:end -->
