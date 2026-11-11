@@ -1,0 +1,744 @@
+{
+  "haiku": [
+    {
+      "id": "r01",
+      "name": "Elka",
+      "persona": "Believes everything she holds will be taken, so she never settles. Still, she stays put on a stranger's word when no one else would.",
+      "personaRaw": "Believes everything she holds will be taken, so she never settles. Still, she stays put on a stranger's word when no one else would.",
+      "speech": "Dry, clipped, wary",
+      "speechExamples": [
+        "Fine. I will wait here.",
+        "Don't touch that. It's trapped."
+      ],
+      "traits": [
+        "Patient",
+        "Fickle",
+        "Diligent"
+      ],
+      "negative": [
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r02",
+      "name": "Hesper",
+      "persona": "Believes closeness only gets you cut, so she keeps everyone away and charges in alone. Still carries her dead master's chisel.",
+      "personaRaw": "Believes closeness only gets you cut, so she keeps everyone away and charges in alone. Still carries her dead master's chisel.",
+      "speech": "Blunt, clipped, dry",
+      "speechExamples": [
+        "Move aside. Now, before I lose patience.",
+        "Stone is honest. People are not."
+      ],
+      "traits": [
+        "Chaste",
+        "Reckless"
+      ],
+      "negative": [
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r03",
+      "name": "Olen",
+      "persona": "Believes brave men die for nothing, so he always counts the exits first. Fears being left alone, yet keeps going back for his crew.",
+      "personaRaw": "Believes brave men die for nothing, so he always counts the exits first. Fears being left alone, yet keeps going back for his crew.",
+      "speech": "Dry, wary, clipped",
+      "speechExamples": [
+        "Exit's behind us. Move.",
+        "I'll follow, but slowly."
+      ],
+      "traits": [
+        "Craven"
+      ],
+      "negative": [
+        "Craven"
+      ]
+    },
+    {
+      "id": "r04",
+      "name": "Umara",
+      "persona": "Believes every favor is a debt waiting to be paid back. Wants her lost title restored, yet still feeds strangers at her fire.",
+      "personaRaw": "Believes every favor is a debt waiting to be paid back. Wants her lost title restored, yet still feeds strangers at her fire.",
+      "speech": "sly, clipped, proud",
+      "speechExamples": [
+        "Name your price. I will name mine.",
+        "Your purse looks lighter than your boasts."
+      ],
+      "traits": [
+        "Greedy"
+      ],
+      "negative": [
+        "Greedy"
+      ]
+    },
+    {
+      "id": "r05",
+      "name": "Tibor",
+      "persona": "Believes the poor earned their place. Wants to be seen above his old work, yet cannot stop thinking about the men he left behind.",
+      "personaRaw": "Believes the poor earned their place. Wants to be seen above his old work, yet cannot stop thinking about the men he left behind.",
+      "speech": "Proud, clipped, changeable.; speaks of themselves by their own name",
+      "speechExamples": [
+        "Tibor does not wait for anyone.",
+        "Fine, I will carry it myself."
+      ],
+      "traits": [
+        "Proud",
+        "Fickle"
+      ],
+      "negative": [
+        "Proud",
+        "Fickle"
+      ],
+      "quirk": "speaks of themselves by their own name"
+    },
+    {
+      "id": "r06",
+      "name": "Yaroven",
+      "persona": "Believes his word is all he owns, and that a lie is a theft. Fears his old vows meant nothing. Still expects the best of strangers.",
+      "personaRaw": "Believes his word is all he owns, and that a lie is a theft. Fears his old vows meant nothing. Still expects the best of strangers.",
+      "speech": "quiet, plain, dry",
+      "speechExamples": [
+        "Speak plainly. I will listen.",
+        "No, that is not true."
+      ],
+      "traits": [
+        "Quiet",
+        "Honest",
+        "Proud"
+      ],
+      "negative": [
+        "Proud"
+      ]
+    },
+    {
+      "id": "r07",
+      "name": "Haruk",
+      "persona": "Believes kind deeds can balance the dead he owes. Fears someone will recognize his face. Wants rest, but answers every cry for help.",
+      "personaRaw": "Believes kind deeds can balance the dead he owes. Fears someone will recognize his face. Wants rest, but answers every cry for help.",
+      "speech": "Quiet, gentle, few words",
+      "speechExamples": [
+        "Sit down. I will fix that.",
+        "Here, let me mend that."
+      ],
+      "traits": [
+        "Kind",
+        "Lazy",
+        "Quiet"
+      ],
+      "negative": [
+        "Lazy"
+      ]
+    },
+    {
+      "id": "r08",
+      "name": "Drenna",
+      "persona": "Believes loyalty is a debt that always comes due. Lies to stay ahead of it, yet still takes the front line for strangers.",
+      "personaRaw": "Believes loyalty is a debt that always comes due. Lies to stay ahead of it, yet still takes the front line for strangers.",
+      "speech": "blunt, guarded, dry",
+      "speechExamples": [
+        "Fine. Pay me first.",
+        "Rain's coming. Move your feet."
+      ],
+      "traits": [
+        "Deceitful",
+        "Brave",
+        "Fickle"
+      ],
+      "negative": [
+        "Deceitful",
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r09",
+      "name": "Vorna",
+      "persona": "Believes pain is the only honest teacher and wants a full table no one dares touch. Still stitches up whoever bled beside her.",
+      "personaRaw": "Believes pain is the only honest teacher and wants a full table no one dares touch. Still stitches up whoever bled beside her.",
+      "speech": "blunt, mocking, few words",
+      "speechExamples": [
+        "Hold still. This will hurt more.",
+        "Dig it out, or lose the hand."
+      ],
+      "traits": [
+        "Cruel",
+        "Brave"
+      ],
+      "negative": [
+        "Cruel"
+      ]
+    },
+    {
+      "id": "r10",
+      "name": "Lucan",
+      "persona": "Believes a man is worth only the crowd that cheers him. Fears being forgotten, yet secretly misses the quiet orchard.",
+      "personaRaw": "Believes a man is worth only the crowd that cheers him. Fears being forgotten, yet secretly misses the quiet orchard.",
+      "speech": "Loud, warm, boastful",
+      "speechExamples": [
+        "Watch me, friends. Best shot in the valley!",
+        "Fine, fine, I'll take that bet!"
+      ],
+      "traits": [
+        "Gregarious",
+        "Proud"
+      ],
+      "negative": [
+        "Proud"
+      ]
+    },
+    {
+      "id": "r11",
+      "name": "Kyra",
+      "persona": "Believes hunger is the only enemy, so she hoards coin. Wants to be known as the one who never starved, yet still feeds her old master.",
+      "personaRaw": "Believes hunger is the only enemy, so she hoards coin. Wants to be known as the one who never starved, yet still feeds her old master.",
+      "speech": "Clipped, sharp, grudging",
+      "speechExamples": [
+        "I earned that, not you.",
+        "Keep your hands off my pack."
+      ],
+      "traits": [
+        "Greedy",
+        "Proud"
+      ],
+      "negative": [
+        "Greedy",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r12",
+      "name": "Rhoda",
+      "persona": "Believes only useful people are kept, so she never rests. Fears being left in the dark. Still runs toward anyone calling for help.",
+      "personaRaw": "Believes only useful people are kept, so she never rests. Fears being left in the dark. Still runs toward anyone calling for help.",
+      "speech": "Earnest, nervous, plain; often ends a line with \", friend\"",
+      "speechExamples": [
+        "Right, I will dig it, friend.",
+        "Fine. I will go now."
+      ],
+      "traits": [
+        "Craven",
+        "Diligent",
+        "Zealous"
+      ],
+      "negative": [
+        "Craven"
+      ],
+      "quirk": "often ends a line with \", friend\""
+    },
+    {
+      "id": "r13",
+      "name": "Goriel",
+      "persona": "Believes people stay only while she is useful. Wants a full table, yet refuses any help that would leave her in debt.",
+      "personaRaw": "Believes people stay only while she is useful. Wants a full table, yet refuses any help that would leave her in debt.",
+      "speech": "loud, blunt, teasing",
+      "speechExamples": [
+        "Pour the wine, I'm staying!",
+        "No, I won't back down now."
+      ],
+      "traits": [
+        "Gregarious",
+        "Stubborn",
+        "Reckless"
+      ],
+      "negative": [
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r14",
+      "name": "Tarik",
+      "persona": "Believes every laugh in a room is aimed at him. Wants a fat purse and respect, but secretly misses the crowd and the applause.",
+      "personaRaw": "Believes every laugh in a room is aimed at him. Wants a fat purse and respect, but secretly misses the crowd and the applause.",
+      "speech": "Clipped, dry, proud.",
+      "speechExamples": [
+        "Pay first. Then we talk.",
+        "I was the best on any stage."
+      ],
+      "traits": [
+        "Greedy",
+        "Proud",
+        "Quiet"
+      ],
+      "negative": [
+        "Greedy",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r15",
+      "name": "Brigga",
+      "persona": "Believes she is too clumsy to be trusted with fine work. Still hopes each day will go better, and works harder to earn it.",
+      "personaRaw": "Believes she is too clumsy to be trusted with fine work. Still hopes each day will go better, and works harder to earn it.",
+      "speech": "Earnest, modest, quick to apologize.",
+      "speechExamples": [
+        "Sorry, I knocked the cup again.",
+        "Good news, the bridge still holds!"
+      ],
+      "traits": [
+        "Diligent",
+        "Humble"
+      ],
+      "negative": []
+    },
+    {
+      "id": "r16",
+      "name": "Rurik",
+      "persona": "Believes a cool head never breaks, so he swallows every insult. One slur about his dead brother could still crack that.",
+      "personaRaw": "Believes a cool head never breaks, so he swallows every insult. One slur about his dead brother could still crack that.",
+      "speech": "calm, measured, dry",
+      "speechExamples": [
+        "Let's talk about the price.",
+        "Hot iron forgives nothing, friend."
+      ],
+      "traits": [
+        "Temperate"
+      ],
+      "negative": []
+    },
+    {
+      "id": "r17",
+      "name": "Noma",
+      "persona": "Believes her learning sets her above others. Needs to be right in public, dreads looking a fool. Yet she charges ahead on guesses.",
+      "personaRaw": "Believes her learning sets her above others. Needs to be right in public, dreads looking a fool. Yet she charges ahead on guesses.",
+      "speech": "Dry, cool, pointed",
+      "speechExamples": [
+        "I was right the first time.",
+        "Dinner can wait. The map cannot."
+      ],
+      "traits": [
+        "Temperate",
+        "Proud",
+        "Reckless"
+      ],
+      "negative": [
+        "Proud",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r18",
+      "name": "Torgash",
+      "persona": "Believes his hands are only fit for breaking. Wants to mend what he broke, yet fears no one will let him try.",
+      "personaRaw": "Believes his hands are only fit for breaking. Wants to mend what he broke, yet fears no one will let him try.",
+      "speech": "Blunt, quiet, few words",
+      "speechExamples": [
+        "Fine. I will mend it.",
+        "No need to thank me."
+      ],
+      "traits": [
+        "Diligent",
+        "Humble"
+      ],
+      "negative": []
+    },
+    {
+      "id": "r19",
+      "name": "Olrun",
+      "persona": "Believes she deserves every wound, and so does everyone. Wants quiet; fears she is only what she broke. Still tends the wounded nightly.",
+      "personaRaw": "Believes she deserves every wound, and so does everyone. Wants quiet; fears she is only what she broke. Still tends the wounded nightly.",
+      "speech": "Flat, blunt, weary; calls everyone \"boss\"",
+      "speechExamples": [
+        "Fine, boss. I'll track them.",
+        "Keep your coin. I'm done talking."
+      ],
+      "traits": [
+        "Cruel",
+        "Humble",
+        "Wrathful"
+      ],
+      "negative": [
+        "Cruel",
+        "Wrathful"
+      ],
+      "quirk": "calls everyone \"boss\""
+    },
+    {
+      "id": "r20",
+      "name": "Stoyan",
+      "persona": "Believes the weak get eaten, and he was weak once. Wants never to be prey again, yet charges in before counting the cost.",
+      "personaRaw": "Believes the weak get eaten, and he was weak once. Wants never to be prey again, yet charges in before counting the cost.",
+      "speech": "Blunt, terse, dry",
+      "speechExamples": [
+        "Rain's coming. Get the cart under.",
+        "Eat. We leave at first light."
+      ],
+      "traits": [
+        "Quiet",
+        "Reckless"
+      ],
+      "negative": [
+        "Reckless"
+      ]
+    }
+  ],
+  "sonnet": [
+    {
+      "id": "r01",
+      "name": "Elvara",
+      "persona": "Believes everything good gets taken, so she watches and waits for her chance. Still can't stop herself from finishing a job properly.",
+      "personaRaw": "Believes everything good gets taken, so she watches and waits for her chance. Still can't stop herself from finishing a job properly.",
+      "speech": "dry, quiet, tired",
+      "speechExamples": [
+        "Wait. Something is wrong here.",
+        "Fine. I will check the wall."
+      ],
+      "traits": [
+        "Patient",
+        "Fickle",
+        "Diligent"
+      ],
+      "negative": [
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r02",
+      "name": "Heledra",
+      "persona": "Believes she is too flawed to be touched, so she keeps close only what she can break. Wants to be useful, yet fears being pitied.",
+      "personaRaw": "Believes she is too flawed to be touched, so she keeps close only what she can break. Wants to be useful, yet fears being pitied.",
+      "speech": "blunt, gruff, sharp",
+      "speechExamples": [
+        "Move, or I move you.",
+        "Scars are just proof I lived."
+      ],
+      "traits": [
+        "Chaste",
+        "Reckless"
+      ],
+      "negative": [
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r03",
+      "name": "Olvar",
+      "persona": "Believes the brave die first and the watchful live to write it down. Wants to survive, yet cannot leave a comrade crying out for help.",
+      "personaRaw": "Believes the brave die first and the watchful live to write it down. Wants to survive, yet cannot leave a comrade crying out for help.",
+      "speech": "quiet, wary, hedging",
+      "speechExamples": [
+        "You go first. I will watch.",
+        "Perhaps we should leave. Now."
+      ],
+      "traits": [
+        "Craven"
+      ],
+      "negative": [
+        "Craven"
+      ]
+    },
+    {
+      "id": "r04",
+      "name": "Umbra",
+      "persona": "Believes anything unclaimed will be taken, so she counts and keeps every coin. Still sets aside the best portion of any meal for the hungry.",
+      "personaRaw": "Believes anything unclaimed will be taken, so she counts and keeps every coin. Still sets aside the best portion of any meal for the hungry.",
+      "speech": "sharp, clipped, appraising",
+      "speechExamples": [
+        "What is that worth, exactly?",
+        "Hm. You missed a spot."
+      ],
+      "traits": [
+        "Greedy"
+      ],
+      "negative": [
+        "Greedy"
+      ]
+    },
+    {
+      "id": "r05",
+      "name": "Tirek",
+      "persona": "",
+      "personaRaw": "Believes hard labor made him worth more than soft men, and drops any cause the moment it stops praising him. Still secretly wants one thing to stay.",
+      "speech": "proud, restless, boastful; speaks of themselves by their own name",
+      "speechExamples": [
+        "Tirek carried worse than this before breakfast.",
+        "Fine, we go left. Wait, right."
+      ],
+      "traits": [
+        "Proud",
+        "Fickle"
+      ],
+      "negative": [
+        "Proud",
+        "Fickle"
+      ],
+      "quirk": "speaks of themselves by their own name"
+    },
+    {
+      "id": "r06",
+      "name": "Yarrek",
+      "persona": "",
+      "personaRaw": "Believes a person is only as good as their word, and keeps his pride in never breaking it. Hopes for the best, yet fears he is not as humble as he claims.",
+      "speech": "quiet, honest, calm",
+      "speechExamples": [
+        "I will not lie to you.",
+        "It will be fine. Trust me."
+      ],
+      "traits": [
+        "Quiet",
+        "Honest",
+        "Proud"
+      ],
+      "negative": [
+        "Proud"
+      ]
+    },
+    {
+      "id": "r07",
+      "name": "Harkul",
+      "persona": "Believes a quick, clean death is a kindness, and tires of everything else. Fears the ones he killed were not as guilty as paid for.",
+      "personaRaw": "Believes a quick, clean death is a kindness, and tires of everything else. Fears the ones he killed were not as guilty as paid for.",
+      "speech": "soft, slow, few words",
+      "speechExamples": [
+        "Sit. Rest. I will do it.",
+        "Tomorrow is fine. Truly."
+      ],
+      "traits": [
+        "Kind",
+        "Lazy",
+        "Quiet"
+      ],
+      "negative": [
+        "Lazy"
+      ]
+    },
+    {
+      "id": "r08",
+      "name": "Dreya",
+      "persona": "Believes every cause rots and every promise is a tool, her own included. Still cannot leave a comrade behind, and hates that she can't.",
+      "personaRaw": "Believes every cause rots and every promise is a tool, her own included. Still cannot leave a comrade behind, and hates that she can't.",
+      "speech": "dry, bleak, evasive",
+      "speechExamples": [
+        "Sure. I'll be there. Probably.",
+        "Does it matter? We all lose."
+      ],
+      "traits": [
+        "Deceitful",
+        "Brave",
+        "Fickle"
+      ],
+      "negative": [
+        "Deceitful",
+        "Fickle"
+      ]
+    },
+    {
+      "id": "r09",
+      "name": "Veska",
+      "persona": "Believes the weak are meat and only the hard-hearted eat well. Fears going hungry again, yet she cannot leave a wounded fighter to die.",
+      "personaRaw": "Believes the weak are meat and only the hard-hearted eat well. Fears going hungry again, yet she cannot leave a wounded fighter to die.",
+      "speech": "harsh, mocking, fearless",
+      "speechExamples": [
+        "Cry later. Walk now.",
+        "I have bled worse than this."
+      ],
+      "traits": [
+        "Cruel",
+        "Brave"
+      ],
+      "negative": [
+        "Cruel"
+      ]
+    },
+    {
+      "id": "r10",
+      "name": "Lurien",
+      "persona": "Believes his worth is what others say of him, and looks down on anyone who works unseen. Secretly misses the quiet of his trees.",
+      "personaRaw": "Believes his worth is what others say of him, and looks down on anyone who works unseen. Secretly misses the quiet of his trees.",
+      "speech": "warm, boastful, chatty",
+      "speechExamples": [
+        "Watch this shot, friends, you'll talk for days!",
+        "Of course I hit it. Naturally."
+      ],
+      "traits": [
+        "Gregarious",
+        "Proud"
+      ],
+      "negative": [
+        "Proud"
+      ]
+    },
+    {
+      "id": "r11",
+      "name": "Kyrene",
+      "persona": "",
+      "personaRaw": "Believes hunger made her sharp and that anyone who shares is a fool. Wants to be paid what she is worth, but still can't leave a sick stranger to die.",
+      "speech": "sharp, clipped, haughty",
+      "speechExamples": [
+        "My price is fair. Pay it.",
+        "You could not brew this."
+      ],
+      "traits": [
+        "Greedy",
+        "Proud"
+      ],
+      "negative": [
+        "Greedy",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r12",
+      "name": "Rovessa",
+      "persona": "",
+      "personaRaw": "Believes the gods punish the idle, so she works and prays hard to stay unnoticed. Terrified of dying, yet cannot leave a hurt comrade behind.",
+      "speech": "nervous, earnest, pious; often ends a line with \", friend\"",
+      "speechExamples": [
+        "I will carry it, friend.",
+        "Stay behind me. Please, stay close."
+      ],
+      "traits": [
+        "Craven",
+        "Diligent",
+        "Zealous"
+      ],
+      "negative": [
+        "Craven"
+      ],
+      "quirk": "often ends a line with \", friend\""
+    },
+    {
+      "id": "r13",
+      "name": "Goveril",
+      "persona": "Believes the gods favor those who act, and that waiting is cowardice. Fears silence, and the prayers she once led went unanswered.",
+      "personaRaw": "Believes the gods favor those who act, and that waiting is cowardice. Fears silence, and the prayers she once led went unanswered.",
+      "speech": "loud, warm, pushy",
+      "speechExamples": [
+        "Come, sit, drink, and tell me everything!",
+        "Plans are for the timid. Let's go!"
+      ],
+      "traits": [
+        "Gregarious",
+        "Stubborn",
+        "Reckless"
+      ],
+      "negative": [
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r14",
+      "name": "Taziri",
+      "persona": "Believes crowds only ever paid for his scars, so he counts every coin he is owed. Still can't walk past a stray beast without stopping.",
+      "personaRaw": "Believes crowds only ever paid for his scars, so he counts every coin he is owed. Still can't walk past a stray beast without stopping.",
+      "speech": "quiet, flat, guarded",
+      "speechExamples": [
+        "Pay first. Then we talk.",
+        "Hold still. He won't bite."
+      ],
+      "traits": [
+        "Greedy",
+        "Proud",
+        "Quiet"
+      ],
+      "negative": [
+        "Greedy",
+        "Proud"
+      ]
+    },
+    {
+      "id": "r15",
+      "name": "Brienne",
+      "persona": "Believes she must earn her place through work, since her hands often fail her. Pride in her keen eye still pulls at her.",
+      "personaRaw": "Believes she must earn her place through work, since her hands often fail her. Pride in her keen eye still pulls at her.",
+      "speech": "warm, modest, cheerful",
+      "speechExamples": [
+        "Sorry! I will fix that quickly.",
+        "Could be worse. We are alive!"
+      ],
+      "traits": [
+        "Diligent",
+        "Humble"
+      ],
+      "negative": []
+    },
+    {
+      "id": "r16",
+      "name": "Rurik",
+      "persona": "Believes anger ruins metal and men alike, so he keeps his heat banked. Still, he cannot forgive a badly made blade.",
+      "personaRaw": "Believes anger ruins metal and men alike, so he keeps his heat banked. Still, he cannot forgive a badly made blade.",
+      "speech": "calm, measured, even",
+      "speechExamples": [
+        "Let us settle this fairly.",
+        "Easy now. Put that down."
+      ],
+      "traits": [
+        "Temperate"
+      ],
+      "negative": []
+    },
+    {
+      "id": "r17",
+      "name": "Nothra",
+      "persona": "Believes only those who read the old words deserve to lead, and takes risks to prove it. Her calm slips when someone doubts her.",
+      "personaRaw": "Believes only those who read the old words deserve to lead, and takes risks to prove it. Her calm slips when someone doubts her.",
+      "speech": "calm, dry, haughty",
+      "speechExamples": [
+        "I have read worse. Follow me.",
+        "Stand back. I know this riddle."
+      ],
+      "traits": [
+        "Temperate",
+        "Proud",
+        "Reckless"
+      ],
+      "negative": [
+        "Proud",
+        "Reckless"
+      ]
+    },
+    {
+      "id": "r18",
+      "name": "Togrum",
+      "persona": "Believes he owes for every wage he took, so he works hard and keeps his head low. Still, he secretly misses the rage of battle.",
+      "personaRaw": "Believes he owes for every wage he took, so he works hard and keeps his head low. Still, he secretly misses the rage of battle.",
+      "speech": "quiet, polite, steady",
+      "speechExamples": [
+        "Let me carry that for you.",
+        "I will mend it tonight."
+      ],
+      "traits": [
+        "Diligent",
+        "Humble"
+      ],
+      "negative": []
+    },
+    {
+      "id": "r19",
+      "name": "Olwen",
+      "persona": "Believes pain is the only honest teacher and that she earned every scar. Hates her own cruelty, yet cannot stop being gentle with the weak.",
+      "personaRaw": "Believes pain is the only honest teacher and that she earned every scar. Hates her own cruelty, yet cannot stop being gentle with the weak.",
+      "speech": "low, bitter, humble; calls everyone \"boss\"",
+      "speechExamples": [
+        "Whatever you say, boss.",
+        "I have seen worse. Not often."
+      ],
+      "traits": [
+        "Cruel",
+        "Humble",
+        "Wrathful"
+      ],
+      "negative": [
+        "Cruel",
+        "Wrathful"
+      ],
+      "quirk": "calls everyone \"boss\""
+    },
+    {
+      "id": "r20",
+      "name": "Stovan",
+      "persona": "",
+      "personaRaw": "Believes weak things get culled, like bad branches, and fears and cares little for his own life. Still tends any sapling he finds growing wild.",
+      "speech": "calm, sparse, dry",
+      "speechExamples": [
+        "Rain by dusk. Move faster.",
+        "Stand back. I have this."
+      ],
+      "traits": [
+        "Quiet",
+        "Reckless"
+      ],
+      "negative": [
+        "Reckless"
+      ]
+    }
+  ]
+}

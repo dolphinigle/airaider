@@ -55,23 +55,23 @@
 53. new prompt, Sonnet (run-s204-q4-p3, reward win, Dreya)
 54. new prompt, Haiku (rep07-retreat, report n1, r15)
 
-P1. Haiku, new prompt, r01
-P2. Haiku, new prompt, r02
-P3. Haiku, new prompt, r03
-P4. Haiku, new prompt, r04
-P5. Haiku, new prompt, r05
-P6. Haiku, new prompt, r06
-P7. Haiku, new prompt, r07
-P8. Haiku, new prompt, r08
-P9. Haiku, new prompt, r09
-P10. Haiku, new prompt, r10
-P11. Sonnet, new prompt, r11
-P12. Sonnet, new prompt, r12
-P13. Sonnet, new prompt, r13
-P14. Sonnet, new prompt, r14
-P15. Sonnet, new prompt, r15
-P16. Sonnet, new prompt, r16
-P17. Sonnet, new prompt, r17
-P18. Sonnet, new prompt, r18
-P19. Sonnet, new prompt, r19
-P20. Sonnet, new prompt, r20
+P1. Haiku, final prompt, r01
+P2. Haiku, final prompt, r02
+P3. Haiku, final prompt, r03
+P4. Haiku, final prompt, r04
+P5. Haiku, final prompt, r05
+P6. Haiku, final prompt, r06
+P7. Haiku, final prompt, r07
+P8. Haiku, final prompt, r08
+P9. Haiku, final prompt, r09
+P10. Haiku, final prompt, r10
+P11. Sonnet, final prompt, r11, persona REJECTED by the 140-character check (150)
+P12. Sonnet, final prompt, r12, persona REJECTED by the 140-character check (141)
+P13. Sonnet, final prompt, r13
+P14. Sonnet, final prompt, r14
+P15. Sonnet, final prompt, r15
+P16. Sonnet, final prompt, r16
+P17. Sonnet, final prompt, r17
+P18. Sonnet, final prompt, r18
+P19. Sonnet, final prompt, r19
+P20. Sonnet, final prompt, r20, persona REJECTED by the 140-character check (143)

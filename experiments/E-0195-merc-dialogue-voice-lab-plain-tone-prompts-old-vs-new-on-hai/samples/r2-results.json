@@ -1,0 +1,263 @@
+{
+  "haiku": {
+    "lines": 99,
+    "passShort": 99,
+    "failing": [],
+    "speechExamplesNonEmpty": 20,
+    "negativeCards": 17,
+    "quirkMercs": [
+      {
+        "id": "r05",
+        "name": "Tiren",
+        "quirk": "speaks of themselves by their own name",
+        "speech": "Proud, clipped, restless; speaks of themselves by their own name",
+        "examples": [
+          "Tiren does not carry sacks for anyone.",
+          "Fine, this stew is decent enough."
+        ],
+        "examplesShowing": 1,
+        "bubbles": 16,
+        "showing": 11,
+        "share": 0.69,
+        "lines": [
+          "r2-report-w1 report n1: Ford's clear. My name's on it.",
+          "r2-report-w2 report n1: Took a deep cut. Still walked home.",
+          "r2-report-w3 report n1 [quirk in bracket]: Tiren sparred all week. Not enough.  <- quirk",
+          "r2-run-s301 n1 win: Tiren does not fear such things.  <- quirk",
+          "r2-run-s301 n3 before: Tiren has seen worse than this.  <- quirk",
+          "r2-run-s301 n3 win: Tiren laughs. Let's get paid.  <- quirk",
+          "r2-run-s301 reward win: Tiren might escort again. Maybe.  <- quirk",
+          "r2-run-s301 reward loss: Tiren wanted better than this road.  <- quirk",
+          "r2-run-s302 n3 win: Tiren does not lose to prophets.  <- quirk",
+          "r2-run-s302 reward win: Good pay. Worth the stink.",
+          "r2-run-s302 reward loss: This fort wasn't worth the trip.",
+          "r2-run-s303 n1 win: Tiren does not lose to raiders.  <- quirk",
+          "r2-run-s303 n3 before: Their chief waits behind the reeds.",
+          "r2-run-s303 n3 win: Tiren does not strip corpses. Fine.  <- quirk",
+          "r2-run-s303 reward win: Tiren does not hire out for bogs.  <- quirk",
+          "r2-run-s303 reward loss: Tiren warned you about this marsh.  <- quirk"
+        ]
+      },
+      {
+        "id": "r12",
+        "name": "Roska",
+        "quirk": "often ends a line with \", friend\"",
+        "speech": "Blunt, earnest, nervous; often ends a line with \", friend\"",
+        "examples": [
+          "Stay close to me, friend.",
+          "Quiet now. Something is moving."
+        ],
+        "examplesShowing": 1,
+        "bubbles": 21,
+        "showing": 12,
+        "share": 0.57,
+        "lines": [
+          "r2-report-w2 report n2: We lost the ash woods. I'm sorry, Tiren.",
+          "r2-report-w4 report n1: Took the Ford rats job. Hope that's okay.",
+          "r2-report-w5 report n1: I think I'm ready to grow stronger.",
+          "r2-run-s302 n2 before: Rope's rotten, friend. Hold on tight.  <- quirk",
+          "r2-run-s302 n2 pass: Got across. Hands held.",
+          "r2-run-s302 n2 fail: Slipped. My hands failed us.",
+          "r2-run-s302 n3 before: Prophet's chanting. Hit it now.",
+          "r2-run-s302 reward win: Home safe. Everyone still breathing.",
+          "r2-run-s302 reward loss: Hands weren't enough. I'm sorry.",
+          "r2-run-s304 n2 before: Stairs run under black water, friend.  <- quirk",
+          "r2-run-s304 n2 pass: Made it. Follow me, friend.  <- quirk",
+          "r2-run-s304 n2 fail: My grip failed. Sorry, friend.  <- quirk",
+          "r2-run-s304 n3 before: It's the Wyrm. Stay behind me, friend.  <- quirk",
+          "r2-run-s304 n3 win: It's down. We all lived, friend.  <- quirk",
+          "r2-run-s304 reward win: Every one of us made it, friend.  <- quirk",
+          "r2-run-s304 reward loss: I should have held, friend.  <- quirk",
+          "r2-run-s305 n1 before: Shades ahead, and something smaller. Stay alert.",
+          "r2-run-s305 n3 before: That thing is breathing, friend. Stay back.  <- quirk",
+          "r2-run-s305 n3 win: We all lived, friend. Thank the stars.  <- quirk",
+          "r2-run-s305 reward win: We got home, friend. Tarik, you did fine.  <- quirk",
+          "r2-run-s305 reward loss: We ran, friend. I'm sorry.  <- quirk"
+        ]
+      },
+      {
+        "id": "r19",
+        "name": "Olma",
+        "quirk": "calls everyone \"boss\"",
+        "speech": "Flat, terse, weary; calls everyone \"boss\"",
+        "examples": [
+          "Fine, boss. I will walk ahead.",
+          "Not hungry, boss. Leave it."
+        ],
+        "examplesShowing": 2,
+        "bubbles": 14,
+        "showing": 11,
+        "share": 0.79,
+        "lines": [
+          "r2-report-w5 report n2 [quirk in bracket]: Nearly died in the sunken chapel, boss.  <- quirk",
+          "r2-report-w6 report n1: Broke my arm. Worth it, maybe.",
+          "r2-report-w7 report n1 [quirk in bracket]: \"Quiet week, boss. Nobody bled.\"  <- quirk",
+          "r2-run-s305 n1 win: Fine. Shades don't bleed, boss.  <- quirk",
+          "r2-run-s305 reward win: Pain taught us well, boss.  <- quirk",
+          "r2-run-s305 reward loss: We were not ready, boss.  <- quirk",
+          "r2-run-s306 n3 win: Dead things stay dead. Good work.",
+          "r2-run-s306 reward win: Pay up, boss. Mill's clear.  <- quirk",
+          "r2-run-s306 reward loss: Fine. We walk away. Rest later.",
+          "r2-run-s307 n1 before: Big one, boss. Boar and lizard.  <- quirk",
+          "r2-run-s307 n1 win: Both dead, boss. Good.  <- quirk",
+          "r2-run-s307 n3 before: Big one, boss. Stand your ground.  <- quirk",
+          "r2-run-s307 reward win: Blood paid for it, boss. Good.  <- quirk",
+          "r2-run-s307 reward loss: Weak. We should've pushed harder, boss.  <- quirk"
+        ]
+      }
+    ],
+    "leaks": [],
+    "leakExamples": [
+      "r16: Hot iron forgives nothing, friend."
+    ],
+    "personas": [
+      "r01 [Patient, Fickle, Diligent] neg: Fickle | Believes everything she holds will be taken, so she never settles. Still, she stays put on a stranger's word when no one else would. | speech: Dry, clipped, wary | Fine. I will wait here. / Don't touch that. It's trapped.",
+      "r02 [Chaste, Reckless] neg: Reckless | Believes closeness only gets you cut, so she keeps everyone away and charges in alone. Still carries her dead master's chisel. | speech: Blunt, clipped, dry | Move aside. Now, before I lose patience. / Stone is honest. People are not.",
+      "r03 [Craven] neg: Craven | Believes brave men die for nothing, so he always counts the exits first. Fears being left alone, yet keeps going back for his crew. | speech: Dry, wary, clipped | Exit's behind us. Move. / I'll follow, but slowly.",
+      "r04 [Greedy] neg: Greedy | Believes every favor is a debt waiting to be paid back. Wants her lost title restored, yet still feeds strangers at her fire. | speech: sly, clipped, proud | Name your price. I will name mine. / Your purse looks lighter than your boasts.",
+      "r05 [Proud, Fickle] neg: Proud, Fickle | Believes those still hauling sacks are beneath him. Drops any cause once it bores him, yet keeps faith with old crew. | speech: Proud, clipped, restless; speaks of themselves by their own name | Tiren does not carry sacks for anyone. / Fine, this stew is decent enough.",
+      "r06 [Quiet, Honest, Proud] neg: Proud | Believes his word is all he owns, and that a lie is a theft. Fears his old vows meant nothing. Still expects the best of strangers. | speech: quiet, plain, dry | Speak plainly. I will listen. / No, that is not true.",
+      "r07 [Kind, Lazy, Quiet] neg: Lazy | Believes kind deeds can balance the dead he owes. Fears someone will recognize his face. Wants rest, but answers every cry for help. | speech: Quiet, gentle, few words | Sit down. I will fix that. / Here, let me mend that.",
+      "r08 [Deceitful, Brave, Fickle] neg: Deceitful, Fickle | Believes loyalty is a debt that always comes due. Lies to stay ahead of it, yet still takes the front line for strangers. | speech: blunt, guarded, dry | Fine. Pay me first. / Rain's coming. Move your feet.",
+      "r09 [Cruel, Brave] neg: Cruel | Believes pain is the only honest teacher and wants a full table no one dares touch. Still stitches up whoever bled beside her. | speech: blunt, mocking, few words | Hold still. This will hurt more. / Dig it out, or lose the hand.",
+      "r10 [Gregarious, Proud] neg: Proud | Believes a man is worth only the crowd that cheers him. Fears being forgotten, yet secretly misses the quiet orchard. | speech: Loud, warm, boastful | Watch me, friends. Best shot in the valley! / Fine, fine, I'll take that bet!",
+      "r11 [Greedy, Proud] neg: Greedy, Proud | Believes hunger is the only enemy, so she hoards coin. Wants to be known as the one who never starved, yet still feeds her old master. | speech: Clipped, sharp, grudging | I earned that, not you. / Keep your hands off my pack.",
+      "r12 [Craven, Diligent, Zealous] neg: Craven | Believes her worth lies only in her hands, and fears the day they fail. Still, she has never left a crewmate buried. | speech: Blunt, earnest, nervous; often ends a line with \", friend\" | Stay close to me, friend. / Quiet now. Something is moving.",
+      "r13 [Gregarious, Stubborn, Reckless] neg: Reckless | Believes people stay only while she is useful. Wants a full table, yet refuses any help that would leave her in debt. | speech: loud, blunt, teasing | Pour the wine, I'm staying! / No, I won't back down now.",
+      "r14 [Greedy, Proud, Quiet] neg: Greedy, Proud | Believes every laugh in a room is aimed at him. Wants a fat purse and respect, but secretly misses the crowd and the applause. | speech: Clipped, dry, proud. | Pay first. Then we talk. / I was the best on any stage.",
+      "r15 [Diligent, Humble] | Believes she is too clumsy to be trusted with fine work. Still hopes each day will go better, and works harder to earn it. | speech: Earnest, modest, quick to apologize. | Sorry, I knocked the cup again. / Good news, the bridge still holds!",
+      "r16 [Temperate] | Believes a cool head never breaks, so he swallows every insult. One slur about his dead brother could still crack that. | speech: calm, measured, dry | Let's talk about the price. / Hot iron forgives nothing, friend.",
+      "r17 [Temperate, Proud, Reckless] neg: Proud, Reckless | Believes her learning sets her above others. Needs to be right in public, dreads looking a fool. Yet she charges ahead on guesses. | speech: Dry, cool, pointed | I was right the first time. / Dinner can wait. The map cannot.",
+      "r18 [Diligent, Humble] | Believes his hands are only fit for breaking. Wants to mend what he broke, yet fears no one will let him try. | speech: Blunt, quiet, few words | Fine. I will mend it. / No need to thank me.",
+      "r19 [Cruel, Humble, Wrathful] neg: Cruel, Wrathful | Believes pain is the only honest teacher and mercy is for fools. Still kneels in the dirt when no one is watching. | speech: Flat, terse, weary; calls everyone \"boss\" | Fine, boss. I will walk ahead. / Not hungry, boss. Leave it.",
+      "r20 [Quiet, Reckless] neg: Reckless | Believes the weak get eaten, and he was weak once. Wants never to be prey again, yet charges in before counting the cost. | speech: Blunt, terse, dry | Rain's coming. Get the cart under. / Eat. We leave at first light."
+    ]
+  },
+  "sonnet": {
+    "lines": 95,
+    "passShort": 95,
+    "failing": [],
+    "speechExamplesNonEmpty": 20,
+    "negativeCards": 17,
+    "quirkMercs": [
+      {
+        "id": "r05",
+        "name": "Tivar",
+        "quirk": "speaks of themselves by their own name",
+        "speech": "proud, breezy, boasting; speaks of themselves by their own name",
+        "examples": [
+          "Tivar carries more than any two men.",
+          "Eh, this plan bores me now."
+        ],
+        "examplesShowing": 1,
+        "bubbles": 17,
+        "showing": 11,
+        "share": 0.65,
+        "lines": [
+          "r2-report-w1 report n1: Cleared the ford before breakfast. Easy work.",
+          "r2-report-w2 report n1: Deep cut? Barely felt it. Still won.",
+          "r2-report-w3 report n1 [quirk in bracket]: Tivar trained hard. Tivar grows stronger daily.  <- quirk",
+          "r2-run-s301 n1 win: Tivar barely broke a sweat there.  <- quirk",
+          "r2-run-s301 n3 before: Tivar sees a giant mouth. Eh, lovely.  <- quirk",
+          "r2-run-s301 n3 win: Tivar did the hard part, Elvara.  <- quirk",
+          "r2-run-s301 reward win: Tivar carried this whole escort, naturally.  <- quirk",
+          "r2-run-s301 reward loss: Eh, this road bores me anyway.",
+          "r2-run-s302 n2 before: That collapsed wall blocks the gate. Climb it.",
+          "r2-run-s302 n3 win: Tivar felled the Prophet. Write that down.  <- quirk",
+          "r2-run-s302 reward win: Tivar carried this hunt, as always.  <- quirk",
+          "r2-run-s302 reward loss: Eh, this fort bores me anyway.",
+          "r2-run-s303 n1 win: Tivar barely broke a sweat there.  <- quirk",
+          "r2-run-s303 n3 before: That chief looks nervous. Tivar approves.  <- quirk",
+          "r2-run-s303 n3 win: Tivar will tell it better, Veska.  <- quirk",
+          "r2-run-s303 reward win: Tivar carries more glory than coin today.  <- quirk",
+          "r2-run-s303 reward loss: Eh, this marsh bores me anyway."
+        ]
+      },
+      {
+        "id": "r12",
+        "name": "Rovena",
+        "quirk": "often ends a line with \", friend\"",
+        "speech": "humble, eager, nervous; often ends a line with \", friend\"",
+        "examples": [
+          "Right away, friend.",
+          "Please, you go first, friend."
+        ],
+        "examplesShowing": 2,
+        "bubbles": 15,
+        "showing": 9,
+        "share": 0.6,
+        "lines": [
+          "r2-report-w2 report n2: I failed the woods. Sorry, I'm sorry.",
+          "r2-report-w4 report n1: Got the Ford job! Hope the rats behave.",
+          "r2-report-w5 report n1: I hope I can train harder, please.",
+          "r2-run-s302 n2 fail: We lost some spoils there, friend.  <- quirk",
+          "r2-run-s302 n3 before: The Hollow Prophet is watching us, friend.  <- quirk",
+          "r2-run-s302 reward win: We lived, Tivar, we truly lived, friend.  <- quirk",
+          "r2-run-s302 reward loss: Sorry we failed, friend. Truly sorry.  <- quirk",
+          "r2-run-s304 n3 before: Please, you strike first, friend.  <- quirk",
+          "r2-run-s304 n3 win: We lived. Truly, Harkul, we lived.",
+          "r2-run-s304 reward win: Thank the stars we survived.",
+          "r2-run-s304 reward loss: We were not ready, Harkul.",
+          "r2-run-s305 n1 win: Please, let's not linger here, friend.  <- quirk",
+          "r2-run-s305 n3 before: That maw is dreaming. Don't wake it, friend.  <- quirk",
+          "r2-run-s305 reward win: We lived, friend. Truly, we lived.  <- quirk",
+          "r2-run-s305 reward loss: We should flee sooner next time, friend.  <- quirk"
+        ]
+      },
+      {
+        "id": "r19",
+        "name": "Olwen",
+        "quirk": "calls everyone \"boss\"",
+        "speech": "soft, bitter, mocking; calls everyone \"boss\"",
+        "examples": [
+          "Sure, boss. Everyone pays eventually.",
+          "Kneel or bleed. Your choice."
+        ],
+        "examplesShowing": 1,
+        "bubbles": 14,
+        "showing": 13,
+        "share": 0.93,
+        "lines": [
+          "r2-report-w5 report n2 [quirk in bracket]: Grow strong, boss. Then drown somewhere nicer.  <- quirk",
+          "r2-report-w6 report n1: Lovely week. My arm disagrees with the camp.",
+          "r2-report-w7 report n1 [quirk in bracket]: Quiet week, boss. Nobody bled. Disappointing.  <- quirk",
+          "r2-run-s305 n1 win: Fading already, boss. Weak things.  <- quirk",
+          "r2-run-s305 n3 win: Coin first with you, boss. Always.  <- quirk",
+          "r2-run-s305 reward win: Told you, boss. Nothing dreams forever.  <- quirk",
+          "r2-run-s305 reward loss: Run faster next time, boss.  <- quirk",
+          "r2-run-s306 n3 win: Down he goes, boss. Everyone pays eventually.  <- quirk",
+          "r2-run-s306 reward win: Sure, boss. The dead stay dead now.  <- quirk",
+          "r2-run-s306 reward loss: Next time, boss. They'll still be waiting.  <- quirk",
+          "r2-run-s307 n1 before: Boar and lizard, boss. Lovely welcome.  <- quirk",
+          "r2-run-s307 n3 win: Everyone pays eventually, boss. Even wyrms.  <- quirk",
+          "r2-run-s307 reward win: Quarry's ours, boss. Pay up.  <- quirk",
+          "r2-run-s307 reward loss: Fine, boss. Run now, bleed later.  <- quirk"
+        ]
+      }
+    ],
+    "leaks": [],
+    "leakExamples": [],
+    "personas": [
+      "r01 [Patient, Fickle, Diligent] neg: Fickle | Believes everything good gets taken, so she watches and waits for her chance. Still can't stop herself from finishing a job properly. | speech: dry, quiet, tired | Wait. Something is wrong here. / Fine. I will check the wall.",
+      "r02 [Chaste, Reckless] neg: Reckless | Believes she is too flawed to be touched, so she keeps close only what she can break. Wants to be useful, yet fears being pitied. | speech: blunt, gruff, sharp | Move, or I move you. / Scars are just proof I lived.",
+      "r03 [Craven] neg: Craven | Believes the brave die first and the watchful live to write it down. Wants to survive, yet cannot leave a comrade crying out for help. | speech: quiet, wary, hedging | You go first. I will watch. / Perhaps we should leave. Now.",
+      "r04 [Greedy] neg: Greedy | Believes anything unclaimed will be taken, so she counts and keeps every coin. Still sets aside the best portion of any meal for the hungry. | speech: sharp, clipped, appraising | What is that worth, exactly? / Hm. You missed a spot.",
+      "r05 [Proud, Fickle] neg: Proud, Fickle | (rejected: 142 chars) Believes strength earned by sweat is the only worth, and fears being just another back to carry loads. Drops any plan the moment it bores him. | speech: proud, breezy, boasting; speaks of themselves by their own name | Tivar carries more than any two men. / Eh, this plan bores me now.",
+      "r06 [Quiet, Honest, Proud] neg: Proud | (rejected: 154 chars) Believes a person is only as good as their word, and keeps his pride in never breaking it. Hopes for the best, yet fears he is not as humble as he claims. | speech: quiet, honest, calm | I will not lie to you. / It will be fine. Trust me.",
+      "r07 [Kind, Lazy, Quiet] neg: Lazy | Believes a quick, clean death is a kindness, and tires of everything else. Fears the ones he killed were not as guilty as paid for. | speech: soft, slow, few words | Sit. Rest. I will do it. / Tomorrow is fine. Truly.",
+      "r08 [Deceitful, Brave, Fickle] neg: Deceitful, Fickle | Believes every cause rots and every promise is a tool, her own included. Still cannot leave a comrade behind, and hates that she can't. | speech: dry, bleak, evasive | Sure. I'll be there. Probably. / Does it matter? We all lose.",
+      "r09 [Cruel, Brave] neg: Cruel | Believes the weak are meat and only the hard-hearted eat well. Fears going hungry again, yet she cannot leave a wounded fighter to die. | speech: harsh, mocking, fearless | Cry later. Walk now. / I have bled worse than this.",
+      "r10 [Gregarious, Proud] neg: Proud | Believes his worth is what others say of him, and looks down on anyone who works unseen. Secretly misses the quiet of his trees. | speech: warm, boastful, chatty | Watch this shot, friends, you'll talk for days! / Of course I hit it. Naturally.",
+      "r11 [Greedy, Proud] neg: Greedy, Proud | (rejected: 150 chars) Believes hunger made her sharp and that anyone who shares is a fool. Wants to be paid what she is worth, but still can't leave a sick stranger to die. | speech: sharp, clipped, haughty | My price is fair. Pay it. / You could not brew this.",
+      "r12 [Craven, Diligent, Zealous] neg: Craven | (rejected: 154 chars) Believes the strong must be obeyed and the gods repay hard work, so she serves zealously and hides behind others. Still, she can't leave a fallen comrade. | speech: humble, eager, nervous; often ends a line with \", friend\" | Right away, friend. / Please, you go first, friend.",
+      "r13 [Gregarious, Stubborn, Reckless] neg: Reckless | Believes the gods favor those who act, and that waiting is cowardice. Fears silence, and the prayers she once led went unanswered. | speech: loud, warm, pushy | Come, sit, drink, and tell me everything! / Plans are for the timid. Let's go!",
+      "r14 [Greedy, Proud, Quiet] neg: Greedy, Proud | Believes crowds only ever paid for his scars, so he counts every coin he is owed. Still can't walk past a stray beast without stopping. | speech: quiet, flat, guarded | Pay first. Then we talk. / Hold still. He won't bite.",
+      "r15 [Diligent, Humble] | Believes she must earn her place through work, since her hands often fail her. Pride in her keen eye still pulls at her. | speech: warm, modest, cheerful | Sorry! I will fix that quickly. / Could be worse. We are alive!",
+      "r16 [Temperate] | Believes anger ruins metal and men alike, so he keeps his heat banked. Still, he cannot forgive a badly made blade. | speech: calm, measured, even | Let us settle this fairly. / Easy now. Put that down.",
+      "r17 [Temperate, Proud, Reckless] neg: Proud, Reckless | Believes only those who read the old words deserve to lead, and takes risks to prove it. Her calm slips when someone doubts her. | speech: calm, dry, haughty | I have read worse. Follow me. / Stand back. I know this riddle.",
+      "r18 [Diligent, Humble] | Believes he owes for every wage he took, so he works hard and keeps his head low. Still, he secretly misses the rage of battle. | speech: quiet, polite, steady | Let me carry that for you. / I will mend it tonight.",
+      "r19 [Cruel, Humble, Wrathful] neg: Cruel, Wrathful | (rejected: 141 chars) Believes pain is the only honest teacher and that everyone owes a debt, herself most of all. Still cannot stop herself from sparing the weak. | speech: soft, bitter, mocking; calls everyone \"boss\" | Sure, boss. Everyone pays eventually. / Kneel or bleed. Your choice.",
+      "r20 [Quiet, Reckless] neg: Reckless | (rejected: 143 chars) Believes weak things get culled, like bad branches, and fears and cares little for his own life. Still tends any sapling he finds growing wild. | speech: calm, sparse, dry | Rain by dusk. Move faster. / Stand back. I have this."
+    ]
+  }
+}

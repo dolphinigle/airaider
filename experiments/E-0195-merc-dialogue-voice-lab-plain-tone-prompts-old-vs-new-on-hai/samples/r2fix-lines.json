@@ -1,0 +1,1204 @@
+{
+  "haiku": [
+    {
+      "situation": "r2-report-w1",
+      "where": "report n1",
+      "card": "r05",
+      "text": "Ford's clear. I led it. Good.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w1",
+      "where": "report n2",
+      "card": "r02",
+      "text": "You held a rope. I cleared it.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w2",
+      "where": "report n1",
+      "card": "r05",
+      "text": "Ash woods bit me. Still standing.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w2",
+      "where": "report n2",
+      "card": "r12",
+      "text": "We failed the ash woods. Sorry, Tibor.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w2",
+      "where": "report n3",
+      "card": "r06",
+      "text": "My week was quiet. Yours wasn't.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w3",
+      "where": "report n1",
+      "card": "r05",
+      "text": "Tibor (proud): \"Tibor sparred hard. Tibor gets stronger.\"",
+      "bracketQuirk": true
+    },
+    {
+      "situation": "r2-report-w3",
+      "where": "report n2",
+      "card": "r13",
+      "text": "Goriel (loud, blunt, teasing): \"Hammered iron all week. Tibor, you're slow.\"",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w4",
+      "where": "report n1",
+      "card": "r12",
+      "text": "\"We cleared the rats at the Ford.\"",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w4",
+      "where": "report n2",
+      "card": "r15",
+      "text": "\"Sorry, mine was quiet. Mostly cleaning.\"",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w5",
+      "where": "report n1",
+      "card": "r12",
+      "text": "I want to get stronger next week.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w5",
+      "where": "report n2",
+      "card": "r19",
+      "text": "Stronger? Try surviving the sunken chapel, boss.",
+      "bracketQuirk": true
+    },
+    {
+      "situation": "r2-report-w5",
+      "where": "report n3",
+      "card": "r18",
+      "text": "Went without food all week.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w6",
+      "where": "report n1",
+      "card": "r19",
+      "text": "\"Arm's snapped. Rest of me's tired.\"",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w6",
+      "where": "report n2",
+      "card": "r20",
+      "text": "\"Job's paid. Your arm wasn't.\"",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w7",
+      "where": "report n1",
+      "card": "r19",
+      "text": "Quiet week, boss. Nobody bled.",
+      "bracketQuirk": true
+    },
+    {
+      "situation": "r2-report-w7",
+      "where": "report n2",
+      "card": "r11",
+      "text": "Must be nice. I hauled stone all week.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w7",
+      "where": "report n3",
+      "card": "r17",
+      "text": "I pulled out of the marsh. Wisely.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "n1 before",
+      "card": "r01",
+      "text": "Spawn and a Gibberer, coming fast."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "n1 win",
+      "card": "r05",
+      "text": "They dropped like wet sacks."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "n1 win",
+      "card": "r01",
+      "text": "Keep moving. More will come."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "n3 before",
+      "card": "r05",
+      "text": "Hold the cart steady, Elka."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "n3 win",
+      "card": "r01",
+      "text": "It is down. Check the wagon."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "n3 win",
+      "card": "r05",
+      "text": "Good work, Elka. Let's go."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "reward win",
+      "card": "r05",
+      "text": "Tibor will remember this road."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "reward loss",
+      "card": "r05",
+      "text": "I should have held the line."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "reward win",
+      "card": "r01",
+      "text": "Tibor, you did fine. Mostly."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "reward loss",
+      "card": "r01",
+      "text": "We should have turned back."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n2 before",
+      "card": "r05",
+      "text": "Wall's crumbling. Someone must climb it."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n2 pass",
+      "card": "r05",
+      "text": "Tibor made the top first."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n2 pass",
+      "card": "r03",
+      "text": "Fine climb. Now move before it falls."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n2 fail",
+      "card": "r05",
+      "text": "Stone gave way. Hurts, but I'm up."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n2 fail",
+      "card": "r12",
+      "text": "Oh no. Are you hurt?"
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n3 before",
+      "card": "r03",
+      "text": "Prophet's waiting. Count the exits."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n3 win",
+      "card": "r05",
+      "text": "That one's dead. Good riddance."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n3 win",
+      "card": "r12",
+      "text": "We're alive. Let's go home, friend."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "reward win",
+      "card": "r05",
+      "text": "Finally, I'm more than my old work."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "reward loss",
+      "card": "r05",
+      "text": "Left the men behind again. Damn it."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "reward win",
+      "card": "r12",
+      "text": "Good. Maybe they'll keep me now."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "reward loss",
+      "card": "r12",
+      "text": "We were not ready. I'm sorry."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "reward win",
+      "card": "r03",
+      "text": "Still alive. That counts for something."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "reward loss",
+      "card": "r03",
+      "text": "Told you. Count the exits first."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "n1 before",
+      "card": "r09",
+      "text": "Raiders and a slaver ahead. Keep low."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "n1 win",
+      "card": "r05",
+      "text": "Tibor saw the slaver first."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "n1 win",
+      "card": "r09",
+      "text": "Took you long enough."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "n3 before",
+      "card": "r09",
+      "text": "Their chief waits in the reeds."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "n3 win",
+      "card": "r05",
+      "text": "The chief is finally down."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "n3 win",
+      "card": "r09",
+      "text": "Hold still. You're bleeding all over."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "reward win",
+      "card": "r05",
+      "text": "Men will see me differently now."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "reward loss",
+      "card": "r05",
+      "text": "I should have seen it coming."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "reward win",
+      "card": "r09",
+      "text": "Pain paid well. Nobody died today."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "reward loss",
+      "card": "r09",
+      "text": "We bled for nothing. Move out."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n2 before (actor)",
+      "card": "",
+      "text": "Rope's frayed. I'll climb it anyway."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n2 pass (actor)",
+      "card": "",
+      "text": "Made it. Throw me the line."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n2 pass",
+      "card": "r07",
+      "text": "Good climbing. Rest a moment."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n2 fail (actor)",
+      "card": "",
+      "text": "Slipped. Stone gave way under me."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n2 fail",
+      "card": "r07",
+      "text": "Hold on. I'll reach you."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n3 before",
+      "card": "r07",
+      "text": "The Wyrm stirs. Keep your blades ready."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n3 win",
+      "card": "r12",
+      "text": "Wyrm is down, friend."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n3 win",
+      "card": "r07",
+      "text": "We earned it. Rest now."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "reward win",
+      "card": "r12",
+      "text": "Good pay. Now I'll find more work."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "reward loss",
+      "card": "r12",
+      "text": "Dark closed in. We were not ready."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "reward win",
+      "card": "r07",
+      "text": "Rest now, Rhoda. You earned it."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "reward loss",
+      "card": "r07",
+      "text": "Sorry, Rhoda. We failed them."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "n1 before",
+      "card": "r19",
+      "text": "Shade and Spawn, boss. Hold your ground."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "n1 win",
+      "card": "r12",
+      "text": "Down they went, friend. Well done."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "n1 win",
+      "card": "r14",
+      "text": "Nobody laughed at that, did they?"
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "n3 before",
+      "card": "r12",
+      "text": "It's the Maw, friend. Stay close."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "n3 win",
+      "card": "r19",
+      "text": "Dead quiet now, boss. Finally."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "n3 win",
+      "card": "r14",
+      "text": "Write that down. I want applause."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "reward win",
+      "card": "r12",
+      "text": "Everyone lived, friend. Nobody left behind."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "reward loss",
+      "card": "r12",
+      "text": "I should've dug faster, friend."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "reward win",
+      "card": "r19",
+      "text": "Quiet roads tonight, boss. Good work."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "reward loss",
+      "card": "r19",
+      "text": "Told you, boss. Nobody listens."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "reward win",
+      "card": "r14",
+      "text": "Nobody here applauded. Pay me, Rhoda."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "reward loss",
+      "card": "r14",
+      "text": "Stop talking, Olrun. Nobody asked you."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n2 before (actor)",
+      "card": "",
+      "text": "Gears are jammed, boss. Give me a moment."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n2 pass (actor)",
+      "card": "",
+      "text": "There. Wheel turns now, boss."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n2 pass",
+      "card": "r10",
+      "text": "Best hands in the valley, friends!"
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n2 fail (actor)",
+      "card": "",
+      "text": "Teeth are stripped. We're going around."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n2 fail",
+      "card": "r10",
+      "text": "Chin up, Olrun! We'll find another way."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n3 before",
+      "card": "r10",
+      "text": "Here he comes, friends! Stand tall!"
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n3 win",
+      "card": "r10",
+      "text": "Ha! The valley will sing this!"
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n3 win",
+      "card": "r19",
+      "text": "Yeah. Now we tend the wounded."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "reward win",
+      "card": "r19",
+      "text": "Mill's clear. Maybe I'll finally rest, boss."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "reward loss",
+      "card": "r19",
+      "text": "We weren't ready, boss. My fault."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "reward win",
+      "card": "r10",
+      "text": "Sing my name, friends! Best valley hero!"
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "reward loss",
+      "card": "r10",
+      "text": "Nobody will sing about this one."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "n1 before",
+      "card": "r08",
+      "text": "Boar charges first. Lizard flanks slowly."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "n1 win",
+      "card": "r19",
+      "text": "Both down. Keep moving, boss."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "n1 win",
+      "card": "r08",
+      "text": "Didn't scratch me. Not once."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "n3 before",
+      "card": "r16",
+      "text": "Great Wyrm. Keep your shields up."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "n3 win",
+      "card": "r08",
+      "text": "Dragon's down. Now pay me."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "n3 win",
+      "card": "r16",
+      "text": "Let's talk about the price."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "reward win",
+      "card": "r19",
+      "text": "I'll tend the wounded tonight."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "reward loss",
+      "card": "r19",
+      "text": "I broke it again. Figures."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "reward win",
+      "card": "r16",
+      "text": "We held. That's what matters."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "reward loss",
+      "card": "r16",
+      "text": "Cool heads still lost today."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "reward win",
+      "card": "r08",
+      "text": "Coin's good. Watch Rurik count it."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "reward loss",
+      "card": "r08",
+      "text": "Next time, Olrun, we run sooner."
+    }
+  ],
+  "sonnet": [
+    {
+      "situation": "r2-report-w1",
+      "where": "report n1",
+      "card": "r05",
+      "text": "I cleared that ford like a legend.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w1",
+      "where": "report n2",
+      "card": "r02",
+      "text": "Quit bragging, Tirek. The mud nearly won.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w2",
+      "where": "report n1",
+      "card": "r05",
+      "text": "Deep cut, but I held the line longest.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w2",
+      "where": "report n2",
+      "card": "r12",
+      "text": "Forgive me. The woods slipped from our hands.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w2",
+      "where": "report n3",
+      "card": "r06",
+      "text": "Quiet week. I mended boots and slept.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w3",
+      "where": "report n1",
+      "card": "r05",
+      "text": "Tirek is ready to grow stronger.",
+      "bracketQuirk": true
+    },
+    {
+      "situation": "r2-report-w3",
+      "where": "report n2",
+      "card": "r13",
+      "text": "Strong, eh? Then haul my iron, Tirek!",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w4",
+      "where": "report n1",
+      "card": "r12",
+      "text": "Saints be thanked, the rats are gone.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w4",
+      "where": "report n2",
+      "card": "r15",
+      "text": "Well done, Rovessa! I only mended gear.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w5",
+      "where": "report n1",
+      "card": "r12",
+      "text": "I prayed hard. I'm ready for more.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w5",
+      "where": "report n2",
+      "card": "r19",
+      "text": "Still breathing, boss. Barely, boss.",
+      "bracketQuirk": true
+    },
+    {
+      "situation": "r2-report-w5",
+      "where": "report n3",
+      "card": "r18",
+      "text": "No food this week. I'm fine, thank you.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w6",
+      "where": "report n1",
+      "card": "r19",
+      "text": "Broken arm. I was slow. Others carried me.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w6",
+      "where": "report n2",
+      "card": "r20",
+      "text": "Camp burned. You bled for it, Olwen.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w7",
+      "where": "report n1",
+      "card": "r19",
+      "text": "Quiet, boss. Too quiet. Suits me.",
+      "bracketQuirk": true
+    },
+    {
+      "situation": "r2-report-w7",
+      "where": "report n2",
+      "card": "r11",
+      "text": "Stone and ore. Hard work. Mine was mine.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-report-w7",
+      "where": "report n3",
+      "card": "r17",
+      "text": "I pulled out. The marsh wasn't worth it.",
+      "bracketQuirk": false
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "n1 before",
+      "card": "r01",
+      "text": "Wait. Something is crawling out of the ditch."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "n1 win",
+      "card": "r05",
+      "text": "Tirek carried worse than this before breakfast."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "n1 win",
+      "card": "r01",
+      "text": "Then carry the road ahead, Tirek."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "n3 before",
+      "card": "r05",
+      "text": "That Maw is huge. Fine, Tirek will take it."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "n3 win",
+      "card": "r01",
+      "text": "It's finally quiet. The road is clear."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "n3 win",
+      "card": "r05",
+      "text": "Tell everyone Tirek struck the last blow."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "reward win",
+      "card": "r05",
+      "text": "Tirek earned this one. Sing it loudly."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "reward loss",
+      "card": "r05",
+      "text": "Tirek was not beaten. We left early."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "reward win",
+      "card": "r01",
+      "text": "Fine. The job is done properly, Tirek."
+    },
+    {
+      "situation": "r2-run-s301",
+      "where": "reward loss",
+      "card": "r01",
+      "text": "We should have turned back sooner, Tirek."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n2 before (actor)",
+      "card": "",
+      "text": "The rampart collapsed. I'll climb the rubble."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n2 pass (actor)",
+      "card": "",
+      "text": "Made it across. Follow my path."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n2 fail (actor)",
+      "card": "",
+      "text": "I slipped. Some of the spoils fell."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n3 before",
+      "card": "r05",
+      "text": "Tirek will face this Hollow Prophet."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n3 win",
+      "card": "r12",
+      "text": "It is silenced at last, friend."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "n3 win",
+      "card": "r03",
+      "text": "Quietly now. Let us leave before more come."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "reward win",
+      "card": "r05",
+      "text": "Tirek carried that fight. Remember it."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "reward loss",
+      "card": "r05",
+      "text": "Tirek was winning. Mostly. Let's go."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "reward win",
+      "card": "r12",
+      "text": "Thank the light we lived, friend."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "reward loss",
+      "card": "r12",
+      "text": "We must retreat and pray, friend."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "reward win",
+      "card": "r03",
+      "text": "We survived. I will write it down."
+    },
+    {
+      "situation": "r2-run-s302",
+      "where": "reward loss",
+      "card": "r03",
+      "text": "Perhaps we should not return. Ever."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "n1 before",
+      "card": "r09",
+      "text": "Raider and a slaver. Easy meat."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "n1 win",
+      "card": "r05",
+      "text": "Tirek handled that without even trying."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "n1 win",
+      "card": "r09",
+      "text": "You handled one. I handled the rest."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "n3 before",
+      "card": "r05",
+      "text": "That chief looks scared of Tirek already."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "n3 win",
+      "card": "r09",
+      "text": "Down he goes. Weak, like the rest."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "n3 win",
+      "card": "r05",
+      "text": "Tirek landed the first blow, remember that."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "reward win",
+      "card": "r05",
+      "text": "Tirek will tell this tale for years."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "reward loss",
+      "card": "r05",
+      "text": "Fine, we retreat. Tirek chose it, remember."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "reward win",
+      "card": "r09",
+      "text": "Good. Now we eat well, Tirek."
+    },
+    {
+      "situation": "r2-run-s303",
+      "where": "reward loss",
+      "card": "r09",
+      "text": "Cry later. Walk now."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n2 before (actor)",
+      "card": "",
+      "text": "That broken stair is a hard climb."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n2 pass (actor)",
+      "card": "",
+      "text": "Made it up. Take the rope."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n2 pass",
+      "card": "r07",
+      "text": "Good. I will follow, slowly."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n2 fail (actor)",
+      "card": "",
+      "text": "Slipped. The stones are too slick."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n2 fail",
+      "card": "r07",
+      "text": "Rest a moment. Then we go on."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n3 before",
+      "card": "r12",
+      "text": "Saints keep us. That wyrm is huge."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n3 win",
+      "card": "r07",
+      "text": "It is done. Quick and clean."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "n3 win",
+      "card": "r12",
+      "text": "Truly done. I can breathe again."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "reward win",
+      "card": "r12",
+      "text": "The chapel is quiet now, friend."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "reward loss",
+      "card": "r12",
+      "text": "We should not have come down there."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "reward win",
+      "card": "r07",
+      "text": "Good. Now I can sleep, Rovessa."
+    },
+    {
+      "situation": "r2-run-s304",
+      "where": "reward loss",
+      "card": "r07",
+      "text": "Not today. Rest. We try later."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "n1 before",
+      "card": "r14",
+      "text": "Shade and spawn ahead. Weapons out."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "n1 win",
+      "card": "r19",
+      "text": "Down. Not the worst I've seen."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "n1 win",
+      "card": "r12",
+      "text": "Thank the light they fell."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "n3 before",
+      "card": "r12",
+      "text": "That maw is dreaming. Please, stay close, friend."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "n3 win",
+      "card": "r19",
+      "text": "Whatever it dreamed, it's over, boss."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "n3 win",
+      "card": "r14",
+      "text": "Scouting pay covers this. Count it."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "reward win",
+      "card": "r12",
+      "text": "The woods are quiet now."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "reward loss",
+      "card": "r12",
+      "text": "We must pray and return."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "reward win",
+      "card": "r19",
+      "text": "Worth every scar. Mostly."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "reward loss",
+      "card": "r19",
+      "text": "We bled for nothing."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "reward win",
+      "card": "r14",
+      "text": "Pay us double. Then we talk."
+    },
+    {
+      "situation": "r2-run-s305",
+      "where": "reward loss",
+      "card": "r14",
+      "text": "No pay for this. Remember that."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n2 before (actor)",
+      "card": "",
+      "text": "The mill wheel's jammed. I'll mend it."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n2 pass (actor)",
+      "card": "",
+      "text": "There, the gears turn again."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n2 fail (actor)",
+      "card": "",
+      "text": "The beam snapped. Nothing to salvage."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n3 before",
+      "card": "r19",
+      "text": "Barrow King, boss. Stay behind me."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n3 win",
+      "card": "r10",
+      "text": "Friends, they'll sing of that blow!"
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "n3 win",
+      "card": "r19",
+      "text": "Sing quietly, Lurien. I'm still bleeding."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "reward win",
+      "card": "r19",
+      "text": "Mill's quiet now, boss. Good."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "reward loss",
+      "card": "r19",
+      "text": "We pulled out. I've seen worse."
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "reward win",
+      "card": "r10",
+      "text": "They'll talk for days, Olwen!"
+    },
+    {
+      "situation": "r2-run-s306",
+      "where": "reward loss",
+      "card": "r10",
+      "text": "Nobody saw that, Olwen. Nobody."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "n1 before",
+      "card": "r16",
+      "text": "Easy now. A boar and a lizard."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "n1 win",
+      "card": "r19",
+      "text": "Done, boss. I have seen worse."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "n1 win",
+      "card": "r08",
+      "text": "Sure, Olwen. Worse is coming. Probably."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "n3 before",
+      "card": "r08",
+      "text": "That wyrm is bigger than the quarry."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "n3 win",
+      "card": "r16",
+      "text": "It is down. Let us breathe."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "n3 win",
+      "card": "r19",
+      "text": "Quarry's ours, boss. Scars for everyone."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "reward win",
+      "card": "r19",
+      "text": "Quarry's secure, boss. Cost us blood."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "reward loss",
+      "card": "r19",
+      "text": "We pulled out, boss. Pain teaches."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "reward win",
+      "card": "r16",
+      "text": "A fair fight, and fairly won."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "reward loss",
+      "card": "r16",
+      "text": "We were unready. Let us mend first."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "reward win",
+      "card": "r08",
+      "text": "Don't thank me, Rurik. I'll regret it."
+    },
+    {
+      "situation": "r2-run-s307",
+      "where": "reward loss",
+      "card": "r08",
+      "text": "Does it matter? We all lose."
+    }
+  ]
+}

@@ -21,6 +21,9 @@ const root = new URL('./', import.meta.url);
 for (const d of ['raw/', 'samples/']) mkdirSync(new URL(d, root), { recursive: true });
 const save = (name: string, data: unknown): void => writeFileSync(new URL(name, root), JSON.stringify(data, null, 2) + '\n');
 const MODELS = ['haiku', 'sonnet'] as const;
+// PREFIX=r2fix: the one fix round (the quirk sentences of run.ts and recruit.ts); a recruit without a quirk has the same prompt, so its
+// round-2 answer is copied in, not called again
+const PREFIX = process.env.PREFIX ?? 'r2';
 type Model = typeof MODELS[number];
 const NEGATIVE = new Set(['Craven', 'Wrathful', 'Proud', 'Reckless', 'Cruel', 'Fickle', 'Cynical', 'Lustful', 'Deceitful', 'Greedy', 'Lazy']);
 const QUIRK_OF: Record<string, string> = { r05: QUIRKS[4]!, r12: QUIRKS[0]!, r19: QUIRKS[3]! }; // own name, ", friend", "boss"
@@ -57,7 +60,7 @@ const runBase = RUNS.map(([seed, party]) => {
 });
 
 async function call(model: Model, key: string, p: AiPrompt): Promise<Record<string, unknown> | null> {
-  const path = new URL(`raw/r2-${model}-${key}.json`, root);
+  const path = new URL(`raw/${PREFIX}-${model}-${key}.json`, root);
   if (existsSync(path)) return (JSON.parse(readFileSync(path, 'utf8')) as { out: Record<string, unknown> | null }).out;
   try {
     const reply = await callClaude(p, model, undefined, 180_000), out = JSON.parse(reply.text) as Record<string, unknown>;
@@ -66,7 +69,7 @@ async function call(model: Model, key: string, p: AiPrompt): Promise<Record<stri
   } catch (e) { writeFileSync(path, JSON.stringify({ out: null, error: String(e), prompt: p }, null, 2)); return null; }
 }
 
-interface Card { id: string; name: string; persona: string; speech: string; speechExamples: string[]; traits: string[]; negative: string[]; quirk?: string }
+interface Card { id: string; name: string; persona: string; personaRaw: string; speech: string; speechExamples: string[]; traits: string[]; negative: string[]; quirk?: string }
 const first = (n: string): string => n.split(' ')[0]!;
 const QUIRK_TEST: Record<string, (text: string, name: string) => boolean> = {
   [QUIRKS[0]!]: t => /,\s*friend\b/i.test(t),
@@ -79,7 +82,8 @@ async function pipeline(model: Model) {
   const recOut = await Promise.all(recruits.map(x => call(model, `recruit-${x.id}`, recruitPrompt(x.req))));
   const cards: Card[] = recruits.map((x, i) => {
     const ok = checkReply(x.req, recOut[i] ?? {}).ok, q = x.req.quirk, tone = (ok.speech as string | undefined) ?? '';
-    return { id: x.id, name: (ok.name as string) ?? (x.req.fallback as { name: string }).name, persona: (ok.persona as string) ?? '',
+    const raw = recOut[i]?.persona;
+    return { id: x.id, name: (ok.name as string) ?? (x.req.fallback as { name: string }).name, persona: (ok.persona as string) ?? '', personaRaw: typeof raw === 'string' ? raw : '',
       speech: q ? `${tone.split(';')[0]!.trim() || 'plain'}; ${q}` : tone, // as applyRecruit stores it
       speechExamples: (ok.speechExamples as string[]) ?? [], traits: x.personality, negative: x.personality.filter(t => NEGATIVE.has(t)), ...(q ? { quirk: q } : {}) };
   });
@@ -130,9 +134,10 @@ MODELS.forEach((model, mi) => {
     speechExamplesNonEmpty: cards.filter(c => c.speechExamples.length).length,
     negativeCards: cards.filter(c => c.negative.length).length,
     quirkMercs, leaks, leakExamples,
-    personas: cards.map(c => `${c.id} [${c.traits.join(', ')}]${c.negative.length ? ` neg: ${c.negative.join(', ')}` : ''} | ${c.persona} | speech: ${c.speech} | ${c.speechExamples.join(' / ')}`),
+    personas: cards.map(c => `${c.id} [${c.traits.join(', ')}]${c.negative.length ? ` neg: ${c.negative.join(', ')}` : ''} | ${c.persona || `(rejected: ${c.personaRaw.length} chars) ${c.personaRaw}`} | speech: ${c.speech} | ${c.speechExamples.join(' / ')}`),
   };
 });
-save('samples/r2-results.json', out);
-save('samples/r2-lines.json', Object.fromEntries(MODELS.map((m, i) => [m, all[i]!.lines])));
+save(`samples/${PREFIX}-results.json`, out);
+save(`samples/${PREFIX}-lines.json`, Object.fromEntries(MODELS.map((m, i) => [m, all[i]!.lines])));
+save(`samples/${PREFIX}-cards.json`, Object.fromEntries(MODELS.map((m, i) => [m, all[i]!.cards])));
 console.log(JSON.stringify(Object.fromEntries(Object.entries(out).map(([k, v]) => [k, { ...(v as object), personas: undefined, quirkMercs: (v as { quirkMercs: { lines: unknown }[] }).quirkMercs.map(q => ({ ...q, lines: undefined })) }])), null, 2));

@@ -40,7 +40,7 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     `name: a given name that fits them, starting with ${r.initial}.`,
     'persona: who they are underneath: the belief, want or fear their listed traits come from, then one thing that pulls against it. One or two plain sentences. An unpleasant belief stays unpleasant.',
     'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting" or "formal, polite".',
-    `speechExamples: ${num(P.ai.speechExamples)} plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist."${r.quirk ? ' One of them shows the quirk.' : ''}`,
+    `speechExamples: ${num(P.ai.speechExamples)} plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist."${r.quirk ? ' Exactly one of them shows the quirk; the other is plain.' : ''}`,
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.',
     'Persona, Bio and speech each fit within a hundred forty characters. Style examples from other characters:',
     'Persona (Greedy, Deceitful): Wants enough coin never to need anyone again. Trusts a deal only while she is winning it.',

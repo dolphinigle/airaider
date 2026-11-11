@@ -49,12 +49,15 @@ const items = [
   ...STOCK.map(x => ({ ...x, source: 'stock line (engine/quest/dialogue.ts)' })),
 ];
 const shuffled = order(items, x => `${x.source}:${x.text}`);
-const personas = [...cards['haiku-new']!.slice(0, 10).map(c => ({ c, src: 'Haiku' })), ...cards['sonnet-new']!.slice(10, 20).map(c => ({ c, src: 'Sonnet' }))];
+// personas: the fix round's cards (the final prompts, D-0548 items 8 and 9; the model's own persona text, also when the 140-character
+// check rejected it, which key.md marks), r01-r10 from Haiku and r11-r20 from Sonnet, with their traits
+const r2 = JSON.parse(readFileSync(new URL('samples/r2fix-cards.json', root), 'utf8')) as Record<string, { id: string; name: string; persona: string; personaRaw: string; speech: string; speechExamples: string[]; traits: string[] }[]>;
+const personas = [...r2.haiku!.slice(0, 10).map(c => ({ c, src: 'Haiku' })), ...r2.sonnet!.slice(10, 20).map(c => ({ c, src: 'Sonnet' }))];
 
 const sheet = [
   '# Merc speech: blind read (E-0195)',
   '',
-  'Mark each line **fine** or **cheesy** (a word of why helps). The bracket says the moment, nothing else. Then the same for each persona and its tone words.',
+  'Mark each line **fine** or **cheesy** (a word of why helps). The bracket says the moment, nothing else. Then the same for each persona (the traits it was written from are in brackets) and its tone words.',
   '',
   '## Lines',
   '',
@@ -62,7 +65,7 @@ const sheet = [
   '',
   '## Personas and tone words',
   '',
-  ...personas.map(({ c }, i) => `P${i + 1}. **${c.name}**: ${c.persona || '(none)'} Tone: ${c.speech || '(none)'}. Examples: ${c.speechExamples.length ? c.speechExamples.map(e => `"${e}"`).join(' ') : '(none)'}`),
+  ...personas.map(({ c }, i) => `P${i + 1}. **${c.name}** (${c.traits.join(', ') || 'no personality trait'}): ${c.personaRaw || '(none)'} Tone: ${c.speech || '(none)'}. Examples: ${c.speechExamples.length ? c.speechExamples.map(e => `"${e}"`).join(' ') : '(none)'}`),
   '',
 ].join('\n');
 const key = [
@@ -70,7 +73,7 @@ const key = [
   '',
   ...shuffled.map((x, i) => `${i + 1}. ${x.source}`),
   '',
-  ...personas.map(({ c, src }, i) => `P${i + 1}. ${src}, new prompt, ${c.id}`),
+  ...personas.map(({ c, src }, i) => `P${i + 1}. ${src}, final prompt, ${c.id}${c.persona ? '' : `, persona REJECTED by the 140-character check (${c.personaRaw.length})`}`),
   '',
 ].join('\n');
 writeFileSync(new URL('sheet.md', root), sheet);
