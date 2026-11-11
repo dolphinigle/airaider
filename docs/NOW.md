@@ -14,6 +14,10 @@
 
 **Combat readability proposal (2026-11-11, waiting on the designer):** [design/combat-readability-proposal-2026-11-11.md](design/combat-readability-proposal-2026-11-11.md): the designer asked for a Loop Hero-style fix ("completely unreadable, animations etc are too short"); Fable's 8 changes, do-first set (beat queue and slower default, pause/step/skip-fight, lunge and name plate, number clutter) and target fight lengths. Not built until the designer says go.
 
+## Shelved questions and requests (do after the current work; recorded 2026-11-12)
+
+- **Upgrade price wording (verbatim):** "why are the upgrade prices things like \"any of plank or stone\" instead of both?" The designer said "(shelf this, focus on the spech fix first) (but dont forget to this later)". Not investigated yet: find why a price reads "any of A or B" (an alternative-goods cost in the data/UI, or a wording of a choice) rather than "A and B", answer the designer, then fix the wording or the rule. Pick up after the dialogue voice fix (D-0548).
+
 ## Standing rules (survive /compact; read these first)
 
 All in [AGENTS.md](../AGENTS.md), loaded by CLAUDE.md every session: **(1) PROTOTYPE banner**: core game only, one number over a rule, delete over add, no polish or chores. **(2) Who thinks, who builds**: the main session only coordinates; Fable (`model: 'fable'`, read-only briefs, with the prototype banner) does every design, plan and review; Opus builders implement (`model: 'opus'` set explicitly: agents otherwise inherit this session's model). **(3) Briefing builders**: UI-only change = FAST (designer: "ui stuff we want fast"): typecheck, the affected test file and one quick look, no full suite, no golden, no bench, no heavy-lock wait; small UI tweaks inline by the coordinator; small rule = full suite and golden; economy or balance change = bench. **(4)** No save compatibility (D-0498). **(5)** Record the designer's words verbatim before building; stage files by name; run `node tools/rec.mjs index && node tools/rec.mjs check` before every commit. Memory has the same rules (prototype-core-game-only, fable-thinks-opus-builds, builder-check-levels, no-save-compat-yet).
