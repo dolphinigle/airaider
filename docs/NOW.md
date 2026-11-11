@@ -8,7 +8,7 @@
 
 ## Designer ideas and requests, 2026-11-11 (events)
 
-**Build (done by a builder, D-0547):** "the weekly event should appear at the start of week screen like in darkest dungeon" (an event card announces the week's event when the week starts; it is dismissed and shown once per week).
+**Built (D-0547, branch `code/event-card`):** "the weekly event should appear at the start of week screen like in darkest dungeon": a centred event card (the kit Modal; all the week's events stacked, icon, title, flavour, effect chips, answer lines, Begin the week ▸) opens once per week on the first plan screen; the banner box stays as the reminder; the text UI already prints the banner lines. GUI scripts on auto-played saves with an event in force may need an Esc after Continue (not run).
 
 **IDEA, do NOT implement yet (verbatim):** "IDEA (dont implement yet): some event should involve certain mercs. ALSO when generating comments / dialogues from mercs for end of week, should also generate merc commenting on the event in the same and put the comment at the start of week screen". So, later: (1) some events name and involve particular mercs; (2) the end-of-week comment generation (the AI call that already writes the Reward/Report lines) also writes one merc's comment on the coming week's event in the same call, and the start-of-week event card shows it. Flavor only (D-0467). Not scheduled; to design with Fable when picked up.
 
