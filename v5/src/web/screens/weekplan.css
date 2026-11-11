@@ -63,3 +63,15 @@
   .ev-acts { grid-column: 1 / -1; justify-content: flex-end; }
   .ev-big { font-size: var(--i-lg); }
 }
+
+/* ------------------------------------------------------------ D-0547: the start-of-week event card (the kit Modal; it fades in, reduced motion off) */
+.evintro { display: grid; justify-items: center; gap: var(--s2); padding: var(--s3); text-align: center;
+  background: var(--card); border: 2px solid var(--warn); border-radius: var(--r-lg); }
+.evintro.good { border-color: var(--ok); background: var(--ok-soft); }
+.evintro.bad { border-color: var(--bad); background: var(--bad-soft); }
+.evi-art { font-size: 64px; line-height: 1.1; font-family: "Game Emoji", var(--body); }
+.evi-title { margin: 0; font: 700 var(--t-lg)/1.2 var(--display); color: var(--ink); }
+.evi-flavor { margin: 0; font-style: italic; color: var(--ink); }
+.evintro .ev-chips { justify-content: center; }
+.evi-answer { margin: 0; font-size: var(--t-sm); color: var(--ink); text-align: left; justify-self: stretch; }
+.evi-go { align-self: center; }

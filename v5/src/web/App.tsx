@@ -35,6 +35,7 @@ import { TipLayer } from './icons';
 import { PullScreen } from './pull';
 import { Gallery } from './kit/Gallery';
 import { UnitCardHost } from './unitcard';
+import { EventIntro } from './screens/common';
 
 export const SAVE = 'airaider.v5.save';
 const PREFS = 'airaider.v5.prefs';
@@ -117,6 +118,10 @@ export function App() {
   }, [ai, sendNow]);
 
   const closePull = useCallback(() => setPull(null), []);
+  // D-0547: the week the event card was put away for (the shell's own state, not the save: a reload shows it again)
+  const [introDone, setIntroDone] = useState('');
+  const introKey = game ? `${game.seed}:${game.week}` : '';
+  const closeIntro = useCallback(() => setIntroDone(introKey), [introKey]);
   const begin = (seed: number): void => { setRunHold(false); setFinds([]); setGame(newGame({ seed })); setPrefs(p => ({ ...p, seed })); };
   const resume = (g: GameState): void => { setRunHold(false); setFinds([]); setGame(g); };
 
@@ -153,6 +158,7 @@ export function App() {
       </main>
       <ToastLayer />
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
+      <EventIntro s={game} open={!showRun && !pull && game.phase === 'plan' && introDone !== introKey} onClose={closeIntro} />{/* D-0547: the week's event card, once a week */}
       <TipLayer />
     </div>
     </UnitCardHost>
