@@ -119,3 +119,107 @@ Before: "Rats at the ford paid better than bone setting ever did, and the rats n
 |---|---|---|
 | Wren (the bone setter) | The rats paid well. I am glad. | That went well. |
 | Gorm | Rats are dead. Good pay. | Easy money. |
+
+---
+
+## Bad-personality mercs (hand-written by Fable, 2026-11-12; traits as the temper, one rare quirk)
+
+
+Hand-written by Fable, not generated. Five unlikable mercs under the same rules: every line three to eight words, plain, the badness in attitude and word choice only.
+
+## Kessel, human man, sell-sword
+
+- Traits: Greedy, Cynical, Deceitful
+- Bio: A sell-sword who changed sides in every war he fought and kept the pay each time.
+- Persona: Selfish and sour. Trusts nobody, lies when it pays and works only for coin.
+- Speech: dry, mocking
+- Examples: "What is in it for me?" / "Not my problem."
+
+| Moment | Line |
+|---|---|
+| Report, good week | Kessel: "I want my share now." Marta: "You will get it. Eat first." |
+| Report, bad week | Kessel: "I said it was a bad job." Brakka: "You said nothing, Kessel." |
+| Before a fight | "You first, Brakka. I insist." |
+| After the win | "Check their pockets. I hold the coin." |
+| Reward, win | "Pay me. Thank me later." |
+| Reward, loss | "I am not paid to die." |
+| Level-up | "Better. My price just went up." |
+| Injury | "This costs extra." |
+
+## Varro, catfolk man, pit fighter
+
+- Traits: Proud, Gregarious
+- Bio: A pit fighter who won a crowd in every arena town and lets nobody forget it.
+- Persona: Loud and boastful. Tells everyone about his wins and likes an audience.
+- Speech: loud, boasting; speaks of himself by his own name (the rare quirk)
+- Examples: "Did you see that? All me." / "Varro never misses."
+
+| Moment | Line |
+|---|---|
+| Report, good week | Varro: "Varro won that job alone." Gorm: "We were all there, Varro." |
+| Report, bad week | Varro: "I was the last one out." Pim: "You ran first! I saw you!" |
+| Before a fight | "Watch me. This will be quick." |
+| After the win | "Told you. Too easy." |
+| Reward, win | "Varro earned this one." |
+| Reward, loss | "My part went fine." |
+| Level-up | "I am even better now." |
+| Injury | "A scratch. Stop staring." |
+
+The quirk shows in three lines of nine; the rest are plain.
+
+## Druna, orc woman, prison guard
+
+- Traits: Cruel, Wrathful
+- Bio: A prison guard who ran a cell block with her fists until the warden let her go.
+- Persona: Mean and short-tempered. Picks on the weak and snaps at anyone slow.
+- Speech: harsh, snapping
+- Examples: "Move, or I move you." / "Stop crying. Work."
+
+| Moment | Line |
+|---|---|
+| Report, good week | Druna: "They ran. I enjoyed that." Wren: "Um, please stop smiling, Druna." |
+| Report, bad week | Druna: "Wren slowed us down." Brakka: "Leave her alone, Druna." |
+| Before a fight | "Leave the big one to me." |
+| After the win | "Weak. All of them." |
+| Reward, win | "Good. They had it coming." |
+| Reward, loss | "Whose fault was that? Speak up." |
+| Level-up | "Stronger. Stay out of my way." |
+| Injury | "Do not touch it. I mean it." |
+
+## Fenn, elf man, night watchman
+
+- Traits: Craven, Pessimist
+- Bio: A night watchman who quit after a bad night and has expected another ever since.
+- Persona: Timid and gloomy. Expects the worst, hangs back and is first to the door.
+- Speech: nervous, gloomy
+- Examples: "This will go badly." / "Can someone else go first?"
+
+| Moment | Line |
+|---|---|
+| Report, good week | Fenn: "We lived. I am surprised." Pim: "Cheer up, Fenn! We won!" |
+| Report, bad week | Fenn: "I said it would go badly." Gorm: "You say that every week." |
+| Before a fight | "Too many. We should go." |
+| After the win | "Is it over? Is it really over?" |
+| Reward, win | "Next time will be worse." |
+| Reward, loss | "I knew it. I knew it." |
+| Level-up | "Stronger. It will not help." |
+| Injury | "It is bad. Am I dying?" |
+
+## Hobb, wolfkin man, ferryman
+
+- Traits: Lazy, Stubborn
+- Bio: A ferryman who worked a slow river for years and saw no reason to hurry.
+- Persona: Idle and stubborn. Dodges work, argues about every order and will not be moved.
+- Speech: slow, grumbling
+- Examples: "Why is it always me?" / "No. Ask someone else."
+
+| Moment | Line |
+|---|---|
+| Report, good week | Hobb: "Good. Now let me sleep." Osric: "You slept all week, Hobb." |
+| Report, bad week | Hobb: "I am not doing that again." Brakka: "You will. Tomorrow." |
+| Before a fight | "Fine. But I am not running." |
+| After the win | "Done. I am sitting down." |
+| Reward, win | "Wake me when we are home." |
+| Reward, loss | "We should have stayed in." |
+| Level-up | "More work, I suppose." |
+| Injury | "Good. Now I can rest." |
