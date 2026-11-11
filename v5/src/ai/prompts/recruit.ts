@@ -14,6 +14,7 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
   const lines = [
     `A character's card: ${an(who)}, once ${an(r.background.toLowerCase())}.`,
     `Traits: ${list(r.traits) || 'none'}.`,
+    ...(r.quirk ? [`Speech quirk: ${r.quirk}.`] : []),
     ...(r.known.length ? [`They already know ${list(r.known.map(k => gloss(k)))}.`] : []),
     ...(r.fights.length ? [`They fight with ${list(r.fights.map(k => gloss(k)))}.`] : []),
   ];
@@ -37,14 +38,14 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     `room: the style they prefer for their room, from: ${list(r.styles)}.`,
     `background: their exact former trade in one or two words, a specific kind of ${r.background.toLowerCase()}.`,
     `name: a given name that fits them, starting with ${r.initial}.`,
-    'persona: how they come across to the people around them, plain words built on their listed traits.',
-    'speech: how they talk, two or three plain tone words, as "blunt, few words" or "cheerful, chatty" or "formal, polite".',
-    `speechExamples: ${num(P.ai.speechExamples)} plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist."`,
+    'persona: how they come across to the people around them, plain words that state the attitude their listed traits give them. An unpleasant trait stays unpleasant: say it as plainly as a pleasant one.',
+    'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting" or "formal, polite".',
+    `speechExamples: ${num(P.ai.speechExamples)} plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist."${r.quirk ? ' One of them shows the quirk.' : ''}`,
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.',
     'Persona, Bio and speech each fit within a hundred forty characters. Style examples from other characters:',
-    'Persona: Quiet and steady. Keeps to herself and does the work.',
-    'Persona: Loud and friendly. Laughs easily and talks to everyone.',
-    'Persona: Polite and careful. Follows orders and checks things twice.',
+    'Persona (Proud, Gregarious): Loud and boastful. Tells everyone about his wins and likes an audience.',
+    'Persona (Cynical, Lazy): Sour and idle. Complains about the work and dodges it when she can.',
+    'Persona (Calm, Diligent): Quiet and steady. Keeps to herself and does the work.',
     'Bio: A veteran mercenary who spent his career defending the town and training younger fighters.',
     'Bio: A border guide who led caravans and smugglers through the marshes, selling safe passage to the highest bidder.',
   );

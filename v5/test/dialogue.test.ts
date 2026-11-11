@@ -2,7 +2,9 @@ import { describe, expect, it } from 'vitest';
 import { aiRequests, checkReply, newGame, planRunRequest, rewardComment, step, type GameEvent, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
 import { dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
-import { applyAiText } from '../src/engine/text';
+import { applyAiText, recruitRequest, reportRequest } from '../src/engine/text';
+import { QUIRKS } from '../src/engine/text/atoms';
+import { P } from '../src/engine/params';
 import { clone } from '../src/engine/util';
 
 function game(solo = false) {
@@ -149,5 +151,46 @@ describe('D-0358 sparse dialogue', () => {
     const net = s.report!.net!;
     expect(net).toBeTruthy();
     for (const g of new Set([...Object.keys(stock0), ...Object.keys(s.stock)])) expect(net[g] ?? 0).toBeCloseTo((s.stock[g] ?? 0) - (stock0[g] ?? 0), 6);
+  });
+
+  describe('D-0548 rare speech quirks (engine-dealt, hashed)', () => {
+    it('about one recruit in ten is dealt a quirk from the table, the same on a rerun, with no rng drawn', () => {
+      let dealt = 0, total = 0;
+      for (let seed = 1; seed <= 100; seed++) {
+        const s = newGame({ seed }), rng = [...s.rng];
+        for (const r of aiRequests(s)) if (r.kind === 'recruit') { total++; if (r.quirk) { dealt++; expect(QUIRKS).toContain(r.quirk); } }
+        s.ai.requests = []; recruitRequest(s, s.roster.mercs[0]!, true);
+        expect((aiRequests(newGame({ seed })).find(r => r.ref === s.roster.mercs[0]!.id) as { quirk?: string }).quirk).toBe((aiRequests(s)[0] as { quirk?: string }).quirk);
+        expect(s.rng).toEqual(rng);
+      }
+      expect(dealt / total).toBeGreaterThan(P.ai.quirkChance / 2);
+      expect(dealt / total).toBeLessThan(P.ai.quirkChance * 2);
+    });
+    it('the reply stores the tone words with the quirk after a semicolon; no quirk keeps the tone as written', () => {
+      const s = newGame({ seed: 7 }), req = aiRequests(s).find(r => r.kind === 'recruit')!;
+      if (req.kind !== 'recruit') throw new Error('no recruit request');
+      const m = s.roster.mercs.find(x => x.id === req.ref)!;
+      applyAiText(s, { t: 'aiText', id: req.id, out: { speech: 'gruff, dry' } }, []);
+      expect(m.speech).toBe(req.quirk ? `gruff, dry; ${req.quirk}` : 'gruff, dry');
+      const t = newGame({ seed: 7 }), q = { ...(aiRequests(t).find(r => r.kind === 'recruit')!), quirk: QUIRKS[0]! };
+      t.ai.requests = [q];
+      applyAiText(t, { t: 'aiText', id: q.id, out: { speech: 'gruff, dry' } }, []);
+      expect(t.roster.mercs.find(x => x.id === q.ref)!.speech).toBe(`gruff, dry; ${QUIRKS[0]}`);
+    });
+    it('the report keeps a merc\'s quirk on about one week in quirkEvery, the tone words on the rest', () => {
+      const s = game(), quirk = 'calls everyone "boss"';
+      for (const m of s.roster.mercs) m.speech = `blunt; ${quirk}`;
+      s.report = { week: 1, quest: null, bubbles: [], work: [] } as unknown as typeof s.report;
+      let kept = 0, cut = 0;
+      for (let week = 1; week <= 30; week++) {
+        s.report!.week = week; s.ai.requests = [];
+        reportRequest(s);
+        const req = aiRequests(s).find(r => r.kind === 'report');
+        if (req?.kind !== 'report') continue;
+        for (const x of req.speakers) if (x.who.endsWith(`(blunt; ${quirk})`)) kept++; else { expect(x.who).toMatch(/\(blunt\)$/); cut++; }
+      }
+      expect(kept).toBeGreaterThan(0);
+      expect(kept).toBeLessThan(cut);
+    });
   });
 });

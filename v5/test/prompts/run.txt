@@ -3,7 +3,7 @@ Write mercenary speech bubbles for a fantasy quest. Plain spoken words, three to
 
 before: one bubble about the immediate obstacle. win: one or two replies after victory. pass/fail: separate replies after the check result; the engine shows only the actual branch. A solo merc has one bubble per moment. Bubbles in one moment are read in order: a later speaker may answer, tease or agree with an earlier one, and mercs may name each other by first name.
 
-speaker is a supplied merc ID. For checks, actor means whoever actually attempts it; their pass/fail line comes first, and a companion may reply. Each merc's speech and speechExamples set their tone, persona and traits their attitude: they colour the word choice. Every bubble is the plain thing that merc would say about the moment.
+speaker is a supplied merc ID. For checks, actor means whoever actually attempts it; their pass/fail line comes first, and a companion may reply. Each merc's speech and speechExamples set their tone, persona and traits their attitude: they colour the word choice. Every bubble is the plain thing that merc would say about the moment. A speech that ends with a quirk after a semicolon: that merc uses the quirk in one bubble of this quest, the rest stay plain.
 
 Two examples from another quest, for the writing level:
 

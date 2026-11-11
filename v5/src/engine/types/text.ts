@@ -48,6 +48,7 @@ export interface RecruitReq extends ReqBase {
   battle: { deal: string[]; n: number };         // battle skills: pick n (0: none)
   styles: string[];                              // their room's Style: pick one
   initial: string; atom: string;                 // dealt atoms: the name's first letters, a word for the backstory
+  quirk?: string;                                // D-0548: a rare dealt speech quirk (QUIRKS), stored after the tone words in speech
 }
 
 /**
