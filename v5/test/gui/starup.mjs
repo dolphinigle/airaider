@@ -42,7 +42,7 @@ check((await cards.count()) > 0 && (await arrows.count()) === (await cards.count
 console.log(`  roster arrows: ${(await arrows.allInnerTexts()).join(' | ')}`);
 await shot('roster-morale-arrow');
 await page.locator('[data-testid="roster-card"] .k-pc.press').first().click(); // the Roster's cards open the card popup (D-0545)
-await click('[data-testid="unit-popup"] [data-testid="inspect-open"]'); // D-0545: the face opens its card popup; Open card ▸ the full card
+await page.locator('[data-testid="unit-popup"] [data-testid="inspect-open"]').click(); // D-0545: the face opens its card popup; Open card ▸ the full card
 await page.waitForSelector('[data-testid="skills"] [data-testid="starup"]');
 const ga = page.locator('[data-testid="morale-gauge"] [data-testid="morale-arrow"]');
 check((await ga.count()) === 1, 'the merc card Morale gauge label shows now → after');
