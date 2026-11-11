@@ -3,7 +3,9 @@
 // (weeklyXp's own amount: 0 with the bar full or frozen) and its week; 2–3 stock comments go to the most notable weeks, the same
 // on a replay.
 import { describe, expect, it } from 'vitest';
-import { P, choices, jobOf, newGame, reportComments, step, xpToNext } from '../src/engine';
+import { P, choices, jobOf, newGame, reportComments, skillCap, step, xpToNext } from '../src/engine';
+import { JOBS } from '../src/engine/data';
+import { renderScreen, textChoices } from '../src/cli/screen';
 import { resolveWeek } from '../src/engine/week';
 import { clone } from '../src/engine/util';
 import { makeBuilding } from '../src/engine/base';
@@ -74,6 +76,43 @@ describe('report XP (D-0540)', () => {
     expect(x.got).toBeGreaterThan(0);
     expect(x.about).toBe('ready');
     expect(s.report!.comments!.map(c => c.unit)).toContain(m.id);
+  });
+});
+
+// D-0543 (the designer, 2026-11-11: "the end of week should also show the skill level ups, if any")
+describe('report skill level-ups (D-0543)', () => {
+  const s0 = planAt(3);
+  /** A merc at work in a Job that trains a skill (gainSkillXp at P.roster.skillXpWork a week), and that skill. */
+  const worker = (s: GameState) => {
+    for (const m of s.roster.mercs) {
+      const j = jobOf(s, m.id), skill = j && JOBS[j.building]?.[j.job]?.skill;
+      if (skill && m.skills[skill]) return { m, skill };
+    }
+    throw new Error('no merc works a skilled Job');
+  };
+
+  it('a skill one XP short levels up and is in the report, its comment and the text report', () => {
+    const s = clone(s0), { m, skill } = worker(s), sk = m.skills[skill]!;
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50; // Morale not under 0: Lv 2 is supported (P.morale.forLevel[2] is 0)
+    m.level = Math.max(m.level, 2); m.xp = 0; sk.level = 1; sk.star = Math.max(sk.star, 3); sk.xp = P.roster.skillXpToNext[1]! - 1;
+    resolveWeek(s, [], []);
+    expect(sk.level).toBe(2);
+    expect(s.report!.skillUps).toContainEqual({ unit: m.id, skill, from: 1, to: 2 });
+    expect(s.report!.xp![m.id]!.about).toBe('skill');
+    expect(s.report!.comments!.map(c => c.unit)).toContain(m.id);
+    s.phase = 'report'; s.screen = { name: 'report' };
+    const text = renderScreen(s, textChoices(s));
+    expect(text).toContain(`${m.name}: ${skill} 1 → 2`);
+    expect(text).toContain(`Skill level-ups: ${s.report!.skillUps!.length}`);
+  });
+
+  it('a skill Morale holds does not level and is not in the report', () => {
+    const s = clone(s0), { m, skill } = worker(s), sk = m.skills[skill]!;
+    m.level = 6; m.xp = 0; sk.level = 3; sk.star = Math.max(sk.star, 5); sk.xp = P.roster.skillXpToNext[3]! - 1;
+    resolveWeek(s, [], []);
+    expect(skillCap(m)).toBeLessThanOrEqual(3);      // the fixture's Morale supports no more than Lv 3 (P.morale.forLevel[4] is 2.5)
+    expect(sk.level).toBe(3);
+    expect((s.report!.skillUps ?? []).some(u => u.unit === m.id && u.skill === skill)).toBe(false);
   });
 });
 
