@@ -330,7 +330,8 @@ export function servedItems(s: GameState, need: string, allOn = false): ReturnTy
   return needItems(need).filter(i => !i.node || (act[i.node] && (allOn || b.toggles[i.node] !== false)));
 }
 /** The good a unit draws for an item: the first of its goods it has access to and that the stock holds, else the first it has
- *  access to (an empty one: the item stays in the basket and counts for nothing this week); null if it has access to none. */
+ *  access to (an empty one: in a Food or Drink basket shareOut takes it out while the need has a good in stock, D-0531, else
+ *  it stays and counts for nothing this week); null if it has access to none. */
 const itemGood = (s: GameState, u: Merc, goods: string[]): string | null => {
   const ok = goods.filter(g => hasAccess(s, u.id, g));
   return ok.find(g => (s.stock[g] ?? 0) > EPS) ?? ok[0] ?? null;
@@ -422,15 +423,25 @@ function draws(b: Basket): Record<string, number> {
 }
 
 /** The shortage rule in words for both UIs (shareOut below; E-0043 playtest r8: the screens still said "served to nobody"). */
-export const SHORTAGE_RULE = 'a short good is shared out: each unit ticked for it gets the part the stock covers (untick it for some so the rest get their whole share)';
+export const SHORTAGE_RULE = 'a short good is shared out: each unit ticked for it gets the part the stock covers (untick it for some so the rest get their whole share); a Food or Drink good with none in stock is not eaten, and the need\'s other goods take its share';
 
 /**
  * base.md Open details "Shortage" (Claude's reading, E-0043 r8b): a good the stock can't cover for everyone is shared out:
- * each unit draws the part the stock covers, and its item counts for that part. Each item keeps its share of the basket, so a
+ * each unit draws the part the stock covers, and its item counts for that part. A short item keeps its share of the basket, so a
  * short good never moves its share onto the need's other goods (E-0042: meat short pushed the whole Food basket onto 1.3
- * vegetables, both went to nobody, and Morale fell 11.7 → 4.1). Returns each good's covered part (1 = enough) and the demand.
+ * vegetables, both went to nobody, and Morale fell 11.7 → 4.1). D-0531: in a Food or Drink basket (the leave needs, whose share is
+ * the fed measure) an item whose good has none in stock is not eaten: it leaves the basket for the week while a consumed good of the
+ * basket is in stock, so its share goes to the need's other goods (it scores nothing, as before); a basket whose consumed goods are
+ * all out keeps them (the need is out). The Morale-only needs keep the out item's share where it is: their score is per item, so a
+ * moved share would only draw the stocked goods down faster (E-0192 round 1: late Morale −25%). Returns each good's covered part
+ * (1 = enough) and the demand.
  */
 function shareOut(s: GameState, bs: Basket[], have: (g: string) => number): { cover: Record<string, number>; demand: Record<string, number> } {
+  const out = (g: string | null): boolean => !!g && have(g) <= EPS;
+  for (const b of bs) {
+    if (b.free || !(LEAVE_NEEDS as readonly string[]).includes(b.need) || !b.items.some(i => i.good && isConsumed(i.good) && !out(i.good))) continue;
+    b.items = b.items.filter(i => !out(i.good));
+  }
   const demand: Record<string, number> = {};
   for (const b of bs) for (const [g, n] of Object.entries(draws(b))) add(demand, g, n);
   const cover: Record<string, number> = {};
@@ -486,7 +497,7 @@ export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Re
 
 /**
  * D-0426, D-0449 (mercs.md "Food and Drink leave"): the share of its Food (Drink) basket's consumed goods a merc got this week, 0
- * to 1. Each item counts equally (its share of the basket never moves, base.md "Shortage"); a durable (Woodenware, Pottery,
+ * to 1. Each item counts equally (a short item keeps its share; an out one has left the basket, D-0531); a durable (Woodenware, Pottery,
  * Glassware) is not eaten and not counted; a basket met free (D-0406 Feast Day) is whole; a basket with no consumed item is 0.
  */
 function fedShare(b: Basket): number {

@@ -303,13 +303,15 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(end().label).not.toContain('SHORT');
     s.base.flows.vegetables = { made: 0, used: 4.9, drawn: 4.9 }; // a Pasture ate it last week
     expect(end().label).toMatch(/vegetables 0\.1 of [\d.]+ \(after recipes take 4\.9\)/);
-    // no cascade: with Fruit served and no fruit, vegetables still draw only their half share (round 6 moved the whole basket)
+    // no cascade: with Fruit served and fruit short, vegetables still draw only their half share (round 6 moved the whole basket)
     s.base.flows = {};
     run(s, [{ t: 'buy', building: 'Mess Hall', node: 't2' }, { t: 'buy', building: 'Mess Hall', node: 'toggle:Fruit' }]);
     const need = s.roster.mercs.length * 0.15;
-    s.stock.vegetables = need * 0.75; s.stock.fruit = 0; // enough for vegetables' half share, not for the whole basket
-    const short = (end().preview as { short: { good: string }[] }).short.map(x => x.good);
-    expect(short).toEqual(['fruit']);
+    s.stock.vegetables = need * 0.75; s.stock.fruit = 0.05; // enough for vegetables' half share, not for the whole basket
+    const short = (): string[] => (end().preview as { short: { good: string }[] }).short.map(x => x.good);
+    expect(short()).toEqual(['fruit']);
+    s.stock.fruit = 0; // D-0531: fruit out leaves the basket, so vegetables take the whole share
+    expect(short()).toEqual(['vegetables']);
   });
 
   it('End week shows a second decimal when a short good and its need round to the same tenth', async () => {

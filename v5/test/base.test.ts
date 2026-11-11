@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { choices, effLevel, newGame, P, step, workW } from '../src/engine';
 import {
   activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, moraleLevelFor, needItems, nodeCost,
-  prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, treeOf, unitWork,
+  noFed, prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, treeOf, unitWork,
 } from '../src/engine/base';
 import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/engine/data';
 import { restockMarket, sellables } from '../src/engine/roster';
@@ -436,6 +436,47 @@ describe('Morale and Terror (B21–B26)', () => {
     expect(s.stock.vegetables).toBeCloseTo(0);
     const service = buildingOutput(s, 'Mess Hall') * P.morale.servicePerWp;
     for (const m of ms) expect(m.needs.Food).toBeCloseTo(P.morale.itemPoints[0]! * 0.5 + service, 1);
+  });
+  describe('D-0531: an item with none in stock leaves the basket; its share goes to the need\'s other goods', () => {
+    /** The Mess Hall serving vegetables, meat, fish and fruit (four Food items); then one consumption step with the fed shares. */
+    const four = (stock: Record<string, number>, items = ['Meat', 'Fish', 'Fruit']) => {
+      const { s, ms } = fed();
+      run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
+      for (const i of items) run(s, { t: 'buy', building: 'Mess Hall', node: `toggle:${i}` });
+      Object.assign(s.stock, { vegetables: 0, meat: 0, fish: 0, fruit: 0 }, stock);
+      const ev: GameEvent[] = [], f = noFed(), before = { ...s.stock };
+      consumeNeeds(s, ev, f);
+      const used = (g: string): number => (before[g] ?? 0) - (s.stock[g] ?? 0);
+      return { s, ms, ev, f, used };
+    };
+    it('four Food items, only vegetables in stock: every merc eats its whole basket from vegetables and is fed', () => {
+      const r = four({ vegetables: 100 });
+      for (const m of r.ms) expect(r.f.Food[m.id]).toBeCloseTo(1);
+      expect(r.used('vegetables')).toBeCloseTo(r.ms.length * P.morale.basketQ); // the whole basket on the one good in stock
+      expect(r.ev.some(e => e.t === 'shortage' && e.good !== 'water')).toBe(false); // nothing is shared out thin: the out goods are not eaten
+    });
+    it('Morale: the served item scores as before and the out items score nothing (the same as a Mess Hall serving vegetables alone)', () => {
+      const r = four({ vegetables: 100 }), alone = four({ vegetables: 100 }, []);
+      for (const m of r.ms) expect(m.needs.Food).toBeCloseTo(alone.ms.find(x => x.id === m.id)!.needs.Food!);
+      const all = four({ vegetables: 100, meat: 100, fish: 100, fruit: 100 });
+      for (const m of all.ms) expect(m.needs.Food!).toBeCloseTo(r.ms.find(x => x.id === m.id)!.needs.Food! + 3 * P.morale.itemPoints[1]! * all.s.base.buildings['Mess Hall']!.eff);
+    });
+    it('every Food good out: the need is out as before (fed 0, nothing drawn, the shortage named)', () => {
+      const r = four({});
+      for (const m of r.ms) expect(r.f.Food[m.id]).toBe(0);
+      for (const g of ['vegetables', 'meat', 'fish', 'fruit']) expect(r.used(g)).toBe(0);
+      expect(r.ev.some(e => e.t === 'shortage' && e.good === 'vegetables' && /0%/.test(e.text))).toBe(true);
+    });
+    it('the stock draw adds up: a thin item keeps its share and is shared out, the out items\' share goes to the stocked ones', () => {
+      const r0 = four({ vegetables: 100, meat: 100 }), k = r0.ms.length, half = k * P.morale.basketQ / 2;
+      const r = four({ vegetables: 100, meat: half / 4 }); // fish and fruit out; meat covers a quarter of its half share
+      expect(r.used('vegetables')).toBeCloseTo(half);
+      expect(r.used('meat')).toBeCloseTo(half / 4);
+      expect(r.s.stock.meat).toBeCloseTo(0);
+      expect(r.used('vegetables') + r.used('meat') + r.used('fish') + r.used('fruit')).toBeCloseTo(k * P.morale.basketQ * (1 + 0.25) / 2);
+      for (const m of r.ms) expect(r.f.Food[m.id]).toBeCloseTo((1 + 0.25) / 2);
+      expect(r.ev.some(e => e.t === 'shortage' && e.good === 'meat' && /25%/.test(e.text))).toBe(true);
+    });
   });
   it('B26: thralls have no needs; Terror comes from Keep and Discipline; dread baskets are 2/3 of a merc\'s', () => {
     const s = rich(), c = plain(s.roster.mercs.pop()!);

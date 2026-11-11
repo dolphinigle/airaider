@@ -182,6 +182,8 @@ const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thral
 /**
  * D-0451: each basic need's ration goods with their weekly draw by the mercs who have them: the need's tab goods (rationItems: the
  * tier-1 good before its building stands, the served goods after), consumed goods only (Woodenware is not eaten). good → need, draw.
+ * D-0531: a Food or Drink good with none in stock is not drawn while the need has another in stock (the engine's shareOut takes
+ * its item out of the basket), so it is not bought or made for that draw (as when D-0510's habit unticked it).
  */
 const DRAWS = new WeakMap<GameState, Map<string, { need: string; draw: number }>>();
 function rationDraws(s: GameState): Map<string, { need: string; draw: number }> {
@@ -189,8 +191,10 @@ function rationDraws(s: GameState): Map<string, { need: string; draw: number }> 
     const out = new Map<string, { need: string; draw: number }>();
     for (const need of BASIC_NEEDS) {
       const items = rationItems(s, need).filter(i => i.goods.length);
+      const stocked = (g: string): boolean => (s.stock[g] ?? 0) > 1e-9;
+      const anyIn = (LEAVE_NEEDS as readonly string[]).includes(need) && items.some(i => i.goods.some(g => isConsumed(g) && stocked(g)));
       for (const i of items) for (const g of i.goods) {
-        if (!isConsumed(g)) continue;
+        if (!isConsumed(g) || (anyIn && !stocked(g))) continue;
         const eaters = s.roster.mercs.filter(m => hasAccess(s, m.id, g)).length;
         const cur = out.get(g) ?? { need, draw: 0 };
         cur.draw += (eaters * P.morale.basketQ) / items.length / i.goods.length;
@@ -1088,31 +1092,20 @@ function pensAct(s: GameState): Act | null {
  * access checkboxes): the ones it helps least keep none, so the rest get it. Supply is the stock plus last week's making; a
  * merc's draw is the basket split across the need's served items with goods. Keepers: Morale-walled mercs first (their XP waits
  * on it), then fighters, then the higher level. Enough supply ticks everyone back.
- * D-0510 (E-0164): Food and Drink are never rationed per merc: their even share keeps every merc over P.food.fedShare, so the
- * player leaves them ticked. Only a Food (Drink) good with none in stock comes off every basket while another good of the need is
- * in stock (D-0426: an empty item keeps its share, base.md "Shortage", so a Bread item with no bread leaves 40 vegetables
- * feeding everyone a half share).
+ * D-0510 (E-0164), D-0531: Food and Drink are never rationed: their even share keeps every merc over P.food.fedShare, and a good
+ * with none in stock leaves the basket by itself (the engine's shareOut), so the player leaves them ticked.
  */
 function wantedAccess(s: GameState): Map<string, Set<string>> {
   const off = new Map<string, Set<string>>();
   const walled = (m: Merc): boolean => m.level < P.roster.maxLevel && m.xp >= (P.roster.xpToNext[m.level] ?? Infinity);
   const order = [...s.roster.mercs].sort((a, b) => Number(walled(b)) - Number(walled(a)) || b.battle.length - a.battle.length || b.level - a.level);
   for (const need of Object.values(NEED_OF)) {
-    if (need === 'Keep' || need === 'Discipline') continue;
-    const leave = (LEAVE_NEEDS as readonly string[]).includes(need);
-    const eaten = (g: string): boolean => need === 'Food' ? FOOD_GOODS.has(g) : isConsumed(g);
+    if (need === 'Keep' || need === 'Discipline' || (LEAVE_NEEDS as readonly string[]).includes(need)) continue;
     const items = servedItems(s, need).filter(i => i.goods.length);
     if (!items.length) continue;
     for (const g of new Set(items.flatMap(i => i.goods))) {
       const draw = (P.morale.basketQ / items.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
-      // B5 (E-0149): a leave good's supply is the stock less last week's recipe draw (the recipes draw before the baskets)
-      const supply = leave && eaten(g) ? Math.max(0, (s.stock[g] ?? 0) - (s.base.flows[g]?.drawn ?? 0)) : (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0);
-      const keep = Math.floor(supply / draw + 1e-9);
-      if (leave) {
-        const other = items.some(i => !i.goods.includes(g) && i.goods.some(x => eaten(x) && (s.stock[x] ?? 0) > 0.3));
-        if (keep <= 0 && other) for (const m of order) { const set = off.get(m.id) ?? new Set<string>(); set.add(g); off.set(m.id, set); }
-        continue;
-      }
+      const keep = Math.floor(((s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0)) / draw + 1e-9);
       if (keep >= order.length || keep <= 0) continue; // all can have it, or nobody could
       for (const m of order.slice(keep)) { const set = off.get(m.id) ?? new Set<string>(); set.add(g); off.set(m.id, set); }
     }
