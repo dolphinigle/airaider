@@ -104,7 +104,7 @@ D-0498's go. **Step A** (commit e6ceaeba, D-0499): `buildingWp(s, name) → { ba
 
 ## Designer feedback, 2026-11-11 (record first, then act)
 
-**Combat skills do not work (verbatim):** "the combat skills doesnt work. the reason: there really is no functional different from user perspective for the different weapon types." The player cannot tell, or feel, what a weapon type does: no visible, functional difference between combat skills / weapon types. This is core (combat and squad choice are the game). **Status:** recorded only; the designer said "no need to act on it. just put it somewhere". Not scheduled. When it is picked up: Fable designs it (prototype rules, core game only), then Opus builds.
+**Combat skills do not work (verbatim):** "the combat skills doesnt work. the reason: there really is no functional different from user perspective for the different weapon types." The player cannot tell, or feel, what a weapon type does: no visible, functional difference between combat skills / weapon types. This is core (combat and squad choice are the game). **Status: TO REVIEW WHEN V5 IS FINISHED** (the designer: "no need to act on it. just put it somewhere", then "to review when we finish v5"). Not scheduled now. When picked up: Fable designs it (core game only), then Opus builds.
 
 ## The balance pass (merged from the night branch, 2026-11-10)
 
@@ -233,7 +233,7 @@ Next: a balancer round on the opening's water and Drink valve and the late Food 
 **Remaining, in order:**
 1. **Balance (D-0426 item 6), the main work:** quest rewards that feel exciting (near visible gold sinks, reward size and variance: BT-005, BT-006, BT-008, BT-003 spread, BT-009 two avenues), a survivable but felt first winter, no hoarding (BT-010), pens and forge semi-optional (BT-011: the ignoring player reaches every rung, later), the balance.md pass lines. Each run an experiment, re-benched on other seeds.
 2. **Then the designer playtests the night branch** (its GUI on a separate port, never 5175), and the branch is merged on the designer's word.
-3. **Later, not yet designed:** merc wants (individual asks from personality traits), decisions widening toward midgame (D-0426 principle), other-need seasonal hazards, combat readability (BT-004), D-0357, factions and opening story.
+3. **Later, not yet designed (and to review when v5 is finished: the combat skills / weapon types have no functional difference for the player, the designer 2026-11-11):** merc wants (individual asks from personality traits), decisions widening toward midgame (D-0426 principle), other-need seasonal hazards, combat readability (BT-004), D-0357, factions and opening story.
 
 **Housekeeping to settle:** `stash@{0}` in the night worktree holds an older bench.ts diff and the unfinished E-0103 folder (patches in the Claude scratchpad as stash-leftovers.patch and half-removal.patch); drop or keep.
 
