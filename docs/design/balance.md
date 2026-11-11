@@ -68,32 +68,32 @@ All sketches; the decision named is the one each number serves.
 | 1 | 1.00 | 2 | 20 | 0 |
 | 2 | 1.35 | 3 | 32 | 0 |
 | 3 | 1.70 | 4 | 48 | 1.5 |
-| 4 | 2.05 | 4 | 68 | 2.5 |
-| 5 | 2.40 | 5 | 92 | 3 |
-| 6 | 2.75 | 6 | 120 | 3.5 |
-| 7 | 3.10 | 7 | 152 | 4 |
-| 8 | 3.45 | 8 | 188 | 4.5 |
-| **9** | 3.80 | 9 | 228 | **5** (every need through T1 ≈ 6 + service) |
-| 10 | 4.15 | 11 | 272 | 12 |
-| 11 | 4.50 | 12 | 320 | 21 |
-| 12 | 4.85 | 13 | 372 | 30 |
-| 13 | 5.20 | 14 | 428 | 41 |
-| **14** | 5.55 | 15 | 488 | **44** (through T2 ≈ 42 + service) |
-| 15 | 5.90 | 17 | 552 | 60 |
-| 16 | 6.25 | 18 | 620 | 73 |
-| 17 | 6.60 | 20 | 692 | 87 |
-| **18** | 6.95 | 21 | 768 | **95** (through T3 ≈ 90 + service) |
-| 19 | 7.30 | 22 | 848 | 125 |
-| **20** | 7.65 | 24 | – | **165** (through T4 ≈ 158 + service) |
+| 4 | 2.05 | 5 | 68 | 2.5 |
+| 5 | 2.40 | 6 | 92 | 3 |
+| 6 | 2.75 | 7 | 120 | 3.5 |
+| 7 | 3.10 | 8 | 152 | 4 |
+| 8 | 3.45 | 10 | 188 | 4.5 |
+| **9** | 3.80 | 11 | 228 | **5** (every need through T1 ≈ 6 + service) |
+| 10 | 4.15 | 13 | 272 | 18 |
+| 11 | 4.50 | 14 | 320 | 27 |
+| 12 | 4.85 | 16 | 372 | 35 |
+| 13 | 5.20 | 18 | 428 | 42 |
+| **14** | 5.55 | 20 | 488 | **44** (through T2 ≈ 42 + service) |
+| 15 | 5.90 | 22 | 552 | 60 |
+| 16 | 6.25 | 24 | 620 | 73 |
+| 17 | 6.60 | 26 | 692 | 87 |
+| **18** | 6.95 | 28 | 768 | **95** (through T3 ≈ 90 + service) |
+| 19 | 7.30 | 30 | 848 | 125 |
+| **20** | 7.65 | 33 | – | **165** (through T4 ≈ 158 + service) |
 
 - **XP formula:** 20 + 10(L − 1) + 2(L − 1)²; 6,308 XP from Lv 1 to 20. **Merc XP a week:** home work 15 (E-0102: was 10) × (1 + 0.05 × (level − 1)) (E-0039 round 2: at a flat 10 home mercs ran 4–5 levels behind their Morale); Trainee 30, was 20 (a merc Trainee also drills each battle skill: 20 skill XP a week × the training output, E-0043 round 8b); a quest goer 30 / 45 / 68 (easy / medium / hard; E-0102 ×1.5, was 20 / 30 / 45) × (1 + 0.1 × (quest level − 1)). INT no longer moves merc XP; it adds 1% a point to every non-battle skill's working level (D-0334, replacing D-0298's INT ±1% merc XP).
 - **Skill XP** (the same table): a worker's Job skill 10 a week; each battle skill 10 a fight it fights (E-0039: at 4 the battle skills fell about 5 levels behind merc levels); a check's skill 20 (E-0039 round 3: at 5, skills with no Job, such as Roguery, never left level 1, so a check was a coin flip nobody could improve).
-- **Wage** = round(2 × W(level) × (1 + 0.03 × (level − 1))) gold a week: a fifth of the merc's bare work at Lv 1, rising a little a level as quest pay does (E-0039: a flat fifth let gold pile late; round 2: 0.05 walled gold once goods cost less); Temperate −20%, Greedy +20%. Thralls and captives draw none (D-0428).
+- **Wage** = round(2 × W(level) × (1 + 0.06 × (level − 1))) gold a week: a fifth of the merc's bare work at Lv 1, rising a level faster than quest pay does (D-0526, E-0183: at 0.03 wages sat at 16-18% of quest pay late, now 23-25%; 0.08 overshot to 35% and starved late Morale; E-0039: a flat fifth let gold pile late); Temperate −20%, Greedy +20%. Thralls and captives draw none (D-0428).
 - **Morale:** each served item gives its tier (1–4) in points; service points on top; Food Morale at zero −2 (the ration alone included, D-0456 item 2). Traits ±1–2, room relic +score ÷ 3.
 - **Food, Drink and the calendar (D-0426, D-0449, placeholders):** a merc leaves on its 3rd short Food week in a row (fed = at least 60% of its Food basket, D-0510; one leaves a week at most), counted from game week 1 with no forage grace; Drink takes the same ladder on its basket (D-0449, built). A 12-week year, winter weeks 9 to 11 of the first year (3 weeks), forecast 4 weeks ahead, the Market's food ×2 in winter. The bench prints the mercs left over Food or Drink and the Food stock before each winter; the opening and the first winter are to be re-benched (E-0105's winter survival re-checked against the starting stock).
 - **The basic five rations and the needs floor (D-0450, D-0451, built):** every merc draws a weekly ration of Food, Drink, Hygiene, Clothing and Medicine from week 1 with no building (tier-1 goods before the building: vegetables, water, wood, linen, herbs), and keeps at least one good on for each (Entertainment is exempt and may be fully off), so the floor consumption runs from week 1. The baskets stay as D-0302 sizes them; the bench checks goods supply against them, and that the Hygiene ration's wood does not eat the opening's first buildings (BT-006, D-0452).
 - **Lv 3 to 8 (BT-002, E-0101):** 1.5 / 2.5 / 3 / 3.5 / 4 / 4.5 (were 1 / 1 / 1.5 / 2 / 3 / 4). Lv 2 stays an early success (Food served, 0); a tier-1 item with its service is about 1.4, so the first Mess Hall carries a merc to Lv 2, a second need building to Lv 4, three tier-1 needs to Lv 7 and all six to the Lv 9 anchor.
-- **Morale between the anchors** (E-0039 round 3; E-0101 moved them back most of the way, to 11 / 18 / 26 / 36, and Lv 15-17 to 58 / 71 / 84; E-0102 to 12 / 21 / 30 / 41 and 60 / 73 / 87, with XP x1.5, so the Morale-walled share reaches 10%): Lv 10–13 took 8 / 14 / 21 / 31 (were 12 / 18 / 25 / 34), so the first tier-2 items lift a level; the step from 5 to 12 was a cliff the top fighter sat at for weeks. The anchors (Lv 9 / 14 / 18 / 20, D-0300) stay.
+- **Morale between the anchors** (D-0526, E-0183: Lv 10-13 12 / 21 / 30 / 41 -> 18 / 27 / 35 / 42, the Morale gate held 15-20% of mercs in weeks 31-90, now 20% and 32%; before that, E-0039 round 3; E-0101 moved them back most of the way, to 11 / 18 / 26 / 36, and Lv 15-17 to 58 / 71 / 84; E-0102 to 12 / 21 / 30 / 41 and 60 / 73 / 87, with XP x1.5, so the Morale-walled share reaches 10%): Lv 10–13 took 8 / 14 / 21 / 31 (were 12 / 18 / 25 / 34), so the first tier-2 items lift a level; the step from 5 to 12 was a cliff the top fighter sat at for weeks. The anchors (Lv 9 / 14 / 18 / 20, D-0300) stay.
 
 ### Baskets, Morale and Terror (D-0299, D-0300, D-0302)
 

@@ -1,6 +1,6 @@
 // E-0161: the WP refactor's golden check (D-0498). Replays the auto-player on seeds 1-6 for 60 weeks and compares every week's start,
 // end and done snapshot hash with test/wp-golden.json (made by wp-golden-gen.ts from the tree before the refactor). Where the golden
-// holds full values (weeks 1, 2, 5, 10, 20, 40, 60) a mismatch prints the differing paths. Regenerated in step B (E-0162, D-0500), for the Contracts board dealt without a Broker (D-0508, D-0509) for the Food/Drink fed share without the per-merc rationing (D-0510, E-0164) , for a War Room star that makes a card richer only (D-0518, E-0172) and for the world level (D-0521, D-0522, E-0177). The intended change (the Prestige
+// holds full values (weeks 1, 2, 5, 10, 20, 40, 60) a mismatch prints the differing paths. Regenerated in step B (E-0162, D-0500), for the Contracts board dealt without a Broker (D-0508, D-0509) for the Food/Drink fed share without the per-merc rationing (D-0510, E-0164) , for a War Room star that makes a card richer only (D-0518, E-0172) for the world level (D-0521, D-0522, E-0177) and for tuning round 2's wage slope and Morale Lv 10-13 (D-0526, E-0183). The intended change (the Prestige
 // unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
 import { readFileSync } from 'node:fs';
