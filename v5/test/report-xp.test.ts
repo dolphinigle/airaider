@@ -29,7 +29,7 @@ describe('report XP (D-0540)', () => {
     const xp = s.report!.xp!;
     for (const m of [...s.roster.mercs, ...s.roster.thralls]) {
       const x = xp[m.id]!;
-      expect(x.got).toBe(m.xp - before.get(m.id)!);
+      if (!x.leveled) expect(x.got).toBe(m.xp - before.get(m.id)!); // D-0544: a level-up spends the bar after the gain
       expect([x.before, x.after]).toEqual([before.get(m.id)!, m.xp]);
       expect(x.need).toBe(xpToNext(m));
     }
@@ -60,21 +60,22 @@ describe('report XP (D-0540)', () => {
     expect(ids.length).toBeGreaterThanOrEqual(4);
     const row = (about: ReportXp['about'], got = 10): ReportXp => ({ got, before: 0, after: got, need: 50, did: 'work', about });
     const xp: Record<string, ReportXp> = Object.fromEntries(ids.map(id => [id, row('work', 30)]));
-    xp[ids[ids.length - 1]!] = row('ready', 1);
+    xp[ids[ids.length - 1]!] = row('leveled', 1);
     xp[ids[ids.length - 2]!] = row('hurt', 0);
     const picked = reportComments(s, s.week, xp).map(c => c.unit);
     expect(picked.slice(0, 2)).toEqual([ids[ids.length - 1], ids[ids.length - 2]]);
     expect(picked.length).toBe(2);                    // the third would be routine work: left out
   });
 
-  it('a bar newly full this week is about the level-up', () => {
+  it('a bar newly full this week levels at once and is about the level-up (D-0544)', () => {
     const s = clone(s0), m = s.roster.mercs.find(x => jobOf(s, x.id))!;
     s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50; // Food Morale counts (D-0495: unstaffed serves) so Morale is not under 0 whatever the fixture's play built
     m.level = 1; m.xp = xpToNext(m) - 1;            // Lv 2 needs no Morale (P.morale.forLevel[2] is 0)
     resolve(s);
     const x = s.report!.xp![m.id]!;
     expect(x.got).toBeGreaterThan(0);
-    expect(x.about).toBe('ready');
+    expect(x.about).toBe('leveled');
+    expect(x.leveled).toEqual({ from: 1, to: 2 });
     expect(s.report!.comments!.map(c => c.unit)).toContain(m.id);
   });
 });
@@ -95,6 +96,7 @@ describe('report skill level-ups (D-0543)', () => {
     const s = clone(s0), { m, skill } = worker(s), sk = m.skills[skill]!;
     s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50; // Morale not under 0: Lv 2 is supported (P.morale.forLevel[2] is 0)
     m.level = Math.max(m.level, 2); m.xp = 0; sk.level = 1; sk.star = Math.max(sk.star, 3); sk.xp = P.roster.skillXpToNext[1]! - 1;
+    for (const o of s.roster.mercs) if (o.id !== m.id) o.xp = 0; // nobody else levels up at End week (D-0544): level-ups outrank skill-ups for the comments
     resolveWeek(s, [], []);
     expect(sk.level).toBe(2);
     expect(s.report!.skillUps).toContainEqual({ unit: m.id, skill, from: 1, to: 2 });

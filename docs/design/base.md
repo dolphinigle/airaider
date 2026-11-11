@@ -166,7 +166,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 ## Terror: the thralls' dreads
 
-- **Thralls have Terror in place of Morale,** with no needs of their own; it gates their level-up click as Morale does (D-0299, D-0308, D-0428). Captives in the pens have no Terror and draw nothing (D-0428).
+- **Thralls have Terror in place of Morale,** with no needs of their own; it gates their level-ups as Morale does (automatic at End week, D-0544) (D-0299, D-0308, D-0428). Captives in the pens have no Terror and draw nothing (D-0428).
 - **Two dreads, on the Morale template:** Keep (the Captives' Yard, no Job; water at tier 1) and Discipline (the Torture Chamber, Thrall master mercs; no goods at tier 1). Listed in `TERROR` (D-0300).
 - **Each dread is double a merc need:** it gives about twice the Terror and consumes 2× a merc need, so a thrall's upkeep is 2/3 of a merc's. Keep is twice as wide in goods; Discipline keeps 3 goods a tier and is heavy on workers instead. The level anchors are Morale's (D-0299, D-0300, D-0302).
 - **Keep draws on the mercs' goods,** so mercs and thralls share one stock (D-0299, D-0428).

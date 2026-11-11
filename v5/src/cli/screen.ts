@@ -84,7 +84,7 @@ function resultLine(s: GameState): string {
 /**
  * D-0540: the GUI's 'XP this week' strip: a line per unit that gained XP or holds a full bar (a thrall only when it gained), with
  * what it did, its bar and the level marker (levelNote), then the week's skill level-ups (D-0543) and stock comments in quotes
- * (flavor only, D-0467).
+ * (flavor only, D-0467). D-0544: one line per automatic level-up first ('Ines Ashford: level 4 → 5').
  */
 const DID: Record<string, string> = { quest: 'quest', work: 'worked', lesson: 'lesson', patient: 'patient', loan: 'on loan', idle: 'no Job' };
 function xpLines(s: GameState): string[] {
@@ -93,13 +93,15 @@ function xpLines(s: GameState): string[] {
   const say = new Set((r.comments ?? []).map(c => c.unit)), ups = r.skillUps ?? [];
   const rows = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => {
     const x = xp[m.id];
-    if (!x || !(x.got > 0 || say.has(m.id) || (!m.thrall && x.need != null && x.after >= x.need))) return [];
+    if (!x || !(x.got > 0 || x.leveled || say.has(m.id) || (!m.thrall && x.need != null && x.after >= x.need))) return [];
     const n = levelNote(s, m);
     return [`    ${m.name} +${x.got} XP (${x.after}${x.need != null ? `/${x.need}` : ''}; ${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''})${n.state === 'ready' ? ' READY to level up' : n.state === 'held' ? ` HELD: ${n.line}` : ''}`];
   });
+  // D-0544: the automatic level-ups, one line each
+  const lvRows = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => { const lv = xp[m.id]?.leveled; return lv ? [`  ⤒ ${m.name}: level ${lv.from} → ${lv.to}`] : []; });
   // D-0543: the week's skill level-ups, one line each
   const upRows = ups.length ? [`  Skill level-ups: ${ups.length}`, ...ups.map(u => `    ${unitName(s, u.unit)}: ${u.skill} ${u.from} → ${u.to}`)] : [];
-  return rows.length || upRows.length ? ['  XP this week:', ...rows, ...upRows, ...(r.comments ?? []).map(c => `  "${c.line}" (${unitName(s, c.unit)})`)] : [];
+  return rows.length || upRows.length ? [`  XP this week:${lvRows.length ? ` ⤒ ${lvRows.length} levelled up` : ''}`, ...lvRows, ...rows, ...upRows, ...(r.comments ?? []).map(c => `  "${c.line}" (${unitName(s, c.unit)})`)] : [];
 }
 
 const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {

@@ -155,27 +155,32 @@ const DID: Record<string, string> = { quest: 'on the quest', work: 'worked', les
 /**
  * D-0540: 'XP this week': a face per merc that gained XP or holds a full bar (a thrall only when it gained), '+N' and its XP bar
  * (this week's gain in green), the level-up marker (levelNote: ready, or held by Morale), and the week's 2–3 stock comments in a
- * bubble under the face (flavor only, D-0467).
+ * bubble under the face (flavor only, D-0467). D-0544: a unit that levelled at the week's end glows with '⤒ Lv 4 → 5', and the
+ * headline counts them.
  */
 function XpStrip({ s }: { s: GameState }) {
   const r = s.report!, xp = r.xp;
   if (!xp) return null;
   const say = new Map((r.comments ?? []).map(c => [c.unit, c.line])), ups = r.skillUps ?? [];
-  const units = [...s.roster.mercs, ...s.roster.thralls].filter(m => { const x = xp[m.id]; return x && (x.got > 0 || say.has(m.id) || ups.some(u => u.unit === m.id) || (!m.thrall && x.need != null && x.after >= x.need)); });
+  const units = [...s.roster.mercs, ...s.roster.thralls].filter(m => { const x = xp[m.id]; return x && (x.got > 0 || x.leveled || say.has(m.id) || ups.some(u => u.unit === m.id) || (!m.thrall && x.need != null && x.after >= x.need)); });
   if (!units.length) return null;
+  const nLv = units.filter(m => xp[m.id]!.leveled).length;
   return (
     <div className="wr-xp" data-testid="xp-strip">
       <span className="wr-xp-h" {...tip(['XP this week', "each unit's XP gained and its bar toward the next level"])}>XP this week
         {ups.length > 0 && <span data-testid="skill-ups"><Chip size="sm" icon="⤒" text={`${ups.length} skill level-up${ups.length === 1 ? '' : 's'}`} tone="ok" tip={['Skill level-ups this week', ...ups.map(u => `${unitById(s, u.unit)?.name ?? u.unit}: ${u.skill} ${u.from} → ${u.to}`)]} /></span>}
       </span>
+      {nLv > 0 && <span className="rw-lvl ready" data-testid="xp-leveled-n" {...tip(['Levelled up this week', ...units.filter(m => xp[m.id]!.leveled).map(m => m.name)])}>⤒ {nLv} levelled up</span>}
       {units.map(m => {
-        const x = xp[m.id]!, n = levelNote(s, m), max = x.need ?? Math.max(1, x.after);
-        const lines = [m.name, `${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''}`, `+${x.got} XP · ${x.after}${x.need != null ? ` / ${x.need}` : ''}`, n.line];
+        const x = xp[m.id]!, lv = x.leveled, n = levelNote(s, m), max = x.need ?? Math.max(1, x.after);
+        const from = lv ? 0 : x.before; // D-0544: a new level's bar starts empty
+        const lines = [m.name, `${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''}`, `+${x.got} XP · ${x.after}${x.need != null ? ` / ${x.need}` : ''}`, lv && `Levelled up: Lv ${lv.from} → ${lv.to}`, n.line];
         return (
-          <figure key={m.id} className={`wr-xpc${n.state ? ` ${n.state}` : ''}`} data-testid="xp-unit" data-unit={m.id}>
+          <figure key={m.id} className={`wr-xpc${lv ? ' ready' : n.state ? ` ${n.state}` : ''}`} data-testid="xp-unit" data-unit={m.id}>
             <PortraitCard m={m} size="xs" tip={lines} />
             <b className="wr-xpn">+{x.got}</b>
-            <Gauge size="sm" tone="xp" value={x.after} max={max} segments={[{ n: Math.min(x.before, max) }, { n: Math.max(0, Math.min(x.after, max) - x.before), tone: 'ok' }]} tip={lines} />
+            <Gauge size="sm" tone="xp" value={x.after} max={max} segments={[{ n: Math.min(from, max) }, { n: Math.max(0, Math.min(x.after, max) - from), tone: 'ok' }]} tip={lines} />
+            {lv && <span className="rw-lvl ready" data-testid="xp-leveled" {...tip([`Levelled up: Lv ${lv.from} → ${lv.to}`])}><span aria-hidden="true">⤒</span>Lv {lv.from} → {lv.to}</span>}
             {ups.filter(u => u.unit === m.id).map(u => <span key={u.skill} data-testid="skill-up"><Chip size="sm" icon={SKILL_ICON[u.skill] ?? '❔'} text={`${u.from} → ${u.to}`} tone="ok" tip={[`${m.name}: ${u.skill}`, `level ${u.from} → ${u.to} this week`]} /></span>)}
             {n.state && <span className={`rw-lvl ${n.state}`} {...tip([n.line])}><span aria-hidden="true">{n.state === 'ready' ? '⤒' : '🔒'}</span>{n.state === 'ready' ? 'ready' : 'held'}</span>}
             {say.has(m.id) && <span className="rw-say wr-xpsay" data-testid="report-say">{say.get(m.id)}</span>}

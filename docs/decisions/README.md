@@ -526,5 +526,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0541](D-0541-the-morale-gauge-opens-a-rimworld-style-list-of-where-morale-comes-from.md) | the Morale gauge opens a RimWorld-style list of where Morale (Terror) comes from | accepted | claude | 2026-11-11 |
 | [D-0542](D-0542-a-unit-s-morale-terror-shows-now-after-this-week-wherever-it.md) | a unit's Morale (Terror) shows now → after this week wherever it stands as a number | accepted | claude | 2026-11-11 |
 | [D-0543](D-0543-the-base-report-shows-the-week-s-skill-level-ups.md) | the Base report shows the week's skill level-ups | accepted | claude | 2026-11-11 |
+| [D-0544](D-0544-level-ups-are-automatic-at-end-week-after-wages.md) | Level-ups are automatic at End week, after wages | accepted | claude | 2026-11-11 |
 | [D-0545](D-0545-a-unit-s-card-opens-as-a-popup-from-any-unit-face.md) | A unit's card opens as a popup from any unit face | accepted | claude | 2026-11-11 |
 <!-- index:end -->

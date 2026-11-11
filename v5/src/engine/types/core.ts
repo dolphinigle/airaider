@@ -115,9 +115,12 @@ export interface ReportSkillUp { unit: string; skill: string; from: number; to: 
 /** D-0540: what a unit did this week, the key of its report comment. */
 export type ReportDid = 'quest' | 'work' | 'lesson' | 'patient' | 'loan' | 'idle';
 /** D-0540: what the report comments on, most notable first (reportAbout). */
-export type ReportAbout = 'ready' | 'skill' | 'hurt' | 'held' | 'hungry' | 'win' | 'loss' | 'lesson' | 'loan' | 'patient' | 'idle' | 'work';
+export type ReportAbout = 'leveled' | 'skill' | 'hurt' | 'held' | 'hungry' | 'win' | 'loss' | 'lesson' | 'loan' | 'patient' | 'idle' | 'work';
 /** D-0540: a unit's merc XP this week (weeklyXp's `got`: 0 with the bar full or frozen), its bar before and after and the next level's need. */
-export interface ReportXp { got: number; before: number; after: number; need: number | null; did: ReportDid; at?: string; about: ReportAbout }
+export interface ReportXp {
+  got: number; before: number; after: number; need: number | null; did: ReportDid; at?: string; about: ReportAbout;
+  leveled?: { from: number; to: number }; // D-0544: the levels gained at the week's end (automatic level-ups)
+}
 export interface ReportComment { unit: string; about: ReportAbout; line: string }
 
 // ------------------------------------------------------------ history (the bench reads this; D-0321 progress metrics)

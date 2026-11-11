@@ -47,7 +47,7 @@ describe('mercs.md checklist: levels, XP and Morale', () => {
     for (const sk of Object.values(after.skills)) expect(sk!.level).toBeLessThanOrEqual(20);
   });
 
-  it('M2/L12: full XP levels only on the click and only with the Morale the next level needs; blocked XP is held at one full bar (D-0390)', () => {
+  it('M2/L12: full XP levels only with the Morale the next level needs (the click; End week levels on its own, D-0544); blocked XP is held at one full bar (D-0390)', () => {
     let s = game();
     const m = s.roster.mercs[0]!;
     m.level = 9; m.xp = P.roster.xpToNext[9]! - 5; m.morale = P.morale.forLevel[10]! - 1; // Lv 10 needs 12
@@ -56,7 +56,7 @@ describe('mercs.md checklist: levels, XP and Morale', () => {
     expect(step(s, { t: 'levelUp', unit: m.id }).events[0]!.t).toBe('error');
     weeklyXp(s, [{ unit: m.id, building: 'Farm', job: 'Farmer', wp: 1, made: {} }], false, []);
     expect(s.roster.mercs[0]!.xp).toBe(P.roster.xpToNext[9]!); // filled the bar and stopped
-    expect(s.roster.mercs[0]!.level).toBe(9);                  // no auto level
+    expect(s.roster.mercs[0]!.level).toBe(9);                  // weeklyXp alone does not level (End week's step 7c does, D-0544)
     s.roster.mercs[0]!.morale = P.morale.forLevel[10]!;
     const r = by(s, 'lv');
     expect(r.s.roster.mercs[0]!.level).toBe(10);
@@ -241,7 +241,7 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
     expect(s.roster.thralls).toHaveLength(0); // a thrall comes only from an upgrade (D-0428)
     expect(s.tally).toMatchObject({ hire: 1, keep: 1 });
   });
-  it('M19/M20: a thrall is never on a squad choice; it levels only on the click, gated by Terror', () => {
+  it('M19/M20: a thrall is never on a squad choice; its level-up is gated by Terror', () => {
     let s = game();
     const c = newMerc(s, { thrall: true });
     s.roster.thralls.push(c);
