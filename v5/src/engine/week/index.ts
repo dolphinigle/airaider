@@ -8,7 +8,7 @@
 //   phase 'run'    go / go all / retreat (quest module); when run.result is set, settle() banks it and resolves the week
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
-import type { Choice, GameEvent, GameState, ReportAbout, ReportDid, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
+import type { Choice, GameEvent, GameState, ReportAbout, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { reportComments } from '../quest/dialogue';
 import { consumeNeeds, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
@@ -182,7 +182,7 @@ export function settle(s: GameState, ev: GameEvent[]): void {
  * step 1 banks the ended run. Writes s.report and one s.history line; the week advances on leaving the report (startNextWeek).
  */
 export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void {
-  const gold0 = s.gold, stock0 = { ...s.stock }, morale0 = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.morale]));
+  const ev0 = ev.length, gold0 = s.gold, stock0 = { ...s.stock }, morale0 = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.morale]));
   if (away.length && s.quest.run?.result) bankRun(s, ev); // 1. the quest's rewards banked (D-0305)
   const homeLines = homeComing(s, away, ev);      // 2. HP full, injuries stay (D-0305); no medicine in stock: no HP heals (D-0451)
   const gone = [...away, ...loanedOut(s).filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
@@ -204,6 +204,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const run = away.length ? s.quest.run : null;
   const net: Record<string, number> = {}; // the designer (2026-11-09): the report's overall plus and minus of each good
   for (const g of new Set([...Object.keys(stock0), ...Object.keys(s.stock)])) { const d = (s.stock[g] ?? 0) - (stock0[g] ?? 0); if (Math.abs(d) > 1e-9) net[g] = d; }
+  const skillUps = reportSkillUps(s, ev.slice(ev0)); // D-0543: the skills raised this week (work, lessons, quest use, loans)
   const report: WeekReport = {
     week: s.week,
     quest: run ? { quest: run.quest.id, title: run.quest.title, outcome: run.result ?? '' } : null,
@@ -211,7 +212,8 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
     wages, gold: { before: gold0, after: s.gold }, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
-    xp: reportXp(s, away, work, xp0),               // D-0540: each unit's XP this week and what it did
+    xp: reportXp(s, away, work, xp0, skillUps),     // D-0540: each unit's XP this week and what it did
+    skillUps,
     lines: [`Gold ${gold0} → ${s.gold}.`, ...homeLines, ...hungerLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   report.comments = reportComments(s, s.week, report.xp!); // D-0540: stock lines from the most notable weeks (flavor, D-0467)
@@ -226,19 +228,32 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
  * week was about, most notable first: the bar newly full and ready, hurt on the quest, held by Morale, hungry or thirsty, the
  * quest's result, then what it did.
  */
-function reportXp(s: GameState, away: string[], work: WorkLine[], xp0: Map<string, number>): Record<string, ReportXp> {
+function reportXp(s: GameState, away: string[], work: WorkLine[], xp0: Map<string, number>, ups: ReportSkillUp[]): Record<string, ReportXp> {
   const run = away.length ? s.quest.run : null, loans = loanedOut(s), out: Record<string, ReportXp> = {};
   for (const m of allUnits(s)) {
     const before = xp0.get(m.id) ?? m.xp, bar = xpBar(m), w = work.find(x => x.unit === m.id);
     const did: ReportDid = away.includes(m.id) ? 'quest' : loans.includes(m.id) ? 'loan' : !w ? 'idle' : w.note === 'lesson' ? 'lesson' : w.note === 'patient' ? 'patient' : 'work';
     const at = did === 'lesson' ? w?.skill : did === 'work' || did === 'patient' ? w?.building : did === 'quest' ? run?.quest.title : undefined;
     const about: ReportAbout = canLevelUp(m) && bar.need != null && before < bar.need ? 'ready'
+      : ups.some(u => u.unit === m.id) ? 'skill'
       : run?.injuries[m.id]?.length ? 'hurt'
       : bar.blocked ? 'held'
       : hungerStatus(m).length ? 'hungry'
       : did === 'quest' ? (run?.result === 'win' ? 'win' : 'loss')
       : did;
     out[m.id] = { got: m.xp - before, before, after: m.xp, need: bar.need, did, ...(at ? { at } : {}), about };
+  }
+  return out;
+}
+
+/** D-0543: the week's skillUp events (gainSkillXp, which never raises a skill Morale holds, D-0390) per merc and thrall and skill,
+ *  from the level before the first to the last. */
+function reportSkillUps(s: GameState, evs: GameEvent[]): ReportSkillUp[] {
+  const ids = new Set(allUnits(s).map(m => m.id)), out: ReportSkillUp[] = [];
+  for (const e of evs) {
+    if (e.t !== 'skillUp' || !ids.has(e.unit)) continue;
+    const o = out.find(x => x.unit === e.unit && x.skill === e.skill);
+    if (o) o.to = Math.max(o.to, e.level); else out.push({ unit: e.unit, skill: e.skill, from: e.level - 1, to: e.level });
   }
   return out;
 }
