@@ -14,7 +14,7 @@ import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { Rest } from './parts';
 import { LeanChips, TicketStar, BaseStar, UnitIcons } from '../icons';
 import type { ScreenProps } from './props';
-import { Badge, Chip, CountUp, Gauge, MoraleArrow, NodeChip, Panel, PortraitCard, num, tip, type BadgeSpec } from '../kit';
+import { Badge, Chip, CountUp, Gauge, MoraleArrow, NodeChip, Panel, PortraitCard, num, tip, useUnitCard, type BadgeSpec } from '../kit';
 import './results.css';
 
 const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squad retreats', wipe: 'Wiped out', failed: 'Quest failed' };
@@ -112,7 +112,7 @@ function LevelLine({ s, m }: { s: GameState; m: Merc }) {
 
 /** A squad member's splash card: corner badges (🩹 injuries, ☠ died, ⤒ can level), their comment in a speech bubble under the art, the name, the skills used with their XP bars. */
 function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
-  const run = s.quest.run!, m = s.roster.mercs.find(x => x.id === id);
+  const run = s.quest.run!, m = s.roster.mercs.find(x => x.id === id), card = useUnitCard(); // D-0545: the splash opens the card popup
   const name = nameOf(s, id), dead = run.deaths.includes(id), inj = run.injuries[id] ?? [];
   const badges: BadgeSpec[] = [
     ...(inj.length ? [{ kind: 'hurt' as const, n: inj.length, tip: ['Injured', ...inj] }] : []),
@@ -120,7 +120,7 @@ function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
   ];
   const used = [...new Set((run.skillUse[id] ?? []).map(u => u.replace(/^fight:/, '')))]; // a weak ability trains its base skill (D-0331)
   return (
-    <figure className={`rw-card${dead ? ' dead' : ''}`} data-testid="victor">
+    <figure className={`rw-card${dead ? ' dead' : ''}`} data-testid="victor" data-card={m ? id : undefined} style={m ? { cursor: 'pointer' } : undefined} onClick={m ? () => card.openUnit(id) : undefined}>
       <span className="rw-badges">
         {dead && <span className="k-badge b-bad" role="img" {...tip(['Died', ...inj])}><span className="k-bg" aria-hidden="true">☠</span></span>}
         {badges.map(b => <Badge key={b.kind} kind={b.kind} n={b.n} tip={b.tip} />)}

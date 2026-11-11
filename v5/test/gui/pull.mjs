@@ -101,6 +101,7 @@ await click('[data-door="roster"]');
 await page.waitForSelector('[data-testid="roster-card"]');
 await shot('roster');
 await click('[data-testid="roster-card"] .k-pc.press >> nth=0');
+await click('[data-testid="unit-popup"] [data-testid="inspect-open"]'); // D-0545: the face opens its card popup; Open card ▸ the full card
 await page.waitForSelector('h2 .sr');
 check(true, 'the merc card shows the unit star as a star row');
 await shot('merc-card');

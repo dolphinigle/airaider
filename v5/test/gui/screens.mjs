@@ -45,6 +45,20 @@ const shot = async (name, full = true) => { const f = join(OUT, `s${String(++n).
 const click = (sel, opts) => page.locator(sel).first().click(opts);
 const back = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); };
 const DOOR = { 'Job board': 'jobs', Dormitory: 'dorm', 'Captive Quarters': 'cells', Pens: 'pens', Roster: 'roster', Unknowns: 'unknowns', Needs: 'needs', Stock: 'stock', Market: 'market', Research: 'research' };
+const fails = [];
+const check = (ok, what) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${what}`); if (!ok) fails.push(what); };
+const POP = '[data-testid="unit-popup"]';
+/** D-0545: a face opens the unit card popup over the screen; Esc closes it and the screen stays. `how`: 'click' or 'right' (a face with its own press). */
+const popup = async (sel, where, how = 'click', force = false) => {
+  const at = await page.evaluate(() => location.hash + document.querySelector('h2')?.textContent);
+  await page.locator(sel).first().click({ ...(how === 'right' ? { button: 'right' } : {}), force });
+  await page.waitForSelector(POP, { timeout: 3000 }).catch(() => undefined);
+  const shown = await page.locator(`${POP} [data-testid="inspect"]`).count();
+  check(shown === 1, `${where}: a face ${how === 'right' ? 'right-clicked' : 'clicked'} opens the unit card popup`);
+  if (!shown) return;
+  await page.keyboard.press('Escape');
+  check(await page.locator(POP).count() === 0 && at === await page.evaluate(() => location.hash + document.querySelector('h2')?.textContent), `${where}: Esc closes it and the screen stays`);
+};
 const door = async (label, wait) => { await click(`[data-door="${DOOR[label]}"]`); await page.waitForSelector(wait); }; // a dock door or a cell that opens its screen
 
 await page.goto(URL);
@@ -53,6 +67,7 @@ await page.reload();
 await click('button:has-text("Continue")');
 await page.waitForSelector('.tile');
 await shot('base');
+await popup('[data-drop="slot"] .k-pc', 'Base worker slot', 'right'); // the slot's click picks the worker up; right-click is the card
 
 await door('Job board', '[data-testid="job-tile"]'); await shot('jobs'); await back();
 for (const b of ['Work Yard', 'Mess Hall', 'War Room', 'Dormitory']) {
@@ -67,11 +82,15 @@ await door('Dormitory', '.grid.rooms'); await shot('dorm'); await back();
 if (await page.locator('[data-door="cells"]').count()) { await door('Captive Quarters', '.grid.rooms'); await shot('cells'); await back(); }
 if (await page.locator('[data-door="pens"]').count()) { await door('Pens', '.k-stitle:text-is("Pens")'); await shot('pens'); await back(); } // D-0428: once the Captives' Yard stands
 await door('Roster', '[data-testid="roster-cards"]'); await shot('roster');
-await click('[data-testid="roster-card"] .k-pc.press'); await page.waitForSelector('.mcard'); await shot('merc');
+await popup('[data-testid="roster-card"] .k-pc.press', 'Roster');
+await click('[data-testid="roster-card"] .k-pc.press'); await page.waitForSelector(POP); await page.waitForTimeout(500); await shot('unit-popup', false);
+await page.mouse.click(5, 5); check(await page.locator(POP).count() === 0, 'Roster: a click outside closes the popup');
+await click('[data-testid="roster-card"] .k-pc.press'); await click(`${POP} [data-testid="inspect-open"]`); await page.waitForSelector('.mcard'); await shot('merc');
+check(await page.locator(POP).count() === 0, 'Open card ▸ goes to the full card and closes the popup');
 await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
 await door('Roster', '[data-testid="roster-cards"]');
 const thTab = page.locator('[role="tab"]:has-text("Thralls")'), cap = page.locator('[data-testid="roster-card"] .k-pc.press').first();
-if (await thTab.count()) { await thTab.click(); await cap.click(); await page.waitForSelector('.mcard'); await shot('merc-thrall'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
+if (await thTab.count()) { await thTab.click(); await cap.click(); await click(`${POP} [data-testid="inspect-open"]`); await page.waitForSelector('.mcard'); await shot('merc-thrall'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
 await door('Unknowns', 'h2:has-text("Unknowns")'); await shot('unknowns'); await back();
 await door('Needs', 'h2:has-text("Needs")'); await shot('needs');
 await click('[data-testid="need-Food"]'); await page.waitForSelector('[data-testid="need-drawer"]'); await shot('needs-tab'); await page.keyboard.press('Escape'); await back(); // a need's dial opens its Drawer
@@ -88,25 +107,41 @@ if (await card.count()) { await card.click(); await page.waitForSelector('[data-
 // the weekly path from here: board, run, reward, report
 await click('[data-door="board"]'); await page.waitForSelector('[data-testid="poster"]');
 await click('[data-testid="poster"] >> nth=0'); await click('[data-testid="squad-fill"]'); await shot('board');
+{ // a face with its own press (the board tile toggles the squad) keeps it on a click and opens the popup on right-click
+  const tile = page.locator('[data-testid="merc-tile"] [data-testid^="tile-"]').first(), was = await tile.getAttribute('aria-pressed');
+  await tile.click(); const now = await tile.getAttribute('aria-pressed');
+  check(now !== was && await page.locator(POP).count() === 0, 'Board: a tile click still toggles the squad (no popup)');
+  await tile.click(); check(await tile.getAttribute('aria-pressed') === was, 'Board: a second click toggles it back');
+  check(/right-click or hold: card/.test(await tile.getAttribute('data-tip') ?? ''), 'Board: the tile tip names right-click or hold');
+  await popup('[data-testid="merc-tile"] [data-testid^="tile-"]', 'Board', 'right');
+  check(await tile.getAttribute('aria-pressed') === was, 'Board: the right-click left the squad as it was');
+}
 await click('[data-testid="squad-send"]'); await page.waitForSelector('.tile');
 await click('button:has-text("End week")');
 await page.waitForSelector('.qstage'); await page.waitForTimeout(3000); await shot('run', false);
+await popup('.actor.merc[data-card]', 'Run', 'click', true); // the actors walk: no stability wait
 await click('[data-testid="run-speed"] button:has-text("4×")'); await click('button:has-text("Skip")');
 // Skip quest plays every node and goes straight to the reward (c253f60b); a run that ends on its own pauses on "See the reward"
 await page.waitForSelector('.victory2, button:has-text("See the reward")', { timeout: 180000 });
 if (!(await page.locator('.victory2').count())) await click('button:has-text("See the reward")');
 await page.waitForSelector('.victory2'); await shot('reward');
+await popup('[data-testid="victor"][data-card]', 'Reward'); // a squad member's splash card
 await click('button:has-text("Continue ▸")'); await page.waitForSelector('[data-testid="result-tiles"]'); await shot('report');
+await popup('.k-pc.press[data-card]', 'Report');
 
 // phone width: the densest screens
 await click('button:has-text("Next week ▸")'); await page.waitForSelector('[data-testid="poster"]');
 await click('[data-testid="skip"]'); await page.waitForSelector('.tile');
 await page.setViewportSize({ width: 390, height: 844 });
 await door('Job board', '[data-testid="job-tile"]'); await shot('phone-jobs'); await back();
-await door('Roster', '[data-testid="roster-cards"]'); await click('[data-testid="roster-card"] .k-pc.press'); await page.waitForSelector('.mcard'); await shot('phone-merc');
+await door('Roster', '[data-testid="roster-cards"]'); await click('[data-testid="roster-card"] .k-pc.press'); await page.waitForSelector(POP); await page.waitForTimeout(500); await shot('phone-unit-popup', false);
+const pw = await page.locator(`${POP}`).evaluate(el => { const r = el.getBoundingClientRect(); return r.left >= 0 && r.right <= window.innerWidth && el.scrollWidth <= el.clientWidth; });
+check(pw, 'phone: the popup fits the width');
+await click(`${POP} [data-testid="inspect-open"]`); await page.waitForSelector('.mcard'); await shot('phone-merc');
 await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
 await door('Research', '.research'); await shot('phone-research'); await back();
 
 await browser.close();
+if (fails.length) { console.error(`${fails.length} check(s) failed`); process.exit(1); }
 if (errors.length) { console.error('console errors:\n' + errors.join('\n')); process.exit(1); }
 console.log('ok: every screen visited, no console errors');

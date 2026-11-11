@@ -138,7 +138,7 @@ export function App() {
   if (!showRun) runBar.current = null;
   else if (!runBar.current) runBar.current = game;
   return (
-    <UnitCardHost s={game} act={act}>
+    <UnitCardHost s={showRun ? runBar.current ?? game : game} act={act}>
     <div className="app">
       <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined} />
       <main className={`stagewrap${showRun ? '' : ' withres'}`}>
