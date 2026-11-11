@@ -10,6 +10,10 @@
 
 The designer: "the end of week screen should also show exp gained by units, etc, preferably the dialogue should comment on some of those randomly." Built (D-0540): the report records each unit's XP this week and its week; the Base report's 'XP this week' strip and the text report show it, with 2–3 stock comments chosen by what happened (ready, hurt, held, hungry, the quest, then work). **Next:** merge into main; the designer's read in play.
 
+## Skill level-ups on the report (branch `code/skill-levelups`, 2026-11-11, D-0543)
+
+The designer: "the end of week should also show the skill level ups, if any". Built: the week report records `skillUps` (the week's `skillUp` events, so a skill Morale holds never shows); the Base report's 'XP this week' strip puts a chip per skill-up under the face (🏃 2 → 3) and a '⤒ N skill level-ups' headline; the comment picker ranks a skill-up just under a ready bar (5 stock lines); the text report prints one line each. No number changed. **Next:** merge, then the designer's read in play.
+
 ## Morale list (branch `code/morale-breakdown`, 2026-11-11, D-0541)
 
 The designer: "for a merc need to see where the morale is coming from like in rimworld". Built: the merc card's (and the pinned inspector's) Morale gauge opens a list of every need, trait, room relic and the Food penalty with its +/− value, a need at 0 with why (not built, dark, no worker, a good out), the total and `Lv N needs X` with the shortfall; the CLI merc card prints the same rows (engine read `moraleSources`). No number changed. **Next:** merge, then the designer's read in play.

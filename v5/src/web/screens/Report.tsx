@@ -4,7 +4,8 @@
 // this week (report.net: the stock before and after the week resolved); alerts as face
 // chips (level-ups, hunger and thirst streaks); the AI's speech bubbles (none with the AI off); then the work as building tiles
 // (art, worker faces, output chips) with a 'Worker of the week' spotlight in the work pose. Per-merc Morale is in a Drawer.
-// D-0540: 'XP this week', a face per unit with its XP gained and bar, 2–3 of them with a stock comment.
+// D-0540: 'XP this week', a face per unit with its XP gained and bar, 2–3 of them with a stock comment; D-0543: a chip per skill
+// level-up under the face and a '⤒ N skill level-ups' headline chip.
 // Everything is read from s.report (the engine wrote it when the week resolved), the week's history lines and engine reads.
 
 import { useState } from 'react';
@@ -159,12 +160,14 @@ const DID: Record<string, string> = { quest: 'on the quest', work: 'worked', les
 function XpStrip({ s }: { s: GameState }) {
   const r = s.report!, xp = r.xp;
   if (!xp) return null;
-  const say = new Map((r.comments ?? []).map(c => [c.unit, c.line]));
-  const units = [...s.roster.mercs, ...s.roster.thralls].filter(m => { const x = xp[m.id]; return x && (x.got > 0 || say.has(m.id) || (!m.thrall && x.need != null && x.after >= x.need)); });
+  const say = new Map((r.comments ?? []).map(c => [c.unit, c.line])), ups = r.skillUps ?? [];
+  const units = [...s.roster.mercs, ...s.roster.thralls].filter(m => { const x = xp[m.id]; return x && (x.got > 0 || say.has(m.id) || ups.some(u => u.unit === m.id) || (!m.thrall && x.need != null && x.after >= x.need)); });
   if (!units.length) return null;
   return (
     <div className="wr-xp" data-testid="xp-strip">
-      <span className="wr-xp-h" {...tip(['XP this week', "each unit's XP gained and its bar toward the next level"])}>XP this week</span>
+      <span className="wr-xp-h" {...tip(['XP this week', "each unit's XP gained and its bar toward the next level"])}>XP this week
+        {ups.length > 0 && <span data-testid="skill-ups"><Chip size="sm" icon="⤒" text={`${ups.length} skill level-up${ups.length === 1 ? '' : 's'}`} tone="ok" tip={['Skill level-ups this week', ...ups.map(u => `${unitById(s, u.unit)?.name ?? u.unit}: ${u.skill} ${u.from} → ${u.to}`)]} /></span>}
+      </span>
       {units.map(m => {
         const x = xp[m.id]!, n = levelNote(s, m), max = x.need ?? Math.max(1, x.after);
         const lines = [m.name, `${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''}`, `+${x.got} XP · ${x.after}${x.need != null ? ` / ${x.need}` : ''}`, n.line];
@@ -173,6 +176,7 @@ function XpStrip({ s }: { s: GameState }) {
             <PortraitCard m={m} size="xs" tip={lines} />
             <b className="wr-xpn">+{x.got}</b>
             <Gauge size="sm" tone="xp" value={x.after} max={max} segments={[{ n: Math.min(x.before, max) }, { n: Math.max(0, Math.min(x.after, max) - x.before), tone: 'ok' }]} tip={lines} />
+            {ups.filter(u => u.unit === m.id).map(u => <span key={u.skill} data-testid="skill-up"><Chip size="sm" icon={SKILL_ICON[u.skill] ?? '❔'} text={`${u.from} → ${u.to}`} tone="ok" tip={[`${m.name}: ${u.skill}`, `level ${u.from} → ${u.to} this week`]} /></span>)}
             {n.state && <span className={`rw-lvl ${n.state}`} {...tip([n.line])}><span aria-hidden="true">{n.state === 'ready' ? '⤒' : '🔒'}</span>{n.state === 'ready' ? 'ready' : 'held'}</span>}
             {say.has(m.id) && <span className="rw-say wr-xpsay" data-testid="report-say">{say.get(m.id)}</span>}
           </figure>

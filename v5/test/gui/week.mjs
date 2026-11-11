@@ -90,6 +90,11 @@ await shot('report');
   const xpN = await page.locator('[data-testid="xp-unit"]').count(), sayN = await page.locator('[data-testid="report-say"]').count();
   console.log(`report: ${xpN} XP faces, ${sayN} comments`);
   if (!xpN || sayN < 1 || sayN > 3) errors.push(`report XP strip: ${xpN} faces, ${sayN} comments`);
+  // D-0543: a chip per skill level-up under the face; the '⤒ N skill level-ups' headline only when any, with the same N
+  const upN = await page.locator('[data-testid="skill-up"]').count(), head = page.locator('[data-testid="skill-ups"]');
+  const headTx = (await head.count()) ? await head.innerText() : '';
+  console.log(`report: ${upN} skill level-ups${headTx ? ` (${headTx.trim()})` : ''}`);
+  if (upN ? !headTx.includes(`${upN} skill level-up`) : headTx) errors.push(`report skill level-ups: ${upN} chips, headline '${headTx}'`);
 }
 await click('button:has-text("Next week ▸")');
 await page.waitForSelector('[data-testid="poster"]');
