@@ -223,3 +223,86 @@ The quirk shows in three lines of nine; the rest are plain.
 | Reward, loss | "We should have stayed in." |
 | Level-up | "More work, I suppose." |
 | Injury | "Good. Now I can rest." |
+
+---
+
+## Personas: the core, not its corollaries (Fable, 2026-11-12; designer: "lies when it pays and works only for coin level of persona is bad ... thats a corollary of his persona")
+
+
+Read-only; nothing run. The designer is right: "lies when it pays and works only for coin" lists what follows from a persona. The persona is the belief, want or fear those behaviours come from.
+
+## 1. Research
+
+Limits: the Fandom wikis refused automated fetches, so Pillars of Eternity and Battle Brothers text was not retrieved, and the Dragon Age writer notes are paraphrased from a search summary of a fan extraction, not read first-hand.
+
+| Character | The line | What it states |
+|---|---|---|
+| Bishop, NWN2 | "If you aren't willing to kill for it, how important can it be?" and "I doubt you'll survive, but I will -- and I'm never on the losing side." ([GameBanshee](https://www.gamebanshee.com/neverwinternights2/companions/bishop.php)). A fan wiki has an NPC say he knows only himself and loves no one ([NamuWiki](https://en.namu.wiki/w/%EB%B9%84%EC%88%8D(%EB%84%A4%EB%B2%84%EC%9C%88%ED%84%B0%EB%82%98%EC%9D%B4%EC%B8%A02))). | A creed: survive, owe nothing. |
+| Astarion, BG3 | "Driven by fear, Astarion believes the world is divided into a predator-or-prey binary" ([bg3.wiki](https://bg3.wiki/wiki/Astarion)) | A fear, then the belief it produces. |
+| Lae'zel, BG3 | "A ferocious warrior zealously devoted to the Lich Queen Vlaakith", out to "prove herself to her queen" ([bg3.wiki](https://bg3.wiki/wiki/Lae%27zel)) | A devotion and a want. |
+| Morrigan, Sten, DA:O | Writer notes, paraphrased: survival is Morrigan's first concern; Sten is soft-hearted and hates anyone noticing ([fan extraction](https://planesofduality.tumblr.com/post/630482612139474944/dragon-age-origins-companion-descriptions-and-dev)) | A priority; a hidden side against the surface. |
+| Leper, Darkest Dungeon | "This man understands that adversity and existence are one and the same." ([wiki.gg](https://darkestdungeon.wiki.gg/wiki/Heroes_(Darkest_Dungeon))) | A worldview in one sentence. |
+| Dwarf Fortress, low trust | "sees others as selfish and conniving" ([DF wiki](https://dwarffortresswiki.org/index.php/Personality_trait)) | A belief about people, generated from a number. |
+| Electrochemistry, Disco Elysium | "Go to party planet. Love and be loved by drugs." ([wiki.gg](https://discoelysium.wiki.gg/wiki/Electrochemistry)) | A want, in its own voice. |
+| Wildermyth, Loner | "I'd rather to do it myself." ([wiki](https://wildermyth.com/wiki/Personality)) | A stance, in first person. |
+| RimWorld, Abrasive (the counter-example) | "NAME always says exactly what's on their mind... That tends to rub people the wrong way." ([wiki](https://rimworldwiki.com/wiki/Traits)) | A behaviour and its effect. Right for a trait chip, thin as a persona. |
+
+**The pattern.** The loved ones state one belief about the world or one want or fear, plainly and specifically, and often one thing that pulls against it. Behaviour is left to follow, so the player recognises it in play. None lists habits.
+
+**What makes a bad one.** Piled adjectives plus a list of behaviours. It repeats the trait chips, gives no reason, and every merc with the same traits reads the same.
+
+This is also the shape of the designer's own first sample (D-0339): "Acts like a himbo, but is actually very smart underneath".
+
+## 2. The formula
+
+One or two short sentences, at most 140 characters.
+
+- **State:** the belief, want or fear the merc's lead trait comes from; then one thing that pulls against it, from a second trait or their old trade.
+- **Leave out:** what they do. "Lies when it pays" belongs in the bubbles, where the player sees it happen.
+
+**`v5/src/ai/prompts/recruit.ts`**, replacing the earlier addendum's persona line and samples:
+
+- `'persona: who they are underneath: the belief, want or fear their listed traits come from, then one thing that pulls against it. One or two plain sentences. An unpleasant belief stays unpleasant.'`
+- `'Persona (Greedy, Deceitful): Wants enough coin never to need anyone again. Trusts a deal only while she is winning it.'`
+- `'Persona (Proud, Gregarious): Needs to be the best in the room and to be seen at it. Fears being forgotten.'`
+- `'Persona (Calm, Diligent): Thinks good work speaks for itself. Wants a quiet life more than praise.'`
+
+Nothing else changes. The run prompt reads persona only as attitude, the report prompt never receives it, and the 140-character check stays.
+
+## 3. The eleven personas, rewritten
+
+Traits and speech are unchanged.
+
+| Merc | Traits | New persona |
+|---|---|---|
+| Brakka | Honest, Calm | Believes plain truth keeps a company alive. Would rather be right than liked. |
+| Pim | Gregarious, Kind | Wants everyone to like him and cannot stand a silence. Afraid of being left behind. |
+| Osric | Diligent, Humble | Believes rules are what keep people fed. Still not sure he belongs among fighters. |
+| Wren | Quiet, Kind | Cannot bear to see anyone hurt. Sure she is the weakest one here. |
+| Gorm | Cynical, Diligent | Expects every plan to fail and works hard so it will not be his fault. |
+| Marta | Kind, Patient | Treats the company as her family. Fears the day one of them does not come home. |
+| Kessel | Greedy, Cynical, Deceitful | Believes nobody helps for free, so neither does he. Hates owing anyone. |
+| Varro | Proud, Gregarious | Believes a man is worth what the crowd says. Afraid of the day they stop cheering. |
+| Druna | Cruel, Wrathful | Believes the strong take and the weak put up with it. Cannot stand to be laughed at. |
+| Fenn | Craven, Pessimist | Sure the worst is coming and that he will face it alone. Wants only to grow old. |
+| Hobb | Lazy, Stubborn | Sees no reason to rush toward work or death. Once he has decided, nothing moves him. |
+
+**Speech examples and bubbles: no changes.** They were written from the traits, and they now read as what follows from the persona: Kessel's "What is in it for me?" and "I am not paid to die", Fenn's "Next time will be worse".
+
+## 4. Bio
+
+Keep its current style: the "A/An ..." line is the life so far, in facts; the persona is the inside.
+
+## Sources
+
+- [GameBanshee: Bishop](https://www.gamebanshee.com/neverwinternights2/companions/bishop.php)
+- [NamuWiki: Bishop](https://en.namu.wiki/w/%EB%B9%84%EC%88%8D(%EB%84%A4%EB%B2%84%EC%9C%88%ED%84%B0%EB%82%98%EC%9D%B4%EC%B8%A02))
+- [LP Archive: NWN2, Bishop](https://lparchive.org/Neverwinter-Nights-2/Update%2031/)
+- [bg3.wiki: Astarion](https://bg3.wiki/wiki/Astarion), [Lae'zel](https://bg3.wiki/wiki/Lae%27zel)
+- [Dragon Age: Origins companion descriptions, fan extraction](https://planesofduality.tumblr.com/post/630482612139474944/dragon-age-origins-companion-descriptions-and-dev)
+- [Wikipedia: Characters of Dragon Age: Origins](https://en.wikipedia.org/wiki/Characters_of_Dragon_Age:_Origins)
+- [Darkest Dungeon wiki: Heroes](https://darkestdungeon.wiki.gg/wiki/Heroes_(Darkest_Dungeon))
+- [Dwarf Fortress wiki: Personality trait](https://dwarffortresswiki.org/index.php/Personality_trait)
+- [Disco Elysium wiki: Electrochemistry](https://discoelysium.wiki.gg/wiki/Electrochemistry)
+- [Wildermyth wiki: Personality](https://wildermyth.com/wiki/Personality)
+- [RimWorld wiki: Traits](https://rimworldwiki.com/wiki/Traits)
