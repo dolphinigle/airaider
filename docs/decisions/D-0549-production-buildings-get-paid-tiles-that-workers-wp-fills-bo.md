@@ -32,6 +32,8 @@ The designer, verbatim (2026-11-12):
 
 > the exact numbers (eg the +5%) is up to balancer.
 
+> effectivenss shoudl ALSO cost stupid gold as end game gold sink
+
 Fable (tile-design, 2026-11-12): fields/tiles as capacity, Base WP = min(workers' work, tiles), free reassignment, Auto as one global Research node at tier 2, Prestige and Morale buildings left alone (a tile there has no product choice and would move tuned rules). The coordinator kept the paid worker slots (D-0455) because the designer's rules never removed them (decided-by: claude).
 
 ## Decision
@@ -40,7 +42,7 @@ Fable (tile-design, 2026-11-12): fields/tiles as capacity, Base WP = min(workers
 2. **WP.** WP stays what the workers produce (D-0492). The workers' Base WP fills the assigned tiles in grid order, one WP a tile, the last tile part-worked; Base WP used = min(workers' WP, tiles). Each worked tile yields its good × the building's Effectiveness. A tile that cannot work this week (at its make-until target, inputs short) is skipped and the WP moves on. Order is priority.
 3. **Paid worker slots stay** (D-0455); tiles are added on top. Hands cap WP made, tiles cap WP usable.
 4. **Prices rise with each copy, compounding,** for tile slots and worker slots both ("tile unlock cost and worker unlock cost should both have their price going up increasingly"). The exact numbers (starting tiles, prices, growth factors, the +5%) are the balancer's, set in `params.ts`; the builder implements the shape and placeholder values only.
-5. **Output boosts** (D-0453) stay per good per production building but become an end-game sink: +x% Effectiveness for that good's tiles (placeholder 5%), costing Prestige at a compounding price, bought only with Prestige to spare (so it cannot dim the base, D-0292). Gold no longer buys them.
+5. **Output boosts** (D-0453) stay per good per production building but become an end-game sink: +x% Effectiveness for that good's tiles (placeholder 5%), costing Prestige AND gold, both at compounding prices (the gold "stupid", an end-game gold sink), bought only with Prestige to spare (so it cannot dim the base, D-0292).
 6. **Auto mode** is an unlock: one global Research node, available once a production building reaches tier 2 (placeholder cost). Before it, Manual is the only mode. After it each building has a Manual/Auto switch; Auto is today's lowest-stock-first until the make-until target.
 7. **Auto-player.** Paints tiles itself until Auto unlocks (each tile gets the wanted good lowest in stock against its target), buys a tile when 0.5 WP or more went unused, buys the Auto node when offered.
 8. **UI.** The tick checklist becomes a grid on the building card (good icon, fill bar, dashed buy-a-tile slot); text UI `tile <building> <n> <good>`, `auto <building> on`.
