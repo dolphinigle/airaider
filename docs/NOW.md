@@ -12,6 +12,8 @@
 
 Clarification (designer, same day, verbatim): "(1) WP is wp. (2) tile is tile. (3) wp = number of TILES worked on, including partial work on final tile. (4) yield = each tile multiplei by its effectiveness."
 
+Designer answer to question 2 (verbatim): "(2) there should be an "auto" mode for picking fields unlockable that works as the system is now (work on the least amount of goods until reach threshold or smth) but unlocked later on"
+
 ## Session state at /compact (2026-11-12): read this first
 
 **Next work (the designer): "rework on workyards/production buildings"** (details to come from the designer). Use the standing rules below: PROTOTYPE core game only; Fable designs, Opus builds; builders get the right check level.
