@@ -6,6 +6,10 @@
 
 **Vision:** a turn-based RimWorld with Song of Syx balancing and autobattler combat ([vision.md](vision.md), D-0290). Pitch (D-0289): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." Itch: squad building by finding better recruits, one 100+ hour game (~15 minutes a week, ~240 weeks). **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
+## Designer request, 2026-11-12: production buildings as tile grids (verbatim; design with Fable before building)
+
+"ok next work: fixing production buildings to make them more visual. So my vision is the following. Take FARM for example. Then in the FARM menu it should small TILES / grid each. each grid is 1 WP worth. On MANUAL mode (default), you should assign each grid what it should be, e.g., a "vegetable field", or a "flax field". the TOTAL WP of the farm = number of tiles worked on. That way say you have two WP and want 1 veg 1 flax, then put 1 veg field 1 flax field. Unclear: is changing free? probably true: adding a new "tile slot" should be a paid slot (gold sink \o/, maybe goods sink too). same for most production buildings. what do you think"
+
 ## Session state at /compact (2026-11-12): read this first
 
 **Next work (the designer): "rework on workyards/production buildings"** (details to come from the designer). Use the standing rules below: PROTOTYPE core game only; Fable designs, Opus builds; builders get the right check level.
