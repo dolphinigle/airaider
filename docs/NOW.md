@@ -10,6 +10,8 @@
 
 "ok next work: fixing production buildings to make them more visual. So my vision is the following. Take FARM for example. Then in the FARM menu it should small TILES / grid each. each grid is 1 WP worth. On MANUAL mode (default), you should assign each grid what it should be, e.g., a "vegetable field", or a "flax field". the TOTAL WP of the farm = number of tiles worked on. That way say you have two WP and want 1 veg 1 flax, then put 1 veg field 1 flax field. Unclear: is changing free? probably true: adding a new "tile slot" should be a paid slot (gold sink \o/, maybe goods sink too). same for most production buildings. what do you think"
 
+Clarification (designer, same day, verbatim): "(1) WP is wp. (2) tile is tile. (3) wp = number of TILES worked on, including partial work on final tile. (4) yield = each tile multiplei by its effectiveness."
+
 ## Session state at /compact (2026-11-12): read this first
 
 **Next work (the designer): "rework on workyards/production buildings"** (details to come from the designer). Use the standing rules below: PROTOTYPE core game only; Fable designs, Opus builds; builders get the right check level.
