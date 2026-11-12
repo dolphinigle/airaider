@@ -14,6 +14,8 @@ Clarification (designer, same day, verbatim): "(1) WP is wp. (2) tile is tile. (
 
 Designer answer to question 2 (verbatim): "(2) there should be an "auto" mode for picking fields unlockable that works as the system is now (work on the least amount of goods until reach threshold or smth) but unlocked later on"
 
+Designer rulings on the tile design (verbatim): "tile unlock cost and worker unlock cost should both have their price going up increasingly right as gold sinks?" then "economy part should be balancer job. boost should be there but it should be an end game thing instead, e.g., a +5% effectiveness at increasingly astronomical prices. same concept with songs of syx." Also asked: "wait dont we still want paid worker slots?" (coordinator's answer, decided-by: claude: slots stay paid, tiles added on top).
+
 ## Session state at /compact (2026-11-12): read this first
 
 **Next work (the designer): "rework on workyards/production buildings"** (details to come from the designer). Use the standing rules below: PROTOTYPE core game only; Fable designs, Opus builds; builders get the right check level.
