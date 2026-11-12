@@ -6,6 +6,25 @@
 
 **Vision:** a turn-based RimWorld with Song of Syx balancing and autobattler combat ([vision.md](vision.md), D-0290). Pitch (D-0289): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." Itch: squad building by finding better recruits, one 100+ hour game (~15 minutes a week, ~240 weeks). **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
+## Session state at /compact (2026-11-12): read this first
+
+**Next work (the designer): "rework on workyards/production buildings"** (details to come from the designer). Use the standing rules below: PROTOTYPE core game only; Fable designs, Opus builds; builders get the right check level.
+
+**State:** `main` at 5a800070, clean, no builder or workflow running; every branch of today is merged and deleted. Full suite 745+ passing on main at b53f0fb1 (750 on the last branch). Old worktrees still on disk, delete once the designer confirms main: `airaider-ui`, `-ui-a`, `-ui-b`, `-night`, `-playtest`, plus the harness's `.claude/worktrees/*`.
+
+**Waiting on the designer (not built, do not start without a word):**
+1. **Dialogue lab marks:** the sheet `experiments/E-0195-merc-dialogue-voice-lab-plain-tone-prompts-old-vs-new-on-hai/sheet.md` (54 unlabelled lines + 20 personas; `key.md` is the hidden answer key): mark fine/cheesy; bar at most 2 of 20 cheesy per model. Also: is Haiku's remorse on harsh personas ("Once ... still regrets it", 13/17 harsh cards read harsh on Haiku vs 17/17 Sonnet) acceptable, or make harsh fully harsh (a harsher sample or the recruit model)? The recruit prompt cap 2200 chars is exceeded by captive/quirk variants on some seeds (up to 2307; old prompt higher; untested).
+2. **Combat readability** (Loop Hero as the target): proposal in `docs/design/combat-readability-proposal-2026-11-11.md` (beats at 420 ms, pause/step/skip-fight, lunge + name plate, number clutter rules, weak/resist tags with two new hit-event fields, result card, phone stage; do first = 1 to 4, UI only, no engine). Designer has not said go. Also still open later: combat skills / weapon types have no functional difference (recorded to review when v5 is finished).
+3. **Food unmet rule call:** Food stays "unmet whenever it gives no Food Morale, including the bare ration before the Mess Hall" (D-0546); the alternative is the same 'got none of the goods' rule as the others.
+4. **D-0531** (an empty item leaves the basket) is merged but recorded `proposed`: needs the designer's yes.
+5. **Shelved, do after the current work:** the upgrade price wording question ("why are the upgrade prices things like 'any of plank or stone' instead of both?").
+6. **Idea only, not built:** events that involve certain mercs, and merc comments on the start-of-week event written with the end-of-week comments.
+7. **Open questions from the pressure queue:** harder opening board (pay 76%) wanted?; Morale-held XP bar pressure or frustration?; does late idle gold matter (6% by income, 18-28% over 2000)?; late Morale stall after week 150 untraced.
+
+**Built and merged today (all in main):** UI rail rations expand, merc inspector card (Base, quest board, popup on any face), Reward level-up line, Morale list and `now -> after` arrows, Report XP strip with salience comments and skill level-ups, automatic level-ups (D-0544), start-of-week event card (D-0547), Contracts board without a Broker (D-0508), WP refactor (D-0499..D-0506), unmet needs give negative Morale (D-0546), pressure queue (fedShare 0.5, world level, wage and Morale tuning, empty-item rule), merc dialogue voice (D-0548: plain tone by merc, core-belief personas with dealt shapes, rare engine quirks, bubbles that answer each other), the Unknown reveal starts at once, assign picker stars.
+
+**Gotchas learned:** agents inherit this session's model unless `model: 'opus'` is set; the machine crashed once and wiped /tmp (WIP commits early; the scratchpad is recreated empty); fixtures that auto-play N weeks drift whenever the auto-player changes (build the state a test needs); merges of builder branches often conflict in NOW.md and decisions/README.md (take both sections / `git checkout --ours` the README then `rec.mjs index`).
+
 ## Designer ideas and requests, 2026-11-11 (events)
 
 **Built (D-0547, branch `code/event-card`):** "the weekly event should appear at the start of week screen like in darkest dungeon": a centred event card (the kit Modal; all the week's events stacked, icon, title, flavour, effect chips, answer lines, Begin the week ▸) opens once per week on the first plan screen; the banner box stays as the reminder; the text UI already prints the banner lines. GUI scripts on auto-played saves with an event in force may need an Esc after Continue (not run).
