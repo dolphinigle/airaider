@@ -16,6 +16,8 @@ Designer answer to question 2 (verbatim): "(2) there should be an "auto" mode fo
 
 Designer rulings on the tile design (verbatim): "tile unlock cost and worker unlock cost should both have their price going up increasingly right as gold sinks?" then "economy part should be balancer job. boost should be there but it should be an end game thing instead, e.g., a +5% effectiveness at increasingly astronomical prices. same concept with songs of syx." Also asked: "wait dont we still want paid worker slots?" (coordinator's answer, decided-by: claude: slots stay paid, tiles added on top).
 
+**Production tiles: design only today (designer: "this will be coded tmr not today, today just get the key designs").** The design is D-0549 (`proposed`; the designer says go to accept). Build it next session: one Opus builder, branch `code/tiles`, check level = economy (suite, WP golden, bench seeds 1-8 against main); numbers are the balancer's. Fable's reports: tile-design (agent a1b9863aaba5a573c, this session). Left alone: Prestige and Morale buildings (Fable: no product choice, would move tuned rules).
+
 ## Session state at /compact (2026-11-12): read this first
 
 **Next work (the designer): "rework on workyards/production buildings"** (details to come from the designer). Use the standing rules below: PROTOTYPE core game only; Fable designs, Opus builds; builders get the right check level.
