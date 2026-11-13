@@ -120,7 +120,7 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
 ## Images
 
 - **Art style:** bright saturated colors, clean lineart, soft cel shading, attractive heroic characters, kemono-friendly; prompts describe it in plain words and never name a game (D-0311).
-- **Cheap only:** game-made images use `gpt-image-2.5-sunburst` (D-0570; same price as `gpt-image-2`, better art) at `low`, except the unit art at `medium` (D-0565); high is not used (D-0209, D-0319). Price every batch first (D-0209). Art made outside the game (sets, experiments, re-rolls) goes through the OpenAI Batch API at half price; on-demand images in the online game call the API directly (D-0581).
+- **Cheap only:** game-made images use `gpt-image-2.5-sunburst` (D-0570; same price as `gpt-image-2`, better art) at `low`, except the unit art at `medium` (D-0565); high is not used (D-0209, D-0319). Price every batch first (D-0209). Full art set runs made outside the game go through the OpenAI Batch API at half price; trials and test rounds, and on-demand images in the online game, call the API directly (D-0581, D-0587).
 
 ### Characters: the fixed set
 

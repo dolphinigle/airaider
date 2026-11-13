@@ -24,7 +24,10 @@ A pose fails if its box crops it, if the outfit drifts between boxes, if a long 
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+**Run t1 (2026-11-14, direct calls per D-0587; the batch submitted first was cancelled before any line ran).** 8 splashes and 7 sheets in about 4 minutes, $0.34 (splash ~$0.0175, sheet ~$0.027). Gallery: https://claude.ai/artifact/4VqpHb1cEZzyW48Lsfb88Z; samples `samples/t1-*.jpg`.
+
+- **Worked:** one cell per pose held on all 7 sheets (long weapons upright in narrow boxes, level only in wind-up and attack); same outfit in every box; every carried item placed; the per-merc wind-ups match their attacks; the wolverine sits in every box at a fitting size; Beast form two-in-one splash and the change in wind-up/attack/victory drew as written (brawler); the commandant's flush held in every box and portrait; the sniper's shy look reads adult in the splash.
+- **Missed:** the raider's sheet was refused by the safety filter (`sexual`); his splash drew the bulge under the ragged breechclout very pronounced, likely the cause with the hurt tears. Bottom rows short on 4 sheets (commandant 393/362/269 px, naginata 311, eclipse 316, beastmaster 325; asked 341), shrinking walk/wind-up/attack figures; the brawler, sniper and smith are even. The eclipse cape hem drew tattered. The commandant's splash stands instead of striding. In the mini sprites the sniper's round face reads younger than the rest.
 
 ## Verdict
 

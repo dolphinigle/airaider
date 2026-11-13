@@ -3,6 +3,8 @@
 //   node batch-run.mjs splash <run> [id ...]   -> one batch of splash+faces lines (default: every id in trial-specs.json)
 //   node batch-run.mjs sheets <run> [id ...]   -> uploads raw/<run>/splash-<id>.png, one batch of sheet edits
 //   node batch-run.mjs poll <run>              -> status of the run's batches; saves finished images to raw/<run>/ and costs to cost.json
+//   node batch-run.mjs direct <run> [id ...]   -> no batch: each merc's splash then sheet, all mercs in parallel, full price. The designer,
+//     2026-11-14: "dont use batch for this testing phase" (trials need answers in minutes; the 540-image set stays on batch, D-0581).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -13,7 +15,7 @@ const env = fs.readFileSync(path.resolve(here, '../../.env'), 'utf8');
 const KEY = process.env.OPENAI_API_KEY || env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim();
 const SPECS = Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(path.join(here, 'trial-specs.json'), 'utf8'))).filter(([k]) => !k.startsWith('_')));
 const [mode, run, ...ids0] = process.argv.slice(2);
-if (!['splash', 'sheets', 'poll'].includes(mode) || !run) { console.error('usage: node batch-run.mjs <splash|sheets|poll> <run> [id ...]'); process.exit(1); }
+if (!['splash', 'sheets', 'poll', 'direct'].includes(mode) || !run) { console.error('usage: node batch-run.mjs <splash|sheets|poll> <run> [id ...]'); process.exit(1); }
 const ids = ids0.length ? ids0 : Object.keys(SPECS);
 for (const id of ids) if (!SPECS[id]) { console.error('unknown id', id); process.exit(1); }
 const dir = path.join(here, 'raw', run); fs.mkdirSync(dir, { recursive: true });
@@ -39,7 +41,27 @@ const submit = async (endpoint, lines, tag) => {
 // Sync price from usage (gen-final.mjs rates); the batch bill is half.
 const price = u => { const imgIn = u?.input_tokens_details?.image_tokens || 0; return u ? ((u.input_tokens - imgIn) * 5 + imgIn * 8 + u.output_tokens * 30) / 1e6 : 0; };
 
-if (mode === 'splash') {
+const logCost = (tag, u, factor) => {
+  const f = path.join(here, 'cost.json'), log = JSON.parse(fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '[]'), c = price(u) * factor;
+  log.push({ at: new Date().toISOString(), run, tag, model: MODEL, quality: Q, direct: true, usage: u ?? null, cost: +c.toFixed(5) });
+  fs.writeFileSync(f, JSON.stringify(log, null, 2)); return c;
+};
+const direct = async id => {
+  const sp = SPECS[id], sPng = path.join(dir, `splash-${id}.png`);
+  if (!fs.existsSync(sPng)) {
+    const r = JSON.parse(await api('images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ model: MODEL, prompt: splashFacesPrompt(sp), size: '1024x1024', quality: Q, n: 1 }) }));
+    fs.writeFileSync(sPng, Buffer.from(r.data[0].b64_json, 'base64')); console.log('splash', id, '$' + logCost('splash-' + id, r.usage, 1).toFixed(4));
+  }
+  const fd = new FormData();
+  fd.append('model', MODEL); fd.append('prompt', spritePrompt(sp)); fd.append('size', '1280x1024'); fd.append('quality', Q);
+  fd.append('image[]', new Blob([fs.readFileSync(sPng)], { type: 'image/png' }), 'splash.png');
+  const r = JSON.parse(await api('images/edits', { method: 'POST', body: fd }));
+  fs.writeFileSync(path.join(dir, `sheet-${id}.png`), Buffer.from(r.data[0].b64_json, 'base64')); console.log('sheet', id, '$' + logCost('sheet-' + id, r.usage, 1).toFixed(4));
+};
+if (mode === 'direct') {
+  const res = await Promise.allSettled(ids.map(direct));
+  res.forEach((x, i) => { if (x.status === 'rejected') console.log('FAILED', ids[i], String(x.reason).slice(0, 300)); });
+} else if (mode === 'splash') {
   await submit('/v1/images/generations', ids.map(id => ({ custom_id: 'splash-' + id, method: 'POST', url: '/v1/images/generations', body: { model: MODEL, prompt: splashFacesPrompt(SPECS[id]), size: '1024x1024', quality: Q, n: 1 } })), `splash-${run}-${Date.now()}`);
 } else if (mode === 'sheets') {
   const lines = [];

@@ -560,10 +560,11 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0578](D-0578-natural-weapons-is-dealt-to-every-race-for-non-beastfolk-it-.md) | Natural weapons is dealt to every race; for non-beastfolk it is a mid-fight transformation | superseded → D-0580 | designer | 2026-11-13 |
 | [D-0579](D-0579-the-natural-weapons-style-is-written-natural-weapons-transfo.md) | The Natural weapons style is written Natural weapons / Transformation | superseded → D-0580 | designer | 2026-11-13 |
 | [D-0580](D-0580-natural-weapons-for-the-beast-races-beast-form-for-the-other.md) | Natural weapons for the beast races, Beast form for the others: two Melee styles dealt by race | accepted | designer | 2026-11-13 |
-| [D-0581](D-0581-image-work-uses-the-openai-batch-api-half-price-only-in-game.md) | Image work uses the OpenAI Batch API (half price); only in-game on-demand generation calls the API directly | accepted | designer | 2026-11-13 |
+| [D-0581](D-0581-image-work-uses-the-openai-batch-api-half-price-only-in-game.md) | Image work uses the OpenAI Batch API (half price); only in-game on-demand generation calls the API directly | superseded → D-0587 | designer | 2026-11-13 |
 | [D-0582](D-0582-pre-playtest-balance-pass-spirit-help-up-magic-and-the-slow-.md) | Pre-playtest balance pass: Spirit help up, Magic and the slow solo moves up, foe hits re-tuned | accepted | claude | 2026-11-13 |
 | [D-0583](D-0583-class-passives-by-place-in-the-squad-melee-stronger-at-the-f.md) | Class passives by place in the squad: Melee stronger at the front, Ranged stronger behind | accepted | designer | 2026-11-13 |
 | [D-0584](D-0584-a-merc-s-fighting-style-is-a-trait.md) | A merc's fighting style is a trait | accepted | designer | 2026-11-13 |
 | [D-0585](D-0585-a-merc-can-hold-two-combat-skills-the-second-does-not-fight.md) | A merc can hold two combat skills: the second does not fight | accepted | designer | 2026-11-13 |
 | [D-0586](D-0586-unit-art-pose-rules-round-2-companions-up-to-tiger-size-on-t.md) | "Unit art pose rules round 2: companions up to tiger size on the character sheet, beast form shown two-in-one, work trade on the sheet, leisure from what the merc likes" | accepted | designer | 2026-11-14 |
+| [D-0587](D-0587-image-trials-and-test-rounds-call-the-api-directly-the-batch.md) | Image trials and test rounds call the API directly; the Batch API is for full set runs | accepted | designer | 2026-11-14 |
 <!-- index:end -->
