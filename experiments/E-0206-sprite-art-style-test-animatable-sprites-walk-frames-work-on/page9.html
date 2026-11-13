@@ -87,6 +87,13 @@ details[open] summary{margin-bottom:10px}
   <div class="ans"><div class="q">Still to fix</div><p>The wolf's greatsword reaches the left edge of his idle and walk boxes. Every spec's work poses need the minimal-props rewrite, two trades each, before the full run. Foes are untested.</p></div>
 </section>
 
+<section class="r9" aria-label="Sprite sheets rounds 10-11">
+  <div class="eyebrow">New · serious + leisure sheets, grid measured</div>
+  <h2 style="margin:0">Sprite sheets: your new layout vs the old, faces supplied vs splash only</h2>
+  <p class="lead" style="margin:0">Each sheet with its measured grid: how far the column lines miss per row, and the three row heights (asked: 341/341/341). Splash + faces costs <b>$0.027</b> a sheet, splash only <b>$0.025</b>.</p>
+  <div id="sh" class="row"></div>
+</section>
+
 <section class="r9" aria-label="Splash with faces">
   <div class="eyebrow">New · splash and four faces on one image</div>
   <h2 style="margin:0">Splash + face portraits, one 1024×1024 call</h2>
@@ -162,6 +169,7 @@ document.querySelectorAll('.seg').forEach(g=>{const k=g.dataset.k;
     if(String(st[k])===b.dataset.v){g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true')}
     b.addEventListener('click',()=>{st[k]=k==='speed'?+b.dataset.v:b.dataset.v;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
       try{localStorage.setItem('sst9',JSON.stringify(st))}catch(e){}layout()})})});
+document.getElementById('sh').innerHTML=SH.map(s=>`<figure><img alt="${s.lab}" src="${s.img}" loading="lazy"><figcaption><b>${s.lab}</b> · $${s.cost}<br>${s.grid}</figcaption></figure>`).join('');
 document.getElementById('r9').innerHTML=CH.map(c=>`<div class="r9"><h3 style="margin:0">${c==='wolf'?'Wolfkin':'Alchemist'}</h3>${R9[c].map((d,j)=>`${j===1?'<details><summary>Earlier draws (b, a)</summary><div class="r9">':''}<div class="row"><figure><img alt="splash and faces" src="${d.new}"><figcaption>${d.lab} · $${d.cost}</figcaption></figure><div class="faces" style="grid-template-columns:repeat(2,1fr)">${d.faces.map((u,i)=>`<figure><img alt="${d.ex[i]}" src="${u}"><figcaption>${d.ex[i]}</figcaption></figure>`).join('')}</div></div>${j===R9[c].length-1?'</div></details>':''}`).join('')}</div>`).join('');
 build();requestAnimationFrame(frame);
 </script>
