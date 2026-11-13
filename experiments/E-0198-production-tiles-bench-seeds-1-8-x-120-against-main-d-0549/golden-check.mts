@@ -38,6 +38,10 @@ for (const seed of n.SEEDS) {
   if (!key) { console.log(`seed ${seed}: identical over ${n.WEEKS} weeks`); continue; }
   const w = Number(key.split(' ')[0]);
   console.log(`seed ${seed}: first difference week ${key}\n  ${diff(a.full[key], b.full[key]).join('\n  ')}\n  new tiles (last week's plan):\n    ${b.unmet[key]}`);
+  // the first week whose goods, gold, Prestige or Morale differ (a Base WP read as the work the tiles took is the expected first change)
+  const strip = (x: Any) => JSON.parse(JSON.stringify(x, (k, v) => (k === 'output' ? undefined : v)));
+  const key2 = Object.keys(a.full).find(k => JSON.stringify(strip(a.full[k])) !== JSON.stringify(strip(b.full[k])));
+  if (key2) console.log(`  first difference beyond the output figure: week ${key2}\n    ${diff(strip(a.full[key2]), strip(b.full[key2])).join('\n    ')}\n  new tiles:\n    ${b.unmet[key2]}\n  picks week ${key2.split(' ')[0]}: old ${(a.picks[Number(key2.split(' ')[0])] ?? []).join(' | ')}\n    new ${(b.picks[Number(key2.split(' ')[0])] ?? []).join(' | ')}`);
   const pa = a.picks[w] ?? [], pb = b.picks[w] ?? [];
   if (JSON.stringify(pa) !== JSON.stringify(pb)) console.log(`  week ${w} picks: old ${pa.join(' | ')}\n               new ${pb.join(' | ')}`);
 }
