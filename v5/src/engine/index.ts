@@ -106,11 +106,12 @@ export function newGame(opts: NewGameOpts): GameState {
   return s;
 }
 
-/** Never mutates its input: clones, applies, returns. An illegal command → an error event and the state unchanged. */
-export function step(input: GameState, cmd: Command): StepResult {
+/** Never mutates its input: clones, applies, returns. An illegal command → an error event and the state unchanged.
+ *  `listed`: choices(input), when the caller has just listed them (the bench), so the check does not list them a second time. */
+export function step(input: GameState, cmd: Command, listed?: Choice[]): StepResult {
   // D-0326: a Retreat's second is a free number on the listed `retreat` choice (its module checks it)
   const key = cmdKey(cmd.t === 'retreat' ? { t: 'retreat' } : cmd);
-  if (!OUTSIDE_CHOICES.has(cmd.t) && !choices(input).some(c => c.cmd.t === cmd.t && cmdKey(c.cmd) === key)) {
+  if (!OUTSIDE_CHOICES.has(cmd.t) && !(listed ?? choices(input)).some(c => c.cmd.t === cmd.t && cmdKey(c.cmd) === key)) {
     return { state: input, events: [{ t: 'error', text: `Illegal command: ${JSON.stringify(cmd)}` }] };
   }
   // history lines are never changed once written, so they are shared, not copied (the save grows by one line a week)
