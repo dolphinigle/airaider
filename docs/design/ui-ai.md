@@ -120,11 +120,11 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
 ## Images
 
 - **Art style:** bright saturated colors, clean lineart, soft cel shading, attractive heroic characters, kemono-friendly; prompts describe it in plain words and never name a game (D-0311).
-- **Cheap only:** game-made images use `gpt-image-2` at `low`; medium and high are not used (D-0209, D-0319). Price every batch first (D-0209).
+- **Cheap only:** game-made images use `gpt-image-2.5-sunburst` (D-0570; same price as `gpt-image-2`, better art) at `low`, except the unit art at `medium` (D-0565); high is not used (D-0209, D-0319). Price every batch first (D-0209).
 
 ### Characters: the fixed set
 
-- **One call per character:** `gpt-image-2`, `low`, 2048x1024, about $0.006 (D-0319).
+- **One call per character:** `gpt-image-2` (now `gpt-image-2.5-sunburst`, D-0570), `low`, 2048x1024, about $0.006 (D-0319).
 - **Layout:** the splash fills the left third at full height; the right two thirds hold six poses in a 3x2 grid, one scale, feet on each cell's bottom edge, on flat magenta. Poses: idle, walk, attack (top row); hurt, celebrate, working (bottom row). Working shows the merc at their strongest non-battle skill, with its tool (D-0319).
 - **Unit art is a fixed set** (D-0327, superseding D-0316): one sheet per race × gender × top skill (372) plus 12 foe sheets, made once from E-0041's reviewed specs and shipped. A merc or captive shows the sheet of its race, gender and highest-star skill, in every AI mode; a game never generates unit images.
 - **A cutter** keys the magenta (each sheet's own shade), gives each part to the splash or its cell, and moves every pose onto one ground line and centre line so the UI scales and swaps them together (D-0319).
@@ -146,7 +146,7 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
 
 ### Made once and reused
 
-- **Buildings:** one call per building, `gpt-image-2`, `low`, 1024x1024, a 2x2 sheet of its four tiers (tier 1 top left to tier 4 bottom right), RimWorld-like from straight above, roofless, full bleed; about $0.008 a building, $0.31 for all 39. A fixed set for every game; a tile shows its current tier's panel (D-0317).
+- **Buildings:** one call per building, `gpt-image-2.5-sunburst` (D-0570), `low`, 1024x1024, a 2x2 sheet of its four tiers (tier 1 top left to tier 4 bottom right), RimWorld-like from straight above, roofless, full bleed; about $0.008 a building, $0.31 for all 39. A fixed set for every game; a tile shows its current tier's panel (D-0317).
 - **Rooms and cells:** one 1024x1024 low call draws four bedroom variants, one more four cells (about $0.016 for both); a room keeps its variant (D-0318).
 - **Foes:** per family, one normal and one boss sheet, on the character call's shape (low, 2048x1024, splash plus six poses), 12 sheets. AI-named foes wear their family's sheet; only the name changes (D-0310, D-0323).
 
@@ -204,7 +204,7 @@ None.
 20. A recruit's reveal writes Persona (who they are inside, in a dealt shape: two short sentences from a dealt pair of opening words or one sentence from a dealt word, kind or harsh as their traits are, up to 180 characters, D-0548) then Bio/history (life up to now, rooted in former trade, up to 140 characters). History uses an A/An noun-phrase introduction (D-0343, superseding D-0342's descriptor-list interpretation). Current captive, thrall or company status is already displayed by the UI; the writing input uses a neutral character introduction and room preference (D-0340). The reveal and Merc cards display Bio then Persona without labels in GUI and CLI (D-0344); generation order remains Persona then Bio. Existing saved bios remain usable; the new Bio uses the stored backstory field.
 21. With the AI off, the Base report has no speech bubbles (D-0320).
 22. A merc, captive or thrall shows the fixed-set sheet for its race, gender and top skill; a game never requests a unit image (D-0327).
-23. A character image call is `gpt-image-2`, `low`, 2048x1024: splash left third, six poses (idle, walk, attack, hurt, celebrate, working) in a 3x2 grid (D-0319).
+23. A character image call is `gpt-image-2` (now `gpt-image-2.5-sunburst`, D-0570), `low`, 2048x1024: splash left third, six poses (idle, walk, attack, hurt, celebrate, working) in a 3x2 grid (D-0319).
 24. The working pose's prompt names the merc's strongest non-battle skill (D-0319).
 25. Building, room, cell, unit and foe images ship as fixed assets; a game never generates them (D-0317, D-0318, D-0327).
 26. A building tile shows the panel of its current tier, and a theme never changes the image (D-0317).

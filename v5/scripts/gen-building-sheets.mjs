@@ -1,4 +1,4 @@
-// Building tier sheets for the v5 base grid (D-0317): one gpt-image-2 call at quality low, 1024x1024, per building, drawing
+// Building tier sheets for the v5 base grid (D-0317): one gpt-image-2.5-sunburst call (D-0570; was gpt-image-2) at quality low, 1024x1024, per building, drawing
 // its four tiers as a 2x2 sheet. Made once and reused for v5. Prompt and API call are E-0036 run 3's tiers.mjs verbatim; only
 // the per-building subject changes (scripts/building-subjects.json, editable).
 //   node scripts/gen-building-sheets.mjs --dry            list, count, price; no API call
@@ -40,7 +40,7 @@ const list = ledger.buildings.map(b => ({ name: b.name, slug: slugOf(b.name), b:
   .filter(x => !only.length || only.includes(x.slug));
 const todo = list.filter(x => !done(x.slug));
 for (const x of list) console.log(`${done(x.slug) ? 'have' : 'make'}  ${x.slug.padEnd(16)} ${x.name}: ${x.b.subject}`);
-console.log(`\n${list.length} buildings, ${list.length - todo.length} have art, ${todo.length} to generate: gpt-image-2 ${QUALITY} ${SIZE}, est. $${(todo.length * PRICE).toFixed(4)} ($${PRICE} each, E-0036)`);
+console.log(`\n${list.length} buildings, ${list.length - todo.length} have art, ${todo.length} to generate: gpt-image-2.5-sunburst ${QUALITY} ${SIZE}, est. $${(todo.length * PRICE).toFixed(4)} ($${PRICE} each, E-0036)`);
 if (DRY || !todo.length) process.exit(0);
 if (!YES) { console.error('Real API calls: rerun with --yes (or --dry to only list).'); process.exit(1); }
 if (spawnSync('ffmpeg', ['-version']).status !== 0) { console.error('ffmpeg not found on PATH (needed to split the sheets).'); process.exit(1); }
@@ -88,12 +88,12 @@ async function make(x) {
   let r, j;
   try {
     r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + KEY },
-      body: JSON.stringify({ model: 'gpt-image-2', prompt, size: SIZE, quality: QUALITY, n: 1 }) });
+      body: JSON.stringify({ model: 'gpt-image-2.5-sunburst', prompt, size: SIZE, quality: QUALITY, n: 1 }) });
     j = await r.json();
   } catch (e) { j = { error: { message: e.message } }; }
   const u = j?.usage, cost = u ? (u.input_tokens * 5 + u.output_tokens * 30) / 1e6 : 0;
   spent += cost;
-  const rec = { at: new Date().toISOString(), script: 'gen-building-sheets', building: x.name, slug: x.slug, model: 'gpt-image-2', size: SIZE, quality: QUALITY,
+  const rec = { at: new Date().toISOString(), script: 'gen-building-sheets', building: x.name, slug: x.slug, model: 'gpt-image-2.5-sunburst', size: SIZE, quality: QUALITY,
     status: r?.status ?? null, in: u?.input_tokens ?? null, out: u?.output_tokens ?? null, cost: +cost.toFixed(5), ms: Date.now() - t0, ok: !!j?.data };
   if (!j?.data) {
     rec.error = redact(j?.error?.message ?? JSON.stringify(j).slice(0, 200));
