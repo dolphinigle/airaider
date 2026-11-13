@@ -53,8 +53,8 @@ const direct = async id => {
     fs.writeFileSync(sPng, Buffer.from(r.data[0].b64_json, 'base64')); console.log('splash', id, '$' + logCost('splash-' + id, r.usage, 1).toFixed(4));
   }
   const fd = new FormData();
-  const tmpl = process.env.TEMPLATE && sp.height_cm ? path.join(here, 'raw', `template-${sp.height_cm}${process.env.TSCALE ? '-s' + process.env.TSCALE : ''}.png`) : null; // E-0211: the drawn empty sheet first
-  fd.append('model', MODEL); fd.append('prompt', spritePrompt(sp, { tape: !!process.env.TAPE, template: !!tmpl, line: !!process.env.LINE, pct: !!process.env.PCT, strip: !!process.env.STRIP }));
+  const tmpl = process.env.TEMPLATE && sp.height_cm ? path.join(here, 'raw', `${process.env.MANNEQUIN ? 'mtemplate' : 'template'}-${sp.height_cm}${process.env.TSCALE ? '-s' + process.env.TSCALE : ''}.png`) : null; // E-0211: the drawn empty sheet first
+  fd.append('model', MODEL); fd.append('prompt', spritePrompt(sp, { tape: !!process.env.TAPE, template: !!tmpl, line: !!process.env.LINE, pct: !!process.env.PCT, strip: !!process.env.STRIP, mannequin: !!process.env.MANNEQUIN }));
   if (tmpl) fd.append('image[]', new Blob([fs.readFileSync(tmpl)], { type: 'image/png' }), 'template.png'); fd.append('size', '1280x1024'); fd.append('quality', Q);
   const strip = process.env.STRIP && sp.height_cm ? path.join(here, 'raw', `ref-${id}-${sp.height_cm}.png`) : null; // E-0211: splash + faces + guide strip
   fd.append('image[]', new Blob([fs.readFileSync(strip ?? sPng)], { type: 'image/png' }), 'splash.png');
