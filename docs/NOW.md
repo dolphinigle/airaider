@@ -29,7 +29,8 @@
   - **Designer's words:** "gpt 2.5 low for splash and medium for sprites for now", then "actually just use medium for both splash and sprite"; mini anime; "these images we just reuse for the prototype and theo ffline version. in the online ai version its created on demand".
   - **Recipe:** `gpt-image-2.5-sunburst` at medium. A 1024x1024 splash, then a 1280x1024 5x3 sprite sheet with the splash supplied: $0.042 a merc, ~$16 for 384.
   - **Layout (the designer's latest):** idle, idle, walk (mid-stride), walk (passing), victory / hurt, 2 trades x 2 frames / rest, rest, wind-up, wide attack. Aligned 4 of 4; a row of one narrow box then two wide ones drifts 25-105 px.
-  - **Open:** the designer's pick between this layout and one wide trade. Before the full run: the minimal-props rewrite of every spec's work poses (two trades each), the wolf's greatsword reaching box edges, foes untested, then the engine change (a splash and a 5x3 sheet per merc).
+  - **Also tested, 4 per row** (1024x1024: idle, idle, walk, walk / victory, hurt, work, work / rest, rest, wide attack; one trade, no wind-up): aligned 4 of 4 within 3 px, $0.044 a merc.
+  - **Open:** the designer's pick between 4 per row, 5 per row with two trades, and 5 per row with one wide trade. Before the full run: the minimal-props rewrite of every spec's work poses (two trades each), the wolf's greatsword reaching box edges, foes untested, then the engine change (a splash and a 5x3 sheet per merc).
 - **After the go:** one Opus builder for rules and text UI (economy check level), then the stage (UI only), then the designer plays.
 
 **Merged this turn (2026-11-13), no builder running:**

@@ -202,6 +202,12 @@ The designer, verbatim, in order:
 - **Frames:** the walk (mid-stride + passing), the two rest frames and the trades read on both mercs. The wolf's greatsword still reaches the left box edge in most frames, even with a line asking a long weapon at rest to be angled to fit.
 - **Samples:** `samples/r8-*-medium-splash-and-sheet.jpg`; raw sheets in raw/r8*.
 
+**4 per row (designer: "ok try a 4 image next: base, base, walk walk | victory damaged work work | rest rest attack (wide)"):** `LAYOUT=four SPLASHQ=medium TAG=a|b node gen8.mjs <char>`. The layout is 1024x1024, 4x3 boxes of 256x341, one trade, no wind-up. Two draws per merc with the same prompt: 4 calls, $0.113.
+- **Alignment:** all 4 sheets land within 3 px of the grid on plain box wording.
+- **Price:** 439 image tokens, $0.028 a sheet, so with the medium splash $0.044 a merc (~$17 for 384).
+- **Frames:** walk (step + passing), idle and rest pairs, victory, hurt and the wide attack read on both mercs. The wolf's sword still touches the left box edge; his rock touches the right edge in work 2.
+- **Sample:** `samples/r8f-four-per-row.jpg`; the layout is the default on the artifact.
+
 ## Verdict
 
 Round 1: every style is cheap and consistent enough to make the full roster (384 sheets, about $4.70 at low). Proposed pick: **hi-bit pixel** (adult proportions keep the builds, the pixel grid hides frame drift, cleanup is automatic); runner-up clean flat anime (`flat2`). The designer chooses; no decision until then.

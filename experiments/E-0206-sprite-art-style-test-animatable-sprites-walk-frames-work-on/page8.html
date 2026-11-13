@@ -72,7 +72,7 @@ details[open] summary{margin-bottom:10px}
 <header>
   <div class="eyebrow">E-0206 · round 8 · 2026-11-13</div>
   <h1>Sprite Style Test</h1>
-  <p class="lead">The recipe now: <b>gpt-image-2.5 Sunburst at medium for both images</b>. A 1024×1024 splash, then a <b>1280×1024</b> sprite sheet with that splash supplied, in a 5×3 grid of the same box size as before. <b>Your layout</b> (shown first): idle 1, idle 2, walk (mid-stride), walk (passing), victory / hurt, trade 1 A and B, trade 2 A and B / rest 1, rest 2, wind-up, attack (wide). The earlier one-trade layout is the second option.</p>
+  <p class="lead">The recipe: <b>gpt-image-2.5 Sunburst at medium for both images</b>, a 1024×1024 splash, then a sprite sheet with that splash supplied, in cyan boxes of 256×341. Three layouts, newest first: <b>4 per row</b> (1024×1024): idle 1, idle 2, walk (step), walk (passing) / victory, hurt, work 1, work 2 / rest 1, rest 2, attack (wide). <b>5 per row, two trades</b> (1280×1024). <b>5 per row, one wide trade</b>. Pick one with Layout below.</p>
 </header>
 
 <section class="answers" aria-label="Findings">
@@ -94,6 +94,7 @@ details[open] summary{margin-bottom:10px}
       <tr><td style="padding:4px 12px 4px 0"><b>Merged cells</b> (a grid of 5 equal columns × 3 rows; the attack and work frames each fill two neighbouring cells merged into one box)</td><td style="text-align:right;padding:4px 12px"><b>4 of 4</b></td><td style="padding:4px 0 4px 12px">within 3–15 px</td></tr>
     </tbody></table></div>
   <p class="cap">One merged-cells wolf sheet tripped the checker (a top-row line half hidden behind his cape); by eye all five boxes are there and lined up. Four draws is a small sample: the plan is the merged-cells wording plus the exact sizes, with this check re-rolling any sheet that misses.</p>
+  <p><b>4 per row:</b> all 4 draws (two per merc, the same prompt) land within 3 px of the grid. The square sheet gets 439 image tokens ($0.028), so the medium splash plus this sheet is <b>$0.044 a merc</b>, about $17 for 384. It has no wind-up box, so attack plays straight from idle.</p>
   <p><b>Your layout fixes it.</b> With the trades in single cells in the middle row and the one wide box (the attack) last in the bottom row, all 4 draws lined up within 3–5 px on the plain wording (one checker flag was the alchemist's smoke over a line). The odd row was the one with a narrow box followed by two wide ones.</p>
   <details><summary>The four merged-cells sheets</summary><div class="sheet" id="merge" style="margin-top:8px"></div></details>
 </section>
@@ -101,9 +102,9 @@ details[open] summary{margin-bottom:10px}
 <div class="controls" role="toolbar" aria-label="Playback">
   
   <div class="seg" data-k="walk"><span>Layout</span>
-    <button data-v="r8s" aria-pressed="true">Two trades, attack last</button><button data-v="r8o">One wide trade</button></div>
+    <button data-v="r8f" aria-pressed="true">4 per row</button><button data-v="r8s">5 per row, two trades</button><button data-v="r8o">One wide trade</button></div>
   <div class="seg" data-k="act"><span>Action</span>
-    <button data-v="walk" aria-pressed="true">Walk</button><button data-v="idle">Idle</button><button data-v="attack">Attack</button><button data-v="hurt">Hurt</button><button data-v="victory">Victory</button><button data-v="rest">Rest</button><button data-v="work">Work</button><button data-v="work2">Trade 2</button></div>
+    <button data-v="walk" aria-pressed="true">Walk</button><button data-v="idle">Idle</button><button data-v="attack">Attack</button><button data-v="hurt">Hurt</button><button data-v="victory">Victory</button><button data-v="rest">Rest</button><button data-v="work">Work</button><button data-v="work2">Trade 2 (5 per row only)</button></div>
   <div class="seg" data-k="align"><span>Frames</span>
     <button data-v="anchor" aria-pressed="true">Lined up</button><button data-v="box">As cut</button></div>
   <div class="seg" data-k="speed"><span>Speed</span>
@@ -122,19 +123,19 @@ details[open] summary{margin-bottom:10px}
 
 <section class="foot">
   <div class="eyebrow">Notes</div>
-  <p>gpt-image-2.5-sunburst, both images at medium. Splash: images/generations, 1024×1024, E-0041's splash prompt. Sprites: images/edits, 1280×1024 (5×3 boxes of 256×341), the splash as the only input image, mini anime style, one trade with minimal props. Frames are cut from the cyan boxes and lined up on the feet and chest. One draw per merc. Earlier rounds are in this page's version history; the model comparison has its own page.</p>
+  <p>gpt-image-2.5-sunburst, both images at medium. Splash: images/generations, 1024×1024, E-0041's splash prompt. Sprites: images/edits, 1024×1024 (4 per row) or 1280×1024 (5 per row), boxes of 256×341, the splash as the only input image, mini anime style, minimal-prop trades. Frames are cut from the cyan boxes and lined up on the feet and chest. One draw per merc. Earlier rounds are in this page's version history; the model comparison has its own page.</p>
 </section>
 </div>
 <script>
 /*DATA*/
 const CH=['wolf','alch'];
-const LB={r8s:['idle 1','idle 2','walk (step)','walk (passing)','victory','hurt','trade 1 A','trade 1 B','trade 2 A','trade 2 B','rest 1','rest 2','wind-up','attack'],r8o:['idle 1','idle 2','walk (step)','walk (passing)','victory','rest 1','rest 2','wind-up','attack','hurt','work 1','work 2'],w2:['idle A','idle B','walk A (left)','walk B (right)','wind-up','attack','hurt','victory','work A','work B','rest'],
+const LB={r8f:['idle 1','idle 2','walk (step)','walk (passing)','victory','hurt','work 1','work 2','rest 1','rest 2','attack'],r8s:['idle 1','idle 2','walk (step)','walk (passing)','victory','hurt','trade 1 A','trade 1 B','trade 2 A','trade 2 B','rest 1','rest 2','wind-up','attack'],r8o:['idle 1','idle 2','walk (step)','walk (passing)','victory','rest 1','rest 2','wind-up','attack','hurt','work 1','work 2'],w2:['idle A','idle B','walk A (left)','walk B (right)','wind-up','attack','hurt','victory','work A','work B','rest'],
           w2p:['idle A','idle B','walk A (step)','walk B (passing)','wind-up','attack','hurt','victory','work A','work B','rest'],
           w3:['idle A','idle B','walk A (left step)','walk B (passing)','walk C (right step)','hurt','attack','victory','work A','work B','rest']};
 const SQ2={idle:[0,0,0,1,1,1],walk:[2,2,3,3],attack:[0,0,0,4,4,5,5,5,5],hurt:[0,0,0,6,6,6,6,0],victory:[0,0,0,7,7,7],rest:[10],work:[8,8,9,9]};
-const SQ={r8s:{idle:[0,0,0,1,1,1],walk:[2,2,3,3],victory:[0,0,0,4,4,4],hurt:[0,0,0,5,5,5,5,0],work:[6,6,7,7],work2:[8,8,9,9],rest:[10,10,10,11,11,11],attack:[0,0,0,12,12,13,13,13,13]},r8o:{idle:[0,0,0,1,1,1],walk:[2,2,3,3],victory:[0,0,0,4,4,4],rest:[5,5,5,6,6,6],attack:[0,0,0,7,7,8,8,8,8],hurt:[0,0,0,9,9,9,9,0],work:[10,10,11,11]},w2:SQ2,w2p:SQ2,w3:{idle:[0,0,0,1,1,1],walk:[2,2,3,3,4,4,3,3],attack:[0,0,0,0,6,6,6,6],hurt:[0,0,0,5,5,5,5,0],victory:[0,0,0,7,7,7],rest:[10],work:[8,8,9,9]}};
-const st={walk:'r8s',act:'walk',speed:1,size:'big',align:'anchor'};
-try{Object.assign(st,JSON.parse(localStorage.getItem('sst8')||'{}'))}catch(e){}if(!['r8s','r8o'].includes(st.walk))st.walk='r8s';
+const SQ={r8f:{idle:[0,0,0,1,1,1],walk:[2,2,3,3],victory:[0,0,0,4,4,4],hurt:[0,0,0,5,5,5,5,0],work:[6,6,7,7],rest:[8,8,8,9,9,9],attack:[0,0,0,0,10,10,10,10]},r8s:{idle:[0,0,0,1,1,1],walk:[2,2,3,3],victory:[0,0,0,4,4,4],hurt:[0,0,0,5,5,5,5,0],work:[6,6,7,7],work2:[8,8,9,9],rest:[10,10,10,11,11,11],attack:[0,0,0,12,12,13,13,13,13]},r8o:{idle:[0,0,0,1,1,1],walk:[2,2,3,3],victory:[0,0,0,4,4,4],rest:[5,5,5,6,6,6],attack:[0,0,0,7,7,8,8,8,8],hurt:[0,0,0,9,9,9,9,0],work:[10,10,11,11]},w2:SQ2,w2p:SQ2,w3:{idle:[0,0,0,1,1,1],walk:[2,2,3,3,4,4,3,3],attack:[0,0,0,0,6,6,6,6],hurt:[0,0,0,5,5,5,5,0],victory:[0,0,0,7,7,7],rest:[10],work:[8,8,9,9]}};
+const st={walk:'r8f',act:'walk',speed:1,size:'big',align:'anchor'};
+try{Object.assign(st,JSON.parse(localStorage.getItem('sst8')||'{}'))}catch(e){}if(!['r8f','r8s','r8o'].includes(st.walk))st.walk='r8f';
 const sprites=[],plates=[];
 function scaleOf(t,fig){return fig/D[t].fig}
 function place(o){
@@ -147,11 +148,11 @@ function place(o){
 }
 function build(){
   const host=document.getElementById('plates');
-  ['r8s','r8o'].forEach(w=>{
+  ['r8f','r8s','r8o'].forEach(w=>{
     const el=document.createElement('section');el.className='plate';el.dataset.walk=w;
     const T=c=>`mini-${c}-${w}`;
     const cost=(CH.reduce((n,c)=>n+D[T(c)].cost,0)/CH.length).toFixed(4);
-    el.innerHTML=`<div class="plate-head"><h2>${w==='r8s'?'Two trades, attack last (your layout)':'One wide trade'}</h2><div class="chips"><span class="tag">$${cost} a merc (splash + sprites)</span><span class="tag">gpt-image-2.5-sunburst</span></div></div>
+    el.innerHTML=`<div class="plate-head"><h2>${{r8f:'4 per row (1024×1024)',r8s:'5 per row, two trades, attack last (1280×1024)',r8o:'5 per row, one wide trade (1280×1024)'}[w]}</h2><div class="chips"><span class="tag">$${cost} a merc (splash + sprites)</span><span class="tag">gpt-image-2.5-sunburst</span></div></div>
       <div class="splashes">${CH.map(c=>`<div class="sp"><div class="imgs"><img alt="splash" data-new="${c}"></div><div class="cap">${c==='wolf'?'wolfkin':'alchemist'}: the splash (medium)</div></div>`).join('')}</div>
       <div class="scene"><div class="lane" aria-label="Fight lane"></div><div class="tiles"><div class="tile" title="Mining on a Mine tile"></div><div class="tile" title="Brewing on an Alchemy Lab tile"></div></div></div>
       <details><summary>The sprite sheets as drawn, and the frames</summary><div class="vt"><div class="sheet"></div><div class="strips"></div></div></details>`;

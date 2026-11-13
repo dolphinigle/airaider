@@ -17,7 +17,7 @@ for x in json.load(open(os.path.join(HERE, 'cost.json'))):
 D = {}
 for t, m in M.items():
     s, c, w = t.split('-')
-    raw = f'r8o-mini-{c}-medsplash' if w == 'r8o' else f'r8s-mini-{c}-medsplash-a'
+    raw = {'r8o': f'r8o-mini-{c}-medsplash', 'r8s': f'r8s-mini-{c}-medsplash-a', 'r8f': f'r8f-mini-{c}-medsplash-a'}[w]
     calls = [cost[f'r7-splash-{c}-med'], cost[raw]]
     D[t] = dict(m, f=[uri(os.path.join(FR, f'{t}-{i}.webp')) for i in range(len(m['frames']))], splash=uri(os.path.join(FR, f'{t}-splash.webp'), h=440),
                 sheet=uri(os.path.join(HERE, 'raw', raw + '.png'), 'JPEG', q=78, h=640), cost=round(sum(x['cost'] for x in calls), 4))
