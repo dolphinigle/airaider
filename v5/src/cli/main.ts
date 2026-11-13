@@ -33,7 +33,7 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli ailog [--n 20] [--full] [--provider haiku]   the AI call log (saves/ai-calls.jsonl)
        cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
        any command: --save path (default saves/cli.json) · --ai off|luna|sonnet|haiku|codex-luna|codex-sol (default off: the AI answers after each step)
-                    · --fights full (print every hit; by default a fight prints who falls and its result)`;
+                    · --fights full (print every action with its reason tags; by default a fight prints its start, the clock, who falls and its result table)`;
 
 function parseArgs(argv: string[]): { cmd: string; rest: string[]; flags: Record<string, string> } {
   const flags: Record<string, string> = {}, rest: string[] = [];
@@ -54,9 +54,9 @@ const save = (path: string, s: GameState): void => { mkdirSync(dirname(path), { 
 /** a choice by id, or by its 1-based list number */
 const find = (cs: Choice[], key: string): Choice | undefined => cs.find(c => c.id === key) ?? (/^\d+$/.test(key) ? cs[Number(key) - 1] : undefined);
 
-/** E-0039 playtest: a fight's every hit runs to ~150 lines; by default print only who falls and the result (`--fights full`: every hit). */
+/** E-0039 playtest: a fight's every action runs to ~60 lines; by default print its start, the clock, who falls and the result table (`--fights full`: every action). */
 let FULL_FIGHTS = false;
-const BLOW = new Set(['hit', 'heal', 'token']);
+const BLOW = new Set(['act', 'heal']); // D-0561 item 14: one line an action, with its reason tags (`--fights full`)
 const printEvent = (e: GameEvent): void => { if (!FULL_FIGHTS && BLOW.has(e.t)) return; const l = eventLine(e); if (l) console.log(l); };
 /**
  * One choice, then the AI's answers (--ai). X2 review: a reveal's result prints after the AI has settled, from the settled state,

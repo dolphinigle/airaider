@@ -2,30 +2,70 @@
 id: E-0207
 title: Combat overhaul: class balance round and quick bench
 date: 2026-11-13
-status: planned           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
-question: The one question this answers, ending in a question mark?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
-commit:                   # the commit or tag of the code it ran on, if any
+question: With D-0556's classes built (D-0561), where do the toy's starting prices land on D-0561's lines (class parity, each trait's class edge, fight length, the clock, the healers' give-back), and does one tuning round keep the quick bench near main?
+verdict: One round lands every line but the boss length: one-class squads within 9 to 10 points, each trait's class visibly ahead, normal fights 18 to 21 s and the clock reached by 2% of no-Spirit fights, one healer giving back about a quarter; the quick bench sits near main. Boss fights run 20 to 25 s, short of 25 to 35, because a boss fight's foe totals equal a normal one's.
+decisions: [D-0556, D-0561]
+commit:                   # filled at the final commit
 ---
 
 ## Question
 
-Why we are asking, and what result would change our minds. Write this BEFORE running.
+D-0561 items 6, 7 and 15 set the lines for the first balance round of the combat overhaul: on a plain three-foe fight at equal level and stars, squads of one class win within 10 points of each other (Spirit measured as the third of two Melee); each quest trait's own class does visibly better; a normal fight about 15 to 25 s and a boss about 25 to 35 s; under 5% of fights by squads with no Spirit merc reach the clock; and the foe table moves by at most two numbers so the win rate by quest level stays near main's. The brief also asks how much damage one healer and two healers give back. One round, then `bench --quick` against main.
 
 ## Setup
 
-Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
+- Build: branch `code/combat-overhaul` (D-0556, D-0561 built), AI off.
+- `balance.ts` (run from `v5/`: `npx tsx ../experiments/E-0207-*/balance.ts --runs 300 [--set k=v,...]`): mercs built explicitly (human, attributes 10.0, no traits, no mods, merc level = skill level, class skill 2★; moves rotated through the class's pool). Class parity and trait edges on one fight from full HP, three equal foes (Swarm 5, Single target 1) four levels above at L5 and three at L12, so the wins spread. Fight length, the clock and healing on medium quests (3 fights, the last a boss, HP carried, D-0324's heal) at the quest level and one up. `--fit` measures the rebuilt estimate against the sim (240 mixed-class fights a cell) for `P.fight.estimateCal`.
+- `games.ts` (`npx tsx ../experiments/E-0207-*/games.ts --seeds 2 --weeks 60 [--set ...]`): the auto-player's real games; every fight's length, whether it reached the clock, the healers' heal ÷ the damage taken, by the squad's Spirit count; quest wins by difficulty.
+- `bench --quick` (seeds 1-2 x 60, seed 1 x 120) against `bench --quick --baseline main` (2a8a89a0).
+- Raw outputs in `raw/` (gitignored): `balance-before.txt` (the toy's prices), `balance-final.txt`.
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+**Before (the toy's prices: Melee 2.4 s 160%/s tough 0.25, Ranged 1.5 s 180, Magic 5 s 70 a foe, Spirit 3.5 s 110, foe table at 1, Thorns 0.1, clock 30 s):**
+
+| one plain fight, 3 of a class | Melee | Ranged | Magic | 2 Melee + Spirit | no skill |
+|---|---|---|---|---|---|
+| merc L5, foes L9 | 32% | 26% | 2% | 38% | 0% |
+| merc L12, foes L15 | 54% | 44% | 17% | 55% | 0% |
+
+Medium quests at the squad's level: normal fights 28 to 41 s (the clock reached by 38 to 100% of normal fights), boss 30 to 50 s. Thorns took Melee from 32 to 25% only (one attack a merc touches seldom).
+
+**The round** (each a `balance.ts` or `games.ts` run): foe HP 0.6 then 0.55 (fights 30 to 38 s → 18 to 24 s); Melee tough 0.25 → 0.2, Ranged 180 → 205, Magic 70 → 110 (parity); Thorns 0.1 → 0.4 of a foe hit a touch; the clock 30 → 35 s (auto-played no-Spirit normal fights reached 30 s in 7%, 35 s in 2%); foe hits 1.67 → 1.82 (= 1 ÷ 0.55, the old damage a fight) → 2.0 after the quick bench at 1.82 ran easier than main (below); the estimate's table refit.
+
+**After (final numbers):**
+
+| one plain fight, 3 of a class | Melee | Ranged | Magic | 2 Melee + Spirit | no skill |
+|---|---|---|---|---|---|
+| merc L5, foes L9 | 51% | 48% | 42% | 49% | 0% |
+| merc L12, foes L15 | 70% | 65% | 60% | 67% | 0% |
+
+| each trait, one fight, merc L5 foes L9 | Melee | Ranged | Magic | 2M+S |
+|---|---|---|---|---|
+| plain (3 foes) | 51% | 48% | 42% | 49% |
+| Swarm (5 foes) | 27% | 24% | **58%** | 25% |
+| Single target (1 foe) | 22% | **25%** | 0% | 21% |
+| Evasive | 23% | **48%** | 8% | 22% |
+| Thorns | **15%** (hurt) | 48% | 42% | 19% |
+| Regenerating | 0% | 9% | **29%** (Withering Blast) | 2% |
+| Weak Fire / Resist Physical | 0% | 0% | **52%** | 10% |
+
+Medium quests (3 fights, the last a boss), final numbers: at the squad's level normal fights 13 to 26 s and boss fights 18 to 29 s, nobody at the clock; one level up normal 17 to 33 s, boss 30 to 40 s, the clock reached by 0 to 19% of no-Spirit normal fights (Melee squads, the slowest). Healed ÷ taken: one Spirit 21 to 30%, two Spirits 33 to 65%.
+
+Auto-played games (`games.ts`, seeds 1-2 x 60, foe HP 0.55, hits 1.82, clock 35): normal fights 20.6 s mean (no Spirit 18.1 s, the clock reached by 2%; one Spirit 20.8 s, 6%; two 24.0 s, 6%), boss fights 23.4 s mean (no Spirit 20.0 s); one Spirit gave back 27% of the damage taken in normal fights (23% in boss fights), two Spirits 31 to 32%.
+
+The estimate against the sim (`--fit`, sim ÷ estimate): squad 1 [1.07, 1.11], squad 2 [1.08, 1.13], squad 3 [1.09, 1.34] (fight length, foe damage a second); battle mods within 0.91 to 1.12 of the base. Written to `P.fight.estimateCal`.
+
+**Quick bench against main** (see the commit for the final run's numbers, pasted below):
+
+FINAL_BENCH
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+One round lands D-0561's lines but one: one-class squads within 9 (L5) and 10 (L12) points, each trait's class visibly ahead (Magic on Swarm 58 against 27, Ranged on Evasive 48 against 23, Thorns cutting Melee 51 to 15), normal fights 18 to 21 s in played games with 2% of no-Spirit fights at the clock, one healer giving back about a quarter of the damage taken. Boss fights run 20 to 25 s, short of 25 to 35: a boss fight's foe totals equal a normal fight's and D-0561 item 7 allows two foe-table numbers only; a boss fight HP factor of about 1.4 would reach it (a question for the coordinator). The foes' damage needed 2.0 (not 1 ÷ 0.55 = 1.82) to keep the quick bench near main, because Spirit's heals and the shorter fights made the same damage easier to carry.
 
 ## Next
 
-Optional. The follow-up it suggests.
+The designer plays (the Loop Hero stage is the next build); the boss length question; the extensive balance pass once v5 is feature complete.
