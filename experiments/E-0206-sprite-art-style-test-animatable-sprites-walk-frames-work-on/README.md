@@ -68,6 +68,16 @@ The designer, verbatim: "can you test making the spritesheet into three rows ins
 - **Hi-bit frames are shrunk to 96 px, so medium mostly improves the splash** for that style; mini anime keeps the extra detail in the sprites.
 - The medium alchemist at 2048x1024 drew a silhouette bystander in both work frames: E-0041's silhouette line invites one; drop it for work frames.
 
+## Control: leak or prompting (designer, 2026-11-13)
+
+The designer, verbatim: "ok first, are you sure the prompts are the same? because even for the splash only one, the two looks very different?" and "in particular we are creating basically two parts with very different artstyles so i want to see if the artsytle "leaks" or if it was your bad prompting that causes it."
+
+**The prompts were not the same.** gen3.mjs reused E-0041's sentences and style lines word for word, but (1) the splash-only prompt drops the sheet context and draws one figure on 1024x1536 instead of a 683x1024 panel; (2) the combined prompt adds the box layout, nine sprite lines and a "Sprites only:" style line; (3) today's reference sheets were drawn from older E-0041 versions (wolf at commit d5984212, 2026-11-02 22:48, as the "Wolfkin berserker"; alchemist from a7e8b978), and the specs were rewritten on 2026-11-04 (the wolf is now the "greatsword vanguard", a different persona, a new hurt line, the self-contained-cell lines).
+
+**Setup:** `gen-control.mjs`: E-0041's exact sheet prompt at its exact settings (generations, 2048x1024, low), frozen in `prompts-e41/`: the old versions rebuilt from git (`git show <commit>:experiments/E-0041-…/{prompt.mjs,units.mjs,specs/…}`, then `sheet({ who: subject(sp), … })`) and the current version. 4 calls, $0.035. The old wolf prompt cost exactly $0.0084, the same as E-0041's ledger, which confirms the rebuild is identical.
+
+**Result** (`samples/control-splash-wolf.jpg`, `samples/control-splash-alch.jpg`; left to right: today's, the old prompt rerun, the current prompt, combined hi-bit 2048x1024, combined mini 2048x1024, splash alone): rerunning the identical old prompt already changes the cape, harness, sword, coat and pose. The combined sheets' splashes keep the inked cel-shaded anime style: no pixel or chibi style is visible in them, and they differ from today's about as much as the rerun does. The splash alone looks shinier and more painted (one figure gets the whole canvas). n=1 per condition: this rules out a strong leak, not a subtle one.
+
 ## Verdict
 
 Round 1: every style is cheap and consistent enough to make the full roster (384 sheets, about $4.70 at low). Proposed pick: **hi-bit pixel** (adult proportions keep the builds, the pixel grid hides frame drift, cleanup is automatic); runner-up clean flat anime (`flat2`). The designer chooses; no decision until then.

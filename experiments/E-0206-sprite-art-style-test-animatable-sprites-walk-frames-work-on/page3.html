@@ -80,6 +80,13 @@ details[open] summary{margin-bottom:10px}
   <div class="ans"><div class="q">One call vs two</div><p>Two prompts (a splash, then the sprites) cost <b>$0.021</b> against $0.010 to $0.014 for one call. The sprite call can't see the splash, so outfit details drift between them. One call keeps the splash and sprites matched.</p></div>
 </section>
 
+
+<section class="ans" aria-label="Splash control" style="gap:10px">
+  <div class="q">Does the sprite style leak into the splash? (control, same 2048×1024 low)</div>
+  <p>Left to right: today's sheet; <b>the identical old prompt run again</b>; E-0041's current prompt (specs rewritten 11-04); my combined hi-bit sheet; my combined mini sheet; the splash alone at 1024×1536. A plain rerun already changes the cape, harness, sword and pose. The combined splashes keep the inked anime style, so <b>no visible leak</b>. The splash alone looks shinier and more painted because one figure gets the whole canvas. One draw per condition: this rules out a strong leak, not a subtle one.</p>
+  <div class="sheet"><img alt="wolf splash control" id="ctl-wolf"><img alt="alchemist splash control" id="ctl-alch"></div>
+</section>
+
 <div class="controls" role="toolbar" aria-label="Playback">
   <div class="seg" data-k="style"><span>Style</span>
     <button data-v="hibit" aria-pressed="true">Hi-bit pixel</button><button data-v="mini">Mini anime</button></div>
@@ -166,6 +173,7 @@ document.querySelectorAll('.seg').forEach(g=>{const k=g.dataset.k;
     if(String(st[k])===b.dataset.v){g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true')}
     b.addEventListener('click',()=>{st[k]=k==='speed'?+b.dataset.v:b.dataset.v;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
       try{localStorage.setItem('sst3',JSON.stringify(st))}catch(e){}layout()})})});
+document.getElementById('ctl-wolf').src=CTL.wolf;document.getElementById('ctl-alch').src=CTL.alch;
 build();requestAnimationFrame(frame);
 
 </script>

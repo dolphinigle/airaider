@@ -522,5 +522,53 @@
     "cost": 0.04186,
     "ms": 34948,
     "ok": true
+  },
+  {
+    "at": "2026-11-13T11:40:17.557Z",
+    "tag": "ctl-wolf-current",
+    "size": "2048x1024",
+    "quality": "low",
+    "status": 200,
+    "in": 1056,
+    "out": 132,
+    "cost": 0.00924,
+    "ms": 16205,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T11:40:18.388Z",
+    "tag": "ctl-alch-old-a7e8b978",
+    "size": "2048x1024",
+    "quality": "low",
+    "status": 200,
+    "in": 989,
+    "out": 132,
+    "cost": 0.0089,
+    "ms": 17012,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T11:40:24.546Z",
+    "tag": "ctl-alch-current",
+    "size": "2048x1024",
+    "quality": "low",
+    "status": 200,
+    "in": 1006,
+    "out": 132,
+    "cost": 0.00899,
+    "ms": 23155,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T11:40:25.213Z",
+    "tag": "ctl-wolf-old-d5984212",
+    "size": "2048x1024",
+    "quality": "low",
+    "status": 200,
+    "in": 896,
+    "out": 132,
+    "cost": 0.00844,
+    "ms": 23837,
+    "ok": true
   }
 ]
