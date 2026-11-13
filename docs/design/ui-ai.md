@@ -142,6 +142,7 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
   - Bottom row: walk A (mid-stride), walk B (passing), wind-up, a wide attack.
   - Walk, wind-up and attack sit on the bottom row because a sitting pose there let the row shrink, and the figures with it.
 - **Cutting (code):** each box is read from its own lines, so a drifted column doesn't matter. Frames line up on feet and chest. A sheet whose row heights miss by more than about 20 px is re-rolled (D-0565, E-0206).
+- **In the game (D-0571):** `scripts/cut-unit-v2.py` cuts a merc's two images into the D-0327 file names plus the new frames and faces, and lists the key in `unit-art.json` `v2`. The battle sprite and the Merc card play the frames by act (look.ts `mercPlay`). Speech bubbles show the face for the moment: quest stage before an encounter serious, after it happy; Reward win happy, loss serious; Report level-up happy. The two test mercs (`wolfkin-man/two-handed`, `human-woman/alchemy`) have it now.
 - **Where it is used:** a fixed set made once for the prototype and the offline game. The online AI game generates each merc's two images on demand with the same recipe (designer: "these images we just reuse for the prototype and theo ffline version. in the online ai version its created on demand"). Until the set is regenerated, the D-0319 sheets above stay in use.
 
 ### Made once and reused

@@ -154,3 +154,6 @@
 .wr-xpn { font: 700 var(--t-sm) var(--body); color: var(--gold); }
 .wr-xpc .rw-lvl { padding: 0 var(--s1); font-size: var(--t-xs, 11px); }
 .wr-xpsay { margin: var(--s2) 0 0; width: 100%; box-sizing: border-box; font-size: var(--t-xs, 11px); }
+/* D-0565: talking shows a face picked by the moment (ui.tsx Face mood) */
+.rw-say { display: flex; align-items: center; gap: var(--s1); }
+.rw-say .face { flex: none; width: 34px; height: 34px; }

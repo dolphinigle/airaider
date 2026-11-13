@@ -281,7 +281,7 @@ export function Report({ s, cs, send }: ScreenProps) {
       <Alerts s={s} />
       <XpStrip s={s} />
       {r.bubbles.length > 0 && (
-        <div className="talk">{r.bubbles.map((b, i) => <div key={i} className="bubble"><Face m={unitById(s, b.unit)} name={name(b.unit)} /><div><p><b>{name(b.unit)}</b> {b.line}</p></div></div>)}</div>
+        <div className="talk">{r.bubbles.map((b, i) => <div key={i} className="bubble"><Face m={unitById(s, b.unit)} name={name(b.unit)} mood={r.xp?.[b.unit]?.leveled || (r.skillUps ?? []).some(u => u.unit === b.unit) ? 'happy' : 'neutral'} /><div><p><b>{name(b.unit)}</b> {b.line}</p></div></div>)}</div>
       )}
       <Spotlight s={s} work={r.work} />
       {byBuilding.size > 0 && <div className="wr-work" data-testid="work-tiles">{[...byBuilding].map(([b, lines]) => <WorkTile key={b} s={s} name={b} lines={lines} />)}</div>}

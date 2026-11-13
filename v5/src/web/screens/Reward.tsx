@@ -11,7 +11,7 @@ import type { SkillName } from '../../engine/data';
 import { canLevelUp, levelNote, freePens, freeRooms, housingFull, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
-import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
+import { ChoiceBtn, Face, Profile, Poses, Splash, Stars } from '../ui';
 import { Rest } from './parts';
 import { LeanChips, TicketStar, BaseStar, UnitIcons } from '../icons';
 import type { ScreenProps } from './props';
@@ -127,7 +127,7 @@ function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
         {badges.map(b => <Badge key={b.kind} kind={b.kind} n={b.n} tip={b.tip} />)}
       </span>
       <Splash m={m} name={name} className="rw-splash" pose={dead ? 'hurt' : run.result === 'win' ? 'celebrate' : 'idle'} />
-      {say && <span className="rw-say" data-testid="reward-say" role="status" aria-label={`${name} says`}>{say}</span>}
+      {say && <span className="rw-say" data-testid="reward-say" role="status" aria-label={`${name} says`}><Face m={m} name={name} mood={run.result === 'win' ? 'happy' : 'serious'} />{say}</span>}
       <figcaption>
         <b className="rw-name">{name}</b>
         {m && !dead && <LevelLine s={s} m={m} />}

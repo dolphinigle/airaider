@@ -287,7 +287,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   const [result, setResult] = useState<Card | null>(null);   // the result card at a fight's end
   const [paused, setPaused] = useState(false);
   const [banner, setBanner] = useState('');
-  const [speech, setSpeech] = useState<{ unit: string; text: string } | null>(null);
+  const [speech, setSpeech] = useState<{ unit: string; text: string; moment?: 'before' | 'after' } | null>(null);
   const [log, setLog] = useState<Line[]>(() => (run0?.log ?? []).map((t, i) => ({ key: -i - 1, text: t })));
   const [nodeNow, setNodeNow] = useState(run0?.at ?? 0);
   const [ground, setGround] = useState(0);
@@ -428,7 +428,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
         switch (e.t) {
           case 'speech': {
             const t0 = c.ms; // reading time is not fight time (the fight's clock and Retreat skip it)
-            setSpeech({ unit: e.unit, text: e.line });
+            setSpeech({ unit: e.unit, text: e.line, moment: e.moment });
             say(e.text, 'ai');
             await sleep(Math.max(1000 * c.speed, 1800));
             setSpeech(null);
@@ -621,7 +621,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
         <div className="r-hud">{!ended && <Odds s={view} />}<Loot banked={loot} /></div>
         {actors.map(a => (
           <div key={a.id} data-unit={a.id} className={`actor ${a.side}${a.boss ? ' boss' : ''}${a.down ? ' down' : ''}${a.cls ? ` k-${a.cls.toLowerCase()}` : ''} pose-${a.pose}`} style={{ left: `${a.x}%`, cursor: a.side === 'merc' ? 'pointer' : undefined }} data-card={a.side === 'merc' ? a.id : undefined} onClick={a.side === 'merc' ? () => card.openUnit(a.id) : undefined}>
-            {speech?.unit === a.id && <div ref={fitSpeech} className="qspeech" role="status" aria-label={`${a.name} says`}><span>{speech.text}</span></div>}
+            {speech?.unit === a.id && <div ref={fitSpeech} className="qspeech" role="status" aria-label={`${a.name} says`}><Face m={a.merc} name={a.name} mood={speech.moment === 'before' ? 'serious' : 'happy'} /><span>{speech.text}</span></div>}
             {a.side !== 'prop' && <Tokens list={a.tokens} />}
             <span className="art">
               <span className="body">

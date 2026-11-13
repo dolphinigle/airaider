@@ -15,8 +15,8 @@ import {
   tenths, trainedLevel, unitStar, voiceExamples, wage, fighterView, type StarUpRow,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
-import { CLASS_IMG, SKILL_ICON, byId, mercImg, pct, r1, type Pose } from '../look';
-import { ChoiceBtn, Splash, type Send } from '../ui';
+import { CLASS_IMG, SKILL_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
+import { ChoiceBtn, Frames, Splash, type Send } from '../ui';
 import { StarRow, TraitIcon } from '../icons';
 import { AttrIcon } from '../AttrIcon';
 import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, ScreenHead, Slot, num, tip } from '../kit';
@@ -47,18 +47,26 @@ function traitLines(m: Merc, t: Merc['traits'][number], mor: { name: string; v: 
 // ------------------------------------------------------------ the splash column
 
 const POSES: Pose[] = ['idle', 'walk', 'attack', 'hurt', 'celebrate', 'work'];
+/** D-0565 art: every act playing (look.ts mercPlay), then the four faces. */
+const ACTS: [Act, string][] = [['idle', 'Idle'], ['walk', 'Walk'], ['attack', 'Attack'], ['hurt', 'Hurt'], ['celebrate', 'Victory'], ['serious', 'Serious'], ['leisure', 'Leisure'], ['rest', 'Rest'], ['work', 'Work']];
+const MOODS: [Mood, string][] = [['neutral', 'Neutral'], ['happy', 'Happy'], ['serious', 'Serious'], ['shocked', 'Shocked']];
 /** The splash; the six poses play as a small idle loop in its corner, and a tap shows them as a strip. */
 function Art({ m }: { m: Merc }) {
   const [strip, setStrip] = useState(false);
-  const has = !!mercImg(m, 'idle');
+  const has = !!mercImg(m, 'idle'), v2 = mercPlay(m, 'idle');
   return (
     <div className="mc-art">
       <button type="button" className="mc-splash" aria-pressed={strip} aria-label={`${m.name}: show the poses`} disabled={!has} onClick={() => setStrip(x => !x)}
         {...tip(has ? [m.name, 'Tap for the poses'] : [m.name])}>
         <Splash m={m} name={m.name} className="mc-splashimg" />
-        {has && <span className="mc-loop" aria-hidden="true">{POSES.map((p, i) => <img key={p} className="cell" src={mercImg(m, p)!} alt="" style={{ animationDelay: `${i * 1.2}s` }} />)}</span>}
+        {has && !v2 && <span className="mc-loop" aria-hidden="true">{POSES.map((p, i) => <img key={p} className="cell" src={mercImg(m, p)!} alt="" style={{ animationDelay: `${i * 1.2}s` }} />)}</span>}
+        {v2 && <span className="mc-loop v2" aria-hidden="true"><Frames play={v2} alt="" /></span>}
       </button>
-      {has && strip && <div className="mc-strip">{POSES.map(p => <img key={p} className="cell" src={mercImg(m, p)!} alt={p} {...tip([p])} />)}</div>}
+      {has && strip && !v2 && <div className="mc-strip">{POSES.map(p => <img key={p} className="cell" src={mercImg(m, p)!} alt={p} {...tip([p])} />)}</div>}
+      {v2 && strip && <div className="mc-strip v2">
+        {ACTS.map(([a, label]) => <span key={a} className={`mc-act${a === 'attack' ? ' wide' : ''}`} {...tip([label])}><Frames play={mercPlay(m, a)!} alt={label} /></span>)}
+        {MOODS.map(([md, label]) => <img key={md} className="face big" src={mercFace(m, md)!} alt={label} {...tip([label])} />)}
+      </div>}
     </div>
   );
 }

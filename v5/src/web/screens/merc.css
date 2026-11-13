@@ -140,3 +140,10 @@
   .mc-attrs { gap: var(--s1); }
   .mc-skills { grid-template-columns: minmax(0, 1fr); }
 }
+/* D-0565 art: the corner loop and the strip play look.ts mercPlay frames (ui.tsx Frames), stacked, one visible. */
+.mc-loop.v2 img { opacity: 1; animation: none; }
+.mc-strip.v2 { align-items: flex-end; }
+.mc-act { position: relative; display: block; height: calc(var(--face-md) * 1.6); width: calc(var(--face-md) * 1.6 * 341 / 512); }
+.mc-act img { position: absolute; left: 0; bottom: 0; height: 100%; width: auto; }
+.mc-strip.v2 .face.big { height: var(--face-md); width: var(--face-md); }
+.mc-act.wide { width: calc(var(--face-md) * 1.6 * 683 / 512); }

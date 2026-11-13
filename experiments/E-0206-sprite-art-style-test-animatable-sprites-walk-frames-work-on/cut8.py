@@ -13,13 +13,13 @@ import os, glob, json, numpy as np
 from PIL import Image
 from scipy import ndimage
 from scipy.cluster.vq import kmeans2, vq
-HERE = os.path.dirname(os.path.abspath(__file__)); RAW = os.path.join(HERE, 'raw'); OUT = os.path.join(RAW, 'frames8')
+HERE = os.path.dirname(os.path.abspath(__file__)); RAW = os.path.join(HERE, 'raw'); OUT = os.environ.get('OUT') or os.path.join(RAW, 'frames8')
 os.makedirs(OUT, exist_ok=True)
 NAMES_BY = {'r12': ['idleA', 'idleB', 'leisure', 'restA', 'restB', 'serious', 'hurt', 'victory', 'workA', 'workB', 'walkA', 'walkB', 'windup', 'attack'], 'r12s': ['idleA', 'idleB', 'leisure', 'restA', 'restB', 'serious', 'hurt', 'victory', 'workA', 'workB', 'walkA', 'walkB', 'windup', 'attack'], 'r11s': ['idleA', 'idleB', 'serious', 'restA', 'restB', 'walkA', 'walkB', 'leisure', 'victory', 'hurt', 'workA', 'workB', 'windup', 'attack'], 'r10s': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'serious', 'hurt', 'leisure', 'workA', 'workB', 'restA', 'restB', 'windup', 'attack'], 'r10': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'serious', 'hurt', 'leisure', 'workA', 'workB', 'restA', 'restB', 'windup', 'attack'], 'r8c': ['idleA', 'idleB', 'victory', 'workA', 'walkA', 'walkB', 'hurt', 'workB', 'restA', 'restB', 'windup', 'attack'], 'r8f': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'hurt', 'workA', 'workB', 'restA', 'restB', 'attack'], 'r8s': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'hurt', 'trade1A', 'trade1B', 'trade2A', 'trade2B', 'restA', 'restB', 'windup', 'attack'], 'r8o': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'restA', 'restB', 'windup', 'attack', 'hurt', 'workA', 'workB'], 'w2p': ['idleA', 'idleB', 'walkA', 'walkB', 'windup', 'attack', 'hurt', 'victory', 'workA', 'workB', 'rest'], 'w2': ['idleA', 'idleB', 'walkA', 'walkB', 'windup', 'attack', 'hurt', 'victory', 'workA', 'workB', 'rest'],
             'w3': ['idleA', 'idleB', 'walkA', 'walkB', 'walkC', 'hurt', 'attack', 'victory', 'workA', 'workB', 'rest']}
 NAMES = NAMES_BY['w2']
 PIX = {'hibit': (96, 48)}  # true-pixel figure height, palette size
-SMOOTH_FIG = 200            # smooth styles: frames saved so the figure is about this tall
+SMOOTH_FIG = int(os.environ.get('FIG', 200))            # smooth styles: frames saved so the figure is about this tall
 
 BG = np.array([250.0, 6.0, 247.0])
 def key(rgb):
@@ -61,9 +61,10 @@ for c in ['wolf', 'alch']:
 FINAL_ONLY = bool(os.environ.get('FINAL_ONLY'))
 if FINAL_ONLY: JOBS = []
 REFS = {e['tag']: e.get('ref') for e in json.load(open(os.path.join(HERE, 'cost.json'))) if e.get('ok')}
+ONLY = set(filter(None, os.environ.get('ONLY', '').split(',')))  # v5/scripts/cut-unit-v2.py cuts just its sheets
 for p in sorted(glob.glob(os.path.join(RAW, 'final-sprites-*.png'))):
     t = os.path.basename(p)[:-4]; ref = REFS.get(t)
-    if not ref: continue
+    if not ref or (ONLY and t not in ONLY): continue
     crop = os.path.join(RAW, 'crop-' + ref)
     if not os.path.exists(crop): Image.open(os.path.join(RAW, ref)).convert('RGB').crop((6, 6, 762, 1018)).save(crop)
     cid, rest = t[len('final-sprites-'):].split('-', 1)

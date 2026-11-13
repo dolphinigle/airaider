@@ -38,6 +38,32 @@ export const mercImg = (m: Pick<Merc, 'skills' | 'traits'> | undefined, pose: Po
   const k = m ? artKey(m) : null;
   return k ? `img/units/${k}-${pose}.webp` : null;
 };
+/** D-0565/D-0569 art (unit-art.json "v2", cut by scripts/cut-unit-v2.py): the same file names as above, plus the second frames, the
+ * wind-up, serious, leisure, rest and three more faces. The frames a pose plays, in order (D-0565 to D-0567): idle, walk, work and
+ * rest loop their two frames; victory alternates with idle A; serious and leisure are held; the attack plays the wind-up, then holds
+ * the blow; hurt is held (the stage already shows idle before it). */
+export type Act = Pose | 'serious' | 'leisure' | 'rest';
+export type Mood = 'neutral' | 'happy' | 'serious' | 'shocked';
+const V2 = new Set<string>((UNIT_ART as { v2?: string[] }).v2 ?? []);
+const PLAYS: Record<Act, { f: string[]; ms: number; loop: boolean }> = {
+  idle: { f: ['idle', 'idle-b'], ms: 520, loop: true }, walk: { f: ['walk', 'walk-b'], ms: 210, loop: true },
+  work: { f: ['work', 'work-b'], ms: 420, loop: true }, rest: { f: ['rest', 'rest-b'], ms: 750, loop: true },
+  celebrate: { f: ['idle', 'celebrate'], ms: 420, loop: true }, attack: { f: ['windup', 'attack'], ms: 140, loop: false },
+  hurt: { f: ['hurt'], ms: 0, loop: false }, serious: { f: ['serious'], ms: 0, loop: false }, leisure: { f: ['leisure'], ms: 0, loop: false },
+};
+/** A unit's frames for an act, with the frame time and whether it loops; null without v2 art (the screen keeps mercImg's one pose). */
+export const mercPlay = (m: Pick<Merc, 'skills' | 'traits'> | undefined, act: Act): { src: string[]; ms: number; loop: boolean } | null => {
+  const k = m ? artKey(m) : null;
+  if (!k || !V2.has(k)) return null;
+  const p = PLAYS[act];
+  return { src: p.f.map(f => `img/units/${k}-${f}.webp`), ms: p.ms, loop: p.loop };
+};
+/** A unit's face for a moment (D-0565: neutral the base card; happy a quest success or level-up; serious a boss or lost Morale;
+ * shocked a failed check or botched job). Art without the four faces shows its one face. */
+export const mercFace = (m: Pick<Merc, 'skills' | 'traits'> | undefined, mood: Mood = 'neutral'): string | null => {
+  const k = m ? artKey(m) : null;
+  return k ? `img/units/${k}-face${mood !== 'neutral' && V2.has(k) ? '-' + mood : ''}.webp` : null;
+};
 /** A foe family's sheet (D-0310, D-0323): a boss wears its family's -boss sheet; no splash, celebrate or work cells, so those show idle.
  * 'face' is the 256px head crop of the idle cell (scripts/cut-foe-faces.py), for the quest posters. */
 export const foeImg = (family: string, pose: Pose | 'face', boss = false): string =>

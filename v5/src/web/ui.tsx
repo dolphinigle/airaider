@@ -2,12 +2,12 @@ import { voiceExamples } from '../engine/index';
 // Shared GUI pieces: faces (image or initials), stars, skill chips, splash panels, battle sprites and the silhouette, HP bars and choice buttons.
 // Pure rendering: every button sends a listed choice (D-0201).
 
-import { useState, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import type { Choice, Merc } from '../engine/types';
 import { isBattleSkill, type SkillName } from '../engine/data';
 import { SkillStar, StarRow, type StarSize } from './icons';
 import { tip, type TipLines } from './kit/tip';
-import { BATTLE_CM, SKILL_ICON, SPLASH_CM, initials, mercImg, postureFactor, unitCm, type Pose } from './look';
+import { BATTLE_CM, SKILL_ICON, SPLASH_CM, initials, mercFace, mercImg, mercPlay, postureFactor, unitCm, type Act, type Mood, type Pose } from './look';
 
 export type Send = (c: Choice) => void;
 
@@ -18,8 +18,8 @@ export function Stars({ n, size = 'sm', tip }: { n: number; size?: StarSize; tip
 
 /** A square face: the head crop of its fixed-set sheet (D-0320, D-0327), initials while it has none or the file is missing; thralls in the warn tone.
  * Its tip (kit/tip.ts): the name, then "Away on the quest" when away; `title` replaces the first line. */
-export function Face({ m, name, away, big, title }: { m?: Merc; name?: string; away?: boolean; big?: boolean; title?: string }) {
-  const n = m?.name ?? name ?? '?', src = mercImg(m, 'face'), [bad, setBad] = useState('');
+export function Face({ m, name, away, big, title, mood }: { m?: Merc; name?: string; away?: boolean; big?: boolean; title?: string; mood?: Mood }) {
+  const n = m?.name ?? name ?? '?', src = mercFace(m, mood), [bad, setBad] = useState('');
   const cls = `face${m?.thrall ? ' cap' : ''}${away ? ' away' : ''}${big ? ' big' : ''}`;
   const t = tip([title ?? n, !title && away && 'Away on the quest']);
   return src && bad !== src ? <img className={cls} src={src} alt={n} {...t} onError={() => setBad(src)} /> : <span className={cls} role="img" {...t}>{initials(n)}</span>;
@@ -71,10 +71,27 @@ export function Silhouette({ name, tone, pose }: { name: string; tone: 'merc' | 
 
 /** A battle sprite (D-0327): a box one narrow cell wide, its height the stage's sprite height × the unit's cm ÷ BATTLE_CM. The image
  * stands on its bottom left corner, so a double-wide pose (attack) reaches right past the box and the body stays put; the silhouette until it has art. */
-export function Sprite({ m, pose, name }: { m?: Merc; pose: Pose; name?: string }) {
-  const src = mercImg(m, pose);
-  if (!src) return <Silhouette name={m?.name ?? name ?? '?'} tone={m?.thrall ? 'cap' : 'merc'} pose={pose} />;
-  return <span className="spr" style={{ ['--k' as string]: unitCm(m) / BATTLE_CM }}><img className="cell" src={src} alt={m?.name ?? name ?? ''} /></span>;
+export function Sprite({ m, pose, name }: { m?: Merc; pose: Act; name?: string }) {
+  const play = mercPlay(m, pose), src = mercImg(m, pose === 'serious' || pose === 'leisure' || pose === 'rest' ? 'idle' : pose);
+  if (!src) return <Silhouette name={m?.name ?? name ?? '?'} tone={m?.thrall ? 'cap' : 'merc'} pose={pose as Pose} />;
+  return <span className="spr" style={{ ['--k' as string]: unitCm(m) / BATTLE_CM }}>
+    {play ? <Frames play={play} alt={m?.name ?? name ?? ''} /> : <img className="cell" src={src} alt={m?.name ?? name ?? ''} />}
+  </span>;
+}
+
+/** D-0565 to D-0567: a v2 unit's frames for one act (look.ts mercPlay), all loaded and stacked so a swap never flickers; a loop
+ * cycles them, a one-shot (the attack) steps through once and holds the last. Reduced motion holds the first frame of a loop. */
+export function Frames({ play, alt, className = 'cell' }: { play: { src: string[]; ms: number; loop: boolean }; alt: string; className?: string }) {
+  const [i, setI] = useState(0), key = play.src.join('|');
+  useEffect(() => {
+    setI(0);
+    const n = play.src.length;
+    if (n < 2 || (play.loop && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    let k = 0;
+    const t = window.setInterval(() => { k++; if (!play.loop && k >= n - 1) { setI(n - 1); window.clearInterval(t); } else setI(k % n); }, play.ms);
+    return () => window.clearInterval(t);
+  }, [key]); // eslint-disable-line react-hooks/exhaustive-deps
+  return <>{play.src.map((s, j) => <img key={s} className={className} src={s} alt={j === i ? alt : ''} style={j === i ? undefined : { visibility: 'hidden' }} />)}</>;
 }
 
 export function HpBar({ hp, max, foe }: { hp: number; max: number; foe?: boolean }) {
