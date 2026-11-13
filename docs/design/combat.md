@@ -99,7 +99,7 @@ Mod count odds by star (sketch): 1★ 0/1 at 50/50; 1½★ 0/1/2 at 20/65/15; 2�
 ## Styles
 
 - **The style is flavour, no rule** (D-0556 item 13c, version 4; lists D-0576): the engine deals three from the class's list, the AI picks one and names the exact weapon or school in a few words.
-  - Melee: Two-handed heavy, Two-handed graceful, Polearm, Weapon and shield, Dual wield, Single weapon, Unarmed, Natural weapons / Transformation (D-0579: dealt to every race, a mid-fight transformation for non-beastfolk, D-0578), Unorthodox.
+  - Melee: Two-handed heavy, Two-handed graceful, Polearm, Weapon and shield, Dual wield, Single weapon, Unarmed, Natural weapons, Unorthodox.
   - Ranged: Bow, Crossbow, Throwing, Firearm, Unorthodox.
   - Magic: Fire, Frost, Lightning, Dark, Elemental, Blood, Unorthodox.
   - Spirit: Fae, Holy, Nature, Faith, Draconic, Animal companion, Unorthodox.
