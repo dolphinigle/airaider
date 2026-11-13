@@ -127,10 +127,8 @@ const IDLE_B = 'the same stance breathing in: the chest heaved up, the shoulders
 // The walk: a step and a passing frame give two leg outlines; naming a leg (left/right, near/far) drew the same stride twice (rounds 4, 7).
 // Each walk item names the weapon: without that the greatsword wolf walked unarmed on 13 of 15 sheets; with it he is armed on 6 of 6.
 const STEP = 'step: mid-stride walking to the right, the legs spread wide apart, the character\'s left leg in front, reaching forward with the heel down, and the other leg stretched back on its toes, the arms swinging opposite to the legs';
-// E-0211: the old passing line ("the near knee lifted and bent") drew a high marching knee, and the stand-in template passed it on (designer: "the
-// walking one in particular we want it to be absolutely correct, because thats the one the ai likely will copy"). The passing pose of a walk
-// cycle: the standing leg straight under the body, the free foot only just off the ground, swinging past the standing leg at mid-shin height.
-const PASSING = 'passing: walking to the right, the standing leg straight under the body and carrying the weight, the other foot lifted only a little off the ground and swinging forward past the standing leg at about mid-shin height, its knee only slightly bent (a walk, not a march or a knee raise), the body at its highest, the arms hanging close to the sides';
+// E-0211: tried a mid-shin passing line; the designer prefers the lifted knee ("the original wak is better imo where his legs is lifted"), so the original stands.
+const PASSING = 'passing: walking to the right, the legs together under the body, the far leg straight and carrying the weight, the near knee lifted and bent as that foot passes forward, the body at its highest, the arms close to the sides';
 const WINDUP = 'the moment before the attack in box 14, the weapon or arm drawn back';
 // Art rule: hurt is sexy but safe for work, and the only torn pose (E-0041).
 const hurtTears = sp => sp.gender === 'man'

@@ -1,17 +1,8 @@
 {
- "_why": "E-0211 calibration by eye on head crops of the 185 cm template (hair top to chin, target ~68 px): idle 83 -> x0.82, victory 75 -> x0.9, kneeling work 77 -> x0.9, rest/windup/attack 65 -> x1.03-1.04; the walk pair x1.1 (drawn with smaller heads). use: single redrawn figures replacing library boxes (victory sword level above the head, idle tip at head height) so a 2 m merc fits a 2.2 m box.; the high-quality walk pair (walk-pick.png, sword low) is drawn with ~17% bigger heads -> x0.94; victory x0.97",
- "W0": 0.94,
- "W1": 0.94,
+ "_why": "E-0211 unarmed stand-in (raw/lib-v1). use: the V-sign victory (designer: 'change the victory pose so his fingers form a V therefore its exceeding the yellow line, to give the ai example that exceeding yellow line is fine for non head'). Standing poses are scaled head-top-to-line; the others take the serious figure's scale. A12 wind-up and A13 attack x0.93 (about 6% bigger heads than the standing figures; the attack burst near the box edge). Walk: the library's own A10/A11 frames.",
  "use": {
-  "A7": "victoryh-1",
-  "A0": "idleh-2"
+  "A7": "victoryv-1"
  },
- "A0": 0.82,
- "A7": 0.97,
- "B0": 0.9,
- "B1": 0.9,
- "A3": 1.03,
- "A4": 1.03,
- "A12": 1.04,
- "A13": 1.04
+ "A12": 0.93,
+ "A13": 0.93
 }

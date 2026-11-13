@@ -6,6 +6,8 @@
 import sys, json, os, numpy as np
 from PIL import Image, ImageDraw
 here = os.path.dirname(os.path.abspath(__file__))
+# the unarmed stand-in library (designer: "lets use the non sword version of the guy"; "the one in lib-v1 is great, just fix that")
+LIB = 'lib-v1'
 id, out = sys.argv[1], sys.argv[2]
 SC = float(sys.argv[sys.argv.index('--scale') + 1]) if '--scale' in sys.argv else 1.0
 sp = json.load(open(os.path.join(here, 'trial-specs.json')))[id]; p = sp['poses']
@@ -26,7 +28,7 @@ def boxes(img):
         out += [(vl[c][1] + 1, y0, vl[c + 1][0], y1) for c in range(len(vl) - 1) if vl[c + 1][0] - vl[c][1] > 60]
     return out
 def figs(name):
-    img = Image.open(os.path.join(here, 'raw', 'lib', f'sheet-{name}.png')).convert('RGBA'); res = []
+    img = Image.open(os.path.join(here, 'raw', LIB, f'sheet-{name}.png')).convert('RGBA'); res = []
     for (x0, y0, x1, y1) in boxes(img):
         c = img.crop((x0 + 3, y0 + 3, x1 - 3, y1 - 3)); a = np.asarray(c).astype(int)
         bg = ((a[..., 0] > 170) & (a[..., 2] > 170) & (a[..., 1] < 110)) | ((a[..., 2] > 150) & (a[..., 1] > 100) & (a[..., 2] - a[..., 0] > 50))
@@ -38,7 +40,7 @@ A, B = figs('A'), figs('B')
 CAL = json.load(open(os.path.join(here, 'calib.json')))  # per-figure size corrections, set by eye (calib-strip.py)
 # walk frames from the dedicated walk pair (raw/lib/walk-2.png, picked by eye: a natural stride, the passing foot at mid-shin), scaled so
 # the passing frame stands at the full height (its pseudo box height makes unit / bh = cm * ppc / passing height)
-wimg = Image.open(os.path.join(here, 'raw', 'lib', 'walk-pick.png')).convert('RGBA'); wa = np.asarray(wimg).astype(int)
+wimg = Image.open(os.path.join(here, 'raw', LIB, 'walk-2.png')).convert('RGBA'); wa = np.asarray(wimg).astype(int)
 wkey = (wa[..., 0] > 170) & (wa[..., 2] > 170) & (wa[..., 1] < 110); wcols = runs((~wkey).sum(0) > 2)
 wcols = [c for c in wcols if c[1] - c[0] > 30]; assert len(wcols) == 2, wcols
 wm = np.asarray(wimg).copy(); wm[..., 3] = np.where(wkey, 0, 255); wcut = Image.fromarray(wm); WALK = []
@@ -51,7 +53,7 @@ ref, ref_bh = B[7]  # E-0211 calibration: full height is a straight standing pos
 # single redrawn figures (raw/lib/<name>.png, one figure on magenta) replacing library boxes, e.g. {"A7": "victoryh-1"}: scaled so the
 # figure's hair top to feet equals the straight-standing B7 (a calib factor adjusts bent stances)
 def single(name):
-    im = Image.open(os.path.join(here, 'raw', 'lib', name + '.png')).convert('RGBA'); a = np.asarray(im).astype(int)
+    im = Image.open(os.path.join(here, 'raw', LIB, name + '.png')).convert('RGBA'); a = np.asarray(im).astype(int)
     key = (a[..., 0] > 170) & (a[..., 2] > 170) & (a[..., 1] < 110); ys, xs = np.where(~key)
     m = np.asarray(im).copy(); m[..., 3] = np.where(key, 0, 255); f = Image.fromarray(m).crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1))
     r, g, b = a[..., 0], a[..., 1], a[..., 2]
@@ -67,18 +69,15 @@ for box, name in CAL.get('use', {}).items():
 STOCK = (185 / cm) ** 0.5
 A = [(f, bh / CAL.get('A%d' % (0 if i == 1 and 'A0' in CAL.get('use', {}) else i), 1)) for i, (f, bh) in enumerate(A)]  # per-figure head-size corrections (calib.json)
 B = [(f, bh / CAL.get('B%d' % i, 1)) for i, (f, bh) in enumerate(B)]
-pick = list(A)  # box i -> sheet A box i
-if has(p['leisure'], 'sitting', 'seated'): pick[2] = B[2]
-if has(r['pose'], 'standing', 'leaning'): pick[3], pick[4] = B[3], B[4]
-if has(p['serious'], 'crouch'): pick[5] = B[5]
-if has(p['hurt'], 'one knee', 'knocked down', 'kneel'): pick[6] = B[6]
-if has(p['victory'], 'arms crossed', 'arms folded', 'folded'): pick[7] = B[7]
-if has(w['pose'], 'kneeling'): pick[8], pick[9] = B[0], B[1]
-elif has(w['pose'], 'sitting', 'seated'): pick[8], pick[9] = A[3], A[4]
-pick[10], pick[11] = (WALK[0], wbh / CAL.get('W0', 1)), (WALK[1], wbh / CAL.get('W1', 1))
-if has(wd_, 'kneeling'): pick[12] = B[12]
-if has(at, 'kneeling'): pick[13] = B[12]
-elif has(at, 'beam', 'spell', 'flung out') and not has(at, 'lunge'): pick[13] = B[13]
+pick = list(A)  # box i -> sheet A box i (designer: "sheet A in general is better": no sheet B posture swaps)
+# Height rule (designer: "the line should be the HEIGHT of the character. 2m = 2m tall character"): every standing pose is scaled so its
+# hair top touches the line exactly; the other poses take the straight-standing serious figure's scale (with the head-size factors).
+def hair_top(f):
+    a = np.asarray(f).astype(int); r, g, b, al = a[..., 0], a[..., 1], a[..., 2], a[..., 3]
+    hair = (al > 0) & (r > 70) & (r < 175) & (g > 40) & (g < 125) & (b < 95) & (r - b > 45) & (r > g)
+    return np.where(hair.sum(1) >= 3)[0][0]
+STAND = {0, 1, 2, 5, 7, 8, 9, 10, 11}  # sheet A's standing figures: idle, leisure, serious, victory, work, walk
+sf, sbh = A[5]  # the straight-standing serious figure sets the scale of the non-standing poses
 W, H, BOX_CM = 1280, 1024, 220; NARROW = W / 5; LW = max(1, round(1 / SC))
 CYAN, MAG, YEL = (0, 255, 255), (255, 0, 255), (255, 255, 0)
 im = Image.new('RGB', (W, H), MAG); d = ImageDraw.Draw(im); rh = H / 3; k = 0
@@ -89,7 +88,9 @@ for row in range(3):
     for wd in widths:
         x0, x1 = round(x), round(x + wd) - 1
         d.rectangle((x0, y0, x1, y1), outline=CYAN, width=(2 if SC == 1 else LW))
-        f, bh = pick[k]; s = unit / bh
+        f, bh = pick[k]
+        if k in STAND: s = cm * ppc / (f.height - hair_top(f))  # head top on the line
+        else: s = (cm * ppc / (sf.height - hair_top(sf))) * sbh / bh  # the serious figure's scale, head-size factors kept
         f = f.resize((max(1, round(f.width * s * STOCK)), max(1, round(f.height * s))), Image.LANCZOS)
         cx = round(x0 + wd / 2) if f.width < wd * 0.75 or wd == NARROW else round(x0 + 6 + f.width / 2)
         im.paste(f, (min(max(cx - f.width // 2, x0 + 4), x1 - 4 - f.width), ground - f.height), f)
