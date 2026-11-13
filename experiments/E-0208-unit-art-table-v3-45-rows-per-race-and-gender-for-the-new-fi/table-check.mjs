@@ -50,6 +50,16 @@ for (const t of files) {
   console.log(t, p.length ? `${p.length} problem(s)` : 'ok'); for (const x of p) console.log('  ' + x);
   bad += p.length ? 1 : 0;
 }
+// rule 7: one key's archetype family in at most 2 of a gender's 6 races
+const byGender = {};
+for (const t of fs.readdirSync(path.join(here, 'table')).filter(f => f.endsWith('.json')).map(f => f.replace(/\.json$/, ''))) {
+  let rows; try { rows = JSON.parse(fs.readFileSync(path.join(here, 'table', t + '.json'), 'utf8')); } catch { continue; }
+  if (!Array.isArray(rows)) rows = rows.rows;
+  const g = t.split('-')[1];
+  for (const r of rows) ((byGender[g] ??= {})[`${r.key}|${r.archetype_family}`] ??= []).push(t.split('-')[0]);
+}
+const spread = Object.entries(byGender).flatMap(([g, m]) => Object.entries(m).filter(([, v]) => v.length > 2).map(([k, v]) => `${g}: ${k.replace('|', ' is ')} in ${v.length} races (${v.join(', ')})`));
+if (spread.length) { console.log('one key, one archetype family in more than 2 races:'); for (const x of spread) console.log('  ' + x); bad++; }
 const dup = Object.entries(twists).filter(([k, v]) => k && v.length > 1);
 if (dup.length) { console.log('twists repeated word for word:'); for (const [k, v] of dup) console.log(`  "${k}": ${v.join(', ')}`); bad++; }
 process.exit(bad ? 1 : 0);
