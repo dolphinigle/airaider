@@ -66,7 +66,7 @@ The estimate against the sim (`--fit`, sim ÷ estimate): squad 1 [1.07, 1.11], s
 | rungs at week 60 | 24, 26 | 27, 29 |
 | quests taken, win (easy / medium / hard) | 36 100%, 52 90%, 29 90% | 25 96%, 56 88%, 37 95% |
 | board odds wk 41-80 (easy / medium / hard) | 93 / 75 / 38% | 74 / 63 / 31% |
-| quest gold a week, wk 31-60 | 459 | 688 |
+| quest gold a week, wk 31-60 | 628 (an earlier draft of this record read main's 1 x 120 figure, 459, here) | 688 |
 | deaths | 2 (1 a run) | 2 (1 a run) |
 | seed 1 x 120: rungs at 120 | 36 | 42 |
 | quests taken, win | 65 98%, 45 93%, 5 100% | 35 97%, 53 92%, 29 97% |
@@ -91,7 +91,7 @@ The coordinator ruled a third number: every foe's HP in a boss fight × 1.4 (`P.
 | rungs at week 60 | 24, 26 | 23, 16 |
 | quests taken, win (easy / medium / hard) | 36 100%, 52 90%, 29 90% | 31 94%, 68 93%, 19 89% |
 | board odds wk 41-80 (easy / medium / hard) | 93 / 75 / 38% | 93 / 75 / 27% |
-| quest gold a week, wk 31-60 | 459 | 490 (+7%) |
+| quest gold a week, wk 31-60 | 628 | 490 (−22%) |
 | deaths | 2 | 1 |
 | seed 1 x 120: rungs at 120 | 36 | 38 (+6%) |
 | quests taken, win | 65 98%, 45 93%, 5 100% | 38 95%, 55 95%, 25 84% |
@@ -99,7 +99,7 @@ The coordinator ruled a third number: every foe's HP in a boss fight × 1.4 (`P.
 | deaths | 0 | 1 |
 | pass lines, stalls | all pass, no stall | all pass, no stall |
 
-Deaths per 100 weeks 0.8 on both runs (main 1.7 and 0). Not raised to 2.1: quest gold and rungs sit inside 15% of main on the coordinator's line (the 2 x 60 gold, the rungs at 120). Missed: the first rung lands in week 5 on seed 1 (line: by week 4); seed 2 drops to 16 rungs at 60 (40% of its mercs Morale-walled).
+Deaths per 100 weeks 0.8 on both runs (main 1.7 and 0). Not raised to 2.1 (the 2 x 60 gold was read against main's 1 x 120 figure, 459, at the time: against main's 2 x 60 figure, 628, it sat 22% under, and the 1 x 120 run 37% over; the rungs at 120 within 6%). Missed: the first rung lands in week 5 on seed 1 (line: by week 4); seed 2 drops to 16 rungs at 60 (40% of its mercs Morale-walled).
 
 ## Follow-up: solo fights in weeks 1 to 8
 
@@ -141,6 +141,68 @@ Before, every move ran long solo (Quick Shots 6 to 12% at the clock, Guarded Str
 | Improvised Strike | 1.5 | 50.3 → 43.7 | 82% → 55% | 59% → 89% |
 
 After the fix, at or under about 5%: Quick Shots, Heavy Shot, Double Shot and Finishing Shot (4½★); 6 to 15%: Quick Strikes, Counter Strike, Double and Finishing Shot (1½★), Staggering Shot, Quick Blasts, Blast at 4½★; well over: Guarded Strike (24 to 29%), Furious Strike (20 to 23%), Cleaving Strike (15 to 21%), Blast at 1½★ (23%), Withering Blast (30 to 41%), Staggering Blast (41 to 53%) and the plain hit (55%, half strength by design). The rest is the low-%/s moves whose rule pays in a squad (a guard, a cleave, a push, a no-heal) and Magic alone (no Tough in front); the coordinator's option b (each such move's %/s) would bring them under, one number a move; not done here (one number).
+
+## Follow-up: the clock later (the coordinator's ruling)
+
+The coordinator kept the squad-1 factor at 1, ruled out re-pricing the squad moves for solo play (a move whose rule pays in a squad being slow alone is the design), and moved the clock, which only exists to end healing stalls: normal fights 35 → 45 s, boss fights 45 → 60 s, 6% a second unchanged.
+
+Solo fights on the week-1 quests (`solo.ts`, as above), with the clock at 45 / 60 s:
+
+| move | ★ | mean s | reach the clock (45 / 60 s) | won |
+|---|---|---|---|---|
+| Guarded Strike | 4.5 | 30.6 | 11% | 98% |
+| Guarded Strike | 1.5 | 34.2 | 14% | 98% |
+| Cleaving Strike | 4.5 | 26.6 | 8% | 97% |
+| Cleaving Strike | 1.5 | 29.5 | 8% | 97% |
+| Quick Strikes | 4.5 | 21.9 | 3% | 98% |
+| Quick Strikes | 1.5 | 24.7 | 5% | 98% |
+| Counter Strike | 4.5 | 20.1 | 3% | 98% |
+| Counter Strike | 1.5 | 23.5 | 4% | 98% |
+| Furious Strike | 4.5 | 28.4 | 8% | 98% |
+| Furious Strike | 1.5 | 31.3 | 10% | 98% |
+| Quick Shots | 4.5 | 16.5 | 1% | 99% |
+| Quick Shots | 1.5 | 18.6 | 2% | 98% |
+| Heavy Shot | 4.5 | 20.0 | 1% | 99% |
+| Heavy Shot | 1.5 | 21.5 | 2% | 98% |
+| Double Shot | 4.5 | 19.0 | 2% | 98% |
+| Double Shot | 1.5 | 22.0 | 3% | 98% |
+| Finishing Shot | 4.5 | 19.9 | 1% | 99% |
+| Finishing Shot | 1.5 | 22.5 | 2% | 98% |
+| Staggering Shot | 4.5 | 24.1 | 3% | 98% |
+| Staggering Shot | 1.5 | 28.0 | 6% | 98% |
+| Blast | 4.5 | 22.3 | 8% | 96% |
+| Blast | 1.5 | 27.6 | 15% | 93% |
+| Staggering Blast | 4.5 | 40.0 | 26% | 84% |
+| Staggering Blast | 1.5 | 47.0 | 40% | 74% |
+| Quick Blasts | 4.5 | 18.5 | 4% | 98% |
+| Quick Blasts | 1.5 | 22.3 | 7% | 97% |
+| Withering Blast | 4.5 | 32.5 | 19% | 90% |
+| Withering Blast | 1.5 | 37.9 | 25% | 82% |
+| Improvised Strike | 4.5 | 44.4 | 34% | 90% |
+| Improvised Strike | 1.5 | 44.4 | 34% | 90% |
+
+At or under about 5%: every Ranged move but Staggering Shot at 1½★ (6%), Quick Strikes, Counter Strike, Quick Blasts at 4½★. Over: Guarded Strike 11 to 14%, Furious Strike 8 to 10%, Cleaving Strike 8%, Blast 8 to 15%, Quick Blasts at 1½★ 7%, Withering Blast 19 to 25%, Staggering Blast 26 to 40%, the plain hit 34%; every row but Staggering Blast, Withering Blast and the plain hit wins 93%+.
+
+Auto-played games (`games.ts`, seeds 1-2 x 60, clock 45 / 60 s): normal fights 21.7 s mean, the clock reached by 2% (no Spirit 19.8 s, 1%; one Spirit 24.1 s, 3%; two Spirits 17.9 s, 0%, 5 fights); boss fights 31.4 s mean, 4% (no Spirit 28.8 s, 2%; one Spirit 34.9 s, 8%; two 24.1 s, 0%, 3 fights). One Spirit gives back 18% of the damage taken in normal fights, 14% in boss fights. Quests won: easy 100%, medium 90%, hard 96%.
+
+Quick bench against main, final (squad-1 factor 1, boss-fight HP × 1.4, clock 45 / 60 s):
+
+| | main (2a8a89a0) | final |
+|---|---|---|
+| first rung (seeds 1, 2) | wk 2, wk 2 | wk 2, wk 2 |
+| rungs at week 60 | 24, 26 | 15, 29 |
+| rungs at week 120 (seed 1) | 36 | 35 |
+| gold in a week, median over seeds, at weeks 5 / 10 (all sources) | 46 / 76 | 92 / 55 |
+| quest gold a week, wk 1-30 (2 x 60) | 200 | 199 |
+| quest gold a week, wk 31-60 (2 x 60 / 1 x 120) | 628 / 459 | 546 / 453 |
+| quest gold a week, wk 91-120 (1 x 120) | 507 | 673 |
+| quests taken, win, 2 x 60 (easy / medium / hard) | 36 100%, 52 90%, 29 90% | 35 100%, 59 90%, 24 96% |
+| quests taken, win, 1 x 120 | 65 98%, 45 93%, 5 100% | 36 100%, 55 87%, 27 93% |
+| deaths per 100 weeks (2 x 60 / 1 x 120) | 1.7 / 0 | 0.8 / 0 |
+| stalls | longest no-progress run 1 wk | longest no-progress run 1 wk; seed 1 three big droughts and 35% of mercs Morale-walled (15 rungs at 60) |
+| pass lines | all pass | all pass |
+
+The bench has no weeks 1-10 quest gold line; the medians table's weekly gold (all sources) stands in. Not tuned further (the coordinator's ruling).
 
 ## Verdict
 
