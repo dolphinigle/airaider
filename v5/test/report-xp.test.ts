@@ -14,7 +14,7 @@ import { autoPick } from '../src/cli/policy';
 
 /** The auto-player plays until the base of week `week`, End week not yet pressed. */
 function planAt(week: number): GameState {
-  let s = newGame({ seed: 7 });
+  let s = newGame({ seed: 2 }); // E-0207's squad-1 factor moved seed 7's opening: its week-3 fixture held no fresh bars
   for (let i = 0; i < 2000 && !(s.week === week && s.phase === 'plan' && s.screen.name === 'base'); i++) s = step(s, autoPick(s, choices(s))!.cmd).state;
   return s;
 }
