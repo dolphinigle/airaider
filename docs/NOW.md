@@ -63,6 +63,7 @@
       - blends allowed ("bad boy tsundere");
       - one lusty woman per race; the dragonkin is a lusty sadist with an always-flushed face ("its staple in gacha", "her face should be like blushing ... all the way"); three lecher men are openly thirsty;
       - adults only ("no lolis, no underage whatsoever"), but shy and blushing are fine on adults ("whats wrong with that?").
+  - **Colors (2026-11-14):** `color-check.mjs` passes: no similar three-color combinations within a table or across the races of a gender; single colors may repeat (designer: "color scheme combination*", "its fine for some to be more common than others individually"). 177 rows recolored; scarce colors and pastels brought in.
   - **NEXT, step 2: pose writing** for all 540 rows, in E-0206 `prompt-final.mjs` `SPEC_FIELDS` slots, following `pose-writer-rules.md` in full:
     - every pose names the feet;
     - narrow-box poses fit one cell, with long weapons upright;
