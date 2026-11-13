@@ -23,6 +23,10 @@ for t, m in M.items():
 OLD = {c: uri(os.path.join(IMG, 'units', d + '-splash.webp'), h=440) for c, d in [('wolf', 'wolfkin-man/two-handed'), ('alch', 'human-woman/alchemy')]}
 A = {'ground': uri(os.path.join(IMG, 'ground.jpg'), 'JPEG', q=80), 'tileWolf': uri(os.path.join(IMG, 'tiles', 'mine-stone.jpg'), 'JPEG', q=85),
      'tileAlch': uri(os.path.join(IMG, 'tiles', 'alchemylab-potion.jpg'), 'JPEG', q=85)}
+def raw(p, mime):
+    return f'data:{mime};base64,' + base64.b64encode(open(p, 'rb').read()).decode()
+R6 = {'r6-splash': uri(os.path.join(HERE, 'samples', 'r6-splash-models.jpg'), 'JPEG', q=80), 'r6-sprites': uri(os.path.join(HERE, 'samples', 'r6-sprites-models.jpg'), 'JPEG', q=80),
+      'r6-gif-s': raw(os.path.join(HERE, 'raw', 'r6-gpt-image-2.6-sunburst-gif-low-f4.gif'), 'image/gif'), 'r6-gif-f': raw(os.path.join(HERE, 'raw', 'r6-gpt-image-2.6-flare-gif-low-f4.gif'), 'image/gif')}
 tpl = open(os.path.join(HERE, 'page4.html')).read()
-out = tpl.replace('/*DATA*/', 'const D=' + json.dumps(D) + ';const OLD=' + json.dumps(OLD) + ';const A=' + json.dumps(A) + ';')
+out = tpl.replace('/*DATA*/', 'const D=' + json.dumps(D) + ';const OLD=' + json.dumps(OLD) + ';const A=' + json.dumps(A) + ';const R6=' + json.dumps(R6) + ';')
 open(sys.argv[1], 'w').write(out); print('wrote', round(len(out) / 1e6, 2), 'MB', len(D), 'sheets')

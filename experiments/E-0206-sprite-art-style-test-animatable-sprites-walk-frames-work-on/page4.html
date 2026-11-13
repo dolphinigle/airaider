@@ -81,6 +81,25 @@ details[open] summary{margin-bottom:10px}
   <div class="ans"><div class="q">Work: wide vs narrow</div><p>With props this small, narrow work boxes still read. The wolf's pickaxe swing gets cramped, and the alchemist hardly changes. Switch <em>Work boxes</em> below to compare them on the tiles.</p></div>
 </section>
 
+
+<section class="ans" aria-label="New models" style="gap:10px">
+  <div class="q">Round 6: the newer GPT Image models (same prompts, wolf, measured 2026-11-13)</div>
+  <div style="overflow-x:auto"><table style="border-collapse:collapse;font-variant-numeric:tabular-nums;min-width:640px">
+    <thead><tr><th style="text-align:left;padding:4px 12px 4px 0">Model</th><th style="text-align:right;padding:4px 10px">splash low</th><th style="text-align:right;padding:4px 10px">splash medium</th><th style="text-align:right;padding:4px 10px">sprites low*</th><th style="text-align:right;padding:4px 10px">sprites medium*</th><th style="text-align:right;padding:4px 0 4px 10px">two calls, 384 mercs</th></tr></thead>
+    <tbody>
+      <tr><td style="padding:4px 12px 4px 0">gpt-image-2 (today)</td><td style="text-align:right;padding:4px 10px">$0.0083 (196 tok)</td><td style="text-align:right;padding:4px 10px">$0.055 (1756)</td><td style="text-align:right;padding:4px 10px">$0.021</td><td style="text-align:right;padding:4px 10px">~$0.066</td><td style="text-align:right;padding:4px 0 4px 10px">low $11 · medium ~$46</td></tr>
+      <tr><td style="padding:4px 12px 4px 0"><b>gpt-image-2.5</b> Sunburst / Flare</td><td style="text-align:right;padding:4px 10px">$0.0083 (196)</td><td style="text-align:right;padding:4px 10px"><b>$0.0155 (439)</b></td><td style="text-align:right;padding:4px 10px">$0.021</td><td style="text-align:right;padding:4px 10px"><b>$0.028</b></td><td style="text-align:right;padding:4px 0 4px 10px">low $11 · <b>medium $17</b></td></tr>
+      <tr><td style="padding:4px 12px 4px 0">gpt-image-2.6 Sunburst / Flare</td><td style="text-align:right;padding:4px 10px">$0.027 (824)</td><td style="text-align:right;padding:4px 10px">$0.046 (1449)</td><td style="text-align:right;padding:4px 10px">$0.040</td><td style="text-align:right;padding:4px 10px">–</td><td style="text-align:right;padding:4px 0 4px 10px">low $26</td></tr>
+    </tbody></table></div>
+  <p class="cap">* The sprite sheet is drawn with the splash supplied (1,024 image input tokens, about $0.008 of each sprite price). Sunburst and Flare cost the same within a version. The gpt-image-2 medium sprites figure is an estimate (the measured medium text-only sheet plus the reference). The 2.6 GIF (4 frames, 512×512, low) costs $0.026.</p>
+  <p>Splashes, top row low, bottom row medium; left to right: gpt-image-2, 2.5 Sunburst, 2.5 Flare, 2.6 Sunburst, 2.6 Flare.</p>
+  <div class="sheet"><img alt="splash by model" id="r6-splash"></div>
+  <p>Sprite sheets (round 5's mini 3-frame-walk prompt, low): gpt-image-2, 2.5 Sunburst, 2.5 Flare / 2.6 Sunburst, 2.6 Flare.</p>
+  <div class="sheet"><img alt="sprites by model" id="r6-sprites"></div>
+  <p>gpt-image-2.6 animated GIF output, a 4-frame walk from the splash (left Sunburst, right Flare). Both ignored the magenta background.</p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><img alt="2.6 sunburst gif" id="r6-gif-s" style="width:256px;height:256px;image-rendering:auto"><img alt="2.6 flare gif" id="r6-gif-f" style="width:256px;height:256px"></div>
+</section>
+
 <div class="controls" role="toolbar" aria-label="Playback">
   <div class="seg" data-k="style"><span>Style</span>
     <button data-v="hibit" aria-pressed="true">Hi-bit pixel</button><button data-v="mini">Mini anime</button></div>
@@ -159,5 +178,6 @@ document.querySelectorAll('.seg').forEach(g=>{const k=g.dataset.k;
     if(String(st[k])===b.dataset.v){g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true')}
     b.addEventListener('click',()=>{st[k]=k==='speed'?+b.dataset.v:b.dataset.v;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
       try{localStorage.setItem('sst4',JSON.stringify(st))}catch(e){}layout()})})});
+for(const k in R6){const e=document.getElementById(k);if(e)e.src=R6[k]}
 build();requestAnimationFrame(frame);
 </script>

@@ -128,6 +128,25 @@ Round 4's walk failed: the "near leg / far leg" wording still drew the same leg 
 - **OpenAI prompting guidance:** labelled sections in a fixed order (scene → subject → details → constraints), "Image 1: … Image 2: …" roles for each input and how they interact, invariants repeated on every call, multi-panel images described "Panel 1: …, Panel 2: …".
 - **Newer models:** gpt-image-2.5 (Sunburst, Flare; snapshot 2026-09-08) and gpt-image-2.6 (Sunburst for detail and precise edits, Flare for speed), same token prices as measured here ($5/M text in, $8/M image in, $30/M image out), quality up to xhigh/max, a `complexity` parameter on 2.6; one forum user says 2.5 Sunburst "is much better at this". **gpt-image-2.6 can output an animated GIF** (`output_format: "gif"`, `frame_count` 2-16, `frame_duration_ms`), also from the edits endpoint with reference images; per-GIF cost is not published.
 
+## Round 6: the newer models, prices measured (designer, 2026-11-13)
+
+The designer, verbatim: "you can test the new models in particular the prices."
+
+**Setup:** `node gen6.mjs <model> <splash|sprites|gif> [quality] [frames]`, models gpt-image-2.5-sunburst, gpt-image-2.5-flare, gpt-image-2.6-sunburst, gpt-image-2.6-flare (all callable on this account). Prompts verbatim from the gpt-image-2 runs: splash = `raw/r3-splash-wolf-1024x1024-a.txt` (generations, 1024x1024); sprites = `raw/r5-mini-wolf-w3.txt` (edits, 1024x1024, the gpt-image-2 splash draw a supplied); gif = a short walk-loop prompt in `gen6.mjs` (edits, the same splash, `output_format: gif`, 4 frames, 200 ms, 512x512, 2.6 only). 15 calls, $0.43. Usage is logged raw in cost.json; dollars use the published rates ($5/M text in, $8/M image in, $30/M image out, the same for 2, 2.5 and 2.6).
+
+**Result** (`samples/r6-splash-models.jpg`, `samples/r6-sprites-models.jpg`, `samples/r6-gpt-image-2.6-*-gif-frames.jpg`):
+
+| model | splash 1024 low | splash 1024 medium | sprites low (splash supplied) | sprites medium | two calls x 384, low / medium |
+|---|---|---|---|---|---|
+| gpt-image-2 | 196 tok, $0.0083 | 1756 tok, $0.055 | $0.021 | ~$0.066 (est.) | $11 / ~$46 |
+| gpt-image-2.5 (Sunburst = Flare) | 196 tok, $0.0083 | **439 tok, $0.0155** | $0.021 | **$0.028** (Sunburst) | $11 / **$17** |
+| gpt-image-2.6 (Sunburst = Flare) | 824 tok, $0.027 | 1449 tok, $0.046 | $0.040 | - | $26 / - |
+
+- Sunburst and Flare cost the same within a version; Flare is faster (2.6: 10-13 s against 25-46 s).
+- All four new models draw the square splash at least as well as gpt-image-2 at the same quality; 2.6 is the most polished.
+- All models drew round 5's step/passing walk frames with distinct leg outlines (round 5 not yet shown to the designer).
+- gpt-image-2.6 GIFs (4 frames, $0.026): both ignored the magenta background (red, grey); Flare's frames read as a real walk cycle with the legs swapping.
+
 ## Verdict
 
 Round 1: every style is cheap and consistent enough to make the full roster (384 sheets, about $4.70 at low). Proposed pick: **hi-bit pixel** (adult proportions keep the builds, the pixel grid hides frame drift, cleanup is automatic); runner-up clean flat anime (`flat2`). The designer chooses; no decision until then.
