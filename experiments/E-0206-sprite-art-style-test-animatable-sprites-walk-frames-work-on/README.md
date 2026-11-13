@@ -5,8 +5,8 @@ date: 2026-11-13
 status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Which sprite style, drawn by gpt-image-2 from a merc's kept splash, gives animatable frames (3-frame walk, 2-frame work, attack wind-up and strike) that read at fight and tile size?
-verdict: Two square low calls per merc (a 1024x1024 splash, then a 1024x1024 boxed sprite sheet with that splash supplied, $0.028 a merc) give the designer's preferred splash and matching sprites; round 4's frame set (2 idle, 2 walk, hurt, victory, wide attack, 2 work with minimal props) holds in hi-bit and mini; style and wide vs narrow work are the designer's pick
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Accepted recipe (D-0563): gpt-image-2.5 Sunburst, a 1024x1024 low splash then a 1024x1024 medium boxed mini-anime sprite sheet with the splash supplied ($0.036 a merc); a walk of mid-stride + passing frames animates, left/right leg wording draws the same stride twice
+decisions: [D-0563]             # decisions it led to or proposed, e.g. [D-0005]
 commit: 934089c9
 ---
 
@@ -148,6 +148,18 @@ Artifact (prices + samples): https://claude.ai/artifact/AavibShMUaQoiroX6kVpjE (
 - All four new models draw the square splash at least as well as gpt-image-2 at the same quality; 2.6 is the most polished.
 - All models drew round 5's step/passing walk frames with distinct leg outlines (round 5 not yet shown to the designer).
 - gpt-image-2.6 GIFs (4 frames, $0.026): both ignored the magenta background (red, grey); Flare's frames read as a real walk cycle with the legs swapping.
+
+## Round 7: gpt-image-2.5 Sunburst, both mercs (designer, 2026-11-13)
+
+The designer, verbatim: "ok i think we can do gpt 2.5 low for splash and medium for sprites for now. pls try with both wolf and alch and show me the results in the artifact.", "(sunburst looks better btw. whats the diff?)", "wait wait no, pls test first: does sunburst works with only two sprites for walk?", "ok how about this then, do only two poses for walk, but one is mid stride, one is the "passing"".
+
+**Setup:** `gen7.mjs` (from gen5): `gpt-image-2.5-sunburst`; `splash <char>` = generations, 1024x1024, low, E-0041's splash prompt; `sprites <char> <w2|w2p|w3>` = edits, 1024x1024, medium, that splash supplied, round 5's mini prompt with the fixed work specs, narrow work, a rest frame. w2: walk A "the character's left leg in front", walk B the right leg (the designer's wording) plus a wind-up; w2p: walk A the left step, walk B passing, plus a wind-up; w3: left step, passing, right step. 2 splashes + 6 sheets, $0.186. `cut7.py`, `build7.py` + `page7.html` (published to the sprite style artifact).
+
+**Result** (`samples/r7-*-splash-w2-w3.jpg`, `samples/r7-walk-frames.jpg`, `samples/r7-walk-w2p.jpg`):
+- Left/right steps (w2) came out as the same stride twice for both mercs (the overlay of A and B nearly coincides); so did w3's two steps (A and C).
+- Mid-stride + passing (w2p) gives clearly different leg outlines for both mercs: the walk animates with a bob instead of sliding.
+- Splash $0.0082-0.0083, sprite sheet $0.0279-0.0284: $0.036 a merc.
+- The wolf's greatsword reaches the box edges in most frames of the w2p sheet; the alchemist's rest pose sits close to its box edges.
 
 ## Verdict
 

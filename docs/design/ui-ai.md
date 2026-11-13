@@ -129,6 +129,12 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
 - **Unit art is a fixed set** (D-0327, superseding D-0316): one sheet per race × gender × top skill (372) plus 12 foe sheets, made once from E-0041's reviewed specs and shipped. A merc or captive shows the sheet of its race, gender and highest-star skill, in every AI mode; a game never generates unit images.
 - **A cutter** keys the magenta (each sheet's own shade), gives each part to the splash or its cell, and moves every pose onto one ground line and centre line so the UI scales and swaps them together (D-0319).
 
+### Characters: the next recipe (D-0563, accepted 2026-11-13; the set is not yet regenerated)
+
+- **Two calls a merc, about $0.036, model `gpt-image-2.5-sunburst`:** a 1024x1024 `low` splash (`images/generations`, E-0041's splash prompt), then a 1024x1024 `medium` sprite sheet (`images/edits`) with that splash as its only input image (D-0563).
+- **Sprite sheet:** mini anime style, cyan-outlined boxes in 3 rows of 4 units. Top row: idle A, idle B, walk A (mid-stride), walk B (passing). Middle row: wind-up, a wide attack, hurt. Bottom row: victory, two narrow work frames with minimal props (the tool and at most one small object), resting. The code cuts the boxes and lines frames up on feet and chest (D-0563, E-0206).
+- **Where it is used:** a fixed set made once for the prototype and the offline game; the online AI game generates each merc's two images on demand with the same recipe (designer: "these images we just reuse for the prototype and theo ffline version. in the online ai version its created on demand"). Until the set is regenerated, the D-0319 sheets above stay in use.
+
 ### Made once and reused
 
 - **Buildings:** one call per building, `gpt-image-2`, `low`, 1024x1024, a 2x2 sheet of its four tiers (tier 1 top left to tier 4 bottom right), RimWorld-like from straight above, roofless, full bleed; about $0.008 a building, $0.31 for all 39. A fixed set for every game; a tile shows its current tier's panel (D-0317).
