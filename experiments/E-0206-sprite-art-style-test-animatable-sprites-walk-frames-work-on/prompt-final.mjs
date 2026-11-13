@@ -132,7 +132,7 @@ const PASSING = 'passing: walking to the right, the legs together under the body
 const WINDUP = 'the moment before the attack in box 14, the weapon or arm drawn back';
 // Art rule: hurt is sexy but safe for work, and the only torn pose (E-0041).
 const hurtTears = sp => sp.gender === 'man'
-  ? `sexy but safe for work: any garment over his chest bursts and rips open to show his ${sp.furry === true ? 'furry ' : sp.furry === 'scales' ? 'scaled ' : ''}chest; if he is bare-chested, his straps, wraps and belts tear instead; more tears on sleeves, pant legs and outer layers, and the crotch stays covered`
+  ? `sexy but safe for work: any garment over his chest bursts and rips open to show his ${sp.furry === true ? 'furry ' : sp.furry === 'scales' ? 'scaled ' : ''}chest; if he is bare-chested, his straps, cords and wraps tear instead, and the belt that holds up his lower garment stays fastened; more tears on sleeves, pant legs and outer layers, and the crotch stays covered`
   : 'sexy but safe for work: rips on sleeves, hems, the midriff, thighs and outer layers, and the bust and hips stay fully covered';
 // FIXED: minimal props. The game stands these sprites on a building tile that already shows the room.
 const PROPS = 'The leisure, rest and work boxes show only the character, what they hold and at most one small object: the game places them on a building tile that brings the furniture and the room.';

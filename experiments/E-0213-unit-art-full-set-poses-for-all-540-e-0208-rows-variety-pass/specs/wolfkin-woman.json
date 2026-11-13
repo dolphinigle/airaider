@@ -492,7 +492,7 @@
   },
   "poses": {
    "splash": "springing sideways across the panel in a high leaping cut, the longsword swept up the panel's diagonal in both hands, her tail streaming behind, a big bright grin at the viewer",
-   "idle": "light on the balls of her feet with her feet apart, the longsword held upright in one hand by her side, blade pointing up, the other hand loose, a bright grin to the right",
+   "idle": "light on the balls of her feet with her feet apart, the longsword held low in one hand by her side, the blade angled down and back past her heel, the other hand loose, a bright grin to the right",
    "windup": "side-on with her front foot forward and knees bent, the longsword drawn back in both hands at her hip, its point angled ahead to the right, ready to lunge",
    "attack": "a long lunging thrust to the right, her back leg straight, the longsword driven out at full reach in both hands, a bright streak at its point ending inside the box",
    "hurt": "skidding back onto her rear foot, the longsword held upright before her to block, one eye squeezed shut, a yelp, the doublet's sleeve and a breeches leg torn",
@@ -1266,12 +1266,12 @@
   },
   "poses": {
    "splash": "feet a stride apart and standing tall, the long musket held diagonally across her hips in both hands, the bayonet angled down toward her front boot, the coat tails swinging, a calm level stare at the viewer",
-   "idle": "standing with her feet apart, the musket held upright against her right side, its butt in her right palm at the hip, the bayonet pointing straight up, the left arm loose",
-   "windup": "kneeling on one knee, raising the musket from low-ready to her cheek, the bayonet angled down to the right",
+   "idle": "standing with her feet apart, the musket carried at the trail in her right hand at the hip, slanted with the bayonet forward and down, the left arm loose, a cool look to the right",
+   "windup": "kneeling on one knee, the musket held steeply upright at port arms across her chest, about to bring it to her cheek, eyes on the right",
    "attack": "kneeling on one knee on the left, the musket shouldered and fired level to the right, a flash at the pan and a long plume of white smoke ending inside the box",
-   "hurt": "knocked back onto her rear foot, the musket held upright before her, jaw clenched without a sound, a coat sleeve and a crossbelt torn, the cap knocked askew between her ears",
+   "hurt": "knocked back onto her rear foot, the musket held diagonally across her body to block, jaw clenched without a sound, a coat sleeve and a crossbelt torn, the cap knocked askew between her ears",
    "victory": "standing at ease with her feet apart, the musket grounded upright beside her, wiping the powder smoke off her cheek with the back of her glove, one ear flicking, a level stare",
-   "serious": "feet planted, the musket upright in front of her, driving the ramrod down the barrel with one hand, dark eyes narrowed to the right",
+   "serious": "feet planted, the musket's butt grounded by her right boot and the barrel slanted away from her, driving a short ramrod down the barrel with one hand, dark eyes narrowed to the right",
    "leisure": "standing at ease with her feet apart, the musket leaning upright beside her, reading one folded letter from home, a rare soft look",
    "rest": {
     "pose": "sitting on the ground with her legs stretched straight out together, the musket leaning upright against her shoulder, back straight, eyes closed, perfectly still",
@@ -1280,7 +1280,7 @@
    },
    "work": {
     "trade": "Smithing",
-    "pose": "standing with her feet apart, the musket held upright before her, filing the fixed bayonet's edge with a small file",
+    "pose": "standing with her feet apart, the musket held diagonally across her body, the bayonet at chest height, filing its edge with a small file",
     "a": "the file at the bayonet's base",
     "b": "drawn to its point, a steady look"
    }

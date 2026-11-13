@@ -17234,5 +17234,167 @@
   "before": "standing with one boot forward, holding a glowing red-hot blade out toward the viewer in the tongs, the forging hammer hanging from her other hand, her face to the viewer but her eyes sliding away, a proud flushed grin",
   "new": "standing with one boot forward, holding a glowing red-hot blade out to the side in the tongs, the forging hammer hanging from her other hand, her face to the viewer but her eyes sliding away, a proud flushed grin",
   "why": "coordinator: pointed at the viewer foreshortens"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "dragonkin-man/polearm",
+  "path": "poses.idle",
+  "before": "feet apart with his back straight, the halberd resting upright against his right shoulder, its butt in his right palm at the hip, his left hand resting on the sash, chin raised to the right",
+  "new": "feet apart with his back straight, the halberd held at a steep slant in his right hand, its butt trailing beside his right boot and its head by his left shoulder, his left hand resting on the sash, chin raised to the right",
+  "why": "coordinator (context-free read): a polearm lifted by the butt with the head straight up crosses the box top; the walk copies this carry"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "dragonkin-man/draconic",
+  "path": "poses.idle",
+  "before": "feet planted wide, the greatsword held upright at his right side by the grip with the blade pointing up, the small ghostly ancestor dragon perched on his wing pauldron, a stern stare right",
+  "new": "feet planted wide, the greatsword held point-down at his right side by the grip, its tip near his boot, the small ghostly ancestor dragon perched on his wing pauldron, a stern stare right",
+  "why": "coordinator: a greatsword lifted by the grip blade-up crosses the box top"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "human-man/two-handed-graceful",
+  "path": "poses.idle",
+  "before": "standing relaxed with his feet a stride apart, the zweihander held upright at his side in one light hand by the grip, the flame blade pointing up, his other hand tucked behind his back, a calm look to the right",
+  "new": "standing relaxed with his feet a stride apart, the zweihander held point-down at his side in one light hand by the grip, the flame blade angled back behind his heel, his other hand tucked behind his back, a calm look to the right",
+  "why": "coordinator: a zweihander lifted by the grip blade-up crosses the box top"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "human-man/firearm",
+  "path": "poses.idle",
+  "before": "feet apart, the musket held upright at shoulder arms against his right side, its butt in his right palm at the hip, the left thumb hooked in the sash by the pistols, a lazy smirk to the right",
+  "new": "feet apart, the musket carried at the trail in his right hand at the hip, slanted with the muzzle forward and down, the left thumb hooked in the sash by the pistols, a lazy smirk to the right",
+  "why": "coordinator: a musket at shoulder arms lifted off the ground crosses the box top"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "wolfkin-woman/two-handed-graceful",
+  "path": "poses.idle",
+  "before": "light on the balls of her feet with her feet apart, the longsword held upright in one hand by her side, blade pointing up, the other hand loose, a bright grin to the right",
+  "new": "light on the balls of her feet with her feet apart, the longsword held low in one hand by her side, the blade angled down and back past her heel, the other hand loose, a bright grin to the right",
+  "why": "coordinator: a longsword held blade-up from the hip crosses the box top"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "wolfkin-woman/firearm",
+  "path": "poses.idle",
+  "before": "standing with her feet apart, the musket held upright against her right side, its butt in her right palm at the hip, the bayonet pointing straight up, the left arm loose",
+  "new": "standing with her feet apart, the musket carried at the trail in her right hand at the hip, slanted with the bayonet forward and down, the left arm loose, a cool look to the right",
+  "why": "coordinator: a musket lifted to the hip with the bayonet straight up crosses the box top"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "wolfkin-woman/firearm",
+  "path": "poses.serious",
+  "before": "feet planted, the musket upright in front of her, driving the ramrod down the barrel with one hand, dark eyes narrowed to the right",
+  "new": "feet planted, the musket's butt grounded by her right boot and the barrel slanted away from her, driving a short ramrod down the barrel with one hand, dark eyes narrowed to the right",
+  "why": "coordinator: an upright musket plus a drawn ramrod rises past the box top"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "wolfkin-woman/firearm",
+  "path": "poses.hurt",
+  "before": "knocked back onto her rear foot, the musket held upright before her, jaw clenched without a sound, a coat sleeve and a crossbelt torn, the cap knocked askew between her ears",
+  "new": "knocked back onto her rear foot, the musket held diagonally across her body to block, jaw clenched without a sound, a coat sleeve and a crossbelt torn, the cap knocked askew between her ears",
+  "why": "coordinator: a lifted upright musket crosses the box top"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "wolfkin-woman/firearm",
+  "path": "poses.work",
+  "before": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the musket held upright before her, filing the fixed bayonet's edge with a small file",
+   "a": "the file at the bayonet's base",
+   "b": "drawn to its point, a steady look"
+  },
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the musket held diagonally across her body, the bayonet at chest height, filing its edge with a small file",
+   "a": "the file at the bayonet's base",
+   "b": "drawn to its point, a steady look"
+  },
+  "why": "coordinator: an upright musket puts the bayonet above her head"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "wolfkin-woman/firearm",
+  "path": "poses.windup",
+  "before": "kneeling on one knee, raising the musket from low-ready to her cheek, the bayonet angled down to the right",
+  "new": "kneeling on one knee, the musket held steeply upright at port arms across her chest, about to bring it to her cheek, eyes on the right",
+  "why": "coordinator: the barrel angled down-right in a narrow box crosses its right edge"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "catkin-man/natural-weapons",
+  "path": "poses.leisure",
+  "before": "standing with his feet apart in a long lazy cat stretch, arms stretched up to the top of his head, back arched, eyes shut, tail curled up",
+  "new": "crouched on all fours in a long lazy cat stretch, forepaws flat on the ground far in front, rump and tail up, back dipped, eyes shut in bliss",
+  "why": "coordinator: arms stretched over the head crossed the head line in the batch test (bt1)"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "catkin-woman/fae",
+  "path": "poses.splash",
+  "before": "sitting in mid-air as if on an invisible branch, legs crossed at the knee, chin propped in her hand, her ringed tail hanging in a question mark, a glowing afterimage grin beside her, a sly grin at the viewer",
+  "new": "lounging in mid-air as if on an invisible branch, the short ruffled skirt draped over her crossed thighs, chin propped in her hand, her ringed tail hanging in a question mark, a glowing disembodied grin floating beside her, a sly grin at the viewer",
+  "why": "coordinator: 'afterimage' can draw a duplicate; the skirt drape keeps the mid-air sit SFW"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "catkin-woman/fae",
+  "path": "poses.rest",
+  "before": {
+   "pose": "floating curled up asleep in mid-air just above the ground, knees to her chest, her tail wrapped round her",
+   "a": "asleep, slowly turning",
+   "b": "fading half transparent, the grin still showing"
+  },
+  "new": {
+   "pose": "floating curled up asleep in mid-air just above the ground, knees to her chest, her tail wrapped round her",
+   "a": "asleep, the tail tip curled",
+   "b": "fading half transparent, the grin still showing"
+  },
+  "why": "coordinator: 'slowly turning' cannot be drawn in one frame"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "dragonkin-woman/leadership",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting on the ground with her legs folded to one side, the sabre at her hip, the riding crop laid across her lap, fanning her flushed face with one gloved hand",
+   "a": "fanning herself, eyes closed, breathless",
+   "b": "the hand lowered to her lap, a satisfied sigh, her cheeks still pink"
+  },
+  "new": {
+   "pose": "sitting on the ground with her legs folded to one side, the sabre at her hip, the riding crop laid across her lap, fanning her flushed face with one gloved hand after drills",
+   "a": "fanning herself, a smug look, cheeks flushed pink",
+   "b": "the hand lowered to her lap, a smug little sigh, her cheeks still pink"
+  },
+  "why": "coordinator: 'breathless' and 'a satisfied sigh' on her flushed look read sexual; kept smug"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "human-woman/throwing",
+  "path": "poses.attack",
+  "before": "a big overhand throw to the right off her front foot, two throwing axes spinning end over end through the air to the right and ending inside the box, a winking grin",
+  "new": "a big overhand throw to the right off her front foot, one throwing axe spinning end over end through the air to the right and ending inside the box, a winking grin",
+  "why": "coordinator: the wind-up draws back one axe"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "human-woman/throwing",
+  "path": "clothes",
+  "before": "an orange off-shoulder crop top tied under her bust, a teal waist sash, a low-slung brown leather skirt slit high on one side, a bandolier of axes across her hips, brown leather knee boots",
+  "new": "an orange off-shoulder crop top tied under her bust, a teal waist sash, a low-slung brown leather skirt slit high on one side, brown leather knee boots",
+  "why": "coordinator: the axe bandolier was in both clothes and gear (two belts)"
+ },
+ {
+  "src": "fixes-coord3.json",
+  "id": "orc-woman/cooking",
+  "path": "poses.leisure",
+  "before": "standing with her feet together, the rolling pin tucked in her apron tie, the bread basket on her arm, writing one tiny love note on a slip of paper, gazing off",
+  "new": "standing with her feet together, the rolling pin tucked in her apron tie, the bread basket on her arm, writing one tiny love note on a slip of paper with a stub of charcoal, gazing off",
+  "why": "coordinator: nothing to write with"
  }
 ]
