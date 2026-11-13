@@ -27,7 +27,7 @@ export const TRAIT_GLYPH: Record<string, string> = {
   Depressive: '🌧️', Pessimist: '☁️', Optimist: '🌈', Sanguine: '😄',
 };
 /** A trait kind's glyph, for a trait with none of its own (a background, an injury). */
-export const TRAIT_KIND_GLYPH: Record<string, string> = { race: '🧬', gender: '⚥', background: '🎒', body: '🧍', mark: '✳️', personality: '💭', mood: '🌤️', injury: '✚' };
+export const TRAIT_KIND_GLYPH: Record<string, string> = { race: '🧬', gender: '⚥', background: '🎒', body: '🧍', mark: '✳️', personality: '💭', mood: '🌤️', injury: '✚', style: '🤺' };
 export const TYPE_GLYPH: Record<string, string> = { Furniture: '🪑', Decor: '🖼️', Tool: '🔧', Literature: '📖', Baubles: '💎', Restraint: '⛓️', Equipment: '🧥', Provision: '🥫' };
 export const ELEMENT_GLYPH: Record<string, string> = { Fire: '🔥', Ice: '🧊', Thunder: '🌩️', Holy: '☀️', Dark: '🌚', Physical: '🪨' };
 export const STYLE_GLYPH: Record<string, string> = {

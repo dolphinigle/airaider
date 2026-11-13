@@ -15,7 +15,7 @@ import { sampleKey, sampleRequests } from '../src/cli/ai';
 import { autoPick } from '../src/cli/policy';
 import { abilitiesRequest, checkReply, plainRequest } from '../src/engine/text';
 import { ELEMENT_STYLE, MOVES, typeLabel } from '../src/engine/data';
-import { newMerc, rollBattleSkill } from '../src/engine/roster';
+import { newMerc, rollBattleSkill, styleOf, styleTrait } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
 
 type Sc = { type?: string; enum?: string[]; items?: Sc; maxItems?: number; properties?: Record<string, Sc> };
@@ -184,19 +184,21 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     const move = b.deal!.moves.find(id => id !== b.move) ?? b.move, style = b.deal!.styles.at(-1)!;
     const mods = [...r.offer.filter(o => !o.startsWith('to ')), ...r.offer.filter(o => o.startsWith('to ')).slice(0, 1)].slice(0, r.take);
     const out = { style, weapon: 'notched war axe', move: MOVES[move]!.name, ...(r.take ? { mods } : {}), name: 'Bone Splitter' };
-    const s2 = step(s, { t: 'aiText', id: r.id, out }).state, b2 = s2.roster.mercs.find(x => x.id === m.id)!.battle[0]!;
-    expect(b2).toMatchObject({ move, style, weapon: 'notched war axe', name: 'Bone Splitter' });
+    const s2 = step(s, { t: 'aiText', id: r.id, out }).state, m2 = s2.roster.mercs.find(x => x.id === m.id)!, b2 = m2.battle[0]!;
+    expect(b2).toMatchObject({ move, name: 'Bone Splitter' });
+    expect(styleOf(m2)).toEqual({ kind: 'style', name: style, skin: 'notched war axe', skill: b.skill }); // D-0584: the style is a trait, the weapon its skin
     expect(s2.rng).toEqual(s.rng);
     // a move outside the deal is refused, the rest lands
-    const s3 = step(s, { t: 'aiText', id: r.id, out: { ...out, move: 'Moonbeam' } }).state, b3 = s3.roster.mercs.find(x => x.id === m.id)!.battle[0]!;
-    expect(b3.move).toBe(b.move);
-    expect(b3.weapon).toBe('notched war axe');
+    const s3 = step(s, { t: 'aiText', id: r.id, out: { ...out, move: 'Moonbeam' } }).state, m3 = s3.roster.mercs.find(x => x.id === m.id)!;
+    expect(m3.battle[0]!.move).toBe(b.move);
+    expect(styleOf(m3)!.skin).toBe('notched war axe');
   });
 
   it('D-0562: a Magic merc\'s call offers its two dealt elements; a style named for an element sets it, another style takes the AI\'s element, AI off the first', () => {
     const s = newGame({ seed: 8 });
     const m = newMerc(s, { battle: 1 });
     m.battle = [rollBattleSkill(seedRng(3), 'Magic', 2)];
+    m.traits = [...m.traits.filter(t => t.kind !== 'style'), styleTrait(m.battle[0]!)];
     s.roster.met.push(m); s.ai.requests = [];
     const b = m.battle[0]!, [e0, e1] = b.deal!.elements!;
     expect(b.type).toBe(e0);

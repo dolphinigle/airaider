@@ -10,7 +10,7 @@ import { P, levelRow, levelValue } from '../params';
 import { seedRng, type RngState } from '../rng';
 import { CLASS_RULE, MOVES, typeLabel, type DamageType } from '../data';
 import type { FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate, Sims } from '../types';
-import { abilityLevel, bestSkill, hasTrait, maxHp, workingLevel } from '../roster';
+import { abilityLevel, bestSkill, hasTrait, maxHp, styleOf, workingLevel } from '../roster';
 import { startHpShare } from '../events/read';
 import { rulesOf } from './classes';
 
@@ -61,7 +61,7 @@ export function fighterView(s: GameState, m: Merc): FighterView {
   const fm = fightMerc(s, m, maxHp(m)), b = m.battle[0];
   return {
     cls: b?.skill ?? 'No combat skill', classRule: b ? CLASS_RULE[b.skill] : `hits plainly with ${fm.skill}`, move: fm.move, moveName: fm.moveName,
-    moveRule: MOVES[fm.move]?.rule ?? '', mods: fm.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)), style: b?.style ?? '', weapon: b?.weapon ?? '',
+    moveRule: MOVES[fm.move]?.rule ?? '', mods: fm.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)), style: b ? styleOf(m)?.name ?? '' : '', weapon: b ? styleOf(m)?.skin ?? '' : '',
     type: typeLabel(fm.type), skill: fm.skill, level: fm.level, hit: fm.hit, cooldown: fm.cooldown, dodge: fm.dodge, damageTaken: fm.damageTaken, crit: fm.crit,
   };
 }
