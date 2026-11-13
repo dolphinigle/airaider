@@ -56,6 +56,7 @@ describe('the report\'s Result line', () => {
   it('counts the week\'s own gold change: a buy made while planning is not charged to the week', () => {
     let s = play(7, 8);
     for (let i = 0; i < 4000 && !(s.phase === 'plan' && s.screen.name === 'base'); i++) s = step(s, autoPick(s, choices(s))!.cmd as Command).state;
+    s.gold += 2000; // D-0574, D-0575 moved seed 7's week-8 gold: the fixture holds enough for a buy, as the test needs
     const g0 = s.gold, week = s.week;
     s = step(s, { t: 'open', screen: 'research' }).state;
     const buy = choices(s).find(c => c.cmd.t === 'buy' && Number((c.preview as { gold?: number } | undefined)?.gold) > 0);
