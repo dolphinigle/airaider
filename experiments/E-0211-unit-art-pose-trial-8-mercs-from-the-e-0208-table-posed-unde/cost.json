@@ -1384,5 +1384,181 @@
       "total_tokens": 3980
     },
     "cost": 0.03492
+  },
+  {
+    "at": "2026-11-13T19:03:03.681Z",
+    "run": "sd2a",
+    "tag": "sheet-commandant",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3589,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1733
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 3967
+    },
+    "cost": 0.03485
+  },
+  {
+    "at": "2026-11-13T19:03:04.184Z",
+    "run": "sd2b",
+    "tag": "sheet-commandant",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3589,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1733
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 3967
+    },
+    "cost": 0.03485
+  },
+  {
+    "at": "2026-11-13T19:03:04.518Z",
+    "run": "sd2b",
+    "tag": "sheet-brawler",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3602,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1746
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 3980
+    },
+    "cost": 0.03492
+  },
+  {
+    "at": "2026-11-13T19:03:05.705Z",
+    "run": "sd2a",
+    "tag": "sheet-brawler",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3602,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1746
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 3980
+    },
+    "cost": 0.03492
+  },
+  {
+    "at": "2026-11-13T19:04:45.880Z",
+    "run": "ps1b",
+    "tag": "sheet-commandant",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3634,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1778
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 4012
+    },
+    "cost": 0.03508
+  },
+  {
+    "at": "2026-11-13T19:04:47.303Z",
+    "run": "ps1a",
+    "tag": "sheet-commandant",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3634,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1778
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 4012
+    },
+    "cost": 0.03508
+  },
+  {
+    "at": "2026-11-13T19:04:48.529Z",
+    "run": "ps1b",
+    "tag": "sheet-brawler",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3647,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1791
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 4025
+    },
+    "cost": 0.03514
+  },
+  {
+    "at": "2026-11-13T19:04:49.651Z",
+    "run": "ps1a",
+    "tag": "sheet-brawler",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3647,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1791
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 4025
+    },
+    "cost": 0.03514
   }
 ]
