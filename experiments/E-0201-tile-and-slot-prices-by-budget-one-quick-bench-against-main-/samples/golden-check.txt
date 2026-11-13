@@ -1,0 +1,20 @@
+seed 1 [new] old params reproduce golden: true; stuck null; first diff: week 2 end
+    gold: 8 -> 23
+    stock.wood: 16.05 -> 17.55
+seed 2 [new] old params reproduce golden: true; stuck null; first diff: week 2 end
+    gold: 9 -> 24
+    stock.wood: 10.05 -> 11.55
+seed 3 [new] old params reproduce golden: true; stuck null; first diff: week 5 done
+    buildings.Farm.output: 2.073423 -> 2
+    stock.vegetables: 2.216081 -> 2.15
+seed 4 [new] old params reproduce golden: true; stuck null; first diff: week 4 done
+    buildings.Farm.output: 2.170094 -> 2
+    stock.vegetables: 3.070094 -> 2.9
+seed 5 [new] old params reproduce golden: true; stuck null; first diff: week 6 end
+    gold: 21 -> 43
+    stock.wood: 15.475 -> 17.56
+seed 6 [new] old params reproduce golden: true; stuck null; first diff: week 5 done
+    buildings.Farm.output: 2.040532 -> 2
+    stock.vegetables: 3.881064 -> 3.840532
+
+[exited with code 0]

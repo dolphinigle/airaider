@@ -169,12 +169,13 @@ export const P = {
       growth: 1.25,          // each next level costs this many times the last
       prestigeCap: 5,        // a Prestige building's levels are capped at this many a named step it stands at (Build counts as the first; the 2026-11-09 brief's settled lean)
     },
-    slotCopyGrowth: 1.5,     // D-0549 ("tile unlock cost and worker unlock cost should both have their price going up increasingly"): each further slot copy costs this many times the last, compounding (was balance.md's linear +50% a copy, slotCopyStep 0.5); placeholder for the balancer
+    slotCopyGrowth: 1.8,     // D-0554 (budget: a building's last slot copies about 1-2 weeks of late income; was 1.5); D-0549 ("tile unlock cost and worker unlock cost should both have their price going up increasingly"): each further slot copy costs this many times the last, compounding (was balance.md's linear +50% a copy, slotCopyStep 0.5); placeholder for the balancer
     // D-0549: every gatherer and workshop has tiles the workers' Base WP fills (tiles.ts); placeholders for the balancer
     tile: {
-      start: 3,              // tiles a production building has when built
-      gold: 20,              // the first bought tile's gold (gold only: no Prestige, no goods)
-      growth: 1.25,          // each next tile costs this many times the last (compounding)
+      start: 2,              // tiles a production building has when built (designer 2026-11-13, D-0555: "should start with only 2 unlocked i think, three is weird")
+      // D-0554 (budget: the next tile about 0.2-0.5 weeks of that stage's income; was 20 g at every tier, x1.25)
+      gold: [25, 80, 200, 400], // the first bought tile's gold by the building's Build tier T1-T4 (gold only: no Prestige, no goods)
+      growth: 1.2,           // each next tile costs this many times the last (compounding)
       // D-0552 (the designer: "for these balance is less important than flavor, so dont necessitate it if it makes no sense lore wise"):
       // the Job skill level a good's tiles need, by good (an unlisted good: none); placeholders for the balancer
       // D-0552 table (RimWorld-strict, the designer: "like in rimworld for example strawberry needs skill req"), levels on the 1-20 scale

@@ -122,8 +122,8 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     const s = rich();
     build(s, 'Smithy');
     expect(s.base.buildings.Smithy!.jobs[0]!.slots).toBe(1);
-    expect(s.base.buildings.Smithy!.tiles).toEqual([null, null, null]); // D-0549: P.base.tile.start tiles, painted with its starting goods
-    expect(s.base.buildings.Farm!.tiles).toEqual(['vegetables', 'vegetables', 'vegetables']);
+    expect(s.base.buildings.Smithy!.tiles).toEqual([null, null]); // D-0549, D-0555: P.base.tile.start (2) tiles, painted with its starting goods
+    expect(s.base.buildings.Farm!.tiles).toEqual(['vegetables', 'vegetables']);
     const ys = treeOf('Farm').filter(n => n.kind === 'yield');
     expect(ys.map(n => [n.good, n.tier])).toEqual([['flax', 1], ['grain', 2], ['fruit', 2], ['flowers', 2]]);
   });
@@ -217,6 +217,7 @@ describe('work and production (B9–B14, B28)', () => {
     s.stock.water = P.base.seedUnits; // a raw gatherable's yield takes a seed (B13)
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
     run(s, { t: 'assign', unit: m.id, building: 'Work Yard', job: 0 });
+    wy.tiles = [null, null, null]; // three tiles (D-0555 builds with two)
     run(s, { t: 'paint', building: 'Work Yard', tile: 0, good: 'water' });
     run(s, { t: 'paint', building: 'Work Yard', tile: 1, good: 'wood' });
     run(s, { t: 'paint', building: 'Work Yard', tile: 2, good: 'water' });
@@ -270,6 +271,7 @@ describe('work and production (B9–B14, B28)', () => {
     m.attrs.CON = 120; // Athletics' attribute (D-0298), +10% at CON 12 (D-0346)
     expect(effLevel(m, 'Athletics')).toBeCloseTo(5.5);
     run(s, { t: 'assign', unit: m.id, building: 'Work Yard', job: 0 });
+    s.base.buildings['Work Yard']!.tiles = ['wood', 'wood', 'wood']; // enough tiles for the work (D-0555 builds with two)
     week(s);
     expect(s.base.output['Work Yard']).toBeCloseTo(workW(5.5) * (1 + buildingMods(s, s.base.buildings['Work Yard']!, activeNodes(s, s.base.buildings['Work Yard']!), 0)));
     m.attrs.CON = 80; // below 10 lowers it the same way

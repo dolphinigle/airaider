@@ -144,7 +144,7 @@ The Prestige ladder (D-0366, D-0367, E-0101): rung k at 30 + 11k + 0.5k² held, 
 From T2 up the goods are 0.6–0.75 × E-0038's (E-0039 round 2: goods walled 50–80% of blocked weeks while gold piled to 7k–27k; raising gold as well made gold the wall). Round 7 cut tier 2's wood a further quarter (4 / 4 / 2 / 1.5 → 3 / 3 / 1.5 / 1; playtest 5: wood the wall all game while gold piled); moving that wood into gold instead made gold the wall in 53–84% of blocked weeks.
 
 - A building's node tier for Build is its intro tier: the tier of its starting good (Smithy 3, magic workshops 4); need, Prestige and quest buildings 1 (the Market too, since E-0043 round 8b: the early bridge from gold to goods; E-0042: tier-1 wood walled weeks 5–13 while 472 g sat idle until the Market), captive buildings, Training Ground, Training Pit and Colosseum 2.
-- **Materials pay one rung below:** a tier-N cost is paid in the ladder's tier N−1 materials (T1 and T2 in wood; T3 in planks or stone; T4 in iron or clay). Each further worker slot copy ×1.5 (compounding, D-0549), room or cell copy +25%. A production tile 20 g × 1.25 a tile bought (D-0549, placeholders).
+- **Materials pay one rung below:** a tier-N cost is paid in the ladder's tier N−1 materials (T1 and T2 in wood; T3 in planks or stone; T4 in iron or clay). Each further worker slot copy ×1.8 (compounding, D-0549; D-0554 budget, was ×1.5), its goods too; room or cell copy +25%. A production tile 25 / 80 / 200 / 400 g by the building's Build tier, × 1.2 a tile bought (D-0549; D-0554 budget, was 20 g × 1.25 at every tier).
 - **Seed** for a raw gatherable's yield: 3 units of the good (Market price if not in stock).
 
 ### Boosts (D-0453, amended by D-0549: the end-game sink; built; every number a placeholder for the balancer)
@@ -158,13 +158,13 @@ From T2 up the goods are 0.6–0.75 × E-0038's (E-0039 round 2: goods walled 50
 
 The auto-player buys one only from gold its goal does not need and Prestige to spare, the fastest payback first (at last week's tile plan, within 30 weeks); the bench prints copies and gold. Open for the balancer: percent, both growths, the payback habit.
 
-### Production tiles (D-0549, built; placeholders for the balancer)
+### Production tiles (D-0549, built; priced by budget in D-0554)
 
 | | Value |
 |---|---|
-| Tiles when built | 3 |
-| A bought tile | 20 g × 1.25 a tile bought (gold only) |
-| Worker slot copy | its price × 1.5 a copy (compounding; was +50% a copy) |
+| Tiles when built | 2 (D-0555, the designer: "three is weird"; was 3) |
+| A bought tile | 25 / 80 / 200 / 400 g by the building's Build tier T1–T4, × 1.2 a tile bought (gold only; D-0554, was 20 g × 1.25 at every tier) |
+| Worker slot copy | its price × 1.8 a copy, gold and goods (compounding; D-0554, was × 1.5; before D-0549 +50% a copy) |
 | Auto tiles research | 150 g, no Prestige; open once a gatherer or workshop reaches its second step |
 | Skill gates (D-0552) | by good, Job skill level 2 to 11 (`P.base.tile.minSkill`; unlisted goods none) |
 

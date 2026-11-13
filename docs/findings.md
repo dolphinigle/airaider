@@ -180,6 +180,7 @@ Rules:
 - **Games with few combat skills make each one a rule you can see, and fire one ability from one visible gauge; weapon skills that only scale damage read as the same thing.** Loop Hero's three classes, Teamfight Tactics' mana bar, Battle Brothers and RimWorld (two attack skills, one-rule weapon families and traits) against Kenshi, Dwarf Fortress and Despot's Game ("feels more like 6"). Random targeting makes spectators blame the fight. Basis of the combat overhaul proposal D-0556. (E-0202)
 
 - **Nine top-view tile cells from different buildings pack into one gpt-image-2 low 3x3 sheet when each panel line names its building's ground.** Ten calls ($0.079) gave all 75 missing tile pictures and nine keyed icons; a glow around a keyed icon needs a wider cut for that icon only (E-0205)
+- **Judge a price change by stalls and walls, not a few rungs.** In the quick bench every one-number tile or slot price change moved seeds 1-2 x 60 from main's 26/32 rungs to 17-26, while seeds 2-3 x 120 came out 97-105% of main: the 60-week rung count swings about a quarter with any nudge. (E-0201)
 ## Doesn't work
 
 - **A Persona that restates personality descriptors duplicates Traits instead of adding a character concept.** E-0056 successfully produced descriptors, but the designer rejected that goal. Persona should add a distinctive pattern, relationship or surprising side grounded in the traits; E-0057 tests that direction. (E-0056, E-0057, D-0343)
