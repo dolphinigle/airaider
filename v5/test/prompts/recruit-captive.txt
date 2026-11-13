@@ -2,15 +2,14 @@
 You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a dragonkin woman, once a thief.
-Traits: Sharp-eyed, Calm, Zealous.
-They already know Roguery (locks, traps and sneaking), Nature (plants and weather).
-battle: the two fighting styles that fit them best, from: Single Weapon (one blade), Berserk (battle rage, with a big weapon or bare hands), Two-handed (a big two-handed weapon), Weapon and Shield (a weapon and a shield).
-skins: for each of the two fighting styles you picked, the name their card shows beside it, one or two plain words: their weapon.
-room: the style they prefer for their room, from: Ancient, Rustic, Tribal.
-background: their exact former trade in one or two words, a specific kind of thief.
-name: a given name that fits them, starting with Ti.
-persona: two short sentences, under twenty-five words, the first starting "Needs", the second "Never forgave": who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.
+A character's card: an orc woman, once a bandit.
+Traits: Scarred, Lazy.
+They already know Roguery (locks, traps and sneaking), Athletics (climbing and running).
+work: the two other skills that fit them best, from: Nature (plants and weather), Artistry (art, song and show), Negotiation (talk and bargains), Alchemy (potions and poisons).
+room: the style they prefer for their room, from: Martial, Ancient, Tropical.
+background: their exact former trade in one or two words, a specific kind of bandit.
+name: a given name that fits them, starting with Li.
+persona: one short sentence, under fifteen words, starting "Loves": who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting" or "formal, polite".
 speechExamples: two plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist."
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.
@@ -26,8 +25,7 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "battle",
-  "skins",
+  "work",
   "room",
   "background",
   "name",
@@ -37,43 +35,16 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "bio"
  ],
  "properties": {
-  "battle": {
+  "work": {
    "type": "array",
    "items": {
     "type": "string",
     "enum": [
-     "Single Weapon",
-     "Berserk",
-     "Two-handed",
-     "Weapon and Shield"
+     "Nature",
+     "Artistry",
+     "Negotiation",
+     "Alchemy"
     ]
-   },
-   "minItems": 2,
-   "maxItems": 2
-  },
-  "skins": {
-   "type": "array",
-   "items": {
-    "type": "object",
-    "additionalProperties": false,
-    "required": [
-     "skill",
-     "skin"
-    ],
-    "properties": {
-     "skill": {
-      "type": "string",
-      "enum": [
-       "Single Weapon",
-       "Berserk",
-       "Two-handed",
-       "Weapon and Shield"
-      ]
-     },
-     "skin": {
-      "type": "string"
-     }
-    }
    },
    "minItems": 2,
    "maxItems": 2
@@ -81,9 +52,9 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "room": {
    "type": "string",
    "enum": [
+    "Martial",
     "Ancient",
-    "Rustic",
-    "Tribal"
+    "Tropical"
    ]
   },
   "background": {

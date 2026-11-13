@@ -16,11 +16,11 @@ reward: for each merc ID, what that merc says on the way home, in their own tone
 Reward example from another quest: Lior win: We earned this one. / Isolde win: Pay me first, Lior. / Lior loss: We were not ready. / Isolde loss: Next time, Lior.
 
 === user
-Quest: Hunt in the sunken chapel. Construct foes gather near the sunken chapel.
-Place: the sunken chapel. Foes: constructs: golems and clockwork.
-Participating mercs: [{"id":"m1","name":"Ines Ashford","persona":"","speech":"","speechExamples":[],"traits":["Zealous","Craven","Quiet"]}]
-n2: Nature obstacle; failure costs reward and the quest continues.
-n3: final fight with Forge Golem.
+Quest: Hunt in the sunken chapel. Unknown foes gather near the sunken chapel.
+Place: the sunken chapel. Foes: something nobody can name.
+Participating mercs: [{"id":"m1","name":"Ines Ashford","persona":"","speech":"","speechExamples":[],"traits":["Kind","Brave"]}]
+n2: Lore obstacle; failure costs reward and the quest continues.
+n3: final fight with The Hunger.
 
 === schema
 {

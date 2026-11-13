@@ -2,33 +2,48 @@
 You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-Cato Vale, a mercenary: wolfkin woman.
-Personality: Fickle, Craven.
-Their fighting style: Polearm (a spear or halberd). The moves to pick from:
-- Attack All Foes: hits every foe
-- Two-Foe Attack: hits the front foe and the one behind it
-- Sure Strike: hits, can't be dodged
+Rook Ironside, a mercenary: wolfkin woman.
+Personality: Wrathful, Lazy, Cruel.
+They fight as Magic: slow blasts that hit every foe, with its element. Their magic is frost.
 
-ability: the move that fits them best.
-mods: two touches that shape the move, from: Slayer (strong against bosses), Warded (ignores thorns), Keen (more crits), Charging (strong at the start).
-name: a fantasy-skill name for the move. Based on the move's effect and mods, think of a few names that tell what it does, then pick the one this merc, with their personality, would choose. For example, humble people give plain, standard names; proud people grand ones; cruel people menacing ones. It is a name, not a saying.
+style: how they fight, from: Frost, Unorthodox, Ancient blood.
+weapon: the exact school or focus of their magic, in two to four plain words, as "ember-carved staff", fitting the style.
+move: the move that fits them best:
+- Blast: the biggest blast
+- Withering Blast: foes it hits cannot heal for a while
+- Staggering Blast: knocks every foe's attack bar back
+mods: three touches that shape the move, from: Accurate (never misses), Keen (more crits), Charging (strong at the start), Heavy (slow but huge), Evasive (dodges more), Quick (faster).
+name: a fantasy-skill name for the move. Think of a few names that tell what it does, then pick the one this merc, with their personality, would choose. For example, humble people give plain, standard names; proud people grand ones; cruel people menacing ones. It is a name, not a saying.
 
 === schema
 {
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "ability",
+  "style",
+  "weapon",
+  "move",
   "mods",
   "name"
  ],
  "properties": {
-  "ability": {
+  "style": {
    "type": "string",
    "enum": [
-    "Attack All Foes",
-    "Two-Foe Attack",
-    "Sure Strike"
+    "Frost",
+    "Unorthodox",
+    "Ancient blood"
+   ]
+  },
+  "weapon": {
+   "type": "string"
+  },
+  "move": {
+   "type": "string",
+   "enum": [
+    "Blast",
+    "Withering Blast",
+    "Staggering Blast"
    ]
   },
   "mods": {
@@ -36,14 +51,16 @@ name: a fantasy-skill name for the move. Based on the move's effect and mods, th
    "items": {
     "type": "string",
     "enum": [
-     "Slayer",
-     "Warded",
+     "Accurate",
      "Keen",
-     "Charging"
+     "Charging",
+     "Heavy",
+     "Evasive",
+     "Quick"
     ]
    },
-   "minItems": 2,
-   "maxItems": 2
+   "minItems": 3,
+   "maxItems": 3
   },
   "name": {
    "type": "string"
