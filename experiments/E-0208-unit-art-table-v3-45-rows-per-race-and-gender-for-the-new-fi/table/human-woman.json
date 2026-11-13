@@ -317,11 +317,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "a small iron ship's anchor on a heavy chain, swung around her in wide arcs",
+    "gear": "a small iron ship's anchor on a heavy chain",
     "work": "leadership",
     "transform": "",
     "height_cm": 164,
-    "change": "new row for Unorthodox (Melee): an anchor on a chain"
+    "change": "new row for Unorthodox (Melee): an anchor on a chain; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "bow",
@@ -461,11 +461,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "a pair of long brass-mounted flintlock pistols, one in each hand",
+    "gear": "a pair of long brass-mounted flintlock pistols",
     "work": "leadership",
     "transform": "",
     "height_cm": 169,
-    "change": "new row for Firearm, in the new military family; audit: outfit now a light-dragoon cavalry jacket"
+    "change": "new row for Firearm, in the new military family; audit: outfit now a light-dragoon cavalry jacket; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "unorthodox-ranged",

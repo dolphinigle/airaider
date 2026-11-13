@@ -65,11 +65,11 @@
       ]
     ],
     "furry": "ears",
-    "gear": "a long nodachi held in both hands, its black lacquered sheath on her back",
+    "gear": "a long nodachi, its black lacquered sheath on her back",
     "work": "nature",
     "transform": "",
     "height_cm": 168,
-    "change": "moved from the old Two-handed row to Two-handed graceful (her nodachi is the graceful two-hander); persona changed from stoic warrior, which three races had on this key (rule 7); look kept; colors: burnt orange -> indigo"
+    "change": "moved from the old Two-handed row to Two-handed graceful (her nodachi is the graceful two-hander); persona changed from stoic warrior, which three races had on this key (rule 7); look kept; colors: burnt orange -> indigo; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "polearm",
@@ -229,7 +229,7 @@
     "expression": "a fierce feral snarl, fangs bared, eyes narrowed",
     "clothing_family": "skimpy",
     "clothing_subtype": "bandeau and loincloth",
-    "clothing": "a chartreuse bandeau knotted at the front, a long chartreuse loincloth hanging front and back from a wide black leather belt hung with trophy knuckle-wraps, bare hips, black leather arm wraps to the elbow, black steel-capped boots",
+    "clothing": "a chartreuse bandeau knotted at the front, a long chartreuse loincloth hanging front and back from a wide black leather belt hung with trophy knuckle-wraps, bare hips, black steel-capped boots",
     "colors": [
       [
         "chartreuse",
@@ -249,7 +249,7 @@
     "work": "intimidation",
     "transform": "",
     "height_cm": 168,
-    "change": "audit: new twist and outfit: trophy-collecting giant-hunter in a loincloth; colors: scarlet -> chartreuse"
+    "change": "audit: new twist and outfit: trophy-collecting giant-hunter in a loincloth; colors: scarlet -> chartreuse; E-0213: one pair of arm wraps (the gear's coral ones)"
   },
   {
     "key": "natural-weapons",
@@ -317,11 +317,11 @@
       ]
     ],
     "furry": "ears",
-    "gear": "a kusarigama: a sickle on a long weighted chain, whirled around her",
+    "gear": "a kusarigama: a sickle on a long weighted chain",
     "work": "roguery",
     "transform": "",
     "height_cm": 170,
-    "change": "new row for Unorthodox (Melee): a chain-sickle; colors: midnight plum -> magenta"
+    "change": "new row for Unorthodox (Melee): a chain-sickle; colors: midnight plum -> magenta; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "bow",
@@ -425,11 +425,11 @@
       ]
     ],
     "furry": "ears",
-    "gear": "a bandolier of balanced throwing knives, three fanned in each hand",
+    "gear": "a bandolier of balanced throwing knives",
     "work": "artistry",
     "transform": "",
     "height_cm": 166,
-    "change": "chakrams swapped for circus throwing knives: four races' Throwing rows threw chakrams (rule 7 look spread); persona and outfit kept; critic (adults): bratty grin -> a grown star's vanity, family smug tease; family label brat -> smug tease; audit: new twist: blindfolded for the look"
+    "change": "chakrams swapped for circus throwing knives: four races' Throwing rows threw chakrams (rule 7 look spread); persona and outfit kept; critic (adults): bratty grin -> a grown star's vanity, family smug tease; family label brat -> smug tease; audit: new twist: blindfolded for the look; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "firearm",
@@ -461,11 +461,11 @@
       ]
     ],
     "furry": "ears",
-    "gear": "a short brass hand cannon braced on her hip, smoke curling from the muzzle",
+    "gear": "a short brass hand cannon",
     "work": "alchemy",
     "transform": "",
     "height_cm": 166,
-    "change": "new row for Firearm, in the new military family; colors: artillery black -> artillery black"
+    "change": "new row for Firearm, in the new military family; colors: artillery black -> artillery black; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "unorthodox-ranged",
@@ -605,11 +605,11 @@
       ]
     ],
     "furry": "ears",
-    "gear": "a sparking storm orb floating above her palm, her hair and tail fluffed up with crackling static",
+    "gear": "a sparking storm orb, her hair and tail fluffed up with crackling static",
     "work": "doctor",
     "transform": "",
     "height_cm": 166,
-    "change": "critic (adults): giggly, tongue out -> a wild grin; lusty: persona genki -> lusty: static crackles in her hair and tail when a brawny man passes; keyhole top, static in gear"
+    "change": "critic (adults): giggly, tongue out -> a wild grin; lusty: persona genki -> lusty: static crackles in her hair and tail when a brawny man passes; keyhole top, static in gear; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "dark-magic",
@@ -677,11 +677,11 @@
       ]
     ],
     "furry": "ears",
-    "gear": "a crystal wand spraying fire, frost, lightning and wind all at once",
+    "gear": "a crystal wand of fire, frost, lightning and wind",
     "work": "alchemy",
     "transform": "",
     "height_cm": 165,
-    "change": "new row for Elemental; audit: new twist: casts for looks; audit: outfit now a rainbow-ribboned bodysuit"
+    "change": "new row for Elemental; audit: new twist: casts for looks; audit: outfit now a rainbow-ribboned bodysuit; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "blood-magic",
@@ -785,11 +785,11 @@
       ]
     ],
     "furry": "ears",
-    "gear": "a fae glamour: she flickers in and out of sight, leaving a glowing grin behind",
+    "gear": "a fae glamour: a faint shimmer at her edges and a glowing floating grin",
     "work": "lore",
     "transform": "",
     "height_cm": 162,
-    "change": "new row for Fae"
+    "change": "new row for Fae; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "holy",
@@ -857,11 +857,11 @@
       ]
     ],
     "furry": "ears",
-    "gear": "a bone-hung shaman staff, a glowing white tiger spirit prowling beside her",
+    "gear": "a bone-hung shaman staff and a glowing white tiger spirit",
     "work": "nature",
     "transform": "",
     "height_cm": 166,
-    "change": "new row for Nature (Spirit): a shaman with an animal spirit; audit: outfit now a tiger-pelt cloak over a plunging hide dress; colors: tiger white -> tiger white"
+    "change": "new row for Nature (Spirit): a shaman with an animal spirit; audit: outfit now a tiger-pelt cloak over a plunging hide dress; colors: tiger white -> tiger white; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "faith",
@@ -929,11 +929,11 @@
       ]
     ],
     "furry": "ears",
-    "gear": "a gold dance pole, a slender, ribbon-like red-and-gold spirit dragon, no bigger than a tiger, coiling around her every move",
+    "gear": "a gold dance pole and a slender, ribbon-like red-and-gold spirit dragon, no bigger than a tiger",
     "work": "artistry",
     "transform": "",
     "height_cm": 165,
-    "change": "new row for Draconic"
+    "change": "new row for Draconic; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "animal-companion",

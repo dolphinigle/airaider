@@ -317,11 +317,11 @@
       ]
     ],
     "furry": "furry",
-    "gear": "a huge cast-iron frying pan swung like a mace",
+    "gear": "a huge cast-iron frying pan",
     "work": "cooking",
     "transform": "",
     "height_cm": 189,
-    "change": "new row for the Unorthodox style; audit: apology quirk repeated five times"
+    "change": "new row for the Unorthodox style; audit: apology quirk repeated five times; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "bow",
@@ -461,11 +461,11 @@
       ]
     ],
     "furry": "furry",
-    "gear": "a short brass hand cannon braced on his hip, a smouldering match cord",
+    "gear": "a short brass hand cannon and a smouldering match cord",
     "work": "alchemy",
     "transform": "",
     "height_cm": 187,
-    "change": "new row for the Firearm style; audit: bang-lover repeated four times; powder apron is another apron"
+    "change": "new row for the Firearm style; audit: bang-lover repeated four times; powder apron is another apron; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "unorthodox-ranged",
@@ -749,11 +749,11 @@
       ]
     ],
     "furry": "furry",
-    "gear": "card magic: a fanned tarot deck, glowing cards flying from his paw like blades",
+    "gear": "card magic: a tarot deck of glowing cards that fly like blades",
     "work": "roguery",
     "transform": "",
     "height_cm": 183,
-    "change": "new row for the Unorthodox style; audit: clothing_subtype renamed from a generic label to name the variant"
+    "change": "new row for the Unorthodox style; audit: clothing_subtype renamed from a generic label to name the variant; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "fae",
@@ -785,11 +785,11 @@
       ]
     ],
     "furry": "furry",
-    "gear": "a fae glamour: a faint violet shimmer that flickers round his outline as he strikes",
+    "gear": "a fae glamour: a faint violet shimmer round his outline",
     "work": "roguery",
     "transform": "",
     "height_cm": 185,
-    "change": "new row for the Fae style; E-0213: gear that conjures copies or ghostly people draws as second people (pose rules: the merc is alone), so the effect is a glow, petals or wisps"
+    "change": "new row for the Fae style; E-0213: gear that conjures copies or ghostly people draws as second people (pose rules: the merc is alone), so the effect is a glow, petals or wisps; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "holy",
