@@ -23,6 +23,8 @@ Balancing must give the player a clear desirable next goal and rewards they want
 
 ## 2. Progress metrics (what the bench computes)
 
+**Running it (E-0199):** `npm run -s cli -- bench --quick` is the prototype balance pass (designer 2026-11-13: "its fine to make the balancer less robust for playtesting"; "maybe 1-2x 60 and 1x 120"): seeds 1-2 × 60 weeks and seed 1 × 120, two reports in one command. `--full` (seeds 1-8 × 120) only on request. `--jobs N` plays the seeds in N child processes (default min(3, cores − 1)); the report and `--dump` are the same at any N. `--baseline <commit>` prints the same bench of another commit (e.g. `main`) from a cache in the main checkout's `experiments/.bench-cache/`, run once from `git archive` and keyed by that commit's v5 tree and the args, so an experiment's main baseline costs nothing after its first run. Each run is still one heavy job (inside the heavy lock).
+
 **Events, logged per week by the engine:**
 - **Big:** a recruit hired (or kept over a dismissed merc); a merc or thrall level-up (automatic at End week, D-0544); a building built; an upgrade bought (tier, toggle, yield, slot, room, cell, the relic-slot node); a research bought.
 - **Small:** an Unknown gained (any source, the Inn included); a Material identified or forged, or a relic placed; Prestige held above last week's; any merc's Morale above last week's.

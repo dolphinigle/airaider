@@ -1,12 +1,21 @@
 // The balance bench (D-0321, D-0323; balance.md §2 "Progress metrics"): plays seeds offline with the auto-player and prints
 // the progress metrics. `npm run -s cli -- bench --seeds 4 --weeks 120 [--set quest.goodsDiscount=0.4,base.wpToGold=8]`.
 // Reads the engine's history lines (one per week) plus what it sees between steps (gold in and out, the goal at End week).
+//
+// Speed (E-0199): `--quick` is seeds 1-3 x 60 weeks, the default for prototype balance passes (designer 2026-11-13: "its fine to
+// make the balancer less robust for playtesting"); `--full` seeds 1-8 x 120, only on request (explicit --seeds, --from, --weeks win). `--jobs N` plays the seeds in N forked children (default min(3, cores - 1); `--jobs 1` serial);
+// the report and the --dump file are the same at any N (only the timings differ). `--baseline <commit>` prints the same bench of
+// another commit instead (bench-cache.ts): run once from `git archive <commit> v5`, then reused from experiments/.bench-cache/
+// in the main checkout, keyed by that commit's v5 tree hash and the args, so an experiment's main baseline is free after its
+// first run: `npm run -s cli -- bench --quick --baseline main --dump raw/base.json > raw/base.txt` (still inside the heavy lock).
 
 import { FOOD_GOODS, P, RATION_GOOD, boostPct, boostTotals, tileTotals, choices, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { BUILDINGS, GOODS } from '../engine/data';
 import { squadLevel } from '../engine/quest/board';
 import { writeFileSync } from 'node:fs';
+import { fork } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, setIgnoreOptional, setProfile, stallGoldPerWp, wantedGoal } from './policy';
 
 /** balance.md §2 pass lines (E-0039 r4, ruling b): the gap line's weeks; the fighters' Morale-walled share that fails a seed. */
@@ -197,7 +206,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     if (c.id === 'end') goal = goalGap(s, seen);
     const before = s.gold, hist = s.history.length, stock0 = s.stock;
     const fp = c.cmd.t === 'forge' ? forgePreview(s, c.cmd) : null; // BT-010: the forge's numbers as the player saw them
-    const r = step(s, c.cmd);
+    const r = step(s, c.cmd, cs); // cs is choices(s): step's legality check reuses it
     steps++;
     // BT-011: a captive ticket bought at the Market is the captive gold's cost (its Stranger's floor sale counts in sold)
     const cw = c.cmd.t === 'buyWare' ? s.quest.market.find(x => x.id === (c.cmd as { ware: string }).ware) : undefined;
@@ -586,14 +595,48 @@ function dumpRuns(runs: SeedRun[], file: string): void {
   }))));
 }
 
-export function bench(seeds: number, weeks: number, sets: string | undefined, from = 1, profile?: string, ignore = false, dump?: string): void {
+/** One seed to play for some weeks (`--quick` plays seed 1 at two lengths). */
+interface Task { seed: number; weeks: number }
+/** `--jobs N`: the tasks in N forked children (bench-worker.ts), handed out one at a time as each child frees up, the longest
+ *  first; the runs come back in task order, so the report and the dump are the same as one process playing them in a row. */
+async function playParallel(tasks: Task[], jobs: number, init: { sets?: string; profile?: string; ignore: boolean }): Promise<SeedRun[]> {
+  const out: SeedRun[] = new Array(tasks.length), worker = fileURLToPath(new URL('./bench-worker.ts', import.meta.url));
+  const order = tasks.map((_, i) => i).sort((x, y) => tasks[y]!.weeks - tasks[x]!.weeks || x - y);
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(jobs, tasks.length) }, () => new Promise<void>((done, fail) => {
+    const c = fork(worker, [], { serialization: 'advanced', execArgv: process.execArgv });
+    const give = (): void => { if (next < order.length) { const i = order[next++]!; c.send({ t: 'seed', i, ...tasks[i]! }); } else c.disconnect(); };
+    c.on('message', (m: { i: number; run: SeedRun }) => { out[m.i] = m.run; give(); });
+    c.on('exit', code => (code ? fail(new Error(`bench worker exited ${code}`)) : done()));
+    c.send({ t: 'init', ...init });
+    give();
+  })));
+  return out;
+}
+
+/** The `--quick` shape (designer 2026-11-13: "maybe 1-2x 60 and 1x 120"): seeds 1-2 x 60 weeks, then seed 1 x 120, two reports. */
+export const QUICK: { from: number; seeds: number; weeks: number }[] = [{ from: 1, seeds: 2, weeks: 60 }, { from: 1, seeds: 1, weeks: 120 }];
+
+export async function bench(seeds: number, weeks: number, sets: string | undefined, from = 1, profile?: string, ignore = false, dump?: string, jobs = 1, quick = false): Promise<void> {
+  const t0 = performance.now();
   const applied = applySets(sets);
   if (profile) setProfile(profile); // BT-009: the auto-player's avenue habits (policy knobs, never an engine change)
   setIgnoreOptional(ignore); // BT-011 (D-0428 item 9): the player who ignores the pens and the forge
-  console.log(`bench: ${seeds} seeds (${from}–${from + seeds - 1}) × ${weeks} weeks · profile ${profile ?? 'spread'} (${Object.entries(HABITS.avenue).map(([k, v]) => `${k} ${v}`).join(', ')})${ignore ? ' · IGNORE: no pens, no forge (BT-011)' : ''}${applied.length ? ` · --set ${applied.join(', ')}` : ''}`);
-  const runs: SeedRun[] = [];
-  for (let seed = from; seed < from + seeds; seed++) runs.push(playSeed(seed, weeks));
-  if (dump) dumpRuns(runs, dump);
+  const parts = quick ? QUICK : [{ from, seeds, weeks }];
+  const tasks: Task[] = parts.flatMap(p => Array.from({ length: p.seeds }, (_, i) => ({ seed: p.from + i, weeks: p.weeks })));
+  const runs: SeedRun[] = jobs > 1 && tasks.length > 1 ? await playParallel(tasks, jobs, { sets, profile, ignore }) : tasks.map(x => playSeed(x.seed, x.weeks));
+  if (dump) dumpRuns(runs, dump); // --quick: the 60-week runs, then the 120-week one
+  let at = 0;
+  for (const [k, p] of parts.entries()) {
+    if (k) console.log('');
+    console.log(`bench: ${p.seeds} seeds (${p.from}–${p.from + p.seeds - 1}) × ${p.weeks} weeks · profile ${profile ?? 'spread'} (${Object.entries(HABITS.avenue).map(([k, v]) => `${k} ${v}`).join(', ')})${ignore ? ' · IGNORE: no pens, no forge (BT-011)' : ''}${applied.length ? ` · --set ${applied.join(', ')}` : ''}`);
+    report(runs.slice(at, (at += p.seeds)), p.weeks);
+  }
+  console.log(`wall ${r1((performance.now() - t0) / 1000)} s, --jobs ${jobs}`);
+}
+
+/** The printed report on some seeds' runs of `weeks` weeks. */
+function report(runs: SeedRun[], weeks: number): void {
   for (const r of runs) console.log(seedLine(r));
   console.log('\nMedians over seeds (gap: weeks to the auto-player\'s next wanted purchase):');
   console.log(trackTable(runs, weeks));

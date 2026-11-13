@@ -2,7 +2,27 @@
 
 import type { Choice, Command, GameEvent, GameState, Merc, TallyKey } from './types';
 
-export const clone = <T>(x: T): T => JSON.parse(JSON.stringify(x)) as T;
+/** A deep copy that is exactly JSON.parse(JSON.stringify(x)) for the plain data a state holds (undefined fields dropped, undefined
+ *  in arrays → null, NaN/±Infinity → null, -0 → 0, keys in the same order), walked directly: the bench's top cost was the JSON round trip. */
+export const clone = <T>(x: T): T => jsonCopy(x) as T;
+function jsonCopy(x: unknown): unknown {
+  if (typeof x === 'number') return Number.isFinite(x) ? (x === 0 ? 0 : x) : null;
+  if (x === null || typeof x !== 'object') return x;
+  if (typeof (x as { toJSON?: unknown }).toJSON === 'function') return JSON.parse(JSON.stringify(x)); // never in a state; kept exact
+  if (Array.isArray(x)) {
+    const out = new Array(x.length);
+    for (let i = 0; i < x.length; i++) { const v = x[i]; out[i] = v === undefined || typeof v === 'function' || typeof v === 'symbol' ? null : jsonCopy(v); }
+    return out;
+  }
+  const out: Record<string, unknown> = {};
+  for (const k of Object.keys(x)) {
+    const v = (x as Record<string, unknown>)[k];
+    if (v === undefined || typeof v === 'function' || typeof v === 'symbol') continue;
+    if (k === '__proto__') Object.defineProperty(out, k, { value: jsonCopy(v), enumerable: true, writable: true, configurable: true });
+    else out[k] = jsonCopy(v);
+  }
+  return out;
+}
 
 /** A fresh id for anything the game makes: prefix + the state's counter (deterministic, survives the save). */
 export function newId(s: GameState, prefix: string): string {

@@ -48,3 +48,6 @@ v5/test/screens/
 
 # a symlinked node_modules (worktrees) is a file, which "node_modules/" does not match
 /v5/node_modules
+
+# the bench's baseline cache (bench --baseline <commit>, v5/src/cli/bench-cache.ts)
+experiments/.bench-cache/

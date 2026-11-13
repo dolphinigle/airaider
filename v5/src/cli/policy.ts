@@ -290,13 +290,16 @@ const rationOf = (s: GameState, c: { kind: string; building: string; node?: stri
   c.kind === 'node' ? rationMakers(s).get(`${c.building}|${c.node}`) : c.kind === 'research' || c.kind === 'build' ? rationMakers(s).get(c.building) : undefined;
 /** D-0426, D-0449: the Food and Drink ration goods in a pinch: short of the winter stockpile while a halt is near, or drawn faster than made with under HABITS.urgentWeeks of stock. */
 const leaveDraws = (s: GameState): [string, number][] => [...rationDraws(s)].filter(([, d]) => d.need === 'Food' || d.need === 'Drink').map(([g, d]) => [g, d.draw]);
+const PINCH = new WeakMap<GameState, Set<string>>(); // per state, as rationDraws (pinchSource asks it once per candidate; read only)
 function foodPinch(s: GameState): Set<string> {
-  const out = new Set<string>();
-  for (const [g, draw] of leaveDraws(s)) {
-    const st = s.stock[g] ?? 0, made = s.base.flows[g]?.made ?? 0;
-    if (st < winterNeed(s, g) || (made < draw && st < HABITS.urgentWeeks * draw)) out.add(g);
-  }
-  return out;
+  return memo(PINCH, s, () => {
+    const out = new Set<string>();
+    for (const [g, draw] of leaveDraws(s)) {
+      const st = s.stock[g] ?? 0, made = s.base.flows[g]?.made ?? 0;
+      if (st < winterNeed(s, g) || (made < draw && st < HABITS.urgentWeeks * draw)) out.add(g);
+    }
+    return out;
+  });
 }
 /** A good a halt building gathers (the winter stops it). */
 const halted = (g: string): boolean => FOOD_GOODS.has(g) && !!GOODS[g]?.sources.some(x => P.calendar.haltBuildings.includes(x.building));
