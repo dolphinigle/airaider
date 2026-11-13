@@ -45,21 +45,40 @@
       - The alchemist's work slot is rewritten (feet named) but not redrawn. A fresh pair for both mercs, with the D-0573 faces, is about $0.09, on the designer's pick.
       - The wolf's wind-up still swings past the box line.
       - The sprites are scaled up about 1.3x.
-  - **Resume here after /compact: NEXT, the designer: "after this we're going to go over the character pose sheets etc".**
-    - That is the spec rewrite before the full set: every race x gender x art key (`artKey`: a combat skill by its style, D-0561), written in `SPEC_FIELDS` slots.
-    - Start from E-0041's reviewed specs (`experiments/E-0041-*/specs/*.json`) and the current skill and style list (`v5/src/engine/roster/index.ts` `STYLE_ART`, `CLASS_ART`).
-    - **The rewrite follows E-0206 `pose-writer-rules.md`, every rule included** (the designer: "pose-writer rule good, pls rmb that when we're redoing poses later"):
-      - every pose names where the feet are;
-      - every narrow-box pose fits its cell, weapon included (long weapons upright, level only in the wide attack);
-      - serious per merc and held; leisure held and different from rest; rest and work compact;
-      - minimal props; tears only on hurt;
-      - the art appeal rules (memory `character-art-appeal.md`).
-    - The designer's open taste flags:
-      - chibi women read cute;
-      - "chuunibyou" may pull a face younger;
-      - the wolf's splash shows nipples.
-  - **Run, check, cut, show:** generate with `FACES=c node gen9.mjs <c>`, then `LAYOUT=r12 node gen10.mjs <c>`. Check with `python3 grid-check.py <png> 1,1,1,1,1 1,1,1,1,1 1,1,1,2` (columns and row heights). Cut with `python3 cut8.py` (keys r12). Build the page with `python3 build10.py <out.html>`. All costs go to `cost.json`. Retry a moderation refusal once.
-  - **Before the full run:** each spec gets one trade's minimal-props work pose and a leisure pose; the wolf's greatsword still reaches box edges; foes are untested; the engine loads a splash, four faces and a 5x3 sheet per merc.
+  - **Plan (designer, 2026-11-13): "(1) get the table readfy for persona/color-scheme/archetype one, then (2) get the posing done, then (3) use batch to generate".**
+  - **Step 1 DONE, waiting on the designer's read: the v3 table (E-0208).** 540 characters: 12 race-genders x 45 keys (28 fight styles from D-0576/D-0580 + 17 work skills; `natural-weapons` only for wolfkin, catkin and dragonkin, `beast-form` only for human, elf and orc).
+    - **Files:**
+      - `experiments/E-0208-*/table/<race>-<gender>.json`: the source of truth. Each row has key, skill, body, archetype_family and twist, personality, expression, clothing_family, clothing_subtype and clothing, three colors, furry, gear.
+      - `quotas-v3.json`: the counts.
+      - `brief.md` and `audit-brief.md`: the rules.
+      - `table-check.mjs`: the code check.
+      - `dup-scan.py`: near-duplicate hints.
+      - `page.py`: the page at https://claude.ai/artifact/5QZxedoXwV5zCT3rWi5xei. The distribution page is https://claude.ai/artifact/Xu2KaR1HK1KxgUnsjvCwEs.
+    - **The designer's rulings for the table (all in E-0208 README and the briefs):**
+      - the E-0048 mix scaled to 45;
+      - a military clothing family at 5% ("put at 5% each");
+      - old characters are not protected ("all the images will be redone");
+      - one key's persona family appears in at most 2 races of a gender ("almost all of x are y");
+      - no two characters or outfits alike within a gender ("same as clothing"), with armor variety ("full armor white, full armor black, chain armor, sleeveless armor");
+      - blends allowed ("bad boy tsundere");
+      - one lusty woman per race; the dragonkin is a lusty sadist with an always-flushed face ("its staple in gacha", "her face should be like blushing ... all the way"); three lecher men are openly thirsty;
+      - adults only ("no lolis, no underage whatsoever"), but shy and blushing are fine on adults ("whats wrong with that?").
+  - **NEXT, step 2: pose writing** for all 540 rows, in E-0206 `prompt-final.mjs` `SPEC_FIELDS` slots, following `pose-writer-rules.md` in full:
+    - every pose names the feet;
+    - narrow-box poses fit one cell, with long weapons upright;
+    - serious is per merc and held; leisure is held and different from rest; rest and work are compact;
+    - minimal props; tears only on hurt;
+    - Natural weapons use the merc's own claws; Beast form transforms in the wind-up and attack;
+    - the art appeal rules.
+
+    Use the E-0041 specs' poses as a start where a row kept its character. Taste flags still open: chibi women read cute; "chuunibyou" may pull younger; the wolf's splash shows nipples.
+  - **Step 3: generate through the Batch API (D-0581, half price; E-0206 `batch-test.mjs` is the pattern).**
+    - Splashes go in one batch, then their sheets in a second.
+    - About $0.0217 a merc, about $12 for 540, $14-15 with re-rolls.
+    - Trial about 8 first (designer: "we likely want to trial 8 or so first").
+    - The batch test took 22 min for the splash and 60 min for the sheet; usage matched the direct calls.
+  - **Run, check, cut, show** (direct-call scripts, for one-off checks): generate with `FACES=c node gen9.mjs <c>`, then `LAYOUT=r12 node gen10.mjs <c>`, or `gen-final.mjs`. Check with `python3 grid-check.py <png> 1,1,1,1,1 1,1,1,1,1 1,1,1,2`. Cut with `python3 cut8.py`, or `v5/scripts/cut-unit-v2.py` for the game. All costs go to `cost.json`.
+  - **The engine's art keys** (`STYLE_ART` in `v5/src/engine/roster/index.ts`) still map styles to the old slugs. When the set lands, they map to E-0208's 45 keys (`quotas-v3.json` keys), and `ART_STANDIN` turns off.
 - **After the go:** one Opus builder for rules and text UI (economy check level), then the stage (UI only), then the designer plays.
 
 **Merged this turn (2026-11-13), no builder running:**
