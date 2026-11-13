@@ -171,6 +171,10 @@ export function spritePrompt(sp, opts = {}) {
   const tape = (opts.tape || opts.line) && sp.height_cm, tmpl = opts.template && sp.height_cm, line = opts.line && !tmpl && sp.height_cm;
   // E-0211 line variant (designer: "ASK them to draw a yellow line (that you later remove) BEHIND the character denoting their full height when
   // standing (so x% of a cell height)"): no template; the model draws the guide itself, then the figure to it. The yellow is keyed out after.
+  // E-0211 percent variant (designer: "draw a LINE at 70% of the cell -- this is the character height when standing still, the head should barely
+  // touch this line"): no template, no metres, the line given as a share of the box.
+  const pct = opts.pct && !tmpl && sp.height_cm ? Math.round(sp.height_cm / BOX_CM * 100) : 0;
+  const PCT = pct ? `In every narrow box, draw a thin yellow (#FFFF00) dashed horizontal line across the box at ${pct}% of the box height, measured up from the bottom of the box (about ${Math.round(341 * (1 - pct / 100))} pixels below the top of the box), so ${100 - pct}% of the box is above it. This line is the character's height when standing still: in every standing box the top of the head (not counting horns or ears) should barely touch this line and never cross it. Crouching, kneeling and sitting poses sit lower at the same scale, and the wide attack box uses the same scale.` : null;
   const LINE = line ? `In every narrow box, first draw a thin yellow (#FFFF00) dashed horizontal line BEHIND the character marking their full height when standing: ${sp.height_cm} cm, at the ${(sp.height_cm / 100).toFixed(2)} m mark on the tape, about ${Math.round(sp.height_cm / BOX_CM * 100)}% of the box height up from the ground line. Then draw the character so that WHEN STANDING the top of the head (not counting horns or ears) touches that yellow line, never above it; crouching, kneeling and sitting poses sit lower at the same scale, and the wide attack box uses the same scale.` : null;
   const p = sp.poses, r = p.rest, w = p.work;
   return [
@@ -179,6 +183,7 @@ export function spritePrompt(sp, opts = {}) {
     `Subject: ${subjectShort(sp)}. The same character, identical design, drawn fourteen times. ${ADULT}`,       // SLOT
     tape ? SPRITE_LAYOUT_TAPE(sp) : SPRITE_LAYOUT,
     ...(LINE ? [LINE] : []),
+    ...(PCT ? [PCT] : []),
     // SLOTS: idle, leisure, rest
     `Top row, left to right: 1 idle A, ${IDLE_A}, ${p.idle}; 2 idle B, ${IDLE_B}; 3 leisure, ${p.leisure}; 4 rest A: ${r.pose}, ${r.a}; 5 rest B: the same pose, ${r.b}.`,
     // SLOTS: serious, hurt, victory, work

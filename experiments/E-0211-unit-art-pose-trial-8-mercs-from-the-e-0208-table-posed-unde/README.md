@@ -37,6 +37,8 @@ A pose fails if its box crops it, if the outfit drifts between boxes, if a long 
 
 **Template without the tape (run tm2; designer: "now remove the 'height meter' on the left").** Boxes back to full width, only the head line guides height. Standing boxes: commandant 87-91% with horns and ponytail (head on the line), brawler 85-86% (asked 84%); rows even. Same cost as with the tape ($0.038 a sheet; the template image is the same size either way, +$0.011 against no template).
 
+**Percent line in words (run pc1; designer: "draw a LINE at 70% of the cell -- this is the character height when standing still, the head should barely touch this line").** No template: "a thin yellow dashed line at 76% of the box height, measured up from the bottom (about 82 pixels below the top)". The model draws the line near the top of the box (about 90%) and the head touches it: commandant 94-96%, brawler 90-91% (asked 84%); rows uneven again. Sample `samples/pct-commandant.jpg`.
+
 **Model-drawn line (run ln1, the designer's "ASK them to draw a yellow line ... BEHIND the character", no template): fails.** It drew a "1.85 m" line near its own 2 m mark, figures still 93-98%, and it numbered the boxes. Sample `samples/line-brawler.jpg`.
 
 ## Verdict

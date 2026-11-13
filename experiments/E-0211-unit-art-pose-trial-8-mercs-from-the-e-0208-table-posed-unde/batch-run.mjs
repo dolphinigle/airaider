@@ -54,7 +54,7 @@ const direct = async id => {
   }
   const fd = new FormData();
   const tmpl = process.env.TEMPLATE && sp.height_cm ? path.join(here, 'raw', `template-${sp.height_cm}.png`) : null; // E-0211: the drawn empty sheet first
-  fd.append('model', MODEL); fd.append('prompt', spritePrompt(sp, { tape: !!process.env.TAPE, template: !!tmpl, line: !!process.env.LINE }));
+  fd.append('model', MODEL); fd.append('prompt', spritePrompt(sp, { tape: !!process.env.TAPE, template: !!tmpl, line: !!process.env.LINE, pct: !!process.env.PCT }));
   if (tmpl) fd.append('image[]', new Blob([fs.readFileSync(tmpl)], { type: 'image/png' }), 'template.png'); fd.append('size', '1280x1024'); fd.append('quality', Q);
   fd.append('image[]', new Blob([fs.readFileSync(sPng)], { type: 'image/png' }), 'splash.png');
   const r = JSON.parse(await api('images/edits', { method: 'POST', body: fd }));
