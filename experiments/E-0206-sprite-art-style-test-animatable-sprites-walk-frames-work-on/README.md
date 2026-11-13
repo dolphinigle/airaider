@@ -5,8 +5,8 @@ date: 2026-11-13
 status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Which sprite style, drawn by gpt-image-2 from a merc's kept splash, gives animatable frames (3-frame walk, 2-frame work, attack wind-up and strike) that read at fight and tile size?
-verdict: Accepted recipe (D-0564): gpt-image-2.5 Sunburst at medium, a 1024x1024 splash then a 1280x1024 5x3 mini-anime sprite sheet with the splash supplied ($0.042 a merc); mid-stride + passing walk frames animate; a row of one narrow box then two wide ones drifts off the grid, every other row shape aligns
-decisions: [D-0563, D-0564]             # decisions it led to or proposed, e.g. [D-0005]
+verdict: FINAL design (D-0565): gpt-image-2.5 Sunburst at medium, a 1024x1024 splash + four three-quarter faces, then a 1280x1024 5x3 mini-anime sheet (idle, idle, leisure, rest, rest / serious, hurt, victory, work, work / walk, walk, wind-up, wide attack) with that image supplied, $0.044 a merc; walk/attack on the bottom row keeps the rows even; the prompt wording may still improve
+decisions: [D-0563, D-0564, D-0565]             # decisions it led to or proposed, e.g. [D-0005]
 commit: 934089c9
 ---
 
@@ -244,6 +244,8 @@ Layout (the designer): idle A, idle B, walk step, walk passing, victory / seriou
 - **Round 12, faces vs splash only** (designer: "yea as long as cutter works its fine", then "next create an artifact with the one supplied witha ll faces and one with just the splash"): r12 sheets with splash + faces supplied (`LAYOUT=r12 gen10.mjs`, $0.0267-0.0270, 1024 image input tokens) against splash only (r12s, $0.0246-0.0249, 768). Per merc with the $0.017 splash-and-faces call: $0.044 against $0.042. Rows even on both (337-344); bottom-row columns drift 42-81 px on all four, which the cutter absorbs. Page: build10.py + page10.html, published as its own artifact.
 
 ## Verdict
+
+**Final (2026-11-13, D-0565):** the designer accepted the FINAL design: the splash + four faces call (round 9 draw c's wording), then the round 12 sheet with that image supplied. Samples: `samples/final-splashfaces-<c>.jpg`, `samples/final-sprites-<c>.jpg`, with the exact prompts in `samples/final-prompt-*.txt`. The prompt wording is open to improvement (next: Fable refines it, then a confirm round).
 
 Round 1: every style is cheap and consistent enough to make the full roster (384 sheets, about $4.70 at low). Proposed pick: **hi-bit pixel** (adult proportions keep the builds, the pixel grid hides frame drift, cleanup is automatic); runner-up clean flat anime (`flat2`). The designer chooses; no decision until then.
 

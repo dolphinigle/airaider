@@ -1,11 +1,11 @@
 ---
 id: D-0564
 title: Unit art recipe v2: gpt-image-2.5 Sunburst at medium for both a 1024x1024 splash and a 1280x1024 5x3 sprite sheet with that splash supplied; no row mixes one narrow box with two wide ones; supersedes D-0563
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded        # proposed | accepted | rejected | superseded
 date: 2026-11-13
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: [D-0563]      # e.g. [D-0003]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0565     # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0206]        # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---

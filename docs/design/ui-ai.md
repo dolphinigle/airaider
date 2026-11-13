@@ -129,16 +129,17 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
 - **Unit art is a fixed set** (D-0327, superseding D-0316): one sheet per race × gender × top skill (372) plus 12 foe sheets, made once from E-0041's reviewed specs and shipped. A merc or captive shows the sheet of its race, gender and highest-star skill, in every AI mode; a game never generates unit images.
 - **A cutter** keys the magenta (each sheet's own shade), gives each part to the splash or its cell, and moves every pose onto one ground line and centre line so the UI scales and swaps them together (D-0319).
 
-### Characters: the next recipe (D-0564, accepted 2026-11-13; the set is not yet regenerated)
+### Characters: the FINAL design (D-0565, accepted 2026-11-13; the prompt wording may still improve; the set is not yet regenerated)
 
-- **Two calls a merc, about $0.042, model `gpt-image-2.5-sunburst`, both at `medium`:**
-  - a 1024x1024 splash (`images/generations`, E-0041's splash prompt);
-  - then a 1280x1024 sprite sheet (`images/edits`) with that splash as its only input image (D-0564, superseding D-0563).
-- **Sprite sheet:** mini anime style, cyan-outlined boxes in a 5x3 grid of 256x341 cells. No row holds one narrow box followed by two wide ones, because that row drifts off the columns.
-  - Top row: idle A, idle B, walk A (mid-stride), walk B (passing), victory.
-  - Middle row: hurt, then two trades with frames A and B each, one cell each, minimal props.
-  - Bottom row: rest A, rest B, wind-up, a wide attack.
-  - The code cuts the boxes and lines frames up on feet and chest (D-0564, E-0206).
+- **Two calls a merc, about $0.044, model `gpt-image-2.5-sunburst`, both at `medium`:**
+  - **Splash and faces:** one 1024x1024 image (`images/generations`). The splash is in a 768x1024 panel on the left. Four 256x256 face portraits are stacked on the right, chest up, three-quarter view (the head turned about 30 degrees right). The faces are neutral (the base card), happy/confident with a confident grin (quest success, level-ups), serious/angry (facing a boss, losing Morale) and shocked/flustered (a failed skill check, a botched job). Talking shows a face, not a sprite.
+  - **Sprite sheet:** then a 1280x1024 sheet (`images/edits`) with the whole splash-and-faces image as its only input.
+- **Sprite sheet:** mini anime style, cyan-outlined boxes in a 5x3 grid of 256x341 cells.
+  - Top row: idle A, idle B, leisure (off duty, a persona pose), rest A, rest B.
+  - Middle row: serious (arms crossed), hurt, victory, work A, work B (the top trade, minimal props).
+  - Bottom row: walk A (mid-stride), walk B (passing), wind-up, a wide attack.
+  - Walk, wind-up and attack sit on the bottom row because a sitting pose there let the row shrink, and the figures with it.
+- **Cutting (code):** each box is read from its own lines, so a drifted column doesn't matter. Frames line up on feet and chest. A sheet whose row heights miss by more than about 20 px is re-rolled (D-0565, E-0206).
 - **Where it is used:** a fixed set made once for the prototype and the offline game. The online AI game generates each merc's two images on demand with the same recipe (designer: "these images we just reuse for the prototype and theo ffline version. in the online ai version its created on demand"). Until the set is regenerated, the D-0319 sheets above stay in use.
 
 ### Made once and reused
