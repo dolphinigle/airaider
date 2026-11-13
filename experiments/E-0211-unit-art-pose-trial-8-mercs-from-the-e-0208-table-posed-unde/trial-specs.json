@@ -1,0 +1,435 @@
+{
+  "_why": "E-0211 trial: 8 E-0208 rows written into E-0206 prompt-final.mjs specs under pose-writer-rules.md (D-0586). Table text is kept; face, details, body phrase, persona word and poses are the pose writer's. The work-skill smith's gear is his hammer; the anvil lives only in his work pose.",
+  "commandant": {
+    "table": "dragonkin-woman/leadership",
+    "name": "Dragonkin crop-wielding commandant",
+    "race": "dragonkin",
+    "gender": "woman",
+    "skill": "Leadership",
+    "furry": false,
+    "body": "a curvy adult build: a full bust, a narrow waist, wide hips, long strong legs, long dark-red horns swept back, a slim dark-red-scaled dragon tail",
+    "face": "long straight dark wine-red hair in a high ponytail, fair skin with a constant pink flush across her cheeks, steel-blue eyes with slit pupils under heavy lids, full parted lips, a mature face",
+    "details": "a silver rank star on her collar",
+    "clothes": "a fitted pine-green officer's tunic unbuttoned to the sternum and tailored close over her bust and waist, dark-red epaulettes, a dark-red sash across the chest, a black sword belt, fitted black riding breeches hugging her hips and thighs, tall black heeled riding boots, black leather gloves",
+    "gear": "a black leather riding crop, a slim officer's sabre at her hip",
+    "colors": [
+      [
+        "pine green",
+        "#2c4a3a"
+      ],
+      [
+        "black",
+        "#1a1a1e"
+      ],
+      [
+        "dark red",
+        "#7a1a24"
+      ]
+    ],
+    "persona": "Sadistic commandant",
+    "personality": "domineering, teasing, always flushed with the thrill of command; calls the company's men her hoard",
+    "expression": "always flushed: a heated, half-lidded, blushing smirk, cheeks pink, lips parted, the thrill showing on her face",
+    "faces": {
+      "neutral": "a flushed, half-lidded smirk, cheeks pink, lips slightly parted",
+      "happy": "a breathless, delighted smirk, her cheeks burning pink, the chin up",
+      "serious": "a cold glare down her nose, her cheeks still flushed pink, a thin cruel smile",
+      "shocked": "eyes wide, the mouth open in a gasp, a deep red blush across her whole face, a big sweat drop on the brow"
+    },
+    "poses": {
+      "splash": "striding sideways across the panel in her heeled boots, hips swaying, tapping the riding crop against her gloved palm, her tail curling behind her, her flushed face turned to the viewer in a heated smirk",
+      "idle": "standing tall with her feet apart and her weight on one hip, the riding crop held in one gloved hand against her thigh, the other hand on the sheathed sabre's hilt, cheeks flushed pink, a heated smirk to the right",
+      "attack": "a long lunge to the right on a bent front leg, the sabre thrust out at full reach in one hand, the riding crop held back in the other, her tail lashing behind, cheeks flushed, a fierce smirk",
+      "hurt": "knocked back onto her rear heel, one gloved forearm raised to guard, the sabre held low, teeth gritted, her face flushed a deeper red, a sleeve and a breeches leg torn",
+      "victory": "standing with her feet apart and one boot forward, the riding crop tapped against her flushed cheek, laughing, the sabre sheathed at her hip",
+      "serious": "feet set apart, the sabre drawn and held point-down at her side, the riding crop held in her other hand, chin raised, glaring right with flushed cheeks and a thin smile",
+      "leisure": "standing with her ankles crossed and her weight on one hip, sipping dark red wine from one goblet, the riding crop tucked under her arm, the sabre at her hip, cheeks flushed, eyes half-lidded and smug",
+      "rest": {
+        "pose": "sitting on the ground with her legs folded to one side, the sabre at her hip, fanning her flushed face with one gloved hand",
+        "a": "fanning herself, eyes closed, breathless",
+        "b": "the hand lowered to her lap, a satisfied sigh, her cheeks still pink"
+      },
+      "work": {
+        "trade": "Leadership",
+        "pose": "standing with her feet apart, barking an order and pointing the riding crop to the right, her free hand on her hip, cheeks flushed",
+        "a": "the crop raised high, the mouth open mid-order",
+        "b": "the crop snapped down to point right, a flushed, satisfied smirk"
+      },
+      "windup": "feet set apart, the sabre drawn and pulled back at her hip ready to thrust, the riding crop in her other hand, cheeks flushed"
+    }
+  },
+  "raider": {
+    "table": "catkin-man/natural-weapons",
+    "name": "Catkin feral raider",
+    "race": "catkin",
+    "gender": "man",
+    "skill": "Natural weapons",
+    "furry": true,
+    "body": "a heavily muscled bara furry build: huge furry pecs, boulder shoulders, thick rosetted furry arms, a thick solid furry waist, massive furry thighs, a long thick jaguar tail",
+    "face": "a jaguar's head with a massive jaw and broad muzzle, deep burnt-orange fur with large black rosettes, a cream muzzle, chest and belly, wild yellow eyes, bone-white chalk paint across the muzzle",
+    "details": "white chalk handprints on his chest fur",
+    "clothes": "a ragged red cloth breechclout on a rope belt with a visible bulge at the crotch, strings of bone and claw charms across his bare furry chest, iron-studded bracers, fur-wrapped shins, bare paws",
+    "gear": "no weapon: his own long hooked claws, his fangs and his lashing jaguar tail",
+    "colors": [
+      [
+        "rag red",
+        "#9a2a24"
+      ],
+      [
+        "iron grey",
+        "#6b6f75"
+      ],
+      [
+        "claw bone",
+        "#e8e0cc"
+      ]
+    ],
+    "persona": "Wild barbarian",
+    "personality": "silent, wild, battle-crazed; grins without a word and purrs once the blood starts",
+    "expression": "a wide, silent, fanged grin, eyes wild",
+    "faces": {
+      "happy": "a wide, silent, fanged grin, the eyes narrowed to slits in pleasure"
+    },
+    "poses": {
+      "splash": "springing sideways across the panel in a pounce, both clawed hands spread wide with the claws out, his tail whipping behind him, his face turned to the viewer in a silent fanged grin",
+      "idle": "a low crouching stance with his feet wide and knees bent, both clawed hands raised open in front of his chest, claws out, tail swaying, grinning silently to the right",
+      "attack": "a long leaping claw slash to the right, his body stretched out in mid-air, both clawed hands raking forward at full reach, four bright slash trails in total ending inside the box, fangs bared",
+      "hurt": "knocked down onto one knee, one clawed hand planted on the ground, the other raised to guard, ears flat, a pained snarl, his charm strings snapped and his bracer straps torn, the rope belt still tied",
+      "victory": "standing on wide-planted feet, head tipped back in a deep rumbling purr, eyes shut, one clawed hand flexed up beside his grinning face",
+      "serious": "feet planted wide, shoulders hunched forward, both clawed hands hanging low with the claws fully out, ears pinned back, the grin gone, a silent stare to the right",
+      "leisure": "standing with his feet apart in a long lazy cat stretch, arms stretched up to the top of his head, back arched, eyes shut, tail curled up",
+      "rest": {
+        "pose": "curled up on his side on the ground, knees drawn in, his tail wrapped around his feet, dozing",
+        "a": "eyes shut, the chest rising in a slow purr",
+        "b": "one ear flicking, the tail tip twitching"
+      },
+      "work": {
+        "trade": "Survival",
+        "pose": "kneeling on one knee over a small pile of kindling at his knee, striking two flints together, sparks flying",
+        "a": "the flints held apart, ready to strike",
+        "b": "the flints struck together, a shower of sparks onto the kindling"
+      },
+      "windup": "crouched low on wide-planted feet, both clawed hands drawn back at his hips with the claws out, tail raised, ready to spring"
+    }
+  },
+  "brawler": {
+    "table": "human-man/beast-form",
+    "name": "Human beastblood brawler",
+    "race": "human",
+    "gender": "man",
+    "skill": "Beast form",
+    "furry": false,
+    "body": "a massive bara build: huge bare pecs, broad shoulders, huge arms, a thick solid waist, tree-trunk thighs",
+    "face": "a long wild dark-brown mane, a braided dark-brown beard with iron rings, tanned skin, white war-paint stripes across his face, gold eyes",
+    "details": "a necklace of wolf teeth",
+    "clothes": "bare-chested, white war-paint stripes across his huge chest and arms, a short grey fur-trimmed leather loincloth over tight dark leather shorts with a visible bulge at the crotch, a wide studded belt, fur-wrapped shins and boots",
+    "gear": "no weapon: bare fists",
+    "transform": "a hulking horned wolf-beast: a broad, heavily muscled build in a sleek wolf-grey pelt, a ridge of dark wolfish hackles down the spine, black horn-and-bone claws, curled black horns, eyes burning gold, still wearing his loincloth, shorts and studded belt",
+    "colors": [
+      [
+        "wolf grey fur",
+        "#7d7872"
+      ],
+      [
+        "war-paint white",
+        "#f0ede6"
+      ],
+      [
+        "dark leather",
+        "#3b2a1e"
+      ]
+    ],
+    "persona": "Bad boy",
+    "personality": "cocky, wild, reckless; grins as the beast takes over, then carries the wounded off the field",
+    "expression": "a wild, fanged battle grin, eyes blazing gold",
+    "poses": {
+      "splash": "two-in-one: he stands front and center on wide-planted feet, about four fifths of the panel's height, bare fists raised in a brawler's guard, a wild grin at the viewer; behind him his horned wolf-beast form rises a little taller, copying his guard, its horns inside the panel",
+      "idle": "a boxer's stance with his feet apart and his weight on the back foot, both bare fists raised, a cocky grin to the right, gold eyes",
+      "windup": "the change under way: crouched low on wide feet, one arm drawn back, his forearms thickened into grey fur and black horn-and-bone claws, hackles rising along his spine, curled horns breaking from his brow, eyes burning gold",
+      "attack": "fully changed into the horned wolf-beast, crouched low in a long lunge to the right and no taller than in box 13, one huge clawed arm raking forward at full reach and the other drawn back, jaws open in a roar, three claw trails ending inside the box",
+      "hurt": "knocked back onto his rear foot, one forearm raised to block, teeth gritted, the wide studded belt and the loincloth's ties torn",
+      "victory": "standing tall on planted feet, still half-changed with the curled horns and gold eyes showing, both fists raised to head height, howling with laughter",
+      "serious": "feet planted wide, head lowered, cracking his knuckles in front of his chest, eyes burning gold, a dark grin to the right",
+      "leisure": "standing loose with his feet apart, one hand scratching his chest, the other raising one big clay jug of ale to his grinning mouth",
+      "rest": {
+        "pose": "sitting on the ground with his knees drawn up and his forearms resting on them, catching his breath",
+        "a": "the head tipped back, eyes closed, chest heaving",
+        "b": "the head lowered, a tired grin, wiping his brow with a forearm"
+      },
+      "work": {
+        "trade": "Doctor",
+        "pose": "kneeling on one knee, rolling a long strip of linen bandage into a tight roll between his big hands",
+        "a": "the linen strip pulled out long between his hands",
+        "b": "the roll wound tight in his fist"
+      }
+    }
+  },
+  "naginata": {
+    "table": "elf-woman/polearm",
+    "name": "Elf naginata noble",
+    "race": "elf",
+    "gender": "woman",
+    "skill": "Polearm",
+    "furry": false,
+    "body": "a tall, elegant high elf build: very tall and slender, long legs, a slim waist, a medium bust, an upright posture",
+    "face": "long straight silver-blonde hair held by a jeweled clip, fair skin, long pointed ears, cool sky-blue eyes, fine aristocratic features, glossy pink lips, a mature face",
+    "details": "a small gold crest earring",
+    "clothes": "fitted white-and-rose-gold armor: a white breastplate with rose-gold filigree shaped close to her body, a sky-blue silk skirt split high on both sides over white thigh-high stockings, rose-gold-trimmed white gauntlets, white armored heeled boots, a short sky-blue half-cape",
+    "gear": "a tasseled naginata a little taller than she is",
+    "colors": [
+      [
+        "pearl white",
+        "#f4f4f2"
+      ],
+      [
+        "sky blue",
+        "#7cc0ea"
+      ],
+      [
+        "rose gold",
+        "#d9a08a"
+      ]
+    ],
+    "persona": "Ojou-sama",
+    "personality": "proud, pampered, graceful; refuses her servants nothing, yet curries and braids her mare herself every dawn",
+    "expression": "a haughty smirk, looking down her nose through half-lidded eyes",
+    "faces": {
+      "happy": "a haughty, satisfied smile, the eyes half-closed, the chin up"
+    },
+    "poses": {
+      "splash": "mid-turn in a graceful spin, her feet crossed, the naginata swept up along the panel's diagonal behind her, the split skirt and half-cape flaring, looking down her nose at the viewer with a haughty smirk",
+      "idle": "standing tall with her heels together and her weight on one hip, the naginata held upright at her side in one gauntleted hand, its butt beside her boot, chin raised to the right",
+      "attack": "a long low lunge to the right, the naginata swept level at full reach in both hands, the curved blade leading, the skirt and cape flaring behind her",
+      "hurt": "pushed back onto her rear foot, the naginata held upright in front of her to block, wincing, the half-cape and the skirt hem torn",
+      "victory": "standing with her heels together, the naginata upright at her side, the back of one gauntleted hand raised to her lips in a haughty laugh, eyes closed",
+      "serious": "a crouched stance with her feet set apart, the naginata held upright in front of her in both hands with the blade beside her face, a cold half-lidded stare to the right",
+      "leisure": "standing with her weight on one hip, sipping tea from one porcelain cup held on a saucer, her little finger raised, the naginata leaning upright against her shoulder",
+      "rest": {
+        "pose": "sitting on the ground with her legs folded neatly to one side, the naginata standing upright beside her, fanning herself with a small lace fan",
+        "a": "fanning herself, eyes closed",
+        "b": "the fan lowered, a satisfied little sigh"
+      },
+      "work": {
+        "trade": "Animal handling",
+        "pose": "standing with her feet apart, the naginata leaning upright beside her, oiling a leather bridle held up in one hand, a cloth in the other",
+        "a": "the cloth at the top of the bridle",
+        "b": "the cloth drawn down to the bit, a pleased smile"
+      },
+      "windup": "feet set apart, the naginata drawn back level at her hip in both hands, the blade trailing behind her, ready to lunge"
+    }
+  },
+  "eclipse": {
+    "table": "wolfkin-woman/elemental-magic",
+    "name": "Wolfkin eclipse sorceress",
+    "race": "wolfkin",
+    "gender": "woman",
+    "skill": "Elemental magic",
+    "furry": false,
+    "body": "a voluptuous adult build: a full bust, a narrow waist, wide round hips, thick thighs, long legs, silver-grey wolf ears in place of human ears and a fluffy silver-grey wolf tail",
+    "face": "a human face with no fur, a mature face with high cheekbones, long wavy silver-white hair past her hips, fair skin, crimson eyes with dark lashes, dark plum lipstick",
+    "details": "a small crimson eclipse mark under one eye",
+    "clothes": "a high-cut night-sky leotard with four colored moon-phase panels, a sheer starry cape, lilac thigh-high boots, a silver crescent circlet",
+    "gear": "four small moons of fire, water, stone and wind circling her raised hand",
+    "colors": [
+      [
+        "night sky",
+        "#1a1f45"
+      ],
+      [
+        "lilac",
+        "#c8a2c8"
+      ],
+      [
+        "eclipse red",
+        "#c03040"
+      ]
+    ],
+    "persona": "Theatrical sorceress",
+    "personality": "grandiose, theatrical, earnest underneath; addresses her four elements as sworn knights of her shadow court",
+    "expression": "a dramatic, sweeping grin, one hand over her eye",
+    "poses": {
+      "splash": "floating sideways across the panel with her legs together, the fingers of one hand spread over one eye and the rest of her face clear, the other arm flung out with the four small moons circling her hand, the starry cape billowing",
+      "idle": "standing with her feet crossed at the ankles and one hip out, one hand raised with the four small moons circling it, the other hand on her hip, a smug grin to the right",
+      "attack": "standing on the left with her feet apart, one arm flung out to the right, the four moons fusing into a beam of fire, water, stone and wind that streaks to the right and ends inside the box, her cape flaring",
+      "hurt": "knocked back onto her rear foot, one arm thrown up to shield her face, the four moons scattered around her, gasping, the cape and her boot tops torn",
+      "victory": "a dramatic pose with her feet crossed, one hand covering one eye, the other arm raised to head height with the four moons circling the hand, laughing grandly",
+      "serious": "feet planted apart, both hands raised before her chest with the four moons locked in a tight ring between them, a cold crimson glare to the right, no grin",
+      "leisure": "standing with her weight on one hip, reading aloud from one small leather notebook of her own battle cries, her free hand raised theatrically, the four moons circling her shoulder",
+      "rest": {
+        "pose": "sitting on the ground with her legs folded to one side, the four small moons circling lazily above her head",
+        "a": "eyes closed, humming",
+        "b": "eyes open, poking one moon with a fingertip"
+      },
+      "work": {
+        "trade": "Lore",
+        "pose": "standing with her feet apart, writing in a heavy open tome held on one forearm with a quill, the four small moons circling her shoulder for light",
+        "a": "the quill raised, thinking, chin tilted",
+        "b": "the quill scratching across the page"
+      },
+      "windup": "feet set apart, both hands drawn back to her hip, the four moons gathering into a tight glowing ring between them"
+    }
+  },
+  "sniper": {
+    "table": "human-woman/crossbow",
+    "name": "Human crossbow sniper",
+    "race": "human",
+    "gender": "woman",
+    "skill": "Crossbow",
+    "furry": false,
+    "body": "a curvy late-twenties adult build: a full bust, a narrow waist, wide hips, long legs",
+    "face": "a chestnut braid over one shoulder, calm hazel eyes under heavy lids, freckled fair skin, a soft mouth, a mature face",
+    "details": "a feather tucked in her braid",
+    "clothes": "a fitted sleeveless tan leather jerkin buttoned high to the collar, skin-tight buckskin breeches, long fingerless gloves, a slate-grey hood down on her shoulders, a bolt case strapped across her back, soft brown boots",
+    "gear": "a heavy wooden crossbow",
+    "colors": [
+      [
+        "tan",
+        "#c8a77a"
+      ],
+      [
+        "brown",
+        "#5a3d24"
+      ],
+      [
+        "slate",
+        "#4a5560"
+      ]
+    ],
+    "persona": "Quiet sniper",
+    "personality": "quiet, shy, sharp-eyed; too shy to speak at camp, so she pins notes to the mess table with crossbow bolts",
+    "expression": "a quiet, focused look with one eye narrowed",
+    "posture": "kneeling",
+    "faces": {
+      "happy": "a small shy smile, a faint blush, the eyes lowered"
+    },
+    "poses": {
+      "splash": "kneeling on one knee, the crossbow aimed across the panel at her shoulder, her head turned to glance at the viewer over the stock with a faint blush",
+      "idle": "standing with her feet apart, the crossbow held upright against her chest in both hands, its stock at her hip, a quiet watchful look to the right",
+      "attack": "kneeling on one knee on the left, the crossbow aimed level to the right at her shoulder, a bolt streaking out to the right and ending inside the box",
+      "hurt": "stumbling back onto her rear foot, the crossbow clutched to her chest, one eye shut in a wince, her breeches and gloves torn",
+      "victory": "standing with her weight on one hip, the crossbow held upright at her side in one hand, the other hand on her hip, a small satisfied smile",
+      "serious": "standing side-on with her feet apart, the crossbow raised to her shoulder and sighted to the right, one eye narrowed, utterly still",
+      "leisure": "standing with her feet apart, the crossbow slung on her back, scribbling a note on a small scrap of paper held in her palm, a faint blush, a crossbow bolt tucked behind her ear",
+      "rest": {
+        "pose": "sitting cross-legged on the ground, eating a small apple, the crossbow standing upright beside her",
+        "a": "biting into the apple",
+        "b": "chewing, eyes half closed"
+      },
+      "work": {
+        "trade": "Crafting",
+        "pose": "kneeling on one knee, the crossbow on the ground beside her, fletching a crossbow bolt, winding thread around its feathers",
+        "a": "the bolt held up, the thread pulled taut",
+        "b": "the thread wound tight, the bolt lowered for a look"
+      },
+      "windup": "kneeling on one knee in the same spot as the attack, raising the crossbow to her shoulder"
+    }
+  },
+  "beastmaster": {
+    "table": "wolfkin-man/animal-companion",
+    "name": "Wolfkin beastmaster",
+    "race": "wolfkin",
+    "gender": "man",
+    "skill": "Animal companion",
+    "furry": true,
+    "body": "a musclegut furry build: massive furry arms, a broad thick furry chest, a firm round furry belly, thick heavy legs, a shaggy ruff at the neck",
+    "face": "banded grey-brown agouti fur with a cream muzzle, chest and belly, amber eyes under bushy brows, a broad shaggy muzzle, ears tipped back shyly",
+    "details": "a claw necklace over the jerkin",
+    "clothes": "a closed hide jerkin with a fur-lined collar, laced to the throat over his broad chest and round belly, the sleeves cut off at the shoulder to bare his massive furry arms, a rust-orange sash, plain moss-green hide breeches snug at the hips with a visible bulge at the crotch, fur-wrapped boots",
+    "gear": "a gnarled walking staff, with a knee-high brown wolverine companion at his side",
+    "colors": [
+      [
+        "hide brown",
+        "#7a5a3a"
+      ],
+      [
+        "moss green",
+        "#55693a"
+      ],
+      [
+        "rust orange",
+        "#b8541f"
+      ]
+    ],
+    "persona": "Gentle giant",
+    "personality": "gruff, shy, gentle, near-silent; a big guy who only talks to his wolverine",
+    "expression": "a shy, gruff look, glancing at the viewer from under his brows",
+    "posture": "crouching",
+    "faces": {
+      "happy": "a small shy smile under the muzzle, the chin tucked"
+    },
+    "poses": {
+      "splash": "crouching low beside his wolverine with one paw on its back, the staff planted upright in the other, glancing shyly up at the viewer",
+      "idle": "a heavy stance with his feet apart, the staff held upright in one paw beside him, the knee-high wolverine crouched snarling in front of his boots, facing right",
+      "attack": "a big two-handed thrust of the staff to the right at full reach as the wolverine leaps ahead of him to the right, claws out, both ending inside the box",
+      "hurt": "knocked back onto his rear foot, the staff held upright in front of him to block, the wolverine pressed against his leg, wincing, the jerkin's lacing burst open over his furry chest",
+      "victory": "standing with his feet apart, the staff upright in one paw, the wolverine sitting up at his feet as he gives it a thumbs-up, a small shy smile",
+      "serious": "feet planted wide, the staff gripped upright in both paws in front of him, ears flat, a low growl to the right, the wolverine bristling in front of his boots",
+      "leisure": "standing loose with his feet apart, cradling the wolverine in his big arms and scratching it behind the ears, murmuring to it, a shy smile",
+      "rest": {
+        "pose": "sitting cross-legged on the ground with the wolverine curled asleep in his lap, the staff standing upright against his shoulder",
+        "a": "dozing, the head nodding forward",
+        "b": "the head lifted, one ear twitching"
+      },
+      "work": {
+        "trade": "Survival",
+        "pose": "kneeling on one knee, the staff laid on the ground beside him, whittling a tent peg with a small knife, the wolverine sitting by his knee watching",
+        "a": "the knife at the top of the peg",
+        "b": "the knife drawn down, a curl of wood falling"
+      },
+      "windup": "feet set apart, the staff drawn back in both paws, the wolverine crouched low in front of him, ready to spring"
+    }
+  },
+  "smith": {
+    "table": "orc-man/smithing",
+    "name": "Orc weaponsmith",
+    "race": "orc",
+    "gender": "man",
+    "skill": "Smithing",
+    "furry": false,
+    "body": "a bara powerhouse orc build: massive forearms and shoulders, huge sweat-sheened pecs, a thick waist, heavy legs",
+    "face": "deep olive-green orc skin, short black hair and a soot-streaked black beard, gruff dark eyes, burn scars on one cheek and shoulder, two short tusks",
+    "details": "a knotted sweat rag around his neck",
+    "clothes": "bare-chested, low-slung rust-red work trousers held with a cream rope belt and a visible bulge at the crotch, a bronze torc, a thick leather guard on his hammer arm, heavy boots",
+    "gear": "a heavy smith's sledgehammer",
+    "colors": [
+      [
+        "bronze",
+        "#886e30"
+      ],
+      [
+        "rust red",
+        "#803f1b"
+      ],
+      [
+        "cream",
+        "#edf9c3"
+      ]
+    ],
+    "persona": "Craftsman",
+    "personality": "proud, stubborn, steady; will not sell a blade until he has watched the buyer fight",
+    "expression": "a gruff, steady glower",
+    "faces": {
+      "happy": "a rare small satisfied smile under the beard, the tusks showing"
+    },
+    "poses": {
+      "splash": "stepping sideways across the panel with his torso twisted, the sledgehammer raised overhead in both hands at the top of a mighty swing, the hammerhead inside the panel, glowering at the viewer",
+      "idle": "a wide planted stance, the sledgehammer held head-down at his side in one hand, its head resting on the ground beside his boot, a steady glower to the right",
+      "attack": "a huge level swing of the sledgehammer to the right at chest height, his whole torso twisted into it, the hammerhead at full reach",
+      "hurt": "staggered back onto his rear foot, the sledgehammer raised upright before him to block, teeth and tusks gritted, the arm-guard straps and the torc cord torn, the rope belt still tied",
+      "victory": "standing with his feet apart, the sledgehammer held head-up at shoulder height in one fist, the other arm flexed, a rare satisfied grin",
+      "serious": "feet planted wide, arms folded over his huge chest, the sledgehammer standing upright head-down against his leg, a hard stare to the right",
+      "leisure": "standing with his feet apart, the sledgehammer leaning upright against his leg, holding up one finished axe-head to the light and squinting along its edge, a proud half-smile",
+      "rest": {
+        "pose": "sitting cross-legged on the ground, drinking from one big leather waterskin",
+        "a": "the waterskin tipped up, drinking",
+        "b": "the waterskin lowered, wiping his beard with the back of his hand"
+      },
+      "work": {
+        "trade": "Smithing",
+        "pose": "standing with his feet apart over a small anvil at his feet, the sledgehammer leaning upright beside the anvil, hammering a red-hot axe-head held in tongs with a small hand hammer",
+        "a": "the hand hammer raised to shoulder height",
+        "b": "the hand hammer struck down, a few sparks flying"
+      },
+      "windup": "feet set wide, the sledgehammer drawn back low behind his hip in both hands, torso twisted away, ready to swing"
+    }
+  }
+}

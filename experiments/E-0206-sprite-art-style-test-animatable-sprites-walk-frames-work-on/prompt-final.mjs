@@ -34,7 +34,7 @@ export const SPEC_FIELDS = {
     attack: 'The signature attack to the right, written for a box twice as wide as the others: the body on the left, the reach on the right.',
     hurt: 'Hit from the right, and what tears. The only pose with torn clothes.',
     victory: 'The win pose.',
-    windup: 'Optional: the wind-up before the attack. Beast form mercs fill it with the change under way (D-0586); others leave it to the template.',
+    windup: 'The wind-up before the attack, matched to it (same stance, the weapon or spell drawn back); Beast form mercs show the change under way (D-0586). Left out, the template line is used.',
     serious: 'A hard, held pose from their persona and kit (D-0566). It varies per merc.',
     leisure: 'Their own off-duty moment, held, from what they like or probably like (D-0567, D-0586); varies and reads apart from rest.',
     rest: '{ pose, a, b }: one compact off-duty rest (sitting, eating, dozing, etc.) and the small change in frame A and in frame B, so A and B loop (D-0566, D-0568).',
@@ -76,7 +76,7 @@ const persona = sp => `${sp.persona ? (PERSONA_TEXT[sp.persona.toLowerCase()] ??
 // So call 1 is the accepted round-9 draw-c text again (the expression in the Subject, no NEAT, the r9 framing), minus only its "fit inside the
 // panel with room to spare" clause.
 // Beast form (D-0586): the subject names the beast form as an ability; only the boxes whose pose names it draw it.
-const beast = sp => sp.transform ? `; in battle can change into ${sp.transform}, drawn only where a box says so, otherwise their own self` : '';
+const beast = sp => sp.transform ? `; in battle can change into ${sp.transform}, drawn only where a box says so, otherwise ${sp.gender === 'woman' ? 'her' : 'his'} own self` : '';
 const subjectFull = sp => `${who(sp)}; ${sp.face}; ${sp.expression}; personality: ${persona(sp)}${sp.personality}; ${sp.details}; wearing ${sp.clothes}; carrying ${sp.gear}${beast(sp)}; color scheme: ${colorText(sp.colors)}`;
 // Call 2 sees the character in the reference image, so it gets less: the build, the face line (without it the hair drifted long), the traits,
 // the outfit and the gear (what the poses and the hurt tears name). The splash expression stays out: each box has its own.
