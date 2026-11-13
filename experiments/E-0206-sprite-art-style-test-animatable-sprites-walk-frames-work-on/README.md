@@ -134,6 +134,8 @@ The designer, verbatim: "you can test the new models in particular the prices."
 
 **Setup:** `node gen6.mjs <model> <splash|sprites|gif> [quality] [frames]`, models gpt-image-2.5-sunburst, gpt-image-2.5-flare, gpt-image-2.6-sunburst, gpt-image-2.6-flare (all callable on this account). Prompts verbatim from the gpt-image-2 runs: splash = `raw/r3-splash-wolf-1024x1024-a.txt` (generations, 1024x1024); sprites = `raw/r5-mini-wolf-w3.txt` (edits, 1024x1024, the gpt-image-2 splash draw a supplied); gif = a short walk-loop prompt in `gen6.mjs` (edits, the same splash, `output_format: gif`, 4 frames, 200 ms, 512x512, 2.6 only). 15 calls, $0.395. Usage is logged raw in cost.json; dollars use the published rates ($5/M text in, $8/M image in, $30/M image out, the same for 2, 2.5 and 2.6).
 
+Artifact (prices + samples): https://claude.ai/artifact/AavibShMUaQoiroX6kVpjE (built by `build6.py` + `page6.html`).
+
 **Result** (`samples/r6-splash-models.jpg`, `samples/r6-sprites-models.jpg`, `samples/r6-gpt-image-2.6-*-gif-frames.jpg`):
 
 | model | splash 1024 low | splash 1024 medium | sprites low (splash supplied) | sprites medium | two calls x 384, low / medium |
