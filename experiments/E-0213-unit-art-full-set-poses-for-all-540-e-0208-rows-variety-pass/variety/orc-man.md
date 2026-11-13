@@ -1,0 +1,529 @@
+# orc-man: every pose slot, all 45 rows
+
+## splash
+
+- `two-handed-heavy` (Orc clan champion): crouched wide on bent legs in a wrestler's stance, both huge arms spread and curved as if to grapple a bear, the great-falchion stuck point-down in the ground beside him, roaring a boast at the viewer with his chin raised
+- `two-handed-graceful` (Orc glaive master): leaning one shoulder into the glaive planted upright beside him, its curved blade and white tassel above his head, ankles crossed, one hand laid on his chest, a calm, courteous half-smile at the viewer
+- `polearm` (Orc halberd marshal): standing his ground with his feet planted wide, the halberd planted upright in front of him, both gauntleted hands stacked on the shaft, the axe blade beside his head, a grim stare at the viewer
+- `weapon-and-shield` (Orc shield guardian): stepping sideways into a braced guard on wide feet, the huge bronze-bossed shield thrown out to the side on one arm, the flanged mace held low in the other hand, glancing back at the viewer with a worried, determined frown
+- `dual-wield` (Orc wanted axe-man): leaning back on one leg with the other boot crossed in front, one hand axe flipping above his open palm, the other dangling from his fingers, a flirty smirk at the viewer, one eyebrow raised
+- `single-weapon` (Orc exiled prince): standing side-on with his hip cocked and one shoe forward, the sabre held upright at face height, a gloved thumb drawn along its edge, looking down his nose at the viewer past the blade
+- `unarmed` (Orc barefoot pilgrim): balanced on one bare foot in a crane stance, the other knee raised high, both wrapped hands open like wings at shoulder height, the bedroll strap across his chest, his calm eyes on the viewer with a small reassuring smile
+- `beast-form` (Orc boar-blood berserker): two-in-one: he stands front and center on wide-planted bare feet, chest out, roaring with both fists clenched low; behind him, mirroring his pose, the hulking boar-beast roars too, a head taller, its tusks inside the panel
+- `unorthodox-melee` (Orc galley oarsman): walking from left to right on bare feet, the long galley oar dragged behind him by one hand, its iron-shod blade scraping the ground, the broken shackle swinging, a dry, unimpressed scowl at the viewer
+- `bow` (Orc longbow ranger): one boot crossed in front of the other, two fingers tipping the brim of his feathered cap, the horn longbow cradled upright in the crook of his other arm, a broody lopsided smirk at the viewer
+- `crossbow` (Orc siege arbalester): a wide braced stance, the huge steel arbalest propped on his hip with its prod angled up across the panel, cranking its windlass one-handed, the other fist thumping his chest, a brash tusky grin at the viewer
+- `throwing` (Orc axe slinger): a big step forward on his front foot, one throwing axe just hurled from his raised arm and spinning across the panel, another axe ready in his other hand, an eager grin at the viewer
+- `firearm` (Orc blunderbuss corsair): one bare foot forward, the brass blunderbuss propped upright on his shoulder with its flared muzzle high past his head, one hand on the grip, the other hooked in the pistol harness, a roguish tusky wink at the viewer
+- `unorthodox-ranged` (Orc beekeeper): one boot turned in shyly, holding one clay beehive up in both gloved hands at chest height like an offering, an angry swarm of bees spiralling round him, a shy, sweet smile at the viewer
+- `fire-magic` (Orc hearth mage): belly out and feet apart, the brass brazier staff spinning in the air above his open hand, its live coals scattering sparks, the other hand on his belly, laughing heartily at the viewer with one eye winking
+- `frost-magic` (Orc frost-guard): upright with his heels together, one fist pressed over his heart in a vow, the other hand on the ice-crusted bone staff planted upright beside him, frost curling off it, a solemn stare at the viewer
+- `lightning-magic` (Orc storm brawler): a hero landing: one knee and one fist on the ground, the copper-banded iron rod held out to the side in his other hand, lightning crackling round him, the storm cloak settling, snarling up at the viewer
+- `dark-magic` (Orc gutter hexer): knees bent in a sly crouch, the bone hex wand held up by his face trailing green smoke in the shape of a grinning skull, his other hand crooked low, a sly grin at the viewer
+- `elemental-magic` (Orc four-rune warmage): floating cross-legged a hand's width off the ground, one hand palm-up on each knee with a small flame over one and a frost shard over the other, a crackle of lightning spiralling round him, a lazy half-smile at the viewer
+- `blood-magic` (Orc blood-pact warlock): feet planted wide, the crimson blood glaive gripped upright in one fist, the other arm flung out to the side with the bone knife as if shielding someone behind him, a sour sneer at the viewer
+- `unorthodox-magic` (Orc throat-singer): planted wide with his chest thrust out and his head thrown back, one hand on his belly and the other arm flung out, booming a song, rippling rings of force spreading round him, his eyes on the viewer
+- `fae` (Orc fae-smitten woodsman): striding cheerfully across the panel from left to right, the glittering woodcutter's axe swung loose in one hand, petals and fae lights swirling round him, a big sunny grin at the viewer
+- `holy` (Orc high priest): standing straight with his heels together, one bare hand raised at shoulder height in a halo of sunfire, the gold censer swinging on its chain from the other hand and pouring radiant light, a serene, teasing smile at the viewer
+- `spirit-nature` (Orc wolf-spirit shaman): mid-sprint across the panel from left to right on bare feet beside the waist-high glowing teal spirit wolf, the antler-tipped totem spear held upright in one fist, feathers flying, a wild grin at the viewer
+- `faith` (Orc chieftain-priest): weight on one leg, arms folded across his broad chest, the war staff leaning upright in the crook of one arm, ash prayers smoking off his arms, chin lifted, a grave look at the viewer
+- `draconic` (Orc dragon-chosen warlord): turning on the ball of one foot, one hand sweeping his hair back, the great curved blade held low behind his hip, the small dragon spirit coiled round his horn crown roaring, a smug grin at the viewer
+- `animal-companion` (Orc warthog charger): charging sideways across the panel on running feet, shoulder first, beside his thigh-high warthog, the rope lead in his fist, both their heads down, his sleepy eyes turned to the viewer with a lopsided smile
+- `unorthodox-spirit` (Orc ghost-jug brawler): swaying on one foot with the other knee lifted, uncorking the sealed clay rum jug with his teeth, a translucent green orc-ancestor ghost billowing out of it as a wisp of smoke beside him, a merry grin at the viewer
+- `nature` (Orc garden druid): a joyful skip across the panel with one boot kicked up behind him, the hoe carried upright in one hand, the basket of flowers swinging from his other arm and spilling rose petals, a beaming smile at the viewer
+- `athletics` (Orc woodcutter): a batter's side stance with the front foot lifted a little, the heavy double-bitted felling axe held up behind his head in both hands, a smug, trash-talking smirk at the viewer
+- `mining` (Orc miner): feet wide, the heavy iron pickaxe stood upright against his shoulder with its head high past his ear, the lit lantern held up beside his grinning face, singing at the viewer
+- `cooking` (Orc camp cook): planted wide, the spit of roast fowl swung up like a sword in one fist and the big iron skillet held up like a shield in the other, a gruff scowl with soft eyes at the viewer
+- `crafting` (Orc woodworker): sitting on the ground with one knee up, his forearm draped over it with the mallet hanging from that hand, the chisel twirling in the other, a gentle smile at the viewer
+- `tailoring` (Orc burglar tailor): standing with one shoe crossed in front of the other, the tape measure stretched between both hands at chest height as if measuring the viewer, the long tailor's shears tucked under one arm, a sly smile
+- `survival` (Orc bounty tracker): feet apart, iron manacles dangling from one raised finger, the coiled rope slung across his chest, the hunting knife low in reverse grip in his other hand, a cold terse stare at the viewer
+- `artistry` (Orc rogue bard): one boot forward, the carved lute held up behind his head in both hands, chest and abs pushed out under the open bolero, the scarf fluttering, a vain smirk at the viewer
+- `negotiation` (Orc silent haggler): sitting cross-legged on the ground, arms folded, the notched tally stick held upright in one fist, the heavy coin purse in his lap, an utterly flat, unblinking stare at the viewer
+- `leadership` (Orc war chief): stepping forward with the war banner on its iron pole planted upright beside him, its cloth billowing along the panel's height, the tankard raised high in a toast in his other hand, laughing at the viewer
+- `intimidation` (Orc oathkeeper enforcer): standing with his feet planted wide, the chain wrapped round one gauntleted fist and pulled taut across his chest, the spiked iron club resting head-down on the ground under his other hand, a deadpan, menacing stare at the viewer
+- `lore` (Orc memory-keeper): feet apart mid-lecture, the staff of knotted memory cords held upright in one hand with its cords floating and glowing, the other hand raised with one finger up, a pedantic frown at the viewer over his spectacles
+- `smithing` (Orc weaponsmith): stepping sideways across the panel with his torso twisted, the sledgehammer raised overhead in both hands at the top of a mighty swing, the hammerhead inside the panel, glowering at the viewer
+- `roguery` (Orc smuggler): a low crouch on bent knees, the hooked dagger in reverse grip laid along his forearm before his face, two loaded dice tumbling off his other palm, a cheeky grin at the viewer flashing his gold tusk
+- `animal-handling` (Orc shepherd): down on one knee, the small white lamb hugged against his chest in one arm, the loaded sling hanging from his other hand, a shy, gentle smile at the viewer
+- `doctor` (Orc barber-surgeon): one foot crossed behind the other, three gleaming self-made instruments tumbling in an arc between his hands at chest height, the leather instrument roll over one forearm, a proud, delighted grin at the viewer
+- `alchemy` (Orc soup-pot alchemist): feet wide and leaning back with his gut out, tipping the big brass ladle to his mouth for a taste, green brew dripping, one vial held up in his other hand, a happy, sloppy grin at the viewer
+
+## idle
+
+- `two-handed-heavy` (Orc clan champion): a wide wrestler's crouch on bent legs, the great-falchion gripped low in his right fist, its tip angled down ahead of his boot, the left arm hanging wide to grab, a boastful grin
+- `two-handed-graceful` (Orc glaive master): standing straight with his feet apart, the glaive's shaft tucked upright in the crook of his right elbow, the white tassel hanging, his left hand on the white sash, a calm look to the right
+- `polearm` (Orc halberd marshal): left foot forward, the halberd held upright at arm's length in one gauntlet, its butt by his front boot, the other hand on his belt, a grim stare to the right
+- `weapon-and-shield` (Orc shield guardian): feet apart with his knees a little bent, the huge round shield hugged up against his chest on his left arm, the flanged mace hanging from his right hand, a worried frown to the right
+- `dual-wield` (Orc wanted axe-man): feet apart with his weight back, both red-handled hand axes held low and loose at his sides, twirling one by its handle, a cocky smirk to the right
+- `single-weapon` (Orc exiled prince): standing straight with his heels together, the sabre held point-down before him in his gloved right hand, the blade vertical down his centre line, the other gloved hand behind his back, chin raised to the right
+- `unarmed` (Orc barefoot pilgrim): standing upright with his bare feet together, hands loose, one wrapped hand resting on the gourd at his hip, the bedroll strap across his chest, calm eyes to the right
+- `beast-form` (Orc boar-blood berserker): a hunched heavy stance on wide bare feet, arms hanging loose with the fists clenched low, head lowered, steam puffing from his nostrils, red eyes glaring to the right
+- `unorthodox-melee` (Orc galley oarsman): feet planted wide, the long oar held upright beside him in one fist, its blade on the ground by his bare foot, a dry scowl to the right
+- `bow` (Orc longbow ranger): side-on to the right with his feet apart, the horn longbow upright beside him with its lower tip resting on his boot toe, held by the grip, his other hand on his hip, a broody squint
+- `crossbow` (Orc siege arbalester): feet apart, the huge arbalest hugged upright against his chest in one arm, the other fist thumping his chest, a brash grin to the right
+- `throwing` (Orc axe slinger): bouncing on the balls of his feet, one throwing axe gripped in each fist at his hips, an eager grin to the right
+- `firearm` (Orc blunderbuss corsair): bare feet apart, the brass blunderbuss hanging muzzle-down from one hand along his thigh, the other hand resting on a pistol in his harness, a roguish grin to the right
+- `unorthodox-ranged` (Orc beekeeper): feet apart, one clay beehive held on his hip under one arm, a few bees circling it, the other gloved hand loose, a shy, determined look to the right
+- `fire-magic` (Orc hearth mage): feet apart, the brass brazier staff planted upright beside him with its coals glowing, his free hand patting his belly, beaming to the right
+- `frost-magic` (Orc frost-guard): feet apart like a sentry, the ice-crusted bone staff held upright before his chest in both fists, frost mist pooling round his boots, a solemn stare to the right
+- `lightning-magic` (Orc storm brawler): feet wide and knees bent, the copper-banded iron rod held low in one fist crackling with sparks, the other fist clenched, a snarl to the right
+- `dark-magic` (Orc gutter hexer): feet apart with his weight back, the bone hex wand twirling in one hand at waist height, its charms swinging, the other hand crooked and beckoning, a sly grin to the right
+- `elemental-magic` (Orc four-rune warmage): feet apart with his weight on one hip, one hand in a loose fist, the other palm-up at chest height with a small spiral of fire, frost and lightning turning over it, a lazy half-smile to the right
+- `blood-magic` (Orc blood-pact warlock): feet apart, the bone knife held low in a reverse grip, the other palm cupped with a small floating drop of blood, a sour look to the right
+- `unorthodox-magic` (Orc throat-singer): feet planted wide, both hands on his silver-studded belt, chest swelled, humming low with faint rings rippling from his mouth, a proud look to the right
+- `fae` (Orc fae-smitten woodsman): feet apart, the woodcutter's axe held head-down at his side in one hand, a few fae lights drifting round him, a sunny grin to the right
+- `holy` (Orc high priest): feet together, the gold censer hanging on its chain from one hand and swinging light, the other palm raised at chest height glowing with sunfire, a serene look to the right
+- `spirit-nature` (Orc wolf-spirit shaman): a low crouch on wide bare feet, the totem spear upright in one fist, the waist-high glowing spirit wolf crouched at his feet facing right, a wild grin to the right
+- `faith` (Orc chieftain-priest): feet apart, the ancestor-carved war staff planted upright in one hand, ash smoke curling off his arm, the other hand behind his back, a grave look to the right
+- `draconic` (Orc dragon-chosen warlord): feet apart with one hip out, the great curved blade held point-down at his side, the small dragon spirit coiled round his horn crown, a smug grin to the right
+- `animal-companion` (Orc warthog charger): feet planted wide, the rope lead loose in one fist, the thigh-high warthog standing at his boots facing right, a sleepy smile to the right
+- `unorthodox-spirit` (Orc ghost-jug brawler): a loose brawler's stance with his feet apart, one fist raised, the sealed clay rum jug in the other hand at his hip, a merry grin to the right
+- `nature` (Orc garden druid): feet apart, the hoe held upright beside him like a staff with its blade by his boot, the basket of flowers on his other arm, a beaming smile to the right
+- `athletics` (Orc woodcutter): feet apart, the felling axe held upright at his side by the end of its handle, the other thumb hooked in the tool belt, a smug smirk to the right
+- `mining` (Orc miner): feet apart, the pickaxe hanging head-down from one fist beside his leg, the lantern in the other hand at his hip, a big grin to the right
+- `cooking` (Orc camp cook): feet planted wide, the big iron skillet held up in one fist like a shield, the spit of roast fowl hanging point-down in the other, a gruff look to the right
+- `crafting` (Orc woodworker): feet apart, the mallet hanging from one hand at his hip, the chisel twirled between the fingers of the other at chest height, a gentle smile to the right
+- `tailoring` (Orc burglar tailor): feet apart, the long tailor's shears held behind his hip with their points peeking out, the other hand twirling the end of the tape measure round his neck, a sly look to the right
+- `survival` (Orc bounty tracker): feet apart, the coiled rope slung across his chest, the hunting knife held forward at his belly, the free hand on a manacle at his bandolier, a cold squint to the right
+- `artistry` (Orc rogue bard): ankles crossed and hip cocked, the carved lute cradled against his chest in one arm, the other hand flicking his hair, a vain smirk to the right
+- `negotiation` (Orc silent haggler): feet planted wide, arms folded over his chest, the tally stick in one fist, the heavy coin purse hanging from his sash, a flat stare to the right
+- `leadership` (Orc war chief): feet planted wide, the war banner's iron pole upright in one fist with its butt by his boot, the tankard in the other hand at his hip, a warm laugh to the right
+- `intimidation` (Orc oathkeeper enforcer): feet planted wide, the spiked club hanging head-down from one fist, the chain wrapped round the other forearm, a deadpan stare to the right
+- `lore` (Orc memory-keeper): feet apart, leaning on the knotted cord staff planted upright beside him, the other hand behind his back, a grumpy frown to the right
+- `smithing` (Orc weaponsmith): a wide planted stance, the sledgehammer held head-down at his side in one hand, its head resting on the ground beside his boot, a steady glower to the right
+- `roguery` (Orc smuggler): on the balls of his feet with his knees soft, the hooked dagger held low in reverse grip, rolling the two dice between the fingers of his other hand, a cheeky grin to the right
+- `animal-handling` (Orc shepherd): feet apart, the small white lamb tucked under one arm, the loaded sling hanging from the other hand, a shy smile to the right
+- `doctor` (Orc barber-surgeon): feet apart, the leather instrument roll unrolled over one forearm, one long gleaming lancet of his own design in the other hand, a proud grin to the right
+- `alchemy` (Orc soup-pot alchemist): feet apart, the big brass ladle held upright in one fist dripping green brew, the other hand on a vial at his belt, a sloppy grin to the right
+
+## windup
+
+- `two-handed-heavy` (Orc clan champion): crouched on wide-planted feet, the great-falchion angled down behind him in both hands with its broad tip near the ground, torso twisted away, ready to sweep up
+- `two-handed-graceful` (Orc glaive master): a low wide stance, the glaive held angled across his body in both hands with the curved blade low behind him, the tassel swinging, ready to sweep
+- `polearm` (Orc halberd marshal): feet set wide and braced, the halberd held angled across his body in both gauntlets, the top spike raised toward the right, ready to thrust
+- `weapon-and-shield` (Orc shield guardian): feet set apart behind the shield held forward at chest height, the mace drawn back at his hip, shoulders hunched, ready to charge
+- `dual-wield` (Orc wanted axe-man): crouched on bent knees, both hand axes drawn back over his shoulders at head height, ready to hop forward and chop
+- `single-weapon` (Orc exiled prince): a fencer's side stance, the sabre drawn back beside his cheek, the other hand behind his back, ready to lunge
+- `unarmed` (Orc barefoot pilgrim): balanced on one bare foot, the other knee drawn up to his chest, both wrapped hands up before him, calm, breath held
+- `beast-form` (Orc boar-blood berserker): the change under way, turning into the boar-beast: hunched on wide bare feet, one fist drawn back, black bristle bursting along his arms, his tusks lengthening, a black mane rising down his spine, eyes blazing red
+- `unorthodox-melee` (Orc galley oarsman): bare feet wide, the oar angled down behind him in both hands like the start of a sweep stroke, torso twisted away, ready
+- `bow` (Orc longbow ranger): side-on with his feet apart, the longbow raised and drawn back to his cheek, an arrow nocked and aimed right
+- `crossbow` (Orc siege arbalester): side-on with his feet wide, the huge arbalest hoisted to his hip, cranking the windlass one-handed, aiming right
+- `throwing` (Orc axe slinger): a step back onto his rear foot, one throwing axe drawn back beside his head, the other arm pointing right
+- `firearm` (Orc blunderbuss corsair): a wide braced stance on bare feet, the brass blunderbuss lowered to his hip in both hands, the flared muzzle angled right
+- `unorthodox-ranged` (Orc beekeeper): a step back onto his rear foot, one clay beehive drawn back beside his head in one gloved hand, bees buzzing out of it
+- `fire-magic` (Orc hearth mage): feet set apart, the brazier staff drawn back at his hip in both hands, the coals flaring bright
+- `frost-magic` (Orc frost-guard): feet set apart, the bone staff swung back low in both hands, frost gathering on its runes
+- `lightning-magic` (Orc storm brawler): feet set wide, the iron rod drawn back beside his head in one fist, lightning gathering along its copper bands
+- `dark-magic` (Orc gutter hexer): feet apart, the bone wand drawn back beside his ear, green hex smoke gathering on its tip
+- `elemental-magic` (Orc four-rune warmage): feet apart, both hands drawn back to one hip, fire, frost and lightning winding into one tight spiral between them
+- `blood-magic` (Orc blood-pact warlock): feet set apart, the crimson blood glaive formed in one hand and angled down behind him, ready to sweep, the bone knife in the other
+- `unorthodox-magic` (Orc throat-singer): feet planted wide, drawing a huge breath, chest swelling, both hands pulled back to his sides, chin raised
+- `fae` (Orc fae-smitten woodsman): feet set wide, the woodcutter's axe drawn back low beside his hip in both hands, petals swirling up off the blade
+- `holy` (Orc high priest): feet apart, the gold censer swung back on its chain behind him, radiant light pouring from it
+- `spirit-nature` (Orc wolf-spirit shaman): a low crouch, the totem spear angled back along his side with its antler tip raised toward the right, the glowing spirit wolf crouched in front of him, ready to spring
+- `faith` (Orc chieftain-priest): feet set apart, the war staff raised back to head height in both hands, ash smoke streaming off it
+- `draconic` (Orc dragon-chosen warlord): feet set apart, the great curved blade angled down behind his hip, ready to sweep, the small dragon spirit rearing up on his crown
+- `animal-companion` (Orc warthog charger): a low crouch on wide feet, one shoulder dropped forward, the rope lead taut, the warthog pawing the ground beside his boots
+- `unorthodox-spirit` (Orc ghost-jug brawler): feet apart, the clay rum jug uncorked at his hip, a translucent green ghost half his size billowing out of it as a smoky wisp, its fist drawn back
+- `nature` (Orc garden druid): feet set apart, the hoe raised back to head height in both hands, the flower basket hanging from his elbow
+- `athletics` (Orc woodcutter): a batter's stance with his feet apart, the felling axe pulled back at shoulder height in both hands, smirking
+- `mining` (Orc miner): feet wide, the pickaxe angled back behind him in both hands with its head low, the lantern hooked on his suspenders
+- `cooking` (Orc camp cook): feet set wide, the big iron skillet drawn back beside his hip in one fist, the spit of fowl held low in the other
+- `crafting` (Orc woodworker): feet apart, the mallet drawn back beside his head, the chisel held out ahead at chest height
+- `tailoring` (Orc burglar tailor): feet apart, side-on, the long shears held closed across his body at his opposite hip, ready to flick out backhanded, the tape measure round his neck
+- `survival` (Orc bounty tracker): feet apart, crouched with one bare shoulder turned to the right, the hunting knife held reverse at his chest, the rope coiled at his hip
+- `artistry` (Orc rogue bard): running in on the left, dropping to his knees, the carved lute held at his chest, his strumming hand drawn back above the strings
+- `negotiation` (Orc silent haggler): feet apart, the notched tally stick drawn back at his hip in one fist, the coin purse at his sash, his face flat
+- `leadership` (Orc war chief): feet set wide, the war banner's iron pole angled forward across his body in one fist with its point low toward the right, the tankard in the other, ready to thrust
+- `intimidation` (Orc oathkeeper enforcer): feet wide, the spiked club drawn back beside his head in one fist, the chain swinging from the other
+- `lore` (Orc memory-keeper): feet set apart, the cord staff swung back at his hip, its knotted cords whipping out behind it
+- `smithing` (Orc weaponsmith): feet set wide, the sledgehammer angled down behind his hip in both hands, torso twisted away, ready to swing
+- `roguery` (Orc smuggler): a low crouch on bent knees, the two dice drawn back in his fist beside his ear, the hooked dagger held reverse at his other hip
+- `animal-handling` (Orc shepherd): feet apart, the sling whirling at his side at hip height, the small lamb tucked under his other arm
+- `doctor` (Orc barber-surgeon): feet apart, one long lancet drawn back at his hip, the instrument roll on his other forearm
+- `alchemy` (Orc soup-pot alchemist): feet apart, the brass ladle drawn back low at his hip full of glowing green brew, one vial in the other hand
+
+## attack
+
+- `two-handed-heavy` (Orc clan champion): a huge rising cleave to the right from a deep lunge, the great-falchion swept up from the ground at full reach in both hands, a wide arc trail ending inside the box, roaring
+- `two-handed-graceful` (Orc glaive master): a spinning level sweep to the right on one bent leg, the glaive at full reach in both hands, the curved blade cutting a silver arc that ends inside the box, the tassel flying
+- `polearm` (Orc halberd marshal): a long braced thrust to the right, the halberd's top spike driven out at full reach in both gauntlets, his rear leg straight, a short streak ending inside the box
+- `weapon-and-shield` (Orc shield guardian): a shield charge to the right, lunging forward with the huge round shield rammed out at full reach, the mace pulled back in his other hand, a short shockwave off the boss ending inside the box
+- `dual-wield` (Orc wanted axe-man): a hopping double chop to the right, both hand axes brought down together from over his shoulders at full reach, two red arcs slashing down and ending inside the box, a cocky grin
+- `single-weapon` (Orc exiled prince): a crisp downward diagonal cut to the right, stepping in on his front shoe, the sabre slashed from his cheek down to full reach, a thin silver arc ending inside the box, the other hand still behind his back
+- `unarmed` (Orc barefoot pilgrim): a stepping front kick to the right, one bare calloused foot thrust out at chest height at full reach, a ring of dust bursting off the sole and ending inside the box, the gourd swinging at his hip
+- `beast-form` (Orc boar-blood berserker): fully changed into the boar-beast, a low head-down tusk charge to the right, no taller than in box 13, the long ivory tusks leading at full reach, a dust trail behind, a short shockwave ending inside the box
+- `unorthodox-melee` (Orc galley oarsman): a huge level sweep of the oar to the right at waist height, both hands on the loom, the iron-shod blade at full reach, a wide arc trail ending inside the box
+- `bow` (Orc longbow ranger): side-on on the left with his feet apart, the longbow at full draw aimed level to the right, an arrow streaking out to the right and ending inside the box
+- `crossbow` (Orc siege arbalester): side-on on the left, the huge arbalest braced at his hip and fired level to the right, a heavy bolt streaking out with a shock ring and ending inside the box, his heels skidding back
+- `throwing` (Orc axe slinger): a big overarm throw to the right off his front foot, two throwing axes spinning out one behind the other and ending inside the box, his throwing arm following through
+- `firearm` (Orc blunderbuss corsair): braced on the left in a wide stance, the brass blunderbuss fired level to the right from the hip, a big flared blast of shot and a smoke ball ending inside the box, rocking back on his rear foot
+- `unorthodox-ranged` (Orc beekeeper): a big overarm throw to the right, one clay beehive flying out and cracking open in an angry swarm of bees that ends inside the box
+- `fire-magic` (Orc hearth mage): standing on the left, the brazier staff swung forward like a censer in both hands, a spray of live coals flung out to the right in an arc and bursting into small flames inside the box, laughing
+- `frost-magic` (Orc frost-guard): standing on the left, the bone staff thrust out to the right, a row of jagged ice spikes bursting from the ground out to the right and ending inside the box
+- `lightning-magic` (Orc storm brawler): a lunge to the right, the iron rod thrust out at full reach, a forked lightning bolt leaping from its tip to the right and ending inside the box, shouting
+- `dark-magic` (Orc gutter hexer): standing on the left, the bone hex wand flicked out to the right, a crooked bolt of green hex smoke shaped like a grinning skull flying right and ending inside the box
+- `elemental-magic` (Orc four-rune warmage): standing on the left, both palms pushed out to the right, one braided spiral of fire, frost and lightning streaking to the right and ending inside the box, his face calm
+- `blood-magic` (Orc blood-pact warlock): standing on the left, the hovering crimson blood glaive swung in a long level sweep to the right at full reach, a red arc trail ending inside the box, the bone knife in his other hand
+- `unorthodox-magic` (Orc throat-singer): planted wide on the left, booming a deep note to the right with one hand flung out, rippling rings of force rolling out to the right and cracking the ground, ending inside the box
+- `fae` (Orc fae-smitten woodsman): a big level chop to the right, the glittering woodcutter's axe swung at full reach, a curving trail of petals and fae lights ending inside the box
+- `holy` (Orc high priest): standing on the left, the gold censer swung out to the right on its full chain, a wave of radiant holy light pouring out to the right and ending inside the box
+- `spirit-nature` (Orc wolf-spirit shaman): a long lunging thrust of the totem spear to the right as the glowing spirit wolf leaps ahead of him, jaws open, both ending inside the box
+- `faith` (Orc chieftain-priest): standing on the left, the war staff brought down to the right at full reach in both hands, a burst of grey ash and pale ancestral light along the ground ending inside the box
+- `draconic` (Orc dragon-chosen warlord): a sweeping slash to the right, the great curved blade at full reach as the small dragon spirit on his crown breathes a stream of blue fire to the right, both ending inside the box
+- `animal-companion` (Orc warthog charger): a shoulder-first charge to the right with his head down, the rope lead in his fist, the warthog charging ahead of him tusks first, both ending inside the box, a dust trail behind
+- `unorthodox-spirit` (Orc ghost-jug brawler): standing on the left, the clay jug thrust out to the right as the translucent green ghost ancestor bursts from it as a smoky wisp and throws a huge punch to the right, its fist ending inside the box
+- `nature` (Orc garden druid): a big chop of the hoe to the right, thorny rose vines bursting out of the ground to the right and ending inside the box, the flower basket on his arm
+- `athletics` (Orc woodcutter): a big level batter's swing of the felling axe to the right at chest height, the double bit at full reach, a whoosh trail ending inside the box
+- `mining` (Orc miner): a big downward swing of the pickaxe to the right, its point at full reach, a burst of rock shards ending inside the box, the lantern swinging from his suspenders
+- `cooking` (Orc camp cook): a big level backhand swing of the iron skillet to the right at full reach, a bright ringing flash ending inside the box, the spit of fowl held back in the other hand
+- `crafting` (Orc woodworker): feet apart, the chisel held out to the right at arm's length, the mallet striking its butt, a cone of force and wood chips bursting out to the right and ending inside the box
+- `tailoring` (Orc burglar tailor): a sly sidestep, the long shears flicked out backhanded to the right at full reach, a thin silver slash ending inside the box, the tape measure flying from his neck
+- `survival` (Orc bounty tracker): a low shoulder-barge to the right, his bare scarred shoulder leading, the hunting knife held reverse at his chest, the rope coil bouncing at his hip, an impact burst ending inside the box
+- `artistry` (Orc rogue bard): a rock-star knee slide to the right, leaning back, strumming the carved lute, a cone of glowing music notes bursting out ahead of him and ending inside the box, the scarf flying
+- `negotiation` (Orc silent haggler): a short hard thrust of the notched tally stick to the right, his bulk behind it, an impact burst at its tip inside the box, the coin purse at his sash, his face flat
+- `leadership` (Orc war chief): a big lunging thrust of the war banner's iron pole to the right at full reach, the banner cloth snapping, a short burst ending inside the box, the tankard held back in his other hand, foam flying
+- `intimidation` (Orc oathkeeper enforcer): standing on the left, the spiked club smashed down to the right at full reach, the chain lashing out ahead of it, a crack in the ground ending inside the box
+- `lore` (Orc memory-keeper): standing on the left, the cord staff thrust to the right, its knotted memory cords lashing out to the right like glowing whips and ending inside the box
+- `smithing` (Orc weaponsmith): a huge level swing of the sledgehammer to the right at chest height, his whole torso twisted into it, the hammerhead at full reach
+- `roguery` (Orc smuggler): a sidearm flick of the two loaded dice to the right, glowing like hot coals, bursting in two sharp flashes at the end of the box, the hooked dagger held back in his other hand
+- `animal-handling` (Orc shepherd): standing on the left, the sling snapped forward to the right, one stone streaking out and ending inside the box, the small lamb tucked under his other arm
+- `doctor` (Orc barber-surgeon): a precise lunge to the right, the long lancet thrust out at full reach, three small gleaming instruments flung ahead and ending inside the box
+- `alchemy` (Orc soup-pot alchemist): a big scooping fling of the brass ladle to the right, a splash of glowing green brew flying out and bursting in green smoke inside the box, a vial in his other hand
+
+## serious
+
+- `two-handed-heavy` (Orc clan champion): feet planted wide, the great-falchion planted point-down beside him, cracking the knuckles of both big fists at chest height, tusks bared, a fierce glare to the right
+- `two-handed-graceful` (Orc glaive master): a low stance with his feet set apart, the glaive held upright in front of him in both hands, the curved blade beside his face, a calm, cold stare to the right
+- `polearm` (Orc halberd marshal): feet planted wide, one gauntlet raised palm-out at shoulder height in a halt, the other gripping the halberd upright beside him, jaw set, a hard stare to the right
+- `weapon-and-shield` (Orc shield guardian): feet planted wide, the bronze-bossed shield lowered on his left arm, his mace hand pressed to his chest as he takes one deep shaky breath, then a worried, determined frown to the right
+- `dual-wield` (Orc wanted axe-man): a low wide crouch, one hand axe raised beside his head ready to throw, the other held low by his knee, the smirk gone flat, a cold stare to the right
+- `single-weapon` (Orc exiled prince): standing straight with his heels together, the sabre held point-down at his side, his other gloved hand pulling the glove tight at the wrist, a cold, aloof look down his nose to the right
+- `unarmed` (Orc barefoot pilgrim): bare feet together, a wrapped fist pressed into his open palm before his chest in a martial salute, his calm eyes gone hard, staring to the right
+- `beast-form` (Orc boar-blood berserker): feet planted wide, head lowered like a charging boar, both fists clenched at his sides, steam snorting from his nostrils, a red glare to the right
+- `unorthodox-melee` (Orc galley oarsman): feet apart, arms folded over his chest, the oar standing upright against his shoulder, chin down, a cold stare to the right
+- `bow` (Orc longbow ranger): feet apart, the horn longbow upright in one hand, the other hand held up at head height with one licked fingertip testing the wind, a broody squint to the right
+- `crossbow` (Orc siege arbalester): feet planted wide, the huge arbalest stood upright on its stirrup before him, both fists on top of it, leaning his weight in, the grin gone, a hard glare to the right
+- `throwing` (Orc axe slinger): feet planted apart, a throwing axe in each fist, knocking their heads together once at chest height, a focused frown to the right
+- `firearm` (Orc blunderbuss corsair): feet planted wide, the brass blunderbuss hugged upright against his chest, the other hand drawing a pistol from the harness, a hard stare to the right
+- `unorthodox-ranged` (Orc beekeeper): feet planted wide, one clay beehive held up in both hands at chest height, an angry swarm buzzing round it, a fierce frown to the right
+- `fire-magic` (Orc hearth mage): feet planted wide, both hands on the brazier staff, its butt slammed down beside his boot, the coals flaring white-hot, the grin gone, a hard stare to the right
+- `frost-magic` (Orc frost-guard): a low guard on wide feet, the bone staff held angled before his chest in both hands, a ring of frost crackling across the ground round his boots, an unblinking stare to the right
+- `lightning-magic` (Orc storm brawler): feet planted wide, the iron rod held upright before his chest in both fists, lightning crackling down his scars, a furious glare to the right
+- `dark-magic` (Orc gutter hexer): feet apart, the bone wand pointed right at chest height, green hex smoke coiling up his arm, the grin gone cold, eyes narrowed
+- `elemental-magic` (Orc four-rune warmage): feet apart, one arm folded, the other hand raised at head height with one finger up, a spark of each element orbiting it, a cold stare to the right
+- `blood-magic` (Orc blood-pact warlock): feet apart, one fist clenched at chest height glowing red from a cut across the palm, the bone knife in the other hand, lips pressed thin, staring to the right
+- `unorthodox-magic` (Orc throat-singer): feet planted wide, arms folded, a deep growl rumbling in his chest, faint rings of force trembling round his boots, a hard stare to the right
+- `fae` (Orc fae-smitten woodsman): feet planted wide, the woodcutter's axe held upright in both hands in front of him, petals whirling hard round him, a rare frown to the right
+- `holy` (Orc high priest): feet planted apart, the gold censer held up at chest height on a short chain, the other bare hand holding open sunfire, his smile gone, eyes burning gold to the right
+- `spirit-nature` (Orc wolf-spirit shaman): a low crouch on wide bare feet beside the glowing spirit wolf crouched the same way, the totem spear held angled forward in one fist, both baring their teeth to the right
+- `faith` (Orc chieftain-priest): feet apart, the war staff planted before him with both hands stacked on its top, chin down, a grave stare to the right
+- `draconic` (Orc dragon-chosen warlord): feet planted wide, the curved blade planted point-down before him under one hand, the other hand pointing right, the dragon spirit hissing on his crown
+- `animal-companion` (Orc warthog charger): feet planted wide, head lowered, one shoulder forward, the rope lead wrapped round his fist, the warthog snorting beside his boots, a hard stare to the right
+- `unorthodox-spirit` (Orc ghost-jug brawler): feet apart, both fists raised, the clay jug hanging from its sling at his hip, his grin gone, a hard look to the right
+- `nature` (Orc garden druid): feet planted wide, the hoe held angled across his round belly in both hands like a quarterstaff, the flower basket at his feet, a firm, sad frown to the right
+- `athletics` (Orc woodcutter): feet planted wide, the felling axe set head-down on the ground before him under one hand on the end of its handle, chin up, a hard stare to the right
+- `mining` (Orc miner): feet apart, the lantern held up at head height, the pickaxe head-down by his boot in the other fist, squinting hard to the right
+- `cooking` (Orc camp cook): feet planted wide, the skillet held up before his chest, the spit of fowl pointed to the right like a sword, a gruff glare
+- `crafting` (Orc woodworker): feet planted, the chisel held point-out at chest height in one hand, the mallet drawn back at his hip in the other, a focused frown to the right
+- `tailoring` (Orc burglar tailor): feet apart, his weight back, the long shears half-hidden behind his hip, the tape measure round his neck, the other hand raised palm-out with a disarming smile, his eyes hard to the right
+- `survival` (Orc bounty tracker): feet planted, the hunting knife held in reverse grip across his chest, one iron manacle dangling from his other fist, the rope coiled at his hip, a cold stare to the right
+- `artistry` (Orc rogue bard): feet apart, the carved lute held down behind his hip, the other hand smoothing his hair back, a cold vain glare to the right
+- `negotiation` (Orc silent haggler): feet planted wide, one finger held up at chest height for his one price, the tally stick in the other fist, the coin purse at his sash, an unblinking stare to the right
+- `leadership` (Orc war chief): feet planted, one fist on the upright war banner's pole, the tankard hooked on his sash, his other arm pointing right, the laugh gone, a hard look
+- `intimidation` (Orc oathkeeper enforcer): feet planted wide, the spiked club planted head-down before him under both gauntlets stacked on its handle end, the chain wrapped round one forearm, a deadpan stare to the right
+- `lore` (Orc memory-keeper): feet apart, pushing his spectacles up his nose with one finger, the staff gripped upright in the other hand, a hard glare to the right
+- `smithing` (Orc weaponsmith): feet planted wide, arms folded over his huge chest, the sledgehammer standing upright head-down against his leg, a hard stare to the right
+- `roguery` (Orc smuggler): a low crouch, the hooked dagger held forward, the dice clenched in his other fist, the grin gone, eyes narrowed to the right
+- `animal-handling` (Orc shepherd): feet planted wide, the lamb pressed behind his leg at his boot, the loaded sling held taut at his side, a rare hard frown to the right
+- `doctor` (Orc barber-surgeon): feet apart, the instrument roll snapped open over his forearm, his other hand hovering over it choosing an instrument, eyes narrowed to the right
+- `alchemy` (Orc soup-pot alchemist): feet planted, the brass ladle held up like a club in one fist, one vial in the other, the grin gone, a hard squint to the right
+
+## victory
+
+- `two-handed-heavy` (Orc clan champion): standing with his feet wide, the great-falchion planted point-down beside him, both arms curled in a double-biceps flex with the fists by his ears, chest out, roaring with laughter
+- `two-handed-graceful` (Orc glaive master): heels together, bowing from the waist with one hand on his chest, the glaive held upright at his side in the other hand, his eyes up, a courteous smile
+- `polearm` (Orc halberd marshal): standing with his feet planted wide, the halberd upright in one gauntlet, the other gauntlet wiping the sweat from his brow, a tired, grim half-smile, still not stepping back
+- `weapon-and-shield` (Orc shield guardian): standing with his feet apart, the shield lowered at his side, wiping his brow with the back of his mace hand, a shaky, relieved smile
+- `dual-wield` (Orc wanted axe-man): feet apart, both hand axes hooked on his belt, a finger gun pointed to the right with a little recoil flick and a wink
+- `single-weapon` (Orc exiled prince): heels together, the sabre flicked down clean at his side, eyes closed, chin raised in cool disdain
+- `unarmed` (Orc barefoot pilgrim): standing with his bare feet together, palms pressed together at his chest, eyes closed, a small peaceful smile
+- `beast-form` (Orc boar-blood berserker): half-changed on planted bare feet, black bristle still down his arms, pounding his chest with both fists, roaring with his red eyes blazing
+- `unorthodox-melee` (Orc galley oarsman): standing with his feet apart, the oar upright in one fist, brushing dust off one shoulder with the back of his other hand, a bored look
+- `bow` (Orc longbow ranger): standing with his feet apart, the horn longbow upright at his side, plucking its string once with a thumb and listening to the hum, a faint lopsided smirk
+- `crossbow` (Orc siege arbalester): feet apart, the arbalest standing upright beside his boot under one hand, the other arm flexed with the fist at head height, kissing his bicep
+- `throwing` (Orc axe slinger): a little hop with both knees tucked, a fist pumped at chest height, one throwing axe in his other hand, beaming
+- `firearm` (Orc blunderbuss corsair): standing with his bare feet apart, the blunderbuss propped upright against his shoulder, blowing a kiss to the right with a tusky wink
+- `unorthodox-ranged` (Orc beekeeper): standing with his feet together, one clay beehive in the crook of his arm, a single bee on his raised fingertip at face height, smiling shyly at it
+- `fire-magic` (Orc hearth mage): feet apart, the brazier staff upright in one hand, tossing a little fireball up from his other palm that pops at head height, laughing
+- `frost-magic` (Orc frost-guard): standing at attention with his heels together, the bone staff upright beside his boot, head bowed in silent thanks, eyes closed
+- `lightning-magic` (Orc storm brawler): feet planted wide, the iron rod planted upright beside him in one fist, the other fist thumping his scarred chest, sparks bursting off it, roaring to the right
+- `dark-magic` (Orc gutter hexer): feet apart, the bone wand in one hand, pulling down one lower eyelid at the enemy with his tongue out
+- `elemental-magic` (Orc four-rune warmage): leaning back a little on his heels, hands clasped behind his head, a lazy half-smile, three tiny sparks of fire, frost and lightning circling him
+- `blood-magic` (Orc blood-pact warlock): feet apart, the bone knife low in one hand, rolling his eyes with a sour scoff, his other hand flicking dismissively at hip height
+- `unorthodox-magic` (Orc throat-singer): feet apart, both arms spread wide at shoulder height, eyes closed, holding one long last note, a tear of emotion on his cheek
+- `fae` (Orc fae-smitten woodsman): feet apart, the woodcutter's axe planted head-down beside his boot, a big thumbs-up, a sunny grin, fae lights sparkling round him
+- `holy` (Orc high priest): feet together, the censer hanging from one hand, two fingers of the other raised in blessing at face height, a teasing smile, eyes half-lidded
+- `spirit-nature` (Orc wolf-spirit shaman): feet apart, the spear upright in one fist, howling with his head tipped back beside the spirit wolf sitting at his side, its muzzle raised in a howl too
+- `faith` (Orc chieftain-priest): feet apart, the war staff upright in one hand, stroking his braided beard with the other, a slow approving nod and a dry small smile
+- `draconic` (Orc dragon-chosen warlord): weight on one foot with his hip cocked, flipping his hair back at head height, the blade upright in his other hand, the dragon spirit preening on his crown
+- `animal-companion` (Orc warthog charger): feet apart, patting the warthog's head as it squeals happily at his boots, the rope lead in his other hand, a huge yawn
+- `unorthodox-spirit` (Orc ghost-jug brawler): feet apart, the clay jug in one hand, the grinning ghost's head popping from its mouth to bump fists with him at chest height, both laughing
+- `nature` (Orc garden druid): feet together, the hoe upright in one hand, tossing a handful of rose petals at chest height from the basket on his arm, beaming
+- `athletics` (Orc woodcutter): side stance, the felling axe hanging low in one hand, the other palm-up beckoning twice to the right, a taunting grin
+- `mining` (Orc miner): feet wide, both arms flexed with the fists by his ears, the pickaxe leaning upright against his leg, the lantern at his feet, singing loudly
+- `cooking` (Orc camp cook): feet apart, the skillet tucked under one arm, holding out the spit of roast fowl to the right as if offering it, a soft fatherly smile
+- `crafting` (Orc woodworker): feet apart, wiping his hands on the tool apron, the mallet and chisel tucked in its pocket, a warm, satisfied smile
+- `tailoring` (Orc burglar tailor): feet together, tucking one stolen gold ring into his sash with a sly wink, the long shears in his other hand, the tape measure round his neck
+- `survival` (Orc bounty tracker): feet apart, the hunting knife tucked in the bandolier, winding the rope into a neat coil round his hand and elbow, a dry half-smile
+- `artistry` (Orc rogue bard): hip cocked and feet crossed, the lute in one hand, blowing a kiss from the fingertips of the other with a wink
+- `negotiation` (Orc silent haggler): feet apart, arms folded, eyes closed, one slow smug nod, the tally stick in one fist, the coin purse at his sash
+- `leadership` (Orc war chief): feet apart, the war banner upright in one fist, the tankard raised to head height in a booming toast, foam slopping
+- `intimidation` (Orc oathkeeper enforcer): feet apart, the club head-down by his boot, the chain on his forearm, one fist pressed to his iron gorget in a short oath, eyes closed, deadpan
+- `lore` (Orc memory-keeper): feet apart, the staff upright in one hand, the other fist on his hip, chin up, eyes closed, a grumpy satisfied harrumph
+- `smithing` (Orc weaponsmith): standing with his feet apart, the sledgehammer planted head-down before him with both hands stacked on its handle end, a rare satisfied grin
+- `roguery` (Orc smuggler): feet apart, the dagger in one hand, showing the two dice on his other palm at chest height, both sixes, a cheeky wink
+- `animal-handling` (Orc shepherd): feet together, holding the lamb up at face height and nuzzling it, the sling hanging from his wrist, a shy, happy smile
+- `doctor` (Orc barber-surgeon): feet apart, the instrument roll on his forearm, holding up one gleaming instrument at chest height and pointing to it proudly, mouth open mid-explanation
+- `alchemy` (Orc soup-pot alchemist): feet apart, rubbing his belly with one hand, the ladle in the other, a happy sigh, the vials clinking at his belt
+
+## leisure
+
+- `two-handed-heavy` (Orc clan champion): standing with his feet apart, the great-falchion planted upright beside him, retelling the bear fight with both arms spread wide at chest height to show its size, laughing loudly
+- `two-handed-graceful` (Orc glaive master): sitting on his heels, the glaive laid on the ground beside him, brushing ink calligraphy on one sheet of paper laid on his knee, a serene half-smile
+- `polearm` (Orc halberd marshal): sitting on his heels, the halberd laid on the ground beside him, painting one tiny tin soldier with a fine brush, his brows knit in quiet focus
+- `weapon-and-shield` (Orc shield guardian): sitting cross-legged, the shield leaning upright beside him with the mace against it, knitting a long green scarf on two needles, the yarn ball in his lap
+- `dual-wield` (Orc wanted axe-man): standing with his feet apart, both hand axes hooked on his belt, signing one wanted poster of his own face with a charcoal stick, a smug grin
+- `single-weapon` (Orc exiled prince): standing with his ankles crossed, the sabre held point-down at his side, reading one small etiquette book held open in his gloved hand, one brow raised in scorn
+- `unarmed` (Orc barefoot pilgrim): standing with his bare feet apart, one worn folded map held open in both wrapped hands, a finger tracing the next road, a small content smile
+- `beast-form` (Orc boar-blood berserker): sitting cross-legged on the ground, trying to meditate with his hands on his knees, eyes squeezed shut, a vein throbbing on his brow
+- `unorthodox-melee` (Orc galley oarsman): sitting on the ground with one knee up, the oar leaning upright beside him, smoking one short clay pipe, a lazy smoke ring drifting up
+- `bow` (Orc longbow ranger): standing with his weight on one hip, the longbow slung on his back, sighting along one rookie's crooked arrow held up at eye level, a mocking smirk
+- `crossbow` (Orc siege arbalester): standing with his feet apart, the arbalest leaning upright against his leg, shaking two dice in his cupped fist beside his ear, eyes squeezed shut for luck
+- `throwing` (Orc axe slinger): standing with his feet apart, the bandolier across his chest, polishing one throwing axe on his sash and admiring his reflection in the blade
+- `firearm` (Orc blunderbuss corsair): standing with his bare feet apart, the blunderbuss leaning upright against his leg, juggling three oranges in an arc at head height, a roguish grin
+- `unorthodox-ranged` (Orc beekeeper): sitting on his heels, one clay beehive on the ground before his knees, one gloved hand on its lid, singing softly to it with his eyes closed
+- `fire-magic` (Orc hearth mage): standing with his feet apart, the brazier staff in the crook of his arm, playing one small harmonica, his belly bouncing in time, one eye winking
+- `frost-magic` (Orc frost-guard): standing with his feet together, the bone staff leaning upright against his shoulder, cupping one lit memorial candle in both hands at his chest, eyes lowered
+- `lightning-magic` (Orc storm brawler): standing with his feet apart, the iron rod leaning upright beside him, curling one round stone in one hand, counting the reps angrily through his teeth
+- `dark-magic` (Orc gutter hexer): standing with his feet apart, the bone wand tucked behind his ear, adding a name to one small black book of grudges with a stylus, smirking
+- `elemental-magic` (Orc four-rune warmage): standing with his ankles crossed, chilling one glass of lemonade with frost from his fingertip, then sipping it, unbothered
+- `blood-magic` (Orc blood-pact warlock): sitting cross-legged, the bone knife laid beside him, reading one cheap romance novel with a scowl, secretly hooked
+- `unorthodox-magic` (Orc throat-singer): sitting cross-legged, playing one small horsehead fiddle propped on his knee with a bow, eyes closed, swaying
+- `fae` (Orc fae-smitten woodsman): standing with his feet apart, the axe leaning upright against his leg, squinting at one perfumed fae love letter held upside down, puzzled
+- `holy` (Orc high priest): standing with his feet apart, the censer hanging from one wrist, rolling a little sunfire flame across his bare knuckles like a coin, a teasing smile
+- `spirit-nature` (Orc wolf-spirit shaman): crouched on his heels, the spear leaning upright beside him, scratching the glowing spirit wolf behind the ears as it leans into his hand, laughing
+- `faith` (Orc chieftain-priest): sitting with one knee up, the war staff leaning upright beside him, whittling one small wooden charm with a knife, curls of shavings at his sandals
+- `draconic` (Orc dragon-chosen warlord): standing with one hip out, the blade leaning upright against his leg, admiring himself in one hand mirror, the dragon spirit peering into it from his crown
+- `animal-companion` (Orc warthog charger): crouched on his heels, the rope lead looped on his wrist, braiding one red ribbon into the warthog's bristly mane, a sleepy smile
+- `unorthodox-spirit` (Orc ghost-jug brawler): standing with his feet apart, the clay jug in its sling, chatting with the little ghost head peeking out of the jug, laughing at its joke
+- `nature` (Orc garden druid): standing with his feet apart, the hoe leaning upright against his belly, the flower basket at his boots, one big sunflower head held up at chest height, counting its seeds, delighted
+- `athletics` (Orc woodcutter): standing with his feet apart, the felling axe leaning upright against his leg, one arm curled in a flex as he kisses the bicep, a cocky wink
+- `mining` (Orc miner): sitting cross-legged, the pickaxe laid beside him, holding up one shiny crystal to the lantern light, wide-eyed and delighted
+- `cooking` (Orc camp cook): sitting on his heels, the skillet and the spit of fowl laid beside him, knitting one small red name-day scarf on two needles, a soft grumbling smile
+- `crafting` (Orc woodworker): standing with one foot crossed behind the other, the mallet and chisel in his apron pocket, playing one small wooden flute held level at his lips
+- `tailoring` (Orc burglar tailor): standing with his hip cocked, the tape measure round his neck and the shears tucked in his sash, studying one small hand-drawn house floor plan, a sly grin
+- `survival` (Orc bounty tracker): crouched on his heels, the rope coiled on his hip and the knife in the bandolier, counting coins from one pouch into his palm, lips moving
+- `artistry` (Orc rogue bard): standing with his hip cocked, the lute slung on his back, one hand on his heart, reading aloud one song sheet about himself, eyes misty
+- `negotiation` (Orc silent haggler): sitting cross-legged, the tally stick across his knee, the coin purse beside him, turning one carved chess piece in his fingers, chin on his other fist
+- `leadership` (Orc war chief): standing with his feet apart, the war banner upright beside him, the tankard hooked on his sash, polishing one small trophy cup on his coat sleeve, a fond smile
+- `intimidation` (Orc oathkeeper enforcer): sitting on his heels, the spiked club laid beside him with the chain coiled on it, playing cat's cradle with one loop of string, deadpan
+- `lore` (Orc memory-keeper): sitting on his heels, the staff laid beside him, counting one long string of lineage beads through his fingers, his lips moving
+- `smithing` (Orc weaponsmith): standing with his feet apart, the sledgehammer leaning upright against his leg, holding up one finished axe-head to the light and squinting along its edge, a proud half-smile
+- `roguery` (Orc smuggler): standing with his feet apart, the dagger tucked in his belt and the dice in his pouch, raising one stolen bottle in a toast to the right, a cheeky grin
+- `animal-handling` (Orc shepherd): sitting on his heels, the sling on his wrist, the lamb in his lap, tying one little wooden name tag round its neck, murmuring its name
+- `doctor` (Orc barber-surgeon): standing with his feet apart, the instrument roll on his forearm, engraving his own name on one new instrument with a tiny stylus, beaming
+- `alchemy` (Orc soup-pot alchemist): standing with his feet apart, the ladle tucked in his belt, sniffing one steaming vial with his eyes closed in bliss, like a fine soup
+
+## rest
+
+- `two-handed-heavy` (Orc clan champion): sitting on the ground with his legs spread wide, the great-falchion standing upright against his shoulder, one big waterskin in his fist (A: a long gulp, head tipped back; B: the waterskin lowered, a loud satisfied gasp)
+- `two-handed-graceful` (Orc glaive master): squatting on his heels with his knees wide in the hakama, the glaive leaning upright against his shoulder, eating one steamed bun held in one hand (A: a neat bite; B: chewing, eyes closed, a calm smile)
+- `polearm` (Orc halberd marshal): sitting on the ground with one knee up, the halberd leaning upright against his shoulder, kneading one sore shoulder with a gauntleted hand (A: pressing in hard, a wince; B: rolling the shoulder, a low relieved grunt)
+- `weapon-and-shield` (Orc shield guardian): sitting with his knees drawn up and his arms around them, the shield leaning upright against his back, the mace at his feet (A: head up, blinking slowly; B: head nodded down onto his knees, dozing)
+- `dual-wield` (Orc wanted axe-man): sitting leaning back on both hands with his legs stretched out and crossed at the ankle, both hand axes hooked on his belt, his face tipped up, sunning his abs (A: eyes closed, basking; B: one eye open, a flirty smirk)
+- `single-weapon` (Orc exiled prince): standing at rest with his heels together, the sabre point-down before him, both gloved hands stacked on its pommel, perfect posture even resting (A: eyes closed, perfectly still; B: one brow twitching in disdain)
+- `unarmed` (Orc barefoot pilgrim): sitting cross-legged on the ground, one bare foot pulled into his lap, rubbing its calloused sole with both hands (A: kneading the sole with his thumbs, wincing; B: wiggling his toes, a relieved sigh)
+- `beast-form` (Orc boar-blood berserker): sitting on the ground with his knees drawn up, pressing one dripping wet rag to his brow to cool down (A: the rag pressed on, steam hissing off his head; B: the rag lowered, a long, slow breath out)
+- `unorthodox-melee` (Orc galley oarsman): sitting on the ground, hugging the upright oar with his cheek against the loom, dozing (A: eyes closed, mouth shut; B: mouth open, a low snore)
+- `bow` (Orc longbow ranger): sitting with his knees drawn up, the longbow leaning upright beside him, chewing one strip of dried venison jerky (A: tearing off a bite; B: chewing, eyes half-closed)
+- `crossbow` (Orc siege arbalester): sitting sprawled with his back against the arbalest stood upright behind him, his legs spread, his hands clasped behind his head (A: chest heaving, eyes closed; B: one eye open, a brash grin)
+- `throwing` (Orc axe slinger): kneeling on one knee, the bowl of stew propped on his raised knee, eating from it with a wooden spoon, the bandolier of axes across his chest (A: the spoon to his mouth; B: slurping, eyes closed happily)
+- `firearm` (Orc blunderbuss corsair): sitting with one knee up, the blunderbuss leaning upright against his shoulder, drinking from one split coconut (A: tipping the coconut up, drinking; B: lowering it with a satisfied sigh)
+- `unorthodox-ranged` (Orc beekeeper): sitting cross-legged, the clay beehive beside him, eating one chunk of dripping honeycomb (A: a sticky bite; B: sucking honey off his gloved thumb, a shy smile)
+- `fire-magic` (Orc hearth mage): standing with his weight leaned on the brazier staff planted upright beside him, his feet apart, fanning his face with one hand, steam rising off his bald head (A: fanning fast, cheeks puffed; B: fanning slowly, eyes closed, a happy sigh)
+- `frost-magic` (Orc frost-guard): sitting on the ground with his back against the bone staff stood upright behind him, his knees drawn up and his arms folded on them, keeping watch with half-closed eyes (A: eyes half-closed, frost settling on his brows; B: his head snapping up, eyes open and watchful)
+- `lightning-magic` (Orc storm brawler): sitting on the ground with his knees drawn up, the iron rod upright beside him, fists still clenched on his knees, catching his breath (A: the head tipped back, panting; B: wiping his brow with a forearm, a growl)
+- `dark-magic` (Orc gutter hexer): sitting with his knees drawn up, the bone wand in one hand, nibbling one stolen sweet bun (A: a sneaky bite; B: chewing, glancing sideways)
+- `elemental-magic` (Orc four-rune warmage): sitting cross-legged, fingers laced and both arms stretched forward at chest height, a tiny flame and frost shard drifting by his shoulder (A: stretching forward, eyes squeezed shut; B: arms lowered, a relaxed sigh)
+- `blood-magic` (Orc blood-pact warlock): sitting with one knee up and his forearm on it, the bone knife laid beside his boot, eating one hunk of dark bread (A: tearing a bite off the hunk; B: chewing, a sour look to one side)
+- `unorthodox-magic` (Orc throat-singer): sitting cross-legged on the ground, drinking from one wide bowl of mare's milk held in both hands (A: a long drink; B: the bowl lowered, a proud, satisfied sigh)
+- `fae` (Orc fae-smitten woodsman): sitting with one knee up, the axe leaning upright beside him, eating wild strawberries from one cupped hand (A: popping a strawberry into his mouth; B: chewing, a happy grin)
+- `holy` (Orc high priest): sitting with one knee up and his forearm on it, the censer on the ground beside him, one palm cupped with a small sunfire flame dancing on it, gazing into it (A: the flame flickering on his palm, eyes half-lidded; B: a slow breath out, the flame curling into a small spiral)
+- `spirit-nature` (Orc wolf-spirit shaman): sitting with his knees drawn up, the spirit wolf curled beside him, the spear leaning upright against his shoulder, eating one charred roasted potato (A: blowing on the hot potato; B: a big bite, cheeks puffed)
+- `faith` (Orc chieftain-priest): kneeling on his heels, hands resting on his thighs, the war staff laid at his side, eyes closed in dawn prayer (A: breathing in, a thread of ash rising from his arms; B: a slow breath out, the shoulders settling)
+- `draconic` (Orc dragon-chosen warlord): lying curled on his side propped on one elbow, knees drawn up, the blade laid behind him, the dragon spirit dozing on his crown, eating grapes from one bunch (A: biting a grape off the stem; B: chewing with a smug smile)
+- `animal-companion` (Orc warthog charger): sitting on the ground with his back against the warthog lying beside him, the rope lead loose in his lap, dozing (A: asleep, a snore bubble at his nose; B: the warthog's ear flicking, his head nodding)
+- `unorthodox-spirit` (Orc ghost-jug brawler): sitting slumped with his legs stretched out and crossed at the ankle, the clay jug hugged against his belly, hiccuping (A: a hiccup, his shoulders jumping; B: a sleepy, happy grin, eyes half-closed)
+- `nature` (Orc garden druid): sitting with his legs stretched out and crossed at the ankle, his back against the hoe stood upright behind him, the flower basket beside him, mopping his brow with one big handkerchief (A: mopping his brow, a happy puff; B: fanning himself with the handkerchief, beaming)
+- `athletics` (Orc woodcutter): sitting with one knee up, the felling axe leaning upright against his shoulder, gnawing one roasted corn cob (A: a big bite along the cob; B: chewing, a smug grin)
+- `mining` (Orc miner): sitting with his knees drawn up, the pickaxe leaning upright against his shoulder, the lantern beside him, biting into one big meat pasty (A: a big bite; B: chewing, humming a tune)
+- `cooking` (Orc camp cook): sitting with one knee up, the skillet and the spit of fowl on the ground beside him, his arms folded on his belly, dozing with his chin on his chest (A: a deep snore; B: a gruff mutter in his sleep)
+- `crafting` (Orc woodworker): sitting with his knees up and his arms wrapped round them, chin on his knees, the mallet and chisel on the ground beside him (A: eyes closed, humming; B: a slow sway, a gentle smile)
+- `tailoring` (Orc burglar tailor): sitting with one knee up and his arm draped over it, the shears on the ground beside him, the tape measure round his neck (A: eyes closed, a slow breath; B: one eye opening a crack, a sly smile)
+- `survival` (Orc bounty tracker): sitting with one knee up, the knife and rope on the ground beside him, gnawing one hard ship's biscuit (A: tapping the biscuit on his knee; B: biting it with a grimace)
+- `artistry` (Orc rogue bard): sitting on the ground with his legs folded to one side, the lute in his lap, nibbling one candied fig (A: a dainty bite; B: a satisfied smirk, sucking his fingertip)
+- `negotiation` (Orc silent haggler): sitting cross-legged, the tally stick and the coin purse in his lap, cracking one walnut in his fist (A: squeezing the walnut, face flat; B: the shell cracked open, eating the nut, still flat-faced)
+- `leadership` (Orc war chief): sitting leaned back on one hand, his legs stretched out wide, taking a long drink from the tankard, the war banner leaning upright against his shoulder (A: the tankard tipped up, drinking; B: the tankard lowered, foam in his beard, a hearty sigh)
+- `intimidation` (Orc oathkeeper enforcer): sitting hunched forward with his boots planted wide and his forearms on his knees, the club laid beside him, the chain on his forearm, eating one boiled egg whole (A: the egg popped into his mouth; B: chewing, deadpan)
+- `lore` (Orc memory-keeper): sitting slumped with his knees drawn up, the staff standing upright against his shoulder, his hands folded on his knees, dozing off mid-recital (A: the mouth open, mumbling names; B: the chin dropped, a soft snore bubble)
+- `smithing` (Orc weaponsmith): crouched in a deep squat with his knees wide, the sledgehammer standing upright on its head beside him, drinking from one big leather waterskin (A: the waterskin tipped up, drinking; B: the waterskin lowered, wiping his beard with the back of his hand)
+- `roguery` (Orc smuggler): sitting cross-legged, the dagger in his belt, the two dice in his free palm, eating one fried fish on a stick (A: a big bite; B: chewing, rolling the dice with his thumb)
+- `animal-handling` (Orc shepherd): sitting with his knees drawn up, the lamb asleep in his lap, the sling on his wrist, eating one wedge of sheep's cheese (A: a small bite; B: chewing, stroking the lamb's head)
+- `doctor` (Orc barber-surgeon): sitting cross-legged, the instrument roll on the ground beside him, eating one round honey cake (A: a big bite; B: chewing, talking with his mouth full)
+- `alchemy` (Orc soup-pot alchemist): sitting cross-legged, the ladle and one vial on the ground beside him, biting into one huge stacked sandwich (A: a huge bite; B: chewing, cheeks bulging, a blissful grin)
+
+## work
+
+- `two-handed-heavy` (Orc clan champion): [Athletics] standing with his feet wide, the great-falchion planted upright beside him, doing deep squats with one big round stone hugged to his chest (A: squatting low, the stone hugged at his chest; B: standing up straight, the stone hoisted to his chin, puffing)
+- `two-handed-graceful` (Orc glaive master): [Doctor] kneeling on one knee, the glaive laid on the ground beside him, grinding healing herbs in a small stone mortar with a pestle (A: the pestle pressed down, grinding round; B: the pestle lifted, a pinch of green powder tipped into his palm)
+- `polearm` (Orc halberd marshal): [Leadership] standing with his feet apart, the halberd upright in his left gauntlet, signalling the line with his right arm (A: the right fist raised at shoulder height: hold; B: the arm swept forward to point right, mouth open: advance)
+- `weapon-and-shield` (Orc shield guardian): [Cooking] kneeling on one knee, the shield and mace on the ground beside him, kneading one lump of bread dough on a small floured board (A: pressing the dough flat with the heels of both hands; B: folding the dough over, a small puff of flour)
+- `dual-wield` (Orc wanted axe-man): [Roguery] standing with his feet apart, one small strongbox tucked under his arm, prying its lid with the edge of one hand axe, the other axe hooked on his belt (A: the axe edge wedged under the lid; B: the lid popped open, a cocky smirk)
+- `single-weapon` (Orc exiled prince): [Negotiation] standing with his feet apart, the sabre stuck point-down in the ground beside his shoe, reading one contract in his gloved hand and striking out a line with a quill (A: the quill poised, one brow raised; B: the quill slashed across a line, a cold smirk)
+- `unarmed` (Orc barefoot pilgrim): [Survival] kneeling on one knee, knotting a rabbit snare from one length of cord held between his wrapped hands (A: the loop held open, a knot half-tied; B: the knot pulled tight, the snare tested with a tug)
+- `beast-form` (Orc boar-blood berserker): [Intimidation] standing with his feet wide, pawing the ground with one bare foot like a boar about to charge, snorting steam, glaring (A: one bare foot raised, scraping back; B: the foot stamped down, a big snort of steam)
+- `unorthodox-melee` (Orc galley oarsman): [Crafting] standing with his bare feet apart, the oar propped upright before him, shaving its blade smooth with a drawknife held in both hands (A: the drawknife at the top of the blade; B: drawn down, one curl of wood falling)
+- `bow` (Orc longbow ranger): [Crafting] sitting cross-legged, the longbow laid on the ground beside him, fletching one arrow, pressing a grey feather onto its shaft (A: the feather pressed onto the glued shaft; B: blowing on the glue, squinting along the arrow)
+- `crossbow` (Orc siege arbalester): [Roguery] standing with his feet apart, the arbalest leaning upright against his leg, practising a card palm with one playing card at chest height (A: the card held up between two fingers; B: the card vanished into his fist, a smug grin)
+- `throwing` (Orc axe slinger): [Athletics] standing on the balls of his feet, the bandolier of axes across his chest, skipping a rope in quick hops (A: both feet off the ground, the rope under them; B: landing on his toes, the rope swung back behind him)
+- `firearm` (Orc blunderbuss corsair): [Artistry] sitting cross-legged, the blunderbuss laid beside him, carving a scrimshaw ship into one whale tooth with a small knife (A: the knife tip scratching a line; B: blowing the dust off, admiring it)
+- `unorthodox-ranged` (Orc beekeeper): [Animal handling] standing with his feet apart, the clay beehive at his boots, puffing a small bee smoker over it (A: squeezing the smoker's bellows, a puff of smoke; B: the bellows opened, the bees settling calmly)
+- `fire-magic` (Orc hearth mage): [Smithing] standing with his feet apart, the brazier staff leaning upright against his leg, heating one iron bar held in tongs in a flame cupped in his other hand (A: the bar held in the flame, glowing red; B: the bar glowing white-hot, a pleased grin)
+- `frost-magic` (Orc frost-guard): [Survival] kneeling on one knee, the bone staff laid on the ground beside him, splitting kindling on one small log with a hatchet (A: the hatchet raised to shoulder height; B: the hatchet struck down, a split stick falling)
+- `lightning-magic` (Orc storm brawler): [Intimidation] standing with his feet wide, looming forward with a growl, sparks arcing between his clenched fists, the iron rod tucked under one arm (A: fists held apart, a spark arcing between them; B: fists slammed together, a bright flash)
+- `dark-magic` (Orc gutter hexer): [Alchemy] crouched on his heels, the bone wand tucked behind his ear, dripping one green drop from a vial into a small smoking flask (A: the vial tipped, a drop falling; B: the flask puffing green smoke, recoiling with a grin)
+- `elemental-magic` (Orc four-rune warmage): [Lore] standing with his feet apart, one open book floating before him at chest height, turning its pages with a little gust from one fingertip (A: one finger raised, a page lifting; B: the page turning over, eyes half-lidded)
+- `blood-magic` (Orc blood-pact warlock): [Doctor] kneeling on one knee, the bone knife laid beside him, stitching a cut on his own forearm with a curved needle and thread (A: the needle pushed through; B: the thread pulled tight, a sour wince)
+- `unorthodox-magic` (Orc throat-singer): [Artistry] standing with his feet apart, one hand cupped behind his ear, practising one long throat-song note (A: drawing a deep breath, chest swelling; B: a low drone, one ripple ring in the air before his mouth)
+- `fae` (Orc fae-smitten woodsman): [Nature] kneeling on one knee, the axe laid on the ground beside him, patting soil round one small sapling with both hands (A: scooping soil in round the stem; B: patting it down, a sunny grin)
+- `holy` (Orc high priest): [Lore] standing with his feet apart, the censer hanging from his belt, reading aloud from one heavy scripture open on his forearm (A: a finger tracing a line; B: turning the page, mid-sentence)
+- `spirit-nature` (Orc wolf-spirit shaman): [Nature] standing with his feet apart, the spear upright in one fist, waving one smouldering herb bundle in a slow arc, the spirit wolf sitting at his feet sniffing the smoke (A: the bundle swept to one side, smoke trailing; B: the bundle swept back, the spirit wolf sneezing)
+- `faith` (Orc chieftain-priest): [Leadership] standing with his feet apart, the war staff upright in one hand, reading the day's orders aloud from one unrolled scroll held in the other (A: the scroll held up, his mouth open mid-word; B: the scroll lowered, a grave nod to the right)
+- `draconic` (Orc dragon-chosen warlord): [Tailoring] standing with his feet apart, the blade leaning upright against his leg, stitching one sapphire scale onto a scrap of gold cloth with a needle, the dragon spirit watching from his crown (A: the needle pushed through; B: the thread drawn out long, an admiring look)
+- `animal-companion` (Orc warthog charger): [Animal handling] standing with his feet apart, the rope lead looped on his wrist, tipping one small bucket of feed out onto the ground for the warthog nosing at his boots (A: the bucket tipped, feed pouring out; B: the bucket empty, a big yawn as the warthog eats)
+- `unorthodox-spirit` (Orc ghost-jug brawler): [Cooking] standing with his feet apart, the clay jug in its sling at his hip, stirring one small pot of stew at his feet with a long wooden spoon (A: the spoon stirring round; B: tasting from the spoon, a merry thumbs-up)
+- `nature` (Orc garden druid): [Nature] standing with his feet apart, the flower basket at his boots, hoeing one small patch of soil (A: the hoe lifted to chest height; B: the hoe chopped down, a puff of soil)
+- `athletics` (Orc woodcutter): [Athletics] standing with his feet apart, the felling axe held upright before him in both hands, doing deep lunges (A: a deep lunge, the back knee near the ground; B: standing tall again, chin up)
+- `mining` (Orc miner): [Mining] standing with his feet wide, one big rock hugged to his chest in both arms, the pickaxe leaning upright beside him, the lantern at his feet, singing (A: the rock heaved up to his chest; B: bounced higher in his arms, mid-song)
+- `cooking` (Orc camp cook): [Cooking] standing with his feet apart, the spit of fowl stuck upright in the ground beside him, flipping one pancake in the iron skillet (A: the skillet tossed up, the pancake in the air at chest height; B: the pancake caught in the skillet, a satisfied grunt)
+- `crafting` (Orc woodworker): [Crafting] sitting on the ground with his knees apart, one worn leather boot held sole-up on his knee, tapping new nails into its sole with the mallet, the chisel beside him (A: the mallet raised to his shoulder; B: tapped, a nail driven home, a warm smile)
+- `tailoring` (Orc burglar tailor): [Tailoring] standing with his feet apart, the long shears tucked in his sash, the tape measure round his neck, folding one finished plum jacket over his forearm into neat thirds (A: one side folded over; B: smoothed flat with his palm, a sly smile)
+- `survival` (Orc bounty tracker): [Survival] standing with his feet apart, the hunting knife in the bandolier, tying a set of iron manacles to the end of the rope with a hard knot (A: the knot looped; B: yanked tight, a cold nod)
+- `artistry` (Orc rogue bard): [Artistry] standing with his feet apart, the carved lute held at his side by its neck, rehearsing a dramatic bow, his free arm swept out low (A: bowing deep from the waist, the arm swept; B: upright again, a vain smirk)
+- `negotiation` (Orc silent haggler): [Negotiation] standing with his feet apart, the coin purse at his sash, carving one new notch into the tally stick with a small knife (A: the knife set on the stick; B: the notch cut, a curl of wood falling)
+- `leadership` (Orc war chief): [Leadership] standing with his feet apart, the tankard hooked on his sash, waving the war banner side to side in both hands to rally the camp (A: the banner swung to one side, shouting; B: the banner swung back, laughing)
+- `intimidation` (Orc oathkeeper enforcer): [Intimidation] standing with his feet wide, the club tucked under one arm, drawing the chain slowly through his gauntlet with a rattle, staring (A: the chain pulled up through his fist; B: the chain dropped with a rattle, a deadpan stare)
+- `lore` (Orc memory-keeper): [Lore] standing with his feet apart, the staff upright beside him, tying one new knot into a loose memory cord held in both hands (A: the cord looped round his fingers; B: the knot pulled tight, a grumpy nod)
+- `smithing` (Orc weaponsmith): [Smithing] standing with his feet wide, the sledgehammer leaning upright beside him, testing one finished axe by chopping it into one small log at his feet (A: the axe raised to his shoulder; B: chopped in, a proud nod)
+- `roguery` (Orc smuggler): [Roguery] kneeling on one knee, the dagger in his belt and the dice in his pouch, wrapping one contraband bottle tight in oilcloth (A: the oilcloth folded round the bottle; B: the bundle tied off, a cheeky grin)
+- `animal-handling` (Orc shepherd): [Animal handling] kneeling on one knee, the sling on his wrist, bottle-feeding the lamb from one small milk bottle (A: the bottle tipped to the lamb's mouth; B: the bottle lowered, the lamb nuzzling his hand)
+- `doctor` (Orc barber-surgeon): [Doctor] standing with his feet apart, the instrument roll on the ground beside his boot, stropping a straight razor on a leather strop hooked to his sash (A: the razor drawn up the strop; B: the razor flipped and drawn down, a proud gleam in his eye)
+- `alchemy` (Orc soup-pot alchemist): [Alchemy] standing with his feet apart, a vial at his belt, stirring one small bubbling pot at his feet with the brass ladle (A: the ladle stirring round; B: a taste from the ladle, the eyes popping wide)
+
+## hurt
+
+- `two-handed-heavy` (Orc clan champion): knocked back onto his rear heel, the great-falchion held upright in front of him to block, roaring through gritted tusks, the breastplate straps snapped and the plate torn open off his chest, the fur mantle and a pant leg torn
+- `two-handed-graceful` (Orc glaive master): pushed back onto his rear foot, the glaive held upright before him to block, wincing, the silk under-robe burst open over his chest beneath the parted mail coat, a hakama leg torn
+- `polearm` (Orc halberd marshal): pushed back onto his rear foot, the halberd held upright in front of him to block, jaw clenched, the tabard ripped and the brigandine's rivets burst open over his chest, a mail sleeve torn
+- `weapon-and-shield` (Orc shield guardian): knocked back onto his rear foot, hunched behind the shield, the mace clutched, eyes squeezed shut, the gambeson burst open over his hairy chest, a bracer strap and a breeches leg torn
+- `dual-wield` (Orc wanted axe-man): staggered back onto his rear foot, both axes crossed in front of his face, a pained snarl, the open vest ripped half off his chest, a pant leg torn, the low-slung belt still buckled
+- `single-weapon` (Orc exiled prince): pushed back onto his rear heel, the sabre raised upright to parry, an affronted grimace, the jerkin's buttons burst open over his chest, the ruff crushed and a hose leg torn
+- `unarmed` (Orc barefoot pilgrim): knocked back onto his rear foot, both wrapped forearms raised to guard, eyes squeezed shut, the bedroll strap snapped and the prayer cord broken, the rope round the hip wrap still tied
+- `beast-form` (Orc boar-blood berserker): knocked back onto his rear foot, one forearm raised to block, a furious snarl, the gladiator belt's studs and the arm guard's straps torn, the belt still buckled
+- `unorthodox-melee` (Orc galley oarsman): knocked back onto his rear foot, the oar held upright before him to block, a grunt, the jerkin's lacing burst open over his chest and belly, a breeches leg torn
+- `bow` (Orc longbow ranger): stumbling back onto his rear foot, the longbow clutched upright before him, a hissed curse, the coat torn open over his chest, the short cape and a legging torn
+- `crossbow` (Orc siege arbalester): knocked back onto his rear foot, the arbalest hugged to his chest, a yelp, the jerkin ripped half off his chest, the cross-belt snapped and a breeches leg torn
+- `throwing` (Orc axe slinger): knocked back onto his rear foot, one forearm raised, a yelp, the wrapped tunic torn open off his pecs, the strap of the axe bandolier and a breeches leg torn
+- `firearm` (Orc blunderbuss corsair): knocked back onto his rear foot, the blunderbuss hugged to his chest, wincing, the pistol harness straps snapped, a pantaloon leg torn
+- `unorthodox-ranged` (Orc beekeeper): knocked back onto his rear foot, the clay beehive hugged protectively to his chest, eyes squeezed shut, the smock's buttons burst open over his chest, a trouser leg torn
+- `fire-magic` (Orc hearth mage): knocked back onto his rear foot, the brazier staff held upright in front of him spilling sparks, a startled grunt, the robe torn off his chest, a pant leg torn, the belt still buckled under his belly
+- `frost-magic` (Orc frost-guard): knocked back onto his rear foot, the bone staff held upright before him, teeth gritted, the winter tunic ripped open over his chest, the mantle's clasp and a trouser leg torn
+- `lightning-magic` (Orc storm brawler): knocked back onto his rear foot, the iron rod raised upright to block, a pained roar, the arm guard's straps and the cloak's ties torn, the war-kilt's hem torn, its belt still holding
+- `dark-magic` (Orc gutter hexer): knocked back onto his rear foot, the bone wand clutched to his chest, a hissed curse, the patched tunic ripped open over his chest, the capelet and a legging torn
+- `elemental-magic` (Orc four-rune warmage): knocked back onto his rear foot, one forearm raised to shield, a mild wince, the rune leathers ripped open over his chest, a legging torn, the runes flickering
+- `blood-magic` (Orc blood-pact warlock): knocked back onto his rear foot, one bandaged forearm raised, the bone knife low, a sour grimace, the bandage wraps torn loose across his chest, the capelet and a legging torn
+- `unorthodox-magic` (Orc throat-singer): knocked back onto his rear foot, one arm raised, a choked cough, the deel coat torn open across his chest, the belt still buckled, a trouser leg torn
+- `fae` (Orc fae-smitten woodsman): knocked back onto his rear foot, the axe raised upright to block, a surprised yelp, the vine shirt torn off his chest, the ribbon favour snapped and a breeches leg torn
+- `holy` (Orc high priest): knocked back onto his rear foot, the censer clutched to his chest, a calm wince, the vestments ripped wide off his chest, the stole and a trouser leg torn
+- `spirit-nature` (Orc wolf-spirit shaman): knocked back onto his rear foot, the spear held upright in front, the spirit wolf flickering against his leg, a snarl, the mantle's ties and the bone anklets torn, the loincloth belt still tied
+- `faith` (Orc chieftain-priest): knocked back onto his rear foot, the war staff raised upright before him to block, jaw clenched, the mail shirt's links burst open over his chest, the stole and a breeches leg torn
+- `draconic` (Orc dragon-chosen warlord): knocked back onto his rear foot, the blade raised upright to block, an outraged gasp, the dragon-hide jerkin ripped off his chest, the armbands and a breeches leg torn, the dragon spirit clinging to his crown
+- `animal-companion` (Orc warthog charger): knocked back onto his rear foot, one arm raised, a sleepy wince, the fur shawl torn off his chest, the bead belt snapped, the hip wrap still tied, the warthog squealing at his heel, the rope lead in his fist
+- `unorthodox-spirit` (Orc ghost-jug brawler): knocked back onto his rear foot, the clay jug hugged safe to his chest, a yelp, the jerkin's buckles burst open over his chest, the jug sling and a breeches leg torn
+- `nature` (Orc garden druid): knocked back onto his rear foot, the hoe held upright in front, the basket clutched, a gasp, the work shirt's buttons burst open over his chest and belly, a suspender snapped and a trouser leg torn
+- `athletics` (Orc woodcutter): knocked back onto his rear foot, the axe raised upright to block, an indignant shout, the undershirt ripped open off his chest, a trouser leg torn, the tool belt still buckled
+- `mining` (Orc miner): knocked back onto his rear foot, the pickaxe raised upright to block, the lantern swinging from his wrist, a startled shout, the suspenders snapped and the bandana torn, a trouser leg torn
+- `cooking` (Orc camp cook): knocked back onto his rear foot, the skillet raised to block, the spit of fowl clutched, a grunt, the tunic's buttons burst open over his chest and belly, a trouser leg torn, the apron still tied
+- `crafting` (Orc woodworker): knocked back onto his rear foot, the mallet raised to block, the chisel clutched, a wince, the work shirt ripped fully open off his chest, a trouser leg torn, the tool apron still tied
+- `tailoring` (Orc burglar tailor): knocked back onto his rear foot, the shears clutched to his chest, a gasp, the jacket's frog closures burst open over his chest, the sash and a trouser leg torn, the tape measure snapped
+- `survival` (Orc bounty tracker): knocked back onto his rear foot, the knife raised to guard, the rope in his fist, a hiss, the mantle torn and the manacle bandolier snapped, a legging torn
+- `artistry` (Orc rogue bard): knocked back onto his rear foot, the lute hugged to his chest, a horrified gasp, the bolero torn off his chest, the scarf and a trouser leg torn
+- `negotiation` (Orc silent haggler): knocked back onto his rear foot, the coin purse clutched, his flat face cracked by a twitch, the caftan torn open over his chest, the sash and a sleeve torn, the tally stick still in his fist
+- `leadership` (Orc war chief): knocked back onto his rear foot, the war banner held upright, the tankard spilling, a grunt, the greatcoat torn open and its fur collar ripped, the sash and a pant leg torn
+- `intimidation` (Orc oathkeeper enforcer): knocked back onto his rear foot, the club raised to block, the chain on his forearm, deadpan, the buff coat's buttons burst open over his chest, the armband and a pant leg torn
+- `lore` (Orc memory-keeper): knocked back onto his rear foot, the staff clutched upright before him, spectacles askew, an indignant grimace, the felt coat ripped open over his chest, the headband and a sleeve torn
+- `smithing` (Orc weaponsmith): staggered back onto his rear foot, the sledgehammer raised upright before him to block, teeth and tusks gritted, the arm-guard straps and the torc cord torn, the rope belt still tied
+- `roguery` (Orc smuggler): knocked back onto his rear foot, the dagger raised, the dice clutched, a startled yelp, the sealskin suit split open across his chest, the scarf and a sleeve torn, the pouch belt still buckled
+- `animal-handling` (Orc shepherd): knocked back onto his rear foot, curled protectively round the lamb under his arm, the sling in his fist, eyes shut, the smock torn open over his chest, the cloak and a trouser leg torn
+- `doctor` (Orc barber-surgeon): knocked back onto his rear foot, the instrument roll clutched, an indignant gasp, the tabard and dark shirt ripped open over his chest, a breeches leg torn
+- `alchemy` (Orc soup-pot alchemist): knocked back onto his rear foot, the ladle raised, vials clinking at his belt, a gasp, the smock torn off his chest, a trouser leg torn, the vial belt still buckled under his gut
+
+## shocked
+
+- `two-handed-heavy` (Orc clan champion): cartoonish shock: the eyes turned to two tiny dots, the jaw dropped long and slack, a few vertical shock lines beside his head
+- `two-handed-graceful` (Orc glaive master): flustered: eyes wide, one hand pressed politely over his mouth, a small gasp, a faint flush on his cheeks
+- `polearm` (Orc halberd marshal): frozen: the grim stare unchanged, one brow twitching, a big sweat drop sliding down his temple
+- `weapon-and-shield` (Orc shield guardian): cartoonish shock: the eyes turned to big round white circles, a wavy squiggle mouth, one huge sweat drop on his temple
+- `dual-wield` (Orc wanted axe-man): flustered: a nervous gritted-teeth grin, a sweat drop, the eyes darting to the side
+- `single-weapon` (Orc exiled prince): indignant: the brows shot up, the mouth open in affront, a cross-shaped vein mark on his brow
+- `unarmed` (Orc barefoot pilgrim): frozen: the eyes wide in a still face, a single slow blink, one bead of sweat on his brow
+- `beast-form` (Orc boar-blood berserker): cartoonish shock: the eyes turned to big white circles, steam puffs blasting from his ears, a jagged shouting mouth
+- `unorthodox-melee` (Orc galley oarsman): frozen: the flat stare unchanged but one eye twitching, a single sweat drop rolling down
+- `bow` (Orc longbow ranger): frozen: the lopsided smirk stuck crooked, the eyes wide, a sweat drop on his temple
+- `crossbow` (Orc siege arbalester): cartoonish shock: the eyes bulging huge, the grin frozen with clenched teeth, shock lines round his head
+- `throwing` (Orc axe slinger): flustered: an embarrassed wince, a blush across his cheeks, a sweat drop, one hand scratching his head
+- `firearm` (Orc blunderbuss corsair): flustered: a sheepish tusky grin, a sweat drop, the eyes darting aside
+- `unorthodox-ranged` (Orc beekeeper): flustered: his face bright red, steam puffs from his ears, a wobbly line mouth, the eyes squeezed into arcs
+- `fire-magic` (Orc hearth mage): cartoonish shock: the eyes squeezed into two tight arcs, a puff of smoke bursting from his singed beard, a wobbly mouth
+- `frost-magic` (Orc frost-guard): frozen stiff: the eyes wide and unblinking, frost creeping over his cheeks, a single sweat drop freezing on his brow
+- `lightning-magic` (Orc storm brawler): cartoonish shock: his hair and beard standing straight up with static, the eyes turned to wide white circles, teeth clenched
+- `dark-magic` (Orc gutter hexer): frozen: his face drained pale, blue shadow lines down his forehead, beads of sweat, the eyes wide
+- `elemental-magic` (Orc four-rune warmage): frozen: a slow blink, the lazy half-smile frozen in place, one sweat drop on his temple
+- `blood-magic` (Orc blood-pact warlock): indignant: the brows slammed together, the mouth open mid-snap, a cross-shaped vein mark on his brow
+- `unorthodox-magic` (Orc throat-singer): cartoonish shock: the eyes gone blank white, the mouth hanging open, a little white ghost puff floating out of it
+- `fae` (Orc fae-smitten woodsman): cartoonish shock: the eyes turned to big white circles, a wavy squiggle mouth, a huge sweat drop, a few petals flying
+- `holy` (Orc high priest): flustered: his half-lidded eyes wide open for once, a soft gasp, a faint flush, one hand on his chest
+- `spirit-nature` (Orc wolf-spirit shaman): cartoonish shock: pinprick pupils in bulging eyes, his wild mane puffed out on end, the jaw dropped
+- `faith` (Orc chieftain-priest): frozen: the eyes only slightly widened, the mouth a thin line, a single bead of sweat on his temple
+- `draconic` (Orc dragon-chosen warlord): indignant: an outraged gasp, the brows shot up, a vein mark on his brow, the small dragon spirit on his crown gaping too
+- `animal-companion` (Orc warthog charger): cartoonish shock: his sleepy eyes popped open into big white circles, a snot bubble bursting, a huge sweat drop
+- `unorthodox-spirit` (Orc ghost-jug brawler): cartoonish shock: the eyes turned to big white circles, his moustache flying up, a wobbly mouth
+- `nature` (Orc garden druid): flustered: the eyes watery and wide, his lower lip wobbling, a sweat drop
+- `athletics` (Orc woodcutter): indignant: the brows shot up, the mouth open mid-shout, a cross-shaped vein mark on his forehead
+- `mining` (Orc miner): cartoonish shock: the eyes turned to two big black dots, a wide wobbly mouth, a puff of coal dust off his hair
+- `cooking` (Orc camp cook): indignant: an indignant growl, the moustache bristling, a vein mark on his temple
+- `crafting` (Orc woodworker): flustered: a sheepish wince, a sweat drop, one hand rubbing the back of his neck
+- `tailoring` (Orc burglar tailor): frozen: a forced smile frozen in place, one eye twitching, a sweat drop sliding down
+- `survival` (Orc bounty tracker): frozen: the half-smile gone, a sharp, flat stare, a single sweat drop
+- `artistry` (Orc rogue bard): cartoonish shock: the eyes turned to white circles, the mouth a theatrical shriek, both hands on his cheeks
+- `negotiation` (Orc silent haggler): frozen: a flat blink, the eyes turned to two dots, a small '...' bubble, the mouth a short line
+- `leadership` (Orc war chief): flustered: a startled booming shout, the eyes wide, the cheeks reddening, a big sweat drop
+- `intimidation` (Orc oathkeeper enforcer): frozen: deadpan as ever, the eyes a fraction wider, one small sweat drop
+- `lore` (Orc memory-keeper): cartoonish shock: the eyes huge, the spectacles jumping off his nose, the mouth a round O
+- `smithing` (Orc weaponsmith): indignant: the brows shot up in an indignant bark, a vein mark on his brow, soot puffing off his beard
+- `roguery` (Orc smuggler): flustered: a sheepish, guilty grin, both hands half-raised, a big sweat drop
+- `animal-handling` (Orc shepherd): flustered: the eyes wide and shiny, a deep flush, a small gasp, the shoulders hunched in
+- `doctor` (Orc barber-surgeon): cartoonish shock: spiral eyes, the moustache sprung straight out, a wobbly zigzag mouth
+- `alchemy` (Orc soup-pot alchemist): cartoonish shock: cheeks puffed full, the eyes bugging, a spray of green brew from his lips

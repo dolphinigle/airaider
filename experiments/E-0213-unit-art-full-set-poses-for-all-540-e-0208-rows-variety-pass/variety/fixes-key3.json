@@ -1,0 +1,3172 @@
+[
+ {
+  "id": "human-woman/mining",
+  "path": "poses.splash",
+  "new": "feet planted wide, the heavy pickaxe raised high overhead in both hands at the top of its swing, the brass cap lamp shining, teeth gritted, an earnest determined frown at the viewer",
+  "why": "same as catkin-man/mining: a wide step with the pickaxe swept in an arc round the body trailing sparks"
+ },
+ {
+  "id": "dragonkin-man/mining",
+  "path": "poses.splash",
+  "new": "feet wide, the heavy pickaxe propped on one shoulder at a diagonal, flipping one gold coin off his other thumb, the lantern swinging at his belt, the cloak swirling, a smug grin at the viewer",
+  "why": "same as catkin-woman/mining: standing by the head-down pickaxe holding one gem up to the viewer"
+ },
+ {
+  "id": "human-man/mining",
+  "path": "poses.idle",
+  "new": "feet apart, the heavy pickaxe held angled across his body in both hands with its head low by his left boot, the lantern hanging at his belt, a warm grin to the right",
+  "why": "four idles hold the pickaxe head-down at the side with the other hand on the belt (dragonkin-man, human-man, human-woman, orc-woman)"
+ },
+ {
+  "id": "orc-woman/mining",
+  "path": "poses.idle",
+  "new": "standing with her feet apart, the pickaxe slung upright on her back, the pay ledger open in one hand at chest height, the other thumb flicking its pages, a deep scowl to the right",
+  "why": "four idles hold the pickaxe head-down at the side with the other hand on the belt (dragonkin-man, human-man, human-woman, orc-woman)"
+ },
+ {
+  "id": "elf-man/mining",
+  "path": "poses.idle",
+  "new": "feet apart, the heavy pickaxe held upright at his side with its head at shoulder height and the amber lantern hung from its head, the other hand on his belt, a sour squint to the right",
+  "why": "same as orc-man/mining: pickaxe hanging head-down from one hand, the lantern hanging from the other"
+ },
+ {
+  "id": "wolfkin-man/mining",
+  "path": "poses.idle",
+  "new": "feet apart, the heavy pickaxe held upright at his right side, his left paw scratching the back of his neck under the helmet, the brass lantern on his belt, a worried smile to the right",
+  "why": "same as catkin-woman and dragonkin-woman/mining: pickaxe upright at the side, the free hand at the belt"
+ },
+ {
+  "id": "catkin-woman/mining",
+  "path": "poses.windup",
+  "new": "feet planted wide, the pickaxe held down at her side in one hand, the other hand drawn back behind her shoulder clutching a fistful of gems from the pouch, eyes shining",
+  "why": "windup matched to the new gem-throw attack"
+ },
+ {
+  "id": "catkin-woman/mining",
+  "path": "poses.attack",
+  "new": "lunging forward on one boot, hurling a fistful of gems from the pouch to the right in a glittering spray that bursts like shrapnel inside the box, the pickaxe held back in the other hand",
+  "why": "six attacks are the same level pickaxe swing at chest height; she pays in pretty rocks, so she throws them"
+ },
+ {
+  "id": "elf-man/mining",
+  "path": "poses.windup",
+  "new": "feet set wide, the amber lantern drawn back low behind his hip in one hand, the pickaxe held upright in the other, eyes narrowed",
+  "why": "windup matched to the new lantern-flash attack"
+ },
+ {
+  "id": "elf-man/mining",
+  "path": "poses.attack",
+  "new": "stepping in, the amber lantern swung forward to the right in one hand, a blinding burst of amber light flaring out to the end of the box, the pickaxe raised beside his head in the other",
+  "why": "six attacks are the same level pickaxe swing at chest height; a claim-jumper's dirty trick"
+ },
+ {
+  "id": "human-man/mining",
+  "path": "poses.windup",
+  "new": "feet set wide, one fist-sized rock tossed up at head height in front of him, the heavy pickaxe drawn back low behind his hip in both hands like a bat",
+  "why": "windup matched to the new rock-batting attack"
+ },
+ {
+  "id": "human-man/mining",
+  "path": "poses.attack",
+  "new": "feet set wide, batting one fist-sized rock to the right with the flat of the heavy pickaxe head, the rock flying in a straight line to burst against the end of the box",
+  "why": "six attacks are the same level pickaxe swing at chest height"
+ },
+ {
+  "id": "human-woman/mining",
+  "path": "poses.windup",
+  "new": "feet set wide, the heavy pickaxe raised behind her head in both hands with its point aimed at the ground in front of her, lips pressed in concentration",
+  "why": "windup matched to the new ground-crack attack"
+ },
+ {
+  "id": "human-woman/mining",
+  "path": "poses.attack",
+  "new": "slamming the pickaxe point into the ground just in front of her boots, a crack racing along the ground to the right and a burst of jagged rock erupting at its end inside the box",
+  "why": "six attacks are the same level pickaxe swing at chest height"
+ },
+ {
+  "id": "elf-woman/mining",
+  "path": "poses.windup",
+  "new": "crouched low with her feet wide, the pickaxe drawn back low behind her hip in both hands near the ground, mouth open mid-song",
+  "why": "windup matched to the new low sweep"
+ },
+ {
+  "id": "elf-woman/mining",
+  "path": "poses.attack",
+  "new": "crouched low with one knee bent, a sweeping swing of the pickaxe to the right at knee height, the point at full reach skimming the ground, rock chips and sparks spraying out inside the box",
+  "why": "same as wolfkin-woman/mining: an overhand swing striking the ground at full reach in a burst of rocks"
+ },
+ {
+  "id": "orc-woman/mining",
+  "path": "poses.windup",
+  "new": "feet wide, the pickaxe pulled back level at her hip in both hands with its point aimed right, the coat swinging behind her",
+  "why": "windup matched to the new thrust"
+ },
+ {
+  "id": "orc-woman/mining",
+  "path": "poses.attack",
+  "new": "stepping in on her front boot, driving the pickaxe point-first to the right in both hands like a spear, the oilskin coat flaring, a burst of rock chips at the point inside the box",
+  "why": "same as orc-man/mining: a big overhand downward swing at full reach"
+ },
+ {
+  "id": "catkin-man/mining",
+  "path": "poses.serious",
+  "new": "feet planted wide, his big body squared, the pickaxe held angled across his front in both paws like a barrier, ears flat, a calm hard stare to the right",
+  "why": "five serious poses hold the lantern up at head height with the pickaxe head-down in the other hand (catkin-man, elf-man, elf-woman, orc-man, wolfkin-man)"
+ },
+ {
+  "id": "elf-man/mining",
+  "path": "poses.serious",
+  "new": "crouched low on the balls of his boots, the pickaxe gripped short near its head in one hand, the other hand on a chisel at his straps, the lantern by his boot, eyes narrowed to the right",
+  "why": "five serious poses hold the lantern up at head height with the pickaxe head-down in the other hand"
+ },
+ {
+  "id": "elf-woman/mining",
+  "path": "poses.serious",
+  "new": "feet apart, the pickaxe held upright beside her head in one hand, the other hand cupped over the candle lantern at her belt to dim it, the song stopped, eyes wide and hard to the right",
+  "why": "five serious poses hold the lantern up at head height with the pickaxe head-down in the other hand"
+ },
+ {
+  "id": "wolfkin-man/mining",
+  "path": "poses.serious",
+  "new": "feet planted wide, leaning forward, the pickaxe held low in both paws with its head near the ground, ready, the brass lantern on his belt, ears back, a rare hard stare to the right",
+  "why": "five serious poses hold the lantern up at head height with the pickaxe head-down in the other hand"
+ },
+ {
+  "id": "catkin-woman/mining",
+  "path": "poses.serious",
+  "new": "feet wide in a low ready crouch, the pickaxe held angled back at her hip in both hands, tail bristled, the lantern at her belt glowing, a rare squint to the right",
+  "why": "four serious poses grip the pickaxe upright in front in both hands (catkin-woman, human-man, human-woman, wolfkin-woman)"
+ },
+ {
+  "id": "human-man/mining",
+  "path": "poses.serious",
+  "new": "feet planted wide, one big hand raised flat at chest height to the right in a firm stop, the heavy pickaxe gripped head-down at his side in the other, a stern fatherly frown",
+  "why": "four serious poses grip the pickaxe upright in front in both hands"
+ },
+ {
+  "id": "wolfkin-woman/mining",
+  "path": "poses.serious",
+  "new": "feet braced apart, one hand holding the dented helmet down on her head, the pickaxe gripped upright in the other, ears flat, an earnest frown to the right",
+  "why": "four serious poses grip the pickaxe upright in front in both hands"
+ },
+ {
+  "id": "orc-woman/mining",
+  "path": "poses.serious",
+  "new": "feet planted, the pickaxe planted head-down before her with both hands stacked on the end of its handle, chin down, a deep scowl down her nose to the right",
+  "why": "same as dragonkin-man/mining: arms folded, the pickaxe leaning against the leg"
+ },
+ {
+  "id": "wolfkin-woman/mining",
+  "path": "poses.victory",
+  "new": "hopping on one boot, the pickaxe held up beside her head in one hand, a cheerful I'm-okay wave at head height with the other, dust puffing off her ears, a dusty proud beam",
+  "why": "same as human-man/mining: a thumbs-up beside the planted pickaxe"
+ },
+ {
+  "id": "wolfkin-man/mining",
+  "path": "poses.victory",
+  "new": "feet apart, the pickaxe planted head-down beside his boot, clapping his paws together at chest height for his crew, his worried smile breaking into a beam, the lantern at his belt",
+  "why": "same as catkin-man/mining: wiping the brow in relief beside the planted pickaxe"
+ },
+ {
+  "id": "elf-man/mining",
+  "path": "poses.victory",
+  "new": "feet apart, the pickaxe leaning against his leg and the lantern hanging from one hand, flicking one gold nugget up off his thumb and catching it, a sour smirk",
+  "why": "same as catkin-woman/mining: biting one gem or nugget to test it"
+ },
+ {
+  "id": "catkin-man/mining",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the pickaxe laid beside him, carving one tiny wooden pony with a small knife, the brass lantern glowing at his belt, a tender smile",
+  "why": "three leisures hold one crystal or gem up to the lantern light (catkin-man, human-woman, orc-man)"
+ },
+ {
+  "id": "human-woman/mining",
+  "path": "poses.leisure",
+  "new": "sitting on her heels, the heavy pickaxe leaning upright beside her, squeezing one leather grip ball in her fist, counting the squeezes aloud with an earnest grin",
+  "why": "three leisures hold one crystal or gem up to the lantern light (catkin-man, human-woman, orc-man)"
+ },
+ {
+  "id": "catkin-man/mining",
+  "path": "poses.rest",
+  "new": {
+   "pose": "lying curled on his side, his head pillowed on one arm, the pickaxe laid beside him, the brass lantern dimmed at his belt",
+   "a": "asleep, his round belly rising",
+   "b": "a sleepy purr, one ear twitching"
+  },
+  "why": "four rests eat one pasty (catkin-man, elf-woman, orc-man, wolfkin-man); his old pose also matched dragonkin-man's lean on the planted pickaxe"
+ },
+ {
+  "id": "elf-woman/mining",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on her heels, the pickaxe leaning upright against her shoulder, drinking from one tin canteen",
+   "a": "a long gulp, the head tipped back",
+   "b": "a gasp, wiping her mouth, grinning"
+  },
+  "why": "four rests eat one pasty (catkin-man, elf-woman, orc-man, wolfkin-man)"
+ },
+ {
+  "id": "wolfkin-man/mining",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up and his arm draped over it, the pickaxe leaning upright against his shoulder, the lantern beside his boot",
+   "a": "eyes closed, a long sigh",
+   "b": "a slow nod, half asleep"
+  },
+  "why": "four rests eat one pasty (catkin-man, elf-woman, orc-man, wolfkin-man)"
+ },
+ {
+  "id": "catkin-woman/mining",
+  "path": "poses.work",
+  "new": {
+   "trade": "Mining",
+   "pose": "kneeling on one knee over one small rock, prying a gem out of it with the pickaxe point, levering the handle, the gem pouch at her hip",
+   "a": "the point wedged under the gem",
+   "b": "the handle levered down, the gem popping out, a delighted gasp"
+  },
+  "why": "nine work poses swing the pickaxe down into one rock at the feet; she also had a chisel and hammer her gear lacks"
+ },
+ {
+  "id": "dragonkin-man/mining",
+  "path": "poses.work",
+  "new": {
+   "trade": "Mining",
+   "pose": "standing with his feet wide over one small rock, chopping at it with the pickaxe in one hand only, the other claw hooked in his belt beside the lantern, barely trying",
+   "a": "the pickaxe raised to shoulder height in one fist",
+   "b": "struck, the rock splitting and a gem glinting"
+  },
+  "why": "nine work poses swing the pickaxe down into one rock at the feet in both hands"
+ },
+ {
+  "id": "dragonkin-woman/mining",
+  "path": "poses.work",
+  "new": {
+   "trade": "Mining",
+   "pose": "crouched on her heels over one small rock, the pickaxe choked up short near its head in one gloved hand, chipping at it daintily, sniffing",
+   "a": "the pick raised to her chin",
+   "b": "tapped down, a sliver of silver popping out"
+  },
+  "why": "nine work poses swing the pickaxe down into one rock at the feet in both hands"
+ },
+ {
+  "id": "elf-woman/mining",
+  "path": "poses.work",
+  "new": {
+   "trade": "Mining",
+   "pose": "standing with her feet apart, one sack of ore hugged against her chest in one arm, the pickaxe hanging head-down in her other hand, singing",
+   "a": "the sack heaved up against her chest, mid-verse",
+   "b": "bounced to settle it, laughing"
+  },
+  "why": "nine work poses swing the pickaxe down into one rock at the feet"
+ },
+ {
+  "id": "human-man/mining",
+  "path": "poses.work",
+  "new": {
+   "trade": "Mining",
+   "pose": "standing with his feet apart, raking loose ore toward his boots with the pick of the heavy pickaxe in long strokes, the lantern lit at his belt",
+   "a": "the pick reached out in front of his toes",
+   "b": "raked back between his boots, ore rolling"
+  },
+  "why": "nine work poses swing the pickaxe down into one rock at the feet"
+ },
+ {
+  "id": "human-woman/mining",
+  "path": "poses.work",
+  "new": {
+   "trade": "Mining",
+   "pose": "kneeling on one knee, chopping the heavy pickaxe in short fast strokes at one rock in front of her knee, counting each blow aloud",
+   "a": "the pickaxe up at chin height, lips counting",
+   "b": "chopped down, chips flying"
+  },
+  "why": "nine work poses swing the pickaxe down into one rock at the feet from a standing stance"
+ },
+ {
+  "id": "orc-man/mining",
+  "path": "poses.work",
+  "new": {
+   "trade": "Mining",
+   "pose": "standing with his feet wide, one big rock hugged to his chest in both arms, the pickaxe leaning upright beside him, the lantern at his feet, singing",
+   "a": "the rock heaved up to his chest",
+   "b": "bounced higher in his arms, mid-song"
+  },
+  "why": "nine work poses swing the pickaxe down into one rock at the feet"
+ },
+ {
+  "id": "wolfkin-man/mining",
+  "path": "poses.work",
+  "new": {
+   "trade": "Mining",
+   "pose": "kneeling on one knee, the pickaxe leaning upright beside him, sorting ore chunks from one small basket, holding each up to the brass lantern at his belt",
+   "a": "one chunk held up to the lantern, a worried squint",
+   "b": "tossed onto a little heap by his knee, relieved"
+  },
+  "why": "nine work poses swing the pickaxe down into one rock at the feet"
+ },
+ {
+  "id": "wolfkin-woman/mining",
+  "path": "poses.work",
+  "new": {
+   "trade": "Mining",
+   "pose": "standing with one boot on one small rock, the pickaxe stuck point-down in it, wrenching it out by the handle in both hands",
+   "a": "heaving back on the handle, teeth gritted",
+   "b": "popped free, stumbling back a step, her helmet slipping"
+  },
+  "why": "nine work poses swing the pickaxe down into one rock at the feet"
+ },
+ {
+  "id": "wolfkin-woman/cooking",
+  "path": "poses.splash",
+  "new": "a gentle half-turn on one foot toward the viewer, the long wooden ladle raised to her lips for a taste, the heavy cleaver lowered at her side, the long skirt swirling, a soft warm smile at the viewer",
+  "why": "same as wolfkin-man/cooking: the heavy cleaver spinning in the air above the open hand"
+ },
+ {
+  "id": "elf-man/cooking",
+  "path": "poses.idle",
+  "new": "feet planted wide, the cast-iron pan hanging from one fist at his side, the wheel of cheese balanced on his other palm at shoulder height, a big carefree grin to the right",
+  "why": "same as orc-man/cooking: the pan held up in one fist like a shield"
+ },
+ {
+  "id": "wolfkin-woman/cooking",
+  "path": "poses.windup",
+  "new": "side-on with her feet apart, the long wooden ladle drawn back angled low behind her hip like a rapier, the heavy cleaver held at her other hip",
+  "why": "windup matched to the new ladle thrust"
+ },
+ {
+  "id": "wolfkin-woman/cooking",
+  "path": "poses.attack",
+  "new": "stepping in to the right, the long wooden ladle thrust out like a rapier, its bowl rapping at full reach with a hard knock and a splash of broth inside the box, the cleaver held back at her hip",
+  "why": "same as human-man/cooking: the heavy cleaver hurled spinning to the right"
+ },
+ {
+  "id": "wolfkin-man/cooking",
+  "path": "poses.serious",
+  "new": "feet planted wide, the heavy cleaver hanging loose at his side, the rack of ribs hooked over one shoulder, chin down, smoke curling from his nostrils, a fanged glare to the right",
+  "why": "same as dragonkin-man/cooking: honing the blade slowly along a rod or bone like a whetstone"
+ },
+ {
+  "id": "wolfkin-woman/cooking",
+  "path": "poses.serious",
+  "new": "feet planted apart, the heavy cleaver held upright before her chest in both hands, the ladle hooked at her apron strings, a sad steady look to the right",
+  "why": "same as dragonkin-woman/cooking: the ladle pointed to the right like a sword"
+ },
+ {
+  "id": "elf-man/cooking",
+  "path": "poses.victory",
+  "new": "feet apart, the cheese wheel hugged to his chest in both arms with the pan hanging from one wrist, rocking it like a baby, a big belly laugh",
+  "why": "same as dragonkin-man/cooking: a chef's kiss off the fingertips, eyes closed"
+ },
+ {
+  "id": "wolfkin-man/cooking",
+  "path": "poses.victory",
+  "new": "feet apart, spinning the heavy cleaver round one finger at his hip, the rack of ribs slung over his other shoulder, a cocky fanged smirk",
+  "why": "same as catkin-man/cooking and his own splash: the food held up like a trophy"
+ },
+ {
+  "id": "human-man/cooking",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the cleaver and the ladle tucked in his apron string, juggling three potatoes at chest height, a flat deadpan scowl",
+  "why": "five leisures stand writing or reading in a small book or card (dragonkin-man, human-man, orc-man, orc-woman, wolfkin-woman)"
+ },
+ {
+  "id": "orc-man/cooking",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the skillet and the spit of fowl laid beside him, knitting one small red name-day scarf on two needles, a soft grumbling smile",
+  "why": "same as wolfkin-woman/cooking: writing in a little book of everyone's favourite dishes"
+ },
+ {
+  "id": "wolfkin-woman/cooking",
+  "path": "poses.leisure",
+  "new": "kneeling on her heels, the cleaver and ladle laid beside her, lighting one small candle cupped in both hands, a wistful smile",
+  "why": "same as orc-man/cooking: writing in a little book of everyone's favourite dishes"
+ },
+ {
+  "id": "elf-woman/cooking",
+  "path": "poses.leisure",
+  "new": "standing on one clog, the other foot lifted, one bread roll balanced on her head, her arms out at hip height, the tray on her hip and the ladle in her apron tie, a wobbly proud grin",
+  "why": "five leisures stand reading or writing on a small card or book"
+ },
+ {
+  "id": "orc-man/cooking",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up, the skillet and the spit of fowl on the ground beside him, his arms folded on his belly, dozing with his chin on his chest",
+   "a": "a deep snore",
+   "b": "a gruff mutter in his sleep"
+  },
+  "why": "same as human-woman/cooking: sipping one mug of cider; three other rests also sip a mug"
+ },
+ {
+  "id": "human-woman/cooking",
+  "path": "poses.rest",
+  "new": {
+   "pose": "leaning back on one hand with her legs stretched out and crossed at the ankle, the pie on the ground beside her, the wooden spoon in her apron strings",
+   "a": "fanning her face with her free hand, eyes on the right",
+   "b": "a lazy satisfied sigh, a bawdy smile"
+  },
+  "why": "same as orc-man/cooking: sipping one mug of cider; five rests sip a cup or bowl"
+ },
+ {
+  "id": "elf-woman/cooking",
+  "path": "poses.work",
+  "new": {
+   "trade": "Cooking",
+   "pose": "standing with her feet apart, the tray of bread rolls balanced on one palm, glazing the rolls with honey dripped from the big ladle",
+   "a": "the ladle tipped, honey drizzling over the rolls",
+   "b": "a drip landing on her clog, a flustered yelp"
+  },
+  "why": "same as dragonkin-woman/cooking: stirring a pot of stew at the feet with the ladle"
+ },
+ {
+  "id": "wolfkin-woman/cooking",
+  "path": "poses.work",
+  "new": {
+   "trade": "Cooking",
+   "pose": "standing with her feet apart over one small pot at her feet, ladling soup with the long wooden ladle into one bowl in her other hand, the cleaver at her apron strings",
+   "a": "the ladle dipped into the pot",
+   "b": "poured into the bowl, a soft smile"
+  },
+  "why": "same as human-man/cooking: chopping carrots with the cleaver"
+ },
+ {
+  "id": "catkin-man/crafting",
+  "path": "poses.splash",
+  "new": "striding across the panel, tossing a handful of gears up from one paw, the hand drill held like a pistol at his hip, the brass goggles bouncing on his chest, a beaming grin at the viewer",
+  "why": "same as wolfkin-woman/crafting: squatting low on the balls of the feet, knees wide, forearms on the knees, the tool dangling; seven of twelve crafting splashes were low"
+ },
+ {
+  "id": "catkin-man/crafting",
+  "path": "posture",
+  "new": "",
+  "why": "the new splash stands"
+ },
+ {
+  "id": "human-woman/crafting",
+  "path": "poses.splash",
+  "new": "standing side-on with her feet apart, arms folded tight under her bust with the hammer in one fist and the wrench in the other, chin turned away with a huff, one eye sliding to the viewer, cheeks pink",
+  "why": "same as dragonkin-woman/crafting: the tool spinning in the air above the open hand, about to be caught"
+ },
+ {
+  "id": "orc-man/crafting",
+  "path": "poses.idle",
+  "new": "feet apart, the mallet hanging from one hand at his hip, the chisel twirled between the fingers of the other at chest height, a gentle smile to the right",
+  "why": "same as wolfkin-man/crafting: the mallet in one hand and the chisel in the other, both at the hips"
+ },
+ {
+  "id": "orc-woman/crafting",
+  "path": "poses.windup",
+  "new": "feet apart, the hand drill aimed to the right at arm's length like a pistol, cranking it fast, sparks spitting from the bit",
+  "why": "windup matched to the new drill-bit shot"
+ },
+ {
+  "id": "orc-woman/crafting",
+  "path": "poses.attack",
+  "new": "feet apart on the left, the hand drill aimed to the right like a pistol, its bit shooting off in a spinning streak of sparks that ends inside the box",
+  "why": "same as dragonkin-man/crafting: a gadget flung to the right bursting in springs and smoke"
+ },
+ {
+  "id": "orc-man/crafting",
+  "path": "poses.attack",
+  "new": "feet apart, the chisel held out to the right at arm's length, the mallet striking its butt, a cone of force and wood chips bursting out to the right and ending inside the box",
+  "why": "four attacks are the same lunging level mallet swing (catkin-woman, dragonkin-woman, orc-man, wolfkin-man)"
+ },
+ {
+  "id": "dragonkin-woman/crafting",
+  "path": "poses.attack",
+  "new": "stepping in, an overhand blow of the brass mallet down to the right, striking the ground at full reach in a ring of sparks and loose bolts inside the box, the hand drill in her apron pocket",
+  "why": "four attacks are the same lunging level mallet swing"
+ },
+ {
+  "id": "orc-woman/crafting",
+  "path": "poses.serious",
+  "new": "a low crouch on the balls of her feet, the hand drill held at her hip, the other hand on a gadget at her tool belt, the loupe over one eye, sudden intense focus to the right",
+  "why": "four serious poses squint along a tool held up by the face (dragonkin-man, orc-woman, wolfkin-man, wolfkin-woman)"
+ },
+ {
+  "id": "wolfkin-man/crafting",
+  "path": "poses.serious",
+  "new": "feet planted wide, the heavy mallet raised beside his head in his right paw, the long chisel gripped point-down in his left, teeth bared, a hard glare to the right",
+  "why": "four serious poses squint along a tool held up by the face; his splash already sights along the chisel"
+ },
+ {
+  "id": "dragonkin-woman/crafting",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, polishing the brass mallet's head with her gloved thumb, the hand drill in her apron pocket, a grudging 'hmph' and a tiny smile",
+  "why": "three victories fold the arms (dragonkin-woman, human-woman, wolfkin-man); her serious is arms folded too"
+ },
+ {
+  "id": "human-woman/crafting",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, the hammer raised at head height in one fist, the wrench on her hip, shouting 'I thought of it first!' to the right, cheeks pink",
+  "why": "three victories fold the arms; her new splash folds them"
+ },
+ {
+  "id": "elf-woman/crafting",
+  "path": "poses.victory",
+  "new": "up on her tiptoes, the clockwork bird whirring a loop round her head, her hands clasped at her chest, the carving knife at her belt, a huge grin",
+  "why": "same as catkin-man/crafting: a thumbs-up"
+ },
+ {
+  "id": "elf-man/crafting",
+  "path": "poses.victory",
+  "new": "feet apart, a soft bow with one hand on his chest, the snare trap hanging from the other, the mallet at his belt, a gentle smile",
+  "why": "three victories hold the finished thing up at chest or eye level (catkin-woman, dragonkin-man, elf-man)"
+ },
+ {
+  "id": "catkin-man/crafting",
+  "path": "poses.leisure",
+  "new": "sitting with his legs stretched out, the hand drill beside him, playing one small harmonica cupped in both paws, eyes closed, grinning",
+  "why": "four leisures watch a clockwork mouse, beetle or frog on the palm (catkin-man, dragonkin-man, dragonkin-woman, human-man)"
+ },
+ {
+  "id": "dragonkin-woman/crafting",
+  "path": "poses.leisure",
+  "new": "standing with her feet apart, the brass mallet hanging from her belt, the hand drill in her apron pocket, reading one small romance chapbook held up close, a hidden blush",
+  "why": "four leisures watch a clockwork mouse, beetle or frog on the palm"
+ },
+ {
+  "id": "human-man/crafting",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the hammer and the siege-engine model at his boots, launching one folded paper glider from his fingertips at shoulder height, a cocky grin",
+  "why": "four leisures watch a clockwork mouse, beetle or frog on the palm"
+ },
+ {
+  "id": "catkin-man/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with his feet apart, both paws on his lower back, stretching, the hand drill hung on his tool belt",
+   "a": "leaning back, a groan",
+   "b": "upright again, a beaming grin"
+  },
+  "why": "four rests sit cross-legged (catkin-man, dragonkin-man, elf-woman, wolfkin-man); his neck-knead also echoed wolfkin-man's sore fingers"
+ },
+ {
+  "id": "elf-woman/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "lying curled on her side, the clockwork bird nestled by her cheek, the carving knife at her belt",
+   "a": "asleep, a little smile",
+   "b": "murmuring a story in her sleep"
+  },
+  "why": "three rests wipe off with a rag (catkin-woman, elf-woman, human-woman); four sit cross-legged"
+ },
+ {
+  "id": "human-woman/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out and crossed at the ankle, leaning back on both hands, the hammer and brass wrench beside her",
+   "a": "eyes closed, a tired sigh",
+   "b": "one eye open, a pink-cheeked pout to the right"
+  },
+  "why": "three rests wipe off with a rag (catkin-woman, elf-woman, human-woman)"
+ },
+ {
+  "id": "orc-man/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his knees up and his arms wrapped round them, chin on his knees, the mallet and chisel on the ground beside him",
+   "a": "eyes closed, humming",
+   "b": "a slow sway, a gentle smile"
+  },
+  "why": "same as elf-man/crafting: one big mug of milk and a milk moustache"
+ },
+ {
+  "id": "dragonkin-woman/crafting",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "sitting on her heels, the brass mallet beside her, oiling the hand drill's gears from one small oil can, growling at it",
+   "a": "the oil can squeezed into the gears",
+   "b": "the crank spun, a satisfied grunt"
+  },
+  "why": "same as catkin-man/crafting: kneeling, cranking the hand drill into a small block; ten of twelve crafting works knelt on one knee"
+ },
+ {
+  "id": "catkin-woman/crafting",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, one small wooden joint held in her left hand, tapping a peg into it with the mallet, the saw at her belt",
+   "a": "the mallet raised to her chin",
+   "b": "tapped, the joint closing flush, a proud nod"
+  },
+  "why": "same as wolfkin-woman/crafting: kneeling over a plank, sawing it"
+ },
+ {
+  "id": "wolfkin-woman/crafting",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with one boot pinning one short plank to the ground, bent over it, sawing off its end with the long saw, the claw hammer on her tool belt",
+   "a": "the saw pushed forward",
+   "b": "the saw pulled back, sawdust spilling"
+  },
+  "why": "ten of twelve crafting works knelt on one knee; she keeps the saw, standing"
+ },
+ {
+  "id": "orc-man/crafting",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "sitting on the ground with his knees apart, one worn leather boot held sole-up on his knee, tapping new nails into its sole with the mallet, the chisel beside him",
+   "a": "the mallet raised to his shoulder",
+   "b": "tapped, a nail driven home, a warm smile"
+  },
+  "why": "same as wolfkin-man/crafting: kneeling, tapping the chisel into a small block with the mallet"
+ },
+ {
+  "id": "orc-woman/crafting",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "squatting deep on her heels, the hand drill in her tool belt, taking apart one small clock at her feet with her fingers",
+   "a": "pulling one gear out, eyes wide",
+   "b": "tossing it over her shoulder, an excited grin"
+  },
+  "why": "same as elf-woman/crafting: working inside a little clockwork bird with a tiny tool"
+ },
+ {
+  "id": "human-woman/crafting",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, one small clockwork gadget held against her hip, cranking a bolt on it with the brass wrench, the hammer at her belt",
+   "a": "the wrench fitted to the bolt",
+   "b": "cranked round, a puff of steam from the gadget"
+  },
+  "why": "ten of twelve crafting works knelt on one knee"
+ },
+ {
+  "id": "dragonkin-man/tailoring",
+  "path": "poses.splash",
+  "new": "kneeling on his heels, shyly holding up one tiny embroidered lucky charm toward the viewer in both big hands, the big shears and the measuring ribbon in his lap, a shy blush at the viewer",
+  "why": "five splashes whirl a tape, ribbon or silk round the body (catkin-man, dragonkin-man, elf-man, human-woman, orc-woman)"
+ },
+ {
+  "id": "dragonkin-man/tailoring",
+  "path": "posture",
+  "new": "kneeling",
+  "why": "the new splash kneels"
+ },
+ {
+  "id": "elf-man/tailoring",
+  "path": "poses.splash",
+  "new": "feet apart, the gold-threaded needle held up between two fingers at shoulder height, the long shears point-down in his other hand, one brow raised at the viewer in stern judgement",
+  "why": "same as catkin-man/tailoring: the tape measure looping in a ribbon round the body"
+ },
+ {
+  "id": "orc-woman/tailoring",
+  "path": "poses.splash",
+  "new": "leaning forward from the hips with her feet apart, the silver shears dangling open from one finger, the other hand flicking a dismissive little wave, a sneering smirk at the viewer",
+  "why": "same as human-woman/tailoring: a catwalk turn with silk swirling round her, and the shears beside the face like catkin-woman's"
+ },
+ {
+  "id": "wolfkin-man/tailoring",
+  "path": "poses.splash",
+  "new": "a showy flex, one arm curled up at head height, the silver shears held point-down in the other paw, his furry chest puffed out, his weight on one boot, a smug flirtatious smirk at the viewer",
+  "why": "three splashes hold the shears open beside the face (catkin-woman, elf-woman, wolfkin-man)"
+ },
+ {
+  "id": "dragonkin-woman/tailoring",
+  "path": "poses.splash",
+  "new": "standing with her heels together, arms crossed, the closed shears hanging from one finger, her eyes calmly measuring the viewer from head to toe, expressionless",
+  "why": "same as human-man/tailoring: the shears held out at arm's length toward the viewer"
+ },
+ {
+  "id": "wolfkin-man/tailoring",
+  "path": "poses.idle",
+  "new": "feet apart, hip cocked, the silver shears twirled round one finger by a handle at hip height, the other paw smoothing his cravat, a smug look to the right",
+  "why": "same as catkin-man/tailoring: the shears held open at chest height, the other paw on the hip"
+ },
+ {
+  "id": "dragonkin-woman/tailoring",
+  "path": "poses.idle",
+  "new": "standing with her heels together, both hands folded before her waist holding the closed shears, the pincushion bracelet on one wrist, a cool look to the right",
+  "why": "eight idles hold the shears point-down in one hand at the side"
+ },
+ {
+  "id": "elf-man/tailoring",
+  "path": "poses.idle",
+  "new": "feet apart, the long tailor's shears held closed and upright before his chest, the tape measure dangling from his other hand, one brow raised to the right",
+  "why": "eight idles hold the shears point-down in one hand at the side"
+ },
+ {
+  "id": "orc-man/tailoring",
+  "path": "poses.idle",
+  "new": "feet apart, the long tailor's shears held behind his hip with their points peeking out, the other hand twirling the end of the tape measure round his neck, a sly look to the right",
+  "why": "eight idles hold the shears point-down in one hand at the side"
+ },
+ {
+  "id": "orc-woman/tailoring",
+  "path": "poses.idle",
+  "new": "standing with her weight on one hip, the closed silver shears tapped against her open palm, the pincushion on her wrist, an appraising look down her nose to the right",
+  "why": "eight idles hold the shears point-down in one hand at the side"
+ },
+ {
+  "id": "dragonkin-man/tailoring",
+  "path": "poses.windup",
+  "new": "feet set apart, the measuring ribbon swung in a loop beside his hip in one hand, the silver shears held closed in the other, brows set",
+  "why": "windup matched to the new ribbon lasso"
+ },
+ {
+  "id": "dragonkin-man/tailoring",
+  "path": "poses.attack",
+  "new": "the measuring ribbon cast out to the right like a lasso, looping round at full reach and cinching tight inside the box, the big silver shears held back in his other hand",
+  "why": "nine attacks are the same lunge with the shears snapping shut at full reach"
+ },
+ {
+  "id": "dragonkin-woman/tailoring",
+  "path": "poses.windup",
+  "new": "standing with her feet apart, one hand drawn back across her body with pins pinched from the bracelet between her fingers, the shears in the other, eyes narrowed",
+  "why": "windup matched to the new pin volley"
+ },
+ {
+  "id": "dragonkin-woman/tailoring",
+  "path": "poses.attack",
+  "new": "standing still on the left, one flick of her wrist sending a fan of silver pins from the pincushion bracelet straight to the right, ending in a tight cluster inside the box, the shears in her other hand",
+  "why": "nine attacks are the same lunge with the shears snapping shut at full reach"
+ },
+ {
+  "id": "elf-woman/tailoring",
+  "path": "poses.windup",
+  "new": "feet set apart, turned away to the left on one heel, the open shears drawn back by her hip, their blades gleaming",
+  "why": "windup matched to the new spinning slash"
+ },
+ {
+  "id": "elf-woman/tailoring",
+  "path": "poses.attack",
+  "new": "a quick spin on one heel, the open shears sweeping round level to the right at full reach, a thin silver crescent ending inside the box, the measuring cord trailing",
+  "why": "nine attacks are the same lunge with the shears snapping shut at full reach"
+ },
+ {
+  "id": "human-man/tailoring",
+  "path": "poses.attack",
+  "new": "stepping in, two fast crossing snips of the open shears at full reach, a glowing X of cut lines ending inside the box, cut threads and pins flying, the tape measure fluttering from his wrist",
+  "why": "nine attacks are the same lunge with the shears snapping shut at full reach"
+ },
+ {
+  "id": "human-woman/tailoring",
+  "path": "poses.attack",
+  "new": "a long step to the right, the long ribbons flung out to the right spiralling round at full reach and tying off in a neat bow inside the box, the tailor's shears held open in her other hand",
+  "why": "same as catkin-woman/tailoring: a ribbon lashed out to the right like a whip"
+ },
+ {
+  "id": "orc-man/tailoring",
+  "path": "poses.windup",
+  "new": "feet apart, side-on, the long shears held closed across his body at his opposite hip, ready to flick out backhanded, the tape measure round his neck",
+  "why": "windup matched to the new backhand flick"
+ },
+ {
+  "id": "orc-man/tailoring",
+  "path": "poses.attack",
+  "new": "a sly sidestep, the long shears flicked out backhanded to the right at full reach, a thin silver slash ending inside the box, the tape measure flying from his neck",
+  "why": "nine attacks are the same lunge with the shears snapping shut at full reach"
+ },
+ {
+  "id": "orc-woman/tailoring",
+  "path": "poses.windup",
+  "new": "standing on one heeled boot, the other knee drawn up at her waist ready to kick, the silver shears opened in one raised hand",
+  "why": "windup matched to the new kick"
+ },
+ {
+  "id": "orc-woman/tailoring",
+  "path": "poses.attack",
+  "new": "a sharp high kick of her heeled boot to the right at waist height, the silver shears snipping open in her raised hand, a ribbon of cut silk fluttering away inside the box",
+  "why": "nine attacks are the same lunge with the shears snapping shut at full reach"
+ },
+ {
+  "id": "dragonkin-man/tailoring",
+  "path": "poses.serious",
+  "new": "feet planted apart, his big body squared, the big silver shears held closed point-down in both hands before him like a guard, the ribbon round his neck, a quiet firm stare to the right",
+  "why": "six serious poses pull a tape or ribbon taut between the fists at chest height"
+ },
+ {
+  "id": "elf-man/tailoring",
+  "path": "poses.serious",
+  "new": "feet planted, side-on, the long shears pointed to the right at arm's length like a duelling blade, the other hand tucked behind his back, a cold stare to the right",
+  "why": "six serious poses pull a tape or ribbon taut between the fists at chest height"
+ },
+ {
+  "id": "human-woman/tailoring",
+  "path": "poses.serious",
+  "new": "feet set apart, both hands on her hips with the shears in one fist, ribbons hanging from her wrist, chin up, a narrowed offended stare to the right",
+  "why": "six serious poses pull a tape or ribbon taut between the fists at chest height"
+ },
+ {
+  "id": "orc-man/tailoring",
+  "path": "poses.serious",
+  "new": "feet apart, his weight back, the long shears half-hidden behind his hip, the tape measure round his neck, the other hand raised palm-out with a disarming smile, his eyes hard to the right",
+  "why": "same as elf-man/tailoring: the tape measure pulled taut between the fists at chest height"
+ },
+ {
+  "id": "orc-woman/tailoring",
+  "path": "poses.serious",
+  "new": "feet apart, slowly drawing one long pin from the cushion on her wrist, the silver shears in her other hand, a cold smile to the right",
+  "why": "same as dragonkin-woman/tailoring: the open shears held at face height, the blades framing the eye"
+ },
+ {
+  "id": "orc-man/tailoring",
+  "path": "poses.victory",
+  "new": "feet together, tucking one stolen gold ring into his sash with a sly wink, the long shears in his other hand, the tape measure round his neck",
+  "why": "same as catkin-man/tailoring: one snip of the shears in the air beside the face with a wink; five victories snip the air"
+ },
+ {
+  "id": "elf-man/tailoring",
+  "path": "poses.victory",
+  "new": "heels together, a curt bow from the waist, the long shears held point-down at his side, the tape measure in his other hand",
+  "why": "five victories snip the shears once in the air"
+ },
+ {
+  "id": "human-woman/tailoring",
+  "path": "poses.victory",
+  "new": "standing with one heel lifted, the closed shears held to her lips as she hides a haughty laugh behind them, the ribbons fluttering from her wrist",
+  "why": "five victories snip the shears once in the air"
+ },
+ {
+  "id": "dragonkin-woman/tailoring",
+  "path": "poses.leisure",
+  "new": "sitting on her heels, the shears in her lap, folding one tiny paper crane, a faint secret smile",
+  "why": "three leisures sketch a gown in a small sketchbook (catkin-woman, dragonkin-woman, orc-woman)"
+ },
+ {
+  "id": "orc-woman/tailoring",
+  "path": "poses.leisure",
+  "new": "standing with one hip out, the shears tucked in her waistband, holding one glittering jewelled brooch up to the light at eye level, admiring it",
+  "why": "three leisures sketch a gown in a small sketchbook"
+ },
+ {
+  "id": "human-woman/tailoring",
+  "path": "poses.leisure",
+  "new": "standing with her feet crossed, the tailor's shears and ribbons tucked at her waist, brushing her long hair with one silver hairbrush, chin up",
+  "why": "same as elf-woman/tailoring: flicking through a small book of fabric swatches"
+ },
+ {
+  "id": "dragonkin-man/tailoring",
+  "path": "poses.rest",
+  "new": {
+   "pose": "lying curled on his side, the big shears laid beside him, the measuring ribbon round his neck, dozing",
+   "a": "asleep, a soft snore",
+   "b": "a shy smile in his sleep"
+  },
+  "why": "same as catkin-man/tailoring: sitting with the legs folded to one side, eating strawberries"
+ },
+ {
+  "id": "wolfkin-woman/tailoring",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out, leaning back on both hands, the shears in her lap, the tape round her neck, gazing up",
+   "a": "a dreamy sigh",
+   "b": "a slow blink, a happy hum"
+  },
+  "why": "same as orc-woman/tailoring: sitting on a cushion with the legs crossed at the knee, nibbling a dainty sweet"
+ },
+ {
+  "id": "human-woman/tailoring",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling in seiza on her heels, back straight, the tailor's shears and ribbons laid beside her, eating one tiny cucumber sandwich",
+   "a": "a dainty bite",
+   "b": "a satisfied little hum"
+  },
+  "why": "four rests sit with the legs folded to one side (catkin-man, dragonkin-man, elf-man, human-woman)"
+ },
+ {
+  "id": "orc-man/tailoring",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up and his arm draped over it, the shears on the ground beside him, the tape measure round his neck",
+   "a": "eyes closed, a slow breath",
+   "b": "one eye opening a crack, a sly smile"
+  },
+  "why": "same as wolfkin-man/tailoring: a dainty sip from a glass of wine"
+ },
+ {
+  "id": "catkin-woman/tailoring",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with her feet apart, the golden shears at her belt, tying the rose-gold ribbon from the spool into one big bow on her palm",
+   "a": "looping the ribbon round her fingers",
+   "b": "the bow pulled tight, a sly smile"
+  },
+  "why": "ten work poses cut a length of cloth with the shears, standing"
+ },
+ {
+  "id": "dragonkin-man/tailoring",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "sitting on his heels, one coat folded on his knee, stitching a tiny lucky charm into its lining, the big shears beside him, the measuring ribbon round his neck",
+   "a": "the needle pushed into the lining",
+   "b": "the thread drawn up at arm's length, a shy smile"
+  },
+  "why": "ten work poses cut a length of cloth with the shears, standing"
+ },
+ {
+  "id": "elf-man/tailoring",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "kneeling on one knee, one length of cloth laid over his knee, marking a chalk line along the tape measure stretched across it, the long shears beside him",
+   "a": "the tape pulled straight",
+   "b": "the chalk drawn along it, a curt nod"
+  },
+  "why": "ten work poses cut a length of cloth with the shears, standing"
+ },
+ {
+  "id": "elf-woman/tailoring",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with her heels together, shaking out one length of lavender silk with a sharp snap, the shears on her chatelaine",
+   "a": "the silk held up by two corners",
+   "b": "snapped out straight, a critical look along it"
+  },
+  "why": "ten work poses cut a length of cloth with the shears, standing"
+ },
+ {
+  "id": "human-man/tailoring",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with his feet apart, one cloak panel draped over his forearm, ripping out a bad seam with the point of the long shears",
+   "a": "the point hooked under the seam",
+   "b": "the stitches ripped open, a sniff"
+  },
+  "why": "ten work poses cut a length of cloth with the shears, standing"
+ },
+ {
+  "id": "human-woman/tailoring",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with her feet apart, ribbons trailing from her wrist, the shears at her waist, measuring one length of turquoise silk along her outstretched arm from her nose to her fingertips",
+   "a": "the silk pinched at her nose",
+   "b": "stretched out to her fingertips, a haughty nod"
+  },
+  "why": "ten work poses cut a length of cloth with the shears, standing"
+ },
+ {
+  "id": "orc-man/tailoring",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with his feet apart, the long shears tucked in his sash, the tape measure round his neck, folding one finished plum jacket over his forearm into neat thirds",
+   "a": "one side folded over",
+   "b": "smoothed flat with his palm, a sly smile"
+  },
+  "why": "ten work poses cut a length of cloth with the shears, standing"
+ },
+ {
+  "id": "wolfkin-man/tailoring",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with his feet apart, the silver shears laid at his boots, embroidering his own signature into one small embroidery hoop held up in his other paw",
+   "a": "the needle pushed through",
+   "b": "the thread pulled taut, a smug smirk"
+  },
+  "why": "ten work poses cut a length of cloth with the shears, standing"
+ },
+ {
+  "id": "orc-man/survival",
+  "path": "poses.splash",
+  "new": "feet apart, iron manacles dangling from one raised finger, the coiled rope slung across his chest, the hunting knife low in reverse grip in his other hand, a cold terse stare at the viewer",
+  "why": "same as dragonkin-man/survival: the rope spun round the body like a lasso, the knife held low"
+ },
+ {
+  "id": "elf-man/survival",
+  "path": "poses.splash",
+  "new": "springing forward off one foot, the hatchet raised beside his head, the hunting knife in reverse grip along his other forearm, the moss strips flying, a terse glare at the viewer",
+  "why": "same as wolfkin-woman/survival: crouched low with the knife in reverse grip; six survival splashes were low"
+ },
+ {
+  "id": "elf-man/survival",
+  "path": "posture",
+  "new": "",
+  "why": "the new splash is a leap, not a crouch"
+ },
+ {
+  "id": "wolfkin-man/survival",
+  "path": "poses.idle",
+  "new": "feet apart, the long hunting knife held point-down along his thigh in a plain grip, the other paw resting on the coil of snare rope slung across his chest, a wary squint to the right",
+  "why": "same as dragonkin-man/survival: the knife in reverse grip at one hip, the rope coiled at the other, knees soft"
+ },
+ {
+  "id": "orc-man/survival",
+  "path": "poses.idle",
+  "new": "feet apart, the coiled rope slung across his chest, the hunting knife held forward at his belly, the free hand on a manacle at his bandolier, a cold squint to the right",
+  "why": "same as dragonkin-man/survival: the knife low in reverse grip with the rope at hand"
+ },
+ {
+  "id": "human-man/survival",
+  "path": "poses.windup",
+  "new": "side-on with his feet apart, the hatchet raised beside his head in one hand, the other hand forward for balance, a terse squint",
+  "why": "windup matched to the new overhand chop"
+ },
+ {
+  "id": "human-man/survival",
+  "path": "poses.attack",
+  "new": "stepping in to the right, a big overhand chop of the hatchet down at full reach, a splintery arc and a spray of wood chips ending inside the box, the bedroll on his back",
+  "why": "same as elf-man/survival: the hatchet hurled spinning end over end"
+ },
+ {
+  "id": "orc-man/survival",
+  "path": "poses.windup",
+  "new": "feet apart, crouched with one bare shoulder turned to the right, the hunting knife held reverse at his chest, the rope coiled at his hip",
+  "why": "windup matched to the new shoulder barge"
+ },
+ {
+  "id": "orc-man/survival",
+  "path": "poses.attack",
+  "new": "a low shoulder-barge to the right, his bare scarred shoulder leading, the hunting knife held reverse at his chest, the rope coil bouncing at his hip, an impact burst ending inside the box",
+  "why": "same as dragonkin-man/survival: the rope cast out to the right as a lasso"
+ },
+ {
+  "id": "wolfkin-woman/survival",
+  "path": "poses.windup",
+  "new": "crouched low, turned away to the left on one bare foot, the hunting knife held reverse at her hip, the bedroll on her back",
+  "why": "windup matched to the new spinning slash"
+ },
+ {
+  "id": "wolfkin-woman/survival",
+  "path": "poses.attack",
+  "new": "a spinning backhand slash, whirling on one bare foot, the hunting knife in reverse grip sweeping round level to the right at full reach, a silver crescent ending inside the box, the bedroll on her back",
+  "why": "three attacks are the same low darting lunge with a knife slash (elf-woman, wolfkin-man, wolfkin-woman)"
+ },
+ {
+  "id": "wolfkin-man/survival",
+  "path": "poses.windup",
+  "new": "feet set wide, the long hunting knife drawn back at his hip point-forward in a plain grip, the other paw out low, the snare rope at his hip",
+  "why": "windup matched to the new thrust"
+ },
+ {
+  "id": "wolfkin-man/survival",
+  "path": "poses.attack",
+  "new": "a heavy straight thrust of the long hunting knife to the right at full reach, his bulk leaning into it, a sharp glint at the point inside the box, the snare rope at his hip",
+  "why": "three attacks are the same low darting lunge with a knife slash"
+ },
+ {
+  "id": "elf-man/survival",
+  "path": "poses.serious",
+  "new": "feet planted, the hatchet held up beside his face, the hunting knife held reverse along his forearm before his chest, a terse warning glare to the right",
+  "why": "nine serious poses crouch low, five of them sniffing the air"
+ },
+ {
+  "id": "human-man/survival",
+  "path": "poses.serious",
+  "new": "standing side-on with his feet apart, the hatchet cocked beside his ear ready to throw, the other hand raised flat in a silent 'wait', a hard squint to the right",
+  "why": "nine serious poses crouch low"
+ },
+ {
+  "id": "orc-man/survival",
+  "path": "poses.serious",
+  "new": "feet planted, the hunting knife held in reverse grip across his chest, one iron manacle dangling from his other fist, the rope coiled at his hip, a cold stare to the right",
+  "why": "nine serious poses crouch low"
+ },
+ {
+  "id": "orc-woman/survival",
+  "path": "poses.serious",
+  "new": "standing on her bare feet, the fishing spear held upright beside her head ready to strike down, the other hand shading her eyes, the hatchet in her rope belt, squinting hard to the right",
+  "why": "nine serious poses crouch low"
+ },
+ {
+  "id": "wolfkin-man/survival",
+  "path": "poses.serious",
+  "new": "standing tall with his feet apart, the long knife held point-down at his side, the other paw holding a loop of the snare rope out ready, ears flat, a wary narrow stare to the right",
+  "why": "nine serious poses crouch low, five of them sniffing the air"
+ },
+ {
+  "id": "human-man/survival",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the hatchet hooked in the bedroll strap, drawing a deliberately wrong map in one small notebook with a charcoal stub, a wry smirk",
+  "why": "same as elf-man/survival: sitting with one knee up, tying a small loop of cord"
+ },
+ {
+  "id": "human-man/survival",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs stretched out and crossed at the ankle, leaning back against the bedroll on his back, arms folded, the hatchet beside him",
+   "a": "eyes closed, a slow breath",
+   "b": "one eye open, a wry smirk"
+  },
+  "why": "same as catkin-man/survival: sitting cross-legged eating roasted chestnuts"
+ },
+ {
+  "id": "wolfkin-man/survival",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on his heels, the long knife sheathed at his belt and the snare rope beside him, drinking from one battered tin canteen",
+   "a": "a long swig",
+   "b": "wiping his muzzle with the back of his paw, a wary glance"
+  },
+  "why": "three rests eat nuts from a palm or cone (catkin-man, human-man, wolfkin-man)"
+ },
+ {
+  "id": "human-woman/survival",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on her heels, the hunting spear laid beside her, one hand resting on the ground",
+   "a": "eyes closed, a slow breath",
+   "b": "eyes opening, a knowing smile to the right"
+  },
+  "why": "same as catkin-woman/survival: standing, leaning on the planted staff or spear to catch the breath"
+ },
+ {
+  "id": "catkin-man/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, the hunting bow slung on the ration pack, hefting one bundle of firewood tied with cord up onto his shoulder",
+   "a": "the bundle heaved up to his chest",
+   "b": "onto his shoulder, a grumble"
+  },
+  "why": "nine survival works kneel on one knee"
+ },
+ {
+  "id": "dragonkin-woman/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "sitting on her heels, plucking one pheasant held across her knees, the hatchet and the sling beside her",
+   "a": "a pinch of feathers pulled",
+   "b": "feathers puffing up round her, a tiny sneeze"
+  },
+  "why": "same as human-man/survival: splitting one small log with the hatchet"
+ },
+ {
+  "id": "human-woman/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, the hunting spear leaning upright against her shoulder, striking the hunting knife's spine down one flint held in her other hand, sparks dropping onto one tinder bundle at her feet",
+   "a": "the knife's spine drawn down the flint",
+   "b": "sparks falling, a wisp of smoke"
+  },
+  "why": "three works set a snare loop (dragonkin-man, human-woman, wolfkin-man)"
+ },
+ {
+  "id": "wolfkin-man/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, the snare rope coiled at his hip, sharpening one wooden stake with the long knife, shavings curling off",
+   "a": "the knife drawn down the stake",
+   "b": "the point held up and checked, a dry nod"
+  },
+  "why": "three works set a snare loop"
+ },
+ {
+  "id": "orc-man/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, the hunting knife in the bandolier, tying a set of iron manacles to the end of the rope with a hard knot",
+   "a": "the knot looped",
+   "b": "yanked tight, a cold nod"
+  },
+  "why": "three works read tracks in the dirt with two fingers (elf-man, orc-man, wolfkin-woman)"
+ },
+ {
+  "id": "orc-man/artistry",
+  "path": "poses.splash",
+  "new": "one boot forward, the carved lute held up behind his head in both hands, chest and abs pushed out under the open bolero, the scarf fluttering, a vain smirk at the viewer",
+  "why": "same as wolfkin-man/artistry: a twirl up on one foot with the gear held out wide"
+ },
+ {
+  "id": "orc-man/artistry",
+  "path": "poses.idle",
+  "new": "ankles crossed and hip cocked, the carved lute cradled against his chest in one arm, the other hand flicking his hair, a vain smirk to the right",
+  "why": "four idles hold the instrument by its neck at the side (catkin-woman, elf-man, human-woman, orc-man)"
+ },
+ {
+  "id": "human-woman/artistry",
+  "path": "poses.idle",
+  "new": "standing with her weight on one hip, the lute slung against her back, fanning herself with the pink feather fan at chest height, a dazzling smile to the right",
+  "why": "four idles hold the instrument by its neck at the side"
+ },
+ {
+  "id": "elf-man/artistry",
+  "path": "poses.windup",
+  "new": "feet apart, the gilded lute drawn back by its neck behind his shoulder in one hand, a lazy smile",
+  "why": "windup matched to the new lute swing"
+ },
+ {
+  "id": "elf-man/artistry",
+  "path": "poses.attack",
+  "new": "a lazy one-handed swing of the gilded lute by its neck to the right, its body ringing on impact at full reach with a twang of golden notes bursting inside the box",
+  "why": "eight attacks are the same sound blast from an instrument played on the left"
+ },
+ {
+  "id": "orc-man/artistry",
+  "path": "poses.windup",
+  "new": "running in on the left, dropping to his knees, the carved lute held at his chest, his strumming hand drawn back above the strings",
+  "why": "windup matched to the new knee slide"
+ },
+ {
+  "id": "orc-man/artistry",
+  "path": "poses.attack",
+  "new": "a rock-star knee slide to the right, leaning back, strumming the carved lute, a cone of glowing music notes bursting out ahead of him and ending inside the box, the scarf flying",
+  "why": "eight attacks are the same sound blast from an instrument played standing on the left"
+ },
+ {
+  "id": "human-woman/artistry",
+  "path": "poses.windup",
+  "new": "feet set apart, the lute at her hip, one gloved hand on her chest, drawing a deep breath, chin up",
+  "why": "windup matched to the new high note"
+ },
+ {
+  "id": "human-woman/artistry",
+  "path": "poses.attack",
+  "new": "standing on the left, head thrown back, one hand on her chest, a shrill high note blasting out to the right in pink sound rings that shatter inside the box, the lute at her hip",
+  "why": "eight attacks are the same sound blast from a strummed instrument"
+ },
+ {
+  "id": "wolfkin-woman/artistry",
+  "path": "poses.windup",
+  "new": "feet apart, the gold lyre raised to her shoulder, one finger hooked on a single string and drawn back",
+  "why": "windup matched to the new single plucked note"
+ },
+ {
+  "id": "wolfkin-woman/artistry",
+  "path": "poses.attack",
+  "new": "feet apart on the left, one sharp plucked note of the gold lyre held at her shoulder sending a single golden spear of sound streaking straight to the right and ending inside the box, a fiery glare",
+  "why": "same as elf-woman/artistry: a hand swept across the strings, a wave of sound rings rolling out"
+ },
+ {
+  "id": "orc-man/artistry",
+  "path": "poses.serious",
+  "new": "feet apart, the carved lute held down behind his hip, the other hand smoothing his hair back, a cold vain glare to the right",
+  "why": "same as human-woman/artistry: the lute gripped by its neck like a club"
+ },
+ {
+  "id": "wolfkin-woman/artistry",
+  "path": "poses.serious",
+  "new": "feet planted apart, the gold lyre hugged to her chest in one arm, the other fist clenched at her side, cheeks pink, a fiery glare to the right",
+  "why": "same as dragonkin-man/artistry: the instrument held up before her like a shield"
+ },
+ {
+  "id": "dragonkin-man/artistry",
+  "path": "poses.leisure",
+  "new": "sitting with his legs stretched out, the hurdy-gurdy beside him on its strap, holding one small wildflower up to the light, a soft wondering smile",
+  "why": "same as catkin-man/artistry: sitting on his heels writing verses on a sheet"
+ },
+ {
+  "id": "dragonkin-man/artistry",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up and his arm resting on it, the hurdy-gurdy beside him on its strap, gazing up",
+   "a": "humming one soft note",
+   "b": "a long contented sigh"
+  },
+  "why": "four rests sip honey and lemon for the voice (catkin-man, dragonkin-man, elf-woman, human-woman)"
+ },
+ {
+  "id": "elf-woman/artistry",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling in seiza with her back straight, the silver harp beside her, hands resting on her thighs, eyes closed",
+   "a": "a deep breath in, chest rising",
+   "b": "a long breath out, a soft hum"
+  },
+  "why": "four rests sip honey and lemon for the voice"
+ },
+ {
+  "id": "human-woman/artistry",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out and crossed at the ankle, the lute laid in her lap, fanning herself with the pink feather fan",
+   "a": "fanning, eyes closed",
+   "b": "peeking over the fan, a dazzling smile"
+  },
+  "why": "four rests sip honey and lemon for the voice"
+ },
+ {
+  "id": "wolfkin-woman/artistry",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her knees drawn up, the gold lyre beside her, eating one honey cake",
+   "a": "a big bite",
+   "b": "cheeks puffed, a flustered glance to the right"
+  },
+  "why": "same as elf-man/artistry: dozing with the instrument hugged close"
+ },
+ {
+  "id": "catkin-woman/artistry",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "sitting on her heels, the fiddle in her lap, rubbing one small cake of rosin up and down the bow",
+   "a": "the rosin drawn up the bow",
+   "b": "drawn down to the frog, a cheeky grin"
+  },
+  "why": "same as catkin-man/artistry: standing, playing the fiddle under the chin"
+ },
+ {
+  "id": "orc-man/artistry",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart, the carved lute held at his side by its neck, rehearsing a dramatic bow, his free arm swept out low",
+   "a": "bowing deep from the waist, the arm swept",
+   "b": "upright again, a vain smirk"
+  },
+  "why": "same as elf-man/artistry: tuning the lute with the ear bent to the strings"
+ },
+ {
+  "id": "human-woman/artistry",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "sitting with her legs crossed at the knee, the lute on her knee, writing lyrics with a quill on one sheet laid across the lute's body",
+   "a": "the quill scribbling",
+   "b": "plucking a string, mouthing the new line"
+  },
+  "why": "three works play and sing scales (elf-woman, human-woman, wolfkin-woman)"
+ },
+ {
+  "id": "dragonkin-woman/negotiation",
+  "path": "poses.splash",
+  "new": "leaning back on her own coiled tail as if on a chair, ankles crossed, the ledger open on her lap on its silver chain, the brass seal twirling in her fingers, a lazy half-lidded smile at the viewer",
+  "why": "three splashes hold the open ledger up over the mouth, the eyes smiling over it (dragonkin-woman, elf-woman, wolfkin-man)"
+ },
+ {
+  "id": "dragonkin-woman/negotiation",
+  "path": "posture",
+  "new": "sitting",
+  "why": "the new splash sits"
+ },
+ {
+  "id": "wolfkin-man/negotiation",
+  "path": "poses.splash",
+  "new": "feet apart, one paw pressed to his heart, the other raised palm-out at shoulder height as if swearing on his mother, the ledger under his arm, the bridle hanging from his wrist, a winning smile at the viewer",
+  "why": "three splashes hold the open ledger up over the mouth, the eyes smiling over it"
+ },
+ {
+  "id": "wolfkin-man/negotiation",
+  "path": "poses.victory",
+  "new": "feet apart, a courteous bow with one paw swept out low, the ledger under his other arm, the bridle hanging from his wrist, a winning smile",
+  "why": "the oath gesture moved to his splash"
+ },
+ {
+  "id": "wolfkin-woman/negotiation",
+  "path": "poses.splash",
+  "new": "mid-stride across the panel, the sack of bargains slung over one shoulder, counting off points on the fingers of her other hand, the brass coin scale swinging from her wrist, a big breathless grin at the viewer mid-sentence",
+  "why": "same as dragonkin-man/negotiation: the scale held up beside the face with coins in its pans"
+ },
+ {
+  "id": "elf-woman/negotiation",
+  "path": "poses.idle",
+  "new": "standing with her feet apart, the ledger held open on one palm at chest height, the ringed fingers of her other hand resting on the abacus at her sash, a smooth knowing smile to the right",
+  "why": "five idles clamp the ledger under one arm"
+ },
+ {
+  "id": "wolfkin-man/negotiation",
+  "path": "poses.idle",
+  "new": "feet apart, the bridle's reins draped over one shoulder with the silver bit at his chest, the ledger held in his paw at his hip, a warm winning smile to the right",
+  "why": "five idles clamp the ledger under one arm"
+ },
+ {
+  "id": "orc-man/negotiation",
+  "path": "poses.windup",
+  "new": "feet apart, the notched tally stick drawn back at his hip in one fist, the coin purse at his sash, his face flat",
+  "why": "windup matched to the new tally-stick thrust"
+ },
+ {
+  "id": "orc-man/negotiation",
+  "path": "poses.attack",
+  "new": "a short hard thrust of the notched tally stick to the right, his bulk behind it, an impact burst at its tip inside the box, the coin purse at his sash, his face flat",
+  "why": "three attacks swing the coin purse out on its cord (dragonkin-man, human-woman, orc-man)"
+ },
+ {
+  "id": "human-woman/negotiation",
+  "path": "poses.windup",
+  "new": "feet set apart, the gold-clasped ledger drawn back open behind her shoulder in one hand, the coin purse at her wrist",
+  "why": "windup matched to the new ledger strike"
+ },
+ {
+  "id": "human-woman/negotiation",
+  "path": "poses.attack",
+  "new": "a long step to the right, the heavy gold-clasped ledger swung shut edge-first at full reach, a crack of gold light ending inside the box, the coin purse at her wrist",
+  "why": "three attacks swing the coin purse out on its cord"
+ },
+ {
+  "id": "dragonkin-man/negotiation",
+  "path": "poses.serious",
+  "new": "feet apart, the jolly grin gone, the fat coin purse held up and slowly squeezed in one fist, the balance scale hanging at his side, eyes narrowed to the right",
+  "why": "same as catkin-man/negotiation: the scales held out level at chest height, weighing"
+ },
+ {
+  "id": "elf-woman/negotiation",
+  "path": "poses.serious",
+  "new": "feet apart, the ledger snapped shut against her chest, her ringed hand raised palm-up at chest height as if naming a favour owed, the abacus at her sash, cold eyes to the right",
+  "why": "four serious poses hold a document open and point at its page"
+ },
+ {
+  "id": "orc-woman/negotiation",
+  "path": "poses.serious",
+  "new": "feet apart, the dagger drawn from her boot and held point-down by her hip, the ledger under her other arm, a cold charming smile to the right",
+  "why": "four serious poses hold a document open and point at its page"
+ },
+ {
+  "id": "wolfkin-man/negotiation",
+  "path": "poses.serious",
+  "new": "feet apart, the bridle's reins wrapped round his fist and pulled taut, the ledger under his other arm, the smile gone, a level stare to the right",
+  "why": "same as human-woman/negotiation: arms crossed with the ledger under one"
+ },
+ {
+  "id": "dragonkin-man/negotiation",
+  "path": "poses.victory",
+  "new": "feet apart, patting his round belly with one claw, the balance scale hanging from his other hand, the purse at his belt, a big jovial belly laugh",
+  "why": "three victories jingle or toss the coin purse (dragonkin-man, elf-man, human-woman)"
+ },
+ {
+  "id": "human-woman/negotiation",
+  "path": "poses.victory",
+  "new": "standing with her heels together, a sweet polite curtsy, the ledger hugged to her chest, the coin purse at her wrist, her eyes cold",
+  "why": "three victories jingle or toss the coin purse"
+ },
+ {
+  "id": "human-woman/negotiation",
+  "path": "poses.leisure",
+  "new": "sitting on her heels, the ledger and coin purse beside her, practising a sweet smile in one small hand mirror",
+  "why": "same as dragonkin-man/negotiation: flicking the beads of a small abacus on the knee, smug"
+ },
+ {
+  "id": "catkin-man/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs stretched out wide, the hand bell and the scales beside him, munching one big pretzel",
+   "a": "a big bite of the pretzel",
+   "b": "chewing, waving the pretzel cheerfully"
+  },
+  "why": "five rests sit cross-legged (catkin-man, elf-man, elf-woman, orc-man, wolfkin-man)"
+ },
+ {
+  "id": "elf-man/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up and his forearm on it, the curved knife and the coin purse at his sash, sipping one small glass of mint tea",
+   "a": "a slow sip",
+   "b": "a sly, contented sigh"
+  },
+  "why": "five rests sit cross-legged"
+ },
+ {
+  "id": "wolfkin-man/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs stretched out and crossed at the ankle, leaning back on one paw, biting into one juicy pear, the ledger and bridle beside him",
+   "a": "a juicy bite",
+   "b": "wiping his chin, a contented smile"
+  },
+  "why": "five rests sit cross-legged"
+ },
+ {
+  "id": "wolfkin-woman/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the bulging sack of bargains with her legs crossed at the knee, the coin scale in her lap, gulping water from one clay jug",
+   "a": "a big gulp",
+   "b": "a gasp, already mid-sentence again"
+  },
+  "why": "same as human-woman/negotiation: fanning herself, out of breath"
+ },
+ {
+  "id": "dragonkin-man/negotiation",
+  "path": "poses.work",
+  "new": {
+   "trade": "Negotiation",
+   "pose": "standing with his feet apart, the balance scale hanging from one wrist, pouring coins from the fat purse into his palm and counting them off with one claw",
+   "a": "coins poured into the palm",
+   "b": "counted with one claw, a sly grin"
+  },
+  "why": "three works drop coins onto a scale's pan (catkin-man, dragonkin-man, wolfkin-woman)"
+ },
+ {
+  "id": "wolfkin-woman/negotiation",
+  "path": "poses.work",
+  "new": {
+   "trade": "Negotiation",
+   "pose": "standing with her feet apart, the sack at her feet, the coin scale swinging from her wrist, holding up one silk scarf from her bargains, talking nonstop",
+   "a": "the scarf held up, mouth going",
+   "b": "jabbing a finger at it, still talking"
+  },
+  "why": "three works drop coins onto a scale's pan"
+ },
+ {
+  "id": "human-woman/negotiation",
+  "path": "poses.work",
+  "new": {
+   "trade": "Negotiation",
+   "pose": "standing with her feet apart, the coin purse at her wrist, tearing one page out of the gold-clasped ledger",
+   "a": "the page gripped, a sweet smile",
+   "b": "torn out, a cold look"
+  },
+  "why": "four works write or stamp in a ledger held open on the forearm"
+ },
+ {
+  "id": "human-man/negotiation",
+  "path": "poses.work",
+  "new": {
+   "trade": "Negotiation",
+   "pose": "standing with his feet apart, the ledger under one arm, sealing one small folded letter with a drop of red wax and the ring on his finger",
+   "a": "the letter folded on his palm",
+   "b": "the ring pressed into the wax, a smooth smile"
+  },
+  "why": "four works write or stamp in a ledger held open on the forearm"
+ },
+ {
+  "id": "catkin-woman/leadership",
+  "path": "poses.splash",
+  "new": "leaping forward across the panel, the war banner swung up in both hands along the panel's diagonal, the purple flag cracking out behind her, mouth wide in a bellow at the viewer",
+  "why": "six splashes plant the banner upright beside them with its flag streaming (catkin-woman, elf-man, orc-man, orc-woman, wolfkin-man, wolfkin-woman)"
+ },
+ {
+  "id": "elf-man/leadership",
+  "path": "poses.splash",
+  "new": "standing at attention with his heels together, the furled banner held upright at his side, one hand pressing a folded letter home to his chest, the baton tucked under that arm, a stern, grieving gaze at the viewer",
+  "why": "six splashes plant the banner upright beside them with its flag streaming"
+ },
+ {
+  "id": "wolfkin-man/leadership",
+  "path": "poses.splash",
+  "new": "standing still with his feet apart, the longsword planted point-down before him under both stacked gauntlets, the banner pole leaning in the crook of his arm, the cape blowing, a grave gaze at the viewer",
+  "why": "six splashes plant the banner upright beside them with its flag streaming"
+ },
+ {
+  "id": "catkin-woman/leadership",
+  "path": "poses.idle",
+  "new": "feet apart, the war banner held angled forward in both fists at her hip like a lance at rest, its flag hanging, a stern glare to the right",
+  "why": "seven idles hold the banner pole upright at the side with its butt by the boot"
+ },
+ {
+  "id": "human-man/leadership",
+  "path": "poses.idle",
+  "new": "feet apart, the banner pole held angled forward in his right fist with its steel tip leaning ahead, the rolled map tucked under his left arm, a jovial grin to the right",
+  "why": "seven idles hold the banner pole upright at the side with its butt by the boot"
+ },
+ {
+  "id": "wolfkin-woman/leadership",
+  "path": "poses.idle",
+  "new": "standing with her feet apart, the banner pole held upright before her in both hands and hugged close, the sabre at her hip, a determined frown to the right",
+  "why": "seven idles hold the banner pole upright at the side with its butt by the boot"
+ },
+ {
+  "id": "human-man/leadership",
+  "path": "poses.windup",
+  "new": "feet set wide, the banner pole raised behind his head in both hands, the crimson flag trailing, a roar building",
+  "why": "windup matched to the new overhead slam"
+ },
+ {
+  "id": "human-man/leadership",
+  "path": "poses.attack",
+  "new": "an overhead slam of the banner pole down to the right, the steel tip striking at full reach in a burst inside the box, the crimson flag whipping, roaring",
+  "why": "same as orc-man/leadership: a lunging thrust of the banner pole"
+ },
+ {
+  "id": "dragonkin-woman/leadership",
+  "path": "poses.windup",
+  "new": "feet set apart, the riding crop drawn back across her body at her shoulder, the sabre held low in her other hand, cheeks flushed",
+  "why": "windup matched to the new crop lash"
+ },
+ {
+  "id": "dragonkin-woman/leadership",
+  "path": "poses.attack",
+  "new": "a backhanded lash of the riding crop across to the right, a stinging pink arc of light whipping out to the end of the box, the sabre held low in her other hand, cheeks flushed, laughing",
+  "why": "four attacks are the same lunging sword thrust (dragonkin-woman, human-woman, wolfkin-man, wolfkin-woman)"
+ },
+ {
+  "id": "wolfkin-woman/leadership",
+  "path": "poses.attack",
+  "new": "a rising draw-slash of the slim sabre to the right at full reach, cut straight from the hip, a gleam trail ending inside the box, the banner held upright behind her in the other hand",
+  "why": "same as wolfkin-man/leadership: a long sword thrust with the banner held upright behind"
+ },
+ {
+  "id": "human-man/leadership",
+  "path": "poses.serious",
+  "new": "feet apart, the banner planted upright in one fist, the rolled map crushed in his other fist at his side, the jovial grin gone, jaw set, a hard stare to the right",
+  "why": "four serious poses raise one palm out at shoulder height in a halt (catkin-man, human-man, human-woman, wolfkin-man)"
+ },
+ {
+  "id": "human-woman/leadership",
+  "path": "poses.serious",
+  "new": "feet apart, ramrod straight, the sabre drawn and held upright before her face in a salute, the officer's baton tucked under her arm, jaw set, eyes to the right",
+  "why": "four serious poses raise one palm out at shoulder height in a halt"
+ },
+ {
+  "id": "wolfkin-man/leadership",
+  "path": "poses.serious",
+  "new": "feet apart, one gauntlet finger raised to his muzzle for silence, the banner pole in his other gauntlet, the longsword sheathed at his hip, a grave stare to the right",
+  "why": "four serious poses raise one palm out at shoulder height in a halt"
+ },
+ {
+  "id": "orc-woman/leadership",
+  "path": "poses.serious",
+  "new": "feet planted wide, the war horn lifted to her lips in one hand, ready to sound, the banner pole upright in the other, a steady solemn gaze to the right",
+  "why": "same as elf-woman/leadership: the banner pole gripped upright before her in both hands"
+ },
+ {
+  "id": "catkin-woman/leadership",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, the war banner thumped down upright beside her boot, mouth open in a hoarse cheer, a proud blush",
+  "why": "same as human-woman/leadership: a crisp salute at the brow"
+ },
+ {
+  "id": "wolfkin-man/leadership",
+  "path": "poses.victory",
+  "new": "feet apart, the banner upright in one gauntlet, sliding the longsword back into its sheath at his hip with the other, a small grave nod",
+  "why": "same as orc-woman/leadership: a fist pressed over the heart beside the upright banner"
+ },
+ {
+  "id": "wolfkin-man/leadership",
+  "path": "poses.leisure",
+  "new": "sitting with one knee up, the banner leaning upright beside him, the longsword at his hip, playing a slow tune on one small tin whistle, eyes closed",
+  "why": "same as elf-man/leadership: sitting on the heels, writing in a journal or letter on the knee"
+ },
+ {
+  "id": "catkin-woman/leadership",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling on her heels, the war banner leaning upright against her shoulder, sucking on one honey lozenge for her hoarse throat",
+   "a": "a hand at her throat",
+   "b": "a quiet, hoarse sigh"
+  },
+  "why": "four rests sit with one knee up (catkin-man, catkin-woman, elf-man, human-man)"
+ },
+ {
+  "id": "elf-man/leadership",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs stretched out and crossed at the ankle, leaning back on both hands, the furled banner and the baton beside him",
+   "a": "the head tilted to one side, a stretch of the neck",
+   "b": "the head rolled back, a deep breath"
+  },
+  "why": "four rests sit with one knee up"
+ },
+ {
+  "id": "wolfkin-man/leadership",
+  "path": "poses.work",
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with his feet apart, the banner leaning upright beside him, the longsword at his hip, giving a silent hand signal with one raised gauntlet",
+   "a": "the gauntlet raised open at shoulder height",
+   "b": "two fingers curled forward to the right, a quiet nod"
+  },
+  "why": "same as elf-man/leadership: signalling by dipping the banner"
+ },
+ {
+  "id": "wolfkin-woman/leadership",
+  "path": "poses.work",
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with her feet apart, the banner leaning upright beside her, the sabre at her hip, ticking off names on one roll-call sheet with a pencil, calling each aloud",
+   "a": "the pencil at a name, mouth open",
+   "b": "a tick, an earnest nod"
+  },
+  "why": "same as human-man/leadership: a battle map unrolled and a route traced"
+ },
+ {
+  "id": "orc-woman/leadership",
+  "path": "poses.work",
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with her feet apart, the banner pole upright in one hand, sounding the war horn with the other to call the company",
+   "a": "the horn raised to her lips, drawing breath",
+   "b": "a long blast, cheeks full"
+  },
+  "why": "three works shout an order with a cupped hand or a thrust fist (catkin-man, catkin-woman, orc-woman)"
+ },
+ {
+  "id": "wolfkin-man/intimidation",
+  "path": "poses.splash",
+  "new": "looming with one boot planted forward, the spiked iron club raised upright beside his head in one paw, the other fist thumping his war-painted chest, the cloak flaring, a fanged roar at the viewer",
+  "why": "same as catkin-man/intimidation: walking across the panel dragging the weapon behind"
+ },
+ {
+  "id": "human-woman/intimidation",
+  "path": "poses.splash",
+  "new": "standing with one boot stamped forward, the spiked chain swung up over one shoulder in her fist, flicking one oxblood-kissed receipt at the viewer between two fingers of her other hand, a cocky sneer",
+  "why": "same as dragonkin-woman/intimidation: a delinquent squat, knees wide, forearms on the knees, the weapon dangling"
+ },
+ {
+  "id": "human-woman/intimidation",
+  "path": "posture",
+  "new": "",
+  "why": "the new splash stands"
+ },
+ {
+  "id": "orc-woman/intimidation",
+  "path": "poses.splash",
+  "new": "looming tall and bent forward a little from the hips, the spiked flail hanging from one fist with its ball by her boot, the other hand holding out one wrapped sweet toward the viewer, a heavy-lidded stare",
+  "why": "same as elf-woman/intimidation: the flail's ball whirling in a circle at her side"
+ },
+ {
+  "id": "elf-woman/intimidation",
+  "path": "poses.idle",
+  "new": "standing with her feet wide apart, the spiked flail's ball swinging in small lazy loops by her knee, the other fist on her hip, a sneer to the right",
+  "why": "four idles hang the weapon from one fist with the other thumb hooked in the belt"
+ },
+ {
+  "id": "human-woman/intimidation",
+  "path": "poses.idle",
+  "new": "standing with her feet planted wide, the spiked chain slung round the back of her neck with an end gripped in each fist at chest height, a sneer to the right",
+  "why": "four idles hang the weapon from one fist with the other thumb hooked in the belt"
+ },
+ {
+  "id": "human-man/intimidation",
+  "path": "poses.windup",
+  "new": "feet set wide, the brass-knuckled fist drawn back at his hip, the iron chain wrapped round his other forearm, calm",
+  "why": "windup matched to the new punch"
+ },
+ {
+  "id": "human-man/intimidation",
+  "path": "poses.attack",
+  "new": "a heavy straight punch to the right with the brass-knuckled fist, his whole calm weight behind it, a shockwave burst ending inside the box, the iron chain wrapped round his other forearm",
+  "why": "four attacks are the same chain lash whipped out level to the right"
+ },
+ {
+  "id": "human-woman/intimidation",
+  "path": "poses.windup",
+  "new": "feet planted wide, the spiked chain whirled in a tight loop beside her head, a sneer",
+  "why": "windup matched to the new overhead slam"
+ },
+ {
+  "id": "human-woman/intimidation",
+  "path": "poses.attack",
+  "new": "the spiked chain whirled overhead and slammed down to the right at full reach, cracking the ground in a burst of dust inside the box, her body twisted into it",
+  "why": "four attacks are the same chain lash whipped out level to the right"
+ },
+ {
+  "id": "wolfkin-woman/intimidation",
+  "path": "poses.attack",
+  "new": "dropping low on the left, a sweep of the long iron chain along the ground to the right at ankle height, its end at full reach, sparks and dust ending inside the box",
+  "why": "four attacks are the same chain lash whipped out level to the right"
+ },
+ {
+  "id": "orc-woman/intimidation",
+  "path": "poses.windup",
+  "new": "feet wide, the spiked flail's ball hanging low behind her heel, ready to swing up",
+  "why": "windup matched to the new rising swing"
+ },
+ {
+  "id": "orc-woman/intimidation",
+  "path": "poses.attack",
+  "new": "a big underhand swing of the spiked flail up to the right, the ball rising at full reach in an uppercut arc, a burst of impact inside the box",
+  "why": "same as elf-woman/intimidation: the flail's ball flung out on its chain and smashing down"
+ },
+ {
+  "id": "wolfkin-man/intimidation",
+  "path": "poses.windup",
+  "new": "crouched to spring, the spiked iron club raised beside his head in both paws, lip curled over a fang",
+  "why": "windup matched to the new leaping smash"
+ },
+ {
+  "id": "wolfkin-man/intimidation",
+  "path": "poses.attack",
+  "new": "leaping in from the left, the spiked iron club brought down two-handed at full reach, a crater burst inside the box, the cloak flying",
+  "why": "same as catkin-man/intimidation: a big level club swing at chest height"
+ },
+ {
+  "id": "human-woman/intimidation",
+  "path": "poses.serious",
+  "new": "feet planted wide, leaning forward, the spiked chain dangling and swinging from one fist, the other hand beckoning with two fingers, a menacing glare to the right",
+  "why": "four serious poses pull a chain or whip taut between the fists at chest height"
+ },
+ {
+  "id": "wolfkin-woman/intimidation",
+  "path": "poses.serious",
+  "new": "feet planted apart, standing perfectly straight, both hands clasped behind her back with the long iron chain wound round one fist, a cold stare to the right",
+  "why": "four serious poses pull a chain or whip taut between the fists at chest height"
+ },
+ {
+  "id": "orc-man/intimidation",
+  "path": "poses.serious",
+  "new": "feet planted wide, the spiked club planted head-down before him under both gauntlets stacked on its handle end, the chain wrapped round one forearm, a deadpan stare to the right",
+  "why": "same as catkin-man/intimidation: slapping the weapon's haft slowly into the palm"
+ },
+ {
+  "id": "wolfkin-man/intimidation",
+  "path": "poses.serious",
+  "new": "feet apart, leaning forward, the spiked iron club's head resting on his open paw in front of his chest, chin down, fangs bared, an unblinking stare to the right",
+  "why": "same as dragonkin-woman/intimidation: arms folded, the weapon hanging by the leg"
+ },
+ {
+  "id": "orc-man/intimidation",
+  "path": "poses.victory",
+  "new": "feet apart, the club head-down by his boot, the chain on his forearm, one fist pressed to his iron gorget in a short oath, eyes closed, deadpan",
+  "why": "three victories crack the neck (catkin-man, orc-man, wolfkin-man)"
+ },
+ {
+  "id": "wolfkin-man/intimidation",
+  "path": "poses.victory",
+  "new": "feet apart, the spiked club hanging low from one paw, his war-painted chest puffed out, a slow fanged grin",
+  "why": "three victories crack the neck"
+ },
+ {
+  "id": "human-man/intimidation",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the iron chain looped round one forearm, a small polite bow with one hand on his chest, a calm quiet look",
+  "why": "same as dragonkin-man/intimidation: wiping or dusting off the knuckles"
+ },
+ {
+  "id": "dragonkin-man/intimidation",
+  "path": "poses.leisure",
+  "new": "standing with his ankles crossed, the spiked chain wrapped round one fist, reading one small book of etiquette held in the other, a polite smile",
+  "why": "four leisures hold a flower (catkin-woman, dragonkin-man, human-man, wolfkin-man)"
+ },
+ {
+  "id": "catkin-woman/intimidation",
+  "path": "poses.leisure",
+  "new": "sitting sideways with her legs folded, the barbed whip coiled and the black ledger beside her, knitting one tiny pink sock on two needles, a sweet smile",
+  "why": "four leisures hold a flower"
+ },
+ {
+  "id": "human-man/intimidation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs stretched out, leaning back on both hands, the iron chain coiled beside him, his face tipped up",
+   "a": "eyes closed, a slow breath",
+   "b": "a quiet smile"
+  },
+  "why": "three rests sit cross-legged (dragonkin-man, elf-man, human-man) and three sip from a small cup"
+ },
+ {
+  "id": "wolfkin-woman/intimidation",
+  "path": "poses.work",
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with her feet planted apart, arms folded, the long iron chain wound round one fist, staring to the right without blinking",
+   "a": "a cold stare to the right",
+   "b": "one slow step forward, the stare unbroken"
+  },
+  "why": "same as human-man/intimidation: slowly winding the chain round the fist"
+ },
+ {
+  "id": "elf-woman/intimidation",
+  "path": "poses.work",
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with her feet planted wide, the flail hanging from her belt loop, hauling in one length of rope hand over hand",
+   "a": "the rope pulled in hand over hand",
+   "b": "a hard final yank, a cocky grin"
+  },
+  "why": "three works slap the weapon into the open palm (elf-man, elf-woman, human-woman)"
+ },
+ {
+  "id": "wolfkin-man/intimidation",
+  "path": "poses.work",
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with his feet planted wide, the spiked iron club raised beside his head in one paw, baring his fangs to the right",
+   "a": "the lips curled back, a low growl",
+   "b": "a roar to the right, the cloak flaring"
+  },
+  "why": "same as dragonkin-woman/intimidation: snapping a plank or branch in the bare hands"
+ },
+ {
+  "id": "human-woman/lore",
+  "path": "poses.splash",
+  "new": "wobbling on one heel with the other foot lifted, the tall stack of books in her arms tipping over, the quill flailing in one hand, the glasses askew, a flustered yelp at the viewer",
+  "why": "same as elf-woman/lore: an armful hugged to the chest, peering over the glasses; her quill pointed at the viewer also matched catkin-man's"
+ },
+ {
+  "id": "elf-man/lore",
+  "path": "poses.splash",
+  "new": "sitting cross-legged and floating a hand's width off the ground, the star chart unrolled across his lap with glowing constellations rising off it, the brass astrolabe turning in his raised hand, a wry skeptical smirk at the viewer",
+  "why": "same as dragonkin-man/lore: an instrument held up at arm's length to measure the viewer"
+ },
+ {
+  "id": "elf-man/lore",
+  "path": "posture",
+  "new": "sitting",
+  "why": "the new splash sits, floating"
+ },
+ {
+  "id": "human-woman/lore",
+  "path": "poses.idle",
+  "new": "standing with her feet apart, the armful of books balanced on one hip, the quill tucked behind her ear, the other hand nudging her glasses up, cheeks flushed, a flustered look to the right",
+  "why": "four idles hug the books to the chest; her quill held up like a pointer matched catkin-man's"
+ },
+ {
+  "id": "catkin-woman/lore",
+  "path": "poses.attack",
+  "new": "feet apart on the left, the brass candle holder thrust out to the right, its flame roaring out in a long jet of fire that ends inside the box, the heavy tome held to her chest",
+  "why": "three attacks open a book, scroll or chart and stream glowing letters to the right (catkin-woman, elf-man, elf-woman)"
+ },
+ {
+  "id": "elf-woman/lore",
+  "path": "poses.windup",
+  "new": "feet set apart, the quill drawn back beside her ear between two fingers like a dart, the scrolls hugged to her chest",
+  "why": "windup matched to the new ink-dart throw"
+ },
+ {
+  "id": "elf-woman/lore",
+  "path": "poses.attack",
+  "new": "a flick of the quill to the right off her front foot, a spray of glinting ink darts streaking out and ending inside the box, the scrolls hugged to her chest",
+  "why": "three attacks open a book, scroll or chart and stream glowing letters to the right"
+ },
+ {
+  "id": "dragonkin-woman/lore",
+  "path": "poses.windup",
+  "new": "standing with her feet apart, the top tome opened on her palm, lips pursed to blow, the other tomes on her forearm",
+  "why": "windup matched to the new rune breath"
+ },
+ {
+  "id": "dragonkin-woman/lore",
+  "path": "poses.attack",
+  "new": "standing on the left, one tome open on her palm, a lazy breath blown across its page sending a swarm of glowing runes drifting fast to the right and bursting at the end of the box",
+  "why": "same as human-woman/lore: books hurled spinning to the right"
+ },
+ {
+  "id": "human-woman/lore",
+  "path": "poses.serious",
+  "new": "feet planted apart, two books clutched to her chest, the quill raised like a dagger, glaring over her glasses, cheeks flushed",
+  "why": "same as human-man/lore: a book held open toward the right like a shield"
+ },
+ {
+  "id": "catkin-woman/lore",
+  "path": "poses.serious",
+  "new": "feet apart, the heavy tome snapped shut and held at her hip, the brass candle holder raised beside her face, a cold stare to the right",
+  "why": "five serious poses read from an open book, chart or map with a finger on the page"
+ },
+ {
+  "id": "wolfkin-man/lore",
+  "path": "poses.serious",
+  "new": "feet planted, the leather scroll case gripped in both paws like a club before him, the rolled map under his arm, brows knit, utterly focused to the right",
+  "why": "five serious poses read from an open book, chart or map with a finger on the page"
+ },
+ {
+  "id": "catkin-woman/lore",
+  "path": "poses.victory",
+  "new": "standing with her feet together, the heavy tome hugged to her chest, the candle in her other hand, a tiny bow, a faint flush",
+  "why": "same as catkin-man/lore: snapping the tome shut"
+ },
+ {
+  "id": "elf-woman/lore",
+  "path": "poses.victory",
+  "new": "standing with her feet together, the other scrolls hugged to her chest, hiding a giddy grin behind one half-unrolled scroll, the quill in her hand, cheeks flushed",
+  "why": "three victories push the glasses up the nose (catkin-man, elf-woman, wolfkin-woman)"
+ },
+ {
+  "id": "orc-man/lore",
+  "path": "poses.victory",
+  "new": "feet apart, the staff upright in one hand, the other fist on his hip, chin up, eyes closed, a grumpy satisfied harrumph",
+  "why": "same as human-woman/lore: one finger raised mid-recital"
+ },
+ {
+  "id": "catkin-woman/lore",
+  "path": "poses.rest",
+  "new": {
+   "pose": "lying curled on her side, her cheek pillowed on the heavy tome, the candle snuffed beside her",
+   "a": "asleep, a tiny smile",
+   "b": "one ear twitching"
+  },
+  "why": "four rests nod off over a book and jerk awake (catkin-man, catkin-woman, human-woman, wolfkin-man)"
+ },
+ {
+  "id": "human-woman/lore",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out, books piled beside her, the quill behind her ear, rubbing one bruised ankle",
+   "a": "rubbing the ankle, a wince",
+   "b": "a sheepish laugh, cheeks flushed"
+  },
+  "why": "four rests nod off over a book and jerk awake"
+ },
+ {
+  "id": "wolfkin-man/lore",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on his heels, the scroll case and rolled map beside him, gulping strong coffee from one big mug",
+   "a": "a big gulp",
+   "b": "eyes wide, a determined nod"
+  },
+  "why": "four rests nod off over a book and jerk awake"
+ },
+ {
+  "id": "wolfkin-woman/lore",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs crossed at the knee, the keys at her hip and the sealed letter in her belt, peeling one blood orange",
+   "a": "the peel spiralling off",
+   "b": "one segment at her lips, a knowing smile"
+  },
+  "why": "same as dragonkin-woman/lore: one cup of jasmine tea, the glasses fogging"
+ },
+ {
+  "id": "catkin-woman/lore",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the heavy tome open on her forearm, holding the candle close to an old page and blowing the dust off it",
+   "a": "the candle held close, peering",
+   "b": "a soft puff, dust drifting"
+  },
+  "why": "four works write in an open book (catkin-man, catkin-woman, human-woman, wolfkin-man)"
+ },
+ {
+  "id": "wolfkin-man/lore",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the scroll case under his arm, the rolled map held up open in both paws, memorising it",
+   "a": "eyes on the map, lips moving",
+   "b": "eyes squeezed shut, reciting, one finger raised"
+  },
+  "why": "four works write in an open book"
+ },
+ {
+  "id": "human-woman/smithing",
+  "path": "poses.splash",
+  "new": "bouncing up on her toes, the smithing hammer and the tongs flung wide at her sides, the apron swinging, mid-laugh, a big beaming grin at the viewer",
+  "why": "same as catkin-man/smithing: feet wide, one arm curled in a flex with the hammer beside the head"
+ },
+ {
+  "id": "dragonkin-woman/smithing",
+  "path": "poses.idle",
+  "new": "standing with her feet apart, the forging hammer held head-up before her chest in one fist, the tongs pointed down in the other, a proud huffy look to the right",
+  "why": "six idles hold the hammer at the side and the tongs in the other hand"
+ },
+ {
+  "id": "orc-woman/smithing",
+  "path": "poses.idle",
+  "new": "standing with her feet apart, the forge hammer hanging from one hand, the tongs holding one little glowing copper charm up at chest height in the other, a warm doting smile to the right",
+  "why": "six idles hold the hammer at the side and the tongs in the other hand"
+ },
+ {
+  "id": "human-woman/smithing",
+  "path": "poses.idle",
+  "new": "standing with her feet planted apart, the smithing hammer tucked through her apron belt, the tongs clacking idly in one hand, the other fist on her hip, a beaming grin to the right",
+  "why": "six idles hold the hammer at the side and the tongs in the other hand"
+ },
+ {
+  "id": "dragonkin-man/smithing",
+  "path": "poses.windup",
+  "new": "feet set wide, the tongs drawn back beside his ear gripping one glowing rivet, the forging hammer in his other hand, a grin",
+  "why": "windup matched to the new rivet throw"
+ },
+ {
+  "id": "dragonkin-man/smithing",
+  "path": "poses.attack",
+  "new": "feet planted on the left, the tongs flung forward, a red-hot rivet hurled out of their jaws streaking to the right in a fiery line that ends inside the box, the forging hammer in his other hand",
+  "why": "five attacks are the same big hammer swing to the right"
+ },
+ {
+  "id": "dragonkin-woman/smithing",
+  "path": "poses.windup",
+  "new": "standing with her feet apart, the forging hammer held low behind her knee, the tongs held forward in her other hand",
+  "why": "windup matched to the new rising swing"
+ },
+ {
+  "id": "dragonkin-woman/smithing",
+  "path": "poses.attack",
+  "new": "a rising uppercut swing of the forging hammer to the right, its head at full reach, sparks fanning upward inside the box, the tongs in her other hand",
+  "why": "five attacks are the same big hammer swing to the right"
+ },
+ {
+  "id": "human-man/smithing",
+  "path": "poses.windup",
+  "new": "feet set wide, the tongs holding the glowing bar up before him, the forge hammer raised at his shoulder to strike it, drawing a deep breath",
+  "why": "windup matched to the new ringing strike"
+ },
+ {
+  "id": "human-man/smithing",
+  "path": "poses.attack",
+  "new": "standing on the left, striking the glowing bar in his tongs with the forge hammer, a ringing wave of sound and sparks blasting out to the right and ending inside the box, his mouth open in song",
+  "why": "five attacks are the same big hammer swing to the right"
+ },
+ {
+  "id": "orc-woman/smithing",
+  "path": "poses.windup",
+  "new": "feet apart, turned away to the left on one boot, the forge hammer held back low behind her, the tongs in her other hand",
+  "why": "windup matched to the new spinning swing"
+ },
+ {
+  "id": "orc-woman/smithing",
+  "path": "poses.attack",
+  "new": "a spin on one boot, the forge hammer coming round at full reach to the right in a wheel of sparks that ends inside the box, the tongs in her other hand",
+  "why": "same as human-woman/smithing: an overhand hammer blow stepping in"
+ },
+ {
+  "id": "dragonkin-woman/smithing",
+  "path": "poses.serious",
+  "new": "feet planted, arms crossed with the forging hammer in one fist and the tongs in the other, chin up, a fierce huffy glare to the right",
+  "why": "four serious poses hold the tongs up with a glowing piece by the face"
+ },
+ {
+  "id": "orc-woman/smithing",
+  "path": "poses.serious",
+  "new": "feet planted wide, the forge hammer raised at shoulder height ready, the other arm out low at her side with the tongs, the doting smile gone, eyes narrowed to the right",
+  "why": "four serious poses hold the tongs up with a glowing piece by the face"
+ },
+ {
+  "id": "elf-man/smithing",
+  "path": "poses.serious",
+  "new": "feet planted wide, the half-finished helm held up on his forearm like a small shield, the planishing hammer raised beside his head, a gruff glower to the right",
+  "why": "four serious poses grip the hammer upright before the chest"
+ },
+ {
+  "id": "human-woman/smithing",
+  "path": "poses.serious",
+  "new": "feet planted wide, leaning forward, the smithing hammer held low and ready in both hands, the tongs at her belt, the grin gone, a fierce glare to the right",
+  "why": "four serious poses grip the hammer upright before the chest"
+ },
+ {
+  "id": "orc-man/smithing",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the sledgehammer planted head-down before him with both hands stacked on its handle end, a rare satisfied grin",
+  "why": "three victories flex a bicep (dragonkin-man, orc-man, orc-woman)"
+ },
+ {
+  "id": "human-woman/smithing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her knees drawn up and her arms round them, the hammer and tongs beside her",
+   "a": "humming, eyes closed",
+   "b": "a happy sigh, beaming"
+  },
+  "why": "same as dragonkin-woman/smithing: eating a slice of watermelon and spitting a seed"
+ },
+ {
+  "id": "dragonkin-man/smithing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs stretched out wide, leaning back on both hands, the hammer and tongs beside him, his chest out to the sun",
+   "a": "eyes closed, a lazy grin",
+   "b": "one eye open, a wink to the right"
+  },
+  "why": "same as catkin-woman/smithing: pouring a ladle of water over the head"
+ },
+ {
+  "id": "wolfkin-woman/smithing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out, leaning back on one hand, the sledge and the sword laid beside her, rubbing one sore wrist",
+   "a": "a thumb kneading the wrist, a grunt",
+   "b": "the wrist rolled, a gruff nod"
+  },
+  "why": "same as human-man/smithing: eating a hunk of cheese"
+ },
+ {
+  "id": "dragonkin-man/smithing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with his feet apart, working one small hand bellows at his hip, the forging hammer and the tongs in his belt, showing off his arm with each squeeze",
+   "a": "the bellows squeezed shut, the arm flexed",
+   "b": "pulled open, a wink to the right"
+  },
+  "why": "eight works hammer on a small anvil at the feet"
+ },
+ {
+  "id": "dragonkin-woman/smithing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the forging hammer and the tongs at her belt, sharpening one blade on a whetstone held in her palm",
+   "a": "the blade drawn along the stone",
+   "b": "held up to the light, a huffy look away"
+  },
+  "why": "four works plunge a red-hot blade into a bucket (catkin-woman, dragonkin-woman, wolfkin-man, wolfkin-woman)"
+ },
+ {
+  "id": "elf-woman/smithing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the hammer at her apron, one thick smithing manual open in one hand, checking a glowing bar held in the tongs in the other against its page",
+   "a": "eyes on the manual",
+   "b": "eyes on the bar, a shy nod"
+  },
+  "why": "eight works hammer on a small anvil at the feet"
+ },
+ {
+  "id": "human-woman/smithing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the smithing hammer and the tongs at her apron belt, polishing one notched old sword blade with a rag",
+   "a": "the rag drawn down the blade",
+   "b": "the blade held up, teary-eyed and beaming"
+  },
+  "why": "eight works hammer on a small anvil at the feet"
+ },
+ {
+  "id": "orc-man/smithing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with his feet wide, the sledgehammer leaning upright beside him, testing one finished axe by chopping it into one small log at his feet",
+   "a": "the axe raised to his shoulder",
+   "b": "chopped in, a proud nod"
+  },
+  "why": "eight works hammer on a small anvil at the feet"
+ },
+ {
+  "id": "wolfkin-man/smithing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with his feet apart, holding the glowing blade up in the long tongs at eye level and turning it, checking it runs straight",
+   "a": "squinting down the edge",
+   "b": "turned over, a grumpy grunt"
+  },
+  "why": "four works plunge a red-hot blade into a bucket"
+ },
+ {
+  "id": "wolfkin-woman/smithing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the sledge leaning against her leg, drawing the freshly forged sword's edge across the leather bracer on her raised forearm",
+   "a": "the edge set on the bracer",
+   "b": "drawn across, a scowl at the mark"
+  },
+  "why": "four works plunge a red-hot blade into a bucket"
+ },
+ {
+  "id": "elf-woman/roguery",
+  "path": "poses.splash",
+  "new": "standing with one boot crossed over the other, five stolen purses dangling from the fingers of one raised hand, the dagger twirling in reverse grip in the other, the capelet flaring, a mocking grin at the viewer",
+  "why": "same as elf-man/roguery: an exaggerated tiptoe sneak across the panel with a finger at the lips"
+ },
+ {
+  "id": "human-woman/roguery",
+  "path": "poses.idle",
+  "new": "standing with her feet crossed and her weight on one hip, the stiletto hidden in her sleeve, her hands clasped demurely at her waist, a sly look to the right",
+  "why": "ten idles hold the blade low in reverse grip at the hip"
+ },
+ {
+  "id": "wolfkin-woman/roguery",
+  "path": "poses.idle",
+  "new": "standing with her weight on one hip, twirling the stiletto round one finger at hip height, the other hand on her hip, a teasing half-smile to the right",
+  "why": "ten idles hold the blade low in reverse grip at the hip"
+ },
+ {
+  "id": "catkin-woman/roguery",
+  "path": "poses.idle",
+  "new": "standing slouched with her feet apart, the slim stiletto tucked through her belt, both thumbs hooked in the belt, a sleepy sly look to the right",
+  "why": "ten idles hold the blade low in reverse grip at the hip"
+ },
+ {
+  "id": "human-man/roguery",
+  "path": "poses.idle",
+  "new": "feet apart, the silver-hilted dagger held forward at his hip in a plain fencing grip, the other hand tucked behind his back, a suave smile to the right",
+  "why": "ten idles hold the blade low in reverse grip at the hip"
+ },
+ {
+  "id": "catkin-man/roguery",
+  "path": "poses.windup",
+  "new": "feet apart and knees bent, the brass-knuckled fist drawn back at his shoulder, the dirk held in reverse grip at his other hip",
+  "why": "windup matched to the new hook punch"
+ },
+ {
+  "id": "catkin-man/roguery",
+  "path": "poses.attack",
+  "new": "a hard brass-knuckled hook punch to the right, his body twisted into it, an impact burst at full reach inside the box, the dirk held back in reverse grip in his other hand",
+  "why": "all twelve attacks were a lunge or dash with the blade thrust or slashed"
+ },
+ {
+  "id": "catkin-woman/roguery",
+  "path": "poses.windup",
+  "new": "standing slouched, the slim stiletto pinched by its tip beside her ear ready to flick, the other hand loose, eyes half-closed",
+  "why": "windup matched to the new knife throw"
+ },
+ {
+  "id": "catkin-woman/roguery",
+  "path": "poses.attack",
+  "new": "standing slouched on the left, a lazy flick throw of the slim stiletto to the right, a violet streak running straight out and ending inside the box, her eyes barely open",
+  "why": "all twelve attacks were a lunge or dash with the blade thrust or slashed"
+ },
+ {
+  "id": "dragonkin-woman/roguery",
+  "path": "poses.windup",
+  "new": "a low stance on bent knees, coiled to spin, the stiletto held reverse at her far hip, eyes on the right",
+  "why": "windup matched to the new spinning slash"
+ },
+ {
+  "id": "dragonkin-woman/roguery",
+  "path": "poses.attack",
+  "new": "a spinning backhand slash on one toe, the stiletto in reverse grip sweeping round to the right at full reach, a thin silver crescent ending inside the box, the capelet swirling",
+  "why": "same as dragonkin-man/roguery: a low darting dash with the blade at full reach"
+ },
+ {
+  "id": "human-man/roguery",
+  "path": "poses.attack",
+  "new": "a leaping slash down to the right, the cape spread wide, the silver-hilted dagger cutting a bright arc at full reach that ends inside the box",
+  "why": "same as elf-woman/roguery: a quick darting slash to the right"
+ },
+ {
+  "id": "orc-man/roguery",
+  "path": "poses.windup",
+  "new": "a low crouch on bent knees, the two dice drawn back in his fist beside his ear, the hooked dagger held reverse at his other hip",
+  "why": "windup matched to the new dice throw"
+ },
+ {
+  "id": "orc-man/roguery",
+  "path": "poses.attack",
+  "new": "a sidearm flick of the two loaded dice to the right, glowing like hot coals, bursting in two sharp flashes at the end of the box, the hooked dagger held back in his other hand",
+  "why": "all twelve attacks were a lunge or dash with the blade thrust or slashed"
+ },
+ {
+  "id": "wolfkin-man/roguery",
+  "path": "poses.windup",
+  "new": "standing side-on, the clay smoke pot drawn back beside his ear, the long dagger held reverse at his chest",
+  "why": "windup matched to the new smoke-pot throw"
+ },
+ {
+  "id": "wolfkin-man/roguery",
+  "path": "poses.attack",
+  "new": "the clay smoke pot hurled to the right, bursting in a billowing grey cloud at the end of the box, the long dagger held reverse at his chest",
+  "why": "all twelve attacks were a lunge or dash with the blade thrust or slashed"
+ },
+ {
+  "id": "human-woman/roguery",
+  "path": "poses.serious",
+  "new": "feet set apart, the plumed hat brim tipped low over one eye, the stiletto sliding from her sleeve into her palm, a cold smile to the right",
+  "why": "same as human-man/roguery: the blade held upright before the face, one eye past it"
+ },
+ {
+  "id": "wolfkin-woman/roguery",
+  "path": "poses.serious",
+  "new": "standing with one hip out, the stiletto hidden behind her back, the other hand resting at her laced neckline, a sweet smile with cold eyes to the right",
+  "why": "same as elf-woman/roguery: crouched low with the blade in reverse grip before the face"
+ },
+ {
+  "id": "orc-woman/roguery",
+  "path": "poses.serious",
+  "new": "standing perfectly still with her feet apart, the short cape drawn round her with one arm, one stiletto's point peeking out beneath it, eyes glinting through the mask to the right",
+  "why": "seven serious poses hold the blade before the face, six of them crouched"
+ },
+ {
+  "id": "human-man/roguery",
+  "path": "poses.victory",
+  "new": "one foot drawn back in a deep courtly bow, one arm swept out wide, the dagger sheathed at his hip, the cape flaring",
+  "why": "three victories give a two-finger salute off a brim or brow (catkin-man, human-man, human-woman)"
+ },
+ {
+  "id": "human-woman/roguery",
+  "path": "poses.victory",
+  "new": "standing with one boot crossed in front of the other, breathing on the false signet ring and buffing it on her lapel, the stiletto vanished into her sleeve, a sly grin",
+  "why": "three victories give a two-finger salute off a brim or brow"
+ },
+ {
+  "id": "wolfkin-woman/roguery",
+  "path": "poses.victory",
+  "new": "standing with her feet crossed, blowing a kiss to the right off her fingertips, the stiletto in her other hand, a slow wink",
+  "why": "same as elf-woman/roguery: a stolen purse dangled from one finger with a wink"
+ },
+ {
+  "id": "elf-woman/roguery",
+  "path": "poses.victory",
+  "new": "standing with her feet crossed, one little mocking note held up between two fingers, the dagger twirled in her other hand, a wink",
+  "why": "same as wolfkin-woman/roguery: a stolen purse dangled from one finger; her new splash dangles purses"
+ },
+ {
+  "id": "elf-woman/roguery",
+  "path": "poses.leisure",
+  "new": "sitting sideways on her heels, the dagger in her thigh strap, writing one mocking note with a stub of pencil on her knee, giggling",
+  "why": "three leisures walk a coin across the knuckles (dragonkin-man, elf-woman, wolfkin-man)"
+ },
+ {
+  "id": "wolfkin-man/roguery",
+  "path": "poses.leisure",
+  "new": "sitting with one knee up, the dagger at his hip and the smoke pot on his belt, turning one old locket over in his paw, a tired sad half-smile",
+  "why": "three leisures walk a coin across the knuckles"
+ },
+ {
+  "id": "human-man/roguery",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs stretched out and crossed at the ankle, leaning back on both hands, the dagger sheathed at his hip, the cape spread under him",
+   "a": "eyes closed, a slow breath",
+   "b": "a suave smile to the right"
+  },
+  "why": "five rests sit with one knee up (dragonkin-man, dragonkin-woman, elf-woman, human-man, orc-man)"
+ },
+ {
+  "id": "orc-man/roguery",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting cross-legged, the dagger in his belt, the two dice in his free palm, eating one fried fish on a stick",
+   "a": "a big bite",
+   "b": "chewing, rolling the dice with his thumb"
+  },
+  "why": "five rests sit with one knee up"
+ },
+ {
+  "id": "wolfkin-woman/roguery",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs crossed at the knee, the stiletto in her boot strap, painting her nails rose-pink with a tiny brush",
+   "a": "brushing one nail",
+   "b": "blowing on it, a slow wink"
+  },
+  "why": "three rests eat a dainty stolen sweet (elf-woman, human-woman, wolfkin-woman); hers matched human-woman's legs folded to one side"
+ },
+ {
+  "id": "dragonkin-man/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the curved dagger at his hip, swapping the jeweled idol for one painted wooden fake in a quick sleight of hand",
+   "a": "the idol in one hand, the fake in the other",
+   "b": "swapped with a flick, a smirk"
+  },
+  "why": "eight works kneel picking a padlock or strongbox"
+ },
+ {
+  "id": "dragonkin-woman/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the stiletto at her belt, pressing one stolen key into one small wax tablet to copy it",
+   "a": "the key pressed into the wax",
+   "b": "lifted, the imprint checked, a sly grin"
+  },
+  "why": "eight works kneel picking a padlock or strongbox"
+ },
+ {
+  "id": "elf-man/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet together, the cane hooked over his forearm, polishing one stolen silver spoon with a silk handkerchief",
+   "a": "the spoon rubbed in the handkerchief",
+   "b": "held up, checking his reflection, a courteous smile"
+  },
+  "why": "eight works kneel picking a padlock or strongbox"
+ },
+ {
+  "id": "elf-woman/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing light on her toes, the dagger in her thigh strap, practising a pickpocket's dip on her own belt pouch",
+   "a": "two fingers dipped into the pouch",
+   "b": "whisked out holding a coin, a smirk"
+  },
+  "why": "eight works kneel picking a padlock or strongbox"
+ },
+ {
+  "id": "human-man/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the dagger sheathed at his hip, sorting through a small bundle of stolen letters",
+   "a": "flicking through the bundle",
+   "b": "one love letter pulled out and tucked into his belt to return, a soft smile"
+  },
+  "why": "eight works kneel picking a padlock or strongbox"
+ },
+ {
+  "id": "wolfkin-woman/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her weight on one hip, the stiletto in her boot strap, filing one key blank into shape with a small file",
+   "a": "the file drawn along the key",
+   "b": "the key held up to the light, a slow wink"
+  },
+  "why": "eight works kneel picking a padlock or strongbox"
+ },
+ {
+  "id": "human-woman/animal-handling",
+  "path": "poses.splash",
+  "new": "one hip popped and one knee bent in, the shepherd's crook propped against her shoulder, a V-sign held beside one winking eye, the whistle swinging at her chest, a big cheeky grin at the viewer",
+  "why": "same as dragonkin-woman/animal-handling: leaning out from the planted crook with one foot hooked behind its shaft"
+ },
+ {
+  "id": "wolfkin-man/animal-handling",
+  "path": "poses.splash",
+  "new": "feet apart, the saddle hugged against his chest in both arms, the coiled stock whip hanging from his belt, a shy blushing smile at the viewer",
+  "why": "four splashes swing a whip or rope in a big loop round the body (catkin-man, catkin-woman, wolfkin-man, wolfkin-woman)"
+ },
+ {
+  "id": "catkin-woman/animal-handling",
+  "path": "poses.idle",
+  "new": "feet apart and hip out, the coiled drover's whip slung over one shoulder, the other hand tipping her straw hat back, a warm smile to the right",
+  "why": "same as catkin-man/animal-handling: the coiled whip at the hip, the other thumb hooked in the belt"
+ },
+ {
+  "id": "orc-woman/animal-handling",
+  "path": "poses.idle",
+  "new": "standing with her feet apart, the herding crook held angled forward in one fist with the feed bucket hanging from its hook, the other fist on her hip, a big laugh to the right",
+  "why": "same as dragonkin-woman/animal-handling: the crook upright in one hand, the feed bucket hanging from the other"
+ },
+ {
+  "id": "human-woman/animal-handling",
+  "path": "poses.idle",
+  "new": "standing with her weight on one hip, the shepherd's crook held upright before her in both hands, the whistle between her teeth, a grin to the right",
+  "why": "five idles hold the crook upright at the side"
+ },
+ {
+  "id": "elf-woman/animal-handling",
+  "path": "poses.windup",
+  "new": "feet set apart, the shepherd's crook pulled back angled low at her hip, its butt end aimed to the right, chin up",
+  "why": "windup matched to the new butt-end jab"
+ },
+ {
+  "id": "elf-woman/animal-handling",
+  "path": "poses.attack",
+  "new": "a haughty jab of the shepherd's crook's butt end straight to the right like a lance, at full reach, a sharp poke burst inside the box, chin up",
+  "why": "five attacks are the same long hooking sweep of the crook"
+ },
+ {
+  "id": "orc-woman/animal-handling",
+  "path": "poses.windup",
+  "new": "feet wide, the feed bucket swung back low behind her by its handle, the herding crook in her other hand",
+  "why": "windup matched to the new bucket throw"
+ },
+ {
+  "id": "orc-woman/animal-handling",
+  "path": "poses.attack",
+  "new": "a big underhand hurl of the feed bucket to the right, grain spraying out in a wide arc and the bucket bonking at the end of the box, the herding crook in her other hand",
+  "why": "five attacks are the same long hooking sweep of the crook"
+ },
+ {
+  "id": "human-woman/animal-handling",
+  "path": "poses.windup",
+  "new": "feet set apart, the shepherd's crook upright in one hand, the whistle at her lips, cheeks puffing up with breath",
+  "why": "windup matched to the new whistle blast"
+ },
+ {
+  "id": "human-woman/animal-handling",
+  "path": "poses.attack",
+  "new": "standing on the left, a shrill blast on the whistle, a cone of piercing sound rings shooting out to the right and ending inside the box, the shepherd's crook held upright beside her",
+  "why": "five attacks are the same long hooking sweep of the crook"
+ },
+ {
+  "id": "dragonkin-man/animal-handling",
+  "path": "poses.windup",
+  "new": "feet set wide, the tall crook raised behind his head in both hands, its hook trailing",
+  "why": "windup matched to the new overhead slam"
+ },
+ {
+  "id": "dragonkin-man/animal-handling",
+  "path": "poses.attack",
+  "new": "a big overhead slam of the crook's shaft down to the right at full reach, a burst of dust where it lands inside the box",
+  "why": "five attacks are the same long hooking sweep of the crook"
+ },
+ {
+  "id": "wolfkin-man/animal-handling",
+  "path": "poses.windup",
+  "new": "feet set apart, the saddle swung back low behind him by its horn in one paw, the coiled stock whip in the other",
+  "why": "windup matched to the new saddle swing"
+ },
+ {
+  "id": "wolfkin-man/animal-handling",
+  "path": "poses.attack",
+  "new": "a big sidearm swing of the saddle to the right by its horn, slamming at full reach with impact lines inside the box, the coiled stock whip in his other paw",
+  "why": "same as catkin-man/animal-handling: a long whip crack snapping straight to the right"
+ },
+ {
+  "id": "catkin-woman/animal-handling",
+  "path": "poses.serious",
+  "new": "feet planted wide, the straw hat brim tipped down, the coiled drover's whip held up beside her shoulder ready to crack, a narrow-eyed stare to the right",
+  "why": "three serious poses pull the whip taut between the fists (catkin-man, catkin-woman, wolfkin-man)"
+ },
+ {
+  "id": "wolfkin-man/animal-handling",
+  "path": "poses.serious",
+  "new": "feet set apart, the saddle dropped at his boots, the stock whip coiled tight in one paw at his chest, ears back, his soft face turned stern to the right",
+  "why": "three serious poses pull the whip taut between the fists"
+ },
+ {
+  "id": "human-woman/animal-handling",
+  "path": "poses.serious",
+  "new": "feet planted apart, the shepherd's crook planted beside her, the whistle clamped in her teeth, one fist on her hip, the grin gone, a fierce glare to the right",
+  "why": "four serious poses grip the crook upright before them in both hands"
+ },
+ {
+  "id": "orc-woman/animal-handling",
+  "path": "poses.serious",
+  "new": "a low wide crouch like a bull about to charge, the herding crook held low across her body, the feed bucket at her feet, eyes narrowed to the right",
+  "why": "four serious poses grip the crook upright before them in both hands"
+ },
+ {
+  "id": "human-woman/animal-handling",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, the crook planted beside her, hugging herself with a squeal, eyes squeezed shut, beaming",
+  "why": "her new splash takes the V-sign and wink"
+ },
+ {
+  "id": "dragonkin-man/animal-handling",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the crook leaning upright against his shoulder, weaving one daisy chain in his big fingers, a slow smile",
+  "why": "same as catkin-man/animal-handling: playing a slow tune on a small instrument, eyes shut"
+ },
+ {
+  "id": "wolfkin-man/animal-handling",
+  "path": "poses.leisure",
+  "new": "sitting on the saddle set on the ground, his knees together, reading one small book on foal care, mouthing the words, the coiled whip hanging from his belt",
+  "why": "same as human-woman/animal-handling: braiding strands into a bow or bracelet"
+ },
+ {
+  "id": "wolfkin-woman/animal-handling",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs folded to one side, the coiled rope beside her, picking burrs out of the curry brush with her fingers",
+   "a": "one burr picked out",
+   "b": "tossed aside, a quiet smile"
+  },
+  "why": "same as elf-man/animal-handling: nibbling a sugar cube meant for the horses"
+ },
+ {
+  "id": "wolfkin-man/animal-handling",
+  "path": "poses.rest",
+  "new": {
+   "pose": "lying curled on his side with his head on the saddle, the coiled stock whip at his belt",
+   "a": "asleep, a soft snore",
+   "b": "a sleepy smile, one ear flicking"
+  },
+  "why": "same as catkin-woman/animal-handling: munching a crunchy carrot"
+ },
+ {
+  "id": "catkin-woman/animal-handling",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "standing with her feet apart, the coiled whip at her belt, oiling one leather harness strap with a rag",
+   "a": "the rag drawn down the strap",
+   "b": "the strap snapped taut, a grin"
+  },
+  "why": "three works knot a rope halter (catkin-man, catkin-woman, wolfkin-woman)"
+ },
+ {
+  "id": "wolfkin-woman/animal-handling",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "standing with her feet apart, the coiled rope at her hip and the curry brush in her belt, mixing a herb poultice in one small bowl",
+   "a": "stirring the poultice with two fingers",
+   "b": "sniffing it, a small nod"
+  },
+  "why": "three works knot a rope halter"
+ },
+ {
+  "id": "elf-woman/animal-handling",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "standing with her feet apart, the crook in one hand, carrying one small bucket of water in the other",
+   "a": "the bucket hefted, staggering a little",
+   "b": "set down with a slosh, a haughty huff"
+  },
+  "why": "three works scatter feed in a throw to the right (dragonkin-woman, elf-woman, orc-woman)"
+ },
+ {
+  "id": "orc-woman/animal-handling",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "standing with her feet wide, the herding crook leaning upright beside her, swinging one rope loop beside her at shoulder height, practising a throw",
+   "a": "the loop swung round at her side",
+   "b": "the loop thrown out to the right, a whoop"
+  },
+  "why": "three works scatter feed in a throw to the right"
+ },
+ {
+  "id": "wolfkin-man/doctor",
+  "path": "poses.splash",
+  "new": "sitting on the satchel stood on its end, one leg crossed over the other knee, wiping the scalpel clean on a white cloth, his cool eyes lifted to the viewer through his spectacles",
+  "why": "same as elf-man/doctor: the blade held up at face height, the eyes sliding to the viewer"
+ },
+ {
+  "id": "wolfkin-man/doctor",
+  "path": "posture",
+  "new": "sitting",
+  "why": "the new splash sits"
+ },
+ {
+  "id": "human-man/doctor",
+  "path": "poses.idle",
+  "new": "feet apart, the scalpel tucked in the satchel strap across his chest, one bandage roll in one hand, the other hand fussing at his linen cap, a worried look to the right",
+  "why": "same as elf-man/doctor: the blade held between two fingers at chest height, the other hand on the satchel"
+ },
+ {
+  "id": "elf-woman/doctor",
+  "path": "poses.windup",
+  "new": "feet set apart, one palm drawn back at her hip glowing soft green, the herb satchel at her other hip",
+  "why": "windup matched to the new palm pulse"
+ },
+ {
+  "id": "elf-woman/doctor",
+  "path": "poses.attack",
+  "new": "a palm thrust to the right off her front foot, a pulse of soft green light bursting out and ending inside the box, the herb satchel at her hip, the slit skirt swaying",
+  "why": "same as catkin-woman/doctor: a big swing of the heavy bag to the right"
+ },
+ {
+  "id": "dragonkin-woman/doctor",
+  "path": "poses.windup",
+  "new": "standing with her feet apart, the needle drawn back at her shoulder between two fingers, its thread trailing, the satchel at her hip",
+  "why": "windup matched to the new needle jab"
+ },
+ {
+  "id": "dragonkin-woman/doctor",
+  "path": "poses.attack",
+  "new": "a quick precise jab of the needle to the right, a thin silver thread streaking out and stitching a tight zigzag at the end of the box, the satchel at her hip",
+  "why": "same as dragonkin-man/doctor: a bandage flung or lashed out that binds at the end of the box"
+ },
+ {
+  "id": "wolfkin-man/doctor",
+  "path": "poses.windup",
+  "new": "feet set apart, the scalpel held across his body at his opposite shoulder between two fingers, the satchel at his hip, eyes cool and narrowed",
+  "why": "windup matched to the new backhand slash"
+ },
+ {
+  "id": "wolfkin-man/doctor",
+  "path": "poses.attack",
+  "new": "a fast backhand slash of the scalpel to the right on a bent front leg, a thin bright crescent at full reach ending inside the box, the satchel swinging at his hip",
+  "why": "same as orc-man/doctor: a precise lunge with the blade thrust out at full reach"
+ },
+ {
+  "id": "dragonkin-woman/doctor",
+  "path": "poses.serious",
+  "new": "standing with her feet apart, leaning forward, both fists on her hips, the needle held between her lips, the satchel at her hip, an intense scolding stare to the right",
+  "why": "three serious poses pull a bandage taut between the hands (catkin-woman, dragonkin-woman, elf-woman)"
+ },
+ {
+  "id": "elf-woman/doctor",
+  "path": "poses.serious",
+  "new": "feet planted apart, her arms held a little out from her sides in a shielding stance, the satchel at her hip, a firm stubborn stare to the right",
+  "why": "three serious poses pull a bandage taut between the hands"
+ },
+ {
+  "id": "wolfkin-man/doctor",
+  "path": "poses.serious",
+  "new": "feet apart, pushing his spectacles up with the knuckle of the scalpel hand, the satchel at his hip, a cold stare to the right",
+  "why": "three serious poses hold a slim blade between two fingers at chest or eye height (elf-man, orc-man, wolfkin-man)"
+ },
+ {
+  "id": "orc-man/doctor",
+  "path": "poses.serious",
+  "new": "feet apart, the instrument roll snapped open over his forearm, his other hand hovering over it choosing an instrument, eyes narrowed to the right",
+  "why": "three serious poses hold a slim blade between two fingers at chest or eye height"
+ },
+ {
+  "id": "wolfkin-man/doctor",
+  "path": "poses.victory",
+  "new": "feet together, wiping the scalpel clean on a white cloth, the satchel at his hip, a cool look away and a tiny hidden smile",
+  "why": "his new serious takes the spectacles push"
+ },
+ {
+  "id": "human-man/doctor",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the satchel beside him with the scalpel in its strap, sorting one tin of sweets into little piles for his patients, a fussing smile",
+  "why": "same as dragonkin-man/doctor: sitting cross-legged folding a paper crane"
+ },
+ {
+  "id": "wolfkin-man/doctor",
+  "path": "poses.leisure",
+  "new": "sitting with one knee up, the satchel and scalpel beside him, reading one small worn novel, ears relaxed",
+  "why": "same as catkin-woman/doctor: stitching in a small embroidery hoop"
+ },
+ {
+  "id": "dragonkin-woman/doctor",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out and crossed at the ankle, leaning back on her hands, the needle tucked in her apron, the satchel beside her",
+   "a": "eyes shut, a long sigh",
+   "b": "one eye snapping open, a scolding look to the right"
+  },
+  "why": "three rests sit on the closed bag or satchel with the knees together (catkin-woman, dragonkin-woman, wolfkin-woman)"
+ },
+ {
+  "id": "wolfkin-woman/doctor",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling in seiza on her heels, the cane laid across her knees, the satchel beside her, holding one cup of black coffee",
+   "a": "a small sip",
+   "b": "the cup lowered, a cold calm sigh"
+  },
+  "why": "three rests sit on the closed bag or satchel with the knees together"
+ },
+ {
+  "id": "catkin-woman/doctor",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with her feet apart, the medical bag open at her feet, rolling one washed bandage into a tight roll against her hip",
+   "a": "rolling it up",
+   "b": "tucked into the bag, a gentle smile"
+  },
+  "why": "four works thread a needle held up to the eye (catkin-man, catkin-woman, dragonkin-woman, human-man)"
+ },
+ {
+  "id": "dragonkin-woman/doctor",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with her feet apart, the satchel at her hip, the needle in her apron, pouring one spoonful of medicine from one small brown bottle",
+   "a": "the bottle tipped onto the spoon",
+   "b": "the spoon held out to the right, a stern look"
+  },
+  "why": "four works thread a needle held up to the eye"
+ },
+ {
+  "id": "human-man/doctor",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, the satchel open at his hip with the scalpel in its strap, checking and packing bandage rolls into it",
+   "a": "one bandage roll held up, checked",
+   "b": "packed into the satchel, a worried sigh"
+  },
+  "why": "four works thread a needle held up to the eye"
+ },
+ {
+  "id": "human-man/alchemy",
+  "path": "poses.splash",
+  "new": "leaping backward across the panel from a purple explosion bursting behind him, smoke trailing off his shoulders, a glowing flask in each hand, a wild gleeful grin at the viewer",
+  "why": "same as dragonkin-woman/alchemy: a flask tipped to the lips for a drink"
+ },
+ {
+  "id": "catkin-man/alchemy",
+  "path": "poses.splash",
+  "new": "standing with one hip out and his nose raised, the brass-bound recipe book open on one palm, flicking its page with a claw, the green flask hooked at his belt, a sneer at the viewer",
+  "why": "same as wolfkin-man/alchemy: a glowing flask held up at eye level; six alchemy splashes hold a flask up"
+ },
+ {
+  "id": "dragonkin-woman/alchemy",
+  "path": "poses.idle",
+  "new": "standing with her feet apart, swaying a little, one flask dangling by its neck between two fingers at her hip, the belt of flasks at her hips, a dazed grin to the right",
+  "why": "three idles hold the flask at chest height with the other hand on the belt (dragonkin-man, dragonkin-woman, elf-man)"
+ },
+ {
+  "id": "elf-man/alchemy",
+  "path": "poses.idle",
+  "new": "feet apart, both hands folded before his waist cradling the bubbling flask, the vial belt across his chest, a polite smile to the right",
+  "why": "three idles hold the flask at chest height with the other hand on the belt"
+ },
+ {
+  "id": "catkin-woman/alchemy",
+  "path": "poses.windup",
+  "new": "crouched low, one glowing vial held down by her ankle ready to roll, the mortar under her other arm",
+  "why": "windup matched to the new rolled vial"
+ },
+ {
+  "id": "catkin-woman/alchemy",
+  "path": "poses.attack",
+  "new": "crouched low on the left, rolling one glowing vial along the ground to the right, it bursting into a cloud of green smoke at the end of the box, the mortar tucked under her other arm",
+  "why": "eleven attacks throw a flask that bursts in a cloud"
+ },
+ {
+  "id": "dragonkin-woman/alchemy",
+  "path": "poses.windup",
+  "new": "standing side-on with her feet apart, one flask tipped to her lips, cheeks puffed full, the belt of flasks at her hips",
+  "why": "windup matched to the new hiccup blast"
+ },
+ {
+  "id": "dragonkin-woman/alchemy",
+  "path": "poses.attack",
+  "new": "standing on the left, one huge hiccup after a gulp, a stream of pink bubbles blasting out to the right and popping in sparkles at the end of the box, the flask in her hand",
+  "why": "eleven attacks throw a flask that bursts in a cloud"
+ },
+ {
+  "id": "elf-man/alchemy",
+  "path": "poses.windup",
+  "new": "feet apart and side-on, the bubbling flask held at his chest, thumbing out its cork, the other hand raised to waft",
+  "why": "windup matched to the new wafted vapour"
+ },
+ {
+  "id": "elf-man/alchemy",
+  "path": "poses.attack",
+  "new": "standing on the left, the uncorked flask held out, its ruby vapour wafted to the right with a flick of his hand, a thin red mist snaking out to the end of the box",
+  "why": "eleven attacks throw a flask that bursts in a cloud"
+ },
+ {
+  "id": "elf-woman/alchemy",
+  "path": "poses.windup",
+  "new": "feet set apart, the open flask drawn back low by her hip, ready to fling its contents, a teasing smile",
+  "why": "windup matched to the new splash"
+ },
+ {
+  "id": "elf-woman/alchemy",
+  "path": "poses.attack",
+  "new": "a flick of the open flask to the right, a long arc of glowing green liquid splashing out and hissing where it lands at the end of the box",
+  "why": "eleven attacks throw a flask that bursts in a cloud"
+ },
+ {
+  "id": "human-woman/alchemy",
+  "path": "poses.windup",
+  "new": "feet set apart, one bubbling flask raised beside her head ready to smash down, the brass funnel in her other hand, cackling",
+  "why": "windup matched to the new ground smash"
+ },
+ {
+  "id": "human-woman/alchemy",
+  "path": "poses.attack",
+  "new": "smashing the bubbling flask on the ground in front of her boots, a wall of purple-green fire racing out to the right along the ground and ending inside the box",
+  "why": "eleven attacks throw a flask that bursts in a cloud"
+ },
+ {
+  "id": "orc-woman/alchemy",
+  "path": "poses.windup",
+  "new": "feet apart on the left, three vials from her bandolier juggled awkwardly at her chest, a flustered look",
+  "why": "windup matched to the new fumbled vials"
+ },
+ {
+  "id": "orc-woman/alchemy",
+  "path": "poses.attack",
+  "new": "fumbling on the left, three vials tumbling from her hands out to the right, bursting in a chain of three little blasts across the box",
+  "why": "eleven attacks throw a flask that bursts in a cloud"
+ },
+ {
+  "id": "wolfkin-man/alchemy",
+  "path": "poses.windup",
+  "new": "feet set apart, the azure flask held loose across his body at his opposite hip, the brass dropper in his other paw, eyes half-closed",
+  "why": "windup matched to the new no-look toss"
+ },
+ {
+  "id": "wolfkin-man/alchemy",
+  "path": "poses.attack",
+  "new": "a casual backhand toss of the azure flask to the right without looking, eyes closed, a blue blast bursting at the end of the box, the brass dropper in his other paw",
+  "why": "eleven attacks throw a flask that bursts in a cloud"
+ },
+ {
+  "id": "wolfkin-woman/alchemy",
+  "path": "poses.windup",
+  "new": "side-on with her feet apart, one tiny copper bottle uncorked at her lips, her fingertips at her mouth ready to blow a kiss",
+  "why": "windup matched to the new blown kiss"
+ },
+ {
+  "id": "wolfkin-woman/alchemy",
+  "path": "poses.attack",
+  "new": "standing on the left, blowing a kiss over the open copper bottle, a ribbon of poisonous purple-teal mist streaming out to the right and ending inside the box",
+  "why": "eleven attacks throw a flask that bursts in a cloud"
+ },
+ {
+  "id": "catkin-man/alchemy",
+  "path": "poses.serious",
+  "new": "feet apart, arms folded with the green flask in one paw, the recipe book under his arm, a cold sneer down his flat nose to the right",
+  "why": "eleven serious poses hold a flask or vial up at head or eye height"
+ },
+ {
+  "id": "catkin-woman/alchemy",
+  "path": "poses.serious",
+  "new": "crouched low, the mortar hugged to her chest, one glowing vial hidden behind her back, a sharp wary glare to the right",
+  "why": "eleven serious poses hold a flask or vial up at head or eye height"
+ },
+ {
+  "id": "elf-man/alchemy",
+  "path": "poses.serious",
+  "new": "feet apart, side-on, one ruby vial pinched behind his back, the bubbling flask held low at his hip, an unreadable smile to the right",
+  "why": "eleven serious poses hold a flask or vial up at head or eye height"
+ },
+ {
+  "id": "human-woman/alchemy",
+  "path": "poses.serious",
+  "new": "feet planted apart, one hand splayed over her face with one eye glinting between the fingers, the bubbling flask held out to the side, the grin gone",
+  "why": "eleven serious poses hold a flask or vial up at head or eye height"
+ },
+ {
+  "id": "orc-man/alchemy",
+  "path": "poses.serious",
+  "new": "feet planted, the brass ladle held up like a club in one fist, one vial in the other, the grin gone, a hard squint to the right",
+  "why": "eleven serious poses hold a flask or vial up at head or eye height"
+ },
+ {
+  "id": "wolfkin-man/alchemy",
+  "path": "poses.serious",
+  "new": "feet apart, arms folded, the brass dropper twirling in his fingers, the flasks on his bandolier, a cool narrow stare to the right",
+  "why": "eleven serious poses hold a flask or vial up at head or eye height"
+ },
+ {
+  "id": "human-man/alchemy",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, soot on his face, smoke puffing off his shoulders, both flasks raised at head height, laughing",
+  "why": "same as dragonkin-woman/alchemy: hiccupping bubbles"
+ },
+ {
+  "id": "human-woman/alchemy",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, the bubbling flask held out to the side, the other fist on her hip, head thrown back in a cackle",
+  "why": "three victories raise a flask in a toast (catkin-woman, elf-man, human-woman)"
+ },
+ {
+  "id": "wolfkin-man/alchemy",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the flasks on his bandolier, spinning the brass dropper round one finger, eyes half-closed, humming",
+  "why": "same as dragonkin-woman/alchemy: blowing one big bubble"
+ },
+ {
+  "id": "orc-woman/alchemy",
+  "path": "poses.leisure",
+  "new": "kneeling on her heels, the bandolier of vials across her chest, reading one thick reagent book open in her lap, a pencil in her teeth",
+  "why": "same as human-woman/alchemy: labelling one small vial"
+ },
+ {
+  "id": "dragonkin-woman/alchemy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out wide, leaning back on her hands, the belt of flasks at her hips",
+   "a": "a hiccup, one colourful bubble floating up",
+   "b": "giggling, eyes dazed"
+  },
+  "why": "same as dragonkin-man/alchemy: sitting cross-legged eating a sweet pastry; five rests sat cross-legged"
+ },
+ {
+  "id": "elf-man/alchemy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling in seiza, the bubbling flask beside him, sipping one cup of rose-petal tea",
+   "a": "a small sip",
+   "b": "a polite sigh"
+  },
+  "why": "five rests sit cross-legged"
+ },
+ {
+  "id": "wolfkin-man/alchemy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs stretched out and crossed at the ankle, leaning back on one paw, the flasks on his bandolier, the brass dropper beside him, biting into one lemon wedge",
+   "a": "a slow bite of the lemon",
+   "b": "chewing, not a whisker moving, a cool smirk"
+  },
+  "why": "five rests sit cross-legged"
+ },
+ {
+  "id": "dragonkin-man/alchemy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Alchemy",
+   "pose": "standing with his feet apart, the goggles pulled down, heating the bubbling flask over one small candle flame held in his other hand",
+   "a": "the flask held over the flame",
+   "b": "bubbling over, a pleased cough of smoke"
+  },
+  "why": "seven works pour or drip one vessel into another"
+ },
+ {
+  "id": "elf-man/alchemy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Alchemy",
+   "pose": "standing with his feet apart, the bubbling flask hooked on his belt, corking ruby vials one by one and slotting them back into the vial belt",
+   "a": "a cork pressed into a vial",
+   "b": "slotted back into the belt, a polite smile"
+  },
+  "why": "seven works pour or drip one vessel into another"
+ },
+ {
+  "id": "human-man/alchemy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Alchemy",
+   "pose": "standing with his feet apart, the smoking brass flask in one hand, testing a new brew on himself by gulping it from one glowing green flask",
+   "a": "the flask tipped up, gulping",
+   "b": "purple smoke puffing from his ears, a thumbs-up"
+  },
+  "why": "seven works pour or drip one vessel into another"
+ },
+ {
+  "id": "elf-woman/alchemy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Alchemy",
+   "pose": "standing with her feet apart, the mortar and pestle hooked at her apron, holding the poison flask up to the light and swirling it, counting the swirls",
+   "a": "the flask swirled",
+   "b": "held still, a teasing smile at its colour"
+  },
+  "why": "same as catkin-woman/alchemy: grinding herbs in a mortar"
+ },
+ {
+  "id": "wolfkin-woman/alchemy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Alchemy",
+   "pose": "standing with her feet apart, the chatelaine at her hip, crushing one flower petal between her gloved fingers over a tiny open copper bottle",
+   "a": "the petal crushed",
+   "b": "one drop squeezed in, a sly smile"
+  },
+  "why": "seven works pour or drip one vessel into another"
+ },
+ {
+  "id": "human-woman/beast-form",
+  "path": "poses.splash",
+  "new": "two-in-one: she crouches front and center on one knee, one hand on the ground, the morningstar held back, a dangerous half-smile at the viewer; behind her, mirroring her crouch, her she-werewolf form crouches a head taller",
+  "why": "three splashes stand front and center on wide-planted feet (human-woman, orc-man, elf-woman)"
+ },
+ {
+  "id": "human-woman/beast-form",
+  "path": "posture",
+  "new": "crouching",
+  "why": "the new splash crouches"
+ },
+ {
+  "id": "orc-man/beast-form",
+  "path": "poses.idle",
+  "new": "a hunched heavy stance on wide bare feet, arms hanging loose with the fists clenched low, head lowered, steam puffing from his nostrils, red eyes glaring to the right",
+  "why": "three idles raise both fists in a fighter's or boxer's guard (elf-man, human-man, orc-man)"
+ },
+ {
+  "id": "elf-woman/beast-form",
+  "path": "poses.attack",
+  "new": "fully changed into the antlered Wild Hunt beast, still in her half-plate, no taller than in box 13, whirling on one foot, both hatchets sweeping out to the right in a ring of green trails inside the box",
+  "why": "four attacks are the same long low lunge to the right (elf-man, elf-woman, human-man, human-woman)"
+ },
+ {
+  "id": "human-woman/beast-form",
+  "path": "poses.windup",
+  "new": "the change under way into the werewolf: crouched low on wide feet, the morningstar raised beside her head, black fur rippling up her arms, her fingers lengthening into hooked claws, a wolf muzzle pushing out, eyes burning amber",
+  "why": "windup matched to the new overhead smash"
+ },
+ {
+  "id": "human-woman/beast-form",
+  "path": "poses.attack",
+  "new": "fully changed into the black she-werewolf, still in her halter and tabard skirt, no taller than in box 13, bringing the morningstar down overhead to the right, dust bursting inside the box, jaws open in a howl",
+  "why": "four attacks are the same long low lunge to the right"
+ },
+ {
+  "id": "elf-man/beast-form",
+  "path": "poses.serious",
+  "new": "feet bouncing apart, one fist pounded into his other palm, his eyes glowing green, the wild grin gone hard to the right",
+  "why": "five serious poses lower the head; his matched orc-man's head-down charge with fists clenched low"
+ },
+ {
+  "id": "elf-woman/beast-form",
+  "path": "poses.serious",
+  "new": "feet apart, utterly still, both hatchets crossed before her chest, the green eyes glowing through her black hair, staring to the right",
+  "why": "five serious poses lower the head"
+ },
+ {
+  "id": "human-man/beast-form",
+  "path": "poses.serious",
+  "new": "feet planted wide, rolling his huge shoulders, claws starting to push from his fingertips, eyes burning gold, a dark grin to the right",
+  "why": "five serious poses lower the head"
+ },
+ {
+  "id": "human-woman/beast-form",
+  "path": "poses.serious",
+  "new": "feet planted apart, the morningstar's spiked head swung slowly in a small circle by her knee, a low growl, amber eyes glaring to the right through her hair",
+  "why": "five serious poses lower the head"
+ },
+ {
+  "id": "human-man/beast-form",
+  "path": "poses.victory",
+  "new": "standing tall on planted feet, still half-changed with the curled horns and gold eyes showing, both arms flexed at head height, a cocky grin",
+  "why": "four victories roar or howl with the head thrown back (elf-man, human-man, human-woman, orc-man)"
+ },
+ {
+  "id": "human-woman/beast-form",
+  "path": "poses.victory",
+  "new": "standing on planted feet, half-changed with black wolf ears and amber eyes still showing, the morningstar resting head-down by her boot, wiping her mouth with the back of her wrist, a dangerous satisfied smile",
+  "why": "four victories roar or howl with the head thrown back"
+ },
+ {
+  "id": "elf-woman/beast-form",
+  "path": "poses.leisure",
+  "new": "standing with her ankles crossed, both hatchets hanging at her belt, reading one small book of courtly poetry, a polite courtly smile",
+  "why": "same as orc-woman/beast-form: stitching with a needle held up"
+ },
+ {
+  "id": "human-man/beast-form",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one leg stretched out and the other knee up, scratching behind his ear with one hand",
+   "a": "scratching, eyes half-closed, a lazy grin",
+   "b": "a contented sigh"
+  },
+  "why": "same as elf-man/beast-form: sitting with the knees up and the forearms on them, panting to catch the breath"
+ }
+]

@@ -1,0 +1,529 @@
+# orc-woman: every pose slot, all 45 rows
+
+## splash
+
+- `two-handed-heavy` (Orc warmaul warlady): a mocking courtly curtsy with one foot slid behind the other, the warmaul's spiked head resting on the ground at her side, her free palm held out to the viewer inviting a plea, a gloating smile
+- `two-handed-graceful` (Orc swordmistress): a calm low stance with her feet wide, the nagamaki trailing point-down behind her along the panel's diagonal in one hand, the other hand at her cheek, a teasing half-lidded smile at the viewer
+- `polearm` (Orc lancer heiress): standing with her feet apart, the boar spear planted upright in one hand, a long scroll of her own titles unrolling from her other hand down to her boots, chin raised, a haughty smile at the viewer
+- `weapon-and-shield` (Orc shield-maiden): standing square on wide-planted feet, arms folded over the burgundy tabard, the kite shield planted on its point before her shins, the arming sword stuck point-down beside it, a calm level stare at the viewer
+- `dual-wield` (Orc crescent-blade princess): mid-spin on one booted heel, the two crescent-moon blades held out wide at both sides in a gleaming circle, the black fur mantle swirling, a disdainful sidelong look at the viewer
+- `single-weapon` (Orc duelist): a cool, still flamingo stance on one boot with the other knee raised, the scimitar extended out to the side at shoulder height, the emerald half-cape fluttering, one eyebrow raised at the viewer
+- `unarmed` (Orc arena queen): a deep wrestler's crouch with her feet wide and knees bent, both arms spread wide with her wrapped hands open, grinning hungrily at the viewer as if daring a grapple
+- `beast-form` (Orc ember-demon giantess): two-in-one: front and center she stands with her feet together, the spiked greatclub held head-down before her, a shy apologetic smile at the viewer; behind her the ember demon mirrors her pose inside the panel
+- `unorthodox-melee` (Orc frying-pan tavernkeeper): the follow-through of a big swing, the frying pan just swung up beside her head with a ringing clang star, her other hand on her hip, one boot forward, a warm knowing smile at the viewer
+- `bow` (Orc steppe horse-archer): striding forward across the panel with her body twisted back, the bow at full draw aimed behind her, her face turned to the viewer with a cocky grin over the arrow
+- `crossbow` (Orc crossbow sniper): pressing one bolt to her lips in a solemn goodbye kiss, her feet apart, the crossbow held upright against her chest in her other arm, narrow eyes on the viewer over the bolt
+- `throwing` (Orc javelin champion): laughing at the viewer with one javelin laid across the back of her neck and both wrists hooked over it, her feet planted apart, the other javelins in the quiver on her back
+- `firearm` (Orc blunderbuss quartermaster): leaning back on one hip with her feet apart, the blunderbuss propped muzzle-up on her hip, her other thumb jabbed at its brass muzzle as her negotiator, a crooked grin at the viewer
+- `unorthodox-ranged` (Orc whaler harpooneer): mid-step across the panel telling the sea-serpent tale, both arms flung wide to show its size, the harpoon in one fist, the coiled line swinging, a booming grin at the viewer
+- `fire-magic` (Orc pyromancer): posed with her feet crossed at the ankle, a small sealed note held up in one hand catching fire at its corner, the ember orb glowing over her other palm, a sultry smirk at the viewer
+- `frost-magic` (Orc ice witch): standing straight with her heels together, one gloved finger raised in a scolding tut, the other hand pushing up her spectacles, the ring of ice shards circling her, a prim look down her nose at the viewer
+- `lightning-magic` (Orc storm witch): standing with her hip popped and one knee bent in, a sideways peace sign beside one eye, the storm-glass orb crackling with lightning in her other hand, a wild toothy grin at the viewer
+- `dark-magic` (Orc dark reaper): floating just off the ground with her legs together, the scythe-bladed staff upright behind her, one hand clasped lovingly to her cheek, magenta smoke curling, a sweet fixed smile at the viewer
+- `elemental-magic` (Orc rune battle-mage): a wide martial stance with her feet apart, one fist punched out to the side with its rune bracer spitting a jet of fire, the other bracer trailing water, a determined sooty grin at the viewer
+- `blood-magic` (Orc blood-horn war-witch): standing tall with her feet apart, the bone knife laid flat across both palms before her chest, red runes wheeling round her waist, three blood spears hanging upright behind her, a grave stare at the viewer
+- `unorthodox-magic` (Orc living-tattoo witch): arms folded tight with one hip out and her feet apart, a flustered scowl at the viewer, while a small glowing ink wolf peels off her tattooed shoulder and waves a paw at the viewer
+- `fae` (Orc toadstool fae-bargainer): up on tiptoe with one foot hooked behind the other, the glass sword laid flat on her open palm like a prize, a finger of her other hand at her lips, a sly merry smile at the viewer
+- `holy` (Orc battle priestess): standing side-on with one heel lifted, the gold-bound tome hugged to her chest, her flushed scowl turned to the viewer, her free hand flung out shooting a burst of radiant light, the halo flaring behind her head
+- `spirit-nature` (Orc lusty bone-reader shaman): a swaying hip-roll dance on her bare feet, the tusk-topped staff held out to the side, the carved spirit bones tossed up from her fist, the glowing spirit serpent coiling round her hips, winking at the viewer
+- `faith` (Orc relic-bearer): one heel kicked up behind her, the reliquary box swung round on its strap and kissed on its lid for luck, the iron-shod staff planted upright in her other hand, eyes closed, a devoted grin
+- `draconic` (Orc dragon-chosen heir): hip cocked with one boot forward, the dragon-bone war fan open over her mouth, its wings of red flame flaring out to the sides, her eyes smiling haughtily at the viewer over it
+- `animal-companion` (Orc beastmaster): kneeling on one knee with one arm around the big striped tiger's neck, her cheek against its ruff, the tiger crouched beside her facing the viewer, a faint shy smile at the viewer
+- `unorthodox-spirit` (Orc war-spirit drummer): a wide power stance on bare feet, one fist raised at head height mid-beat, the other hand on the war drum at her hip, ghostly green fists bursting round her, shouting for joy at the viewer
+- `nature` (Orc druid): hugging one giant pumpkin against her hip with her feet apart, the trowel waved in her other hand, the flower basket hooked on that arm, a beaming open-mouthed smile at the viewer
+- `athletics` (Orc river-swimmer): pushing off with the long river pole planted at an angle, leaning far out from it on one bare foot, the tow-rope coiled across her body, dripping wet, a bright grin at the viewer
+- `mining` (Orc mine foreman): one boot stamped forward, the open pay ledger held out toward the viewer in one hand, a finger of the other jabbing at a docked wage, the pickaxe slung across her back, a deep scowl, the oilskin coat flaring
+- `cooking` (Orc camp cook): down on one knee with the rolling pin hugged dreamily to her chest, the bread basket beside her knee with a love note peeking from one loaf, her face to the viewer, eyes gazing off
+- `crafting` (Orc tinkerer): up on the toes of one foot, the hand drill held up beside her face like a trophy, the jeweller's loupe over one eye, gears and springs tumbling from her other hand, an excited grin at the viewer
+- `tailoring` (Orc couturier): leaning forward from the hips with her feet apart, the silver shears dangling open from one finger, the other hand flicking a dismissive little wave, a sneering smirk at the viewer
+- `survival` (Orc castaway): bare feet apart, one coconut with a face drawn on it held up cheek to cheek with hers, the fishing spear planted upright in her other hand, the hatchet in her rope belt, a sunny squinting grin at the viewer
+- `artistry` (Orc marble sculptor): crouched on her heels with her knees wide, squinting at the viewer past the chisel held out at arm's length like a painter's measure, the mallet resting on her knee, a gruff critical squint
+- `negotiation` (Orc smuggler queen): leaning back on her hip with one boot raised forward, drawing the dagger from its boot top in one hand, the smuggler's ledger tucked under her other arm, a sly charming smile at the viewer
+- `leadership` (Orc war-chief): blowing a long call on the bronze-banded war horn, her feet planted apart, her other hand gripping the banner pole planted upright beside her, the saffron banner streaming out across the panel
+- `intimidation` (Orc enforcer): looming tall and bent forward a little from the hips, the spiked flail hanging from one fist with its ball by her boot, the other hand holding out one wrapped sweet toward the viewer, a heavy-lidded stare
+- `lore` (Orc star-reader): arms flung wide as she floats on her toes a hand's width off the ground, the crystal-tipped pointer glittering in one hand, the star chart streaming from the other, a smug superior smirk at the viewer
+- `smithing` (Orc blacksmith): blowing gently on a little glowing copper charm held up in the tongs beside her face, crouched on her heels with her knees apart, the forge hammer resting across her knees, a doting smile at the viewer
+- `roguery` (Orc phantom thief): a silent theatrical bow with one leg crossed behind the other, one stiletto held up between two fingers, the fat stolen purse dangling from her other hand, a sly crooked grin at the viewer
+- `animal-handling` (Orc highland drover): balanced back on one bent knee like a bull rider, one arm flung up at head height, the herding crook in her other hand with the feed bucket swinging from its hook, a big open laugh at the viewer
+- `doctor` (Orc field nurse): the head tilted with a vacant sunny smile at the viewer, one heel kicked up behind her, a finger at her lips, the satchel at her hip spilling a long trail of bandages
+- `alchemy` (Orc alchemist): stumbling forward on one heel mid-step, three vials flying from her bandolier in an arc, one hand reaching after them, the smock-coat flaring, a flustered sidelong glance at the viewer
+
+## idle
+
+- `two-handed-heavy` (Orc warmaul warlady): feet set apart, the warmaul gripped just under its spiked head, the haft hanging down along her leg, her other palm held up to the right in a courteous invitation, a gloating smile
+- `two-handed-graceful` (Orc swordmistress): standing relaxed with her feet apart, the nagamaki's blade resting upright against her right shoulder, its long grip held at her hip in her right hand, her left hand tucked in her sash, a serene smile to the right
+- `polearm` (Orc lancer heiress): standing with her heels together and one hip out, the boar spear held upright in front of her with both hands stacked on the shaft at chin height, its butt between her boots, chin raised to the right
+- `weapon-and-shield` (Orc shield-maiden): standing square with her feet apart, the kite shield resting on its point against her front leg with one hand on its rim, the arming sword held upright at her side, a level stare to the right
+- `dual-wield` (Orc crescent-blade princess): standing tall with her weight on her back foot, both crescent blades hooked together on her gold belt, one hand resting on them, the other on her hip, chin raised, a disdainful look to the right
+- `single-weapon` (Orc duelist): standing side-on with her feet apart, the scimitar held low and loose point-down at her hip, the other hand behind her back, a cool stare to the right
+- `unarmed` (Orc arena queen): a bouncing wrestler's stance with her feet apart and knees bent, both wrapped hands open and forward at chest height, a confident smirk to the right
+- `beast-form` (Orc ember-demon giantess): standing with her feet apart and her shoulders hunched shyly, the greatclub held upright at her side with its spiked head on the ground, a shy apologetic smile to the right
+- `unorthodox-melee` (Orc frying-pan tavernkeeper): standing with her weight on one hip, the frying pan held up flat on her palm like a serving tray at shoulder height, the other hand on her hip, a knowing smile to the right
+- `bow` (Orc steppe horse-archer): knees bent and bouncing as if in the saddle, feet apart, the bow held up before her chest with an arrow nocked and pointed up, her right hand at the string, a bright grin
+- `crossbow` (Orc crossbow sniper): standing with her feet apart, the crossbow hanging muzzle-down from one hand by its stock, the other thumb hooked in her bolt harness, a narrow-eyed look to the right
+- `throwing` (Orc javelin champion): standing with her feet apart, one javelin held upright at her side, the other javelins in the quiver on her back, a cocky grin to the right
+- `firearm` (Orc blunderbuss quartermaster): standing with her feet apart, the blunderbuss resting muzzle-down against her boot under one hand on its grip, the other hand on her hip, a crooked grin to the right
+- `unorthodox-ranged` (Orc whaler harpooneer): standing with her feet apart, the harpoon held upright in one hand with its butt beside her boot, the coiled line looped on her rope belt, a booming grin to the right
+- `fire-magic` (Orc pyromancer): standing with her weight on one hip, the ember orb hovering by her shoulder on its own, one hand on her hip, the other holding a sealed note between two fingers, a sultry smirk to the right
+- `frost-magic` (Orc ice witch): standing with her heels together and her back straight, gloved hands folded at her waist, the ring of ice shards circling her slowly, a prim look to the right
+- `lightning-magic` (Orc storm witch): standing with her feet apart and her hip popped, tossing the storm-glass orb up and down in one hand at chest height, sparks fizzing, a mischievous grin to the right
+- `dark-magic` (Orc dark reaper): standing with her feet together, the scythe-bladed staff held upright at her side in one hand, magenta smoke curling at its blade, a sweet fixed smile to the right
+- `elemental-magic` (Orc rune battle-mage): a ready martial stance with her feet apart, both fists raised at chest height, the rune bracers glowing faintly, a determined grin to the right
+- `blood-magic` (Orc blood-horn war-witch): standing with her feet apart, the bone knife held point-down in one hand, the other hand open at her side with small red runes circling the wrist, a hard stare to the right
+- `unorthodox-magic` (Orc living-tattoo witch): standing with her feet apart and both fists balled at her sides, the glowing tattoos on one forearm forming a small ink blade along it, a flustered scowl to the right
+- `fae` (Orc toadstool fae-bargainer): standing with her weight on one foot, the glass sword held point-down at her side and twirled lazily in her fingers, a sly smile to the right
+- `holy` (Orc battle priestess): standing with her feet apart, the gold-bound tome held open in one hand at chest height and glowing, the other hand on her hip, a prickly frown to the right, a faint halo behind her head
+- `spirit-nature` (Orc lusty bone-reader shaman): standing with her weight on one hip, the tusk-topped staff upright in one hand, rattling the spirit bones in her other fist, the glowing spirit serpent coiled round her hips, a knowing grin to the right
+- `faith` (Orc relic-bearer): standing with her feet apart, the iron-shod staff held upright in one hand, the reliquary strapped across her back, a fierce devoted grin to the right
+- `draconic` (Orc dragon-chosen heir): standing with her weight on one hip, the dragon-bone war fan closed and tapping her open palm at waist height, a haughty smirk to the right
+- `animal-companion` (Orc beastmaster): standing with her feet apart, one hand resting on the head of the big striped tiger sitting close at her side facing right, its head at her hip, a guarded look to the right
+- `unorthodox-spirit` (Orc war-spirit drummer): standing with her feet apart and bouncing, the war drum on its strap at her hip, one hand tapping it, small green skull-shaped wisps drifting up, a huge grin to the right
+- `nature` (Orc druid): standing with her feet apart, the trowel held point-up in one hand like a little sword, the flower basket hooked on her other arm, a beaming smile to the right
+- `athletics` (Orc river-swimmer): standing with her bare feet apart, the river pole held upright in one hand beside her, the tow-rope coiled across her body, dripping, a bright grin to the right
+- `mining` (Orc mine foreman): standing with her feet apart, the pickaxe slung upright on her back, the pay ledger open in one hand at chest height, the other thumb flicking its pages, a deep scowl to the right
+- `cooking` (Orc camp cook): standing with her feet apart, the rolling pin held in one hand like a club at her side, the bread basket on her other arm, a soft dreamy smile to the right
+- `crafting` (Orc tinkerer): standing with her feet apart, cranking the hand drill idly at chest height in one hand, the other hand on her tool belt, an excited grin to the right
+- `tailoring` (Orc couturier): standing with her weight on one hip, the closed silver shears tapped against her open palm, the pincushion on her wrist, an appraising look down her nose to the right
+- `survival` (Orc castaway): standing with her bare feet apart, the fishing spear held upright in one hand, the hatchet tucked in her rope belt, a sunny squinting grin to the right
+- `artistry` (Orc marble sculptor): standing with her feet apart, the mallet in one hand and the chisel in the other held at chest height, a gruff squint to the right
+- `negotiation` (Orc smuggler queen): standing with her weight on one hip, the dagger held loosely point-down in one hand, the ledger tucked under her other arm, a sly charming smile to the right
+- `leadership` (Orc war-chief): standing with her feet apart, the shoulder-high banner pole held upright in one hand with its banner furled close round it, the war horn at her hip, a solemn gaze to the right
+- `intimidation` (Orc enforcer): standing heavy with her feet apart, the flail's handle in one fist with the spiked ball hanging by her boot, the sweets pouch on her belt, a looming stare to the right
+- `lore` (Orc star-reader): standing with her feet crossed at the ankle, the crystal-tipped pointer held upright like a wand in one hand, the rolled star chart under her arm, a smug smirk to the right
+- `smithing` (Orc blacksmith): standing with her feet apart, the forge hammer hanging from one hand, the tongs holding one little glowing copper charm up at chest height in the other, a warm doting smile to the right
+- `roguery` (Orc phantom thief): standing light on her toes with her feet apart, a stiletto in reverse grip in each hand at her hips, the stolen purse tied at her hip, a sly grin to the right
+- `animal-handling` (Orc highland drover): standing with her feet apart, the herding crook held angled forward in one fist with the feed bucket hanging from its hook, the other fist on her hip, a big laugh to the right
+- `doctor` (Orc field nurse): standing with her feet together, the satchel hanging at her hip with one hand resting on it, the head tilted, a vacant sunny smile to the right
+- `alchemy` (Orc alchemist): standing with her feet apart, one bubbling vial held up from her bandolier at chest height, sniffing it, a reserved sidelong glance to the right
+
+## windup
+
+- `two-handed-heavy` (Orc warmaul warlady): feet planted wide, torso twisted away, the warmaul drawn back low behind her hip in both hands with its spiked head angled down, smiling
+- `two-handed-graceful` (Orc swordmistress): a deep stance with her feet wide, the nagamaki drawn back low behind her in both hands, the blade angled down, eyes calm and half-lidded
+- `polearm` (Orc lancer heiress): feet set apart, the boar spear drawn back at her hip in both hands, the gilt blade angled up behind her, ready to thrust, chin raised
+- `weapon-and-shield` (Orc shield-maiden): feet braced, the kite shield held forward on her arm, the arming sword drawn back beside her head, ready to chop down past the shield
+- `dual-wield` (Orc crescent-blade princess): crouched with her feet apart, both crescent blades crossed low before her hips, the body coiled to spin out
+- `single-weapon` (Orc duelist): feet apart and sinking low, the scimitar drawn back across her body to her opposite hip, edge out, eyes level
+- `unarmed` (Orc arena queen): crouched low on wide feet, both arms drawn back with the wrapped hands open, ready to lunge for a grab
+- `beast-form` (Orc ember-demon giantess): the change into the ember demon under way: crouched on wide feet, the greatclub drawn back low at her hip, her arms blackening into obsidian hide with glowing ember veins, curling horns breaking from her brow
+- `unorthodox-melee` (Orc frying-pan tavernkeeper): feet apart, torso turned away, the frying pan drawn back behind her hip in one hand, ready for a backhand swing
+- `bow` (Orc steppe horse-archer): feet apart, side-on to the right, the bow raised before her and the string half-drawn to her chin, one eye squinting
+- `crossbow` (Orc crossbow sniper): standing side-on with her feet wide, the crossbow coming up to her shoulder with a bolt loaded, angled down-right, one eye narrowing
+- `throwing` (Orc javelin champion): a side-on run-up stance with her feet wide, one javelin drawn back by her ear at an upward angle, the free arm pointing right
+- `firearm` (Orc blunderbuss quartermaster): a wide braced stance, the blunderbuss lowered to her hip in both hands, the brass muzzle angled down-right
+- `unorthodox-ranged` (Orc whaler harpooneer): feet wide and side-on, the harpoon drawn back by her ear at an upward angle, the coiled line held in her other hand
+- `fire-magic` (Orc pyromancer): feet apart, the ember orb pulled back to her hip in one cupped hand, swelling with fire
+- `frost-magic` (Orc ice witch): feet apart, one gloved hand drawn back by her shoulder, the ice shards gathering into a tight spinning ring around it
+- `lightning-magic` (Orc storm witch): feet apart and knees bent, the storm-glass orb drawn back to her hip in both hands, lightning crackling up her arms
+- `dark-magic` (Orc dark reaper): feet apart, the scythe-bladed staff drawn back low behind her in both hands and angled down, the blade trailing magenta smoke
+- `elemental-magic` (Orc rune battle-mage): crouched with her feet wide, both fists drawn back to one hip, the four runes on her bracers flaring fire, water, stone and wind
+- `blood-magic` (Orc blood-horn war-witch): feet apart, the bone knife drawn back at her hip, the other palm raised at chest height, her blood gathering into three red spearheads
+- `unorthodox-magic` (Orc living-tattoo witch): crouched with her feet apart, one arm drawn back, the glowing blue tattoos on it peeling off into a coiled ink beast
+- `fae` (Orc toadstool fae-bargainer): feet apart, the glass sword drawn back by her hip, small red toadstools sprouting round her slippers
+- `holy` (Orc battle priestess): feet apart, the gold-bound tome snapped open toward the right in both hands, light gathering on its pages, eyes squeezed shut
+- `spirit-nature` (Orc lusty bone-reader shaman): feet apart, the tusk-topped staff thrust forward, the spirit serpent rearing back from her hips with its mouth open, ready to strike
+- `faith` (Orc relic-bearer): feet wide, the iron-shod staff drawn back low in both hands and angled down behind her, the reliquary on her back glowing faintly
+- `draconic` (Orc dragon-chosen heir): feet apart, the war fan drawn back across her body to her opposite hip, half open, red flame flickering on its ribs
+- `animal-companion` (Orc beastmaster): crouched low with her feet apart, one hand pointing right, the striped tiger crouched beside her legs, ready to pounce
+- `unorthodox-spirit` (Orc war-spirit drummer): feet wide and knees bent, both hands lifted to head height above the war drum at her hip, ghostly green fists forming beside her, ready to pound it
+- `nature` (Orc druid): feet apart, the trowel drawn back at her hip, green vines curling up from the ground round her bare feet, the flower basket on her arm
+- `athletics` (Orc river-swimmer): feet wide, the river pole drawn back low in both hands and angled down behind her, the tow-rope coiled across her body, ready to jab
+- `mining` (Orc mine foreman): feet wide, the pickaxe pulled back level at her hip in both hands with its point aimed right, the coat swinging behind her
+- `cooking` (Orc camp cook): feet apart, the rolling pin drawn back by her hip, the bread basket on her other arm, the dreamy look suddenly firm
+- `crafting` (Orc tinkerer): feet apart, the hand drill aimed to the right at arm's length like a pistol, cranking it fast, sparks spitting from the bit
+- `tailoring` (Orc couturier): standing on one heeled boot, the other knee drawn up at her waist ready to kick, the silver shears opened in one raised hand
+- `survival` (Orc castaway): feet wide, the fishing spear drawn back beside her ear at an upward angle, the hatchet in her rope belt
+- `artistry` (Orc marble sculptor): feet apart, the mallet drawn back beside her head, the chisel held out forward in her other hand
+- `negotiation` (Orc smuggler queen): feet apart, the dagger flipped to a throwing grip and drawn back beside her ear, the ledger under her other arm
+- `leadership` (Orc war-chief): feet wide, the banner pole drawn back low in both hands and angled down behind her, the banner furled, the war horn at her hip
+- `intimidation` (Orc enforcer): feet wide, the spiked flail's ball hanging low behind her heel, ready to swing up
+- `lore` (Orc star-reader): feet apart, the pointer drawn back by her hip with its crystal glowing, the rolled star chart tucked under her other arm
+- `smithing` (Orc blacksmith): feet apart, turned away to the left on one boot, the forge hammer held back low behind her, the tongs in her other hand
+- `roguery` (Orc phantom thief): crouched low with her feet apart, both stilettos drawn back past her hips, ready to dart
+- `animal-handling` (Orc highland drover): feet wide, the feed bucket swung back low behind her by its handle, the herding crook in her other hand
+- `doctor` (Orc field nurse): feet apart, one arm drawn back with a small corked tincture bottle pulled from the satchel at her hip, ready to throw
+- `alchemy` (Orc alchemist): feet apart on the left, three vials from her bandolier juggled awkwardly at her chest, a flustered look
+
+## attack
+
+- `two-handed-heavy` (Orc warmaul warlady): a huge rising swing of the warmaul to the right from her wide-planted feet, the spiked head sweeping up at full reach in a crescent of motion lines ending inside the box, tusks bared in a smile
+- `two-handed-graceful` (Orc swordmistress): a long low sweep to the right at ankle height, sinking onto her bent front knee, the nagamaki at full reach in both hands, a thin silver trail skimming the ground inside the box, serene
+- `polearm` (Orc lancer heiress): a full charging lunge to the right, the boar spear thrust level at full reach in both hands, the gilt blade leading a gleaming streak that ends inside the box
+- `weapon-and-shield` (Orc shield-maiden): a heavy diagonal chop to the right, stepping in behind the kite shield, the arming sword swung down at full reach, a bright arc ending inside the box
+- `dual-wield` (Orc crescent-blade princess): a spinning twin slash to the right, stepping through, both crescent blades swept out at full reach, two curved golden arcs crossing and ending inside the box
+- `single-weapon` (Orc duelist): a fast rising backhand slash to the right, stepping forward on one boot, the scimitar swept up at full reach, a thin emerald arc ending inside the box, her face flat
+- `unarmed` (Orc arena queen): a diving shoulder tackle to the right, her body driving low and long, both wrapped arms reaching out at full reach to grab, a burst of impact lines ending inside the box
+- `beast-form` (Orc ember-demon giantess): fully changed into the ember demon and no taller than in box 13, a huge level swing of the spiked greatclub to the right at full reach, ember sparks trailing in an arc that ends inside the box
+- `unorthodox-melee` (Orc frying-pan tavernkeeper): a big backhand swing of the frying pan to the right, stepping in, the pan at full reach, a ringing burst of clang stars at the end of the swing inside the box
+- `bow` (Orc steppe horse-archer): a quick triple shot to the right, side-on with her feet wide, the bow at full draw, three arrows streaking out in a narrow fan and ending inside the box
+- `crossbow` (Orc crossbow sniper): standing braced side-on with her feet wide, the crossbow aimed level to the right at her shoulder, one bolt shooting out with a thin spiral of air ending inside the box
+- `throwing` (Orc javelin champion): a full javelin throw to the right, her front leg braced, the arm whipped through, one javelin flying out level with a speed trail and ending inside the box
+- `firearm` (Orc blunderbuss quartermaster): braced on wide feet, the blunderbuss fired from the hip to the right, a big flare of fire and a cone of shot and smoke ending inside the box, rocking back on her rear foot
+- `unorthodox-ranged` (Orc whaler harpooneer): a mighty harpoon throw to the right, her front leg braced, the harpoon flying out level with its line uncoiling behind it, the barbed head ending inside the box
+- `fire-magic` (Orc pyromancer): standing on the left with her feet apart, one arm thrust out to the right, the ember orb hurled out and bursting into a rolling wave of flame that ends inside the box
+- `frost-magic` (Orc ice witch): standing on the left with her feet apart, one gloved hand flung out to the right like a slap, the ice shards shooting out in a row and ending inside the box in a burst of frost
+- `lightning-magic` (Orc storm witch): a two-handed thrust to the right from a wide stance, the storm-glass orb held out at arm's length, a jagged lightning bolt forking out and ending inside the box
+- `dark-magic` (Orc dark reaper): a long reaping sweep to the right, stepping forward, the scythe-bladed staff swung level at full reach, a curved magenta smoke trail ending inside the box
+- `elemental-magic` (Orc rune battle-mage): a two-fisted push to the right from a wide stance, the rune bracers blasting a braided jet of fire, water, stone and wind that ends inside the box
+- `blood-magic` (Orc blood-horn war-witch): standing on the left with her feet apart, the bone knife swept out to the right, three red blood spears launching from her palm in a line and ending inside the box
+- `unorthodox-magic` (Orc living-tattoo witch): standing on the left with her feet apart, one arm flung out to the right, a glowing blue ink wolf leaping off her tattoos and lunging to the right, ending inside the box
+- `fae` (Orc toadstool fae-bargainer): a light thrust of the glass sword to the right on a long lunge, a ring of red toadstools bursting up from the ground at the end of her reach, inside the box
+- `holy` (Orc battle priestess): standing on the left with her feet apart, the gold-bound tome thrust out to the right, a blinding flare of radiant light bursting out in a cone that ends inside the box
+- `spirit-nature` (Orc lusty bone-reader shaman): standing on the left with her feet apart, the tusk-topped staff pointed to the right, the glowing green spirit serpent lunging out from her hips at full length, jaws open, ending inside the box
+- `faith` (Orc relic-bearer): a big two-handed thrust of the iron-shod staff to the right, the reliquary on her back blazing gold, a shining burst at the staff's tip ending inside the box
+- `draconic` (Orc dragon-chosen heir): a sweeping backhand of the war fan to the right from a wide stance, snapping it open into two wings of red flame that blast out and end inside the box
+- `animal-companion` (Orc beastmaster): standing on the left with one arm swept out to the right in command, the big striped tiger pouncing out to the right at full length, claws out, ending inside the box
+- `unorthodox-spirit` (Orc war-spirit drummer): standing on the left with her feet wide, slamming the war drum at her hip, a volley of ghostly green war-spirit fists punching out to the right in a rolling ring of force, ending inside the box
+- `nature` (Orc druid): a big underhand toss to the right from a wide stance, seeds flung from the basket on her arm sprouting mid-air into thorny vines that end inside the box, the trowel in her other hand
+- `athletics` (Orc river-swimmer): a long two-handed jab of the river pole to the right at full reach, water spraying off its tip and ending inside the box, the tow-rope coil bouncing on her body
+- `mining` (Orc mine foreman): stepping in on her front boot, driving the pickaxe point-first to the right in both hands like a spear, the oilskin coat flaring, a burst of rock chips at the point inside the box
+- `cooking` (Orc camp cook): a big swing of the rolling pin to the right, stepping in, the pin at full reach, a puff of flour bursting off it and ending inside the box, the bread basket on her other arm
+- `crafting` (Orc tinkerer): feet apart on the left, the hand drill aimed to the right like a pistol, its bit shooting off in a spinning streak of sparks that ends inside the box
+- `tailoring` (Orc couturier): a sharp high kick of her heeled boot to the right at waist height, the silver shears snipping open in her raised hand, a ribbon of cut silk fluttering away inside the box
+- `survival` (Orc castaway): a long thrusting jab of the fishing spear to the right at full reach, a spray of sand kicked up behind her, the hatchet in her rope belt, the spear point ending inside the box
+- `artistry` (Orc marble sculptor): a big backhand swing of the heavy mallet to the right at full reach, a cloud of marble dust and chips flying off and ending inside the box, the chisel in her other hand
+- `negotiation` (Orc smuggler queen): a flick throw of the dagger to the right, one arm snapped out, the dagger spinning away with a glinting trail ending inside the box, the ledger under her other arm
+- `leadership` (Orc war-chief): a sweeping blow of the banner pole to the right at full reach, the saffron banner unfurling and streaming out along it, ending inside the box, the war horn at her hip
+- `intimidation` (Orc enforcer): a big underhand swing of the spiked flail up to the right, the ball rising at full reach in an uppercut arc, a burst of impact inside the box
+- `lore` (Orc star-reader): standing on the left with her feet apart, the crystal-tipped pointer flicked out to the right, a streak of starlight shooting out and bursting into little stars inside the box, the chart under her arm
+- `smithing` (Orc blacksmith): a spin on one boot, the forge hammer coming round at full reach to the right in a wheel of sparks that ends inside the box, the tongs in her other hand
+- `roguery` (Orc phantom thief): a darting double stab to the right in a long low lunge, both stilettos thrust out at full reach, two thin silver streaks ending inside the box
+- `animal-handling` (Orc highland drover): a big underhand hurl of the feed bucket to the right, grain spraying out in a wide arc and the bucket bonking at the end of the box, the herding crook in her other hand
+- `doctor` (Orc field nurse): a big overhand toss to the right, one tincture bottle flying out and bursting into a puff of green herbal smoke inside the box, the satchel bouncing at her hip
+- `alchemy` (Orc alchemist): fumbling on the left, three vials tumbling from her hands out to the right, bursting in a chain of three little blasts across the box
+
+## serious
+
+- `two-handed-heavy` (Orc warmaul warlady): feet set wide, the warmaul held upright before her in both hands, its spiked head beside her face, one finger tapping a spike, the smile gone cold, staring right
+- `two-handed-graceful` (Orc swordmistress): standing with her feet apart, the nagamaki held point-down at her side in one hand, the other hand tucking a loose lock behind her ear, the half-lidded eyes opened cold and sharp to the right
+- `polearm` (Orc lancer heiress): a lancer's couched stance with her feet staggered, the boar spear tucked under her right arm and angled forward and up toward the right, her left hand on the shaft ahead, looking down her nose to the right, no smile
+- `weapon-and-shield` (Orc shield-maiden): a low braced stance with her feet wide, the kite shield set before her on its point, the arming sword's point laid across its top edge aimed right, eyes cold
+- `dual-wield` (Orc crescent-blade princess): standing tall with her chin raised, one crescent blade pointed straight down at the ground before her in a command to kneel, the other hooked at her gold belt, lips curled in disdain to the right
+- `single-weapon` (Orc duelist): a fencer's guard with her feet apart, the scimitar held upright before her face in one hand, the curved blade splitting her stare, eyes cold to the right
+- `unarmed` (Orc arena queen): feet planted wide and knees bent, rolling her shoulders, both wrapped fists clenched at her hips, the smirk gone, glaring right
+- `beast-form` (Orc ember-demon giantess): feet planted wide, still herself but eyes glowing molten orange, ember veins flickering on her forearms, the greatclub gripped upright in both hands, a sorry frown to the right
+- `unorthodox-melee` (Orc frying-pan tavernkeeper): feet apart, the frying pan held upright before her chest in both hands, the warm smile gone, one brow raised in a mother's stare to the right
+- `bow` (Orc steppe horse-archer): a crouched rider's seat with her knees bent wide as if in the saddle, an arrow nocked and the bow held upright before her chest, the grin gone, eyes narrowed to the right
+- `crossbow` (Orc crossbow sniper): standing side-on with her feet apart, the crossbow held muzzle-up beside her cheek in both hands, a bolt loaded, one eye narrowed to the right, utterly still
+- `throwing` (Orc javelin champion): feet apart and side-on, one javelin held upright before her face, eyes narrowed along its point to the right, the grin gone
+- `firearm` (Orc blunderbuss quartermaster): feet planted apart, the blunderbuss held low at her hip and swung toward the right, its flared muzzle angled down, one brow up, the grin gone hard
+- `unorthodox-ranged` (Orc whaler harpooneer): feet planted wide as on a rolling deck, the harpoon gripped upright in both hands with the barbed head beside her face, squinting right into the spray
+- `fire-magic` (Orc pyromancer): feet planted apart, the ember orb held up at face height in one hand and glowing white-hot, her half-lidded eyes cold to the right
+- `frost-magic` (Orc ice witch): feet apart, one gloved hand raised palm-out at shoulder height, the ice shards frozen in place before her like a wall, a cold glare to the right over her spectacles
+- `lightning-magic` (Orc storm witch): feet planted, the storm-glass orb held before her chest in both hands, lightning crawling over her knuckles, the grin gone, eyes wide and electric to the right
+- `dark-magic` (Orc dark reaper): feet apart, the scythe-bladed staff gripped upright in both hands with the curved blade beside her face, the smile gone flat, eyes wide and unblinking to the right
+- `elemental-magic` (Orc rune battle-mage): feet planted apart, eyes shut in focus, palms pressed together before her chest, the four runes on her bracers glowing one after another
+- `blood-magic` (Orc blood-horn war-witch): feet planted, the bone knife laid flat across her own open palm, a red rune glowing over it, eyes cold and steady to the right
+- `unorthodox-magic` (Orc living-tattoo witch): feet planted wide, both arms raised at chest height, the tattoos lifting off her skin into hovering ink blades round her forearms, a fierce scowl to the right
+- `fae` (Orc toadstool fae-bargainer): feet apart, the glass sword held upright before her face, a cold light refracting across her eyes, the merry smile gone, staring right
+- `holy` (Orc battle priestess): feet planted, the gold-bound tome held open before her face, the halo blazing behind her head, eyes glowing gold, a fierce scowl to the right
+- `spirit-nature` (Orc lusty bone-reader shaman): feet planted, her eyes rolled back glowing green in a trance, the tusk-topped staff upright before her, the spirit serpent rearing up beside her face
+- `faith` (Orc relic-bearer): feet planted wide, the iron-shod staff angled across her body in both hands, the reliquary on her back blazing gold, the sweet smile gone, a fierce stare to the right
+- `draconic` (Orc dragon-chosen heir): feet apart, the war fan snapped shut and pointed to the right like a blade, a dragon's glare from narrowed gold eyes
+- `animal-companion` (Orc beastmaster): kneeling on one knee beside the big striped tiger crouched low and growling, her arm laid across its shoulders, her mouth by its ear murmuring, both staring cold to the right
+- `unorthodox-spirit` (Orc war-spirit drummer): feet planted wide, eyes closed, a slow heavy beat on the war drum at her hip, green skull-shaped wisps gathering round her, the grin gone
+- `nature` (Orc druid): feet planted wide, the trowel gripped point-down, roots creeping up round her ankles, the beaming smile gone, a fierce stare to the right, the basket on her arm
+- `athletics` (Orc river-swimmer): feet braced wide as against a current, the river pole planted upright before her in both hands, the tow-rope coiled across her body, eyes narrowed right
+- `mining` (Orc mine foreman): feet planted, the pickaxe planted head-down before her with both hands stacked on the end of its handle, chin down, a deep scowl down her nose to the right
+- `cooking` (Orc camp cook): feet planted wide, the rolling pin gripped upright in both fists before her, the bread basket set at her feet, a sudden firm frown to the right
+- `crafting` (Orc tinkerer): a low crouch on the balls of her feet, the hand drill held at her hip, the other hand on a gadget at her tool belt, the loupe over one eye, sudden intense focus to the right
+- `tailoring` (Orc couturier): feet apart, slowly drawing one long pin from the cushion on her wrist, the silver shears in her other hand, a cold smile to the right
+- `survival` (Orc castaway): standing on her bare feet, the fishing spear held upright beside her head ready to strike down, the other hand shading her eyes, the hatchet in her rope belt, squinting hard to the right
+- `artistry` (Orc marble sculptor): feet planted, the mallet thumped slowly into her open palm, the chisel held in her other fist, a flat gruff glare to the right
+- `negotiation` (Orc smuggler queen): feet apart, the dagger drawn from her boot and held point-down by her hip, the ledger under her other arm, a cold charming smile to the right
+- `leadership` (Orc war-chief): feet planted wide, the war horn lifted to her lips in one hand, ready to sound, the banner pole upright in the other, a steady solemn gaze to the right
+- `intimidation` (Orc enforcer): feet planted wide, the spiked ball of the flail cradled in one palm and its handle in the other, the heavy lids lowered, staring right
+- `lore` (Orc star-reader): feet apart, the star chart unrolled in one hand, the crystal-tipped pointer tapping one star on it, her eyes narrowed and gleaming, whispering a prophecy
+- `smithing` (Orc blacksmith): feet planted wide, the forge hammer raised at shoulder height ready, the other arm out low at her side with the tongs, the doting smile gone, eyes narrowed to the right
+- `roguery` (Orc phantom thief): standing perfectly still with her feet apart, the short cape drawn round her with one arm, one stiletto's point peeking out beneath it, eyes glinting through the mask to the right
+- `animal-handling` (Orc highland drover): a low wide crouch like a bull about to charge, the herding crook held low across her body, the feed bucket at her feet, eyes narrowed to the right
+- `doctor` (Orc field nurse): feet apart, the satchel open at her hip, a curved needle and thread held up at face height, the vacant eyes suddenly sharp and steady, staring right
+- `alchemy` (Orc alchemist): feet apart, three vials from her bandolier fanned between her fingers at chest height, the reserved gaze suddenly sharp to the right
+
+## victory
+
+- `two-handed-heavy` (Orc warmaul warlady): standing with her feet apart, one greave propped on the warmaul's spiked head laid on the ground, one hand cupped to her ear as if waiting for a plea, a gloating smile
+- `two-handed-graceful` (Orc swordmistress): standing with her feet together, the nagamaki upright at her side, her free hand held out at chest height gently patting the air as if patting a head, a teasing smile
+- `polearm` (Orc lancer heiress): standing with her heels together, the boar spear upright at her side, twirling one golden drill curl round a finger, eyes closed, savoring the applause
+- `weapon-and-shield` (Orc shield-maiden): standing with her feet apart, the kite shield on her arm, the arming sword's flat tapped twice against its rim at chest height, a calm small smile
+- `dual-wield` (Orc crescent-blade princess): standing with her feet apart, both crescent blades hooked together in one hand at her side, the other hand pointing down at her own boots, demanding they be polished
+- `single-weapon` (Orc duelist): standing with her feet apart, the scimitar held point-down at her side, her other hand raised at chest height with one finger up: one more duel, deadpan
+- `unarmed` (Orc arena queen): standing with one foot forward, one hand slapping the saffron champion's belt at her hips, the other wrapped fist pumped up to shoulder height, shouting
+- `beast-form` (Orc ember-demon giantess): standing with her feet together, the greatclub leaning upright against her leg, both hands pressed together in front of her face in an apologetic little bow, a sheepish smile
+- `unorthodox-melee` (Orc frying-pan tavernkeeper): standing with her feet apart, the frying pan held up flat in one hand at chest height, chalking a tally mark on its bottom with the other, a warm smile
+- `bow` (Orc steppe horse-archer): standing on one foot with the other knee lifted in a jaunty gallop step, the bow held upright in one hand, the other fist pumped at chest height, laughing
+- `crossbow` (Orc crossbow sniper): standing with her feet apart, the crossbow upright at her side, ticking one name off a small list of bolt names with a pencil stub, one curt nod
+- `throwing` (Orc javelin champion): standing with one hand on her hip and her feet apart, one javelin twirled like a baton at her side, a cocky wink
+- `firearm` (Orc blunderbuss quartermaster): standing with one boot forward, the blunderbuss in one hand tipping the bicorne's brim with its muzzle, a crooked grin
+- `unorthodox-ranged` (Orc whaler harpooneer): standing with her feet apart, the harpoon planted upright beside her boot, both hands cupped round her mouth bellowing a sea-call to the right
+- `fire-magic` (Orc pyromancer): standing with her feet crossed, the ember orb floating by her hip, dipping into a small polite curtsy, one hand on her chest, smirking
+- `frost-magic` (Orc ice witch): standing with her heels together, gloved hands folded, the ice shards circling, one small satisfied nod, the hidden smile showing
+- `lightning-magic` (Orc storm witch): a little hip-shaking dance on the spot with her feet apart, the storm-glass orb held at her hip, the other hand making a 'call me' sign at her ear, a wink
+- `dark-magic` (Orc dark reaper): standing with her feet together, the scythe-bladed staff upright at her side, drawing a heart in the air with one fingertip in magenta smoke, a sweet smile
+- `elemental-magic` (Orc rune battle-mage): standing with her feet apart, one fist punched up to shoulder height, the other bracer coughing out a small cloud of smoke, coughing and grinning
+- `blood-magic` (Orc blood-horn war-witch): standing with her feet together, the bone knife held to her chest, eyes closed, the other fist pressed over her heart in silent remembrance
+- `unorthodox-magic` (Orc living-tattoo witch): standing with her feet apart, arms folded and nose turned up in a flustered 'hmph', while one small ink bird flutters out of her tattoos and waves
+- `fae` (Orc toadstool fae-bargainer): standing with her feet crossed at the ankle, the glass sword held upright in one hand, tapping her temple with a finger of the other, a wink: another riddle won
+- `holy` (Orc battle priestess): standing with her feet apart, the tome hugged to her chest with both arms, her face turned a little aside, cheeks pink: 'not that I was worried'
+- `spirit-nature` (Orc lusty bone-reader shaman): standing with her feet apart, the staff upright in one hand, peeking at the spirit bones caught in her other palm, a delighted bawdy grin, the serpent round her hips
+- `faith` (Orc relic-bearer): standing with her feet apart, the staff planted upright beside her, the reliquary swung round to her front and hugged in her other arm, eyes closed, beaming
+- `draconic` (Orc dragon-chosen heir): standing with her feet together, the war fan open and fluttering beneath her chin, chin raised, a haughty laugh with her eyes closed
+- `animal-companion` (Orc beastmaster): standing with her feet apart, a tiny private fist pump at her hip, the big striped tiger sitting tall at her side looking up at her, a faint shy smile
+- `unorthodox-spirit` (Orc war-spirit drummer): standing with one foot stamped forward, one big beat on the war drum at her hip with both hands, shouting with joy, two ghostly green fists bumping together beside her
+- `nature` (Orc druid): standing with her bare feet apart, the flower basket hoisted up at shoulder height in one hand like a trophy, the trowel in the other fist pumped at chest height, a beaming open-mouthed laugh
+- `athletics` (Orc river-swimmer): standing with her feet apart, the river pole planted upright beside her, the tow-rope coiled on her, wringing water out of her short hair with one hand, laughing
+- `mining` (Orc mine foreman): standing with her feet apart, the pickaxe planted head-down beside her boot, snapping the pay ledger shut in one hand, a grudging grunt
+- `cooking` (Orc camp cook): standing with her feet together, the rolling pin tucked under one arm, the bread basket on the other, holding one heart-shaped loaf beside her cheek, a dreamy smile
+- `crafting` (Orc tinkerer): standing with her feet apart, the hand drill spun round one finger like a pistol at her hip, a big wink
+- `tailoring` (Orc couturier): standing with her feet together, snipping a stray thread off her waistcoat hem with the shears, a disdainful sniff
+- `survival` (Orc castaway): standing with her bare feet apart, the fishing spear upright in one hand, the hatchet in her rope belt, a little shimmy with her toes wiggling, a sunny grin
+- `artistry` (Orc marble sculptor): standing with her feet apart, arms folded with the mallet in one fist and the chisel in the other, a curt grudging nod
+- `negotiation` (Orc smuggler queen): standing with her feet apart, the ledger under her arm, kissing her fingertips and pressing them to the dagger's flat, a sly smile
+- `leadership` (Orc war-chief): standing with her feet apart, the banner pole planted upright beside her, the war horn at her hip, a fist pressed over her heart, a faint proud smile
+- `intimidation` (Orc enforcer): standing with her feet apart, the flail hanging at her side, popping one sweet from the pouch into her mouth, a tiny pleased smile
+- `lore` (Orc star-reader): a dramatic pose with her feet crossed, one hand splayed over her face with one eye peeking between the fingers, the pointer held out to the side, the chart under her arm
+- `smithing` (Orc blacksmith): standing with her feet apart, the forge hammer resting on her hip, tapping her own flexed bicep with the tongs, a teasing smile
+- `roguery` (Orc phantom thief): standing with her feet together, both stilettos tucked in her thigh straps, flicking one small carved tusk charm up off her thumb, a sly grin
+- `animal-handling` (Orc highland drover): standing with her feet apart, the herding crook planted upright, slapping her thigh in a big belly laugh
+- `doctor` (Orc field nurse): standing with her feet together, the satchel at her hip, a little nurse's salute at her coif, smiling blankly
+- `alchemy` (Orc alchemist): standing with her feet together, holding up one vial from her bandolier at chest height and squinting at its missing label, a faint embarrassed flush
+
+## leisure
+
+- `two-handed-heavy` (Orc warmaul warlady): standing with her ankles crossed, the warmaul leaning upright against her hip, admiring one pinned blue butterfly in a small glass frame held at eye level, a pleased smile
+- `two-handed-graceful` (Orc swordmistress): kneeling on her heels, the nagamaki laid on the ground beside her, pouring tea from one small iron teapot into one cup held in her other hand, a gentle smile
+- `polearm` (Orc lancer heiress): standing with her ankles crossed, the boar spear leaning upright against her side, buffing one gilt epaulette with a lace handkerchief, admiring the shine
+- `weapon-and-shield` (Orc shield-maiden): standing with her feet apart, the kite shield leaning upright beside her and the arming sword point-down against it, calmly braiding her own copper hair into a short plait at her neck
+- `dual-wield` (Orc crescent-blade princess): standing with her weight on one hip, the two crescent blades hooked at her gold belt, admiring herself in one hand mirror held at face height, smoothing the fur mantle with her other hand
+- `single-weapon` (Orc duelist): standing with her weight on one hip, the scimitar hanging point-down at her belt, working one small metal puzzle ring apart at chest height, one eyebrow raised
+- `unarmed` (Orc arena queen): standing with her feet apart, painting one challenge poster on a small board held in the crook of her arm with a fat brush, grinning
+- `beast-form` (Orc ember-demon giantess): sitting on her heels, the greatclub laid on the ground beside her, stitching the torn ear of one small stuffed bear held in her big hands, a soft smile
+- `unorthodox-melee` (Orc frying-pan tavernkeeper): standing with one hip out, the frying pan hanging from one hand at her side, the other hand about to throw one dart at chest height, one eye shut, aiming right
+- `bow` (Orc steppe horse-archer): standing with her feet apart, the bow slung across her back, galloping one small clay horse figurine through the air at chest height, grinning
+- `crossbow` (Orc crossbow sniper): sitting on her heels, the crossbow laid on the ground beside her, writing a short eulogy on one scrap of paper, one spent bolt held solemnly in her other hand
+- `throwing` (Orc javelin champion): standing with her feet apart, the javelin quiver on her back, tossing one big boar tusk trophy up at head height and catching it, grinning
+- `firearm` (Orc blunderbuss quartermaster): standing with her ankles crossed, the blunderbuss leaning upright against her leg, playing a jaunty shanty on one tin whistle
+- `unorthodox-ranged` (Orc whaler harpooneer): sitting on her heels, the harpoon leaning upright against her shoulder, carving a sea serpent into one whale tooth with a small knife, grinning
+- `fire-magic` (Orc pyromancer): standing with her ankles crossed, the ember orb floating by her hip, reading one folded newssheet about a burned supply depot, a sweet smirk
+- `frost-magic` (Orc ice witch): standing with her heels together and her back straight, one book balanced flat on her head, gloved hands folded, the ice shards circling, the hidden smile
+- `lightning-magic` (Orc storm witch): standing with her weight on one hip, the storm-glass orb tucked in her teal belt, curling her lashes with a tiny brush in one small compact mirror
+- `dark-magic` (Orc dark reaper): standing with her feet together, the scythe-bladed staff leaning upright beside her, cradling one small framed sketch of her favorite against her chest, swaying dreamily
+- `elemental-magic` (Orc rune battle-mage): sitting on the ground with her legs stretched out and crossed at the ankle, the rune bracers on her forearms, reading one battered beginner's spellbook, lips moving
+- `blood-magic` (Orc blood-horn war-witch): sitting on her heels, the bone knife at her hip, plaiting one lock of black hair into a small red-beaded keepsake braid in her lap
+- `unorthodox-magic` (Orc living-tattoo witch): kneeling on her heels, painting a new tattoo design in one small sketchbook with a brush, a tiny ink cat sitting on her knee from her tattoos, watching
+- `fae` (Orc toadstool fae-bargainer): crouched on her heels, the glass sword laid on the ground beside her, shuffling three walnut shells on the ground before her, a sly grin
+- `holy` (Orc battle priestess): sitting on her heels, the tome on the ground beside her, stitching one small sun into a handkerchief stretched in an embroidery hoop, glaring at it with pink cheeks
+- `spirit-nature` (Orc lusty bone-reader shaman): standing with her weight on one hip, the tusk-topped staff leaning upright against her, the serpent round her hips, fanning herself with one big leaf, eyes half-lidded
+- `faith` (Orc relic-bearer): sitting with her legs folded to one side, the staff laid beside her, the reliquary on her back, reading one small book of saints' tales, wide-eyed
+- `draconic` (Orc dragon-chosen heir): standing with her weight on one hip, the war fan tucked in her belt, making one small carved dragon figurine roar at her own face, delighted
+- `animal-companion` (Orc beastmaster): sitting on her heels facing the big striped tiger lying beside her, chattering away to it with both hands moving at chest height, a rare open smile, the tiger's ears turned to her
+- `unorthodox-spirit` (Orc war-spirit drummer): standing on one bare foot with her arms swinging in a dance, the war drum at her hip, one small ghostly green fist bobbing along to the beat beside her
+- `nature` (Orc druid): kneeling on her heels, the flower basket beside her, carving a grinning face into one small pumpkin with the trowel
+- `athletics` (Orc river-swimmer): kneeling on her heels, the river pole laid beside her, the tow-rope coiled across her body, folding one small paper boat on her knee
+- `mining` (Orc mine foreman): standing with her feet apart, the pickaxe leaning upright against her leg, squinting at one small chalk drawing from her crew held at arm's length, a hidden smile tugging
+- `cooking` (Orc camp cook): standing with her feet together, the rolling pin tucked in her apron tie, the bread basket on her arm, writing one tiny love note on a slip of paper, gazing off
+- `crafting` (Orc tinkerer): sitting with her legs folded to one side, the hand drill on the ground beside her, taking apart one pocket watch with tiny tweezers, brows knit in delight
+- `tailoring` (Orc couturier): standing with one hip out, the shears tucked in her waistband, holding one glittering jewelled brooch up to the light at eye level, admiring it
+- `survival` (Orc castaway): kneeling on her heels, the fishing spear laid beside her, the hatchet in her rope belt, chatting happily to one coconut with a face drawn on it, held in her lap
+- `artistry` (Orc marble sculptor): sitting with her legs folded sideways, the mallet and chisel beside her, molding one tiny clay figure between her fingers, grumbling at it
+- `negotiation` (Orc smuggler queen): standing with her feet crossed at the ankle, the dagger in her boot, reading one coded letter by the light of one small candle in her other hand, a sly smile
+- `leadership` (Orc war-chief): kneeling on her heels, the banner pole leaning upright against her, the war horn at her hip, carving one new name into the pole with a small knife, solemn
+- `intimidation` (Orc enforcer): kneeling on her heels, the flail laid beside her, wrapping sweets in little twists of paper one by one, a soft smile
+- `lore` (Orc star-reader): standing with her weight on one hip, the pointer tucked under her arm, spinning one small brass orrery on her palm, eyes sparkling
+- `smithing` (Orc blacksmith): kneeling on her heels, the forge hammer and the tongs beside her, threading little copper charms onto cords in her lap, a doting smile
+- `roguery` (Orc phantom thief): sitting on her heels, one stiletto in her thigh strap, carving a tiny tusk charm with the other stiletto's tip
+- `animal-handling` (Orc highland drover): standing with her feet apart, the herding crook leaning upright against her, practising a yodel with her hands cupped round her mouth
+- `doctor` (Orc field nurse): kneeling on her heels, the satchel beside her, doodling little hearts along one bandage roll with a pencil, humming
+- `alchemy` (Orc alchemist): kneeling on her heels, the bandolier of vials across her chest, reading one thick reagent book open in her lap, a pencil in her teeth
+
+## rest
+
+- `two-handed-heavy` (Orc warmaul warlady): sitting sideways on the warmaul's spiked head laid on its side, her ankles crossed, peeling one blood orange with her fingertips (A: one segment lifted daintily to her lips; B: chewing slowly, eyes closed, savoring it)
+- `two-handed-graceful` (Orc swordmistress): standing with her ankles crossed, one shoulder leaned against the nagamaki planted point-down upright beside her, eyes closed, humming (A: eyes closed, humming softly; B: one eye opened, a teasing smile)
+- `polearm` (Orc lancer heiress): sitting with her legs folded neatly to one side, the boar spear laid on the ground beside her, eating one small cream puff with dainty bites (A: a dainty bite of the cream puff; B: dabbing her lips with a lace handkerchief)
+- `weapon-and-shield` (Orc shield-maiden): standing her ground even at rest, feet planted, arms folded, the kite shield leaning upright against her leg and the arming sword point-down beside it, dozing on her feet (A: eyes closed, perfectly upright; B: a small snore, still not budging)
+- `dual-wield` (Orc crescent-blade princess): sitting sideways on her bulging travel pack, legs crossed at the knee, the two crescent blades laid across the pack, sipping sherbet from one gold cup (A: a slow sip from the cup; B: the cup lowered, a bored, imperious sigh)
+- `single-weapon` (Orc duelist): sitting with one knee up and a forearm resting on it, the scimitar leaning upright beside her, eating one round rice cake (A: a small crisp bite; B: chewing, utterly deadpan)
+- `unarmed` (Orc arena queen): sitting on the ground leaning back on one hand, legs stretched out and crossed at the ankle, chewing one strip of dried mango (A: tearing off a bite with her teeth; B: chewing with a grin, still panting)
+- `beast-form` (Orc ember-demon giantess): lying curled up on her side, knees drawn in, hugging the greatclub laid along her body like a pillow, dozing (A: asleep, a soft smile; B: an ember glow flickering on her cheek, mumbling sorry in her sleep)
+- `unorthodox-melee` (Orc frying-pan tavernkeeper): kneeling on her heels, the frying pan on the ground beside her knee, both hands round one small mug of steaming mulled wine (A: a slow sip, eyes closed; B: the mug lowered, a contented sigh)
+- `bow` (Orc steppe horse-archer): a deep squat on her heels, the bow leaning upright against her knee, eating one steaming meat dumpling (A: blowing on the hot dumpling; B: a big bite, cheeks full)
+- `crossbow` (Orc crossbow sniper): sitting with her knees drawn up, the crossbow leaning upright against her shoulder, nibbling one sesame bun held in both hands (A: a small nibble; B: chewing, eyes half-closed)
+- `throwing` (Orc javelin champion): kneeling on one knee with a forearm resting on it, the javelin quiver laid beside her, chewing one roasted turnip (A: a big bite; B: chewing, a satisfied grin)
+- `firearm` (Orc blunderbuss quartermaster): sitting sideways on a small powder keg, knees apart, the blunderbuss leaning upright beside her, one tin mug of grog in her hand (A: a long swig from the mug; B: the mug lowered, wiping her mouth with the back of her hand)
+- `unorthodox-ranged` (Orc whaler harpooneer): sitting on the coiled harpoon line with her knees apart and her elbows on them, the harpoon leaning upright beside her, eating one salted herring held by the tail (A: biting into the herring; B: chewing with a booming laugh)
+- `fire-magic` (Orc pyromancer): sitting with her legs folded to one side, the ember orb floating low beside her, nibbling one slice of candied ginger (A: a dainty nibble; B: eyes closed, a warm satisfied sigh)
+- `frost-magic` (Orc ice witch): kneeling on her heels with her back straight, the ice shards circling slowly, polishing her spectacles held in both gloved hands with a corner of her lace cuff (A: breathing a frosty puff onto the lenses, squinting without them; B: holding them up to the light, a satisfied little nod)
+- `lightning-magic` (Orc storm witch): a deep squat on her heels, the storm-glass orb in her lap, eating one stick of three sweet dango (A: pulling one dango off the stick with her teeth; B: chewing happily, a peace sign)
+- `dark-magic` (Orc dark reaper): standing with her feet together, leaning on the upright scythe-bladed staff with both arms wrapped round its shaft and her cheek pressed to it, dozing on her feet (A: eyes closed, a sweet sleepy smile; B: eyes snapped open, the fixed smile back)
+- `elemental-magic` (Orc rune battle-mage): sitting with her knees drawn up, the rune bracers resting on her knees, a cool damp towel pressed to her sooty face (A: the towel pressed to her face, a muffled sigh; B: the towel lowered, a tired, happy grin)
+- `blood-magic` (Orc blood-horn war-witch): sitting with one knee up and a forearm on it, the bone knife at her hip, one clay cup of bitter herb tea in her hand (A: a slow sip; B: the cup lowered, a quiet breath out)
+- `unorthodox-magic` (Orc living-tattoo witch): sitting on the ground leaning back on one hand, her legs out in front, eating one sweet bean bun, a tiny ink critter from her tattoos nibbling a crumb (A: a big bite of the bun; B: chewing, scowling at the critter, cheeks pink)
+- `fae` (Orc toadstool fae-bargainer): sitting on one big red toadstool with her legs crossed at the knee, the glass sword leaning upright against it, one small cup of elderflower cordial in her hand (A: a sip from the cup; B: the cup lowered, humming a merry tune)
+- `holy` (Orc battle priestess): sitting with her legs stretched out and crossed at the ankle, the tome closed in her lap, eating one sugared doughnut (A: a big bite, sugar on her lips; B: licking the sugar off one fingertip, eyes closed)
+- `spirit-nature` (Orc lusty bone-reader shaman): sitting on the ground leaning back on one hand, her legs out and crossed at the ankle, the staff laid beside her, the serpent coiled on her hips, eating one wedge of melon (A: a juicy bite; B: licking juice off her wrist, a sultry look)
+- `faith` (Orc relic-bearer): sitting with her legs folded sideways, the staff laid beside her, the reliquary on her back, eating one hot buttered oatcake (A: blowing on the oatcake; B: a big happy bite)
+- `draconic` (Orc dragon-chosen heir): sitting with her legs stretched out and crossed at the ankle, leaning back on both hands, the war fan closed in her belt, chin raised and eyes closed, basking (A: eyes closed, chin up, a haughty smile; B: one eye opened, a small satisfied sniff)
+- `animal-companion` (Orc beastmaster): sitting sideways with her legs folded, the big striped tiger lying at her side, her cheek resting on top of its head, eyes closed, humming (A: humming, eyes closed; B: the tiger's ear flicking against her cheek, a faint smile)
+- `unorthodox-spirit` (Orc war-spirit drummer): sitting on the ground with her legs out, the war drum in her lap and her chin resting on it, eating one big steamed pork bun (A: a big bite; B: chewing, eyes closed, humming)
+- `nature` (Orc druid): sitting with her knees apart and her elbows on them, the trowel and the flower basket beside her, catching her breath after the harvest (A: head tipped back, panting, beaming; B: wiping her brow with a forearm, a laugh)
+- `athletics` (Orc river-swimmer): sitting with her legs stretched out, the river pole laid beside her, the tow-rope coiled across her body, one bowl of hot fish soup in her hands (A: blowing on the soup; B: a slurp, a happy sigh)
+- `mining` (Orc mine foreman): sitting on a small upturned bucket with her elbows on her knees, the pickaxe leaning upright beside her, eating one crust of rye bread spread with lard (A: a hard bite; B: chewing, scowling at nothing)
+- `cooking` (Orc camp cook): kneeling on her heels, the rolling pin and the bread basket beside her, eating one warm cinnamon roll (A: unwinding the roll's spiral with her fingers; B: a sweet bite, eyes closed)
+- `crafting` (Orc tinkerer): a deep squat on her heels, the hand drill tucked in her tool belt, eating one jam tart (A: a big bite; B: a crumb on her lip, grinning)
+- `tailoring` (Orc couturier): sitting on a small velvet cushion with her legs crossed at the knee, the shears beside her, eating one petit four from a tiny fork (A: the fork at her lips; B: a pleased little hum, chin up)
+- `survival` (Orc castaway): sitting with one knee up, the fishing spear laid beside her, the hatchet in her rope belt, eating one roasted crab claw (A: cracking the claw open with her teeth; B: slurping out the meat, happy)
+- `artistry` (Orc marble sculptor): sitting on a small block of marble with her knees apart, the mallet and chisel beside her, eating crumbly white cheese on one slab of bread (A: a big bite; B: chewing, a gruff squint)
+- `negotiation` (Orc smuggler queen): sitting on a small crate with her legs crossed at the knee, the dagger in her boot, one small glass of brandy in her hand (A: a slow sip; B: swirling the glass, a charming smile)
+- `leadership` (Orc war-chief): standing with her feet apart, leaning both forearms on the upright banner pole, the war horn at her hip, eyes closed (A: a deep breath in; B: the shoulders lowered, a quiet sigh)
+- `intimidation` (Orc enforcer): sitting with her legs out and her back slumped, the flail laid beside her, one tall glass of strawberry milk in her big hand (A: a long sip; B: a pink milk moustache, a tiny smile)
+- `lore` (Orc star-reader): sitting with her knees drawn up, the pointer and the rolled star chart beside her, nibbling one star-shaped biscuit (A: a small nibble at one point; B: gazing at the biscuit, smug)
+- `smithing` (Orc blacksmith): sitting with one knee up, the forge hammer and the tongs beside her, eating one crusty meat pie (A: blowing on the steaming filling; B: a big bite, a happy hum)
+- `roguery` (Orc phantom thief): a deep squat on her heels, both stilettos in her thigh straps, eating one ripe persimmon (A: a soft bite; B: licking the juice from her thumb, a sly grin)
+- `animal-handling` (Orc highland drover): sitting on the upturned feed bucket with her knees apart, the herding crook leaning upright beside her, eating one thick slice of fruitcake (A: a big bite; B: chewing, a happy laugh)
+- `doctor` (Orc field nurse): sitting with her legs folded sideways, the satchel at her hip, sucking on one striped peppermint stick (A: the stick in her mouth, gazing off; B: the stick pointed at nothing, a sunny smile)
+- `alchemy` (Orc alchemist): kneeling on her heels, the bandolier of vials across her chest, eating one slice of carrot cake from her palm (A: a small bite; B: a crumb on her chin, a shy little smile)
+
+## work
+
+- `two-handed-heavy` (Orc warmaul warlady): [Intimidation] standing with her feet apart over the warmaul planted head-up before her, slowly honing one of its spikes with a small whetstone, smiling sweetly to the right (A: the whetstone at the base of the spike, her eyes on the foe; B: the whetstone drawn to the spike's tip, a slow sweet smile)
+- `two-handed-graceful` (Orc swordmistress): [Doctor] standing with her feet apart, the nagamaki leaning upright against her shoulder, rolling one clean bandage between her hands at chest height, a gentle smile (A: the bandage unrolled from one hand to the other; B: rolled snug and tucked, a teasing smile)
+- `polearm` (Orc lancer heiress): [Leadership] standing with her heels together, the boar spear upright in one hand, her other arm sweeping out to the right as she announces her own titles, chin raised (A: the arm drawn in to her chest, taking a grand breath; B: the arm swept out to the right, the mouth open mid-title)
+- `weapon-and-shield` (Orc shield-maiden): [Athletics] standing with her feet apart, the arming sword planted upright beside her, holding the kite shield straight out at arm's length in both hands in a stamina hold (A: the shield held out steady, the face calm; B: the arms trembling, a bead of sweat on her brow, still calm)
+- `dual-wield` (Orc crescent-blade princess): [Negotiation] standing with her weight on one hip, one crescent blade hooked at her belt, tapping the other blade's flat against her open palm as she names a price to the right (A: the blade lifted from her palm; B: the flat tapped down, a disdainful smirk)
+- `single-weapon` (Orc duelist): [Crafting] kneeling on one knee, the scimitar laid on the ground beside her, stitching a new leather scabbard across her thigh with an awl and waxed thread (A: the awl pushed through the leather; B: the thread pulled taut, one eyebrow raised)
+- `unarmed` (Orc arena queen): [Athletics] frog jumps on the spot, both wrapped hands swinging, the feet springing from a deep squat (A: in a deep squat, both wrapped hands touching the ground between her feet; B: springing up onto her toes, both arms thrown up to head height)
+- `beast-form` (Orc ember-demon giantess): [Nature] kneeling on one knee, the greatclub laid on the ground beside her, warming one small frost-bitten sapling at her knee between her cupped hands (A: hands cupped round the sapling; B: a soft ember glow in her palms, the sapling's leaves unfurling)
+- `unorthodox-melee` (Orc frying-pan tavernkeeper): [Cooking] standing with her feet apart, the frying pan hooked on her belt, one small pot held on her hip, stirring it with a wooden ladle (A: the ladle stirring round; B: the ladle raised to her lips, a brisk nod)
+- `bow` (Orc steppe horse-archer): [Animal handling] kneeling on one knee, the bow laid on the ground beside her, scooping oats from a small sack into a feed bag held open on her knee (A: the scoop dipped into the sack; B: the oats poured into the feed bag)
+- `crossbow` (Orc crossbow sniper): [Lore] standing with her feet apart, the crossbow hanging from her hand by its stock, testing the wind with one wet finger and noting it in a small notebook (A: one wet finger held up beside her face, eyes narrowed; B: scribbling the reading into the notebook on her palm)
+- `throwing` (Orc javelin champion): [Survival] kneeling on one knee, the javelin quiver laid beside her, binding a flint point onto one javelin shaft with sinew (A: winding the sinew round the shaft; B: pulling the knot tight, the javelin held up for a look)
+- `firearm` (Orc blunderbuss quartermaster): [Negotiation] standing with one boot forward, the blunderbuss resting muzzle-down against her boot, tearing one paper contract in half with both hands, a crooked grin (A: the contract held up whole in both hands; B: ripped in two, the halves spread apart)
+- `unorthodox-ranged` (Orc whaler harpooneer): [Survival] standing with her feet apart, the harpoon leaning upright against her side, coiling its line in loops from her hand round her elbow (A: the line drawn along her forearm; B: a loop wrapped round her elbow)
+- `fire-magic` (Orc pyromancer): [Roguery] crouched low on her heels, the ember orb floating beside her, lighting the short fuse of one small clay fire pot at her feet with a fingertip flame (A: the fingertip flame touched to the fuse; B: the fuse sparking, a finger to her smirking lips)
+- `frost-magic` (Orc ice witch): [Tailoring] standing with her heels together, the ice shards circling, sewing one white lace collar held up at chest height with a fine needle (A: the needle pushed through the lace; B: the thread drawn taut at arm's length, inspecting the stitch)
+- `lightning-magic` (Orc storm witch): [Lore] kneeling on her heels, the storm-glass orb on the ground beside her, writing neat weather notes in a thick journal on her knee (A: glancing up at the sky, pen to her lips; B: writing neatly, a serious little frown)
+- `dark-magic` (Orc dark reaper): [Alchemy] kneeling on one knee, the scythe-bladed staff laid on the ground beside her, filling one small heart-shaped vial with magenta liquid from a glass dropper (A: the dropper squeezed, one magenta drop falling; B: the vial corked and held up at eye level, a sweet smile)
+- `elemental-magic` (Orc rune battle-mage): [Smithing] kneeling on one knee, quenching a glowing horseshoe held out in tongs with a stream of water from one rune bracer, steam bursting (A: the glowing horseshoe held out in the tongs; B: the water jet hitting it, a burst of steam)
+- `blood-magic` (Orc blood-horn war-witch): [Doctor] kneeling on one knee, the bone knife at her hip, painting a red blood sigil onto a strip of bandage across her thigh with two fingers (A: two fingers starting the sigil; B: the sigil finished and glowing faintly red)
+- `unorthodox-magic` (Orc living-tattoo witch): [Artistry] standing with her feet apart, sketching a new tattoo design in the air before her chest with one glowing fingertip, her tattoos glowing on her bare arms (A: the fingertip drawing a curling blue ink line in the air at chest height; B: the floating design wriggling into a tiny ink fox, she scowls at it, cheeks pink)
+- `fae` (Orc toadstool fae-bargainer): [Roguery] standing with her feet apart, the glass sword leaning upright against her side, dealing playing cards out of her long sleeve (A: a card flicked out of her sleeve; B: the card laid face-down on her palm, a sly wink)
+- `holy` (Orc battle priestess): [Doctor] kneeling on one knee, the tome open on the ground beside her, pouring holy water from a small flask onto a rolled bandage in her other hand (A: the flask tipped over the bandage; B: the bandage glowing softly gold)
+- `spirit-nature` (Orc lusty bone-reader shaman): [Nature] crouched on her heels, the tusk-topped staff planted upright beside her, the serpent round her hips, casting the spirit bones on the ground before her feet (A: the bones shaken in her cupped hands; B: the bones scattered, peering at them with a knowing grin)
+- `faith` (Orc relic-bearer): [Cooking] kneeling on both knees, the staff laid beside her, the reliquary on her back, kneading one ball of dough on a small board at her knees (A: the heels of her hands pushing the dough; B: the dough folded over, a devoted smile)
+- `draconic` (Orc dragon-chosen heir): [Leadership] standing with her feet apart, the war fan swept open from her chest to point right, ordering a charge, chin raised (A: the fan closed against her chest, drawing breath; B: the fan snapped open toward the right, the mouth open in command)
+- `animal-companion` (Orc beastmaster): [Animal handling] kneeling on one knee beside the tiger lying at her side, trimming one of its claws with small clippers, its big paw held in her hand (A: the tiger's paw held up, clippers ready; B: a careful snip, the tiger yawning)
+- `unorthodox-spirit` (Orc war-spirit drummer): [Artistry] standing with her feet apart, the war drum at her hip, practising a fast fingertip drumroll on its skin, a few green wisps puffing up (A: both hands lifted over the drum; B: the fingers a blur on the skin, a huge grin)
+- `nature` (Orc druid): [Nature] kneeling on one knee, the flower basket beside her, digging a small hole at her knee with the trowel and dropping one seed into it (A: the trowel digging into the soil; B: one seed dropped in, a beaming smile)
+- `athletics` (Orc river-swimmer): [Athletics] standing with her bare feet apart, the river pole planted upright beside her, the tow-rope coiled across her body, windmilling her arms in a swimmer's warm-up (A: one arm swung forward at chest height, the other back; B: the other arm swung forward)
+- `mining` (Orc mine foreman): [Mining] kneeling on one knee, the pickaxe laid on the ground beside her, tapping one rock at her knee with a small hammer, her ear bent close, listening for ore (A: the small hammer lifted to shoulder height; B: tapped on the rock, listening with a scowl)
+- `cooking` (Orc camp cook): [Cooking] kneeling on both knees, the bread basket beside her, rolling out dough on a small board at her knees with the rolling pin (A: the rolling pin pushed forward; B: the rolling pin pulled back, the dough rolled thin)
+- `crafting` (Orc tinkerer): [Crafting] squatting deep on her heels, the hand drill in her tool belt, taking apart one small clock at her feet with her fingers (A: pulling one gear out, eyes wide; B: tossing it over her shoulder, an excited grin)
+- `tailoring` (Orc couturier): [Tailoring] standing with her feet apart, the shears tucked in her waistband, stitching one gold button onto a rose coat panel draped over her forearm (A: the needle pushed through the button; B: the thread pulled taut, a critical squint)
+- `survival` (Orc castaway): [Survival] kneeling on one knee, the fishing spear laid beside her, the hatchet in her rope belt, weaving one small palm-leaf basket on her knee (A: a leaf strip pulled through the weave; B: the strip tugged tight, the basket held up)
+- `artistry` (Orc marble sculptor): [Artistry] kneeling on one knee beside the half-carved marble bust at her knee, setting the chisel to its cheek and striking it with the mallet (A: the mallet raised to shoulder height; B: the mallet struck, marble chips flying)
+- `negotiation` (Orc smuggler queen): [Negotiation] standing with her feet apart, the dagger in her boot, holding one smuggled pearl up to the light, a small velvet pouch in her other hand (A: the pearl held up, squinting at it; B: the pearl dropped into the pouch, a satisfied smile)
+- `leadership` (Orc war-chief): [Leadership] standing with her feet apart, the banner pole upright in one hand, sounding the war horn with the other to call the company (A: the horn raised to her lips, drawing breath; B: a long blast, cheeks full)
+- `intimidation` (Orc enforcer): [Intimidation] standing tall with her feet apart, one hand on her hip, the flail's spiked ball swinging slowly back and forth like a pendulum at her side, staring right (A: the spiked ball swung back behind her leg; B: the spiked ball swung forward, a heavy-lidded stare)
+- `lore` (Orc star-reader): [Lore] standing with her feet apart, the star chart held open in one hand, tracing lines between its stars with the crystal-tipped pointer, muttering (A: the pointer on one star; B: the pointer drawn to the next star, a smug nod)
+- `smithing` (Orc blacksmith): [Smithing] standing with her feet apart over a small anvil at her feet, holding one tiny copper charm in the tongs and tapping it with the forge hammer (A: the forge hammer lifted to shoulder height; B: the hammer struck, a few sparks)
+- `roguery` (Orc phantom thief): [Roguery] kneeling on one knee, one stiletto in her thigh strap, prying a gem out of one small gold box with the other stiletto's tip (A: the tip worked under the gem; B: the gem popped out into her palm)
+- `animal-handling` (Orc highland drover): [Animal handling] standing with her feet wide, the herding crook leaning upright beside her, swinging one rope loop beside her at shoulder height, practising a throw (A: the loop swung round at her side; B: the loop thrown out to the right, a whoop)
+- `doctor` (Orc field nurse): [Doctor] kneeling on one knee, the satchel open beside her, practising stitches on one orange held in her palm with a curved needle (A: the curved needle pushed into the peel; B: the thread pulled through, a vacant smile)
+- `alchemy` (Orc alchemist): [Alchemy] kneeling on one knee, sniffing two vials from her bandolier in turn, one in each hand (A: one vial under her nose, eyes closed; B: the other vial sniffed, a knowing nod)
+
+## hurt
+
+- `two-handed-heavy` (Orc warmaul warlady): rocked back onto her rear foot, the warmaul held upright before her to block, the smile twisted into a snarl, the war-red leather under her war skirt torn at the thigh and one pauldron strap snapped
+- `two-handed-graceful` (Orc swordmistress): pushed back onto her rear foot, the nagamaki held upright before her to block, the serene smile slipping into a wince, one robe sleeve and one trouser leg torn
+- `polearm` (Orc lancer heiress): jolted back onto her heels, the boar spear held upright before her to block, an outraged gasp, one jacket sleeve and one breeches thigh torn, the cap knocked askew
+- `weapon-and-shield` (Orc shield-maiden): her boots still planted, leaning into the blow behind the kite shield, the arming sword low, teeth clenched, the tabard's hem torn and one sleeve of padding ripped at the elbow
+- `dual-wield` (Orc crescent-blade princess): knocked back onto one heel, both crescent blades crossed before her face, a furious snarl, the fur mantle's edge and the tunic-dress's slit hem torn
+- `single-weapon` (Orc duelist): pushed back onto her rear foot, the scimitar held upright to parry, one eyebrow still raised, the half-cape's edge and one trouser leg slashed
+- `unarmed` (Orc arena queen): knocked back onto her rear foot, wrapped forearms crossed before her face, a grin through gritted teeth, the war-skirt's hem torn and one arm wrap ripped loose
+- `beast-form` (Orc ember-demon giantess): knocked back onto her rear foot, the greatclub held upright before her to block, wincing apologetically, the war-sash tails and one forearm chain torn loose, a shorts leg ripped
+- `unorthodox-melee` (Orc frying-pan tavernkeeper): knocked back on one heel, the frying pan raised before her face like a shield, a startled frown, the apron's hem and one chemise sleeve torn
+- `bow` (Orc steppe horse-archer): stumbling back onto her rear foot, the bow clutched upright to her chest, a yelp, the riding vest's hem and one trouser leg torn, the fur cap knocked crooked
+- `crossbow` (Orc crossbow sniper): stumbling back onto her rear foot, the crossbow hugged upright to her chest, eyes shut, the hooded cloak's edge and one legging torn at the thigh
+- `throwing` (Orc javelin champion): knocked back onto her rear foot, one javelin held upright before her to block, a grimace, the tunic's hem and the laurel sash torn, one legging ripped at the thigh
+- `firearm` (Orc blunderbuss quartermaster): knocked back onto her rear foot, the blunderbuss hugged upright against her cuirass, a snarl, one shirt sleeve and one breeches leg torn, the bicorne knocked askew
+- `unorthodox-ranged` (Orc whaler harpooneer): knocked back onto her rear foot, the harpoon held upright before her to block, a gritted grin, the bodysuit torn at the waist and one thigh, the knit cap knocked askew
+- `fire-magic` (Orc pyromancer): knocked back onto one heel, one arm raised to shield her face, the ember orb sputtering in her hand, the sash skirt's hem and one boot top torn
+- `frost-magic` (Orc ice witch): pushed back onto her rear heel, one forearm raised, the ice shards scattered, her spectacles askew, the dress's hem and one lace cuff torn
+- `lightning-magic` (Orc storm witch): knocked back onto one heel, her hair sparking on end, the storm-glass orb clutched to her chest, one crop jacket sleeve and one thigh stocking torn
+- `dark-magic` (Orc dark reaper): knocked back onto her rear foot, the scythe-bladed staff held upright before her, her smile cracking, the cloak's hem and one boot top torn
+- `elemental-magic` (Orc rune battle-mage): knocked back onto one heel, both bracers crossed before her face, a gritted grin, the jerkin's laces and one breeches leg torn, fresh soot on her cheek
+- `blood-magic` (Orc blood-horn war-witch): knocked back onto her rear foot, the bone knife raised to guard, a grim wince, the cape's edge and one long red glove torn, the bodysuit ripped at the thigh
+- `unorthodox-magic` (Orc living-tattoo witch): knocked back onto one heel, one arm raised, her tattoos flickering, a startled yelp, the crop top's hem and one trouser leg torn
+- `fae` (Orc toadstool fae-bargainer): knocked back onto one heel, the glass sword raised to guard, a startled laugh, one long gown sleeve and the gown's hem torn
+- `holy` (Orc battle priestess): knocked back onto her rear foot, the tome raised as a shield, the halo flickering, a cry, the tabard's edge and the gown's slit hem torn
+- `spirit-nature` (Orc lusty bone-reader shaman): knocked back onto her rear foot, the tusk-topped staff upright before her to block, the serpent coiled tight round her hips, a wince, the hide skirt's hem and its tusk charms torn
+- `faith` (Orc relic-bearer): knocked back onto her rear foot, the staff held upright before her, one hand reaching back to the reliquary, the surcoat's hem and the prayer cords on her arms torn
+- `draconic` (Orc dragon-chosen heir): knocked back onto one heel, the war fan open before her face as a shield, a haughty gasp, the corset's lacing and one legging torn at the thigh
+- `animal-companion` (Orc beastmaster): knocked back onto her rear foot, one arm up to guard, the tiger pressed protectively against her legs, snarling, one jerkin sleeve and one breeches leg torn
+- `unorthodox-spirit` (Orc war-spirit drummer): knocked back onto one heel, the drum clutched to her hip, an 'oof', the vest's edge and one trouser leg torn, a string of bone beads snapped
+- `nature` (Orc druid): knocked back onto one heel, the flower basket clutched to her chest, the trowel raised, a yelp, the sash tails and one wheat armband torn
+- `athletics` (Orc river-swimmer): knocked back onto her rear foot, the river pole held upright to block, a gasp, the bodysuit torn at the waist and one leg wrap ripped, the tow-rope still coiled on her
+- `mining` (Orc mine foreman): knocked back onto her rear foot, the pickaxe held upright before her, a curse, the oilskin coat's hem and one trouser knee torn, the hat knocked askew
+- `cooking` (Orc camp cook): knocked back onto one heel, the bread basket clutched to her chest, the rolling pin raised, a gasp, the sacking apron's edge and one breeches leg torn
+- `crafting` (Orc tinkerer): knocked back onto one heel, the hand drill clutched to her chest, a squeak, one vest pocket and one trouser knee torn, a few gears flying
+- `tailoring` (Orc couturier): knocked back onto one heel, the shears clutched to her chest, outraged, the waistcoat's hem and one trouser leg torn
+- `survival` (Orc castaway): knocked back onto her rear foot, the fishing spear held upright to block, a yelp, the shirt's sleeve and the cut-off shorts' hem torn further, the hatchet still in her rope belt
+- `artistry` (Orc marble sculptor): knocked back onto one heel, the mallet and chisel crossed before her, a gruff grunt, the shift's hem and the coral sash torn, the apron's edge ripped
+- `negotiation` (Orc smuggler queen): knocked back onto one heel, the dagger raised to guard, a hiss, one silk shirt sleeve and one trouser leg torn, a hoop earring swinging
+- `leadership` (Orc war-chief): knocked back onto her rear foot, the banner pole held upright to block, jaw set, the coat's tails and one breeches leg torn, the war horn swinging at her hip
+- `intimidation` (Orc enforcer): knocked back onto her rear foot, the flail's handle raised to guard, a grunt, the catsuit torn at one arm and one thigh
+- `lore` (Orc star-reader): knocked back onto one heel, the star chart hugged to her chest, the pointer raised, a squeak, the coat's hem and one stocking torn
+- `smithing` (Orc blacksmith): knocked back onto one heel, the forge hammer raised to guard, the tongs low, a wince, the smock's hem and the apron-skirt's split edge torn
+- `roguery` (Orc phantom thief): knocked back onto one heel, both stilettos crossed before her mask, a hiss, the short cape's edge and one thigh strap torn
+- `animal-handling` (Orc highland drover): knocked back onto one heel, the herding crook raised to block, an 'oof', the chaps' fringe and the vest's edge torn, the felt hat knocked askew
+- `doctor` (Orc field nurse): knocked back onto one heel, the satchel hugged to her chest, a dazed 'huh?', the apron's hem and one stocking torn at the thigh
+- `alchemy` (Orc alchemist): knocked back onto one heel, both arms hugging her bandolier of vials, a yelp, the smock-coat's hem and one stocking torn at the thigh
+
+## shocked
+
+- `two-handed-heavy` (Orc warmaul warlady): indignant: the gloating smile wiped away, the brows shot up, the mouth open in an affronted gasp, a cross-shaped vein mark on her temple
+- `two-handed-graceful` (Orc swordmistress): flustered: the half-lidded eyes opened wide, one hand pressed to her cheek, the lips parted in a soft 'oh my', a faint pink blush
+- `polearm` (Orc lancer heiress): flustered: a scandalized gasp, the eyes huge, one gloved hand at her chest, pink spreading across her cheeks
+- `weapon-and-shield` (Orc shield-maiden): frozen: the face drained pale, blue shadow lines down the forehead, the eyes wide and fixed, the mouth still set
+- `dual-wield` (Orc crescent-blade princess): cartoonish shock: the eyes turned to big round white circles, the jaw dropped, a huge sweat drop on the brow
+- `single-weapon` (Orc duelist): frozen: for once both eyebrows shot up, the eyes wide, the mouth a small flat line, one tiny sweat drop
+- `unarmed` (Orc arena queen): flustered: the face beet red, steam puffs from her ears, a wobbly open mouth, the eyes huge and shining
+- `beast-form` (Orc ember-demon giantess): flustered: both hands clapped over her mouth, the eyes wide and watery, a few ember sparks popping from her hair
+- `unorthodox-melee` (Orc frying-pan tavernkeeper): cartoonish shock: the eyes turned to two tiny dots, the jaw dropped long, a huge sweat drop on the brow
+- `bow` (Orc steppe horse-archer): flustered: a nervous gritted-teeth grin, a sweat drop on the temple, the eyes darting to one side
+- `crossbow` (Orc crossbow sniper): frozen: the narrow eyes snapped wide open, the pupils shrunk to pinpricks, the mouth a tiny o
+- `throwing` (Orc javelin champion): cartoonish shock: the eyes bugging out huge, her ponytail standing straight up, a big sweat drop, a yelp
+- `firearm` (Orc blunderbuss quartermaster): cartoonish shock: the eyes bugging, the cheeks puffed, a spray of spat-out grog from her lips
+- `unorthodox-ranged` (Orc whaler harpooneer): indignant: the brows shot up, the mouth wide open in a bellowed 'WHAT?!', a cross-shaped vein mark on her temple
+- `fire-magic` (Orc pyromancer): frozen: the sultry smirk stuck in place, a sweat drop on her temple, a small puff of smoke rising from her hair
+- `frost-magic` (Orc ice witch): flustered: a bright red blush, the spectacles slipping down her nose, a wobbly line mouth, little steam puffs from her ears
+- `lightning-magic` (Orc storm witch): cartoonish shock: her hair standing on end with static, the eyes turned to big white circles, a zigzag mouth
+- `dark-magic` (Orc dark reaper): frozen: the eyes gone wide and blank, the sweet smile unchanged, a cold sweat drop sliding down her temple
+- `elemental-magic` (Orc rune battle-mage): cartoonish shock: a small soot explosion puff round her head, the eyes turned to white circles, her hair frazzled
+- `blood-magic` (Orc blood-horn war-witch): frozen: one slow blink, the eyes wide, a tiny sweat drop, the hard mouth unmoved
+- `unorthodox-magic` (Orc living-tattoo witch): flustered: the eyes squeezed shut, the face red to the ears, the mouth wide open in a shout, a tiny ink critter on her cheek covering its eyes
+- `fae` (Orc toadstool fae-bargainer): cartoonish shock: the eyes turned to two tiny dots, the mouth a round O, a small red toadstool popping up on top of her head
+- `holy` (Orc battle priestess): flustered: red to the ears, the mouth open sputtering, the eyes darting aside, a sweat drop
+- `spirit-nature` (Orc lusty bone-reader shaman): flustered: the wink snapped wide open, one hand flying to her lips, a hot blush across her cheeks
+- `faith` (Orc relic-bearer): flustered: the eyes wide and watery, the lower lip wobbling, both hands clutching the reliquary strap at her chest
+- `draconic` (Orc dragon-chosen heir): cartoonish shock: the eyes huge, two little puffs of flame shooting from her nostrils, a sweat drop
+- `animal-companion` (Orc beastmaster): frozen: stiff as a board, the eyes darting aside, lips pressed tight, a small sweat drop
+- `unorthodox-spirit` (Orc war-spirit drummer): cartoonish shock: a small green skull-shaped wisp floating out of her open mouth, the eyes gone blank white
+- `nature` (Orc druid): frozen: the beaming smile stuck in place, the eyes wide and blank, one petal falling from her blossom crown
+- `athletics` (Orc river-swimmer): flustered: the cheeks puffed out as if holding her breath, the eyes wide and blinking, a sweat drop
+- `mining` (Orc mine foreman): indignant: the brows slammed together, the mouth open in a barked 'Hah?!', a cross-shaped vein mark on her forehead
+- `cooking` (Orc camp cook): cartoonish shock: the eyes turned to two tiny dots, a big sweat drop, one paper love note fluttering away past her face
+- `crafting` (Orc tinkerer): cartoonish shock: swirling spiral eyes, a wobbly zigzag mouth, little springs and gears popping off round her head
+- `tailoring` (Orc couturier): indignant: one eyebrow shot up, the nostrils flared, the lips pursed in disgust, a small vein mark at her temple
+- `survival` (Orc castaway): cartoonish shock: the squinting eyes popped open into big white circles, a wavy squiggle mouth, a big sweat drop
+- `artistry` (Orc marble sculptor): frozen: the gruff squint stuck in place, one eye twitching, a single sweat drop
+- `negotiation` (Orc smuggler queen): frozen: the charming smile held exactly in place, the eyes widened a touch, one bead of sweat at her temple
+- `leadership` (Orc war-chief): frozen: the solemn face cracked, the eyes wide, the lips parted, utterly still
+- `intimidation` (Orc enforcer): cartoonish shock: the eyes turned to two tiny dots, the jaw dropped long, one wrapped sweet dropping from her lips
+- `lore` (Orc star-reader): flustered: the smug look collapsing, the face red, steam puffs from her ears, the eyes watery and wide
+- `smithing` (Orc blacksmith): flustered: a nervous laugh, one hand rubbing the back of her neck, a sweat drop, the eyes squeezed half shut
+- `roguery` (Orc phantom thief): frozen: the eyes wide behind the mask, the mouth a small round o, utterly still
+- `animal-handling` (Orc highland drover): cartoonish shock: the eyes turned to big white circles, the mouth wide open, the felt hat bouncing up off her braids
+- `doctor` (Orc field nurse): cartoonish shock: the eyes turned to two dots, the mouth a vacant open o, a question mark floating beside her head
+- `alchemy` (Orc alchemist): flustered: the face red, the eyes squeezed into arcs, coughing in a little puff of green smoke

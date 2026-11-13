@@ -518,16 +518,16 @@
   "poses": {
    "splash": "feet planted wide, the massive iron warhammer spinning in the air above his open hand mid-toss, the other fist on his hip, the pelisse swinging, roaring with laughter at the viewer",
    "idle": "feet planted apart, the warhammer held upright at his right side by the haft, its iron head up beside his shoulder, the left fist balled, a big grin to the right",
-   "windup": "crouched on wide feet, the warhammer's head dragged low behind his back foot in both hands, torso twisted away, grinning, ready to sweep it up",
-   "attack": "a huge rising swing of the warhammer to the right, his body twisting off the back foot, the iron head sweeping up at full reach, an arc of impact lines ending inside the box, laughing",
+   "windup": "feet planted wide, knees bent, the warhammer hauled back behind his right shoulder in both hands with its iron head at head height, his torso twisted away, grinning, ready to slam it down",
+   "attack": "a huge ground slam to the right, the warhammer brought down in both hands ahead of his front boot, a shockwave of cracked earth racing right and ending inside the box, laughing",
    "hurt": "knocked back onto his rear foot, the warhammer held upright before him to block, wincing through a laugh, the dolman's frogging burst open over his hairy chest, the pelisse trim and a pant leg torn",
-   "victory": "standing with his feet wide, the warhammer planted head-down beside his boot, pounding his chest once with one fist, head thrown back laughing",
-   "serious": "feet planted wide, the warhammer standing head-down in front of him, both hands stacked on the end of its haft, the grin gone, a hard stare to the right",
+   "victory": "standing with his feet wide, the warhammer planted head-down beside his boot with one hand on the haft, tossing a two-finger salute off his brow to the right, a big crinkle-eyed grin",
+   "serious": "feet planted wide, the warhammer hanging head-down from his right hand at his side, his left hand raised palm-out at shoulder height to hold the line back, the grin gone, jaw set, a hard stare to the right",
    "leisure": "standing with his feet apart, the warhammer leaning upright against his leg, swatting at one feather dangling on a string from his other hand, ears perked, laughing",
    "rest": {
-    "pose": "sitting on the ground with his legs spread, the warhammer laid on the ground beside him, gnawing one roast chicken leg held in both hands",
-    "a": "a big tearing bite",
-    "b": "chewing with his cheeks full, laughing through it"
+    "pose": "sitting on the ground with one leg stretched out and the other knee hugged to his chest, the warhammer laid on the ground beside him",
+    "a": "a huge fanged yawn",
+    "b": "blinking slowly, a crinkle-eyed grin"
    },
    "work": {
     "trade": "Leadership",
@@ -587,13 +587,13 @@
    "shocked": "frozen stiff: the eyes gone to two flat dots, the mouth a short flat line, one ear flicked back, a single sweat drop"
   },
   "poses": {
-   "splash": "stepping sideways on the balls of his bare paws with his torso twisted, the very long nodachi sweeping up the panel's diagonal in one smooth arc, the scarf fringe trailing, a half-lidded look at the viewer",
-   "idle": "a loose upright stance with his feet apart, the nodachi held upright at his side in one hand, the long blade point-up beside him, the other arm hanging slack, half-lidded eyes to the right",
+   "splash": "weight on one leg, arms folded, the very long nodachi held upright in the crook of one arm, its blade rising past his ears along the panel's height, scarf fringe trailing, a half-lidded look at the viewer",
+   "idle": "a loose stance with his bare paws apart, the nodachi hanging point-down from one loose paw at his side, its long blade angled back behind his heel, the other paw tucked into his scarf, half-lidded eyes to the right",
    "windup": "feet set apart and knees bent low, the nodachi drawn back low behind his hip in both hands, the long blade angled down behind him, eyes half-lidded",
    "attack": "one smooth level slash to the right on a long low lunge, the nodachi swept out at full reach in one hand, a thin silver arc trailing the blade and ending inside the box",
    "hurt": "pushed back onto his rear foot, the nodachi held upright in front of him to block, one eye shut, the jinbaori ripped open off his furry chest, the scarf and a trouser leg torn",
    "victory": "standing with his feet together, the nodachi pointing down at his side after one snap of the wrist to flick it clean, eyes shut, not even looking",
-   "serious": "a low side stance with his feet wide, the nodachi held upright in front of his face in both hands, one gold eye showing past the long blade, narrowed",
+   "serious": "a low crouch on bent knees, the nodachi held low behind him in one paw with its blade angled back along his arm, his other paw open forward at waist height, eyes narrowed to the right",
    "leisure": "sitting with one knee up, a long stalk of grass between his teeth, watching one butterfly perched on his raised finger, the nodachi leaning upright against his knee",
    "rest": {
     "pose": "sitting on the ground with his knees drawn up, the nodachi standing upright between his knees, both arms hugging its hilt, dozing",
@@ -663,7 +663,7 @@
    "attack": "a long lunging thrust of the halberd to the right, both paws on the navy shaft, the spike leading at full reach, the silver tassel streaming, a thrust line ending inside the box",
    "hurt": "knocked back onto his rear foot, the halberd held upright in front of him to block, ears flat, the breastplate straps burst and hanging open off his furry chest, the burgonet knocked crooked, a trouser leg torn",
    "victory": "heels together and back straight, a crisp salute at his brow, the halberd at order arms beside his right boot, the wide eyes still dead-serious",
-   "serious": "feet apart, the halberd planted upright, both paws high on the shaft at head height, the spike beside his face, leaning into it, a flat wide-eyed stare right",
+   "serious": "braced to meet a charge, down on one knee, the halberd's butt jammed against his rear boot and its spike angled up toward the right at chest height, both paws on the shaft, wide eyes unblinking",
    "leisure": "standing with his feet together, the halberd leaning upright against his arm, reading one small rulebook held open in both paws, lips moving as he memorises it",
    "rest": {
     "pose": "kneeling on his heels with his back perfectly straight, paws flat on his thighs, the halberd laid on the ground beside him",
@@ -804,7 +804,7 @@
    "hurt": "stumbling back onto his rear foot, both sai crossed before his chest, one eye squeezed shut, the jerkin's laces ripped open over his furry chest, the silk scarf torn",
    "victory": "standing with his feet crossed, tossing the lifted purse up and catching it at chest height, both sai tucked in his belt, a crooked one-fang grin",
    "serious": "a low crouch on the balls of his feet, both sai crossed in reverse grip before his chest, his clear green eye narrowed over them",
-   "leisure": "standing with one hip out, holding one stolen ring up to his clear eye and admiring its stone, both sai tucked in his belt",
+   "leisure": "standing with one hip out, both sai tucked in his belt, swinging one stolen silver pocket watch on its chain at chest height, eyes following it, a sly grin",
    "rest": {
     "pose": "sitting on his heels with one elbow on his knee and his chin in his paw, both sai tucked in his belt",
     "a": "a huge fanged yawn",
@@ -867,7 +867,7 @@
    "shocked": "flustered: one paw pressed over his mouth, the blue eyes wide and shining, a small gasp, the hat plume quivering"
   },
   "poses": {
-   "splash": "pivoting on one boot in a fencer's salute, the rapier raised upright before his face, the other arm swept out to the side, the plume and cassock flaring, a gracious smile and cold eyes at the viewer",
+   "splash": "one boot crossed in front of the other, two claws tipping the brim of his plumed hat, the rapier held point-down at his side, the cassock swinging, a gracious smile and cold narrowed eyes at the viewer",
    "idle": "a fencer's side stance with the front foot toward the right, the rapier held low and forward in his right paw, point angled down, the left paw on his hip, a polite smile",
    "windup": "a fencer's stance with the knees bent, the rapier drawn back beside his cheek with the point aimed right, the back arm curved behind him for balance",
    "attack": "a long fencer's lunge to the right, the back leg straight, the rapier thrust out at full reach in one paw, a thin glint line from its point ending inside the box, the free arm flung back",
@@ -876,9 +876,9 @@
    "serious": "standing side-on with his feet apart, the rapier drawn point-down in one paw, the white dueling glove held up from his belt in the other at chest height, cold narrowed eyes right",
    "leisure": "standing with his heels together, holding one red rose under his nose, eyes closed and smiling, the rapier sheathed on the baldric at his hip",
    "rest": {
-    "pose": "sitting on the ground with his legs folded neatly to one side, the rapier sheathed at his hip, eating one ripe pear",
-    "a": "a dainty bite of the pear",
-    "b": "dabbing his muzzle with a lace handkerchief"
+    "pose": "sitting with one knee up and his forearm draped over it, the rapier sheathed at his hip, the white dueling glove dangling from his paw",
+    "a": "eyes closed, a slow purr",
+    "b": "one eye opened, a gracious smile"
    },
    "work": {
     "trade": "Negotiation",
@@ -1008,9 +1008,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "kneeling on one knee over a small pile of kindling at his knee, striking two flints together, sparks flying",
-    "a": "the flints held apart, ready to strike",
-    "b": "the flints struck together, a shower of sparks onto the kindling"
+    "pose": "crouched on his heels, sharpening one wooden stake with his claws, shavings flying",
+    "a": "one claw drawn down the stake",
+    "b": "the point held up and checked, a silent grin"
    },
    "windup": "crouched low on wide-planted feet, both clawed hands drawn back at his hips with the claws out, tail raised, ready to spring"
   },
@@ -1158,9 +1158,9 @@
    },
    "work": {
     "trade": "Artistry",
-    "pose": "sitting on his heels, sketching with a charcoal stick on one sheet of paper on a small board on his knee, the longbow laid beside him",
-    "a": "the charcoal sweeping across the paper",
-    "b": "the sketch held up at arm's length, squinting at it"
+    "pose": "standing with one hip out, the longbow upright beside him, writing one ribbon note on a slip of paper against his forearm with a stub of charcoal",
+    "a": "writing, a hungry grin",
+    "b": "rolling the note round an arrow shaft, a wink"
    }
   },
   "_kit": [
@@ -1284,13 +1284,13 @@
    "shocked": "cartoonish shock: a spit-take spray from his puffed cheeks, the eyes bugging huge, his round ears shot up"
   },
   "poses": {
-   "splash": "one foot crossed behind the other, three throwing knives tumbling in an arc between his paws at chest height, more on the knife cord across his hips, a huge open-mouthed grin at the viewer",
-   "idle": "weight on the back foot, one throwing knife flipping in his right paw at waist height, the left paw on the knife cord at his hip, grinning and chattering to the right",
+   "splash": "crouched on his heels as if on a riverbank, one throwing knife held ready by his ear, the other paw shading his eyes to spot a fish, a huge open-mouthed grin at the viewer",
+   "idle": "feet apart, weight on the back foot, one throwing knife held up by the blade beside his ear ready to throw, the other paw on the knife cord at his hip, grinning and chattering to the right",
    "windup": "side-on to the right with his feet apart, a throwing knife drawn back beside his ear, the other arm pointing right to aim, mouth open narrating the throw",
    "attack": "a sidearm throw to the right off his front foot, three throwing knives fanning out to the right with little spin lines, ending inside the box, the knife cord at his hips, shouting",
    "hurt": "knocked back onto his rear foot, one forearm up to guard, a knife clutched in the other paw, yelping, one brace snapped, the knife cord torn, the waders ripped at the knee, the other brace still holding",
    "victory": "feet apart, holding up one throwing knife with a tiny river fish wriggling on its point at chest height, laughing, the knife cord at his hips",
-   "serious": "feet apart and side-on to the right, three throwing knives fanned between the claws of one paw at chest height, the other paw on the knife cord, eyes narrowed, the grin gone",
+   "serious": "feet apart and side-on, one throwing knife held out at arm's length by the handle, sighting the foe along its blade, the other paw on the knife cord, the grin gone",
    "leisure": "sitting with his knees drawn up, a short cane fishing rod held upright in both paws, the line hanging, chattering away to himself, the knife cord at his hips",
    "rest": {
     "pose": "crouched in a deep squat with his knees wide, the knife cord at his hips, eating noodles from one bowl held at his chin with chopsticks",
@@ -1306,7 +1306,8 @@
   },
   "_kit": [
    "knife"
-  ]
+  ],
+  "posture": "crouching"
  },
  "firearm": {
   "_sheet": {
@@ -1496,7 +1497,7 @@
    "splash": "leaping sideways across the panel with one knee tucked, the black iron fire tome flung open in one paw with flames roaring off its pages, the other fist punching out a burst of fire, yelling at the viewer",
    "idle": "feet apart, the fire tome held open on his left forearm with its pages smouldering, a small flame burning on his right palm at chest height, a scowl to the right",
    "windup": "feet set apart, the fire tome open in one paw, the other fist drawn back to his hip wreathed in fire, mouth open mid-yell",
-   "attack": "feet planted on the left, the fire tome open in one paw, the other paw thrust out to the right throwing a roaring stream of fire that ends inside the box, yelling",
+   "attack": "a huge punch to the right off his front foot, the fire tome open in his other paw, a giant fist of fire launched from his knuckles and blasting apart at the right end of the box, yelling",
    "hurt": "knocked back onto his rear foot, the fire tome clutched to his chest, a forearm up, yelling, the battle-robe ripped open over his furry chest, the sash and a trouser leg torn",
    "victory": "feet apart, arms folded with the fire tome tucked under one, muzzle turned up and aside with a 'hmph', cheeks flushed",
    "serious": "feet planted wide, the fire tome slammed shut in one paw with flames leaking out between its iron covers, the other fist clenched at his chest, a furious glare to the right",
@@ -1844,12 +1845,12 @@
    "attack": "a lunge to the right, the bronze knife slashed out at full reach, a long whip of crimson light lashing right off the blade and ending inside the box",
    "hurt": "knocked back onto his rear foot, the bronze knife held up to guard, a hissing snarl, the leather harness straps snapped across his furry chest, a paw wrap torn loose, the loincloth still tied",
    "victory": "feet apart, eyes half-lidded, running the flat of the bronze knife slowly past his tongue, purring",
-   "serious": "feet apart, his clenched fist glowing red at chest height, the bronze knife held point-down in the other paw, lips pressed in a thin smile, staring right",
+   "serious": "a low crouch on the balls of his feet, the bronze knife reversed along his forearm before his face, crimson threads whipping off it, his tail lashing, eyes over the blade to the right",
    "leisure": "sitting with one knee up, painting his claws dark red with a tiny brush, one small bottle between two fingers, the bronze knife stuck point-down in the ground beside him",
    "rest": {
-    "pose": "sitting on the ground with one knee up, the bronze knife beside his boot, sipping dark red wine from one gold goblet",
-    "a": "a slow sip",
-    "b": "the goblet lowered, a slow cruel smile"
+    "pose": "curled up on his side with his knees drawn in and his tail wrapped over his nose, the bronze knife laid by his paws, napping",
+    "a": "asleep, the tail tip twitching",
+    "b": "one eye opened, a lazy cruel smile"
    },
    "work": {
     "trade": "Intimidation",
@@ -2195,9 +2196,9 @@
    "serious": "feet apart, the prayer wheel held up before his chest in both paws, ribbons of glowing script locked in a ring round him, his eyes fully open and steady to the right",
    "leisure": "sitting on his heels, folding one paper crane on his knee, the prayer wheel set beside him, a tiny serene smile",
    "rest": {
-    "pose": "sitting cross-legged in a lotus, paws resting on his knees, the prayer wheel in his lap, meditating",
+    "pose": "standing on one wrapped foot with the other sole pressed to his inner knee, balancing, the prayer wheel turning slowly in one paw at his chest, eyes closed",
     "a": "eyes closed, a slow breath in",
-    "b": "a slow breath out, the shoulders settling"
+    "b": "the wheel slowing, his ears settling"
    },
    "work": {
     "trade": "Lore",
@@ -2333,9 +2334,9 @@
    "serious": "feet planted, the whip's lash pulled taut between both fists, the tiger crouched low in front of his boots snarling, both staring right",
    "leisure": "crouched on his heels, scratching the big tiger under the chin as it leans into his paw, a rare soft look, the coiled whip hanging at his belt",
    "rest": {
-    "pose": "sitting cross-legged, the tiger lying curled beside him with its head on his knee, the coiled whip at his belt, chewing one strip of jerky",
-    "a": "tearing a bite of the jerky",
-    "b": "tossing a scrap to the tiger"
+    "pose": "sitting with his knees apart and his forearms on them, the coiled whip at his belt, head hanging, catching his breath, the big tiger lying beside him licking his ear",
+    "a": "head down, panting",
+    "b": "pushing the tiger's muzzle off his ear, a scowl"
    },
    "work": {
     "trade": "Negotiation",
@@ -2607,12 +2608,12 @@
    "attack": "a big swing of the pickaxe to the right, his round body twisted into it, the pick point at full reach, a spray of rock chips and crystal sparks ending inside the box",
    "hurt": "knocked back onto his rear foot, the pickaxe held upright before him, wincing, the hood-cape ripped, his crystal pouches torn open, a trouser leg torn, the wide belt still buckled",
    "victory": "feet apart, the pickaxe planted head-down beside him, wiping his brow with the back of his paw, a kind relieved smile, the brass lantern at his belt",
-   "serious": "feet apart, the brass lantern unhooked from his belt and held up at head height, the pickaxe hanging head-down by his boot in the other paw, squinting right",
-   "leisure": "sitting on his heels, the pickaxe laid beside him, holding one small crystal up to the brass lantern's glow at his belt, eyes wide with wonder",
+   "serious": "feet planted wide, his big body squared, the pickaxe held angled across his front in both paws like a barrier, ears flat, a calm hard stare to the right",
+   "leisure": "sitting on his heels, the pickaxe laid beside him, carving one tiny wooden pony with a small knife, the brass lantern glowing at his belt, a tender smile",
    "rest": {
-    "pose": "standing with his weight leaned on the pickaxe planted upright beside him, his boots crossed at the ankle, eating one meat pasty held in his free paw",
-    "a": "a big bite of the pasty",
-    "b": "chewing, crumbs on his belly fur"
+    "pose": "lying curled on his side, his head pillowed on one arm, the pickaxe laid beside him, the brass lantern dimmed at his belt",
+    "a": "asleep, his round belly rising",
+    "b": "a sleepy purr, one ear twitching"
    },
    "work": {
     "trade": "Mining",
@@ -2740,18 +2741,18 @@
    "shocked": "cartoonish shock: the eyes bugging, his black hair and cat ears shot straight up, a little puff of smoke from his hair, a big sweat drop"
   },
   "poses": {
-   "splash": "squatting low on the balls of his feet with his knees wide, forearms on his knees, the hand drill dangling from one hand, a few gears spilling from his smock pocket, a beaming grin at the viewer",
+   "splash": "striding across the panel, tossing a handful of gears up from one paw, the hand drill held like a pistol at his hip, the brass goggles bouncing on his chest, a beaming grin at the viewer",
    "idle": "feet apart, the hand drill held like a pistol at his right hip, the left hand resting on the tool belt, a beaming grin to the right",
    "windup": "feet set apart, the hand drill pulled back at his chest, cranking its handle fast, a whirr of sparks at the bit",
    "attack": "a lunging jab to the right, the spinning hand drill thrust out at full reach, a spiral of sparks and wood chips ending inside the box, grinning",
    "hurt": "knocked back onto his rear foot, the hand drill clutched to his chest, wincing, the smock ripped open off his chest, gears spilling from a torn pocket, a pant leg torn",
    "victory": "feet apart, a big thumbs-up at chest height with a beaming grin, the hand drill in his other hand",
    "serious": "feet planted, the hand drill held up at chest height like a pistol aimed right, cranking it once, eyes narrowed, the grin gone",
-   "leisure": "sitting cross-legged, the hand drill beside his knee, watching one small clockwork mouse scurry over his palm, a beaming grin",
+   "leisure": "sitting with his legs stretched out, the hand drill beside him, playing one small harmonica cupped in both paws, eyes closed, grinning",
    "rest": {
-    "pose": "sitting cross-legged on the ground, the hand drill hung on his tool belt, kneading his sore neck with one hand",
-    "a": "pressing in, wincing",
-    "b": "rolling his neck, relieved"
+    "pose": "standing with his feet apart, both paws on his lower back, stretching, the hand drill hung on his tool belt",
+    "a": "leaning back, a groan",
+    "b": "upright again, a beaming grin"
    },
    "work": {
     "trade": "Crafting",
@@ -2760,7 +2761,6 @@
     "b": "the bit through, blowing the dust off"
    }
   },
-  "posture": "crouching",
   "_kit": [
    "drill"
   ]
@@ -2895,9 +2895,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "kneeling on one knee, tying one bundle of firewood with cord, the hunting bow laid beside him, the ration pack on his back",
-    "a": "the cord wrapped round the sticks",
-    "b": "the knot yanked tight, a grumble"
+    "pose": "standing with his feet apart, the hunting bow slung on the ration pack, hefting one bundle of firewood tied with cord up onto his shoulder",
+    "a": "the bundle heaved up to his chest",
+    "b": "onto his shoulder, a grumble"
    }
   },
   "posture": "sitting",
@@ -3029,7 +3029,7 @@
    "serious": "feet apart, the merchant's scales held out level at chest height, weighing toward the right with narrowed eyes, the hand bell silent at his hip",
    "leisure": "standing with his feet apart, juggling three oranges in an arc at chest height, laughing, the hand bell and the scales hanging at his belt",
    "rest": {
-    "pose": "sitting cross-legged on the ground, the hand bell and the scales beside him, munching one big pretzel",
+    "pose": "sitting with his legs stretched out wide, the hand bell and the scales beside him, munching one big pretzel",
     "a": "a big bite of the pretzel",
     "b": "chewing, waving the pretzel cheerfully"
    },
@@ -3370,8 +3370,8 @@
   "poses": {
    "splash": "hip cocked, the long steel dirk held upright at face height with his thumb drawn along its edge, the ring of stolen keys swinging from his other claw, a cocky one-fang smirk at the viewer",
    "idle": "feet apart, the long dirk held in reverse grip low by his right thigh, the left paw balled in its brass knuckles, a cocky smirk to the right",
-   "windup": "feet apart and knees bent, the dirk drawn back at his hip, the brass-knuckled fist raised to guard, weight on the back foot",
-   "attack": "a lunging stab to the right behind a brass-knuckle feint, the long dirk thrust out at full reach, a flash line ending inside the box",
+   "windup": "feet apart and knees bent, the brass-knuckled fist drawn back at his shoulder, the dirk held in reverse grip at his other hip",
+   "attack": "a hard brass-knuckled hook punch to the right, his body twisted into it, an impact burst at full reach inside the box, the dirk held back in reverse grip in his other hand",
    "hurt": "knocked back onto his rear foot, the dirk held up to guard, a snarl, the knit jersey ripped open over his furry chest, one brace snapped, the cap knocked askew",
    "victory": "feet apart, a two-finger salute off his cap brim with a cocky smirk, the dirk held low in his other paw",
    "serious": "feet apart, the brass-knuckled fist and the long dirk crossed at the wrists before his chest, eyes narrowed to the right, the smirk gone",
@@ -3575,13 +3575,13 @@
    "shocked": "indignant: an offended gasp, the nose up, brows shot up, his ruff puffed out"
   },
   "poses": {
-   "splash": "standing with one hip out, the bubbling green flask held up at eye level, the brass-bound recipe book open on his other palm, green fumes curling, sneering at the viewer over the flask",
+   "splash": "standing with one hip out and his nose raised, the brass-bound recipe book open on one palm, flicking its page with a claw, the green flask hooked at his belt, a sneer at the viewer",
    "idle": "feet apart, the bubbling green flask swirled at chest height in his right paw, the recipe book tucked under his left arm, a sneer to the right",
    "windup": "feet apart, the green flask drawn back beside his ear in one paw, the recipe book under his other arm, a superior sneer",
    "attack": "feet planted on the left, the bubbling green flask thrown to the right in an arc, shattering in a big burst of toxic green smoke that ends inside the box",
    "hurt": "knocked back onto his rear foot, the green flask clutched to his chest, an offended gasp, the leather jerkin's buckles burst open over his furry chest, two sleeve vials cracked",
    "victory": "feet apart, the green flask and the recipe book tucked under one arm, a slow sarcastic clap at chest height, the nose raised",
-   "serious": "feet apart, the green flask held up at head height glowing bright, the recipe book under his arm, a cold sneer down his flat nose to the right",
+   "serious": "feet apart, arms folded with the green flask in one paw, the recipe book under his arm, a cold sneer down his flat nose to the right",
    "leisure": "standing with one hip out, admiring himself in one hand mirror and smoothing his fluffy ruff, the green flask hanging at his belt, the recipe book under his arm",
    "rest": {
     "pose": "sitting with his legs crossed at the knee, the green flask and the recipe book beside him, sipping from one glass of fizzing green tonic",

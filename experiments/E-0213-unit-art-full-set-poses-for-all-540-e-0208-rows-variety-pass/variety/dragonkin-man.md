@@ -1,0 +1,529 @@
+# dragonkin-man: every pose slot, all 45 rows
+
+## splash
+
+- `two-handed-heavy` (Dragonkin tyrant): feet planted wide, arms folded high across his scaled chest, the greataxe planted blade-down beside him, its haft leaned on his arm, the banner cloak flaring, a cruel fanged laugh at the viewer
+- `two-handed-graceful` (Dragonkin glaive dancer): spinning on the ball of one bare clawed foot, the glaive twirled in a glittering arc along the panel's diagonal behind him, his free hand blowing a kiss at the viewer, his hair and sash flying
+- `polearm` (Dragonkin warlord): a slow regal stride across the panel, the halberd carried upright at his side with its gold dragon-wing blade high above, coat tails swinging, chin lifted, a half-lidded fanged smirk at the viewer
+- `weapon-and-shield` (Dragonkin shield knight): heels together and chin up, the heater shield held up on his arm before his chest with its brass dragon crest turned to the viewer, the arming sword held upright at his side, a solemn watchful stare at the viewer
+- `dual-wield` (Dragonkin sellsword): walking from left to right with a heavy war pick dragged in each fist, both iron spikes scraping sparks along the ground, his head turned to the viewer with a flat, bored stare
+- `single-weapon` (Dragonkin swordmaster): a low iaido stance with his feet wide and knees bent, one clawed hand drawing the katana a thumb's width from the black scabbard at his hip, the sleeves and topknot cord swaying, calm eyes on the viewer
+- `unarmed` (Dragonkin harbour boxer): one foot forward, tying off the tape on his left fist with his fangs, the taped right fist raised beside his face, steady, flat eyes on the viewer
+- `natural-weapons` (Dragonkin pit escapee): crashed down in a hero landing, one knee and one clawed fist on the ground, the other arm flung back with its broken chain whipping, tail lashing, head up, laughing wildly at the viewer
+- `unorthodox-melee` (Dragonkin anvil swinger): spinning on wide feet like a hammer thrower, the anvil swung round on its heavy chain in a big circle behind him, his torso twisted, beaming a toothy grin at the viewer
+- `bow` (Dragonkin ranger): feet a stride apart, an arrow nocked and the tall horn-and-sinew longbow held low on a slant across his hips, the arrow pointed down toward his front foot, a tired sardonic half-smile at the viewer
+- `crossbow` (Dragonkin war-wagon arbalester): sitting on the huge steel arbalest laid on its side, one boot crossed over his knee, an elbow on that knee and his chin on his fist, a deadpan stare at the viewer
+- `throwing` (Dragonkin javelineer): leaping sideways across the panel in a long running stride, one javelin cocked back by his ear ready to throw, the other arm pointing ahead, the quiver of javelins on his back, a cocky lopsided grin at the viewer
+- `firearm` (Dragonkin powder-gunner): a wide stance, both arms flung out to the sides firing a wheellock pistol each way in bursts of flame and smoke, the hand cannon slung on his back, a reckless grin at the viewer
+- `unorthodox-ranged` (Dragonkin rocketeer): caught in a little hop off both feet, the bamboo launcher braced under one arm firing a fire-arrow rocket off to the side in a spray of sparks, his free fist pumped, laughing open-mouthed at the viewer
+- `fire-magic` (Dragonkin pyromancer): up on the toes of one boot like a ringmaster, the fire-crowned staff raised in one hand like a baton, a ribbon of flame looping round his body, his free arm flung out in a flourish, grinning at the viewer
+- `frost-magic` (Dragonkin ice king): turning on one heel in a slow courtly pivot, sweeping the ice-crystal scepter in an arc that leaves a trail of frost crystals round him, his mane and coat skirts swinging, a cool gaze at the viewer
+- `lightning-magic` (Dragonkin hedge storm-caller): standing with one knee bent in, a crackling ball of violet lightning cupped in both clawed hands at his chest like a candle, sparks arcing up his arms, a warm, rueful grin at the viewer
+- `dark-magic` (Dragonkin soul-broker): standing with his feet apart, the long soul contract unrolling from one raised claw all the way down to his boots, the black-glass lantern of trapped cyan wisps held out in the other hand, a warm smile at the viewer
+- `elemental-magic` (Dragonkin elemental hoard-lord): hovering above the ground with his boots pointed and his arms spread wide and possessive, the four elemental orbs of fire, ice, stone and storm circling him in a ring, his mane streaming, a proud glare at the viewer
+- `blood-magic` (Dragonkin blood warlock): one boot crossed in front of the other, a clawed thumb drawn along the obsidian dagger held upright at face height, its blood curling into crimson chains round him, a patient amused smile at the viewer
+- `unorthodox-magic` (Dragonkin mirror mage): posing with his weight on one leg and one hand on his hip, the gilt hand mirror held up beside his face so his reflection and his smirk both face the viewer, shards of light glittering round him
+- `fae` (Dragonkin fae-bargained gentle): sitting cross-legged in a glowing ring of tiny toadstools, a cluster of pixie lights cupped in his big hands at his chest, more pixie lights spiralling up round him, a wide-eyed earnest smile at the viewer
+- `holy` (Dragonkin paladin): stepping forward on a bent front knee, the glowing gilded warhammer raised high in one fist like a beacon, his other arm curled in a proud flex, the teal cape flaring, beaming at the viewer
+- `spirit-nature` (Dragonkin moss-scaled shaman): leaning on the crooked root staff planted upright beside him, ankles crossed, one hand on his round belly, glowing spirits swirling up from the moss on his scales, a warm sleepy grin at the viewer
+- `faith` (Dragonkin mountain monk): heels together and back straight, the gold reliquary held up at shoulder height toward the viewer with light behind it, the long iron staff planted upright in his other hand, cloak billowing, a serene half-smile
+- `draconic` (Dragonkin ancestor-dragon caller): feet apart, arms folded high, the heavy greatsword planted point-down beside him, the small cat-sized ghostly ancestor dragon perched on his wing pauldron ranting in his ear while he stares stone-faced at the viewer
+- `animal-companion` (Dragonkin wyvern tamer): feet wide, his gauntleted arm flung out to the side with the hawk-sized rust-orange wyvern landing on it, wings spread wide, his other hand on his hip, a dominant smirk at the viewer
+- `unorthodox-spirit` (Dragonkin haunted-coin steward): bowing courteously from the waist with one foot drawn back and a hand on his chest, the other hand holding out the open purse as pale coin-ghosts spill and swirl round him, eyes up at the viewer, a smooth smile
+- `nature` (Dragonkin mountain spirit): floating cross-legged above the ground, the antler-wood staff floating upright beside him with its seed pod glowing, his palms up on his knees with tiny pebbles orbiting them, the mane drifting up, a serene smile at the viewer
+- `athletics` (Dragonkin dockhand): turned half away on planted feet, one fresh fish thrust out to the side at arm's length, the iron cargo hook hanging from his other fist, his face turned to the viewer in a flustered scowl
+- `mining` (Dragonkin mine lord): feet wide, the heavy pickaxe propped on one shoulder at a diagonal, flipping one gold coin off his other thumb, the lantern swinging at his belt, the cloak swirling, a smug grin at the viewer
+- `cooking` (Dragonkin pit-roast master): taking a wide step, the whole roast on its spit swung round in an arc trailing steam and savoury smoke, the long carving knife flourished in his other hand, a broad, showy grin at the viewer
+- `crafting` (Dragonkin tinker): sitting cross-legged with the half-open clockwork lock in his lap, little springs and gears floating round it, glaring up at the viewer through his loupe as if interrupted, a grumpy flushed scowl
+- `tailoring` (Dragonkin tailor): kneeling on his heels, shyly holding up one tiny embroidered lucky charm toward the viewer in both big hands, the big shears and the measuring ribbon in his lap, a shy blush at the viewer
+- `survival` (Dragonkin hunter): feet set apart, a loop of the rope spinning round him like a lasso from one raised hand, the hunting knife held low in the other, the hood-scarf trailing, a predatory half-smile at the viewer
+- `artistry` (Dragonkin troubadour): striding across the panel mid-song, cranking the dragon-painted hurdy-gurdy slung at his hip, glowing musical notes swirling round him, the capelet swinging, a bright open smile at the viewer
+- `negotiation` (Dragonkin merchant prince): weight on one hip, holding up the gold balance scale in one hand with the fat coin purse tipping one pan down, tapping his snout with the other claw, a sly wink at the viewer
+- `leadership` (Dragonkin siege commander): at ease on planted feet, the heavy broadsword point-down before him under one hand, the other hand holding a bitten red apple, the spyglass on its baldric, a grim, steady stare at the viewer
+- `intimidation` (Dragonkin enforcer): one foot forward, tugging the cuff of one black glove tight, the spiked chain wrapped round his other fist with its loose end swinging, a polite, chilling smile at the viewer
+- `lore` (Dragonkin cartographer): feet apart, the long brass dividers held up at arm's length as if measuring the viewer like a map, one eye squinting, the brass-bound map case tucked under his other arm, a stern frown
+- `smithing` (Dragonkin courting smith): one hip cocked, one hand behind his head to show off his sweaty arm, the forging hammer hanging from the other hand, the tongs in his belt, a sly, hungry grin and a cocked brow at the viewer
+- `roguery` (Dragonkin cutpurse): crouched low on the balls of his feet, the curved dagger in reverse grip in one hand, tossing the stolen jeweled idol up from the other, the half-cloak flaring, a sly, crooked smirk at the viewer
+- `animal-handling` (Dragonkin drover): sitting on the ground with one knee up and his forearm draped over it, the tall herdsman's crook leaning upright against him, the other leg folded, a slow, easy smile at the viewer
+- `doctor` (Dragonkin bone-setter): down on one knee, a long white bandage unrolled between his big hands in a sweeping arc, a bundle of wooden splints laid across his raised knee, a calm, unblinking stare at the viewer
+- `alchemy` (Dragonkin vain alchemist): one foot forward in an orator's stance, holding the bubbling chartreuse flask aloft in one hand, his other hand on his medal-pinned chest, chartreuse smoke curling round him, a pompous grin at the viewer
+
+## idle
+
+- `two-handed-heavy` (Dragonkin tyrant): feet planted wide, the greataxe hanging head-down from his right fist at arm's length, its notched bloody blade by his knee, his left claws flexing at his hip, a cruel fanged grin to the right
+- `two-handed-graceful` (Dragonkin glaive dancer): light on the balls of his bare feet, the glaive held upright at arm's length forward, its butt by his right toe, his free hand curled at his chest, a flirty smile to the right
+- `polearm` (Dragonkin warlord): feet apart with his back straight, the halberd resting upright against his right shoulder, its butt in his right palm at the hip, his left hand resting on the sash, chin raised to the right
+- `weapon-and-shield` (Dragonkin shield knight): standing tall with his heels together, the heater shield on his left arm held flat against his side, the arming sword held upright before his chest in a guard's carry, a solemn watchful stare to the right
+- `dual-wield` (Dragonkin sellsword): feet apart with his weight back, a war pick hanging spike-down from each fist at his sides, shoulders loose, a flat stare to the right
+- `single-weapon` (Dragonkin swordmaster): feet apart, relaxed, the katana sheathed at his left hip, his left hand on the scabbard and the right hand resting on the hilt, mouth closed, eyes calm to the right
+- `unarmed` (Dragonkin harbour boxer): a heavy boxer's stance with the left foot forward and his weight back, both taped fists up at his chin, a flat, unbothered stare to the right
+- `natural-weapons` (Dragonkin pit escapee): feet wide, rolling his shoulders, the broken chains swinging from his wrists, one clawed fist raised by his chin and the other loose at his hip, the tail lashing, laughing to the right
+- `unorthodox-melee` (Dragonkin anvil swinger): feet planted wide, the chain wrapped round his right fist with the anvil hanging from it beside his boots, his left fist on his hip, beaming to the right
+- `bow` (Dragonkin ranger): feet apart, side-on to the right, the longbow slung diagonally across his back, his right hand resting on the quiver strap at his chest, the left hand loose, a bored look
+- `crossbow` (Dragonkin war-wagon arbalester): feet planted wide, the steel arbalest held upright against his chest in both arms, its stock braced on his hip and the prod by his collar, a deadpan stare to the right
+- `throwing` (Dragonkin javelineer): light on his feet with his weight on the back foot, one javelin held upright in his right hand with its butt by his sandal, the quiver of javelins on his back, a cocky grin right
+- `firearm` (Dragonkin powder-gunner): feet apart, a wheellock pistol in each fist pointing down along his thighs, the hand cannon slung on his back, an eager grin to the right
+- `unorthodox-ranged` (Dragonkin rocketeer): feet apart, the bamboo launcher held upright at his right side by its grip with its mouth beside his head and a rocket fizzing in it, the rocket quiver on his back, grinning right
+- `fire-magic` (Dragonkin pyromancer): feet apart with one heel lifted, the fire-crowned staff twirled upright like a baton in his left hand, a ribbon of flame trailing off its crown, his right hand on his hip, a cocky grin to the right
+- `frost-magic` (Dragonkin ice king): feet apart with his back straight, the ice-crystal scepter upright in his right hand with its foot by his boot, his left hand behind his back, a cool gaze right
+- `lightning-magic` (Dragonkin hedge storm-caller): feet apart, his left hand loose at his side fizzing with small violet sparks, his right hand raised at chest height holding a crackling ball of lightning, a warm grin to the right
+- `dark-magic` (Dragonkin soul-broker): feet apart, the black-glass lantern of cyan wisps hanging from his left hand at his side, the rolled soul contract held in his right at chest height, a genial smile right
+- `elemental-magic` (Dragonkin elemental hoard-lord): feet planted wide, arms folded over his chest, the four elemental orbs circling him at chest height, a possessive glare to the right
+- `blood-magic` (Dragonkin blood warlock): feet apart, the obsidian dagger held low in reverse grip at his right hip, a thin chain of blood coiling round his left wrist, a thin smile to the right
+- `unorthodox-magic` (Dragonkin mirror mage): feet apart with one heel lifted, the gilt hand mirror held at chest height in his right hand turned to the right, his left hand on his hip, a preening smirk
+- `fae` (Dragonkin fae-bargained gentle): feet apart, both big hands held open at chest height cupping a cluster of glowing pixie lights, an earnest smile to the right
+- `holy` (Dragonkin paladin): feet apart, the gilded warhammer hanging head-down from his right fist beside his boot, his left arm loosely flexed, the helm at his hip, a huge beaming grin to the right
+- `spirit-nature` (Dragonkin moss-scaled shaman): feet apart, the crooked root staff upright in his left hand beside him, his right hand open at his side with a small glowing spirit floating over it, a sleepy grin to the right
+- `faith` (Dragonkin mountain monk): feet apart, the long iron staff upright in his right hand with its foot by his boot, the gold reliquary held at chest height in his left hand, serene
+- `draconic` (Dragonkin ancestor-dragon caller): feet planted wide, the greatsword held upright at his right side by the grip with the blade pointing up, the small ghostly ancestor dragon perched on his wing pauldron, a stern stare right
+- `animal-companion` (Dragonkin wyvern tamer): feet apart, the hawk-sized wyvern perched on his raised left gauntlet at chest height, his right claws flexing at his side, a smirk to the right
+- `unorthodox-spirit` (Dragonkin haunted-coin steward): feet together with his back straight like a butler, the coin purse held at chest height in his right hand, his left hand behind his back, a courteous smile to the right
+- `nature` (Dragonkin mountain spirit): feet planted wide, the tall antler-wood staff upright in his right hand with its seed pod glowing beside his horns, his left hand open at his side, a serene smile to the right
+- `athletics` (Dragonkin dockhand): feet apart, the long iron cargo hook hanging point-down from his right fist by his knee, his left fist balled, a scowl to the right
+- `mining` (Dragonkin mine lord): feet planted wide, the iron pickaxe held head-down at his right side by the haft, the lantern hung from his belt, his left thumb in his belt, a smug grin to the right
+- `cooking` (Dragonkin pit-roast master): feet apart, the roast on its spit held upright in his left hand with the spit's foot by his boot, the carving knife in his right hand at his hip, a broad grin to the right
+- `crafting` (Dragonkin tinker): feet apart, the clockwork lock held ticking at chest height in his left hand, his right hand on his tool belt, a grumpy scowl to the right
+- `tailoring` (Dragonkin tailor): feet apart, the big silver shears held closed point-down in his right hand, the measuring ribbon draped round his neck, his left hand shyly at his chest, a gentle look right
+- `survival` (Dragonkin hunter): feet apart and knees soft, the hunting knife in reverse grip at his right hip, the coil of rope looped at his left hip, a narrow stare to the right
+- `artistry` (Dragonkin troubadour): feet apart, the hurdy-gurdy on its strap at his hip, his left hand on its keys and the right on the crank, a hopeful smile to the right
+- `negotiation` (Dragonkin merchant prince): feet apart, the gold balance scale hanging from his left hand at his side, the fat coin purse bouncing in his right palm, a jolly grin to the right
+- `leadership` (Dragonkin siege commander): feet planted apart, the broadsword held point-down at his right side by the hilt, the spyglass on its baldric, his left hand behind his back, a grim stare right
+- `intimidation` (Dragonkin enforcer): feet apart, the spiked chain wrapped round his right fist with its end dangling to his knee, his left gloved hand adjusting the cravat pin, a polite smile to the right
+- `lore` (Dragonkin cartographer): feet apart, the brass-bound map case tucked under his left arm, the long brass dividers held point-down in his right hand like a cane, a disapproving frown to the right
+- `smithing` (Dragonkin courting smith): feet planted apart, the forging hammer in his right fist at his hip, the tongs in his left hand, a sly grin to the right
+- `roguery` (Dragonkin cutpurse): light on his feet, the curved dagger held low in his right hand, the stolen jeweled idol tucked in the crook of his left arm, a sly smirk to the right
+- `animal-handling` (Dragonkin drover): feet planted apart, the tall herdsman's crook held upright in his right hand with its hook beside his head, his left thumb hooked in his coat pocket, a slow smile to the right
+- `doctor` (Dragonkin bone-setter): feet apart, a bundle of wooden splints held in his right hand like a baton at his side, a roll of bandage in his left, a calm stare to the right
+- `alchemy` (Dragonkin vain alchemist): feet apart, the bubbling flask held at chest height in his right hand, his left thumb hooked in the vial bandolier, a pompous grin to the right
+
+## windup
+
+- `two-handed-heavy` (Dragonkin tyrant): feet set wide, the greataxe swung back low behind his right hip in both clawed hands, its blade near the ground, torso twisted away, the banner cloak flaring, grinning
+- `two-handed-graceful` (Dragonkin glaive dancer): feet crossed mid-turn, the glaive swept back low behind him in both hands, the crescent blade trailing near the ground, a sly sideways smile
+- `polearm` (Dragonkin warlord): a deep stance with his feet wide, the halberd hauled back behind his right shoulder in both hands, its gold blade at head height behind him, his tail raised, eyes cold
+- `weapon-and-shield` (Dragonkin shield knight): feet set wide, his shoulder pressed behind the heater shield, the arming sword drawn back beside his hip, braced to charge
+- `dual-wield` (Dragonkin sellsword): feet set wide, both war picks cocked back at ear height with the elbows out, ready to hook, eyes flat
+- `single-weapon` (Dragonkin swordmaster): a deep crouch on bent knees, body twisted away, his right hand gripping the katana's hilt at his left hip, ready to draw
+- `unarmed` (Dragonkin harbour boxer): feet planted, his right shoulder dropped and the taped right fist drawn back at his hip, the left fist guarding his chin
+- `natural-weapons` (Dragonkin pit escapee): crouched low on wide feet, the right arm whipped back so its broken chain trails behind, claws spread, tail coiled, ready to lunge
+- `unorthodox-melee` (Dragonkin anvil swinger): feet planted wide, torso twisted away, the anvil swung back low behind him on its chain in both fists, grinning
+- `bow` (Dragonkin ranger): side-on with his feet apart, the longbow raised upright before him in his left hand, an arrow nocked and the string drawn back to his chest, eyes narrowing right
+- `crossbow` (Dragonkin war-wagon arbalester): feet planted wide, the arbalest swung down onto his hip and tilted down-right, its prod angled toward the ground, one hand cranking the last click of the windlass
+- `throwing` (Dragonkin javelineer): a long side-on step, one javelin drawn back beside his ear with its point angled up, his left arm pointing ahead to the right, the quiver of javelins on his back
+- `firearm` (Dragonkin powder-gunner): a side stance with his feet apart, the right pistol pulled in by his chest with its muzzle angled right, the left pistol low, the hand cannon on his back, teeth bared
+- `unorthodox-ranged` (Dragonkin rocketeer): feet set wide, the bamboo launcher swung down onto his hip and angled down to the right, lighting its fuse with a spark from one claw, grinning
+- `fire-magic` (Dragonkin pyromancer): feet set apart, the staff held upright beside him, his chest swelled and snout raised as he draws a deep breath, embers glowing between his jaws
+- `frost-magic` (Dragonkin ice king): feet set apart, the scepter swept back low at his side and angled down, frost gathering round its crystal head, his free hand open toward the right
+- `lightning-magic` (Dragonkin hedge storm-caller): feet set wide, both clawed hands drawn back to his right hip, violet lightning gathering between them in a crackling knot
+- `dark-magic` (Dragonkin soul-broker): feet set apart, the lantern lifted to chest height with its little door swung open, the soul contract unrolled in his other hand, the wisps stirring
+- `elemental-magic` (Dragonkin elemental hoard-lord): feet set wide, one clawed hand drawn back at his hip, the four orbs pulled into a tight spinning ring above that palm
+- `blood-magic` (Dragonkin blood warlock): feet set apart, the obsidian dagger drawn across his left palm, his blood welling up into a coiled crimson chain, a cruel smile
+- `unorthodox-magic` (Dragonkin mirror mage): feet set apart, the hand mirror swung back to his left hip, light gathering on its glass, posing
+- `fae` (Dragonkin fae-bargained gentle): kneeling on one knee, one palm pressed to the ground, pixie lights spiralling down his arm into it
+- `holy` (Dragonkin paladin): feet planted wide, the warhammer drawn back low behind his right hip in both hands and glowing brighter, his torso twisted away
+- `spirit-nature` (Dragonkin moss-scaled shaman): feet set wide, the root staff swung back low in both hands and angled down, glowing spirits gathering along its length
+- `faith` (Dragonkin mountain monk): feet set wide, the iron staff drawn back low behind his hip in both hands and angled down, the gold reliquary swinging on its chain from his wrist, eyes calm
+- `draconic` (Dragonkin ancestor-dragon caller): feet set wide, the greatsword drawn back at his right hip in both hands, its point angled up toward the right, the small ghostly ancestor dragon rearing on his pauldron, roaring advice
+- `animal-companion` (Dragonkin wyvern tamer): feet set wide, his left gauntlet drawn back with the wyvern crouched on it, wings half open, his right claws spread
+- `unorthodox-spirit` (Dragonkin haunted-coin steward): feet apart, the purse opened in his left hand, a haunted gold coin drawn back between two claws of his right, ready to flick
+- `nature` (Dragonkin mountain spirit): feet set wide, the antler-wood staff swept back low in both hands and angled down, its seed pod glowing brighter, stone dust rising round his feet
+- `athletics` (Dragonkin dockhand): feet set wide, the cargo hook drawn back low behind his hip, torso twisted, teeth gritted
+- `mining` (Dragonkin mine lord): feet planted wide, the pickaxe drawn back low behind his hip in both hands, the lantern swinging at his belt, his gut braced
+- `cooking` (Dragonkin pit-roast master): feet set wide, the carving knife drawn back beside his ear, the roast on its spit held upright in his other hand, a sly grin
+- `crafting` (Dragonkin tinker): feet set apart, the clockwork lock wound tight and drawn back beside his ear in his right hand, sparks crackling from its keyhole
+- `tailoring` (Dragonkin tailor): feet set apart, the measuring ribbon swung in a loop beside his hip in one hand, the silver shears held closed in the other, brows set
+- `survival` (Dragonkin hunter): feet set wide, a loop of the rope spun at his side in his left hand, the hunting knife held back in his right, eyes narrowed
+- `artistry` (Dragonkin troubadour): feet set apart, the hurdy-gurdy swung forward on its strap, his right hand gripping the crank, his chest filling with breath to sing
+- `negotiation` (Dragonkin merchant prince): feet set apart, the fat coin purse swung back by his ear on its drawstring, the balance scale in his other hand, a sly grin
+- `leadership` (Dragonkin siege commander): feet set wide, the broadsword drawn back behind his right hip in both hands, the spyglass on its baldric, unhurried
+- `intimidation` (Dragonkin enforcer): feet set apart, the spiked chain unwound from his fist and swung in a circle at his side, a polite smile
+- `lore` (Dragonkin cartographer): feet set apart, the brass dividers spread open and drawn back beside his ear, the map case under his other arm
+- `smithing` (Dragonkin courting smith): feet set wide, the tongs drawn back beside his ear gripping one glowing rivet, the forging hammer in his other hand, a grin
+- `roguery` (Dragonkin cutpurse): a low crouch on bent knees, the curved dagger drawn back in reverse grip, the jeweled idol tucked in his elbow
+- `animal-handling` (Dragonkin drover): feet set wide, the tall crook raised behind his head in both hands, its hook trailing
+- `doctor` (Dragonkin bone-setter): feet set apart, the bandage roll drawn back beside his ear with its loose end trailing, the splints in his other hand
+- `alchemy` (Dragonkin vain alchemist): feet set apart, the goggles pulled down over his eyes, the bubbling flask drawn back beside his ear
+
+## attack
+
+- `two-handed-heavy` (Dragonkin tyrant): a spinning cleave on his front heel, the greataxe swept round at waist height to full reach on the right, a dark red blur ring ending inside the box, the cloak swirling, laughing
+- `two-handed-graceful` (Dragonkin glaive dancer): a spinning sweep to the right on one pivoting foot, the glaive slashed out level at full reach, the crescent blade leaving a magenta-and-gold arc that ends inside the box, hair and sash flying
+- `polearm` (Dragonkin warlord): a great overhead chop to the right, the halberd brought down from over his head in both hands, its gold dragon-wing blade biting the ground at full reach at the right end of the box, coat tails flying
+- `weapon-and-shield` (Dragonkin shield knight): a charging shield bash to the right on a long front leg, the heater shield driven out at full reach on his left arm, its brass crest flashing inside the box, the arming sword cocked back in his right hand
+- `dual-wield` (Dragonkin sellsword): feet planted on the left, a double hooking strike to the right, both war picks swung forward and down at full reach, their iron spikes biting at chest height, two short arcs ending inside the box
+- `single-weapon` (Dragonkin swordmaster): a lightning draw-cut to the right, stepping long on a bent front leg, the katana swept out level at full reach in one hand, a thin white slash line ending inside the box
+- `unarmed` (Dragonkin harbour boxer): a huge straight right punch to the right on a stepping front foot, the taped fist driven out at full reach, a ring of shockwave bursting from the knuckles inside the box
+- `natural-weapons` (Dragonkin pit escapee): a lunging claw rake to the right on a long front leg, the right claws ripping through the air at full reach with the broken chain lashing ahead, three red claw trails ending inside the box
+- `unorthodox-melee` (Dragonkin anvil swinger): feet planted on the left, a huge level swing to the right, the anvil flung out on its taut chain at full reach at chest height, a whoosh line trailing it and ending inside the box
+- `bow` (Dragonkin ranger): side-on on the left, the longbow tilted up and loosed in a high lob, the arrow arcing up and dropping steeply onto the right end of the box, a curved trail inside the box, a bored look
+- `crossbow` (Dragonkin war-wagon arbalester): feet braced wide on the left, the arbalest braced level on his hip in both hands, a heavy bolt streaking out to the right with a bang of the prod and ending inside the box
+- `throwing` (Dragonkin javelineer): a full-stride throw to the right, his right arm whipped through, the javelin flying level out to the right and ending inside the box, his back leg kicked up behind, the quiver of javelins on his back
+- `firearm` (Dragonkin powder-gunner): feet planted on the left, both arms thrust out to the right, the two wheellock pistols firing together in twin flashes and a long plume of smoke and fire ending inside the box, the hand cannon on his back
+- `unorthodox-ranged` (Dragonkin rocketeer): feet braced on the left, the bamboo launcher braced level on his hip, a fire-arrow rocket screaming out to the right in a trail of sparks and bursting in a firework flower inside the box
+- `fire-magic` (Dragonkin pyromancer): stepping long to the right, the staff swept forward in one hand, a roaring stream of fire breathed from his jaws out to the right and ending inside the box
+- `frost-magic` (Dragonkin ice king): feet planted on the left, the scepter thrust out to the right at full reach, a blizzard of ice shards streaming out to the right and ending inside the box
+- `lightning-magic` (Dragonkin hedge storm-caller): feet braced on the left, both palms thrust out to the right, a forked bolt of violet lightning streaking out to the right and ending inside the box in a burst
+- `dark-magic` (Dragonkin soul-broker): feet planted on the left, the lantern thrust out to the right, a stream of pale cyan wisps and glowing contract script spiralling out to the right and ending inside the box, the contract in his other hand
+- `elemental-magic` (Dragonkin elemental hoard-lord): feet planted on the left, one arm flung out to the right, the four orbs of fire, ice, stone and storm hurled out in a spinning line to the right and bursting inside the box
+- `blood-magic` (Dragonkin blood warlock): feet planted on the left, the obsidian dagger slashed out to the right, crimson blood chains whipping out to the right at full reach and snapping shut inside the box
+- `unorthodox-magic` (Dragonkin mirror mage): feet planted on the left, the hand mirror flashed out to the right, a spray of glittering shards of light flying out to the right like blades and ending inside the box, his reflection flickering in each
+- `fae` (Dragonkin fae-bargained gentle): kneeling on one knee on the left, one palm on the ground, a line of glowing toadstools bursting up along the ground to the right into a ring bound with pixie lights, ending inside the box
+- `holy` (Dragonkin paladin): feet planted wide on the left, a big rising swing of the glowing gilded warhammer to the right, swept from his hip to chest height at full reach, a burst of holy light ending inside the box
+- `spirit-nature` (Dragonkin moss-scaled shaman): feet planted on the left, the root staff thrust out to the right, a swarm of glowing forest spirits streaming out along it to the right and bursting into a tangle of vines inside the box
+- `faith` (Dragonkin mountain monk): feet planted on the left, a long sweeping strike of the iron staff to the right at chest height, the gold reliquary flaring on its chain at his wrist, a wave of golden light ending inside the box
+- `draconic` (Dragonkin ancestor-dragon caller): a long lunging thrust of the greatsword to the right in both hands, the small ghostly ancestor dragon flying ahead of the blade breathing violet spirit fire, both ending inside the box
+- `animal-companion` (Dragonkin wyvern tamer): feet planted on the left, his left arm flung out to the right, the wyvern launching off the gauntlet and diving to the right, claws out, as his own right claws rake, a slash trail ending inside the box
+- `unorthodox-spirit` (Dragonkin haunted-coin steward): feet planted on the left, a spray of haunted gold coins flicked to the right from the purse, each one bursting into a pale grasping coin-ghost that streams out and ends inside the box
+- `nature` (Dragonkin mountain spirit): feet planted on the left, the antler-wood staff swept forward to the right, a wave of jagged stone spikes and sprouting grass erupting along the ground to the right and ending inside the box
+- `athletics` (Dragonkin dockhand): feet planted wide on the left, a big swing of the iron cargo hook to the right at chest height and full reach, a whooshing arc ending inside the box
+- `mining` (Dragonkin mine lord): feet planted on the left, a big rising swing of the pickaxe to the right at chest height, its iron point leading, a burst of rock chips and sparks ending inside the box, the lantern at his belt
+- `cooking` (Dragonkin pit-roast master): a long lunging slash to the right, the carving knife swept out at full reach in a steaming arc ending inside the box, the roast on its spit held back upright in his other hand
+- `crafting` (Dragonkin tinker): feet planted on the left, a sidearm throw to the right, the clockwork lock flung out spinning and bursting open in a shower of springs, gears and sparks inside the box
+- `tailoring` (Dragonkin tailor): the measuring ribbon cast out to the right like a lasso, looping round at full reach and cinching tight inside the box, the big silver shears held back in his other hand
+- `survival` (Dragonkin hunter): feet planted on the left, the rope lashed out to the right as a long lasso, its loop snapping open at full reach inside the box, the hunting knife held ready in his other hand
+- `artistry` (Dragonkin troubadour): feet planted on the left, the hurdy-gurdy cranked hard, a roaring blast of glowing sound waves and musical notes streaming out to the right and ending inside the box, his mouth open in song
+- `negotiation` (Dragonkin merchant prince): feet planted on the left, the fat coin purse hurled out to the right on its drawstring, bursting open in a heavy spray of gold coins at full reach inside the box, the balance scale in his other hand
+- `leadership` (Dragonkin siege commander): feet planted wide, one unhurried step forward into a heavy level cut of the broadsword to the right at chest height, a broad steel arc ending inside the box, the spyglass swinging on its baldric
+- `intimidation` (Dragonkin enforcer): feet planted on the left, a long lash of the spiked chain to the right, its end whipping out at full reach and cracking inside the box, his other gloved hand behind his back
+- `lore` (Dragonkin cartographer): a precise lunging stab to the right, the long brass dividers thrust out at full reach, both points flashing in a straight bright line ending inside the box, the map case clutched under his other arm
+- `smithing` (Dragonkin courting smith): feet planted on the left, the tongs flung forward, a red-hot rivet hurled out of their jaws streaking to the right in a fiery line that ends inside the box, the forging hammer in his other hand
+- `roguery` (Dragonkin cutpurse): a quick dashing slash to the right on a long front leg, his body low, the curved dagger flicked out at full reach in a thin rust-red arc ending inside the box, the idol clutched to his chest
+- `animal-handling` (Dragonkin drover): a big overhead slam of the crook's shaft down to the right at full reach, a burst of dust where it lands inside the box
+- `doctor` (Dragonkin bone-setter): feet planted on the left, a sidearm throw to the right, the bandage roll flung out unspooling in a long white streak that snaps into a binding coil inside the box, the splints in his other hand
+- `alchemy` (Dragonkin vain alchemist): feet planted on the left, the goggles down, the flask lobbed to the right in a low arc and bursting in a big chartreuse explosion inside the box
+
+## serious
+
+- `two-handed-heavy` (Dragonkin tyrant): feet planted wide, the greataxe held upright before him, one claw drawn slowly along its bloody edge, eyes narrowed right in cold amusement
+- `two-handed-graceful` (Dragonkin glaive dancer): a low lunge stance with his bare clawed feet wide, the glaive held at a slant in both hands with its crescent blade angled forward and down toward the right at knee height, the smile gone, one eye narrowed
+- `polearm` (Dragonkin warlord): feet apart, the halberd held upright at his side in his right hand, his left claw pointing down at the ground before him in a command to kneel, jaw set, a cold half-lidded stare to the right
+- `weapon-and-shield` (Dragonkin shield knight): feet braced apart, his left arm swept back as if to keep someone behind him, the heater shield on it, the arming sword pointed forward and down toward the right, jaw set, a solemn hard stare
+- `dual-wield` (Dragonkin sellsword): feet apart, arms folded across the brigandine with a war pick in each fist, their iron spikes jutting out past his elbows, a flat stare to the right
+- `single-weapon` (Dragonkin swordmaster): feet apart, the sheathed katana held upright before his chest in his left fist, the right hand open beside the hilt, a cold, narrow stare right, mouth shut
+- `unarmed` (Dragonkin harbour boxer): feet planted wide, chin down, tapping his taped fists together twice in front of his chest, a flat stare right
+- `natural-weapons` (Dragonkin pit escapee): crouched low on his feet with both clawed hands planted on the ground before him like a beast about to spring, tail raised, a low growl to the right
+- `unorthodox-melee` (Dragonkin anvil swinger): feet planted wide, the anvil swinging slowly to and fro at his side on its chain like a pendulum, his face set in a rare frown, eyes right
+- `bow` (Dragonkin ranger): feet apart, arms folded, the longbow slung on his back, chin down, a cold flat stare to the right
+- `crossbow` (Dragonkin war-wagon arbalester): feet planted apart, the arbalest held upright at his side by the stock, one claw raised to his lips for silence, a flat warning stare right
+- `throwing` (Dragonkin javelineer): a sprinter's crouch on the balls of his feet, one hand on the ground, one javelin gripped upright in the other, the quiver of javelins on his back, eyes locked right
+- `firearm` (Dragonkin powder-gunner): feet planted, both pistols crossed at the wrists before his chest with the muzzles up beside his jaw, the hand cannon on his back, a hard fiery stare right
+- `unorthodox-ranged` (Dragonkin rocketeer): feet planted, the launcher held upright before him, one claw hovering over its fuse, the grin gone and the eyes narrowed right, a wisp of smoke from the muzzle
+- `fire-magic` (Dragonkin pyromancer): feet apart, the staff upright in the crook of his arm, smoke curling from his nostrils as he draws a deep breath, the grin gone, eyes narrowed to the right
+- `frost-magic` (Dragonkin ice king): feet apart, the scepter held upright before him in one fist, frost creeping up its length and spreading round his boots, an icy stare right
+- `lightning-magic` (Dragonkin hedge storm-caller): feet planted wide, head lowered, violet lightning crackling all down both arms to his fists, a hard glare right
+- `dark-magic` (Dragonkin soul-broker): feet apart, the lantern held up at head height so its cyan light falls up across his face, the smile gone, the contract hanging from his other hand
+- `elemental-magic` (Dragonkin elemental hoard-lord): feet planted, both clawed hands spread before his chest with the four orbs locked still in a tight square between them, smoke curling from his nostrils, an angry glare right
+- `blood-magic` (Dragonkin blood warlock): feet apart, the obsidian dagger held upright before his face with one narrowed eye showing past its edge, crimson chains coiled slack round his other arm, a thin smile, staring right
+- `unorthodox-magic` (Dragonkin mirror mage): feet apart, the hand mirror held up beside his face and turned outward to the right, his reflection glaring right with him, the smirk gone
+- `fae` (Dragonkin fae-bargained gentle): feet planted wide, brows knit, both fists clenched at his sides, the pixie lights round him blazing hot white, a determined stare right
+- `holy` (Dragonkin paladin): feet together, the glowing warhammer held upright before his chest in both hands like a holy sign, head bowed, a stern, set frown to the right
+- `spirit-nature` (Dragonkin moss-scaled shaman): feet planted wide, the root staff thumped down upright beside him, his other palm raised in a stern 'stop', the spirits hiding in his moss, a grumbly glare right
+- `faith` (Dragonkin mountain monk): front foot forward, the gold reliquary thrust out at chest height to the right, the iron staff upright in his other hand, a stern, devout stare
+- `draconic` (Dragonkin ancestor-dragon caller): feet apart, the greatsword planted point-down before him with both hands stacked on the pommel, the small ghostly ancestor dragon silent and glaring from his pauldron too, both staring right
+- `animal-companion` (Dragonkin wyvern tamer): feet planted wide, arms folded, the wyvern mantling and hissing on his spiked pauldron, a hard possessive glare right
+- `unorthodox-spirit` (Dragonkin haunted-coin steward): feet apart, the purse held out to the right on one palm with a pale coin-ghost rising from it, the smile fixed and the eyes cold
+- `nature` (Dragonkin mountain spirit): feet planted wide, the staff planted upright before him with its seed pod blazing, the ground cracking round his feet, his serene eyes gone stern to the right
+- `athletics` (Dragonkin dockhand): feet planted wide, the cargo hook gripped upright before him in both fists with its point by his face, a hard scowl right
+- `mining` (Dragonkin mine lord): feet planted wide, arms folded over his gut, the pickaxe leaning upright against his leg, the lantern at his belt, a hard, gruff stare right
+- `cooking` (Dragonkin pit-roast master): feet apart, honing the carving knife slowly along the iron rod of the roast's spit held upright before him, eyes narrowed right
+- `crafting` (Dragonkin tinker): feet planted, glaring right through the loupe, the clockwork lock held up beside his face, a tiny screwdriver in his other claw
+- `tailoring` (Dragonkin tailor): feet planted apart, his big body squared, the big silver shears held closed point-down in both hands before him like a guard, the ribbon round his neck, a quiet firm stare to the right
+- `survival` (Dragonkin hunter): a low crouch with one hand on the ground, the hunting knife held low and ready, the rope coiled at his hip, nostrils flared, scenting the air to the right
+- `artistry` (Dragonkin troubadour): feet planted, the hurdy-gurdy held before him like a shield, one hand on its crank, a brave, set jaw, eyes right
+- `negotiation` (Dragonkin merchant prince): feet apart, the jolly grin gone, the fat coin purse held up and slowly squeezed in one fist, the balance scale hanging at his side, eyes narrowed to the right
+- `leadership` (Dragonkin siege commander): feet apart, the brass spyglass raised to one eye and trained right, the broadsword point-down in his other hand
+- `intimidation` (Dragonkin enforcer): feet planted, slowly winding the spiked chain tighter round his fist at chest height, a polite, apologetic smile, cold eyes right
+- `lore` (Dragonkin cartographer): feet apart, tapping the brass dividers sharply against the map case held in his other hand, a stern, disapproving glare right
+- `smithing` (Dragonkin courting smith): feet planted, the tongs held up gripping a glowing iron bar beside his face, the hammer in his other fist, the grin gone, eyes narrowed right
+- `roguery` (Dragonkin cutpurse): a low crouch on his feet, the curved dagger laid along his forearm in reverse grip before his snout, the idol tucked in his elbow, eyes narrowed right
+- `animal-handling` (Dragonkin drover): feet planted wide, the crook planted upright in one fist, his other arm held out to the side as if shielding the herd, a slow, steady stare right
+- `doctor` (Dragonkin bone-setter): feet planted, one splint held in both fists before his chest and bent until it creaks, the bandage rolls in his sash, a cold, unblinking stare right
+- `alchemy` (Dragonkin vain alchemist): feet apart, the goggles pulled down over his eyes, the glowing flask held up at head height, his other hand on the vial bandolier
+
+## victory
+
+- `two-handed-heavy` (Dragonkin tyrant): feet wide apart, the greataxe planted blade-down beside his boot, one clawed hand beckoning to the right for the next challenger, a cruel laughing grin
+- `two-handed-graceful` (Dragonkin glaive dancer): standing on one foot with the other heel tucked up behind his knee, the glaive upright at his side, blowing a kiss to the right with a wink
+- `polearm` (Dragonkin warlord): heels together, the halberd upright at his side, his free hand held out palm-down to the right for a kiss of fealty, a half-lidded fanged smirk
+- `weapon-and-shield` (Dragonkin shield knight): heels together, the heater shield planted upright at his side, the arming sword held upright before his face in a knight's salute, eyes closed
+- `dual-wield` (Dragonkin sellsword): feet apart, both war picks hooked by their spikes in his belt, one open clawed palm held out to the right for his pay, one brow ridge raised
+- `single-weapon` (Dragonkin swordmaster): feet together, sliding the katana home into its scabbard at his hip with a click, eyes closed, a faint closed-mouth smile
+- `unarmed` (Dragonkin harbour boxer): feet apart, arms loose at his sides, rolling his thick neck to one side with a crack, eyes closed
+- `natural-weapons` (Dragonkin pit escapee): feet planted wide, a broken chain end gripped in both fists at chest height and snapped taut with a clank, laughing
+- `unorthodox-melee` (Dragonkin anvil swinger): crouched on his heels beside the anvil at his feet, patting it like a good dog, the chain looped round his forearm, beaming
+- `bow` (Dragonkin ranger): feet apart, the longbow upright at his side, a lazy two-finger salute off the brow, a tired, sardonic half-smile
+- `crossbow` (Dragonkin war-wagon arbalester): standing with his ankles crossed, the arbalest stood upright on its stock beside him with one elbow leaned on top of it, a single deadpan nod
+- `throwing` (Dragonkin javelineer): feet crossed, leaning on one javelin planted upright beside him, a cheeky wink and a finger gun pointed to the right, the quiver of javelins on his back
+- `firearm` (Dragonkin powder-gunner): feet apart, both wheellock pistols crossed over his chest, head thrown back in a whoop, the hand cannon on his back
+- `unorthodox-ranged` (Dragonkin rocketeer): feet apart, the launcher upright at his side, a small burning sparkler in his other fist waved in a circle at head height, laughing
+- `fire-magic` (Dragonkin pyromancer): a ringmaster's bow with one foot slid back and one arm sweeping low, the staff upright in his other hand, grinning up at the right
+- `frost-magic` (Dragonkin ice king): feet together, a small courtly bow from the waist toward the right, one clawed hand on his chest, the ice-crystal scepter held upright and low in the other, eyes up and cool
+- `lightning-magic` (Dragonkin hedge storm-caller): feet apart, a sheepish thumbs-up at chest height with a little violet spark popping off the claw, a rueful grin
+- `dark-magic` (Dragonkin soul-broker): feet apart, tapping the rolled contract against his palm, the lantern hanging at his side, a satisfied, genial smile with cold eyes
+- `elemental-magic` (Dragonkin elemental hoard-lord): feet apart, gathering the four orbs into his arms and hugging them to his chest like treasure, eyes closed in smug bliss
+- `blood-magic` (Dragonkin blood warlock): feet together, wiping the obsidian dagger clean on his half-cape in one slow stroke, eyes half-lidded, a thin pleased smile
+- `unorthodox-magic` (Dragonkin mirror mage): feet crossed, kissing his own reflection in the hand mirror held before his face, eyes closed
+- `fae` (Dragonkin fae-bargained gentle): feet together, both hands shaping a heart at chest height round one pixie light, an earnest, beaming smile
+- `holy` (Dragonkin paladin): feet wide, the warhammer planted head-down by his boot, both arms in a double-biceps flex with the fists at head height, beaming
+- `spirit-nature` (Dragonkin moss-scaled shaman): feet apart, the root staff upright at his side, wagging a finger at a cheeky glowing spirit at chest height, scolding it with a fond grin
+- `faith` (Dragonkin mountain monk): feet together, a short bow with the gold reliquary pressed to his brow, the iron staff upright in his other hand, eyes closed
+- `draconic` (Dragonkin ancestor-dragon caller): feet apart, the greatsword planted point-down beside his boot, one hand pushing the gloating small ghostly ancestor dragon's snout away from his ear, a dry, flat look
+- `animal-companion` (Dragonkin wyvern tamer): feet apart, the wyvern perched on his gauntlet nuzzling its snout against his cheek while he coos at it, eyes closed, grinning
+- `unorthodox-spirit` (Dragonkin haunted-coin steward): feet together, flicking one gold coin up from his thumb at chest height, the purse in his other hand, a smooth, courteous smile
+- `nature` (Dragonkin mountain spirit): feet together, the staff tucked upright in the crook of his elbow, clapping his big hands at chest height in delight
+- `athletics` (Dragonkin dockhand): feet apart, one fist on his hip, the cargo hook hanging from the other, his snout turned away with a 'hmph', cheeks flushed
+- `mining` (Dragonkin mine lord): feet apart, the pickaxe planted head-down by his boot, patting his round gut with a smug laugh, the lantern at his belt
+- `cooking` (Dragonkin pit-roast master): feet apart, the roast on its spit upright in his left hand, a chef's kiss off the bunched fingertips of his right hand, eyes closed, the carving knife in his sash
+- `crafting` (Dragonkin tinker): feet apart, holding the clicked-open clockwork lock up at eye level, the loupe glinting, a grudging, smug smirk
+- `tailoring` (Dragonkin tailor): feet together, the shears held closed at his side, the measuring ribbon round his neck, a shy little wave at chest height, a soft blush
+- `survival` (Dragonkin hunter): feet apart, the hunting knife spun once round a claw and slapped into its sheath at his hip, the rope coiled at his other hip, a narrow-eyed smirk
+- `artistry` (Dragonkin troubadour): a little hop with both knees tucked, one fist pumped at chest height, the hurdy-gurdy bouncing on its strap, beaming
+- `negotiation` (Dragonkin merchant prince): feet apart, patting his round belly with one claw, the balance scale hanging from his other hand, the purse at his belt, a big jovial belly laugh
+- `leadership` (Dragonkin siege commander): feet apart, the broadsword point-down by his boot, two fingers touched to the tricorne's brim, a curt nod, the spyglass on its baldric
+- `intimidation` (Dragonkin enforcer): feet apart, wiping his gloved knuckles with a white handkerchief, eyes closed, a polite smile, the spiked chain wrapped round his other fist
+- `lore` (Dragonkin cartographer): feet together, snapping the brass dividers shut with a click, the map case under his arm, a pompous, satisfied sniff with his snout raised
+- `smithing` (Dragonkin courting smith): feet apart, flexing one arm and kissing his own bicep, the forging hammer in that fist, the tongs in his belt, winking
+- `roguery` (Dragonkin cutpurse): feet crossed, tossing the stolen jeweled idol from hand to hand at chest height, the curved dagger sheathed at his hip, a sardonic smirk
+- `animal-handling` (Dragonkin drover): feet apart, both hands leaned on the crook planted upright before him, a slow, content nod
+- `doctor` (Dragonkin bone-setter): feet apart, tucking the bandage roll neatly into his sash, the splints under his arm, a single calm nod
+- `alchemy` (Dragonkin vain alchemist): feet apart, pointing proudly at the medals on his chest, the bubbling flask held up in his other hand, a pompous, self-satisfied grin
+
+## leisure
+
+- `two-handed-heavy` (Dragonkin tyrant): standing with his feet apart, a long recruits' roster unrolled in one clawed hand, crossing out a name with a claw tip and chuckling, the greataxe leaning upright against his leg
+- `two-handed-graceful` (Dragonkin glaive dancer): standing with his weight on one hip, the glaive leaning upright against his arm, ticking another kiss onto a small scorecard with a quill, a smug, pleased smile
+- `polearm` (Dragonkin warlord): standing with his weight on one hip, the halberd upright beside him, polishing its gold dragon-wing blade with a silk cloth and admiring his reflection in it, a smug fanged smile
+- `weapon-and-shield` (Dragonkin shield knight): standing with his feet apart, the heater shield leaning upright beside him and the arming sword at his hip, opening one small silver locket in his palm and gazing at it with a soft solemn smile
+- `dual-wield` (Dragonkin sellsword): standing with his feet apart, both war picks hooked in his belt, shaking two dice in one cupped fist beside his ear, a bored look
+- `single-weapon` (Dragonkin swordmaster): sitting on his heels, painting one bold character on a sheet of paper on the ground with a calligraphy brush, the sheathed katana laid beside his knees
+- `unarmed` (Dragonkin harbour boxer): sitting with one knee up, whittling a small wooden boat with a pocket knife, curls of shavings at his feet, a quiet look
+- `natural-weapons` (Dragonkin pit escapee): squatting on his heels, scratching a new tally mark into one iron manacle with a claw tip, grinning at it
+- `unorthodox-melee` (Dragonkin anvil swinger): sitting cross-legged with the anvil beside him, threading a daisy chain through the links of his anvil chain, beaming
+- `bow` (Dragonkin ranger): sitting on the ground with his knees up, a short fishing rod held upright in both hands with its line dangling, half asleep, the longbow lying beside him
+- `crossbow` (Dragonkin war-wagon arbalester): squatting on his heels, playing knucklebones, tossing one bone up and scooping the rest from the ground, the arbalest leaning upright beside him
+- `throwing` (Dragonkin javelineer): standing with his feet apart, holding open his own torn ban notice from the imperial games in both hands, grinning proudly, the quiver of javelins on his back
+- `firearm` (Dragonkin powder-gunner): standing with his feet apart, skimming one flat stone sidearm to the right, both pistols tucked in his bandolier, the hand cannon on his back
+- `unorthodox-ranged` (Dragonkin rocketeer): dancing a happy jig on one foot, both arms swinging at shoulder height, the launcher slung across his back by its strap, laughing
+- `fire-magic` (Dragonkin pyromancer): standing with his ankles crossed, juggling three small fireballs in an arc at chest height, the staff tucked under one arm, a showman's grin
+- `frost-magic` (Dragonkin ice king): sitting sideways with his legs folded neatly to one side, turning one carved ice chess piece in his claws, deep in thought, the scepter lying beside him
+- `lightning-magic` (Dragonkin hedge storm-caller): sitting cross-legged, frowning at one battered spellbook open on his knee, scratching his horn, small sparks fizzing from the scratching claw
+- `dark-magic` (Dragonkin soul-broker): standing with his weight on one hip, the lantern held open at his chest, one pale wisp let out to curl round his claw like a pet, cooing at it, the contract tucked in his belt cord
+- `elemental-magic` (Dragonkin elemental hoard-lord): sitting leaned back on one hand, legs stretched out wide, breathing on one big ruby held in the other, the four orbs circling lazily round his horns
+- `blood-magic` (Dragonkin blood warlock): standing with his ankles crossed, plucking the petals off one black rose one by one, a thin amused smile, the obsidian dagger at his hip
+- `unorthodox-magic` (Dragonkin mirror mage): standing with one hip out, lacquering his horn tips gold with a tiny brush, checking the result in the hand mirror held in his other hand
+- `fae` (Dragonkin fae-bargained gentle): crouched on his heels, gently letting one pixie light land on his fingertip, watching it with quiet wonder, more pixie lights drifting round him
+- `holy` (Dragonkin paladin): standing with his feet apart, curling one round stone in his right hand and counting the reps through a beaming grin, the warhammer leaning upright against his leg
+- `spirit-nature` (Dragonkin moss-scaled shaman): sitting on his heels, a tiny potted pine on one palm, snipping a twig off it with small shears, the root staff laid beside him, a spirit watching from his horn
+- `faith` (Dragonkin mountain monk): standing with his feet apart, tying one small saffron prayer flag to the top of the iron staff held upright beside him, humming, the reliquary hanging at his belt
+- `draconic` (Dragonkin ancestor-dragon caller): sitting cross-legged, a small draughts board on his knee, playing against the small ghostly ancestor dragon sitting by his boot, frowning, the greatsword laid beside him
+- `animal-companion` (Dragonkin wyvern tamer): standing with his feet apart, tossing one stick up at head height for the wyvern flapping off his pauldron to snatch, a wild grin
+- `unorthodox-spirit` (Dragonkin haunted-coin steward): standing with his feet together, pouring tea from a small teapot into one cup on a saucer held at chest height, the purse at his belt, butler-perfect
+- `nature` (Dragonkin mountain spirit): standing with his feet apart, blowing one cheap painted wooden whistle from a market stall, eyes wide in delight, the staff leaning upright against his arm
+- `athletics` (Dragonkin dockhand): standing with his feet apart, wrapping one fresh fish in paper and tying it with a ribbon, blushing, the cargo hook hanging from his belt
+- `mining` (Dragonkin mine lord): standing with his feet apart, puffing a long-stemmed pipe, a smoke ring drifting up, the pickaxe leaning upright against his leg, the lantern at his belt
+- `cooking` (Dragonkin pit-roast master): standing with his feet apart, scribbling a stolen recipe into a small greasy notebook, a sly grin, the carving knife in his sash and the roast on its spit leaning upright beside him
+- `crafting` (Dragonkin tinker): sitting on his heels, watching one tiny clockwork beetle he built walk across his palm, a rare soft smile, the clockwork lock hanging from his tool belt
+- `tailoring` (Dragonkin tailor): sitting on his heels, knitting a long striped scarf on two needles, the ball of yarn in his lap, the shears laid beside him, the measuring ribbon round his neck
+- `survival` (Dragonkin hunter): standing with his ankles crossed, spinning the rope into lazy loops at his side, bored, the hunting knife sheathed at his hip
+- `artistry` (Dragonkin troubadour): sitting with his legs stretched out, the hurdy-gurdy beside him on its strap, holding one small wildflower up to the light, a soft wondering smile
+- `negotiation` (Dragonkin merchant prince): sitting cross-legged, flicking the beads of one small abacus on his knee, smug, the balance scale beside him, the purse at his belt
+- `leadership` (Dragonkin siege commander): sitting cross-legged, setting one card on top of a small house of cards on the ground, utterly calm, the broadsword laid beside him, the spyglass on its baldric
+- `intimidation` (Dragonkin enforcer): standing with his ankles crossed, the spiked chain wrapped round one fist, reading one small book of etiquette held in the other, a polite smile
+- `lore` (Dragonkin cartographer): sitting on his heels, sharpening a pencil to a perfect point with a small knife and inspecting it, the map case beside him, the dividers in a coat pocket
+- `smithing` (Dragonkin courting smith): standing with his weight on one hip, three love letters fanned in one hand like a winning hand of cards, a smug grin, the hammer and tongs in his belt
+- `roguery` (Dragonkin cutpurse): standing with his ankles crossed, walking one gold coin across the knuckles of a raised hand, the curved dagger at his hip, the idol tucked in a pouch strap
+- `animal-handling` (Dragonkin drover): sitting on his heels, the crook leaning upright against his shoulder, weaving one daisy chain in his big fingers, a slow smile
+- `doctor` (Dragonkin bone-setter): sitting cross-legged, folding a paper crane on his knee, a tiny calm smile, the splints and a bandage roll laid beside him
+- `alchemy` (Dragonkin vain alchemist): standing with his weight on one hip, one thick guild book held open, tapping his own name in it with a claw, smug, the flask hooked on his bandolier
+
+## rest
+
+- `two-handed-heavy` (Dragonkin tyrant): sitting on the ground with one knee up, tearing into a roast leg of mutton held in one fist, the greataxe leaning upright against his shoulder (A: a huge ripping bite; B: chewing with a cruel grin, juice on his chin)
+- `two-handed-graceful` (Dragonkin glaive dancer): sitting on the ground with one leg folded under him, rubbing the sole of his other bare clawed foot, the glaive lying on the ground beside him (A: pressing his thumbs into the sole, wincing; B: wiggling his toes, a relieved sigh)
+- `polearm` (Dragonkin warlord): sitting with his legs stretched out and crossed at the ankle, leaning back on both hands, the halberd laid on the ground beside him, his face tipped up to the sun (A: eyes closed, basking; B: one eye cracked open, a smirk)
+- `weapon-and-shield` (Dragonkin shield knight): standing with his feet apart, leaning both forearms on the top of the heater shield planted upright before him, the arming sword at his hip, eyes closed (A: a deep breath in, shoulders lifting; B: shoulders slumped, a long breath out)
+- `dual-wield` (Dragonkin sellsword): sitting on the ground with his knees up, a dented tin cup of black tea in one hand, both war picks lying beside his boots (A: a slow sip; B: the cup lowered, a flat sigh of steam)
+- `single-weapon` (Dragonkin swordmaster): kneeling on his heels with his back straight, hands on his thighs, the sheathed katana laid at his side (A: eyes closed, breathing in; B: a slow breath out, the shoulders dropping)
+- `unarmed` (Dragonkin harbour boxer): sitting with his knees drawn up, holding a cloth full of ice to his swollen snout (A: pressing the ice to his snout, wincing; B: lowering it, a long tired sigh)
+- `natural-weapons` (Dragonkin pit escapee): sitting on the ground with one knee up, rubbing one chafed wrist under its broken manacle, the chain coiled by his clawed foot (A: rubbing the wrist, wincing; B: flexing the claws, a fanged grin)
+- `unorthodox-melee` (Dragonkin anvil swinger): sitting on the anvil with his elbows on his knees, eating a big wedge of cheese held in both hands (A: a huge bite; B: chewing with puffed cheeks, beaming)
+- `bow` (Dragonkin ranger): sitting with his knees drawn up and his arms round them, the longbow leaning upright against his shoulder (A: head up, blinking slowly; B: head nodded down onto his knees)
+- `crossbow` (Dragonkin war-wagon arbalester): kneeling upright on his heels, back straight, cracking walnuts in one fist and eating them, the arbalest leaning upright beside him (A: squeezing a walnut, crack; B: picking out the meat, chewing deadpan)
+- `throwing` (Dragonkin javelineer): sitting with one knee up, popping olives from a small paper cone, the quiver of javelins on his back (A: an olive tossed up from his claw; B: the olive caught in his jaws, chewing smugly)
+- `firearm` (Dragonkin powder-gunner): sitting leaned back on both hands, knees up and boots planted apart, panting, both pistols in his bandolier, the hand cannon leaning upright beside him (A: head tipped back, mouth open, panting; B: wiping his brow with a sooty forearm, a grin)
+- `unorthodox-ranged` (Dragonkin rocketeer): sitting with his legs stretched out and crossed at the ankle, eating a big slice of wedding cake from his palm, the launcher leaning upright beside him (A: a huge bite, frosting on his snout; B: chewing happily, eyes shut)
+- `fire-magic` (Dragonkin pyromancer): sitting on his heels, a clay mug of hot cinnamon cider in both hands, the staff laid beside him (A: a slow sip; B: a satisfied sigh, a smoke ring puffed from his nostrils)
+- `frost-magic` (Dragonkin ice king): sitting with his legs stretched out and crossed at the ankle, leaning back on one hand, the scepter laid beside him, sipping one cup of chilled tea held in his claws (A: the cup at his lips, a frost curl rising off it; B: the cup lowered, a slow cool breath out)
+- `lightning-magic` (Dragonkin hedge storm-caller): crouched in a deep squat with his knees wide, holding a steaming baked potato he just cooked with a spark (A: blowing on it; B: a big bite, eyes watering at the heat)
+- `dark-magic` (Dragonkin soul-broker): sitting very straight with his legs folded to one side, hands folded on his belly, eyes closed, the lantern on the ground beside him and the contract in his belt cord (A: eyes closed, a soft snore, a pleasant smile; B: one eye opened a slit, still smiling)
+- `elemental-magic` (Dragonkin elemental hoard-lord): sitting with his legs folded, the four orbs nestled in his lap like eggs, brooding over them (A: eyes closed, a contented rumble; B: one eye cracked open, guarding them)
+- `blood-magic` (Dragonkin blood warlock): sitting with his legs stretched out and crossed at the ankle, leaning back on both hands, the obsidian dagger laid beside him, his tail curled round his boots, eyes closed (A: eyes closed, a slow breath; B: one eye opened, a thin amused smile)
+- `unorthodox-magic` (Dragonkin mirror mage): lying curled on his side with his knees drawn up, head pillowed on one arm, two cucumber slices over his eyes, the hand mirror by his hand (A: eyes covered, a blissful smile; B: one slice lifted to peek at the mirror)
+- `fae` (Dragonkin fae-bargained gentle): sitting with his knees drawn up together, eating a honey-glazed bun held in both hands, pixie lights circling him (A: a big bite; B: chewing, eyes closed in bliss)
+- `holy` (Dragonkin paladin): sitting with his knees up, drinking from one clay jug of milk, the warhammer leaning upright beside him (A: the jug tipped up, gulping; B: the jug lowered, a milk moustache on his snout, beaming)
+- `spirit-nature` (Dragonkin moss-scaled shaman): sitting slumped back against the root staff standing upright behind him, legs splayed out, dozing, little glowing spirits napping on his belly (A: head nodding, a soft snore; B: a spirit poking his snout, one eye opening)
+- `faith` (Dragonkin mountain monk): sitting cross-legged, sipping butter tea from a wooden bowl, the reliquary in his lap, the iron staff leaning upright against his shoulder (A: a slow sip; B: the bowl lowered, a contented, steamy sigh)
+- `draconic` (Dragonkin ancestor-dragon caller): sitting on the ground hugging the greatsword planted upright before him, his cheek against the hilt, dozing, the small ghostly ancestor dragon curled asleep on his pauldron (A: eyes closed, mouth shut; B: a little snore bubble from his snout)
+- `animal-companion` (Dragonkin wyvern tamer): sitting with one knee up, the wyvern perched on that knee, tearing a hunk of smoked meat, his other boot planted flat (A: a piece torn off and held out; B: the wyvern snapping it up, a grin)
+- `unorthodox-spirit` (Dragonkin haunted-coin steward): sitting straight-backed on his heels, eating a neat slice of plum cake, the purse in his lap (A: a small, neat bite; B: dabbing his snout with a napkin)
+- `nature` (Dragonkin mountain spirit): sitting cross-legged, eating roasted chestnuts from a paper cone, the staff leaning upright against his shoulder (A: peeling one chestnut with his claws; B: popping it in, eyes closed in bliss)
+- `athletics` (Dragonkin dockhand): sitting with one knee up, swigging from one stoppered bottle of ginger beer, the cargo hook lying beside him (A: the bottle tipped up; B: a loud satisfied 'ahh', wiping his snout)
+- `mining` (Dragonkin mine lord): standing with his weight leaned on the pickaxe planted upright beside him, his boots crossed at the ankle, the lantern at his belt (A: a huge yawn; B: the mouth shut, eyes half-lidded and smug)
+- `cooking` (Dragonkin pit-roast master): kneeling on one knee beside the roast on its spit planted upright, carving a sliver off it with the carving knife and eating it (A: the slice cut off; B: chewing, eyes closed in bliss)
+- `crafting` (Dragonkin tinker): sitting cross-legged, sipping cocoa from one tin mug, the clockwork lock in his lap (A: a careful sip; B: a grumpy, contented huff, the loupe steamed up)
+- `tailoring` (Dragonkin tailor): lying curled on his side, the big shears laid beside him, the measuring ribbon round his neck, dozing (A: asleep, a soft snore; B: a shy smile in his sleep)
+- `survival` (Dragonkin hunter): sitting on his heels with his back straight, the coil of rope in his lap, the hunting knife at his hip, eyes shut but listening (A: eyes shut, one ear frill twitching; B: one eye opening, scenting the air)
+- `artistry` (Dragonkin troubadour): sitting with one knee up and his arm resting on it, the hurdy-gurdy beside him on its strap, gazing up (A: humming one soft note; B: a long contented sigh)
+- `negotiation` (Dragonkin merchant prince): sitting with his legs folded, eating one fat sausage, the balance scale beside him, the purse at his belt (A: a big bite; B: chewing with a jolly grin, eyes closed)
+- `leadership` (Dragonkin siege commander): sitting on one small folding camp stool, eating a red apple, the broadsword leaning upright beside him, the spyglass on its baldric (A: a calm, crunchy bite; B: chewing slowly, gazing right, unbothered)
+- `intimidation` (Dragonkin enforcer): sitting cross-legged, kneading his own shoulder with one gloved hand, the spiked chain wrapped round the other fist (A: pressing in, wincing politely; B: rolling the shoulder, relieved)
+- `lore` (Dragonkin cartographer): sitting primly on the map case stood on its end, knees together and boots side by side, fanning himself with one folded map, the dividers in a coat pocket (A: fanning fast, cheeks puffed; B: fanning slowly, eyes closed)
+- `smithing` (Dragonkin courting smith): sitting with his legs stretched out wide, leaning back on both hands, the hammer and tongs beside him, his chest out to the sun (A: eyes closed, a lazy grin; B: one eye open, a wink to the right)
+- `roguery` (Dragonkin cutpurse): sitting with one knee up, peeling one orange with a claw, the curved dagger at his hip, the jeweled idol beside his boot (A: peeling the rind in one long curl; B: popping a segment in, a smirk)
+- `animal-handling` (Dragonkin drover): sitting cross-legged, tearing a crusty loaf of bread, the crook leaning upright beside him (A: tearing off a chunk; B: chewing slowly, eyes half-closed)
+- `doctor` (Dragonkin bone-setter): sitting with his legs folded, fingers laced and arms stretched forward at chest height, the splints and bandage roll laid beside him (A: stretching forward, eyes squeezed shut; B: arms lowered, a slow, relaxed breath)
+- `alchemy` (Dragonkin vain alchemist): sitting cross-legged, eating one big custard tart, the flask on the ground beside him (A: a big bite; B: custard on his snout, delighted)
+
+## work
+
+- `two-handed-heavy` (Dragonkin tyrant): [Intimidation] standing with his feet wide, the greataxe held upright before him in both fists, thumping its butt on the ground with a booming laugh (A: the greataxe lifted a hand's width, his jaws open in a laugh; B: the butt slammed down, a ring of dust round his boots, fangs bared)
+- `two-handed-graceful` (Dragonkin glaive dancer): [Artistry] standing on the balls of his bare feet, practising a dance turn with the glaive held upright in one hand like a partner (A: rising onto his toes, the free arm curved gracefully at head height; B: turned halfway, heels down, the free arm swept out to the side, a pleased smile)
+- `polearm` (Dragonkin warlord): [Leadership] standing with his feet apart, the halberd upright in his left hand, one small map of his lost kingdom held open in his right hand, planning the march (A: the map held up at chest height, eyes scanning it; B: one claw tapping the route, a regal nod)
+- `weapon-and-shield` (Dragonkin shield knight): [Leadership] standing with his feet apart, drilling the step: banging the flat of the arming sword on the rim of the heater shield in rhythm (A: the sword lifted to chin height, mouth open calling the beat; B: the flat struck on the shield rim with a ringing clang)
+- `dual-wield` (Dragonkin sellsword): [Negotiation] standing with his feet apart, both war picks hooked in his belt, testing one gold coin between his fangs (A: the coin held up between two claws, squinting at it; B: the coin bitten in his fangs, eyes narrowed)
+- `single-weapon` (Dragonkin swordmaster): [Smithing] kneeling on one knee, quenching a red-hot blade held in tongs in a small wooden bucket of water, the katana sheathed at his hip (A: the glowing blade lifted over the bucket; B: the blade plunged in, a burst of steam)
+- `unarmed` (Dragonkin harbour boxer): [Athletics] standing in a boxer's stance with his feet apart, shadowboxing to the right with quick jabs (A: the left fist chambered at his chin; B: the left jab snapped out to the right)
+- `natural-weapons` (Dragonkin pit escapee): [Intimidation] feet planted wide, roaring and smashing his manacled fists together, the chains clashing (A: fists drawn apart at chest height, jaws wide in a roar; B: fists slammed together, sparks off the iron)
+- `unorthodox-melee` (Dragonkin anvil swinger): [Mining] feet wide apart, dropping the anvil on its chain onto a small rock at his feet (A: the anvil hoisted to chest height on its chain; B: the anvil dropped on the rock, chips flying)
+- `bow` (Dragonkin ranger): [Survival] kneeling on one knee, blowing on a small smoking tinder bundle cupped in his claws, the longbow lying on the ground beside him (A: blowing softly, cheeks puffed; B: a small flame catching in the tinder, a satisfied nod)
+- `crossbow` (Dragonkin war-wagon arbalester): [Lore] standing with his feet apart, the arbalest leaning upright beside him, reading one small coded letter held close to his snout (A: the letter held close, a claw running along the lines; B: the letter folded shut and tucked into his jack, deadpan)
+- `throwing` (Dragonkin javelineer): [Athletics] jogging on the spot with high knees, arms pumping, the quiver of javelins bouncing on his back (A: the left knee up at hip height; B: the right knee up, the other foot on its toes)
+- `firearm` (Dragonkin powder-gunner): [Crafting] kneeling on one knee, pouring molten lead from a small ladle into a bullet mould, both pistols in his bandolier, the hand cannon on his back (A: the ladle tipped, a glowing stream; B: the mould snapped open, a shiny lead ball dropping out)
+- `unorthodox-ranged` (Dragonkin rocketeer): [Alchemy] kneeling on one knee, packing black powder into a rocket's bamboo tube with a short tamping rod, the launcher lying beside him (A: the rod lifted out of the tube; B: the rod pushed down, a puff of black powder)
+- `fire-magic` (Dragonkin pyromancer): [Artistry] standing with his feet apart, the staff upright in his left hand, shaping a small dancing flame on his right palm (A: the flame a small shapeless lump; B: the flame shaped into a tiny dancer, a proud grin)
+- `frost-magic` (Dragonkin ice king): [Negotiation] standing with his feet apart, the scepter tucked upright in the crook of his arm, sealing a folded truce letter with his silver ring (A: the letter held at his chest, the ring above the wax; B: the ring pressed into the wax, a puff of frost)
+- `lightning-magic` (Dragonkin hedge storm-caller): [Crafting] kneeling on one knee, spot-welding a copper wire into a small lantern frame with a spark from one claw tip (A: the claw touched to the wire; B: a violet flash, the joint glowing)
+- `dark-magic` (Dragonkin soul-broker): [Roguery] standing with his feet apart, the lantern on the ground beside his boot, copying a signature onto the contract held against his forearm with a quill (A: the quill poised over the line, eyes narrowed; B: the quill flourishing the last stroke, a smug smile)
+- `elemental-magic` (Dragonkin elemental hoard-lord): [Mining] kneeling on one knee, holding a lump of ore over the fire orb so molten gold drips from it into a small clay cup, the other three orbs circling him (A: the ore held over the fire orb, glowing red; B: a bead of molten gold dripping into the cup, a greedy grin)
+- `blood-magic` (Dragonkin blood warlock): [Intimidation] standing with his feet apart, tracing a glowing blood rune in the air at chest height with the obsidian dagger's point (A: the dagger point at the start of the rune; B: the rune finished and flaring red, a thin smile)
+- `unorthodox-magic` (Dragonkin mirror mage): [Tailoring] standing with his feet apart, the hand mirror tucked in his belt, stitching a shining mirror-sequin onto a strip of teal brocade held up in one claw (A: the needle pulled up, the thread taut; B: the sequin set, the strip held at arm's length and admired)
+- `fae` (Dragonkin fae-bargained gentle): [Cooking] standing with his feet apart, whisking batter in one big bowl held in the crook of his arm, pixie lights hovering round him (A: the whisk lifted, batter dripping; B: whisking hard, a happy smile)
+- `holy` (Dragonkin paladin): [Athletics] standing with his feet wide, doing deep squats with the gilded warhammer held upright before his chest in both hands (A: squatting low, knees wide; B: standing tall again, beaming)
+- `spirit-nature` (Dragonkin moss-scaled shaman): [Nature] kneeling on one knee, the root staff laid beside him, patting soil round a seedling in a small clay pot (A: both thumbs pressing the soil down; B: a glowing spirit settling on the seedling, a fond smile)
+- `faith` (Dragonkin mountain monk): [Survival] kneeling on one knee, stacking a flat stone onto a small cairn by his knee, the iron staff laid beside him, the reliquary on its chain at his wrist (A: a flat stone lifted in both hands; B: the stone set on top, a calm nod)
+- `draconic` (Dragonkin ancestor-dragon caller): [Lore] standing with his feet apart, a long family-tree scroll held open in both hands, the small ghostly ancestor dragon jabbing at a name from his pauldron, the greatsword leaning upright beside him (A: reading the scroll, brow ridge lowered; B: arguing back, one claw jabbing the same name)
+- `animal-companion` (Dragonkin wyvern tamer): [Animal handling] standing with his feet apart, the wyvern perched on his raised gauntlet at chest height, fitting a small leather hood over its head (A: the hood held up over its head; B: the hood on, the wyvern settling, a possessive grin)
+- `unorthodox-spirit` (Dragonkin haunted-coin steward): [Negotiation] standing with his feet together, stacking haunted gold coins from the purse into a neat tower on his open palm (A: a coin held above the stack; B: the coin set on top with a faint ghostly glow, a smooth smile)
+- `nature` (Dragonkin mountain spirit): [Nature] kneeling on one knee, the staff upright beside him, a seed in his cupped palm sprouting under the seed pod's glow (A: the seed resting in his palm; B: a green sapling sprouted from it, a pleased smile)
+- `athletics` (Dragonkin dockhand): [Athletics] lifting one small crate from his feet to his chest and back down, the cargo hook hanging from his belt (A: squatting with his feet wide, claws under the crate; B: the crate hoisted to his chest, a 'hmph')
+- `mining` (Dragonkin mine lord): [Mining] standing with his feet wide over one small rock, chopping at it with the pickaxe in one hand only, the other claw hooked in his belt beside the lantern, barely trying (A: the pickaxe raised to shoulder height in one fist; B: struck, the rock splitting and a gem glinting)
+- `cooking` (Dragonkin pit-roast master): [Cooking] standing with his feet apart, basting the roast on its spit planted upright beside him with a brush from one small pot of red sauce, the carving knife in his sash (A: the brush dipped in the pot; B: the brush swept over the roast, sauce glistening)
+- `crafting` (Dragonkin tinker): [Crafting] kneeling on one knee, tuning the clockwork lock held in one hand with a tiny screwdriver, peering through the loupe (A: the screwdriver turning in the lock; B: the lock clicking open, a grumpy nod)
+- `tailoring` (Dragonkin tailor): [Tailoring] sitting on his heels, one coat folded on his knee, stitching a tiny lucky charm into its lining, the big shears beside him, the measuring ribbon round his neck (A: the needle pushed into the lining; B: the thread drawn up at arm's length, a shy smile)
+- `survival` (Dragonkin hunter): [Survival] kneeling on one knee, tying the rope into a running-noose snare, the hunting knife sheathed at his hip (A: the loop being knotted; B: the noose pulled tight, a satisfied nod)
+- `artistry` (Dragonkin troubadour): [Artistry] sitting cross-legged with the hurdy-gurdy in his lap, cranking it and singing (A: cranking, mouth open in song; B: eyes closed, swaying with the tune)
+- `negotiation` (Dragonkin merchant prince): [Negotiation] standing with his feet apart, the balance scale hanging from one wrist, pouring coins from the fat purse into his palm and counting them off with one claw (A: coins poured into the palm; B: counted with one claw, a sly grin)
+- `leadership` (Dragonkin siege commander): [Leadership] standing with his feet apart, giving orders with the broadsword, the spyglass on its baldric (A: the broadsword held upright, drawing breath; B: the broadsword angled up toward the right, mouth open in a curt order)
+- `intimidation` (Dragonkin enforcer): [Intimidation] standing with his feet apart, the spiked chain hanging from his belt, tugging his black gloves tight and cracking his knuckles (A: tugging one glove tight finger by finger; B: both fists pressed together, the knuckles cracking, a polite smile)
+- `lore` (Dragonkin cartographer): [Lore] standing with his feet apart, a map laid flat on the map case held level on his left forearm, walking the brass dividers across it (A: the dividers set on the map; B: the dividers walked one step, lips pursed)
+- `smithing` (Dragonkin courting smith): [Smithing] standing with his feet apart, working one small hand bellows at his hip, the forging hammer and the tongs in his belt, showing off his arm with each squeeze (A: the bellows squeezed shut, the arm flexed; B: pulled open, a wink to the right)
+- `roguery` (Dragonkin cutpurse): [Roguery] standing with his feet apart, the curved dagger at his hip, swapping the jeweled idol for one painted wooden fake in a quick sleight of hand (A: the idol in one hand, the fake in the other; B: swapped with a flick, a smirk)
+- `animal-handling` (Dragonkin drover): [Animal handling] standing with his feet apart, scooping grain into a small bucket with a wooden scoop, the crook leaning upright beside him (A: the scoop held up full of grain; B: the grain poured into the bucket)
+- `doctor` (Dragonkin bone-setter): [Doctor] kneeling on one knee, binding two wooden splints together with a bandage (A: the bandage wound round the splints; B: the knot pulled tight, a calm nod)
+- `alchemy` (Dragonkin vain alchemist): [Alchemy] standing with his feet apart, the goggles pulled down, heating the bubbling flask over one small candle flame held in his other hand (A: the flask held over the flame; B: bubbling over, a pleased cough of smoke)
+
+## hurt
+
+- `two-handed-heavy` (Dragonkin tyrant): staggered back onto his rear foot, the greataxe haft held upright before him to block, a snarl through his fangs, the banner cloak ripped further, the war belt's straps torn, one pant leg torn, the war belt still buckled
+- `two-handed-graceful` (Dragonkin glaive dancer): knocked back onto one heel, the glaive held upright before him to block, a pained wince, the silk tunic torn wide open across his scaled chest, the sash ripped, one trouser leg torn
+- `polearm` (Dragonkin warlord): pushed back onto his rear foot, the halberd held upright before him to block, a disdainful wince, the open coat torn down one side and one sleeve, the pauldron strap snapped, a pant leg torn
+- `weapon-and-shield` (Dragonkin shield knight): knocked back onto his rear foot, the heater shield raised before him, the arming sword low, teeth gritted, the cavalry jacket's frogging burst open over his scaled chest, a sleeve and a breeches leg torn
+- `dual-wield` (Dragonkin sellsword): staggered back onto his heel, both war picks crossed before his chest, a grimace, the brigandine's buckles burst so it hangs open over his scaled chest, a pant leg torn
+- `single-weapon` (Dragonkin swordmaster): knocked back onto his rear foot, the sheathed katana raised to block, teeth clenched behind closed lips, the kimono torn open over his scaled chest, a sleeve and the hakama hem slashed
+- `unarmed` (Dragonkin harbour boxer): rocked back onto his heels, both taped fists up to guard, eyes still flat, the tape torn loose and trailing from his fists and ankles, a leg of the shorts torn, the rope belt still tied
+- `natural-weapons` (Dragonkin pit escapee): knocked back onto one heel, both forearms crossed to guard, a snarling laugh, the war paint smeared, one manacle chain snapped off, the loincloth's fur edge torn, the rope belt still tied
+- `unorthodox-melee` (Dragonkin anvil swinger): staggered back onto his rear foot, the anvil yanked up on its chain before his chest as a shield, a wince, the breastplate straps snapped so it hangs open off his scaled chest, a breeches leg torn
+- `bow` (Dragonkin ranger): stumbling back onto his rear foot, the longbow clutched upright before him, wincing, the bodysuit ripped open across his scaled chest, the quiver strap snapped, one leg torn
+- `crossbow` (Dragonkin war-wagon arbalester): rocked back onto his rear foot, the arbalest hugged upright to his chest, a deadpan wince, the padded jack's buttons burst open over his scaled chest, a sleeve and a breeches leg torn
+- `throwing` (Dragonkin javelineer): knocked back onto his rear foot, arms flung up to guard, a yelp, the tunic ripped open off his scaled chest, the harness strap snapped, one leg of the shorts torn, the quiver of javelins tilting on his back
+- `firearm` (Dragonkin powder-gunner): staggered back onto his rear foot, both pistols crossed before his face, a pained grin, the buff coat's buttons burst open over his scaled chest, the bandolier snapped, the hand cannon askew on his back
+- `unorthodox-ranged` (Dragonkin rocketeer): knocked back onto his rear foot, the launcher hugged upright to his belly, a yelp, the quilted jacket burst open over his scaled chest and belly, stuffing puffing from a torn sleeve, a trouser leg torn
+- `fire-magic` (Dragonkin pyromancer): knocked back onto his heel, the staff held upright before him, a theatrical wince, the silk sash torn off his scaled chest, a gold armlet knocked loose, a trouser leg torn, the gold cord still tied
+- `frost-magic` (Dragonkin ice king): pushed back onto his rear foot, the scepter held upright before him, a cold wince, the court coat's buttons burst so it hangs open over his scaled chest, the fur trim and a sleeve torn
+- `lightning-magic` (Dragonkin hedge storm-caller): jolted back onto his rear foot, one arm up to guard, sparks spilling from his claws, a pained wince, the jerkin's lacing burst open over his scaled chest, a breeches leg torn
+- `dark-magic` (Dragonkin soul-broker): knocked back onto his heel, the lantern clutched to his chest, the contract crumpled in his fist, the friendly smile cracking, the robe torn open over his scaled chest, a sleeve ripped, the contract cord still tied
+- `elemental-magic` (Dragonkin elemental hoard-lord): knocked back onto his rear foot, an arm thrown up to guard, the four orbs scattered wildly round him, an outraged snarl, the dalmatic torn open across his scaled chest, a gold armlet snapped, a breeches leg torn
+- `blood-magic` (Dragonkin blood warlock): knocked back onto his rear foot, the dagger raised to guard, a hiss through his fangs, the half-plate's straps cut so the breastplate hangs off his scaled chest, the half-cape torn
+- `unorthodox-magic` (Dragonkin mirror mage): knocked back onto his heel, clutching the hand mirror to his chest to save it, horrified, the doublet's buttons burst open over his scaled chest, a sleeve torn
+- `fae` (Dragonkin fae-bargained gentle): knocked back onto his rear foot, his big arms up to guard, pixie lights scattering, a startled whimper, the blouse's lacing burst open over his scaled chest, the garland torn, a breeches leg torn
+- `holy` (Dragonkin paladin): staggered back onto his rear foot, the warhammer held upright before him to block, a wince through his grin, the cuirass straps snapped so it hangs off his scaled chest, the cape and pteruges torn
+- `spirit-nature` (Dragonkin moss-scaled shaman): knocked back onto his rear foot, the root staff held upright before him, a grumpy wince, his bead bracelets snapped, moss torn from one scaled shoulder, the mantle ripped, a breeches leg torn, the spirits scattering
+- `faith` (Dragonkin mountain monk): knocked back onto his heel, the iron staff upright before him, the reliquary clutched to his chest, a calm wince, the cloak torn and the saffron tunic ripped open over his scaled chest, the prayer-bead string snapped
+- `draconic` (Dragonkin ancestor-dragon caller): staggered back onto his rear foot, the greatsword upright before him to block, a grimace, the tabard torn and the breastplate straps snapped off his scaled chest, the small ghostly ancestor dragon clinging to his pauldron
+- `animal-companion` (Dragonkin wyvern tamer): knocked back onto his rear foot, the wyvern clinging to his gauntlet with wings flared, a snarl, the spiked pauldron's straps torn, a chaps leg ripped, the belt still buckled
+- `unorthodox-spirit` (Dragonkin haunted-coin steward): knocked back onto his heel, the coin purse clutched to his chest with coins spilling, the smile strained, the tailcoat's gold buttons burst open over his scaled chest, the cravat torn, a trouser leg ripped
+- `nature` (Dragonkin mountain spirit): knocked back onto his rear foot, the staff upright before him, a puzzled wince, the bone torc snapped, quartz crystals chipped off his shoulder, the grass drape's edge torn, the stone belt still in place
+- `athletics` (Dragonkin dockhand): knocked back onto his rear foot, the cargo hook raised to block, a pained 'tch', the rope coil snapped and slipping off his scaled chest, a trouser leg torn, the lifting belt still buckled
+- `mining` (Dragonkin mine lord): staggered back onto his rear foot, the pickaxe raised before him to block, a gruff grunt, the gold chains snapped off his chest, the ermine cloak torn, the lantern swinging, the belt still buckled
+- `cooking` (Dragonkin pit-roast master): knocked back onto his rear foot, the roast on its spit hugged upright to save it, the carving knife in his other fist, a yelp, the tabard torn open over his scaled chest, the sash torn, a trouser leg ripped
+- `crafting` (Dragonkin tinker): knocked back onto his rear foot, the clockwork lock clutched to his belly, a furious squawk, the smock torn open over his scaled chest, a shorts leg torn, the tool belt still buckled
+- `tailoring` (Dragonkin tailor): knocked back onto his heel, the shears clutched to his chest, a frightened wince, the smock-jacket's buttons torn open over his scaled chest, the measuring ribbon snapped, a trouser leg torn
+- `survival` (Dragonkin hunter): knocked back onto his rear foot, the hunting knife raised to guard, a hiss, the bone-bead necklace snapped, the cloak torn off his shoulder, a legging torn, the cloak's belt still fastened, the rope at his hip
+- `artistry` (Dragonkin troubadour): knocked back onto his heel, the hurdy-gurdy hugged to his chest, a hurt gasp, the suit torn open across his scaled chest, the capelet ripped, one leg torn, the belt still fastened
+- `negotiation` (Dragonkin merchant prince): knocked back onto his heel, the coin purse clutched to his belly, the balance scale swinging, a yelp, the greatcoat's buttons burst open over his scaled chest and belly, the fur collar torn, a breeches leg ripped
+- `leadership` (Dragonkin siege commander): pushed back onto his rear foot, the broadsword upright before him to block, a grim grunt, the coat's buttons burst open over his scaled chest, a facing and a sleeve torn, the spyglass on its baldric
+- `intimidation` (Dragonkin enforcer): knocked back onto his rear foot, the chain-wrapped fist raised to guard, the smile slipping, the vest torn off one shoulder, the cravat ripped loose, a trouser leg torn, the belt still buckled
+- `lore` (Dragonkin cartographer): knocked back onto his heel, the map case hugged to his chest, the dividers in his fist, maps spilling from the coat pockets, an outraged huff, the coat torn open over his scaled chest, the hat brim torn
+- `smithing` (Dragonkin courting smith): knocked back onto his rear foot, the hammer raised to block, the tongs in his other fist, a grimace, the copper chain snapped off his scaled chest, a trouser leg torn, the copper-buckled belt still buckled
+- `roguery` (Dragonkin cutpurse): knocked back onto his heel, the idol clutched to his chest, the dagger raised, a hiss, the suit torn open across his scaled chest, the half-cloak ripped, a pouch strap snapped
+- `animal-handling` (Dragonkin drover): knocked back onto his rear foot, the crook held upright before him, a startled wince, the coat's buttons burst open over his scaled chest, a sleeve and a breeches leg torn
+- `doctor` (Dragonkin bone-setter): knocked back onto his heel, the splints raised to guard, a calm grimace, the jerkin's buttons burst open over his scaled chest, the sash torn and the bandage rolls spilling
+- `alchemy` (Dragonkin vain alchemist): knocked back onto his heel, the flask clutched to his chest, a yelp, the gown ripped open over his scaled chest, the ruff torn, medals scattering, a sleeve torn
+
+## shocked
+
+- `two-handed-heavy` (Dragonkin tyrant): frozen: the cruel grin stuck stiff on his face, the eyes shrunk to tiny pinpricks, one big sweat drop sliding down his snout
+- `two-handed-graceful` (Dragonkin glaive dancer): flustered: a bright pink blush across his snout, the eyes wide and shining, one hand pressed to his chest in a scandalised gasp
+- `polearm` (Dragonkin warlord): flustered: a regal blush across his snout, the eyes wide, the haughty mouth fallen open, one fang showing
+- `weapon-and-shield` (Dragonkin shield knight): startled: the eyes snapped wide, the brows shot up, a big sweat drop on his brow, the mouth open in a bark of alarm
+- `dual-wield` (Dragonkin sellsword): frozen: a flat blink, the eyes gone to two small dots, the mouth a short flat line, a single sweat drop
+- `single-weapon` (Dragonkin swordmaster): frozen: utterly still, the eyes wide with the pupils shrunk to pinpricks, a single sweat drop sliding down his snout, the mouth still firmly closed
+- `unarmed` (Dragonkin harbour boxer): cartoonish shock: tiny dot eyes, the jaw dropped long and slack, a few vertical shock lines beside his head
+- `natural-weapons` (Dragonkin pit escapee): cartoonish shock: the eyes bulging into big white circles, the scales round his face flared out, two puffs of smoke shooting from his nostrils
+- `unorthodox-melee` (Dragonkin anvil swinger): cartoonish shock: the eyes turned to big round white circles, a wavy squiggle mouth, one huge sweat drop on his temple
+- `bow` (Dragonkin ranger): indignant: one brow ridge shot up, the mouth twisted in a disbelieving 'really?', a sweat drop on his temple
+- `crossbow` (Dragonkin war-wagon arbalester): frozen: his face drained pale behind blue shadow lines, the eyes wide and fixed, beads of sweat on his brow
+- `throwing` (Dragonkin javelineer): flustered: a nervous gritted-fang grin, a sweat drop, the eyes darting to the side
+- `firearm` (Dragonkin powder-gunner): indignant: the brows shot up, the mouth open mid-shout, a cross-shaped vein mark on his brow, a puff of smoke from his nostrils
+- `unorthodox-ranged` (Dragonkin rocketeer): cartoonish shock: swirling spiral eyes, the scales on his face singed black, a wobbly zigzag mouth, a curl of smoke rising from one horn
+- `fire-magic` (Dragonkin pyromancer): flustered: a dramatic gasp, the back of one hand pressed to his brow, the eyes wide, his crest of hair standing on end
+- `frost-magic` (Dragonkin ice king): cartoonish shock: his whole face iced over stiff, the eyes wide circles, a big sweat drop frozen into an icicle on his brow
+- `lightning-magic` (Dragonkin hedge storm-caller): cartoonish shock: static crackling off his scales, the eyes two little dots, a wobbly squiggle mouth, a tiny spark popping beside one horn
+- `dark-magic` (Dragonkin soul-broker): frozen: the friendly smile frozen in place, one eye twitching, a sweat drop sliding down his snout
+- `elemental-magic` (Dragonkin elemental hoard-lord): indignant: the eyes blazing wide, the jaws open in an outraged roar, the mane bristling, a cross-shaped vein mark on his brow
+- `blood-magic` (Dragonkin blood warlock): flustered: the eyes wide, the thin smile knocked crooked, a deep flush across his snout, a sweat drop on his brow
+- `unorthodox-magic` (Dragonkin mirror mage): cartoonish shock: both claws pressed to his cheeks, the eyes huge white circles, a long wobbly screaming mouth
+- `fae` (Dragonkin fae-bargained gentle): flustered: the eyes wide and teary, both cheeks flushed, a small wobbly mouth
+- `holy` (Dragonkin paladin): cartoonish shock: the eyes turned to big white circles, the huge grin frozen into a wobbly line, a huge sweat drop, little stars spinning round his horns
+- `spirit-nature` (Dragonkin moss-scaled shaman): cartoonish shock: the eyes turned to two tiny dots, a wobbly mouth, a few startled glowing spirits popping out of his moss
+- `faith` (Dragonkin mountain monk): cartoonish shock: a small white ghost puff floating out of his open mouth, the eyes gone blank
+- `draconic` (Dragonkin ancestor-dragon caller): frozen: one eye twitching, a vein throbbing at his temple, the small ghostly ancestor dragon shouting into his ear
+- `animal-companion` (Dragonkin wyvern tamer): flustered: the dominant smirk collapsed, his cheeks flushed hot, the eyes wide, caught mid-coo
+- `unorthodox-spirit` (Dragonkin haunted-coin steward): cartoonish shock: the eyes huge, the monocle popping off on its chain, the mouth a round O
+- `nature` (Dragonkin mountain spirit): startled: the eyes gone round and blinking, the mane puffed out on end, the mouth a small surprised O
+- `athletics` (Dragonkin dockhand): flustered: his face bright red, steam puffing from his ear frills, a wobbly line mouth, the eyes squeezed into arcs
+- `mining` (Dragonkin mine lord): cartoonish shock: the eyes popping wide, the jaw dropped so his gold tooth shows, a huge sweat drop
+- `cooking` (Dragonkin pit-roast master): cartoonish shock: the cheeks puffed, a spray of sauce bursting from his snout, the eyes bugging out
+- `crafting` (Dragonkin tinker): cartoonish shock: the loupe popping out of his eye, the eyes huge, the mouth a round O, the cheeks bright red
+- `tailoring` (Dragonkin tailor): flustered: the eyes wide and shining, one big claw pressed over his mouth, a small gasp, a faint flush
+- `survival` (Dragonkin hunter): indignant: the brows slammed together, the snout wrinkled in a snarl, a cross-shaped vein mark on his brow, the mouth open in a growled 'what?!'
+- `artistry` (Dragonkin troubadour): flustered: the eyes watery and wide, the lower lip wobbling, a sweat drop on his brow
+- `negotiation` (Dragonkin merchant prince): frozen: the jolly grin stuck in place, the eyes shrunk to dots, a fat sweat drop rolling down his snout
+- `leadership` (Dragonkin siege commander): unmoved: the grim stare unchanged, a red apple frozen halfway to his mouth, one sweat drop on his brow
+- `intimidation` (Dragonkin enforcer): flustered: the polite smile gone stiff, the eyes wide, a sweat drop, one gloved hand raised in apology
+- `lore` (Dragonkin cartographer): indignant: one brow ridge shot up, the snout wrinkled, the mouth open in an outraged 'Hah?!', a vein mark on his brow
+- `smithing` (Dragonkin courting smith): flustered: the sly grin cracked into a sheepish one, the cheeks flushed, a sweat drop, the eyes darting aside
+- `roguery` (Dragonkin cutpurse): frozen: caught red-handed, the crooked smirk stuck in place, the eyes wide, a fat sweat drop, the ear frills pinned back
+- `animal-handling` (Dragonkin drover): cartoonish shock: the eyes turned to big white circles, the jaw dropped, a single white chicken feather drifting past his snout
+- `doctor` (Dragonkin bone-setter): frozen: utterly still, the eyes a little wide, one bead of sweat sliding down his snout, the mouth a tight line
+- `alchemy` (Dragonkin vain alchemist): cartoonish shock: the goggles slipped crooked over one eye, the eyes two white circles, chartreuse smoke curling off his singed ruff

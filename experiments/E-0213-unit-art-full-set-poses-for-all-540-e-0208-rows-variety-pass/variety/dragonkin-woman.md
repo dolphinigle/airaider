@@ -1,0 +1,529 @@
+# dragonkin-woman: every pose slot, all 45 rows
+
+## splash
+
+- `two-handed-heavy` (Dragonkin slab-sword glory hound): a wide power stance, the slab greatsword planted point-down beside her and taller than she is, one arm hooked over its crossguard, the other hand beckoning the viewer with two fingers, tail lashing, a wide fanged grin
+- `two-handed-graceful` (Dragonkin zweihander blade-saint): kneeling on one knee after a single finished cut, the zweihander held out low behind her along the panel's diagonal, one thin line of light hanging across the panel, her calm cold stare turned to the viewer
+- `polearm` (Dragonkin naginata pass-warden): standing square with her feet planted apart, the naginata held crosswise in both hands across her hips like a toll bar along the panel's diagonal, the red tassels swinging, a cold glare at the viewer
+- `weapon-and-shield` (Dragonkin shield captain): mid-stride across the panel, the short spear carried upright at her side, the dragon-scale kite shield on her arm swung back, her tail lashing behind her, a stubborn frown at the viewer
+- `dual-wield` (Dragonkin sickle stalker): standing with her knees together and her tail curled round one leg, the twin sickles crossed at the wrists before her chest, the silver locket pressed to her lips between them, a fixed adoring stare at the viewer
+- `single-weapon` (Dragonkin duelist heiress): standing side-on with her heels together, the jeweled longsword raised in a fencer's salute, its hilt at her lips and the blade pointing straight up the panel's height, her other hand behind her back, a condescending smirk at the viewer
+- `unarmed` (Dragonkin runaway temple fighter): one foot forward, splitting one wooden practice board held out in her left hand with a downward chop of her right hand's edge, splinters flying off the spiked knuckle wraps, her tail lashing, a brash toothy grin at the viewer
+- `natural-weapons` (Dragonkin crimson claw): a half crouch with one bare foot forward, both clawed hands spread at shoulder height with the claws out, her heavy scaled tail lashing in an arc behind her, a fierce fanged snarl at the viewer, cheeks flushed
+- `unorthodox-melee` (Dragonkin sword-whip assassin): kneeling on one knee, one black rose laid on the ground before her like a calling card, the urumi coiled in loose loops over her shoulder and down one arm, the veil drifting, a teasing heavy-lidded smile at the viewer
+- `bow` (Dragonkin sun-kissed archer): standing with one hip cocked and one knee bent in, leaning forward, a V-sign beside her winking eye, the gilded recurve bow held upright at her side, a charm-hung arrow tucked behind her ear, a flashy grin at the viewer
+- `crossbow` (Dragonkin crossbow huntress): hip cocked and feet apart, the ornate crossbow cradled against her chest like a beloved, her cheek pressed to its stock, one hand sliding a bolt into the groove, a small adoring smile at the viewer
+- `throwing` (Dragonkin chakram assassin): standing hip-cocked with one boot crossed behind the other, one cut coin purse dangling from a claw beside her face, a poisoned chakram hooked on the other hand dripping green, a cruel playful grin at the viewer
+- `firearm` (Dragonkin musketeer captain): standing tall with her feet apart, the wheel-lock musket upright before her, calmly driving the ramrod down its barrel, the pistol tucked in her sash, smoke drifting past, one brow lifted at the viewer
+- `unorthodox-ranged` (Dragonkin firework rocketeer): sitting on the bamboo launching tube laid on its side, one ankle on her knee, lighting a paper rocket's fuse with a tiny flame breathed from her lips, a huge grin at the viewer
+- `fire-magic` (Dragonkin love-witch): standing with one knee bent in, a small heart-shaped flame cupped in both hands at her chest like a candle, the ruby wand held between her fingers, her tail curling, a smoldering smile at the viewer over the flame
+- `frost-magic` (Dragonkin ice duchess): a deep ballroom curtsy, one foot slid behind, the long skirt held out wide in one hand, the frost-crystal orb on her other palm, frost ringing her heels, a condescending glance at the viewer
+- `lightning-magic` (Dragonkin storm sorceress): standing with one leg forward, her arms crossed in an X before her chest, the storm-glass wand in one hand, lightning crackling between her fingers and up her horns, the white cape billowing, shouting at the viewer
+- `dark-magic` (Dragonkin shadow sorceress): contrapposto, her weight on one leg, her black-scaled tail curled forward round it with the tip in one hand, the skull-clasped tome open on her other palm, violet smoke rising, a cruel smile at the viewer
+- `elemental-magic` (Dragonkin four-flame lantern sage): standing barefoot with one foot crossed behind the other, the lantern held out at arm's length, four streams of fire, water, stone and wind spiralling out of it round her, a faint cryptic smile at the viewer
+- `blood-magic` (Dragonkin blood-taster): standing tall with one hip out, one fingertip at her lips tasting a drop of blood, her other hand raised with a fan of hovering crimson needles spread round it, a cold curious smile at the viewer
+- `unorthodox-magic` (Dragonkin hourglass witch): floating on her side as if on an invisible chaise, propped on one elbow, ankles crossed, the large gold hourglass balanced on her hip with its sand frozen mid-fall, a sleepy smug smile at the viewer
+- `fae` (Dragonkin moonlit glamour-weaver): feet apart, arms spread wide holding out the sheer moon-silk train like wings, the contract scroll in one hand, golden motes swirling, chin up, an alluring wistful smile at the viewer
+- `holy` (Dragonkin sun cleric): standing upright with one heel tucked against the other foot's arch, one fist over her heart, the gold sunburst mace held head-up at her side blazing with light, the azure stole lifting, a calm resolute gaze at the viewer
+- `spirit-nature` (Dragonkin volcano shaman): barefoot with her feet planted wide, the basalt staff driven into the ground beside her, embers rising round her, the hound-sized salamander spirit at her feet with its glowing jaws open, a blunt flat stare at the viewer
+- `faith` (Dragonkin temple nun): stepping sideways across the panel, swinging the silver censer on its long chain in a wide arc trailing incense smoke round her, the prayer book held to her chest, a warm doting smile at the viewer
+- `draconic` (Dragonkin ancestor priestess): down on one knee, the dragon-headed bell staff planted upright in both hands, her head raised to the viewer, a golden glow ringing out from the bells in rings of light, a serene proud smile
+- `animal-companion` (Dragonkin beast mistress): walking barefoot from left to right with a lazy sway beside the big black panther prowling at her hip, one hand trailing along its back, a lazy teasing smile at the viewer
+- `unorthodox-spirit` (Dragonkin talisman exorcist): stepping forward on one geta, a fan of paper talismans spread in one hand at face height, two fingers of the other raised before her lips, more talismans spiralling round her, a fearless half-smile at the viewer
+- `nature` (Dragonkin flower tender): turning on one foot, her slit skirt swirling, the flower basket swung out at arm's length scattering a spiral of petals round her, the shears in her sash, a soft sweet smile at the viewer
+- `athletics` (Dragonkin timber porter): feet planted wide, the timber beam hoisted overhead in both hands, back arched, the strap swinging, her tail braced behind, a big competitive grin at the viewer, cheeks flushed
+- `mining` (Dragonkin ore-seer): standing side-on with one boot forward, the pickaxe hanging head-down from one gloved hand, her nose up sniffing the air with her eyes half-closed, one finger raised, a smug condescending smirk at the viewer
+- `cooking` (Dragonkin camp cook): marching across the panel in a big stride, the copper ladle held up like a conductor's baton, her free hand cupped at her mouth mid-song, the copper pot strapped on her back, a huge beaming grin at the viewer
+- `crafting` (Dragonkin tinker): standing with her feet apart, the heavy brass mallet spinning in the air above her open hand about to be caught, the brass hand drill in her apron pocket, her tail lashing, a deep scowl at the viewer
+- `tailoring` (Dragonkin couturier): standing with her heels together, arms crossed, the closed shears hanging from one finger, her eyes calmly measuring the viewer from head to toe, expressionless
+- `survival` (Dragonkin ranger): a low hunter's crouch on the balls of her feet, the sling swinging in a loop from one hand, the hatchet held low in the other, the fox cloak spread behind her, a quiet sidelong look at the viewer
+- `artistry` (Dragonkin court painter): a wide step across the panel, the long brush swept in an arc that leaves a bright ribbon of paint curving round her body, the palette on her other thumb, a smug cruel little smile at the viewer
+- `negotiation` (Dragonkin gold broker): leaning back on her own coiled tail as if on a chair, ankles crossed, the ledger open on her lap on its silver chain, the brass seal twirling in her fingers, a lazy half-lidded smile at the viewer
+- `leadership` (Dragonkin crop-wielding commandant): striding sideways across the panel in her heeled boots, hips swaying, tapping the riding crop against her gloved palm, the sabre at her hip, her tail curling behind her, her flushed face turned to the viewer in a heated smirk
+- `intimidation` (Dragonkin enforcer): a delinquent squat on the balls of her feet, knees wide, forearms on her knees, the iron cargo hook dangling on its chain from her fist between her boots, a deadpan menacing stare at the viewer
+- `lore` (Dragonkin archive sage): sitting sideways on the stack of tomes, legs crossed at the knee, one tome open on her lap, peering over her glasses at the viewer with a lazy amused smile, her tail curled round the stack
+- `smithing` (Dragonkin forgemistress): standing with one boot forward, holding a glowing red-hot blade out toward the viewer in the tongs, the forging hammer hanging from her other hand, her face to the viewer but her eyes sliding away, a proud flushed grin
+- `roguery` (Dragonkin thief): mid-pivot on the toes of one foot, the slim stiletto spinning between the fingers of one hand, a stolen gold crown coin flipping off the thumb of the other, the capelet flaring, a sly cruel smirk at the viewer
+- `animal-handling` (Dragonkin shepherdess): one hand gripping the planted shepherd's crook near its hook, leaning out to the side away from it, one foot hooked behind the shaft, the feed bucket hanging from her other arm, a drowsy dreamy smile at the viewer
+- `doctor` (Dragonkin field surgeon): leaning forward from the hips with her feet apart, one fist on her hip, jabbing the threaded needle at the viewer like a scolding finger, the satchel at her hip, a scolding frown
+- `alchemy` (Dragonkin potion witch): on one foot with the other heel kicked up, tipping one bubbling flask to her lips, her free hand waving, colourful bubbles floating round her, the belt of flasks at her hips, a flirty dazed grin
+
+## idle
+
+- `two-handed-heavy` (Dragonkin slab-sword glory hound): standing with her feet apart, the slab greatsword gripped low in her right fist and trailing behind her at a slant, its point on the ground behind her heels, her left fist on her hip, grinning
+- `two-handed-graceful` (Dragonkin zweihander blade-saint): standing side-on with her heels together, the zweihander held point-down before her at a slant, the grip at her hip in both hands, its point by her front toe, eyes calm to the right
+- `polearm` (Dragonkin naginata pass-warden): feet apart, the naginata held at a slant across her body in both hands like a toll bar, the blade up by her left shoulder, the butt by her right knee, a stern glare to the right
+- `weapon-and-shield` (Dragonkin shield captain): feet apart, the short spear upright with its butt by her right boot and her hand on the shaft, the dragon-scale kite shield held low at her side on her left arm, a stubborn frown
+- `dual-wield` (Dragonkin sickle stalker): standing with her feet together, the twin sickles held crossed low before her hips with the blades hooked, her head tilted, a fixed adoring stare to the right
+- `single-weapon` (Dragonkin duelist heiress): standing with her heels together, the jeweled longsword planted point-down before her toes, both hands resting on the pommel, chin raised to the right, a condescending smirk
+- `unarmed` (Dragonkin runaway temple fighter): a temple cat stance, weight on the back foot, the front foot light on its toes, one fist in its spiked knuckle wrap raised at head height, the other forearm across her belly, a toothy grin
+- `natural-weapons` (Dragonkin crimson claw): standing with her feet apart, arms folded tight under her bust, the claws of one hand tapping her arm, her tail lashing, a flushed scowl to the right
+- `unorthodox-melee` (Dragonkin sword-whip assassin): standing with one foot forward, the urumi's hilt in her right hand, its flexible blade wound in loose loops round her right forearm and hanging to her knee, her left hand on her hip
+- `bow` (Dragonkin sun-kissed archer): standing side-on to the right with her feet apart, the gilded recurve bow hooked on one shoulder by its string and hanging upright against her back, one hand twirling a charm-hung arrow at her hip, a sunny grin
+- `crossbow` (Dragonkin crossbow huntress): standing with her feet apart, the ornate crossbow cradled in the crook of her left arm like a beloved, her right hand stroking its stock, a small adoring smile to the right
+- `throwing` (Dragonkin chakram assassin): standing with her weight on the back foot, a poisoned chakram hooked on each index finger at her hips, dripping green, a sly grin to the right
+- `firearm` (Dragonkin musketeer captain): standing with her feet apart, the musket upright with its butt beside her right boot, her right hand on the barrel at shoulder height, the pistol tucked in her sash, a cool look to the right
+- `unorthodox-ranged` (Dragonkin firework rocketeer): standing with her feet apart, the bamboo tube tucked upright under one arm with a paper rocket peeking from its mouth, the other hand twirling a second rocket at her hip, grinning to the right
+- `fire-magic` (Dragonkin love-witch): standing with her feet apart, the ruby wand pointed down at her side trailing a little flame, her other hand holding the brim of her witch's hat, a smoldering look to the right
+- `frost-magic` (Dragonkin ice duchess): standing with her heels together, the frost-crystal orb hovering above her upturned palm at chest height, her other hand resting on the fur stole, chin raised to the right
+- `lightning-magic` (Dragonkin storm sorceress): standing with her feet apart, the storm-glass wand held upright before her chest, sparks crawling up her horns, a theatrical grin to the right
+- `dark-magic` (Dragonkin shadow sorceress): standing with her feet apart, the skull-clasped tome tucked under her left arm, violet sparks between the fingers of her right hand held low, a cruel smile to the right
+- `elemental-magic` (Dragonkin four-flame lantern sage): standing with her feet apart, the lantern hanging from her right hand at her hip with its four flames flickering, her left hand touching the scarf at her throat, a faint smile
+- `blood-magic` (Dragonkin blood-taster): standing with her feet apart, her left hand raised palm-up at chest height with five crimson needles hovering above it, her right hand on her hip, a cold smile to the right
+- `unorthodox-magic` (Dragonkin hourglass witch): standing with her weight on one hip, the large gold hourglass cradled in the crook of her left arm, her right hand covering a yawn, a sleepy smile to the right
+- `fae` (Dragonkin moonlit glamour-weaver): standing with her weight on one hip, the rolled contract scroll held at her chest, golden motes drifting round her other hand held low, a wistful smile to the right
+- `holy` (Dragonkin sun cleric): standing with her feet together, the sunburst mace hanging head-down from her right hand, her left hand flat on her chest, a calm gaze to the right
+- `spirit-nature` (Dragonkin volcano shaman): standing with her feet apart, the basalt staff upright in her right hand, the hound-sized salamander spirit crouched at her feet facing right, its back glowing
+- `faith` (Dragonkin temple nun): standing with her feet together, the silver censer hanging on its chain from her right hand by her knee with smoke curling up, the prayer book held to her chest in her left
+- `draconic` (Dragonkin ancestor priestess): standing with her feet together, the dragon-headed bell staff upright at her side, its bells chiming, her free hand at her chest, a serene smile to the right
+- `animal-companion` (Dragonkin beast mistress): standing with her weight on one hip, the big black panther standing at her right side facing right with its back at her hip, one hand resting on its head, a lazy smile
+- `unorthodox-spirit` (Dragonkin talisman exorcist): standing with her feet apart, three paper talismans held between two fingers of her right hand at chest height, her left hand on the red cord belt, a determined look to the right
+- `nature` (Dragonkin flower tender): standing with her feet apart, the flower basket hooked on her left forearm, the pruning shears in her right hand pointed down, a soft smile to the right
+- `athletics` (Dragonkin timber porter): standing with her feet apart, the timber beam stood upright beside her right boot with her hand on its top end, the carrying strap across her chest, grinning to the right
+- `mining` (Dragonkin ore-seer): standing with her feet apart, the pickaxe held upright at her right side by the haft with its head at her hip, her left thumb hooked in a suspender, a smug look to the right
+- `cooking` (Dragonkin camp cook): standing with her feet apart, the copper ladle held upright in her right hand like a sceptre, her left fist on her hip, the copper pot strapped on her back, beaming to the right
+- `crafting` (Dragonkin tinker): standing with her feet apart, the brass mallet held head-down at her right side, the brass hand drill stuck in her apron pocket, a scowl to the right
+- `tailoring` (Dragonkin couturier): standing with her heels together, both hands folded before her waist holding the closed shears, the pincushion bracelet on one wrist, a cool look to the right
+- `survival` (Dragonkin ranger): standing with her feet apart, the hatchet hanging from her right hand, the sling's cords looped in her left with a stone in its pouch, a quiet look to the right
+- `artistry` (Dragonkin court painter): standing with her feet apart, the palette on her left thumb, the long brush held up in her right hand like a rapier, a smug look to the right
+- `negotiation` (Dragonkin gold broker): standing with her feet apart, the ledger tucked under her arm on its silver chain, the brass guild seal turning in her other hand at her hip, a lazy half-smile
+- `leadership` (Dragonkin crop-wielding commandant): standing tall with her feet apart and her weight on one hip, the riding crop held in one gloved hand against her thigh, the other hand on the sheathed sabre's hilt, cheeks flushed pink, a heated smirk to the right
+- `intimidation` (Dragonkin enforcer): standing with her feet planted apart, the chain wrapped round her right fist and the cargo hook hanging by her knee, her left thumb in a belt, a deadpan stare to the right
+- `lore` (Dragonkin archive sage): standing with her feet apart, three tomes stacked on her left forearm, her right hand pushing up her glasses, an amused look to the right
+- `smithing` (Dragonkin forgemistress): standing with her feet apart, the forging hammer held head-up before her chest in one fist, the tongs pointed down in the other, a proud huffy look to the right
+- `roguery` (Dragonkin thief): standing with her weight on the back foot, the stiletto in reverse grip at her right hip, the ring of lockpicks spinning on a finger of her left hand, a sly smirk to the right
+- `animal-handling` (Dragonkin shepherdess): standing with her feet apart, the shepherd's crook upright in her right hand, the feed bucket hanging from her left, a drowsy smile to the right
+- `doctor` (Dragonkin field surgeon): standing with her feet apart, the satchel of bandages at her hip, the threaded needle held up between two fingers at chest height, a scolding frown to the right
+- `alchemy` (Dragonkin potion witch): standing with her feet apart, swaying a little, one flask dangling by its neck between two fingers at her hip, the belt of flasks at her hips, a dazed grin to the right
+
+## windup
+
+- `two-handed-heavy` (Dragonkin slab-sword glory hound): feet planted wide, the slab greatsword dragged back low behind her hip in both fists, its point scraping the ground in a spray of sparks, her torso twisted away, grinning
+- `two-handed-graceful` (Dragonkin zweihander blade-saint): feet apart in a low side stance, the zweihander drawn back past her hip in both hands, its flamed point trailing down behind her heel, eyes half-closed
+- `polearm` (Dragonkin naginata pass-warden): feet set apart, the naginata drawn back low at her hip in both hands, its curved blade trailing behind her heel, the red tassels swinging
+- `weapon-and-shield` (Dragonkin shield captain): feet staggered, the kite shield braced forward, the short spear drawn back beside her ear and angled up, ready to thrust
+- `dual-wield` (Dragonkin sickle stalker): a low crouch on the balls of her feet, both sickles drawn back behind her hips with the blades hooked forward, eyes wide and fixed
+- `single-weapon` (Dragonkin duelist heiress): front foot forward in a fencer's en garde, the jeweled longsword drawn back by her cheek and angled up, her free hand curled up behind her at head height
+- `unarmed` (Dragonkin runaway temple fighter): feet set wide, the right fist in its spiked knuckle wrap drawn back at her hip, the left palm open forward, cheeks puffed with a held breath
+- `natural-weapons` (Dragonkin crimson claw): crouched low on wide-planted bare feet, one clawed hand drawn back by her hip and the other forward, her tail coiled behind her, ready to spin
+- `unorthodox-melee` (Dragonkin sword-whip assassin): feet apart, the urumi's long blade whirled in a loose spiral round her body by her right hand, the veil lifting, eyes on the right
+- `bow` (Dragonkin sun-kissed archer): feet apart, side-on, the gilded recurve bow raised to the right, the string drawn halfway to her cheek, the arrow's charm swinging
+- `crossbow` (Dragonkin crossbow huntress): standing side-on with her feet apart, raising the ornate crossbow to her shoulder, a fresh bolt seated, one eye narrowing
+- `throwing` (Dragonkin chakram assassin): side-on with her feet apart, one chakram drawn back across her body at her hip, ready to fling, a green drop falling from its edge
+- `firearm` (Dragonkin musketeer captain): standing side-on with her feet apart, bringing the musket up from across her hips toward her shoulder, the pistol in her sash, unhurried
+- `unorthodox-ranged` (Dragonkin firework rocketeer): feet set apart, the bamboo tube swung up onto her hip and aimed right, its fuse fizzing, eyes sparkling
+- `fire-magic` (Dragonkin love-witch): standing with her feet apart, the ruby wand drawn back by her ear, a swirl of flame gathering on its tip
+- `frost-magic` (Dragonkin ice duchess): standing with her feet apart, the frost-crystal orb drawn back by her hip, frost crawling up her arm
+- `lightning-magic` (Dragonkin storm sorceress): standing with her feet apart, the storm-glass wand drawn back beside her ear, lightning gathering round it, her mouth open mid-shout
+- `dark-magic` (Dragonkin shadow sorceress): standing with her feet apart, the skull-clasped tome open on one palm, the other hand drawn back with a ball of violet hex-fire gathering in it
+- `elemental-magic` (Dragonkin four-flame lantern sage): standing with her feet apart, the lantern drawn back by her hip, its four flames flaring tall and leaning toward the right
+- `blood-magic` (Dragonkin blood-taster): standing side-on with her feet apart, a fingertip drawn along her palm, a ring of crimson needles forming round her drawn-back hand
+- `unorthodox-magic` (Dragonkin hourglass witch): standing with her feet apart, the gold hourglass held out on one palm and tipping onto its side, golden sand beginning to hang in the air
+- `fae` (Dragonkin moonlit glamour-weaver): standing with her feet apart, the contract scroll unrolled from one hand, its glowing letters lifting off the page, golden motes gathering
+- `holy` (Dragonkin sun cleric): standing with her feet apart, the sunburst mace drawn back by her ear in both hands, its light swelling
+- `spirit-nature` (Dragonkin volcano shaman): standing with her feet set apart, the basalt staff drawn back in both hands, the salamander spirit crouched glowing white-hot at her feet
+- `faith` (Dragonkin temple nun): standing with her feet apart, the censer swung back behind her on its chain, the prayer book open on her other palm
+- `draconic` (Dragonkin ancestor priestess): standing with her feet apart, the bell staff raised to head height and shaken, its bells ringing, golden light gathering in the dragon head's jaws
+- `animal-companion` (Dragonkin beast mistress): standing with her feet apart, snapping her fingers toward the right, the black panther crouched low in front of her feet, tail lashing
+- `unorthodox-spirit` (Dragonkin talisman exorcist): standing side-on with her feet apart, a paper talisman drawn back between two fingers beside her ear, its ink glowing
+- `nature` (Dragonkin flower tender): standing with her feet apart, the pruning shears snapping open in her right hand, the flower basket swung back on her other arm, petals lifting
+- `athletics` (Dragonkin timber porter): feet set wide, the timber beam drawn back low at her hip in both arms like a battering ram, knees bent
+- `mining` (Dragonkin ore-seer): feet planted wide, the pickaxe drawn back low past her hip in both hands, her torso twisted away
+- `cooking` (Dragonkin camp cook): standing with her feet apart, the copper ladle drawn back behind her full of steaming stew, the copper pot on her back
+- `crafting` (Dragonkin tinker): feet planted, the brass mallet drawn back beside her ear in one fist, the hand drill in her apron pocket, a growl
+- `tailoring` (Dragonkin couturier): standing with her feet apart, one hand drawn back across her body with pins pinched from the bracelet between her fingers, the shears in the other, eyes narrowed
+- `survival` (Dragonkin ranger): side-on with her feet apart, the sling whirling in a loop beside her at head height, the hatchet in her other hand
+- `artistry` (Dragonkin court painter): standing side-on with her feet apart, the long brush drawn back loaded with a fat blob of paint, the palette on her other thumb
+- `negotiation` (Dragonkin gold broker): standing with her feet apart, the ledger swung back on its silver chain, the brass seal in her other hand
+- `leadership` (Dragonkin crop-wielding commandant): feet set apart, the riding crop drawn back across her body at her shoulder, the sabre held low in her other hand, cheeks flushed
+- `intimidation` (Dragonkin enforcer): feet set wide, the cargo hook swung back on its chain behind her, her chain fist drawn back
+- `lore` (Dragonkin archive sage): standing with her feet apart, the top tome opened on her palm, lips pursed to blow, the other tomes on her forearm
+- `smithing` (Dragonkin forgemistress): standing with her feet apart, the forging hammer held low behind her knee, the tongs held forward in her other hand
+- `roguery` (Dragonkin thief): a low stance on bent knees, coiled to spin, the stiletto held reverse at her far hip, eyes on the right
+- `animal-handling` (Dragonkin shepherdess): standing with her feet apart, the crook drawn back low in one hand with its hook trailing, the feed bucket hanging from her other forearm
+- `doctor` (Dragonkin field surgeon): standing with her feet apart, the needle drawn back at her shoulder between two fingers, its thread trailing, the satchel at her hip
+- `alchemy` (Dragonkin potion witch): standing side-on with her feet apart, one flask tipped to her lips, cheeks puffed full, the belt of flasks at her hips
+
+## attack
+
+- `two-handed-heavy` (Dragonkin slab-sword glory hound): a big lunging chop to the right, the slab greatsword brought down at full reach in both fists, its point cracking the ground at the right end of the box in a burst of sparks
+- `two-handed-graceful` (Dragonkin zweihander blade-saint): a single rising diagonal cut to the right from a deep lunge, the zweihander swept from low behind her heel up to shoulder height at full reach, one thin white line hanging along the cut and ending inside the box
+- `polearm` (Dragonkin naginata pass-warden): a wide low sweep of the naginata to the right at knee height, the curved blade at full reach, the red tassels streaming, the fur mantle flaring behind her
+- `weapon-and-shield` (Dragonkin shield captain): a long lunge to the right behind the kite shield, the short spear thrust out past its rim at full reach to the right, her tail stretched out behind
+- `dual-wield` (Dragonkin sickle stalker): a low sliding slash to the right, skidding forward on one knee, both sickles hooked out at full reach at ankle height, two violet arcs skimming the ground and ending inside the box, her tail whipping behind
+- `single-weapon` (Dragonkin duelist heiress): a big one-handed diagonal cut down to the right, stepping in on a bent front leg, the jeweled longsword slashed from her cheek down to full reach, a silver arc ending inside the box, her free hand flung back
+- `unarmed` (Dragonkin runaway temple fighter): a long lunging straight punch to the right, the spiked knuckle wrap at full reach, a burst of fire blooming off the knuckles at the right end of the box, her tail flung back
+- `natural-weapons` (Dragonkin crimson claw): a spinning tail-whip to the right, her body twisted round, the heavy scaled tail swung out level at full reach, both clawed hands flung wide, a curved swoosh trail ending inside the box
+- `unorthodox-melee` (Dragonkin sword-whip assassin): a long whipping lash to the right, the urumi's flexible blade cracking out in a long silver ripple at full reach and ending inside the box, the veil flaring behind
+- `bow` (Dragonkin sun-kissed archer): standing side-on on the left, the gilded recurve bow at full draw to the right, a charm-hung arrow streaking out with a sparkle trail and ending inside the box
+- `crossbow` (Dragonkin crossbow huntress): standing side-on, the ornate crossbow shouldered and fired level to the right, a long barbed bolt with a spiral of wind streaking out to the right and ending inside the box
+- `throwing` (Dragonkin chakram assassin): a whipping sidearm throw to the right, one chakram spinning out to the right on a green arc with a second close behind it, both ending inside the box
+- `firearm` (Dragonkin musketeer captain): standing side-on, the musket shouldered and fired level to the right, her cheek on the stock, a flash at the lock and a long plume of smoke ending inside the box, the pistol in her sash
+- `unorthodox-ranged` (Dragonkin firework rocketeer): braced on wide feet, the bamboo tube on her hip tilted up, a paper fire-rocket shooting up in a high arc and curving down to burst in a shower of red sparks at the right end of the box
+- `fire-magic` (Dragonkin love-witch): standing side-on, the ruby wand flicked forward to the right, one heart-shaped fireball sailing out and bursting into a shower of embers inside the box
+- `frost-magic` (Dragonkin ice duchess): a graceful sweep of her arm to the right, a line of ice spikes racing out along the ground to the right from the frost-crystal orb and ending inside the box
+- `lightning-magic` (Dragonkin storm sorceress): standing side-on, the storm-glass wand thrust out to the right, a jagged lightning bolt forking out to the right and ending inside the box, shouting its grand name
+- `dark-magic` (Dragonkin shadow sorceress): standing side-on, the skull-clasped tome open on her palm, her other hand flung out to the right, a stream of violet hex-fire and black thorns lancing out to the right and ending inside the box
+- `elemental-magic` (Dragonkin four-flame lantern sage): standing side-on, the lantern thrust out to the right, its four flames pouring out to the right in one braided stream of fire, water, stone and wind that ends inside the box
+- `blood-magic` (Dragonkin blood-taster): standing side-on, one hand flung out to the right, a volley of crimson needles streaking out to the right in a tight line and ending inside the box
+- `unorthodox-magic` (Dragonkin hourglass witch): standing on the left, the gold hourglass held out to the right, a wave of glittering golden sand pouring out to the right and freezing into a still, glowing cloud at the end of the box
+- `fae` (Dragonkin moonlit glamour-weaver): standing side-on, the contract scroll flung open to the right, a stream of glowing golden letters and motes flying out to the right and wrapping into a bright knot at the end of the box
+- `holy` (Dragonkin sun cleric): a big stepping swing of the sunburst mace to the right, its head at full reach, a wide blaze of golden light bursting from it and ending inside the box
+- `spirit-nature` (Dragonkin volcano shaman): standing on the left, the basalt staff thrust out to the right, the salamander spirit lunging ahead of her and spitting a stream of lava to the right that ends inside the box
+- `faith` (Dragonkin temple nun): standing on the left, the silver censer swung out level to the right on its full chain, a thick plume of glowing incense smoke bursting at the end of the box, the prayer book in her other hand
+- `draconic` (Dragonkin ancestor priestess): standing on the left, the bell staff thrust out to the right, a cone of golden light pouring from its dragon-head jaws with a roar and ending inside the box
+- `animal-companion` (Dragonkin beast mistress): standing on the left, one lazy hand flicked toward the right as the black panther leaps out to the right with its claws out, ending inside the box
+- `unorthodox-spirit` (Dragonkin talisman exorcist): a flinging throw to the right, a stream of paper talismans flying out to the right in a line and snapping into a glowing binding ring at the end of the box
+- `nature` (Dragonkin flower tender): standing on the left, the flower basket swung out to the right flinging a lashing stream of thorny vines and petals that ends inside the box, the shears in her other hand
+- `athletics` (Dragonkin timber porter): a spinning swing to the right, the timber beam swept round at hip height in both arms at full reach, her tail flaring out behind, a burst of dust ending inside the box
+- `mining` (Dragonkin ore-seer): a big rising swing of the pickaxe to the right, its spike at full reach, a spray of rock chips and silver sparks at the end of the box
+- `cooking` (Dragonkin camp cook): a big flinging swing of the copper ladle to the right, a splash of scalding stew flying out to the right and splattering at the end of the box, the copper pot on her back
+- `crafting` (Dragonkin tinker): stepping in, an overhand blow of the brass mallet down to the right, striking the ground at full reach in a ring of sparks and loose bolts inside the box, the hand drill in her apron pocket
+- `tailoring` (Dragonkin couturier): standing still on the left, one flick of her wrist sending a fan of silver pins from the pincushion bracelet straight to the right, ending in a tight cluster inside the box, the shears in her other hand
+- `survival` (Dragonkin ranger): a whipping sling cast to the right, a stone streaking out to the right and ending in a puff at the end of the box, the hatchet in her other hand
+- `artistry` (Dragonkin court painter): a flicking lunge to the right, the long brush flinging a long whip of bright paint out to the right that splatters at the end of the box, the palette on her other thumb
+- `negotiation` (Dragonkin gold broker): standing on the left, the ledger swung out to the right on its full silver chain, its corner cracking into a burst of gold coins at the end of the box, the seal in her other hand
+- `leadership` (Dragonkin crop-wielding commandant): a backhanded lash of the riding crop across to the right, a stinging pink arc of light whipping out to the end of the box, the sabre held low in her other hand, cheeks flushed, laughing
+- `intimidation` (Dragonkin enforcer): standing on the left, the iron cargo hook flung out to the right on its full chain, biting in with a burst of sparks at the end of the box
+- `lore` (Dragonkin archive sage): standing on the left, one tome open on her palm, a lazy breath blown across its page sending a swarm of glowing runes drifting fast to the right and bursting at the end of the box
+- `smithing` (Dragonkin forgemistress): a rising uppercut swing of the forging hammer to the right, its head at full reach, sparks fanning upward inside the box, the tongs in her other hand
+- `roguery` (Dragonkin thief): a spinning backhand slash on one toe, the stiletto in reverse grip sweeping round to the right at full reach, a thin silver crescent ending inside the box, the capelet swirling
+- `animal-handling` (Dragonkin shepherdess): a long hooking sweep of the crook to the right at knee height, its hook at full reach, the feed bucket swinging on her other forearm, a swoosh trail ending inside the box
+- `doctor` (Dragonkin field surgeon): a quick precise jab of the needle to the right, a thin silver thread streaking out and stitching a tight zigzag at the end of the box, the satchel at her hip
+- `alchemy` (Dragonkin potion witch): standing on the left, one huge hiccup after a gulp, a stream of pink bubbles blasting out to the right and popping in sparkles at the end of the box, the flask in her hand
+
+## serious
+
+- `two-handed-heavy` (Dragonkin slab-sword glory hound): a low wide crouch on bent knees, one hand flat on the ground, the other gripping the slab greatsword planted upright beside her, amber eyes locked to the right like a beast about to charge
+- `two-handed-graceful` (Dragonkin zweihander blade-saint): standing side-on with her feet apart, the zweihander held upright in both hands a hand's width before her face, one cold violet eye showing past the flamed blade
+- `polearm` (Dragonkin naginata pass-warden): standing with her feet apart, the naginata thumped down butt-first beside her boot, her other hand held out palm-up toward the right for the toll, a cold stare
+- `weapon-and-shield` (Dragonkin shield captain): kneeling on one knee behind the kite shield planted upright before her, the short spear braced upright along its edge, a hard frown to the right over the rim
+- `dual-wield` (Dragonkin sickle stalker): standing with her feet together, her head tilted far to one side, both sickles held up beside her face with the blades hooked, the smile gone, pupils shrunk to slits
+- `single-weapon` (Dragonkin duelist heiress): en garde, side-on with her knees bent, the jeweled longsword's point aimed right at eye height, her free hand curled up behind her, a cold stare down the blade
+- `unarmed` (Dragonkin runaway temple fighter): balanced on one leg in a crane stance, the other knee lifted, both fists in their spiked knuckle wraps raised in a guard, her tail curled for balance, the grin gone, eyes sharp to the right
+- `natural-weapons` (Dragonkin crimson claw): feet planted wide, knees bent, both clawed hands raised before her with the claws out, her tail curled up behind her like a scorpion's, fangs bared
+- `unorthodox-melee` (Dragonkin sword-whip assassin): standing side-on with her feet together, one black rose held up between two fingers toward the right, the urumi coiled in her other hand, the smile gone cold, heavy-lidded eyes
+- `bow` (Dragonkin sun-kissed archer): standing with her feet planted, the gilded recurve bow held upright before her, three charm-hung arrows nocked at once between her fingers, the grin gone, eyes cold
+- `crossbow` (Dragonkin crossbow huntress): feet apart, holding one new barbed bolt up at eye level and sliding it slowly into the ornate crossbow's groove, a focused, adoring stare along it to the right
+- `throwing` (Dragonkin chakram assassin): feet apart, one chakram raised before her face, peering at the foe through its ring with one eye, the other hand on the ring of chakrams at her hip, the grin gone sharp
+- `firearm` (Dragonkin musketeer captain): standing with her feet apart, the pistol drawn and held muzzle-up beside her cheek, the musket grounded upright in her other hand, a cool sidelong stare to the right
+- `unorthodox-ranged` (Dragonkin firework rocketeer): feet planted, the bamboo tube braced upright against her hip and tilted toward the right, one eye squinted along it, the grin gone tight
+- `fire-magic` (Dragonkin love-witch): standing with her feet planted, the hat brim tugged down over one eye, the ruby wand pointed right at chest height, a ring of small flames round her boots
+- `frost-magic` (Dragonkin ice duchess): standing with her heels together, the frost-crystal orb held up before her face, its cold light on her features, eyes narrowed, frost on her lashes
+- `lightning-magic` (Dragonkin storm sorceress): standing with her feet apart and her head lowered, the storm-glass wand held upright before her face, static lifting her hair, one eye glowing yellow
+- `dark-magic` (Dragonkin shadow sorceress): standing with her feet apart, the skull-clasped tome held open on her palm, its pages flipping by themselves in a violet wind, her other hand's fingers curled, a cold smile
+- `elemental-magic` (Dragonkin four-flame lantern sage): standing with her feet apart, the lantern held up before her face at eye height, its four flames flaring, her face lit from below, the smile gone
+- `blood-magic` (Dragonkin blood-taster): standing with her feet apart, pricking one fingertip on her fang, a bead of blood swelling, a ring of crimson needles turning round her wrist, eyes narrowed
+- `unorthodox-magic` (Dragonkin hourglass witch): standing with her feet apart, the gold hourglass held out before her on one palm and turned on its side, the sand frozen in the air round her, her eyes suddenly sharp
+- `fae` (Dragonkin moonlit glamour-weaver): standing with her feet apart, the contract scroll snapped open between both hands at chest height, its letters blazing, golden motes swirling hard, eyes cold
+- `holy` (Dragonkin sun cleric): kneeling on one knee, the sunburst mace planted head-down before her, both hands on its haft, light rising round her, a calm resolute stare to the right
+- `spirit-nature` (Dragonkin volcano shaman): standing with her feet planted, the basalt staff thumped down, the salamander spirit swollen bright and hissing at her feet, ash rising off her shawl, her flat stare hard
+- `faith` (Dragonkin temple nun): standing with her feet together, the prayer book open on her palm, the censer hanging still from her other hand, the soft smile kept but the eyes opened sharp
+- `draconic` (Dragonkin ancestor priestess): standing with her feet planted, the bell staff struck down on the ground before her, its bells ringing, her eyes glowing gold, a proud stare to the right
+- `animal-companion` (Dragonkin beast mistress): sitting sideways on the black panther's back as it crouches with teeth bared, her bare feet dangling, chin propped on one fist, a bored, dangerous stare to the right
+- `unorthodox-spirit` (Dragonkin talisman exorcist): standing with her feet planted, one paper talisman pressed between her palms in prayer at her chest, the talismans on her mantle lifting, a fierce stare to the right
+- `nature` (Dragonkin flower tender): standing with her feet apart, the pruning shears held open before her chest, thorny vines curling up from the ground round her feet, the basket at her hip, the smile gone stern
+- `athletics` (Dragonkin timber porter): standing with her feet planted, the timber beam held upright in front of her in both hands, her chin resting on its top end, eyes narrowed to the right
+- `mining` (Dragonkin ore-seer): kneeling on one knee, one gloved palm flat on the ground, sniffing with her eyes narrowed to the right, the pickaxe planted upright beside her
+- `cooking` (Dragonkin camp cook): standing with her feet planted, the copper ladle pointed to the right like a sword, the copper pot on her back, a stern frown
+- `crafting` (Dragonkin tinker): standing with her feet planted, arms folded, the brass mallet gripped in one fist, the hand drill in her apron pocket, a deep scowl to the right
+- `tailoring` (Dragonkin couturier): standing with her heels together, the shears held open before her face, her eyes narrowed through the blades to the right
+- `survival` (Dragonkin ranger): sinking into a still crouch on her heels, the hatchet raised beside her face, the sling hanging ready, eyes sidelong to the right
+- `artistry` (Dragonkin court painter): standing with her feet apart, the long brush held out at arm's length to measure, one eye closed, the palette on her other thumb, the smile cruel
+- `negotiation` (Dragonkin gold broker): standing with her feet apart, the ledger open on her palm, the brass seal held over its page ready to stamp, lazy unblinking eyes to the right
+- `leadership` (Dragonkin crop-wielding commandant): feet set apart, the sabre drawn and held point-down at her side, the riding crop held in her other hand, chin raised, glaring right with flushed cheeks and a thin smile
+- `intimidation` (Dragonkin enforcer): standing with her feet planted apart, arms folded under her bust, the cargo hook dangling from one fist on its chain, a dead stare to the right
+- `lore` (Dragonkin archive sage): standing with her feet apart, one tome open on her palm and glowing with runes, the other tomes under her arm, a hard look over her glasses to the right
+- `smithing` (Dragonkin forgemistress): feet planted, arms crossed with the forging hammer in one fist and the tongs in the other, chin up, a fierce huffy glare to the right
+- `roguery` (Dragonkin thief): standing with her feet apart, the stiletto held upright beside her face, one finger of her other hand at her lips, sly eyes to the right
+- `animal-handling` (Dragonkin shepherdess): standing with her feet planted, the crook planted upright in both hands, the feed bucket at her feet, her eyes suddenly wide awake and stern to the right
+- `doctor` (Dragonkin field surgeon): standing with her feet apart, leaning forward, both fists on her hips, the needle held between her lips, the satchel at her hip, an intense scolding stare to the right
+- `alchemy` (Dragonkin potion witch): standing with her feet planted, frowning comically hard at one flask held up to her eye, the belt of flasks at her hips
+
+## victory
+
+- `two-handed-heavy` (Dragonkin slab-sword glory hound): standing with her feet apart, the slab greatsword planted point-down beside her with one hand on its grip, tilting her head to crack her neck, eyes closed, a bored fanged grin, a puff of smoke from her nostrils
+- `two-handed-graceful` (Dragonkin zweihander blade-saint): standing with her heels together, the zweihander planted point-down beside her in one hand, her free hand tucking a stray strand behind one horn, eyes already closed, not looking back
+- `polearm` (Dragonkin naginata pass-warden): standing with her heels together, the naginata upright at her side, tucking one gold toll coin into her belt pouch with a crisp, satisfied nod
+- `weapon-and-shield` (Dragonkin shield captain): standing with her feet apart, the kite shield lowered at her side, rubbing the back of her neck with the hand that holds the short spear upright, a gruff embarrassed grin and a red blush
+- `dual-wield` (Dragonkin sickle stalker): standing with her feet together, one sickle twirling on a finger, the other sickle hooked on her belt, the silver locket opened in her free hand, a dreamy sigh and a blush
+- `single-weapon` (Dragonkin duelist heiress): standing with her heels together, the jeweled longsword flicked down to her side, her free hand flipping one drill curl back, a haughty sniff
+- `unarmed` (Dragonkin runaway temple fighter): standing with her feet apart, patting her rumbling belly with one spiked knuckle wrap, giving a thumbs-up with the other, a toothy grin
+- `natural-weapons` (Dragonkin crimson claw): standing with her feet apart, turned half away with her nose in the air, arms folded and the claws drumming, peeking back to the right, flushed
+- `unorthodox-melee` (Dragonkin sword-whip assassin): standing with one hip out, the urumi wound neatly round her waist, tossing one black rose to the right, a teasing smile
+- `bow` (Dragonkin sun-kissed archer): standing with one hip out, the gilded recurve bow leaning upright by her sandal, both hands shaping a heart at chest height, a flashy winking grin
+- `crossbow` (Dragonkin crossbow huntress): standing with her feet apart, the ornate crossbow in one hand, holding up one spent bolt at eye level in the other and examining its tip with an adoring smile
+- `throwing` (Dragonkin chakram assassin): standing on one foot with the other heel kicked up behind her, catching the returning chakram on one finger, a cheeky wink
+- `firearm` (Dragonkin musketeer captain): standing with her weight on one hip, the musket grounded upright beside her, the pistol in her sash, ticking off a sum on the fingers of her free hand, one brow lifted, unbothered
+- `unorthodox-ranged` (Dragonkin firework rocketeer): standing with her feet apart, the bamboo tube tucked under one arm, both hands clapped over her ears, a small red firework popping beside her head, a huge delighted grin
+- `fire-magic` (Dragonkin love-witch): standing with her feet apart, the ruby wand in one hand, yanking the brim of her witch's hat down over her eyes with the other, blushing, a small heart-shaped flame popping beside her head
+- `frost-magic` (Dragonkin ice duchess): standing with her heels together, the frost-crystal orb on one palm, offering the back of her other hand to the right to be kissed, eyes closed
+- `lightning-magic` (Dragonkin storm sorceress): standing with her feet apart, one hand on her hip, the storm-glass wand pointed forward to the right at chest height with a small crackle, shouting, a big grin
+- `dark-magic` (Dragonkin shadow sorceress): standing with her weight on one hip, closing the skull-clasped tome with a snap, one finger at her lips, a sultry laugh
+- `elemental-magic` (Dragonkin four-flame lantern sage): standing with her feet together, the lantern held at her chest in both hands, eyes closed, a faint smile as its four flames bow toward her
+- `blood-magic` (Dragonkin blood-taster): standing with her feet apart, writing a note in one small black notebook held open on her palm, a crimson needle for a pen, a cold curious smile
+- `unorthodox-magic` (Dragonkin hourglass witch): standing with her feet together, flipping the gold hourglass over in both hands, golden sand glittering, a sleepy smug smile
+- `fae` (Dragonkin moonlit glamour-weaver): a dipped curtsy to the right, one foot slid behind, one hand lifting the moon-silk train, the rolled contract scroll in the other, a wistful smile
+- `holy` (Dragonkin sun cleric): standing with her feet apart, the sunburst mace raised to head height blazing like a small sun, a calm, warm smile
+- `spirit-nature` (Dragonkin volcano shaman): standing with her feet apart, the basalt staff upright beside her, a small nod, the salamander spirit at her feet rearing up with a puff of flame
+- `faith` (Dragonkin temple nun): standing with her feet together, one hand on her cheek, a delighted smile, the censer hanging from her wrist, the prayer book under her arm
+- `draconic` (Dragonkin ancestor priestess): standing with her feet together, the bell staff's dragon head held close to her cheek, smiling proudly as if it is talking to her
+- `animal-companion` (Dragonkin beast mistress): standing with her feet apart, a lazy wave to the right, a wild laugh, the black panther rubbing its head against her hip
+- `unorthodox-spirit` (Dragonkin talisman exorcist): standing with her feet together, one paper talisman pressed to her lips, the fan of talismans in her other hand, a fearless half-smile
+- `nature` (Dragonkin flower tender): standing with her feet together, the flower basket on her arm, the shears in her sash, holding out one pink flower to the right with a sweet smile
+- `athletics` (Dragonkin timber porter): standing with her feet apart, the timber beam stood upright beside her, clapping hard at chest height toward the right as she cheers someone else on, cheeks flushed
+- `mining` (Dragonkin ore-seer): standing with one boot forward, the pickaxe planted head-down beside her, the back of one gloved hand held at her mouth in a haughty 'ohohoho' laugh
+- `cooking` (Dragonkin camp cook): standing with her feet apart, the copper ladle held up at head height, eyes closed, singing a big note, the copper pot on her back
+- `crafting` (Dragonkin tinker): standing with her feet apart, polishing the brass mallet's head with her gloved thumb, the hand drill in her apron pocket, a grudging 'hmph' and a tiny smile
+- `tailoring` (Dragonkin couturier): standing with her heels together, giving the shears one crisp snip in the air, a small satisfied nod
+- `survival` (Dragonkin ranger): standing with her feet together, the hatchet at her hip, the sling looped on her wrist, a tiny shy thumbs-up held low at her hip, cheeks pink
+- `artistry` (Dragonkin court painter): standing with her feet apart, the palette on her thumb, signing the air with a flourish of the long brush, chin up
+- `negotiation` (Dragonkin gold broker): standing with her feet together, stamping the brass guild seal down onto the open ledger on her palm with a satisfied little smile
+- `leadership` (Dragonkin crop-wielding commandant): standing with her feet apart and one boot forward, the riding crop tapped against her flushed cheek, laughing, the sabre sheathed at her hip
+- `intimidation` (Dragonkin enforcer): standing with her feet planted, snapping the chain taut between both fists with a clank, the cargo hook hanging from it, deadpan
+- `lore` (Dragonkin archive sage): standing with her feet together, the tomes on her forearm, one hand on her cheek, a teasing 'ara ara' laugh
+- `smithing` (Dragonkin forgemistress): standing with her feet apart, thumping the forging hammer on her chest, the tongs in her other hand, a proud fierce grin, cheeks pink
+- `roguery` (Dragonkin thief): standing with her feet apart, both hands raised innocently at shoulder height, the stiletto in one, a stolen coin purse dangling from her tail tip, a sly 'who, me?' smirk
+- `animal-handling` (Dragonkin shepherdess): standing with her feet apart, the crook upright in one hand, the feed bucket hanging from her wrist, ringing the cowbell at her throat with one finger, a sleepy cheer
+- `doctor` (Dragonkin field surgeon): standing with her feet apart, wagging one scolding finger to the right, the needle in her other hand, the satchel at her hip, a devoted smile
+- `alchemy` (Dragonkin potion witch): standing with her feet apart, one flask in hand, hiccuping one pink bubble, a dazed grin, the belt of flasks at her hips
+
+## leisure
+
+- `two-handed-heavy` (Dragonkin slab-sword glory hound): standing with her feet apart, the slab greatsword planted upright beside her, flexing one bare arm and admiring her reflection in the broad flat of the blade, a smug grin
+- `two-handed-graceful` (Dragonkin zweihander blade-saint): sitting on her heels, the zweihander laid on the ground beside her knees, a tiny potted bonsai on one palm, snipping a single twig with small shears, utterly still
+- `polearm` (Dragonkin naginata pass-warden): sitting with her legs tucked sideways, the naginata laid on the ground beside her, knitting one thick white wool mitten on two needles, frowning in focus
+- `weapon-and-shield` (Dragonkin shield captain): standing with her feet apart, the kite shield leaning against her leg and the short spear upright beside it, fumbling to tie one red ribbon into a bow, frowning, blushing
+- `dual-wield` (Dragonkin sickle stalker): standing with her feet together, both sickles hooked on her belt, plucking the petals from one daisy one by one, a fixed adoring stare at it
+- `single-weapon` (Dragonkin duelist heiress): standing with her weight on one hip, the jeweled longsword leaning upright beside her, writing a rematch challenge on one card with a gold quill, sneering
+- `unarmed` (Dragonkin runaway temple fighter): standing with her feet apart, the spiked knuckle wraps on her hands, sneaking one stolen shrine dumpling to her mouth, eyes darting guiltily to the side
+- `natural-weapons` (Dragonkin crimson claw): sitting with her legs folded to one side, wrapping a fresh bandage round her own clawed hand, pouting, peeking to the side for someone to notice
+- `unorthodox-melee` (Dragonkin sword-whip assassin): standing with her ankles crossed, the urumi wound round her waist, fanning herself with one black lace fan, her eyes smiling over it
+- `bow` (Dragonkin sun-kissed archer): standing with her feet apart, the gilded recurve bow and the quiver slung on her back, basking in the sun with her arms stretched up to head height and her eyes closed, tail swaying
+- `crossbow` (Dragonkin crossbow huntress): sitting with her legs stretched out, the ornate crossbow leaning beside her, sketching a new bolt design in one small notebook with a pencil, lips pursed in thought
+- `throwing` (Dragonkin chakram assassin): standing with her ankles crossed, the ring of chakrams at her hip, tipping one stolen coin purse out into her palm with a cruel little giggle
+- `firearm` (Dragonkin musketeer captain): standing with her ankles crossed, the musket leaning upright against her hip, the pistol in her sash, tossing one die and catching it without even looking
+- `unorthodox-ranged` (Dragonkin firework rocketeer): standing with one hip out, the bamboo tube leaning upright beside her, blowing three smoke rings from her own lips and watching them float, delighted
+- `fire-magic` (Dragonkin love-witch): standing with her weight on one hip, the ruby wand tucked in her hat band, reading one love letter with a scowl and a blush, its corner smoldering in a little heart of flame
+- `frost-magic` (Dragonkin ice duchess): standing on her toes in a waltz step, waltzing alone with her eyes closed, one hand raised to shoulder height and the other holding her skirt out, the frost-crystal orb floating at her hip
+- `lightning-magic` (Dragonkin storm sorceress): standing with her weight on one hip, the storm-glass wand tucked under her arm, reading one lurid adventure novel held close to her face, gasping
+- `dark-magic` (Dragonkin shadow sorceress): standing with her ankles crossed, the skull-clasped tome under her arm, drawing one card from a tarot deck and smirking at it
+- `elemental-magic` (Dragonkin four-flame lantern sage): sitting on her heels, the lantern set beside her knee, stacking three small flat stones into a tiny cairn on her palm, calm
+- `blood-magic` (Dragonkin blood-taster): standing with her weight on one hip, letting one drop of blood fall from her fingertip into one glass of wine, swirling it, intrigued, a crimson needle hovering at her shoulder
+- `unorthodox-magic` (Dragonkin hourglass witch): standing with her ankles crossed, the gold hourglass cradled in one arm, spinning one small brass top on her other palm, watching it lazily
+- `fae` (Dragonkin moonlit glamour-weaver): standing with her feet together, the rolled contract scroll tucked in her belt, one pale moonflower held under her nose, eyes closed, smiling
+- `holy` (Dragonkin sun cleric): standing with her feet apart, polishing the sunburst head of the mace held in one hand with a cloth in the other, humming
+- `spirit-nature` (Dragonkin volcano shaman): sitting cross-legged on the ground, the basalt staff laid beside her, the salamander spirit curled glowing against her side, polishing one black obsidian shard on her thigh
+- `faith` (Dragonkin temple nun): standing with her weight on one hip, the censer hanging from her wrist, reading a romance novel hidden inside the open prayer book, blushing
+- `draconic` (Dragonkin ancestor priestess): standing with her feet apart, the bell staff leaning upright beside her, unrolling one long family-tree scroll and pointing proudly at its top
+- `animal-companion` (Dragonkin beast mistress): standing with her weight on one hip, the black panther sitting at her feet, dropping grapes from one bunch into her own mouth one by one
+- `unorthodox-spirit` (Dragonkin talisman exorcist): standing on one foot, the talismans tucked in her red cord belt, holding one small candle and blowing on the fingertip she has just singed on it
+- `nature` (Dragonkin flower tender): standing with her feet together, the flower basket on her arm and the shears in her sash, reading one small illustrated book of flower meanings, blushing
+- `athletics` (Dragonkin timber porter): standing with her feet apart, the timber beam leaning upright beside her, holding up one wooden second-place medal on its ribbon at eye level, beaming at it
+- `mining` (Dragonkin ore-seer): standing with her feet apart, the pickaxe leaning upright against her leg, polishing one silver nugget on her vest and admiring it at eye level
+- `cooking` (Dragonkin camp cook): dancing a jig with one knee up, the copper ladle swinging in one hand, the other on her hip, the copper pot bouncing on her back, laughing
+- `crafting` (Dragonkin tinker): standing with her feet apart, the brass mallet hanging from her belt, the hand drill in her apron pocket, reading one small romance chapbook held up close, a hidden blush
+- `tailoring` (Dragonkin couturier): sitting on her heels, the shears in her lap, folding one tiny paper crane, a faint secret smile
+- `survival` (Dragonkin ranger): standing with her feet apart, the sling looped at her belt, whittling one small wooden fox with the edge of the hatchet, a tiny smile
+- `artistry` (Dragonkin court painter): standing with her weight on one hip, the palette hooked on her thumb, dabbing a beauty mark on her cheek with the tip of the long brush, checking it in one small hand mirror
+- `negotiation` (Dragonkin gold broker): standing with her feet apart, the ledger at her hip on its chain, the seal in her belt, stacking gold coins into a tall tower on her palm, her tail curled round her possessively
+- `leadership` (Dragonkin crop-wielding commandant): standing with her ankles crossed and her weight on one hip, sipping dark red wine from one goblet, the riding crop tucked under her arm, the sabre at her hip, cheeks flushed, eyes half-lidded and smug
+- `intimidation` (Dragonkin enforcer): standing with her feet apart, the cargo hook hanging from her belt, squinting into one small ship-in-a-bottle held up at eye level, deadpan
+- `lore` (Dragonkin archive sage): standing with her weight on one hip, the stack of tomes at her feet, holding one magnifying glass over the page of one open tome, an amused smile
+- `smithing` (Dragonkin forgemistress): standing with her feet apart, the forging hammer and the tongs hooked on her belt, hiding one small wrapped gift behind her back, blushing, looking away
+- `roguery` (Dragonkin thief): standing with her ankles crossed, carving a slice from one apple with the stiletto and eating it straight off the blade
+- `animal-handling` (Dragonkin shepherdess): standing with her feet together, the crook leaning upright against her shoulder, the feed bucket at her feet, teasing one tuft of wool into fluff between her fingers, humming
+- `doctor` (Dragonkin field surgeon): sitting with her legs folded to one side, the satchel beside her, practising neat stitches with the needle on one split orange held in her palm
+- `alchemy` (Dragonkin potion witch): standing with her feet apart, the belt of flasks at her hips, blowing one big soap bubble through a small wire ring, delighted
+
+## rest
+
+- `two-handed-heavy` (Dragonkin slab-sword glory hound): standing with her feet apart, both forearms leaned on the crossguard of the slab greatsword planted upright before her (A: panting, grinning; B: a puff of smoke from her nostrils, a satisfied huff)
+- `two-handed-graceful` (Dragonkin zweihander blade-saint): standing with her feet together, both hands folded on the pommel of the zweihander planted upright point-down before her, eyes closed, breathing slowly (A: a slow breath in, the shoulders rising; B: a long breath out, the shoulders settling)
+- `polearm` (Dragonkin naginata pass-warden): sitting on the ground with one knee up and her forearm resting on it, the naginata standing upright against her shoulder, holding one steaming wooden bowl of butter tea (A: blowing on the bowl; B: a long sip, eyes closed)
+- `weapon-and-shield` (Dragonkin shield captain): sitting on the ground with her knees drawn up, the kite shield leaning against her side, the short spear upright against her shoulder, eating one wedge of hard cheese (A: a big bite of the cheese; B: chewing, a gruff contented look)
+- `dual-wield` (Dragonkin sickle stalker): lying curled up on one side, knees drawn in, the twin sickles laid along her back, the silver locket clasped in both hands at her lips (A: eyes closed, a sweet smile; B: one eye opening, checking the locket)
+- `single-weapon` (Dragonkin duelist heiress): sitting with her legs folded neatly to one side, the jeweled longsword laid across her lap, holding one small strawberry tart (A: a small dainty bite; B: dabbing her lips with a lace handkerchief)
+- `unarmed` (Dragonkin runaway temple fighter): sitting on the ground with her legs stretched out, leaning back on both hands, her belly full, the spiked knuckle wraps on her hands, puffing (A: eyes closed, puffing; B: a big burp, a little puff of smoke from her lips)
+- `natural-weapons` (Dragonkin crimson claw): a deep squat on her bare heels, eating one charred river fish on a stick held in her clawed hand, her tail curled round her feet (A: a big bite of the fish; B: chewing, cheeks puffed and flushed)
+- `unorthodox-melee` (Dragonkin sword-whip assassin): sitting with her legs crossed at the knee, leaning back on one hand, the urumi coiled in her lap, holding one small cup of black plum wine (A: a slow sip; B: the cup lowered, a slow smile)
+- `bow` (Dragonkin sun-kissed archer): sitting on her heels with her knees wide, the gilded recurve bow laid beside her, sipping one tall cup of iced fruit juice through a straw (A: a long sip, cheeks hollowed; B: a happy wiggle, eyes closed)
+- `crossbow` (Dragonkin crossbow huntress): sitting on the ground with one knee up, the ornate crossbow propped upright against that knee, eating one smoked sausage (A: a big bite of the sausage; B: chewing, gazing fondly at the crossbow)
+- `throwing` (Dragonkin chakram assassin): sitting on the ground hugging her knees, her chin resting on them, the ring of chakrams at her hip (A: eyes half-lidded, a sly little hum; B: a big lazy yawn, one fang showing)
+- `firearm` (Dragonkin musketeer captain): kneeling on her heels with the musket laid across her thighs, the pistol in her sash (A: eyes closed, breathing slowly; B: one eye opened, one brow lifted)
+- `unorthodox-ranged` (Dragonkin firework rocketeer): sitting on the ground with her legs stretched out together, the bamboo tube laid beside her, holding one candied apple on a stick (A: a big crunchy bite; B: chewing, a sticky grin)
+- `fire-magic` (Dragonkin love-witch): sitting with her knees drawn up, the ruby wand laid beside her, one mug of cocoa she heated herself held in both hands (A: a small sip; B: a heart-shaped puff of steam, scowling at it)
+- `frost-magic` (Dragonkin ice duchess): sitting with her legs crossed at the knee, leaning back on one hand, the frost-crystal orb beside her, eating from one small cup of shaved ice with a tiny spoon (A: a small spoonful; B: wincing, a hand to her brow at the cold)
+- `lightning-magic` (Dragonkin storm sorceress): sitting on her heels, the storm-glass wand laid beside her knees, rubbing her sore throat, a honey drop in her mouth (A: rubbing her throat, wincing; B: sucking the honey drop, eyes closed in relief)
+- `dark-magic` (Dragonkin shadow sorceress): lying curled on one side with her head pillowed on the closed skull-clasped tome, knees drawn up, her long tail curled round her legs, dozing (A: asleep, a faint cruel smile; B: the tail tip flicking, one eye opening a slit)
+- `elemental-magic` (Dragonkin four-flame lantern sage): sitting cross-legged on the ground, the lantern in her lap, her hands resting round it, meditating (A: eyes closed, a slow breath in; B: the four flames swaying with her breath out)
+- `blood-magic` (Dragonkin blood-taster): sitting on the ground with one leg tucked under, the other knee up, two crimson needles circling her wrist, holding one ripe red plum (A: a slow bite of the plum; B: studying the bite mark, a curious smile)
+- `unorthodox-magic` (Dragonkin hourglass witch): sitting with her legs folded to one side, the gold hourglass hugged in her lap, her cheek resting on its top, dozing (A: eyes shut, a little snore bubble; B: the bubble popped, one eye cracking open)
+- `fae` (Dragonkin moonlit glamour-weaver): sitting on the ground with her legs stretched out and crossed at the ankle, the rolled contract scroll beside her, holding one cup of moon-pale milk tea in both hands (A: a small sip; B: a wistful sigh, golden motes drifting up from the cup)
+- `holy` (Dragonkin sun cleric): sitting on the ground with her legs stretched out, the sunburst mace laid beside her, tearing one round loaf of sun bread in half (A: the loaf torn open, steam rising; B: a big bite, eyes closed)
+- `spirit-nature` (Dragonkin volcano shaman): crouched in a deep squat with her bare knees wide, the basalt staff upright against her shoulder, her hands held out over the glowing salamander spirit's back to warm them (A: palms spread over the glow, eyes closed; B: rubbing her hands together, a rare small smile)
+- `faith` (Dragonkin temple nun): sitting with one knee up and her arm draped over it, the censer and the prayer book set beside her, stifling a yawn with the back of her hand (A: a big yawn behind her hand; B: eyes half-lidded, a warm smile)
+- `draconic` (Dragonkin ancestor priestess): kneeling upright on her heels, the bell staff laid across her thighs with her palms resting on it, eyes closed, softly speaking to her ancestor (A: lips moving, a small proud smile; B: a pause, head tilted, listening)
+- `animal-companion` (Dragonkin beast mistress): sitting on the ground with her knees drawn up, leaning back against the black panther lying curled behind her, dozing (A: eyes closed, the panther's ear flicking; B: the panther yawning, her head nodding)
+- `unorthodox-spirit` (Dragonkin talisman exorcist): sitting on her heels with her knees wide, the talismans tucked in her belt, eating from one bowl of rice with chopsticks (A: a big mouthful of rice; B: chewing, a grain of rice on her cheek)
+- `nature` (Dragonkin flower tender): sitting with her legs folded to one side, the flower basket and the shears beside her, eyes closed, humming softly as a few petals drift down round her (A: humming, eyes closed; B: a petal caught on her horn, a soft smile)
+- `athletics` (Dragonkin timber porter): lying curled on her side with her head pillowed on the timber beam, her tail curled round her boots, napping (A: asleep, a happy smile; B: one boot twitching as if running, mumbling)
+- `mining` (Dragonkin ore-seer): sitting on the ground with her legs stretched out and crossed at the ankle, the pickaxe laid beside her, holding one tin cup of strong coffee (A: a sip, the steam fogging her face; B: a haughty sigh of contentment)
+- `cooking` (Dragonkin camp cook): a deep squat on her heels, the copper pot on her back, slurping stew straight from the copper ladle (A: the ladle at her lips, slurping; B: a satisfied 'ahh', eyes closed)
+- `crafting` (Dragonkin tinker): sitting on the ground with her knees drawn up, the brass mallet and the hand drill beside her, eating one big hot pretzel (A: tearing off a bite; B: chewing, a grumpy but content look)
+- `tailoring` (Dragonkin couturier): sitting with her legs crossed at the knee, the shears in her lap, holding one cup of rosehip tea (A: a small sip; B: the cup lowered, a tiny contented sigh)
+- `survival` (Dragonkin ranger): sitting with her knees drawn up and the fox cloak wrapped round them, the hatchet and the sling beside her, eating from a handful of blackberries (A: popping one berry in her mouth; B: chewing, purple-stained fingertips)
+- `artistry` (Dragonkin court painter): sitting with her legs folded to one side, leaning back on one hand, the long brush and the palette beside her, holding one glass of white wine (A: a sip of the wine; B: a smug, satisfied smile)
+- `negotiation` (Dragonkin gold broker): kneeling on her heels, the ledger in her lap, the seal beside it, holding one glass of iced lemon tea (A: a slow sip; B: the glass lowered, eyes half-closed)
+- `leadership` (Dragonkin crop-wielding commandant): sitting on the ground with her legs folded to one side, the sabre at her hip, the riding crop laid across her lap, fanning her flushed face with one gloved hand (A: fanning herself, eyes closed, breathless; B: the hand lowered to her lap, a satisfied sigh, her cheeks still pink)
+- `intimidation` (Dragonkin enforcer): sitting on the ground with her legs stretched out, back straight, the cargo hook laid beside her, holding one paper cone of fried fish (A: a bite of fish; B: chewing, deadpan)
+- `lore` (Dragonkin archive sage): sitting on the stack of tomes, legs crossed at the ankle, holding one cup of jasmine tea (A: a slow sip, the glasses fogging; B: the cup lowered, an amused sigh)
+- `smithing` (Dragonkin forgemistress): sitting on the ground with one knee up, the forging hammer and the tongs beside her, eating one slice of watermelon (A: a big bite of watermelon; B: spitting a seed to the side, a grin)
+- `roguery` (Dragonkin thief): sitting on the ground with one knee up and her arm resting on it, the stiletto at her belt, idly tossing one gold coin (A: the coin tossed up, eyes half-shut; B: the coin caught, a lazy smirk)
+- `animal-handling` (Dragonkin shepherdess): standing with her feet apart, both arms folded on top of the upright crook, her cheek on her arms, the feed bucket at her feet, asleep (A: asleep, a snore bubble swelling; B: the bubble shrinking, a sleepy mumble)
+- `doctor` (Dragonkin field surgeon): sitting with her legs stretched out and crossed at the ankle, leaning back on her hands, the needle tucked in her apron, the satchel beside her (A: eyes shut, a long sigh; B: one eye snapping open, a scolding look to the right)
+- `alchemy` (Dragonkin potion witch): sitting with her legs stretched out wide, leaning back on her hands, the belt of flasks at her hips (A: a hiccup, one colourful bubble floating up; B: giggling, eyes dazed)
+
+## work
+
+- `two-handed-heavy` (Dragonkin slab-sword glory hound): [Intimidation] standing with her feet planted apart, the slab greatsword planted point-down beside her, slamming one fist into her open palm, a menacing fanged grin to the right (A: the fist drawn back at her shoulder; B: the fist smacked into the palm, two puffs of smoke from her nostrils)
+- `two-handed-graceful` (Dragonkin zweihander blade-saint): [Smithing] standing with one foot forward, the zweihander held upright point-down before her by the grip, drawing a long whetstone down its flamed edge (A: the whetstone at the parrying hooks; B: the whetstone drawn down near the point, a fine shine along the edge)
+- `polearm` (Dragonkin naginata pass-warden): [Negotiation] standing with her feet apart, the naginata leaning upright against her shoulder, one small abacus held on her forearm, flicking its beads, stern (A: flicking the beads, eyes narrowed; B: the abacus held out to the right, stating the toll)
+- `weapon-and-shield` (Dragonkin shield captain): [Leadership] standing with her feet apart, the kite shield on her left arm, the short spear held out at a slant in her right hand, pointing out positions to the line (A: the spear tip pointed down to the left, mouth open; B: swung down to the right, barking the order)
+- `dual-wield` (Dragonkin sickle stalker): [Tailoring] standing with her feet together, both sickles hooked on her belt, hemming one man's linen shirt held up against her with a needle and thread (A: the needle pushed into the hem; B: the thread drawn out long, a dreamy blush)
+- `single-weapon` (Dragonkin duelist heiress): [Athletics] standing on the balls of her feet, the jeweled longsword leaning upright beside her, skipping one short rope, chin up (A: the rope swinging under her lifted feet; B: landing on her toes, the rope at head height)
+- `unarmed` (Dragonkin runaway temple fighter): [Cooking] standing with her feet apart, one small cutting board with a carrot on it held in the crook of her left arm, chopping the carrot with the edge of her right hand above the spiked knuckle wrap (A: the right hand raised to her shoulder, edge down; B: chopped down, one slice falling off the board)
+- `natural-weapons` (Dragonkin crimson claw): [Survival] kneeling on one knee over a small pile of kindling, breathing a small flame onto it, one clawed hand cupped round it (A: cheeks puffed, drawing in a breath; B: a small flame breathed onto the kindling, the twigs catching)
+- `unorthodox-melee` (Dragonkin sword-whip assassin): [Nature] kneeling on one knee, the urumi wound round her waist, pressing one black rose cutting into a small clay pot of soil at her knee (A: pushing the cutting into the soil; B: patting the soil firm, a soft smile)
+- `bow` (Dragonkin sun-kissed archer): [Crafting] standing with her feet apart, the gilded recurve bow leaning upright beside her, tying one small gold charm onto an arrow shaft (A: the charm held up dangling; B: the knot pulled tight, a wink)
+- `crossbow` (Dragonkin crossbow huntress): [Crafting] kneeling on one knee, the ornate crossbow laid on the ground beside her, filing the point of a new bolt head held up in one hand with a small file (A: the file drawn along the bolt head; B: the bolt held up to her eye, checking the point)
+- `throwing` (Dragonkin chakram assassin): [Roguery] standing with one foot forward, slicing the strings of one coin purse with the edge of a chakram, the ring of chakrams at her hip (A: the chakram edge on the purse strings; B: the purse dropping into her palm, a sly grin)
+- `firearm` (Dragonkin musketeer captain): [Lore] standing with her feet apart, the musket leaning upright beside her, the pistol in her sash, reading one small open book of firing tables held in one hand (A: a finger tracing down a column; B: the page turned, a small nod)
+- `unorthodox-ranged` (Dragonkin firework rocketeer): [Alchemy] standing with her feet apart, the bamboo tube leaning upright beside her, twisting a long fuse into one paper rocket held up at chest height (A: the fuse twisted in; B: the rocket held up and admired, a delighted grin)
+- `fire-magic` (Dragonkin love-witch): [Cooking] standing with her feet apart, one skewer of mushrooms in one hand, browning them with the flame from the ruby wand in the other (A: the flame licking the mushrooms; B: the skewer held up, the mushrooms scorched into little hearts, scowling)
+- `frost-magic` (Dragonkin ice duchess): [Artistry] standing with her feet together, carving one small ice swan held on her palm with a frosted fingertip, the frost-crystal orb hovering beside her (A: the fingertip tracing a wing; B: the swan turned on her palm, a satisfied look)
+- `lightning-magic` (Dragonkin storm sorceress): [Artistry] standing with her feet apart, the storm-glass wand in one hand, declaiming her own epic poem from one scroll held open in the other (A: reading, the wand arm flung out to the side; B: the scroll lifted to her nose, mouth open on a grand line)
+- `dark-magic` (Dragonkin shadow sorceress): [Roguery] standing with her feet apart, the skull-clasped tome under her arm, tipping one small vial of poison into one goblet held in her other hand (A: the vial tipped, a green drop falling; B: the goblet swirled, a cruel smile)
+- `elemental-magic` (Dragonkin four-flame lantern sage): [Lore] standing with her feet apart, the lantern hooked on one finger lighting one old scroll unrolled in her other hand, reading (A: the lantern lifted to the top of the scroll; B: the lantern lowered along the lines, lips moving)
+- `blood-magic` (Dragonkin blood-taster): [Alchemy] standing with her feet apart, letting one drop of blood fall from a crimson needle into a small bubbling flask held in her other hand (A: the needle tipped, a drop falling; B: the flask glowing red, held up to her eye)
+- `unorthodox-magic` (Dragonkin hourglass witch): [Lore] standing with her feet apart, the gold hourglass at her hip in the crook of her arm, one open book on her other palm, turning its pages with a lazy flick (A: a page flicked over; B: a slow yawn over the book)
+- `fae` (Dragonkin moonlit glamour-weaver): [Tailoring] standing with her feet apart, the rolled contract scroll tucked in her belt, stitching a strand of glowing moonlight thread into one silk shawl draped over her forearm (A: the needle drawing the glowing thread up; B: the needle pushed back into the silk)
+- `holy` (Dragonkin sun cleric): [Leadership] standing with her feet apart, the sunburst mace upright at her side, her free hand held up at shoulder height counting down an order on her fingers (A: three fingers raised; B: the hand closed into a fist, a calm nod to the right)
+- `spirit-nature` (Dragonkin volcano shaman): [Mining] kneeling on one knee, cracking one rock at her knee with the butt of the basalt staff, the salamander spirit beside her watching (A: the staff butt raised to chest height; B: the staff butt struck down, rock chips flying)
+- `faith` (Dragonkin temple nun): [Doctor] kneeling on one knee, the censer and the prayer book set beside her, wringing out one wet cloth over a small basin at her knee (A: the cloth twisted, water dripping; B: the cloth shaken out and folded)
+- `draconic` (Dragonkin ancestor priestess): [Artistry] standing with her feet apart, the bell staff leaning upright beside her, brushing gold paint onto one small carved dragon figurine held on her palm (A: the brush on the figurine's wing; B: the figurine turned to the light, a proud smile)
+- `animal-companion` (Dragonkin beast mistress): [Negotiation] standing with her feet apart, the black panther sitting at her feet, holding out one hand palm-up and rubbing finger and thumb together for her price (A: rubbing finger and thumb, a lazy smile; B: the hand held still, the panther yawning wide)
+- `unorthodox-spirit` (Dragonkin talisman exorcist): [Crafting] kneeling on one knee, a blank paper talisman laid on her other knee, brushing a sigil onto it in red ink, a finished talisman held between her teeth (A: the brush pressed to the talisman; B: the brush lifted, the sigil glowing)
+- `nature` (Dragonkin flower tender): [Nature] standing with her feet apart, the flower basket on her forearm, pruning one rose stem held in her other hand with the pruning shears (A: the shears open on the stem; B: the shears snipped shut, the rose dropped in the basket)
+- `athletics` (Dragonkin timber porter): [Athletics] standing, marching on the spot with high knees, the timber beam strapped upright on her back by the carrying strap, fists pumping (A: one knee lifted to her waist; B: the other knee lifted, a puffing grin)
+- `mining` (Dragonkin ore-seer): [Mining] crouched on her heels over one small rock, the pickaxe choked up short near its head in one gloved hand, chipping at it daintily, sniffing (A: the pick raised to her chin; B: tapped down, a sliver of silver popping out)
+- `cooking` (Dragonkin camp cook): [Cooking] standing with her feet apart over a small pot of stew at her feet, stirring it with the copper ladle, the copper pot strapped on her back (A: the ladle stirring round; B: the ladle lifted, a sniff of the steam, a happy hum)
+- `crafting` (Dragonkin tinker): [Crafting] sitting on her heels, the brass mallet beside her, oiling the hand drill's gears from one small oil can, growling at it (A: the oil can squeezed into the gears; B: the crank spun, a satisfied grunt)
+- `tailoring` (Dragonkin couturier): [Tailoring] standing with her feet together, a length of fabric draped over her forearm, pinning its hem with pins from her wrist cushion, the shears in her other hand (A: one pin pushed into the hem; B: the shears trimming a thread)
+- `survival` (Dragonkin ranger): [Survival] sitting on her heels, plucking one pheasant held across her knees, the hatchet and the sling beside her (A: a pinch of feathers pulled; B: feathers puffing up round her, a tiny sneeze)
+- `artistry` (Dragonkin court painter): [Artistry] standing with her feet apart, the palette on her thumb, dabbing paint with the long brush onto one small canvas propped on her forearm (A: the brush dipping into the palette; B: the brush dabbing the canvas, a cruel smile)
+- `negotiation` (Dragonkin gold broker): [Negotiation] standing with her feet apart, the ledger open on her forearm, slowly tapping the brass seal on its page, waiting in silence (A: the seal tapped on the page; B: the seal held still, a lazy half-smile)
+- `leadership` (Dragonkin crop-wielding commandant): [Leadership] standing with her feet apart, the sabre at her hip, barking an order and pointing the riding crop to the right, her free hand on her hip, cheeks flushed (A: the crop lifted to head height, the mouth open mid-order; B: the crop snapped down to point right, a flushed, satisfied smirk)
+- `intimidation` (Dragonkin enforcer): [Intimidation] standing with her feet planted, the cargo hook hanging from her belt, snapping one wooden plank in her bare hands, deadpan (A: the plank gripped at both ends; B: the plank snapped in two, splinters flying)
+- `lore` (Dragonkin archive sage): [Lore] standing with her feet apart, one tome held spine-up on her forearm, lettering its spine with a quill, the other tomes at her feet (A: the quill dipped, a letter begun; B: the tome turned to check the spine, a pleased smile)
+- `smithing` (Dragonkin forgemistress): [Smithing] standing with her feet apart, the forging hammer and the tongs at her belt, sharpening one blade on a whetstone held in her palm (A: the blade drawn along the stone; B: held up to the light, a huffy look away)
+- `roguery` (Dragonkin thief): [Roguery] standing with her feet apart, the stiletto at her belt, pressing one stolen key into one small wax tablet to copy it (A: the key pressed into the wax; B: lifted, the imprint checked, a sly grin)
+- `animal-handling` (Dragonkin shepherdess): [Animal handling] standing with her feet apart, the crook leaning against her shoulder, scattering a handful of feed from the feed bucket on her arm toward the right (A: a hand dipped into the bucket; B: the feed tossed out in a spray, a dreamy smile)
+- `doctor` (Dragonkin field surgeon): [Doctor] standing with her feet apart, the satchel at her hip, the needle in her apron, pouring one spoonful of medicine from one small brown bottle (A: the bottle tipped onto the spoon; B: the spoon held out to the right, a stern look)
+- `alchemy` (Dragonkin potion witch): [Alchemy] standing with her feet apart, shaking one flask hard beside her ear, the belt of flasks at her hips (A: the flask shaken, eyes squeezed shut; B: the flask held up glowing, a delighted gasp)
+
+## hurt
+
+- `two-handed-heavy` (Dragonkin slab-sword glory hound): skidded back onto her rear heel, the slab greatsword held upright before her in both fists to block, still grinning through gritted fangs, the battle kilt's hem and one side slit torn, a scrape on her thigh
+- `two-handed-graceful` (Dragonkin zweihander blade-saint): pushed back onto her rear foot, the zweihander held upright before her to parry, a sharp wince, the half-cape and one paned sleeve torn, the bodysuit ripped at the thigh
+- `polearm` (Dragonkin naginata pass-warden): knocked back onto her rear foot, the naginata held upright before her to block, teeth clenched, the fur mantle's edge and one legging torn, the tunic-dress hem ripped
+- `weapon-and-shield` (Dragonkin shield captain): driven back onto her rear foot behind the kite shield, a crack across its scales, the short spear held low, gritting her teeth, the gambeson sleeve and one breeches leg torn
+- `dual-wield` (Dragonkin sickle stalker): knocked back onto her heels, both sickles crossed before her chest guarding the silver locket, a wide-eyed gasp, the lace sleeves and the wrap skirt's hem torn
+- `single-weapon` (Dragonkin duelist heiress): stumbling back onto her rear heel, the jeweled longsword held up to parry, a shocked gasp, the tailcoat tails and one breeches leg torn
+- `unarmed` (Dragonkin runaway temple fighter): knocked back onto her rear foot, both spiked knuckle wraps raised to guard, a yelp, the saffron sash's ends and the kilt's hem torn, the shin wraps loose
+- `natural-weapons` (Dragonkin crimson claw): knocked back onto her rear foot, one clawed forearm raised to guard, a pained snarl, cheeks flushed, the fringed war-skirt's hem and the bandage on her arm torn
+- `unorthodox-melee` (Dragonkin sword-whip assassin): knocked back onto her rear foot, the urumi's coils gone slack round her arm, a hissed gasp, the veil and the gown's slit hem torn
+- `bow` (Dragonkin sun-kissed archer): stumbling back onto her rear foot, the gilded recurve bow clutched to her chest, a squeak, the sheer shawl and the wrap shorts' hem torn, a sandal lace snapped
+- `crossbow` (Dragonkin crossbow huntress): stumbling back onto her rear foot, the ornate crossbow hugged protectively to her chest, a wince, the capelet's edge and one stocking torn, a leather strip of the skirt snapped
+- `throwing` (Dragonkin chakram assassin): knocked back onto her rear foot, one chakram raised to guard, a startled hiss, the jacket's lining and one stocking torn, a garter snapped
+- `firearm` (Dragonkin musketeer captain): jolted back onto her rear foot, the musket held upright before her, the pistol in her sash, a cool wince, the hat's plume bent, the cape's edge and one sleeve torn
+- `unorthodox-ranged` (Dragonkin firework rocketeer): knocked back onto her rear foot, the bamboo tube clutched to her chest, a startled yelp, the quilted bodysuit torn and singed at one sleeve and one thigh
+- `fire-magic` (Dragonkin love-witch): knocked back onto her rear heel, the ruby wand held up to shield her face, a flustered gasp, the puffed sleeves and the ruffled skirt's hem torn, one stocking laddered
+- `frost-magic` (Dragonkin ice duchess): pushed back onto her rear heel, the frost-crystal orb clutched to her chest, an outraged gasp, the fur stole and the skirt's hem torn
+- `lightning-magic` (Dragonkin storm sorceress): knocked back onto her rear foot, the storm-glass wand held up to shield, a squawk, the short cape and one boot top torn, sparks fizzling
+- `dark-magic` (Dragonkin shadow sorceress): knocked back onto her rear heel, the skull-clasped tome clutched to her chest, a hiss, the cape's edge and the gown's slit hem torn
+- `elemental-magic` (Dragonkin four-flame lantern sage): knocked back onto her rear foot, the lantern clutched to her chest, its flames guttering, a soft gasp, the long scarf and the trousers' slit torn
+- `blood-magic` (Dragonkin blood-taster): knocked back onto her rear foot, the crimson needles scattering round her, a hiss through her fang, the short cape and one catsuit sleeve torn
+- `unorthodox-magic` (Dragonkin hourglass witch): knocked back onto her rear foot, the gold hourglass hugged to her chest, a sleepy 'mm?!', the coat-dress's hem and one sleeve torn
+- `fae` (Dragonkin moonlit glamour-weaver): knocked back onto her rear foot, the contract scroll clutched to her chest, golden motes scattering, a soft cry, the moon-silk train and one boot top torn
+- `holy` (Dragonkin sun cleric): knocked back onto her rear foot, the sunburst mace held up to block, teeth set, the long stole and one breeches leg torn
+- `spirit-nature` (Dragonkin volcano shaman): knocked back onto her rear foot, the basalt staff upright before her, the salamander spirit pressed hissing against her legs, a grunt, new tears across the shawl and her other thigh
+- `faith` (Dragonkin temple nun): knocked back onto her rear foot, the prayer book clutched to her chest, the censer swinging wild, a soft gasp, the stole and the cassock's side slit torn
+- `draconic` (Dragonkin ancestor priestess): knocked back onto her rear foot, the bell staff held upright before her, its bells clanging, a gasp, the robes' slit and one sleeve torn
+- `animal-companion` (Dragonkin beast mistress): knocked back onto her rear foot, the black panther snarling in front of her legs, a startled laugh, the wrap skirt's hem and one arm band torn
+- `unorthodox-spirit` (Dragonkin talisman exorcist): tripped back onto her rear foot, arms flailing, talismans scattering, a yelp, the mantle's hem and one trouser leg torn
+- `nature` (Dragonkin flower tender): knocked back onto her rear foot, the flower basket hugged to her chest, the shears held up, a whimper, the blouse sleeve, the skirt's slit and the sash torn
+- `athletics` (Dragonkin timber porter): knocked back onto her rear foot, the timber beam held upright before her to block, an 'oof', the jerkin's lacing, one sleeve and one trouser leg torn
+- `mining` (Dragonkin ore-seer): staggered back onto her rear foot, the pickaxe held upright before her to block, an indignant gasp, the crop vest's edge and one trouser leg torn
+- `cooking` (Dragonkin camp cook): knocked back onto her rear foot, the copper ladle held up to block, a yelp, the pot on her back dented again, the apron's edge and one breeches leg torn
+- `crafting` (Dragonkin tinker): knocked back onto her rear foot, the brass mallet held up to block, the hand drill in her apron pocket, a snarl, the tunic's sleeve and the apron's edge torn
+- `tailoring` (Dragonkin couturier): pushed back onto her rear heel, the shears held up to guard, a cool wince, the lace overskirt and one stocking torn
+- `survival` (Dragonkin ranger): knocked back onto her rear foot, the hatchet raised to guard, the sling dangling, a silent wince, the fox cloak's edge and one breeches leg torn
+- `artistry` (Dragonkin court painter): knocked back onto her rear foot, the palette held up as a shield, the long brush in her other hand, a shriek, the smock's hem and the shorts' edge torn
+- `negotiation` (Dragonkin gold broker): knocked back onto her rear foot, the ledger clutched to her chest, the seal in her fist, a pained hiss, the ivory cuffs and the skirt's hem torn
+- `leadership` (Dragonkin crop-wielding commandant): knocked back onto her rear heel, one gloved forearm raised to guard with the riding crop in that fist, the sabre held low, teeth gritted, her face flushed a deeper red, a sleeve and a breeches leg torn
+- `intimidation` (Dragonkin enforcer): knocked back onto her rear foot, the chained fist raised to block, the cargo hook swinging, a grunt, the vest's lacing and one pant leg torn
+- `lore` (Dragonkin archive sage): knocked back onto her rear foot, the tomes hugged to her chest, the glasses askew, an 'ara!', the shawl and one stocking torn
+- `smithing` (Dragonkin forgemistress): knocked back onto her rear foot, the forging hammer raised to block, the tongs low, a snarl, the bodice's lacing and the apron-skirt's edge torn
+- `roguery` (Dragonkin thief): knocked back onto her rear foot, the stiletto raised to guard, a hiss, the capelet's edge and one thigh-high stocking torn
+- `animal-handling` (Dragonkin shepherdess): knocked back onto her rear foot, the crook held upright before her, the feed bucket swinging, a sleepy yelp, the puffed sleeves and the skirt's hem torn
+- `doctor` (Dragonkin field surgeon): knocked back onto her rear foot, the satchel clutched to her side, the needle held up, a gasp, the apron's edge and the skirt's slit torn
+- `alchemy` (Dragonkin potion witch): knocked back onto her rear foot, one flask clutched to her chest, a squeal, the smock-dress hem and the lavender stocking torn
+
+## shocked
+
+- `two-handed-heavy` (Dragonkin slab-sword glory hound): cartoonish shock: the eyes turned to big round white circles, the jaw dropped wide, a huge sweat drop on the brow
+- `two-handed-graceful` (Dragonkin zweihander blade-saint): frozen: the calm face gone blank, the eyes turned to two tiny dots, a single bead of sweat, a small '...' beside her head
+- `polearm` (Dragonkin naginata pass-warden): indignant: the eyes narrowed to slits, the nostrils flaring, the lips pressed in a thin furious line, red up to the ears
+- `weapon-and-shield` (Dragonkin shield captain): flustered: her face bright red all the way up to the horns, little steam puffs from her ears, a wobbly line of a mouth
+- `dual-wield` (Dragonkin sickle stalker): frozen: a wide fixed smile stuck in place, one eye twitching, a sweat drop sliding down her temple
+- `single-weapon` (Dragonkin duelist heiress): flustered: the eyes wide and watery, the lower lip wobbling, a stubborn 'hmph' held back, a red flush
+- `unarmed` (Dragonkin runaway temple fighter): cartoonish shock: the eyes turned to tiny dots, the jaw dropped long and slack, a few vertical shock lines beside her head
+- `natural-weapons` (Dragonkin crimson claw): indignant: a flushed, fanged squawk, the brows shot up, a cross-shaped vein mark on her temple
+- `unorthodox-melee` (Dragonkin sword-whip assassin): frozen: her face drained pale, blue shadow lines down her forehead, the eyes wide and fixed, a bead of sweat
+- `bow` (Dragonkin sun-kissed archer): cartoonish shock: the eyes turned to tiny dots, the mouth a big open triangle in an 'eh?!', a huge sweat drop
+- `crossbow` (Dragonkin crossbow huntress): flustered: the eyes wide and shining, one hand pressed over her mouth, a small gasp, a pink flush
+- `throwing` (Dragonkin chakram assassin): flustered: a forced, wide laugh, one fang showing, the eyes darting sideways, little sweat drops flying
+- `firearm` (Dragonkin musketeer captain): frozen: the one lifted brow stuck high, the eyes wide and still, a single sweat drop sliding down her cheek
+- `unorthodox-ranged` (Dragonkin firework rocketeer): cartoonish shock: her hair blown into a frizzed puff, her face soot-black but for two blinking white eyes, a small puff of smoke from her mouth
+- `fire-magic` (Dragonkin love-witch): flustered: her blushing face half hidden under the hat brim yanked down, one wide eye peeking out, a small heart-shaped flame popping beside her head
+- `frost-magic` (Dragonkin ice duchess): flustered: the faint blush flooding deep red, the eyes wide, the nose still turned up in denial
+- `lightning-magic` (Dragonkin storm sorceress): cartoonish shock: her hair standing straight up crackling with static, the eyes wide circles, the teeth clenched, tiny sparks round her head
+- `dark-magic` (Dragonkin shadow sorceress): indignant: a scandalised gasp, one hand pressed to her chest, the eyes narrowed in offence
+- `elemental-magic` (Dragonkin four-flame lantern sage): frozen: caught mid-smile, the eyes wide and blank, the mouth a small round 'oh'
+- `blood-magic` (Dragonkin blood-taster): cartoonish shock: the eyes bulging wide, the pupils shrunk to tiny pinpricks, the mouth a flat zigzag, a huge sweat drop
+- `unorthodox-magic` (Dragonkin hourglass witch): cartoonish shock: wide awake for once, the eyes turned to big round white circles, her hair sticking up in tufts, a huge sweat drop
+- `fae` (Dragonkin moonlit glamour-weaver): flustered: blushing hard, the eyes wide, golden motes popping round her face like startled sparks
+- `holy` (Dragonkin sun cleric): frozen: stiff as a board, the eyes wide, the lips pressed tight, a bead of sweat, unable to say anything but the truth
+- `spirit-nature` (Dragonkin volcano shaman): frozen: the flat stare unchanged but for one huge sweat drop, the mouth a short wavy line
+- `faith` (Dragonkin temple nun): flustered: one hand on her cheek, a deep blush, the eyes wide, the mouth a small 'ara?'
+- `draconic` (Dragonkin ancestor priestess): cartoonish shock: the eyes wide, two puffs of smoke shooting from her nostrils, a sweat drop on the brow
+- `animal-companion` (Dragonkin beast mistress): cartoonish shock: her hair puffed out on end, the eyes turned to tiny dots, a wobbly line of a mouth
+- `unorthodox-spirit` (Dragonkin talisman exorcist): cartoonish shock: swirling spiral eyes, a blushing face, the mouth a wobbly zigzag
+- `nature` (Dragonkin flower tender): flustered: the eyes wide and teary, both hands pressed to her blushing cheeks
+- `athletics` (Dragonkin timber porter): cartoonish shock: the eyes squeezed into two > < shapes, the mouth wide open in a yelp, a huge sweat drop
+- `mining` (Dragonkin ore-seer): indignant: an affronted gasp, the chin jerked back, the brows sharply arched, a cross-shaped vein mark on her temple
+- `cooking` (Dragonkin camp cook): cartoonish shock: the eyes turned to big round white circles, the mouth a huge wobbly squiggle, a huge sweat drop
+- `crafting` (Dragonkin tinker): indignant: the fangs bared in a growl, a cross-shaped vein mark, her hair bristling
+- `tailoring` (Dragonkin couturier): frozen: one brow stuck high, the eyes wide and unblinking, a single sweat drop, the lips pressed thin
+- `survival` (Dragonkin ranger): flustered: the chin ducked, a deep blush, the eyes wide, the lips pressed tight
+- `artistry` (Dragonkin court painter): indignant: an outraged gasp, the eyes wide, flecks of paint on her face, a vein mark on her temple
+- `negotiation` (Dragonkin gold broker): frozen: a polite smile stuck in place and twitching at one corner, a sweat drop sliding down
+- `leadership` (Dragonkin crop-wielding commandant): eyes wide, the mouth open in a gasp, a deep red blush across her whole face, a big sweat drop on the brow
+- `intimidation` (Dragonkin enforcer): cartoonish shock: the deadpan face unchanged except the eyes turned to two tiny dots, a huge sweat drop
+- `lore` (Dragonkin archive sage): cartoonish shock: the eyes huge, the round glasses popping off her nose, the mouth a round O
+- `smithing` (Dragonkin forgemistress): flustered: red right up to the horns, the mouth wobbling, the eyes darting away
+- `roguery` (Dragonkin thief): flustered: a nervous gritted-teeth grin, the eyes darting sideways, a sweat drop
+- `animal-handling` (Dragonkin shepherdess): cartoonish shock: jolted awake, the eyes turned to tiny dots, her hair sticking up, a popped sleep bubble
+- `doctor` (Dragonkin field surgeon): indignant: the cheeks puffed in a scolding pout, the eyes wide and teary, a cross-shaped vein mark
+- `alchemy` (Dragonkin potion witch): cartoonish spit-take: a spray of bubbly pink potion from her lips, the eyes bugging out

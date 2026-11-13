@@ -1,0 +1,529 @@
+# catkin-man: every pose slot, all 45 rows
+
+## splash
+
+- `two-handed-heavy` (Catkin hammer sergeant): feet planted wide, the massive iron warhammer spinning in the air above his open hand mid-toss, the other fist on his hip, the pelisse swinging, roaring with laughter at the viewer
+- `two-handed-graceful` (Catkin nodachi drifter): weight on one leg, arms folded, the very long nodachi held upright in the crook of one arm, its blade rising past his ears along the panel's height, scarf fringe trailing, a half-lidded look at the viewer
+- `polearm` (Catkin literal lancer): striding hard across the panel at a charge, the long halberd thrust forward along the panel's diagonal in both paws, the silver tassel streaming, his wide dead-serious eyes turned to the viewer
+- `weapon-and-shield` (Catkin banner shield): standing with his ankles crossed, the tall kite shield planted upright on its point beside him, one elbow propped on its top edge, the broadsword hanging loose point-down in the other paw, a calm steady gaze at the viewer
+- `dual-wield` (Catkin sai rogue): crouched low on the balls of his feet mid-spin, one sai in reverse grip along his forearm before his face, the other twirling on a claw, the purse swinging at his belt, a sly grin at the viewer
+- `single-weapon` (Catkin rapier duelist): one boot crossed in front of the other, two claws tipping the brim of his plumed hat, the rapier held point-down at his side, the cassock swinging, a gracious smile and cold narrowed eyes at the viewer
+- `unarmed` (Catkin fairground strongman): feet planted wide and chest thrust out, both arms raised in a double-biceps flex, the lemon-yellow prize belt buckled round his waist, the sash ends flying, roaring a villain's laugh at the viewer
+- `natural-weapons` (Catkin feral raider): springing sideways across the panel in a pounce, both clawed hands spread wide with the claws out, his tail whipping behind him, his face turned to the viewer in a silent fanged grin
+- `unorthodox-melee` (Catkin frying-pan brawler): a batter's side stance with the front foot lifted, the huge cast-iron frying pan cocked back behind his head in both paws, the apron swinging, a friendly easy grin at the viewer
+- `bow` (Catkin rooftop archer): front foot planted and back heel up, his body arched back, the tall yew longbow at full draw aimed steeply up, a ribbon note on the arrow, a lopsided grin and a wink at the viewer
+- `crossbow` (Catkin pavise arbalester): kneeling on one knee beside the tall painted pavise planted upright on the ground, the heavy steel crossbow braced on its top edge and aimed across the panel, his stern face turned to the viewer under the hat brim
+- `throwing` (Catkin river knife-thrower): crouched on his heels as if on a riverbank, one throwing knife held ready by his ear, the other paw shading his eyes to spot a fish, a huge open-mouthed grin at the viewer
+- `firearm` (Catkin lion hand-cannoneer): a deep side stance, back leg straight, the short brass hand cannon braced on his hip in both paws and firing to the side in a flare of smoke, mane flared, a roaring grin at the viewer
+- `unorthodox-ranged` (Catkin blowpipe stalker): crouched low on one knee and the ball of the other foot, the long carved blowpipe raised to his lips and aimed across the panel, braids swinging, his narrowed eyes on the viewer over it
+- `fire-magic` (Catkin pyromancer): leaping sideways across the panel with one knee tucked, the black iron fire tome flung open in one paw with flames roaring off its pages, the other fist punching out a burst of fire, yelling at the viewer
+- `frost-magic` (Catkin drowsy frost mage): floating as if lying on an invisible chaise, propped on one elbow with his ankles crossed, the crystal wand twirling a snowflake on its tip, mid-yawn, half-lidded eyes on the viewer
+- `lightning-magic` (Catkin storm-caller): up on the toes of one boot, the brass-capped oak staff thrust up in one paw like a conductor's baton, a too-big tangle of lightning looping round him, his fur on end, a broad eager grin at the viewer
+- `dark-magic` (Catkin void cultist): feet apart in a preacher's stance, the chained black tome held up open in one paw with a dark void eye opening above its pages, the other arm flinging gold coins wide, a fervent grin at the viewer
+- `elemental-magic` (Catkin storm-and-ember spellslinger): a spinning jump across the panel with one knee tucked up, both clawed paws flung out to the sides, a twisting braid of fire, frost and lightning spiralling round his body, a wide toothy grin at the viewer
+- `blood-magic` (Catkin blood priest): hip cocked, feet apart, a ribbon of crimson light curling up from one open palm into a floating blade, the curved bronze knife raised by his muzzle in the other paw, a cruel smile at the viewer
+- `unorthodox-magic` (Catkin tarot card-reader): lounging back on one hip with his feet crossed, a fanned tarot deck held over his mouth in one paw, sleepy smug eyes smiling over it at the viewer, glowing cards fluttering round him
+- `fae` (Catkin nine-lives trickster): leaning back on one heel with his hands clasped behind his head, an impossibly wide grin at the viewer, two faint violet glamour after-glows of his own outline flickering behind him
+- `holy` (Catkin sun priest): standing with one knee bent in, a small sun of golden light cupped in both paws at his chest, the sun-headed golden staff leaning in the crook of his arm, a shy warm smile at the viewer, ears lowered
+- `spirit-nature` (Catkin lion-spirit shaman): sitting on the ground leaning back against the golden spirit lion lying curled behind him, one knee up with an arm draped over it, the long carved staff upright in his other paw, both smiling warmly at the viewer
+- `faith` (Catkin scripture ascetic): floating cross-legged a hand's width off the ground, the hand prayer wheel spinning in one paw, ribbons of glowing script circling round him, his serene half-closed eyes on the viewer
+- `draconic` (Catkin dragon-souled brawler): landing on one knee with one clawed fist on the ground, the other arm raised behind him wrapped by a slim red dragon spirit roaring out of his chest brand, a sour scowl at the viewer
+- `animal-companion` (Catkin beast-pit survivor): back to back with his big orange tiger: he stands with his arms crossed and the coiled whip in one paw, the tiger standing behind him facing the other way, both glancing at the viewer with the same cool squint
+- `unorthodox-spirit` (Catkin spirit-lantern keeper): striding slowly across the panel, the paper lantern held out before him on its pole, glowing orange, small ghostly cat spirits pouring out of it and swirling round him, a soft faraway smile at the viewer
+- `nature` (Catkin wild druid): standing tall with his feet together, both paws stacked on top of the tall antler-crowned oak staff planted before him, the moss mantle stirring, a few leaves swirling round him, a solemn gaze at the viewer
+- `athletics` (Catkin hill racer): mid-sprint across the panel in a long stride, the long-handled splitting axe swung back in one paw, the other arm pumping, the sash ends flying, a big delighted grin at the viewer
+- `mining` (Catkin deep miner): a wide step, the big pickaxe swept in a low arc trailing glittering crystal sparks round his body, the brass lantern swinging at his belt, a calm, kindly smile at the viewer
+- `cooking` (Catkin camp cook): standing with his feet apart, the wooden board held up on one palm like a waiter with a whole fish on it, the long filleting knife twirling in the other paw, a small humming smile at the viewer
+- `crafting` (Catkin tinker bruiser): striding across the panel, tossing a handful of gears up from one paw, the hand drill held like a pistol at his hip, the brass goggles bouncing on his chest, a beaming grin at the viewer
+- `tailoring` (Catkin flirting tailor): pivoting on the ball of one foot, tail curling, the tape measure snapping out in a ribbon arc round him, the long silver shears open in his other paw, a charming smirk and a wink at the viewer
+- `survival` (Catkin stray ranger): seated on the ground with one knee up and his forearm draped over it, the hunting bow leaning upright against his knee, the bulging ration pack on his back, a grumpy, suspicious squint at the viewer
+- `artistry` (Catkin starstruck bard): balanced on one foot with the other knee raised, the gold-inlaid fiddle tucked under his chin, the bow drawn in a wide flourish, music notes swirling round him, a starry-eyed grin at the viewer
+- `negotiation` (Catkin market crier): feet wide, the brass hand bell swung up beside his head in one paw, the merchant's scales held out in the other, mouth wide open mid-shout at the viewer
+- `leadership` (Catkin mercenary captain): stepping forward with the broad longsword thrust high over his head, waving the company on, the forest-green cape streaming behind him, a roaring fanged battle grin at the viewer
+- `intimidation` (Catkin debt collector): walking from left to right, the spiked iron cudgel dragged behind him in one fist, the chained ledger swinging at his belt, a cold flat stare at the viewer
+- `lore` (Catkin bookish scholar): standing straight with his heels together, the heavy brass-bound tome open on one forearm, the quill aimed at the viewer like a rapier, a stern, disapproving frown over his spectacles
+- `smithing` (Catkin village smith): feet planted wide, one arm curled in a biceps flex with the forge hammer gripped upright beside his head, the other paw holding out the tongs with the glowing heart-shaped horseshoe, a big dopey grin at the viewer
+- `roguery` (Catkin gang boss): hip cocked, the long steel dirk held upright at face height with his thumb drawn along its edge, the ring of stolen keys swinging from his other claw, a cocky one-fang smirk at the viewer
+- `animal-handling` (Catkin trail drover): feet apart, the long drover's whip cracking in a big looping S-curve over his head, the coiled lead rope at his hip, a weary squint at the viewer
+- `doctor` (Catkin field surgeon): lunging sideways across the panel, the bone saw raised in one paw, the curved needle trailing gut thread in a looping arc from the other, the leather satchel swinging, a manic grin at the viewer
+- `alchemy` (Catkin guild-expelled alchemist): standing with one hip out and his nose raised, the brass-bound recipe book open on one palm, flicking its page with a claw, the green flask hooked at his belt, a sneer at the viewer
+
+## idle
+
+- `two-handed-heavy` (Catkin hammer sergeant): feet planted apart, the warhammer held upright at his right side by the haft, its iron head up beside his shoulder, the left fist balled, a big grin to the right
+- `two-handed-graceful` (Catkin nodachi drifter): a loose stance with his bare paws apart, the nodachi hanging point-down from one loose paw at his side, its long blade angled back behind his heel, the other paw tucked into his scarf, half-lidded eyes to the right
+- `polearm` (Catkin literal lancer): feet apart at order arms, the halberd upright with its butt beside his right boot, his right paw on the shaft at shoulder height, the left arm straight at his side, staring right
+- `weapon-and-shield` (Catkin banner shield): a heavy square stance with his feet apart, the tall kite shield held upright in front of his body on his left arm, the broadsword point-up behind its rim in his right paw, an unblinking gaze right
+- `dual-wield` (Catkin sai rogue): knees bent on the balls of his feet, both sai held in reverse grip at his hips with the blades laid along his forearms, the purse at his belt, a sly grin to the right
+- `single-weapon` (Catkin rapier duelist): a fencer's side stance with the front foot toward the right, the rapier held low and forward in his right paw, point angled down, the left paw on his hip, a polite smile
+- `unarmed` (Catkin fairground strongman): a wrestler's crouch with his feet wide and knees bent, both wrapped paws open and reaching forward at waist height, the prize belt round his waist, a villainous sneer right
+- `natural-weapons` (Catkin feral raider): a low crouching stance with his feet wide and knees bent, both clawed hands raised open in front of his chest, claws out, tail swaying, grinning silently to the right
+- `unorthodox-melee` (Catkin frying-pan brawler): feet apart, the frying pan hanging by its handle from his right paw, its iron face down by his knee, the left paw raised politely open, a friendly grin to the right
+- `bow` (Catkin rooftop archer): side-on to the right with his feet apart, the longbow upright in his left paw at his side, a ribbon-tied arrow loosely nocked, his right paw on the string at his hip, a lopsided grin
+- `crossbow` (Catkin pavise arbalester): feet apart, the heavy crossbow hanging muzzle-down from his right paw by the stock, the tall pavise slung on his back, the left thumb hooked in his belt, a stern stare right
+- `throwing` (Catkin river knife-thrower): feet apart, weight on the back foot, one throwing knife held up by the blade beside his ear ready to throw, the other paw on the knife cord at his hip, grinning and chattering to the right
+- `firearm` (Catkin lion hand-cannoneer): feet planted wide, the brass hand cannon hugged upright against his chest with the muzzle up, the smouldering match cord in his other paw, a toothy grin to the right
+- `unorthodox-ranged` (Catkin blowpipe stalker): feet apart in a light crouch, the long blowpipe held upright at his side in one paw like a staff, the other paw on the dart pouch, a cold smirk to the right
+- `fire-magic` (Catkin pyromancer): feet apart, the fire tome held open on his left forearm with its pages smouldering, a small flame burning on his right palm at chest height, a scowl to the right
+- `frost-magic` (Catkin drowsy frost mage): slouched on his feet apart, the crystal wand dangling loosely from his right paw, a small snowflake swirling over his left palm at chest height, a sleepy half-lidded look to the right
+- `lightning-magic` (Catkin storm-caller): feet apart, the oak staff held upright at his side in his left paw with its crystal crackling, his right paw open at his hip with little sparks jumping between the claws, grinning to the right
+- `dark-magic` (Catkin void cultist): feet apart, the chained black tome hugged to his chest in his left arm, the right paw raised open at chest height in a preacher's gesture, the fat gold purse at his belt, a fervent grin right
+- `elemental-magic` (Catkin storm-and-ember spellslinger): bouncing on the balls of his feet set apart, a small flame dancing on one palm and a crackle of lightning on the other at chest height, ears perked, grinning to the right
+- `blood-magic` (Catkin blood priest): feet apart, the curved bronze knife held low at his right hip with crimson threads whipping lazily off its blade, the left paw open with a thread curling round the claws, a cruel smile right
+- `unorthodox-magic` (Catkin tarot card-reader): slouched on his feet apart, a fanned hand of tarot cards held at chest height in one paw, the other paw scratching his round belly, a sleepy smirk to the right
+- `fae` (Catkin nine-lives trickster): weight on one hip with his feet apart, both paws loose at his sides, violet glamour flickering on his claws, an impossibly wide grin to the right
+- `holy` (Catkin sun priest): feet apart, the sun-headed golden staff held upright in his right paw with its sun glowing beside his face, the left paw on his satchel strap, ears lowered, a shy look to the right
+- `spirit-nature` (Catkin lion-spirit shaman): feet apart, the long carved staff upright in his right paw, the waist-high golden spirit lion sitting at his left boot facing right, his left paw resting on its head, a warm look right
+- `faith` (Catkin scripture ascetic): feet apart, the prayer wheel spinning slowly in his right paw at chest height, the left palm raised upright before him, serene half-closed eyes to the right
+- `draconic` (Catkin dragon-souled brawler): slouched with his feet apart, clawed fists hanging loose, a slim red dragon spirit coiled lazily round one forearm, a bored scowl to the right
+- `animal-companion` (Catkin beast-pit survivor): feet apart, the coiled whip held in his right paw at his hip, the big tiger sitting upright at his left boot facing right, his left paw on its head, an appraising squint to the right
+- `unorthodox-spirit` (Catkin spirit-lantern keeper): feet apart, the lantern pole held upright at his side in his right paw, the paper lantern swaying from its tip beside his head, one tiny ghost cat peeking out, a faraway look right
+- `nature` (Catkin wild druid): feet apart, the tall oak staff held upright at arm's length in front of him in his right paw, its butt by his toe, the left paw open at his side, a calm gaze right
+- `athletics` (Catkin hill racer): bouncing on his toes with his feet apart, the splitting axe held upright at his right side by the handle, head up, the left paw loose, a big grin to the right
+- `mining` (Catkin deep miner): feet planted apart, the big pickaxe standing head-down beside his right boot with his paw resting on the handle end, the brass lantern glowing at his belt, a calm look right
+- `cooking` (Catkin camp cook): feet apart, the long filleting knife held low in his right paw, the wooden board with the whole fish tucked under his left arm, a calm scarred look to the right
+- `crafting` (Catkin tinker bruiser): feet apart, the hand drill held like a pistol at his right hip, the left hand resting on the tool belt, a beaming grin to the right
+- `tailoring` (Catkin flirting tailor): feet apart with his weight on one hip, the long silver shears held open at chest height in his right paw, the left paw on his hip, a charming smirk to the right
+- `survival` (Catkin stray ranger): feet apart, the hunting bow upright in his left paw, the right paw on the skinning knife at his belt, the ration pack on his back, a suspicious squint to the right
+- `artistry` (Catkin starstruck bard): feet apart, the gold-inlaid fiddle tucked under his left arm, the fiddle bow held point-down in his right paw like a rapier, a beaming grin to the right
+- `negotiation` (Catkin market crier): feet apart, the brass hand bell held at his hip in his right paw, the merchant's scales hanging from his left, a cheerful grin to the right
+- `leadership` (Catkin mercenary captain): feet planted apart, the broad longsword held upright at his right side by the grip, the left fist balled forward, impatient, a fanged grin to the right
+- `intimidation` (Catkin debt collector): feet apart, the spiked cudgel hanging from his right fist by his thigh, the left thumb hooked in his belt beside the chained ledger, a cold flat stare to the right
+- `lore` (Catkin bookish scholar): feet apart, the heavy tome tucked under his left arm, the quill raised like a pointer at chest height in his right paw, a stern frown to the right
+- `smithing` (Catkin village smith): feet apart, the forge hammer held head-down at his right side, the tongs in his left paw with the glowing heart-shaped horseshoe at hip height, a dopey grin to the right
+- `roguery` (Catkin gang boss): feet apart, the long dirk held in reverse grip low by his right thigh, the left paw balled in its brass knuckles, a cocky smirk to the right
+- `animal-handling` (Catkin trail drover): feet apart, the coiled drover's whip held at his right hip, the left thumb hooked in his belt beside the coiled lead rope, a weary squint to the right
+- `doctor` (Catkin field surgeon): feet apart, the bone saw held at his right hip, the curved needle pinched between the claws of his left paw at chest height, the satchel at his side, a manic grin to the right
+- `alchemy` (Catkin guild-expelled alchemist): feet apart, the bubbling green flask swirled at chest height in his right paw, the recipe book tucked under his left arm, a sneer to the right
+
+## windup
+
+- `two-handed-heavy` (Catkin hammer sergeant): feet planted wide, knees bent, the warhammer hauled back behind his right shoulder in both hands with its iron head at head height, his torso twisted away, grinning, ready to slam it down
+- `two-handed-graceful` (Catkin nodachi drifter): feet set apart and knees bent low, the nodachi drawn back low behind his hip in both hands, the long blade angled down behind him, eyes half-lidded
+- `polearm` (Catkin literal lancer): a deep stance with his feet wide, the halberd drawn back at his hip in both paws, its blade angled low behind him, ready to thrust
+- `weapon-and-shield` (Catkin banner shield): feet braced wide, crouched behind the kite shield, the broadsword drawn back at his hip with its point forward, ready to thrust past the shield's rim
+- `dual-wield` (Catkin sai rogue): knees bent low, both sai flipped point-forward and drawn back at his hips, his weight on the back foot, ready to dart
+- `single-weapon` (Catkin rapier duelist): a fencer's stance with the knees bent, the rapier drawn back beside his cheek with the point aimed right, the back arm curved behind him for balance
+- `unarmed` (Catkin fairground strongman): crouched low on wide feet, both arms spread wide to grapple, shoulders dropped, the prize belt round his waist, ready to charge
+- `natural-weapons` (Catkin feral raider): crouched low on wide-planted feet, both clawed hands drawn back at his hips with the claws out, tail raised, ready to spring
+- `unorthodox-melee` (Catkin frying-pan brawler): feet set wide, the frying pan drawn back low behind his hip in both paws, his round body twisted away, still smiling politely
+- `bow` (Catkin rooftop archer): feet apart, side-on to the right, the longbow held upright at arm's length and the string drawn back to his cheek, one eye closed to aim
+- `crossbow` (Catkin pavise arbalester): kneeling on one knee behind the tall pavise planted in front of him, the crossbow raised to his shoulder and resting on the pavise's edge, one eye narrowed
+- `throwing` (Catkin river knife-thrower): side-on to the right with his feet apart, a throwing knife drawn back beside his ear, the other arm pointing right to aim, mouth open narrating the throw
+- `firearm` (Catkin lion hand-cannoneer): a wide braced stance facing right, the hand cannon lowered to his hip in both paws with the muzzle angled right, the match cord at the touch-hole, mouth open mid-speech
+- `unorthodox-ranged` (Catkin blowpipe stalker): a low crouch on bent knees, the blowpipe raised to his lips in both paws and angled to the right, cheeks drawing in a breath
+- `fire-magic` (Catkin pyromancer): feet set apart, the fire tome open in one paw, the other fist drawn back to his hip wreathed in fire, mouth open mid-yell
+- `frost-magic` (Catkin drowsy frost mage): feet apart, the crystal wand drawn back lazily beside his hip, a swirl of frost gathering on its tip, mid-yawn
+- `lightning-magic` (Catkin storm-caller): feet set wide, the oak staff drawn back in both paws, its crystal swelling with a crackling ball of lightning, his fur on end, an eager grin
+- `dark-magic` (Catkin void cultist): feet apart, the black tome open in one paw, the other paw drawn back at his hip with a swirling ball of void darkness gathering in it
+- `elemental-magic` (Catkin storm-and-ember spellslinger): feet apart, both paws drawn back at his hips, fire, frost and lightning twisting together between them, bouncing in place
+- `blood-magic` (Catkin blood priest): feet apart and knees bent, the bronze knife drawn back at his hip, crimson threads coiling tight round the blade
+- `unorthodox-magic` (Catkin tarot card-reader): feet apart, his paw flicked back with three glowing tarot cards pinched between the claws, ready to throw, half-lidded
+- `fae` (Catkin nine-lives trickster): feet apart and knees bent, one clawed paw drawn back at his hip glowing violet, a faint shimmer blurring his outline, grinning
+- `holy` (Catkin sun priest): feet set apart, the golden staff drawn back in both paws, its sun head swelling with gathering light, ears flat in focus
+- `spirit-nature` (Catkin lion-spirit shaman): feet set apart, the carved staff drawn back in both paws, the golden spirit lion crouched low in front of him, ready to spring
+- `faith` (Catkin scripture ascetic): feet apart, the prayer wheel whirling fast in his drawn-back paw, ribbons of glowing script winding tight round it
+- `draconic` (Catkin dragon-souled brawler): feet set wide, one clawed fist drawn back at his hip, the red dragon spirit uncoiling from his chest brand and wrapping that arm, glowing
+- `animal-companion` (Catkin beast-pit survivor): feet apart and knees bent, the whip's lash drawn back low behind his hip, the tiger crouched low in front of him, ready to spring
+- `unorthodox-spirit` (Catkin spirit-lantern keeper): feet apart, the lantern pole swung back behind his hip in both paws, ghostly cat spirits gathering inside the glowing paper lantern
+- `nature` (Catkin wild druid): feet set wide, the oak staff planted before him in both paws, green light running down its length into the ground at its foot
+- `athletics` (Catkin hill racer): a low sprinter's crouch, the splitting axe drawn back low behind him in both paws, weight on the front foot, ready to burst forward
+- `mining` (Catkin deep miner): feet set wide, the pickaxe drawn back behind his hip in both paws, his round body twisted away, ready to swing
+- `cooking` (Catkin camp cook): feet apart and knees bent, the filleting knife drawn back at his hip, the fish board tucked under his other arm, eyes narrowed
+- `crafting` (Catkin tinker bruiser): feet set apart, the hand drill pulled back at his chest, cranking its handle fast, a whirr of sparks at the bit
+- `tailoring` (Catkin flirting tailor): feet apart and knees bent, the silver shears drawn back at his hip with their blades open, ready to snip
+- `survival` (Catkin stray ranger): feet apart and side-on, an arrow nocked and the hunting bow raised upright, the string drawn back to his cheek, squinting
+- `artistry` (Catkin starstruck bard): feet apart, the fiddle raised to his chin, the bow drawn back across the strings, eyes shut, about to play a battle note
+- `negotiation` (Catkin market crier): feet set apart, the brass hand bell drawn back behind his hip, the scales in his other paw, mouth open taking a huge breath
+- `leadership` (Catkin mercenary captain): feet set wide, the longsword drawn back low at his side in both fists, his round body twisted, roaring, ready to charge
+- `intimidation` (Catkin debt collector): feet set wide, the spiked cudgel drawn back low behind his hip in one fist, shoulders rolled forward, a thin smile
+- `lore` (Catkin bookish scholar): feet set apart, the heavy tome drawn back beside his hip in both paws, ready to swing it, a disapproving glare
+- `smithing` (Catkin village smith): feet set wide, the forge hammer drawn back behind his hip, the tongs held forward in his other paw, ready to swing
+- `roguery` (Catkin gang boss): feet apart and knees bent, the brass-knuckled fist drawn back at his shoulder, the dirk held in reverse grip at his other hip
+- `animal-handling` (Catkin trail drover): feet apart, the whip's long lash drawn back low behind him, his arm cocked at his side, a weary squint
+- `doctor` (Catkin field surgeon): feet apart and knees bent, the bone saw drawn back at his hip, the needle's thread looped round his other paw, eyes wide
+- `alchemy` (Catkin guild-expelled alchemist): feet apart, the green flask drawn back beside his ear in one paw, the recipe book under his other arm, a superior sneer
+
+## attack
+
+- `two-handed-heavy` (Catkin hammer sergeant): a huge ground slam to the right, the warhammer brought down in both hands ahead of his front boot, a shockwave of cracked earth racing right and ending inside the box, laughing
+- `two-handed-graceful` (Catkin nodachi drifter): one smooth level slash to the right on a long low lunge, the nodachi swept out at full reach in one hand, a thin silver arc trailing the blade and ending inside the box
+- `polearm` (Catkin literal lancer): a long lunging thrust of the halberd to the right, both paws on the navy shaft, the spike leading at full reach, the silver tassel streaming, a thrust line ending inside the box
+- `weapon-and-shield` (Catkin banner shield): stepping in hard behind the kite shield, the broadsword driven in a straight thrust to the right past its rim at full reach, the shield braced at his side, a thrust line ending inside the box
+- `dual-wield` (Catkin sai rogue): a darting double stab to the right in a long low lunge, both sai thrust out at full reach one above the other, two quick flash lines ending inside the box, a crooked grin
+- `single-weapon` (Catkin rapier duelist): a long fencer's lunge to the right, the back leg straight, the rapier thrust out at full reach in one paw, a thin glint line from its point ending inside the box, the free arm flung back
+- `unarmed` (Catkin fairground strongman): a huge running clothesline to the right, his body lunging forward, one massive arm swung out level at full reach, the prize belt round his waist, impact lines ending inside the box
+- `natural-weapons` (Catkin feral raider): a long leaping claw slash to the right, his body stretched out in mid-air, both clawed hands raking forward at full reach, four bright slash trails in total ending inside the box, fangs bared
+- `unorthodox-melee` (Catkin frying-pan brawler): a big flat swing of the frying pan to the right at chest height, his round body twisted into it, the iron pan at full reach, a burst of clanging impact stars ending inside the box
+- `bow` (Catkin rooftop archer): feet planted on the left, the longbow held upright at full stretch and loosed to the right, an arrow with a fluttering ribbon note streaking right and ending inside the box, a wink
+- `crossbow` (Catkin pavise arbalester): kneeling on one knee on the left behind the tall pavise, the crossbow aimed level to the right over its top edge, a bolt streaking right and ending inside the box
+- `throwing` (Catkin river knife-thrower): a sidearm throw to the right off his front foot, three throwing knives fanning out to the right with little spin lines, ending inside the box, the knife cord at his hips, shouting
+- `firearm` (Catkin lion hand-cannoneer): braced on wide feet on the left, the hand cannon on his hip fired level to the right, a big flare of fire and a rolling smoke ball ending inside the box, his body rocking back
+- `unorthodox-ranged` (Catkin blowpipe stalker): crouched on the left, the long blowpipe held level at his lips and aimed right, cheeks puffed, one feathered dart streaking right on a faint purple trail and ending inside the box
+- `fire-magic` (Catkin pyromancer): a huge punch to the right off his front foot, the fire tome open in his other paw, a giant fist of fire launched from his knuckles and blasting apart at the right end of the box, yelling
+- `frost-magic` (Catkin drowsy frost mage): standing on the left, flicking the crystal wand out to the right with a lazy wrist, a jagged spray of ice shards streaking right and ending inside the box, still yawning
+- `lightning-magic` (Catkin storm-caller): feet braced on the left, the oak staff thrust out to the right, a jagged forked bolt of lightning crackling right and ending inside the box, his whole body jolted by the overcharge
+- `dark-magic` (Catkin void cultist): standing on the left, the black tome open in one paw, the other paw flung out to the right, a spiralling beam of purple-black void streaking right and ending inside the box in a small dark eye
+- `elemental-magic` (Catkin storm-and-ember spellslinger): feet apart on the left, both paws thrust out to the right, a twisting braid of fire, frost and lightning spiralling right and ending inside the box, whooping
+- `blood-magic` (Catkin blood priest): a lunge to the right, the bronze knife slashed out at full reach, a long whip of crimson light lashing right off the blade and ending inside the box
+- `unorthodox-magic` (Catkin tarot card-reader): standing lazily on the left, one flick of the paw sending a stream of glowing tarot cards spinning right like blades, ending inside the box, mid-yawn
+- `fae` (Catkin nine-lives trickster): a blinking lunge to the right, a faint violet after-glow of his outline left behind on the left, the real claws raking out at full reach, a violet slash trail ending inside the box
+- `holy` (Catkin sun priest): feet planted on the left, the golden staff thrust out to the right, a beam of warm golden sunlight streaming from its sun head and ending inside the box in a bright burst
+- `spirit-nature` (Catkin lion-spirit shaman): feet planted on the left, the carved staff swept forward to the right as the golden spirit lion leaps ahead of him to the right, jaws open in a roar, both ending inside the box
+- `faith` (Catkin scripture ascetic): standing on the left, the prayer wheel spun out to the right, a long ribbon of glowing script lashing right and coiling at its end, ending inside the box
+- `draconic` (Catkin dragon-souled brawler): a straight clawed punch to the right off the back foot, the slim red dragon spirit surging off his fist and lunging right with jaws open, ending inside the box
+- `animal-companion` (Catkin beast-pit survivor): a whip crack to the right, the long lash snapping out at full reach as the tiger leaps ahead of him to the right, claws out, both ending inside the box
+- `unorthodox-spirit` (Catkin spirit-lantern keeper): feet planted on the left, the lantern pole thrust forward to the right, three small ghostly cat spirits pouncing out of the paper lantern and streaking right, ending inside the box
+- `nature` (Catkin wild druid): feet planted on the left, the oak staff driven into the ground, a line of thick thorny roots bursting up out of the ground and running right, ending inside the box
+- `athletics` (Catkin hill racer): a dashing chop to the right in a long running stride, the splitting axe swung down at full reach, speed lines and an impact burst ending inside the box
+- `mining` (Catkin deep miner): a big swing of the pickaxe to the right, his round body twisted into it, the pick point at full reach, a spray of rock chips and crystal sparks ending inside the box
+- `cooking` (Catkin camp cook): a quick lunge to the right, the long filleting knife swept out in three fast slashes at full reach, silver slash lines ending inside the box, the fish board tucked under his arm
+- `crafting` (Catkin tinker bruiser): a lunging jab to the right, the spinning hand drill thrust out at full reach, a spiral of sparks and wood chips ending inside the box, grinning
+- `tailoring` (Catkin flirting tailor): a dancing lunge to the right, the long silver shears thrust out at full reach and snapping shut, a crossed flash of the blades ending inside the box
+- `survival` (Catkin stray ranger): planted on the left, the hunting bow loosed to the right, two arrows streaking right one after the other and ending inside the box, a grumpy squint
+- `artistry` (Catkin starstruck bard): feet planted on the left, sawing the bow across the fiddle under his chin, a blast of glowing music notes and sound rings streaming right and ending inside the box
+- `negotiation` (Catkin market crier): feet planted on the left, the brass hand bell swung out to the right, a booming shout and big sound rings blasting right and ending inside the box, the scales in his other paw
+- `leadership` (Catkin mercenary captain): a charging diagonal slash to the right, his round body leaning into the stride, the broad longsword swept down at full reach, a wide slash arc ending inside the box, the cape flaring
+- `intimidation` (Catkin debt collector): a heavy backhand swing of the spiked cudgel to the right at chest height, his whole body turned into it, the cudgel at full reach, impact lines ending inside the box
+- `lore` (Catkin bookish scholar): a big two-handed swing of the heavy brass-bound tome to the right at chest height, his round body twisted into it, glowing letters bursting off the impact and ending inside the box
+- `smithing` (Catkin village smith): a big swing of the forge hammer to the right at chest height, his whole body twisted into it, the hammerhead at full reach, a shower of heart-shaped sparks ending inside the box, the tongs in his other paw
+- `roguery` (Catkin gang boss): a hard brass-knuckled hook punch to the right, his body twisted into it, an impact burst at full reach inside the box, the dirk held back in reverse grip in his other hand
+- `animal-handling` (Catkin trail drover): a long whip crack to the right, the lash snapping out straight at full reach with a crack burst at its tip, ending inside the box
+- `doctor` (Catkin field surgeon): a manic lunge to the right, the bone saw swept out at full reach in a zigzag slash, a jagged slash line ending inside the box, the satchel swinging
+- `alchemy` (Catkin guild-expelled alchemist): feet planted on the left, the bubbling green flask thrown to the right in an arc, shattering in a big burst of toxic green smoke that ends inside the box
+
+## serious
+
+- `two-handed-heavy` (Catkin hammer sergeant): feet planted wide, the warhammer hanging head-down from his right hand at his side, his left hand raised palm-out at shoulder height to hold the line back, the grin gone, jaw set, a hard stare to the right
+- `two-handed-graceful` (Catkin nodachi drifter): a low crouch on bent knees, the nodachi held low behind him in one paw with its blade angled back along his arm, his other paw open forward at waist height, eyes narrowed to the right
+- `polearm` (Catkin literal lancer): braced to meet a charge, down on one knee, the halberd's butt jammed against his rear boot and its spike angled up toward the right at chest height, both paws on the shaft, wide eyes unblinking
+- `weapon-and-shield` (Catkin banner shield): planted on wide feet, the kite shield's point dug into the ground in front of him, his left paw pressed flat on its face, the broadsword drawn upright at his right side, an unblinking stare right
+- `dual-wield` (Catkin sai rogue): a low crouch on the balls of his feet, both sai crossed in reverse grip before his chest, his clear green eye narrowed over them
+- `single-weapon` (Catkin rapier duelist): standing side-on with his feet apart, the rapier drawn point-down in one paw, the white dueling glove held up from his belt in the other at chest height, cold narrowed eyes right
+- `unarmed` (Catkin fairground strongman): feet planted wide, head lowered, slowly cracking his wrapped knuckles in front of his chest, the prize belt round his waist, a dark fanged sneer right
+- `natural-weapons` (Catkin feral raider): feet planted wide, shoulders hunched forward, both clawed hands hanging low with the claws fully out, ears pinned back, the grin gone, a silent stare to the right
+- `unorthodox-melee` (Catkin frying-pan brawler): feet planted, the frying pan raised beside his face in both paws with its iron bottom turned to the right like a shield, eyes narrowed over the rim, the smile gone
+- `bow` (Catkin rooftop archer): feet apart and side-on, a ribbonless arrow nocked, the longbow upright at his waist with the string half-drawn, the grin gone, eyes narrowed to the right
+- `crossbow` (Catkin pavise arbalester): standing behind the tall pavise planted in front of him, both gauntleted paws on its top edge, the crossbow propped upright against it, a stern glare right over the rim
+- `throwing` (Catkin river knife-thrower): feet apart and side-on, one throwing knife held out at arm's length by the handle, sighting the foe along its blade, the other paw on the knife cord, the grin gone
+- `firearm` (Catkin lion hand-cannoneer): feet planted, the hand cannon hugged upright against his chest, the smouldering match cord held to the touch-hole, a low glare to the right from under his mane
+- `unorthodox-ranged` (Catkin blowpipe stalker): feet apart, the blowpipe planted upright beside him, one purple-tipped dart held up to his eye, studying the tip, eyes narrowed to the right
+- `fire-magic` (Catkin pyromancer): feet planted wide, the fire tome slammed shut in one paw with flames leaking out between its iron covers, the other fist clenched at his chest, a furious glare to the right
+- `frost-magic` (Catkin drowsy frost mage): feet apart, eyes finally wide open and ice-cold, the crystal wand held upright before his face in both paws, frost creeping up his arms, staring right
+- `lightning-magic` (Catkin storm-caller): feet apart and knees bent, both paws gripping the upright oak staff in front of him, its crystal crackling white-hot, his fur on end, eyes narrowed to the right in rare focus
+- `dark-magic` (Catkin void cultist): feet apart, the black tome held up open at chest height facing right, its pages glowing purple and its chains swaying, a cold fervent stare over it
+- `elemental-magic` (Catkin storm-and-ember spellslinger): feet apart and knees bent, both paws cupped at his chest around a tight crackling knot of fire, frost and lightning, ears pinned forward, the grin gone, eyes to the right
+- `blood-magic` (Catkin blood priest): a low crouch on the balls of his feet, the bronze knife reversed along his forearm before his face, crimson threads whipping off it, his tail lashing, eyes over the blade to the right
+- `unorthodox-magic` (Catkin tarot card-reader): feet apart, eyes for once fully open, one tarot card held up between two claws at chest height facing right and glowing, the rest of the deck fanned in his other paw
+- `fae` (Catkin nine-lives trickster): feet planted apart, claws out at his sides, violet glamour flaring round him, the grin thinned to a sharp line, eyes glinting to the right
+- `holy` (Catkin sun priest): feet planted wide, the golden staff held upright before him in both paws with its sun head blazing, ears up for once, a steady, determined look to the right
+- `spirit-nature` (Catkin lion-spirit shaman): feet planted wide, the carved staff upright in one paw, the other paw on the back of the golden spirit lion bristling at his side with its teeth bared, both staring right
+- `faith` (Catkin scripture ascetic): feet apart, the prayer wheel held up before his chest in both paws, ribbons of glowing script locked in a ring round him, his eyes fully open and steady to the right
+- `draconic` (Catkin dragon-souled brawler): feet planted, arms folded over his furry chest, the slim red dragon spirit coiled round his neck and arms and hissing to the right, eyes glowing red
+- `animal-companion` (Catkin beast-pit survivor): feet planted, the whip's lash pulled taut between both fists, the tiger crouched low in front of his boots snarling, both staring right
+- `unorthodox-spirit` (Catkin spirit-lantern keeper): feet apart, the paper lantern held out on its pole at head height in front of him, its glow turned cold white, his odd-coloured eyes gone blank and eerie, staring right
+- `nature` (Catkin wild druid): feet apart, arms folded over the moss mantle, the oak staff standing in the crook of his arm, chin down, a solemn stare down his muzzle to the right
+- `athletics` (Catkin hill racer): a low sprinter's crouch on one knee with the fingertips of one paw on the ground, the splitting axe gripped low in the other, eyes fixed hard to the right
+- `mining` (Catkin deep miner): feet planted wide, his big body squared, the pickaxe held angled across his front in both paws like a barrier, ears flat, a calm hard stare to the right
+- `cooking` (Catkin camp cook): feet apart, the filleting knife held upright before his scarred face, the board with the fish under his arm, the humming stopped, a cold stare right
+- `crafting` (Catkin tinker bruiser): feet planted, the hand drill held up at chest height like a pistol aimed right, cranking it once, eyes narrowed, the grin gone
+- `tailoring` (Catkin flirting tailor): feet apart, the silver shears snapped open at chest height with the blades pointed right, the smirk gone cold, eyes narrowed
+- `survival` (Catkin stray ranger): kneeling on one knee, the hunting bow upright in his left paw, the skinning knife drawn in his right, ears back, a suspicious squint to the right
+- `artistry` (Catkin starstruck bard): feet apart and side-on, the fiddle bow pointed right like a blade, the fiddle held back at his hip, the grin gone, eyes narrowed
+- `negotiation` (Catkin market crier): feet apart, the merchant's scales held out level at chest height, weighing toward the right with narrowed eyes, the hand bell silent at his hip
+- `leadership` (Catkin mercenary captain): feet apart, one paw raised palm-out at shoulder height in a halt, the other paw on the grip of the longsword planted point-down beside him, jaw set, glaring right
+- `intimidation` (Catkin debt collector): feet planted wide, the spiked cudgel held head-up before his chest, slowly slapping its haft into his gloved palm, a cold flat stare to the right
+- `lore` (Catkin bookish scholar): feet apart, the heavy tome held up open at chest height facing right, one claw stabbed at an error on the page, glaring over his spectacles
+- `smithing` (Catkin village smith): feet planted wide, the forge hammer and the tongs gripped together upright before his chest, the dopey grin gone, a hard stare to the right
+- `roguery` (Catkin gang boss): feet apart, the brass-knuckled fist and the long dirk crossed at the wrists before his chest, eyes narrowed to the right, the smirk gone
+- `animal-handling` (Catkin trail drover): feet apart, the whip's lash pulled taut between both fists at chest height, the squint gone hard to the right
+- `doctor` (Catkin field surgeon): feet apart, the bone saw held upright beside his face, the gut thread snapped taut between his other paw and his teeth, eyes sharp and narrowed to the right
+- `alchemy` (Catkin guild-expelled alchemist): feet apart, arms folded with the green flask in one paw, the recipe book under his arm, a cold sneer down his flat nose to the right
+
+## victory
+
+- `two-handed-heavy` (Catkin hammer sergeant): standing with his feet wide, the warhammer planted head-down beside his boot with one hand on the haft, tossing a two-finger salute off his brow to the right, a big crinkle-eyed grin
+- `two-handed-graceful` (Catkin nodachi drifter): standing with his feet together, the nodachi pointing down at his side after one snap of the wrist to flick it clean, eyes shut, not even looking
+- `polearm` (Catkin literal lancer): heels together and back straight, a crisp salute at his brow, the halberd at order arms beside his right boot, the wide eyes still dead-serious
+- `weapon-and-shield` (Catkin banner shield): standing with his feet apart, the broadsword in one paw, plucking one broken arrow out of the kite shield's face with the other, a calm look
+- `dual-wield` (Catkin sai rogue): standing with his feet crossed, tossing the lifted purse up and catching it at chest height, both sai tucked in his belt, a crooked one-fang grin
+- `single-weapon` (Catkin rapier duelist): a courtly bow from the waist with one heel drawn back, a paw over his heart, the rapier held low out to the side, eyes up and smiling
+- `unarmed` (Catkin fairground strongman): standing with his feet wide, one wrapped paw cupped behind his ear for the boos, the other fist on his hip, the prize belt round his waist, sneering
+- `natural-weapons` (Catkin feral raider): standing on wide-planted feet, head tipped back in a deep rumbling purr, eyes shut, one clawed hand flexed up beside his grinning face
+- `unorthodox-melee` (Catkin frying-pan brawler): standing with his feet apart, holding the frying pan up beside his face and checking his grin in its shiny bottom, the other paw on his round belly
+- `bow` (Catkin rooftop archer): feet apart, blowing a kiss from his fingertips with a wink, the longbow held upright at his side in his other paw
+- `crossbow` (Catkin pavise arbalester): heels together beside the planted pavise, the crossbow held upright at his side, one stern approving nod with eyes closed, purring
+- `throwing` (Catkin river knife-thrower): feet apart, holding up one throwing knife with a tiny river fish wriggling on its point at chest height, laughing, the knife cord at his hips
+- `firearm` (Catkin lion hand-cannoneer): feet apart, one paw on his heart, the other raising the hand cannon muzzle-up at shoulder height in a toast, mouth open in a grand speech
+- `unorthodox-ranged` (Catkin blowpipe stalker): standing with his ankles crossed, the blowpipe upright at his side, twirling one feathered dart between his claws at chest height, a cold smirk
+- `fire-magic` (Catkin pyromancer): feet apart, arms folded with the fire tome tucked under one, muzzle turned up and aside with a 'hmph', cheeks flushed
+- `frost-magic` (Catkin drowsy frost mage): feet apart, a huge yawn behind one paw, the crystal wand dangling from the other, eyes watering
+- `lightning-magic` (Catkin storm-caller): feet apart, the oak staff planted upright beside him, both fists pumped at chest height, eyes shining, a little leftover spark popping on his nose
+- `dark-magic` (Catkin void cultist): feet together, both paws pressed together in prayer at his chest, the black tome hanging from its chain at his belt, eyes closed in rapture, a blissful grin
+- `elemental-magic` (Catkin storm-and-ember spellslinger): a little hop with both knees tucked, a tiny firework of fire, frost and lightning popping above his palm at head height, a huge grin
+- `blood-magic` (Catkin blood priest): feet apart, eyes half-lidded, running the flat of the bronze knife slowly past his tongue, purring
+- `unorthodox-magic` (Catkin tarot card-reader): feet apart, one glowing tarot card held up between two claws beside his face, eyes closed, a lucky smug grin
+- `fae` (Catkin nine-lives trickster): feet crossed, one claw held to his grinning lips in a 'shh', a wink, his outline fading a little at the edges in violet sparkles
+- `holy` (Catkin sun priest): feet together, the golden staff upright in one paw, giving a small shy wave at chest height with the other, blushing under the fur
+- `spirit-nature` (Catkin lion-spirit shaman): feet apart, the carved staff upright in one paw, the other paw on the head of the golden spirit lion as it roars beside him, a rumbling laugh
+- `faith` (Catkin scripture ascetic): feet together, a small bow over the prayer wheel held between his pressed palms, eyes closed, serene
+- `draconic` (Catkin dragon-souled brawler): feet apart, a bored shrug with both palms up at chest height, the dragon spirit curled sulkily round his neck, a 'too easy' scowl
+- `animal-companion` (Catkin beast-pit survivor): feet apart, the coiled whip tapped against his palm, a cool appraising smirk, the tiger sitting up proudly at his side
+- `unorthodox-spirit` (Catkin spirit-lantern keeper): feet apart, the paper lantern lifted to chest height on its pole, tiny ghost cats swirling round it, a soft smile
+- `nature` (Catkin wild druid): feet apart, the oak staff planted upright beside him, eyes closed, a small sprout of leaves blooming at its foot
+- `athletics` (Catkin hill racer): hopping on one foot, both arms up at head height cheering, the splitting axe in one paw, a big delighted grin
+- `mining` (Catkin deep miner): feet apart, the pickaxe planted head-down beside him, wiping his brow with the back of his paw, a kind relieved smile, the brass lantern at his belt
+- `cooking` (Catkin camp cook): feet apart, holding up the whole fish by its tail, the filleting knife and the board in his other paw, a small proud humming smile
+- `crafting` (Catkin tinker bruiser): feet apart, a big thumbs-up at chest height with a beaming grin, the hand drill in his other hand
+- `tailoring` (Catkin flirting tailor): feet crossed, snipping the silver shears twice at the air beside his face with a wink
+- `survival` (Catkin stray ranger): feet apart, the hunting bow in one paw, brushing dust off his shoulder with the back of the other, a grumpy 'hmph'
+- `artistry` (Catkin starstruck bard): feet apart, the fiddle tucked under one arm, the fiddle bow raised in a flourish at head height, a starry-eyed grin
+- `negotiation` (Catkin market crier): feet apart, ringing the brass hand bell beside his ear, the scales in his other paw, mouth open shouting a bargain
+- `leadership` (Catkin mercenary captain): front foot forward, the longsword planted point-down beside him, one fist pumped at shoulder height, mouth wide in a roared 'follow me!'
+- `intimidation` (Catkin debt collector): feet apart, the spiked cudgel resting head-down by his boot, tilting his head to crack his neck, a thin smile
+- `lore` (Catkin bookish scholar): feet apart, snapping the heavy tome shut in one paw, pushing up his spectacles with a claw of the other, a smug look
+- `smithing` (Catkin village smith): feet apart, the glowing heart-shaped horseshoe held up in the tongs beside his beaming face, the forge hammer hanging from his other fist
+- `roguery` (Catkin gang boss): feet apart, a two-finger salute off his cap brim with a cocky smirk, the dirk held low in his other paw
+- `animal-handling` (Catkin trail drover): feet apart, both thumbs hooked in his belt, the coiled whip hanging at his hip, a slow, weary nod
+- `doctor` (Catkin field surgeon): feet apart, holding the bone saw up beside his face, cackling with a manic grin, the satchel at his hip
+- `alchemy` (Catkin guild-expelled alchemist): feet apart, the green flask and the recipe book tucked under one arm, a slow sarcastic clap at chest height, the nose raised
+
+## leisure
+
+- `two-handed-heavy` (Catkin hammer sergeant): standing with his feet apart, the warhammer leaning upright against his leg, swatting at one feather dangling on a string from his other hand, ears perked, laughing
+- `two-handed-graceful` (Catkin nodachi drifter): sitting with one knee up, a long stalk of grass between his teeth, watching one butterfly perched on his raised finger, the nodachi leaning upright against his knee
+- `polearm` (Catkin literal lancer): standing with his feet together, the halberd leaning upright against his arm, reading one small rulebook held open in both paws, lips moving as he memorises it
+- `weapon-and-shield` (Catkin banner shield): sitting on his heels, weaving one small straw charm between his big paws, the broadsword and the kite shield laid on the ground beside him
+- `dual-wield` (Catkin sai rogue): standing with one hip out, both sai tucked in his belt, swinging one stolen silver pocket watch on its chain at chest height, eyes following it, a sly grin
+- `single-weapon` (Catkin rapier duelist): standing with his heels together, holding one red rose under his nose, eyes closed and smiling, the rapier sheathed on the baldric at his hip
+- `unarmed` (Catkin fairground strongman): standing with his feet apart, the lemon-yellow prize belt held up in both paws at chest height, breathing on its big buckle and polishing it with a thumb, grinning at his reflection
+- `natural-weapons` (Catkin feral raider): standing with his feet apart in a long lazy cat stretch, arms stretched up to the top of his head, back arched, eyes shut, tail curled up
+- `unorthodox-melee` (Catkin frying-pan brawler): sitting on his heels, reading one well-worn recipe card in his grandmother's hand, a soft smile, the frying pan laid beside his knee
+- `bow` (Catkin rooftop archer): standing with one hip out, carving one more notch into the longbow's grip with a small knife, a smug grin
+- `crossbow` (Catkin pavise arbalester): sitting on the tall pavise laid flat, back straight and boots together, the crossbow beside him, turning one small wooden puzzle box in both paws, brows knit
+- `throwing` (Catkin river knife-thrower): sitting with his knees drawn up, a short cane fishing rod held upright in both paws, the line hanging, chattering away to himself, the knife cord at his hips
+- `firearm` (Catkin lion hand-cannoneer): standing with one hip out, combing his golden mane with one big comb, eyes half-closed in pride, the hand cannon leaning upright against his leg
+- `unorthodox-ranged` (Catkin blowpipe stalker): standing with his ankles crossed, the blowpipe leaning upright against his arm, watching one beetle crawl across his open palm with a cold little smile
+- `fire-magic` (Catkin pyromancer): sitting on his heels, toasting one marshmallow on a stick over a small flame on his fingertip, scowling as if he hates it, the fire tome beside his knee
+- `frost-magic` (Catkin drowsy frost mage): lying curled on his side, knees drawn up, head pillowed on one arm, sculpting one tiny ice cat by his nose with the crystal wand, sleepy-eyed
+- `lightning-magic` (Catkin storm-caller): kneeling on one knee, the oak staff upright in his other paw, holding one small glass jar at eye level with a tiny spark buzzing inside like a firefly, wide-eyed
+- `dark-magic` (Catkin void cultist): standing with his feet apart, counting gold coins from the fat purse into his open palm, humming a hymn, the black tome chained at his hip
+- `elemental-magic` (Catkin storm-and-ember spellslinger): standing with his feet apart, batting at one drifting soap bubble at head height with an open paw, eyes huge, his tail lashing
+- `blood-magic` (Catkin blood priest): sitting with one knee up, painting his claws dark red with a tiny brush, one small bottle between two fingers, the bronze knife stuck point-down in the ground beside him
+- `unorthodox-magic` (Catkin tarot card-reader): sitting slouched with his legs stretched out and crossed at the ankle, smugly shuffling the tarot cards in a long arching riffle between his paws, eyes half-lidded
+- `fae` (Catkin nine-lives trickster): sitting cross-legged, a cat's cradle of string stretched between his claws at chest height, grinning at the knot he made
+- `holy` (Catkin sun priest): sitting on his heels, the golden staff laid beside him, holding one small potted sunflower in both paws, smiling shyly down at it
+- `spirit-nature` (Catkin lion-spirit shaman): sitting with one knee up, whittling one small wooden lion figure with a little knife, the golden spirit lion dozing at his feet, the carved staff laid beside him
+- `faith` (Catkin scripture ascetic): sitting on his heels, folding one paper crane on his knee, the prayer wheel set beside him, a tiny serene smile
+- `draconic` (Catkin dragon-souled brawler): standing side-on with his feet apart, flicking one flat stone sidearm to skip it, a bored look, the dragon brand glowing dully on his chest
+- `animal-companion` (Catkin beast-pit survivor): crouched on his heels, scratching the big tiger under the chin as it leans into his paw, a rare soft look, the coiled whip hanging at his belt
+- `unorthodox-spirit` (Catkin spirit-lantern keeper): sitting on his heels, the lantern pole upright beside him, one tiny ghost cat batting at his raised fingertip, a faraway smile
+- `nature` (Catkin wild druid): sitting cross-legged, weaving one flower crown in his lap, a few stems by his knee, the oak staff laid on the ground beside him
+- `athletics` (Catkin hill racer): standing with his feet apart, a folded map held open in both paws, one finger tracing a route over the next hill, eyes shining, the splitting axe leaning upright against his leg
+- `mining` (Catkin deep miner): sitting on his heels, the pickaxe laid beside him, carving one tiny wooden pony with a small knife, the brass lantern glowing at his belt, a tender smile
+- `cooking` (Catkin camp cook): sitting cross-legged, the fish board on his knee, carving a tiny bird from one carrot with the filleting knife, humming a lullaby
+- `crafting` (Catkin tinker bruiser): sitting with his legs stretched out, the hand drill beside him, playing one small harmonica cupped in both paws, eyes closed, grinning
+- `tailoring` (Catkin flirting tailor): standing with one hip out, dabbing one drop of perfume from a tiny bottle behind his ear, eyes closed, the silver shears tucked into his tape-measure sash
+- `survival` (Catkin stray ranger): standing with his ankles crossed, the hunting bow leaning upright against his leg, one long-stemmed pipe at his muzzle, a smoke ring drifting up, grumbling
+- `artistry` (Catkin starstruck bard): sitting on his heels, scribbling a new ballad verse on one sheet of paper with a quill, the fiddle beside his knee, glancing up starry-eyed
+- `negotiation` (Catkin market crier): standing with his feet apart, juggling three oranges in an arc at chest height, laughing, the hand bell and the scales hanging at his belt
+- `leadership` (Catkin mercenary captain): standing with one foot forward, one brass spyglass held to his eye, the other paw shading his brow, the longsword leaning upright against his leg
+- `intimidation` (Catkin debt collector): sitting cross-legged, flicking the beads of one small abacus on his knee with a claw, a thin smile, the spiked cudgel laid beside him
+- `lore` (Catkin bookish scholar): sitting cross-legged, the heavy tome beside him, turning one carved chess piece in his fingers, his chin on his other fist, deep in thought
+- `smithing` (Catkin village smith): standing with his feet apart, blowing on one dandelion puff, the seeds drifting, a dopey grin, the forge hammer and tongs leaning upright against his leg
+- `roguery` (Catkin gang boss): standing with his ankles crossed, spinning the ring of stolen keys round one claw at chest height, the dirk in his belt, a lazy smirk
+- `animal-handling` (Catkin trail drover): sitting with one knee up, playing a slow tune on one small harmonica, eyes shut, the coiled whip hanging at his belt
+- `doctor` (Catkin field surgeon): standing with his feet apart, playing a cup-and-ball toy at manic speed at chest height, the bone saw hanging at his belt, eyes locked on the ball
+- `alchemy` (Catkin guild-expelled alchemist): standing with one hip out, admiring himself in one hand mirror and smoothing his fluffy ruff, the green flask hanging at his belt, the recipe book under his arm
+
+## rest
+
+- `two-handed-heavy` (Catkin hammer sergeant): sitting on the ground with one leg stretched out and the other knee hugged to his chest, the warhammer laid on the ground beside him (A: a huge fanged yawn; B: blinking slowly, a crinkle-eyed grin)
+- `two-handed-graceful` (Catkin nodachi drifter): sitting on the ground with his knees drawn up, the nodachi standing upright between his knees, both arms hugging its hilt, dozing (A: head bowed onto his arms, eyes shut; B: one ear twitching, one gold eye cracked open)
+- `polearm` (Catkin literal lancer): kneeling on his heels with his back perfectly straight, paws flat on his thighs, the halberd laid on the ground beside him (A: eyes closed, a deep breath in; B: a slow breath out, the shoulders dropping)
+- `weapon-and-shield` (Catkin banner shield): sitting on the kite shield laid flat, knees apart and boots planted, the broadsword laid beside him, drinking from one big mug of warm milk held in both paws (A: a small careful sip; B: the mug lowered, a white milk moustache on his muzzle)
+- `dual-wield` (Catkin sai rogue): sitting on his heels with one elbow on his knee and his chin in his paw, both sai tucked in his belt (A: a huge fanged yawn; B: mouth shut, eyes half-lidded and smug)
+- `single-weapon` (Catkin rapier duelist): sitting with one knee up and his forearm draped over it, the rapier sheathed at his hip, the white dueling glove dangling from his paw (A: eyes closed, a slow purr; B: one eye opened, a gracious smile)
+- `unarmed` (Catkin fairground strongman): sitting on the ground with his legs spread and his forearms on his knees, the prize belt round his waist, catching his breath (A: the head tipped back, mouth open, chest heaving; B: the head lowered, wiping his brow with a wrapped forearm)
+- `natural-weapons` (Catkin feral raider): curled up on his side on the ground, knees drawn in, his tail wrapped around his feet, dozing (A: eyes shut, the chest rising in a slow purr; B: one ear flicking, the tail tip twitching)
+- `unorthodox-melee` (Catkin frying-pan brawler): sitting on the ground with his legs out, the frying pan resting in his lap, leaning back after a big meal (A: patting his round belly, eyes closed in bliss; B: a small polite burp behind his paw)
+- `bow` (Catkin rooftop archer): sitting on the ground with one knee up, the longbow leaning upright against his knee, eating one ripe peach (A: a big juicy bite; B: chewing, a smug lopsided grin)
+- `crossbow` (Catkin pavise arbalester): sitting on the ground with his knees up and his back against the pavise planted behind him, the crossbow across his lap, holding one hardtack biscuit (A: tapping the biscuit on his knee, clonk; B: biting it with a stern grimace)
+- `throwing` (Catkin river knife-thrower): crouched in a deep squat with his knees wide, the knife cord at his hips, eating noodles from one bowl held at his chin with chopsticks (A: a big tangle of noodles lifted to his mouth; B: slurping, cheeks full and happy)
+- `firearm` (Catkin lion hand-cannoneer): sitting on the ground with one knee up, the hand cannon laid beside him, gnawing one big beef rib held in both paws (A: tearing a bite off the rib; B: chewing, a rumbling satisfied grin)
+- `unorthodox-ranged` (Catkin blowpipe stalker): squatting on his heels, the blowpipe leaning upright beside him, chewing on one long stalk of sugarcane (A: biting down on the sugarcane; B: chewing slowly, eyes narrowed)
+- `fire-magic` (Catkin pyromancer): sitting with his knees drawn up and his arms folded on them, chin sunk on his arms, the fire tome beside his boots, sulking his way into a doze (A: scowling with his eyes shut; B: the chin sunk deeper, a small snore)
+- `frost-magic` (Catkin drowsy frost mage): sitting with his knees drawn up and his long tail wrapped round them like a scarf, chin on his knees, the crystal wand tucked under his arm, dozing (A: eyes shut, a snore bubble at his nose; B: the bubble popped, one eye cracked open)
+- `lightning-magic` (Catkin storm-caller): sitting on the ground with his legs folded to one side, the oak staff leaning upright against him, eating one sticky honey bun (A: a big bite of the bun; B: chewing happily, his fur still sticking up)
+- `dark-magic` (Catkin void cultist): sitting cross-legged on the ground, the black tome closed in his lap, sipping from one small cup of black coffee (A: a slow sip; B: the cup lowered, eyes closed, a contented sigh)
+- `elemental-magic` (Catkin storm-and-ember spellslinger): sitting on the ground with one knee up, his other foot bouncing restlessly, eating one big slice of watermelon held in both paws (A: a huge bite of the watermelon; B: cheeks bulging, chewing fast)
+- `blood-magic` (Catkin blood priest): curled up on his side with his knees drawn in and his tail wrapped over his nose, the bronze knife laid by his paws, napping (A: asleep, the tail tip twitching; B: one eye opened, a lazy cruel smile)
+- `unorthodox-magic` (Catkin tarot card-reader): sitting on his heels like a loaf, paws tucked into his lap on the stacked tarot cards, his fluffy tail wrapped round him (A: eyes shut, purring; B: one eye cracked open, smug)
+- `fae` (Catkin nine-lives trickster): sitting on the ground with his knees up, the pocket watch on its chain dangling from one paw, counting his remaining lives on the claws of the other (A: claws held up, counting, brows raised; B: one claw folded down, a sheepish grin)
+- `holy` (Catkin sun priest): kneeling on both knees, the golden staff standing upright in one paw, the other paw on his chest, praying quietly (A: eyes closed, lips moving; B: a small bow of the head, a soft smile)
+- `spirit-nature` (Catkin lion-spirit shaman): sprawled back against the waist-high golden spirit lion lying curled behind him, his knees bent, the carved staff leaning upright against his shoulder, both dozing (A: his paw resting in the lion's mane, eyes closed; B: his head tipped back into the mane, a rumbling snore)
+- `faith` (Catkin scripture ascetic): standing on one wrapped foot with the other sole pressed to his inner knee, balancing, the prayer wheel turning slowly in one paw at his chest, eyes closed (A: eyes closed, a slow breath in; B: the wheel slowing, his ears settling)
+- `draconic` (Catkin dragon-souled brawler): sitting leaned back on one paw with his legs stretched out wide, eating one huge meat-and-cheese sandwich held in the other paw, the brand glowing softly on his chest (A: a huge bite; B: chewing, the scowl gone for once)
+- `animal-companion` (Catkin beast-pit survivor): sitting with his knees apart and his forearms on them, the coiled whip at his belt, head hanging, catching his breath, the big tiger lying beside him licking his ear (A: head down, panting; B: pushing the tiger's muzzle off his ear, a scowl)
+- `unorthodox-spirit` (Catkin spirit-lantern keeper): sitting on his heels, the paper lantern set on the ground before him with its pole laid beside it, warming his paws over its glow (A: paws held to the glow, eyes closed; B: a long, contented sigh)
+- `nature` (Catkin wild druid): sitting with his knees up, the oak staff leaning upright beside him, eating one ripe purple plum (A: a slow bite of the plum; B: chewing, eyes closed, at peace)
+- `athletics` (Catkin hill racer): sitting on the ground with his legs stretched out, the splitting axe laid beside him, gulping water from one waterskin (A: the waterskin tipped up, gulping; B: the waterskin lowered, panting happily)
+- `mining` (Catkin deep miner): lying curled on his side, his head pillowed on one arm, the pickaxe laid beside him, the brass lantern dimmed at his belt (A: asleep, his round belly rising; B: a sleepy purr, one ear twitching)
+- `cooking` (Catkin camp cook): sitting on his heels, the fish board and knife set beside him, sipping from one steaming bowl of broth held in both paws (A: a slow sip; B: a warm sigh, eyes closed)
+- `crafting` (Catkin tinker bruiser): standing with his feet apart, both paws on his lower back, stretching, the hand drill hung on his tool belt (A: leaning back, a groan; B: upright again, a beaming grin)
+- `tailoring` (Catkin flirting tailor): sitting with his legs folded to one side, the silver shears beside him, nibbling one big strawberry (A: a dainty bite; B: a satisfied hum, eyes half-lidded)
+- `survival` (Catkin stray ranger): sitting cross-legged, the hunting bow laid beside him, eating roasted chestnuts from one small paper cone (A: cracking a chestnut open with his claws; B: chewing, grumbling contentedly)
+- `artistry` (Catkin starstruck bard): sitting cross-legged, the fiddle in his lap, sipping honey-lemon tea from one small cup to rest his voice (A: a slow sip; B: humming softly, eyes closed)
+- `negotiation` (Catkin market crier): sitting with his legs stretched out wide, the hand bell and the scales beside him, munching one big pretzel (A: a big bite of the pretzel; B: chewing, waving the pretzel cheerfully)
+- `leadership` (Catkin mercenary captain): sitting on the ground with one knee up, the longsword planted upright beside him with one arm hooked over its crossguard, catching his breath (A: the head tipped back, panting; B: a big grin, wiping his brow)
+- `intimidation` (Catkin debt collector): sitting on his heels with his knees apart, the spiked cudgel laid beside him, sipping from one small cup of sake (A: a small sip; B: a thin, satisfied exhale, eyes half-shut)
+- `lore` (Catkin bookish scholar): kneeling upright on his heels with the heavy tome open across his thighs and the quill in his paw, dozing over the page (A: the head nodding forward, the spectacles slipping; B: jerking awake, pushing the spectacles back up)
+- `smithing` (Catkin village smith): sitting sideways with his legs folded to one side, the forge hammer and the tongs laid beside him, eating one big rice ball held in both paws (A: a big bite; B: cheeks full, beaming)
+- `roguery` (Catkin gang boss): squatting on his heels, the dirk tucked in his belt, eating one skewer of grilled meat (A: biting a chunk off the skewer; B: chewing with a grin)
+- `animal-handling` (Catkin trail drover): sitting with one knee up, the coiled whip beside him, eating beans from one small tin with a spoon (A: a spoonful to his mouth; B: chewing, a weary sigh)
+- `doctor` (Catkin field surgeon): sitting with his knees up, the bone saw and the satchel beside him, scarfing down one buttered roll (A: a huge bite; B: cheeks stuffed, eyes already darting back to work)
+- `alchemy` (Catkin guild-expelled alchemist): sitting with his legs crossed at the knee, the green flask and the recipe book beside him, sipping from one glass of fizzing green tonic (A: a delicate sip; B: a satisfied sniff, the nose raised)
+
+## work
+
+- `two-handed-heavy` (Catkin hammer sergeant): [Leadership] standing with his feet apart, the warhammer planted head-down beside him, clapping his hands to count a drill cadence, mouth open shouting the count (A: hands apart at chest height, mouth open on the count; B: hands clapped together, eyes crinkled in a grin)
+- `two-handed-graceful` (Catkin nodachi drifter): [Survival] crouched on his heels, setting a wire snare on a small stake at his feet, the nodachi laid on the ground beside him (A: pulling the wire loop open with two claws; B: pressing the stake into the ground, unbothered)
+- `polearm` (Catkin literal lancer): [Athletics] running in place with high knees, the halberd standing upright beside him, arms pumping at his sides, counting aloud with a straight face (A: the right knee lifted to his waist; B: the left knee lifted, the right foot down)
+- `weapon-and-shield` (Catkin banner shield): [Crafting] sitting on his heels, the kite shield laid face-down across his knees, mending its leather arm strap with an awl and waxed thread, the broadsword laid beside him (A: the awl pushed through the strap; B: the waxed thread pulled tight)
+- `dual-wield` (Catkin sai rogue): [Roguery] crouched on his heels, picking a small padlock held in one paw with two thin picks, both sai tucked in his belt (A: the picks wiggling in the keyhole, one ear cocked to listen; B: the shackle popped open, a sly grin)
+- `single-weapon` (Catkin rapier duelist): [Negotiation] standing with his feet apart, the rapier sheathed at his hip, pressing his signet ring into a blob of red wax on one folded letter held in his other paw (A: the ring poised over the wax; B: the ring pressed down, a gracious smile)
+- `unarmed` (Catkin fairground strongman): [Athletics] feet planted wide, deadlifting one big round stone up to his chest in both arms, the prize belt round his waist (A: squatting low, both arms wrapped round the stone at his feet; B: standing up with the stone hugged to his chest, roaring)
+- `natural-weapons` (Catkin feral raider): [Survival] crouched on his heels, sharpening one wooden stake with his claws, shavings flying (A: one claw drawn down the stake; B: the point held up and checked, a silent grin)
+- `unorthodox-melee` (Catkin frying-pan brawler): [Cooking] standing with his feet apart, flipping one pancake in the frying pan held out at waist height in one paw (A: the pan jerked up, the pancake flipping mid-air at chest height; B: the pancake landed back in the pan, a pleased grin)
+- `bow` (Catkin rooftop archer): [Artistry] standing with one hip out, the longbow upright beside him, writing one ribbon note on a slip of paper against his forearm with a stub of charcoal (A: writing, a hungry grin; B: rolling the note round an arrow shaft, a wink)
+- `crossbow` (Catkin pavise arbalester): [Leadership] standing with his feet apart, the pavise planted beside him with the crossbow propped against it, blowing one brass whistle, one arm flung out pointing right (A: the whistle at his muzzle, cheeks puffed; B: the arm snapped out pointing right, barking an order)
+- `throwing` (Catkin river knife-thrower): [Cooking] crouched on his heels, turning one fish on a stick over a small campfire at his feet, a throwing knife tucked in the cord at his hip (A: the fish held over the flames; B: the fish turned and sniffed, a happy grin)
+- `firearm` (Catkin lion hand-cannoneer): [Alchemy] kneeling on one knee, grinding black powder in a small stone mortar with a pestle, the hand cannon laid on the ground beside him (A: the pestle pressed down and turned; B: a pinch held up to his nose, about to sneeze)
+- `unorthodox-ranged` (Catkin blowpipe stalker): [Alchemy] sitting on his heels, dipping darts one by one into a small clay pot of purple poison, the blowpipe laid on the ground beside him (A: a dart dipped into the pot; B: the dart lifted and inspected, a purple drop on its tip)
+- `fire-magic` (Catkin pyromancer): [Doctor] kneeling on one knee, heating a small knife blade in a flame on his palm to clean it, the fire tome laid on the ground beside him (A: the blade held in the flame; B: the glowing blade lifted and inspected, a grumpy frown)
+- `frost-magic` (Catkin drowsy frost mage): [Survival] crouched on his heels beside one small wooden bucket, freezing its water into a block with the tip of the crystal wand (A: the wand dipped in, frost spreading over the water; B: the ice block lifted out, a sleepy nod)
+- `lightning-magic` (Catkin storm-caller): [Smithing] kneeling by a small anvil at his knee, holding a small iron blade on it with tongs and heating it red-hot with a crackle from the oak staff's crystal (A: the staff's crystal touching the blade, a crackle of lightning; B: the blade glowing red-hot, an excited grin)
+- `dark-magic` (Catkin void cultist): [Lore] standing with his feet apart, the black tome open on his forearm, tracing a line of glowing script down the page with one claw, lips moving (A: the claw at the top of the page; B: the claw at the bottom, eyes wide with revelation)
+- `elemental-magic` (Catkin storm-and-ember spellslinger): [Artistry] standing with his feet apart, drawing a glowing picture of a cat in the air in front of his chest with one sparking fingertip (A: the fingertip drawing a glowing line; B: the glowing picture finished, a proud grin)
+- `blood-magic` (Catkin blood priest): [Intimidation] standing with his feet apart, slowly tapping the flat of the bronze knife against his open palm, crimson threads curling, purring a threat (A: the knife lifted above his palm; B: the flat tapped down, a cruel smile)
+- `unorthodox-magic` (Catkin tarot card-reader): [Roguery] standing with his feet apart, sliding one tarot card up his sleeve with a sleepy smirk while the other paw fans the rest of the cards (A: the card held between two claws by his wrist; B: the card gone up the sleeve, an innocent look)
+- `fae` (Catkin nine-lives trickster): [Roguery] standing with his feet apart, walking one silver coin across the knuckles of a paw at chest height, about to make it vanish (A: the coin rolling over his knuckles; B: the paw open and empty, a sparkle where the coin was, a wide grin)
+- `holy` (Catkin sun priest): [Doctor] kneeling on one knee, mixing a salve in one small clay jar with two fingers, the golden staff laid on the ground beside him (A: two fingers stirring the salve; B: sniffing the salve, a shy satisfied nod)
+- `spirit-nature` (Catkin lion-spirit shaman): [Leadership] standing with his feet apart, the carved staff upright in one paw, giving a rallying speech with the other paw, the golden spirit lion sitting proudly at his side (A: the paw pressed to his chest, rumbling; B: the paw held out open, a warm roar)
+- `faith` (Catkin scripture ascetic): [Lore] kneeling on his heels, brushing one sutra character onto a long paper strip laid across his knee, the prayer wheel set beside him (A: the brush touching the paper; B: the stroke finished, the brush lifted, eyes calm)
+- `draconic` (Catkin dragon-souled brawler): [Cooking] crouched on his heels over one small iron pot, stirring it with a wooden ladle, the dragon brand glowing on his chest to keep it hot (A: the ladle stirring round the pot; B: a taste from the ladle, a grudging nod)
+- `animal-companion` (Catkin beast-pit survivor): [Negotiation] standing with his feet apart, biting one gold coin to test it, the coiled whip at his belt, the tiger sitting beside him watching (A: the coin between his fangs; B: the coin held up, an appraising squint)
+- `unorthodox-spirit` (Catkin spirit-lantern keeper): [Crafting] sitting cross-legged, pasting one sheet of paper onto a small bamboo lantern frame with a brush, his own lantern pole laid beside him (A: the brush sweeping paste on the frame; B: the paper smoothed on, a quiet nod)
+- `nature` (Catkin wild druid): [Nature] kneeling on one knee, cupping one small seedling in the soil by his knee with both paws, coaxing it with green light, the oak staff laid beside him (A: paws cupped round the seedling, glowing; B: the seedling sprung up taller with a new leaf)
+- `athletics` (Catkin hill racer): [Athletics] hopping side to side over one small stone at his feet, arms swinging, the splitting axe standing upright beside him (A: both feet landing left of the stone; B: both feet landing right of it, a grin)
+- `mining` (Catkin deep miner): [Mining] standing with his feet apart over one small rock at his feet, swinging the pickaxe down into it, the brass lantern glowing at his belt (A: the pickaxe raised to shoulder height; B: the pick struck into the rock, chips flying)
+- `cooking` (Catkin camp cook): [Cooking] standing with his feet apart, the wooden board held level on one forearm, filleting the whole fish on it with the long knife (A: the knife at the fish's head; B: the knife drawn down its length, a neat fillet lifting)
+- `crafting` (Catkin tinker bruiser): [Crafting] kneeling on one knee, boring a hole through one small plank held flat on his knee with the hand drill (A: cranking, wood curls rising; B: the bit through, blowing the dust off)
+- `tailoring` (Catkin flirting tailor): [Tailoring] standing with his feet apart, a length of orchid cloth draped over one forearm, cutting it with the long silver shears (A: the shears open at the cloth's edge; B: the shears snipped shut, a strip falling)
+- `survival` (Catkin stray ranger): [Survival] standing with his feet apart, the hunting bow slung on the ration pack, hefting one bundle of firewood tied with cord up onto his shoulder (A: the bundle heaved up to his chest; B: onto his shoulder, a grumble)
+- `artistry` (Catkin starstruck bard): [Artistry] standing with his feet apart, playing the gold-inlaid fiddle under his chin, the bow sweeping across the strings, swaying (A: the bow drawn out long; B: the bow pushed back in, eyes closed)
+- `negotiation` (Catkin market crier): [Negotiation] standing with his feet apart, holding up the merchant's scales and dropping one coin into a pan, the hand bell hanging at his belt (A: the coin dropping in; B: the scales tipping, a triumphant grin)
+- `leadership` (Catkin mercenary captain): [Leadership] standing with his feet apart, the longsword planted point-down beside him, smacking one fist into his open palm, roaring an order (A: the fist drawn back, mouth open; B: the fist smacked into the palm, roaring)
+- `intimidation` (Catkin debt collector): [Intimidation] standing with his feet apart, the ledger open on its chain in one paw, underlining a name with a hard stroke of a claw, the cudgel tucked under his arm (A: the claw resting on the name; B: the line drawn hard, looking up with a thin smile)
+- `lore` (Catkin bookish scholar): [Lore] sitting cross-legged with the heavy tome open on his knees, writing corrections in its margin with the quill (A: the quill scratching a line; B: the quill lifted, a stern, satisfied nod)
+- `smithing` (Catkin village smith): [Smithing] standing with his feet apart over a small anvil at his feet, holding the horseshoe on it with the tongs and hammering it with the forge hammer (A: the forge hammer raised to shoulder height; B: the hammer struck down, sparks flying, the horseshoe bent a little heart-shaped)
+- `roguery` (Catkin gang boss): [Roguery] crouched on his heels, slitting one stolen coin purse open with the dirk, coins tipping into his other paw (A: the dirk's tip at the purse seam; B: coins spilling into his paw, a smirk)
+- `animal-handling` (Catkin trail drover): [Animal handling] kneeling on one knee, braiding the lead rope into a new halter in his paws, the coiled whip at his belt (A: pulling one strand over; B: the braid tugged tight)
+- `doctor` (Catkin field surgeon): [Doctor] sitting on his heels, threading the curved needle with gut thread held up to his eye, the bone saw and the satchel beside his knee (A: the thread at the needle's eye, squinting; B: the thread pulled through, a manic grin)
+- `alchemy` (Catkin guild-expelled alchemist): [Alchemy] standing with his feet apart, the recipe book open on his forearm, pouring a thin green stream from the flask into one small vial in his other paw (A: the flask tipped, a green stream pouring; B: the vial full and fizzing, a smug sneer)
+
+## hurt
+
+- `two-handed-heavy` (Catkin hammer sergeant): knocked back onto his rear foot, the warhammer held upright before him to block, wincing through a laugh, the dolman's frogging burst open over his hairy chest, the pelisse trim and a pant leg torn
+- `two-handed-graceful` (Catkin nodachi drifter): pushed back onto his rear foot, the nodachi held upright in front of him to block, one eye shut, the jinbaori ripped open off his furry chest, the scarf and a trouser leg torn
+- `polearm` (Catkin literal lancer): knocked back onto his rear foot, the halberd held upright in front of him to block, ears flat, the breastplate straps burst and hanging open off his furry chest, the burgonet knocked crooked, a trouser leg torn
+- `weapon-and-shield` (Catkin banner shield): staggered back onto his rear foot, braced behind the kite shield, the broadsword low, teeth gritted, the velvet coat of plates ripped open over his furry chest, the mail torn at one hip
+- `dual-wield` (Catkin sai rogue): stumbling back onto his rear foot, both sai crossed before his chest, one eye squeezed shut, the jerkin's laces ripped open over his furry chest, the silk scarf torn
+- `single-weapon` (Catkin rapier duelist): pushed back onto his rear foot, the rapier held upright before him to parry, wincing, the tabard and doublet ripped open over his furry chest, a breeches leg torn
+- `unarmed` (Catkin fairground strongman): knocked back onto his rear foot, both wrapped forearms raised to guard, a pained sneer, the hand and ankle wraps torn loose, the sash ripped, the prize belt still buckled round his waist
+- `natural-weapons` (Catkin feral raider): knocked down onto one knee, one clawed hand planted on the ground, the other raised to guard, ears flat, a pained snarl, his charm strings snapped and his bracer straps torn, the rope belt still tied
+- `unorthodox-melee` (Catkin frying-pan brawler): knocked back onto his rear foot, the frying pan held up before his face like a shield, wincing, the linen shirt burst open over his furry chest and belly, a trouser leg torn
+- `bow` (Catkin rooftop archer): stumbling back onto his rear foot, the longbow clutched upright to his chest, one eye shut, the jerkin's laces burst and the shirt ripped open over his furry chest, the cloak torn
+- `crossbow` (Catkin pavise arbalester): knocked back onto his rear foot beside the pavise, the crossbow clutched to his chest, teeth gritted, the breastplate straps snapped and the padded jack ripped open over his furry chest, a breeches leg torn
+- `throwing` (Catkin river knife-thrower): knocked back onto his rear foot, one forearm up to guard, a knife clutched in the other paw, yelping, one brace snapped, the knife cord torn, the waders ripped at the knee, the other brace still holding
+- `firearm` (Catkin lion hand-cannoneer): rocked back onto his rear foot, the hand cannon clutched to his chest, a pained roar, the gunner's jacket ripped off his furry chest at the seams, the bandolier snapped, a breeches leg torn
+- `unorthodox-ranged` (Catkin blowpipe stalker): knocked down onto one knee, the blowpipe clutched upright in one paw, a hiss, the dart pouch cord snapped and the painted arm bands torn, the loincloth still tied
+- `fire-magic` (Catkin pyromancer): knocked back onto his rear foot, the fire tome clutched to his chest, a forearm up, yelling, the battle-robe ripped open over his furry chest, the sash and a trouser leg torn
+- `frost-magic` (Catkin drowsy frost mage): knocked back onto his rear foot, the crystal wand clutched to his chest, eyes snapped wide awake, the long coat burst open at the buttons over his furry chest, the scarf and a sleeve torn
+- `lightning-magic` (Catkin storm-caller): knocked back onto his rear foot, the oak staff held upright before him, his fur frazzled and smoking, the battle suit's tunic burst open over his furry chest, the cape and a legging torn
+- `dark-magic` (Catkin void cultist): knocked back onto his rear foot, the black tome clutched to his chest, wide-eyed, the long coat ripped wide open over his furry chest, the gold chains snapped
+- `elemental-magic` (Catkin storm-and-ember spellslinger): knocked back onto his rear foot, both paws thrown up to guard, sparks scattering, ears flat, the robe ripped open off his furry chest, the bracer straps and a legging torn
+- `blood-magic` (Catkin blood priest): knocked back onto his rear foot, the bronze knife held up to guard, a hissing snarl, the leather harness straps snapped across his furry chest, a paw wrap torn loose, the loincloth still tied
+- `unorthodox-magic` (Catkin tarot card-reader): knocked back onto his rear foot, tarot cards scattering from his paw, ears flat, the waistcoat's buttons burst open over his furry chest and belly, the shawl torn
+- `fae` (Catkin nine-lives trickster): knocked back onto his rear foot, one forearm up, the grin cracking, the violet glamour flickering out, the waistcoat ripped off his furry chest, the watch chain snapped
+- `holy` (Catkin sun priest): knocked back onto his rear foot, the golden staff hugged upright before him, eyes squeezed shut, the grey wool robe ripped open over his furry chest, a wide sleeve torn
+- `spirit-nature` (Catkin lion-spirit shaman): knocked back onto his rear foot, the carved staff held upright to block, the golden spirit lion pressed against his leg, wincing, the ochre tunic burst open over his furry chest, the bead sash snapped
+- `faith` (Catkin scripture ascetic): knocked back onto his rear foot, the prayer wheel clutched to his chest, eyes opened in pain, the wrap tunic torn open over his furry chest, the prayer strips on one arm torn
+- `draconic` (Catkin dragon-souled brawler): knocked back onto his rear foot, both forearms raised, a sour snarl, the dragon spirit flickering out, his arm rings snapped, the rolled trousers torn at the knee, the rope belt still tied
+- `animal-companion` (Catkin beast-pit survivor): knocked back onto his rear foot, one forearm guard raised, the coiled whip clutched low, the tiger pressed against his leg, a snarl, the harness straps snapped across his furry chest, the kilt hem torn
+- `unorthodox-spirit` (Catkin spirit-lantern keeper): knocked back onto his rear foot, the lantern pole held upright before him, its glow flickering, wincing, the indigo robes ripped open over his furry chest, the rope belt frayed
+- `nature` (Catkin wild druid): knocked back onto his rear foot, the oak staff held upright to block, a grunt, the moss mantle torn off his furry chest and the bead strings snapped, the bark belt still tied
+- `athletics` (Catkin hill racer): knocked back onto his rear foot, the splitting axe held upright to block, ears flat, a yelp, the sash torn but still knotted, the wrist wraps and a trouser leg ripped
+- `mining` (Catkin deep miner): knocked back onto his rear foot, the pickaxe held upright before him, wincing, the hood-cape ripped, his crystal pouches torn open, a trouser leg torn, the wide belt still buckled
+- `cooking` (Catkin camp cook): knocked back onto his rear foot, the wooden board raised before him as a shield, the filleting knife low, wincing, the chef's coat burst open over his furry chest and belly, the apron torn
+- `crafting` (Catkin tinker bruiser): knocked back onto his rear foot, the hand drill clutched to his chest, wincing, the smock ripped open off his chest, gears spilling from a torn pocket, a pant leg torn
+- `tailoring` (Catkin flirting tailor): knocked back onto his rear foot, the shears held up before him, a scandalised gasp, the corset laces burst and the silk shirt ripped open over his furry chest, the tape measure torn
+- `survival` (Catkin stray ranger): knocked back onto his rear foot, the hunting bow clutched upright, a snarl, the buckskin vest ripped off his furry chest, the wolf pelt torn, the ration pack strap snapped
+- `artistry` (Catkin starstruck bard): knocked back onto his rear foot, the fiddle hugged to his chest, a gasp, the silk shirt ripped open over his furry chest, the gold sash and a pant leg torn
+- `negotiation` (Catkin market crier): knocked back onto his rear foot, the hand bell and the scales clutched to his chest, a yelp, the striped smock ripped open over his furry chest and belly, the coin apron torn, coins spilling
+- `leadership` (Catkin mercenary captain): knocked back onto his rear foot, the longsword held upright before him, roaring, the breastplate straps burst and the plate hanging open off his furry chest, the cape torn
+- `intimidation` (Catkin debt collector): knocked back onto his rear foot, the cudgel raised upright to block, teeth bared round the gold tooth, the brigandine coat's buckles burst open over his furry chest, the sash torn
+- `lore` (Catkin bookish scholar): knocked back onto his rear foot, the tome clutched to his chest, the spectacles knocked askew, the waistcoat buttons burst and the shirt ripped open over his furry chest, the gown torn
+- `smithing` (Catkin village smith): knocked back onto his rear foot, the hammer and the tongs held up crossed before him, wincing, the sweat towel and the gauntlet straps torn, the loin wrap still knotted at his hip
+- `roguery` (Catkin gang boss): knocked back onto his rear foot, the dirk held up to guard, a snarl, the knit jersey ripped open over his furry chest, one brace snapped, the cap knocked askew
+- `animal-handling` (Catkin trail drover): knocked back onto his rear foot, the coiled whip clutched low, a grunt, the work shirt's buttons burst open over his furry chest, the vest and the bandana torn
+- `doctor` (Catkin field surgeon): knocked back onto his rear foot, the bone saw held up to guard, a manic laugh through a wince, the coat and the oxblood shirt ripped open over his furry chest, the satchel strap torn
+- `alchemy` (Catkin guild-expelled alchemist): knocked back onto his rear foot, the green flask clutched to his chest, an offended gasp, the leather jerkin's buckles burst open over his furry chest, two sleeve vials cracked
+
+## shocked
+
+- `two-handed-heavy` (Catkin hammer sergeant): cartoonish shock: the eyes turned to big round white circles, a huge wobbly squiggle mouth, his cat ears shot straight up, a huge sweat drop
+- `two-handed-graceful` (Catkin nodachi drifter): frozen stiff: the eyes gone to two flat dots, the mouth a short flat line, one ear flicked back, a single sweat drop
+- `polearm` (Catkin literal lancer): frozen: the wide eyes going even wider and perfectly round, the mouth a tiny flat line, ears standing bolt upright, a single sweat drop
+- `weapon-and-shield` (Catkin banner shield): frozen stiff: the eyes wide and perfectly round, the mouth clamped shut, the whiskers rigid, a single big sweat drop sliding down his cheek
+- `dual-wield` (Catkin sai rogue): caught out: a gritted-teeth nervous grin, a sweat drop, the clear green eye darting to the side, ears flattened
+- `single-weapon` (Catkin rapier duelist): flustered: one paw pressed over his mouth, the blue eyes wide and shining, a small gasp, the hat plume quivering
+- `unarmed` (Catkin fairground strongman): cartoonish shock: tiny dot eyes, the jaw dropped long and slack, the mohawk standing stiff, vertical shock lines beside his head
+- `natural-weapons` (Catkin feral raider): cartoonish shock: the eyes turned to two tiny dots, the fur on his cheeks puffed out on end, a wavy squiggle mouth
+- `unorthodox-melee` (Catkin frying-pan brawler): cartoonish shock: the eyes turned to big white circles, the cheek fur puffed out, a wobbly squiggle mouth, a huge sweat drop
+- `bow` (Catkin rooftop archer): flustered: a deep blush under the fur, ears flattened, a nervous lopsided grin, a sweat drop
+- `crossbow` (Catkin pavise arbalester): indignant: brows shot up and together, the mouth open mid-shout, a cross-shaped vein mark under the hat brim, whiskers bristling straight out
+- `throwing` (Catkin river knife-thrower): cartoonish shock: a spit-take spray from his puffed cheeks, the eyes bugging huge, his round ears shot up
+- `firearm` (Catkin lion hand-cannoneer): indignant: the mane flared out, brows shot up, the mouth open in a roared 'HAH?!', a cross-shaped vein mark on his brow
+- `unorthodox-ranged` (Catkin blowpipe stalker): drained: his face fur gone pale with blue shadow lines down the brow, beads of sweat, the eyes wide and frozen
+- `fire-magic` (Catkin pyromancer): flustered: his face burning red, steam puffs from his ears, a wobbly line mouth, the eyes squeezed into arcs
+- `frost-magic` (Catkin drowsy frost mage): cartoonish shock: a small white ghost puff floating out of his open mouth, the eyes gone blank white
+- `lightning-magic` (Catkin storm-caller): cartoonish shock: his white hair and all his fur standing straight up with crackling static, the eyes wide, the teeth clenched
+- `dark-magic` (Catkin void cultist): cartoonish shock: swirling spiral eyes, the slicked hair sprung loose, the mouth a wobbly zigzag
+- `elemental-magic` (Catkin storm-and-ember spellslinger): cartoonish shock: the eyes turned to big white circles, his huge ears shot straight up, a wavy squiggle mouth, three little sparks popping round his head
+- `blood-magic` (Catkin blood priest): frozen: a forced cruel smile stuck in place, one eye twitching, a sweat drop sliding down
+- `unorthodox-magic` (Catkin tarot card-reader): cartoonish shock: the eyes gone to tiny dots, the jaw dropped, tarot cards flying up round his head
+- `fae` (Catkin nine-lives trickster): cartoonish shock: all his fur puffed out like a bottle brush, ears flat back, the eyes huge, the grin gone to a hiss
+- `holy` (Catkin sun priest): flustered: a stammering wobbly mouth, ears drooped, a deep blush, tiny sweat drops flying
+- `spirit-nature` (Catkin lion-spirit shaman): flustered: a startled rumbling 'oh!', the eyes round, the mouth a small O, one big paw pressed to his chest
+- `faith` (Catkin scripture ascetic): frozen: the serene eyes snapped wide open, a single sweat drop, the mouth pressed into a tight line
+- `draconic` (Catkin dragon-souled brawler): indignant: a sour 'hah?!', brows shot up, a cross-shaped vein mark on his brow, the eyes flaring bright red
+- `animal-companion` (Catkin beast-pit survivor): frozen: the sneer stuck mid-curl, the eyes gone wide, a single sweat drop
+- `unorthodox-spirit` (Catkin spirit-lantern keeper): flustered: a soft startled 'oh', ears flat, the odd-coloured eyes wide and shining, a sweat drop
+- `nature` (Catkin wild druid): frozen: a flat blink, the eyes gone to dots, a small '...' bubble, the mouth a short line
+- `athletics` (Catkin hill racer): cartoonish shock: the eyes turned to huge sparkly circles, a wobbly squiggle mouth, his round ears shot up
+- `mining` (Catkin deep miner): flustered: a worried, wobbling mouth, the eyes wide and watery, a sweat drop
+- `cooking` (Catkin camp cook): frozen: the scarred face gone stiff, the eyes shrunk to tiny dots, the mouth a flat wavy line, a sweat drop
+- `crafting` (Catkin tinker bruiser): cartoonish shock: the eyes bugging, his black hair and cat ears shot straight up, a little puff of smoke from his hair, a big sweat drop
+- `tailoring` (Catkin flirting tailor): flustered: scandalised, a paw pressed to his heart, a sharp gasp, ears back, a blush under the fur
+- `survival` (Catkin stray ranger): indignant: a grumpy 'tch!', brows shot up, one fang out, a vein mark on his brow
+- `artistry` (Catkin starstruck bard): flustered: both paws pressed to his cheeks, the eyes huge and shining, a blushing gasp
+- `negotiation` (Catkin market crier): cartoonish shock: the eyes gone to tiny dots, the mouth a huge wobbly O, three sweat drops flying
+- `leadership` (Catkin mercenary captain): indignant: a roared 'WHAT?!', the mouth wide, brows shot up, a vein mark on his brow
+- `intimidation` (Catkin debt collector): frozen: the cold stare stuck, the thin smile twitching at one corner, a single sweat drop
+- `lore` (Catkin bookish scholar): cartoonish shock: the spectacles jumping off his nose, the eyes huge, the mouth a round O
+- `smithing` (Catkin village smith): flustered: a dopey, confused look, the eyes wide, one ear flopped, a sweat drop
+- `roguery` (Catkin gang boss): indignant: brows shot up, one fang bared mid-snarl, a vein mark under the cap brim
+- `animal-handling` (Catkin trail drover): frozen: the weary squint gone wide for once, a sweat drop, the mouth a flat line
+- `doctor` (Catkin field surgeon): cartoonish shock: bulging eyes with pupils shrunk to pinpricks, ears shot up, the cheek fur puffed out
+- `alchemy` (Catkin guild-expelled alchemist): indignant: an offended gasp, the nose up, brows shot up, his ruff puffed out
