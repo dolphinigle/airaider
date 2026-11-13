@@ -274,7 +274,24 @@ Every trait's own class stays as far ahead; every class loses 2 to 7 points on t
 | Withering Blast | 4.5 / 1.5 | 32.5 → 22.5 / 37.9 → 26.0 | 19 → 19% / 25 → 26% | 89 / 81% |
 | Improvised Strike | both | 44.4 → 30.8 | 34 → 35% | 90% |
 
-Every row's clock share and win rate within 1 to 3 points of before. Raw: `raw/pace-*.txt`. The quick bench against main: the branch's final report (run once after D-0574 is built on the same branch).
+Every row's clock share and win rate within 1 to 3 points of before. Raw: `raw/pace-*.txt`.
+
+**Quick bench against main** (`bench --quick`, the branch `code/magic-lab` with D-0574 (one Magic building), D-0575 and D-0580 (two race-dealt styles, no rng change), against `--baseline main` 694d104a; raw `raw/pace-bench-*.txt`):
+
+| | main 694d104a | branch |
+|---|---|---|
+| first rung (seeds 1, 2) | wk 2, wk 2 | wk 2, wk 2 |
+| rungs at week 60 (2 x 60) | 15, 29 | 22, 14 |
+| rungs at 60 / 120 (1 x 120) | 15 / 35 | 22 / 35 |
+| quest gold a week, wk 1-30 / 31-60 (2 x 60) | 199 / 546 | 170 / 377 |
+| quest gold a week, wk 1-30 / 31-60 / 61-90 / 91-120 (1 x 120) | 124 / 453 / 754 / 673 | 130 / 406 / 585 / 467 |
+| quests taken, win, 2 x 60 (easy / medium / hard) | 35 100%, 59 90%, 24 96% | 38 89%, 58 88%, 17 71% |
+| quests taken, win, 1 x 120 | 36 100%, 55 87%, 27 93% | 46 98%, 59 85%, 10 60% |
+| board odds wk 41-80, 2 x 60 (easy / medium / hard) | 94 / 79 / 38% | 80 / 50 / 11% |
+| deaths per 100 weeks (2 x 60 / 1 x 120) | 0.8 / 0 | 0.8 / 0.8 |
+| stalls, pass lines | longest no-progress run 1 wk; all pass | longest no-progress run 1 wk; all pass |
+
+The bench reads harder than the scripts did: from week 30 the board's medium and hard odds fall well under main's, the auto-player takes fewer hard quests and wins fewer, and quest gold runs about 30% under main from week 31 (the early weeks and the rungs at 120 are even). `games.ts` (default habits, before D-0574 was built) had read quests won at 97 / 91 / 89% against 98 / 92 / 90%; the bench plays the spread profile on a later main. Not tuned (the brief: report, no tuning on the bench); not split between D-0574 and D-0575 beyond the golden (D-0574 alone moved nothing to week 12).
 
 ## Verdict
 
