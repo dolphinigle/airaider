@@ -6,6 +6,24 @@
 
 **Vision:** a turn-based RimWorld with Song of Syx balancing and autobattler combat ([vision.md](vision.md), D-0290). Pitch (D-0289): "Replayable turn-based mercenary squad-building simulator with real-time ai gamemaster. Inspired by Rimworld, Battle Brothers, and Songs of Syx." Itch: squad building by finding better recruits, one 100+ hour game (~15 minutes a week, ~240 weeks). **Final goal: Steam Early Access** ([grand-plan.md](grand-plan.md)).
 
+## NEXT REDESIGN after /compact: COMBAT OVERHAUL (designer, 2026-11-13, verbatim; design with Fable, core design)
+
+"ok i think we want to do the combat overhaul. right now we have way too many combat skills and thats very confusing. Instead, combat should just be divided to several skills, e.g., "melee (str), ranged (dex), black magic (int), white magic (cha)". the two abilities per unit design didnt work clearly, so lets just make only one -- for ones with combat skills, based on that, for ones without, based on their highest skill with penalty. we still want to let ai let the units have "archetypes", e.g., two handed swords, etc -- probably via skinned abilities. same with magic, we probably just skin them. unsure if we want to also add trait to the unit, e.g., say they have a melee (str) skill, then they get one of the weapon traits (Eg two handed, etc). here's the core issues with combats that we want to resolve: (1) its not readable at all, the combat part. pls looka t loop hero, loop hero is relatively readable. (2) the combat skills DOESNT MATTER what the shape is to player. ready for /compact first. after compact this is the next redeisng"
+
+**Start here after the compact:**
+- **Read first:** this quote; the combat readability proposal `docs/design/combat-readability-proposal-2026-11-11.md` (Loop Hero target, never built); the open note "combat skills / weapon types have no functional difference" (recorded to review when v5 is finished); the current battle skills (`BATTLE_SKILLS`, 15 of them in `v5/src/engine/data/content.ts` / `icons.ts` `BATTLE_GLYPH`) and the two-abilities-per-unit design (`abilities.json`, `v5/src/engine/fight`); the AI's unit generation (archetypes).
+- **The asks:**
+  - Combat skills collapse to a few attribute-tied ones: melee (STR), ranged (DEX), black magic (INT), white magic (CHA).
+  - One ability per unit. A unit with a combat skill gets an ability from that skill; a unit without one gets it from their highest skill, with a penalty.
+  - Archetypes (two-handed sword and so on) stay as AI-skinned abilities. Magic is skinned the same way.
+  - Open question: also deal a weapon trait (e.g. Two-handed) to a melee unit?
+- **Core problems to solve:**
+  - (1) Combat is unreadable. Loop Hero is the readability reference.
+  - (2) The combat skills' shapes make no difference to the player.
+- **Who:** Fable decides the redesign (core tenet). Before Fable, survey real examples (Loop Hero, plus others) per the research-depth rule. Opus builds.
+
+**Also running at the compact:** the tile-price balancer (Opus, branch `code/tile-price`, worktree `/home/irvan/airaider-tileprice`). It budgets the tile and worker slot prices on paper ("the tile balancing should be a balancer job yea") and runs one `bench --quick`. Merge it when it reports. Main is at 3c5806c5 (tiles and the faster bench merged; full suite 765/765). Old worktrees `/home/irvan/airaider-tiles` and `/home/irvan/airaider-bench` can be removed once merged work is confirmed.
+
 ## Designer request, 2026-11-12: production buildings as tile grids (verbatim; design with Fable before building)
 
 "ok next work: fixing production buildings to make them more visual. So my vision is the following. Take FARM for example. Then in the FARM menu it should small TILES / grid each. each grid is 1 WP worth. On MANUAL mode (default), you should assign each grid what it should be, e.g., a "vegetable field", or a "flax field". the TOTAL WP of the farm = number of tiles worked on. That way say you have two WP and want 1 veg 1 flax, then put 1 veg field 1 flax field. Unclear: is changing free? probably true: adding a new "tile slot" should be a paid slot (gold sink \o/, maybe goods sink too). same for most production buildings. what do you think"
