@@ -180,7 +180,7 @@ export const classMoves = (cls: BattleSkill): string[] => Object.keys(MOVES).fil
 
 /** D-0556 version 4, D-0576: each class's fight styles (flavour only, no rule; every class has Unorthodox). */
 export const FIGHT_STYLES: Record<BattleSkill, readonly string[]> = {
-  Melee: ['Two-handed heavy', 'Two-handed graceful', 'Polearm', 'Weapon and shield', 'Dual wield', 'Single weapon', 'Unarmed', 'Natural weapons', 'Unorthodox'],
+  Melee: ['Two-handed heavy', 'Two-handed graceful', 'Polearm', 'Weapon and shield', 'Dual wield', 'Single weapon', 'Unarmed', 'Natural weapons / Transformation', 'Unorthodox'], // D-0579: the name
   Ranged: ['Bow', 'Crossbow', 'Throwing', 'Firearm', 'Unorthodox'],
   Magic: ['Fire', 'Frost', 'Lightning', 'Dark', 'Elemental', 'Blood', 'Unorthodox'],
   Spirit: ['Fae', 'Holy', 'Nature', 'Faith', 'Draconic', 'Animal companion', 'Unorthodox'],

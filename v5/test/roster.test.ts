@@ -562,7 +562,7 @@ describe('mercs.md checklist: art (D-0327)', () => {
     expect(artKey(unit('orc', 'woman', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed heavy')))).toBe('orc-woman/two-handed');
     expect(artKey(unit('elf', 'man', { Nature: st(1), 'Animal Handling': st(3.5), Ranged: st(2) }, fighter('Ranged', 'Bow')))).toBe('elf-man/animal-handling');
     expect(artKey(unit('catfolk', 'woman', { Melee: st(2) }, fighter('Melee', 'Weapon and shield')))).toBe('catkin-woman/weapon-and-shield'); // the folder name
-    expect(artKey(unit('human', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons')))).toBe('human-man/single-weapon');
+    expect(artKey(unit('human', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons / Transformation')))).toBe('human-man/single-weapon'); // D-0579: the renamed style keeps its key, no slash
     expect(artKey(unit('human', 'man', { Ranged: st(2) }, fighter('Ranged', 'Firearm')))).toBe('human-man/shooting');
     expect(artKey(unit('human', 'woman', { Magic: st(2) }, fighter('Magic', 'Elemental', 'Frost')))).toBe('human-woman/frost-magic');
     expect(artKey(unit('human', 'woman', { Magic: st(2) }, fighter('Magic', 'Dark', 'Chaos')))).toBe('human-woman/dark-magic');
