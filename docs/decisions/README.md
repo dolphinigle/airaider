@@ -562,4 +562,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0580](D-0580-natural-weapons-for-the-beast-races-beast-form-for-the-other.md) | Natural weapons for the beast races, Beast form for the others: two Melee styles dealt by race | accepted | designer | 2026-11-13 |
 | [D-0581](D-0581-image-work-uses-the-openai-batch-api-half-price-only-in-game.md) | Image work uses the OpenAI Batch API (half price); only in-game on-demand generation calls the API directly | accepted | designer | 2026-11-13 |
 | [D-0582](D-0582-pre-playtest-balance-pass-spirit-help-up-magic-and-the-slow-.md) | Pre-playtest balance pass: Spirit help up, Magic and the slow solo moves up, foe hits re-tuned | accepted | claude | 2026-11-13 |
+| [D-0583](D-0583-class-passives-by-place-in-the-squad-melee-stronger-at-the-f.md) | Class passives by place in the squad: Melee stronger at the front, Ranged stronger behind | accepted | designer | 2026-11-13 |
 <!-- index:end -->
