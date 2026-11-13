@@ -179,11 +179,11 @@ export const P = {
       // the Job skill level a good's tiles need, by good (an unlisted good: none); placeholders for the balancer
       // D-0552 table (RimWorld-strict, the designer: "like in rimworld for example strawberry needs skill req"), levels on the 1-20 scale
       minSkill: {
-        flax: 2, flowers: 4, fruit: 6,                                                  // Farm (E-0198: flax 3 -> 2, the Clothing ration's only input waited up to 35 weeks)
+        flax: 2, flowers: 4, fruit: 6,                                                  // Farm (E-0200: flax 3 -> 2, the Clothing ration's only input waited up to 35 weeks)
         wool: 3, honey: 6, beasts: 8,                                                   // Pasture (its hides ungated)
         "Hunter's Lodge:hides": 3, fish: 4,                                             // Hunter's Lodge
         'iron ore': 4, gems: 8,                                                         // Mine
-        rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 6, games: 5,   // Workshop (E-0198: games 6 -> 5, made 12-25 weeks later than ungated)
+        rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 6, games: 5,   // Workshop (E-0200: games 6 -> 5, made 12-25 weeks later than ungated)
         leather: 3, bandages: 3, boots: 4, 'belts and clasps': 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, // Tailor
         cages: 4, 'iron tools': 5, steel: 7, glassware: 8, 'steel tools': 9, jewelry: 11, // Smithy
         soap: 3, dye: 4, salve: 4, ink: 5, spirits: 5, liqueur: 7, potion: 8, medicines: 9, // Alchemy Lab

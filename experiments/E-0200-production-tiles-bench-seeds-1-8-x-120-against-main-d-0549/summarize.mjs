@@ -1,4 +1,4 @@
-// E-0198 (E-0194's, plus the D-0549 tile metrics at the end): `node summarize.mjs <tag> <baseline>` reads raw/<tag>.json
+// E-0200 (E-0194's, plus the D-0549 tile metrics at the end): `node summarize.mjs <tag> <baseline>` reads raw/<tag>.json
 // and raw/<baseline>.json (the rungs-within-10% line against the baseline's own week-120 rungs), e.g. `node summarize.mjs new-s1-8 base-s1-8`.
 // Adds to E-0183's: idle gold measured as gold over 2 weeks of income (the trailing 8-week mean quest pay), quest wins by band, the opening.
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
@@ -18,7 +18,7 @@ for (const r of runs) r.weeks.forEach((w, i) => { const t = r.weeks.slice(Math.m
 const idle2 = w => w.gold > Math.max(2000, 2 * w.inc) && w.gl !== 3;
 const maxW = Math.max(...runs.map(r => r.weeks.length));
 const out = [];
-out.push(`E-0198 ${tag}: seeds ${runs.map(r => `${r.seed}x${r.weeks.length}`).join(' ')}`);
+out.push(`E-0200 ${tag}: seeds ${runs.map(r => `${r.seed}x${r.weeks.length}`).join(' ')}`);
 out.push('band     n   gate(25-40)  fWalled(<50)  needHands  hungry>12(0)  wage/pay(25-30 late)  gold>2000  idle>2000(<5 late)  idle>2wkInc  goalShortGold(>60 wk13-120)  questWin  deaths/100wk');
 for (let a = 0; a < maxW; a += 30) {
   const ws = runs.flatMap(r => r.weeks.slice(a, a + 30));
@@ -76,7 +76,7 @@ if (runs.some(r => r.weeks.some(w => w.un))) {
 }
 if (runs.some(r => r.left)) console.log(`Food/Drink leaves: ${sum(runs.map(r => r.left?.length ?? 0))} (${runs.filter(r => r.left?.length).map(r => `seed ${r.seed}: wk ${r.left.join(',')}`).join('; ') || 'none'})`);
 
-// E-0198 (D-0549): tiles' share of the gold spent at home, boosts' gold, and the production work no tile took, by band
+// E-0200 (D-0549): tiles' share of the gold spent at home, boosts' gold, and the production work no tile took, by band
 if (runs.some(r => r.weeks.some(w => w.tg != null))) {
   console.log('tiles and boosts (gold so far at week 120; share of the gold spent at home, wages apart):');
   for (const r of runs) {
@@ -92,7 +92,7 @@ if (runs.some(r => r.weeks.some(w => w.tg != null))) {
   }
 }
 
-// E-0198 slice 4 (D-0552): per gated good the first week it was made on each seed (or never), the work left unused by gates, and
+// E-0200 slice 4 (D-0552): per gated good the first week it was made on each seed (or never), the work left unused by gates, and
 // the top goals that waited on goods (their materials)
 if (runs.some(r => r.weeks.some(w => w.mk))) {
   const GATED = { flax: 2, flowers: 4, fruit: 6, wool: 3, honey: 6, beasts: 8, hides: 3, fish: 4, 'iron ore': 4, gems: 8, rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 6, games: 5,

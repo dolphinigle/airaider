@@ -1,12 +1,12 @@
 ---
-id: E-0198
+id: E-0200
 title: Production tiles bench: seeds 1-8 x 120 against main (D-0549)
 date: 2026-11-13
 status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Do production tiles (D-0549; placeholder prices, the Auto node, the re-priced boosts) keep the opening, deaths, leaves and rung pacing of main, with tiles at 8-15% of the gold spent at home and the gold wall not deepened?
 verdict: holds: tiles (slices 1-3) and the D-0552 gates keep main's opening and pacing (first rung wk 2-4 8/8; rungs at 120 98% of main on average, path noise; 0 Food/Drink leaves); deaths 2.3 and 2.5 vs 1.7/100wk; gold walls no deeper (deeper than 3 wk ~3% vs ~7%); tiles 9% of gold spent; boosts at 400 g never bought; balancer pass on gates: flax 3->2, games 6->5
-decisions: [D-0549, D-0551, D-0552]
+decisions: [D-0549, D-0553, D-0552]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 

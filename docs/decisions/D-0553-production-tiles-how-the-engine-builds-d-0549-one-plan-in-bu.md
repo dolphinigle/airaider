@@ -1,5 +1,5 @@
 ---
-id: D-0551
+id: D-0553
 title: Production tiles: how the engine builds D-0549 (one plan in buildingWp, ticks removed, toggles on the workers' work, Auto planner, bot habits)
 status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-13

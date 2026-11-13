@@ -1,4 +1,4 @@
-// E-0198 (E-0194's): why the WP golden moves. Plays the golden seeds 1-6 x 60 with the auto-player on the old tree (OLD, main 165968e1)
+// E-0200 (E-0194's): why the WP golden moves. Plays the golden seeds 1-6 x 60 with the auto-player on the old tree (OLD, main 165968e1)
 // and this worktree's v5, compares the snapshots week by week (start, end, done) and prints for the first differing one: the differing
 // paths, the new tree's production tile plans (D-0549) at that point, and the auto-player's picks that week in each tree.
 // OLD=/path/to/old/v5 npx tsx golden-check.mts
