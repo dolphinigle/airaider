@@ -1,1577 +1,1622 @@
 [
- {
-  "key": "two-handed-heavy",
-  "skill": "Two-handed heavy",
-  "class": "Melee",
-  "from": null,
-  "action": "new",
-  "name": "Catkin pink-hammer bruiser",
-  "body": "curvy",
-  "archetype_family": "gyaru",
-  "twist": "flashy gyaru who paints her war hammer pink and flattens anyone who mocks it",
-  "personality": "flashy, loud, vain, fearless; treats a brawl like a night out",
-  "expression": "a flashy grin with a wink, one fang showing",
-  "clothing_family": "armored",
-  "clothing_subtype": "pink breastplate over bare midriff",
-  "clothing": "a pink-enamelled steel breastplate cut above a bare midriff, a short skirt of steel tassets over tiny black shorts, one pink pauldron, pink-enamelled armored thigh-high boots",
-  "colors": [
-   [
-    "hot pink",
-    "#e84a90"
-   ],
-   [
-    "polished steel",
-    "#a8b0b8"
-   ],
-   [
-    "jet black",
-    "#17161b"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a huge two-handed war hammer with a pink-enamelled head as big as a barrel",
-  "work": "crafting",
-  "transform": "",
-  "change": "new row for Two-handed heavy: a huge war hammer on a curvy, not hyper-muscular build"
- },
- {
-  "key": "two-handed-graceful",
-  "skill": "Two-handed graceful",
-  "class": "Melee",
-  "from": "Two-handed",
-  "action": "edit",
-  "name": "Catkin temple guardian",
-  "body": "curvy",
-  "archetype_family": "holy saint",
-  "twist": "warrior-nun of a cat temple who meditates mid-battle and cuts without opening her eyes",
-  "personality": "serene, disciplined, courteous; meditates mid-battle and cuts without opening her eyes",
-  "expression": "a serene face, eyes closed, lips closed",
-  "clothing_family": "armored",
-  "clothing_subtype": "lacquered lamellar",
-  "clothing": "indigo and black lacquered lamellar samurai armor: a fitted cuirass shaped to her bust and narrow waist, layered turquoise-laced shoulder guards and a split skirt of lamellar plates over a fitted black kimono, lamellar forearm guards over the kimono sleeves, an indigo obi, black tabi boots with lacquered shin guards",
-  "colors": [
-   [
-    "indigo",
-    "#2e2a7a"
-   ],
-   [
-    "black lacquer",
-    "#1b1a1f"
-   ],
-   [
-    "turquoise",
-    "#30c0b8"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a long nodachi held in both hands, its black lacquered sheath on her back",
-  "work": "nature",
-  "transform": "",
-  "change": "moved from the old Two-handed row to Two-handed graceful (her nodachi is the graceful two-hander); persona changed from stoic warrior, which three races had on this key (rule 7); look kept; colors: burnt orange -> indigo"
- },
- {
-  "key": "polearm",
-  "skill": "Polearm",
-  "class": "Melee",
-  "from": "Polearm",
-  "action": "edit",
-  "name": "Catkin glaive sentinel",
-  "body": "slender",
-  "archetype_family": "kuudere",
-  "twist": "palace guard of a fallen throne who serves the company coolly and politely, until she finds a crown worth guarding again",
-  "personality": "quiet, cold, precise, formally polite; loyal to the post, not the person",
-  "expression": "a cold, unreadable stare, lips closed",
-  "clothing_family": "revealing",
-  "clothing_subtype": "high-collared qipao",
-  "clothing": "a fitted black high-collared qipao-style dress with gold piping and bare shoulders, a turquoise skirt panel slit to the hip on both sides, long black opera gloves, black thigh-high stockings, turquoise heeled boots",
-  "colors": [
-   [
-    "black",
-    "#16141a"
-   ],
-   [
-    "turquoise",
-    "#30c0b8"
-   ],
-   [
-    "gold",
-    "#c9a23a"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a long glaive with a gold-banded shaft",
-  "work": "leadership",
-  "transform": "",
-  "change": "audit: new twist: guard of a fallen throne; colors: crimson -> black"
- },
- {
-  "key": "weapon-and-shield",
-  "skill": "Weapon and shield",
-  "class": "Melee",
-  "from": "Weapon and Shield",
-  "action": "edit",
-  "name": "Catkin tower guard",
-  "body": "curvy",
-  "archetype_family": "tsundere",
-  "twist": "rival knight who swears she stays only until she beats the captain in a duel, and throws her shield in front of every arrow meant for him",
-  "personality": "prickly, brave, a bit clumsy; guards what she means to beat",
-  "expression": "a stubborn scowl, lips pressed tight, a faint flush on her cheekbones",
-  "clothing_family": "armored",
-  "clothing_subtype": "black knight's full plate",
-  "clothing": "full blackened-steel knight's plate edged in silver and fitted to her curves: a black breastplate, layered pauldrons, black faulds over her hips, black cuisses and greaves, black gauntlets, a sky-blue sash at her waist, no helmet so her ears show",
-  "colors": [
-   [
-    "blackened steel",
-    "#2a2c31"
-   ],
-   [
-    "silver edge",
-    "#c0c6cf"
-   ],
-   [
-    "sky blue",
-    "#7cc0ea"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a flanged mace and a tall tower shield",
-  "work": "smithing",
-  "transform": "",
-  "change": "audit: new twist (rival-knight tsundere) and outfit (black knight's full plate)"
- },
- {
-  "key": "dual-wield",
-  "skill": "Dual wield",
-  "class": "Melee",
-  "from": "Dual Wield",
-  "action": "edit",
-  "name": "Catkin blade dancer",
-  "body": "slender",
-  "archetype_family": "genki",
-  "twist": "street acrobat who flips over every wall instead of using the gate, and fights the same way",
-  "personality": "cheeky, restless, showy; never stands still, never takes the easy way",
-  "expression": "a cheeky open-mouthed grin mid-flip, one small fang showing",
-  "clothing_family": "skintight",
-  "clothing_subtype": "seamed bodysuit and steel greaves",
-  "clothing": "a skintight teal bodysuit with black seams from collar to ankles, hugging her lean figure, steel bracers, steel greaves over the shins, a short black cape lined in teal, a black knife belt at her hips, soft black ankle boots",
-  "colors": [
-   [
-    "teal",
-    "#1f8a8a"
-   ],
-   [
-    "black",
-    "#1b1a1f"
-   ],
-   [
-    "steel",
-    "#8a939c"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "twin curved daggers",
-  "work": "athletics",
-  "transform": "",
-  "change": "critic: burnt orange near-duplicated the table's graceful row -> teal; audit: new twist: a street acrobat"
- },
- {
-  "key": "single-weapon",
-  "skill": "Single weapon",
-  "class": "Melee",
-  "from": "Single Weapon",
-  "action": "edit",
-  "name": "Catkin katana champion",
-  "body": "slender",
-  "archetype_family": "schemer",
-  "twist": "smiling duelist who hires out as a noble's champion and quietly works for his rival too",
-  "personality": "proud, scheming, charming; paid by both sides",
-  "expression": "a charming, calculating smile with one eyebrow raised",
-  "clothing_family": "skimpy",
-  "clothing_subtype": "cropped jacket over binding wrap",
-  "clothing": "a cropped violet jacket with a high collar and emerald lining, a white binding wrap over her bust, a bare toned belly, violet hakama-style shorts with an emerald sash, white thigh-high socks, black split-toe boots",
-  "colors": [
-   [
-    "violet",
-    "#6a2fa0"
-   ],
-   [
-    "white",
-    "#f4f4f2"
-   ],
-   [
-    "emerald",
-    "#11845b"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a katana in a lacquered violet sheath",
-  "work": "roguery",
-  "transform": "",
-  "change": "critic (style): a nodachi is a two-hander -> katana; audit: new twist: champion for both sides; colors: navy -> violet"
- },
- {
-  "key": "unarmed",
-  "skill": "Unarmed",
-  "class": "Melee",
-  "from": "Unarmed",
-  "action": "edit",
-  "name": "Catkin pit fighter",
-  "body": "athletic",
-  "archetype_family": "tomboy",
-  "twist": "cocky tomboy brawler who only picks fights with brutes twice her size and wears a knuckle-wrap from each loser on her belt",
-  "personality": "cocky, rowdy, trash-talking; collects knuckle-wraps from bigger brutes",
-  "expression": "a fierce feral snarl, fangs bared, eyes narrowed",
-  "clothing_family": "skimpy",
-  "clothing_subtype": "bandeau and loincloth",
-  "clothing": "a chartreuse bandeau knotted at the front, a long chartreuse loincloth hanging front and back from a wide black leather belt hung with trophy knuckle-wraps, bare hips, black leather arm wraps to the elbow, black steel-capped boots",
-  "colors": [
-   [
-    "chartreuse",
-    "#a4c639"
-   ],
-   [
-    "black",
-    "#1b1a1f"
-   ],
-   [
-    "coral",
-    "#f07a63"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "coral hand wraps up to the elbows and steel-capped boots",
-  "work": "intimidation",
-  "transform": "",
-  "change": "audit: new twist and outfit: trophy-collecting giant-hunter in a loincloth; colors: scarlet -> chartreuse"
- },
- {
-  "key": "natural-weapons",
-  "skill": "Natural weapons",
-  "class": "Melee",
-  "from": "Berserk",
-  "action": "edit",
-  "name": "Catkin wildcat clawdancer",
-  "body": "curvy",
-  "archetype_family": "yandere",
-  "twist": "sweet, clingy camp sweetheart who laughs low while shredding anyone near her captain",
-  "personality": "sweet, clingy, possessive; laughs low while shredding anyone near her captain",
-  "expression": "a sweet, low-lidded smile, red eyes glowing",
-  "clothing_family": "skintight",
-  "clothing_subtype": "tiger-striped catsuit",
-  "clothing": "a sleeveless skin-tight tawny-gold catsuit of tiger-striped hide with umber stripes from collar to ankles, shaggy fur trim at the collar and ankle cuffs, her bare tan human arms, a forest-green leather harness crossed over the catsuit, umber leather boots",
-  "colors": [
-   [
-    "tawny gold",
-    "#d49a2a"
-   ],
-   [
-    "umber",
-    "#5a3418"
-   ],
-   [
-    "forest green",
-    "#244a2a"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "no weapon: her own long hooked cat claws on her human hands and a lashing tail, raking in a low pounce",
-  "work": "cooking",
-  "transform": "",
-  "change": "Berserk becomes Natural weapons (D-0580): renamed, the iron tiger claws are dropped and she fights with her own claws and tail; persona and look kept; critic (adults): \"girl\" and giggles -> a grown woman's low laugh; colors: tawny gold -> tawny gold"
- },
- {
-  "key": "unorthodox-melee",
-  "skill": "Unorthodox",
-  "class": "Melee",
-  "from": null,
-  "action": "new",
-  "name": "Catkin chain-sickle courtesan",
-  "body": "voluptuous",
-  "archetype_family": "femme fatale",
-  "twist": "courtesan-spy who pours your wine with one hand and hides a chain-sickle in the other",
-  "personality": "silky, patient, deadly; flirts and measures you for the chain at the same time",
-  "expression": "a slow, sultry smile over one bare shoulder",
-  "clothing_family": "revealing",
-  "clothing_subtype": "off-shoulder kimono",
-  "clothing": "a magenta silk kimono-style robe worn off the shoulders with a deep neckline, slit to the hip, a wide saffron obi, pearl hairpins between her ears, black lacquered sandals",
-  "colors": [
-   [
-    "magenta",
-    "#b0185a"
-   ],
-   [
-    "saffron",
-    "#f4b400"
-   ],
-   [
-    "pearl",
-    "#ece6e0"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a kusarigama: a sickle on a long weighted chain, whirled around her",
-  "work": "roguery",
-  "transform": "",
-  "change": "new row for Unorthodox (Melee): a chain-sickle; colors: midnight plum -> magenta"
- },
- {
-  "key": "bow",
-  "skill": "Bow",
-  "class": "Ranged",
-  "from": "Shooting",
-  "action": "edit",
-  "name": "Catkin steppe archer",
-  "body": "slender",
-  "archetype_family": "kuudere",
-  "twist": "deadpan huntress who claims the best cut of every kill and shares it only with the cook",
-  "personality": "calm, quiet, deadpan; generous only with the cook",
-  "expression": "a calm, steady gaze, mouth relaxed",
-  "clothing_family": "skimpy",
-  "clothing_subtype": "cropped top and riding shorts",
-  "clothing": "a leather bracer harness over a cropped olive top, a bare toned belly, khaki riding shorts with a turquoise-studded belt, olive wrap boots to the knee, one long khaki archer's glove",
-  "colors": [
-   [
-    "olive",
-    "#6b6b2a"
-   ],
-   [
-    "khaki",
-    "#b5a878"
-   ],
-   [
-    "turquoise",
-    "#30c0b8"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a short horse bow and a hip quiver of arrows",
-  "work": "survival",
-  "transform": "",
-  "change": "audit: twist no longer counts kills; colors: maroon -> olive"
- },
- {
-  "key": "crossbow",
-  "skill": "Crossbow",
-  "class": "Ranged",
-  "from": null,
-  "action": "new",
-  "name": "Catkin rooftop sniper",
-  "body": "slender",
-  "archetype_family": "mysterious",
-  "twist": "rooftop sniper who has never once been seen climbing up",
-  "personality": "quiet, uncanny, unhurried; always already in position",
-  "expression": "a faint, unreadable smile, one eye on the sights",
-  "clothing_family": "skintight",
-  "clothing_subtype": "leather catsuit and bandolier",
-  "clothing": "a skin-tight midnight-blue leather catsuit with amber stitching, a bolt bandolier across her chest, a short hooded tan capelet, buckled thigh straps, soft midnight-blue boots",
-  "colors": [
-   [
-    "midnight blue",
-    "#1b2244"
-   ],
-   [
-    "cat-eye amber",
-    "#e0a03a"
-   ],
-   [
-    "tan",
-    "#c8a878"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a repeating crossbow with a box magazine of bolts on top",
-  "work": "athletics",
-  "transform": "",
-  "change": "new row for Crossbow (her table's old Shooting row is a bow archer and stays on Bow); colors: dusk grey -> midnight blue"
- },
- {
-  "key": "throwing",
-  "skill": "Throwing",
-  "class": "Ranged",
-  "from": "Throwing",
-  "action": "edit",
-  "name": "Catkin circus knife-thrower",
-  "body": "slender",
-  "archetype_family": "smug tease",
-  "twist": "vain star of the knife act who only throws blindfolded, because it looks better",
-  "personality": "vain, showy, secretly diligent; practices alone till dawn",
-  "expression": "a vain, sultry stage smile",
-  "clothing_family": "skintight",
-  "clothing_subtype": "circus leotard",
-  "clothing": "a long-sleeved high-cut pink circus leotard with teal sequined trim and a high collar, sheer pink stockings, short teal fingerless gloves, white heeled boots",
-  "colors": [
-   [
-    "pink",
-    "#f28ab2"
-   ],
-   [
-    "teal",
-    "#2aa59a"
-   ],
-   [
-    "white",
-    "#f4f4f2"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a bandolier of balanced throwing knives, three fanned in each hand",
-  "work": "artistry",
-  "transform": "",
-  "change": "chakrams swapped for circus throwing knives: four races' Throwing rows threw chakrams (rule 7 look spread); persona and outfit kept; critic (adults): bratty grin -> a grown star's vanity, family smug tease; family label brat -> smug tease; audit: new twist: blindfolded for the look"
- },
- {
-  "key": "firearm",
-  "skill": "Firearm",
-  "class": "Ranged",
-  "from": null,
-  "action": "new",
-  "name": "Catkin hand-cannon gunner",
-  "body": "curvy",
-  "archetype_family": "hot-blooded",
-  "twist": "loudmouth gunner who names every shot after an ex",
-  "personality": "brash, loud, fearless, laughs at the recoil",
-  "expression": "a wild, open-mouthed laugh, ears pinned back",
-  "clothing_family": "uniform, body-hugging",
-  "clothing_subtype": "powder-guild uniform",
-  "clothing": "a fitted soot-black powder-guild gunner's tunic with lemon-yellow piping and brass buttons, buttoned snug over her bust, a lemon-yellow sash, tight black breeches, tall boots, a powder flask on a cord",
-  "colors": [
-   [
-    "artillery black",
-    "#1c1c22"
-   ],
-   [
-    "facing lemon",
-    "#f2e04a"
-   ],
-   [
-    "brass",
-    "#c49638"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a short brass hand cannon braced on her hip, smoke curling from the muzzle",
-  "work": "alchemy",
-  "transform": "",
-  "change": "new row for Firearm, in the new military family; colors: artillery black -> artillery black"
- },
- {
-  "key": "unorthodox-ranged",
-  "skill": "Unorthodox",
-  "class": "Ranged",
-  "from": null,
-  "action": "new",
-  "name": "Catkin pampas horse-hunter",
-  "body": "curvy",
-  "archetype_family": "tomboy",
-  "twist": "pampas rider who brings down runaway horses with her bolas, then names every one",
-  "personality": "easygoing, cocky, warm with animals and blunt with people",
-  "expression": "a cocky grin, hat brim tipped back",
-  "clothing_family": "revealing",
-  "clothing_subtype": "hide bodice and poncho",
-  "clothing": "a laced hide bodice, a striped woven poncho thrown over one shoulder, a short split riding skirt, a flat felt hat between her ears, leather leg wraps",
-  "colors": [
-   [
-    "saddle brown",
-    "#8a5a32"
-   ],
-   [
-    "poncho red",
-    "#b8402a"
-   ],
-   [
-    "sunset orange",
-    "#e8762a"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a set of weighted leather bolas whirling overhead",
-  "work": "animal-handling",
-  "transform": "",
-  "change": "new row for Unorthodox (Ranged): bolas"
- },
- {
-  "key": "fire-magic",
-  "skill": "Fire",
-  "class": "Magic",
-  "from": "Fire Magic",
-  "action": "edit",
-  "name": "Catkin wildfire witch",
-  "body": "curvy",
-  "archetype_family": "delinquent",
-  "twist": "wild witch who torches a tavern a week and sneaks back to pay for it",
-  "personality": "wild, hot-tempered, reckless; torches a tavern a week and sneaks back to pay for it",
-  "expression": "a hungry, wild grin, eyes burning",
-  "clothing_family": "revealing",
-  "clothing_subtype": "flame-hemmed cut-out leather dress",
-  "clothing": "a short fuchsia leather dress laced at the sides with cut-outs over her hips and a hem cut in flame-shaped points, a charred-black cropped capelet, rusted-iron arm cuffs, black sandals laced up the calf",
-  "colors": [
-   [
-    "fuchsia",
-    "#c8247a"
-   ],
-   [
-    "charred black",
-    "#18161a"
-   ],
-   [
-    "rusted iron",
-    "#8f3b1b"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a ruby-tipped staff wreathed in fire",
-  "work": "cooking",
-  "transform": "",
-  "change": "adults sweep: \"bad girl\" -> witch; audit: outfit now a scorched cut-out leather dress; colors: deep red -> fuchsia"
- },
- {
-  "key": "frost-magic",
-  "skill": "Frost",
-  "class": "Magic",
-  "from": "Frost Magic",
-  "action": "edit",
-  "name": "Catkin frost ledger-witch",
-  "body": "curvy",
-  "archetype_family": "schemer",
-  "twist": "petty grudge-keeper who logs every slight in a frost-bound ledger and repays each one exactly",
-  "personality": "aloof, sharp-tongued, exacting; logs every slight and repays each one exactly, with interest in frost",
-  "expression": "a cool, disdainful half-lidded look with a faint blush",
-  "clothing_family": "revealing",
-  "clothing_subtype": "cut-out bodice and bolero",
-  "clothing": "a lavender bolero trimmed in white fur over a fitted lavender bodice cut out in a diamond at the cleavage and at the waist, a short orchid fur-trimmed wrap skirt slit at the hip, orchid thigh-high boots with ice-blue laces, the frost-bound ledger chained at her hip",
-  "colors": [
-   [
-    "pale lavender",
-    "#c8b8e8"
-   ],
-   [
-    "orchid",
-    "#c060b0"
-   ],
-   [
-    "ice blue",
-    "#8fd8f5"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a frost-bound ledger whose pages fly out as ice blades",
-  "work": "negotiation",
-  "transform": "",
-  "change": "persona changed from the kuudere ice queen the Frost rows of every race shared (rule 7); look kept; critic (style): the frozen hand mirror read as Unorthodox mirror magic and copied the wolfkin row -> frost ledger; audit: outfit now a cut-out bodice and fur bolero; adults check: pleated skirt removed; colors: pale lavender -> pale lavender"
- },
- {
-  "key": "lightning-magic",
-  "skill": "Lightning",
-  "class": "Magic",
-  "from": "Lightning Magic",
-  "action": "edit",
-  "name": "Catkin lusty storm witch",
-  "body": "curvy",
-  "archetype_family": "lusty",
-  "twist": "storm witch whose hair and tail crackle with static whenever a big, brawny man walks past, and she points at it and says \"see, that one\"",
-  "personality": "brazen, playful, thirsty; purrs out loud at broad shoulders and never pretends otherwise",
-  "expression": "a flushed, toothy grin, ears perked, sparks in her eyes",
-  "clothing_family": "skintight",
-  "clothing_subtype": "storm-silk top and zigzag leggings",
-  "clothing": "a skin-tight sleeveless cobalt storm-silk top with a keyhole at the bust, skin-tight black leggings with electric-yellow zigzag seams down the legs, an open cropped black jacket with yellow trim slipping off one shoulder, black laced boots to the knee",
-  "colors": [
-   [
-    "electric yellow",
-    "#f5d90a"
-   ],
-   [
-    "black",
-    "#1b1a1f"
-   ],
-   [
-    "cobalt",
-    "#1f4fbf"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a sparking storm orb floating above her palm, her hair and tail fluffed up with crackling static",
-  "work": "doctor",
-  "transform": "",
-  "change": "critic (adults): giggly, tongue out -> a wild grin; lusty: persona genki -> lusty: static crackles in her hair and tail when a brawny man passes; keyhole top, static in gear"
- },
- {
-  "key": "dark-magic",
-  "skill": "Dark",
-  "class": "Magic",
-  "from": "Dark Magic",
-  "action": "edit",
-  "name": "Catkin hex witch",
-  "body": "curvy",
-  "archetype_family": "chuunibyou",
-  "twist": "wannabe villainess who names dolls after rivals, can't pin a single one",
-  "personality": "dramatic, gothic, mischievous; a would-be villainess who names her dolls after rivals and can't pin a single one",
-  "expression": "a toying smile, one finger at her lips",
-  "clothing_family": "revealing",
-  "clothing_subtype": "gothic cut-out corset dress",
-  "clothing": "a black-and-acid-green gothic corset dress with bare shoulders and a heart-shaped cut-out at the cleavage, a short layered lace skirt, a lace choker with a silver pin, a small tilted black top hat between her ears, acid-green-and-black striped stockings, buckled heeled boots",
-  "colors": [
-   [
-    "black",
-    "#16141a"
-   ],
-   [
-    "acid green",
-    "#8cc63f"
-   ],
-   [
-    "silver lace",
-    "#c9ccd6"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a grimoire bound in black leather",
-  "work": "tailoring",
-  "transform": "",
-  "change": "critic: platform boots are modern goth -> heeled boots; audit: outfit now a gothic cut-out corset dress with a top hat; colors: black -> black"
- },
- {
-  "key": "elemental-magic",
-  "skill": "Elemental",
-  "class": "Magic",
-  "from": null,
-  "action": "new",
-  "name": "Catkin prism witch",
-  "body": "voluptuous",
-  "archetype_family": "airhead",
-  "twist": "airhead mage who blends all four elements into a pretty rainbow because it looks nicer, and the blast is enormous",
-  "personality": "carefree, scatterbrained, sunny; casts for looks",
-  "expression": "a carefree, dazzling smile, head tilted",
-  "clothing_family": "skintight",
-  "clothing_subtype": "rainbow-ribboned bodysuit",
-  "clothing": "a skin-tight white bodysuit wound diagonally with rainbow ribbons that trail loose at her wrists and hips, a ribboned flower crown between her ears, soft violet-laced slippers",
-  "colors": [
-   [
-    "prism white",
-    "#f5f5fa"
-   ],
-   [
-    "rainbow violet",
-    "#9a5ae0"
-   ],
-   [
-    "sun yellow",
-    "#f2c838"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a crystal wand spraying fire, frost, lightning and wind all at once",
-  "work": "alchemy",
-  "transform": "",
-  "change": "new row for Elemental; audit: new twist: casts for looks; audit: outfit now a rainbow-ribboned bodysuit"
- },
- {
-  "key": "blood-magic",
-  "skill": "Blood",
-  "class": "Magic",
-  "from": null,
-  "action": "new",
-  "name": "Catkin gutter blood witch",
-  "body": "curvy",
-  "archetype_family": "delinquent",
-  "twist": "gutter witch who brawls with a split lip on purpose, because every drop she spills turns into a blade",
-  "personality": "cocky, loyal, vicious; bleeds first and grins",
-  "expression": "a smug, fanged smirk",
-  "clothing_family": "skimpy",
-  "clothing_subtype": "ragged",
-  "clothing": "a torn rose-pink slip-dress hacked short and knotted at the hip, slashes showing her bare midriff, a fuchsia leather choker, bone-bead bracelets, bandaged knuckles, black lace-up boots",
-  "colors": [
-   [
-    "rose pink",
-    "#d9607a"
-   ],
-   [
-    "fuchsia",
-    "#d03fbf"
-   ],
-   [
-    "bone",
-    "#e6dccb"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a curved bloodletting knife, her blood arcing into crimson whips and blades",
-  "work": "intimidation",
-  "transform": "",
-  "change": "new row for Blood; audit: new twist: bleeds into blades; audit: outfit now a slashed short slip-dress; colors: blood red -> rose pink"
- },
- {
-  "key": "unorthodox-magic",
-  "skill": "Unorthodox",
-  "class": "Magic",
-  "from": null,
-  "action": "new",
-  "name": "Catkin music-box enchantress",
-  "body": "slender",
-  "archetype_family": "mysterious",
-  "twist": "smoky-voiced enchantress whose music box plays the tune of whatever you most regret",
-  "personality": "smoky-voiced, wistful, knowing; hums along while her foes falter",
-  "expression": "a knowing, half-lidded smile",
-  "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "dress",
-  "clothing": "a fitted high-necked velvet-blue dress with silver clockwork buttons, long sleeves, a short cape, sheer dark stockings, heeled ankle boots",
-  "colors": [
-   [
-    "velvet blue",
-    "#1e2f6a"
-   ],
-   [
-    "clockwork silver",
-    "#c0c6d0"
-   ],
-   [
-    "music-box rose",
-    "#e09aa8"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a silver music box whose tune shapes into glowing notes that cut and shield",
-  "work": "artistry",
-  "transform": "",
-  "change": "new row for Unorthodox (Magic): music magic"
- },
- {
-  "key": "fae",
-  "skill": "Fae",
-  "class": "Spirit",
-  "from": null,
-  "action": "new",
-  "name": "Catkin grinning fae-cat",
-  "body": "curvy",
-  "archetype_family": "trickster",
-  "twist": "vanishes mid-sentence and reappears grinning on the nearest branch, a gift from a fae queen",
-  "personality": "mischievous, riddling, unbothered; never answers a question straight",
-  "expression": "a huge, sly, toothy grin",
-  "clothing_family": "revealing",
-  "clothing_subtype": "striped corset dress",
-  "clothing": "a purple-and-pink striped corset dress with a sweetheart neckline and a short ruffled skirt, sheer purple stockings with pink garters, a striped velvet fae cap with a crooked tip set between her ears",
-  "colors": [
-   [
-    "grin purple",
-    "#8a3fa8"
-   ],
-   [
-    "stripe pink",
-    "#f07ab8"
-   ],
-   [
-    "moon white",
-    "#f4f0f8"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a fae glamour: she flickers in and out of sight, leaving a glowing grin behind",
-  "work": "lore",
-  "transform": "",
-  "change": "new row for Fae"
- },
- {
-  "key": "holy",
-  "skill": "Holy",
-  "class": "Spirit",
-  "from": "Holy Magic",
-  "action": "edit",
-  "name": "Catkin dawn-bell priestess",
-  "body": "voluptuous",
-  "archetype_family": "onee-san",
-  "twist": "big-sister battle nun who heals with a slap on the back and a hug that cracks ribs",
-  "personality": "warm, boisterous, motherly; heals loudly",
-  "expression": "a warm, teasing smile, one eye half-closed",
-  "clothing_family": "uniform, body-hugging",
-  "clothing_subtype": "priestess vestments",
-  "clothing": "a fitted white-and-gold bell priestess's robe hugging her bust, waist and hips, a high collar, long fitted sleeves, a gold collar-piece hung with tiny bells, a sheer gold half-veil falling behind her cat ears, a soft pink sash, white heeled boots",
-  "colors": [
-   [
-    "white",
-    "#f4f4f2"
-   ],
-   [
-    "gold",
-    "#c9a23a"
-   ],
-   [
-    "soft pink",
-    "#f2b8c6"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a gilded bell staff whose ringing spreads rings of radiant light",
-  "work": "cooking",
-  "transform": "",
-  "change": "nun's habit swapped for sun-priestess vestments: three races' Holy rows wore a nun's habit (rule 7 look spread); persona kept; key spread: four Holy rows had a sun motif -> bells ringing out light; audit: new twist: a boisterous battle nun"
- },
- {
-  "key": "spirit-nature",
-  "skill": "Nature",
-  "class": "Spirit",
-  "from": null,
-  "action": "new",
-  "name": "Catkin white-tiger shaman",
-  "body": "voluptuous",
-  "archetype_family": "stoic warrior",
-  "twist": "mountain shaman who speaks only to the white tiger spirit and lets it judge her recruits",
-  "personality": "grave, proud, unshakable; her silence carries more weight than the captain's orders",
-  "expression": "a calm, unblinking stare",
-  "clothing_family": "revealing",
-  "clothing_subtype": "pelt cloak and plunging hide dress",
-  "clothing": "a white tiger-pelt cloak with the head worn as a hood, over a sleeveless deep-teal hide dress plunging to the sternum and slit high at the sides, bone-and-tooth necklaces, fur leg wraps",
-  "colors": [
-   [
-    "tiger white",
-    "#f0eee8"
-   ],
-   [
-    "deep teal",
-    "#0e4f55"
-   ],
-   [
-    "spirit blue",
-    "#5ab8e8"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a bone-hung shaman staff, a glowing white tiger spirit prowling beside her",
-  "work": "nature",
-  "transform": "",
-  "change": "new row for Nature (Spirit): a shaman with an animal spirit; audit: outfit now a tiger-pelt cloak over a plunging hide dress; colors: tiger white -> tiger white"
- },
- {
-  "key": "faith",
-  "skill": "Faith",
-  "class": "Spirit",
-  "from": null,
-  "action": "new",
-  "name": "Catkin shrine maiden",
-  "body": "slender",
-  "archetype_family": "sweetheart",
-  "twist": "shrine maiden who prays for every stray cat in camp by name",
-  "personality": "gentle, devout, soft-hearted; firm only about her prayers",
-  "expression": "a gentle, serene smile, eyes closed in prayer",
-  "clothing_family": "uniform, plain",
-  "clothing_subtype": "shrine maiden's robes",
-  "clothing": "a white shrine maiden's robe crossed snug at the chest, the wide sleeves tied back, bright red hakama trousers, a red cord bow at the chest, white socks with straw sandals",
-  "colors": [
-   [
-    "shrine white",
-    "#f6f4ef"
-   ],
-   [
-    "hakama red",
-    "#c41e2c"
-   ],
-   [
-    "sacred straw",
-    "#d9c08a"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a staff of sacred bells and a folded paper prayer",
-  "work": "animal-handling",
-  "transform": "",
-  "change": "new row for Faith: prayer and sacred bells"
- },
- {
-  "key": "draconic",
-  "skill": "Draconic",
-  "class": "Spirit",
-  "from": null,
-  "action": "new",
-  "name": "Catkin dragon dancer",
-  "body": "curvy",
-  "archetype_family": "idol / diva",
-  "twist": "festival dragon dancer who leads a spirit dragon through the battle like a parade",
-  "personality": "radiant, showy, crowd-loving; turns every fight into a festival",
-  "expression": "a radiant stage smile",
-  "clothing_family": "skintight",
-  "clothing_subtype": "scaled festival leotard",
-  "clothing": "a red-and-gold scaled leotard cut high on the hips, long red sleeves with gold tassels, gold thigh-high boots, a jade sash",
-  "colors": [
-   [
-    "festival red",
-    "#d0202a"
-   ],
-   [
-    "dragon gold",
-    "#e2b23a"
-   ],
-   [
-    "jade",
-    "#2a9a6a"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a gold dance pole, a slender, ribbon-like red-and-gold spirit dragon, no bigger than a tiger, coiling around her every move",
-  "work": "artistry",
-  "transform": "",
-  "change": "new row for Draconic"
- },
- {
-  "key": "animal-companion",
-  "skill": "Animal companion",
-  "class": "Spirit",
-  "from": "Animal Companion",
-  "action": "edit",
-  "name": "Catkin lynx huntress",
-  "body": "slender",
-  "archetype_family": "tough survivor",
-  "twist": "last survivor of a caravan lost in the snow, who owes her life to the lynx that dragged her out, and knows it",
-  "personality": "hard, wry, loyal to one creature; slow to warm to the company",
-  "expression": "a hard, wary stare that softens at the lynx",
-  "clothing_family": "skimpy",
-  "clothing_subtype": "furs under a caravan cloak",
-  "clothing": "a snow-lynx fur bandeau and matching short fur skirt, a bare toned belly, a heavy hooded saffron caravan cloak lined with grey fur thrown back off her shoulders, leather bracers, fur-wrapped boots to the knee",
-  "colors": [
-   [
-    "lynx grey",
-    "#9a9a9e"
-   ],
-   [
-    "caravan saffron",
-    "#f4b400"
-   ],
-   [
-    "fur cream",
-    "#e8dcc4"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a big grey lynx companion with tufted ears",
-  "work": "survival",
-  "transform": "",
-  "change": "critic (adults): \"wild girl\" -> wild woman; audit: new twist and outfit: a caravan survivor in furs; colors: lynx grey -> lynx grey"
- },
- {
-  "key": "unorthodox-spirit",
-  "skill": "Unorthodox",
-  "class": "Spirit",
-  "from": null,
-  "action": "new",
-  "name": "Catkin ghost-lantern ferrywoman",
-  "body": "voluptuous",
-  "archetype_family": "mysterious",
-  "twist": "ferrywoman of lost souls who carries the dead in her lantern until the company learns their names",
-  "personality": "soft-spoken, melancholy, unflappable; at ease with the dead",
-  "expression": "a faint, melancholy smile",
-  "clothing_family": "skintight",
-  "clothing_subtype": "bodysuit and mourning veil-cape",
-  "clothing": "a skin-tight black bodysuit with ghost-blue piping, a long sheer black mourning veil-cape, silver chains at her hips, black heeled boots",
-  "colors": [
-   [
-    "mourning black",
-    "#141418"
-   ],
-   [
-    "ghost blue",
-    "#7ad0f0"
-   ],
-   [
-    "candle gold",
-    "#e8c060"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "an iron lantern full of drifting ghost lights that fly out to fight",
-  "work": "lore",
-  "transform": "",
-  "change": "new row for Unorthodox (Spirit): a lantern of spirits"
- },
- {
-  "key": "nature",
-  "skill": "Nature",
-  "class": "Work",
-  "from": "Nature",
-  "action": "edit",
-  "name": "Catkin herb witch",
-  "body": "slender",
-  "archetype_family": "airhead",
-  "twist": "airhead who wanders off after butterflies mid-march and comes back with exactly the herb the surgeon needed",
-  "personality": "dreamy, scatterbrained, sweet; lucky in the woods",
-  "expression": "a dreamy, teasing smile, head tilted",
-  "clothing_family": "skimpy",
-  "clothing_subtype": "leaf crop top and petal skirt",
-  "clothing": "a mint-green leaf-trimmed crop top, a bare belly, a short butter-yellow skirt of layered leaves and petals, vines wound up her bare legs, butter-yellow sandals tied with pink flowers",
-  "colors": [
-   [
-    "mint green",
-    "#a8e0c0"
-   ],
-   [
-    "pink",
-    "#f2a5c0"
-   ],
-   [
-    "butter yellow",
-    "#f3e3a0"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a copper watering can and a basket of herbs",
-  "work": "nature",
-  "transform": "",
-  "change": "audit: new twist: chases butterflies, finds the right herb; colors: sage green -> mint green"
- },
- {
-  "key": "athletics",
-  "skill": "Athletics",
-  "class": "Work",
-  "from": "Athletics",
-  "action": "edit",
-  "name": "Catkin rope rigger",
-  "body": "athletic",
-  "archetype_family": "gruff grump",
-  "twist": "grumbling rigger who curses every knot, trusts no one else to tie them",
-  "personality": "gruff, blunt, competitive; curses every knot and trusts no one else to tie them",
-  "expression": "a competitive scowl with a faint blush",
-  "clothing_family": "revealing",
-  "clothing_subtype": "cropped work vest",
-  "clothing": "a sleeveless teal work vest laced snug and cropped under her bust, a bare toned belly, tight brown canvas work trousers rolled to the knee, a leather tool belt with a pulley hanging from it, leather wrist wraps, work boots",
-  "colors": [
-   [
-    "canvas brown",
-    "#8a6a48"
-   ],
-   [
-    "charcoal",
-    "#2a2826"
-   ],
-   [
-    "teal",
-    "#2aa59a"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a long coil of knotted hauling rope with an iron weight at the end",
-  "work": "athletics",
-  "transform": "",
-  "change": "adults check: youthful cue removed"
- },
- {
-  "key": "mining",
-  "skill": "Mining",
-  "class": "Work",
-  "from": "Mining",
-  "action": "keep",
-  "name": "Catkin gem miner",
-  "body": "thick",
-  "archetype_family": "genki",
-  "twist": "genki gem-hoarder who tries to pay her debts in pretty rocks",
-  "personality": "cheerful, tough, loud; a gem-hoarder who tries to pay her debts in pretty rocks",
-  "expression": "a big sunny grin",
-  "clothing_family": "uniform, plain",
-  "clothing_subtype": "miner's smock and hood",
-  "clothing": "a plain ochre canvas miner's smock belted at the waist, ochre canvas breeches tucked into chunky brown work boots, a padded brown leather hood pushed back so her cat ears show, a brown leather tool belt with a lantern hanging from it",
-  "colors": [
-   [
-    "ochre",
-    "#c8901a"
-   ],
-   [
-    "leather brown",
-    "#6b4426"
-   ],
-   [
-    "gem blue",
-    "#3a7ad4"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a pickaxe and a leather pouch bulging with gems",
-  "work": "mining",
-  "transform": "",
-  "change": ""
- },
- {
-  "key": "cooking",
-  "skill": "Cooking",
-  "class": "Work",
-  "from": "Cooking",
-  "action": "edit",
-  "name": "Catkin pastry cook",
-  "body": "voluptuous",
-  "archetype_family": "onee-san",
-  "twist": "motherly baker who bakes each merc a birthday cake and has never once got the date right",
-  "personality": "warm, motherly, hopeless with dates",
-  "expression": "a warm motherly smile with one eyebrow raised in warning",
-  "clothing_family": "uniform, body-hugging",
-  "clothing_subtype": "maid",
-  "clothing": "a fitted knee-length lilac pastry cook's dress with a square neckline and puffed short sleeves, hugging her bust and waist, a white apron laced tight around her waist with butter-yellow ties, a white kerchief at her neck, white stockings, lilac low-heeled shoes",
-  "colors": [
-   [
-    "lilac",
-    "#b79ad0"
-   ],
-   [
-    "white",
-    "#f4f4f2"
-   ],
-   [
-    "butter yellow",
-    "#f5d46e"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a rolling pin, a cloth piping bag and a tray of fruit tarts",
-  "work": "cooking",
-  "transform": "",
-  "change": "audit: new twist: birthday cakes on the wrong day"
- },
- {
-  "key": "crafting",
-  "skill": "Crafting",
-  "class": "Work",
-  "from": "Crafting",
-  "action": "edit",
-  "name": "Catkin carpenter",
-  "body": "athletic",
-  "archetype_family": "earnest hard worker",
-  "twist": "won't rest till joints are square; measures everything twice, people too",
-  "personality": "practical, earnest, tireless; won't rest till every joint is square, measures everything twice, people too",
-  "expression": "a focused frown with a blush",
-  "clothing_family": "uniform, plain",
-  "clothing_subtype": "bib-apron over cropped shirt",
-  "clothing": "a russet canvas carpenter's bib-apron with one strap slipped off over a cropped laced linen shirt showing her toned belly at the side, canvas breeches rolled to the knee, a copper-buckled tool belt, brown work boots",
-  "colors": [
-   [
-    "russet",
-    "#8a4a2a"
-   ],
-   [
-    "mustard",
-    "#d4a21a"
-   ],
-   [
-    "copper",
-    "#b8733a"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a saw and a mallet",
-  "work": "crafting",
-  "transform": "",
-  "change": "critic: denim overalls and tank top are modern -> bib-apron and laced linen shirt"
- },
- {
-  "key": "tailoring",
-  "skill": "Tailoring",
-  "class": "Work",
-  "from": "Tailoring",
-  "action": "edit",
-  "name": "Catkin dressmaker",
-  "body": "voluptuous",
-  "archetype_family": "ojou-sama",
-  "twist": "exiled noble who sews the gowns she used to wear and charges the court double for her taste",
-  "personality": "elegant, proud, sharp-tongued; sells her taste dearly",
-  "expression": "a sly, gossipy smile through half-closed eyes",
-  "clothing_family": "revealing",
-  "clothing_subtype": "half-laced bodice and slit skirt",
-  "clothing": "a plum velvet bodice half-laced over a lace-white chemise, a long plum skirt slit to the hip with a lace hem, lace-white stockings, rose-gold heeled shoes",
-  "colors": [
-   [
-    "plum",
-    "#6a2a5a"
-   ],
-   [
-    "lace white",
-    "#f6f1ea"
-   ],
-   [
-    "rose gold",
-    "#d9a08a"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "golden shears and a spool of rose-gold ribbon",
-  "work": "tailoring",
-  "transform": "",
-  "change": "audit: new twist: sells her taste, not secrets"
- },
- {
-  "key": "survival",
-  "skill": "Survival",
-  "class": "Work",
-  "from": "Survival",
-  "action": "edit",
-  "name": "Catkin wilds ranger",
-  "body": "slender",
-  "archetype_family": "klutz",
-  "twist": "anxious scout who reads omens in every bird, never lost",
-  "personality": "anxious, jumpy, clumsy, uncannily sure of the way; reads omens in every bird and never gets lost",
-  "expression": "a worried frown, darting narrowed amber eyes",
-  "clothing_family": "non-revealing, plain",
-  "clothing_subtype": "travel cloak",
-  "clothing": "a moss-green travel cloak thrown back over one shoulder so her ears show, a fitted oatmeal wool tunic cinched at the waist by a rust sash, snug brown breeches tucked into soft leather knee boots",
-  "colors": [
-   [
-    "moss green",
-    "#5a6b3a"
-   ],
-   [
-    "oatmeal wool",
-    "#d8cba8"
-   ],
-   [
-    "rust",
-    "#a8522a"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a hunting knife and a long ash walking staff",
-  "work": "survival",
-  "transform": "",
-  "change": "critic: shapeless plain clothes -> fitted tunic and breeches (still non-revealing, plain); family label dojikko -> klutz"
- },
- {
-  "key": "artistry",
-  "skill": "Artistry",
-  "class": "Work",
-  "from": "Performance",
-  "action": "edit",
-  "name": "Catkin street fiddler",
-  "body": "curvy",
-  "archetype_family": "delinquent",
-  "twist": "busker who fiddles under rich men's windows until they pay her to stop",
-  "personality": "cocky, cheeky, shameless; plays beautifully and charges for silence",
-  "expression": "a cheeky grin, one fang showing",
-  "clothing_family": "revealing",
-  "clothing_subtype": "cropped waistcoat and off-shoulder shirt",
-  "clothing": "a cropped mustard velvet waistcoat over a loose off-shoulder white shirt tied at the waist, a bare midriff, a short magenta skirt slit at the side, sheer black stockings, a feathered cap tilted between her ears, silver-buckled boots",
-  "colors": [
-   [
-    "mustard",
-    "#c9a227"
-   ],
-   [
-    "magenta",
-    "#c2185b"
-   ],
-   [
-    "silver",
-    "#c9ccd6"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a fiddle and bow",
-  "work": "artistry",
-  "transform": "",
-  "change": "persona and outfit changed: every race's Artistry row was an idol/diva in a gown (rule 7); colors and fiddle kept; colors: sapphire blue -> mustard"
- },
- {
-  "key": "negotiation",
-  "skill": "Negotiation",
-  "class": "Work",
-  "from": "Negotiation",
-  "action": "edit",
-  "name": "Catkin silk broker",
-  "body": "curvy",
-  "archetype_family": "onee-san",
-  "twist": "ara-ara broker who calls clients sweetie while selling their secrets",
-  "personality": "sweet, scheming, doting; an ara-ara broker who calls clients sweetie while selling their secrets",
-  "expression": "a sweet, scheming smile",
-  "clothing_family": "revealing",
-  "clothing_subtype": "merchant's finery",
-  "clothing": "a fitted mauve waistcoat buttoned low over a black lace bustier, a black velvet skirt slit high at one side, sheer black stockings, rose-gold-buckled black heels",
-  "colors": [
-   [
-    "mauve",
-    "#9c6b8e"
-   ],
-   [
-    "black",
-    "#1b1a1f"
-   ],
-   [
-    "rose gold",
-    "#d0907a"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a contract scroll and a rose-gold abacus",
-  "work": "negotiation",
-  "transform": "",
-  "change": "critic: pencil skirt and office suit are modern -> velvet skirt, merchant's finery; colors: emerald -> mauve"
- },
- {
-  "key": "leadership",
-  "skill": "Leadership",
-  "class": "Work",
-  "from": "Leadership",
-  "action": "edit",
-  "name": "Catkin banner captain",
-  "body": "slender",
-  "archetype_family": "strict disciplinarian",
-  "twist": "bellowing captain who can be heard across any battlefield and has never once needed a drummer",
-  "personality": "commanding, loud, protective; her voice is the signal",
-  "expression": "a stern commanding glare with a faint blush",
-  "clothing_family": "military",
-  "clothing_subtype": "open officer jacket",
-  "clothing": "a fitted royal-purple officer's jacket with steel buttons and white piping, open over a cropped white shirt showing her toned belly, steel epaulettes, white fitted breeches, purple knee-high riding boots",
-  "colors": [
-   [
-    "royal purple",
-    "#5a2a8a"
-   ],
-   [
-    "steel",
-    "#8a939c"
-   ],
-   [
-    "white",
-    "#f4f4f2"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a war banner on a pole",
-  "work": "leadership",
-  "transform": "",
-  "change": "clothing family relabeled revealing -> military (new family); outfit unchanged; audit: new twist: the voice is the signal"
- },
- {
-  "key": "intimidation",
-  "skill": "Intimidation",
-  "class": "Work",
-  "from": "Intimidation",
-  "action": "edit",
-  "name": "Catkin interrogator",
-  "body": "voluptuous",
-  "archetype_family": "sadist",
-  "twist": "smiling interrogator who asks once, nicely, then lets her barbed whip ask again",
-  "personality": "sweet-voiced, cruel, playful; patient for as long as you talk",
-  "expression": "a slow, sweet smile under cold half-closed eyes",
-  "clothing_family": "skintight",
-  "clothing_subtype": "studded jerkin, harness and long coat",
-  "clothing": "a skin-tight long-sleeved tangerine-and-black studded leather jerkin with a high collar, laced snug to her bust and waist, skin-tight black leather breeches, a steel-studded black harness strapped over the jerkin, tangerine leather gloves, an open black long coat to the calves, buckled black knee-high boots",
-  "colors": [
-   [
-    "black",
-    "#1b1a1f"
-   ],
-   [
-    "tangerine",
-    "#f28c28"
-   ],
-   [
-    "studded steel",
-    "#7e8a96"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a barbed whip coiled on her hip and a black ledger",
-  "work": "intimidation",
-  "transform": "",
-  "change": "critic: debt collector with a spiked chain copied the human row -> hostess with a barbed whip; audit: new twist: interrogator, not a third debt collector; colors: black -> black"
- },
- {
-  "key": "lore",
-  "skill": "Lore",
-  "class": "Work",
-  "from": "Lore",
-  "action": "edit",
-  "name": "Catkin archivist",
-  "body": "slender",
-  "archetype_family": "dandere",
-  "twist": "silent archivist who corrects the captain's battle plans in tiny margin notes",
-  "personality": "quiet, bookish, reserved; a silent archivist who corrects the captain's battle plans in tiny margin notes",
-  "expression": "a cool look cracking into a flustered flush, pushing up her glasses",
-  "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "buttoned archivist's coat-dress",
-  "clothing": "a high-buttoned slate-blue archivist's coat-dress, black linen sleeve guards to the elbow, round spectacles, a pen behind her ear, a ring of keys and a pen case at her belt, brown heeled ankle boots",
-  "colors": [
-   [
-    "slate blue",
-    "#4a5a8c"
-   ],
-   [
-    "brown",
-    "#6b4426"
-   ],
-   [
-    "black linen",
-    "#1b1a1f"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a heavy tome and a candle in a brass holder",
-  "work": "lore",
-  "transform": "",
-  "change": "critic: cardigan, pencil skirt and office suit are modern and copied the human Lore row -> archivist's gown; audit: outfit now a buttoned archivist's coat-dress with sleeve guards; colors: brown -> slate blue"
- },
- {
-  "key": "smithing",
-  "skill": "Smithing",
-  "class": "Work",
-  "from": "Smithing",
-  "action": "edit",
-  "name": "Catkin forge mistress",
-  "body": "thick",
-  "archetype_family": "gruff grump",
-  "twist": "forge mistress who only sells a blade to someone who can lift her hammer",
-  "personality": "gruff, proud, testing; judges every buyer by their grip",
-  "expression": "a gruff, appraising smirk",
-  "clothing_family": "uniform, plain",
-  "clothing_subtype": "kilt-apron and knotted shirt",
-  "clothing": "a short leather smith's kilt-apron over brown linen breeches, a sleeveless dusty-rose linen shirt knotted at the waist, thick leather gloves, heavy black work boots",
-  "colors": [
-   [
-    "leather brown",
-    "#6b4426"
-   ],
-   [
-    "dusty rose",
-    "#c48a8a"
-   ],
-   [
-    "ember orange",
-    "#e8641a"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a forge hammer and a sloshing quench bucket",
-  "work": "smithing",
-  "transform": "",
-  "change": "critic: third nap twist -> testing forge mistress; key spread: every Smithing row wore the same bib apron -> kilt-apron"
- },
- {
-  "key": "roguery",
-  "skill": "Roguery",
-  "class": "Work",
-  "from": "Roguery",
-  "action": "edit",
-  "name": "Catkin windowsill burglar",
-  "body": "slender",
-  "archetype_family": "lazy / laid-back",
-  "twist": "cat burglar who only robs houses with a warm windowsill to nap on first",
-  "personality": "languid, sly, unhurried; naps on the job and never gets caught",
-  "expression": "a sleepy, sly half-smile",
-  "clothing_family": "skintight",
-  "clothing_subtype": "striped bodysuit and half-mask",
-  "clothing": "a skin-tight violet-and-slate striped bodysuit, a violet half-mask pushed up between her ears, a silver-buckled belt of pouches, soft grey thigh-high boots",
-  "colors": [
-   [
-    "violet",
-    "#7a3ab8"
-   ],
-   [
-    "slate grey",
-    "#6a6e78"
-   ],
-   [
-    "silver",
-    "#c9ccd6"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a roll of lockpicks and a slim stiletto",
-  "work": "roguery",
-  "transform": "",
-  "change": "persona and look changed: three races' Roguery rows were tricksters in dark bodysuits (rule 7)"
- },
- {
-  "key": "animal-handling",
-  "skill": "Animal Handling",
-  "class": "Work",
-  "from": "Animal Handling",
-  "action": "edit",
-  "name": "Catkin caravan muleteer",
-  "body": "voluptuous",
-  "archetype_family": "genki",
-  "twist": "sunny muleteer who swaps mules at every village market and somehow always comes out two mules ahead",
-  "personality": "sunny, cheerful, loud; a born horse-trader",
-  "expression": "a warm, easy smile",
-  "clothing_family": "skimpy",
-  "clothing_subtype": "bodice and short breeches",
-  "clothing": "a laced suede bodice cropped under her bust, a bare belly, short suede breeches, a straw hat tipped back between her ears, tall riding boots",
-  "colors": [
-   [
-    "saddle tan",
-    "#b0844e"
-   ],
-   [
-    "mule grey",
-    "#7a7a80"
-   ],
-   [
-    "straw",
-    "#e8c95a"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a coiled drover's whip",
-  "work": "animal-handling",
-  "transform": "",
-  "change": "critic: gingham, denim cutoffs and cowboy boots are modern and copied the human row -> caravan muleteer; audit: new twist: a horse-trader"
- },
- {
-  "key": "doctor",
-  "skill": "Doctor",
-  "class": "Work",
-  "from": "Doctor",
-  "action": "edit",
-  "name": "Catkin regimental surgeon",
-  "body": "voluptuous",
-  "archetype_family": "sweetheart",
-  "twist": "gentle field doctor who keeps a lock of hair from every patient she lost",
-  "personality": "soft-spoken, gentle, quietly grieving; keeps a lock of hair from every patient she lost",
-  "expression": "a soft, warm smile",
-  "clothing_family": "military",
-  "clothing_subtype": "regimental surgeon's coat",
-  "clothing": "a fitted sage regimental surgeon's coat with silver buttons and a red cross on the sleeve, buttoned snug over her bust and cut to the knee, tight white breeches, tall black boots",
-  "colors": [
-   [
-    "white",
-    "#f4f4f2"
-   ],
-   [
-    "sage",
-    "#8aa688"
-   ],
-   [
-    "red",
-    "#c23a3a"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "a medical bag and rolls of bandages",
-  "work": "doctor",
-  "transform": "",
-  "change": "military moved here from Firearm (key spread), and the white doctor's coat dropped (critic: white coats on most Doctor rows); critic: sky blue shared with Weapon and shield -> sage"
- },
- {
-  "key": "alchemy",
-  "skill": "Alchemy",
-  "class": "Work",
-  "from": "Alchemy",
-  "action": "edit",
-  "name": "Catkin hermit alchemist",
-  "body": "curvy",
-  "archetype_family": "recluse",
-  "twist": "recluse who never leaves her smoke-filled wagon and trades potions through a hatch for gossip and sweets",
-  "personality": "reclusive, awkward, secretly kind; sociable only through a hatch",
-  "expression": "a wary, sleepy sidelong look, lips pressed in a small awkward line",
-  "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "alchemist's coat",
-  "clothing": "a fitted teal high-collar alchemist's coat buttoned snug over her bust and waist and flaring to the knee, over a long violet dress to the ankles, a brass-buckled belt of vial loops, brass-buckled boots",
-  "colors": [
-   [
-    "teal",
-    "#2aa59a"
-   ],
-   [
-    "brass",
-    "#b5893a"
-   ],
-   [
-    "violet",
-    "#7a3ab8"
-   ]
-  ],
-  "furry": "ears",
-  "gear": "glowing vials and a mortar and pestle",
-  "work": "alchemy",
-  "transform": "",
-  "change": "family label recluse (otaku / NEET adapted) -> recluse; audit: new twist: trades through a hatch"
- }
+  {
+    "key": "two-handed-heavy",
+    "skill": "Two-handed heavy",
+    "class": "Melee",
+    "from": null,
+    "action": "new",
+    "name": "Catkin pink-hammer bruiser",
+    "body": "curvy",
+    "archetype_family": "gyaru",
+    "twist": "flashy gyaru who paints her war hammer pink and flattens anyone who mocks it",
+    "personality": "flashy, loud, vain, fearless; treats a brawl like a night out",
+    "expression": "a flashy grin with a wink, one fang showing",
+    "clothing_family": "armored",
+    "clothing_subtype": "pink breastplate over bare midriff",
+    "clothing": "a pink-enamelled steel breastplate cut above a bare midriff, a short skirt of steel tassets over tiny black shorts, one pink pauldron, pink-enamelled armored thigh-high boots",
+    "colors": [
+      [
+        "hot pink",
+        "#e84a90"
+      ],
+      [
+        "polished steel",
+        "#a8b0b8"
+      ],
+      [
+        "jet black",
+        "#17161b"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a huge two-handed war hammer with a pink-enamelled head as big as a barrel",
+    "work": "crafting",
+    "transform": "",
+    "height_cm": 162,
+    "change": "new row for Two-handed heavy: a huge war hammer on a curvy, not hyper-muscular build"
+  },
+  {
+    "key": "two-handed-graceful",
+    "skill": "Two-handed graceful",
+    "class": "Melee",
+    "from": "Two-handed",
+    "action": "edit",
+    "name": "Catkin temple guardian",
+    "body": "curvy",
+    "archetype_family": "holy saint",
+    "twist": "warrior-nun of a cat temple who meditates mid-battle and cuts without opening her eyes",
+    "personality": "serene, disciplined, courteous; meditates mid-battle and cuts without opening her eyes",
+    "expression": "a serene face, eyes closed, lips closed",
+    "clothing_family": "armored",
+    "clothing_subtype": "lacquered lamellar",
+    "clothing": "indigo and black lacquered lamellar samurai armor: a fitted cuirass shaped to her bust and narrow waist, layered turquoise-laced shoulder guards and a split skirt of lamellar plates over a fitted black kimono, lamellar forearm guards over the kimono sleeves, an indigo obi, black tabi boots with lacquered shin guards",
+    "colors": [
+      [
+        "indigo",
+        "#2e2a7a"
+      ],
+      [
+        "black lacquer",
+        "#1b1a1f"
+      ],
+      [
+        "turquoise",
+        "#30c0b8"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a long nodachi held in both hands, its black lacquered sheath on her back",
+    "work": "nature",
+    "transform": "",
+    "height_cm": 168,
+    "change": "moved from the old Two-handed row to Two-handed graceful (her nodachi is the graceful two-hander); persona changed from stoic warrior, which three races had on this key (rule 7); look kept; colors: burnt orange -> indigo"
+  },
+  {
+    "key": "polearm",
+    "skill": "Polearm",
+    "class": "Melee",
+    "from": "Polearm",
+    "action": "edit",
+    "name": "Catkin glaive sentinel",
+    "body": "slender",
+    "archetype_family": "kuudere",
+    "twist": "palace guard of a fallen throne who serves the company coolly and politely, until she finds a crown worth guarding again",
+    "personality": "quiet, cold, precise, formally polite; loyal to the post, not the person",
+    "expression": "a cold, unreadable stare, lips closed",
+    "clothing_family": "revealing",
+    "clothing_subtype": "high-collared qipao",
+    "clothing": "a fitted black high-collared qipao-style dress with gold piping and bare shoulders, a turquoise skirt panel slit to the hip on both sides, long black opera gloves, black thigh-high stockings, turquoise heeled boots",
+    "colors": [
+      [
+        "black",
+        "#16141a"
+      ],
+      [
+        "turquoise",
+        "#30c0b8"
+      ],
+      [
+        "gold",
+        "#c9a23a"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a long glaive with a gold-banded shaft",
+    "work": "leadership",
+    "transform": "",
+    "height_cm": 174,
+    "change": "audit: new twist: guard of a fallen throne; colors: crimson -> black"
+  },
+  {
+    "key": "weapon-and-shield",
+    "skill": "Weapon and shield",
+    "class": "Melee",
+    "from": "Weapon and Shield",
+    "action": "edit",
+    "name": "Catkin tower guard",
+    "body": "curvy",
+    "archetype_family": "tsundere",
+    "twist": "rival knight who swears she stays only until she beats the captain in a duel, and throws her shield in front of every arrow meant for him",
+    "personality": "prickly, brave, a bit clumsy; guards what she means to beat",
+    "expression": "a stubborn scowl, lips pressed tight, a faint flush on her cheekbones",
+    "clothing_family": "armored",
+    "clothing_subtype": "black knight's full plate",
+    "clothing": "full blackened-steel knight's plate edged in silver and fitted to her curves: a black breastplate, layered pauldrons, black faulds over her hips, black cuisses and greaves, black gauntlets, a sky-blue sash at her waist, no helmet so her ears show",
+    "colors": [
+      [
+        "blackened steel",
+        "#2a2c31"
+      ],
+      [
+        "silver edge",
+        "#c0c6cf"
+      ],
+      [
+        "sky blue",
+        "#7cc0ea"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a flanged mace and a tall tower shield",
+    "work": "smithing",
+    "transform": "",
+    "height_cm": 164,
+    "change": "audit: new twist (rival-knight tsundere) and outfit (black knight's full plate)"
+  },
+  {
+    "key": "dual-wield",
+    "skill": "Dual wield",
+    "class": "Melee",
+    "from": "Dual Wield",
+    "action": "edit",
+    "name": "Catkin blade dancer",
+    "body": "slender",
+    "archetype_family": "genki",
+    "twist": "street acrobat who flips over every wall instead of using the gate, and fights the same way",
+    "personality": "cheeky, restless, showy; never stands still, never takes the easy way",
+    "expression": "a cheeky open-mouthed grin mid-flip, one small fang showing",
+    "clothing_family": "skintight",
+    "clothing_subtype": "seamed bodysuit and steel greaves",
+    "clothing": "a skintight teal bodysuit with black seams from collar to ankles, hugging her lean figure, steel bracers, steel greaves over the shins, a short black cape lined in teal, a black knife belt at her hips, soft black ankle boots",
+    "colors": [
+      [
+        "teal",
+        "#1f8a8a"
+      ],
+      [
+        "black",
+        "#1b1a1f"
+      ],
+      [
+        "steel",
+        "#8a939c"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "twin curved daggers",
+    "work": "athletics",
+    "transform": "",
+    "height_cm": 165,
+    "change": "critic: burnt orange near-duplicated the table's graceful row -> teal; audit: new twist: a street acrobat"
+  },
+  {
+    "key": "single-weapon",
+    "skill": "Single weapon",
+    "class": "Melee",
+    "from": "Single Weapon",
+    "action": "edit",
+    "name": "Catkin katana champion",
+    "body": "slender",
+    "archetype_family": "schemer",
+    "twist": "smiling duelist who hires out as a noble's champion and quietly works for his rival too",
+    "personality": "proud, scheming, charming; paid by both sides",
+    "expression": "a charming, calculating smile with one eyebrow raised",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "cropped jacket over binding wrap",
+    "clothing": "a cropped violet jacket with a high collar and emerald lining, a white binding wrap over her bust, a bare toned belly, violet hakama-style shorts with an emerald sash, white thigh-high socks, black split-toe boots",
+    "colors": [
+      [
+        "violet",
+        "#6a2fa0"
+      ],
+      [
+        "white",
+        "#f4f4f2"
+      ],
+      [
+        "emerald",
+        "#11845b"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a katana in a lacquered violet sheath",
+    "work": "roguery",
+    "transform": "",
+    "height_cm": 167,
+    "change": "critic (style): a nodachi is a two-hander -> katana; audit: new twist: champion for both sides; colors: navy -> violet"
+  },
+  {
+    "key": "unarmed",
+    "skill": "Unarmed",
+    "class": "Melee",
+    "from": "Unarmed",
+    "action": "edit",
+    "name": "Catkin pit fighter",
+    "body": "athletic",
+    "archetype_family": "tomboy",
+    "twist": "cocky tomboy brawler who only picks fights with brutes twice her size and wears a knuckle-wrap from each loser on her belt",
+    "personality": "cocky, rowdy, trash-talking; collects knuckle-wraps from bigger brutes",
+    "expression": "a fierce feral snarl, fangs bared, eyes narrowed",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "bandeau and loincloth",
+    "clothing": "a chartreuse bandeau knotted at the front, a long chartreuse loincloth hanging front and back from a wide black leather belt hung with trophy knuckle-wraps, bare hips, black leather arm wraps to the elbow, black steel-capped boots",
+    "colors": [
+      [
+        "chartreuse",
+        "#a4c639"
+      ],
+      [
+        "black",
+        "#1b1a1f"
+      ],
+      [
+        "coral",
+        "#f07a63"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "coral hand wraps up to the elbows and steel-capped boots",
+    "work": "intimidation",
+    "transform": "",
+    "height_cm": 168,
+    "change": "audit: new twist and outfit: trophy-collecting giant-hunter in a loincloth; colors: scarlet -> chartreuse"
+  },
+  {
+    "key": "natural-weapons",
+    "skill": "Natural weapons",
+    "class": "Melee",
+    "from": "Berserk",
+    "action": "edit",
+    "name": "Catkin wildcat clawdancer",
+    "body": "curvy",
+    "archetype_family": "yandere",
+    "twist": "sweet, clingy camp sweetheart who laughs low while shredding anyone near her captain",
+    "personality": "sweet, clingy, possessive; laughs low while shredding anyone near her captain",
+    "expression": "a sweet, low-lidded smile, red eyes glowing",
+    "clothing_family": "skintight",
+    "clothing_subtype": "tiger-striped catsuit",
+    "clothing": "a sleeveless skin-tight tawny-gold catsuit of tiger-striped hide with umber stripes from collar to ankles, shaggy fur trim at the collar and ankle cuffs, her bare tan human arms, a forest-green leather harness crossed over the catsuit, umber leather boots",
+    "colors": [
+      [
+        "tawny gold",
+        "#d49a2a"
+      ],
+      [
+        "umber",
+        "#5a3418"
+      ],
+      [
+        "forest green",
+        "#244a2a"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "no weapon: her own long hooked cat claws on her human hands and a lashing tail, raking in a low pounce",
+    "work": "cooking",
+    "transform": "",
+    "height_cm": 166,
+    "change": "Berserk becomes Natural weapons (D-0580): renamed, the iron tiger claws are dropped and she fights with her own claws and tail; persona and look kept; critic (adults): \"girl\" and giggles -> a grown woman's low laugh; colors: tawny gold -> tawny gold"
+  },
+  {
+    "key": "unorthodox-melee",
+    "skill": "Unorthodox",
+    "class": "Melee",
+    "from": null,
+    "action": "new",
+    "name": "Catkin chain-sickle courtesan",
+    "body": "voluptuous",
+    "archetype_family": "femme fatale",
+    "twist": "courtesan-spy who pours your wine with one hand and hides a chain-sickle in the other",
+    "personality": "silky, patient, deadly; flirts and measures you for the chain at the same time",
+    "expression": "a slow, sultry smile over one bare shoulder",
+    "clothing_family": "revealing",
+    "clothing_subtype": "off-shoulder kimono",
+    "clothing": "a magenta silk kimono-style robe worn off the shoulders with a deep neckline, slit to the hip, a wide saffron obi, pearl hairpins between her ears, black lacquered sandals",
+    "colors": [
+      [
+        "magenta",
+        "#b0185a"
+      ],
+      [
+        "saffron",
+        "#f4b400"
+      ],
+      [
+        "pearl",
+        "#ece6e0"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a kusarigama: a sickle on a long weighted chain, whirled around her",
+    "work": "roguery",
+    "transform": "",
+    "height_cm": 170,
+    "change": "new row for Unorthodox (Melee): a chain-sickle; colors: midnight plum -> magenta"
+  },
+  {
+    "key": "bow",
+    "skill": "Bow",
+    "class": "Ranged",
+    "from": "Shooting",
+    "action": "edit",
+    "name": "Catkin steppe archer",
+    "body": "slender",
+    "archetype_family": "kuudere",
+    "twist": "deadpan huntress who claims the best cut of every kill and shares it only with the cook",
+    "personality": "calm, quiet, deadpan; generous only with the cook",
+    "expression": "a calm, steady gaze, mouth relaxed",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "cropped top and riding shorts",
+    "clothing": "a leather bracer harness over a cropped olive top, a bare toned belly, khaki riding shorts with a turquoise-studded belt, olive wrap boots to the knee, one long khaki archer's glove",
+    "colors": [
+      [
+        "olive",
+        "#6b6b2a"
+      ],
+      [
+        "khaki",
+        "#b5a878"
+      ],
+      [
+        "turquoise",
+        "#30c0b8"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a short horse bow and a hip quiver of arrows",
+    "work": "survival",
+    "transform": "",
+    "height_cm": 174,
+    "change": "audit: twist no longer counts kills; colors: maroon -> olive"
+  },
+  {
+    "key": "crossbow",
+    "skill": "Crossbow",
+    "class": "Ranged",
+    "from": null,
+    "action": "new",
+    "name": "Catkin rooftop sniper",
+    "body": "slender",
+    "archetype_family": "mysterious",
+    "twist": "rooftop sniper who has never once been seen climbing up",
+    "personality": "quiet, uncanny, unhurried; always already in position",
+    "expression": "a faint, unreadable smile, one eye on the sights",
+    "clothing_family": "skintight",
+    "clothing_subtype": "leather catsuit and bandolier",
+    "clothing": "a skin-tight midnight-blue leather catsuit with amber stitching, a bolt bandolier across her chest, a short hooded tan capelet, buckled thigh straps, soft midnight-blue boots",
+    "colors": [
+      [
+        "midnight blue",
+        "#1b2244"
+      ],
+      [
+        "cat-eye amber",
+        "#e0a03a"
+      ],
+      [
+        "tan",
+        "#c8a878"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a repeating crossbow with a box magazine of bolts on top",
+    "work": "athletics",
+    "transform": "",
+    "height_cm": 169,
+    "change": "new row for Crossbow (her table's old Shooting row is a bow archer and stays on Bow); colors: dusk grey -> midnight blue"
+  },
+  {
+    "key": "throwing",
+    "skill": "Throwing",
+    "class": "Ranged",
+    "from": "Throwing",
+    "action": "edit",
+    "name": "Catkin circus knife-thrower",
+    "body": "slender",
+    "archetype_family": "smug tease",
+    "twist": "vain star of the knife act who only throws blindfolded, because it looks better",
+    "personality": "vain, showy, secretly diligent; practices alone till dawn",
+    "expression": "a vain, sultry stage smile",
+    "clothing_family": "skintight",
+    "clothing_subtype": "circus leotard",
+    "clothing": "a long-sleeved high-cut pink circus leotard with teal sequined trim and a high collar, sheer pink stockings, short teal fingerless gloves, white heeled boots",
+    "colors": [
+      [
+        "pink",
+        "#f28ab2"
+      ],
+      [
+        "teal",
+        "#2aa59a"
+      ],
+      [
+        "white",
+        "#f4f4f2"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a bandolier of balanced throwing knives, three fanned in each hand",
+    "work": "artistry",
+    "transform": "",
+    "height_cm": 166,
+    "change": "chakrams swapped for circus throwing knives: four races' Throwing rows threw chakrams (rule 7 look spread); persona and outfit kept; critic (adults): bratty grin -> a grown star's vanity, family smug tease; family label brat -> smug tease; audit: new twist: blindfolded for the look"
+  },
+  {
+    "key": "firearm",
+    "skill": "Firearm",
+    "class": "Ranged",
+    "from": null,
+    "action": "new",
+    "name": "Catkin hand-cannon gunner",
+    "body": "curvy",
+    "archetype_family": "hot-blooded",
+    "twist": "loudmouth gunner who names every shot after an ex",
+    "personality": "brash, loud, fearless, laughs at the recoil",
+    "expression": "a wild, open-mouthed laugh, ears pinned back",
+    "clothing_family": "uniform, body-hugging",
+    "clothing_subtype": "powder-guild uniform",
+    "clothing": "a fitted soot-black powder-guild gunner's tunic with lemon-yellow piping and brass buttons, buttoned snug over her bust, a lemon-yellow sash, tight black breeches, tall boots, a powder flask on a cord",
+    "colors": [
+      [
+        "artillery black",
+        "#1c1c22"
+      ],
+      [
+        "facing lemon",
+        "#f2e04a"
+      ],
+      [
+        "brass",
+        "#c49638"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a short brass hand cannon braced on her hip, smoke curling from the muzzle",
+    "work": "alchemy",
+    "transform": "",
+    "height_cm": 166,
+    "change": "new row for Firearm, in the new military family; colors: artillery black -> artillery black"
+  },
+  {
+    "key": "unorthodox-ranged",
+    "skill": "Unorthodox",
+    "class": "Ranged",
+    "from": null,
+    "action": "new",
+    "name": "Catkin pampas horse-hunter",
+    "body": "curvy",
+    "archetype_family": "tomboy",
+    "twist": "pampas rider who brings down runaway horses with her bolas, then names every one",
+    "personality": "easygoing, cocky, warm with animals and blunt with people",
+    "expression": "a cocky grin, hat brim tipped back",
+    "clothing_family": "revealing",
+    "clothing_subtype": "hide bodice and poncho",
+    "clothing": "a laced hide bodice, a striped woven poncho thrown over one shoulder, a short split riding skirt, a flat felt hat between her ears, leather leg wraps",
+    "colors": [
+      [
+        "saddle brown",
+        "#8a5a32"
+      ],
+      [
+        "poncho red",
+        "#b8402a"
+      ],
+      [
+        "sunset orange",
+        "#e8762a"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a set of weighted leather bolas whirling overhead",
+    "work": "animal-handling",
+    "transform": "",
+    "height_cm": 166,
+    "change": "new row for Unorthodox (Ranged): bolas"
+  },
+  {
+    "key": "fire-magic",
+    "skill": "Fire",
+    "class": "Magic",
+    "from": "Fire Magic",
+    "action": "edit",
+    "name": "Catkin wildfire witch",
+    "body": "curvy",
+    "archetype_family": "delinquent",
+    "twist": "wild witch who torches a tavern a week and sneaks back to pay for it",
+    "personality": "wild, hot-tempered, reckless; torches a tavern a week and sneaks back to pay for it",
+    "expression": "a hungry, wild grin, eyes burning",
+    "clothing_family": "revealing",
+    "clothing_subtype": "flame-hemmed cut-out leather dress",
+    "clothing": "a short fuchsia leather dress laced at the sides with cut-outs over her hips and a hem cut in flame-shaped points, a charred-black cropped capelet, rusted-iron arm cuffs, black sandals laced up the calf",
+    "colors": [
+      [
+        "fuchsia",
+        "#c8247a"
+      ],
+      [
+        "charred black",
+        "#18161a"
+      ],
+      [
+        "rusted iron",
+        "#8f3b1b"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a ruby-tipped staff wreathed in fire",
+    "work": "cooking",
+    "transform": "",
+    "height_cm": 166,
+    "change": "adults sweep: \"bad girl\" -> witch; audit: outfit now a scorched cut-out leather dress; colors: deep red -> fuchsia"
+  },
+  {
+    "key": "frost-magic",
+    "skill": "Frost",
+    "class": "Magic",
+    "from": "Frost Magic",
+    "action": "edit",
+    "name": "Catkin frost ledger-witch",
+    "body": "curvy",
+    "archetype_family": "schemer",
+    "twist": "petty grudge-keeper who logs every slight in a frost-bound ledger and repays each one exactly",
+    "personality": "aloof, sharp-tongued, exacting; logs every slight and repays each one exactly, with interest in frost",
+    "expression": "a cool, disdainful half-lidded look with a faint blush",
+    "clothing_family": "revealing",
+    "clothing_subtype": "cut-out bodice and bolero",
+    "clothing": "a lavender bolero trimmed in white fur over a fitted lavender bodice cut out in a diamond at the cleavage and at the waist, a short orchid fur-trimmed wrap skirt slit at the hip, orchid thigh-high boots with ice-blue laces, the frost-bound ledger chained at her hip",
+    "colors": [
+      [
+        "pale lavender",
+        "#c8b8e8"
+      ],
+      [
+        "orchid",
+        "#c060b0"
+      ],
+      [
+        "ice blue",
+        "#8fd8f5"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a frost-bound ledger whose pages fly out as ice blades",
+    "work": "negotiation",
+    "transform": "",
+    "height_cm": 167,
+    "change": "persona changed from the kuudere ice queen the Frost rows of every race shared (rule 7); look kept; critic (style): the frozen hand mirror read as Unorthodox mirror magic and copied the wolfkin row -> frost ledger; audit: outfit now a cut-out bodice and fur bolero; adults check: pleated skirt removed; colors: pale lavender -> pale lavender"
+  },
+  {
+    "key": "lightning-magic",
+    "skill": "Lightning",
+    "class": "Magic",
+    "from": "Lightning Magic",
+    "action": "edit",
+    "name": "Catkin lusty storm witch",
+    "body": "curvy",
+    "archetype_family": "lusty",
+    "twist": "storm witch whose hair and tail crackle with static whenever a big, brawny man walks past, and she points at it and says \"see, that one\"",
+    "personality": "brazen, playful, thirsty; purrs out loud at broad shoulders and never pretends otherwise",
+    "expression": "a flushed, toothy grin, ears perked, sparks in her eyes",
+    "clothing_family": "skintight",
+    "clothing_subtype": "storm-silk top and zigzag leggings",
+    "clothing": "a skin-tight sleeveless cobalt storm-silk top with a keyhole at the bust, skin-tight black leggings with electric-yellow zigzag seams down the legs, an open cropped black jacket with yellow trim slipping off one shoulder, black laced boots to the knee",
+    "colors": [
+      [
+        "electric yellow",
+        "#f5d90a"
+      ],
+      [
+        "black",
+        "#1b1a1f"
+      ],
+      [
+        "cobalt",
+        "#1f4fbf"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a sparking storm orb floating above her palm, her hair and tail fluffed up with crackling static",
+    "work": "doctor",
+    "transform": "",
+    "height_cm": 166,
+    "change": "critic (adults): giggly, tongue out -> a wild grin; lusty: persona genki -> lusty: static crackles in her hair and tail when a brawny man passes; keyhole top, static in gear"
+  },
+  {
+    "key": "dark-magic",
+    "skill": "Dark",
+    "class": "Magic",
+    "from": "Dark Magic",
+    "action": "edit",
+    "name": "Catkin hex witch",
+    "body": "curvy",
+    "archetype_family": "chuunibyou",
+    "twist": "wannabe villainess who names dolls after rivals, can't pin a single one",
+    "personality": "dramatic, gothic, mischievous; a would-be villainess who names her dolls after rivals and can't pin a single one",
+    "expression": "a toying smile, one finger at her lips",
+    "clothing_family": "revealing",
+    "clothing_subtype": "gothic cut-out corset dress",
+    "clothing": "a black-and-acid-green gothic corset dress with bare shoulders and a heart-shaped cut-out at the cleavage, a short layered lace skirt, a lace choker with a silver pin, a small tilted black top hat between her ears, acid-green-and-black striped stockings, buckled heeled boots",
+    "colors": [
+      [
+        "black",
+        "#16141a"
+      ],
+      [
+        "acid green",
+        "#8cc63f"
+      ],
+      [
+        "silver lace",
+        "#c9ccd6"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a grimoire bound in black leather",
+    "work": "tailoring",
+    "transform": "",
+    "height_cm": 164,
+    "change": "critic: platform boots are modern goth -> heeled boots; audit: outfit now a gothic cut-out corset dress with a top hat; colors: black -> black"
+  },
+  {
+    "key": "elemental-magic",
+    "skill": "Elemental",
+    "class": "Magic",
+    "from": null,
+    "action": "new",
+    "name": "Catkin prism witch",
+    "body": "voluptuous",
+    "archetype_family": "airhead",
+    "twist": "airhead mage who blends all four elements into a pretty rainbow because it looks nicer, and the blast is enormous",
+    "personality": "carefree, scatterbrained, sunny; casts for looks",
+    "expression": "a carefree, dazzling smile, head tilted",
+    "clothing_family": "skintight",
+    "clothing_subtype": "rainbow-ribboned bodysuit",
+    "clothing": "a skin-tight white bodysuit wound diagonally with rainbow ribbons that trail loose at her wrists and hips, a ribboned flower crown between her ears, soft violet-laced slippers",
+    "colors": [
+      [
+        "prism white",
+        "#f5f5fa"
+      ],
+      [
+        "rainbow violet",
+        "#9a5ae0"
+      ],
+      [
+        "sun yellow",
+        "#f2c838"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a crystal wand spraying fire, frost, lightning and wind all at once",
+    "work": "alchemy",
+    "transform": "",
+    "height_cm": 165,
+    "change": "new row for Elemental; audit: new twist: casts for looks; audit: outfit now a rainbow-ribboned bodysuit"
+  },
+  {
+    "key": "blood-magic",
+    "skill": "Blood",
+    "class": "Magic",
+    "from": null,
+    "action": "new",
+    "name": "Catkin gutter blood witch",
+    "body": "curvy",
+    "archetype_family": "delinquent",
+    "twist": "gutter witch who brawls with a split lip on purpose, because every drop she spills turns into a blade",
+    "personality": "cocky, loyal, vicious; bleeds first and grins",
+    "expression": "a smug, fanged smirk",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "ragged",
+    "clothing": "a torn rose-pink slip-dress hacked short and knotted at the hip, slashes showing her bare midriff, a fuchsia leather choker, bone-bead bracelets, bandaged knuckles, black lace-up boots",
+    "colors": [
+      [
+        "rose pink",
+        "#d9607a"
+      ],
+      [
+        "fuchsia",
+        "#d03fbf"
+      ],
+      [
+        "bone",
+        "#e6dccb"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a curved bloodletting knife, her blood arcing into crimson whips and blades",
+    "work": "intimidation",
+    "transform": "",
+    "height_cm": 166,
+    "change": "new row for Blood; audit: new twist: bleeds into blades; audit: outfit now a slashed short slip-dress; colors: blood red -> rose pink"
+  },
+  {
+    "key": "unorthodox-magic",
+    "skill": "Unorthodox",
+    "class": "Magic",
+    "from": null,
+    "action": "new",
+    "name": "Catkin music-box enchantress",
+    "body": "slender",
+    "archetype_family": "mysterious",
+    "twist": "smoky-voiced enchantress whose music box plays the tune of whatever you most regret",
+    "personality": "smoky-voiced, wistful, knowing; hums along while her foes falter",
+    "expression": "a knowing, half-lidded smile",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothing_subtype": "dress",
+    "clothing": "a fitted high-necked velvet-blue dress with silver clockwork buttons, long sleeves, a short cape, sheer dark stockings, heeled ankle boots",
+    "colors": [
+      [
+        "velvet blue",
+        "#1e2f6a"
+      ],
+      [
+        "clockwork silver",
+        "#c0c6d0"
+      ],
+      [
+        "music-box rose",
+        "#e09aa8"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a silver music box whose tune shapes into glowing notes that cut and shield",
+    "work": "artistry",
+    "transform": "",
+    "height_cm": 169,
+    "change": "new row for Unorthodox (Magic): music magic"
+  },
+  {
+    "key": "fae",
+    "skill": "Fae",
+    "class": "Spirit",
+    "from": null,
+    "action": "new",
+    "name": "Catkin grinning fae-cat",
+    "body": "curvy",
+    "archetype_family": "trickster",
+    "twist": "vanishes mid-sentence and reappears grinning on the nearest branch, a gift from a fae queen",
+    "personality": "mischievous, riddling, unbothered; never answers a question straight",
+    "expression": "a huge, sly, toothy grin",
+    "clothing_family": "revealing",
+    "clothing_subtype": "striped corset dress",
+    "clothing": "a purple-and-pink striped corset dress with a sweetheart neckline and a short ruffled skirt, sheer purple stockings with pink garters, a striped velvet fae cap with a crooked tip set between her ears",
+    "colors": [
+      [
+        "grin purple",
+        "#8a3fa8"
+      ],
+      [
+        "stripe pink",
+        "#f07ab8"
+      ],
+      [
+        "moon white",
+        "#f4f0f8"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a fae glamour: she flickers in and out of sight, leaving a glowing grin behind",
+    "work": "lore",
+    "transform": "",
+    "height_cm": 162,
+    "change": "new row for Fae"
+  },
+  {
+    "key": "holy",
+    "skill": "Holy",
+    "class": "Spirit",
+    "from": "Holy Magic",
+    "action": "edit",
+    "name": "Catkin dawn-bell priestess",
+    "body": "voluptuous",
+    "archetype_family": "onee-san",
+    "twist": "big-sister battle nun who heals with a slap on the back and a hug that cracks ribs",
+    "personality": "warm, boisterous, motherly; heals loudly",
+    "expression": "a warm, teasing smile, one eye half-closed",
+    "clothing_family": "uniform, body-hugging",
+    "clothing_subtype": "priestess vestments",
+    "clothing": "a fitted white-and-gold bell priestess's robe hugging her bust, waist and hips, a high collar, long fitted sleeves, a gold collar-piece hung with tiny bells, a sheer gold half-veil falling behind her cat ears, a soft pink sash, white heeled boots",
+    "colors": [
+      [
+        "white",
+        "#f4f4f2"
+      ],
+      [
+        "gold",
+        "#c9a23a"
+      ],
+      [
+        "soft pink",
+        "#f2b8c6"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a gilded bell staff whose ringing spreads rings of radiant light",
+    "work": "cooking",
+    "transform": "",
+    "height_cm": 170,
+    "change": "nun's habit swapped for sun-priestess vestments: three races' Holy rows wore a nun's habit (rule 7 look spread); persona kept; key spread: four Holy rows had a sun motif -> bells ringing out light; audit: new twist: a boisterous battle nun"
+  },
+  {
+    "key": "spirit-nature",
+    "skill": "Nature",
+    "class": "Spirit",
+    "from": null,
+    "action": "new",
+    "name": "Catkin white-tiger shaman",
+    "body": "voluptuous",
+    "archetype_family": "stoic warrior",
+    "twist": "mountain shaman who speaks only to the white tiger spirit and lets it judge her recruits",
+    "personality": "grave, proud, unshakable; her silence carries more weight than the captain's orders",
+    "expression": "a calm, unblinking stare",
+    "clothing_family": "revealing",
+    "clothing_subtype": "pelt cloak and plunging hide dress",
+    "clothing": "a white tiger-pelt cloak with the head worn as a hood, over a sleeveless deep-teal hide dress plunging to the sternum and slit high at the sides, bone-and-tooth necklaces, fur leg wraps",
+    "colors": [
+      [
+        "tiger white",
+        "#f0eee8"
+      ],
+      [
+        "deep teal",
+        "#0e4f55"
+      ],
+      [
+        "spirit blue",
+        "#5ab8e8"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a bone-hung shaman staff, a glowing white tiger spirit prowling beside her",
+    "work": "nature",
+    "transform": "",
+    "height_cm": 166,
+    "change": "new row for Nature (Spirit): a shaman with an animal spirit; audit: outfit now a tiger-pelt cloak over a plunging hide dress; colors: tiger white -> tiger white"
+  },
+  {
+    "key": "faith",
+    "skill": "Faith",
+    "class": "Spirit",
+    "from": null,
+    "action": "new",
+    "name": "Catkin shrine maiden",
+    "body": "slender",
+    "archetype_family": "sweetheart",
+    "twist": "shrine maiden who prays for every stray cat in camp by name",
+    "personality": "gentle, devout, soft-hearted; firm only about her prayers",
+    "expression": "a gentle, serene smile, eyes closed in prayer",
+    "clothing_family": "uniform, plain",
+    "clothing_subtype": "shrine maiden's robes",
+    "clothing": "a white shrine maiden's robe crossed snug at the chest, the wide sleeves tied back, bright red hakama trousers, a red cord bow at the chest, white socks with straw sandals",
+    "colors": [
+      [
+        "shrine white",
+        "#f6f4ef"
+      ],
+      [
+        "hakama red",
+        "#c41e2c"
+      ],
+      [
+        "sacred straw",
+        "#d9c08a"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a staff of sacred bells and a folded paper prayer",
+    "work": "animal-handling",
+    "transform": "",
+    "height_cm": 169,
+    "change": "new row for Faith: prayer and sacred bells"
+  },
+  {
+    "key": "draconic",
+    "skill": "Draconic",
+    "class": "Spirit",
+    "from": null,
+    "action": "new",
+    "name": "Catkin dragon dancer",
+    "body": "curvy",
+    "archetype_family": "idol / diva",
+    "twist": "festival dragon dancer who leads a spirit dragon through the battle like a parade",
+    "personality": "radiant, showy, crowd-loving; turns every fight into a festival",
+    "expression": "a radiant stage smile",
+    "clothing_family": "skintight",
+    "clothing_subtype": "scaled festival leotard",
+    "clothing": "a red-and-gold scaled leotard cut high on the hips, long red sleeves with gold tassels, gold thigh-high boots, a jade sash",
+    "colors": [
+      [
+        "festival red",
+        "#d0202a"
+      ],
+      [
+        "dragon gold",
+        "#e2b23a"
+      ],
+      [
+        "jade",
+        "#2a9a6a"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a gold dance pole, a slender, ribbon-like red-and-gold spirit dragon, no bigger than a tiger, coiling around her every move",
+    "work": "artistry",
+    "transform": "",
+    "height_cm": 165,
+    "change": "new row for Draconic"
+  },
+  {
+    "key": "animal-companion",
+    "skill": "Animal companion",
+    "class": "Spirit",
+    "from": "Animal Companion",
+    "action": "edit",
+    "name": "Catkin lynx huntress",
+    "body": "slender",
+    "archetype_family": "tough survivor",
+    "twist": "last survivor of a caravan lost in the snow, who owes her life to the lynx that dragged her out, and knows it",
+    "personality": "hard, wry, loyal to one creature; slow to warm to the company",
+    "expression": "a hard, wary stare that softens at the lynx",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "furs under a caravan cloak",
+    "clothing": "a snow-lynx fur bandeau and matching short fur skirt, a bare toned belly, a heavy hooded saffron caravan cloak lined with grey fur thrown back off her shoulders, leather bracers, fur-wrapped boots to the knee",
+    "colors": [
+      [
+        "lynx grey",
+        "#9a9a9e"
+      ],
+      [
+        "caravan saffron",
+        "#f4b400"
+      ],
+      [
+        "fur cream",
+        "#e8dcc4"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a big grey lynx companion with tufted ears",
+    "work": "survival",
+    "transform": "",
+    "height_cm": 172,
+    "change": "critic (adults): \"wild girl\" -> wild woman; audit: new twist and outfit: a caravan survivor in furs; colors: lynx grey -> lynx grey"
+  },
+  {
+    "key": "unorthodox-spirit",
+    "skill": "Unorthodox",
+    "class": "Spirit",
+    "from": null,
+    "action": "new",
+    "name": "Catkin ghost-lantern ferrywoman",
+    "body": "voluptuous",
+    "archetype_family": "mysterious",
+    "twist": "ferrywoman of lost souls who carries the dead in her lantern until the company learns their names",
+    "personality": "soft-spoken, melancholy, unflappable; at ease with the dead",
+    "expression": "a faint, melancholy smile",
+    "clothing_family": "skintight",
+    "clothing_subtype": "bodysuit and mourning veil-cape",
+    "clothing": "a skin-tight black bodysuit with ghost-blue piping, a long sheer black mourning veil-cape, silver chains at her hips, black heeled boots",
+    "colors": [
+      [
+        "mourning black",
+        "#141418"
+      ],
+      [
+        "ghost blue",
+        "#7ad0f0"
+      ],
+      [
+        "candle gold",
+        "#e8c060"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "an iron lantern full of drifting ghost lights that fly out to fight",
+    "work": "lore",
+    "transform": "",
+    "height_cm": 168,
+    "change": "new row for Unorthodox (Spirit): a lantern of spirits"
+  },
+  {
+    "key": "nature",
+    "skill": "Nature",
+    "class": "Work",
+    "from": "Nature",
+    "action": "edit",
+    "name": "Catkin herb witch",
+    "body": "slender",
+    "archetype_family": "airhead",
+    "twist": "airhead who wanders off after butterflies mid-march and comes back with exactly the herb the surgeon needed",
+    "personality": "dreamy, scatterbrained, sweet; lucky in the woods",
+    "expression": "a dreamy, teasing smile, head tilted",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "leaf crop top and petal skirt",
+    "clothing": "a mint-green leaf-trimmed crop top, a bare belly, a short butter-yellow skirt of layered leaves and petals, vines wound up her bare legs, butter-yellow sandals tied with pink flowers",
+    "colors": [
+      [
+        "mint green",
+        "#a8e0c0"
+      ],
+      [
+        "pink",
+        "#f2a5c0"
+      ],
+      [
+        "butter yellow",
+        "#f3e3a0"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a copper watering can and a basket of herbs",
+    "work": "nature",
+    "transform": "",
+    "height_cm": 165,
+    "change": "audit: new twist: chases butterflies, finds the right herb; colors: sage green -> mint green"
+  },
+  {
+    "key": "athletics",
+    "skill": "Athletics",
+    "class": "Work",
+    "from": "Athletics",
+    "action": "edit",
+    "name": "Catkin rope rigger",
+    "body": "athletic",
+    "archetype_family": "gruff grump",
+    "twist": "grumbling rigger who curses every knot, trusts no one else to tie them",
+    "personality": "gruff, blunt, competitive; curses every knot and trusts no one else to tie them",
+    "expression": "a competitive scowl with a faint blush",
+    "clothing_family": "revealing",
+    "clothing_subtype": "cropped work vest",
+    "clothing": "a sleeveless teal work vest laced snug and cropped under her bust, a bare toned belly, tight brown canvas work trousers rolled to the knee, a leather tool belt with a pulley hanging from it, leather wrist wraps, work boots",
+    "colors": [
+      [
+        "canvas brown",
+        "#8a6a48"
+      ],
+      [
+        "charcoal",
+        "#2a2826"
+      ],
+      [
+        "teal",
+        "#2aa59a"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a long coil of knotted hauling rope with an iron weight at the end",
+    "work": "athletics",
+    "transform": "",
+    "height_cm": 168,
+    "change": "adults check: youthful cue removed"
+  },
+  {
+    "key": "mining",
+    "skill": "Mining",
+    "class": "Work",
+    "from": "Mining",
+    "action": "keep",
+    "name": "Catkin gem miner",
+    "body": "thick",
+    "archetype_family": "genki",
+    "twist": "genki gem-hoarder who tries to pay her debts in pretty rocks",
+    "personality": "cheerful, tough, loud; a gem-hoarder who tries to pay her debts in pretty rocks",
+    "expression": "a big sunny grin",
+    "clothing_family": "uniform, plain",
+    "clothing_subtype": "miner's smock and hood",
+    "clothing": "a plain ochre canvas miner's smock belted at the waist, ochre canvas breeches tucked into chunky brown work boots, a padded brown leather hood pushed back so her cat ears show, a brown leather tool belt with a lantern hanging from it",
+    "colors": [
+      [
+        "ochre",
+        "#c8901a"
+      ],
+      [
+        "leather brown",
+        "#6b4426"
+      ],
+      [
+        "gem blue",
+        "#3a7ad4"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a pickaxe and a leather pouch bulging with gems",
+    "work": "mining",
+    "transform": "",
+    "height_cm": 164,
+    "change": ""
+  },
+  {
+    "key": "cooking",
+    "skill": "Cooking",
+    "class": "Work",
+    "from": "Cooking",
+    "action": "edit",
+    "name": "Catkin pastry cook",
+    "body": "voluptuous",
+    "archetype_family": "onee-san",
+    "twist": "motherly baker who bakes each merc a birthday cake and has never once got the date right",
+    "personality": "warm, motherly, hopeless with dates",
+    "expression": "a warm motherly smile with one eyebrow raised in warning",
+    "clothing_family": "uniform, body-hugging",
+    "clothing_subtype": "maid",
+    "clothing": "a fitted knee-length lilac pastry cook's dress with a square neckline and puffed short sleeves, hugging her bust and waist, a white apron laced tight around her waist with butter-yellow ties, a white kerchief at her neck, white stockings, lilac low-heeled shoes",
+    "colors": [
+      [
+        "lilac",
+        "#b79ad0"
+      ],
+      [
+        "white",
+        "#f4f4f2"
+      ],
+      [
+        "butter yellow",
+        "#f5d46e"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a rolling pin, a cloth piping bag and a tray of fruit tarts",
+    "work": "cooking",
+    "transform": "",
+    "height_cm": 172,
+    "change": "audit: new twist: birthday cakes on the wrong day"
+  },
+  {
+    "key": "crafting",
+    "skill": "Crafting",
+    "class": "Work",
+    "from": "Crafting",
+    "action": "edit",
+    "name": "Catkin carpenter",
+    "body": "athletic",
+    "archetype_family": "earnest hard worker",
+    "twist": "won't rest till joints are square; measures everything twice, people too",
+    "personality": "practical, earnest, tireless; won't rest till every joint is square, measures everything twice, people too",
+    "expression": "a focused frown with a blush",
+    "clothing_family": "uniform, plain",
+    "clothing_subtype": "bib-apron over cropped shirt",
+    "clothing": "a russet canvas carpenter's bib-apron with one strap slipped off over a cropped laced linen shirt showing her toned belly at the side, canvas breeches rolled to the knee, a copper-buckled tool belt, brown work boots",
+    "colors": [
+      [
+        "russet",
+        "#8a4a2a"
+      ],
+      [
+        "mustard",
+        "#d4a21a"
+      ],
+      [
+        "copper",
+        "#b8733a"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a saw and a mallet",
+    "work": "crafting",
+    "transform": "",
+    "height_cm": 172,
+    "change": "critic: denim overalls and tank top are modern -> bib-apron and laced linen shirt"
+  },
+  {
+    "key": "tailoring",
+    "skill": "Tailoring",
+    "class": "Work",
+    "from": "Tailoring",
+    "action": "edit",
+    "name": "Catkin dressmaker",
+    "body": "voluptuous",
+    "archetype_family": "ojou-sama",
+    "twist": "exiled noble who sews the gowns she used to wear and charges the court double for her taste",
+    "personality": "elegant, proud, sharp-tongued; sells her taste dearly",
+    "expression": "a sly, gossipy smile through half-closed eyes",
+    "clothing_family": "revealing",
+    "clothing_subtype": "half-laced bodice and slit skirt",
+    "clothing": "a plum velvet bodice half-laced over a lace-white chemise, a long plum skirt slit to the hip with a lace hem, lace-white stockings, rose-gold heeled shoes",
+    "colors": [
+      [
+        "plum",
+        "#6a2a5a"
+      ],
+      [
+        "lace white",
+        "#f6f1ea"
+      ],
+      [
+        "rose gold",
+        "#d9a08a"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "golden shears and a spool of rose-gold ribbon",
+    "work": "tailoring",
+    "transform": "",
+    "height_cm": 167,
+    "change": "audit: new twist: sells her taste, not secrets"
+  },
+  {
+    "key": "survival",
+    "skill": "Survival",
+    "class": "Work",
+    "from": "Survival",
+    "action": "edit",
+    "name": "Catkin wilds ranger",
+    "body": "slender",
+    "archetype_family": "klutz",
+    "twist": "anxious scout who reads omens in every bird, never lost",
+    "personality": "anxious, jumpy, clumsy, uncannily sure of the way; reads omens in every bird and never gets lost",
+    "expression": "a worried frown, darting narrowed amber eyes",
+    "clothing_family": "non-revealing, plain",
+    "clothing_subtype": "travel cloak",
+    "clothing": "a moss-green travel cloak thrown back over one shoulder so her ears show, a fitted oatmeal wool tunic cinched at the waist by a rust sash, snug brown breeches tucked into soft leather knee boots",
+    "colors": [
+      [
+        "moss green",
+        "#5a6b3a"
+      ],
+      [
+        "oatmeal wool",
+        "#d8cba8"
+      ],
+      [
+        "rust",
+        "#a8522a"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a hunting knife and a long ash walking staff",
+    "work": "survival",
+    "transform": "",
+    "height_cm": 166,
+    "change": "critic: shapeless plain clothes -> fitted tunic and breeches (still non-revealing, plain); family label dojikko -> klutz"
+  },
+  {
+    "key": "artistry",
+    "skill": "Artistry",
+    "class": "Work",
+    "from": "Performance",
+    "action": "edit",
+    "name": "Catkin street fiddler",
+    "body": "curvy",
+    "archetype_family": "delinquent",
+    "twist": "busker who fiddles under rich men's windows until they pay her to stop",
+    "personality": "cocky, cheeky, shameless; plays beautifully and charges for silence",
+    "expression": "a cheeky grin, one fang showing",
+    "clothing_family": "revealing",
+    "clothing_subtype": "cropped waistcoat and off-shoulder shirt",
+    "clothing": "a cropped mustard velvet waistcoat over a loose off-shoulder white shirt tied at the waist, a bare midriff, a short magenta skirt slit at the side, sheer black stockings, a feathered cap tilted between her ears, silver-buckled boots",
+    "colors": [
+      [
+        "mustard",
+        "#c9a227"
+      ],
+      [
+        "magenta",
+        "#c2185b"
+      ],
+      [
+        "silver",
+        "#c9ccd6"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a fiddle and bow",
+    "work": "artistry",
+    "transform": "",
+    "height_cm": 166,
+    "change": "persona and outfit changed: every race's Artistry row was an idol/diva in a gown (rule 7); colors and fiddle kept; colors: sapphire blue -> mustard"
+  },
+  {
+    "key": "negotiation",
+    "skill": "Negotiation",
+    "class": "Work",
+    "from": "Negotiation",
+    "action": "edit",
+    "name": "Catkin silk broker",
+    "body": "curvy",
+    "archetype_family": "onee-san",
+    "twist": "ara-ara broker who calls clients sweetie while selling their secrets",
+    "personality": "sweet, scheming, doting; an ara-ara broker who calls clients sweetie while selling their secrets",
+    "expression": "a sweet, scheming smile",
+    "clothing_family": "revealing",
+    "clothing_subtype": "merchant's finery",
+    "clothing": "a fitted mauve waistcoat buttoned low over a black lace bustier, a black velvet skirt slit high at one side, sheer black stockings, rose-gold-buckled black heels",
+    "colors": [
+      [
+        "mauve",
+        "#9c6b8e"
+      ],
+      [
+        "black",
+        "#1b1a1f"
+      ],
+      [
+        "rose gold",
+        "#d0907a"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a contract scroll and a rose-gold abacus",
+    "work": "negotiation",
+    "transform": "",
+    "height_cm": 168,
+    "change": "critic: pencil skirt and office suit are modern -> velvet skirt, merchant's finery; colors: emerald -> mauve"
+  },
+  {
+    "key": "leadership",
+    "skill": "Leadership",
+    "class": "Work",
+    "from": "Leadership",
+    "action": "edit",
+    "name": "Catkin banner captain",
+    "body": "slender",
+    "archetype_family": "strict disciplinarian",
+    "twist": "bellowing captain who can be heard across any battlefield and has never once needed a drummer",
+    "personality": "commanding, loud, protective; her voice is the signal",
+    "expression": "a stern commanding glare with a faint blush",
+    "clothing_family": "military",
+    "clothing_subtype": "open officer jacket",
+    "clothing": "a fitted royal-purple officer's jacket with steel buttons and white piping, open over a cropped white shirt showing her toned belly, steel epaulettes, white fitted breeches, purple knee-high riding boots",
+    "colors": [
+      [
+        "royal purple",
+        "#5a2a8a"
+      ],
+      [
+        "steel",
+        "#8a939c"
+      ],
+      [
+        "white",
+        "#f4f4f2"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a war banner on a pole",
+    "work": "leadership",
+    "transform": "",
+    "height_cm": 169,
+    "change": "clothing family relabeled revealing -> military (new family); outfit unchanged; audit: new twist: the voice is the signal"
+  },
+  {
+    "key": "intimidation",
+    "skill": "Intimidation",
+    "class": "Work",
+    "from": "Intimidation",
+    "action": "edit",
+    "name": "Catkin interrogator",
+    "body": "voluptuous",
+    "archetype_family": "sadist",
+    "twist": "smiling interrogator who asks once, nicely, then lets her barbed whip ask again",
+    "personality": "sweet-voiced, cruel, playful; patient for as long as you talk",
+    "expression": "a slow, sweet smile under cold half-closed eyes",
+    "clothing_family": "skintight",
+    "clothing_subtype": "studded jerkin, harness and long coat",
+    "clothing": "a skin-tight long-sleeved tangerine-and-black studded leather jerkin with a high collar, laced snug to her bust and waist, skin-tight black leather breeches, a steel-studded black harness strapped over the jerkin, tangerine leather gloves, an open black long coat to the calves, buckled black knee-high boots",
+    "colors": [
+      [
+        "black",
+        "#1b1a1f"
+      ],
+      [
+        "tangerine",
+        "#f28c28"
+      ],
+      [
+        "studded steel",
+        "#7e8a96"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a barbed whip coiled on her hip and a black ledger",
+    "work": "intimidation",
+    "transform": "",
+    "height_cm": 168,
+    "change": "critic: debt collector with a spiked chain copied the human row -> hostess with a barbed whip; audit: new twist: interrogator, not a third debt collector; colors: black -> black"
+  },
+  {
+    "key": "lore",
+    "skill": "Lore",
+    "class": "Work",
+    "from": "Lore",
+    "action": "edit",
+    "name": "Catkin archivist",
+    "body": "slender",
+    "archetype_family": "dandere",
+    "twist": "silent archivist who corrects the captain's battle plans in tiny margin notes",
+    "personality": "quiet, bookish, reserved; a silent archivist who corrects the captain's battle plans in tiny margin notes",
+    "expression": "a cool look cracking into a flustered flush, pushing up her glasses",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothing_subtype": "buttoned archivist's coat-dress",
+    "clothing": "a high-buttoned slate-blue archivist's coat-dress, black linen sleeve guards to the elbow, round spectacles, a pen behind her ear, a ring of keys and a pen case at her belt, brown heeled ankle boots",
+    "colors": [
+      [
+        "slate blue",
+        "#4a5a8c"
+      ],
+      [
+        "brown",
+        "#6b4426"
+      ],
+      [
+        "black linen",
+        "#1b1a1f"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a heavy tome and a candle in a brass holder",
+    "work": "lore",
+    "transform": "",
+    "height_cm": 168,
+    "change": "critic: cardigan, pencil skirt and office suit are modern and copied the human Lore row -> archivist's gown; audit: outfit now a buttoned archivist's coat-dress with sleeve guards; colors: brown -> slate blue"
+  },
+  {
+    "key": "smithing",
+    "skill": "Smithing",
+    "class": "Work",
+    "from": "Smithing",
+    "action": "edit",
+    "name": "Catkin forge mistress",
+    "body": "thick",
+    "archetype_family": "gruff grump",
+    "twist": "forge mistress who only sells a blade to someone who can lift her hammer",
+    "personality": "gruff, proud, testing; judges every buyer by their grip",
+    "expression": "a gruff, appraising smirk",
+    "clothing_family": "uniform, plain",
+    "clothing_subtype": "kilt-apron and knotted shirt",
+    "clothing": "a short leather smith's kilt-apron over brown linen breeches, a sleeveless dusty-rose linen shirt knotted at the waist, thick leather gloves, heavy black work boots",
+    "colors": [
+      [
+        "leather brown",
+        "#6b4426"
+      ],
+      [
+        "dusty rose",
+        "#c48a8a"
+      ],
+      [
+        "ember orange",
+        "#e8641a"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a forge hammer and a sloshing quench bucket",
+    "work": "smithing",
+    "transform": "",
+    "height_cm": 167,
+    "change": "critic: third nap twist -> testing forge mistress; key spread: every Smithing row wore the same bib apron -> kilt-apron"
+  },
+  {
+    "key": "roguery",
+    "skill": "Roguery",
+    "class": "Work",
+    "from": "Roguery",
+    "action": "edit",
+    "name": "Catkin windowsill burglar",
+    "body": "slender",
+    "archetype_family": "lazy / laid-back",
+    "twist": "cat burglar who only robs houses with a warm windowsill to nap on first",
+    "personality": "languid, sly, unhurried; naps on the job and never gets caught",
+    "expression": "a sleepy, sly half-smile",
+    "clothing_family": "skintight",
+    "clothing_subtype": "striped bodysuit and half-mask",
+    "clothing": "a skin-tight violet-and-slate striped bodysuit, a violet half-mask pushed up between her ears, a silver-buckled belt of pouches, soft grey thigh-high boots",
+    "colors": [
+      [
+        "violet",
+        "#7a3ab8"
+      ],
+      [
+        "slate grey",
+        "#6a6e78"
+      ],
+      [
+        "silver",
+        "#c9ccd6"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a roll of lockpicks and a slim stiletto",
+    "work": "roguery",
+    "transform": "",
+    "height_cm": 168,
+    "change": "persona and look changed: three races' Roguery rows were tricksters in dark bodysuits (rule 7)"
+  },
+  {
+    "key": "animal-handling",
+    "skill": "Animal Handling",
+    "class": "Work",
+    "from": "Animal Handling",
+    "action": "edit",
+    "name": "Catkin caravan muleteer",
+    "body": "voluptuous",
+    "archetype_family": "genki",
+    "twist": "sunny muleteer who swaps mules at every village market and somehow always comes out two mules ahead",
+    "personality": "sunny, cheerful, loud; a born horse-trader",
+    "expression": "a warm, easy smile",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "bodice and short breeches",
+    "clothing": "a laced suede bodice cropped under her bust, a bare belly, short suede breeches, a straw hat tipped back between her ears, tall riding boots",
+    "colors": [
+      [
+        "saddle tan",
+        "#b0844e"
+      ],
+      [
+        "mule grey",
+        "#7a7a80"
+      ],
+      [
+        "straw",
+        "#e8c95a"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a coiled drover's whip",
+    "work": "animal-handling",
+    "transform": "",
+    "height_cm": 162,
+    "change": "critic: gingham, denim cutoffs and cowboy boots are modern and copied the human row -> caravan muleteer; audit: new twist: a horse-trader"
+  },
+  {
+    "key": "doctor",
+    "skill": "Doctor",
+    "class": "Work",
+    "from": "Doctor",
+    "action": "edit",
+    "name": "Catkin regimental surgeon",
+    "body": "voluptuous",
+    "archetype_family": "sweetheart",
+    "twist": "gentle field doctor who keeps a lock of hair from every patient she lost",
+    "personality": "soft-spoken, gentle, quietly grieving; keeps a lock of hair from every patient she lost",
+    "expression": "a soft, warm smile",
+    "clothing_family": "military",
+    "clothing_subtype": "regimental surgeon's coat",
+    "clothing": "a fitted sage regimental surgeon's coat with silver buttons and a red cross on the sleeve, buttoned snug over her bust and cut to the knee, tight white breeches, tall black boots",
+    "colors": [
+      [
+        "white",
+        "#f4f4f2"
+      ],
+      [
+        "sage",
+        "#8aa688"
+      ],
+      [
+        "red",
+        "#c23a3a"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "a medical bag and rolls of bandages",
+    "work": "doctor",
+    "transform": "",
+    "height_cm": 166,
+    "change": "military moved here from Firearm (key spread), and the white doctor's coat dropped (critic: white coats on most Doctor rows); critic: sky blue shared with Weapon and shield -> sage"
+  },
+  {
+    "key": "alchemy",
+    "skill": "Alchemy",
+    "class": "Work",
+    "from": "Alchemy",
+    "action": "edit",
+    "name": "Catkin hermit alchemist",
+    "body": "curvy",
+    "archetype_family": "recluse",
+    "twist": "recluse who never leaves her smoke-filled wagon and trades potions through a hatch for gossip and sweets",
+    "personality": "reclusive, awkward, secretly kind; sociable only through a hatch",
+    "expression": "a wary, sleepy sidelong look, lips pressed in a small awkward line",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothing_subtype": "alchemist's coat",
+    "clothing": "a fitted teal high-collar alchemist's coat buttoned snug over her bust and waist and flaring to the knee, over a long violet dress to the ankles, a brass-buckled belt of vial loops, brass-buckled boots",
+    "colors": [
+      [
+        "teal",
+        "#2aa59a"
+      ],
+      [
+        "brass",
+        "#b5893a"
+      ],
+      [
+        "violet",
+        "#7a3ab8"
+      ]
+    ],
+    "furry": "ears",
+    "gear": "glowing vials and a mortar and pestle",
+    "work": "alchemy",
+    "transform": "",
+    "height_cm": 160,
+    "change": "family label recluse (otaku / NEET adapted) -> recluse; audit: new twist: trades through a hatch"
+  }
 ]

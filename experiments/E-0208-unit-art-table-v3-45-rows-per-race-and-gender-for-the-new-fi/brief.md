@@ -24,6 +24,7 @@ One JSON file per table, `experiments/E-0208-.../table/<race>-<gender>.json`: an
 | `gear` | the weapon or tool, one line; for a fight style it shows the style. A companion or summoned spirit goes here too |
 | `work` | the work skill shown in the merc's work pose (one of the 17 Work keys): its own key on a work-skill row; on a fight-style row, the trade this character would plausibly do in camp, from their persona (D-0586) |
 | `transform` | Beast form row only: the beast form the merc changes into, one line (what it is, its build, fur or hide, claws, horns, eyes); empty on every other row (D-0586) |
+| `height_cm` | standing height in cm, inside the race-gender range (designer: human m 165-190 / f 155-180, elf 165-195 / 160-185, orc 170-200 / 165-190, catkin 165-195 / 155-180, wolfkin 170-198 / 155-180, dragonkin 170-200 / 165-185), set attractively from the build and persona (`set-heights.py`); the sprite template stands the stand-in at this height |
 | `change` | for keep: empty; for edit or new: what changed or why, one line |
 
 ## Start from the previous version (read these first)

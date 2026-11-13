@@ -6,13 +6,16 @@ import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const Q = JSON.parse(fs.readFileSync(path.join(here, 'quotas-v3.json'), 'utf8'));
 const keysFor = t => Q.keys.filter(k => !k.races || k.races.includes(t.split('-')[0])).map(k => k.key); // D-0580: natural-weapons for beasts, beast-form for the others
-const FIELDS = ['key', 'skill', 'class', 'from', 'action', 'name', 'body', 'archetype_family', 'twist', 'personality', 'expression', 'clothing_family', 'clothing_subtype', 'clothing', 'colors', 'furry', 'gear', 'work', 'transform', 'change'];
+const FIELDS = ['key', 'skill', 'class', 'from', 'action', 'name', 'body', 'archetype_family', 'twist', 'personality', 'expression', 'clothing_family', 'clothing_subtype', 'clothing', 'colors', 'furry', 'gear', 'work', 'transform', 'height_cm', 'change'];
 const FUR = { 'catkin-man': ['furry', 'ears'], 'wolfkin-man': ['furry', 'ears'], 'dragonkin-man': ['scales'], 'catkin-woman': ['ears'], 'wolfkin-woman': ['ears'], 'dragonkin-woman': ['horns'] };
 const WORK = Q.keys.filter(k => k.class === 'Work').map(k => k.key);
 // D-0586 sheet rules: the work trade, the Beast form look, companions up to tiger size, one cell (no shoulder carries), whole clothes
 const BIG = /\b(bears?|stags?|elks?|moose|horses?|mammoths?|boars?|oxen|ox|bulls?|towering|vast|giant|rearing|colossal|enormous)\b/i;
 const SHOULDER = /\b(on|over|across|from) (his|her|one|both|the) shoulders?\b/i;
 const WORN = /\b(torn|tattered|ragged|frayed|shredded|scorched|slashed|rent|threadbare|moth-eaten)\b/i;
+// heights (designer, 2026-11-14): per race and gender, in cm
+const HEIGHT = { 'human-man': [165, 190], 'human-woman': [155, 180], 'elf-man': [165, 195], 'elf-woman': [160, 185], 'orc-man': [170, 200], 'orc-woman': [165, 190],
+  'catkin-man': [165, 195], 'catkin-woman': [155, 180], 'wolfkin-man': [170, 198], 'wolfkin-woman': [155, 180], 'dragonkin-man': [170, 200], 'dragonkin-woman': [165, 185] };
 const want = process.argv.slice(2);
 const files = (want.length ? want : fs.readdirSync(path.join(here, 'table')).filter(f => f.endsWith('.json')).map(f => f.replace(/\.json$/, '')));
 let bad = 0;
@@ -42,6 +45,7 @@ for (const t of files) {
     if (!['keep', 'edit', 'new'].includes(r.action)) p.push(`${r.key}: action must be keep, edit or new`);
     if (/petite|loli|child|teen|young girl|young boy|hatchling|novice|schoolgirl|pleated skirt|\bcute\b|giggl|\bpout|runaway (girl|novice|apprentice)|\bapprentice\b/i.test(JSON.stringify({ ...r, change: '' }))) p.push(`${r.key}: youthful word`);
     (twists[(r.twist ?? '').toLowerCase().trim()] ??= []).push(`${t}/${r.key}`);
+    if (HEIGHT[t] && !(r.height_cm >= HEIGHT[t][0] && r.height_cm <= HEIGHT[t][1])) p.push(`${r.key}: height_cm ${r.height_cm} outside ${HEIGHT[t].join('-')}`);
     if (!WORK.includes(r.work)) p.push(`${r.key}: work "${r.work}" not a work skill`);
     else if (WORK.includes(r.key) && r.work !== r.key) p.push(`${r.key}: a work-skill row's work is its own key`);
     if (r.key === 'beast-form' ? !(r.transform ?? '').trim() : (r.transform ?? '') !== '') p.push(`${r.key}: transform is for the beast-form row only (and required there)`);
