@@ -55,7 +55,8 @@
         "b": "the crop snapped down to point right, a flushed, satisfied smirk"
       },
       "windup": "feet set apart, the sabre drawn and pulled back at her hip ready to thrust, the riding crop in her other hand, cheeks flushed"
-    }
+    },
+    "height_cm": 168
   },
   "raider": {
     "table": "catkin-man/natural-weapons",
@@ -67,7 +68,7 @@
     "body": "a heavily muscled bara furry build: huge furry pecs, boulder shoulders, thick rosetted furry arms, a thick solid furry waist, massive furry thighs, a long thick jaguar tail",
     "face": "a jaguar's head with a massive jaw and broad muzzle, deep burnt-orange fur with large black rosettes, a cream muzzle, chest and belly, wild yellow eyes, bone-white chalk paint across the muzzle",
     "details": "white chalk handprints on his chest fur",
-    "clothes": "a ragged red cloth breechclout on a rope belt with a visible bulge at the crotch, strings of bone and claw charms across his bare furry chest, iron-studded bracers, fur-wrapped shins, bare paws",
+    "clothes": "a ragged red cloth breechclout on a rope belt with a subtle bulge at the crotch, strings of bone and claw charms across his bare furry chest, iron-studded bracers, fur-wrapped shins, bare paws",
     "gear": "no weapon: his own long hooked claws, his fangs and his lashing jaguar tail",
     "colors": [
       [
@@ -87,7 +88,8 @@
     "personality": "silent, wild, battle-crazed; grins without a word and purrs once the blood starts",
     "expression": "a wide, silent, fanged grin, eyes wild",
     "faces": {
-      "happy": "a wide, silent, fanged grin, the eyes narrowed to slits in pleasure"
+      "happy": "a wide, silent, fanged grin, the eyes narrowed to slits in pleasure",
+      "shocked": "cartoonish shock: the eyes turned to two tiny dots, the fur on his cheeks puffed out on end, a wavy squiggle mouth"
     },
     "poses": {
       "splash": "springing sideways across the panel in a pounce, both clawed hands spread wide with the claws out, his tail whipping behind him, his face turned to the viewer in a silent fanged grin",
@@ -121,7 +123,7 @@
     "body": "a massive bara build: huge bare pecs, broad shoulders, huge arms, a thick solid waist, tree-trunk thighs",
     "face": "a long wild dark-brown mane, a braided dark-brown beard with iron rings, tanned skin, white war-paint stripes across his face, gold eyes",
     "details": "a necklace of wolf teeth",
-    "clothes": "bare-chested, white war-paint stripes across his huge chest and arms, a short grey fur-trimmed leather loincloth over tight dark leather shorts with a visible bulge at the crotch, a wide studded belt, fur-wrapped shins and boots",
+    "clothes": "bare-chested, white war-paint stripes across his huge chest and arms, a short grey fur-trimmed leather loincloth over tight dark leather shorts with a subtle bulge at the crotch, a wide studded belt, fur-wrapped shins and boots",
     "gear": "no weapon: bare fists",
     "transform": "a hulking horned wolf-beast: a broad, heavily muscled build in a sleek wolf-grey pelt, a ridge of dark wolfish hackles down the spine, black horn-and-bone claws, curled black horns, eyes burning gold, still wearing his loincloth, shorts and studded belt",
     "colors": [
@@ -142,7 +144,7 @@
     "personality": "cocky, wild, reckless; grins as the beast takes over, then carries the wounded off the field",
     "expression": "a wild, fanged battle grin, eyes blazing gold",
     "poses": {
-      "splash": "two-in-one: he stands front and center on wide-planted feet, about four fifths of the panel's height, bare fists raised in a brawler's guard, a wild grin at the viewer; behind him his horned wolf-beast form rises a little taller, copying his guard, its horns inside the panel",
+      "splash": "two-in-one, back to back: he stands front and center on wide-planted feet with his huge arms crossed over his chest in a cool-guy pose, a cocky grin at the viewer; behind him, back to back with him, his horned wolf-beast form stands facing the other way, its arms crossed too, glancing over its shoulder, a little taller, its horns inside the panel",
       "idle": "a boxer's stance with his feet apart and his weight on the back foot, both bare fists raised, a cocky grin to the right, gold eyes",
       "windup": "the change under way: crouched low on wide feet, one arm drawn back, his forearms thickened into grey fur and black horn-and-bone claws, hackles rising along his spine, curled horns breaking from his brow, eyes burning gold",
       "attack": "fully changed into the horned wolf-beast, crouched low in a long lunge to the right and no taller than in box 13, one huge clawed arm raking forward at full reach and the other drawn back, jaws open in a roar, three claw trails ending inside the box",
@@ -161,6 +163,10 @@
         "a": "the linen strip pulled out long between his hands",
         "b": "the roll wound tight in his fist"
       }
+    },
+    "height_cm": 185,
+    "faces": {
+      "shocked": "cartoonish shock: the eyes turned to big round white circles, the jaw dropped wide, a huge sweat drop on the brow"
     }
   },
   "naginata": {
@@ -333,7 +339,7 @@
     "body": "a musclegut furry build: massive furry arms, a broad thick furry chest, a firm round furry belly, thick heavy legs, a shaggy ruff at the neck",
     "face": "banded grey-brown agouti fur with a cream muzzle, chest and belly, amber eyes under bushy brows, a broad shaggy muzzle, ears tipped back shyly",
     "details": "a claw necklace over the jerkin",
-    "clothes": "a closed hide jerkin with a fur-lined collar, laced to the throat over his broad chest and round belly, the sleeves cut off at the shoulder to bare his massive furry arms, a rust-orange sash, plain moss-green hide breeches snug at the hips with a visible bulge at the crotch, fur-wrapped boots",
+    "clothes": "a closed hide jerkin with a fur-lined collar, laced to the throat over his broad chest and round belly, the sleeves cut off at the shoulder to bare his massive furry arms, a rust-orange sash, plain moss-green hide breeches snug at the hips with a subtle bulge at the crotch, fur-wrapped boots",
     "gear": "a gnarled walking staff, with a knee-high brown wolverine companion at his side",
     "colors": [
       [
@@ -388,7 +394,7 @@
     "body": "a bara powerhouse orc build: massive forearms and shoulders, huge sweat-sheened pecs, a thick waist, heavy legs",
     "face": "deep olive-green orc skin, short black hair and a soot-streaked black beard, gruff dark eyes, burn scars on one cheek and shoulder, two short tusks",
     "details": "a knotted sweat rag around his neck",
-    "clothes": "bare-chested, low-slung rust-red work trousers held with a cream rope belt and a visible bulge at the crotch, a bronze torc, a thick leather guard on his hammer arm, heavy boots",
+    "clothes": "bare-chested, low-slung rust-red work trousers held with a cream rope belt and a subtle bulge at the crotch, a bronze torc, a thick leather guard on his hammer arm, heavy boots",
     "gear": "a heavy smith's sledgehammer",
     "colors": [
       [

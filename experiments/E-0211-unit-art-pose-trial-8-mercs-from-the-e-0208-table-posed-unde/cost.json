@@ -328,5 +328,93 @@
       "total_tokens": 2857
     },
     "cost": 0.02681
+  },
+  {
+    "at": "2026-11-13T18:26:47.385Z",
+    "run": "h1b",
+    "tag": "sheet-commandant",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 2648,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1624
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 3026
+    },
+    "cost": 0.02765
+  },
+  {
+    "at": "2026-11-13T18:26:47.613Z",
+    "run": "h1a",
+    "tag": "sheet-brawler",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 2661,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1637
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 3039
+    },
+    "cost": 0.02772
+  },
+  {
+    "at": "2026-11-13T18:26:49.073Z",
+    "run": "h1a",
+    "tag": "sheet-commandant",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 2648,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1624
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 3026
+    },
+    "cost": 0.02765
+  },
+  {
+    "at": "2026-11-13T18:26:49.425Z",
+    "run": "h1b",
+    "tag": "sheet-brawler",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 2661,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1637
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 3039
+    },
+    "cost": 0.02772
   }
 ]

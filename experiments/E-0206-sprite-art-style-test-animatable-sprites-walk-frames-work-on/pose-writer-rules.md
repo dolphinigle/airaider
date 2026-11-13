@@ -24,7 +24,7 @@ The template already says the layout, the style, the scale, the walk and the fra
 
 ## The art rules
 
-- **Hot but safe for work.** Attractive, confident, provocative. A bulge, cleavage or a thigh window is fine (D-0586).
+- **Hot but safe for work.** Attractive, confident, provocative. A bulge, cleavage or a thigh window is fine (D-0586). The bulge is subtle: a soft fold in the cloth, never shaped like anatomy (the designer, on E-0211's raider: "Bulge should NOT be shaped like actual penis. it should just be SUBTLE bulge"). The sheet text says "a subtle bulge".
 - **Adults only.** Every character reads as a grown adult: adult build, mature face, adult manner. Shy or blushing is fine on an adult; stacked young cues are not (a child was once drawn from them). Poses are confident or funny, the way an adult is.
 - **Tongue-out:** at most one pose per merc, and only where it is absolutely in character (the designer: "limit tongue out to at most one pose, and only if its absolutely appropriate to the character").
 - **Fur and scales:** catkin and wolfkin men marked `furry` are furry anthros and dragonkin men scaled; say "furry chest" or "scaled chest" where a chest shows. Ears-only men and all women are human-skinned, with ears, tails or horns.
@@ -60,5 +60,7 @@ The template already says the layout, the style, the scale, the walk and the fra
   - It fits one cell, like rest.
 
 ## Faces
+
+**Vary the shocked face across the set** (the designer, 2026-11-14: "the surprised faces should be more varied as well. not all just the slighly agape with rattled eyes. some can use cartoonish eyes (see ryekie surprised face from live a hero)"). Fill `faces.shocked` per merc in their manner: some cartoonish (the eyes turned to big white circles or dots, a squiggle mouth, a huge sweat drop, steam puffs), some flustered, some indignant, some frozen stiff. It stays a shocked and flustered mood.
 
 The four portraits have fixed moods and uses: neutral (the base card), happy and confident (quest success, level-ups), serious and angry (facing a boss, losing Morale), shocked and flustered (a failed check, a botched job). The template has a default look for each. Fill `faces` to give a merc their own version of a mood, such as a small smirk for a stoic's happy face, and always when the sheet asks for a look in every picture (a flush that never leaves).

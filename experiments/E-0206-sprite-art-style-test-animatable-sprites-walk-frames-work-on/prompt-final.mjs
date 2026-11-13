@@ -26,6 +26,7 @@ export const SPEC_FIELDS = {
   persona: 'Optional archetype word or two, e.g. "Golden himbo".',
   personality: 'Traits first, then "; " and one telling habit. The sprite call uses only the traits.',
   expression: 'The signature look for the splash only, e.g. "a cocky grin, laughing loudly".',
+  height_cm: 'Standing height in cm. Not sent to the model (it ignores asked sizes, E-0211); the game scales the sprites so idle A stands at height_cm of a BOX_CM cell.',
   posture: 'Only when the splash pose is low: "kneeling", "crouching" or "sitting". Leave out for standing, leaping and lunging splashes.',
   faces: 'Optional: any of neutral, happy, serious, shocked, to replace DEFAULT_FACES with a look in the character\'s own manner. Each stays its mood.',
   poses: {
@@ -137,7 +138,17 @@ const PROPS = 'The leisure, rest and work boxes show only the character, what th
 // FIXED: the animation-frame rules.
 const FRAMES = 'Each A and B pair, and the wind-up with the attack, are animation frames: the same character at the same size, the body in the same spot inside its box, only the pose changing. The walk alternates step, passing, step, passing, so its two frames have clearly different leg outlines. The attacker stands in the left half of the wide box and the reach fills the right half.';
 // FIXED: scale and framing, r13's wording with the whole-body sentence folded in.
-const SCALE = 'All sprites face right, toward the enemy side, unless the pose says otherwise, and share one scale, each standing on a ground line just above the bottom of its box, the standing height about 75% of the box height. Every box is self-contained: the whole body, head to feet, and everything in the pose fit inside that one box; nothing touches or crosses a box line; for example, a long weapon held at rest is angled up to fit, and a long spell or weapon effect is drawn short, a burst just leaving the hand or weapon.';
+// Heights (designer, 2026-11-14: "Not all of them should be as tall as the cell. i think youd want to try assigning HEIGHTS to the character"):
+// a box stands for BOX_CM of height; with height_cm set, the standing figure is told its share of the box in percent and pixels.
+export const BOX_CM = 220;
+const heightLine = sp => {
+  // E-0211 h1 (2026-11-14): asked 76% and 84%, the model drew 93-96% and 92-94%, as it ignored the 75% default (91-98% on all 8 t1 sheets).
+  // So the prompt keeps one fill for everyone and the game scales each merc's sprites to height_cm in code (the E-0041 splash fix).
+  return 'the standing height about 75% of the box height';
+  const f = sp.height_cm / BOX_CM, px = Math.round(f * 341), gap = 341 - px - 8;
+  return `each box is ${BOX_CM / 100} m tall from its ground line to its top and this character is ${sp.height_cm} cm tall, so standing upright the top of the head (not counting horns or ears) reaches only ${Math.round(f * 100)}% of the box height, about ${px} of the 341 pixels, leaving an empty magenta band of about ${gap} pixels above the head in the standing boxes; crouching, kneeling and sitting poses are lower still at the same scale`;
+};
+const SCALE = sp => `All sprites face right, toward the enemy side, unless the pose says otherwise, and share one scale, each standing on a ground line just above the bottom of its box, ${heightLine(sp)}. Every box is self-contained: the whole body, head to feet, and everything in the pose fit inside that one box; nothing touches or crosses a box line; for example, a long weapon held at rest is angled up to fit, and a long spell or weapon effect is drawn short, a burst just leaving the hand or weapon.`;
 // D-0586: a ragged outfit is a clothing choice (about one per table, clothing_subtype "ragged"): it keeps its own wear in every box, and hurt adds the new tears.
 const ragged = sp => /\b(torn|tattered|ragged|frayed|shredded|scorched|slashed)\b/i.test(sp.clothes);
 const CLOTHES_RAGGED = 'Every box wears the splash outfit, nothing taken off, added or changed; outside the hurt box it looks exactly as in the splash, the same worn edges and no new tears.';
@@ -162,7 +173,7 @@ export function spritePrompt(sp) {
     // SLOT: attack
     `Bottom row, left to right: 11 walk A, the weapon carried as in idle, ${STEP}; 12 walk B, the weapon carried the same way, ${PASSING}; 13 attack wind-up, ${p.windup ?? WINDUP}; 14 (wide) attack to the right, ${p.attack}.`,
     FRAMES,
-    SCALE,
+    SCALE(sp),
     ragged(sp) ? CLOTHES_RAGGED : CLOTHES,
     MINI,
     SPRITE_BG,
