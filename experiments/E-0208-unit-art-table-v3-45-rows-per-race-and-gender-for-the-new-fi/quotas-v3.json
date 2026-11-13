@@ -1,0 +1,557 @@
+{
+ "note": "E-0208 quotas: E-0041 redo-v2 quotas x 45/32 with race leanings kept; military clothing family 5% of the set (designer). Counts are targets, +-1 per category, each table sums to 45. natural-weapons is for wolfkin, catkin and dragonkin only; beast-form for human, elf and orc only (D-0580): 45 keys per table.",
+ "keys": [
+  {
+   "key": "two-handed-heavy",
+   "skill": "Two-handed heavy",
+   "class": "Melee",
+   "old": "Two-handed"
+  },
+  {
+   "key": "two-handed-graceful",
+   "skill": "Two-handed graceful",
+   "class": "Melee",
+   "old": null
+  },
+  {
+   "key": "polearm",
+   "skill": "Polearm",
+   "class": "Melee",
+   "old": "Polearm"
+  },
+  {
+   "key": "weapon-and-shield",
+   "skill": "Weapon and shield",
+   "class": "Melee",
+   "old": "Weapon and Shield"
+  },
+  {
+   "key": "dual-wield",
+   "skill": "Dual wield",
+   "class": "Melee",
+   "old": "Dual Wield"
+  },
+  {
+   "key": "single-weapon",
+   "skill": "Single weapon",
+   "class": "Melee",
+   "old": "Single Weapon"
+  },
+  {
+   "key": "unarmed",
+   "skill": "Unarmed",
+   "class": "Melee",
+   "old": "Unarmed"
+  },
+  {
+   "key": "natural-weapons",
+   "skill": "Natural weapons",
+   "class": "Melee",
+   "old": "Berserk",
+   "races": [
+    "wolfkin",
+    "catkin",
+    "dragonkin"
+   ]
+  },
+  {
+   "key": "beast-form",
+   "skill": "Beast form",
+   "class": "Melee",
+   "old": "Berserk",
+   "races": [
+    "human",
+    "elf",
+    "orc"
+   ]
+  },
+  {
+   "key": "unorthodox-melee",
+   "skill": "Unorthodox",
+   "class": "Melee",
+   "old": null
+  },
+  {
+   "key": "bow",
+   "skill": "Bow",
+   "class": "Ranged",
+   "old": "Shooting"
+  },
+  {
+   "key": "crossbow",
+   "skill": "Crossbow",
+   "class": "Ranged",
+   "old": null
+  },
+  {
+   "key": "throwing",
+   "skill": "Throwing",
+   "class": "Ranged",
+   "old": "Throwing"
+  },
+  {
+   "key": "firearm",
+   "skill": "Firearm",
+   "class": "Ranged",
+   "old": null
+  },
+  {
+   "key": "unorthodox-ranged",
+   "skill": "Unorthodox",
+   "class": "Ranged",
+   "old": null
+  },
+  {
+   "key": "fire-magic",
+   "skill": "Fire",
+   "class": "Magic",
+   "old": "Fire Magic"
+  },
+  {
+   "key": "frost-magic",
+   "skill": "Frost",
+   "class": "Magic",
+   "old": "Frost Magic"
+  },
+  {
+   "key": "lightning-magic",
+   "skill": "Lightning",
+   "class": "Magic",
+   "old": "Lightning Magic"
+  },
+  {
+   "key": "dark-magic",
+   "skill": "Dark",
+   "class": "Magic",
+   "old": "Dark Magic"
+  },
+  {
+   "key": "elemental-magic",
+   "skill": "Elemental",
+   "class": "Magic",
+   "old": null
+  },
+  {
+   "key": "blood-magic",
+   "skill": "Blood",
+   "class": "Magic",
+   "old": null
+  },
+  {
+   "key": "unorthodox-magic",
+   "skill": "Unorthodox",
+   "class": "Magic",
+   "old": null
+  },
+  {
+   "key": "fae",
+   "skill": "Fae",
+   "class": "Spirit",
+   "old": null
+  },
+  {
+   "key": "holy",
+   "skill": "Holy",
+   "class": "Spirit",
+   "old": "Holy Magic"
+  },
+  {
+   "key": "spirit-nature",
+   "skill": "Nature",
+   "class": "Spirit",
+   "old": null
+  },
+  {
+   "key": "faith",
+   "skill": "Faith",
+   "class": "Spirit",
+   "old": null
+  },
+  {
+   "key": "draconic",
+   "skill": "Draconic",
+   "class": "Spirit",
+   "old": null
+  },
+  {
+   "key": "animal-companion",
+   "skill": "Animal companion",
+   "class": "Spirit",
+   "old": "Animal Companion"
+  },
+  {
+   "key": "unorthodox-spirit",
+   "skill": "Unorthodox",
+   "class": "Spirit",
+   "old": null
+  },
+  {
+   "key": "nature",
+   "skill": "Nature",
+   "class": "Work",
+   "old": "Nature"
+  },
+  {
+   "key": "athletics",
+   "skill": "Athletics",
+   "class": "Work",
+   "old": "Athletics"
+  },
+  {
+   "key": "mining",
+   "skill": "Mining",
+   "class": "Work",
+   "old": "Mining"
+  },
+  {
+   "key": "cooking",
+   "skill": "Cooking",
+   "class": "Work",
+   "old": "Cooking"
+  },
+  {
+   "key": "crafting",
+   "skill": "Crafting",
+   "class": "Work",
+   "old": "Crafting"
+  },
+  {
+   "key": "tailoring",
+   "skill": "Tailoring",
+   "class": "Work",
+   "old": "Tailoring"
+  },
+  {
+   "key": "survival",
+   "skill": "Survival",
+   "class": "Work",
+   "old": "Survival"
+  },
+  {
+   "key": "artistry",
+   "skill": "Artistry",
+   "class": "Work",
+   "old": "Performance"
+  },
+  {
+   "key": "negotiation",
+   "skill": "Negotiation",
+   "class": "Work",
+   "old": "Negotiation"
+  },
+  {
+   "key": "leadership",
+   "skill": "Leadership",
+   "class": "Work",
+   "old": "Leadership"
+  },
+  {
+   "key": "intimidation",
+   "skill": "Intimidation",
+   "class": "Work",
+   "old": "Intimidation"
+  },
+  {
+   "key": "lore",
+   "skill": "Lore",
+   "class": "Work",
+   "old": "Lore"
+  },
+  {
+   "key": "smithing",
+   "skill": "Smithing",
+   "class": "Work",
+   "old": "Smithing"
+  },
+  {
+   "key": "roguery",
+   "skill": "Roguery",
+   "class": "Work",
+   "old": "Roguery"
+  },
+  {
+   "key": "animal-handling",
+   "skill": "Animal Handling",
+   "class": "Work",
+   "old": "Animal Handling"
+  },
+  {
+   "key": "doctor",
+   "skill": "Doctor",
+   "class": "Work",
+   "old": "Doctor"
+  },
+  {
+   "key": "alchemy",
+   "skill": "Alchemy",
+   "class": "Work",
+   "old": "Alchemy"
+  }
+ ],
+ "tables": {
+  "human-man": {
+   "body": {
+    "hunk": 14,
+    "bara": 14,
+    "musclegut": 6,
+    "bear": 4,
+    "lean": 3,
+    "mature": 3,
+    "slender": 1
+   },
+   "clothing": {
+    "military": 3,
+    "revealing": 8,
+    "skimpy": 8,
+    "non-revealing, body-hugging": 7,
+    "armored": 5,
+    "skintight": 5,
+    "non-revealing, plain": 5,
+    "uniform, plain": 2,
+    "uniform, body-hugging": 1,
+    "costume": 1
+   }
+  },
+  "human-woman": {
+   "body": {
+    "curvy": 17,
+    "slender": 13,
+    "voluptuous": 10,
+    "athletic": 4,
+    "thick": 1
+   },
+   "clothing": {
+    "military": 3,
+    "revealing": 11,
+    "skintight": 10,
+    "skimpy": 7,
+    "uniform, plain": 4,
+    "uniform, body-hugging": 3,
+    "non-revealing, body-hugging": 3,
+    "armored": 3,
+    "non-revealing, plain": 1,
+    "costume": 0
+   }
+  },
+  "elf-man": {
+   "body": {
+    "hunk": 21,
+    "bara": 6,
+    "musclegut": 3,
+    "bear": 1,
+    "lean": 4,
+    "mature": 4,
+    "slender": 6
+   },
+   "clothing": {
+    "military": 2,
+    "revealing": 10,
+    "skimpy": 8,
+    "non-revealing, body-hugging": 7,
+    "armored": 6,
+    "skintight": 5,
+    "non-revealing, plain": 5,
+    "uniform, plain": 1,
+    "uniform, body-hugging": 1,
+    "costume": 0
+   }
+  },
+  "elf-woman": {
+   "body": {
+    "curvy": 16,
+    "slender": 17,
+    "voluptuous": 8,
+    "athletic": 4,
+    "thick": 0
+   },
+   "clothing": {
+    "military": 2,
+    "revealing": 10,
+    "skintight": 10,
+    "skimpy": 7,
+    "uniform, plain": 5,
+    "uniform, body-hugging": 3,
+    "non-revealing, body-hugging": 3,
+    "armored": 3,
+    "non-revealing, plain": 1,
+    "costume": 1
+   }
+  },
+  "catkin-man": {
+   "body": {
+    "hunk": 17,
+    "bara": 13,
+    "musclegut": 7,
+    "bear": 4,
+    "lean": 3,
+    "mature": 0,
+    "slender": 1
+   },
+   "clothing": {
+    "military": 2,
+    "revealing": 10,
+    "skimpy": 8,
+    "non-revealing, body-hugging": 7,
+    "armored": 6,
+    "skintight": 5,
+    "non-revealing, plain": 5,
+    "uniform, plain": 1,
+    "uniform, body-hugging": 1,
+    "costume": 0
+   }
+  },
+  "catkin-woman": {
+   "body": {
+    "curvy": 16,
+    "slender": 14,
+    "voluptuous": 10,
+    "athletic": 4,
+    "thick": 1
+   },
+   "clothing": {
+    "military": 2,
+    "revealing": 11,
+    "skintight": 10,
+    "skimpy": 7,
+    "uniform, plain": 5,
+    "uniform, body-hugging": 3,
+    "non-revealing, body-hugging": 3,
+    "armored": 3,
+    "non-revealing, plain": 1,
+    "costume": 0
+   }
+  },
+  "wolfkin-man": {
+   "body": {
+    "hunk": 14,
+    "bara": 18,
+    "musclegut": 7,
+    "bear": 4,
+    "lean": 0,
+    "mature": 0,
+    "slender": 2
+   },
+   "clothing": {
+    "military": 2,
+    "revealing": 10,
+    "skimpy": 8,
+    "non-revealing, body-hugging": 7,
+    "armored": 6,
+    "skintight": 5,
+    "non-revealing, plain": 5,
+    "uniform, plain": 1,
+    "uniform, body-hugging": 1,
+    "costume": 0
+   }
+  },
+  "wolfkin-woman": {
+   "body": {
+    "curvy": 17,
+    "slender": 13,
+    "voluptuous": 10,
+    "athletic": 4,
+    "thick": 1
+   },
+   "clothing": {
+    "military": 3,
+    "revealing": 11,
+    "skintight": 10,
+    "skimpy": 7,
+    "uniform, plain": 4,
+    "uniform, body-hugging": 3,
+    "non-revealing, body-hugging": 3,
+    "armored": 3,
+    "non-revealing, plain": 1,
+    "costume": 0
+   }
+  },
+  "orc-man": {
+   "body": {
+    "hunk": 14,
+    "bara": 16,
+    "musclegut": 8,
+    "bear": 4,
+    "lean": 0,
+    "mature": 3,
+    "slender": 0
+   },
+   "clothing": {
+    "military": 2,
+    "revealing": 10,
+    "skimpy": 8,
+    "non-revealing, body-hugging": 7,
+    "armored": 6,
+    "skintight": 5,
+    "non-revealing, plain": 5,
+    "uniform, plain": 1,
+    "uniform, body-hugging": 1,
+    "costume": 0
+   }
+  },
+  "orc-woman": {
+   "body": {
+    "curvy": 17,
+    "slender": 10,
+    "voluptuous": 10,
+    "athletic": 5,
+    "thick": 3
+   },
+   "clothing": {
+    "military": 2,
+    "revealing": 11,
+    "skintight": 10,
+    "skimpy": 7,
+    "uniform, plain": 5,
+    "uniform, body-hugging": 3,
+    "non-revealing, body-hugging": 3,
+    "armored": 3,
+    "non-revealing, plain": 1,
+    "costume": 0
+   }
+  },
+  "dragonkin-man": {
+   "body": {
+    "hunk": 17,
+    "bara": 16,
+    "musclegut": 7,
+    "bear": 4,
+    "lean": 1,
+    "mature": 0,
+    "slender": 0
+   },
+   "clothing": {
+    "military": 2,
+    "revealing": 10,
+    "skimpy": 8,
+    "non-revealing, body-hugging": 7,
+    "armored": 6,
+    "skintight": 5,
+    "non-revealing, plain": 5,
+    "uniform, plain": 1,
+    "uniform, body-hugging": 1,
+    "costume": 0
+   }
+  },
+  "dragonkin-woman": {
+   "body": {
+    "curvy": 17,
+    "slender": 10,
+    "voluptuous": 14,
+    "athletic": 4,
+    "thick": 0
+   },
+   "clothing": {
+    "military": 2,
+    "revealing": 11,
+    "skintight": 10,
+    "skimpy": 7,
+    "uniform, plain": 5,
+    "uniform, body-hugging": 3,
+    "non-revealing, body-hugging": 3,
+    "armored": 3,
+    "non-revealing, plain": 1,
+    "costume": 0
+   }
+  }
+ }
+}

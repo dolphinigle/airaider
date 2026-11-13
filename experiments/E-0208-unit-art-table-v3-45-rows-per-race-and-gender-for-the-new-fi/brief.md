@@ -1,0 +1,68 @@
+# Brief: the v3 unit-art table (E-0208)
+
+You write the character table for airaider's unit art. airaider is a turn-based medieval-fantasy mercenary-company game (a medieval-to-musket world: swords, crossbows, flintlocks, magic; no modern or sci-fi things). Every merc shows a fixed image picked by race, gender and top skill. For a combat skill, its fight style picks the image. This table is step 1 of 3: (1) the table (who each character is: body, persona, clothes, colors), (2) poses, (3) images. **Do not write poses and do not generate images.**
+
+## What to produce
+
+One JSON file per table, `experiments/E-0208-.../table/<race>-<gender>.json`: an array of 45 rows, one per key in `quotas-v3.json` `keys` that applies to the table's race (28 fight styles + 17 work skills; a key with `races` applies only to those races). Row fields:
+
+| field | what |
+|---|---|
+| `key`, `skill`, `class` | copied from `quotas-v3.json` keys |
+| `from` | the old E-0041 skill this row reuses (`keys[].old`), or null for a new row |
+| `action` | `keep` (old row kept as is: same character), `edit` (old character kept, something changed), `new` |
+| `name` | short descriptive name, e.g. "Wolfkin greatsword vanguard" |
+| `body` | one of the table's body quota keys |
+| `archetype_family`, `twist` | the persona: a family from E-0048 `ideal-archetypes.csv` (or one already used in E-0041) and this character's own twist, one line |
+| `personality` | one line, how they act |
+| `expression` | their default face, a few words |
+| `clothing_family` | one of the table's clothing quota keys (`military` is new) |
+| `clothing_subtype` | the outfit's theme within the family. It may borrow another family's theme: a `revealing` outfit with subtype `military` (an officer's coat open over a bare chest), `skimpy` with subtype `harness`, `armored` with subtype `paladin`. Use the variants in E-0048 `ideal-clothing.csv` as the vocabulary, adapted to the setting |
+| `clothing` | the outfit in one line, concrete (garments, fit, what shows) |
+| `colors` | three `[name, "#rrggbb"]`, the character's scheme |
+| `furry` | `furry` / `ears` (catkin and wolfkin men), `scales` (dragonkin men), `ears` (catkin and wolfkin women), `horns` (dragonkin women), `none` (human, elf, orc) |
+| `gear` | the weapon or tool, one line; for a fight style it shows the style |
+| `change` | for keep: empty; for edit or new: what changed or why, one line |
+
+## Start from the previous version (read these first)
+
+- `experiments/E-0041-.../README.md`: the whole history of the set. Read it all: the designer's rulings and the lessons (fur, no petite, hotness over variety, bad boys welcome, archetypes as a pool, setting fit, the table redo).
+- `experiments/E-0041-.../table/redo-v2.json` (`tables.<race>-<gender>.rows`): the last table, 32 rows each. `experiments/E-0041-.../specs/<race>-<gender>.json`: each old row's full spec (persona, personality, expression, colors, clothes, gear, details).
+- `experiments/E-0048-.../README.md` and `samples/ideal-archetypes.csv` (families, their per-race weight, and their twists), `samples/ideal-clothing.csv` (clothing variants), `samples/ideal-mix.csv` (shares).
+- The art rules: `/home/irvan/.claude/projects/-home-irvan-airaider/memory/character-art-appeal.md`, and the "art rules" part of `experiments/E-0206-.../pose-writer-rules.md`.
+- The style lists: `docs/decisions/D-0576-*.md`, `docs/decisions/D-0578-*.md`, `docs/design/combat.md` (Styles).
+
+## Rules
+
+1. **Reuse first.** 31 keys carry an old row (`keys[].old`). Keep the old character (name, persona, colors, clothes, gear) unless a count, a rule below or a clash forces a change; then mark it `edit` and say why. The old Two-handed row becomes Two-handed heavy. The old Shooting row becomes Bow. Performance becomes Artistry. The old Berserk row is the natural seed for Natural weapons or Beast form; reuse it as `edit`.
+2. **14 new rows per table** (Two-handed graceful, Crossbow, Firearm, Elemental, Blood, Fae, Nature (the Spirit style), Faith, Draconic, and Unorthodox for each of the four classes). Fill the counts with them.
+3. **Counts:** `quotas-v3.json` `tables.<race>-<gender>` gives body and clothing-family counts. Hit each within ±1, with 45 rows in total.
+4. **Hot, not varied** (the designer): attractive, confident, a little provocative, safe for work. Popular types are common; unpopular ones exist at about one row. Personas run the whole moral range: bad boys, cynics, villains welcome.
+5. **Adults only.** Every character is a grown adult (mid-twenties or older): no petite, young, shy-child or oversized-clothes cues.
+6. **Fur:** catkin and wolfkin men are furry anthros, with at most 2 ears-only men per race. Dragonkin men are scaled anthro dragons. Women are never furry: catkin and wolfkin women have ears and a tail, dragonkin women horns and a tail. No mature (older) catkin, wolfkin or dragonkin men.
+7. **Personas:** at most 6 rows of one archetype family per table. Within a table, the twists are distinct. Across the races of your gender, no twist repeats word for word, and the same skill shouldn't get the same persona in every race (last time every Cooking row was a jolly gourmand and every Alchemy row a mad bomber; vary them). Families are a pool, not quotas. Adapt or drop a family that doesn't fit a medieval mercenary world (no idols, otaku, salarymen; adapt them, e.g. an idol becomes a famous tavern singer).
+8. **The style shows in gear and look.**
+   - Two-handed heavy: a huge heavy weapon (greatsword, maul, great axe), leaning bara or hunk.
+   - Two-handed graceful: a long elegant two-hander (nodachi, zweihander, glaive), worn with finesse, leaning hunk, lean or slender.
+   - **Natural weapons and Beast form are two styles, dealt by race (D-0580).** Each table has one of them.
+     - Natural weapons (key `natural-weapons`): wolfkin, catkin and dragonkin tables only. They fight with their own claws, fangs, horns and tail.
+     - Beast form (key `beast-form`): human, elf and orc tables only. The merc transforms mid-fight, which the designer described as "like abomination in darkest dungeon (but cooler / sexier)": a cool, sexy change, never grotesque. Note the change in `gear`, e.g. "his forearms split into obsidian claws when he strikes".
+   - Unorthodox: a strange weapon or school for its class, e.g. an anchor on a chain, a war scythe or a frying pan (Melee); a boomerang, bolas or a blowpipe (Ranged); ink, card, music or mirror magic (Magic); a spirit puppet or ancestor bones (Spirit).
+   - Fae: pacts with the fair folk, glamour.
+   - Nature (Spirit): druid or shaman spirits.
+   - Faith: devotion, prayer, relics. It is distinct from Holy (radiant light, paladin or cleric).
+   - Draconic: a dragon spirit or pact, open to any race.
+   - Elemental: several elements at once.
+   - Blood: blood magic.
+   - Firearm: flintlock pistols, a musket, a hand cannon.
+   - Work rows wear and carry their trade.
+9. **Military (new clothing family):** officer coats, regimental jackets, sashes, epaulettes, peaked caps, gauntlets. It can be worn fitted (Live A Hero's Sadayoshi: a buttoned uniform, a cap, huge gauntlets) or open over the chest. The old Leadership officer coats are natural military rows. Military is also allowed as a subtype of another family (e.g. revealing/military). Only rows in the `military` family count toward its quota.
+10. **Colors:** each row a distinct three-color scheme within its table; reuse the old scheme on kept rows.
+
+## Check your work
+
+Run `node experiments/E-0208-.../table-check.mjs <race>-<gender> ...` from the repo root until it prints ok for your tables. Run it once with no arguments at the end too: the twist check runs across every table in the folder. Then read your tables against rules 4–10 yourself, since the code can't judge those: the setting fit, the persona spread, the style shown. Fix what you find.
+
+## Report
+
+Per table: rows kept, edited and new; the counts against quota; the top archetype families. List anything you could not resolve, and any old row you changed for a reason other than counts. Keep the report short; the tables are the result.
