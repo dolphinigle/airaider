@@ -1,0 +1,1084 @@
+[
+ {
+  "table": "elf-woman",
+  "key": "throwing",
+  "field": "twist",
+  "was": "sunny gyaru who blows every payday on trinkets, juggles her haul to show off",
+  "now": "sunny gyaru who blows every payday on trinkets and wears the whole haul into battle, jingling",
+  "duplicate_of": "human-woman/throwing (juggles her weapons)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "throwing",
+  "field": "twist",
+  "was": "laughing trickster who juggles poisoned chakrams for fun",
+  "now": "laughing trickster whose chakrams always come back, and so does every purse they cut on the way",
+  "duplicate_of": "human-woman/throwing (juggles her weapons)"
+ },
+ {
+  "table": "human-woman",
+  "key": "animal-companion",
+  "field": "both",
+  "was": {
+   "twist": "raised by the pack, howls back at every wolf in the valley",
+   "clothing": "a skin-tight grey-dyed doeskin hunting suit laced up both sides from hip to ribs, a grey wolf-pelt mantle over her shoulders, a bone-bead belt, fur leg wraps over soft tan boots"
+  },
+  "now": {
+   "twist": "menagerie beast-tamer who still bows to an imaginary crowd after every kill her wolf makes",
+   "clothing": "a skin-tight black tamer's bodysuit under a cropped cobalt ringmaster's tailcoat with brass frogging and long tails, a brass-buckled belt with a coiled whip, tall black boots"
+  },
+  "duplicate_of": "catkin-woman/animal-companion (feral wild woman) and wolfkin-woman/spirit-nature (howls back)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "unarmed",
+  "field": "both",
+  "was": {
+   "twist": "genki pit-fighter who picks fights to make friends",
+   "clothing": "a white chest wrap bound tight across her full chest, a bare toned midriff, crimson low-slung fighting shorts with a black belt, black wraps on her hands and feet up to the shins"
+  },
+  "now": {
+   "twist": "runaway temple novice who breaks practice boards for cheering village crowds and eats the shrine's offerings",
+   "clothing": "a saffron sash wrapped crossed over her chest and tied at the back, a bare toned midriff, a short deep-teal temple kilt split at the sides over black shorts, a string of prayer beads at her neck, black wraps on her hands and shins"
+  },
+  "duplicate_of": "elf-woman/unarmed (genki pit-fighter friendly with every opponent); clothing: catkin/wolfkin unarmed chest wrap and fighting shorts"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "unarmed",
+  "field": "both",
+  "was": {
+   "twist": "cocky tomboy brawler who only fights bigger brutes, then makes the loser buy ale",
+   "clothing": "a scarlet wrapped chest band, a bare muscled midriff, low-slung black fighting shorts with a white sash, black steel-capped boots"
+  },
+  "now": {
+   "twist": "cocky tomboy brawler who only picks fights with brutes twice her size and wears a knuckle-wrap from each loser on her belt",
+   "clothing": "a scarlet bandeau knotted at the front, a long scarlet loincloth hanging front and back from a wide black leather belt hung with trophy knuckle-wraps, bare hips, black leather arm wraps to the elbow, black steel-capped boots"
+  },
+  "duplicate_of": "orc-woman/unarmed and human-woman/unarmed (strength bouts for ale and bets); clothing: wolfkin-woman/unarmed and dragonkin-woman/unarmed chest wrap and fighting shorts"
+ },
+ {
+  "table": "orc-woman",
+  "key": "unarmed",
+  "field": "twist",
+  "was": "arm-wrestles the tavern for drinks, sulks for weeks after losing",
+  "now": "clan-games wrestling champion who has never been pinned and is desperate for someone, anyone, to finally manage it",
+  "duplicate_of": "wolfkin-woman/throwing and catkin-woman/unarmed (wins drinks at the tavern)"
+ },
+ {
+  "table": "elf-woman",
+  "key": "mining",
+  "field": "twist",
+  "was": "boozy miner who toasts every new seam with the crew's ale ration, then out-digs them hungover",
+  "now": "cheerful miner who sings the crew a new verse for every foot of tunnel and has never repeated one",
+  "duplicate_of": "human-woman/unorthodox-melee (boozy genki)"
+ },
+ {
+  "table": "elf-woman",
+  "key": "crafting",
+  "field": "twist",
+  "was": "fits every comrade's armor with a clockwork trinket that ticks when danger is near",
+  "now": "toymaker who carves a little wooden figure of every new recruit and narrates its heroic backstory out loud",
+  "duplicate_of": "orc-woman/crafting (genki tinkerer meddling with everyone's gear)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "dual-wield",
+  "field": "twist",
+  "was": "snarky genki who heckles her foes mid-spin",
+  "now": "street acrobat who flips over every wall instead of using the gate, and fights the same way",
+  "duplicate_of": "human-woman/dual-wield (commentary on foes mid-fight)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "lightning-magic",
+  "field": "both",
+  "was": {
+   "twist": "storm witch who zaps anyone who bores her and smokes a clay pipe of storm-herbs",
+   "clothing": "a cropped black leather jacket with yellow bolt patches over a white bandeau, a short black wrap skirt, a yellow studded belt, black stockings with yellow lightning garters, heeled black boots"
+  },
+  "now": {
+   "twist": "smug storm witch who lights her clay pipe off her own lightning and blows smoke rings at the enemy line",
+   "clothing": "a grey wolf-fur shrug over a black leather bandeau, a bare midriff, a short black leather loincloth skirt painted with yellow bolts, copper wire wound around her arms, bare feet"
+  },
+  "duplicate_of": "elf-woman/lightning-magic and human-woman/lightning-magic (zaps whoever annoys her); clothing: human/orc lightning cropped jacket over bandeau"
+ },
+ {
+  "table": "human-woman",
+  "key": "lightning-magic",
+  "field": "both",
+  "was": {
+   "twist": "smug storm diva who sets the tent smoking whenever someone else gets praised",
+   "clothing": "a cropped white high-collared jacket with hot-pink lining worn open over a yellow bandeau, a short white wrap skirt edged in pink, a pink belt with a lightning-bolt buckle, white thigh-high boots with yellow heels"
+  },
+  "now": {
+   "twist": "smug storm-caller who takes her fee up front and calls the lightning down on the paymaster if it's late",
+   "clothing": "a long sheer white robe worn open over yellow silk sash wraps crossed over her chest and around her hips, a hot-pink cord belt, gold lightning-bolt hairpins, white sandals laced to the knee"
+  },
+  "duplicate_of": "human-woman/artistry (attention-hungry diva) and elf-woman/lightning-magic; clothing: wolfkin/orc lightning cropped jacket over bandeau"
+ },
+ {
+  "table": "human-woman",
+  "key": "artistry",
+  "field": "both",
+  "was": {
+   "twist": "diva who demands top billing over the company captain on every contract",
+   "clothing": "a white and gold dancer's bra top with gold coin fringe, a sheer pink skirt slit to the hip on both sides from a gold-belted waist, gold arm cuffs and anklets, pink heels"
+  },
+  "now": {
+   "twist": "famous tavern singer with a song about every captain she has left, and she is already writing this one",
+   "clothing": "a white satin corset-bodice cut low and short above the navel, a short pink tiered skirt edged with gold fringe, long pink gloves, a pink feather fan at her hip, pink heels"
+  },
+  "duplicate_of": "elf-woman/artistry (vain diva who needs applause); clothing: elf-woman/dual-wield coin-fringed dancer's bra top and sheer skirt"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "animal-handling",
+  "field": "twist",
+  "was": "sunny muleteer who knows every mule's name and none of the mercs'",
+  "now": "sunny muleteer who swaps mules at every village market and somehow always comes out two mules ahead",
+  "duplicate_of": "catkin-woman/unorthodox-ranged and catkin-woman/animal-companion (prefers animals to people)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "animal-handling",
+  "field": "both",
+  "was": {
+   "twist": "cheerful drover who weeps at every market-day sale of her cattle",
+   "clothing": "a laced leather halter vest over her bust, a bare soft midriff, short hide breeches, a red wool plaid sash over one shoulder, tall laced boots, a straw hat"
+  },
+  "now": {
+   "twist": "cheerful drover who rides the bull at every village fair and has never been thrown",
+   "clothing": "a cropped sleeveless rawhide vest open over a turquoise bandeau, a bare soft midriff, fringed suede chaps over short hide breeches, a wide-brimmed felt hat, spurred boots"
+  },
+  "duplicate_of": "human-woman/animal-handling (can't part with her animals); clothing: catkin-woman/animal-handling laced cropped bodice, short breeches and straw hat"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "animal-handling",
+  "field": "twist",
+  "was": "drowsy sweetheart who sings her herd to sleep",
+  "now": "drowsy shepherdess who naps against her oxen, and they won't budge until she wakes",
+  "duplicate_of": "wolfkin-woman/animal-handling (sings to her animals)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "animal-handling",
+  "field": "twist",
+  "was": "tongue-tied around people, but sings to wild colts until they follow her",
+  "now": "silent horse-breaker who reads a horse's mood from one ear twitch and buys every lame nag at market to save it",
+  "duplicate_of": "orc-woman/animal-companion (shy, talks only to animals)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "animal-companion",
+  "field": "twist",
+  "was": "chatterbox falconer who brags to her hawk all day but fears barnyard geese",
+  "now": "chatterbox falconer who narrates every hunt like a saga while her hawk keeps proving her wrong",
+  "duplicate_of": "elf-woman/animal-handling (geese joke)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "animal-companion",
+  "field": "both",
+  "was": {
+   "twist": "feral wild woman who snarls at every person and rubs noses with every horse",
+   "clothing": "leaf-green leather wraps bound across her bust, a bare toned belly, a tan leather loincloth skirt over short shorts, a short fur pelt cape, tan leather leg wraps"
+  },
+  "now": {
+   "twist": "last survivor of a caravan lost in the snow, who owes her life to the lynx that dragged her out, and knows it",
+   "clothing": "a snow-lynx fur bandeau and matching short fur skirt, a bare toned belly, a heavy hooded caravan cloak lined with grey fur thrown back off her shoulders, leather bracers, fur-wrapped boots to the knee"
+  },
+  "duplicate_of": "human-woman/animal-companion (feral wild woman); clothing: wolfkin-woman/animal-companion green top and loincloth"
+ },
+ {
+  "table": "orc-woman",
+  "key": "nature",
+  "field": "both",
+  "was": {
+   "twist": "beaming druid who sings the crops up overnight and rages at anyone who steps on them",
+   "clothing": "a white linen wrap top tied at the front with a deep neckline, a bare toned midriff, a leaf-green sarong slit high on one thigh, a belt of pale-yellow flowers, bare feet with ivy anklets"
+  },
+  "now": {
+   "twist": "beaming druid who sings the crops up overnight and pays the company in pumpkins when coin runs short",
+   "clothing": "long harvest-gold and leaf-green silk sashes wound around her bust and hips and knotted at one side with trailing tails, a bare toned midriff, wheat-sheaf armbands, a crown of gourd blossoms, bare feet"
+  },
+  "duplicate_of": "elf-woman/nature (furious at anyone trampling plants); clothing: wolfkin-woman/nature halter and slit sarong"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "nature",
+  "field": "twist",
+  "was": "no-thoughts airhead who forgets her own camp, never a poison herb",
+  "now": "airhead who wanders off after butterflies mid-march and comes back with exactly the herb the surgeon needed",
+  "duplicate_of": "wolfkin-woman/athletics (gets lost)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "athletics",
+  "field": "both",
+  "was": {
+   "twist": "fell-runner who runs deer down on foot and still gets lost on every road home",
+   "clothing": "a snug sleeveless sky-blue runner's vest laced up the front and fitted close to her bust, fitted dark slate-grey knit hose skin-tight from waist to ankle on her long legs and round hips, a leather belt with a skinning knife, soft running boots"
+  },
+  "now": {
+   "twist": "fell-runner who runs deer down on foot for the company pot and gets lost on every road home",
+   "clothing": "a fitted fringed doeskin hunting tunic belted at the hips and ending at mid-thigh, close doeskin leggings, soft moccasin boots, a sky-blue headband between her wolf ears, a skinning knife at her belt"
+  },
+  "duplicate_of": "human-woman/athletics (courier who outruns cavalry); clothing: human-woman/athletics laced runner's vest and tight hose"
+ },
+ {
+  "table": "human-woman",
+  "key": "athletics",
+  "field": "both",
+  "was": {
+   "twist": "tough courier who outruns cavalry but goes red and runs off when thanked",
+   "clothing": "a tight sleeveless brown leather runner's jerkin laced up the front and hugging her figure, a red message-satchel strap across it, skin-tight mustard-yellow hose, leather sandals laced up her calves, leather wrist wraps"
+  },
+  "now": {
+   "twist": "pole-vaulting scout who clears ditches and palisades on a pike shaft and dares the men to follow",
+   "clothing": "a tight sleeveless brown leather scout's jerkin laced up the front and hugging her figure, a long red scarf trailing, skin-tight mustard-yellow hose, leather sandals laced up her calves, leather wrist wraps"
+  },
+  "duplicate_of": "wolfkin-woman/athletics (runner who outruns horses) and dragonkin-woman/weapon-and-shield (goes red at a compliment)"
+ },
+ {
+  "table": "elf-woman",
+  "key": "firearm",
+  "field": "twist",
+  "was": "sharpshooter who swears she hates the noise, then polishes her rifle every night",
+  "now": "sharpshooter who calls the captain an idiot after every order, then makes the impossible shot he asked for",
+  "duplicate_of": "elf-woman/weapon-and-shield and human-woman/crafting (secretly polishes the gear every night)"
+ },
+ {
+  "table": "human-woman",
+  "key": "crafting",
+  "field": "twist",
+  "was": "secretly tunes her crush's crossbow every night, then bills him for the parts",
+  "now": "inventor in a one-sided rivalry with the siege engineer: she builds whatever he builds, bigger, and swears she thought of it first",
+  "duplicate_of": "wolfkin-woman/weapon-and-shield (bills you for it) and elf-woman/weapon-and-shield (secret nightly care of your gear)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "weapon-and-shield",
+  "field": "both",
+  "was": {
+   "twist": "prickly knight who swears she guards you only for pay, then refuses wages",
+   "clothing": "a snug silver breastplate with sky-blue enamel trim, a short white battle skirt split at the sides over silver tassets, white thigh-high stockings, silver knee-high sabatons, a short sky-blue capelet"
+  },
+  "now": {
+   "twist": "rival knight who swears she stays only until she beats the captain in a duel, and throws her shield in front of every arrow meant for him",
+   "clothing": "full blackened-steel knight's plate edged in silver and fitted to her curves: a black breastplate, layered pauldrons, black faulds over her hips, black cuisses and greaves, black gauntlets, a sky-blue sash at her waist, no helmet so her ears show"
+  },
+  "duplicate_of": "wolfkin-woman/weapon-and-shield (pay joke); clothing: elf-woman/polearm silver-white breastplate, split skirt and sky-blue cape"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "cooking",
+  "field": "twist",
+  "was": "motherly baker who guards her pantry like a dragon, swats thieving fingers",
+  "now": "motherly baker who bakes each merc a birthday cake and has never once got the date right",
+  "duplicate_of": "human-woman/cooking (doting cook who rules her kitchen)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "crossbow",
+  "field": "both",
+  "was": {
+   "twist": "weapon fanatic who kisses her named crossbow before every shot",
+   "clothing": "a cropped forest-green leather vest laced across her chest, a brown leather corset belt with bolt quivers, short brown leather shorts, a green hooded half-cloak, laced knee-high boots with gold buckles"
+  },
+  "now": {
+   "twist": "crossbow fanatic who designs a new bolt for every kind of enemy and tests each one personally",
+   "clothing": "a steel-plated bra top on black leather straps, a bare toned midriff, a short skirt of hanging steel-studded black leather strips, steel greaves over black thigh-high stockings, a bolt quiver on each hip, a short black hooded capelet"
+  },
+  "duplicate_of": "orc-woman/crossbow (names her bolts); clothing: elf-woman/crossbow cropped leather vest, shorts and green hooded half-cloak"
+ },
+ {
+  "table": "human-woman",
+  "key": "smithing",
+  "field": "twist",
+  "was": "names every blade she forges, weeps happily over notched returns",
+  "now": "cheerful smith who hugs every merc who brings a blade back notched, and cries over the ones that don't come back",
+  "duplicate_of": "orc-woman/crossbow and dragonkin-woman/crossbow (names her weapons)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "frost-magic",
+  "field": "twist",
+  "was": "ice duchess who sends every suitor's gift back frozen solid",
+  "now": "ice duchess who freezes a ballroom floor wherever she fights and expects her enemies to dance",
+  "duplicate_of": "wolfkin-woman/frost-magic (love tokens frozen in ice)"
+ },
+ {
+  "table": "elf-woman",
+  "key": "tailoring",
+  "field": "twist",
+  "was": "sneers at every stitch, secretly mends the company's torn cloaks at night",
+  "now": "strict tailor with a year-long waiting list, who turned away the captain himself for being late to a fitting",
+  "duplicate_of": "human-woman/frost-magic (secretly makes clothes for the company) and human-woman/tailoring"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "polearm",
+  "field": "twist",
+  "was": "never speaks in battle; taps her glaive and the squad obeys",
+  "now": "palace guard of a fallen throne who serves the company coolly and politely, until she finds a crown worth guarding again",
+  "duplicate_of": "human-woman/weapon-and-shield and wolfkin-woman/intimidation (the silent one)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "bow",
+  "field": "twist",
+  "was": "deadpan huntress who counts kills aloud, claims the camp's best cut",
+  "now": "deadpan huntress who claims the best cut of every kill and shares it only with the cook",
+  "duplicate_of": "orc-woman/single-weapon (keeps a kill tally)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "unorthodox-spirit",
+  "field": "both",
+  "was": {
+   "twist": "clumsy in camp, uncannily calm with ghosts; writes her talismans in her own blood when the ink runs out",
+   "clothing": "an indigo exorcist's robe crossed snug at the chest, wide sleeves tied back by a red cord baring her arms, a short white hakama-skirt tied high at a narrow waist, paper talismans tucked in the sash, black lacquered geta"
+  },
+  "now": {
+   "twist": "clumsy exorcist who knocks over every candle in camp but never fumbles a talisman, and writes them in her own blood when the ink runs out",
+   "clothing": "a long indigo hooded mantle pinned all over with paper talismans, over a fitted white high-collared tunic and wide indigo trousers bound at the ankles, a red cord belt, black lacquered geta"
+  },
+  "duplicate_of": "catkin-woman/unorthodox-spirit and wolfkin-woman/unorthodox-spirit (calm with the dead); clothing: catkin-woman/faith (crossed robe with tied-back sleeves and hakama)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "doctor",
+  "field": "twist",
+  "was": "dreamy field nurse who hums through amputations and never once shakes",
+  "now": "dreamy field nurse who forgets everyone's name but never a single wound she has stitched",
+  "duplicate_of": "elf-woman/doctor (hums while she treats you)"
+ },
+ {
+  "table": "elf-woman",
+  "key": "doctor",
+  "field": "both",
+  "was": {
+   "twist": "sweet field surgeon who hums lullabies while she resets your bones",
+   "clothing": "a fitted leaf-green healer's gown laced at the bodice with a deep neckline and a short skirt, a white linen apron with herb pouches tied at her waist, white stockings, green heeled boots"
+  },
+  "now": {
+   "twist": "sweet field surgeon who holds your hand through every stitch and won't let go until you smile",
+   "clothing": "a leaf-green halter healer's gown with an open back and bare shoulders, a long skirt slit to the hip, a white linen sash hung with herb pouches, soft laced sandals"
+  },
+  "duplicate_of": "elf-woman/two-handed-heavy (lullabies) and orc-woman/doctor (hums); clothing: human-woman/doctor and dragonkin-woman/doctor short deep-necked uniform dresses"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "firearm",
+  "field": "twist",
+  "was": "cool musketeer captain who reloads between sips of tea",
+  "now": "cool musketeer captain who stands in the open to reload, untouched, and calls it simple arithmetic",
+  "duplicate_of": "orc-woman/two-handed-graceful and elf-woman/two-handed-graceful (tea), wolfkin-woman/firearm (reloads calmly)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "leadership",
+  "field": "both",
+  "was": {
+   "twist": "newly promoted captain who over-prepares every battle plan",
+   "clothing": "a fitted royal-blue officer coat buttoned to the throat with gold buttons, cut snug to her bust and slim waist, a gold sash across her chest, tight dove-grey breeches hugging her long legs, tall black boots"
+  },
+  "now": {
+   "twist": "newly promoted captain who still eats with the rank and file and asks the old sergeant before every order",
+   "clothing": "a fitted burgundy infantry captain's coat with pewter buttons and the cuffs turned back, a silver captain's gorget, a dove-grey sash at the waist, tight dove-grey breeches, mud-spattered black gaiters"
+  },
+  "duplicate_of": "dragonkin-woman/leadership (over-plans every battle); clothing: dragonkin-woman/single-weapon (royal-blue coat with gold buttons)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "leadership",
+  "field": "twist",
+  "was": "bellowing captain who knows every recruit's name and mother",
+  "now": "bellowing captain who can be heard across any battlefield and has never once needed a drummer",
+  "duplicate_of": "orc-woman/leadership (knows every soldier's name)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "intimidation",
+  "field": "twist",
+  "was": "loan shark's hostess who pours your tea, then uncoils the barbed whip",
+  "now": "smiling interrogator who asks once, nicely, then lets her barbed whip ask again",
+  "duplicate_of": "human-woman/intimidation and orc-woman/intimidation (debt collector)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "intimidation",
+  "field": "twist",
+  "was": "silent enforcer who wraps her chain once around the debtor's table and waits",
+  "now": "silent bodyguard who stands behind the captain at every parley and stares the other side into folding",
+  "duplicate_of": "human-woman/intimidation and orc-woman/intimidation (debt collector at the debtor's table)"
+ },
+ {
+  "table": "elf-woman",
+  "key": "intimidation",
+  "field": "both",
+  "was": {
+   "twist": "cocky bandit queen who takes in every stray her crew drags home",
+   "clothing": "a black studded leather bustier with iron buckles, a bare scarred midriff, a short black leather skirt over iron-studded straps, a spiked iron pauldron, fingerless black gloves, tall buckled black boots"
+  },
+  "now": {
+   "twist": "cocky press-gang sergeant who drags recruits off the tavern floor, then adopts every one she catches",
+   "clothing": "a sleeveless navy-and-white striped sailor's top cropped above a bare scarred midriff, short white canvas breeches, a wide black belt with a cudgel loop, a knotted red neckerchief, a tarred black sailor's hat, tall black boots"
+  },
+  "duplicate_of": "human-woman/bow (outlaw queen); clothing: human-woman/intimidation black studded leather bustier; clothing: human-woman/unorthodox-melee (naval coat worn open over a bandeau)"
+ },
+ {
+  "table": "human-woman",
+  "key": "roguery",
+  "field": "both",
+  "was": {
+   "twist": "greedy thief who robs every employer that underpays the company",
+   "clothing": "a black skin-tight bodysuit with a plunging front laced with plum cord, a plum sash on her hips, gold-buckled belts with lockpick pouches, a black hood down on her shoulders, black thigh-high boots"
+  },
+  "now": {
+   "twist": "con artist who has sold the same \"ancestral\" castle to four different lords",
+   "clothing": "a skin-tight black silk bodice and breeches under an open plum velvet noblewoman's coat with gold frogging, a lace jabot at her throat, a plumed plum hat, black thigh-high boots"
+  },
+  "duplicate_of": "human-woman/bow (robs the rich for the poor); clothing: elf-woman/roguery black catsuit with plum sash"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "tailoring",
+  "field": "twist",
+  "was": "exiled noble sewing the court's gowns, gossiping every secret she pins",
+  "now": "exiled noble who sews the gowns she used to wear and charges the court double for her taste",
+  "duplicate_of": "catkin-woman/negotiation (trades in secrets)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "single-weapon",
+  "field": "twist",
+  "was": "smiling hustler who bets on her own duels",
+  "now": "smiling duelist who hires out as a noble's champion and quietly works for his rival too",
+  "duplicate_of": "human-woman/unarmed (bets on her own bouts)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "holy",
+  "field": "twist",
+  "was": "big-sister nun who teases you for weeks with your confession",
+  "now": "big-sister battle nun who heals with a slap on the back and a hug that cracks ribs",
+  "duplicate_of": "human-woman/holy (naughty teasing priestess)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "unorthodox-melee",
+  "field": "both",
+  "was": {
+   "twist": "tavern-keeper who throws brawlers out with an iron frying pan and tucks them in at closing",
+   "clothing": "a fitted tavern-green dress laced snug at the bodice with a square neckline, sleeves rolled, a cream apron tied tight at her waist, the skirt hitched up at one side over sturdy boots"
+  },
+  "now": {
+   "twist": "tavern-keeper who throws brawlers out with an iron frying pan and puts the dents on their tab",
+   "clothing": "a sleeveless tavern-green leather jerkin laced snug over a cream chemise with the sleeves rolled, a short leather apron at her hips, tight brown breeches, sturdy boots, a bar towel over one shoulder"
+  },
+  "duplicate_of": "dragonkin-woman/faith (tucks drunk mercs into bed); clothing: wolfkin-woman/cooking (laced tavern dress with a white apron)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "polearm",
+  "field": "twist",
+  "was": "has a squire polish her spear before every fight, then leads the charge herself",
+  "now": "haughty lancer who has a herald announce her full titles before every charge, all forty of them",
+  "duplicate_of": "elf-woman/leadership (pampered, yet leads the charge herself)"
+ },
+ {
+  "table": "human-woman",
+  "key": "two-handed-graceful",
+  "field": "twist",
+  "was": "carefree ronin who naps until the charge, then cuts once",
+  "now": "carefree sell-sword who works only until she can afford the next hot spring, then vanishes for a week",
+  "duplicate_of": "dragonkin-woman/two-handed-graceful (one cut per foe)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "spirit-nature",
+  "field": "twist",
+  "was": "hermit of the volcano who talks only to the mountain spirit and its lava",
+  "now": "volcano hermit who survived the eruption that buried her village and keeps the mountain fed with offerings so it never wakes again",
+  "duplicate_of": "catkin-woman/spirit-nature (speaks only to her spirit)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "blood-magic",
+  "field": "both",
+  "was": {
+   "twist": "gang witch who seals every alliance with a blood-sworn pinky oath and enforces it",
+   "clothing": "a cropped black leather jacket off the shoulders over a red cross-laced bandeau, a bare midriff, low-slung red shorts hung with silver chains, black thigh-high stockings with red lacing, buckled boots"
+  },
+  "now": {
+   "twist": "gutter witch who brawls with a split lip on purpose, because every drop she spills turns into a blade",
+   "clothing": "a torn blood-red slip-dress hacked short and knotted at the hip, slashes showing her bare midriff, a black leather choker, bone-bead bracelets, bandaged knuckles, black lace-up boots"
+  },
+  "duplicate_of": "human-woman/blood-magic and orc-woman/blood-magic (blood-sworn oaths); clothing: human-woman/dual-wield (cropped jacket off the shoulders over a bare midriff and low-slung shorts)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "blood-magic",
+  "field": "twist",
+  "was": "war-witch who bleeds into every battle oath and never flinches at the knife",
+  "now": "war-witch who carries her clan's blood in a horn and paints it on the warriors who will not come home",
+  "duplicate_of": "human-woman/blood-magic and catkin-woman/blood-magic (blood-sworn oaths)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "alchemy",
+  "field": "both",
+  "was": {
+   "twist": "doses rival captains with truth tonic and sells what they blurt",
+   "clothing": "a teal leather corset with copper buckles over a sheer black off-shoulder blouse, a short black skirt with a copper chain, a long black coat worn open, black thigh-high stockings"
+  },
+  "now": {
+   "twist": "poisoner-perfumer who wears a new deadly scent each day and kisses only those she has dosed with the cure",
+   "clothing": "a sheer smoke-grey silk wrap dress crossed low over a teal satin bodice and slit to the hip, long teal gloves, a chatelaine of tiny copper scent bottles at her hip, black heeled sandals"
+  },
+  "duplicate_of": "catkin-woman/negotiation (sells secrets) and wolfkin-woman/roguery (robs captains); clothing: human/orc alchemy open coat over corset and short skirt"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "unorthodox-melee",
+  "field": "both",
+  "was": {
+   "twist": "dancer-assassin whose sword-whip unwinds from her belt in one flick",
+   "clothing": "a fitted peacock-teal silk halter top with a jeweled clasp, a bare midriff, low-slung teal harem trousers slit up the sides, saffron sash, gold bangles"
+  },
+  "now": {
+   "twist": "veiled assassin who sends each mark a single black rose the night before",
+   "clothing": "a sleek peacock-teal silk gown cut out at the waist on both sides, a high jeweled collar, a long slit to the hip, a sheer saffron veil hanging from her horns down her back, silver bangles, soft slippers"
+  },
+  "duplicate_of": "elf-woman/dual-wield (femme-fatale blade dancer); clothing: elf-woman/dual-wield bra top and harem skirt"
+ },
+ {
+  "table": "human-woman",
+  "key": "dark-magic",
+  "field": "both",
+  "was": {
+   "twist": "sadistic witch princess, affection through cruelty",
+   "clothing": "a black backless gown with a deep V neckline and long slits up both legs, deep purple corset lacing at the waist, crimson lining, long black opera gloves, black heeled thigh-high boots"
+  },
+  "now": {
+   "twist": "smiling witch who curses her enemies with slow, ridiculous misfortunes and stays to watch",
+   "clothing": "a hooded black velvet robe open down the front to the navel over a deep-purple lace bodysuit, long trailing sleeves lined in crimson, a silver chain belt, black heeled thigh-high boots"
+  },
+  "duplicate_of": "elf-woman/dark-magic (affection through petty curses); clothing: dragonkin/elf/wolfkin dark-magic black corset gowns with slits"
+ },
+ {
+  "table": "orc-woman",
+  "key": "fae",
+  "field": "twist",
+  "was": "traded her voice to the fae for one night of glamour and won it back at cards",
+  "now": "won a fae knight's sword in a riddle contest, and the fair folk keep coming back to win it back",
+  "duplicate_of": "dragonkin-woman/fae (one night of fae glamour)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "elemental-magic",
+  "field": "both",
+  "was": {
+   "twist": "wandering sage who answers every question with a riddle and four breaths of the elements",
+   "clothing": "a flowing four-panel silk gown in flame, sea, stone and sky colors, open at the sides, a plunging neckline, gold rings on her horns, bare feet"
+  },
+  "now": {
+   "twist": "veiled sage who carries a lantern of four flames and says each one is a sister she lost",
+   "clothing": "an ash-white sleeveless sage's wrap crossed low over her chest and tied at one hip, a long four-coloured scarf wound around her neck and shoulders, wide ash-white trousers slit up the sides, a long gauze veil hanging from her horns, bare feet"
+  },
+  "duplicate_of": "human-woman/unorthodox-magic and catkin-woman/fae (answers in riddles); clothing: elf-woman/elemental-magic element-colored gown"
+ },
+ {
+  "table": "human-woman",
+  "key": "leadership",
+  "field": "both",
+  "was": {
+   "twist": "drillmaster who punishes loose buckles, then secretly pays widows' pensions",
+   "clothing": "a long navy officer's greatcoat buttoned to the throat with two rows of gold buttons, gold epaulettes, a white sword belt cinching the coat at her waist, white breeches, tall black riding boots polished mirror-bright, white gloves"
+  },
+  "now": {
+   "twist": "strict quartermaster-general who runs the company by the book, and wrote the book herself, in three volumes",
+   "clothing": "a fitted charcoal-grey staff officer's frock coat with scarlet facings, buttoned to the throat, silver aiguillettes looped from one shoulder, a silver gorget, a white sword belt, white breeches, black riding boots, a ledger case on a strap"
+  },
+  "duplicate_of": "wolfkin-woman/polearm and dragonkin-woman/polearm (drill-mistress); clothing: wolfkin-woman/leadership blue officer coat with gold buttons"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "polearm",
+  "field": "both",
+  "was": {
+   "twist": "drill-mistress who corrects every recruit's stance",
+   "clothing": "a white sleeveless martial top cut high at the sides, a jade sash cinching her waist, a white hakama-style skirt slit to the hip on both sides, a jade lacquered guard on one shoulder, white thigh wraps, jade lacquered sandals"
+  },
+  "now": {
+   "twist": "halberd-warden of a mountain pass who has never let anyone through without paying the toll, not even a king",
+   "clothing": "an off-shoulder ivory wool tunic-dress gathered low across her chest and belted with a wide jade leather belt, slit high on both sides over fur-lined jade leggings, a heavy white fur mantle clasped at one hip, jade lacquered greaves, fur boots with red tassels"
+  },
+  "duplicate_of": "wolfkin-woman/polearm (drill-mistress); clothing: human-woman/polearm white sleeveless top and split hakama"
+ },
+ {
+  "table": "human-woman",
+  "key": "draconic",
+  "field": "twist",
+  "was": "grand, dramatic, fearless; announces every attack by name",
+  "now": "grand, dramatic, fearless; argues with her sword in public",
+  "duplicate_of": "dragonkin-woman/lightning-magic (shouts a name for every attack)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "elemental-magic",
+  "field": "twist",
+  "was": "self-styled Eclipse Empress who names a moon after each of her four elements",
+  "now": "addresses her four elements as sworn knights of her shadow court and gives each its own battle cry",
+  "duplicate_of": "elf-woman/fire-magic (self-styled empress)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "spirit-nature",
+  "field": "twist",
+  "was": "storm shaman who howls back at the thunder spirit and grins when it answers",
+  "now": "storm shaman who picks fights with the thunder spirit and has the scorch marks to prove she's winning",
+  "duplicate_of": "wolfkin-woman/natural-weapons (howls)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "throwing",
+  "field": "twist",
+  "was": "boyish javelin champ who secretly hoards ribbons and lace",
+  "now": "boyish javelin hunter who goes after boar on foot with three javelins and a grin",
+  "duplicate_of": "wolfkin-woman/crafting (tomboy and ribbons)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "throwing",
+  "field": "twist",
+  "was": "vain star of the knife act who demands applause for every hit",
+  "now": "vain star of the knife act who only throws blindfolded, because it looks better",
+  "duplicate_of": "elf-woman/artistry (sulks without applause)"
+ },
+ {
+  "table": "elf-woman",
+  "key": "unorthodox-ranged",
+  "field": "twist",
+  "was": "jungle-born exile who can hit a fly at forty paces and refuses to wear shoes",
+  "now": "blowpipe hunter, last of a poisoned river tribe, who tastes every cup the company drinks from first",
+  "duplicate_of": "elf-woman/survival (wild woman who trusts the wild over the company)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "alchemy",
+  "field": "twist",
+  "was": "answers only by notes pinned to her door, leaves hangover cures by every tent",
+  "now": "recluse who never leaves her smoke-filled wagon and trades potions through a hatch for gossip and sweets",
+  "duplicate_of": "human-woman/crossbow (pins notes instead of talking)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "fire-magic",
+  "field": "twist",
+  "was": "lights a candle for every rival she has ruined, keeps them a shrine",
+  "now": "arsonist-for-hire who burns rival companies' supply depots and sends each one a sympathy note",
+  "duplicate_of": "catkin-woman/frost-magic (keeps a record of the rivals she repaid)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "mining",
+  "field": "twist",
+  "was": "clumsy tunnel miner whose dropped pick keeps striking rich veins",
+  "now": "clumsy tunnel miner who brings the ceiling down once a month and has dug herself out every time",
+  "duplicate_of": "human-woman/single-weapon (lucky by accident)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "elemental-magic",
+  "field": "both",
+  "was": {
+   "twist": "casts whichever element she thinks of first, usually the wrong one, and wins anyway",
+   "clothing": "a skin-tight white bodysuit with color-shifting violet and gold panels, a short open capelet, white thigh-high boots"
+  },
+  "now": {
+   "twist": "airhead mage who blends all four elements into a pretty rainbow because it looks nicer, and the blast is enormous",
+   "clothing": "a skin-tight white bodysuit wound diagonally with rainbow ribbons that trail loose at her wrists and hips, a ribboned flower crown between her ears, soft violet-laced slippers"
+  },
+  "duplicate_of": "human-woman/single-weapon (wins by accident); clothing: dragonkin-woman/lightning-magic (bodysuit, short white cape, white thigh-high boots)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "nature",
+  "field": "twist",
+  "was": "gentle gardener who presses a flower for every comrade and remembers which is whose",
+  "now": "gentle gardener who grows a flower crown for whoever had the worst day",
+  "duplicate_of": "catkin-woman/doctor (a keepsake for every comrade)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "unorthodox-magic",
+  "field": "both",
+  "was": {
+   "twist": "time witch who stops the clock for a nap mid-battle and wakes with the fight already won",
+   "clothing": "a fitted midnight velvet dress with an hourglass-cut bodice, long sleeves, a high collar, sand-gold buttons, heeled ankle boots"
+  },
+  "now": {
+   "twist": "time witch who rewinds the best moments of every battle to watch them again, and the company has learned to wait",
+   "clothing": "a long fitted midnight brocade coat-dress buttoned only at the waist with a big gold clock-face clasp, the skirt falling open over fitted black trousers, a gold chain of tiny hourglasses at her hip, soft velvet slippers"
+  },
+  "duplicate_of": "catkin-woman/roguery (naps on the job); clothing: catkin-woman/unorthodox-magic high-collared long-sleeved velvet dress"
+ },
+ {
+  "table": "orc-woman",
+  "key": "dual-wield",
+  "field": "both",
+  "was": {
+   "twist": "dancer-queen who makes recruits carry her pack as tribute, then outfights them all",
+   "clothing": "a black halter top with a gold coin fringe, a bare toned midriff, a magenta sash hip belt hung with gold coins, a flowing black skirt slit to both hips to show her legs, gold armlets and anklets, soft black dance slippers"
+  },
+  "now": {
+   "twist": "warlord's daughter who makes recruits carry her pack as tribute, then outfights them all",
+   "clothing": "a one-shouldered magenta silk tunic-dress belted with gold plates and slit to the hip on one side, a black fur mantle over the bare shoulder, gold armlets, tall black boots"
+  },
+  "duplicate_of": "elf-woman/dual-wield (coin-fringed dancer outfit and blade dancer)"
+ },
+ {
+  "table": "elf-woman",
+  "key": "two-handed-graceful",
+  "field": "both",
+  "was": {
+   "twist": "avenging ronin who brews tea at dusk in her dead lord's cracked tea set",
+   "clothing": "a skintight indigo bodysuit traced with silver leaf filigree, a long open crimson half-coat split at the back, a crimson sash at her slim waist, fitted black thigh-high boots"
+  },
+  "now": {
+   "twist": "avenging swordswoman who brews tea at dusk in her dead lord's cracked tea set",
+   "clothing": "a skin-tight black mourning riding habit buttoned to the throat with jet buttons, a long black skirt split open at the front over skin-tight black breeches, a black lace veil pinned back from her face, a violet mourning ribbon at her throat, long white gloves, black riding boots"
+  },
+  "duplicate_of": "clothing: human-woman/two-handed-graceful indigo bodysuit with open coat and sash; persona: human-woman/two-handed-graceful (ronin)"
+ },
+ {
+  "table": "elf-woman",
+  "key": "draconic",
+  "field": "clothing",
+  "was": "a fitted jade priestess robe with a high collar and gold dragon-scale trim, long fitted sleeves, a side slit to the knee, a gold dragon diadem",
+  "now": "a fitted jade herald's tabard emblazoned with a coiled gold wyrm over a long-sleeved black doublet, tight black breeches, tall black boots, a wyrm-scale chain of office across her shoulders",
+  "duplicate_of": "clothing: dragonkin-woman/draconic fitted high-collared shrine robe with a slit"
+ },
+ {
+  "table": "human-woman",
+  "key": "unorthodox-magic",
+  "field": "both",
+  "was": {
+   "personality": "soft-spoken, cryptic, amused; answers questions with other questions",
+   "clothing": "a fitted midnight-violet gothic dress laced snug to her figure, a high collar, long sleeves, a short ivory capelet, a sheer violet veil, a gold card-suit brooch, heeled ankle boots"
+  },
+  "now": {
+   "personality": "soft-spoken, cryptic, amused; smiles as if she has already read your card",
+   "clothing": "a fitted midnight-violet bodice laced over a long-sleeved ivory blouse, a long tiered skirt of patterned silks, a fringed gold shawl knotted at her hips, a coin-hung headscarf, gold hoop earrings, heeled ankle boots"
+  },
+  "duplicate_of": "clothing: catkin-woman/unorthodox-magic fitted high-collared long-sleeved dress with a short cape; personality: dragonkin-woman/elemental-magic and catkin-woman/fae (answers questions with riddles)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "two-handed-heavy",
+  "field": "clothing",
+  "was": "a black-and-gold plated cuirass cut short above a bare midriff, a short plated war skirt, one big gold-trimmed pauldron, black armored thigh-high boots",
+  "now": "a sleeveless black-and-gold half-plate cuirass covering her to the hips, a high gold-rimmed gorget, bare muscled arms with gold arm rings, a long black battle kilt slit at the sides, black armored boots",
+  "duplicate_of": "catkin-woman/two-handed-heavy (breastplate cut above a bare midriff, plated short skirt, one big pauldron, armored thigh-highs)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "weapon-and-shield",
+  "field": "clothing",
+  "was": "a burnished-bronze cuirass molded to her figure and cut short to bare a strip of toned midriff, a forest-green pleated battle skirt to mid-thigh over a cream underskirt, bronze vambraces and greaves, a short forest-green cape",
+  "now": "a quilted crimson gambeson buttoned snug to her chest and waist, a tooled boiled-leather cuirass strapped over it, brass-studded leather tassets over black breeches, brass-capped knee boots",
+  "duplicate_of": "elf-woman/weapon-and-shield (bronze cuirass, forest-green skirt and short cape)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "weapon-and-shield",
+  "field": "clothing",
+  "was": "a short steel cuirass ending above her bare midriff, forest-green straps, a short skirt of steel plates over her thick thighs, a forest-green hip cape, brown leather thigh-high boots",
+  "now": "a sleeveless knee-length chainmail hauberk belted with a broad brown leather belt and slit at the hips over bare thighs, a forest-green hip cape, leather bracers, brown leather thigh-high boots",
+  "duplicate_of": "human-woman/weapon-and-shield (steel breastplate ending above the navel)"
+ },
+ {
+  "table": "human-woman",
+  "key": "firearm",
+  "field": "clothing",
+  "was": "a fitted scarlet regimental jacket with brass buttons, white crossbelts and a white lace cravat, tailored to her waist, tight white breeches, black thigh-high riding boots, a black tricorne with a white plume",
+  "now": "a fitted pale-blue light-dragoon jacket with buff facings, laced across the chest with silver cord and cut short at the waist, a crested black leather dragoon helmet with a white horsehair plume, white buckskin breeches, tall black jackboots, white gauntlet gloves",
+  "duplicate_of": "wolfkin-woman/firearm (fitted regimental infantry coat with white crossbelts)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "dual-wield",
+  "field": "clothing",
+  "was": "a black high-necked sleeveless leather crop top laced with teal cord, low-slung black shorts laced with teal at the sides, a silver chain belt, a short teal-lined jacket slipping off her shoulders, fingerless gloves, black laced knee boots",
+  "now": "a teal silk sash wrapped tight around her chest, a long sleeveless black coat open to the ankles over it, a bare midriff, a low-slung black hip-wrap skirt slit on both sides, bandaged forearms, straw sandals",
+  "duplicate_of": "human-woman/dual-wield (black crop top, low shorts, cropped jacket off the shoulders, laced boots)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "single-weapon",
+  "field": "clothing",
+  "was": "a navy military dress coat with gold buttons worn open over a white chest wrap and bare midriff, a navy skirt slit to the hip on one side, white thigh-high stockings, black heeled boots",
+  "now": "a bottle-green hussar pelisse trimmed in white fur slung from one shoulder over an open gold-frogged dolman and a white chest wrap, a bare midriff, a bottle-green skirt slit to the hip, white thigh-high stockings, black heeled boots",
+  "duplicate_of": "dragonkin-woman/single-weapon (blue-and-gold officer coat over white)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "unorthodox-ranged",
+  "field": "clothing",
+  "was": "a short hide bandeau, a bare midriff, a fringed hide micro-skirt, a bone-bead belt, fur leg wraps, red ochre stripes painted on her cheeks and arms",
+  "now": "a cropped grey-tan suede jerkin with fringed sleeves unlaced over a bare midriff, short suede shorts, knee-high laced moccasin boots, a bone-bead circlet between her ears, ochre stripes on her cheeks",
+  "duplicate_of": "elf-woman/unorthodox-ranged (tribal bandeau and short hip skirt)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "unorthodox-melee",
+  "field": "clothing",
+  "was": "a black mourning dress with a deep neckline and a slit to the hip, a sheer black veil between her wolf ears, black lace gloves, a harvest-gold sash, black heeled boots",
+  "now": "a harvest-gold off-shoulder peasant blouse gathered low, a black laced corset bodice, a long black skirt hitched into her belt on one side, a straw harvest hat with a black ribbon, black boots",
+  "duplicate_of": "wolfkin-woman/unorthodox-spirit (black mourning dress and veil)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "holy",
+  "field": "clothing",
+  "was": "a white and gold priestess robe with a deep plunging neckline over her chest, open at both sides from the hip down, a gold corset belt, a sheer soft-blue veil, gold sandals laced up the calves",
+  "now": "a backless white silk shift held at the neck by gold chains, a long open soft-blue mantle embroidered in gold, a sheer gold veil pushed up on her brow, gold sandals laced up the calves",
+  "duplicate_of": "human-woman/holy (white-and-gold plunging priestess gown with a side slit)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "faith",
+  "field": "clothing",
+  "was": "a grey wool pilgrim's dress, the rope crossed under the bust and knotted at the waist, the skirt kilted to the knee for the road, the hooded cloak thrown back between her ears, a scallop-shell badge, bare feet",
+  "now": "a long sleeveless oxblood pilgrim's tunic slit at both sides over loose cream trousers, a broad-brimmed pilgrim's hat hung behind her back, a scallop-shell badge, prayer beads wound round one wrist, bare feet",
+  "duplicate_of": "elf-woman/faith (grey rope-belted habit)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "faith",
+  "field": "clothing",
+  "was": "a brown monastic robe cinched hard at her narrow waist with the rope, sleeves rolled over strong forearms, the hem kilted up for marching, the relic box strapped across her chest, sandals",
+  "now": "a sleeveless white surcoat with a red saint's sun belted over a fitted dark-red tunic, bare muscled arms with prayer cords tied round them, the relic box strapped across her back, sandals laced to the knee",
+  "duplicate_of": "elf-woman/faith and wolfkin-woman/faith (rope-belted plain robe)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "holy",
+  "field": "clothing",
+  "was": "a fitted sky-azure cleric's tabard with a silver sunburst over a long-sleeved white dress tailored close to her figure, a silver belt, white heeled boots",
+  "now": "a fitted white cassock-coat buttoned in silver from collar to waist and open below over fitted azure breeches, a long azure stole embroidered with silver suns, a silver gorget, white boots",
+  "duplicate_of": "orc-woman/holy (white-and-gold tabard over a long-sleeved dress)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "fire-magic",
+  "field": "clothing",
+  "was": "a crimson corset dress with a plunging neckline and a high slit, black lace trim, a gold filigree belt, black lace gloves, gold-heeled boots",
+  "now": "a crimson off-shoulder corset top with puffed sleeves and ember-orange lacing, a short black ruffled skirt, crimson-and-black striped stockings, a wide-brimmed black witch's hat with a crimson band, buckled heeled boots",
+  "duplicate_of": "human-woman/fire-magic (red plunging gown with a high slit)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "frost-magic",
+  "field": "clothing",
+  "was": "a fitted pale lavender gown trimmed with white velvet, a sweetheart neckline, a slit to the thigh, white fur-trimmed elbow gloves, white heeled boots with ice-blue laces",
+  "now": "a lavender bolero trimmed in white fur over a fitted lavender bodice cut out in a diamond at the cleavage and at the waist, a short white pleated skirt, white thigh-high boots with ice-blue laces, the frost-bound ledger chained at her hip",
+  "duplicate_of": "dragonkin-woman/frost-magic and elf-woman/frost-magic (fitted gown with a slit)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "frost-magic",
+  "field": "clothing",
+  "was": "a fitted white bodysuit with a diamond cut-out over her abs, ice-blue crystal shoulder guards, a long pale-lavender skirt open at the front to show her thighs, white elbow gloves, ice-blue thigh-high boots",
+  "now": "a skin-tight high-necked ice-blue governess dress buttoned from throat to hem, a white lace collar and cuffs, white gloves, spectacles on a silver chain, white heeled boots",
+  "duplicate_of": "wolfkin-woman/frost-magic (bodysuit with an open-front skirt panel and thigh-highs)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "dark-magic",
+  "field": "clothing",
+  "was": "a black lace corset with silver lace trim, a wine-red skirt layered with sheer black lace and slit to the hip, black lace gloves, black thigh-high stockings with silver garters, buckled black heeled boots",
+  "now": "a black-and-wine gothic corset dress with bare shoulders and a heart-shaped cut-out at the cleavage, a short layered lace skirt, a lace choker with a silver pin, a small tilted black top hat between her ears, wine-and-black striped stockings, buckled heeled boots",
+  "duplicate_of": "elf-woman/dark-magic and dragonkin-woman/dark-magic (black corset gown slit to the hip)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "dark-magic",
+  "field": "clothing",
+  "was": "a deep-purple corset gown with a sweetheart neckline over her chest and off-shoulder black lace sleeves, the skirt open at the front over black lace thigh-high stockings and garters, blood-red heels",
+  "now": "a long sheer black chiffon robe trailing to the ground, open over a deep-purple silk bodice and a short silk skirt, a high standing lace collar, silver crescent pins between her ears, blood-red heels",
+  "duplicate_of": "elf-woman/dark-magic (black corset gown with lace and slit skirt)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "spirit-nature",
+  "field": "clothing",
+  "was": "a white fur-trimmed wrap top tied across her bust, a bare midriff painted with black stripes, a long hide skirt split to both hips, a tiger-tooth necklace, fur leg wraps",
+  "now": "a white tiger-pelt cloak with the head worn as a hood, over a sleeveless black hide dress plunging to the sternum and slit high at the sides, bone-and-tooth necklaces, fur leg wraps",
+  "duplicate_of": "elf-woman/spirit-nature (wrap top and long split skirt)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "doctor",
+  "field": "clothing",
+  "was": "a sleeveless mint surgeon's tunic with a deep neckline cut short at the thigh, a grey leather apron with bandage pouches, rolled bandages on her forearms, white stockings, grey boots",
+  "now": "a grey leather surgeon's apron over a mint wrap top tied off one shoulder, a long mint skirt slit to the hip, rolled bandages on her forearms, grey boots",
+  "duplicate_of": "human-woman/doctor (short deep-necked white uniform dress)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "mining",
+  "field": "clothing",
+  "was": "a buttoned canvas-brown guild work coat with a brass badge on the chest, cinched at the waist by a wide tool belt, heavy rust-red work trousers with leather knee pads, iron-capped work boots, leather work gloves, a leather miner's helmet with a lit amber lamp",
+  "now": "a heavy black oilskin foreman's coat worn open over a sleeveless rust-red leather work vest, heavy work trousers with knee pads, a wide-brimmed leather hat, iron-capped boots, a pay ledger at her belt",
+  "duplicate_of": "human-woman/mining (guild work tunic with brass badge and lamp cap)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "cooking",
+  "field": "clothing",
+  "was": "a white cook's jacket cut snug and unbuttoned at the collar, sleeves rolled to the elbows, fitted white trousers, a yellow kerchief over her hair, a long white apron tied tight at her waist, laced brown boots",
+  "now": "a blue-and-white striped linen camp-cook's shirt with rolled sleeves, a leather apron with a ladle hook, wide red breeches tucked into boots, a red kerchief at her neck, a dented copper pot strapped to her back",
+  "duplicate_of": "elf-woman/cooking (white double-buttoned cook's jacket, apron, kerchief)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "cooking",
+  "field": "clothing",
+  "was": "a cream cook's smock with the sleeves rolled to the elbow and a square neckline, a full white apron tied at the waist and reaching her shins, a butter-yellow skirt beneath, a white kerchief, sturdy brown clogs",
+  "now": "a flour-dusted sleeveless cream baker's shirt laced at the front, butter-yellow breeches tucked into soft boots, a short sacking apron tied at the hip, a cloth cap folded flat on her head",
+  "duplicate_of": "wolfkin-woman/cooking and catkin-woman/cooking (dress, white apron, kerchief)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "smithing",
+  "field": "clothing",
+  "was": "a soot-black guild smith's shirt with the sleeves rolled to the elbow and the collar laced, the guild's anvil badge on one sleeve, a heavy brown leather apron tied tight at her waist over the shirt, loose black work trousers tucked into heavy boots, thick leather gloves",
+  "now": "a sleeveless rust-red linen smock belted with a chain of little forged charms, a split leather apron-skirt, bare muscled arms smudged with soot, leather gauntlets, heavy boots",
+  "duplicate_of": "human-woman/smithing (work shirt, heavy leather apron, work trousers)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "leadership",
+  "field": "clothing",
+  "was": "a fitted deep royal-blue military doublet with bronze frogging, buttoned to the throat and tailored to her bust and waist, an ivory sash across her chest, tight royal-blue breeches, tall brown riding boots, a short royal-blue shoulder cape lined in ivory",
+  "now": "a sleeveless crimson officer's coat with bronze epaulettes worn open over a bound ivory chest wrap and her bare muscled arms, a black sash, black breeches, tall brown boots",
+  "duplicate_of": "wolfkin-woman/leadership (royal-blue coat buttoned to the throat with a sash across the chest)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "lore",
+  "field": "clothing",
+  "was": "a fitted forest-green archivist's gown with a laced bodice and a back slit, a cream velvet shawl slipping off one shoulder, sheer dark stockings, brown heeled ankle boots",
+  "now": "a high-buttoned forest-green archivist's coat-dress, black linen sleeve guards to the elbow, round spectacles, a pen behind her ear, a ring of keys and a pen case at her belt, brown heeled ankle boots",
+  "duplicate_of": "dragonkin-woman/lore (off-shoulder scholar's dress with a shawl)"
+ },
+ {
+  "table": "elf-woman",
+  "key": "survival",
+  "field": "clothing",
+  "was": "an olive leather crop top laced at the sides, a bare sinewy midriff, a brown fur mantle over her shoulders, rust leather shorts with a hip pouch, fur-wrapped boots to the knee",
+  "now": "strips of moss-dyed cloth wound around her bust and hips with leaves and twigs tucked in, a ragged leaf-draped hooded cape, bark-dyed leg wraps, bare feet",
+  "duplicate_of": "wolfkin-woman/survival (crop top, cloak and short shorts)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "artistry",
+  "field": "clothing",
+  "was": "a fitted black leather skald's jerkin laced up the front and trimmed in gold knotwork, a ruby sash, skin-tight black leather leggings, a short gold-trimmed fur cape, tall boots",
+  "now": "a skin-tight ruby-red knit gown with gold knotwork bands at the collar and hips, slit to the thigh, a short gold-trimmed fur cape, tall black boots",
+  "duplicate_of": "wolfkin-woman/intimidation and wolfkin-woman/blood-magic (black leather top and skin-tight black leather leggings)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "blood-magic",
+  "field": "clothing",
+  "was": "a laced black leather corset top, skin-tight black leather leggings, a dried-blood red sash, a ragged short ash-grey cloak, leather arm wraps",
+  "now": "a skin-tight dark-red hide bodysuit laced with sinew down both sides, a ragged ash-grey wolf-pelt cloak, bone-bead cuffs, leather arm wraps, bare feet",
+  "duplicate_of": "wolfkin-woman/intimidation (black leather corset top and leggings)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "frost-magic",
+  "field": "clothing",
+  "was": "a pale-blue bodysuit with a plunging silver-edged neckline over her chest, a sheer white skirt panel open at the front, a short white capelet, silver thigh-high boots",
+  "now": "a skin-tight frost-white silk gown clinging from throat to ankles, sheer pale-blue sleeves, frosted lace at the high collar, a pale-blue ribbon choker, silver-heeled slippers",
+  "duplicate_of": "wolfkin-woman/polearm (bodysuit, short white cape, metal thigh-highs)"
+ },
+ {
+  "table": "human-woman",
+  "key": "blood-magic",
+  "field": "clothing",
+  "was": "a wine-red velvet gown with a plunging neckline and a slit to the hip, a high black lace collar, long black lace gloves, garnet jewels at her throat, wine-red heels",
+  "now": "an off-shoulder wine-red velvet gown with a black lace corset bodice laced at the front, a high-low skirt short at the front and trailing behind, long black lace gloves, a garnet choker, black heeled boots",
+  "duplicate_of": "human-woman/fire-magic (red plunging gown with a slit); elf-woman/unorthodox-melee (high-collared long-sleeved lace gown) and human-woman/fire-magic (red plunging slit gown)"
+ },
+ {
+  "table": "elf-woman",
+  "key": "negotiation",
+  "field": "clothing",
+  "was": "a sleek black-and-gold gown with a plunging neckline and an emerald satin sash, slit to the hip, long black gloves, gold heels",
+  "now": "a long open cloth-of-gold robe over a black silk bandeau and wide black silk trousers slit up the sides, an emerald satin sash, a heavy gold collar necklace, rings on every finger, gold slippers",
+  "duplicate_of": "elf-woman/dark-magic (black gown, plunging neckline, slit to the hip)"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "fire-magic",
+  "field": "clothing",
+  "was": "a deep red silk robe slit to the hip on both sides and tied low with a gold sash, a cream bandeau top beneath, a bare midriff, gold arm cuffs, cream sandals laced up the calf",
+  "now": "a short scorched red leather dress laced at the sides with cut-outs over her hips and a ragged hem, a charred-black cropped capelet, gold arm cuffs, cream sandals laced up the calf",
+  "duplicate_of": "catkin-woman/unorthodox-melee (silk robe slit to the hip and tied with a sash)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "fire-magic",
+  "field": "clothing",
+  "was": "a sleeveless open-backed black silk qipao embroidered with ember-orange flames, slit to the hip on both sides, gold arm cuffs, black heeled sandals",
+  "now": "a black silk off-shoulder bodice trimmed with ember-orange feathers, a long sheer black skirt cut into panels that flare when she spins, gold arm cuffs, black heeled sandals",
+  "duplicate_of": "catkin-woman/polearm (black high-collared qipao slit to the hip)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "alchemy",
+  "field": "clothing",
+  "was": "a black corset dress with lavender lace and a short flared skirt, a lavender capelet, lavender lace-topped thigh-high stockings, black buckled boots",
+  "now": "a short lavender smock-dress cut low and stained in every colour, a black corset belt hung with bubbling glass vials, one stocking lavender and one black, black buckled boots",
+  "duplicate_of": "wolfkin-woman/tailoring (lavender corset dress with a short skirt)"
+ },
+ {
+  "table": "elf-woman",
+  "key": "blood-magic",
+  "field": "clothing",
+  "was": "a skin-tight pale-rose silk bodysuit embroidered with black thorn vines, a black hooded half-cape, long black gloves, black thigh-high boots, a belt of tiny stoppered vials",
+  "now": "a skin-tight pale-rose silk sheath dress embroidered with black thorn vines, a sheer black lace overdress open at the front, a black ribbon choker hung with a tiny vial, black lace gloves, black heeled slippers",
+  "duplicate_of": "elf-woman/two-handed-heavy (embroidered skin-tight bodysuit, short hooded cape, long gloves, thigh-high boots)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "dual-wield",
+  "field": "clothing",
+  "was": "a black leather halter bodysuit cut out at the sides and back with silver buckles, a silver chain belt slung low on her hips, a short black hooded capelet lined in violet, violet-lined black thigh-high boots",
+  "now": "a skin-tight violet silk bodysuit with sheer black lace sleeves, a high lace collar with a silver locket, a black wrap skirt open at the front, violet-lined black thigh-high boots",
+  "duplicate_of": "orc-woman/dark-magic (black leather bodysuit with cut-outs and silver buckles)"
+ },
+ {
+  "table": "human-woman",
+  "key": "crossbow",
+  "field": "clothing",
+  "was": "a tan blouse slipping off one shoulder under a laced brown leather corset, a forest-green hooded capelet, tight brown leather pants with a thigh quiver strap, tall green-laced boots",
+  "now": "a fitted sleeveless tan leather jerkin buttoned high to the collar, skin-tight buckskin breeches, long fingerless gloves, a slate-grey hood down on her shoulders, a bolt case strapped across her back, soft brown boots",
+  "duplicate_of": "human-woman/bow (laced leather corset over a blouse, green hooded capelet, tight legwear)"
+ },
+ {
+  "table": "orc-woman",
+  "key": "crafting",
+  "field": "clothing",
+  "was": "a teal laced linen bodice cropped under the bust, a bare toned midriff, tan leather work trousers with copper rivets and knee pads, a tan leather tool belt slung on her hips, copper-buckled leather boots",
+  "now": "a sleeveless tan leather tinker's vest covered in tool pockets, laced open to a deep V over a teal bandeau, a bare toned midriff, tight copper-riveted trousers with knee pads, a jeweller's loupe on a cord, copper-buckled boots",
+  "duplicate_of": "catkin-woman/athletics (teal cropped vest and brown work trousers)"
+ }
+]

@@ -4,7 +4,7 @@
   "skill": "Two-handed heavy",
   "class": "Melee",
   "from": "Two-handed",
-  "action": "keep",
+  "action": "edit",
   "name": "Human maul giant",
   "body": "bear",
   "archetype_family": "gentle giant",
@@ -13,24 +13,24 @@
   "expression": "a gentle, shy smile, eyes crinkling warmly",
   "clothing_family": "revealing",
   "clothing_subtype": "gambeson laced open",
-  "clothing": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots",
+  "clothing": "a sleeveless mustard-yellow quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots",
   "colors": [
    [
-    "rust red",
-    "#a8432a"
+    "mustard yellow",
+    "#d2b627"
    ],
    [
     "iron grey",
-    "#6b6f75"
+    "#726c77"
    ],
    [
     "black leather",
-    "#1e1a18"
+    "#221417"
    ]
   ],
   "furry": "none",
   "gear": "a massive two-handed iron maul",
-  "change": ""
+  "change": "colors: rust red -> mustard yellow"
  },
  {
   "key": "two-handed-graceful",
@@ -45,8 +45,8 @@
   "personality": "calm, precise, dryly amused; corrects your footwork mid-duel",
   "expression": "a cool, faint half-smile",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "fitted fencing doublet",
-  "clothing": "a fitted slate-grey fencing doublet buttoned to the collar and tight across his broad chest and shoulders, a crimson silk sash, tight black breeches with a visible bulge at the crotch, tall cuffed black boots, black leather fencing gloves",
+  "clothing_subtype": "sleeveless arming jacket",
+  "clothing": "a fitted sleeveless quilted crimson arming jacket laced up both sides over his broad chest, his big arms bare to black leather vambraces, a black leather two-hander baldric across his back, tight black hose with a visible bulge at the crotch, tall black boots",
   "colors": [
    [
     "slate grey",
@@ -63,7 +63,7 @@
   ],
   "furry": "none",
   "gear": "a long flame-bladed zweihander with parrying hooks, held light and high with easy finesse",
-  "change": "new row for the Two-handed graceful style"
+  "change": "new row for the Two-handed graceful style; audit: same fencing doublet as the elf duelist"
  },
  {
   "key": "polearm",
@@ -78,7 +78,7 @@
   "personality": "rowdy, boozy, brave; cheerful in a brawl",
   "expression": "a hungover, cocky grin",
   "clothing_family": "armored",
-  "clothing_subtype": "plate",
+  "clothing_subtype": "landsknecht breastplate and slashed doublet",
   "clothing": "an open-face steel helm with a scarlet plume, a steel breastplate fitted over his massive chest, a slashed scarlet-and-saffron-yellow landsknecht doublet with puffed short sleeves that bare his huge arms, steel tassets, tight striped scarlet-and-saffron hose with a visible bulge at the crotch, broad-toed black boots",
   "colors": [
    [
@@ -96,14 +96,14 @@
   ],
   "furry": "none",
   "gear": "a long steel halberd and a short broad sword at his hip",
-  "change": "persona: heartless-sellsword halberdier doubled the wolfkin one"
+  "change": "persona: heartless-sellsword halberdier doubled the wolfkin one; audit: clothing_subtype renamed from a generic label to name the variant"
  },
  {
   "key": "weapon-and-shield",
   "skill": "Weapon and shield",
   "class": "Melee",
   "from": "Weapon and Shield",
-  "action": "keep",
+  "action": "edit",
   "name": "Human knight",
   "body": "hunk",
   "archetype_family": "stoic warrior",
@@ -111,7 +111,7 @@
   "personality": "stoic, dutiful, quietly kind, still loyal to the king who exiled him",
   "expression": "a calm, unreadable stare; at most the faintest smile",
   "clothing_family": "armored",
-  "clothing_subtype": "plate",
+  "clothing_subtype": "polished full plate with lion tabard",
   "clothing": "full plate armor: a polished steel breastplate with gold trim, layered pauldrons, gauntlets and greaves, a navy tabard with a gold lion over the plate, a navy half-cape",
   "colors": [
    [
@@ -129,14 +129,14 @@
   ],
   "furry": "none",
   "gear": "a longsword and a steel heater shield painted with a gold lion",
-  "change": ""
+  "change": "audit: clothing_subtype renamed from a generic label to name the variant"
  },
  {
   "key": "dual-wield",
   "skill": "Dual wield",
   "class": "Melee",
   "from": "Dual Wield",
-  "action": "keep",
+  "action": "edit",
   "name": "Human twin-axe turncoat",
   "body": "bara",
   "archetype_family": "bishop cynic",
@@ -144,7 +144,7 @@
   "personality": "cynical, aloof, a loner who sells out the party, then comes back",
   "expression": "a sly, sidelong smirk",
   "clothing_family": "skimpy",
-  "clothing_subtype": "harness",
+  "clothing_subtype": "single pauldron and bracers",
   "clothing": "bare-chested, a single studded oxblood leather pauldron strapped over one shoulder, studded leather bracers, a moss-green sash knotted at the hip, low-slung oxblood leather breeches with a visible bulge at the crotch, scuffed knee-high boots",
   "colors": [
    [
@@ -162,7 +162,7 @@
   ],
   "furry": "none",
   "gear": "twin bearded hand axes",
-  "change": ""
+  "change": "audit: clothing_subtype renamed from a generic label to name the variant"
  },
  {
   "key": "single-weapon",
@@ -202,7 +202,7 @@
   "skill": "Unarmed",
   "class": "Melee",
   "from": "Unarmed",
-  "action": "keep",
+  "action": "edit",
   "name": "Human pit monk",
   "body": "hunk",
   "archetype_family": "bad boy",
@@ -210,7 +210,7 @@
   "personality": "cocky, brawling, reckless, temple-trained, quit the monastery for the fighting pits",
   "expression": "a cocky, taunting grin",
   "clothing_family": "skimpy",
-  "clothing_subtype": "shirtless with bottoms",
+  "clothing_subtype": "fighting pants and hip sash",
   "clothing": "bare-chested, a maroon sash knotted low round the hips, low-slung saffron-orange fighting pants hugging his thighs with a visible bulge at the crotch, white wraps round the hands, forearms and shins, barefoot",
   "colors": [
    [
@@ -228,7 +228,7 @@
   ],
   "furry": "none",
   "gear": "iron knuckle-dusters over his white-taped fists",
-  "change": ""
+  "change": "audit: clothing_subtype renamed from a generic label to name the variant"
  },
  {
   "key": "beast-form",
@@ -243,7 +243,7 @@
   "personality": "cocky, wild, reckless; grins as the beast takes over, then carries the wounded off the field",
   "expression": "a wild, fanged battle grin, eyes blazing gold",
   "clothing_family": "skimpy",
-  "clothing_subtype": "loincloth",
+  "clothing_subtype": "fur-trimmed loincloth and war paint",
   "clothing": "bare-chested, white war-paint stripes across his huge chest and arms, a short grey fur-trimmed leather loincloth over tight dark leather shorts with a visible bulge at the crotch, a wide studded belt, fur-wrapped shins and boots",
   "colors": [
    [
@@ -261,7 +261,7 @@
   ],
   "furry": "none",
   "gear": "no weapon: mid-swing his forearms thicken and split into black horn-and-bone claws, his eyes burn gold and a ridge of dark wolfish hackles rises along his spine",
-  "change": "Berserk row reused for Beast form (D-0580): the greataxe becomes a mid-fight transformation; persona moved off wild barbarian so the six races differ"
+  "change": "Berserk row reused for Beast form (D-0580): the greataxe becomes a mid-fight transformation; persona moved off wild barbarian so the six races differ; audit: clothing_subtype renamed from a generic label to name the variant"
  },
  {
   "key": "unorthodox-melee",
@@ -277,31 +277,31 @@
   "expression": "a huge open-mouthed laugh",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "sailor's slops (workwear)",
-  "clothing": "a striped navy-and-white sailor's shirt stretched over his broad chest and round belly, sleeves shoved up over tattooed forearms, a red neckerchief, tight canvas sailor's trousers rolled at the calf with a visible bulge at the crotch, bare feet",
+  "clothing": "a striped navy-and-white sailor's shirt stretched over his broad chest and round belly, sleeves shoved up over tattooed forearms, a cherry-red neckerchief, tight canvas sailor's trousers rolled at the calf with a visible bulge at the crotch, bare feet",
   "colors": [
    [
     "navy stripe",
-    "#1e2c5a"
+    "#202d6f"
    ],
    [
     "sail white",
-    "#f0ede4"
+    "#f0eeeb"
    ],
    [
-    "rope tan",
-    "#b89a6a"
+    "cherry red",
+    "#d5113e"
    ]
   ],
   "furry": "none",
   "gear": "a heavy iron ship's anchor on a long chain",
-  "change": "new row for the Unorthodox style"
+  "change": "new row for the Unorthodox style; colors: navy stripe -> navy stripe"
  },
  {
   "key": "bow",
   "skill": "Bow",
   "class": "Ranged",
   "from": "Shooting",
-  "action": "keep",
+  "action": "edit",
   "name": "Human longbow ranger",
   "body": "hunk",
   "archetype_family": "stoic warrior",
@@ -310,24 +310,24 @@
   "expression": "a quiet, focused stare",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "fitted jerkin",
-  "clothing": "a sleeveless forest-green hooded jerkin laced loosely open over his chest, the hood down, a brown leather bracer and archer's glove, tight tan leather pants with a visible bulge at the crotch, a wide brown belt, soft knee-high boots",
+  "clothing": "a sleeveless hunter-green hooded jerkin laced loosely open over his chest, the hood down, a black leather bracer and archer's glove, tight black leather pants with a visible bulge at the crotch, a wide black belt, soft knee-high boots",
   "colors": [
    [
-    "forest green",
-    "#2e5a32"
+    "hunter green",
+    "#27662e"
    ],
    [
-    "tan",
-    "#c9a77a"
+    "black leather",
+    "#1d1d14"
    ],
    [
-    "brown leather",
-    "#5a3a22"
+    "cream",
+    "#ffe0b8"
    ]
   ],
   "furry": "none",
-  "gear": "a tall yew longbow and a quiver of green-fletched arrows",
-  "change": ""
+  "gear": "a tall yew longbow and a quiver of cream-fletched arrows",
+  "change": "colors: forest green -> hunter green"
  },
  {
   "key": "crossbow",
@@ -335,39 +335,39 @@
   "class": "Ranged",
   "from": null,
   "action": "new",
-  "name": "Human arbalest sergeant",
+  "name": "Human ship's marine",
   "body": "bara",
   "archetype_family": "stoic warrior",
-  "twist": "drill sergeant who counts every bolt back into the case after a fight",
-  "personality": "gruff, exacting, steady under fire, quietly proud of his squad",
-  "expression": "a hard, level stare under the cap peak",
+  "twist": "ship's marine who stands at the rail through every broadside without a flinch, then quietly throws up once it is over",
+  "personality": "unshakeable, terse, dutiful; seasick between battles and too proud to say so",
+  "expression": "a hard, level stare, jaw clenched",
   "clothing_family": "military",
-  "clothing_subtype": "buttoned regimental uniform",
-  "clothing": "a buttoned rifle-green regimental jacket with brass buttons straining across his huge chest and arms, a white cross-belt, a stiff peaked cap, huge steel gauntlets, tight buff breeches with a visible bulge at the crotch, tall black boots",
+  "clothing_subtype": "naval marine jacket, buttoned (naval)",
+  "clothing": "a short navy marine's jacket buttoned tight across his huge chest, red cuffs, crossed white belts, a black tarred round hat, heavy cuffed leather gauntlets, tight white duck trousers with a visible bulge at the crotch, buckled black shoes",
   "colors": [
    [
-    "rifle green",
-    "#2b4a34"
+    "marine navy",
+    "#1f2c4a"
    ],
    [
-    "brass",
-    "#b88a3a"
+    "cross-belt white",
+    "#ece8de"
    ],
    [
-    "buff",
-    "#d9c49a"
+    "cuff red",
+    "#a32a2a"
    ]
   ],
   "furry": "none",
   "gear": "a heavy steel arbalest with a windlass crank, a bolt case at his hip",
-  "change": "new row for the Crossbow style"
+  "change": "new row for the Crossbow style; audit: drill-sergeant persona and the cap-and-gauntlets uniform both repeated; now a seasick ship's marine in a naval jacket"
  },
  {
   "key": "throwing",
   "skill": "Throwing",
   "class": "Ranged",
   "from": "Throwing",
-  "action": "keep",
+  "action": "edit",
   "name": "Human knife thrower",
   "body": "lean",
   "archetype_family": "bad boy",
@@ -375,25 +375,25 @@
   "personality": "showy, cocky, a card-sharp who settles debts with knives",
   "expression": "a showy smirk, one eye narrowed as if aiming",
   "clothing_family": "non-revealing, plain",
-  "clothing_subtype": "rolled-sleeve shirt and vest",
-  "clothing": "a mustard-yellow shirt with the sleeves rolled to the elbow, unbuttoned halfway down his chest, a crimson neckerchief, a black leather vest, tight black pants with a visible bulge at the crotch, crimson-laced boots",
+  "clothing_subtype": "gambler's waistcoat and sleeve garters",
+  "clothing": "an emerald brocade gambler's waistcoat over a black shirt buttoned to the collar, mustard sleeve garters on his upper arms, a flat-crowned black hat, knife sheaths strapped to both forearms, tight black pants with a visible bulge at the crotch, emerald-laced boots",
   "colors": [
    [
-    "mustard yellow",
-    "#d4a52a"
+    "emerald brocade",
+    "#058a4c"
    ],
    [
     "black",
-    "#1a1a1c"
+    "#1f1a1d"
    ],
    [
-    "crimson",
-    "#a8162a"
+    "mustard",
+    "#d6a217"
    ]
   ],
   "furry": "none",
   "gear": "a black bandolier of throwing knives across his chest, more knives at the hip and boot",
-  "change": ""
+  "change": "audit: same shirt and kerchief as the elf cook; colors: brocade crimson -> emerald brocade"
  },
  {
   "key": "firearm",
@@ -441,7 +441,7 @@
   "personality": "taciturn, sour, sharp-eyed; quietly hungry for a home",
   "expression": "a cold, sideways sneer",
   "clothing_family": "skimpy",
-  "clothing_subtype": "shirtless with bottoms",
+  "clothing_subtype": "steppe hide cape and felt trousers",
   "clothing": "bare-chested under a short hide shoulder cape, a horsehair-tasselled belt, tight felt riding trousers tucked into soft felt boots with a visible bulge at the crotch, leather forearm guards",
   "colors": [
    [
@@ -459,14 +459,14 @@
   ],
   "furry": "none",
   "gear": "whirling three-weighted leather bolas, more coiled on his belt",
-  "change": "new row for the Unorthodox style"
+  "change": "new row for the Unorthodox style; audit: clothing_subtype renamed from a generic label to name the variant"
  },
  {
   "key": "fire-magic",
   "skill": "Fire",
   "class": "Magic",
   "from": "Fire Magic",
-  "action": "keep",
+  "action": "edit",
   "name": "Human pyromancer",
   "body": "hunk",
   "archetype_family": "narcissist",
@@ -474,16 +474,16 @@
   "personality": "vain, lazy, smug, won't light a spark unless someone is watching",
   "expression": "a smug, flirty grin, one eyebrow raised",
   "clothing_family": "revealing",
-  "clothing_subtype": "open chest",
-  "clothing": "an open black long coat with flame-orange patterns licking up the hem and no shirt, a gold chain across his bare chest, a wide gold-buckled belt, tight black leather pants with a visible bulge at the crotch, black boots with gold toes",
+  "clothing_subtype": "sheer shirt knotted at the waist",
+  "clothing": "a sheer tangerine silk shirt worn open and knotted at the waist, its billowing sleeves pushed up, his chest bare in the gap, gold rings on every finger, tight oxblood leather pants with a visible bulge at the crotch, oxblood boots with gold toes",
   "colors": [
    [
-    "flame orange",
-    "#f06a1a"
+    "tangerine",
+    "#f28c28"
    ],
    [
-    "black",
-    "#18161a"
+    "oxblood leather",
+    "#4a0f12"
    ],
    [
     "gold",
@@ -492,7 +492,7 @@
   ],
   "furry": "none",
   "gear": "a blackened staff topped with a live ember",
-  "change": ""
+  "change": "audit: black-and-gold open long coat repeated; colors: flame orange -> tangerine"
  },
  {
   "key": "frost-magic",
@@ -508,11 +508,11 @@
   "expression": "a cold glare that keeps slipping at the corners",
   "clothing_family": "armored",
   "clothing_subtype": "frost-rimed plate with fur mantle",
-  "clothing": "frost-rimed steel plate: a breastplate moulded to his huge pecs, layered pauldrons, gauntlets, a heavy white fur mantle over his shoulders, a glacier-blue tabard skirt, tight grey leather breeches with a visible bulge at the crotch, steel greaves over fur-lined boots",
+  "clothing": "frost-rimed steel plate: a breastplate moulded to his huge pecs, layered pauldrons, gauntlets, a heavy white fur mantle over his shoulders, a navy tabard skirt, tight grey leather breeches with a visible bulge at the crotch, steel greaves over fur-lined boots",
   "colors": [
    [
-    "glacier blue",
-    "#8fc4e0"
+    "navy",
+    "#1b2747"
    ],
    [
     "frosted steel",
@@ -520,24 +520,24 @@
    ],
    [
     "snow white",
-    "#f1f2f0"
+    "#f0f0f3"
    ]
   ],
   "furry": "none",
   "gear": "a frost-rimed rune staff topped with a jagged ice crystal",
-  "change": "persona: Frost was kuudere in three races (rule 7 spread); his kitten-warming gap reads tsundere; "
+  "change": "persona: Frost was kuudere in three races (rule 7 spread); his kitten-warming gap reads tsundere; ; colors: glacier blue -> navy"
  },
  {
   "key": "lightning-magic",
   "skill": "Lightning",
   "class": "Magic",
   "from": "Lightning Magic",
-  "action": "keep",
+  "action": "edit",
   "name": "Human storm-caller",
   "body": "bara",
   "archetype_family": "genki",
-  "twist": "festive drinker who calls storms to chill the company's ale",
-  "personality": "cheerful, loud, energetic, festive, calls storms to chill the company's ale",
+  "twist": "storm-caller who wakes the camp every dawn by ringing the bell with a lightning bolt, whooping",
+  "personality": "cheerful, loud, energetic; the camp's unwanted alarm",
   "expression": "a huge beaming grin, cheeks flushed",
   "clothing_family": "skintight",
   "clothing_subtype": "wrap top and leggings",
@@ -552,13 +552,13 @@
     "#b8692f"
    ],
    [
-    "ale amber",
+    "spark amber",
     "#e0a43a"
    ]
   ],
   "furry": "none",
-  "gear": "a copper-banded oak staff and a foaming ale tankard",
-  "change": ""
+  "gear": "a copper-banded oak staff crackling with lightning",
+  "change": "audit: second festive drinker in the human table"
  },
  {
   "key": "dark-magic",
@@ -574,15 +574,15 @@
   "expression": "a cruel, amused smirk, eyes half-lidded",
   "clothing_family": "skintight",
   "clothing_subtype": "velvet doublet and hose",
-  "clothing": "a skintight black-and-violet velvet doublet laced up the front, the laces straining over his huge pecs, skintight black velvet hose with a visible bulge at the crotch, an open violet royal mantle trimmed with ermine thrown back off his shoulders, black boots with silver buckles",
+  "clothing": "a skintight black-and-emerald velvet doublet laced up the front, the laces straining over his huge pecs, skintight black velvet hose with a visible bulge at the crotch, an open emerald royal mantle trimmed with ermine thrown back off his shoulders, black boots with silver buckles",
   "colors": [
    [
     "black velvet",
-    "#17121a"
+    "#12111b"
    ],
    [
-    "shadow violet",
-    "#4a2a6a"
+    "emerald",
+    "#008051"
    ],
    [
     "ermine white",
@@ -591,7 +591,7 @@
   ],
   "furry": "none",
   "gear": "black shadow tendrils coiling from his ringed hand",
-  "change": "style: crimson blood-prince read as Blood magic; now a shadow prince"
+  "change": "style: crimson blood-prince read as Blood magic; now a shadow prince; colors: black velvet -> black velvet"
  },
  {
   "key": "elemental-magic",
@@ -635,29 +635,29 @@
   "name": "Human blood rake",
   "body": "hunk",
   "archetype_family": "lecher",
-  "twist": "blood-mage rake who seals every pact with a cut palm and a wink",
-  "personality": "charming, decadent, teasing; dangerous when bored",
-  "expression": "a slow, flirty smirk, one brow raised",
+  "twist": "shameless blood-mage rake who ogles every barmaid, bets the camp he'll wake in a new tent each night of the march, and seals the wager with a cut palm and a wink",
+  "personality": "bawdy, decadent, shameless; brags about his conquests over the fire and takes every bet on the next one",
+  "expression": "a slow, hungry smirk, eyes roaming, one brow raised",
   "clothing_family": "skintight",
   "clothing_subtype": "tight leathers with half-cape",
-  "clothing": "a skintight oxblood leather doublet laced open at the throat, skintight black leather breeches with a visible bulge at the crotch, a short black half-cape, a silver chalice hooked to his belt, thin red scars across both palms",
+  "clothing": "a skintight ivory leather doublet laced open at the throat, skintight oxblood leather breeches with a visible bulge at the crotch, a short black half-cape, a silver chalice hooked to his belt, thin red scars across both palms",
   "colors": [
    [
+    "ivory leather",
+    "#fff9df"
+   ],
+   [
     "oxblood",
-    "#6a1020"
+    "#561822"
    ],
    [
-    "jet",
-    "#121014"
-   ],
-   [
-    "chalice silver",
-    "#c4c8cc"
+    "black",
+    "#0b1315"
    ]
   ],
   "furry": "none",
   "gear": "a slim silver bloodletting knife, ribbons of his own blood whipping into crimson blades in the air",
-  "change": "new row for the Blood style"
+  "change": "new row for the Blood style; lusty: lecher pushed to openly lusty: ogles barmaids, bets on a new tent each night; colors: oxblood -> ivory leather"
  },
  {
   "key": "unorthodox-magic",
@@ -862,33 +862,33 @@
   "skill": "Animal companion",
   "class": "Spirit",
   "from": "Animal Companion",
-  "action": "keep",
+  "action": "edit",
   "name": "Human houndmaster",
   "body": "lean",
   "archetype_family": "loyal retainer",
-  "twist": "dead lord's huntsman who still keeps his master's hound",
-  "personality": "quiet, steady, fiercely loyal, still keeps his dead lord's hound",
+  "twist": "kennelmaster who swore himself to the captain over a drunken card game and treats the oath as holy",
+  "personality": "earnest, steady, fiercely loyal; takes a drunken oath dead seriously",
   "expression": "a steady, watchful look",
   "clothing_family": "non-revealing, plain",
-  "clothing_subtype": "linen shirt, vest, fur mantle",
-  "clothing": "a cream linen shirt with the sleeves rolled up, open at the chest, a brown fur mantle over one shoulder, a moss-green leather vest, tight brown leather pants with a visible bulge at the crotch, fur-wrapped boots",
+  "clothing_subtype": "huntsman's coat and hood",
+  "clothing": "a closed buff leather huntsman's coat to mid-thigh, belted, a rolled hunter-green hood at his shoulders, a brass hunting horn on a baldric, fitted brown breeches with a visible bulge at the crotch, tall brown boots",
   "colors": [
    [
-    "moss green",
-    "#5a6e32"
+    "buff leather",
+    "#b89668"
    ],
    [
-    "brown fur",
-    "#6a4a2e"
+    "hunter green",
+    "#2f5232"
    ],
    [
-    "cream",
-    "#ece3cc"
+    "horn ivory",
+    "#e6dcc2"
    ]
   ],
   "furry": "none",
   "gear": "a coiled leather leash on his belt, and a giant brown war-hound companion in a moss-green studded collar at his side",
-  "change": ""
+  "change": "audit: dead-lord retainer repeated three times; outfit too close to the human woodsman"
  },
  {
   "key": "unorthodox-spirit",
@@ -899,7 +899,7 @@
   "name": "Human bone-casting gravedigger",
   "body": "musclegut",
   "archetype_family": "jaded cynic",
-  "twist": "gravedigger who casts his grandfather's knucklebones and argues with whatever answers",
+  "twist": "gravedigger who casts his grandfather's knucklebones and takes bets from the dead on who is next",
   "personality": "dry, deadpan, morbidly funny, unafraid of the dead",
   "expression": "a tired, deadpan half-frown",
   "clothing_family": "uniform, plain",
@@ -921,73 +921,73 @@
   ],
   "furry": "none",
   "gear": "a grave spade and a fistful of ancestor knucklebones cast in the air, pale ghost hands rising where they land",
-  "change": "new row for the Unorthodox style"
+  "change": "new row for the Unorthodox style; audit: arguing-with-the-spirit hook repeated"
  },
  {
   "key": "nature",
   "skill": "Nature",
   "class": "Work",
   "from": "Nature",
-  "action": "keep",
+  "action": "edit",
   "name": "Human grove hermit",
   "body": "bear",
   "archetype_family": "innocent sweetheart",
-  "twist": "carefree hermit who befriends every beast and names the bees",
-  "personality": "carefree, sweet, trusting, befriends every beast and names the bees",
+  "twist": "carefree hermit who lives in a hollow oak and invites every passing soldier in for honey cakes",
+  "personality": "carefree, sweet, trusting; feeds anyone who knocks",
   "expression": "a big carefree, sunny smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "leaf wrap kilt",
-  "clothing": "bare-chested, a short bark-and-leaf wrap kilt tied at the hips with a green vine belt, green vines wrapped round his forearms and calves, barefoot",
+  "clothing": "bare-chested, a short bark-and-leaf wrap kilt tied at the hips with a chartreuse vine belt, chartreuse vines wrapped round his forearms and calves, barefoot",
   "colors": [
    [
     "bark brown",
-    "#6b4a2b"
+    "#6a3d27"
    ],
    [
-    "leaf green",
-    "#5c9a3a"
+    "chartreuse",
+    "#9fc131"
    ],
    [
     "honey gold",
-    "#e3b53c"
+    "#f3ab41"
    ]
   ],
   "furry": "none",
-  "gear": "a gnarled oak staff sprouting green leaves",
-  "change": ""
+  "gear": "a gnarled oak staff sprouting chartreuse leaves and honey-gold blossoms",
+  "change": "audit: grave-planting / bee hooks overlapped; colors: bark brown -> bark brown"
  },
  {
   "key": "athletics",
   "skill": "Athletics",
   "class": "Work",
   "from": "Athletics",
-  "action": "keep",
+  "action": "edit",
   "name": "Human logger",
   "body": "hunk",
   "archetype_family": "golden himbo",
-  "twist": "sunny lunk who hauls logs for fun, kind to all",
-  "personality": "sunny, simple, cheerful, kind to all, hauls logs for fun",
+  "twist": "sunny lunk who enters every village's caber toss and gives the prize ham to the loser",
+  "personality": "sunny, simple, cheerful, generous",
   "expression": "a sweaty, confident grin",
   "clothing_family": "revealing",
-  "clothing_subtype": "open chest",
-  "clothing": "a sleeveless olive work shirt open over his big pecs and abs, tight dark work trousers with a visible bulge at the crotch, a dark leather tool belt, orange cloth wrist wraps, heavy work boots",
+  "clothing_subtype": "belted plaid over bare chest",
+  "clothing": "a belted red tartan great-kilt worn low on the hips with one end thrown over a shoulder, leaving his chest and abs bare, a black leather sporran, cream wool hose, laced brogues",
   "colors": [
    [
-    "work olive",
-    "#5e6440"
+    "red tartan",
+    "#bb0e2f"
    ],
    [
-    "dark leather",
-    "#3a2a1e"
+    "black",
+    "#201f16"
    ],
    [
-    "orange",
-    "#f07d22"
+    "cream",
+    "#f8cec3"
    ]
   ],
   "furry": "none",
-  "gear": "a heavy iron log chain wrapped round one fist and forearm",
-  "change": ""
+  "gear": "a pine caber over one shoulder",
+  "change": "audit: hauler persona and the open work vest repeated; colors: tartan green -> red tartan"
  },
  {
   "key": "mining",
@@ -998,8 +998,8 @@
   "name": "Human mine foreman",
   "body": "musclegut",
   "archetype_family": "daddy",
-  "twist": "laid-back boss who naps on shift, never loses a man",
-  "personality": "laid-back, easygoing, naps on shift, never loses a man, soft spot for cats",
+  "twist": "foreman who runs the mine like a family kitchen: nobody digs before breakfast and nobody digs hungry",
+  "personality": "warm, bossy, fatherly; a soft spot for cats",
   "expression": "an easy, warm grin",
   "clothing_family": "revealing",
   "clothing_subtype": "undershirt riding up, overalls",
@@ -1020,7 +1020,7 @@
   ],
   "furry": "none",
   "gear": "a heavy pickaxe and a hanging lantern on his belt",
-  "change": "setting: modern hi-vis colour and undershirt replaced"
+  "change": "setting: modern hi-vis colour and undershirt replaced; audit: napping and never-loses-a-man hooks repeated"
  },
  {
   "key": "cooking",
@@ -1035,16 +1035,16 @@
   "personality": "deadpan, grumpy, jaded; secretly proud of his stew",
   "expression": "a flat, deadpan scowl",
   "clothing_family": "uniform, body-hugging",
-  "clothing_subtype": "service (chef)",
-  "clothing": "a tight off-white double-breasted army cook's coat buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, a brick-red neckerchief, a slate-grey apron tied low, tight slate-grey trousers with a visible bulge at the crotch, heavy black boots",
+  "clothing_subtype": "mess-sergeant tunic and forage cap",
+  "clothing": "a tight sleeveless grey wool mess-sergeant's tunic laced at the sides over his broad chest and round belly, a brass regimental badge, a brick-red armband, a long canvas apron tied low, a soft grey forage cap, slate trousers with a visible bulge at the crotch, heavy black boots",
   "colors": [
    [
-    "off-white",
-    "#ece6d8"
+    "mess grey",
+    "#80838a"
    ],
    [
-    "slate grey",
-    "#50565e"
+    "apron canvas",
+    "#c8b896"
    ],
    [
     "brick red",
@@ -1053,7 +1053,7 @@
   ],
   "furry": "none",
   "gear": "a heavy meat cleaver and a long iron ladle",
-  "change": "persona: feeds-the-recruits twist repeated in four races, and \"youngest\" read young"
+  "change": "persona: feeds-the-recruits twist repeated in four races, and \"youngest\" read young; audit: three identical chef's coats"
  },
  {
   "key": "crafting",
@@ -1130,36 +1130,36 @@
   "name": "Human woodsman",
   "body": "hunk",
   "archetype_family": "bishop cynic",
-  "twist": "bitter survivor of a hard upbringing who trusts no one",
-  "personality": "terse, wary, bitter; trusts no one after a hard life on the road",
+  "twist": "woodsman who charges travellers to lead them out of the forest he got them lost in",
+  "personality": "terse, wry, mercenary; always leads you out, eventually",
   "expression": "a terse, wary squint",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "laced shirt and fur mantle",
-  "clothing": "a grey fur mantle over his shoulders, a fitted lichen-olive linen shirt laced to the throat and tight across his scarred chest, brown leather suspenders, tight brown leather pants with a visible bulge at the crotch, fur-wrapped boots",
+  "clothing": "a grey fur mantle over his shoulders, a fitted lichen-olive linen shirt laced to the throat and tight across his scarred chest, black leather suspenders, tight black leather pants with a visible bulge at the crotch, fur-wrapped boots",
   "colors": [
    [
     "fur grey",
-    "#8a8a86"
+    "#898784"
    ],
    [
     "lichen olive",
     "#5c5f3a"
    ],
    [
-    "brown",
-    "#6a4528"
+    "black leather",
+    "#18181a"
    ]
   ],
   "furry": "none",
   "gear": "a hatchet and a bedroll strapped across his back",
-  "change": "wording only: the old twist named his early years, a youthful word for the table check; same character; setting and counts: olive drab renamed; shirt laced shut (non-revealing, body-hugging) to free a revealing slot"
+  "change": "wording only: the old twist named his early years, a youthful word for the table check; same character; setting and counts: olive drab renamed; shirt laced shut (non-revealing, body-hugging) to free a revealing slot; audit: the \"bitter survivor who trusts no one\" persona; colors: fur grey -> fur grey"
  },
  {
   "key": "artistry",
   "skill": "Artistry",
   "class": "Work",
   "from": "Performance",
-  "action": "keep",
+  "action": "edit",
   "name": "Human troupe master",
   "body": "bear",
   "archetype_family": "showman",
@@ -1168,24 +1168,24 @@
   "expression": "a huge booming grin, eyes twinkling",
   "clothing_family": "costume",
   "clothing_subtype": "themed costume (ringmaster)",
-  "clothing": "a wide-brimmed scarlet cavalier hat with a big gold plume, a scarlet ringmaster's tailcoat with gold frogging and long tails, worn open over a black waistcoat unbuttoned low over his hairy chest, short tight black breeches buckled at the knee with a visible bulge at the crotch, tall polished black boots",
+  "clothing": "a wide-brimmed magenta cavalier hat with a big gold plume, a magenta ringmaster's tailcoat with gold frogging and long tails, worn open over a black waistcoat unbuttoned low over his hairy chest, short tight black breeches buckled at the knee with a visible bulge at the crotch, tall polished black boots",
   "colors": [
    [
-    "scarlet",
-    "#c0202f"
+    "magenta",
+    "#bd2755"
    ],
    [
     "gold",
-    "#d4a838"
+    "#d4a54e"
    ],
    [
     "black",
-    "#18161a"
+    "#12141d"
    ]
   ],
   "furry": "none",
   "gear": "a long ringmaster's whip",
-  "change": ""
+  "change": "colors: scarlet -> magenta"
  },
  {
   "key": "negotiation",
@@ -1193,15 +1193,15 @@
   "class": "Work",
   "from": "Negotiation",
   "action": "edit",
-  "name": "Human loan shark",
+  "name": "Human matchmaker",
   "body": "mature",
   "archetype_family": "smiling schemer",
-  "twist": "smiling moneylender who breaks fingers but forgives every widow's debt",
-  "personality": "smooth, smiling, calculating, breaks fingers but forgives every widow's debt",
+  "twist": "smiling matchmaker who settles every feud by marrying somebody off, and takes a cut of every dowry",
+  "personality": "smooth, smiling, patient, calculating; always has a cousin in mind",
   "expression": "a smooth, predatory smile that never reaches his eyes",
   "clothing_family": "non-revealing, plain",
-  "clothing_subtype": "long coat",
-  "clothing": "a tailored burgundy long coat with gold buttons over a black silk shirt buttoned to the collar, a gold chain, fitted black trousers with a visible bulge at the crotch, polished black boots, black leather gloves",
+  "clothing_subtype": "envoy's houppelande gown",
+  "clothing": "a long black houppelande gown with burgundy fur-trimmed hanging sleeves, belted high over his broad chest, a burgundy chaperon hat, a heavy gold chain of office, black hose, pointed black shoes",
   "colors": [
    [
     "burgundy",
@@ -1217,8 +1217,8 @@
    ]
   ],
   "furry": "none",
-  "gear": "a gold-cornered debt ledger and a stiletto hidden in his sleeve",
-  "change": "hotness kept in the fit: shirt buttoned so the plain family stays plain"
+  "gear": "a gold-cornered ledger of eligible names and a stiletto hidden in his sleeve",
+  "change": "hotness kept in the fit: shirt buttoned so the plain family stays plain; audit: finger-breaking and widows both repeated; long coat with gold chain repeated"
  },
  {
   "key": "leadership",
@@ -1299,7 +1299,7 @@
   "personality": "shy, gentle, bookish; a voice like thunder once he starts",
   "expression": "a soft, reserved half-smile",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "fitted waistcoat",
+  "clothing_subtype": "ink-stained scholar's waistcoat",
   "clothing": "a fitted ink-stained navy waistcoat buttoned tight over his huge chest, a parchment-cream shirt laced to the throat with the sleeves straining over his huge arms, tight walnut-brown breeches with a visible bulge at the crotch, soft brown boots",
   "colors": [
    [
@@ -1317,7 +1317,7 @@
   ],
   "furry": "none",
   "gear": "a huge iron-bound tome on a chain",
-  "change": "adults: blushing and bashful cues dropped"
+  "change": "adults: blushing and bashful cues dropped; audit: clothing_subtype renamed from a generic label to name the variant"
  },
  {
   "key": "smithing",
@@ -1333,15 +1333,15 @@
   "expression": "a sweaty, proud grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "smith's apron",
-  "clothing": "a heavy leather-brown smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots",
+  "clothing": "a heavy olive leather smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots",
   "colors": [
    [
-    "leather brown",
-    "#6a4528"
+    "olive leather",
+    "#6a7b2e"
    ],
    [
     "ember orange",
-    "#f2701e"
+    "#ff7a20"
    ],
    [
     "black",
@@ -1349,15 +1349,15 @@
    ]
   ],
   "furry": "none",
-  "gear": "a forge hammer and tongs",
-  "change": "persona: scowl-and-blush smith copied the wolfkin one"
+  "gear": "a forge hammer and tongs holding an ember-orange bar",
+  "change": "persona: scowl-and-blush smith copied the wolfkin one; colors: leather brown -> olive leather"
  },
  {
   "key": "roguery",
   "skill": "Roguery",
   "class": "Work",
   "from": "Roguery",
-  "action": "keep",
+  "action": "edit",
   "name": "Human gentleman thief",
   "body": "hunk",
   "archetype_family": "gentleman",
@@ -1366,15 +1366,15 @@
   "expression": "a suave, knowing half-smile",
   "clothing_family": "skintight",
   "clothing_subtype": "thief's leathers",
-  "clothing": "skintight black thief's leathers fitted to his big pecs and narrow waist, laced at the collar, a short deep-violet cape, a silver-buckled belt of pouches, skintight black leather pants with a visible bulge at the crotch, soft black boots",
+  "clothing": "skintight black thief's leathers fitted to his big pecs and narrow waist, laced at the collar, a short bottle-green cape, a silver-buckled belt of pouches, skintight black leather pants with a visible bulge at the crotch, soft black boots",
   "colors": [
    [
     "black",
     "#141416"
    ],
    [
-    "deep violet",
-    "#3c2a5c"
+    "bottle green",
+    "#004c37"
    ],
    [
     "silver",
@@ -1383,7 +1383,7 @@
   ],
   "furry": "none",
   "gear": "a silver-hilted dagger and a roll of lockpicks",
-  "change": ""
+  "change": "colors: black -> black"
  },
  {
   "key": "animal-handling",
@@ -1398,8 +1398,8 @@
   "personality": "eager, earnest, hardworking; a grown man who still dreams of knighthood",
   "expression": "a big eager grin",
   "clothing_family": "skintight",
-  "clothing_subtype": "riding suit with leather plates",
-  "clothing": "a skintight buckskin riding suit laced at the chest and hugging his huge pecs and thighs, boiled-leather plates at the shoulders and thighs, a barn-red sash, the suit skintight down the legs with a visible bulge at the crotch, tall saddle-brown riding boots",
+  "clothing_subtype": "squire's arming doublet and hose",
+  "clothing": "a skintight barn-red squire's arming doublet laced to tight buckskin hose with points, hugging his huge chest and thighs, a hand-me-down mail collar, a visible bulge at the crotch, scuffed saddle-brown riding boots",
   "colors": [
    [
     "buckskin tan",
@@ -1416,7 +1416,7 @@
   ],
   "furry": "none",
   "gear": "a coiled rope halter and a notched old arming sword",
-  "change": "adults: the wooden practice sword and dreaming-squire cues read young"
+  "change": "adults: the wooden practice sword and dreaming-squire cues read young; audit: second skintight riding suit on the same key"
  },
  {
   "key": "doctor",
@@ -1431,8 +1431,8 @@
   "personality": "calm, caring, a worrywart who fusses over every scratch",
   "expression": "a calm, reassuring smile",
   "clothing_family": "non-revealing, plain",
-  "clothing_subtype": "long coat",
-  "clothing": "a tailored white long coat with sage-green cuffs over a sage-green shirt buttoned to the collar, the sleeves rolled up over his forearms, fitted sage-green trousers, polished brown boots",
+  "clothing_subtype": "surgeon's smock-gown and cap",
+  "clothing": "a closed knee-length linen surgeon's smock-gown belted at the waist, the sleeves rolled up over his forearms, a sage-green apron, a soft linen cap, a satchel strap across his chest, fitted sage-green trousers, polished brown boots",
   "colors": [
    [
     "white",
@@ -1449,14 +1449,14 @@
   ],
   "furry": "none",
   "gear": "a leather satchel of bandages and a scalpel",
-  "change": "plain family stays plain (shirt buttoned); crimson swapped off the leadership scheme"
+  "change": "plain family stays plain (shirt buttoned); crimson swapped off the leadership scheme; audit: two tailored long coats in one table"
  },
  {
   "key": "alchemy",
   "skill": "Alchemy",
   "class": "Work",
   "from": "Alchemy",
-  "action": "keep",
+  "action": "edit",
   "name": "Human reckless alchemist",
   "body": "musclegut",
   "archetype_family": "genius scientist",
@@ -1464,7 +1464,7 @@
   "personality": "reckless, brilliant, cheerful, tests every brew on himself first",
   "expression": "a wild, gleeful grin",
   "clothing_family": "skimpy",
-  "clothing_subtype": "harness",
+  "clothing_subtype": "vial harness",
   "clothing": "bare-chested, a leather vial harness crossed over his broad chest and round belly and hung with glowing green and purple vials, long black leather gloves to the elbow, short brown breeches to the knee with a visible bulge at the crotch, heavy buckled boots",
   "colors": [
    [
@@ -1482,6 +1482,6 @@
   ],
   "furry": "none",
   "gear": "glowing potion flasks and a smoking brass flask",
-  "change": ""
+  "change": "audit: clothing_subtype renamed from a generic label to name the variant"
  }
 ]

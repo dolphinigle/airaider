@@ -4,7 +4,7 @@
   "skill": "Two-handed heavy",
   "class": "Melee",
   "from": "Two-handed",
-  "action": "keep",
+  "action": "edit",
   "name": "Dragonkin tyrant",
   "body": "bara",
   "archetype_family": "sadistic villain",
@@ -12,16 +12,16 @@
   "personality": "sadistic, loud, magnetic; a laughing warlord who tries to kill every recruit, then keeps the survivors",
   "expression": "a wide, cruel grin full of fangs, eyes narrowed with amusement",
   "clothing_family": "skimpy",
-  "clothing_subtype": "strap and spiked pauldron",
-  "clothing": "a single black leather strap across his bare scaled chest, a spiked charcoal-iron pauldron on one shoulder, an ember-orange cloth sash hanging from his belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+  "clothing_subtype": "banner cloak over bare chest",
+  "clothing": "a cloak stitched from torn royal-purple enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
   "colors": [
    [
-    "charcoal iron",
-    "#3a3d42"
+    "royal purple",
+    "#4b1f7a"
    ],
    [
-    "ember orange",
-    "#e8641c"
+    "iron grey",
+    "#4a4e52"
    ],
    [
     "black leather",
@@ -30,7 +30,7 @@
   ],
   "furry": "scales",
   "gear": "a huge notched greataxe, blood on the edge",
-  "change": ""
+  "change": "audit: spiked pauldron and straps repeated; colors: charcoal iron -> royal purple"
  },
  {
   "key": "two-handed-graceful",
@@ -45,32 +45,32 @@
   "personality": "flirty, graceful, playful; vain about his footwork",
   "expression": "a sly, flirty smile, one eye half-closed",
   "clothing_family": "revealing",
-  "clothing_subtype": "silk robe split open",
-  "clothing": "a sleeveless jade silk robe split open down his pearl-scaled chest, a gold sash, tight white trousers with a visible bulge at the crotch, gold ankle cuffs, bare clawed feet",
+  "clothing_subtype": "keyhole-front silk tunic",
+  "clothing": "a sleeveless magenta silk tunic with a keyhole cut-out from the collar to the navel over his pearl-scaled chest, a gold collar, a gold sash, tight pearl-white trousers with a visible bulge at the crotch, gold ankle cuffs, bare clawed feet",
   "colors": [
    [
-    "jade silk",
-    "#2a9a7a"
+    "magenta silk",
+    "#c2185b"
    ],
    [
-    "sash gold",
-    "#e0b040"
+    "gold",
+    "#f3a63f"
    ],
    [
-    "pearl scale",
+    "pearl white",
     "#e8e2d6"
    ]
   ],
   "furry": "scales",
   "gear": "a long glaive with a crescent blade, twirled in elegant arcs",
-  "change": "new row for the Two-handed graceful style"
+  "change": "new row for the Two-handed graceful style; audit: open silk robe repeated on the key; colors: jade silk -> magenta silk"
  },
  {
   "key": "polearm",
   "skill": "Polearm",
   "class": "Melee",
   "from": "Polearm",
-  "action": "keep",
+  "action": "edit",
   "name": "Dragonkin warlord",
   "body": "hunk",
   "archetype_family": "aloof prince",
@@ -79,24 +79,24 @@
   "expression": "a haughty half-lidded smirk showing one fang",
   "clothing_family": "revealing",
   "clothing_subtype": "open warlord coat",
-  "clothing": "an open-chested black and gold warlord coat with a high collar and long tails, a gold pauldron on one shoulder, a wide crimson sash, fitted black leather pants with a visible bulge at the crotch, armored boots",
+  "clothing": "an open-chested bottle-green and gold warlord coat with a high collar and long tails, a gold pauldron on one shoulder, a wide black sash, fitted black leather pants with a visible bulge at the crotch, armored boots",
   "colors": [
    [
-    "crimson scales",
-    "#9e1b1b"
-   ],
-   [
-    "obsidian black",
-    "#1a1416"
+    "bottle green",
+    "#024531"
    ],
    [
     "gold",
-    "#c9a23a"
+    "#c8972c"
+   ],
+   [
+    "black",
+    "#1a1416"
    ]
   ],
   "furry": "scales",
   "gear": "a great halberd with a gold blade shaped like a dragon wing",
-  "change": ""
+  "change": "colors: crimson scales -> bottle green"
  },
  {
   "key": "weapon-and-shield",
@@ -145,24 +145,24 @@
   "expression": "a flat, unimpressed stare, one brow ridge raised",
   "clothing_family": "armored",
   "clothing_subtype": "studded brigandine",
-  "clothing": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+  "clothing": "a heavy iron-studded teal brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a black leather war belt, tight black leather pants with a visible bulge at the crotch, iron-capped boots",
   "colors": [
    [
-    "rust red",
-    "#9a3b22"
-   ],
-   [
-    "dark leather",
-    "#3a2a1e"
+    "teal",
+    "#1a7a7a"
    ],
    [
     "iron",
     "#6a6d72"
+   ],
+   [
+    "black leather",
+    "#1c1717"
    ]
   ],
   "furry": "scales",
   "gear": "two heavy iron war picks",
-  "change": "persona: the itemised-bill joke copied the elf dual-wield"
+  "change": "persona: the itemised-bill joke copied the elf dual-wield; colors: rust red -> teal"
  },
  {
   "key": "single-weapon",
@@ -206,8 +206,8 @@
   "name": "Dragonkin harbour boxer",
   "body": "bara",
   "archetype_family": "stoic warrior",
-  "twist": "silent harbour bare-knuckle boxer who never says a word in the ring",
-  "personality": "silent, rough, steady; quietly generous",
+  "twist": "harbour boxer who takes every punch standing so the crowd pays more, and sends the purse to his old crew",
+  "personality": "steady, rough, enduring; quietly generous",
   "expression": "a flat, unbothered stare",
   "clothing_family": "skimpy",
   "clothing_subtype": "fighting shorts",
@@ -228,7 +228,7 @@
   ],
   "furry": "scales",
   "gear": "taped bare fists",
-  "change": "persona: an arena champion with a belt copied the catkin one"
+  "change": "persona: an arena champion with a belt copied the catkin one; audit: third silent fighter, second in this table"
  },
  {
   "key": "natural-weapons",
@@ -243,7 +243,7 @@
   "personality": "savage, cocky, defiant; laughs at every chain",
   "expression": "a wild, fang-baring laugh",
   "clothing_family": "skimpy",
-  "clothing_subtype": "loincloth",
+  "clothing_subtype": "fur loincloth and broken manacles",
   "clothing": "a shaggy brown fur loincloth on a rope belt and nothing else, red war paint smeared across his bare scaled chest and arms, bare clawed feet, broken iron manacles with dangling chain links on both wrists",
   "colors": [
    [
@@ -261,7 +261,7 @@
   ],
   "furry": "scales",
   "gear": "no weapon: he fights with his claws, fangs, horns and a heavy lashing tail",
-  "change": "Berserk row reused for Natural weapons: horns and tail added to his claws and fangs; persona off wild barbarian, and his twist doubled the human's and orc's; his shackles were in the twist but not the outfit"
+  "change": "Berserk row reused for Natural weapons: horns and tail added to his claws and fangs; persona off wild barbarian, and his twist doubled the human's and orc's; his shackles were in the twist but not the outfit; audit: clothing_subtype renamed from a generic label to name the variant"
  },
  {
   "key": "unorthodox-melee",
@@ -305,29 +305,29 @@
   "name": "Dragonkin ranger",
   "body": "hunk",
   "archetype_family": "jaded cynic",
-  "twist": "world-weary poacher tallying every friend he outlived",
-  "personality": "weary, dry, sharp-eyed; a world-weary poacher who tallies every friend he outlived",
+  "twist": "ex-royal huntsman who shot the king's prize stag on a dare and has been unimpressed by royalty ever since",
+  "personality": "weary, dry, sharp-eyed; unimpressed by titles",
   "expression": "a tired, sardonic half-smile",
   "clothing_family": "skintight",
-  "clothing_subtype": "hooded hunting leathers",
-  "clothing": "a skintight long-sleeved green-brown hooded leather hunting tunic with a buckled side closure, the short hood up between his horns, a tan quiver strap across his chest, tight brown leather leggings with a visible bulge at the crotch, soft wrapped boots",
+  "clothing_subtype": "painted camouflage bodysuit",
+  "clothing": "a skintight bodysuit painted in mottled olive-and-khaki leaf patterns flecked with lime green, a khaki quiver strap across his chest, a scrap of olive camouflage cloth tied round his horns, a visible bulge at the crotch, soft wrapped boots",
   "colors": [
    [
-    "moss green",
-    "#4a5e34"
+    "olive",
+    "#6b6b2a"
    ],
    [
-    "bark brown",
-    "#5e4229"
+    "khaki",
+    "#a8a070"
    ],
    [
-    "ash grey",
-    "#8a8d90"
+    "lime green",
+    "#7fbf3f"
    ]
   ],
   "furry": "scales",
   "gear": "a tall horn-and-sinew longbow and a quiver of arrows",
-  "change": "the old Shooting row becomes Bow: his crossbow is now a longbow (the Crossbow style has its own row)"
+  "change": "the old Shooting row becomes Bow: his crossbow is now a longbow (the Crossbow style has its own row); audit: tally and poacher hooks; hunting leathers repeated; colors: moss green -> olive"
  },
  {
   "key": "crossbow",
@@ -335,15 +335,15 @@
   "class": "Ranged",
   "from": null,
   "action": "new",
-  "name": "Dragonkin bodyguard arbalester",
+  "name": "Dragonkin war-wagon arbalester",
   "body": "bara",
   "archetype_family": "loyal retainer",
-  "twist": "bodyguard who carries a siege arbalest in one arm and his ward's luggage in the other",
-  "personality": "steady, dutiful, deadpan, unshakeable",
+  "twist": "arbalester who keeps every secret the company has and has turned down a fortune for each",
+  "personality": "steady, discreet, deadpan, unshakeable",
   "expression": "a deadpan, watchful stare",
   "clothing_family": "armored",
-  "clothing_subtype": "brigandine and open helm",
-  "clothing": "an open-faced steel helm between his horns, a riveted brigandine over his huge bronze-scaled chest, steel gauntlets, tight black breeches with a visible bulge at the crotch, tall boots",
+  "clothing_subtype": "war-hat, bevor and padded jack",
+  "clothing": "a padded crimson jack buttoned over his huge bronze-scaled chest, a deep steel bevor at his throat, heavy splinted steel vambraces, a broad-brimmed iron war-hat between his horns, tight black breeches with a visible bulge at the crotch, tall boots",
   "colors": [
    [
     "guard crimson",
@@ -360,7 +360,7 @@
   ],
   "furry": "scales",
   "gear": "a huge steel siege arbalest braced on his hip",
-  "change": "new row for the Crossbow style"
+  "change": "new row for the Crossbow style; audit: two bodyguards and two brigandines in one table"
  },
  {
   "key": "throwing",
@@ -371,8 +371,8 @@
   "name": "Dragonkin javelineer",
   "body": "lean",
   "archetype_family": "bad boy",
-  "twist": "smirking flirt who bets every throw and never pays up",
-  "personality": "cheeky, cocky, a flirt; bets on every throw and never pays up",
+  "twist": "javelineer thrown out of the imperial games for spearing the judge's chair out from under him, and still proud of it",
+  "personality": "cheeky, cocky, a flirt; proud of his ban",
   "expression": "a cocky, lopsided grin showing one fang",
   "clothing_family": "skimpy",
   "clothing_subtype": "crop top",
@@ -393,7 +393,7 @@
   ],
   "furry": "scales",
   "gear": "a quiver of javelins on his back",
-  "change": "setting: \"crop top\" read modern"
+  "change": "setting: \"crop top\" read modern; audit: never-pays-up hook repeated"
  },
  {
   "key": "firearm",
@@ -404,8 +404,8 @@
   "name": "Dragonkin powder-gunner",
   "body": "hunk",
   "archetype_family": "hot-blooded hero",
-  "twist": "lights his fuses with his own breath and grins at the burn marks",
-  "personality": "brash, hot-headed, reckless; loves the smell of powder",
+  "twist": "gunner who promised his dying sergeant he would hold the bridge, and still runs to every bridge first",
+  "personality": "brash, hot-headed, fiercely loyal",
   "expression": "a reckless, smoky grin",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "buttoned buff coat",
@@ -426,7 +426,7 @@
   ],
   "furry": "scales",
   "gear": "a pair of heavy wheellock pistols, a short hand cannon slung at his back",
-  "change": "new row for the Firearm style"
+  "change": "new row for the Firearm style; audit: fuse-lighting bang-lover repeated"
  },
  {
   "key": "unorthodox-ranged",
@@ -536,8 +536,8 @@
   "name": "Dragonkin hedge storm-caller",
   "body": "bara",
   "archetype_family": "nice guy",
-  "twist": "hedge-mage who never finished his training, scorches the tents and apologises to each one",
-  "personality": "earnest, warm, careless with power, sorry about it",
+  "twist": "hedge-mage who never finished his training and charges everyone's lanterns for free",
+  "personality": "earnest, warm, helpful; careless with power",
   "expression": "a rueful, lopsided grin, a scar across his jaw",
   "clothing_family": "skintight",
   "clothing_subtype": "laced tight jerkin",
@@ -558,7 +558,7 @@
   ],
   "furry": "scales",
   "gear": "crackling violet lightning in his bare clawed hands",
-  "change": "adults: apprentice, primer and sheepish cues read young; now a grown hedge-mage"
+  "change": "adults: apprentice, primer and sheepish cues read young; now a grown hedge-mage; audit: apology quirk repeated"
  },
  {
   "key": "dark-magic",
@@ -606,12 +606,12 @@
   "personality": "proud, possessive, regal, quick to anger",
   "expression": "a proud, possessive glare",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "fitted court coat",
-  "clothing": "a fitted purple-and-gold brocade court coat with a high collar buttoned tight over his huge scaled chest, tight dark breeches with a visible bulge at the crotch, gold-capped boots",
+  "clothing_subtype": "sleeveless coin-embroidered dalmatic",
+  "clothing": "a fitted knee-length lilac dragon-silk dalmatic embroidered with gold coins, belted with a gold chain, his scaled arms bare, a gold armlet on each bicep, tight ice-white breeches with a visible bulge at the crotch, gold-capped boots",
   "colors": [
    [
-    "hoard purple",
-    "#4a2a7a"
+    "lilac silk",
+    "#c8a2c8"
    ],
    [
     "coin gold",
@@ -624,7 +624,7 @@
   ],
   "furry": "scales",
   "gear": "four floating elemental orbs, fire, ice, stone and storm, circling him like a hoard",
-  "change": "new row for the Elemental style"
+  "change": "new row for the Elemental style; audit: two court coats in one table; colors: hoard purple -> lilac silk"
  },
  {
   "key": "blood-magic",
@@ -635,29 +635,29 @@
   "name": "Dragonkin blood warlock",
   "body": "hunk",
   "archetype_family": "sadistic villain",
-  "twist": "tastes a drop from every foe he fells and swears he remembers each one",
+  "twist": "blood warlock who signs his contracts in the other party's blood and enforces every clause",
   "personality": "silky, cruel, patient, amused",
   "expression": "a thin, cruel smile",
   "clothing_family": "armored",
   "clothing_subtype": "blackened half-plate",
-  "clothing": "blackened half-plate over his obsidian-scaled chest, blood runes painted on his bare scaled arms, a high-collared crimson half-cape, tight black leather breeches with a visible bulge at the crotch, black greaves",
+  "clothing": "blackened half-plate over his obsidian-scaled chest, blood runes painted on his bare scaled arms, a high-collared violet half-cape, tight black leather breeches with a visible bulge at the crotch, black greaves",
   "colors": [
    [
-    "obsidian",
+    "obsidian black",
     "#121016"
    ],
    [
-    "contract red",
+    "blood crimson",
     "#b0142a"
    ],
    [
-    "parchment",
-    "#e8dcc0"
+    "violet",
+    "#7a3fb0"
    ]
   ],
   "furry": "scales",
   "gear": "a curved obsidian dagger, his blood curling off it into whipping crimson chains",
-  "change": "new row for the Blood style"
+  "change": "new row for the Blood style; audit: blood-taster repeated; colors: obsidian -> obsidian black"
  },
  {
   "key": "unorthodox-magic",
@@ -705,32 +705,32 @@
   "personality": "earnest, trusting, sweet, very strong",
   "expression": "a wide-eyed, earnest smile",
   "clothing_family": "revealing",
-  "clothing_subtype": "open vest",
-  "clothing": "an open moss-velvet vest over his bare lilac-scaled chest, a garland of fae flowers, tight cream breeches with a visible bulge at the crotch, a ribbon tied round one horn, bare clawed feet",
+  "clothing_subtype": "off-shoulder peasant blouse",
+  "clothing": "a loose peach peasant blouse slipping off both broad shoulders and laced loosely over his lilac-scaled chest, a garland of fae flowers, an orchid ribbon tied round one horn, snug sage-velvet breeches with a visible bulge at the crotch, bare clawed feet",
   "colors": [
    [
-    "lilac scale",
-    "#b090c8"
+    "peach",
+    "#f7cfb0"
    ],
    [
-    "moss velvet",
-    "#4a6a3a"
+    "sage velvet",
+    "#9caf88"
    ],
    [
-    "petal cream",
-    "#f2e8d8"
+    "orchid",
+    "#e2a6dc"
    ]
   ],
   "furry": "scales",
   "gear": "fae bargains: a ring of toadstools and pixie lights that binds his foes",
-  "change": "new row for the Fae style"
+  "change": "new row for the Fae style; audit: same open-waistcoat look on the same key; colors: lilac scale -> peach"
  },
  {
   "key": "holy",
   "skill": "Holy",
   "class": "Spirit",
   "from": "Holy Magic",
-  "action": "keep",
+  "action": "edit",
   "name": "Dragonkin paladin",
   "body": "hunk",
   "archetype_family": "golden himbo",
@@ -738,8 +738,8 @@
   "personality": "beaming, sincere, generous, a little dim; flexes through his own sermons and sends all his pay to war orphans",
   "expression": "a huge, beaming grin",
   "clothing_family": "armored",
-  "clothing_subtype": "paladin plate",
-  "clothing": "gilded paladin plate: a polished gold breastplate shaped to his broad chest, gold pauldrons and gauntlets, his huge scaled biceps bare between them, a teal tabard with a gold sun, tight white breeches with a visible bulge at the crotch, gold greaves",
+  "clothing_subtype": "gilded muscle cuirass and pteruges",
+  "clothing": "a gilded muscle cuirass over his bare scaled arms, a white pleated linen war-skirt of pteruges over tight white breeches with a visible bulge at the crotch, a short teal cape, gold greaves, a crested gilded helm under one arm",
   "colors": [
    [
     "gilded gold",
@@ -756,7 +756,7 @@
   ],
   "furry": "scales",
   "gear": "a gilded warhammer glowing with holy light",
-  "change": ""
+  "change": "audit: same paladin plate"
  },
  {
   "key": "spirit-nature",
@@ -804,25 +804,25 @@
   "personality": "serene, devout, stubborn, kind",
   "expression": "a serene, devout half-smile",
   "clothing_family": "non-revealing, plain",
-  "clothing_subtype": "monk's robes",
-  "clothing": "long saffron monk's robes closed over his huge scaled chest, a heavy prayer-bead necklace, a rope belt, straw sandals",
+  "clothing_subtype": "hooded pilgrim cloak, relic case",
+  "clothing": "a heavy hooded maroon wool pilgrim's cloak over a saffron tunic, a heavy prayer-bead necklace, a relic case strapped to his chest, a rope belt, iron-shod climbing boots",
   "colors": [
    [
-    "saffron",
-    "#e0902a"
+    "pilgrim maroon",
+    "#6a2230"
    ],
    [
-    "monk maroon",
-    "#6a1e24"
+    "saffron",
+    "#e0a030"
    ],
    [
     "prayer jade",
-    "#4aa080"
+    "#3a8a6a"
    ]
   ],
   "furry": "scales",
   "gear": "a relic shard in a gold reliquary held up in prayer, a long iron monk's staff",
-  "change": "new row for the Faith style"
+  "change": "new row for the Faith style; audit: saffron robes repeated"
  },
  {
   "key": "draconic",
@@ -870,8 +870,8 @@
   "personality": "wild, commanding, possessive; claims every beast he tames, then coos at his wyvern",
   "expression": "a dominant, satisfied smirk",
   "clothing_family": "skimpy",
-  "clothing_subtype": "harness",
-  "clothing": "a black leather harness crossing his bare scaled chest, rust-orange leather gauntlets up to the elbows, a rust sash, tight black leather pants with a visible bulge at the crotch, heavy riding boots",
+  "clothing_subtype": "chaps and perch pauldron",
+  "clothing": "bare-chested, black wyvern-hide chaps over tight black shorts with a visible bulge at the crotch, a rust-orange spiked leather pauldron where his wyvern perches, rust leather gauntlets, heavy riding boots",
   "colors": [
    [
     "moss green",
@@ -888,7 +888,7 @@
   ],
   "furry": "scales",
   "gear": "a rust-orange wyvern companion perched on his gauntlet",
-  "change": "wording only: the old word for his young wyvern tripped the table check; same character"
+  "change": "wording only: the old word for his young wyvern tripped the table check; same character; audit: black harness repeated"
  },
  {
   "key": "unorthodox-spirit",
@@ -928,33 +928,33 @@
   "skill": "Nature",
   "class": "Work",
   "from": "Nature",
-  "action": "keep",
-  "name": "Dragonkin grove druid",
+  "action": "edit",
+  "name": "Dragonkin mountain spirit",
   "body": "bara",
   "archetype_family": "divine entity",
-  "twist": "grove druid who swears he is the forest god reborn",
-  "personality": "serene, grandiose, kindly; a grove druid who swears he is the forest god reborn",
+  "twist": "old mountain spirit who took a dragon's body to see what mortals fuss about, and has fallen in love with market days",
+  "personality": "serene, curious, kindly; delighted by small things",
   "expression": "a serene, lordly smile, eyes half-closed",
   "clothing_family": "skimpy",
-  "clothing_subtype": "bark kilt and vine cloak",
-  "clothing": "a trailing vine cloak hung from his shoulders over his bare scaled chest, a carved antler-bone torc at his throat, a wrap kilt of red-gold autumn leaves slung low on his hips above his thick scaled thighs, bare clawed feet",
+  "clothing_subtype": "stone-disc belt and grass loin-drape",
+  "clothing": "a heavy belt of rough stone discs over a short woven-grass loin-drape and snug shorts with a visible bulge at the crotch, quartz crystals growing on his scaled shoulders, his chest bare, a carved bone torc, bare clawed feet",
   "colors": [
    [
-    "russet",
-    "#8a3e1e"
+    "granite grey",
+    "#6e6e72"
    ],
    [
-    "amber gold",
-    "#d29a2a"
+    "grass gold",
+    "#c8a84a"
    ],
    [
-    "bone",
-    "#e3d9c3"
+    "quartz white",
+    "#e8e6e0"
    ]
   ],
   "furry": "scales",
   "gear": "a tall pale antler-wood staff crowned with a glowing seed pod",
-  "change": ""
+  "change": "audit: forest-god hook and leaf kilt repeated"
  },
  {
   "key": "athletics",
@@ -965,12 +965,12 @@
   "name": "Dragonkin dockhand",
   "body": "hunk",
   "archetype_family": "tsundere",
-  "twist": "hauls your gear unasked, picks a fight if thanked",
-  "personality": "prickly, competitive, secretly soft; hauls your gear unasked and picks a fight if thanked",
+  "twist": "dock wrestler who leaves a fresh fish on your bunk when he is sorry, and denies everything",
+  "personality": "prickly, competitive, secretly soft; apologises only in fish",
   "expression": "a flustered, annoyed scowl",
   "clothing_family": "revealing",
-  "clothing_subtype": "open work vest",
-  "clothing": "a sleeveless slate-grey work vest open over his broad scaled chest, rolled-up canvas-tan work trousers tight at the hips with a visible bulge at the crotch, a leather tool belt, leather wrist wraps, heavy work sandals strapped over his clawed feet",
+  "clothing_subtype": "coiled rope bandolier and lifting belt",
+  "clothing": "bare-chested under a heavy coil of dock rope slung across his scaled chest like a bandolier, a wide leather lifting belt, a coral headband, rolled-up canvas-tan work trousers tight at the hips with a visible bulge at the crotch, heavy work sandals strapped over his clawed feet",
   "colors": [
    [
     "canvas tan",
@@ -987,40 +987,40 @@
   ],
   "furry": "scales",
   "gear": "a long iron cargo hook",
-  "change": "adults: blushing cue dropped"
+  "change": "adults: blushing cue dropped; audit: hauler and thanked-reaction hooks; work vest repeated"
  },
  {
   "key": "mining",
   "skill": "Mining",
   "class": "Work",
   "from": "Mining",
-  "action": "keep",
+  "action": "edit",
   "name": "Dragonkin mine lord",
   "body": "musclegut",
   "archetype_family": "daddy",
-  "twist": "boastful mine-boss daddy who claims he dug every mountain himself",
-  "personality": "boastful, smug, big-hearted; a mine-boss daddy who claims he dug every mountain himself",
+  "twist": "mine lord who lets his crew keep every tenth gem and calls it an accounting error",
+  "personality": "gruff, smug, big-hearted; secretly generous",
   "expression": "a smug, self-satisfied grin",
   "clothing_family": "revealing",
-  "clothing_subtype": "open vest with gold chains",
-  "clothing": "a sleeveless rust-red work vest hanging open over his heavy pecs and gut, gold chains from his hoard slung across his chest, a wide gold-buckled belt, tight grey canvas trousers with a visible bulge at the crotch, iron-toed boots",
+  "clothing_subtype": "ermine cloak over bare chest",
+  "clothing": "an ermine-trimmed sapphire-blue lord's cloak thrown over his bare scaled shoulders, his heavy pecs and gut bare, gold chains from his hoard across his chest, a wide gold-buckled belt, tight sapphire-blue canvas trousers with a visible bulge at the crotch, iron-toed boots",
   "colors": [
    [
-    "rust",
-    "#a3481e"
+    "sapphire blue",
+    "#12337d"
    ],
    [
-    "grey",
-    "#6e6f73"
+    "ermine white",
+    "#f4e8e8"
    ],
    [
-    "gold jewelry",
-    "#d4a72c"
+    "gold",
+    "#ceb11b"
    ]
   ],
   "furry": "scales",
   "gear": "a heavy iron pickaxe and a lantern hung from his belt",
-  "change": ""
+  "change": "audit: rust-red open vest repeated; boaster repeated in one table; colors: ermine white -> sapphire blue"
  },
  {
   "key": "cooking",
@@ -1030,14 +1030,18 @@
   "action": "edit",
   "name": "Dragonkin pit-roast master",
   "body": "musclegut",
-  "archetype_family": "showman",
-  "twist": "pit-roast master who cooks with his own breath and takes a bow",
-  "personality": "showy, warm, loud; proud of his fire",
+  "archetype_family": "foodie",
+  "twist": "pit-roast cook who trades recipes the way spies trade secrets, and has one from every enemy camp",
+  "personality": "warm, loud, sly about sauce; always hungry",
   "expression": "a broad, showy grin",
   "clothing_family": "revealing",
-  "clothing_subtype": "apron over bare chest",
-  "clothing": "a charcoal leather apron tied over his bare scaled chest and gut, a flame-red bandana, rolled-up charcoal trousers with a visible bulge at the crotch, sturdy boots",
+  "clothing_subtype": "open-sided pit-cook's tabard",
+  "clothing": "a mustard butcher's tabard hanging front and back from his shoulders, open at the sides to bare his scaled flanks, a wide flame-red sash wrapped high round his gut, a towel over one shoulder, rolled-up charcoal trousers with a visible bulge at the crotch, sturdy boots",
   "colors": [
+   [
+    "mustard",
+    "#c9aa15"
+   ],
    [
     "charcoal",
     "#2e2c2c"
@@ -1045,15 +1049,11 @@
    [
     "flame red",
     "#c82a1e"
-   ],
-   [
-    "bone",
-    "#e8dfc8"
    ]
   ],
   "furry": "scales",
-  "gear": "a long carving knife and a whole roast on a spit, his breath-fire licking it",
-  "change": "persona and look: the feed-the-recruits papa repeated four races, the white apron and mustard two"
+  "gear": "a long carving knife and a whole roast on a spit",
+  "change": "persona and look: the feed-the-recruits papa repeated four races, the white apron and mustard two; audit: three bowing fire showmen in one table; apron repeated; colors: charcoal -> mustard"
  },
  {
   "key": "crafting",
@@ -1069,24 +1069,24 @@
   "expression": "a grumpy scowl with flushed cheeks",
   "clothing_family": "revealing",
   "clothing_subtype": "tank top riding up",
-  "clothing": "a short sleeveless olive canvas smock riding up over his round belly, a tan leather tool belt slung low under it, snug tan work shorts on his plush thighs with a visible bulge at the crotch, brass-buckled work boots",
+  "clothing": "a short sleeveless olive canvas smock riding up over his round belly, a copper-studded leather tool belt slung low under it, snug peach work shorts on his plush thighs with a visible bulge at the crotch, copper-buckled work boots",
   "colors": [
    [
     "olive",
     "#6b6e2e"
    ],
    [
-    "tan",
-    "#c9a77a"
+    "peach",
+    "#f7cfb0"
    ],
    [
-    "brass",
-    "#b5893a"
+    "copper",
+    "#b8733a"
    ]
   ],
   "furry": "scales",
   "gear": "a clockwork lock he is tuning and a jeweller's loupe",
-  "change": "look and setting: tank top and the catkin's exact tool-belt-and-drill gear"
+  "change": "look and setting: tank top and the catkin's exact tool-belt-and-drill gear; colors: olive -> olive"
  },
  {
   "key": "tailoring",
@@ -1101,8 +1101,8 @@
   "personality": "gentle, shy, careful; a huge tailor who stitches a lucky charm into every recruit's coat",
   "expression": "a quiet, gentle smile",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "fitted waistcoat",
-  "clothing": "a fitted deep teal waistcoat buttoned tight over a cream linen shirt that strains across his huge chest, the shirt sleeves rolled up his thick scaled forearms, tight grey trousers with a visible bulge at the crotch, soft brown boots",
+  "clothing_subtype": "sampler-embroidered side-buttoned smock",
+  "clothing": "a fitted sleeveless deep-teal smock-jacket buttoned at the side, stitched all over with tiny rose embroidery samples, over a cream shirt with the sleeves rolled up his thick scaled forearms, tight grey trousers with a visible bulge at the crotch, soft brown boots",
   "colors": [
    [
     "deep teal",
@@ -1119,7 +1119,7 @@
   ],
   "furry": "scales",
   "gear": "big silver shears and a cloth measuring ribbon",
-  "change": "adults: bashful cue dropped"
+  "change": "adults: bashful cue dropped; audit: tailor's waistcoat repeated"
  },
  {
   "key": "survival",
@@ -1134,41 +1134,41 @@
   "personality": "laconic, cutting, predatory; a pit-raised hunter who insults you while handing you the best cut",
   "expression": "a predatory, narrow-eyed half-smile",
   "clothing_family": "revealing",
-  "clothing_subtype": "open fur-trimmed vest",
-  "clothing": "a sleeveless fur-trimmed brown vest open over his scarred chest, a bone-bead necklace, a slate cloth wrap round the hips, tight brown leather leggings with a visible bulge at the crotch, fur-wrapped boots",
+  "clothing_subtype": "one-shouldered sand cloak",
+  "clothing": "an indigo sand-cloak worn off one shoulder and belted at the hip, his scarred scaled chest bare, a bone-bead necklace, a long indigo hood-scarf trailing down his back, tight brown leather leggings with a visible bulge at the crotch, wrapped boots",
   "colors": [
    [
-    "fur-trimmed brown",
-    "#6b4a2c"
+    "indigo",
+    "#3b2570"
    ],
    [
-    "slate",
-    "#4e5761"
+    "leather brown",
+    "#6d5538"
    ],
    [
     "bone",
-    "#e3d9c2"
+    "#e8dab3"
    ]
   ],
   "furry": "scales",
   "gear": "a hunting knife and a coil of rope",
-  "change": "family only: Survival was bishop cynic in three races (rule 7 spread); insulting you while handing you the best cut reads tsundere"
+  "change": "family only: Survival was bishop cynic in three races (rule 7 spread); insulting you while handing you the best cut reads tsundere; audit: fur survival look repeated; colors: sand-cloak slate -> indigo"
  },
  {
   "key": "artistry",
   "skill": "Artistry",
   "class": "Work",
   "from": "Performance",
-  "action": "keep",
+  "action": "edit",
   "name": "Dragonkin troubadour",
   "body": "hunk",
   "archetype_family": "innocent sweetheart",
-  "twist": "wide-eyed minstrel who believes every ballad he sings",
-  "personality": "sincere, warm, starry-eyed; a minstrel who believes every ballad he sings",
+  "twist": "hurdy-gurdy player who walks between the battle lines playing, sure that music will stop a fight one day",
+  "personality": "sincere, warm, starry-eyed, brave",
   "expression": "a bright, open smile",
   "clothing_family": "skintight",
-  "clothing_subtype": "doublet and striped hose",
-  "clothing": "a fitted crimson doublet laced snug over his broad chest, short puffed sleeves above his thick scaled arms, a short black cape over one shoulder, tight crimson-and-black striped hose with a visible bulge at the crotch, soft black boots",
+  "clothing_subtype": "parti-coloured suit and hooded capelet",
+  "clothing": "a skintight parti-coloured suit, one side black and the other lemon yellow, from collar to toe, a crimson traveller's hood-and-capelet over his shoulders, a visible bulge at the crotch, soft black boots",
   "colors": [
    [
     "crimson",
@@ -1185,7 +1185,7 @@
   ],
   "furry": "scales",
   "gear": "a hurdy-gurdy painted with a dragon, slung on a strap",
-  "change": ""
+  "change": "audit: same doublet and puff sleeves"
  },
  {
   "key": "negotiation",
@@ -1226,32 +1226,32 @@
   "class": "Work",
   "from": "Leadership",
   "action": "edit",
-  "name": "Dragonkin commander",
+  "name": "Dragonkin siege commander",
   "body": "bara",
   "archetype_family": "stoic warrior",
-  "twist": "scarred captain who leads every charge, digs every grave himself",
-  "personality": "grim, steady, few words; a scarred captain who leads every charge and digs every grave himself",
+  "twist": "siege commander who sits through every assault on a camp stool eating an apple, and has never lost a wall",
+  "personality": "unhurried, unflappable, few words",
   "expression": "a grim, steady stare",
   "clothing_family": "military",
-  "clothing_subtype": "fitted buttoned officer coat",
-  "clothing": "a fitted charcoal officer's coat buttoned tight over his huge chest with brass buttons, the sleeves pushed to the elbow over his scarred scaled forearms, a black leather baldric, tight grey breeches with a visible bulge at the crotch, tall black boots",
+  "clothing_subtype": "artillery officer's coat and tricorne",
+  "clothing": "a fitted charcoal artillery officer's coat with red facings and turned-back skirts, buttoned over his huge chest, a black tricorne between his horns, a spyglass on a baldric, buff breeches with a visible bulge at the crotch, black gaiters",
   "colors": [
    [
     "charcoal grey",
     "#3a3d42"
    ],
    [
-    "brass",
-    "#b5893a"
+    "facing red",
+    "#a8302a"
    ],
    [
-    "slate blue",
-    "#3e4f6e"
+    "buff",
+    "#d6c094"
    ]
   ],
   "furry": "scales",
-  "gear": "a heavy broadsword and a spade strapped across his back",
-  "change": "his fitted officer coat with baldric moves to the new military family (rule 9)"
+  "gear": "a heavy broadsword and a brass spyglass",
+  "change": "his fitted officer coat with baldric moves to the new military family (rule 9); audit: grave-digging captain and buttoned officer coat repeated"
  },
  {
   "key": "intimidation",
@@ -1267,15 +1267,15 @@
   "expression": "a polite, chilling smile",
   "clothing_family": "revealing",
   "clothing_subtype": "studded jacket open over chest",
-  "clothing": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
+  "clothing": "an iron-studded black leather vest open over his bare scaled chest, a magenta cravat with a silver pin, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
   "colors": [
    [
     "black leather",
     "#161213"
    ],
    [
-    "emerald",
-    "#1f6a4a"
+    "magenta",
+    "#be055e"
    ],
    [
     "silver",
@@ -1284,7 +1284,7 @@
   ],
   "furry": "scales",
   "gear": "a spiked chain wrapped around one fist",
-  "change": "colours: black, blood red and iron was the intimidation scheme in five races"
+  "change": "colours: black, blood red and iron was the intimidation scheme in five races; colors: black leather -> black leather"
  },
  {
   "key": "lore",
@@ -1292,32 +1292,32 @@
   "class": "Work",
   "from": "Lore",
   "action": "edit",
-  "name": "Dragonkin chronicler",
+  "name": "Dragonkin cartographer",
   "body": "bear",
   "archetype_family": "strict perfectionist",
-  "twist": "maps every battlefield to the inch and bills for the copies",
+  "twist": "cartographer who redraws any map with a single error, even in mid-retreat",
   "personality": "exacting, pompous, tireless",
   "expression": "a stern, disapproving frown, one brow ridge raised",
   "clothing_family": "uniform, plain",
-  "clothing_subtype": "academy gown and cap",
-  "clothing": "a long black scholar's robe with a bottle-green hood and wide sleeves, closed and belted over his broad chest and belly, the sleeves pushed back to his thick scaled forearms, a soft black velvet scholar's bonnet set between his horns, dark breeches, buckled shoes",
+  "clothing_subtype": "guild surveyor's coat",
+  "clothing": "the cartographers' guild uniform: a long buttoned burgundy coat covered in map pockets, a brass compass badge, a wide-brimmed hat between his horns, a scroll tube across his back, dark breeches, buckled shoes",
   "colors": [
    [
-    "scholar black",
-    "#18171c"
+    "burgundy",
+    "#720831"
    ],
    [
-    "bottle green hood",
-    "#2e5a40"
+    "compass brass",
+    "#b5893a"
    ],
    [
-    "sky blue",
-    "#7aa7c8"
+    "map cream",
+    "#e2d1c2"
    ]
   ],
   "furry": "scales",
-  "gear": "a heavy brass-bound tome and a long brass-capped pointer rod",
-  "change": "persona: the bard-correcting pedant repeated three races"
+  "gear": "a brass-bound map case and long brass dividers",
+  "change": "persona: the bard-correcting pedant repeated three races; audit: billing hook and the academy gown repeated; colors: surveyor green -> burgundy"
  },
  {
   "key": "smithing",
@@ -1325,32 +1325,32 @@
   "class": "Work",
   "from": "Smithing",
   "action": "edit",
-  "name": "Dragonkin forge showman",
+  "name": "Dragonkin courting smith",
   "body": "musclegut",
-  "archetype_family": "showman",
-  "twist": "hammers to a crowd and quenches every blade with a flourish and a bow",
-  "personality": "showy, proud, loud; sweats for an audience",
-  "expression": "a showy, sweaty grin",
+  "archetype_family": "lecher",
+  "twist": "smith who sets up his forge at the busiest corner of camp on purpose, flexes for every woman who passes, and bets his hammer he'll have three invitations before the iron cools",
+  "personality": "bawdy, proud, shameless; ogles right back and calls out to anyone who lingers",
+  "expression": "a sly, sweaty, hungry grin, one brow cocked at a passer-by",
   "clothing_family": "skimpy",
-  "clothing_subtype": "harness and smith's apron",
-  "clothing": "a brown leather smith's apron hung to one side over his bare scaled chest, one heavy pec showing, iron-grey work trousers with a visible bulge at the crotch, thick leather gloves tucked in the belt, heavy iron-toed boots",
+  "clothing_subtype": "rolled work trousers and hammer charm",
+  "clothing": "only low-slung sky-blue linen work trousers rolled to the knee, held with a copper-buckled belt, with a visible bulge at the crotch, a copper chain with a hammer charm on his bare scaled chest, a soot-black sweat cloth tucked in the belt, bare clawed feet",
   "colors": [
    [
+    "sky blue",
+    "#7ab8e8"
+   ],
+   [
     "copper",
-    "#b87333"
+    "#b47124"
    ],
    [
-    "soot",
+    "soot black",
     "#282624"
-   ],
-   [
-    "cream",
-    "#f0e6d0"
    ]
   ],
   "furry": "scales",
   "gear": "a forging hammer and tongs",
-  "change": "persona: Smithing was craftsman in three races, and his blade-naming twist echoed the elf forgemaster's (rule 7 spread); colours: the ember orange copied the two-handed scheme"
+  "change": "persona: Smithing was craftsman in three races, and his blade-naming twist echoed the elf forgemaster's (rule 7 spread); colours: the ember orange copied the two-handed scheme; audit: third bowing showman in one table; apron repeated; lusty: lecher pushed to openly lusty: forges in public to show off, bets on invitations; colors: copper -> sky blue"
  },
  {
   "key": "roguery",
@@ -1362,11 +1362,11 @@
   "body": "hunk",
   "archetype_family": "bishop cynic",
   "twist": "cutpurse who steals back whatever the company gets robbed of, plus interest",
-  "personality": "sly, sardonic, two-faced, loyal in the end; sells the party to the watch, then breaks you out that night",
+  "personality": "sly, sardonic, cynical; trusts no purse but his own",
   "expression": "a sly, crooked smirk",
   "clothing_family": "skintight",
-  "clothing_subtype": "thief's bodysuit",
-  "clothing": "a black skintight sleeveless thief's bodysuit painted on his broad chest and narrow waist, crossed leather straps hung with pouches, a short rust-red half-cloak on one shoulder, his thick scaled arms bare, the bodysuit tight at the hips with a visible bulge at the crotch, soft black boots",
+  "clothing_subtype": "acrobat's diamond tumbling suit",
+  "clothing": "a skintight black-and-sand diamond-patterned tumbler's suit, a fairground acrobat's disguise, a short rust-red half-cloak on one shoulder, pouches on crossed straps, a visible bulge at the crotch, soft black boots",
   "colors": [
    [
     "black",
@@ -1383,7 +1383,7 @@
   ],
   "furry": "scales",
   "gear": "a curved dagger and a stolen jeweled idol",
-  "change": "persona: sells-out-the-crew twist repeated in five races"
+  "change": "persona: sells-out-the-crew twist repeated in five races; audit: sell-out personality and thief's leathers repeated"
  },
  {
   "key": "animal-handling",
@@ -1423,33 +1423,33 @@
   "skill": "Doctor",
   "class": "Work",
   "from": "Doctor",
-  "action": "keep",
+  "action": "edit",
   "name": "Dragonkin bone-setter",
   "body": "bear",
   "archetype_family": "stoic warrior",
-  "twist": "saws off limbs without blinking, then keeps vigil by the cot",
-  "personality": "cold-handed, steady, quietly tender; sets bones without blinking, then keeps vigil by the cot",
+  "twist": "bone-setter who was once a battlefield executioner and now only mends what he used to break",
+  "personality": "calm, cold-handed, steady; atoning in silence",
   "expression": "a calm, unblinking stare",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "laced surgeon's tunic",
-  "clothing": "a laced linen surgeon's tunic pulled snug over his broad chest and belly, the sleeves rolled up his heavy scaled forearms, a fitted dark leather apron, tight brown breeches with a visible bulge at the crotch, sturdy boots",
+  "clothing_subtype": "black executioner's jerkin",
+  "clothing": "a fitted sleeveless black leather executioner's jerkin buttoned high over his broad chest and belly, his heavy scaled arms bare, a white linen sash wound with bandage rolls, tight olive breeches with a visible bulge at the crotch, sturdy boots",
   "colors": [
    [
-    "linen",
-    "#e8e0cc"
+    "executioner black",
+    "#1e1a1c"
    ],
    [
-    "dark leather",
-    "#4a2f1e"
+    "linen white",
+    "#fadcce"
    ],
    [
-    "terracotta",
-    "#b5583a"
+    "olive",
+    "#756224"
    ]
   ],
   "furry": "scales",
   "gear": "bonesetter's splints and a roll of bandages",
-  "change": ""
+  "change": "audit: laced linen and leather apron repeated; colors: executioner black -> executioner black"
  },
  {
   "key": "alchemy",
@@ -1464,24 +1464,24 @@
   "personality": "pompous, brilliant, long-winded; delighted by every explosion",
   "expression": "a pompous, self-satisfied grin",
   "clothing_family": "non-revealing, plain",
-  "clothing_subtype": "buttoned alchemist's coat",
-  "clothing": "a closed high-collared stained brown leather alchemist's coat buttoned over his broad chest and round belly, the sleeves rolled up his beefy scaled forearms, a bandolier of cobalt-blue glowing vials across his chest, tight dark trousers with a visible bulge at the crotch, heavy boots",
+  "clothing_subtype": "medal-pinned velvet gown and goggles",
+  "clothing": "a long closed emerald velvet scholar's gown with an oversized white ruff and a row of medals pinned to his chest, brass goggles pushed up between his horns, the sleeves rolled up his beefy scaled forearms, heavy boots",
   "colors": [
    [
-    "stained leather brown",
-    "#6b4a2c"
+    "emerald",
+    "#0c9167"
    ],
    [
-    "cobalt blue",
-    "#2a5ad0"
+    "ruff white",
+    "#f2efe8"
    ],
    [
-    "brass",
-    "#b5893a"
+    "chartreuse",
+    "#97cc32"
    ]
   ],
   "furry": "scales",
-  "gear": "a bubbling cobalt-blue glowing flask and the vial bandolier",
-  "change": "persona only: four races had the same reckless self-testing alchemist (rule 7); look kept; adults: \"ancient sage\" implied an elder dragonkin"
+  "gear": "a bubbling chartreuse glowing flask and the vial bandolier",
+  "change": "persona only: four races had the same reckless self-testing alchemist (rule 7); look kept; adults: \"ancient sage\" implied an elder dragonkin; audit: same alchemist coat; colors: gown cobalt -> emerald"
  }
 ]

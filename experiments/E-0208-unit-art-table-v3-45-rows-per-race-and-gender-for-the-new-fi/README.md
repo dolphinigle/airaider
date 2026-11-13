@@ -2,10 +2,10 @@
 id: E-0208
 title: Unit art table v3: 45 rows per race and gender for the new fight styles
 date: 2026-11-13
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Can the E-0041 table be rebuilt for the D-0576 style list (45 keys per race and gender, 540 in all) against the E-0048 mix scaled to 45, with military clothing at 5%, reusing the old rows?
-verdict:                  # one line, filled in when done: the answer
+verdict: Yes; 540 rows (12 x 45) pass the code check and a pairwise within-gender audit; the code check alone missed most sameness (one idea per key, recolored outfits, the same hook in new words)
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -37,10 +37,24 @@ The run works if all 12 tables pass `table-check.mjs`, reuse the old characters 
   Lesson: a spread rule on the persona family doesn't spread the look; give each race its own take on a key.
 - **Left open:** single hex codes repeat across tables (one gold on 14 rows); no table repeats a whole scheme.
 
+**Audit (2026-11-13).**
+- **The designer's ask:** "pls check that across ALL RACES but on the same gender, there are no two characters with the same persona right? even among say bad boy there are differences?", then "same as clothing", then "armor can vary, like full armor white, full armor black, chain armor, sleeveless armor", then "you can 'combine' personas / clothings ... for example, bad boy tsundere".
+- **How it ran:** one fresh Opus auditor per gender compared every pair inside each persona family, and every same-key and same-subtype outfit pair, and fixed the tables in place (`audit-brief.md`, `audit-man.json`, `audit-woman.json`).
+  - **Men:** 142 rows changed. Examples: five apologisers, five nappers, three white chef's coats, about nine aprons over bare chests, six thieves in the same black leathers.
+  - **Women:** 112 rows changed. Examples: six pit-fighters, four debt collectors, three drill-mistresses, five black corset gowns on Dark magic.
+- **Adults:** the youth-word check covers novice, apprentice, schoolgirl, pleated skirt, cute, giggle and pout. Shy and blushing stay: the designer: "faint blushes -- whats wrong with that?", "same with shy women, whats wrong with that?".
+- **Lusty (designer: "yea add a lusty one", "one of the women should be a lusty sadist. its staple in gacha", "her face should be like blushing or the like all the way"):**
+  - one lusty woman per race (`lusty.py`); the dragonkin Leadership commandant is the lusty sadist with an always-flushed face;
+  - three of the seven lecher men are openly thirsty.
+- **End state:** `table-check.mjs` prints ok on all 12 tables. `dup-scan.py`'s remaining pairs were read by the auditors and judged different characters or looks. No third reader has re-checked the audited tables.
+
+**Colors (2026-11-14).**
+- **The designer's ask:** "also for color shceme, its varied?", "in particular there should be only few characters with similar color schemes", "color scheme combination*", "its fine for some to be more common than others individually", "but the color SCHEMES should be varied", "do also check if any color is completely unused".
+- **Before:** the tables passed the code check, but its color test checked only the format. 45 schemes were near-identical inside a table, 242 men's and 269 women's pairs were similar across the gender, main colors leaned red, orange, brown and grey, and pastels other than cream, magenta, lime, olive and yellow were rare or missing.
+- **The new check, `color-check.mjs`:** it judges only the three-color combination. Two schemes are compared as the mean RGB distance after the best matching of their colors. Within a table nothing may be under 35; across races within a gender, nothing under 30. Single colors may repeat freely.
+- **The pass:** an Opus agent (with a fork) recolored 177 rows and rewrote their color words (`recolor.py`, `recolor-*.json`, `colortool.py`), bringing in the scarce colors and pastels.
+- **Result:** both checks pass. The women's navy and lavender stayed few: the white and silver region is crowded.
+
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
-
-## Next
-
-Optional. The follow-up it suggests.
+The table is ready for pose writing: 540 rows, counts on the E-0048 mix scaled to 45, military 5%, no two characters or outfits alike within a gender, and no two similar color combinations (color-check.mjs). The code check catches counts, rules and word-for-word repeats. A fresh reader, comparing pairs, catches the rest: one idea per key, recolored outfits, and the same hook in different words. Run both before trusting a generated table.

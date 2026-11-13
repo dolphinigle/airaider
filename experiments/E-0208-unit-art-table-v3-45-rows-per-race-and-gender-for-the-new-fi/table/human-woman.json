@@ -12,25 +12,25 @@
   "personality": "loud, bawdy, fearless, generous; first into the breach and first to the ale barrel",
   "expression": "a wide, cocky grin, one eye narrowed",
   "clothing_family": "revealing",
-  "clothing_subtype": "open-front top",
-  "clothing": "a slashed and puffed crimson-and-saffron landsknecht doublet laced open to a deep neckline, puffed slashed breeches cut at mid-thigh, striped crimson-and-saffron hose, a wide charcoal belt, a feathered charcoal beret tilted on her head, cuffed leather boots",
+  "clothing_subtype": "landsknecht doublet laced open",
+  "clothing": "a slashed and puffed cobalt-and-saffron landsknecht doublet laced open to a deep neckline, puffed slashed breeches cut at mid-thigh, striped cobalt-and-saffron hose, a wide fuchsia belt, a feathered fuchsia beret tilted on her head, cuffed leather boots",
   "colors": [
    [
-    "crimson slash",
-    "#b3212e"
+    "cobalt slash",
+    "#1f45a8"
    ],
    [
     "saffron",
     "#e0a92a"
    ],
    [
-    "charcoal",
-    "#2a2a2e"
+    "fuchsia",
+    "#d03fbf"
    ]
   ],
   "furry": "none",
   "gear": "a huge broad-bladed greatsword with a long ricasso, as tall as she is, rested on her shoulder",
-  "change": "new row for Two-handed heavy: a huge greatsword on a curvy, strong but not hyper-muscular build"
+  "change": "new row for Two-handed heavy: a huge greatsword on a curvy, strong but not hyper-muscular build; colors: crimson slash -> cobalt slash"
  },
  {
   "key": "two-handed-graceful",
@@ -38,14 +38,14 @@
   "class": "Melee",
   "from": "Two-handed",
   "action": "edit",
-  "name": "Human nodachi ronin",
+  "name": "Human nodachi wanderer",
   "body": "slender",
   "archetype_family": "lazy / laid-back",
-  "twist": "carefree ronin who naps until the charge, then cuts once",
-  "personality": "carefree, sleepy, unhurried; a ronin who naps until the charge, then cuts once",
+  "twist": "carefree sell-sword who works only until she can afford the next hot spring, then vanishes for a week",
+  "personality": "carefree, sleepy, unhurried; works hard to rest harder",
   "expression": "a lazy half-lidded smile, a yawn half stifled",
   "clothing_family": "skintight",
-  "clothing_subtype": "bodysuit",
+  "clothing_subtype": "silk bodysuit and haori",
   "clothing": "a fitted indigo silk bodysuit from collar to ankles hugging her figure, a short open silver-grey haori with indigo cuffs, an indigo obi sash at her waist, knee-high indigo tabi boots",
   "colors": [
    [
@@ -63,14 +63,14 @@
   ],
   "furry": "none",
   "gear": "a nodachi with a very long curved blade, worn on her back",
-  "change": "moved from the old Two-handed row to Two-handed graceful: her nodachi is the graceful two-hander (the women's Two-handed rows were redone as graceful blades in E-0041); character unchanged"
+  "change": "moved from the old Two-handed row to Two-handed graceful: her nodachi is the graceful two-hander (the women's Two-handed rows were redone as graceful blades in E-0041); character unchanged; audit: new twist: works for the next hot spring"
  },
  {
   "key": "polearm",
   "skill": "Polearm",
   "class": "Melee",
   "from": "Polearm",
-  "action": "keep",
+  "action": "edit",
   "name": "Human glaive sentinel",
   "body": "slender",
   "archetype_family": "kuudere",
@@ -78,12 +78,12 @@
   "personality": "stoic, distant, quietly devoted; stands watch outside the captain's tent every night, unasked, and flatly denies it",
   "expression": "a cool, level stare, lips pressed flat",
   "clothing_family": "armored",
-  "clothing_subtype": "armor over clothes",
-  "clothing": "a fitted white sleeveless top with a high collar and bare shoulders, a black lacquered breastplate, a vermilion hakama skirt split to the hip on both sides showing her long legs in black thigh-high stockings, a vermilion waist sash, black lacquered arm guards and greaves",
+  "clothing_subtype": "lacquered breastplate over split hakama",
+  "clothing": "a fitted white sleeveless top with a high collar and bare shoulders, a black lacquered breastplate, a sky-blue hakama skirt split to the hip on both sides showing her long legs in black thigh-high stockings, a sky-blue waist sash, black lacquered arm guards and greaves",
   "colors": [
    [
-    "vermilion",
-    "#e34234"
+    "sky blue",
+    "#7ab8e8"
    ],
    [
     "white",
@@ -96,7 +96,7 @@
   ],
   "furry": "none",
   "gear": "a glaive with a long curved blade",
-  "change": ""
+  "change": "colors: vermilion -> sky blue"
  },
  {
   "key": "weapon-and-shield",
@@ -111,7 +111,7 @@
   "personality": "stoic, dutiful, protective; a knight under a vow of silence until she wins back her family's lost banner",
   "expression": "a calm, flat, deadpan stare",
   "clothing_family": "armored",
-  "clothing_subtype": "armor over bodysuit",
+  "clothing_subtype": "breastplate over bodysuit and tabard",
   "clothing": "a sculpted steel breastplate shaped to her chest and ending above her navel, a heraldic-blue sleeveless bodysuit cut high at the hips beneath it, a white tabard panel hanging front and back, one steel pauldron, steel gauntlets, steel thigh-high sabatons",
   "colors": [
    [
@@ -144,7 +144,7 @@
   "personality": "cool, sarcastic, sharp-tongued; rates every enemy's form out of ten, aloud, mid-fight, and nobody scores above four",
   "expression": "a bored half-lidded look with a faint sarcastic smirk",
   "clothing_family": "skimpy",
-  "clothing_subtype": "crop top and micro bottoms",
+  "clothing_subtype": "halter crop top and cropped jacket",
   "clothing": "a black cropped halter top with a high laced collar, cobalt straps crossing her bare midriff, a cropped cobalt jacket worn off the shoulders, low-slung black shorts with silver buckles, black thigh holsters, fingerless gloves, laced black boots",
   "colors": [
    [
@@ -210,7 +210,7 @@
   "personality": "hot-blooded, cocky, brash, loyal; a tavern pit-fighter who bets her own purse on every bout",
   "expression": "a cocky toothy grin, one eyebrow raised",
   "clothing_family": "revealing",
-  "clothing_subtype": "open-front top",
+  "clothing_subtype": "open gi and breast-band",
   "clothing": "a sleeveless white martial-arts gi top worn open and tied off at the waist with a long jade sash, a black linen breast-band under it showing her abs, loose black gi pants, barefoot",
   "colors": [
    [
@@ -243,16 +243,16 @@
   "personality": "hard, wry, controlled; keeps the wolf leashed with a soldier's discipline and lets it off only on the field",
   "expression": "a tight, dangerous half-smile, eyes flashing amber",
   "clothing_family": "armored",
-  "clothing_subtype": "armor over skimpy wear",
-  "clothing": "a chainmail halter top, a bare toned midriff, a heavy brown fur mantle over one shoulder, a short saffron-yellow tabard skirt under hanging leather tassets, iron bracers, fur-topped boots",
+  "clothing_subtype": "chainmail halter and fur mantle",
+  "clothing": "a chainmail halter top, a bare toned midriff, a heavy brown fur mantle over one shoulder, a short bottle-green tabard skirt under hanging leather tassets, iron bracers, fur-topped boots",
   "colors": [
    [
     "iron grey",
     "#6b6e72"
    ],
    [
-    "saffron",
-    "#d9a21b"
+    "bottle green",
+    "#0d4a32"
    ],
    [
     "soot black",
@@ -261,7 +261,7 @@
   ],
   "furry": "none",
   "gear": "a spiked morningstar; mid-strike her free forearm sheathes in sleek black fur ending in long hooked claws, wolf ears rise from her hair and her eyes burn amber, her face and figure still her own",
-  "change": "Berserk becomes Beast form (D-0580): she transforms mid-fight into a sleek wolf-cursed form; persona changed from the laughing berserker every race shared"
+  "change": "Berserk becomes Beast form (D-0580): she transforms mid-fight into a sleek wolf-cursed form; persona changed from the laughing berserker every race shared; colors: iron grey -> iron grey"
  },
  {
   "key": "unorthodox-melee",
@@ -276,7 +276,7 @@
   "personality": "rowdy, boozy, sunny, reckless; treats every battle like shore leave",
   "expression": "a big tipsy laugh, cheeks flushed",
   "clothing_family": "skimpy",
-  "clothing_subtype": "bra top under open jacket",
+  "clothing_subtype": "open captain's coat over bandeau",
   "clothing": "a long sea-teal captain's coat with brass buttons worn open over a red silk bandeau, a bare midriff, a wide brass-buckled belt, short red sash-tied shorts, tall cuffed black sea boots, a feathered tricorne",
   "colors": [
    [
@@ -309,7 +309,7 @@
   "personality": "swaggering, reckless, big-hearted; laughs at sheriffs and pays for every village feast",
   "expression": "a cocky lopsided smirk, chin tipped up",
   "clothing_family": "skintight",
-  "clothing_subtype": "tight leathers",
+  "clothing_subtype": "corset jerkin and hose",
   "clothing": "a tight black leather corset jerkin laced over a scarlet blouse open at the collar, skin-tight lincoln-green hose on her long legs, a short hooded scarlet capelet, a quiver belt slung on her hips, tall black boots folded at the knee",
   "colors": [
    [
@@ -342,13 +342,9 @@
   "personality": "quiet, shy, sharp-eyed; too shy to speak at camp, so she pins notes to the mess table with crossbow bolts",
   "expression": "a quiet, focused look with one eye narrowed",
   "clothing_family": "skintight",
-  "clothing_subtype": "tight leathers",
-  "clothing": "a tan blouse slipping off one shoulder under a laced brown leather corset, a forest-green hooded capelet, tight brown leather pants with a thigh quiver strap, tall green-laced boots",
+  "clothing_subtype": "buttoned-up jerkin and buckskin breeches",
+  "clothing": "a fitted sleeveless tan leather jerkin buttoned high to the collar, skin-tight buckskin breeches, long fingerless gloves, a slate-grey hood down on her shoulders, a bolt case strapped across her back, soft brown boots",
   "colors": [
-   [
-    "forest green",
-    "#2f5a35"
-   ],
    [
     "tan",
     "#c8a77a"
@@ -356,11 +352,15 @@
    [
     "brown",
     "#5a3d24"
+   ],
+   [
+    "slate",
+    "#4a5560"
    ]
   ],
   "furry": "none",
   "gear": "a crossbow",
-  "change": "moved from the old Shooting row to Crossbow: she already carries a crossbow; character unchanged"
+  "change": "moved from the old Shooting row to Crossbow: she already carries a crossbow; character unchanged; audit: outfit now a high-buttoned jerkin and buckskin breeches"
  },
  {
   "key": "throwing",
@@ -375,7 +375,7 @@
   "personality": "bubbly, loud, show-off; juggles her axes on the march and calls every throw before it lands",
   "expression": "a playful smirk with one eyebrow raised and the tip of her tongue showing",
   "clothing_family": "revealing",
-  "clothing_subtype": "midriff top",
+  "clothing_subtype": "off-shoulder crop top and slit skirt",
   "clothing": "an orange off-shoulder crop top tied under her bust, a teal waist sash, a low-slung brown leather skirt slit high on one side, a bandolier of axes across her hips, brown leather knee boots",
   "colors": [
    [
@@ -408,16 +408,16 @@
   "personality": "haughty, cool-headed, fearless; treats a firefight like a dance at court",
   "expression": "a proud, faintly bored smile, one brow arched",
   "clothing_family": "military",
-  "clothing_subtype": "fitted regimental jacket",
-  "clothing": "a fitted scarlet regimental jacket with brass buttons, white crossbelts and a white lace cravat, tailored to her waist, tight white breeches, black thigh-high riding boots, a black tricorne with a white plume",
+  "clothing_subtype": "fitted light-dragoon jacket",
+  "clothing": "a fitted pale-blue light-dragoon jacket with buff facings, laced across the chest with silver cord and cut short at the waist, a crested black leather dragoon helmet with a white horsehair plume, white buckskin breeches, tall black jackboots, white gauntlet gloves",
   "colors": [
    [
-    "regimental scarlet",
-    "#b01e2a"
+    "dragoon blue",
+    "#6a9ad0"
    ],
    [
-    "white",
-    "#f3f1ec"
+    "buff",
+    "#d8c39a"
    ],
    [
     "black",
@@ -426,7 +426,7 @@
   ],
   "furry": "none",
   "gear": "a pair of long brass-mounted flintlock pistols, one in each hand",
-  "change": "new row for Firearm, in the new military family"
+  "change": "new row for Firearm, in the new military family; audit: outfit now a light-dragoon cavalry jacket"
  },
  {
   "key": "unorthodox-ranged",
@@ -441,7 +441,7 @@
   "personality": "cool, blunt, competitive; shows off quietly and hates being praised for it",
   "expression": "a cool sidelong smirk",
   "clothing_family": "skintight",
-  "clothing_subtype": "bodysuit",
+  "clothing_subtype": "laced hide bodysuit",
   "clothing": "a sleeveless sun-ochre hide bodysuit fitted from collar to ankle with sky-blue lacing up the sides, a sand-colored scarf at her throat, a belt of boomerang loops, wrapped leather sandal boots",
   "colors": [
    [
@@ -466,7 +466,7 @@
   "skill": "Fire",
   "class": "Magic",
   "from": "Fire Magic",
-  "action": "keep",
+  "action": "edit",
   "name": "Human fire sorceress",
   "body": "curvy",
   "archetype_family": "femme fatale",
@@ -474,16 +474,16 @@
   "personality": "fiery, scheming, impatient; brews love philters on the side and sells them to both families in a feud",
   "expression": "a slow, knowing, seductive smile",
   "clothing_family": "revealing",
-  "clothing_subtype": "cleavage or cutout outfit",
-  "clothing": "a scarlet halter gown plunging to the sternum with a thigh-high slit, a gold chain belt on her hips, sheer white sleeves gathered by gold armlets, gold-strapped scarlet heels",
+  "clothing_subtype": "plunging halter gown",
+  "clothing": "a scarlet halter gown plunging to the sternum with a thigh-high slit, a gold chain belt on her hips, sheer saffron sleeves gathered by gold armlets, gold-strapped scarlet heels",
   "colors": [
    [
     "scarlet",
     "#d0202a"
    ],
    [
-    "white",
-    "#f6f1ea"
+    "saffron",
+    "#f4b400"
    ],
    [
     "gold",
@@ -492,7 +492,7 @@
   ],
   "furry": "none",
   "gear": "an orb of living flame",
-  "change": ""
+  "change": "colors: scarlet -> scarlet"
  },
  {
   "key": "frost-magic",
@@ -507,7 +507,7 @@
   "personality": "an ice queen: reserved, polite, cold until warmed; secretly knits scarves for the whole company",
   "expression": "a polite, cool stare with a faint courteous tilt of the head",
   "clothing_family": "revealing",
-  "clothing_subtype": "cleavage or cutout outfit",
+  "clothing_subtype": "keyhole coat dress",
   "clothing": "a fitted icy-white high-collared coat dress with a keyhole cutout at the chest, open from the waist down over long legs in sheer pale blue stockings, silver buttons and trim, a pale blue fur-trimmed shawl, white heeled boots",
   "colors": [
    [
@@ -536,12 +536,12 @@
   "name": "Human storm queen",
   "body": "curvy",
   "archetype_family": "smug tease",
-  "twist": "smug storm diva who sets the tent smoking whenever someone else gets praised",
-  "personality": "smug, loud, vain, jealous; sets the tent smoking whenever someone else gets praised",
+  "twist": "smug storm-caller who takes her fee up front and calls the lightning down on the paymaster if it's late",
+  "personality": "smug, loud, mercenary; counts the coin before she counts the foes",
   "expression": "a smug, superior grin, chin high",
   "clothing_family": "skimpy",
-  "clothing_subtype": "bra top under open jacket",
-  "clothing": "a cropped white high-collared jacket with hot-pink lining worn open over a yellow bandeau, a short white wrap skirt edged in pink, a pink belt with a lightning-bolt buckle, white thigh-high boots with yellow heels",
+  "clothing_subtype": "sheer robe over sash wraps",
+  "clothing": "a long sheer white robe worn open over yellow silk sash wraps crossed over her chest and around her hips, a hot-pink cord belt, gold lightning-bolt hairpins, white sandals laced to the knee",
   "colors": [
    [
     "electric yellow",
@@ -558,23 +558,23 @@
   ],
   "furry": "none",
   "gear": "a crackling forked staff",
-  "change": "critic (adults): brat -> a grown woman's vanity, family smug tease; family label brat -> smug tease"
+  "change": "critic (adults): brat -> a grown woman's vanity, family smug tease; family label brat -> smug tease; audit: new twist and outfit: a mercenary storm-caller in sheer robes"
  },
  {
   "key": "dark-magic",
   "skill": "Dark",
   "class": "Magic",
   "from": "Dark Magic",
-  "action": "keep",
+  "action": "edit",
   "name": "Human dark witch",
   "body": "slender",
   "archetype_family": "sadist",
-  "twist": "sadistic witch princess, affection through cruelty",
-  "personality": "sadistic, smug, possessive; a witch princess who shows affection through cruelty",
+  "twist": "smiling witch who curses her enemies with slow, ridiculous misfortunes and stays to watch",
+  "personality": "sadistic, smug, patient; savours every mishap",
   "expression": "a sultry, smug smile, looking up through her lashes",
   "clothing_family": "revealing",
-  "clothing_subtype": "cleavage or cutout outfit",
-  "clothing": "a black backless gown with a deep V neckline and long slits up both legs, deep purple corset lacing at the waist, crimson lining, long black opera gloves, black heeled thigh-high boots",
+  "clothing_subtype": "plunging hooded robe",
+  "clothing": "a hooded black velvet robe open down the front to the navel over a deep-purple lace bodysuit, long trailing sleeves lined in crimson, a silver chain belt, black heeled thigh-high boots",
   "colors": [
    [
     "black",
@@ -591,7 +591,7 @@
   ],
   "furry": "none",
   "gear": "a grimoire wreathed in shadow",
-  "change": ""
+  "change": "audit: new twist (slow misfortunes) and outfit (plunging hooded robe)"
  },
  {
   "key": "elemental-magic",
@@ -606,7 +606,7 @@
   "personality": "awkward, brilliant, rambling; talks to her spells more easily than to people",
   "expression": "a distracted, squinting half-smile",
   "clothing_family": "skintight",
-  "clothing_subtype": "bodysuit",
+  "clothing_subtype": "rune bodysuit under scholar's robe",
   "clothing": "a skin-tight midnight bodysuit stitched with four colored element runes, a loose open scholar's robe slipping off her shoulders, a rune-stitched belt, soft ankle boots, round spectacles",
   "colors": [
    [
@@ -639,8 +639,8 @@
   "personality": "velvet-voiced, patient, ruthless; never raises her voice, never forgets a debt",
   "expression": "a slow, red-lipped smile, eyes heavy-lidded",
   "clothing_family": "revealing",
-  "clothing_subtype": "cleavage or cutout outfit",
-  "clothing": "a wine-red velvet gown with a plunging neckline and a slit to the hip, a high black lace collar, long black lace gloves, garnet jewels at her throat, wine-red heels",
+  "clothing_subtype": "off-shoulder corset gown with high-low skirt",
+  "clothing": "an off-shoulder wine-red velvet gown with a black lace corset bodice laced at the front, a high-low skirt short at the front and trailing behind, long black lace gloves, a garnet choker, black heeled boots",
   "colors": [
    [
     "wine red",
@@ -657,7 +657,7 @@
   ],
   "furry": "none",
   "gear": "a silver ritual dagger, ribbons of her own blood coiling from a cut on her palm into thorned whips",
-  "change": "new row for Blood"
+  "change": "new row for Blood; audit: outfit now a sheer-bodiced widow's gown; audit: outfit now an off-shoulder corset gown with a high-low skirt"
  },
  {
   "key": "unorthodox-magic",
@@ -669,11 +669,11 @@
   "body": "slender",
   "archetype_family": "mysterious",
   "twist": "fortune-teller who deals each foe a card before the fight and is never wrong about the last one",
-  "personality": "soft-spoken, cryptic, amused; answers questions with other questions",
+  "personality": "soft-spoken, cryptic, amused; smiles as if she has already read your card",
   "expression": "a faint, knowing smile, eyes half-hidden under her veil",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "gothic dress",
-  "clothing": "a fitted midnight-violet gothic dress laced snug to her figure, a high collar, long sleeves, a short ivory capelet, a sheer violet veil, a gold card-suit brooch, heeled ankle boots",
+  "clothing_subtype": "fortune-teller's bodice and tiered skirts",
+  "clothing": "a fitted midnight-violet bodice laced over a long-sleeved ivory blouse, a long tiered skirt of patterned silks, a fringed gold shawl knotted at her hips, a coin-hung headscarf, gold hoop earrings, heeled ankle boots",
   "colors": [
    [
     "midnight violet",
@@ -690,7 +690,7 @@
   ],
   "furry": "none",
   "gear": "a fan of glowing gilt-edged fortune cards that fly as blades of light",
-  "change": "new row for Unorthodox (Magic): card magic"
+  "change": "new row for Unorthodox (Magic): card magic; audit: outfit now fortune-teller's bodice and tiered skirts; personality no longer answers in questions"
  },
  {
   "key": "fae",
@@ -738,8 +738,8 @@
   "personality": "gentle, serene, doting; a temple priestess with a secret pervy streak",
   "expression": "a serene, doting smile with a sly glint",
   "clothing_family": "revealing",
-  "clothing_subtype": "cleavage or cutout outfit",
-  "clothing": "a white priestess gown with a plunging rose-gold-lined neckline and a high side slit, a lavender sash, a sheer white veil falling from a rose-gold sun diadem, white lace gloves, rose-gold sandals laced up the calves",
+  "clothing_subtype": "plunging priestess gown",
+  "clothing": "a white priestess gown with a plunging rose-gold-lined neckline and a high side slit, a royal-blue sash, a sheer white veil falling from a rose-gold sun diadem, white lace gloves, rose-gold sandals laced up the calves",
   "colors": [
    [
     "white",
@@ -750,13 +750,13 @@
     "#d7a08a"
    ],
    [
-    "lavender",
-    "#b9a3d9"
+    "royal blue",
+    "#2850c8"
    ]
   ],
   "furry": "none",
   "gear": "a golden sun staff",
-  "change": "critic: the condescending face contradicted her doting persona"
+  "change": "critic: the condescending face contradicted her doting persona; colors: white -> white"
  },
  {
   "key": "spirit-nature",
@@ -804,16 +804,16 @@
   "personality": "severe, devout, secretly curious; prays aloud while she fights",
   "expression": "a severe, narrow-eyed stare",
   "clothing_family": "uniform, body-hugging",
-  "clothing_subtype": "service uniform",
-  "clothing": "a fitted black inquisitor's coat buttoned to the throat and tailored to her figure, a red sash at the waist, fitted black breeches, tall black boots, a wide-brimmed black hat, a silver holy symbol on a chain",
+  "clothing_subtype": "inquisitor's coat",
+  "clothing": "a fitted black inquisitor's coat buttoned to the throat and tailored to her figure, an ochre sash at the waist, fitted black breeches, tall black boots, a wide-brimmed black hat, a silver holy symbol on a chain",
   "colors": [
    [
     "inquisitor black",
     "#16151a"
    ],
    [
-    "cardinal red",
-    "#a0162a"
+    "ochre",
+    "#b07a1e"
    ],
    [
     "silver",
@@ -822,7 +822,7 @@
   ],
   "furry": "none",
   "gear": "a silver-bound prayer book and a holy-water sprinkler",
-  "change": "new row for Faith: prayer and a relic"
+  "change": "new row for Faith: prayer and a relic; colors: inquisitor black -> inquisitor black"
  },
  {
   "key": "draconic",
@@ -834,7 +834,7 @@
   "body": "curvy",
   "archetype_family": "chuunibyou",
   "twist": "dragoon officer who swears a red dragon lives in her sword and talks back to it in battle",
-  "personality": "grand, dramatic, fearless; announces every attack by name",
+  "personality": "grand, dramatic, fearless; argues with her sword in public",
   "expression": "a fierce, theatrical grin",
   "clothing_family": "military",
   "clothing_subtype": "open officer coat",
@@ -855,40 +855,40 @@
   ],
   "furry": "none",
   "gear": "a cavalry sabre wreathed by a coiling red dragon spirit of flame",
-  "change": "new row for Draconic, in the new military family"
+  "change": "new row for Draconic, in the new military family; audit: personality no longer names every attack"
  },
  {
   "key": "animal-companion",
   "skill": "Animal companion",
   "class": "Spirit",
   "from": "Animal Companion",
-  "action": "keep",
-  "name": "Human wolf rider",
+  "action": "edit",
+  "name": "Human menagerie wolf-tamer",
   "body": "curvy",
   "archetype_family": "genki",
-  "twist": "raised by the pack, howls back at every wolf in the valley",
-  "personality": "wild, bubbly, loud, fiercely loyal; raised by the pack, she howls back at every wolf in the valley",
+  "twist": "menagerie beast-tamer who still bows to an imaginary crowd after every kill her wolf makes",
+  "personality": "showy, bubbly, loud, fiercely loyal; still performs for a crowd that isn't there",
   "expression": "a wide, toothy genki grin, eyes bright",
   "clothing_family": "skintight",
-  "clothing_subtype": "tight leathers",
-  "clothing": "a skin-tight grey-dyed doeskin hunting suit laced up both sides from hip to ribs, a grey wolf-pelt mantle over her shoulders, a bone-bead belt, fur leg wraps over soft tan boots",
+  "clothing_subtype": "tamer's bodysuit and ringmaster tailcoat",
+  "clothing": "a skin-tight black tamer's bodysuit under a cropped cobalt ringmaster's tailcoat with brass frogging and long tails, a brass-buckled belt with a coiled whip, tall black boots",
   "colors": [
    [
-    "smoke grey",
-    "#7d8086"
+    "ringmaster cobalt",
+    "#2a4aa8"
    ],
    [
-    "doeskin tan",
-    "#b08a5e"
+    "tamer black",
+    "#16151a"
    ],
    [
-    "bone",
-    "#e3dac6"
+    "brass",
+    "#c49a3a"
    ]
   ],
   "furry": "none",
   "gear": "a big grey wolf companion, with her in every pose",
-  "change": ""
+  "change": "audit: new twist and outfit: a menagerie showwoman instead of a second feral, howling wild woman"
  },
  {
   "key": "unorthodox-spirit",
@@ -903,8 +903,8 @@
   "personality": "sweet, clingy, unsettling; coos to her puppet and glares at anyone near the captain",
   "expression": "a sweet, fixed smile, eyes too wide",
   "clothing_family": "skintight",
-  "clothing_subtype": "leotard",
-  "clothing": "a black high-cut harlequin leotard with puffed red-and-white sleeves, sheer striped stockings, a ruffled white collar, red heeled boots",
+  "clothing_subtype": "harlequin leotard",
+  "clothing": "a black high-cut harlequin leotard with puffed red-and-sky-blue sleeves, sheer striped stockings, a ruffled sky-blue collar, red heeled boots",
   "colors": [
    [
     "harlequin red",
@@ -915,13 +915,13 @@
     "#1a1719"
    ],
    [
-    "puppet white",
-    "#f5f2f0"
+    "sky blue",
+    "#7ab8e8"
    ]
   ],
   "furry": "none",
   "gear": "a life-size spirit-possessed marionette on glowing strings, fighting for her",
-  "change": "new row for Unorthodox (Spirit): a spirit puppet"
+  "change": "new row for Unorthodox (Spirit): a spirit puppet; colors: harlequin red -> harlequin red"
  },
  {
   "key": "nature",
@@ -961,16 +961,16 @@
   "skill": "Athletics",
   "class": "Work",
   "from": "Athletics",
-  "action": "keep",
-  "name": "Human courier runner",
+  "action": "edit",
+  "name": "Human vaulting scout",
   "body": "athletic",
   "archetype_family": "tomboy",
-  "twist": "tough courier who outruns cavalry but goes red and runs off when thanked",
-  "personality": "tough, cocky, tireless; a courier who outruns cavalry but goes red and runs off when thanked",
+  "twist": "pole-vaulting scout who clears ditches and palisades on a pike shaft and dares the men to follow",
+  "personality": "tough, cocky, tireless; always first over the wall",
   "expression": "a cocky lopsided grin, cheeks flushed from the run",
   "clothing_family": "skintight",
-  "clothing_subtype": "tight leathers",
-  "clothing": "a tight sleeveless brown leather runner's jerkin laced up the front and hugging her figure, a red message-satchel strap across it, skin-tight mustard-yellow hose, leather sandals laced up her calves, leather wrist wraps",
+  "clothing_subtype": "scout's jerkin and hose",
+  "clothing": "a tight sleeveless brown leather scout's jerkin laced up the front and hugging her figure, a long red scarf trailing, skin-tight mustard-yellow hose, leather sandals laced up her calves, leather wrist wraps",
   "colors": [
    [
     "mustard yellow",
@@ -986,8 +986,8 @@
    ]
   ],
   "furry": "none",
-  "gear": "a quarterstaff and a sealed scroll case",
-  "change": ""
+  "gear": "a long pike shaft she vaults on and fights with like a quarterstaff",
+  "change": "audit: new twist: pole-vaulting scout"
  },
  {
   "key": "mining",
@@ -1002,7 +1002,7 @@
   "personality": "earnest, hardworking, stubborn; tallies every cart aloud and won't stop for lunch until she beats yesterday's count",
   "expression": "an earnest, determined frown, lips moving as she counts",
   "clothing_family": "uniform, plain",
-  "clothing_subtype": "service uniform",
+  "clothing_subtype": "guild work tunic and lamp cap",
   "clothing": "a short-sleeved rust-orange canvas guild work tunic buttoned up the front and belted tight at the waist with a broad brown leather belt, snug canvas breeches, a brass guild badge on the chest, a brown leather miner's cap with a brass lamp, heavy brown boots",
   "colors": [
    [
@@ -1027,16 +1027,16 @@
   "skill": "Cooking",
   "class": "Work",
   "from": "Cooking",
-  "action": "keep",
-  "name": "Human tavern cook",
+  "action": "edit",
+  "name": "Human lusty camp cook",
   "body": "thick",
-  "archetype_family": "onee-san",
-  "twist": "spoils the whole company, but anyone who leaves food on the plate is banned from her kitchen for a week",
-  "personality": "warm, doting, scolding; spoils the whole company, but anyone who leaves food on the plate is banned from her kitchen for a week",
-  "expression": "a warm, doting smile with a mock-scolding raised brow",
+  "archetype_family": "lusty",
+  "twist": "camp cook who pays the men in pie to chop her firewood shirtless under her kitchen window, and sends back any who keep their shirts on",
+  "personality": "bawdy, shameless, generous; hollers compliments at every bare back in camp and licks the spoon while she watches",
+  "expression": "a hungry, wolfish grin, one brow cocked, chin propped on her hand",
   "clothing_family": "revealing",
-  "clothing_subtype": "revealing uniform",
-  "clothing": "a white off-shoulder blouse with a low gathered neckline, a cherry-red corset bodice, a mint frilled apron tied tight at her waist over a short red skirt, white thigh-high stockings, red flats",
+  "clothing_subtype": "off-shoulder serving bodice and frilled apron",
+  "clothing": "a white off-shoulder blouse slipping low off both shoulders, a cherry-red corset bodice laced tight, a mint frilled apron tied at her waist over a short red skirt hitched up at one hip, white thigh-high stockings, red flats",
   "colors": [
    [
     "white",
@@ -1052,8 +1052,8 @@
    ]
   ],
   "furry": "none",
-  "gear": "a rolling pin and a wooden spoon",
-  "change": ""
+  "gear": "a wooden spoon she points at the men like a judge's gavel, and a warm pie balanced on one hand",
+  "change": "lusty: persona onee-san -> lusty: pays the men in pie to chop wood shirtless; apron and blouse worn looser"
  },
  {
   "key": "crafting",
@@ -1064,11 +1064,11 @@
   "name": "Human tinkerer",
   "body": "curvy",
   "archetype_family": "tsundere",
-  "twist": "secretly tunes her crush's crossbow every night, then bills him for the parts",
-  "personality": "prickly, inventive, stubborn, denies caring; secretly tunes her crush's crossbow every night, then bills him for the parts",
+  "twist": "inventor in a one-sided rivalry with the siege engineer: she builds whatever he builds, bigger, and swears she thought of it first",
+  "personality": "prickly, inventive, stubborn, competitive; never admits he's any good",
   "expression": "an annoyed scowl, one brow cocked, cheeks faintly pink",
   "clothing_family": "skintight",
-  "clothing_subtype": "bodysuit",
+  "clothing_subtype": "artificer's coverall",
   "clothing": "a one-piece skin-tight slate-blue canvas artificer's suit hugging her figure from collar to ankles, the sleeves pushed up to the elbows, a brass-buckled leather tool harness crossing her waist and hips, yellow leather gauntlets, slate-blue work boots",
   "colors": [
    [
@@ -1086,14 +1086,14 @@
   ],
   "furry": "none",
   "gear": "a hammer and a brass wrench",
-  "change": "critic: jumpsuit and work gloves read modern -> artificer's suit, leather gauntlets"
+  "change": "critic: jumpsuit and work gloves read modern -> artificer's suit, leather gauntlets; audit: new twist: one-sided rivalry with the siege engineer"
  },
  {
   "key": "tailoring",
   "skill": "Tailoring",
   "class": "Work",
   "from": "Tailoring",
-  "action": "keep",
+  "action": "edit",
   "name": "Human couturier",
   "body": "slender",
   "archetype_family": "ojou-sama",
@@ -1101,16 +1101,16 @@
   "personality": "haughty, refined, perfectionist; stops mid-battle to re-hem the captain's cloak because the line offends her",
   "expression": "a haughty, appraising look down her nose",
   "clothing_family": "revealing",
-  "clothing_subtype": "cleavage or cutout outfit",
-  "clothing": "a black corset dress with a high slit, a cropped lilac tailored jacket draped over her shoulders, sheer black stockings, black stilettos with silver heels, a lilac tape measure around her neck",
+  "clothing_subtype": "corset dress under a draped jacket",
+  "clothing": "a turquoise corset dress with a high slit, a cropped lilac tailored jacket draped over her shoulders, sheer black stockings, black stilettos with silver heels, a lilac tape measure around her neck",
   "colors": [
    [
     "lilac",
     "#b79fd6"
    ],
    [
-    "black",
-    "#141217"
+    "turquoise",
+    "#30c0b8"
    ],
    [
     "silver",
@@ -1119,7 +1119,7 @@
   ],
   "furry": "none",
   "gear": "tailor's shears, long ribbons and a pincushion on her wrist",
-  "change": ""
+  "change": "colors: lilac -> lilac"
  },
  {
   "key": "survival",
@@ -1134,7 +1134,7 @@
   "personality": "mysterious, calm, all-knowing; a forest warden nobody saw arrive, who already knows every recruit's name",
   "expression": "a faint, knowing smile, eyes half-lidded and unreadable",
   "clothing_family": "uniform, plain",
-  "clothing_subtype": "service uniform",
+  "clothing_subtype": "warden's tunic",
   "clothing": "a grey-and-brown warden's tunic belted at the waist with a broad leather belt, a pale fur-lined collar, the hood down on her shoulders, a brass leaf badge on the chest, fitted brown leather breeches, tall brown boots",
   "colors": [
    [
@@ -1160,15 +1160,15 @@
   "class": "Work",
   "from": "Performance",
   "action": "edit",
-  "name": "Human siren dancer",
+  "name": "Human tavern siren",
   "body": "curvy",
   "archetype_family": "idol / diva",
-  "twist": "diva who demands top billing over the company captain on every contract",
-  "personality": "dazzling, vain, demanding; insists on top billing over the company captain on every contract",
+  "twist": "famous tavern singer with a song about every captain she has left, and she is already writing this one",
+  "personality": "dazzling, vain, heartless in rhyme; every crowd is hers",
   "expression": "a dazzling stage smile with a dangerous glint",
   "clothing_family": "skimpy",
-  "clothing_subtype": "dancer's bra top and sheer skirt",
-  "clothing": "a white and gold dancer's bra top with gold coin fringe, a sheer pink skirt slit to the hip on both sides from a gold-belted waist, gold arm cuffs and anklets, pink heels",
+  "clothing_subtype": "cabaret corset and fringed skirt",
+  "clothing": "a sky-blue satin corset-bodice cut low and short above the navel, a short pink tiered skirt edged with gold fringe, long pink gloves, a pink feather fan at her hip, pink heels",
   "colors": [
    [
     "pink",
@@ -1179,20 +1179,20 @@
     "#d4a53a"
    ],
    [
-    "white",
-    "#faf6f6"
+    "sky blue",
+    "#7ab8e8"
    ]
   ],
   "furry": "none",
-  "gear": "a silver flute",
-  "change": "setting sweep: subtype \"bikini\" is modern"
+  "gear": "a lute with a silver rose inlay",
+  "change": "setting sweep: subtype \"bikini\" is modern; audit: new twist and outfit: a heartbreaker tavern singer in a cabaret corset; colors: pink -> pink"
  },
  {
   "key": "negotiation",
   "skill": "Negotiation",
   "class": "Work",
   "from": "Negotiation",
-  "action": "keep",
+  "action": "edit",
   "name": "Human guild heiress",
   "body": "slender",
   "archetype_family": "schemer",
@@ -1201,7 +1201,7 @@
   "expression": "a sweet, polite smile with cold, calculating eyes",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "gown",
-  "clothing": "a high-necked emerald velvet gown fitted close to her figure from throat to hips, long fitted sleeves, gold buttons up the front, the skirt falling to her ankles, a gold chain belt, emerald heeled shoes",
+  "clothing": "a high-necked emerald velvet gown fitted close to her figure from throat to hips, long fitted sleeves, gold buttons up the front, the skirt falling to her ankles, a gold chain belt, purple heeled shoes",
   "colors": [
    [
     "emerald",
@@ -1212,13 +1212,13 @@
     "#c9a23a"
    ],
    [
-    "ivory",
-    "#f3eee2"
+    "purple",
+    "#5e2a8a"
    ]
   ],
   "furry": "none",
   "gear": "a gold-clasped ledger and a heavy coin purse",
-  "change": ""
+  "change": "colors: emerald -> emerald"
  },
  {
   "key": "leadership",
@@ -1229,29 +1229,29 @@
   "name": "Human general",
   "body": "slender",
   "archetype_family": "strict disciplinarian",
-  "twist": "drillmaster who punishes loose buckles, then secretly pays widows' pensions",
-  "personality": "strict, stern, exacting, secretly generous; a drillmaster who punishes loose buckles, then quietly pays the widows' pensions",
+  "twist": "strict quartermaster-general who runs the company by the book, and wrote the book herself, in three volumes",
+  "personality": "strict, stern, exacting; quotes chapter and verse",
   "expression": "a stern, flat stare, lips pressed thin, one brow raised",
   "clothing_family": "military",
-  "clothing_subtype": "buttoned officer's greatcoat",
-  "clothing": "a long navy officer's greatcoat buttoned to the throat with two rows of gold buttons, gold epaulettes, a white sword belt cinching the coat at her waist, white breeches, tall black riding boots polished mirror-bright, white gloves",
+  "clothing_subtype": "staff officer's frock with aiguillettes",
+  "clothing": "a fitted charcoal-grey staff officer's frock coat with scarlet facings, buttoned to the throat, silver aiguillettes looped from one shoulder, a silver gorget, a white sword belt, white breeches, black riding boots, a ledger case on a strap",
   "colors": [
    [
-    "navy",
-    "#1f2d55"
+    "charcoal grey",
+    "#3a3d44"
    ],
    [
-    "gold",
-    "#c9a23a"
+    "silver",
+    "#c0c4cc"
    ],
    [
-    "white",
-    "#f5f5f2"
+    "facing scarlet",
+    "#b3202e"
    ]
   ],
   "furry": "none",
   "gear": "a slim officer's baton and a sabre at her hip",
-  "change": "clothing family relabeled uniform, plain -> military (new family); outfit unchanged"
+  "change": "clothing family relabeled uniform, plain -> military (new family); outfit unchanged; audit: new twist (wrote the book) and outfit (charcoal staff frock)"
  },
  {
   "key": "intimidation",
@@ -1266,7 +1266,7 @@
   "personality": "cocky, brash, scary; a debt-collector boss who signs every receipt with a kiss mark",
   "expression": "a menacing sneer, eyes narrowed",
   "clothing_family": "skimpy",
-  "clothing_subtype": "bra top under open jacket",
+  "clothing_subtype": "studded bustier and cropped jacket",
   "clothing": "a black leather bustier with brass studs, a cropped black leather jacket studded in brass with oxblood-enamelled studs, short black leather breeches, laced black net stockings, oxblood-laced iron-toed buckled boots",
   "colors": [
    [
@@ -1324,15 +1324,15 @@
   "skill": "Smithing",
   "class": "Work",
   "from": "Smithing",
-  "action": "keep",
+  "action": "edit",
   "name": "Human blacksmith",
   "body": "voluptuous",
   "archetype_family": "genki",
-  "twist": "names every blade she forges, weeps happily over notched returns",
-  "personality": "cheerful, loud, sentimental; names every blade she forges and weeps happily over the notched ones that come back",
+  "twist": "cheerful smith who hugs every merc who brings a blade back notched, and cries over the ones that don't come back",
+  "personality": "cheerful, loud, sentimental; greets blades like old friends",
   "expression": "a big beaming grin, eyes shining",
   "clothing_family": "uniform, plain",
-  "clothing_subtype": "service uniform",
+  "clothing_subtype": "smith's shirt and leather apron",
   "clothing": "a buttoned cream linen smith's work shirt with the sleeves rolled to the elbows, a heavy brown leather apron tied tight at the waist, fitted brown work trousers, thick leather gloves, heavy boots",
   "colors": [
    [
@@ -1350,7 +1350,7 @@
   ],
   "furry": "none",
   "gear": "a smithing hammer and tongs",
-  "change": ""
+  "change": "audit: twist no longer about naming blades"
  },
  {
   "key": "roguery",
@@ -1358,15 +1358,15 @@
   "class": "Work",
   "from": "Roguery",
   "action": "edit",
-  "name": "Human cat burglar",
+  "name": "Human con artist",
   "body": "curvy",
   "archetype_family": "trickster",
-  "twist": "greedy thief who robs every employer that underpays the company",
-  "personality": "sly, greedy, playful; robs every employer that underpays the company",
+  "twist": "con artist who has sold the same \"ancestral\" castle to four different lords",
+  "personality": "sly, greedy, playful; a new title in every town",
   "expression": "a sly, knowing half-smile",
   "clothing_family": "skintight",
-  "clothing_subtype": "bodysuit",
-  "clothing": "a black skin-tight bodysuit with a plunging front laced with plum cord, a plum sash on her hips, gold-buckled belts with lockpick pouches, a black hood down on her shoulders, black thigh-high boots",
+  "clothing_subtype": "fitted silks under a noble's coat",
+  "clothing": "a skin-tight black silk bodice and breeches under an open plum velvet noblewoman's coat with rose-pink frogging, a lace jabot at her throat, a plumed plum hat, black thigh-high boots",
   "colors": [
    [
     "black",
@@ -1377,13 +1377,13 @@
     "#6a2a5a"
    ],
    [
-    "gold",
-    "#c9a23a"
+    "rose",
+    "#d9607a"
    ]
   ],
   "furry": "none",
-  "gear": "lockpicks and a curved dagger",
-  "change": "critic: zipper is modern -> laced front"
+  "gear": "a forged deed, a false signet ring and a stiletto hidden in her sleeve",
+  "change": "critic: zipper is modern -> laced front; audit: new twist (con artist) and outfit (silks under a noble's coat); colors: black -> black"
  },
  {
   "key": "animal-handling",
@@ -1423,7 +1423,7 @@
   "skill": "Doctor",
   "class": "Work",
   "from": "Doctor",
-  "action": "keep",
+  "action": "edit",
   "name": "Human field medic",
   "body": "voluptuous",
   "archetype_family": "onee-san",
@@ -1431,12 +1431,12 @@
   "personality": "gentle, unflappable, doting; a tired workaholic who hasn't left the sick tent since the siege",
   "expression": "a calm, gentle smile",
   "clothing_family": "revealing",
-  "clothing_subtype": "revealing uniform",
-  "clothing": "a short fitted white coat dress with a deep neckline, a sage corset belt cinching her waist, a crimson cross armband, white thigh-high stockings, sage heeled boots",
+  "clothing_subtype": "short coat dress",
+  "clothing": "a short fitted royal-blue coat dress with a deep neckline, a sage corset belt cinching her waist, a crimson cross armband, white thigh-high stockings, sage heeled boots",
   "colors": [
    [
-    "white",
-    "#f8f6f2"
+    "royal blue",
+    "#2850c8"
    ],
    [
     "sage",
@@ -1449,7 +1449,7 @@
   ],
   "furry": "none",
   "gear": "a satchel of bandages and herbs",
-  "change": ""
+  "change": "colors: white -> royal blue"
  },
  {
   "key": "alchemy",
@@ -1464,7 +1464,7 @@
   "personality": "cackling, manic, theatrical; a self-styled dark alchemist who names her potions like forbidden rites",
   "expression": "a manic, wicked grin, eyes glinting",
   "clothing_family": "skimpy",
-  "clothing_subtype": "bra top under open jacket",
+  "clothing_subtype": "open alchemist's coat over bandeau",
   "clothing": "a fitted long purple alchemist's coat worn open over a brown leather bandeau, a short brown skirt with vial bandoliers, purple thigh-high stockings, buckled brown heeled boots",
   "colors": [
    [

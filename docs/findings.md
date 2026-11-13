@@ -200,6 +200,8 @@ Rules:
 - **A pose that names only hands and face (a face-level gag) gets drawn as a close-up that the box cuts at the thighs, even with a whole-body line in the template; naming the stance or feet in the pose keeps the whole body (the wolf's 'at his feet' work pose came out whole)** (E-0206)
 - **One gpt-image-2.5-sunburst low 3x3 sheet gives a building's whole tile set on one shared ground.** $0.0084 drew the Laboratory's four essences, strong fertilizer and empty, each essence readable by colour and subject; unlike gpt-image-2, its spare panels came out as truly different layouts (E-0210)
 - **OpenAI Batch API takes gpt-image-2.5-sunburst generations and JSON edits (input image by file_id) with the same token usage as direct calls, at half price; 22-60 min per one-line batch** (E-0206)
+- **A pairwise within-gender audit by a fresh reader catches the sameness a code check misses: one idea per key across races, recolored outfits, the same hook in new words (254 of 540 rows changed after the code check passed)** (E-0208)
+- **Check color variety on the three-color combination (best-matched mean RGB distance), not single colors: a format-only check let 511 similar scheme pairs through; 177 recolors cleared them** (E-0208)
 ## Doesn't work
 
 - **A Persona that restates personality descriptors duplicates Traits instead of adding a character concept.** E-0056 successfully produced descriptors, but the designer rejected that goal. Persona should add a distinctive pattern, relationship or surprising side grounded in the traits; E-0057 tests that direction. (E-0056, E-0057, D-0343)

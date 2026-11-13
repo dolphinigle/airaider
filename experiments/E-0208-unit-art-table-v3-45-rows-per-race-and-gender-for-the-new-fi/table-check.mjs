@@ -35,7 +35,7 @@ for (const t of files) {
     const fur = FUR[t] ?? ['none'];
     if (!fur.includes(r.furry)) p.push(`${r.key}: furry "${r.furry}" not allowed here (${fur.join('/')})`);
     if (!['keep', 'edit', 'new'].includes(r.action)) p.push(`${r.key}: action must be keep, edit or new`);
-    if (/petite|loli|child|teen|young girl|young boy|hatchling/i.test(JSON.stringify(r))) p.push(`${r.key}: youthful word`);
+    if (/petite|loli|child|teen|young girl|young boy|hatchling|novice|schoolgirl|pleated skirt|\bcute\b|giggl|\bpout|runaway (girl|novice|apprentice)|\bapprentice\b/i.test(JSON.stringify({ ...r, change: '' }))) p.push(`${r.key}: youthful word`);
     (twists[(r.twist ?? '').toLowerCase().trim()] ??= []).push(`${t}/${r.key}`);
   }
   if (/^(catkin|wolfkin)-man$/.test(t)) { const e = rows.filter(r => r.furry === 'ears').length; if (e > 2) p.push(`${e} ears-only men, max 2`); }
