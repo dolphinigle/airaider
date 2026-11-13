@@ -56,7 +56,7 @@ export type { BoostView, SlotFit } from './base';
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './base';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './base';
 export { checkChance, checkPreview, gateChance, restClear, shownSquad, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, worldView } from './quest';
-export { attackType, estimateFight, estimateQuest, fightMerc, fighterView, makeFoes, matchups, nextFight, oddsText, power, quickQuest, restOfRun, rulesOf, traitWants } from './fight';
+export { attackType, estimateFight, estimateQuest, fightMerc, fighterView, makeFoes, matchups, nextFight, oddsText, placeBonus, placeRule, power, quickQuest, restOfRun, rulesOf, traitWants } from './fight';
 export type { FighterView, Matchup } from './fight';
 export { goodsView, hungerPreview, idleUnits, mainScreen, medicineNote, needNotes, prestigeBreakdown, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';

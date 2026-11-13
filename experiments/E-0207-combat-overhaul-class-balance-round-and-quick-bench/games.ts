@@ -14,6 +14,7 @@ for (const kv of arg('set', '').split(',').filter(Boolean)) {
 const seeds = Number(arg('seeds', '2')), weeks = Number(arg('weeks', '60'));
 interface G { n: number; sec: number[]; clock: number; won: number; taken: number; healed: number }
 const g = (): G => ({ n: 0, sec: [], clock: 0, won: 0, taken: 0, healed: 0 });
+const order = { n: 0, melee: 0, meleeFront: 0, rangedFront: 0 };
 const by = new Map<string, G>(), quests = new Map<string, { n: number; win: number }>();
 for (let seed = 1; seed <= seeds; seed++) {
   let s: GameState = newGame({ seed }), guard = 0, diff = '';
@@ -28,6 +29,11 @@ for (let seed = 1; seed <= seeds; seed++) {
       if (e.t === 'fightEnd' && start) {
         const merc = start.units.filter(u => u.side === 'merc'), boss = start.units.some(u => u.boss);
         const spirits = merc.filter(u => u.cls === 'Spirit').length;
+        if (merc.length > 1) { // D-0583: the auto-player's order: who holds the front in squads with a Melee merc
+          if (merc.some(u => u.cls === 'Melee')) { order.melee++; if (merc[0]!.cls === 'Melee') order.meleeFront++; }
+          if (merc[0]!.cls === 'Ranged') order.rangedFront++;
+          order.n++;
+        }
         for (const k of [`${boss ? 'boss' : 'normal'} · ${spirits ? `${spirits} Spirit` : 'no Spirit'}`, boss ? 'boss · all' : 'normal · all']) {
           const x = by.get(k) ?? g(); by.set(k, x);
           x.n++; x.sec.push(e.at); if (e.at > start.clockAt) x.clock++; if (e.outcome === 'win') x.won++;
@@ -52,3 +58,4 @@ console.log(`games: seeds 1..${seeds} x ${weeks} weeks`);
 console.log('fights                     n   mean s  median s  reach clock   won   healed ÷ taken');
 for (const [k, x] of [...by].sort()) console.log(`  ${k.padEnd(24)} ${String(x.n).padStart(4)}  ${mean(x.sec).toFixed(1).padStart(6)}  ${med(x.sec).toFixed(1).padStart(7)}     ${pc(x.clock / x.n)}      ${pc(x.won / x.n)}   ${pc(x.healed / Math.max(1, x.taken))}`);
 console.log('quests by difficulty (the auto-player\'s takes): ' + [...quests].map(([d, q]) => `${d} ${pc(q.win / q.n)} of ${q.n}`).join(' · '));
+console.log(`squad order (fights with 2+ mercs): ${order.n} · with a Melee merc ${order.melee}, a Melee at the front in ${pc(order.meleeFront / Math.max(1, order.melee))} of them · a Ranged merc at the front in ${pc(order.rangedFront / Math.max(1, order.n))} of all`);

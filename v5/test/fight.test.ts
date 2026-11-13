@@ -11,9 +11,12 @@ import { eventLine } from '../src/cli/screen';
 import type { AbilityMod, FightEvent, FightHit, FightInput, FightMerc, Foe, GameState, Merc, Quest } from '../src/engine/types';
 
 // the mechanics tests read exact foe hits: the foes' form roll (E-0043 r8b) is off here, and tested on its own below
-const FORM = P.fight.formSpread;
-beforeAll(() => { P.fight.formSpread = 0; });
-afterAll(() => { P.fight.formSpread = FORM; });
+// and so is D-0583's place passive (a merc alone fights at the front), tested on its own below
+const FORM = P.fight.formSpread, FRONT = { Melee: P.fight.classes.Melee!.front, Ranged: P.fight.classes.Ranged!.front };
+const placeOff = () => { P.fight.classes.Melee!.front = 0; P.fight.classes.Ranged!.front = 0; };
+const placeOn = () => { P.fight.classes.Melee!.front = FRONT.Melee; P.fight.classes.Ranged!.front = FRONT.Ranged; };
+beforeAll(() => { P.fight.formSpread = 0; placeOff(); });
+afterAll(() => { P.fight.formSpread = FORM; placeOn(); });
 
 // ------------------------------------------------------------ helpers: a bare fighter (base damage 10 a second, no crit) and foes
 
@@ -97,6 +100,49 @@ describe('D-0556 item 2: one attack and one timer per unit', () => {
     for (const f of firsts) { expect(f).toBeGreaterThan(0); expect(f).toBeLessThanOrEqual(3 * P.fight.opening + P.fight.dt); } // D-0575: within the timer × opening
     expect(new Set(firsts).size).toBeGreaterThan(1);
     for (const id of ['x', 'y']) { const at = acts(r2.events, id).map(h => h.at); for (let i = 1; i < at.length; i++) expect(at[i]! - at[i - 1]!).toBeCloseTo(3, 5); }
+  });
+});
+
+describe('D-0583: the class passives by place in the squad', () => {
+  beforeAll(placeOn);
+  afterAll(placeOff);
+  const each = (ev: FightEvent[], unit: string) => acts(ev, unit).filter(a => a.kind === 'attack').map(a => ({ at: a.at, amount: a.hits[0]!.amount }));
+  const front = (cls: string) => P.fight.classes[cls]!.front ?? 0;
+
+  it('Melee +10% at the front and −10% behind, Ranged the opposite; Magic, Spirit and the plain hit none', () => {
+    expect([front('Melee'), front('Ranged'), front('Magic'), front('Spirit'), front('plain')]).toEqual([0.1, -0.1, 0, 0, 0]);
+    const mel = fm('m', 'cleaving-strike'), rng = fm('r', 'quick-shots');
+    const ev = (ms: FightMerc[]) => run(fin(ms, [foe('x', 1e7, 0.01)], { retreatAt: 6 })).events;
+    const melFront = ev([mel, rng]), rngFront = ev([rng, mel]);
+    expect(each(melFront, 'm')[0]!.amount).toBeCloseTo(mel.hit * 1.1, 1);
+    expect(each(melFront, 'r')[0]!.amount).toBeCloseTo(rng.hit * 1.1, 1);
+    expect(each(rngFront, 'r')[0]!.amount).toBeCloseTo(rng.hit * 0.9, 1);
+    expect(each(rngFront, 'm')[0]!.amount).toBeCloseTo(mel.hit * 0.9, 1);
+    const mag = fm('g', 'blast'), spi = fm('s', 'mending-strike');
+    for (const [m, ev2] of [[mag, ev([mel, mag])], [spi, ev([mel, spi])], [mag, ev([mag, mel])]] as const) expect(each(ev2, m.id)[0]!.amount, m.id).toBeCloseTo(m.hit, 1);
+  });
+
+  it('alone, a merc is at the front: Melee +10%, Ranged −10%', () => {
+    const alone = (m: FightMerc) => each(run(fin([m], [foe('x', 1e7, 0.01)], { retreatAt: 6 })).events, m.id)[0]!.amount;
+    expect(alone(fm('m', 'guarded-strike'))).toBeCloseTo(fm('m', 'guarded-strike').hit * 1.1, 1);
+    expect(alone(fm('r', 'heavy-shot'))).toBeCloseTo(fm('r', 'heavy-shot').hit * 0.9, 1);
+  });
+
+  it('read at each attack: when the front merc falls, the next one fights at the front', () => {
+    const a = fm('a', 'quick-shots', { hp: 60, maxHp: 60, hit: 0.01 }), b = fm('b', 'cleaving-strike');
+    const r = run(fin([a, b], [foe('x', 1e7, 30)], { retreatAt: 20 }));
+    const down = r.events.find(e => e.t === 'down' && e.unit === 'a')!.at;
+    const before = each(r.events, 'b').filter(x => x.at < down), after = each(r.events, 'b').filter(x => x.at > down);
+    expect(before.length).toBeGreaterThan(0);
+    expect(after.length).toBeGreaterThan(0);
+    for (const x of before) expect(x.amount).toBeCloseTo(b.hit * 0.9, 1);
+    for (const x of after) expect(x.amount).toBeCloseTo(b.hit * 1.1, 1);
+  });
+
+  it('the estimate counts it: the same squad deals more with Melee in front and Ranged behind', () => {
+    const foes = [foe('x', 3000, 2), foe('y', 3000, 2)];
+    const ord = (ms: FightMerc[]) => estimateFight(fin(ms, foes)).seconds;
+    expect(ord([fm('m', 'cleaving-strike'), fm('r', 'quick-shots')])).toBeLessThan(ord([fm('r', 'quick-shots'), fm('m', 'cleaving-strike')]));
   });
 });
 

@@ -8,7 +8,7 @@
 
 import { P, levelRow, levelValue } from '../params';
 import { seedRng, type RngState } from '../rng';
-import { CLASS_RULE, MOVES, typeLabel, type DamageType } from '../data';
+import { CLASS_RULE, MOVES, typeLabel, type BattleSkill, type DamageType } from '../data';
 import type { FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate, Sims } from '../types';
 import { abilityLevel, bestSkill, hasTrait, maxHp, workingLevel } from '../roster';
 import { startHpShare } from '../events/read';
@@ -52,6 +52,17 @@ export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
   };
 }
 
+/** D-0583: a merc's damage change at a place in the squad (the front or behind), as a signed share: Melee +0.1 at the front. */
+export function placeBonus(m: Merc, front: boolean): number {
+  const f = rulesOf(m.battle[0]?.move ?? 'plain').front ?? 0;
+  return front ? f : -f;
+}
+/** D-0583: the place passive in plain words for the class rule line ('' for a class without one). */
+export function placeRule(cls: BattleSkill): string {
+  const f = P.fight.classes[cls]?.front ?? 0, a = Math.round(Math.abs(f) * 100);
+  return !f ? '' : `${f > 0 ? '+' : '−'}${a}% damage at the front, ${f > 0 ? '−' : '+'}${a}% behind`;
+}
+
 /** A merc's fighter card as both UIs show it (D-0556 item 13: class, move with its rule in plain words, mods, style, weapon, type). */
 export interface FighterView {
   cls: string; classRule: string; move: string; moveName: string; moveRule: string; mods: string[]; style: string; weapon: string;
@@ -60,7 +71,7 @@ export interface FighterView {
 export function fighterView(s: GameState, m: Merc): FighterView {
   const fm = fightMerc(s, m, maxHp(m)), b = m.battle[0];
   return {
-    cls: b?.skill ?? 'No combat skill', classRule: b ? CLASS_RULE[b.skill] : `hits plainly with ${fm.skill}`, move: fm.move, moveName: fm.moveName,
+    cls: b?.skill ?? 'No combat skill', classRule: b ? [CLASS_RULE[b.skill], placeRule(b.skill)].filter(Boolean).join('; ') : `hits plainly with ${fm.skill}`, move: fm.move, moveName: fm.moveName,
     moveRule: MOVES[fm.move]?.rule ?? '', mods: fm.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)), style: b?.style ?? '', weapon: b?.weapon ?? '',
     type: typeLabel(fm.type), skill: fm.skill, level: fm.level, hit: fm.hit, cooldown: fm.cooldown, dodge: fm.dodge, damageTaken: fm.damageTaken, crit: fm.crit,
   };
@@ -137,6 +148,7 @@ export function estimateFight(input: FightInput): FightEstimate {
   const cutBack = mods.has('Evasive') && backHits > 0 ? Math.min(1, 1 / backHits) * F.evasiveCut : 0;
   const dpsAt = (seconds: number, who?: Set<FightMerc>, alive = avgAlive): number => all.reduce((sum, { m, R, has }) => {
     if (who && !who.has(m)) return sum;
+    const lead = who ? mercs.find(x => who.has(x)) : mercs[0]; // D-0583: the front of those still standing
     const early = Math.min(1, M.chargeSeconds / Math.max(1, seconds));
     let mult = 1 + (has('Potent') ? M.potent : 0) + (m.mods.some(y => y.mod === 'to') ? M.convert : 0) + (has('Heavy') ? M.heavyDmg : 0)
       + (has('Charging') ? M.charging * early : 0) + (has('Slow Start') ? M.slowStart * (1 - 2 * early) : 0)
@@ -147,7 +159,7 @@ export function estimateFight(input: FightInput): FightEstimate {
     const splash = has('Cleaving') ? M.cleaving * Math.max(0, alive - 1 - (R.all ? alive - 1 : R.two ? 1 : 0)) : 0;
     const sure = !!R.sure || has('Accurate');
     const counter = R.counter && m === mercs[0] ? R.counter * m.cooldown * foeRate : 0; // Counter Strike: a share of its hit each time it is hit in front
-    const rate = (m.hit / m.cooldown) * (1 + rallyOf(m)) * mult * typeMult(m.type);
+    const rate = (m.hit / m.cooldown) * (1 + rallyOf(m)) * mult * typeMult(m.type) * (1 + (R.front ? (m === lead ? R.front : -R.front) : 0));
     return sum + rate * ((1 + counter) * (sure ? 1 : 1 - cutFront) + back * (sure ? 1 : 1 - cutBack) + splash);
   }, 0);
   // Regenerating: a hurt foe heals 3%/s of its max HP unless it cannot heal (Withering Blast, Wounding); the hurt ones are the

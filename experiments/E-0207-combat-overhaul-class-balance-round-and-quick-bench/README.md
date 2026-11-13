@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: With D-0556's classes built (D-0561), where do the toy's starting prices land on D-0561's lines (class parity, each trait's class edge, fight length, the clock, the healers' give-back), and does one tuning round keep the quick bench near main?
 verdict: One round lands every line but the boss length: one-class squads within 9 to 10 points, each trait's class visibly ahead, normal fights 18 to 21 s and the clock reached by 2% of no-Spirit fights, one healer giving back about a quarter; the quick bench passes every line and runs near main, a little richer (more hard quests taken and won). Boss fights run 20 to 25 s, short of 25 to 35, because a boss fight's foe totals equal a normal one's.
-decisions: [D-0556, D-0561, D-0575]
+decisions: [D-0556, D-0561, D-0575, D-0582, D-0583]
 commit: code/combat-overhaul (final bench at 2c7255f4)
 ---
 
@@ -332,6 +332,113 @@ The diagnosis: one seconds number was left unscaled, the opening. A merc's first
 | stalls, pass lines | longest 1 wk; all pass | longest 1 wk; all pass | longest 0 wk; all pass | longest 1 wk; all pass |
 
 Against the coordinator's lines: hard quests won within 10 points of main's (90 against 96, 87 against 93): met; first rung by week 4, no stall, pass lines: met; board odds weeks 41-80 within about 10 points: easy and hard met (95 / 51 against 94 / 38 is 13 over on hard), medium 9 over; quest gold weeks 31-60 within about 15%: missed, now richer (+39% on 2 x 60, +38% on 1 x 120), and weeks 1-30 too (304 against 199). The auto-player takes about twice main's hard quests (49 against 24) and wins them, so the gold runs high; the steep step from 3.0 (−31%) to 2.8 (+29%) and 2.9 (+39%; the two read alike within the bench's noise) says the gold is not a clean function of the foes' hits here. The two allowed steps are used; left at 2.9 and not tuned further. Spirit squads fell out of use in auto-play (one-Spirit normal fights 64 of 502, were 224 of 461) and give back 4 to 5% (were 9 to 12%): with less damage taken a Spirit's slot is worth less to the auto-player's odds search.
+
+## Pre-playtest pass (D-0582, with D-0583's place passive)
+
+D-0582's three items in order, with the designer's D-0583 (Melee +10% damage at the front and −10% behind, Ranged the opposite) built in before the foe hits. Built on `code/balance-pass`, AI off. The scripts as above, with three small flags: `balance.ts --moves` (each move as three of it on the plain fight; a Spirit move as the third of two Melee) and `--place` (Melee in front of two Ranged, and the reverse), a `Melee + 2 Spirit` cell on the parity line, `solo.ts --only <moves>`, and a squad-order count in `games.ts`. `balance.ts` mixed squads put Melee first (Melee, Ranged, Magic or Spirit). Raw: `raw/pre-playtest-*.txt`.
+
+| number | before | after | why |
+|---|---|---|---|
+| Mending `heal`, Soothing `regrow`, Warding `ward`, Rallying `rally` | 0.15, 0.0675, 0.225, 0.16 | 0.2, 0.09, 0.3, 0.2 | D-0582 item 1 (× 4/3): a Mending heal 5.8% → 7.7% of an equal-level merc's HP |
+| Staggering Blast, Withering Blast %/s | 52, 60 | 85, 90 | the range's edges; the solo line is not met inside the range |
+| Guarded Strike %/s | 135 | 140 | the solo clock 16% → 15% at 1.5★ (before the passive) |
+| Furious Strike %/s, Magic class %/s | 130, 110 | kept | Furious Strike already met the solo line (12%); at Magic 110 three Magic already sit 8 points over three Melee (115: 10, 120: 12) |
+| `P.fight.classes.<class>.front` (new, D-0583) | none | Melee 0.1, Ranged −0.1 | the designer's passive |
+| `foeHitScale` | 2.9 | 3.0 | games.ts and the two bench runs (below) |
+| `estimateCal` | E-0207's 2.8 fit | refit at 3.0 with the passive: squad 1 [1.15, 1.17], squad 2 [1.09, 1.15], squad 3 [1.1, 1.41]; Swarm [0.97, 0.93], Single target [0.99, 1.03], Evasive [1.07, 0.96], Thorns [1, 0.91], Regenerating [1.07, 0.98] | the fit read 0.98 to 1.05 before, 0.99 to 1 after |
+
+Tuning rounds for item 2 (`solo.ts` at 1.5★, the clock / won): round 1 Staggering Blast 75, Withering Blast 80, Guarded Strike 145: 26% / 85%, 21% / 89%, 14% / 98%. Round 2: 80 / 85 / 140 (Magic 115): 24% / 87%, 19% / 90%, 15% / 98%; 85 / 90 / 140 (Magic 120): 23% / 88%, 19% / 91%, 15% / 98%. Round 3 (`balance.ts`): Magic 110, 115, 120 with 85 / 90 / 140: three Magic 67, 69, 71% against three Melee's 59% (L12: 85, 88, 90 against 79). The Magic moves alone run long in boss fights (boss s 31 and 26 at 1.5★ against a 40 s clock), so their pct does not bring the clock share under 15%.
+
+**Class parity** (`balance.ts --runs 300`, one plain three-foe fight; before = E-0207's final at hits 2.9; then items 1 and 2 at 2.9; then the passive at 2.9; final = everything at hits 3.0):
+
+| merc L5, foes L9 | Melee | Ranged | Magic | 2 Melee + Spirit | Melee + 2 Spirit | Melee, Ranged, Ranged | Ranged, Ranged, Melee |
+|---|---|---|---|---|---|---|---|
+| before | 59% | 52% | 46% | 54% | 41% | | |
+| items 1, 2 | 59% | 52% | 67% | 61% | 45% | 65% | 45% |
+| + passive | 60% | 54% | 67% | 63% | 48% | 73% | 39% |
+| final (hits 3.0) | 58% | 50% | 63% | 59% | 45% | 69% | 38% |
+
+| merc L12, foes L15 | Melee | Ranged | Magic | 2 Melee + Spirit | Melee + 2 Spirit | Melee, Ranged, Ranged | Ranged, Ranged, Melee |
+|---|---|---|---|---|---|---|---|
+| before | 79% | 73% | 62% | 74% | 58% | | |
+| items 1, 2 | 79% | 73% | 85% | 77% | 62% | 83% | 63% |
+| + passive | 80% | 74% | 85% | 80% | 65% | 89% | 58% |
+| final (hits 3.0) | 76% | 68% | 79% | 76% | 62% | 87% | 53% |
+
+The passive: three Melee +1 point, three Ranged +1 to 2; Melee in front of two Ranged +8 / +6 points, the reverse −6 / −5 (the gap between the two orders 20 → 34 points at L5, 20 → 31 at L12). Spirit's help alone (items 1 at 2.9): 2 Melee + Spirit 54 → 61% (L12 74 → 77), Melee + 2 Spirit 41 → 45% (58 → 62).
+
+**Each move** (three of it; a Spirit move as the third of two Melee), merc L5 foes L9, before → final:
+
+| class | moves |
+|---|---|
+| Melee | Guarded 70 → 68, Cleaving 61 → 55, Quick Strikes 61 → 57, Counter 47 → 45, Furious 59 → 57 |
+| Ranged | Quick Shots 67 → 64, Heavy Shot 53 → 63, Double Shot 49 → 44, Finishing Shot 42 → 41, Staggering Shot 47 → 44 |
+| Magic | Blast 72 → 69, Staggering Blast 25 → 67, Quick Blasts 74 → 70, Withering Blast 17 → 39 |
+| Spirit | Mending 62 → 68, Soothing 50 → 53, Warding 73 → 80, Rallying 40 → 42 |
+
+At L12 foes L15, final: Melee 91 / 73 / 77 / 62 / 78, Ranged 82 / 75 / 62 / 56 / 65, Magic 90 / 87 / 90 / 61, Spirit 84 / 71 / 94 / 60 (before: Melee 93 / 78 / 84 / 64 / 79, Ranged 89 / 85 / 64 / 59 / 65, Magic 94 / 41 / 94 / 35, Spirit 81 / 68 / 89 / 60).
+
+**Each trait**, merc L5 foes L9, before → final:
+
+| | Melee | Ranged | Magic | 2M+S |
+|---|---|---|---|---|
+| plain (3 foes) | 59 → 58% | 52 → 50% | 46 → 63% | 54 → 59% |
+| Swarm (5 foes) | 33 → 33% | 26 → 24% | **65 → 80%** | 32 → 34% |
+| Single target (1 foe) | 29 → 29% | **36 → 33%** | 0 → 0% | 29 → 34% |
+| Evasive | 29 → 26% | **52 → 50%** | 14 → 23% | 29 → 34% |
+| Thorns | **20 → 19%** (hurt) | 52 → 50% | 46 → 63% | 25 → 28% |
+| Regenerating | 4 → 3% | 12 → 11% | **30 → 47%** | 12 → 15% |
+| Weak Fire / Resist Physical | 0 → 0% | 0 → 0% | **55 → 71%** | 16 → 20% |
+
+Medium quests at the final numbers: at L5 normal fights 7.9 to 14.7 s, boss 13.6 to 20.1 s; at L12 normal 8.3 to 16.3 s, boss 20.3 to 27.0 s. Healed ÷ taken with one Spirit 34 to 37% (was 28 to 31%), two 74 to 77% (61 to 68%).
+
+**Solo fights in weeks 1 to 8** (`solo.ts`), before (E-0207's final) → final, the changed or moved rows:
+
+| move | ★ | mean s | reach the clock | won |
+|---|---|---|---|---|
+| Guarded Strike | 4.5 / 1.5 | 20.9 → 18.8 / 23.5 → 21.3 | 13 → 9% / 16 → 12% | 98 / 98% |
+| Furious Strike | 4.5 / 1.5 | 19.5 → 18.1 / 21.7 → 20.1 | 10 → 8% / 12 → 10% | 98 / 98% |
+| Cleaving Strike | 4.5 / 1.5 | 18.0 → 16.6 / 19.8 → 18.2 | 8 → 6% / 9 → 8% | 98 / 97 → 98% |
+| Staggering Shot | 4.5 / 1.5 | 16.1 → 17.7 / 18.8 → 20.8 | 3 → 5% / 5 → 9% | 99 → 98% / 98% |
+| Heavy Shot | 4.5 / 1.5 | 15.1 → 15.7 / 16.0 → 17.2 | 1 → 2% / 3 → 5% | 99 / 98% |
+| Blast | 4.5 / 1.5 | 13.8 → 13.7 / 17.3 → 17.3 | 7 → 7% / 15 → 15% | 96 / 93% |
+| Staggering Blast | 4.5 / 1.5 | 25.7 → 17.4 / 30.6 → 21.6 | 25 → 14% / 40 → 23% | 85 → 94% / 75 → 88% |
+| Withering Blast | 4.5 / 1.5 | 21.0 → 15.6 / 24.8 → 19.0 | 18 → 10% / 25 → 19% | 90 → 95% / 82 → 91% |
+| Improvised Strike | both | 30.1 → 29.9 | 34 → 34% | 90% |
+
+Every other Ranged row moves up 0 to 1 point on the clock (a Ranged merc alone fights at the front, −10%), every other Melee row 0 to 1 point down (+10%); every row still wins 97% or more. With the passive, Guarded Strike at 135 would also meet the line (13% at 1.5★); kept at 140 (the coordinator: adjust only where a line now misses).
+
+**Auto-played games** (`games.ts`, seeds 1-4 x 60):
+
+| | before (hits 2.9) | items 1, 2 at 2.9 | + passive, 2.9 | + passive, 2.95 | + passive, 3.0 | final: 3.0, cal refit |
+|---|---|---|---|---|---|---|
+| normal fights, mean (no Spirit / 1 Spirit) | 12.7 s (12.2 / 15.5) | 14.7 s (12.8 / 16.3) | 13.1 s (12.1 / 13.8) | 11.8 s (10.3 / 13.7) | 11.7 s (10.9 / 14.0) | **11.8 s** (10.9 / 14.2) |
+| boss fights, mean (no Spirit / 1 Spirit) | 20.3 s (19.3 / 25.5) | 22.4 s (19.0 / 25.2) | 20.0 s (18.7 / 20.6) | 18.8 s (16.5 / 21.6) | 18.3 s (17.8 / 19.8) | **18.9 s** (17.9 / 21.7) |
+| clock reached, normal / boss | 0% / 3% | 1% / 5% | 0% / 2% | 0% / 2% | 0% / 2% | 0% / 2% |
+| one Spirit gives back, normal / boss | 5% / 4% | 29% / 22% | 36% / 31% | 17% / 18% | 7% / 6% | 13% / 11% |
+| normal fights with one Spirit | 64 of 502 | 169 of 499 | 274 of 500 | 161 of 497 | 102 of 471 | 107 of 471 |
+| quests won, easy / medium / hard (taken) | 98 / 94 / 93% (48 / 117 / 74) | 96 / 92 / 87% (46 / 123 / 70) | 98 / 94 / 89% (51 / 114 / 74) | 100 / 92 / 91% (44 / 114 / 76) | 97 / 95 / 95% (60 / 116 / 60) | **98 / 93 / 92%** (57 / 114 / 62) |
+
+Squad order at 2.9 and at the final numbers: in every auto-played fight with a Melee merc and two or more mercs, a Melee merc held the front (467 and 279 fights); a Ranged merc held the front in 3% and 7% of all multi-merc fights. At 2.9 every games.ts line is met; 2.95 and 3.0 run a little short (normal fights 11.8 s against the 12 s floor, boss 18.8 to 18.9 s against 19 s). Harder hits make the auto-player field fewer Spirits (274 → 107 one-Spirit normal fights), which shortens the fights, so the lengths fall as the hits rise.
+
+**Quick bench against main 694d104a** (`bench --quick`; main's numbers from the tables above; raw `raw/pre-playtest-bench-2.9.txt`, `raw/pre-playtest-bench-3.0.txt`):
+
+| | main 694d104a | hits 2.9 | final: hits 3.0, cal refit |
+|---|---|---|---|
+| first rung (seeds 1, 2) | wk 2, wk 2 | wk 3, wk 2 | wk 3, wk 2 |
+| rungs at 60 (2 x 60) | 15, 29 | 32, 30 | 31, 18 |
+| rungs at 120 (1 x 120) | 35 | 46 | 39 |
+| quest gold a week wk 1-30 / 31-60 (2 x 60) | 199 / 546 | 339 / 770 (+41%) | 228 / **641 (+17%)** |
+| quest gold a week wk 31-60 / 91-120 (1 x 120) | 453 / 673 | 891 (+97%) / 1244 | **774 (+71%)** / 991 |
+| hard quests: taken, won (2 x 60 / 1 x 120) | 24 96% / 27 93% | 51 92% / 55 95% | 42 **93%** / 35 **100%** |
+| medium won (2 x 60 / 1 x 120) | 90% / 87% | 95% / 96% | 92% / 98% |
+| board odds wk 41-80, 2 x 60 (easy / medium / hard) | 94 / 79 / 38% | 96 / 87 / 35% | 95 / 81 / 43% |
+| deaths per 100 weeks (2 x 60 / 1 x 120) | 0.8 / 0 | 0 / 0 | 1.7 / 1.7 |
+| stalls, pass lines | longest 1 wk; all pass | longest 1 wk; all pass | longest 0 wk; all pass |
+
+Against D-0582's lines at the final numbers: hard quests won within 10 points of main's (93 against 96, 100 against 93): met; first rung by week 4 (week 3 and 2), no stall, every pass line: met; quest gold weeks 31-60 within 20% of main's: met on 2 x 60 (641 against 546, +17%), missed on 1 x 120 (774 against 453, +71%). At 2.9 both gold lines missed (+41%, +97%). The 1 x 120 run is seed 1 alone (main's seed 1 read 453, its seed 2 about 640), so it swings with one seed's ladder. The two bench runs are used; 3.0 is kept as the one nearer in quest gold.
+
+Checks: typecheck, the full suite, the WP golden regenerated once for both changes. Its first differences: seed 1 and seed 5 at week 1's resolve (the auto-player takes a different week-1 quest: with the place passive the founder's odds move, seed 1 took a three-fight quest instead of a four-fight one, gold at the week's end 100 against 194), seed 4 at week 2, seeds 3 and 6 at week 4, seed 2 at week 5; all at a quest choice or result. One test fixture moved (`ui-ai.test.ts`: seed 7's week-9 research screen listed no buy; week 11 does).
 
 ## Verdict
 
