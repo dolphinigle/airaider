@@ -36,11 +36,13 @@ def cyan(rgb):
 
 meta = {}
 JOBS = []; SRC = {}
-for pre, lay in [('r3', '3a'), ('r3b', '3b'), ('r3c', '3c')]:  # 3a 2048x1536 narrow splash, 3b 2560x1536, 3c 2048x1024
+for pre, lay in [('r3', '3a'), ('r3b', '3b'), ('r3c', '3c'), ('r3d', '3d')]:  # 3d 3072x1024, square splash box + 2 sprite rows  # 3a 2048x1536 narrow splash, 3b 2560x1536, 3c 2048x1024
     for p in sorted(glob.glob(os.path.join(RAW, f'{pre}-one-*.png'))):
         t = os.path.basename(p)[len(pre) + 5:-4]; s, c, q = t.split('-'); JOBS.append((p, f'{s}-{c}-{lay}{q[0]}', s, None))
 for p in sorted(glob.glob(os.path.join(RAW, 'r3-sprites-*.png'))):
-    t = os.path.basename(p)[11:-4]; s, c = t.split('-'); JOBS.append((p, f'{s}-{c}-sepl', s, os.path.join(RAW, f'r3-splash-{c}.png')))
+    t = os.path.basename(p)[11:-4].split('-')
+    if len(t) == 2: s, c = t; JOBS.append((p, f'{s}-{c}-sepl', s, os.path.join(RAW, f'r3-splash-{c}.png')))
+    elif t[2] == '1024x1024': s, c = t[:2]; JOBS.append((p, f'{s}-{c}-sql', s, os.path.join(RAW, f'r3-splash-{c}-1024x1024-a.png')))  # two squares
 for p, tag, style, splash_file in JOBS:
     SRC[tag] = os.path.basename(p)
     rgb = np.array(Image.open(p).convert('RGB')); H, W = rgb.shape[:2]

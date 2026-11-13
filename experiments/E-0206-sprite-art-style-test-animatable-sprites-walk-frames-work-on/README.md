@@ -80,10 +80,21 @@ The designer, verbatim: "ok first, are you sure the prompts are the same? becaus
 
 **Size check (designer: "is it because of the size? can you try 1024 x 1024 for the splash art for example?"):** `SIZE=1024x1024 TAG=a|b node gen3.mjs splash <wolf|alch>`, the same splash-only prompt, two draws per merc, 4 calls, $0.033; 1024x1024 low gets 196 image tokens (1024x1536: 158). Result (`samples/control-splash-size-*.jpg`): all four square draws and the 1024x1536 draw share one look, richer than the panel splashes (glossier leather, finer fur and cloth, more ornament, a bigger figure); both square draws differ from the panel in the same way, so the canvas (image tokens per figure) sets the look, not the wording or chance. Squares fill the frame more (the wolf's sword reaches the edge in draw a).
 
+## Round 3d: the square splash (designer, 2026-11-13)
+
+The designer, verbatim: "yeah the square one is EXCELLENT. try these next: using the 1024x1024 generate the spreadsheet, and using one prompt to generate ths epreadsheet and splash together, witht he splash taking a full 1024x1024 and the rest by the sprite (so forexample, can try 3xxx x 1024."
+
+**Setup:** (A) two squares: `SIZE=1024x1024 node gen3.mjs sprites <style> <char>` (the 3-row sprite prompt alone), paired with the square splash draw a; (B) `node gen3.mjs one3072 <style> <char> <low|medium>`: 3072x1024, a square 1024x1024 splash box on the left third, sprites in 2 rows on the right (six narrow, three wide; this shape fits 2 rows). 12 calls, $0.247.
+
+**Result** (`samples/r3d-splash-*.jpg`, `samples/r3-two-squares-*.jpg`):
+- 3072x1024 low gets 103 image tokens for the whole sheet: muddy splashes, an odd red brief on the hi-bit wolf, and box lines on the mini alchemist too faint to cut (8 of 10 boxes found; left uncut).
+- 3072x1024 medium (988 tokens, $0.036) gives decent splashes, but the mini alchemist's splash drifts toward the flatter sprite style: a mild leak, n=1.
+- Two squares: the splash alone keeps the look the designer called excellent; the 1024x1024 sprite sheet gets its own 196 tokens and draws crisp sprites; outfit details stayed close to the splash without a reference. $0.0083 + $0.0115 = $0.020 a merc (about $7.50 for 384).
+
 ## Verdict
 
 Round 1: every style is cheap and consistent enough to make the full roster (384 sheets, about $4.70 at low). Proposed pick: **hi-bit pixel** (adult proportions keep the builds, the pixel grid hides frame drift, cleanup is automatic); runner-up clean flat anime (`flat2`). The designer chooses; no decision until then.
 
 ## Next
 
-Round 3: the format is a boxed one-call sheet (splash box + 3 sprite rows); the designer picks the style, size (2048x1024 or 2560x1536) and quality. Round 2: the format is settled (one call, boxed 6 + 3 cells, two-frame walk, anchors); the style (hi-bit pixel or mini anime) is the designer's. Then: a medium-quality sample of the pick, a foe sheet in the same style, and the fight stage and tiles wired to frame loops.
+Round 3d: two square calls (1024x1024 splash, then a 1024x1024 boxed 3-row sprite sheet) give the best splash at $0.020 a merc; one 3072x1024 call is muddy at low and leaks mildly at medium. Round 3: the format is a boxed one-call sheet (splash box + 3 sprite rows); the designer picks the style, size (2048x1024 or 2560x1536) and quality. Round 2: the format is settled (one call, boxed 6 + 3 cells, two-frame walk, anchors); the style (hi-bit pixel or mini anime) is the designer's. Then: a medium-quality sample of the pick, a foe sheet in the same style, and the fight stage and tiles wired to frame loops.

@@ -7,6 +7,8 @@
 //     (round 3a ran this at 2048x1536 with the splash in the left third, tags r3-one-*; the designer: "the space you provide for the
 //     splash art is way too narrow", so round 3b widens it, tags r3b-one-*)
 //   node gen3.mjs one1024 <hibit|mini> <wolf|alch> <low|medium>   E-0041's 2048x1024: splash box left third (683x1024), sprites right (designer: "why 1536 height instead of the usual 1024?"), tags r3c-one-*
+//   node gen3.mjs one3072 <hibit|mini> <wolf|alch> <low|medium>   3072x1024: a square 1024x1024 splash box on the left, the sprites in 2 rows on the
+//     right (designer: "the splash taking a full 1024x1024 and the rest by the sprite"), tags r3d-one-*
 //   node gen3.mjs splash <wolf|alch>                          E-0041's splash only, low, 1024x1536
 //   node gen3.mjs sprites <hibit|mini> <wolf|alch>            the nine sprite boxes only, low, 1536x1536
 import fs from 'node:fs';
@@ -34,10 +36,8 @@ const useLine = sp => `Use: one character's art sheet for a Japanese anime mobil
 const who = sp => `Subject: ${subject(sp)}. The same character, identical design, drawn ten times. They are a grown adult in their mid-twenties or older, with a mature adult face and adult proportions.${sp.furry === 'scales' ? '\nScales: a fully scaled anthro dragon: the same scales cover the whole body, the chest, belly, arms, hands and legs included, with scaled, clawed hands and a thick dragon tail; the skin never shows.' : ''}`;
 const splashLine = (sp, where) => `${where}: the whole body from head to feet inside the panel, ${splashSize(sp.posture)}, seen from a full-body distance with the camera near chest height and a clear band of empty background above the head and below the feet, the face fully visible and turned toward the viewer, the splash showing only the character, what they hold and their effects on the plain background; ${sp.poses.splash}.`;
 const BOX = 'outlined with a thin solid cyan (#00FFFF) line, plain magenta inside';
-const sprites = sp => `Sprite boxes: 3 rows of equal height. Top row: four narrow boxes. Middle row: two narrow boxes, then one wide box as wide as two narrow ones. Bottom row: two wide boxes.
-Top row, left to right: 1 idle, full body in three-quarter view facing right, ${sp.poses.idle}; 2 walk frame A, mid-stride walking to the right, the left leg forward and the right leg back; 3 walk frame B, mid-stride walking to the right, the right leg forward and the left leg back; 4 hurt by a blow from the right, ${sp.poses.hurt}, clothes torn and scuffed in this pose only (${hurtTears(sp.gender, sp.furry)}).
-Middle row, left to right: 5 celebrate, ${sp.poses.cheer}; 6 attack wind-up, the moment before the blow of the attack in box 7, weapon or arm drawn back; 7 (wide) attack to the right, ${sp.poses.attack}.
-Bottom row, left to right: 8 (wide) at their trade, frame A, the start of the motion: ${sp.poses.work}; 9 (wide) the same trade, frame B, the end of the motion, the same scene.
+const sprites = (sp, two) => `${two ? 'Sprite boxes: 2 rows of equal height. Top row: six narrow boxes. Bottom row: three wide boxes, each as wide as two narrow ones.' : 'Sprite boxes: 3 rows of equal height. Top row: four narrow boxes. Middle row: two narrow boxes, then one wide box as wide as two narrow ones. Bottom row: two wide boxes.'}
+Top row, left to right: 1 idle, full body in three-quarter view facing right, ${sp.poses.idle}; 2 walk frame A, mid-stride walking to the right, the left leg forward and the right leg back; 3 walk frame B, mid-stride walking to the right, the right leg forward and the left leg back; 4 hurt by a blow from the right, ${sp.poses.hurt}, clothes torn and scuffed in this pose only (${hurtTears(sp.gender, sp.furry)})${two ? '' : '.\nMiddle row, left to right:'}${two ? ';' : ''} 5 celebrate, ${sp.poses.cheer}; 6 attack wind-up, the moment before the blow of the attack in box 7, weapon or arm drawn back${two ? '.\nBottom row, left to right:' : ';'} 7 (wide) attack to the right, ${sp.poses.attack}${two ? ';' : '.\nBottom row, left to right:'} 8 (wide) at their trade, frame A, the start of the motion: ${sp.poses.work}; 9 (wide) the same trade, frame B, the end of the motion, the same scene.
 Walk A and B, the wind-up and the attack, and work A and B are animation frames: the same character at the same size, the body in the same spot inside its box, only the limbs, weapon and tool moving. In the wide boxes the character stands in the left half and the reach, tool, prop or effect fills the right half.
 All nine sprites face right, toward the enemy side, unless the pose says otherwise, and share one scale, each standing on a ground line just above the bottom of its box, the standing height about 75% of the box height. Every box is self-contained: the character and everything in their pose fit whole inside that one box; nothing touches or crosses a box line; for example, a long spell or weapon effect is drawn short, a burst just leaving the hand or weapon.
 Every sprite shows the whole body, head to feet. Every drawing of the character has exactly two arms and two legs. Any other person in a pose (a patient, a customer, a rival) is drawn as a plain dark silhouette. In every pose except hurt, the clothes are whole and undamaged.`;
@@ -59,9 +59,9 @@ ${SPRITE[st]}
 ${BG}`;
   return `${useLine(sp)} a full-body splash plus nine in-battle and at-work sprites for a side-view auto-battler and a colony base.
 ${who(sp)}
-Layout: the whole image is divided into ten boxes that fill it edge to edge, each ${BOX}, separated by thin magenta gaps. ${mode === 'one1024' ? 'The left third of the image is one tall box holding the splash; the right two thirds hold the nine sprite boxes.' : 'The left two fifths of the image is one tall box holding the splash; the right three fifths hold the nine sprite boxes.'}
-${splashLine(sp, 'Splash (the tall left box)')}
-${sprites(sp)}
+Layout: the whole image is divided into ten boxes that fill it edge to edge, each ${BOX}, separated by thin magenta gaps. ${mode === 'one3072' ? 'The left third of the image is one square box holding the splash; the right two thirds hold the nine sprite boxes.' : mode === 'one1024' ? 'The left third of the image is one tall box holding the splash; the right two thirds hold the nine sprite boxes.' : 'The left two fifths of the image is one tall box holding the splash; the right three fifths hold the nine sprite boxes.'}
+${splashLine(sp, mode === 'one3072' ? 'Splash (the square left box)' : 'Splash (the tall left box)')}
+${sprites(sp, mode === 'one3072')}
 ${STYLE}
 ${RENDER_C}
 ${SPRITE[st]} The splash keeps the style above; the sprites are the same character drawn small in the sprite style.
@@ -70,10 +70,10 @@ ${BG}`;
 
 const args = process.argv.slice(2), mode = args[0];
 let st, ck, q = 'low';
-if (mode === 'one' || mode === 'one1024') [, st, ck, q] = args; else if (mode === 'sprites') [, st, ck] = args; else if (mode === 'splash') [, ck] = args;
-if (!['one', 'one1024', 'splash', 'sprites'].includes(mode) || !SP[ck] || (mode !== 'splash' && !SPRITE[st]) || !['low', 'medium'].includes(q)) { console.error('usage: see header'); process.exit(1); }
-const size = process.env.SIZE || { one1024: '2048x1024', one: '2560x1536', splash: '1024x1536', sprites: '1536x1536' }[mode]; // SIZE overrides (designer: "can you try 1024 x 1024 for the splash art")
-const tag = `${mode === 'one' ? 'r3b' : mode === 'one1024' ? 'r3c' : 'r3'}-${mode === 'one1024' ? 'one' : mode}-${[st, ck, mode.startsWith('one') ? q : null].filter(Boolean).join('-')}${process.env.SIZE ? '-' + process.env.SIZE : ''}${process.env.TAG ? '-' + process.env.TAG : ''}`;
+if (mode === 'one' || mode === 'one1024' || mode === 'one3072') [, st, ck, q] = args; else if (mode === 'sprites') [, st, ck] = args; else if (mode === 'splash') [, ck] = args;
+if (!['one', 'one1024', 'one3072', 'splash', 'sprites'].includes(mode) || !SP[ck] || (mode !== 'splash' && !SPRITE[st]) || !['low', 'medium'].includes(q)) { console.error('usage: see header'); process.exit(1); }
+const size = process.env.SIZE || { one3072: '3072x1024', one1024: '2048x1024', one: '2560x1536', splash: '1024x1536', sprites: '1536x1536' }[mode]; // SIZE overrides (designer: "can you try 1024 x 1024 for the splash art")
+const tag = `${mode === 'one' ? 'r3b' : mode === 'one1024' ? 'r3c' : mode === 'one3072' ? 'r3d' : 'r3'}-${mode.startsWith('one') ? 'one' : mode}-${[st, ck, mode.startsWith('one') ? q : null].filter(Boolean).join('-')}${process.env.SIZE ? '-' + process.env.SIZE : ''}${process.env.TAG ? '-' + process.env.TAG : ''}`;
 const p = prompt(mode, st, SP[ck]);
 fs.writeFileSync(path.join(here, 'raw', tag + '.txt'), p);
 if (process.env.DRY) { console.log(p); process.exit(0); }

@@ -14,8 +14,9 @@ M = json.load(open(os.path.join(FR, 'meta.json')))
 cost = {}
 for x in json.load(open(os.path.join(HERE, 'cost.json'))):
     if x.get('ok'): cost[x['tag']] = x
-VAR = {'3bl': ('r3b-one-{s}-{c}-low',), '3bm': ('r3b-one-{s}-{c}-medium',), '3cl': ('r3c-one-{s}-{c}-low',), '3cm': ('r3c-one-{s}-{c}-medium',),
-       'sepl': ('r3-splash-{c}', 'r3-sprites-{s}-{c}')}
+VAR = {'3cl': ('r3c-one-{s}-{c}-low',), '3cm': ('r3c-one-{s}-{c}-medium',),
+       'sepl': ('r3-splash-{c}', 'r3-sprites-{s}-{c}'), '3dl': ('r3d-one-{s}-{c}-low',), '3dm': ('r3d-one-{s}-{c}-medium',),
+       'sql': ('r3-splash-{c}-1024x1024-a', 'r3-sprites-{s}-{c}-1024x1024')}
 D = {}
 for t, m in M.items():
     s, c, v = t.split('-')
@@ -24,12 +25,13 @@ for t, m in M.items():
     calls = [cost[k.format(s=s, c=c)] for k in VAR[v]]
     raw = [os.path.join(HERE, 'raw', k.format(s=s, c=c) + '.png') for k in VAR[v]]
     D[t] = dict(m, f=[uri(os.path.join(FR, f'{t}-{i}.{ext}')) for i in range(9)], splash=uri(os.path.join(FR, f'{t}-splash.webp'), h=440),
-                sheets=[uri(p, 'JPEG', q=72, h=600) for p in raw],
+                sheets=[uri(p, 'JPEG', q=70, h=480) for p in raw],
                 cost=round(sum(x['cost'] for x in calls), 4), tokens=[x['out'] for x in calls], sizes=[x['size'] for x in calls])
 OLD = {c: uri(os.path.join(IMG, 'units', d + '-splash.webp'), h=440) for c, d in [('wolf', 'wolfkin-man/two-handed'), ('alch', 'human-woman/alchemy')]}
 A = {'ground': uri(os.path.join(IMG, 'ground.jpg'), 'JPEG', q=80), 'tileWolf': uri(os.path.join(IMG, 'tiles', 'mine-stone.jpg'), 'JPEG', q=85),
      'tileAlch': uri(os.path.join(IMG, 'tiles', 'alchemylab-potion.jpg'), 'JPEG', q=85)}
 CTL = {c: uri(os.path.join(HERE, 'samples', f'control-splash-{c}.jpg'), 'JPEG', q=80) for c in ['wolf', 'alch']}
+CTL.update({'r3d' + c: uri(os.path.join(HERE, 'samples', f'r3d-splash-{c}.jpg'), 'JPEG', q=80) for c in ['wolf', 'alch']})
 CTL.update({'sz' + c: uri(os.path.join(HERE, 'samples', f'control-splash-size-{c}.jpg'), 'JPEG', q=80) for c in ['wolf', 'alch']})
 tpl = open(os.path.join(HERE, 'page3.html')).read()
 out = tpl.replace('/*DATA*/', 'const D=' + json.dumps(D) + ';const OLD=' + json.dumps(OLD) + ';const A=' + json.dumps(A) + ';const CTL=' + json.dumps(CTL) + ';')

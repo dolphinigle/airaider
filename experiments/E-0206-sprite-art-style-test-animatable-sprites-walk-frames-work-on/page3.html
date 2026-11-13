@@ -81,6 +81,13 @@ details[open] summary{margin-bottom:10px}
 </section>
 
 
+
+<section class="ans" aria-label="Square splash round" style="gap:10px">
+  <div class="q">Round 3d: square splash, two ways (2026-11-13)</div>
+  <p>Left to right: the square splash alone (two-call method); one call at 3072×1024 with a square splash box, hi-bit low, hi-bit medium, mini low, mini medium. Image tokens are set per image, not per area: 3072×1024 low gets <b>103</b> for the whole sheet, so its splash comes out muddy. Medium (<b>988</b> tokens, $0.036) is decent, but the mini alchemist's splash drifts toward the sprites' flatter style, a mild leak. <b>Two squares</b> (splash $0.0083 + sprites $0.0115 = <b>$0.020</b> a merc) give the best splash, and the sprite sheet gets its own 196 tokens.</p>
+  <div class="sheet"><img alt="wolf square splash comparison" id="r3d-wolf"><img alt="alchemist square splash comparison" id="r3d-alch"></div>
+</section>
+
 <section class="ans" aria-label="Splash control" style="gap:10px">
   <div class="q">Does the sprite style leak into the splash? (control, same 2048×1024 low)</div>
   <p>Left to right: today's sheet; <b>the identical old prompt run again</b>; E-0041's current prompt (specs rewritten 11-04); my combined hi-bit sheet; my combined mini sheet; the splash alone at 1024×1536. A plain rerun already changes the cape, harness, sword and pose. The combined splashes keep the inked anime style, so <b>no visible leak</b>. The splash alone looks shinier and more painted because one figure gets the whole canvas. One draw per condition: this rules out a strong leak, not a subtle one.</p>
@@ -111,17 +118,18 @@ details[open] summary{margin-bottom:10px}
 
 <section class="foot">
   <div class="eyebrow">Notes</div>
-  <p>Edge touches are counted in code: a frame is flagged when a sizeable part of the figure or its prop reaches its box edge. Most flags here are props drawn across the whole wide box (the alchemist's bench, the wolf's rubble), not weapons cut off. The medium alchemist at 2048×1024 added a dark silhouette bystander in her work frames. E-0041's line "any other person in a pose is a plain dark silhouette" invited it, so that line should go for work frames. Round 3a (2048×1536 with the splash in the left third) is in the record; its splash box was too narrow.</p>
+  <p>Edge touches are counted in code: a frame is flagged when a sizeable part of the figure or its prop reaches its box edge. Most flags here are props drawn across the whole wide box (the alchemist's bench, the wolf's rubble), not weapons cut off. The medium alchemist at 2048×1024 added a dark silhouette bystander in her work frames. E-0041's line "any other person in a pose is a plain dark silhouette" invited it, so that line should go for work frames. Rounds 3a (2048×1536, splash in the left third, too narrow) and 3b (2560×1536) are in the record; they were left off this page to keep it under the size limit.</p>
 </section>
 </div>
 <script>
 /*DATA*/
 
 const VARS=[
+ {v:'sql',name:'Two squares · low',note:'A 1024×1024 splash alone (196 image tokens), then a 1024×1024 sprite sheet alone (196 tokens) in three rows. The best splash. The sprite call can\'t see the splash, so small outfit details can drift.'},
+ {v:'3dm',name:'3072×1024 · medium (square splash box)',note:'One call: a full 1024×1024 splash box on the left, the sprites in two rows on the right.'},
+ {v:'3dl',name:'3072×1024 · low (square splash box)',note:'The same at low: only 103 image tokens for the whole sheet, so the splash comes out muddy. The mini alchemist\'s box lines were too faint to cut, so mini shows no plate here.'},
  {v:'3cl',name:'2048×1024 · low',note:'E-0041\'s usual size and splash panel (683×1024). The cheapest one-call sheet.'},
  {v:'3cm',name:'2048×1024 · medium',note:'The same layout at medium: sharper lines, about 4× the cost.'},
- {v:'3bl',name:'2560×1536 · low',note:'A wider splash box (1024×1536) and bigger sprite boxes.'},
- {v:'3bm',name:'2560×1536 · medium',note:'The biggest and sharpest; the most expensive.'},
  {v:'sepl',name:'Two prompts · low',note:'A 1024×1536 splash, then a separate 1536×1536 sprite sheet that cannot see the splash.'},
 ];
 const CH=['wolf','alch'],LBL=['idle','walk A','walk B','hurt','cheer','wind-up','strike','work A','work B'];
@@ -180,7 +188,7 @@ document.querySelectorAll('.seg').forEach(g=>{const k=g.dataset.k;
     if(String(st[k])===b.dataset.v){g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true')}
     b.addEventListener('click',()=>{st[k]=k==='speed'?+b.dataset.v:b.dataset.v;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
       try{localStorage.setItem('sst3',JSON.stringify(st))}catch(e){}layout()})})});
-document.getElementById('ctl-wolf').src=CTL.wolf;document.getElementById('sz-wolf').src=CTL.szwolf;document.getElementById('sz-alch').src=CTL.szalch;document.getElementById('ctl-alch').src=CTL.alch;
+document.getElementById('r3d-wolf').src=CTL.r3dwolf;document.getElementById('r3d-alch').src=CTL.r3dalch;document.getElementById('ctl-wolf').src=CTL.wolf;document.getElementById('sz-wolf').src=CTL.szwolf;document.getElementById('sz-alch').src=CTL.szalch;document.getElementById('ctl-alch').src=CTL.alch;
 build();requestAnimationFrame(frame);
 
 </script>
