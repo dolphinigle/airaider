@@ -98,12 +98,12 @@ Mod count odds by star (sketch): 1★ 0/1 at 50/50; 1½★ 0/1/2 at 20/65/15; 2�
 
 ## Styles
 
-- **The style is flavour, no rule** (D-0556 item 13c, version 4): the engine deals three from the class's list, the AI picks one and names the exact weapon or school in a few words.
-  - Melee: Two-handed, Polearm, Weapon and shield, Dual wield, Single weapon, Unarmed, Berserk, Natural weapons, Unorthodox.
-  - Ranged: Bow, Crossbow, Throwing, Sling, Firearm, Unorthodox.
-  - Magic: Fire, Frost, Lightning, Dark, Elemental, Blood, Ancient blood, Unorthodox.
-  - Spirit: Fae, Holy, Nature, Faith, Animal companion, Unorthodox.
-- **A Magic merc's style deal carries its element** (D-0562, replacing D-0561 item 5): the engine deals two of Fire, Frost, Lightning, Dark; the styles are those two elements' own plus one of Elemental, Blood, Ancient blood, Unorthodox. The fight call picks the style and the element: a style named for an element sets it, another style takes the AI's element; with the AI off (and until the call lands) the first element dealt stands.
+- **The style is flavour, no rule** (D-0556 item 13c, version 4; lists D-0576): the engine deals three from the class's list, the AI picks one and names the exact weapon or school in a few words.
+  - Melee: Two-handed heavy, Two-handed graceful, Polearm, Weapon and shield, Dual wield, Single weapon, Unarmed, Natural weapons, Unorthodox.
+  - Ranged: Bow, Crossbow, Throwing, Firearm, Unorthodox.
+  - Magic: Fire, Frost, Lightning, Dark, Elemental, Blood, Unorthodox.
+  - Spirit: Fae, Holy, Nature, Faith, Draconic, Animal companion, Unorthodox.
+- **A Magic merc's style deal carries its element** (D-0562, replacing D-0561 item 5): the engine deals two of Fire, Frost, Lightning, Dark; the styles are those two elements' own plus one of Elemental, Blood, Unorthodox (D-0576). The fight call picks the style and the element: a style named for an element sets it, another style takes the AI's element; with the AI off (and until the call lands) the first element dealt stands.
 - **A background's old battle skill** that is now a style (a Monk's Unarmed, a Knight's Weapon and shield) is put in the deal (D-0561 item 2).
 - **Art:** a style keeps its old skill's sheets where they exist; the rest fall back to one picture per class ([mercs.md](mercs.md), D-0561 item 13).
 

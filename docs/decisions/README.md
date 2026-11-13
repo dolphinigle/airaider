@@ -555,4 +555,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0573](D-0573-unit-art-faces-three-quarter-view-stays-the-base-but-each-fa.md) | Unit art faces: three-quarter view stays the base, but each face's head and shoulders may move with its expression; amends D-0565 | accepted | designer | 2026-11-13 |
 | [D-0574](D-0574-the-four-element-workshops-merge-into-one-magic-building-the.md) | The four element workshops merge into one Magic building; the Shrine is Spirit's | accepted | designer | 2026-11-13 |
 | [D-0575](D-0575-fights-run-at-two-thirds-of-their-length-everything-hits-har.md) | Fights run at two thirds of their length: everything hits harder | accepted | designer | 2026-11-13 |
+| [D-0576](D-0576-fight-styles-two-handed-splits-into-heavy-and-graceful-berse.md) | Fight styles: Two-handed splits into heavy and graceful; Berserk, Sling and Ancient blood go; Spirit gains Draconic | accepted | designer | 2026-11-13 |
 <!-- index:end -->
