@@ -334,7 +334,7 @@ describe('views/levelUpPreview and roster/attrEffects: the merc card\'s previews
     const m = clone(s0.roster.mercs[0]!);
     for (const a of ['STR', 'DEX', 'CON', 'INT', 'CHA'] as const) {
       m.attrs[a] = 120 - (attrTenths(m, a) - m.attrs[a]); // reads 12.0
-      const e = attrEffects(m, a), per = { STR: P.fight.attrDamage, DEX: P.fight.attrCooldown, CON: P.fight.attrHp, INT: P.roster.intSkill, CHA: P.quest.chaGold }[a];
+      const e = attrEffects(m, a), per = { STR: 0, DEX: 0, CON: P.fight.attrHp, INT: P.roster.intSkill, CHA: P.quest.chaGold }[a];
       expect(e.own).toBeCloseTo(per * 2);
       expect(e.skills).toBeCloseTo(P.roster.skillAttr * 2);
     }

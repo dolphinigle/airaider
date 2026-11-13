@@ -13,8 +13,9 @@ import { PROVIDERS, isProvider } from '../src/ai/providers';
 import type { AiPrompt, Transport } from '../src/ai/types';
 import { sampleKey, sampleRequests } from '../src/cli/ai';
 import { autoPick } from '../src/cli/policy';
-import { checkReply, weakRequest } from '../src/engine/text';
-import { ABILITIES } from '../src/engine/data';
+import { abilitiesRequest, checkReply, plainRequest } from '../src/engine/text';
+import { MOVES } from '../src/engine/data';
+import { newMerc } from '../src/engine/roster';
 
 type Sc = { type?: string; enum?: string[]; items?: Sc; maxItems?: number; properties?: Record<string, Sc> };
 const NAMES = ['Brann', 'Corla', 'Dessa', 'Edrin', 'Fask', 'Gorm', 'Hilde', 'Ivo', 'Jessa', 'Korrin', 'Lusk', 'Mareth', 'Nyla', 'Osk', 'Pell'];
@@ -22,7 +23,7 @@ let nameAt = 0;
 const TEXT: Record<string, () => string> = {
   pass: () => '{m} does the job in a few quiet breaths.', fail: () => "{m} slips and the plan falls apart.",
   name: () => `${NAMES[nameAt++ % NAMES.length]} Vale`, boss: () => 'The Drowned Abbot', title: () => 'Reeds and Bones', hook: () => 'Drive the bone-eaters out of the marsh!',
-  skin: () => 'Hatchets', background: () => 'Eel Trapper', foes: () => ['Mud Crawler', 'Reed Lurker', 'Bog Hound'][nameAt++ % 3]!,
+  weapon: () => 'notched war axe', background: () => 'Eel Trapper', foes: () => ['Mud Crawler', 'Reed Lurker', 'Bog Hound'][nameAt++ % 3]!,
 };
 /** a fake model: walks the prompt's schema; enums take the first (alt: the last) values; strings by field */
 function fakeOut(sc: Sc, key = '', alt = false): unknown {
@@ -61,7 +62,7 @@ describe('requests and prompts (ui-ai.md)', () => {
   it('renders one prompt of each kind, short, with no number and a strict schema', () => {
     for (const seed of [1, 2, 3, 7]) {
       const reqs = sampleRequests(seed);
-      expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['quest', 'run', 'recruit', 'abilities', 'abilities-weak', 'material', 'forge', 'theme', 'report']));
+      expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['quest', 'run', 'recruit', 'abilities', 'abilities-plain', 'material', 'forge', 'theme', 'report']));
       for (const r of reqs) {
         const p: AiPrompt = promptFor(r);
         expect(p.user.replace(/\b[nm]\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node/speaker IDs (n1, m1…) are labels, not game numbers
@@ -136,7 +137,7 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     expect(m.name).not.toBe(m0.name);
     expect(m.backstory).toBe('A cold wind moves through the reeds.');
     expect(s2.rng).toEqual(s.rng); // ui-ai.md checklist 18
-    expect(aiRequests(s2).filter(r => r.kind === 'abilities').length).toBe(2); // D-0331: one per ability, battle skills' and weak ones
+    expect(aiRequests(s2).filter(r => r.kind === 'abilities').length).toBe(1); // D-0561 item 8: one fight call a merc
     // a late reply (the Stranger already hired) lands its text, never its picks
     const hired = clone(s); const u = hired.roster.met.shift()!; hired.roster.mercs.push(u);
     const late = step(hired, { t: 'aiText', id: req.id, out }).state.roster.mercs.find(x => x.id === u.id)!;
@@ -148,7 +149,7 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     let hits = 0;
     for (let seed = 1; seed <= 12; seed++) {
       let s = newGame({ seed });
-      s.roster.tickets.push({ id: 'tx', kind: 'recruit', star: 3, level: 1, leans: [{ group: 'Skill', name: 'Polearm', star: 3, strength: 'guaranteed' }], text: 'Stranger (recruit): a spear on a shoulder', from: 'inn', week: 1 });
+      s.roster.tickets.push({ id: 'tx', kind: 'recruit', star: 3, level: 1, leans: [{ group: 'Skill', name: 'Melee', star: 3, strength: 'guaranteed' }], text: 'Stranger (recruit): a spear on a shoulder', from: 'inn', week: 1 });
       s.screen = { name: 'unknowns' };
       s = step(s, { t: 'reveal', ticket: 'tx' }).state;
       const req = aiRequests(s).find(r => r.kind === 'recruit' && !r.fixed)!;
@@ -160,56 +161,50 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
       const out = { ...(fakeOut(promptFor(req).schema as Sc, '', true) as Record<string, unknown>), work: altWork, battle: [...d.picked.battle] };
       const m = step(s, { t: 'aiText', id: req.id, out }).state.roster.met[0]!;
       expect(m.deal!.picked.work).toEqual(altWork);
-      expect(m.skills.Polearm!.star).toBe(m0.skills.Polearm!.star);
-      const { skin: _s, ...pole } = m.battle.find(b => b.skill === 'Polearm')!, { skin: _s0, ...pole0 } = m0.battle.find(b => b.skill === 'Polearm')!;
-      expect(pole).toEqual(pole0); // its ability, mods and deal; the reply may name its skin (flavor)
+      expect(m.skills.Melee!.star).toBe(m0.skills.Melee!.star);
+      expect(m.battle.find(b => b.skill === 'Melee')).toEqual(m0.battle.find(b => b.skill === 'Melee')); // its move, mods, style and deal
       expect(m.battle.map(b => b.skill).sort()).toEqual(m0.battle.map(b => b.skill).sort());
     }
     expect(hits).toBeGreaterThan(0);
   });
 
-  it('D-0331: a weak ability gets the abilities call on its base skill, no mods; the reply picks from its deal and names it', () => {
-    const s = newGame({ seed: 5 }), idle = s.roster.mercs.find(m => !m.battle.length)!;
-    expect(idle.weak).toHaveLength(2);
-    const rec = aiRequests(s).find(r => r.kind === 'recruit' && r.ref === idle.id)!;
-    const s2 = step(s, { t: 'aiText', id: rec.id, out: sameAnswer(rec) }).state;
-    const m = s2.roster.mercs.find(x => x.id === idle.id)!;
-    const reqs = aiRequests(s2).filter(r => r.kind === 'abilities' && r.ref === m.id);
-    expect(reqs.map(r => r.kind === 'abilities' && r.weak && r.skill)).toEqual(m.weak.map(w => w.base));
-    const wr = reqs[0]!;
-    if (wr.kind !== 'abilities') throw new Error('no weak-ability request');
-    const w = m.weak[0]!, other = m.weak[1]!;
-    expect(wr.take).toBe(0);
-    const p = promptFor(wr);
-    expect(p.user).toContain(`their ${w.base} skill`);
-    expect(Object.keys((p.schema as Sc).properties!)).toEqual(['ability', 'name']);
-    // the deal never holds the other slot's move, and the prompt tells the moves apart
-    expect(w.deal).toHaveLength(3);
-    expect(w.deal).not.toContain(other.ability);
-    expect(new Set(wr.deal.map(d => d.text)).size).toBe(wr.deal.length);
-    // another move from the deal lands with its name
-    const free = w.deal!.find(id => id !== w.ability)!;
-    const s3 = step(s2, { t: 'aiText', id: wr.id, out: { ability: ABILITIES[free]!.name, name: 'Pick Jab' } }).state;
-    const w3 = s3.roster.mercs.find(x => x.id === m.id)!.weak[0]!;
-    expect(w3).toMatchObject({ ability: free, name: 'Pick Jab', base: w.base });
-    expect(s3.rng).toEqual(s.rng);
-    // a pick the other slot took first (its reply landed before this one) is refused: the move stays, the AI's name still lands
-    const s4 = clone(s2), m4 = s4.roster.mercs.find(x => x.id === m.id)!;
-    m4.weak[1]!.ability = free;
-    const w4 = step(s4, { t: 'aiText', id: wr.id, out: { ability: ABILITIES[free]!.name, name: 'Pick Jab' } }).state.roster.mercs.find(x => x.id === m.id)!.weak[0]!;
-    expect(w4).toMatchObject({ ability: w.ability, name: 'Pick Jab' });
-    // and a fresh call on that slot is shown its deal without the move the other slot now holds
-    s4.ai.requests = []; weakRequest(s4, m4, m4.weak[0]!);
-    const re = aiRequests(s4)[0]!;
-    if (re.kind !== 'abilities') throw new Error('no weak-ability request');
-    expect(re.deal.map(d => d.name)).not.toContain(ABILITIES[free]!.name);
+  it('D-0561 item 8: a fighter\'s call picks a style, names the weapon, picks the move and its mods, and names the move', () => {
+    const s = newGame({ seed: 5 });
+    const m = s.roster.mercs.find(x => x.battle.length)!, b = m.battle[0]!;
+    s.ai.requests = [];
+    abilitiesRequest(s, m, b);
+    const r = aiRequests(s)[0]!;
+    if (r.kind !== 'abilities') throw new Error('no fight request');
+    expect(r.styles).toEqual(b.deal!.styles);
+    expect(r.deal.map(d => d.name)).toEqual(b.deal!.moves.map(id => MOVES[id]!.name));
+    for (const d of r.deal) expect(d.text).not.toMatch(/\d/); // the model never sees a number
+    const p = promptFor(r);
+    expect(Object.keys((p.schema as Sc).properties!)).toEqual(['style', 'weapon', 'move', ...(r.take ? ['mods'] : []), 'name']);
+    const move = b.deal!.moves.find(id => id !== b.move) ?? b.move, style = b.deal!.styles.at(-1)!;
+    const mods = [...r.offer.filter(o => !o.startsWith('to ')), ...r.offer.filter(o => o.startsWith('to ')).slice(0, 1)].slice(0, r.take);
+    const out = { style, weapon: 'notched war axe', move: MOVES[move]!.name, ...(r.take ? { mods } : {}), name: 'Bone Splitter' };
+    const s2 = step(s, { t: 'aiText', id: r.id, out }).state, b2 = s2.roster.mercs.find(x => x.id === m.id)!.battle[0]!;
+    expect(b2).toMatchObject({ move, style, weapon: 'notched war axe', name: 'Bone Splitter' });
+    expect(s2.rng).toEqual(s.rng);
+    // a move outside the deal is refused, the rest lands
+    const s3 = step(s, { t: 'aiText', id: r.id, out: { ...out, move: 'Moonbeam' } }).state, b3 = s3.roster.mercs.find(x => x.id === m.id)!.battle[0]!;
+    expect(b3.move).toBe(b.move);
+    expect(b3.weapon).toBe('notched war axe');
   });
-  it('D-0331: every weak slot\'s deal holds its own move and never the other slot\'s', () => {
-    for (let seed = 1; seed <= 60; seed++) for (const m of newGame({ seed }).roster.mercs) for (const w of m.weak) {
-      expect(w.deal).toContain(w.ability);
-      expect(new Set(w.deal).size).toBe(3);
-      for (const o of m.weak) if (o !== w) expect(w.deal).not.toContain(o.ability);
-    }
+
+  it('D-0561 item 8: a merc with no combat skill gets one call: a name for its plain hit, from its best skill', () => {
+    const s = newGame({ seed: 5 });
+    const m = newMerc(s, { battle: 0 });
+    s.roster.mercs.push(m);
+    s.ai.requests = [];
+    plainRequest(s, m);
+    const r = aiRequests(s)[0]!;
+    if (r.kind !== 'abilities' || !r.plain) throw new Error('no plain-hit request');
+    const p = promptFor(r);
+    expect(Object.keys((p.schema as Sc).properties!)).toEqual(['name']);
+    expect(p.user).toContain(`their ${r.skill} skill`);
+    const s2 = step(s, { t: 'aiText', id: r.id, out: { name: 'Pick Jab' } }).state;
+    expect(s2.roster.mercs.find(x => x.id === m.id)!.plainHit).toBe('Pick Jab');
   });
 });
 const clone = <T>(x: T): T => JSON.parse(JSON.stringify(x)) as T;

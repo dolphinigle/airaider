@@ -11,7 +11,7 @@ vi.mock('../src/engine/fight', async orig => ({
     const sc = fight.script.shift() ?? { down: [], won: true };
     return {
       outcome: sc.won ? 'win' : 'wipe', won: sc.won, seconds: 30, events: [],
-      mercs: input.mercs.map(m => ({ id: m.id, hp: sc.down.includes(m.id) ? 0 : Math.max(1, m.hp - 10), downed: sc.down.includes(m.id) })),
+      mercs: input.mercs.map(m => ({ id: m.id, hp: sc.down.includes(m.id) ? 0 : Math.max(1, m.hp - 10), downed: sc.down.includes(m.id), dealt: 0, taken: 10, healed: 0 })),
       skillUse: {},
     };
   },
