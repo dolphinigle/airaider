@@ -812,5 +812,213 @@
     "cost": 0.01983,
     "ms": 20843,
     "ok": true
+  },
+  {
+    "at": "2026-11-13T12:12:30.864Z",
+    "tag": "r4-hibit-wolf-wide",
+    "size": "1024x1024",
+    "quality": "low",
+    "status": 200,
+    "in": 2251,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2251,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1227
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 2447
+    },
+    "out": 196,
+    "cost": 0.02021,
+    "ms": 17820,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T12:12:31.684Z",
+    "tag": "r4-hibit-wolf-narrow",
+    "size": "1024x1024",
+    "quality": "low",
+    "status": 200,
+    "in": 2254,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2254,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1230
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 2450
+    },
+    "out": 196,
+    "cost": 0.02022,
+    "ms": 18653,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T12:12:32.832Z",
+    "tag": "r4-hibit-alch-wide",
+    "size": "1024x1024",
+    "quality": "low",
+    "status": 200,
+    "in": 2190,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2190,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1166
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 2386
+    },
+    "out": 196,
+    "cost": 0.0199,
+    "ms": 19803,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T12:12:33.122Z",
+    "tag": "r4-hibit-alch-narrow",
+    "size": "1024x1024",
+    "quality": "low",
+    "status": 200,
+    "in": 2193,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2193,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1169
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 2389
+    },
+    "out": 196,
+    "cost": 0.01992,
+    "ms": 20064,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T12:12:48.707Z",
+    "tag": "r4-mini-wolf-wide",
+    "size": "1024x1024",
+    "quality": "low",
+    "status": 200,
+    "in": 2279,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2279,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1255
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 2475
+    },
+    "out": 196,
+    "cost": 0.02035,
+    "ms": 17788,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T12:12:49.753Z",
+    "tag": "r4-mini-wolf-narrow",
+    "size": "1024x1024",
+    "quality": "low",
+    "status": 200,
+    "in": 2282,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2282,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1258
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 2478
+    },
+    "out": 196,
+    "cost": 0.02036,
+    "ms": 18013,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T12:12:50.487Z",
+    "tag": "r4-mini-alch-wide",
+    "size": "1024x1024",
+    "quality": "low",
+    "status": 200,
+    "in": 2218,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2218,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1194
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 2414
+    },
+    "out": 196,
+    "cost": 0.02004,
+    "ms": 17581,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T12:13:02.549Z",
+    "tag": "r4-mini-alch-narrow",
+    "size": "1024x1024",
+    "quality": "low",
+    "status": 200,
+    "in": 2221,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2221,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1197
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 2417
+    },
+    "out": 196,
+    "cost": 0.02006,
+    "ms": 29379,
+    "ok": true
   }
 ]

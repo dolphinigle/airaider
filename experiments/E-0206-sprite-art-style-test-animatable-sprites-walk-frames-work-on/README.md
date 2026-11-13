@@ -5,7 +5,7 @@ date: 2026-11-13
 status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Which sprite style, drawn by gpt-image-2 from a merc's kept splash, gives animatable frames (3-frame walk, 2-frame work, attack wind-up and strike) that read at fight and tile size?
-verdict: One boxed gpt-image-2 call (splash + nine sprites in three rows) works at E-0041's 2048x1024 for $0.0105 low / $0.042 medium; low quality's image-token budget depends on shape (3072x1024 got 103, 2048x1024 132, 2048x1536 247), which explains round 2's blur; style and size are the designer's pick
+verdict: Two square low calls per merc (a 1024x1024 splash, then a 1024x1024 boxed sprite sheet with that splash supplied, $0.028 a merc) give the designer's preferred splash and matching sprites; round 4's frame set (2 idle, 2 walk, hurt, victory, wide attack, 2 work with minimal props) holds in hi-bit and mini; style and wide vs narrow work are the designer's pick
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit: 934089c9
 ---
@@ -101,6 +101,19 @@ The designer, verbatim: "yeah the square one is EXCELLENT. try these next: using
 Mixed: medium splash + low sprites $0.067 a merc ($25.50 for 384). Image tokens: 2 queries low 196 + 196, medium 1756 + 1756; 1 query low 103, medium 988.
 
 **Splash supplied (designer: "try one more then with the splash supplied and in particular list the cost too"):** `node gen3.mjs spritesref hibit wolf`: images/edits, 1024x1024 low, the square splash draw a as the reference, the sprite prompt with one lead line ("The reference image is this character's splash art: draw the sprites as exactly this character…"). 1 call. Usage: 1,152 text + 1,024 image input tokens, 196 output; **$0.0198** (image input at E-0037's $8/M, an unverified rate for gpt-image-2), against $0.0115 from text only. The sprites keep the splash's long dark cape with white fur trim, the red arm and leg straps, the dark rune blade and the laced boots; from text only they drew a short red cape and a different sword (`samples/r3-squares-ref-and-medium-wolf.jpg`). Two squares with the splash supplied: **$0.0281 a merc at low ($10.80 for 384)**, about $0.122 at medium (the low surcharge added to the measured medium sheet; $46.70). The medium squares (price check) are now on the page too, wolf only.
+
+## Round 4: the new frame set (designer, 2026-11-13)
+
+The designer, verbatim: "yea splash supplied low looks best. try asking for the following changes: (1) for walking ENSURE the two are different foot forward (eg one left one right) or otherwise make sure they look good animated. base pose similarly should have two arts (eg just chest heaving or even bigger ones, think fire emblem sprites). victory pose can have just one for now, we can animate it alternating with the base sprite. Attacking having two is good (wind up and attack). Work should not have too much props, since theyll be attached to tiles. the attacking one using two sprite wide is good. fwork should not have too much props as little as possible is probably better since theyll get attached to tiles. pls experiment if we make work into just one tile does it still look good or no? (probably not). total 12 tiles i think: 2 base, 2 walk, 1 victory, 1 damaged, 1 WIDE attacking (remove wind up for now), two WIDE work. lets use the splash + sprite call on low for these xperimtnets"
+
+**Setup:** `node gen4.mjs <hibit|mini> <wolf|alch> <wide|narrow>`: images/edits, 1024x1024, low, the round-3 square splash draw a supplied. 12 box units in 3 rows: idle A, idle B, walk A, walk B / hurt, victory, wide attack / work A and B (two wide boxes, or two narrow boxes with the rest of the row left empty). New prompt lines: idle B "breathing in: the chest heaved up, the shoulders raised, the weapon, hair and cape shifted … like a classic tactics-RPG battle sprite"; walk "the near leg forward … the far leg forward …, so the legs clearly swap"; work "only the character, the tool in their hands and at most one small object they work on; no tables, benches, shelves, piles, furniture or scenery, because the game places them on a building tile"; silhouettes only when a pose names another person. 8 calls, $0.161 ($0.0199-0.0204 each). `cut4.py` (from cut3, drops empty boxes, counts only top/left/right edge touches since feet stand on the bottom line) and `build4.py` + `page4.html` (idle A/B loop, walk A/B, idle to attack, victory alternating with idle A, work A/B on the tiles; style and work-box toggles).
+
+**Result** (`samples/r4-*-wide-vs-narrow.jpg`):
+- The walk legs swap clearly in all 8 sheets. Idle B reads as a breath (chest and shoulders up), subtly on some.
+- The props rule wins over the spec: the alchemist's bench is gone (flasks in hand only), the wolf keeps one rock.
+- Narrow work boxes still read with props this small; the wolf's pickaxe swing gets cramped, and the alchemist barely changes.
+- Edge touches (top, left, right): 0-4 frames per sheet, except the mini wolf narrow sheet (all 9, the greatsword reaching the box sides).
+- Cost of the method: splash $0.0083 + sprites $0.020 = $0.028 a merc ($10.80 for 384).
 
 ## Verdict
 
