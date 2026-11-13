@@ -536,7 +536,7 @@ function repick(s: GameState, m: Merc, work: SkillName[], battle: BattleSkill[])
   const bs = handStars(r, battle, d.battleStars);
   battle.forEach((b, i) => { m.skills[b] = { star: bs[i]!, level: 1, xp: 0 }; });
   const leanB = m.battle.filter(x => !d.picked.battle.includes(x.skill)); // D-0466, D-0472 item 3: a lean's battle skill stays, state and all
-  m.battle = [...leanB, ...battle.map((b, i) => m.battle.find(x => x.skill === b) ?? rollBattleSkill(r, b, bs[i]!, background))];
+  m.battle = [...leanB, ...battle.map((b, i) => m.battle.find(x => x.skill === b) ?? rollBattleSkill(r, b, bs[i]!, background, m.traits.find(t => t.kind === 'race')?.name ?? ''))];
   d.picked = { work: [...work], battle: [...battle] };
   m.plainHit = m.battle.length ? '' : m.plainHit || MOVES.plain!.name;
 }

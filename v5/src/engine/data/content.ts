@@ -180,11 +180,15 @@ export const classMoves = (cls: BattleSkill): string[] => Object.keys(MOVES).fil
 
 /** D-0556 version 4, D-0576: each class's fight styles (flavour only, no rule; every class has Unorthodox). */
 export const FIGHT_STYLES: Record<BattleSkill, readonly string[]> = {
-  Melee: ['Two-handed heavy', 'Two-handed graceful', 'Polearm', 'Weapon and shield', 'Dual wield', 'Single weapon', 'Unarmed', 'Natural weapons', 'Unorthodox'],
+  Melee: ['Two-handed heavy', 'Two-handed graceful', 'Polearm', 'Weapon and shield', 'Dual wield', 'Single weapon', 'Unarmed', 'Natural weapons', 'Beast form', 'Unorthodox'],
   Ranged: ['Bow', 'Crossbow', 'Throwing', 'Firearm', 'Unorthodox'],
   Magic: ['Fire', 'Frost', 'Lightning', 'Dark', 'Elemental', 'Blood', 'Unorthodox'],
   Spirit: ['Fae', 'Holy', 'Nature', 'Faith', 'Draconic', 'Animal companion', 'Unorthodox'],
 };
+/** D-0580: a style with a row here is offered only to these races (in the deal and a background's hint); every other style to every race. */
+export const STYLE_RACES: Record<string, readonly string[]> = { 'Natural weapons': ['wolfkin', 'catfolk', 'dragonkin'], 'Beast form': ['human', 'elf', 'orc'] };
+/** A style a merc of this race can be offered (D-0580). */
+export const styleFits = (style: string, race: string): boolean => !STYLE_RACES[style] || STYLE_RACES[style]!.includes(race);
 /**
  * D-0562 (replacing D-0561 item 5's roll): a Magic merc is dealt two elements; its style deal is those two elements' own styles
  * plus one of the other Magic styles. The fight call picks the style and the element: a style named for an element sets it.

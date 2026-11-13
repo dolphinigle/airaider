@@ -4,9 +4,10 @@ import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import {
   artKey, attrTenths, canLevelUp, effLevel, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newTicket, sellables, sellThing,
-  skillLevel, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, bestSkill, starCurve, unitStar, unitTicketStar, unitWorth,
+  rollBattleSkill, skillLevel, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, bestSkill, starCurve, unitStar, unitTicketStar, unitWorth,
 } from '../src/engine/roster';
 import { fightMerc } from '../src/engine/fight';
+import { seedRng } from '../src/engine/rng';
 import { consumeNeeds, makeBuilding, runHomeWork } from '../src/engine/base';
 import {
   BACKGROUND_STYLES, BATTLE_SKILLS, COMMON_SKILLS, ELEMENT_STYLE, FIGHT_STYLES, MAGIC_OTHER_STYLES, MOVES, classMoves, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_ATTR, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
@@ -578,6 +579,12 @@ describe('mercs.md checklist: art (D-0327)', () => {
     const cap = many(20, 2, true);
     for (const c of cap) expect(artKey(c)).toMatch(/^(human|elf|wolfkin|catkin|dragonkin|orc)-(man|woman)\/[a-z0-9-]+$/);
     expect(artKey(unit('human', 'man', {}))).toBeNull();
+  });
+  it('D-0580: Natural weapons is offered only to the beast races, Beast form only to the others; Beast form shows the Melee picture', () => {
+    const dealt = (race: string, style: string): number => Array.from({ length: 300 }, (_, k) => rollBattleSkill(seedRng(k), 'Melee', 2, 'Hunter', race)).filter(b => b.deal?.styles.includes(style)).length;
+    for (const race of ['human', 'elf', 'orc']) { expect(dealt(race, 'Natural weapons'), race).toBe(0); expect(dealt(race, 'Beast form'), race).toBeGreaterThan(0); }
+    for (const race of ['wolfkin', 'catfolk', 'dragonkin']) { expect(dealt(race, 'Beast form'), race).toBe(0); expect(dealt(race, 'Natural weapons'), race).toBeGreaterThan(0); }
+    expect(artKey(unit('orc', 'man', { Melee: st(2) }, fighter('Melee', 'Beast form')))).toBe('orc-man/single-weapon'); // no Beast form art yet: the class's picture
   });
   it('M27 (D-0576): both Two-handed styles show the old Two-handed art until the new set', () => {
     expect(artKey(unit('wolfkin', 'man', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed graceful')))).toBe('wolfkin-man/two-handed');

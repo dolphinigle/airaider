@@ -13,7 +13,7 @@
 import { P, levelRow, workW } from '../params';
 import { chance, float, int, pick, shuffle, weighted, type RngState } from '../rng';
 import {
-  ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, FIGHT_STYLES, GENDERS, GOODS, INJURIES, JOBS, LEDGER,
+  ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, INJURIES, JOBS, LEDGER,
   ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
   SKILL_ATTR, WORK_SKILLS, classMoves, isBattleSkill, isWorkSkill, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
   type WorkSkill,
@@ -285,7 +285,7 @@ export function handStars(r: RngState, picks: SkillName[], stars: number[]): num
  * is dealt two elements, the first standing until the fight call picks (D-0562). The style (flavour): three dealt, the background's
  * old skill's style first where it is one (D-0561 item 2), a Magic merc's its two elements' own and one other; the engine's pick is the first.
  */
-export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number, background = ''): BattleSkillState {
+export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number, background = '', race = ''): BattleSkillState {
   const moves = pickSome(r, classMoves(skill), P.roster.moveDeal), move = pick(r, moves);
   const elements: DamageType[] | undefined = skill === 'Magic' ? pickSome(r, MAGIC_TYPES, 2) : undefined; // D-0562: two dealt, the AI picks
   const type = elements?.[0];
@@ -309,8 +309,9 @@ export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number, b
   let styles: string[];
   if (elements) styles = [...elements.map(e => ELEMENT_STYLE[e as keyof typeof ELEMENT_STYLE]!), ...pickSome(r, MAGIC_OTHER_STYLES, n - elements.length)]; // D-0562
   else {
-    const hint = (BACKGROUND_STYLES[background] ?? []).filter(x => FIGHT_STYLES[skill].includes(x)).slice(0, n);
-    styles = [...hint, ...pickSome(r, FIGHT_STYLES[skill].filter(x => !hint.includes(x)), n - hint.length)];
+    const fits = FIGHT_STYLES[skill].filter(x => styleFits(x, race)); // D-0580: Natural weapons for the beast races, Beast form for the others
+    const hint = (BACKGROUND_STYLES[background] ?? []).filter(x => fits.includes(x)).slice(0, n);
+    styles = [...hint, ...pickSome(r, fits.filter(x => !hint.includes(x)), n - hint.length)];
   }
   return { skill, move, mods, name: MOVES[move]!.name, style: styles[0]!, weapon: '', ...(type ? { type } : {}), deal: { moves, offer, take: mods.length, styles, ...(elements ? { elements } : {}) } };
 }
@@ -464,7 +465,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   picked.forEach((b, i) => { skills[b] = { star: pStars[i]!, level: 1, xp: 0 }; });
   const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits, then the room's wants
-  const battleStates = battle.map(b => rollBattleSkill(r, b, skills[b]!.star, background)), traits = rollTraits(r, race, gender, background, body), wants = rollWants(r, race);
+  const battleStates = battle.map(b => rollBattleSkill(r, b, skills[b]!.star, background, race)), traits = rollTraits(r, race, gender, background, body), wants = rollWants(r, race);
   // D-0427, D-0431: its room's (a thrall's cell's) slot Type and its equipped slot's, dealt last so the earlier draws keep their order
   const roomAsk = dealAsk(r, held ? 'cell' : 'room'), equipAsk = held ? [] : dealAsk(r, 'equip');
 

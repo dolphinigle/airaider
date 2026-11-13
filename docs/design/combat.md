@@ -99,7 +99,7 @@ Mod count odds by star (sketch): 1★ 0/1 at 50/50; 1½★ 0/1/2 at 20/65/15; 2�
 ## Styles
 
 - **The style is flavour, no rule** (D-0556 item 13c, version 4; lists D-0576): the engine deals three from the class's list, the AI picks one and names the exact weapon or school in a few words.
-  - Melee: Two-handed heavy, Two-handed graceful, Polearm, Weapon and shield, Dual wield, Single weapon, Unarmed, Natural weapons, Unorthodox.
+  - Melee: Two-handed heavy, Two-handed graceful, Polearm, Weapon and shield, Dual wield, Single weapon, Unarmed, Natural weapons, Beast form, Unorthodox. **Natural weapons is offered only to wolfkin, catfolk and dragonkin, Beast form (a mid-fight transformation) only to humans, elves and orcs; every other style to every race** (D-0580; one data row, `STYLE_RACES`). Beast form has no picture yet: it shows the Melee class's (single weapon).
   - Ranged: Bow, Crossbow, Throwing, Firearm, Unorthodox.
   - Magic: Fire, Frost, Lightning, Dark, Elemental, Blood, Unorthodox.
   - Spirit: Fae, Holy, Nature, Faith, Draconic, Animal companion, Unorthodox.
