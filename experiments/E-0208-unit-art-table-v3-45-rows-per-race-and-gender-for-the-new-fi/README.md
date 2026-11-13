@@ -48,6 +48,13 @@ The run works if all 12 tables pass `table-check.mjs`, reuse the old characters 
   - three of the seven lecher men are openly thirsty.
 - **End state:** `table-check.mjs` prints ok on all 12 tables. `dup-scan.py`'s remaining pairs were read by the auditors and judged different characters or looks. No third reader has re-checked the audited tables.
 
+**Colors (2026-11-14).**
+- **The designer's ask:** "also for color shceme, its varied?", "in particular there should be only few characters with similar color schemes", "color scheme combination*", "its fine for some to be more common than others individually", "but the color SCHEMES should be varied", "do also check if any color is completely unused".
+- **Before:** the tables passed the code check, but its color test checked only the format. 45 schemes were near-identical inside a table, 242 men's and 269 women's pairs were similar across the gender, main colors leaned red, orange, brown and grey, and pastels other than cream, magenta, lime, olive and yellow were rare or missing.
+- **The new check, `color-check.mjs`:** it judges only the three-color combination. Two schemes are compared as the mean RGB distance after the best matching of their colors. Within a table nothing may be under 35; across races within a gender, nothing under 30. Single colors may repeat freely.
+- **The pass:** an Opus agent (with a fork) recolored 177 rows and rewrote their color words (`recolor.py`, `recolor-*.json`, `colortool.py`), bringing in the scarce colors and pastels.
+- **Result:** both checks pass. The women's navy and lavender stayed few: the white and silver region is crowded.
+
 ## Verdict
 
-The table is ready for pose writing: 540 rows, counts on the E-0048 mix scaled to 45, military 5%, and no two characters or outfits alike within a gender. The code check catches counts, rules and word-for-word repeats. A fresh reader, comparing pairs, catches the rest: one idea per key, recolored outfits, and the same hook in different words. Run both before trusting a generated table.
+The table is ready for pose writing: 540 rows, counts on the E-0048 mix scaled to 45, military 5%, no two characters or outfits alike within a gender, and no two similar color combinations (color-check.mjs). The code check catches counts, rules and word-for-word repeats. A fresh reader, comparing pairs, catches the rest: one idea per key, recolored outfits, and the same hook in different words. Run both before trusting a generated table.

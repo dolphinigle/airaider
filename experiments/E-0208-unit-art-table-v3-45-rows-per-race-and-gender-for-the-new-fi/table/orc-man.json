@@ -70,7 +70,7 @@
   "skill": "Polearm",
   "class": "Melee",
   "from": "Polearm",
-  "action": "keep",
+  "action": "edit",
   "name": "Orc halberd marshal",
   "body": "bara",
   "archetype_family": "stoic warrior",
@@ -79,24 +79,24 @@
   "expression": "a grim, unshakeable stare, jaw set",
   "clothing_family": "armored",
   "clothing_subtype": "brigandine",
-  "clothing": "an ochre-yellow tabard with an oxblood stripe over a riveted iron brigandine fitted tight to his huge chest, mail sleeves to the wrist, iron pauldrons and gauntlets, a wide oxblood belt, tight dark leather breeches with a visible bulge at the crotch, iron greaves over heavy boots",
+  "clothing": "a navy tabard with an ochre stripe over a riveted iron brigandine fitted tight to his huge chest, mail sleeves to the wrist, iron pauldrons and gauntlets, a wide ochre belt, tight dark leather breeches with a visible bulge at the crotch, iron greaves over heavy boots",
   "colors": [
    [
-    "ochre yellow",
-    "#c8962e"
+    "navy",
+    "#1c2248"
    ],
    [
     "gunmetal iron",
     "#565b61"
    ],
    [
-    "oxblood",
-    "#6a1f22"
+    "ochre",
+    "#cd8f23"
    ]
   ],
   "furry": "none",
   "gear": "a long halberd with an axe blade, a top spike and a back hook",
-  "change": ""
+  "change": "colors: ochre yellow -> navy"
  },
  {
   "key": "weapon-and-shield",
@@ -145,7 +145,7 @@
   "expression": "a cocky, flirty smirk, one eyebrow raised",
   "clothing_family": "revealing",
   "clothing_subtype": "cropped open vest",
-  "clothing": "a cropped sleeveless olive vest hanging open over his cut abs, brass-studded black leather bracers, a low-slung black belt with a brass buckle, tight black leather pants with a visible bulge at the crotch, black boots",
+  "clothing": "a cropped sleeveless olive vest hanging open over his cut abs, iron-studded black leather bracers, a low-slung black belt with a red-enamelled buckle, tight black leather pants with a visible bulge at the crotch, black boots",
   "colors": [
    [
     "olive",
@@ -156,13 +156,13 @@
     "#18181a"
    ],
    [
-    "brass",
-    "#b88a3a"
+    "red",
+    "#c41e3a"
    ]
   ],
   "furry": "none",
-  "gear": "twin hand axes",
-  "change": "audit: tavern brawler repeated"
+  "gear": "twin red-handled hand axes",
+  "change": "audit: tavern brawler repeated; colors: olive -> olive"
  },
  {
   "key": "single-weapon",
@@ -178,11 +178,11 @@
   "expression": "a cool, aloof look down his nose, one brow raised",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "pinked leather jerkin with ruff",
-  "clothing": "a fitted charcoal leather jerkin pinked all over in a punched pattern, buttoned to the throat, a stiff white ruff, a wine-red silk sash, white gloves, slim charcoal hose with a visible bulge at the crotch, polished shoes with gold buckles",
+  "clothing": "a fitted teal leather jerkin pinked all over in a punched pattern, buttoned to the throat, a stiff white ruff, a wine-red silk sash, white gloves, slim teal hose with a visible bulge at the crotch, polished shoes with gold buckles",
   "colors": [
    [
-    "charcoal",
-    "#36383d"
+    "teal leather",
+    "#097573"
    ],
    [
     "wine red",
@@ -195,7 +195,7 @@
   ],
   "furry": "none",
   "gear": "a curved dueling sabre with a silver guard",
-  "change": "audit: nobles-only duelist and the duelist's jacket repeated"
+  "change": "audit: nobles-only duelist and the duelist's jacket repeated; colors: charcoal -> teal leather"
  },
  {
   "key": "unarmed",
@@ -244,24 +244,24 @@
   "expression": "a furious, tusk-baring roar, eyes blazing red",
   "clothing_family": "skimpy",
   "clothing_subtype": "shredded shorts and gladiator belt",
-  "clothing": "his trousers already shredded to ragged shorts by the change with a visible bulge at the crotch, a wide studded gladiator belt, one bronze arm guard, swirling blue woad war paint on his bare chest, barefoot",
+  "clothing": "his trousers already shredded to ragged shorts by the change with a visible bulge at the crotch, a wide black studded gladiator belt, one bronze arm guard, swirling blue woad war paint on his bare chest, barefoot",
   "colors": [
    [
     "woad blue",
     "#2f5fa8"
    ],
    [
-    "hide brown",
-    "#7a5434"
+    "black",
+    "#18181a"
    ],
    [
-    "bone",
-    "#e3d9c3"
+    "bronze",
+    "#8c6a2e"
    ]
   ],
   "furry": "none",
   "gear": "no weapon: mid-charge his tusks lengthen into curved ivory, a bristling black boar mane rises along his shoulders and his hands harden into black bone talons",
-  "change": "Berserk row reused for Beast form (D-0580): the maul becomes a mid-fight boar transformation; persona off wild barbarian, and his twist doubled the human's and dragonkin's; audit: beast-form loincloths repeated"
+  "change": "Berserk row reused for Beast form (D-0580): the maul becomes a mid-fight boar transformation; persona off wild barbarian, and his twist doubled the human's and dragonkin's; audit: beast-form loincloths repeated; colors: woad blue -> woad blue"
  },
  {
   "key": "unorthodox-melee",
@@ -367,7 +367,7 @@
   "skill": "Throwing",
   "class": "Ranged",
   "from": "Throwing",
-  "action": "keep",
+  "action": "edit",
   "name": "Orc axe slinger",
   "body": "bara",
   "archetype_family": "earnest rookie",
@@ -376,24 +376,24 @@
   "expression": "a bright, eager, tusk-baring grin",
   "clothing_family": "skintight",
   "clothing_subtype": "wrapped fighting tunic",
-  "clothing": "a skintight sleeveless linen fighting tunic wrapped and tied across his huge pecs, a brick-red sash, a bandolier of throwing axes slung across his chest, leather bracers, tight mustard breeches with a visible bulge at the crotch, wrapped shins and sturdy boots",
+  "clothing": "a skintight sleeveless linen fighting tunic wrapped and tied across his huge pecs, a brick-red sash, a bandolier of throwing axes slung across his chest, leather bracers, tight teal breeches with a visible bulge at the crotch, wrapped shins and sturdy boots",
   "colors": [
    [
     "linen white",
-    "#ece6d6"
+    "#ede2d0"
    ],
    [
-    "mustard",
-    "#d4a429"
+    "teal",
+    "#077372"
    ],
    [
     "brick red",
-    "#a83a2a"
+    "#a04e2c"
    ]
   ],
   "furry": "none",
   "gear": "a bandolier of throwing axes",
-  "change": ""
+  "change": "colors: linen white -> linen white"
  },
  {
   "key": "firearm",
@@ -541,15 +541,15 @@
   "expression": "a fierce, impatient snarl, teeth bared",
   "clothing_family": "skimpy",
   "clothing_subtype": "lightning scars and layered war-kilt",
-  "clothing": "bare-chested, branching lightning scars across his chest and arms, a steel-blue war-kilt of layered leather over snug shorts with a visible bulge at the crotch, a single steel-blue arm guard, a black storm cloak lined in electric yellow thrown back, steel-capped boots",
+  "clothing": "bare-chested, branching lightning scars across his chest and arms, a violet war-kilt of layered leather over snug shorts with a visible bulge at the crotch, a single violet arm guard, a black storm cloak lined in electric yellow thrown back, steel-capped boots",
   "colors": [
    [
     "electric yellow",
     "#f4e12a"
    ],
    [
-    "steel blue",
-    "#3d5f88"
+    "violet",
+    "#7a3fb0"
    ],
    [
     "black",
@@ -558,7 +558,7 @@
   ],
   "furry": "none",
   "gear": "an iron rod bound in copper rune bands, crackling with sparks",
-  "change": "setting: the copper-coil rod read as a Tesla coil; audit: storm brawler and black harness repeated"
+  "change": "setting: the copper-coil rod read as a Tesla coil; audit: storm brawler and black harness repeated; colors: electric yellow -> electric yellow"
  },
  {
   "key": "dark-magic",
@@ -805,24 +805,24 @@
   "expression": "a grave, steady gaze",
   "clothing_family": "armored",
   "clothing_subtype": "sleeveless mail shirt",
-  "clothing": "a sleeveless mail shirt belted tight over his broad chest, grey ash prayer-marks painted on his bare arms, a stole embroidered with clan sigils, leather breeches, sandals",
+  "clothing": "a sleeveless mail shirt belted tight over his broad chest, grey ash prayer-marks painted on his bare arms, an indigo stole embroidered with bone-white clan sigils, leather breeches, sandals",
   "colors": [
    [
-    "prayer grey",
+    "mail grey",
     "#7a8070"
    ],
    [
-    "clan ochre",
-    "#c08a3a"
+    "indigo",
+    "#253264"
    ],
    [
-    "bead bone",
-    "#e6dcc6"
+    "bone white",
+    "#f6d1c8"
    ]
   ],
   "furry": "none",
   "gear": "a heavy ancestor-carved war staff, ash prayers smoking off his arms",
-  "change": "new row for the Faith style"
+  "change": "new row for the Faith style; colors: prayer grey -> mail grey"
  },
  {
   "key": "draconic",
@@ -837,25 +837,25 @@
   "personality": "vain, proud, magnetic, loud",
   "expression": "a smug, preening grin",
   "clothing_family": "revealing",
-  "clothing_subtype": "gold dragon-hide jerkin, open",
-  "clothing": "a sleeveless high-collared gold-scaled dragon-hide jerkin worn open over his bare green chest, a crown of curved dragon horns, gold armbands, tight black leather breeches with a visible bulge at the crotch, gold-banded boots",
+  "clothing_subtype": "sapphire dragon-hide jerkin, open",
+  "clothing": "a sleeveless high-collared sapphire-scaled dragon-hide jerkin worn open over his bare green chest, a crown of curved dragon horns, gold armbands, tight black leather breeches with a visible bulge at the crotch, gold-banded boots",
   "colors": [
    [
-    "dragon gold",
-    "#d8a830"
+    "sapphire",
+    "#063c87"
    ],
    [
     "horn black",
-    "#1c1a18"
+    "#1c2015"
    ],
    [
-    "wing crimson",
-    "#a02028"
+    "gold",
+    "#d89628"
    ]
   ],
   "furry": "none",
-  "gear": "a great curved blade, a golden dragon spirit roaring up from his horn crown",
-  "change": "new row for the Draconic style; audit: black-and-gold open coat repeated"
+  "gear": "a great curved blade, a sapphire dragon spirit roaring up from his horn crown",
+  "change": "new row for the Draconic style; audit: black-and-gold open coat repeated; colors: dragon gold -> sapphire"
  },
  {
   "key": "animal-companion",
@@ -1105,21 +1105,21 @@
   "clothing": "a fitted mustard silk jacket with a high mandarin collar and frog closures down the front, buttoned over his broad chest and narrow waist, a plum sash, pins stuck neatly along the collar, slim plum trousers with a visible bulge at the crotch, polished black shoes",
   "colors": [
    [
-    "plum",
-    "#6b2e5a"
+    "mustard",
+    "#e2ab42"
    ],
    [
-    "mustard",
-    "#d1a23a"
+    "plum",
+    "#6f3d62"
    ],
    [
     "black",
-    "#141416"
+    "#111915"
    ]
   ],
   "furry": "none",
   "gear": "long tailor's shears and a tape measure",
-  "change": "persona: Tailoring was strict perfectionist in three races (rule 7 spread); audit: two smugglers in one table; waistcoat repeated"
+  "change": "persona: Tailoring was strict perfectionist in three races (rule 7 spread); audit: two smugglers in one table; waistcoat repeated; colors: plum -> mustard"
  },
  {
   "key": "survival",
@@ -1333,24 +1333,24 @@
   "expression": "a gruff, steady glower",
   "clothing_family": "skimpy",
   "clothing_subtype": "bare chest, torc and arm guard",
-  "clothing": "bare-chested, low-slung slate-grey work trousers held with a rope belt and a visible bulge at the crotch, a bronze torc, a thick leather guard on his hammer arm, heavy boots",
+  "clothing": "bare-chested, low-slung rust-red work trousers held with a cream rope belt and a visible bulge at the crotch, a bronze torc, a thick leather guard on his hammer arm, heavy boots",
   "colors": [
    [
     "bronze",
-    "#9a6e34"
+    "#886e30"
    ],
    [
-    "slate",
-    "#5a626a"
+    "rust red",
+    "#803f1b"
    ],
    [
     "cream",
-    "#efe4c8"
+    "#edf9c3"
    ]
   ],
   "furry": "none",
   "gear": "a red-hot axe-head on a small anvil and a sledge",
-  "change": "look: six identical hammer-and-tongs smiths; colours: same orange hex as fire magic; audit: generic stubborn smith; apron repeated"
+  "change": "look: six identical hammer-and-tongs smiths; colours: same orange hex as fire magic; audit: generic stubborn smith; apron repeated; colors: bronze -> bronze"
  },
  {
   "key": "roguery",

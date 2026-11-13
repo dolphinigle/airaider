@@ -13,15 +13,15 @@
   "expression": "a wide, cruel grin full of fangs, eyes narrowed with amusement",
   "clothing_family": "skimpy",
   "clothing_subtype": "banner cloak over bare chest",
-  "clothing": "a cloak stitched from torn enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+  "clothing": "a cloak stitched from torn royal-purple enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
   "colors": [
    [
-    "charcoal iron",
-    "#3a3d42"
+    "royal purple",
+    "#4b1f7a"
    ],
    [
-    "ember orange",
-    "#e8641c"
+    "iron grey",
+    "#4a4e52"
    ],
    [
     "black leather",
@@ -30,7 +30,7 @@
   ],
   "furry": "scales",
   "gear": "a huge notched greataxe, blood on the edge",
-  "change": "audit: spiked pauldron and straps repeated"
+  "change": "audit: spiked pauldron and straps repeated; colors: charcoal iron -> royal purple"
  },
  {
   "key": "two-handed-graceful",
@@ -46,31 +46,31 @@
   "expression": "a sly, flirty smile, one eye half-closed",
   "clothing_family": "revealing",
   "clothing_subtype": "keyhole-front silk tunic",
-  "clothing": "a sleeveless jade silk tunic with a keyhole cut-out from the collar to the navel over his pearl-scaled chest, a gold collar, a gold sash, tight white trousers with a visible bulge at the crotch, gold ankle cuffs, bare clawed feet",
+  "clothing": "a sleeveless magenta silk tunic with a keyhole cut-out from the collar to the navel over his pearl-scaled chest, a gold collar, a gold sash, tight pearl-white trousers with a visible bulge at the crotch, gold ankle cuffs, bare clawed feet",
   "colors": [
    [
-    "jade silk",
-    "#2a9a7a"
+    "magenta silk",
+    "#c2185b"
    ],
    [
-    "sash gold",
-    "#e0b040"
+    "gold",
+    "#f3a63f"
    ],
    [
-    "pearl scale",
+    "pearl white",
     "#e8e2d6"
    ]
   ],
   "furry": "scales",
   "gear": "a long glaive with a crescent blade, twirled in elegant arcs",
-  "change": "new row for the Two-handed graceful style; audit: open silk robe repeated on the key"
+  "change": "new row for the Two-handed graceful style; audit: open silk robe repeated on the key; colors: jade silk -> magenta silk"
  },
  {
   "key": "polearm",
   "skill": "Polearm",
   "class": "Melee",
   "from": "Polearm",
-  "action": "keep",
+  "action": "edit",
   "name": "Dragonkin warlord",
   "body": "hunk",
   "archetype_family": "aloof prince",
@@ -79,24 +79,24 @@
   "expression": "a haughty half-lidded smirk showing one fang",
   "clothing_family": "revealing",
   "clothing_subtype": "open warlord coat",
-  "clothing": "an open-chested black and gold warlord coat with a high collar and long tails, a gold pauldron on one shoulder, a wide crimson sash, fitted black leather pants with a visible bulge at the crotch, armored boots",
+  "clothing": "an open-chested bottle-green and gold warlord coat with a high collar and long tails, a gold pauldron on one shoulder, a wide black sash, fitted black leather pants with a visible bulge at the crotch, armored boots",
   "colors": [
    [
-    "crimson scales",
-    "#9e1b1b"
-   ],
-   [
-    "obsidian black",
-    "#1a1416"
+    "bottle green",
+    "#024531"
    ],
    [
     "gold",
-    "#c9a23a"
+    "#c8972c"
+   ],
+   [
+    "black",
+    "#1a1416"
    ]
   ],
   "furry": "scales",
   "gear": "a great halberd with a gold blade shaped like a dragon wing",
-  "change": ""
+  "change": "colors: crimson scales -> bottle green"
  },
  {
   "key": "weapon-and-shield",
@@ -145,24 +145,24 @@
   "expression": "a flat, unimpressed stare, one brow ridge raised",
   "clothing_family": "armored",
   "clothing_subtype": "studded brigandine",
-  "clothing": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+  "clothing": "a heavy iron-studded teal brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a black leather war belt, tight black leather pants with a visible bulge at the crotch, iron-capped boots",
   "colors": [
    [
-    "rust red",
-    "#9a3b22"
-   ],
-   [
-    "dark leather",
-    "#3a2a1e"
+    "teal",
+    "#1a7a7a"
    ],
    [
     "iron",
     "#6a6d72"
+   ],
+   [
+    "black leather",
+    "#1c1717"
    ]
   ],
   "furry": "scales",
   "gear": "two heavy iron war picks",
-  "change": "persona: the itemised-bill joke copied the elf dual-wield"
+  "change": "persona: the itemised-bill joke copied the elf dual-wield; colors: rust red -> teal"
  },
  {
   "key": "single-weapon",
@@ -310,24 +310,24 @@
   "expression": "a tired, sardonic half-smile",
   "clothing_family": "skintight",
   "clothing_subtype": "painted camouflage bodysuit",
-  "clothing": "a skintight bodysuit painted in mottled moss-and-bark leaf patterns, a tan quiver strap across his chest, a scrap of camouflage cloth tied round his horns, a visible bulge at the crotch, soft wrapped boots",
+  "clothing": "a skintight bodysuit painted in mottled olive-and-khaki leaf patterns flecked with lime green, a khaki quiver strap across his chest, a scrap of olive camouflage cloth tied round his horns, a visible bulge at the crotch, soft wrapped boots",
   "colors": [
    [
-    "moss green",
-    "#4a5e34"
+    "olive",
+    "#6b6b2a"
    ],
    [
-    "bark brown",
-    "#5e4229"
+    "khaki",
+    "#a8a070"
    ],
    [
-    "ash grey",
-    "#8a8d90"
+    "lime green",
+    "#7fbf3f"
    ]
   ],
   "furry": "scales",
   "gear": "a tall horn-and-sinew longbow and a quiver of arrows",
-  "change": "the old Shooting row becomes Bow: his crossbow is now a longbow (the Crossbow style has its own row); audit: tally and poacher hooks; hunting leathers repeated"
+  "change": "the old Shooting row becomes Bow: his crossbow is now a longbow (the Crossbow style has its own row); audit: tally and poacher hooks; hunting leathers repeated; colors: moss green -> olive"
  },
  {
   "key": "crossbow",
@@ -607,11 +607,11 @@
   "expression": "a proud, possessive glare",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "sleeveless coin-embroidered dalmatic",
-  "clothing": "a fitted knee-length purple dragon-silk dalmatic embroidered with gold coins, belted with a gold chain, his scaled arms bare, a gold armlet on each bicep, tight dark breeches with a visible bulge at the crotch, gold-capped boots",
+  "clothing": "a fitted knee-length lilac dragon-silk dalmatic embroidered with gold coins, belted with a gold chain, his scaled arms bare, a gold armlet on each bicep, tight ice-white breeches with a visible bulge at the crotch, gold-capped boots",
   "colors": [
    [
-    "hoard purple",
-    "#4a2a7a"
+    "lilac silk",
+    "#c8a2c8"
    ],
    [
     "coin gold",
@@ -624,7 +624,7 @@
   ],
   "furry": "scales",
   "gear": "four floating elemental orbs, fire, ice, stone and storm, circling him like a hoard",
-  "change": "new row for the Elemental style; audit: two court coats in one table"
+  "change": "new row for the Elemental style; audit: two court coats in one table; colors: hoard purple -> lilac silk"
  },
  {
   "key": "blood-magic",
@@ -640,24 +640,24 @@
   "expression": "a thin, cruel smile",
   "clothing_family": "armored",
   "clothing_subtype": "blackened half-plate",
-  "clothing": "blackened half-plate over his obsidian-scaled chest, blood runes painted on his bare scaled arms, a high-collared crimson half-cape, tight black leather breeches with a visible bulge at the crotch, black greaves",
+  "clothing": "blackened half-plate over his obsidian-scaled chest, blood runes painted on his bare scaled arms, a high-collared violet half-cape, tight black leather breeches with a visible bulge at the crotch, black greaves",
   "colors": [
    [
-    "obsidian",
+    "obsidian black",
     "#121016"
    ],
    [
-    "contract red",
+    "blood crimson",
     "#b0142a"
    ],
    [
-    "parchment",
-    "#e8dcc0"
+    "violet",
+    "#7a3fb0"
    ]
   ],
   "furry": "scales",
   "gear": "a curved obsidian dagger, his blood curling off it into whipping crimson chains",
-  "change": "new row for the Blood style; audit: blood-taster repeated"
+  "change": "new row for the Blood style; audit: blood-taster repeated; colors: obsidian -> obsidian black"
  },
  {
   "key": "unorthodox-magic",
@@ -706,24 +706,24 @@
   "expression": "a wide-eyed, earnest smile",
   "clothing_family": "revealing",
   "clothing_subtype": "off-shoulder peasant blouse",
-  "clothing": "a loose cream peasant blouse slipping off both broad shoulders and laced loosely over his lilac-scaled chest, a garland of fae flowers, a ribbon tied round one horn, snug moss-velvet breeches with a visible bulge at the crotch, bare clawed feet",
+  "clothing": "a loose peach peasant blouse slipping off both broad shoulders and laced loosely over his lilac-scaled chest, a garland of fae flowers, an orchid ribbon tied round one horn, snug sage-velvet breeches with a visible bulge at the crotch, bare clawed feet",
   "colors": [
    [
-    "lilac scale",
-    "#b090c8"
+    "peach",
+    "#f7cfb0"
    ],
    [
-    "moss velvet",
-    "#4a6a3a"
+    "sage velvet",
+    "#9caf88"
    ],
    [
-    "petal cream",
-    "#f2e8d8"
+    "orchid",
+    "#e2a6dc"
    ]
   ],
   "furry": "scales",
   "gear": "fae bargains: a ring of toadstools and pixie lights that binds his foes",
-  "change": "new row for the Fae style; audit: same open-waistcoat look on the same key"
+  "change": "new row for the Fae style; audit: same open-waistcoat look on the same key; colors: lilac scale -> peach"
  },
  {
   "key": "holy",
@@ -1003,24 +1003,24 @@
   "expression": "a smug, self-satisfied grin",
   "clothing_family": "revealing",
   "clothing_subtype": "ermine cloak over bare chest",
-  "clothing": "an ermine-trimmed lord's cloak thrown over his bare scaled shoulders, his heavy pecs and gut bare, gold chains from his hoard across his chest, a wide gold-buckled belt, tight grey canvas trousers with a visible bulge at the crotch, iron-toed boots",
+  "clothing": "an ermine-trimmed sapphire-blue lord's cloak thrown over his bare scaled shoulders, his heavy pecs and gut bare, gold chains from his hoard across his chest, a wide gold-buckled belt, tight sapphire-blue canvas trousers with a visible bulge at the crotch, iron-toed boots",
   "colors": [
    [
+    "sapphire blue",
+    "#12337d"
+   ],
+   [
     "ermine white",
-    "#f0ede6"
+    "#f4e8e8"
    ],
    [
-    "grey",
-    "#6e6f73"
-   ],
-   [
-    "gold jewelry",
-    "#d4a72c"
+    "gold",
+    "#ceb11b"
    ]
   ],
   "furry": "scales",
   "gear": "a heavy iron pickaxe and a lantern hung from his belt",
-  "change": "audit: rust-red open vest repeated; boaster repeated in one table"
+  "change": "audit: rust-red open vest repeated; boaster repeated in one table; colors: ermine white -> sapphire blue"
  },
  {
   "key": "cooking",
@@ -1036,8 +1036,12 @@
   "expression": "a broad, showy grin",
   "clothing_family": "revealing",
   "clothing_subtype": "open-sided pit-cook's tabard",
-  "clothing": "a charcoal butcher's tabard hanging front and back from his shoulders, open at the sides to bare his scaled flanks, a wide flame-red sash wrapped high round his gut, a towel over one shoulder, rolled-up charcoal trousers with a visible bulge at the crotch, sturdy boots",
+  "clothing": "a mustard butcher's tabard hanging front and back from his shoulders, open at the sides to bare his scaled flanks, a wide flame-red sash wrapped high round his gut, a towel over one shoulder, rolled-up charcoal trousers with a visible bulge at the crotch, sturdy boots",
   "colors": [
+   [
+    "mustard",
+    "#c9aa15"
+   ],
    [
     "charcoal",
     "#2e2c2c"
@@ -1045,15 +1049,11 @@
    [
     "flame red",
     "#c82a1e"
-   ],
-   [
-    "bone",
-    "#e8dfc8"
    ]
   ],
   "furry": "scales",
   "gear": "a long carving knife and a whole roast on a spit",
-  "change": "persona and look: the feed-the-recruits papa repeated four races, the white apron and mustard two; audit: three bowing fire showmen in one table; apron repeated"
+  "change": "persona and look: the feed-the-recruits papa repeated four races, the white apron and mustard two; audit: three bowing fire showmen in one table; apron repeated; colors: charcoal -> mustard"
  },
  {
   "key": "crafting",
@@ -1069,24 +1069,24 @@
   "expression": "a grumpy scowl with flushed cheeks",
   "clothing_family": "revealing",
   "clothing_subtype": "tank top riding up",
-  "clothing": "a short sleeveless olive canvas smock riding up over his round belly, a tan leather tool belt slung low under it, snug tan work shorts on his plush thighs with a visible bulge at the crotch, brass-buckled work boots",
+  "clothing": "a short sleeveless olive canvas smock riding up over his round belly, a copper-studded leather tool belt slung low under it, snug peach work shorts on his plush thighs with a visible bulge at the crotch, copper-buckled work boots",
   "colors": [
    [
     "olive",
     "#6b6e2e"
    ],
    [
-    "tan",
-    "#c9a77a"
+    "peach",
+    "#f7cfb0"
    ],
    [
-    "brass",
-    "#b5893a"
+    "copper",
+    "#b8733a"
    ]
   ],
   "furry": "scales",
   "gear": "a clockwork lock he is tuning and a jeweller's loupe",
-  "change": "look and setting: tank top and the catkin's exact tool-belt-and-drill gear"
+  "change": "look and setting: tank top and the catkin's exact tool-belt-and-drill gear; colors: olive -> olive"
  },
  {
   "key": "tailoring",
@@ -1135,24 +1135,24 @@
   "expression": "a predatory, narrow-eyed half-smile",
   "clothing_family": "revealing",
   "clothing_subtype": "one-shouldered sand cloak",
-  "clothing": "a slate-grey sand-cloak worn off one shoulder and belted at the hip, his scarred scaled chest bare, a bone-bead necklace, a long hood-scarf trailing down his back, tight brown leather leggings with a visible bulge at the crotch, wrapped boots",
+  "clothing": "an indigo sand-cloak worn off one shoulder and belted at the hip, his scarred scaled chest bare, a bone-bead necklace, a long indigo hood-scarf trailing down his back, tight brown leather leggings with a visible bulge at the crotch, wrapped boots",
   "colors": [
    [
-    "sand-cloak slate",
-    "#4e5761"
+    "indigo",
+    "#3b2570"
    ],
    [
     "leather brown",
-    "#6b4a2c"
+    "#6d5538"
    ],
    [
     "bone",
-    "#e3d9c2"
+    "#e8dab3"
    ]
   ],
   "furry": "scales",
   "gear": "a hunting knife and a coil of rope",
-  "change": "family only: Survival was bishop cynic in three races (rule 7 spread); insulting you while handing you the best cut reads tsundere; audit: fur survival look repeated"
+  "change": "family only: Survival was bishop cynic in three races (rule 7 spread); insulting you while handing you the best cut reads tsundere; audit: fur survival look repeated; colors: sand-cloak slate -> indigo"
  },
  {
   "key": "artistry",
@@ -1267,15 +1267,15 @@
   "expression": "a polite, chilling smile",
   "clothing_family": "revealing",
   "clothing_subtype": "studded jacket open over chest",
-  "clothing": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
+  "clothing": "an iron-studded black leather vest open over his bare scaled chest, a magenta cravat with a silver pin, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
   "colors": [
    [
     "black leather",
     "#161213"
    ],
    [
-    "emerald",
-    "#1f6a4a"
+    "magenta",
+    "#be055e"
    ],
    [
     "silver",
@@ -1284,7 +1284,7 @@
   ],
   "furry": "scales",
   "gear": "a spiked chain wrapped around one fist",
-  "change": "colours: black, blood red and iron was the intimidation scheme in five races"
+  "change": "colours: black, blood red and iron was the intimidation scheme in five races; colors: black leather -> black leather"
  },
  {
   "key": "lore",
@@ -1300,11 +1300,11 @@
   "expression": "a stern, disapproving frown, one brow ridge raised",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "guild surveyor's coat",
-  "clothing": "the cartographers' guild uniform: a long buttoned bottle-green coat covered in map pockets, a brass compass badge, a wide-brimmed hat between his horns, a scroll tube across his back, dark breeches, buckled shoes",
+  "clothing": "the cartographers' guild uniform: a long buttoned burgundy coat covered in map pockets, a brass compass badge, a wide-brimmed hat between his horns, a scroll tube across his back, dark breeches, buckled shoes",
   "colors": [
    [
-    "surveyor green",
-    "#2e5a40"
+    "burgundy",
+    "#720831"
    ],
    [
     "compass brass",
@@ -1312,12 +1312,12 @@
    ],
    [
     "map cream",
-    "#e8dcc0"
+    "#e2d1c2"
    ]
   ],
   "furry": "scales",
   "gear": "a brass-bound map case and long brass dividers",
-  "change": "persona: the bard-correcting pedant repeated three races; audit: billing hook and the academy gown repeated"
+  "change": "persona: the bard-correcting pedant repeated three races; audit: billing hook and the academy gown repeated; colors: surveyor green -> burgundy"
  },
  {
   "key": "smithing",
@@ -1333,24 +1333,24 @@
   "expression": "a sly, sweaty, hungry grin, one brow cocked at a passer-by",
   "clothing_family": "skimpy",
   "clothing_subtype": "rolled work trousers and hammer charm",
-  "clothing": "only low-slung cream linen work trousers rolled to the knee, held with a copper-buckled belt, with a visible bulge at the crotch, a copper chain with a hammer charm on his bare scaled chest, a sweat cloth tucked in the belt, bare clawed feet",
+  "clothing": "only low-slung sky-blue linen work trousers rolled to the knee, held with a copper-buckled belt, with a visible bulge at the crotch, a copper chain with a hammer charm on his bare scaled chest, a soot-black sweat cloth tucked in the belt, bare clawed feet",
   "colors": [
    [
+    "sky blue",
+    "#7ab8e8"
+   ],
+   [
     "copper",
-    "#b87333"
+    "#b47124"
    ],
    [
-    "soot",
+    "soot black",
     "#282624"
-   ],
-   [
-    "cream",
-    "#f0e6d0"
    ]
   ],
   "furry": "scales",
   "gear": "a forging hammer and tongs",
-  "change": "persona: Smithing was craftsman in three races, and his blade-naming twist echoed the elf forgemaster's (rule 7 spread); colours: the ember orange copied the two-handed scheme; audit: third bowing showman in one table; apron repeated; lusty: lecher pushed to openly lusty: forges in public to show off, bets on invitations"
+  "change": "persona: Smithing was craftsman in three races, and his blade-naming twist echoed the elf forgemaster's (rule 7 spread); colours: the ember orange copied the two-handed scheme; audit: third bowing showman in one table; apron repeated; lusty: lecher pushed to openly lusty: forges in public to show off, bets on invitations; colors: copper -> sky blue"
  },
  {
   "key": "roguery",
@@ -1432,24 +1432,24 @@
   "expression": "a calm, unblinking stare",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "black executioner's jerkin",
-  "clothing": "a fitted sleeveless black leather executioner's jerkin buttoned high over his broad chest and belly, his heavy scaled arms bare, a white linen sash wound with bandage rolls, tight brown breeches with a visible bulge at the crotch, sturdy boots",
+  "clothing": "a fitted sleeveless black leather executioner's jerkin buttoned high over his broad chest and belly, his heavy scaled arms bare, a white linen sash wound with bandage rolls, tight olive breeches with a visible bulge at the crotch, sturdy boots",
   "colors": [
    [
     "executioner black",
     "#1e1a1c"
    ],
    [
-    "linen",
-    "#e8e0cc"
+    "linen white",
+    "#fadcce"
    ],
    [
-    "terracotta",
-    "#b5583a"
+    "olive",
+    "#756224"
    ]
   ],
   "furry": "scales",
   "gear": "bonesetter's splints and a roll of bandages",
-  "change": "audit: laced linen and leather apron repeated"
+  "change": "audit: laced linen and leather apron repeated; colors: executioner black -> executioner black"
  },
  {
   "key": "alchemy",
@@ -1465,23 +1465,23 @@
   "expression": "a pompous, self-satisfied grin",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "medal-pinned velvet gown and goggles",
-  "clothing": "a long closed cobalt velvet scholar's gown with an oversized white ruff and a row of medals pinned to his chest, brass goggles pushed up between his horns, the sleeves rolled up his beefy scaled forearms, heavy boots",
+  "clothing": "a long closed emerald velvet scholar's gown with an oversized white ruff and a row of medals pinned to his chest, brass goggles pushed up between his horns, the sleeves rolled up his beefy scaled forearms, heavy boots",
   "colors": [
    [
-    "gown cobalt",
-    "#2a4ab0"
-   ],
-   [
-    "medal brass",
-    "#b5893a"
+    "emerald",
+    "#0c9167"
    ],
    [
     "ruff white",
     "#f2efe8"
+   ],
+   [
+    "chartreuse",
+    "#97cc32"
    ]
   ],
   "furry": "scales",
-  "gear": "a bubbling cobalt-blue glowing flask and the vial bandolier",
-  "change": "persona only: four races had the same reckless self-testing alchemist (rule 7); look kept; adults: \"ancient sage\" implied an elder dragonkin; audit: same alchemist coat"
+  "gear": "a bubbling chartreuse glowing flask and the vial bandolier",
+  "change": "persona only: four races had the same reckless self-testing alchemist (rule 7); look kept; adults: \"ancient sage\" implied an elder dragonkin; audit: same alchemist coat; colors: gown cobalt -> emerald"
  }
 ]

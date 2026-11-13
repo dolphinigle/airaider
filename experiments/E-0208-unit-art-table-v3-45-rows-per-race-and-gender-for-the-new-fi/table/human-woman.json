@@ -13,24 +13,24 @@
   "expression": "a wide, cocky grin, one eye narrowed",
   "clothing_family": "revealing",
   "clothing_subtype": "landsknecht doublet laced open",
-  "clothing": "a slashed and puffed crimson-and-saffron landsknecht doublet laced open to a deep neckline, puffed slashed breeches cut at mid-thigh, striped crimson-and-saffron hose, a wide charcoal belt, a feathered charcoal beret tilted on her head, cuffed leather boots",
+  "clothing": "a slashed and puffed cobalt-and-saffron landsknecht doublet laced open to a deep neckline, puffed slashed breeches cut at mid-thigh, striped cobalt-and-saffron hose, a wide fuchsia belt, a feathered fuchsia beret tilted on her head, cuffed leather boots",
   "colors": [
    [
-    "crimson slash",
-    "#b3212e"
+    "cobalt slash",
+    "#1f45a8"
    ],
    [
     "saffron",
     "#e0a92a"
    ],
    [
-    "charcoal",
-    "#2a2a2e"
+    "fuchsia",
+    "#d03fbf"
    ]
   ],
   "furry": "none",
   "gear": "a huge broad-bladed greatsword with a long ricasso, as tall as she is, rested on her shoulder",
-  "change": "new row for Two-handed heavy: a huge greatsword on a curvy, strong but not hyper-muscular build"
+  "change": "new row for Two-handed heavy: a huge greatsword on a curvy, strong but not hyper-muscular build; colors: crimson slash -> cobalt slash"
  },
  {
   "key": "two-handed-graceful",
@@ -70,7 +70,7 @@
   "skill": "Polearm",
   "class": "Melee",
   "from": "Polearm",
-  "action": "keep",
+  "action": "edit",
   "name": "Human glaive sentinel",
   "body": "slender",
   "archetype_family": "kuudere",
@@ -79,11 +79,11 @@
   "expression": "a cool, level stare, lips pressed flat",
   "clothing_family": "armored",
   "clothing_subtype": "lacquered breastplate over split hakama",
-  "clothing": "a fitted white sleeveless top with a high collar and bare shoulders, a black lacquered breastplate, a vermilion hakama skirt split to the hip on both sides showing her long legs in black thigh-high stockings, a vermilion waist sash, black lacquered arm guards and greaves",
+  "clothing": "a fitted white sleeveless top with a high collar and bare shoulders, a black lacquered breastplate, a sky-blue hakama skirt split to the hip on both sides showing her long legs in black thigh-high stockings, a sky-blue waist sash, black lacquered arm guards and greaves",
   "colors": [
    [
-    "vermilion",
-    "#e34234"
+    "sky blue",
+    "#7ab8e8"
    ],
    [
     "white",
@@ -96,7 +96,7 @@
   ],
   "furry": "none",
   "gear": "a glaive with a long curved blade",
-  "change": ""
+  "change": "colors: vermilion -> sky blue"
  },
  {
   "key": "weapon-and-shield",
@@ -244,15 +244,15 @@
   "expression": "a tight, dangerous half-smile, eyes flashing amber",
   "clothing_family": "armored",
   "clothing_subtype": "chainmail halter and fur mantle",
-  "clothing": "a chainmail halter top, a bare toned midriff, a heavy brown fur mantle over one shoulder, a short saffron-yellow tabard skirt under hanging leather tassets, iron bracers, fur-topped boots",
+  "clothing": "a chainmail halter top, a bare toned midriff, a heavy brown fur mantle over one shoulder, a short bottle-green tabard skirt under hanging leather tassets, iron bracers, fur-topped boots",
   "colors": [
    [
     "iron grey",
     "#6b6e72"
    ],
    [
-    "saffron",
-    "#d9a21b"
+    "bottle green",
+    "#0d4a32"
    ],
    [
     "soot black",
@@ -261,7 +261,7 @@
   ],
   "furry": "none",
   "gear": "a spiked morningstar; mid-strike her free forearm sheathes in sleek black fur ending in long hooked claws, wolf ears rise from her hair and her eyes burn amber, her face and figure still her own",
-  "change": "Berserk becomes Beast form (D-0580): she transforms mid-fight into a sleek wolf-cursed form; persona changed from the laughing berserker every race shared"
+  "change": "Berserk becomes Beast form (D-0580): she transforms mid-fight into a sleek wolf-cursed form; persona changed from the laughing berserker every race shared; colors: iron grey -> iron grey"
  },
  {
   "key": "unorthodox-melee",
@@ -466,7 +466,7 @@
   "skill": "Fire",
   "class": "Magic",
   "from": "Fire Magic",
-  "action": "keep",
+  "action": "edit",
   "name": "Human fire sorceress",
   "body": "curvy",
   "archetype_family": "femme fatale",
@@ -475,15 +475,15 @@
   "expression": "a slow, knowing, seductive smile",
   "clothing_family": "revealing",
   "clothing_subtype": "plunging halter gown",
-  "clothing": "a scarlet halter gown plunging to the sternum with a thigh-high slit, a gold chain belt on her hips, sheer white sleeves gathered by gold armlets, gold-strapped scarlet heels",
+  "clothing": "a scarlet halter gown plunging to the sternum with a thigh-high slit, a gold chain belt on her hips, sheer saffron sleeves gathered by gold armlets, gold-strapped scarlet heels",
   "colors": [
    [
     "scarlet",
     "#d0202a"
    ],
    [
-    "white",
-    "#f6f1ea"
+    "saffron",
+    "#f4b400"
    ],
    [
     "gold",
@@ -492,7 +492,7 @@
   ],
   "furry": "none",
   "gear": "an orb of living flame",
-  "change": ""
+  "change": "colors: scarlet -> scarlet"
  },
  {
   "key": "frost-magic",
@@ -739,7 +739,7 @@
   "expression": "a serene, doting smile with a sly glint",
   "clothing_family": "revealing",
   "clothing_subtype": "plunging priestess gown",
-  "clothing": "a white priestess gown with a plunging rose-gold-lined neckline and a high side slit, a lavender sash, a sheer white veil falling from a rose-gold sun diadem, white lace gloves, rose-gold sandals laced up the calves",
+  "clothing": "a white priestess gown with a plunging rose-gold-lined neckline and a high side slit, a royal-blue sash, a sheer white veil falling from a rose-gold sun diadem, white lace gloves, rose-gold sandals laced up the calves",
   "colors": [
    [
     "white",
@@ -750,13 +750,13 @@
     "#d7a08a"
    ],
    [
-    "lavender",
-    "#b9a3d9"
+    "royal blue",
+    "#2850c8"
    ]
   ],
   "furry": "none",
   "gear": "a golden sun staff",
-  "change": "critic: the condescending face contradicted her doting persona"
+  "change": "critic: the condescending face contradicted her doting persona; colors: white -> white"
  },
  {
   "key": "spirit-nature",
@@ -805,15 +805,15 @@
   "expression": "a severe, narrow-eyed stare",
   "clothing_family": "uniform, body-hugging",
   "clothing_subtype": "inquisitor's coat",
-  "clothing": "a fitted black inquisitor's coat buttoned to the throat and tailored to her figure, a red sash at the waist, fitted black breeches, tall black boots, a wide-brimmed black hat, a silver holy symbol on a chain",
+  "clothing": "a fitted black inquisitor's coat buttoned to the throat and tailored to her figure, an ochre sash at the waist, fitted black breeches, tall black boots, a wide-brimmed black hat, a silver holy symbol on a chain",
   "colors": [
    [
     "inquisitor black",
     "#16151a"
    ],
    [
-    "cardinal red",
-    "#a0162a"
+    "ochre",
+    "#b07a1e"
    ],
    [
     "silver",
@@ -822,7 +822,7 @@
   ],
   "furry": "none",
   "gear": "a silver-bound prayer book and a holy-water sprinkler",
-  "change": "new row for Faith: prayer and a relic"
+  "change": "new row for Faith: prayer and a relic; colors: inquisitor black -> inquisitor black"
  },
  {
   "key": "draconic",
@@ -904,7 +904,7 @@
   "expression": "a sweet, fixed smile, eyes too wide",
   "clothing_family": "skintight",
   "clothing_subtype": "harlequin leotard",
-  "clothing": "a black high-cut harlequin leotard with puffed red-and-white sleeves, sheer striped stockings, a ruffled white collar, red heeled boots",
+  "clothing": "a black high-cut harlequin leotard with puffed red-and-sky-blue sleeves, sheer striped stockings, a ruffled sky-blue collar, red heeled boots",
   "colors": [
    [
     "harlequin red",
@@ -915,13 +915,13 @@
     "#1a1719"
    ],
    [
-    "puppet white",
-    "#f5f2f0"
+    "sky blue",
+    "#7ab8e8"
    ]
   ],
   "furry": "none",
   "gear": "a life-size spirit-possessed marionette on glowing strings, fighting for her",
-  "change": "new row for Unorthodox (Spirit): a spirit puppet"
+  "change": "new row for Unorthodox (Spirit): a spirit puppet; colors: harlequin red -> harlequin red"
  },
  {
   "key": "nature",
@@ -1093,7 +1093,7 @@
   "skill": "Tailoring",
   "class": "Work",
   "from": "Tailoring",
-  "action": "keep",
+  "action": "edit",
   "name": "Human couturier",
   "body": "slender",
   "archetype_family": "ojou-sama",
@@ -1102,15 +1102,15 @@
   "expression": "a haughty, appraising look down her nose",
   "clothing_family": "revealing",
   "clothing_subtype": "corset dress under a draped jacket",
-  "clothing": "a black corset dress with a high slit, a cropped lilac tailored jacket draped over her shoulders, sheer black stockings, black stilettos with silver heels, a lilac tape measure around her neck",
+  "clothing": "a turquoise corset dress with a high slit, a cropped lilac tailored jacket draped over her shoulders, sheer black stockings, black stilettos with silver heels, a lilac tape measure around her neck",
   "colors": [
    [
     "lilac",
     "#b79fd6"
    ],
    [
-    "black",
-    "#141217"
+    "turquoise",
+    "#30c0b8"
    ],
    [
     "silver",
@@ -1119,7 +1119,7 @@
   ],
   "furry": "none",
   "gear": "tailor's shears, long ribbons and a pincushion on her wrist",
-  "change": ""
+  "change": "colors: lilac -> lilac"
  },
  {
   "key": "survival",
@@ -1168,7 +1168,7 @@
   "expression": "a dazzling stage smile with a dangerous glint",
   "clothing_family": "skimpy",
   "clothing_subtype": "cabaret corset and fringed skirt",
-  "clothing": "a white satin corset-bodice cut low and short above the navel, a short pink tiered skirt edged with gold fringe, long pink gloves, a pink feather fan at her hip, pink heels",
+  "clothing": "a sky-blue satin corset-bodice cut low and short above the navel, a short pink tiered skirt edged with gold fringe, long pink gloves, a pink feather fan at her hip, pink heels",
   "colors": [
    [
     "pink",
@@ -1179,20 +1179,20 @@
     "#d4a53a"
    ],
    [
-    "white",
-    "#faf6f6"
+    "sky blue",
+    "#7ab8e8"
    ]
   ],
   "furry": "none",
   "gear": "a lute with a silver rose inlay",
-  "change": "setting sweep: subtype \"bikini\" is modern; audit: new twist and outfit: a heartbreaker tavern singer in a cabaret corset"
+  "change": "setting sweep: subtype \"bikini\" is modern; audit: new twist and outfit: a heartbreaker tavern singer in a cabaret corset; colors: pink -> pink"
  },
  {
   "key": "negotiation",
   "skill": "Negotiation",
   "class": "Work",
   "from": "Negotiation",
-  "action": "keep",
+  "action": "edit",
   "name": "Human guild heiress",
   "body": "slender",
   "archetype_family": "schemer",
@@ -1201,7 +1201,7 @@
   "expression": "a sweet, polite smile with cold, calculating eyes",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "gown",
-  "clothing": "a high-necked emerald velvet gown fitted close to her figure from throat to hips, long fitted sleeves, gold buttons up the front, the skirt falling to her ankles, a gold chain belt, emerald heeled shoes",
+  "clothing": "a high-necked emerald velvet gown fitted close to her figure from throat to hips, long fitted sleeves, gold buttons up the front, the skirt falling to her ankles, a gold chain belt, purple heeled shoes",
   "colors": [
    [
     "emerald",
@@ -1212,13 +1212,13 @@
     "#c9a23a"
    ],
    [
-    "ivory",
-    "#f3eee2"
+    "purple",
+    "#5e2a8a"
    ]
   ],
   "furry": "none",
   "gear": "a gold-clasped ledger and a heavy coin purse",
-  "change": ""
+  "change": "colors: emerald -> emerald"
  },
  {
   "key": "leadership",
@@ -1366,7 +1366,7 @@
   "expression": "a sly, knowing half-smile",
   "clothing_family": "skintight",
   "clothing_subtype": "fitted silks under a noble's coat",
-  "clothing": "a skin-tight black silk bodice and breeches under an open plum velvet noblewoman's coat with gold frogging, a lace jabot at her throat, a plumed plum hat, black thigh-high boots",
+  "clothing": "a skin-tight black silk bodice and breeches under an open plum velvet noblewoman's coat with rose-pink frogging, a lace jabot at her throat, a plumed plum hat, black thigh-high boots",
   "colors": [
    [
     "black",
@@ -1377,13 +1377,13 @@
     "#6a2a5a"
    ],
    [
-    "gold",
-    "#c9a23a"
+    "rose",
+    "#d9607a"
    ]
   ],
   "furry": "none",
   "gear": "a forged deed, a false signet ring and a stiletto hidden in her sleeve",
-  "change": "critic: zipper is modern -> laced front; audit: new twist (con artist) and outfit (silks under a noble's coat)"
+  "change": "critic: zipper is modern -> laced front; audit: new twist (con artist) and outfit (silks under a noble's coat); colors: black -> black"
  },
  {
   "key": "animal-handling",
@@ -1423,7 +1423,7 @@
   "skill": "Doctor",
   "class": "Work",
   "from": "Doctor",
-  "action": "keep",
+  "action": "edit",
   "name": "Human field medic",
   "body": "voluptuous",
   "archetype_family": "onee-san",
@@ -1432,11 +1432,11 @@
   "expression": "a calm, gentle smile",
   "clothing_family": "revealing",
   "clothing_subtype": "short coat dress",
-  "clothing": "a short fitted white coat dress with a deep neckline, a sage corset belt cinching her waist, a crimson cross armband, white thigh-high stockings, sage heeled boots",
+  "clothing": "a short fitted royal-blue coat dress with a deep neckline, a sage corset belt cinching her waist, a crimson cross armband, white thigh-high stockings, sage heeled boots",
   "colors": [
    [
-    "white",
-    "#f8f6f2"
+    "royal blue",
+    "#2850c8"
    ],
    [
     "sage",
@@ -1449,7 +1449,7 @@
   ],
   "furry": "none",
   "gear": "a satchel of bandages and herbs",
-  "change": ""
+  "change": "colors: white -> royal blue"
  },
  {
   "key": "alchemy",

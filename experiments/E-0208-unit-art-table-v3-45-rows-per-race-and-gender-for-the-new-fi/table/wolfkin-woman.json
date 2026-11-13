@@ -70,7 +70,7 @@
   "skill": "Polearm",
   "class": "Melee",
   "from": "Polearm",
-  "action": "keep",
+  "action": "edit",
   "name": "Wolfkin spear huntress",
   "body": "athletic",
   "archetype_family": "strict disciplinarian",
@@ -79,11 +79,11 @@
   "expression": "a proud, cold stare with a hint of a predatory smile",
   "clothing_family": "skintight",
   "clothing_subtype": "open-sided leotard and gold greaves",
-  "clothing": "a crimson sleeveless bodysuit with high-cut legs and open sides at the waist, a white half-cape on one shoulder, gold vambraces, gold-armored thigh-high greaves",
+  "clothing": "a teal sleeveless bodysuit with high-cut legs and open sides at the waist, a white half-cape on one shoulder, gold vambraces, gold-armored thigh-high greaves",
   "colors": [
    [
-    "crimson",
-    "#a8172a"
+    "teal",
+    "#1a7a7a"
    ],
    [
     "white",
@@ -96,7 +96,7 @@
   ],
   "furry": "ears",
   "gear": "a long spear with a gold winged blade",
-  "change": ""
+  "change": "colors: crimson -> teal"
  },
  {
   "key": "weapon-and-shield",
@@ -178,7 +178,7 @@
   "expression": "chin up, looking down her nose with a superior smirk",
   "clothing_family": "military",
   "clothing_subtype": "open hussar dolman and pelisse",
-  "clothing": "a bottle-green hussar pelisse trimmed in white fur slung from one shoulder over an open gold-frogged dolman and a white chest wrap, a bare midriff, a bottle-green skirt slit to the hip, white thigh-high stockings, black heeled boots",
+  "clothing": "a bottle-green hussar pelisse trimmed in white fur slung from one shoulder over an open gold-frogged dolman and a rose chest wrap, a bare midriff, a bottle-green skirt slit to the hip, rose thigh-high stockings, black heeled boots",
   "colors": [
    [
     "bottle green",
@@ -189,13 +189,13 @@
     "#c9a23a"
    ],
    [
-    "white",
-    "#f4f3ee"
+    "rose",
+    "#d9607a"
    ]
   ],
   "furry": "ears",
   "gear": "a curved hussar sabre in a gilt sheath",
-  "change": "military family moved here from Crossbow (key spread); her open navy military dress coat was already military-themed, outfit unchanged; audit: outfit now an open green hussar dolman and pelisse; sabre for the katana"
+  "change": "military family moved here from Crossbow (key spread); her open navy military dress coat was already military-themed, outfit unchanged; audit: outfit now an open green hussar dolman and pelisse; sabre for the katana; colors: bottle green -> bottle green"
  },
  {
   "key": "unarmed",
@@ -211,24 +211,24 @@
   "expression": "a wide, fierce grin with teeth bared",
   "clothing_family": "revealing",
   "clothing_subtype": "pit-fighter's wraps",
-  "clothing": "a red cloth chest wrap bound tight, black fighting shorts slit at the thighs with a red waistband, white wraps on her shins, bare feet",
+  "clothing": "a mustard-yellow cloth chest wrap bound tight, black fighting shorts slit at the thighs with a mustard-yellow waistband, lime wraps on her shins, bare feet",
   "colors": [
    [
-    "red",
-    "#c0242d"
+    "mustard yellow",
+    "#e0b020"
    ],
    [
     "black",
     "#18171a"
    ],
    [
-    "white wraps",
-    "#ecebe4"
+    "lime",
+    "#7fbf3f"
    ]
   ],
   "furry": "ears",
-  "gear": "white-taped fists and steel bracers",
-  "change": "critic: sportswear framing is modern -> pit-fighter's chest wrap"
+  "gear": "lime-taped fists and steel bracers",
+  "change": "critic: sportswear framing is modern -> pit-fighter's chest wrap; colors: red -> mustard yellow"
  },
  {
   "key": "natural-weapons",
@@ -409,15 +409,15 @@
   "expression": "a steady, level stare",
   "clothing_family": "military",
   "clothing_subtype": "regimental coat",
-  "clothing": "a fitted grey-green regimental coat with red facings and brass buttons, buttoned snug over her bust, white crossbelts, tight white breeches, black gaiters, a tall grenadier cap set between her wolf ears",
+  "clothing": "a fitted grey-green regimental coat with yellow facings and brass buttons, buttoned snug over her bust, white crossbelts, tight white breeches, black gaiters, a tall grenadier cap set between her wolf ears",
   "colors": [
    [
     "grey green",
     "#5a6a4e"
    ],
    [
-    "facing red",
-    "#b8262a"
+    "yellow facings",
+    "#f2e04a"
    ],
    [
     "crossbelt white",
@@ -426,7 +426,7 @@
   ],
   "furry": "ears",
   "gear": "a long flintlock musket with a fixed bayonet",
-  "change": "new row for Firearm, in the new military family"
+  "change": "new row for Firearm, in the new military family; colors: grey green -> grey green"
  },
  {
   "key": "unorthodox-ranged",
@@ -508,15 +508,15 @@
   "expression": "an icy, unbothered stare",
   "clothing_family": "skintight",
   "clothing_subtype": "clinging ice-silk gown",
-  "clothing": "a skin-tight frost-white silk gown clinging from throat to ankles, sheer pale-blue sleeves, frosted lace at the high collar, a pale-blue ribbon choker, silver-heeled slippers",
+  "clothing": "a skin-tight frost-white silk gown clinging from throat to ankles, sheer violet sleeves, frosted lace at the high collar, a violet ribbon choker, silver-heeled slippers",
   "colors": [
    [
-    "pale blue",
-    "#a9d3ec"
+    "violet",
+    "#7a3fb0"
    ],
    [
-    "white",
-    "#f5f8fb"
+    "frost white",
+    "#f4f4f6"
    ],
    [
     "silver",
@@ -525,7 +525,7 @@
   ],
   "furry": "ears",
   "gear": "an ice-crystal wand",
-  "change": "persona changed from the kuudere ice queen three races had on Frost (rule 7); look kept; audit: outfit now a clinging ice-silk gown"
+  "change": "persona changed from the kuudere ice queen three races had on Frost (rule 7); look kept; audit: outfit now a clinging ice-silk gown; colors: pale blue -> violet"
  },
  {
   "key": "lightning-magic",
@@ -574,15 +574,15 @@
   "expression": "a mocking, heavy-lidded smirk",
   "clothing_family": "revealing",
   "clothing_subtype": "sheer robe over bodice",
-  "clothing": "a long sheer black chiffon robe trailing to the ground, open over a deep-purple silk bodice and a short silk skirt, a high standing lace collar, silver crescent pins between her ears, blood-red heels",
+  "clothing": "a long sheer orchid chiffon robe trailing to the ground, open over a deep-purple silk bodice and a short silk skirt, a high standing lace collar, silver crescent pins between her ears, blood-red heels",
   "colors": [
    [
     "deep purple",
     "#3d1a5c"
    ],
    [
-    "black",
-    "#141216"
+    "orchid",
+    "#c060b0"
    ],
    [
     "blood red",
@@ -591,7 +591,7 @@
   ],
   "furry": "ears",
   "gear": "a cursed black grimoire",
-  "change": "audit: outfit now a sheer trailing robe over a bodice"
+  "change": "audit: outfit now a sheer trailing robe over a bodice; colors: deep purple -> deep purple"
  },
  {
   "key": "elemental-magic",
@@ -607,15 +607,15 @@
   "expression": "a dramatic, sweeping grin, one hand over her eye",
   "clothing_family": "skintight",
   "clothing_subtype": "moon-phase leotard",
-  "clothing": "a high-cut night-sky leotard with four colored moon-phase panels, a sheer starry cape, silver thigh-high boots, a silver crescent circlet",
+  "clothing": "a high-cut night-sky leotard with four colored moon-phase panels, a sheer starry cape, lilac thigh-high boots, a silver crescent circlet",
   "colors": [
    [
     "night sky",
     "#1a1f45"
    ],
    [
-    "moon silver",
-    "#c8ccd8"
+    "lilac",
+    "#c8a2c8"
    ],
    [
     "eclipse red",
@@ -624,7 +624,7 @@
   ],
   "furry": "ears",
   "gear": "four small moons of fire, water, stone and wind circling her raised hand",
-  "change": "new row for Elemental; audit: new twist: a shadow court of element knights"
+  "change": "new row for Elemental; audit: new twist: a shadow court of element knights; colors: night sky -> night sky"
  },
  {
   "key": "blood-magic",
@@ -673,15 +673,15 @@
   "expression": "a quiet, faraway look, lips barely parted",
   "clothing_family": "uniform, body-hugging",
   "clothing_subtype": "court mage's uniform",
-  "clothing": "a fitted mirror-silver court mage's coat with a high collar, tailored to her figure and buttoned to the hip, a short shadow-navy cape, tight navy breeches, silver gloves, heeled boots",
+  "clothing": "a fitted mirror-silver court mage's coat with a high collar, tailored to her figure and buttoned to the hip, a short royal-blue cape, tight royal-blue breeches, silver gloves, heeled boots",
   "colors": [
    [
     "mirror silver",
     "#c8ced8"
    ],
    [
-    "shadow navy",
-    "#1e2440"
+    "royal blue",
+    "#2850c8"
    ],
    [
     "glass teal",
@@ -690,7 +690,7 @@
   ],
   "furry": "ears",
   "gear": "a silver hand mirror whose reflection steps out to cast with her",
-  "change": "new row for Unorthodox (Magic): mirror magic"
+  "change": "new row for Unorthodox (Magic): mirror magic; colors: mirror silver -> mirror silver"
  },
  {
   "key": "fae",
@@ -937,7 +937,7 @@
   "expression": "a warm, motherly smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "halter and slit sarong",
-  "clothing": "a leaf-green halter top knotted under the bust, a peach sarong slung low on her wide hips with a long slit, a cream sash, vine wraps on her forearms and calves, brown sandals",
+  "clothing": "a leaf-green halter top knotted under the bust, a peach sarong slung low on her wide hips with a long slit, a teal sash, vine wraps on her forearms and calves, brown sandals",
   "colors": [
    [
     "leaf green",
@@ -948,13 +948,13 @@
     "#f2b48c"
    ],
    [
-    "cream",
-    "#f1e8d2"
+    "teal",
+    "#1a7a7a"
    ]
   ],
   "furry": "ears",
   "gear": "a bone-handled sickle and a bundle of fresh herbs",
-  "change": "watering can swapped for a sickle and herbs: three races' Nature rows carried a watering can (rule 7 look spread); persona and outfit kept; critic: third plant-guarding druid -> the warband's secret-garden provider"
+  "change": "watering can swapped for a sickle and herbs: three races' Nature rows carried a watering can (rule 7 look spread); persona and outfit kept; critic: third plant-guarding druid -> the warband's secret-garden provider; colors: leaf green -> leaf green"
  },
  {
   "key": "athletics",
@@ -1003,11 +1003,11 @@
   "expression": "a flustered, sheepish smile",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "miner's coverall and candle helmet",
-  "clothing": "a hooded rust-red canvas miners'-guild coverall with the hood down behind her neck, cinched by a wide leather belt at her slim waist, the canvas filling out over her full bust and round hips, padded iron-grey leather knee pads, sturdy soot-grey work boots, an old dented iron helmet with a tallow candle in a little iron cup on its brim, set between her wolf ears",
+  "clothing": "a hooded teal canvas miners'-guild coverall with the hood down behind her neck, cinched by a wide leather belt at her slim waist, the canvas filling out over her full bust and round hips, padded iron-grey leather knee pads, sturdy soot-grey work boots, an old dented iron helmet with a tallow candle in a little iron cup on its brim, set between her wolf ears",
   "colors": [
    [
-    "rust red",
-    "#8a3b26"
+    "teal",
+    "#1a7a7a"
    ],
    [
     "iron grey",
@@ -1020,7 +1020,7 @@
   ],
   "furry": "ears",
   "gear": "a pickaxe",
-  "change": "family label dojikko -> klutz; audit: new twist: indestructible klutz"
+  "change": "family label dojikko -> klutz; audit: new twist: indestructible klutz; colors: rust red -> teal"
  },
  {
   "key": "cooking",
@@ -1168,24 +1168,24 @@
   "expression": "a flustered glare, cheeks pink",
   "clothing_family": "skintight",
   "clothing_subtype": "knotwork-trimmed knit gown",
-  "clothing": "a skin-tight ruby-red knit gown with gold knotwork bands at the collar and hips, slit to the thigh, a short gold-trimmed fur cape, tall black boots",
+  "clothing": "a skin-tight ruby-red knit gown with sea-blue knotwork bands at the collar and hips, slit to the thigh, a short sea-blue-trimmed fur cape, tall black boots",
   "colors": [
    [
-    "gold",
-    "#d2a83a"
+    "ruby",
+    "#9b1030"
    ],
    [
     "black",
     "#161418"
    ],
    [
-    "ruby",
-    "#9b1030"
+    "sea blue",
+    "#2a7fd4"
    ]
   ],
   "furry": "ears",
   "gear": "a gold lyre",
-  "change": "persona and outfit changed: every race's Artistry row was an idol/diva (rule 7); colors and lyre kept; audit: outfit now a knotwork-trimmed ruby knit gown"
+  "change": "persona and outfit changed: every race's Artistry row was an idol/diva (rule 7); colors and lyre kept; audit: outfit now a knotwork-trimmed ruby knit gown; colors: gold -> ruby"
  },
  {
   "key": "negotiation",
@@ -1201,11 +1201,11 @@
   "expression": "a big, breathless grin mid-sentence",
   "clothing_family": "revealing",
   "clothing_subtype": "market blouse and slit skirt",
-  "clothing": "a low-cut cream market blouse tied at the waist, a bright burgundy patterned skirt slit at the side, gold coin bracelets, a burgundy headscarf knotted between her ears, sandals",
+  "clothing": "a low-cut cream market blouse tied at the waist, a bright amethyst patterned skirt slit at the side, gold coin bracelets, an amethyst headscarf knotted between her ears, sandals",
   "colors": [
    [
-    "burgundy",
-    "#6e1424"
+    "amethyst",
+    "#8a4fbf"
    ],
    [
     "cream",
@@ -1218,7 +1218,7 @@
   ],
   "furry": "ears",
   "gear": "a brass coin scale and a sack of bargains",
-  "change": "persona and outfit changed: five races' Negotiation rows were schemers in fine clothes (rule 7); colors kept"
+  "change": "persona and outfit changed: five races' Negotiation rows were schemers in fine clothes (rule 7); colors kept; colors: burgundy -> amethyst"
  },
  {
   "key": "leadership",
@@ -1300,7 +1300,7 @@
   "expression": "a cool, composed look over the top of her glasses",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "archivist's dress",
-  "clothing": "a parchment-cream blouse open at the collar under a fitted plum velvet doublet-dress with a long side slit, black stockings, heeled ankle boots, the archive keys on a chatelaine at her hip",
+  "clothing": "a parchment-cream blouse open at the collar under a fitted plum velvet doublet-dress with a long side slit, bottle-green stockings, heeled ankle boots, the archive keys on a chatelaine at her hip",
   "colors": [
    [
     "plum",
@@ -1311,13 +1311,13 @@
     "#e8dcbc"
    ],
    [
-    "ink black",
-    "#141418"
+    "bottle green",
+    "#0d4a32"
    ]
   ],
   "furry": "ears",
   "gear": "a ring of iron archive keys and a sealed letter",
-  "change": "books and quill swapped for archive keys and a sealed letter: three races' Lore rows carried an armful of books and a quill (rule 7 look spread); persona and outfit kept; critic: pencil skirt and office suit are modern -> velvet doublet-dress"
+  "change": "books and quill swapped for archive keys and a sealed letter: three races' Lore rows carried an armful of books and a quill (rule 7 look spread); persona and outfit kept; critic: pencil skirt and office suit are modern -> velvet doublet-dress; colors: plum -> plum"
  },
  {
   "key": "smithing",
@@ -1366,15 +1366,15 @@
   "expression": "a slow, teasing wink",
   "clothing_family": "revealing",
   "clothing_subtype": "laced leather top and shorts",
-  "clothing": "a fitted charcoal leather top with a deep laced neckline over her chest, a crimson sash, charcoal leather shorts with silver buckles, a short hooded cape, thigh-high charcoal boots with dagger straps",
+  "clothing": "a fitted charcoal leather top with a deep laced neckline over her chest, a rose-pink sash, charcoal leather shorts with silver buckles, a short hooded cape, thigh-high charcoal boots with dagger straps",
   "colors": [
    [
     "charcoal",
     "#2e2d31"
    ],
    [
-    "crimson",
-    "#b0172a"
+    "rose pink",
+    "#d9607a"
    ],
    [
     "silver",
@@ -1383,7 +1383,7 @@
   ],
   "furry": "ears",
   "gear": "lockpicks and a stiletto",
-  "change": "persona changed: four races' Roguery rows were the same steal-it-and-give-it-back trickster; look kept; critic: zipper is modern -> laced neckline"
+  "change": "persona changed: four races' Roguery rows were the same steal-it-and-give-it-back trickster; look kept; critic: zipper is modern -> laced neckline; colors: charcoal -> charcoal"
  },
  {
   "key": "animal-handling",

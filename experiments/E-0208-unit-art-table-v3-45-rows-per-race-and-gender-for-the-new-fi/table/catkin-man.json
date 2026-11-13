@@ -46,24 +46,24 @@
   "expression": "a half-lidded, unbothered look",
   "clothing_family": "revealing",
   "clothing_subtype": "sleeveless jinbaori open, frayed scarf",
-  "clothing": "a charcoal sleeveless jinbaori war-vest hanging open over his black-furred panther chest, a frayed red scarf, loose black trousers cut at mid-calf with wrapped shins and a visible bulge at the crotch, bare paws",
+  "clothing": "an indigo sleeveless jinbaori war-vest hanging open over his black-furred panther chest, a frayed mustard-yellow scarf, loose black trousers cut at mid-calf with wrapped shins and a visible bulge at the crotch, bare paws",
   "colors": [
    [
-    "charcoal",
-    "#2e2d33"
+    "indigo",
+    "#331873"
    ],
    [
-    "scarf red",
-    "#b3202e"
+    "mustard yellow",
+    "#bbb223"
    ],
    [
-    "steel blue",
-    "#6f8aa6"
+    "black",
+    "#181218"
    ]
   ],
   "furry": "furry",
   "gear": "a very long nodachi drawn in one smooth arc and held with easy finesse",
-  "change": "new row for the Two-handed graceful style; audit: napper hook and the open kimono repeated"
+  "change": "new row for the Two-handed graceful style; audit: napper hook and the open kimono repeated; colors: charcoal -> indigo"
  },
  {
   "key": "polearm",
@@ -78,25 +78,25 @@
   "personality": "loyal, earnest, deadpan; obeys every order to the letter, jokes included",
   "expression": "a dead-serious, wide-eyed stare",
   "clothing_family": "armored",
-  "clothing_subtype": "white cuirassier half-armour",
-  "clothing": "white-enamelled cuirassier half-armour: a breastplate and long tassets to mid-thigh, an open burgonet helm between his ears, his thick furry arms bare, a jade sash, fitted dark trousers with a visible bulge at the crotch, steel-capped boots",
+  "clothing_subtype": "baby-blue cuirassier half-armour",
+  "clothing": "baby-blue-enamelled cuirassier half-armour: a breastplate and long tassets to mid-thigh, an open burgonet helm between his ears, his thick furry arms bare, a navy sash, fitted navy trousers with a visible bulge at the crotch, steel-capped boots",
   "colors": [
    [
-    "white enamel",
-    "#e8ebee"
+    "baby-blue enamel",
+    "#a8cbe8"
    ],
    [
-    "jade sash",
-    "#2f8a6a"
+    "navy",
+    "#292e49"
    ],
    [
-    "crimson tassel",
-    "#a8242c"
+    "silver",
+    "#bfbfca"
    ]
   ],
   "furry": "furry",
-  "gear": "a long halberd with a jade-lacquered shaft and a crimson tassel",
-  "change": "audit: same armour on the same key"
+  "gear": "a long halberd with a navy-lacquered shaft and a silver tassel",
+  "change": "audit: same armour on the same key; colors: white enamel -> baby-blue enamel"
  },
  {
   "key": "weapon-and-shield",
@@ -211,24 +211,24 @@
   "expression": "a big villainous sneer with fangs bared",
   "clothing_family": "skimpy",
   "clothing_subtype": "wrestling trunks",
-  "clothing": "black wrestling trunks with gold trim and a visible bulge at the crotch, a crimson sash knotted at the hip with its ends trailing, crimson hand wraps to the forearm, black ankle wraps, bare paws",
+  "clothing": "magenta wrestling trunks with lemon-yellow trim and a visible bulge at the crotch, a black sash knotted at the hip with its ends trailing, black hand wraps to the forearm, magenta ankle wraps, bare paws",
   "colors": [
    [
+    "magenta",
+    "#d41955"
+   ],
+   [
     "black",
-    "#1a1a1c"
+    "#18181a"
    ],
    [
-    "crimson",
-    "#b01e2c"
-   ],
-   [
-    "gold",
-    "#c9a23a"
+    "lemon yellow",
+    "#eee559"
    ]
   ],
   "furry": "furry",
-  "gear": "his wrapped fists and a gold fairground prize belt slung over one shoulder",
-  "change": "audit: second arena star"
+  "gear": "his wrapped fists and a lemon-yellow fairground prize belt slung over one shoulder",
+  "change": "audit: second arena star; colors: black -> magenta"
  },
  {
   "key": "natural-weapons",
@@ -466,7 +466,7 @@
   "skill": "Fire",
   "class": "Magic",
   "from": "Fire Magic",
-  "action": "keep",
+  "action": "edit",
   "name": "Catkin pyromancer",
   "body": "bara",
   "archetype_family": "hot-blooded hero",
@@ -475,24 +475,24 @@
   "expression": "a furious scowl, mouth open mid-yell, cheeks flushed",
   "clothing_family": "revealing",
   "clothing_subtype": "belly window",
-  "clothing": "a sleeveless scarlet battle-robe with gold flame trim, cut with a window over his furry belly, his thick furry arms and shoulders bare, a wide black sash, fitted black trousers with a visible bulge at the crotch, scarlet-laced boots",
+  "clothing": "a sleeveless deep-violet battle-robe with tangerine flame trim, cut with a window over his furry belly, his thick furry arms and shoulders bare, a wide black sash, fitted black trousers with a visible bulge at the crotch, violet-laced boots",
   "colors": [
    [
-    "scarlet",
-    "#c4161c"
+    "deep violet",
+    "#5a2185"
+   ],
+   [
+    "tangerine",
+    "#ff8731"
    ],
    [
     "black",
-    "#1a1a1c"
-   ],
-   [
-    "flame gold",
-    "#d9a520"
+    "#14171a"
    ]
   ],
   "furry": "furry",
   "gear": "a fire tome bound in black iron, its pages smoldering",
-  "change": ""
+  "change": "colors: scarlet -> deep violet"
  },
  {
   "key": "frost-magic",
@@ -805,24 +805,24 @@
   "expression": "a serene, half-closed gaze",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "fitted wrap tunic",
-  "clothing": "a fitted saffron wrap tunic crossed and belted tight over his sand-furred chest, the sleeves pushed up to show prayer-script strips wound round his forearms, fitted linen trousers with a visible bulge at the crotch, wrapped feet",
+  "clothing": "a fitted saffron wrap tunic crossed and belted tight over his sand-furred chest, the sleeves pushed up to show lapis-blue prayer-script strips wound round his forearms, fitted white linen trousers with a visible bulge at the crotch, wrapped feet",
   "colors": [
    [
-    "temple bronze",
-    "#b07a3a"
+    "saffron",
+    "#ffb900"
    ],
    [
     "lapis blue",
-    "#2a4a9a"
+    "#2d449a"
    ],
    [
-    "linen white",
+    "white linen",
     "#f2ede0"
    ]
   ],
   "furry": "furry",
   "gear": "a hand prayer wheel spinning out ribbons of glowing script",
-  "change": "new row for the Faith style; audit: third penitent"
+  "change": "new row for the Faith style; audit: third penitent; colors: temple bronze -> saffron"
  },
  {
   "key": "draconic",
@@ -838,24 +838,24 @@
   "expression": "a sour, put-upon scowl, eyes glowing red",
   "clothing_family": "skimpy",
   "clothing_subtype": "brand and rolled dock trousers",
-  "clothing": "bare-chested, a glowing dragon brand burned across his ginger furry chest, loose ash-grey dock-labourer's trousers rolled to the knee and held with a rope belt, a visible bulge at the crotch, iron arm rings, bare paws",
+  "clothing": "bare-chested, a glowing red dragon brand burned across his ginger furry chest, loose khaki dock-labourer's trousers rolled to the knee and held with a rope belt, a visible bulge at the crotch, iron-grey arm rings, bare paws",
   "colors": [
    [
-    "ember amber",
-    "#e0902a"
+    "khaki",
+    "#a8a070"
    ],
    [
-    "ash grey",
-    "#5c5a5e"
+    "iron grey",
+    "#4a4e52"
    ],
    [
-    "ginger cream",
-    "#f0d8b0"
+    "dragon red",
+    "#c8202a"
    ]
   ],
   "furry": "furry",
   "gear": "clawed fists; the brand on his chest flares into a red dragon spirit",
-  "change": "new row for the Draconic style; audit: loincloth repeated in one table; arguing-with-the-spirit hook repeated"
+  "change": "new row for the Draconic style; audit: loincloth repeated in one table; arguing-with-the-spirit hook repeated; colors: ember amber -> khaki"
  },
  {
   "key": "animal-companion",
@@ -871,24 +871,24 @@
   "expression": "a cool, appraising squint, lip curled",
   "clothing_family": "skimpy",
   "clothing_subtype": "harness with short kilt",
-  "clothing": "a crossed leather beast-handler's harness with rust-orange buckles over his furry chest, a short dark leather kilt split at the front over fitted leather shorts with a visible bulge at the crotch, leather forearm guards, wrapped shins, bare paws",
+  "clothing": "a crossed olive-dyed leather beast-handler's harness with brass buckles over his furry chest, a short black leather kilt split at the front over fitted leather shorts with a visible bulge at the crotch, black leather forearm guards, wrapped shins, bare paws",
   "colors": [
    [
-    "dark leather",
-    "#3a2a1e"
+    "olive-dyed leather",
+    "#536e1b"
    ],
    [
-    "rust orange",
-    "#c4581e"
+    "brass",
+    "#b69547"
    ],
    [
-    "iron grey",
-    "#6b6f75"
+    "black",
+    "#17131e"
    ]
   ],
   "furry": "furry",
   "gear": "a coiled leather whip, with his big orange striped tiger companion at his side in every battle pose",
-  "change": "audit: the brief's own example pair"
+  "change": "audit: the brief's own example pair; colors: dark leather -> olive-dyed leather"
  },
  {
   "key": "unorthodox-spirit",
@@ -1003,31 +1003,31 @@
   "expression": "a calm, determined, kindly smile",
   "clothing_family": "revealing",
   "clothing_subtype": "miner's hood-cape over bare chest",
-  "clothing": "a short padded leather miner's hood-cape over his head and shoulders, nothing over his furry chest and round belly, a wide leather belt hung with crystal pouches, slate-blue work trousers tight at the hips with a visible bulge at the crotch, heavy black boots",
+  "clothing": "a short padded mustard-yellow leather miner's hood-cape over his head and shoulders, nothing over his furry chest and round belly, a wide leather belt hung with crystal pouches, woad-blue work trousers tight at the hips with a visible bulge at the crotch, heavy black boots",
   "colors": [
    [
-    "soot grey",
-    "#4a4a4e"
+    "mustard yellow",
+    "#cda512"
    ],
    [
-    "ochre",
-    "#c8952a"
+    "woad blue",
+    "#435b9a"
    ],
    [
-    "slate blue",
-    "#4a5a72"
+    "black",
+    "#161f1d"
    ]
   ],
   "furry": "furry",
   "gear": "a big pickaxe, with a brass lantern hung on his belt",
-  "change": "setting: \"bulldozer\" is a modern machine word; audit: rescuer hook and the suspenders outfit repeated"
+  "change": "setting: \"bulldozer\" is a modern machine word; audit: rescuer hook and the suspenders outfit repeated; colors: soot grey -> mustard yellow"
  },
  {
   "key": "cooking",
   "skill": "Cooking",
   "class": "Work",
   "from": "Cooking",
-  "action": "keep",
+  "action": "edit",
   "name": "Catkin camp cook",
   "body": "musclegut",
   "archetype_family": "gentle giant",
@@ -1036,24 +1036,24 @@
   "expression": "a scary scarred face softened by a small humming smile",
   "clothing_family": "uniform, body-hugging",
   "clothing_subtype": "service (chef)",
-  "clothing": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+  "clothing": "a snug butter-yellow chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long cherry-red apron, a tall butter-yellow toque, fitted navy trousers with a visible bulge at the crotch, heavy boots",
   "colors": [
    [
-    "chef white",
-    "#f2f2ee"
+    "butter yellow",
+    "#f3e3a0"
    ],
    [
-    "bright orange",
-    "#e07a2a"
+    "cherry red",
+    "#c41e3a"
    ],
    [
-    "slate grey",
-    "#4a4e55"
+    "navy",
+    "#1b2747"
    ]
   ],
   "furry": "furry",
   "gear": "a long filleting knife and a whole fish on a wooden board",
-  "change": ""
+  "change": "colors: chef white -> butter yellow"
  },
  {
   "key": "crafting",
@@ -1102,15 +1102,15 @@
   "expression": "a charming smirk and a wink",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "corset vest over fitted shirt",
-  "clothing": "a black corset vest laced tight over a high-collared fitted plum silk shirt, the silk sleeves pushed up over his lilac-grey furry forearms, a tape measure worn like a sash, fitted plum trousers with a visible bulge at the crotch, pointed silver-buckled shoes",
+  "clothing": "a black corset vest laced tight over a high-collared fitted orchid silk shirt, the silk sleeves pushed up over his lilac-grey furry forearms, a tape measure worn like a sash, fitted black trousers with a visible bulge at the crotch, pointed silver-buckled shoes",
   "colors": [
    [
-    "corset black",
+    "black",
     "#1c1a20"
    ],
    [
-    "plum",
-    "#5a2a4a"
+    "orchid",
+    "#e2a6dc"
    ],
    [
     "silver",
@@ -1119,7 +1119,7 @@
   ],
   "furry": "furry",
   "gear": "a pair of long silver shears and a pincushion on his wrist",
-  "change": "audit: second lavender vest"
+  "change": "audit: second lavender vest; colors: corset black -> black"
  },
  {
   "key": "survival",
@@ -1291,7 +1291,7 @@
   "skill": "Lore",
   "class": "Work",
   "from": "Lore",
-  "action": "keep",
+  "action": "edit",
   "name": "Catkin bookish scholar",
   "body": "bear",
   "archetype_family": "strict perfectionist",
@@ -1300,24 +1300,24 @@
   "expression": "a stern, disapproving frown over the spectacles",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "academy gown",
-  "clothing": "a tweed academy scholar's gown with a crimson hood at the back, worn over a white linen shirt with rolled sleeves and a buttoned brown waistcoat that strains over his belly, the gown's wide sleeves pushed back over his thick ginger-striped furry forearms, fitted brown trousers, polished buckled shoes",
+  "clothing": "a plum tweed academy scholar's gown with a mustard hood at the back, worn over a cream linen shirt with rolled sleeves and a buttoned plum waistcoat that strains over his belly, the gown's wide sleeves pushed back over his thick ginger-striped furry forearms, fitted plum trousers, polished buckled shoes",
   "colors": [
    [
-    "tweed brown",
-    "#6a5a40"
+    "plum",
+    "#5e0d4c"
    ],
    [
-    "academy crimson",
-    "#8a1f2a"
+    "mustard",
+    "#b59c23"
    ],
    [
-    "brass",
-    "#b8913a"
+    "cream",
+    "#ffe5cc"
    ]
   ],
   "furry": "furry",
   "gear": "a heavy brass-bound tome and a quill",
-  "change": ""
+  "change": "colors: tweed brown -> plum"
  },
  {
   "key": "smithing",
@@ -1333,24 +1333,24 @@
   "expression": "a big dopey, beaming grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "fundoshi and sweat towel",
-  "clothing": "a soot-black loin wrap knotted at the hip like a fundoshi, his spotted furry chest and belly bare, a sweat towel round his neck, thick leather forge gauntlets, heavy boots",
+  "clothing": "an indigo loin wrap knotted at the hip like a fundoshi, his spotted furry chest and belly bare, a white sweat towel round his neck, thick tan leather forge gauntlets, heavy boots",
   "colors": [
    [
-    "forge leather",
-    "#6a4528"
+    "indigo",
+    "#2f1b79"
    ],
    [
-    "soot black",
-    "#1e1a18"
+    "white",
+    "#f2f0ea"
    ],
    [
-    "ember orange",
-    "#e06a1a"
+    "tan leather",
+    "#c8a878"
    ]
   ],
   "furry": "furry",
   "gear": "a big forge hammer and iron tongs holding a glowing heart-shaped horseshoe",
-  "change": "audit: can't-price-anything joke and the smith's apron repeated"
+  "change": "audit: can't-price-anything joke and the smith's apron repeated; colors: forge leather -> indigo"
  },
  {
   "key": "roguery",
@@ -1399,15 +1399,15 @@
   "expression": "a weary, unimpressed squint",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "work shirt and bandana",
-  "clothing": "a faded-indigo work shirt buttoned to the collar and straining over his barrel chest, the sleeves rolled up over his patched furry forearms, a dusty-red bandana at his neck, a saddle-brown leather vest, plain brown trousers with a visible bulge at the crotch, worn riding boots",
+  "clothing": "a sage-green work shirt buttoned to the collar and straining over his barrel chest, the sleeves rolled up over his patched furry forearms, a dusty-red bandana at his neck, a saddle-brown leather vest, plain brown trousers with a visible bulge at the crotch, worn riding boots",
   "colors": [
    [
-    "faded indigo",
-    "#3a4a6a"
+    "sage green",
+    "#9caf88"
    ],
    [
     "saddle brown",
-    "#7a4a2a"
+    "#844538"
    ],
    [
     "dusty red",
@@ -1416,7 +1416,7 @@
   ],
   "furry": "furry",
   "gear": "a long drover's whip and a coiled lead rope",
-  "change": "adults: no old catkin men; "
+  "change": "adults: no old catkin men; ; colors: faded indigo -> sage green"
  },
  {
   "key": "doctor",

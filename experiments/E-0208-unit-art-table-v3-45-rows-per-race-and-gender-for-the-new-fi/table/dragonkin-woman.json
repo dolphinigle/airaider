@@ -13,24 +13,24 @@
   "expression": "a wide, fanged battle grin",
   "clothing_family": "armored",
   "clothing_subtype": "sleeveless half-plate and battle kilt",
-  "clothing": "a sleeveless black-and-gold half-plate cuirass covering her to the hips, a high gold-rimmed gorget, bare muscled arms with gold arm rings, a long black battle kilt slit at the sides, black armored boots",
+  "clothing": "a sleeveless steel-and-gold half-plate cuirass covering her to the hips, a high gold-rimmed gorget, bare muscled arms with gold arm rings, a long crimson battle kilt slit at the sides, steel armored boots",
   "colors": [
    [
-    "obsidian",
-    "#18171c"
+    "steel",
+    "#7e8a96"
    ],
    [
     "dragon gold",
     "#d4aa3a"
    ],
    [
-    "magma orange",
-    "#e8602a"
+    "crimson",
+    "#b3202a"
    ]
   ],
   "furry": "horns",
   "gear": "a huge slab-bladed greatsword taller than she is, dragged or swung in wide arcs",
-  "change": "new row for Two-handed heavy: a huge greatsword on a voluptuous, not hyper-muscular build; audit: outfit now sleeveless half-plate and a battle kilt (her natural-weapons row already wears dragon scale)"
+  "change": "new row for Two-handed heavy: a huge greatsword on a voluptuous, not hyper-muscular build; audit: outfit now sleeveless half-plate and a battle kilt (her natural-weapons row already wears dragon scale); colors: obsidian -> steel"
  },
  {
   "key": "two-handed-graceful",
@@ -46,24 +46,24 @@
   "expression": "a calm, cold stare down the blade",
   "clothing_family": "skintight",
   "clothing_subtype": "slashed doublet-bodysuit",
-  "clothing": "a fitted crimson doublet-bodysuit from collar to ankles with ivory slashed sleeves, a short open ivory half-cape, a crimson sash, black lacquered thigh-high boots",
+  "clothing": "a fitted royal-purple doublet-bodysuit from collar to ankles with ivory slashed sleeves, a short open ivory half-cape, a royal-purple sash, royal-blue lacquered thigh-high boots",
   "colors": [
    [
-    "crimson",
-    "#a51c2a"
+    "royal purple",
+    "#4b1f7a"
    ],
    [
     "ivory",
     "#f2ece0"
    ],
    [
-    "black lacquer",
-    "#1a1618"
+    "royal blue",
+    "#2850c8"
    ]
   ],
   "furry": "horns",
   "gear": "a long zweihander with a flamed blade and parrying hooks, swung with a dancer's finesse",
-  "change": "moved from the old Two-handed row to Two-handed graceful; persona, outfit and weapon changed: three races were stoic and four carried a nodachi on this key, and her twist repeated the catkin row (rule 7); colors kept; critic: naming every stance repeated the table's Lightning chuunibyou -> one-cut blade-saint, family stoic warrior"
+  "change": "moved from the old Two-handed row to Two-handed graceful; persona, outfit and weapon changed: three races were stoic and four carried a nodachi on this key, and her twist repeated the catkin row (rule 7); colors kept; critic: naming every stance repeated the table's Lightning chuunibyou -> one-cut blade-saint, family stoic warrior; colors: crimson -> royal purple"
  },
  {
   "key": "polearm",
@@ -178,24 +178,24 @@
   "expression": "a condescending smirk, looking down her nose",
   "clothing_family": "military",
   "clothing_subtype": "duelist's officer tailcoat",
-  "clothing": "a fitted royal-blue duelist officer's tailcoat with gold buttons and gold epaulettes, buttoned snug at the waist over a white plunging corset, tight white breeches, tall polished white boots",
+  "clothing": "a fitted royal-blue duelist officer's tailcoat with silver buttons and silver epaulettes, buttoned snug at the waist over an ice-blue plunging corset, tight ice-blue breeches, tall polished white boots",
   "colors": [
-   [
-    "white",
-    "#f4f3ef"
-   ],
    [
     "royal blue",
     "#2a4fa8"
    ],
    [
-    "gold",
-    "#c9a23a"
+    "ice blue",
+    "#d6ecf6"
+   ],
+   [
+    "silver",
+    "#c0c6cf"
    ]
   ],
   "furry": "horns",
   "gear": "a jeweled longsword",
-  "change": "critic: subtype named a bodysuit the outfit did not have; military moved here from Firearm (key spread), her epauletted tailcoat now buttoned"
+  "change": "critic: subtype named a bodysuit the outfit did not have; military moved here from Firearm (key spread), her epauletted tailcoat now buttoned; colors: white -> royal blue"
  },
  {
   "key": "unarmed",
@@ -211,24 +211,24 @@
   "expression": "a brash, toothy grin, one eye narrowed",
   "clothing_family": "skimpy",
   "clothing_subtype": "temple sash wraps and kilt",
-  "clothing": "a saffron sash wrapped crossed over her chest and tied at the back, a bare toned midriff, a short deep-teal temple kilt split at the sides over black shorts, a string of prayer beads at her neck, black wraps on her hands and shins",
+  "clothing": "a saffron sash wrapped crossed over her chest and tied at the back, a bare toned midriff, a short peach temple kilt split at the sides over black shorts, a string of prayer beads at her neck, purple wraps on her hands and shins",
   "colors": [
    [
     "temple saffron",
     "#e3a126"
    ],
    [
-    "deep teal",
-    "#1e6a6e"
+    "peach",
+    "#f7cfb0"
    ],
    [
-    "black wraps",
-    "#1c1a1e"
+    "purple wraps",
+    "#5e2a8a"
    ]
   ],
   "furry": "horns",
   "gear": "spiked knuckle wraps",
-  "change": "audit: new twist and outfit: a runaway temple fighter, not a third chest-wrap pit fighter; adults check: youthful cue removed"
+  "change": "audit: new twist and outfit: a runaway temple fighter, not a third chest-wrap pit fighter; adults check: youthful cue removed; colors: temple saffron -> temple saffron"
  },
  {
   "key": "natural-weapons",
@@ -310,8 +310,12 @@
   "expression": "a flashy, sunny grin with a wink",
   "clothing_family": "skimpy",
   "clothing_subtype": "bandeau and body chains",
-  "clothing": "a white bandeau with gold rings, a bare midriff, short white wrap shorts, gold body chains, a sheer coral shawl, gladiator sandals laced up the calves",
+  "clothing": "a hot-pink bandeau with gold rings, a bare midriff, short white wrap shorts, gold body chains, a sheer hot-pink shawl, gladiator sandals laced up the calves",
   "colors": [
+   [
+    "hot pink",
+    "#e0408a"
+   ],
    [
     "sun white",
     "#f6f2ea"
@@ -319,15 +323,11 @@
    [
     "tan gold",
     "#d8a84a"
-   ],
-   [
-    "sunset coral",
-    "#f0705a"
    ]
   ],
   "furry": "horns",
   "gear": "a gilded recurve bow and a quiver of charm-hung, feathered arrows",
-  "change": "new row for Bow (the old Shooting character carries a crossbow and moved to Crossbow)"
+  "change": "new row for Bow (the old Shooting character carries a crossbow and moved to Crossbow); colors: sun white -> hot pink"
  },
  {
   "key": "crossbow",
@@ -574,24 +574,24 @@
   "expression": "a sultry, cruel smile, heavy-lidded",
   "clothing_family": "revealing",
   "clothing_subtype": "strapless corset gown and cape",
-  "clothing": "a strapless black satin gown with a blood-red corset bodice, slit high on both legs over a plum underskirt, a high-collared black cape lined in blood red, black thigh-high heeled boots",
+  "clothing": "a strapless black satin gown with an emerald corset bodice, slit high on both legs over a violet underskirt, a high-collared black cape lined in emerald, black thigh-high heeled boots",
   "colors": [
    [
     "black",
     "#141216"
    ],
    [
-    "plum",
-    "#5e2750"
+    "emerald",
+    "#11845b"
    ],
    [
-    "blood red",
-    "#8a0f1a"
+    "violet",
+    "#7a3fb0"
    ]
   ],
   "furry": "horns",
   "gear": "a skull-clasped tome",
-  "change": "family relabeled sadist -> femme fatale (a hex-princess who makes suitors duel), since three races had a sadist on Dark (rule 7); look kept"
+  "change": "family relabeled sadist -> femme fatale (a hex-princess who makes suitors duel), since three races had a sadist on Dark (rule 7); look kept; colors: black -> black"
  },
  {
   "key": "elemental-magic",
@@ -640,15 +640,15 @@
   "expression": "a cold, curious smile, licking one fang",
   "clothing_family": "skintight",
   "clothing_subtype": "lacquered catsuit",
-  "clothing": "a lacquered blood-red leather catsuit laced down a plunging front, a high collar, a short jet cape, silver rings on every finger, black heeled boots",
+  "clothing": "a lacquered blood-red leather catsuit laced down a plunging front, a high collar, a short magenta cape, silver rings on every finger, black heeled boots",
   "colors": [
    [
     "lacquer red",
     "#8a0c1c"
    ],
    [
-    "jet",
-    "#101012"
+    "magenta",
+    "#c2185b"
    ],
    [
     "ring silver",
@@ -657,7 +657,7 @@
   ],
   "furry": "horns",
   "gear": "her own blood drawn from a fingertip into hovering crimson needles",
-  "change": "new row for Blood"
+  "change": "new row for Blood; colors: lacquer red -> lacquer red"
  },
  {
   "key": "unorthodox-magic",
@@ -838,11 +838,11 @@
   "expression": "a serene, proud smile",
   "clothing_family": "uniform, body-hugging",
   "clothing_subtype": "shrine robes",
-  "clothing": "fitted crimson-and-gold shrine robes with a high collar and coiling dragon embroidery, slit to the thigh, gold horn ornaments, black lacquered sandals",
+  "clothing": "fitted azure-and-gold shrine robes with a high collar and coiling dragon embroidery, slit to the thigh, gold horn ornaments, black lacquered sandals",
   "colors": [
    [
-    "shrine crimson",
-    "#b0202c"
+    "shrine azure",
+    "#2a7fd4"
    ],
    [
     "embroidery gold",
@@ -855,7 +855,7 @@
   ],
   "furry": "horns",
   "gear": "a dragon-headed bell staff whose ringing calls her ancestor's golden roar down on her foes",
-  "change": "new row for Draconic"
+  "change": "new row for Draconic; colors: shrine crimson -> shrine azure"
  },
  {
   "key": "animal-companion",
@@ -871,24 +871,24 @@
   "expression": "a lazy, teasing smile that breaks into a wild laugh",
   "clothing_family": "skimpy",
   "clothing_subtype": "wrap top and slit skirt",
-  "clothing": "a moss-green wrap top tied under her bust, a bare midriff, a burnt-orange hip sash, a brown leather wrap skirt slit to the hip, leather arm bands, bare feet with ankle cords",
+  "clothing": "a teal wrap top tied under her bust, a bare midriff, an amethyst hip sash, a brown leather wrap skirt slit to the hip, leather arm bands, bare feet with ankle cords",
   "colors": [
    [
-    "moss green",
-    "#4f6b2e"
+    "teal",
+    "#1a7a7a"
    ],
    [
     "brown",
     "#6b4a2b"
    ],
    [
-    "burnt orange",
-    "#c8561a"
+    "amethyst",
+    "#8a4fbf"
    ]
   ],
   "furry": "horns",
   "gear": "a black panther companion",
-  "change": "critic: subtype named a jacket the outfit does not have"
+  "change": "critic: subtype named a jacket the outfit does not have; colors: moss green -> teal"
  },
  {
   "key": "unorthodox-spirit",
@@ -1036,7 +1036,7 @@
   "expression": "a huge beaming open-mouthed grin, mid-song",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "striped camp-cook's shirt and leather apron",
-  "clothing": "a blue-and-white striped linen camp-cook's shirt with rolled sleeves, a leather apron with a ladle hook, wide red breeches tucked into boots, a red kerchief at her neck, a dented copper pot strapped to her back",
+  "clothing": "a blue-and-white striped linen camp-cook's shirt with rolled sleeves, a leather apron with a ladle hook, wide bottle-green breeches tucked into boots, a bottle-green kerchief at her neck, a dented copper pot strapped to her back",
   "colors": [
    [
     "stripe blue",
@@ -1047,13 +1047,13 @@
     "#f2f0ea"
    ],
    [
-    "kerchief red",
-    "#c0302a"
+    "bottle green",
+    "#0d4a32"
    ]
   ],
   "furry": "horns",
   "gear": "a big copper ladle and a copper stew pot",
-  "change": "critic: loose cook's whites were shapeless -> snug jacket, fitted trousers; audit: outfit now a striped camp-cook's shirt and leather apron"
+  "change": "critic: loose cook's whites were shapeless -> snug jacket, fitted trousers; audit: outfit now a striped camp-cook's shirt and leather apron; colors: stripe blue -> stripe blue"
  },
  {
   "key": "crafting",
@@ -1102,7 +1102,7 @@
   "expression": "a prim, critical look, one brow raised",
   "clothing_family": "skintight",
   "clothing_subtype": "sheath dress",
-  "clothing": "a black lace corseted sheath dress fitted skin-tight with a sweetheart neckline and pink satin bows, a sheer white lace overskirt open at the front, black stockings, pink heels",
+  "clothing": "a black lace corseted sheath dress fitted skin-tight with a sweetheart neckline and pink satin bows, a sheer mint lace overskirt open at the front, black stockings, pink heels",
   "colors": [
    [
     "pink",
@@ -1113,13 +1113,13 @@
     "#18161c"
    ],
    [
-    "lace white",
-    "#f6f2ee"
+    "mint",
+    "#a8e0c0"
    ]
   ],
   "furry": "horns",
   "gear": "a pincushion bracelet and shears",
-  "change": "twist changed: secret overnight mending repeated the elf Tailoring row; look kept; critic: \"bodycon\" is modern, and the subtype said leotard -> corseted sheath dress"
+  "change": "twist changed: secret overnight mending repeated the elf Tailoring row; look kept; critic: \"bodycon\" is modern, and the subtype said leotard -> corseted sheath dress; colors: pink -> pink"
  },
  {
   "key": "survival",
@@ -1135,11 +1135,11 @@
   "expression": "a quiet, steady sidelong look, lips closed",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "fur cloak",
-  "clothing": "a red-fox fur cloak with its hood pushed back off her head, her face and horns showing, over a fitted brown hide tunic belted tight at the waist, snug hide breeches, fur-wrapped boots",
+  "clothing": "a red-fox fur cloak with its hood pushed back off her head, her face and horns showing, over a fitted jade-dyed hide tunic belted tight at the waist, snug hide breeches, fur-wrapped boots",
   "colors": [
    [
-    "hide brown",
-    "#7a5a3a"
+    "jade",
+    "#3a9e7a"
    ],
    [
     "fox red",
@@ -1152,7 +1152,7 @@
   ],
   "furry": "horns",
   "gear": "a sling and a hatchet",
-  "change": "critic: loose layered hide was shapeless -> fitted tunic, snug breeches"
+  "change": "critic: loose layered hide was shapeless -> fitted tunic, snug breeches; colors: hide brown -> jade"
  },
  {
   "key": "artistry",
@@ -1267,15 +1267,15 @@
   "expression": "a deadpan, menacing stare",
   "clothing_family": "skintight",
   "clothing_subtype": "dockworker's vest and crossed belts",
-  "clothing": "a sleeveless black dockworker's leather vest laced over her bust, red leather belts crisscrossing her hips, tight black leather pants, iron-toed boots, a coil of rope over one shoulder",
+  "clothing": "a sleeveless black dockworker's leather vest laced over her bust, chartreuse leather belts crisscrossing her hips, tight black leather pants, iron-toed boots, a coil of rope over one shoulder",
   "colors": [
    [
     "black leather",
     "#1a1818"
    ],
    [
-    "red",
-    "#c0282d"
+    "chartreuse",
+    "#9fc131"
    ],
    [
     "iron",
@@ -1284,7 +1284,7 @@
   ],
   "furry": "horns",
   "gear": "a heavy iron cargo hook on a chain wrapped round her fist",
-  "change": "family relabeled delinquent -> kuudere (a deadpan dock boss), since four races had a delinquent on Intimidation; studded bustier and spiked chain swapped for dock gear, since three races had them (rule 7)"
+  "change": "family relabeled delinquent -> kuudere (a deadpan dock boss), since four races had a delinquent on Intimidation; studded bustier and spiked chain swapped for dock gear, since three races had them (rule 7); colors: black leather -> black leather"
  },
  {
   "key": "lore",
@@ -1300,11 +1300,11 @@
   "expression": "a lazy, amused smile over her glasses",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "scholar's kirtle",
-  "clothing": "a cream wool kirtle with a wide boat neck slipping off one shoulder, belted at the waist, a navy scholar's shawl, navy thigh-high stockings, brown heeled ankle boots",
+  "clothing": "a cream wool kirtle with a wide boat neck slipping off one shoulder, belted at the waist, a midnight-blue scholar's shawl, midnight-blue thigh-high stockings, brown heeled ankle boots",
   "colors": [
    [
-    "navy",
-    "#1e2a55"
+    "midnight blue",
+    "#121a38"
    ],
    [
     "cream",
@@ -1317,7 +1317,7 @@
   ],
   "furry": "horns",
   "gear": "a stack of tomes",
-  "change": "critic: sweater dress is modern -> wool kirtle"
+  "change": "critic: sweater dress is modern -> wool kirtle; colors: navy -> midnight blue"
  },
  {
   "key": "smithing",
@@ -1333,11 +1333,11 @@
   "expression": "a proud, fierce grin",
   "clothing_family": "revealing",
   "clothing_subtype": "smith's bodice and apron-skirt",
-  "clothing": "a scorched red leather smith's bodice laced over her bust, bare shoulders and a strip of midriff, a short leather apron-skirt over low-slung black work pants, leather gauntlets, heavy boots",
+  "clothing": "a scorched bottle-green leather smith's bodice laced over her bust, bare shoulders and a strip of midriff, a short leather apron-skirt over low-slung black work pants, leather gauntlets, heavy boots",
   "colors": [
    [
-    "leather brown",
-    "#6b4428"
+    "bottle green",
+    "#0d4a32"
    ],
    [
     "ember orange",
@@ -1350,7 +1350,7 @@
   ],
   "furry": "horns",
   "gear": "a forging hammer and tongs",
-  "change": "key spread: she wore the same black wrap top and apron as the elf smith -> red leather bodice"
+  "change": "key spread: she wore the same black wrap top and apron as the elf smith -> red leather bodice; colors: leather brown -> bottle green"
  },
  {
   "key": "roguery",
@@ -1399,24 +1399,24 @@
   "expression": "a drowsy, dreamy smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "cropped dirndl",
-  "clothing": "a laced green dirndl bodice cropped under her bust over a white puffed-sleeve blouse, a bare midriff, a short green skirt, white stockings, a cowbell on a red ribbon at her throat, sturdy boots",
+  "clothing": "a laced baby-blue dirndl bodice cropped under her bust over a white puffed-sleeve blouse, a bare midriff, a short baby-blue skirt, white stockings, a cowbell on a fuchsia ribbon at her throat, sturdy boots",
   "colors": [
    [
-    "alpine green",
-    "#3a6a3a"
+    "baby blue",
+    "#a8cce8"
    ],
    [
     "white",
     "#f4f3ef"
    ],
    [
-    "ribbon red",
-    "#c0282d"
+    "fuchsia",
+    "#d03fbf"
    ]
   ],
   "furry": "horns",
   "gear": "a shepherd's crook and a feed bucket",
-  "change": "peasant blouse and denim swapped for an alpine dirndl: four races' Animal Handling rows wore the same farm-girl denim look (rule 7); audit: new twist: the herd keeps her nap hours"
+  "change": "peasant blouse and denim swapped for an alpine dirndl: four races' Animal Handling rows wore the same farm-girl denim look (rule 7); audit: new twist: the herd keeps her nap hours; colors: alpine green -> baby blue"
  },
  {
   "key": "doctor",

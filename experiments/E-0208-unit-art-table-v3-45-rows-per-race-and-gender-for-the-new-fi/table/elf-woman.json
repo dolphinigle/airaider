@@ -112,15 +112,15 @@
   "expression": "a stern frown, lips pressed tight, eyes darting away",
   "clothing_family": "armored",
   "clothing_subtype": "bronze plate and tabard",
-  "clothing": "fitted burnished-bronze plate: a sculpted breastplate shaped to her chest, slim pauldrons and gauntlets, a forest-green tabard split up the front over fitted cream leggings, bronze greaves on her long legs, a short forest-green cape",
+  "clothing": "fitted burnished-bronze plate: a sculpted breastplate shaped to her chest, slim pauldrons and gauntlets, a sky-blue tabard split up the front over fitted cream leggings, bronze greaves on her long legs, a short sky-blue cape",
   "colors": [
    [
     "burnished bronze",
     "#a0692f"
    ],
    [
-    "forest green",
-    "#2e5e3a"
+    "sky blue",
+    "#7ab8e8"
    ],
    [
     "cream",
@@ -129,7 +129,7 @@
   ],
   "furry": "none",
   "gear": "a flanged mace and a tall kite shield painted with a cream leaf",
-  "change": "critic: stew twist repeated the table's cook"
+  "change": "critic: stew twist repeated the table's cook; colors: burnished bronze -> burnished bronze"
  },
  {
   "key": "dual-wield",
@@ -145,15 +145,15 @@
   "expression": "a sultry half-lidded smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "dancer's bra top and sheer skirt",
-  "clothing": "a black silk bra top fringed with gold coins, a low-slung scarlet hip scarf over a sheer scarlet harem skirt slit up both legs, gold coin belts across her hips, gold arm cuffs, bare feet with gold anklets",
+  "clothing": "a turquoise silk bra top fringed with gold coins, a low-slung magenta hip scarf over a sheer magenta harem skirt slit up both legs, gold coin belts across her hips, gold arm cuffs, bare feet with gold anklets",
   "colors": [
    [
-    "black",
-    "#17151a"
+    "turquoise",
+    "#30c0b8"
    ],
    [
-    "scarlet",
-    "#c4162b"
+    "magenta",
+    "#c2185b"
    ],
    [
     "gold coins",
@@ -162,14 +162,14 @@
   ],
   "furry": "none",
   "gear": "twin curved sabers",
-  "change": "setting sweep: subtype \"bikini\" is modern"
+  "change": "setting sweep: subtype \"bikini\" is modern; colors: black -> turquoise"
  },
  {
   "key": "single-weapon",
   "skill": "Single weapon",
   "class": "Melee",
   "from": "Single Weapon",
-  "action": "keep",
+  "action": "edit",
   "name": "Elf duelist",
   "body": "slender",
   "archetype_family": "tomboy",
@@ -178,15 +178,15 @@
   "expression": "a cool, mocking smile, one brow raised",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "fencing coat",
-  "clothing": "a fitted navy fencing coat cut short at the front and long at the back, open over a low-necked ivory ruffled blouse, a tight silver-buttoned navy waistcoat, fitted ivory breeches, tall navy boots over the knee",
+  "clothing": "a fitted burgundy fencing coat cut short at the front and long at the back, open over a low-necked ivory ruffled blouse, a tight silver-buttoned burgundy waistcoat, fitted ivory breeches, tall burgundy boots over the knee",
   "colors": [
    [
     "ivory",
     "#f2ecdc"
    ],
    [
-    "navy",
-    "#1f2d55"
+    "burgundy",
+    "#6d1a36"
    ],
    [
     "silver",
@@ -195,7 +195,7 @@
   ],
   "furry": "none",
   "gear": "a slender estoc with a silver basket hilt",
-  "change": ""
+  "change": "colors: ivory -> ivory"
  },
  {
   "key": "unarmed",
@@ -651,13 +651,13 @@
     "#171214"
    ],
    [
-    "crimson",
-    "#8e1020"
+    "pale gold",
+    "#e6d28a"
    ]
   ],
   "furry": "none",
-  "gear": "a thorned silver bracer that draws her blood into hovering crimson thorns",
-  "change": "new row for Blood; audit: outfit now a sheath dress under a lace overdress"
+  "gear": "a thorned pale-gold bracer that draws her blood into hovering crimson thorns",
+  "change": "new row for Blood; audit: outfit now a sheath dress under a lace overdress; colors: pale rose -> pale rose"
  },
  {
   "key": "unorthodox-magic",
@@ -706,7 +706,7 @@
   "expression": "a languid, imperious smile",
   "clothing_family": "skintight",
   "clothing_subtype": "petal leotard",
-  "clothing": "a high-cut golden leotard woven of flower petals, sheer gossamer sleeves like butterfly wings, a circlet of roses, gold-laced sandals up the calves",
+  "clothing": "a high-cut golden leotard woven of flower petals, sheer apricot gossamer sleeves like butterfly wings, a circlet of roses, gold-laced sandals up the calves",
   "colors": [
    [
     "summer gold",
@@ -717,13 +717,13 @@
     "#f0a0b8"
    ],
    [
-    "gossamer white",
-    "#f7f4fb"
+    "apricot",
+    "#f6b98a"
    ]
   ],
   "furry": "none",
   "gear": "a fae glamour of whirling petals and shimmering illusions of herself",
-  "change": "new row for Fae"
+  "change": "new row for Fae; colors: summer gold -> summer gold"
  },
  {
   "key": "holy",
@@ -739,24 +739,24 @@
   "expression": "a serene, gentle smile with a sly glint in her eyes",
   "clothing_family": "uniform, body-hugging",
   "clothing_subtype": "nun's habit",
-  "clothing": "a white nun's habit fitted close to her full figure, gold trim down the front and along the hems, a high collar, a long royal-blue veil, a gold rope belt cinched at her narrow waist, a long fitted skirt, white heeled boots",
+  "clothing": "a white nun's habit fitted close to her full figure, silver trim down the front and along the hems, a high collar, a long azure veil, a silver rope belt cinched at her narrow waist, a long fitted skirt, white heeled boots",
   "colors": [
    [
     "habit white",
     "#f4f2ea"
    ],
    [
-    "gold",
-    "#c9a23a"
+    "silver",
+    "#b8c0c8"
    ],
    [
-    "royal blue",
-    "#233a8a"
+    "azure",
+    "#2a7fd4"
    ]
   ],
   "furry": "none",
   "gear": "a staff topped with a radiant white lily of light, and a leather dice cup",
-  "change": "key spread: four Holy rows had a sun motif -> a lily of light"
+  "change": "key spread: four Holy rows had a sun motif -> a lily of light; colors: habit white -> habit white"
  },
  {
   "key": "spirit-nature",
@@ -1003,15 +1003,15 @@
   "expression": "a big, beaming grin, mid-verse",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "work shirt and bib-apron",
-  "clothing": "a buttoned cream work shirt with rolled sleeves, a brown canvas miner's bib-apron over snug canvas breeches, a moss-green scarf knotted at her throat, a leather miner's cap with a candle stub on its brim, a candle lantern hung at her belt, heavy hobnailed boots",
+  "clothing": "a buttoned slate-blue work shirt with rolled sleeves, a brown canvas miner's bib-apron over snug canvas breeches, a moss-green scarf knotted at her throat, a leather miner's cap with a candle stub on its brim, a candle lantern hung at her belt, heavy hobnailed boots",
   "colors": [
    [
     "canvas brown",
     "#7a5a3a"
    ],
    [
-    "mustard yellow",
-    "#d4a52a"
+    "slate blue",
+    "#5a5aa0"
    ],
    [
     "moss green",
@@ -1020,7 +1020,7 @@
   ],
   "furry": "none",
   "gear": "a pickaxe and a candle lantern",
-  "change": "setting sweep: overalls are modern -> bib-apron and breeches; audit: new twist: a singing miner, not a second boozy genki"
+  "change": "setting sweep: overalls are modern -> bib-apron and breeches; audit: new twist: a singing miner, not a second boozy genki; colors: canvas brown -> canvas brown"
  },
  {
   "key": "cooking",
@@ -1036,11 +1036,11 @@
   "expression": "a flustered, apologetic smile",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "double-buttoned cook's jacket",
-  "clothing": "a double-buttoned white cook's jacket with rolled sleeves, a cherry-red kerchief over her hair, a long oat-beige apron tied at her narrow waist, a calf-length brown skirt, sturdy wooden clogs",
+  "clothing": "a double-buttoned lemon-yellow cook's jacket with rolled sleeves, a cherry-red kerchief over her hair, a long oat-beige apron tied at her narrow waist, a calf-length brown skirt, sturdy wooden clogs",
   "colors": [
    [
-    "jacket white",
-    "#f2efe6"
+    "lemon yellow",
+    "#f2e04a"
    ],
    [
     "cherry red",
@@ -1053,7 +1053,7 @@
   ],
   "furry": "none",
   "gear": "a big wooden ladle and a tray of bread rolls",
-  "change": "family label dojikko / anxious klutz -> klutz"
+  "change": "family label dojikko / anxious klutz -> klutz; colors: jacket white -> lemon yellow"
  },
  {
   "key": "crafting",
@@ -1069,24 +1069,24 @@
   "expression": "a big, delighted, beaming grin",
   "clothing_family": "military",
   "clothing_subtype": "fitted sapper's jacket",
-  "clothing": "a fitted rust-orange sapper's regimental jacket with brass buttons and slate facings, cut snug to her waist, a leather tool harness crossed over it, tight slate-grey breeches, laced leather boots",
+  "clothing": "a fitted olive sapper's regimental jacket with brass buttons and buff facings, cut snug to her waist, a leather tool harness crossed over it, tight buff breeches, laced leather boots",
   "colors": [
    [
-    "rust orange",
-    "#c4602a"
+    "olive",
+    "#6b6b2a"
    ],
    [
     "brass",
     "#b8913a"
    ],
    [
-    "slate grey",
-    "#4a5560"
+    "buff",
+    "#f0dc82"
    ]
   ],
   "furry": "none",
   "gear": "a carving knife, fine brass pliers and a little clockwork bird",
-  "change": "critic: birthday twist repeated the table's spirit shaman; military moved here from Firearm (key spread): the artificer becomes a regiment's sapper; audit: new twist: a toymaker who carves the recruits"
+  "change": "critic: birthday twist repeated the table's spirit shaman; military moved here from Firearm (key spread): the artificer becomes a regiment's sapper; audit: new twist: a toymaker who carves the recruits; colors: rust orange -> olive"
  },
  {
   "key": "tailoring",
@@ -1159,7 +1159,7 @@
   "skill": "Artistry",
   "class": "Work",
   "from": "Performance",
-  "action": "keep",
+  "action": "edit",
   "name": "Elf diva bard",
   "body": "voluptuous",
   "archetype_family": "idol / diva",
@@ -1168,24 +1168,24 @@
   "expression": "a radiant, self-adoring smile",
   "clothing_family": "costume",
   "clothing_subtype": "idol stage",
-  "clothing": "an off-shoulder rose-pink gown with a sweetheart bodice and gold trim, the skirt slit to the hip on one side, white opera gloves, a gold necklace, gold heels",
+  "clothing": "an off-shoulder orchid gown with a sweetheart bodice and antique-silver trim, the skirt slit to the hip on one side, white opera gloves, an antique-silver necklace, antique-silver heels",
   "colors": [
    [
-    "rose pink",
-    "#e88aa8"
+    "orchid",
+    "#c060b0"
    ],
    [
     "white",
     "#f6f4f2"
    ],
    [
-    "gold",
-    "#c9a23a"
+    "antique silver",
+    "#7d8288"
    ]
   ],
   "furry": "none",
   "gear": "a silver harp",
-  "change": ""
+  "change": "colors: rose pink -> orchid"
  },
  {
   "key": "negotiation",
@@ -1201,15 +1201,15 @@
   "expression": "a smooth, knowing smile",
   "clothing_family": "revealing",
   "clothing_subtype": "open gold robe over bandeau and slit trousers",
-  "clothing": "a long open cloth-of-gold robe over a black silk bandeau and wide black silk trousers slit up the sides, an emerald satin sash, a heavy gold collar necklace, rings on every finger, gold slippers",
+  "clothing": "a long open cloth-of-gold robe over a royal-blue silk bandeau and wide royal-blue silk trousers slit up the sides, an emerald satin sash, a heavy gold collar necklace, rings on every finger, gold slippers",
   "colors": [
    [
     "emerald",
     "#1f8a5a"
    ],
    [
-    "black",
-    "#121014"
+    "royal blue",
+    "#2850c8"
    ],
    [
     "gold",
@@ -1218,7 +1218,7 @@
   ],
   "furry": "none",
   "gear": "a ledger and an abacus",
-  "change": "critic: repeated the human Negotiation schemer -> favor-broker, family mysterious; audit: outfit now an open cloth-of-gold robe over bandeau and slit trousers"
+  "change": "critic: repeated the human Negotiation schemer -> favor-broker, family mysterious; audit: outfit now an open cloth-of-gold robe over bandeau and slit trousers; colors: emerald -> emerald"
  },
  {
   "key": "leadership",
@@ -1234,7 +1234,7 @@
   "expression": "a commanding, proud half-smile",
   "clothing_family": "military",
   "clothing_subtype": "officer coat over breastplate",
-  "clothing": "a white-and-gold breastplate shaped to her bust, a crimson military coat with gold epaulettes and long tails, a short white skirt of overlapping steel tassets, white thigh-high boots with gold trim, crimson gloves",
+  "clothing": "a white breastplate inlaid with turquoise shaped to her bust, a crimson military coat with turquoise epaulettes and long tails, a short white skirt of overlapping steel tassets, white thigh-high boots with turquoise trim, crimson gloves",
   "colors": [
    [
     "crimson",
@@ -1245,13 +1245,13 @@
     "#f4f4f2"
    ],
    [
-    "gold",
-    "#c9a23a"
+    "turquoise",
+    "#30c0b8"
    ]
   ],
   "furry": "none",
   "gear": "a war banner and a horn",
-  "change": "clothing family relabeled uniform, body-hugging -> military (new family); outfit unchanged; adults check: youthful cue removed"
+  "change": "clothing family relabeled uniform, body-hugging -> military (new family); outfit unchanged; adults check: youthful cue removed; colors: crimson -> crimson"
  },
  {
   "key": "intimidation",
@@ -1267,7 +1267,7 @@
   "expression": "a cruel, savoring sneer",
   "clothing_family": "skimpy",
   "clothing_subtype": "striped cropped sailor's top",
-  "clothing": "a sleeveless navy-and-white striped sailor's top cropped above a bare scarred midriff, short white canvas breeches, a wide black belt with a cudgel loop, a knotted red neckerchief, a tarred black sailor's hat, tall black boots",
+  "clothing": "a sleeveless navy-and-white striped sailor's top cropped above a bare scarred midriff, short white canvas breeches, a wide black belt with a cudgel loop, a knotted amethyst neckerchief, a tarred black sailor's hat, tall black boots",
   "colors": [
    [
     "navy",
@@ -1278,13 +1278,13 @@
     "#efece4"
    ],
    [
-    "neckerchief red",
-    "#b3202a"
+    "amethyst",
+    "#8a4fbf"
    ]
   ],
   "furry": "none",
   "gear": "a spiked flail",
-  "change": "audit: new twist (press-gang sergeant) and outfit (open bosun's jacket); audit: outfit now a striped cropped sailor's top"
+  "change": "audit: new twist (press-gang sergeant) and outfit (open bosun's jacket); audit: outfit now a striped cropped sailor's top; colors: navy -> navy"
  },
  {
   "key": "lore",
@@ -1432,11 +1432,11 @@
   "expression": "a calm, firm, reassuring smile",
   "clothing_family": "revealing",
   "clothing_subtype": "open-back halter gown",
-  "clothing": "a leaf-green halter healer's gown with an open back and bare shoulders, a long skirt slit to the hip, a white linen sash hung with herb pouches, soft laced sandals",
+  "clothing": "a mint-green halter healer's gown with an open back and bare shoulders, a long skirt slit to the hip, a white linen sash hung with herb pouches, soft laced sandals",
   "colors": [
    [
-    "leaf green",
-    "#4f8a4a"
+    "mint green",
+    "#a8e0c0"
    ],
    [
     "linen",
@@ -1449,7 +1449,7 @@
   ],
   "furry": "none",
   "gear": "a satchel of herbs and bandage rolls",
-  "change": "critic: fourth white-coat Doctor -> herbal healer's gown; audit: new twist and outfit: an open-back halter gown"
+  "change": "critic: fourth white-coat Doctor -> herbal healer's gown; audit: new twist and outfit: an open-back halter gown; colors: leaf green -> mint green"
  },
  {
   "key": "alchemy",

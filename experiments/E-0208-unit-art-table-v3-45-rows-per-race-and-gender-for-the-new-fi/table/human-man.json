@@ -4,7 +4,7 @@
   "skill": "Two-handed heavy",
   "class": "Melee",
   "from": "Two-handed",
-  "action": "keep",
+  "action": "edit",
   "name": "Human maul giant",
   "body": "bear",
   "archetype_family": "gentle giant",
@@ -13,24 +13,24 @@
   "expression": "a gentle, shy smile, eyes crinkling warmly",
   "clothing_family": "revealing",
   "clothing_subtype": "gambeson laced open",
-  "clothing": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots",
+  "clothing": "a sleeveless mustard-yellow quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots",
   "colors": [
    [
-    "rust red",
-    "#a8432a"
+    "mustard yellow",
+    "#d2b627"
    ],
    [
     "iron grey",
-    "#6b6f75"
+    "#726c77"
    ],
    [
     "black leather",
-    "#1e1a18"
+    "#221417"
    ]
   ],
   "furry": "none",
   "gear": "a massive two-handed iron maul",
-  "change": ""
+  "change": "colors: rust red -> mustard yellow"
  },
  {
   "key": "two-handed-graceful",
@@ -277,31 +277,31 @@
   "expression": "a huge open-mouthed laugh",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "sailor's slops (workwear)",
-  "clothing": "a striped navy-and-white sailor's shirt stretched over his broad chest and round belly, sleeves shoved up over tattooed forearms, a red neckerchief, tight canvas sailor's trousers rolled at the calf with a visible bulge at the crotch, bare feet",
+  "clothing": "a striped navy-and-white sailor's shirt stretched over his broad chest and round belly, sleeves shoved up over tattooed forearms, a cherry-red neckerchief, tight canvas sailor's trousers rolled at the calf with a visible bulge at the crotch, bare feet",
   "colors": [
    [
     "navy stripe",
-    "#1e2c5a"
+    "#202d6f"
    ],
    [
     "sail white",
-    "#f0ede4"
+    "#f0eeeb"
    ],
    [
-    "rope tan",
-    "#b89a6a"
+    "cherry red",
+    "#d5113e"
    ]
   ],
   "furry": "none",
   "gear": "a heavy iron ship's anchor on a long chain",
-  "change": "new row for the Unorthodox style"
+  "change": "new row for the Unorthodox style; colors: navy stripe -> navy stripe"
  },
  {
   "key": "bow",
   "skill": "Bow",
   "class": "Ranged",
   "from": "Shooting",
-  "action": "keep",
+  "action": "edit",
   "name": "Human longbow ranger",
   "body": "hunk",
   "archetype_family": "stoic warrior",
@@ -310,24 +310,24 @@
   "expression": "a quiet, focused stare",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "fitted jerkin",
-  "clothing": "a sleeveless forest-green hooded jerkin laced loosely open over his chest, the hood down, a brown leather bracer and archer's glove, tight tan leather pants with a visible bulge at the crotch, a wide brown belt, soft knee-high boots",
+  "clothing": "a sleeveless hunter-green hooded jerkin laced loosely open over his chest, the hood down, a black leather bracer and archer's glove, tight black leather pants with a visible bulge at the crotch, a wide black belt, soft knee-high boots",
   "colors": [
    [
-    "forest green",
-    "#2e5a32"
+    "hunter green",
+    "#27662e"
    ],
    [
-    "tan",
-    "#c9a77a"
+    "black leather",
+    "#1d1d14"
    ],
    [
-    "brown leather",
-    "#5a3a22"
+    "cream",
+    "#ffe0b8"
    ]
   ],
   "furry": "none",
-  "gear": "a tall yew longbow and a quiver of green-fletched arrows",
-  "change": ""
+  "gear": "a tall yew longbow and a quiver of cream-fletched arrows",
+  "change": "colors: forest green -> hunter green"
  },
  {
   "key": "crossbow",
@@ -376,24 +376,24 @@
   "expression": "a showy smirk, one eye narrowed as if aiming",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "gambler's waistcoat and sleeve garters",
-  "clothing": "a crimson brocade gambler's waistcoat over a black shirt buttoned to the collar, black sleeve garters on his upper arms, a flat-crowned black hat, knife sheaths strapped to both forearms, tight black pants with a visible bulge at the crotch, crimson-laced boots",
+  "clothing": "an emerald brocade gambler's waistcoat over a black shirt buttoned to the collar, mustard sleeve garters on his upper arms, a flat-crowned black hat, knife sheaths strapped to both forearms, tight black pants with a visible bulge at the crotch, emerald-laced boots",
   "colors": [
    [
-    "brocade crimson",
-    "#a8162a"
+    "emerald brocade",
+    "#058a4c"
    ],
    [
     "black",
-    "#1a1a1c"
+    "#1f1a1d"
    ],
    [
-    "garter mustard",
-    "#d4a52a"
+    "mustard",
+    "#d6a217"
    ]
   ],
   "furry": "none",
   "gear": "a black bandolier of throwing knives across his chest, more knives at the hip and boot",
-  "change": "audit: same shirt and kerchief as the elf cook"
+  "change": "audit: same shirt and kerchief as the elf cook; colors: brocade crimson -> emerald brocade"
  },
  {
   "key": "firearm",
@@ -475,15 +475,15 @@
   "expression": "a smug, flirty grin, one eyebrow raised",
   "clothing_family": "revealing",
   "clothing_subtype": "sheer shirt knotted at the waist",
-  "clothing": "a sheer flame-orange silk shirt worn open and knotted at the waist, its billowing sleeves pushed up, his chest bare in the gap, gold rings on every finger, tight black leather pants with a visible bulge at the crotch, black boots with gold toes",
+  "clothing": "a sheer tangerine silk shirt worn open and knotted at the waist, its billowing sleeves pushed up, his chest bare in the gap, gold rings on every finger, tight oxblood leather pants with a visible bulge at the crotch, oxblood boots with gold toes",
   "colors": [
    [
-    "flame orange",
-    "#f06a1a"
+    "tangerine",
+    "#f28c28"
    ],
    [
-    "black",
-    "#18161a"
+    "oxblood leather",
+    "#4a0f12"
    ],
    [
     "gold",
@@ -492,7 +492,7 @@
   ],
   "furry": "none",
   "gear": "a blackened staff topped with a live ember",
-  "change": "audit: black-and-gold open long coat repeated"
+  "change": "audit: black-and-gold open long coat repeated; colors: flame orange -> tangerine"
  },
  {
   "key": "frost-magic",
@@ -508,11 +508,11 @@
   "expression": "a cold glare that keeps slipping at the corners",
   "clothing_family": "armored",
   "clothing_subtype": "frost-rimed plate with fur mantle",
-  "clothing": "frost-rimed steel plate: a breastplate moulded to his huge pecs, layered pauldrons, gauntlets, a heavy white fur mantle over his shoulders, a glacier-blue tabard skirt, tight grey leather breeches with a visible bulge at the crotch, steel greaves over fur-lined boots",
+  "clothing": "frost-rimed steel plate: a breastplate moulded to his huge pecs, layered pauldrons, gauntlets, a heavy white fur mantle over his shoulders, a navy tabard skirt, tight grey leather breeches with a visible bulge at the crotch, steel greaves over fur-lined boots",
   "colors": [
    [
-    "glacier blue",
-    "#8fc4e0"
+    "navy",
+    "#1b2747"
    ],
    [
     "frosted steel",
@@ -520,12 +520,12 @@
    ],
    [
     "snow white",
-    "#f1f2f0"
+    "#f0f0f3"
    ]
   ],
   "furry": "none",
   "gear": "a frost-rimed rune staff topped with a jagged ice crystal",
-  "change": "persona: Frost was kuudere in three races (rule 7 spread); his kitten-warming gap reads tsundere; "
+  "change": "persona: Frost was kuudere in three races (rule 7 spread); his kitten-warming gap reads tsundere; ; colors: glacier blue -> navy"
  },
  {
   "key": "lightning-magic",
@@ -574,15 +574,15 @@
   "expression": "a cruel, amused smirk, eyes half-lidded",
   "clothing_family": "skintight",
   "clothing_subtype": "velvet doublet and hose",
-  "clothing": "a skintight black-and-violet velvet doublet laced up the front, the laces straining over his huge pecs, skintight black velvet hose with a visible bulge at the crotch, an open violet royal mantle trimmed with ermine thrown back off his shoulders, black boots with silver buckles",
+  "clothing": "a skintight black-and-emerald velvet doublet laced up the front, the laces straining over his huge pecs, skintight black velvet hose with a visible bulge at the crotch, an open emerald royal mantle trimmed with ermine thrown back off his shoulders, black boots with silver buckles",
   "colors": [
    [
     "black velvet",
-    "#17121a"
+    "#12111b"
    ],
    [
-    "shadow violet",
-    "#4a2a6a"
+    "emerald",
+    "#008051"
    ],
    [
     "ermine white",
@@ -591,7 +591,7 @@
   ],
   "furry": "none",
   "gear": "black shadow tendrils coiling from his ringed hand",
-  "change": "style: crimson blood-prince read as Blood magic; now a shadow prince"
+  "change": "style: crimson blood-prince read as Blood magic; now a shadow prince; colors: black velvet -> black velvet"
  },
  {
   "key": "elemental-magic",
@@ -640,24 +640,24 @@
   "expression": "a slow, hungry smirk, eyes roaming, one brow raised",
   "clothing_family": "skintight",
   "clothing_subtype": "tight leathers with half-cape",
-  "clothing": "a skintight oxblood leather doublet laced open at the throat, skintight black leather breeches with a visible bulge at the crotch, a short black half-cape, a silver chalice hooked to his belt, thin red scars across both palms",
+  "clothing": "a skintight ivory leather doublet laced open at the throat, skintight oxblood leather breeches with a visible bulge at the crotch, a short black half-cape, a silver chalice hooked to his belt, thin red scars across both palms",
   "colors": [
    [
+    "ivory leather",
+    "#fff9df"
+   ],
+   [
     "oxblood",
-    "#6a1020"
+    "#561822"
    ],
    [
-    "jet",
-    "#121014"
-   ],
-   [
-    "chalice silver",
-    "#c4c8cc"
+    "black",
+    "#0b1315"
    ]
   ],
   "furry": "none",
   "gear": "a slim silver bloodletting knife, ribbons of his own blood whipping into crimson blades in the air",
-  "change": "new row for the Blood style; lusty: lecher pushed to openly lusty: ogles barmaids, bets on a new tent each night"
+  "change": "new row for the Blood style; lusty: lecher pushed to openly lusty: ogles barmaids, bets on a new tent each night; colors: oxblood -> ivory leather"
  },
  {
   "key": "unorthodox-magic",
@@ -937,24 +937,24 @@
   "expression": "a big carefree, sunny smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "leaf wrap kilt",
-  "clothing": "bare-chested, a short bark-and-leaf wrap kilt tied at the hips with a green vine belt, green vines wrapped round his forearms and calves, barefoot",
+  "clothing": "bare-chested, a short bark-and-leaf wrap kilt tied at the hips with a chartreuse vine belt, chartreuse vines wrapped round his forearms and calves, barefoot",
   "colors": [
    [
     "bark brown",
-    "#6b4a2b"
+    "#6a3d27"
    ],
    [
-    "leaf green",
-    "#5c9a3a"
+    "chartreuse",
+    "#9fc131"
    ],
    [
     "honey gold",
-    "#e3b53c"
+    "#f3ab41"
    ]
   ],
   "furry": "none",
-  "gear": "a gnarled oak staff sprouting green leaves",
-  "change": "audit: grave-planting / bee hooks overlapped"
+  "gear": "a gnarled oak staff sprouting chartreuse leaves and honey-gold blossoms",
+  "change": "audit: grave-planting / bee hooks overlapped; colors: bark brown -> bark brown"
  },
  {
   "key": "athletics",
@@ -970,24 +970,24 @@
   "expression": "a sweaty, confident grin",
   "clothing_family": "revealing",
   "clothing_subtype": "belted plaid over bare chest",
-  "clothing": "a belted green tartan great-kilt worn low on the hips with one end thrown over a shoulder, leaving his chest and abs bare, a dark leather sporran, cream wool hose, laced brogues",
+  "clothing": "a belted red tartan great-kilt worn low on the hips with one end thrown over a shoulder, leaving his chest and abs bare, a black leather sporran, cream wool hose, laced brogues",
   "colors": [
    [
-    "tartan green",
-    "#3e6a3a"
+    "red tartan",
+    "#bb0e2f"
    ],
    [
-    "sporran brown",
-    "#5a3a22"
+    "black",
+    "#201f16"
    ],
    [
-    "hose cream",
-    "#e8dcc0"
+    "cream",
+    "#f8cec3"
    ]
   ],
   "furry": "none",
   "gear": "a pine caber over one shoulder",
-  "change": "audit: hauler persona and the open work vest repeated"
+  "change": "audit: hauler persona and the open work vest repeated; colors: tartan green -> red tartan"
  },
  {
   "key": "mining",
@@ -1135,31 +1135,31 @@
   "expression": "a terse, wary squint",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "laced shirt and fur mantle",
-  "clothing": "a grey fur mantle over his shoulders, a fitted lichen-olive linen shirt laced to the throat and tight across his scarred chest, brown leather suspenders, tight brown leather pants with a visible bulge at the crotch, fur-wrapped boots",
+  "clothing": "a grey fur mantle over his shoulders, a fitted lichen-olive linen shirt laced to the throat and tight across his scarred chest, black leather suspenders, tight black leather pants with a visible bulge at the crotch, fur-wrapped boots",
   "colors": [
    [
     "fur grey",
-    "#8a8a86"
+    "#898784"
    ],
    [
     "lichen olive",
     "#5c5f3a"
    ],
    [
-    "brown",
-    "#6a4528"
+    "black leather",
+    "#18181a"
    ]
   ],
   "furry": "none",
   "gear": "a hatchet and a bedroll strapped across his back",
-  "change": "wording only: the old twist named his early years, a youthful word for the table check; same character; setting and counts: olive drab renamed; shirt laced shut (non-revealing, body-hugging) to free a revealing slot; audit: the \"bitter survivor who trusts no one\" persona"
+  "change": "wording only: the old twist named his early years, a youthful word for the table check; same character; setting and counts: olive drab renamed; shirt laced shut (non-revealing, body-hugging) to free a revealing slot; audit: the \"bitter survivor who trusts no one\" persona; colors: fur grey -> fur grey"
  },
  {
   "key": "artistry",
   "skill": "Artistry",
   "class": "Work",
   "from": "Performance",
-  "action": "keep",
+  "action": "edit",
   "name": "Human troupe master",
   "body": "bear",
   "archetype_family": "showman",
@@ -1168,24 +1168,24 @@
   "expression": "a huge booming grin, eyes twinkling",
   "clothing_family": "costume",
   "clothing_subtype": "themed costume (ringmaster)",
-  "clothing": "a wide-brimmed scarlet cavalier hat with a big gold plume, a scarlet ringmaster's tailcoat with gold frogging and long tails, worn open over a black waistcoat unbuttoned low over his hairy chest, short tight black breeches buckled at the knee with a visible bulge at the crotch, tall polished black boots",
+  "clothing": "a wide-brimmed magenta cavalier hat with a big gold plume, a magenta ringmaster's tailcoat with gold frogging and long tails, worn open over a black waistcoat unbuttoned low over his hairy chest, short tight black breeches buckled at the knee with a visible bulge at the crotch, tall polished black boots",
   "colors": [
    [
-    "scarlet",
-    "#c0202f"
+    "magenta",
+    "#bd2755"
    ],
    [
     "gold",
-    "#d4a838"
+    "#d4a54e"
    ],
    [
     "black",
-    "#18161a"
+    "#12141d"
    ]
   ],
   "furry": "none",
   "gear": "a long ringmaster's whip",
-  "change": ""
+  "change": "colors: scarlet -> magenta"
  },
  {
   "key": "negotiation",
@@ -1333,15 +1333,15 @@
   "expression": "a sweaty, proud grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "smith's apron",
-  "clothing": "a heavy leather-brown smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots",
+  "clothing": "a heavy olive leather smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots",
   "colors": [
    [
-    "leather brown",
-    "#6a4528"
+    "olive leather",
+    "#6a7b2e"
    ],
    [
     "ember orange",
-    "#f2701e"
+    "#ff7a20"
    ],
    [
     "black",
@@ -1349,15 +1349,15 @@
    ]
   ],
   "furry": "none",
-  "gear": "a forge hammer and tongs",
-  "change": "persona: scowl-and-blush smith copied the wolfkin one"
+  "gear": "a forge hammer and tongs holding an ember-orange bar",
+  "change": "persona: scowl-and-blush smith copied the wolfkin one; colors: leather brown -> olive leather"
  },
  {
   "key": "roguery",
   "skill": "Roguery",
   "class": "Work",
   "from": "Roguery",
-  "action": "keep",
+  "action": "edit",
   "name": "Human gentleman thief",
   "body": "hunk",
   "archetype_family": "gentleman",
@@ -1366,15 +1366,15 @@
   "expression": "a suave, knowing half-smile",
   "clothing_family": "skintight",
   "clothing_subtype": "thief's leathers",
-  "clothing": "skintight black thief's leathers fitted to his big pecs and narrow waist, laced at the collar, a short deep-violet cape, a silver-buckled belt of pouches, skintight black leather pants with a visible bulge at the crotch, soft black boots",
+  "clothing": "skintight black thief's leathers fitted to his big pecs and narrow waist, laced at the collar, a short bottle-green cape, a silver-buckled belt of pouches, skintight black leather pants with a visible bulge at the crotch, soft black boots",
   "colors": [
    [
     "black",
     "#141416"
    ],
    [
-    "deep violet",
-    "#3c2a5c"
+    "bottle green",
+    "#004c37"
    ],
    [
     "silver",
@@ -1383,7 +1383,7 @@
   ],
   "furry": "none",
   "gear": "a silver-hilted dagger and a roll of lockpicks",
-  "change": ""
+  "change": "colors: black -> black"
  },
  {
   "key": "animal-handling",

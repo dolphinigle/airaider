@@ -211,24 +211,24 @@
   "expression": "a confident smirk",
   "clothing_family": "skimpy",
   "clothing_subtype": "harness or bondage straps",
-  "clothing": "a black leather fighting top with crossed straps, a short crimson war-skirt over black fighting shorts, a bronze champion's belt, leather wraps from knuckles to elbows, laced sandals",
+  "clothing": "a black leather fighting top with crossed straps, a short royal-purple war-skirt over black fighting shorts, a saffron champion's belt, leather wraps from knuckles to elbows, laced sandals",
   "colors": [
    [
-    "crimson",
-    "#b0182a"
+    "royal purple",
+    "#4b1f7a"
    ],
    [
     "black leather",
     "#1f1a1a"
    ],
    [
-    "bronze",
-    "#b07a3a"
+    "saffron",
+    "#f4b400"
    ]
   ],
   "furry": "none",
   "gear": "her bare fists in leather wraps",
-  "change": "audit: new twist: an unbeaten wrestler who wants to lose once"
+  "change": "audit: new twist: an unbeaten wrestler who wants to lose once; colors: crimson -> royal purple"
  },
  {
   "key": "beast-form",
@@ -277,15 +277,15 @@
   "expression": "a warm, knowing smile, one brow raised",
   "clothing_family": "uniform, body-hugging",
   "clothing_subtype": "tavern-keeper's jerkin and breeches",
-  "clothing": "a sleeveless tavern-green leather jerkin laced snug over a cream chemise with the sleeves rolled, a short leather apron at her hips, tight brown breeches, sturdy boots, a bar towel over one shoulder",
+  "clothing": "a sleeveless tavern-green leather jerkin laced snug over a saffron chemise with the sleeves rolled, a short leather apron at her hips, tight brown breeches, sturdy boots, a bar towel over one shoulder",
   "colors": [
    [
     "tavern green",
     "#2f6a3a"
    ],
    [
-    "apron cream",
-    "#f2ead8"
+    "saffron",
+    "#f4b400"
    ],
    [
     "cast iron",
@@ -294,7 +294,7 @@
   ],
   "furry": "none",
   "gear": "a huge cast-iron frying pan swung like a mace",
-  "change": "new row for Unorthodox (Melee): a frying pan; audit: twist no longer tucks them in; audit: outfit now a tavern-keeper's jerkin and breeches"
+  "change": "new row for Unorthodox (Melee): a frying pan; audit: twist no longer tucks them in; audit: outfit now a tavern-keeper's jerkin and breeches; colors: tavern green -> tavern green"
  },
  {
   "key": "bow",
@@ -310,11 +310,11 @@
   "expression": "a bright, cocky grin",
   "clothing_family": "revealing",
   "clothing_subtype": "cropped riding vest and steppe trousers",
-  "clothing": "a fitted red silk riding vest cropped above a bare midriff, a fur-trimmed cap, loose steppe-blue trousers tucked into tall felt boots, a bow case at her hip",
+  "clothing": "a fitted jade silk riding vest cropped above a bare midriff, a fur-trimmed cap, loose steppe-blue trousers tucked into tall felt boots, a bow case at her hip",
   "colors": [
    [
-    "khan red",
-    "#b3282a"
+    "jade",
+    "#2f9e78"
    ],
    [
     "steppe blue",
@@ -327,7 +327,7 @@
   ],
   "furry": "none",
   "gear": "a recurved horn-and-sinew composite bow",
-  "change": "new row for Bow (the old Shooting character carries a crossbow and moved to Crossbow)"
+  "change": "new row for Bow (the old Shooting character carries a crossbow and moved to Crossbow); colors: khan red -> jade"
  },
  {
   "key": "crossbow",
@@ -409,7 +409,7 @@
   "expression": "a crooked, tusky grin",
   "clothing_family": "armored",
   "clothing_subtype": "boarding armor over clothes",
-  "clothing": "a battered steel cuirass buckled over a loose white shirt open at the throat, a red sash, tight black breeches, tall cuffed boots, a battered bicorne",
+  "clothing": "a battered steel cuirass buckled over a loose white shirt open at the throat, a peach sash, tight black breeches, tall cuffed boots, a battered bicorne",
   "colors": [
    [
     "boarding steel",
@@ -420,13 +420,13 @@
     "#f4f2ee"
    ],
    [
-    "sash red",
-    "#b02a2a"
+    "sash peach",
+    "#f7cfb0"
    ]
   ],
   "furry": "none",
   "gear": "a brass-mouthed blunderbuss",
-  "change": "new row for Firearm, in the new military family"
+  "change": "new row for Firearm, in the new military family; colors: boarding steel -> boarding steel"
  },
  {
   "key": "unorthodox-ranged",
@@ -508,24 +508,24 @@
   "expression": "a prim, disapproving look down her nose, a faint hidden smile",
   "clothing_family": "skintight",
   "clothing_subtype": "skin-tight buttoned governess dress",
-  "clothing": "a skin-tight high-necked ice-blue governess dress buttoned from throat to hem, a white lace collar and cuffs, white gloves, spectacles on a silver chain, white heeled boots",
+  "clothing": "a skin-tight high-necked dusty-rose governess dress buttoned from throat to hem, a white lace collar and cuffs, white gloves, spectacles on a silver chain, white heeled boots",
   "colors": [
    [
-    "ice blue",
-    "#8fd0ee"
+    "dusty rose",
+    "#b97a80"
    ],
    [
     "white",
     "#f6f8fb"
    ],
    [
-    "pale lavender",
-    "#c7b8e3"
+    "silver",
+    "#b8c0c8"
    ]
   ],
   "furry": "none",
   "gear": "a ring of floating ice shards",
-  "change": "persona changed from the kuudere ice queen the Frost rows of every race shared (rule 7); look kept; audit: outfit now a buttoned governess dress"
+  "change": "persona changed from the kuudere ice queen the Frost rows of every race shared (rule 7); look kept; audit: outfit now a buttoned governess dress; colors: ice blue -> dusty rose"
  },
  {
   "key": "lightning-magic",
@@ -640,11 +640,11 @@
   "expression": "a calm, hard stare",
   "clothing_family": "skintight",
   "clothing_subtype": "sigil-painted leather bodysuit",
-  "clothing": "a skin-tight ivory leather bodysuit painted with ritual-red handprints and sigils, a high open collar, long red gloves, a short black cape",
+  "clothing": "a skin-tight jade leather bodysuit painted with ritual-red handprints and sigils, a high open collar, long red gloves, a short black cape",
   "colors": [
    [
-    "tusk ivory",
-    "#ece2cc"
+    "jade",
+    "#3a9e7a"
    ],
    [
     "ritual red",
@@ -657,7 +657,7 @@
   ],
   "furry": "none",
   "gear": "a curved bone knife, her blood rising into red runes and spears",
-  "change": "new row for Blood; audit: new twist: paints the doomed"
+  "change": "new row for Blood; audit: new twist: paints the doomed; colors: tusk ivory -> jade"
  },
  {
   "key": "unorthodox-magic",
@@ -739,15 +739,15 @@
   "expression": "a flushed scowl, eyes turned away",
   "clothing_family": "uniform, body-hugging",
   "clothing_subtype": "battle-priestess tabard",
-  "clothing": "a fitted white-and-gold battle-priestess tabard over a fitted black long-sleeved gown, cinched by a gold belt, the skirt slit up one side to the thigh, white stockings, black buckled boots",
+  "clothing": "a fitted midnight-blue-and-gold battle-priestess tabard over a fitted black long-sleeved gown, cinched by a gold belt, the skirt slit up one side to the thigh, midnight-blue stockings, black buckled boots",
   "colors": [
    [
     "black",
     "#1b1a22"
    ],
    [
-    "white",
-    "#f7f5ef"
+    "midnight blue",
+    "#121a38"
    ],
    [
     "gold",
@@ -756,7 +756,7 @@
   ],
   "furry": "none",
   "gear": "a gold-bound tome blazing with radiant light, a halo flaring behind her",
-  "change": "critic (style): third Holy nun with Faith flavor -> radiant tome and battle-priestess tabard; adults sweep: pouting -> flushed scowl"
+  "change": "critic (style): third Holy nun with Faith flavor -> radiant tome and battle-priestess tabard; adults sweep: pouting -> flushed scowl; colors: black -> black"
  },
  {
   "key": "spirit-nature",
@@ -837,12 +837,12 @@
   "personality": "haughty, proud, fearless; demands the respect owed to dragons",
   "expression": "a haughty smirk, tusks bared",
   "clothing_family": "skintight",
-  "clothing_subtype": "red-scaled corset and leggings",
-  "clothing": "skin-tight red-scaled leather leggings and a laced red-scaled leather corset top, gold arm rings, a dragon-skull pauldron, tall black boots",
+  "clothing_subtype": "violet-scaled corset and leggings",
+  "clothing": "skin-tight violet-scaled leather leggings and a laced violet-scaled leather corset top, gold arm rings, a dragon-skull pauldron, tall black boots",
   "colors": [
    [
-    "dragon red",
-    "#a82a20"
+    "dragon violet",
+    "#7a3fb0"
    ],
    [
     "chieftain gold",
@@ -855,7 +855,7 @@
   ],
   "furry": "none",
   "gear": "a dragon-bone war fan that opens into wings of red flame",
-  "change": "new row for Draconic"
+  "change": "new row for Draconic; colors: dragon red -> dragon violet"
  },
  {
   "key": "animal-companion",
@@ -970,11 +970,11 @@
   "expression": "a bright, dripping grin",
   "clothing_family": "skintight",
   "clothing_subtype": "high-cut knit bodysuit",
-  "clothing": "a skin-tight sleeveless burnt-orange knit bodysuit cut high at the thigh, cream cross-straps over her chest, charcoal leg wraps, barefoot",
+  "clothing": "a skin-tight sleeveless turquoise knit bodysuit cut high at the thigh, cream cross-straps over her chest, charcoal leg wraps, barefoot",
   "colors": [
    [
-    "burnt orange",
-    "#d0682a"
+    "turquoise",
+    "#30c0b8"
    ],
    [
     "cream",
@@ -987,7 +987,7 @@
   ],
   "furry": "none",
   "gear": "a long tow-rope over her shoulder and a river pole",
-  "change": "critic: third Athletics courier and the table's third apologizer -> river-swimmer"
+  "change": "critic: third Athletics courier and the table's third apologizer -> river-swimmer; colors: burnt orange -> turquoise"
  },
  {
   "key": "mining",
@@ -1003,7 +1003,7 @@
   "expression": "a deep scowl, lips pursed",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "foreman's oilskin coat",
-  "clothing": "a heavy black oilskin foreman's coat worn open over a sleeveless rust-red leather work vest, heavy work trousers with knee pads, a wide-brimmed leather hat, iron-capped boots, a pay ledger at her belt",
+  "clothing": "a heavy black oilskin foreman's coat worn open over a sleeveless rust-red leather work vest, heavy olive work trousers with knee pads, a wide-brimmed leather hat, iron-capped boots, a pay ledger at her belt",
   "colors": [
    [
     "oilskin black",
@@ -1014,13 +1014,13 @@
     "#a2482a"
    ],
    [
-    "lantern amber",
-    "#e8a33a"
+    "olive",
+    "#6b6b2a"
    ]
   ],
   "furry": "none",
   "gear": "a pickaxe and a small pay ledger on her belt",
-  "change": "audit: outfit now a foreman's oilskin coat and hat"
+  "change": "audit: outfit now a foreman's oilskin coat and hat; colors: oilskin black -> oilskin black"
  },
  {
   "key": "cooking",
@@ -1036,15 +1036,15 @@
   "expression": "a dreamy, soft smile, eyes gazing off",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "baker's sleeveless shirt and breeches",
-  "clothing": "a flour-dusted sleeveless cream baker's shirt laced at the front, butter-yellow breeches tucked into soft boots, a short sacking apron tied at the hip, a cloth cap folded flat on her head",
+  "clothing": "a flour-dusted sleeveless raspberry baker's shirt laced at the front, butter-yellow breeches tucked into soft boots, a short sacking apron tied at the hip, a mint cloth cap folded flat on her head",
   "colors": [
    [
-    "cream white",
-    "#f4f2ec"
+    "raspberry",
+    "#a8235a"
    ],
    [
-    "rose pink",
-    "#e48aa8"
+    "mint",
+    "#a8e0c0"
    ],
    [
     "butter yellow",
@@ -1053,7 +1053,7 @@
   ],
   "furry": "none",
   "gear": "a big wooden rolling pin and a basket of fresh bread",
-  "change": "audit: outfit now a sleeveless baker's shirt and breeches"
+  "change": "audit: outfit now a sleeveless baker's shirt and breeches; colors: cream white -> raspberry"
  },
  {
   "key": "crafting",
@@ -1102,15 +1102,15 @@
   "expression": "an arrogant, appraising look down her nose",
   "clothing_family": "revealing",
   "clothing_subtype": "low waistcoat over lace bra top",
-  "clothing": "a fitted dusty-rose tailor's waistcoat buttoned low over a black lace bra top, a bare toned midriff, high-waisted cream trousers, a tape measure around her neck, black heeled boots",
+  "clothing": "a fitted dusty-rose tailor's waistcoat buttoned low over a black lace bra top, a bare toned midriff, high-waisted olive trousers, a tape measure around her neck, black heeled boots",
   "colors": [
    [
     "dusty rose",
     "#c98a95"
    ],
    [
-    "cream",
-    "#f2e8d5"
+    "olive",
+    "#6b6b2a"
    ],
    [
     "black lace",
@@ -1119,7 +1119,7 @@
   ],
   "furry": "none",
   "gear": "silver shears and a pincushion on her wrist",
-  "change": "family relabeled ojou-sama -> brat (she sneers, then bills you), and the corset swapped for a tailor's waistcoat: three races' Tailoring rows were ojou-samas in corsets (rule 7); family kept as smug tease (critic asked ojou-sama, but that would make three ojou-samas on Tailoring, against rule 7); personality made a grown woman's vanity; family label brat -> smug tease"
+  "change": "family relabeled ojou-sama -> brat (she sneers, then bills you), and the corset swapped for a tailor's waistcoat: three races' Tailoring rows were ojou-samas in corsets (rule 7); family kept as smug tease (critic asked ojou-sama, but that would make three ojou-samas on Tailoring, against rule 7); personality made a grown woman's vanity; family label brat -> smug tease; colors: dusty rose -> dusty rose"
  },
  {
   "key": "survival",
@@ -1234,24 +1234,24 @@
   "expression": "a steady, solemn gaze",
   "clothing_family": "military",
   "clothing_subtype": "open sleeveless officer's coat",
-  "clothing": "a sleeveless crimson officer's coat with bronze epaulettes worn open over a bound ivory chest wrap and her bare muscled arms, a black sash, black breeches, tall brown boots",
+  "clothing": "a sleeveless indigo officer's coat with bronze epaulettes worn open over a bound saffron chest wrap and her bare muscled arms, a black sash, black breeches, tall brown boots",
   "colors": [
    [
-    "crimson",
-    "#a3202a"
+    "indigo",
+    "#2e2a7a"
    ],
    [
     "bronze",
     "#a8763a"
    ],
    [
-    "ivory",
-    "#efe8d6"
+    "saffron",
+    "#f4b400"
    ]
   ],
   "furry": "none",
-  "gear": "a bronze-banded war horn and a tall banner pole carved with names, its ivory banner with a bronze clan sign streaming",
-  "change": "clothing family relabeled uniform, body-hugging -> military (new family); outfit unchanged; audit: outfit now an open sleeveless crimson officer's coat"
+  "gear": "a bronze-banded war horn and a tall banner pole carved with names, its saffron banner with a bronze clan sign streaming",
+  "change": "clothing family relabeled uniform, body-hugging -> military (new family); outfit unchanged; audit: outfit now an open sleeveless crimson officer's coat; colors: crimson -> indigo"
  },
  {
   "key": "intimidation",
@@ -1267,15 +1267,15 @@
   "expression": "a looming, heavy-lidded stare",
   "clothing_family": "skintight",
   "clothing_subtype": "studded catsuit",
-  "clothing": "a skin-tight crimson leather catsuit studded with steel, laced up the front to the collarbone, a spiked steel shoulder plate on one shoulder, a black studded belt slung low on her hips, heavy iron-capped black boots",
+  "clothing": "a skin-tight hot-pink leather catsuit studded with steel, laced up the front to the collarbone, a spiked steel shoulder plate on one shoulder, a violet studded belt slung low on her hips, heavy iron-capped violet boots",
   "colors": [
    [
-    "crimson leather",
-    "#9e1b24"
+    "hot pink leather",
+    "#e0408a"
    ],
    [
-    "black",
-    "#1a1818"
+    "violet",
+    "#7a3fb0"
    ],
    [
     "steel",
@@ -1284,7 +1284,7 @@
   ],
   "furry": "none",
   "gear": "a spiked flail and a little cloth pouch of sweets on her belt",
-  "change": "family relabeled delinquent -> gentle giant (scary on the job, sweets for the kids), since four races had a delinquent on Intimidation (rule 7); look kept; critic: subtype \"latex suit\" is modern; family, body and face disagreed -> thick build, looming stare"
+  "change": "family relabeled delinquent -> gentle giant (scary on the job, sweets for the kids), since four races had a delinquent on Intimidation (rule 7); look kept; critic: subtype \"latex suit\" is modern; family, body and face disagreed -> thick build, looming stare; colors: crimson leather -> hot pink leather"
  },
  {
   "key": "lore",
@@ -1333,15 +1333,15 @@
   "expression": "a warm, doting smile",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "sleeveless smock with charm-chain belt",
-  "clothing": "a sleeveless rust-red linen smock belted with a chain of little forged charms, a split leather apron-skirt, bare muscled arms smudged with soot, leather gauntlets, heavy boots",
+  "clothing": "a sleeveless woad-blue linen smock belted with a chain of little verdigris copper charms, a split leather apron-skirt, bare muscled arms smudged with soot, leather gauntlets, heavy boots",
   "colors": [
    [
-    "rust red",
-    "#a8452a"
+    "woad blue",
+    "#3a5a8a"
    ],
    [
-    "charm brass",
-    "#c9a23a"
+    "verdigris",
+    "#4a9a8a"
    ],
    [
     "leather brown",
@@ -1350,7 +1350,7 @@
   ],
   "furry": "none",
   "gear": "a forge hammer and tongs",
-  "change": "audit: outfit now a sleeveless smock with a charm-chain belt"
+  "change": "audit: outfit now a sleeveless smock with a charm-chain belt; colors: rust red -> woad blue"
  },
  {
   "key": "roguery",
@@ -1432,11 +1432,11 @@
   "expression": "a vacant, sunny smile, head tilted",
   "clothing_family": "uniform, body-hugging",
   "clothing_subtype": "nurse",
-  "clothing": "a tight pale-blue field-nurse dress buttoned down the front, snug over her bust and hips and ending at the knee, a white apron with a red cross, a white linen coif, white stockings, low white buckled shoes",
+  "clothing": "a tight amethyst field-nurse dress buttoned down the front, snug over her bust and hips and ending at the knee, a white apron with a red cross, a white linen coif, white stockings, low white buckled shoes",
   "colors": [
    [
-    "pale blue",
-    "#a8c8e6"
+    "amethyst",
+    "#8a4fbf"
    ],
    [
     "white",
@@ -1449,7 +1449,7 @@
   ],
   "furry": "none",
   "gear": "a satchel of bandages and herb tinctures",
-  "change": "critic: nurse's cap is modern -> linen coif; fourth \"no thoughts\" twist; audit: new twist: forgets names, never a wound"
+  "change": "critic: nurse's cap is modern -> linen coif; fourth \"no thoughts\" twist; audit: new twist: forgets names, never a wound; colors: pale blue -> amethyst"
  },
  {
   "key": "alchemy",
