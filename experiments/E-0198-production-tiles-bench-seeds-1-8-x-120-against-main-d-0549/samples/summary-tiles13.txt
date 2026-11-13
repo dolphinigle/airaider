@@ -1,0 +1,39 @@
+E-0198 new-s1-8: seeds 1x120 2x120 3x120 4x120 5x120 6x120 7x120 8x120
+band     n   gate(25-40)  fWalled(<50)  needHands  hungry>12(0)  wage/pay(25-30 late)  gold>2000  idle>2000(<5 late)  idle>2wkInc  goalShortGold(>60 wk13-120)  questWin  deaths/100wk
+1-30     240         64%           34%        78%             0                   18%         8%                  8%           8%                          56%       93%             0
+31-60    240         27%           15%        78%             0                   17%         5%                  3%           3%                          67%       95%           3.3
+61-90    240         33%           14%        73%             0                   20%        21%                  7%           3%                          75%       95%           2.9
+91-120   240         32%           12%        72%             0                   23%        35%                  9%           3%                          80%       98%           2.9
+seed  rungs@120 (vs baseline)  firstRung(2-4)  starters@120  goalShortGold wk13-120  fWalled wk1-120  deaths/100wk  hungry>12 (weeks)  hungry wk9-12
+1      38 (106% of 36)               2           1/3                     75%              16%             5              0 (-)              0
+2       39 (81% of 48)               2           3/3                     69%              20%           0.8              0 (-)              0
+3      41 (117% of 35)               3           2/3                     78%              14%           3.3              0 (-)              8
+4       31 (84% of 37)               3           3/3                     69%              26%           1.7              0 (-)              0
+5      40 (100% of 40)               4           1/3                     81%              16%             5              0 (-)              0
+6      39 (118% of 33)               3           3/3                     72%              20%           1.7              0 (-)              0
+7       36 (95% of 38)               4           3/3                     79%              20%             0              0 (-)              0
+8       41 (82% of 50)               3           2/3                     46%              20%           0.8              0 (-)              0
+lines: rungs within 10% 3/8 (mean 98%) · first rung wk 2-4 8/8 (>=6 of 8) · starters alive at 120 18/24 (>=14/24) · deaths wk 1-120 2.3/100wk, all weeks 2.3 (<=2.5) · goal short of gold >60% of wk 13-120 on 7/8 seeds · hungry merc-weeks wk 1-12 8
+wages wk 1-120: 144485 over 8 seeds (18061 a seed)
+unmet penalty merc-weeks by band (count, share of merc-weeks):
+  1-30     merc-weeks 1902: Food 56 (3%) · Drink 0 (0%) · Hygiene 0 (0%) · Clothing 289 (15%)
+  31-60    merc-weeks 3397: Food 0 (0%) · Drink 0 (0%) · Hygiene 0 (0%) · Clothing 0 (0%)
+  61-90    merc-weeks 4257: Food 0 (0%) · Drink 0 (0%) · Hygiene 0 (0%) · Clothing 0 (0%)
+  91-120   merc-weeks 4597: Food 0 (0%) · Drink 0 (0%) · Hygiene 0 (0%) · Clothing 0 (0%)
+  after wk 20: merc-weeks 13057: Food 0% · Drink 0% · Hygiene 0% · Clothing 1% (line: each under 40%)
+Food/Drink leaves: 0 (none)
+tiles and boosts (gold so far at week 120; share of the gold spent at home, wages apart):
+  seed 1: tiles 7195 g (10%) · boosts 0 g (0%) · spent 73837 g
+  seed 2: tiles 6914 g (10%) · boosts 0 g (0%) · spent 68517 g
+  seed 3: tiles 11287 g (13%) · boosts 0 g (0%) · spent 89150 g
+  seed 4: tiles 1225 g (2%) · boosts 0 g (0%) · spent 60337 g
+  seed 5: tiles 8777 g (10%) · boosts 0 g (0%) · spent 87385 g
+  seed 6: tiles 1519 g (2%) · boosts 0 g (0%) · spent 65414 g
+  seed 7: tiles 4365 g (10%) · boosts 0 g (0%) · spent 42929 g
+  seed 8: tiles 12995 g (11%) · boosts 0 g (0%) · spent 115570 g
+  all seeds: tiles 9% of gold spent (aim 8-15%)
+unused production work by band (work no tile took / the workers' work; mean a week a seed):
+  1-30     unused 0.50 of 4.33 (11%)
+  31-60    unused 1.52 of 14.28 (11%)
+  61-90    unused 2.86 of 25.03 (11%)
+  91-120   unused 5.94 of 34.70 (17%)

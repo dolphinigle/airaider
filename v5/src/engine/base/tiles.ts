@@ -70,8 +70,8 @@ export const autoOn = (s: GameState, b: BuildingState): boolean => !!s.base.auto
 /** One worker's work and their Job skill's level (D-0552: skillLevel, trained after caps plus relic; absent: meets every gate). */
 export interface PlanWorker { id: string; power: number; skill?: number }
 
-/** D-0552 (accepted, the designer: "balance is less important than flavor"): the Job skill level a good's tiles need, by good (P.base.tile.minSkill; unlisted: no gate). */
-export const tileGate = (_building: string, good: string): number => P.base.tile.minSkill[good] ?? 1;
+/** D-0552 (accepted, the designer: "balance is less important than flavor"): the Job skill level a good's tiles need, by good (P.base.tile.minSkill; a `building:good` key where a good is made in two buildings with different gates; unlisted: no gate). */
+export const tileGate = (building: string, good: string): number => P.base.tile.minSkill[`${building}:${good}`] ?? P.base.tile.minSkill[good] ?? 1;
 /** Does a worker meet a gate? A gate of 1 is none (a common skill's worker without the entry still qualifies). */
 export const meetsGate = (w: PlanWorker, gate: number): boolean => gate <= 1 || (w.skill ?? Infinity) + EPS >= gate;
 
@@ -98,7 +98,7 @@ const pool = (ws: PlanWorker[]): { w: PlanWorker; left: number }[] =>
 export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePlan {
   const unlocked = new Set(unlockedGoods(s, b)), targets = b.targets ?? {}, stock: Record<string, number> = { ...s.stock };
   const raw = x.workers.reduce((a, w) => a + w.power, 0), ws = pool(x.workers);
-  let idle = 0;
+  let idle = 0, rest = raw; // the work left, kept as one running sum as D-0549 did (the same floats with no gate)
   const made: Record<string, number> = {}, drawn: Record<string, number> = {};
   const rows = x.goods.map((g): TileRow => {
     const r: TileRow = { good: g, state: 'empty', share: 0, units: 0, recipe: [], workers: [] };
@@ -114,7 +114,7 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
     if (!recipe) return skip('input', recipes.map(rc => rc.filter(i => (stock[i] ?? 0) <= EPS)).sort((p, q) => p.length - q.length)[0] ?? []);
     const able = ws.filter(o => meetsGate(o.w, gate));
     if (!able.length) return skip('skill');
-    const rem = able.reduce((a, o) => a + o.left, 0);
+    const rem = able.length === ws.length ? rest : able.reduce((a, o) => a + o.left, 0); // every worker qualifies: the running sum (D-0549's floats)
     if (rem <= EPS) { idle++; return { ...r, state: 'idle' }; }
     const pf = tileYield(g, x.eff, x.boost?.[g]), cap = Math.min(1, rem);
     const room = tgt == null ? Infinity : (tgt - have) / pf;
@@ -130,13 +130,13 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
       if (take <= 1e-6) continue;
       o.left -= take; need -= take; workers.push(o.w.id);
     }
+    rest -= fill;
     stock[g] = have + units;
     made[g] = (made[g] ?? 0) + units;
     for (const i of recipe) { stock[i] = (stock[i] ?? 0) - units; drawn[i] = (drawn[i] ?? 0) + units; }
     return { ...r, state, share: fill, units, recipe, workers, ...(needs?.length ? { needs } : {}) };
   });
-  const left = ws.reduce((a, o) => a + o.left, 0);
-  return { tiles: rows, raw, used: raw - left, unused: Math.max(0, left), idle, made, drawn, spare: Object.fromEntries(ws.filter(o => o.left > 1e-6).map(o => [o.w.id, o.left])), auto: !!x.auto };
+  return { tiles: rows, raw, used: raw - rest, unused: Math.max(0, rest), idle, made, drawn, spare: Object.fromEntries(ws.filter(o => o.left > 1e-6).map(o => [o.w.id, o.left])), auto: !!x.auto };
 }
 
 /**
@@ -150,10 +150,10 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
 export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'goods'> & { goods?: string[] }): { tiles: (string | null)[]; reach: number } {
   const unlocked = unlockedGoods(s, b), goods = (x.goods ?? unlocked).filter(g => unlocked.includes(g) && !haltsGood(s, b.name, g));
   const targets = b.targets ?? {}, stock: Record<string, number> = { ...s.stock }, ws = pool(x.workers);
-  let reach = 0;
-  const leftFor = (g: string): number => ws.filter(o => meetsGate(o.w, tileGate(b.name, g))).reduce((a, o) => a + o.left, 0);
+  let reach = 0, rest = x.workers.reduce((a, w) => a + w.power, 0); // the running sum as D-0549 kept it (the same floats with no gate)
+  const leftFor = (g: string): number => { const able = ws.filter(o => meetsGate(o.w, tileGate(b.name, g))); return able.length === ws.length ? rest : able.reduce((a, o) => a + o.left, 0); };
   const tiles = b.tiles.map(cur => {
-    if (ws.every(o => o.left <= EPS)) return cur;
+    if (rest <= EPS) return cur;
     const ok = goods.filter(g => (targets[g] == null || (stock[g] ?? 0) < targets[g]! - EPS) && (!recipesAt(b.name, g).length || recipesAt(b.name, g).some(rc => rc.every(i => (stock[i] ?? 0) > EPS))) && leftFor(g) > EPS);
     const g = ok.sort((p, q) => (stock[p] ?? 0) - (stock[q] ?? 0))[0];
     if (!g) return cur;
@@ -162,6 +162,7 @@ export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'go
     const fill = Math.max(0, Math.min(1, leftFor(g), tgt == null ? Infinity : (tgt - (stock[g] ?? 0)) / pf, ...recipe.map(i => (stock[i] ?? 0) / pf)));
     let need = fill;
     for (const o of ws) if (need > 1e-9 && meetsGate(o.w, tileGate(b.name, g))) { const take = Math.min(o.left, need); o.left -= take; need -= take; }
+    rest -= fill;
     stock[g] = (stock[g] ?? 0) + fill * pf;
     for (const i of recipe) stock[i] = (stock[i] ?? 0) - fill * pf;
     return g;

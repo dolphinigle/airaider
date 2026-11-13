@@ -91,3 +91,21 @@ if (runs.some(r => r.weeks.some(w => w.tg != null))) {
     console.log(`  ${`${a + 1}-${a + 30}`.padEnd(8)} unused ${(sum(ws.map(w => w.uw ?? 0)) / Math.max(1, ws.length)).toFixed(2)} of ${(sum(ws.map(w => w.rw ?? 0)) / Math.max(1, ws.length)).toFixed(2)} (${pct(sum(ws.map(w => w.uw ?? 0)) / Math.max(1, sum(ws.map(w => w.rw ?? 0))))})`);
   }
 }
+
+// E-0198 slice 4 (D-0552): per gated good the first week it was made on each seed (or never), the work left unused by gates, and
+// the top goals that waited on goods (their materials)
+if (runs.some(r => r.weeks.some(w => w.mk))) {
+  const GATED = { flax: 3, flowers: 4, fruit: 6, wool: 3, honey: 6, beasts: 8, hides: 3, fish: 4, 'iron ore': 4, gems: 8, rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 6, games: 6,
+    leather: 3, bandages: 3, boots: 4, 'belts and clasps': 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, cages: 4, 'iron tools': 5, steel: 7, glassware: 8, 'steel tools': 9, jewelry: 11,
+    soap: 3, dye: 4, salve: 4, ink: 5, spirits: 5, liqueur: 7, potion: 8, medicines: 9, bread: 3, tea: 3, cheese: 4, beer: 4, wine: 7, sweets: 8, feast: 10, 'strong fertilizer': 7 };
+  console.log('gated goods: first week made per seed 1-8 (- never; hides counts either building):');
+  for (const [g, lv] of Object.entries(GATED)) {
+    const firsts = runs.map(r => r.weeks.find(w => w.mk?.includes(g))?.w ?? '-');
+    console.log(`  ${g} (${lv}): ${firsts.join(' ')}`);
+  }
+  const all = runs.flatMap(r => r.weeks);
+  console.log(`work unused in buildings held back by a gate: ${(sum(all.map(w => w.gu ?? 0)) / Math.max(1, all.length)).toFixed(2)} a week a seed, ${pct(sum(all.map(w => w.gu ?? 0)) / Math.max(1, sum(all.map(w => w.rw ?? 0))))} of the production work`);
+  const waits = {};
+  for (const w of all) if (w.gs) for (const m of w.gs.m) waits[m] = (waits[m] ?? 0) + 1;
+  console.log(`goal short of goods, seed-weeks by material: ${Object.entries(waits).sort((a, b) => b[1] - a[1]).map(([m, n]) => `${m} ${n}`).join(' · ') || 'none'}`);
+}
