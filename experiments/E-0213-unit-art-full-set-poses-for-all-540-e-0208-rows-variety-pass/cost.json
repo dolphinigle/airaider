@@ -82,5 +82,27 @@
    "total_tokens": 1344
   },
   "cost": 0.01769
+ },
+ {
+  "at": "2026-11-13T20:47:05.924Z",
+  "run": "bt1",
+  "tag": "catkin-man__bulge-c-sheet",
+  "quality": "medium",
+  "batch": "batch_6af76adc7a848190b8cdf7a836ea1cce",
+  "usage": {
+   "input_tokens": 3643,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1787
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4021
+  },
+  "syncPrice": 0.03512,
+  "cost": 0.01756
  }
 ]

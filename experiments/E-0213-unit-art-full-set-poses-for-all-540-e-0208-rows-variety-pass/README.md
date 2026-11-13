@@ -26,7 +26,9 @@ E-0211 proved the method on 8 mercs. The open risks at 540: sameness (45 rows pe
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+**Bulge (D-0588), run `bulge1`, 4 direct splashes ($0.07).** The E-0211 raider's thin breechclout with "a subtle bulge" drew a ball; the orc's loose trousers with the same words read right. A heavy flap with no fullness word hangs flat (A, B); "the top of its front flap pushed out round and full, the heavy cloth smooth over it and falling in soft folds below" hints the fullness with no shape (C); a wrapped loincloth (D) was hidden by a raised thigh.
+
+**Batch API sheet edit with two images, run `bt1` (1 line).** `images: [{file_id: template}, {file_id: splash}]` on `/v1/images/edits` works in a batch: the sheet matches the direct t2 sheets (heads on the line, walk, leaping attack), $0.0176 (half of direct). Turnaround for one line: about 40 minutes.
 
 ## Verdict
 
