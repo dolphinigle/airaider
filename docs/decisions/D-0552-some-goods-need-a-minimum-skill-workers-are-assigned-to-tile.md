@@ -26,6 +26,8 @@ After Fable's tier-table spec (same day, verbatim):
 
 > thats too lax though? like in rimworld for example strawberry needs skill req, etc
 
+> soudns good. for the actual level you may let balancer adjust it
+
 D-0549 pools the workers' Base WP and fills tiles in grid order. A skill gate means a given worker's WP can only go to the tiles they qualify for, so the plan must assign workers to tiles.
 
 ## Decision
