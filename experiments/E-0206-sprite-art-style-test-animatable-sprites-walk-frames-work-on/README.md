@@ -100,6 +100,8 @@ The designer, verbatim: "yeah the square one is EXCELLENT. try these next: using
 
 Mixed: medium splash + low sprites $0.067 a merc ($25.50 for 384). Image tokens: 2 queries low 196 + 196, medium 1756 + 1756; 1 query low 103, medium 988.
 
+**Splash supplied (designer: "try one more then with the splash supplied and in particular list the cost too"):** `node gen3.mjs spritesref hibit wolf`: images/edits, 1024x1024 low, the square splash draw a as the reference, the sprite prompt with one lead line ("The reference image is this character's splash art: draw the sprites as exactly this character…"). 1 call. Usage: 1,152 text + 1,024 image input tokens, 196 output; **$0.0198** (image input at E-0037's $8/M, an unverified rate for gpt-image-2), against $0.0115 from text only. The sprites keep the splash's long dark cape with white fur trim, the red arm and leg straps, the dark rune blade and the laced boots; from text only they drew a short red cape and a different sword (`samples/r3-squares-ref-and-medium-wolf.jpg`). Two squares with the splash supplied: **$0.0281 a merc at low ($10.80 for 384)**, about $0.122 at medium (the low surcharge added to the measured medium sheet; $46.70). The medium squares (price check) are now on the page too, wolf only.
+
 ## Verdict
 
 Round 1: every style is cheap and consistent enough to make the full roster (384 sheets, about $4.70 at low). Proposed pick: **hi-bit pixel** (adult proportions keep the builds, the pixel grid hides frame drift, cleanup is automatic); runner-up clean flat anime (`flat2`). The designer chooses; no decision until then.

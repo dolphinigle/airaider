@@ -9,6 +9,8 @@
 //   node gen3.mjs one1024 <hibit|mini> <wolf|alch> <low|medium>   E-0041's 2048x1024: splash box left third (683x1024), sprites right (designer: "why 1536 height instead of the usual 1024?"), tags r3c-one-*
 //   node gen3.mjs one3072 <hibit|mini> <wolf|alch> <low|medium>   3072x1024: a square 1024x1024 splash box on the left, the sprites in 2 rows on the
 //     right (designer: "the splash taking a full 1024x1024 and the rest by the sprite"), tags r3d-one-*
+//   SIZE=1024x1024 node gen3.mjs spritesref <hibit|mini> <wolf|alch>   the sprite sheet via images/edits with the square splash draw a as the
+//     reference (designer: "try one more then with the splash supplied and in particular list the cost too"), tags r3-spritesref-*
 //   node gen3.mjs splash <wolf|alch>                          E-0041's splash only, low, 1024x1536
 //   node gen3.mjs sprites <hibit|mini> <wolf|alch>            the nine sprite boxes only, low, 1536x1536
 import fs from 'node:fs';
@@ -50,7 +52,7 @@ ${splashLine(sp, 'Splash')}
 ${STYLE}
 ${RENDER_C}
 Background: plain flat solid magenta (#FF00FF); the image holds only the figure, what they hold and their effects.`;
-  if (mode === 'sprites') return `${useLine(sp)} nine in-battle and at-work sprites for a side-view auto-battler and a colony base.
+  if (mode === 'sprites' || mode === 'spritesref') return `${mode === 'spritesref' ? 'The reference image is this character\'s splash art: draw the sprites as exactly this character, with the same face, hair, fur or skin, outfit, colors and gear.\n' : ''}${useLine(sp)} nine in-battle and at-work sprites for a side-view auto-battler and a colony base.
 ${who(sp).replace('drawn ten times', 'drawn nine times')}
 Layout: the whole image is divided into nine boxes that fill it edge to edge, each ${BOX}, separated by thin magenta gaps.
 ${sprites(sp)}
@@ -70,21 +72,27 @@ ${BG}`;
 
 const args = process.argv.slice(2), mode = args[0];
 let st, ck, q = process.env.QUALITY || 'low'; // QUALITY overrides for splash/sprites (price check, 2026-11-13)
-if (mode === 'one' || mode === 'one1024' || mode === 'one3072') [, st, ck, q] = args; else if (mode === 'sprites') [, st, ck] = args; else if (mode === 'splash') [, ck] = args;
-if (!['one', 'one1024', 'one3072', 'splash', 'sprites'].includes(mode) || !SP[ck] || (mode !== 'splash' && !SPRITE[st]) || !['low', 'medium'].includes(q)) { console.error('usage: see header'); process.exit(1); }
-const size = process.env.SIZE || { one3072: '3072x1024', one1024: '2048x1024', one: '2560x1536', splash: '1024x1536', sprites: '1536x1536' }[mode]; // SIZE overrides (designer: "can you try 1024 x 1024 for the splash art")
+if (mode === 'one' || mode === 'one1024' || mode === 'one3072') [, st, ck, q] = args; else if (mode === 'sprites' || mode === 'spritesref') [, st, ck] = args; else if (mode === 'splash') [, ck] = args;
+if (!['one', 'one1024', 'one3072', 'splash', 'sprites', 'spritesref'].includes(mode) || !SP[ck] || (mode !== 'splash' && !SPRITE[st]) || !['low', 'medium'].includes(q)) { console.error('usage: see header'); process.exit(1); }
+const size = process.env.SIZE || { one3072: '3072x1024', one1024: '2048x1024', one: '2560x1536', splash: '1024x1536', sprites: '1536x1536', spritesref: '1024x1024' }[mode]; // SIZE overrides (designer: "can you try 1024 x 1024 for the splash art")
 const tag = `${mode === 'one' ? 'r3b' : mode === 'one1024' ? 'r3c' : mode === 'one3072' ? 'r3d' : 'r3'}-${mode.startsWith('one') ? 'one' : mode}-${[st, ck, mode.startsWith('one') ? q : null].filter(Boolean).join('-')}${process.env.SIZE ? '-' + process.env.SIZE : ''}${process.env.TAG ? '-' + process.env.TAG : ''}`;
 const p = prompt(mode, st, SP[ck]);
 fs.writeFileSync(path.join(here, 'raw', tag + '.txt'), p);
 if (process.env.DRY) { console.log(p); process.exit(0); }
 const t0 = Date.now();
-const r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + KEY },
+let r;
+if (mode === 'spritesref') {
+  const fd = new FormData();
+  fd.append('model', 'gpt-image-2'); fd.append('prompt', p); fd.append('size', size); fd.append('quality', q);
+  fd.append('image[]', new Blob([fs.readFileSync(path.join(here, 'raw', `r3-splash-${ck}-1024x1024-a.png`))], { type: 'image/png' }), 'splash.png');
+  r = await fetch('https://api.openai.com/v1/images/edits', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY }, body: fd });
+} else r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + KEY },
   body: JSON.stringify({ model: 'gpt-image-2', prompt: p, size, quality: q, n: 1 }) });
 const j = await r.json();
-const u = j?.usage, cost = u ? (u.input_tokens * 5 + u.output_tokens * 30) / 1e6 : 0;
+const u = j?.usage, imgIn = u?.input_tokens_details?.image_tokens || 0, cost = u ? ((u.input_tokens - imgIn) * 5 + imgIn * 8 + u.output_tokens * 30) / 1e6 : 0;
 const costFile = path.join(here, 'cost.json');
 const log = fs.existsSync(costFile) ? JSON.parse(fs.readFileSync(costFile, 'utf8')) : [];
-log.push({ at: new Date().toISOString(), tag, size, quality: q, status: r.status, in: u?.input_tokens ?? null, out: u?.output_tokens ?? null, cost: +cost.toFixed(5), ms: Date.now() - t0, ok: !!j?.data });
+log.push({ at: new Date().toISOString(), tag, size, quality: q, status: r.status, in: u?.input_tokens ?? null, imgIn, usage: u ?? null, out: u?.output_tokens ?? null, cost: +cost.toFixed(5), ms: Date.now() - t0, ok: !!j?.data });
 fs.writeFileSync(costFile, JSON.stringify(log, null, 2));
 if (!j.data) { console.error('FAIL', tag, r.status, JSON.stringify(j).slice(0, 300).replace(/sk-[A-Za-z0-9_*.-]+/g, 'sk-…')); process.exit(1); }
 fs.writeFileSync(path.join(here, 'raw', tag + '.png'), Buffer.from(j.data[0].b64_json, 'base64'));

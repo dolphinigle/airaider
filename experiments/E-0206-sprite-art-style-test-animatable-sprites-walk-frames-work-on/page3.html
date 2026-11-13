@@ -82,6 +82,21 @@ details[open] summary{margin-bottom:10px}
 
 
 
+
+<section class="ans" aria-label="Splash supplied and medium" style="gap:10px">
+  <div class="q">Two squares: the splash supplied, and medium (wolf, hi-bit)</div>
+  <p>Top: the square splash (draw a); its sprite sheet from text only; its sprite sheet with the splash <b>supplied as the reference image</b>. Bottom: a medium splash and a medium sprite sheet (from text only). With the splash supplied, the sprites keep its long dark cape with white fur trim, the red arm and leg straps, the dark rune blade and the laced boots. From text only they drift (a short red cape, a different sword).</p>
+  <div style="overflow-x:auto"><table style="border-collapse:collapse;font-variant-numeric:tabular-nums;min-width:520px">
+    <thead><tr><th style="text-align:left;padding:4px 12px 4px 0">Two squares, per merc</th><th style="text-align:right;padding:4px 12px">low</th><th style="text-align:right;padding:4px 12px">medium</th><th style="text-align:right;padding:4px 12px">low × 384</th><th style="text-align:right;padding:4px 0 4px 12px">medium × 384</th></tr></thead>
+    <tbody>
+      <tr><td style="padding:4px 12px 4px 0">Sprites from text only</td><td style="text-align:right;padding:4px 12px">$0.0197</td><td style="text-align:right;padding:4px 12px">$0.113</td><td style="text-align:right;padding:4px 12px">$7.60</td><td style="text-align:right;padding:4px 0 4px 12px">$43.50</td></tr>
+      <tr><td style="padding:4px 12px 4px 0"><b>Splash supplied to the sprite call</b></td><td style="text-align:right;padding:4px 12px"><b>$0.0281</b></td><td style="text-align:right;padding:4px 12px">~$0.122</td><td style="text-align:right;padding:4px 12px"><b>$10.80</b></td><td style="text-align:right;padding:4px 0 4px 12px">~$46.70</td></tr>
+      <tr><td style="padding:4px 12px 4px 0">One call, 3072×1024 (for comparison)</td><td style="text-align:right;padding:4px 12px">$0.0095</td><td style="text-align:right;padding:4px 12px">$0.036</td><td style="text-align:right;padding:4px 12px">$3.65</td><td style="text-align:right;padding:4px 0 4px 12px">$13.90</td></tr>
+    </tbody></table></div>
+  <p class="cap">Measured: splash low $0.0083, medium $0.0551; sprites low $0.0115, medium $0.0583; sprites with the splash supplied, low, $0.0198 (the splash adds 1,024 image input tokens, about $0.008). The supplied-splash cost at medium is that low surcharge added to the measured medium sprite sheet.</p>
+  <div class="sheet"><img alt="wolf: splash supplied and medium" id="refmed"></div>
+</section>
+
 <section class="ans" aria-label="Square splash round" style="gap:10px">
   <div class="q">Round 3d: square splash, two ways (2026-11-13)</div>
   <p>Left to right: the square splash alone (two-call method); one call at 3072×1024 with a square splash box, hi-bit low, hi-bit medium, mini low, mini medium. Image tokens are set per image, not per area: 3072×1024 low gets <b>103</b> for the whole sheet, so its splash comes out muddy. Medium (<b>988</b> tokens, $0.036) is decent, but the mini alchemist's splash drifts toward the sprites' flatter style, a mild leak. <b>Two squares</b> (splash $0.0083 + sprites $0.0115 = <b>$0.020</b> a merc) give the best splash, and the sprite sheet gets its own 196 tokens.</p>
@@ -125,6 +140,8 @@ details[open] summary{margin-bottom:10px}
 /*DATA*/
 
 const VARS=[
+ {v:'sqr',name:'Two squares · low · splash supplied',note:'The sprite call gets the square splash as its reference image. Wolf only so far. The outfit, cape, straps and sword follow the splash closely.'},
+ {v:'sqm',name:'Two squares · medium',note:'Splash and sprite sheet both at medium, sprites from text only. Wolf only. The medium splash is a new drawing, not draw a.'},
  {v:'sql',name:'Two squares · low',note:'A 1024×1024 splash alone (196 image tokens), then a 1024×1024 sprite sheet alone (196 tokens) in three rows. The best splash. The sprite call can\'t see the splash, so small outfit details can drift.'},
  {v:'3dm',name:'3072×1024 · medium (square splash box)',note:'One call: a full 1024×1024 splash box on the left, the sprites in two rows on the right.'},
  {v:'3dl',name:'3072×1024 · low (square splash box)',note:'The same at low: only 103 image tokens for the whole sheet, so the splash comes out muddy. The mini alchemist\'s box lines were too faint to cut, so mini shows no plate here.'},
@@ -149,11 +166,11 @@ function place(o){
 function build(){
   const host=document.getElementById('plates');
   ['hibit','mini'].forEach(s=>VARS.forEach(V=>{
-    const tw=`${s}-wolf-${V.v}`,ta=`${s}-alch-${V.v}`;if(!D[tw]||!D[ta])return;
+    const tw=`${s}-wolf-${V.v}`,ta=`${s}-alch-${V.v}`;const CH=['wolf','alch'].filter(c=>D[`${s}-${c}-${V.v}`]);if(!CH.length)return;
     const el=document.createElement('section');el.className='plate';el.dataset.style=s;el.setAttribute('aria-label',V.name);
-    const cost=((D[tw].cost+D[ta].cost)/2).toFixed(4),tok=D[tw].tokens.join(' + ');
-    const touches=[tw,ta].reduce((n,t)=>n+D[t].frames.filter(f=>f.edge>0).length,0);
-    el.innerHTML=`<div class="plate-head"><h2>${V.name}</h2><div class="chips"><span class="tag">$${cost} a merc</span><span class="tag">${tok} image tokens</span><span class="tag">${D[tw].sizes.join(' + ')}</span><span class="tag">${touches}/18 frames touch an edge</span></div></div>
+    const T0=`${s}-${CH[0]}-${V.v}`;const cost=(CH.reduce((n,c)=>n+D[`${s}-${c}-${V.v}`].cost,0)/CH.length).toFixed(4),tok=D[T0].tokens.join(' + ');
+    const touches=CH.map(c=>`${s}-${c}-${V.v}`).reduce((n,t)=>n+D[t].frames.filter(f=>f.edge>0).length,0);
+    el.innerHTML=`<div class="plate-head"><h2>${V.name}</h2><div class="chips"><span class="tag">$${cost} a merc</span><span class="tag">${tok} image tokens</span><span class="tag">${D[T0].sizes.join(' + ')}</span><span class="tag">${touches}/${9*CH.length} frames touch an edge</span></div></div>
       <p>${V.note}</p>
       <div class="splashes">${CH.map(c=>`<div class="sp"><div class="imgs"><img alt="today's splash" data-old="${c}"><img alt="this sheet's splash" data-new="${c}"></div><div class="cap">${c==='wolf'?'wolfkin':'alchemist'}: today's · this sheet's</div></div>`).join('')}</div>
       <div class="scene"><div class="lane" aria-label="Fight lane"></div><div class="tiles"><div class="tile" title="Mining on a Mine tile"></div><div class="tile" title="Brewing on an Alchemy Lab tile"></div></div></div>
@@ -161,9 +178,9 @@ function build(){
     CH.forEach(c=>{const t=`${s}-${c}-${V.v}`;el.querySelector(`[data-old="${c}"]`).src=OLD[c];el.querySelector(`[data-new="${c}"]`).src=D[t].splash;
       D[t].sheets.forEach(u=>{const i=new Image();i.alt='raw sheet';i.loading='lazy';i.src=u;el.querySelector('.sheet').append(i)})});
     const lane=el.querySelector('.lane');lane.style.backgroundImage=`url(${A.ground})`;
-    [['wolf',28],['alch',66]].forEach(([c,x])=>{const t=`${s}-${c}-${V.v}`;const i=new Image();i.alt='';i.className='spr'+(D[t].px?' px':'');lane.append(i);sprites.push({img:i,tag:t,mode:'lane',x,el})});
+    [['wolf',28],['alch',66]].filter(([c])=>CH.includes(c)).forEach(([c,x])=>{const t=`${s}-${c}-${V.v}`;const i=new Image();i.alt='';i.className='spr'+(D[t].px?' px':'');lane.append(i);sprites.push({img:i,tag:t,mode:'lane',x,el})});
     const tl=el.querySelectorAll('.tile');tl[0].style.backgroundImage=`url(${A.tileWolf})`;tl[1].style.backgroundImage=`url(${A.tileAlch})`;
-    [['wolf',tl[0]],['alch',tl[1]]].forEach(([c,tt])=>{const t=`${s}-${c}-${V.v}`;const i=new Image();i.alt='';i.className='spr'+(D[t].px?' px':'');tt.append(i);sprites.push({img:i,tag:t,mode:'tile',x:34,el})});
+    [['wolf',tl[0]],['alch',tl[1]]].filter(([c])=>CH.includes(c)).forEach(([c,tt])=>{const t=`${s}-${c}-${V.v}`;const i=new Image();i.alt='';i.className='spr'+(D[t].px?' px':'');tt.append(i);sprites.push({img:i,tag:t,mode:'tile',x:34,el})});
     const strips=el.querySelector('.strips');
     CH.forEach(c=>{const t=`${s}-${c}-${V.v}`;const r=document.createElement('div');r.className='strip';
       D[t].f.forEach((u,i)=>{const e=D[t].frames[i].edge>0;const f=document.createElement('figure');f.innerHTML=`<img alt="${LBL[i]}" class="${D[t].px?'px':''}"><figcaption class="${e?'warn':''}">${LBL[i]}${e?' · edge':''}</figcaption>`;const im=f.querySelector('img');im.src=u;im.style.height=Math.round(D[t].frames[i].h/D[t].fig*80)+'px';r.append(f)});strips.append(r)});
@@ -188,7 +205,7 @@ document.querySelectorAll('.seg').forEach(g=>{const k=g.dataset.k;
     if(String(st[k])===b.dataset.v){g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true')}
     b.addEventListener('click',()=>{st[k]=k==='speed'?+b.dataset.v:b.dataset.v;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
       try{localStorage.setItem('sst3',JSON.stringify(st))}catch(e){}layout()})})});
-document.getElementById('r3d-wolf').src=CTL.r3dwolf;document.getElementById('r3d-alch').src=CTL.r3dalch;document.getElementById('ctl-wolf').src=CTL.wolf;document.getElementById('sz-wolf').src=CTL.szwolf;document.getElementById('sz-alch').src=CTL.szalch;document.getElementById('ctl-alch').src=CTL.alch;
+document.getElementById('refmed').src=CTL.refmed;document.getElementById('r3d-wolf').src=CTL.r3dwolf;document.getElementById('r3d-alch').src=CTL.r3dalch;document.getElementById('ctl-wolf').src=CTL.wolf;document.getElementById('sz-wolf').src=CTL.szwolf;document.getElementById('sz-alch').src=CTL.szalch;document.getElementById('ctl-alch').src=CTL.alch;
 build();requestAnimationFrame(frame);
 
 </script>

@@ -16,7 +16,8 @@ for x in json.load(open(os.path.join(HERE, 'cost.json'))):
     if x.get('ok'): cost[x['tag']] = x
 VAR = {'3cl': ('r3c-one-{s}-{c}-low',), '3cm': ('r3c-one-{s}-{c}-medium',),
        'sepl': ('r3-splash-{c}', 'r3-sprites-{s}-{c}'), '3dl': ('r3d-one-{s}-{c}-low',), '3dm': ('r3d-one-{s}-{c}-medium',),
-       'sql': ('r3-splash-{c}-1024x1024-a', 'r3-sprites-{s}-{c}-1024x1024')}
+       'sql': ('r3-splash-{c}-1024x1024-a', 'r3-sprites-{s}-{c}-1024x1024'), 'sqr': ('r3-splash-{c}-1024x1024-a', 'r3-spritesref-{s}-{c}'),
+       'sqm': ('r3-splash-{c}-1024x1024-med', 'r3-sprites-{s}-{c}-1024x1024-med')}
 D = {}
 for t, m in M.items():
     s, c, v = t.split('-')
@@ -31,6 +32,7 @@ OLD = {c: uri(os.path.join(IMG, 'units', d + '-splash.webp'), h=440) for c, d in
 A = {'ground': uri(os.path.join(IMG, 'ground.jpg'), 'JPEG', q=80), 'tileWolf': uri(os.path.join(IMG, 'tiles', 'mine-stone.jpg'), 'JPEG', q=85),
      'tileAlch': uri(os.path.join(IMG, 'tiles', 'alchemylab-potion.jpg'), 'JPEG', q=85)}
 CTL = {c: uri(os.path.join(HERE, 'samples', f'control-splash-{c}.jpg'), 'JPEG', q=80) for c in ['wolf', 'alch']}
+CTL['refmed'] = uri(os.path.join(HERE, 'samples', 'r3-squares-ref-and-medium-wolf.jpg'), 'JPEG', q=80)
 CTL.update({'r3d' + c: uri(os.path.join(HERE, 'samples', f'r3d-splash-{c}.jpg'), 'JPEG', q=80) for c in ['wolf', 'alch']})
 CTL.update({'sz' + c: uri(os.path.join(HERE, 'samples', f'control-splash-size-{c}.jpg'), 'JPEG', q=80) for c in ['wolf', 'alch']})
 tpl = open(os.path.join(HERE, 'page3.html')).read()

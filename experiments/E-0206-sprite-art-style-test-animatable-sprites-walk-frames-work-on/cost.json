@@ -786,5 +786,31 @@
     "cost": 0.05826,
     "ms": 39572,
     "ok": true
+  },
+  {
+    "at": "2026-11-13T11:59:15.809Z",
+    "tag": "r3-spritesref-hibit-wolf",
+    "size": "1024x1024",
+    "quality": "low",
+    "status": 200,
+    "in": 2176,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2176,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1152
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 2372
+    },
+    "out": 196,
+    "cost": 0.01983,
+    "ms": 20843,
+    "ok": true
   }
 ]

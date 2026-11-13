@@ -42,7 +42,10 @@ for pre, lay in [('r3', '3a'), ('r3b', '3b'), ('r3c', '3c'), ('r3d', '3d')]:  # 
 for p in sorted(glob.glob(os.path.join(RAW, 'r3-sprites-*.png'))):
     t = os.path.basename(p)[11:-4].split('-')
     if len(t) == 2: s, c = t; JOBS.append((p, f'{s}-{c}-sepl', s, os.path.join(RAW, f'r3-splash-{c}.png')))
-    elif t[2] == '1024x1024': s, c = t[:2]; JOBS.append((p, f'{s}-{c}-sql', s, os.path.join(RAW, f'r3-splash-{c}-1024x1024-a.png')))  # two squares
+    elif t[2:] == ['1024x1024']: s, c = t[:2]; JOBS.append((p, f'{s}-{c}-sql', s, os.path.join(RAW, f'r3-splash-{c}-1024x1024-a.png')))  # two squares
+    elif t[2:] == ['1024x1024', 'med']: s, c = t[:2]; JOBS.append((p, f'{s}-{c}-sqm', s, os.path.join(RAW, f'r3-splash-{c}-1024x1024-med.png')))  # two squares, medium
+for p in sorted(glob.glob(os.path.join(RAW, 'r3-spritesref-*.png'))):  # two squares, the splash supplied to the sprite call
+    s, c = os.path.basename(p)[14:-4].split('-'); JOBS.append((p, f'{s}-{c}-sqr', s, os.path.join(RAW, f'r3-splash-{c}-1024x1024-a.png')))
 for p, tag, style, splash_file in JOBS:
     SRC[tag] = os.path.basename(p)
     rgb = np.array(Image.open(p).convert('RGB')); H, W = rgb.shape[:2]
