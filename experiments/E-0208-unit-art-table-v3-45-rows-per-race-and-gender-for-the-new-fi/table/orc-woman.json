@@ -65,11 +65,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "a nagamaki: a long curved blade on a long wrapped grip, swung two-handed with calm finesse",
+    "gear": "a nagamaki: a long curved blade on a long wrapped grip",
     "work": "doctor",
     "transform": "",
     "height_cm": 184,
-    "change": "moved from the old Two-handed row to Two-handed graceful; nodachi swapped for a nagamaki since four races' graceful rows carried a nodachi (rule 7 look spread); persona and outfit kept; critic: loose robe and white socks were plain -> snug collar, cinched sash (still non-revealing, plain)"
+    "change": "moved from the old Two-handed row to Two-handed graceful; nodachi swapped for a nagamaki since four races' graceful rows carried a nodachi (rule 7 look spread); persona and outfit kept; critic: loose robe and white socks were plain -> snug collar, cinched sash (still non-revealing, plain); E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "polearm",
@@ -317,11 +317,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "a huge cast-iron frying pan swung like a mace",
+    "gear": "a huge cast-iron frying pan",
     "work": "cooking",
     "transform": "",
     "height_cm": 181,
-    "change": "new row for Unorthodox (Melee): a frying pan; audit: twist no longer tucks them in; audit: outfit now a tavern-keeper's jerkin and breeches; colors: tavern green -> tavern green"
+    "change": "new row for Unorthodox (Melee): a frying pan; audit: twist no longer tucks them in; audit: outfit now a tavern-keeper's jerkin and breeches; colors: tavern green -> tavern green; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "bow",
@@ -677,11 +677,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "rune-carved bracers spitting fire, water, stone and wind",
+    "gear": "rune-carved bracers of fire, water, stone and wind",
     "work": "smithing",
     "transform": "",
     "height_cm": 177,
-    "change": "new row for Elemental"
+    "change": "new row for Elemental; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "blood-magic",
@@ -713,11 +713,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "a curved bone knife, her blood rising into red runes and spears",
+    "gear": "a curved bone knife and blood magic that forms red runes and spears",
     "work": "doctor",
     "transform": "",
     "height_cm": 179,
-    "change": "new row for Blood; audit: new twist: paints the doomed; colors: tusk ivory -> jade"
+    "change": "new row for Blood; audit: new twist: paints the doomed; colors: tusk ivory -> jade; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "unorthodox-magic",
@@ -857,11 +857,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "a tusk-topped staff, a handful of carved spirit bones rattling in her fist, a glowing green spirit serpent coiling around her hips",
+    "gear": "a tusk-topped staff, a handful of carved spirit bones, a glowing green spirit serpent coiled around her hips",
     "work": "nature",
     "transform": "",
     "height_cm": 176,
-    "change": "new row for Nature (Spirit): a shaman with an animal spirit; lusty: persona kuudere -> lusty: rigs her spirit-bone readings to send recruits to her yurt; spirit bones added, skirt slit"
+    "change": "new row for Nature (Spirit): a shaman with an animal spirit; lusty: persona kuudere -> lusty: rigs her spirit-bone readings to send recruits to her yurt; spirit bones added, skirt slit; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "faith",
@@ -977,7 +977,7 @@
     "class": "Spirit",
     "from": null,
     "action": "new",
-    "name": "Orc ancestor drummer",
+    "name": "Orc war-spirit drummer",
     "body": "curvy",
     "archetype_family": "genki",
     "twist": "booming drummer who calls the ancestors to every battle and dances with them",
@@ -996,7 +996,7 @@
         "#e0c89a"
       ],
       [
-        "ancestor teal",
+        "spirit teal",
         "#3ab0a0"
       ]
     ],
@@ -1361,11 +1361,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "a bronze-banded war horn and a tall banner pole carved with names, its saffron banner with a bronze clan sign streaming",
+    "gear": "a bronze-banded war horn and a tall banner pole carved with names, bearing a saffron banner with a bronze clan sign",
     "work": "leadership",
     "transform": "",
     "height_cm": 180,
-    "change": "clothing family relabeled uniform, body-hugging -> military (new family); outfit unchanged; audit: outfit now an open sleeveless crimson officer's coat; colors: crimson -> indigo"
+    "change": "clothing family relabeled uniform, body-hugging -> military (new family); outfit unchanged; audit: outfit now an open sleeveless crimson officer's coat; colors: crimson -> indigo; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "intimidation",
@@ -1433,11 +1433,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "a crystal-tipped pointer and an unrolled star chart",
+    "gear": "a crystal-tipped pointer and a star chart scroll",
     "work": "lore",
     "transform": "",
     "height_cm": 180,
-    "change": "books and quill swapped for a star chart: three races' Lore rows carried an armful of books and a quill (rule 7 look spread); persona and outfit kept; critic: fourth Lore pencil skirt -> astronomer's coat and split skirt; navy split from Firearm"
+    "change": "books and quill swapped for a star chart: three races' Lore rows carried an armful of books and a quill (rule 7 look spread); persona and outfit kept; critic: fourth Lore pencil skirt -> astronomer's coat and split skirt; navy split from Firearm; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "smithing",
