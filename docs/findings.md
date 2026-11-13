@@ -177,6 +177,8 @@ Rules:
 - **gpt-image-2 refuses transparent backgrounds; draw icons on pure magenta (#FF00FF) and cut by flood fill seeded from every near-magenta pixel, with an island filter, for clean transparent icons at about $0.0075 a 3x3 sheet** (E-0198)
 - **Production tiles keep the pacing of main.** Tiles at 20 g x 1.25 a tile take about 9% of the gold spent at home; first rung, rungs at week 120 (98% of main) and the gold wall held over seeds 1-8 x 120. The D-0552 skill gates hold back no work under the bot (it paints no tile nobody can work); the bot's tree leaves most gated goods locked by week 120. (E-0200)
 - **The bench is 3.9x faster on the full 8 x 120 (21:42 to 5:33 at --jobs 3) and --quick (1-2 x 60 + 1 x 120) runs in 1:46 with a cached --baseline in 0.75 s; dumps and reports identical to the old serial bench** (E-0199)
+- **Games with few combat skills make each one a rule you can see, and fire one ability from one visible gauge; weapon skills that only scale damage read as the same thing.** Loop Hero's three classes, Teamfight Tactics' mana bar, Battle Brothers and RimWorld (two attack skills, one-rule weapon families and traits) against Kenshi, Dwarf Fortress and Despot's Game ("feels more like 6"). Random targeting makes spectators blame the fight. Basis of the combat overhaul proposal D-0556. (E-0202)
+
 ## Doesn't work
 
 - **A Persona that restates personality descriptors duplicates Traits instead of adding a character concept.** E-0056 successfully produced descriptors, but the designer rejected that goal. Persona should add a distinctive pattern, relationship or surprising side grounded in the traits; E-0057 tests that direction. (E-0056, E-0057, D-0343)
