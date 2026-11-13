@@ -44,7 +44,7 @@ for r in range(3):
             hpx = round(cm * px_per_cm); mm = MAN.resize((round(MAN.width * hpx / MAN.height), hpx), Image.LANCZOS)
             cx = round(x0 + (x1 - x0) / 2) if w == NARROW else round(x0 + NARROW / 2)
             im.paste(mm, (cx - mm.width // 2, ground - hpx), mm)
-        elif w == NARROW:
+        if (MAN is None or '--line' in sys.argv) and w == NARROW:  # --line: the head line too (designer: "try with both mannequin and the line")
             hy = round(ground - cm * px_per_cm)
             for xx in range(x0 + 8, x1 - 8, 12 * LW): d.line((xx, hy, xx + 6 * LW, hy), fill=YEL, width=2 * LW)
         x += w
