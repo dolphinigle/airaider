@@ -534,5 +534,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0549](D-0549-production-buildings-get-paid-tiles-that-workers-wp-fills-bo.md) | Production buildings get paid tiles that workers' WP fills; boosts become a Prestige end-game sink; Auto is a later unlock | accepted | claude | 2026-11-12 |
 | [D-0550](D-0550-icons-and-minor-art-are-drawn-as-3x3-sheets-of-nine-from-one.md) | Icons and minor art are drawn as 3x3 sheets of nine from one gpt-image-2 low call (extends D-0400) | accepted | designer | 2026-11-13 |
 | [D-0551](D-0551-goods-icons-are-transparent-images-shared-by-the-tiles-and-e.md) | Goods icons are transparent images shared by the tiles and every goods icon | accepted | designer | 2026-11-13 |
-| [D-0552](D-0552-some-goods-need-a-minimum-skill-workers-are-assigned-to-tile.md) | Some goods need a minimum skill; workers are assigned to tiles automatically by a greedy plan | proposed | designer | 2026-11-13 |
+| [D-0552](D-0552-some-goods-need-a-minimum-skill-workers-are-assigned-to-tile.md) | Some goods need a minimum skill; workers are assigned to tiles automatically by a greedy plan | proposed | claude | 2026-11-13 |
 <!-- index:end -->
