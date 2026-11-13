@@ -7,7 +7,7 @@
 // `hold` (the Job board's idle tray): while a face is held, a '+' or a worker's slot takes it (jobdrag.ts plans the drop on the
 // board's own listed choices; lit or dimmed by legalDrops) instead of opening the picker.
 
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import type { SkillName } from '../../engine/data/content';
 import { JOBS } from '../../engine/data';
@@ -17,6 +17,7 @@ import { StarRow } from '../icons';
 import { Badge, Chip, Popover, PortraitCard, Slot, num, tip, type BadgeSpec } from '../kit';
 import { dropKey, type DropAt } from './jobdrag';
 import type { ScreenProps } from './props';
+import { SkillIcon } from '../SkillIcon';
 
 type Send = ScreenProps['send'];
 
@@ -32,14 +33,14 @@ const dropState = (hold: SlotHold | undefined, at: DropAt) => {
 };
 
 /** A Job's icon: its skill's glyph, else the Patient's bed, the Trainee's cap or work. */
-export function jobIcon(building: string, k: number): string {
+export function jobIcon(building: string, k: number): ReactNode {
   const j = JOBS[building]?.[k];
-  return !j ? '⚒️' : j.skill ? skillGlyph(j.skill) : j.kind === 'patient' ? '🛌' : j.kind === 'trainee' ? '🎓' : '⚒️';
+  return !j ? '⚒️' : j.skill ? <SkillIcon skill={j.skill} /> : j.kind === 'patient' ? '🛌' : j.kind === 'trainee' ? '🎓' : '⚒️';
 }
 
 /** The skill-level corner badge ('🏃4'): the Job skill's icon and the merc's level in it. */
 function SkillBadge({ skill, level }: { skill: SkillName; level: number }) {
-  return <span className="jb-skill" aria-hidden="true"><span className="jb-sk-ic">{skillGlyph(skill)}</span>{num(level)}</span>;
+  return <span className="jb-skill" aria-hidden="true"><span className="jb-sk-ic"><SkillIcon skill={skill} /></span>{num(level)}</span>;
 }
 
 /** The tip of a bought slot whose upgrade is dark (D-0307: disabled, dimmed to 0% by a Prestige shortfall, or after a dark upgrade): it holds nobody's work. */
@@ -84,7 +85,7 @@ function Pick({ s, c, j, send, done }: { s: GameState; c: Choice; j: (typeof JOB
     <button type="button" className="jb-pick" data-testid="assign-pick" {...tip([c.label], { named: true })} onClick={() => { done(); send(c); }}>
       {m && <PortraitCard m={m} size="xs" level={false} dim={away} />}
       <span className="jb-pname">{m?.name ?? cmd.unit}</span>
-      {j.skill && m && <span className="jb-plv">{skillGlyph(j.skill)}{num(trainedLevel(m, j.skill))}<StarRow n={m.skills[j.skill as SkillName]?.star ?? 0} size="sm" tip={['Stars', `${j.skill}: how far this merc can grow it`]} /></span>}
+      {j.skill && m && <span className="jb-plv"><SkillIcon skill={j.skill} />{num(trainedLevel(m, j.skill))}<StarRow n={m.skills[j.skill as SkillName]?.star ?? 0} size="sm" tip={['Stars', `${j.skill}: how far this merc can grow it`]} /></span>}
       {pv?.wp != null && j.kind === 'worker' && <Chip size="sm" icon="⚒️" n={pv.wp} tip={['Work a week', `${num(pv.wp)}`, pv.level != null && j.skill ? `works at ${j.skill} ${num(pv.level)}` : null]} />}
       {pv?.from != null && pv.to != null && j.kind === 'worker' && <span className="jb-after" data-testid="assign-after" {...tip(['Building work a week', `${num(pv.from)} → ${num(pv.to)}`])}>{num(pv.from)} → {num(pv.to)}</span>}
       {away && <Badge kind="away" tip={['Away this week', 'the slot idles until the squad is back']} />}

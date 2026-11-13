@@ -21,6 +21,7 @@ import { Rest, unitOf } from './parts';
 import { toResearch } from './Housing';
 import type { ScreenProps } from './props';
 import './training.css';
+import { SkillIcon } from '../SkillIcon';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
 const TRAINING = 'Training Ground';
@@ -51,7 +52,7 @@ function Seat({ s, cs, send, l, onChange }: Cs & { l: Lesson; onChange: (el: HTM
         <span className="tg-sbody">
           <span className="tg-sface">
             <PortraitCard m={student} size="sm" name={false} level={false} tip={lines} />
-            <span className="tg-skic" aria-hidden="true">{SKILL_ICON[sk] ?? '•'}</span>
+            <span className="tg-skic" aria-hidden="true"><SkillIcon skill={sk} /></span>
             {!st.teaching && <span className="tg-pause"><Badge kind="warn" tip={['Paused', st.reason]} /></span>}
           </span>
           <Gauge size="sm" tone="xp" value={st.level + frac} max={Math.max(1, l.target)} target={stopAt} label={`${st.level}→${l.target}`}
@@ -75,7 +76,7 @@ function StudentPicker({ s, list, trainer, onPick }: { s: GameState; list: Choic
       return (
         <button key={c.id} type="button" className="tg-face" data-testid="student-pick" {...tip([m.name, ...sks.map(k => `${k} ${baseLevel(m, k)} → up to ${baseLevel(trainer!, k)}`)], { named: true })} onClick={() => onPick(c)}>
           <PortraitCard m={m} size="sm" />
-          {sks.length > 0 && <span className="tg-fsk" aria-hidden="true">{sks.slice(0, 4).map(k => <span key={k}>{SKILL_ICON[k] ?? '•'}</span>)}</span>}
+          {sks.length > 0 && <span className="tg-fsk" aria-hidden="true">{sks.slice(0, 4).map(k => <SkillIcon key={k} skill={k} />)}</span>}
         </button>
       );
     })}</div>
@@ -129,7 +130,7 @@ function LessonPicker({ s, cs, send, picked, trainer }: Cs & { picked: Merc; tra
           <button key={k} type="button" className={`tg-tile${on ? ' on' : ''}${lit ? '' : ' off'}`} aria-pressed={on} aria-disabled={!lit} data-testid="skill-tile"
             {...tip([k, `Lv ${baseLevel(picked, k)}`, lit ? `teachable up to Lv ${Math.max(...bySkill.get(k)!.map(c => pvOf(c).target))}` : why(k)], { named: true })}
             onClick={() => { if (lit) { setSkill(k); setPick(null); } }}>
-            <span className="tg-tic" aria-hidden="true">{SKILL_ICON[k] ?? '•'}</span>
+            <span className="tg-tic" aria-hidden="true"><SkillIcon skill={k} /></span>
             <b className="tg-tlv">{baseLevel(picked, k)}</b>
             {!lit && <span className="tg-tlock" aria-hidden="true">🔒</span>}
           </button>
@@ -138,7 +139,7 @@ function LessonPicker({ s, cs, send, picked, trainer }: Cs & { picked: Merc; tra
       {pv && chosen ? (
         <div className="tg-plan">
           <span className="tg-target">
-            <span className="tg-tfrom" aria-hidden="true">{SKILL_ICON[pv.skill] ?? '•'} {pv.from} →</span>
+            <span className="tg-tfrom" aria-hidden="true"><SkillIcon skill={pv.skill} /> {pv.from} →</span>
             <Stepper value={pv.target} minusC={list[i - 1]} plusC={list[i + 1]} send={c => setPick(c.id)} tip={['Target level', `from Lv ${pv.from}`, `up to Lv ${pvOf(list[list.length - 1]!).target}, the trainer's own level`]} />
           </span>
           <span className="tg-live">
@@ -167,7 +168,7 @@ function TrainerPicker({ s, list, send }: { s: GameState; list: Choice[]; send: 
         <button key={c.id} type="button" className="tg-arow" data-testid="trainer-pick" {...tip([c.label], { named: true })} onClick={() => send(c)}>
           <PortraitCard m={m} size="xs" dim={away.has(id)} badges={away.has(id) ? [{ kind: 'away' }] : undefined} />
           <span className="tg-aname">{m.name}</span>
-          <Chip size="sm" icon={SKILL_ICON.Leadership} n={pv?.level ?? baseLevel(m, 'Leadership')} />
+          <Chip size="sm" icon={<SkillIcon skill="Leadership" />} n={pv?.level ?? baseLevel(m, 'Leadership')} />
           {pv?.wp != null ? <Chip size="sm" icon="⚒" n={pv.wp} tip={['Work a week', `${pv.wp}`]} /> : <span />}
           {from ? <span className="tg-leave" data-testid="trainer-leaves" {...tip(['Leaves', from.name], { named: true })}>
             <span aria-hidden="true">⇠</span><img src={buildingImg(from.name, from.tier)} alt="" draggable={false} />
@@ -218,7 +219,7 @@ export function Training({ s, cs, send, act }: ScreenProps) {
           return (
             <Panel key={t.id} className="tg-bench" testid="bench">
               <div className="tg-trainer">
-                <Chip size="sm" icon={SKILL_ICON[jsk] ?? '🚩'} n={`Lv ${lv}`} tip={[`${jsk} ${effLevelText(t, jsk)}`, "teaches each skill up to the trainer's own level in it"]} />
+                <Chip size="sm" icon={<SkillIcon skill={jsk} />} n={`Lv ${lv}`} tip={[`${jsk} ${effLevelText(t, jsk)}`, "teaches each skill up to the trainer's own level in it"]} />
                 <span className="tg-tface">
                   <PortraitCard m={t} size="sm" dim={isAway} badges={isAway ? [{ kind: 'away', tip: ['Away', 'lessons pause this week'] }] : undefined} />
                   {un && <button type="button" className="tg-x" aria-label={`Unassign ${t.name}`} {...tip(['Unassign', un.label], { named: true })} onClick={() => send(un)}>×</button>}
@@ -248,7 +249,7 @@ export function Training({ s, cs, send, act }: ScreenProps) {
         ))}
         {stale.length > 0 && (
           <Panel className="tg-bench" testid="bench-stale">
-            <div className="tg-trainer"><Slot state="ghost" size="sm" icon={SKILL_ICON[jsk] ?? '🚩'} label="No trainer" tip={['No trainer', 'these lessons pause until their trainer is back in a Trainer slot']} /></div>
+            <div className="tg-trainer"><Slot state="ghost" size="sm" icon={<SkillIcon skill={jsk} />} label="No trainer" tip={['No trainer', 'these lessons pause until their trainer is back in a Trainer slot']} /></div>
             <div className="tg-seats">{seats(stale)}</div>
           </Panel>
         )}

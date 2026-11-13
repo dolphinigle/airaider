@@ -20,7 +20,13 @@ page.on('response', r => { if (r.url().includes('/img/skills/') && r.status() >=
 await page.goto('http://localhost:5199/');
 await page.locator('button:has-text("Continue")').first().click();
 await page.waitForTimeout(800);
+const begin = page.locator('button:has-text("Begin the week")');
+if (await begin.count()) await begin.first().click();
+await page.waitForTimeout(500);
 await page.screenshot({ path: join(OUT, 'gui-base.png') });
+// the fight stage's class picture (look.ts CLASS_IMG) must resolve for all four classes
+const classImgs = await page.evaluate(async () => Promise.all(['melee', 'ranged', 'magic', 'spirit'].map(async c => [c, (await fetch(`img/skills/${c}.png`)).headers.get('content-type')])));
+console.log('class pictures', JSON.stringify(classImgs));
 await page.locator('[data-door="roster"]').first().click();
 await page.waitForSelector('[data-testid="roster-card"]');
 await page.waitForTimeout(500);

@@ -23,6 +23,7 @@ import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, ScreenHead, Sl
 import { ATTR_DOES, ATTR_ICON, RelicSocket, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './merc.css';
+import { SkillIcon } from '../SkillIcon';
 
 type Cs = { s: GameState; cs: Choice[]; send: Send };
 const sign = (x: number): string => (x > 0 ? `+${x}` : x < 0 ? `−${Math.abs(x)}` : '±0');
@@ -189,7 +190,7 @@ function Abilities({ s, m }: { s: GameState; m: Merc }) {
       <span className={`mc-abil${b ? '' : ' weak'}`} {...tip([f.moveName, `${f.cls}: ${f.classRule}`, `${MOVES[f.move]?.name ?? f.move}: ${f.moveRule}`,
         `hits ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s · fights at Lv ${r1(f.level)}`, b ? `Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}` : null,
         b?.mods.length ? b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : `${x.mod}: ${MOD[x.mod] ?? ''}`)).join(' · ') : null])}>
-        <span className="mc-abic" aria-hidden="true">{b ? <img src={CLASS_IMG[b.skill]} alt="" style={{ width: '1.6em', height: '1.6em' }} /> : SKILL_ICON[f.skill] ?? '•'}</span>
+        <span className="mc-abic" aria-hidden="true"><SkillIcon skill={b ? b.skill : f.skill} /></span>
         <span className="mc-abody">
           <b className="mc-aname">{f.moveName}</b>
           <span className="mc-arow">{f.cls}{b ? ` · ${f.style}` : ` · ${f.skill}`}</span>
@@ -214,7 +215,7 @@ function StarUp({ s, r, c, send }: { s: GameState; r: StarUpRow; c?: Choice; sen
       {c
         ? <span onClick={e => setAt(e.currentTarget)}><IconBtn icon="⬆" size="sm" tip={lines} onClick={() => undefined} /></span>
         : <IconBtn icon="⬆" size="sm" tip={[`Raise ${r.skill}`, r.costText]} send={send} why={r.why ?? undefined} />}
-      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={<>{SKILL_ICON[r.skill]} {r.skill}</>} testid="starup-pop">
+      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={<><SkillIcon skill={r.skill} /> {r.skill}</>} testid="starup-pop">
         <div className="mc-suconf">
           <span className="mc-suto"><StarRow n={r.from} size="sm" tip={false} /> → <StarRow n={r.to} size="sm" tip={false} /></span>
           <Cost items={costView(s, r.cost)} />
@@ -244,7 +245,7 @@ function Skills({ s, cs, send, m, max }: Cs & { m: Merc; max?: number }) {
       return (
         <div key={k} className={`mc-skill${isBattleSkill(k) ? ' battle' : ''}`}>
           <span className="mc-sk" {...tip(lines)}>
-            <span className="mc-sic" aria-hidden="true">{SKILL_ICON[k] ?? '•'}</span>
+            <span className="mc-sic" aria-hidden="true"><SkillIcon skill={k} /></span>
             <StarRow n={v.star} size="xs" tip={false} />
             <span className="mc-sbars">
               <Gauge tone="plain" value={v.level} max={v.star >= 5 ? Math.max(v.level, 1) : Math.max(cap, v.level)} label={t < v.level ? `${t}/${v.level}` : `${v.level}`} />
@@ -342,7 +343,7 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
             <span data-testid="captive-lesson">
               <Slot state={m.pitSkill ? 'filled' : 'empty'} size="sm" icon="🎓" label="Lesson" onClick={pens ? () => send(pens) : undefined}
                 tip={['Lesson', m.pitSkill ? `${m.pitSkill}${l.why ? `: paused, ${l.why}` : `: +${l.xp} XP a week`}` : 'none', 'Tap to open the Pens']}>
-                {m.pitSkill && <span className="mc-lesson" aria-hidden="true">{SKILL_ICON[m.pitSkill] ?? '•'}</span>}
+                {m.pitSkill && <span className="mc-lesson" aria-hidden="true"><SkillIcon skill={m.pitSkill} /></span>}
               </Slot>
             </span>
           </div>

@@ -22,6 +22,7 @@ import { sfx } from '../sound';
 import { ModChips, TypeChips } from './parts';
 import type { ScreenProps } from './props';
 import './run.css';
+import { SkillIcon } from '../SkillIcon';
 
 interface Actor {
   id: string; name: string; side: 'merc' | 'foe' | 'prop'; hp: number; max: number; pose: Act; down: boolean; x: number;
@@ -125,7 +126,7 @@ const PathBar = memo(function PathBar({ s, run, at, ended }: { s: GameState; run
             tip={[n.boss ? `☠ Boss: ${q.bossName}` : '⚔ Fight', failed ? 'lost' : state === 'done' ? 'won' : null, `${n.foes} foes`, `🪙 ${n.gold} when won`, drop]} />;
         } else {
           const c = preview[k]; k++;
-          chip = <NodeChip size="sm" state={state} icon={SKILL_ICON[n.skill] ?? '?'} corner={n.drop ? '🎁' : undefined} mark={failed ? '✗' : state !== 'done' && c?.failsQuest ? '☠' : undefined}
+          chip = <NodeChip size="sm" state={state} icon={<SkillIcon skill={n.skill} />} corner={n.drop ? '🎁' : undefined} mark={failed ? '✗' : state !== 'done' && c?.failsQuest ? '☠' : undefined}
             tip={[`${SKILL_ICON[n.skill] ?? ''} ${n.skill} check`, done ? (done.pass ? 'passed' : 'failed') : failed ? (run.result === 'failed' ? 'failed' : 'nobody left to try it') : state === 'done' ? 'played' : c?.unit ? `${c.name} ${pct(c.chance)}` : 'nobody in the squad has it',
               `pass ${outcome(n.pass)}`, `fail ${outcome(n.fail)}`, drop]} />;
         }

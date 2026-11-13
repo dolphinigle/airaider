@@ -22,6 +22,7 @@ import { Badge, Chip, PortraitCard, ScreenHead, Stepper, tip } from '../kit';
 import { Rest, relicWhere, sameSlot, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './forge.css';
+import { SkillIcon } from '../SkillIcon';
 
 type Send = (c: Choice) => void;
 const MAT = KIND_ICON.material ?? '🪨';
@@ -108,7 +109,7 @@ function Anvil({ s, cs, send, p }: { s: GameState; cs: Choice[]; send: Send; p: 
       <Expected p={p} />
       <span className="fg-costs">
         {typeLine && <Chip size="sm" tone="bad" icon={TYPE_GLYPH[d.type]} n={minus(typeLine.cost * p.mult)} tip={[typeLine.label, p.short ? `×${r1(p.mult)}: the forger is short` : null]} />}
-        {skillLine && <Chip size="sm" tone="bad" icon={skillGlyph(d.skill ?? '')} n={minus(skillLine.cost * p.mult)} tip={[skillLine.label, p.short ? `×${r1(p.mult)}: the forger is short` : null]} />}
+        {skillLine && <Chip size="sm" tone="bad" icon={<SkillIcon skill={d.skill ?? ''} />} n={minus(skillLine.cost * p.mult)} tip={[skillLine.label, p.short ? `×${r1(p.mult)}: the forger is short` : null]} />}
       </span>
     </div>
 
@@ -191,7 +192,7 @@ function SkillTile({ p, k, c, send, cost }: { p: ForgePreview; k: string | null;
   return (
     <button type="button" className={`fg-tile sk${on ? ' on' : ''}${lean ? ' lean' : ''}${k ? '' : ' dice'}`} data-testid="forge-skill" data-skill={k ?? ''} data-lean={lean ? 1 : 0}
       aria-pressed={on} disabled={!on && !c} {...tip(lines)} onClick={() => c && send(c)}>
-      <span className="fg-tg" aria-hidden="true">{k ? skillGlyph(k) : '🎲'}</span>
+      <span className="fg-tg" aria-hidden="true">{k ? <SkillIcon skill={k} /> : '🎲'}</span>
       {cost != null && cost > 0 && <span className="fg-tc">{minus(cost)}</span>}
     </button>
   );
@@ -205,7 +206,7 @@ function Forger({ s, p }: { s: GameState; p: ForgePreview }) {
   return (
     <span className={`fg-who${p.short ? ' short' : ''}`} data-testid="forge-forger" role="img" tabIndex={0} {...tip(lines)}>
       {m && <PortraitCard m={m} size="xs" tip={[]} />}
-      <span className="fg-wg" aria-hidden="true">{skillGlyph(f.skill)}</span>
+      <span className="fg-wg" aria-hidden="true"><SkillIcon skill={f.skill} /></span>
       {f.unit && <b>{f.name}</b>}
       <span className="fg-wl">{f.level}</span>
       {p.short ? <span className="fg-short">⚠ {p.short} short ×{r1(p.mult)}</span> : <span className="fg-ok" aria-hidden="true">✓</span>}

@@ -21,6 +21,7 @@ import { GoodIcon } from '../GoodIcon';
 import { RelicSocket, Rest } from './parts';
 import type { ScreenProps } from './props';
 import './building.css';
+import { SkillIcon } from '../SkillIcon';
 
 type Send = ScreenProps['send'];
 
@@ -200,7 +201,7 @@ function Captives({ s, name, cs, send }: { s: GameState; name: string; cs: Choic
                   badges={l.why ? [{ kind: 'warn', tip: ['Paused', l.why] }] : undefined} />;
                 return sw ? <button type="button" className="bs-seatbtn" data-testid="pit-switch" aria-label={`Switch ${c.name}'s lesson`} onClick={e => openFor(e.currentTarget, c.id)}>{face}</button> : face;
               })()}
-              <span className="bs-seatsk">{skillGlyph(sk)}{c.skills[sk]?.level}</span>
+              <span className="bs-seatsk"><SkillIcon skill={sk} />{c.skills[sk]?.level}</span>
               {stop && <button type="button" className="jb-x" aria-label={`Stop ${c.name}'s lesson`} {...tip([stop.label], { named: true })} onClick={() => send(stop)}>×</button>}
             </span>
           );
@@ -216,7 +217,7 @@ function Captives({ s, name, cs, send }: { s: GameState; name: string; cs: Choic
             <button key={c.id} type="button" className="jb-pick" {...tip([c.label], { named: true })} onClick={() => { setAt(null); send(c); }}>
               {m && <PortraitCard m={m} size="xs" level={false} />}
               <span className="jb-pname">{m?.name ?? cmd.unit}</span>
-              <span className="jb-plv">{skillGlyph(cmd.skill)}{pv?.level ?? ''}</span>
+              <span className="jb-plv"><SkillIcon skill={cmd.skill} />{pv?.level ?? ''}</span>
               {pv?.xp != null && <Chip size="sm" icon="✦" n={pv.xp} tone="xp" tip={['Skill XP a week', `${pv.xp}`]} />}
               {pv?.why && <Badge kind="warn" tip={['Paused', pv.why]} />}
             </button>
