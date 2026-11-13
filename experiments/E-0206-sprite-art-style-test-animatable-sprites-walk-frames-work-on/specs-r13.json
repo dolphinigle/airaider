@@ -1,0 +1,17 @@
+{
+  "_why": "E-0206 round 13 (designer, 2026-11-13: D-0566 '(3) ensure that serious poses depends on the merc, not all cross arms. (4) rest one can include eating, dozing off, etc.', then 'lets get your task done first before fable pass: trying out different poses for rest (eg wolfkin eating)'): a serious pose per merc and two rest variants per merc. Rest A and B are one pose with a small change between them, looped. Leisure (specs-r10.json) is held (D-0567).",
+  "wolf": {
+    "serious": "the greatsword planted point-down in front of him, both hands stacked on the pommel, feet planted wide, ears pinned back, a low snarl baring his fangs, glaring to the right",
+    "rest": {
+      "eat": {"pose": "sitting cross-legged on the ground, the greatsword laid on the ground beside him, gnawing a big roasted meat leg held in both hands", "a": "biting into the meat, eyes squeezed shut in bliss", "b": "pulling the meat away and chewing, cheeks puffed out, tail wagging"},
+      "doze": {"pose": "sitting on the ground with his back leaning on the greatsword planted point-down behind him, arms folded, legs stretched out, asleep", "a": "the head tipped back, mouth open, snoring", "b": "the head nodded forward onto his chest, a little sleep bubble at his nose"}
+    }
+  },
+  "alch": {
+    "serious": "standing upright, one hand on her hip, the other holding a stoppered flask up beside her face between two fingers, the goggles pulled down over her eyes, a cold narrow-eyed stare to the right",
+    "rest": {
+      "doze": {"pose": "sitting on the ground, knees drawn up and leaning sideways, head resting on her folded arms on her knees, asleep", "a": "the eyes closed, a small smile", "b": "the head slipped lower on her arms, a little drool, the goggles sliding down"},
+      "sip": {"pose": "sitting on the ground with her legs crossed at the ankles, drinking a glowing green potion from a small flask like tea", "a": "the flask raised to her lips, eyes closed", "b": "the flask lowered, a satisfied sigh puffing a little green cloud from her mouth"}
+    }
+  }
+}

@@ -135,7 +135,7 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
   - **Splash and faces:** one 1024x1024 image (`images/generations`). The splash is in a 768x1024 panel on the left. Four 256x256 face portraits are stacked on the right, chest up, three-quarter view (the head turned about 30 degrees right). The faces are neutral (the base card), happy/confident with a confident grin (quest success, level-ups), serious/angry (facing a boss, losing Morale) and shocked/flustered (a failed skill check, a botched job). Talking shows a face, not a sprite.
   - **Sprite sheet:** then a 1280x1024 sheet (`images/edits`) with the whole splash-and-faces image as its only input.
 - **Sprite sheet:** mini anime style, cyan-outlined boxes in a 5x3 grid of 256x341 cells.
-  - Top row: idle A, idle B, leisure (off duty, a held persona pose, D-0567), rest A, rest B (any looping off-duty rest per merc: sitting, eating, dozing off; D-0566).
+  - Top row: idle A, idle B, leisure (off duty, a held persona pose, D-0567), rest A, rest B (any looping off-duty rest per merc: sitting, eating, dozing off; D-0566). Rest, work and other one-tile poses fit one cell, compact rather than stretched out flat (D-0568).
   - Middle row: serious (held, a persona pose such as arms crossed or a hand on the hilt, D-0566), hurt, victory, work A, work B (the top trade, minimal props).
   - Bottom row: walk A (mid-stride), walk B (passing), wind-up, a wide attack.
   - Walk, wind-up and attack sit on the bottom row because a sitting pose there let the row shrink, and the figures with it.

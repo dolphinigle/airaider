@@ -38,18 +38,27 @@ Bottom row, left to right: 11 ${s1.toLowerCase()} frame A, the start of the moti
 `;
 // LAYOUT=r12 (designer: "still misaligned and different heights. ok try this: base1, base2, leisure, rest, rest | serious, damaged, victory, work, work |
 // walk, wwalk, wind up, attack (wide)"): tags r12*.
-const R12 = process.env.LAYOUT === 'r12';
+const R12 = process.env.LAYOUT === 'r12' || process.env.LAYOUT === 'r13';
+// LAYOUT=r13 (designer: D-0566 "(3) ensure that serious poses depends on the merc, not all cross arms. (4) rest one can include eating, dozing off,
+// etc.", then "trying out different poses for rest (eg wolfkin eating)"): the r12 layout with the serious and rest poses from specs-r13.json,
+// REST=<variant>; tags r13-mini-<c>-<variant>.
+const R13 = process.env.LAYOUT === 'r13';
+const S13 = JSON.parse(fs.readFileSync(path.join(here, 'specs-r13.json'), 'utf8'));
 const ROWS12 = (sp, ck, s1, w1) => `Top row, left to right: 1 idle frame A, full body in three-quarter view facing right, ${sp.poses.idle}; 2 idle frame B, the same stance breathing in: the chest heaved up, the shoulders raised, the weapon, hair and cape shifted with the breath, a clearly visible change from frame A, like a classic tactics-RPG battle sprite; 3 leisure, ${R10[ck].leisure}; 4 resting frame A: sitting on the ground, relaxed and catching their breath, the weapon set down beside them; 5 resting frame B: the same sitting pose breathing out, the shoulders lowered, the head tilted and the eyes half closed.
 Middle row, left to right: 6 serious: standing firm, both arms crossed over the chest, the weight on one leg, a hard stare to the right, the weapon slung on the back or planted beside them; 7 hurt by a blow from the right, ${sp.poses.hurt}, clothes torn and scuffed in this pose only (${hurtTears(sp.gender, sp.furry)}); 8 victory, ${sp.poses.cheer}; 9 ${s1.toLowerCase()} frame A, the start of the motion; 10 ${s1.toLowerCase()} frame B, the end of the motion. The trade: ${w1}. The work and leisure frames show only the character, what they hold and at most one small object; no tables, benches, shelves, piles, furniture or scenery, because the game places them on a building tile.
 Bottom row, left to right: 11 walk frame A, ${STEP}; 12 walk frame B, ${PASSING}; 13 attack wind-up, the moment before the blow of the attack in box 14, the weapon or arm drawn back; 14 (wide) attack to the right, ${sp.poses.attack}.
 `;
+const ROWS13 = (sp, ck, s1, w1) => { const r = S13[ck].rest[process.env.REST]; return `Top row, left to right: 1 idle frame A, full body in three-quarter view facing right, ${sp.poses.idle}; 2 idle frame B, the same stance breathing in: the chest heaved up, the shoulders raised, the weapon, hair and cape shifted with the breath, a clearly visible change from frame A, like a classic tactics-RPG battle sprite; 3 leisure, ${R10[ck].leisure}; 4 resting frame A: ${r.pose}, ${r.a}; 5 resting frame B: the same pose, ${r.b}.
+Middle row, left to right: 6 serious, ${S13[ck].serious}; 7 hurt by a blow from the right, ${sp.poses.hurt}, clothes torn and scuffed in this pose only (${hurtTears(sp.gender, sp.furry)}); 8 victory, ${sp.poses.cheer}; 9 ${s1.toLowerCase()} frame A, the start of the motion; 10 ${s1.toLowerCase()} frame B, the end of the motion. The trade: ${w1}. The work, leisure and resting frames show only the character, what they hold and at most one small object; no tables, benches, shelves, piles, furniture or scenery, because the game places them on a building tile.
+Bottom row, left to right: 11 walk frame A, ${STEP}; 12 walk frame B, ${PASSING}; 13 attack wind-up, the moment before the blow of the attack in box 14, the weapon or arm drawn back; 14 (wide) attack to the right, ${sp.poses.attack}.
+`; };
 const prompt = (sp, ck) => {
   const [[s1, w1]] = W8[ck];
   return `The reference image is this character's splash art (the large panel) and four face portraits (the column on the right): draw the sprites as exactly this character, with the same face, hair, fur or skin, outfit, colors and gear.
 ${useLine(sp)} fourteen animation sprites for a side-view auto-battler and a colony base.
 Subject: ${subject(sp)}. The same character, identical design, drawn fourteen times. They are a grown adult in their mid-twenties or older, with a mature adult face and adult proportions.
 Layout: the image is divided into boxes that fill it edge to edge, each outlined with a thin solid cyan (#00FFFF) line, plain magenta inside, separated by thin magenta gaps, in 3 rows of equal height. Top row: five narrow boxes. Middle row: five narrow boxes. Bottom row: three narrow boxes, then one wide box as wide as two narrow ones.
-${R12 ? ROWS12(sp, ck, s1, w1) : R11 ? ROWS11(sp, ck, s1, w1) : ROWS10(sp, ck, s1, w1)}Idle A and B, walk A and B (they alternate: step, passing, step, passing), resting A and B, the wind-up and the attack, and the work frames A and B are animation frames: the same character at the same size, the body in the same spot inside its box, only the pose changing. The walk frames must have clearly different leg outlines. The attack stands in the left half of its wide box with the reach filling the right half.
+${R13 ? ROWS13(sp, ck, s1, w1) : R12 ? ROWS12(sp, ck, s1, w1) : R11 ? ROWS11(sp, ck, s1, w1) : ROWS10(sp, ck, s1, w1)}Idle A and B, walk A and B (they alternate: step, passing, step, passing), resting A and B, the wind-up and the attack, and the work frames A and B are animation frames: the same character at the same size, the body in the same spot inside its box, only the pose changing. The walk frames must have clearly different leg outlines. The attack stands in the left half of its wide box with the reach filling the right half.
 All sprites face right, toward the enemy side, unless the pose says otherwise, and share one scale, each standing on a ground line just above the bottom of its box, the standing height about 75% of the box height. Every box is self-contained: the character and everything in their pose fit whole inside that one box; nothing touches or crosses a box line; for example, a long weapon held at rest is angled up so it fits whole inside the box, and a long spell or weapon effect is drawn short, a burst just leaving the hand or weapon.
 Every sprite shows the whole body, head to feet. Every drawing of the character has exactly two arms and two legs. Only when a pose names another person (a patient, a customer), draw them as a plain dark silhouette. In every pose except hurt, the clothes are whole and undamaged.
 ${STYLE}
@@ -59,7 +68,8 @@ Background: plain flat solid magenta (#FF00FF) inside every box; the image holds
 const MODEL = 'gpt-image-2.5-sunburst';
 const [ck] = process.argv.slice(2);
 if (!SP[ck]) { console.error('usage: node gen10.mjs <wolf|alch>'); process.exit(1); }
-const size = '1280x1024', q = 'medium', tag = `${R12 ? 'r12' : R11 ? 'r11' : 'r10'}${process.env.SUPPLY === 'splash' ? 's' : ''}-mini-${ck}${process.env.TAG ? '-' + process.env.TAG : ''}`;
+if (R13 && !S13[ck].rest[process.env.REST]) { console.error('REST must be one of', Object.keys(S13[ck].rest).join(', ')); process.exit(1); }
+const size = '1280x1024', q = 'medium', tag = R13 ? `r13-mini-${ck}-${process.env.REST}` : `${R12 ? 'r12' : R11 ? 'r11' : 'r10'}${process.env.SUPPLY === 'splash' ? 's' : ''}-mini-${ck}${process.env.TAG ? '-' + process.env.TAG : ''}`;
 const SPL = process.env.SUPPLY === 'splash';
 let p = prompt(SP[ck], ck);
 if (SPL) p = p.replace("this character's splash art (the large panel) and four face portraits (the column on the right)", "this character's splash art");

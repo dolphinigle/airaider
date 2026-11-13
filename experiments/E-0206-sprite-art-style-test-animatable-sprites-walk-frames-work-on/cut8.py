@@ -47,6 +47,8 @@ for c in ['wolf', 'alch']:
     JOBS.append((os.path.join(RAW, f'r8o-mini-{c}-medsplash.png'), f'mini-{c}-r8o', 'mini', os.path.join(RAW, f'r7-splash-{c}-med.png')))
     JOBS.append((os.path.join(RAW, f'r8c-mini-{c}-medsplash-a.png'), f'mini-{c}-r8c', 'mini', os.path.join(RAW, f'r7-splash-{c}-med.png')))  # every row 3 narrow + 1 wide
     JOBS.append((os.path.join(RAW, f'r8f-mini-{c}-medsplash-a.png'), f'mini-{c}-r8f', 'mini', os.path.join(RAW, f'r7-splash-{c}-med.png')))  # designer's 4x3
+    for v in ['eat', 'doze', 'sip']:  # round 13: per-merc serious and rest poses (specs-r13.json)
+        if os.path.exists(os.path.join(RAW, f'r13-mini-{c}-{v}.png')): JOBS.append((os.path.join(RAW, f'r13-mini-{c}-{v}.png'), f'mini-{c}-r13{v}', 'mini', os.path.join(RAW, f'r9-splash-{c}-c.png')))
     for t2 in ['r11s-mini-{}', 'r11s-mini-{}-b', 'r12s-mini-{}', 'r12s-mini-{}-b', 'r12-mini-{}']:
         if os.path.exists(os.path.join(RAW, t2.format(c) + '.png')): JOBS.append((os.path.join(RAW, t2.format(c) + '.png'), 'mini-' + c + '-' + t2.split('-')[0] + ('b' if t2.endswith('-b') else ''), 'mini', os.path.join(RAW, f'r9-splash-{c}-c.png')))
     for t2, sf in [('r10-mini-{}-b', 'r9-splash-{}-c.png'), ('r10s-mini-{}', 'r9-splash-{}-c.png')]:
@@ -54,7 +56,7 @@ for c in ['wolf', 'alch']:
     JOBS.append((os.path.join(RAW, f'r10-mini-{c}.png'), f'mini-{c}-r10', 'mini', os.path.join(RAW, f'r9-splash-{c}-c.png')))  # round 10
     JOBS.append((os.path.join(RAW, f'r8s-mini-{c}-medsplash-a.png'), f'mini-{c}-r8s', 'mini', os.path.join(RAW, f'r7-splash-{c}-med.png')))  # designer's swapped layout
 for p, tag, style, splash_file in JOBS:
-    NAMES = NAMES_BY[tag.split('-')[2].rstrip('b') if tag.split('-')[2].startswith(('r10', 'r11', 'r12')) else tag.split('-')[2]]
+    NAMES = NAMES_BY['r12'] if tag.split('-')[2].startswith('r13') else NAMES_BY[tag.split('-')[2].rstrip('b') if tag.split('-')[2].startswith(('r10', 'r11', 'r12')) else tag.split('-')[2]]
     SRC[tag] = os.path.basename(p)
     rgb = np.array(Image.open(p).convert('RGB')); H, W = rgb.shape[:2]
     cm = cyan(rgb)
