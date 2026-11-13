@@ -7,7 +7,8 @@
 import { useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import { AUTO_NODE, RESOURCE_GLYPH, autoNodeCost, autoNodeReady, autoOn, tileView, type TileCell, type TileGood, type TileView } from '../../engine/index';
-import { goodBg, goodImg, mercImg, tileImg } from '../look';
+import { goodBg, goodImg, mercImg, mercPlay, tileImg } from '../look';
+import { Frames } from '../ui';
 import { GoodIcon } from '../GoodIcon';
 import { Chip, Gauge, Panel, Popover, Stepper, num, tip } from '../kit';
 import type { ScreenProps } from './props';
@@ -23,7 +24,9 @@ function cellClass(c: TileCell): string {
   return `tl ${c.state}${c.why ? ` w-${c.why}` : ''}${c.needs?.length ? ' input' : ''}`;
 }
 function Face({ s, id, ghost }: { s: GameState; id: string; ghost?: boolean }) {
-  const m = allUnits(s).find(u => u.id === id), src = mercImg(m, 'face');
+  const m = allUnits(s).find(u => u.id === id), src = mercImg(m, 'face'), work = !ghost ? mercPlay(m, 'work') : null;
+  // D-0565 art: a worker stands on the tile playing its work loop (D-0572); an away worker stays a ghost face
+  if (work) return <span className="tl-worker" {...tip([m?.name ?? id, 'Works this tile'])}><Frames play={work} alt={m?.name ?? id} /></span>;
   return <span className={`tl-face${ghost ? ' ghost' : ''}`} {...tip([m?.name ?? id, ghost ? 'Away this week: this tile idles' : 'Works this tile'])}>
     {src ? <img src={src} alt="" draggable={false} /> : <span>{(m?.name ?? '?').slice(0, 1)}</span>}
   </span>;

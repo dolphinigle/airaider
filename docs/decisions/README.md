@@ -551,4 +551,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0569](D-0569-unit-art-recipe-the-refined-base-template-prompt-final-mjs-w.md) | Unit art recipe: the refined base template (prompt-final.mjs) with the accepted splash wording, per-character slots and the pose-writer rules; amends D-0565 | accepted | designer | 2026-11-13 |
 | [D-0570](D-0570-every-image-rule-that-named-gpt-image-2-or-gpt-image-1-mini-.md) | Every image rule that named gpt-image-2 or gpt-image-1-mini uses gpt-image-2.5-sunburst at the same size and quality (same price, better art) | accepted | designer | 2026-11-13 |
 | [D-0571](D-0571-gui-the-d-0565-unit-art-in-the-game-v2-files-beside-the-d-03.md) | GUI: the D-0565 unit art in the game: v2 files beside the D-0327 names, frames played by act, faces by the moment | accepted | claude | 2026-11-13 |
+| [D-0572](D-0572-gui-stand-in-for-testing-every-merc-wears-the-d-0565-art-by-.md) | GUI stand-in for testing: every merc wears the D-0565 art by gender; workers play their work loop on the tiles; a merc holds serious while speaking before an encounter | accepted | claude | 2026-11-13 |
 <!-- index:end -->

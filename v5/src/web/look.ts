@@ -33,9 +33,21 @@ export const buildingImg = (name: string, tier: number): string => `img/building
 // ------------------------------------------------------------ unit art (D-0327: a fixed set, cut by scripts/cut-unit-sheets.py)
 
 export type Pose = 'idle' | 'walk' | 'attack' | 'hurt' | 'celebrate' | 'work';
+/** Stand-in for testing (the designer, 2026-11-13: "can you just use the sprites we have for all the characters so i can test? in
+ * particular, i wanna see the animations working, the charcter working on the fields, etc."; D-0572): while only a few keys have the
+ * D-0565 art, every merc and thrall wears one of them, by gender (men the first listed man's, women the first woman's). Turn off
+ * (false) once the full set is cut. Looks only. */
+export const ART_STANDIN = true;
+const V2 = new Set<string>((UNIT_ART as { v2?: string[] }).v2 ?? []);
+const shownKey = (m: Pick<Merc, 'skills' | 'traits'> | undefined): string | null => {
+  const k = m ? artKey(m) : null;
+  if (!k || !ART_STANDIN || V2.has(k)) return k;
+  const woman = k.split('/')[0]!.endsWith('-woman');
+  return [...V2].find(x => x.split('/')[0]!.endsWith(woman ? '-woman' : '-man')) ?? k;
+};
 /** A merc's or thrall's sheet: the engine's artKey (race, gender, top skill); null keeps the silhouette and initials. */
 export const mercImg = (m: Pick<Merc, 'skills' | 'traits'> | undefined, pose: Pose | 'face' | 'splash'): string | null => {
-  const k = m ? artKey(m) : null;
+  const k = shownKey(m);
   return k ? `img/units/${k}-${pose}.webp` : null;
 };
 /** D-0565/D-0569 art (unit-art.json "v2", cut by scripts/cut-unit-v2.py): the same file names as above, plus the second frames, the
@@ -44,7 +56,6 @@ export const mercImg = (m: Pick<Merc, 'skills' | 'traits'> | undefined, pose: Po
  * the blow; hurt is held (the stage already shows idle before it). */
 export type Act = Pose | 'serious' | 'leisure' | 'rest';
 export type Mood = 'neutral' | 'happy' | 'serious' | 'shocked';
-const V2 = new Set<string>((UNIT_ART as { v2?: string[] }).v2 ?? []);
 const PLAYS: Record<Act, { f: string[]; ms: number; loop: boolean }> = {
   idle: { f: ['idle', 'idle-b'], ms: 520, loop: true }, walk: { f: ['walk', 'walk-b'], ms: 210, loop: true },
   work: { f: ['work', 'work-b'], ms: 420, loop: true }, rest: { f: ['rest', 'rest-b'], ms: 750, loop: true },
@@ -53,7 +64,7 @@ const PLAYS: Record<Act, { f: string[]; ms: number; loop: boolean }> = {
 };
 /** A unit's frames for an act, with the frame time and whether it loops; null without v2 art (the screen keeps mercImg's one pose). */
 export const mercPlay = (m: Pick<Merc, 'skills' | 'traits'> | undefined, act: Act): { src: string[]; ms: number; loop: boolean } | null => {
-  const k = m ? artKey(m) : null;
+  const k = shownKey(m);
   if (!k || !V2.has(k)) return null;
   const p = PLAYS[act];
   return { src: p.f.map(f => `img/units/${k}-${f}.webp`), ms: p.ms, loop: p.loop };
@@ -61,7 +72,7 @@ export const mercPlay = (m: Pick<Merc, 'skills' | 'traits'> | undefined, act: Ac
 /** A unit's face for a moment (D-0565: neutral the base card; happy a quest success or level-up; serious a boss or lost Morale;
  * shocked a failed check or botched job). Art without the four faces shows its one face. */
 export const mercFace = (m: Pick<Merc, 'skills' | 'traits'> | undefined, mood: Mood = 'neutral'): string | null => {
-  const k = m ? artKey(m) : null;
+  const k = shownKey(m);
   return k ? `img/units/${k}-face${mood !== 'neutral' && V2.has(k) ? '-' + mood : ''}.webp` : null;
 };
 /** A foe family's sheet (D-0310, D-0323): a boss wears its family's -boss sheet; no splash, celebrate or work cells, so those show idle.
@@ -82,7 +93,7 @@ export const unitCm = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number =
 /** A low splash (kneeling, crouching, sitting: unit-art.json, from E-0041's specs) stands this share of its full height. */
 const POSTURE: Record<string, number> = { kneeling: 2 / 3, crouching: 2 / 3, sitting: 1 / 2 };
 export const postureFactor = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number => {
-  const k = m ? artKey(m) : null;
+  const k = shownKey(m);
   return (k && POSTURE[(UNIT_ART.postures as Record<string, string>)[k] ?? '']) || 1;
 };
 

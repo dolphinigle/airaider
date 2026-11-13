@@ -53,6 +53,15 @@ for (const [i, n] of NAMES.entries()) {
   await shot(`merc-${i}`);
   await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
 }
+// the fields: the first production building whose tiles have a worker, its card's tiles playing the work loop (D-0572)
+for (const name of ['Farm', 'Work Yard', "Hunter's Lodge", 'Mine', 'Pasture', 'Kitchen', 'Workshop']) {
+  const bt = page.locator(`[data-building="${name}"] button.pic`);
+  if (!(await bt.count())) continue;
+  await bt.first().click(); await page.waitForTimeout(600);
+  if (await page.locator('.tl-worker').count()) { await page.waitForTimeout(500); await shot('fields'); await page.locator('.tl-map').first().screenshot({ path: join(OUT, 'fields-map.png') }); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); break; }
+  await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
+}
+await page.screenshot({ path: join(OUT, 'base.png') });
 await click('[data-door="board"]'); await page.waitForSelector('[data-testid="poster"]'); await shot('board');
 // the squad: the two art mercs (a picked quest keeps its poster; tiles toggle a merc in or out)
 if (await page.locator('[data-testid="squad-fill"]').count() === 0 && await page.locator('button[data-testid="poster"]').count()) await click('button[data-testid="poster"]');
@@ -70,7 +79,7 @@ await click('[data-testid="squad-send"]'); await page.waitForSelector('.tile');
 await click('button:has-text("End week")');
 const caught = sel => page.waitForFunction(q => !!document.querySelector(q), sel, { polling: 'raf', timeout: 20000 }).then(() => true, () => false);
 await page.waitForSelector('.qstage .actor', { timeout: 30000 });
-if (await caught('.qspeech .face')) { await page.waitForTimeout(200); await page.screenshot({ path: join(OUT, 'battle-speech.png') }); } else console.log('no stage speech caught');
+if (await caught('.qspeech .face')) { await page.waitForTimeout(250); await page.screenshot({ path: join(OUT, 'battle-speech.png') }); console.log('speaker pose:', await page.evaluate(() => document.querySelector('.actor:has(.qspeech)')?.className)); } else console.log('no stage speech caught');
 await page.waitForTimeout(400); await page.screenshot({ path: join(OUT, 'battle-walk.png') });
 await page.waitForSelector('.qstage .actor.foe', { timeout: 30000 });
 if (await caught('.actor.merc.pose-attack')) { await page.waitForTimeout(160); await page.screenshot({ path: join(OUT, 'battle-attack.png') }); }

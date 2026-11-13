@@ -94,3 +94,8 @@
 .tl.skip.w-skill .tl-cap { background: linear-gradient(transparent, rgba(165, 79, 21, .92) 55%); }
 .tl-pname small { display: block; font: 600 var(--t-xs) var(--body); color: var(--muted); }
 .tl-pgate.no { color: var(--bad); }
+/* D-0572: a D-0565 worker stands on its tile playing the work loop (ui.tsx Frames), feet on the tile's lower edge */
+.tl-faces:has(.tl-worker) { left: 2px; right: 2px; bottom: 12px; align-items: flex-end; justify-content: center; }
+.tl-worker { position: relative; display: block; height: 62cqw; min-height: 52px; aspect-ratio: 341 / 512; }
+.tl-worker + .tl-worker, .tl-worker + .tl-face { margin-left: -14%; }
+.tl-worker img { position: absolute; left: 0; bottom: 0; height: 100%; width: auto; pointer-events: none; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .45)); }

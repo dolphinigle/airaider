@@ -15,7 +15,7 @@
 import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
 import { P, checkPreview, choices, maxHp, modLabel, nextFight, restClear, step } from '../../engine/index';
-import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, mercImg, pct, tokenLabel, type Pose } from '../look';
+import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, mercImg, pct, tokenLabel, type Act, type Pose } from '../look';
 import { Face, HpBar, Sprite, Stars } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
 import { sfx } from '../sound';
@@ -24,7 +24,7 @@ import type { ScreenProps } from './props';
 import './run.css';
 
 interface Actor {
-  id: string; name: string; side: 'merc' | 'foe' | 'prop'; hp: number; max: number; pose: Pose; down: boolean; x: number;
+  id: string; name: string; side: 'merc' | 'foe' | 'prop'; hp: number; max: number; pose: Act; down: boolean; x: number;
   boss?: boolean; merc?: Merc; family?: string; prop?: string; tokens: string[]; leaving?: boolean;
   // in a fight (fightStart): the class and move on the name plate, the attack bar from t0 to t1 (fight seconds); fx: the bar's
   // last jump (push back, rally forward) and glint a ward's shine, each keyed so it replays
@@ -429,9 +429,12 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
           case 'speech': {
             const t0 = c.ms; // reading time is not fight time (the fight's clock and Retreat skip it)
             setSpeech({ unit: e.unit, text: e.line, moment: e.moment });
+            // D-0565/D-0566: before an encounter (the final fight and bosses included) the speaker holds the serious pose; after it, victory
+            patch(e.unit, a => (a.down ? {} : { pose: e.moment === 'before' ? 'serious' : 'celebrate' }));
             say(e.text, 'ai');
             await sleep(Math.max(1000 * c.speed, 1800));
             setSpeech(null);
+            patch(e.unit, a => (a.pose === 'serious' || a.pose === 'celebrate' ? { pose: 'idle' } : {}));
             c.f0 += c.ms - t0;
             break;
           }
@@ -626,7 +629,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
             <span className="art">
               <span className="body">
                 {a.side === 'merc' ? <Sprite m={a.merc} pose={a.pose} name={a.name} />
-                  : a.side === 'foe' ? <img className="cell" src={foeImg(a.family ?? '', a.pose, a.boss)} alt={a.name} />
+                  : a.side === 'foe' ? <img className="cell" src={foeImg(a.family ?? '', a.pose as Pose, a.boss)} alt={a.name} />
                     : <img src={PROPS[a.prop ?? 'stone']} alt={a.name} />}
                 {a.glint != null && <span key={a.glint} className="r-glint" aria-hidden="true" />}
               </span>

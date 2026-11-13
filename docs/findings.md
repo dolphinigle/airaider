@@ -197,6 +197,7 @@ Rules:
 - **Pose text read from the spec (one pose, plus what changes in frame A and frame B) draws per-merc rest loops such as eating or dozing as written on the FINAL sheet, with even rows; the rest pose costs nothing extra** (E-0206)
 - **Wording a quality fix next to what it governs beats a general rule elsewhere: 'whole clothes' beside the outfit ('every hem and cloth edge a clean, smooth, unbroken line') kept hems clean on 5 of 5 splashes, where an end-of-prompt line left them ragged; naming the weapon in the walk kept it in hand 6 of 6 (2 of 15 without).** Rendering quality itself did not move with wording (E-0206)
 - **Pose text decides whether a long weapon fits its sprite box, not framing rules: 'held upright at his side, point on the ground' and 'held upright in front to block' kept the greatsword inside the narrow boxes; any 'on his shoulder' wording drew it level and cut off** (E-0206)
+- **A pose that names only hands and face (a face-level gag) gets drawn as a close-up that the box cuts at the thighs, even with a whole-body line in the template; naming the stance or feet in the pose keeps the whole body (the wolf's 'at his feet' work pose came out whole)** (E-0206)
 ## Doesn't work
 
 - **A Persona that restates personality descriptors duplicates Traits instead of adding a character concept.** E-0056 successfully produced descriptors, but the designer rejected that goal. Persona should add a distinctive pattern, relationship or surprising side grounded in the traits; E-0057 tests that direction. (E-0056, E-0057, D-0343)
