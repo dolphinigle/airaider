@@ -568,7 +568,9 @@ export const P = {
     // D-0561 item 6: the clock: from clockAt s (clockBoss in a boss fight) every foe hit grows clockRate a second past it; the
     // 180 s stall Retreat is gone; a hard stop at hardStop s is a safety and counts as a lost fight
     // E-0207: clockAt 30 → 35 (auto-played games, seeds 1-2 x 60: no-Spirit squads' normal fights reached 30 s in 7%, 35 s in 2%; the line is under 5%)
-    clockAt: 35, clockBoss: 45, clockRate: 0.06, hardStop: 240,
+    // the coordinator's ruling (E-0207 solo table): 35 → 45 s and the boss 45 → 60 s: the clock only ends healing stalls, and solo
+    // class-against-trait fights won 97%+ still reached 35 s
+    clockAt: 45, clockBoss: 60, clockRate: 0.06, hardStop: 240,
     formSpread: 0.3,         // E-0043 r8b (combat.md Open details "Form"): the sd of the log of a fight's foe-hit factor (log-uniform);
                              //   0 = every fight at its table strength (round 8a: each quest's odds 4% or 96%, nothing between)
     critChance: 0.05,        // combat.md sketch

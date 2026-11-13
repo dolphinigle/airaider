@@ -25,7 +25,7 @@ Consolidated D-0389: mercs/Thralls keep real level/EXP, effective level = min(re
 - **Order:** the player sets the squad's order; the front merc is the first living one (D-0296, D-0315). Foes stand in a line; a boss's place depends on the boss (D-0295).
 - **Every single-target attack hits the front foe** (the first living one); foes always hit the front merc (D-0556 item 2, D-0315).
 - **A fight ends when one side is down** (D-0315), or at the hard stop (240 s), which counts as a lost fight: the squad pulls back with Retreat's payout (D-0561 item 6). Then the quest moves on with no click (D-0305).
-- **The clock** (D-0556 item 15, D-0561 item 6): from 35 s (45 s in a boss fight) every foe hit grows 6% a second past the start. It sits a little after a normal fight ends, so a normal squad rarely sees it and a healer-heavy squad runs into it. An event marks its start. It replaces the 180 s stall Retreat.
+- **The clock** (D-0556 item 15, D-0561 item 6): from 45 s (60 s in a boss fight; the coordinator's ruling on E-0207, was 35 / 45) every foe hit grows 6% a second past the start. It sits a little after a normal fight ends, so a normal squad rarely sees it and a healer-heavy squad runs into it. An event marks its start. It replaces the 180 s stall Retreat.
 
 ## Classes
 
@@ -148,6 +148,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 | Unknown | the engine deals about 3 balanced pairs or none; the AI picks one | |
 
 - **Immune is rare:** on some hard quests the family's Resist becomes Immune (D-0310).
+- **A solo squad's foes are the table's** (`P.quest.sizeThreat` 1 / 1.12 / 1 for squads of 1 / 2 / 3; E-0207: the squad-1 factor was 1.4 when the founder fought with two abilities, and made a solo fight 1.4× long with one attack).
 - **Numbers come from the quest level's table:** HP, hit size and timer, the same for every foe in a fight (D-0297, D-0315), × the two foe scales of D-0561 item 7 (HP 0.55, hits 2.0; E-0207). **A boss fight's foes have × 1.4 HP** (the coordinator's ruling on E-0207, for D-0556 item 8's "a boss about 30 s"; their hits stay), so boss fights run about 30 s.
 - **Looks:** one normal and one boss sprite sheet per family; AI-named foes wear their family's sprite (D-0310). Detail: [ui-ai.md](ui-ai.md).
 
@@ -212,7 +213,7 @@ None.
 7. The 18 moves follow the toy's rules (cleave, counter, rage, two, weakest, push, no-heal, heal, regrow, ward, rally) (D-0556 item 13a).
 8. Mods: at most 5, at most one conversion, never to the attack's own type; no Leech; D-0561 item 4's exclusions hold (D-0294, D-0556).
 9. A merc has 0 or 1 combat skill; a merc with none hits plainly at half strength with its best skill (D-0556 item 1).
-10. The clock starts at 35 s (45 s with a boss) with an event, and grows every foe hit 6% a second past it; a fight at 240 s is lost (D-0561 item 6).
+10. The clock starts at 45 s (60 s with a boss) with an event, and grows every foe hit 6% a second past it; a fight at 240 s is lost (D-0561 item 6).
 11. A sure hit is never cut by Evasive; Evasive cuts the next hit on a foe by 75% and renews every 4 s (D-0295).
 12. Foes never dodge; a merc's dodge is rolled per hit it takes (D-0293, D-0315).
 13. Swarm fights have 5 foes, Single target 1, others 2–4 (D-0295, D-0310).
