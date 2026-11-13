@@ -241,6 +241,8 @@ Layout (the designer): idle A, idle B, walk step, walk passing, victory / seriou
 
 - **Round 12, the designer's next swap** ("still misaligned and different heights. ok try this: base1, base2, leisure, rest, rest | serious, damaged, victory, work, work | walk, wwalk, wind up, attack (wide)"; `LAYOUT=r12 SUPPLY=splash`): the rows come out even on all three (340-343 px), and the figures keep one scale (alchemist a 190-207 px on every standing frame; b the same but a 177 px wind-up; wolf 187-211). The bottom row's columns drift further, 45-81 px: the narrow boxes shrink and the wide attack box grows. The cutter reads each box from its own lines, so the drift doesn't change the cut frames' scale.
 
+- **Round 12, faces vs splash only** (designer: "yea as long as cutter works its fine", then "next create an artifact with the one supplied witha ll faces and one with just the splash"): r12 sheets with splash + faces supplied (`LAYOUT=r12 gen10.mjs`, $0.0267-0.0270, 1024 image input tokens) against splash only (r12s, $0.0246-0.0249, 768). Per merc with the $0.017 splash-and-faces call: $0.044 against $0.042. Rows even on both (337-344); bottom-row columns drift 42-81 px on all four, which the cutter absorbs. Page: build10.py + page10.html, published as its own artifact.
+
 ## Verdict
 
 Round 1: every style is cheap and consistent enough to make the full roster (384 sheets, about $4.70 at low). Proposed pick: **hi-bit pixel** (adult proportions keep the builds, the pixel grid hides frame drift, cleanup is automatic); runner-up clean flat anime (`flat2`). The designer chooses; no decision until then.

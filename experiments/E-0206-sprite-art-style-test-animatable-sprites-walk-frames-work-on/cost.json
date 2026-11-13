@@ -3218,5 +3218,59 @@
     "cost": 0.02488,
     "ms": 26877,
     "ok": true
+  },
+  {
+    "at": "2026-11-13T13:55:58.764Z",
+    "tag": "r12-mini-alch",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2460,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2460,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1436
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2838
+    },
+    "out": 378,
+    "cost": 0.02671,
+    "ms": 27070,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:55:59.550Z",
+    "tag": "r12-mini-wolf",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2519,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2519,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1495
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2897
+    },
+    "out": 378,
+    "cost": 0.02701,
+    "ms": 26850,
+    "ok": true
   }
 ]
