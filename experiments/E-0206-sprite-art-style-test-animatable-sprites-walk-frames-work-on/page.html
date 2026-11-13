@@ -1,0 +1,198 @@
+<title>Sprite Style Test</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral+SC:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one column of style "plates", each a fight lane + two work tiles + the raw frame strip; the game's own fonts. */
+:root{
+  --bg:#efe9df; --panel:#f8f4ec; --ink:#2a2420; --muted:#6c6157; --line:#d8cdbd; --accent:#9b3b22; --good:#2f6b3a; --warn:#8a5a10;
+  --check-a:#e6dfd3; --check-b:#ddd4c5;
+  --display:"Spectral SC",Georgia,serif; --body:"Source Sans 3",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1c1917; --panel:#26211e; --ink:#eee6da; --muted:#a99c8d; --line:#3d352f; --accent:#e0805e; --good:#7cc68a; --warn:#e3b45c;
+  --check-a:#2b2622; --check-b:#25201d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1c1917; --panel:#26211e; --ink:#eee6da; --muted:#a99c8d; --line:#3d352f; --accent:#e0805e; --good:#7cc68a; --warn:#e3b45c;
+  --check-a:#2b2622; --check-b:#25201d; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}
+h1,h2{font-family:var(--display);font-weight:700;letter-spacing:.01em;text-wrap:balance;margin:0}
+h1{font-size:2.2rem;line-height:1.1}
+h2{font-size:1.45rem}
+p{margin:0;max-width:68ch}
+.lead{color:var(--muted)}
+.eyebrow{font:500 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+header{display:grid;gap:10px}
+.kept{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.kept .pair{display:flex;gap:8px}
+.kept .pair img{height:200px;width:auto;border-radius:6px;background:linear-gradient(#3a2d3f,#1f1a22)}
+.kept .now{display:grid;gap:8px;min-width:0}
+.oldrow{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.oldrow figure{margin:0;display:grid;justify-items:center;gap:2px}
+.oldrow img{height:84px;width:auto}
+.oldrow figcaption,.strip figcaption{font:500 .68rem var(--mono);color:var(--muted)}
+.rec{border-left:4px solid var(--good);background:var(--panel);padding:14px 18px;border-radius:0 10px 10px 0;display:grid;gap:6px}
+.rec b{color:var(--good)}
+.controls{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:10px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.seg{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.seg span{font:500 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:2px}
+.seg button{font:600 .9rem var(--body);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.plate{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:14px}
+.plate.pick{border:2px solid var(--good)}
+.plate-head{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.tag{font:500 .72rem var(--mono);padding:2px 8px;border-radius:4px;border:1px solid var(--line);color:var(--muted)}
+.tag.pick{color:var(--good);border-color:var(--good)}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;font-size:.95rem}
+.pc ul{margin:0;padding-left:18px}
+.pc .p li::marker{content:"+  ";color:var(--good)}
+.pc .c li::marker{content:"–  ";color:var(--warn)}
+.scene{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:end}
+.lane{position:relative;height:var(--laneH);border-radius:8px;overflow:hidden;background-size:auto 100%;background-repeat:repeat-x;background-position:0 100%}
+.lane::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.18));pointer-events:none}
+.tiles{display:flex;gap:10px}
+.tile{position:relative;width:var(--tileS);height:var(--tileS);border-radius:6px;overflow:hidden;background-size:cover;box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)}
+.spr{position:absolute;image-rendering:auto;z-index:1}
+.spr.px{image-rendering:pixelated}
+.strip{display:flex;gap:4px;overflow-x:auto;padding:8px;border-radius:8px;background:repeating-conic-gradient(var(--check-a) 0 25%,var(--check-b) 0 50%) 0 0/16px 16px}
+.strip figure{margin:0;flex:0 0 auto;display:grid;justify-items:center}
+.strip img{height:92px;width:auto}
+.strip img.px{image-rendering:pixelated}
+.strips{display:grid;gap:6px}
+.foot{color:var(--muted);font-size:.9rem;display:grid;gap:6px}
+@media (max-width:760px){.scene{grid-template-columns:1fr}.pc{grid-template-columns:1fr}.kept{grid-template-columns:1fr}.kept .pair img{height:150px}}
+@media (prefers-reduced-motion:reduce){.lane{background-position:0 100%!important}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">E-0206 · art direction test · 2026-11-13</div>
+  <h1>Sprite Style Test</h1>
+  <p class="lead">Five sprite styles for the same two mercs, each drawn from its current splash so the sprite matches the portrait. Every style gets the same 10 frames: idle, a 3-frame walk, hurt, attack wind-up and strike, 2 work frames and a cheer. The splash stays as it is.</p>
+</header>
+
+<section class="kept" aria-label="Kept splash and today's sprites">
+  <div class="pair"><img id="sp-wolf" alt="Wolfkin greatsword splash"><img id="sp-alch" alt="Human alchemist splash"></div>
+  <div class="now">
+    <div class="eyebrow">Kept: the splash · today: one drawing per pose</div>
+    <p>Today's sprites are the splash shrunk down: ink hatching and thin straps that blur at fight size, and one drawing per pose, so nothing can walk or loop.</p>
+    <div class="oldrow" id="old"></div>
+  </div>
+</section>
+
+<section class="rec" aria-label="Recommendation">
+  <div class="eyebrow">My pick</div>
+  <p><b>Hi-bit pixel</b> (first plate). It keeps adult proportions and the builds, so the mercs stay hot. The pixel grid hides small differences between frames, which is the main weakness of AI-drawn animation. It reads at fight size, and pairing a painted portrait with a pixel sprite is a well-proven look. The cleanup into true pixels is automatic. If you want smooth art, the runner-up is <b>Clean flat anime</b> (last plate).</p>
+</section>
+
+<div class="controls" role="toolbar" aria-label="Playback">
+  <div class="seg" data-k="act"><span>Action</span>
+    <button data-v="walk" aria-pressed="true">Walk</button><button data-v="attack">Attack</button><button data-v="hurt">Hurt</button><button data-v="cheer">Cheer</button></div>
+  <div class="seg" data-k="speed"><span>Speed</span>
+    <button data-v="0.5">Slow</button><button data-v="1" aria-pressed="true">Normal</button><button data-v="1.6">Fast</button></div>
+  <div class="seg" data-k="size"><span>Size</span>
+    <button data-v="big" aria-pressed="true">Fight size</button><button data-v="small">Small</button></div>
+</div>
+
+<div id="plates" style="display:grid;gap:22px"></div>
+
+<section class="foot">
+  <div class="eyebrow">How it was made</div>
+  <p>One gpt-image-2 call per merc and style (low quality, 2048×1024, the splash as the reference image), about $0.012 each, 12 calls in all. The whole roster of 384 sheets would cost about $4.70. The pixel styles are cleaned into true pixels by code: shrunk to 96 px (hi-bit) or 48 px (low-bit) tall, then reduced to one shared palette of 48 or 20 colours per merc. Walk plays frames 1-2-3-2, work loops its 2 frames, attack plays wind-up then strike. Frames are as drawn, with no hand fixes. A sixth style, a top-down colony-sim pawn for the tiles, came out as the chibi plate instead; side-view workers standing on the top-view tiles read fine, so I did not chase it.</p>
+</section>
+</div>
+
+<script>
+/*DATA*/
+const STY=[
+ {k:'hibit',name:'Hi-bit pixel',pick:true,pitch:'Real pixel art about 96 px tall, adult proportions, about 48 colours.',
+  p:['Keeps the hot builds and outfits','Frame-to-frame drift hides in the pixel grid','Crisp at any zoom; a proven pairing with painted portraits'],
+  c:['Faces are small; expressions live in the splash','The cleanup into true pixels is a small extra step (automatic)']},
+ {k:'lobit',name:'Low-bit pixel',pitch:'Chunky pixel art 48 px tall, about 4 heads tall, 20 colours.',
+  p:['Most readable in crowded fights','Closest to the Loop Hero pace and look we aimed combat at','Frames match each other best'],
+  c:['Most of the hotness is gone; the splash carries all the appeal','Mercs of one race look alike at this size']},
+ {k:'mini',name:'Mini anime',pitch:'Smooth anime sprites at about 3.5 heads tall, thick outline, flat cel colours.',
+  p:['Bold and cute; reads at a glance','Big weapons and hands make attacks clear','Faces still read'],
+  c:['Bodies shrink, so builds and bulges show less','Some childlike risk; every prompt needs the adult rule']},
+ {k:'topview',name:'SD chibi',pitch:'Super-deformed sprites about 2.5 heads tall: big heads, tiny bodies.',
+  p:['Most expressive faces','Smallest sprites per merc, so more fit on a tile or a lane'],
+  c:['The builds are gone','Highest childlike risk, against our adults-only rule']},
+ {k:'flat2',name:'Clean flat anime',pitch:'Today\'s tall proportions, simplified: thick outline, flat colours, one shadow tone, no hatching.',
+  p:['Closest to today; the hotness is fully kept','Smooth art that matches the splash best'],
+  c:['Thin limbs blur at small size','Jitter between frames shows more on smooth art']},
+];
+const LBL=['idle','walk 1','walk 2','walk 3','hurt','wind-up','strike','work 1','work 2','cheer'];
+const SEQ={walk:[1,2,3,2],attack:[0,0,0,5,5,6,6,6,6,0,0,0],hurt:[0,0,0,4,4,4,4,0],cheer:[0,0,0,9,9,9,9,9],work:[7,7,8,8]};
+const st={act:'walk',speed:1,size:'big'};
+try{const s=JSON.parse(localStorage.getItem('sst')||'{}');Object.assign(st,s)}catch(e){}
+const pad=24/560; // frame bottom margin as a share of frame height (cut.py)
+const sprites=[]; // {img,tag,mode:'lane'|'tile'}
+function px(t){return D[t].px}
+function sizeOf(t,fig){ // display height so the figure is `fig` px tall; pixel styles snap to whole multiples
+  const d=D[t]; let k=fig/d.fig; if(d.px) k=Math.max(1,Math.round(k)); return {w:d.w*k,h:d.h*k};
+}
+function place(o){
+  const {img,tag,mode,x}=o; const big=st.size==='big';
+  const fig = mode==='lane' ? (big?192:96) : (big?96:64);
+  const s=sizeOf(tag,fig); img.style.width=s.w+'px'; img.style.height=s.h+'px';
+  img.style.left=`calc(${x}% - ${s.w/2}px)`;
+  img.style.bottom=(mode==='lane'?(big?14:10):(big?6:4))-pad*s.h+'px';
+}
+function build(){
+  document.getElementById('sp-wolf').src=SPLASH.wolf; document.getElementById('sp-alch').src=SPLASH.alch;
+  const old=document.getElementById('old');
+  ['wolf','alch'].forEach(c=>OLD[c].forEach((u,i)=>{const f=document.createElement('figure');f.innerHTML=`<img alt=""><figcaption>${['idle','walk','attack','work'][i]}</figcaption>`;f.querySelector('img').src=u;old.append(f)}));
+  const host=document.getElementById('plates');
+  STY.forEach((s,n)=>{
+    const el=document.createElement('section'); el.className='plate'+(s.pick?' pick':''); el.setAttribute('aria-label',s.name);
+    el.innerHTML=`<div class="plate-head"><h2>${n+1}. ${s.name}</h2>${s.pick?'<span class="tag pick">my pick</span>':''}<span class="tag">${s.k}</span></div>
+      <p>${s.pitch}</p>
+      <div class="pc"><ul class="p">${s.p.map(x=>`<li>${x}</li>`).join('')}</ul><ul class="c">${s.c.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+      <div class="scene"><div class="lane" aria-label="Fight lane"></div><div class="tiles"><div class="tile" title="Mining on a Mine tile"></div><div class="tile" title="Brewing on an Alchemy Lab tile"></div></div></div>
+      <div class="strips"></div>`;
+    const lane=el.querySelector('.lane'); lane.style.backgroundImage=`url(${A.ground})`;
+    [['wolf',30],['alch',68]].forEach(([c,x])=>{const i=new Image();i.alt='';i.className='spr'+(px(`${s.k}-${c}`)?' px':'');lane.append(i);sprites.push({img:i,tag:`${s.k}-${c}`,mode:'lane',x})});
+    const tl=el.querySelectorAll('.tile'); tl[0].style.backgroundImage=`url(${A.tileWolf})`; tl[1].style.backgroundImage=`url(${A.tileAlch})`;
+    [['wolf',tl[0]],['alch',tl[1]]].forEach(([c,t])=>{const i=new Image();i.alt='';i.className='spr'+(px(`${s.k}-${c}`)?' px':'');t.append(i);sprites.push({img:i,tag:`${s.k}-${c}`,mode:'tile',x:42})});
+    const strips=el.querySelector('.strips');
+    ['wolf','alch'].forEach(c=>{const t=`${s.k}-${c}`;const r=document.createElement('div');r.className='strip';
+      D[t].f.forEach((u,i)=>{const f=document.createElement('figure');f.innerHTML=`<img alt="${LBL[i]}" class="${D[t].px?'px':''}"><figcaption>${LBL[i]}</figcaption>`;f.querySelector('img').src=u;r.append(f)});strips.append(r)});
+    host.append(el);
+  });
+  layout();
+}
+function layout(){
+  const big=st.size==='big';
+  document.documentElement.style.setProperty('--laneH',(big?250:140)+'px');
+  document.documentElement.style.setProperty('--tileS',(big?150:100)+'px');
+  sprites.forEach(place);
+}
+let tick=0,acc=0,last=performance.now(),scroll=0;
+function frame(now){
+  const dt=Math.min(100,now-last); last=now;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  acc+=dt*st.speed;
+  const step=166; // ~6 frames a second at normal speed
+  while(acc>=step){acc-=step;tick++;}
+  if(st.act==='walk'&&!reduce){scroll+=dt*st.speed*(st.size==='big'?0.09:0.05);}
+  document.querySelectorAll('.lane').forEach(l=>l.style.backgroundPosition=`${-scroll}px 100%`);
+  for(const o of sprites){
+    const seq=o.mode==='tile'?SEQ.work:SEQ[st.act];
+    const t=o.mode==='tile'?Math.floor(tick/1):tick;
+    const f=seq[t%seq.length]; const u=D[o.tag].f[f]; if(o.img.dataset.f!=f){o.img.src=u;o.img.dataset.f=f;}
+  }
+  requestAnimationFrame(frame);
+}
+document.querySelectorAll('.seg').forEach(g=>{
+  const k=g.dataset.k;
+  g.querySelectorAll('button').forEach(b=>{
+    if(String(st[k])===b.dataset.v) {g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');}
+    b.addEventListener('click',()=>{st[k]=k==='speed'?+b.dataset.v:b.dataset.v;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+      try{localStorage.setItem('sst',JSON.stringify(st))}catch(e){} if(k==='size')layout();});
+  });
+});
+build(); requestAnimationFrame(frame);
+</script>
