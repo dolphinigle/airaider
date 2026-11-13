@@ -168,7 +168,13 @@ export const P = {
       growth: 1.25,          // each next level costs this many times the last
       prestigeCap: 5,        // a Prestige building's levels are capped at this many a named step it stands at (Build counts as the first; the 2026-11-09 brief's settled lean)
     },
-    slotCopyStep: 0.5,       // balance.md: each further slot copy +50% (D-0300: unlimited Jobs, each costlier)
+    slotCopyGrowth: 1.5,     // D-0549 ("tile unlock cost and worker unlock cost should both have their price going up increasingly"): each further slot copy costs this many times the last, compounding (was balance.md's linear +50% a copy, slotCopyStep 0.5); placeholder for the balancer
+    // D-0549: every gatherer and workshop has tiles the workers' Base WP fills (tiles.ts); placeholders for the balancer
+    tile: {
+      start: 3,              // tiles a production building has when built
+      gold: 20,              // the first bought tile's gold (gold only: no Prestige, no goods)
+      growth: 1.25,          // each next tile costs this many times the last (compounding)
+    },
     roomCopyStep: 0.25,      // balance.md: each further room or cell copy +25%
     targetStepWp: 40,        // D-0324 (Claude's reading): the listed "make until" choice raises a target by 40 WP of the good (40 wood, 10 iron)
     seedUnits: 3,            // balance.md: a raw gatherable's yield upgrade costs 3 units of that good (D-0305, D-0308)

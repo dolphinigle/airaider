@@ -5,7 +5,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { P, choices, newGame, pullCards, pullOrRevealText, step } from '../engine/index';
-import type { Choice, GameEvent, GameState } from '../engine/types';
+import type { Choice, Command, GameEvent, GameState } from '../engine/types';
 import { autoPick, setIgnoreOptional } from './policy';
 import { applySets, bench } from './bench';
 import { calib, curve } from './calib';
@@ -25,8 +25,9 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest, D-0303)
        cli retreat [second]                  retreat from the run; with a second, the next fight plays up to it and the squad leaves there (D-0326)
-       cli target <building> <good> <n|off>  make a ticked good until n in stock (D-0324; quote a building name with spaces)
+       cli target <building> <good> <n|off>  make a good until n in stock (D-0324; quote a building name with spaces)
        cli move <building> <plot>            move a building to a base plot, swapping with the one there (show only, D-0317)
+       cli tile <building> <n|a-b|all> <good|none>   paint tiles (free, D-0549) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once researched)
        cli ailog [--n 20] [--full] [--provider haiku]   the AI call log (saves/ai-calls.jsonl)
        cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
        any command: --save path (default saves/cli.json) · --ai off|luna|sonnet|haiku|codex-luna|codex-sol (default off: the AI answers after each step)
@@ -176,6 +177,26 @@ async function main(): Promise<void> {
       const r = step(s, { t: 'makeUntil', building: building ?? '', good: good ?? '', n: n == null || n === 'off' ? null : Number(n) });
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
+      save(path, s);
+      console.log(renderScreen(s, textChoices(s)));
+      return;
+    }
+    case 'tile': { // D-0549: paint tiles (free, outside choices), buy one (the tb choice), the Auto switch (text parity with the Building card's grid)
+      s = load(path);
+      const cmds: Command[] = [];
+      if (rest[0] === 'buy') cmds.push({ t: 'buyTile', building: rest[1] ?? '' });
+      else {
+        const [building, which, good] = rest, b = s.base.buildings[building ?? ''];
+        const n = b?.tiles.length ?? 0, m = /^(\d+)(?:-(\d+))?$/.exec(which ?? '');
+        const idx = which === 'all' ? Array.from({ length: n }, (_, i) => i) : m ? Array.from({ length: Number(m[2] ?? m[1]) - Number(m[1]) + 1 }, (_, i) => Number(m[1]) - 1 + i) : [-1];
+        for (const i of idx) cmds.push({ t: 'paint', building: building ?? '', tile: i, good: good == null || good === 'none' ? null : good });
+      }
+      for (const c of cmds) {
+        const r = step(s, c);
+        for (const e of r.events) printEvent(e);
+        s = r.state;
+      }
+      s = await settled(s);
       save(path, s);
       console.log(renderScreen(s, textChoices(s)));
       return;

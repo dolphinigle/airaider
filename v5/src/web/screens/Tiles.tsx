@@ -1,0 +1,136 @@
+// D-0549: the production building's tiles on its card (the approved mock, docs/mocks/production-tiles): "Hands on the Field" drawn as a
+// gapless fenced grid (each tile its top view with the crop icon as a corner chip, the faces of the workers whose work fills it, an away
+// worker as a ghost on idle tiles, greyed unbought land and the dashed next tile to buy in place), and the read-only production summary
+// (crop cards; tap one for its make-until target). Not-done tiles keep their colour: a border, a badge and a caption bar. Display only:
+// every number is tileView's (engine/week/views.ts); a press sends the free `paint` command, the listed tb choice or `makeUntil`.
+
+import { useState } from 'react';
+import type { BuildingState, Choice, GameState } from '../../engine/types';
+import { RESOURCE_GLYPH, tileView, type TileCell, type TileGood, type TileView } from '../../engine/index';
+import { goodIcon, mercImg, tileImg } from '../look';
+import { Chip, Gauge, Panel, Popover, Stepper, num, tip } from '../kit';
+import type { ScreenProps } from './props';
+import './tiles.css';
+
+type Send = ScreenProps['send'];
+const cap1 = (g: string): string => g.charAt(0).toUpperCase() + g.slice(1);
+const pct = (x: number): string => `${Math.round(x * 100)}%`;
+const allUnits = (s: GameState) => [...s.roster.mercs, ...s.roster.thralls];
+
+/** A tile's look: the state class (border, caption tint) and its background picture or the good's emoji on a flat tile. */
+function cellClass(c: TileCell): string {
+  return `tl ${c.state}${c.why ? ` w-${c.why}` : ''}${c.needs?.length ? ' input' : ''}`;
+}
+function Face({ s, id, ghost }: { s: GameState; id: string; ghost?: boolean }) {
+  const m = allUnits(s).find(u => u.id === id), src = mercImg(m, 'face');
+  return <span className={`tl-face${ghost ? ' ghost' : ''}`} {...tip([m?.name ?? id, ghost ? 'Away this week: this tile idles' : 'Works this tile'])}>
+    {src ? <img src={src} alt="" draggable={false} /> : <span>{(m?.name ?? '?').slice(0, 1)}</span>}
+  </span>;
+}
+
+function Tile({ s, b, c, v, onPick }: { s: GameState; b: BuildingState; c: TileCell; v: TileView; onPick: (el: HTMLElement) => void }) {
+  const key = c.state === 'empty' ? 'empty' : c.why === 'winter' ? (tileImg(b.name, 'winter') ? 'winter' : c.good!) : c.good!;
+  const top = tileImg(b.name, key), icon = c.good ? tileImg(b.name, c.good, true) : null;
+  const shade = c.state === 'part' || c.state === 'target';
+  const ghost = c.state === 'idle' && v.away[0];
+  return (
+    <button type="button" className={cellClass(c)} data-testid="tile" data-state={c.state} style={top ? { backgroundImage: `url(${top})` } : undefined}
+      {...tip([...c.tip, c.workers.length ? `work: ${c.workers.map(id => allUnits(s).find(u => u.id === id)?.name ?? id).join(', ')}` : null, 'Tap to paint'])} onClick={e => onPick(e.currentTarget)}>
+      {!top && c.good && <span className="tl-glyph" aria-hidden="true">{goodIcon(c.good)}</span>}
+      {!top && !c.good && <span className="tl-plus" aria-hidden="true">+</span>}
+      {shade && <span className="tl-shade" style={{ width: pct(1 - c.share) }} />}
+      {top && icon && <span className="tl-chip" style={{ backgroundImage: `url(${icon})` }} />}
+      {top && c.good && !icon && <span className="tl-chip emo" aria-hidden="true">{goodIcon(c.good)}</span>}
+      {shade && <span className="tl-pct">{pct(c.share)}</span>}
+      <span className="tl-num">{c.index + 1}</span>
+      {c.state === 'idle' && <span className="tl-badge" aria-hidden="true">💤</span>}
+      {(c.state === 'target' || (c.state === 'skip' && c.why === 'target')) && <span className="tl-badge ok" aria-hidden="true">✓</span>}
+      {c.state === 'skip' && c.why === 'winter' && <span className="tl-badge" aria-hidden="true">❄️</span>}
+      {(c.needs?.length || c.why === 'locked') ? <span className="tl-badge" aria-hidden="true">⚠️</span> : null}
+      {(c.workers.length > 0 || ghost) && <span className="tl-faces">{c.workers.map(id => <Face key={id} s={s} id={id} />)}{ghost && <Face s={s} id={v.away[0]!} ghost />}</span>}
+      {c.caption && <span className="tl-cap">{c.caption}</span>}
+      {c.share > 0 && <span className="tl-gauge"><i style={{ width: pct(c.share) }} /></span>}
+    </button>
+  );
+}
+
+/** The tile picker: the building's goods (icon, name, a full tile's units) and Clear. */
+function Picker({ b, v, at, tile, onClose, send }: { b: BuildingState; v: TileView; at: HTMLElement | null; tile: number; onClose: () => void; send: Send }) {
+  const paint = (good: string | null): void => { onClose(); send({ id: 'paint', label: `Paint tile ${tile + 1} ${good ?? 'empty'}`, cmd: { t: 'paint', building: b.name, tile, good } }); };
+  return (
+    <Popover anchor={at} open={!!at} onClose={onClose} title={`Tile ${tile + 1}`} testid="tile-picker">
+      <div className="tl-picks">
+        {v.goods.map(g => {
+          const src = tileImg(b.name, g.good, true);
+          return (
+            <button key={g.good} type="button" className={`tl-pick${b.tiles[tile] === g.good ? ' on' : ''}`} onClick={() => paint(g.good)} data-testid="tile-pick">
+              {src ? <img src={src} alt="" /> : <span className="tl-pic emo" aria-hidden="true">{goodIcon(g.good)}</span>}
+              <span className="tl-pname">{cap1(g.good)}</span>
+              <Chip size="sm" icon={goodIcon(g.good)} n={`+${num(g.perTile)}`} tip={[cap1(g.good), `a full tile makes ${num(g.perTile)} a week`]} />
+            </button>
+          );
+        })}
+        <button type="button" className="tl-pick" onClick={() => paint(null)}><span className="tl-pic" aria-hidden="true">✖</span><span className="tl-pname">Clear tile</span></button>
+      </div>
+    </Popover>
+  );
+}
+
+export function TileGrid({ s, b, cs, send }: { s: GameState; b: BuildingState; cs: Choice[]; send: Send }) {
+  const v = tileView(s, b.name), [at, setAt] = useState<{ el: HTMLElement; i: number } | null>(null);
+  if (!v) return null;
+  const n = v.cells.length, cols = n + 1 > 12 ? 8 : 6, total = Math.ceil((n + 1) / cols) * cols, buy = cs.find(c => c.cmd.t === 'buyTile');
+  return (
+    <Panel className="tl-panel" testid="tiles" title="Hands on the field" icon="⚒️"
+      right={<>
+        <Chip size="sm" icon={RESOURCE_GLYPH.work} n={`${num(v.used)} / ${n}`} tip={['Work on the tiles', `${num(v.used)} of the workers' ${num(v.raw)} fills ${n} tiles`, 'One tile takes one work a week, in grid order']} />
+        <span className="k-tabs tl-mode"><button type="button" className="k-tab on" aria-pressed="true">Manual</button></span>
+      </>}>
+      <div className="tl-map" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`, maxWidth: `${cols * 118}px` }}>
+        {v.cells.map(c => <Tile key={c.index} s={s} b={b} c={c} v={v} onPick={el => setAt({ el, i: c.index })} />)}
+        <button type="button" className="tl-land buy" data-testid="tile-buy" disabled={!buy} onClick={() => buy && send(buy)}
+          {...tip(['Buy a tile', `${v.price} gold; it starts as ${v.next ?? 'empty'}`, 'Each tile costs more than the last', buy ? null : `short of gold (have ${s.gold})`])}>
+          <span className="tl-buyplus">+ Tile</span>
+          <Chip size="sm" icon={RESOURCE_GLYPH.gold} n={v.price} short={!buy} />
+        </button>
+        {Array.from({ length: total - n - 1 }, (_, i) => <span key={i} className="tl-land" aria-hidden="true" />)}
+      </div>
+      {v.warns.length > 0 && <p className="tl-warn" data-testid="tile-warn">{v.warns.join(' · ')}</p>}
+      {at && <Picker b={b} v={v} at={at.el} tile={at.i} onClose={() => setAt(null)} send={send} />}
+    </Panel>
+  );
+}
+
+/** One crop card: its icon, tiles, the tiles' state pips, this week's units, the inputs it eats, stock against target; tap to set the target. */
+function CropCard({ s, b, g, v, cs, send }: { s: GameState; b: BuildingState; g: TileGood; v: TileView; cs: Choice[]; send: Send }) {
+  const [open, setOpen] = useState(false);
+  const src = tileImg(b.name, g.good, true), mine = v.cells.filter(c => c.good === g.good);
+  const up = cs.find(c => c.cmd.t === 'makeUntil' && c.cmd.good === g.good && c.cmd.n != null);
+  const set = (n: number): void => { if (n >= 0) send({ id: 'makeUntil', label: `Make ${g.good} until ${n}`, cmd: { t: 'makeUntil', building: b.name, good: g.good, n } }); };
+  const down: Choice | undefined = g.target != null && g.target > 0 ? { id: 'makeUntil', label: `Make ${g.good} until ${Math.max(0, g.target - 5)}`, cmd: { t: 'makeUntil', building: b.name, good: g.good, n: Math.max(0, g.target - 5) } } : undefined;
+  return (
+    <div className={`tl-card${g.tiles ? '' : ' zero'}`} data-testid="crop-card" data-good={g.good}>
+      <button type="button" className="tl-chead" onClick={() => setOpen(o => !o)} {...tip([cap1(g.good), `${g.tiles} tile${g.tiles === 1 ? '' : 's'}`, `target ${g.target ?? 'none'}`, 'Tap to set its make-until target'])}>
+        {src ? <img src={src} alt="" /> : <span className="tl-pic emo" aria-hidden="true">{g.icon}</span>}
+        <span className="tl-cname"><b>{cap1(g.good)}</b><small>×{g.tiles} tile{g.tiles === 1 ? '' : 's'}</small></span>
+      </button>
+      <span className="tl-pips">{mine.length ? mine.map(c => <span key={c.index} className={`tl-pip ${c.state}`} style={{ ['--f' as string]: c.share }} {...tip(c.tip)} />) : <small className="tl-none">no tiles</small>}</span>
+      <span className="tl-units"><b>{g.units > 0.004 ? `+${num(g.units)}` : '0'}</b> <small>/ wk</small></span>
+      {g.inputs.length > 0 && <span className="tl-eats"><small>eats</small>{g.inputs.map(x => <Chip key={x.good} size="sm" icon={x.icon} n={x.have} short={x.have < 0.05} tip={[x.good, `${num(x.have)} in stock`]} />)}</span>}
+      <Gauge size="sm" tone="ok" value={g.stock} max={Math.max(1, g.stock, g.target ?? 0) * 1.15} target={g.target ?? undefined} tip={[g.good, `stock ${num(g.stock)}`, g.target != null ? `make until ${g.target}` : 'no target']} />
+      <small className="tl-stock">{num(g.stock)} / {g.target ?? '–'}</small>
+      {open && <span className="tl-target"><Stepper value={g.target ?? '–'} minusC={down} plusC={up} send={send} onEdit={set} tip={['Make until', g.target != null ? `${g.target}` : 'no target', 'Tap the number to type one']} /><small>make until</small></span>}
+    </div>
+  );
+}
+
+export function CropCards({ s, b, cs, send }: { s: GameState; b: BuildingState; cs: Choice[]; send: Send }) {
+  const v = tileView(s, b.name);
+  if (!v) return null;
+  const total = v.goods.reduce((a, g) => a + g.units, 0);
+  return (
+    <Panel className="tl-sum" testid="crop-cards" title="This week's production" right={<Chip size="sm" n={`+${num(total)}`} text="/ wk" tip={['Made this week', ...v.goods.filter(g => g.units > 0.004).map(g => `${g.icon} ${g.good} +${num(g.units)}`)]} />}>
+      <div className="tl-cards">{v.goods.map(g => <CropCard key={g.good} s={s} b={b} g={g} v={v} cs={cs} send={send} />)}</div>
+    </Panel>
+  );
+}

@@ -20,6 +20,7 @@ import { NEED_OF, RELIC_NODE, baseSlots, boostCost, boostFactor, boostGoods, bui
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, hasAccess, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, unlockedGoods } from './week';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
+import { lastGood, startTiles, tilePrice } from './tiles';
 
 // ------------------------------------------------------------ reads the screens share
 
@@ -398,15 +399,17 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
     const on = b.toggles[n.id] !== false;
     out.push({ id: `tog${i + 1}`, label: `Switch ${n.label} ${on ? 'off' : 'on'}`, group: 'toggle', cmd: { t: 'toggle', building: b.name, toggle: n.id, on: !on } });
   });
-  // the production checklist (D-0300)
-  if (isProduction(b.name)) unlockedGoods(s, b, act).forEach((g, i) => {
-    const on = b.ticks.includes(g);
-    out.push({ id: `tick${i + 1}`, label: `${on ? 'Untick' : 'Tick'} ${g}`, group: 'production', cmd: { t: 'tick', building: b.name, good: g, on: !on } });
-    // D-0324: make-until targets: raise a ticked good's by a step (mk<n>), clear any good's (mk<n>x); any number: the free `makeUntil` command
-    const cur = b.targets?.[g];
-    if (on) out.push({ id: `mk${i + 1}`, label: `Make ${g} until ${nextTarget(s, b, g)}${cur != null ? ` (target ${cur})` : ''}`, group: 'production', cmd: { t: 'makeUntil', building: b.name, good: g, n: nextTarget(s, b, g) } });
-    if (cur != null) out.push({ id: `mk${i + 1}x`, label: `Clear the ${g} target (${cur})`, group: 'production', cmd: { t: 'makeUntil', building: b.name, good: g, n: null } });
-  });
+  if (isProduction(b.name)) {
+    // D-0549: the dashed "+ Tile" plot buys a tile in place (gold only); painting is the free `paint` command (any tile, any good)
+    const price = tilePrice(b);
+    if (price <= s.gold) out.push({ id: 'tb', label: `Buy tile ${b.tiles.length + 1} at ${b.name} (${price} g; it starts as ${lastGood(b) ?? 'empty'})`, group: 'production', cmd: { t: 'buyTile', building: b.name }, preview: { gold: price, prestige: 0 } });
+    // D-0324: make-until targets: raise a good's by a step (mk<n>), clear one (mk<n>x); any number: the free `makeUntil` command
+    unlockedGoods(s, b, act).forEach((g, i) => {
+      const cur = b.targets?.[g];
+      out.push({ id: `mk${i + 1}`, label: `Make ${g} until ${nextTarget(s, b, g)}${cur != null ? ` (target ${cur})` : ''}`, group: 'production', cmd: { t: 'makeUntil', building: b.name, good: g, n: nextTarget(s, b, g) } });
+      if (cur != null) out.push({ id: `mk${i + 1}x`, label: `Clear the ${g} target (${cur})`, group: 'production', cmd: { t: 'makeUntil', building: b.name, good: g, n: null } });
+    });
+  }
   out.push(...assignFor(s, b, allUnits(s), act), ...unassignFor(s, [b]));
   // its relic slot (D-0300: any relic fits; D-0427's Type gate is the next stage)
   const slot: RelicSlotRef = { kind: 'building', building: b.name };
@@ -566,14 +569,14 @@ function newEntry(s: GameState, e: Omit<PrestigeEntry, 'id' | 'eff' | 'disabled'
   return entry;
 }
 
-/** A freshly built building at tier 1: its Jobs with their included first slots (D-0303, D-0349), a production building's base goods ticked, housing's starting rooms. */
+/** A freshly built building at tier 1: its Jobs with their included first slots (D-0303, D-0349), a production building's starting tiles (D-0549), housing's starting rooms. */
 export function makeBuilding(name: string, pos: number, wants: Want[] = hashWants(name), ask: RelicType[] = hashAsk(name)): BuildingState {
   const def = BUILDINGS[name];
   if (!def) throw new Error(`no building ${name}`);
   const rooms = name === 'Dormitory' ? P.base.dormRooms[0]! : name === 'Captive Quarters' ? P.base.cells[0]! : 0;
   return {
     name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map((_, k) => ({ slots: baseSlots(name, k), workers: [] })), toggles: {},
-    ticks: isProduction(name) ? [...def.base.goods] : [], relicWants: wants, relicAsk: isHousing(name) ? [] : ask,
+    tiles: startTiles(name), relicWants: wants, relicAsk: isHousing(name) ? [] : ask,
     rooms: Array.from({ length: rooms }, (_, i) => ({ variant: i % 4, occupant: null })), theme: null, eff: 1, pos,
   };
 }
@@ -654,7 +657,6 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (n.kind === 'slot') b.jobs[n.job!]!.slots++;
       if (n.kind === 'room') b.rooms.push({ variant: b.rooms.length % 4, occupant: null });
       if (n.kind === 'toggle') b.toggles[n.id] = true;
-      if (n.kind === 'yield' && !b.ticks.includes(n.good!)) b.ticks.push(n.good!);
       tally(s, 'upgrade');
       ev.push({ t: 'upgraded', building: b.name, node: n.id, text: `${b.name}: bought ${lbl} (${costText(st.cost)}).` });
       applyEff(s);
@@ -716,21 +718,34 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       b.pos = cmd.plot;
       return info(ev, other ? `${b.name} and ${other.name} swap plots.` : `${b.name} moves to plot ${cmd.plot + 1}.`);
     }
-    case 'makeUntil': { // D-0324: any whole number ≥ 0 (outside choices, checked here); setting one ticks the good
+    case 'makeUntil': { // D-0324: any whole number ≥ 0 (outside choices, checked here)
       const b = s.base.buildings[cmd.building];
       if (!b || !isProduction(b.name) || (!unlockedGoods(s, b).includes(cmd.good) && !(cmd.n == null && b.targets?.[cmd.good] != null))) return err(ev, `${cmd.building} can't make ${cmd.good}.`);
       if (cmd.n != null && !(Number.isFinite(cmd.n) && cmd.n >= 0)) return err(ev, 'A target is a number of units, 0 or more.');
       const targets = { ...(b.targets ?? {}) };
       if (cmd.n == null) delete targets[cmd.good];
-      else { targets[cmd.good] = Math.round(cmd.n); if (!b.ticks.includes(cmd.good)) b.ticks = [...b.ticks, cmd.good]; }
+      else targets[cmd.good] = Math.round(cmd.n);
       b.targets = targets;
       return info(ev, cmd.n == null ? `${b.name}: no ${cmd.good} target.` : `${b.name}: makes ${cmd.good} until ${targets[cmd.good]} in stock.`);
     }
-    case 'tick': {
+    case 'paint': { // D-0549: free in the plan phase (outside choices: any tile, any good, checked here)
       const b = s.base.buildings[cmd.building];
-      if (!b || !unlockedGoods(s, b).includes(cmd.good)) return err(ev, `${cmd.building} can't make ${cmd.good}.`);
-      b.ticks = cmd.on ? [...b.ticks.filter(g => g !== cmd.good), cmd.good] : b.ticks.filter(g => g !== cmd.good);
-      return info(ev, `${b.name}: ${cmd.good} ${cmd.on ? 'ticked' : 'unticked'}.`);
+      if (!b || !isProduction(b.name)) return err(ev, `${cmd.building} has no tiles.`);
+      if (s.phase !== 'plan') return err(ev, 'Tiles are painted in the plan phase.');
+      if (!Number.isInteger(cmd.tile) || cmd.tile < 0 || cmd.tile >= b.tiles.length) return err(ev, `${b.name} has tiles 1 to ${b.tiles.length}.`);
+      if (cmd.good != null && !unlockedGoods(s, b).includes(cmd.good)) return err(ev, `${b.name} can't make ${cmd.good} now.`);
+      b.tiles = b.tiles.map((g, i) => (i === cmd.tile ? cmd.good : g));
+      return info(ev, `${b.name}: tile ${cmd.tile + 1} ${cmd.good ?? 'empty'}.`);
+    }
+    case 'buyTile': { // D-0549: gold only; the new tile copies the last painted tile's good
+      const b = s.base.buildings[cmd.building];
+      if (!b || !isProduction(b.name)) return err(ev, `${cmd.building} has no tiles.`);
+      const price = tilePrice(b), good = lastGood(b);
+      if (price > s.gold) return err(ev, `Tile ${b.tiles.length + 1} at ${b.name}: ${price} g (have ${s.gold}).`);
+      s.gold -= price;
+      b.tiles = [...b.tiles, good];
+      ev.push({ t: 'upgraded', building: b.name, node: 'tile', text: `${b.name}: bought tile ${b.tiles.length} (${price} g), ${good ?? 'empty'}.` });
+      return;
     }
     case 'assign': {
       const b = s.base.buildings[cmd.building], j = JOBS[cmd.building]?.[cmd.job], m = findUnit(s, cmd.unit);

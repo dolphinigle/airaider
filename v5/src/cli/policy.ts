@@ -24,7 +24,7 @@ import {
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD,
-  shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek,
+  shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -123,6 +123,7 @@ export const HABITS = {
   // D-0453: the endless gold-only output boosts are the gold sink: bought from gold the goal does not need, the fastest payback first
   boostPaybackWeeks: 30,  // buys a boost only while it pays back (at last week's production) within this many weeks
   boostKeepWeeks: 4,      // ... and keeps the goal's gold, the gold reserve, the ration base's gold and this many weeks of wages
+  tileUnused: 0.5,        // D-0549: buys a tile where this much of the week's work goes unused (and one more tile would take work)
   // D-0474 (D-0308, D-0468): Skill Star-up, the units' sink: a used skill (its Job's, a fighter's battle skill) the star holds back
   starUpCapGap: 2,        // raises a used skill's star once its BASE level is within this many levels of its star cap
   starUpKeepWeeks: 2,     // ... keeping the gold reserve, the ration base's, the top goal's (starUpAct: for a skill at its cap only while saving for it) and this many weeks of wages
@@ -405,6 +406,8 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
   const here = s.screen, at = act.at;
   // D-0324: a make-until target takes any number, outside choices (as the GUI's box and the CLI's `target` send it)
   if (here.name === at.screen && (here.id ?? '') === (at.id ?? '') && act.cmd.t === 'makeUntil' && act.cmd.n != null) return { id: 'makeUntil', label: `Make ${act.cmd.good} until ${act.cmd.n}`, cmd: act.cmd };
+  // D-0549: a tile's paint is free and outside choices (any tile, any good), from any plan screen
+  if (act.cmd.t === 'paint') return { id: 'paint', label: `Paint ${act.cmd.building} tile ${act.cmd.tile + 1} ${act.cmd.good ?? 'empty'}`, cmd: act.cmd };
   if (here.name === at.screen && (here.id ?? '') === (at.id ?? '')) return find(cs, act.cmd);
   if (at.screen === 'merc' && here.name === 'roster') return cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === at.id);
   if (here.name === at.screen) { const tab = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === at.screen && c.cmd.id === at.id); if (tab) return tab; } // a tab (Needs)
@@ -417,7 +420,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? tickAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s);
+  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -1123,10 +1126,10 @@ function accessAct(s: GameState): Act | null {
   return null;
 }
 
-// ------------------------------------------------------------ production checklists: focus a building on what is short
+// ------------------------------------------------------------ production tiles (D-0549): focus a building on what is short
 
 /**
- * A building makes its ticked goods lowest stock first (base.md "Make-until targets": the only rule), so a player unticks
+ * The goods a player paints a building's tiles with (D-0549; the old checklist's ticks): it leaves out
  * what is in good supply to focus it: the goods the top goal lacks, a used good under HABITS.stockWeeks of use, a cost
  * material under HABITS.materialStock units, and a next-tier need good under HABITS.itemStock stay ticked; with none of those, everything is ticked (E-0039 r3: the
  * Workshop spread one worker over seven goods and made about 0.1 clay a week while every tier-4 step waited on clay).
@@ -1147,17 +1150,36 @@ function wantedTicks(s: GameState, b: string): Set<string> | null {
   const want = goods.filter(short);
   return want.length ? new Set(want) : null;
 }
-function tickAct(s: GameState): Act | null {
+/**
+ * D-0549: a player paints each production building's tiles the way the old checklist ran: the wanted goods (wantedTicks), lowest
+ * stock first until the make-until target, a tile at a time (the engine's Auto planner, autoPaint, given the wanted goods), on the
+ * tiles this week's work reaches. Then buys a tile where 0.5 WP or more of the work would go unused and one more tile would take
+ * work (tileAct), then the targets.
+ */
+function paintAct(s: GameState): Act | null {
   for (const b of Object.values(s.base.buildings)) {
-    const goods = unlockedGoods(s, b);
-    if (goods.length < 2) continue;
-    const want = wantedTicks(s, b.name);
-    for (const g of goods) {
-      const on = !want || want.has(g);
-      if (b.ticks.includes(g) !== on) { const a = listed(s, { screen: 'building', id: b.name }, { t: 'tick', building: b.name, good: g, on }); if (a) return a; }
-    }
+    if (!b.tiles.length || b.auto) continue;
+    const want = wantedTicks(s, b.name), wt = weekTiles(s, b.name);
+    const { tiles, reach } = autoPaint(s, b, { workers: wt.workers, eff: wt.eff, ...(want ? { goods: unlockedGoods(s, b).filter(g => want.has(g)) } : {}) });
+    const i = tiles.findIndex((g, k) => k < reach && g !== b.tiles[k]);
+    if (i >= 0) return { at: { screen: 'building', id: b.name }, cmd: { t: 'paint', building: b.name, tile: i, good: tiles[i]! } };
   }
-  return targetsAct(s);
+  return tileAct(s) ?? targetsAct(s);
+}
+/** D-0549: buy a tile (in place, on the building card) where 0.5 WP or more goes unused this week and the bought tile would take work, keeping the gold reserve and the ration base's gold. */
+function tileAct(s: GameState): Act | null {
+  for (const b of Object.values(s.base.buildings)) {
+    if (!b.tiles.length) continue;
+    const wt = weekTiles(s, b.name);
+    if (!wt.plan || wt.plan.unused < HABITS.tileUnused) continue;
+    const want = b.auto ? null : wantedTicks(s, b.name), more = { ...b, tiles: [...b.tiles, lastGood(b)] };
+    const { reach } = autoPaint(s, more, { workers: wt.workers, eff: wt.eff, ...(want ? { goods: unlockedGoods(s, b).filter(g => want.has(g)) } : {}) });
+    if (reach < more.tiles.length) continue; // the new tile would get no work: every good it could make is at its target or short of inputs
+    if (s.gold - tilePrice(b) < goldReserve(s) + rationBaseGold(s)) continue;
+    const a = listed(s, { screen: 'building', id: b.name }, { t: 'buyTile', building: b.name });
+    if (a) return a;
+  }
+  return null;
 }
 /**
  * D-0324: make-until targets. A maker of what the top goal lacks makes it until the goal's need is in stock (stock + the
@@ -1188,9 +1210,9 @@ function enoughBase(s: GameState, g: string): number {
 }
 function targetsAct(s: GameState): Act | null {
   for (const b of Object.values(s.base.buildings)) {
-    if (!b.ticks.length) continue;
+    if (!b.tiles.length) continue;
     const at: Target = { screen: 'building', id: b.name };
-    for (const g of unlockedGoods(s, b).filter(x => b.ticks.includes(x))) { // a dimmed tier's goods can't take a target
+    for (const g of unlockedGoods(s, b)) { // a dimmed tier's goods can't take a target
       const cur = b.targets?.[g], n = enoughOf(s, g);
       // re-set when it should make more, or when the target is well above what is enough (a goal bought, use fallen)
       if (cur == null || n > cur || n < HABITS.targetSlack * cur) return { at, cmd: { t: 'makeUntil', building: b.name, good: g, n } };

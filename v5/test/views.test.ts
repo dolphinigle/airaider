@@ -221,12 +221,12 @@ describe('week/views: costs, the level gate, the Pit', () => {
 
 describe('week/views: a building making two goods', () => {
   it("shows its top good's units under that good's icon, every good's in goods[]", () => {
-    // set explicitly: two Laborers, the water yield bought, both goods ticked; the wood's target stops it part way through the
-    // week's work (lowest stock goes first, D-0300), so the water takes the rest and the two goods' units differ
+    // set explicitly: two Laborers, the water yield bought, a wood tile then water tiles (D-0549); the wood's target stops its tile
+    // part way, so the water tiles take the rest and the two goods' units differ
     const s = clone(s0), yard = s.base.buildings['Work Yard']!;
     staff(s, 'Work Yard', 0, 2);
     yard.nodes['yield:water'] = 1;
-    yard.ticks = ['wood', 'water'];
+    yard.tiles = ['wood', 'water', 'water', 'water', 'water', 'water'];
     yard.targets = { wood: 0.5, water: 50 };
     s.stock.wood = 0; s.stock.water = 0;
     const k = buildingKey(s, 'Work Yard'), after = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;
@@ -245,7 +245,7 @@ describe('week/views: a good stopped for want of an input', () => {
   function kitchen(grain: number): GameState {
     const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
     const b = makeBuilding('Kitchen', 30);
-    b.ticks = ['gruel']; b.targets = { gruel: 20 }; b.jobs[0]!.workers = [id];
+    b.tiles = ['gruel', 'gruel', 'gruel']; b.targets = { gruel: 20 }; b.jobs[0]!.workers = [id];
     s.base.buildings.Kitchen = b;
     s.stock.water = 50; s.stock.grain = grain; s.stock.gruel = 0;
     return s;
@@ -265,7 +265,7 @@ describe('week/views: a good stopped for want of an input', () => {
     // a Tailor making linen (flax) to 1; linen is a ration good, so the week's needs eat some after it is made
     const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
     const b = makeBuilding('Tailor', 30);
-    b.ticks = ['linen']; b.targets = { linen: 1 }; b.jobs[0]!.workers = [id];
+    b.tiles = ['linen', 'linen', 'linen']; b.targets = { linen: 1 }; b.jobs[0]!.workers = [id];
     s.base.buildings.Tailor = b;
     s.stock.flax = 50; s.stock.linen = 0;
     const g = previewWeek(s).goods.find(x => x.good === 'linen')!;
@@ -273,11 +273,11 @@ describe('week/views: a good stopped for want of an input', () => {
     expect(g.after).toBeLessThan(1 - 1e-6); // ... then eaten back under it by the week's end
     expect(buildingKey(s, 'Tailor').blocked).toEqual([]);
   });
-  it('names a ticked good whose input is missing while another ticked good takes all the work', () => {
+  it('names a tile\'s good whose input is missing while another tile takes the work', () => {
     const s = clone(s0), yard = s.base.buildings['Work Yard']!.jobs[0]!, id = yard.workers.shift()!;
     const b = makeBuilding('Workshop', 30), rope = treeOf('Workshop').find(n => n.kind === 'yield' && n.good === 'rope')!;
     for (let n: typeof rope | undefined = rope; n; n = treeOf('Workshop').find(x => x.id === n!.parent)) b.nodes[n.id] = 1;
-    b.ticks = ['woodenware', 'rope']; b.targets = { rope: 5 }; b.jobs[0]!.workers = [id];
+    b.tiles = ['rope', 'woodenware', 'woodenware']; b.targets = { rope: 5 }; b.jobs[0]!.workers = [id];
     s.base.buildings.Workshop = b;
     s.stock.wood = 500; s.stock.flax = 0; s.stock.rope = 0; s.stock.woodenware = 1;
     const k = buildingKey(s, 'Workshop'), made = previewWeek(s).goods.find(x => x.good === 'woodenware')!;

@@ -1,0 +1,145 @@
+// D-0549: production tiles. The plan (tiles.ts planTiles: grid order, a WP a tile, the last part-worked, skipped tiles pass the work on,
+// shared inputs, winter), the prices (tiles and worker slots compound), buyTile and paint, and the plan the week runs.
+import { describe, expect, it } from 'vitest';
+import { P, choices, newGame, nodeCost, step, tileView, treeOf } from '../src/engine';
+import { applyBaseCommand, autoPaint, makeBuilding, planTiles, runHomeWork, tilePrice, tileTotals, tileYield, unitWork } from '../src/engine/base';
+import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
+
+/** A planning game with plenty of gold, the stock as given, and a Kitchen with gruel, juice and bread unlocked (tier 3). */
+function game(stock: Record<string, number> = {}): GameState {
+  const s = newGame({ seed: 1 });
+  s.phase = 'plan';
+  s.gold = 1000;
+  s.stock = { ...stock };
+  const k = makeBuilding('Kitchen', 20);
+  for (const id of ['t2', 't3', 'yield:juice', 'yield:bread']) k.nodes[id] = 1;
+  s.base.buildings.Kitchen = k;
+  return s;
+}
+const run = (s: GameState, cmd: BaseCommand): GameEvent[] => { const ev: GameEvent[] = []; applyBaseCommand(s, cmd, ev); return ev; };
+const failed = (ev: GameEvent[]): boolean => ev.some(e => e.t === 'error');
+const W = (...ps: number[]) => ps.map((power, i) => ({ id: `w${i + 1}`, power }));
+
+describe('D-0549: the tile plan', () => {
+  it('fills the tiles in grid order, a WP a tile, the last part-worked, and idles the rest', () => {
+    const s = game(), b = s.base.buildings['Work Yard']!;
+    b.tiles = ['wood', 'wood', 'wood', 'wood'];
+    const p = planTiles(s, b, { goods: b.tiles, workers: W(1.5, 0.9), eff: 1 });
+    expect(p.tiles.map(r => r.state)).toEqual(['worked', 'worked', 'part', 'idle']);
+    expect(p.tiles.map(r => r.share)).toEqual([1, 1, expect.closeTo(0.4, 9), 0]);
+    expect(p.used).toBeCloseTo(2.4); expect(p.unused).toBeCloseTo(0); expect(p.idle).toBe(1);
+    expect(p.tiles[1]!.workers).toEqual(['w1', 'w2']); // the first worker's 1.5 ends half way through tile 2
+    expect(p.made.wood).toBeCloseTo(2.4 / unitWork('wood'));
+  });
+  it('caps the work at the tiles: Base WP = min(the workers\' work, the tiles)', () => {
+    const s = game(), b = s.base.buildings['Work Yard']!;
+    const p = planTiles(s, b, { goods: b.tiles, workers: W(4.2), eff: 1.3 });
+    expect(p.used).toBeCloseTo(3); expect(p.unused).toBeCloseTo(1.2);
+    expect(p.made.wood).toBeCloseTo((3 * 1.3) / unitWork('wood')); // yield = share x the good's units a WP x Effectiveness
+  });
+  it('skips a tile at its make-until target, an empty one costs nothing, and the work moves on', () => {
+    const s = game({ water: 10, wood: 0 }), b = s.base.buildings['Work Yard']!;
+    b.nodes['yield:water'] = 1;
+    b.tiles = ['water', null, 'water', 'wood', 'wood'];
+    b.targets = { water: 10.5 };
+    const p = planTiles(s, b, { goods: b.tiles, workers: W(2), eff: 1 });
+    expect(p.tiles.map(r => r.state)).toEqual(['target', 'empty', 'skip', 'worked', 'part']);
+    expect(p.tiles[0]!.share).toBeCloseTo(0.5 * unitWork('water')); // half a unit to the target
+    expect(p.tiles[2]!.why).toBe('target');
+    expect(p.used).toBeCloseTo(2);
+    expect(p.made.water).toBeCloseTo(0.5);
+  });
+  it('shares inputs in grid order: a tile runs out part way and the next one with none is skipped', () => {
+    const s = game({ grain: 0.3, water: 10 }), b = s.base.buildings.Kitchen!; // gruel eats grain and water; bread eats grain
+    b.tiles = ['gruel', 'bread', 'juice'];
+    s.stock.fruit = 5;
+    const p = planTiles(s, b, { goods: b.tiles, workers: W(3), eff: 1 });
+    const g = p.tiles[0]!, y = tileYield(b, 'gruel', 1);
+    expect(g.state).toBe('part'); expect(g.needs).toEqual(['grain']);
+    expect(g.share).toBeCloseTo(0.3 / y); expect(g.units).toBeCloseTo(0.3);
+    expect(p.tiles[1]).toMatchObject({ state: 'skip', why: 'input', needs: ['grain'] });
+    expect(p.tiles[2]!.state).toBe('worked'); // the work moved on to the juice station
+    expect(p.drawn.grain).toBeCloseTo(0.3);
+  });
+  it('rests a food tile in a halt week (winter); the work moves on to a tile that is not food', () => {
+    const s = game(), b = makeBuilding('Farm', 21);
+    b.nodes['yield:flax'] = 1;
+    s.base.buildings.Farm = b;
+    b.tiles = ['vegetables', 'flax', 'vegetables'];
+    s.week = 9; // weeks 9 to 11: the first winter (P.calendar)
+    const p = planTiles(s, b, { goods: b.tiles, workers: W(2), eff: 1 });
+    expect(p.tiles.map(r => r.why ?? r.state)).toEqual(['winter', 'worked', 'winter']);
+    expect(p.used).toBeCloseTo(1);
+    s.week = 5;
+    expect(planTiles(s, b, { goods: b.tiles, workers: W(2), eff: 1 }).tiles.map(r => r.state)).toEqual(['worked', 'worked', 'idle']);
+  });
+  it('is the plan the week makes: runHomeWork stores it and its units are the goods made', () => {
+    const s = game({ wood: 0 }), b = s.base.buildings['Work Yard']!;
+    b.jobs[0]!.workers = [s.roster.mercs[0]!.id];
+    for (const x of Object.values(s.base.buildings)) if (x !== b) for (const j of x.jobs) j.workers = [];
+    runHomeWork(s, [], []);
+    const p = s.base.wp['Work Yard']!.tiles!;
+    expect(s.base.wp['Work Yard']!.base).toBeCloseTo(p.used);
+    expect(s.base.made['Work Yard']!.wood).toBeCloseTo(p.made.wood!);
+    expect(s.base.flows.wood!.made).toBeCloseTo(p.made.wood!);
+  });
+  it('shows the projected plan in both UIs (tileView): captions, statuses and the next tile\'s price', () => {
+    const s = game(), v = tileView(s, 'Work Yard')!;
+    expect(v.cells).toHaveLength(3);
+    expect(v.price).toBe(P.base.tile.gold);
+    expect(v.next).toBe('wood');
+    expect(v.cells.every(c => typeof c.status === 'string' && c.tip.length === 2)).toBe(true);
+  });
+});
+
+describe('D-0549: prices, paint and buyTile', () => {
+  it('a tile costs 20 g x 1.25 a tile bought (compounding); a worker slot copy x1.5 a copy', () => {
+    const s = game(), b = s.base.buildings['Work Yard']!;
+    const prices: number[] = [];
+    for (let k = 0; k < 4; k++) { prices.push(tilePrice(b)); expect(failed(run(s, { t: 'buyTile', building: 'Work Yard' }))).toBe(false); }
+    expect(prices).toEqual([0, 1, 2, 3].map(k => Math.round(P.base.tile.gold * Math.pow(P.base.tile.growth, k))));
+    expect(tileTotals(s)).toEqual({ tiles: 4, gold: prices.reduce((a, x) => a + x, 0) });
+    expect(s.gold).toBe(1000 - prices.reduce((a, x) => a + x, 0));
+    const slot = treeOf('Work Yard').find(n => n.kind === 'slot')!;
+    const c0 = nodeCost('Work Yard', slot, 0), c1 = nodeCost('Work Yard', slot, 1), c2 = nodeCost('Work Yard', slot, 2);
+    expect(c1.gold / c0.gold).toBeCloseTo(P.base.slotCopyGrowth, 1);
+    expect(c2.gold / c0.gold).toBeCloseTo(P.base.slotCopyGrowth ** 2, 1);
+  });
+  it('a bought tile copies the last painted tile\'s good; short of gold it is refused', () => {
+    const s = game(), b = s.base.buildings['Work Yard']!;
+    b.nodes['yield:water'] = 1;
+    b.tiles = ['wood', 'water', null];
+    run(s, { t: 'buyTile', building: 'Work Yard' });
+    expect(b.tiles).toEqual(['wood', 'water', null, 'water']);
+    s.gold = 1;
+    expect(failed(run(s, { t: 'buyTile', building: 'Work Yard' }))).toBe(true);
+    expect(failed(run(s, { t: 'buyTile', building: 'Library' }))).toBe(true); // not production: no tiles
+  });
+  it('the card lists the buy (tb) only with the gold; paint is free, outside choices, plan phase only', () => {
+    const s = game();
+    s.screen = { name: 'building', id: 'Work Yard' };
+    expect(choices(s).some(c => c.id === 'tb')).toBe(true);
+    const r = step(s, { t: 'paint', building: 'Work Yard', tile: 2, good: null });
+    expect(r.events.some(e => e.t === 'error')).toBe(false);
+    expect(r.state.base.buildings['Work Yard']!.tiles).toEqual(['wood', 'wood', null]);
+    expect(r.state.gold).toBe(s.gold);
+    s.gold = 0;
+    expect(choices(s).some(c => c.id === 'tb')).toBe(false);
+    const t = { ...s, phase: 'report' as const };
+    expect(failed(run(t, { t: 'paint', building: 'Work Yard', tile: 0, good: 'wood' }))).toBe(true);
+  });
+});
+
+describe('D-0549: the Auto planner (lowest stock first until the target)', () => {
+  it('paints each tile the work reaches with the good lowest in stock, counting what the tiles before it make', () => {
+    const s = game({ wood: 3, water: 1 }), b = s.base.buildings['Work Yard']!;
+    b.nodes['yield:water'] = 1;
+    b.tiles = ['wood', 'wood', 'wood', 'wood', 'wood'];
+    b.targets = { water: 2.5 };
+    const { tiles, reach } = autoPaint(s, b, { workers: W(3.5), eff: 1 });
+    // water 1 < wood 3: water (to 2); water 2 < 3: water (to 2.5, its target, half a tile); then wood
+    expect(tiles).toEqual(['water', 'water', 'wood', 'wood', 'wood']);
+    expect(reach).toBe(4);
+    expect(autoPaint(s, b, { workers: W(3.5), eff: 1, goods: ['wood'] }).tiles).toEqual(['wood', 'wood', 'wood', 'wood', 'wood']);
+  });
+});

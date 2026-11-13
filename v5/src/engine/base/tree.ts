@@ -170,9 +170,10 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
     case 'tier': return priced(c.tierStep![n.tier - 1]!, n.tier, 1, pr.tierStep[n.tier - 1]!);
     case 'slot': case 'room': {
       const t = Math.max(copyTier(n, copies), buildTier(building));
-      const step = n.kind === 'slot' ? P.base.slotCopyStep : P.base.roomCopyStep;
+      // D-0549: a slot copy's price compounds (× slotCopyGrowth a copy); a room or cell copy keeps balance.md's linear +roomCopyStep
+      const mult = n.kind === 'slot' ? Math.pow(P.base.slotCopyGrowth, copies) : 1 + P.base.roomCopyStep * copies;
       // D-0455: a slot of an unlimited Job (max null) is an unlimited upgrade: goods and gold, no Prestige ("prestige is ultimately LIMITED")
-      return priced(c.slot![t - 1]!, t, 1 + step * copies, n.kind === 'slot' && n.max == null ? 0 : pr.slotBase + copies);
+      return priced(c.slot![t - 1]!, t, mult, n.kind === 'slot' && n.max == null ? 0 : pr.slotBase + copies);
     }
     default: {
       const cost = priced(c.other![n.tier - 1]!, n.tier, 1, pr.otherNode[n.tier - 1]!);

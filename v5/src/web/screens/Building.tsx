@@ -2,20 +2,21 @@
 // revamped"): a game sheet around ONE number. The head: Back, the name, the step Pips (the four step pictures on hover), the
 // Prestige in use chip (its Drawer holds Disable and Enable), 🌳 Upgrades (Research) and ⋯ (the theme, Rest). The hero: the current
 // step's art and the key number from buildingKey on a Gauge (last week, this week's projection as the ghost, so a worker added moves
-// it at once), the goods it makes, its toggles and its relic socket. Then the workers (JobSlots), the production checklist (tick,
-// stock against its make-until target), the War Room's Hunt for toggles, and the Captives' Yard's pens or the Training Pit's lessons.
+// it at once), the goods it makes, its toggles and its relic socket. Then the workers (JobSlots), a production building's tiles and
+// its crop cards (D-0549, Tiles.tsx), the War Room's Hunt for toggles, and the Captives' Yard's pens or the Training Pit's lessons.
 // Display only: every press is a listed choice (or the outside-choice theme and makeUntil commands); every number is the engine's.
 
 import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
-import { PIT, RESOURCE_GLYPH, YARD, activeNodes, assignAdd, figText, workNote, activeTier, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, unlockedGoods } from '../../engine/index';
+import { PIT, RESOURCE_GLYPH, YARD, activeNodes, assignAdd, figText, workNote, activeTier, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf } from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
-import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Panel, Pips, Popover, PortraitCard, ScreenHead, Slot, Stepper, Toggle, num, signed, tip } from '../kit';
+import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Panel, Pips, Popover, PortraitCard, ScreenHead, Slot, Toggle, num, signed, tip } from '../kit';
 import { JobSlots } from './JobSlots';
+import { CropCards, TileGrid } from './Tiles';
 import { RelicSocket, Rest } from './parts';
 import type { ScreenProps } from './props';
 import './building.css';
@@ -68,7 +69,7 @@ function KeyNumber({ s, name, cs }: { s: GameState; name: string; cs: Choice[] }
         ? <Gauge size="lg" tone="morale" value={k.value} max={Math.max(1, k.slots)} tip={k.tip} />
         : <Gauge size="lg" tone={tone} value={last} ghost={value} max={keyMax(value, last)} tip={k.tip} />}
       {k.kind !== 'housing' && k.kind !== 'none' && (
-        <div className="bs-work" data-testid="work-line" {...tip(['Work a week', k.workText, ...k.parts.slice(0, 6).map(p => `${p.kind === 'base' ? '+' + figText(p.value) : p.label === 'Prestige short' ? '×' + p.value.toFixed(2) : '+' + Math.round(p.value * 100) + '%'} ${p.label} (${p.source})`)])}>
+        <div className="bs-work" data-testid="work-line" {...tip(['Work a week', k.workText, ...k.parts.slice(0, 6).map(p => `${p.kind === 'base' ? (p.value < 0 ? '−' + figText(-p.value) : '+' + figText(p.value)) : p.label === 'Prestige short' ? '×' + p.value.toFixed(2) : '+' + Math.round(p.value * 100) + '%'} ${p.label} (${p.source})`)])}>
           <span aria-hidden="true">{RESOURCE_GLYPH.work}</span><b>{figText(k.wp)}</b><span className="bs-wsplit">base {figText(k.base)} × {k.effMult.toFixed(2)}</span>
           {Math.abs(k.wp - k.lastWp) > 0.005 && <span className={`bs-d ${k.wp > k.lastWp ? 'up' : 'down'}`} {...tip(['Against last week', `${figText(k.lastWp)} → ${figText(k.wp)}`])}>{k.wp > k.lastWp ? '+' : '−'}{figText(Math.abs(k.wp - k.lastWp))}</span>}
         </div>
@@ -90,34 +91,6 @@ function Toggles({ name, cs, send }: { name: string; cs: Choice[]; send: Send })
     const icon = n?.consumes?.length ? goodGlyph(n.consumes[0]!) : '⚙️';
     return <Toggle key={c.id} on={!cmd.on} icon={icon} c={c} send={send} tip={[n?.label ?? cmd.toggle, n?.consumes?.length ? `uses ${n.consumes.join(' or ')}` : null, c.label]} />;
   })}</span>;
-}
-
-/** The make-until rule (D-0324), in the stock gauge's tip. */
-const MAKE_RULE = 'Makes the lowest-stock ticked good below its target until the week\'s work is spent; with no target, as stock allows.';
-
-/** One production row: the tick Toggle, the stock Gauge with the target tick, the target Stepper (+ is mk<n>, the number opens makeUntil) and × (mk<n>x). */
-function GoodRow({ s, b, g, cs, send, blocked }: { s: GameState; b: BuildingState; g: string; cs: Choice[]; send: Send; blocked?: BuildingKey['blocked'][number] }) {
-  const tick = findChoice(cs, 'tick', x => x.good === g), on = b.ticks.includes(g);
-  const up = findChoice(cs, 'makeUntil', x => x.good === g && x.n != null), clear = findChoice(cs, 'makeUntil', x => x.good === g && x.n == null);
-  const stock = s.stock[g] ?? 0, target = b.targets?.[g];
-  const edit = (v: number): void => { if (v >= 0) send({ id: 'makeUntil', label: `Make ${g} until ${v}`, cmd: { t: 'makeUntil', building: b.name, good: g, n: v } }); };
-  return (
-    <div className={`bs-good${on ? '' : ' off'}`} data-testid="good-row" data-good={g}>
-      <Toggle on={on} icon={goodGlyph(g)} c={tick} send={send} tip={[g, on ? 'Made here: tap to stop' : 'Not made: tap to make']} />
-      <Gauge size="md" tone="ok" value={stock} max={Math.max(1, stock, target ?? 0) * 1.25} target={target} label={num(stock)}
-        tip={[g, `stock ${num(stock)}`, target != null ? `make until ${num(target)}` : 'no target', blocked ? blockedLine(blocked) : null, MAKE_RULE]} />
-      {blocked && <span className="bs-need" data-testid="good-blocked" {...tip(['Out of inputs', blockedLine(blocked)])}><Badge kind="warn" tip={['Out of inputs', blockedLine(blocked)]} /><span className="bs-needic" aria-hidden="true">{blocked.icons.join('')}</span></span>}
-      {on && <span className="bs-target"><Stepper value={target ?? '–'} plusC={up} send={send} onEdit={edit} tip={['Make until', target != null ? num(target) : 'no target', 'Tap the number to type one']} /></span>}
-      {clear && <button type="button" className="bs-x" aria-label={`Clear the ${g} target`} {...tip([clear.label], { named: true })} onClick={() => send(clear)}>×</button>}
-    </div>
-  );
-}
-
-function Production({ s, b, cs, send }: { s: GameState; b: BuildingState; cs: Choice[]; send: Send }) {
-  const goods = unlockedGoods(s, b);
-  if (!goods.length || !cs.some(c => c.cmd.t === 'tick')) return null;
-  const blocked = buildingKey(s, b.name).blocked;
-  return <Panel className="bs-prod" testid="production">{goods.map(g => <GoodRow key={g} s={s} b={b} g={g} cs={cs} send={send} blocked={blocked.find(x => x.good === g)} />)}</Panel>;
 }
 
 /** The War Room's Hunt for: a Toggle per reward kind (the tg choices), then with goods on, a Toggle per wanted good. */
@@ -183,7 +156,7 @@ function Theme({ s, name, send }: { s: GameState; name: string; send: Send }) {
 
 /** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Smithy's Forge, the Yard's Pens); the rest go to ⋯. */
 const SHOWN = ['back', 'research', 'forge', 'pens'];
-const HANDLED = ['buy', 'toggle', 'tick', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson'];
+const HANDLED = ['buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson'];
 
 /** ⋯: the theme (with the AI on) and every listed choice the sheet draws nowhere else (Rest). */
 function Menu({ s, name, cs, send, aiOn }: { s: GameState; name: string; cs: Choice[]; send: Send; aiOn: boolean }) {
@@ -291,7 +264,8 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
       </div>
       <div className="bs-body">
         {b.jobs.length > 0 && <Panel className="bs-workers" testid="workers"><JobSlots s={s} b={b} cs={cs} send={send} /></Panel>}
-        <Production s={s} b={b} cs={cs} send={send} />
+        {b.tiles.length > 0 && <TileGrid s={s} b={b} cs={cs} send={send} />}
+        {b.tiles.length > 0 && <CropCards s={s} b={b} cs={cs} send={send} />}
         <HuntFor s={s} cs={cs} send={send} />
         <Captives s={s} name={name} cs={cs} send={send} />
       </div>

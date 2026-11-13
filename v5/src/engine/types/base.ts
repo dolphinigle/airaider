@@ -36,7 +36,8 @@ export interface BuildingState {
   nodes: Record<string, number>; // upgrade-tree nodes bought → copies (node ids: base agent's, from the card and research.json trees)
   jobs: JobState[];
   toggles: Record<string, boolean>; // owned toggles (by toggle name) → on/off; a need or dread good is a toggle too (D-0300)
-  ticks: string[];         // production checklist: the goods it may make (D-0300); lowest stock first (makeBuilding ticks the base goods)
+  tiles: (string | null)[]; // D-0549: a production building's tiles in grid order, each painted with one good (a workshop's: a station running one recipe) or empty (null); [] for every other building
+  auto?: boolean;          // D-0549: the Auto switch (once the Auto tiles research is bought): the planner paints the tiles itself, lowest stock first until the make-until target (tiles.ts autoPaint)
   targets?: Record<string, number>; // D-0324: make-until targets by good; a ticked good at or over its target is not made (absent: none)
   boosts?: Record<string, number>;  // D-0453: output boosts bought here, by good → copies (endless, gold only; absent: none); tree.ts boostFactor
   goldLevels?: number;     // D-0491: gold-branch levels bought here (a building that is neither production nor housing; gold only; absent: none); rules.ts buildingMods
@@ -82,8 +83,33 @@ export interface Lesson { student: string; trainer: string; skill: string; targe
  * building mod or the Prestige-short dimming (kind 'eff'). An 'eff' value is the amount a mod adds to the multiplier (+0.15); the dimming is
  * the factor itself (0.8). `source` says where it comes from, in game words. */
 export interface WpPart { label: string; kind: 'base' | 'eff'; value: number; source: string }
-/** A building's work points: wp = base × eff (D-0492); `work` is the workers' share of base (Σ W × (1 + worker mods)); `parts` lists base then eff. */
-export interface Wp { base: number; eff: number; wp: number; work: number; parts: WpPart[] }
+/** A building's work points: wp = base × eff (D-0492); `work` is the workers' share of base (Σ W × (1 + worker mods)); `parts` lists base then eff.
+ * D-0549: a production building's base is the workers' work its tiles use (`tiles.used`); `tiles` is the plan that used it. */
+export interface Wp { base: number; eff: number; wp: number; work: number; parts: WpPart[]; tiles?: TilePlan }
+
+/** D-0549: one tile's week. `share`: the base WP spent on it (0 to 1); `units`: the good made; `workers`: whose work fills it (unit ids, grid order). */
+export type TileState = 'empty' | 'worked' | 'part' | 'target' | 'idle' | 'skip';
+export interface TileRow {
+  good: string | null;
+  state: TileState;        // worked: a full WP; part: the last tile part-worked (the work ran out, or an input: `needs`); target: stopped at its make-until target; idle: no hands left; skip: cannot work, its WP moves on (`why`)
+  why?: 'winter' | 'target' | 'input' | 'locked'; // skip: a food tile in a halt week, the good at its target, inputs short (`needs`), the good not made here now
+  needs?: string[];        // skip 'input': the inputs short; part: the inputs that ran out on it
+  share: number;
+  units: number;
+  recipe: string[];        // the inputs it draws, one unit each a unit made ([] for a gathered good)
+  workers: string[];
+}
+/** D-0549: a production building's tile plan for a week (tiles.ts planTiles): the one plan the week, both UIs and the auto-player read. */
+export interface TilePlan {
+  tiles: TileRow[];
+  raw: number;             // the workers' base WP (Σ W × (1 + worker mods))
+  used: number;            // the base WP the tiles took: the building's Base WP
+  unused: number;          // raw − used: work no tile could take (no tile, or every tile left skipped)
+  idle: number;            // tiles left with no hands
+  made: Record<string, number>;  // units made a good
+  drawn: Record<string, number>; // inputs drawn
+  auto: boolean;           // painted by the Auto planner this week
+}
 
 export interface BaseState {
   buildings: Record<string, BuildingState>; // built buildings by name
@@ -125,7 +151,8 @@ export type BaseCommand =
   | { t: 'research'; building: string }                       // Prestige only; unlocks Build (D-0307)
   | { t: 'disable'; entry: string } | { t: 'enable'; entry: string } // D-0307
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300
-  | { t: 'tick'; building: string; good: string; on: boolean }     // production checklist (D-0300)
+  | { t: 'paint'; building: string; tile: number; good: string | null } // D-0549: paint a tile (0-based) with a good, or empty it (null); free in the plan phase, outside choices (any tile, any good: checked by base)
+  | { t: 'buyTile'; building: string }                          // D-0549: one more tile, gold only, copying the last tile's good
   | { t: 'makeUntil'; building: string; good: string; n: number | null } // D-0324: make until n in stock (null clears); any n: outside choices
   | { t: 'place'; building: string; plot: number }               // D-0317, the designer 2026-11-09: a building to a base plot (swaps with the one there); any plot: outside choices
   | { t: 'assign'; unit: string; building: string; job: number }   // Job board (D-0320); job = index into JOBS[building]

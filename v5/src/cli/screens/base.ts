@@ -8,7 +8,7 @@ import {
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, previewWeek, stockView, fitLines, NEED_OF, unmetMercs,
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
-  choices, buildingTree, basePlots,
+  choices, buildingTree, basePlots, tileView,
   assignAdd, buildingKey, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
@@ -102,6 +102,28 @@ const JOBS_BOARD: Render = s => {
   return out;
 };
 
+/**
+ * D-0549: the tile grid (index, good, fill bar, share, status, whose work) and the production summary (the GUI's crop cards), from
+ * tileView (this week's projected plan). Paint and buy: the free `tile` command and the listed tb choice.
+ */
+function tileLines(s: GameState, b: BuildingState, cs: Choice[]): string[] {
+  const v = tileView(s, b.name);
+  if (!v) return [];
+  const w = Math.max(5, ...v.cells.map(c => (c.good ?? '').length)), bar = (x: number): string => '█'.repeat(Math.round(x * 10)) + '░'.repeat(10 - Math.round(x * 10));
+  const out = [`  Tiles (Manual): work ${r1(v.used)} of ${v.cells.length} tiles (the workers have ${r1(v.raw)})`];
+  for (const c of v.cells) out.push(`    ${String(c.index + 1).padStart(2)} ${(c.good ?? '(empty)').padEnd(w)} ${c.good ? bar(c.share) : '          '} ${c.status}${c.workers.length ? ` [${c.workers.map(id => unitName(s, id)).join(', ')}]` : ''}`);
+  const tb = cs.find(c => c.cmd.t === 'buyTile');
+  out.push(`    + tile ${v.cells.length + 1}: ${v.price} g, starts as ${v.next ?? 'empty'}${tb ? ` [${tb.id}]` : ' (short of gold)'}`);
+  if (v.warns.length) out.push(`  ${v.warns.join(' · ')}`);
+  out.push('  Production this week:');
+  for (const g of v.goods) {
+    const ins = g.inputs.length ? ` · eats ${g.inputs.map(x => `${x.good} ${r1(x.have)}`).join(', ')}` : '';
+    out.push(`    ${g.good}: ${g.tiles} tile${g.tiles === 1 ? '' : 's'} (+${r1(g.perTile)} a full tile) · +${r1(g.units)} this week · stock ${r1(g.stock)}${g.target != null ? `/${g.target}` : ' (no target)'}${ins}`);
+  }
+  out.push(`  Paint: tile "${b.name}" <n|a-b|all> <good|none> · target "${b.name}" <good> <n|off> (mk<n> raises one by a step)`);
+  return out;
+}
+
 const BUILDING: Render = s => {
   const b = s.base.buildings[s.screen.id ?? ''], def = BUILDINGS[s.screen.id ?? ''];
   if (!b || !def) return [`${s.screen.id}: not built`];
@@ -120,11 +142,7 @@ const BUILDING: Render = s => {
   const adds = cs.filter(c => c.cmd.t === 'assign' && c.cmd.building === b.name && c.cmd.job === (JOBS[b.name]!.findIndex(j => j.kind === 'worker'))).slice(0, 3).map(c => ({ c, p: c.preview as { wp?: number; from?: number; to?: number } }));
   if (adds.length && adds[0]!.p.to != null) out.push(`  A free worker adds: ${adds.map(({ c, p }) => `${unitName(s, (c.cmd as { unit: string }).unit)} +${r1(p.wp ?? 0)} (work ${r1(p.from ?? 0)} → ${r1(p.to ?? 0)}) [${c.id}]`).join(' · ')}`);
   if (!b.jobs.length) out.push('  No Job: it runs on its effectiveness alone.');
-  if (unlockedGoods(s, b).length && ['Gatherers', 'Workshops'].includes(def.category)) {
-    // D-0324: a ticked good with a target is made only below it ("wood 23/100")
-    out.push(`  Makes (ticked, below target, lowest stock first): ${unlockedGoods(s, b).map(g => `${b.ticks.includes(g) ? '[x]' : '[ ]'} ${g} ${r1(s.stock[g] ?? 0)}${b.targets?.[g] != null ? `/${b.targets[g]}` : ''}`).join(' · ')}`);
-    out.push(`  Set any target: target "${b.name}" <good> <n|off> (mk<n> raises one by a step)`);
-  }
+  out.push(...tileLines(s, b, cs));
   const toggles = treeOf(b.name).filter(n => n.kind === 'toggle' && act[n.id]);
   if (toggles.length) out.push(`  Toggles: ${toggles.map(n => `${n.label} ${b.toggles[n.id] !== false ? 'ON' : 'off'}${n.consumes ? ` (${n.consumes.join('/')})` : ''}`).join(' · ')}`);
   const slot = { kind: 'building', building: b.name } as const;

@@ -122,8 +122,8 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     const s = rich();
     build(s, 'Smithy');
     expect(s.base.buildings.Smithy!.jobs[0]!.slots).toBe(1);
-    expect(s.base.buildings.Smithy!.ticks).toEqual([]);
-    expect(s.base.buildings.Farm!.ticks).toEqual(['vegetables']);
+    expect(s.base.buildings.Smithy!.tiles).toEqual([null, null, null]); // D-0549: P.base.tile.start tiles, painted with its starting goods
+    expect(s.base.buildings.Farm!.tiles).toEqual(['vegetables', 'vegetables', 'vegetables']);
     const ys = treeOf('Farm').filter(n => n.kind === 'yield');
     expect(ys.map(n => [n.good, n.tier])).toEqual([['flax', 1], ['grain', 2], ['fruit', 2], ['flowers', 2]]);
   });
@@ -194,6 +194,7 @@ describe('work and production (B9–B14, B28)', () => {
     const s = rich(), [a, b] = s.roster.mercs.map(m => plain(m, { Nature: 5 }));
     a!.traits.push({ kind: 'personality', name: 'Diligent' });
     a!.attrs.INT = 130; // Nature's attribute: D-0325, level 5 works at 5 × 1.15 = 5.75, × 1.03 for INT's own 1% a point (D-0334)
+    s.base.buildings.Farm!.tiles = Array(8).fill('vegetables'); // D-0549: tiles enough for all the work
     run(s, { t: 'buy', building: 'Farm', node: 'slot0' });
     run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
     run(s, { t: 'assign', unit: b!.id, building: 'Farm', job: 0 });
@@ -211,32 +212,35 @@ describe('work and production (B9–B14, B28)', () => {
     week(s);
     expect(s.base.output.Farm).toBeGreaterThan(0);
   });
-  it('B11: only ticked goods, always the lowest stock first, until the WP is spent', () => {
-    const s = rich(), m = plain(s.roster.mercs[0]!, { Athletics: 9 });
+  it('B11, D-0549: the work fills the tiles in grid order, a WP a tile; a tile with no hands idles', () => {
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Athletics: 9 }), wy = s.base.buildings['Work Yard']!;
     s.stock.water = P.base.seedUnits; // a raw gatherable's yield takes a seed (B13)
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
     run(s, { t: 'assign', unit: m.id, building: 'Work Yard', job: 0 });
+    run(s, { t: 'paint', building: 'Work Yard', tile: 0, good: 'water' });
+    run(s, { t: 'paint', building: 'Work Yard', tile: 1, good: 'wood' });
+    run(s, { t: 'paint', building: 'Work Yard', tile: 2, good: 'water' });
     s.stock.water = 0;
-    const wood0 = s.stock.wood!;
-    week(s); // wood is far higher: everything goes to water
-    expect(s.base.flows.water!.made).toBeCloseTo(s.base.output['Work Yard']! / unitWork('water'));
-    expect(s.base.flows.wood?.made ?? 0).toBe(0);
-    expect(s.stock.wood).toBeCloseTo(wood0 - s.base.flows.wood!.used); // only the Hygiene ration took wood (D-0451)
-    s.stock.wood = 0; s.stock.water = 0;
-    week(s); // equal stocks: they alternate, so both end near half
-    expect(Math.abs(s.base.flows.water!.made - s.base.flows.wood!.made)).toBeLessThanOrEqual(1.0001);
-    run(s, { t: 'tick', building: 'Work Yard', good: 'water', on: false });
+    week(s); // W 3.8 fills all three tiles (3 WP), the rest is unused: water 2 tiles, wood 1
+    const out = s.base.output['Work Yard']!;
+    expect(s.base.wp['Work Yard']!.base).toBeCloseTo(3);
+    expect(s.base.flows.water!.made).toBeCloseTo((2 * out) / 3 / unitWork('water'));
+    expect(s.base.flows.wood!.made).toBeCloseTo(out / 3 / unitWork('wood'));
+    wy.tiles = ['wood', null, 'wood'];
     week(s);
-    expect(s.base.flows.water?.made ?? 0).toBe(0);
+    expect(s.base.flows.water?.made ?? 0).toBe(0); // no water tile, no water
+    expect(refused(s, { t: 'paint', building: 'Work Yard', tile: 3, good: 'wood' })).toBe(true); // tiles 1 to 3
+    expect(refused(s, { t: 'paint', building: 'Work Yard', tile: 0, good: 'iron' })).toBe(true); // not made here
   });
-  it('D-0324: make-until targets: a ticked good at its target is not made; below it, lowest stock first; no target works as before', () => {
-    const s = rich(), m = plain(s.roster.mercs[0]!, { Athletics: 9 });
+  it('D-0324, D-0549: a tile whose good is at its target is skipped and its work moves on', () => {
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Athletics: 9 }), wy = s.base.buildings['Work Yard']!;
     s.stock.water = P.base.seedUnits;
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
     run(s, { t: 'assign', unit: m.id, building: 'Work Yard', job: 0 });
+    wy.tiles = ['water', 'water', 'wood', 'wood', 'wood'];
     s.stock.wood = 0; s.stock.water = 0;
     run(s, { t: 'makeUntil', building: 'Work Yard', good: 'water', n: 1 });
-    week(s); // water stops at 1; the rest of the week goes to wood (no target); then the Drink ration takes some (D-0451)
+    week(s); // water stops at 1; the rest of the work goes to the wood tiles (no target); then the Drink ration takes some (D-0451)
     expect(s.base.flows.water!.made).toBeCloseTo(1);
     expect(s.base.flows.wood!.made).toBeCloseTo((s.base.output['Work Yard']! - unitWork('water')) / unitWork('wood'));
     run(s, { t: 'makeUntil', building: 'Work Yard', good: 'wood', n: Math.floor(s.stock.wood!) });
@@ -248,18 +252,14 @@ describe('work and production (B9–B14, B28)', () => {
     week(s); // cleared: wood is made again, water still held at its target
     expect(s.base.flows.wood!.made).toBeGreaterThan(0);
     expect(s.base.flows.water?.made ?? 0).toBeCloseTo(0);
-    // setting a target ticks the good; a good the building can't make, or a negative number, is refused
-    run(s, { t: 'tick', building: 'Work Yard', good: 'water', on: false });
-    run(s, { t: 'makeUntil', building: 'Work Yard', good: 'water', n: 50 });
-    expect(s.base.buildings['Work Yard']!.ticks).toContain('water');
     expect(refused(s, { t: 'makeUntil', building: 'Work Yard', good: 'iron', n: 5 })).toBe(true);
     expect(refused(s, { t: 'makeUntil', building: 'Work Yard', good: 'wood', n: -1 })).toBe(true);
   });
-  it('D-0324: the Building card lists "make until" (raise a step) on each ticked good and "clear" once a target is set', () => {
+  it('D-0324: the Building card lists "make until" (raise a step) on each good it makes and "clear" once a target is set', () => {
     const s = rich();
     s.screen = { name: 'building', id: 'Work Yard' };
     const mk = baseChoices(s).filter(c => c.cmd.t === 'makeUntil');
-    expect(mk.length).toBe(s.base.buildings['Work Yard']!.ticks.length);
+    expect(mk.length).toBe(1); // wood (water is a yield not bought)
     const wood = mk.find(c => (c.cmd as { good: string }).good === 'wood')!;
     expect((wood.cmd as { n: number }).n).toBeGreaterThan(s.stock.wood!);
     run(s, wood.cmd as BaseCommand);

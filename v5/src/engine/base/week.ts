@@ -4,7 +4,7 @@
 
 import { P } from '../params';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
-import type { BuildingState, GameEvent, GameState, Merc, PrestigeDetail, WorkLine, Wp } from '../types';
+import type { BuildingState, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
 import { allUnits, round1 } from '../util';
 import { traitMorale, traitPrestige } from '../roster';
 import { drainMult, needFree, outputMult, surgeonMult } from '../events/read';
@@ -17,6 +17,7 @@ import {
 } from './rules';
 import { TRAINING, lessonLines } from './training';
 import { buildingWp, outputToggles, servicePoints, staffOf, wpCtx } from './wp';
+import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
 import { NEED_OF, WORK_ORDER, boostFactor, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
@@ -29,11 +30,7 @@ const flow = (s: GameState, g: string, key: 'made' | 'used' | 'drawn', n: number
   if (key === 'drawn') { f.drawn = (f.drawn ?? 0) + n; f.used += n; } else f[key] += n;
 };
 
-/** The goods a production building may make now: its starting goods plus its active yield upgrades (D-0303). */
-export function unlockedGoods(s: GameState, b: BuildingState, act = activeNodes(s, b)): string[] {
-  const def = BUILDINGS[b.name]!;
-  return [...def.base.goods, ...treeOf(b.name).filter(n => n.kind === 'yield' && act[n.id]).map(n => n.good!)];
-}
+export { unlockedGoods };
 // ------------------------------------------------------------ step 3: home work
 
 /**
@@ -74,8 +71,8 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
     const w = buildingWp(s, name, { ctx, act, staff: st, run }), out = w.wp; // D-0492: the one function for the building's work points
     s.base.wp[name] = w;
     s.base.output[name] = out;
-    // D-0406: an Output event scales the goods a production building makes, never its work output (work output is exempt)
-    const { made, plain, more, starved } = isProduction(name) && out > 0 ? produce(s, b, act, out * outputMult(s, name)) : { made: {}, plain: {}, more: {}, starved: {} };
+    // D-0549: the tile plan buildingWp ran (D-0406's Output event is in its units, never in the work output) is the week's making
+    const { made, plain, more, starved } = isProduction(name) && w.tiles ? applyTiles(s, b, w.tiles) : { made: {}, plain: {}, more: {}, starved: {} };
     if (Object.keys(made).length) s.base.made[name] = made; // D-0453: the boosts' payback reads last week's making per building
     if (Object.keys(plain).length) s.base.madePlain[name] = plain; // ... and the units its WP made before the boosts
     if (Object.keys(more).length) s.base.madeMore[name] = more; // ... capped where the target or inputs, not WP, bound it
@@ -98,61 +95,32 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
 }
 
 /**
- * D-0300, D-0302, D-0324: lowest stock first among the ticked, unlocked goods below their make-until target (a good with no
- * target always counts), again and again until the week's WP is spent; a unit costs its own work and consumes its recipe's
- * inputs; the last step is fractional and stops at the target; a good whose inputs are short is skipped; among recipes, the
- * first with inputs in stock is used (base.md Open details "Production picks"). D-0453: the WP are handed out exactly as an
- * unboosted building would (each good at its plain unit work), so every good's share stays; then each boosted good's units from
- * those WP (`plain`) grow by its boostFactor, capped at its target's room and at the units its recipe's inputs left in stock cover
- * (inputs per unit unchanged), so only that good's units at that building scale; the WP (E, events' outputMult) and the other
- * goods are untouched. `more`: for each good made, the most extra units the building could have made of it with more output (the
- * boosts' payback caps its gain there): 0 when its target or short inputs stopped it (or WP were left over), else its target's
- * room and the units its inputs in stock cover; absent: unbounded. `starved`: each good skipped for short inputs, with the inputs
- * short at that step in its recipe with the fewest short.
+ * D-0549: make what the week's tile plan says (tiles.ts planTiles, run against this stock by buildingWp): each tile's units in, its
+ * recipe's inputs out (one unit each a unit made). D-0453's boosts are in the plan's units; `plain` is the units before them (what the
+ * WP made alone, each good / its boostFactor). `more`: for each good made, the most extra units the building could have made of it
+ * with more output (the boosts' payback caps its gain there): 0 when work was left over or a tile of it stopped at its target or ran
+ * out of an input, else its target's room and the units its inputs in stock cover; absent: unbounded. `starved`: each good a tile
+ * skipped for short inputs, with the inputs short.
  */
-function produce(s: GameState, b: BuildingState, act: Record<string, number>, wp: number): { made: Record<string, number>; plain: Record<string, number>; more: Record<string, number>; starved: Record<string, string[]> } {
-  const unlocked = new Set(unlockedGoods(s, b, act)), targets = b.targets ?? {};
-  // D-0426: in a halt week (winter) a halt building gathers none of its food goods; its WP go to its other ticked goods
-  const goods = b.ticks.filter(g => unlocked.has(g) && !haltsGood(s, b.name, g)), made: Record<string, number> = {}, skip = new Set<string>();
-  const room = (g: string): number => (targets[g] == null ? Infinity : targets[g]! - (s.stock[g] ?? 0));
-  const used: Record<string, { recipe: string[]; units: number }[]> = {}; // each good's units by the recipe that made them
-  const starved: Record<string, string[]> = {};
-  for (let guard = 0; wp > EPS && guard < 10000; guard++) {
-    const g = goods.filter(x => !skip.has(x) && room(x) > EPS).sort((x, y) => (s.stock[x] ?? 0) - (s.stock[y] ?? 0))[0];
-    if (!g) break;
-    const work = unitWork(g), step = Math.min(1, wp / work, room(g));
-    const recipes = GOODS[g]?.sources.find(x => x.building === b.name)?.recipes ?? [];
-    const recipe = recipes.length ? recipes.find(r => r.every(x => (s.stock[x] ?? 0) + EPS >= step)) : [];
-    if (!recipe) {
-      skip.add(g);
-      starved[g] = recipes.map(r => r.filter(x => (s.stock[x] ?? 0) + EPS < step)).sort((x, y) => x.length - y.length)[0] ?? [];
-      continue;
-    }
-    for (const x of recipe) { s.stock[x] = (s.stock[x] ?? 0) - step; flow(s, x, 'drawn', step); }
-    s.stock[g] = (s.stock[g] ?? 0) + step;
-    flow(s, g, 'made', step);
-    add(made, g, step);
-    const u = (used[g] ??= []), at = u.find(x => x.recipe.join() === recipe.join());
-    if (at) at.units += step; else u.push({ recipe, units: step });
-    wp -= step * work;
+function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Record<string, number>; plain: Record<string, number>; more: Record<string, number>; starved: Record<string, string[]> } {
+  const made: Record<string, number> = {}, starved: Record<string, string[]> = {}, bound = new Set<string>();
+  for (const r of plan.tiles) {
+    if (!r.good) continue;
+    if (r.state === 'skip' && r.why === 'input' && !starved[r.good]) starved[r.good] = r.needs ?? [];
+    if (r.state === 'target' || r.needs?.length || (r.state === 'skip' && (r.why === 'target' || r.why === 'input'))) bound.add(r.good);
+    if (r.units <= EPS) continue;
+    for (const x of r.recipe) { s.stock[x] = (s.stock[x] ?? 0) - r.units; flow(s, x, 'drawn', r.units); }
+    s.stock[r.good] = (s.stock[r.good] ?? 0) + r.units;
+    flow(s, r.good, 'made', r.units);
+    add(made, r.good, r.units);
   }
-  const plain = { ...made }; // D-0453: the units the WP made alone; each boost adds to its own good from here
-  for (const g of Object.keys(plain)) {
-    const f = boostFactor(b.boosts?.[g] ?? 0);
-    for (const { recipe, units } of f > 1 ? used[g]! : []) {
-      const extra = Math.max(0, Math.min(units * (f - 1), room(g), ...recipe.map(x => s.stock[x] ?? 0)));
-      if (extra <= EPS) continue;
-      for (const x of recipe) { s.stock[x] = (s.stock[x] ?? 0) - extra; flow(s, x, 'drawn', extra); }
-      s.stock[g] = (s.stock[g] ?? 0) + extra;
-      flow(s, g, 'made', extra);
-      add(made, g, extra);
-    }
-  }
-  const more: Record<string, number> = {};
+  for (const g of Object.keys(s.stock)) if (Math.abs(s.stock[g]!) < EPS) s.stock[g] = 0;
+  const plain = Object.fromEntries(Object.entries(made).map(([g, n]) => [g, n / boostFactor(b.boosts?.[g] ?? 0)]));
+  const more: Record<string, number> = {}, targets = b.targets ?? {};
   for (const g of Object.keys(made)) {
-    if (wp > EPS || skip.has(g) || room(g) <= EPS) { more[g] = 0; continue; } // not bound by WP: a boost makes no more
-    const recipes = GOODS[g]?.sources.find(x => x.building === b.name)?.recipes ?? [];
-    const cap = Math.min(room(g), recipes.length ? Math.max(...recipes.map(r => Math.min(...r.map(x => s.stock[x] ?? 0)))) : Infinity);
+    if (plan.unused > EPS || bound.has(g)) { more[g] = 0; continue; } // not bound by WP: a boost makes no more
+    const room = targets[g] == null ? Infinity : targets[g]! - (s.stock[g] ?? 0);
+    const cap = Math.min(room, ...plan.tiles.filter(r => r.good === g && r.recipe.length).map(r => Math.min(...r.recipe.map(x => s.stock[x] ?? 0))));
     if (cap < Infinity) more[g] = Math.max(0, cap);
   }
   return { made, plain, more, starved };

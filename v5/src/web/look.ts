@@ -86,3 +86,14 @@ export const byId = (cs: Choice[], id: string): Choice | undefined => cs.find(c 
 
 export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 export const unitById = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].find(m => m.id === id);
+
+// ------------------------------------------------------------ production tiles (D-0549; E-0196, E-0197)
+
+/** The buildings with tile art so far, and the pictures each has (its goods, plus 'empty' and, a halting building, 'winter'). */
+const TILE_ART: Record<string, string[]> = {
+  Farm: ['vegetables', 'flax', 'grain', 'fruit', 'flowers', 'empty', 'winter'],
+  Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'empty'],
+};
+/** A tile's picture: the top view of the plot (or station) or its bold icon; null where the building has none yet (the GUI draws the good's emoji on a flat tile). */
+export const tileImg = (building: string, key: string, icon = false): string | null =>
+  TILE_ART[building]?.includes(key) ? `img/tiles/${buildingSlug(building)}-${key}${icon ? '-icon' : ''}.jpg` : null;

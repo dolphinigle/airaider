@@ -1,0 +1,86 @@
+/* D-0549: the production tiles on the Building card (the approved mock, docs/mocks/production-tiles): a gapless fenced grid of tiles,
+   each a top view with a crop-icon chip (about a third of the tile), the faces of whose work fills it, a caption bar and a fill gauge;
+   not-done tiles keep their colour (border, badge, caption), never greyed. Then the crop cards (the production summary). Tokens only. */
+
+.tl-panel { grid-column: 1 / -1; }
+.tl-mode { margin-left: var(--s2); }
+.tl-map { position: relative; display: grid; margin: 0 auto; border: 6px solid #6b4a2b; border-radius: var(--r); background: #5c4a35; box-shadow: var(--sh1); overflow: hidden; }
+.tl { position: relative; display: block; width: 100%; aspect-ratio: 1; min-width: 0; padding: 0; margin: 0; border: 0; border-radius: 0; overflow: hidden; cursor: pointer;
+  background: var(--card) center / cover no-repeat; font: inherit; color: inherit; box-shadow: inset 0 0 0 1px rgba(35, 32, 27, .25); }
+.tl:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; z-index: 2; }
+.tl.worked, .tl.skip.w-target { box-shadow: inset 0 0 0 3px var(--ok); }
+.tl.part, .tl.target { box-shadow: inset 0 0 0 3px var(--gold-l); }
+.tl.idle { box-shadow: inset 0 0 0 3px var(--warn); }
+.tl.skip.w-winter { box-shadow: inset 0 0 0 3px #3f90ea; }
+.tl.input, .tl.skip.w-input, .tl.skip.w-locked { box-shadow: inset 0 0 0 3px var(--warn); }
+.tl.empty { box-shadow: inset 0 0 0 2px var(--edge); background-color: var(--sunk); }
+.tl-glyph { position: absolute; inset: 0; display: grid; place-items: center; font-size: 2.6rem; line-height: 1; font-family: "Game Emoji", var(--body); }
+.tl-plus { position: absolute; inset: 0; display: grid; place-items: center; font: 700 1.6rem var(--body); color: var(--muted); }
+.tl-shade { position: absolute; top: 0; bottom: 0; right: 0; border-left: 2px solid #fff;
+  background: repeating-linear-gradient(135deg, rgba(251, 250, 247, .55) 0 5px, rgba(251, 250, 247, .3) 5px 10px); }
+.tl-chip { position: absolute; top: 4px; left: 4px; z-index: 2; width: 34%; aspect-ratio: 1; border-radius: var(--r); border: 2px solid #fff; background: var(--panel) center / cover no-repeat;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .55); }
+.tl-chip.emo { display: grid; place-items: center; font-size: 1.1rem; font-family: "Game Emoji", var(--body); }
+.tl-pct { position: absolute; top: 6px; left: calc(34% + 9px); z-index: 2; font: 700 var(--t-xs) var(--mono); color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, .85); }
+.tl-num { position: absolute; top: 3px; right: 5px; z-index: 2; font: 700 .7rem var(--mono); color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, .85); }
+.tl.empty .tl-num, .tl:not([style]) .tl-num { color: var(--muted); text-shadow: none; }
+.tl-badge { position: absolute; top: 18px; right: 4px; z-index: 3; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--panel);
+  border: 1px solid var(--edge); font-size: 11px; line-height: 1; font-family: "Game Emoji", var(--body); }
+.tl-badge.ok { background: var(--ok); border-color: var(--ok); color: #fff; font-family: var(--body); font-weight: 700; }
+.tl-faces { position: absolute; left: 4px; bottom: 16px; z-index: 3; display: flex; }
+.tl-face { display: block; width: 26px; height: 26px; border-radius: 50%; overflow: hidden; border: 2px solid #fff; background: var(--sunk); box-shadow: var(--sh1); }
+.tl-face + .tl-face { margin-left: -8px; }
+.tl-face img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tl-face span { display: grid; place-items: center; height: 100%; font: 700 .7rem var(--body); }
+.tl-face.ghost { opacity: .55; filter: grayscale(.8); border-style: dashed; }
+.tl-cap { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 12px 3px 3px; text-align: center; font: 700 .7rem/1.1 var(--body); color: #fff;
+  background: linear-gradient(transparent, rgba(35, 32, 27, .85) 60%); text-shadow: 0 1px 2px rgba(0, 0, 0, .8); }
+.tl.idle .tl-cap, .tl.input .tl-cap, .tl.skip.w-input .tl-cap, .tl.skip.w-locked .tl-cap { background: linear-gradient(transparent, rgba(165, 79, 21, .92) 55%); }
+.tl.skip.w-target .tl-cap, .tl.target .tl-cap { background: linear-gradient(transparent, rgba(46, 118, 77, .92) 55%); }
+.tl.skip.w-winter .tl-cap { background: linear-gradient(transparent, rgba(26, 79, 143, .92) 55%); }
+.tl.part .tl-cap { padding-bottom: 14px; }
+.tl-gauge { position: absolute; left: 4px; right: 4px; bottom: 4px; z-index: 3; height: 7px; border-radius: var(--r-pill); background: rgba(35, 32, 27, .55);
+  box-shadow: inset 0 0 0 1px rgba(251, 250, 247, .5); overflow: hidden; }
+.tl-gauge i { display: block; height: 100%; background: #58c07f; }
+.tl-land { display: block; aspect-ratio: 1; background: #a3a08f; box-shadow: inset 0 0 0 1px #6e6a5a; }
+.tl-land.buy { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--s1); padding: 2px; border: 2px dashed var(--gold); background: var(--panel);
+  color: var(--gold); cursor: pointer; font: inherit; box-shadow: none; }
+.tl-land.buy:hover:not(:disabled) { background: var(--brass-soft); }
+.tl-land.buy:disabled { cursor: not-allowed; }
+.tl-land.buy:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
+.tl-buyplus { font: 600 var(--t-md) var(--display); color: var(--gold); }
+.tl-warn { margin: var(--s2) 0 0; font-size: var(--t-sm); color: var(--muted); }
+.tl-picks { display: grid; gap: var(--s1); min-width: 220px; }
+.tl-pick { display: flex; align-items: center; gap: var(--s2); width: 100%; min-height: 40px; padding: var(--s1) var(--s2); text-align: left; border: 1px solid var(--hair);
+  border-radius: var(--r); background: var(--card); color: var(--ink); font: inherit; cursor: pointer; }
+.tl-pick:hover { border-color: var(--gold); }
+.tl-pick.on { border-color: var(--ok); background: var(--ok-soft); }
+.tl-pick img, .tl-pic { width: 32px; height: 32px; flex: none; border-radius: var(--r-sm); object-fit: cover; display: grid; place-items: center; font-size: 1.2rem; }
+.emo { font-family: "Game Emoji", var(--body); }
+.tl-pname { flex: 1; min-width: 0; font: 600 var(--t-sm) var(--body); }
+
+/* the production summary: one crop card a good */
+.tl-sum { grid-column: 1 / -1; }
+.tl-cards { display: flex; flex-wrap: wrap; gap: var(--s3); }
+.tl-card { display: flex; flex-direction: column; gap: var(--s1); width: 166px; padding: var(--s2) var(--s3) var(--s3); border: 1px solid var(--edge); border-radius: var(--r-lg);
+  background: var(--card); box-shadow: var(--sh1); }
+.tl-card.zero { opacity: .8; }
+.tl-chead { display: flex; align-items: center; gap: var(--s2); padding: 0; border: 0; background: none; cursor: pointer; text-align: left; font: inherit; color: inherit; }
+.tl-chead img, .tl-chead .tl-pic { width: 52px; height: 52px; flex: none; border-radius: var(--r); border: 1px solid var(--edge); object-fit: cover; background: var(--panel); font-size: 1.8rem; }
+.tl-chead:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: var(--r); }
+.tl-cname { display: grid; min-width: 0; }
+.tl-cname b { font: 600 var(--t-sm) var(--display); }
+.tl-cname small, .tl-stock, .tl-none, .tl-units small, .tl-eats small, .tl-target small { font: 400 var(--t-xs) var(--mono); color: var(--muted); }
+.tl-pips { display: flex; flex-wrap: wrap; gap: 3px; min-height: 14px; }
+.tl-pip { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--edge); background: var(--sunk); }
+.tl-pip.worked { background: var(--ok); border-color: var(--ok); }
+.tl-pip.part, .tl-pip.target { background: conic-gradient(var(--ok) calc(var(--f) * 1turn), var(--sunk) 0); border-color: var(--ok); }
+.tl-pip.idle { border-style: dashed; background: transparent; border-color: var(--warn); }
+.tl-pip.skip { background: repeating-linear-gradient(135deg, rgba(165, 79, 21, .55) 0 2px, transparent 2px 4px); border-color: var(--warn); }
+.tl-units b { font: 700 1.1rem var(--mono); }
+.tl-eats { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.tl-target { display: flex; align-items: center; gap: var(--s2); }
+@media (max-width: 700px) {
+  .tl-card { width: calc(50% - var(--s2)); }
+  .tl-chip.emo { font-size: .9rem; }
+}

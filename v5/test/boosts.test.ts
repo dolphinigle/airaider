@@ -67,7 +67,7 @@ describe('D-0453: the per-good output boosts', () => {
   it('scale only that good\'s units at that building; the WP and the other goods stay', () => {
     const s = base(), wy = s.base.buildings['Work Yard']!;
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
-    wy.ticks = ['wood'];
+    wy.tiles = ['wood', 'wood', 'wood'];
     const plain = made(s)['Work Yard']!.wood!;
     wy.boosts = { wood: 1 };
     expect(made(s)['Work Yard']!.wood!).toBeCloseTo(plain * boostFactor(1));
@@ -79,7 +79,7 @@ describe('D-0453: the per-good output boosts', () => {
     u.base.buildings['Work Yard']!.boosts = {};
     runHomeWork(u, [], []);
     expect(t.base.output['Work Yard']).toBeCloseTo(u.base.output['Work Yard']!); // the building's work points are untouched
-    wy.ticks = ['water']; // a wood boost leaves water as it was
+    wy.tiles = ['water', 'water', 'water']; // a wood boost leaves water as it was
     wy.boosts = {};
     const water = made(s)['Work Yard']!.water!;
     wy.boosts = { wood: 5 };
@@ -89,7 +89,7 @@ describe('D-0453: the per-good output boosts', () => {
   it('leave the other ticked goods\' output as it was: the WP split as unboosted, then the boosted good grows by its factor', () => {
     const s = base(), wy = s.base.buildings['Work Yard']!;
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
-    wy.ticks = ['wood', 'water'];
+    wy.tiles = ['wood', 'water', 'wood', 'water'];
     s.stock.wood = 5; s.stock.water = 5; // equal stock: lowest first alternates between them
     const plain = made(s)['Work Yard']!;
     expect(plain.wood! > 0 && plain.water! > 0).toBe(true);
@@ -99,16 +99,16 @@ describe('D-0453: the per-good output boosts', () => {
       expect(m.water).toBeCloseTo(plain.water!);
       expect(m.wood).toBeCloseTo(plain.wood! * boostFactor(k));
     }
-    wy.targets = { wood: 5 + plain.wood! * 1.1 }; // the target caps the boosted good; its spare WP stay put, water as before
+    wy.targets = { wood: 5 + plain.wood! * 1.1 }; // the target caps the boosted good; D-0549: its spare work moves on to the next tiles (water)
     wy.boosts = { wood: 3 };
     const t = made(s)['Work Yard']!;
     expect(t.wood).toBeCloseTo(plain.wood! * 1.1);
-    expect(t.water).toBeCloseTo(plain.water!);
+    expect(t.water!).toBeGreaterThan(plain.water!);
   });
 
   it('rebases the preview on last week\'s WP: a copy bought since last week counts at its factor', () => {
     const s = base(), wy = s.base.buildings['Work Yard']!;
-    wy.ticks = ['wood'];
+    wy.tiles = ['wood', 'wood', 'wood'];
     runHomeWork(s, [], []);
     const units = s.base.made['Work Yard']!.wood!; // last week's WP, unboosted
     run(s, { t: 'boost', building: 'Work Yard', good: 'wood' });
@@ -133,7 +133,7 @@ describe('D-0453: the per-good output boosts', () => {
     for (const j of s.base.buildings['Work Yard']!.jobs) j.workers = [];
     (s.roster.mercs[0]!.skills as Record<string, unknown>).Crafting = { star: 3, level: 3, xp: 0 };
     run(s, { t: 'assign', unit: s.roster.mercs[0]!.id, building: 'Workshop', job: 0 });
-    ws.ticks = ['planks'];
+    ws.tiles = ['planks', 'planks', 'planks'];
     const go = (): { planks: number; wood: number } => { const t = JSON.parse(JSON.stringify(s)) as GameState, w0 = t.stock.wood!; runHomeWork(t, [], []); return { planks: t.base.made.Workshop!.planks!, wood: w0 - t.stock.wood! }; };
     const a = go();
     ws.boosts = { planks: 2 };
@@ -177,7 +177,7 @@ describe('D-0453: the per-good output boosts', () => {
 
   it('caps the gain where last week\'s make-until target or inputs, not WP, stopped the good', () => {
     const s = base(), wy = s.base.buildings['Work Yard']!;
-    wy.ticks = ['wood'];
+    wy.tiles = ['wood', 'wood', 'wood'];
     const free = JSON.parse(JSON.stringify(s)) as GameState;
     runHomeWork(free, [], []); // WP-bound, no target: unbounded
     const fv = boostView(free).find(v => v.good === 'wood')!;
