@@ -29,7 +29,9 @@
    ]
   ],
   "furry": "none",
-  "gear": "a huge crescent-bladed great axe, its haft taller than she is, dragged or rested across her shoulders",
+  "gear": "a huge crescent-bladed great axe, its haft taller than she is",
+  "work": "smithing",
+  "transform": "",
   "change": "new row for Two-handed heavy: a huge great axe on a slender build"
  },
  {
@@ -63,6 +65,8 @@
   ],
   "furry": "none",
   "gear": "a long slender elven greatsword with a leaf-shaped blade, swung two-handed in flowing arcs",
+  "work": "cooking",
+  "transform": "",
   "change": "moved from the old Two-handed row to Two-handed graceful; nodachi and kimono collar swapped for an elven leaf-bladed greatsword, since four races' graceful rows carried a nodachi (rule 7 look spread); persona and colors kept; audit: outfit now a black mourning riding habit; twist drops \"ronin\""
  },
  {
@@ -96,6 +100,8 @@
   ],
   "furry": "none",
   "gear": "a tasseled naginata",
+  "work": "animal-handling",
+  "transform": "",
   "change": "critic: colors near-duplicated Holy -> rose gold"
  },
  {
@@ -129,6 +135,8 @@
   ],
   "furry": "none",
   "gear": "a flanged mace and a tall kite shield painted with a cream leaf",
+  "work": "smithing",
+  "transform": "",
   "change": "critic: stew twist repeated the table's cook; colors: burnished bronze -> burnished bronze"
  },
  {
@@ -162,6 +170,8 @@
   ],
   "furry": "none",
   "gear": "twin curved sabers",
+  "work": "artistry",
+  "transform": "",
   "change": "setting sweep: subtype \"bikini\" is modern; colors: black -> turquoise"
  },
  {
@@ -195,6 +205,8 @@
   ],
   "furry": "none",
   "gear": "a slender estoc with a silver basket hilt",
+  "work": "athletics",
+  "transform": "",
   "change": "colors: ivory -> ivory"
  },
  {
@@ -228,6 +240,8 @@
   ],
   "furry": "none",
   "gear": "nothing but her fists in white wraps to the forearms",
+  "work": "doctor",
+  "transform": "",
   "change": ""
  },
  {
@@ -260,7 +274,9 @@
    ]
   ],
   "furry": "none",
-  "gear": "twin bearded hatchets; mid-strike pale antlers branch from her brow, her eyes blaze green and her forearms sheathe in smooth thorned bark ending in long claws, her face and figure still her own",
+  "gear": "twin bearded hatchets",
+  "work": "survival",
+  "transform": "an antlered Wild Hunt beast, lithe and long-legged with a slender waist and a huntress's poise, smooth pale-grey hide veined with glowing green, pale branching antlers, forearms of smooth thorned bark ending in long hooked claws, a mane of dark leaves, blazing green eyes",
   "change": "Berserk becomes Beast form (D-0580): she transforms mid-fight into a Wild Hunt form with antlers and thorned claws; persona changed from the laughing berserker every race shared"
  },
  {
@@ -294,6 +310,8 @@
   ],
   "furry": "none",
   "gear": "a black lace parasol with a steel-ribbed frame and a hidden blade in its tip",
+  "work": "negotiation",
+  "transform": "",
   "change": "new row for Unorthodox (Melee): a bladed parasol"
  },
  {
@@ -327,6 +345,8 @@
   ],
   "furry": "none",
   "gear": "a tall silver-inlaid elven longbow and a quiver of white-fletched arrows",
+  "work": "nature",
+  "transform": "",
   "change": "new row for Bow (the old Shooting character carries a crossbow and moved to Crossbow)"
  },
  {
@@ -360,6 +380,8 @@
   ],
   "furry": "none",
   "gear": "a heavy crossbow fitted with a brass sighting scope, a spyglass hung on a cord round her neck",
+  "work": "roguery",
+  "transform": "",
   "change": "moved from the old Shooting row to Crossbow: she already carries a heavy crossbow; character unchanged; lusty: persona kuudere -> lusty: ogles the bathing men from the watch post; scope and spyglass added, jerkin worn half-open"
  },
  {
@@ -393,6 +415,8 @@
   ],
   "furry": "none",
   "gear": "a set of steel chakrams on her belt",
+  "work": "crafting",
+  "transform": "",
   "change": "audit: new twist: dropped the juggling, which three throwing rows shared"
  },
  {
@@ -426,6 +450,8 @@
   ],
   "furry": "none",
   "gear": "a long rifled musket with a brass-bound stock and a slim bayonet",
+  "work": "survival",
+  "transform": "",
   "change": "new row for Firearm, in the new military family; audit: new twist: insults the captain, makes the shot"
  },
  {
@@ -459,6 +485,8 @@
   ],
   "furry": "none",
   "gear": "a long carved blowpipe and a pouch of poison darts",
+  "work": "alchemy",
+  "transform": "",
   "change": "new row for Unorthodox (Ranged): a blowpipe; audit: new twist: tastes every cup first"
  },
  {
@@ -492,6 +520,8 @@
   ],
   "furry": "none",
   "gear": "a flame-tipped wand",
+  "work": "cooking",
+  "transform": "",
   "change": ""
  },
  {
@@ -525,6 +555,8 @@
   ],
   "furry": "none",
   "gear": "a crystal staff glowing with frost",
+  "work": "doctor",
+  "transform": "",
   "change": "critic: drowsy open-mouthed face read sleepy, and \"ice queen\" and blush-when-thanked repeated other rows"
  },
  {
@@ -558,6 +590,8 @@
   ],
   "furry": "none",
   "gear": "a lightning-forked staff",
+  "work": "intimidation",
+  "transform": "",
   "change": "critic: out-of-ten grading repeated the human Dual-wield row"
  },
  {
@@ -591,6 +625,8 @@
   ],
   "furry": "none",
   "gear": "a skull-topped dark staff",
+  "work": "alchemy",
+  "transform": "",
   "change": ""
  },
  {
@@ -624,6 +660,8 @@
   ],
   "furry": "none",
   "gear": "a staff of living wood with blossom, ember, leaf and frost swirling around it",
+  "work": "nature",
+  "transform": "",
   "change": "new row for Elemental"
  },
  {
@@ -657,6 +695,8 @@
   ],
   "furry": "none",
   "gear": "a thorned pale-gold bracer that draws her blood into hovering crimson thorns",
+  "work": "doctor",
+  "transform": "",
   "change": "new row for Blood; audit: outfit now a sheath dress under a lace overdress; colors: pale rose -> pale rose"
  },
  {
@@ -690,6 +730,8 @@
   ],
   "furry": "none",
   "gear": "a long calligraphy brush whose ink strokes leap off the air as living spells",
+  "work": "artistry",
+  "transform": "",
   "change": "new row for Unorthodox (Magic): ink magic"
  },
  {
@@ -723,6 +765,8 @@
   ],
   "furry": "none",
   "gear": "a fae glamour of whirling petals and shimmering illusions of herself",
+  "work": "negotiation",
+  "transform": "",
   "change": "new row for Fae; colors: summer gold -> summer gold"
  },
  {
@@ -756,6 +800,8 @@
   ],
   "furry": "none",
   "gear": "a staff topped with a radiant white lily of light, and a leather dice cup",
+  "work": "roguery",
+  "transform": "",
   "change": "key spread: four Holy rows had a sun motif -> a lily of light; colors: habit white -> habit white"
  },
  {
@@ -788,7 +834,9 @@
    ]
   ],
   "furry": "none",
-  "gear": "a gnarled oak staff, a towering glowing oak spirit rising behind her",
+  "gear": "a gnarled oak staff, a small glowing oak spirit of bark and leaves, fox-sized, scampering at her side",
+  "work": "cooking",
+  "transform": "",
   "change": "new row for Nature (Spirit): a shaman with a tree spirit"
  },
  {
@@ -822,6 +870,8 @@
   ],
   "furry": "none",
   "gear": "a tall candle-lantern she never lets go out and a small psalter",
+  "work": "lore",
+  "transform": "",
   "change": "new row for Faith: prayer and a relic"
  },
  {
@@ -855,6 +905,8 @@
   ],
   "furry": "none",
   "gear": "a jade censer; when the wyrm speaks through her, her eyes turn gold and green scales shimmer across her shoulders",
+  "work": "lore",
+  "transform": "",
   "change": "new row for Draconic; audit: outfit now a wyrm-herald's tabard"
  },
  {
@@ -863,11 +915,11 @@
   "class": "Spirit",
   "from": "Animal Companion",
   "action": "keep",
-  "name": "Elf stag warden",
+  "name": "Elf deerhound warden",
   "body": "voluptuous",
   "archetype_family": "onee-san",
-  "twist": "big-sister warden who mothers recruits like her stag, and scolds both",
-  "personality": "warm, protective, scolding; a big sister who mothers the recruits like her stag, and scolds both",
+  "twist": "big-sister warden who mothers recruits like her deerhound, and scolds both",
+  "personality": "warm, protective, scolding; a big sister who mothers the recruits like her deerhound, and scolds both",
   "expression": "a warm, protective smile",
   "clothing_family": "revealing",
   "clothing_subtype": "fur-trimmed bodice and slit skirt",
@@ -887,7 +939,9 @@
    ]
   ],
   "furry": "none",
-  "gear": "a white stag companion with great antlers that stays at her side in every pose",
+  "gear": "a tall silver-grey deerhound companion that stays at her side in every pose",
+  "work": "animal-handling",
+  "transform": "",
   "change": ""
  },
  {
@@ -921,6 +975,8 @@
   ],
   "furry": "none",
   "gear": "a carved spirit mask on her face, others at her hip, each calling a different ghostly dancer",
+  "work": "crafting",
+  "transform": "",
   "change": "new row for Unorthodox (Spirit): spirit masks"
  },
  {
@@ -954,6 +1010,8 @@
   ],
   "furry": "none",
   "gear": "a flowering vine staff",
+  "work": "nature",
+  "transform": "",
   "change": "setting sweep: subtype \"bikini\" is modern"
  },
  {
@@ -986,7 +1044,9 @@
    ]
   ],
   "furry": "none",
-  "gear": "a coil of rope over one shoulder and an iron grappling hook",
+  "gear": "a coil of rope and an iron grappling hook",
+  "work": "athletics",
+  "transform": "",
   "change": "critic (adults): \"scared of the climb down\" is an immature beat -> a grown woman's smug hustle, family smug tease; setting sweep: tights -> hose; family label brat -> smug tease"
  },
  {
@@ -1020,6 +1080,8 @@
   ],
   "furry": "none",
   "gear": "a pickaxe and a candle lantern",
+  "work": "mining",
+  "transform": "",
   "change": "setting sweep: overalls are modern -> bib-apron and breeches; audit: new twist: a singing miner, not a second boozy genki; colors: canvas brown -> canvas brown"
  },
  {
@@ -1053,6 +1115,8 @@
   ],
   "furry": "none",
   "gear": "a big wooden ladle and a tray of bread rolls",
+  "work": "cooking",
+  "transform": "",
   "change": "family label dojikko / anxious klutz -> klutz; colors: jacket white -> lemon yellow"
  },
  {
@@ -1086,6 +1150,8 @@
   ],
   "furry": "none",
   "gear": "a carving knife, fine brass pliers and a little clockwork bird",
+  "work": "crafting",
+  "transform": "",
   "change": "critic: birthday twist repeated the table's spirit shaman; military moved here from Firearm (key spread): the artificer becomes a regiment's sapper; audit: new twist: a toymaker who carves the recruits; colors: rust orange -> olive"
  },
  {
@@ -1119,6 +1185,8 @@
   ],
   "furry": "none",
   "gear": "long silver tailor's shears on a silver chatelaine chain at her hip and a knotted silk measuring cord",
+  "work": "tailoring",
+  "transform": "",
   "change": "audit: new twist: a punctual couturier who turned away the captain"
  },
  {
@@ -1134,7 +1202,7 @@
   "personality": "tough, dry, independent; won't sleep under a roof, and offers squadmates her top-ranked grubs",
   "expression": "a dry, deadpan stare",
   "clothing_family": "skimpy",
-  "clothing_subtype": "moss wraps and leaf cape",
+  "clothing_subtype": "ragged",
   "clothing": "strips of moss-dyed cloth wound around her bust and hips with leaves and twigs tucked in, a ragged leaf-draped hooded cape, bark-dyed leg wraps, bare feet",
   "colors": [
    [
@@ -1152,6 +1220,8 @@
   ],
   "furry": "none",
   "gear": "a hunting knife and a waterskin",
+  "work": "survival",
+  "transform": "",
   "change": "audit: outfit now moss wraps and a leaf cape"
  },
  {
@@ -1185,6 +1255,8 @@
   ],
   "furry": "none",
   "gear": "a silver harp",
+  "work": "artistry",
+  "transform": "",
   "change": "colors: rose pink -> orchid"
  },
  {
@@ -1218,6 +1290,8 @@
   ],
   "furry": "none",
   "gear": "a ledger and an abacus",
+  "work": "negotiation",
+  "transform": "",
   "change": "critic: repeated the human Negotiation schemer -> favor-broker, family mysterious; audit: outfit now an open cloth-of-gold robe over bandeau and slit trousers; colors: emerald -> emerald"
  },
  {
@@ -1251,6 +1325,8 @@
   ],
   "furry": "none",
   "gear": "a war banner and a horn",
+  "work": "leadership",
+  "transform": "",
   "change": "clothing family relabeled uniform, body-hugging -> military (new family); outfit unchanged; adults check: youthful cue removed; colors: crimson -> crimson"
  },
  {
@@ -1284,6 +1360,8 @@
   ],
   "furry": "none",
   "gear": "a spiked flail",
+  "work": "intimidation",
+  "transform": "",
   "change": "audit: new twist (press-gang sergeant) and outfit (open bosun's jacket); audit: outfit now a striped cropped sailor's top; colors: navy -> navy"
  },
  {
@@ -1317,6 +1395,8 @@
   ],
   "furry": "none",
   "gear": "an armful of scrolls and a quill",
+  "work": "lore",
+  "transform": "",
   "change": ""
  },
  {
@@ -1350,6 +1430,8 @@
   ],
   "furry": "none",
   "gear": "a smith's hammer and tongs",
+  "work": "smithing",
+  "transform": "",
   "change": "adults check: youthful cue removed"
  },
  {
@@ -1383,6 +1465,8 @@
   ],
   "furry": "none",
   "gear": "lockpicks and a hidden dagger",
+  "work": "roguery",
+  "transform": "",
   "change": "critic: zipper is modern -> loosened lacing"
  },
  {
@@ -1416,6 +1500,8 @@
   ],
   "furry": "none",
   "gear": "a shepherd's crook",
+  "work": "animal-handling",
+  "transform": "",
   "change": "critic (adults): \"goose-girl\" + brat -> goose-warden, family smug tease; colors split from Lore; family label brat -> smug tease"
  },
  {
@@ -1449,6 +1535,8 @@
   ],
   "furry": "none",
   "gear": "a satchel of herbs and bandage rolls",
+  "work": "doctor",
+  "transform": "",
   "change": "critic: fourth white-coat Doctor -> herbal healer's gown; audit: new twist and outfit: an open-back halter gown; colors: leaf green -> mint green"
  },
  {
@@ -1482,6 +1570,8 @@
   ],
   "furry": "none",
   "gear": "a glowing green poison flask and a brass mortar and pestle",
+  "work": "alchemy",
+  "transform": "",
   "change": ""
  }
 ]

@@ -30,6 +30,8 @@
   ],
   "furry": "none",
   "gear": "a huge cleaver-bladed great-falchion",
+  "work": "athletics",
+  "transform": "",
   "change": "counts: armoured to balance the families; recoloured off the human and catkin rust-red/iron-grey; audit: romantic warlord repeated"
  },
  {
@@ -63,6 +65,8 @@
   ],
   "furry": "none",
   "gear": "a long, elegant glaive with a curved blade and a white tassel, spun with finesse",
+  "work": "doctor",
+  "transform": "",
   "change": "new row for the Two-handed graceful style; audit: honour-touchy gentleman and samurai lamellar repeated"
  },
  {
@@ -96,6 +100,8 @@
   ],
   "furry": "none",
   "gear": "a long halberd with an axe blade, a top spike and a back hook",
+  "work": "leadership",
+  "transform": "",
   "change": "colors: ochre yellow -> navy"
  },
  {
@@ -129,6 +135,8 @@
   ],
   "furry": "none",
   "gear": "a flanged mace and a huge bronze-bossed round shield",
+  "work": "cooking",
+  "transform": "",
   "change": "audit: bronze scale hauberk repeated"
  },
  {
@@ -162,6 +170,8 @@
   ],
   "furry": "none",
   "gear": "twin red-handled hand axes",
+  "work": "roguery",
+  "transform": "",
   "change": "audit: tavern brawler repeated; colors: olive -> olive"
  },
  {
@@ -195,6 +205,8 @@
   ],
   "furry": "none",
   "gear": "a curved dueling sabre with a silver guard",
+  "work": "negotiation",
+  "transform": "",
   "change": "audit: nobles-only duelist and the duelist's jacket repeated; colors: charcoal -> teal leather"
  },
  {
@@ -228,6 +240,8 @@
   ],
   "furry": "none",
   "gear": "bare fists in taped wraps",
+  "work": "survival",
+  "transform": "",
   "change": "audit: silent-vow monk and the monk outfit repeated"
  },
  {
@@ -243,7 +257,7 @@
   "personality": "hotheaded, proud, loud, reckless; swears he is in control",
   "expression": "a furious, tusk-baring roar, eyes blazing red",
   "clothing_family": "skimpy",
-  "clothing_subtype": "shredded shorts and gladiator belt",
+  "clothing_subtype": "ragged",
   "clothing": "his trousers already shredded to ragged shorts by the change with a visible bulge at the crotch, a wide black studded gladiator belt, one bronze arm guard, swirling blue woad war paint on his bare chest, barefoot",
   "colors": [
    [
@@ -260,7 +274,9 @@
    ]
   ],
   "furry": "none",
-  "gear": "no weapon: mid-charge his tusks lengthen into curved ivory, a bristling black boar mane rises along his shoulders and his hands harden into black bone talons",
+  "gear": "no weapon: bare fists",
+  "work": "intimidation",
+  "transform": "a hulking boar-beast: a massive bara build under coarse black bristle, a black boar mane down the spine, long curved ivory tusks, heavy black bone talons, the blue woad war paint still swirling on his chest, eyes blazing red",
   "change": "Berserk row reused for Beast form (D-0580): the maul becomes a mid-fight boar transformation; persona off wild barbarian, and his twist doubled the human's and dragonkin's; audit: beast-form loincloths repeated; colors: woad blue -> woad blue"
  },
  {
@@ -294,6 +310,8 @@
   ],
   "furry": "none",
   "gear": "a long iron-shod galley oar swung in wide sweeps",
+  "work": "crafting",
+  "transform": "",
   "change": "new row for the Unorthodox style"
  },
  {
@@ -327,6 +345,8 @@
   ],
   "furry": "none",
   "gear": "a tall horn longbow",
+  "work": "crafting",
+  "transform": "",
   "change": "setting: olive drab renamed; audit: same archer outfit on the same key"
  },
  {
@@ -360,6 +380,8 @@
   ],
   "furry": "none",
   "gear": "a huge steel siege arbalest with a crank windlass",
+  "work": "roguery",
+  "transform": "",
   "change": "new row for the Crossbow style"
  },
  {
@@ -393,6 +415,8 @@
   ],
   "furry": "none",
   "gear": "a bandolier of throwing axes",
+  "work": "athletics",
+  "transform": "",
   "change": "colors: linen white -> linen white"
  },
  {
@@ -409,7 +433,7 @@
   "expression": "a roguish, tusky wink",
   "clothing_family": "skimpy",
   "clothing_subtype": "pistol harness and cut-off pantaloons",
-  "clothing": "bare-chested under a crossed leather pistol harness holding three brace of pistols, loose white sailor's pantaloons cut off ragged at the knee with a visible bulge at the crotch, a red headscarf, gold hoop earrings, barefoot",
+  "clothing": "bare-chested under a crossed leather pistol harness holding three brace of pistols, loose white sailor's pantaloons cut off at the knee with a visible bulge at the crotch, a red headscarf, gold hoop earrings, barefoot",
   "colors": [
    [
     "corsair red",
@@ -426,6 +450,8 @@
   ],
   "furry": "none",
   "gear": "a brass blunderbuss and a brace of pistols in his sash",
+  "work": "artistry",
+  "transform": "",
   "change": "new row for the Firearm style; audit: same shirtless gunman look on the same key"
  },
  {
@@ -459,6 +485,8 @@
   ],
   "furry": "none",
   "gear": "clay beehives hurled like grenades, angry swarms bursting out",
+  "work": "animal-handling",
+  "transform": "",
   "change": "new row for the Unorthodox style; audit: apology quirk repeated"
  },
  {
@@ -492,6 +520,8 @@
   ],
   "furry": "none",
   "gear": "a brass brazier staff with live coals",
+  "work": "smithing",
+  "transform": "",
   "change": "audit: festive drinker repeated"
  },
  {
@@ -525,6 +555,8 @@
   ],
   "furry": "none",
   "gear": "a rune-carved bone staff crusted with ice",
+  "work": "survival",
+  "transform": "",
   "change": ""
  },
  {
@@ -558,6 +590,8 @@
   ],
   "furry": "none",
   "gear": "an iron rod bound in copper rune bands, crackling with sparks",
+  "work": "intimidation",
+  "transform": "",
   "change": "setting: the copper-coil rod read as a Tesla coil; audit: storm brawler and black harness repeated; colors: electric yellow -> electric yellow"
  },
  {
@@ -574,7 +608,7 @@
   "expression": "a sly, crooked, sidelong grin",
   "clothing_family": "skintight",
   "clothing_subtype": "patchwork leathers and hooded capelet",
-  "clothing": "a skintight tunic and leggings stitched from mismatched dark leather patches, a ragged hooded capelet hung with bone hex charms, fingerless black gloves, a visible bulge at the crotch, scuffed black boots",
+  "clothing": "a skintight tunic and leggings stitched from mismatched dark leather patches, a patched hooded capelet hung with bone hex charms, fingerless black gloves, a visible bulge at the crotch, scuffed black boots",
   "colors": [
    [
     "black silk",
@@ -591,6 +625,8 @@
   ],
   "furry": "none",
   "gear": "a bone hex wand strung with charms",
+  "work": "alchemy",
+  "transform": "",
   "change": "persona: sells-out-the-crew twist repeated in five races; audit: same skintight-under-greatcoat silhouette"
  },
  {
@@ -624,6 +660,8 @@
   ],
   "furry": "none",
   "gear": "bare hands weaving fire, frost and lightning into one spiral",
+  "work": "lore",
+  "transform": "",
   "change": "new row for the Elemental style"
  },
  {
@@ -657,6 +695,8 @@
   ],
   "furry": "none",
   "gear": "a curved bone knife, his own blood pulled into a hovering crimson glaive",
+  "work": "doctor",
+  "transform": "",
   "change": "new row for the Blood style; audit: billing hook and the blood-mage leathers repeated"
  },
  {
@@ -690,6 +730,8 @@
   ],
   "furry": "none",
   "gear": "music magic: his deep throat-song, rippling rings of force that crack the ground",
+  "work": "artistry",
+  "transform": "",
   "change": "new row for the Unorthodox style"
  },
  {
@@ -723,6 +765,8 @@
   ],
   "furry": "none",
   "gear": "a woodcutter's axe glittering with fae glamour, petals and fae lights swirling round him",
+  "work": "nature",
+  "transform": "",
   "change": "new row for the Fae style; audit: open white shirt repeated"
  },
  {
@@ -756,6 +800,8 @@
   ],
   "furry": "none",
   "gear": "a gold censer pouring radiant holy light, a halo of sunfire round his raised hand",
+  "work": "lore",
+  "transform": "",
   "change": "style: a plain censer read as Faith; now radiant; audit: two praying priests in one table"
  },
  {
@@ -764,10 +810,10 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Orc stag-spirit shaman",
+  "name": "Orc wolf-spirit shaman",
   "body": "bara",
   "archetype_family": "wild barbarian",
-  "twist": "charges into battle beside a great spirit stag only he can see, and races it to the enemy line",
+  "twist": "charges into battle beside a spirit wolf only he can see, and races it to the enemy line",
   "personality": "wild, loud, earthy, superstitious",
   "expression": "a wild, tusky battle grin",
   "clothing_family": "skimpy",
@@ -788,7 +834,9 @@
    ]
   ],
   "furry": "none",
-  "gear": "an antler-tipped totem spear, a huge glowing teal spirit stag charging beside him",
+  "gear": "an antler-tipped totem spear, a glowing teal spirit wolf loping beside him",
+  "work": "nature",
+  "transform": "",
   "change": "new row for the Nature style; audit: arguing-with-the-spirit hook repeated; audit: clothing_subtype renamed from a generic label to name the variant"
  },
  {
@@ -822,6 +870,8 @@
   ],
   "furry": "none",
   "gear": "a heavy ancestor-carved war staff, ash prayers smoking off his arms",
+  "work": "leadership",
+  "transform": "",
   "change": "new row for the Faith style; colors: prayer grey -> mail grey"
  },
  {
@@ -854,7 +904,9 @@
    ]
   ],
   "furry": "none",
-  "gear": "a great curved blade, a sapphire dragon spirit roaring up from his horn crown",
+  "gear": "a great curved blade, a small sapphire dragon spirit coiled round his horn crown, roaring",
+  "work": "tailoring",
+  "transform": "",
   "change": "new row for the Draconic style; audit: black-and-gold open coat repeated; colors: dragon gold -> sapphire"
  },
  {
@@ -863,11 +915,11 @@
   "class": "Spirit",
   "from": "Animal Companion",
   "action": "edit",
-  "name": "Orc boar rider",
+  "name": "Orc warthog charger",
   "body": "bear",
   "archetype_family": "gentle giant",
-  "twist": "battering-ram gentle giant, sleepy until he charges in on his boar",
-  "personality": "easygoing, sleepy, warm; a battering ram when he charges in on his boar",
+  "twist": "battering-ram gentle giant, sleepy until he charges in beside his warthog",
+  "personality": "easygoing, sleepy, warm; a battering ram when he charges in beside his warthog",
   "expression": "a sleepy, warm, lopsided smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "shirtless with shawl and loin wrap",
@@ -887,7 +939,9 @@
    ]
   ],
   "furry": "none",
-  "gear": "a braided rope lead tied to his giant tusked boar companion",
+  "gear": "a braided rope lead tied to his stocky tusked warthog companion",
+  "work": "animal-handling",
+  "transform": "",
   "change": "setting: \"bulldozer\" is a modern machine word; "
  },
  {
@@ -920,7 +974,9 @@
    ]
   ],
   "furry": "none",
-  "gear": "a sealed clay rum jug, a huge grinning orc-ancestor ghost bursting from it to throw a punch",
+  "gear": "a sealed clay rum jug, a grinning orc-ancestor ghost, half his size, bursting from it to throw a punch",
+  "work": "cooking",
+  "transform": "",
   "change": "new row for the Unorthodox style; audit: same straining laced shirt"
  },
  {
@@ -954,6 +1010,8 @@
   ],
   "furry": "none",
   "gear": "a hoe and a basket of flowers",
+  "work": "nature",
+  "transform": "",
   "change": "audit: thin twist, close to the human hermit"
  },
  {
@@ -987,6 +1045,8 @@
   ],
   "furry": "none",
   "gear": "a heavy double-bitted felling axe",
+  "work": "athletics",
+  "transform": "",
   "change": "audit: open work vest repeated"
  },
  {
@@ -1020,6 +1080,8 @@
   ],
   "furry": "none",
   "gear": "a heavy iron pickaxe and a lantern",
+  "work": "mining",
+  "transform": "",
   "change": "setting: steel-toed boots are modern"
  },
  {
@@ -1053,6 +1115,8 @@
   ],
   "furry": "none",
   "gear": "a big iron skillet and a spit of roast fowl",
+  "work": "cooking",
+  "transform": "",
   "change": "audit: overfeeding camp cook and chef's coat repeated"
  },
  {
@@ -1069,7 +1133,7 @@
   "expression": "a soft, focused look and a gentle smile",
   "clothing_family": "revealing",
   "clothing_subtype": "one-shouldered torn shirt",
-  "clothing": "a canvas-tan work shirt with one sleeve and shoulder torn away, baring half his chest, a leather-brown tool apron slung low at the hips, snug canvas-tan trousers with a visible bulge at the crotch, copper wrist cuffs, copper-riveted boots",
+  "clothing": "a one-shouldered canvas-tan work shirt cut to bare half his chest, a leather-brown tool apron slung low at the hips, snug canvas-tan trousers with a visible bulge at the crotch, copper wrist cuffs, copper-riveted boots",
   "colors": [
    [
     "canvas tan",
@@ -1086,6 +1150,8 @@
   ],
   "furry": "none",
   "gear": "a mallet and chisel set",
+  "work": "crafting",
+  "transform": "",
   "change": "audit: open work shirt repeated"
  },
  {
@@ -1119,6 +1185,8 @@
   ],
   "furry": "none",
   "gear": "long tailor's shears and a tape measure",
+  "work": "tailoring",
+  "transform": "",
   "change": "persona: Tailoring was strict perfectionist in three races (rule 7 spread); audit: two smugglers in one table; waistcoat repeated; colors: plum -> mustard"
  },
  {
@@ -1152,6 +1220,8 @@
   ],
   "furry": "none",
   "gear": "a hunting knife and a coil of rope",
+  "work": "survival",
+  "transform": "",
   "change": "audit: thin heartless twist; wolf-pelt cloak repeated"
  },
  {
@@ -1185,6 +1255,8 @@
   ],
   "furry": "none",
   "gear": "a carved lute",
+  "work": "artistry",
+  "transform": "",
   "change": "family only: Artistry was showman in three races (rule 7 spread); a vain bard who lives for applause reads narcissist; audit: generic applause-lover"
  },
  {
@@ -1218,6 +1290,8 @@
   ],
   "furry": "none",
   "gear": "a notched tally stick and a heavy coin purse",
+  "work": "negotiation",
+  "transform": "",
   "change": "persona and look: Negotiation was a smiling schemer in a fine coat in four races (rule 7 spread)"
  },
  {
@@ -1251,6 +1325,8 @@
   ],
   "furry": "none",
   "gear": "a war banner on an iron pole and a raised tankard",
+  "work": "leadership",
+  "transform": "",
   "change": "family and twist wording: Leadership was daddy in three races (rule 7 spread); his feasting-chief persona reads genki; military quota moved here off the crossbow and firearm rows, worn open; recoloured off the intimidation scheme; audit: jovial veteran caring for the fallen repeated"
  },
  {
@@ -1284,6 +1360,8 @@
   ],
   "furry": "none",
   "gear": "a spiked iron club and a length of chain",
+  "work": "intimidation",
+  "transform": "",
   "change": "military quota moved here, fitted: cap and huge gauntlets; renamed off the catkin debt collector; audit: same Sadayoshi uniform"
  },
  {
@@ -1317,6 +1395,8 @@
   ],
   "furry": "none",
   "gear": "a staff of knotted memory cords",
+  "work": "lore",
+  "transform": "",
   "change": "audit: third corrector; scholar robe repeated"
  },
  {
@@ -1350,6 +1430,8 @@
   ],
   "furry": "none",
   "gear": "a red-hot axe-head on a small anvil and a sledge",
+  "work": "smithing",
+  "transform": "",
   "change": "look: six identical hammer-and-tongs smiths; colours: same orange hex as fire magic; audit: generic stubborn smith; apron repeated; colors: bronze -> bronze"
  },
  {
@@ -1383,6 +1465,8 @@
   ],
   "furry": "none",
   "gear": "a hooked dagger and a pair of loaded dice",
+  "work": "roguery",
+  "transform": "",
   "change": "audit: thief's leathers repeated"
  },
  {
@@ -1416,6 +1500,8 @@
   ],
   "furry": "none",
   "gear": "a sling and a lamb tucked under one arm",
+  "work": "animal-handling",
+  "transform": "",
   "change": "persona: the flock-follows-him twist doubled the dragonkin drover's; adults: bashful cue dropped"
  },
  {
@@ -1449,6 +1535,8 @@
   ],
   "furry": "none",
   "gear": "a leather roll of strange self-made instruments unrolled over one forearm",
+  "work": "doctor",
+  "transform": "",
   "change": "audit: reckless self-tester repeated"
  },
  {
@@ -1482,6 +1570,8 @@
   ],
   "furry": "none",
   "gear": "a belt of glass vials and a big brass ladle dripping green brew",
+  "work": "alchemy",
+  "transform": "",
   "change": "persona: Alchemy was genius scientist in three races (rule 7 spread); setting: the lab coat is modern"
  }
 ]

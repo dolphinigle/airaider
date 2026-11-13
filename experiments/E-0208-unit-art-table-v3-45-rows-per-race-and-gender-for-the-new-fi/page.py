@@ -96,6 +96,8 @@ function render() {
           <div>${esc(r.personality)} · <em>${esc(r.expression)}</em></div>
           <div><span class="k">${esc(r.clothing_family)}${r.clothing_subtype ? ' / ' + esc(r.clothing_subtype) : ''}</span>${esc(r.clothing)}</div>
           <div><span class="k">gear</span>${esc(r.gear)}</div>
+          ${r.transform ? `<div><span class="k">beast form</span>${esc(r.transform)}</div>` : ''}
+          ${r.work && r.work !== r.key ? `<div><span class="k">work</span>${esc(r.work.replace('-', ' '))}</div>` : ''}
           ${r.change ? `<div class="chg">${r.from ? 'was ' + esc(r.from) + ': ' : ''}${esc(r.change)}</div>` : ''}
         </div>
         <div class="sw" aria-label="colors">${(r.colors || []).map(([n, h]) => `<i style="background:${esc(h)}" title="${esc(n)} ${esc(h)}"></i>`).join('')}</div>

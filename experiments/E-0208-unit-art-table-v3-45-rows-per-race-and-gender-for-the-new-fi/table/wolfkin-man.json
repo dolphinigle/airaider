@@ -30,6 +30,8 @@
   ],
   "furry": "furry",
   "gear": "an oversized, heavy two-handed greatsword",
+  "work": "athletics",
+  "transform": "",
   "change": "audit: red harness repeated"
  },
  {
@@ -63,6 +65,8 @@
   ],
   "furry": "furry",
   "gear": "an heirloom zweihander with a ring guard, held point-high with a fencer's finesse",
+  "work": "negotiation",
+  "transform": "",
   "change": "new row for the Two-handed graceful style; audit: fourth exiled heir; silver doublet repeated"
  },
  {
@@ -96,6 +100,8 @@
   ],
   "furry": "furry",
   "gear": "a long halberd with a toll purse tied to the shaft",
+  "work": "intimidation",
+  "transform": "",
   "change": "audit: whoever-pays hook repeated"
  },
  {
@@ -129,6 +135,8 @@
   ],
   "furry": "furry",
   "gear": "a bearded war axe and a round iron-rimmed shield painted with an oxblood wolf crest",
+  "work": "mining",
+  "transform": "",
   "change": "audit: chain-wrapped armour repeated"
  },
  {
@@ -162,6 +170,8 @@
   ],
   "furry": "furry",
   "gear": "two curved swords, a katana and a shorter wakizashi, in silver-mounted black scabbards at his sash",
+  "work": "smithing",
+  "transform": "",
   "change": "colors: black lacquer -> black lacquer"
  },
  {
@@ -195,6 +205,8 @@
   ],
   "furry": "furry",
   "gear": "a cavalry sabre",
+  "work": "cooking",
+  "transform": "",
   "change": "audit: loyal-to-the-lord-who-cast-him-out repeated; cavalry jacket recolor"
  },
  {
@@ -228,6 +240,8 @@
   ],
   "furry": "furry",
   "gear": "nothing but his fists, wrapped in white tape under spiked knuckle wraps",
+  "work": "tailoring",
+  "transform": "",
   "change": "audit: open black leather vest repeated; colors: orange -> turquoise"
  },
  {
@@ -261,6 +275,8 @@
   ],
   "furry": "furry",
   "gear": "nothing in his hands: he fights with his claws and fangs",
+  "work": "athletics",
+  "transform": "",
   "change": "Berserk row reused as Natural weapons; he already fights with claws and fangs, so only the key changes; audit: fur loincloth repeated on the key"
  },
  {
@@ -294,6 +310,8 @@
   ],
   "furry": "furry",
   "gear": "a heavy iron meteor hammer: a spiked ball on a long chain",
+  "work": "artistry",
+  "transform": "",
   "change": "new row for the Unorthodox style"
  },
  {
@@ -327,6 +345,8 @@
   ],
   "furry": "furry",
   "gear": "a recurve longbow and a quiver",
+  "work": "lore",
+  "transform": "",
   "change": "audit: poacher and billing hooks repeated"
  },
  {
@@ -360,6 +380,8 @@
   ],
   "furry": "furry",
   "gear": "a heavy windlass crossbow, a bolt case at his hip",
+  "work": "leadership",
+  "transform": "",
   "change": "new row for the Crossbow style; colors: watch grey -> olive"
  },
  {
@@ -393,6 +415,8 @@
   ],
   "furry": "furry",
   "gear": "a belt of throwing axes",
+  "work": "artistry",
+  "transform": "",
   "change": "audit: heel showman and betting hook repeated"
  },
  {
@@ -425,7 +449,9 @@
    ]
   ],
   "furry": "furry",
-  "gear": "a long flintlock musket on his shoulder and a lit grenado in his other paw",
+  "gear": "a long flintlock musket in one paw and a lit grenado in the other",
+  "work": "alchemy",
+  "transform": "",
   "change": "new row for the Firearm style"
  },
  {
@@ -459,6 +485,8 @@
   ],
   "furry": "furry",
   "gear": "a hand-thrown barbed whaling harpoon on a long rope",
+  "work": "survival",
+  "transform": "",
   "change": "new row for the Unorthodox style"
  },
  {
@@ -492,6 +520,8 @@
   ],
   "furry": "furry",
   "gear": "a short brass-capped staff with a flame-cage head",
+  "work": "alchemy",
+  "transform": "",
   "change": "audit: four sleeveless skintight leather suits in one table; colors: crimson -> saffron"
  },
  {
@@ -525,6 +555,8 @@
   ],
   "furry": "furry",
   "gear": "a frost-rimed tome",
+  "work": "cooking",
+  "transform": "",
   "change": "wording: the twist said cocoa, the personality spiced milk; audit: second tsundere frost mage; thanked-reaction repeated"
  },
  {
@@ -558,6 +590,8 @@
   ],
   "furry": "furry",
   "gear": "a spiked iron rod crackling with lightning",
+  "work": "intimidation",
+  "transform": "",
   "change": "audit: tough-love sadist repeated"
  },
  {
@@ -591,6 +625,8 @@
   ],
   "furry": "furry",
   "gear": "a bone staff topped with a grinning skull lantern glowing green",
+  "work": "doctor",
+  "transform": "",
   "change": ""
  },
  {
@@ -607,7 +643,7 @@
   "expression": "a tired, sardonic stare",
   "clothing_family": "skintight",
   "clothing_subtype": "scorched sleeveless leathers, gorget",
-  "clothing": "skintight sleeveless ash-charcoal leathers scorched in four colours, a battered steel half-gorget, wrapped furry forearms, tight leggings with a visible bulge at the crotch, wrapped boots",
+  "clothing": "skintight sleeveless ash-charcoal leathers streaked in four colours, a scuffed steel half-gorget, wrapped furry forearms, tight leggings with a visible bulge at the crotch, wrapped boots",
   "colors": [
    [
     "ash charcoal",
@@ -624,6 +660,8 @@
   ],
   "furry": "furry",
   "gear": "a battered iron staff, fire, frost, stone and lightning sparking off it all at once",
+  "work": "leadership",
+  "transform": "",
   "change": "new row for the Elemental style; audit: two burnt-out men in one table; bodysuit-under-coat repeated"
  },
  {
@@ -639,7 +677,7 @@
   "personality": "feral, gleeful, savage, theatrical",
   "expression": "a gleeful, fang-baring leer",
   "clothing_family": "skimpy",
-  "clothing_subtype": "skull cowl and hide hip-wrap",
+  "clothing_subtype": "ragged",
   "clothing": "bare-chested under a wolf-skull cowl and a ragged short blood-orange cape, red sigils daubed on his chest fur, a black hide wrap at the hips over snug shorts with a visible bulge at the crotch, bone arm cuffs, bare paws",
   "colors": [
    [
@@ -657,6 +695,8 @@
   ],
   "furry": "furry",
   "gear": "a jagged bone dagger, a swirling blood-orange moon hanging over his raised paw",
+  "work": "nature",
+  "transform": "",
   "change": "new row for the Blood style; audit: same harness and loincloth on the same key; colors: moon crimson -> blood orange"
  },
  {
@@ -690,6 +730,8 @@
   ],
   "furry": "furry",
   "gear": "music magic: a big war drum at his hip, each beat a ring of force rolling out",
+  "work": "artistry",
+  "transform": "",
   "change": "new row for the Unorthodox style"
  },
  {
@@ -723,6 +765,8 @@
   ],
   "furry": "furry",
   "gear": "a silver hunting horn and a spear of glamour light; spectral fae hounds run at his heel",
+  "work": "animal-handling",
+  "transform": "",
   "change": "new row for the Fae style; audit: same open long coat"
  },
  {
@@ -756,6 +800,8 @@
   ],
   "furry": "furry",
   "gear": "a great tower shield blazing with holy light, a short mace at his hip",
+  "work": "doctor",
+  "transform": "",
   "change": "look: a sun mace in three races"
  },
  {
@@ -788,7 +834,9 @@
    ]
   ],
   "furry": "furry",
-  "gear": "a staff hung with feathers and moonstones, ghostly blue spirit wolves circling him",
+  "gear": "a staff hung with feathers and moonstones, two ghostly blue spirit wolves curled at his feet",
+  "work": "doctor",
+  "transform": "",
   "change": "new row for the Nature style"
  },
  {
@@ -822,6 +870,8 @@
   ],
   "furry": "furry",
   "gear": "a battered hymnal held open and a heavy longsword, candlelight flaring holy as he sings",
+  "work": "crafting",
+  "transform": "",
   "change": "new row for the Faith style; audit: same mail-and-surcoat look on the same key"
  },
  {
@@ -855,6 +905,8 @@
   ],
   "furry": "furry",
   "gear": "a curved war-sword, and ember-yellow dragon fire roaring from his jaws in the shape of a dragon's head",
+  "work": "smithing",
+  "transform": "",
   "change": "new row for the Draconic style; audit: two black-and-red lamellar suits in one table; colors: leather black -> black leather"
  },
  {
@@ -866,8 +918,8 @@
   "name": "Wolfkin beastmaster",
   "body": "musclegut",
   "archetype_family": "gentle giant",
-  "twist": "gruff shy big guy who only talks to his bear",
-  "personality": "gruff, shy, gentle, near-silent; a big guy who only talks to his bear",
+  "twist": "gruff shy big guy who only talks to his wolverine",
+  "personality": "gruff, shy, gentle, near-silent; a big guy who only talks to his wolverine",
   "expression": "a shy, gruff look, eyes slid to one side",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "hide jerkin",
@@ -887,7 +939,9 @@
    ]
   ],
   "furry": "furry",
-  "gear": "a gnarled walking staff; a huge brown bear companion with him in every pose",
+  "gear": "a gnarled walking staff; a big brown wolverine companion with him in every pose",
+  "work": "survival",
+  "transform": "",
   "change": ""
  },
  {
@@ -921,6 +975,8 @@
   ],
   "furry": "furry",
   "gear": "a tall staff hung with carved ancestor masks, ghostly faces flying from them to bite",
+  "work": "crafting",
+  "transform": "",
   "change": "new row for the Unorthodox style; audit: same plain robe on the same key"
  },
  {
@@ -954,6 +1010,8 @@
   ],
   "furry": "furry",
   "gear": "a gardening sickle and an herb satchel",
+  "work": "nature",
+  "transform": "",
   "change": "audit: napper hook repeated; colors: leaf green -> sage green"
  },
  {
@@ -986,7 +1044,9 @@
    ]
   ],
   "furry": "furry",
-  "gear": "a long towing rope coiled over one shoulder and an iron boat hook",
+  "gear": "a long coiled towing rope and an iron boat hook",
+  "work": "athletics",
+  "transform": "",
   "change": "persona: a pay-counting himbo log-hauler repeated two races; setting: denim"
  },
  {
@@ -1020,6 +1080,8 @@
   ],
   "furry": "furry",
   "gear": "a heavy pickaxe and a brass lantern",
+  "work": "mining",
+  "transform": "",
   "change": "audit: overalls repeated; colors: brick red -> cornflower blue"
  },
  {
@@ -1053,6 +1115,8 @@
   ],
   "furry": "furry",
   "gear": "a heavy cleaver and a smoking rack of ribs",
+  "work": "cooking",
+  "transform": "",
   "change": "persona and look: a jolly foodie in white apron and mustard copied the elf cook; audit: butcher's apron draws the same as the smith's apron"
  },
  {
@@ -1086,6 +1150,8 @@
   ],
   "furry": "furry",
   "gear": "a heavy wooden mallet and a long chisel",
+  "work": "crafting",
+  "transform": "",
   "change": ""
  },
  {
@@ -1119,6 +1185,8 @@
   ],
   "furry": "furry",
   "gear": "silver shears and a pincushion bracelet",
+  "work": "tailoring",
+  "transform": "",
   "change": ""
  },
  {
@@ -1152,6 +1220,8 @@
   ],
   "furry": "furry",
   "gear": "a long hunting knife and a coil of snare rope",
+  "work": "survival",
+  "transform": "",
   "change": "setting: oilskin swapped for a period waxed-leather coat; audit: sell-out hook repeated; audit: clothing_subtype renamed from a generic label to name the variant; colors: waxed brown -> waxed brown"
  },
  {
@@ -1185,6 +1255,8 @@
   ],
   "furry": "furry",
   "gear": "a pair of ribboned dancing swords",
+  "work": "artistry",
+  "transform": "",
   "change": "audit: the brief's own example; the bolero repeated"
  },
  {
@@ -1218,6 +1290,8 @@
   ],
   "furry": "furry",
   "gear": "a ledger and a fine silver-bitted bridle",
+  "work": "negotiation",
+  "transform": "",
   "change": "persona: a second loan-shark schemer after the human one; audit: emerald waistcoat repeated"
  },
  {
@@ -1251,6 +1325,8 @@
   ],
   "furry": "furry",
   "gear": "a longsword and a steel-blue company banner",
+  "work": "leadership",
+  "transform": "",
   "change": "military quota moved here off the crossbow row: the fitted captain, peaked cap and huge gauntlets; audit: third captain honouring his dead; tally motif repeated"
  },
  {
@@ -1284,6 +1360,8 @@
   ],
   "furry": "furry",
   "gear": "a spiked iron club",
+  "work": "intimidation",
+  "transform": "",
   "change": "colours: black, blood red and iron was the intimidation scheme in five races"
  },
  {
@@ -1317,6 +1395,8 @@
   ],
   "furry": "furry",
   "gear": "a leather scroll case and a rolled map with brass dividers",
+  "work": "lore",
+  "transform": "",
   "change": ""
  },
  {
@@ -1333,7 +1413,7 @@
   "expression": "a grumpy scowl, ears flat",
   "clothing_family": "revealing",
   "clothing_subtype": "scorched shirt in tatters",
-  "clothing": "a linen shirt with the sleeves burned away, hanging in scorched tatters off his furry chest and belly, soot-black work trousers tight at the hips with a visible bulge at the crotch, an ember-orange cloth tied round his brow, thick leather gloves, heavy boots",
+  "clothing": "a soot-smudged sleeveless linen shirt hanging open off his furry chest and belly, soot-black work trousers tight at the hips with a visible bulge at the crotch, an ember-orange cloth tied round his brow, thick leather gloves, heavy boots",
   "colors": [
    [
     "brown leather",
@@ -1350,6 +1430,8 @@
   ],
   "furry": "furry",
   "gear": "a glowing blade lifted from the quench in long tongs, steam rising",
+  "work": "smithing",
+  "transform": "",
   "change": "look: six identical hammer-and-tongs smiths; he is a bladesmith now; adults: blushing cue dropped; audit: smith's apron repeated"
  },
  {
@@ -1383,6 +1465,8 @@
   ],
   "furry": "furry",
   "gear": "a long dagger and a clay smoke pot",
+  "work": "roguery",
+  "transform": "",
   "change": "adults: no old wolfkin men"
  },
  {
@@ -1415,7 +1499,9 @@
    ]
   ],
   "furry": "furry",
-  "gear": "a coiled stock whip and a saddle slung over one shoulder",
+  "gear": "a coiled stock whip and a saddle",
+  "work": "animal-handling",
+  "transform": "",
   "change": "adults: blushing and bashful cues dropped; colors: black suede -> black suede"
  },
  {
@@ -1449,6 +1535,8 @@
   ],
   "furry": "furry",
   "gear": "a satchel of bandages and a scalpel",
+  "work": "doctor",
+  "transform": "",
   "change": "persona: Doctor was genius scientist in three races (rule 7 spread); setting: the red-cross armband is modern; look: the third white-coat doctor; colors: field leather -> field leather"
  },
  {
@@ -1482,6 +1570,8 @@
   ],
   "furry": "furry",
   "gear": "glowing azure flasks on the bandolier and a brass dropper",
+  "work": "alchemy",
+  "transform": "",
   "change": "persona only: four races had the same reckless self-testing alchemist (rule 7); look kept; colors: dark teal leather -> dark teal leather"
  }
 ]

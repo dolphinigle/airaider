@@ -30,6 +30,8 @@
   ],
   "furry": "ears",
   "gear": "a huge two-handed war hammer with a pink-enamelled head as big as a barrel",
+  "work": "crafting",
+  "transform": "",
   "change": "new row for Two-handed heavy: a huge war hammer on a curvy, not hyper-muscular build"
  },
  {
@@ -63,6 +65,8 @@
   ],
   "furry": "ears",
   "gear": "a long nodachi held in both hands, its black lacquered sheath on her back",
+  "work": "nature",
+  "transform": "",
   "change": "moved from the old Two-handed row to Two-handed graceful (her nodachi is the graceful two-hander); persona changed from stoic warrior, which three races had on this key (rule 7); look kept; colors: burnt orange -> indigo"
  },
  {
@@ -96,6 +100,8 @@
   ],
   "furry": "ears",
   "gear": "a long glaive with a gold-banded shaft",
+  "work": "leadership",
+  "transform": "",
   "change": "audit: new twist: guard of a fallen throne; colors: crimson -> black"
  },
  {
@@ -129,6 +135,8 @@
   ],
   "furry": "ears",
   "gear": "a flanged mace and a tall tower shield",
+  "work": "smithing",
+  "transform": "",
   "change": "audit: new twist (rival-knight tsundere) and outfit (black knight's full plate)"
  },
  {
@@ -162,6 +170,8 @@
   ],
   "furry": "ears",
   "gear": "twin curved daggers",
+  "work": "athletics",
+  "transform": "",
   "change": "critic: burnt orange near-duplicated the table's graceful row -> teal; audit: new twist: a street acrobat"
  },
  {
@@ -195,6 +205,8 @@
   ],
   "furry": "ears",
   "gear": "a katana in a lacquered violet sheath",
+  "work": "roguery",
+  "transform": "",
   "change": "critic (style): a nodachi is a two-hander -> katana; audit: new twist: champion for both sides; colors: navy -> violet"
  },
  {
@@ -228,6 +240,8 @@
   ],
   "furry": "ears",
   "gear": "coral hand wraps up to the elbows and steel-capped boots",
+  "work": "intimidation",
+  "transform": "",
   "change": "audit: new twist and outfit: trophy-collecting giant-hunter in a loincloth; colors: scarlet -> chartreuse"
  },
  {
@@ -261,6 +275,8 @@
   ],
   "furry": "ears",
   "gear": "no weapon: her own long hooked cat claws on her human hands and a lashing tail, raking in a low pounce",
+  "work": "cooking",
+  "transform": "",
   "change": "Berserk becomes Natural weapons (D-0580): renamed, the iron tiger claws are dropped and she fights with her own claws and tail; persona and look kept; critic (adults): \"girl\" and giggles -> a grown woman's low laugh; colors: tawny gold -> tawny gold"
  },
  {
@@ -294,6 +310,8 @@
   ],
   "furry": "ears",
   "gear": "a kusarigama: a sickle on a long weighted chain, whirled around her",
+  "work": "roguery",
+  "transform": "",
   "change": "new row for Unorthodox (Melee): a chain-sickle; colors: midnight plum -> magenta"
  },
  {
@@ -327,6 +345,8 @@
   ],
   "furry": "ears",
   "gear": "a short horse bow and a hip quiver of arrows",
+  "work": "survival",
+  "transform": "",
   "change": "audit: twist no longer counts kills; colors: maroon -> olive"
  },
  {
@@ -360,6 +380,8 @@
   ],
   "furry": "ears",
   "gear": "a repeating crossbow with a box magazine of bolts on top",
+  "work": "athletics",
+  "transform": "",
   "change": "new row for Crossbow (her table's old Shooting row is a bow archer and stays on Bow); colors: dusk grey -> midnight blue"
  },
  {
@@ -393,6 +415,8 @@
   ],
   "furry": "ears",
   "gear": "a bandolier of balanced throwing knives, three fanned in each hand",
+  "work": "artistry",
+  "transform": "",
   "change": "chakrams swapped for circus throwing knives: four races' Throwing rows threw chakrams (rule 7 look spread); persona and outfit kept; critic (adults): bratty grin -> a grown star's vanity, family smug tease; family label brat -> smug tease; audit: new twist: blindfolded for the look"
  },
  {
@@ -426,6 +450,8 @@
   ],
   "furry": "ears",
   "gear": "a short brass hand cannon braced on her hip, smoke curling from the muzzle",
+  "work": "alchemy",
+  "transform": "",
   "change": "new row for Firearm, in the new military family; colors: artillery black -> artillery black"
  },
  {
@@ -459,6 +485,8 @@
   ],
   "furry": "ears",
   "gear": "a set of weighted leather bolas whirling overhead",
+  "work": "animal-handling",
+  "transform": "",
   "change": "new row for Unorthodox (Ranged): bolas"
  },
  {
@@ -474,8 +502,8 @@
   "personality": "wild, hot-tempered, reckless; torches a tavern a week and sneaks back to pay for it",
   "expression": "a hungry, wild grin, eyes burning",
   "clothing_family": "revealing",
-  "clothing_subtype": "scorched cut-out leather dress",
-  "clothing": "a short scorched fuchsia leather dress laced at the sides with cut-outs over her hips and a ragged hem, a charred-black cropped capelet, rusted-iron arm cuffs, black sandals laced up the calf",
+  "clothing_subtype": "flame-hemmed cut-out leather dress",
+  "clothing": "a short fuchsia leather dress laced at the sides with cut-outs over her hips and a hem cut in flame-shaped points, a charred-black cropped capelet, rusted-iron arm cuffs, black sandals laced up the calf",
   "colors": [
    [
     "fuchsia",
@@ -492,6 +520,8 @@
   ],
   "furry": "ears",
   "gear": "a ruby-tipped staff wreathed in fire",
+  "work": "cooking",
+  "transform": "",
   "change": "adults sweep: \"bad girl\" -> witch; audit: outfit now a scorched cut-out leather dress; colors: deep red -> fuchsia"
  },
  {
@@ -525,6 +555,8 @@
   ],
   "furry": "ears",
   "gear": "a frost-bound ledger whose pages fly out as ice blades",
+  "work": "negotiation",
+  "transform": "",
   "change": "persona changed from the kuudere ice queen the Frost rows of every race shared (rule 7); look kept; critic (style): the frozen hand mirror read as Unorthodox mirror magic and copied the wolfkin row -> frost ledger; audit: outfit now a cut-out bodice and fur bolero; adults check: pleated skirt removed; colors: pale lavender -> pale lavender"
  },
  {
@@ -558,6 +590,8 @@
   ],
   "furry": "ears",
   "gear": "a sparking storm orb floating above her palm, her hair and tail fluffed up with crackling static",
+  "work": "doctor",
+  "transform": "",
   "change": "critic (adults): giggly, tongue out -> a wild grin; lusty: persona genki -> lusty: static crackles in her hair and tail when a brawny man passes; keyhole top, static in gear"
  },
  {
@@ -591,6 +625,8 @@
   ],
   "furry": "ears",
   "gear": "a grimoire bound in black leather",
+  "work": "tailoring",
+  "transform": "",
   "change": "critic: platform boots are modern goth -> heeled boots; audit: outfit now a gothic cut-out corset dress with a top hat; colors: black -> black"
  },
  {
@@ -624,6 +660,8 @@
   ],
   "furry": "ears",
   "gear": "a crystal wand spraying fire, frost, lightning and wind all at once",
+  "work": "alchemy",
+  "transform": "",
   "change": "new row for Elemental; audit: new twist: casts for looks; audit: outfit now a rainbow-ribboned bodysuit"
  },
  {
@@ -639,7 +677,7 @@
   "personality": "cocky, loyal, vicious; bleeds first and grins",
   "expression": "a smug, fanged smirk",
   "clothing_family": "skimpy",
-  "clothing_subtype": "slashed short slip-dress",
+  "clothing_subtype": "ragged",
   "clothing": "a torn rose-pink slip-dress hacked short and knotted at the hip, slashes showing her bare midriff, a fuchsia leather choker, bone-bead bracelets, bandaged knuckles, black lace-up boots",
   "colors": [
    [
@@ -657,6 +695,8 @@
   ],
   "furry": "ears",
   "gear": "a curved bloodletting knife, her blood arcing into crimson whips and blades",
+  "work": "intimidation",
+  "transform": "",
   "change": "new row for Blood; audit: new twist: bleeds into blades; audit: outfit now a slashed short slip-dress; colors: blood red -> rose pink"
  },
  {
@@ -690,6 +730,8 @@
   ],
   "furry": "ears",
   "gear": "a silver music box whose tune shapes into glowing notes that cut and shield",
+  "work": "artistry",
+  "transform": "",
   "change": "new row for Unorthodox (Magic): music magic"
  },
  {
@@ -723,6 +765,8 @@
   ],
   "furry": "ears",
   "gear": "a fae glamour: she flickers in and out of sight, leaving a glowing grin behind",
+  "work": "lore",
+  "transform": "",
   "change": "new row for Fae"
  },
  {
@@ -756,6 +800,8 @@
   ],
   "furry": "ears",
   "gear": "a gilded bell staff whose ringing spreads rings of radiant light",
+  "work": "cooking",
+  "transform": "",
   "change": "nun's habit swapped for sun-priestess vestments: three races' Holy rows wore a nun's habit (rule 7 look spread); persona kept; key spread: four Holy rows had a sun motif -> bells ringing out light; audit: new twist: a boisterous battle nun"
  },
  {
@@ -788,7 +834,9 @@
    ]
   ],
   "furry": "ears",
-  "gear": "a bone-hung shaman staff, a great glowing white tiger spirit prowling beside her",
+  "gear": "a bone-hung shaman staff, a glowing white tiger spirit prowling beside her",
+  "work": "nature",
+  "transform": "",
   "change": "new row for Nature (Spirit): a shaman with an animal spirit; audit: outfit now a tiger-pelt cloak over a plunging hide dress; colors: tiger white -> tiger white"
  },
  {
@@ -822,6 +870,8 @@
   ],
   "furry": "ears",
   "gear": "a staff of sacred bells and a folded paper prayer",
+  "work": "animal-handling",
+  "transform": "",
   "change": "new row for Faith: prayer and sacred bells"
  },
  {
@@ -854,7 +904,9 @@
    ]
   ],
   "furry": "ears",
-  "gear": "a gold dance pole, a long red-and-gold dragon spirit following her every move",
+  "gear": "a gold dance pole, a slender, ribbon-like red-and-gold spirit dragon, no bigger than a tiger, coiling around her every move",
+  "work": "artistry",
+  "transform": "",
   "change": "new row for Draconic"
  },
  {
@@ -888,6 +940,8 @@
   ],
   "furry": "ears",
   "gear": "a big grey lynx companion with tufted ears",
+  "work": "survival",
+  "transform": "",
   "change": "critic (adults): \"wild girl\" -> wild woman; audit: new twist and outfit: a caravan survivor in furs; colors: lynx grey -> lynx grey"
  },
  {
@@ -921,6 +975,8 @@
   ],
   "furry": "ears",
   "gear": "an iron lantern full of drifting ghost lights that fly out to fight",
+  "work": "lore",
+  "transform": "",
   "change": "new row for Unorthodox (Spirit): a lantern of spirits"
  },
  {
@@ -954,6 +1010,8 @@
   ],
   "furry": "ears",
   "gear": "a copper watering can and a basket of herbs",
+  "work": "nature",
+  "transform": "",
   "change": "audit: new twist: chases butterflies, finds the right herb; colors: sage green -> mint green"
  },
  {
@@ -987,6 +1045,8 @@
   ],
   "furry": "ears",
   "gear": "a long coil of knotted hauling rope with an iron weight at the end",
+  "work": "athletics",
+  "transform": "",
   "change": "adults check: youthful cue removed"
  },
  {
@@ -1020,6 +1080,8 @@
   ],
   "furry": "ears",
   "gear": "a pickaxe and a leather pouch bulging with gems",
+  "work": "mining",
+  "transform": "",
   "change": ""
  },
  {
@@ -1053,6 +1115,8 @@
   ],
   "furry": "ears",
   "gear": "a rolling pin, a cloth piping bag and a tray of fruit tarts",
+  "work": "cooking",
+  "transform": "",
   "change": "audit: new twist: birthday cakes on the wrong day"
  },
  {
@@ -1086,6 +1150,8 @@
   ],
   "furry": "ears",
   "gear": "a saw and a mallet",
+  "work": "crafting",
+  "transform": "",
   "change": "critic: denim overalls and tank top are modern -> bib-apron and laced linen shirt"
  },
  {
@@ -1119,6 +1185,8 @@
   ],
   "furry": "ears",
   "gear": "golden shears and a spool of rose-gold ribbon",
+  "work": "tailoring",
+  "transform": "",
   "change": "audit: new twist: sells her taste, not secrets"
  },
  {
@@ -1152,6 +1220,8 @@
   ],
   "furry": "ears",
   "gear": "a hunting knife and a long ash walking staff",
+  "work": "survival",
+  "transform": "",
   "change": "critic: shapeless plain clothes -> fitted tunic and breeches (still non-revealing, plain); family label dojikko -> klutz"
  },
  {
@@ -1185,6 +1255,8 @@
   ],
   "furry": "ears",
   "gear": "a fiddle and bow",
+  "work": "artistry",
+  "transform": "",
   "change": "persona and outfit changed: every race's Artistry row was an idol/diva in a gown (rule 7); colors and fiddle kept; colors: sapphire blue -> mustard"
  },
  {
@@ -1218,6 +1290,8 @@
   ],
   "furry": "ears",
   "gear": "a contract scroll and a rose-gold abacus",
+  "work": "negotiation",
+  "transform": "",
   "change": "critic: pencil skirt and office suit are modern -> velvet skirt, merchant's finery; colors: emerald -> mauve"
  },
  {
@@ -1251,6 +1325,8 @@
   ],
   "furry": "ears",
   "gear": "a war banner on a pole",
+  "work": "leadership",
+  "transform": "",
   "change": "clothing family relabeled revealing -> military (new family); outfit unchanged; audit: new twist: the voice is the signal"
  },
  {
@@ -1284,6 +1360,8 @@
   ],
   "furry": "ears",
   "gear": "a barbed whip coiled on her hip and a black ledger",
+  "work": "intimidation",
+  "transform": "",
   "change": "critic: debt collector with a spiked chain copied the human row -> hostess with a barbed whip; audit: new twist: interrogator, not a third debt collector; colors: black -> black"
  },
  {
@@ -1317,6 +1395,8 @@
   ],
   "furry": "ears",
   "gear": "a heavy tome and a candle in a brass holder",
+  "work": "lore",
+  "transform": "",
   "change": "critic: cardigan, pencil skirt and office suit are modern and copied the human Lore row -> archivist's gown; audit: outfit now a buttoned archivist's coat-dress with sleeve guards; colors: brown -> slate blue"
  },
  {
@@ -1350,6 +1430,8 @@
   ],
   "furry": "ears",
   "gear": "a forge hammer and a sloshing quench bucket",
+  "work": "smithing",
+  "transform": "",
   "change": "critic: third nap twist -> testing forge mistress; key spread: every Smithing row wore the same bib apron -> kilt-apron"
  },
  {
@@ -1383,6 +1465,8 @@
   ],
   "furry": "ears",
   "gear": "a roll of lockpicks and a slim stiletto",
+  "work": "roguery",
+  "transform": "",
   "change": "persona and look changed: three races' Roguery rows were tricksters in dark bodysuits (rule 7)"
  },
  {
@@ -1416,6 +1500,8 @@
   ],
   "furry": "ears",
   "gear": "a coiled drover's whip",
+  "work": "animal-handling",
+  "transform": "",
   "change": "critic: gingham, denim cutoffs and cowboy boots are modern and copied the human row -> caravan muleteer; audit: new twist: a horse-trader"
  },
  {
@@ -1449,6 +1535,8 @@
   ],
   "furry": "ears",
   "gear": "a medical bag and rolls of bandages",
+  "work": "doctor",
+  "transform": "",
   "change": "military moved here from Firearm (key spread), and the white doctor's coat dropped (critic: white coats on most Doctor rows); critic: sky blue shared with Weapon and shield -> sage"
  },
  {
@@ -1482,6 +1570,8 @@
   ],
   "furry": "ears",
   "gear": "glowing vials and a mortar and pestle",
+  "work": "alchemy",
+  "transform": "",
   "change": "family label recluse (otaku / NEET adapted) -> recluse; audit: new twist: trades through a hatch"
  }
 ]

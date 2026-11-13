@@ -565,4 +565,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0583](D-0583-class-passives-by-place-in-the-squad-melee-stronger-at-the-f.md) | Class passives by place in the squad: Melee stronger at the front, Ranged stronger behind | accepted | designer | 2026-11-13 |
 | [D-0584](D-0584-a-merc-s-fighting-style-is-a-trait.md) | A merc's fighting style is a trait | accepted | designer | 2026-11-13 |
 | [D-0585](D-0585-a-merc-can-hold-two-combat-skills-the-second-does-not-fight.md) | A merc can hold two combat skills: the second does not fight | accepted | designer | 2026-11-13 |
+| [D-0586](D-0586-unit-art-pose-rules-round-2-companions-up-to-tiger-size-on-t.md) | "Unit art pose rules round 2: companions up to tiger size on the character sheet, beast form shown two-in-one, work trade on the sheet, leisure from what the merc likes" | accepted | designer | 2026-11-14 |
 <!-- index:end -->
