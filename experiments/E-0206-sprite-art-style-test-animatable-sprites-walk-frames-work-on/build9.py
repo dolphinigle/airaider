@@ -41,7 +41,7 @@ for c in ['wolf', 'alch']:
                           ex=['neutral', 'happy / confident', 'serious / angry', 'sad / hurt' if k == 'a' else 'shocked / flustered'], cost=CL[t.format(c)]['cost']))
 import subprocess
 SH = []  # rounds 10-11 raw sheets with their grid check
-for t, lab in [('r11s-mini-alch', 'new layout (rest on top), splash only, alchemist a'), ('r11s-mini-alch-b', 'new layout, splash only, alchemist b (wrote box numbers)'), ('r11s-mini-wolf', 'new layout, splash only, wolf'),
+for t, lab in [('r12s-mini-alch', 'latest layout (walk at the bottom), alchemist a'), ('r12s-mini-alch-b', 'latest layout, alchemist b'), ('r12s-mini-wolf', 'latest layout, wolf'), ('r11s-mini-alch', 'new layout (rest on top), splash only, alchemist a'), ('r11s-mini-alch-b', 'new layout, splash only, alchemist b (wrote box numbers)'), ('r11s-mini-wolf', 'new layout, splash only, wolf'),
                ('r10-mini-alch', 'old layout (rest at bottom), splash + faces, alchemist a'), ('r10-mini-alch-b', 'old layout, splash + faces, alchemist b'), ('r10s-mini-alch', 'old layout, splash only, alchemist'),
                ('r10-mini-wolf', 'old layout, splash + faces, wolf a'), ('r10-mini-wolf-b', 'old layout, splash + faces, wolf b'), ('r10s-mini-wolf', 'old layout, splash only, wolf')]:
     g = subprocess.run(['python3', os.path.join(HERE, 'grid-check.py'), os.path.join(HERE, 'raw', t + '.png'), '1,1,1,1,1', '1,1,1,1,1', '1,1,1,2'], capture_output=True, text=True).stdout.split('|', 1)[1].strip()

@@ -14,7 +14,7 @@ from scipy import ndimage
 from scipy.cluster.vq import kmeans2, vq
 HERE = os.path.dirname(os.path.abspath(__file__)); RAW = os.path.join(HERE, 'raw'); OUT = os.path.join(RAW, 'frames8')
 os.makedirs(OUT, exist_ok=True)
-NAMES_BY = {'r11s': ['idleA', 'idleB', 'serious', 'restA', 'restB', 'walkA', 'walkB', 'leisure', 'victory', 'hurt', 'workA', 'workB', 'windup', 'attack'], 'r10s': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'serious', 'hurt', 'leisure', 'workA', 'workB', 'restA', 'restB', 'windup', 'attack'], 'r10': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'serious', 'hurt', 'leisure', 'workA', 'workB', 'restA', 'restB', 'windup', 'attack'], 'r8c': ['idleA', 'idleB', 'victory', 'workA', 'walkA', 'walkB', 'hurt', 'workB', 'restA', 'restB', 'windup', 'attack'], 'r8f': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'hurt', 'workA', 'workB', 'restA', 'restB', 'attack'], 'r8s': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'hurt', 'trade1A', 'trade1B', 'trade2A', 'trade2B', 'restA', 'restB', 'windup', 'attack'], 'r8o': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'restA', 'restB', 'windup', 'attack', 'hurt', 'workA', 'workB'], 'w2p': ['idleA', 'idleB', 'walkA', 'walkB', 'windup', 'attack', 'hurt', 'victory', 'workA', 'workB', 'rest'], 'w2': ['idleA', 'idleB', 'walkA', 'walkB', 'windup', 'attack', 'hurt', 'victory', 'workA', 'workB', 'rest'],
+NAMES_BY = {'r12s': ['idleA', 'idleB', 'leisure', 'restA', 'restB', 'serious', 'hurt', 'victory', 'workA', 'workB', 'walkA', 'walkB', 'windup', 'attack'], 'r11s': ['idleA', 'idleB', 'serious', 'restA', 'restB', 'walkA', 'walkB', 'leisure', 'victory', 'hurt', 'workA', 'workB', 'windup', 'attack'], 'r10s': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'serious', 'hurt', 'leisure', 'workA', 'workB', 'restA', 'restB', 'windup', 'attack'], 'r10': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'serious', 'hurt', 'leisure', 'workA', 'workB', 'restA', 'restB', 'windup', 'attack'], 'r8c': ['idleA', 'idleB', 'victory', 'workA', 'walkA', 'walkB', 'hurt', 'workB', 'restA', 'restB', 'windup', 'attack'], 'r8f': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'hurt', 'workA', 'workB', 'restA', 'restB', 'attack'], 'r8s': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'hurt', 'trade1A', 'trade1B', 'trade2A', 'trade2B', 'restA', 'restB', 'windup', 'attack'], 'r8o': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'restA', 'restB', 'windup', 'attack', 'hurt', 'workA', 'workB'], 'w2p': ['idleA', 'idleB', 'walkA', 'walkB', 'windup', 'attack', 'hurt', 'victory', 'workA', 'workB', 'rest'], 'w2': ['idleA', 'idleB', 'walkA', 'walkB', 'windup', 'attack', 'hurt', 'victory', 'workA', 'workB', 'rest'],
             'w3': ['idleA', 'idleB', 'walkA', 'walkB', 'walkC', 'hurt', 'attack', 'victory', 'workA', 'workB', 'rest']}
 NAMES = NAMES_BY['w2']
 PIX = {'hibit': (96, 48)}  # true-pixel figure height, palette size
@@ -47,14 +47,14 @@ for c in ['wolf', 'alch']:
     JOBS.append((os.path.join(RAW, f'r8o-mini-{c}-medsplash.png'), f'mini-{c}-r8o', 'mini', os.path.join(RAW, f'r7-splash-{c}-med.png')))
     JOBS.append((os.path.join(RAW, f'r8c-mini-{c}-medsplash-a.png'), f'mini-{c}-r8c', 'mini', os.path.join(RAW, f'r7-splash-{c}-med.png')))  # every row 3 narrow + 1 wide
     JOBS.append((os.path.join(RAW, f'r8f-mini-{c}-medsplash-a.png'), f'mini-{c}-r8f', 'mini', os.path.join(RAW, f'r7-splash-{c}-med.png')))  # designer's 4x3
-    for t2 in ['r11s-mini-{}', 'r11s-mini-{}-b']:
+    for t2 in ['r11s-mini-{}', 'r11s-mini-{}-b', 'r12s-mini-{}', 'r12s-mini-{}-b']:
         if os.path.exists(os.path.join(RAW, t2.format(c) + '.png')): JOBS.append((os.path.join(RAW, t2.format(c) + '.png'), 'mini-' + c + '-' + t2.split('-')[0] + ('b' if t2.endswith('-b') else ''), 'mini', os.path.join(RAW, f'r9-splash-{c}-c.png')))
     for t2, sf in [('r10-mini-{}-b', 'r9-splash-{}-c.png'), ('r10s-mini-{}', 'r9-splash-{}-c.png')]:
         JOBS.append((os.path.join(RAW, t2.format(c) + '.png'), 'mini-' + c + '-' + t2.split('-')[0] + ('b' if t2.endswith('-b') else ''), 'mini', os.path.join(RAW, sf.format(c))))
     JOBS.append((os.path.join(RAW, f'r10-mini-{c}.png'), f'mini-{c}-r10', 'mini', os.path.join(RAW, f'r9-splash-{c}-c.png')))  # round 10
     JOBS.append((os.path.join(RAW, f'r8s-mini-{c}-medsplash-a.png'), f'mini-{c}-r8s', 'mini', os.path.join(RAW, f'r7-splash-{c}-med.png')))  # designer's swapped layout
 for p, tag, style, splash_file in JOBS:
-    NAMES = NAMES_BY[tag.split('-')[2].rstrip('b') if tag.split('-')[2].startswith(('r10', 'r11')) else tag.split('-')[2]]
+    NAMES = NAMES_BY[tag.split('-')[2].rstrip('b') if tag.split('-')[2].startswith(('r10', 'r11', 'r12')) else tag.split('-')[2]]
     SRC[tag] = os.path.basename(p)
     rgb = np.array(Image.open(p).convert('RGB')); H, W = rgb.shape[:2]
     cm = cyan(rgb)
