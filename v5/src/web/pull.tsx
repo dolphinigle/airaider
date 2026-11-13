@@ -16,6 +16,7 @@ import type { PullCard, RevealStep } from '../engine/index';
 import { BASE_GLYPH, leanIcon, leanShape, leanTip, pullCards, pullKindName, pullMetNote, pullOrder, pullRarity, pullSummary, revealSteps } from '../engine/index';
 import { HitMark, Icon, IconKey, LeanChip, LeanChips, QualityStar, SkillStar, StarRow, TicketStar, TraitIcon, starNum, tipProps } from './icons';
 import { KIND_ICON } from './look';
+import { qualityIcon } from './AttrIcon';
 import './pull.css';
 
 const reduced = (): boolean => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return false; } };
@@ -188,7 +189,7 @@ function Climb({ x }: { x: Extract<RevealStep, { k: 'floor' }> }) {
   const lines = [`Landed ${starNum(x.got)} (${pc(x.p)})`, `floor ${starNum(x.floor)}`, ...x.dist.map(([st, p]) => `${starNum(st)}: ${pc(p)}`)];
   return (
     <div className="cfloor" data-testid="careful-floor">
-      <Icon shape={leanShape(x.lean)} glyph={leanIcon(x.lean)} tip={leanTip(x.lean)} />
+      <Icon shape={leanShape(x.lean)} glyph={qualityIcon(x.lean.group, x.lean.name, leanIcon(x.lean))} tip={leanTip(x.lean)} />
       <span className={`cf-stars${at >= x.got ? ' on' : ''}`} {...tipProps(lines)}><StarRow n={at} size="lg" tip={false} /></span>
       {at >= x.got && x.got > x.floor && <span className="up">▲ above the floor!</span>}
     </div>

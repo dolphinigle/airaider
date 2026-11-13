@@ -87,16 +87,29 @@ export const byId = (cs: Choice[], id: string): Choice | undefined => cs.find(c 
 export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 export const unitById = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].find(m => m.id === id);
 
-// ------------------------------------------------------------ production tiles (D-0549; E-0196, E-0197)
+// ------------------------------------------------------------ production tiles (D-0549, D-0560; E-0196, E-0197, E-0205)
 
-/** The buildings with tile art so far, and the pictures each has (its goods, plus 'empty' and, a halting building, 'winter'). */
+/** Every tiled building's pictures (its goods, plus 'empty' and, a building that halts its food in winter, 'winter'). */
 const TILE_ART: Record<string, string[]> = {
   Farm: ['vegetables', 'flax', 'grain', 'fruit', 'flowers', 'empty', 'winter'],
-  Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'empty'],
+  Pasture: ['milk', 'meat', 'hides', 'wool', 'honey', 'fertilizer', 'beasts', 'empty', 'winter'],
+  "Hunter's Lodge": ['herbs', 'meat', 'hides', 'fish', 'empty', 'winter'],
+  'Work Yard': ['wood', 'water', 'sand', 'empty'],
+  Mine: ['coal', 'stone', 'iron ore', 'gems', 'empty'],
+  Workshop: ['woodenware', 'rope', 'planks', 'games', 'parchment', 'practice weapons', 'clay', 'pottery', 'salt', 'empty'],
+  Tailor: ['linen', 'leather', 'basic clothes', 'boots', 'bandages', 'cloak', 'belts and clasps', 'fine clothes', 'fine boots', 'empty'],
+  Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'empty'],
+  'Alchemy Lab': ['oil', 'soap', 'salve', 'spirits', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'empty'],
+  Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'empty'],
+  Icehouse: ['frost essence', 'empty'],
+  Shrine: ['holy essence', 'empty'],
+  'Ritual Site': ['dark essence', 'empty'],
+  Pyre: ['fire essence', 'empty'],
+  Laboratory: ['lightning essence', 'strong fertilizer', 'empty'],
 };
-/** A tile's top view of the plot (or station); null where the building has none yet (the GUI draws the good's icon on its ground). */
+/** A tile's top view of the plot (or station), spaces as hyphens; null for a picture not drawn (the GUI draws the good's icon on its ground). */
 export const tileImg = (building: string, key: string): string | null =>
-  TILE_ART[building]?.includes(key) ? `img/tiles/${buildingSlug(building)}-${key}.jpg` : null;
+  TILE_ART[building]?.includes(key) ? `img/tiles/${buildingSlug(building)}-${key.replace(/ /g, '-')}.jpg` : null;
 
 // ------------------------------------------------------------ goods icons (D-0551 designer note: one transparent icon a good, a ground added where needed)
 

@@ -17,6 +17,7 @@ import {
 import { KIND_ICON, buildingImg, byId, r1 } from '../look';
 import { ChoiceBtn } from '../ui';
 import { LeanChip, QualityStar, StarRow, starNum } from '../icons';
+import { qualityIcon } from '../AttrIcon';
 import { Badge, Chip, PortraitCard, ScreenHead, Stepper, tip } from '../kit';
 import { Rest, relicWhere, sameSlot, unitOf } from './parts';
 import type { ScreenProps } from './props';
@@ -269,7 +270,7 @@ function FitTile({ s, f, r, c, live, send }: { s: GameState; f: SlotFit; r: Reli
         {KIND_MARK[f.slot.kind] && (b || m) && <span className="fg-fk" aria-hidden="true">{KIND_MARK[f.slot.kind]}</span>}
         {f.cur && <span className="fg-fcur" aria-hidden="true">{TYPE_GLYPH[f.cur.type] ?? '🏺'}</span>}
       </span>
-      {wants.length > 0 && <span className="fg-wants" aria-hidden="true">{wants.map((w, i) => <span key={i} className={fit.held[i] ? 'hit' : ''}>{qualityGlyph(w.group, w.value)}</span>)}</span>}
+      {wants.length > 0 && <span className="fg-wants" aria-hidden="true">{wants.map((w, i) => <span key={i} className={fit.held[i] ? 'hit' : ''}>{qualityIcon(w.group, w.value, qualityGlyph(w.group, w.value))}</span>)}</span>}
       {f.gain != null
         ? <Chip size="sm" tone={f.gain > 0 ? 'ok' : f.gain < 0 ? 'bad' : 'plain'} icon="🎯" n={`${f.gain > 0 ? '+' : ''}${r1(f.gain)}`} tip={['Fit gain', f.cur ? `${f.now} → ${f.score}` : `${f.score} in an empty slot`, f.effect]} />
         : <Chip size="sm" icon="🤚" tip={['Equipped', equipText(r, m)]} />}

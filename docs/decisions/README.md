@@ -537,4 +537,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0552](D-0552-some-goods-need-a-minimum-skill-workers-are-assigned-to-tile.md) | Some goods need a minimum skill; workers are assigned to tiles automatically by a greedy plan | accepted | claude | 2026-11-13 |
 | [D-0553](D-0553-production-tiles-how-the-engine-builds-d-0549-one-plan-in-bu.md) | Production tiles: how the engine builds D-0549 (one plan in buildingWp, ticks removed, toggles on the workers' work, Auto planner, bot habits) | accepted | claude | 2026-11-13 |
 | [D-0556](D-0556-combat-overhaul-four-combat-classes-one-attack-and-one-timer.md) | Combat overhaul: four combat classes, one attack and one timer per unit | proposed | designer | 2026-11-13 |
+| [D-0560](D-0560-every-production-building-s-tiles-show-a-top-view-picture-th.md) | Every production building's tiles show a top-view picture, the goods rail shows icons with the name on hover, and attributes get image icons | accepted | designer | 2026-11-13 |
 <!-- index:end -->

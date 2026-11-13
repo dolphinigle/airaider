@@ -18,6 +18,7 @@ import { MOD } from '../../ai/prompts/common';
 import { SKILL_ICON, byId, mercImg, pct, r1, type Pose } from '../look';
 import { ChoiceBtn, Splash, type Send } from '../ui';
 import { StarRow, TraitIcon } from '../icons';
+import { AttrIcon } from '../AttrIcon';
 import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, ScreenHead, Slot, num, tip } from '../kit';
 import { ATTR_DOES, ATTR_ICON, RelicSocket, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
@@ -163,7 +164,7 @@ function Attrs({ m }: { m: Merc }) {
       const e = attrEffects(m, a), d = round1(e.own * 100), k = round1(e.skills * 100), own = attrTenths(m, a, false);
       return (
         <span key={a} className="mc-attr" {...tip([a, attrText(m, a), `${sign(d)}% ${ATTR_DOES[a]}`, `${sign(k)}% its skills`, own !== m.attrs[a] ? `rolled ${tenths(m.attrs[a])}` : null])}>
-          <span className="mc-aic" aria-hidden="true">{ATTR_ICON[a]}</span><b>{tenths(attrTenths(m, a))}</b>
+          <span className="mc-aic" aria-hidden="true"><AttrIcon attr={a} /></span><b>{tenths(attrTenths(m, a))}</b>
         </span>
       );
     })}</div>

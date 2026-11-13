@@ -18,6 +18,7 @@ import { ChoiceBtn, Splash } from '../ui';
 import { Icon, IconKey, LeanChips, StarRow, TicketStar, UnitIcons, starNum } from '../icons';
 import { Badge, Chip, Drawer, IconBtn, ScreenHead, tip } from '../kit';
 import { ATTR_DOES, ATTR_ICON, Rest } from './parts';
+import { AttrIcon } from '../AttrIcon';
 import type { ScreenProps } from './props';
 import './unknowns.css';
 
@@ -47,7 +48,7 @@ function ShelfTicket({ t, no, rv, sell, rare, send }: { t: Ticket; no: number; r
 function Attrs({ m }: { m: Merc }) {
   return (
     <span className="un-attrs" role="img" aria-label="Attributes" {...tip(['Attributes', attrsText(m), ...ATTRS.map(a => `${ATTR_ICON[a] ?? ''} ${a}: ${ATTR_DOES[a] ?? ''}`)])}>
-      {ATTRS.map(a => <span key={a} className="un-attr"><span aria-hidden="true">{ATTR_ICON[a]}</span><b>{tenths(attrTenths(m, a))}</b></span>)}
+      {ATTRS.map(a => <span key={a} className="un-attr"><span aria-hidden="true"><AttrIcon attr={a} /></span><b>{tenths(attrTenths(m, a))}</b></span>)}
     </span>
   );
 }
