@@ -1,0 +1,127 @@
+<title>GPT Image Model Shootout</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral+SC:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: verdict, price table, then a sample matrix (rows: what was drawn, columns: model), GIFs, method notes. The game's own fonts. */
+:root{
+  --bg:#eeeae3; --panel:#f8f6f1; --ink:#26221f; --muted:#6a625a; --line:#d6cec2; --accent:#8e3a24; --good:#2d6a3a; --goodbg:#e3efe3; --check-a:#e3ddd2; --check-b:#d9d2c5;
+  --display:"Spectral SC",Georgia,serif; --body:"Source Sans 3",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1b1917; --panel:#24211e; --ink:#ede6dc; --muted:#a59a8d; --line:#3b3530; --accent:#e08a66; --good:#86c993; --goodbg:#22301f; --check-a:#2a2622; --check-b:#24201d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1b1917; --panel:#24211e; --ink:#ede6dc; --muted:#a59a8d; --line:#3b3530; --accent:#e08a66; --good:#86c993; --goodbg:#22301f; --check-a:#2a2622; --check-b:#24201d; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)}
+[hidden]{display:none!important}
+.wrap{max-width:1200px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:30px}
+h1,h2{font-family:var(--display);font-weight:700;margin:0;text-wrap:balance}
+h1{font-size:2.2rem;line-height:1.1} h2{font-size:1.4rem}
+p{margin:0;max-width:72ch}
+.eyebrow{font:500 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.lead{color:var(--muted)}
+header,section{display:grid;gap:12px}
+.verdict{background:var(--goodbg);border-left:4px solid var(--good);padding:14px 18px;border-radius:0 10px 10px 0;display:grid;gap:6px}
+.verdict b{color:var(--good)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top}
+th:first-child,td:first-child{text-align:left}
+thead th{font:500 .7rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--panel)}
+tbody tr:last-child td{border-bottom:0}
+tr.pick td{background:var(--goodbg)}
+td .tok{display:block;font:500 .7rem var(--mono);color:var(--muted)}
+td .m{font-weight:700}
+.cap{font-size:.88rem;color:var(--muted)}
+.matrix{overflow-x:auto}
+.mgrid{display:grid;grid-template-columns:150px repeat(5,minmax(150px,1fr));gap:8px;min-width:900px;align-items:start}
+.mh{font:600 .85rem var(--body);padding:4px 2px}
+.mh small{display:block;font:500 .68rem var(--mono);color:var(--muted)}
+.rl{font:600 .9rem var(--body);padding-top:6px}
+.rl small{display:block;font:500 .7rem var(--mono);color:var(--muted);font-weight:500}
+.cell{display:grid;gap:4px}
+.cell button{padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;cursor:zoom-in;background:repeating-conic-gradient(var(--check-a) 0 25%,var(--check-b) 0 50%) 0 0/14px 14px;display:block;width:100%}
+.cell button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.cell img{display:block;width:100%;height:auto}
+.cell .p{font:500 .7rem var(--mono);color:var(--muted)}
+.empty{font:500 .75rem var(--mono);color:var(--muted);border:1px dashed var(--line);border-radius:6px;padding:20px 8px;text-align:center}
+.gifs{display:flex;gap:16px;flex-wrap:wrap}
+.gifs figure{margin:0;display:grid;gap:4px}
+.gifs img{width:256px;height:256px;border-radius:8px;border:1px solid var(--line)}
+.gifs figcaption{font:500 .75rem var(--mono);color:var(--muted)}
+ul.notes{margin:0;padding-left:18px;display:grid;gap:4px;max-width:80ch}
+.lb{position:fixed;inset:0;z-index:20;background:rgba(10,8,6,.86);display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));cursor:zoom-out}
+.lb img{max-width:100%;max-height:88vh;border-radius:6px}
+.lb p{color:#eee;font:500 .8rem var(--mono);margin-top:8px;text-align:center}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">airaider · E-0206 round 6 · measured 2026-11-13</div>
+  <h1>GPT Image Model Shootout</h1>
+  <p class="lead">gpt-image-2, which made today's unit art, against the newer gpt-image-2.5 and 2.6 (each in Sunburst and Flare). Every model got the same prompts for the wolfkin greatsword merc: a square 1024×1024 splash at low and medium, and a 1024×1024 mini-anime sprite sheet drawn with the same splash supplied as its reference. One draw per cell. Click any image to enlarge it.</p>
+</header>
+
+<section class="verdict" aria-label="Verdict">
+  <div class="eyebrow">Verdict</div>
+  <p><b>gpt-image-2.5 is the pick.</b> At low it costs the same as gpt-image-2. At medium it uses a quarter of the image tokens: <b>$0.0155</b> a splash against $0.055. A splash plus a matching sprite sheet at medium comes to about <b>$0.044 a merc, $17 for all 384</b>. gpt-image-2.6 costs about three times as much even at low. Sunburst and Flare cost the same within a version; Flare is faster.</p>
+</section>
+
+<section aria-label="Prices">
+  <h2>Price table</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Model</th><th>Splash · low</th><th>Splash · medium</th><th>Sprite sheet · low</th><th>Sprite sheet · medium</th><th>Per merc (splash + sprites) · low / medium</th><th>All 384 mercs · low / medium</th></tr></thead>
+    <tbody id="prices"></tbody>
+  </table></div>
+  <p class="cap">Dollars from the measured token usage at OpenAI's published rates, the same for all three versions: text input $5, image input $8 and image output $30 per million tokens. "Tok" is image output tokens. A sprite sheet's price includes the supplied splash (1,024 image input tokens, about $0.008) and the prompt text (about 1,400 tokens). The gpt-image-2 medium sprite sheet is an estimate: the measured medium sheet without a reference ($0.058) plus the reference's cost. 2.5 Sunburst's medium sprite sheet is measured; Flare's is assumed equal, as every other pair was.</p>
+</section>
+
+<section aria-label="Samples">
+  <h2>Samples</h2>
+  <div class="matrix"><div class="mgrid" id="matrix"></div></div>
+  <p class="cap">The splash prompt is E-0041's, word for word. The sprite prompt is round 5's: mini anime, a 3-frame walk (step, passing, other step), idle A and B, hurt, victory, a wide attack, two narrow work frames with minimal props, and resting. All new models drew the walk frames with clearly different leg outlines. That is a first look, not yet checked frame by frame.</p>
+</section>
+
+<section aria-label="GIF output">
+  <h2>gpt-image-2.6 animated GIF output</h2>
+  <p>gpt-image-2.6 can return an animated GIF directly. These are 4 frames at 200 ms, 512×512, low, made from the same splash: <b>$0.026</b> each (555 image tokens). Both ignored the magenta background, so cutting the character out would need extra work. Flare's frames read as a real walk, with the legs swapping.</p>
+  <div class="gifs"><figure><img id="gif-s" alt="gpt-image-2.6 Sunburst walk GIF"><figcaption>2.6 Sunburst · 25 s</figcaption></figure><figure><img id="gif-f" alt="gpt-image-2.6 Flare walk GIF"><figcaption>2.6 Flare · 13 s</figcaption></figure></div>
+</section>
+
+<section aria-label="Method">
+  <h2>How it was run</h2>
+  <ul class="notes">
+    <li>Models: <code>gpt-image-2</code>, <code>gpt-image-2.5-sunburst</code>, <code>gpt-image-2.5-flare</code>, <code>gpt-image-2.6-sunburst</code>, <code>gpt-image-2.6-flare</code>. All were callable on this account.</li>
+    <li>Splash: <code>images/generations</code>, 1024×1024. Sprites: <code>images/edits</code>, 1024×1024, with gpt-image-2's square splash as the single reference image for every model, so only the model changes.</li>
+    <li>Token counts at 1024×1024: low 196 (gpt-image-2 and 2.5) or 824 (2.6); medium 1,756 (gpt-image-2), 439 (2.5) or 1,449 (2.6). Quality is set by the model's token budget, so the same "low" or "medium" label means different detail across versions.</li>
+    <li>Speed (wall clock, one call): 2.5 Flare 12-24 s, 2.5 Sunburst 18-28 s, 2.6 Flare 10-13 s, 2.6 Sunburst 25-46 s.</li>
+    <li>One draw per cell. Randomness between draws is large (a rerun of the same prompt changes the cape, harness and pose), so judge each model by its overall finish, not by one detail.</li>
+    <li>Scripts and the raw usage of every call are in <code>experiments/E-0206-…/</code> (<code>gen6.mjs</code>, <code>cost.json</code>).</li>
+  </ul>
+</section>
+</div>
+<div class="lb" id="lb" hidden><div><img id="lb-img" alt=""><p id="lb-cap"></p></div></div>
+
+<script>
+/*DATA*/
+const MODELS=[['gpt-image-2','gpt-image-2','today'],['gpt-image-2.5-sunburst','2.5 Sunburst',''],['gpt-image-2.5-flare','2.5 Flare',''],['gpt-image-2.6-sunburst','2.6 Sunburst',''],['gpt-image-2.6-flare','2.6 Flare','']];
+const ROWS=[['splash-low','Splash','low'],['splash-medium','Splash','medium'],['sprites-low','Sprite sheet','low'],['sprites-medium','Sprite sheet','medium']];
+const $=(t,o={})=>Object.assign(document.createElement(t),o);
+// price table
+const pb=document.getElementById('prices');
+for(const r of PRICES){const tr=$('tr');if(r.pick)tr.className='pick';
+  tr.innerHTML=`<td><span class="m">${r.name}</span></td>`+r.cells.map(c=>`<td>${c[0]}${c[1]?`<span class="tok">${c[1]}</span>`:''}</td>`).join('');pb.append(tr)}
+// matrix
+const mg=document.getElementById('matrix');
+mg.append($('div'));for(const [id,name,sub] of MODELS){const h=$('div',{className:'mh'});h.innerHTML=`${name}${sub?`<small>${sub}</small>`:''}`;mg.append(h)}
+for(const [rk,rn,rq] of ROWS){const l=$('div',{className:'rl'});l.innerHTML=`${rn}<small>${rq}</small>`;mg.append(l);
+  for(const [id,name] of MODELS){const s=S[id+'|'+rk];
+    if(!s){const e=$('div',{className:'empty',textContent:'not run'});mg.append(e);continue}
+    const c=$('div',{className:'cell'});const b=$('button',{type:'button'});b.setAttribute('aria-label',`Enlarge: ${name}, ${rn.toLowerCase()} ${rq}`);
+    const im=$('img',{src:s.src,alt:`${name} ${rn} ${rq}`,loading:'lazy'});b.append(im);
+    b.addEventListener('click',()=>{lbImg.src=s.big||s.src;lbCap.textContent=`${name} · ${rn.toLowerCase()} · ${rq} · ${s.price}${s.tok?' · '+s.tok+' image tokens':''}`;lb.hidden=false});
+    c.append(b,$('div',{className:'p',textContent:`${s.price}${s.tok?' · '+s.tok+' tok':''}`}));mg.append(c)}}
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbCap=document.getElementById('lb-cap');
+lb.addEventListener('click',()=>{lb.hidden=true});document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true});
+document.getElementById('gif-s').src=GIF.s;document.getElementById('gif-f').src=GIF.f;
+</script>
