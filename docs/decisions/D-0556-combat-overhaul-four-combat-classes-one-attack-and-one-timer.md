@@ -108,6 +108,21 @@ The designer, verbatim, in order:
 
 **Questions put to the designer (version 3):** (1) the fourth class's name (Spirit?); (2) the 18 moves; (3) the engine rolling a Magic merc's damage type (against the style setting it). Also open: the art style remark of the same day (which art, what direction).
 
+### Version 4 (2026-11-13), after the designer's answers to version 3
+
+The designer, verbatim:
+
+> yes i like spirit, very good. style for magic: delete storm, shadow and hex, too cheesy. spirit has: fae, holy, nature, faith, animal companion maybe? doesnt need ot kepe healing small necessarily with the itmer now. the 18 moves fine for now but i think you want the moveset to be separate per type (eg melee its own pool, etc). also for each one should add unorthodox too.
+
+**Settled (designer):**
+
+- The CHA class is named **Spirit**. The classes are Melee, Ranged, Magic, Spirit.
+- **Style lists (these replace 13c's):** Melee: Two-handed, Polearm, Weapon and shield, Dual wield, Single weapon, Unarmed, Berserk, Natural weapons, Unorthodox. Ranged: Bow, Crossbow, Throwing, Sling, Firearm, Unorthodox. Magic: Fire, Frost, Lightning, Dark, Elemental, Blood, Ancient blood, Unorthodox (Storm, Shadow and Hex deleted: "too cheesy"). Spirit: Fae, Holy, Nature, Faith, Animal companion, Unorthodox. Every class has an Unorthodox style.
+- **The heal need not be small** now that the clock is in (this drops the "small by budget" line of item 15; its size is the balancer's).
+- **The 18 moves stand for now, each class with its own pool** (a merc is only dealt moves of its class; item 13a already has it so).
+
+**Still open:** the engine rolling a Magic merc's damage type (item 14; Fable builds it so unless the designer says the style sets it), and the designer's go to build.
+
 ## Consequences
 
 - On acceptance it replaces the combat-skill parts of D-0293 (two locked abilities), D-0294 (mods), D-0296 (the ability list, shapes and tokens), D-0331 (weak abilities), D-0332 (battle skill attributes) and D-0333 (Berserk), and `docs/design/combat.md` and the battle-skill parts of `mercs.md` are rewritten.

@@ -104,10 +104,10 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
 
 <main>
 <header style="display:flex;flex-direction:column;gap:12px">
-  <span class="eyebrow">airaider v5 · combat overhaul · proposal, 13 Nov 2026 · version 3 · nothing here is built</span>
+  <span class="eyebrow">airaider v5 · combat overhaul · proposal, 13 Nov 2026 · version 4 · nothing here is built</span>
   <h1>Four fighters, one attack each</h1>
   <p class="lead">A merc has one combat skill or none. The skill is the merc's class, and each class does one thing you can see: <span class="cname k-melee">Melee</span> holds the front, <span class="cname k-ranged">Ranged</span> never misses, <span class="cname k-black">Magic</span> hits every foe, <span class="cname k-white">Spirit</span> helps the squad. Inside the class, v5's flow stays: the engine deals moves and mods, the AI picks, names the move and picks a fighting style for flavour. Every unit has one attack on one timer, so a fight plays like Loop Hero: a bar fills, someone acts.</p>
-  <p class="soft">Version 3, after your answers. Changed since version 2: the move (a rule) and the style (flavour) are now two separate picks, mods stay and Leech goes, the healing cap is gone and the clock stays, and the classes are Melee, Ranged, Magic and a fourth whose name is your call (I use Spirit here).</p>
+  <p class="soft">Version 4. Since version 3: the fourth class is named Spirit, the Magic and Spirit style lists are trimmed to yours, every class has an Unorthodox style, and the heal no longer has to be small now that the clock is in.</p>
 </header>
 
 <section>
@@ -211,7 +211,7 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
     <thead><tr><th>Class</th><th>Move (plain name; the AI renames it)</th><th>The twist</th></tr></thead>
     <tbody id="styles"></tbody>
   </table></div>
-  <p>That is 18 moves where there were 47 abilities, five or four to a class where a skill had three. A move never breaks its class's promise, and every move of a class is worth the same on a plain fight. The list can grow.</p>
+  <p>Each class has its own pool: a Melee merc is only ever dealt Melee moves, a Spirit merc only Spirit moves. That is 18 moves where there were 47 abilities, five or four to a class where a skill had three. A move never breaks its class's promise, and every move of a class is worth the same on a plain fight. The list can grow.</p>
   <p><b>Mods stay,</b> as you said: they make a recruit exciting. Three changes:</p>
   <ul>
     <li><b>Leech is deleted.</b> It was too strong, and it is healing outside the Spirit class, with no limit on it.</li>
@@ -228,13 +228,13 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
     <thead><tr><th>Class</th><th>Styles the engine deals from</th></tr></thead>
     <tbody>
       <tr><td class="cname k-melee">⚔️ Melee</td><td>Two-handed, Polearm, Weapon and shield, Dual wield, Single weapon, <b>Unarmed</b>, Berserk, <b>Unorthodox</b> (a chain, a scythe, an anchor, a frying pan), Natural weapons (claws, horns, tail)</td></tr>
-      <tr><td class="cname k-ranged">🏹 Ranged</td><td>Bow, Crossbow, Throwing, Sling, Firearm, Unorthodox (a boomerang, darts, alchemist's flasks)</td></tr>
-      <tr><td class="cname k-black">🔮 Magic</td><td>Fire, Frost, Lightning, Dark, Elemental, Blood, Storm, Shadow, Hex, Ancient blood</td></tr>
-      <tr><td class="cname k-white">✨ Spirit</td><td>Holy, Nature, Faith, Song, Ancestors, Runes, Moon and stars, <b>Animal companion</b></td></tr>
+      <tr><td class="cname k-ranged">🏹 Ranged</td><td>Bow, Crossbow, Throwing, Sling, Firearm, <b>Unorthodox</b> (a boomerang, darts, alchemist's flasks)</td></tr>
+      <tr><td class="cname k-black">🔮 Magic</td><td>Fire, Frost, Lightning, Dark, Elemental, Blood, Ancient blood, <b>Unorthodox</b> (a cursed book, clockwork, bottled lightning)</td></tr>
+      <tr><td class="cname k-white">✨ Spirit</td><td>Fae, Holy, Nature, Faith, Animal companion, <b>Unorthodox</b> (a war drum, lucky charms, sheer nerve)</td></tr>
     </tbody>
   </table></div>
-  <p>The first rows are v5's fifteen battle skills, now as looks. Animal companion sits under the CHA class, as you said: the beast delivers the hit.</p>
-  <p><b>One thing the style does not set: a Magic merc's damage type.</b> The engine rolls the type (Fire, Frost, Lightning or Dark), shows it as a chip, and deals styles that fit it, so a Frost mage can be Frost, Elemental or Storm, and a Dark mage can be Dark, Blood, Shadow or Hex.</p>
+  <p>The first rows are v5's fifteen battle skills, now as looks. Animal companion sits under Spirit, as you said: the beast delivers the hit.</p>
+  <p><b>One thing the style does not set: a Magic merc's damage type.</b> The engine rolls the type (Fire, Frost, Lightning or Dark), shows it as a chip, and deals styles that fit it, so a Frost mage can be Frost or Elemental, and a Dark mage can be Dark or Blood. Unorthodox and Ancient blood fit any type.</p>
   <div class="scroll"><table>
     <thead><tr><th>A fighter, as the card would show it</th><th>Class</th><th>Move</th><th>Mods</th><th>Style</th><th>The AI's name</th></tr></thead>
     <tbody>
@@ -256,7 +256,7 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
     <li><b>A Spirit merc is never healed or warded,</b> by itself or by another. Three of them are three weak hitters, and one alone gets nothing.</li>
     <li><b>Every fight has a clock.</b> Past it the foes enrage and their hits grow each second, so nothing runs forever on either side. It sits a little after a normal fight ends, so a normal squad never sees it, and a squad with two healers, which kills slowly, runs into it. It replaces today's "still fighting at 180 seconds means Retreat".</li>
     <li><b>Leech is deleted,</b> so the Spirit class is the only healing a squad has.</li>
-    <li><b>The heal is small by budget.</b> The balancer's line: one healer gives back about a quarter of the damage a squad takes in a normal fight. In the toy now that is 21 to 32%, and two healers about 60%, at the price of two seats that hit weakly.</li>
+    <li><b>The heal's size is the balancer's.</b> With the clock in, it does not have to be small, as you said. In the toy one healer gives back 21 to 32% of the damage a squad takes and two about 60%, at the price of two seats that hit weakly.</li>
   </ol>
   <p><b>Foes that heal.</b> Regenerating stays the only way foes heal. The same clock covers it: a squad that cannot out-damage the healing goes down when the foes enrage. The Withering move is its direct answer.</p>
   <p class="soft">One consequence of limit 2: a Spirit merc is weak alone, so your own character's guaranteed combat skill should not roll Spirit while early quests are solo.</p>
@@ -306,16 +306,16 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
   <div class="call decided"><b>Pace.</b><span>The toy's pace is the target, or close to it.</span></div>
   <div class="call decided"><b>v5's dealt choice stays.</b><span>The engine deals moves, mods and styles; the AI picks and names.</span></div>
   <div class="call decided"><b>Ability mods stay. Leech goes.</b></div>
-  <div class="call decided"><b>Styles are flavour,</b><span>so the lists are wide: Unarmed, Unorthodox, Elemental, Faith and the rest. Animal companion sits under the CHA class.</span></div>
-  <div class="call decided"><b>Healing:</b><span>no pure healing, healers are not healed, and the clock is in. No per-fighter cap.</span></div>
+  <div class="call decided"><b>Styles are flavour,</b><span>so the lists are loose, and every class has an Unorthodox style. Animal companion sits under Spirit.</span></div>
+  <div class="call decided"><b>Healing:</b><span>no pure healing, healers are not healed, and the clock is in. No per-fighter cap, and the heal need not be small.</span></div>
+  <div class="call decided"><b>The classes are Melee, Ranged, Magic and Spirit,</b><span>each with its own pool of moves. The 18 moves stand for now.</span></div>
   <div class="call decided"><b>Picking your own character's class waits until after v5.</b></div>
 </section>
 
 <section>
   <h2>Your calls now</h2>
-  <div class="call"><b>1. The fourth class's name.</b><span>You have Melee, Ranged and Magic. For the CHA class I recommend <b>Spirit</b>: one word like the other three, and it covers every style in its list (holy, nature spirits, ancestors, a war song lifting spirits, a spirit beast). Charisma as force of spirit also reads right. Runners-up: Faith (too churchy for song and beasts), Bond (unclear on its own). Holy magic would shut out nature, song and the animal companion.</span></div>
-  <div class="call"><b>2. The 18 moves.</b><span>Anything missing or wrong? They are the only place a new fight rule lives.</span></div>
-  <div class="call"><b>3. A Magic merc's damage type is rolled by the engine,</b><span>and the styles dealt fit it. The other way is to let the style set the type, which would make four Magic styles rules and the rest flavour.</span></div>
+  <div class="call"><b>1. A Magic merc's damage type is rolled by the engine,</b><span>and the styles dealt fit it. I will build it this way unless you say the style should set the type.</span></div>
+  <div class="call"><b>2. Go?</b><span>If this reads right, say go and the first builder starts on the rules and the text UI.</span></div>
 </section>
 
 <section>
