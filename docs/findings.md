@@ -199,6 +199,7 @@ Rules:
 - **Pose text decides whether a long weapon fits its sprite box, not framing rules: 'held upright at his side, point on the ground' and 'held upright in front to block' kept the greatsword inside the narrow boxes; any 'on his shoulder' wording drew it level and cut off** (E-0206)
 - **A pose that names only hands and face (a face-level gag) gets drawn as a close-up that the box cuts at the thighs, even with a whole-body line in the template; naming the stance or feet in the pose keeps the whole body (the wolf's 'at his feet' work pose came out whole)** (E-0206)
 - **One gpt-image-2.5-sunburst low 3x3 sheet gives a building's whole tile set on one shared ground.** $0.0084 drew the Laboratory's four essences, strong fertilizer and empty, each essence readable by colour and subject; unlike gpt-image-2, its spare panels came out as truly different layouts (E-0210)
+- **OpenAI Batch API takes gpt-image-2.5-sunburst generations and JSON edits (input image by file_id) with the same token usage as direct calls, at half price; 22-60 min per one-line batch** (E-0206)
 ## Doesn't work
 
 - **A Persona that restates personality descriptors duplicates Traits instead of adding a character concept.** E-0056 successfully produced descriptors, but the designer rejected that goal. Persona should add a distinctive pattern, relationship or surprising side grounded in the traits; E-0057 tests that direction. (E-0056, E-0057, D-0343)
