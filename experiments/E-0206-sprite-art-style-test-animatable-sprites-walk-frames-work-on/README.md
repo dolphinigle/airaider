@@ -5,7 +5,7 @@ date: 2026-11-13
 status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Which sprite style, drawn by gpt-image-2 from a merc's kept splash, gives animatable frames (3-frame walk, 2-frame work, attack wind-up and strike) that read at fight and tile size?
-verdict: One gpt-image-2 call draws the splash plus nine boxed sprites ($0.0086 at 3072x1024); cyan boxes stop clipping (35/36 frames clear) and chest-and-feet anchors stop walk jitter; hi-bit pixel or mini anime, the designer picks
+verdict: One boxed gpt-image-2 call (splash + nine sprites in three rows) works at E-0041's 2048x1024 for $0.0105 low / $0.042 medium; low quality's image-token budget depends on shape (3072x1024 got 103, 2048x1024 132, 2048x1536 247), which explains round 2's blur; style and size are the designer's pick
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit: 934089c9
 ---
@@ -44,10 +44,34 @@ The designer, verbatim: "(1) try walking only use two animations. (2) these are 
 - **Anchors fix the walk jitter.** Lined up by feet and chest, the body holds still across walk A and walk B, and the wind-up and strike pivot on the body (`samples/r2-frames-aligned.png`; the page's "As cut" toggle shows the old jitter).
 - Leftovers: the hi-bit wolf's hurt pose shows a bare skin chest (finding: name a furry chest); the mini wolf's bulge reads strongly at sprite size; the hi-bit alchemist's two walk frames differ only a little.
 
+## Round 3 (designer, 2026-11-13)
+
+The designer, verbatim: "can you test making the spritesheet into three rows instead of two rows? the boxes work very well but it should use the entire pixels i think, some wasted pixels on margins. and the splash should be boxed too. try low and medium. then also try one where you on low create the splash first and the sprite in a separate prompt. ALSO, make sure its using the same prompt used to generate the original arts, because the quality here is noticably lower than the one before?" Mid-run: "for the "combined" one, you need to make the proportion better. the space you provide for the splash art is way too narrow." and "why 1536 height instead of the usual 1024?"
+
+**Setup:** `gen3.mjs` (generations only). The prompt reuses E-0041 `prompt.mjs`'s sentences verbatim (use line, subject via `subject()`, adult line, splash line with `splashSize`, `hurtTears`, the self-contained line, two arms and legs, silhouette and whole-clothes lines, STYLE and RENDER_C) and each spec's own poses. New: ten boxes filling the image edge to edge with thin gaps, a boxed splash, sprite boxes in 3 rows (4 narrow / 2 narrow + wide strike / 2 wide work), standing height 75% of the box, and a "Sprites only:" style line. Layouts: 3a `r3-one-*` 2048x1536 with the splash in the left third (683x1536, too narrow per the designer); 3b `r3b-one-*` 2560x1536 with the splash in the left two fifths (1024x1536); 3c `r3c-one-*` 2048x1024 with the splash in the left third (E-0041's 683x1024 panel); two prompts `r3-splash-*` (1024x1536) + `r3-sprites-*` (1536x1536). Low and medium for every one-call layout, both styles, both mercs: 28 calls. `cut3.py` finds boxes from line profiles (rows and columns over 30% cyan or its blended fringe, so broken lines still split cells), keys each box with E-0041's own per-region backdrop measure, clears line fringe on the box rim, and flags a frame when a component of at least 0.5% of the figure reaches the box edge. `build3.py` + `page3.html` make the page.
+
+**Result:**
+
+| layout | size | low: image tokens, $/merc | medium: image tokens, $/merc |
+|---|---|---|---|
+| E-0041 sheet (for reference) | 2048x1024 | 132, ~$0.006 | - |
+| round 2 | 3072x1024 | 103, $0.0086 | - |
+| 3a | 2048x1536 | 247, $0.014 | 2223, $0.073 |
+| 3b | 2560x1536 | 238, $0.0137 | 2065, $0.068 |
+| 3c | 2048x1024 | 132, $0.0105 | 1180, $0.042 |
+| two prompts | 1024x1536 + 1536x1536 | 158 + 279, $0.021 | - |
+
+- **Round 2's quality drop was the image-token budget.** At low, gpt-image-2 gives a sheet a token count set by its shape: 3072x1024 got fewer than 2048x1024 while drawing 10 figures. Every round-3 sheet looks sharper than round 2; medium is sharper still.
+- **The prompt text is now most of a low call's cost:** about 1,300 input tokens ($0.0065) against E-0041's shorter prompt; trimming it would bring 3c low near $0.006.
+- **The boxed 3-row layout holds on all 28 sheets** once box finding uses line profiles (three sheets drew broken lines that merged interiors in the first cutter). Edge flags are mostly props drawn across a wide box (the alchemist's bench, the wolf's rubble), a few are weapon tips at 75% standing height.
+- **Two prompts drift:** without the splash, the sprite call changes outfit details (the harness, skirt vs shorts), and it costs more than one call.
+- **Hi-bit frames are shrunk to 96 px, so medium mostly improves the splash** for that style; mini anime keeps the extra detail in the sprites.
+- The medium alchemist at 2048x1024 drew a silhouette bystander in both work frames: E-0041's silhouette line invites one; drop it for work frames.
+
 ## Verdict
 
 Round 1: every style is cheap and consistent enough to make the full roster (384 sheets, about $4.70 at low). Proposed pick: **hi-bit pixel** (adult proportions keep the builds, the pixel grid hides frame drift, cleanup is automatic); runner-up clean flat anime (`flat2`). The designer chooses; no decision until then.
 
 ## Next
 
-Round 2: the format is settled (one call, boxed 6 + 3 cells, two-frame walk, anchors); the style (hi-bit pixel or mini anime) is the designer's. Then: a medium-quality sample of the pick, a foe sheet in the same style, and the fight stage and tiles wired to frame loops.
+Round 3: the format is a boxed one-call sheet (splash box + 3 sprite rows); the designer picks the style, size (2048x1024 or 2560x1536) and quality. Round 2: the format is settled (one call, boxed 6 + 3 cells, two-frame walk, anchors); the style (hi-bit pixel or mini anime) is the designer's. Then: a medium-quality sample of the pick, a foe sheet in the same style, and the fight stage and tiles wired to frame loops.

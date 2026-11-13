@@ -1,0 +1,171 @@
+<title>Sprite Style Test</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral+SC:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: answers, a sticky control bar (style first), then one plate per variant of the chosen style. */
+:root{
+  --bg:#efe9df; --panel:#f8f4ec; --ink:#2a2420; --muted:#6c6157; --line:#d8cdbd; --accent:#9b3b22; --good:#2f6b3a; --warn:#8a5a10;
+  --check-a:#e6dfd3; --check-b:#ddd4c5;
+  --display:"Spectral SC",Georgia,serif; --body:"Source Sans 3",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1c1917; --panel:#26211e; --ink:#eee6da; --muted:#a99c8d; --line:#3d352f; --accent:#e0805e; --good:#7cc68a; --warn:#e3b45c;
+  --check-a:#2b2622; --check-b:#25201d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1c1917; --panel:#26211e; --ink:#eee6da; --muted:#a99c8d; --line:#3d352f; --accent:#e0805e; --good:#7cc68a; --warn:#e3b45c;
+  --check-a:#2b2622; --check-b:#25201d; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:26px}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:.01em;text-wrap:balance;margin:0}
+h1{font-size:2.2rem;line-height:1.1} h2{font-size:1.45rem} h3{font-size:1.05rem}
+p{margin:0;max-width:70ch}
+.lead{color:var(--muted)}
+.eyebrow{font:500 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+header{display:grid;gap:10px}
+.answers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ans{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;gap:6px;align-content:start}
+.ans .q{font:500 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ans b{color:var(--good)}
+.controls{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:10px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.seg{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.seg span{font:500 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:2px}
+.seg button{font:600 .9rem var(--body);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.plate{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:14px}
+.plate.pick{border:2px solid var(--good)}
+.plate-head{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.tag{font:500 .72rem var(--mono);padding:2px 8px;border-radius:4px;border:1px solid var(--line);color:var(--muted)}
+.tag.pick{color:var(--good);border-color:var(--good)}
+.notes{margin:0;padding-left:18px;font-size:.95rem;display:grid;gap:2px}
+.splashes{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}
+.sp{display:grid;gap:4px;justify-items:center}
+.sp .imgs{display:flex;gap:6px;align-items:flex-end;padding:8px;border-radius:8px;background:linear-gradient(#3a2d3f,#1f1a22)}
+.sp img{height:220px;width:auto}
+.cap{font:500 .68rem var(--mono);color:var(--muted)}
+.scene{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:end}
+.lane{position:relative;height:var(--laneH);border-radius:8px;overflow:hidden;background-size:auto 100%;background-repeat:repeat-x;background-position:0 100%}
+.tiles{display:flex;gap:10px}
+.tile{position:relative;width:var(--tileS);height:var(--tileS);border-radius:6px;overflow:hidden;background-size:cover}
+.spr{position:absolute;z-index:1}
+.spr.px{image-rendering:pixelated}
+.sheet{overflow-x:auto;border-radius:8px}
+.sheet{display:grid;gap:8px}.sheet img{display:block;width:100%;height:auto;border-radius:8px}
+details summary{cursor:pointer;font:600 .95rem var(--body);color:var(--accent)}
+details[open] summary{margin-bottom:10px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.vt{display:grid;gap:12px}
+.strip{display:flex;gap:6px;overflow-x:auto;padding:8px;border-radius:8px;background:repeating-conic-gradient(var(--check-a) 0 25%,var(--check-b) 0 50%) 0 0/16px 16px}
+.strip figure{margin:0;flex:0 0 auto;display:grid;justify-items:center;align-content:end;gap:2px}
+.strip img{width:auto}
+.strip img.px{image-rendering:pixelated}
+.strip figcaption{font:500 .68rem var(--mono);color:var(--muted)}
+.strip figcaption.warn{color:var(--warn)}
+.strips{display:grid;gap:6px}
+.foot{color:var(--muted);font-size:.9rem;display:grid;gap:6px}
+@media (max-width:820px){.answers{grid-template-columns:1fr}.scene{grid-template-columns:1fr}.sp img{height:160px}}
+</style>
+<div class="wrap">
+<header>
+  <div class="eyebrow">E-0206 · round 3 · 2026-11-13</div>
+  <h1>Sprite Style Test</h1>
+  <p class="lead">Each merc's sheet is now a boxed grid: a boxed splash on the left, and nine sprites on the right in three rows that fill the space. The prompt reuses E-0041's sentences word for word, with only the layout and the sprite style line added. Pick a style below, then compare the variants.</p>
+</header>
+
+<section class="answers" aria-label="Findings">
+  <div class="ans"><div class="q">Why round 2 looked worse</div><p>At low quality the model spends a fixed budget of <b>image tokens</b> that depends on the image shape. Round 2's 3072×1024 got <b>103</b>, fewer than E-0041's 2048×1024 (132), while drawing 10 figures instead of 7. Round 3's sizes get 132 to 247 at low and 1,180 to 2,223 at medium.</p></div>
+  <div class="ans"><div class="q">1024 vs 1536 high</div><p><b>2048×1024</b> is E-0041's usual size. Its splash box is E-0041's original 683×1024 panel, and the sprites get rows 341 px high. That is plenty for hi-bit, which is shrunk to 96 px anyway. <b>2560×1536</b> gives the splash a 1024×1536 box and bigger sprites, for about 30% more at low.</p></div>
+  <div class="ans"><div class="q">One call vs two</div><p>Two prompts (a splash, then the sprites) cost <b>$0.021</b> against $0.010 to $0.014 for one call. The sprite call can't see the splash, so outfit details drift between them. One call keeps the splash and sprites matched.</p></div>
+</section>
+
+<div class="controls" role="toolbar" aria-label="Playback">
+  <div class="seg" data-k="style"><span>Style</span>
+    <button data-v="hibit" aria-pressed="true">Hi-bit pixel</button><button data-v="mini">Mini anime</button></div>
+  <div class="seg" data-k="act"><span>Action</span>
+    <button data-v="walk" aria-pressed="true">Walk</button><button data-v="attack">Attack</button><button data-v="hurt">Hurt</button><button data-v="cheer">Cheer</button></div>
+  <div class="seg" data-k="align"><span>Frames</span>
+    <button data-v="anchor" aria-pressed="true">Lined up</button><button data-v="box">As cut</button></div>
+  <div class="seg" data-k="speed"><span>Speed</span>
+    <button data-v="0.5">Slow</button><button data-v="1" aria-pressed="true">Normal</button><button data-v="1.6">Fast</button></div>
+  <div class="seg" data-k="size"><span>Size</span>
+    <button data-v="big" aria-pressed="true">Fight size</button><button data-v="small">Small</button></div>
+</div>
+
+<div id="plates" style="display:grid;gap:22px"></div>
+
+<section class="foot">
+  <div class="eyebrow">Notes</div>
+  <p>Edge touches are counted in code: a frame is flagged when a sizeable part of the figure or its prop reaches its box edge. Most flags here are props drawn across the whole wide box (the alchemist's bench, the wolf's rubble), not weapons cut off. The medium alchemist at 2048×1024 added a dark silhouette bystander in her work frames. E-0041's line "any other person in a pose is a plain dark silhouette" invited it, so that line should go for work frames. Round 3a (2048×1536 with the splash in the left third) is in the record; its splash box was too narrow.</p>
+</section>
+</div>
+<script>
+/*DATA*/
+
+const VARS=[
+ {v:'3cl',name:'2048×1024 · low',note:'E-0041\'s usual size and splash panel (683×1024). The cheapest one-call sheet.'},
+ {v:'3cm',name:'2048×1024 · medium',note:'The same layout at medium: sharper lines, about 4× the cost.'},
+ {v:'3bl',name:'2560×1536 · low',note:'A wider splash box (1024×1536) and bigger sprite boxes.'},
+ {v:'3bm',name:'2560×1536 · medium',note:'The biggest and sharpest; the most expensive.'},
+ {v:'sepl',name:'Two prompts · low',note:'A 1024×1536 splash, then a separate 1536×1536 sprite sheet that cannot see the splash.'},
+];
+const CH=['wolf','alch'],LBL=['idle','walk A','walk B','hurt','cheer','wind-up','strike','work A','work B'];
+const SEQ={walk:[1,1,2,2],attack:[0,0,0,5,5,6,6,6,6,0,0,0],hurt:[0,0,0,3,3,3,3,0],cheer:[0,0,0,4,4,4,4,4],work:[7,7,8,8]};
+const st={style:'hibit',act:'walk',speed:1,size:'big',align:'anchor'};
+try{Object.assign(st,JSON.parse(localStorage.getItem('sst3')||'{}'))}catch(e){}
+const sprites=[];const plates=[];
+function scaleOf(t,fig){const d=D[t];let k=fig/d.fig;if(d.px)k=Math.max(1,Math.round(k));return k}
+function place(o){
+  const f=D[o.tag].frames[o.cur??0];const big=st.size==='big';
+  const fig=o.mode==='lane'?(big?192:96):(big?96:64);const k=scaleOf(o.tag,fig);
+  const ax=st.align==='anchor'?f.ax:f.cx,gy=st.align==='anchor'?f.gy:f.h;
+  o.img.style.width=f.w*k+'px';o.img.style.height=f.h*k+'px';
+  o.img.style.left=`calc(${o.x}% - ${ax*k}px)`;
+  o.img.style.bottom=((o.mode==='lane'?(big?16:10):(big?10:6))-(f.h-gy)*k)+'px';
+}
+function build(){
+  const host=document.getElementById('plates');
+  ['hibit','mini'].forEach(s=>VARS.forEach(V=>{
+    const tw=`${s}-wolf-${V.v}`,ta=`${s}-alch-${V.v}`;if(!D[tw]||!D[ta])return;
+    const el=document.createElement('section');el.className='plate';el.dataset.style=s;el.setAttribute('aria-label',V.name);
+    const cost=((D[tw].cost+D[ta].cost)/2).toFixed(4),tok=D[tw].tokens.join(' + ');
+    const touches=[tw,ta].reduce((n,t)=>n+D[t].frames.filter(f=>f.edge>0).length,0);
+    el.innerHTML=`<div class="plate-head"><h2>${V.name}</h2><div class="chips"><span class="tag">$${cost} a merc</span><span class="tag">${tok} image tokens</span><span class="tag">${D[tw].sizes.join(' + ')}</span><span class="tag">${touches}/18 frames touch an edge</span></div></div>
+      <p>${V.note}</p>
+      <div class="splashes">${CH.map(c=>`<div class="sp"><div class="imgs"><img alt="today's splash" data-old="${c}"><img alt="this sheet's splash" data-new="${c}"></div><div class="cap">${c==='wolf'?'wolfkin':'alchemist'}: today's · this sheet's</div></div>`).join('')}</div>
+      <div class="scene"><div class="lane" aria-label="Fight lane"></div><div class="tiles"><div class="tile" title="Mining on a Mine tile"></div><div class="tile" title="Brewing on an Alchemy Lab tile"></div></div></div>
+      <details><summary>The sheets as drawn, and the nine frames</summary><div class="vt"><div class="sheet"></div><div class="strips"></div></div></details>`;
+    CH.forEach(c=>{const t=`${s}-${c}-${V.v}`;el.querySelector(`[data-old="${c}"]`).src=OLD[c];el.querySelector(`[data-new="${c}"]`).src=D[t].splash;
+      D[t].sheets.forEach(u=>{const i=new Image();i.alt='raw sheet';i.loading='lazy';i.src=u;el.querySelector('.sheet').append(i)})});
+    const lane=el.querySelector('.lane');lane.style.backgroundImage=`url(${A.ground})`;
+    [['wolf',28],['alch',66]].forEach(([c,x])=>{const t=`${s}-${c}-${V.v}`;const i=new Image();i.alt='';i.className='spr'+(D[t].px?' px':'');lane.append(i);sprites.push({img:i,tag:t,mode:'lane',x,el})});
+    const tl=el.querySelectorAll('.tile');tl[0].style.backgroundImage=`url(${A.tileWolf})`;tl[1].style.backgroundImage=`url(${A.tileAlch})`;
+    [['wolf',tl[0]],['alch',tl[1]]].forEach(([c,tt])=>{const t=`${s}-${c}-${V.v}`;const i=new Image();i.alt='';i.className='spr'+(D[t].px?' px':'');tt.append(i);sprites.push({img:i,tag:t,mode:'tile',x:34,el})});
+    const strips=el.querySelector('.strips');
+    CH.forEach(c=>{const t=`${s}-${c}-${V.v}`;const r=document.createElement('div');r.className='strip';
+      D[t].f.forEach((u,i)=>{const e=D[t].frames[i].edge>0;const f=document.createElement('figure');f.innerHTML=`<img alt="${LBL[i]}" class="${D[t].px?'px':''}"><figcaption class="${e?'warn':''}">${LBL[i]}${e?' · edge':''}</figcaption>`;const im=f.querySelector('img');im.src=u;im.style.height=Math.round(D[t].frames[i].h/D[t].fig*80)+'px';r.append(f)});strips.append(r)});
+    host.append(el);plates.push(el);
+  }));
+  layout();
+}
+function layout(){const big=st.size==='big';document.documentElement.style.setProperty('--laneH',(big?260:150)+'px');document.documentElement.style.setProperty('--tileS',(big?160:110)+'px');
+  plates.forEach(p=>p.hidden=p.dataset.style!==st.style);sprites.forEach(place)}
+let tick=0,acc=0,last=performance.now(),scroll=0;
+function frame(now){
+  const dt=Math.min(100,now-last);last=now;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  acc+=dt*st.speed;while(acc>=166){acc-=166;tick++}
+  if(st.act==='walk'&&!reduce)scroll+=dt*st.speed*(st.size==='big'?0.09:0.05);
+  document.querySelectorAll('.plate:not([hidden]) .lane').forEach(l=>l.style.backgroundPosition=`${-scroll}px 100%`);
+  for(const o of sprites){if(o.el.hidden)continue;const seq=o.mode==='tile'?SEQ.work:SEQ[st.act];const f=seq[tick%seq.length];
+    if(o.cur!==f){o.cur=f;o.img.src=D[o.tag].f[f];place(o)}}
+  requestAnimationFrame(frame);
+}
+document.querySelectorAll('.seg').forEach(g=>{const k=g.dataset.k;
+  g.querySelectorAll('button').forEach(b=>{
+    if(String(st[k])===b.dataset.v){g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true')}
+    b.addEventListener('click',()=>{st[k]=k==='speed'?+b.dataset.v:b.dataset.v;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+      try{localStorage.setItem('sst3',JSON.stringify(st))}catch(e){}layout()})})});
+build();requestAnimationFrame(frame);
+
+</script>
