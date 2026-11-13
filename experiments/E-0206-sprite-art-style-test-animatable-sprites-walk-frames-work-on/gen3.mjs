@@ -69,7 +69,7 @@ ${BG}`;
 }
 
 const args = process.argv.slice(2), mode = args[0];
-let st, ck, q = 'low';
+let st, ck, q = process.env.QUALITY || 'low'; // QUALITY overrides for splash/sprites (price check, 2026-11-13)
 if (mode === 'one' || mode === 'one1024' || mode === 'one3072') [, st, ck, q] = args; else if (mode === 'sprites') [, st, ck] = args; else if (mode === 'splash') [, ck] = args;
 if (!['one', 'one1024', 'one3072', 'splash', 'sprites'].includes(mode) || !SP[ck] || (mode !== 'splash' && !SPRITE[st]) || !['low', 'medium'].includes(q)) { console.error('usage: see header'); process.exit(1); }
 const size = process.env.SIZE || { one3072: '3072x1024', one1024: '2048x1024', one: '2560x1536', splash: '1024x1536', sprites: '1536x1536' }[mode]; // SIZE overrides (designer: "can you try 1024 x 1024 for the splash art")

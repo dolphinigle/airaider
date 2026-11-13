@@ -91,6 +91,15 @@ The designer, verbatim: "yeah the square one is EXCELLENT. try these next: using
 - 3072x1024 medium (988 tokens, $0.036) gives decent splashes, but the mini alchemist's splash drifts toward the flatter sprite style: a mild leak, n=1.
 - Two squares: the splash alone keeps the look the designer called excellent; the 1024x1024 sprite sheet gets its own 196 tokens and draws crisp sprites; outfit details stayed close to the splash without a reference. $0.0083 + $0.0115 = $0.020 a merc (about $7.50 for 384).
 
+**Price table (designer: "price comparison for all 4 combinations" — "2 queries vs 1 query" and "low vs medium"):** medium at 1024x1024 measured with one splash and one sprite sheet (`SIZE=1024x1024 QUALITY=medium TAG=med`, 2 calls, $0.113): 1756 image tokens each (the whole 3072x1024 sheet gets 988 at medium).
+
+| method | low $/merc | medium $/merc | low, 384 mercs | medium, 384 mercs |
+|---|---|---|---|---|
+| 2 queries (1024x1024 splash + 1024x1024 sprites) | 0.0083 + 0.0114 = 0.0197 | 0.0551 + 0.0583 = 0.113 | $7.60 | $43.50 |
+| 1 query (3072x1024, square splash box) | 0.0095 | 0.0361 | $3.65 | $13.90 |
+
+Mixed: medium splash + low sprites $0.067 a merc ($25.50 for 384). Image tokens: 2 queries low 196 + 196, medium 1756 + 1756; 1 query low 103, medium 988.
+
 ## Verdict
 
 Round 1: every style is cheap and consistent enough to make the full roster (384 sheets, about $4.70 at low). Proposed pick: **hi-bit pixel** (adult proportions keep the builds, the pixel grid hides frame drift, cleanup is automatic); runner-up clean flat anime (`flat2`). The designer chooses; no decision until then.
