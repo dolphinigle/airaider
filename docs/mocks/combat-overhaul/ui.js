@@ -49,7 +49,7 @@
   if (tb) for (const k of ['melee', 'ranged', 'black', 'white']) Object.keys(STYLES[k]).forEach((key, i, all) => {
     const st = STYLES[k][key], tr = document.createElement('tr');
     if (!i) { const td = document.createElement('td'); td.rowSpan = all.length; td.className = 'cname k-' + k; td.textContent = CLS[k].glyph + ' ' + CLS[k].name; tr.append(td); }
-    for (const t of [st.name, st.rule, st.skins]) { const td = document.createElement('td'); td.textContent = t; tr.append(td); }
+    for (const t of [st.name, st.rule]) { const td = document.createElement('td'); td.textContent = t; tr.append(td); }
     tr.children[i ? 0 : 1].style.fontWeight = 600; tb.append(tr);
   });
 
@@ -138,7 +138,7 @@
       tr.children[0].textContent = m.c.glyph + ' ' + m.c.name;
       tr.querySelector('.meter').style.width = Math.round(90 * m.dealt / top) + 'px'; tr.children[1].lastChild.textContent = Math.round(m.dealt);
       tr.children[2].textContent = Math.round(m.taken); tr.children[3].textContent = m.healed >= 0.5 ? Math.round(m.healed) : '';
-      tr.children[4].textContent = m.got >= 0.5 ? Math.round(m.got) + (m.help <= 0.01 ? ' (the most allowed)' : '') : '';
+      tr.children[4].textContent = m.got >= 0.5 ? Math.round(m.got) : '';
       tr.children[5].textContent = m.out ? 'down' : Math.round(m.hp);
       r.querySelector('tbody').append(tr);
     }

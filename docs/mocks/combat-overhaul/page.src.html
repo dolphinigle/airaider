@@ -104,20 +104,20 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
 
 <main>
 <header style="display:flex;flex-direction:column;gap:12px">
-  <span class="eyebrow">airaider v5 · combat overhaul · proposal, 13 Nov 2026 · version 2 · nothing here is built</span>
+  <span class="eyebrow">airaider v5 · combat overhaul · proposal, 13 Nov 2026 · version 3 · nothing here is built</span>
   <h1>Four fighters, one attack each</h1>
-  <p class="lead">A merc has one combat skill or none. The skill is the merc's class, and each class does one thing you can see: <span class="cname k-melee">Melee</span> holds the front, <span class="cname k-ranged">Ranged</span> never misses, <span class="cname k-black">Black magic</span> hits every foe, <span class="cname k-white">White magic</span> heals. Inside its class, each fighter gets a <b>weapon style</b>: the engine deals three, the AI picks one and names the move, as v5 does today. Every unit has one attack on one timer, so a fight plays like Loop Hero: a bar fills, someone acts.</p>
-  <p class="soft">Version 2, after your first answers. New since version 1: weapon styles as a dealt choice, the healing limits, and a clock that ends every fight. All three are in the toy below.</p>
+  <p class="lead">A merc has one combat skill or none. The skill is the merc's class, and each class does one thing you can see: <span class="cname k-melee">Melee</span> holds the front, <span class="cname k-ranged">Ranged</span> never misses, <span class="cname k-black">Magic</span> hits every foe, <span class="cname k-white">Spirit</span> helps the squad. Inside the class, v5's flow stays: the engine deals moves and mods, the AI picks, names the move and picks a fighting style for flavour. Every unit has one attack on one timer, so a fight plays like Loop Hero: a bar fills, someone acts.</p>
+  <p class="soft">Version 3, after your answers. Changed since version 2: the move (a rule) and the style (flavour) are now two separate picks, mods stay and Leech goes, the healing cap is gone and the clock stays, and the classes are Melee, Ranged, Magic and a fourth whose name is your call (I use Spirit here).</p>
 </header>
 
 <section>
   <h2>Try it</h2>
-  <p class="soft">A toy with made-up numbers, to show the idea and the pace. Pick a class and a weapon style for each of three mercs, then a quest trait. The first merc stands in front and takes the hits. Things to try: two healers (the second adds nothing), three White mages (nobody heals them), and a weak squad on Regenerating (the clock ends it).</p>
+  <p class="soft">A toy with made-up numbers, to show the idea and the pace. Pick a class and a move for each of three mercs, then a quest trait. The first merc stands in front and takes the hits. Things to try: a squad with two healers (it wins slowly and runs into the clock), three Spirit fighters (nobody heals them), and a weak squad on Regenerating (the clock ends it).</p>
   <div class="demo">
     <div class="row">
-      <div class="slot"><label for="sq0">Front</label><select id="sq0"></select><select id="st0" aria-label="Front fighter's style"></select></div>
-      <div class="slot"><label for="sq1">Second</label><select id="sq1"></select><select id="st1" aria-label="Second fighter's style"></select></div>
-      <div class="slot"><label for="sq2">Third</label><select id="sq2"></select><select id="st2" aria-label="Third fighter's style"></select></div>
+      <div class="slot"><label for="sq0">Front</label><select id="sq0"></select><select id="st0" aria-label="Front fighter's move"></select></div>
+      <div class="slot"><label for="sq1">Second</label><select id="sq1"></select><select id="st1" aria-label="Second fighter's move"></select></div>
+      <div class="slot"><label for="sq2">Third</label><select id="sq2"></select><select id="st2" aria-label="Third fighter's move"></select></div>
     </div>
     <div class="row"><label id="ql">Quest</label><div class="seg" id="quests" role="group" aria-labelledby="ql"></div></div>
     <div class="match" id="match"></div>
@@ -157,7 +157,7 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
     <li><b>The difference does not live on the skill.</b> Each of the 15 skills deals one of three abilities, and the shape sits on the ability. Two-handed can be a splash, a sweep of all foes, or one heavy hit. The skill's name predicts nothing, so there is nothing to learn.</li>
     <li><b>Everything is priced the same, and every foe is the same.</b> All 47 abilities are tuned to equal damage, and a foe is a bag of HP on a timer. In a plain fight every merc is the same merc. Differences only appear against five quest traits, at 10 to 30%.</li>
     <li><b>Nobody has a role.</b> Everyone hits the front foe. Nobody protects, nobody heals. Your first example for this game, <q>my mage, a knight to protec, and a healer</q>, cannot be played.</li>
-    <li><b>Mods are a second invisible layer.</b> Up to 5 per ability at about 10% each. They move the Power number and nothing you can see.</li>
+    <li><b>Mods are a second invisible layer.</b> Up to 5 per ability at about 10% each. They move the Power number and nothing you can see. You are keeping them because they make a recruit exciting, so the fix is to show them: a chip on the card, and a tag in the fight when one fires.</li>
     <li><b>The odds number picks the squad for you.</b> The board says 83% and you take the highest. It never says why, so you never learn which merc answers what.</li>
   </ol>
   <p class="soft">Also feeding problem 1: a 3-v-3 fight is 76 ability uses and 43 foe hits, and two timers per merc is half of that.</p>
@@ -173,10 +173,10 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
     <div class="cls k-ranged"><span class="g">🏹</span><span class="attr">DEX</span><h3>Ranged</h3>
       <p>Shoots the front foe. <b>Never dodged, never touches the foe.</b></p>
       <dl><dt>Stands</dt><dd>behind</dd><dt>Rhythm</dt><dd>fast, small shots</dd><dt>Good at</dt><dd>Evasive, Thorns</dd><dt>Bad at</dt><dd>standing in front</dd></dl></div>
-    <div class="cls k-black"><span class="g">🔮</span><span class="attr">INT</span><h3>Black magic</h3>
-      <p><b>Hits every foe</b> with its element: Fire, Frost, Lightning or Dark.</p>
-      <dl><dt>Stands</dt><dd>behind</dd><dt>Rhythm</dt><dd>slow, big casts</dd><dt>Good at</dt><dd>Swarm, foes weak to its element</dd><dt>Bad at</dt><dd>one big foe, Evasive</dd></dl></div>
-    <div class="cls k-white"><span class="g">✨</span><span class="attr">CHA</span><h3>White magic</h3>
+    <div class="cls k-black"><span class="g">🔮</span><span class="attr">INT</span><h3>Magic</h3>
+      <p><b>Hits every foe</b> with its damage type: Fire, Frost, Lightning or Dark.</p>
+      <dl><dt>Stands</dt><dd>behind</dd><dt>Rhythm</dt><dd>slow, big casts</dd><dt>Good at</dt><dd>Swarm, foes weak to its type</dd><dt>Bad at</dt><dd>one big foe, Evasive</dd></dl></div>
+    <div class="cls k-white"><span class="g">✨</span><span class="attr">CHA</span><h3>Spirit</h3>
       <p>Hits the front foe, weaker, and <b>helps the squad</b> with every hit: a heal, a ward, or a push.</p>
       <dl><dt>Stands</dt><dd>behind</dd><dt>Rhythm</dt><dd>medium</dd><dt>Good at</dt><dd>hard quests, fewer injuries</dd><dt>Bad at</dt><dd>killing fast</dd></dl></div>
     <div class="cls k-worker"><span class="g">⛏️</span><span class="attr">BEST SKILL</span><h3>No combat skill</h3>
@@ -184,7 +184,7 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
       <dl><dt>Stands</dt><dd>wherever you put them</dd><dt>Rhythm</dt><dd>steady</dd><dt>Good at</dt><dd>filling a seat, passing checks</dd><dt>Bad at</dt><dd>everything else</dd></dl></div>
   </div>
   <p>Your order still decides who stands in front. The game puts a Melee merc first by default.</p>
-  <p>The class is a promise that never changes: a Melee merc always fights in front and is Tough, a Ranged merc is never dodged, a Black mage always hits every foe, a White mage always helps the squad. That is what makes the class icon worth reading.</p>
+  <p>The class is a promise that never changes: a Melee merc always fights in front and is Tough, a Ranged merc is never dodged, a Magic merc always hits every foe, a Spirit merc always helps the squad. That is what makes the class icon worth reading.</p>
 </section>
 
 <section>
@@ -193,45 +193,73 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
   <div class="scroll"><table>
     <thead><tr><th>Quest trait</th><th>What you see</th><th>Bring</th><th>Leave home</th></tr></thead>
     <tbody>
-      <tr><td><b>Swarm</b></td><td>Five small foes</td><td><span class="cname k-black">Black magic</span>: one cast hits all five</td><td><span class="cname k-melee">Melee</span> kills them one at a time</td></tr>
-      <tr><td><b>One big foe</b></td><td>One foe with all the HP</td><td><span class="cname k-melee">Melee</span>, <span class="cname k-ranged">Ranged</span>: full damage on one target</td><td><span class="cname k-black">Black magic</span>: hit-all is wasted</td></tr>
-      <tr><td><b>Evasive</b></td><td>Foes shrug off the next hit, again every 4 s</td><td><span class="cname k-ranged">Ranged</span>: never dodged</td><td><span class="cname k-black">Black magic</span>: every slow cast is shrugged off</td></tr>
+      <tr><td><b>Swarm</b></td><td>Five small foes</td><td><span class="cname k-black">Magic</span>: one cast hits all five</td><td><span class="cname k-melee">Melee</span> kills them one at a time</td></tr>
+      <tr><td><b>One big foe</b></td><td>One foe with all the HP</td><td><span class="cname k-melee">Melee</span>, <span class="cname k-ranged">Ranged</span>: full damage on one target</td><td><span class="cname k-black">Magic</span>: hit-all is wasted</td></tr>
+      <tr><td><b>Evasive</b></td><td>Foes shrug off the next hit, again every 4 s</td><td><span class="cname k-ranged">Ranged</span>: never dodged</td><td><span class="cname k-black">Magic</span>: every slow cast is shrugged off</td></tr>
       <tr><td><b>Thorns</b></td><td>Touching a foe hurts</td><td><span class="cname k-ranged">Ranged</span> and both magics never touch</td><td><span class="cname k-melee">Melee</span> and mercs with no combat skill</td></tr>
-      <tr><td><b>Regenerating</b></td><td>Foes heal over time</td><td><span class="cname k-melee">Melee</span>, <span class="cname k-ranged">Ranged</span>: focused damage outruns it. A Dark mage stops the healing.</td><td><span class="cname k-black">Black magic</span>: spread thin, it gets healed back</td></tr>
-      <tr><td><b>Weak / Resist</b></td><td>The family's damage type</td><td>A <span class="cname k-black">Black</span> mage of the weak element</td><td>The resisted type (Physical is Melee and Ranged)</td></tr>
+      <tr><td><b>Regenerating</b></td><td>Foes heal over time</td><td><span class="cname k-melee">Melee</span>, <span class="cname k-ranged">Ranged</span>: focused damage outruns it. A mage with the Withering move stops the healing.</td><td><span class="cname k-black">Magic</span>: spread thin, it gets healed back</td></tr>
+      <tr><td><b>Weak / Resist</b></td><td>The family's damage type</td><td>A <span class="cname k-black">Magic</span> merc of the weak type, or a fighter whose mod converts its damage</td><td>The resisted type (Physical is Melee and Ranged)</td></tr>
     </tbody>
   </table></div>
-  <p><span class="cname k-white">White magic</span> answers no single trait. It pays on every hard or long quest, because HP carries between a quest's fights and a merc who goes down takes an injury.</p>
+  <p><span class="cname k-white">Spirit</span> answers no single trait. It pays on every hard or long quest, because HP carries between a quest's fights and a merc who goes down takes an injury.</p>
 </section>
 
 <section>
-  <h2>Weapon styles: the dealt choice</h2>
-  <p>Your answer was to keep v5's flow, with a wider selection. So each class has a pool of weapon styles. When a fighter is revealed, <b>the engine deals three styles from its class, the AI picks the one that fits the character, picks the exact weapon from that style's list, and names the move.</b> The named ability stays, and so does the AI's hand in shaping the unit.</p>
-  <p>Three rules keep this from becoming the old 47 abilities:</p>
-  <ul>
-    <li><b>One style is one move with one twist you can watch.</b> There is no second pick inside a style.</li>
-    <li><b>A style never breaks its class's promise.</b> No single-target Black magic, no Melee that hides in the back.</li>
-    <li><b>Every style of a class is worth the same</b> on a plain fight. The quest's traits tip it.</li>
-  </ul>
+  <h2>Moves and mods: the dealt choice</h2>
+  <p>This is v5's flow, kept. When a fighter is revealed, <b>the engine deals three moves from its class, the AI picks one and names it</b>, and the engine deals mods by the skill's star for the AI to pick from. The move is where the rule lives. Each move is its class's attack with one twist you can watch.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Class</th><th>Style</th><th>The twist</th><th>Weapons the AI picks from</th></tr></thead>
+    <thead><tr><th>Class</th><th>Move (plain name; the AI renames it)</th><th>The twist</th></tr></thead>
     <tbody id="styles"></tbody>
   </table></div>
-  <p>That is 18 styles where there were 47 abilities, and each one shows on the stage: a shield number, a second hit, a faster bar, a bar knocked back. A black mage's element is its style, so Fire, Frost, Lightning and Dark differ by more than colour, and the element is still the damage type that answers a quest's Weak and Resist.</p>
+  <p>That is 18 moves where there were 47 abilities, five or four to a class where a skill had three. A move never breaks its class's promise, and every move of a class is worth the same on a plain fight. The list can grow.</p>
+  <p><b>Mods stay,</b> as you said: they make a recruit exciting. Three changes:</p>
+  <ul>
+    <li><b>Leech is deleted.</b> It was too strong, and it is healing outside the Spirit class, with no limit on it.</li>
+    <li><b>A mod that repeats the fighter's class is not dealt to it:</b> Accurate (cannot be dodged) to Ranged, Cleaving to Magic, Warded (no Thorns) to anyone who never touches the foe.</li>
+    <li><b>Mods show.</b> Chips on the card, and a tag in the fight when one fires (crit, cleave, slayer).</li>
+  </ul>
+  <p>The "to Fire / Frost / Lightning / Dark" mod now matters more: it is how a Melee or Ranged merc gets a damage type other than Physical.</p>
+</section>
+
+<section>
+  <h2>Styles: flavour, as wide as we like</h2>
+  <p>The style is how the merc fights and what it carries. It has no rule, so the list can be long and loose. The engine deals a few styles from the class's list, the AI picks one, picks the exact weapon or school in a word or two, and writes the move's name to match. Unarmed with Guarded Strike might be "Iron Skin"; a great axe with Quick Strikes might be "Woodchopper's Rhythm".</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Class</th><th>Styles the engine deals from</th></tr></thead>
+    <tbody>
+      <tr><td class="cname k-melee">⚔️ Melee</td><td>Two-handed, Polearm, Weapon and shield, Dual wield, Single weapon, <b>Unarmed</b>, Berserk, <b>Unorthodox</b> (a chain, a scythe, an anchor, a frying pan), Natural weapons (claws, horns, tail)</td></tr>
+      <tr><td class="cname k-ranged">🏹 Ranged</td><td>Bow, Crossbow, Throwing, Sling, Firearm, Unorthodox (a boomerang, darts, alchemist's flasks)</td></tr>
+      <tr><td class="cname k-black">🔮 Magic</td><td>Fire, Frost, Lightning, Dark, Elemental, Blood, Storm, Shadow, Hex, Ancient blood</td></tr>
+      <tr><td class="cname k-white">✨ Spirit</td><td>Holy, Nature, Faith, Song, Ancestors, Runes, Moon and stars, <b>Animal companion</b></td></tr>
+    </tbody>
+  </table></div>
+  <p>The first rows are v5's fifteen battle skills, now as looks. Animal companion sits under the CHA class, as you said: the beast delivers the hit.</p>
+  <p><b>One thing the style does not set: a Magic merc's damage type.</b> The engine rolls the type (Fire, Frost, Lightning or Dark), shows it as a chip, and deals styles that fit it, so a Frost mage can be Frost, Elemental or Storm, and a Dark mage can be Dark, Blood, Shadow or Hex.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>A fighter, as the card would show it</th><th>Class</th><th>Move</th><th>Mods</th><th>Style</th><th>The AI's name</th></tr></thead>
+    <tbody>
+      <tr><td>A monk who never carried a blade</td><td class="cname k-melee">Melee</td><td>Guarded Strike</td><td>Potent</td><td>Unarmed</td><td>"Iron Skin"</td></tr>
+      <tr><td>A dockhand with a ship's chain</td><td class="cname k-melee">Melee</td><td>Cleaving Strike</td><td>Heavy, to Frost</td><td>Unorthodox: anchor chain</td><td>"Drag Under"</td></tr>
+      <tr><td>A poacher</td><td class="cname k-ranged">Ranged</td><td>Finishing Shot</td><td>Keen, Slayer</td><td>Bow: yew longbow</td><td>"Mercy Shot"</td></tr>
+      <tr><td>A hedge witch, Frost</td><td class="cname k-black">Magic</td><td>Withering Blast</td><td>Quick</td><td>Elemental</td><td>"Killing Frost"</td></tr>
+      <tr><td>A falconer</td><td class="cname k-white">Spirit</td><td>Warding Strike</td><td>Charging</td><td>Animal companion: a hawk</td><td>"Wings Over You"</td></tr>
+    </tbody>
+  </table></div>
   <p>A merc with no combat skill gets no deal. The AI still names its one improvised hit from its best skill, as today.</p>
 </section>
 
 <section>
   <h2>Healing on a leash</h2>
-  <p>You are right that healing can break this. I ran it in the toy before any limit: one healer gave back 58 to 71% of all damage the squad took, and two healers gave back all of it. Four limits, the first two yours:</p>
+  <p>You are right that healing can break this. In the toy with generous heals and no limits, one healer gave back 58 to 71% of all damage the squad took, and two gave back all of it. The per-fighter cap from version 2 is gone, as you asked. What holds it now:</p>
   <ol>
-    <li><b>No pure healing.</b> A White mage's help always rides on its own attack and is sized as a share of that hit. No attack, no heal.</li>
-    <li><b>A White mage is never healed or warded,</b> by itself or by another. Three White mages are just three weak hitters, and a healer alone gets nothing. I agree with your rule and would keep it exactly as you said it.</li>
-    <li><b>Each fighter can be helped for only a quarter of its HP in one fight.</b> Heals and wards draw on the same quarter. This is the hard stop: total healing in a fight is bounded no matter how long it runs, and a second healer adds almost nothing. With it, one healer gives back about a third of the damage taken, and so do two.</li>
-    <li><b>Every fight has a clock.</b> After 30 seconds the foes enrage: their hits grow 5% a second. So nothing runs forever, on either side. A squad that cannot out-damage Regenerating foes goes down in the end, and a squad leaning on heals runs out of both the quarter and the time.</li>
+    <li><b>No pure healing.</b> A Spirit merc's help always rides on its own attack and is sized as a share of that hit. No attack, no heal.</li>
+    <li><b>A Spirit merc is never healed or warded,</b> by itself or by another. Three of them are three weak hitters, and one alone gets nothing.</li>
+    <li><b>Every fight has a clock.</b> Past it the foes enrage and their hits grow each second, so nothing runs forever on either side. It sits a little after a normal fight ends, so a normal squad never sees it, and a squad with two healers, which kills slowly, runs into it. It replaces today's "still fighting at 180 seconds means Retreat".</li>
+    <li><b>Leech is deleted,</b> so the Spirit class is the only healing a squad has.</li>
+    <li><b>The heal is small by budget.</b> The balancer's line: one healer gives back about a quarter of the damage a squad takes in a normal fight. In the toy now that is 21 to 32%, and two healers about 60%, at the price of two seats that hit weakly.</li>
   </ol>
-  <p><b>Foes that heal.</b> You suggested a healing foe should ramp its damage. I would make the ramp the same clock for every fight, healing foes or not: one rule, and it also replaces today's "still fighting at 180 seconds means Retreat". Regenerating stays the only way foes heal, and Dark magic is its direct answer.</p>
-  <p class="soft">One consequence of limit 2: a White mage is weak alone, so your own character's guaranteed combat skill should not roll White magic while early quests are solo.</p>
+  <p><b>Foes that heal.</b> Regenerating stays the only way foes heal. The same clock covers it: a squad that cannot out-damage the healing goes down when the foes enrage. The Withering move is its direct answer.</p>
+  <p class="soft">One consequence of limit 2: a Spirit merc is weak alone, so your own character's guaranteed combat skill should not roll Spirit while early quests are solo.</p>
 </section>
 
 <section>
@@ -241,17 +269,17 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
     <tbody>
       <tr><td>Combat skills</td><td class="n">15</td><td class="n">4</td></tr>
       <tr><td>Combat skills on one merc</td><td class="n">0, 1 or 2</td><td class="n">0 or 1</td></tr>
-      <tr><td>Abilities in the data</td><td class="n">47 + 5 weak</td><td class="n">18 styles + 1</td></tr>
+      <tr><td>Abilities in the data</td><td class="n">47 + 5 weak</td><td class="n">18 moves + 1</td></tr>
       <tr><td>Attacks and timers per merc</td><td class="n">2</td><td class="n">1</td></tr>
-      <tr><td>Ability mods</td><td>16 kinds, up to 5 per ability</td><td>none: the style is the variety <span class="soft">(your call 1)</span></td></tr>
+      <tr><td>Ability mods</td><td>16 kinds, up to 5 per ability</td><td>kept, 15 kinds: Leech deleted</td></tr>
       <tr><td>Tokens (Weak, Strength, Block+, no-heal, haste)</td><td class="n">7</td><td>none</td></tr>
       <tr><td>STR adds damage and DEX shortens cooldowns for every attack</td><td>yes</td><td>no: the attribute works through its class skill. CON still gives HP.</td></tr>
-      <tr><td>AI calls to make a merc's attacks</td><td>one per ability, two per merc</td><td>one: pick the style and weapon, name the move</td></tr>
-      <tr><td>A fight that will not end</td><td>Retreat at 180 s</td><td>foes enrage after 30 s</td></tr>
+      <tr><td>AI calls to make a merc's attacks</td><td>one per ability, two per merc</td><td>one: pick the move, mods and style, name the move</td></tr>
+      <tr><td>A fight that will not end</td><td>Retreat at 180 s</td><td>the clock: foes enrage</td></tr>
     </tbody>
   </table></div>
   <p><b>Stays as it is:</b> levels, stars and the attribute factor on a skill; HP, injuries and Retreat; damage types and foe families; the six quest traits; crits; the odds played out from real fights; foes as one attack on a timer.</p>
-  <p><b>Balance on paper.</b> The one attack is worth what the old two were together, and the no-skill attack what the two weak ones were, so the foe table by level holds. Then one quick bench. Starting prices for the balancer: Melee about 160% with Tough, Ranged 180%, Black magic 70% to each foe, White magic 110% plus its help, no skill 100%. Each style trades some of that for its twist.</p>
+  <p><b>Balance on paper.</b> The one attack is worth what the old two were together, and the no-skill attack what the two weak ones were, so the foe table by level holds. Then one quick bench. Starting prices for the balancer: Melee about 160% with Tough, Ranged 180%, Magic 70% to each foe, Spirit 110% plus its help, no skill 100%. Each move trades some of that for its twist, and mods add on top as today.</p>
 </section>
 
 <section>
@@ -260,10 +288,10 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
   <ol>
     <li><b>Fixed places.</b> Mercs left, foes right, the front units nearest the middle. Nobody overlaps.</li>
     <li><b>Two bars per unit:</b> HP, and an attack bar that fills until the unit acts. You can see who is about to do something.</li>
-    <li><b>Each class moves its own way.</b> Melee lunges. Ranged fires quick arrows. Black magic sweeps a wave in its element's colour over every foe. White magic fires a bolt and a green number rises on the healed merc.</li>
+    <li><b>Each class moves its own way.</b> Melee lunges. Ranged fires quick arrows. Magic sweeps a wave in its damage type's colour over every foe. Spirit fires a bolt and a green number rises on the healed merc.</li>
     <li><b>Pace:</b> 2 to 3 actions a second at 1×. A normal 3-v-3 fight takes about 20 seconds and a boss about 30. Speeds 1×, 2×, 4×, pause, and skip fight.</li>
     <li><b>Numbers by importance.</b> One number per hit. Chip damage moves the bar with a small grey number. A kill or a crit gets the big gold one.</li>
-    <li><b>A reason beside the number</b> when a rule fired: "shrugged off", "tough", "blocked", "weak ×1.5", "thorns", "no more healing".</li>
+    <li><b>A reason beside the number</b> when a rule fired: "shrugged off", "tough", "blocked", "weak ×1.5", "thorns", "crit".</li>
     <li><b>A result card</b> after each fight: per merc, damage dealt, damage taken, healing. You see who did the work.</li>
   </ol>
 </section>
@@ -276,23 +304,24 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
 <section>
   <h2>Settled by your answers</h2>
   <div class="call decided"><b>Pace.</b><span>The toy's pace is the target, or close to it.</span></div>
-  <div class="call decided"><b>A dealt choice stays.</b><span>The engine deals weapon styles, the AI picks one and names the move.</span></div>
-  <div class="call decided"><b>Healers are not healed, and there is no pure healing.</b></div>
-  <div class="call decided"><b>Picking your own character's class waits until after v5.</b><span>Character creation is close to the last thing built.</span></div>
+  <div class="call decided"><b>v5's dealt choice stays.</b><span>The engine deals moves, mods and styles; the AI picks and names.</span></div>
+  <div class="call decided"><b>Ability mods stay. Leech goes.</b></div>
+  <div class="call decided"><b>Styles are flavour,</b><span>so the lists are wide: Unarmed, Unorthodox, Elemental, Faith and the rest. Animal companion sits under the CHA class.</span></div>
+  <div class="call decided"><b>Healing:</b><span>no pure healing, healers are not healed, and the clock is in. No per-fighter cap.</span></div>
+  <div class="call decided"><b>Picking your own character's class waits until after v5.</b></div>
 </section>
 
 <section>
   <h2>Your calls now</h2>
-  <div class="call"><b>1. Ability mods: cut, or keep?</b><span>You said to keep "the named ability etc". I read that as the dealt choice and the AI's name, and I still recommend cutting mods: the style now does their job of making two mercs differ, and a style shows on screen where a +10% mod never did. Say so if you meant mods too.</span></div>
-  <div class="call"><b>2. One style, one move?</b><span>I made the weapon style and the move the same pick. A second pick of a move inside a style would bring back what hid the differences before, so I advise against it.</span></div>
-  <div class="call"><b>3. The style list.</b><span>Anything missing or wrong in the 18? I dropped Animal Companion as a rule and kept it as a White magic look ("guardian spirit").</span></div>
-  <div class="call"><b>4. The healing numbers.</b><span>A quarter of HP per fighter per fight, and the clock at 30 seconds for every fight. The balancer tunes both; I need your yes on the shape.</span></div>
+  <div class="call"><b>1. The fourth class's name.</b><span>You have Melee, Ranged and Magic. For the CHA class I recommend <b>Spirit</b>: one word like the other three, and it covers every style in its list (holy, nature spirits, ancestors, a war song lifting spirits, a spirit beast). Charisma as force of spirit also reads right. Runners-up: Faith (too churchy for song and beasts), Bond (unclear on its own). Holy magic would shut out nature, song and the animal companion.</span></div>
+  <div class="call"><b>2. The 18 moves.</b><span>Anything missing or wrong? They are the only place a new fight rule lives.</span></div>
+  <div class="call"><b>3. A Magic merc's damage type is rolled by the engine,</b><span>and the styles dealt fit it. The other way is to let the style set the type, which would make four Magic styles rules and the rest flavour.</span></div>
 </section>
 
 <section>
   <h2>Build order, once you say go</h2>
   <ol>
-    <li><b>Rules and text UI</b> (one Opus builder): the four skills and their styles, one attack per unit, the healing limits and the clock, recruit rolls, quest chips, the cut list. Checks: full suite, golden, one quick bench.</li>
+    <li><b>Rules and text UI</b> (one Opus builder): the four skills, their moves and styles, one attack per unit, the healing limits and the clock, recruit rolls, quest chips, the cut list. Checks: full suite, golden, one quick bench.</li>
     <li><b>The stage</b> (UI only): bars, class motions, pace, numbers, result card.</li>
     <li><b>You play it.</b></li>
   </ol>

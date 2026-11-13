@@ -81,6 +81,33 @@ The designer, verbatim:
 
 **Questions put to the designer (version 2):** (1) ability mods: cut or keep (Fable still recommends cut; the style carries the variety)? (2) one style = one move, with no second pick? (3) the list of 18 styles (Animal Companion kept only as a White magic look)? (4) the healing shape: a quarter of HP per fighter per fight, and the clock at 30 s for every fight?
 
+### Version 3 (2026-11-13), after the designer's answers to version 2
+
+The designer, verbatim, in order:
+
+> i think since here its just flavor and not mechanic, you can be more flxieble with the styles. for example, melee should have unarmed, and unorthodox too. check v5 for inspirations. black magic can have fire, forst, lightning, dark, elemental, etc. white magic is like holy, nature, faith, etc
+
+> healing limit on (3) is bad. (4) clock is good, do that. in general it shouldnt be reached unless player is like a healer team or two healers. keep ability mods ofc it makes them exciting. delete  or nerf leech though, leech was WAY too strong.
+
+> animal companion just delete i think
+
+> or put animal companion in cha yea
+
+> i think class instead of "melee", "ranged", "black magic", "white magic", maybe just put str, dex, int, and cha combat instead?
+
+> hmm actually that sounds kinda wrong. lets keep melee, ranged, magic, and bond magic? holy magic? charisma magic? whats the last one should be?
+
+**Settled by these answers (designer):** styles are flavour and the lists are wide (Unarmed, Unorthodox, Elemental, Faith and so on; v5's battle skills as inspiration); ability mods stay; Leech is deleted or nerfed; the per-fighter healing cap (item 11c) is rejected; the clock (11d) is in and should be reached only by healer teams; Animal Companion sits under the CHA class; the classes are named Melee, Ranged, Magic and a fourth whose name is open.
+
+**Changes (Fable, still proposed); these replace items 5 (mods), 10 and 11:**
+
+13. **Three separate things on a fighter.** (a) The **move** is the rule: the engine deals three from the class's pool, the AI picks one and names it (v5's flow). The 18 twists of item 10 are the moves, under plain names the AI renames: Melee: Guarded Strike, Cleaving Strike, Quick Strikes, Counter Strike, Furious Strike; Ranged: Quick Shots, Heavy Shot, Double Shot, Finishing Shot, Staggering Shot; Magic: Blast, Staggering Blast, Quick Blasts, Withering Blast; Spirit: Mending Strike, Soothing Strike, Warding Strike, Rallying Strike. (b) **Mods** stay as in v5 (count by the skill's star), with Leech deleted (Fable picks delete over nerf: it is healing outside the CHA class), mods that repeat the fighter's class not dealt to it (Accurate to Ranged, Cleaving to Magic, Warded to fighters who never touch), and mods shown as chips and as tags when they fire. (c) The **style** is flavour with no rule: the engine deals a few from a wide list per class, the AI picks one and the exact weapon or school. Melee: Two-handed, Polearm, Weapon and shield, Dual wield, Single weapon, Unarmed, Berserk, Unorthodox, Natural weapons. Ranged: Bow, Crossbow, Throwing, Sling, Firearm, Unorthodox. Magic: Fire, Frost, Lightning, Dark, Elemental, Blood, Storm, Shadow, Hex, Ancient blood. CHA class: Holy, Nature, Faith, Song, Ancestors, Runes, Moon and stars, Animal companion.
+14. **A Magic merc's damage type is rolled by the engine** (Fire, Frost, Lightning, Chaos shown as Dark), shown as a chip, and the styles dealt fit it. The style does not set it. The conversion mod is how a Melee or Ranged merc gets a non-Physical type.
+15. **Healing limits, final shape:** no pure healing (help rides on the attack); a CHA-class merc is never healed or warded; the clock (past it foe hits grow each second; it sits a little after a normal fight ends, so a normal squad never sees it and a two-healer squad runs into it; it replaces the 180 s stall Retreat); Leech deleted; the heal is small by budget (the balancer's line: one healer gives back about a quarter of the damage taken in a normal fight). Toy (`tune2.js`, clock at 25 s, +6% a second): one healer 21 to 32%, two about 60%.
+16. **Class names:** Melee, Ranged, Magic, and Fable recommends **Spirit** for the CHA class (one word like the other three; covers holy, nature, ancestors, song and the animal companion). Runners-up: Faith, Bond.
+
+**Questions put to the designer (version 3):** (1) the fourth class's name (Spirit?); (2) the 18 moves; (3) the engine rolling a Magic merc's damage type (against the style setting it). Also open: the art style remark of the same day (which art, what direction).
+
 ## Consequences
 
 - On acceptance it replaces the combat-skill parts of D-0293 (two locked abilities), D-0294 (mods), D-0296 (the ability list, shapes and tokens), D-0331 (weak abilities), D-0332 (battle skill attributes) and D-0333 (Berserk), and `docs/design/combat.md` and the battle-skill parts of `mercs.md` are rewritten.
