@@ -8,15 +8,14 @@ import type { Choice, Drop, GameState, Merc, Quest, QuestNode } from '../../engi
 import { JOBS } from '../../engine/data';
 import {
   NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, loansOf, matchups, maxHp, nextSquadStep, power, questGold,
-  shownSquad, targetingOpen, ticketShown, traitWants, worldView,
+  shownSquad, targetingOpen, ticketShown, worldView,
 } from '../../engine/index';
-import { BATTLE_MOD } from '../../ai/prompts/common';
-import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
+import { FAMILY_ICON, KIND_ICON, SKILL_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow, TicketChips, starNum } from '../icons';
 import { Badge, Chip, Dock, NodeChip, Pips, PortraitCard, Ring, ScreenHead, Slot, Tabs, num, tip, type BadgeSpec } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
-import { Rest } from './parts';
+import { ModChips, Rest, TypeChips } from './parts';
 import type { ScreenProps } from './props';
 import { Inspector, hoverProps, useInspect, type Inspect } from './Inspector';
 import './board.css';
@@ -93,10 +92,9 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
       <FoeArt key={q.family} q={q} />
       <span className="qb-fam" {...tip([q.family, `boss ${q.bossName}`])}>{FAMILY_ICON[q.family]}</span>
       <span className="qb-types">
-        {q.weak && <Chip size="sm" tone="ok" icon={<><span className="qb-tri up">▲</span>{TYPE_ICON[q.weak]}</>} tip={[`Weak: ${q.weak}`, `${q.weak} hits harder`]} />}
-        {q.resist && <Chip size="sm" tone="bad" icon={<><span className="qb-tri down">▼</span>{TYPE_ICON[q.resist]}</>} tip={[`${q.immune ? 'Immune' : 'Resist'}: ${q.resist}`, q.immune ? `${q.resist} does nothing` : `${q.resist} is resisted`]} />}
+        <TypeChips q={q} />
       </span>
-      {q.mods.length > 0 && <span className="qb-mods">{q.mods.map(m => <Chip key={m} size="sm" icon={MOD_ICON[m] ?? '❔'} tip={[m, BATTLE_MOD[m], traitWants(q).find(w => w.trait === m)?.wants]} />)}</span>}
+      {q.mods.length > 0 && <span className="qb-mods"><ModChips q={q} /></span>}
       {q.targeted && <span className="qb-ribbon" data-testid="target-ribbon" {...tip(['War Room target', 'this quest carries the wanted drop'])}>🎯</span>}
     </span>
     <span className="qb-text">

@@ -3,15 +3,28 @@
 // the engine's read helpers.
 
 import { useState, type ReactNode } from 'react';
-import type { BuildingState, Choice, GameState, Lean, Material, Merc, Quality, Relic, RelicSlotRef, Want } from '../../engine/types';
-import { ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, equipText, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitText, unfitText, skillLeans, typeCostText, typeLeans, type GoodLine, type SlotFit } from '../../engine/index';
+import type { BuildingState, Choice, GameState, Lean, Material, Merc, Quality, Quest, Relic, RelicSlotRef, Want } from '../../engine/types';
+import { ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, equipText, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitText, traitWants, unfitText, skillLeans, typeCostText, typeLeans, type GoodLine, type SlotFit } from '../../engine/index';
 import { LeanChip, QualityStar, StarRow, starNum, tipProps } from '../icons';
-import { buildingImg, goodIcon, r1 } from '../look';
+import { MOD_ICON, TYPE_ICON, buildingImg, goodIcon, r1 } from '../look';
+import { BATTLE_MOD } from '../../ai/prompts/common';
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Stars, type Send } from '../ui';
 import { Badge, Chip, Gauge, Popover, Slot, tip } from '../kit';
 export { LeanChips } from '../icons';
 import './base.css';
+
+/** A quest's family Weak / Resist as chips (the contract poster's, and the fight stage's top row). */
+export function TypeChips({ q }: { q: Quest }) {
+  return <>
+    {q.weak && <Chip size="sm" tone="ok" icon={<><span className="qb-tri up">▲</span>{TYPE_ICON[q.weak]}</>} tip={[`Weak: ${q.weak}`, `${q.weak} hits harder`]} />}
+    {q.resist && <Chip size="sm" tone="bad" icon={<><span className="qb-tri down">▼</span>{TYPE_ICON[q.resist]}</>} tip={[`${q.immune ? 'Immune' : 'Resist'}: ${q.resist}`, q.immune ? `${q.resist} does nothing` : `${q.resist} is resisted`]} />}
+  </>;
+}
+/** A quest's battle traits as chips, each tip with the class it wants (D-0556 item 7). */
+export function ModChips({ q }: { q: Quest }) {
+  return <>{q.mods.map(m => <Chip key={m} size="sm" icon={MOD_ICON[m] ?? '❔'} tip={[m, BATTLE_MOD[m], traitWants(q).find(w => w.trait === m)?.wants]} />)}</>;
+}
 
 export const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
 export const sameSlot = (a: RelicSlotRef | null | undefined, b: RelicSlotRef): boolean => !!a && JSON.stringify(a) === JSON.stringify(b);
