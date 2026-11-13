@@ -80,8 +80,8 @@ export const OLD_SKILL_CLASS: Record<string, BattleSkill> = {
 };
 /** D-0561 item 2: where a background's old battle skill is now a fight style, that style is put in the merc's style deal (a Monk's Unarmed). */
 export const BACKGROUND_STYLES: Record<string, string[]> = {
-  Soldier: ['Polearm', 'Weapon and shield'], Thief: ['Dual wield'], Sailor: ['Single weapon'], Laborer: ['Two-handed'], Thug: ['Unarmed'],
-  Bandit: ['Throwing'], Entertainer: ['Throwing'], Mercenary: ['Two-handed'], Monk: ['Unarmed'], Priest: ['Holy'], Smith: ['Two-handed'],
+  Soldier: ['Polearm', 'Weapon and shield'], Thief: ['Dual wield'], Sailor: ['Single weapon'], Laborer: ['Two-handed heavy'], Thug: ['Unarmed'],
+  Bandit: ['Throwing'], Entertainer: ['Throwing'], Mercenary: ['Two-handed graceful'], Monk: ['Unarmed'], Priest: ['Holy'], Smith: ['Two-handed heavy'],
   Officer: ['Single weapon'], Knight: ['Weapon and shield'], Noble: ['Single weapon'], Assassin: ['Throwing'],
 };
 /** D-0299: each race's Style (a merc's room wants its race's Style about half the time); humans have four regional ones. */
@@ -178,19 +178,19 @@ export const CLASS_RULE: Record<BattleSkill, string> = {
 /** The moves a class is dealt from (D-0556 version 4: its own pool). */
 export const classMoves = (cls: BattleSkill): string[] => Object.keys(MOVES).filter(k => MOVES[k]!.cls === cls);
 
-/** D-0556 version 4: each class's fight styles (flavour only, no rule; every class has Unorthodox). */
+/** D-0556 version 4, D-0576: each class's fight styles (flavour only, no rule; every class has Unorthodox). */
 export const FIGHT_STYLES: Record<BattleSkill, readonly string[]> = {
-  Melee: ['Two-handed', 'Polearm', 'Weapon and shield', 'Dual wield', 'Single weapon', 'Unarmed', 'Berserk', 'Natural weapons', 'Unorthodox'],
-  Ranged: ['Bow', 'Crossbow', 'Throwing', 'Sling', 'Firearm', 'Unorthodox'],
-  Magic: ['Fire', 'Frost', 'Lightning', 'Dark', 'Elemental', 'Blood', 'Ancient blood', 'Unorthodox'],
-  Spirit: ['Fae', 'Holy', 'Nature', 'Faith', 'Animal companion', 'Unorthodox'],
+  Melee: ['Two-handed heavy', 'Two-handed graceful', 'Polearm', 'Weapon and shield', 'Dual wield', 'Single weapon', 'Unarmed', 'Natural weapons', 'Unorthodox'],
+  Ranged: ['Bow', 'Crossbow', 'Throwing', 'Firearm', 'Unorthodox'],
+  Magic: ['Fire', 'Frost', 'Lightning', 'Dark', 'Elemental', 'Blood', 'Unorthodox'],
+  Spirit: ['Fae', 'Holy', 'Nature', 'Faith', 'Draconic', 'Animal companion', 'Unorthodox'],
 };
 /**
  * D-0562 (replacing D-0561 item 5's roll): a Magic merc is dealt two elements; its style deal is those two elements' own styles
  * plus one of the other Magic styles. The fight call picks the style and the element: a style named for an element sets it.
  */
 export const ELEMENT_STYLE: Record<(typeof MAGIC_TYPES)[number], string> = { Fire: 'Fire', Frost: 'Frost', Lightning: 'Lightning', Chaos: 'Dark' };
-export const MAGIC_OTHER_STYLES = ['Elemental', 'Blood', 'Ancient blood', 'Unorthodox'] as const;
+export const MAGIC_OTHER_STYLES = ['Elemental', 'Blood', 'Unorthodox'] as const;
 
 // ------------------------------------------------------------ relics (mercs.md Relics, D-0299)
 
