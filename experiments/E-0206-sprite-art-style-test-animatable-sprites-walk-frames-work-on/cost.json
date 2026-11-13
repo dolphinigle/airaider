@@ -1745,5 +1745,776 @@
     "cost": 0.02818,
     "ms": 27884,
     "ok": true
+  },
+  {
+    "at": "2026-11-13T12:58:49.974Z",
+    "tag": "r8-mini-wolf",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2480,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2480,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1456
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2858
+    },
+    "out": 378,
+    "cost": 0.02681,
+    "ms": 25904,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T12:58:53.791Z",
+    "tag": "r8-mini-alch",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2420,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2420,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1396
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2798
+    },
+    "out": 378,
+    "cost": 0.02651,
+    "ms": 29688,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T12:59:55.039Z",
+    "tag": "r8w-mini-alch",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1360",
+    "quality": "medium",
+    "status": 200,
+    "in": 2469,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2469,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1445
+      },
+      "output_tokens": 517,
+      "output_tokens_details": {
+        "image_tokens": 517,
+        "text_tokens": 0
+      },
+      "total_tokens": 2986
+    },
+    "out": 517,
+    "cost": 0.03093,
+    "ms": 28887,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T12:59:56.050Z",
+    "tag": "r8w-mini-wolf",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1360",
+    "quality": "medium",
+    "status": 200,
+    "in": 2529,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2529,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1505
+      },
+      "output_tokens": 517,
+      "output_tokens_details": {
+        "image_tokens": 517,
+        "text_tokens": 0
+      },
+      "total_tokens": 3046
+    },
+    "out": 517,
+    "cost": 0.03123,
+    "ms": 29869,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:00:56.339Z",
+    "tag": "r8o-mini-alch",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2394,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2394,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1370
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2772
+    },
+    "out": 378,
+    "cost": 0.02638,
+    "ms": 25864,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:00:57.019Z",
+    "tag": "r8o-mini-wolf",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2453,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2453,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1429
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2831
+    },
+    "out": 378,
+    "cost": 0.02668,
+    "ms": 26521,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:01:12.554Z",
+    "tag": "r7-splash-wolf-med",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "status": 400,
+    "in": null,
+    "imgIn": 0,
+    "usage": null,
+    "out": null,
+    "cost": 0,
+    "ms": 3591,
+    "ok": false
+  },
+  {
+    "at": "2026-11-13T13:01:30.963Z",
+    "tag": "r7-splash-alch-med",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 473,
+    "imgIn": 0,
+    "usage": {
+      "input_tokens": 473,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 473
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "image_tokens": 439,
+        "text_tokens": 0
+      },
+      "total_tokens": 912
+    },
+    "out": 439,
+    "cost": 0.01554,
+    "ms": 22030,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:01:55.342Z",
+    "tag": "r7-splash-wolf-med",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 475,
+    "imgIn": 0,
+    "usage": {
+      "input_tokens": 475,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 475
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "image_tokens": 439,
+        "text_tokens": 0
+      },
+      "total_tokens": 914
+    },
+    "out": 439,
+    "cost": 0.01554,
+    "ms": 19875,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:02:20.542Z",
+    "tag": "r8o-mini-alch-medsplash",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2394,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2394,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1370
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2772
+    },
+    "out": 378,
+    "cost": 0.02638,
+    "ms": 25104,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:02:21.489Z",
+    "tag": "r8o-mini-wolf-medsplash",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2453,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2453,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1429
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2831
+    },
+    "out": 378,
+    "cost": 0.02668,
+    "ms": 26066,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:05:41.713Z",
+    "tag": "r8o-mini-alch-medsplash-r3",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2394,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2394,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1370
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2772
+    },
+    "out": 378,
+    "cost": 0.02638,
+    "ms": 23876,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:05:42.004Z",
+    "tag": "r8o-mini-wolf-medsplash-r3",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2453,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2453,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1429
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2831
+    },
+    "out": 378,
+    "cost": 0.02668,
+    "ms": 24138,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:05:42.607Z",
+    "tag": "r8o-mini-alch-medsplash-r2",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2394,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2394,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1370
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2772
+    },
+    "out": 378,
+    "cost": 0.02638,
+    "ms": 24726,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:05:42.993Z",
+    "tag": "r8o-mini-wolf-medsplash-r2",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2453,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2453,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1429
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2831
+    },
+    "out": 378,
+    "cost": 0.02668,
+    "ms": 25143,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:06:05.096Z",
+    "tag": "r8o-mini-alch-medsplash-r4",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2394,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2394,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1370
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2772
+    },
+    "out": 378,
+    "cost": 0.02638,
+    "ms": 23042,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:06:05.457Z",
+    "tag": "r8o-mini-wolf-medsplash-r4",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2453,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2453,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1429
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2831
+    },
+    "out": 378,
+    "cost": 0.02668,
+    "ms": 23684,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:07:24.253Z",
+    "tag": "r8o-mini-wolf-medsplash-pxa",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2555,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2555,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1531
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2933
+    },
+    "out": 378,
+    "cost": 0.02719,
+    "ms": 24209,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:07:24.809Z",
+    "tag": "r8o-mini-alch-medsplash-pxb",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2496,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2496,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1472
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2874
+    },
+    "out": 378,
+    "cost": 0.02689,
+    "ms": 24661,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:07:25.505Z",
+    "tag": "r8o-mini-alch-medsplash-pxa",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2496,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2496,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1472
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2874
+    },
+    "out": 378,
+    "cost": 0.02689,
+    "ms": 25355,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:07:28.531Z",
+    "tag": "r8o-mini-wolf-medsplash-pxb",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2555,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2555,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1531
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2933
+    },
+    "out": 378,
+    "cost": 0.02719,
+    "ms": 28421,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:07:48.006Z",
+    "tag": "r8o-mini-alch-medsplash-mergea",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2465,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2465,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1441
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2843
+    },
+    "out": 378,
+    "cost": 0.02674,
+    "ms": 23128,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:07:49.004Z",
+    "tag": "r8o-mini-wolf-medsplash-mergea",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2524,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2524,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1500
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2902
+    },
+    "out": 378,
+    "cost": 0.02703,
+    "ms": 24672,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:07:51.226Z",
+    "tag": "r8o-mini-wolf-medsplash-mergeb",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2524,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2524,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1500
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2902
+    },
+    "out": 378,
+    "cost": 0.02703,
+    "ms": 25634,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:07:54.271Z",
+    "tag": "r8o-mini-alch-medsplash-mergeb",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2465,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2465,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1441
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2843
+    },
+    "out": 378,
+    "cost": 0.02674,
+    "ms": 25681,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:09:49.331Z",
+    "tag": "r8s-mini-wolf-medsplash-b",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2480,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2480,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1456
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2858
+    },
+    "out": 378,
+    "cost": 0.02681,
+    "ms": 22528,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:09:51.568Z",
+    "tag": "r8s-mini-alch-medsplash-a",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2420,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2420,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1396
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2798
+    },
+    "out": 378,
+    "cost": 0.02651,
+    "ms": 24708,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:09:52.452Z",
+    "tag": "r8s-mini-alch-medsplash-b",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2420,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2420,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1396
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2798
+    },
+    "out": 378,
+    "cost": 0.02651,
+    "ms": 25626,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:09:54.950Z",
+    "tag": "r8s-mini-wolf-medsplash-a",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2480,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2480,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1456
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2858
+    },
+    "out": 378,
+    "cost": 0.02681,
+    "ms": 28113,
+    "ok": true
   }
 ]

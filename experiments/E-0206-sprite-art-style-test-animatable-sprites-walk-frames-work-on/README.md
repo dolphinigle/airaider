@@ -5,8 +5,8 @@ date: 2026-11-13
 status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Which sprite style, drawn by gpt-image-2 from a merc's kept splash, gives animatable frames (3-frame walk, 2-frame work, attack wind-up and strike) that read at fight and tile size?
-verdict: Accepted recipe (D-0563): gpt-image-2.5 Sunburst, a 1024x1024 low splash then a 1024x1024 medium boxed mini-anime sprite sheet with the splash supplied ($0.036 a merc); a walk of mid-stride + passing frames animates, left/right leg wording draws the same stride twice
-decisions: [D-0563]             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Accepted recipe (D-0564): gpt-image-2.5 Sunburst at medium, a 1024x1024 splash then a 1280x1024 5x3 mini-anime sprite sheet with the splash supplied ($0.042 a merc); mid-stride + passing walk frames animate; a row of one narrow box then two wide ones drifts off the grid, every other row shape aligns
+decisions: [D-0563, D-0564]             # decisions it led to or proposed, e.g. [D-0005]
 commit: 934089c9
 ---
 
@@ -160,6 +160,47 @@ The designer, verbatim: "ok i think we can do gpt 2.5 low for splash and medium 
 - Mid-stride + passing (w2p) gives clearly different leg outlines for both mercs: the walk animates with a bob instead of sliding.
 - Splash $0.0082-0.0083, sprite sheet $0.0279-0.0284: $0.036 a merc.
 - The wolf's greatsword reaches the box edges in most frames of the w2p sheet; the alchemist's rest pose sits close to its box edges.
+
+## Round 8: five boxes a row, medium for both (designer, 2026-11-13)
+
+The designer, verbatim, in order:
+- "also pls try making the image slightly wider so we can fit FIVE images per row (by slightly i mean enough so 5x3 is the same box size for each as before). try with: base1, base2, walk1, walk2, victory | rest1, rest2, wind up, attacking (two size) | damaged, work1, work2, work3, work4 (here pick the top two skills, eg mining and doctor)."
+- "(alternatively make the work two cells wide each)", then "no for two wide dont want fourth row", "just remove the "second ojb"".
+- "actually just use medium for both splash and sprite".
+- "why is the third row misaligned?", then "try a fwe times more. if it is indeed keeps getting misaligned we go back to four images per row.", "you can try playing with the prompt too, eg instructing them to have exact sizes for the grid".
+- "try this too: keep 5x3 grid. top one is base base walk walk victory. second is damaged work1 work2 work3 work4 (two kidns of work, each one cell). thrid is: rest1, rest2, wind up, attack (2 wide)." and "maybe having a weird two-wide in second row is causing ai to get confused."
+
+**Setup:**
+- **Generator:** `gen8.mjs` (from gen7): gpt-image-2.5-sunburst, edits, 1280x1024 (boxes 256x341 as in the 1024x1024 4x3 sheet), medium. The splash is supplied: the round-7 low splash, or `SPLASHQ=medium` for a medium splash drawn by `gen7.mjs`.
+- **Trades:** two per merc from `specs-r8-work.json`: wolf mining and smithing, alchemist alchemy and cooking, chosen to match existing tile art.
+- **Layouts:**
+  - default: 5x3, two narrow trades in the bottom row;
+  - `LAYOUT=wide4`: 1280x1360, two wide trades on a fourth row;
+  - `LAYOUT=wide3`: 5x3, bottom row hurt + one trade in two wide boxes;
+  - `LAYOUT=swap`: the designer's layout; the attack is the only wide box, last in the bottom row.
+- **Grid wording:** `GRID=px` adds exact pixel sizes; `GRID=merge` describes a 5x3 grid with the wide boxes as merged cells.
+- **Checker:** `grid-check.py` measures each sheet's vertical box lines against the asked grid.
+- **Calls:** 26, plus one moderation refusal, $0.66 in all.
+
+**Result:**
+- **Price:**
+  - a medium 1280x1024 sprite sheet gets 378 image tokens, $0.0264-0.0272;
+  - a medium splash gets 439, $0.0155;
+  - per merc, $0.042.
+- **Moderation:** one medium wolf splash was refused for "violence"; it passed unchanged on a retry.
+- **Grid alignment (worst line miss per sheet):**
+
+| layout | sheets | aligned within ~20 px |
+|---|---|---|
+| bottom row 1 narrow + 2 wide, plain wording | 10 | 1 (others 25-105 px off in that row; rows of 5 narrow or 3 + 1 wide stay within 3-21 px) |
+| same + exact pixel sizes | 4 | 3 (one 60 px off) |
+| same + merged-cells wording | 4 | 4 (one checker flag is a line hidden by the cape) |
+| the designer's swap layout (only the attack wide, last row), plain wording | 4 | 4 (one checker flag is smoke over a line) |
+| 5x3 with two narrow trades | 2 | 2 |
+| earlier 4x3 sheets (round 7) | 6 | 6 (3-5 px) |
+
+- **Frames:** the walk (mid-stride + passing), the two rest frames and the trades read on both mercs. The wolf's greatsword still reaches the left box edge in most frames, even with a line asking a long weapon at rest to be angled to fit.
+- **Samples:** `samples/r8-*-medium-splash-and-sheet.jpg`; raw sheets in raw/r8*.
 
 ## Verdict
 

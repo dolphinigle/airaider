@@ -69,8 +69,8 @@ Background: plain flat solid magenta (#FF00FF) inside every box; the image holds
 const MODEL = 'gpt-image-2.5-sunburst';
 const [mode, ck, walk] = process.argv.slice(2);
 if (!SP[ck] || !(mode === 'splash' || (mode === 'sprites' && ['w2', 'w2p', 'w3'].includes(walk)))) { console.error('usage: node gen7.mjs splash <wolf|alch> | sprites <wolf|alch> <w2|w3>'); process.exit(1); }
-const size = '1024x1024', q = mode === 'splash' ? 'low' : 'medium';
-const tag = mode === 'splash' ? `r7-splash-${ck}` : `r7-mini-${ck}-${walk}`;
+const size = '1024x1024', q = mode === 'splash' ? (process.env.SPLASHQ || 'low') : 'medium'; // SPLASHQ=medium (designer: "actually just use medium for both splash and sprite")
+const tag = mode === 'splash' ? `r7-splash-${ck}${process.env.SPLASHQ === 'medium' ? '-med' : ''}` : `r7-mini-${ck}-${walk}`;
 const p = mode === 'splash' ? fs.readFileSync(path.join(here, 'raw', `r3-splash-${ck}-1024x1024-a.txt`), 'utf8') : prompt(SP[ck], walk);
 fs.writeFileSync(path.join(here, 'raw', tag + '.txt'), p);
 if (process.env.DRY) { console.log(p); process.exit(0); }

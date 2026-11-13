@@ -1,11 +1,11 @@
 ---
 id: D-0563
 title: Unit art recipe: gpt-image-2.5 Sunburst, a 1024x1024 low splash then a 1024x1024 medium boxed sprite sheet with that splash supplied; the shipped set serves the prototype and offline game, the online AI game makes the same per merc on demand
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded         # proposed | accepted | rejected | superseded
 date: 2026-11-13
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0564     # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0206]        # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---

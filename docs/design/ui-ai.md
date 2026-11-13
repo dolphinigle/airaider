@@ -129,11 +129,17 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
 - **Unit art is a fixed set** (D-0327, superseding D-0316): one sheet per race × gender × top skill (372) plus 12 foe sheets, made once from E-0041's reviewed specs and shipped. A merc or captive shows the sheet of its race, gender and highest-star skill, in every AI mode; a game never generates unit images.
 - **A cutter** keys the magenta (each sheet's own shade), gives each part to the splash or its cell, and moves every pose onto one ground line and centre line so the UI scales and swaps them together (D-0319).
 
-### Characters: the next recipe (D-0563, accepted 2026-11-13; the set is not yet regenerated)
+### Characters: the next recipe (D-0564, accepted 2026-11-13; the set is not yet regenerated)
 
-- **Two calls a merc, about $0.036, model `gpt-image-2.5-sunburst`:** a 1024x1024 `low` splash (`images/generations`, E-0041's splash prompt), then a 1024x1024 `medium` sprite sheet (`images/edits`) with that splash as its only input image (D-0563).
-- **Sprite sheet:** mini anime style, cyan-outlined boxes in 3 rows of 4 units. Top row: idle A, idle B, walk A (mid-stride), walk B (passing). Middle row: wind-up, a wide attack, hurt. Bottom row: victory, two narrow work frames with minimal props (the tool and at most one small object), resting. The code cuts the boxes and lines frames up on feet and chest (D-0563, E-0206).
-- **Where it is used:** a fixed set made once for the prototype and the offline game; the online AI game generates each merc's two images on demand with the same recipe (designer: "these images we just reuse for the prototype and theo ffline version. in the online ai version its created on demand"). Until the set is regenerated, the D-0319 sheets above stay in use.
+- **Two calls a merc, about $0.042, model `gpt-image-2.5-sunburst`, both at `medium`:**
+  - a 1024x1024 splash (`images/generations`, E-0041's splash prompt);
+  - then a 1280x1024 sprite sheet (`images/edits`) with that splash as its only input image (D-0564, superseding D-0563).
+- **Sprite sheet:** mini anime style, cyan-outlined boxes in a 5x3 grid of 256x341 cells. No row holds one narrow box followed by two wide ones, because that row drifts off the columns.
+  - Top row: idle A, idle B, walk A (mid-stride), walk B (passing), victory.
+  - Middle row: hurt, then two trades with frames A and B each, one cell each, minimal props.
+  - Bottom row: rest A, rest B, wind-up, a wide attack.
+  - The code cuts the boxes and lines frames up on feet and chest (D-0564, E-0206).
+- **Where it is used:** a fixed set made once for the prototype and the offline game. The online AI game generates each merc's two images on demand with the same recipe (designer: "these images we just reuse for the prototype and theo ffline version. in the online ai version its created on demand"). Until the set is regenerated, the D-0319 sheets above stay in use.
 
 ### Made once and reused
 
