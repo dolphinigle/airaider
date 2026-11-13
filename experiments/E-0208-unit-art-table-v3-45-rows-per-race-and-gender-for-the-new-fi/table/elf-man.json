@@ -65,11 +65,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "a long, slender moon-steel nodachi held high in an elegant guard",
+    "gear": "a long, slender moon-steel nodachi",
     "work": "tailoring",
     "transform": "",
     "height_cm": 183,
-    "change": "new row for the Two-handed graceful style; audit: reflection-admirer persona and the open robe with obi repeated; colors: moon lavender -> moon lavender"
+    "change": "new row for the Two-handed graceful style; audit: reflection-admirer persona and the open robe with obi repeated; colors: moon lavender -> moon lavender; E-0213: \"held high\" left the gear line (it goes into every narrow box)"
   },
   {
     "key": "polearm",
@@ -517,7 +517,7 @@
     "expression": "a sweet, cruel smile, eyes half-lidded",
     "clothing_family": "revealing",
     "clothing_subtype": "plunging court doublet",
-    "clothing": "a scarlet court doublet with a stiff high collar, cut away into a deep plunging V to the navel over his bare chest, black lace at the cuffs, amber embroidery, black gloves, tight black pants with a subtle bulge at the crotch, black heeled boots",
+    "clothing": "a scarlet court doublet with a stiff high collar, cut away into a deep plunging V to the navel over his bare chest, black lace at the cuffs, amber embroidery, tight black pants with a subtle bulge at the crotch, black heeled boots",
     "colors": [
       [
         "scarlet",
@@ -537,7 +537,7 @@
     "work": "intimidation",
     "transform": "",
     "height_cm": 180,
-    "change": "persona: near-copied the human dark prince's twist; audit: third open robe in the elf table"
+    "change": "persona: near-copied the human dark prince's twist; audit: third open robe in the elf table; E-0213: the black gloves dropped (the fire-runed gauntlets are his hands)"
   },
   {
     "key": "frost-magic",
@@ -1001,11 +1001,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "silver strings from his fingers to a waist-high wooden marionette knight possessed by a pale spirit",
+    "gear": "silver strings from his fingers to a knee-high wooden marionette knight possessed by a pale spirit",
     "work": "artistry",
     "transform": "",
     "height_cm": 181,
-    "change": "new row for the Unorthodox style"
+    "change": "new row for the Unorthodox style; E-0213: the marionette knee-high (a waist-high knight reads as a second person)"
   },
   {
     "key": "nature",
@@ -1361,11 +1361,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "a commander's baton and a banner",
+    "gear": "a commander's baton and a short furled banner on a pole as tall as his shoulder",
     "work": "leadership",
     "transform": "",
     "height_cm": 186,
-    "change": "military quota moved here, worn open; audit: two open officer coats; made this one clearly naval"
+    "change": "military quota moved here, worn open; audit: two open officer coats; made this one clearly naval; E-0213: the banner pole shoulder-high (a full banner pole crosses the narrow box)"
   },
   {
     "key": "intimidation",
