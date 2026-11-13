@@ -293,6 +293,46 @@ Every row's clock share and win rate within 1 to 3 points of before. Raw: `raw/p
 
 The bench reads harder than the scripts did: from week 30 the board's medium and hard odds fall well under main's, the auto-player takes fewer hard quests and wins fewer, and quest gold runs about 30% under main from week 31 (the early weeks and the rungs at 120 are even). `games.ts` (default habits, before D-0574 was built) had read quests won at 97 / 91 / 89% against 98 / 92 / 90%; the bench plays the spread profile on a later main. Not tuned (the brief: report, no tuning on the bench); not split between D-0574 and D-0575 beyond the golden (D-0574 alone moved nothing to week 12).
 
+### The tuning step (the coordinator's ruling: difficulty as main's, only faster)
+
+The diagnosis: one seconds number was left unscaled, the opening. A merc's first attack came after one full cooldown (Magic's first cast at 5 s) and a foe's within one timer; in a 13.6 s fight that lag is half again the share it was in a 21 s fight, and the loss compounds over a quest's fights with HP carried. Then the bigger hits waste more on overkill, which no scaling takes back.
+
+| number | before the step | after | why |
+|---|---|---|---|
+| `P.fight.opening` (new) | 1 (a merc's first attack after its full cooldown, a foe's within its timer) | 2/3 (both) | the opening keeps its share of the shorter fight |
+| `foeHitScale` | 3.0 | 2.8, then 2.9 | the overkill loss (step 2), then the bench (one more step) |
+| `estimateCal` | E-0207's fit | refit once at 2.8: squad 1 [1.17, 1.16], squad 2 [1.08, 1.15], squad 3 [1.09, 1.34]; Swarm [0.97, 0.94], Single target [0.99, 1.04], Evasive [1.06, 0.96], Thorns [1, 0.92], Regenerating [1.07, 0.97] | the auto-player's squad search reads it; at 2.9 the fit reads 0.99 to 1.01 |
+
+`games.ts` (seeds 1-4 x 60):
+
+| | before the pace (hits 2.0) | pace, hits 3.0 | + opening, 3.0 | + opening, 2.8 | final: + opening, 2.9 |
+|---|---|---|---|---|---|
+| normal fights, mean (no Spirit / 1 Spirit) | 21.1 s (19.8 / 22.6) | 13.6 s (12.8 / 15.6) | 14.3 s (13.7 / 15.4) | 12.1 s (12.0 / 12.6) | **12.7 s** (12.2 / 15.5) |
+| boss fights, mean (no Spirit / 1 Spirit) | 31.6 s (29.9 / 33.5) | 20.4 s (18.9 / 23.8) | 22.5 s (22.0 / 22.1) | 19.0 s (18.2 / 21.5) | **20.3 s** (19.3 / 25.5) |
+| clock reached, normal / boss | 1% / 3% | 0% / 2% | 1% / 7% | 1% / 3% | 0% / 3% |
+| one Spirit gives back, normal / boss | 12% / 9% | 13% / 11% | 10% / 7% | 4% / 3% | 5% / 4% |
+| fights with one Spirit (normal) | 224 of 461 | 125 of 443 | 112 of 430 | 118 of 518 | 64 of 502 |
+| quests won, easy / medium / hard (taken) | 98 / 92 / 90% (63 / 124 / 51) | 97 / 91 / 89% (71 / 116 / 47) | 96 / 95 / 79% (71 / 117 / 43) | 100 / 92 / 96% (35 / 129 / 75) | **98 / 94 / 93%** (48 / 117 / 74) |
+
+`balance.ts` at the final numbers: parity L5 v L9 Melee 59, Ranged 52, Magic 46, 2 Melee + Spirit 54% (before the pace 56 / 50 / 43 / 52; at 3.0 with the opening 57 / 49 / 44 / 51), L12 v L15 79 / 73 / 62 / 74% (75 / 69 / 60 / 72); each trait's class as far ahead (Swarm: Magic 65 against 26-33; Evasive: Ranged 52 against 14-29; Thorns: Melee 20; Regenerating: Magic 30; Weak Fire: Magic 59). Medium quests at L5: normal 11.3 to 13.7 s, boss 16.0 to 19.6 s; at L12 normal 12.8 to 15.9 s, boss 25.0 to 26.2 s. Healed ÷ taken with one Spirit 28 to 31% (unchanged). The solo table at the final numbers: every row's clock share and win rate within 1 to 3 points of E-0207's (Guarded Strike 13 / 16% at the clock, 98% won; the plain hit 34%, 90%).
+
+**Quick bench, final (`bench --quick`) against main 694d104a** (raw `raw/pace-bench-branch2.txt` at 2.8, `raw/pace-bench-branch3.txt` at 2.9):
+
+| | main 694d104a | pace, hits 3.0 (above) | + opening, 2.8 | final: + opening, 2.9 |
+|---|---|---|---|---|
+| first rung (seeds 1, 2) | wk 2, wk 2 | wk 2, wk 2 | wk 2, wk 2 | wk 2, wk 2 |
+| rungs at 60 (2 x 60) | 15, 29 | 22, 14 | 32, 21 | 27, 21 |
+| rungs at 120 (1 x 120) | 35 | 35 | 42 | 40 |
+| quest gold a week wk 1-30 / 31-60 (2 x 60) | 199 / 546 | 170 / 377 | 319 / 703 | 304 / **757** |
+| quest gold a week wk 31-60 / 91-120 (1 x 120) | 453 / 673 | 406 / 467 | 720 / 996 | **623** / 900 |
+| hard quests: taken, won (2 x 60 / 1 x 120) | 24 96% / 27 93% | 17 71% / 10 60% | 44 91% / 36 89% | 49 **90%** / 38 **87%** |
+| medium won (2 x 60 / 1 x 120) | 90% / 87% | 88% / 85% | 94% / 97% | 98% / 98% |
+| board odds wk 41-80, 2 x 60 (easy / medium / hard) | 94 / 79 / 38% | 80 / 50 / 11% | 96 / 94 / 37% | **95 / 88 / 51%** |
+| deaths per 100 weeks (2 x 60 / 1 x 120) | 0.8 / 0 | 0.8 / 0.8 | 0 / 1.7 | 0.8 / 0.8 |
+| stalls, pass lines | longest 1 wk; all pass | longest 1 wk; all pass | longest 0 wk; all pass | longest 1 wk; all pass |
+
+Against the coordinator's lines: hard quests won within 10 points of main's (90 against 96, 87 against 93): met; first rung by week 4, no stall, pass lines: met; board odds weeks 41-80 within about 10 points: easy and hard met (95 / 51 against 94 / 38 is 13 over on hard), medium 9 over; quest gold weeks 31-60 within about 15%: missed, now richer (+39% on 2 x 60, +38% on 1 x 120), and weeks 1-30 too (304 against 199). The auto-player takes about twice main's hard quests (49 against 24) and wins them, so the gold runs high; the steep step from 3.0 (−31%) to 2.8 (+29%) and 2.9 (+39%; the two read alike within the bench's noise) says the gold is not a clean function of the foes' hits here. The two allowed steps are used; left at 2.9 and not tuned further. Spirit squads fell out of use in auto-play (one-Spirit normal fights 64 of 502, were 224 of 461) and give back 4 to 5% (were 9 to 12%): with less damage taken a Spirit's slot is worth less to the auto-player's odds search.
+
 ## Verdict
 
 One round lands D-0561's lines but one: one-class squads within 9 (L5) and 10 (L12) points, each trait's class visibly ahead (Magic on Swarm 58 against 27, Ranged on Evasive 48 against 23, Thorns cutting Melee 51 to 15), normal fights 18 to 21 s in played games with 2% of no-Spirit fights at the clock, one healer giving back about a quarter of the damage taken. Boss fights ran 20 to 25 s at first (a boss fight's foe totals equal a normal fight's); the coordinator's third number, boss-fight HP × 1.4, brings them to about 30 s and the economy back to within 7% of main (follow-up above). The foes' damage needed 2.0 (not 1 ÷ 0.55 = 1.82) to keep the quick bench near main, because Spirit's heals and the shorter fights made the same damage easier to carry.

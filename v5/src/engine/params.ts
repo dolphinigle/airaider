@@ -596,9 +596,10 @@ export const P = {
     // damage a fight but the quick bench ran easier than main with Spirit's heals: medium board odds 93% against main's 75% in weeks
     // 41-80, quest gold 911 against 459 a week in 31-60; at 2.2 a little harder than main: medium 74%, 21 / 18 rungs against 24 / 26)
     // D-0575 (the designer: "everything to hit a bit harder so combats end sooner, maybe 2/3"): HP 0.55 → 0.367 (× 2/3), hits 2 → 3
-    // (× 1.5) → 2.8 (E-0207 "D-0575 pace": with the opening scaled, games.ts seeds 1-4 x 60 won hard quests 79% at 3.0 against 90%
-    // before the pace, 96% at 2.8; the bigger hits waste more on overkill)
-    foeHpScale: 0.367, foeHitScale: 2.8,
+    // (× 1.5) → 2.8 → 2.9 (E-0207 "D-0575 pace": with the opening scaled, games.ts seeds 1-4 x 60 won hard quests 79% at 3.0 against
+    // 90% before the pace, 96% at 2.8; the quick bench then ran richer than main at 2.8 (quest gold wk 31-60 703 against 546) and at
+    // 2.9 (757); the coordinator's two steps used, left at 2.9)
+    foeHpScale: 0.367, foeHitScale: 2.9,
     // the coordinator's ruling on E-0207 (D-0556 item 8: a boss fight about 30 s): every foe's HP in a boss fight × this (the boss
     // fight's totals otherwise equal a normal fight's, so it ran 20 to 25 s); its hits stay (the build ran richer than main). E-0207
     // follow-up: auto-played boss fights 29.9 s mean (no Spirit 24.8, one Spirit 34.1), the 45 s boss clock reached by 2% without Spirit
@@ -705,7 +706,7 @@ export const P = {
     estimateCarry: 1.1,      // E-0039 r4 (measured, calib.ts): estimateQuest carries this × each fight's HP loss to the next (a bad fight leaves less than the mean; 1 read medium quests 0.65 against the sim's 0.59). r6: 1.3 → 1.1 with D-0324's heal (hard +1 est 0.67 / sim 0.68, medium 0.89 / 0.86)
     // E-0207 (D-0561 item 10, recalibrated once for the rebuilt estimate; balance.ts --fit, sim ÷ estimate over mixed-class fights):
     // [fight length, foe damage a second] by the squad's size (the mercs who start the fight), then × each battle mod the quest has
-    // D-0575: refit once after the pace (balance.ts --fit, the opening and foe hits 2.8)
+    // D-0575: refit once after the pace (balance.ts --fit, the opening and foe hits 2.8; at 2.9 it reads within 0.99 to 1.01)
     estimateCal: {
       'squad 1': [1.17, 1.16], 'squad 2': [1.08, 1.15], 'squad 3': [1.09, 1.34],
       Swarm: [0.97, 0.94], 'Single target': [0.99, 1.04], Evasive: [1.06, 0.96], Thorns: [1, 0.92], Regenerating: [1.07, 0.97],
