@@ -5,7 +5,7 @@ date: 2026-11-13
 status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Can one gpt-image-2 low call draw nine usable top-down production-tile images in a 3x3 sheet?
-verdict: Yes. One call, 1024x1024 low, $0.0078, nine readable panels in the building-art style; each cell crops to about 325 px.
+verdict: One 3x3 call works (nine panels, $0.0078). Top-view textures are unclear small, so the UI uses two sets: top view plus bold icons (run 2, $0.0079).
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -21,6 +21,10 @@ Designer, 2026-11-13: tiles in the production-tile mock should use generated ima
 ## Result
 
 In 196 output tokens... see `cost.json`: status 200, cost $0.00779, 20 s. The grid held, no text drawn, every panel matches its brief and the look matches `v5/public/img/buildings/farm.jpg`. Sheet: `samples/sheet.jpg`. Notes: the vegetable panel mixes cabbages and carrots in columns, the flax panel reads as blue-flowered plants, the winter and empty-soil panels are distinct. Cells are about 325 px square, enough for the mock and for a card tile at 2x.
+
+### Run 2: icons (designer, 2026-11-13: "the images are bad, very unclear from first glance" and "you probably want two images in the production ver: a top view of the farm and icons")
+
+The top-view tiles (run 1) are full-frame textures: crops look alike at 96 px and unclear at 44 px. A second call (`gen-icons.mjs`, same model, size and quality, $0.00786, `cost-icons.json`, sample `samples/icons-sheet.jpg`) drew nine bold icons on flat colour backgrounds: carrot and cabbage, flax bundle, wheat sheaf, apple and orange, bouquet, dirt mound with hole, frosted mound with ice crystal, logs and axe, pickaxe and coal. They read at a glance. The production UI will use both sets: top view for the board and map, icons for the palette, chips, picker, summary cards and the corner of each tile. Also fixed in the mock: not-done tiles keep their colour (border, badge and caption bar), the grey-out is gone.
 
 ## Verdict
 
