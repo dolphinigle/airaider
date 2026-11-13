@@ -461,11 +461,11 @@
       ]
     ],
     "furry": "furry",
-    "gear": "a long flintlock musket in one paw and a lit grenado in the other",
+    "gear": "a long flintlock musket and a bandolier of grenados, one of them lit",
     "work": "alchemy",
     "transform": "",
     "height_cm": 191,
-    "change": "new row for the Firearm style"
+    "change": "new row for the Firearm style; E-0213: the grenado on a bandolier, not fixed in one paw (the pose writer places it per box)"
   },
   {
     "key": "unorthodox-ranged",
