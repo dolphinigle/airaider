@@ -1,0 +1,2843 @@
+{
+ "two-handed-heavy": {
+  "_sheet": {
+   "skill": "Two-handed heavy",
+   "class": "Melee",
+   "body": "voluptuous",
+   "archetype_family": "hot-blooded",
+   "twist": "glory hound who drags a slab of a greatsword everywhere and challenges anything bigger than her",
+   "clothing_family": "armored",
+   "clothing_subtype": "sleeveless half-plate and battle kilt",
+   "furry": "horns",
+   "work": "intimidation"
+  },
+  "name": "Dragonkin slab-sword glory hound",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Two-handed heavy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless steel-and-gold half-plate cuirass covering her to the hips, a high gold-rimmed gorget, bare muscled arms with gold arm rings, a long crimson battle kilt slit at the sides, steel armored boots",
+  "gear": "a huge slab-bladed greatsword taller than she is, dragged or swung in wide arcs",
+  "colors": [
+   [
+    "steel",
+    "#7e8a96"
+   ],
+   [
+    "dragon gold",
+    "#d4aa3a"
+   ],
+   [
+    "crimson",
+    "#b3202a"
+   ]
+  ],
+  "persona": "",
+  "personality": "brash, proud, fearless; the bigger the foe, the wider her grin",
+  "expression": "a wide, fanged battle grin",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "two-handed-graceful": {
+  "_sheet": {
+   "skill": "Two-handed graceful",
+   "class": "Melee",
+   "body": "slender",
+   "archetype_family": "stoic warrior",
+   "twist": "blade-saint sworn to cut only once per foe",
+   "clothing_family": "skintight",
+   "clothing_subtype": "paned doublet-bodysuit",
+   "furry": "horns",
+   "work": "smithing"
+  },
+  "name": "Dragonkin zweihander blade-saint",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Two-handed graceful",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted royal-purple doublet-bodysuit from collar to ankles with ivory paned sleeves, a short open ivory half-cape, a royal-purple sash, royal-blue lacquered thigh-high boots",
+  "gear": "a long zweihander with a flamed blade and parrying hooks, swung with a dancer's finesse",
+  "colors": [
+   [
+    "royal purple",
+    "#4b1f7a"
+   ],
+   [
+    "ivory",
+    "#f2ece0"
+   ],
+   [
+    "royal blue",
+    "#2850c8"
+   ]
+  ],
+  "persona": "",
+  "personality": "stoic, graceful, exacting; one cut per foe, never two",
+  "expression": "a calm, cold stare down the blade",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "polearm": {
+  "_sheet": {
+   "skill": "Polearm",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "strict disciplinarian",
+   "twist": "halberd-warden of a mountain pass who has never let anyone through without paying the toll, not even a king",
+   "clothing_family": "revealing",
+   "clothing_subtype": "off-shoulder warden's tunic and fur mantle",
+   "furry": "horns",
+   "work": "negotiation"
+  },
+  "name": "Dragonkin naginata pass-warden",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Polearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an off-shoulder ivory wool tunic-dress gathered low across her chest and belted with a wide jade leather belt, slit high on both sides over fur-lined jade leggings, a heavy white fur mantle clasped at one hip, jade lacquered greaves, fur boots with red tassels",
+  "gear": "a naginata with red tassels",
+  "colors": [
+   [
+    "white",
+    "#f2efe8"
+   ],
+   [
+    "jade green",
+    "#2f9e6e"
+   ],
+   [
+    "red tassels",
+    "#c0282d"
+   ]
+  ],
+  "persona": "",
+  "personality": "strict, honorable, exacting; the rules apply to everyone",
+  "expression": "a stern, cold glare, mouth set",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "weapon-and-shield": {
+  "_sheet": {
+   "skill": "Weapon and shield",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "tomboy",
+   "twist": "gruff tomboy captain who goes red when called pretty",
+   "clothing_family": "armored",
+   "clothing_subtype": "gambeson and boiled leather",
+   "furry": "horns",
+   "work": "leadership"
+  },
+  "name": "Dragonkin shield captain",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Weapon and shield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a quilted crimson gambeson buttoned snug to her chest and waist, a tooled boiled-leather cuirass strapped over it, brass-studded leather tassets over black breeches, brass-capped knee boots",
+  "gear": "a short spear and a dragon-scale kite shield",
+  "colors": [
+   [
+    "gambeson crimson",
+    "#9e2228"
+   ],
+   [
+    "brass",
+    "#b8913a"
+   ],
+   [
+    "boiled leather",
+    "#6b4428"
+   ]
+  ],
+  "persona": "",
+  "personality": "gruff, stubborn, driven; a tomboy captain who goes red when called pretty",
+  "expression": "a stubborn, determined frown, brows drawn",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dual-wield": {
+  "_sheet": {
+   "skill": "Dual wield",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "yandere",
+   "twist": "yandere keeping her chosen one's hair in her silver locket",
+   "clothing_family": "skintight",
+   "clothing_subtype": "lace-sleeved bodysuit and open wrap skirt",
+   "furry": "horns",
+   "work": "tailoring"
+  },
+  "name": "Dragonkin sickle stalker",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Dual wield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight violet silk bodysuit with sheer black lace sleeves, a high lace collar with a silver locket, a black wrap skirt open at the front, violet-lined black thigh-high boots",
+  "gear": "twin sickle-blades",
+  "colors": [
+   [
+    "black",
+    "#18161c"
+   ],
+   [
+    "violet",
+    "#6b3fa0"
+   ],
+   [
+    "silver",
+    "#c0c4cc"
+   ]
+  ],
+  "persona": "",
+  "personality": "clingy, jealous, adoring; keeps her chosen one's hair in her silver locket",
+  "expression": "a cool, fixed, adoring stare with a faint dangerous smile",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "single-weapon": {
+  "_sheet": {
+   "skill": "Single weapon",
+   "class": "Melee",
+   "body": "slender",
+   "archetype_family": "ojou-sama",
+   "twist": "duelist heiress who sneers, loses, then demands a rematch",
+   "clothing_family": "military",
+   "clothing_subtype": "duelist's officer tailcoat",
+   "furry": "horns",
+   "work": "athletics"
+  },
+  "name": "Dragonkin duelist heiress",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Single weapon",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted royal-blue duelist officer's tailcoat with silver buttons and silver epaulettes, buttoned snug at the waist over an ice-blue plunging corset, tight ice-blue breeches, tall polished white boots",
+  "gear": "a jeweled longsword",
+  "colors": [
+   [
+    "royal blue",
+    "#2a4fa8"
+   ],
+   [
+    "ice blue",
+    "#d6ecf6"
+   ],
+   [
+    "silver",
+    "#c0c6cf"
+   ]
+  ],
+  "persona": "",
+  "personality": "proud, haughty, sore-losing; sneers at every duelist, loses, then demands a rematch",
+  "expression": "a condescending smirk, looking down her nose",
+  "height_cm": 179,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unarmed": {
+  "_sheet": {
+   "skill": "Unarmed",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "genki",
+   "twist": "temple-trained brawler who walked out before taking her vows, breaks practice boards for cheering village crowds and eats the shrine's offerings",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "temple sash wraps and kilt",
+   "furry": "horns",
+   "work": "cooking"
+  },
+  "name": "Dragonkin runaway temple fighter",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Unarmed",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a saffron sash wrapped crossed over her chest and tied at the back, a bare toned midriff, a short peach temple kilt split at the sides over black shorts, a string of prayer beads at her neck, purple wraps on her hands and shins",
+  "gear": "spiked knuckle wraps",
+  "colors": [
+   [
+    "temple saffron",
+    "#e3a126"
+   ],
+   [
+    "peach",
+    "#f7cfb0"
+   ],
+   [
+    "purple wraps",
+    "#5e2a8a"
+   ]
+  ],
+  "persona": "",
+  "personality": "brash, bubbly, loud, always hungry; a grown fighter the temple could never keep",
+  "expression": "a brash, toothy grin, one eye narrowed",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "natural-weapons": {
+  "_sheet": {
+   "skill": "Natural weapons",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "tsundere",
+   "twist": "proud brawler who claws anyone who pities her, then sulks when nobody fusses over her wounds",
+   "clothing_family": "armored",
+   "clothing_subtype": "one-armed dragon-scale half-plate",
+   "furry": "horns",
+   "work": "survival"
+  },
+  "name": "Dragonkin crimson claw",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Natural weapons",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "crimson dragon-scale half-plate: a scaled breastplate shaped to her bust, a scaled pauldron and vambrace on one arm with the other arm bare, a fringed tan hide war-skirt to mid-thigh on a blackened iron belt, her legs bare, hide-wrapped feet",
+  "gear": "no weapon: her own long dragon claws on her human hands, her horns and a heavy whipping scaled tail",
+  "colors": [
+   [
+    "scale crimson",
+    "#9a1a1a"
+   ],
+   [
+    "hide tan",
+    "#a07850"
+   ],
+   [
+    "blackened iron",
+    "#2b2a2e"
+   ]
+  ],
+  "persona": "",
+  "personality": "hot-tempered, proud, secretly needy; claws anyone who pities her",
+  "expression": "a fierce fanged snarl with flushed cheeks",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-melee": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Melee",
+   "body": "slender",
+   "archetype_family": "femme fatale",
+   "twist": "veiled assassin who sends each mark a single black rose the night before",
+   "clothing_family": "revealing",
+   "clothing_subtype": "cut-out gown and veil",
+   "furry": "horns",
+   "work": "nature"
+  },
+  "name": "Dragonkin sword-whip assassin",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleek peacock-teal silk gown cut out at the waist on both sides, a high jeweled collar, a long slit to the hip, a sheer saffron veil hanging from her horns down her back, silver bangles, soft slippers",
+  "gear": "an urumi: a long flexible sword-whip that coils around her",
+  "colors": [
+   [
+    "peacock teal",
+    "#127a7a"
+   ],
+   [
+    "blade silver",
+    "#c8d0d8"
+   ],
+   [
+    "saffron",
+    "#e0a020"
+   ]
+  ],
+  "persona": "",
+  "personality": "smooth, teasing, merciless; always keeps the appointment",
+  "expression": "a teasing, heavy-lidded smile",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "bow": {
+  "_sheet": {
+   "skill": "Bow",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "gyaru",
+   "twist": "sun-kissed gyaru who ties a charm to every arrow and wants them back afterwards",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "bandeau and body chains",
+   "furry": "horns",
+   "work": "crafting"
+  },
+  "name": "Dragonkin sun-kissed archer",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Bow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a hot-pink bandeau with gold rings, a bare midriff, short white wrap shorts, gold body chains, a sheer hot-pink shawl, gladiator sandals laced up the calves",
+  "gear": "a gilded recurve bow and a quiver of charm-hung, feathered arrows",
+  "colors": [
+   [
+    "hot pink",
+    "#e0408a"
+   ],
+   [
+    "sun white",
+    "#f6f2ea"
+   ],
+   [
+    "tan gold",
+    "#d8a84a"
+   ]
+  ],
+  "persona": "",
+  "personality": "flashy, chatty, carefree; deadly when she stops talking",
+  "expression": "a flashy, sunny grin with a wink",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crossbow": {
+  "_sheet": {
+   "skill": "Crossbow",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "obsessive",
+   "twist": "crossbow fanatic who designs a new bolt for every kind of enemy and tests each one personally",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "bikini armor",
+   "furry": "horns",
+   "work": "crafting"
+  },
+  "name": "Dragonkin crossbow huntress",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Crossbow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a steel-plated bra top on black leather straps, a bare toned midriff, a short skirt of hanging steel-studded black leather strips, steel greaves over black thigh-high stockings, a bolt quiver on each hip, a short black hooded capelet",
+  "gear": "an ornate crossbow",
+  "colors": [
+   [
+    "steel",
+    "#9aa3ab"
+   ],
+   [
+    "strap black",
+    "#18171b"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "persona": "",
+  "personality": "focused, devoted, obsessive; talks bolts at dinner",
+  "expression": "a focused, adoring stare with a small private smile",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "throwing": {
+  "_sheet": {
+   "skill": "Throwing",
+   "class": "Ranged",
+   "body": "voluptuous",
+   "archetype_family": "trickster",
+   "twist": "laughing trickster whose chakrams always come back, and so does every purse they cut on the way",
+   "clothing_family": "skintight",
+   "clothing_subtype": "halter leotard and detached sleeves",
+   "furry": "horns",
+   "work": "roguery"
+  },
+  "name": "Dragonkin chakram assassin",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Throwing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a navy halter leotard cut high on the hips, a white sash at the waist, white detached sleeves, a short navy jacket lined in green, navy thigh-high stockings with white garters, white boots",
+  "gear": "a ring of poisoned chakrams dripping green",
+  "colors": [
+   [
+    "navy",
+    "#1e2a55"
+   ],
+   [
+    "white",
+    "#f2f2f5"
+   ],
+   [
+    "poison green",
+    "#6fd13a"
+   ]
+  ],
+  "persona": "",
+  "personality": "playful, sly, reckless; light-fingered even at a distance",
+  "expression": "a cruel, playful grin, one fang showing",
+  "height_cm": 169,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "firearm": {
+  "_sheet": {
+   "skill": "Firearm",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "kuudere",
+   "twist": "cool musketeer captain who stands in the open to reload, untouched, and calls it simple arithmetic",
+   "clothing_family": "skintight",
+   "clothing_subtype": "riding leathers",
+   "furry": "horns",
+   "work": "lore"
+  },
+  "name": "Dragonkin musketeer captain",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight cadet-blue leather riding suit, a short open musketeer's cape with a silver cross, a wide plumed hat set between her horns, a red sash, tall cuffed boots",
+  "gear": "a long wheel-lock musket and a pistol tucked in her sash",
+  "colors": [
+   [
+    "cadet blue",
+    "#4a6a9a"
+   ],
+   [
+    "cross silver",
+    "#d4d8de"
+   ],
+   [
+    "plume red",
+    "#c02a3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, unhurried, precise; trusts the odds she has worked out",
+  "expression": "a cool, unbothered look, one brow lifted",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-ranged": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Ranged",
+   "body": "voluptuous",
+   "archetype_family": "genki",
+   "twist": "firework-maker who sets off a rocket salute after every victory, and a few before",
+   "clothing_family": "skintight",
+   "clothing_subtype": "quilted bodysuit",
+   "furry": "horns",
+   "work": "alchemy"
+  },
+  "name": "Dragonkin firework rocketeer",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight red quilted bodysuit, soot-smudged, a bandolier of paper rockets across her chest, a soot-black smoke scarf pulled down at her throat, padded boots",
+  "gear": "a bamboo launching tube firing paper fire-rockets",
+  "colors": [
+   [
+    "firework red",
+    "#d82a2a"
+   ],
+   [
+    "spark yellow",
+    "#f5d23a"
+   ],
+   [
+    "soot",
+    "#2a2826"
+   ]
+  ],
+  "persona": "",
+  "personality": "bubbly, reckless, delighted by explosions",
+  "expression": "a huge delighted grin, soot on her cheek",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fire-magic": {
+  "_sheet": {
+   "skill": "Fire",
+   "class": "Magic",
+   "body": "voluptuous",
+   "archetype_family": "tsundere",
+   "twist": "hot-headed witch whose fires flare heart-shaped whenever she is flustered, which she denies",
+   "clothing_family": "revealing",
+   "clothing_subtype": "off-shoulder witch's corset",
+   "furry": "horns",
+   "work": "cooking"
+  },
+  "name": "Dragonkin love-witch",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Fire",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a crimson off-shoulder corset top with puffed sleeves and ember-orange lacing, a short black ruffled skirt, crimson-and-black striped stockings, a wide-brimmed black witch's hat with a crimson band, buckled heeled boots",
+  "gear": "a ruby wand trailing flame",
+  "colors": [
+   [
+    "crimson",
+    "#b3202a"
+   ],
+   [
+    "ember orange",
+    "#f0702a"
+   ],
+   [
+    "black lace",
+    "#1a1416"
+   ]
+  ],
+  "persona": "",
+  "personality": "fiery, flirtatious, easily flustered; denies every heart-shaped flame",
+  "expression": "a flirtatious, smoldering smile, under heavy-lidded eyes",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "frost-magic": {
+  "_sheet": {
+   "skill": "Frost",
+   "class": "Magic",
+   "body": "slender",
+   "archetype_family": "ojou-sama",
+   "twist": "ice duchess who freezes a ballroom floor wherever she fights and expects her enemies to dance",
+   "clothing_family": "revealing",
+   "clothing_subtype": "backless gown and fur stole",
+   "furry": "horns",
+   "work": "artistry"
+  },
+  "name": "Dragonkin ice duchess",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Frost",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a backless teal gown with a fitted bodice and a long flowing skirt slit to the hip, a white fur stole, pale gold cuffs and shoulder chains, white heeled boots",
+  "gear": "a frost-crystal orb",
+  "colors": [
+   [
+    "teal",
+    "#1f7a7e"
+   ],
+   [
+    "white",
+    "#f2f6f8"
+   ],
+   [
+    "pale gold",
+    "#d9c48a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, aloof, imperious; every battlefield is her ballroom",
+  "expression": "a cool, condescending glance hiding a faint blush",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lightning-magic": {
+  "_sheet": {
+   "skill": "Lightning",
+   "class": "Magic",
+   "body": "voluptuous",
+   "archetype_family": "chuunibyou",
+   "twist": "chuunibyou who shouts a grand name for every bolt",
+   "clothing_family": "skintight",
+   "clothing_subtype": "high-cut bodysuit and caped collar",
+   "furry": "horns",
+   "work": "artistry"
+  },
+  "name": "Dragonkin storm sorceress",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Lightning",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a violet high-cut bodysuit with yellow lightning-bolt piping, an open white short cape with a high collar, yellow gauntlets, white thigh-high boots",
+  "gear": "a crackling storm-glass wand",
+  "colors": [
+   [
+    "violet",
+    "#6b3fa0"
+   ],
+   [
+    "electric yellow",
+    "#f5e03a"
+   ],
+   [
+    "white",
+    "#f4f3f7"
+   ]
+  ],
+  "persona": "",
+  "personality": "loud, grandiose, theatrical; a chuunibyou who shouts a grand name for every bolt she casts",
+  "expression": "a loud, theatrical grin, mid-shout",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dark-magic": {
+  "_sheet": {
+   "skill": "Dark",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "femme fatale",
+   "twist": "sadistic hex-princess who makes suitors duel, then curses the winner",
+   "clothing_family": "revealing",
+   "clothing_subtype": "strapless corset gown and cape",
+   "furry": "horns",
+   "work": "roguery"
+  },
+  "name": "Dragonkin shadow sorceress",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Dark",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a strapless black satin gown with an emerald corset bodice, slit high on both legs over a violet underskirt, a high-collared black cape lined in emerald, black thigh-high heeled boots",
+  "gear": "a skull-clasped tome",
+  "colors": [
+   [
+    "black",
+    "#141216"
+   ],
+   [
+    "emerald",
+    "#11845b"
+   ],
+   [
+    "violet",
+    "#7a3fb0"
+   ]
+  ],
+  "persona": "",
+  "personality": "cruel, toying, scheming; a hex-princess who makes suitors duel, then curses the winner",
+  "expression": "a sultry, cruel smile, heavy-lidded",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "elemental-magic": {
+  "_sheet": {
+   "skill": "Elemental",
+   "class": "Magic",
+   "body": "voluptuous",
+   "archetype_family": "mysterious",
+   "twist": "veiled sage who carries a lantern of four flames and says each one is a sister she lost",
+   "clothing_family": "revealing",
+   "clothing_subtype": "desert wrap and veil",
+   "furry": "horns",
+   "work": "lore"
+  },
+  "name": "Dragonkin four-flame lantern sage",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Elemental",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an ash-white sleeveless sage's wrap crossed low over her chest and tied at one hip, a long four-coloured scarf wound around her neck and shoulders, wide ash-white trousers slit up the sides, a long gauze veil hanging from her horns, bare feet",
+  "gear": "a lantern of four flames whose fire, water, stone and wind pour out around her",
+  "colors": [
+   [
+    "ash white",
+    "#e8e2d6"
+   ],
+   [
+    "flame",
+    "#e8582a"
+   ],
+   [
+    "sea",
+    "#2a8ab0"
+   ]
+  ],
+  "persona": "",
+  "personality": "serene, melancholy, amused; speaks to the flames",
+  "expression": "a faint, cryptic smile",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "blood-magic": {
+  "_sheet": {
+   "skill": "Blood",
+   "class": "Magic",
+   "body": "slender",
+   "archetype_family": "sadist",
+   "twist": "tastes a drop of each foe's blood to learn what they fear, then shows them",
+   "clothing_family": "skintight",
+   "clothing_subtype": "lacquered catsuit",
+   "furry": "horns",
+   "work": "alchemy"
+  },
+  "name": "Dragonkin blood-taster",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Blood",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a lacquered blood-red leather catsuit laced down a plunging front, a high collar, a short magenta cape, silver rings on every finger, black heeled boots",
+  "gear": "her own blood drawn from a fingertip into hovering crimson needles",
+  "colors": [
+   [
+    "lacquer red",
+    "#8a0c1c"
+   ],
+   [
+    "magenta",
+    "#c2185b"
+   ],
+   [
+    "ring silver",
+    "#c4c8ce"
+   ]
+  ],
+  "persona": "",
+  "personality": "cold, curious, cruel; studies pain like a scholar",
+  "expression": "a cold, curious smile, one fang bared",
+  "height_cm": 180,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-magic": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "lazy / laid-back",
+   "twist": "time witch who rewinds the best moments of every battle to watch them again, and the company has learned to wait",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "brocade coat-dress",
+   "furry": "horns",
+   "work": "lore"
+  },
+  "name": "Dragonkin hourglass witch",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long fitted midnight brocade coat-dress buttoned only at the waist with a big gold clock-face clasp, the skirt falling open over fitted black trousers, a gold chain of tiny hourglasses at her hip, soft velvet slippers",
+  "gear": "a large gold hourglass whose falling sand freezes foes in place",
+  "colors": [
+   [
+    "sand gold",
+    "#d6b46a"
+   ],
+   [
+    "midnight",
+    "#1a1d35"
+   ],
+   [
+    "glass clear",
+    "#cfe6ee"
+   ]
+  ],
+  "persona": "",
+  "personality": "languid, drowsy, smug; savours, never rushes",
+  "expression": "a sleepy, smug smile",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fae": {
+  "_sheet": {
+   "skill": "Fae",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "femme fatale",
+   "twist": "wears a fae-lent glamour that fades at dawn, so she fights and flirts only by night",
+   "clothing_family": "skintight",
+   "clothing_subtype": "opal bodysuit and moon-silk train",
+   "furry": "horns",
+   "work": "tailoring"
+  },
+  "name": "Dragonkin moonlit glamour-weaver",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Fae",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight iridescent opal bodysuit with a sheer moon-silk train at the hips, a moonstone circlet between her horns, silver thigh-high boots",
+  "gear": "a glowing fae contract scroll and a glamour of shimmering illusions",
+  "colors": [
+   [
+    "opal",
+    "#d8e4f0"
+   ],
+   [
+    "dragonfly teal",
+    "#3ab8a8"
+   ],
+   [
+    "twilight violet",
+    "#7a5ab8"
+   ]
+  ],
+  "persona": "",
+  "personality": "alluring, wistful, nocturnal; makes the most of every borrowed hour",
+  "expression": "an alluring, wistful smile",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "holy": {
+  "_sheet": {
+   "skill": "Holy",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "stoic warrior",
+   "twist": "oath-bound cleric who has never told a lie, not even to the enemy",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "cassock-coat and stole",
+   "furry": "horns",
+   "work": "leadership"
+  },
+  "name": "Dragonkin sun cleric",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Holy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted white cassock-coat buttoned in silver from collar to waist and open below over fitted azure breeches, a long azure stole embroidered with silver suns, a silver gorget, white boots",
+  "gear": "a gold sunburst mace blazing with radiant light",
+  "colors": [
+   [
+    "sun gold",
+    "#e8c050"
+   ],
+   [
+    "radiant white",
+    "#fbfaf4"
+   ],
+   [
+    "sky azure",
+    "#3a8ad8"
+   ]
+  ],
+  "persona": "",
+  "personality": "upright, solemn, warm underneath; her honesty is a weapon",
+  "expression": "a calm, resolute gaze",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "spirit-nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Spirit",
+   "body": "voluptuous",
+   "archetype_family": "tough survivor",
+   "twist": "volcano hermit who survived the eruption that buried her village and keeps the mountain fed with offerings so it never wakes again",
+   "clothing_family": "skintight",
+   "clothing_subtype": "ragged",
+   "furry": "horns",
+   "work": "mining"
+  },
+  "name": "Dragonkin volcano shaman",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight basalt bodysuit veined with glowing lava-orange lines, scorched and torn away at the midriff and down one thigh, an ash-grey hooded shawl with a ragged, singed hem pushed back off her horns, bare feet",
+  "gear": "a basalt staff, a glowing lava-and-stone salamander spirit, hound-sized, crawling at her side",
+  "colors": [
+   [
+    "ash grey",
+    "#7a7672"
+   ],
+   [
+    "lava orange",
+    "#f0702a"
+   ],
+   [
+    "basalt",
+    "#2c2a2a"
+   ]
+  ],
+  "persona": "",
+  "personality": "blunt, hardy, solitary; warm only to the fire",
+  "expression": "a blunt, flat stare",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "mining",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "faith": {
+  "_sheet": {
+   "skill": "Faith",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "onee-san",
+   "twist": "motherly nun who tucks drunk mercs into bed and prays over their hangovers",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "nun's habit",
+   "furry": "horns",
+   "work": "doctor"
+  },
+  "name": "Dragonkin temple nun",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Faith",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted black temple cassock with a high collar and gold frog buttons, slit at both sides to the hip over black breeches, a white-and-gold stole, the gold rope belt cinched at her waist, black boots, her horns bare",
+  "gear": "a silver censer on a long chain trailing incense smoke, and a small prayer book",
+  "colors": [
+   [
+    "habit black",
+    "#1c1a22"
+   ],
+   [
+    "white",
+    "#f4f2ec"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, doting, unflappable; a big-sister nun who tucks drunk mercs into bed and prays over their hangovers",
+  "expression": "a warm, doting smile, eyes softly crinkled",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "draconic": {
+  "_sheet": {
+   "skill": "Draconic",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "holy saint",
+   "twist": "prays to her great-great-grandmother, a dragon, and gets answers",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "shrine robes",
+   "furry": "horns",
+   "work": "artistry"
+  },
+  "name": "Dragonkin ancestor priestess",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Draconic",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "fitted azure-and-gold shrine robes with a high collar and coiling dragon embroidery, slit to the thigh, gold horn ornaments, black lacquered sandals",
+  "gear": "a dragon-headed bell staff whose ringing calls her ancestor's golden roar down on her foes",
+  "colors": [
+   [
+    "shrine azure",
+    "#2a7fd4"
+   ],
+   [
+    "embroidery gold",
+    "#e0b448"
+   ],
+   [
+    "lacquer black",
+    "#141216"
+   ]
+  ],
+  "persona": "",
+  "personality": "serene, proud, devoted; speaks of her ancestor as if she were in the room",
+  "expression": "a serene, proud smile",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-companion": {
+  "_sheet": {
+   "skill": "Animal companion",
+   "class": "Spirit",
+   "body": "voluptuous",
+   "archetype_family": "lazy / laid-back",
+   "twist": "lazy queen who lets her panther do all the fighting",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "wrap top and slit skirt",
+   "furry": "horns",
+   "work": "negotiation"
+  },
+  "name": "Dragonkin beast mistress",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Animal companion",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a teal wrap top tied under her bust, a bare midriff, an amethyst hip sash, a brown leather wrap skirt slit to the hip, leather arm bands, bare feet with ankle cords",
+  "gear": "a black panther companion",
+  "colors": [
+   [
+    "teal",
+    "#1a7a7a"
+   ],
+   [
+    "brown",
+    "#6b4a2b"
+   ],
+   [
+    "amethyst",
+    "#8a4fbf"
+   ]
+  ],
+  "persona": "",
+  "personality": "lazy, amused, unbothered; a lazy queen who lets her panther do all the fighting",
+  "expression": "a lazy, teasing smile that breaks into a wild laugh",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-spirit": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Spirit",
+   "body": "slender",
+   "archetype_family": "klutz",
+   "twist": "clumsy exorcist who knocks over every candle in camp but never fumbles a talisman, and writes them in her own blood when the ink runs out",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "talisman-pinned mantle",
+   "furry": "horns",
+   "work": "crafting"
+  },
+  "name": "Dragonkin talisman exorcist",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long indigo hooded mantle pinned all over with paper talismans, over a fitted white high-collared tunic and wide indigo trousers bound at the ankles, a red cord belt, black lacquered geta",
+  "gear": "a fan of paper talismans that fly out and bind spirits",
+  "colors": [
+   [
+    "talisman white",
+    "#f6f4ec"
+   ],
+   [
+    "ink indigo",
+    "#2a2e6a"
+   ],
+   [
+    "seal red",
+    "#d0302a"
+   ]
+  ],
+  "persona": "",
+  "personality": "flustered in camp, fearless with the dead",
+  "expression": "a determined, fearless half-smile",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "sweetheart",
+   "twist": "gentle gardener who grows a flower crown for whoever had the worst day",
+   "clothing_family": "revealing",
+   "clothing_subtype": "off-shoulder blouse and corset bodice",
+   "furry": "horns",
+   "work": "nature"
+  },
+  "name": "Dragonkin flower tender",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sage-green off-shoulder blouse tied low, a cream corset bodice, a flowing cream skirt with a long slit, a blossom-pink sash, a vine winding up one bare leg",
+  "gear": "a flower basket and pruning shears",
+  "colors": [
+   [
+    "sage",
+    "#8aa27a"
+   ],
+   [
+    "cream",
+    "#efe6cf"
+   ],
+   [
+    "blossom pink",
+    "#f2a6c0"
+   ]
+  ],
+  "persona": "",
+  "personality": "gentle, warm, attentive; notices who is struggling",
+  "expression": "a soft, sweet smile",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "athletics": {
+  "_sheet": {
+   "skill": "Athletics",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "genki",
+   "twist": "genki porter who turns every haul into a race",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "work jerkin",
+   "furry": "horns",
+   "work": "athletics"
+  },
+  "name": "Dragonkin timber porter",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Athletics",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a snug cornflower-blue leather porter's jerkin with short sleeves, laced up the front from waist to collar and hugging her bust and waist, fitted tan canvas trousers hugging her hips and thighs, a rust-red sash belt, leather shoulder pads for the loads, sturdy laced work boots",
+  "gear": "a stout timber beam about half her height and a leather carrying strap",
+  "colors": [
+   [
+    "cornflower blue",
+    "#5a7fb5"
+   ],
+   [
+    "canvas tan",
+    "#c2a77a"
+   ],
+   [
+    "rust red",
+    "#b0452a"
+   ]
+  ],
+  "persona": "",
+  "personality": "bubbly, competitive, tireless; turns every haul into a race and cheers loudest for whoever comes second",
+  "expression": "a big competitive grin, cheeks flushed",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "mining": {
+  "_sheet": {
+   "skill": "Mining",
+   "class": "Work",
+   "body": "athletic",
+   "archetype_family": "ojou-sama",
+   "twist": "smells silver through solid rock and lords it over the crew when she is right",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open crop vest and suspenders",
+   "furry": "horns",
+   "work": "mining"
+  },
+  "name": "Dragonkin ore-seer",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Mining",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a tight sleeveless grey linen bodice under an open mustard leather crop vest, olive canvas work trousers slung low with suspenders hanging at the hips, leather gloves, heavy boots, a miner's candle helmet tipped back on her head with a lit candle on its brim",
+  "gear": "a pickaxe",
+  "colors": [
+   [
+    "olive",
+    "#6b6b2e"
+   ],
+   [
+    "mustard",
+    "#d4a32a"
+   ],
+   [
+    "grey",
+    "#6e6e72"
+   ]
+  ],
+  "persona": "",
+  "personality": "proud, condescending, hardworking; never wrong about a seam",
+  "expression": "a smug, condescending smirk",
+  "height_cm": 179,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "mining",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "cooking": {
+  "_sheet": {
+   "skill": "Cooking",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "genki",
+   "twist": "cheerful cook who wakes camp with a ladle and song",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "striped camp-cook's shirt and leather apron",
+   "furry": "horns",
+   "work": "cooking"
+  },
+  "name": "Dragonkin camp cook",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Cooking",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a blue-and-white striped linen camp-cook's shirt with rolled sleeves, a leather apron with a ladle hook, wide bottle-green breeches tucked into boots, a bottle-green kerchief at her neck, a dented copper pot strapped to her back",
+  "gear": "a big copper ladle and a copper stew pot",
+  "colors": [
+   [
+    "stripe blue",
+    "#2a5a9a"
+   ],
+   [
+    "shirt white",
+    "#f2f0ea"
+   ],
+   [
+    "bottle green",
+    "#0d4a32"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, loud, tireless; a camp cook who wakes the whole company at dawn with a ladle and a song",
+  "expression": "a huge beaming open-mouthed grin, mid-song",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crafting": {
+  "_sheet": {
+   "skill": "Crafting",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "gruff grump",
+   "twist": "grumpy tinker who growls at anyone who touches her tools",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "unlaced work tunic and tool apron",
+   "furry": "horns",
+   "work": "crafting"
+  },
+  "name": "Dragonkin tinker",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Crafting",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a grey canvas work tunic unlaced to the sternum and belted tight at the waist, sleeves rolled to the elbows, snug canvas breeches tucked into heavy work boots, a heavy brown leather tool apron, thick leather gloves",
+  "gear": "a heavy brass mallet and a brass hand drill",
+  "colors": [
+   [
+    "canvas grey",
+    "#8a8578"
+   ],
+   [
+    "leather brown",
+    "#6b4428"
+   ],
+   [
+    "brass",
+    "#b5893a"
+   ]
+  ],
+  "persona": "",
+  "personality": "grumpy, gruff, territorial; growls at anyone who touches her tools, then fixes their gear anyway",
+  "expression": "a deep scowl, teeth bared in a growl",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "tailoring": {
+  "_sheet": {
+   "skill": "Tailoring",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "kuudere",
+   "twist": "silent couturier who measures you with one glance and has the coat ready by morning",
+   "clothing_family": "skintight",
+   "clothing_subtype": "sheath dress",
+   "furry": "horns",
+   "work": "tailoring"
+  },
+  "name": "Dragonkin couturier",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Tailoring",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a black lace corseted sheath dress fitted skin-tight with a sweetheart neckline and pink satin bows, a sheer mint lace overskirt open at the front, black stockings, pink heels",
+  "gear": "a pincushion bracelet and shears",
+  "colors": [
+   [
+    "pink",
+    "#e88aa8"
+   ],
+   [
+    "black",
+    "#18161c"
+   ],
+   [
+    "mint",
+    "#a8e0c0"
+   ]
+  ],
+  "persona": "",
+  "personality": "silent, cool, exacting, secretly kind; measures you with one glance and has the coat ready by morning",
+  "expression": "a prim, critical look, one brow raised",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "survival": {
+  "_sheet": {
+   "skill": "Survival",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "dandere",
+   "twist": "wordless dandere ranger who leaves fresh game on your bedroll",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "fur cloak",
+   "furry": "horns",
+   "work": "survival"
+  },
+  "name": "Dragonkin ranger",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Survival",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a red-fox fur cloak with its hood pushed back off her head, her face and horns showing, over a fitted jade-dyed hide tunic belted tight at the waist, snug hide breeches, fur-wrapped boots",
+  "gear": "a sling and a hatchet",
+  "colors": [
+   [
+    "jade",
+    "#3a9e7a"
+   ],
+   [
+    "fox red",
+    "#b5582a"
+   ],
+   [
+    "moss green",
+    "#4a6a3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "quiet, shy, wordless, devoted; never says a word, but leaves fresh game on your bedroll every dawn",
+  "expression": "a quiet, steady sidelong look, lips closed",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "artistry": {
+  "_sheet": {
+   "skill": "Artistry",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "sadist",
+   "twist": "court painter who paints her rivals ugly and hangs the portraits in the mess tent",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "cropped artist's smock and shorts",
+   "furry": "horns",
+   "work": "artistry"
+  },
+  "name": "Dragonkin court painter",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Artistry",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a paint-smeared cropped ultramarine artist's smock tied under her bust, a bare midriff, short white linen shorts, ochre armlets, an ultramarine beret tilted between her horns, bare feet",
+  "gear": "a long brush and a palette dripping bright paint",
+  "colors": [
+   [
+    "ultramarine",
+    "#2a3fa8"
+   ],
+   [
+    "ochre",
+    "#d49a2a"
+   ],
+   [
+    "paint white",
+    "#f4f2ec"
+   ]
+  ],
+  "persona": "",
+  "personality": "vain, spiteful, gifted; flatters friends and immortalizes enemies at their worst",
+  "expression": "a smug, cruel little smile",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "negotiation": {
+  "_sheet": {
+   "skill": "Negotiation",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "lazy / laid-back",
+   "twist": "unhurried broker who never haggles, she simply waits until you offer more",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "guild-factor's dress",
+   "furry": "horns",
+   "work": "negotiation"
+  },
+  "name": "Dragonkin gold broker",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Negotiation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a high-collared black guild-factor's bodice buttoned in silver from throat to waist, fitted close over her bust and waist, with long fitted sleeves and ivory cuffs, over a narrow fitted black wool skirt to mid-calf, a silver ledger chain hanging from her belt, black laced leather boots",
+  "gear": "a silver-clasped ledger on its chain and a brass guild seal",
+  "colors": [
+   [
+    "black",
+    "#18161c"
+   ],
+   [
+    "ivory",
+    "#ece4d2"
+   ],
+   [
+    "silver",
+    "#b8bcc4"
+   ]
+  ],
+  "persona": "",
+  "personality": "unhurried, smooth, patient as a dragon on a hoard; lets silence do the haggling",
+  "expression": "a lazy, patient half-smile",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "leadership": {
+  "name": "Dragonkin crop-wielding commandant",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Leadership",
+  "furry": false,
+  "body": "a curvy adult build: a full bust, a narrow waist, wide hips, long strong legs, long dark-red horns swept back, a slim dark-red-scaled dragon tail",
+  "face": "long straight dark wine-red hair in a high ponytail, fair skin with a constant pink flush across her cheeks, steel-blue eyes with slit pupils under heavy lids, full parted lips, a mature face",
+  "details": "a silver rank star on her collar",
+  "clothes": "a fitted pine-green officer's tunic unbuttoned to the sternum and tailored close over her bust and waist, dark-red epaulettes, a dark-red sash across the chest, a black sword belt, fitted black riding breeches hugging her hips and thighs, tall black heeled riding boots, black leather gloves",
+  "gear": "a black leather riding crop, a slim officer's sabre at her hip",
+  "colors": [
+   [
+    "pine green",
+    "#2c4a3a"
+   ],
+   [
+    "black",
+    "#1a1a1e"
+   ],
+   [
+    "dark red",
+    "#7a1a24"
+   ]
+  ],
+  "persona": "Sadistic commandant",
+  "personality": "domineering, teasing, always flushed with the thrill of command; calls the company's men her hoard",
+  "expression": "always flushed: a heated, half-lidded, blushing smirk, cheeks pink, lips parted, the thrill showing on her face",
+  "faces": {
+   "neutral": "a flushed, half-lidded smirk, cheeks pink, lips slightly parted",
+   "happy": "a breathless, delighted smirk, her cheeks burning pink, the chin up",
+   "serious": "a cold glare down her nose, her cheeks still flushed pink, a thin cruel smile",
+   "shocked": "eyes wide, the mouth open in a gasp, a deep red blush across her whole face, a big sweat drop on the brow"
+  },
+  "poses": {
+   "splash": "striding sideways across the panel in her heeled boots, hips swaying, tapping the riding crop against her gloved palm, her tail curling behind her, her flushed face turned to the viewer in a heated smirk",
+   "idle": "standing tall with her feet apart and her weight on one hip, the riding crop held in one gloved hand against her thigh, the other hand on the sheathed sabre's hilt, cheeks flushed pink, a heated smirk to the right",
+   "attack": "a long lunge to the right on a bent front leg, the sabre thrust out at full reach in one hand, the riding crop held back in the other, her tail lashing behind, cheeks flushed, a fierce smirk",
+   "hurt": "knocked back onto her rear heel, one gloved forearm raised to guard, the sabre held low, teeth gritted, her face flushed a deeper red, a sleeve and a breeches leg torn",
+   "victory": "standing with her feet apart and one boot forward, the riding crop tapped against her flushed cheek, laughing, the sabre sheathed at her hip",
+   "serious": "feet set apart, the sabre drawn and held point-down at her side, the riding crop held in her other hand, chin raised, glaring right with flushed cheeks and a thin smile",
+   "leisure": "standing with her ankles crossed and her weight on one hip, sipping dark red wine from one goblet, the riding crop tucked under her arm, the sabre at her hip, cheeks flushed, eyes half-lidded and smug",
+   "rest": {
+    "pose": "sitting on the ground with her legs folded to one side, the sabre at her hip, fanning her flushed face with one gloved hand",
+    "a": "fanning herself, eyes closed, breathless",
+    "b": "the hand lowered to her lap, a satisfied sigh, her cheeks still pink"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "standing with her feet apart, barking an order and pointing the riding crop to the right, her free hand on her hip, cheeks flushed",
+    "a": "the crop raised high, the mouth open mid-order",
+    "b": "the crop snapped down to point right, a flushed, satisfied smirk"
+   },
+   "windup": "feet set apart, the sabre drawn and pulled back at her hip ready to thrust, the riding crop in her other hand, cheeks flushed"
+  },
+  "height_cm": 175,
+  "_sheet": {
+   "skill": "Leadership",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "lusty",
+   "twist": "lusty sadist commandant who calls the company's men her hoard and makes each one kneel and beg for his place in it, riding crop tapping her palm",
+   "clothing_family": "military",
+   "clothing_subtype": "buttoned officer's tunic",
+   "furry": "horns",
+   "work": "leadership"
+  },
+  "_trial": "E-0211 trial spec: keep it, check it against the 2026-11-14 rules"
+ },
+ "intimidation": {
+  "_sheet": {
+   "skill": "Intimidation",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "kuudere",
+   "twist": "deadpan dock boss who snaps tables instead of shouting",
+   "clothing_family": "skintight",
+   "clothing_subtype": "dockworker's vest and crossed belts",
+   "furry": "horns",
+   "work": "intimidation"
+  },
+  "name": "Dragonkin enforcer",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Intimidation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless black dockworker's leather vest laced over her bust, chartreuse leather belts crisscrossing her hips, tight black leather pants, iron-toed boots, a coil of rope over one shoulder",
+  "gear": "a heavy iron cargo hook on a chain wrapped round her fist",
+  "colors": [
+   [
+    "black leather",
+    "#1a1818"
+   ],
+   [
+    "chartreuse",
+    "#9fc131"
+   ],
+   [
+    "iron",
+    "#5a5a60"
+   ]
+  ],
+  "persona": "",
+  "personality": "deadpan, menacing, loyal; a dock boss who snaps tables instead of shouting",
+  "expression": "a deadpan, menacing stare",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lore": {
+  "_sheet": {
+   "skill": "Lore",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "onee-san",
+   "twist": "centuries-old ara-ara archivist teasing recruits about their great-grandparents",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "scholar's kirtle",
+   "furry": "horns",
+   "work": "lore"
+  },
+  "name": "Dragonkin archive sage",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Lore",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a cream wool kirtle with a wide boat neck slipping off one shoulder, belted at the waist, a midnight-blue scholar's shawl, midnight-blue thigh-high stockings, brown heeled ankle boots",
+  "gear": "a stack of tomes",
+  "colors": [
+   [
+    "midnight blue",
+    "#121a38"
+   ],
+   [
+    "cream",
+    "#efe6cf"
+   ],
+   [
+    "brown",
+    "#6b4a2b"
+   ]
+  ],
+  "persona": "",
+  "personality": "lazy, teasing, ancient; a centuries-old ara-ara archivist who teases recruits about their great-grandparents",
+  "expression": "a lazy, amused smile over her glasses",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "smithing": {
+  "_sheet": {
+   "skill": "Smithing",
+   "class": "Work",
+   "body": "athletic",
+   "archetype_family": "tsundere",
+   "twist": "hot-tempered tsundere who forges your blade 'not for you'",
+   "clothing_family": "revealing",
+   "clothing_subtype": "smith's bodice and apron-skirt",
+   "furry": "horns",
+   "work": "smithing"
+  },
+  "name": "Dragonkin forgemistress",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Smithing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a soot-stained bottle-green leather smith's bodice laced over her bust, bare shoulders and a strip of midriff, a short leather apron-skirt over low-slung black work pants, leather gauntlets, heavy boots",
+  "gear": "a forging hammer and tongs",
+  "colors": [
+   [
+    "bottle green",
+    "#0d4a32"
+   ],
+   [
+    "ember orange",
+    "#e8632a"
+   ],
+   [
+    "black",
+    "#18161c"
+   ]
+  ],
+  "persona": "",
+  "personality": "hot-tempered, proud, prickly; a tsundere smith who forges your blade \"not for you\"",
+  "expression": "a proud, fierce grin",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "roguery": {
+  "_sheet": {
+   "skill": "Roguery",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "schemer",
+   "twist": "silver-tongued liar who swipes crowns and denies it to your face",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "cropped top and thigh-highs",
+   "furry": "horns",
+   "work": "roguery"
+  },
+  "name": "Dragonkin thief",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Roguery",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a cropped charcoal top trimmed in deep teal, tight black shorts, black thigh-high stockings, soft black boots, belts of pouches on her hips, a dark teal hooded short capelet",
+  "gear": "a slim stiletto and a ring of lockpicks on her belt",
+  "colors": [
+   [
+    "charcoal",
+    "#33343a"
+   ],
+   [
+    "deep teal",
+    "#1f5a5e"
+   ],
+   [
+    "black",
+    "#121114"
+   ]
+  ],
+  "persona": "",
+  "personality": "sly, light-fingered, brazen; denies everything to your face",
+  "expression": "a sly, cruel smirk",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-handling": {
+  "_sheet": {
+   "skill": "Animal Handling",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "sweetheart",
+   "twist": "drowsy shepherdess who naps against her sheep, and they won't budge until she wakes",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "cropped dirndl",
+   "furry": "horns",
+   "work": "animal-handling"
+  },
+  "name": "Dragonkin shepherdess",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Animal Handling",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a laced baby-blue dirndl bodice cropped under her bust over a white puffed-sleeve blouse, a bare midriff, a short baby-blue skirt, white stockings, a cowbell on a fuchsia ribbon at her throat, sturdy boots",
+  "gear": "a shepherd's crook and a feed bucket",
+  "colors": [
+   [
+    "baby blue",
+    "#a8cce8"
+   ],
+   [
+    "white",
+    "#f4f3ef"
+   ],
+   [
+    "fuchsia",
+    "#d03fbf"
+   ]
+  ],
+  "persona": "",
+  "personality": "drowsy, dreamy, sweet; the herd keeps her hours",
+  "expression": "a drowsy, dreamy smile",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "doctor": {
+  "_sheet": {
+   "skill": "Doctor",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "earnest hard worker",
+   "twist": "earnest medic who scolds you into bed rest",
+   "clothing_family": "revealing",
+   "clothing_subtype": "apron over off-shoulder wrap",
+   "furry": "horns",
+   "work": "doctor"
+  },
+  "name": "Dragonkin field surgeon",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Doctor",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a grey leather surgeon's apron over a mint wrap top tied off one shoulder, a long mint skirt slit to the hip, rolled bandages on her forearms, grey boots",
+  "gear": "a satchel of bandages and a needle",
+  "colors": [
+   [
+    "white coat",
+    "#f4f4f2"
+   ],
+   [
+    "mint",
+    "#8fd8b8"
+   ],
+   [
+    "grey",
+    "#6e7278"
+   ]
+  ],
+  "persona": "",
+  "personality": "earnest, scolding, devoted; a medic who scolds you into bed rest",
+  "expression": "a scolding frown with a devoted, obsessive stare",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "alchemy": {
+  "_sheet": {
+   "skill": "Alchemy",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "airhead",
+   "twist": "airheaded potion witch who taste-tests every brew and glows a new color each day",
+   "clothing_family": "revealing",
+   "clothing_subtype": "stained smock-dress",
+   "furry": "horns",
+   "work": "alchemy"
+  },
+  "name": "Dragonkin potion witch",
+  "race": "dragonkin",
+  "gender": "woman",
+  "skill": "Alchemy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short lavender smock-dress cut low and stained in every colour, a black corset belt hung with bubbling glass vials, one stocking lavender and one black, black buckled boots",
+  "gear": "a belt of bubbling flasks",
+  "colors": [
+   [
+    "lavender",
+    "#b39ddb"
+   ],
+   [
+    "black",
+    "#18161c"
+   ],
+   [
+    "toxic green",
+    "#7fff3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "carefree, ditzy, reckless; taste-tests every brew",
+  "expression": "a flirty, dazed grin",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ }
+}

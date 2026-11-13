@@ -1,0 +1,82 @@
+// E-0213 spec check: node spec-check.mjs [<race>-<gender> ...]   (no args: every specs/*.json, plus the cross-table checks)
+// Checks what code can see of E-0206 pose-writer-rules.md in the written specs. ERR fails (exit 1); WARN is for the writer to read.
+// Writer-only helper fields (never sent to the model): _kit = the carried items' nouns that must appear in every pose ("maul"),
+// _companion = the companion's noun ("wolverine"), named in every pose; _beast = the beast form's noun, named in the wind-up and the attack.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const here = path.dirname(fileURLToPath(import.meta.url));
+const dir = path.join(here, 'specs');
+const tables = process.argv.slice(2).length ? process.argv.slice(2) : fs.readdirSync(dir).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)).sort();
+let errs = 0, warns = 0;
+const err = (id, m) => { errs++; console.log('ERR ', id, m); };
+const warn = (id, m) => { warns++; console.log('WARN', id, m); };
+const words = s => (s || '').trim().split(/\s+/).filter(Boolean).length;
+const FEET = /\b(feet|foot|knees?|kneel\w*|sit\w*|seated|cross-legged|stance|crouch\w*|squat\w*|legs?|heels?|toes?|paws?|strid\w*|tiptoe\w*|planted|steps?|stepping|lunge\w*|leap\w*|mid-air|springs?|springing|hover\w*|float\w*|curled|lying|perched|boots?|hooves|hips? cocked|weight on|stand\w*|walk\w*)\b/i;
+const HIGH = /\b(over (his|her) (shoulder|head)|across (his|her) shoulders|on (his|her) shoulders?|overhead|above (his|her) head|raised high|held high|high above|thrust (up|skyward)|to the sky|skyward)\b/i;
+const CLING = /\b(skin-?tight|tight|thin|clinging|sheer|silk|silky|form-fitting|painted-on)\b/i;
+const MOODS = ['neutral', 'happy', 'serious', 'shocked'];
+const all = {};
+for (const t of tables) {
+  const specs = JSON.parse(fs.readFileSync(path.join(dir, t + '.json'), 'utf8'));
+  for (const [key, sp] of Object.entries(specs)) {
+    if (key.startsWith('_')) continue;
+    const id = `${t}/${key}`; all[id] = sp; const p = sp.poses || {};
+    for (const f of ['name', 'body', 'face', 'details', 'clothes', 'gear', 'personality', 'expression', 'persona']) if (!sp[f]?.trim?.()) err(id, `empty ${f}`);
+    if (!sp.height_cm) err(id, 'no height_cm');
+    const narrow = { idle: p.idle, windup: p.windup, hurt: p.hurt, victory: p.victory, serious: p.serious, leisure: p.leisure, rest: p.rest?.pose, work: p.work?.pose };
+    const lines = { splash: p.splash, ...narrow, attack: p.attack };
+    for (const [k, v] of Object.entries(lines)) {
+      if (!v?.trim()) { err(id, `empty pose ${k}`); continue; }
+      const n = words(v);
+      if (n < 12 || n > 40) warn(id, `${k} ${n} words (15-30)`);
+    }
+    for (const f of ['a', 'b']) { if (!p.rest?.[f]?.trim()) err(id, `empty rest.${f}`); if (!p.work?.[f]?.trim()) err(id, `empty work.${f}`); }
+    if (!p.work?.trade?.trim()) err(id, 'empty work.trade');
+    for (const [k, v] of Object.entries(narrow)) {
+      if (!v) continue;
+      if (HIGH.test(v)) err(id, `${k}: raised or shouldered in a narrow box: "${v.match(HIGH)[0]}"`);
+      if (!FEET.test(v + ' ' + (k === 'rest' ? p.rest.a + ' ' + p.rest.b : k === 'work' ? p.work.a + ' ' + p.work.b : ''))) err(id, `${k}: no feet or stance named`);
+    }
+    if (!FEET.test(p.splash || '') && !sp.posture) warn(id, 'splash: no feet or stance named');
+    const poseText = Object.values(lines).join(' | ') + ' | ' + [p.rest?.a, p.rest?.b, p.work?.a, p.work?.b].join(' | ');
+    const tongue = Object.entries({ ...lines, ...(sp.faces || {}) }).filter(([, v]) => /\btongue\b/i.test(v || '')).length;
+    if (tongue > 1) err(id, `tongue in ${tongue} lines (max one pose)`);
+    for (const m of Object.keys(sp.faces || {})) if (!MOODS.includes(m)) err(id, `faces.${m} is not a mood`);
+    if (/\b(blush\w*|flush\w*)\b/i.test(sp.expression)) {
+      for (const [k, v] of Object.entries(lines)) if (!/\b(blush\w*|flush\w*|red-cheeked|pink-cheeked|cheeks? (burning |still )?(pink|red))\b/i.test(v || '')) err(id, `expression is flushed but ${k} is not`);
+      for (const m of MOODS) if (!/\b(blush\w*|flush\w*|red-cheeked|pink-cheeked|cheeks? (burning |still )?(pink|red))\b/i.test(sp.faces?.[m] || '')) err(id, `expression is flushed but faces.${m} is not`);
+    }
+    const kit = [].concat(sp._kit || []), comp = sp._companion, beast = sp._beast;
+    if (!sp._kit) warn(id, 'no _kit (the carried items to check; [] for none)');
+    for (const noun of kit) for (const [k, v] of Object.entries(lines)) if (!new RegExp(`\\b${noun}`, 'i').test(v || '')) err(id, `${k} does not place the ${noun}`);
+    if (/\bcompanion|familiar|at (his|her) side|on (his|her) (arm|shoulder)\b/i.test(sp.gear) && !comp) warn(id, 'gear has a companion but no _companion');
+    if (comp) for (const [k, v] of Object.entries(lines)) if (!new RegExp(`\\b${comp}`, 'i').test(v || '')) err(id, `${k} does not place the ${comp}`);
+    if (sp.transform) {
+      if (!beast) err(id, 'transform row without _beast');
+      else for (const k of ['windup', 'attack']) if (!new RegExp(`\\b${beast}|\\bbeast`, 'i').test(lines[k] || '')) err(id, `${k} does not show the ${beast}`);
+      if (!/\b(two-in-one|behind (him|her)|at (his|her) back|mirror\w*)\b/i.test(p.splash || '')) err(id, 'beast-form splash is not two-in-one (the beast behind)');
+    }
+    if (sp.gender === 'man') {
+      for (const part of sp.clothes.split(/,|;/)) if (/\b(bulge|full at the front|well filled|filled out)\b/i.test(part) && CLING.test(part)) err(id, `bulge on clinging cloth: "${part.trim()}"`);
+      if (/\bbulge\b/i.test(sp.clothes) && /\b(shaped|outline|defined)\b/i.test(sp.clothes)) err(id, 'bulge shaped');
+      if (/\b(breechclout|loincloth|low-slung|low on (his|the) hips)\b/i.test(sp.clothes) && !/\b(tied|knotted|holds|holding|in place|still (on|fastened|buckled))\b/i.test(p.hurt || '')) warn(id, 'hurt: the belt holding up the low garment is not said to stay tied');
+    }
+    if (/\b(takes? off|shrug\w* off|rolled up|rolls up|set aside (his|her) (hat|coat|cloak))\b/i.test(poseText)) err(id, 'a pose changes the clothes');
+    if (sp.race !== 'human' && sp.race !== 'elf' && sp.race !== 'orc' && /beast/.test(sp.skill?.toLowerCase() || '')) err(id, 'beast form on a natural-weapons race');
+  }
+}
+// cross-row checks: the same line twice; splashes that open alike within a table
+const seen = new Map(), opens = new Map();
+for (const [id, sp] of Object.entries(all)) {
+  const p = sp.poses || {};
+  for (const [k, v] of Object.entries({ splash: p.splash, idle: p.idle, serious: p.serious, victory: p.victory, leisure: p.leisure, rest: p.rest?.pose, work: p.work?.pose })) {
+    const n = (v || '').toLowerCase().replace(/\b(his|her|the|a|an)\b/g, '').replace(/\s+/g, ' ').trim();
+    if (!n) continue;
+    if (seen.has(n)) err(id, `${k} repeats ${seen.get(n)} word for word`); else seen.set(n, `${id} ${k}`);
+  }
+  const t = id.split('/')[0], o = t + '|' + (p.splash || '').toLowerCase().split(/\s+/).slice(0, 4).join(' ');
+  if (opens.has(o)) warn(id, `splash opens like ${opens.get(o)}: "${o.split('|')[1]}"`); else opens.set(o, id);
+}
+console.log(`${Object.keys(all).length} specs, ${errs} errors, ${warns} warnings`);
+process.exit(errs ? 1 : 0);

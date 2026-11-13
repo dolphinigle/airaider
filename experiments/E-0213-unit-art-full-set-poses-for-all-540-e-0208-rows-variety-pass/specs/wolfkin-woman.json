@@ -1,0 +1,2837 @@
+{
+ "two-handed-heavy": {
+  "_sheet": {
+   "skill": "Two-handed heavy",
+   "class": "Melee",
+   "body": "voluptuous",
+   "archetype_family": "ojou-sama",
+   "twist": "jarl's daughter who refused every suitor who couldn't lift her great axe",
+   "clothing_family": "armored",
+   "clothing_subtype": "bronze cuirass and wolf pelt",
+   "furry": "ears",
+   "work": "leadership"
+  },
+  "name": "Wolfkin jarl's axe-maiden",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Two-handed heavy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a riveted bronze-and-leather cuirass cut above a bare midriff, a short fur-trimmed hide skirt, a white wolf-pelt mantle, bronze arm rings, fur-topped boots",
+  "gear": "a huge bearded great axe with knotwork on the blade",
+  "colors": [
+   [
+    "jarl bronze",
+    "#b07a35"
+   ],
+   [
+    "frost white",
+    "#eef0f2"
+   ],
+   [
+    "fjord blue",
+    "#22406e"
+   ]
+  ],
+  "persona": "",
+  "personality": "proud, imperious, fearless; expects the line to follow her and it does",
+  "expression": "a proud, challenging smirk, chin high",
+  "height_cm": 165,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "two-handed-graceful": {
+  "_sheet": {
+   "skill": "Two-handed graceful",
+   "class": "Melee",
+   "body": "slender",
+   "archetype_family": "genki",
+   "twist": "wandering fencing master who challenges every salle for a free meal",
+   "clothing_family": "skintight",
+   "clothing_subtype": "fitted doublet and breeches",
+   "furry": "ears",
+   "work": "athletics"
+  },
+  "name": "Wolfkin fencing master",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Two-handed graceful",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted black fencing master's doublet open at the chest over a crimson-laced bodice, skin-tight black breeches bound with crimson cord, a wide sand-gold sash, tall black boots",
+  "gear": "a long, slender two-handed longsword with a sand-gold hilt",
+  "colors": [
+   [
+    "black",
+    "#1b1a1e"
+   ],
+   [
+    "crimson",
+    "#c21f2e"
+   ],
+   [
+    "sand gold",
+    "#d8b46a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, loud, hungry, fearless; a wandering blade who challenges every dojo for a free meal",
+  "expression": "a big, bright grin",
+  "height_cm": 163,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "polearm": {
+  "_sheet": {
+   "skill": "Polearm",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "strict disciplinarian",
+   "twist": "drill-mistress of the spear line who scolds the wounded",
+   "clothing_family": "skintight",
+   "clothing_subtype": "open-sided leotard and gold greaves",
+   "furry": "ears",
+   "work": "doctor"
+  },
+  "name": "Wolfkin spear huntress",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Polearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a teal sleeveless bodysuit with high-cut legs and open sides at the waist, a white half-cape on one shoulder, gold vambraces, gold-armored thigh-high greaves",
+  "gear": "a long spear with a gold winged blade",
+  "colors": [
+   [
+    "teal",
+    "#1a7a7a"
+   ],
+   [
+    "white",
+    "#f2f2f0"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "persona": "",
+  "personality": "stern, disciplined, proud, exacting; a drill-mistress of the spear line who scolds the wounded",
+  "expression": "a proud, cold stare with a hint of a predatory smile",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "weapon-and-shield": {
+  "_sheet": {
+   "skill": "Weapon and shield",
+   "class": "Melee",
+   "body": "voluptuous",
+   "archetype_family": "gruff grump",
+   "twist": "tavern bouncer-shieldmaiden who blocks every blow for you, then bills you for the dent",
+   "clothing_family": "armored",
+   "clothing_subtype": "sleeveless chainmail hauberk",
+   "furry": "ears",
+   "work": "negotiation"
+  },
+  "name": "Wolfkin bouncer shieldmaiden",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Weapon and shield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless knee-length chainmail hauberk belted with a broad brown leather belt and slit at the hips over bare thighs, a forest-green hip cape, leather bracers, brown leather thigh-high boots",
+  "gear": "a war hammer and a forest-green tower shield with a steel boss",
+  "colors": [
+   [
+    "forest green",
+    "#2f5233"
+   ],
+   [
+    "steel",
+    "#8a939c"
+   ],
+   [
+    "brown leather",
+    "#5a3a22"
+   ]
+  ],
+  "persona": "",
+  "personality": "gruff, steady, mercenary, secretly loyal; blocks every blow for you, then bills you for the dent",
+  "expression": "a sullen scowl with one fang over her lip and faintly pink cheeks",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dual-wield": {
+  "_sheet": {
+   "skill": "Dual wield",
+   "class": "Melee",
+   "body": "slender",
+   "archetype_family": "delinquent",
+   "twist": "back-alley gang boss who fights half-asleep and still wins",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "sash wrap under a long open coat",
+   "furry": "ears",
+   "work": "roguery"
+  },
+  "name": "Wolfkin twin-blade punk",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Dual wield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a teal silk sash wrapped tight around her chest, a long sleeveless black coat open to the ankles over it, a bare midriff, a low-slung black hip-wrap skirt slit on both sides, bandaged forearms, straw sandals",
+  "gear": "twin short swords",
+  "colors": [
+   [
+    "black",
+    "#17161a"
+   ],
+   [
+    "teal",
+    "#1f9a94"
+   ],
+   [
+    "silver",
+    "#c3c8cf"
+   ]
+  ],
+  "persona": "",
+  "personality": "sullen, lazy, sarcastic, secretly loyal; a back-alley gang boss who fights half-asleep and still wins",
+  "expression": "a bored, half-lidded smirk",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "single-weapon": {
+  "_sheet": {
+   "skill": "Single weapon",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "ojou-sama",
+   "twist": "haughty noble duelist who checks her mirror mid-duel",
+   "clothing_family": "military",
+   "clothing_subtype": "open hussar dolman and pelisse",
+   "furry": "ears",
+   "work": "tailoring"
+  },
+  "name": "Wolfkin sabre diva",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Single weapon",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a bottle-green hussar pelisse trimmed in white fur slung from one shoulder over an open gold-frogged dolman and a rose chest wrap, a bare midriff, a bottle-green skirt slit to the hip, rose thigh-high stockings, black heeled boots",
+  "gear": "a curved hussar sabre in a gilt sheath",
+  "colors": [
+   [
+    "bottle green",
+    "#1f4a35"
+   ],
+   [
+    "gold frogging",
+    "#c9a23a"
+   ],
+   [
+    "rose",
+    "#d9607a"
+   ]
+  ],
+  "persona": "",
+  "personality": "vain, haughty, perfectionist, hides insecurity; a noble duelist who checks her mirror mid-duel",
+  "expression": "chin up, looking down her nose with a superior smirk",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unarmed": {
+  "_sheet": {
+   "skill": "Unarmed",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "hot-blooded",
+   "twist": "cocky pit fighter who laughs harder the more she is hit",
+   "clothing_family": "revealing",
+   "clothing_subtype": "pit-fighter's wraps",
+   "furry": "ears",
+   "work": "intimidation"
+  },
+  "name": "Wolfkin pit brawler",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Unarmed",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a mustard-yellow cloth chest wrap bound tight, black fighting shorts slit at the thighs with a mustard-yellow waistband, lime wraps on her shins, bare feet",
+  "gear": "lime-taped fists and steel bracers",
+  "colors": [
+   [
+    "mustard yellow",
+    "#e0b020"
+   ],
+   [
+    "black",
+    "#18171a"
+   ],
+   [
+    "lime",
+    "#7fbf3f"
+   ]
+  ],
+  "persona": "",
+  "personality": "fierce, blunt, competitive, laughs hard; a cocky pit fighter who laughs harder the more she is hit",
+  "expression": "a wide, fierce grin with teeth bared",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "natural-weapons": {
+  "_sheet": {
+   "skill": "Natural weapons",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "hot-blooded",
+   "twist": "howls and bites like a wild wolf in battle, then begs for head scratches once it is over",
+   "clothing_family": "armored",
+   "clothing_subtype": "hide-and-iron brigandine",
+   "furry": "ears",
+   "work": "survival"
+  },
+  "name": "Wolfkin blood-moon clawfighter",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Natural weapons",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a riveted hide-and-iron brigandine cuirass shaped to her full bust and narrow waist, a shaggy grey fur mantle over her shoulders, iron-banded leather forearm guards, snug hide breeches, iron-banded greaves over hide boots",
+  "gear": "no weapon: her own long claws on her human hands, bared fangs and a swinging wolf tail; she slashes and lunges to bite",
+  "colors": [
+   [
+    "iron",
+    "#5a5e64"
+   ],
+   [
+    "hide brown",
+    "#6b4a2e"
+   ],
+   [
+    "blood red",
+    "#a3161f"
+   ]
+  ],
+  "persona": "",
+  "personality": "wild, loud, hot-blooded, affectionate; howls and bites like a wild wolf in battle, then begs for head scratches once it is over",
+  "expression": "a wild, fanged snarl",
+  "height_cm": 163,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-melee": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "sadist",
+   "twist": "harvest widow who swings a war scythe and hums a reaping song to each foe",
+   "clothing_family": "revealing",
+   "clothing_subtype": "off-shoulder harvest dress",
+   "furry": "ears",
+   "work": "nature"
+  },
+  "name": "Wolfkin harvest reaper",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a harvest-gold off-shoulder peasant blouse gathered low, a black laced corset bodice, a long black skirt hitched into her belt on one side, a straw harvest hat with a black ribbon, black boots",
+  "gear": "a long war scythe with a gleaming curved blade",
+  "colors": [
+   [
+    "widow black",
+    "#121014"
+   ],
+   [
+    "harvest gold",
+    "#d6a53a"
+   ],
+   [
+    "wheat",
+    "#e8d8a8"
+   ]
+  ],
+  "persona": "",
+  "personality": "serene, cruel, unhurried; enjoys the harvest a little too much",
+  "expression": "a serene, cruel smile, eyes half-closed",
+  "height_cm": 165,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "bow": {
+  "_sheet": {
+   "skill": "Bow",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "kuudere",
+   "twist": "deadpan ranger who secretly sketches every comrade she covers",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "ranger tunic",
+   "furry": "ears",
+   "work": "artistry"
+  },
+  "name": "Wolfkin silent archer",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Bow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sage-green ranger tunic laced up the front to a high collar, fitted close over her chest, a russet leather corset belt cinching her waist, cream leggings that hug her legs, tall russet boots, a short cream hooded cape",
+  "gear": "a shortbow and a quiver at her hip",
+  "colors": [
+   [
+    "sage",
+    "#8fa58a"
+   ],
+   [
+    "cream",
+    "#efe6cf"
+   ],
+   [
+    "russet",
+    "#8a3f1f"
+   ]
+  ],
+  "persona": "",
+  "personality": "cold, composed, deadpan, quietly devoted; a ranger who secretly sketches every comrade she covers",
+  "expression": "a cold, deadpan stare",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crossbow": {
+  "_sheet": {
+   "skill": "Crossbow",
+   "class": "Ranged",
+   "body": "slender",
+   "archetype_family": "gruff grump",
+   "twist": "gate sergeant who cranks her arbalest by hand and growls at anyone who offers to help",
+   "clothing_family": "revealing",
+   "clothing_subtype": "unlaced jerkin and gorget",
+   "furry": "ears",
+   "work": "crafting"
+  },
+  "name": "Wolfkin arbalest sergeant",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Crossbow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a gatehouse-grey leather jerkin unlaced to a deep neckline with lantern-yellow lacing, sleeves rolled, a pewter gorget, tight grey breeches, rust-leather boots and a belt with a crank-winch",
+  "gear": "a heavy steel arbalest with a crank-winch",
+  "colors": [
+   [
+    "gatehouse grey",
+    "#6a6e74"
+   ],
+   [
+    "rust leather",
+    "#8e4a2a"
+   ],
+   [
+    "lantern yellow",
+    "#e8c04a"
+   ]
+  ],
+  "persona": "",
+  "personality": "gruff, stubborn, dependable; complains the whole fight and never leaves the wall",
+  "expression": "a gruff scowl, ears flat",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "throwing": {
+  "_sheet": {
+   "skill": "Throwing",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "lusty",
+   "twist": "throws a knife into the tent-pole of whichever man she has claimed for the night, and the whole camp bets on whose pole is next",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "bolero over bandeau",
+   "furry": "ears",
+   "work": "roguery"
+  },
+  "name": "Wolfkin lusty knife-thrower",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Throwing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a cropped sunny-yellow bolero with teal sleeves over a white silk bandeau, short teal breeches, teal stockings with white tops, heeled yellow boots, a leather garter on her thigh holding spare knives",
+  "gear": "a bandolier of slim throwing knives, one already raised to throw, a betting slate on her belt",
+  "colors": [
+   [
+    "sunny yellow",
+    "#f5c518"
+   ],
+   [
+    "teal",
+    "#1e9c98"
+   ],
+   [
+    "white",
+    "#f6f6f2"
+   ]
+  ],
+  "persona": "",
+  "personality": "loud, bawdy, shameless; runs the betting herself and never bets against her own arm",
+  "expression": "a cocky, hungry smirk, tongue at the corner of her fangs",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "firearm": {
+  "_sheet": {
+   "skill": "Firearm",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "stoic warrior",
+   "twist": "veteran musketeer who reloads in the rain without a word and never wastes a volley",
+   "clothing_family": "military",
+   "clothing_subtype": "regimental coat",
+   "furry": "ears",
+   "work": "smithing"
+  },
+  "name": "Wolfkin grenadier",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted grey-green regimental coat with yellow facings and brass buttons, buttoned snug over her bust, white crossbelts, tight white breeches, black gaiters, a tall grenadier cap set between her wolf ears",
+  "gear": "a long flintlock musket with a fixed bayonet",
+  "colors": [
+   [
+    "grey green",
+    "#5a6a4e"
+   ],
+   [
+    "yellow facings",
+    "#f2e04a"
+   ],
+   [
+    "crossbelt white",
+    "#f2f0ea"
+   ]
+  ],
+  "persona": "",
+  "personality": "steady, silent, unflinching; the calm the line forms around",
+  "expression": "a steady, level stare",
+  "height_cm": 165,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-ranged": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Ranged",
+   "body": "slender",
+   "archetype_family": "smug tease",
+   "twist": "cocky huntress who mocks every bowman in the company as slow",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "fringed crop jerkin and moccasins",
+   "furry": "ears",
+   "work": "survival"
+  },
+  "name": "Wolfkin atlatl huntress",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a cropped grey-tan suede jerkin with fringed sleeves unlaced over a bare midriff, short suede shorts, knee-high laced moccasin boots, a bone-bead circlet between her ears, ochre stripes on her cheeks",
+  "gear": "a carved spear-thrower and a bundle of long darts",
+  "colors": [
+   [
+    "ochre red",
+    "#b84a2a"
+   ],
+   [
+    "hide tan",
+    "#c49a6a"
+   ],
+   [
+    "bone bead",
+    "#efe6d2"
+   ]
+  ],
+  "persona": "",
+  "personality": "cocky, teasing, restless; must win every contest and gloats when she does",
+  "expression": "a cocky, fanged smirk",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fire-magic": {
+  "_sheet": {
+   "skill": "Fire",
+   "class": "Magic",
+   "body": "voluptuous",
+   "archetype_family": "femme fatale",
+   "twist": "fan-dancing temptress who charms rival captains out of their battle plans, then can't read a word of them",
+   "clothing_family": "revealing",
+   "clothing_subtype": "off-shoulder bodice and paneled skirt",
+   "furry": "ears",
+   "work": "artistry"
+  },
+  "name": "Wolfkin fire temptress",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Fire",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a black silk off-shoulder bodice trimmed with ember-orange feathers, a long sheer black skirt cut into panels that flare when she spins, gold arm cuffs, black heeled sandals",
+  "gear": "a pair of war fans that burst into flame",
+  "colors": [
+   [
+    "ember orange",
+    "#e8641a"
+   ],
+   [
+    "black",
+    "#19161a"
+   ],
+   [
+    "gold",
+    "#d1a237"
+   ]
+  ],
+  "persona": "",
+  "personality": "teasing, hot-tempered, charming; a fan dancer who charms rival captains out of their battle plans, then can't read a word of them",
+  "expression": "a sultry, half-lidded smile",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "frost-magic": {
+  "_sheet": {
+   "skill": "Frost",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "yandere",
+   "twist": "keeps every love letter she was ever sent frozen in ice, and wants the sender to stay just as still",
+   "clothing_family": "skintight",
+   "clothing_subtype": "clinging ice-silk gown",
+   "furry": "ears",
+   "work": "lore"
+  },
+  "name": "Wolfkin frost maiden",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Frost",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight frost-white silk gown clinging from throat to ankles, sheer violet sleeves, frosted lace at the high collar, a violet ribbon choker, silver-heeled slippers",
+  "gear": "an ice-crystal wand",
+  "colors": [
+   [
+    "violet",
+    "#7a3fb0"
+   ],
+   [
+    "frost white",
+    "#f4f4f6"
+   ],
+   [
+    "silver",
+    "#c6ccd4"
+   ]
+  ],
+  "persona": "",
+  "personality": "cold, composed, possessive; quietly devoted to anyone who ever wrote to her",
+  "expression": "an icy, unbothered stare",
+  "height_cm": 165,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lightning-magic": {
+  "_sheet": {
+   "skill": "Lightning",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "smug tease",
+   "twist": "smug storm witch who lights her clay pipe off her own lightning and blows smoke rings at the enemy line",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "fur shrug and loincloth",
+   "furry": "ears",
+   "work": "alchemy"
+  },
+  "name": "Wolfkin storm punk",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Lightning",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a grey wolf-fur shrug over a black leather bandeau, a bare midriff, a short black leather loincloth skirt painted with yellow bolts, copper wire wound around her arms, bare feet",
+  "gear": "a forked lightning rod and a clay pipe",
+  "colors": [
+   [
+    "electric yellow",
+    "#f4e52a"
+   ],
+   [
+    "black",
+    "#151518"
+   ],
+   [
+    "wolf grey",
+    "#8a8c90"
+   ]
+  ],
+  "persona": "",
+  "personality": "rude, lazy, vain; never hurries a spell or a smoke",
+  "expression": "a rude sneer with one brow cocked",
+  "height_cm": 161,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dark-magic": {
+  "_sheet": {
+   "skill": "Dark",
+   "class": "Magic",
+   "body": "thick",
+   "archetype_family": "onee-san",
+   "twist": "ara-ara hexer who curses rivals sweetly but cannot curse anyone who flatters her",
+   "clothing_family": "revealing",
+   "clothing_subtype": "sheer robe over bodice",
+   "furry": "ears",
+   "work": "tailoring"
+  },
+  "name": "Wolfkin shadow seductress",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Dark",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long sheer orchid chiffon robe trailing to the ground, open over a deep-purple silk bodice and a short silk skirt, a high standing lace collar, silver crescent pins between her ears, blood-red heels",
+  "gear": "a cursed black grimoire",
+  "colors": [
+   [
+    "deep purple",
+    "#3d1a5c"
+   ],
+   [
+    "orchid",
+    "#c060b0"
+   ],
+   [
+    "blood red",
+    "#8e0f1c"
+   ]
+  ],
+  "persona": "",
+  "personality": "sweet, mocking, doting, vain; a hexer who curses rivals sweetly but cannot curse anyone who flatters her",
+  "expression": "a mocking, heavy-lidded smirk",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "elemental-magic": {
+  "name": "Wolfkin eclipse sorceress",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Elemental magic",
+  "furry": false,
+  "body": "a voluptuous adult build: a full bust, a narrow waist, wide round hips, thick thighs, long legs, silver-grey wolf ears in place of human ears and a fluffy silver-grey wolf tail",
+  "face": "a human face with no fur, a mature face with high cheekbones, long wavy silver-white hair past her hips, fair skin, crimson eyes with dark lashes, dark plum lipstick",
+  "details": "a small crimson eclipse mark under one eye",
+  "clothes": "a high-cut night-sky leotard with four colored moon-phase panels, a sheer starry cape, lilac thigh-high boots, a silver crescent circlet",
+  "gear": "four small moons of fire, water, stone and wind circling her raised hand",
+  "colors": [
+   [
+    "night sky",
+    "#1a1f45"
+   ],
+   [
+    "lilac",
+    "#c8a2c8"
+   ],
+   [
+    "eclipse red",
+    "#c03040"
+   ]
+  ],
+  "persona": "Theatrical sorceress",
+  "personality": "grandiose, theatrical, earnest underneath; addresses her four elements as sworn knights of her shadow court",
+  "expression": "a dramatic, sweeping grin, one hand over her eye",
+  "poses": {
+   "splash": "floating sideways across the panel with her legs together, the fingers of one hand spread over one eye and the rest of her face clear, the other arm flung out with the four small moons circling her hand, the starry cape billowing",
+   "idle": "standing with her feet crossed at the ankles and one hip out, one hand raised with the four small moons circling it, the other hand on her hip, a smug grin to the right",
+   "attack": "standing on the left with her feet apart, one arm flung out to the right, the four moons fusing into a beam of fire, water, stone and wind that streaks to the right and ends inside the box, her cape flaring",
+   "hurt": "knocked back onto her rear foot, one arm thrown up to shield her face, the four moons scattered around her, gasping, the cape and her boot tops torn",
+   "victory": "a dramatic pose with her feet crossed, one hand covering one eye, the other arm raised to head height with the four moons circling the hand, laughing grandly",
+   "serious": "feet planted apart, both hands raised before her chest with the four moons locked in a tight ring between them, a cold crimson glare to the right, no grin",
+   "leisure": "standing with her weight on one hip, reading aloud from one small leather notebook of her own battle cries, her free hand raised theatrically, the four moons circling her shoulder",
+   "rest": {
+    "pose": "sitting on the ground with her legs folded to one side, the four small moons circling lazily above her head",
+    "a": "eyes closed, humming",
+    "b": "eyes open, poking one moon with a fingertip"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "standing with her feet apart, writing in a heavy open tome held on one forearm with a quill, the four small moons circling her shoulder for light",
+    "a": "the quill raised, thinking, chin tilted",
+    "b": "the quill scratching across the page"
+   },
+   "windup": "feet set apart, both hands drawn back to her hip, the four moons gathering into a tight glowing ring between them"
+  },
+  "height_cm": 166,
+  "_sheet": {
+   "skill": "Elemental",
+   "class": "Magic",
+   "body": "voluptuous",
+   "archetype_family": "chuunibyou",
+   "twist": "addresses her four elements as sworn knights of her shadow court and gives each its own battle cry",
+   "clothing_family": "skintight",
+   "clothing_subtype": "moon-phase leotard",
+   "furry": "ears",
+   "work": "lore"
+  },
+  "_trial": "E-0211 trial spec: keep it, check it against the 2026-11-14 rules"
+ },
+ "blood-magic": {
+  "_sheet": {
+   "skill": "Blood",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "tough survivor",
+   "twist": "pack exile who learned blood magic to call back the wolves she lost",
+   "clothing_family": "skintight",
+   "clothing_subtype": "ragged",
+   "furry": "ears",
+   "work": "doctor"
+  },
+  "name": "Wolfkin pack-blood witch",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Blood",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight dark-red hide bodysuit laced with sinew down both sides, a ragged ash-grey wolf-pelt cloak, bone-bead cuffs, leather arm wraps, bare feet",
+  "gear": "a bone knife, her blood rising into howling crimson wolf shapes",
+  "colors": [
+   [
+    "dried blood",
+    "#7a1018"
+   ],
+   [
+    "night leather",
+    "#1b1719"
+   ],
+   [
+    "ash grey",
+    "#9a989a"
+   ]
+  ],
+  "persona": "",
+  "personality": "grim, fierce, loyal; bleeds for the company without being asked",
+  "expression": "a grim, set jaw, eyes burning",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-magic": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Magic",
+   "body": "slender",
+   "archetype_family": "dandere",
+   "twist": "quiet mirror-mage who only speaks to her reflection, and her reflection answers",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "court mage's uniform",
+   "furry": "ears",
+   "work": "lore"
+  },
+  "name": "Wolfkin looking-glass mage",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted mirror-silver court mage's coat with a high collar, tailored to her figure and buttoned to the hip, a short royal-blue cape, tight royal-blue breeches, silver gloves, heeled boots",
+  "gear": "a silver hand mirror whose reflection steps out to cast with her",
+  "colors": [
+   [
+    "mirror silver",
+    "#c8ced8"
+   ],
+   [
+    "royal blue",
+    "#2850c8"
+   ],
+   [
+    "glass teal",
+    "#6fc8c8"
+   ]
+  ],
+  "persona": "",
+  "personality": "quiet, withdrawn, eerie; gentle with the few she trusts",
+  "expression": "a quiet, faraway look, lips barely parted",
+  "height_cm": 165,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fae": {
+  "_sheet": {
+   "skill": "Fae",
+   "class": "Spirit",
+   "body": "voluptuous",
+   "archetype_family": "airhead",
+   "twist": "stepped into a fae ring for one dance and came back seven years later, still humming",
+   "clothing_family": "revealing",
+   "clothing_subtype": "moth-wing corset dress",
+   "furry": "ears",
+   "work": "nature"
+  },
+  "name": "Wolfkin fae-ring dancer",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Fae",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted moonlit-blue corset dress of woven moth-wing silk with a short skirt of layered petals, bare shoulders, a clover crown between her wolf ears, barefoot",
+  "gear": "a fae glamour of dancing lights and phantom partners that whirl her foes off their feet",
+  "colors": [
+   [
+    "moonlit blue",
+    "#9ab8e8"
+   ],
+   [
+    "fairy silver",
+    "#e0e4ee"
+   ],
+   [
+    "clover green",
+    "#5aa86a"
+   ]
+  ],
+  "persona": "",
+  "personality": "dreamy, sweet, distracted; half her mind is still at the fae ball",
+  "expression": "a dreamy, faraway smile",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "holy": {
+  "_sheet": {
+   "skill": "Holy",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "mysterious",
+   "twist": "temple seer who heals the wound before the blow lands, as if she saw it coming",
+   "clothing_family": "revealing",
+   "clothing_subtype": "backless shift and mantle",
+   "furry": "ears",
+   "work": "doctor"
+  },
+  "name": "Wolfkin temple saint",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Holy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a backless white silk shift held at the neck by gold chains, a long open soft-blue mantle embroidered in gold, a sheer gold veil pushed up on her brow, gold sandals laced up the calves",
+  "gear": "a golden staff topped with a halo ring",
+  "colors": [
+   [
+    "white",
+    "#f6f4ee"
+   ],
+   [
+    "gold",
+    "#d4ac3c"
+   ],
+   [
+    "soft blue",
+    "#8fb4dc"
+   ]
+  ],
+  "persona": "",
+  "personality": "calm, devout, unreadable, warmly teasing; always one step ahead of the hurt",
+  "expression": "a calm, cool half-smile with half-closed eyes",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "spirit-nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "hot-blooded",
+   "twist": "storm shaman who picks fights with the thunder spirit and has the scorch marks to prove she's winning",
+   "clothing_family": "skintight",
+   "clothing_subtype": "painted hide bodysuit and skull hood",
+   "furry": "ears",
+   "work": "athletics"
+  },
+  "name": "Wolfkin thunder shaman",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight storm-grey hide bodysuit painted with white spiral spirit marks, a wolf-skull hood pushed back behind her ears, fur arm wraps, bare feet",
+  "gear": "a war drum and a bone-hung staff, small whirling wind spirits and a crackling little storm cloud gathering around her",
+  "colors": [
+   [
+    "storm grey",
+    "#5e6672"
+   ],
+   [
+    "spirit white",
+    "#f0f4f8"
+   ],
+   [
+    "thunder violet",
+    "#7a5ae0"
+   ]
+  ],
+  "persona": "",
+  "personality": "wild, loud, fearless; happiest in the middle of a storm",
+  "expression": "a wild, fierce grin",
+  "height_cm": 163,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "faith": {
+  "_sheet": {
+   "skill": "Faith",
+   "class": "Spirit",
+   "body": "slender",
+   "archetype_family": "holy saint",
+   "twist": "barefoot pilgrim bound for every shrine on the continent, with the company as her escort",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "slit pilgrim's tunic and hat",
+   "furry": "ears",
+   "work": "survival"
+  },
+  "name": "Wolfkin pilgrim",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Faith",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long sleeveless oxblood pilgrim's tunic slit at both sides over loose cream trousers, a broad-brimmed pilgrim's hat hung behind her back, a scallop-shell badge, prayer beads wound round one wrist, bare feet",
+  "gear": "a pilgrim's staff and a gourd of holy water from the last shrine",
+  "colors": [
+   [
+    "pilgrim oxblood",
+    "#7a2a2a"
+   ],
+   [
+    "shell cream",
+    "#f0e6d0"
+   ],
+   [
+    "rope brown",
+    "#8a6a42"
+   ]
+  ],
+  "persona": "",
+  "personality": "serene, patient, stubborn in her devotion; prays at every crossroads",
+  "expression": "a serene, quietly confident smile",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "draconic": {
+  "_sheet": {
+   "skill": "Draconic",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "delinquent",
+   "twist": "ex-bandit who won a dragon spirit's pact in a dice game and still owes it a rematch",
+   "clothing_family": "skintight",
+   "clothing_subtype": "bustier and dragon-hide jacket",
+   "furry": "ears",
+   "work": "roguery"
+  },
+  "name": "Wolfkin dragon-pact gambler",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Draconic",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a laced black leather bustier with dragon-bone buttons, skin-tight dragon-hide green leather trousers, a short open dragon-hide jacket, buckled boots",
+  "gear": "a dragon tooth on a cord that lets her breathe a gout of ember fire",
+  "colors": [
+   [
+    "dragon-hide green",
+    "#2e5a4a"
+   ],
+   [
+    "bone ivory",
+    "#ece4d0"
+   ],
+   [
+    "ember",
+    "#e05a2a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cocky, reckless, lucky; bluffs a dragon as easily as a tavern",
+  "expression": "a reckless, fanged grin",
+  "height_cm": 162,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-companion": {
+  "_sheet": {
+   "skill": "Animal companion",
+   "class": "Spirit",
+   "body": "athletic",
+   "archetype_family": "genki",
+   "twist": "chatterbox falconer who narrates every hunt like a saga while her hawk keeps proving her wrong",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "harness or bondage straps",
+   "furry": "ears",
+   "work": "artistry"
+  },
+  "name": "Wolfkin falconer",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Animal companion",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an olive leather halter top, a brown leather harness belt with pouches, a short olive loincloth skirt slit on both sides, an orange sash, a leather falconry gauntlet on one arm, wrapped brown sandals",
+  "gear": "a hawk companion",
+  "colors": [
+   [
+    "olive",
+    "#6b6b2e"
+   ],
+   [
+    "brown",
+    "#5c3b22"
+   ],
+   [
+    "orange",
+    "#e07a1f"
+   ]
+  ],
+  "persona": "",
+  "personality": "chatty, scrappy, boastful, loyal; her hawk has the last word",
+  "expression": "a fierce, toothy grin",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-spirit": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Spirit",
+   "body": "voluptuous",
+   "archetype_family": "kuudere",
+   "twist": "village undertaker who reads the ancestors' bones and quotes them at the captain",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "undertaker's coat",
+   "furry": "ears",
+   "work": "crafting"
+  },
+  "name": "Wolfkin bone-reading undertaker",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long black undertaker's frock coat cut close and cinched with a wide belt, the grey cravat loosened at an open collar, a long black skirt with a walking slit, black lace gloves, a wide-brimmed black mourning hat with a short veil set between her wolf ears",
+  "gear": "a pouch of ancestor knucklebones she casts, ghostly wolf ancestors rising from them",
+  "colors": [
+   [
+    "undertaker black",
+    "#18171a"
+   ],
+   [
+    "cravat grey",
+    "#8a8c90"
+   ],
+   [
+    "bone white",
+    "#efeadf"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, dry, morbidly funny; unbothered by anything that has already died",
+  "expression": "a dry, amused smirk",
+  "height_cm": 169,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Work",
+   "body": "thick",
+   "archetype_family": "onee-san",
+   "twist": "den-mother druid who feeds the warband from her secret gardens and keeps their wounds poulticed",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "halter and slit sarong",
+   "furry": "ears",
+   "work": "nature"
+  },
+  "name": "Wolfkin den mother druid",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a leaf-green halter top knotted under the bust, a peach sarong slung low on her wide hips with a long slit, a teal sash, vine wraps on her forearms and calves, brown sandals",
+  "gear": "a bone-handled sickle and a bundle of fresh herbs",
+  "colors": [
+   [
+    "leaf green",
+    "#5a9a3c"
+   ],
+   [
+    "peach",
+    "#f2b48c"
+   ],
+   [
+    "teal",
+    "#1a7a7a"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, nurturing, gentle, fiercely protective; feeds the warband from her secret gardens",
+  "expression": "a warm, motherly smile",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "athletics": {
+  "_sheet": {
+   "skill": "Athletics",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "genki",
+   "twist": "fell-runner who runs deer down on foot for the company pot and gets lost on every road home",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "doeskin hunting tunic",
+   "furry": "ears",
+   "work": "athletics"
+  },
+  "name": "Wolfkin fell-runner",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Athletics",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted fringed doeskin hunting tunic belted at the hips and ending at mid-thigh, close doeskin leggings, soft moccasin boots, a sky-blue headband between her wolf ears, a skinning knife at her belt",
+  "gear": "a hunting javelin and a waterskin",
+  "colors": [
+   [
+    "buckskin",
+    "#b8925e"
+   ],
+   [
+    "sky blue",
+    "#5fa8d8"
+   ],
+   [
+    "dark brown",
+    "#4e3424"
+   ]
+  ],
+  "persona": "",
+  "personality": "bright, tireless, scatterbrained, cheerful; can outrun a deer, can't read a signpost",
+  "expression": "a breathless, sunny grin",
+  "height_cm": 165,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "mining": {
+  "_sheet": {
+   "skill": "Mining",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "klutz",
+   "twist": "clumsy tunnel miner who brings the ceiling down once a month and has dug herself out every time",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "miner's coverall and candle helmet",
+   "furry": "ears",
+   "work": "mining"
+  },
+  "name": "Wolfkin klutz miner",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Mining",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a hooded teal canvas miners'-guild coverall with the hood down behind her neck, cinched by a wide leather belt at her slim waist, the canvas filling out over her full bust and round hips, padded iron-grey leather knee pads, sturdy soot-grey work boots, an old dented iron helmet with a tallow candle in a little iron cup on its brim, set between her wolf ears",
+  "gear": "a pickaxe",
+  "colors": [
+   [
+    "teal",
+    "#1a7a7a"
+   ],
+   [
+    "iron grey",
+    "#5a5e63"
+   ],
+   [
+    "soot grey",
+    "#3d3d42"
+   ]
+  ],
+  "persona": "",
+  "personality": "clumsy, earnest, sweet, indestructible",
+  "expression": "a flustered, sheepish smile",
+  "height_cm": 169,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "mining",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "cooking": {
+  "_sheet": {
+   "skill": "Cooking",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "sweetheart",
+   "twist": "sweet tavern cook who remembers every merc's favourite dish and cooks it for their wake",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "laced tavern-cook dress",
+   "furry": "ears",
+   "work": "cooking"
+  },
+  "name": "Wolfkin tavern cook",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Cooking",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a snug brick-red tavern-cook dress with a laced fitted bodice hugging her big full bust and tiny waist, the long full skirt flaring over her wide hips, sleeves rolled to the elbow, a crisp white apron tied tight, a white kerchief over her hair",
+  "gear": "a heavy cleaver and a long wooden ladle",
+  "colors": [
+   [
+    "brick red",
+    "#a8392c"
+   ],
+   [
+    "apron white",
+    "#f6f3ec"
+   ],
+   [
+    "rose pink",
+    "#d9849a"
+   ]
+  ],
+  "persona": "",
+  "personality": "sweet, warm, doting, quietly sad; remembers every merc's favourite dish and cooks it for their wake",
+  "expression": "a soft, warm smile",
+  "height_cm": 165,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crafting": {
+  "_sheet": {
+   "skill": "Crafting",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "tomboy",
+   "twist": "lanky carpenter who can raise a siege tower in a day but cannot tie her own dress ribbon",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "artisan's work jacket and cap",
+   "furry": "ears",
+   "work": "crafting"
+  },
+  "name": "Wolfkin tomboy carpenter",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Crafting",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a buttoned russet-red guild artisan's work jacket with brass buttons and rolled sleeves over a white linen shirt, a flat russet-red cap pushed back behind her wolf ears, a heavy leather tool belt slung on her hips, tan breeches tucked into work boots",
+  "gear": "a claw hammer and a long carpenter's saw",
+  "colors": [
+   [
+    "russet red",
+    "#8c4a2f"
+   ],
+   [
+    "tan",
+    "#c7a77a"
+   ],
+   [
+    "brass",
+    "#b8913a"
+   ]
+  ],
+  "persona": "",
+  "personality": "blunt, cocky, hands-on, hopeless with frills; a lanky carpenter who can raise a siege tower in a day but cannot tie her own dress ribbon",
+  "expression": "a lopsided, cocky grin",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "tailoring": {
+  "_sheet": {
+   "skill": "Tailoring",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "airhead",
+   "twist": "'no thoughts' seamstress who only thinks in frills",
+   "clothing_family": "revealing",
+   "clothing_subtype": "plunging corset dress and tulle skirt",
+   "furry": "ears",
+   "work": "tailoring"
+  },
+  "name": "Wolfkin fashion queen",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Tailoring",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a lavender corset dress of her own design with a plunging neckline over her chest and a short sheer pink tulle skirt, white lace gloves to the elbow, white heeled boots",
+  "gear": "tailor's shears and a measuring tape",
+  "colors": [
+   [
+    "lavender",
+    "#b59ce0"
+   ],
+   [
+    "pink",
+    "#f3a6c8"
+   ],
+   [
+    "white",
+    "#faf8fb"
+   ]
+  ],
+  "persona": "",
+  "personality": "dreamy, vain, picky, sweet; a \"no thoughts\" seamstress who only thinks in frills",
+  "expression": "a vain, self-satisfied smile with her nose in the air",
+  "height_cm": 161,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "survival": {
+  "_sheet": {
+   "skill": "Survival",
+   "class": "Work",
+   "body": "athletic",
+   "archetype_family": "tough survivor",
+   "twist": "paranoid tracker who sleeps with a knife in hand",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "wrap top, cloak and cut-offs",
+   "furry": "ears",
+   "work": "survival"
+  },
+  "name": "Wolfkin lone tracker",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Survival",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a khaki wrap top tied tight across her chest, an olive hooded cloak, khaki shorts cut high on the thighs, a bone-buckled belt with pouches and a knife sheath, wrapped calves, bare feet",
+  "gear": "a hunting knife and a rolled bedroll",
+  "colors": [
+   [
+    "olive",
+    "#5b5f2c"
+   ],
+   [
+    "khaki",
+    "#b8a77a"
+   ],
+   [
+    "bone",
+    "#e3dac4"
+   ]
+  ],
+  "persona": "",
+  "personality": "wary, self-reliant, terse, hard as nails; a paranoid tracker who sleeps with a knife in hand",
+  "expression": "a wary, predatory stare",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "artistry": {
+  "_sheet": {
+   "skill": "Artistry",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "tsundere",
+   "twist": "skald who composes saga verses about the captain and swears none of them are about him",
+   "clothing_family": "skintight",
+   "clothing_subtype": "knotwork-trimmed knit gown",
+   "furry": "ears",
+   "work": "artistry"
+  },
+  "name": "Wolfkin skald",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Artistry",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight ruby-red knit gown with sea-blue knotwork bands at the collar and hips, slit to the thigh, a short sea-blue-trimmed fur cape, tall black boots",
+  "gear": "a gold lyre",
+  "colors": [
+   [
+    "ruby",
+    "#9b1030"
+   ],
+   [
+    "black",
+    "#161418"
+   ],
+   [
+    "sea blue",
+    "#2a7fd4"
+   ]
+  ],
+  "persona": "",
+  "personality": "proud, fiery, flustered when caught; sings of battles like she was in love with them",
+  "expression": "a flustered glare, cheeks pink",
+  "height_cm": 164,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "negotiation": {
+  "_sheet": {
+   "skill": "Negotiation",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "genki",
+   "twist": "market haggler who talks so fast the sellers agree just to make her stop",
+   "clothing_family": "revealing",
+   "clothing_subtype": "market blouse and slit skirt",
+   "furry": "ears",
+   "work": "negotiation"
+  },
+  "name": "Wolfkin market haggler",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Negotiation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a low-cut cream market blouse tied at the waist, a bright amethyst patterned skirt slit at the side, gold coin bracelets, an amethyst headscarf knotted between her ears, sandals",
+  "gear": "a brass coin scale and a sack of bargains",
+  "colors": [
+   [
+    "amethyst",
+    "#8a4fbf"
+   ],
+   [
+    "cream",
+    "#efe5cf"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "persona": "",
+  "personality": "bubbly, relentless, cheerful; never takes the first price, or the second",
+  "expression": "a big, breathless grin mid-sentence",
+  "height_cm": 160,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "leadership": {
+  "_sheet": {
+   "skill": "Leadership",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "earnest hard worker",
+   "twist": "newly promoted captain who still eats with the rank and file and asks the old sergeant before every order",
+   "clothing_family": "military",
+   "clothing_subtype": "infantry captain's coat and gorget",
+   "furry": "ears",
+   "work": "leadership"
+  },
+  "name": "Wolfkin banner captain",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Leadership",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted burgundy infantry captain's coat with pewter buttons and the cuffs turned back, a silver captain's gorget, a dove-grey sash at the waist, tight dove-grey breeches, mud-spattered black gaiters",
+  "gear": "a company banner on a long pole with a gold wolf, a slim officer's sabre, a leather case stuffed with rolled battle maps",
+  "colors": [
+   [
+    "burgundy",
+    "#6e1f2e"
+   ],
+   [
+    "pewter",
+    "#9aa0a6"
+   ],
+   [
+    "dove grey",
+    "#c4c6ca"
+   ]
+  ],
+  "persona": "",
+  "personality": "earnest, dutiful, anxious, brave; humble about the rank",
+  "expression": "a determined, slightly nervous frown",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "intimidation": {
+  "_sheet": {
+   "skill": "Intimidation",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "stoic warrior",
+   "twist": "silent bodyguard who stands behind the captain at every parley and stares the other side into folding",
+   "clothing_family": "skintight",
+   "clothing_subtype": "leather jerkin, collar and chains",
+   "furry": "ears",
+   "work": "intimidation"
+  },
+  "name": "Wolfkin parley bodyguard",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Intimidation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a tight black leather jerkin laced up the front and fitted close over her full bust and narrow waist, painted-on black leather trousers hugging her wide hips and thighs, a studded oxblood collar, iron chains wound around her waist, iron-studded knuckle wraps on both fists, heavy iron-toed boots",
+  "gear": "iron-studded knuckle wraps and a long iron chain",
+  "colors": [
+   [
+    "black leather",
+    "#141316"
+   ],
+   [
+    "iron grey",
+    "#5a5e63"
+   ],
+   [
+    "oxblood",
+    "#6e1420"
+   ]
+  ],
+  "persona": "",
+  "personality": "silent, stern, steady; lets her stare do the talking",
+  "expression": "a cold, stone-faced stare",
+  "height_cm": 165,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lore": {
+  "_sheet": {
+   "skill": "Lore",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "mysterious",
+   "twist": "knows every comrade's secret from the archives and never says which",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "archivist's dress",
+   "furry": "ears",
+   "work": "lore"
+  },
+  "name": "Wolfkin librarian",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Lore",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a parchment-cream blouse open at the collar under a fitted plum velvet doublet-dress with a long side slit, bottle-green stockings, heeled ankle boots, the archive keys on a chatelaine at her hip",
+  "gear": "a ring of iron archive keys and a sealed letter",
+  "colors": [
+   [
+    "plum",
+    "#5e2750"
+   ],
+   [
+    "parchment",
+    "#e8dcbc"
+   ],
+   [
+    "bottle green",
+    "#0d4a32"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, bookish, composed, unreadable; knows every comrade's secret from the archives and never says which",
+  "expression": "a cool, composed look over the top of her glasses",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "smithing": {
+  "_sheet": {
+   "skill": "Smithing",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "gruff grump",
+   "twist": "tests every blade on her own forearm guard and scraps any that leave a mark",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "soot-stained jerkin over shirt",
+   "furry": "ears",
+   "work": "smithing"
+  },
+  "name": "Wolfkin forge mistress",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Smithing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a soot-stained sleeveless charcoal leather jerkin laced over an indigo linen shirt open at the collar, leather bracers to the elbow, sturdy charcoal work breeches, heavy boots",
+  "gear": "a heavy cross-peen sledge and a freshly forged sword",
+  "colors": [
+   [
+    "indigo",
+    "#3a4670"
+   ],
+   [
+    "charcoal leather",
+    "#2e2a28"
+   ],
+   [
+    "copper",
+    "#b8733a"
+   ]
+  ],
+  "persona": "",
+  "personality": "gruff, grunting, stubborn, exacting; tests every blade on her own forearm guard",
+  "expression": "a gruff scowl",
+  "height_cm": 164,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "roguery": {
+  "_sheet": {
+   "skill": "Roguery",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "femme fatale",
+   "twist": "honey-trap thief who flirts the keys off every guard captain's belt",
+   "clothing_family": "revealing",
+   "clothing_subtype": "laced leather top and shorts",
+   "furry": "ears",
+   "work": "roguery"
+  },
+  "name": "Wolfkin honey-trap thief",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Roguery",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted charcoal leather top with a deep laced neckline over her chest, a rose-pink sash, charcoal leather shorts with silver buckles, a short hooded cape, thigh-high charcoal boots with dagger straps",
+  "gear": "lockpicks and a stiletto",
+  "colors": [
+   [
+    "charcoal",
+    "#2e2d31"
+   ],
+   [
+    "rose pink",
+    "#d9607a"
+   ],
+   [
+    "silver",
+    "#c3c8cf"
+   ]
+  ],
+  "persona": "",
+  "personality": "slippery, flirtatious, playful, light-fingered; every wink is a distraction",
+  "expression": "a slow, teasing wink",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-handling": {
+  "_sheet": {
+   "skill": "Animal Handling",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "dandere",
+   "twist": "silent horse-breaker who reads a horse's mood from one ear twitch and buys every lame nag at market to save it",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "livery",
+   "furry": "ears",
+   "work": "animal-handling"
+  },
+  "name": "Wolfkin horse trainer",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Animal Handling",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a lord's stable livery: a snug hunter-green tabard with silver trim laced tight at the sides over a long-sleeved cream shirt, fitted to her full bust and slim waist, fitted tan riding breeches hugging her hips and long legs, tall brown riding boots",
+  "gear": "a coiled lead rope and a curry brush",
+  "colors": [
+   [
+    "hunter green",
+    "#2e5a46"
+   ],
+   [
+    "silver",
+    "#b9bcc4"
+   ],
+   [
+    "tan",
+    "#c49a6c"
+   ]
+  ],
+  "persona": "",
+  "personality": "quiet, gentle, stubbornly soft-hearted; spends her pay on lame horses",
+  "expression": "a soft half-smile, eyes downcast",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "doctor": {
+  "_sheet": {
+   "skill": "Doctor",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "kuudere",
+   "twist": "times every patient's pulse on a dead lover's pocket watch and has never once been late",
+   "clothing_family": "skintight",
+   "clothing_subtype": "plague coat over bodysuit",
+   "furry": "ears",
+   "work": "doctor"
+  },
+  "name": "Wolfkin plague doctor",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Doctor",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted black waxed-leather coat open over a high-cut bone-white bodysuit, a brass-buckled belt of remedies, the beaked mask pushed up on her head between her wolf ears, black thigh-high boots",
+  "gear": "a brass-capped cane and a satchel of herbs",
+  "colors": [
+   [
+    "waxed black",
+    "#1c1a1c"
+   ],
+   [
+    "brass",
+    "#b5913a"
+   ],
+   [
+    "herb green",
+    "#6a8a4a"
+   ]
+  ],
+  "persona": "",
+  "personality": "calm, cold, precise, quietly caring; times every patient's pulse on a dead lover's pocket watch and has never once been late",
+  "expression": "a calm, cold, clinical look",
+  "height_cm": 164,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "alchemy": {
+  "_sheet": {
+   "skill": "Alchemy",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "femme fatale",
+   "twist": "poisoner-perfumer who wears a new deadly scent each day and kisses only those she has dosed with the cure",
+   "clothing_family": "revealing",
+   "clothing_subtype": "sheer wrap dress and chatelaine",
+   "furry": "ears",
+   "work": "alchemy"
+  },
+  "name": "Wolfkin poison perfumer",
+  "race": "wolfkin",
+  "gender": "woman",
+  "skill": "Alchemy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sheer smoke-grey silk wrap dress crossed low over a teal satin bodice and slit to the hip, long teal gloves, a chatelaine of tiny copper scent bottles at her hip, black heeled sandals",
+  "gear": "a chatelaine of tiny copper scent bottles, one of them always poison",
+  "colors": [
+   [
+    "teal",
+    "#1b8a8a"
+   ],
+   [
+    "copper",
+    "#b8642f"
+   ],
+   [
+    "black",
+    "#161517"
+   ]
+  ],
+  "persona": "",
+  "personality": "sly, flirtatious, dangerous; every embrace a gamble",
+  "expression": "a sly, teasing grin",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ }
+}

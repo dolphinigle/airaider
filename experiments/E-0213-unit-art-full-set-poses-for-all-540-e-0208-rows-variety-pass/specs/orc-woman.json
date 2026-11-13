@@ -1,0 +1,2838 @@
+{
+ "two-handed-heavy": {
+  "_sheet": {
+   "skill": "Two-handed heavy",
+   "class": "Melee",
+   "body": "thick",
+   "archetype_family": "sadist",
+   "twist": "smiling warlady who invites each foe to beg before the maul falls",
+   "clothing_family": "armored",
+   "clothing_subtype": "spiked black-iron plate",
+   "furry": "none",
+   "work": "intimidation"
+  },
+  "name": "Orc warmaul warlady",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Two-handed heavy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a spiked black-iron breastplate shaped to her bust, skull-studded iron pauldrons, a short iron-plated war skirt over war-red leather, iron greaves",
+  "gear": "a huge spiked iron warmaul, its head as big as a man's chest",
+  "colors": [
+   [
+    "black iron",
+    "#2a2a2e"
+   ],
+   [
+    "war red",
+    "#a01820"
+   ],
+   [
+    "skull bone",
+    "#e8e0cc"
+   ]
+  ],
+  "persona": "",
+  "personality": "cruel, courteous, amused; savors every fight like a feast",
+  "expression": "a slow, gloating smile, tusks showing",
+  "height_cm": 180,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "two-handed-graceful": {
+  "_sheet": {
+   "skill": "Two-handed graceful",
+   "class": "Melee",
+   "body": "slender",
+   "archetype_family": "onee-san",
+   "twist": "ara-ara swordmistress who wins every duel, then pours the loser tea and pats his head",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "travel robe",
+   "furry": "none",
+   "work": "doctor"
+  },
+  "name": "Orc swordmistress",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Two-handed graceful",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a slate-blue travel robe crossed low and snug at the collar, the sleeves tied back baring her muscled arms, the wine-red sash cinched tight at her slim waist, wide oatmeal hakama-like trousers, straw sandals",
+  "gear": "a nagamaki: a long curved blade on a long wrapped grip, swung two-handed with calm finesse",
+  "colors": [
+   [
+    "slate blue",
+    "#4a5a78"
+   ],
+   [
+    "oatmeal",
+    "#d9cdb4"
+   ],
+   [
+    "wine red",
+    "#7a2333"
+   ]
+  ],
+  "persona": "",
+  "personality": "gentle, teasing, unshakably calm; wins every duel, then pours the loser tea and pats his head",
+  "expression": "a serene, teasing half-lidded smile",
+  "height_cm": 184,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "polearm": {
+  "_sheet": {
+   "skill": "Polearm",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "ojou-sama",
+   "twist": "haughty lancer who has a herald announce her full titles before every charge, all forty of them",
+   "clothing_family": "military",
+   "clothing_subtype": "lancer's uniform",
+   "furry": "none",
+   "work": "leadership"
+  },
+  "name": "Orc lancer heiress",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Polearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted teal lancer's jacket with a gilt plastron front and epaulettes, cut snug to her bust and waist, a gilt sash, tight white breeches, tall black boots, a gilt-trimmed lancer's cap",
+  "gear": "a long boar spear with a polished gilt-engraved blade",
+  "colors": [
+   [
+    "teal",
+    "#1f8a8a"
+   ],
+   [
+    "polished steel",
+    "#9aa2aa"
+   ],
+   [
+    "gilt gold",
+    "#c9a23a"
+   ]
+  ],
+  "persona": "",
+  "personality": "haughty, refined, fearless; never fights unannounced",
+  "expression": "a haughty smile, chin raised, looking down her nose",
+  "height_cm": 182,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "weapon-and-shield": {
+  "_sheet": {
+   "skill": "Weapon and shield",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "stoic warrior",
+   "twist": "never takes a step back, not even to let you pass in a doorway",
+   "clothing_family": "armored",
+   "clothing_subtype": "polished knight's full plate and tabard",
+   "furry": "none",
+   "work": "athletics"
+  },
+  "name": "Orc shield-maiden",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Weapon and shield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "full fitted knight plate shaped to her curves: a polished steel breastplate fitted to her bust and cinched at the waist, layered pauldrons, steel faulds flaring over her wide hips, fitted cuisses and greaves, plated gauntlets, a burgundy tabard with a brass tower emblem over the plate, no helmet so the face shows",
+  "gear": "a broad arming sword and a big steel kite shield painted burgundy with a brass tower",
+  "colors": [
+   [
+    "polished steel",
+    "#b8c0c8"
+   ],
+   [
+    "burgundy",
+    "#6e1e2c"
+   ],
+   [
+    "brass",
+    "#b5913f"
+   ]
+  ],
+  "persona": "",
+  "personality": "stoic, immovable, unflappable; never takes a step back, not even to let you pass in a doorway",
+  "expression": "a calm, level stare, mouth set",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dual-wield": {
+  "_sheet": {
+   "skill": "Dual wield",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "smug tease",
+   "twist": "warlord's daughter who makes recruits carry her pack as tribute, then outfights them all",
+   "clothing_family": "revealing",
+   "clothing_subtype": "one-shoulder tunic and fur mantle",
+   "furry": "none",
+   "work": "negotiation"
+  },
+  "name": "Orc crescent-blade princess",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Dual wield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a one-shouldered magenta silk tunic-dress belted with gold plates and slit to the hip on one side, a black fur mantle over the bare shoulder, gold armlets, tall black boots",
+  "gear": "a pair of gold-edged crescent-moon blades",
+  "colors": [
+   [
+    "magenta",
+    "#c2186b"
+   ],
+   [
+    "black",
+    "#161417"
+   ],
+   [
+    "gold",
+    "#d1a536"
+   ]
+  ],
+  "persona": "",
+  "personality": "haughty, imperious, fierce; makes recruits carry her pack as tribute, then outfights them all",
+  "expression": "a haughty sidelong look, lips curled in disdain",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "single-weapon": {
+  "_sheet": {
+   "skill": "Single weapon",
+   "class": "Melee",
+   "body": "slender",
+   "archetype_family": "kuudere",
+   "twist": "deadpan duelist who notches her scabbard for every duel and has run out of scabbard",
+   "clothing_family": "skintight",
+   "clothing_subtype": "corset vest and leather trousers",
+   "furry": "none",
+   "work": "crafting"
+  },
+  "name": "Orc duelist",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Single weapon",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless black leather corset vest laced in silver and open at the collar, an emerald silk sash, tight black leather trousers, tall black boots with silver buckles, a short emerald half-cape on one shoulder",
+  "gear": "a curved scimitar",
+  "colors": [
+   [
+    "emerald",
+    "#1f7a4d"
+   ],
+   [
+    "black",
+    "#151515"
+   ],
+   [
+    "silver",
+    "#c0c4c8"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, deadpan, precise; keeps a tally of duels and has run out of room",
+  "expression": "a cool, unimpressed stare with one eyebrow raised",
+  "height_cm": 182,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unarmed": {
+  "_sheet": {
+   "skill": "Unarmed",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "hot-blooded",
+   "twist": "clan-games wrestling champion who has never been pinned and is desperate for someone, anyone, to finally manage it",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "harness or bondage straps",
+   "furry": "none",
+   "work": "athletics"
+  },
+  "name": "Orc arena queen",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Unarmed",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a black leather fighting top with crossed straps, a short royal-purple war-skirt over black fighting shorts, a saffron champion's belt, leather wraps from knuckles to elbows, laced sandals",
+  "gear": "her bare fists in leather wraps",
+  "colors": [
+   [
+    "royal purple",
+    "#4b1f7a"
+   ],
+   [
+    "black leather",
+    "#1f1a1a"
+   ],
+   [
+    "saffron",
+    "#f4b400"
+   ]
+  ],
+  "persona": "",
+  "personality": "loud, cocky, competitive; begs every newcomer for a real match",
+  "expression": "a confident smirk",
+  "height_cm": 183,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "beast-form": {
+  "_sheet": {
+   "skill": "Beast form",
+   "class": "Melee",
+   "body": "thick",
+   "archetype_family": "gentle giant",
+   "twist": "soft-spoken giantess who apologises before she lets the ember demon out",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "harness or bondage straps",
+   "furry": "none",
+   "work": "nature"
+  },
+  "name": "Orc ember-demon giantess",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Beast form",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a riveted iron-ring halter top across her bust, a bare soft belly painted with blue woad swirls, a crimson war-sash loincloth with long knotted tails over short iron-ringed leather shorts, chains wrapped around both forearms, heavy iron-shod boots",
+  "gear": "a huge spiked greatclub",
+  "colors": [
+   [
+    "iron",
+    "#5b5f63"
+   ],
+   [
+    "crimson",
+    "#a3172b"
+   ],
+   [
+    "woad blue",
+    "#2a4d9e"
+   ]
+  ],
+  "persona": "",
+  "personality": "soft-spoken, shy, kind; terrifying for one minute, then sorry about it",
+  "expression": "a shy, apologetic smile, eyes starting to glow",
+  "height_cm": 181,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  },
+  "transform": "an ember demon, broad-shouldered and curvy with a powerful hourglass build, obsidian-black hide cracked with glowing ember veins, curling obsidian horns, long black claws, a spiked lashing tail, smouldering molten-orange eyes"
+ },
+ "unorthodox-melee": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Melee",
+   "body": "voluptuous",
+   "archetype_family": "onee-san",
+   "twist": "tavern-keeper who throws brawlers out with an iron frying pan and puts the dents on their tab",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "tavern-keeper's jerkin and breeches",
+   "furry": "none",
+   "work": "cooking"
+  },
+  "name": "Orc frying-pan tavernkeeper",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless tavern-green leather jerkin laced snug over a saffron chemise with the sleeves rolled, a short leather apron at her hips, tight brown breeches, sturdy boots, a bar towel over one shoulder",
+  "gear": "a huge cast-iron frying pan swung like a mace",
+  "colors": [
+   [
+    "tavern green",
+    "#2f6a3a"
+   ],
+   [
+    "saffron",
+    "#f4b400"
+   ],
+   [
+    "cast iron",
+    "#3a3a3e"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, brisk, unshakable; mothers the company and flattens anyone who starts trouble",
+  "expression": "a warm, knowing smile, one brow raised",
+  "height_cm": 181,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "bow": {
+  "_sheet": {
+   "skill": "Bow",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "tomboy",
+   "twist": "steppe rider who shoots backwards from a galloping horse just to show off for the khan",
+   "clothing_family": "revealing",
+   "clothing_subtype": "cropped riding vest and steppe trousers",
+   "furry": "none",
+   "work": "animal-handling"
+  },
+  "name": "Orc steppe horse-archer",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Bow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted jade silk riding vest cropped above a bare midriff, a fur-trimmed cap, loose steppe-blue trousers tucked into tall felt boots, a bow case at her hip",
+  "gear": "a recurved horn-and-sinew composite bow",
+  "colors": [
+   [
+    "jade",
+    "#2f9e78"
+   ],
+   [
+    "steppe blue",
+    "#2f5a9a"
+   ],
+   [
+    "felt cream",
+    "#ede2c8"
+   ]
+  ],
+  "persona": "",
+  "personality": "brash, sunny, competitive; never walks if she can ride",
+  "expression": "a bright, cocky grin",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crossbow": {
+  "_sheet": {
+   "skill": "Crossbow",
+   "class": "Ranged",
+   "body": "athletic",
+   "archetype_family": "kuudere",
+   "twist": "cool sniper who names each bolt and writes it a short eulogy when it misses",
+   "clothing_family": "revealing",
+   "clothing_subtype": "cropped jerkin and bolt harness",
+   "furry": "none",
+   "work": "lore"
+  },
+  "name": "Orc crossbow sniper",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Crossbow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless high-collared slate-grey leather jerkin cropped above the midriff, a brown leather chest harness with bolt loops, a bare toned midriff, tight ochre leggings, brown thigh-high boots, a short hooded slate-grey cloak",
+  "gear": "a long horn-limbed crossbow and a quiver of bolts at her hip",
+  "colors": [
+   [
+    "slate grey",
+    "#5a6470"
+   ],
+   [
+    "ochre",
+    "#c48a2c"
+   ],
+   [
+    "brown",
+    "#5b3a24"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, quiet, meticulous; names each bolt and writes it a short eulogy when it misses",
+  "expression": "a narrow-eyed, focused frown",
+  "height_cm": 180,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "throwing": {
+  "_sheet": {
+   "skill": "Throwing",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "tomboy",
+   "twist": "boyish javelin hunter who goes after boar on foot with three javelins and a grin",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "athlete's tunic",
+   "furry": "none",
+   "work": "survival"
+  },
+  "name": "Orc javelin champion",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Throwing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted high-necked sleeveless navy athlete's tunic with orange trim, hugging her curves down to mid-thigh, a white laurel-embroidered sash across her chest, snug orange leggings, laced navy sandal boots",
+  "gear": "a bundle of short javelins in a quiver on her back",
+  "colors": [
+   [
+    "orange",
+    "#ef7d22"
+   ],
+   [
+    "navy",
+    "#1f2a4f"
+   ],
+   [
+    "white",
+    "#f4f4f0"
+   ]
+  ],
+  "persona": "",
+  "personality": "boyish, cocky, competitive; hunts the hard way",
+  "expression": "a cocky, boyish grin",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "firearm": {
+  "_sheet": {
+   "skill": "Firearm",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "delinquent",
+   "twist": "mutineer quartermaster who keeps a blunderbuss for \"negotiations\"",
+   "clothing_family": "armored",
+   "clothing_subtype": "boarding armor over clothes",
+   "furry": "none",
+   "work": "negotiation"
+  },
+  "name": "Orc blunderbuss quartermaster",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a battered steel cuirass buckled over a loose white shirt open at the throat, a peach sash, tight black breeches, tall cuffed boots, a battered bicorne",
+  "gear": "a brass-mouthed blunderbuss",
+  "colors": [
+   [
+    "boarding steel",
+    "#9aa2aa"
+   ],
+   [
+    "shirt white",
+    "#f4f2ee"
+   ],
+   [
+    "sash peach",
+    "#f7cfb0"
+   ]
+  ],
+  "persona": "",
+  "personality": "swaggering, crafty, loyal to her crew; settles disputes loudly",
+  "expression": "a crooked, tusky grin",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-ranged": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Ranged",
+   "body": "slender",
+   "archetype_family": "hot-blooded",
+   "twist": "whaler who once harpooned a sea serpent and has told the story every night since",
+   "clothing_family": "skintight",
+   "clothing_subtype": "oilskin bodysuit",
+   "furry": "none",
+   "work": "survival"
+  },
+  "name": "Orc whaler harpooneer",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight black oilskin bodysuit unbuttoned to the sternum, a sea-blue knit cap, a coiled rope belt, tall sea boots",
+  "gear": "a barbed whaling harpoon on a long coiled line",
+  "colors": [
+   [
+    "oilskin black",
+    "#1c1e22"
+   ],
+   [
+    "sea blue",
+    "#2a6a9a"
+   ],
+   [
+    "rope tan",
+    "#c8a878"
+   ]
+  ],
+  "persona": "",
+  "personality": "boisterous, bragging, brave; the louder the sea, the happier she is",
+  "expression": "a booming, open-mouthed grin",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fire-magic": {
+  "_sheet": {
+   "skill": "Fire",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "schemer",
+   "twist": "arsonist-for-hire who burns rival companies' supply depots and sends each one a sympathy note",
+   "clothing_family": "revealing",
+   "clothing_subtype": "plunging halter and slit sash skirt",
+   "furry": "none",
+   "work": "roguery"
+  },
+  "name": "Orc pyromancer",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Fire",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a scarlet halter top plunging to the sternum and edged in copper, a bare toned midriff, a charcoal sash skirt slit to the hip on one side, copper arm cuffs, charcoal thigh-high boots with copper heels",
+  "gear": "a glowing ember orb",
+  "colors": [
+   [
+    "scarlet",
+    "#d0231e"
+   ],
+   [
+    "charcoal",
+    "#2b2a2c"
+   ],
+   [
+    "copper",
+    "#b8692f"
+   ]
+  ],
+  "persona": "",
+  "personality": "scheming, smug, polite; ruins with good manners",
+  "expression": "a sultry, domineering smirk, eyes half-lidded",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "frost-magic": {
+  "_sheet": {
+   "skill": "Frost",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "strict disciplinarian",
+   "twist": "prim etiquette mistress who freezes anyone who chews with their mouth open",
+   "clothing_family": "skintight",
+   "clothing_subtype": "skin-tight buttoned governess dress",
+   "furry": "none",
+   "work": "tailoring"
+  },
+  "name": "Orc ice witch",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Frost",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight high-necked dusty-rose governess dress buttoned from throat to hem, a white lace collar and cuffs, white gloves, spectacles on a silver chain, white heeled boots",
+  "gear": "a ring of floating ice shards",
+  "colors": [
+   [
+    "dusty rose",
+    "#b97a80"
+   ],
+   [
+    "white",
+    "#f6f8fb"
+   ],
+   [
+    "silver",
+    "#b8c0c8"
+   ]
+  ],
+  "persona": "",
+  "personality": "prim, cold, exacting; corrects the company's table manners with frost",
+  "expression": "a prim, disapproving look down her nose, a faint hidden smile",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lightning-magic": {
+  "_sheet": {
+   "skill": "Lightning",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "gyaru",
+   "twist": "party-loving gyaru who secretly keeps meticulous weather journals",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "zigzag crop jacket over bandeau",
+   "furry": "none",
+   "work": "lore"
+  },
+  "name": "Orc storm witch",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Lightning",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a black sleeveless crop jacket with electric-yellow zigzag trim open over a black silk bandeau, a bare toned belly, short black breeches piped with yellow lightning, a teal belt slung low on her hips, black thigh-high stockings with yellow lightning patterns, black heeled boots",
+  "gear": "a storm-glass orb crackling with lightning",
+  "colors": [
+   [
+    "electric yellow",
+    "#f5e023"
+   ],
+   [
+    "teal",
+    "#1aa3a0"
+   ],
+   [
+    "black",
+    "#141414"
+   ]
+  ],
+  "persona": "",
+  "personality": "flashy, loud, party-loving; secretly keeps meticulous weather journals",
+  "expression": "a wild, toothy grin, eyes wide with mischief",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dark-magic": {
+  "_sheet": {
+   "skill": "Dark",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "yandere",
+   "twist": "marks her favorite comrade with a hex so no other death can claim him",
+   "clothing_family": "skintight",
+   "clothing_subtype": "corset bodysuit",
+   "furry": "none",
+   "work": "alchemy"
+  },
+  "name": "Orc dark reaper",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Dark",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a black leather corset bodysuit with a plunging neckline and cut-outs at the waist, silver buckles, a long black cloak lined in magenta and open at the front, black thigh-high heeled boots, black fingerless gloves",
+  "gear": "a scythe-bladed dark staff wreathed in magenta smoke",
+  "colors": [
+   [
+    "black",
+    "#121014"
+   ],
+   [
+    "magenta",
+    "#c0187a"
+   ],
+   [
+    "silver",
+    "#b8bcc4"
+   ]
+  ],
+  "persona": "",
+  "personality": "sweet-voiced, possessive, unsettling; guards her favorite the way a reaper guards a soul",
+  "expression": "a sweet, fixed smile under heavy-lidded eyes",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "elemental-magic": {
+  "_sheet": {
+   "skill": "Elemental",
+   "class": "Magic",
+   "body": "slender",
+   "archetype_family": "earnest hard worker",
+   "twist": "self-taught battle mage who drills all four elements every dawn until something catches fire",
+   "clothing_family": "skintight",
+   "clothing_subtype": "rune-branded jerkin",
+   "furry": "none",
+   "work": "smithing"
+  },
+  "name": "Orc rune battle-mage",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Elemental",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a laced sleeveless clay-brown leather jerkin branded with four element runes, skin-tight leather breeches, a slate sash, leather bracers, laced boots",
+  "gear": "rune-carved bracers spitting fire, water, stone and wind",
+  "colors": [
+   [
+    "clay",
+    "#a0603a"
+   ],
+   [
+    "rune cyan",
+    "#3ac8d8"
+   ],
+   [
+    "slate",
+    "#4a5058"
+   ]
+  ],
+  "persona": "",
+  "personality": "earnest, stubborn, tireless; proud of every scorch mark",
+  "expression": "a determined, sooty grin",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "blood-magic": {
+  "_sheet": {
+   "skill": "Blood",
+   "class": "Magic",
+   "body": "voluptuous",
+   "archetype_family": "stoic warrior",
+   "twist": "war-witch who carries her clan's blood in a horn and paints it on the warriors who will not come home",
+   "clothing_family": "skintight",
+   "clothing_subtype": "sigil-painted leather bodysuit",
+   "furry": "none",
+   "work": "doctor"
+  },
+  "name": "Orc blood-horn war-witch",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Blood",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight jade leather bodysuit painted with ritual-red handprints and sigils, a high open collar, long red gloves, a short black cape",
+  "gear": "a curved bone knife, her blood rising into red runes and spears",
+  "colors": [
+   [
+    "jade",
+    "#3a9e7a"
+   ],
+   [
+    "ritual red",
+    "#9a1220"
+   ],
+   [
+    "sigil black",
+    "#141214"
+   ]
+  ],
+  "persona": "",
+  "personality": "grave, steady, unflinching; knows who will fall",
+  "expression": "a calm, hard stare",
+  "height_cm": 179,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-magic": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "tsundere",
+   "twist": "insists her living tattoos are just decoration and blushes when they wave at people",
+   "clothing_family": "revealing",
+   "clothing_subtype": "crop top and tattoos",
+   "furry": "none",
+   "work": "artistry"
+  },
+  "name": "Orc living-tattoo witch",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a black leather crop top, a bare midriff and bare arms covered in glowing blue tattoos, low-slung black trousers with a studded belt, buckled boots",
+  "gear": "glowing tattoos that peel off her skin as ink beasts and blades",
+  "colors": [
+   [
+    "tattoo blue",
+    "#2a8ae0"
+   ],
+   [
+    "leather black",
+    "#18171a"
+   ],
+   [
+    "tusk white",
+    "#f0ebe0"
+   ]
+  ],
+  "persona": "",
+  "personality": "prickly, proud, easily flustered",
+  "expression": "a flustered scowl, cheeks dark",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fae": {
+  "_sheet": {
+   "skill": "Fae",
+   "class": "Spirit",
+   "body": "slender",
+   "archetype_family": "trickster",
+   "twist": "won a fae knight's sword in a riddle contest, and the fair folk keep coming back to win it back",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "gown",
+   "furry": "none",
+   "work": "roguery"
+  },
+  "name": "Orc toadstool fae-bargainer",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Fae",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted velvet-moss gown with long sleeves and a high neck, embroidered with silver mushrooms, a crown of red toadstools and moss, soft green slippers",
+  "gear": "a fae knight's glass sword and a ring of toadstools that springs up around foes",
+  "colors": [
+   [
+    "velvet moss",
+    "#46623a"
+   ],
+   [
+    "toadstool red",
+    "#c83a30"
+   ],
+   [
+    "fae silver",
+    "#d8dde6"
+   ]
+  ],
+  "persona": "",
+  "personality": "sly, merry, unafraid; never refuses a game",
+  "expression": "a sly, merry smile",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "holy": {
+  "_sheet": {
+   "skill": "Holy",
+   "class": "Spirit",
+   "body": "voluptuous",
+   "archetype_family": "tsundere",
+   "twist": "battle-priestess who heals you with a blinding flare, then denies she was worried",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "battle-priestess tabard",
+   "furry": "none",
+   "work": "doctor"
+  },
+  "name": "Orc battle priestess",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Holy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted midnight-blue-and-gold battle-priestess tabard over a fitted black long-sleeved gown, cinched by a gold belt, the skirt slit up one side to the thigh, midnight-blue stockings, black buckled boots",
+  "gear": "a gold-bound tome blazing with radiant light, a halo flaring behind her",
+  "colors": [
+   [
+    "black",
+    "#1b1a22"
+   ],
+   [
+    "midnight blue",
+    "#121a38"
+   ],
+   [
+    "gold",
+    "#d4af37"
+   ]
+  ],
+  "persona": "",
+  "personality": "prickly, devout, secretly soft-hearted; heals with a blinding flare, then denies she was worried",
+  "expression": "a flushed scowl, eyes turned away",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "spirit-nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Spirit",
+   "body": "voluptuous",
+   "archetype_family": "lusty",
+   "twist": "casts the spirit bones for every handsome recruit, and somehow the spirits always say he sleeps in her yurt tonight",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "bandeau and hide skirt",
+   "furry": "none",
+   "work": "nature"
+  },
+  "name": "Orc lusty bone-reader shaman",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a woven grass-and-bead bandeau top, a short hide skirt slit high and hung with boar-tusk charms, painted green spirit marks curling over her shoulders and hips, bare feet",
+  "gear": "a tusk-topped staff, a handful of carved spirit bones rattling in her fist, a glowing green spirit serpent coiling around her hips",
+  "colors": [
+   [
+    "grass gold",
+    "#c8b04a"
+   ],
+   [
+    "boar brown",
+    "#5a3a26"
+   ],
+   [
+    "spirit green",
+    "#4ad070"
+   ]
+  ],
+  "persona": "",
+  "personality": "earthy, bawdy, brazen; winks through every ritual and swears the spirits are never wrong",
+  "expression": "a slow, knowing grin and a wink, tusks bared",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "faith": {
+  "_sheet": {
+   "skill": "Faith",
+   "class": "Spirit",
+   "body": "slender",
+   "archetype_family": "sweetheart",
+   "twist": "carries her clan saint's bones into every fight and kisses the box for luck",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "pilgrim-knight's surcoat",
+   "furry": "none",
+   "work": "cooking"
+  },
+  "name": "Orc relic-bearer",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Faith",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless white surcoat with a red saint's sun belted over a fitted dark-red tunic, bare muscled arms with prayer cords tied round them, the relic box strapped across her back, sandals laced to the knee",
+  "gear": "a carved gold reliquary box on a strap and a short iron-shod staff",
+  "colors": [
+   [
+    "surcoat white",
+    "#f2efe6"
+   ],
+   [
+    "saint red",
+    "#a3262a"
+   ],
+   [
+    "reliquary gold",
+    "#d4ae4a"
+   ]
+  ],
+  "persona": "",
+  "personality": "sweet, devout, brave; trusts the saint more than the captain",
+  "expression": "a fierce, devoted grin",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "draconic": {
+  "_sheet": {
+   "skill": "Draconic",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "ojou-sama",
+   "twist": "chieftain's heir who claims a dragon chose her, and never lets anyone forget it",
+   "clothing_family": "skintight",
+   "clothing_subtype": "violet-scaled corset and leggings",
+   "furry": "none",
+   "work": "leadership"
+  },
+  "name": "Orc dragon-chosen heir",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Draconic",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "skin-tight violet-scaled leather leggings and a laced violet-scaled leather corset top, gold arm rings, a dragon-skull pauldron, tall black boots",
+  "gear": "a dragon-bone war fan that opens into wings of red flame",
+  "colors": [
+   [
+    "dragon violet",
+    "#7a3fb0"
+   ],
+   [
+    "chieftain gold",
+    "#d8a83a"
+   ],
+   [
+    "obsidian",
+    "#1b1a1d"
+   ]
+  ],
+  "persona": "",
+  "personality": "haughty, proud, fearless; demands the respect owed to dragons",
+  "expression": "a haughty smirk, tusks bared",
+  "height_cm": 179,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-companion": {
+  "_sheet": {
+   "skill": "Animal companion",
+   "class": "Spirit",
+   "body": "voluptuous",
+   "archetype_family": "dandere",
+   "twist": "taciturn beast-tamer who only chats with her tiger",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "high-collared leather jerkin",
+   "furry": "none",
+   "work": "animal-handling"
+  },
+  "name": "Orc beastmaster",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Animal companion",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted forest-green leather jerkin laced up the front to a high collar and hugging her bust and waist, long sleeves with leather cuffs, tight cream riding breeches, tall black boots trimmed with fur",
+  "gear": "nothing in her hands; a big striped tiger with a cream chest blaze at her side in every pose",
+  "colors": [
+   [
+    "forest green",
+    "#2f5a3a"
+   ],
+   [
+    "black",
+    "#1c1a1a"
+   ],
+   [
+    "cream",
+    "#efe6d2"
+   ]
+  ],
+  "persona": "",
+  "personality": "taciturn, gentle, awkward with people; a beast-tamer who only chats with her tiger",
+  "expression": "a quiet, guarded look, a faint smile only for her tiger",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-spirit": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "genki",
+   "twist": "booming drummer who calls the ancestors to every battle and dances with them",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open drummer's vest",
+   "furry": "none",
+   "work": "artistry"
+  },
+  "name": "Orc ancestor drummer",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short red leather vest open over a bound chest wrap, a bare midriff, loose drummer's trousers, bone beads, bare feet",
+  "gear": "a big war drum on a strap, ghostly orc ancestors rising to its beat",
+  "colors": [
+   [
+    "drum red",
+    "#c0302a"
+   ],
+   [
+    "drumskin",
+    "#e0c89a"
+   ],
+   [
+    "ancestor teal",
+    "#3ab0a0"
+   ]
+  ],
+  "persona": "",
+  "personality": "loud, joyful, tireless; the beat never stops",
+  "expression": "a huge, joyful grin, mid-shout",
+  "height_cm": 169,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "genki",
+   "twist": "beaming druid who sings the crops up overnight and pays the company in pumpkins when coin runs short",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "sash wraps",
+   "furry": "none",
+   "work": "nature"
+  },
+  "name": "Orc druid",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "long harvest-gold and leaf-green silk sashes wound around her bust and hips and knotted at one side with trailing tails, a bare toned midriff, wheat-sheaf armbands, a crown of gourd blossoms, bare feet",
+  "gear": "a trowel and a basket of flowers",
+  "colors": [
+   [
+    "leaf green",
+    "#5aa543"
+   ],
+   [
+    "harvest gold",
+    "#d9a43a"
+   ],
+   [
+    "pumpkin orange",
+    "#e57a28"
+   ]
+  ],
+  "persona": "",
+  "personality": "bubbly, beaming, generous; measures wealth in harvests",
+  "expression": "a big, beaming open-mouthed smile",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "athletics": {
+  "_sheet": {
+   "skill": "Athletics",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "earnest hard worker",
+   "twist": "swims every flooded ford first with the rope and laughs at the current",
+   "clothing_family": "skintight",
+   "clothing_subtype": "high-cut knit bodysuit",
+   "furry": "none",
+   "work": "athletics"
+  },
+  "name": "Orc river-swimmer",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Athletics",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight sleeveless turquoise knit bodysuit cut high at the thigh, cream cross-straps over her chest, charcoal leg wraps, barefoot",
+  "gear": "a long tow-rope and a river pole",
+  "colors": [
+   [
+    "turquoise",
+    "#30c0b8"
+   ],
+   [
+    "cream",
+    "#f2ead8"
+   ],
+   [
+    "charcoal",
+    "#2b2a2c"
+   ]
+  ],
+  "persona": "",
+  "personality": "earnest, tireless, fearless in the water",
+  "expression": "a bright, dripping grin",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "mining": {
+  "_sheet": {
+   "skill": "Mining",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "gruff grump",
+   "twist": "docks your pay for whistling in the tunnels and curses the mountain by name",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "foreman's oilskin coat",
+   "furry": "none",
+   "work": "mining"
+  },
+  "name": "Orc mine foreman",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Mining",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a heavy black oilskin foreman's coat worn open over a sleeveless rust-red leather work vest, heavy olive work trousers with knee pads, a wide-brimmed leather hat, iron-capped boots, a pay ledger at her belt",
+  "gear": "a pickaxe and a small pay ledger on her belt",
+  "colors": [
+   [
+    "oilskin black",
+    "#1e1e22"
+   ],
+   [
+    "rust",
+    "#a2482a"
+   ],
+   [
+    "olive",
+    "#6b6b2a"
+   ]
+  ],
+  "persona": "",
+  "personality": "gruff, grumpy, stingy, secretly proud of her crew; docks your pay for whistling in the tunnels and curses the mountain by name",
+  "expression": "a deep scowl, lips pursed",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "mining",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "cooking": {
+  "_sheet": {
+   "skill": "Cooking",
+   "class": "Work",
+   "body": "thick",
+   "archetype_family": "sweetheart",
+   "twist": "daydreamer cook who bakes love notes into the company's bread",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "baker's sleeveless shirt and breeches",
+   "furry": "none",
+   "work": "cooking"
+  },
+  "name": "Orc camp cook",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Cooking",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a flour-dusted sleeveless raspberry baker's shirt laced at the front, butter-yellow breeches tucked into soft boots, a short sacking apron tied at the hip, a mint cloth cap folded flat on her head",
+  "gear": "a big wooden rolling pin and a basket of fresh bread",
+  "colors": [
+   [
+    "raspberry",
+    "#a8235a"
+   ],
+   [
+    "mint",
+    "#a8e0c0"
+   ],
+   [
+    "butter yellow",
+    "#ecd27a"
+   ]
+  ],
+  "persona": "",
+  "personality": "sweet, dreamy, warm-hearted; a daydreamer cook who bakes love notes into the company's bread",
+  "expression": "a dreamy, soft smile, eyes gazing off",
+  "height_cm": 179,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crafting": {
+  "_sheet": {
+   "skill": "Crafting",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "genki",
+   "twist": "takes apart anything left unattended to 'improve' it",
+   "clothing_family": "revealing",
+   "clothing_subtype": "pocketed tinker's vest over bandeau",
+   "furry": "none",
+   "work": "crafting"
+  },
+  "name": "Orc tinkerer",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Crafting",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless tan leather tinker's vest covered in tool pockets, laced open to a deep V over a teal bandeau, a bare toned midriff, tight copper-riveted trousers with knee pads, a jeweller's loupe on a cord, copper-buckled boots",
+  "gear": "a tool belt and a hand drill",
+  "colors": [
+   [
+    "tan leather",
+    "#b08455"
+   ],
+   [
+    "copper",
+    "#b8692f"
+   ],
+   [
+    "teal",
+    "#1f8f8a"
+   ]
+  ],
+  "persona": "",
+  "personality": "excitable, inventive, restless; takes apart anything left unattended to \"improve\" it",
+  "expression": "an excited, wide grin",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "tailoring": {
+  "_sheet": {
+   "skill": "Tailoring",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "smug tease",
+   "twist": "sneers at your rags, then orders you a new coat from the capital on your own tab",
+   "clothing_family": "revealing",
+   "clothing_subtype": "low waistcoat over lace bra top",
+   "furry": "none",
+   "work": "tailoring"
+  },
+  "name": "Orc couturier",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Tailoring",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted dusty-rose tailor's waistcoat buttoned low over a black lace bra top, a bare toned midriff, high-waisted olive trousers, a tape measure around her neck, black heeled boots",
+  "gear": "silver shears and a pincushion on her wrist",
+  "colors": [
+   [
+    "dusty rose",
+    "#c98a95"
+   ],
+   [
+    "olive",
+    "#6b6b2a"
+   ],
+   [
+    "black lace",
+    "#1a1718"
+   ]
+  ],
+  "persona": "",
+  "personality": "haughty, vain, lavish; sneers at your rags, then orders you a new coat on your own tab",
+  "expression": "an arrogant, appraising look down her nose",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "survival": {
+  "_sheet": {
+   "skill": "Survival",
+   "class": "Work",
+   "body": "athletic",
+   "archetype_family": "airhead",
+   "twist": "cheerful castaway who survived two years on an island and still talks to the coconut she named",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "ragged",
+   "furry": "none",
+   "work": "survival"
+  },
+  "name": "Orc castaway",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Survival",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sun-faded torn sailor's shirt knotted under her bust, a bare midriff, frayed canvas cut-off shorts, a rope belt, a sand-colored bandana, bare feet",
+  "gear": "a fishing spear and a hatchet",
+  "colors": [
+   [
+    "sun-faded blue",
+    "#6a9ac0"
+   ],
+   [
+    "sand",
+    "#e0cca0"
+   ],
+   [
+    "coral",
+    "#e8705a"
+   ]
+  ],
+  "persona": "",
+  "personality": "sunny, scatterbrained, tough as old rope; can live off anything",
+  "expression": "a sunny, sun-squinting grin",
+  "height_cm": 181,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "artistry": {
+  "_sheet": {
+   "skill": "Artistry",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "gruff grump",
+   "twist": "sculptor who carves the company's heroes in marble and refuses to flatter a single one",
+   "clothing_family": "revealing",
+   "clothing_subtype": "one-shoulder shift",
+   "furry": "none",
+   "work": "artistry"
+  },
+  "name": "Orc marble sculptor",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Artistry",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a teal linen shift tied at one shoulder, baring the other, dusted with marble, a coral sash, the skirt slit to the hip, a short leather apron, gold bangles, sandals",
+  "gear": "a mallet and chisel and a half-carved marble bust",
+  "colors": [
+   [
+    "teal",
+    "#1d8f91"
+   ],
+   [
+    "gold",
+    "#d4af37"
+   ],
+   [
+    "coral",
+    "#ef7a63"
+   ]
+  ],
+  "persona": "",
+  "personality": "gruff, blunt, devoted to her craft; honest to the point of insult",
+  "expression": "a gruff squint, chisel raised",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "negotiation": {
+  "_sheet": {
+   "skill": "Negotiation",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "femme fatale",
+   "twist": "smuggler queen who seals every deal with a kiss on the cheek and a knife under the table",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open silk shirt and corset belt",
+   "furry": "none",
+   "work": "negotiation"
+  },
+  "name": "Orc smuggler queen",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Negotiation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a loose ivory silk shirt open to the sternum and knotted at the waist, a deep-emerald leather corset belt, tight black trousers, cuffed boots, gold hoop earrings and arm cuffs",
+  "gear": "a smuggler's ledger and a dagger tucked in her boot",
+  "colors": [
+   [
+    "deep emerald",
+    "#0f5c3e"
+   ],
+   [
+    "gold",
+    "#d4af37"
+   ],
+   [
+    "ivory",
+    "#f3ecd8"
+   ]
+  ],
+  "persona": "",
+  "personality": "charming, dangerous, generous to her crew; never bluffs",
+  "expression": "a sly, charming smile, one brow raised",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "leadership": {
+  "_sheet": {
+   "skill": "Leadership",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "stoic warrior",
+   "twist": "knows every fallen soldier's name, carves each on her banner pole",
+   "clothing_family": "military",
+   "clothing_subtype": "open sleeveless officer's coat",
+   "furry": "none",
+   "work": "leadership"
+  },
+  "name": "Orc war-chief",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Leadership",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless indigo officer's coat with bronze epaulettes worn open over a bound saffron chest wrap and her bare muscled arms, a black sash, black breeches, tall brown boots",
+  "gear": "a bronze-banded war horn and a tall banner pole carved with names, its saffron banner with a bronze clan sign streaming",
+  "colors": [
+   [
+    "indigo",
+    "#2e2a7a"
+   ],
+   [
+    "bronze",
+    "#a8763a"
+   ],
+   [
+    "saffron",
+    "#f4b400"
+   ]
+  ],
+  "persona": "",
+  "personality": "stoic, steady, quietly grieving; knows every fallen soldier's name and carves each on her banner pole",
+  "expression": "a steady, solemn gaze",
+  "height_cm": 180,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "intimidation": {
+  "_sheet": {
+   "skill": "Intimidation",
+   "class": "Work",
+   "body": "thick",
+   "archetype_family": "gentle giant",
+   "twist": "collects debts with a spiked flail, then slips the debtor's kids sweets on the way out",
+   "clothing_family": "skintight",
+   "clothing_subtype": "studded catsuit",
+   "furry": "none",
+   "work": "intimidation"
+  },
+  "name": "Orc enforcer",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Intimidation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight hot-pink leather catsuit studded with steel, laced up the front to the collarbone, a spiked steel shoulder plate on one shoulder, a violet studded belt slung low on her hips, heavy iron-capped violet boots",
+  "gear": "a spiked flail and a little cloth pouch of sweets on her belt",
+  "colors": [
+   [
+    "hot pink leather",
+    "#e0408a"
+   ],
+   [
+    "violet",
+    "#7a3fb0"
+   ],
+   [
+    "steel",
+    "#a9aeb3"
+   ]
+  ],
+  "persona": "",
+  "personality": "tough, scary, secretly soft; collects debts with a spiked flail, then slips the debtor's kids sweets on the way out",
+  "expression": "a looming, heavy-lidded stare",
+  "height_cm": 186,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lore": {
+  "_sheet": {
+   "skill": "Lore",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "chuunibyou",
+   "twist": "scholar sure she is a prophesied archmage",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open star coat over tied blouse",
+   "furry": "none",
+   "work": "lore"
+  },
+  "name": "Orc star-reader",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Lore",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a star-embroidered midnight-violet coat open at the waist over a parchment blouse tied above the navel, a violet split skirt slit to the thigh, violet thigh-high stockings, silver-buckled heeled boots",
+  "gear": "a crystal-tipped pointer and an unrolled star chart",
+  "colors": [
+   [
+    "midnight violet",
+    "#3a2a6e"
+   ],
+   [
+    "parchment",
+    "#e8d9b0"
+   ],
+   [
+    "star silver",
+    "#c8ccd8"
+   ]
+  ],
+  "persona": "",
+  "personality": "smug, theatrical, bookish; sure she is a prophesied archmage",
+  "expression": "a smug, superior smirk",
+  "height_cm": 180,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "smithing": {
+  "_sheet": {
+   "skill": "Smithing",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "onee-san",
+   "twist": "doting big sister who forges every new recruit a lucky charm",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "sleeveless smock with charm-chain belt",
+   "furry": "none",
+   "work": "smithing"
+  },
+  "name": "Orc blacksmith",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Smithing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless woad-blue linen smock belted with a chain of little verdigris copper charms, a split leather apron-skirt, bare muscled arms smudged with soot, leather gauntlets, heavy boots",
+  "gear": "a forge hammer and tongs",
+  "colors": [
+   [
+    "woad blue",
+    "#3a5a8a"
+   ],
+   [
+    "verdigris",
+    "#4a9a8a"
+   ],
+   [
+    "leather brown",
+    "#6b4428"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, doting, teasing; a big sister who forges every new recruit a lucky charm",
+  "expression": "a warm, doting smile",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "roguery": {
+  "_sheet": {
+   "skill": "Roguery",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "mysterious",
+   "twist": "phantom thief nobody has seen unmasked, who leaves a carved tusk charm where each prize was",
+   "clothing_family": "skintight",
+   "clothing_subtype": "hooded bodysuit and tusk mask",
+   "furry": "none",
+   "work": "roguery"
+  },
+  "name": "Orc phantom thief",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Roguery",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted midnight-green bodysuit from neck to ankle with copper buckles, a hood up over her hair, a bone-white tusk mask, straps around both thighs, soft boots, a short cape",
+  "gear": "a pair of stilettos and a fat stolen purse",
+  "colors": [
+   [
+    "midnight green",
+    "#1c3a32"
+   ],
+   [
+    "bone mask",
+    "#ece6d8"
+   ],
+   [
+    "copper",
+    "#b8733a"
+   ]
+  ],
+  "persona": "",
+  "personality": "silent, theatrical, elusive; known only by her calling card",
+  "expression": "a sly, crooked grin",
+  "height_cm": 179,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-handling": {
+  "_sheet": {
+   "skill": "Animal Handling",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "genki",
+   "twist": "cheerful drover who rides the bull at every village fair and has never been thrown",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "open vest, bandeau and chaps",
+   "furry": "none",
+   "work": "animal-handling"
+  },
+  "name": "Orc highland drover",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Animal Handling",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a cropped sleeveless rawhide vest open over a turquoise bandeau, a bare soft midriff, fringed suede chaps over short hide breeches, a wide-brimmed felt hat, spurred boots",
+  "gear": "a herding crook and a feed bucket",
+  "colors": [
+   [
+    "saddle tan",
+    "#a87a4a"
+   ],
+   [
+    "turquoise",
+    "#2a9a9a"
+   ],
+   [
+    "wool cream",
+    "#ede4cc"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, loud, fearless; first to the fair, last to leave",
+  "expression": "a big open laugh",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "doctor": {
+  "_sheet": {
+   "skill": "Doctor",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "airhead",
+   "twist": "dreamy field nurse who forgets everyone's name but never a single wound she has stitched",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "nurse",
+   "furry": "none",
+   "work": "doctor"
+  },
+  "name": "Orc field nurse",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Doctor",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a tight amethyst field-nurse dress buttoned down the front, snug over her bust and hips and ending at the knee, a white apron with a red cross, a white linen coif, white stockings, low white buckled shoes",
+  "gear": "a satchel of bandages and herb tinctures",
+  "colors": [
+   [
+    "amethyst",
+    "#8a4fbf"
+   ],
+   [
+    "white",
+    "#f6f6f2"
+   ],
+   [
+    "cross red",
+    "#c8262c"
+   ]
+  ],
+  "persona": "",
+  "personality": "dreamy, sunny, unshakable; steady hands, empty head",
+  "expression": "a vacant, sunny smile, head tilted",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "alchemy": {
+  "_sheet": {
+   "skill": "Alchemy",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "klutz",
+   "twist": "flustered alchemist who labels nothing, then lectures for an hour on which vial is which",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open smock-coat over corset",
+   "furry": "none",
+   "work": "alchemy"
+  },
+  "name": "Orc alchemist",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Alchemy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long white alchemist's smock-coat stained with reagents, worn open and slipping off one shoulder, a violet corset top, a high-waisted violet skirt slit to the thigh, acid-green thigh-high stockings, white heeled boots",
+  "gear": "a bandolier of bubbling vials",
+  "colors": [
+   [
+    "smock white",
+    "#f4f4f0"
+   ],
+   [
+    "acid green",
+    "#8fdc2a"
+   ],
+   [
+    "violet",
+    "#7a4bc2"
+   ]
+  ],
+  "persona": "",
+  "personality": "flustered, brilliant, disorganized; knows every vial by smell",
+  "expression": "a reserved sidelong glance, a faint flush on her cheekbones",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ }
+}

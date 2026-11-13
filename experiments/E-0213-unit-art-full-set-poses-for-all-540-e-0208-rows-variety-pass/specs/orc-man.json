@@ -1,0 +1,2841 @@
+{
+ "two-handed-heavy": {
+  "_sheet": {
+   "skill": "Two-handed heavy",
+   "class": "Melee",
+   "body": "bara",
+   "archetype_family": "wild barbarian",
+   "twist": "clan champion who wrestles a bear every spring to keep his title, and has lost exactly once",
+   "clothing_family": "armored",
+   "clothing_subtype": "barbarian fur and plate",
+   "furry": "none",
+   "work": "athletics"
+  },
+  "name": "Orc clan champion",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Two-handed heavy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants with a subtle bulge at the crotch, iron greaves and heavy boots",
+  "gear": "a huge cleaver-bladed great-falchion",
+  "colors": [
+   [
+    "bone white",
+    "#ece4d0"
+   ],
+   [
+    "war-paint blue",
+    "#2a4a9a"
+   ],
+   [
+    "black",
+    "#18181a"
+   ]
+  ],
+  "persona": "",
+  "personality": "boisterous, loud, proud, competitive",
+  "expression": "a fierce, boastful grin, chin raised",
+  "height_cm": 194,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "two-handed-graceful": {
+  "_sheet": {
+   "skill": "Two-handed graceful",
+   "class": "Melee",
+   "body": "hunk",
+   "archetype_family": "gentleman",
+   "twist": "glaive master who pays his opponent's physician, win or lose",
+   "clothing_family": "armored",
+   "clothing_subtype": "sleeveless knee-length mail coat",
+   "furry": "none",
+   "work": "doctor"
+  },
+  "name": "Orc glaive master",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Two-handed graceful",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless coat of fine riveted mail to the knee, split for movement, over a black silk under-robe, a white silk waist sash, steel arm guards, fitted black hakama with a subtle bulge at the crotch, armoured shin guards",
+  "gear": "a long, elegant glaive with a curved blade and a white tassel, spun with finesse",
+  "colors": [
+   [
+    "mail steel",
+    "#9aa0a8"
+   ],
+   [
+    "silk black",
+    "#141418"
+   ],
+   [
+    "sash white",
+    "#f0eee6"
+   ]
+  ],
+  "persona": "",
+  "personality": "courteous, calm, precise; generous to the fallen",
+  "expression": "a calm, courteous half-smile",
+  "height_cm": 188,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "polearm": {
+  "_sheet": {
+   "skill": "Polearm",
+   "class": "Melee",
+   "body": "bara",
+   "archetype_family": "stoic warrior",
+   "twist": "duty-bound veteran who holds the line long after the order to fall back",
+   "clothing_family": "armored",
+   "clothing_subtype": "brigandine",
+   "furry": "none",
+   "work": "leadership"
+  },
+  "name": "Orc halberd marshal",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Polearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a navy tabard with an ochre stripe over a riveted iron brigandine fitted tight to his huge chest, mail sleeves to the wrist, iron pauldrons and gauntlets, a wide ochre belt, tight dark leather breeches with a subtle bulge at the crotch, iron greaves over heavy boots",
+  "gear": "a long halberd with an axe blade, a top spike and a back hook",
+  "colors": [
+   [
+    "navy",
+    "#1c2248"
+   ],
+   [
+    "gunmetal iron",
+    "#565b61"
+   ],
+   [
+    "ochre",
+    "#cd8f23"
+   ]
+  ],
+  "persona": "",
+  "personality": "steadfast, dutiful, unshakeable, holds the line long after the order to fall back",
+  "expression": "a grim, unshakeable stare, jaw set",
+  "height_cm": 195,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "weapon-and-shield": {
+  "_sheet": {
+   "skill": "Weapon and shield",
+   "class": "Melee",
+   "body": "bear",
+   "archetype_family": "gentle giant",
+   "twist": "self-doubting gentle tank who steps in front of every blow anyway",
+   "clothing_family": "armored",
+   "clothing_subtype": "banded splint over gambeson",
+   "furry": "none",
+   "work": "cooking"
+  },
+  "name": "Orc shield guardian",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Weapon and shield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "banded iron splint armour over a quilted forest-green gambeson, bronze shoulder bosses, bronze bracers on his hairy forearms, bronze greaves, fitted forest-green leather breeches with a subtle bulge at the crotch, forest-green boots",
+  "gear": "a flanged mace and a huge bronze-bossed round shield",
+  "colors": [
+   [
+    "bronze",
+    "#a8742f"
+   ],
+   [
+    "forest green",
+    "#2f5a3a"
+   ],
+   [
+    "cream",
+    "#efe6cf"
+   ]
+  ],
+  "persona": "",
+  "personality": "gentle, anxious, self-doubting, steps in front of every blow anyway",
+  "expression": "a worried, determined frown, brows knitted",
+  "height_cm": 199,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dual-wield": {
+  "_sheet": {
+   "skill": "Dual wield",
+   "class": "Melee",
+   "body": "hunk",
+   "archetype_family": "bad boy",
+   "twist": "deserter axe-man with a price on his head, who signs every wanted poster he finds",
+   "clothing_family": "revealing",
+   "clothing_subtype": "cropped open vest",
+   "furry": "none",
+   "work": "roguery"
+  },
+  "name": "Orc wanted axe-man",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Dual wield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a cropped sleeveless olive vest hanging open over his cut abs, iron-studded black leather bracers, a low-slung black belt with a red-enamelled buckle, tight black leather pants with a subtle bulge at the crotch, black boots",
+  "gear": "twin red-handled hand axes",
+  "colors": [
+   [
+    "olive",
+    "#6b6b2f"
+   ],
+   [
+    "black",
+    "#18181a"
+   ],
+   [
+    "red",
+    "#c41e3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cocky, flirty, rule-breaking; collects his own wanted posters",
+  "expression": "a cocky, flirty smirk, one eyebrow raised",
+  "height_cm": 188,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "single-weapon": {
+  "_sheet": {
+   "skill": "Single weapon",
+   "class": "Melee",
+   "body": "hunk",
+   "archetype_family": "aloof prince",
+   "twist": "chieftain's heir sent south to learn manners, who learned them better than the southerners and despises them for it",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "pinked leather jerkin with ruff",
+   "furry": "none",
+   "work": "negotiation"
+  },
+  "name": "Orc exiled prince",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Single weapon",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted teal leather jerkin pinked all over in a punched pattern, buttoned to the throat, a stiff white ruff, a wine-red silk sash, white gloves, slim teal hose with a subtle bulge at the crotch, polished shoes with gold buckles",
+  "gear": "a curved dueling sabre with a silver guard",
+  "colors": [
+   [
+    "teal leather",
+    "#097573"
+   ],
+   [
+    "wine red",
+    "#7a1f2b"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "persona": "",
+  "personality": "aloof, proud, disdainful; perfect manners, cold contempt",
+  "expression": "a cool, aloof look down his nose, one brow raised",
+  "height_cm": 195,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unarmed": {
+  "_sheet": {
+   "skill": "Unarmed",
+   "class": "Melee",
+   "body": "bara",
+   "archetype_family": "stoic warrior",
+   "twist": "pilgrim fighter walking every road on the continent barefoot, who fights whoever blocks the road",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "pilgrim's hip wrap and bedroll",
+   "furry": "none",
+   "work": "survival"
+  },
+  "name": "Orc barefoot pilgrim",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Unarmed",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short dusty-white hip wrap tied with rope over snug shorts with a subtle bulge at the crotch, a rolled bedroll strapped across his bare chest, a pilgrim's gourd at his hip, a prayer cord round one wrist, white wraps on his fists, bare calloused feet",
+  "gear": "bare fists in taped wraps",
+  "colors": [
+   [
+    "road dust",
+    "#c9b48a"
+   ],
+   [
+    "rope tan",
+    "#a07a4a"
+   ],
+   [
+    "white wraps",
+    "#f2efe8"
+   ]
+  ],
+  "persona": "",
+  "personality": "silent, disciplined, humble; walks barefoot everywhere",
+  "expression": "a calm, kind look, a small reassuring smile",
+  "height_cm": 195,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "beast-form": {
+  "_sheet": {
+   "skill": "Beast form",
+   "class": "Melee",
+   "body": "hunk",
+   "archetype_family": "hot-blooded hero",
+   "twist": "hothead who swears he has the beast under control, every single time",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "ragged",
+   "furry": "none",
+   "work": "intimidation"
+  },
+  "name": "Orc boar-blood berserker",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Beast form",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "his trousers already shredded to ragged shorts by the change with a subtle bulge at the crotch, a wide black studded gladiator belt, one bronze arm guard, swirling blue woad war paint on his bare chest, barefoot",
+  "gear": "no weapon: bare fists",
+  "colors": [
+   [
+    "woad blue",
+    "#2f5fa8"
+   ],
+   [
+    "black",
+    "#18181a"
+   ],
+   [
+    "bronze",
+    "#8c6a2e"
+   ]
+  ],
+  "persona": "",
+  "personality": "hotheaded, proud, loud, reckless; swears he is in control",
+  "expression": "a furious, tusk-baring roar, eyes blazing red",
+  "height_cm": 193,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  },
+  "transform": "a hulking boar-beast: a massive bara build under coarse black bristle, a black boar mane down the spine, long curved ivory tusks, heavy black bone talons, the blue woad war paint still swirling on his chest, eyes blazing red"
+ },
+ "unorthodox-melee": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Melee",
+   "body": "musclegut",
+   "archetype_family": "jaded cynic",
+   "twist": "freed galley slave who kept his oar and swings it at slavers for free",
+   "clothing_family": "skintight",
+   "clothing_subtype": "tight leathers",
+   "furry": "none",
+   "work": "crafting"
+  },
+  "name": "Orc galley oarsman",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skintight sleeveless oiled-leather rower's jerkin laced shut over his broad chest and belly, skintight leather breeches with a subtle bulge at the crotch, a broken iron shackle on one wrist, bare feet",
+  "gear": "a long iron-shod galley oar swung in wide sweeps",
+  "colors": [
+   [
+    "oar wood",
+    "#8a6a42"
+   ],
+   [
+    "chain iron",
+    "#50545a"
+   ],
+   [
+    "sea blue",
+    "#2a5a7a"
+   ]
+  ],
+  "persona": "",
+  "personality": "gruff, bitter, dry; quietly decent",
+  "expression": "a dry, unimpressed scowl",
+  "height_cm": 189,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "bow": {
+  "_sheet": {
+   "skill": "Bow",
+   "class": "Ranged",
+   "body": "lean",
+   "archetype_family": "bishop cynic",
+   "twist": "bitter town-hating hunter who mocks rookies' aim, then fletches their arrows",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "caped hunting coat",
+   "furry": "none",
+   "work": "crafting"
+  },
+  "name": "Orc longbow ranger",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Bow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted reed-olive wool hunting coat buttoned to the collar with a short shoulder cape, a white feather in the cap, a tan suede bracer, fitted tan suede leggings with a subtle bulge at the crotch, soft knee-high boots",
+  "gear": "a tall horn longbow",
+  "colors": [
+   [
+    "reed olive",
+    "#5b5e3a"
+   ],
+   [
+    "tan suede",
+    "#b89a72"
+   ],
+   [
+    "feather white",
+    "#f1efe9"
+   ]
+  ],
+  "persona": "",
+  "personality": "bitter, sardonic, hates towns, mocks rookies' aim, then fletches their arrows",
+  "expression": "a broody, focused squint, a faint lopsided smirk",
+  "height_cm": 185,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crossbow": {
+  "_sheet": {
+   "skill": "Crossbow",
+   "class": "Ranged",
+   "body": "bara",
+   "archetype_family": "bad boy",
+   "twist": "winds his arbalest one-handed to show off and still loses the bet",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open leather jerkin",
+   "furry": "none",
+   "work": "roguery"
+  },
+  "name": "Orc siege arbalester",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Crossbow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a subtle bulge at the crotch, heavy boots",
+  "gear": "a huge steel siege arbalest with a crank windlass",
+  "colors": [
+   [
+    "siege olive",
+    "#4e5a2e"
+   ],
+   [
+    "gauntlet iron",
+    "#5c6066"
+   ],
+   [
+    "brass button",
+    "#c09a40"
+   ]
+  ],
+  "persona": "",
+  "personality": "brash, cocky, competitive; a good-humoured loser",
+  "expression": "a brash, tusky grin",
+  "height_cm": 193,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "throwing": {
+  "_sheet": {
+   "skill": "Throwing",
+   "class": "Ranged",
+   "body": "bara",
+   "archetype_family": "earnest rookie",
+   "twist": "eager rookie axe-thrower out to out-throw the veterans",
+   "clothing_family": "skintight",
+   "clothing_subtype": "wrapped fighting tunic",
+   "furry": "none",
+   "work": "athletics"
+  },
+  "name": "Orc axe slinger",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Throwing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skintight sleeveless linen fighting tunic wrapped and tied across his huge pecs, a brick-red sash, a bandolier of throwing axes slung across his chest, leather bracers, tight teal breeches with a subtle bulge at the crotch, wrapped shins and sturdy boots",
+  "gear": "a bandolier of throwing axes",
+  "colors": [
+   [
+    "linen white",
+    "#ede2d0"
+   ],
+   [
+    "teal",
+    "#077372"
+   ],
+   [
+    "brick red",
+    "#a04e2c"
+   ]
+  ],
+  "persona": "",
+  "personality": "eager, earnest, restless, out to out-throw the veterans",
+  "expression": "a bright, eager, tusk-baring grin",
+  "height_cm": 188,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "firearm": {
+  "_sheet": {
+   "skill": "Firearm",
+   "class": "Ranged",
+   "body": "hunk",
+   "archetype_family": "sly rogue",
+   "twist": "boisterous corsair who names every blunderbuss shot after an ex",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "pistol harness and cut-off pantaloons",
+   "furry": "none",
+   "work": "artistry"
+  },
+  "name": "Orc blunderbuss corsair",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested under a crossed leather pistol harness holding three brace of pistols, loose white sailor's pantaloons cut off at the knee with a subtle bulge at the crotch, a red headscarf, gold hoop earrings, barefoot",
+  "gear": "a brass blunderbuss and a brace of pistols in his sash",
+  "colors": [
+   [
+    "corsair red",
+    "#b82830"
+   ],
+   [
+    "sea teal",
+    "#1e6a72"
+   ],
+   [
+    "pistol brass",
+    "#b89040"
+   ]
+  ],
+  "persona": "",
+  "personality": "boisterous, flirty, cheerful, unreliable",
+  "expression": "a roguish, tusky wink",
+  "height_cm": 181,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-ranged": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Ranged",
+   "body": "bara",
+   "archetype_family": "innocent sweetheart",
+   "twist": "gentle beekeeper who hurls his hives at bullies and sings to the bees afterwards to calm them",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "snug beekeeper's smock",
+   "furry": "none",
+   "work": "animal-handling"
+  },
+  "name": "Orc beekeeper",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a snug honey-yellow beekeeper's smock buttoned over his huge chest and arms, a veiled hat pushed back off his face, thick gloves, tight brown trousers with a subtle bulge at the crotch, boots",
+  "gear": "clay beehives hurled like grenades, angry swarms bursting out",
+  "colors": [
+   [
+    "honey",
+    "#e8b030"
+   ],
+   [
+    "smock cream",
+    "#f0e6c8"
+   ],
+   [
+    "hive brown",
+    "#7a5428"
+   ]
+  ],
+  "persona": "",
+  "personality": "gentle, shy, sweet; fierce about his bees",
+  "expression": "a shy, sweet smile",
+  "height_cm": 188,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fire-magic": {
+  "_sheet": {
+   "skill": "Fire",
+   "class": "Magic",
+   "body": "musclegut",
+   "archetype_family": "genki",
+   "twist": "jolly fire-mage who lights the cook fires, the forge and the lamps every morning, whistling, and calls it the best job in the world",
+   "clothing_family": "revealing",
+   "clothing_subtype": "robe open off the shoulders",
+   "furry": "none",
+   "work": "smithing"
+  },
+  "name": "Orc hearth mage",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Fire",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an open sleeveless ember-orange robe slipping off his shoulders over his hairy chest and gut, a soot-black belt with a brass buckle slung under the belly, tight soot-black leather pants with a subtle bulge at the crotch, brass-capped boots",
+  "gear": "a brass brazier staff with live coals",
+  "colors": [
+   [
+    "ember orange",
+    "#e8641c"
+   ],
+   [
+    "soot black",
+    "#1d1b1a"
+   ],
+   [
+    "brass",
+    "#b88a3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, loud, hearty; eager to help",
+  "expression": "a huge, hearty laugh, one eye winking",
+  "height_cm": 184,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "frost-magic": {
+  "_sheet": {
+   "skill": "Frost",
+   "class": "Magic",
+   "body": "bara",
+   "archetype_family": "loyal retainer",
+   "twist": "frost-guard still keeping watch over his dead chieftain's barrow",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "fur mantle over winter tunic",
+   "furry": "none",
+   "work": "survival"
+  },
+  "name": "Orc frost-guard",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Frost",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a big white fur mantle closed at the throat with an iron clasp over a high-necked quilted ice-blue winter tunic buttoned to the throat over his huge chest, slate-grey bracers, thick slate-grey wool trousers with a subtle bulge at the crotch, frost-rimed fur boots",
+  "gear": "a rune-carved bone staff crusted with ice",
+  "colors": [
+   [
+    "ice blue",
+    "#8cc6e0"
+   ],
+   [
+    "snow white",
+    "#f4f7fa"
+   ],
+   [
+    "slate grey",
+    "#59636e"
+   ]
+  ],
+  "persona": "",
+  "personality": "loyal, steadfast, solemn, still guards his dead chieftain's barrow",
+  "expression": "a solemn, steady, unblinking stare",
+  "height_cm": 196,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lightning-magic": {
+  "_sheet": {
+   "skill": "Lightning",
+   "class": "Magic",
+   "body": "bara",
+   "archetype_family": "hot-blooded hero",
+   "twist": "storm-caller sworn to avenge his burned village, who shouts the warlord's name with every bolt",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "lightning scars and layered war-kilt",
+   "furry": "none",
+   "work": "intimidation"
+  },
+  "name": "Orc storm brawler",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Lightning",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested, branching lightning scars across his chest and arms, a violet war-kilt of layered leather over snug shorts with a subtle bulge at the crotch, a single violet arm guard, a black storm cloak lined in electric yellow thrown back, steel-capped boots",
+  "gear": "an iron rod bound in copper rune bands, crackling with sparks",
+  "colors": [
+   [
+    "electric yellow",
+    "#f4e12a"
+   ],
+   [
+    "violet",
+    "#7a3fb0"
+   ],
+   [
+    "black",
+    "#121216"
+   ]
+  ],
+  "persona": "",
+  "personality": "hotheaded, fiery, driven, loud",
+  "expression": "a fierce, impatient snarl, teeth bared",
+  "height_cm": 192,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dark-magic": {
+  "_sheet": {
+   "skill": "Dark",
+   "class": "Magic",
+   "body": "hunk",
+   "archetype_family": "bishop cynic",
+   "twist": "gutter hexer who curses anyone who looks down on him, and keeps a list",
+   "clothing_family": "skintight",
+   "clothing_subtype": "patchwork leathers and hooded capelet",
+   "furry": "none",
+   "work": "alchemy"
+  },
+  "name": "Orc gutter hexer",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Dark",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skintight tunic and leggings stitched from mismatched dark leather patches, a patched hooded capelet hung with bone hex charms, fingerless black gloves, a subtle bulge at the crotch, scuffed black boots",
+  "gear": "a bone hex wand strung with charms",
+  "colors": [
+   [
+    "black silk",
+    "#141416"
+   ],
+   [
+    "blood orange",
+    "#c2501e"
+   ],
+   [
+    "bone",
+    "#e3d9c3"
+   ]
+  ],
+  "persona": "",
+  "personality": "cynical, sly, petty; keeps score",
+  "expression": "a sly, crooked, sidelong grin",
+  "height_cm": 188,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "elemental-magic": {
+  "_sheet": {
+   "skill": "Elemental",
+   "class": "Magic",
+   "body": "hunk",
+   "archetype_family": "cool guy",
+   "twist": "calm war-mage who weaves all four elements without ever raising his voice",
+   "clothing_family": "skintight",
+   "clothing_subtype": "rune leathers",
+   "furry": "none",
+   "work": "lore"
+  },
+  "name": "Orc four-rune warmage",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Elemental",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "skintight black rune-traced leathers over his broad muscled chest and arms, the runes glowing in four colours, skintight leggings with a subtle bulge at the crotch, wrapped boots",
+  "gear": "bare hands weaving fire, frost and lightning into one spiral",
+  "colors": [
+   [
+    "rune black",
+    "#1c1c22"
+   ],
+   [
+    "frost blue",
+    "#6a9ad0"
+   ],
+   [
+    "ember",
+    "#e0602a"
+   ]
+  ],
+  "persona": "",
+  "personality": "calm, unhurried, dry; never breaks a sweat",
+  "expression": "a cool, lazy half-smile",
+  "height_cm": 189,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "blood-magic": {
+  "_sheet": {
+   "skill": "Blood",
+   "class": "Magic",
+   "body": "bara",
+   "archetype_family": "bishop cynic",
+   "twist": "blood-mage who bleeds to save the company every fight, sure none of them would do the same for him",
+   "clothing_family": "skintight",
+   "clothing_subtype": "bandage-wrap second skin",
+   "furry": "none",
+   "work": "doctor"
+  },
+  "name": "Orc blood-pact warlock",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Blood",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "his torso and arms bound skintight in layers of red-stained linen bandage wraps like a second skin, skintight black leggings with a subtle bulge at the crotch, a short dark hooded capelet, black boots",
+  "gear": "a curved bone knife, his own blood pulled into a hovering crimson glaive",
+  "colors": [
+   [
+    "dried blood",
+    "#5a1418"
+   ],
+   [
+    "vial red",
+    "#c01828"
+   ],
+   [
+    "bandage white",
+    "#ece6da"
+   ]
+  ],
+  "persona": "",
+  "personality": "sarcastic, sour, self-reliant; secretly protective",
+  "expression": "a sour, sarcastic sneer",
+  "height_cm": 196,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-magic": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Magic",
+   "body": "musclegut",
+   "archetype_family": "showman",
+   "twist": "throat-singer whose low drone cracks stone and makes the whole camp weep",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted deel coat",
+   "furry": "none",
+   "work": "artistry"
+  },
+  "name": "Orc throat-singer",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted embroidered crimson deel coat crossed and belted tight over his broad chest and belly, a silver-studded belt, tight dark trousers with a subtle bulge at the crotch, upturned felt boots",
+  "gear": "music magic: his deep throat-song, rippling rings of force that crack the ground",
+  "colors": [
+   [
+    "deel crimson",
+    "#9a2030"
+   ],
+   [
+    "silver stud",
+    "#c0c4c8"
+   ],
+   [
+    "steppe blue",
+    "#2a6aa0"
+   ]
+  ],
+  "persona": "",
+  "personality": "proud, dramatic, soulful; a show-off",
+  "expression": "a proud, booming open-mouthed song",
+  "height_cm": 188,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fae": {
+  "_sheet": {
+   "skill": "Fae",
+   "class": "Spirit",
+   "body": "hunk",
+   "archetype_family": "golden himbo",
+   "twist": "the fae queen fell for him and he hasn't noticed yet",
+   "clothing_family": "revealing",
+   "clothing_subtype": "living vine wrap over bare chest",
+   "furry": "none",
+   "work": "nature"
+  },
+  "name": "Orc fae-smitten woodsman",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Fae",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "fae vines and flowers twined round his bare green chest and arms like a living shirt, a fae flower wreath on his head, tight green breeches with a subtle bulge at the crotch, a silver ribbon favour tied on his bicep, soft boots",
+  "gear": "a woodcutter's axe glittering with fae glamour, petals and fae lights swirling round him",
+  "colors": [
+   [
+    "fae pink",
+    "#e890b8"
+   ],
+   [
+    "wreath green",
+    "#5aa04a"
+   ],
+   [
+    "favour silver",
+    "#c8ccd4"
+   ]
+  ],
+  "persona": "",
+  "personality": "sunny, oblivious, kind, strong as an ox",
+  "expression": "a big, sunny, oblivious grin",
+  "height_cm": 192,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "holy": {
+  "_sheet": {
+   "skill": "Holy",
+   "class": "Spirit",
+   "body": "bara",
+   "archetype_family": "zealot",
+   "twist": "high priest who blesses the company's weapons by holding each one in sacred flame with his bare hands",
+   "clothing_family": "revealing",
+   "clothing_subtype": "vestments open to the navel",
+   "furry": "none",
+   "work": "lore"
+  },
+  "name": "Orc high priest",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Holy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "white silk vestments slit open from collar to navel over his chest, a royal-purple stole embroidered in gold, gold arm cuffs, a gold-chained belt, fitted white trousers with a subtle bulge at the crotch, gold-laced sandals",
+  "gear": "a gold censer pouring radiant holy light, a halo of sunfire round his raised hand",
+  "colors": [
+   [
+    "white",
+    "#f6f4ee"
+   ],
+   [
+    "gold",
+    "#d4a83a"
+   ],
+   [
+    "royal purple",
+    "#5b2c83"
+   ]
+  ],
+  "persona": "",
+  "personality": "devout, fervent, serene; unafraid of flame",
+  "expression": "a serene, gently teasing smile, eyes half-lidded",
+  "height_cm": 193,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "spirit-nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Spirit",
+   "body": "bara",
+   "archetype_family": "wild barbarian",
+   "twist": "charges into battle beside a spirit wolf only he can see, and races it to the enemy line",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "hide loincloth and antler mantle",
+   "furry": "none",
+   "work": "nature"
+  },
+  "name": "Orc wolf-spirit shaman",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested under a shaggy hide mantle hung with antler tines, a hide loincloth over snug shorts with a subtle bulge at the crotch, ochre stripes on his arms, bone anklets, barefoot",
+  "gear": "an antler-tipped totem spear, a glowing teal spirit wolf loping beside him",
+  "colors": [
+   [
+    "hide brown",
+    "#7a5232"
+   ],
+   [
+    "ochre stripe",
+    "#d0902a"
+   ],
+   [
+    "spirit teal",
+    "#3ac0a0"
+   ]
+  ],
+  "persona": "",
+  "personality": "wild, loud, earthy, superstitious",
+  "expression": "a wild, tusky battle grin",
+  "height_cm": 196,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "faith": {
+  "_sheet": {
+   "skill": "Faith",
+   "class": "Spirit",
+   "body": "mature",
+   "archetype_family": "stoic warrior",
+   "twist": "old chieftain-priest who has never missed a dawn prayer, not even mid-siege",
+   "clothing_family": "armored",
+   "clothing_subtype": "sleeveless mail shirt",
+   "furry": "none",
+   "work": "leadership"
+  },
+  "name": "Orc chieftain-priest",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Faith",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless mail shirt belted tight over his broad chest, grey ash prayer-marks painted on his bare arms, an indigo stole embroidered with bone-white clan sigils, leather breeches, sandals",
+  "gear": "a heavy ancestor-carved war staff, ash prayers smoking off his arms",
+  "colors": [
+   [
+    "mail grey",
+    "#7a8070"
+   ],
+   [
+    "indigo",
+    "#253264"
+   ],
+   [
+    "bone white",
+    "#f6d1c8"
+   ]
+  ],
+  "persona": "",
+  "personality": "grave, wise, unshakable, dryly kind",
+  "expression": "a grave, steady gaze",
+  "height_cm": 187,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "draconic": {
+  "_sheet": {
+   "skill": "Draconic",
+   "class": "Spirit",
+   "body": "hunk",
+   "archetype_family": "narcissist",
+   "twist": "sure the dragon spirit chose him for his looks",
+   "clothing_family": "revealing",
+   "clothing_subtype": "sapphire dragon-hide jerkin, open",
+   "furry": "none",
+   "work": "tailoring"
+  },
+  "name": "Orc dragon-chosen warlord",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Draconic",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless high-collared sapphire-scaled dragon-hide jerkin worn open over his bare green chest, a crown of curved dragon horns, gold armbands, tight black leather breeches with a subtle bulge at the crotch, gold-banded boots",
+  "gear": "a great curved blade, a small sapphire dragon spirit coiled round his horn crown, roaring",
+  "colors": [
+   [
+    "sapphire",
+    "#063c87"
+   ],
+   [
+    "horn black",
+    "#1c2015"
+   ],
+   [
+    "gold",
+    "#d89628"
+   ]
+  ],
+  "persona": "",
+  "personality": "vain, proud, magnetic, loud",
+  "expression": "a smug, preening grin",
+  "height_cm": 190,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-companion": {
+  "_sheet": {
+   "skill": "Animal companion",
+   "class": "Spirit",
+   "body": "bear",
+   "archetype_family": "gentle giant",
+   "twist": "battering-ram gentle giant, sleepy until he charges in beside his warthog",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "shirtless with shawl and loin wrap",
+   "furry": "none",
+   "work": "animal-handling"
+  },
+  "name": "Orc warthog charger",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Animal companion",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a brown fur shawl over his bare shoulders and hairy chest, a leaf-green wrap at the hips over snug brown leather breeches with a subtle bulge at the crotch, a belt of bone beads, fur-wrapped boots",
+  "gear": "a braided rope lead tied to his stocky tusked warthog companion",
+  "colors": [
+   [
+    "leaf green",
+    "#5f9a3c"
+   ],
+   [
+    "brown fur",
+    "#7a5434"
+   ],
+   [
+    "bone",
+    "#e3d9c3"
+   ]
+  ],
+  "persona": "",
+  "personality": "easygoing, sleepy, warm; a battering ram when he charges in beside his warthog",
+  "expression": "a sleepy, warm, lopsided smile",
+  "height_cm": 199,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-spirit": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Spirit",
+   "body": "hunk",
+   "archetype_family": "genki",
+   "twist": "keeps his war-ancestor's ghost in a sealed rum jug and uncorks it for a brawl",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "buckled leather jerkin",
+   "furry": "none",
+   "work": "cooking"
+  },
+  "name": "Orc ghost-jug brawler",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted rust-red leather jerkin buckled up the front over his broad chest, short sleeves, a leather jug sling crossed over it, tight black breeches with a subtle bulge at the crotch, heavy boots",
+  "gear": "a sealed clay rum jug, a grinning orc-ancestor ghost, half his size, bursting from it to throw a punch",
+  "colors": [
+   [
+    "jug clay",
+    "#b0703a"
+   ],
+   [
+    "ghost green",
+    "#6ae0a0"
+   ],
+   [
+    "rust red",
+    "#9a3a24"
+   ]
+  ],
+  "persona": "",
+  "personality": "rowdy, merry, loud, loyal",
+  "expression": "a merry, tusky grin",
+  "height_cm": 185,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Work",
+   "body": "musclegut",
+   "archetype_family": "innocent sweetheart",
+   "twist": "gardener who believes the war will end if he plants enough roses on the battlefields",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "straining work shirt and suspenders",
+   "furry": "none",
+   "work": "nature"
+  },
+  "name": "Orc garden druid",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a subtle bulge at the crotch, muddy boots",
+  "gear": "a hoe and a basket of flowers",
+  "colors": [
+   [
+    "moss green",
+    "#5a7a3a"
+   ],
+   [
+    "earth brown",
+    "#6b4a2c"
+   ],
+   [
+    "blossom pink",
+    "#e87aa0"
+   ]
+  ],
+  "persona": "",
+  "personality": "sweet, carefree, hopeful",
+  "expression": "a big, beaming, carefree smile",
+  "height_cm": 191,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "athletics": {
+  "_sheet": {
+   "skill": "Athletics",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "showman",
+   "twist": "show-off daredevil who turns every chore into a contest",
+   "clothing_family": "revealing",
+   "clothing_subtype": "scoop-neck sleeveless undershirt",
+   "furry": "none",
+   "work": "athletics"
+  },
+  "name": "Orc woodcutter",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Athletics",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless orange undershirt cut in a deep scoop to the sternum and stretched tight over his pecs, tight bark-brown work trousers with a subtle bulge at the crotch, a leather tool belt, leather wrist wraps, heavy work boots",
+  "gear": "a heavy double-bitted felling axe",
+  "colors": [
+   [
+    "bark brown",
+    "#5e4430"
+   ],
+   [
+    "dusty grey",
+    "#7c7a74"
+   ],
+   [
+    "orange",
+    "#f07a1e"
+   ]
+  ],
+  "persona": "",
+  "personality": "show-off, daredevil, cocky, turns every chore into a contest",
+  "expression": "a smug, trash-talking smirk",
+  "height_cm": 185,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "mining": {
+  "_sheet": {
+   "skill": "Mining",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "golden himbo",
+   "twist": "cheerful innocent big guy who sings in the dark",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "shirtless with suspenders",
+   "furry": "none",
+   "work": "mining"
+  },
+  "name": "Orc miner",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Mining",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "shirtless, dusty-brown leather suspenders over his bare chest, a rust-red bandana around his neck, tight dusty-brown work trousers with a subtle bulge at the crotch, leather knee pads, iron-capped boots",
+  "gear": "a heavy iron pickaxe and a lantern",
+  "colors": [
+   [
+    "dusty brown",
+    "#8a6a4a"
+   ],
+   [
+    "lantern amber",
+    "#e8a23a"
+   ],
+   [
+    "rust",
+    "#a14a26"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, innocent, big-hearted, sings in the dark",
+  "expression": "a big, hearty, flirty grin",
+  "height_cm": 195,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "mining",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "cooking": {
+  "_sheet": {
+   "skill": "Cooking",
+   "class": "Work",
+   "body": "musclegut",
+   "archetype_family": "daddy",
+   "twist": "quartermaster-cook who keeps a notebook of every merc's favourite dish and serves it on their name day",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "noble kitchen livery tunic",
+   "furry": "none",
+   "work": "cooking"
+  },
+  "name": "Orc camp cook",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Cooking",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a tight tomato-red kitchen livery tunic of a noble house with gold piping and short sleeves, buttoned over his broad chest and round belly, a butter-yellow apron tied low, a soft red cap, snug dark trousers with a subtle bulge at the crotch, heavy boots",
+  "gear": "a big iron skillet and a spit of roast fowl",
+  "colors": [
+   [
+    "tomato red",
+    "#d23a2a"
+   ],
+   [
+    "piping gold",
+    "#c9a23a"
+   ],
+   [
+    "butter yellow",
+    "#f2d46a"
+   ]
+  ],
+  "persona": "",
+  "personality": "gruff, grumbling, fatherly; remembers every favourite",
+  "expression": "a gruff scowl with a soft, fatherly look in the eyes",
+  "height_cm": 194,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crafting": {
+  "_sheet": {
+   "skill": "Crafting",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "nice guy",
+   "twist": "cheerful handy friend who fixes everyone's gear for free",
+   "clothing_family": "revealing",
+   "clothing_subtype": "one-shouldered torn shirt",
+   "furry": "none",
+   "work": "crafting"
+  },
+  "name": "Orc woodworker",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Crafting",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a one-shouldered canvas-tan work shirt cut to bare half his chest, a leather-brown tool apron slung low at the hips, snug canvas-tan trousers with a subtle bulge at the crotch, copper wrist cuffs, copper-riveted boots",
+  "gear": "a mallet and chisel set",
+  "colors": [
+   [
+    "canvas tan",
+    "#c8b28a"
+   ],
+   [
+    "leather brown",
+    "#6b4a2c"
+   ],
+   [
+    "copper",
+    "#b8683a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, handy, generous, fixes everyone's gear for free",
+  "expression": "a soft, focused look and a gentle smile",
+  "height_cm": 195,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "tailoring": {
+  "_sheet": {
+   "skill": "Tailoring",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "sly rogue",
+   "twist": "tailor who measures every noble client for a coat, and their house for a burglary",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "mandarin-collar silk jacket",
+   "furry": "none",
+   "work": "tailoring"
+  },
+  "name": "Orc burglar tailor",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Tailoring",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted mustard silk jacket with a high mandarin collar and frog closures down the front, buttoned over his broad chest and narrow waist, a plum sash, pins stuck neatly along the collar, slim plum trousers with a subtle bulge at the crotch, polished black shoes",
+  "gear": "long tailor's shears and a tape measure",
+  "colors": [
+   [
+    "mustard",
+    "#e2ab42"
+   ],
+   [
+    "plum",
+    "#6f3d62"
+   ],
+   [
+    "black",
+    "#111915"
+   ]
+  ],
+  "persona": "",
+  "personality": "sly, smooth, nimble-fingered; fond of a good lie",
+  "expression": "a sly, sidelong smile",
+  "height_cm": 186,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "survival": {
+  "_sheet": {
+   "skill": "Survival",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "heartless sellsword",
+   "twist": "bounty tracker who brings his quarry in alive only because dead ones pay half",
+   "clothing_family": "revealing",
+   "clothing_subtype": "hooded short mantle, manacle bandolier",
+   "furry": "none",
+   "work": "survival"
+  },
+  "name": "Orc bounty tracker",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Survival",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short faded-green hooded mantle over his shoulders, his scarred chest bare, a rawhide bandolier hung with iron manacles, snug rawhide leggings with a subtle bulge at the crotch, fur-wrapped boots",
+  "gear": "a hunting knife and a coil of rope",
+  "colors": [
+   [
+    "manacle iron",
+    "#6a6c70"
+   ],
+   [
+    "faded green",
+    "#6b7a5a"
+   ],
+   [
+    "rawhide",
+    "#c4a073"
+   ]
+  ],
+  "persona": "",
+  "personality": "cold, terse, practical",
+  "expression": "a terse, watchful squint, a dry half-smile",
+  "height_cm": 193,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "artistry": {
+  "_sheet": {
+   "skill": "Artistry",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "narcissist",
+   "twist": "flamboyant bard who only sings songs he wrote about himself",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open bolero",
+   "furry": "none",
+   "work": "artistry"
+  },
+  "name": "Orc rogue bard",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Artistry",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a scarlet bolero jacket with gold embroidery open over his bare chest and abs, a white silk scarf at his throat, tight scarlet trousers with gold trim and a subtle bulge at the crotch, white knee boots with gold buckles",
+  "gear": "a carved lute",
+  "colors": [
+   [
+    "scarlet",
+    "#c8202e"
+   ],
+   [
+    "gold",
+    "#d4a83a"
+   ],
+   [
+    "white",
+    "#f6f4ee"
+   ]
+  ],
+  "persona": "",
+  "personality": "vain, flamboyant, shameless; every song is about him",
+  "expression": "a vain, flirtatious smirk, one eye half-closed",
+  "height_cm": 185,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "negotiation": {
+  "_sheet": {
+   "skill": "Negotiation",
+   "class": "Work",
+   "body": "musclegut",
+   "archetype_family": "kuudere",
+   "twist": "names one price, folds his arms and outwaits everyone at the table",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "closed caftan",
+   "furry": "none",
+   "work": "negotiation"
+  },
+  "name": "Orc silent haggler",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Negotiation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long closed dark-green wool caftan belted with a wide amber sash over his broad belly, a tall sable fur hat, soft riding boots",
+  "gear": "a notched tally stick and a heavy coin purse",
+  "colors": [
+   [
+    "caftan green",
+    "#2e4a34"
+   ],
+   [
+    "sable fur",
+    "#4a3a2e"
+   ],
+   [
+    "sash amber",
+    "#d89a2a"
+   ]
+  ],
+  "persona": "",
+  "personality": "silent, patient, immovable; amused under the stone face",
+  "expression": "a flat, unblinking stare",
+  "height_cm": 192,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "leadership": {
+  "_sheet": {
+   "skill": "Leadership",
+   "class": "Work",
+   "body": "mature",
+   "archetype_family": "genki",
+   "twist": "war chief who hands out his own trophies to whoever fought best, and is running out of trophies",
+   "clothing_family": "military",
+   "clothing_subtype": "fur-collared coat worn open",
+   "furry": "none",
+   "work": "leadership"
+  },
+  "name": "Orc war chief",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Leadership",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a war-red officer's greatcoat with a black fur collar and bronze epaulettes worn open over his bare green chest, an iron gorget, a bone-white sash, tight black leather pants with a subtle bulge at the crotch, iron-shod boots",
+  "gear": "a war banner on an iron pole and a raised tankard",
+  "colors": [
+   [
+    "bone white",
+    "#e8e0cc"
+   ],
+   [
+    "war red",
+    "#a51d22"
+   ],
+   [
+    "bronze",
+    "#a8783a"
+   ]
+  ],
+  "persona": "",
+  "personality": "jovial, warm, loud, generous to a fault",
+  "expression": "a big, warm, booming laugh, eyes crinkling",
+  "height_cm": 182,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "intimidation": {
+  "_sheet": {
+   "skill": "Intimidation",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "stoic warrior",
+   "twist": "grim debt-breaker who only cracks the bones of oath-breakers",
+   "clothing_family": "military",
+   "clothing_subtype": "sleeveless provost buff coat",
+   "furry": "none",
+   "work": "intimidation"
+  },
+  "name": "Orc oathkeeper enforcer",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Intimidation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless black provost's buff coat buttoned to the throat over his massive chest, a blood-red armband, an iron gorget, spiked iron knuckle gauntlets, tight black leather pants with a subtle bulge at the crotch, iron-capped boots",
+  "gear": "a spiked iron club and a length of chain",
+  "colors": [
+   [
+    "black steel",
+    "#121214"
+   ],
+   [
+    "blood red",
+    "#8a1520"
+   ],
+   [
+    "chain steel",
+    "#8a9096"
+   ]
+  ],
+  "persona": "",
+  "personality": "grim, deadpan, code-bound, only cracks the bones of oath-breakers",
+  "expression": "a deadpan, menacing stare",
+  "height_cm": 198,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lore": {
+  "_sheet": {
+   "skill": "Lore",
+   "class": "Work",
+   "body": "mature",
+   "archetype_family": "ancient sage",
+   "twist": "clan memory-keeper who can recite every orc lineage back forty generations, and will, at length",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "elder's embroidered felt coat",
+   "furry": "none",
+   "work": "lore"
+  },
+  "name": "Orc memory-keeper",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Lore",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long closed felt-and-hide elder's coat embroidered with lineage knots, belted at the waist, a beaded headband, felt boots",
+  "gear": "a staff of knotted memory cords",
+  "colors": [
+   [
+    "felt blue",
+    "#5a7090"
+   ],
+   [
+    "knot red",
+    "#a84a2a"
+   ],
+   [
+    "hide brown",
+    "#6b4a2c"
+   ]
+  ],
+  "persona": "",
+  "personality": "grumpy, long-winded, proud",
+  "expression": "a grumpy, pedantic frown over the top of his spectacles",
+  "height_cm": 186,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "smithing": {
+  "name": "Orc weaponsmith",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Smithing",
+  "furry": false,
+  "body": "a bara powerhouse orc build: massive forearms and shoulders, huge sweat-sheened pecs, a thick waist, heavy legs",
+  "face": "deep olive-green orc skin, short black hair and a soot-streaked black beard, gruff dark eyes, burn scars on one cheek and shoulder, two short tusks",
+  "details": "a knotted sweat rag around his neck",
+  "clothes": "bare-chested, low-slung rust-red work trousers held with a cream rope belt and a subtle bulge at the crotch, a bronze torc, a thick leather guard on his hammer arm, heavy boots",
+  "gear": "a heavy smith's sledgehammer",
+  "colors": [
+   [
+    "bronze",
+    "#886e30"
+   ],
+   [
+    "rust red",
+    "#803f1b"
+   ],
+   [
+    "cream",
+    "#edf9c3"
+   ]
+  ],
+  "persona": "Craftsman",
+  "personality": "proud, stubborn, steady; will not sell a blade until he has watched the buyer fight",
+  "expression": "a gruff, steady glower",
+  "faces": {
+   "happy": "a rare small satisfied smile under the beard, the tusks showing"
+  },
+  "poses": {
+   "splash": "stepping sideways across the panel with his torso twisted, the sledgehammer raised overhead in both hands at the top of a mighty swing, the hammerhead inside the panel, glowering at the viewer",
+   "idle": "a wide planted stance, the sledgehammer held head-down at his side in one hand, its head resting on the ground beside his boot, a steady glower to the right",
+   "attack": "a huge level swing of the sledgehammer to the right at chest height, his whole torso twisted into it, the hammerhead at full reach",
+   "hurt": "staggered back onto his rear foot, the sledgehammer raised upright before him to block, teeth and tusks gritted, the arm-guard straps and the torc cord torn, the rope belt still tied",
+   "victory": "standing with his feet apart, the sledgehammer held head-up at shoulder height in one fist, the other arm flexed, a rare satisfied grin",
+   "serious": "feet planted wide, arms folded over his huge chest, the sledgehammer standing upright head-down against his leg, a hard stare to the right",
+   "leisure": "standing with his feet apart, the sledgehammer leaning upright against his leg, holding up one finished axe-head to the light and squinting along its edge, a proud half-smile",
+   "rest": {
+    "pose": "sitting cross-legged on the ground, drinking from one big leather waterskin",
+    "a": "the waterskin tipped up, drinking",
+    "b": "the waterskin lowered, wiping his beard with the back of his hand"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "standing with his feet apart over a small anvil at his feet, the sledgehammer leaning upright beside the anvil, hammering a red-hot axe-head held in tongs with a small hand hammer",
+    "a": "the hand hammer raised to shoulder height",
+    "b": "the hand hammer struck down, a few sparks flying"
+   },
+   "windup": "feet set wide, the sledgehammer drawn back low behind his hip in both hands, torso twisted away, ready to swing"
+  },
+  "height_cm": 195,
+  "_sheet": {
+   "skill": "Smithing",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "craftsman",
+   "twist": "weaponsmith who will not sell a blade until he has watched the buyer fight",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "bare chest, torc and arm guard",
+   "furry": "none",
+   "work": "smithing"
+  },
+  "_trial": "E-0211 trial spec: keep it, check it against the 2026-11-14 rules"
+ },
+ "roguery": {
+  "_sheet": {
+   "skill": "Roguery",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "sly rogue",
+   "twist": "dice-cheating smuggler who toasts the guards he just robbed",
+   "clothing_family": "skintight",
+   "clothing_subtype": "oiled sealskin swim suit",
+   "furry": "none",
+   "work": "roguery"
+  },
+  "name": "Orc smuggler",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Roguery",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skintight black oiled sealskin suit for night swims, a dusty-green scarf, a brass-buckled waterproof pouch belt, a subtle bulge at the crotch, soft dusty-green boots, his face uncovered",
+  "gear": "a hooked dagger and a pair of loaded dice",
+  "colors": [
+   [
+    "sealskin black",
+    "#1a1c20"
+   ],
+   [
+    "dusty green",
+    "#6f8064"
+   ],
+   [
+    "brass",
+    "#b88a3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "sly, charming, cheeky, cheats at dice, toasts the guards he just robbed",
+  "expression": "a cheeky, charming grin flashing his gold-capped tusk",
+  "height_cm": 186,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-handling": {
+  "_sheet": {
+   "skill": "Animal Handling",
+   "class": "Work",
+   "body": "bear",
+   "archetype_family": "gentle giant",
+   "twist": "shepherd who names every sheep after a fallen comrade",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "smock and cloak",
+   "furry": "none",
+   "work": "animal-handling"
+  },
+  "name": "Orc shepherd",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Animal Handling",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a closed straw-yellow smock belted at the waist over his broad chest and round belly, a brown wool shepherd's cloak over his shoulders, snug indigo wool trousers with a subtle bulge at the crotch, brown leather boots",
+  "gear": "a sling and a lamb tucked under one arm",
+  "colors": [
+   [
+    "straw yellow",
+    "#e6c768"
+   ],
+   [
+    "indigo",
+    "#3e4f7a"
+   ],
+   [
+    "brown wool",
+    "#6b4a2c"
+   ]
+  ],
+  "persona": "",
+  "personality": "shy, gentle, quiet; remembers every name",
+  "expression": "a shy, gentle smile",
+  "height_cm": 199,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "doctor": {
+  "_sheet": {
+   "skill": "Doctor",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "genius scientist",
+   "twist": "barber-surgeon who invented a dozen instruments and named every one after himself",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "barber's guild striped tabard",
+   "furry": "none",
+   "work": "doctor"
+  },
+  "name": "Orc barber-surgeon",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Doctor",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "the barber-surgeons' guild uniform: a red-and-white striped sleeveless tabard over a dark linen shirt with the sleeves rolled over thick forearms, a teal sash, dark breeches with a subtle bulge at the crotch, black boots",
+  "gear": "a leather roll of strange self-made instruments unrolled over one forearm",
+  "colors": [
+   [
+    "barber red",
+    "#b02a2a"
+   ],
+   [
+    "tabard white",
+    "#f0ede6"
+   ],
+   [
+    "teal",
+    "#2a8a86"
+   ]
+  ],
+  "persona": "",
+  "personality": "brilliant, proud, chatty, curious",
+  "expression": "a proud, delighted grin",
+  "height_cm": 190,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "alchemy": {
+  "_sheet": {
+   "skill": "Alchemy",
+   "class": "Work",
+   "body": "musclegut",
+   "archetype_family": "foodie",
+   "twist": "brews every potion like a soup and tastes as he goes",
+   "clothing_family": "revealing",
+   "clothing_subtype": "stained coat open",
+   "furry": "none",
+   "work": "alchemy"
+  },
+  "name": "Orc soup-pot alchemist",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Alchemy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long stained linen alchemist's smock worn open over his bare chest and gut, a leather belt of vials slung under his gut, snug dark trousers with a subtle bulge at the crotch, copper-buckled boots",
+  "gear": "a belt of glass vials and a big brass ladle dripping green brew",
+  "colors": [
+   [
+    "linen white",
+    "#f2f2ee"
+   ],
+   [
+    "acid green",
+    "#8be02a"
+   ],
+   [
+    "copper",
+    "#b8683a"
+   ]
+  ],
+  "persona": "",
+  "personality": "happy-go-lucky, hungry, messy, oddly brilliant",
+  "expression": "a happy, sloppy grin",
+  "height_cm": 190,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ }
+}

@@ -24,7 +24,12 @@ The template already says the layout, the style, the scale, the walk and the fra
 
 ## The art rules
 
-- **Hot but safe for work.** Attractive, confident, provocative. A bulge, cleavage or a thigh window is fine (D-0586). The bulge is subtle: a soft fold in the cloth, never shaped like anatomy (the designer, on E-0211's raider: "Bulge should NOT be shaped like actual penis. it should just be SUBTLE bulge"). The sheet text says "a subtle bulge".
+- **Hot but safe for work.** Attractive, confident, provocative. A bulge, cleavage or a thigh window is fine (D-0586).
+- **The bulge is the men's "busty" (D-0588):** the garment hints that what is inside is big, the way a well-filled top shows a big bust, and never draws its shape (the designer: "it should hint that the inside is big. it shouldnt lewdly 'draw' it"; "its basically the equivalent for 'boob size' but for men"; "bulge should just means his undereware/thong etc is 'full', not 'shaped'"). The pose writer writes it into `clothes`, on heavy, loose or stiff cloth that fills out at the front in its own folds:
+  - trousers, breeches, pants: "loose rust-red work trousers, full at the front" or "a subtle bulge at the crotch" on loose or heavy trousers (E-0211's orc smith; the designer: "the orc's bulge is great, thats the kind we want");
+  - a breechclout, loincloth or fundoshi: heavy cloth, "the top of its front flap pushed out round and full, the heavy cloth smooth over it and falling in soft folds below" (E-0213 test C);
+  - shorts or snug leather: a flap, a sash end or a heavy panel over the front carries the fullness.
+  - Measured: thin or tight cloth with "a subtle bulge" drapes into the shape (E-0211's raider, the designer: "still shaped like a ball"); a flap with no fullness word hangs flat and hints nothing (E-0213 tests A, B).
 - **Adults only.** Every character reads as a grown adult: adult build, mature face, adult manner. Shy or blushing is fine on an adult; stacked young cues are not (a child was once drawn from them). Poses are confident or funny, the way an adult is.
 - **Tongue-out:** at most one pose per merc, and only where it is absolutely in character (the designer: "limit tongue out to at most one pose, and only if its absolutely appropriate to the character").
 - **Fur and scales:** catkin and wolfkin men marked `furry` are furry anthros and dragonkin men scaled; say "furry chest" or "scaled chest" where a chest shows. Ears-only men and all women are human-skinned, with ears, tails or horns.

@@ -1,0 +1,2842 @@
+{
+ "two-handed-heavy": {
+  "_sheet": {
+   "skill": "Two-handed heavy",
+   "class": "Melee",
+   "body": "voluptuous",
+   "archetype_family": "hot-blooded",
+   "twist": "bawdy landsknecht who bets her pay she can out-drink and out-swing any man in the pike line",
+   "clothing_family": "revealing",
+   "clothing_subtype": "landsknecht doublet laced open",
+   "furry": "none",
+   "work": "athletics"
+  },
+  "name": "Human landsknecht",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Two-handed heavy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a paned and puffed cobalt-and-saffron landsknecht doublet laced open to a deep neckline, puffed paned breeches cut at mid-thigh, striped cobalt-and-saffron hose, a wide fuchsia belt, a feathered fuchsia beret tilted on her head, cuffed leather boots",
+  "gear": "a huge broad-bladed greatsword with a long ricasso, as tall as she is",
+  "colors": [
+   [
+    "cobalt slash",
+    "#1f45a8"
+   ],
+   [
+    "saffron",
+    "#e0a92a"
+   ],
+   [
+    "fuchsia",
+    "#d03fbf"
+   ]
+  ],
+  "persona": "",
+  "personality": "loud, bawdy, fearless, generous; first into the breach and first to the ale barrel",
+  "expression": "a wide, cocky grin, one eye narrowed",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "two-handed-graceful": {
+  "_sheet": {
+   "skill": "Two-handed graceful",
+   "class": "Melee",
+   "body": "slender",
+   "archetype_family": "lazy / laid-back",
+   "twist": "carefree sell-sword who works only until she can afford the next hot spring, then vanishes for a week",
+   "clothing_family": "skintight",
+   "clothing_subtype": "silk bodysuit and haori",
+   "furry": "none",
+   "work": "survival"
+  },
+  "name": "Human nodachi wanderer",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Two-handed graceful",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted indigo silk bodysuit from collar to ankles hugging her figure, a short open silver-grey haori with indigo cuffs, an indigo obi sash at her waist, knee-high indigo tabi boots",
+  "gear": "a nodachi with a very long curved blade, worn on her back",
+  "colors": [
+   [
+    "indigo",
+    "#2b2f6b"
+   ],
+   [
+    "silver grey",
+    "#b9bcc4"
+   ],
+   [
+    "snow white",
+    "#f4f4f6"
+   ]
+  ],
+  "persona": "",
+  "personality": "carefree, sleepy, unhurried; works hard to rest harder",
+  "expression": "a lazy half-lidded smile, a yawn half stifled",
+  "height_cm": 169,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "polearm": {
+  "_sheet": {
+   "skill": "Polearm",
+   "class": "Melee",
+   "body": "slender",
+   "archetype_family": "kuudere",
+   "twist": "stands watch outside the captain's tent nightly, unasked, and flatly denies it",
+   "clothing_family": "armored",
+   "clothing_subtype": "lacquered breastplate over split hakama",
+   "furry": "none",
+   "work": "cooking"
+  },
+  "name": "Human glaive sentinel",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Polearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted white sleeveless top with a high collar and bare shoulders, a black lacquered breastplate, a sky-blue hakama skirt split to the hip on both sides showing her long legs in black thigh-high stockings, a sky-blue waist sash, black lacquered arm guards and greaves",
+  "gear": "a glaive with a long curved blade",
+  "colors": [
+   [
+    "sky blue",
+    "#7ab8e8"
+   ],
+   [
+    "white",
+    "#f4f1ea"
+   ],
+   [
+    "black lacquer",
+    "#141214"
+   ]
+  ],
+  "persona": "",
+  "personality": "stoic, distant, quietly devoted; stands watch outside the captain's tent every night, unasked, and flatly denies it",
+  "expression": "a cool, level stare, lips pressed flat",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "weapon-and-shield": {
+  "_sheet": {
+   "skill": "Weapon and shield",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "stoic warrior",
+   "twist": "duty-bound knight under a vow of silence until she wins back her family's lost banner",
+   "clothing_family": "armored",
+   "clothing_subtype": "breastplate over bodysuit and tabard",
+   "furry": "none",
+   "work": "smithing"
+  },
+  "name": "Human shield maiden",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Weapon and shield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sculpted steel breastplate shaped to her chest and ending above her navel, a heraldic-blue sleeveless bodysuit cut high at the hips beneath it, a white tabard panel hanging front and back, one steel pauldron, steel gauntlets, steel thigh-high sabatons",
+  "gear": "a broadsword and a heraldic-blue kite shield with a gold cross",
+  "colors": [
+   [
+    "steel",
+    "#b8c0c8"
+   ],
+   [
+    "heraldic blue",
+    "#1f3f8f"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "persona": "",
+  "personality": "stoic, dutiful, protective; a knight under a vow of silence until she wins back her family's lost banner",
+  "expression": "a calm, flat, deadpan stare",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dual-wield": {
+  "_sheet": {
+   "skill": "Dual wield",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "kuudere",
+   "twist": "rates every enemy's form out of ten, aloud, mid-fight; nobody scores above four",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "halter crop top and cropped jacket",
+   "furry": "none",
+   "work": "intimidation"
+  },
+  "name": "Human kukri mercenary",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Dual wield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a black cropped halter top with a high laced collar, cobalt straps crossing her bare midriff, a cropped cobalt jacket worn off the shoulders, low-slung black shorts with silver buckles, black thigh holsters, fingerless gloves, laced black boots",
+  "gear": "twin kukris",
+  "colors": [
+   [
+    "black",
+    "#18181c"
+   ],
+   [
+    "cobalt",
+    "#1f4fbf"
+   ],
+   [
+    "silver",
+    "#c4c8d0"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, sarcastic, sharp-tongued; rates every enemy's form out of ten, aloud, mid-fight, and nobody scores above four",
+  "expression": "a bored half-lidded look with a faint sarcastic smirk",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "single-weapon": {
+  "_sheet": {
+   "skill": "Single weapon",
+   "class": "Melee",
+   "body": "voluptuous",
+   "archetype_family": "airhead",
+   "twist": "\"no thoughts\" bimbo duelist who wins by accident",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "fencing uniform",
+   "furry": "none",
+   "work": "nature"
+  },
+  "name": "Human sabre duelist",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Single weapon",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a tight white fencing doublet buttoned to the throat with coral piping, the doublet stretched snug over her bust and cinched at the waist, tight white breeches hugging her hips and thighs, a gold-buckled sword belt, tall white boots with coral cuffs",
+  "gear": "a slim sabre with a gold basket hilt",
+  "colors": [
+   [
+    "fencing white",
+    "#f6f4ef"
+   ],
+   [
+    "coral",
+    "#e8604c"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "persona": "",
+  "personality": "dreamy, sunny, empty-headed; a \"no thoughts\" duelist who wins every bout by accident",
+  "expression": "a sunny, dopey grin, head tilted, eyes unfocused",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unarmed": {
+  "_sheet": {
+   "skill": "Unarmed",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "delinquent",
+   "twist": "tavern pit-fighter who bets her own purse on every bout",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open gi and breast-band",
+   "furry": "none",
+   "work": "athletics"
+  },
+  "name": "Human brawler",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Unarmed",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless white martial-arts gi top worn open and tied off at the waist with a long jade sash, a black linen breast-band under it showing her abs, loose black gi pants, barefoot",
+  "gear": "bandaged fists and leg wraps",
+  "colors": [
+   [
+    "white",
+    "#f4f2ee"
+   ],
+   [
+    "jade",
+    "#1f8a6a"
+   ],
+   [
+    "black",
+    "#151418"
+   ]
+  ],
+  "persona": "",
+  "personality": "hot-blooded, cocky, brash, loyal; a tavern pit-fighter who bets her own purse on every bout",
+  "expression": "a cocky toothy grin, one eyebrow raised",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "beast-form": {
+  "_sheet": {
+   "skill": "Beast form",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "tough survivor",
+   "twist": "bitten by a werewolf on campaign, she lets the curse out only for the company",
+   "clothing_family": "armored",
+   "clothing_subtype": "ragged",
+   "furry": "none",
+   "work": "survival"
+  },
+  "name": "Human moon-cursed berserker",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Beast form",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a chainmail halter top, a bare toned midriff, a heavy brown fur mantle with a ragged edge over one shoulder, a short bottle-green tabard skirt with a torn, ragged hem under hanging leather tassets, iron bracers, fur-topped boots",
+  "gear": "a spiked morningstar",
+  "colors": [
+   [
+    "iron grey",
+    "#6b6e72"
+   ],
+   [
+    "bottle green",
+    "#0d4a32"
+   ],
+   [
+    "soot black",
+    "#232022"
+   ]
+  ],
+  "persona": "",
+  "personality": "hard, wry, controlled; keeps the wolf leashed with a soldier's discipline and lets it off only on the field",
+  "expression": "a tight, dangerous half-smile, eyes flashing amber",
+  "height_cm": 169,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  },
+  "transform": "a sleek black she-werewolf, long-limbed and lean with a narrow waist and a graceful, prowling stance, glossy black fur with a silver-grey throat and a thick mane down her back, long hooked black claws, a narrow wolf muzzle with white fangs, burning amber eyes"
+ },
+ "unorthodox-melee": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "genki",
+   "twist": "boozy pirate captain who swings a ship's anchor on a chain and sings shanties off-key",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "open captain's coat over bandeau",
+   "furry": "none",
+   "work": "leadership"
+  },
+  "name": "Human anchor corsair",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long sea-teal captain's coat with brass buttons worn open over a red silk bandeau, a bare midriff, a wide brass-buckled belt, short red sash-tied shorts, tall cuffed black sea boots, a feathered tricorne",
+  "gear": "a small iron ship's anchor on a heavy chain, swung around her in wide arcs",
+  "colors": [
+   [
+    "sea teal",
+    "#1f7f86"
+   ],
+   [
+    "captain red",
+    "#a8202c"
+   ],
+   [
+    "brass",
+    "#c49a3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "rowdy, boozy, sunny, reckless; treats every battle like shore leave",
+  "expression": "a big tipsy laugh, cheeks flushed",
+  "height_cm": 164,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "bow": {
+  "_sheet": {
+   "skill": "Bow",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "delinquent",
+   "twist": "outlaw queen who robs the tax carts and throws the coin over peasant weddings",
+   "clothing_family": "skintight",
+   "clothing_subtype": "corset jerkin and hose",
+   "furry": "none",
+   "work": "roguery"
+  },
+  "name": "Human greenwood outlaw",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Bow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a tight black leather corset jerkin laced over a scarlet blouse open at the collar, skin-tight lincoln-green hose on her long legs, a short hooded scarlet capelet, a quiver belt slung on her hips, tall black boots folded at the knee",
+  "gear": "a tall yew longbow and a hip quiver of grey-fletched arrows",
+  "colors": [
+   [
+    "lincoln green",
+    "#4a7a2a"
+   ],
+   [
+    "scarlet",
+    "#c0242c"
+   ],
+   [
+    "black leather",
+    "#1c1a1a"
+   ]
+  ],
+  "persona": "",
+  "personality": "swaggering, reckless, big-hearted; laughs at sheriffs and pays for every village feast",
+  "expression": "a cocky lopsided smirk, chin tipped up",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crossbow": {
+  "name": "Human crossbow sniper",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Crossbow",
+  "furry": false,
+  "body": "a curvy late-twenties adult build: a full bust, a narrow waist, wide hips, long legs",
+  "face": "a chestnut braid over one shoulder, calm hazel eyes under heavy lids, freckled fair skin, a soft mouth, a mature face",
+  "details": "a feather tucked in her braid",
+  "clothes": "a fitted sleeveless tan leather jerkin buttoned high to the collar, skin-tight buckskin breeches, long fingerless gloves, a slate-grey hood down on her shoulders, a bolt case strapped across her back, soft brown boots",
+  "gear": "a heavy wooden crossbow",
+  "colors": [
+   [
+    "tan",
+    "#c8a77a"
+   ],
+   [
+    "brown",
+    "#5a3d24"
+   ],
+   [
+    "slate",
+    "#4a5560"
+   ]
+  ],
+  "persona": "Quiet sniper",
+  "personality": "quiet, shy, sharp-eyed; too shy to speak at camp, so she pins notes to the mess table with crossbow bolts",
+  "expression": "a quiet, focused look with one eye narrowed",
+  "posture": "kneeling",
+  "faces": {
+   "happy": "a small shy smile, a faint blush, the eyes lowered"
+  },
+  "poses": {
+   "splash": "kneeling on one knee, the crossbow aimed across the panel at her shoulder, her head turned to glance at the viewer over the stock with a faint blush",
+   "idle": "standing with her feet apart, the crossbow held upright against her chest in both hands, its stock at her hip, a quiet watchful look to the right",
+   "attack": "kneeling on one knee on the left, the crossbow aimed level to the right at her shoulder, a bolt streaking out to the right and ending inside the box",
+   "hurt": "stumbling back onto her rear foot, the crossbow clutched to her chest, one eye shut in a wince, her breeches and gloves torn",
+   "victory": "standing with her weight on one hip, the crossbow held upright at her side in one hand, the other hand on her hip, a small satisfied smile",
+   "serious": "standing side-on with her feet apart, the crossbow raised to her shoulder and sighted to the right, one eye narrowed, utterly still",
+   "leisure": "standing with her feet apart, the crossbow slung on her back, scribbling a note on a small scrap of paper held in her palm, a faint blush, a crossbow bolt tucked behind her ear",
+   "rest": {
+    "pose": "sitting cross-legged on the ground, eating a small apple, the crossbow standing upright beside her",
+    "a": "biting into the apple",
+    "b": "chewing, eyes half closed"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "kneeling on one knee, the crossbow on the ground beside her, fletching a crossbow bolt, winding thread around its feathers",
+    "a": "the bolt held up, the thread pulled taut",
+    "b": "the thread wound tight, the bolt lowered for a look"
+   },
+   "windup": "kneeling on one knee in the same spot as the attack, raising the crossbow to her shoulder"
+  },
+  "height_cm": 165,
+  "_sheet": {
+   "skill": "Crossbow",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "dandere",
+   "twist": "too shy to speak at camp, so she pins notes to the mess table with crossbow bolts",
+   "clothing_family": "skintight",
+   "clothing_subtype": "buttoned-up jerkin and buckskin breeches",
+   "furry": "none",
+   "work": "crafting"
+  },
+  "_trial": "E-0211 trial spec: keep it, check it against the 2026-11-14 rules"
+ },
+ "throwing": {
+  "_sheet": {
+   "skill": "Throwing",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "genki",
+   "twist": "show-off who juggles her axes on the march and calls every throw before it lands",
+   "clothing_family": "revealing",
+   "clothing_subtype": "off-shoulder crop top and slit skirt",
+   "furry": "none",
+   "work": "artistry"
+  },
+  "name": "Human axe thrower",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Throwing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an orange off-shoulder crop top tied under her bust, a teal waist sash, a low-slung brown leather skirt slit high on one side, a bandolier of axes across her hips, brown leather knee boots",
+  "gear": "a belt of throwing axes",
+  "colors": [
+   [
+    "orange",
+    "#e8761f"
+   ],
+   [
+    "teal",
+    "#1f8a8a"
+   ],
+   [
+    "brown leather",
+    "#6b4527"
+   ]
+  ],
+  "persona": "",
+  "personality": "bubbly, loud, show-off; juggles her axes on the march and calls every throw before it lands",
+  "expression": "a playful smirk with one eyebrow raised and a quick wink",
+  "height_cm": 164,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "firearm": {
+  "_sheet": {
+   "skill": "Firearm",
+   "class": "Ranged",
+   "body": "slender",
+   "archetype_family": "ojou-sama",
+   "twist": "baron's daughter who bought a captain's commission and settles every insult with matched flintlocks",
+   "clothing_family": "military",
+   "clothing_subtype": "fitted light-dragoon jacket",
+   "furry": "none",
+   "work": "leadership"
+  },
+  "name": "Human pistoleer captain",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted pale-blue light-dragoon jacket with buff facings, laced across the chest with silver cord and cut short at the waist, a crested black leather dragoon helmet with a white horsehair plume, white buckskin breeches, tall black jackboots, white gauntlet gloves",
+  "gear": "a pair of long brass-mounted flintlock pistols, one in each hand",
+  "colors": [
+   [
+    "dragoon blue",
+    "#6a9ad0"
+   ],
+   [
+    "buff",
+    "#d8c39a"
+   ],
+   [
+    "black",
+    "#17161a"
+   ]
+  ],
+  "persona": "",
+  "personality": "haughty, cool-headed, fearless; treats a firefight like a dance at court",
+  "expression": "a proud, faintly bored smile, one brow arched",
+  "height_cm": 169,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-ranged": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Ranged",
+   "body": "slender",
+   "archetype_family": "tomboy",
+   "twist": "cool tomboy who brags she has never once had to fetch a boomerang",
+   "clothing_family": "skintight",
+   "clothing_subtype": "laced hide bodysuit",
+   "furry": "none",
+   "work": "survival"
+  },
+  "name": "Human boomerang huntress",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless sun-ochre hide bodysuit fitted from collar to ankle with sky-blue lacing up the sides, a sand-colored scarf at her throat, a belt of boomerang loops, wrapped leather sandal boots",
+  "gear": "a pair of carved hardwood hunting boomerangs, one spinning back to her hand",
+  "colors": [
+   [
+    "sun ochre",
+    "#d08a2a"
+   ],
+   [
+    "sky blue",
+    "#5aa0d8"
+   ],
+   [
+    "sand",
+    "#e2cfa6"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, blunt, competitive; shows off quietly and hates being praised for it",
+  "expression": "a cool sidelong smirk",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fire-magic": {
+  "_sheet": {
+   "skill": "Fire",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "femme fatale",
+   "twist": "brews love philters on the side and sells them to both families in a feud",
+   "clothing_family": "revealing",
+   "clothing_subtype": "plunging halter gown",
+   "furry": "none",
+   "work": "alchemy"
+  },
+  "name": "Human fire sorceress",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Fire",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a scarlet halter gown plunging to the sternum with a thigh-high slit, a gold chain belt on her hips, sheer saffron sleeves gathered by gold armlets, gold-strapped scarlet heels",
+  "gear": "an orb of living flame",
+  "colors": [
+   [
+    "scarlet",
+    "#d0202a"
+   ],
+   [
+    "saffron",
+    "#f4b400"
+   ],
+   [
+    "gold",
+    "#d4a53a"
+   ]
+  ],
+  "persona": "",
+  "personality": "fiery, scheming, impatient; brews love philters on the side and sells them to both families in a feud",
+  "expression": "a slow, knowing, seductive smile",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "frost-magic": {
+  "_sheet": {
+   "skill": "Frost",
+   "class": "Magic",
+   "body": "slender",
+   "archetype_family": "kuudere",
+   "twist": "ice queen who secretly knits scarves for the whole company",
+   "clothing_family": "revealing",
+   "clothing_subtype": "keyhole coat dress",
+   "furry": "none",
+   "work": "tailoring"
+  },
+  "name": "Human ice witch",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Frost",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted icy-white high-collared coat dress with a keyhole cutout at the chest, open from the waist down over long legs in sheer pale blue stockings, silver buttons and trim, a pale blue fur-trimmed shawl, white heeled boots",
+  "gear": "a frost crystal wand",
+  "colors": [
+   [
+    "icy white",
+    "#eef4f8"
+   ],
+   [
+    "pale blue",
+    "#a9cbe6"
+   ],
+   [
+    "silver",
+    "#c6ccd4"
+   ]
+  ],
+  "persona": "",
+  "personality": "an ice queen: reserved, polite, cold until warmed; secretly knits scarves for the whole company",
+  "expression": "a polite, cool stare with a faint courteous tilt of the head",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lightning-magic": {
+  "_sheet": {
+   "skill": "Lightning",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "smug tease",
+   "twist": "smug storm-caller who takes her fee up front and calls the lightning down on the paymaster if it's late",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "sheer robe over sash wraps",
+   "furry": "none",
+   "work": "negotiation"
+  },
+  "name": "Human storm queen",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Lightning",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long sheer white robe worn open over yellow silk sash wraps crossed over her chest and around her hips, a hot-pink cord belt, gold lightning-bolt hairpins, white sandals laced to the knee",
+  "gear": "a crackling forked staff",
+  "colors": [
+   [
+    "electric yellow",
+    "#f5e12a"
+   ],
+   [
+    "hot pink",
+    "#ff3d9a"
+   ],
+   [
+    "white",
+    "#f7f7fb"
+   ]
+  ],
+  "persona": "",
+  "personality": "smug, loud, mercenary; counts the coin before she counts the foes",
+  "expression": "a smug, superior grin, chin high",
+  "height_cm": 162,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dark-magic": {
+  "_sheet": {
+   "skill": "Dark",
+   "class": "Magic",
+   "body": "slender",
+   "archetype_family": "sadist",
+   "twist": "smiling witch who curses her enemies with slow, ridiculous misfortunes and stays to watch",
+   "clothing_family": "revealing",
+   "clothing_subtype": "plunging hooded robe",
+   "furry": "none",
+   "work": "alchemy"
+  },
+  "name": "Human dark witch",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Dark",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a hooded black velvet robe open down the front to the navel over a deep-purple lace bodysuit, long trailing sleeves lined in crimson, a silver chain belt, black heeled thigh-high boots",
+  "gear": "a grimoire wreathed in shadow",
+  "colors": [
+   [
+    "black",
+    "#121015"
+   ],
+   [
+    "deep purple",
+    "#4b1f6f"
+   ],
+   [
+    "crimson",
+    "#a01a2c"
+   ]
+  ],
+  "persona": "",
+  "personality": "sadistic, smug, patient; savours every mishap",
+  "expression": "a sultry, smug smile, looking up through her lashes",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "elemental-magic": {
+  "_sheet": {
+   "skill": "Elemental",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "recluse",
+   "twist": "tower recluse who learned all four elements from books and blinks at daylight like an owl",
+   "clothing_family": "skintight",
+   "clothing_subtype": "rune bodysuit under scholar's robe",
+   "furry": "none",
+   "work": "lore"
+  },
+  "name": "Human tower magus",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Elemental",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight midnight bodysuit stitched with four colored element runes, a loose open scholar's robe slipping off her shoulders, a rune-stitched belt, soft ankle boots, round spectacles",
+  "gear": "four small orbs of flame, water, stone and wind orbiting her hands",
+  "colors": [
+   [
+    "midnight",
+    "#1d2340"
+   ],
+   [
+    "rune teal",
+    "#2fb0a6"
+   ],
+   [
+    "ember",
+    "#e8642a"
+   ]
+  ],
+  "persona": "",
+  "personality": "awkward, brilliant, rambling; talks to her spells more easily than to people",
+  "expression": "a distracted, squinting half-smile",
+  "height_cm": 161,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "blood-magic": {
+  "_sheet": {
+   "skill": "Blood",
+   "class": "Magic",
+   "body": "voluptuous",
+   "archetype_family": "femme fatale",
+   "twist": "widowed countess who signs every contract in her own blood and holds you to it",
+   "clothing_family": "revealing",
+   "clothing_subtype": "off-shoulder corset gown with high-low skirt",
+   "furry": "none",
+   "work": "negotiation"
+  },
+  "name": "Human blood countess",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Blood",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an off-shoulder wine-red velvet gown with a black lace corset bodice laced at the front, a high-low skirt short at the front and trailing behind, long black lace gloves, a garnet choker, black heeled boots",
+  "gear": "a silver ritual dagger, ribbons of her own blood coiling from a cut on her palm into thorned whips",
+  "colors": [
+   [
+    "wine red",
+    "#6e1022"
+   ],
+   [
+    "bone white",
+    "#efe9df"
+   ],
+   [
+    "black lace",
+    "#151215"
+   ]
+  ],
+  "persona": "",
+  "personality": "velvet-voiced, patient, ruthless; never raises her voice, never forgets a debt",
+  "expression": "a slow, red-lipped smile, eyes heavy-lidded",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-magic": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Magic",
+   "body": "slender",
+   "archetype_family": "mysterious",
+   "twist": "fortune-teller who deals each foe a card before the fight and is never wrong about the last one",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fortune-teller's bodice and tiered skirts",
+   "furry": "none",
+   "work": "lore"
+  },
+  "name": "Human card seer",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted midnight-violet bodice laced over a long-sleeved ivory blouse, a long tiered skirt of patterned silks, a fringed gold shawl knotted at her hips, a coin-hung headscarf, gold hoop earrings, heeled ankle boots",
+  "gear": "a fan of glowing gilt-edged fortune cards that fly as blades of light",
+  "colors": [
+   [
+    "midnight violet",
+    "#3e2a6e"
+   ],
+   [
+    "card gold",
+    "#d4a83a"
+   ],
+   [
+    "ivory",
+    "#f2ece0"
+   ]
+  ],
+  "persona": "",
+  "personality": "soft-spoken, cryptic, amused; smiles as if she has already read your card",
+  "expression": "a faint, knowing smile, eyes half-hidden under her veil",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fae": {
+  "_sheet": {
+   "skill": "Fae",
+   "class": "Spirit",
+   "body": "slender",
+   "archetype_family": "schemer",
+   "twist": "promised her firstborn to a fae lord for her glamour, and is already planning to cheat him",
+   "clothing_family": "revealing",
+   "clothing_subtype": "sheer dress",
+   "furry": "none",
+   "work": "roguery"
+  },
+  "name": "Human fae-bargain bride",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Fae",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sheer pale-green gown of fae silk over a fitted silver-thread bodice, bare shoulders, the skirt slit high on one side, a crown of silver leaves, barefoot with silver toe rings",
+  "gear": "a silver fae-bargain ring and a drifting swarm of will-o'-wisps that dazzle her foes",
+  "colors": [
+   [
+    "fae green",
+    "#7fd4a8"
+   ],
+   [
+    "moonsilver",
+    "#d6dbe6"
+   ],
+   [
+    "violet",
+    "#8a5ad0"
+   ]
+  ],
+  "persona": "",
+  "personality": "charming, airy, calculating; every smile is a contract",
+  "expression": "a sweet, dreamy smile with sharp eyes",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "holy": {
+  "_sheet": {
+   "skill": "Holy",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "onee-san",
+   "twist": "gentle temple-priestess onee-san with a secret pervy streak",
+   "clothing_family": "revealing",
+   "clothing_subtype": "plunging priestess gown",
+   "furry": "none",
+   "work": "doctor"
+  },
+  "name": "Human high priestess",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Holy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a white priestess gown with a plunging rose-gold-lined neckline and a high side slit, a royal-blue sash, a sheer white veil falling from a rose-gold sun diadem, white lace gloves, rose-gold sandals laced up the calves",
+  "gear": "a golden sun staff",
+  "colors": [
+   [
+    "white",
+    "#f8f6f2"
+   ],
+   [
+    "rose gold",
+    "#d7a08a"
+   ],
+   [
+    "royal blue",
+    "#2850c8"
+   ]
+  ],
+  "persona": "",
+  "personality": "gentle, serene, doting; a temple priestess with a secret pervy streak",
+  "expression": "a serene, doting smile with a sly glint",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "spirit-nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "holy saint",
+   "twist": "hermit shaman who fasts a week to hear the fox spirit, then eats the whole company's rations",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "hide dress",
+   "furry": "none",
+   "work": "nature"
+  },
+  "name": "Human fox-spirit shaman",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted laced doeskin dress fringed at the hem and hugging her figure, bone-bead necklaces, a small antler headdress, painted spiral marks on her arms, soft fringed boots",
+  "gear": "a staff hung with bones, a glowing white fox spirit bounding beside her",
+  "colors": [
+   [
+    "doeskin",
+    "#b8916a"
+   ],
+   [
+    "spirit green",
+    "#5fd08a"
+   ],
+   [
+    "bone",
+    "#ece4d0"
+   ]
+  ],
+  "persona": "",
+  "personality": "serene, earthy, shameless; utterly calm in battle and utterly greedy at dinner",
+  "expression": "a serene, faraway smile",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "faith": {
+  "_sheet": {
+   "skill": "Faith",
+   "class": "Spirit",
+   "body": "slender",
+   "archetype_family": "strict disciplinarian",
+   "twist": "witch-hunter who confiscates every forbidden book and reads each one cover to cover first",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "inquisitor's coat",
+   "furry": "none",
+   "work": "lore"
+  },
+  "name": "Human inquisitor",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Faith",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted black inquisitor's coat buttoned to the throat and tailored to her figure, an ochre sash at the waist, fitted black breeches, tall black boots, a wide-brimmed black hat, a silver holy symbol on a chain",
+  "gear": "a silver-bound prayer book and a holy-water sprinkler",
+  "colors": [
+   [
+    "inquisitor black",
+    "#16151a"
+   ],
+   [
+    "ochre",
+    "#b07a1e"
+   ],
+   [
+    "silver",
+    "#c2c6cc"
+   ]
+  ],
+  "persona": "",
+  "personality": "severe, devout, secretly curious; prays aloud while she fights",
+  "expression": "a severe, narrow-eyed stare",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "draconic": {
+  "_sheet": {
+   "skill": "Draconic",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "chuunibyou",
+   "twist": "dragoon officer who swears a red dragon lives in her sword and talks back to it in battle",
+   "clothing_family": "military",
+   "clothing_subtype": "open officer coat",
+   "furry": "none",
+   "work": "smithing"
+  },
+  "name": "Human dragoon",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Draconic",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a crimson cavalry officer's coat with gold dragon frogging and epaulettes, worn open over a black corset top, tight black riding breeches, tall black boots with gold spurs, a black sword belt",
+  "gear": "a cavalry sabre wreathed by a coiling red dragon spirit of flame",
+  "colors": [
+   [
+    "dragon crimson",
+    "#9e1a1e"
+   ],
+   [
+    "frogging gold",
+    "#d6aa3e"
+   ],
+   [
+    "jet",
+    "#121114"
+   ]
+  ],
+  "persona": "",
+  "personality": "grand, dramatic, fearless; argues with her sword in public",
+  "expression": "a fierce, theatrical grin",
+  "height_cm": 163,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-companion": {
+  "_sheet": {
+   "skill": "Animal companion",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "genki",
+   "twist": "menagerie beast-tamer who still bows to an imaginary crowd after every kill her wolf makes",
+   "clothing_family": "skintight",
+   "clothing_subtype": "tamer's bodysuit and ringmaster tailcoat",
+   "furry": "none",
+   "work": "animal-handling"
+  },
+  "name": "Human menagerie wolf-tamer",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Animal companion",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight black tamer's bodysuit under a cropped cobalt ringmaster's tailcoat with brass frogging and long tails, a brass-buckled belt with a coiled whip, tall black boots",
+  "gear": "a big grey wolf companion, with her in every pose",
+  "colors": [
+   [
+    "ringmaster cobalt",
+    "#2a4aa8"
+   ],
+   [
+    "tamer black",
+    "#16151a"
+   ],
+   [
+    "brass",
+    "#c49a3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "showy, bubbly, loud, fiercely loyal; still performs for a crowd that isn't there",
+  "expression": "a wide, toothy genki grin, eyes bright",
+  "height_cm": 162,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-spirit": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Spirit",
+   "body": "voluptuous",
+   "archetype_family": "yandere",
+   "twist": "puppeteer whose life-size fighting marionette looks a lot like the captain",
+   "clothing_family": "skintight",
+   "clothing_subtype": "harlequin leotard",
+   "furry": "none",
+   "work": "tailoring"
+  },
+  "name": "Human puppeteer",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a black high-cut harlequin leotard with puffed red-and-sky-blue sleeves, sheer striped stockings, a ruffled sky-blue collar, red heeled boots",
+  "gear": "a life-size spirit-possessed marionette on glowing strings, fighting for her",
+  "colors": [
+   [
+    "harlequin red",
+    "#c42a3c"
+   ],
+   [
+    "jester black",
+    "#1a1719"
+   ],
+   [
+    "sky blue",
+    "#7ab8e8"
+   ]
+  ],
+  "persona": "",
+  "personality": "sweet, clingy, unsettling; coos to her puppet and glares at anyone near the captain",
+  "expression": "a sweet, fixed smile, eyes too wide",
+  "height_cm": 164,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "sweetheart",
+   "twist": "sweet druid who forgives everyone, except poachers, whom she feeds to the bog",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "druid robe",
+   "furry": "none",
+   "work": "nature"
+  },
+  "name": "Human moss druid",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a moss-green druid's robe with a wide neckline off the shoulders, the living ivy vine girdling it tight at her waist, sleeves pushed up, the robe falling to her ankles, cream-laced sandals",
+  "gear": "a long willow staff hung with a little bog-lantern",
+  "colors": [
+   [
+    "moss green",
+    "#5a7a3a"
+   ],
+   [
+    "ivy green",
+    "#2f4a2a"
+   ],
+   [
+    "cream",
+    "#f0e6cc"
+   ]
+  ],
+  "persona": "",
+  "personality": "sweet, forgiving, motherly; forgives everyone except poachers, whom she feeds to the bog",
+  "expression": "a soft, sweet smile, eyes crinkled kindly",
+  "height_cm": 162,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "athletics": {
+  "_sheet": {
+   "skill": "Athletics",
+   "class": "Work",
+   "body": "athletic",
+   "archetype_family": "tomboy",
+   "twist": "pole-vaulting scout who clears ditches and palisades on a pike shaft and dares the men to follow",
+   "clothing_family": "skintight",
+   "clothing_subtype": "scout's jerkin and hose",
+   "furry": "none",
+   "work": "athletics"
+  },
+  "name": "Human vaulting scout",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Athletics",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a tight sleeveless brown leather scout's jerkin laced up the front and hugging her figure, a long red scarf trailing, skin-tight mustard-yellow hose, leather sandals laced up her calves, leather wrist wraps",
+  "gear": "a long pike shaft she vaults on and fights with like a quarterstaff",
+  "colors": [
+   [
+    "mustard yellow",
+    "#d4a020"
+   ],
+   [
+    "brown leather",
+    "#7a4a2a"
+   ],
+   [
+    "red",
+    "#c8302a"
+   ]
+  ],
+  "persona": "",
+  "personality": "tough, cocky, tireless; always first over the wall",
+  "expression": "a cocky lopsided grin, cheeks flushed from the run",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "mining": {
+  "_sheet": {
+   "skill": "Mining",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "earnest hard worker",
+   "twist": "tallies every cart aloud and won't stop for lunch until she beats yesterday's count",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "guild work tunic and lamp cap",
+   "furry": "none",
+   "work": "mining"
+  },
+  "name": "Human miner",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Mining",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short-sleeved rust-orange canvas guild work tunic buttoned up the front and belted tight at the waist with a broad brown leather belt, snug canvas breeches, a brass guild badge on the chest, a brown leather miner's cap with a brass lamp, heavy brown boots",
+  "gear": "a heavy pickaxe",
+  "colors": [
+   [
+    "rust orange",
+    "#c0562a"
+   ],
+   [
+    "brass",
+    "#b5913a"
+   ],
+   [
+    "dark brown",
+    "#4a3424"
+   ]
+  ],
+  "persona": "",
+  "personality": "earnest, hardworking, stubborn; tallies every cart aloud and won't stop for lunch until she beats yesterday's count",
+  "expression": "an earnest, determined frown, lips moving as she counts",
+  "height_cm": 164,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "mining",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "cooking": {
+  "_sheet": {
+   "skill": "Cooking",
+   "class": "Work",
+   "body": "thick",
+   "archetype_family": "lusty",
+   "twist": "camp cook who pays the men in pie to chop her firewood shirtless under her kitchen window, and sends back any who keep their shirts on",
+   "clothing_family": "revealing",
+   "clothing_subtype": "off-shoulder serving bodice and frilled apron",
+   "furry": "none",
+   "work": "cooking"
+  },
+  "name": "Human lusty camp cook",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Cooking",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a white off-shoulder blouse slipping low off both shoulders, a cherry-red corset bodice laced tight, a mint frilled apron tied at her waist over a short red skirt hitched up at one hip, white thigh-high stockings, red flats",
+  "gear": "a wooden spoon she points at the men like a judge's gavel, and a warm pie balanced on one hand",
+  "colors": [
+   [
+    "white",
+    "#f7f4ee"
+   ],
+   [
+    "mint",
+    "#9fdcc4"
+   ],
+   [
+    "cherry red",
+    "#c8203a"
+   ]
+  ],
+  "persona": "",
+  "personality": "bawdy, shameless, generous; hollers compliments at every bare back in camp and licks the spoon while she watches",
+  "expression": "a hungry, wolfish grin, one brow cocked, chin propped on her hand",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crafting": {
+  "_sheet": {
+   "skill": "Crafting",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "tsundere",
+   "twist": "inventor in a one-sided rivalry with the siege engineer: she builds whatever he builds, bigger, and swears she thought of it first",
+   "clothing_family": "skintight",
+   "clothing_subtype": "artificer's coverall",
+   "furry": "none",
+   "work": "crafting"
+  },
+  "name": "Human tinkerer",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Crafting",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a one-piece skin-tight slate-blue canvas artificer's suit hugging her figure from collar to ankles, the sleeves pushed up to the elbows, a brass-buckled leather tool harness crossing her waist and hips, yellow leather gauntlets, slate-blue work boots",
+  "gear": "a hammer and a brass wrench",
+  "colors": [
+   [
+    "slate blue",
+    "#4a6a8a"
+   ],
+   [
+    "brass",
+    "#b5913a"
+   ],
+   [
+    "yellow",
+    "#f2c230"
+   ]
+  ],
+  "persona": "",
+  "personality": "prickly, inventive, stubborn, competitive; never admits he's any good",
+  "expression": "an annoyed scowl, one brow cocked, cheeks faintly pink",
+  "height_cm": 163,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "tailoring": {
+  "_sheet": {
+   "skill": "Tailoring",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "ojou-sama",
+   "twist": "stops mid-battle to re-hem the captain's cloak because the line offends her",
+   "clothing_family": "revealing",
+   "clothing_subtype": "corset dress under a draped jacket",
+   "furry": "none",
+   "work": "tailoring"
+  },
+  "name": "Human couturier",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Tailoring",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a turquoise corset dress with a high slit, a cropped lilac tailored jacket draped over her shoulders, sheer black stockings, black stilettos with silver heels, a lilac tape measure around her neck",
+  "gear": "tailor's shears, long ribbons and a pincushion on her wrist",
+  "colors": [
+   [
+    "lilac",
+    "#b79fd6"
+   ],
+   [
+    "turquoise",
+    "#30c0b8"
+   ],
+   [
+    "silver",
+    "#c7cbd2"
+   ]
+  ],
+  "persona": "",
+  "personality": "haughty, refined, perfectionist; stops mid-battle to re-hem the captain's cloak because the line offends her",
+  "expression": "a haughty, appraising look down her nose",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "survival": {
+  "_sheet": {
+   "skill": "Survival",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "mysterious",
+   "twist": "forest warden nobody saw arrive, who already knows every recruit's name",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "warden's tunic",
+   "furry": "none",
+   "work": "survival"
+  },
+  "name": "Human forest warden",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Survival",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a grey-and-brown warden's tunic belted at the waist with a broad leather belt, a pale fur-lined collar, the hood down on her shoulders, a brass leaf badge on the chest, fitted brown leather breeches, tall brown boots",
+  "gear": "a long hunting spear and a hunting knife",
+  "colors": [
+   [
+    "warden grey",
+    "#7a7c78"
+   ],
+   [
+    "earth brown",
+    "#6a4a2e"
+   ],
+   [
+    "pale fur",
+    "#d8cdb8"
+   ]
+  ],
+  "persona": "",
+  "personality": "mysterious, calm, all-knowing; a forest warden nobody saw arrive, who already knows every recruit's name",
+  "expression": "a faint, knowing smile, eyes half-lidded and unreadable",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "artistry": {
+  "_sheet": {
+   "skill": "Artistry",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "idol / diva",
+   "twist": "famous tavern singer with a song about every captain she has left, and she is already writing this one",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "cabaret corset and fringed skirt",
+   "furry": "none",
+   "work": "artistry"
+  },
+  "name": "Human tavern siren",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Artistry",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sky-blue satin corset-bodice cut low and short above the navel, a short pink tiered skirt edged with gold fringe, long pink gloves, a pink feather fan at her hip, pink heels",
+  "gear": "a lute with a silver rose inlay",
+  "colors": [
+   [
+    "pink",
+    "#f27aa8"
+   ],
+   [
+    "gold",
+    "#d4a53a"
+   ],
+   [
+    "sky blue",
+    "#7ab8e8"
+   ]
+  ],
+  "persona": "",
+  "personality": "dazzling, vain, heartless in rhyme; every crowd is hers",
+  "expression": "a dazzling stage smile with a dangerous glint",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "negotiation": {
+  "_sheet": {
+   "skill": "Negotiation",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "schemer",
+   "twist": "two-faced guild heiress, sweet at the table and ruthless in the ledger",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "gown",
+   "furry": "none",
+   "work": "negotiation"
+  },
+  "name": "Human guild heiress",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Negotiation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a high-necked emerald velvet gown fitted close to her figure from throat to hips, long fitted sleeves, gold buttons up the front, the skirt falling to her ankles, a gold chain belt, purple heeled shoes",
+  "gear": "a gold-clasped ledger and a heavy coin purse",
+  "colors": [
+   [
+    "emerald",
+    "#1f7a4f"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ],
+   [
+    "purple",
+    "#5e2a8a"
+   ]
+  ],
+  "persona": "",
+  "personality": "two-faced, shrewd, ruthless; a guild heiress, sweet at the table and ruthless in the ledger",
+  "expression": "a sweet, polite smile with cold, calculating eyes",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "leadership": {
+  "_sheet": {
+   "skill": "Leadership",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "strict disciplinarian",
+   "twist": "strict quartermaster-general who runs the company by the book, and wrote the book herself, in three volumes",
+   "clothing_family": "military",
+   "clothing_subtype": "staff officer's frock with aiguillettes",
+   "furry": "none",
+   "work": "leadership"
+  },
+  "name": "Human general",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Leadership",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted charcoal-grey staff officer's frock coat with scarlet facings, buttoned to the throat, silver aiguillettes looped from one shoulder, a silver gorget, a white sword belt, white breeches, black riding boots, a ledger case on a strap",
+  "gear": "a slim officer's baton and a sabre at her hip",
+  "colors": [
+   [
+    "charcoal grey",
+    "#3a3d44"
+   ],
+   [
+    "silver",
+    "#c0c4cc"
+   ],
+   [
+    "facing scarlet",
+    "#b3202e"
+   ]
+  ],
+  "persona": "",
+  "personality": "strict, stern, exacting; quotes chapter and verse",
+  "expression": "a stern, flat stare, lips pressed thin, one brow raised",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "intimidation": {
+  "_sheet": {
+   "skill": "Intimidation",
+   "class": "Work",
+   "body": "thick",
+   "archetype_family": "delinquent",
+   "twist": "cocky debt-collector boss who signs every receipt with a kiss mark",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "studded bustier and cropped jacket",
+   "furry": "none",
+   "work": "intimidation"
+  },
+  "name": "Human enforcer",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Intimidation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a black leather bustier with brass studs, a cropped black leather jacket studded in brass with oxblood-enamelled studs, short black leather breeches, laced black net stockings, oxblood-laced iron-toed buckled boots",
+  "gear": "a spiked chain",
+  "colors": [
+   [
+    "black",
+    "#151418"
+   ],
+   [
+    "oxblood",
+    "#5e1420"
+   ],
+   [
+    "brass",
+    "#b5913a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cocky, brash, scary; a debt-collector boss who signs every receipt with a kiss mark",
+  "expression": "a menacing sneer, eyes narrowed",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lore": {
+  "_sheet": {
+   "skill": "Lore",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "klutz",
+   "twist": "can recite every siege in the chronicles from memory but trips over every tent rope in camp",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "scholar's gown",
+   "furry": "none",
+   "work": "lore"
+  },
+  "name": "Human scholar",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Lore",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long open maroon scholar's gown worn over her shoulders, a fitted cream blouse unbuttoned at the collar with a loose ink-blue cravat, a maroon corset waistcoat, a fitted high-waisted maroon wool kirtle slit at the thigh, ink-blue stockings, brown heeled ankle boots",
+  "gear": "an armful of books and a quill",
+  "colors": [
+   [
+    "maroon",
+    "#7a1f2e"
+   ],
+   [
+    "cream",
+    "#f2e8d2"
+   ],
+   [
+    "ink blue",
+    "#1f2f5a"
+   ]
+  ],
+  "persona": "",
+  "personality": "bookish, flustered, clumsy, rambling; can recite every siege in the chronicles from memory but trips over every tent rope in camp",
+  "expression": "a flustered glare over the rims of her glasses, a faint flush on her cheekbones",
+  "height_cm": 163,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "smithing": {
+  "_sheet": {
+   "skill": "Smithing",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "genki",
+   "twist": "cheerful smith who hugs every merc who brings a blade back notched, and cries over the ones that don't come back",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "smith's shirt and leather apron",
+   "furry": "none",
+   "work": "smithing"
+  },
+  "name": "Human blacksmith",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Smithing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a buttoned cream linen smith's work shirt with the sleeves rolled to the elbows, a heavy brown leather apron tied tight at the waist, fitted brown work trousers, thick leather gloves, heavy boots",
+  "gear": "a smithing hammer and tongs",
+  "colors": [
+   [
+    "cream linen",
+    "#efe6d2"
+   ],
+   [
+    "leather brown",
+    "#6a4527"
+   ],
+   [
+    "ember orange",
+    "#ef6a1f"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, loud, sentimental; greets blades like old friends",
+  "expression": "a big beaming grin, eyes shining",
+  "height_cm": 165,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "roguery": {
+  "_sheet": {
+   "skill": "Roguery",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "trickster",
+   "twist": "con artist who has sold the same \"ancestral\" castle to four different lords",
+   "clothing_family": "skintight",
+   "clothing_subtype": "fitted silks under a noble's coat",
+   "furry": "none",
+   "work": "roguery"
+  },
+  "name": "Human con artist",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Roguery",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight black silk bodice and breeches under an open plum velvet noblewoman's coat with rose-pink frogging, a lace jabot at her throat, a plumed plum hat, black thigh-high boots",
+  "gear": "a forged deed, a false signet ring and a stiletto hidden in her sleeve",
+  "colors": [
+   [
+    "black",
+    "#121115"
+   ],
+   [
+    "plum",
+    "#6a2a5a"
+   ],
+   [
+    "rose",
+    "#d9607a"
+   ]
+  ],
+  "persona": "",
+  "personality": "sly, greedy, playful; a new title in every town",
+  "expression": "a sly, knowing half-smile",
+  "height_cm": 164,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-handling": {
+  "_sheet": {
+   "skill": "Animal Handling",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "gyaru",
+   "twist": "flashy farm gyaru who braids ribbons into her goats' horns and won't sell a single one",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "chemise and short skirt",
+   "furry": "none",
+   "work": "animal-handling"
+  },
+  "name": "Human shepherdess",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Animal Handling",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a laced red bodice over a white chemise slipping off the shoulders, a short hitched-up linen skirt, ribboned stockings, laced ankle boots, a straw hat hanging behind her back",
+  "gear": "a shepherd's crook and a whistle",
+  "colors": [
+   [
+    "cornflower",
+    "#5a78c0"
+   ],
+   [
+    "bodice red",
+    "#c8303a"
+   ],
+   [
+    "brown",
+    "#6a4527"
+   ]
+  ],
+  "persona": "",
+  "personality": "flashy, cheerful, animal-crazy; braids ribbons into her goats' horns and won't sell a single one",
+  "expression": "a mischievous grin with a wink",
+  "height_cm": 165,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "doctor": {
+  "_sheet": {
+   "skill": "Doctor",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "onee-san",
+   "twist": "tired workaholic who hasn't left the sick tent since the siege",
+   "clothing_family": "revealing",
+   "clothing_subtype": "short coat dress",
+   "furry": "none",
+   "work": "doctor"
+  },
+  "name": "Human field medic",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Doctor",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short fitted royal-blue coat dress with a deep neckline, a sage corset belt cinching her waist, a crimson cross armband, white thigh-high stockings, sage heeled boots",
+  "gear": "a satchel of bandages and herbs",
+  "colors": [
+   [
+    "royal blue",
+    "#2850c8"
+   ],
+   [
+    "sage",
+    "#9cae8c"
+   ],
+   [
+    "crimson",
+    "#b31b2b"
+   ]
+  ],
+  "persona": "",
+  "personality": "gentle, unflappable, doting; a tired workaholic who hasn't left the sick tent since the siege",
+  "expression": "a calm, gentle smile",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "alchemy": {
+  "_sheet": {
+   "skill": "Alchemy",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "chuunibyou",
+   "twist": "self-styled dark alchemist naming potions like forbidden rites",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "open alchemist's coat over bandeau",
+   "furry": "none",
+   "work": "alchemy"
+  },
+  "name": "Human mad alchemist",
+  "race": "human",
+  "gender": "woman",
+  "skill": "Alchemy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted long purple alchemist's coat worn open over a brown leather bandeau, a short brown skirt with vial bandoliers, purple thigh-high stockings, buckled brown heeled boots",
+  "gear": "bubbling flasks and a brass funnel",
+  "colors": [
+   [
+    "purple",
+    "#6a2a9a"
+   ],
+   [
+    "brown",
+    "#6a4527"
+   ],
+   [
+    "toxic green",
+    "#7cf03a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cackling, manic, theatrical; a self-styled dark alchemist who names her potions like forbidden rites",
+  "expression": "a manic, wicked grin, eyes glinting",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ }
+}
