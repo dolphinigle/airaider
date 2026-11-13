@@ -2022,13 +2022,6 @@
   },
   {
    "score": 0.21,
-   "a": "catkin-woman/crossbow",
-   "a_text": "rooftop sniper who has never once been seen climbing up",
-   "b": "wolfkin-woman/throwing",
-   "b_text": "darts champion of every harbor tavern who has never once paid for a drink"
-  },
-  {
-   "score": 0.21,
    "a": "dragonkin-woman/polearm",
    "a_text": "halberd-warden of a mountain pass who has never let anyone through without paying the toll, not even a king",
    "b": "orc-woman/weapon-and-shield",
@@ -2047,13 +2040,6 @@
    "a_text": "soft-spoken painter who brushes a protective ward on every comrade's wrist before battle",
    "b": "orc-woman/beast-form",
    "b_text": "soft-spoken giantess who apologises before she lets the ember demon out"
-  },
-  {
-   "score": 0.2,
-   "a": "human-woman/unorthodox-ranged",
-   "a_text": "cool tomboy who brags she has never once had to fetch a boomerang",
-   "b": "wolfkin-woman/throwing",
-   "b_text": "darts champion of every harbor tavern who has never once paid for a drink"
   }
  ],
  "woman-clothing": [
@@ -2079,18 +2065,18 @@
    "b_text": "full fitted knight plate shaped to her curves: a polished steel breastplate fitted to her bust and cinched at the waist, layered pauldrons, steel faulds flaring over her wide hips, fitted cuisses and greaves, plated gauntlets, a burgundy tabard with a brass tower emblem over the plate, no helmet so the face shows"
   },
   {
-   "score": 0.41,
-   "a": "elf-woman/crossbow",
-   "a_text": "a cropped brown leather jerkin laced over a leaf-green bandeau, a bare toned midriff, short leaf-green leather shorts with a bolt belt, a hooded green half-cloak, brown laced thigh-high boots",
-   "b": "orc-woman/crossbow",
-   "b_text": "a sleeveless high-collared slate-grey leather jerkin cropped above the midriff, a brown leather chest harness with bolt loops, a bare toned midriff, tight ochre leggings, brown thigh-high boots, a short hooded slate-grey cloak"
-  },
-  {
    "score": 0.39,
    "a": "catkin-woman/doctor",
    "a_text": "a fitted sage regimental surgeon's coat with silver buttons and a red cross on the sleeve, buttoned snug over her bust and cut to the knee, tight white breeches, tall black boots",
    "b": "wolfkin-woman/firearm",
    "b_text": "a fitted grey-green regimental coat with red facings and brass buttons, buttoned snug over her bust, white crossbelts, tight white breeches, black gaiters, a tall grenadier cap set between her wolf ears"
+  },
+  {
+   "score": 0.39,
+   "a": "elf-woman/crossbow",
+   "a_text": "a cropped brown leather jerkin laced half-open over a leaf-green bandeau, a bare toned midriff, short leaf-green leather shorts with a bolt belt, a hooded green half-cloak thrown back, brown laced thigh-high boots",
+   "b": "orc-woman/crossbow",
+   "b_text": "a sleeveless high-collared slate-grey leather jerkin cropped above the midriff, a brown leather chest harness with bolt loops, a bare toned midriff, tight ochre leggings, brown thigh-high boots, a short hooded slate-grey cloak"
   },
   {
    "score": 0.35,

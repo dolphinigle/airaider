@@ -764,15 +764,15 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Orc boar-spirit shaman",
+  "name": "Orc lusty bone-reader shaman",
   "body": "voluptuous",
-  "archetype_family": "kuudere",
-  "twist": "tusked shaman who stares down charging boars and their spirits alike",
-  "personality": "cool, unflappable, few-worded; the spirits listen when she speaks",
-  "expression": "a cool, steady stare",
+  "archetype_family": "lusty",
+  "twist": "casts the spirit bones for every handsome recruit, and somehow the spirits always say he sleeps in her yurt tonight",
+  "personality": "earthy, bawdy, brazen; winks through every ritual and swears the spirits are never wrong",
+  "expression": "a slow, knowing grin and a wink, tusks bared",
   "clothing_family": "skimpy",
   "clothing_subtype": "bandeau and hide skirt",
-  "clothing": "a woven grass-and-bead bandeau top, a short hide skirt hung with boar-tusk charms, painted green spirit marks on her shoulders, bare feet",
+  "clothing": "a woven grass-and-bead bandeau top, a short hide skirt slit high and hung with boar-tusk charms, painted green spirit marks curling over her shoulders and hips, bare feet",
   "colors": [
    [
     "grass gold",
@@ -788,8 +788,8 @@
    ]
   ],
   "furry": "none",
-  "gear": "a tusk-topped staff, a huge glowing boar spirit charging at her side",
-  "change": "new row for Nature (Spirit): a shaman with an animal spirit"
+  "gear": "a tusk-topped staff, a handful of carved spirit bones rattling in her fist, a huge glowing boar spirit at her side",
+  "change": "new row for Nature (Spirit): a shaman with an animal spirit; lusty: persona kuudere -> lusty: rigs her spirit-bone readings to send recruits to her yurt; spirit bones added, skirt slit"
  },
  {
   "key": "faith",

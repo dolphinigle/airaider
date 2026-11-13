@@ -1226,15 +1226,15 @@
   "class": "Work",
   "from": "Leadership",
   "action": "edit",
-  "name": "Dragonkin general",
+  "name": "Dragonkin crop-wielding commandant",
   "body": "curvy",
-  "archetype_family": "kuudere",
-  "twist": "calm perfectionist general with the whole battle planned before breakfast",
-  "personality": "calm, cool, precise; a perfectionist general with the whole battle planned before breakfast",
-  "expression": "a calm, cool, unreadable stare",
+  "archetype_family": "lusty",
+  "twist": "lusty sadist commandant who calls the company's men her hoard and makes each one kneel and beg for his place in it, riding crop tapping her palm",
+  "personality": "domineering, teasing, thrilled; loves making the men squirm and beg, and blushes hotter the more they do; flushed and breathless the whole time she gives orders",
+  "expression": "always flushed: a heated, half-lidded, blushing smirk, cheeks pink, lips parted, the thrill showing on her face",
   "clothing_family": "military",
   "clothing_subtype": "buttoned officer's tunic",
-  "clothing": "a fitted pine-green officer's tunic buttoned to the throat with black buttons, tailored close over her bust and waist, dark-red epaulettes, a dark-red sash across the chest, a black sword belt, fitted black riding breeches hugging her hips and thighs, tall black riding boots, black gloves",
+  "clothing": "a fitted pine-green officer's tunic unbuttoned to the sternum and tailored close over her bust and waist, dark-red epaulettes, a dark-red sash across the chest, a black sword belt, fitted black riding breeches hugging her hips and thighs, tall black heeled riding boots, black leather gloves",
   "colors": [
    [
     "pine green",
@@ -1250,8 +1250,8 @@
    ]
   ],
   "furry": "horns",
-  "gear": "a slim officer's sabre and a rolled battle map",
-  "change": "clothing family relabeled uniform, body-hugging -> military (new family); outfit unchanged"
+  "gear": "a black leather riding crop, a slim officer's sabre at her hip",
+  "change": "clothing family relabeled uniform, body-hugging -> military (new family); outfit unchanged; lusty: persona kuudere -> lusty (sadist blend, designer: a lusty sadist is a gacha staple, always blushing): crop-wielding commandant who makes the men beg; tunic unbuttoned, heeled boots, crop added"
  },
  {
   "key": "intimidation",

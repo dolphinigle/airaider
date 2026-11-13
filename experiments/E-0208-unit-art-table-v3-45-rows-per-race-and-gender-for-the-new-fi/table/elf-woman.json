@@ -335,15 +335,15 @@
   "class": "Ranged",
   "from": "Shooting",
   "action": "edit",
-  "name": "Elf crossbow ranger",
+  "name": "Elf lusty watchtower sniper",
   "body": "athletic",
-  "archetype_family": "kuudere",
-  "twist": "calm perfectionist who re-fletches any squadmate's bolt that flies a hair off",
-  "personality": "calm, deadpan, perfectionist; re-fletches any squadmate's bolt that flies a hair off",
-  "expression": "a deadpan, unblinking half-lidded stare",
+  "archetype_family": "lusty",
+  "twist": "volunteers for every watch post that overlooks the river where the men bathe, and wolf-whistles down through her crossbow scope",
+  "personality": "shameless, playful, unabashed; centuries old and still ogling, calls out a running commentary on every bather",
+  "expression": "a wide, delighted leer, one eye squinting down a brass spyglass",
   "clothing_family": "skimpy",
   "clothing_subtype": "cropped jerkin over bandeau",
-  "clothing": "a cropped brown leather jerkin laced over a leaf-green bandeau, a bare toned midriff, short leaf-green leather shorts with a bolt belt, a hooded green half-cloak, brown laced thigh-high boots",
+  "clothing": "a cropped brown leather jerkin laced half-open over a leaf-green bandeau, a bare toned midriff, short leaf-green leather shorts with a bolt belt, a hooded green half-cloak thrown back, brown laced thigh-high boots",
   "colors": [
    [
     "leaf green",
@@ -359,8 +359,8 @@
    ]
   ],
   "furry": "none",
-  "gear": "a heavy crossbow",
-  "change": "moved from the old Shooting row to Crossbow: she already carries a heavy crossbow; character unchanged"
+  "gear": "a heavy crossbow fitted with a brass sighting scope, a spyglass hung on a cord round her neck",
+  "change": "moved from the old Shooting row to Crossbow: she already carries a heavy crossbow; character unchanged; lusty: persona kuudere -> lusty: ogles the bathing men from the watch post; scope and spyglass added, jerkin worn half-open"
  },
  {
   "key": "throwing",

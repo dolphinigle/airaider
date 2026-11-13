@@ -1027,16 +1027,16 @@
   "skill": "Cooking",
   "class": "Work",
   "from": "Cooking",
-  "action": "keep",
-  "name": "Human tavern cook",
+  "action": "edit",
+  "name": "Human lusty camp cook",
   "body": "thick",
-  "archetype_family": "onee-san",
-  "twist": "spoils the whole company, but anyone who leaves food on the plate is banned from her kitchen for a week",
-  "personality": "warm, doting, scolding; spoils the whole company, but anyone who leaves food on the plate is banned from her kitchen for a week",
-  "expression": "a warm, doting smile with a mock-scolding raised brow",
+  "archetype_family": "lusty",
+  "twist": "camp cook who pays the men in pie to chop her firewood shirtless under her kitchen window, and sends back any who keep their shirts on",
+  "personality": "bawdy, shameless, generous; hollers compliments at every bare back in camp and licks the spoon while she watches",
+  "expression": "a hungry, wolfish grin, one brow cocked, chin propped on her hand",
   "clothing_family": "revealing",
   "clothing_subtype": "off-shoulder serving bodice and frilled apron",
-  "clothing": "a white off-shoulder blouse with a low gathered neckline, a cherry-red corset bodice, a mint frilled apron tied tight at her waist over a short red skirt, white thigh-high stockings, red flats",
+  "clothing": "a white off-shoulder blouse slipping low off both shoulders, a cherry-red corset bodice laced tight, a mint frilled apron tied at her waist over a short red skirt hitched up at one hip, white thigh-high stockings, red flats",
   "colors": [
    [
     "white",
@@ -1052,8 +1052,8 @@
    ]
   ],
   "furry": "none",
-  "gear": "a rolling pin and a wooden spoon",
-  "change": ""
+  "gear": "a wooden spoon she points at the men like a judge's gavel, and a warm pie balanced on one hand",
+  "change": "lusty: persona onee-san -> lusty: pays the men in pie to chop wood shirtless; apron and blouse worn looser"
  },
  {
   "key": "crafting",
