@@ -76,7 +76,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(job('Torture Chamber').who).toBe('merc');
     expect([job('Farm').skill, job('Farm').max]).toEqual(['Nature', null]);
     expect(job('Infirmary', 1).kind).toBe('patient');
-    expect(job('Icehouse').skill).toBe('Frost Magic');
+    expect(job('Icehouse').skill).toBe('Magic'); // D-0561 item 2: the card's Frost magic is the Magic class
     for (const b of ['War Room', 'Dormitory', 'Captive Quarters', "Captives' Yard"]) expect(JOBS[b]).toEqual([]);
   });
   it('B2, B3: Build costs goods and gold, no Prestige, and is instant; an upgrade costs Prestige + goods + gold', () => {
@@ -182,7 +182,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     run(s, { t: 'assign', unit: b!.id, building: 'Mess Hall', job: 0 });
     run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
     build(s, 'Alchemy Lab'); build(s, 'Icehouse');
-    delete a!.skills['Frost Magic'];
+    delete a!.skills.Magic; // D-0561 item 2: the Icehouse's Frost magic Job needs the Magic skill
     expect(refused(s, { t: 'assign', unit: a!.id, building: 'Icehouse', job: 0 })).toBe(true);
     delete a!.skills.Athletics; // a common skill: anyone, even without the entry
     run(s, { t: 'assign', unit: a!.id, building: 'Work Yard', job: 0 });
@@ -276,10 +276,10 @@ describe('work and production (B9–B14, B28)', () => {
     expect(s.base.output['Work Yard']).toBeCloseTo(workW(5.5) * (1 + buildingMods(s, s.base.buildings['Work Yard']!, activeNodes(s, s.base.buildings['Work Yard']!), 0)));
     m.attrs.CON = 80; // below 10 lowers it the same way
     expect(effLevel(m, 'Athletics')).toBeCloseTo(4.5);
-    // D-0332: a battle skill reads its attribute the same way (Two-handed: STR)
-    m.skills['Two-handed'] = { star: 2, level: 5, xp: 0 };
+    // D-0332: a combat skill reads its attribute the same way (Melee: STR)
+    m.skills.Melee = { star: 2, level: 5, xp: 0 };
     m.attrs.STR = 150;
-    expect(effLevel(m, 'Two-handed')).toBeCloseTo(5 * (1 + 5 * P.roster.skillAttr));
+    expect(effLevel(m, 'Melee')).toBeCloseTo(5 * (1 + 5 * P.roster.skillAttr));
   });
   it('B12: making a unit consumes its recipe; a good whose inputs are missing is not made', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Tailoring: 3 });

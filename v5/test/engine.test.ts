@@ -158,9 +158,9 @@ describe('params follow docs/design/balance.md', () => {
     const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, star: 1, size: 2 as const, difficulty: 'easy' as const, mods: [] }; // E-0039 r7: no difficulty or mod threat
     q.nodes = [{ kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
     const foes = makeFoes(q, 0, s.rng);
-    const k = P.quest.sizeThreat[1]!; // BT-003: a squad of 2's foes
-    expect(foes.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(2941 * 2 * k, -1);
+    const k = P.quest.sizeThreat[1]!; // BT-003: a squad of 2's foes; D-0561 item 7: × the foe scales
+    expect(foes.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(2941 * 2 * k * P.fight.foeHpScale * P.fight.bossFightHp, -1);
     expect(foes.find(f => f.boss)!.hp).toBeCloseTo(2 * foes.find(f => !f.boss)!.hp, -1);
-    expect(foes.reduce((a, f) => a + f.hit / f.timer, 0)).toBeCloseTo(3.53 * 2 * k, 1);
+    expect(foes.reduce((a, f) => a + f.hit / f.timer, 0)).toBeCloseTo(3.53 * 2 * k * P.fight.foeHitScale, 1);
   });
 });

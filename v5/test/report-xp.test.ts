@@ -14,7 +14,7 @@ import { autoPick } from '../src/cli/policy';
 
 /** The auto-player plays until the base of week `week`, End week not yet pressed. */
 function planAt(week: number): GameState {
-  let s = newGame({ seed: 7 });
+  let s = newGame({ seed: 2 }); // E-0207's squad-1 factor moved seed 7's opening: its week-3 fixture held no fresh bars
   for (let i = 0; i < 2000 && !(s.week === week && s.phase === 'plan' && s.screen.name === 'base'); i++) s = step(s, autoPick(s, choices(s))!.cmd).state;
   return s;
 }
@@ -24,7 +24,9 @@ describe('report XP (D-0540)', () => {
   const resolve = (s: GameState): GameState => { resolveWeek(s, [], []); return s; };
 
   it('records each unit\'s XP change, its bar and what it did', () => {
-    const s = clone(s0), before = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.xp]));
+    const s = clone(s0);
+    for (const m of [...s.roster.mercs, ...s.roster.thralls]) m.xp = 0; // an empty bar: the week's gain shows (the auto-played fixture may hold full bars)
+    const before = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.xp]));
     resolve(s);
     const xp = s.report!.xp!;
     for (const m of [...s.roster.mercs, ...s.roster.thralls]) {

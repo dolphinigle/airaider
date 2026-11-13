@@ -1,0 +1,54 @@
+// E-0207: the fights of real auto-played games (the auto-player's squads, mods, relics and levels): fight length, the share of
+// fights reaching the clock by the squad's Spirit count, what the healers give back, and quest results by difficulty.
+// Run from v5/: npx tsx ../experiments/E-0207-*/games.ts [--seeds 2] [--weeks 60] [--set k=v,...]
+import { P } from '../../v5/src/engine/params';
+import { choices, newGame, step } from '../../v5/src/engine/index';
+import { autoPick } from '../../v5/src/cli/policy';
+import type { GameEvent, GameState } from '../../v5/src/engine/types';
+
+const arg = (k: string, d: string): string => { const i = process.argv.indexOf(`--${k}`); return i >= 0 ? process.argv[i + 1]! : d; };
+for (const kv of arg('set', '').split(',').filter(Boolean)) {
+  const [path, v] = kv.split('='); const ks = path!.split('.'); let o: any = P;
+  for (const k of ks.slice(0, -1)) o = o[k]; o[ks.at(-1)!] = JSON.parse(v!);
+}
+const seeds = Number(arg('seeds', '2')), weeks = Number(arg('weeks', '60'));
+interface G { n: number; sec: number[]; clock: number; won: number; taken: number; healed: number }
+const g = (): G => ({ n: 0, sec: [], clock: 0, won: 0, taken: 0, healed: 0 });
+const by = new Map<string, G>(), quests = new Map<string, { n: number; win: number }>();
+for (let seed = 1; seed <= seeds; seed++) {
+  let s: GameState = newGame({ seed }), guard = 0, diff = '';
+  while (s.history.length < weeks && guard++ < weeks * P.week.maxStepsPerWeek) {
+    const c = autoPick(s, choices(s));
+    if (!c) break;
+    const r = step(s, c.cmd);
+    let start: Extract<GameEvent, { t: 'fightStart' }> | null = null;
+    for (const e of r.events) {
+      if (e.t === 'depart' || (e.t === 'node' && !diff)) diff = s.quest.board.find(q => q.id === s.quest.plan.quest)?.difficulty ?? r.state.quest.run?.quest.difficulty ?? diff;
+      if (e.t === 'fightStart') start = e;
+      if (e.t === 'fightEnd' && start) {
+        const merc = start.units.filter(u => u.side === 'merc'), boss = start.units.some(u => u.boss);
+        const spirits = merc.filter(u => u.cls === 'Spirit').length;
+        for (const k of [`${boss ? 'boss' : 'normal'} · ${spirits ? `${spirits} Spirit` : 'no Spirit'}`, boss ? 'boss · all' : 'normal · all']) {
+          const x = by.get(k) ?? g(); by.set(k, x);
+          x.n++; x.sec.push(e.at); if (e.at > start.clockAt) x.clock++; if (e.outcome === 'win') x.won++;
+          x.taken += e.stats.reduce((a, m) => a + m.taken, 0); x.healed += e.stats.reduce((a, m) => a + m.healed, 0);
+        }
+        start = null;
+      }
+      if (e.t === 'questEnd') {
+        const d = r.state.quest.run?.quest.difficulty ?? s.quest.run?.quest.difficulty ?? diff;
+        const q = quests.get(d) ?? { n: 0, win: 0 }; quests.set(d, q);
+        q.n++; q.win += e.result === 'win' ? 1 : 0; diff = '';
+      }
+    }
+    s = r.state;
+  }
+  console.error(`seed ${seed}: ${s.history.length} weeks`);
+}
+const pc = (x: number): string => `${Math.round(x * 100)}%`.padStart(4);
+const med = (xs: number[]): number => { const a = [...xs].sort((p, q) => p - q); return a.length ? a[Math.floor(a.length / 2)]! : 0; };
+const mean = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
+console.log(`games: seeds 1..${seeds} x ${weeks} weeks`);
+console.log('fights                     n   mean s  median s  reach clock   won   healed ÷ taken');
+for (const [k, x] of [...by].sort()) console.log(`  ${k.padEnd(24)} ${String(x.n).padStart(4)}  ${mean(x.sec).toFixed(1).padStart(6)}  ${med(x.sec).toFixed(1).padStart(7)}     ${pc(x.clock / x.n)}      ${pc(x.won / x.n)}   ${pc(x.healed / Math.max(1, x.taken))}`);
+console.log('quests by difficulty (the auto-player\'s takes): ' + [...quests].map(([d, q]) => `${d} ${pc(q.win / q.n)} of ${q.n}`).join(' · '));

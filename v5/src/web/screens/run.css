@@ -76,3 +76,114 @@
   .run .r-pm { padding: var(--s1) var(--s2); }
   .run .r-pm .face { width: var(--face-xs); height: var(--face-xs); }
 }
+
+/* ---------------------------------------------------------------- the fight stage (D-0556 item 8: Loop Hero; the toy in docs/mocks/combat-overhaul)
+   One play clock drives it: --now (the fight's second, set each frame) fills every attack bar from --t0 to --t1 and the clock bar
+   to --clock; --spd (√speed) shortens the motions so they stay readable at 2× and 4×. Text sits on dark pills or carries a dark
+   outline, so it reads on the sky and on the ground alike. */
+.run .qstage { --now: 0; --spd: 1; }
+.run .qstage.paused * { animation-play-state: paused !important; }
+.run .actor .art { position: relative; display: block; }
+.run .actor .art > .body { position: relative; display: block; }
+/* the bars over the unit's own head: --hd is the picture's share above the head (measured from its alpha), so the block sits a
+   few px over the head; with four or more foes every other one's block sits a row higher so no two touch */
+.run .r-over { position: absolute; left: 50%; bottom: calc((1 - var(--hd, .1)) * 100% + 4px); transform: translateX(-50%); z-index: 3;
+  display: grid; justify-items: center; gap: 3px; }
+.run .r-over.alt { bottom: calc((1 - var(--hd, .1)) * 100% + 22px); }
+.run .actor .r-over .aname { bottom: calc(100% + var(--s1)); }
+.run .actor .hpb { height: 8px; box-shadow: 0 0 0 1.5px rgba(10, 8, 6, .85); background: rgba(0, 0, 0, .55); }
+.run .actor.foe.down { opacity: .25; }
+.run .actor.down .r-atk, .run .actor.down .r-plate { visibility: hidden; }
+
+/* the name plate: class icon and the move's name (the mods in its tip) */
+.run .r-plate { display: inline-flex; align-items: center; gap: 3px; max-width: min(10.5em, 9.5vw); padding: 1px 7px 1px 2px; border-radius: var(--r-pill);
+  background: rgba(20, 18, 15, .8); color: #fff; font: 600 var(--t-xs)/1.25 var(--body); white-space: nowrap; }
+.run .actor.merc .r-plate img { width: 18px; height: 18px; flex: none; transform: none; animation: none; filter: none; } /* not the sprite's pose moves */
+.run .r-plate .r-noc { width: 18px; text-align: center; font-family: "Game Emoji", var(--body); }
+.run .r-plate .r-mv { overflow: hidden; text-overflow: ellipsis; }
+
+/* the attack bar: fills from the unit's last action to its next; a push jumps it back, a rally forward */
+.run .r-atk { display: block; width: clamp(44px, 6.5vw, 96px); height: 5px; border-radius: 3px; background: rgba(0, 0, 0, .55); overflow: hidden; box-shadow: 0 0 0 1.5px rgba(10, 8, 6, .85); }
+.run .r-atk i { display: block; height: 100%; background: var(--ac, #ffc861); transform-origin: left;
+  transform: scaleX(clamp(0, calc((var(--now) - var(--t0)) / (var(--t1) - var(--t0))), 1)); }
+.run .actor.k-melee { --ac: #f0836c; } .run .actor.k-ranged { --ac: #62c6f0; } .run .actor.k-magic { --ac: #c3a6ff; } .run .actor.k-spirit { --ac: #f2d24e; }
+.run .actor.merc:not([class*=" k-"]) { --ac: #dfe5ee; }
+.run .r-atk.fx-push { animation: r-push calc(420ms / var(--spd)) ease-out; }
+.run .r-atk.fx-rally { animation: r-rally calc(420ms / var(--spd)) ease-out; }
+@keyframes r-push { 30% { translate: -4px 0; box-shadow: 0 0 0 2px #ff5a4a; } }
+@keyframes r-rally { 30% { translate: 4px 0; box-shadow: 0 0 0 2px #8ff0b0; } }
+
+/* the quest's traits and the family's Weak / Resist, top left */
+.run .r-traits { position: absolute; top: var(--s2); left: var(--s2); z-index: 5; display: flex; flex-wrap: wrap; gap: var(--s1); max-width: 34%; }
+.run .r-traits .k-chip { background: var(--panel); }
+
+/* the fight clock, top centre: time against the clock's start; red once the foes enrage */
+.run .r-clock { position: absolute; top: var(--s2); left: 50%; transform: translateX(-50%); z-index: 5; width: min(300px, 30%); display: grid; justify-items: center; gap: 3px; }
+.run .r-cbar { display: block; width: 100%; height: 6px; border-radius: 3px; background: rgba(0, 0, 0, .5); overflow: hidden; }
+.run .r-cbar i { display: block; height: 100%; background: #eef2f7; transform-origin: left; transform: scaleX(clamp(0, calc(var(--now) / var(--clock)), 1)); }
+.run .r-clab { display: inline-flex; gap: var(--s2); padding: 0 var(--s2); border-radius: var(--r-sm); background: rgba(20, 18, 15, .78); color: #fff;
+  font: 600 var(--t-xs)/1.5 var(--body); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.run .r-cend { color: #d8d2c6; }
+.run .r-clock.hot .r-cbar i { background: #ff5a4a; transform: none; }
+.run .r-clock.hot .r-clab { background: #8f1d14; }
+.run .qstage.fighting .banner { top: 48px; }
+.run .r-paused { position: absolute; top: 58%; left: 50%; transform: translate(-50%, -50%); z-index: 6; padding: 4px 16px; border-radius: var(--r);
+  background: rgba(20, 18, 15, .85); color: #fff; font: 700 var(--t-lg) var(--display); }
+
+/* numbers: one a hit, staggered so quick hits do not stack; the reason tag rides under its number */
+.run .qstage .dmg { top: auto; bottom: calc(var(--sh) * .42 - var(--dy, 0px)); left: calc(50% + var(--dx, 0px)); display: grid; justify-items: center; line-height: 1;
+  font-size: 1.35rem; animation: r-rise calc(900ms / var(--spd)) ease-out forwards;
+  text-shadow: 0 0 2px #000, 0 0 2px #000, 0 2px 0 #000, 0 0 6px #000; } /* a dark outline: every number reads on sky and trees */
+.run .r-pops { position: absolute; left: 50%; top: calc(100% + 30px); width: 0; height: 0; }
+.run .qstage .r-pops .dmg { top: var(--dy, 0px); bottom: auto; animation-name: r-rise-s; }
+@keyframes r-rise-s { 70% { opacity: 1; } to { translate: 0 -22px; opacity: 0; } }
+@keyframes r-rise { 70% { opacity: 1; } to { translate: 0 -36px; opacity: 0; } } /* fully opaque until it is nearly gone */
+.run .qstage .dmg.center { top: 35%; bottom: auto; }
+.run .qstage .dmg.sm { font-size: 1.05rem; color: #fff; }
+.run .qstage .dmg.sm.bad { color: #ffb0a8; }
+.run .qstage .dmg.lg { font-size: 1.7rem; }
+.run .qstage .dmg.crit { font-size: 1.95rem; color: #ffcf40; }
+.run .qstage .dmg.ward { color: #a9dcff; font-size: 1.1rem; }
+.run .qstage .dmg.heal { font-size: 1.35rem; }
+.run .r-tag { margin-top: 3px; padding: 1px 5px; border-radius: 4px; background: rgba(20, 18, 15, .88); color: #fff; text-shadow: none;
+  font: 700 .68rem/1.25 var(--body); letter-spacing: .04em; text-transform: uppercase; }
+
+/* Magic: one wave over every foe, coloured by its damage type; a ward's shine */
+.run .r-wave { position: absolute; left: 44%; right: 0; top: 30%; bottom: 2%; z-index: 2; pointer-events: none; border-radius: 48px; opacity: 0; transform-origin: left;
+  --c: #ffe08a; background: linear-gradient(90deg, transparent, var(--c) 14%, var(--c) 86%, transparent); animation: r-wave calc(520ms / var(--spd)) ease-out forwards; }
+.run .r-wave.fire { --c: #ff6a10; } .run .r-wave.frost { --c: #2fa2f0; } .run .r-wave.lightning { --c: #ffe31a; } .run .r-wave.chaos { --c: #9a3cff; }
+@keyframes r-wave { 0% { opacity: 0; transform: scaleX(.2); } 35% { opacity: .7; transform: scaleX(1); } 100% { opacity: 0; transform: scaleX(1); } }
+.run .r-glint { position: absolute; inset: 15% 10% 5%; border-radius: 50%; pointer-events: none; opacity: 0;
+  box-shadow: inset 0 0 0 3px #a9dcff, 0 0 20px 6px rgba(169, 220, 255, .7); animation: r-glint calc(650ms / var(--spd)) ease-out; }
+@keyframes r-glint { 30% { opacity: 1; } }
+
+/* the result card: the outcome, then a row per merc with dealt, taken and healed against the fight's largest number */
+.run .r-card { position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%); z-index: 6; width: min(560px, 94%); padding: var(--s3) var(--s4);
+  border-radius: var(--r); background: rgba(20, 18, 15, .93); color: #f3f0ea; box-shadow: var(--sh2, 0 8px 24px rgba(0, 0, 0, .4)); animation: r-in .25s ease-out; }
+@keyframes r-in { from { opacity: 0; translate: 0 8px; } }
+.run .r-rh { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s3); margin-bottom: var(--s2); }
+.run .r-rh b { font: 700 var(--t-xl, 1.4rem) var(--display); }
+.run .r-card.good .r-rh b { color: #8ff0b0; } .run .r-card.bad .r-rh b { color: #ff9a8f; }
+.run .r-rh span { color: #d8d2c6; font: 600 var(--t-sm) var(--mono); }
+.run .r-rt { display: grid; grid-template-columns: minmax(80px, auto) repeat(3, minmax(70px, 1fr)); gap: var(--s2) var(--s3); align-items: center;
+  font: 600 var(--t-xs) var(--body); color: #d8d2c6; }
+.run .r-rr { display: contents; }
+.run .r-rn { display: inline-flex; align-items: center; gap: var(--s1); color: #fff; font: 600 var(--t-sm) var(--body); white-space: nowrap; }
+.run .r-rn .face { width: 26px; height: 26px; }
+.run .r-rn small { color: #ff9a8f; font-weight: 700; }
+.run .r-rr.down .face { filter: grayscale(1); opacity: .6; }
+.run .r-rs { display: flex; align-items: center; gap: var(--s1); }
+.run .r-rb { flex: 1; height: 8px; border-radius: 4px; background: rgba(255, 255, 255, .14); overflow: hidden; }
+.run .r-rb i { display: block; height: 100%; border-radius: 4px; }
+.run .r-rs.dealt i { background: #ffcf40; } .run .r-rs.taken i { background: #ff8a80; } .run .r-rs.healed i { background: #8ff0b0; }
+.run .r-rs b { min-width: 2.6em; text-align: right; color: #fff; font: 700 var(--t-sm) var(--mono); font-variant-numeric: tabular-nums; }
+@media (max-width: 700px) {
+  .run .r-plate .r-mv { display: none; }
+  .run .r-plate { padding-right: 2px; }
+  .run .r-atk { width: 36px; }
+  .run .r-traits { max-width: 40%; }
+  .run .r-clock { top: 44px; width: 40%; }
+  .run .qstage.fighting .banner { top: 82px; }
+  .run .r-rt { grid-template-columns: auto repeat(3, minmax(48px, 1fr)); gap: var(--s1) var(--s2); }
+  .run .r-rn > span { display: none; }
+}

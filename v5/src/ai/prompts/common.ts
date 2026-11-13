@@ -28,15 +28,13 @@ export const SKILL: Record<string, string> = {
   Tailoring: 'cloth and sewing', Survival: 'tracking and the wild', Artistry: 'art, song and show', Negotiation: 'talk and bargains',
   Leadership: 'leading people', Intimidation: 'threats', Lore: 'old writing and riddles', Smithing: 'metal and forges',
   Roguery: 'locks, traps and sneaking', 'Animal Handling': 'calming beasts', Doctor: 'wounds and sickness', Alchemy: 'potions and poisons',
-  // D-0296: the battle skills as the way someone fights
-  'Two-handed': 'a big two-handed weapon', Polearm: 'a spear or halberd', 'Weapon and Shield': 'a weapon and a shield', 'Dual Wield': 'two blades',
-  'Single Weapon': 'one blade', Unarmed: 'bare fists', Shooting: 'a bow', Throwing: 'thrown weapons', 'Fire Magic': 'fire spells',
-  'Frost Magic': 'frost spells', 'Lightning Magic': 'lightning spells', 'Holy Magic': 'holy prayers', 'Dark Magic': 'dark spells',
-  'Animal Companion': 'a beast at their side', Berserk: 'battle rage, with a big weapon or bare hands', // D-0333
+  // D-0556: the combat skills as the way someone fights
+  Melee: 'close combat, with weapons or bare hands', Ranged: 'bows, slings and thrown weapons', Magic: 'battle spells',
+  Spirit: 'holy, nature or fae powers that strike and help',
 };
 /** D-0294: ability mods as feel words (combat.md's table, numbers left out) */
 export const MOD: Record<string, string> = {
-  Potent: 'more damage', Leech: 'heals on hit', Keen: 'more crits', Quick: 'faster', Heavy: 'slow but huge', Charging: 'strong at the start',
+  Potent: 'more damage', Keen: 'more crits', Quick: 'faster', Heavy: 'slow but huge', Charging: 'strong early in the fight',
   'Slow Start': 'weak at first, strong later', Guarded: 'takes less damage', Evasive: 'dodges more', Cleaving: 'spills onto every foe',
   Focused: 'strong against a lone foe', Accurate: 'never misses', Warded: 'ignores thorns', Wounding: 'stops foes healing', Slayer: 'strong against bosses',
 };

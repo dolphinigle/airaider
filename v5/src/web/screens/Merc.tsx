@@ -1,21 +1,21 @@
 // Merc card as a hero sheet (D-0298, D-0319, D-0320; ui-language.md: one key number, the level bar with the Morale target, tips
 // for every source). The splash column (sticky; the poses play as an idle animation, the strip on tap); the sheet: the level Badge,
 // who icons and the ⚔ Power emblem (a captive: its 💰 price); the level block (XP, Morale toward the next level with its target
-// tick and this week's ghost, Level up or the missing piece); vitals; five attribute tiles; ability tiles (weak ones half size);
+// tick and this week's ghost, Level up or the missing piece); vitals; five attribute tiles; the attack tile (class, move, mods, style);
 // one bar a skill with its ⬆ star-up; traits and injuries as an icon grid; the room (cell) and equipped relic sockets; Dismiss and
 // every other listed choice in the ⋯ menu. Thralls use the same card (Terror for Morale). Numbers come from engine reads
 // (levelGate, levelUpPreview, moraleParts, xpBar, skillBar, power, fightMerc, attrText, attrEffects, starUpRows, costView, hungerStatus, captivePrice).
 
 import { useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
-import { ABILITIES, ATTRS, JOBS, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
+import { ATTRS, JOBS, MOVES, typeLabel, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import {
   P, ELEMENT_GLYPH, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
-  tenths, trainedLevel, unitStar, voiceExamples, wage, worthOf, type StarUpRow,
+  tenths, trainedLevel, unitStar, voiceExamples, wage, fighterView, type StarUpRow,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
-import { SKILL_ICON, byId, mercImg, pct, r1, type Pose } from '../look';
+import { CLASS_IMG, SKILL_ICON, byId, mercImg, pct, r1, type Pose } from '../look';
 import { ChoiceBtn, Splash, type Send } from '../ui';
 import { StarRow, TraitIcon } from '../icons';
 import { AttrIcon } from '../AttrIcon';
@@ -173,39 +173,24 @@ function Attrs({ m }: { m: Merc }) {
 
 // ------------------------------------------------------------ battle
 
+/** D-0556 item 13: the merc's one attack: class (icon, star, level), the move with its rule in plain words, mods, style and weapon. */
 function Abilities({ s, m }: { s: GameState; m: Merc }) {
-  const fm = fightMerc(s, m, maxHp(m));
-  if (!m.battle.length && !m.weak.length) return null;
+  const f = fighterView(s, m), b = m.battle[0], v = b ? m.skills[b.skill] : undefined;
   return (
     <div className="mc-abils" data-testid="abilities">
-      {m.battle.map(b => {
-        const v = m.skills[b.skill], ab = fm.abilities.find(x => x.id === b.ability && !x.weak), def = ABILITIES[b.ability];
-        return (
-          <span key={b.skill} className="mc-abil" {...tip([b.name, `${b.skin ?? b.skill}${v ? ` · Lv ${trainedLevel(m, b.skill)}` : ''}`, def?.effect,
-            ab && `hits ${Math.round(ab.hit)} ${ab.damageType} every ${r1(ab.cooldown)}s`, ab && `fights at Lv ${r1(ab.level)} · worth ${r1(worthOf(ab.id))}%/s`,
-            b.mods.length ? b.mods.map(x => (x.mod === 'to' ? `to ${x.type}` : `${x.mod}: ${MOD[x.mod] ?? ''}`)).join(' · ') : null])}>
-            <span className="mc-abic" aria-hidden="true">{SKILL_ICON[b.skill] ?? '⚔'}</span>
-            <span className="mc-abody">
-              <b className="mc-aname">{b.name}</b>
-              <span className="mc-arow">{v && <StarRow n={v.star} size="xs" tip={false} />}<span className="mc-lvb">{trainedLevel(m, b.skill)}</span>
-                {b.mods.map((x, i) => <span key={i} className="mc-mod" aria-hidden="true">{x.mod === 'to' ? ELEMENT_GLYPH[x.type ?? ''] ?? '✨' : MOD_ICON[x.mod] ?? '✨'}</span>)}</span>
-            </span>
-          </span>
-        );
-      })}
-      {m.weak.map(w => {
-        const v = m.skills[w.base], ab = fm.abilities.find(x => x.weak && x.skill === w.base), def = ABILITIES[w.ability];
-        return (
-          <span key={`weak:${w.base}`} className="mc-abil weak" {...tip([w.name, `Weak ability: half power, on ${w.base} Lv ${r1(abilityLevel(m, w.base))}`, def?.effect,
-            ab && `hits ${Math.round(ab.hit)} ${ab.damageType} every ${r1(ab.cooldown)}s · worth ${r1(worthOf(ab.id))}%/s`])}>
-            <span className="mc-abic" aria-hidden="true">{SKILL_ICON[w.base] ?? '•'}</span>
-            <span className="mc-abody">
-              <b className="mc-aname">{w.name}</b>
-              <span className="mc-arow">{v && <StarRow n={v.star} size="xs" tip={false} />}<span className="k-badge b-plain mc-half"><span className="k-bn">½</span></span></span>
-            </span>
-          </span>
-        );
-      })}
+      <span className={`mc-abil${b ? '' : ' weak'}`} {...tip([f.moveName, `${f.cls}: ${f.classRule}`, `${MOVES[f.move]?.name ?? f.move}: ${f.moveRule}`,
+        `hits ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s · fights at Lv ${r1(f.level)}`, b ? `Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}` : null,
+        b?.mods.length ? b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : `${x.mod}: ${MOD[x.mod] ?? ''}`)).join(' · ') : null])}>
+        <span className="mc-abic" aria-hidden="true">{b ? <img src={CLASS_IMG[b.skill]} alt="" style={{ width: '1.6em', height: '1.6em' }} /> : SKILL_ICON[f.skill] ?? '•'}</span>
+        <span className="mc-abody">
+          <b className="mc-aname">{f.moveName}</b>
+          <span className="mc-arow">{f.cls}{b ? ` · ${f.style}` : ` · ${f.skill}`}</span>
+          <span className="mc-arow">{v && <StarRow n={v.star} size="xs" tip={false} />}{b && <span className="mc-lvb">{trainedLevel(m, b.skill)}</span>}
+            {!b && <span className="k-badge b-plain mc-half"><span className="k-bn">½</span></span>}
+            {b?.mods.map((x, i) => <span key={i} className="mc-mod" aria-hidden="true">{x.mod === 'to' ? ELEMENT_GLYPH[typeLabel(x.type)] ?? ELEMENT_GLYPH[x.type ?? ''] ?? '✨' : MOD_ICON[x.mod] ?? '✨'}</span>)}</span>
+          <span className="mc-arow">{f.moveRule}</span>
+        </span>
+      </span>
     </div>
   );
 }

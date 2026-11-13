@@ -8,12 +8,12 @@
 
 import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
-import { ABILITIES, ATTRS } from '../../engine/data';
+import { MOVES, typeLabel, ATTRS } from '../../engine/data';
 import {
-  attrTenths, attrsText, freePens, freeRooms, housingFull, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
+  attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
   unitStar, wage,
 } from '../../engine/index';
-import { KIND_ICON, SKILL_ICON, byId, findChoice } from '../look';
+import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
 import { ChoiceBtn, Splash } from '../ui';
 import { Icon, IconKey, LeanChips, StarRow, TicketStar, UnitIcons, starNum } from '../icons';
 import { Badge, Chip, Drawer, IconBtn, ScreenHead, tip } from '../kit';
@@ -53,14 +53,14 @@ function Attrs({ m }: { m: Merc }) {
   );
 }
 
-/** Battle abilities as icons (a weak one half size); the name and what it does in the tip. */
+/** The merc's one attack as an icon: class and move, its rule, style and mods in the tip (a plain hit half size). */
 function Abilities({ m }: { m: Merc }) {
-  if (!m.battle.length && !m.weak.length) return null;
+  const b = m.battle[0];
   return (
     <span className="un-abils">
       <span className="un-abl" aria-hidden="true">⚔</span>
-      {m.battle.map(b => <Icon key={b.skill} shape="battle" glyph={SKILL_ICON[b.skill] ?? '⚔'} tip={[b.name, `battle ability on ${b.skill}`, ABILITIES[b.ability]?.effect ?? '']} />)}
-      {m.weak.map(w => <span key={`w${w.base}`} className="un-weak"><Icon shape="battle" glyph={SKILL_ICON[w.base] ?? '•'} tip={[w.name, `weak ability on ${w.base}: half power`, ABILITIES[w.ability]?.effect ?? '']} /></span>)}
+      {b ? <Icon shape="battle" glyph={classIcon(b.skill)} tip={[`${b.skill}: ${b.name}`, MOVES[b.move]?.rule ?? '', `${b.style}${b.weapon ? ` (${b.weapon})` : ''}`, b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)).join(', ')]} />
+        : <span className="un-weak"><Icon shape="battle" glyph={SKILL_ICON[bestSkill(m)] ?? '•'} tip={[m.plainHit, `no combat skill: a plain hit on ${bestSkill(m)}, half strength`]} /></span>}
     </span>
   );
 }

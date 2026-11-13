@@ -13,13 +13,13 @@
 import { P, levelRow, workW } from '../params';
 import { chance, float, int, pick, shuffle, weighted, type RngState } from '../rng';
 import {
-  ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, GENDERS, GOODS, INJURIES, JOBS, LEDGER, MARKS, MOODS,
-  PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_ABILITIES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
-  SKILL_ATTR, WEAK_IDS, WORK_SKILLS, ABILITIES, isBattleSkill, isWorkSkill, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
+  ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, FIGHT_STYLES, GENDERS, GOODS, INJURIES, JOBS, LEDGER,
+  ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
+  SKILL_ATTR, WORK_SKILLS, classMoves, isBattleSkill, isWorkSkill, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
   type WorkSkill,
 } from '../data';
 import type {
-  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Lean, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WeakAbilityState, WorkLine, WornEffect,
+  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Lean, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
 } from '../types';
 import { allUnits, clamp, err, findUnit, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
 import { applyForgeCommand, drawKind, forgeChoices, forgeOpen, materialSummary, newMaterial, qualityText, traitSell, traitText } from './forge';
@@ -70,12 +70,12 @@ export function attrText(m: Merc, a: Attr): string {
 export const hasTrait = (m: Merc, name: string): boolean => m.traits.some(t => t.name === name);
 /** D-0298, D-0320: an attribute's minor effect, linear in its distance from 10 (1% a point, sketch; D-0457: unrounded). */
 export const attrBonus = (m: Merc, a: Attr): number => P.roster.attrEffect * attrFrom10(m, a);
-/** An attribute's effect for the screens' tips, as fractions read from the rules' own params: `own`, its small effect (STR damage,
- * DEX attack speed, CON HP, D-0298, D-0332; INT non-battle skills, D-0334; CHA quest gold, D-0298), and `skills`, its pair skills'
- * factor (D-0346: a skill works at × (1 + 5% a point from 10)). */
+/** An attribute's effect for the screens' tips, as fractions read from the rules' own params: `own`, its small effect (CON HP,
+ * D-0298; INT non-battle skills, D-0334; CHA quest gold, D-0298; STR and DEX none since D-0556 cut their fight-wide bonuses), and
+ * `skills`, its pair skills' factor (D-0346: a skill works at × (1 + 5% a point from 10)). */
 export function attrEffects(m: Merc, a: Attr): { own: number; skills: number } {
   const d = attrFrom10(m, a), F = P.fight;
-  const per: Record<Attr, number> = { STR: F.attrDamage, DEX: F.attrCooldown, CON: F.attrHp, INT: P.roster.intSkill, CHA: P.quest.chaGold };
+  const per: Record<Attr, number> = { STR: 0, DEX: 0, CON: F.attrHp, INT: P.roster.intSkill, CHA: P.quest.chaGold };
   return { own: per[a] * d, skills: P.roster.skillAttr * d };
 }
 
@@ -120,8 +120,8 @@ const attrLevel = (m: Merc, skill: SkillName): number => Math.max(0, skillLevel(
 const intFactor = (m: Merc, skill: SkillName): number => (isBattleSkill(skill) ? 1 : 1 + P.roster.intSkill * attrFrom10(m, 'INT'));
 
 /**
- * D-0332 (D-0331 for weak abilities): the level an ability fights at: its skill's level × its attribute factor, floor 1.
- * D-0334's INT effect is for home work and checks, so a weak ability's base skill fights without it (Claude's reading).
+ * D-0332: the level a merc fights at with a skill: its level × its attribute factor, floor 1 (its class skill, else its best
+ * skill, D-0556 item 1). D-0334's INT effect is for home work and checks, so a best skill fights without it (Claude's reading).
  */
 export const abilityLevel = (m: Merc, skill: SkillName): number => Math.max(1, attrLevel(m, skill));
 
@@ -224,7 +224,7 @@ export function climbStar(r: RngState, floor: number): number {
 // ------------------------------------------------------------ making mercs (mercs.md "Rolling a merc's skills", "Traits")
 
 /** `leans`: the ticket's leans as given (D-0466); rolled first, at the reveal. */
-export interface NewMercOpts { thrall?: boolean; captive?: boolean; leans?: readonly Lean[]; battle?: 0 | 1 | 2; level?: number; ticket?: string | null; dropLevel?: number }
+export interface NewMercOpts { thrall?: boolean; captive?: boolean; leans?: readonly Lean[]; battle?: 0 | 1; level?: number; ticket?: string | null; dropLevel?: number }
 
 /**
  * D-0464 item 2: a unit's star, its best skill star: a readout for display and flavor only. No rule, price, odds, cap or board
@@ -255,6 +255,17 @@ function dealSkills(r: RngState, pool: readonly SkillName[], n: number, stars: n
   return out;
 }
 
+/** D-0561 item 3: deal up to n combat classes, each by its P.roster.classWeight (even) × the background's skew; no hold-back: handStars raises a pick to its minimum star. */
+function dealClasses(r: RngState, n: number, skew: readonly SkillName[], taken: SkillName[]): BattleSkill[] {
+  const left = BATTLE_SKILLS.filter(k => !taken.includes(k)), out: BattleSkill[] = [];
+  while (out.length < n && left.length) {
+    const x = weighted(r, left, k => (P.roster.classWeight[k] ?? 1) * (skew.includes(k) ? P.roster.backgroundSkew : 1));
+    left.splice(left.indexOf(x), 1);
+    out.push(x);
+  }
+  return out;
+}
+
 /** D-0298 step 6: the rolled stars go to the picks at random, swapped only where a minimum isn't met; one still short is raised to it. */
 export function handStars(r: RngState, picks: SkillName[], stars: number[]): number[] {
   const st = shuffle(r, stars);
@@ -267,17 +278,25 @@ export function handStars(r: RngState, picks: SkillName[], stars: number[]): num
 }
 
 /**
- * D-0293, D-0294: a battle skill's one locked ability: the engine deals three from the skill's pool and picks one (the AI's
- * pick in stage 6); its mods: the count from the skill star's odds (combat.md Open details), a random pick from the mod
- * list and the conversions, at most one conversion and never to the ability's own type.
+ * D-0556 item 13, D-0561 items 4, 5: a combat skill's state. The move: three dealt from the class's own pool, the engine picks
+ * one (the AI's pick once its reply lands). The mods: the count from the skill star's odds (combat.md Open details), dealt from
+ * the list less what repeats the class (Accurate to Ranged, Cleaving to Magic, Warded to all but Melee, Wounding beside Withering
+ * Blast) and the conversions (none to Magic or Spirit, never to its own type), at most one conversion. A Magic merc
+ * is dealt two elements, the first standing until the fight call picks (D-0562). The style (flavour): three dealt, the background's
+ * old skill's style first where it is one (D-0561 item 2), a Magic merc's its two elements' own and one other; the engine's pick is the first.
  */
-export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number): BattleSkillState {
-  const def = SKILL_ABILITIES[skill]!;
-  const dealt = pickSome(r, def.abilities, P.roster.abilityDeal), ab = pick(r, dealt);
+export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number, background = ''): BattleSkillState {
+  const moves = pickSome(r, classMoves(skill), P.roster.moveDeal), move = pick(r, moves);
+  const elements: DamageType[] | undefined = skill === 'Magic' ? pickSome(r, MAGIC_TYPES, 2) : undefined; // D-0562: two dealt, the AI picks
+  const type = elements?.[0];
   const odds = P.fight.modOdds[star] ?? P.fight.modOdds[Math.floor(star)] ?? [100];
   const count = weighted(r, odds.map((_, i) => i), i => odds[i]!);
-  const own = def.damageType as DamageType;
-  const pool: AbilityMod[] = [...ABILITY_MODS.map(mod => ({ mod })), ...DAMAGE_TYPES.filter(t => t !== own).map(type => ({ mod: 'to' as const, type }))];
+  const no = new Set<string>([
+    ...(skill === 'Ranged' ? ['Accurate'] : []), ...(skill === 'Magic' ? ['Cleaving'] : []), ...(skill !== 'Melee' ? ['Warded'] : []),
+    ...(moves.includes('withering-blast') ? ['Wounding'] : []),
+  ]);
+  const convert = skill === 'Melee' || skill === 'Ranged';
+  const pool: AbilityMod[] = [...ABILITY_MODS.filter(x => !no.has(x)).map(mod => ({ mod })), ...(convert ? DAMAGE_TYPES.filter(t => t !== 'Physical').map(t => ({ mod: 'to' as const, type: t })) : [])];
   const mods: AbilityMod[] = [], mixed = shuffle(r, pool);
   for (const m of mixed) {
     if (mods.length >= count) break;
@@ -286,36 +305,23 @@ export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number): 
   }
   // D-0294: the AI picks from an offer of about 2 × the count (the engine's picks and the next of the same shuffle: no extra draw)
   const offer = [...mods, ...mixed.filter(m => !mods.includes(m)).slice(0, mods.length)];
-  return { skill, ability: ab.id, mods, name: ab.name, skin: null, deal: { abilities: dealt.map(a => a.id), offer, take: mods.length } };
+  const n = P.roster.styleDeal;
+  let styles: string[];
+  if (elements) styles = [...elements.map(e => ELEMENT_STYLE[e as keyof typeof ELEMENT_STYLE]!), ...pickSome(r, MAGIC_OTHER_STYLES, n - elements.length)]; // D-0562
+  else {
+    const hint = (BACKGROUND_STYLES[background] ?? []).filter(x => FIGHT_STYLES[skill].includes(x)).slice(0, n);
+    styles = [...hint, ...pickSome(r, FIGHT_STYLES[skill].filter(x => !hint.includes(x)), n - hint.length)];
+  }
+  return { skill, move, mods, name: MOVES[move]!.name, style: styles[0]!, weapon: '', ...(type ? { type } : {}), deal: { moves, offer, take: mods.length, styles, ...(elements ? { elements } : {}) } };
 }
 
 /**
- * D-0331: the bases of a merc's n weak abilities: its highest-star non-battle skills, ties to the higher trained level, then
- * ALL_SKILLS order (the sort is stable). Every merc holds the three common skills, so two bases always exist.
+ * D-0556 item 1 (D-0331's rule): the skill a merc with no combat skill fights with: its highest-star non-combat skill, ties to
+ * the higher trained level, then ALL_SKILLS order (the sort is stable). Every merc holds the three common skills.
  */
-export function weakBases(m: Pick<Merc, 'skills'>, n: number): WorkSkill[] {
+export function bestSkill(m: Pick<Merc, 'skills'>): WorkSkill {
   const held = ALL_SKILLS.filter((k): k is WorkSkill => isWorkSkill(k) && !!m.skills[k]);
-  return held.sort((a, b) => m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level).slice(0, n);
-}
-
-/**
- * D-0331: a merc's weak abilities, one per ability its battle skills leave short of P.roster.abilities (two): the engine
- * picks a different one of the five for each slot (the AI's pick once its reply lands), then deals each slot three: its own
- * pick and two more, never one another slot holds, so the AI is never shown a move it can't take. The first slot sits on
- * the top non-battle skill, the second on the next.
- */
-export function rollWeak(r: RngState, m: Pick<Merc, 'skills' | 'battle'>): WeakAbilityState[] {
-  const bases = weakBases(m, Math.max(0, P.roster.abilities - m.battle.length)), picks = pickSome(r, WEAK_IDS, bases.length);
-  return bases.map((base, i) => {
-    const ab = picks[i]!, deal = shuffle(r, [ab, ...pickSome(r, WEAK_IDS.filter(id => !picks.includes(id)), P.roster.abilityDeal - 1)]);
-    return { base, ability: ab, name: ABILITIES[ab]!.name, deal };
-  });
-}
-
-/** D-0331: seat the weak abilities on the merc's top non-battle skills as they stand now (a starter's opening skill, the AI's picks). */
-export function rebaseWeak(m: Merc): void {
-  const bases = weakBases(m, m.weak.length);
-  m.weak.forEach((w, i) => { w.base = bases[i]!; });
+  return held.sort((a, b) => m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level)[0] ?? 'Athletics';
 }
 
 /**
@@ -377,7 +383,7 @@ export function equipEffect(relic: Relic): WornEffect {
   }
   return out;
 }
-const isMagic = (b: string): boolean => b.endsWith(' Magic');
+const isMagic = (b: string): boolean => b === 'Magic' || b === 'Spirit'; // D-0561 item 12: the Magic umbrella covers Magic and Spirit
 /** D-0431: an equipped relic's effect as a short line ("+0.8 Doctor, +1.0 STR"; "no Skill or Attribute quality"); with `m`, a skill it does not hold is marked. */
 export function equipText(relic: Relic, m?: Merc): string {
   const e = equipEffect(relic), q = relic.qualities.filter(x => x.group === 'Skill' && (x.value === 'Combat' || x.value === 'Magic'));
@@ -385,7 +391,7 @@ export function equipText(relic: Relic, m?: Merc): string {
   const skills = Object.entries(e.skills).filter(([sk]) => !(umbrella.has('Combat') && isBattleSkill(sk) && !isMagic(sk)) && !(umbrella.has('Magic') && isMagic(sk)));
   const parts = [
     ...skills.map(([sk, v]) => `+${tenths(v!)} ${sk}${m && !m.skills[sk as SkillName] ? ' (not held)' : ''}`),
-    ...q.map(x => `+${tenths(Math.min(P.slots.skillCapTenths, Math.round(x.star * P.slots.skillPerStarTenths)))} every ${x.value === 'Combat' ? 'non-magic battle' : 'Magic'} skill`),
+    ...q.map(x => `+${tenths(Math.min(P.slots.skillCapTenths, Math.round(x.star * P.slots.skillPerStarTenths)))} ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'}`),
     ...Object.entries(e.attrs).map(([a, v]) => `+${tenths(v!)} ${a}`),
   ];
   return parts.join(', ') || 'no Skill or Attribute quality';
@@ -433,10 +439,10 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const race = (trait('race') as Race | undefined) ?? pick(r, RACES), gender = trait('gender') ?? pick(r, GENDERS), background = pick(r, Object.keys(BACKGROUNDS));
   const skew = BACKGROUNDS[background] ?? [];
   const lw = hit.filter(l => l.group === 'Skill' && isWorkSkill(l.name)).map(l => l.name as WorkSkill);
-  const lb = hit.filter(l => l.group === 'Skill' && isBattleSkill(l.name)).map(l => l.name as BattleSkill).slice(0, 2);
+  const lb = hit.filter(l => l.group === 'Skill' && isBattleSkill(l.name)).map(l => l.name as BattleSkill).slice(0, 1); // D-0556: 0 or 1 combat skill
   const leanFloor = (k: SkillName): number => Math.max(hit.find(l => l.group === 'Skill' && l.name === k)?.star ?? 1.5, minStar(k));
 
-  const nBattle = Math.max(lb.length, opts.battle ?? weighted(r, [0, 1, 2] as const, n => p.battleCount[n]!)); // 1
+  const nBattle = Math.max(lb.length, opts.battle ?? weighted(r, [0, 1] as const, n => p.battleCount[n]!)); // 1 (D-0561 item 3: 0 or 1)
   const count = weighted(r, p.starredCount, x => x[1])[0];                                                   // 2
   const slots = Math.max(1, count - (nBattle ? 1 : 0), lw.length), freeN = slots - lw.length;               // non-battle slots, the leans' first
   const restN = Math.max(0, freeN - 1);                                                                      // wild + combat slot
@@ -446,7 +452,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const taken: SkillName[] = [...lw, ...lb];
   const wild = freeN ? pick(r, WORK_SKILLS.filter(k => !taken.includes(k))) : null;                         // 4
   const workDeal = dealSkills(r, WORK_SKILLS.filter(k => k !== wild && !taken.includes(k)), p.dealFactor * restN, workStars, skew, wild ? [wild] : []); // 5
-  const battleDeal = dealSkills(r, BATTLE_SKILLS.filter(k => !taken.includes(k)), p.dealFactor * (nBattle - lb.length), battleStars, skew);
+  const battleDeal = dealClasses(r, p.dealFactor * (nBattle - lb.length), skew, taken);
   const work = [...(wild ? [wild] : []), ...pickSome(r, workDeal, restN)];                                   // 6
   const picked = pickSome(r, battleDeal, nBattle - lb.length) as BattleSkill[], battle = [...lb, ...picked];
 
@@ -458,14 +464,13 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   picked.forEach((b, i) => { skills[b] = { star: pStars[i]!, level: 1, xp: 0 }; });
   const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits, then the room's wants
-  const battleStates = battle.map(b => rollBattleSkill(r, b, skills[b]!.star)), traits = rollTraits(r, race, gender, background, body), wants = rollWants(r, race);
-  const weak = rollWeak(r, { skills, battle: battleStates });                                               // D-0331: two abilities
+  const battleStates = battle.map(b => rollBattleSkill(r, b, skills[b]!.star, background)), traits = rollTraits(r, race, gender, background, body), wants = rollWants(r, race);
   // D-0427, D-0431: its room's (a thrall's cell's) slot Type and its equipped slot's, dealt last so the earlier draws keep their order
   const roomAsk = dealAsk(r, held ? 'cell' : 'room'), equipAsk = held ? [] : dealAsk(r, 'equip');
 
   const m: Merc = {
     id, name: fallbackName(s, id), thrall: !!opts.thrall, ...(opts.captive ? { captive: true } : {}), level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
-    battle: battleStates, weak, traits, injuries: [],
+    battle: battleStates, plainHit: battleStates.length ? '' : MOVES.plain!.name, traits, injuries: [],
     morale: 0, needs: {}, moraleLevel: 1, wants, roomAsk, equipAsk, persona: '', backstory: backstoryLine(s, id, background, race, held),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
     // the result never claims a skill the unit lacks (a third battle lean on an old ticket finds no slot: no)
@@ -491,8 +496,8 @@ export function starters(s: GameState): Merc[] {
   const out: Merc[] = [];
   for (let i = 0; i < P.start.starters; i++) {
     const founder = i === 0, f = P.start.founderLean;
-    const leans: Lean[] = founder ? [{ group: 'Skill', name: pick(s.rng, BATTLE_SKILLS.filter(k => minStar(k) <= f.star)), star: f.star, strength: f.strength }] : [];
-    const m = newMerc(s, { leans, battle: founder ? P.start.founderBattle : undefined });
+    const leans: Lean[] = founder ? [{ group: 'Skill', name: pick(s.rng, BATTLE_SKILLS.filter(k => P.start.founderClasses.includes(k) && minStar(k) <= f.star)), star: f.star, strength: f.strength }] : [];
+    const m = newMerc(s, { leans, battle: founder ? 1 : undefined });
     m.joined = 1;
     out.push(m);
   }
@@ -504,7 +509,6 @@ export function starters(s: GameState): Merc[] {
     if (out.slice(1).some(m => m.skills[k])) return; // BT-001: held by a starter who stays home (the founder quests most and its Job idles), else one is handed it
     order[i % order.length]!.skills[k] = { star: minStar(k), level: 1, xp: 0 };
   });
-  for (const m of out) rebaseWeak(m); // D-0331: an opening skill may now be a starter's top skill
   return out;
 }
 
@@ -535,10 +539,10 @@ const traitSlotOf = (r: Relic): number => (r.traits ?? []).reduce((a, t) => a + 
 const isBattleLean = (l: Lean): boolean => l.group === 'Skill' && isBattleSkill(l.name);
 export function newTicket(s: GameState, kind: TicketKind, quality: number, level: number, from: Ticket['from'], given: readonly Lean[] = [], deal = true): Ticket {
   const dealt = !deal ? [] : kind === 'material' ? dealMaterialLeans(s.rng, quality, levelStarCap(level)) : dealUnitLeans(s.rng, quality);
-  // a given lean (a premium's or prize's promise) wins a clash; a dealt battle-skill lean past the two a unit fights with
-  // (newMerc applies at most two) is dropped, so every lean on a ticket can apply (D-0466 item 2)
+  // a given lean (a premium's or prize's promise) wins a clash; a dealt combat-skill lean past the one a unit fights with
+  // (newMerc applies at most one, D-0556) is dropped, so every lean on a ticket can apply (D-0466 item 2)
   let nb = given.filter(isBattleLean).length;
-  const leans = [...given, ...dealt.filter(l => !given.some(g => g.name === l.name || (g.kind && g.kind === l.kind && l.kind !== 'body')) && (!isBattleLean(l) || nb++ < 2))];
+  const leans = [...given, ...dealt.filter(l => !given.some(g => g.name === l.name || (g.kind && g.kind === l.kind && l.kind !== 'body')) && (!isBattleLean(l) || nb++ < 1))];
   const star = kind === 'material' ? quality : unitTicketStar(leans), id = newId(s, 't');
   return { id, kind, star, level, leans, from, week: s.week, text: ticketLine(s, { id, kind, star, leans }) };
 }
@@ -750,20 +754,34 @@ export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>)
 /** Skills whose art row is not made yet: the sheet falls back to the unit's next-highest skill. Empty since Berserk's 12 sheets landed (E-0041). */
 export const ART_PENDING: ReadonlySet<SkillName> = new Set<SkillName>();
 const ART_RACE: Record<Race, string> = { human: 'human', elf: 'elf', wolfkin: 'wolfkin', catfolk: 'catkin', dragonkin: 'dragonkin', orc: 'orc' };
+/**
+ * D-0561 item 13: a combat skill's art slug. A style keeps the old skill's art where one is named alike (Two-handed, Polearm,
+ * Weapon and shield, Dual wield, Single weapon, Unarmed, Berserk, Throwing, Holy, Animal companion, and Magic's four elements);
+ * the rest fall back to one picture per class (a Magic merc's by its type). No art is generated in this build (E-0206's).
+ */
+const STYLE_ART: Record<string, string> = {
+  'Two-handed': 'two-handed', Polearm: 'polearm', 'Weapon and shield': 'weapon-and-shield', 'Dual wield': 'dual-wield', 'Single weapon': 'single-weapon',
+  Unarmed: 'unarmed', Berserk: 'berserk', Throwing: 'throwing', Holy: 'holy-magic', 'Animal companion': 'animal-companion',
+  Fire: 'fire-magic', Frost: 'frost-magic', Lightning: 'lightning-magic', Dark: 'dark-magic',
+};
+const CLASS_ART: Record<string, string> = { Melee: 'single-weapon', Ranged: 'shooting', Spirit: 'holy-magic', Fire: 'fire-magic', Frost: 'frost-magic', Lightning: 'lightning-magic', Chaos: 'dark-magic' };
+const slug = (x: string): string => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 /** D-0327: the fixed-set sheet a merc or thrall shows, "<race>-<gender>/<skill slug>" ("orc-woman/two-handed"), from its top skill
- * that has art (ART_PENDING left out); null while its
- * race, gender or skills are not known (the GUI keeps the silhouette). The slug: lowercased, each run of non-alphanumerics a '-'. */
-export function artKey(m: Pick<Merc, 'skills' | 'traits'>): string | null {
+ * that has art (ART_PENDING left out); a combat skill's by its style (D-0561 item 13); null while its race, gender or skills are
+ * not known (the GUI keeps the silhouette). */
+export function artKey(m: Pick<Merc, 'skills' | 'traits'> & { battle?: Merc['battle'] }): string | null {
   const race = ART_RACE[m.traits.find(t => t.kind === 'race')?.name as Race], gender = m.traits.find(t => t.kind === 'gender')?.name, top = topSkill(m, ART_PENDING);
   if (!race || !gender || !top) return null;
-  return `${race}-${gender}/${top.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
+  const b = isBattleSkill(top) ? m.battle?.find(x => x.skill === top) : undefined;
+  const art = isBattleSkill(top) ? STYLE_ART[b?.style ?? ''] ?? CLASS_ART[top === 'Magic' ? b?.type ?? 'Fire' : top] ?? 'single-weapon' : slug(top);
+  return `${race}-${gender}/${art}`;
 }
 
 // ------------------------------------------------------------ short text summaries (labels and event lines)
 
-/** A unit's abilities (battle and weak) in words, or "no ability". */
+/** A unit's attack in words: "Bone Splitter (Melee, Cleaving Strike)", or its plain hit "Pick Jab (no combat skill, Mining)". */
 export const abilityText = (m: Merc): string =>
-  [...m.battle.map(b => `${b.name} (${b.skill})`), ...m.weak.map(w => `${w.name} (weak, ${w.base})`)].join(', ') || 'no ability';
+  m.battle[0] ? `${m.battle[0].name} (${m.battle[0].skill}, ${MOVES[m.battle[0].move]?.name ?? m.battle[0].move})` : `${m.plainHit || MOVES.plain!.name} (no combat skill, ${bestSkill(m)})`;
 /** A unit's attributes in words: D-0325, an attribute scales every skill it pairs with (±5% a point from 10, D-0346), so the keep /
  * hire choice shows them (E-0039 playtest r5); D-0457: one decimal. */
 export const attrsText = (m: Merc): string => ATTRS.map(a => `${a} ${tenths(attrTenths(m, a))}`).join(' ');

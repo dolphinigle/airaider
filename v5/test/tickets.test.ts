@@ -82,7 +82,7 @@ describe('D-0466 item 4: the ticket star, the budget and the value', () => {
   it('a unit ticket\'s star: the best starred lean\'s 1 + (★ − 1) × chance, + ½★ per further strong lean, rounded down to a half, 1★ to 5★', () => {
     expect(unitTicketStar([])).toBe(1);
     expect(unitTicketStar([G('Doctor', 4)])).toBe(4);
-    expect(unitTicketStar([G('Doctor', 4), { group: 'Skill', name: 'Two-handed', star: 3, strength: 'probably' }])).toBe(4.5);
+    expect(unitTicketStar([G('Doctor', 4), { group: 'Skill', name: 'Melee', star: 3, strength: 'probably' }])).toBe(4.5);
     expect(unitTicketStar([{ group: 'Skill', name: 'Doctor', star: 2, strength: 'maybe' }])).toBe(1); // 1.4
     expect(unitTicketStar([{ group: 'Skill', name: 'Doctor', star: 3, strength: 'probably' }])).toBe(2.5); // 2.5
     expect(unitTicketStar([G('Doctor', 5), G('Lore', 4), { group: 'Trait', kind: 'race', name: 'elf', strength: 'guaranteed' }])).toBe(5);
@@ -100,7 +100,7 @@ describe('D-0466 item 4: the ticket star, the budget and the value', () => {
       for (const l of t.leans) if (l.star != null) expect(l.star).toBeLessThanOrEqual(levelStarCap(8));
       const u = newTicket(s, 'recruit', 3, 1, 'inn');
       expect(u.star).toBe(unitTicketStar(u.leans));
-      expect(u.leans.filter(l => l.group === 'Skill' && ['Two-handed', 'Polearm', 'Weapon and Shield', 'Dual Wield', 'Single Weapon', 'Unarmed', 'Shooting', 'Throwing', 'Fire Magic', 'Frost Magic', 'Lightning Magic', 'Holy Magic', 'Dark Magic', 'Animal Companion', 'Berserk'].includes(l.name)).length).toBeLessThanOrEqual(2);
+      expect(u.leans.filter(l => l.group === 'Skill' && ['Melee', 'Ranged', 'Magic', 'Spirit'].includes(l.name)).length).toBeLessThanOrEqual(1); // D-0556: one combat skill
       expect(new Set(u.leans.map(l => l.name)).size).toBe(u.leans.length);
     }
   });
@@ -139,10 +139,10 @@ describe('D-0466: every ticket\'s leans appear in the reveal as given (engine fi
   });
   it('the CLI lists every Unknown\'s leans with their strengths next to the flavor line, and the met Stranger\'s leans with their rolls', () => {
     let s = plan(newGame({ seed: 13 }), 'unknowns');
-    const t = newTicket(s, 'recruit', 1, 1, 'inn', [G('Doctor', 4), { group: 'Skill', name: 'Two-handed', star: 3, strength: 'probably' }, { group: 'Trait', kind: 'gender', name: 'man', strength: 'guaranteed' }, { group: 'Trait', kind: 'race', name: 'wolfkin', strength: 'guaranteed' }]);
+    const t = newTicket(s, 'recruit', 1, 1, 'inn', [G('Doctor', 4), { group: 'Skill', name: 'Melee', star: 3, strength: 'probably' }, { group: 'Trait', kind: 'gender', name: 'man', strength: 'guaranteed' }, { group: 'Trait', kind: 'race', name: 'wolfkin', strength: 'guaranteed' }]);
     s.roster.tickets.push(t);
     const text = renderScreen(s, choices(s));
-    expect(text).toContain('leans: ● Guaranteed 4★ Doctor 🩺 · ◕ Probably 3★ Two-handed 🪓 · ● Guaranteed man ♂️ · ● Guaranteed wolfkin 🐺'); // X2: the strength glyph and the icon glyph beside the words
+    expect(text).toContain('leans: ● Guaranteed 4★ Doctor 🩺 · ◕ Probably 3★ Melee ⚔️ · ● Guaranteed man ♂️ · ● Guaranteed wolfkin 🐺'); // X2: the strength glyph and the icon glyph beside the words
     expect(text).toContain(t.text);
     s = step(s, { t: 'reveal', ticket: t.id }).state;
     const after = renderScreen(s, choices(s)), m = s.roster.met[0]!;
@@ -150,13 +150,13 @@ describe('D-0466: every ticket\'s leans appear in the reveal as given (engine fi
     expect(after).toContain('Guaranteed wolfkin 🐺: yes');
     expect(m.traits.find(x => x.kind === 'race')!.name).toBe('wolfkin');
   });
-  it('a promised lean counts toward the cap: at most two battle-skill leans per ticket, and every Guaranteed lean is held at the reveal', () => {
+  it('a promised lean counts toward the cap: at most one combat-skill lean per ticket (D-0556), and every Guaranteed lean is held at the reveal', () => {
     const s = plan(newGame({ seed: 16 }), 'unknowns');
     const isB = (l: Lean): boolean => l.group === 'Skill' && (BATTLE_SKILLS as readonly string[]).includes(l.name);
     let x = s;
     for (let i = 0; i < 60; i++) {
-      const t = newTicket(x, 'recruit', 4.5, 1, 'market', [i % 2 ? G('Polearm', 4) : G('Doctor', 4)]);
-      expect(t.leans.filter(isB).length).toBeLessThanOrEqual(2);
+      const t = newTicket(x, 'recruit', 4.5, 1, 'market', [i % 2 ? G('Melee', 4) : G('Doctor', 4)]);
+      expect(t.leans.filter(isB).length).toBeLessThanOrEqual(1);
       x.roster.tickets.push(t);
     }
     const ts = [...x.roster.tickets];
@@ -172,16 +172,16 @@ describe('D-0466: every ticket\'s leans appear in the reveal as given (engine fi
   });
   it('the AI is given the leans that applied as facts: the reveal call\'s known skills and fighting styles, outside its deal', () => {
     const s = newGame({ seed: 14 });
-    const m = newMerc(s, { leans: [G('Doctor', 3), G('Polearm', 3)] });
+    const m = newMerc(s, { leans: [G('Doctor', 3), G('Ranged', 3)] });
     s.roster.met.push(m);
     s.ai.requests = [];
     recruitRequest(s, m, false);
     const req = s.ai.requests.find(r => r.kind === 'recruit')!;
     if (req.kind !== 'recruit') throw new Error('no request');
     expect(req.known).toContain('Doctor');
-    expect(req.fights).toEqual(['Polearm']);
+    expect(req.fights).toEqual(['Ranged']);
     expect(req.work.deal).not.toContain('Doctor');
-    expect(req.battle.deal).not.toContain('Polearm');
+    expect(req.battle.deal).not.toContain('Ranged');
   });
 });
 

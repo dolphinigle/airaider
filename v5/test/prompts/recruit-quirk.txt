@@ -2,16 +2,15 @@
 You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a wolfkin woman, once an artisan.
-Traits: Fickle, Craven.
+A character's card: a wolfkin woman, once an officer.
+Traits: Wrathful, Lazy, Cruel, Sanguine.
 Speech quirk: often ends a line with ", friend".
-They already know Doctor (wounds and sickness), Lore (old writing and riddles).
-They fight with Polearm (a spear or halberd).
-skins: for the fighting style above, the name their card shows beside it, one or two plain words: their weapon.
-room: the style they prefer for their room, from: Medieval, Tribal, Classical.
-background: their exact former trade in one or two words, a specific kind of artisan.
-name: a given name that fits them, starting with Go.
-persona: two short sentences, under twenty-five words, the first starting "Trusts", the second "Lost": who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.
+They already know Doctor (wounds and sickness), Alchemy (potions and poisons).
+They fight with Magic (battle spells).
+room: the style they prefer for their room, from: Martial, Tribal, Gothic.
+background: their exact former trade in one or two words, a specific kind of officer.
+name: a given name that fits them, starting with Dre.
+persona: two short sentences, under twenty-five words, the first starting "Thinks", the second "Proud of": who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting" or "formal, polite".
 speechExamples: two plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist." Exactly one of them shows the quirk; the other is plain.
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.
@@ -27,7 +26,6 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "skins",
   "room",
   "background",
   "name",
@@ -37,36 +35,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "bio"
  ],
  "properties": {
-  "skins": {
-   "type": "array",
-   "items": {
-    "type": "object",
-    "additionalProperties": false,
-    "required": [
-     "skill",
-     "skin"
-    ],
-    "properties": {
-     "skill": {
-      "type": "string",
-      "enum": [
-       "Polearm"
-      ]
-     },
-     "skin": {
-      "type": "string"
-     }
-    }
-   },
-   "minItems": 1,
-   "maxItems": 1
-  },
   "room": {
    "type": "string",
    "enum": [
-    "Medieval",
+    "Martial",
     "Tribal",
-    "Classical"
+    "Gothic"
    ]
   },
   "background": {

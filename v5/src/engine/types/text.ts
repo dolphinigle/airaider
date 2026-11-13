@@ -52,15 +52,18 @@ export interface RecruitReq extends ReqBase {
 }
 
 /**
- * One battle skill's ability (D-0293, D-0294): pick one of three, its mods from the offer, and name it. A weak ability
- * (D-0331, `weak` true): `skill` is its base (non-battle) skill, no mods; the model picks and names it from that skill.
+ * D-0561 item 8: a merc's fight call. A fighter (`skill` its class): pick a style of three and name the exact weapon or school,
+ * pick one of three moves (plain name and rule), its mods from the offer, and name the move. `plain` (no combat skill; `skill`
+ * its best skill): only a name for its plain hit.
  */
 export interface AbilitiesReq extends ReqBase {
   kind: 'abilities';
-  skill: string; who: string; name: string; weak?: boolean;
-  deal: { name: string; text: string }[];       // the three abilities, effects in words
+  skill: string; who: string; name: string; plain?: boolean;
+  rule: string;                                  // the class's rule in words ('' for a plain hit)
+  elements: string[];                            // D-0562: a Magic merc's two dealt elements by their labels ('Fire', 'Dark'): pick one; else []
+  deal: { name: string; text: string }[];       // the three moves, rules in words
   offer: string[]; take: number;                 // mods: take `take` of the offer (at most one "to X")
-  skin: string;                                  // the weapon, school or beast as the card shows it (E-0040: names came from nowhere)
+  styles: string[];                              // the three styles: pick one
 }
 
 /**

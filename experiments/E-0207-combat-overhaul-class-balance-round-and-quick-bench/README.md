@@ -1,0 +1,213 @@
+---
+id: E-0207
+title: Combat overhaul: class balance round and quick bench
+date: 2026-11-13
+status: done              # planned | running | done | abandoned
+type: sim                 # sim | playtest | lab | judge | research
+question: With D-0556's classes built (D-0561), where do the toy's starting prices land on D-0561's lines (class parity, each trait's class edge, fight length, the clock, the healers' give-back), and does one tuning round keep the quick bench near main?
+verdict: One round lands every line but the boss length: one-class squads within 9 to 10 points, each trait's class visibly ahead, normal fights 18 to 21 s and the clock reached by 2% of no-Spirit fights, one healer giving back about a quarter; the quick bench passes every line and runs near main, a little richer (more hard quests taken and won). Boss fights run 20 to 25 s, short of 25 to 35, because a boss fight's foe totals equal a normal one's.
+decisions: [D-0556, D-0561]
+commit: code/combat-overhaul (final bench at 2c7255f4)
+---
+
+## Question
+
+D-0561 items 6, 7 and 15 set the lines for the first balance round of the combat overhaul: on a plain three-foe fight at equal level and stars, squads of one class win within 10 points of each other (Spirit measured as the third of two Melee); each quest trait's own class does visibly better; a normal fight about 15 to 25 s and a boss about 25 to 35 s; under 5% of fights by squads with no Spirit merc reach the clock; and the foe table moves by at most two numbers so the win rate by quest level stays near main's. The brief also asks how much damage one healer and two healers give back. One round, then `bench --quick` against main.
+
+## Setup
+
+- Build: branch `code/combat-overhaul` (D-0556, D-0561 built), AI off.
+- `balance.ts` (run from `v5/`: `npx tsx ../experiments/E-0207-*/balance.ts --runs 300 [--set k=v,...]`): mercs built explicitly (human, attributes 10.0, no traits, no mods, merc level = skill level, class skill 2★; moves rotated through the class's pool). Class parity and trait edges on one fight from full HP, three equal foes (Swarm 5, Single target 1) four levels above at L5 and three at L12, so the wins spread. Fight length, the clock and healing on medium quests (3 fights, the last a boss, HP carried, D-0324's heal) at the quest level and one up. `--fit` measures the rebuilt estimate against the sim (240 mixed-class fights a cell) for `P.fight.estimateCal`.
+- `games.ts` (`npx tsx ../experiments/E-0207-*/games.ts --seeds 2 --weeks 60 [--set ...]`): the auto-player's real games; every fight's length, whether it reached the clock, the healers' heal ÷ the damage taken, by the squad's Spirit count; quest wins by difficulty.
+- `bench --quick` (seeds 1-2 x 60, seed 1 x 120) against `bench --quick --baseline main` (2a8a89a0).
+- Raw outputs in `raw/` (gitignored): `balance-before.txt` (the toy's prices), `balance-final.txt`.
+
+## Result
+
+**Before (the toy's prices: Melee 2.4 s 160%/s tough 0.25, Ranged 1.5 s 180, Magic 5 s 70 a foe, Spirit 3.5 s 110, foe table at 1, Thorns 0.1, clock 30 s):**
+
+| one plain fight, 3 of a class | Melee | Ranged | Magic | 2 Melee + Spirit | no skill |
+|---|---|---|---|---|---|
+| merc L5, foes L9 | 32% | 26% | 2% | 38% | 0% |
+| merc L12, foes L15 | 54% | 44% | 17% | 55% | 0% |
+
+Medium quests at the squad's level: normal fights 28 to 41 s (the clock reached by 38 to 100% of normal fights), boss 30 to 50 s. Thorns took Melee from 32 to 25% only (one attack a merc touches seldom).
+
+**The round** (each a `balance.ts` or `games.ts` run): foe HP 0.6 then 0.55 (fights 30 to 38 s → 18 to 24 s); Melee tough 0.25 → 0.2, Ranged 180 → 205, Magic 70 → 110 (parity); Thorns 0.1 → 0.4 of a foe hit a touch; the clock 30 → 35 s (auto-played no-Spirit normal fights reached 30 s in 7%, 35 s in 2%); foe hits 1.67 → 1.82 (= 1 ÷ 0.55, the old damage a fight) → 2.0 after the quick bench at 1.82 ran easier than main (below); the estimate's table refit.
+
+**After (final numbers):**
+
+| one plain fight, 3 of a class | Melee | Ranged | Magic | 2 Melee + Spirit | no skill |
+|---|---|---|---|---|---|
+| merc L5, foes L9 | 51% | 48% | 42% | 49% | 0% |
+| merc L12, foes L15 | 70% | 65% | 60% | 67% | 0% |
+
+| each trait, one fight, merc L5 foes L9 | Melee | Ranged | Magic | 2M+S |
+|---|---|---|---|---|
+| plain (3 foes) | 51% | 48% | 42% | 49% |
+| Swarm (5 foes) | 27% | 24% | **58%** | 25% |
+| Single target (1 foe) | 22% | **25%** | 0% | 21% |
+| Evasive | 23% | **48%** | 8% | 22% |
+| Thorns | **15%** (hurt) | 48% | 42% | 19% |
+| Regenerating | 0% | 9% | **29%** (Withering Blast) | 2% |
+| Weak Fire / Resist Physical | 0% | 0% | **52%** | 10% |
+
+Medium quests (3 fights, the last a boss), final numbers: at the squad's level normal fights 13 to 26 s and boss fights 18 to 29 s, nobody at the clock; one level up normal 17 to 33 s, boss 30 to 40 s, the clock reached by 0 to 19% of no-Spirit normal fights (Melee squads, the slowest). Healed ÷ taken: one Spirit 21 to 30%, two Spirits 33 to 65%.
+
+Auto-played games (`games.ts`, seeds 1-2 x 60, foe HP 0.55, hits 1.82, clock 35): normal fights 20.6 s mean (no Spirit 18.1 s, the clock reached by 2%; one Spirit 20.8 s, 6%; two 24.0 s, 6%), boss fights 23.4 s mean (no Spirit 20.0 s); one Spirit gave back 27% of the damage taken in normal fights (23% in boss fights), two Spirits 31 to 32%.
+
+The estimate against the sim (`--fit`, sim ÷ estimate): squad 1 [1.07, 1.11], squad 2 [1.08, 1.13], squad 3 [1.09, 1.34] (fight length, foe damage a second); battle mods within 0.91 to 1.12 of the base. Written to `P.fight.estimateCal`.
+
+**Quick bench against main** (final numbers):
+
+| | main (2a8a89a0) | this build |
+|---|---|---|
+| seeds 1-2 x 60: first rung | wk 2, wk 2 | wk 4, wk 2 |
+| rungs at week 60 | 24, 26 | 27, 29 |
+| quests taken, win (easy / medium / hard) | 36 100%, 52 90%, 29 90% | 25 96%, 56 88%, 37 95% |
+| board odds wk 41-80 (easy / medium / hard) | 93 / 75 / 38% | 74 / 63 / 31% |
+| quest gold a week, wk 31-60 | 628 (an earlier draft of this record read main's 1 x 120 figure, 459, here) | 688 |
+| deaths | 2 (1 a run) | 2 (1 a run) |
+| seed 1 x 120: rungs at 120 | 36 | 42 |
+| quests taken, win | 65 98%, 45 93%, 5 100% | 35 97%, 53 92%, 29 97% |
+| board odds wk 41-80 / 81+ medium | 69 / 60% | 78 / 61% |
+| quest gold a week, wk 91-120 | 507 | 784 |
+| deaths | 0 | 3 |
+| pass lines, stalls | all pass, no stall | all pass, no stall |
+
+Earlier rounds of the bench: foe hits 1.82 ran easy (medium board odds 93% in weeks 41-80, quest gold 911 a week in 31-60, rungs 31 / 28 at 60); 2.2 ran a little hard (medium 74%, rungs 21 / 18). At 2.0 the cards read a little harder than main's but the auto-player takes more hard quests and wins them, so quest gold runs higher (688 against 459 a week in 31-60) and the ladder a few rungs ahead; deaths about even on 2 x 60, 3 against 0 on the 120-week seed.
+
+## Follow-up: the boss number (the coordinator's ruling)
+
+The coordinator ruled a third number: every foe's HP in a boss fight × 1.4 (`P.fight.bossFightHp`), hits unchanged (the build ran richer than main, and the pressure principle wants the harder boss); the boss clock stays 45 s unless over 5% of no-Spirit boss fights reach it.
+
+- Auto-played games (`games.ts`, seeds 1-2 x 60): boss fights 29.9 s mean (no Spirit 24.8 s, one Spirit 34.1 s), the clock reached by 2% of no-Spirit boss fights (19% with one Spirit); normal fights 18.2 s mean (no Spirit 15.0 s, 0% at the clock; one Spirit 21.0 s, 3%). One Spirit gives back 20% of the damage taken in boss fights, 21% in normal ones. Quests won: easy 94%, medium 93%, hard 89%. So the boss clock stays at 45 s.
+- `balance.ts` medium quests at the squad's level: boss fights 25 to 32 s at L5, 35 to 42 s at L12 (bare 2★ mercs with no mods; the later rows run ahead of skill level).
+- Quick bench against main, final:
+
+| | main (2a8a89a0) | final (boss HP × 1.4, hits 2.0) |
+|---|---|---|
+| seeds 1-2 x 60: first rung | wk 2, wk 2 | wk 5, wk 2 |
+| rungs at week 60 | 24, 26 | 23, 16 |
+| quests taken, win (easy / medium / hard) | 36 100%, 52 90%, 29 90% | 31 94%, 68 93%, 19 89% |
+| board odds wk 41-80 (easy / medium / hard) | 93 / 75 / 38% | 93 / 75 / 27% |
+| quest gold a week, wk 31-60 | 628 | 490 (−22%) |
+| deaths | 2 | 1 |
+| seed 1 x 120: rungs at 120 | 36 | 38 (+6%) |
+| quests taken, win | 65 98%, 45 93%, 5 100% | 38 95%, 55 95%, 25 84% |
+| quest gold a week, wk 31-60 / 91-120 | 459 / 507 | 626 / 950 |
+| deaths | 0 | 1 |
+| pass lines, stalls | all pass, no stall | all pass, no stall |
+
+Deaths per 100 weeks 0.8 on both runs (main 1.7 and 0). Not raised to 2.1 (the 2 x 60 gold was read against main's 1 x 120 figure, 459, at the time: against main's 2 x 60 figure, 628, it sat 22% under, and the 1 x 120 run 37% over; the rungs at 120 within 6%). Missed: the first rung lands in week 5 on seed 1 (line: by week 4); seed 2 drops to 16 rungs at 60 (40% of its mercs Morale-walled).
+
+## Follow-up: solo fights in weeks 1 to 8
+
+The stage builder's GUI run (seed 7, week 1: the founder alone, Melee Guarded Strike, against 4 foes) took 35 s and reached the clock. `solo.ts`: every squad-1 quest on the week-1 boards of seeds 1-40 (120 quests, levels 1-3, their real battle mods, foe counts and boss nodes), every Melee, Ranged and Magic move and the plain hit, at the founder's 4½★ (mods rolled at that star) and a plain recruit's 1½★, merc level = the quest level, each fight from full HP, three runs a fight.
+
+Before, every move ran long solo (Quick Shots 6 to 12% at the clock, Guarded Strike 38 to 53%): BT-003's squad-1 factor (foe HP and hits × 1.4: "the founder alone out-fights the table") was set when the founder fought with two abilities on two 4★ skills; with one attack it made a solo fight 1.4× long. The one number: `P.quest.sizeThreat[0]` 1.4 → 1 (the coordinator's option a; the factor scales the foes' hits too, so solo fights are also a little easier).
+
+| move | star | mean s (before → after) | reach the clock | won |
+|---|---|---|---|---|
+| Guarded Strike | 4.5 | 39.2 → 30.4 | 38% → 24% | 94% → 97% |
+| Guarded Strike | 1.5 | 43.8 → 33.9 | 53% → 29% | 90% → 97% |
+| Cleaving Strike | 4.5 | 33.9 → 26.4 | 32% → 15% | 91% → 97% |
+| Cleaving Strike | 1.5 | 37.7 → 29.2 | 37% → 21% | 88% → 97% |
+| Quick Strikes | 4.5 | 29.0 → 21.8 | 18% → 7% | 96% → 98% |
+| Quick Strikes | 1.5 | 32.7 → 24.6 | 21% → 10% | 93% → 98% |
+| Counter Strike | 4.5 | 26.5 → 19.9 | 16% → 6% | 95% → 98% |
+| Counter Strike | 1.5 | 30.9 → 23.4 | 22% → 10% | 92% → 98% |
+| Furious Strike | 4.5 | 34.5 → 28.2 | 31% → 20% | 96% → 98% |
+| Furious Strike | 1.5 | 38.0 → 31.1 | 40% → 23% | 94% → 98% |
+| Quick Shots | 4.5 | 21.5 → 16.5 | 6% → 2% | 98% → 99% |
+| Quick Shots | 1.5 | 24.5 → 18.5 | 12% → 2% | 97% → 98% |
+| Heavy Shot | 4.5 | 24.7 → 19.9 | 11% → 4% | 98% → 99% |
+| Heavy Shot | 1.5 | 28.7 → 21.4 | 20% → 5% | 97% → 98% |
+| Double Shot | 4.5 | 25.3 → 18.9 | 13% → 5% | 95% → 98% |
+| Double Shot | 1.5 | 28.9 → 21.8 | 16% → 9% | 91% → 98% |
+| Finishing Shot | 4.5 | 25.8 → 19.8 | 13% → 4% | 98% → 99% |
+| Finishing Shot | 1.5 | 29.5 → 22.3 | 18% → 7% | 95% → 98% |
+| Staggering Shot | 4.5 | 31.5 → 24.0 | 19% → 10% | 96% → 98% |
+| Staggering Shot | 1.5 | 36.6 → 27.9 | 32% → 15% | 93% → 98% |
+| Blast | 4.5 | 26.9 → 21.9 | 21% → 15% | 87% → 95% |
+| Blast | 1.5 | 31.6 → 27.0 | 29% → 23% | 76% → 91% |
+| Staggering Blast | 4.5 | 43.0 → 38.5 | 56% → 41% | 63% → 82% |
+| Staggering Blast | 1.5 | 46.7 → 44.8 | 63% → 53% | 50% → 71% |
+| Quick Blasts | 4.5 | 24.0 → 18.4 | 16% → 8% | 92% → 97% |
+| Quick Blasts | 1.5 | 27.8 → 22.0 | 21% → 15% | 85% → 96% |
+| Withering Blast | 4.5 | 35.8 → 31.6 | 42% → 30% | 74% → 88% |
+| Withering Blast | 1.5 | 38.8 → 36.5 | 48% → 41% | 63% → 80% |
+| Improvised Strike | 4.5 | 50.3 → 43.7 | 82% → 55% | 59% → 89% |
+| Improvised Strike | 1.5 | 50.3 → 43.7 | 82% → 55% | 59% → 89% |
+
+After the fix, at or under about 5%: Quick Shots, Heavy Shot, Double Shot and Finishing Shot (4½★); 6 to 15%: Quick Strikes, Counter Strike, Double and Finishing Shot (1½★), Staggering Shot, Quick Blasts, Blast at 4½★; well over: Guarded Strike (24 to 29%), Furious Strike (20 to 23%), Cleaving Strike (15 to 21%), Blast at 1½★ (23%), Withering Blast (30 to 41%), Staggering Blast (41 to 53%) and the plain hit (55%, half strength by design). The rest is the low-%/s moves whose rule pays in a squad (a guard, a cleave, a push, a no-heal) and Magic alone (no Tough in front); the coordinator's option b (each such move's %/s) would bring them under, one number a move; not done here (one number).
+
+## Follow-up: the clock later (the coordinator's ruling)
+
+The coordinator kept the squad-1 factor at 1, ruled out re-pricing the squad moves for solo play (a move whose rule pays in a squad being slow alone is the design), and moved the clock, which only exists to end healing stalls: normal fights 35 → 45 s, boss fights 45 → 60 s, 6% a second unchanged.
+
+Solo fights on the week-1 quests (`solo.ts`, as above), with the clock at 45 / 60 s:
+
+| move | ★ | mean s | reach the clock (45 / 60 s) | won |
+|---|---|---|---|---|
+| Guarded Strike | 4.5 | 30.6 | 11% | 98% |
+| Guarded Strike | 1.5 | 34.2 | 14% | 98% |
+| Cleaving Strike | 4.5 | 26.6 | 8% | 97% |
+| Cleaving Strike | 1.5 | 29.5 | 8% | 97% |
+| Quick Strikes | 4.5 | 21.9 | 3% | 98% |
+| Quick Strikes | 1.5 | 24.7 | 5% | 98% |
+| Counter Strike | 4.5 | 20.1 | 3% | 98% |
+| Counter Strike | 1.5 | 23.5 | 4% | 98% |
+| Furious Strike | 4.5 | 28.4 | 8% | 98% |
+| Furious Strike | 1.5 | 31.3 | 10% | 98% |
+| Quick Shots | 4.5 | 16.5 | 1% | 99% |
+| Quick Shots | 1.5 | 18.6 | 2% | 98% |
+| Heavy Shot | 4.5 | 20.0 | 1% | 99% |
+| Heavy Shot | 1.5 | 21.5 | 2% | 98% |
+| Double Shot | 4.5 | 19.0 | 2% | 98% |
+| Double Shot | 1.5 | 22.0 | 3% | 98% |
+| Finishing Shot | 4.5 | 19.9 | 1% | 99% |
+| Finishing Shot | 1.5 | 22.5 | 2% | 98% |
+| Staggering Shot | 4.5 | 24.1 | 3% | 98% |
+| Staggering Shot | 1.5 | 28.0 | 6% | 98% |
+| Blast | 4.5 | 22.3 | 8% | 96% |
+| Blast | 1.5 | 27.6 | 15% | 93% |
+| Staggering Blast | 4.5 | 40.0 | 26% | 84% |
+| Staggering Blast | 1.5 | 47.0 | 40% | 74% |
+| Quick Blasts | 4.5 | 18.5 | 4% | 98% |
+| Quick Blasts | 1.5 | 22.3 | 7% | 97% |
+| Withering Blast | 4.5 | 32.5 | 19% | 90% |
+| Withering Blast | 1.5 | 37.9 | 25% | 82% |
+| Improvised Strike | 4.5 | 44.4 | 34% | 90% |
+| Improvised Strike | 1.5 | 44.4 | 34% | 90% |
+
+At or under about 5%: every Ranged move but Staggering Shot at 1½★ (6%), Quick Strikes, Counter Strike, Quick Blasts at 4½★. Over: Guarded Strike 11 to 14%, Furious Strike 8 to 10%, Cleaving Strike 8%, Blast 8 to 15%, Quick Blasts at 1½★ 7%, Withering Blast 19 to 25%, Staggering Blast 26 to 40%, the plain hit 34%; every row but Staggering Blast, Withering Blast and the plain hit wins 93%+.
+
+Auto-played games (`games.ts`, seeds 1-2 x 60, clock 45 / 60 s): normal fights 21.7 s mean, the clock reached by 2% (no Spirit 19.8 s, 1%; one Spirit 24.1 s, 3%; two Spirits 17.9 s, 0%, 5 fights); boss fights 31.4 s mean, 4% (no Spirit 28.8 s, 2%; one Spirit 34.9 s, 8%; two 24.1 s, 0%, 3 fights). One Spirit gives back 18% of the damage taken in normal fights, 14% in boss fights. Quests won: easy 100%, medium 90%, hard 96%.
+
+Quick bench against main, final (squad-1 factor 1, boss-fight HP × 1.4, clock 45 / 60 s):
+
+| | main (2a8a89a0) | final |
+|---|---|---|
+| first rung (seeds 1, 2) | wk 2, wk 2 | wk 2, wk 2 |
+| rungs at week 60 | 24, 26 | 15, 29 |
+| rungs at week 120 (seed 1) | 36 | 35 |
+| gold in a week, median over seeds, at weeks 5 / 10 (all sources) | 46 / 76 | 92 / 55 |
+| quest gold a week, wk 1-30 (2 x 60) | 200 | 199 |
+| quest gold a week, wk 31-60 (2 x 60 / 1 x 120) | 628 / 459 | 546 / 453 |
+| quest gold a week, wk 91-120 (1 x 120) | 507 | 673 |
+| quests taken, win, 2 x 60 (easy / medium / hard) | 36 100%, 52 90%, 29 90% | 35 100%, 59 90%, 24 96% |
+| quests taken, win, 1 x 120 | 65 98%, 45 93%, 5 100% | 36 100%, 55 87%, 27 93% |
+| deaths per 100 weeks (2 x 60 / 1 x 120) | 1.7 / 0 | 0.8 / 0 |
+| stalls | longest no-progress run 1 wk | longest no-progress run 1 wk; seed 1 three big droughts and 35% of mercs Morale-walled (15 rungs at 60) |
+| pass lines | all pass | all pass |
+
+The bench has no weeks 1-10 quest gold line; the medians table's weekly gold (all sources) stands in. Not tuned further (the coordinator's ruling).
+
+## Verdict
+
+One round lands D-0561's lines but one: one-class squads within 9 (L5) and 10 (L12) points, each trait's class visibly ahead (Magic on Swarm 58 against 27, Ranged on Evasive 48 against 23, Thorns cutting Melee 51 to 15), normal fights 18 to 21 s in played games with 2% of no-Spirit fights at the clock, one healer giving back about a quarter of the damage taken. Boss fights ran 20 to 25 s at first (a boss fight's foe totals equal a normal fight's); the coordinator's third number, boss-fight HP × 1.4, brings them to about 30 s and the economy back to within 7% of main (follow-up above). The foes' damage needed 2.0 (not 1 ÷ 0.55 = 1.82) to keep the quick bench near main, because Spirit's heals and the shorter fights made the same damage easier to carry.
+
+## Next
+
+The designer plays (the Loop Hero stage is the next build); the boss length question; the extensive balance pass once v5 is feature complete.

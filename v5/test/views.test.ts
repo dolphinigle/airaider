@@ -149,6 +149,7 @@ describe('week/views: moraleSources, the Morale list (D-0541)', () => {
     const s = clone(s0), m = s.roster.mercs.find(x => (moraleParts(s0, x).needs.Food ?? 0) > 0)!;
     for (const g of LEDGER.needs.Food!.flatMap(r => r.goods)) s.stock[g] = 0;
     s.base.flows = {};
+    s.events.active = []; // no week event meets Food free (the auto-played fixture may hold one)
     const food = moraleSources(s, m).rows.find(r => r.label === 'Food')!;
     expect(food.value).toBe(0);
     expect(food.tip[0]).toMatch(/ out$/);
@@ -334,7 +335,7 @@ describe('views/levelUpPreview and roster/attrEffects: the merc card\'s previews
     const m = clone(s0.roster.mercs[0]!);
     for (const a of ['STR', 'DEX', 'CON', 'INT', 'CHA'] as const) {
       m.attrs[a] = 120 - (attrTenths(m, a) - m.attrs[a]); // reads 12.0
-      const e = attrEffects(m, a), per = { STR: P.fight.attrDamage, DEX: P.fight.attrCooldown, CON: P.fight.attrHp, INT: P.roster.intSkill, CHA: P.quest.chaGold }[a];
+      const e = attrEffects(m, a), per = { STR: 0, DEX: 0, CON: P.fight.attrHp, INT: P.roster.intSkill, CHA: P.quest.chaGold }[a];
       expect(e.own).toBeCloseTo(per * 2);
       expect(e.skills).toBeCloseTo(P.roster.skillAttr * 2);
     }
@@ -349,6 +350,7 @@ describe('week/views: an assign before it is pressed', () => {
     // the Library's slots are emptied first, so the assign has a free slot whatever the auto-played weeks left there
     for (const j of s.base.buildings.Library!.jobs) j.workers = [];
     const m0 = s.roster.mercs[0]!;
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== m0.id); // m0 holds no Job before the assign
     for (const j of [JOBS.Library![0]!, JOBS['Training Ground']![0]!]) if (j.skill && !canWork(m0, j)) m0.skills[j.skill as keyof typeof m0.skills] = { star: 3, level: 3, xp: 0 };
     const unit = m0.id, before = JSON.stringify(s);
     const gain = assignEffect(s, unit, 'Library', 0);

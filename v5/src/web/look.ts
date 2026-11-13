@@ -60,10 +60,13 @@ export const postureFactor = (m: Pick<Merc, 'skills' | 'traits'> | undefined): n
   return (k && POSTURE[(UNIT_ART.postures as Record<string, string>)[k] ?? '']) || 1;
 };
 
-/** Skills whose attack flies to its target (the GUI draws a bolt from attacker to target); melee skills strike in place. Looks only. */
-export const RANGED_SKILLS = new Set(['Shooting', 'Throwing', 'Fire Magic', 'Frost Magic', 'Lightning Magic', 'Holy Magic', 'Dark Magic']);
-/** The bolt's colour: its damage type (a conversion mod included), and Holy Magic's own gold for its Physical hits. */
-export const boltTone = (skill: string, type: string): string => (type === 'Physical' && skill === 'Holy Magic' ? 'holy' : type.toLowerCase());
+/** D-0556: a combat class's glyph (data/icons.ts) and its picture (public/img/classes, the four class icons on disk). */
+export const classIcon = (cls: string): string => BATTLE_GLYPH[cls] ?? '⚔';
+export const CLASS_IMG: Record<string, string> = { Melee: 'img/classes/melee.png', Ranged: 'img/classes/ranged.png', Magic: 'img/classes/black-magic.png', Spirit: 'img/classes/white-magic.png' };
+/** Classes whose attack flies to its target (the GUI draws a bolt from attacker to target); Melee strikes in place. Looks only. */
+export const RANGED_CLASSES = new Set(['Ranged', 'Magic', 'Spirit']);
+/** The bolt's colour: its damage type (a conversion mod included); Spirit's untyped hit its own gold. */
+export const boltTone = (cls: string, type: string | null): string => (!type || cls === 'Spirit' ? 'holy' : type.toLowerCase());
 
 export const PROPS: Record<string, string> = { chest: 'img/prop-chest.webp', open: 'img/prop-chest-open.webp', trap: 'img/prop-trap.webp', stone: 'img/prop-stone.webp' };
 /** Which prop stands in for a check (ui-ai.md Open details "Check props": one prop sheet later; the mock's three now). Looks only. */

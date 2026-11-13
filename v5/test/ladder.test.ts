@@ -108,13 +108,13 @@ describe('BT-003: the odds read as sims, and a small squad meets stronger foes',
     expect(oddsText({ win: 0.5, sims: { won: 32, of: 64 } })).toBe('50% (32 of 64 sims)');
     expect(oddsText({ win: 0.71 })).toBe('71%');
   });
-  it('the foes of a squad of 1 are P.quest.sizeThreat[0] x a squad of 1 of the table, per member', () => {
+  it('the foes of a squad of 1 are P.quest.sizeThreat[0] x the table, per member', () => {
     const s = newGame({ seed: 1 }), q = { ...s.quest.board[0]!, level: 5, star: 1, size: 1 as const, difficulty: 'easy' as const, mods: [] };
     q.nodes = [{ kind: 'fight', foes: 2, boss: false, gold: 0, drop: null }];
     const one = makeFoes(q, 0).reduce((a, f) => a + f.hp, 0);
     const three = makeFoes({ ...q, size: 3 as const }, 0).reduce((a, f) => a + f.hp, 0);
     expect(one / (three / 3)).toBeCloseTo(P.quest.sizeThreat[0]! / P.quest.sizeThreat[2]!, 1);
-    expect(P.quest.sizeThreat[0]!).toBeGreaterThan(P.quest.sizeThreat[2]!);
+    expect(P.quest.sizeThreat[0]!).toBeGreaterThanOrEqual(P.quest.sizeThreat[2]!); // E-0207: a solo merc's foes no longer stronger a member (one attack since D-0556)
   });
   it('the board pays for risk: budget 2.5 / 4.5 / 7.5 by difficulty', () => {
     expect(P.quest.budgetDifficulty).toEqual({ easy: 2.5, medium: 4.5, hard: 7.5 });

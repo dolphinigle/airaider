@@ -3,7 +3,7 @@
 
 import { P } from '../params';
 import { chance } from '../rng';
-import type { SkillName } from '../data';
+import { isBattleSkill, type SkillName } from '../data';
 import type { Drop, GameEvent, GameState, Merc, Quest, Run } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
 import { fightMerc, makeFoes, runFight, startHp } from '../fight';
@@ -101,9 +101,9 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[], retreat
     if (inj && inj.t === 'injury') { (run.injuries[m.id] ??= []).push(inj.injury); run.log.push(`${name} goes down: ${inj.injury}.`); }
     if (died) { run.deaths.push(m.id); run.log.push(`${name} dies of the 4th injury.`); }
   }
-  // D-0298 (combat.md "Skill XP"): both battle skills gain XP in a fight, fired or not; each merc who fought it. D-0331: a
-  // weak ability's base skill trains the same way, at the fight's rate (marked "fight:" so a check of it keeps its own rate)
-  for (const m of alive) run.skillUse[m.id] = [...(run.skillUse[m.id] ?? []), ...m.battle.map(b => b.skill), ...m.weak.map(w => `fight:${w.base}`)];
+  // D-0561 item 11: a fight trains the skill each merc fought with: its class skill, or a no-skill merc's best skill at the
+  // fight's rate (marked "fight:" so a check of it keeps its own rate); each merc who fought it
+  for (const m of alive) run.skillUse[m.id] = [...(run.skillUse[m.id] ?? []), ...(res.skillUse[m.id] ?? []).map(k => (isBattleSkill(k) ? k : `fight:${k}`))];
   if (res.won) {
     // D-0324: a fixed heal after each fight, every merc still in the squad (the downed back at 1 HP too); injuries stay (D-0305)
     // whole HP (E-0039 playtest r5: the run line read 235.75 HP); shown as a heal event (GUI) and a run log line (both UIs)
@@ -123,8 +123,8 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[], retreat
     run.result = 'retreat'; // D-0326: the cut fight counts as not cleared
     run.log.push(`Fight ${idx + 1} cut at ${res.seconds}s: the squad retreats.`);
   } else {
-    run.result = 'retreat'; // combat.md: a stalled fight ends as a Retreat
-    run.log.push(`Fight ${idx + 1} stalls: the squad pulls back.`);
+    run.result = 'retreat'; // D-0561 item 6: the hard stop, a lost fight: the squad pulls back (Retreat's payout)
+    run.log.push(`Fight ${idx + 1} runs past ${P.fight.hardStop}s: the squad pulls back.`);
   }
 }
 

@@ -125,13 +125,17 @@ describe('placing a relic: only a Type the slot asks for fits (D-0427)', () => {
 });
 
 describe('the equipped relic\'s effects (forge.md Open, Claude\'s lean; D-0431)', () => {
-  it('a Skill quality raises a held skill\'s working level a little a star, capped; an Attribute quality its attribute; Combat every non-magic battle skill', () => {
+  it('a Skill quality raises a held skill\'s working level a little a star, capped; an Attribute quality its attribute; Combat Melee and Ranged (D-0561 item 12)', () => {
     const r = relic('r831', 'Equipment', { qualities: [{ group: 'Skill', value: 'Cooking', star: 2 }, { group: 'Attribute', value: 'STR', star: 1.5 }, { group: 'Skill', value: 'Combat', star: 5 }, { group: 'Style', value: 'Gothic', star: 3 }] });
     const e = equipEffect(r);
     expect(e.skills.Cooking).toBe(2 * P.slots.skillPerStarTenths); // D-0457: tenths (0.8 is 8)
     expect(e.attrs.STR).toBe(Math.round(1.5 * P.slots.attrPerStarTenths)); // D-0457: whole tenths, a half star rounded
-    expect(e.skills['Two-handed']).toBe(P.slots.skillCapTenths); // 5★ × 4 tenths = 20, at the cap
-    expect(e.skills['Fire Magic']).toBeUndefined();
+    expect(e.skills.Melee).toBe(P.slots.skillCapTenths); // 5★ × 4 tenths = 20, at the cap
+    expect(e.skills.Ranged).toBe(P.slots.skillCapTenths);
+    expect(e.skills.Magic).toBeUndefined();
+    expect(e.skills.Spirit).toBeUndefined();
+    const mg = equipEffect(relic('r833', 'Equipment', { qualities: [{ group: 'Skill', value: 'Magic', star: 1 }] }));
+    expect([mg.skills.Magic, mg.skills.Spirit, mg.skills.Melee]).toEqual([P.slots.skillPerStarTenths, P.slots.skillPerStarTenths, undefined]);
     expect(equipEffect(relic('r832', 'Tool', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(P.slots.attrCapTenths);
   });
   it('equipping moves effLevel, attributes and Power through step; taking it out or dismissing the merc undoes it', () => {
@@ -148,7 +152,7 @@ describe('the equipped relic\'s effects (forge.md Open, Claude\'s lean; D-0431)'
     expect(skillLevel(n, 'Cooking')).toBeCloseTo(lv + (2 * P.slots.skillPerStarTenths) / 10);
     expect(effLevel(n, 'Cooking')).toBeGreaterThan(eff);
     expect(attrTenths(n, 'DEX')).toBe(dex + 2 * P.slots.attrPerStarTenths);
-    if (battle !== 'Fire Magic' && !battle.endsWith(' Magic')) expect(power(s, n)).toBeGreaterThan(pw);
+    if (battle === 'Melee' || battle === 'Ranged') expect(power(s, n)).toBeGreaterThan(pw);
     expect(skillLevel(n, 'Lore')).toBe(lore); // a skill it does not hold gets nothing (Lore unheld: 0 stays 0)
     s = run(s, { t: 'unplaceRelic', relic: 'r841' }).s;
     expect(s.roster.mercs[0]!.worn).toBeUndefined();

@@ -12,11 +12,8 @@ export const SKILL_GLYPH: Record<string, string> = {
   Lore: '📜', Smithing: '🔨', Roguery: '🗝️', 'Animal Handling': '🐴', Doctor: '🩺', Alchemy: '⚗️',
   Combat: '🪖', Magic: '🔮',
 };
-export const BATTLE_GLYPH: Record<string, string> = {
-  'Two-handed': '🪓', Polearm: '🔱', 'Weapon and Shield': '🛡️', 'Dual Wield': '⚔️', 'Single Weapon': '🤺', Unarmed: '👊', Shooting: '🏹',
-  Throwing: '🎯', Berserk: '💢', 'Fire Magic': '💥', 'Frost Magic': '❄️', 'Lightning Magic': '⚡', 'Animal Companion': '🦅', 'Holy Magic': '📿',
-  'Dark Magic': '💀',
-};
+/** D-0556: the four combat classes (the GUI also has a picture per class: public/img/classes). */
+export const BATTLE_GLYPH: Record<string, string> = { Melee: '⚔️', Ranged: '🏹', Magic: '🔮', Spirit: '✨' };
 export const RACE_GLYPH: Record<string, string> = { human: '🧑', wolfkin: '🐺', catfolk: '🐱', elf: '🧝', dragonkin: '🐉', orc: '👹' };
 export const GENDER_GLYPH: Record<string, string> = { man: '♂️', woman: '♀️' };
 /** Body traits (the Looks steps by gender included), marks, personality and moods. A background has its kind's glyph. */
