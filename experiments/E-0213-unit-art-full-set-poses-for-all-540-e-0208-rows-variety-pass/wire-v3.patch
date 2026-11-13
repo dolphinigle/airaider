@@ -1,0 +1,247 @@
+diff --git a/v5/src/engine/roster/index.ts b/v5/src/engine/roster/index.ts
+index cc77763a..359b7deb 100644
+--- a/v5/src/engine/roster/index.ts
++++ b/v5/src/engine/roster/index.ts
+@@ -784,16 +784,22 @@ export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>)
+ export const ART_PENDING: ReadonlySet<SkillName> = new Set<SkillName>();
+ const ART_RACE: Record<Race, string> = { human: 'human', elf: 'elf', wolfkin: 'wolfkin', catfolk: 'catkin', dragonkin: 'dragonkin', orc: 'orc' };
+ /**
+- * D-0561 item 13: a combat skill's art slug. A style keeps the old skill's art where one is named alike (both Two-handeds (D-0576), Polearm,
+- * Weapon and shield, Dual wield, Single weapon, Unarmed, Throwing, Holy, Animal companion, and Magic's four elements);
+- * the rest fall back to one picture per class (a Magic merc's by its type). No art is generated in this build (E-0206's).
++ * D-0561 item 13, D-0576: a combat skill's art slug is its fight style's row key in the E-0208 unit art table (E-0213 cut it); Unorthodox has
++ * one row per class, and the Spirit class's Nature is "spirit-nature" (the work skill Nature keeps "nature").
+  */
+ const STYLE_ART: Record<string, string> = {
+-  'Two-handed heavy': 'two-handed', 'Two-handed graceful': 'two-handed', Polearm: 'polearm', 'Weapon and shield': 'weapon-and-shield', 'Dual wield': 'dual-wield', 'Single weapon': 'single-weapon',
+-  Unarmed: 'unarmed', Throwing: 'throwing', Holy: 'holy-magic', 'Animal companion': 'animal-companion',
+-  Fire: 'fire-magic', Frost: 'frost-magic', Lightning: 'lightning-magic', Dark: 'dark-magic',
++  'Two-handed heavy': 'two-handed-heavy', 'Two-handed graceful': 'two-handed-graceful', Polearm: 'polearm', 'Weapon and shield': 'weapon-and-shield',
++  'Dual wield': 'dual-wield', 'Single weapon': 'single-weapon', Unarmed: 'unarmed', 'Natural weapons': 'natural-weapons', 'Beast form': 'beast-form',
++  Bow: 'bow', Crossbow: 'crossbow', Throwing: 'throwing', Firearm: 'firearm',
++  Fire: 'fire-magic', Frost: 'frost-magic', Lightning: 'lightning-magic', Dark: 'dark-magic', Elemental: 'elemental-magic', Blood: 'blood-magic',
++  Fae: 'fae', Holy: 'holy', Nature: 'spirit-nature', Faith: 'faith', Draconic: 'draconic', 'Animal companion': 'animal-companion',
+ };
+-const CLASS_ART: Record<string, string> = { Melee: 'single-weapon', Ranged: 'shooting', Spirit: 'holy-magic', Fire: 'fire-magic', Frost: 'frost-magic', Lightning: 'lightning-magic', Chaos: 'dark-magic' };
++const CLASS_ART: Record<string, string> = { Melee: 'single-weapon', Ranged: 'bow', Spirit: 'holy', Fire: 'fire-magic', Frost: 'frost-magic', Lightning: 'lightning-magic', Chaos: 'dark-magic' };
++/** D-0580: Natural weapons and Beast form are one table row each, dealt by race; a merc holding the other race group's style shows its own. */
++const styleArt = (style: string | undefined, cls: string, race: string): string | undefined =>
++  style === 'Unorthodox' ? `unorthodox-${cls.toLowerCase()}`
++    : style === 'Natural weapons' || style === 'Beast form' ? (['human', 'elf', 'orc'].includes(race) ? 'beast-form' : 'natural-weapons')
++      : STYLE_ART[style ?? ''];
+ const slug = (x: string): string => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+ /** D-0327: the fixed-set sheet a merc or thrall shows, "<race>-<gender>/<skill slug>" ("orc-woman/two-handed"), from its top skill
+  * that has art (ART_PENDING left out); a combat skill's by its style trait (D-0561 item 13, D-0584); null while its race, gender or skills are
+@@ -802,7 +808,7 @@ export function artKey(m: Pick<Merc, 'skills' | 'traits'> & { battle?: Merc['bat
+   const race = ART_RACE[m.traits.find(t => t.kind === 'race')?.name as Race], gender = m.traits.find(t => t.kind === 'gender')?.name, top = topSkill(m, ART_PENDING);
+   if (!race || !gender || !top) return null;
+   const b = isBattleSkill(top) ? m.battle?.[0] : undefined, cls = b?.skill ?? top; // D-0585: a second combat skill never picks the art: the fighting one does
+-  const art = isBattleSkill(top) ? STYLE_ART[styleOf(m)?.name ?? ''] ?? CLASS_ART[cls === 'Magic' ? b?.type ?? 'Fire' : cls] ?? 'single-weapon' : slug(top);
++  const art = isBattleSkill(top) ? styleArt(styleOf(m)?.name, cls, race) ?? CLASS_ART[cls === 'Magic' ? b?.type ?? 'Fire' : cls] ?? 'single-weapon' : slug(top);
+   return `${race}-${gender}/${art}`;
+ }
+ 
+diff --git a/v5/src/web/look.ts b/v5/src/web/look.ts
+index 4dd29983..2e402828 100644
+--- a/v5/src/web/look.ts
++++ b/v5/src/web/look.ts
+@@ -39,19 +39,33 @@ export type Pose = 'idle' | 'walk' | 'attack' | 'hurt' | 'celebrate' | 'work';
+  * (false) once the full set is cut. Looks only. */
+ export const ART_STANDIN = true;
+ const V2 = new Set<string>((UNIT_ART as { v2?: string[] }).v2 ?? []);
++/** The E-0213 full set (D-0586 to D-0588; scripts/cut-unit-v3.py): each key's height and splash posture. Its frames are drawn to scale
++ * (a 220 cm box on a 512 px canvas, the torso on x 320 of 640), so the GUI shows them at one scale (V3_K) and shifts them (frameClass). */
++const V3 = ((UNIT_ART as { v3?: Record<string, { cm: number; posture?: string }> }).v3 ?? {});
++const hasArt = (k: string): boolean => k in V3 || V2.has(k);
+ const shownKey = (m: Pick<Merc, 'skills' | 'traits'> | undefined): string | null => {
+   const k = m ? artKey(m) : null;
+-  if (!k || !ART_STANDIN || V2.has(k)) return k;
+-  const woman = k.split('/')[0]!.endsWith('-woman');
+-  return [...V2].find(x => x.split('/')[0]!.endsWith(woman ? '-woman' : '-man')) ?? k;
++  if (!k || !ART_STANDIN || hasArt(k)) return k;
++  const woman = k.split('/')[0]!.endsWith('-woman'), mine = (x: string): boolean => x.split('/')[0]!.endsWith(woman ? '-woman' : '-man');
++  return Object.keys(V3).find(mine) ?? [...V2].find(mine) ?? k;
+ };
+ /** A merc's or thrall's sheet: the engine's artKey (race, gender, top skill); null keeps the silhouette and initials. */
+ export const mercImg = (m: Pick<Merc, 'skills' | 'traits'> | undefined, pose: Pose | 'face' | 'splash'): string | null => {
+   const k = shownKey(m);
+   return k ? `img/units/${k}-${pose}.webp` : null;
+ };
+-/** D-0565/D-0569 art (unit-art.json "v2", cut by scripts/cut-unit-v2.py): the same file names as above, plus the second frames, the
+- * wind-up, serious, leisure, rest and three more faces. The frames a pose plays, in order (D-0565 to D-0567): idle, walk, work and
++/** V3 frames stand at one scale: a 220 cm canvas shown as tall as an old 192 cm unit's sprite box × 417/501 (the old figure share), so a
++ * merc's drawn height reads true next to the old art and the foes. */
++export const V3_K = (417 * 220) / (192 * 501);
++/** The class a frame image takes: 'v3' shifts a 640-wide v3 canvas so its torso (x 320) sits where the old canvases had it (x 170 of
++ * 341); 'v3 wide' the same for the 1280-wide attack (styles.css). Empty for older art. */
++export const frameClass = (src: string | null | undefined): string => {
++  const m = src?.match(FRAME_FILE);
++  return !m || !(m[1]! in V3) ? '' : m[2] === 'attack' ? 'v3 wide' : 'v3';
++};
++const FRAME_FILE = /^img\/units\/(.+)-(idle-b|idle|leisure|rest-b|rest|serious|hurt|celebrate|work-b|work|walk-b|walk|windup|attack)\.webp$/;
++/** D-0565/D-0569 art (unit-art.json "v2", cut by scripts/cut-unit-v2.py) and the v3 set: the same file names as above, plus the second
++ * frames, the wind-up, serious, leisure, rest and three more faces. The frames a pose plays, in order (D-0565 to D-0567): idle, walk, work and
+  * rest loop their two frames; victory alternates with idle A; serious and leisure are held; the attack plays the wind-up, then holds
+  * the blow; hurt is held (the stage already shows idle before it). */
+ export type Act = Pose | 'serious' | 'leisure' | 'rest';
+@@ -62,18 +76,20 @@ const PLAYS: Record<Act, { f: string[]; ms: number; loop: boolean }> = {
+   celebrate: { f: ['idle', 'celebrate'], ms: 420, loop: true }, attack: { f: ['windup', 'attack'], ms: 140, loop: false },
+   hurt: { f: ['hurt'], ms: 0, loop: false }, serious: { f: ['serious'], ms: 0, loop: false }, leisure: { f: ['leisure'], ms: 0, loop: false },
+ };
+-/** A unit's frames for an act, with the frame time and whether it loops; null without v2 art (the screen keeps mercImg's one pose). */
++/** A unit's frames for an act, with the frame time and whether it loops; null without v2 or v3 art (the screen keeps mercImg's one pose). */
+ export const mercPlay = (m: Pick<Merc, 'skills' | 'traits'> | undefined, act: Act): { src: string[]; ms: number; loop: boolean } | null => {
+   const k = shownKey(m);
+-  if (!k || !V2.has(k)) return null;
++  if (!k || !hasArt(k)) return null;
+   const p = PLAYS[act];
+   return { src: p.f.map(f => `img/units/${k}-${f}.webp`), ms: p.ms, loop: p.loop };
+ };
++/** Whether a unit shows v3 art (the battle sprite then stands at V3_K). */
++export const isV3 = (m: Pick<Merc, 'skills' | 'traits'> | undefined): boolean => { const k = shownKey(m); return !!k && k in V3; };
+ /** A unit's face for a moment (D-0565: neutral the base card; happy a quest success or level-up; serious a boss or lost Morale;
+  * shocked a failed check or botched job). Art without the four faces shows its one face. */
+ export const mercFace = (m: Pick<Merc, 'skills' | 'traits'> | undefined, mood: Mood = 'neutral'): string | null => {
+   const k = shownKey(m);
+-  return k ? `img/units/${k}-face${mood !== 'neutral' && V2.has(k) ? '-' + mood : ''}.webp` : null;
++  return k ? `img/units/${k}-face${mood !== 'neutral' && hasArt(k) ? '-' + mood : ''}.webp` : null;
+ };
+ /** A foe family's sheet (D-0310, D-0323): a boss wears its family's -boss sheet; no splash, celebrate or work cells, so those show idle.
+  * 'face' is the 256px head crop of the idle cell (scripts/cut-foe-faces.py), for the quest posters. */
+@@ -87,6 +103,8 @@ const HEIGHTS: Record<string, [number, number]> = {
+ export const BATTLE_CM = 192; // the stage's sprite height (--sh) is a unit this tall
+ export const SPLASH_CM = 205; // a splash panel's full height is the tallest unit (a dragonkin man)
+ export const unitCm = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number => {
++  const k = shownKey(m);
++  if (k && V3[k]) return V3[k]!.cm;
+   const [race, gender] = (m && artKey(m)?.split('/')[0]?.split('-')) ?? [];
+   return HEIGHTS[race ?? '']?.[gender === 'woman' ? 1 : 0] ?? BATTLE_CM;
+ };
+@@ -94,7 +112,7 @@ export const unitCm = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number =
+ const POSTURE: Record<string, number> = { kneeling: 2 / 3, crouching: 2 / 3, sitting: 1 / 2 };
+ export const postureFactor = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number => {
+   const k = shownKey(m);
+-  return (k && POSTURE[(UNIT_ART.postures as Record<string, string>)[k] ?? '']) || 1;
++  return (k && POSTURE[(k in V3 ? V3[k]!.posture : (UNIT_ART.postures as Record<string, string>)[k]) ?? '']) || 1;
+ };
+ 
+ /** A skill's transparent icon (public/img/skills, E-0212; spaces as hyphens); the SkillIcon component falls back to the emoji. */
+diff --git a/v5/src/web/styles.css b/v5/src/web/styles.css
+index fb052588..b6c3d110 100644
+--- a/v5/src/web/styles.css
++++ b/v5/src/web/styles.css
+@@ -167,6 +167,10 @@ button { font: inherit; color: inherit; }
+ .log .good { color: var(--ok); } .log .bad { color: var(--blood); } .log .ai { color: var(--ink); font-style: italic; }
+ @media (prefers-reduced-motion: reduce) { .actor, .qground { transition: none; } .actor .sil, .actor img, .dmg { animation: none !important; } }
+ /* every sprite cell (merc poses, foes): the model often draws a limb or effect past its cell, so a soft fade at the sides and top hides the cut */
++/* v3 frames (look.ts frameClass): a 640-wide canvas with the torso on x 320 moves left so the torso sits where the old 341-wide canvases had
++   it (x 170); the attack canvas is twice as wide. Every cell container stands its image on its left edge, so one shift serves them all. */
++img.v3 { transform: translateX(calc(-150 / 640 * 100%)); }
++img.v3.wide { transform: translateX(calc(-150 / 1280 * 100%)); }
+ img.cell { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent), linear-gradient(transparent, #000 4%); -webkit-mask-composite: source-in;
+   mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent), linear-gradient(transparent, #000 4%); mask-composite: intersect; }
+ 
+diff --git a/v5/src/web/ui.tsx b/v5/src/web/ui.tsx
+index f2da4fcc..c4027dec 100644
+--- a/v5/src/web/ui.tsx
++++ b/v5/src/web/ui.tsx
+@@ -7,7 +7,7 @@ import type { Choice, Merc } from '../engine/types';
+ import { isBattleSkill, type SkillName } from '../engine/data';
+ import { SkillStar, StarRow, type StarSize } from './icons';
+ import { tip, type TipLines } from './kit/tip';
+-import { BATTLE_CM, SKILL_ICON, SPLASH_CM, initials, mercFace, mercImg, mercPlay, postureFactor, unitCm, type Act, type Mood, type Pose } from './look';
++import { BATTLE_CM, SKILL_ICON, SPLASH_CM, V3_K, frameClass, initials, isV3, mercFace, mercImg, mercPlay, postureFactor, unitCm, type Act, type Mood, type Pose } from './look';
+ 
+ export type Send = (c: Choice) => void;
+ 
+@@ -50,7 +50,7 @@ export function Splash({ m, name, className, pose }: { m?: Merc; name: string; c
+ /** The sheet's six poses in a row (Merc card, the reveal: D-0319, D-0327); nothing while the unit has no sheet. */
+ const POSES: Pose[] = ['idle', 'walk', 'attack', 'hurt', 'celebrate', 'work'];
+ export function Poses({ m }: { m?: Merc }) {
+-  return mercImg(m, 'idle') ? <div className="poses">{POSES.map(p => <img key={p} className="cell" src={mercImg(m, p)!} alt={p} {...tip([p])} />)}</div> : null;
++  return mercImg(m, 'idle') ? <div className="poses">{POSES.map(p => <img key={p} className={`cell ${frameClass(mercImg(m, p))}`} src={mercImg(m, p)!} alt={p} {...tip([p])} />)}</div> : null;
+ }
+ 
+ /** A skill as its icon, star row and level (the name and star in the tooltip, X2). */
+@@ -69,13 +69,14 @@ export function Silhouette({ name, tone, pose }: { name: string; tone: 'merc' |
+   );
+ }
+ 
+-/** A battle sprite (D-0327): a box one narrow cell wide, its height the stage's sprite height × the unit's cm ÷ BATTLE_CM. The image
++/** A battle sprite (D-0327): a box one narrow cell wide, its height the stage's sprite height × the unit's cm ÷ BATTLE_CM (v3 art: V3_K,
++ * its height is in the picture). The image
+  * stands on its bottom left corner, so a double-wide pose (attack) reaches right past the box and the body stays put; the silhouette until it has art. */
+ export function Sprite({ m, pose, name }: { m?: Merc; pose: Act; name?: string }) {
+   const play = mercPlay(m, pose), src = mercImg(m, pose === 'serious' || pose === 'leisure' || pose === 'rest' ? 'idle' : pose);
+   if (!src) return <Silhouette name={m?.name ?? name ?? '?'} tone={m?.thrall ? 'cap' : 'merc'} pose={pose as Pose} />;
+-  return <span className="spr" style={{ ['--k' as string]: unitCm(m) / BATTLE_CM }}>
+-    {play ? <Frames play={play} alt={m?.name ?? name ?? ''} /> : <img className="cell" src={src} alt={m?.name ?? name ?? ''} />}
++  return <span className="spr" style={{ ['--k' as string]: isV3(m) ? V3_K : unitCm(m) / BATTLE_CM }}>
++    {play ? <Frames play={play} alt={m?.name ?? name ?? ''} /> : <img className={`cell ${frameClass(src)}`} src={src} alt={m?.name ?? name ?? ''} />}
+   </span>;
+ }
+ 
+@@ -91,7 +92,7 @@ export function Frames({ play, alt, className = 'cell' }: { play: { src: string[
+     const t = window.setInterval(() => { k++; if (!play.loop && k >= n - 1) { setI(n - 1); window.clearInterval(t); } else setI(k % n); }, play.ms);
+     return () => window.clearInterval(t);
+   }, [key]); // eslint-disable-line react-hooks/exhaustive-deps
+-  return <>{play.src.map((s, j) => <img key={s} className={className} src={s} alt={j === i ? alt : ''} style={j === i ? undefined : { visibility: 'hidden' }} />)}</>;
++  return <>{play.src.map((s, j) => <img key={s} className={`${className} ${frameClass(s)}`} src={s} alt={j === i ? alt : ''} style={j === i ? undefined : { visibility: 'hidden' }} />)}</>;
+ }
+ 
+ export function HpBar({ hp, max, foe }: { hp: number; max: number; foe?: boolean }) {
+diff --git a/v5/test/roster.test.ts b/v5/test/roster.test.ts
+index 151028e7..caa5afa7 100644
+--- a/v5/test/roster.test.ts
++++ b/v5/test/roster.test.ts
+@@ -592,20 +592,23 @@ describe('mercs.md checklist: art (D-0327)', () => {
+   const fighter = (skill: Merc['battle'][number]['skill'], style: string, type?: Merc['battle'][number]['type']): Fighter =>
+     ({ battle: [{ skill, move: classMoves(skill)[0]!, mods: [], name: '', ...(type ? { type } : {}) }], styles: [{ kind: 'style', name: style, skill }] });
+   const st = (star: number) => ({ star, level: 1, xp: 0 });
+-  it('M27 (D-0561 item 13): the sheet of race, gender and highest-star skill; a combat skill\'s by its style (the old skill\'s art), else its class\'s picture', () => {
+-    expect(artKey(unit('orc', 'woman', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed heavy')))).toBe('orc-woman/two-handed');
++  it('M27 (D-0561 item 13): the sheet of race, gender and highest-star skill; a combat skill\'s by its style\'s E-0208 row (E-0213), Unorthodox per class, Natural weapons and Beast form by race', () => {
++    expect(artKey(unit('orc', 'woman', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed heavy')))).toBe('orc-woman/two-handed-heavy');
+     expect(artKey(unit('elf', 'man', { Nature: st(1), 'Animal Handling': st(3.5), Ranged: st(2) }, fighter('Ranged', 'Bow')))).toBe('elf-man/animal-handling');
+     expect(artKey(unit('catfolk', 'woman', { Melee: st(2) }, fighter('Melee', 'Weapon and shield')))).toBe('catkin-woman/weapon-and-shield'); // the folder name
+-    expect(artKey(unit('human', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons')))).toBe('human-man/single-weapon');
+-    expect(artKey(unit('human', 'man', { Ranged: st(2) }, fighter('Ranged', 'Firearm')))).toBe('human-man/shooting');
+-    expect(artKey(unit('human', 'woman', { Magic: st(2) }, fighter('Magic', 'Elemental', 'Frost')))).toBe('human-woman/frost-magic');
++    expect(artKey(unit('human', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons')))).toBe('human-man/beast-form');
++    expect(artKey(unit('human', 'man', { Ranged: st(2) }, fighter('Ranged', 'Firearm')))).toBe('human-man/firearm');
++    expect(artKey(unit('human', 'woman', { Magic: st(2) }, fighter('Magic', 'Elemental', 'Frost')))).toBe('human-woman/elemental-magic');
+     expect(artKey(unit('human', 'woman', { Magic: st(2) }, fighter('Magic', 'Dark', 'Chaos')))).toBe('human-woman/dark-magic');
+     expect(artKey(unit('orc', 'man', { Spirit: st(2) }, fighter('Spirit', 'Animal companion')))).toBe('orc-man/animal-companion');
+-    expect(artKey(unit('orc', 'man', { Spirit: st(2) }, fighter('Spirit', 'Fae')))).toBe('orc-man/holy-magic');
++    expect(artKey(unit('orc', 'man', { Spirit: st(2) }, fighter('Spirit', 'Fae')))).toBe('orc-man/fae');
++    expect(artKey(unit('elf', 'woman', { Spirit: st(2) }, fighter('Spirit', 'Nature')))).toBe('elf-woman/spirit-nature');
++    expect(artKey(unit('wolfkin', 'man', { Ranged: st(2) }, fighter('Ranged', 'Unorthodox')))).toBe('wolfkin-man/unorthodox-ranged');
++    expect(artKey(unit('dragonkin', 'woman', { Melee: st(2) }, fighter('Melee', 'Beast form')))).toBe('dragonkin-woman/natural-weapons');
+   });
+   it('D-0585: a second combat skill never picks the art: the fighting one\'s style does', () => {
+     const f = fighter('Ranged', 'Bow');
+-    expect(artKey(unit('elf', 'man', { Melee: st(3), Ranged: st(3) }, { battle: f.battle, styles: [...f.styles, { kind: 'style', name: 'Polearm', skill: 'Melee' }] }))).toBe('elf-man/shooting');
++    expect(artKey(unit('elf', 'man', { Melee: st(3), Ranged: st(3) }, { battle: f.battle, styles: [...f.styles, { kind: 'style', name: 'Polearm', skill: 'Melee' }] }))).toBe('elf-man/bow');
+   });
+   it('M27: ties go to the skill listed first in the game skill order', () => {
+     expect(topSkill({ skills: { Cooking: st(2), Ranged: st(2), Melee: st(2) } })).toBe('Melee');
+@@ -617,14 +620,15 @@ describe('mercs.md checklist: art (D-0327)', () => {
+     for (const c of cap) expect(artKey(c)).toMatch(/^(human|elf|wolfkin|catkin|dragonkin|orc)-(man|woman)\/[a-z0-9-]+$/);
+     expect(artKey(unit('human', 'man', {}))).toBeNull();
+   });
+-  it('D-0580: Natural weapons is offered only to the beast races, Beast form only to the others; Beast form shows the Melee picture', () => {
++  it('D-0580: Natural weapons is offered only to the beast races, Beast form only to the others; each shows its own row', () => {
+     const dealt = (race: string, style: string): number => Array.from({ length: 300 }, (_, k) => rollBattleSkill(seedRng(k), 'Melee', 2, 'Hunter', race)).filter(b => b.deal?.styles.includes(style)).length;
+     for (const race of ['human', 'elf', 'orc']) { expect(dealt(race, 'Natural weapons'), race).toBe(0); expect(dealt(race, 'Beast form'), race).toBeGreaterThan(0); }
+     for (const race of ['wolfkin', 'catfolk', 'dragonkin']) { expect(dealt(race, 'Beast form'), race).toBe(0); expect(dealt(race, 'Natural weapons'), race).toBeGreaterThan(0); }
+-    expect(artKey(unit('orc', 'man', { Melee: st(2) }, fighter('Melee', 'Beast form')))).toBe('orc-man/single-weapon'); // no Beast form art yet: the class's picture
++    expect(artKey(unit('orc', 'man', { Melee: st(2) }, fighter('Melee', 'Beast form')))).toBe('orc-man/beast-form');
++    expect(artKey(unit('catfolk', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons')))).toBe('catkin-man/natural-weapons');
+   });
+-  it('M27 (D-0576): both Two-handed styles show the old Two-handed art until the new set', () => {
+-    expect(artKey(unit('wolfkin', 'man', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed graceful')))).toBe('wolfkin-man/two-handed');
++  it('M27 (D-0576, E-0213): each Two-handed style shows its own row', () => {
++    expect(artKey(unit('wolfkin', 'man', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed graceful')))).toBe('wolfkin-man/two-handed-graceful');
+   });
+   it('M27: every style of every class names a sheet that ships', () => {
+     for (const [cls, styles] of Object.entries(FIGHT_STYLES) as [string, readonly string[]][]) for (const style of styles) for (const type of cls === 'Magic' ? ['Fire', 'Frost', 'Lightning', 'Chaos'] as const : [undefined]) {
