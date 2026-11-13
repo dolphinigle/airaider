@@ -322,7 +322,7 @@ export function tileView(s: GameState, name: string): TileView | null {
   if (!plan) return null;
   const eff = w.eff * outputMult(s, name), mods = boostMods(s, b), cells = plan.tiles.map((r, i) => tileCell(r, i, b));
   const goods = unlockedGoods(s, b).map((g): TileGood => ({
-    good: g, icon: goodGlyph(g), tiles: b.tiles.filter(x => x === g).length, units: plan.made[g] ?? 0, perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * outputMult(s, name)),
+    good: g, icon: goodGlyph(g), tiles: plan.tiles.filter(x => x.good === g).length, units: plan.made[g] ?? 0, perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * outputMult(s, name)),
     stock: s.stock[g] ?? 0, target: b.targets?.[g] ?? null, inputs: [...new Set(recipesAt(name, g).flat())].map(x => ({ good: x, icon: goodGlyph(x), have: s.stock[x] ?? 0 })),
   }));
   const jobs = jobsOf(name), wi = jobs.findIndex(j => j.kind === 'worker');
