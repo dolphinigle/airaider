@@ -214,6 +214,16 @@ The designer, verbatim, in order:
 - **Designer:** "worse. ok lets keep the 5x3 with onlythe last one attack spanning two. pls put in artifact and show me".
 - **Settled:** the 5x3 layout with only the attack spanning two boxes (`LAYOUT=swap`, D-0564's current layout). The artifact now shows only it (`build9.py`, `page9.html`): both mercs, both trades on matching tiles, and both draws per merc in the raw sheets.
 
+## Round 9: splash and four faces on one image (designer, 2026-11-13)
+
+The designer, verbatim: "for the 1024 x 1024 splash image generation, ask ai to generate the splash image on the left, then the 256 / 1024 on the right should be for FOUR boxes of expressions: base, happy/confident, serious, sad/hurt maybe? ... they are used for talking instead", then "we probably can do face cards / splash together, since they are the same art style. generate splash first". The sprite sheet's freed work cells go to leisure and serious (crossed arms): "base1 base2 walk1 walk2 victory | serious, damaged, leisure, work, work | rest1, rest2, wind up, attack (two wide)" (one trade). Talking was dropped as a sprite: the faces carry it.
+
+- **Generator:** `gen9.mjs <wolf|alch>`. gpt-image-2.5-sunburst, images/generations, 1024x1024, medium. E-0041's splash text (`raw/r3-splash-<c>-1024x1024-a.txt`) plus a layout line (a 768x1024 splash panel, a 256-wide column of four 256x256 boxes, cyan lines), a portraits line (chest up, the face toward the viewer, neutral; happy and confident with the spec's own expression; serious and angry; sad and hurt), and the background line. Prompts in `raw/r9-splashfaces-<c>.txt`.
+- **Cost:** 439 image tokens, $0.0169 a merc, the same as the splash alone.
+- **Grid:** the box lines fell at x 765-769 and y 255-258, 510-513, 766-768 on both (within 2-3 px of 768 and 256/512/768).
+- **Look (by eye, against round 8's square splash):** the splash keeps its detail and rendering at 768 wide. The faces match the splash (scar, markings, goggles, choker, vial) and the four expressions read apart; sad shows a tear on both.
+- **Flaws:** the wolf's greatsword runs off the panel's left and top edges and a boot touches the bottom (the square splash had room). The alchemist's coat is tattered and her stockings torn in the splash; the round 8 splash had the tattered coat too. The art rule keeps tears for the hurt pose, so E-0041's splash text may need a whole-clothes line.
+
 ## Verdict
 
 Round 1: every style is cheap and consistent enough to make the full roster (384 sheets, about $4.70 at low). Proposed pick: **hi-bit pixel** (adult proportions keep the builds, the pixel grid hides frame drift, cleanup is automatic); runner-up clean flat anime (`flat2`). The designer chooses; no decision until then.

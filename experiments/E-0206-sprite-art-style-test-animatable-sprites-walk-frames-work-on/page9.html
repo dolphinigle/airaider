@@ -65,6 +65,12 @@ details[open] summary{margin-bottom:10px}
 .strip figcaption{font:500 .68rem var(--mono);color:var(--muted)}
 .strip figcaption.warn{color:var(--warn)}
 .strips{display:grid;gap:6px}
+.r9{display:grid;gap:14px}
+.r9 .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;align-items:start}
+.r9 figure{margin:0;display:grid;gap:4px}
+.r9 img{width:100%;height:auto;border-radius:6px;display:block}
+.faces{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.faces figcaption,.r9 figcaption{font:500 .72rem var(--mono);color:var(--muted)}
 .foot{color:var(--muted);font-size:.9rem;display:grid;gap:6px}
 @media (max-width:820px){.answers{grid-template-columns:1fr}.scene{grid-template-columns:1fr}.sp img{height:160px}}
 </style>
@@ -79,6 +85,13 @@ details[open] summary{margin-bottom:10px}
   <div class="ans"><div class="q">The sheet</div><p>Top row: idle 1, idle 2, walk (mid-stride), walk (passing), victory. Middle row: hurt, trade 1 A, trade 1 B, trade 2 A, trade 2 B. Bottom row: rest 1, rest 2, wind-up, <b>attack (wide)</b>.</p></div>
   <div class="ans"><div class="q">Cost, measured</div><p>Splash <b>$0.0155</b> + sprite sheet <b>$0.0265</b> = <b>$0.042 a merc</b>, about <b>$16</b> for all 384. The grid lined up on all 4 draws (two per merc, within 3–5 px).</p></div>
   <div class="ans"><div class="q">Still to fix</div><p>The wolf's greatsword reaches the left edge of his idle and walk boxes. Every spec's work poses need the minimal-props rewrite, two trades each, before the full run. Foes are untested.</p></div>
+</section>
+
+<section class="r9" aria-label="Splash with faces">
+  <div class="eyebrow">New · splash and four faces on one image</div>
+  <h2 style="margin:0">Splash + face portraits, one 1024×1024 call</h2>
+  <p class="lead" style="margin:0">The splash in a 768×1024 panel on the left, four 256×256 faces on the right (neutral, happy/confident, serious/angry, sad/hurt), for talking. Same call and price as the splash alone: <b>439 image tokens, $0.017</b>. Box lines landed within 2 px of 768 and 256/512/768 on both.</p>
+  <div id="r9"></div>
 </section>
 
 <div class="controls" role="toolbar" aria-label="Playback">
@@ -149,5 +162,7 @@ document.querySelectorAll('.seg').forEach(g=>{const k=g.dataset.k;
     if(String(st[k])===b.dataset.v){g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true')}
     b.addEventListener('click',()=>{st[k]=k==='speed'?+b.dataset.v:b.dataset.v;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
       try{localStorage.setItem('sst9',JSON.stringify(st))}catch(e){}layout()})})});
+const EX=['neutral','happy / confident','serious / angry','sad / hurt'];
+document.getElementById('r9').innerHTML=CH.map(c=>`<div class="r9"><div class="row"><figure><img alt="splash and faces" src="${R9[c].new}"><figcaption>${c==='wolf'?'wolfkin':'alchemist'}: new, splash + faces ($${R9[c].cost})</figcaption></figure><figure><img alt="square splash" src="${R9[c].old}"><figcaption>before: the square splash alone (round 8)</figcaption></figure></div><div class="faces">${R9[c].faces.map((u,i)=>`<figure><img alt="${EX[i]}" src="${u}"><figcaption>${EX[i]}</figcaption></figure>`).join('')}</div></div>`).join('');
 build();requestAnimationFrame(frame);
 </script>

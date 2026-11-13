@@ -27,8 +27,18 @@ TILES = {'wolf': [uri(os.path.join(IMG, 'tiles', 'mine-stone.jpg'), 'JPEG', q=85
 OLD = {c: uri(os.path.join(IMG, 'units', d + '-splash.webp'), h=440) for c, d in [('wolf', 'wolfkin-man/two-handed'), ('alch', 'human-woman/alchemy')]}
 A = {'ground': uri(os.path.join(IMG, 'ground.jpg'), 'JPEG', q=80), 'tileWolf': uri(os.path.join(IMG, 'tiles', 'mine-stone.jpg'), 'JPEG', q=85),
      'tileAlch': uri(os.path.join(IMG, 'tiles', 'alchemylab-potion.jpg'), 'JPEG', q=85)}
+def uim(im, q=84):
+    b = io.BytesIO(); im.convert('RGB').save(b, 'JPEG', quality=q); return 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()
+# round 9 (gen9.mjs): the splash with four face portraits on one 1024x1024 medium image; faces cut from the right column (lines at x 768, y 256/512/768)
+R9 = {}
+for c in ['wolf', 'alch']:
+    im = Image.open(os.path.join(HERE, 'raw', f'r9-splashfaces-{c}.png')).convert('RGB')
+    old = Image.open(os.path.join(HERE, 'raw', f'r7-splash-{c}-med.png')).convert('RGB')
+    R9[c] = dict(new=uim(im.resize((560, 560), Image.LANCZOS)), old=uim(old.resize((560, 560), Image.LANCZOS)),
+                 faces=[uim(im.crop((772, 4 + 256 * i, 1020, 252 + 256 * i))) for i in range(4)],
+                 cost=next(x['cost'] for x in reversed(json.load(open(os.path.join(HERE, 'cost.json')))) if x['tag'] == f'r9-splashfaces-{c}' and x.get('ok')))
 def raw(p, mime):
     return f'data:{mime};base64,' + base64.b64encode(open(p, 'rb').read()).decode()
 tpl = open(os.path.join(HERE, 'page9.html')).read()
-out = tpl.replace('/*DATA*/', 'const D=' + json.dumps(D) + ';const OLD=' + json.dumps(OLD) + ';const A=' + json.dumps(A) + ';const SHEETS_B=' + json.dumps(SHEETS_B) + ';const TILES=' + json.dumps(TILES) + ';')
+out = tpl.replace('/*DATA*/', 'const D=' + json.dumps(D) + ';const OLD=' + json.dumps(OLD) + ';const A=' + json.dumps(A) + ';const SHEETS_B=' + json.dumps(SHEETS_B) + ';const TILES=' + json.dumps(TILES) + ';const R9=' + json.dumps(R9) + ';')
 open(sys.argv[1], 'w').write(out); print('wrote', round(len(out) / 1e6, 2), 'MB', len(D), 'sheets')

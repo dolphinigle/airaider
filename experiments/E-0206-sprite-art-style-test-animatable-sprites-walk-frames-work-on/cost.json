@@ -2732,5 +2732,59 @@
     "cost": 0.02666,
     "ms": 74180,
     "ok": true
+  },
+  {
+    "at": "2026-11-13T13:36:32.829Z",
+    "tag": "r9-splashfaces-wolf",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 748,
+    "imgIn": 0,
+    "usage": {
+      "input_tokens": 748,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 748
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "image_tokens": 439,
+        "text_tokens": 0
+      },
+      "total_tokens": 1187
+    },
+    "out": 439,
+    "cost": 0.01691,
+    "ms": 24743,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:36:35.972Z",
+    "tag": "r9-splashfaces-alch",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 747,
+    "imgIn": 0,
+    "usage": {
+      "input_tokens": 747,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 747
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "image_tokens": 439,
+        "text_tokens": 0
+      },
+      "total_tokens": 1186
+    },
+    "out": 439,
+    "cost": 0.0169,
+    "ms": 25893,
+    "ok": true
   }
 ]
