@@ -208,6 +208,12 @@ The designer, verbatim, in order:
 - **Frames:** walk (step + passing), idle and rest pairs, victory, hurt and the wide attack read on both mercs. The wolf's sword still touches the left box edge; his rock touches the right edge in work 2.
 - **Sample:** `samples/r8f-four-per-row.jpg`; the layout is the default on the artifact.
 
+**Every row three narrow + one wide (designer: "ok 5 per row is better. try this next: base1 base2 victory work1 (wide) | walk1 walk2 damaged work2 (wide) | rest1 rest2 wind up attack (wide0"):**
+- **Run:** `LAYOUT=cols SPLASHQ=medium TAG=a|b node gen8.mjs <char>`, 1280x1024, one trade, 4 calls, $0.106.
+- **Result:** the columns run perfectly straight (each row's lines within 2 px of the other rows'). The model chose its own proportions: narrow boxes 250-293 px and wide boxes 446-467 px instead of 256 and 512. The alchemist's work frames are drawn closer up. `samples/r8c-columns.jpg`.
+- **Designer:** "worse. ok lets keep the 5x3 with onlythe last one attack spanning two. pls put in artifact and show me".
+- **Settled:** the 5x3 layout with only the attack spanning two boxes (`LAYOUT=swap`, D-0564's current layout). The artifact now shows only it (`build9.py`, `page9.html`): both mercs, both trades on matching tiles, and both draws per merc in the raw sheets.
+
 ## Verdict
 
 Round 1: every style is cheap and consistent enough to make the full roster (384 sheets, about $4.70 at low). Proposed pick: **hi-bit pixel** (adult proportions keep the builds, the pixel grid hides frame drift, cleanup is automatic); runner-up clean flat anime (`flat2`). The designer chooses; no decision until then.

@@ -65,6 +65,9 @@ const SWAP = process.env.LAYOUT === 'swap';
 // LAYOUT=four (designer: "ok try a 4 image next: base, base, walk walk | victory damaged work work | rest rest attack (wide)"): 1024x1024, 4x3 boxes of
 // 256x341, one trade (the first in specs-r8-work.json), no wind-up; tags r8f-*.
 const FOUR = process.env.LAYOUT === 'four';
+// LAYOUT=cols (designer: "ok 5 per row is better. try this next: base1 base2 victory work1 (wide) | walk1 walk2 damaged work2 (wide) | rest1 rest2
+// wind up attack (wide0"): 1280x1024, every row three narrow boxes then one wide; one trade; tags r8c-*.
+const COLS = process.env.LAYOUT === 'cols';
 const W8 = JSON.parse(fs.readFileSync(path.join(here, 'specs-r8-work.json'), 'utf8'));
 const prompt = (sp, ck) => {
   const [[s1, w1], [s2, w2]] = W8[ck];
@@ -82,6 +85,24 @@ ${STYLE}
 ${SPRITE.mini}
 Background: plain flat solid magenta (#FF00FF) inside every box; the image holds only the boxes, the figures, their tools and small effects.`;
 };
+const promptCols = (sp, ck) => {
+  const [[s1, w1]] = W8[ck];
+  return `The reference image is this character's splash art: draw the sprites as exactly this character, with the same face, hair, fur or skin, outfit, colors and gear.
+${useLine(sp)} twelve animation sprites for a side-view auto-battler and a colony base.
+Subject: ${subject(sp)}. The same character, identical design, drawn twelve times. They are a grown adult in their mid-twenties or older, with a mature adult face and adult proportions.
+Layout: the image is divided into boxes that fill it edge to edge, each outlined with a thin solid cyan (#00FFFF) line, plain magenta inside, separated by thin magenta gaps, in 3 rows of equal height. Every row is the same: three narrow boxes, then one wide box as wide as two narrow ones, so the box lines line up in columns down the whole image.
+Top row, left to right: 1 idle frame A, full body in three-quarter view facing right, ${sp.poses.idle}; 2 idle frame B, the same stance breathing in: the chest heaved up, the shoulders raised, the weapon, hair and cape shifted with the breath, a clearly visible change from frame A, like a classic tactics-RPG battle sprite; 3 victory, ${sp.poses.cheer}; 4 (wide) at their trade, frame A, the start of the motion.
+Middle row, left to right: 5 walk frame A, ${STEP('left')}; 6 walk frame B, ${PASSING}; 7 hurt by a blow from the right, ${sp.poses.hurt}, clothes torn and scuffed in this pose only (${hurtTears(sp.gender, sp.furry)}); 8 (wide) the same trade, frame B, the end of the motion.
+Bottom row, left to right: 9 resting frame A: sitting on the ground, relaxed and catching their breath, the weapon set down beside them; 10 resting frame B: the same sitting pose breathing out, the shoulders lowered, the head tilted and the eyes half closed; 11 attack wind-up, the moment before the blow of the attack in box 12, the weapon or arm drawn back; 12 (wide) attack to the right, ${sp.poses.attack}.
+The trade: ${w1}. The work frames show only the character, the tool in their hands and at most one small object they work on; no tables, benches, shelves, piles, furniture or scenery, because the game places them on a building tile.
+Idle A and B, walk A and B (they alternate: step, passing, step, passing), resting A and B, the wind-up and the attack, and the work frames A and B are animation frames: the same character at the same size, the body in the same spot inside its box, only the pose changing. The walk frames must have clearly different leg outlines. In the wide boxes the character stands in the left half and the reach, tool or small object fills the right half.
+All sprites face right, toward the enemy side, unless the pose says otherwise, and share one scale, each standing on a ground line just above the bottom of its box, the standing height about 75% of the box height. Every box is self-contained: the character and everything in their pose fit whole inside that one box; nothing touches or crosses a box line; for example, a long weapon held at rest is angled up so it fits whole inside the box, and a long spell or weapon effect is drawn short, a burst just leaving the hand or weapon.
+Every sprite shows the whole body, head to feet. Every drawing of the character has exactly two arms and two legs. Only when a pose names another person (a patient, a customer), draw them as a plain dark silhouette. In every pose except hurt, the clothes are whole and undamaged.
+${STYLE}
+${SPRITE.mini}
+Background: plain flat solid magenta (#FF00FF) inside every box; the image holds only the boxes, the figures, their tools and small effects.`;
+};
+
 const promptFour = (sp, ck) => {
   const [[s1, w1]] = W8[ck];
   return `The reference image is this character's splash art: draw the sprites as exactly this character, with the same face, hair, fur or skin, outfit, colors and gear.
@@ -120,8 +141,8 @@ Background: plain flat solid magenta (#FF00FF) inside every box; the image holds
 const MODEL = 'gpt-image-2.5-sunburst';
 const [ck] = process.argv.slice(2);
 if (!SP[ck]) { console.error('usage: node gen8.mjs <wolf|alch>'); process.exit(1); }
-const mode = 'sprites', size = WIDE ? '1280x1360' : FOUR ? '1024x1024' : '1280x1024', q = 'medium', tag = `${WIDE ? 'r8w' : ONE ? 'r8o' : SWAP ? 'r8s' : FOUR ? 'r8f' : 'r8'}-mini-${ck}${process.env.SPLASHQ === 'medium' ? '-medsplash' : ''}${process.env.TAG ? '-' + process.env.TAG : ''}`; // SPLASHQ=medium: the medium splash supplied
-const p = FOUR ? promptFour(SP[ck], ck) : SWAP ? promptSwap(SP[ck], ck) : prompt(SP[ck], ck);
+const mode = 'sprites', size = WIDE ? '1280x1360' : FOUR ? '1024x1024' : '1280x1024', q = 'medium', tag = `${WIDE ? 'r8w' : ONE ? 'r8o' : SWAP ? 'r8s' : FOUR ? 'r8f' : COLS ? 'r8c' : 'r8'}-mini-${ck}${process.env.SPLASHQ === 'medium' ? '-medsplash' : ''}${process.env.TAG ? '-' + process.env.TAG : ''}`; // SPLASHQ=medium: the medium splash supplied
+const p = COLS ? promptCols(SP[ck], ck) : FOUR ? promptFour(SP[ck], ck) : SWAP ? promptSwap(SP[ck], ck) : prompt(SP[ck], ck);
 fs.writeFileSync(path.join(here, 'raw', tag + '.txt'), p);
 if (process.env.DRY) { console.log(p); process.exit(0); }
 const t0 = Date.now();

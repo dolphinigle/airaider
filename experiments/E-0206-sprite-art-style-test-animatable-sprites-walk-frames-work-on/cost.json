@@ -2624,5 +2624,113 @@
     "cost": 0.02826,
     "ms": 28179,
     "ok": true
+  },
+  {
+    "at": "2026-11-13T13:16:51.494Z",
+    "tag": "r8c-mini-alch-medsplash-b",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2391,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2391,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1367
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2769
+    },
+    "out": 378,
+    "cost": 0.02637,
+    "ms": 27378,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:17:37.211Z",
+    "tag": "r8c-mini-alch-medsplash-a",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2391,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2391,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1367
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2769
+    },
+    "out": 378,
+    "cost": 0.02637,
+    "ms": 73102,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:17:37.451Z",
+    "tag": "r8c-mini-wolf-medsplash-a",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2450,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2450,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1426
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2828
+    },
+    "out": 378,
+    "cost": 0.02666,
+    "ms": 73328,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T13:17:38.263Z",
+    "tag": "r8c-mini-wolf-medsplash-b",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2450,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2450,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1426
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2828
+    },
+    "out": 378,
+    "cost": 0.02666,
+    "ms": 74180,
+    "ok": true
   }
 ]

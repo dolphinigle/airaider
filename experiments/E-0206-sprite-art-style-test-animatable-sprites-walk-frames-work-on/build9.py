@@ -1,0 +1,34 @@
+# E-0206 the chosen layout (build9.py, from build8.py): page9.html, the 5x3 sheet with only the attack wide (r8s), both draws, both trades on tiles.   python3 build3.py <out.html>
+import os, sys, json, base64, io
+from PIL import Image
+HERE = os.path.dirname(os.path.abspath(__file__)); FR = os.path.join(HERE, 'raw', 'frames8')
+IMG = os.path.join(HERE, '..', '..', 'v5', 'public', 'img')
+def uri(path, fmt=None, size=None, q=86, h=None):
+    im = Image.open(path); fmt = fmt or ('PNG' if path.endswith('.png') else 'WEBP')
+    if h: im = im.resize((round(im.width * h / im.height), h), Image.LANCZOS)
+    if size: im = im.resize(size, Image.LANCZOS)
+    if fmt == 'JPEG': im = im.convert('RGB')
+    b = io.BytesIO(); im.save(b, fmt, **({'optimize': True} if fmt == 'PNG' else {'quality': q}))
+    return f'data:image/{fmt.lower()};base64,' + base64.b64encode(b.getvalue()).decode()
+M = json.load(open(os.path.join(FR, 'meta.json')))
+cost = {}
+for x in json.load(open(os.path.join(HERE, 'cost.json'))):
+    if x.get('ok'): cost[x['tag']] = x
+D = {}
+for t, m in M.items():
+    s, c, w = t.split('-')
+    if w != 'r8s': continue
+    calls = [cost[f'r7-splash-{c}-med'], cost[f'r8s-mini-{c}-medsplash-a']]
+    D[t] = dict(m, f=[uri(os.path.join(FR, f'{t}-{i}.webp')) for i in range(len(m['frames']))], splash=uri(os.path.join(FR, f'{t}-splash.webp'), h=440),
+                sheet=uri(os.path.join(HERE, 'raw', f'r8s-mini-{c}-medsplash-a.png'), 'JPEG', q=78, h=640), cost=round(sum(x['cost'] for x in calls), 4))
+SHEETS_B = {c: [uri(os.path.join(HERE, 'raw', f'r8s-mini-{c}-medsplash-b.png'), 'JPEG', q=74, h=640)] for c in ['wolf', 'alch']}
+TILES = {'wolf': [uri(os.path.join(IMG, 'tiles', 'mine-stone.jpg'), 'JPEG', q=85), uri(os.path.join(IMG, 'tiles', 'smithy-iron.jpg'), 'JPEG', q=85)],
+         'alch': [uri(os.path.join(IMG, 'tiles', 'alchemylab-potion.jpg'), 'JPEG', q=85), uri(os.path.join(IMG, 'tiles', 'kitchen-meal.jpg'), 'JPEG', q=85)]}
+OLD = {c: uri(os.path.join(IMG, 'units', d + '-splash.webp'), h=440) for c, d in [('wolf', 'wolfkin-man/two-handed'), ('alch', 'human-woman/alchemy')]}
+A = {'ground': uri(os.path.join(IMG, 'ground.jpg'), 'JPEG', q=80), 'tileWolf': uri(os.path.join(IMG, 'tiles', 'mine-stone.jpg'), 'JPEG', q=85),
+     'tileAlch': uri(os.path.join(IMG, 'tiles', 'alchemylab-potion.jpg'), 'JPEG', q=85)}
+def raw(p, mime):
+    return f'data:{mime};base64,' + base64.b64encode(open(p, 'rb').read()).decode()
+tpl = open(os.path.join(HERE, 'page9.html')).read()
+out = tpl.replace('/*DATA*/', 'const D=' + json.dumps(D) + ';const OLD=' + json.dumps(OLD) + ';const A=' + json.dumps(A) + ';const SHEETS_B=' + json.dumps(SHEETS_B) + ';const TILES=' + json.dumps(TILES) + ';')
+open(sys.argv[1], 'w').write(out); print('wrote', round(len(out) / 1e6, 2), 'MB', len(D), 'sheets')

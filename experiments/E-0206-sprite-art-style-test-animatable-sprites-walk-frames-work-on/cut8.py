@@ -13,7 +13,7 @@ from scipy import ndimage
 from scipy.cluster.vq import kmeans2, vq
 HERE = os.path.dirname(os.path.abspath(__file__)); RAW = os.path.join(HERE, 'raw'); OUT = os.path.join(RAW, 'frames8')
 os.makedirs(OUT, exist_ok=True)
-NAMES_BY = {'r8f': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'hurt', 'workA', 'workB', 'restA', 'restB', 'attack'], 'r8s': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'hurt', 'trade1A', 'trade1B', 'trade2A', 'trade2B', 'restA', 'restB', 'windup', 'attack'], 'r8o': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'restA', 'restB', 'windup', 'attack', 'hurt', 'workA', 'workB'], 'w2p': ['idleA', 'idleB', 'walkA', 'walkB', 'windup', 'attack', 'hurt', 'victory', 'workA', 'workB', 'rest'], 'w2': ['idleA', 'idleB', 'walkA', 'walkB', 'windup', 'attack', 'hurt', 'victory', 'workA', 'workB', 'rest'],
+NAMES_BY = {'r8c': ['idleA', 'idleB', 'victory', 'workA', 'walkA', 'walkB', 'hurt', 'workB', 'restA', 'restB', 'windup', 'attack'], 'r8f': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'hurt', 'workA', 'workB', 'restA', 'restB', 'attack'], 'r8s': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'hurt', 'trade1A', 'trade1B', 'trade2A', 'trade2B', 'restA', 'restB', 'windup', 'attack'], 'r8o': ['idleA', 'idleB', 'walkA', 'walkB', 'victory', 'restA', 'restB', 'windup', 'attack', 'hurt', 'workA', 'workB'], 'w2p': ['idleA', 'idleB', 'walkA', 'walkB', 'windup', 'attack', 'hurt', 'victory', 'workA', 'workB', 'rest'], 'w2': ['idleA', 'idleB', 'walkA', 'walkB', 'windup', 'attack', 'hurt', 'victory', 'workA', 'workB', 'rest'],
             'w3': ['idleA', 'idleB', 'walkA', 'walkB', 'walkC', 'hurt', 'attack', 'victory', 'workA', 'workB', 'rest']}
 NAMES = NAMES_BY['w2']
 PIX = {'hibit': (96, 48)}  # true-pixel figure height, palette size
@@ -44,6 +44,7 @@ meta = {}
 JOBS = []; SRC = {}
 for c in ['wolf', 'alch']:
     JOBS.append((os.path.join(RAW, f'r8o-mini-{c}-medsplash.png'), f'mini-{c}-r8o', 'mini', os.path.join(RAW, f'r7-splash-{c}-med.png')))
+    JOBS.append((os.path.join(RAW, f'r8c-mini-{c}-medsplash-a.png'), f'mini-{c}-r8c', 'mini', os.path.join(RAW, f'r7-splash-{c}-med.png')))  # every row 3 narrow + 1 wide
     JOBS.append((os.path.join(RAW, f'r8f-mini-{c}-medsplash-a.png'), f'mini-{c}-r8f', 'mini', os.path.join(RAW, f'r7-splash-{c}-med.png')))  # designer's 4x3
     JOBS.append((os.path.join(RAW, f'r8s-mini-{c}-medsplash-a.png'), f'mini-{c}-r8s', 'mini', os.path.join(RAW, f'r7-splash-{c}-med.png')))  # designer's swapped layout
 for p, tag, style, splash_file in JOBS:
