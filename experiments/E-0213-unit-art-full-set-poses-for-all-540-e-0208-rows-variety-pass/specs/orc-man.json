@@ -1,4 +1,342 @@
 {
+ "_plan": {
+  "_why": "Orc men: one idea per row per slot, planned before writing (writer-brief Variety). Splash mix: 31 standing/striding, 7 low (kneel, crouch, sit), 1 floating, 1 two-in-one beast, companions run beside or sit close.",
+  "splash": [
+   "two-handed-heavy: strongman flex, falchion swung up the diagonal",
+   "two-handed-graceful: shoulder leaned into the planted glaive, ankles crossed, hand on chest",
+   "polearm: halberd planted, gauntlets stacked on the shaft, holding the line",
+   "weapon-and-shield: sideways braced guard, shield thrown out, worried glance back",
+   "dual-wield: leaning back, one axe flipping above the palm",
+   "single-weapon: edge test, thumb along the upright sabre",
+   "unarmed: crane stance on one bare foot, hands open like wings",
+   "beast-form: two-in-one roar, boar-beast mirroring behind",
+   "unorthodox-melee: walking, oar dragged behind by one hand",
+   "bow: sky shot, body arched back, bow drawn up steep",
+   "crossbow: cranking the arbalest one-handed on his hip, fist on chest",
+   "throwing: big step forward, an axe just hurled spinning across the panel",
+   "firearm: hip-braced blunderbuss firing to the side in smoke",
+   "unorthodox-ranged: shy offering of a beehive, swarm spiralling",
+   "fire-magic: wide step, brazier staff sweeps a ribbon of fire round him",
+   "frost-magic: heels together, fist over heart in a vow, staff planted",
+   "lightning-magic: hero landing, knee and fist down, lightning (crouching)",
+   "dark-magic: sly crouch, wand by the face, skull-shaped hex smoke (crouching)",
+   "elemental-magic: floating cross-legged, a different element on each palm",
+   "blood-magic: hip cocked, blood ribbon from the palm into a glaive",
+   "unorthodox-magic: head thrown back booming a song, force rings",
+   "fae: cheerful strut, axe swung loose, petals swirling",
+   "holy: sunfire hand raised, censer swinging light",
+   "spirit-nature: sprinting beside the spirit wolf, spear upright",
+   "faith: kneeling in prayer with the war staff upright (kneeling)",
+   "draconic: pivot with a hair sweep, blade low, dragon spirit roaring on the crown",
+   "animal-companion: shoulder-first charge beside the warthog",
+   "unorthodox-spirit: drunken sway on one foot, uncorking the jug with his teeth",
+   "nature: joyful skip, basket spilling petals",
+   "athletics: batter's wait with the felling axe",
+   "mining: pickaxe stood against the shoulder, lantern up, singing",
+   "cooking: fowl spit as a sword, skillet as a shield",
+   "crafting: sitting with one knee up, chisel twirled (sitting)",
+   "tailoring: tape measure stretched as if measuring the viewer",
+   "survival: stepping sideways swinging a rope loop round his head",
+   "artistry: flamboyant twirl on one toe, lute held out",
+   "negotiation: sitting cross-legged, arms folded, flat stare (sitting)",
+   "leadership: stepping forward, banner billowing, tankard toast",
+   "intimidation: chain pulled taut across the chest, club planted",
+   "lore: mid-lecture, one finger up, cords floating on the staff",
+   "smithing: (trial) sledgehammer overhead at the top of a swing",
+   "roguery: low crouch, reverse-grip dagger, dice tumbling off the palm (crouching)",
+   "animal-handling: down on one knee hugging the lamb (kneeling)",
+   "doctor: juggling three self-made instruments",
+   "alchemy: leaning back with the gut out, tasting from the ladle"
+  ],
+  "idle": [
+   "two-handed-heavy: falchion upright at the side by the grip",
+   "two-handed-graceful: order arms, other hand behind the back",
+   "polearm: halberd held upright forward at arm's length",
+   "weapon-and-shield: shield first at chest height, mace low",
+   "dual-wield: axes low and loose, twirling one",
+   "single-weapon: fencer's side stance, hand behind the back",
+   "unarmed: horse stance, fist chambered, palm forward",
+   "beast-form: fighter's crouch, steam from the nostrils",
+   "unorthodox-melee: oar upright in one fist, blade on the ground",
+   "bow: side-on, arrow nocked loosely",
+   "crossbow: arbalest hanging prod-down from the stock",
+   "throwing: tossing and catching one axe",
+   "firearm: blunderbuss muzzle-down along the thigh, hand on a pistol",
+   "unorthodox-ranged: beehive on the hip under one arm",
+   "fire-magic: staff upright, a flame dancing on the palm",
+   "frost-magic: staff planted, frost mist pooling",
+   "lightning-magic: knees bent, rod low and crackling",
+   "dark-magic: wand twirling, other hand beckoning",
+   "elemental-magic: hip out, element spiral over one palm",
+   "blood-magic: reverse-grip knife, a drop of blood floating",
+   "unorthodox-magic: hands on belt, humming rings",
+   "fae: axe head-down at the side, fae lights",
+   "holy: censer swinging, sunfire palm",
+   "spirit-nature: low crouch, spirit wolf at the feet",
+   "faith: staff planted, hand behind the back",
+   "draconic: hip out, blade point-down",
+   "animal-companion: rope lead loose, warthog at the boots",
+   "unorthodox-spirit: brawler's stance, jug at the hip",
+   "nature: hoe like a staff, basket on the arm",
+   "athletics: axe upright by the handle end, thumb in the belt",
+   "mining: pickaxe head-down, lantern at the hip",
+   "cooking: skillet up like a shield, spit point-down",
+   "crafting: mallet and chisel ready",
+   "tailoring: shears point-down like a blade",
+   "survival: reverse-grip knife, rope coil in the other fist",
+   "artistry: ankles crossed, lute by the neck, hair flick",
+   "negotiation: arms folded, tally stick in fist",
+   "leadership: banner upright, tankard at the hip",
+   "intimidation: club hanging, chain round the forearm",
+   "lore: leaning on the staff",
+   "smithing: (trial) hammer head resting by the boot",
+   "roguery: balls of the feet, dice rolling through the fingers",
+   "animal-handling: lamb under the arm, sling hanging",
+   "doctor: instrument roll on the forearm, lancet in hand",
+   "alchemy: ladle upright dripping brew"
+  ],
+  "serious": [
+   "two-handed-heavy: falchion upright before him, blade by the face",
+   "two-handed-graceful: low stance, glaive upright in front",
+   "polearm: halt, palm out",
+   "weapon-and-shield: over the shield rim, only eyes showing",
+   "dual-wield: axes crossed at the wrists",
+   "single-weapon: blade a hand's width before the face",
+   "unarmed: fist-and-palm salute, eyes hard",
+   "beast-form: head lowered like a charging boar",
+   "unorthodox-melee: arms folded, oar against the shoulder",
+   "bow: nocked and waiting, string half-drawn",
+   "crossbow: kneeling sight",
+   "throwing: three axes fanned",
+   "firearm: blunderbuss hugged, drawing a pistol",
+   "unorthodox-ranged: hive held up, swarm angry",
+   "fire-magic: coals white-hot, grin gone",
+   "frost-magic: low guard, frost ring across the ground",
+   "lightning-magic: rod before the chest, lightning down the scars",
+   "dark-magic: wand pointed, smoke coiling up the arm",
+   "elemental-magic: one finger up, element orbit",
+   "blood-magic: blood oath fist",
+   "unorthodox-magic: arms folded, a growl that trembles the ground",
+   "fae: axe upright in both hands, petals whirling",
+   "holy: censer up, sunfire open in the palm",
+   "spirit-nature: hand on the spirit wolf, hackles up",
+   "faith: hands stacked on the planted staff",
+   "draconic: blade planted, pointing right",
+   "animal-companion: shoulder forward, lead wrapped round the fist",
+   "unorthodox-spirit: fists up, hand by the jug",
+   "nature: hoe gripped upright, sad frown",
+   "athletics: axe head-down like a stump, hands on the handle end",
+   "mining: lantern held up, squinting",
+   "cooking: skillet guard, spit pointed",
+   "crafting: chisel point-out, mallet back",
+   "tailoring: tape measure pulled taut",
+   "survival: low crouch, knife forward",
+   "artistry: lute gripped like a club",
+   "negotiation: one finger up, one price",
+   "leadership: fist on the banner pole, pointing",
+   "intimidation: club slapped into the palm",
+   "lore: pushing up the spectacles",
+   "smithing: (trial) arms folded, hammer against the leg",
+   "roguery: low crouch, dagger forward",
+   "animal-handling: lamb behind the leg, sling taut",
+   "doctor: instrument held up between two fingers",
+   "alchemy: vial held up and squinted at"
+  ],
+  "victory": [
+   "two-handed-heavy: elbow on the planted falchion's pommel, booming boast",
+   "two-handed-graceful: courtly bow",
+   "polearm: parade salute",
+   "weapon-and-shield: relieved brow wipe",
+   "dual-wield: finger gun and a wink",
+   "single-weapon: blade flicked clean, eyes closed in disdain",
+   "unarmed: palms pressed together, peaceful",
+   "beast-form: half-changed, pounding his chest",
+   "unorthodox-melee: dusting off one shoulder",
+   "bow: lazy two-finger brow salute",
+   "crossbow: kissing his flexed bicep",
+   "throwing: little hop and fist pump",
+   "firearm: blowing smoke off the muzzle",
+   "unorthodox-ranged: one bee on a fingertip",
+   "fire-magic: little fireball popped at head height",
+   "frost-magic: head bowed in silent thanks",
+   "lightning-magic: fist punched up, shouting",
+   "dark-magic: akanbe (his one tongue pose)",
+   "elemental-magic: hands behind the head",
+   "blood-magic: eye roll and dismissive flick",
+   "unorthodox-magic: arms spread holding a last note, a tear",
+   "fae: thumbs-up",
+   "holy: two fingers raised in blessing",
+   "spirit-nature: howling with the spirit wolf",
+   "faith: approving nod, stroking his beard",
+   "draconic: hair flip",
+   "animal-companion: patting the warthog, huge yawn",
+   "unorthodox-spirit: fist bump with the ghost",
+   "nature: tossing petals",
+   "athletics: beckoning taunt",
+   "mining: double biceps, singing",
+   "cooking: offering the roast fowl",
+   "crafting: wiping hands on the apron",
+   "tailoring: one snip and a wink",
+   "survival: coiling the rope",
+   "artistry: blown kiss",
+   "negotiation: slow smug nod",
+   "leadership: booming tankard toast",
+   "intimidation: neck crack",
+   "lore: finger wagging mid-lecture",
+   "smithing: hammer planted, arm flexed",
+   "roguery: shows two sixes",
+   "animal-handling: nuzzling the lamb",
+   "doctor: pointing proudly at an instrument",
+   "alchemy: belly rub"
+  ],
+  "leisure": [
+   "two-handed-heavy: retelling the bear fight, arms spread",
+   "two-handed-graceful: brush calligraphy",
+   "polearm: painting a tin soldier",
+   "weapon-and-shield: knitting a scarf",
+   "dual-wield: signing his own wanted poster",
+   "single-weapon: sniffing a white rose",
+   "unarmed: tracing the next road on a map",
+   "beast-form: trying to meditate, vein throbbing",
+   "unorthodox-melee: clay pipe smoke ring",
+   "bow: sighting along a rookie's crooked arrow",
+   "crossbow: shaking dice for luck",
+   "throwing: admiring his reflection in an axe",
+   "firearm: laughing at a letter from an old flame",
+   "unorthodox-ranged: singing to the beehive",
+   "fire-magic: toasting bread on a fingertip flame (food)",
+   "frost-magic: memorial candle",
+   "lightning-magic: stone curls, counting angrily",
+   "dark-magic: adding a name to the grudge book",
+   "elemental-magic: chilling lemonade with frost (drink)",
+   "blood-magic: secretly hooked on a romance novel",
+   "unorthodox-magic: horsehead fiddle",
+   "fae: fae love letter held upside down",
+   "holy: sunfire rolled across the knuckles",
+   "spirit-nature: scratching the spirit wolf's ears",
+   "faith: whittling a charm",
+   "draconic: hand mirror",
+   "animal-companion: braiding a ribbon into the warthog's mane",
+   "unorthodox-spirit: chatting with the ghost in the jug",
+   "nature: weaving a flower crown",
+   "athletics: balancing a stick on a fingertip",
+   "mining: a crystal held to the lantern",
+   "cooking: notebook of favourite dishes",
+   "crafting: wooden flute",
+   "tailoring: studying a house floor plan",
+   "survival: counting coins",
+   "artistry: reading his own song aloud",
+   "negotiation: turning a chess piece",
+   "leadership: polishing a trophy cup",
+   "intimidation: cat's cradle",
+   "lore: counting lineage beads",
+   "smithing: (trial) squinting along a finished axe-head",
+   "roguery: toasting with a stolen bottle (drink)",
+   "animal-handling: tying a name tag on the lamb",
+   "doctor: engraving his name on an instrument",
+   "alchemy: sniffing a vial like fine soup"
+  ],
+  "rest": [
+   "two-handed-heavy: gnawing a roast rib",
+   "two-handed-graceful: green tea cup",
+   "polearm: kneading a sore shoulder",
+   "weapon-and-shield: knees-up doze",
+   "dual-wield: a ripe plum",
+   "single-weapon: an almond biscuit",
+   "unarmed: rubbing a sore bare sole",
+   "beast-form: wet rag on the brow, steam",
+   "unorthodox-melee: dozing hugging the upright oar",
+   "bow: venison jerky",
+   "crossbow: grilled sausage on a stick",
+   "throwing: bowl of stew",
+   "firearm: drinking from a coconut",
+   "unorthodox-ranged: honeycomb",
+   "fire-magic: fanning, steam off the head",
+   "frost-magic: hot broth",
+   "lightning-magic: catching breath, fists clenched",
+   "dark-magic: a stolen sweet bun",
+   "elemental-magic: forward stretch",
+   "blood-magic: pomegranate seeds",
+   "unorthodox-magic: bowl of mare's milk",
+   "fae: wild strawberries",
+   "holy: flatbread",
+   "spirit-nature: roasted potato",
+   "faith: seiza dawn prayer",
+   "draconic: grapes",
+   "animal-companion: dozing against the warthog",
+   "unorthodox-spirit: hiccups with the jug",
+   "nature: a pear",
+   "athletics: roasted corn cob",
+   "mining: meat pasty",
+   "cooking: hot cider",
+   "crafting: mug of milk",
+   "tailoring: plum wine",
+   "survival: ship's biscuit",
+   "artistry: candied fig",
+   "negotiation: walnut cracked in the fist",
+   "leadership: a long drink from the tankard",
+   "intimidation: a boiled egg whole",
+   "lore: dozing mid-recital",
+   "smithing: (trial) waterskin",
+   "roguery: fried fish on a stick",
+   "animal-handling: sheep's cheese, lamb asleep in the lap",
+   "doctor: honey cake",
+   "alchemy: huge stacked sandwich"
+  ],
+  "work": [
+   "two-handed-heavy (athletics): stone squats",
+   "two-handed-graceful (doctor): mortar and pestle",
+   "polearm (leadership): calling the march, thumping the halberd butt",
+   "weapon-and-shield (cooking): kneading dough",
+   "dual-wield (roguery): picking a padlock",
+   "single-weapon (negotiation): striking a contract line",
+   "unarmed (survival): knotting a snare",
+   "beast-form (intimidation): pawing the ground like a boar",
+   "unorthodox-melee (crafting): splicing rope",
+   "bow (crafting): fletching an arrow",
+   "crossbow (roguery): palming a card",
+   "throwing (athletics): skipping rope",
+   "firearm (artistry): scrimshaw on a whale tooth",
+   "unorthodox-ranged (animal handling): bee smoker",
+   "fire-magic (smithing): heating a bar in a hand flame",
+   "frost-magic (survival): splitting kindling with a hatchet",
+   "lightning-magic (intimidation): sparks arcing between fists",
+   "dark-magic (alchemy): dripping a drop into a smoking flask",
+   "elemental-magic (lore): turning floating pages with a gust",
+   "blood-magic (doctor): stitching his own forearm",
+   "unorthodox-magic (artistry): practising a throat-song note",
+   "fae (nature): patting soil round a sapling",
+   "holy (lore): reading scripture aloud",
+   "spirit-nature (nature): waving a smouldering herb bundle",
+   "faith (leadership): reading the day's orders",
+   "draconic (tailoring): stitching a scale onto cloth",
+   "animal-companion (animal handling): scrubbing the warthog",
+   "unorthodox-spirit (cooking): stirring a stew pot",
+   "nature (nature): hoeing soil",
+   "athletics (athletics): lunges with the axe",
+   "mining (mining): pickaxe into a rock",
+   "cooking (cooking): flipping a pancake",
+   "crafting (crafting): mallet on chisel",
+   "tailoring (tailoring): cutting cloth with shears",
+   "survival (survival): reading tracks",
+   "artistry (artistry): tuning the lute",
+   "negotiation (negotiation): notching the tally stick",
+   "leadership (leadership): waving the banner to rally",
+   "intimidation (intimidation): rattling the chain through the gauntlet",
+   "lore (lore): tying a memory knot",
+   "smithing (smithing): (trial) hand hammer on the anvil",
+   "roguery (roguery): wrapping contraband in oilcloth",
+   "animal-handling (animal handling): bottle-feeding the lamb",
+   "doctor (doctor): stropping a razor",
+   "alchemy (alchemy): stirring and tasting a pot"
+  ],
+  "shocked": [
+   "cartoon: two-handed-heavy (dot eyes, jaw drop), weapon-and-shield (white circles, squiggle), beast-form (steam from the ears), crossbow (bulging eyes, frozen grin), fire-magic (arc eyes, beard smoke), lightning-magic (hair on end), unorthodox-magic (soul escaping), fae (white circles, petals), spirit-nature (pinprick pupils, mane on end), animal-companion (sleepy eyes popped, snot bubble), unorthodox-spirit (moustache flying), mining (dot eyes, coal dust), artistry (theatrical shriek), lore (spectacles pop), doctor (spiral eyes), alchemy (spit-take)",
+   "flustered: two-handed-graceful (hand over the mouth), dual-wield (nervous grin), throwing (embarrassed blush), firearm (sheepish grin), unorthodox-ranged (steam puffs), holy (eyes open for once), nature (wobbling lip), crafting (rubbing the neck), leadership (startled shout, reddening), roguery (guilty hands up), animal-handling (deep flush, hunched)",
+   "indignant: single-weapon (affronted, vein mark), blood-magic (mid-snap vein), draconic (outraged gasp, dragon gapes too), athletics (mid-shout), cooking (moustache bristling), smithing (soot puff)",
+   "frozen: polearm (grim, brow twitch), unarmed (slow blink), unorthodox-melee (eye twitch), bow (smirk stuck crooked), frost-magic (frost creeping), dark-magic (drained pale), elemental-magic (half-smile frozen), faith (thin line), tailoring (forced smile), survival (flat stare), negotiation (dot eyes, '...'), intimidation (a fraction wider)"
+  ]
+ },
  "two-handed-heavy": {
   "_sheet": {
    "skill": "Two-handed heavy",
@@ -16,10 +354,10 @@
   "gender": "man",
   "skill": "Two-handed heavy",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants with a subtle bulge at the crotch, iron greaves and heavy boots",
+  "body": "a towering bara orc build: huge pecs under the breastplate, boulder shoulders, thick arms, a thick solid waist, tree-trunk thighs",
+  "face": "deep moss-green orc skin, a long black mohawk braided down the back of his head, blue war-paint stripes across his cheeks, fierce amber eyes, a broken nose, two big jutting tusks",
+  "details": "a bear-claw scar raked across one cheek",
+  "clothes": "a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants, the wrap's heavy front panel pushed out round and full at the top and falling in soft folds below, iron greaves and heavy boots",
   "gear": "a huge cleaver-bladed great-falchion",
   "colors": [
    [
@@ -35,32 +373,38 @@
     "#18181a"
    ]
   ],
-  "persona": "",
+  "persona": "Champion barbarian",
   "personality": "boisterous, loud, proud, competitive",
   "expression": "a fierce, boastful grin, chin raised",
   "height_cm": 194,
-  "faces": {},
+  "faces": {
+   "happy": "a roaring, boastful laugh, the chin thrown up, the tusks bared",
+   "shocked": "cartoonish shock: the eyes turned to two tiny dots, the jaw dropped long and slack, a few vertical shock lines beside his head"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "planted wide on bent legs, the great-falchion swung up behind him along the panel's diagonal in one fist, the other arm curled in a biceps flex beside his head, roaring a boast at the viewer with his chin raised",
+   "idle": "boots planted wide, the great-falchion held upright at his side by the grip at hip height, its broad blade pointing up, the free fist balled, a boastful grin to the right",
+   "windup": "crouched on wide-planted feet, the great-falchion angled down behind him in both hands with its broad tip near the ground, torso twisted away, ready to sweep up",
+   "attack": "a huge rising cleave to the right from a deep lunge, the great-falchion swept up from the ground at full reach in both hands, a wide arc trail ending inside the box, roaring",
+   "hurt": "knocked back onto his rear heel, the great-falchion held upright in front of him to block, roaring through gritted tusks, the breastplate straps snapped and the plate torn open off his chest, the fur mantle and a pant leg torn",
+   "victory": "standing with his feet wide, the great-falchion planted point-down beside him, one elbow leaned on its pommel, the other fist on his hip, chin raised in a booming boast",
+   "serious": "feet planted wide, the great-falchion held upright in front of him in both fists, its broad blade beside his war-painted face, a fierce glare to the right",
+   "leisure": "standing with his feet apart, the great-falchion planted upright beside him, retelling the bear fight with both arms spread wide at chest height to show its size, laughing loudly",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the ground with one knee up, the great-falchion standing upright against his shoulder, gnawing one huge roast rib held in both fists",
+    "a": "tearing a big bite off the rib",
+    "b": "chewing with his cheeks full, a proud grin"
    },
    "work": {
-    "trade": "athletics",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Athletics",
+    "pose": "standing with his feet wide, the great-falchion planted upright beside him, doing deep squats with one big round stone hugged to his chest",
+    "a": "squatting low, the stone hugged at his chest",
+    "b": "standing up straight, the stone hoisted to his chin, puffing"
    }
-  }
+  },
+  "_kit": [
+   "falchion"
+  ]
  },
  "two-handed-graceful": {
   "_sheet": {
@@ -79,10 +423,10 @@
   "gender": "man",
   "skill": "Two-handed graceful",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a sleeveless coat of fine riveted mail to the knee, split for movement, over a black silk under-robe, a white silk waist sash, steel arm guards, fitted black hakama with a subtle bulge at the crotch, armoured shin guards",
+  "body": "a tall hunk orc build: broad shoulders, a firm muscled chest, strong arms, a narrow waist, long powerful legs",
+  "face": "smooth jade-green orc skin, long black hair tied in a neat low tail, a trimmed short black beard, calm grey eyes, two small neat tusks, a refined mature face",
+  "details": "a small silver ring in one pointed ear",
+  "clothes": "a sleeveless coat of fine riveted mail to the knee, split for movement, over a black silk under-robe, a white silk waist sash, steel arm guards, heavy pleated black hakama, full at the front, armoured shin guards",
   "gear": "a long, elegant glaive with a curved blade and a white tassel, spun with finesse",
   "colors": [
    [
@@ -98,32 +442,38 @@
     "#f0eee6"
    ]
   ],
-  "persona": "",
+  "persona": "Gentleman duelist",
   "personality": "courteous, calm, precise; generous to the fallen",
   "expression": "a calm, courteous half-smile",
   "height_cm": 188,
-  "faces": {},
+  "faces": {
+   "happy": "a warm, courteous smile, the eyes softened",
+   "shocked": "flustered: eyes wide, one hand pressed politely over his mouth, a small gasp, a faint flush on his cheeks"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "leaning one shoulder into the glaive planted upright beside him, its curved blade and white tassel above his head, ankles crossed, one hand laid on his chest, a calm, courteous half-smile at the viewer",
+   "idle": "standing straight with his feet apart, the glaive upright at his side with its butt beside his boot, one hand on the shaft at shoulder height, the other hand behind his back, a calm look to the right",
+   "windup": "a low wide stance, the glaive held angled across his body in both hands with the curved blade low behind him, the tassel swinging, ready to sweep",
+   "attack": "a spinning level sweep to the right on one bent leg, the glaive at full reach in both hands, the curved blade cutting a silver arc that ends inside the box, the tassel flying",
+   "hurt": "pushed back onto his rear foot, the glaive held upright before him to block, wincing, the silk under-robe burst open over his chest beneath the parted mail coat, a hakama leg torn",
+   "victory": "heels together, bowing from the waist with one hand on his chest, the glaive held upright at his side in the other hand, his eyes up, a courteous smile",
+   "serious": "a low stance with his feet set apart, the glaive held upright in front of him in both hands, the curved blade beside his face, a calm, cold stare to the right",
+   "leisure": "sitting on his heels, the glaive laid on the ground beside him, brushing ink calligraphy on one sheet of paper laid on his knee, a serene half-smile",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged on the ground, the glaive laid beside him, sipping green tea from one small clay cup held in both hands",
+    "a": "a small, careful sip",
+    "b": "the cup lowered, eyes closed, a contented sigh"
    },
    "work": {
-    "trade": "doctor",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Doctor",
+    "pose": "kneeling on one knee, the glaive laid on the ground beside him, grinding healing herbs in a small stone mortar with a pestle",
+    "a": "the pestle pressed down, grinding round",
+    "b": "the pestle lifted, a pinch of green powder tipped into his palm"
    }
-  }
+  },
+  "_kit": [
+   "glaive"
+  ]
  },
  "polearm": {
   "_sheet": {
@@ -142,10 +492,10 @@
   "gender": "man",
   "skill": "Polearm",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a navy tabard with an ochre stripe over a riveted iron brigandine fitted tight to his huge chest, mail sleeves to the wrist, iron pauldrons and gauntlets, a wide ochre belt, tight dark leather breeches with a subtle bulge at the crotch, iron greaves over heavy boots",
+  "body": "a massive bara orc build: a huge armoured chest, broad shoulders, thick arms, a thick waist, heavy legs",
+  "face": "dark olive-green orc skin, a grey-shot black crew cut, a short grey-shot black beard, grim dark eyes under heavy brows, an old scar down the bridge of the nose, two thick tusks",
+  "details": "a dented bronze veteran's medal pinned to the tabard",
+  "clothes": "a navy tabard with an ochre stripe over a riveted iron brigandine fitted tight to his huge chest, mail sleeves to the wrist, iron pauldrons and gauntlets, a wide ochre belt, tight dark leather breeches, the tabard's heavy lower panel hanging over the front, full at the front, iron greaves over heavy boots",
   "gear": "a long halberd with an axe blade, a top spike and a back hook",
   "colors": [
    [
@@ -161,32 +511,38 @@
     "#cd8f23"
    ]
   ],
-  "persona": "",
+  "persona": "Veteran guardian",
   "personality": "steadfast, dutiful, unshakeable, holds the line long after the order to fall back",
   "expression": "a grim, unshakeable stare, jaw set",
   "height_cm": 195,
-  "faces": {},
+  "faces": {
+   "happy": "a rare, small, grim smile, the jaw still set",
+   "shocked": "frozen: the grim stare unchanged, one brow twitching, a big sweat drop sliding down his temple"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "standing his ground with his feet planted wide, the halberd planted upright in front of him, both gauntleted hands stacked on the shaft, the axe blade beside his head, a grim stare at the viewer",
+   "idle": "left foot forward, the halberd held upright at arm's length in one gauntlet, its butt by his front boot, the other hand on his belt, a grim stare to the right",
+   "windup": "feet set wide and braced, the halberd held angled across his body in both gauntlets, the top spike raised toward the right, ready to thrust",
+   "attack": "a long braced thrust to the right, the halberd's top spike driven out at full reach in both gauntlets, his rear leg straight, a short streak ending inside the box",
+   "hurt": "pushed back onto his rear foot, the halberd held upright in front of him to block, jaw clenched, the tabard ripped and the brigandine's rivets burst open over his chest, a mail sleeve torn",
+   "victory": "heels together, back straight, a crisp salute at his brow, the halberd at order arms beside his boot, his face still grim",
+   "serious": "feet planted wide, one gauntlet raised palm-out at shoulder height in a halt, the other gripping the halberd upright beside him, jaw set, a hard stare to the right",
+   "leisure": "sitting on his heels, the halberd laid on the ground beside him, painting one tiny tin soldier with a fine brush, his brows knit in quiet focus",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the ground with one knee up, the halberd leaning upright against his shoulder, kneading one sore shoulder with a gauntleted hand",
+    "a": "pressing in hard, a wince",
+    "b": "rolling the shoulder, a low relieved grunt"
    },
    "work": {
-    "trade": "leadership",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Leadership",
+    "pose": "standing with his feet apart, calling the march step and beating time with the halberd's butt on the ground beside his boot",
+    "a": "the halberd lifted a hand's width, his mouth open on the count",
+    "b": "the halberd's butt thumped down, a small puff of dust"
    }
-  }
+  },
+  "_kit": [
+   "halberd"
+  ]
  },
  "weapon-and-shield": {
   "_sheet": {
@@ -205,10 +561,10 @@
   "gender": "man",
   "skill": "Weapon and shield",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "banded iron splint armour over a quilted forest-green gambeson, bronze shoulder bosses, bronze bracers on his hairy forearms, bronze greaves, fitted forest-green leather breeches with a subtle bulge at the crotch, forest-green boots",
+  "body": "a huge bear orc build: a broad soft-muscled chest and belly, thick hairy arms, massive shoulders, heavy thighs",
+  "face": "pale sage-green orc skin, shaggy brown hair over the ears, a full bushy brown beard, worried soft brown eyes under knitted brows, round cheeks, two short blunt tusks",
+  "details": "a sprig of dried lavender tucked into one bracer",
+  "clothes": "banded iron splint armour over a quilted forest-green gambeson, bronze shoulder bosses, bronze bracers on his hairy forearms, bronze greaves, fitted forest-green leather breeches under the gambeson's thick quilted skirt, the skirt full at the front, forest-green boots",
   "gear": "a flanged mace and a huge bronze-bossed round shield",
   "colors": [
    [
@@ -224,32 +580,40 @@
     "#efe6cf"
    ]
   ],
-  "persona": "",
+  "persona": "Anxious gentle giant",
   "personality": "gentle, anxious, self-doubting, steps in front of every blow anyway",
   "expression": "a worried, determined frown, brows knitted",
   "height_cm": 199,
-  "faces": {},
+  "faces": {
+   "neutral": "a worried, gentle look, the brows knitted",
+   "happy": "a shaky, relieved smile, the brows still a little knitted",
+   "shocked": "cartoonish shock: the eyes turned to big round white circles, a wavy squiggle mouth, one huge sweat drop on his temple"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "stepping sideways into a braced guard on wide feet, the huge bronze-bossed shield thrown out to the side on one arm, the flanged mace held low in the other hand, glancing back at the viewer with a worried, determined frown",
+   "idle": "feet staggered, the huge round shield on his front arm turned to the right at chest height, the flanged mace held low behind his hip, a worried frown to the right",
+   "windup": "feet set apart behind the shield held forward at chest height, the mace drawn back at his hip, shoulders hunched, ready to charge",
+   "attack": "a shield charge to the right, lunging forward with the huge round shield rammed out at full reach, the mace pulled back in his other hand, a short shockwave off the boss ending inside the box",
+   "hurt": "knocked back onto his rear foot, hunched behind the shield, the mace clutched, eyes squeezed shut, the gambeson burst open over his hairy chest, a bracer strap and a breeches leg torn",
+   "victory": "standing with his feet apart, the shield lowered at his side, wiping his brow with the back of his mace hand, a shaky, relieved smile",
+   "serious": "feet braced, the shield raised to his eyes facing right, the mace's head resting on its rim, only his worried, determined eyes showing above it",
+   "leisure": "sitting cross-legged, the shield leaning upright beside him with the mace against it, knitting a long green scarf on two needles, the yarn ball in his lap",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with his knees drawn up and his arms around them, the shield leaning upright against his back, the mace at his feet",
+    "a": "head up, blinking slowly",
+    "b": "head nodded down onto his knees, dozing"
    },
    "work": {
-    "trade": "cooking",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Cooking",
+    "pose": "kneeling on one knee, the shield and mace on the ground beside him, kneading one lump of bread dough on a small floured board",
+    "a": "pressing the dough flat with the heels of both hands",
+    "b": "folding the dough over, a small puff of flour"
    }
-  }
+  },
+  "_kit": [
+   "mace",
+   "shield"
+  ]
  },
  "dual-wield": {
   "_sheet": {
@@ -268,10 +632,10 @@
   "gender": "man",
   "skill": "Dual wield",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a cropped sleeveless olive vest hanging open over his cut abs, iron-studded black leather bracers, a low-slung black belt with a red-enamelled buckle, tight black leather pants with a subtle bulge at the crotch, black boots",
+  "body": "a lean hunk orc build: broad shoulders, a hard muscled chest, cut abs, strong arms, a narrow waist, long legs",
+  "face": "bright green orc skin, an undercut with a black quiff falling over one eye, dark stubble, smouldering red-brown eyes, a split eyebrow, a gold ring on one tusk",
+  "details": "a red rose tattoo on one forearm",
+  "clothes": "a cropped sleeveless olive vest hanging open over his cut abs, iron-studded black leather bracers, a low-slung black belt with a red-enamelled buckle and a short heavy black leather flap hanging from it over the front, full at the front, tight black leather pants, black boots",
   "gear": "twin red-handled hand axes",
   "colors": [
    [
@@ -287,32 +651,38 @@
     "#c41e3a"
    ]
   ],
-  "persona": "",
+  "persona": "Bad boy",
   "personality": "cocky, flirty, rule-breaking; collects his own wanted posters",
   "expression": "a cocky, flirty smirk, one eyebrow raised",
   "height_cm": 188,
-  "faces": {},
+  "faces": {
+   "happy": "a cocky, flirty smirk, one eyebrow raised, a wink",
+   "shocked": "flustered: a nervous gritted-teeth grin, a sweat drop, the eyes darting to the side"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "leaning back on one leg with the other boot crossed in front, one hand axe flipping above his open palm, the other dangling from his fingers, a flirty smirk at the viewer, one eyebrow raised",
+   "idle": "feet apart with his weight back, both red-handled hand axes held low and loose at his sides, twirling one by its handle, a cocky smirk to the right",
+   "windup": "crouched low on bent knees, both hand axes crossed back behind his hips, ready to spring forward",
+   "attack": "a spinning double slash to the right, both hand axes cutting two crossing red arcs at full reach, his body twisting on one foot, the trails ending inside the box",
+   "hurt": "staggered back onto his rear foot, both axes crossed in front of his face, a pained snarl, the open vest ripped half off his chest, a pant leg torn, the low-slung belt still buckled",
+   "victory": "feet apart, both hand axes hooked on his belt, a finger gun pointed to the right with a little recoil flick and a wink",
+   "serious": "feet apart, the two hand axes crossed at the wrists at chest height, blades out, his smirk gone flat, a cold stare to the right",
+   "leisure": "standing with his feet apart, both hand axes hooked on his belt, signing one wanted poster of his own face with a charcoal stick, a smug grin",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the ground with one knee up, both hand axes hooked on his belt, eating one ripe purple plum",
+    "a": "a juicy bite",
+    "b": "wiping his chin with his thumb, a lazy smirk"
    },
    "work": {
-    "trade": "roguery",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Roguery",
+    "pose": "crouched on one knee, both hand axes hooked on his belt, picking one small iron padlock with two thin lockpicks",
+    "a": "the picks wiggling in the keyhole, one eye narrowed",
+    "b": "the shackle sprung open, a pleased smirk"
    }
-  }
+  },
+  "_kit": [
+   "axe"
+  ]
  },
  "single-weapon": {
   "_sheet": {
@@ -331,10 +701,10 @@
   "gender": "man",
   "skill": "Single weapon",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a fitted teal leather jerkin pinked all over in a punched pattern, buttoned to the throat, a stiff white ruff, a wine-red silk sash, white gloves, slim teal hose with a subtle bulge at the crotch, polished shoes with gold buckles",
+  "body": "a tall lean hunk orc build: broad straight shoulders, a firm chest, a narrow waist, long legs, an upright princely posture",
+  "face": "cool grey-green orc skin, long sleek black hair combed back and tied with a wine-red ribbon, clean-shaven, cold golden eyes, high cheekbones, two short tusks capped in silver",
+  "details": "a gold signet ring worn over one white glove",
+  "clothes": "a fitted teal leather jerkin pinked all over in a punched pattern, buttoned to the throat, a stiff white ruff, a wine-red silk sash, white gloves, slim teal hose under the jerkin's short stiff skirt, the skirt full at the front, polished shoes with gold buckles",
   "gear": "a curved dueling sabre with a silver guard",
   "colors": [
    [
@@ -350,32 +720,39 @@
     "#c9a23a"
    ]
   ],
-  "persona": "",
+  "persona": "Aloof prince",
   "personality": "aloof, proud, disdainful; perfect manners, cold contempt",
   "expression": "a cool, aloof look down his nose, one brow raised",
   "height_cm": 195,
-  "faces": {},
+  "faces": {
+   "neutral": "a cool, aloof look down his nose, one brow raised",
+   "happy": "a thin, superior smile, the eyes half-closed",
+   "shocked": "indignant: the brows shot up, the mouth open in affront, a cross-shaped vein mark on his brow"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "standing side-on with his hip cocked and one shoe forward, the sabre held upright at face height, a gloved thumb drawn along its edge, looking down his nose at the viewer past the blade",
+   "idle": "a fencer's side stance with his feet apart, the sabre held point-forward and low, the other gloved hand tucked behind his back, chin raised to the right",
+   "windup": "a fencer's side stance, the sabre drawn back beside his cheek, the other hand behind his back, ready to lunge",
+   "attack": "a long fencer's lunge to the right, the sabre thrust out at full reach, the other hand behind his back, a thin silver streak ending inside the box",
+   "hurt": "pushed back onto his rear heel, the sabre raised upright to parry, an affronted grimace, the jerkin's buttons burst open over his chest, the ruff crushed and a hose leg torn",
+   "victory": "heels together, the sabre flicked down clean at his side, eyes closed, chin raised in cool disdain",
+   "serious": "a side stance with his feet apart, the sabre held upright a hand's width before his face, one cold golden eye visible past the blade",
+   "leisure": "standing with his ankles crossed, the sabre held point-down at his side, sniffing one white rose held delicately in his gloved fingers, eyes half-closed",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting upright on the ground with his legs crossed, the sabre laid across his knees, nibbling one small almond biscuit",
+    "a": "a small, neat bite",
+    "b": "dabbing his lips with a gloved fingertip, a satisfied look"
    },
    "work": {
-    "trade": "negotiation",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Negotiation",
+    "pose": "standing with his feet apart, the sabre stuck point-down in the ground beside his shoe, reading one contract in his gloved hand and striking out a line with a quill",
+    "a": "the quill poised, one brow raised",
+    "b": "the quill slashed across a line, a cold smirk"
    }
-  }
+  },
+  "_kit": [
+   "sabre"
+  ]
  },
  "unarmed": {
   "_sheet": {
@@ -394,10 +771,10 @@
   "gender": "man",
   "skill": "Unarmed",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a short dusty-white hip wrap tied with rope over snug shorts with a subtle bulge at the crotch, a rolled bedroll strapped across his bare chest, a pilgrim's gourd at his hip, a prayer cord round one wrist, white wraps on his fists, bare calloused feet",
+  "body": "a massive bara orc build: huge bare pecs, broad shoulders, thick arms, a solid thick waist, heavy legs, calloused bare feet",
+  "face": "sun-browned olive-green orc skin, a clean-shaven head, a short neat black beard, calm kind brown eyes, two short tusks, a weathered mature face",
+  "details": "a faded ring of prayer script tattooed round one bicep",
+  "clothes": "a short heavy dusty-white hip wrap tied with rope over snug shorts, the top of its front flap pushed out round and full, the heavy cloth smooth over it and falling in soft folds below, a rolled bedroll strapped across his bare chest, a pilgrim's gourd at his hip, a prayer cord round one wrist, white wraps on his fists, bare calloused feet",
   "gear": "bare fists in taped wraps",
   "colors": [
    [
@@ -413,32 +790,36 @@
     "#f2efe8"
    ]
   ],
-  "persona": "",
+  "persona": "Wandering monk",
   "personality": "silent, disciplined, humble; walks barefoot everywhere",
   "expression": "a calm, kind look, a small reassuring smile",
   "height_cm": 195,
-  "faces": {},
+  "faces": {
+   "happy": "a warm, kind smile, the eyes crinkled",
+   "shocked": "frozen: the eyes wide in a still face, a single slow blink, one bead of sweat on his brow"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "balanced on one bare foot in a crane stance, the other knee raised high, both wrapped hands open like wings at shoulder height, the bedroll strap across his chest, his calm eyes on the viewer with a small reassuring smile",
+   "idle": "a low horse stance with his bare feet wide, one wrapped fist chambered at his hip and the other open palm pushed forward, calm eyes to the right",
+   "windup": "a low horse stance on bare feet, one wrapped fist drawn back to his hip, the other palm pushed forward, breath held",
+   "attack": "a long stepping punch to the right, one wrapped fist driven out at full reach, a ring of dust bursting off the knuckles and ending inside the box, the gourd swinging at his hip",
+   "hurt": "knocked back onto his rear foot, both wrapped forearms raised to guard, eyes squeezed shut, the bedroll strap snapped and the prayer cord broken, the rope round the hip wrap still tied",
+   "victory": "standing with his bare feet together, palms pressed together at his chest, eyes closed, a small peaceful smile",
+   "serious": "bare feet together, a wrapped fist pressed into his open palm before his chest in a martial salute, his calm eyes gone hard, staring to the right",
+   "leisure": "standing with his bare feet apart, one worn folded map held open in both wrapped hands, a finger tracing the next road, a small content smile",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged on the ground, one bare foot pulled into his lap, rubbing its calloused sole with both hands",
+    "a": "kneading the sole with his thumbs, wincing",
+    "b": "wiggling his toes, a relieved sigh"
    },
    "work": {
-    "trade": "survival",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Survival",
+    "pose": "kneeling on one knee, knotting a rabbit snare from one length of cord held between his wrapped hands",
+    "a": "the loop held open, a knot half-tied",
+    "b": "the knot pulled tight, the snare tested with a tug"
    }
-  }
+  },
+  "_kit": []
  },
  "beast-form": {
   "_sheet": {
@@ -457,10 +838,10 @@
   "gender": "man",
   "skill": "Beast form",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "his trousers already shredded to ragged shorts by the change with a subtle bulge at the crotch, a wide black studded gladiator belt, one bronze arm guard, swirling blue woad war paint on his bare chest, barefoot",
+  "body": "a hunk orc build: broad heaving pecs, thick arms, cut abs, a narrow waist, powerful legs",
+  "face": "vivid green orc skin, a wild spiky black mohawk, blazing red eyes, two long sharp tusks, a heavy jaw, a snarling mouth",
+  "details": "a row of tiny boar tusks pierced through one ear",
+  "clothes": "his trousers already shredded to ragged shorts by the change, a wide black studded gladiator belt with a heavy black leather flap hanging down over the front, the top of the flap pushed out round and full, one bronze arm guard, swirling blue woad war paint on his bare chest, barefoot",
   "gear": "no weapon: bare fists",
   "colors": [
    [
@@ -476,33 +857,39 @@
     "#8c6a2e"
    ]
   ],
-  "persona": "",
+  "persona": "Hot-blooded berserker",
   "personality": "hotheaded, proud, loud, reckless; swears he is in control",
   "expression": "a furious, tusk-baring roar, eyes blazing red",
   "height_cm": 193,
-  "faces": {},
+  "faces": {
+   "neutral": "a hot-tempered scowl, the red eyes glaring, the tusks bared",
+   "happy": "a wild, triumphant tusky grin, the red eyes blazing",
+   "shocked": "cartoonish shock: the eyes turned to big white circles, steam puffs blasting from his ears, a jagged shouting mouth"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "two-in-one: he stands front and center on wide-planted bare feet, chest out, roaring with both fists clenched low; behind him, mirroring his pose, the hulking boar-beast roars too, a head taller, its tusks inside the panel",
+   "idle": "a fighter's crouch on wide bare feet, both fists raised, steam puffing from his nostrils, red eyes glaring to the right",
+   "windup": "the change under way, turning into the boar-beast: hunched on wide bare feet, one fist drawn back, black bristle bursting along his arms, his tusks lengthening, a black mane rising down his spine, eyes blazing red",
+   "attack": "fully changed into the boar-beast, a low head-down tusk charge to the right, no taller than in box 13, the long ivory tusks leading at full reach, a dust trail behind, a short shockwave ending inside the box",
+   "hurt": "knocked back onto his rear foot, one forearm raised to block, a furious snarl, the gladiator belt's studs and the arm guard's straps torn, the belt still buckled",
+   "victory": "half-changed on planted bare feet, black bristle still down his arms, pounding his chest with both fists, roaring with his red eyes blazing",
+   "serious": "feet planted wide, head lowered like a charging boar, both fists clenched at his sides, steam snorting from his nostrils, a red glare to the right",
+   "leisure": "sitting cross-legged on the ground, trying to meditate with his hands on his knees, eyes squeezed shut, a vein throbbing on his brow",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the ground with his knees drawn up, pressing one dripping wet rag to his brow to cool down",
+    "a": "the rag pressed on, steam hissing off his head",
+    "b": "the rag lowered, a long, slow breath out"
    },
    "work": {
-    "trade": "intimidation",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Intimidation",
+    "pose": "standing with his feet wide, pawing the ground with one bare foot like a boar about to charge, snorting steam, glaring",
+    "a": "one bare foot raised, scraping back",
+    "b": "the foot stamped down, a big snort of steam"
    }
   },
-  "transform": "a hulking boar-beast: a massive bara build under coarse black bristle, a black boar mane down the spine, long curved ivory tusks, heavy black bone talons, the blue woad war paint still swirling on his chest, eyes blazing red"
+  "transform": "a hulking boar-beast: a massive bara build under coarse black bristle, a black boar mane down the spine, long curved ivory tusks, heavy black bone talons, the blue woad war paint still swirling on his chest, eyes blazing red",
+  "_kit": [],
+  "_beast": "boar-beast"
  },
  "unorthodox-melee": {
   "_sheet": {
@@ -521,10 +908,10 @@
   "gender": "man",
   "skill": "Unorthodox",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a skintight sleeveless oiled-leather rower's jerkin laced shut over his broad chest and belly, skintight leather breeches with a subtle bulge at the crotch, a broken iron shackle on one wrist, bare feet",
+  "body": "a musclegut orc build: massive rowing shoulders, huge arms, a broad thick chest, a firm round belly, thick heavy legs",
+  "face": "weathered dark green orc skin, a shaved head with grey stubble, a thick grey-black beard, flat unimpressed dark eyes, deep frown lines, one broken tusk and one whole tusk",
+  "details": "a faded galley number branded on one shoulder",
+  "clothes": "a skintight sleeveless oiled-leather rower's jerkin laced shut over his broad chest and belly, skintight leather breeches, a short heavy oiled-leather flap hanging from the jerkin's hem over the front, full at the front, a broken iron shackle on one wrist, bare feet",
   "gear": "a long iron-shod galley oar swung in wide sweeps",
   "colors": [
    [
@@ -540,32 +927,38 @@
     "#2a5a7a"
    ]
   ],
-  "persona": "",
+  "persona": "Jaded veteran",
   "personality": "gruff, bitter, dry; quietly decent",
   "expression": "a dry, unimpressed scowl",
   "height_cm": 189,
-  "faces": {},
+  "faces": {
+   "happy": "a dry, crooked half-smile, one brow raised",
+   "shocked": "frozen: the flat stare unchanged but one eye twitching, a single sweat drop rolling down"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "walking from left to right on bare feet, the long galley oar dragged behind him by one hand, its iron-shod blade scraping the ground, the broken shackle swinging, a dry, unimpressed scowl at the viewer",
+   "idle": "feet planted wide, the long oar held upright beside him in one fist, its blade on the ground by his bare foot, a dry scowl to the right",
+   "windup": "bare feet wide, the oar angled down behind him in both hands like the start of a sweep stroke, torso twisted away, ready",
+   "attack": "a huge level sweep of the oar to the right at waist height, both hands on the loom, the iron-shod blade at full reach, a wide arc trail ending inside the box",
+   "hurt": "knocked back onto his rear foot, the oar held upright before him to block, a grunt, the jerkin's lacing burst open over his chest and belly, a breeches leg torn",
+   "victory": "standing with his feet apart, the oar upright in one fist, brushing dust off one shoulder with the back of his other hand, a bored look",
+   "serious": "feet apart, arms folded over his chest, the oar standing upright against his shoulder, chin down, a cold stare to the right",
+   "leisure": "sitting on the ground with one knee up, the oar leaning upright beside him, smoking one short clay pipe, a lazy smoke ring drifting up",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the ground, hugging the upright oar with his cheek against the loom, dozing",
+    "a": "eyes closed, mouth shut",
+    "b": "mouth open, a low snore"
    },
    "work": {
-    "trade": "crafting",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Crafting",
+    "pose": "kneeling on one knee, the oar laid on the ground beside him, splicing two rope ends into one with a wooden fid",
+    "a": "the fid pushed between the strands",
+    "b": "a strand tucked through and pulled tight"
    }
-  }
+  },
+  "_kit": [
+   "oar"
+  ]
  },
  "bow": {
   "_sheet": {
@@ -584,10 +977,10 @@
   "gender": "man",
   "skill": "Bow",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a fitted reed-olive wool hunting coat buttoned to the collar with a short shoulder cape, a white feather in the cap, a tan suede bracer, fitted tan suede leggings with a subtle bulge at the crotch, soft knee-high boots",
+  "body": "a lean orc build: wiry and long-limbed, a lean muscled chest, strong archer's shoulders, a narrow waist, long legs",
+  "face": "dusky grey-green orc skin, shaggy shoulder-length black hair under a feathered hunting cap, a short scruffy beard, narrowed hazel eyes, two slim tusks",
+  "details": "a notch nicked out of one ear",
+  "clothes": "a fitted reed-olive wool hunting coat buttoned to the collar with a short shoulder cape, a white feather in the cap, a tan suede bracer, fitted tan suede leggings under the coat's heavy wool skirts, the skirts full at the front, soft knee-high boots",
   "gear": "a tall horn longbow",
   "colors": [
    [
@@ -603,32 +996,38 @@
     "#f1efe9"
    ]
   ],
-  "persona": "",
+  "persona": "Bitter hunter",
   "personality": "bitter, sardonic, hates towns, mocks rookies' aim, then fletches their arrows",
   "expression": "a broody, focused squint, a faint lopsided smirk",
   "height_cm": 185,
-  "faces": {},
+  "faces": {
+   "happy": "a lopsided, sardonic smirk, one eye narrowed",
+   "shocked": "frozen: the lopsided smirk stuck crooked, the eyes wide, a sweat drop on his temple"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "front foot planted and back heel up, his body arched back, the tall horn longbow at full draw aimed up at a steep angle, the drawing elbow high, his face turned to the viewer in a broody squint",
+   "idle": "side-on to the right with his feet apart, the longbow upright in one hand at his side, an arrow nocked loosely, the other hand on the string at his hip",
+   "windup": "side-on with his feet apart, the longbow raised and drawn back to his cheek, an arrow nocked and aimed right",
+   "attack": "side-on on the left with his feet apart, the longbow at full draw aimed level to the right, an arrow streaking out to the right and ending inside the box",
+   "hurt": "stumbling back onto his rear foot, the longbow clutched upright before him, a hissed curse, the coat torn open over his chest, the short cape and a legging torn",
+   "victory": "standing with his feet apart, the longbow upright at his side, a lazy two-finger salute off his brow, a lopsided smirk",
+   "serious": "feet apart, an arrow nocked, the longbow held upright at his waist with the string half-drawn, a hard, narrowed stare to the right",
+   "leisure": "standing with his weight on one hip, the longbow slung on his back, sighting along one rookie's crooked arrow held up at eye level, a mocking smirk",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with his knees drawn up, the longbow leaning upright beside him, chewing one strip of dried venison jerky",
+    "a": "tearing off a bite",
+    "b": "chewing, eyes half-closed"
    },
    "work": {
-    "trade": "crafting",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Crafting",
+    "pose": "sitting cross-legged, the longbow laid on the ground beside him, fletching one arrow, pressing a grey feather onto its shaft",
+    "a": "the feather pressed onto the glued shaft",
+    "b": "blowing on the glue, squinting along the arrow"
    }
-  }
+  },
+  "_kit": [
+   "longbow"
+  ]
  },
  "crossbow": {
   "_sheet": {
@@ -647,10 +1046,10 @@
   "gender": "man",
   "skill": "Crossbow",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a subtle bulge at the crotch, heavy boots",
+  "body": "a hulking bara orc build: huge sweat-sheened pecs, massive bare arms, broad shoulders, a thick waist, heavy legs",
+  "face": "bright olive-green orc skin, a short spiky black flat-top, a black goatee, cocky green eyes, two big tusks, one of them chipped",
+  "details": "a lucky copper coin on a cord round his neck",
+  "clothes": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches, a short heavy leather apron flap over the front, full at the front, heavy boots",
   "gear": "a huge steel siege arbalest with a crank windlass",
   "colors": [
    [
@@ -666,32 +1065,38 @@
     "#c09a40"
    ]
   ],
-  "persona": "",
+  "persona": "Brash show-off",
   "personality": "brash, cocky, competitive; a good-humoured loser",
   "expression": "a brash, tusky grin",
   "height_cm": 193,
-  "faces": {},
+  "faces": {
+   "happy": "a brash, tusky grin and a wink",
+   "shocked": "cartoonish shock: the eyes bulging huge, the grin frozen with clenched teeth, shock lines round his head"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "a wide braced stance, the huge steel arbalest propped on his hip with its prod angled up across the panel, cranking its windlass one-handed, the other fist thumping his chest, a brash tusky grin at the viewer",
+   "idle": "feet apart, the huge arbalest hanging prod-down from one fist by its stock beside his leg, the other thumb hooked in the cross-belt, a brash grin to the right",
+   "windup": "side-on with his feet wide, the huge arbalest hoisted to his hip, cranking the windlass one-handed, aiming right",
+   "attack": "side-on on the left, the huge arbalest braced at his hip and fired level to the right, a heavy bolt streaking out with a shock ring and ending inside the box, his heels skidding back",
+   "hurt": "knocked back onto his rear foot, the arbalest hugged to his chest, a yelp, the jerkin ripped half off his chest, the cross-belt snapped and a breeches leg torn",
+   "victory": "feet apart, the arbalest standing upright beside his boot under one hand, the other arm flexed with the fist at head height, kissing his bicep",
+   "serious": "kneeling on one knee, the huge arbalest braced at his shoulder and sighted to the right, one eye shut, the grin gone",
+   "leisure": "standing with his feet apart, the arbalest leaning upright against his leg, shaking two dice in his cupped fist beside his ear, eyes squeezed shut for luck",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged on the ground, the arbalest standing upright beside him, eating one fat grilled sausage on a stick",
+    "a": "biting the sausage",
+    "b": "chewing with a brash grin"
    },
    "work": {
-    "trade": "roguery",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Roguery",
+    "pose": "standing with his feet apart, the arbalest leaning upright against his leg, practising a card palm with one playing card at chest height",
+    "a": "the card held up between two fingers",
+    "b": "the card vanished into his fist, a smug grin"
    }
-  }
+  },
+  "_kit": [
+   "arbalest"
+  ]
  },
  "throwing": {
   "_sheet": {
@@ -710,10 +1115,10 @@
   "gender": "man",
   "skill": "Throwing",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a skintight sleeveless linen fighting tunic wrapped and tied across his huge pecs, a brick-red sash, a bandolier of throwing axes slung across his chest, leather bracers, tight teal breeches with a subtle bulge at the crotch, wrapped shins and sturdy boots",
+  "body": "a bara orc build: huge pecs, broad shoulders, thick strong arms, a solid waist, heavy legs",
+  "face": "fresh bright green orc skin, a messy black topknot, a grown man's square stubbled jaw, bright eager green eyes, two short tusks",
+  "details": "a stripe of brick-red paint across the bridge of his nose",
+  "clothes": "a skintight sleeveless linen fighting tunic wrapped and tied across his huge pecs, a brick-red sash, its long heavy ends hanging down over the front, full at the front, a bandolier of throwing axes slung across his chest, leather bracers, tight teal breeches, wrapped shins and sturdy boots",
   "gear": "a bandolier of throwing axes",
   "colors": [
    [
@@ -729,32 +1134,39 @@
     "#a04e2c"
    ]
   ],
-  "persona": "",
+  "persona": "Eager challenger",
   "personality": "eager, earnest, restless, out to out-throw the veterans",
   "expression": "a bright, eager, tusk-baring grin",
   "height_cm": 188,
-  "faces": {},
+  "faces": {
+   "happy": "a bright, eager, tusk-baring grin",
+   "serious": "a fierce, focused frown, the jaw set",
+   "shocked": "flustered: an embarrassed wince, a blush across his cheeks, a sweat drop, one hand scratching his head"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "a big step forward on his front foot, one throwing axe just hurled from his raised arm and spinning across the panel, another axe ready in his other hand, an eager grin at the viewer",
+   "idle": "feet apart with his weight on the back foot, tossing and catching one throwing axe at waist height, the other hand ready at the bandolier, an eager grin to the right",
+   "windup": "a step back onto his rear foot, one throwing axe drawn back beside his head, the other arm pointing right",
+   "attack": "a big overarm throw to the right off his front foot, two throwing axes spinning out one behind the other and ending inside the box, his throwing arm following through",
+   "hurt": "knocked back onto his rear foot, one forearm raised, a yelp, the wrapped tunic torn open off his pecs, the strap of the axe bandolier and a breeches leg torn",
+   "victory": "a little hop with both knees tucked, a fist pumped at chest height, one throwing axe in his other hand, beaming",
+   "serious": "side-on with his feet apart, three throwing axes fanned in one hand at chest height, the other palm forward, a focused frown to the right",
+   "leisure": "standing with his feet apart, the bandolier across his chest, polishing one throwing axe on his sash and admiring his reflection in the blade",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged, the bandolier of axes across his chest, eating stew from one bowl with a wooden spoon",
+    "a": "the spoon to his mouth",
+    "b": "slurping, eyes closed happily"
    },
    "work": {
-    "trade": "athletics",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Athletics",
+    "pose": "standing on the balls of his feet, the bandolier of axes across his chest, skipping a rope in quick hops",
+    "a": "both feet off the ground, the rope under them",
+    "b": "landing on his toes, the rope swung back behind him"
    }
-  }
+  },
+  "_kit": [
+   "axe"
+  ]
  },
  "firearm": {
   "_sheet": {
@@ -773,10 +1185,10 @@
   "gender": "man",
   "skill": "Firearm",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "bare-chested under a crossed leather pistol harness holding three brace of pistols, loose white sailor's pantaloons cut off at the knee with a subtle bulge at the crotch, a red headscarf, gold hoop earrings, barefoot",
+  "body": "a hunk orc build: broad bare shoulders, a muscled chest, strong arms, a trim waist, sturdy legs",
+  "face": "sun-bronzed green orc skin, curly black hair under the red headscarf, a trimmed black beard, roguish dark eyes, two tusks",
+  "details": "an anchor tattoo on one forearm",
+  "clothes": "bare-chested under a crossed leather pistol harness holding three brace of pistols, loose white sailor's pantaloons cut off at the knee, full at the front, a red headscarf, gold hoop earrings, barefoot",
   "gear": "a brass blunderbuss and a brace of pistols in his sash",
   "colors": [
    [
@@ -792,32 +1204,39 @@
     "#b89040"
    ]
   ],
-  "persona": "",
+  "persona": "Rogue corsair",
   "personality": "boisterous, flirty, cheerful, unreliable",
   "expression": "a roguish, tusky wink",
   "height_cm": 181,
-  "faces": {},
+  "faces": {
+   "neutral": "a roguish half-smile, one eye winking",
+   "happy": "a big, boisterous laugh with a wink",
+   "shocked": "flustered: a sheepish tusky grin, a sweat drop, the eyes darting aside"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "a deep side stance on bare feet, the brass blunderbuss braced on his hip and firing to the side in a big smoke ball, his head turned to the viewer with a roguish wink",
+   "idle": "bare feet apart, the brass blunderbuss hanging muzzle-down from one hand along his thigh, the other hand resting on a pistol in his harness, a roguish grin to the right",
+   "windup": "a wide braced stance on bare feet, the brass blunderbuss lowered to his hip in both hands, the flared muzzle angled right",
+   "attack": "braced on the left in a wide stance, the brass blunderbuss fired level to the right from the hip, a big flared blast of shot and a smoke ball ending inside the box, rocking back on his rear foot",
+   "hurt": "knocked back onto his rear foot, the blunderbuss hugged to his chest, wincing, the pistol harness straps snapped, a pantaloon leg torn",
+   "victory": "standing with his bare feet apart, blowing the smoke off the blunderbuss's flared muzzle held upright at his lips, a wink",
+   "serious": "feet planted wide, the brass blunderbuss hugged upright against his chest, the other hand drawing a pistol from the harness, a hard stare to the right",
+   "leisure": "standing with his weight on one hip, the blunderbuss leaning upright against his leg, reading one perfumed letter from an old flame and laughing out loud",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with one knee up, the blunderbuss leaning upright against his shoulder, drinking from one split coconut",
+    "a": "tipping the coconut up, drinking",
+    "b": "lowering it with a satisfied sigh"
    },
    "work": {
-    "trade": "artistry",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Artistry",
+    "pose": "sitting cross-legged, the blunderbuss laid beside him, carving a scrimshaw ship into one whale tooth with a small knife",
+    "a": "the knife tip scratching a line",
+    "b": "blowing the dust off, admiring it"
    }
-  }
+  },
+  "_kit": [
+   "blunderbuss"
+  ]
  },
  "unorthodox-ranged": {
   "_sheet": {
@@ -836,10 +1255,10 @@
   "gender": "man",
   "skill": "Unorthodox",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a snug honey-yellow beekeeper's smock buttoned over his huge chest and arms, a veiled hat pushed back off his face, thick gloves, tight brown trousers with a subtle bulge at the crotch, boots",
+  "body": "a huge bara orc build: huge pecs and arms straining the smock, broad shoulders, a thick solid waist, heavy legs",
+  "face": "soft spring-green orc skin, short curly brown hair, a neat short brown beard, shy honey-brown eyes, two small tusks, a gentle grown man's face",
+  "details": "a small brass honeybee pin on the hat band",
+  "clothes": "a snug honey-yellow beekeeper's smock buttoned over his huge chest and arms, a veiled hat pushed back off his face, thick gloves, tight brown trousers under the smock's long heavy hem, the hem full at the front, boots",
   "gear": "clay beehives hurled like grenades, angry swarms bursting out",
   "colors": [
    [
@@ -855,32 +1274,39 @@
     "#7a5428"
    ]
   ],
-  "persona": "",
+  "persona": "Shy sweetheart",
   "personality": "gentle, shy, sweet; fierce about his bees",
   "expression": "a shy, sweet smile",
   "height_cm": 188,
-  "faces": {},
+  "faces": {
+   "happy": "a shy, sweet smile, the eyes lowered",
+   "serious": "a fierce protective frown, the shy look gone",
+   "shocked": "flustered: his face bright red, steam puffs from his ears, a wobbly line mouth, the eyes squeezed into arcs"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "one boot turned in shyly, holding one clay beehive up in both gloved hands at chest height like an offering, an angry swarm of bees spiralling round him, a shy, sweet smile at the viewer",
+   "idle": "feet apart, one clay beehive held on his hip under one arm, a few bees circling it, the other gloved hand loose, a shy, determined look to the right",
+   "windup": "a step back onto his rear foot, one clay beehive drawn back beside his head in one gloved hand, bees buzzing out of it",
+   "attack": "a big overarm throw to the right, one clay beehive flying out and cracking open in an angry swarm of bees that ends inside the box",
+   "hurt": "knocked back onto his rear foot, the clay beehive hugged protectively to his chest, eyes squeezed shut, the smock's buttons burst open over his chest, a trouser leg torn",
+   "victory": "standing with his feet together, one clay beehive in the crook of his arm, a single bee on his raised fingertip at face height, smiling shyly at it",
+   "serious": "feet planted wide, one clay beehive held up in both hands at chest height, an angry swarm buzzing round it, a fierce frown to the right",
+   "leisure": "sitting on his heels, one clay beehive on the ground before his knees, one gloved hand on its lid, singing softly to it with his eyes closed",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged, the clay beehive beside him, eating one chunk of dripping honeycomb",
+    "a": "a sticky bite",
+    "b": "sucking honey off his gloved thumb, a shy smile"
    },
    "work": {
-    "trade": "animal-handling",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Animal handling",
+    "pose": "standing with his feet apart, the clay beehive at his boots, puffing a small bee smoker over it",
+    "a": "squeezing the smoker's bellows, a puff of smoke",
+    "b": "the bellows opened, the bees settling calmly"
    }
-  }
+  },
+  "_kit": [
+   "beehive"
+  ]
  },
  "fire-magic": {
   "_sheet": {
@@ -899,10 +1325,10 @@
   "gender": "man",
   "skill": "Fire",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "an open sleeveless ember-orange robe slipping off his shoulders over his hairy chest and gut, a soot-black belt with a brass buckle slung under the belly, tight soot-black leather pants with a subtle bulge at the crotch, brass-capped boots",
+  "body": "a musclegut orc build: big round shoulders, thick hairy arms, a broad hairy chest, a big round firm gut, thick legs",
+  "face": "warm olive-green orc skin with soot smudges on his cheeks, a bald crown, big bushy red-brown sideburns and beard, twinkling orange eyes, laugh lines, two short tusks",
+  "details": "a little flame tattoo on the back of one hand",
+  "clothes": "an open sleeveless ember-orange robe slipping off his shoulders over his hairy chest and gut, a soot-black belt with a brass buckle slung under the belly and a heavy soot-black leather flap hanging from it, full at the front, tight soot-black leather pants, brass-capped boots",
   "gear": "a brass brazier staff with live coals",
   "colors": [
    [
@@ -918,32 +1344,39 @@
     "#b88a3a"
    ]
   ],
-  "persona": "",
+  "persona": "Jolly fire-mage",
   "personality": "cheerful, loud, hearty; eager to help",
   "expression": "a huge, hearty laugh, one eye winking",
   "height_cm": 184,
-  "faces": {},
+  "faces": {
+   "neutral": "a cheerful, ready grin",
+   "happy": "a huge, hearty laugh, one eye winking",
+   "shocked": "cartoonish shock: the eyes squeezed into two tight arcs, a puff of smoke bursting from his singed beard, a wobbly mouth"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "a wide step across the panel, the brass brazier staff swept in a big arc that leaves a curving ribbon of fire round his body, laughing heartily at the viewer with one eye winking",
+   "idle": "feet apart, the brass brazier staff upright in one hand with its coals glowing, a little flame dancing on his other palm at chest height, beaming to the right",
+   "windup": "feet set apart, the brazier staff drawn back at his hip in both hands, the coals flaring bright",
+   "attack": "standing on the left with his feet apart, the brazier staff thrust out to the right, a roaring stream of fire pouring from the coals and ending inside the box",
+   "hurt": "knocked back onto his rear foot, the brazier staff held upright in front of him spilling sparks, a startled grunt, the robe torn off his chest, a pant leg torn, the belt still buckled under his belly",
+   "victory": "feet apart, the brazier staff upright in one hand, tossing a little fireball up from his other palm that pops at head height, laughing",
+   "serious": "feet planted wide, the brazier staff gripped upright in both hands in front of him, its coals blazing white-hot, the grin gone, a hard stare to the right",
+   "leisure": "standing with his feet apart, the brazier staff tucked upright in the crook of his arm, toasting one chunk of bread on a stick over a flame on his fingertip, whistling",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged, the brazier staff standing upright beside him, fanning his face with one hand, steam rising off his bald head",
+    "a": "fanning fast, cheeks puffed",
+    "b": "fanning slowly, eyes closed, a happy sigh"
    },
    "work": {
-    "trade": "smithing",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Smithing",
+    "pose": "standing with his feet apart, the brazier staff leaning upright against his leg, heating one iron bar held in tongs in a flame cupped in his other hand",
+    "a": "the bar held in the flame, glowing red",
+    "b": "the bar glowing white-hot, a pleased grin"
    }
-  }
+  },
+  "_kit": [
+   "staff"
+  ]
  },
  "frost-magic": {
   "_sheet": {
@@ -962,10 +1395,10 @@
   "gender": "man",
   "skill": "Frost",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a big white fur mantle closed at the throat with an iron clasp over a high-necked quilted ice-blue winter tunic buttoned to the throat over his huge chest, slate-grey bracers, thick slate-grey wool trousers with a subtle bulge at the crotch, frost-rimed fur boots",
+  "body": "a massive bara orc build: a huge broad chest, wide shoulders, thick arms, a solid waist, heavy legs",
+  "face": "cold pale grey-green orc skin, long straight black hair tied back in a warrior's tail with frost in it, a black beard in two frosted braids, pale ice-blue eyes, two long tusks",
+  "details": "frost crusted on his eyebrows",
+  "clothes": "a big white fur mantle closed at the throat with an iron clasp over a high-necked quilted ice-blue winter tunic buttoned to the throat over his huge chest, slate-grey bracers, thick slate-grey wool trousers, full at the front, frost-rimed fur boots",
   "gear": "a rune-carved bone staff crusted with ice",
   "colors": [
    [
@@ -981,32 +1414,39 @@
     "#59636e"
    ]
   ],
-  "persona": "",
+  "persona": "Loyal guardian",
   "personality": "loyal, steadfast, solemn, still guards his dead chieftain's barrow",
   "expression": "a solemn, steady, unblinking stare",
   "height_cm": 196,
-  "faces": {},
+  "faces": {
+   "neutral": "a solemn, steady, unblinking stare",
+   "happy": "a faint, solemn smile, the eyes softened",
+   "shocked": "frozen stiff: the eyes wide and unblinking, frost creeping over his cheeks, a single sweat drop freezing on his brow"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "upright with his heels together, one fist pressed over his heart in a vow, the other hand on the ice-crusted bone staff planted upright beside him, frost curling off it, a solemn stare at the viewer",
+   "idle": "feet apart, the ice-crusted bone staff planted upright in one hand, frost mist pooling round his boots, the other fist at his side, a solemn stare to the right",
+   "windup": "feet set apart, the bone staff swung back low in both hands, frost gathering on its runes",
+   "attack": "standing on the left, the bone staff thrust out to the right, a row of jagged ice spikes bursting from the ground out to the right and ending inside the box",
+   "hurt": "knocked back onto his rear foot, the bone staff held upright before him, teeth gritted, the winter tunic ripped open over his chest, the mantle's clasp and a trouser leg torn",
+   "victory": "standing at attention with his heels together, the bone staff upright beside his boot, head bowed in silent thanks, eyes closed",
+   "serious": "a low guard on wide feet, the bone staff held angled before his chest in both hands, a ring of frost crackling across the ground round his boots, an unblinking stare to the right",
+   "leisure": "standing with his feet together, the bone staff leaning upright against his shoulder, cupping one lit memorial candle in both hands at his chest, eyes lowered",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged, the bone staff standing upright against his shoulder, sipping one steaming cup of hot broth held in both hands",
+    "a": "a slow sip, steam on his face",
+    "b": "the cup lowered, a white breath out"
    },
    "work": {
-    "trade": "survival",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Survival",
+    "pose": "kneeling on one knee, the bone staff laid on the ground beside him, splitting kindling on one small log with a hatchet",
+    "a": "the hatchet raised to shoulder height",
+    "b": "the hatchet struck down, a split stick falling"
    }
-  }
+  },
+  "_kit": [
+   "staff"
+  ]
  },
  "lightning-magic": {
   "_sheet": {
@@ -1025,10 +1465,10 @@
   "gender": "man",
   "skill": "Lightning",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "bare-chested, branching lightning scars across his chest and arms, a violet war-kilt of layered leather over snug shorts with a subtle bulge at the crotch, a single violet arm guard, a black storm cloak lined in electric yellow thrown back, steel-capped boots",
+  "body": "a massive bara orc build: huge bare pecs, broad shoulders, thick arms, a solid thick waist, heavy legs",
+  "face": "dark storm-green orc skin, wild black hair standing up with static, a short black beard, blazing violet eyes, two sharp tusks",
+  "details": "a charred clan bead braided into his hair",
+  "clothes": "bare-chested, branching lightning scars across his chest and arms, a violet war-kilt of heavy layered leather over snug shorts, the kilt's front panels pushed out round and full at the top and hanging in stiff layers below, a single violet arm guard, a black storm cloak lined in electric yellow thrown back, steel-capped boots",
   "gear": "an iron rod bound in copper rune bands, crackling with sparks",
   "colors": [
    [
@@ -1044,32 +1484,40 @@
     "#121216"
    ]
   ],
-  "persona": "",
+  "persona": "Vengeful hothead",
   "personality": "hotheaded, fiery, driven, loud",
   "expression": "a fierce, impatient snarl, teeth bared",
   "height_cm": 192,
-  "faces": {},
+  "faces": {
+   "neutral": "a fierce, impatient scowl",
+   "happy": "a fierce, savage grin, sparks in his eyes",
+   "shocked": "cartoonish shock: his hair and beard standing straight up with static, the eyes turned to wide white circles, teeth clenched"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "a hero landing: one knee and one fist on the ground, the copper-banded iron rod held out to the side in his other hand, lightning crackling round him, the storm cloak settling, snarling up at the viewer",
+   "idle": "feet wide and knees bent, the copper-banded iron rod held low in one fist crackling with sparks, the other fist clenched, a snarl to the right",
+   "windup": "feet set wide, the iron rod drawn back beside his head in one fist, lightning gathering along its copper bands",
+   "attack": "a lunge to the right, the iron rod thrust out at full reach, a forked lightning bolt leaping from its tip to the right and ending inside the box, shouting",
+   "hurt": "knocked back onto his rear foot, the iron rod raised upright to block, a pained roar, the arm guard's straps and the cloak's ties torn, the war-kilt's hem torn, its belt still holding",
+   "victory": "feet planted, the iron rod upright in one fist at his side, the other fist punched up to head height, shouting, sparks dancing round him",
+   "serious": "feet planted wide, the iron rod held upright before his chest in both fists, lightning crackling down his scars, a furious glare to the right",
+   "leisure": "standing with his feet apart, the iron rod leaning upright beside him, curling one round stone in one hand, counting the reps angrily through his teeth",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the ground with his knees drawn up, the iron rod upright beside him, fists still clenched on his knees, catching his breath",
+    "a": "the head tipped back, panting",
+    "b": "wiping his brow with a forearm, a growl"
    },
    "work": {
-    "trade": "intimidation",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Intimidation",
+    "pose": "standing with his feet wide, looming forward with a growl, sparks arcing between his clenched fists, the iron rod tucked under one arm",
+    "a": "fists held apart, a spark arcing between them",
+    "b": "fists slammed together, a bright flash"
    }
-  }
+  },
+  "posture": "crouching",
+  "_kit": [
+   "rod"
+  ]
  },
  "dark-magic": {
   "_sheet": {
@@ -1088,10 +1536,10 @@
   "gender": "man",
   "skill": "Dark",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a skintight tunic and leggings stitched from mismatched dark leather patches, a patched hooded capelet hung with bone hex charms, fingerless black gloves, a subtle bulge at the crotch, scuffed black boots",
+  "body": "a lean hunk orc build: wiry broad shoulders, a hard lean chest, sinewy arms, a narrow waist, long legs",
+  "face": "sallow grey-green orc skin, messy black hair hanging in his eyes, dark kohl round sly yellow eyes, dark stubble, one chipped tusk and one whole",
+  "details": "a ring of tiny bone beads in one ear",
+  "clothes": "a skintight tunic and leggings stitched from mismatched dark leather patches, a patched hooded capelet hung with bone hex charms, fingerless black gloves, a heavy patched leather flap hanging from the waist over the front, full at the front, scuffed black boots",
   "gear": "a bone hex wand strung with charms",
   "colors": [
    [
@@ -1107,32 +1555,40 @@
     "#e3d9c3"
    ]
   ],
-  "persona": "",
+  "persona": "Petty schemer",
   "personality": "cynical, sly, petty; keeps score",
   "expression": "a sly, crooked, sidelong grin",
   "height_cm": 188,
-  "faces": {},
+  "faces": {
+   "neutral": "a sly, crooked, sidelong grin",
+   "happy": "a gleeful, petty snicker, the eyes narrowed",
+   "shocked": "frozen: his face drained pale, blue shadow lines down his forehead, beads of sweat, the eyes wide"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "knees bent in a sly crouch, the bone hex wand held up by his face trailing green smoke in the shape of a grinning skull, his other hand crooked low, a sly grin at the viewer",
+   "idle": "feet apart with his weight back, the bone hex wand twirling in one hand at waist height, its charms swinging, the other hand crooked and beckoning, a sly grin to the right",
+   "windup": "feet apart, the bone wand drawn back beside his ear, green hex smoke gathering on its tip",
+   "attack": "standing on the left, the bone hex wand flicked out to the right, a crooked bolt of green hex smoke shaped like a grinning skull flying right and ending inside the box",
+   "hurt": "knocked back onto his rear foot, the bone wand clutched to his chest, a hissed curse, the patched tunic ripped open over his chest, the capelet and a legging torn",
+   "victory": "feet apart, the bone wand in one hand, pulling down one lower eyelid at the enemy with his tongue out",
+   "serious": "feet apart, the bone wand pointed right at chest height, green hex smoke coiling up his arm, the grin gone cold, eyes narrowed",
+   "leisure": "standing with his feet apart, the bone wand tucked behind his ear, adding a name to one small black book of grudges with a stylus, smirking",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with his knees drawn up, the bone wand in one hand, nibbling one stolen sweet bun",
+    "a": "a sneaky bite",
+    "b": "chewing, glancing sideways"
    },
    "work": {
-    "trade": "alchemy",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Alchemy",
+    "pose": "crouched on his heels, the bone wand tucked behind his ear, dripping one green drop from a vial into a small smoking flask",
+    "a": "the vial tipped, a drop falling",
+    "b": "the flask puffing green smoke, recoiling with a grin"
    }
-  }
+  },
+  "posture": "crouching",
+  "_kit": [
+   "wand"
+  ]
  },
  "elemental-magic": {
   "_sheet": {
@@ -1151,10 +1607,10 @@
   "gender": "man",
   "skill": "Elemental",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "skintight black rune-traced leathers over his broad muscled chest and arms, the runes glowing in four colours, skintight leggings with a subtle bulge at the crotch, wrapped boots",
+  "body": "a hunk orc build: broad shoulders, a muscled chest, strong arms, a narrow waist, long strong legs",
+  "face": "cool teal-green orc skin, a sleek black topknot with shaved sides, a neat short beard, half-lidded calm grey eyes, two neat tusks",
+  "details": "four small rune studs along one ear",
+  "clothes": "skintight black rune-traced leathers over his broad muscled chest and arms, the runes glowing in four colours, skintight leggings, a long heavy black leather panel hanging from the waist over the front, full at the front, wrapped boots",
   "gear": "bare hands weaving fire, frost and lightning into one spiral",
   "colors": [
    [
@@ -1170,32 +1626,38 @@
     "#e0602a"
    ]
   ],
-  "persona": "",
+  "persona": "Cool mage",
   "personality": "calm, unhurried, dry; never breaks a sweat",
   "expression": "a cool, lazy half-smile",
   "height_cm": 189,
-  "faces": {},
+  "faces": {
+   "happy": "a cool, lazy half-smile, one brow raised",
+   "serious": "a flat, unimpressed stare, the half-smile gone",
+   "shocked": "frozen: a slow blink, the lazy half-smile frozen in place, one sweat drop on his temple"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "floating cross-legged a hand's width off the ground, one hand palm-up on each knee with a small flame over one and a frost shard over the other, a crackle of lightning spiralling round him, a lazy half-smile at the viewer",
+   "idle": "feet apart with his weight on one hip, one hand in a loose fist, the other palm-up at chest height with a small spiral of fire, frost and lightning turning over it, a lazy half-smile to the right",
+   "windup": "feet apart, both hands drawn back to one hip, fire, frost and lightning winding into one tight spiral between them",
+   "attack": "standing on the left, both palms pushed out to the right, one braided spiral of fire, frost and lightning streaking to the right and ending inside the box, his face calm",
+   "hurt": "knocked back onto his rear foot, one forearm raised to shield, a mild wince, the rune leathers ripped open over his chest, a legging torn, the runes flickering",
+   "victory": "leaning back a little on his heels, hands clasped behind his head, a lazy half-smile, three tiny sparks of fire, frost and lightning circling him",
+   "serious": "feet apart, one arm folded, the other hand raised at head height with one finger up, a spark of each element orbiting it, a cold stare to the right",
+   "leisure": "standing with his ankles crossed, chilling one glass of lemonade with frost from his fingertip, then sipping it, unbothered",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged, fingers laced and both arms stretched forward at chest height, a tiny flame and frost shard drifting by his shoulder",
+    "a": "stretching forward, eyes squeezed shut",
+    "b": "arms lowered, a relaxed sigh"
    },
    "work": {
-    "trade": "lore",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Lore",
+    "pose": "standing with his feet apart, one open book floating before him at chest height, turning its pages with a little gust from one fingertip",
+    "a": "one finger raised, a page lifting",
+    "b": "the page turning over, eyes half-lidded"
    }
-  }
+  },
+  "posture": "sitting",
+  "_kit": []
  },
  "blood-magic": {
   "_sheet": {
@@ -1214,10 +1676,10 @@
   "gender": "man",
   "skill": "Blood",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "his torso and arms bound skintight in layers of red-stained linen bandage wraps like a second skin, skintight black leggings with a subtle bulge at the crotch, a short dark hooded capelet, black boots",
+  "body": "a massive bara orc build: huge bandaged pecs, broad shoulders, thick arms, a thick waist, heavy legs",
+  "face": "pallid dark-green orc skin, long straight black hair falling round his face, dark shadows under sour red-brown eyes, a ring through his lower lip, two long tusks",
+  "details": "thin pale cut scars across both palms",
+  "clothes": "his torso and arms bound skintight in layers of red-stained linen bandage wraps like a second skin, skintight black leggings, a heavy dark cloth panel hanging from the waist over the front, full at the front, a short dark hooded capelet, black boots",
   "gear": "a curved bone knife, his own blood pulled into a hovering crimson glaive",
   "colors": [
    [
@@ -1233,32 +1695,39 @@
     "#ece6da"
    ]
   ],
-  "persona": "",
+  "persona": "Sour protector",
   "personality": "sarcastic, sour, self-reliant; secretly protective",
   "expression": "a sour, sarcastic sneer",
   "height_cm": 196,
-  "faces": {},
+  "faces": {
+   "neutral": "a sour, sarcastic sneer",
+   "happy": "a reluctant, crooked smirk, the cheeks faintly red",
+   "shocked": "indignant: the brows slammed together, the mouth open mid-snap, a cross-shaped vein mark on his brow"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "feet apart with his hip cocked, the curved bone knife in one hand, blood ribboning up from a cut on his other palm into a hovering crimson glaive that runs along the panel's diagonal, a sour sneer at the viewer",
+   "idle": "feet apart, the bone knife held low in a reverse grip, the other palm cupped with a small floating drop of blood, a sour look to the right",
+   "windup": "feet set apart, the crimson blood glaive formed in one hand and angled down behind him, ready to sweep, the bone knife in the other",
+   "attack": "standing on the left, the hovering crimson blood glaive swung in a long level sweep to the right at full reach, a red arc trail ending inside the box, the bone knife in his other hand",
+   "hurt": "knocked back onto his rear foot, one bandaged forearm raised, the bone knife low, a sour grimace, the bandage wraps torn loose across his chest, the capelet and a legging torn",
+   "victory": "feet apart, the bone knife low in one hand, rolling his eyes with a sour scoff, his other hand flicking dismissively at hip height",
+   "serious": "feet apart, one fist clenched at chest height glowing red from a cut across the palm, the bone knife in the other hand, lips pressed thin, staring to the right",
+   "leisure": "sitting cross-legged, the bone knife laid beside him, reading one cheap romance novel with a scowl, secretly hooked",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with one knee up, the bone knife laid beside his boot, eating one blood-red pomegranate",
+    "a": "picking out seeds with his fingers",
+    "b": "eating them with a sour face"
    },
    "work": {
-    "trade": "doctor",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Doctor",
+    "pose": "kneeling on one knee, the bone knife laid beside him, stitching a cut on his own forearm with a curved needle and thread",
+    "a": "the needle pushed through",
+    "b": "the thread pulled tight, a sour wince"
    }
-  }
+  },
+  "_kit": [
+   "knife"
+  ]
  },
  "unorthodox-magic": {
   "_sheet": {
@@ -1277,10 +1746,10 @@
   "gender": "man",
   "skill": "Unorthodox",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a fitted embroidered crimson deel coat crossed and belted tight over his broad chest and belly, a silver-studded belt, tight dark trousers with a subtle bulge at the crotch, upturned felt boots",
+  "body": "a musclegut orc build: a deep barrel chest, broad shoulders, thick arms, a big firm round belly, thick legs",
+  "face": "warm olive-green orc skin, long black hair in two thick braids, a drooping black moustache, proud dark eyes, a broad nose, two tusks",
+  "details": "a silver ring on each thumb",
+  "clothes": "a fitted embroidered crimson deel coat crossed and belted tight over his broad chest and belly, a silver-studded belt, tight dark trousers under the deel's long heavy skirts, the skirts full at the front, upturned felt boots",
   "gear": "music magic: his deep throat-song, rippling rings of force that crack the ground",
   "colors": [
    [
@@ -1296,32 +1765,37 @@
     "#2a6aa0"
    ]
   ],
-  "persona": "",
+  "persona": "Proud showman",
   "personality": "proud, dramatic, soulful; a show-off",
   "expression": "a proud, booming open-mouthed song",
   "height_cm": 188,
-  "faces": {},
+  "faces": {
+   "happy": "a proud, booming open-mouthed laugh",
+   "serious": "a deep, stern frown, the moustache bristling",
+   "shocked": "cartoonish shock: the eyes gone blank white, the mouth hanging open, a little white ghost puff floating out of it"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "planted wide with his chest thrust out and his head thrown back, one hand on his belly and the other arm flung out, booming a song, rippling rings of force spreading round him, his eyes on the viewer",
+   "idle": "feet planted wide, both hands on his silver-studded belt, chest swelled, humming low with faint rings rippling from his mouth, a proud look to the right",
+   "windup": "feet planted wide, drawing a huge breath, chest swelling, both hands pulled back to his sides, chin raised",
+   "attack": "planted wide on the left, booming a deep note to the right with one hand flung out, rippling rings of force rolling out to the right and cracking the ground, ending inside the box",
+   "hurt": "knocked back onto his rear foot, one arm raised, a choked cough, the deel coat torn open across his chest, the belt still buckled, a trouser leg torn",
+   "victory": "feet apart, both arms spread wide at shoulder height, eyes closed, holding one long last note, a tear of emotion on his cheek",
+   "serious": "feet planted wide, arms folded, a deep growl rumbling in his chest, faint rings of force trembling round his boots, a hard stare to the right",
+   "leisure": "sitting cross-legged, playing one small horsehead fiddle propped on his knee with a bow, eyes closed, swaying",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged on the ground, drinking from one wide bowl of mare's milk held in both hands",
+    "a": "a long drink",
+    "b": "the bowl lowered, a proud, satisfied sigh"
    },
    "work": {
-    "trade": "artistry",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Artistry",
+    "pose": "standing with his feet apart, one hand cupped behind his ear, practising one long throat-song note",
+    "a": "drawing a deep breath, chest swelling",
+    "b": "a low drone, one ripple ring in the air before his mouth"
    }
-  }
+  },
+  "_kit": []
  },
  "fae": {
   "_sheet": {
@@ -1340,10 +1814,10 @@
   "gender": "man",
   "skill": "Fae",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "fae vines and flowers twined round his bare green chest and arms like a living shirt, a fae flower wreath on his head, tight green breeches with a subtle bulge at the crotch, a silver ribbon favour tied on his bicep, soft boots",
+  "body": "a hunk orc build: broad bare shoulders, a big muscled chest, strong thick arms, a trim waist, powerful legs",
+  "face": "bright leaf-green orc skin, shaggy sun-streaked brown hair under the flower wreath, light stubble, big sunny green eyes, two short tusks, a dusting of fae glitter on his cheeks",
+  "details": "a faintly glowing fae kiss mark on one cheek",
+  "clothes": "fae vines and flowers twined round his bare green chest and arms like a living shirt, a fae flower wreath on his head, tight green breeches, a heavy moss-green sash knotted at the hip with its broad end hanging over the front, full at the front, a silver ribbon favour tied on his bicep, soft boots",
   "gear": "a woodcutter's axe glittering with fae glamour, petals and fae lights swirling round him",
   "colors": [
    [
@@ -1359,32 +1833,38 @@
     "#c8ccd4"
    ]
   ],
-  "persona": "",
+  "persona": "Golden himbo",
   "personality": "sunny, oblivious, kind, strong as an ox",
   "expression": "a big, sunny, oblivious grin",
   "height_cm": 192,
-  "faces": {},
+  "faces": {
+   "happy": "a huge, sunny, oblivious grin",
+   "shocked": "cartoonish shock: the eyes turned to big white circles, a wavy squiggle mouth, a huge sweat drop, a few petals flying"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "striding cheerfully across the panel from left to right, the glittering woodcutter's axe swung loose in one hand, petals and fae lights swirling round him, a big sunny grin at the viewer",
+   "idle": "feet apart, the woodcutter's axe held head-down at his side in one hand, a few fae lights drifting round him, a sunny grin to the right",
+   "windup": "feet set wide, the woodcutter's axe drawn back low beside his hip in both hands, petals swirling up off the blade",
+   "attack": "a big level chop to the right, the glittering woodcutter's axe swung at full reach, a curving trail of petals and fae lights ending inside the box",
+   "hurt": "knocked back onto his rear foot, the axe raised upright to block, a surprised yelp, the vine shirt torn off his chest, the ribbon favour snapped and a breeches leg torn",
+   "victory": "feet apart, the woodcutter's axe planted head-down beside his boot, a big thumbs-up, a sunny grin, fae lights sparkling round him",
+   "serious": "feet planted wide, the woodcutter's axe held upright in both hands in front of him, petals whirling hard round him, a rare frown to the right",
+   "leisure": "standing with his feet apart, the axe leaning upright against his leg, squinting at one perfumed fae love letter held upside down, puzzled",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with one knee up, the axe leaning upright beside him, eating wild strawberries from one cupped hand",
+    "a": "popping a strawberry into his mouth",
+    "b": "chewing, a happy grin"
    },
    "work": {
-    "trade": "nature",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Nature",
+    "pose": "kneeling on one knee, the axe laid on the ground beside him, patting soil round one small sapling with both hands",
+    "a": "scooping soil in round the stem",
+    "b": "patting it down, a sunny grin"
    }
-  }
+  },
+  "_kit": [
+   "axe"
+  ]
  },
  "holy": {
   "_sheet": {
@@ -1403,10 +1883,10 @@
   "gender": "man",
   "skill": "Holy",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "white silk vestments slit open from collar to navel over his chest, a royal-purple stole embroidered in gold, gold arm cuffs, a gold-chained belt, fitted white trousers with a subtle bulge at the crotch, gold-laced sandals",
+  "body": "a massive bara orc build: huge pecs bared by the vestments, broad shoulders, thick arms, a thick solid waist, heavy legs",
+  "face": "rich deep-green orc skin, a clean-shaven head with a gold-inked sun mark on the brow, a neat short black beard, serene half-lidded amber eyes, two tusks capped in gold",
+  "details": "a small gold sun pendant on his chest",
+  "clothes": "white silk vestments slit open from collar to navel over his chest, falling closed below the navel in a long heavy front panel, the panel full at the front, a royal-purple stole embroidered in gold, gold arm cuffs, a gold-chained belt, fitted white trousers, gold-laced sandals",
   "gear": "a gold censer pouring radiant holy light, a halo of sunfire round his raised hand",
   "colors": [
    [
@@ -1422,32 +1902,39 @@
     "#5b2c83"
    ]
   ],
-  "persona": "",
+  "persona": "Serene zealot",
   "personality": "devout, fervent, serene; unafraid of flame",
   "expression": "a serene, gently teasing smile, eyes half-lidded",
   "height_cm": 193,
-  "faces": {},
+  "faces": {
+   "neutral": "a serene, gently teasing smile, the eyes half-lidded",
+   "happy": "a warm, teasing smile, the eyes closed in bliss",
+   "shocked": "flustered: his half-lidded eyes wide open for once, a soft gasp, a faint flush, one hand on his chest"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "standing straight with his heels together, one bare hand raised at shoulder height in a halo of sunfire, the gold censer swinging on its chain from the other hand and pouring radiant light, a serene, teasing smile at the viewer",
+   "idle": "feet together, the gold censer hanging on its chain from one hand and swinging light, the other palm raised at chest height glowing with sunfire, a serene look to the right",
+   "windup": "feet apart, the gold censer swung back on its chain behind him, radiant light pouring from it",
+   "attack": "standing on the left, the gold censer swung out to the right on its full chain, a wave of radiant holy light pouring out to the right and ending inside the box",
+   "hurt": "knocked back onto his rear foot, the censer clutched to his chest, a calm wince, the vestments ripped wide off his chest, the stole and a trouser leg torn",
+   "victory": "feet together, the censer hanging from one hand, two fingers of the other raised in blessing at face height, a teasing smile, eyes half-lidded",
+   "serious": "feet planted apart, the gold censer held up at chest height on a short chain, the other bare hand holding open sunfire, his smile gone, eyes burning gold to the right",
+   "leisure": "standing with his feet apart, the censer hanging from one wrist, rolling a little sunfire flame across his bare knuckles like a coin, a teasing smile",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "kneeling on his heels, the censer on the ground beside his knee, eating one round flatbread",
+    "a": "tearing off a piece",
+    "b": "chewing slowly, eyes half-lidded"
    },
    "work": {
-    "trade": "lore",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Lore",
+    "pose": "standing with his feet apart, the censer hanging from his belt, reading aloud from one heavy scripture open on his forearm",
+    "a": "a finger tracing a line",
+    "b": "turning the page, mid-sentence"
    }
-  }
+  },
+  "_kit": [
+   "censer"
+  ]
  },
  "spirit-nature": {
   "_sheet": {
@@ -1466,10 +1953,10 @@
   "gender": "man",
   "skill": "Nature",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "bare-chested under a shaggy hide mantle hung with antler tines, a hide loincloth over snug shorts with a subtle bulge at the crotch, ochre stripes on his arms, bone anklets, barefoot",
+  "body": "a massive bara orc build: huge bare pecs, broad shoulders, thick ochre-striped arms, a thick solid waist, heavy legs",
+  "face": "earthy dark green orc skin, a wild black mane of hair with feathers and bone beads in it, a shaggy black beard, wild amber eyes, two long tusks",
+  "details": "a wolf-tooth earring",
+  "clothes": "bare-chested under a shaggy hide mantle hung with antler tines, a heavy hide loincloth over snug shorts, the top of its front flap pushed out round and full, the heavy hide smooth over it and falling in soft folds below, ochre stripes on his arms, bone anklets, barefoot",
   "gear": "an antler-tipped totem spear, a glowing teal spirit wolf loping beside him",
   "colors": [
    [
@@ -1485,32 +1972,39 @@
     "#3ac0a0"
    ]
   ],
-  "persona": "",
+  "persona": "Wild shaman",
   "personality": "wild, loud, earthy, superstitious",
   "expression": "a wild, tusky battle grin",
   "height_cm": 196,
-  "faces": {},
+  "faces": {
+   "happy": "a wild, tusky battle grin",
+   "shocked": "cartoonish shock: pinprick pupils in bulging eyes, his wild mane puffed out on end, the jaw dropped"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "mid-sprint across the panel from left to right on bare feet beside the waist-high glowing teal spirit wolf, the antler-tipped totem spear held upright in one fist, feathers flying, a wild grin at the viewer",
+   "idle": "a low crouch on wide bare feet, the totem spear upright in one fist, the waist-high glowing spirit wolf crouched at his feet facing right, a wild grin to the right",
+   "windup": "a low crouch, the totem spear angled back along his side with its antler tip raised toward the right, the glowing spirit wolf crouched in front of him, ready to spring",
+   "attack": "a long lunging thrust of the totem spear to the right as the glowing spirit wolf leaps ahead of him, jaws open, both ending inside the box",
+   "hurt": "knocked back onto his rear foot, the spear held upright in front, the spirit wolf flickering against his leg, a snarl, the mantle's ties and the bone anklets torn, the loincloth belt still tied",
+   "victory": "feet apart, the spear upright in one fist, howling with his head tipped back beside the spirit wolf sitting at his side, its muzzle raised in a howl too",
+   "serious": "feet apart, one hand on the glowing spirit wolf's back as its hackles rise, the spear upright in the other, both staring hard to the right",
+   "leisure": "crouched on his heels, the spear leaning upright beside him, scratching the glowing spirit wolf behind the ears as it leans into his hand, laughing",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with his knees drawn up, the spirit wolf curled beside him, the spear leaning upright against his shoulder, eating one charred roasted potato",
+    "a": "blowing on the hot potato",
+    "b": "a big bite, cheeks puffed"
    },
    "work": {
-    "trade": "nature",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Nature",
+    "pose": "standing with his feet apart, the spear upright in one fist, waving one smouldering herb bundle in a slow arc, the spirit wolf sitting at his feet sniffing the smoke",
+    "a": "the bundle swept to one side, smoke trailing",
+    "b": "the bundle swept back, the spirit wolf sneezing"
    }
-  }
+  },
+  "_kit": [
+   "spear"
+  ],
+  "_companion": "wolf"
  },
  "faith": {
   "_sheet": {
@@ -1529,9 +2023,9 @@
   "gender": "man",
   "skill": "Faith",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a mature orc build: broad heavy shoulders, a thick barrel chest, strong thick arms, a solid waist, sturdy legs, a grown man in his fifties",
+  "face": "weathered grey-green orc skin, long iron-grey hair tied back, a long grey braided beard, grave deep-set dark eyes, deep lines, two old yellowed tusks",
+  "details": "a bone clan-chief's ring on one finger",
   "clothes": "a sleeveless mail shirt belted tight over his broad chest, grey ash prayer-marks painted on his bare arms, an indigo stole embroidered with bone-white clan sigils, leather breeches, sandals",
   "gear": "a heavy ancestor-carved war staff, ash prayers smoking off his arms",
   "colors": [
@@ -1548,32 +2042,39 @@
     "#f6d1c8"
    ]
   ],
-  "persona": "",
+  "persona": "Grave elder",
   "personality": "grave, wise, unshakable, dryly kind",
   "expression": "a grave, steady gaze",
   "height_cm": 187,
-  "faces": {},
+  "faces": {
+   "happy": "a dry, kind half-smile under the beard",
+   "shocked": "frozen: the eyes only slightly widened, the mouth a thin line, a single bead of sweat on his temple"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "kneeling on one knee in prayer, the ancestor-carved war staff held upright before him in both hands, grey ash prayers smoking off his arms, his grave gaze on the viewer",
+   "idle": "feet apart, the ancestor-carved war staff planted upright in one hand, ash smoke curling off his arm, the other hand behind his back, a grave look to the right",
+   "windup": "feet set apart, the war staff raised back to head height in both hands, ash smoke streaming off it",
+   "attack": "standing on the left, the war staff brought down to the right at full reach in both hands, a burst of grey ash and pale ancestral light along the ground ending inside the box",
+   "hurt": "knocked back onto his rear foot, the war staff raised upright before him to block, jaw clenched, the mail shirt's links burst open over his chest, the stole and a breeches leg torn",
+   "victory": "feet apart, the war staff upright in one hand, stroking his braided beard with the other, a slow approving nod and a dry small smile",
+   "serious": "feet apart, the war staff planted before him with both hands stacked on its top, chin down, a grave stare to the right",
+   "leisure": "sitting with one knee up, the war staff leaning upright beside him, whittling one small wooden charm with a knife, curls of shavings at his sandals",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "kneeling on his heels, hands resting on his thighs, the war staff laid at his side, eyes closed in dawn prayer",
+    "a": "breathing in, a thread of ash rising from his arms",
+    "b": "a slow breath out, the shoulders settling"
    },
    "work": {
-    "trade": "leadership",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Leadership",
+    "pose": "standing with his feet apart, the war staff upright in one hand, reading the day's orders aloud from one unrolled scroll held in the other",
+    "a": "the scroll held up, his mouth open mid-word",
+    "b": "the scroll lowered, a grave nod to the right"
    }
-  }
+  },
+  "posture": "kneeling",
+  "_kit": [
+   "staff"
+  ]
  },
  "draconic": {
   "_sheet": {
@@ -1592,10 +2093,10 @@
   "gender": "man",
   "skill": "Draconic",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a sleeveless high-collared sapphire-scaled dragon-hide jerkin worn open over his bare green chest, a crown of curved dragon horns, gold armbands, tight black leather breeches with a subtle bulge at the crotch, gold-banded boots",
+  "body": "a hunk orc build: broad shoulders, a big sculpted chest, strong arms, cut abs, a narrow waist, long legs",
+  "face": "glossy emerald-green orc skin, long flowing black hair swept back under the horn crown, a groomed goatee, smug sapphire-blue eyes, two polished white tusks",
+  "details": "a sapphire stud set in one tusk",
+  "clothes": "a sleeveless high-collared sapphire-scaled dragon-hide jerkin worn open over his bare green chest, a crown of curved dragon horns, gold armbands, tight black leather breeches, a heavy sapphire dragon-hide flap hanging from the waist over the front, full at the front, gold-banded boots",
   "gear": "a great curved blade, a small sapphire dragon spirit coiled round his horn crown, roaring",
   "colors": [
    [
@@ -1611,32 +2112,40 @@
     "#d89628"
    ]
   ],
-  "persona": "",
+  "persona": "Vain warlord",
   "personality": "vain, proud, magnetic, loud",
   "expression": "a smug, preening grin",
   "height_cm": 190,
-  "faces": {},
+  "faces": {
+   "neutral": "a smug, preening smirk",
+   "happy": "a dazzling, self-satisfied grin, the chin up",
+   "shocked": "indignant: an outraged gasp, the brows shot up, a vein mark on his brow, the small dragon spirit on his crown gaping too"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "turning on the ball of one foot, one hand sweeping his hair back, the great curved blade held low behind his hip, the small dragon spirit coiled round his horn crown roaring, a smug grin at the viewer",
+   "idle": "feet apart with one hip out, the great curved blade held point-down at his side, the small dragon spirit coiled round his horn crown, a smug grin to the right",
+   "windup": "feet set apart, the great curved blade angled down behind his hip, ready to sweep, the small dragon spirit rearing up on his crown",
+   "attack": "a sweeping slash to the right, the great curved blade at full reach as the small dragon spirit on his crown breathes a stream of blue fire to the right, both ending inside the box",
+   "hurt": "knocked back onto his rear foot, the blade raised upright to block, an outraged gasp, the dragon-hide jerkin ripped off his chest, the armbands and a breeches leg torn, the dragon spirit clinging to his crown",
+   "victory": "weight on one foot with his hip cocked, flipping his hair back at head height, the blade upright in his other hand, the dragon spirit preening on his crown",
+   "serious": "feet planted wide, the curved blade planted point-down before him under one hand, the other hand pointing right, the dragon spirit hissing on his crown",
+   "leisure": "standing with one hip out, the blade leaning upright against his leg, admiring himself in one hand mirror, the dragon spirit peering into it from his crown",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged, the blade laid beside him, the dragon spirit dozing on his crown, eating grapes from one bunch held at face height",
+    "a": "biting a grape off the stem",
+    "b": "chewing with a smug smile"
    },
    "work": {
-    "trade": "tailoring",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Tailoring",
+    "pose": "standing with his feet apart, the blade leaning upright against his leg, stitching one sapphire scale onto a scrap of gold cloth with a needle, the dragon spirit watching from his crown",
+    "a": "the needle pushed through",
+    "b": "the thread drawn out long, an admiring look"
    }
-  }
+  },
+  "_kit": [
+   "blade"
+  ],
+  "_companion": "dragon spirit"
  },
  "animal-companion": {
   "_sheet": {
@@ -1655,10 +2164,10 @@
   "gender": "man",
   "skill": "Animal companion",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a brown fur shawl over his bare shoulders and hairy chest, a leaf-green wrap at the hips over snug brown leather breeches with a subtle bulge at the crotch, a belt of bone beads, fur-wrapped boots",
+  "body": "a huge bear orc build: a broad hairy chest, a big round hairy belly, massive thick arms, wide shoulders, heavy thighs",
+  "face": "mossy dark-green orc skin, shaggy brown hair, a big bushy brown beard, sleepy heavy-lidded brown eyes, two thick blunt tusks",
+  "details": "a few bits of straw stuck in his beard",
+  "clothes": "a brown fur shawl over his bare shoulders and hairy chest, a heavy leaf-green wrap at the hips over snug brown leather breeches, the wrap full at the front and falling in soft folds, a belt of bone beads, fur-wrapped boots",
   "gear": "a braided rope lead tied to his stocky tusked warthog companion",
   "colors": [
    [
@@ -1674,32 +2183,40 @@
     "#e3d9c3"
    ]
   ],
-  "persona": "",
+  "persona": "Sleepy giant",
   "personality": "easygoing, sleepy, warm; a battering ram when he charges in beside his warthog",
   "expression": "a sleepy, warm, lopsided smile",
   "height_cm": 199,
-  "faces": {},
+  "faces": {
+   "neutral": "a sleepy, warm, lopsided smile",
+   "serious": "wide awake for once, a hard stare, the jaw set",
+   "shocked": "cartoonish shock: his sleepy eyes popped open into big white circles, a snot bubble bursting, a huge sweat drop"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "charging sideways across the panel on running feet, shoulder first, beside his thigh-high warthog, the rope lead in his fist, both their heads down, his sleepy eyes turned to the viewer with a lopsided smile",
+   "idle": "feet planted wide, the rope lead loose in one fist, the thigh-high warthog standing at his boots facing right, a sleepy smile to the right",
+   "windup": "a low crouch on wide feet, one shoulder dropped forward, the rope lead taut, the warthog pawing the ground beside his boots",
+   "attack": "a shoulder-first charge to the right with his head down, the rope lead in his fist, the warthog charging ahead of him tusks first, both ending inside the box, a dust trail behind",
+   "hurt": "knocked back onto his rear foot, one arm raised, a sleepy wince, the fur shawl torn off his chest, the bead belt snapped, the hip wrap still tied, the warthog squealing at his heel, the rope lead in his fist",
+   "victory": "feet apart, patting the warthog's head as it squeals happily at his boots, the rope lead in his other hand, a huge yawn",
+   "serious": "feet planted wide, head lowered, one shoulder forward, the rope lead wrapped round his fist, the warthog snorting beside his boots, a hard stare to the right",
+   "leisure": "crouched on his heels, the rope lead looped on his wrist, braiding one red ribbon into the warthog's bristly mane, a sleepy smile",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the ground with his back against the warthog lying beside him, the rope lead loose in his lap, dozing",
+    "a": "asleep, a snore bubble at his nose",
+    "b": "the warthog's ear flicking, his head nodding"
    },
    "work": {
-    "trade": "animal-handling",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Animal handling",
+    "pose": "crouched on his heels, the rope lead looped on his wrist, scrubbing the warthog's back with a stiff brush",
+    "a": "the brush pushed forward along its back",
+    "b": "the brush drawn back, the warthog leaning into it happily"
    }
-  }
+  },
+  "_kit": [
+   "lead"
+  ],
+  "_companion": "warthog"
  },
  "unorthodox-spirit": {
   "_sheet": {
@@ -1718,10 +2235,10 @@
   "gender": "man",
   "skill": "Unorthodox",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a fitted rust-red leather jerkin buckled up the front over his broad chest, short sleeves, a leather jug sling crossed over it, tight black breeches with a subtle bulge at the crotch, heavy boots",
+  "body": "a hunk orc build: broad shoulders, a strong muscled chest, thick arms, a trim waist, sturdy legs",
+  "face": "ruddy olive-green orc skin, a tousled black pompadour, a bushy black moustache, merry crinkled green eyes, two tusks",
+  "details": "a red-tipped nose",
+  "clothes": "a fitted rust-red leather jerkin buckled up the front over his broad chest, short sleeves, a leather jug sling crossed over it, tight black breeches under the jerkin's short heavy leather skirt, the skirt full at the front, heavy boots",
   "gear": "a sealed clay rum jug, a grinning orc-ancestor ghost, half his size, bursting from it to throw a punch",
   "colors": [
    [
@@ -1737,32 +2254,38 @@
     "#9a3a24"
    ]
   ],
-  "persona": "",
+  "persona": "Merry brawler",
   "personality": "rowdy, merry, loud, loyal",
   "expression": "a merry, tusky grin",
   "height_cm": 185,
-  "faces": {},
+  "faces": {
+   "happy": "a merry, tusky laugh, the eyes crinkled shut",
+   "shocked": "cartoonish shock: the eyes turned to big white circles, his moustache flying up, a wobbly mouth"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "swaying on one foot with the other knee lifted, uncorking the sealed clay rum jug with his teeth, a translucent green orc-ancestor ghost billowing out of it as a wisp of smoke beside him, a merry grin at the viewer",
+   "idle": "a loose brawler's stance with his feet apart, one fist raised, the sealed clay rum jug in the other hand at his hip, a merry grin to the right",
+   "windup": "feet apart, the clay rum jug uncorked at his hip, a translucent green ghost half his size billowing out of it as a smoky wisp, its fist drawn back",
+   "attack": "standing on the left, the clay jug thrust out to the right as the translucent green ghost ancestor bursts from it as a smoky wisp and throws a huge punch to the right, its fist ending inside the box",
+   "hurt": "knocked back onto his rear foot, the clay jug hugged safe to his chest, a yelp, the jerkin's buckles burst open over his chest, the jug sling and a breeches leg torn",
+   "victory": "feet apart, the clay jug in one hand, the grinning ghost's head popping from its mouth to bump fists with him at chest height, both laughing",
+   "serious": "feet apart, both fists raised, the clay jug hanging from its sling at his hip, his grin gone, a hard look to the right",
+   "leisure": "standing with his feet apart, the clay jug in its sling, chatting with the little ghost head peeking out of the jug, laughing at its joke",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged on the ground, the clay jug hugged in his lap, hiccuping",
+    "a": "a hiccup, his shoulders jumping",
+    "b": "a sleepy, happy grin, eyes half-closed"
    },
    "work": {
-    "trade": "cooking",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Cooking",
+    "pose": "standing with his feet apart, the clay jug in its sling at his hip, stirring one small pot of stew at his feet with a long wooden spoon",
+    "a": "the spoon stirring round",
+    "b": "tasting from the spoon, a merry thumbs-up"
    }
-  }
+  },
+  "_kit": [
+   "jug"
+  ]
  },
  "nature": {
   "_sheet": {
@@ -1781,10 +2304,10 @@
   "gender": "man",
   "skill": "Nature",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a subtle bulge at the crotch, muddy boots",
+  "body": "a musclegut orc build: big round shoulders, thick strong arms, a broad chest, a big round belly, thick legs",
+  "face": "soft bright green orc skin, curly chestnut hair with a rose tucked behind one ear, a short curly chestnut beard, big beaming brown eyes, two small tusks",
+  "details": "a smudge of soil on his nose",
+  "clothes": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers of heavy canvas, full at the front, muddy boots",
   "gear": "a hoe and a basket of flowers",
   "colors": [
    [
@@ -1800,32 +2323,39 @@
     "#e87aa0"
    ]
   ],
-  "persona": "",
+  "persona": "Sweet gardener",
   "personality": "sweet, carefree, hopeful",
   "expression": "a big, beaming, carefree smile",
   "height_cm": 191,
-  "faces": {},
+  "faces": {
+   "happy": "a big, beaming, carefree smile",
+   "shocked": "flustered: the eyes watery and wide, his lower lip wobbling, a sweat drop"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "a joyful skip across the panel with one boot kicked up behind him, the hoe carried upright in one hand, the basket of flowers swinging from his other arm and spilling rose petals, a beaming smile at the viewer",
+   "idle": "feet apart, the hoe held upright beside him like a staff with its blade by his boot, the basket of flowers on his other arm, a beaming smile to the right",
+   "windup": "feet set apart, the hoe raised back to head height in both hands, the flower basket hanging from his elbow",
+   "attack": "a big chop of the hoe to the right, thorny rose vines bursting out of the ground to the right and ending inside the box, the flower basket on his arm",
+   "hurt": "knocked back onto his rear foot, the hoe held upright in front, the basket clutched, a gasp, the work shirt's buttons burst open over his chest and belly, a suspender snapped and a trouser leg torn",
+   "victory": "feet together, the hoe upright in one hand, tossing a handful of rose petals at chest height from the basket on his arm, beaming",
+   "serious": "feet planted wide, the hoe gripped upright before him in both hands, the flower basket at his feet, a firm, sad frown to the right",
+   "leisure": "sitting on his heels, the hoe laid beside him, weaving one flower crown in his lap from the basket at his knee, humming",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with one knee up, the hoe leaning upright beside him, the basket at his hip, eating one juicy pear",
+    "a": "a juicy bite",
+    "b": "chewing, beaming at the pear"
    },
    "work": {
-    "trade": "nature",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Nature",
+    "pose": "standing with his feet apart, the flower basket at his boots, hoeing one small patch of soil",
+    "a": "the hoe lifted to chest height",
+    "b": "the hoe chopped down, a puff of soil"
    }
-  }
+  },
+  "_kit": [
+   "hoe",
+   "basket"
+  ]
  },
  "athletics": {
   "_sheet": {
@@ -1844,10 +2374,10 @@
   "gender": "man",
   "skill": "Athletics",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a sleeveless orange undershirt cut in a deep scoop to the sternum and stretched tight over his pecs, tight bark-brown work trousers with a subtle bulge at the crotch, a leather tool belt, leather wrist wraps, heavy work boots",
+  "body": "a hunk orc build: broad shoulders, big tight pecs, thick strong arms, a trim waist, powerful legs",
+  "face": "tanned green orc skin, a short messy black faux-hawk, a short scruffy beard, cocky narrowed green eyes, two tusks",
+  "details": "a small nick scar on his chin",
+  "clothes": "a sleeveless orange undershirt cut in a deep scoop to the sternum and stretched tight over his pecs, tight bark-brown work trousers, a leather tool belt with a short heavy leather apron flap over the front, full at the front, leather wrist wraps, heavy work boots",
   "gear": "a heavy double-bitted felling axe",
   "colors": [
    [
@@ -1863,32 +2393,38 @@
     "#f07a1e"
    ]
   ],
-  "persona": "",
+  "persona": "Cocky daredevil",
   "personality": "show-off, daredevil, cocky, turns every chore into a contest",
   "expression": "a smug, trash-talking smirk",
   "height_cm": 185,
-  "faces": {},
+  "faces": {
+   "happy": "a smug, trash-talking smirk",
+   "shocked": "indignant: the brows shot up, the mouth open mid-shout, a cross-shaped vein mark on his forehead"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "a batter's side stance with the front foot lifted a little, the heavy double-bitted felling axe held up behind his head in both hands, a smug, trash-talking smirk at the viewer",
+   "idle": "feet apart, the felling axe held upright at his side by the end of its handle, the other thumb hooked in the tool belt, a smug smirk to the right",
+   "windup": "a batter's stance with his feet apart, the felling axe pulled back at shoulder height in both hands, smirking",
+   "attack": "a big level batter's swing of the felling axe to the right at chest height, the double bit at full reach, a whoosh trail ending inside the box",
+   "hurt": "knocked back onto his rear foot, the axe raised upright to block, an indignant shout, the undershirt ripped open off his chest, a trouser leg torn, the tool belt still buckled",
+   "victory": "side stance, the felling axe hanging low in one hand, the other palm-up beckoning twice to the right, a taunting grin",
+   "serious": "feet planted wide, the felling axe set head-down on the ground before him under one hand on the end of its handle, chin up, a hard stare to the right",
+   "leisure": "standing with his feet apart, the axe leaning upright against his leg, balancing one long stick upright on a fingertip at chest height, showing off",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with one knee up, the felling axe leaning upright against his shoulder, gnawing one roasted corn cob",
+    "a": "a big bite along the cob",
+    "b": "chewing, a smug grin"
    },
    "work": {
-    "trade": "athletics",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Athletics",
+    "pose": "standing with his feet apart, the felling axe held upright before him in both hands, doing deep lunges",
+    "a": "a deep lunge, the back knee near the ground",
+    "b": "standing tall again, chin up"
    }
-  }
+  },
+  "_kit": [
+   "axe"
+  ]
  },
  "mining": {
   "_sheet": {
@@ -1907,10 +2443,10 @@
   "gender": "man",
   "skill": "Mining",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "shirtless, dusty-brown leather suspenders over his bare chest, a rust-red bandana around his neck, tight dusty-brown work trousers with a subtle bulge at the crotch, leather knee pads, iron-capped boots",
+  "body": "a massive bara orc build: huge dusty bare pecs, broad shoulders, thick arms, a solid thick waist, heavy legs",
+  "face": "olive-green orc skin smudged with coal dust, short shaggy black hair, a black stubble beard, big bright green eyes, two tusks",
+  "details": "a coal-dust smudge across his nose",
+  "clothes": "shirtless, dusty-brown leather suspenders over his bare chest, a rust-red bandana around his neck, tight dusty-brown work trousers, a short heavy leather work flap hanging from the waistband over the front, full at the front, leather knee pads, iron-capped boots",
   "gear": "a heavy iron pickaxe and a lantern",
   "colors": [
    [
@@ -1926,32 +2462,39 @@
     "#a14a26"
    ]
   ],
-  "persona": "",
+  "persona": "Singing miner",
   "personality": "cheerful, innocent, big-hearted, sings in the dark",
   "expression": "a big, hearty, flirty grin",
   "height_cm": 195,
-  "faces": {},
+  "faces": {
+   "happy": "a big, hearty, flirty grin",
+   "shocked": "cartoonish shock: the eyes turned to two big black dots, a wide wobbly mouth, a puff of coal dust off his hair"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "feet wide, the heavy iron pickaxe stood upright against his shoulder with its head high past his ear, the lit lantern held up beside his grinning face, singing at the viewer",
+   "idle": "feet apart, the pickaxe hanging head-down from one fist beside his leg, the lantern in the other hand at his hip, a big grin to the right",
+   "windup": "feet wide, the pickaxe angled back behind him in both hands with its head low, the lantern hooked on his suspenders",
+   "attack": "a big downward swing of the pickaxe to the right, its point at full reach, a burst of rock shards ending inside the box, the lantern swinging from his suspenders",
+   "hurt": "knocked back onto his rear foot, the pickaxe raised upright to block, the lantern swinging from his wrist, a startled shout, the suspenders snapped and the bandana torn, a trouser leg torn",
+   "victory": "feet wide, both arms flexed with the fists by his ears, the pickaxe leaning upright against his leg, the lantern at his feet, singing loudly",
+   "serious": "feet apart, the lantern held up at head height, the pickaxe head-down by his boot in the other fist, squinting hard to the right",
+   "leisure": "sitting cross-legged, the pickaxe laid beside him, holding up one shiny crystal to the lantern light, wide-eyed and delighted",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with his knees drawn up, the pickaxe leaning upright against his shoulder, the lantern beside him, biting into one big meat pasty",
+    "a": "a big bite",
+    "b": "chewing, humming a tune"
    },
    "work": {
-    "trade": "mining",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Mining",
+    "pose": "standing with his feet apart, the lantern on the ground beside one small rock at his feet, swinging the pickaxe into the rock",
+    "a": "the pickaxe lifted to shoulder height",
+    "b": "the pickaxe struck into the rock, chips flying"
    }
-  }
+  },
+  "_kit": [
+   "pickaxe",
+   "lantern"
+  ]
  },
  "cooking": {
   "_sheet": {
@@ -1970,10 +2513,10 @@
   "gender": "man",
   "skill": "Cooking",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a tight tomato-red kitchen livery tunic of a noble house with gold piping and short sleeves, buttoned over his broad chest and round belly, a butter-yellow apron tied low, a soft red cap, snug dark trousers with a subtle bulge at the crotch, heavy boots",
+  "body": "a musclegut orc build: big burly shoulders, thick arms, a broad chest, a big firm round belly, thick legs",
+  "face": "weathered olive-green orc skin, short grey-streaked black hair under the red cap, a thick grey-streaked moustache and stubble, gruff dark eyes with soft crinkles, two tusks",
+  "details": "a small burn scar on one wrist",
+  "clothes": "a tight tomato-red kitchen livery tunic of a noble house with gold piping and short sleeves, buttoned over his broad chest and round belly, a butter-yellow apron of heavy cloth tied low, full at the front and falling in soft folds, a soft red cap, snug dark trousers, heavy boots",
   "gear": "a big iron skillet and a spit of roast fowl",
   "colors": [
    [
@@ -1989,32 +2532,40 @@
     "#f2d46a"
    ]
   ],
-  "persona": "",
+  "persona": "Gruff daddy",
   "personality": "gruff, grumbling, fatherly; remembers every favourite",
   "expression": "a gruff scowl with a soft, fatherly look in the eyes",
   "height_cm": 194,
-  "faces": {},
+  "faces": {
+   "neutral": "a gruff scowl with a soft, fatherly look in the eyes",
+   "happy": "a soft, fatherly smile under the moustache",
+   "shocked": "indignant: an indignant growl, the moustache bristling, a vein mark on his temple"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "planted wide, the spit of roast fowl swung up like a sword in one fist and the big iron skillet held up like a shield in the other, a gruff scowl with soft eyes at the viewer",
+   "idle": "feet planted wide, the big iron skillet held up in one fist like a shield, the spit of roast fowl hanging point-down in the other, a gruff look to the right",
+   "windup": "feet set wide, the big iron skillet drawn back beside his hip in one fist, the spit of fowl held low in the other",
+   "attack": "a big level backhand swing of the iron skillet to the right at full reach, a bright ringing flash ending inside the box, the spit of fowl held back in the other hand",
+   "hurt": "knocked back onto his rear foot, the skillet raised to block, the spit of fowl clutched, a grunt, the tunic's buttons burst open over his chest and belly, a trouser leg torn, the apron still tied",
+   "victory": "feet apart, the skillet tucked under one arm, holding out the spit of roast fowl to the right as if offering it, a soft fatherly smile",
+   "serious": "feet planted wide, the skillet held up before his chest, the spit of fowl pointed to the right like a sword, a gruff glare",
+   "leisure": "standing with his feet apart, the skillet leaning against his boot and the spit of fowl stuck upright in the ground beside it, writing in one small notebook of favourite dishes, a soft smile",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with one knee up, the skillet and the spit of fowl on the ground beside him, sipping one mug of hot cider",
+    "a": "a slow sip",
+    "b": "a long, gruff sigh, the mug resting on his knee"
    },
    "work": {
-    "trade": "cooking",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Cooking",
+    "pose": "standing with his feet apart, the spit of fowl stuck upright in the ground beside him, flipping one pancake in the iron skillet",
+    "a": "the skillet tossed up, the pancake in the air at chest height",
+    "b": "the pancake caught in the skillet, a satisfied grunt"
    }
-  }
+  },
+  "_kit": [
+   "skillet",
+   "spit"
+  ]
  },
  "crafting": {
   "_sheet": {
@@ -2033,10 +2584,10 @@
   "gender": "man",
   "skill": "Crafting",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a one-shouldered canvas-tan work shirt cut to bare half his chest, a leather-brown tool apron slung low at the hips, snug canvas-tan trousers with a subtle bulge at the crotch, copper wrist cuffs, copper-riveted boots",
+  "body": "a massive bara orc build: big broad pecs, huge shoulders, thick arms, a thick waist, heavy legs",
+  "face": "warm green orc skin, short tidy brown hair, a full trimmed brown beard with a wood shaving caught in it, soft focused brown eyes, two short tusks",
+  "details": "a carpenter's pencil behind one ear",
+  "clothes": "a one-shouldered canvas-tan work shirt cut to bare half his chest, a heavy leather-brown tool apron slung low at the hips, full at the front, snug canvas-tan trousers, copper wrist cuffs, copper-riveted boots",
   "gear": "a mallet and chisel set",
   "colors": [
    [
@@ -2052,32 +2603,40 @@
     "#b8683a"
    ]
   ],
-  "persona": "",
+  "persona": "Handy nice guy",
   "personality": "cheerful, handy, generous, fixes everyone's gear for free",
   "expression": "a soft, focused look and a gentle smile",
   "height_cm": 195,
-  "faces": {},
+  "faces": {
+   "happy": "a warm, gentle smile",
+   "shocked": "flustered: a sheepish wince, a sweat drop, one hand rubbing the back of his neck"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "sitting on the ground with one knee up, his forearm draped over it with the mallet hanging from that hand, the chisel twirling in the other, a gentle smile at the viewer",
+   "idle": "feet apart, the mallet held in one hand at his hip and the chisel in the other, a gentle smile to the right",
+   "windup": "feet apart, the mallet drawn back beside his head, the chisel held out ahead at chest height",
+   "attack": "a big lunging swing of the mallet to the right at full reach, a burst of wood chips ending inside the box, the chisel held in his other hand",
+   "hurt": "knocked back onto his rear foot, the mallet raised to block, the chisel clutched, a wince, the work shirt ripped fully open off his chest, a trouser leg torn, the tool apron still tied",
+   "victory": "feet apart, wiping his hands on the tool apron, the mallet and chisel tucked in its pocket, a warm, satisfied smile",
+   "serious": "feet planted, the chisel held point-out at chest height in one hand, the mallet drawn back at his hip in the other, a focused frown to the right",
+   "leisure": "standing with one foot crossed behind the other, the mallet and chisel in his apron pocket, playing one small wooden flute held level at his lips",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with his knees up, the mallet and chisel on the ground beside him, drinking from one big mug of milk",
+    "a": "a long gulp",
+    "b": "a milk moustache, a gentle smile"
    },
    "work": {
-    "trade": "crafting",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Crafting",
+    "pose": "kneeling on one knee, tapping the chisel with the mallet into one small block of wood on the ground",
+    "a": "the mallet raised to shoulder height",
+    "b": "the mallet struck, a wood chip flying"
    }
-  }
+  },
+  "posture": "sitting",
+  "_kit": [
+   "mallet",
+   "chisel"
+  ]
  },
  "tailoring": {
   "_sheet": {
@@ -2096,10 +2655,10 @@
   "gender": "man",
   "skill": "Tailoring",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a fitted mustard silk jacket with a high mandarin collar and frog closures down the front, buttoned over his broad chest and narrow waist, a plum sash, pins stuck neatly along the collar, slim plum trousers with a subtle bulge at the crotch, polished black shoes",
+  "body": "a hunk orc build: broad shoulders, a strong chest, lean strong arms, a narrow waist, long legs",
+  "face": "smooth pale olive-green orc skin, slicked-back black hair, a thin pencil moustache, sly narrowed amber eyes, two small neat tusks",
+  "details": "a gold thimble on one finger",
+  "clothes": "a fitted mustard silk jacket with a high mandarin collar and frog closures down the front, buttoned over his broad chest and narrow waist, a plum sash, its long heavy ends hanging down over the front, full at the front, pins stuck neatly along the collar, slim plum trousers, polished black shoes",
   "gear": "long tailor's shears and a tape measure",
   "colors": [
    [
@@ -2115,32 +2674,39 @@
     "#111915"
    ]
   ],
-  "persona": "",
+  "persona": "Sly charmer",
   "personality": "sly, smooth, nimble-fingered; fond of a good lie",
   "expression": "a sly, sidelong smile",
   "height_cm": 186,
-  "faces": {},
+  "faces": {
+   "happy": "a sly, satisfied smile, one eye winking",
+   "shocked": "frozen: a forced smile frozen in place, one eye twitching, a sweat drop sliding down"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "standing with one shoe crossed in front of the other, the tape measure stretched between both hands at chest height as if measuring the viewer, the long tailor's shears tucked under one arm, a sly smile",
+   "idle": "feet apart, the long tailor's shears held point-down in one hand like a blade, the tape measure draped round his neck, a sly look to the right",
+   "windup": "feet apart, the long shears held open at his hip with the blades parted, the tape measure round his neck, ready to snip",
+   "attack": "a quick lunging snip to the right, the long shears thrust open at full reach and snapping shut, a silver slash ending inside the box, the tape measure flying from his neck",
+   "hurt": "knocked back onto his rear foot, the shears clutched to his chest, a gasp, the jacket's frog closures burst open over his chest, the sash and a trouser leg torn, the tape measure snapped",
+   "victory": "feet together, snipping the shears once at face height, the tape measure round his neck, a sly wink",
+   "serious": "feet apart, the tape measure pulled taut between his fists at chest height, the shears tucked under his arm, eyes narrowed to the right",
+   "leisure": "standing with his hip cocked, the tape measure round his neck and the shears tucked in his sash, studying one small hand-drawn house floor plan, a sly grin",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged, the shears on the ground beside him, the tape measure round his neck, sipping one small glass of plum wine",
+    "a": "a dainty sip",
+    "b": "swirling the glass, eyes half-lidded"
    },
    "work": {
-    "trade": "tailoring",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Tailoring",
+    "pose": "standing with his feet apart, the tape measure round his neck, cutting one length of plum cloth held up in one hand with the long shears",
+    "a": "the shears open on the cloth",
+    "b": "the shears snipped shut, a scrap falling"
    }
-  }
+  },
+  "_kit": [
+   "shears",
+   "tape measure"
+  ]
  },
  "survival": {
   "_sheet": {
@@ -2159,10 +2725,10 @@
   "gender": "man",
   "skill": "Survival",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a short faded-green hooded mantle over his shoulders, his scarred chest bare, a rawhide bandolier hung with iron manacles, snug rawhide leggings with a subtle bulge at the crotch, fur-wrapped boots",
+  "body": "a hunk orc build: broad scarred shoulders, a hard muscled chest, strong arms, a narrow waist, long strong legs",
+  "face": "weathered khaki-green orc skin, close-cropped black hair, a grizzled short beard, a watchful squint, two tusks, one cut short",
+  "details": "a long scar from collarbone to ribs",
+  "clothes": "a short faded-green hooded mantle over his shoulders, his scarred chest bare, a rawhide bandolier hung with iron manacles, snug rawhide leggings, a heavy rawhide breech flap hanging from the waist over the front, full at the front, fur-wrapped boots",
   "gear": "a hunting knife and a coil of rope",
   "colors": [
    [
@@ -2178,32 +2744,39 @@
     "#c4a073"
    ]
   ],
-  "persona": "",
+  "persona": "Cold sellsword",
   "personality": "cold, terse, practical",
   "expression": "a terse, watchful squint, a dry half-smile",
   "height_cm": 193,
-  "faces": {},
+  "faces": {
+   "happy": "a dry, satisfied half-smile",
+   "shocked": "frozen: the half-smile gone, a sharp, flat stare, a single sweat drop"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "stepping sideways with the coil of rope swung in a wide loop round his head, the hunting knife held low in reverse grip in his other hand, a terse squint at the viewer",
+   "idle": "feet apart with his weight back, the hunting knife held low in reverse grip, the coil of rope hanging from his other fist, a watchful squint to the right",
+   "windup": "feet apart, the rope's loop swung back low at his side, the hunting knife in the other hand",
+   "attack": "standing on the left, the rope cast to the right at full reach, its loop snapping open and ending inside the box, the hunting knife held back in his other hand",
+   "hurt": "knocked back onto his rear foot, the knife raised to guard, the rope in his fist, a hiss, the mantle torn and the manacle bandolier snapped, a legging torn",
+   "victory": "feet apart, the hunting knife tucked in the bandolier, winding the rope into a neat coil round his hand and elbow, a dry half-smile",
+   "serious": "a low crouch, the hunting knife held forward in reverse grip, the rope coiled in his other fist, eyes narrowed to the right",
+   "leisure": "crouched on his heels, the rope coiled on his hip and the knife in the bandolier, counting coins from one pouch into his palm, lips moving",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with one knee up, the knife and rope on the ground beside him, gnawing one hard ship's biscuit",
+    "a": "tapping the biscuit on his knee",
+    "b": "biting it with a grimace"
    },
    "work": {
-    "trade": "survival",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Survival",
+    "pose": "crouched on one knee, the knife in the bandolier and the rope coiled at his hip, reading tracks in the dirt with two fingers",
+    "a": "two fingers touching a track",
+    "b": "his head turned to the right, a narrowed squint"
    }
-  }
+  },
+  "_kit": [
+   "knife",
+   "rope"
+  ]
  },
  "artistry": {
   "_sheet": {
@@ -2222,10 +2795,10 @@
   "gender": "man",
   "skill": "Artistry",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a scarlet bolero jacket with gold embroidery open over his bare chest and abs, a white silk scarf at his throat, tight scarlet trousers with gold trim and a subtle bulge at the crotch, white knee boots with gold buckles",
+  "body": "a slender orc build: lean and long-limbed, a slim toned chest and abs, slim strong arms, a narrow waist, long legs",
+  "face": "smooth pale mint-green orc skin, long glossy black hair worn loose to the shoulders, a beauty mark under one eye, vain half-closed violet eyes with long lashes, two small elegant tusks, a mature handsome face",
+  "details": "gold rings on several fingers",
+  "clothes": "a scarlet bolero jacket with gold embroidery open over his bare chest and abs, a white silk scarf at his throat, tight scarlet trousers with gold trim, a heavy gold-fringed scarlet sash knotted at the hip with its end hanging over the front, full at the front, white knee boots with gold buckles",
   "gear": "a carved lute",
   "colors": [
    [
@@ -2241,32 +2814,39 @@
     "#f6f4ee"
    ]
   ],
-  "persona": "",
+  "persona": "Vain bard",
   "personality": "vain, flamboyant, shameless; every song is about him",
   "expression": "a vain, flirtatious smirk, one eye half-closed",
   "height_cm": 185,
-  "faces": {},
+  "faces": {
+   "neutral": "a vain, flirtatious smirk, one eye half-closed",
+   "happy": "a dazzling, self-adoring smile",
+   "shocked": "cartoonish shock: the eyes turned to white circles, the mouth a theatrical shriek, both hands on his cheeks"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "up on the toe of one boot in a flamboyant twirl, the carved lute held out at arm's length by its neck, the silk scarf whirling and the bolero flaring, a vain, flirtatious smirk at the viewer",
+   "idle": "ankles crossed and hip cocked, the carved lute held at his hip by its neck, the other hand flicking his hair, a vain smirk to the right",
+   "windup": "feet apart, the lute held at his chest, strumming a hard chord, glowing music notes gathering round it",
+   "attack": "standing on the left with his feet apart, slamming a chord on the lute, a burst of glowing music notes and a sound wave flying to the right and ending inside the box",
+   "hurt": "knocked back onto his rear foot, the lute hugged to his chest, a horrified gasp, the bolero torn off his chest, the scarf and a trouser leg torn",
+   "victory": "hip cocked and feet crossed, the lute in one hand, blowing a kiss from the fingertips of the other with a wink",
+   "serious": "feet apart, the lute gripped by its neck like a club and held upright at his side, a cold glare to the right",
+   "leisure": "standing with his hip cocked, the lute slung on his back, one hand on his heart, reading aloud one song sheet about himself, eyes misty",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the ground with his legs folded to one side, the lute in his lap, nibbling one candied fig",
+    "a": "a dainty bite",
+    "b": "a satisfied smirk, sucking his fingertip"
    },
    "work": {
-    "trade": "artistry",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Artistry",
+    "pose": "sitting cross-legged, tuning the lute held on his knee, his ear bent to the strings",
+    "a": "turning one tuning peg",
+    "b": "plucking a string, a satisfied smirk"
    }
-  }
+  },
+  "_kit": [
+   "lute"
+  ]
  },
  "negotiation": {
   "_sheet": {
@@ -2285,9 +2865,9 @@
   "gender": "man",
   "skill": "Negotiation",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a musclegut orc build: massive broad shoulders, thick arms, a broad thick chest, a big round belly under the caftan, thick legs",
+  "face": "dark olive-green orc skin, a long black beard combed straight, a stone-flat face, unblinking heavy-lidded black eyes, two thick tusks, the sable hat low on his brow",
+  "details": "an amber bead on the end of his beard",
   "clothes": "a long closed dark-green wool caftan belted with a wide amber sash over his broad belly, a tall sable fur hat, soft riding boots",
   "gear": "a notched tally stick and a heavy coin purse",
   "colors": [
@@ -2304,32 +2884,41 @@
     "#d89a2a"
    ]
   ],
-  "persona": "",
+  "persona": "Stone-faced haggler",
   "personality": "silent, patient, immovable; amused under the stone face",
   "expression": "a flat, unblinking stare",
   "height_cm": 192,
-  "faces": {},
+  "faces": {
+   "neutral": "a flat, unblinking stare",
+   "happy": "the flat face unchanged but for a tiny twitch of a smile at one corner",
+   "shocked": "frozen: a flat blink, the eyes turned to two dots, a small '...' bubble, the mouth a short line"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "sitting cross-legged on the ground, arms folded, the notched tally stick held upright in one fist, the heavy coin purse in his lap, an utterly flat, unblinking stare at the viewer",
+   "idle": "feet planted wide, arms folded over his chest, the tally stick in one fist, the heavy coin purse hanging from his sash, a flat stare to the right",
+   "windup": "feet apart, the heavy coin purse swung back low on its cord, the tally stick in the other fist, his face flat",
+   "attack": "standing on the left, the heavy coin purse swung on its cord to the right in a wide arc at full reach, a burst of coins ending inside the box, the tally stick in his other fist",
+   "hurt": "knocked back onto his rear foot, the coin purse clutched, his flat face cracked by a twitch, the caftan torn open over his chest, the sash and a sleeve torn, the tally stick still in his fist",
+   "victory": "feet apart, arms folded, eyes closed, one slow smug nod, the tally stick in one fist, the coin purse at his sash",
+   "serious": "feet planted wide, one finger held up at chest height for his one price, the tally stick in the other fist, the coin purse at his sash, an unblinking stare to the right",
+   "leisure": "sitting cross-legged, the tally stick across his knee, the coin purse beside him, turning one carved chess piece in his fingers, chin on his other fist",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged, the tally stick and the coin purse in his lap, cracking one walnut in his fist",
+    "a": "squeezing the walnut, face flat",
+    "b": "the shell cracked open, eating the nut, still flat-faced"
    },
    "work": {
-    "trade": "negotiation",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Negotiation",
+    "pose": "standing with his feet apart, the coin purse at his sash, carving one new notch into the tally stick with a small knife",
+    "a": "the knife set on the stick",
+    "b": "the notch cut, a curl of wood falling"
    }
-  }
+  },
+  "posture": "sitting",
+  "_kit": [
+   "tally stick",
+   "purse"
+  ]
  },
  "leadership": {
   "_sheet": {
@@ -2348,10 +2937,10 @@
   "gender": "man",
   "skill": "Leadership",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a war-red officer's greatcoat with a black fur collar and bronze epaulettes worn open over his bare green chest, an iron gorget, a bone-white sash, tight black leather pants with a subtle bulge at the crotch, iron-shod boots",
+  "body": "a mature orc build: broad heavy shoulders, a big barrel chest, thick strong arms, a solid thick waist, sturdy legs, a grown man in his fifties",
+  "face": "ruddy dark-green orc skin, a mane of grey-streaked black hair swept back, a big bushy grey-streaked beard, warm crinkled brown eyes, two big tusks",
+  "details": "a missing tip on one ear",
+  "clothes": "a war-red officer's greatcoat with a black fur collar and bronze epaulettes worn open over his bare green chest, an iron gorget, a bone-white sash, its heavy knotted end hanging over the front, full at the front, tight black leather pants, iron-shod boots",
   "gear": "a war banner on an iron pole and a raised tankard",
   "colors": [
    [
@@ -2367,32 +2956,39 @@
     "#a8783a"
    ]
   ],
-  "persona": "",
+  "persona": "Jovial war chief",
   "personality": "jovial, warm, loud, generous to a fault",
   "expression": "a big, warm, booming laugh, eyes crinkling",
   "height_cm": 182,
-  "faces": {},
+  "faces": {
+   "happy": "a big, warm, booming laugh, the eyes crinkling",
+   "shocked": "flustered: a startled booming shout, the eyes wide, the cheeks reddening, a big sweat drop"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "stepping forward with the war banner on its iron pole planted upright beside him, its cloth billowing along the panel's height, the tankard raised high in a toast in his other hand, laughing at the viewer",
+   "idle": "feet planted wide, the war banner's iron pole upright in one fist with its butt by his boot, the tankard in the other hand at his hip, a warm laugh to the right",
+   "windup": "feet set wide, the war banner's iron pole angled forward across his body in one fist with its point low toward the right, the tankard in the other, ready to thrust",
+   "attack": "a big lunging thrust of the war banner's iron pole to the right at full reach, the banner cloth snapping, a short burst ending inside the box, the tankard held back in his other hand, foam flying",
+   "hurt": "knocked back onto his rear foot, the war banner held upright, the tankard spilling, a grunt, the greatcoat torn open and its fur collar ripped, the sash and a pant leg torn",
+   "victory": "feet apart, the war banner upright in one fist, the tankard raised to head height in a booming toast, foam slopping",
+   "serious": "feet planted, one fist on the upright war banner's pole, the tankard hooked on his sash, his other arm pointing right, the laugh gone, a hard look",
+   "leisure": "standing with his feet apart, the war banner upright beside him, the tankard hooked on his sash, polishing one small trophy cup on his coat sleeve, a fond smile",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged, the war banner leaning upright against his shoulder, taking a long drink from the tankard",
+    "a": "the tankard tipped up, drinking",
+    "b": "the tankard lowered, foam in his beard, a hearty sigh"
    },
    "work": {
-    "trade": "leadership",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Leadership",
+    "pose": "standing with his feet apart, the tankard hooked on his sash, waving the war banner side to side in both hands to rally the camp",
+    "a": "the banner swung to one side, shouting",
+    "b": "the banner swung back, laughing"
    }
-  }
+  },
+  "_kit": [
+   "banner",
+   "tankard"
+  ]
  },
  "intimidation": {
   "_sheet": {
@@ -2411,10 +3007,10 @@
   "gender": "man",
   "skill": "Intimidation",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a sleeveless black provost's buff coat buttoned to the throat over his massive chest, a blood-red armband, an iron gorget, spiked iron knuckle gauntlets, tight black leather pants with a subtle bulge at the crotch, iron-capped boots",
+  "body": "a towering bara orc build: a massive chest, huge shoulders, thick heavy arms, a thick waist, tree-trunk legs",
+  "face": "very dark green orc skin, a short black buzz cut, a short black beard, deadpan black eyes under a heavy brow, a flattened nose, two large tusks",
+  "details": "rows of small tally notches tattooed on one forearm",
+  "clothes": "a sleeveless black provost's buff coat buttoned to the throat over his massive chest, a blood-red armband, an iron gorget, spiked iron knuckle gauntlets, tight black leather pants under the buff coat's heavy leather skirts, the skirts full at the front, iron-capped boots",
   "gear": "a spiked iron club and a length of chain",
   "colors": [
    [
@@ -2430,32 +3026,40 @@
     "#8a9096"
    ]
   ],
-  "persona": "",
+  "persona": "Grim enforcer",
   "personality": "grim, deadpan, code-bound, only cracks the bones of oath-breakers",
   "expression": "a deadpan, menacing stare",
   "height_cm": 198,
-  "faces": {},
+  "faces": {
+   "neutral": "a deadpan, menacing stare",
+   "happy": "deadpan as ever, the faintest upturn at one corner of the mouth",
+   "shocked": "frozen: deadpan as ever, the eyes a fraction wider, one small sweat drop"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "standing with his feet planted wide, the chain wrapped round one gauntleted fist and pulled taut across his chest, the spiked iron club resting head-down on the ground under his other hand, a deadpan, menacing stare at the viewer",
+   "idle": "feet planted wide, the spiked club hanging head-down from one fist, the chain wrapped round the other forearm, a deadpan stare to the right",
+   "windup": "feet wide, the spiked club drawn back beside his head in one fist, the chain swinging from the other",
+   "attack": "standing on the left, the spiked club smashed down to the right at full reach, the chain lashing out ahead of it, a crack in the ground ending inside the box",
+   "hurt": "knocked back onto his rear foot, the club raised to block, the chain on his forearm, deadpan, the buff coat's buttons burst open over his chest, the armband and a pant leg torn",
+   "victory": "feet apart, the club head-down by his boot, the chain on his forearm, cracking his neck with one hand at the nape, eyes closed, deadpan",
+   "serious": "feet planted wide, slapping the spiked club's handle slowly into his gauntleted palm at chest height, the chain wrapped round his forearm, a deadpan stare to the right",
+   "leisure": "sitting on his heels, the spiked club laid beside him with the chain coiled on it, playing cat's cradle with one loop of string, deadpan",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged, the club laid beside him, the chain on his forearm, eating one boiled egg whole",
+    "a": "the egg popped into his mouth",
+    "b": "chewing, deadpan"
    },
    "work": {
-    "trade": "intimidation",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Intimidation",
+    "pose": "standing with his feet wide, the club tucked under one arm, drawing the chain slowly through his gauntlet with a rattle, staring",
+    "a": "the chain pulled up through his fist",
+    "b": "the chain dropped with a rattle, a deadpan stare"
    }
-  }
+  },
+  "_kit": [
+   "club",
+   "chain"
+  ]
  },
  "lore": {
   "_sheet": {
@@ -2474,9 +3078,9 @@
   "gender": "man",
   "skill": "Lore",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a mature orc build: broad, slightly stooped shoulders, a thick barrel chest, strong thick arms, a solid round waist, sturdy legs, an old man in his sixties",
+  "face": "grey-green orc skin, long white hair under the beaded headband, a long white beard tied in knots, small grumpy eyes over the top of round wire spectacles, bushy white brows, two long yellowed tusks",
+  "details": "a bracelet of knotted cord",
   "clothes": "a long closed felt-and-hide elder's coat embroidered with lineage knots, belted at the waist, a beaded headband, felt boots",
   "gear": "a staff of knotted memory cords",
   "colors": [
@@ -2493,32 +3097,39 @@
     "#6b4a2c"
    ]
   ],
-  "persona": "",
+  "persona": "Grumpy sage",
   "personality": "grumpy, long-winded, proud",
   "expression": "a grumpy, pedantic frown over the top of his spectacles",
   "height_cm": 186,
-  "faces": {},
+  "faces": {
+   "neutral": "a grumpy, pedantic frown over the top of his spectacles",
+   "happy": "a smug, satisfied harrumph of a smile",
+   "shocked": "cartoonish shock: the eyes huge, the spectacles jumping off his nose, the mouth a round O"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "feet apart mid-lecture, the staff of knotted memory cords held upright in one hand with its cords floating and glowing, the other hand raised with one finger up, a pedantic frown at the viewer over his spectacles",
+   "idle": "feet apart, leaning on the knotted cord staff planted upright beside him, the other hand behind his back, a grumpy frown to the right",
+   "windup": "feet set apart, the cord staff swung back at his hip, its knotted cords whipping out behind it",
+   "attack": "standing on the left, the cord staff thrust to the right, its knotted memory cords lashing out to the right like glowing whips and ending inside the box",
+   "hurt": "knocked back onto his rear foot, the staff clutched upright before him, spectacles askew, an indignant grimace, the felt coat ripped open over his chest, the headband and a sleeve torn",
+   "victory": "feet apart, the staff upright in one hand, wagging one finger of the other at chest height mid-lecture, eyes closed, smug",
+   "serious": "feet apart, pushing his spectacles up his nose with one finger, the staff gripped upright in the other hand, a hard glare to the right",
+   "leisure": "sitting on his heels, the staff laid beside him, counting one long string of lineage beads through his fingers, his lips moving",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged, the staff standing upright against his shoulder, dozing off mid-recital",
+    "a": "the mouth open, mumbling names",
+    "b": "the chin dropped, a soft snore bubble"
    },
    "work": {
-    "trade": "lore",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Lore",
+    "pose": "standing with his feet apart, the staff upright beside him, tying one new knot into a loose memory cord held in both hands",
+    "a": "the cord looped round his fingers",
+    "b": "the knot pulled tight, a grumpy nod"
    }
-  }
+  },
+  "_kit": [
+   "staff"
+  ]
  },
  "smithing": {
   "name": "Orc weaponsmith",
@@ -2549,18 +3160,19 @@
   "personality": "proud, stubborn, steady; will not sell a blade until he has watched the buyer fight",
   "expression": "a gruff, steady glower",
   "faces": {
-   "happy": "a rare small satisfied smile under the beard, the tusks showing"
+   "happy": "a rare small satisfied smile under the beard, the tusks showing",
+   "shocked": "indignant: the brows shot up in an indignant bark, a vein mark on his brow, soot puffing off his beard"
   },
   "poses": {
    "splash": "stepping sideways across the panel with his torso twisted, the sledgehammer raised overhead in both hands at the top of a mighty swing, the hammerhead inside the panel, glowering at the viewer",
    "idle": "a wide planted stance, the sledgehammer held head-down at his side in one hand, its head resting on the ground beside his boot, a steady glower to the right",
    "attack": "a huge level swing of the sledgehammer to the right at chest height, his whole torso twisted into it, the hammerhead at full reach",
    "hurt": "staggered back onto his rear foot, the sledgehammer raised upright before him to block, teeth and tusks gritted, the arm-guard straps and the torc cord torn, the rope belt still tied",
-   "victory": "standing with his feet apart, the sledgehammer held head-up at shoulder height in one fist, the other arm flexed, a rare satisfied grin",
+   "victory": "standing with his feet apart, the sledgehammer planted head-down beside his boot under one hand, the other arm flexed at shoulder height, a rare satisfied grin",
    "serious": "feet planted wide, arms folded over his huge chest, the sledgehammer standing upright head-down against his leg, a hard stare to the right",
    "leisure": "standing with his feet apart, the sledgehammer leaning upright against his leg, holding up one finished axe-head to the light and squinting along its edge, a proud half-smile",
    "rest": {
-    "pose": "sitting cross-legged on the ground, drinking from one big leather waterskin",
+    "pose": "sitting cross-legged on the ground, the sledgehammer laid on the ground beside him, drinking from one big leather waterskin",
     "a": "the waterskin tipped up, drinking",
     "b": "the waterskin lowered, wiping his beard with the back of his hand"
    },
@@ -2570,7 +3182,7 @@
     "a": "the hand hammer raised to shoulder height",
     "b": "the hand hammer struck down, a few sparks flying"
    },
-   "windup": "feet set wide, the sledgehammer drawn back low behind his hip in both hands, torso twisted away, ready to swing"
+   "windup": "feet set wide, the sledgehammer angled down behind his hip in both hands, torso twisted away, ready to swing"
   },
   "height_cm": 195,
   "_sheet": {
@@ -2584,7 +3196,10 @@
    "furry": "none",
    "work": "smithing"
   },
-  "_trial": "E-0211 trial spec: keep it, check it against the 2026-11-14 rules"
+  "_trial": "E-0211 trial spec: keep it, check it against the 2026-11-14 rules",
+  "_kit": [
+   "sledgehammer"
+  ]
  },
  "roguery": {
   "_sheet": {
@@ -2603,10 +3218,10 @@
   "gender": "man",
   "skill": "Roguery",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a skintight black oiled sealskin suit for night swims, a dusty-green scarf, a brass-buckled waterproof pouch belt, a subtle bulge at the crotch, soft dusty-green boots, his face uncovered",
+  "body": "a hunk orc build: broad shoulders, a strong swimmer's chest, lean strong arms, a narrow waist, long legs",
+  "face": "slick dark sea-green orc skin, wet slicked-back black hair, a short trimmed beard, cheeky bright green eyes, two tusks, one capped in gold",
+  "details": "a tiny anchor earring",
+  "clothes": "a skintight black oiled sealskin suit for night swims, a dusty-green scarf, a brass-buckled waterproof pouch belt with a heavy oiled-leather flap hanging over the front, full at the front, soft dusty-green boots, his face uncovered",
   "gear": "a hooked dagger and a pair of loaded dice",
   "colors": [
    [
@@ -2622,32 +3237,40 @@
     "#b88a3a"
    ]
   ],
-  "persona": "",
+  "persona": "Charming smuggler",
   "personality": "sly, charming, cheeky, cheats at dice, toasts the guards he just robbed",
   "expression": "a cheeky, charming grin flashing his gold-capped tusk",
   "height_cm": 186,
-  "faces": {},
+  "faces": {
+   "neutral": "a cheeky, charming grin flashing his gold-capped tusk",
+   "shocked": "flustered: a sheepish, guilty grin, both hands half-raised, a big sweat drop"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "a low crouch on bent knees, the hooked dagger in reverse grip laid along his forearm before his face, two loaded dice tumbling off his other palm, a cheeky grin at the viewer flashing his gold tusk",
+   "idle": "on the balls of his feet with his knees soft, the hooked dagger held low in reverse grip, rolling the two dice between the fingers of his other hand, a cheeky grin to the right",
+   "windup": "a low crouch on bent knees, the hooked dagger drawn back at his hip, the two dice tucked in his other fist",
+   "attack": "a darting lunge to the right, the hooked dagger slashing a curved arc at full reach, the arc ending inside the box, the hand with the dice tucked back",
+   "hurt": "knocked back onto his rear foot, the dagger raised, the dice clutched, a startled yelp, the sealskin suit split open across his chest, the scarf and a sleeve torn, the pouch belt still buckled",
+   "victory": "feet apart, the dagger in one hand, showing the two dice on his other palm at chest height, both sixes, a cheeky wink",
+   "serious": "a low crouch, the hooked dagger held forward, the dice clenched in his other fist, the grin gone, eyes narrowed to the right",
+   "leisure": "standing with his feet apart, the dagger tucked in his belt and the dice in his pouch, raising one stolen bottle in a toast to the right, a cheeky grin",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with one knee up, the dagger in his belt, the two dice in his free palm, eating one fried fish on a stick",
+    "a": "a big bite",
+    "b": "chewing, rolling the dice with his thumb"
    },
    "work": {
-    "trade": "roguery",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Roguery",
+    "pose": "kneeling on one knee, the dagger in his belt and the dice in his pouch, wrapping one contraband bottle tight in oilcloth",
+    "a": "the oilcloth folded round the bottle",
+    "b": "the bundle tied off, a cheeky grin"
    }
-  }
+  },
+  "posture": "crouching",
+  "_kit": [
+   "dagger",
+   "dice"
+  ]
  },
  "animal-handling": {
   "_sheet": {
@@ -2666,10 +3289,10 @@
   "gender": "man",
   "skill": "Animal Handling",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a closed straw-yellow smock belted at the waist over his broad chest and round belly, a brown wool shepherd's cloak over his shoulders, snug indigo wool trousers with a subtle bulge at the crotch, brown leather boots",
+  "body": "a huge bear orc build: a broad soft chest and big round belly, massive arms, wide shoulders, heavy legs",
+  "face": "soft olive-green orc skin, shaggy fair-brown hair, a soft full brown beard, shy gentle grey eyes, two small rounded tusks, a gentle grown man's face",
+  "details": "a little carved wooden lamb charm on a cord at his neck",
+  "clothes": "a closed straw-yellow smock belted at the waist over his broad chest and round belly, a brown wool shepherd's cloak over his shoulders, snug indigo wool trousers under the smock's heavy skirt, the skirt full at the front, brown leather boots",
   "gear": "a sling and a lamb tucked under one arm",
   "colors": [
    [
@@ -2685,32 +3308,40 @@
     "#6b4a2c"
    ]
   ],
-  "persona": "",
+  "persona": "Gentle shepherd",
   "personality": "shy, gentle, quiet; remembers every name",
   "expression": "a shy, gentle smile",
   "height_cm": 199,
-  "faces": {},
+  "faces": {
+   "happy": "a shy, gentle smile, the eyes crinkled",
+   "shocked": "flustered: the eyes wide and shiny, a deep flush, a small gasp, the shoulders hunched in"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "down on one knee, the small white lamb hugged against his chest in one arm, the loaded sling hanging from his other hand, a shy, gentle smile at the viewer",
+   "idle": "feet apart, the small white lamb tucked under one arm, the loaded sling hanging from the other hand, a shy smile to the right",
+   "windup": "feet apart, the sling whirling at his side at hip height, the small lamb tucked under his other arm",
+   "attack": "standing on the left, the sling snapped forward to the right, one stone streaking out and ending inside the box, the small lamb tucked under his other arm",
+   "hurt": "knocked back onto his rear foot, curled protectively round the lamb under his arm, the sling in his fist, eyes shut, the smock torn open over his chest, the cloak and a trouser leg torn",
+   "victory": "feet together, holding the lamb up at face height and nuzzling it, the sling hanging from his wrist, a shy, happy smile",
+   "serious": "feet planted wide, the lamb pressed behind his leg at his boot, the loaded sling held taut at his side, a rare hard frown to the right",
+   "leisure": "sitting on his heels, the sling on his wrist, the lamb in his lap, tying one little wooden name tag round its neck, murmuring its name",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with his knees drawn up, the lamb asleep in his lap, the sling on his wrist, eating one wedge of sheep's cheese",
+    "a": "a small bite",
+    "b": "chewing, stroking the lamb's head"
    },
    "work": {
-    "trade": "animal-handling",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Animal handling",
+    "pose": "kneeling on one knee, the sling on his wrist, bottle-feeding the lamb from one small milk bottle",
+    "a": "the bottle tipped to the lamb's mouth",
+    "b": "the bottle lowered, the lamb nuzzling his hand"
    }
-  }
+  },
+  "posture": "kneeling",
+  "_kit": [
+   "sling"
+  ],
+  "_companion": "lamb"
  },
  "doctor": {
   "_sheet": {
@@ -2729,10 +3360,10 @@
   "gender": "man",
   "skill": "Doctor",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "the barber-surgeons' guild uniform: a red-and-white striped sleeveless tabard over a dark linen shirt with the sleeves rolled over thick forearms, a teal sash, dark breeches with a subtle bulge at the crotch, black boots",
+  "body": "a hunk orc build: broad shoulders, a strong chest, thick forearms, a trim waist, sturdy legs",
+  "face": "fresh green orc skin, neatly parted black hair, a sharp curled black moustache, bright proud brown eyes, two tusks",
+  "details": "a small red-and-white barber-pole pin on the tabard",
+  "clothes": "the barber-surgeons' guild uniform: a red-and-white striped sleeveless tabard over a dark linen shirt with the sleeves rolled over thick forearms, a teal sash, heavy dark breeches, full at the front, black boots",
   "gear": "a leather roll of strange self-made instruments unrolled over one forearm",
   "colors": [
    [
@@ -2748,32 +3379,38 @@
     "#2a8a86"
    ]
   ],
-  "persona": "",
+  "persona": "Proud genius",
   "personality": "brilliant, proud, chatty, curious",
   "expression": "a proud, delighted grin",
   "height_cm": 190,
-  "faces": {},
+  "faces": {
+   "happy": "a proud, delighted grin, the moustache curled up",
+   "shocked": "cartoonish shock: spiral eyes, the moustache sprung straight out, a wobbly zigzag mouth"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "one foot crossed behind the other, three gleaming self-made instruments tumbling in an arc between his hands at chest height, the leather instrument roll over one forearm, a proud, delighted grin at the viewer",
+   "idle": "feet apart, the leather instrument roll unrolled over one forearm, one long gleaming lancet of his own design in the other hand, a proud grin to the right",
+   "windup": "feet apart, one long lancet drawn back at his hip, the instrument roll on his other forearm",
+   "attack": "a precise lunge to the right, the long lancet thrust out at full reach, three small gleaming instruments flung ahead and ending inside the box",
+   "hurt": "knocked back onto his rear foot, the instrument roll clutched, an indignant gasp, the tabard and dark shirt ripped open over his chest, a breeches leg torn",
+   "victory": "feet apart, the instrument roll on his forearm, holding up one gleaming instrument at chest height and pointing to it proudly, mouth open mid-explanation",
+   "serious": "feet apart, one slim instrument held up between two fingers at face height, the roll on his other forearm, eyes narrowed to the right",
+   "leisure": "standing with his feet apart, the instrument roll on his forearm, engraving his own name on one new instrument with a tiny stylus, beaming",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged, the instrument roll on the ground beside him, eating one round honey cake",
+    "a": "a big bite",
+    "b": "chewing, talking with his mouth full"
    },
    "work": {
-    "trade": "doctor",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Doctor",
+    "pose": "standing with his feet apart, the instrument roll on the ground beside his boot, stropping a straight razor on a leather strop hooked to his sash",
+    "a": "the razor drawn up the strop",
+    "b": "the razor flipped and drawn down, a proud gleam in his eye"
    }
-  }
+  },
+  "_kit": [
+   "instrument"
+  ]
  },
  "alchemy": {
   "_sheet": {
@@ -2792,10 +3429,10 @@
   "gender": "man",
   "skill": "Alchemy",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
-  "clothes": "a long stained linen alchemist's smock worn open over his bare chest and gut, a leather belt of vials slung under his gut, snug dark trousers with a subtle bulge at the crotch, copper-buckled boots",
+  "body": "a musclegut orc build: big soft-muscled shoulders, thick arms, a broad hairy chest, a big round gut, thick legs",
+  "face": "bright lime-green orc skin, messy black hair with a streak of green brew stain, stubble, happy round brown eyes, two tusks, a green drip on his chin",
+  "details": "a small burn blister on one thumb",
+  "clothes": "a long stained linen alchemist's smock worn open over his bare chest and gut, a leather belt of vials slung under his gut with a short heavy leather apron flap hanging from it, full at the front, snug dark trousers, copper-buckled boots",
   "gear": "a belt of glass vials and a big brass ladle dripping green brew",
   "colors": [
    [
@@ -2811,31 +3448,39 @@
     "#b8683a"
    ]
   ],
-  "persona": "",
+  "persona": "Happy foodie",
   "personality": "happy-go-lucky, hungry, messy, oddly brilliant",
   "expression": "a happy, sloppy grin",
   "height_cm": 190,
-  "faces": {},
+  "faces": {
+   "neutral": "a happy, sloppy grin",
+   "happy": "a blissful, sloppy grin, the eyes squeezed shut",
+   "shocked": "cartoonish shock: cheeks puffed full, the eyes bugging, a spray of green brew from his lips"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "feet wide and leaning back with his gut out, tipping the big brass ladle to his mouth for a taste, green brew dripping, one vial held up in his other hand, a happy, sloppy grin at the viewer",
+   "idle": "feet apart, the big brass ladle held upright in one fist dripping green brew, the other hand on a vial at his belt, a sloppy grin to the right",
+   "windup": "feet apart, the brass ladle drawn back low at his hip full of glowing green brew, one vial in the other hand",
+   "attack": "a big scooping fling of the brass ladle to the right, a splash of glowing green brew flying out and bursting in green smoke inside the box, a vial in his other hand",
+   "hurt": "knocked back onto his rear foot, the ladle raised, vials clinking at his belt, a gasp, the smock torn off his chest, a trouser leg torn, the vial belt still buckled under his gut",
+   "victory": "feet apart, rubbing his belly with one hand, the ladle in the other, a happy sigh, the vials clinking at his belt",
+   "serious": "feet planted, one glowing green vial held up at head height and squinted at, the ladle in his other fist, the grin gone",
+   "leisure": "standing with his feet apart, the ladle tucked in his belt, sniffing one steaming vial with his eyes closed in bliss, like a fine soup",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged, the ladle and one vial on the ground beside him, biting into one huge stacked sandwich",
+    "a": "a huge bite",
+    "b": "chewing, cheeks bulging, a blissful grin"
    },
    "work": {
-    "trade": "alchemy",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Alchemy",
+    "pose": "standing with his feet apart, a vial at his belt, stirring one small bubbling pot at his feet with the brass ladle",
+    "a": "the ladle stirring round",
+    "b": "a taste from the ladle, the eyes popping wide"
    }
-  }
+  },
+  "_kit": [
+   "ladle",
+   "vial"
+  ]
  }
 }
