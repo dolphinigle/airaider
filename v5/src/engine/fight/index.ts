@@ -102,7 +102,7 @@ export function makeFoes(q: Quest, node: number, _rng?: RngState): Foe[] {
   const bossAt = boss ? [...q.id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % count : -1;
   return Array.from({ length: count }, (_, i) => {
     const isBoss = i === bossAt, share = (isBoss ? F.bossShares : 1) / shares, j = bossAt >= 0 && i > bossAt ? i - 1 : i;
-    const hp = Math.round(row.foeHp * g * share * F.foeHpScale), timer = isBoss ? F.bossTimer : F.foeTimer; // D-0561 item 7: the scales
+    const hp = Math.round(row.foeHp * g * share * F.foeHpScale * (boss ? F.bossFightHp : 1)), timer = isBoss ? F.bossTimer : F.foeTimer; // D-0561 item 7: the scales
     const base = plain[j] ?? '', same = plain.filter(x => x === base).length; // a name used twice is numbered: Ghoul 1, Ghoul 2
     const name = isBoss ? q.bossName || 'Boss' : same > 1 ? `${base} ${plain.slice(0, j + 1).filter(x => x === base).length}` : base;
     return { id: `f${node}-${i}`, name, hp, maxHp: hp, hit: Math.round(row.foeDps * g * share * timer * F.foeHitScale * 10) / 10, timer, boss: isBoss };

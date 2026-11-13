@@ -586,6 +586,10 @@ export const P = {
     // damage a fight but the quick bench ran easier than main with Spirit's heals: medium board odds 93% against main's 75% in weeks
     // 41-80, quest gold 911 against 459 a week in 31-60; at 2.2 a little harder than main: medium 74%, 21 / 18 rungs against 24 / 26)
     foeHpScale: 0.55, foeHitScale: 2,
+    // the coordinator's ruling on E-0207 (D-0556 item 8: a boss fight about 30 s): every foe's HP in a boss fight × this (the boss
+    // fight's totals otherwise equal a normal fight's, so it ran 20 to 25 s); its hits stay (the build ran richer than main). E-0207
+    // follow-up: auto-played boss fights 29.9 s mean (no Spirit 24.8, one Spirit 34.1), the 45 s boss clock reached by 2% without Spirit
+    bossFightHp: 1.4,
     attrHp: 0.01,            // D-0298 sketch: CON 1% HP a point from 10 (D-0556 item 5: STR's fight-wide damage and DEX's cooldown bonus are cut)
     // D-0556 item 1, D-0561 item 1: the class rows (the toy docs/mocks/combat-overhaul/core.js CLS): cooldown s, %/s of the merc's
     // base damage (the level table's mercDps), and the class rule's fields: tough (damage taken cut), sure (never dodged: Evasive

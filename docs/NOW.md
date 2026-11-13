@@ -75,7 +75,7 @@ Designer rulings on the tile design (verbatim): "tile unlock cost and worker unl
 
 **IDEA, do NOT implement yet (verbatim):** "IDEA (dont implement yet): some event should involve certain mercs. ALSO when generating comments / dialogues from mercs for end of week, should also generate merc commenting on the event in the same and put the comment at the start of week screen". So, later: (1) some events name and involve particular mercs; (2) the end-of-week comment generation (the AI call that already writes the Reward/Report lines) also writes one merc's comment on the coming week's event in the same call, and the start-of-week event card shows it. Flavor only (D-0467). Not scheduled; to design with Fable when picked up.
 
-**Combat readability proposal (2026-11-11, waiting on the designer):** [design/combat-readability-proposal-2026-11-11.md](design/combat-readability-proposal-2026-11-11.md): the designer asked for a Loop Hero-style fix ("completely unreadable, animations etc are too short"); Fable's 8 changes, do-first set (beat queue and slower default, pause/step/skip-fight, lunge and name plate, number clutter) and target fight lengths. Not built until the designer says go.
+**Combat readability proposal (2026-11-11, waiting on the designer):** `design/combat-readability-proposal-2026-11-11.md` (removed; D-0556 item 8 replaces it): the designer asked for a Loop Hero-style fix ("completely unreadable, animations etc are too short"); Fable's 8 changes, do-first set (beat queue and slower default, pause/step/skip-fight, lunge and name plate, number clutter) and target fight lengths. Not built until the designer says go.
 
 ## Shelved questions and requests (do after the current work; recorded 2026-11-12)
 

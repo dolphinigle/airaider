@@ -77,9 +77,33 @@ The estimate against the sim (`--fit`, sim ÷ estimate): squad 1 [1.07, 1.11], s
 
 Earlier rounds of the bench: foe hits 1.82 ran easy (medium board odds 93% in weeks 41-80, quest gold 911 a week in 31-60, rungs 31 / 28 at 60); 2.2 ran a little hard (medium 74%, rungs 21 / 18). At 2.0 the cards read a little harder than main's but the auto-player takes more hard quests and wins them, so quest gold runs higher (688 against 459 a week in 31-60) and the ladder a few rungs ahead; deaths about even on 2 x 60, 3 against 0 on the 120-week seed.
 
+## Follow-up: the boss number (the coordinator's ruling)
+
+The coordinator ruled a third number: every foe's HP in a boss fight × 1.4 (`P.fight.bossFightHp`), hits unchanged (the build ran richer than main, and the pressure principle wants the harder boss); the boss clock stays 45 s unless over 5% of no-Spirit boss fights reach it.
+
+- Auto-played games (`games.ts`, seeds 1-2 x 60): boss fights 29.9 s mean (no Spirit 24.8 s, one Spirit 34.1 s), the clock reached by 2% of no-Spirit boss fights (19% with one Spirit); normal fights 18.2 s mean (no Spirit 15.0 s, 0% at the clock; one Spirit 21.0 s, 3%). One Spirit gives back 20% of the damage taken in boss fights, 21% in normal ones. Quests won: easy 94%, medium 93%, hard 89%. So the boss clock stays at 45 s.
+- `balance.ts` medium quests at the squad's level: boss fights 25 to 32 s at L5, 35 to 42 s at L12 (bare 2★ mercs with no mods; the later rows run ahead of skill level).
+- Quick bench against main, final:
+
+| | main (2a8a89a0) | final (boss HP × 1.4, hits 2.0) |
+|---|---|---|
+| seeds 1-2 x 60: first rung | wk 2, wk 2 | wk 5, wk 2 |
+| rungs at week 60 | 24, 26 | 23, 16 |
+| quests taken, win (easy / medium / hard) | 36 100%, 52 90%, 29 90% | 31 94%, 68 93%, 19 89% |
+| board odds wk 41-80 (easy / medium / hard) | 93 / 75 / 38% | 93 / 75 / 27% |
+| quest gold a week, wk 31-60 | 459 | 490 (+7%) |
+| deaths | 2 | 1 |
+| seed 1 x 120: rungs at 120 | 36 | 38 (+6%) |
+| quests taken, win | 65 98%, 45 93%, 5 100% | 38 95%, 55 95%, 25 84% |
+| quest gold a week, wk 31-60 / 91-120 | 459 / 507 | 626 / 950 |
+| deaths | 0 | 1 |
+| pass lines, stalls | all pass, no stall | all pass, no stall |
+
+Deaths per 100 weeks 0.8 on both runs (main 1.7 and 0). Not raised to 2.1: quest gold and rungs sit inside 15% of main on the coordinator's line (the 2 x 60 gold, the rungs at 120). Missed: the first rung lands in week 5 on seed 1 (line: by week 4); seed 2 drops to 16 rungs at 60 (40% of its mercs Morale-walled).
+
 ## Verdict
 
-One round lands D-0561's lines but one: one-class squads within 9 (L5) and 10 (L12) points, each trait's class visibly ahead (Magic on Swarm 58 against 27, Ranged on Evasive 48 against 23, Thorns cutting Melee 51 to 15), normal fights 18 to 21 s in played games with 2% of no-Spirit fights at the clock, one healer giving back about a quarter of the damage taken. Boss fights run 20 to 25 s, short of 25 to 35: a boss fight's foe totals equal a normal fight's and D-0561 item 7 allows two foe-table numbers only; a boss fight HP factor of about 1.4 would reach it (a question for the coordinator). The foes' damage needed 2.0 (not 1 ÷ 0.55 = 1.82) to keep the quick bench near main, because Spirit's heals and the shorter fights made the same damage easier to carry.
+One round lands D-0561's lines but one: one-class squads within 9 (L5) and 10 (L12) points, each trait's class visibly ahead (Magic on Swarm 58 against 27, Ranged on Evasive 48 against 23, Thorns cutting Melee 51 to 15), normal fights 18 to 21 s in played games with 2% of no-Spirit fights at the clock, one healer giving back about a quarter of the damage taken. Boss fights ran 20 to 25 s at first (a boss fight's foe totals equal a normal fight's); the coordinator's third number, boss-fight HP × 1.4, brings them to about 30 s and the economy back to within 7% of main (follow-up above). The foes' damage needed 2.0 (not 1 ÷ 0.55 = 1.82) to keep the quick bench near main, because Spirit's heals and the shorter fights made the same damage easier to carry.
 
 ## Next
 

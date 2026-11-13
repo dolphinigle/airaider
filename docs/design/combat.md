@@ -148,7 +148,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 | Unknown | the engine deals about 3 balanced pairs or none; the AI picks one | |
 
 - **Immune is rare:** on some hard quests the family's Resist becomes Immune (D-0310).
-- **Numbers come from the quest level's table:** HP, hit size and timer, the same for every foe in a fight (D-0297, D-0315), × the two foe scales of D-0561 item 7 (HP 0.55, hits 2.0; E-0207).
+- **Numbers come from the quest level's table:** HP, hit size and timer, the same for every foe in a fight (D-0297, D-0315), × the two foe scales of D-0561 item 7 (HP 0.55, hits 2.0; E-0207). **A boss fight's foes have × 1.4 HP** (the coordinator's ruling on E-0207, for D-0556 item 8's "a boss about 30 s"; their hits stay), so boss fights run about 30 s.
 - **Looks:** one normal and one boss sprite sheet per family; AI-named foes wear their family's sprite (D-0310). Detail: [ui-ai.md](ui-ai.md).
 
 ## The ramp with quest level
@@ -199,7 +199,7 @@ The engine's events carry everything the stage draws, so no UI reads the engine 
 
 ## Core gaps
 
-- **Boss fights run about as long as normal ones** (E-0207: auto-played games 20 to 25 s mean against D-0556's "a boss about 30 s"): the boss fight's foe totals equal a normal fight's, and D-0561 item 7 allows two foe-table numbers only. A third number (a boss fight's HP factor, about 1.4) would reach it; put to the coordinator.
+None.
 
 ## Build checklist
 
@@ -219,7 +219,7 @@ The engine's events carry everything the stage draws, so no UI reads the engine 
 14. Weak, Resistant and Immune come from the quest's family table; Unknown takes a pair from a deal (D-0310).
 15. Thorns hurts a touching attacker on every touching hit, except a Warded one (D-0294, D-0556).
 16. Regenerating foes heal over time, and none heals under a no-heal effect (D-0294, D-0315).
-17. Every normal foe in a fight shares HP, hit and timer from the quest level's table × the foe scales; the boss has bigger ones (D-0297, D-0561 item 7).
+17. Every normal foe in a fight shares HP, hit and timer from the quest level's table × the foe scales; a boss fight's foes have × 1.4 HP; the boss has bigger ones (D-0297, D-0561 item 7, E-0207).
 18. Each foe's first attack comes at a random offset, then on its timer (D-0315).
 19. A merc at 0 HP leaves the fight, gains 1 injury, and starts the next fight at 1 HP plus the heal after the fight (D-0305, D-0324).
 20. HP carries between a quest's fights, plus 15% of max HP after each won fight, and is full again at the base (D-0293, D-0305, D-0324).
