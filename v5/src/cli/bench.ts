@@ -2,7 +2,7 @@
 // the progress metrics. `npm run -s cli -- bench --seeds 4 --weeks 120 [--set quest.goodsDiscount=0.4,base.wpToGold=8]`.
 // Reads the engine's history lines (one per week) plus what it sees between steps (gold in and out, the goal at End week).
 
-import { FOOD_GOODS, P, RATION_GOOD, boostPct, boostTotals, choices, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
+import { FOOD_GOODS, P, RATION_GOOD, boostPct, boostTotals, tileTotals, choices, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { BUILDINGS, GOODS } from '../engine/data';
 import { squadLevel } from '../engine/quest/board';
@@ -71,6 +71,9 @@ interface WeekSeen {
   placed: number;
   pens: PensSeen;          // D-0428, BT-011: the pens so far (cumulative): skill XP trained at the Pit, captives sold, sold to a Captive buyer, upgraded, gold
   rungs: number;           // D-0367: Prestige ladder rungs paid so far (BT-011: the ignoring player must still reach each, later)
+  tileGold: number;        // D-0549: gold spent on tiles so far (cumulative); unusedWp, rawWp: the production buildings' work this week no tile took, and their workers' work
+  unusedWp: number;
+  rawWp: number;
   boosts: number;          // D-0453: output boost copies bought so far (cumulative) and the gold they cost (the gold sink)
   boostGold: number;
   starUps: number;         // D-0474 (BT-012): Skill Star-ups bought so far (cumulative) and the gold they cost
@@ -286,7 +289,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const starters = units.starters.filter(id => s.roster.mercs.some(m => m.id === id)).length;
       const unmet: Record<string, number> = {};
       for (const m of s.roster.mercs) for (const n of m.unmet ?? []) unmet[n] = (unmet[n] ?? 0) + 1;
-      seen.push({ hands, needHands, hungry, unmet, starters, atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, forge: forges, forged, forgeGold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      const tp = Object.values(s.base.wp).map(w => w.tiles).filter(x => !!x);
+      seen.push({ tileGold: tileTotals(s).gold, unusedWp: tp.reduce((a, x) => a + x!.unused, 0), rawWp: tp.reduce((a, x) => a + x!.raw, 0), hands, needHands, hungry, unmet, starters, atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, forge: forges, forged, forgeGold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
       checks = []; passed = 0; odds = {}; world = null; forges = [];
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
@@ -566,13 +570,15 @@ function pressureTable(runs: SeedRun[], weeks: number): string {
 /** D-0521 (E-0177): `--dump file.json` writes each seed's weeks in short (the board's odds, the world level, the quest taken, its pay, rungs) and the weeks of its deaths, for an experiment's own summary script.
  *  D-0524 (E-0180): and the tuning targets' inputs: at the Morale gate (at), fighters Morale-walled (fw), Job hands and need-chain hands (h, nh),
  *  hungry mercs (hu), wages (wg), gold at the week's end (gold), the goal (gl: 0 none, 1 met, 2 short not of gold, 3 short of gold), starters alive (st), mercs (m).
- *  D-0546 (E-0194): the mercs carrying each unmet-need penalty (un), and the weeks of the Food and Drink leaves (left). */
+ *  D-0546 (E-0194): the mercs carrying each unmet-need penalty (un), and the weeks of the Food and Drink leaves (left).
+ *  D-0549: gold spent at home (sp), tile and boost gold so far (tg, bg), the production work no tile took and the workers' (uw, rw), the gold wall's depth (gg). */
 function dumpRuns(runs: SeedRun[], file: string): void {
   writeFileSync(file, JSON.stringify(runs.map(r => ({
     seed: r.seed, deaths: r.final.roster.fallen.filter(f => f.cause === 'injury').map(f => f.week), left: r.final.roster.fallen.filter(f => f.cause === 'hunger' || f.cause === 'thirst').map(f => f.week),
     weeks: r.weeks.map(w => ({ w: w.week, o: Object.fromEntries(Object.entries(w.odds).map(([d, x]) => [d, x!.win])), q: w.log.quest?.difficulty ?? null, out: w.log.quest?.outcome ?? null, g: w.gold.quest, r: w.rungs, med: w.world?.med ?? null, band: w.world?.band ?? null,
       at: Math.round(w.atGate * 1000) / 1000, fw: Math.round(w.fightersWalled * 1000) / 1000, h: w.hands, nh: w.needHands, hu: w.hungry, wg: w.log.wages, gold: w.log.gold,
-      gl: !w.goal ? 0 : !w.goal.short.length ? 1 : w.goal.short.includes('gold') ? 3 : 2, st: w.starters, m: w.log.mercs, un: w.unmet })),
+      gl: !w.goal ? 0 : !w.goal.short.length ? 1 : w.goal.short.includes('gold') ? 3 : 2, st: w.starters, m: w.log.mercs, un: w.unmet,
+      sp: w.goldSpent, tg: w.tileGold, bg: w.boostGold, uw: Math.round(w.unusedWp * 100) / 100, rw: Math.round(w.rawWp * 100) / 100, gg: w.goal?.goldGap ?? null })),
   }))));
 }
 

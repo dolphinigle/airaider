@@ -110,7 +110,7 @@ All sketches; the decision named is the one each number serves.
 | Source | Prestige held |
 |---|---|
 | ~~Each building standing~~ | 0: removed (D-0363, BT-001; was 3) |
-| Each upgrade owned that holds Prestige (each capped slot copy, room and cell; not an unlimited Job's slot, D-0455, nor an output boost, D-0453) | 1 |
+| Each upgrade owned that holds Prestige (each capped slot copy, room and cell; not an unlimited Job's slot, D-0455, nor a boost, D-0549: its entry holds Prestige and adds none) | 1 |
 | Each relic placed | its star (1–5) |
 | A **staffed** Prestige building | 13 × its tier + 26 × Σ worker W × (1 + building mods) ÷ the Job's max slots (BT-001, E-0101: was 10 and 20, the offset for the removed blanket 3) |
 | Unique bonus (not walked) | 20% × the building's max × x ÷ (x + k), k = the stat around week 120 |
@@ -125,7 +125,8 @@ The Prestige ladder (D-0366, D-0367, E-0101): rung k at 30 + 11k + 0.5k² held, 
 | Tier step to T2 / T3 / T4 | 3 / 6 / 10 |
 | Any other node at T1 / T2 / T3 / T4 (yield, toggle, special, effectiveness) | 1 / 2 / 4 / 6 |
 | Job slot | 1 + copies already bought; an unlimited Job's slot 0 (D-0455, built: unlimited upgrades cost no Prestige) |
-| Output boost | 0, always (D-0453, built) |
+| Boost (a good's +5% Effectiveness at a building) | 5 × 1.25 a copy, held (D-0549, built; placeholder) |
+| Auto tiles research | 0: gold only, 150 g (D-0549, built; placeholder) |
 | Room or cell | 1 + copies bought past the start |
 | Relic-slot node | 3 |
 
@@ -141,19 +142,28 @@ The Prestige ladder (D-0366, D-0367, E-0101): rung k at 30 + 11k + 0.5k² held, 
 From T2 up the goods are 0.6–0.75 × E-0038's (E-0039 round 2: goods walled 50–80% of blocked weeks while gold piled to 7k–27k; raising gold as well made gold the wall). Round 7 cut tier 2's wood a further quarter (4 / 4 / 2 / 1.5 → 3 / 3 / 1.5 / 1; playtest 5: wood the wall all game while gold piled); moving that wood into gold instead made gold the wall in 53–84% of blocked weeks.
 
 - A building's node tier for Build is its intro tier: the tier of its starting good (Smithy 3, magic workshops 4); need, Prestige and quest buildings 1 (the Market too, since E-0043 round 8b: the early bridge from gold to goods; E-0042: tier-1 wood walled weeks 5–13 while 472 g sat idle until the Market), captive buildings, Training Ground, Training Pit and Colosseum 2.
-- **Materials pay one rung below:** a tier-N cost is paid in the ladder's tier N−1 materials (T1 and T2 in wood; T3 in planks or stone; T4 in iron or clay). Each further slot copy +50%, room or cell copy +25%.
+- **Materials pay one rung below:** a tier-N cost is paid in the ladder's tier N−1 materials (T1 and T2 in wood; T3 in planks or stone; T4 in iron or clay). Each further worker slot copy ×1.5 (compounding, D-0549), room or cell copy +25%. A production tile 20 g × 1.25 a tile bought (D-0549, placeholders).
 - **Seed** for a raw gatherable's yield: 3 units of the good (Market price if not in stock).
 
-### Output boosts (D-0453, accepted, built; every number a placeholder for the balancer)
+### Boosts (D-0453, amended by D-0549: the end-game sink; built; every number a placeholder for the balancer)
 
 | | Value |
 |---|---|
-| Output per copy | +20% of that good's base output at that building: factor 1 + 0.2 × copies^p, p 1 (additive; p under 1 is diminishing, the balancer's) |
-| First copy | 80 / 160 / 320 / 640 g by the good's tier T1–T4 (the E-0122 mock's) |
-| Each next copy | × 1.25 |
-| Prestige, goods | none; no cap |
+| Per copy | +5% Effectiveness for that good's tiles at that building (added to the building's Effectiveness for that good) |
+| Gold | 400 g, × 1.5 a copy |
+| Prestige | ◆5, × 1.25 a copy, held (an entry: a shortfall dims the newest boost) |
+| Goods | none; no cap |
 
-BT-008's band: the next copy about 4 to 8 weeks of that tier's surplus, no steep exponential. The auto-player buys one only from gold its goal does not need, the fastest payback first (at last week's making, within 30 weeks); the bench prints copies, gold and each good's end factor. Open for the balancer: percent, growth, diminishing or not, production inflation against the need baskets and the Prestige ladder (D-0453 item 5).
+The auto-player buys one only from gold its goal does not need and Prestige to spare, the fastest payback first (at last week's tile plan, within 30 weeks); the bench prints copies and gold. Open for the balancer: percent, both growths, the payback habit.
+
+### Production tiles (D-0549, built; placeholders for the balancer)
+
+| | Value |
+|---|---|
+| Tiles when built | 3 |
+| A bought tile | 20 g × 1.25 a tile bought (gold only) |
+| Worker slot copy | its price × 1.5 a copy (compounding; was +50% a copy) |
+| Auto tiles research | 150 g, no Prestige; open once a gatherer or workshop reaches its second step |
 
 ### Housing (D-0300, D-0318)
 
