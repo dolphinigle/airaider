@@ -7,14 +7,14 @@
 - `polearm` (Wolfkin sellsword halberdier): standing tall with his feet apart, the halberd planted upright in one paw with the toll purse swinging from its shaft, the other paw held out palm-up toward the viewer, demanding payment with a cold smile
 - `weapon-and-shield` (Wolfkin guardian): braced on wide-planted feet, the round shield thrust out to the side on one arm, the bearded war axe cocked back behind it in the other paw, his grim stare on the viewer
 - `dual-wield` (Wolfkin ronin): crouched low in a drawing stance with one knee bent forward, the katana a paw's width out of its sheath at his sash, the wakizashi sheathed beside it, cold eyes on the viewer
-- `single-weapon` (Wolfkin cavalier): one paw pressed over his heart on the silver chain, chest out and feet apart, the cavalry sabre held point-down at his side, the velvet cape swept back, a noble half-smile at the viewer
+- `single-weapon` (Wolfkin cavalier): standing tall and side-on with his heels together, the cavalry sabre laid flat across both upturned paws before his chest as if presenting it to his liege, the velvet cape swept back, chin raised, a noble half-smile at the viewer
 - `unarmed` (Wolfkin brawler): leaping sideways across the panel with one knee driven up in a flying knee, both spiked fists cocked by his chest, the turquoise sash flying, a sneering toothy grin at the viewer
 - `natural-weapons` (Wolfkin ravager): feet planted wide and chest out, head thrown back in a blood-howl, both clawed paws curled at his sides, the wolf-tail kilt swaying, his face turned to the viewer
 - `unorthodox-melee` (Wolfkin meteor-hammer performer): up on one foot mid-twirl, the other knee lifted, the meteor hammer's spiked ball swinging in a wide circle round his body on its long chain, beaming at the viewer
 - `bow` (Wolfkin longbowman): weight on one leg, arms folded across his furry chest, the recurve longbow held upright in the crook of one arm, one brow cocked, a focused squint with a dry half-smile at the viewer
 - `crossbow` (Wolfkin gatehouse sergeant): standing square with his feet apart, the heavy windlass crossbow held butt-down beside his right boot, the other paw raising the brass lantern from his belt to head height to peer at the viewer, a stern narrowed stare
 - `throwing` (Wolfkin axe slinger): striding in from the side with his chest out, both arms flung wide with a throwing axe in each fist, the sand-colored sash swinging, a cocky lopsided grin at the viewer as if to a drumroll
-- `firearm` (Wolfkin grenadier): feet apart, the long flintlock musket stood butt-down at his side in one paw, the other paw holding a grenado up to the pipe in his fangs to light its fuse, grinning at the viewer
+- `firearm` (Wolfkin grenadier): a big overhand lob on a striding front foot, the lit grenado flying off his raised paw trailing fuse sparks, the long flintlock musket low in his other paw, a cocky fanged grin round the pipe at the viewer
 - `unorthodox-ranged` (Wolfkin harpoon whaler): front foot forward in a throwing stance, the barbed harpoon cocked back high behind his head in one paw, the rope looped round his other forearm, a broad grin at the viewer
 - `fire-magic` (Wolfkin pyromancer): leaning back on one heel, tossing a fireball up from one paw, the brass-capped staff laid behind his neck with his other wrist hooked over it, a cocky fang-baring grin at the viewer
 - `frost-magic` (Wolfkin frost mage): floating a paw's width off the ground with his legs crossed, the frost-rimed tome open in his lap, frost swirling round him, his face turned to the viewer in an annoyed scowl, cheeks faintly flushed
@@ -28,16 +28,16 @@
 - `spirit-nature` (Wolfkin moon-spirit shaman): kneeling on one knee between the two ghostly blue spirit wolves, a big paw on each wolf's head, the feathered staff leaning against his shoulder, a calm gentle smile at the viewer
 - `faith` (Wolfkin vigil knight): down on one knee, the heavy longsword planted point-down before him under one paw, the battered hymnal held open in the other, singing, candlelight flaring holy round him, earnest eyes on the viewer
 - `draconic` (Wolfkin dragonfire mercenary): a side stance with his feet planted apart, breathing a roaring plume of dragon fire to the side in the shape of a dragon's head, the curved war-sword held low behind him, his eyes sliding to the viewer
-- `animal-companion` (Wolfkin beastmaster): crouching low beside his wolverine with one paw on its back, the staff planted upright in the other, glancing shyly up at the viewer
+- `animal-companion` (Wolfkin beastmaster): standing on heavy feet set apart, the knee-high brown wolverine draped across his broad shoulders like a stole, one big paw scratching its chin, the gnarled staff upright in the other, a shy glance at the viewer
 - `unorthodox-spirit` (Wolfkin mask-staff shaman): standing with his feet apart, leaning on the tall mask staff planted beside him, the other paw cupped by his muzzle as if whispering to one mask, ghostly faces spilling out round him, a crooked grin at the viewer
 - `nature` (Wolfkin druid): weight on one leg, one paw raised with a finger up mid-lecture, the gardening sickle in the other paw, herbs swirling up out of the satchel at his hip, a slow kind smile at the viewer
 - `athletics` (Wolfkin river hauler): leaning hard to the side across the panel on braced feet, hauling the towing rope hand over hand with it wrapped round one forearm, the iron boat hook slung on his back, scowling at the viewer
-- `mining` (Wolfkin mine foreman): feet apart, the heavy pickaxe planted head-down before him with both paws stacked on the end of its handle, the brass lantern hanging from the handle, a warm worried smile at the viewer
+- `mining` (Wolfkin mine foreman): feet apart, the heavy pickaxe propped on one shoulder at a diagonal with the brass lantern hanging from its head, his other paw counting off his crew on thick fingers, ears drooped, a warm, slightly worried smile at the viewer
 - `cooking` (Wolfkin smoke-pit butcher): weight on one hip, the heavy cleaver spinning in the air above his open paw, the smoking rack of ribs held up in his other paw like a trophy, a smoky fanged smirk at the viewer
 - `crafting` (Wolfkin woodcarver): crouched on his heels, squinting one eye along the long chisel held up before his face, the heavy wooden mallet resting on his knee, a critical frown at the viewer
-- `tailoring` (Wolfkin couturier): a showy flex, one arm curled up at head height, the silver shears held point-down in the other paw, his furry chest puffed out, his weight on one boot, a smug flirtatious smirk at the viewer
+- `tailoring` (Wolfkin couturier): one boot crossed over the other, leaning back, one paw smoothing his pompadour, the silver shears held open beside his face to frame his own smirk, the glossy tail swishing, one brow raised at the viewer
 - `survival` (Wolfkin wilderness scout): squatting low on his heels, forearms on his knees, the long hunting knife hanging loose from one paw, the coil of snare rope at his hip, a wary sidelong squint at the viewer
-- `artistry` (Wolfkin sword dancer): mid-spin on the ball of one bare paw, the other leg lifted, both ribboned swords swept out wide at his sides, the ribbons and his ponytail trailing, winking at the viewer
+- `artistry` (Wolfkin sword dancer): a deep dancer's lunge across the panel on bare paws, one ribboned sword raised overhead and the other swept low behind him, the ribbons streaming in two arcs, the gold ankle bells jingling, a flirtatious wink at the viewer
 - `negotiation` (Wolfkin horse-fair dealer): feet apart, one paw pressed to his heart, the other raised palm-out at shoulder height as if swearing on his mother, the ledger under his arm, the bridle hanging from his wrist, a winning smile at the viewer
 - `leadership` (Wolfkin captain): standing still with his feet apart, the longsword planted point-down before him under both stacked gauntlets, the banner pole leaning in the crook of his arm, the cape blowing, a grave gaze at the viewer
 - `intimidation` (Wolfkin warlord): looming with one boot planted forward, the spiked iron club raised upright beside his head in one paw, the other fist thumping his war-painted chest, the cloak flaring, a fanged roar at the viewer
@@ -74,27 +74,27 @@
 - `fae` (Wolfkin wild-hunt rider): feet apart, facing right, the spear of glamour light upright in his right paw, the silver horn at his hip on its baldric, two knee-high spectral hounds standing at his heels facing right
 - `holy` (Wolfkin sun paladin): feet apart, facing right, the great tower shield upright on his left arm glowing with holy light, the short mace held in his right paw at the hip, a warm smile
 - `spirit-nature` (Wolfkin moon-spirit shaman): feet apart, facing right, the feathered staff upright in his right paw, the two knee-high ghostly blue spirit wolves sitting at his boots facing right, a calm smile
-- `faith` (Wolfkin vigil knight): feet apart, facing right, the heavy longsword held point-down in his right paw, the battered hymnal open in his left paw at chest height, singing under his breath
+- `faith` (Wolfkin vigil knight): a chorister's stance, heels together, chest out, the longsword point-down in his right paw, the battered hymnal open in his left paw at chest height, singing to the right
 - `draconic` (Wolfkin dragonfire mercenary): feet apart, facing right, the curved war-sword held low at his right side, the left paw hooked in his belt, smoke trailing from his jaws, a cold smug smirk
 - `animal-companion` (Wolfkin beastmaster): a heavy stance with his feet apart, the staff held upright in one paw beside him, the knee-high wolverine crouched snarling in front of his boots, facing right
 - `unorthodox-spirit` (Wolfkin mask-staff shaman): feet apart, facing right, the tall mask staff planted upright beside his right boot and held at shoulder height, his left thumb hooked in his belt, an easy crooked grin
-- `nature` (Wolfkin druid): feet apart, facing right, the gardening sickle held in his right paw at his hip, the left paw resting on the herb satchel, a slow kind smile
-- `athletics` (Wolfkin river hauler): feet apart, facing right, the iron boat hook held upright like a staff in his right paw, the coiled towing rope over his left forearm, a gruff scowl
+- `nature` (Wolfkin druid): belly forward, weight on one leg, the sickle point-down in his right paw at his hip, the left paw raised palm-up as if explaining, the herb satchel at his side, a kind smile right
+- `athletics` (Wolfkin river hauler): feet planted wide, chest puffed out, the iron boat hook upright before him in his right paw, butt by his toes, the towing rope coiled over his left forearm, a gruff scowl right
 - `mining` (Wolfkin mine foreman): feet apart, the heavy pickaxe held upright at his right side, his left paw scratching the back of his neck under the helmet, the brass lantern on his belt, a worried smile to the right
-- `cooking` (Wolfkin smoke-pit butcher): feet apart, facing right, the heavy cleaver held in his right paw at his hip, the smoking rack of ribs in his left paw at his side, a fanged smirk
-- `crafting` (Wolfkin woodcarver): feet apart, facing right, the heavy wooden mallet in his right paw and the long chisel in his left, both held ready at his hips, a stern frown
+- `cooking` (Wolfkin smoke-pit butcher): a rowdy wide stance, leaning back on his heels, the cleaver held flat against his right thigh, the smoking rack of ribs hoisted at chest height in his left paw, a fanged smirk right
+- `crafting` (Wolfkin woodcarver): stiff with his heels together, shoulders squared, the wooden mallet held head-up at his chest in his right paw, the long chisel pointed down in his left by his thigh, a stern frown
 - `tailoring` (Wolfkin couturier): feet apart, hip cocked, the silver shears twirled round one finger by a handle at hip height, the other paw smoothing his cravat, a smug look to the right
 - `survival` (Wolfkin wilderness scout): feet apart, the long hunting knife held point-down along his thigh in a plain grip, the other paw resting on the coil of snare rope slung across his chest, a wary squint to the right
 - `artistry` (Wolfkin sword dancer): up on the ball of one bare paw, facing right, both ribboned swords crossed low at his hips, the ribbons fluttering, a sly grin
 - `negotiation` (Wolfkin horse-fair dealer): feet apart, the bridle's reins draped over one shoulder with the silver bit at his chest, the ledger held in his paw at his hip, a warm winning smile to the right
 - `leadership` (Wolfkin captain): feet apart, facing right, the banner pole planted upright beside his right boot in his right gauntlet, the left gauntlet on the sheathed longsword's hilt at his hip, grave
-- `intimidation` (Wolfkin warlord): feet apart, facing right, the spiked iron club hanging head-down from his right paw, swinging lightly by his knee, the left fist clenched, a menacing glare
-- `lore` (Wolfkin scholar): feet apart, facing right, the leather scroll case hugged under his left arm, the rolled map held in his right paw like a baton, an earnest determined look
+- `intimidation` (Wolfkin warlord): a slow menacing lean forward, head low, shoulders hunched, the spiked club hanging head-down from his right paw by his knee, the left fist clenched, a glare to the right
+- `lore` (Wolfkin scholar): up on his toes, leaning forward eagerly, the scroll case under his left arm, the rolled map held up like a pointer at shoulder height in his right paw, an earnest look right
 - `smithing` (Wolfkin bladesmith): feet apart, facing right, the long tongs in his right gloved paw holding the glowing blade upright beside him, steam curling off it, the left fist on his hip, a grumpy scowl
 - `roguery` (Wolfkin thief): weight on the back foot, facing right, the long dagger held low in reverse grip in his right paw, the clay smoke pot in his left paw at his hip, a tired half-smile
-- `animal-handling` (Wolfkin horse wrangler): feet apart, facing right, the coiled stock whip in his right paw, the saddle tucked under his left arm on his hip, a warm gentle smile
-- `doctor` (Wolfkin field doctor): feet apart, facing right, the scalpel held low in his right paw, the left paw resting on the satchel of bandages at his hip, a cool clinical look
-- `alchemy` (Wolfkin alchemist): feet apart, facing right, a glowing azure flask held up at chest height in his right paw, the brass dropper in his left, the bandolier of flasks across his chest
+- `animal-handling` (Wolfkin horse wrangler): an easy loose-kneed stance on one leg, the coiled stock whip hanging from his right paw at his thigh, the saddle propped on his left hip under his arm, a gentle smile right
+- `doctor` (Wolfkin field doctor): side-on to the right, heels together, the scalpel held low along his thigh in his right paw, the left paw on the satchel of bandages at his hip, a cool clinical look
+- `alchemy` (Wolfkin alchemist): weight back on one heel, the azure flask held up at chest height in his right paw, squeezing one drop from the brass dropper in his left, the bandolier on his chest, a smug look right
 
 ## windup
 
@@ -194,10 +194,10 @@
 
 ## serious
 
-- `two-handed-heavy` (Wolfkin greatsword vanguard): down on one knee, the greatsword planted point-down in front of him with one paw on its grip, the other fist on his raised knee, ears pinned back, the grin gone, a hard stare to the right
+- `two-handed-heavy` (Wolfkin greatsword vanguard): boots planted wide, the greatsword held low in one paw, its tip dragging the ground behind him, the other fist balled, ears pinned back, the grin gone, a hard stare right
 - `two-handed-graceful` (Wolfkin zweihander noble): a side stance with his feet at right angles, the zweihander held in both gloved paws at head height beside his right ear, its point angled forward and down toward the right, a cold look along the blade
 - `polearm` (Wolfkin sellsword halberdier): feet apart, arms folded across his furry chest, the halberd planted upright and leaned into the crook of one elbow, the toll purse hanging from it, a cold heavy-lidded stare to the right
-- `weapon-and-shield` (Wolfkin guardian): feet braced, the round shield raised to his eyes facing right, the war axe's bearded head resting on its rim, only his narrowed eyes showing above it
+- `weapon-and-shield` (Wolfkin guardian): feet planted wide, the round shield's rim set on the ground and braced with his knee, the war axe held upright beside his face, jaw set, a grim stare right
 - `dual-wield` (Wolfkin ronin): knees bent, the katana pushed a paw's width out of its sheath by his thumb, the right paw on its grip, the wakizashi beside it, eyes narrowed right
 - `single-weapon` (Wolfkin cavalier): down on one knee, the cavalry sabre planted point-down before him, both paws on its hilt, eyes raised hard and level to the right
 - `unarmed` (Wolfkin brawler): feet planted wide, head lowered and shoulders hunched, both spiked fists held low and forward, a growl showing the fangs, eyes narrowed to the right
@@ -205,7 +205,7 @@
 - `unorthodox-melee` (Wolfkin meteor-hammer performer): feet planted wide, the grin gone, the meteor hammer's spiked ball spinning in a slow tight circle at his side on a short length of chain, the rest gathered in his other paw, eyes hard to the right
 - `bow` (Wolfkin longbowman): standing still with his feet apart, the recurve longbow upright in one paw, his muzzle lifted to sniff the wind to the right, ears pricked, a hard squint
 - `crossbow` (Wolfkin gatehouse sergeant): kneeling on his right knee, the heavy crossbow shouldered and sighted level to the right, one eye shut, utterly still
-- `throwing` (Wolfkin axe slinger): feet apart, the grin gone smug and cold, one throwing axe slapped slowly against his open palm, eyes narrowed to the right
+- `throwing` (Wolfkin axe slinger): feet apart, one throwing axe tossed spinning from his palm and caught by the haft beside his cheek, eyes never leaving the right, the cocky grin gone cold
 - `firearm` (Wolfkin grenadier): feet planted, the musket upright at his side in one paw, a grenado held to the pipe in his fangs, the fuse sputtering an inch from the shell, a hard grin, eyes narrowed right
 - `unorthodox-ranged` (Wolfkin harpoon whaler): feet planted wide, the harpoon planted upright beside him, the rope wound twice round his forearm and tested with a hard tug, jaw set, a steady look to the right
 - `fire-magic` (Wolfkin pyromancer): feet apart, the short staff pointed at the foe at a slant in one paw, its flame-cage head blazing, the other paw balled at his hip, a snarl to the right
@@ -223,7 +223,7 @@
 - `animal-companion` (Wolfkin beastmaster): feet planted wide, the staff gripped upright in both paws in front of him, ears flat, a low growl to the right, the wolverine bristling in front of his boots
 - `unorthodox-spirit` (Wolfkin mask-staff shaman): feet planted, the mask staff thrust forward upright before him, every carved mask on it turned right and glaring, his grin gone, eyes hard
 - `nature` (Wolfkin druid): feet apart, one paw raised palm-out at shoulder height, the sickle hanging low in the other, the herb satchel at his hip, his smile gone, a stern stare to the right
-- `athletics` (Wolfkin river hauler): feet planted wide, arms folded over his furry chest, the coiled towing rope over one forearm, the boat hook leaning upright against his leg, chin down, a hard scowl to the right
+- `athletics` (Wolfkin river hauler): feet planted wide, the boat hook gripped low with its hook turned right, the towing rope paid out from the other paw ready to haul, ears back, a gruff scowl
 - `mining` (Wolfkin mine foreman): feet planted wide, leaning forward, the pickaxe held low in both paws with its head near the ground, ready, the brass lantern on his belt, ears back, a rare hard stare to the right
 - `cooking` (Wolfkin smoke-pit butcher): feet planted wide, the heavy cleaver hanging loose at his side, the rack of ribs hooked over one shoulder, chin down, smoke curling from his nostrils, a fanged glare to the right
 - `crafting` (Wolfkin woodcarver): feet planted wide, the heavy mallet raised beside his head in his right paw, the long chisel gripped point-down in his left, teeth bared, a hard glare to the right
@@ -234,11 +234,11 @@
 - `leadership` (Wolfkin captain): feet apart, one gauntlet finger raised to his muzzle for silence, the banner pole in his other gauntlet, the longsword sheathed at his hip, a grave stare to the right
 - `intimidation` (Wolfkin warlord): feet apart, leaning forward, the spiked iron club's head resting on his open paw in front of his chest, chin down, fangs bared, an unblinking stare to the right
 - `lore` (Wolfkin scholar): feet planted, the leather scroll case gripped in both paws like a club before him, the rolled map under his arm, brows knit, utterly focused to the right
-- `smithing` (Wolfkin bladesmith): feet apart, the glowing blade held upright in the tongs before his face, glaring down its edge to the right, steam rising
+- `smithing` (Wolfkin bladesmith): feet planted wide, the tongs holding the glowing blade low at his side, its tip hissing on the ground, the other paw cracking its knuckles, ears flat, a grumpy glare
 - `roguery` (Wolfkin thief): feet apart, the clay smoke pot raised beside his face ready to throw, the long dagger low in reverse grip, the clear eye narrowed right
 - `animal-handling` (Wolfkin horse wrangler): feet set apart, the saddle dropped at his boots, the stock whip coiled tight in one paw at his chest, ears back, his soft face turned stern to the right
 - `doctor` (Wolfkin field doctor): feet apart, pushing his spectacles up with the knuckle of the scalpel hand, the satchel at his hip, a cold stare to the right
-- `alchemy` (Wolfkin alchemist): feet apart, arms folded, the brass dropper twirling in his fingers, the flasks on his bandolier, a cool narrow stare to the right
+- `alchemy` (Wolfkin alchemist): feet apart, the brass dropper held up between two claws by his cheek like a dart, one glowing azure flask in his other paw at his hip, a cool narrow stare to the right
 
 ## victory
 
@@ -252,38 +252,38 @@
 - `natural-weapons` (Wolfkin ravager): standing with his feet apart, scratching the back of his head with one clawed paw, a sheepish toothy grin, the other paw hanging loose, ears drooped
 - `unorthodox-melee` (Wolfkin meteor-hammer performer): feet apart, bowing deep to a crowd with one arm swept out to the side, the meteor hammer's chain looped over his other forearm, the spiked ball hanging, beaming
 - `bow` (Wolfkin longbowman): feet apart, the longbow upright in one paw, a shrug with the other palm up at chest height, brows raised, a dry told-you-so half-smile
-- `crossbow` (Wolfkin gatehouse sergeant): standing with his feet apart, the heavy crossbow resting butt-down beside his boot under one paw, the other paw scratching behind one ear, a gruff, embarrassed half-smile
+- `crossbow` (Wolfkin gatehouse sergeant): feet apart, the heavy crossbow slung on his back, one short gruff clap of his paws at chest height, the stern face held while his tail wags behind him
 - `throwing` (Wolfkin axe slinger): feet apart, both thumbs pointed at his own chest, chin up, a cocky lopsided grin, the throwing axes on his belt
 - `firearm` (Wolfkin grenadier): feet apart, tossing a lit grenado up and catching it at chest height, the musket upright in the other paw, a cocky grin round the pipe
 - `unorthodox-ranged` (Wolfkin harpoon whaler): feet apart, the harpoon upright in one paw, a big friendly wave with the other paw at shoulder height, a broad grin
 - `fire-magic` (Wolfkin pyromancer): feet apart, the staff held upright against his shoulder, flicking a tiny flame off one fingertip toward the right like a crumb, a cocky fang-baring grin
-- `frost-magic` (Wolfkin frost mage): feet apart, arms crossed with the tome tucked under one, his face turned away with a huff, eyes shut, cheeks flushed pink
+- `frost-magic` (Wolfkin frost mage): standing with his feet apart, the frost-rimed tome tucked under one arm, tossing one small ice rose to the right without looking, eyes shut in a huff, cheeks faintly flushed
 - `lightning-magic` (Wolfkin storm tyrant): feet planted wide, the rod held upright in one paw, the other paw spread over his face as he cackles, sparks popping round him
 - `dark-magic` (Wolfkin necromancer): feet apart, the bone staff upright in one paw, a V-sign beside one eye with the other paw, winking, a huge grin
-- `elemental-magic` (Wolfkin war mage): feet apart, the iron staff upright in one paw, brushing dust off his shoulder with the back of the other paw, a bored look
-- `blood-magic` (Wolfkin blood-moon hexer): feet apart, his head tipped back with the muzzle up in a gleeful howl, fists at his sides with the bone dagger in one, the small blood-orange moon flaring over his paw
+- `elemental-magic` (Wolfkin war mage): feet apart, the battered iron staff upright in one paw, pinching out the last little flame on its tip between two claws, a tired, sardonic stare
+- `blood-magic` (Wolfkin blood-moon hexer): feet wide and knees bent, bouncing the small blood-orange moon on his palm at chest height like a ball, the bone dagger in his other paw, a gleeful fang-baring leer
 - `unorthodox-magic` (Wolfkin war-drummer): a little hop with both knees tucked, one fist pumped at chest height, the war drum bouncing at his hip, laughing
 - `fae` (Wolfkin wild-hunt rider): feet together, eyes closed, the spear upright in one paw, the other paw on the horn at his hip, a faint smile as the two spectral hounds lift their muzzles in a howl at his feet
-- `holy` (Wolfkin sun paladin): feet apart, the tower shield upright at his side under one paw, the short mace at his hip, a big thumbs-up at chest height, laugh lines crinkling, a warm fatherly smile
+- `holy` (Wolfkin sun paladin): feet apart, the tower shield upright on his arm, the short mace at his hip, wiping a tear of pride from one eye with a big knuckle, a warm fatherly smile
 - `spirit-nature` (Wolfkin moon-spirit shaman): feet together, the staff leaning in the crook of his arm, both palms pressed together in a calm bow, the two spirit wolves sitting up at his feet
 - `faith` (Wolfkin vigil knight): feet together, the hymnal hugged to his chest in both arms, the longsword planted point-down beside his boot, eyes closed, singing joyfully
 - `draconic` (Wolfkin dragonfire mercenary): feet apart, the war-sword resting point-down beside his boot, the other paw held out palm-up for payment, a smug smirk, smoke curling from his jaws
 - `animal-companion` (Wolfkin beastmaster): standing with his feet apart, the staff upright in one paw, the wolverine sitting up at his feet as he gives it a thumbs-up, a small shy smile
 - `unorthodox-spirit` (Wolfkin mask-staff shaman): feet apart, the mask staff held upright beside him with one mask turned to his ear, slapping his knee and laughing at its joke
-- `nature` (Wolfkin druid): feet apart, patting his round belly with one paw and chuckling slowly, the sickle in the other paw, the herb satchel at his hip
+- `nature` (Wolfkin druid): feet apart, the sickle in one paw, pointing a claw at a sprig of herb held up at chest height like a teacher, the satchel at his hip, a kind smile
 - `athletics` (Wolfkin river hauler): feet wide, one arm curled in a flex with the fist at head height, the boat hook planted upright in the other paw, the rope coiled on his forearm, a grudging smirk
 - `mining` (Wolfkin mine foreman): feet apart, the pickaxe planted head-down beside his boot, clapping his paws together at chest height for his crew, his worried smile breaking into a beam, the lantern at his belt
 - `cooking` (Wolfkin smoke-pit butcher): feet apart, spinning the heavy cleaver round one finger at his hip, the rack of ribs slung over his other shoulder, a cocky fanged smirk
 - `crafting` (Wolfkin woodcarver): feet apart, arms folded with the mallet and chisel held against his chest, a single grudging nod, eyes closed
-- `tailoring` (Wolfkin couturier): hip cocked, one boot crossed over the other, blowing a kiss from his fingertips with a wink, the silver shears in his other paw
+- `tailoring` (Wolfkin couturier): feet apart, hip cocked, the silver shears held open in a V beside his cheek to frame his own smirk, one eyebrow raised, smug and flirtatious
 - `survival` (Wolfkin wilderness scout): feet apart, tapping the side of his head with one finger, a dry knowing half-smile, the knife in his other paw, the rope at his hip
 - `artistry` (Wolfkin sword dancer): weight on one hip, flipping his long ponytail back with one paw, the ribboned swords crossed in the other, a flirtatious wink
-- `negotiation` (Wolfkin horse-fair dealer): feet apart, a courteous bow with one paw swept out low, the ledger under his other arm, the bridle hanging from his wrist, a winning smile
-- `leadership` (Wolfkin captain): feet apart, the banner upright in one gauntlet, sliding the longsword back into its sheath at his hip with the other, a small grave nod
+- `negotiation` (Wolfkin horse-fair dealer): standing with his feet apart, the ledger under one arm, the bridle hanging from his wrist, checking the gold pocket watch on his watch chain, a warm winning smile
+- `leadership` (Wolfkin captain): feet apart, the banner pole planted upright beside him in one gauntlet, the other gauntlet raised palm-out at shoulder height to quiet the cheering, the longsword at his hip, a rare small smile
 - `intimidation` (Wolfkin warlord): feet apart, the spiked club hanging low from one paw, his war-painted chest puffed out, a slow fanged grin
 - `lore` (Wolfkin scholar): front foot forward, punching the air at shoulder height with the scroll case in his fist, the rolled map under his arm, an earnest shout of joy
 - `smithing` (Wolfkin bladesmith): feet apart, holding the glowing blade up at eye level in the tongs, inspecting it, a grudging little smile he tries to hide
-- `roguery` (Wolfkin thief): feet apart, twirling the long dagger on one finger and catching it by the grip, the smoke pot at his hip, a sardonic half-smile
+- `roguery` (Wolfkin thief): feet apart, the long dagger tucked in his belt, the clay smoke pot at his hip, crossing off one line in a small debt ledger with a claw, a tired, sardonic half-smile
 - `animal-handling` (Wolfkin horse wrangler): feet apart, a shy two-finger salute off his brow, the coiled whip in that paw, the saddle on his hip under his other arm, a bashful smile
 - `doctor` (Wolfkin field doctor): feet together, wiping the scalpel clean on a white cloth, the satchel at his hip, a cool look away and a tiny hidden smile
 - `alchemy` (Wolfkin alchemist): feet apart, thumbing the cork off one flask with a pop and a puff of azure smoke, the brass dropper in his other paw, eyes half-lidded
@@ -303,7 +303,7 @@
 - `crossbow` (Wolfkin gatehouse sergeant): standing with his feet together, sniffing one small blue wildflower held under his muzzle, eyes closed, a soft smile, the heavy crossbow slung on his back
 - `throwing` (Wolfkin axe slinger): sitting cross-legged facing right, tapping out his own drumroll on one small hand drum on his knee, head bobbing, the axe belt round his hips
 - `firearm` (Wolfkin grenadier): standing with his feet apart, one foaming tankard raised to head height in a toast, laughing, the musket leaning upright against his leg, the grenadoes on his bandolier
-- `unorthodox-ranged` (Wolfkin harpoon whaler): sitting with his knees drawn up, one short fishing rod held upright in both paws, the line hanging, half asleep, the harpoon standing upright beside him
+- `unorthodox-ranged` (Wolfkin harpoon whaler): standing with his feet apart, the harpoon standing upright beside him, one big seashell held to his ear, listening with a broad salty grin
 - `fire-magic` (Wolfkin pyromancer): standing with his ankles crossed, walking a small flame across the knuckles of one raised paw like a coin, the staff tucked under his other arm
 - `frost-magic` (Wolfkin frost mage): standing with his feet apart, shaping a small ice rose on his open palm with the other paw's fingertips, the tome tucked under his arm, cheeks flushed, a tiny hidden smile
 - `lightning-magic` (Wolfkin storm tyrant): standing with his weight on one hip, swirling one goblet of dark wine at chest height and sniffing it with half-lidded eyes, the rod in his other paw
@@ -315,7 +315,7 @@
 - `holy` (Wolfkin sun paladin): sitting with his tail curled round into his lap, combing it with one wide comb, utterly content, the tower shield standing upright beside him, the short mace at his hip
 - `spirit-nature` (Wolfkin moon-spirit shaman): sitting cross-legged facing right, stringing moonstone beads onto a cord in his lap, the staff leaning upright beside him, one spirit wolf's head resting on his knee
 - `faith` (Wolfkin vigil knight): kneeling on his heels, strumming one small lute on his thigh, eyes closed, mouth open in a hymn, the longsword planted upright beside him, the hymnal at his knee
-- `draconic` (Wolfkin dragonfire mercenary): standing with his weight on one hip, the war-sword leaning upright against his leg, counting a short stack of gold coins from one paw into the other, smoke curling from his jaws, smug
+- `draconic` (Wolfkin dragonfire mercenary): standing with his weight on one hip, the war-sword leaning upright against his leg, lighting one thin cigar with a lick of dragon fire from his jaws, smirking
 - `animal-companion` (Wolfkin beastmaster): standing loose with his feet apart, cradling the wolverine in his big arms and scratching it behind the ears, murmuring to it, a shy smile, the staff leaning upright against his side
 - `unorthodox-spirit` (Wolfkin mask-staff shaman): standing with his feet apart, holding one carved mask in front of his muzzle like a puppet and peeking round it with a wink, the mask staff leaning upright against his belly
 - `nature` (Wolfkin druid): kneeling on his heels, trimming one tiny potted tree on his palm with small shears, the sickle laid beside him, the herb satchel at his hip
@@ -323,13 +323,13 @@
 - `mining` (Wolfkin mine foreman): crouched in a deep squat, knees wide, a cat's cradle of string stretched between his thick fingers at chest height, pleased, the pickaxe and lantern beside his boots
 - `cooking` (Wolfkin smoke-pit butcher): standing with one boot crossed over the other, twanging a small jaw harp at his fangs, eyes half-closed, the cleaver in his belt, the rack of ribs hanging from his other paw
 - `crafting` (Wolfkin woodcarver): sitting cross-legged facing right, turning one small wooden puzzle box in both paws, frowning, the mallet and chisel laid beside him
-- `tailoring` (Wolfkin couturier): standing with one hip out, admiring himself in one hand mirror held at face height, the other paw smoothing his pompadour, the shears hooked on one finger
+- `tailoring` (Wolfkin couturier): standing with one hip out, the shears hooked on one finger, combing his pompadour into place with one small comb, a vain grin
 - `survival` (Wolfkin wilderness scout): standing with one foot forward, a brass spyglass held to one eye, the other paw shading his brow, the knife sheathed and the rope coiled at his hip
 - `artistry` (Wolfkin sword dancer): sitting cross-legged facing right, painting the claws of one paw gold with a tiny brush, the bottle held between two fingers, the ribboned swords laid beside him
 - `negotiation` (Wolfkin horse-fair dealer): standing with his feet apart, riffling one deck of cards from paw to paw at chest height, a sly grin, the ledger under his arm, the bridle hanging from his belt
 - `leadership` (Wolfkin captain): sitting with one knee up, the banner leaning upright beside him, the longsword at his hip, playing a slow tune on one small tin whistle, eyes closed
 - `intimidation` (Wolfkin warlord): kneeling on his heels, pulling the petals one by one from a single daisy, a soft blush, the spiked club laid on the ground beside him
-- `lore` (Wolfkin scholar): standing with his feet apart, playing one small clay ocarina at his muzzle, eyes closed, the scroll case at his hip and the map under his arm
+- `lore` (Wolfkin scholar): sitting on his heels, the scroll case and the map beside him, quizzing himself from one small stack of note cards held up at eye level, brows knit, ears flat
 - `smithing` (Wolfkin bladesmith): standing with his feet apart, one wooden back scratcher reaching behind his back, eyes closed in bliss, one leg kicking, the tongs standing upright at his boots with the blade in their jaws
 - `roguery` (Wolfkin thief): sitting with one knee up, the dagger at his hip and the smoke pot on his belt, turning one old locket over in his paw, a tired sad half-smile
 - `animal-handling` (Wolfkin horse wrangler): sitting on the saddle set on the ground, his knees together, reading one small book on foal care, mouthing the words, the coiled whip hanging from his belt
@@ -339,7 +339,7 @@
 ## rest
 
 - `two-handed-heavy` (Wolfkin greatsword vanguard): sitting on his heels, hugging the greatsword planted upright in front of him, one cheek pressed to the flat of its blade, dozing (A: eyes closed, mouth shut; B: mouth open, a little drool)
-- `two-handed-graceful` (Wolfkin zweihander noble): sitting on the ground with his legs crossed at the knee, leaning back on one gloved paw, the zweihander laid on the ground beside him, fanning his muzzle with the other paw (A: fanning lazily, eyes half-lidded; B: a bored yawn, fangs showing)
+- `two-handed-graceful` (Wolfkin zweihander noble): sitting on his heels with his back straight, the zweihander laid on the ground beside him, brushing a speck of dust off his white kid gloves (A: brushing the glove, a disdainful sniff; B: inspecting it, chin raised)
 - `polearm` (Wolfkin sellsword halberdier): standing at ease with one shoulder leaned on the halberd planted upright beside him, arms folded over the toll purse at his belt (A: eyes half-closed, a long fanged yawn; B: one eye open, a paw tightening on the purse)
 - `weapon-and-shield` (Wolfkin guardian): sitting on his heels with the round shield laid across his thighs, the war axe beside his knee, drinking from one waterskin (A: head tipped back, drinking; B: lowered, a long breath out)
 - `dual-wield` (Wolfkin ronin): kneeling on his heels with his back straight, paws on his thighs, the katana and wakizashi sheathed at his sash, eyes closed (A: a slow breath in, the shoulders rising; B: a long breath out, the shoulders dropping)
@@ -354,18 +354,18 @@
 - `unorthodox-ranged` (Wolfkin harpoon whaler): sitting on his heels, the harpoon standing upright beside him, rubbing his rope-burned palms together (A: rubbing his palms, wincing; B: blowing on them, a broad grin)
 - `fire-magic` (Wolfkin pyromancer): sitting cross-legged, the staff leaning upright against his shoulder, gnawing one stick of liquorice root (A: chewing the root; B: pointing it at nobody, a cocky grin)
 - `frost-magic` (Wolfkin frost mage): sitting with one knee up, the tome stood on end beside him, chewing one frozen fish on a stick held in one paw, cheeks faintly flushed (A: a big crunching bite; B: chewing with his muzzle scrunched, eyes squeezed shut from the cold)
-- `lightning-magic` (Wolfkin storm tyrant): sitting on the ground with one knee up, lazily dropping grapes from one bunch into his open jaws, the rod laid across his lap (A: a grape dangled over his jaws; B: chewing, eyes half-closed, smug)
-- `dark-magic` (Wolfkin necromancer): kneeling on his heels on the ground, one jam bun in both paws, the bone staff leaning upright beside him with its lantern glowing (A: a big bite; B: cheeks full, chewing happily, jam on his muzzle)
-- `elemental-magic` (Wolfkin war mage): sitting on the ground with his knees up, drinking from one battered tin canteen, the iron staff leaning upright against his knee (A: the canteen tipped up; B: the canteen lowered, a long tired sigh)
+- `lightning-magic` (Wolfkin storm tyrant): sitting on the ground with one knee up, the rod laid across his lap, drumming his claws slowly on it, eyes half-lidded (A: claws tapping the rod; B: a slow, menacing grin)
+- `dark-magic` (Wolfkin necromancer): kneeling on his heels, the bone staff leaning upright beside him, chatting cheerfully to its grinning skull lantern (A: chattering, one paw waving at chest height; B: a pause, laughing at its reply)
+- `elemental-magic` (Wolfkin war mage): sitting on the ground with his knees up, the iron staff leaning upright against his knee, pinching the bridge of his muzzle with two fingers, eyes shut (A: pinching the muzzle, a long tired sigh; B: one eye cracked open, unimpressed)
 - `blood-magic` (Wolfkin blood-moon hexer): sitting on his heels on the ground, gnawing one big meaty bone held in both paws, the bone dagger laid beside his knee, the small moon dimmed over his lap (A: a crunching bite; B: chewing, eyes half-closed, content)
 - `unorthodox-magic` (Wolfkin war-drummer): sitting on the ground with his knees apart, hugging the war drum in his lap, catching his breath (A: head tipped back, mouth open, panting; B: wiping his brow with a forearm, a grin)
 - `fae` (Wolfkin wild-hunt rider): sitting with his knees drawn up, sipping honey mead from one wooden cup, the spear leaning upright beside him, the horn at his hip, the two spectral hounds asleep at his feet (A: a slow sip, eyes closed; B: the cup lowered, his glowing eyes half-open)
-- `holy` (Wolfkin sun paladin): sitting with his back against the upright tower shield behind him, knees drawn up, one big slice of honey cake in his paw, the short mace at his hip (A: a big happy bite; B: chewing, eyes closed, crumbs in his ruff)
+- `holy` (Wolfkin sun paladin): sitting with his back against the upright tower shield behind him, legs stretched out, the short mace at his hip, his paws folded on his belly, dozing (A: a soft snore, a fatherly smile; B: one ear twitching, a warm smile)
 - `spirit-nature` (Wolfkin moon-spirit shaman): sitting cross-legged, the feathered staff leaning upright against his shoulder, one spirit wolf curled asleep in his lap and the other at his knee, his big paws stroking it slowly (A: stroking slowly, eyes half-closed; B: a deep, content sigh)
 - `faith` (Wolfkin vigil knight): sitting with his knees drawn up and his arms round them, the longsword leaning upright against him, the hymnal in his lap (A: head up, blinking slowly; B: the head nodded down onto his knees, dozing)
 - `draconic` (Wolfkin dragonfire mercenary): sitting on the ground with one knee up, biting into one red chili pepper, the war-sword leaning upright against his knee (A: a crunchy bite; B: two puffs of smoke from his nostrils, eyes watering, still smug)
 - `animal-companion` (Wolfkin beastmaster): lying curled on his side facing right, knees drawn up, the wolverine curled asleep against his belly, his arm round it, the staff laid on the ground behind him (A: dozing, eyes shut, the chest rising slowly; B: one ear twitching, one eye cracked open at the wolverine)
-- `unorthodox-spirit` (Wolfkin mask-staff shaman): sitting cross-legged on the ground, sipping warm goat milk from one wooden bowl, the mask staff leaning upright against him (A: a slow sip, eyes closed; B: a milk mustache on his muzzle, a crooked grin)
+- `unorthodox-spirit` (Wolfkin mask-staff shaman): sitting cross-legged on the ground, the mask staff leaning upright against him, dozing with his chin on his chest, the tiny masks on his coat clinking as he breathes (A: a slow breath, the masks clinking; B: a hammy, loud snore)
 - `nature` (Wolfkin druid): sitting sideways with his legs folded to one side, sipping herbal tea from one clay cup, the herb satchel beside his knee, the sickle laid beside him (A: a slow sip, steam on his muzzle; B: a long contented sigh)
 - `athletics` (Wolfkin river hauler): sitting on the ground with his knees apart, tipping one ladle of cold water onto his crown, the boat hook and coiled rope beside him (A: the water splashing over his ears, eyes squeezed shut; B: shaking the water off, a gruff huff)
 - `mining` (Wolfkin mine foreman): sitting with one knee up and his arm draped over it, the pickaxe leaning upright against his shoulder, the lantern beside his boot (A: eyes closed, a long sigh; B: a slow nod, half asleep)
@@ -374,12 +374,12 @@
 - `tailoring` (Wolfkin couturier): sitting with his legs crossed elegantly, sipping from one flute of sparkling wine, the silver shears laid beside him (A: a dainty sip, eyes closed; B: the flute lowered, a smug satisfied sigh)
 - `survival` (Wolfkin wilderness scout): sitting on his heels, the long knife sheathed at his belt and the snare rope beside him, drinking from one battered tin canteen (A: a long swig; B: wiping his muzzle with the back of his paw, a wary glance)
 - `artistry` (Wolfkin sword dancer): kneeling on his heels, fanning himself with one palm-leaf fan, the ribboned swords laid beside him (A: fanning fast, cheeks puffed; B: fanning slow, eyes closed)
-- `negotiation` (Wolfkin horse-fair dealer): sitting with his legs stretched out and crossed at the ankle, leaning back on one paw, biting into one juicy pear, the ledger and bridle beside him (A: a juicy bite; B: wiping his chin, a contented smile)
+- `negotiation` (Wolfkin horse-fair dealer): sitting with one knee up, the ledger and the bridle beside him, checking the gold watch on his chain (A: the watch flipped open, one brow raised; B: snapped shut, a charming smile)
 - `leadership` (Wolfkin captain): standing with one shoulder leaned on the upright banner pole, his boots crossed at the ankle, sipping black coffee from one tin cup, the longsword at his hip (A: a slow sip, eyes closed; B: the cup lowered, a quiet breath)
 - `intimidation` (Wolfkin warlord): sitting on the ground with his knees up, the spiked club leaning upright against his knee, his chin sunk on his chest, dozing (A: a deep snore; B: one eye cracking open, a glare)
-- `lore` (Wolfkin scholar): sitting on his heels, the scroll case and rolled map beside him, gulping strong coffee from one big mug (A: a big gulp; B: eyes wide, a determined nod)
-- `smithing` (Wolfkin bladesmith): sitting on the ground with his knees apart, peeling one boiled egg in his gloved paws, the tongs standing upright beside him with the cooling blade in their jaws (A: picking off a bit of shell, a scowl; B: popping the egg into his muzzle, a grumpy chew)
-- `roguery` (Wolfkin thief): sitting with his knees up, cutting a wedge of cheese with the long dagger, the smoke pot beside his boot (A: a slice cut and lifted to his muzzle; B: chewing, a tired sigh)
+- `lore` (Wolfkin scholar): sitting on his heels, the scroll case and the rolled map beside him, slapping his own cheeks with both paws to stay awake (A: a slap, eyes wide; B: the eyelids drooping again)
+- `smithing` (Wolfkin bladesmith): sitting on the ground with his knees apart, the tongs standing upright beside him with the cooling blade in their jaws, waving the steam off his face with one gloved paw (A: waving the steam, a scowl; B: a grumpy cough)
+- `roguery` (Wolfkin thief): sitting slumped with his legs stretched out, the long dagger at his hip, the smoke pot beside his boot, staring at the ground (A: a long weary breath out; B: rubbing his face with one paw)
 - `animal-handling` (Wolfkin horse wrangler): lying curled on his side with his head on the saddle, the coiled stock whip at his belt (A: asleep, a soft snore; B: a sleepy smile, one ear flicking)
 - `doctor` (Wolfkin field doctor): sitting with his knees up, eyes closed, two fingers pressed to his own wrist counting his pulse, the satchel and scalpel beside him (A: counting, lips moving; B: a small satisfied nod, eyes still closed)
 - `alchemy` (Wolfkin alchemist): sitting with his legs stretched out and crossed at the ankle, leaning back on one paw, the flasks on his bandolier, the brass dropper beside him, biting into one lemon wedge (A: a slow bite of the lemon; B: chewing, not a whisker moving, a cool smirk)
@@ -482,48 +482,48 @@
 
 ## shocked
 
-- `two-handed-heavy` (Wolfkin greatsword vanguard): cartoonish shock: the eyes turned to big round white circles, a wavy squiggle mouth, one huge sweat drop on his temple, the ears shot straight up
+- `two-handed-heavy` (Wolfkin greatsword vanguard): cartoonish shock: the jaw dropped, the ears shot straight up, his tail puffed out huge and bristling, sticking up behind his shoulder
 - `two-handed-graceful` (Wolfkin zweihander noble): frozen stiff in offended shock: the eyes wide, the muzzle pinched shut, one ear flicked straight back, a single bead of sweat on the brow
 - `polearm` (Wolfkin sellsword halberdier): indignant shock: the brows shot up, the muzzle open mid-snarl, a cross-shaped vein mark on his brow, the ears pinned back
 - `weapon-and-shield` (Wolfkin guardian): frozen stiff: the eyes gone to two flat dots, the muzzle a short straight line, a small '...' bubble beside his helm
 - `dual-wield` (Wolfkin ronin): drained, frozen shock: the face gone pale under the fur, blue shadow lines down the brow, the eyes wide and utterly still
 - `single-weapon` (Wolfkin cavalier): flustered shock: one paw pressed to his chest, the eyes wide and shining, the muzzle open in a small gasp, a faint flush
-- `unarmed` (Wolfkin brawler): indignant shock, 'hah?!': the brows shot up and together, the muzzle open mid-shout, a cross-shaped vein mark on his brow
-- `natural-weapons` (Wolfkin ravager): cartoonish shock: tiny dot eyes, the jaw dropped long and slack, the ruff standing on end, a few vertical shock lines beside his head
+- `unarmed` (Wolfkin brawler): indignant: a furious snarl, the ruff standing on end like hackles, the ears pinned flat, the lip curled off his fangs
+- `natural-weapons` (Wolfkin ravager): flustered: the feral snarl melting into a sheepish grin, the ears folded back, one paw scratching his head
 - `unorthodox-melee` (Wolfkin meteor-hammer performer): cartoonish shock: the eyes popped out into big white circles, the jaw dropped to his chest, his forelock standing straight up
-- `bow` (Wolfkin longbowman): a tight, nervous grin of gritted teeth, a sweat drop on his brow, the clear eye darting to the side
+- `bow` (Wolfkin longbowman): frozen: the suspicious squint snapped wide, both ears swivelled forward, the ruff rising
 - `crossbow` (Wolfkin gatehouse sergeant): frozen shock: one eye twitching, the jaw clamped shut, a sweat drop sliding down his brow, the ears stiff
 - `throwing` (Wolfkin axe slinger): flustered: a forced grin stretched far too wide, two sweat drops, the ears drooping out sideways
 - `firearm` (Wolfkin grenadier): cartoonish shock: his face soot-blackened, the fur frazzled out in spikes, the eyes two blinking white circles, the pipe drooping
 - `unorthodox-ranged` (Wolfkin harpoon whaler): cartoonish shock: cheeks puffed, a spray of seawater shooting from his mouth, the eyes bugging out round
 - `fire-magic` (Wolfkin pyromancer): cartoonish shock: his crimson hair and fur standing straight on end with wisps of smoke rising off them, the eyes wide white circles, the teeth clenched
-- `frost-magic` (Wolfkin frost mage): flustered: his face flushed red to the ears, steam puffing from them, a wobbly line mouth, the eyes squeezed into arcs
-- `lightning-magic` (Wolfkin storm tyrant): indignant shock: fangs bared, the eyes bulging, every hair of his mane standing straight up and crackling with static
+- `frost-magic` (Wolfkin frost mage): flustered: the annoyed scowl cracking, the cheeks flushed, the muzzle turned away in a huff, frost crystals forming on his whiskers
+- `lightning-magic` (Wolfkin storm tyrant): indignant: an outraged thunderous roar, the fangs bared, the brows crushed together, sparks flashing in his eyes
 - `dark-magic` (Wolfkin necromancer): cartoonish shock: a little white ghost puff floating out of his open mouth, the eyes gone blank white
 - `elemental-magic` (Wolfkin war mage): frozen: a long, flat stare, one ear drooping, a single sweat drop sliding down his brow
 - `blood-magic` (Wolfkin blood-moon hexer): cartoonish shock: the pupils shrunk to pinpricks, the ears shot straight up, the fur on his cheeks puffed out
-- `unorthodox-magic` (Wolfkin war-drummer): cartoonish shock: the eyes turned to big round white circles, a wavy squiggle mouth, a sweat drop as big as his ear
+- `unorthodox-magic` (Wolfkin war-drummer): cartoonish shock: the joyful grin gone to a wavy squiggle, both ears shooting straight up, one paw frozen mid-beat beside his chin
 - `fae` (Wolfkin wild-hunt rider): frozen shock: the glow in his eyes snuffed out, the ears flattened, the muzzle slightly open, perfectly still
 - `holy` (Wolfkin sun paladin): flustered: both gauntlets raised in alarm, the eyes wide and teary, the muzzle open in a worried 'oh no'
 - `spirit-nature` (Wolfkin moon-spirit shaman): frozen shock: the calm eyes snapped wide open, the muzzle a small round 'o', the braids swinging
 - `faith` (Wolfkin vigil knight): cartoonish shock: swirling spiral eyes, the face red, the mouth a wobbly zigzag, the candle flames on his pauldrons flaring up
 - `draconic` (Wolfkin dragonfire mercenary): frozen shock: the eyes wide, a smoke ring stalled round his open jaws, a cough of soot
-- `animal-companion` (Wolfkin beastmaster): cartoonish shock: the pupils shrunk to pinpricks, the ears shot straight up, the shaggy ruff puffed out
+- `animal-companion` (Wolfkin beastmaster): flustered: the big face gone bashful, the ears flattened, a soft startled 'woof', the eyes looking down at his wolverine
 - `unorthodox-spirit` (Wolfkin mask-staff shaman): cartoonish shock: the eyes popping out round, the muzzle dropped open, every tiny mask on his coat gasping with him
 - `nature` (Wolfkin druid): flustered: one paw pressed over his muzzle, the eyes wide, a small sweat drop
 - `athletics` (Wolfkin river hauler): indignant: the ears flat back, the teeth bared, a vein mark on his brow, a flush of embarrassment
-- `mining` (Wolfkin mine foreman): cartoonish shock: blue shadow lines down his face, both paws pressed to his cheeks, the eyes tiny dots, the muzzle a wobbly line
+- `mining` (Wolfkin mine foreman): flustered: a worried whimper, the ears drooping, both paws wringing together under his chin, the eyes watery
 - `cooking` (Wolfkin smoke-pit butcher): indignant: a snarl, the brows slammed together, a cross-shaped vein mark, smoke puffing from his ears
 - `crafting` (Wolfkin woodcarver): indignant: a sharp 'tch!', one eye twitching, the teeth gritted, the ears pinned back
 - `tailoring` (Wolfkin couturier): flustered: a paw flown to his cheek, the brows shot up, the muzzle open in a scandalized gasp
 - `survival` (Wolfkin wilderness scout): frozen: the ears flat, the eyes wide and fixed, a slow sweat drop sliding down his muzzle
 - `artistry` (Wolfkin sword dancer): flustered: a hot blush across his muzzle, a wobbly embarrassed smile, the ears drooped
-- `negotiation` (Wolfkin horse-fair dealer): flustered: a smile frozen in place, one eye twitching, a sweat drop sliding down
+- `negotiation` (Wolfkin horse-fair dealer): caught out: the winning smile stuck, the ears drooping slowly sideways, a little cough into his paw
 - `leadership` (Wolfkin captain): frozen: grave, the eyes wide, the jaw tight, a single sweat drop at his temple
 - `intimidation` (Wolfkin warlord): flustered: blushing to the ears, the eyes darting, the menace gone, a sweat drop on his brow
-- `lore` (Wolfkin scholar): cartoonish shock: swirling spiral eyes, a wobbly zigzag mouth, sweat drops flying off his head
+- `lore` (Wolfkin scholar): cartoonish shock: the eyes spinning, both paws clutching his head, a little cloud of scribbled notes swirling round his ears
 - `smithing` (Wolfkin bladesmith): cartoonish shock: steam blasting from his ears, the eyes squeezed shut, the muzzle a jagged zigzag
-- `roguery` (Wolfkin thief): frozen: the face drained, blue shadow lines down his brow, beads of sweat, the clear eye wide
-- `animal-handling` (Wolfkin horse wrangler): flustered: steam puffing from his ears, his face red, the ears folded down, a wobbly smile
+- `roguery` (Wolfkin thief): frozen: the tired half-smile gone flat, one ear flicked back, a long weary sigh out through the nose
+- `animal-handling` (Wolfkin horse wrangler): flustered: the eyes gone wide and teary, the ears folded down, a small worried whine
 - `doctor` (Wolfkin field doctor): frozen: the spectacles flashing white and hiding his eyes, the muzzle a short tight line, one sweat drop
-- `alchemy` (Wolfkin alchemist): frozen: the smirk stuck in place, one eye twitching, a single bead of sweat
+- `alchemy` (Wolfkin alchemist): frozen: the smug look unchanged, but all the fur on his neck puffing out at once

@@ -6,7 +6,7 @@
 - `two-handed-graceful` (Human nodachi wanderer): sitting on the ground with one knee up and her forearm draped over it, the sheathed nodachi leaning upright against her shoulder, stifling a yawn with her hand, a lazy half-lidded smile at the viewer
 - `polearm` (Human glaive sentinel): kneeling on one knee as if on night watch, the glaive held upright beside her along the panel's height, one hand on the shaft, the other on her raised knee, a cool level stare at the viewer
 - `weapon-and-shield` (Human shield maiden): standing upright with her heels together, one steel gauntlet pressed over her heart, the other hand on the pommel of the broadsword planted point-down before her, the kite shield slung on her back, a calm deadpan stare at the viewer
-- `dual-wield` (Human kukri mercenary): one boot crossed behind the other, the two kukris tumbling in an arc between her hands at chest height, her bored violet eyes on the viewer instead of the blades, a faint sarcastic smirk
+- `dual-wield` (Human kukri mercenary): a slouching side step with her weight on one hip, one kukri in reverse grip along her forearm before her face, the other hanging loose by her thigh, bored half-lidded eyes on the viewer, a sarcastic smirk
 - `single-weapon` (Human sabre duelist): tripping forward across the panel mid-stumble, one heel kicked up behind her, the sabre thrust straight out ahead at full reach by pure accident, her free hand flailing, a dopey surprised grin at the viewer
 - `unarmed` (Human brawler): a low delinquent squat on the balls of her bare feet, knees wide, forearms on her knees, her own coin purse dangling from one bandaged fist, a cocky toothy grin with one eyebrow raised at the viewer
 - `beast-form` (Human moon-cursed berserker): two-in-one: she crouches front and center on one knee, one hand on the ground, the morningstar held back, a dangerous half-smile at the viewer; behind her, mirroring her crouch, her she-werewolf form crouches a head taller
@@ -15,7 +15,7 @@
 - `crossbow` (Human crossbow sniper): kneeling on one knee, the crossbow aimed across the panel at her shoulder, her head turned to glance at the viewer over the stock with a faint blush
 - `throwing` (Human axe thrower): one foot crossed behind the other, juggling three throwing axes in a tumbling arc between her hands at chest height, a playful wink at the viewer, the ponytail swinging
 - `firearm` (Human pistoleer captain): heels together, two flintlock pistols crossed at the wrists before her chest with the muzzles up past her shoulders, the white horsehair plume swaying, a proud, faintly bored smile over the crossed barrels
-- `unorthodox-ranged` (Human boomerang huntress): one sandal boot crossed in front of the other, both hardwood boomerangs held crossed before her chest, chin tipped down, a cool sidelong smirk at the viewer
+- `unorthodox-ranged` (Human boomerang huntress): a running throw sideways across the panel off one sandal boot, one hardwood boomerang just flung and spinning away to the side, the other boomerang in her other hand, a cool sidelong smirk at the viewer
 - `fire-magic` (Human fire sorceress): floating sideways across the panel as if lounging on an invisible chaise, propped on one elbow, her legs together and ankles crossed, the orb of living flame twirling on one fingertip, a slow seductive smile at the viewer
 - `frost-magic` (Human ice witch): up on the toes of one foot, the frost crystal wand raised like a conductor's baton, the other hand sweeping out, ribbons of snow and glittering ice looping round her body, a polite cool stare at the viewer
 - `lightning-magic` (Human storm queen): a long lunge to the side, the forked staff swung low behind her trailing lightning, the open robe flaring, gold coins scattering from her other hand in sparks, a smug laugh at the viewer
@@ -30,7 +30,7 @@
 - `draconic` (Human dragoon): feet wide in a theatrical stance, fingers spread over one eye with the rest of her face clear, glaring at the viewer, the cavalry sabre thrust up the panel's diagonal, a red dragon spirit of flame coiling round it
 - `animal-companion` (Human menagerie wolf-tamer): one leg crossed in front of the other, one arm swept out in a showman's flourish, the big grey wolf sitting up beside her, its back at her hip, howling, a toothy grin at the viewer
 - `unorthodox-spirit` (Human puppeteer): a slow waltz step on one red heel, the knee-high marionette dancing at her feet on its glowing strings, mirroring her step, a sweet adoring smile with shadowed eyes at the viewer
-- `nature` (Human moss druid): kneeling low on one knee, the long willow staff upright beside her with its little bog-lantern glowing green, a small glowing blossom cupped in her other palm and offered to the viewer, a soft sweet smile
+- `nature` (Human moss druid): standing with her feet apart, the long willow staff hugged to her side, its bog-lantern glowing green, her other hand scattering seeds out to the side that sprout into glowing blossoms, a soft sweet smile at the viewer
 - `athletics` (Human vaulting scout): vaulting sideways across the panel at the top of a pole vault, her body arched over the long pike shaft planted below her, legs swinging over, the red scarf streaming, cheeks flushed, grinning at the viewer
 - `mining` (Human miner): feet planted wide, the heavy pickaxe raised high overhead in both hands at the top of its swing, the brass cap lamp shining, teeth gritted, an earnest determined frown at the viewer
 - `cooking` (Human lusty camp cook): leaning forward from the hips with her feet apart, chin propped on the fist that holds the wooden spoon, the warm pie balanced on her other palm, a hungry wolfish grin at the viewer
@@ -45,7 +45,7 @@
 - `smithing` (Human blacksmith): bouncing up on her toes, the smithing hammer and the tongs flung wide at her sides, the apron swinging, mid-laugh, a big beaming grin at the viewer
 - `roguery` (Human con artist): stepping sideways with one boot crossed over, holding the forged deed unrolled toward the viewer in one hand, the false signet ring glinting, the stiletto sliding out of her other sleeve into her palm behind her hip, a sly half-smile
 - `animal-handling` (Human shepherdess): one hip popped and one knee bent in, the shepherd's crook propped against her shoulder, a V-sign held beside one winking eye, the whistle swinging at her chest, a big cheeky grin at the viewer
-- `doctor` (Human field medic): down on one knee with the satchel of bandages and herbs open at her hip, holding up one glowing vial of herbal tonic toward the viewer, a calm, gentle smile
+- `doctor` (Human field medic): weight on one hip, one arm stretched up behind her head in a tired yawn, the other hand resting on the satchel of bandages and herbs at her hip, a calm, gentle, sleepy smile at the viewer
 - `alchemy` (Human mad alchemist): one boot stamped forward, cackling at the viewer with a bubbling flask held up in each hand, purple and green smoke spiralling round her, the open coat flaring
 
 ## idle
@@ -60,11 +60,11 @@
 - `beast-form` (Human moon-cursed berserker): a low ready stance with her feet apart, the morningstar held in one fist with its spiked head hanging by her knee, the other hand open, amber eyes on the right
 - `unorthodox-melee` (Human anchor corsair): a loose, swaying stance with her feet apart, the small anchor propped upright against her shoulder by its shank, the slack chain coiled round her forearm, the other fist on her hip, cheeks flushed, grinning to the right
 - `bow` (Human greenwood outlaw): side-on to the right with her feet apart, the longbow resting upright against her shoulder, held by the grip at chest height, the other thumb hooked in her quiver belt, a cocky smirk
-- `crossbow` (Human crossbow sniper): standing with her feet apart, the crossbow held upright against her chest in both hands, its stock at her hip, a quiet watchful look to the right
+- `crossbow` (Human crossbow sniper): knees together, shoulders drawn in shyly, the crossbow held upright against her chest in her right arm, stock at her hip, the left hand fiddling with her hood's edge, watchful right
 - `throwing` (Human axe thrower): standing with her weight on one hip and her feet apart, flipping one throwing axe end over end in her right hand at waist height, the other hand on the axe bandolier at her hips
 - `firearm` (Human pistoleer captain): standing with her heels together, one flintlock pistol held muzzle-up beside her shoulder, the other hand resting on its twin at her hip, a faintly bored look to the right
 - `unorthodox-ranged` (Human boomerang huntress): standing with her feet apart and her weight on her back foot, one boomerang held loosely at her hip, the second hooked in her belt loop, a cool look to the right
-- `fire-magic` (Human fire sorceress): standing with her weight on one hip and her feet apart, the orb of living flame floating over her upturned palm at chest height, the other hand on her hip, a knowing smile to the right
+- `fire-magic` (Human fire sorceress): tapping one boot impatiently, the orb of living flame floating over her upturned right palm at chest height, her left arm folded under it, a knowing smile to the right
 - `frost-magic` (Human ice witch): standing with her feet together and her weight on one hip, the frost crystal wand held lightly at her side, tiny snowflakes drifting from its tip, the other hand at her waist, a cool polite stare to the right
 - `lightning-magic` (Human storm queen): feet apart, the forked staff resting angled against her right shoulder, sparks at its fork, her left hand flipping one gold coin at chest height, a smug grin to the right
 - `dark-magic` (Human dark witch): standing with her heels together, the shadow-wreathed grimoire held open on one forearm, the other hand at chest height with wisps of shadow between the fingers, a smug look to the right
@@ -75,14 +75,14 @@
 - `holy` (Human high priestess): standing with her feet together, the golden sun staff upright beside her in one hand, its butt by her sandal, the other hand at her chest, a serene smile to the right
 - `spirit-nature` (Human fox-spirit shaman): standing with her feet apart, the bone-hung staff upright in one hand, its butt by her boot, the waist-high glowing white fox spirit sitting at her other side facing right, a serene look to the right
 - `faith` (Human inquisitor): standing straight with her feet together, the silver-bound prayer book held at her chest in one hand, the holy-water sprinkler hanging head-down from the other, a severe stare to the right
-- `draconic` (Human dragoon): standing with her feet apart, the cavalry sabre held point-down at her side, a small red dragon spirit of flame coiled round the blade, the other fist on her hip, a fierce grin to the right
+- `draconic` (Human dragoon): a grand stance, left foot forward, chest out, the cavalry sabre upright before her face with the small flame dragon coiled round it, the left arm swept back, a fierce grin right
 - `animal-companion` (Human menagerie wolf-tamer): standing with her feet apart, the big grey wolf standing at her right side facing right, its back at her hip, one hand on its back, the other on the coiled whip at her belt, grinning to the right
 - `unorthodox-spirit` (Human puppeteer): standing with her feet together, both hands raised at chest height, glowing strings running down to the knee-high wooden marionette in a fighting crouch in front of her boots, a sweet smile to the right
-- `nature` (Human moss druid): standing with her feet apart, the long willow staff upright in one hand, its butt by her sandal, the little bog-lantern swaying from its top, the other hand open at her side, a sweet smile to the right
+- `nature` (Human moss druid): feet together, leaning gently forward, the willow staff upright in her right hand with the bog-lantern swaying from its top, the left hand held out low palm-up, a sweet smile right
 - `athletics` (Human vaulting scout): a springy stance with her feet apart, the long pike shaft held upright at her side in one hand, its butt by her sandal, the red scarf trailing, cheeks flushed, a cocky grin to the right
-- `mining` (Human miner): standing with her feet apart, the heavy pickaxe held head-down at her side by the end of the handle, its head resting by her boot, the other hand on her belt, an earnest frown to the right
+- `mining` (Human miner): leaning forward, feet wide, knees soft, the heavy pickaxe gripped low in her right hand, its head angled down ahead of her boot, the left hand counting on its fingers, an earnest frown
 - `cooking` (Human lusty camp cook): standing with her feet apart and her weight on one hip, the warm pie balanced on her left palm, the wooden spoon held up in her right hand like a gavel, a wolfish grin to the right
-- `crafting` (Human tinkerer): standing with her feet apart, the hammer held head-down at her side in one hand, the brass wrench tapping her other palm, an annoyed scowl to the right, cheeks faintly pink
+- `crafting` (Human tinkerer): feet apart, weight back, chin jutted, the hammer held head-up before her chest in her right fist, the brass wrench hanging from her left hand, an annoyed scowl right, cheeks faintly pink
 - `tailoring` (Human couturier): standing with her heels together and one hip out, the tailor's shears held point-down in one hand, long ribbons trailing from her other wrist, an appraising look to the right
 - `survival` (Human forest warden): left foot forward, the long hunting spear held upright in her right hand at arm's length, its butt by her boot, the other hand on the hunting knife at her belt, a calm unreadable look to the right
 - `artistry` (Human tavern siren): standing with her weight on one hip, the lute slung against her back, fanning herself with the pink feather fan at chest height, a dazzling smile to the right
@@ -93,7 +93,7 @@
 - `smithing` (Human blacksmith): standing with her feet planted apart, the smithing hammer tucked through her apron belt, the tongs clacking idly in one hand, the other fist on her hip, a beaming grin to the right
 - `roguery` (Human con artist): standing with her feet crossed and her weight on one hip, the stiletto hidden in her sleeve, her hands clasped demurely at her waist, a sly look to the right
 - `animal-handling` (Human shepherdess): standing with her weight on one hip, the shepherd's crook held upright before her in both hands, the whistle between her teeth, a grin to the right
-- `doctor` (Human field medic): standing with her feet apart, the satchel of bandages and herbs at her hip, one hand resting on it, the other holding one rolled bandage at her waist, a calm gentle look to the right
+- `doctor` (Human field medic): slumped a little on one leg, head tilted with tiredness, the satchel at her hip under her left hand, one rolled bandage at her waist in her right, a calm gentle look to the right
 - `alchemy` (Human mad alchemist): standing with her feet apart and her shoulders hunched, one bubbling flask in her right hand at chest height, the brass funnel in her left, a wicked grin to the right
 
 ## windup
@@ -209,20 +209,20 @@
 - `firearm` (Human pistoleer captain): a duelist's side stance with her feet apart, one flintlock pistol sighted close in at arm's length to the right, the other hand tucked behind her back, a cold sidelong stare
 - `unorthodox-ranged` (Human boomerang huntress): feet apart, one licked fingertip held up at head height to test the wind, a boomerang ready in her other hand, eyes narrowed to the right, utterly still
 - `fire-magic` (Human fire sorceress): feet planted apart, both hands cupped at her chest around the flame orb blazing white-hot, head bowed, smoky eyes glaring up to the right
-- `frost-magic` (Human ice witch): standing with her feet apart, the frost crystal wand pointed down at the ground before her, frost spreading round her boots, an icy unblinking stare to the right
+- `frost-magic` (Human ice witch): feet together, one gloved palm turned up at chest height with a jagged icicle forming above it, the frost crystal wand held low, a polite, freezing stare to the right
 - `lightning-magic` (Human storm queen): feet planted apart, hip cocked, the forked staff upright at her side, one gold coin pinched up at eye level crackling with a charge, a cold smug stare past it to the right
 - `dark-magic` (Human dark witch): feet planted apart, the closed grimoire down at her side, the other hand raised at shoulder height with a black shadow spider crawling across her fingers, a patient cold smile to the right
 - `elemental-magic` (Human tower magus): feet planted apart, side-on, one arm out straight to the right with the four orbs lined up along it, the other hand pushing up her spectacles, a sharp unblinking stare over the lenses
 - `blood-magic` (Human blood countess): standing straight with her heels together, both lace-gloved hands on the silver dagger held point-down before her waist, thorned whips coiled round her boots, a cold patient stare to the right
 - `unorthodox-magic` (Human card seer): feet set apart, the fortune cards spun into a tight ring of blades round her raised hand at chest height, her eyes wide open for once, staring hard to the right
-- `fae` (Human fae-bargain bride): standing barefoot with her feet apart, the will-o'-wisps orbiting her fast and bright, one finger pressed to her lips, the sweet smile gone, cold green eyes to the right
+- `fae` (Human fae-bargain bride): standing barefoot with her feet apart, both palms turned up at chest height, the will-o'-wisps gathering into one dazzling ball between them, the sweet smile thin, sharp eyes to the right
 - `holy` (Human high priestess): feet together, the golden sun staff upright at her side, one lace-gloved fingertip drawing a glowing sun sign in the air at chest height, the doting smile gone, a solemn stare to the right
 - `spirit-nature` (Human fox-spirit shaman): kneeling on one knee, the bone-hung staff planted upright beside her, the fox spirit sitting before her facing right, her brow pressed to the back of its head, eyes closed in a trance
 - `faith` (Human inquisitor): feet planted apart, the prayer book held open toward the right at arm's length, reading aloud, the holy-water sprinkler held ready at her hip, a severe glare
 - `draconic` (Human dragoon): feet planted wide, the cavalry sabre held upright in front of her face in both hands, one gold eye showing past the blade, the dragon spirit's glowing eye glaring beside hers
 - `animal-companion` (Human menagerie wolf-tamer): feet planted apart, the uncoiled whip trailing from one fist, the other hand raised flat at shoulder height, the big grey wolf crouched low at her side, hackles up, both staring right
 - `unorthodox-spirit` (Human puppeteer): feet set apart, the glowing strings pulled taut, the knee-high wooden marionette standing guard in front of her boots with its arms spread, her eyes shadowed and dead above a fixed smile, staring right
-- `nature` (Human moss druid): feet planted apart, the long willow staff planted upright, the bog-lantern blazing sickly green, her sweet smile unchanged but the eyes cold and dark to the right, roots curling round her sandals
+- `nature` (Human moss druid): feet apart, the willow staff upright beside her, its bog-lantern blazing sickly green, a murky bog welling round her sandals, hands folded sweetly, the eyes cold
 - `athletics` (Human vaulting scout): feet staggered in a vaulter's run-up stance, the long pike shaft gripped angled forward at her side with its tip low ahead of her, cheeks flushed, a determined glare to the right
 - `mining` (Human miner): feet planted wide, the heavy pickaxe held upright in front of her in both hands, its head beside her face, the cap lamp blazing, a stubborn glare to the right
 - `cooking` (Human lusty camp cook): feet planted wide, one fist on her hip gripping the wooden spoon, the warm pie held back out of reach on her other palm, glaring to the right like a judge
@@ -231,9 +231,9 @@
 - `survival` (Human forest warden): kneeling on one knee, the hunting spear held upright beside her, one palm pressed flat to the ground, listening, the grey-green eyes narrowed to the right
 - `artistry` (Human tavern siren): feet set apart, the lute gripped upright before her by its neck like a club, a cold, dangerous, glittering smile to the right
 - `negotiation` (Human guild heiress): feet apart, arms crossed with the gold-clasped ledger tucked under one, the coin purse hanging at her wrist, one eyebrow raised, a cold stare to the right
-- `leadership` (Human general): feet apart, ramrod straight, the sabre drawn and held upright before her face in a salute, the officer's baton tucked under her arm, jaw set, eyes to the right
+- `leadership` (Human general): heels together, back straight, the officer's baton held behind her back in both hands, chin up, the sabre at her hip, one brow raised, a stern flat stare
 - `intimidation` (Human enforcer): feet planted wide, leaning forward, the spiked chain dangling and swinging from one fist, the other hand beckoning with two fingers, a menacing glare to the right
-- `lore` (Human scholar): feet planted apart, two books clutched to her chest, the quill raised like a dagger, glaring over her glasses, cheeks flushed
+- `lore` (Human scholar): feet apart, one heavy book raised beside her head ready to throw, the rest hugged to her hip, the quill behind her ear, a flustered glare over her glasses, flushed
 - `smithing` (Human blacksmith): feet planted wide, leaning forward, the smithing hammer held low and ready in both hands, the tongs at her belt, the grin gone, a fierce glare to the right
 - `roguery` (Human con artist): feet set apart, the plumed hat brim tipped low over one eye, the stiletto sliding from her sleeve into her palm, a cold smile to the right
 - `animal-handling` (Human shepherdess): feet planted apart, the shepherd's crook planted beside her, the whistle clamped in her teeth, one fist on her hip, the grin gone, a fierce glare to the right
@@ -245,7 +245,7 @@
 - `two-handed-heavy` (Human landsknecht): standing with her feet wide, the greatsword planted point-down beside her with one forearm slung across its crossguard, the other hand cupped at her mouth, hollering a bawdy cheer
 - `two-handed-graceful` (Human nodachi wanderer): standing with her feet crossed, the nodachi slung on her back, giving a lazy little wave to the right at chest height, eyes already closing
 - `polearm` (Human glaive sentinel): standing at attention with her heels together, the glaive upright at her side, a crisp short nod to the right, the faintest smile quickly hidden
-- `weapon-and-shield` (Human shield maiden): standing with her feet apart, the kite shield resting on its point against her leg, the broadsword point-down in her other hand, giving one slow deadpan thumbs-up at chest height
+- `weapon-and-shield` (Human shield maiden): standing with her feet apart, the broadsword point-down at her side, knocking her gauntleted knuckles twice on the kite shield's gold cross, a flat deadpan stare, one corner of her mouth twitching
 - `dual-wield` (Human kukri mercenary): standing with her weight on one hip, one kukri tucked in her thigh holster, the other held low, one hand raised at chest height with four fingers up, rating the foe a four
 - `single-weapon` (Human sabre duelist): standing with her feet together, the sabre held point-down at her side, the other hand scratching her head, a confused happy grin, a little question mark beside her
 - `unarmed` (Human brawler): side-on with her feet apart, one bandaged hand held out to the right palm-up, fingers beckoning, the other fist on her hip, a taunting grin
@@ -255,14 +255,14 @@
 - `crossbow` (Human crossbow sniper): standing with her weight on one hip, the crossbow held upright at her side in one hand, the other hand on her hip, a small satisfied smile
 - `throwing` (Human axe thrower): standing with one foot forward, pointing one throwing axe to the right as if she called it, the other hand on her hip, a smug wink
 - `firearm` (Human pistoleer captain): standing with her heels together, blowing the smoke off one flintlock pistol held at her lips, the other pistol pointing down at her side
-- `unorthodox-ranged` (Human boomerang huntress): standing with her feet apart, brushing dust off one shoulder with the back of her hand, both boomerangs held in the other hand, a bored look
+- `unorthodox-ranged` (Human boomerang huntress): feet apart, one boomerang in her hand, the other hooked in her belt, tugging her scarf up over her mouth to hide a pleased smile, a cool sidelong look
 - `fire-magic` (Human fire sorceress): standing with her feet crossed and one hip out, blowing a kiss from her fingertips with a wink, a little heart of flame drifting off them, the flame orb in her other palm
-- `frost-magic` (Human ice witch): one foot slid behind the other in a polite curtsy, knees dipped, one hand lifting the coat dress's hem, the frost crystal wand held upright in the other
+- `frost-magic` (Human ice witch): standing with her feet together, the frost crystal wand at her side, pulling a half-knitted pale blue scarf from her coat pocket and checking one row, a faint secret smile
 - `lightning-magic` (Human storm queen): standing with her feet apart, the forked staff upright beside her, biting one gold coin to test it, her eyes sliding smugly to the right
 - `dark-magic` (Human dark witch): standing with her feet crossed and one hip out, the grimoire tucked under one arm, hiding a delighted laugh behind her fingertips, her eyes gleaming
 - `elemental-magic` (Human tower magus): standing with her feet together, the four orbs bobbing round her hand at chest height, pushing up her spectacles with one finger, a smug, awkward grin
-- `blood-magic` (Human blood countess): feet together in a slow courtly bow from the waist, one lace-gloved hand on her chest, the silver dagger held low to the side, the eyes up and heavy-lidded
-- `unorthodox-magic` (Human card seer): standing with her feet together, a small curtsy with her silk skirt lifted in one hand, the fortune cards fluttering back into a neat stack on her other palm, a faint knowing smile
+- `blood-magic` (Human blood countess): heels together, weight on one hip, the silver dagger held low, a drop of her blood curling into a small red rose above her gloved palm, a slow red-lipped smile
+- `unorthodox-magic` (Human card seer): standing with her feet together, the fortune cards fluttering back into a neat stack on one palm, turning the top card over to show it to the right, a faint knowing smile
 - `fae` (Human fae-bargain bride): standing barefoot with one ankle crossed, blowing gently on her fingertips at chest height so the will-o'-wisps scatter off them like sparks, a sly smile
 - `holy` (Human high priestess): standing with her feet together, both hands shaping a heart at chest height, the golden sun staff leaning upright against her side, a doting smile with a sly wink
 - `spirit-nature` (Human fox-spirit shaman): standing with her feet apart, the bone-hung staff upright beside her, patting her belly with a greedy grin, already thinking of dinner, the glowing fox spirit wagging its tail at her feet
@@ -275,7 +275,7 @@
 - `mining` (Human miner): standing with her feet apart, the heavy pickaxe planted head-down beside her, chalking one tally mark onto its handle, counting aloud with a proud grin
 - `cooking` (Human lusty camp cook): standing with her feet apart, the warm pie on her palm, banging the wooden spoon on the pie tin like a gavel, hollering, a bawdy grin
 - `crafting` (Human tinkerer): standing with her feet apart, the hammer raised at head height in one fist, the wrench on her hip, shouting 'I thought of it first!' to the right, cheeks pink
-- `tailoring` (Human couturier): standing with one heel lifted, the closed shears held to her lips as she hides a haughty laugh behind them, the ribbons fluttering from her wrist
+- `tailoring` (Human couturier): standing with her heels together and one hip out, tying one long ribbon from her wrist into a perfect bow round the shears' handle, a haughty, satisfied look down her nose
 - `survival` (Human forest warden): standing with her feet together, the hunting spear upright beside her, one finger raised to her lips, a slow nod to the right, as if she knew all along
 - `artistry` (Human tavern siren): standing with her feet crossed, the lute held at her hip, her other arm flung wide at shoulder height in a diva's farewell, a dazzling smile
 - `negotiation` (Human guild heiress): standing with her heels together, a sweet polite curtsy, the ledger hugged to her chest, the coin purse at her wrist, her eyes cold
@@ -297,7 +297,7 @@
 - `dual-wield` (Human kukri mercenary): standing with her feet apart, both kukris in her thigh holsters, walking one silver coin across the knuckles of a raised hand at chest height, bored eyes on it
 - `single-weapon` (Human sabre duelist): standing with her feet together, the sabre at her hip on its belt, one butterfly perched on her fingertip held up at eye level, staring at it cross-eyed
 - `unarmed` (Human brawler): squatting low on her heels with her knees wide, shaking two dice in a cupped bandaged fist beside her ear, eyes squeezed shut for luck
-- `beast-form` (Human moon-cursed berserker): standing with her feet apart, the morningstar leaning head-down against her leg, one small silver locket open in her palm, gazing at the portrait inside with a rare soft look
+- `beast-form` (Human moon-cursed berserker): standing with her feet apart, the morningstar leaning head-down against her leg, cracking one walnut in her fist and flicking the shell away, a wry half-smile
 - `unorthodox-melee` (Human anchor corsair): standing with her feet apart and swaying, the anchor resting on the ground at her boots, swigging from one green rum bottle, cheeks flushed, eyes closed in bliss
 - `bow` (Human greenwood outlaw): standing with one ankle crossed, the longbow upright beside her, one wanted poster of herself held open in both hands, grinning at the bounty
 - `crossbow` (Human crossbow sniper): standing with her feet apart, the crossbow slung on her back, scribbling a note on a small scrap of paper held in her palm, a faint blush, a crossbow bolt tucked behind her ear
@@ -318,15 +318,15 @@
 - `draconic` (Human dragoon): standing with her feet apart, the cavalry sabre held point-down at her side, feeding one lump of coal to the little red dragon spirit on the blade, cooing to it
 - `animal-companion` (Human menagerie wolf-tamer): sitting on the ground with her legs folded to one side, the big grey wolf lying with its head in her lap, brushing its thick fur with one wide brush, humming
 - `unorthodox-spirit` (Human puppeteer): sitting on her heels, the knee-high wooden marionette sitting slumped against her knee, writing in one small diary covered in little hearts, a dreamy blush
-- `nature` (Human moss druid): sitting with her legs folded to one side, the willow staff laid beside her, pressing one small flower between the pages of a little book on her knee, a soft smile
+- `nature` (Human moss druid): sitting with her legs folded to one side, the willow staff laid beside her, one tiny seedling cupped in her palms, humming it a lullaby with a motherly smile
 - `athletics` (Human vaulting scout): standing with her feet apart, the long pike shaft leaning upright against her side, tossing one leather ball up at chest height and catching it, cheeks flushed
 - `mining` (Human miner): sitting on her heels, the heavy pickaxe leaning upright beside her, squeezing one leather grip ball in her fist, counting the squeezes aloud with an earnest grin
 - `cooking` (Human lusty camp cook): standing with one hip cocked, the warm pie on her palm, slowly licking the wooden spoon, her tongue on its bowl, eyes half-lidded and fixed admiringly on the right
 - `crafting` (Human tinkerer): sitting cross-legged on the ground, the hammer and brass wrench beside her, sketching a bigger siege engine in one notebook on her knee, scowling, cheeks pink
 - `tailoring` (Human couturier): standing with her feet crossed, the tailor's shears and ribbons tucked at her waist, brushing her long hair with one silver hairbrush, chin up
-- `survival` (Human forest warden): sitting on the ground with one knee up, the hunting spear leaning upright against her side, whittling one small wooden owl with the hunting knife, a faint smile
+- `survival` (Human forest warden): sitting on the ground with one knee up, the hunting spear leaning upright against her side, writing a new recruit's name on one leaf with a charcoal stub before anyone has told it to her, a faint smile
 - `artistry` (Human tavern siren): standing with her feet together, the lute slung on her back, dabbing perfume from one small crystal bottle onto her wrist, eyes closed
-- `negotiation` (Human guild heiress): sitting on her heels, the ledger and coin purse beside her, practising a sweet smile in one small hand mirror
+- `negotiation` (Human guild heiress): sitting on her heels, the ledger and the coin purse beside her, tearing one debtor's note into tiny pieces with a sweet smile, letting them flutter down
 - `leadership` (Human general): standing with her heels together, the officer's baton under her arm, the sabre at her hip, winding one silver pocket watch and checking the time with a frown
 - `intimidation` (Human enforcer): standing with her weight on one hip, the spiked chain looped round her forearm, one thin cigar at her lips, a smoke ring drifting away
 - `lore` (Human scholar): sitting on the ground with her legs folded to one side, books stacked beside her, the quill behind her ear, playing out a famous siege with one small toy catapult, cheeks flushed with excitement
@@ -348,8 +348,8 @@
 - `beast-form` (Human moon-cursed berserker): sitting on the ground with her knees drawn up, the morningstar lying beside her, gnawing one big meaty bone held in both hands (A: a big gnawing bite, amber eyes flicking up; B: chewing, wiping her mouth with a wrist)
 - `unorthodox-melee` (Human anchor corsair): sitting on the ground with her legs crossed, the anchor lying beside her, sucking on one lime wedge against the scurvy, cheeks flushed (A: biting into the lime; B: a puckered sour face, eyes squeezed shut)
 - `bow` (Human greenwood outlaw): kneeling on her heels, the longbow leaning upright against her shoulder, one wineskin in her hand (A: a long swig, head tipped back; B: wiping her mouth with the back of her hand, a cocky grin)
-- `crossbow` (Human crossbow sniper): sitting cross-legged on the ground, eating a small apple, the crossbow standing upright beside her (A: biting into the apple; B: chewing, eyes half closed)
-- `throwing` (Human axe thrower): sitting cross-legged on the ground, the axe bandolier at her hips, catching her breath after the march, fanning her face with one hand (A: fanning fast, cheeks puffed; B: a big happy sigh, eyes closed)
+- `crossbow` (Human crossbow sniper): sitting on the ground with her legs folded under her, the crossbow standing upright beside her, hugging its stock and peeking shyly round it (A: peeking to the right, shy; B: ducking behind the stock, cheeks pink)
+- `throwing` (Human axe thrower): standing with her feet apart, the axe bandolier at her hips, bouncing on her toes and shaking out her arms to cool down (A: arms shaken loose, cheeks puffed; B: a big bubbly grin to the right)
 - `firearm` (Human pistoleer captain): sitting on the ground with her legs folded neatly to one side, both flintlock pistols laid beside her, nibbling one pink macaron held between two gloved fingers (A: a tiny bite; B: eyes closed, savouring, a satisfied hum)
 - `unorthodox-ranged` (Human boomerang huntress): standing with her weight on one hip and her arms folded, both boomerangs in her belt, dozing on her feet (A: eyes closed, perfectly still; B: one eye opening, a cool sidelong glance)
 - `fire-magic` (Human fire sorceress): sitting on the ground with her legs folded to one side, warming her hands at the flame orb hovering in front of her knees (A: palms held close to the orb; B: rubbing her hands together, a cosy smile)
@@ -360,7 +360,7 @@
 - `blood-magic` (Human blood countess): sitting sideways with her legs folded and her trailing skirt spread round her, the silver dagger laid beside her, sipping one small cup of black tea, its saucer in her other hand (A: a slow sip, eyes lowered; B: the cup set on its saucer, a velvet sigh)
 - `unorthodox-magic` (Human card seer): sitting on the ground with her legs folded to one side, the fortune cards stacked on her knee, her chin propped in one hand (A: a huge yawn behind her free hand; B: eyes half-lidded, a faint smile)
 - `fae` (Human fae-bargain bride): curled up on her side on the ground, barefoot, her knees drawn in and her cheek on her hands, the will-o'-wisps glowing dimly beside her, asleep (A: asleep, one will-o'-wisp settling on her hair; B: one eye cracked open, a sly smile)
-- `holy` (Human high priestess): sitting with her legs folded to one side, the golden sun staff upright against her side, fanning her pink face with one lace-gloved hand, a sly flustered smile (A: fanning fast, cheeks pink; B: a sigh, the hand lowered, a sly smile)
+- `holy` (Human high priestess): kneeling on her heels, the golden sun staff upright against her side, hands pressed together in prayer at her chin (A: eyes closed, praying serenely; B: one eye peeking through her fingers to the right, cheeks pink)
 - `spirit-nature` (Human fox-spirit shaman): sitting sideways with her legs folded to one side, the bone-hung staff laid beside her, the glowing fox spirit at her knee, devouring one huge bowl of stew (A: shovelling in a big spoonful; B: cheeks stuffed, eyes closed in bliss)
 - `faith` (Human inquisitor): sitting with her legs stretched out and crossed at the ankle, leaning back on both hands, the hat tipped down over her eyes, the prayer book and sprinkler beside her (A: the hat over her eyes, a slow breath; B: one eye peeking out from under the brim)
 - `draconic` (Human dragoon): sitting cross-legged on the ground, the cavalry sabre laid across her lap with the dragon spirit curled on it, eating one roasted sweet potato (A: blowing on the hot sweet potato; B: a big bite, fanning her mouth)
@@ -369,16 +369,16 @@
 - `nature` (Human moss druid): sitting on the ground with her legs folded to one side, the long willow staff upright against her side, eating wild berries from a handful in her palm (A: popping one berry into her mouth; B: chewing, a berry-stained smile)
 - `athletics` (Human vaulting scout): sitting on the ground with her legs crossed, the long pike shaft upright against her side, catching her breath, cheeks flushed (A: the head tipped back, mouth open, panting; B: wiping her brow with a forearm, a tired grin)
 - `mining` (Human miner): sitting cross-legged on the ground, the heavy pickaxe leaning upright beside her, kneading her sore shoulder with one hand (A: pressing in, wincing; B: rolling the shoulder, relieved)
-- `cooking` (Human lusty camp cook): leaning back on one hand with her legs stretched out and crossed at the ankle, the pie on the ground beside her, the wooden spoon in her apron strings (A: fanning her face with her free hand, eyes on the right; B: a lazy satisfied sigh, a bawdy smile)
-- `crafting` (Human tinkerer): sitting with her legs stretched out and crossed at the ankle, leaning back on both hands, the hammer and brass wrench beside her (A: eyes closed, a tired sigh; B: one eye open, a pink-cheeked pout to the right)
+- `cooking` (Human lusty camp cook): sitting on the ground with one knee up, the pie set beside her, the wooden spoon in her apron strings, her chin propped on her fist, eyes fixed on the right (A: a dreamy, bawdy sigh; B: two fingers at her lips, a wolf-whistle)
+- `crafting` (Human tinkerer): sitting on her heels, the hammer and the brass wrench beside her, arms folded tight, glaring at the ground, refusing to admit she is tired (A: a stubborn glare, eyes drooping; B: a huffy pink-cheeked pout to the right)
 - `tailoring` (Human couturier): kneeling in seiza on her heels, back straight, the tailor's shears and ribbons laid beside her, eating one tiny cucumber sandwich (A: a dainty bite; B: a satisfied little hum)
 - `survival` (Human forest warden): sitting on her heels, the hunting spear laid beside her, one hand resting on the ground (A: eyes closed, a slow breath; B: eyes opening, a knowing smile to the right)
 - `artistry` (Human tavern siren): sitting with her legs stretched out and crossed at the ankle, the lute laid in her lap, fanning herself with the pink feather fan (A: fanning, eyes closed; B: peeking over the fan, a dazzling smile)
-- `negotiation` (Human guild heiress): sitting on the ground with her legs folded to one side, the coin purse beside her, fanning herself with the gold-clasped ledger (A: fanning briskly; B: fanning slowly, eyes closed, a sweet sigh)
+- `negotiation` (Human guild heiress): standing with her heels together, the coin purse at her wrist and the ledger under her arm, eyes closed, a sweet smile held in place while one foot taps (A: the sweet smile, the foot tapping; B: the smile slipping into a cold glare)
 - `leadership` (Human general): sitting on the ground with her knees drawn up together, the sabre at her hip, the officer's baton across her knees, rubbing her temples with her fingertips (A: fingertips circling her temples, eyes shut; B: a long-suffering sigh)
 - `intimidation` (Human enforcer): sitting on the ground with her knees wide, forearms on them, the spiked chain coiled at her boots, cracking her neck (A: the head tilted to one side, a crack; B: the head tilted the other way, a satisfied sigh)
 - `lore` (Human scholar): sitting with her legs stretched out, books piled beside her, the quill behind her ear, rubbing one bruised ankle (A: rubbing the ankle, a wince; B: a sheepish laugh, cheeks flushed)
-- `smithing` (Human blacksmith): sitting with her knees drawn up and her arms round them, the hammer and tongs beside her (A: humming, eyes closed; B: a happy sigh, beaming)
+- `smithing` (Human blacksmith): sitting with her legs stretched out, the hammer and tongs beside her, wiping soot off her cheek with the back of her wrist (A: the wrist dragged across her cheek; B: a loud happy laugh)
 - `roguery` (Human con artist): sitting on the ground with her legs folded to one side, the stiletto tucked in her sleeve, eating grapes from one bunch held up at her chin (A: biting one grape off the stem; B: chewing, a sly smile)
 - `animal-handling` (Human shepherdess): sitting on the ground with her knees drawn up, the shepherd's crook leaning upright against her side, drinking goat's milk from one small clay jug (A: a long gulp; B: a milk mustache, a cheeky grin)
 - `doctor` (Human field medic): sitting on the ground with her knees drawn up, slumped asleep against the satchel set beside her (A: fast asleep, a small snore bubble; B: eyes cracked open, mumbling)
@@ -487,43 +487,43 @@
 - `polearm` (Human glaive sentinel): flustered: a faint pink flush creeping up from her collar, the eyes wide, the mouth pressed into a wobbly flat line, refusing to react
 - `weapon-and-shield` (Human shield maiden): a flat blink, the eyes gone to two little dots, a small speech bubble with three dots beside her head, the mouth a short straight line
 - `dual-wield` (Human kukri mercenary): indignant: the half-lidded eyes snapped wide open, one brow shot up, the mouth twisted in an offended gasp, a small cross-shaped vein mark on her temple
-- `single-weapon` (Human sabre duelist): cartoonish shock: swirling spiral eyes, a wobbly zigzag mouth, a little question mark floating beside her head
-- `unarmed` (Human brawler): indignant: the brows shot up and together, the mouth open mid-shout, a cross-shaped vein mark throbbing on her forehead
-- `beast-form` (Human moon-cursed berserker): frozen still, the amber eyes shrunk to pinpricks, the jaw clenched, a cold sweat drop sliding down her temple
+- `single-weapon` (Human sabre duelist): cartoonish shock: the dopey smile unchanged, the eyes two blank dots, a little empty speech bubble floating beside her head
+- `unarmed` (Human brawler): cartoonish shock: the jaw dropped to her chest, the eyes popped wide, the bandaged fists frozen up at her chin
+- `beast-form` (Human moon-cursed berserker): frozen: the jaw clamped shut on a growl, the amber eyes flaring bright, one hand gripping her own wrist hard
 - `unorthodox-melee` (Human anchor corsair): cartoonish shock: a spray of spit-take rum from her lips, the eyes bugging out, her cheeks flushed red
-- `bow` (Human greenwood outlaw): caught out: gritted teeth in a nervous grin, a sweat drop, the eyes darting to the side
-- `crossbow` (Human crossbow sniper): flustered: her face bright red, little steam puffs from her ears, a wobbly line mouth, the eyes squeezed into arcs
+- `bow` (Human greenwood outlaw): caught out: a big guilty laugh, the eyes squeezed shut, one hand scratching her cheek
+- `crossbow` (Human crossbow sniper): flustered: the face ducked behind the raised crossbow stock, only the wide eyes and a pink blush peeking over it
 - `throwing` (Human axe thrower): cartoonish shock: the eyes popped into two tiny dots, the ponytail sticking straight up, a wavy squiggle mouth, a huge sweat drop
-- `firearm` (Human pistoleer captain): a refined smile frozen in place, one eye twitching, a sweat drop sliding down from under the helmet
+- `firearm` (Human pistoleer captain): indignant: the bored look snapped into an icy glare, one brow arched high under the helmet, the lips pressed thin in offence
 - `unorthodox-ranged` (Human boomerang huntress): flustered: a sudden red blush, the eyes darting away, the mouth tight in an embarrassed scowl, a sweat drop
 - `fire-magic` (Human fire sorceress): an indignant gasp, the eyes wide, one hand flown to her chest, a little flame flaring from the tips of her hair
-- `frost-magic` (Human ice witch): flustered: her pale face flushing bright pink, little frosty puffs from her ears, the eyes squeezed shut into arcs, a wobbly line mouth
-- `lightning-magic` (Human storm queen): cartoonish shock: her hair standing straight up on end with static, the eyes turned to tiny dots, teeth clenched in a zigzag grimace
+- `frost-magic` (Human ice witch): flustered: the polite mask slipping, both hands pressed over her mouth, a hot pink blush spreading from her cheeks to her ears
+- `lightning-magic` (Human storm queen): cartoonish shock: the eyes turned to two big gold coins, the jaw dropped, one huge sweat drop on her temple
 - `dark-magic` (Human dark witch): frozen: the smug smile wiped blank, the eyes wide and shadowed, a wisp of shadow curling up from her hood in alarm
 - `elemental-magic` (Human tower magus): cartoonish shock: the round spectacles jumping off her nose, the eyes huge white circles, the mouth a small O, a sweat drop
 - `blood-magic` (Human blood countess): flustered: a lace-gloved hand pressed over her red lips, the garnet eyes wide and shining, a faint flush on her pale cheeks
 - `unorthodox-magic` (Human card seer): frozen: the knowing smile stuck in place, the eyes wide and blank, one fortune card slipping from her fingers, a sweat drop
 - `fae` (Human fae-bargain bride): indignant: a wounded gasp, the sweet smile cracked, one eyebrow twitching, a small vein mark on her brow
 - `holy` (Human high priestess): flustered: both hands cupping her pink cheeks, the eyes curved into delighted arcs, little hearts and steam puffs around her head
-- `spirit-nature` (Human fox-spirit shaman): cartoonish shock: the serene face cracked, the eyes turned to two dots, a little white ghost puff floating out of her open mouth
+- `spirit-nature` (Human fox-spirit shaman): flustered: caught with her cheeks puffed full mid-mouthful, the eyes wide, a crumb on her lip
 - `faith` (Human inquisitor): flustered: a hot red blush, the eyes wide, a big sweat drop, caught in the act
 - `draconic` (Human dragoon): cartoonish shock: the eyes turned to wobbling white circles, the side ponytail sticking straight out, a tiny red dragon spirit beside her face gaping too
-- `animal-companion` (Human menagerie wolf-tamer): cartoonish shock: the eyes turned to big white circles, the mouth a wide wobbly squiggle, a huge sweat drop, her bob puffed out
+- `animal-companion` (Human menagerie wolf-tamer): cartoonish shock: comic waterfall tears streaming from both eyes, a loud wail, her bob puffed out on end
 - `unorthodox-spirit` (Human puppeteer): frozen: the sweet smile cracking at one corner, the eyes blank and huge with pinprick pupils, a cold sweat drop
 - `nature` (Human moss druid): flustered: both hands flown to her rosy cheeks, the eyes wide and shining, the mouth a little O, a few leaves popping out of her hair
 - `athletics` (Human vaulting scout): flushed and flustered: cheeks burning red, the eyes wide, the mouth gaping, a big sweat drop, the red scarf flying up
 - `mining` (Human miner): drained pale, blue shadow lines down her forehead, the eyes wide and frozen, the lips stopped mid-count
 - `cooking` (Human lusty camp cook): indignant: an outraged huff, the eyes wide, the brows furrowed, the mouth open in a scandalised gasp, a vein mark on her temple
-- `crafting` (Human tinkerer): indignant: a furious red blush, the brows shot up, the mouth wide mid-shout, a vein mark on her forehead
+- `crafting` (Human tinkerer): flustered: an angry blush, the cheeks puffed out in a stubborn pout, the brows knotted, the brass wrench clutched to her chest
 - `tailoring` (Human couturier): horrified: the eyes huge and shaking, both hands clutched to her cheeks, the mouth a wobbly frown, a sweat drop
 - `survival` (Human forest warden): frozen: the knowing smile gone blank, the eyes wide, a single leaf falling past her face, a small sweat drop
 - `artistry` (Human tavern siren): cartoonish shock: the eyes turned to two black dots, a wavy squiggle mouth, a single sad musical note dropping beside her, a huge sweat drop
 - `negotiation` (Human guild heiress): the sweet smile frozen in place while the eyes go dark and blank, a cross-shaped vein mark on her temple
-- `leadership` (Human general): cartoonish shock: the eyes turned to tiny dots, the jaw dropped, a crack of shock lines beside her head, one brow twitching
+- `leadership` (Human general): frozen stiff: the stern face locked rigid, the jaw clenched, an angry flush rising up her neck to her ears
 - `intimidation` (Human enforcer): cartoonish shock: the eyes turned to tiny dots, the jaw dropped long and slack, her gold tooth showing, shock lines beside her head
 - `lore` (Human scholar): cartoonish shock: the glasses knocked crooked, the eyes turned to big white circles behind them, the face flushed bright red, a squiggle mouth
 - `smithing` (Human blacksmith): flustered: the eyes welling with big comic tears, the mouth a wobbly wail, a big sweat drop
 - `roguery` (Human con artist): a wide-eyed innocent look, the eyes too round and sparkling, a forced smile, a huge sweat drop sliding down
 - `animal-handling` (Human shepherdess): cartoonish shock: the mouth a huge open square, the eyes popping wide with tiny pupils, the braided ribbons flying up, a huge sweat drop
 - `doctor` (Human field medic): a sleepy double-take: one eye snapped wide open, the other still half-shut, the mouth a wobbly line, a big sweat drop
-- `alchemy` (Human mad alchemist): cartoonish shock: the face blackened with soot from a little blast, the hair frizzed straight out, the eyes two white dots, a puff of smoke from her mouth
+- `alchemy` (Human mad alchemist): cartoonish shock: the cackle choked off mid-laugh, the mouth stuck wide open, the eyes gone to spinning spirals, a tiny bubble popping out of one ear

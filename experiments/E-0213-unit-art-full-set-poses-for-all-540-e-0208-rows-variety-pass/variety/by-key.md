@@ -6,7 +6,7 @@
 
 - catkin-man: feet planted wide, the massive iron warhammer spinning in the air above his open hand mid-toss, the other fist on his hip, the pelisse swinging, roaring with laughter at the viewer
 - catkin-woman: feet planted wide, hip popped, the war hammer stood near-vertical on her pink pauldron with its barrel-sized pink head high past her head, one hand on the haft, the other on her hip, a winking fanged grin at the viewer
-- dragonkin-man: feet planted wide, arms folded high across his scaled chest, the greataxe planted blade-down beside him, its haft leaned on his arm, the banner cloak flaring, a cruel fanged laugh at the viewer
+- dragonkin-man: a conqueror's pose, one iron-plated boot up on the head of the greataxe laid flat on the ground, an elbow on that knee as he leans over it, the banner cloak flaring, a cruel fanged laugh at the viewer
 - dragonkin-woman: a wide power stance, the slab greatsword planted point-down beside her and taller than she is, one arm hooked over its crossguard, the other hand beckoning the viewer with two fingers, tail lashing, a wide fanged grin
 - elf-man: a batter's side stance with the front boot lifted a little, the leaf-etched claymore cocked up behind his head in one big fist, counting on the fingers of his other hand, laughing at the viewer with a warm, puzzled grin
 - elf-woman: walking slowly sideways across the panel, the huge great axe dragged behind her in one gloved hand along the panel's diagonal, the other hand at her lips as she hums, a solemn half-lidded gaze at the viewer
@@ -19,7 +19,7 @@
 
 **idle**
 
-- catkin-man: feet planted apart, the warhammer held upright at his right side by the haft, its iron head up beside his shoulder, the left fist balled, a big grin to the right
+- catkin-man: boots wide and chest puffed out, the warhammer gripped short under its iron head at his right hip, the long haft hanging past his knee, the left arm loose, laughing to the right
 - catkin-woman: feet planted wide, the war hammer hugged upright against her breastplate in one arm, its pink head beside her head, the other hand on her cocked hip, grinning to the right
 - dragonkin-man: feet planted wide, the greataxe hanging head-down from his right fist at arm's length, its notched bloody blade by his knee, his left claws flexing at his hip, a cruel fanged grin to the right
 - dragonkin-woman: standing with her feet apart, the slab greatsword gripped low in her right fist and trailing behind her at a slant, its point on the ground behind her heels, her left fist on her hip, grinning
@@ -49,7 +49,7 @@
 
 **serious**
 
-- catkin-man: feet planted wide, the warhammer hanging head-down from his right hand at his side, his left hand raised palm-out at shoulder height to hold the line back, the grin gone, jaw set, a hard stare to the right
+- catkin-man: feet planted wide, the warhammer raised beside his head in both paws ready to come down, the grin gone, jaw set, a hard stare to the right
 - catkin-woman: feet planted wide, knees bent, the war hammer gripped low in both hands at her hip with its pink head angled up toward the right, the grin gone, a cheek-twitching glare to the right
 - dragonkin-man: feet planted wide, the greataxe held upright before him, one claw drawn slowly along its bloody edge, eyes narrowed right in cold amusement
 - dragonkin-woman: a low wide crouch on bent knees, one hand flat on the ground, the other gripping the slab greatsword planted upright beside her, amber eyes locked to the right like a beast about to charge
@@ -59,12 +59,12 @@
 - human-woman: feet planted wide, the greatsword stood point-down in front of her, both hands stacked on the pommel, chin lowered, one eye narrowed in a hard stare to the right
 - orc-man: feet planted wide, the great-falchion planted point-down beside him, cracking the knuckles of both big fists at chest height, tusks bared, a fierce glare to the right
 - orc-woman: feet set wide, the warmaul held upright before her in both hands, its spiked head beside her face, one finger tapping a spike, the smile gone cold, staring right
-- wolfkin-man: down on one knee, the greatsword planted point-down in front of him with one paw on its grip, the other fist on his raised knee, ears pinned back, the grin gone, a hard stare to the right
+- wolfkin-man: boots planted wide, the greatsword held low in one paw, its tip dragging the ground behind him, the other fist balled, ears pinned back, the grin gone, a hard stare right
 - wolfkin-woman: feet planted wide, the great axe held across her body at port arms, the haft slanting from her left hip to her right shoulder, ice-blue eyes narrowed to the right, chin high
 
 **victory**
 
-- catkin-man: standing with his feet wide, the warhammer planted head-down beside his boot with one hand on the haft, tossing a two-finger salute off his brow to the right, a big crinkle-eyed grin
+- catkin-man: feet wide, the warhammer tilted forward in one fist like a lecturer's pointer aimed right, the other fist on his hip, mid-lesson with a big crinkle-eyed laugh
 - catkin-woman: standing with her feet apart and one hip out, one forearm leaned on the pink head of the war hammer planted beside her, flashing a V-sign at chest height with a wink
 - dragonkin-man: feet wide apart, the greataxe planted blade-down beside his boot, one clawed hand beckoning to the right for the next challenger, a cruel laughing grin
 - dragonkin-woman: standing with her feet apart, the slab greatsword planted point-down beside her with one hand on its grip, tilting her head to crack her neck, eyes closed, a bored fanged grin, a puff of smoke from her nostrils
@@ -99,11 +99,11 @@
 - dragonkin-man: sitting on the ground with one knee up, tearing into a roast leg of mutton held in one fist, the greataxe leaning upright against his shoulder (A: a huge ripping bite; B: chewing with a cruel grin, juice on his chin)
 - dragonkin-woman: standing with her feet apart, both forearms leaned on the crossguard of the slab greatsword planted upright before her (A: panting, grinning; B: a puff of smoke from her nostrils, a satisfied huff)
 - elf-man: sitting with his legs stretched out and crossed at the ankles, the claymore laid on the ground beside him, one plate of birthday cake on his lap with a single lit candle on it (A: blowing out the candle, cheeks puffed; B: a huge happy bite, frosting on his chin)
-- elf-woman: sitting sideways with her legs folded under her, the great axe lying on the ground beside her, one small cup of pale tea held in both gloved hands (A: a small slow sip, eyes half-lidded; B: the cup lowered, a faint content sigh)
-- human-man: crouched in a deep squat with his knees wide, the iron maul standing head-down against his knee, holding one thick slice of buttered bread in both big hands (A: a big careful bite; B: chewing slowly, eyes closed, content)
+- elf-woman: sitting sideways with her legs folded under her, the great axe lying on the ground beside her, her gloved hands folded in her lap, head bowed (A: head bowed, a slow breath; B: head lifted, a faint solemn smile)
+- human-man: sitting on the ground with his legs out, the iron maul standing head-down beside his knee, dabbing ointment onto his skinned knuckles (A: a careful dab, wincing; B: blowing on the knuckles, a sheepish smile)
 - human-woman: sitting on the ground leaning back on one hand, her legs folded to one side, the greatsword lying beside her, fanning her flushed face with her other hand (A: fanning fast, cheeks puffed; B: fanning slowly, eyes closed, a lazy grin)
 - orc-man: sitting on the ground with his legs spread wide, the great-falchion standing upright against his shoulder, one big waterskin in his fist (A: a long gulp, head tipped back; B: the waterskin lowered, a loud satisfied gasp)
-- orc-woman: sitting sideways on the warmaul's spiked head laid on its side, her ankles crossed, peeling one blood orange with her fingertips (A: one segment lifted daintily to her lips; B: chewing slowly, eyes closed, savoring it)
+- orc-woman: sitting sideways on the warmaul's spiked head laid on its side, her ankles crossed, dabbing a fleck of blood from her cheek with one lace handkerchief (A: dabbing the cheek, eyes half-lidded; B: a slow satisfied sigh, savouring the memory)
 - wolfkin-man: sitting on his heels, hugging the greatsword planted upright in front of him, one cheek pressed to the flat of its blade, dozing (A: eyes closed, mouth shut; B: mouth open, a little drool)
 - wolfkin-woman: sitting on the ground hugging one knee, the other leg folded, the great axe laid beside her, chin high (A: eyes closed, basking in the sun; B: one eye opening, a proud smirk)
 
@@ -175,7 +175,7 @@
 - catkin-woman: feet set deep apart, the nodachi held upright at her side with the edge turned out, two fingers of her free hand pressed along the flat, eyes closed, brows drawn
 - dragonkin-man: a low lunge stance with his bare clawed feet wide, the glaive held at a slant in both hands with its crescent blade angled forward and down toward the right at knee height, the smile gone, one eye narrowed
 - dragonkin-woman: standing side-on with her feet apart, the zweihander held upright in both hands a hand's width before her face, one cold violet eye showing past the flamed blade
-- elf-man: standing with one foot forward, the nodachi held upright at his side in one hand, the other hand raised palm-out at shoulder height toward the right, the languid smile gone, cold violet eyes
+- elf-man: feet together and side-on, the nodachi point-down along his leg, the other hand examining his nails at chest height, the languid smile gone cold, eyes sliding right
 - elf-woman: feet apart, the leaf-bladed greatsword planted point-down in front of her, both white-gloved hands stacked on its pommel, head bowed, cold grey eyes raised to the right
 - human-man: a cool side stance with his feet a stride apart, the zweihander held in both hands at his hip with its flame point angled up toward the right at throat height, the parrying hooks gleaming, utterly still
 - human-woman: crouched low on bent knees with her feet wide, one hand gripping the long hilt that rises behind her shoulder, the nodachi still on her back, her drowsy eyes snapped open and cold to the right
@@ -188,7 +188,7 @@
 
 - catkin-man: standing with his feet together, the nodachi pointing down at his side after one snap of the wrist to flick it clean, eyes shut, not even looking
 - catkin-woman: standing with her heels together, the nodachi planted point-down beside her in one hand, the other hand raised flat before her chest in a one-handed prayer, a small bow, eyes closed
-- dragonkin-man: standing on one foot with the other heel tucked up behind his knee, the glaive upright at his side, blowing a kiss to the right with a wink
+- dragonkin-man: a slow pirouette on the ball of one bare foot, the glaive upright close at his side turning with him, his free hand trailing out at hip height, a flirty smile
 - dragonkin-woman: standing with her heels together, the zweihander planted point-down beside her in one hand, her free hand tucking a stray strand behind one horn, eyes already closed, not looking back
 - elf-man: standing in profile with one foot pointed forward, the nodachi upright at his side, one hand laid on his chest, chin raised and eyes closed, holding perfectly still as if for a portrait
 - elf-woman: standing with her feet together, the greatsword held upright before her, slowly wiping its leaf blade with a black cloth in her other hand, eyes closed, a cold calm face
@@ -219,14 +219,14 @@
 - catkin-man: sitting on the ground with his knees drawn up, the nodachi standing upright between his knees, both arms hugging its hilt, dozing (A: head bowed onto his arms, eyes shut; B: one ear twitching, one gold eye cracked open)
 - catkin-woman: kneeling in seiza on her heels, hands resting on her thighs, the nodachi in its black sheath laid on the ground beside her knees, eyes closed (A: breathing in, the shoulders lifting; B: a slow breath out, one ear flicking)
 - dragonkin-man: sitting on the ground with one leg folded under him, rubbing the sole of his other bare clawed foot, the glaive lying on the ground beside him (A: pressing his thumbs into the sole, wincing; B: wiggling his toes, a relieved sigh)
-- dragonkin-woman: standing with her feet together, both hands folded on the pommel of the zweihander planted upright point-down before her, eyes closed, breathing slowly (A: a slow breath in, the shoulders rising; B: a long breath out, the shoulders settling)
+- dragonkin-woman: kneeling on one knee, the zweihander laid on the ground before her with one hand resting on its grip, head bowed, eyes closed in stillness (A: a slow breath in; B: a long breath out, a strand of hair drifting)
 - elf-man: sitting with his legs folded neatly to one side, the nodachi standing upright against his arm, dozing upright with his chin raised, posed even in sleep (A: eyes closed, a tiny satisfied smile; B: one eye cracked open, checking his pose)
 - elf-woman: kneeling in seiza on her heels, the greatsword laid on the ground at her side, sipping from one cracked porcelain teacup held in both white-gloved hands (A: a small sip, eyes closed; B: the cup lowered to her lap, gazing into it, a quiet sigh)
 - human-man: sitting cross-legged on the ground, the zweihander standing upright against his shoulder, his hands resting on his knees, eyes closed in slow, even breathing (A: a slow breath in, the chest rising; B: a slow breath out, the shoulders settling)
 - human-woman: sitting on the ground with her knees drawn up and her arms folded, leaning back against the nodachi standing upright behind her, dozing (A: chin dropped on her chest, a snot bubble swelling at her nose; B: the bubble popped, one eye cracked open)
-- orc-man: squatting on his heels with his knees wide in the hakama, the glaive leaning upright against his shoulder, eating one steamed bun held in one hand (A: a neat bite; B: chewing, eyes closed, a calm smile)
+- orc-man: sitting with his legs folded to one side, the glaive laid on the ground beside him, drawing its white tassel slowly through his fingers, eyes half-closed (A: the tassel sliding through his fingers; B: a calm courteous smile)
 - orc-woman: standing with her ankles crossed, one shoulder leaned against the nagamaki planted point-down upright beside her, eyes closed, humming (A: eyes closed, humming softly; B: one eye opened, a teasing smile)
-- wolfkin-man: sitting on the ground with his legs crossed at the knee, leaning back on one gloved paw, the zweihander laid on the ground beside him, fanning his muzzle with the other paw (A: fanning lazily, eyes half-lidded; B: a bored yawn, fangs showing)
+- wolfkin-man: sitting on his heels with his back straight, the zweihander laid on the ground beside him, brushing a speck of dust off his white kid gloves (A: brushing the glove, a disdainful sniff; B: inspecting it, chin raised)
 - wolfkin-woman: sitting on the ground with one knee up and an arm draped over it, the longsword leaning upright against her shoulder, eating one big sausage on a stick (A: a huge bite of the sausage; B: chewing with bulging cheeks, eyes shut in bliss)
 
 **work**
@@ -299,7 +299,7 @@
 - dragonkin-woman: standing with her feet apart, the naginata thumped down butt-first beside her boot, her other hand held out palm-up toward the right for the toll, a cold stare
 - elf-man: feet set wide, the glaive held at a slant across in front of his body in both hands, its butt by his left boot, barring the way, chin down, an unblinking stare to the right
 - elf-woman: standing with her weight on one hip, the naginata upright at her side in one gauntlet, the back of her other gauntlet flicked toward the right in dismissal, chin high, a haughty half-lidded stare
-- human-man: feet planted wide, the halberd gripped upright before him in both hands, its axe blade beside his face, the short sword at his hip, the grin gone, bloodshot eyes narrowed to the right
+- human-man: feet apart, spitting in one palm and gripping the halberd again, its butt by his boot, the short sword at his hip, the grin gone, bloodshot eyes narrowed right
 - human-woman: a low guard with her knees bent and her feet apart, the glaive's curved blade angled forward and down toward the right at knee height, the butt up behind her elbow, lips pressed flat, a cold stare to the right
 - orc-man: feet planted wide, one gauntlet raised palm-out at shoulder height in a halt, the other gripping the halberd upright beside him, jaw set, a hard stare to the right
 - orc-woman: a lancer's couched stance with her feet staggered, the boar spear tucked under her right arm and angled forward and up toward the right, her left hand on the shaft ahead, looking down her nose to the right, no smile
@@ -309,7 +309,7 @@
 **victory**
 
 - catkin-man: heels together and back straight, a crisp salute at his brow, the halberd at order arms beside his right boot, the wide eyes still dead-serious
-- catkin-woman: standing at attention with her heels together, the glaive upright at her side, one gloved hand on her chest in a cold, formal half-bow to the right, eyes closed
+- catkin-woman: standing at her post with her heels together, the glaive spun once at her side and snapped back upright beside her boot with a click, her cold eyes closed, ears still
 - dragonkin-man: heels together, the halberd upright at his side, his free hand held out palm-down to the right for a kiss of fealty, a half-lidded fanged smirk
 - dragonkin-woman: standing with her heels together, the naginata upright at her side, tucking one gold toll coin into her belt pouch with a crisp, satisfied nod
 - elf-man: feet together, the glaive planted upright beside his boot, one hand resting on the shaft, giving one slow nod with his eyes closed
@@ -340,16 +340,16 @@
 
 - catkin-man: kneeling on his heels with his back perfectly straight, paws flat on his thighs, the halberd laid on the ground beside him (A: eyes closed, a deep breath in; B: a slow breath out, the shoulders dropping)
 - catkin-woman: standing at ease asleep on her feet, both hands stacked on the glaive's upright shaft, her chin resting on her hands (A: eyes closed, perfectly still; B: one ear twitching, the eyes still closed)
-- dragonkin-man: sitting with his legs stretched out and crossed at the ankle, leaning back on both hands, the halberd laid on the ground beside him, his face tipped up to the sun (A: eyes closed, basking; B: one eye cracked open, a smirk)
-- dragonkin-woman: sitting on the ground with one knee up and her forearm resting on it, the naginata standing upright against her shoulder, holding one steaming wooden bowl of butter tea (A: blowing on the bowl; B: a long sip, eyes closed)
-- elf-man: squatting on his heels with his forearms on his knees, the glaive leaning upright against his shoulder, chewing one strip of dried jerky (A: tearing off a bite; B: chewing slowly, eyes on the distance)
+- dragonkin-man: kneeling on one knee, the halberd planted upright beside him with one hand on its shaft, head bowed, eyes closed (A: eyes closed, a calm regal breath; B: the chin lifted, a proud look to the right)
+- dragonkin-woman: sitting on the ground with one knee up and her forearm resting on it, the naginata standing upright against her shoulder, rolling her stiff neck (A: head tilted to one side, a stern wince; B: head tilted the other way, a small satisfied breath)
+- elf-man: sitting on his heels, the glaive leaning upright against his shoulder, eyes closed, as still as stone, one fallen leaf settled on his collar (A: still, eyes closed; B: a slow breath, the leaf sliding off)
 - elf-woman: sitting on the ground with her legs folded neatly to one side, the naginata standing upright beside her, fanning herself with a small lace fan (A: fanning herself, eyes closed; B: the fan lowered, a satisfied little sigh)
 - human-man: lying curled on his side with his knees drawn up, one forearm over his eyes, groaning, the halberd laid behind him, the short sword at his hip (A: a long groan, the forearm pressed over his eyes; B: the forearm lifted, wincing at the light)
 - human-woman: sitting on the ground hugging the upright glaive, her cheek against the shaft, her legs folded to one side, dozing after a night on watch (A: eyes closed, breathing slow; B: jerked awake, eyes snapped open, pretending she never slept)
 - orc-man: sitting on the ground with one knee up, the halberd leaning upright against his shoulder, kneading one sore shoulder with a gauntleted hand (A: pressing in hard, a wince; B: rolling the shoulder, a low relieved grunt)
-- orc-woman: sitting with her legs folded neatly to one side, the boar spear laid on the ground beside her, eating one small cream puff with dainty bites (A: a dainty bite of the cream puff; B: dabbing her lips with a lace handkerchief)
+- orc-woman: sitting with her legs folded neatly to one side, the boar spear laid on the ground beside her, straightening her gilt sash with prim little tugs (A: tugging the sash straight, chin up; B: a refined little sigh)
 - wolfkin-man: standing at ease with one shoulder leaned on the halberd planted upright beside him, arms folded over the toll purse at his belt (A: eyes half-closed, a long fanged yawn; B: one eye open, a paw tightening on the purse)
-- wolfkin-woman: kneeling in seiza on her heels, back straight, the spear laid on the ground beside her knees, peeling one boiled egg with neat precise fingers (A: peeling away the shell; B: one small precise bite)
+- wolfkin-woman: kneeling in seiza on her heels, back straight, the spear laid on the ground beside her knees, tightening the strap of one gold vambrace with neat tugs (A: a tug, a stern frown; B: a curt satisfied nod)
 
 **work**
 
@@ -389,7 +389,7 @@
 - catkin-woman: feet apart, the tall tower shield carried at her left side by its top edge with its foot near her boot, the flanged mace propped upright against her right shoulder, scowling to the right
 - dragonkin-man: standing tall with his heels together, the heater shield on his left arm held flat against his side, the arming sword held upright before his chest in a guard's carry, a solemn watchful stare to the right
 - dragonkin-woman: feet apart, the short spear upright with its butt by her right boot and her hand on the shaft, the dragon-scale kite shield held low at her side on her left arm, a stubborn frown
-- elf-man: standing with one hip out, the round shield hanging at his left side on its strap, the arming sword held upright with its flat resting against his right shoulder, chin raised to the right
+- elf-man: heels together and back straight as if on parade, the round shield upright on his left arm before his chest, the arming sword point-down at his right side, a haughty look right
 - elf-woman: feet apart, the kite shield slung on her back, the flanged mace in her right hand tapping into her left palm at waist height, a stern frown to the right
 - human-man: feet staggered with the left foot forward, the lion shield on his left arm turned to the right at chest height, the longsword held low behind his right hip, a calm stare to the right
 - human-woman: standing with her feet together, the kite shield on her left arm held across her waist, the broadsword held point-down along her right leg, a flat stare to the right
@@ -425,20 +425,20 @@
 - human-woman: feet braced apart, one gauntleted finger pressed to her closed lips, the broadsword held point-down at her side, the kite shield on her other arm, cold blue eyes to the right
 - orc-man: feet planted wide, the bronze-bossed shield lowered on his left arm, his mace hand pressed to his chest as he takes one deep shaky breath, then a worried, determined frown to the right
 - orc-woman: a low braced stance with her feet wide, the kite shield set before her on its point, the arming sword's point laid across its top edge aimed right, eyes cold
-- wolfkin-man: feet braced, the round shield raised to his eyes facing right, the war axe's bearded head resting on its rim, only his narrowed eyes showing above it
+- wolfkin-man: feet planted wide, the round shield's rim set on the ground and braced with his knee, the war axe held upright beside his face, jaw set, a grim stare right
 - wolfkin-woman: feet apart, the tower shield propped upright beside her, the war hammer's head smacked into her open palm at chest height, a sullen glare to the right with one fang over her lip
 
 **victory**
 
 - catkin-man: standing with his feet apart, the broadsword in one paw, plucking one broken arrow out of the kite shield's face with the other, a calm look
-- catkin-woman: standing with her feet apart, the tower shield planted upright beside her, the flanged mace hanging at her belt, arms folded and her nose turned up in the air, cheeks flushed
+- catkin-woman: standing with her feet apart, the tower shield on her left arm, the flanged mace shaken in a little cheer at chest height, caught mid-cheer, cheeks flushing, the stubborn scowl coming back
 - dragonkin-man: heels together, the heater shield planted upright at his side, the arming sword held upright before his face in a knight's salute, eyes closed
 - dragonkin-woman: standing with her feet apart, the kite shield lowered at her side, rubbing the back of her neck with the hand that holds the short spear upright, a gruff embarrassed grin and a red blush
 - elf-man: heels together, the arming sword held point-down at his side, the shield on his arm, brushing dust off one shoulder with the back of his gloved hand, a bored look
 - elf-woman: standing with her feet apart, the kite shield resting on its point beside her, the mace in her other hand, wagging a scolding finger to the right, cheeks pink, eyes turned away
 - human-man: standing with his heels together, the lion shield on his left arm, sliding the longsword home into its sheath at his hip with his eyes closed, the faintest smile
-- human-woman: standing with her feet apart, the kite shield resting on its point against her leg, the broadsword point-down in her other hand, giving one slow deadpan thumbs-up at chest height
-- orc-man: standing with his feet apart, the shield lowered at his side, wiping his brow with the back of his mace hand, a shaky, relieved smile
+- human-woman: standing with her feet apart, the broadsword point-down at her side, knocking her gauntleted knuckles twice on the kite shield's gold cross, a flat deadpan stare, one corner of her mouth twitching
+- orc-man: feet apart and knees wobbling, the huge shield lowered on his arm, the mace hanging from his hand, blowing out a huge relieved breath with puffed cheeks, a shaky smile
 - orc-woman: standing with her feet apart, the kite shield on her arm, the arming sword's flat tapped twice against its rim at chest height, a calm small smile
 - wolfkin-man: feet apart, the round shield set down on its rim in front of him, both paws stacked on its top edge, the war axe hanging at his belt, one slow nod
 - wolfkin-woman: standing with her feet apart, the war hammer resting head-down by her boot, the tower shield on her arm, rubbing her nose with one knuckle, a grudging pleased look, cheeks faintly pink
@@ -453,7 +453,7 @@
 - elf-woman: kneeling on one knee, the kite shield and mace laid beside her, polishing one dented bronze helmet that is not hers with a cloth, muttering, cheeks pink
 - human-man: standing with his feet apart, the lion shield on his back and the longsword sheathed at his hip, reading one small letter under the king's red seal, a faint sad smile
 - human-woman: sitting on her heels, the kite shield leaning upright beside her, the broadsword laid on the ground, stitching a gold cross onto a small blue cloth in an embroidery hoop
-- orc-man: sitting cross-legged, the shield leaning upright beside him with the mace against it, knitting a long green scarf on two needles, the yarn ball in his lap
+- orc-man: sitting on his heels, the shield leaning upright beside him with the mace against it, both fists balled at his chest, eyes squeezed shut, mouthing a pep talk to himself
 - orc-woman: standing with her feet apart, the kite shield leaning upright beside her and the arming sword point-down against it, calmly braiding her own copper hair into a short plait at her neck
 - wolfkin-man: sitting with one knee up, whittling one small wooden wolf with a knife, curls of shavings at his boots, the war axe and the round shield laid on the ground beside him
 - wolfkin-woman: standing with one hip against the tower shield propped upright beside her, the war hammer hooked on her belt, riffling one deck of cards from hand to hand at chest height, a sullen scowl
@@ -463,9 +463,9 @@
 - catkin-man: sitting on the kite shield laid flat, knees apart and boots planted, the broadsword laid beside him, drinking from one big mug of warm milk held in both paws (A: a small careful sip; B: the mug lowered, a white milk moustache on his muzzle)
 - catkin-woman: sitting on the ground with her legs folded to one side, the tower shield planted upright beside her, the flanged mace by her boot, eating one sweet bun (A: a big indignant bite; B: chewing, cheeks full, her scowl softening)
 - dragonkin-man: standing with his feet apart, leaning both forearms on the top of the heater shield planted upright before him, the arming sword at his hip, eyes closed (A: a deep breath in, shoulders lifting; B: shoulders slumped, a long breath out)
-- dragonkin-woman: sitting on the ground with her knees drawn up, the kite shield leaning against her side, the short spear upright against her shoulder, eating one wedge of hard cheese (A: a big bite of the cheese; B: chewing, a gruff contented look)
+- dragonkin-woman: sitting on the kite shield laid flat, knees apart and boots planted, the short spear upright against her shoulder, elbows on her knees, panting (A: head down, panting; B: blowing a loose lock off her face, gruff)
 - elf-man: sitting sideways with his legs folded neatly, the round shield and the arming sword laid beside him, dabbing his brow with one lace handkerchief (A: dabbing his brow, eyes closed; B: inspecting the handkerchief with a sniff)
-- elf-woman: sitting on her kite shield laid flat on the ground, the mace beside her boot, gnawing one hard ship's biscuit held in both gauntlets (A: tapping the biscuit on the shield rim, clonk; B: biting it with a grimace, eyes watering)
+- elf-woman: sitting on her kite shield laid flat on the ground, the mace beside her boot, rubbing a scuff off the shield's rim with her thumb (A: rubbing the scuff, scolding it under her breath; B: a satisfied, secretly warm little smile)
 - human-man: kneeling on his heels, the longsword sheathed at his hip and the lion shield laid face-up before his knees, hands on his thighs, head bowed in a quiet prayer (A: eyes closed, lips moving; B: head raised, the faintest smile)
 - human-woman: sitting cross-legged on the ground with her back against the kite shield stood upright on its rim, the broadsword laid across her lap, meditating (A: eyes closed, a slow breath in; B: a slow breath out, the shoulders dropping)
 - orc-man: sitting with his knees drawn up and his arms around them, the shield leaning upright against his back, the mace at his feet (A: head up, blinking slowly; B: head nodded down onto his knees, dozing)
@@ -499,7 +499,7 @@
 - elf-man: standing square with his feet apart, the two long elven knives crossed at the wrists before his chest, the blades rising past his shoulders, a bored, cold half-smile at the viewer over the crossed steel
 - elf-woman: swaying her hips on the toes of one bare foot, one curved saber raised behind her head and the other swept low across her hips, the coin fringe and slit skirt swirling, a sultry half-lidded smile at the viewer
 - human-man: one bearded axe propped on his shoulder, the other hanging from his hand, walking off to the left with his body three-quarter front, his face turned to the viewer with a sly sidelong smirk
-- human-woman: one boot crossed behind the other, the two kukris tumbling in an arc between her hands at chest height, her bored violet eyes on the viewer instead of the blades, a faint sarcastic smirk
+- human-woman: a slouching side step with her weight on one hip, one kukri in reverse grip along her forearm before her face, the other hanging loose by her thigh, bored half-lidded eyes on the viewer, a sarcastic smirk
 - orc-man: leaning back on one leg with the other boot crossed in front, one hand axe flipping above his open palm, the other dangling from his fingers, a flirty smirk at the viewer, one eyebrow raised
 - orc-woman: mid-spin on one booted heel, the two crescent-moon blades held out wide at both sides in a gleaming circle, the black fur mantle swirling, a disdainful sidelong look at the viewer
 - wolfkin-man: crouched low in a drawing stance with one knee bent forward, the katana a paw's width out of its sheath at his sash, the wakizashi sheathed beside it, cold eyes on the viewer
@@ -548,7 +548,7 @@
 - orc-man: a low wide crouch, one hand axe raised beside his head ready to throw, the other held low by his knee, the smirk gone flat, a cold stare to the right
 - orc-woman: standing tall with her chin raised, one crescent blade pointed straight down at the ground before her in a command to kneel, the other hooked at her gold belt, lips curled in disdain to the right
 - wolfkin-man: knees bent, the katana pushed a paw's width out of its sheath by his thumb, the right paw on its grip, the wakizashi beside it, eyes narrowed right
-- wolfkin-woman: a low crouch on the balls of her feet, both short swords crossed in reverse grip before her chest, silver eyes wide open over the blades
+- wolfkin-woman: slouched with her feet apart, one short sword pointed lazily at the right at arm's length, the other hanging loose, one half-lidded eye opening, a bored, menacing stare
 
 **victory**
 
@@ -557,7 +557,7 @@
 - dragonkin-man: feet apart, both war picks hooked by their spikes in his belt, one open clawed palm held out to the right for his pay, one brow ridge raised
 - dragonkin-woman: standing with her feet together, one sickle twirling on a finger, the other sickle hooked on her belt, the silver locket opened in her free hand, a dreamy sigh and a blush
 - elf-man: feet apart, one long knife tucked into the chest harness and the other held loose, holding up one long itemised bill to the right, a cold half-smile
-- elf-woman: standing with her bare feet crossed, both sabers held point-down together in one hand, blowing a kiss from the fingertips of the other with a wink
+- elf-woman: on the balls of her bare feet, hips swaying, one saber balanced upright by its pommel on her fingertip at chest height, the other at her hip, a sultry smile
 - human-man: standing with his weight on one leg, a lazy shrug with both hands at chest height, an axe hooked loosely in each hand, eyebrows raised, a cool smirk
 - human-woman: standing with her weight on one hip, one kukri tucked in her thigh holster, the other held low, one hand raised at chest height with four fingers up, rating the foe a four
 - orc-man: feet apart, both hand axes hooked on his belt, a finger gun pointed to the right with a little recoil flick and a wink
@@ -583,10 +583,10 @@
 **rest**
 
 - catkin-man: sitting on his heels with one elbow on his knee and his chin in his paw, both sai tucked in his belt (A: a huge fanged yawn; B: mouth shut, eyes half-lidded and smug)
-- catkin-woman: sitting on the ground with one knee up and the other foot jiggling restlessly, both curved daggers sheathed at her knife belt, eating one ripe peach (A: a juicy bite; B: chewing, the foot still jiggling)
-- dragonkin-man: sitting on the ground with his knees up, a dented tin cup of black tea in one hand, both war picks lying beside his boots (A: a slow sip; B: the cup lowered, a flat sigh of steam)
+- catkin-woman: standing on one foot, the other boot pulled up behind her in one hand in a long thigh stretch, the curved daggers sheathed at her knife belt (A: the heel pulled in, eyes closed, a satisfied hum; B: her tail swaying for balance, a cheeky grin)
+- dragonkin-man: sitting on the ground with his knees up, both war picks lying beside his boots, flicking one pebble away with a claw tip, bored (A: a lazy flick; B: a flat, dry sigh of smoke)
 - dragonkin-woman: lying curled up on one side, knees drawn in, the twin sickles laid along her back, the silver locket clasped in both hands at her lips (A: eyes closed, a sweet smile; B: one eye opening, checking the locket)
-- elf-man: squatting deep on his heels, both long knives laid on the ground beside him, eating dates one by one from a small cloth twist (A: a date popped into his mouth; B: the stone spat into his palm and counted)
+- elf-man: sitting with one knee up and his wrist on it, both long knives laid beside him, eyes closed, timing his own break by counting under his breath (A: lips moving, counting; B: one eye open, unimpressed)
 - elf-woman: sitting on the ground with one leg stretched out and the other knee bent, both sabers lying beside her, rubbing her bare ankle under the gold anklets (A: pressing her thumbs into her ankle, wincing; B: rolling the ankle, a relieved sigh)
 - human-man: sitting on the ground with his knees drawn up and his arms crossed on them, his chin on his arms, both axes laid beside his boot, alone (A: eyes half-lidded, watching the distance; B: a sidelong glance back over his arm)
 - human-woman: sitting with her legs folded to one side, leaning on one hand, both kukris in their thigh holsters, one bottle of cold cider in her other hand (A: a long sip, eyes half-lidded; B: the bottle lowered, a bored sigh)
@@ -624,7 +624,7 @@
 - human-woman: tripping forward across the panel mid-stumble, one heel kicked up behind her, the sabre thrust straight out ahead at full reach by pure accident, her free hand flailing, a dopey surprised grin at the viewer
 - orc-man: standing side-on with his hip cocked and one shoe forward, the sabre held upright at face height, a gloved thumb drawn along its edge, looking down his nose at the viewer past the blade
 - orc-woman: a cool, still flamingo stance on one boot with the other knee raised, the scimitar extended out to the side at shoulder height, the emerald half-cape fluttering, one eyebrow raised at the viewer
-- wolfkin-man: one paw pressed over his heart on the silver chain, chest out and feet apart, the cavalry sabre held point-down at his side, the velvet cape swept back, a noble half-smile at the viewer
+- wolfkin-man: standing tall and side-on with his heels together, the cavalry sabre laid flat across both upturned paws before his chest as if presenting it to his liege, the velvet cape swept back, chin raised, a noble half-smile at the viewer
 - wolfkin-woman: turning on the ball of one heeled boot, one hand sweeping a golden curl back, the curved sabre held low behind her hip, the pelisse swinging, looking down her nose at the viewer with a superior smirk
 
 **idle**
@@ -713,7 +713,7 @@
 - human-man: sitting on the ground with his legs folded to one side, the rapier sheathed at his hip, dabbing his brow with one lace handkerchief (A: dabbing his brow, eyes closed; B: the handkerchief fluttered aside, a dramatic sigh)
 - human-woman: sitting on the ground with her legs folded to one side, the sabre lying beside her, staring blankly into space, no thoughts at all (A: staring blankly, the mouth hanging a little open; B: a slow blink, a dopey smile)
 - orc-man: standing at rest with his heels together, the sabre point-down before him, both gloved hands stacked on its pommel, perfect posture even resting (A: eyes closed, perfectly still; B: one brow twitching in disdain)
-- orc-woman: sitting with one knee up and a forearm resting on it, the scimitar leaning upright beside her, eating one round rice cake (A: a small crisp bite; B: chewing, utterly deadpan)
+- orc-woman: sitting with one knee up and a forearm resting on it, the scimitar leaning upright beside her, counting her duels on her fingers (A: counting, deadpan; B: staring at her full hands, a flat sigh)
 - wolfkin-man: sitting cross-legged on the ground, one wooden bowl of the cook's stew in one paw and a spoon in the other, the sabre at his hip (A: the spoon at his muzzle; B: eyes closed in bliss, savouring it)
 - wolfkin-woman: curled up on her side with her tail wrapped round her, knees drawn in, the sheathed sabre laid along her back, taking a beauty nap (A: asleep, a small smile; B: one eye cracked open, checking no one saw)
 
@@ -782,12 +782,12 @@
 **serious**
 
 - catkin-man: feet planted wide, head lowered, slowly cracking his wrapped knuckles in front of his chest, the prize belt round his waist, a dark fanged sneer right
-- catkin-woman: a low crouch on the balls of her steel-capped boots, one coral-wrapped hand flat on the ground, ears flat, tail bristling, a feral snarl to the right
+- catkin-woman: standing with one steel-capped boot forward, re-tightening the coral wrap on one hand with her teeth, the other fist balled, tail bristling, a feral snarl to the right
 - dragonkin-man: feet planted wide, chin down, tapping his taped fists together twice in front of his chest, a flat stare right
 - dragonkin-woman: balanced on one leg in a crane stance, the other knee lifted, both fists in their spiked knuckle wraps raised in a guard, her tail curled for balance, the grin gone, eyes sharp to the right
 - elf-man: a deep horse stance on bare feet, one iron-guarded fist drawn back at his hip, the other palm pushed forward to the right, the smile gone, his calm eyes hard
 - elf-woman: feet planted wide, both white-wrapped fists held up in a high guard before her face, peeking between them, the grin gone, fierce eyes to the right
-- human-man: a deep horse stance with his bare feet wide, both knuckle-dustered fists pressed together before his chest, the grin gone, a hard stare to the right
+- human-man: bare feet apart, one foot stamped down into a temple stance, both knuckle-dustered fists coming up into a high guard, the cocky grin gone, eyes cold to the right
 - human-woman: feet planted wide, one bandaged fist pointed straight at the foe to the right, the other fist on her hip, chin up, a cocky glare
 - orc-man: bare feet together, a wrapped fist pressed into his open palm before his chest in a martial salute, his calm eyes gone hard, staring to the right
 - orc-woman: feet planted wide and knees bent, rolling her shoulders, both wrapped fists clenched at her hips, the smirk gone, glaring right
@@ -799,7 +799,7 @@
 - catkin-man: standing with his feet wide, one wrapped paw cupped behind his ear for the boos, the other fist on his hip, the prize belt round his waist, sneering
 - catkin-woman: standing with her feet apart and one boot planted forward, dangling a fresh knuckle-wrap trophy from one coral-wrapped fist at chest height, a cocky fanged grin
 - dragonkin-man: feet apart, arms loose at his sides, rolling his thick neck to one side with a crack, eyes closed
-- dragonkin-woman: standing with her feet apart, patting her rumbling belly with one spiked knuckle wrap, giving a thumbs-up with the other, a toothy grin
+- dragonkin-woman: standing with her heels together, one spiked knuckle wrap pressed into her open palm in a quick temple bow, peeking up with a brash toothy grin
 - elf-man: standing on bare feet apart, patting the flour off his forearms in a little white puff, a warm, contented smile
 - elf-woman: bending forward from the waist with her feet apart, one wrapped hand held out low to the right to help a fallen foe up, a big friendly grin
 - human-man: standing with his bare feet apart, wiping his thumb across his nose, the other knuckle-dustered fist on his hip, a cocky grin to the right
@@ -813,7 +813,7 @@
 
 - catkin-man: standing with his feet apart, the lemon-yellow prize belt held up in both paws at chest height, breathing on its big buckle and polishing it with a thumb, grinning at his reflection
 - catkin-woman: standing with her feet apart, counting the trophy knuckle-wraps hanging on her belt with one finger, her other coral-wrapped fist on her hip, a smug grin
-- dragonkin-man: sitting with one knee up, whittling a small wooden boat with a pocket knife, curls of shavings at his feet, a quiet look
+- dragonkin-man: sitting with one knee up, mending one torn fishing net draped across his knee with a big wooden needle, a quiet look
 - dragonkin-woman: standing with her feet apart, the spiked knuckle wraps on her hands, sneaking one stolen shrine dumpling to her mouth, eyes darting guiltily to the side
 - elf-man: standing on bare feet apart, moving through a slow tai-chi form, both arms circling at chest height, eyes half-closed, breathing slowly
 - elf-woman: standing with her feet apart, curling one heavy round stone in one wrapped fist, the other fist on her hip, counting the reps out loud with a grin
@@ -835,9 +835,9 @@
 - human-man: sitting on the ground with one knee up, his bare feet planted, chewing one long straw (A: chewing the straw, eyes half-lidded; B: the straw flicked to the other corner of his mouth, a cocky grin)
 - human-woman: standing bent over with her bare feet apart and her bandaged hands on her knees, catching her breath (A: bent over, panting; B: straightened, wiping her brow with a forearm, grinning)
 - orc-man: sitting cross-legged on the ground, one bare foot pulled into his lap, rubbing its calloused sole with both hands (A: kneading the sole with his thumbs, wincing; B: wiggling his toes, a relieved sigh)
-- orc-woman: sitting on the ground leaning back on one hand, legs stretched out and crossed at the ankle, chewing one strip of dried mango (A: tearing off a bite with her teeth; B: chewing with a grin, still panting)
+- orc-woman: sitting on the ground with her knees apart, slapping her wrapped fists together, panting, still itching for a match (A: fists smacked together, panting; B: a cocky grin to the right)
 - wolfkin-man: sitting with one knee up and his forearm draped over it, kneading his sore shoulder with the other taped fist, the spiked knuckle wraps on his paws (A: pressing in, wincing; B: rolling the shoulder, relieved)
-- wolfkin-woman: sitting on her heels with her knees wide, gnawing one big roast turkey leg held in a taped fist (A: a huge tearing bite; B: laughing with her cheeks full)
+- wolfkin-woman: sitting on her heels with her knees wide, prodding a fresh bruise on her ribs with one taped fist (A: a poke, a wince; B: a big laugh, head tipped back)
 
 **work**
 
@@ -938,7 +938,7 @@
 - dragonkin-woman: kneeling on one knee, one black rose laid on the ground before her like a calling card, the urumi coiled in loose loops over her shoulder and down one arm, the veil drifting, a teasing heavy-lidded smile at the viewer
 - elf-man: standing side-on with his feet apart, the huge war scythe held behind his neck across both shoulders with his wrists draped over the snath, the curved blade hooking down past his hip, a flat patient stare at the viewer
 - elf-woman: strolling sideways across the panel at a garden-walk pace, the open black lace parasol tilted behind her head, one gloved hand raised before her lips, the long skirt swaying, a prim amused smile at the viewer
-- human-man: bare feet apart, one arm hooked over the stock of the iron anchor planted upright beside him, its chain looped round his forearm, the other fist raised mid-shanty, a huge open-mouthed laugh at the viewer
+- human-man: bare feet planted wide, the heavy iron anchor hoisted overhead in both hands like a strongman's stone, its chain swinging down his back, his round belly out, bellowing a shanty in a huge open-mouthed laugh at the viewer
 - human-woman: one sea boot planted forward, the small iron anchor hoisted on her shoulder by its shank, the chain looped down her arm, her other fist on her hip, a big tipsy laugh at the viewer, cheeks flushed
 - orc-man: walking from left to right on bare feet, the long galley oar dragged behind him by one hand, its iron-shod blade scraping the ground, the broken shackle swinging, a dry, unimpressed scowl at the viewer
 - orc-woman: the follow-through of a big swing, the frying pan just swung up beside her head with a ringing clang star, her other hand on her hip, one boot forward, a warm knowing smile at the viewer
@@ -947,7 +947,7 @@
 
 **idle**
 
-- catkin-man: feet apart, the frying pan hanging by its handle from his right paw, its iron face down by his knee, the left paw raised politely open, a friendly grin to the right
+- catkin-man: a cheerful boxer's stance, left foot forward, the frying pan held up like a shield at chest height in his right paw, its iron face to the right, the left paw open, grinning
 - catkin-woman: standing with her weight on one hip, the sickle held low in her right hand, the weighted chain hanging in loose loops from her left, a sultry smile to the right
 - dragonkin-man: feet planted wide, the chain wrapped round his right fist with the anvil hanging from it beside his boots, his left fist on his hip, beaming to the right
 - dragonkin-woman: standing with one foot forward, the urumi's hilt in her right hand, its flexible blade wound in loose loops round her right forearm and hanging to her knee, her left hand on her hip
@@ -985,8 +985,8 @@
 - elf-woman: feet apart, the closed parasol pointed down to the right like a rapier, the hidden blade bared at its tip, the free hand behind her back, a cold rose-pink stare
 - human-man: bare feet planted wide, the anchor's chain wound round one fist, the iron anchor hanging short by his knee ready to swing, the laugh gone, a hard squint to the right
 - human-woman: feet planted wide, one hand on the shank of the anchor standing upright beside her boot, the other pointing the way to the right, the tricorne tipped low, a hard squint, cheeks still flushed
-- orc-man: feet apart, arms folded over his chest, the oar standing upright against his shoulder, chin down, a cold stare to the right
-- orc-woman: feet apart, the frying pan held upright before her chest in both hands, the warm smile gone, one brow raised in a mother's stare to the right
+- orc-man: feet planted wide in a rower's brace, the long oar gripped low in both fists and angled forward with its iron-shod blade by his knee toward the right, a dry hard scowl
+- orc-woman: feet apart, the frying pan swung back by her hip in one hand, the other fist on her hip, the warm smile gone, one brow raised in a mother's stare
 - wolfkin-man: feet planted wide, the grin gone, the meteor hammer's spiked ball spinning in a slow tight circle at his side on a short length of chain, the rest gathered in his other paw, eyes hard to the right
 - wolfkin-woman: feet apart, the war scythe planted upright, one fingertip trailing slowly along the curved blade beside her face, a cold half-lidded smile to the right
 
@@ -996,11 +996,11 @@
 - catkin-woman: standing with her feet crossed, the chain coiled round her forearm, the sickle tucked in her obi, blowing a kiss from her fingertips with a wink
 - dragonkin-man: crouched on his heels beside the anvil at his feet, patting it like a good dog, the chain looped round his forearm, beaming
 - dragonkin-woman: standing with one hip out, the urumi wound neatly round her waist, tossing one black rose to the right, a teasing smile
-- elf-man: heels together, the war scythe upright beside him, tucking one coin into the pouch at his belt, his fee, the flat stare unchanged
+- elf-man: feet apart, the war scythe upright beside him in one hand, plucking one stray wheat stalk off its curved blade and tucking it behind his ear, a flat, patient stare
 - elf-woman: a small curtsy with one foot slid behind the other, the closed parasol held point-down at her side, the other hand lifting the skirt hem, a prim smile
 - human-man: up on one bare foot in a sailor's hornpipe kick, arms folded across his chest, the iron anchor standing upright beside him, roaring with laughter
 - human-woman: standing with her feet wide, one sea boot propped on the anchor lying on the ground, one fist raised to shoulder height, belting out a shanty, cheeks flushed
-- orc-man: standing with his feet apart, the oar upright in one fist, brushing dust off one shoulder with the back of his other hand, a bored look
+- orc-man: feet planted wide, the long oar upright beside him in one fist, the other hand pressed to the small of his back as he cracks it, eyes shut, a dry grunt
 - orc-woman: standing with her feet apart, the frying pan held up flat in one hand at chest height, chalking a tally mark on its bottom with the other, a warm smile
 - wolfkin-man: feet apart, bowing deep to a crowd with one arm swept out to the side, the meteor hammer's chain looped over his other forearm, the spiked ball hanging, beaming
 - wolfkin-woman: standing with her feet together, the war scythe upright beside her, tipping the straw hat low with two fingers, humming with her eyes closed, a cruel little smile
@@ -1018,7 +1018,7 @@
 - orc-man: sitting on the ground with one knee up, the oar leaning upright beside him, smoking one short clay pipe, a lazy smoke ring drifting up
 - orc-woman: standing with one hip out, the frying pan hanging from one hand at her side, the other hand about to throw one dart at chest height, one eye shut, aiming right
 - wolfkin-man: standing with his feet apart, spinning one leather ball on the tip of one finger at chest height, the meteor hammer coiled at his boots, grinning
-- wolfkin-woman: standing with her weight on one hip, the war scythe leaning upright against her shoulder, plucking the petals from one red poppy one by one, humming
+- wolfkin-woman: standing with her weight on one hip, the war scythe leaning upright against her shoulder, one small golden pumpkin cradled on her other hip, patting it with a serene, faintly cruel smile
 
 **rest**
 
@@ -1026,7 +1026,7 @@
 - catkin-woman: sitting sideways with her legs folded, the sickle and its coiled chain in her lap, smoking a long thin kiseru pipe (A: a slow draw on the pipe, eyes half-closed; B: one smoke ring blown out, a lazy smile)
 - dragonkin-man: sitting on the anvil with his elbows on his knees, eating a big wedge of cheese held in both hands (A: a huge bite; B: chewing with puffed cheeks, beaming)
 - dragonkin-woman: sitting with her legs crossed at the knee, leaning back on one hand, the urumi coiled in her lap, holding one small cup of black plum wine (A: a slow sip; B: the cup lowered, a slow smile)
-- elf-man: sitting cross-legged, the war scythe laid on the ground beside him, eating one hunk of brown bread (A: tearing off a bite; B: chewing slowly, eyes half-closed)
+- elf-man: sitting on the ground with one knee up, the war scythe planted upright beside him, one arm hooked round its haft, eyes closed (A: eyes closed, unmoving; B: a polite, chilling smile)
 - elf-woman: sitting on the ground with her legs folded neatly to one side, the open parasol tilted beside her at head height to shade her face, dozing politely (A: eyes closed, the head nodding; B: one eye peeking open, a prim little yawn behind her glove)
 - human-man: sitting with his legs stretched out and crossed at the ankle, leaning back against the iron anchor standing upright behind him, holding one tin cup of rum (A: a long swig; B: the cup lowered, smacking his lips with a happy sigh)
 - human-woman: sitting on the ground with her legs crossed, the anchor lying beside her, sucking on one lime wedge against the scurvy, cheeks flushed (A: biting into the lime; B: a puckered sour face, eyes squeezed shut)
@@ -1080,7 +1080,7 @@
 - orc-man: side-on to the right with his feet apart, the horn longbow upright beside him with its lower tip resting on his boot toe, held by the grip, his other hand on his hip, a broody squint
 - orc-woman: knees bent and bouncing as if in the saddle, feet apart, the bow held up before her chest with an arrow nocked and pointed up, her right hand at the string, a bright grin
 - wolfkin-man: feet apart, side-on to the right, the recurve longbow upright in his left paw with its grip at his hip, his right paw raised to shade his eyes as he scans to the right, a squint
-- wolfkin-woman: standing with her feet apart, the shortbow held low at her side in one hand, two fingers of the other hand resting on the arrows in the quiver at her hip, a deadpan look to the right
+- wolfkin-woman: side-on to the right, boots together, the shortbow held low at her side in her left hand, two fingers of her right on the arrows in her hip quiver, a deadpan look
 
 **attack**
 
@@ -1101,11 +1101,11 @@
 
 - catkin-man: feet apart and side-on, a ribbonless arrow nocked, the longbow upright at his waist with the string half-drawn, the grin gone, eyes narrowed to the right
 - catkin-woman: feet apart and side-on, the short horse bow upright at her side, one arrow drawn from the hip quiver and held up between two fingers at chest height, a calm, level stare to the right
-- dragonkin-man: feet apart, arms folded, the longbow slung on his back, chin down, a cold flat stare to the right
+- dragonkin-man: feet apart and side-on, the longbow upright in one hand, drawing one arrow from the quiver and laying it slowly on the string, a tired, flat stare to the right
 - dragonkin-woman: standing with her feet planted, the gilded recurve bow held upright before her, three charm-hung arrows nocked at once between her fingers, the grin gone, eyes cold
 - elf-man: feet apart and side-on, the longbow at full draw but aimed down at the ground ahead at a steep angle, the string at his cheek, a still, unblinking stare to the right
-- elf-woman: feet apart, an arrow nocked, the longbow held upright at her waist with the string half-drawn, a still hard stare to the right, utterly unmoving
-- human-man: feet apart, an arrow nocked and the longbow held upright at his waist with the string half-drawn, a hard, still stare to the right
+- elf-woman: side-on, feet apart, the longbow's lower tip by her boot, a white-fletched arrow drawn and laid across her lips as she listens, eyes fixed to the right
+- human-man: kneeling on one knee, the longbow upright in one hand, three arrows stuck point-down in the ground by his knee ready to snatch, a quiet hard stare to the right
 - human-woman: feet apart, the longbow upright in one hand, one grey-fletched arrow clamped crosswise in her teeth, her other hand on the hip quiver, a narrow-eyed glare to the right
 - orc-man: feet apart, the horn longbow upright in one hand, the other hand held up at head height with one licked fingertip testing the wind, a broody squint to the right
 - orc-woman: a crouched rider's seat with her knees bent wide as if in the saddle, an arrow nocked and the bow held upright before her chest, the grin gone, eyes narrowed to the right
@@ -1114,16 +1114,16 @@
 
 **victory**
 
-- catkin-man: feet apart, blowing a kiss from his fingertips with a wink, the longbow held upright at his side in his other paw
+- catkin-man: standing with his feet apart, the longbow upright at his side in one paw, pulling the ribbon-tied note off the arrow and tucking it behind one ear, a hungry lopsided grin
 - catkin-woman: standing with her feet apart, the short horse bow upright in one hand, giving a single deadpan thumbs-up at chest height with the other, the face blank
-- dragonkin-man: feet apart, the longbow upright at his side, a lazy two-finger salute off the brow, a tired, sardonic half-smile
+- dragonkin-man: standing with his feet apart, the longbow upright in one hand, counting the arrows left in his quiver with a fingertip, a tired, sardonic half-smile
 - dragonkin-woman: standing with one hip out, the gilded recurve bow leaning upright by her sandal, both hands shaping a heart at chest height, a flashy winking grin
-- elf-man: feet apart, the longbow lowered upright at his side, eyes closed, letting out a long relieved breath, one fist pressed to his chest
-- elf-woman: standing with her feet together, the longbow planted upright beside her boot, one hand laid flat on the charred leaf at her collar, eyes closed, a faint grave smile
-- human-man: standing with his feet apart, the longbow lowered upright at his side, the other hand resting on the quiver strap, a small quiet nod to the right
+- elf-man: side-on, feet apart, the longbow upright in his left hand, the right hand slowly lowering from his cheek after the last shot, eyes following it right, one long exhale
+- elf-woman: standing with her feet together, the longbow held upright before her, her brow pressed to its silver-inlaid grip for a moment, eyes closed, a faint grave smile
+- human-man: side-on with his feet apart, the longbow upright in his left hand, drawing one arrow from the quiver and smoothing its fletching with his thumb, a quiet small smile
 - human-woman: standing with her weight on one hip, the longbow upright at her side, flicking one gold coin up from her thumb at chest height, a cocky grin
 - orc-man: standing with his feet apart, the horn longbow upright at his side, plucking its string once with a thumb and listening to the hum, a faint lopsided smirk
-- orc-woman: standing on one foot with the other knee lifted in a jaunty gallop step, the bow held upright in one hand, the other fist pumped at chest height, laughing
+- orc-woman: a jaunty gallop step on one foot, the bow upright in one hand, an arrow twirled through the other's fingers at chest height, a bright cocky grin
 - wolfkin-man: feet apart, the longbow upright in one paw, a shrug with the other palm up at chest height, brows raised, a dry told-you-so half-smile
 - wolfkin-woman: standing with her feet together, the shortbow held low in one hand, a tiny two-finger V-sign at chest height with the other, the deadpan face unchanged
 
@@ -1138,7 +1138,7 @@
 - human-man: sitting with one knee up, the longbow leaning upright against him, whittling one wooden spoon with a small knife, curls of shavings by his boots
 - human-woman: standing with one ankle crossed, the longbow upright beside her, one wanted poster of herself held open in both hands, grinning at the bounty
 - orc-man: standing with his weight on one hip, the longbow slung on his back, sighting along one rookie's crooked arrow held up at eye level, a mocking smirk
-- orc-woman: standing with her feet apart, the bow slung across her back, galloping one small clay horse figurine through the air at chest height, grinning
+- orc-woman: standing on one boot heel like a trick rider, the bow slung across her back, arms out at shoulder height for balance, grinning
 - wolfkin-man: standing with his ankles crossed, one long-stemmed pipe at his muzzle, a smoke ring drifting up beside his face, the longbow leaning upright against his leg
 - wolfkin-woman: sitting cross-legged on the ground, the shortbow laid beside her, a cat's cradle of spare bowstring stretched between her fingers at chest height, deadpan
 
@@ -1152,8 +1152,8 @@
 - elf-woman: sitting cross-legged on the ground, the longbow laid on the ground beside her, hands resting on her knees, eyes closed in meditation (A: breathing in, the shoulders rising; B: a slow breath out, the shoulders dropping)
 - human-man: sitting cross-legged on the ground, the longbow standing upright beside him, eating wild blackberries from one cupped palm (A: a berry popped into his mouth; B: chewing, a faint purple-stained smile)
 - human-woman: kneeling on her heels, the longbow leaning upright against her shoulder, one wineskin in her hand (A: a long swig, head tipped back; B: wiping her mouth with the back of her hand, a cocky grin)
-- orc-man: sitting with his knees drawn up, the longbow leaning upright beside him, chewing one strip of dried venison jerky (A: tearing off a bite; B: chewing, eyes half-closed)
-- orc-woman: a deep squat on her heels, the bow leaning upright against her knee, eating one steaming meat dumpling (A: blowing on the hot dumpling; B: a big bite, cheeks full)
+- orc-man: sitting with his back straight and one knee up, the longbow leaning upright beside him, arms folded, the feathered cap tipped down over his eyes (A: cap over the eyes, a sour mutter; B: one eye glaring out under the brim)
+- orc-woman: sitting with her legs stretched out, the bow leaning upright against her knee, kneading her sore thighs after a long ride (A: kneading a thigh, a groan; B: a sunny laugh)
 - wolfkin-man: squatting on his heels, the longbow leaning upright against his shoulder, one small hip flask in his paw (A: a sip, a wary glance to the side; B: the flask lowered, a dry sigh)
 - wolfkin-woman: sitting with her legs folded to one side, the shortbow laid beside her, one small cup of tea held in both hands (A: a small sip, ears flicking; B: the cup lowered, a tiny content sigh)
 
@@ -1195,10 +1195,10 @@
 - catkin-woman: up on the balls of her feet, the repeating crossbow held low across her hips in both hands, its muzzle angled down toward the ground on the right, a faint smile to the right
 - dragonkin-man: feet planted wide, the steel arbalest held upright against his chest in both arms, its stock braced on his hip and the prod by his collar, a deadpan stare to the right
 - dragonkin-woman: standing with her feet apart, the ornate crossbow cradled in the crook of her left arm like a beloved, her right hand stroking its stock, a small adoring smile to the right
-- elf-man: feet apart, the repeating crossbow resting muzzle-up against his right shoulder, his hand on the grip, the left thumb hooked in the vest, a bored squint to the right
+- elf-man: slouched on one leg, shoulders loose, the repeating crossbow held one-handed at his right hip, muzzle angled down ahead, the left thumb hooked in his vest, a bored squint right
 - elf-woman: standing with her feet apart, the heavy crossbow propped upright on her hip in one hand, the other hand toying with the spyglass on its cord, a lazy leer to the right
 - human-man: feet planted apart, the arbalest hanging muzzle-down from his right hand by the stock, its steel bow by his knee, the left gauntlet on the bolt case at his hip, a level stare to the right
-- human-woman: standing with her feet apart, the crossbow held upright against her chest in both hands, its stock at her hip, a quiet watchful look to the right
+- human-woman: knees together, shoulders drawn in shyly, the crossbow held upright against her chest in her right arm, stock at her hip, the left hand fiddling with her hood's edge, watchful right
 - orc-man: feet apart, the huge arbalest hugged upright against his chest in one arm, the other fist thumping his chest, a brash grin to the right
 - orc-woman: standing with her feet apart, the crossbow hanging muzzle-down from one hand by its stock, the other thumb hooked in her bolt harness, a narrow-eyed look to the right
 - wolfkin-man: feet apart, facing right, the heavy crossbow slung on his back, his right paw resting on the brass lantern at his belt, the left thumb hooked in the belt, a stern narrowed stare
@@ -1229,7 +1229,7 @@
 - elf-woman: kneeling on one knee, the crossbow shouldered and sighted to the right, her eye pressed to the brass scope, the grin gone, utterly still
 - human-man: standing side-on with his feet apart, the arbalest raised to his cheek and sighted close in to the right, a bead of seasick sweat on his temple, utterly still
 - human-woman: feet apart, the crossbow held low and ready across her hips in both hands, its muzzle angled down to the right, lips pressed tight, eyes narrowed to the right
-- orc-man: feet planted wide, the huge arbalest stood upright on its stirrup before him, both fists on top of it, leaning his weight in, the grin gone, a hard glare to the right
+- orc-man: feet planted wide, the huge arbalest braced on his hip with its prod angled up to the right, slapping a bolt into its groove, the grin gone, a hard glare
 - orc-woman: standing side-on with her feet apart, the crossbow held muzzle-up beside her cheek in both hands, a bolt loaded, one eye narrowed to the right, utterly still
 - wolfkin-man: kneeling on his right knee, the heavy crossbow shouldered and sighted level to the right, one eye shut, utterly still
 - wolfkin-woman: feet planted apart, the heavy arbalest hugged upright against her chest, cranking the winch tight with a grunt, a hard glare to the right
@@ -1238,7 +1238,7 @@
 
 - catkin-man: heels together beside the planted pavise, the crossbow held upright at his side, one stern approving nod with eyes closed, purring
 - catkin-woman: standing with her ankles crossed, the repeating crossbow propped upright on her hip, one finger raised to her lips in a quiet 'shh', a faint smile
-- dragonkin-man: standing with his ankles crossed, the arbalest stood upright on its stock beside him with one elbow leaned on top of it, a single deadpan nod
+- dragonkin-man: feet planted wide, the steel arbalest held upright at his side, a short discreet clap of two claws against his palm, deadpan
 - dragonkin-woman: standing with her feet apart, the ornate crossbow in one hand, holding up one spent bolt at eye level in the other and examining its tip with an adoring smile
 - elf-man: feet apart, the crossbow propped upright on his hip in one hand, a weary shrug with the other palm turned up, an unimpressed squint
 - elf-woman: standing with her feet apart, the crossbow propped upright on her hip, two fingers of her other hand at her lips in a loud wolf-whistle, a wink
@@ -1246,7 +1246,7 @@
 - human-woman: standing with her weight on one hip, the crossbow held upright at her side in one hand, the other hand on her hip, a small satisfied smile
 - orc-man: feet apart, the arbalest standing upright beside his boot under one hand, the other arm flexed with the fist at head height, kissing his bicep
 - orc-woman: standing with her feet apart, the crossbow upright at her side, ticking one name off a small list of bolt names with a pencil stub, one curt nod
-- wolfkin-man: standing with his feet apart, the heavy crossbow resting butt-down beside his boot under one paw, the other paw scratching behind one ear, a gruff, embarrassed half-smile
+- wolfkin-man: feet apart, the heavy crossbow slung on his back, one short gruff clap of his paws at chest height, the stern face held while his tail wags behind him
 - wolfkin-woman: standing with her feet apart, the arbalest hugged upright in one arm, rubbing her sore cranking shoulder with the other hand, ears flat, a grudging grunt of a smile
 
 **leisure**
@@ -1259,23 +1259,23 @@
 - elf-woman: standing with her feet apart, the crossbow slung on her back, peering through the brass spyglass held to one eye, fanning herself with her free hand, a flushed delighted leer
 - human-man: sitting on the ground with his legs folded, the arbalest standing upright beside him, holding one tiny ship in a bottle up to his eye, admiring it
 - human-woman: standing with her feet apart, the crossbow slung on her back, scribbling a note on a small scrap of paper held in her palm, a faint blush, a crossbow bolt tucked behind her ear
-- orc-man: standing with his feet apart, the arbalest leaning upright against his leg, shaking two dice in his cupped fist beside his ear, eyes squeezed shut for luck
+- orc-man: standing with his feet apart, the arbalest leaning upright against his leg, holding up one wooden spoon, the last-place prize, at eye level, laughing proudly at it
 - orc-woman: sitting on her heels, the crossbow laid on the ground beside her, writing a short eulogy on one scrap of paper, one spent bolt held solemnly in her other hand
 - wolfkin-man: standing with his feet together, sniffing one small blue wildflower held under his muzzle, eyes closed, a soft smile, the heavy crossbow slung on his back
 - wolfkin-woman: sitting hunched on the ground with her knees apart, the arbalest leaning upright against her shoulder, darning a hole in one grey wool sock, grumbling
 
 **rest**
 
-- catkin-man: sitting on the ground with his knees up and his back against the pavise planted behind him, the crossbow across his lap, holding one hardtack biscuit (A: tapping the biscuit on his knee, clonk; B: biting it with a stern grimace)
+- catkin-man: sitting on the ground with his knees up and his back against the pavise planted behind him, the crossbow across his lap, arms folded, dozing upright (A: eyes shut, a stern frown even asleep; B: a small purr, the frown easing)
 - catkin-woman: curled up on her side on the ground, knees drawn in, her head pillowed on the repeating crossbow laid flat, her tail over her nose (A: asleep, the tail tip twitching; B: one amber eye open, watching)
 - dragonkin-man: kneeling upright on his heels, back straight, cracking walnuts in one fist and eating them, the arbalest leaning upright beside him (A: squeezing a walnut, crack; B: picking out the meat, chewing deadpan)
-- dragonkin-woman: sitting on the ground with one knee up, the ornate crossbow propped upright against that knee, eating one smoked sausage (A: a big bite of the sausage; B: chewing, gazing fondly at the crossbow)
+- dragonkin-woman: sitting on the ground with one knee up, the ornate crossbow propped upright against that knee, stroking its carved stock with one fingertip (A: stroking the stock, a doting smile; B: a happy sigh, eyes closed)
 - elf-man: sitting with his legs stretched out and crossed at the ankles, the crossbow laid across his thighs, holding one tin mug of black coffee (A: a slow sip; B: a weary sigh, steam rising off the mug)
-- elf-woman: sitting on the ground leaning back on one hand with one long leg stretched out and the other knee up, the crossbow leaning upright beside her, eating one juicy peach (A: a big juicy bite; B: licking the juice off her thumb with a grin)
+- elf-woman: sitting on the ground with one long leg stretched out and the other knee up, the crossbow leaning upright beside her, the spyglass hanging at her neck, stretching both arms up to head height (A: arms stretched, a loud happy groan; B: arms dropped, a cheeky grin to the right)
 - human-man: sitting hunched on the ground with his knees drawn up, the arbalest leaning upright against him, sucking on one piece of ginger root, looking green (A: eyes shut, sucking the ginger, queasy; B: a gauntlet pressed to his belly, a slow steadying breath)
-- human-woman: sitting cross-legged on the ground, eating a small apple, the crossbow standing upright beside her (A: biting into the apple; B: chewing, eyes half closed)
+- human-woman: sitting on the ground with her legs folded under her, the crossbow standing upright beside her, hugging its stock and peeking shyly round it (A: peeking to the right, shy; B: ducking behind the stock, cheeks pink)
 - orc-man: sitting sprawled with his back against the arbalest stood upright behind him, his legs spread, his hands clasped behind his head (A: chest heaving, eyes closed; B: one eye open, a brash grin)
-- orc-woman: sitting with her knees drawn up, the crossbow leaning upright against her shoulder, nibbling one sesame bun held in both hands (A: a small nibble; B: chewing, eyes half-closed)
+- orc-woman: sitting with her knees drawn up, the crossbow leaning upright against her shoulder, one bolt cradled in her palm, whispering its name (A: whispering, eyes closed; B: a tiny fond smile)
 - wolfkin-man: sitting on the ground, the heavy crossbow standing upright beside him, one tin mug of hot broth held in both paws (A: blowing on the broth; B: a long sip, eyes closed)
 - wolfkin-woman: sitting on the ground with one leg tucked under and the other knee up, the arbalest leaning upright beside her, kneading her sore cranking forearm (A: kneading the forearm, grumbling, ears flat; B: flexing the fingers, a grudging sigh)
 
@@ -1322,7 +1322,7 @@
 - human-man: weight on the back foot, facing right, one throwing knife flipping in his right hand at waist height, the left hand ready at the knife bandolier on his chest, a showy smirk
 - human-woman: standing with her weight on one hip and her feet apart, flipping one throwing axe end over end in her right hand at waist height, the other hand on the axe bandolier at her hips
 - orc-man: bouncing on the balls of his feet, one throwing axe gripped in each fist at his hips, an eager grin to the right
-- orc-woman: standing with her feet apart, one javelin held upright at her side, the other javelins in the quiver on her back, a cocky grin to the right
+- orc-woman: a cocky wide stance, weight on her back foot, one javelin angled back at her right hip ready to throw, the rest in the quiver on her back, the left arm loose, grinning right
 - wolfkin-man: swaggering with his feet apart, one throwing axe held upright against his shoulder by its short haft, the other thumb hooked in the sash, a cocky lopsided grin to the right
 - wolfkin-woman: standing with her hip cocked, the betting slate held at her hip in one hand, one slim throwing knife pointing down between two fingers of the other, a cocky smirk to the right
 
@@ -1353,7 +1353,7 @@
 - human-woman: feet apart, one throwing axe raised beside her ear ready to throw, the other hand on the bandolier at her hips, the smirk gone, eyes narrowed to the right
 - orc-man: feet planted apart, a throwing axe in each fist, knocking their heads together once at chest height, a focused frown to the right
 - orc-woman: feet apart and side-on, one javelin held upright before her face, eyes narrowed along its point to the right, the grin gone
-- wolfkin-man: feet apart, the grin gone smug and cold, one throwing axe slapped slowly against his open palm, eyes narrowed to the right
+- wolfkin-man: feet apart, one throwing axe tossed spinning from his palm and caught by the haft beside his cheek, eyes never leaving the right, the cocky grin gone cold
 - wolfkin-woman: feet apart, one slim throwing knife held flat against her lips, the betting slate at her hip, the smirk gone cold, eyes narrowed to the right
 
 **victory**
@@ -1366,10 +1366,10 @@
 - elf-woman: a little twirl on the toes of one sandal, arms out at shoulder height with a chakram in each hand, her trinkets jingling, a sly smirk
 - human-man: standing with one foot crossed behind the other, a playing card flicked out to the right from between two fingers, a throwing knife in the other hand, a wink
 - human-woman: standing with one foot forward, pointing one throwing axe to the right as if she called it, the other hand on her hip, a smug wink
-- orc-man: a little hop with both knees tucked, a fist pumped at chest height, one throwing axe in his other hand, beaming
+- orc-man: feet apart, shading his eyes to peer right where his axe landed, the other fist clenched round a throwing axe in a little 'yes', an eager tusky grin
 - orc-woman: standing with one hand on her hip and her feet apart, one javelin twirled like a baton at her side, a cocky wink
 - wolfkin-man: feet apart, both thumbs pointed at his own chest, chin up, a cocky lopsided grin, the throwing axes on his belt
-- wolfkin-woman: standing with her hip cocked and her feet crossed, blowing a kiss off her fingertips to the right with a wink, a throwing knife twirling in the other hand
+- wolfkin-woman: standing with her hip cocked and her feet apart, chalking a fat tally onto the betting slate at her hip, one slim throwing knife clenched crosswise in her teeth, a cocky smirk
 
 **leisure**
 
@@ -1394,10 +1394,10 @@
 - dragonkin-woman: sitting on the ground hugging her knees, her chin resting on them, the ring of chakrams at her hip (A: eyes half-lidded, a sly little hum; B: a big lazy yawn, one fang showing)
 - elf-man: sitting with his knees drawn up, the star belt at his hip, his face hidden in his folded forearms after being praised (A: face hidden in his arms, ears red; B: peeking up over his arms, a flustered grin)
 - elf-woman: squatting deep on her heels with her knees apart, the chakrams on her belt, chewing gum, her elbows on her knees (A: chewing, eyes half-lidded; B: blowing one big pink bubble)
-- human-man: sitting with one knee up and his arms folded, the knife bandolier across his chest, the flat hat tipped down over his eyes (A: napping, the hat over his eyes; B: one finger lifting the brim, a sly eye)
-- human-woman: sitting cross-legged on the ground, the axe bandolier at her hips, catching her breath after the march, fanning her face with one hand (A: fanning fast, cheeks puffed; B: a big happy sigh, eyes closed)
+- human-man: sitting with one knee up, the knife bandolier across his chest, rolling his throwing wrist slowly round, eyes closed (A: the wrist rolled, eyes closed; B: a cocky flick of the fingers, a grin)
+- human-woman: standing with her feet apart, the axe bandolier at her hips, bouncing on her toes and shaking out her arms to cool down (A: arms shaken loose, cheeks puffed; B: a big bubbly grin to the right)
 - orc-man: kneeling on one knee, the bowl of stew propped on his raised knee, eating from it with a wooden spoon, the bandolier of axes across his chest (A: the spoon to his mouth; B: slurping, eyes closed happily)
-- orc-woman: kneeling on one knee with a forearm resting on it, the javelin quiver laid beside her, chewing one roasted turnip (A: a big bite; B: chewing, a satisfied grin)
+- orc-woman: kneeling on one knee with a forearm resting on it, the javelin quiver laid beside her, rolling her throwing shoulder in slow circles (A: shoulder rolled back, eyes shut; B: a cocky grin to the right)
 - wolfkin-man: sitting leaned back on both paws, knees up and boots planted wide apart, the axe belt round his hips, his head tipped back lazily (A: a huge yawn showing the gold fang; B: the muzzle shut, eyes half-lidded)
 - wolfkin-woman: sitting on her heels with her knees apart, the knife bandolier across her chest, one leather wineskin in her hand (A: a long swig, head tipped back; B: wiping her mouth with the back of her hand, a hungry smirk)
 
@@ -1430,7 +1430,7 @@
 - human-woman: heels together, two flintlock pistols crossed at the wrists before her chest with the muzzles up past her shoulders, the white horsehair plume swaying, a proud, faintly bored smile over the crossed barrels
 - orc-man: one bare foot forward, the brass blunderbuss propped upright on his shoulder with its flared muzzle high past his head, one hand on the grip, the other hooked in the pistol harness, a roguish tusky wink at the viewer
 - orc-woman: leaning back on one hip with her feet apart, the blunderbuss propped muzzle-up on her hip, her other thumb jabbed at its brass muzzle as her negotiator, a crooked grin at the viewer
-- wolfkin-man: feet apart, the long flintlock musket stood butt-down at his side in one paw, the other paw holding a grenado up to the pipe in his fangs to light its fuse, grinning at the viewer
+- wolfkin-man: a big overhand lob on a striding front foot, the lit grenado flying off his raised paw trailing fuse sparks, the long flintlock musket low in his other paw, a cocky fanged grin round the pipe at the viewer
 - wolfkin-woman: feet a stride apart and standing tall, the long musket held diagonally across her hips in both hands, the bayonet angled down toward her front boot, the coat tails swinging, a calm level stare at the viewer
 
 **idle**
@@ -1438,7 +1438,7 @@
 - catkin-man: feet planted wide, the brass hand cannon hugged upright against his chest with the muzzle up, the smouldering match cord in his other paw, a toothy grin to the right
 - catkin-woman: feet planted wide, the brass hand cannon propped muzzle-up on her hip by its breech, the powder flask swinging from its cord in her other hand, a brash grin to the right
 - dragonkin-man: feet apart, a wheellock pistol in each fist pointing down along his thighs, the hand cannon slung on his back, an eager grin to the right
-- dragonkin-woman: standing with her feet apart, the musket upright with its butt beside her right boot, her right hand on the barrel at shoulder height, the pistol tucked in her sash, a cool look to the right
+- dragonkin-woman: weight back on one hip, ankles crossed, the musket upright with its butt by her right boot, her hand resting on its muzzle, the pistol in her sash, a cool look to the right
 - elf-man: feet apart, one flintlock pistol in his right hand pointing down along his thigh, the left hand resting on the second pistol tucked in his sash, a cocky grin to the right
 - elf-woman: standing with her feet apart and her chin up, the long musket slung on her back by its strap with the muzzle up behind her shoulder, one hand on the sling, a prickly frown to the right
 - human-man: feet apart, the musket held upright at shoulder arms against his right side, its butt in his right palm at the hip, the left thumb hooked in the sash by the pistols, a lazy smirk to the right
@@ -1485,13 +1485,13 @@
 - dragonkin-man: feet apart, both wheellock pistols crossed over his chest, head thrown back in a whoop, the hand cannon on his back
 - dragonkin-woman: standing with her weight on one hip, the musket grounded upright beside her, the pistol in her sash, ticking off a sum on the fingers of her free hand, one brow lifted, unbothered
 - elf-man: feet apart, one pistol spinning on his trigger finger at hip height, the other in his sash, a reckless wink to the right
-- elf-woman: standing with her feet apart, the musket upright at her side, turned half away with her nose in the air, peeking back to the right with a faint blush
+- elf-woman: standing with her feet apart, the musket grounded upright beside her, flicking one spent cartridge paper away with two fingers, chin up, a prickly frown with a faint blush
 - human-man: standing with his ankles crossed, leaning his weight on the musket planted upright beside him, a huge lazy yawn, the other hand patting his mouth
 - human-woman: standing with her heels together, blowing the smoke off one flintlock pistol held at her lips, the other pistol pointing down at her side
-- orc-man: standing with his bare feet apart, the blunderbuss propped upright against his shoulder, blowing a kiss to the right with a tusky wink
+- orc-man: standing with his bare feet apart, the brass blunderbuss held muzzle-up at chest height, blowing the smoke off its flared mouth, the other thumb hooked in his pistol harness, a tusky wink
 - orc-woman: standing with one boot forward, the blunderbuss in one hand tipping the bicorne's brim with its muzzle, a crooked grin
 - wolfkin-man: feet apart, tossing a lit grenado up and catching it at chest height, the musket upright in the other paw, a cocky grin round the pipe
-- wolfkin-woman: standing at attention with her heels together, the musket at order arms beside her boot, a crisp salute to the brow with the other hand
+- wolfkin-woman: standing at ease with her feet apart, the musket grounded upright beside her, wiping the powder smoke off her cheek with the back of her glove, one ear flicking, a level stare
 
 **leisure**
 
@@ -1501,7 +1501,7 @@
 - dragonkin-woman: standing with her ankles crossed, the musket leaning upright against her hip, the pistol in her sash, tossing one die and catching it without even looking
 - elf-man: standing with his weight on one hip, both pistols tucked in his sash, fanning out one losing hand of cards at chest height, wincing through a grin
 - elf-woman: kneeling in seiza on her heels, the musket leaning upright against her shoulder, knitting one lopsided green scarf on two needles, blushing, glaring at it
-- human-man: standing with his ankles crossed, the musket leaning upright against his hip, puffing one short clay pipe, a smoke ring drifting up, the tricorne tipped low
+- human-man: sitting with his legs stretched out and crossed at the ankle, the musket leaning upright beside him, one blade of grass pinched between his thumbs at his lips, blowing a squawking whistle through it, a lazy grin
 - human-woman: standing with her heels together, one flintlock pistol tucked in her waistband, polishing the brass of the other with a silk handkerchief, admiring her reflection in it
 - orc-man: standing with his bare feet apart, the blunderbuss leaning upright against his leg, juggling three oranges in an arc at head height, a roguish grin
 - orc-woman: standing with her ankles crossed, the blunderbuss leaning upright against her leg, playing a jaunty shanty on one tin whistle
@@ -1515,13 +1515,13 @@
 - dragonkin-man: sitting leaned back on both hands, knees up and boots planted apart, panting, both pistols in his bandolier, the hand cannon leaning upright beside him (A: head tipped back, mouth open, panting; B: wiping his brow with a sooty forearm, a grin)
 - dragonkin-woman: kneeling on her heels with the musket laid across her thighs, the pistol in her sash (A: eyes closed, breathing slowly; B: one eye opened, one brow lifted)
 - elf-man: leaning back on one hand with one knee up, both pistols tucked in his sash, swigging from one silver hip flask (A: the flask tipped up; B: the flask lowered, a satisfied gasp)
-- elf-woman: sitting with her legs folded to one side, the musket leaning upright against her shoulder, nibbling one apple (A: a small bite; B: a prickly glance to the side, a faint blush)
+- elf-woman: sitting with her legs folded to one side, the musket leaning upright against her shoulder, arms folded tight, chin up, refusing to look tired (A: eyes drooping, chin still up; B: snapping awake, a faint blush and a glare)
 - human-man: sitting with his knees drawn up and his back to the musket planted upright beside him, the tricorne tipped down over his eyes, napping (A: asleep, the chest rising slowly; B: one eye peeking out from under the hat brim)
 - human-woman: sitting on the ground with her legs folded neatly to one side, both flintlock pistols laid beside her, nibbling one pink macaron held between two gloved fingers (A: a tiny bite; B: eyes closed, savouring, a satisfied hum)
 - orc-man: sitting with one knee up, the blunderbuss leaning upright against his shoulder, drinking from one split coconut (A: tipping the coconut up, drinking; B: lowering it with a satisfied sigh)
-- orc-woman: sitting sideways on a small powder keg, knees apart, the blunderbuss leaning upright beside her, one tin mug of grog in her hand (A: a long swig from the mug; B: the mug lowered, wiping her mouth with the back of her hand)
+- orc-woman: sitting on the ground with her knees apart, the blunderbuss leaning upright beside her, one tin mug of grog in her hand (A: a long swig from the mug; B: the mug lowered, wiping her mouth with the back of her hand)
 - wolfkin-man: sitting with his legs stretched out and crossed at the ankle, leaning back on one paw, the musket leaning upright beside him, the grenadoes on his bandolier, smoking his pipe (A: a long draw on the pipe; B: one smoke ring blown out, a grin)
-- wolfkin-woman: sitting on the ground with her legs stretched straight out together, the musket leaning upright against her shoulder, holding one hard ship's biscuit (A: tapping the biscuit on her knee with a clonk; B: biting it, unflinching)
+- wolfkin-woman: sitting on the ground with her legs stretched straight out together, the musket leaning upright against her shoulder, back straight, eyes closed, perfectly still (A: a slow even breath; B: one ear turning to the right)
 
 **work**
 
@@ -1549,7 +1549,7 @@
 - elf-man: mid-sprint across the panel on bare feet, one arm stretched out to catch a carved bone boomerang spinning back toward his hand, the other boomerang in his other fist, a whooping grin at the viewer
 - elf-woman: one shoulder leaned into the long blowpipe planted upright beside her, her bare feet crossed at the ankles, one poison dart twirled between her fingers beside her face, a wry, watchful half-smile at the viewer
 - human-man: standing with his weight on one leg, arms folded across his bare chest, the bolas hanging coiled from one fist, the hide shoulder cape stirring, a cold sideways sneer at the viewer
-- human-woman: one sandal boot crossed in front of the other, both hardwood boomerangs held crossed before her chest, chin tipped down, a cool sidelong smirk at the viewer
+- human-woman: a running throw sideways across the panel off one sandal boot, one hardwood boomerang just flung and spinning away to the side, the other boomerang in her other hand, a cool sidelong smirk at the viewer
 - orc-man: one boot turned in shyly, holding one clay beehive up in both gloved hands at chest height like an offering, an angry swarm of bees spiralling round him, a shy, sweet smile at the viewer
 - orc-woman: mid-step across the panel telling the sea-serpent tale, both arms flung wide to show its size, the harpoon in one fist, the coiled line swinging, a booming grin at the viewer
 - wolfkin-man: front foot forward in a throwing stance, the barbed harpoon cocked back high behind his head in one paw, the rope looped round his other forearm, a broad grin at the viewer
@@ -1566,7 +1566,7 @@
 - human-man: feet apart, facing right, the bolas swinging low in a slow circle from his right hand at his side, the left hand on the coils at his belt, a cold sneer
 - human-woman: standing with her feet apart and her weight on her back foot, one boomerang held loosely at her hip, the second hooked in her belt loop, a cool look to the right
 - orc-man: feet apart, one clay beehive held on his hip under one arm, a few bees circling it, the other gloved hand loose, a shy, determined look to the right
-- orc-woman: standing with her feet apart, the harpoon held upright in one hand with its butt beside her boot, the coiled line looped on her rope belt, a booming grin to the right
+- orc-woman: feet planted wide as if on a rolling deck, knees soft, the harpoon upright in her right hand with its barbed head beside her face, the line on her rope belt, a booming grin
 - wolfkin-man: left foot forward, facing right, the harpoon held upright in his right paw at arm's length forward with its butt by his right toe, the coiled rope over his left forearm
 - wolfkin-woman: standing light with her feet apart, the carved spear-thrower in her right hand with one long dart fitted upright in it, the dart bundle at her hip, a cocky smirk to the right
 
@@ -1591,9 +1591,9 @@
 - catkin-woman: feet planted wide, the bolas cords wound tight round one fist with the weights hanging still, the hat brim pulled low, a hard stare to the right
 - dragonkin-man: feet planted, the launcher held upright before him, one claw hovering over its fuse, the grin gone and the eyes narrowed right, a wisp of smoke from the muzzle
 - dragonkin-woman: feet planted, the bamboo tube braced upright against her hip and tilted toward the right, one eye squinted along it, the grin gone tight
-- elf-man: crouched low like a sprinter at the line on bare feet, one bone boomerang in each hand, his eyes locked to the right
+- elf-man: on one bare foot with the other knee raised, a bone boomerang held flat at eye level and sighted along, the other at his hip, the grin gone, eyes locked right
 - elf-woman: crouched low on the balls of her bare feet, the long blowpipe raised to her lips, a hard narrowed stare over it to the right
-- human-man: feet planted wide, the bolas cords pulled taut between his two fists at chest height, the weights hanging, a cold glare to the right
+- human-man: side-on with his feet apart, one bolas weight cupped in his raised palm at head height, its cords hanging, the rest coiled at his belt, a cold sideways sneer
 - human-woman: feet apart, one licked fingertip held up at head height to test the wind, a boomerang ready in her other hand, eyes narrowed to the right, utterly still
 - orc-man: feet planted wide, one clay beehive held up in both hands at chest height, an angry swarm buzzing round it, a fierce frown to the right
 - orc-woman: feet planted wide as on a rolling deck, the harpoon gripped upright in both hands with the barbed head beside her face, squinting right into the spray
@@ -1606,10 +1606,10 @@
 - catkin-woman: standing with her feet apart, tipping her hat brim back with one finger, the bolas looped round her other wrist, a cocky grin
 - dragonkin-man: feet apart, the launcher upright at his side, a small burning sparkler in his other fist waved in a circle at head height, laughing
 - dragonkin-woman: standing with her feet apart, the bamboo tube tucked under one arm, both hands clapped over her ears, a small red firework popping beside her head, a huge delighted grin
-- elf-man: a little hop with both knees tucked, one fist pumped at chest height, a boomerang in the other hand, whooping
+- elf-man: on one bare foot with the other knee up, snatching the returning bone boomerang out of the air at head height, the second boomerang at his hip, whooping
 - elf-woman: standing with her bare feet apart, arms crossed with the blowpipe upright in the crook of one elbow, a wry one-shouldered shrug
 - human-man: standing with his feet apart, coiling the bolas cords neatly round one hand, one sour nod to the right
-- human-woman: standing with her feet apart, brushing dust off one shoulder with the back of her hand, both boomerangs held in the other hand, a bored look
+- human-woman: feet apart, one boomerang in her hand, the other hooked in her belt, tugging her scarf up over her mouth to hide a pleased smile, a cool sidelong look
 - orc-man: standing with his feet together, one clay beehive in the crook of his arm, a single bee on his raised fingertip at face height, smiling shyly at it
 - orc-woman: standing with her feet apart, the harpoon planted upright beside her boot, both hands cupped round her mouth bellowing a sea-call to the right
 - wolfkin-man: feet apart, the harpoon upright in one paw, a big friendly wave with the other paw at shoulder height, a broad grin
@@ -1627,15 +1627,15 @@
 - human-woman: standing with her ankles crossed and her arms folded, both boomerangs hooked in her belt, chewing one long grass stem, eyes closed in the sun
 - orc-man: sitting on his heels, one clay beehive on the ground before his knees, one gloved hand on its lid, singing softly to it with his eyes closed
 - orc-woman: sitting on her heels, the harpoon leaning upright against her shoulder, carving a sea serpent into one whale tooth with a small knife, grinning
-- wolfkin-man: sitting with his knees drawn up, one short fishing rod held upright in both paws, the line hanging, half asleep, the harpoon standing upright beside him
+- wolfkin-man: standing with his feet apart, the harpoon standing upright beside him, one big seashell held to his ear, listening with a broad salty grin
 - wolfkin-woman: standing with her feet apart, the spear-thrower and darts at her hip, miming a slow, creaky bow draw to mock the archers, a fanged smirk
 
 **rest**
 
-- catkin-man: squatting on his heels, the blowpipe leaning upright beside him, chewing on one long stalk of sugarcane (A: biting down on the sugarcane; B: chewing slowly, eyes narrowed)
+- catkin-man: sitting on his heels perfectly still, the blowpipe upright against his shoulder, eyes half shut, only his tail tip moving (A: eyes slitted, the tail tip curling; B: one ear swivelled right, an eye cracked open)
 - catkin-woman: sitting on the ground with her knees drawn up, the hat tipped down over her face, napping, the bolas coiled beside her boots (A: asleep, the hat rising with her breath; B: one finger pushing the hat up, one eye peeking)
 - dragonkin-man: sitting with his legs stretched out and crossed at the ankle, eating a big slice of wedding cake from his palm, the launcher leaning upright beside him (A: a huge bite, frosting on his snout; B: chewing happily, eyes shut)
-- dragonkin-woman: sitting on the ground with her legs stretched out together, the bamboo tube laid beside her, holding one candied apple on a stick (A: a big crunchy bite; B: chewing, a sticky grin)
+- dragonkin-woman: sitting on the ground with her legs stretched out together, the bamboo tube laid beside her, both hands pressed over her ears after the last bang (A: hands over the ears, eyes squeezed shut; B: hands lowered, blinking, a bubbly grin)
 - elf-man: sitting with his knees drawn up, both boomerangs laid beside him, his head hung between his knees after a sprint (A: head down, panting; B: head flung up with a whooping laugh)
 - elf-woman: sitting on the ground with one bare foot pulled up across her other knee, the blowpipe leaning upright beside her, picking a thorn out of her sole (A: squinting at the sole of her foot; B: the thorn plucked out between two fingers, relieved)
 - human-man: sitting with one knee up, the bolas coiled on his belt, gnawing one roast lamb shank (A: tearing off a bite; B: chewing, staring off, sour)
@@ -1672,21 +1672,21 @@
 - elf-woman: chin up, one heeled sandal forward, a crown of little flames floating above her head, the wand held up at shoulder height like a scepter, the other hand on her hip, a vain smirk at the viewer
 - human-man: leaning back on his heels, hip cocked, both ringed hands clasped behind his head, the ember staff tucked upright in one elbow, lazy embers drifting round him, a smug flirty look at the viewer
 - human-woman: floating sideways across the panel as if lounging on an invisible chaise, propped on one elbow, her legs together and ankles crossed, the orb of living flame twirling on one fingertip, a slow seductive smile at the viewer
-- orc-man: belly out and feet apart, the brass brazier staff spinning in the air above his open hand, its live coals scattering sparks, the other hand on his belly, laughing heartily at the viewer with one eye winking
+- orc-man: feet planted wide and belly out, roasting one fat sausage on a stick over the live coals of the brass brazier staff held upright in his other fist, sparks drifting, laughing heartily at the viewer with one eye winking
 - orc-woman: posed with her feet crossed at the ankle, a small sealed note held up in one hand catching fire at its corner, the ember orb glowing over her other palm, a sultry smirk at the viewer
 - wolfkin-man: leaning back on one heel, tossing a fireball up from one paw, the brass-capped staff laid behind his neck with his other wrist hooked over it, a cocky fang-baring grin at the viewer
 - wolfkin-woman: mid-spin on the ball of one heeled foot, both war fans open and trailing ribbons of flame in a spiral around her, the paneled skirt flaring, a sultry half-lidded smile at the viewer over one fan
 
 **idle**
 
-- catkin-man: feet apart, the fire tome held open on his left forearm with its pages smouldering, a small flame burning on his right palm at chest height, a scowl to the right
+- catkin-man: a brawler's stance, feet wide and knees bent, the fire tome tucked shut under his left arm, his right fist clenched at his hip wreathed in flame, scowling to the right
 - catkin-woman: feet apart and hip cocked, the ruby-tipped staff held low in one hand with its burning tip trailing near the ground behind her heel, the other hand on her hip, grinning to the right
 - dragonkin-man: feet apart with one heel lifted, the fire-crowned staff twirled upright like a baton in his left hand, a ribbon of flame trailing off its crown, his right hand on his hip, a cocky grin to the right
-- dragonkin-woman: standing with her feet apart, the ruby wand pointed down at her side trailing a little flame, her other hand holding the brim of her witch's hat, a smoldering look to the right
+- dragonkin-woman: knock-kneed, one boot toe turned in, the ruby wand twirled point-down at her hip trailing flame, her other hand tugging her hat brim, a smoldering look to the right
 - elf-man: feet together, one iron gauntlet held palm-up at chest height with a small flame dancing on it, the other gauntlet tucked behind his back, a sweet smile to the right
 - elf-woman: standing with her weight on one hip, the flame wand held up beside her face with a small flame flickering at its tip, the other hand on her hip, chin tilted up to the right
 - human-man: feet apart, weight on one hip, the ember staff resting upright against his shoulder, his free hand held up examining his ringed nails, a smug grin to the right
-- human-woman: standing with her weight on one hip and her feet apart, the orb of living flame floating over her upturned palm at chest height, the other hand on her hip, a knowing smile to the right
+- human-woman: tapping one boot impatiently, the orb of living flame floating over her upturned right palm at chest height, her left arm folded under it, a knowing smile to the right
 - orc-man: feet apart, the brass brazier staff planted upright beside him with its coals glowing, his free hand patting his belly, beaming to the right
 - orc-woman: standing with her weight on one hip, the ember orb hovering by her shoulder on its own, one hand on her hip, the other holding a sealed note between two fingers, a sultry smirk to the right
 - wolfkin-man: feet apart, facing right, the short staff held head-down in his right paw with the flame-cage by his knee, his left paw tossing a small fireball up and catching it, a cocky grin
@@ -1754,16 +1754,16 @@
 
 **rest**
 
-- catkin-man: sitting with his knees drawn up and his arms folded on them, chin sunk on his arms, the fire tome beside his boots, sulking his way into a doze (A: scowling with his eyes shut; B: the chin sunk deeper, a small snore)
+- catkin-man: sitting slouched with his legs stretched out and crossed at the ankle, the fire tome beside his boots, arms folded tight, pretending he isn't tired (A: eyes shut, scowling hard; B: a huge yawn hidden behind one paw, ears flat)
 - catkin-woman: sitting leaning back on one hand with one knee up, the ruby-tipped staff laid beside her, eating one hot red pepper whole (A: a crunchy bite; B: a puff of flame from her mouth, eyes watering, grinning)
 - dragonkin-man: sitting on his heels, a clay mug of hot cinnamon cider in both hands, the staff laid beside him (A: a slow sip; B: a satisfied sigh, a smoke ring puffed from his nostrils)
 - dragonkin-woman: sitting with her knees drawn up, the ruby wand laid beside her, one mug of cocoa she heated herself held in both hands (A: a small sip; B: a heart-shaped puff of steam, scowling at it)
 - elf-man: standing at ease with his heels together, his gauntleted hands clasped behind his back (A: eyes half-closed, humming; B: a slow sweet smile, one eye opening)
 - elf-woman: kneeling up on both knees, the wand tucked through her sash, holding one baked sweet potato warmed by her own flame, blowing on it (A: blowing on it, cheeks puffed; B: a careful bite, eyes watering at the heat)
-- human-man: standing with his ankles crossed, leaning on the ember staff planted upright beside him, his cheek propped on his hand, dozing (A: dozing, eyes closed; B: one eye cracked, checking whether anyone is watching)
+- human-man: sitting with his legs crossed at the knee, the ember staff standing upright beside him, his chin propped on one beringed hand, too lazy to move (A: eyes closed, a bored sigh; B: one eye cracked, checking whether anyone is watching)
 - human-woman: sitting on the ground with her legs folded to one side, warming her hands at the flame orb hovering in front of her knees (A: palms held close to the orb; B: rubbing her hands together, a cosy smile)
 - orc-man: standing with his weight leaned on the brazier staff planted upright beside him, his feet apart, fanning his face with one hand, steam rising off his bald head (A: fanning fast, cheeks puffed; B: fanning slowly, eyes closed, a happy sigh)
-- orc-woman: sitting with her legs folded to one side, the ember orb floating low beside her, nibbling one slice of candied ginger (A: a dainty nibble; B: eyes closed, a warm satisfied sigh)
+- orc-woman: sitting with her legs folded to one side, the ember orb floating low beside her, a tiny flame on one fingertip that she blows out and snaps alight again (A: a puff, the flame out; B: a snap, the flame back, a polite smile)
 - wolfkin-man: sitting cross-legged, the staff leaning upright against his shoulder, gnawing one stick of liquorice root (A: chewing the root; B: pointing it at nobody, a cocky grin)
 - wolfkin-woman: sitting with her legs crossed at the knee, leaning back on one hand, both closed war fans in her lap, holding one small cup of chilled plum wine (A: a slow sip; B: the cup lowered, a sultry sigh)
 
@@ -1802,7 +1802,7 @@
 **idle**
 
 - catkin-man: slouched on his feet apart, the crystal wand dangling loosely from his right paw, a small snowflake swirling over his left palm at chest height, a sleepy half-lidded look to the right
-- catkin-woman: feet together and hip out, the frost-bound ledger held open on one forearm with its chain hanging to her hip, a quill in her other hand, a cool look to the right
+- catkin-woman: side-on to the right, boots a short step apart, back straight, the frost-bound ledger open on her left forearm, a quill poised at chest height in her right hand, a cool look
 - dragonkin-man: feet apart with his back straight, the ice-crystal scepter upright in his right hand with its foot by his boot, his left hand behind his back, a cool gaze right
 - dragonkin-woman: standing with her heels together, the frost-crystal orb hovering above her upturned palm at chest height, her other hand resting on the fur stole, chin raised to the right
 - elf-man: feet together, the frost-rimed grimoire held open on one forearm, the other hand raised palm-out at chest height in a drift of frost mist, a cold stare to the right
@@ -1836,10 +1836,10 @@
 - dragonkin-man: feet apart, the scepter held upright before him in one fist, frost creeping up its length and spreading round his boots, an icy stare right
 - dragonkin-woman: standing with her heels together, the frost-crystal orb held up before her face, its cold light on her features, eyes narrowed, frost on her lashes
 - elf-man: feet apart, frost creeping out across the ground from his boots, one hand flat on the open grimoire's page, an icy glare to the right
-- elf-woman: feet apart, the crystal staff planted before her in both hands, frost creeping across the ground around her boots, a cold flat stare to the right
+- elf-woman: feet together, the crystal staff upright in one hand, the other hand pressed to her own brow, frost spreading over her fingers, a tired, cold stare to the right
 - human-man: feet planted wide, the rune staff upright beside him in one gauntlet, the other gauntlet crushing a chunk of ice to glittering powder at chest height, an icy glare to the right
-- human-woman: standing with her feet apart, the frost crystal wand pointed down at the ground before her, frost spreading round her boots, an icy unblinking stare to the right
-- orc-man: a low guard on wide feet, the bone staff held angled before his chest in both hands, a ring of frost crackling across the ground round his boots, an unblinking stare to the right
+- human-woman: feet together, one gloved palm turned up at chest height with a jagged icicle forming above it, the frost crystal wand held low, a polite, freezing stare to the right
+- orc-man: feet set apart, head bowed, breathing one long plume of frost across the ground to the right, the bone staff planted upright beside him, eyes raised and unblinking
 - orc-woman: feet apart, one gloved hand raised palm-out at shoulder height, the ice shards frozen in place before her like a wall, a cold glare to the right over her spectacles
 - wolfkin-man: feet planted apart, the tome snapped open in one paw, ice crystals forming round the other paw at chest height, an icy glare to the right, cheeks still faintly flushed
 - wolfkin-woman: feet together, the ice-crystal wand held upright before her face, one dead-eyed stare showing past it to the right, a frozen love letter crushed in her other fist
@@ -1848,15 +1848,15 @@
 
 - catkin-man: feet apart, a huge yawn behind one paw, the crystal wand dangling from the other, eyes watering
 - catkin-woman: standing with her feet together, the frost-bound ledger open on her forearm, crossing out one line with a flourish of the quill, a small satisfied smile
-- dragonkin-man: feet together, a small courtly bow from the waist toward the right, one clawed hand on his chest, the ice-crystal scepter held upright and low in the other, eyes up and cool
+- dragonkin-man: back straight, feet apart, the scepter tapped once on the ground so a ring of ice blooms round his boots, his left hand behind his back, a cool thin-lipped gaze
 - dragonkin-woman: standing with her heels together, the frost-crystal orb on one palm, offering the back of her other hand to the right to be kissed, eyes closed
 - elf-man: feet together, the closed grimoire under one arm, one snowflake resting on his raised fingertip at chest height, the faintest smile
 - elf-woman: standing with her feet together, the staff upright at her side, breathing out one small puff of frosty air, eyes closed, unimpressed
 - human-man: standing with his feet apart, the rune staff tucked under one arm, dusting frost off his gauntlets, nose in the air, pretending not to care
-- human-woman: one foot slid behind the other in a polite curtsy, knees dipped, one hand lifting the coat dress's hem, the frost crystal wand held upright in the other
+- human-woman: standing with her feet together, the frost crystal wand at her side, pulling a half-knitted pale blue scarf from her coat pocket and checking one row, a faint secret smile
 - orc-man: standing at attention with his heels together, the bone staff upright beside his boot, head bowed in silent thanks, eyes closed
 - orc-woman: standing with her heels together, gloved hands folded, the ice shards circling, one small satisfied nod, the hidden smile showing
-- wolfkin-man: feet apart, arms crossed with the tome tucked under one, his face turned away with a huff, eyes shut, cheeks flushed pink
+- wolfkin-man: standing with his feet apart, the frost-rimed tome tucked under one arm, tossing one small ice rose to the right without looking, eyes shut in a huff, cheeks faintly flushed
 - wolfkin-woman: standing with her feet together, the ice-crystal wand held to her lips, blowing a soft puff of snowflakes off its tip to the right, a sweet possessive smile
 
 **leisure**
@@ -1878,7 +1878,7 @@
 
 - catkin-man: sitting with his knees drawn up and his long tail wrapped round them like a scarf, chin on his knees, the crystal wand tucked under his arm, dozing (A: eyes shut, a snore bubble at his nose; B: the bubble popped, one eye cracked open)
 - catkin-woman: sitting on the ground with one leg crossed over the other knee, the frost-bound ledger in her lap, sipping iced lemonade from one glass (A: a small sip through her lips; B: an icy little breath, eyes half-lidded)
-- dragonkin-man: sitting with his legs stretched out and crossed at the ankle, leaning back on one hand, the scepter laid beside him, sipping one cup of chilled tea held in his claws (A: the cup at his lips, a frost curl rising off it; B: the cup lowered, a slow cool breath out)
+- dragonkin-man: kneeling on one knee, one forearm resting on the raised knee, the scepter laid beside him, eyes closed, breathing out slow plumes of frost (A: a cold plume of breath, eyes closed; B: frost glittering on his snout, one eye opening, unbothered)
 - dragonkin-woman: sitting with her legs crossed at the knee, leaning back on one hand, the frost-crystal orb beside her, eating from one small cup of shaved ice with a tiny spoon (A: a small spoonful; B: wincing, a hand to her brow at the cold)
 - elf-man: curled up on his side on the ground, knees drawn in, the grimoire hugged to his chest, dozing (A: asleep, frost forming on his lashes; B: a small shiver, curling tighter)
 - elf-woman: sitting on the ground with her legs folded to one side, hugging the upright crystal staff with her cheek against it, dozing (A: eyes closed, mouth shut; B: a small snore bubble at her nose)
@@ -1912,8 +1912,8 @@
 - catkin-woman: leaning forward on one foot, hip out, pointing off to the side with one finger as if at a brawny man, the storm orb sparking at her other hip, hair puffed with static, a flushed grin at the viewer
 - dragonkin-man: standing with one knee bent in, a crackling ball of violet lightning cupped in both clawed hands at his chest like a candle, sparks arcing up his arms, a warm, rueful grin at the viewer
 - dragonkin-woman: standing with one leg forward, her arms crossed in an X before her chest, the storm-glass wand in one hand, lightning crackling between her fingers and up her horns, the white cape billowing, shouting at the viewer
-- elf-man: side stance with his front foot lifted, the iron-shod staff held back behind his head like a batter waiting, violet lightning crackling along it, a cocky crooked grin at the viewer
-- elf-woman: standing with her ankles crossed, leaning lazily on the planted lightning-forked staff, two fingers of her other hand pointed at the viewer's feet with a tiny bolt crackling off them, a flat bored stare at the viewer
+- elf-man: slamming the iron-shod staff's butt down at his side on wide-planted feet so violet lightning forks up round him, the other hand flicking a two-finger salute off his brow, a cocky crooked grin at the viewer
+- elf-woman: sitting on thin air as if on a high stool, one long leg crossed over the other, the forked staff propped against her shoulder, two fingers flicking a tiny bolt aside, a flat bored stare at the viewer
 - human-man: leaping sideways across the panel with one knee tucked up, the copper-banded staff swung up in both hands, a fork of lightning arcing from its head round his body, whooping with a huge beaming grin at the viewer
 - human-woman: a long lunge to the side, the forked staff swung low behind her trailing lightning, the open robe flaring, gold coins scattering from her other hand in sparks, a smug laugh at the viewer
 - orc-man: a hero landing: one knee and one fist on the ground, the copper-banded iron rod held out to the side in his other hand, lightning crackling round him, the storm cloak settling, snarling up at the viewer
@@ -1925,10 +1925,10 @@
 
 - catkin-man: feet apart, the oak staff held upright at his side in his left paw with its crystal crackling, his right paw open at his hip with little sparks jumping between the claws, grinning to the right
 - catkin-woman: feet apart and hip out, the sparking storm orb floating above her raised right palm at chest height, the left hand on her hip, a flushed grin to the right
-- dragonkin-man: feet apart, his left hand loose at his side fizzing with small violet sparks, his right hand raised at chest height holding a crackling ball of lightning, a warm grin to the right
-- dragonkin-woman: standing with her feet apart, the storm-glass wand held upright before her chest, sparks crawling up her horns, a theatrical grin to the right
+- dragonkin-man: a friendly lean forward, right foot ahead, his right claws cupping a crackling ball of lightning at chest height, the left hand loose and fizzing with violet sparks, a warm grin right
+- dragonkin-woman: feet wide and knees bent, the storm-glass wand upright before her face in her right hand, the left hand splayed over one eye, sparks on her horns, a theatrical grin right
 - elf-man: a loose brawler's stance with his feet apart, the iron-shod staff held upright in one fist with its tip sparking, the other fist raised at his chest, a crooked grin to the right
-- elf-woman: standing with her feet apart, the forked staff held upright at her side with sparks crawling along its prongs, the other hand on her hip, a flat bored stare to the right
+- elf-woman: side-on to the right, feet apart, weight back, the lightning-forked staff angled forward in her right hand, its sparking prongs at head height, the left arm loose, a flat bored stare
 - human-man: bouncing on the balls of his feet, feet apart, the copper-banded staff gripped upright in both hands before him, little sparks crackling up its length, a beaming grin to the right
 - human-woman: feet apart, the forked staff resting angled against her right shoulder, sparks at its fork, her left hand flipping one gold coin at chest height, a smug grin to the right
 - orc-man: feet wide and knees bent, the copper-banded iron rod held low in one fist crackling with sparks, the other fist clenched, a snarl to the right
@@ -1953,15 +1953,15 @@
 
 **serious**
 
-- catkin-man: feet apart and knees bent, both paws gripping the upright oak staff in front of him, its crystal crackling white-hot, his fur on end, eyes narrowed to the right in rare focus
+- catkin-man: feet apart, the oak staff thrust out in one paw, its crystal angled right, sparks crawling up his arm and his fur on end, biting his lip in rare focus
 - catkin-woman: feet planted apart, the storm orb crackling hard in one fist at chest height, her static hair and tail flattening, the grin gone, a narrowed glare to the right
 - dragonkin-man: feet planted wide, head lowered, violet lightning crackling all down both arms to his fists, a hard glare right
-- dragonkin-woman: standing with her feet apart and her head lowered, the storm-glass wand held upright before her face, static lifting her hair, one eye glowing yellow
-- elf-man: feet planted wide, the staff planted upright beside him, violet lightning crawling up both forearms, his hair crackling, a hard glare to the right
+- dragonkin-woman: standing with her feet apart, one hand splayed over her face with one glowing eye peering between the fingers, the storm-glass wand crackling down at her side, static lifting her hair
+- elf-man: feet apart, cracking his neck to one side, the iron-shod staff held low in one fist, violet sparks dripping off its tip, the crooked grin gone, a hard glare right
 - elf-woman: feet apart, side-on to the right, the forked staff low at her side, the other arm out straight with two fingers pointed right and a bolt charging at their tips, eyes glowing violet
 - human-man: feet planted wide, the copper-banded staff slung across his back, both fists pressed knuckle to knuckle at his chest with lightning arcing between them, the grin gone, a fierce stare to the right
 - human-woman: feet planted apart, hip cocked, the forked staff upright at her side, one gold coin pinched up at eye level crackling with a charge, a cold smug stare past it to the right
-- orc-man: feet planted wide, the iron rod held upright before his chest in both fists, lightning crackling down his scars, a furious glare to the right
+- orc-man: down on one knee, one fist slammed onto the ground with lightning cracking out round it, the iron rod gripped in his other fist, a furious glare to the right
 - orc-woman: feet planted, the storm-glass orb held before her chest in both hands, lightning crawling over her knuckles, the grin gone, eyes wide and electric to the right
 - wolfkin-man: feet planted wide, the iron chains unwound from his forearms and hanging to the ground crackling, the spiked rod pointed right at chest height, a wide-eyed snarl
 - wolfkin-woman: slouched on bare feet set apart, the lightning rod upright at her side, the clay pipe pulled from her teeth, a long plume of sparking smoke blown out to the right, a cold sneer
@@ -1991,8 +1991,8 @@
 - elf-woman: standing with her weight on one hip, the staff leaning upright against her, turning one small wooden puzzle box in both hands, tiny sparks of annoyance popping at her fingertips
 - human-man: standing with his feet apart, the staff leaning upright against his hip, ringing one small brass hand bell beside his ear, whooping happily
 - human-woman: standing with her feet crossed, the forked staff leaning upright against her, painting her nails with a tiny brush from one small bottle, a spark drying each nail
-- orc-man: standing with his feet apart, the iron rod leaning upright beside him, curling one round stone in one hand, counting the reps angrily through his teeth
-- orc-woman: standing with her weight on one hip, the storm-glass orb tucked in her teal belt, curling her lashes with a tiny brush in one small compact mirror
+- orc-man: standing with his feet apart, the iron rod leaning upright beside him, squeezing one lump of iron ore in his fist until sparks pop off it, a fierce loud grin
+- orc-woman: standing with her weight on one hip, the storm-glass orb tucked in her teal belt, jotting one weather note into a tiny journal held close to her chest, a guilty grin
 - wolfkin-man: standing with his weight on one hip, swirling one goblet of dark wine at chest height and sniffing it with half-lidded eyes, the rod in his other paw
 - wolfkin-woman: standing with her feet apart, the lightning rod leaning upright against her shoulder, the clay pipe in her teeth, combing static out of her frizzy tail, sparks crackling
 
@@ -2000,15 +2000,15 @@
 
 - catkin-man: sitting on the ground with his legs folded to one side, the oak staff leaning upright against him, eating one sticky honey bun (A: a big bite of the bun; B: chewing happily, his fur still sticking up)
 - catkin-woman: sitting on the ground with her knees drawn up and her arms round them, the storm orb floating dim beside her, her static hair slowly settling (A: a soft crackle running down her tail; B: a lazy yawn, ears drooping)
-- dragonkin-man: crouched in a deep squat with his knees wide, holding a steaming baked potato he just cooked with a spark (A: blowing on it; B: a big bite, eyes watering at the heat)
+- dragonkin-man: sitting on the ground with his knees apart, his scaled hands dangling between them, little sparks still crackling off his claws as he catches his breath (A: panting, sparks popping; B: shaking the sparks off his hands, a sheepish grin)
 - dragonkin-woman: sitting on her heels, the storm-glass wand laid beside her knees, rubbing her sore throat, a honey drop in her mouth (A: rubbing her throat, wincing; B: sucking the honey drop, eyes closed in relief)
 - elf-man: sitting on the ground with his back against the staff standing upright behind him, his legs stretched out and crossed at the ankle, his hands laced behind his head (A: eyes shut, a smug half-grin; B: one eye cracked open, a spark popping off his hair)
 - elf-woman: sitting cross-legged on the ground, the staff lying beside her, one elbow on her knee and her chin in her hand (A: a huge yawn; B: mouth shut, eyes half-lidded and bored)
 - human-man: sitting upright with his legs crossed, the staff standing upright against his shoulder, dozing with his mouth open, little sparks popping from his snores (A: a big snore, a spark popping; B: the head nodding forward, mumbling)
 - human-woman: sitting cross-legged on the ground, the forked staff leaning upright against her side, sipping from one flute of sparkling wine (A: a dainty sip; B: a satisfied sigh, a tiny spark in her hair)
 - orc-man: sitting on the ground with his knees drawn up, the iron rod upright beside him, fists still clenched on his knees, catching his breath (A: the head tipped back, panting; B: wiping his brow with a forearm, a growl)
-- orc-woman: a deep squat on her heels, the storm-glass orb in her lap, eating one stick of three sweet dango (A: pulling one dango off the stick with her teeth; B: chewing happily, a peace sign)
-- wolfkin-man: sitting on the ground with one knee up, lazily dropping grapes from one bunch into his open jaws, the rod laid across his lap (A: a grape dangled over his jaws; B: chewing, eyes half-closed, smug)
+- orc-woman: sitting cross-legged, the storm-glass orb in her lap, her hair standing on end with static, patting it down (A: patting the hair, it springs back up; B: a loud laugh, giving up)
+- wolfkin-man: sitting on the ground with one knee up, the rod laid across his lap, drumming his claws slowly on it, eyes half-lidded (A: claws tapping the rod; B: a slow, menacing grin)
 - wolfkin-woman: sitting sprawled with her legs out, leaning back on both hands, the lightning rod laid beside her, napping with the clay pipe drooping from her lips (A: a slow puff of smoke rising from the pipe; B: a lazy snore, sparks fizzing in her hair)
 
 **work**
@@ -2031,14 +2031,14 @@
 **splash**
 
 - catkin-man: feet apart in a preacher's stance, the chained black tome held up open in one paw with a dark void eye opening above its pages, the other arm flinging gold coins wide, a fervent grin at the viewer
-- catkin-woman: a villainess pose with her feet crossed, the black grimoire floating open beside her spilling green smoke, one hand dangling a little stitched doll by its string, the other finger at her lips, a toying smile at the viewer
+- catkin-woman: leaning back on one heel in a villainess's 'ohoho' laugh, the back of one hand at her cheek, the black grimoire open on her other palm spilling green smoke, a stitched doll pinned to its page
 - dragonkin-man: standing with his feet apart, the long soul contract unrolling from one raised claw all the way down to his boots, the black-glass lantern of trapped cyan wisps held out in the other hand, a warm smile at the viewer
 - dragonkin-woman: contrapposto, her weight on one leg, her black-scaled tail curled forward round it with the tip in one hand, the skull-clasped tome open on her other palm, violet smoke rising, a cruel smile at the viewer
 - elf-man: taking a slow step to the side, the black-iron orb held out on his gloved palm, shadow pouring off it and spreading behind him like a great cloak, a gentle patient smile at the viewer
 - elf-woman: standing tall with one heeled boot forward, the skull-topped staff held upright out to her side, blowing on a tiny violet hex flame at her lips, a cruel smile at the viewer through her lashes
 - human-man: lounging on a throne of his own coiled black shadow tendrils, one leg crossed over the knee, his chin propped on the ringed hand, more tendrils curling round him, a cruel amused smirk at the viewer
 - human-woman: a slow twirl on one heeled foot, the black robe and its crimson-lined sleeves swirling out, the grimoire held open on one palm with tendrils spiralling round her, a smug sidelong smile at the viewer
-- orc-man: knees bent in a sly crouch, the bone hex wand held up by his face trailing green smoke in the shape of a grinning skull, his other hand crooked low, a sly grin at the viewer
+- orc-man: one boot crossed behind the other, blowing green smoke off the bone hex wand's tip like a gunslinger, the smoke curling into a grinning skull, his other hand counting a score on its fingers, a sly grin at the viewer
 - orc-woman: floating just off the ground with her legs together, the scythe-bladed staff upright behind her, one hand clasped lovingly to her cheek, magenta smoke curling, a sweet fixed smile at the viewer
 - wolfkin-man: skipping sideways across the panel on one foot, the bone staff held out ahead with its skull lantern glowing green, the free paw waving big at the viewer, a huge open-mouthed grin
 - wolfkin-woman: sitting sideways with her legs folded and her heavy black tail curled in front, the cursed grimoire open against her hip with purple shadow ribbons rising, one black-nailed finger crooked at the viewer, a doting smile
@@ -2046,10 +2046,10 @@
 **idle**
 
 - catkin-man: feet apart, the chained black tome hugged to his chest in his left arm, the right paw raised open at chest height in a preacher's gesture, the fat gold purse at his belt, a fervent grin right
-- catkin-woman: feet together with one hip out, the black grimoire held open on her palm with wisps of green smoke rising, the other finger at her lips, a toying smile to the right
-- dragonkin-man: feet apart, the black-glass lantern of cyan wisps hanging from his left hand at his side, the rolled soul contract held in his right at chest height, a genial smile right
-- dragonkin-woman: standing with her feet apart, the skull-clasped tome tucked under her left arm, violet sparks between the fingers of her right hand held low, a cruel smile to the right
-- elf-man: feet apart, the black-iron orb resting on one gloved palm at chest height, swirling with shadow, the other hand at his coat's silver clasp, a gentle smile to the right
+- catkin-woman: feet together, chin tipped up, the black grimoire open on her left palm with green smoke rising, the back of her right hand by her mouth in a haughty laugh, eyes right
+- dragonkin-man: feet together in a slight courteous bow, the black-glass lantern of cyan wisps hanging from his left hand, the soul contract offered forward at chest height in his right, smiling right
+- dragonkin-woman: weight back on one heel, chin raised, the skull-clasped tome under her left arm, violet sparks dancing between the fingers of her low right hand, a cruel smile to the right
+- elf-man: at ease with his feet together, head tilted, the black-iron orb swirling with shadow on one gloved palm at chest height, the other hand at his coat's clasp, a gentle smile right
 - elf-woman: standing with her weight on one hip, the skull-topped staff held upright at her side, a violet wisp curling from its eye sockets, the other hand toying with a gold hip chain, a cruel smile to the right
 - human-man: standing tall with his feet apart, black shadow tendrils coiling from his ringed left hand at waist height, his right hand tucked behind his back, a cruel smirk to the right
 - human-woman: standing with her heels together, the shadow-wreathed grimoire held open on one forearm, the other hand at chest height with wisps of shadow between the fingers, a smug look to the right
@@ -2080,17 +2080,17 @@
 - dragonkin-man: feet apart, the lantern held up at head height so its cyan light falls up across his face, the smile gone, the contract hanging from his other hand
 - dragonkin-woman: standing with her feet apart, the skull-clasped tome held open on her palm, its pages flipping by themselves in a violet wind, her other hand's fingers curled, a cold smile
 - elf-man: feet apart, the orb raised to the height of his eyes, its shadow falling across his face, only his violet eyes glinting, staring right
-- elf-woman: feet apart, the skull staff held upright before her in both hands, its eye sockets blazing violet, glaring right down through her lashes, lips pressed in a thin cruel line
+- elf-woman: standing hip-cocked, the skull staff upright in one hand, the other closing into a fist round a knot of violet curse light, glaring down through her lashes
 - human-man: feet planted, the shadow tendrils rearing up round him to head height like snakes, the ringed hand raised before his face, a cold half-lidded stare to the right
 - human-woman: feet planted apart, the closed grimoire down at her side, the other hand raised at shoulder height with a black shadow spider crawling across her fingers, a patient cold smile to the right
 - orc-man: feet apart, the bone wand pointed right at chest height, green hex smoke coiling up his arm, the grin gone cold, eyes narrowed
-- orc-woman: feet apart, the scythe-bladed staff gripped upright in both hands with the curved blade beside her face, the smile gone flat, eyes wide and unblinking to the right
+- orc-woman: feet together, the scythe-bladed staff held upright close behind her, its curved blade peeking out beside her head, head tilted, the sweet smile fixed, unblinking eyes to the right
 - wolfkin-man: feet planted, the grin gone, the bone staff planted upright beside him, his free paw held palm-down at waist height over rising green ghost wisps, eyes glowing green to the right
 - wolfkin-woman: feet apart, the grimoire held shut against her hip, a purple curse sigil turning over her raised palm at chest height, the doting smile gone, a cold heavy-lidded glare to the right
 
 **victory**
 
-- catkin-man: feet together, both paws pressed together in prayer at his chest, the black tome hanging from its chain at his belt, eyes closed in rapture, a blissful grin
+- catkin-man: feet apart, the chained black tome hugged to his chest, flinging a fistful of gold coins from the fat purse out to the right, a wide-eyed fervent grin
 - catkin-woman: standing on one foot with the other heel kicked up behind her, the black grimoire hugged to her chest, a triumphant villainous laugh with her chin high, eyes closed
 - dragonkin-man: feet apart, tapping the rolled contract against his palm, the lantern hanging at his side, a satisfied, genial smile with cold eyes
 - dragonkin-woman: standing with her weight on one hip, closing the skull-clasped tome with a snap, one finger at her lips, a sultry laugh
@@ -2116,22 +2116,22 @@
 - orc-man: standing with his feet apart, the bone wand tucked behind his ear, adding a name to one small black book of grudges with a stylus, smirking
 - orc-woman: standing with her feet together, the scythe-bladed staff leaning upright beside her, cradling one small framed sketch of her favorite against her chest, swaying dreamily
 - wolfkin-man: standing with his feet apart, playing cup-and-ball with a little carved skull on a string at chest height, grinning, the bone staff leaning upright against his hip
-- wolfkin-woman: standing with her weight on one hip, the grimoire tucked under one arm, admiring herself in one hand mirror held at face height, smoothing one ear with her black-nailed fingers, a pleased smile
+- wolfkin-woman: standing with her weight on one hip, the grimoire tucked under one arm, stroking her own fluffy tail curled round her hip, cooing at how soft it is, a pleased smile
 
 **rest**
 
 - catkin-man: sitting cross-legged on the ground, the black tome closed in his lap, sipping from one small cup of black coffee (A: a slow sip; B: the cup lowered, eyes closed, a contented sigh)
-- catkin-woman: sitting primly on the closed black grimoire laid flat on the ground, legs crossed at the knee, nibbling one black licorice twist (A: a small bite; B: chewing, a smug little look)
+- catkin-woman: sitting primly on the closed black grimoire laid flat on the ground, legs crossed at the knee, filing her nails with one small file (A: filing, bored, eyes half-lidded; B: blowing on her nails, a smug little look)
 - dragonkin-man: sitting very straight with his legs folded to one side, hands folded on his belly, eyes closed, the lantern on the ground beside him and the contract in his belt cord (A: eyes closed, a soft snore, a pleasant smile; B: one eye opened a slit, still smiling)
-- dragonkin-woman: lying curled on one side with her head pillowed on the closed skull-clasped tome, knees drawn up, her long tail curled round her legs, dozing (A: asleep, a faint cruel smile; B: the tail tip flicking, one eye opening a slit)
+- dragonkin-woman: sitting with her legs folded to one side, the skull-clasped tome beside her, her long tail curled into her lap, stroking it slowly (A: stroking the tail, eyes half-lidded; B: a cruel little smile, the tail tip flicking)
 - elf-man: kneeling upright on his heels, hands resting on his thighs, the orb floating beside his knee, breathing slowly with his eyes closed (A: a slow breath in; B: a slow breath out, the shadows settling)
 - elf-woman: sitting on the ground with her legs stretched out and crossed at the ankle, leaning back on one hand, the skull staff lying beside her, holding one goblet of dark red wine (A: a slow sip; B: swirling the wine, a satisfied smirk)
-- human-man: sitting on the ground with his legs folded to one side, a shadow tendril coiled behind him like a cushion, eating one sugared plum (A: a dainty bite; B: chewing, the eyes half-lidded)
+- human-man: sitting on the ground with his legs folded to one side, reclining into a shadow tendril coiled behind him like a cushion, a second tendril fanning him (A: eyes closed, imperious; B: a lazy flick of the fingers at the tendril, a cruel smile)
 - human-woman: sitting on the ground with one knee up, the closed grimoire leaning against her boot, stretching with her fingers laced and her arms pushed out forward at chest height (A: arms stretched out, eyes closed; B: arms dropped onto her knee, a smug sigh)
-- orc-man: sitting with his knees drawn up, the bone wand in one hand, nibbling one stolen sweet bun (A: a sneaky bite; B: chewing, glancing sideways)
+- orc-man: sitting on his heels, the bone wand in one hand, tallying grudges on his gloved fingers, muttering (A: counting off a finger, a sly sneer; B: a petty, satisfied snort)
 - orc-woman: standing with her feet together, leaning on the upright scythe-bladed staff with both arms wrapped round its shaft and her cheek pressed to it, dozing on her feet (A: eyes closed, a sweet sleepy smile; B: eyes snapped open, the fixed smile back)
-- wolfkin-man: kneeling on his heels on the ground, one jam bun in both paws, the bone staff leaning upright beside him with its lantern glowing (A: a big bite; B: cheeks full, chewing happily, jam on his muzzle)
-- wolfkin-woman: sitting with her legs folded to one side, leaning on the closed black grimoire, eating one slice of dark cherry cake from a small plate (A: a small forkful; B: a satisfied hum, eyes closed)
+- wolfkin-man: kneeling on his heels, the bone staff leaning upright beside him, chatting cheerfully to its grinning skull lantern (A: chattering, one paw waving at chest height; B: a pause, laughing at its reply)
+- wolfkin-woman: sitting with her legs folded to one side, leaning on the closed black grimoire, her cheek resting on one hand, sighing sweetly (A: a dreamy sigh, eyes half-lidded; B: a mocking little giggle)
 
 **work**
 
@@ -2152,7 +2152,7 @@
 
 **splash**
 
-- catkin-man: a spinning jump across the panel with one knee tucked up, both clawed paws flung out to the sides, a twisting braid of fire, frost and lightning spiralling round his body, a wide toothy grin at the viewer
+- catkin-man: skidding sideways across the panel on both boots and leaning back, juggling a ball of fire and a ball of frost between his clawed paws with lightning arcing across them, tail lashing, a wide toothy grin at the viewer
 - catkin-woman: twirling on the toes of one foot with the other leg bent up behind, the crystal wand swept round her in a big rainbow ribbon of fire, frost, lightning and wind, the ribbons flying, a dazzling smile at the viewer
 - dragonkin-man: hovering above the ground with his boots pointed and his arms spread wide and possessive, the four elemental orbs of fire, ice, stone and storm circling him in a ring, his mane streaming, a proud glare at the viewer
 - dragonkin-woman: standing barefoot with one foot crossed behind the other, the lantern held out at arm's length, four streams of fire, water, stone and wind spiralling out of it round her, a faint cryptic smile at the viewer
@@ -2168,12 +2168,12 @@
 **idle**
 
 - catkin-man: bouncing on the balls of his feet set apart, a small flame dancing on one palm and a crackle of lightning on the other at chest height, ears perked, grinning to the right
-- catkin-woman: feet together with her weight on one hip, the crystal wand held up by her shoulder in one hand with a little rainbow at its tip, the other hand at her cheek, a carefree smile to the right
+- catkin-woman: skipping in place on her left toes, the right heel kicked up behind, the crystal wand twirling at chest height in her right hand with a little rainbow at its tip, smiling right
 - dragonkin-man: feet planted wide, arms folded over his chest, the four elemental orbs circling him at chest height, a possessive glare to the right
-- dragonkin-woman: standing with her feet apart, the lantern hanging from her right hand at her hip with its four flames flickering, her left hand touching the scarf at her throat, a faint smile
-- elf-man: feet apart, the crystal-tipped staff upright in one hand, the four small orbs of fire, water, stone and wind orbiting his other hand, a flirtatious grin to the right
+- dragonkin-woman: feet together, head bowed toward the lantern held at chest height in her right hand, its four flames flickering, the left hand loose, a faint melancholy smile to the right
+- elf-man: feet crossed at the ankle, leaning on the crystal-tipped staff upright at his right side, the four small orbs orbiting his left hand at chest height, a flirtatious grin to the right
 - elf-woman: standing with her weight on one hip and her ankles crossed, the living-wood staff held upright at her side with petals and embers drifting round its head, a languid smile to the right
-- human-man: feet apart, the quarterstaff held upright at his right side, fire, ice, stone and lightning swirling round its head, the left fist clenched, an eager grin to the right
+- human-man: leaning forward impatiently on his front foot, the quarterstaff angled ahead in his right hand, the four elements swirling round its head, the left fist clenched, an eager grin right
 - human-woman: standing with her feet apart, the four small orbs orbiting her raised right hand at chest height, the other hand pushing up her spectacles, squinting to the right
 - orc-man: feet apart with his weight on one hip, one hand in a loose fist, the other palm-up at chest height with a small spiral of fire, frost and lightning turning over it, a lazy half-smile to the right
 - orc-woman: a ready martial stance with her feet apart, both fists raised at chest height, the rune bracers glowing faintly, a determined grin to the right
@@ -2198,12 +2198,12 @@
 **serious**
 
 - catkin-man: feet apart and knees bent, both paws cupped at his chest around a tight crackling knot of fire, frost and lightning, ears pinned forward, the grin gone, eyes to the right
-- catkin-woman: feet planted apart, the crystal wand held upright before her face in both hands, the four elements spinning tight round its tip, a rare focused frown to the right
+- catkin-woman: feet planted apart, the crystal wand pointed at the right at arm's length with the four elements spinning tight round its tip, her carefree smile dropped to a rare focused pout
 - dragonkin-man: feet planted, both clawed hands spread before his chest with the four orbs locked still in a tight square between them, smoke curling from his nostrils, an angry glare right
-- dragonkin-woman: standing with her feet apart, the lantern held up before her face at eye height, its four flames flaring, her face lit from below, the smile gone
-- elf-man: feet apart, the staff planted upright beside him, his free hand held palm-out to the right at shoulder height, the four orbs spread in a wall before it, the twinkle gone, a cold stare
+- dragonkin-woman: standing with her feet apart, the lantern swung out toward the right on its handle at arm's length, its four flames stretched sideways like a gale toward the foe, the smile gone
+- elf-man: feet apart, the crystal-tipped staff angled forward in one hand toward the right, the four orbs whirling fast round him at waist height, the twinkle gone, a cold stare
 - elf-woman: feet planted apart, the staff gripped upright with frost creeping over its blossoms, a small dark storm cloud at her shoulder, a cold sulky stare to the right
-- human-man: feet planted wide, the quarterstaff gripped upright before him in both hands, the four elements locked in a tight spinning ring round its head, a fierce glare to the right
+- human-man: feet planted wide, the quarterstaff upright beside him in one fist, the other fist raised before his face wreathed in all four elements, a fierce glare past it
 - human-woman: feet planted apart, side-on, one arm out straight to the right with the four orbs lined up along it, the other hand pushing up her spectacles, a sharp unblinking stare over the lenses
 - orc-man: feet apart, one arm folded, the other hand raised at head height with one finger up, a spark of each element orbiting it, a cold stare to the right
 - orc-woman: feet planted apart, eyes shut in focus, palms pressed together before her chest, the four runes on her bracers glowing one after another
@@ -2216,13 +2216,13 @@
 - catkin-woman: a little twirl on one foot, the crystal wand held out in one hand trailing a small rainbow, the other hand at her cheek, beaming
 - dragonkin-man: feet apart, gathering the four orbs into his arms and hugging them to his chest like treasure, eyes closed in smug bliss
 - dragonkin-woman: standing with her feet together, the lantern held at her chest in both hands, eyes closed, a faint smile as its four flames bow toward her
-- elf-man: feet crossed at the ankles, the staff in the crook of his arm, blowing a kiss from his fingertips with a wink, the four orbs circling his hand
+- elf-man: standing with his ankles crossed, the staff in the crook of one arm, juggling the four little orbs in a slow ring above his palm at chest height, a twinkling sidelong grin
 - elf-woman: standing with her feet apart, the staff upright at her side, a tiny rainbow arcing over her cupped palm in a little sunbeam, a pleased languid smile
-- human-man: standing with his feet apart, the quarterstaff planted upright in one hand, the other fist clenched at his chest, whooping, all four stones flaring bright
+- human-man: feet planted wide, the quarterstaff upright in one fist, all four stones flaring, slapping his own chest with the other hand and laughing loud, a fierce eager grin
 - human-woman: standing with her feet together, the four orbs bobbing round her hand at chest height, pushing up her spectacles with one finger, a smug, awkward grin
 - orc-man: leaning back a little on his heels, hands clasped behind his head, a lazy half-smile, three tiny sparks of fire, frost and lightning circling him
-- orc-woman: standing with her feet apart, one fist punched up to shoulder height, the other bracer coughing out a small cloud of smoke, coughing and grinning
-- wolfkin-man: feet apart, the iron staff upright in one paw, brushing dust off his shoulder with the back of the other paw, a bored look
+- orc-woman: standing with her feet apart, rubbing the soot off her cheek with the back of one rune bracer and only smearing it wider, the other bracer still smoking, a determined sooty grin
+- wolfkin-man: feet apart, the battered iron staff upright in one paw, pinching out the last little flame on its tip between two claws, a tired, sardonic stare
 - wolfkin-woman: a dramatic pose with her feet crossed, one hand covering one eye, the other arm raised to head height with the four moons circling the hand, laughing grandly
 
 **leisure**
@@ -2233,7 +2233,7 @@
 - dragonkin-woman: sitting on her heels, the lantern set beside her knee, stacking three small flat stones into a tiny cairn on her palm, calm
 - elf-man: standing with his weight on one hip, the staff leaning upright against his arm, combing his silver beard with one tiny comb, the four orbs drifting round his shoulders
 - elf-woman: sitting with her legs folded to one side, the staff lying beside her, weaving one flower crown in her lap, a few stems beside her knee
-- human-man: standing with his feet apart, the quarterstaff leaning upright against his hip, trying to juggle four small orbs of fire, ice, stone and lightning, one slipping, frowning hard
+- human-man: standing with his feet apart, the quarterstaff leaning upright against his hip, shaking his fist at one tiny stubborn storm cloud floating at eye level that won't rain, yelling at it
 - human-woman: sitting cross-legged on the ground, the four orbs circling her lazily, turning one carved chess piece in her fingers, chin on her other fist, deep in thought
 - orc-man: standing with his ankles crossed, chilling one glass of lemonade with frost from his fingertip, then sipping it, unbothered
 - orc-woman: sitting on the ground with her legs stretched out and crossed at the ankle, the rune bracers on her forearms, reading one battered beginner's spellbook, lips moving
@@ -2242,17 +2242,17 @@
 
 **rest**
 
-- catkin-man: sitting on the ground with one knee up, his other foot bouncing restlessly, eating one big slice of watermelon held in both paws (A: a huge bite of the watermelon; B: cheeks bulging, chewing fast)
-- catkin-woman: sitting leaning back on one hand with her legs out, the crystal wand laid beside her, nibbling one big fluffy pink cotton candy (A: a big fluffy bite; B: sticky-cheeked, a happy hum)
+- catkin-man: sitting on the ground with one knee up, his other foot bouncing restlessly, blowing a puff of frost from his open palm into his own face to cool off (A: frost puffing over his face, eyes shut; B: shaking his head, fur fluffed, grinning)
+- catkin-woman: kneeling upright on both knees, hands on her thighs, the crystal wand laid beside her, little sparks of fire, frost and lightning fizzling out round her fingers as she cools down (A: sparks fizzing, eyes closed; B: the last spark popping out, a sunny, relieved sigh)
 - dragonkin-man: sitting with his legs folded, the four orbs nestled in his lap like eggs, brooding over them (A: eyes closed, a contented rumble; B: one eye cracked open, guarding them)
 - dragonkin-woman: sitting cross-legged on the ground, the lantern in her lap, her hands resting round it, meditating (A: eyes closed, a slow breath in; B: the four flames swaying with her breath out)
-- elf-man: sitting with his legs stretched out and crossed at the ankles, the staff laid beside him, the four orbs hovering low, nibbling one piece of candied ginger (A: a small nibble; B: a contented chuckle, eyes closed)
-- elf-woman: lying curled on one side with her knees drawn up and her head pillowed on one arm, the staff lying along her back, a few fallen petals round her, dozing (A: asleep, a petal settling on her cheek; B: a sulky little sigh, a tiny frost cloud puffing over her head)
-- human-man: sitting cross-legged on the ground, the quarterstaff standing upright against his shoulder, eating one crisp cucumber (A: a loud crunchy bite; B: chewing, a cooling sigh)
+- elf-man: sitting with his legs folded to one side, the staff laid beside him, the four orbs settled on the ground round him, his chin propped on one hand (A: a slow wink to the right; B: a lazy yawn)
+- elf-woman: sitting with her knees drawn up and her arms round them, the staff leaning upright against her shoulder, chin on her knees, sulking, a tiny frost cloud hanging beside her face (A: a sulky pout, frost flakes falling; B: a languid sigh, the cloud melting into petals)
+- human-man: standing with his feet apart, the quarterstaff planted upright beside him, arms folded, tapping one boot, impatient to fight again (A: boot tapping, a huff; B: a big impatient sigh, eyes rolled)
 - human-woman: sitting on the ground with her knees drawn up, the four orbs hovering low beside her, holding one mug of hot cocoa in both hands (A: a long sip, eyes closed; B: the mug lowered, her spectacles fogged up)
 - orc-man: sitting cross-legged, fingers laced and both arms stretched forward at chest height, a tiny flame and frost shard drifting by his shoulder (A: stretching forward, eyes squeezed shut; B: arms lowered, a relaxed sigh)
 - orc-woman: sitting with her knees drawn up, the rune bracers resting on her knees, a cool damp towel pressed to her sooty face (A: the towel pressed to her face, a muffled sigh; B: the towel lowered, a tired, happy grin)
-- wolfkin-man: sitting on the ground with his knees up, drinking from one battered tin canteen, the iron staff leaning upright against his knee (A: the canteen tipped up; B: the canteen lowered, a long tired sigh)
+- wolfkin-man: sitting on the ground with his knees up, the iron staff leaning upright against his knee, pinching the bridge of his muzzle with two fingers, eyes shut (A: pinching the muzzle, a long tired sigh; B: one eye cracked open, unimpressed)
 - wolfkin-woman: sitting on the ground with her legs folded to one side, the four small moons circling lazily around her knees (A: eyes closed, humming; B: eyes open, poking one moon with a fingertip)
 
 **work**
@@ -2285,19 +2285,19 @@
 - orc-man: feet planted wide, the crimson blood glaive gripped upright in one fist, the other arm flung out to the side with the bone knife as if shielding someone behind him, a sour sneer at the viewer
 - orc-woman: standing tall with her feet apart, the bone knife laid flat across both palms before her chest, red runes wheeling round her waist, three blood spears hanging upright behind her, a grave stare at the viewer
 - wolfkin-man: crouched low on wide feet, one paw raised with the swirling blood-orange moon hanging over it, the jagged bone dagger held low in the other, leering at the viewer with his fangs bared
-- wolfkin-woman: down on one knee, one cut palm held up and dripping, three small crimson wolf shapes leaping up from the drops and howling round her, the bone knife in her other hand, a grim burning look at the viewer
+- wolfkin-woman: standing tall on bare feet apart, one cut palm swept out flinging blood drops that leap up as three small howling crimson wolf shapes, the bone knife reverse-gripped in her other hand, a grim burning look at the viewer
 
 **idle**
 
 - catkin-man: feet apart, the curved bronze knife held low at his right hip with crimson threads whipping lazily off its blade, the left paw open with a thread curling round the claws, a cruel smile right
 - catkin-woman: a loose brawler's stance with her feet apart, the curved bloodletting knife in reverse grip in her right hand, a crimson whip of blood coiling lazily from her left fist, a smug smirk to the right
 - dragonkin-man: feet apart, the obsidian dagger held low in reverse grip at his right hip, a thin chain of blood coiling round his left wrist, a thin smile to the right
-- dragonkin-woman: standing with her feet apart, her left hand raised palm-up at chest height with five crimson needles hovering above it, her right hand on her hip, a cold smile to the right
-- elf-man: feet apart, the runed sickle-knife held low in one hand, three floating blood spheres hovering over the other palm at chest height, a cold sneer to the right
+- dragonkin-woman: side-on to the right, boots a step apart, back straight, five crimson needles hovering over her raised left palm at chest height, the right arm behind her back, a cold look
+- elf-man: a guarded half-crouch, knees bent, weight back, the runed sickle-knife low in his right hand, three blood spheres hovering over his left palm at chest height, a cold sneer right
 - elf-woman: standing with her feet slightly apart and her head tilted, the bracer arm held out low with three crimson thorns hovering over its palm, the other hand at her choker vial, an adoring smile to the right
 - human-man: feet apart, weight on one hip, the slim silver knife held low in his right hand, a ribbon of blood curling up from his cut left palm at chest height, a hungry smirk to the right
 - human-woman: standing with her heels together and her weight on one hip, the silver ritual dagger held low at her side, the other palm open with a coil of blood floating over it, a heavy-lidded look to the right
-- orc-man: feet apart, the bone knife held low in a reverse grip, the other palm cupped with a small floating drop of blood, a sour look to the right
+- orc-man: slouched, weight back, head cocked, the bone knife held low in reverse grip in his right hand, a drop of blood floating over his cupped left palm at chest height, a sour look right
 - orc-woman: standing with her feet apart, the bone knife held point-down in one hand, the other hand open at her side with small red runes circling the wrist, a hard stare to the right
 - wolfkin-man: feet wide and knees bent, facing right, the jagged bone dagger held low in reverse grip, the small blood-orange moon floating over his other paw at chest height
 - wolfkin-woman: standing with her bare feet apart, the bone knife held low in reverse grip in one hand, the other cut palm open at her side with a faint red glow, a grim stare to the right
@@ -2340,11 +2340,11 @@
 - dragonkin-woman: standing with her feet apart, writing a note in one small black notebook held open on her palm, a crimson needle for a pen, a cold curious smile
 - elf-man: feet apart, flicking a drop of blood off the sickle-knife with one sharp snap of the wrist, the other hand on his hip, a cold sneer
 - elf-woman: standing with her feet together, the bracer arm raised to her lips, kissing one small crimson thorn balanced on her fingertip, eyes half-closed and adoring
-- human-man: standing with his ankles crossed, the silver knife twirling in one hand, kissing his cut palm and blowing the kiss to the right, a wink
-- human-woman: feet together in a slow courtly bow from the waist, one lace-gloved hand on her chest, the silver dagger held low to the side, the eyes up and heavy-lidded
+- human-man: feet apart, weight on one hip, the silver knife walking across his knuckles at chest height, the other hand smoothing back his hair, a slow hungry smirk
+- human-woman: heels together, weight on one hip, the silver dagger held low, a drop of her blood curling into a small red rose above her gloved palm, a slow red-lipped smile
 - orc-man: feet apart, the bone knife low in one hand, rolling his eyes with a sour scoff, his other hand flicking dismissively at hip height
 - orc-woman: standing with her feet together, the bone knife held to her chest, eyes closed, the other fist pressed over her heart in silent remembrance
-- wolfkin-man: feet apart, his head tipped back with the muzzle up in a gleeful howl, fists at his sides with the bone dagger in one, the small blood-orange moon flaring over his paw
+- wolfkin-man: feet wide and knees bent, bouncing the small blood-orange moon on his palm at chest height like a ball, the bone dagger in his other paw, a gleeful fang-baring leer
 - wolfkin-woman: standing with her bare feet apart, the bone knife lowered, her other hand resting on the head of a small crimson wolf shape sitting at her feet, a rare small smile
 
 **leisure**
@@ -2366,7 +2366,7 @@
 
 - catkin-man: curled up on his side with his knees drawn in and his tail wrapped over his nose, the bronze knife laid by his paws, napping (A: asleep, the tail tip twitching; B: one eye opened, a lazy cruel smile)
 - catkin-woman: sitting on the ground with her knees apart and forearms on them, the curved knife stuck point-down in the ground beside her, rewrapping the bandage round her knuckles (A: winding the bandage round; B: biting the end tight, a smirk)
-- dragonkin-man: sitting with his legs stretched out and crossed at the ankle, leaning back on both hands, the obsidian dagger laid beside him, his tail curled round his boots, eyes closed (A: eyes closed, a slow breath; B: one eye opened, a thin amused smile)
+- dragonkin-man: sitting with one leg crossed over the other knee, the obsidian dagger laid beside him, his chin propped on one hand, eyes half-lidded (A: a slow lazy blink; B: a thin amused smile)
 - dragonkin-woman: sitting on the ground with one leg tucked under, the other knee up, two crimson needles circling her wrist, holding one ripe red plum (A: a slow bite of the plum; B: studying the bite mark, a curious smile)
 - elf-man: sitting with his legs folded to one side, the sickle-knife laid beside him, eating one blood orange segment by segment (A: a segment bitten; B: peeling the next, an unimpressed look)
 - elf-woman: kneeling in seiza on her heels, the bracer arm in her lap, picking ruby seeds out of one split pomegranate (A: picking out one seed with her fingertip; B: eating it, a soft adoring smile)
@@ -2375,7 +2375,7 @@
 - orc-man: sitting with one knee up and his forearm on it, the bone knife laid beside his boot, eating one hunk of dark bread (A: tearing a bite off the hunk; B: chewing, a sour look to one side)
 - orc-woman: sitting with one knee up and a forearm on it, the bone knife at her hip, one clay cup of bitter herb tea in her hand (A: a slow sip; B: the cup lowered, a quiet breath out)
 - wolfkin-man: sitting on his heels on the ground, gnawing one big meaty bone held in both paws, the bone dagger laid beside his knee, the small moon dimmed over his lap (A: a crunching bite; B: chewing, eyes half-closed, content)
-- wolfkin-woman: sitting on the ground with one knee up and an arm draped over it, the bone knife at her hip, chewing one strip of dried venison (A: tearing a bite off the strip; B: chewing slowly, eyes closed)
+- wolfkin-woman: sitting on the ground with one knee up and an arm draped over it, the bone knife at her hip, winding a strip of cloth round a cut on her palm (A: winding the cloth; B: tying it off with her teeth, grim)
 
 **work**
 
@@ -2412,7 +2412,7 @@
 **idle**
 
 - catkin-man: slouched on his feet apart, a fanned hand of tarot cards held at chest height in one paw, the other paw scratching his round belly, a sleepy smirk to the right
-- catkin-woman: feet together and hip out, the silver music box held open on her left palm at chest height with a few glowing notes drifting out, her right hand on its lid, a knowing smile to the right
+- catkin-woman: swaying from foot to foot, the silver music box open on her left palm at chest height with glowing notes drifting out, her right hand on its lid, a knowing smile to the right
 - dragonkin-man: feet apart with one heel lifted, the gilt hand mirror held at chest height in his right hand turned to the right, his left hand on his hip, a preening smirk
 - dragonkin-woman: standing with her weight on one hip, the large gold hourglass cradled in the crook of her left arm, her right hand covering a yawn, a sleepy smile to the right
 - elf-man: feet together, the long calligraphy brush held upright at his chest like a pen, a drop of glowing ink at its tip, the other hand behind his back, a critical frown to the right
@@ -2463,11 +2463,11 @@
 - elf-man: feet together, the long brush upright in one hand, dabbing the ink smudge off his fingertip with a folded handkerchief, nose in the air, a prim satisfied sniff
 - elf-woman: standing with her feet together, the brush held upright in one hand, a perfect black ink circle hanging in the air beside her, a serene smile
 - human-man: standing with his feet apart, cracking his knuckles at chest height as the ink serpents slide back into his skin, a cocky grin
-- human-woman: standing with her feet together, a small curtsy with her silk skirt lifted in one hand, the fortune cards fluttering back into a neat stack on her other palm, a faint knowing smile
+- human-woman: standing with her feet together, the fortune cards fluttering back into a neat stack on one palm, turning the top card over to show it to the right, a faint knowing smile
 - orc-man: feet apart, both arms spread wide at shoulder height, eyes closed, holding one long last note, a tear of emotion on his cheek
-- orc-woman: standing with her feet apart, arms folded and nose turned up in a flustered 'hmph', while one small ink bird flutters out of her tattoos and waves
+- orc-woman: standing with her feet apart, slapping one hand over a glowing ink heart that has popped up among the tattoos on her forearm, cheeks dark, a flustered scowl to the right
 - wolfkin-man: a little hop with both knees tucked, one fist pumped at chest height, the war drum bouncing at his hip, laughing
-- wolfkin-woman: standing with her feet together, the silver hand mirror hugged to her chest, a small shy bow to the right, a soft smile
+- wolfkin-woman: feet together, the silver hand mirror held low at her side, a teal beam from its glass drawing a ring of light round her boots, ears relaxed, a small rare smile
 
 **leisure**
 
@@ -2492,7 +2492,7 @@
 - dragonkin-woman: sitting with her legs folded to one side, the gold hourglass hugged in her lap, her cheek resting on its top, dozing (A: eyes shut, a little snore bubble; B: the bubble popped, one eye cracking open)
 - elf-man: sitting very straight with his legs stretched out and crossed at the ankle, the brush laid neatly beside him, one cup of barley tea balanced on his round belly in both hands (A: a tiny, precise sip; B: the cup set back on his belly, a satisfied hum)
 - elf-woman: sitting sideways with her legs folded, the long brush laid across her lap, her head tipped back and her eyes closed, listening to the wind (A: eyes closed, a slow calm breath; B: a loose strand of hair blown across her face, a small smile)
-- human-man: sitting with his knees drawn up, chewing one heel of black bread (A: a tough bite; B: chewing, rubbing the broken manacle with his thumb)
+- human-man: sitting with his knees drawn up, the ink serpents curled sleepily round his forearms, rubbing the broken manacle on his wrist with his thumb (A: thumb on the manacle, a dark look; B: a wry, tired smile)
 - human-woman: sitting on the ground with her legs folded to one side, the fortune cards stacked on her knee, her chin propped in one hand (A: a huge yawn behind her free hand; B: eyes half-lidded, a faint smile)
 - orc-man: sitting cross-legged on the ground, drinking from one wide bowl of mare's milk held in both hands (A: a long drink; B: the bowl lowered, a proud, satisfied sigh)
 - orc-woman: sitting on the ground leaning back on one hand, her legs out in front, eating one sweet bean bun, a tiny ink critter from her tattoos nibbling a crumb (A: a big bite of the bun; B: chewing, scowling at the critter, cheeks pink)
@@ -2520,7 +2520,7 @@
 
 - catkin-man: leaning back on one heel with his hands clasped behind his head, an impossibly wide grin at the viewer, two faint violet glamour after-glows of his own outline flickering behind him
 - catkin-woman: sitting in mid-air as if on an invisible branch, legs crossed at the knee, chin propped in her hand, her ringed tail hanging in a question mark, a glowing afterimage grin beside her, a sly grin at the viewer
-- dragonkin-man: sitting cross-legged in a glowing ring of tiny toadstools, a cluster of pixie lights cupped in his big hands at his chest, more pixie lights spiralling up round him, a wide-eyed earnest smile at the viewer
+- dragonkin-man: standing knees turned in shyly on bare clawed feet in a ring of tiny glowing toadstools, one pixie light held up on a fingertip, more pixie lights settling on his horns, a wide-eyed earnest smile at the viewer
 - dragonkin-woman: feet apart, arms spread wide holding out the sheer moon-silk train like wings, the contract scroll in one hand, golden motes swirling, chin up, an alluring wistful smile at the viewer
 - elf-man: on bare tiptoe mid-turn, the thorn-wood scepter held out in one hand, a whirl of autumn leaves spiralling round him and hiding one shoulder, a serene, faintly amused gaze at the viewer
 - elf-woman: reclining on a drift of whirling rose petals in the air, propped on one elbow, legs crossed at the ankle, gossamer sleeves spread like wings, one hand held out palm-down for a kiss, an imperious smile at the viewer
@@ -2541,7 +2541,7 @@
 - elf-woman: standing with her heels together and her weight on one hip, a small whirl of rose petals circling her raised palm at shoulder height, the other hand on her hip, an imperious smile to the right
 - human-man: standing with his feet together, the hawthorn wand held up beside his cheek in one hand, silver moths drifting round him, the other hand behind his back, a dreamy smile to the right
 - human-woman: standing barefoot on tiptoe with her feet together, the will-o'-wisps circling her at waist height, one hand at her chest turning the silver ring, a sweet smile to the right
-- orc-man: feet apart, the woodcutter's axe held head-down at his side in one hand, a few fae lights drifting round him, a sunny grin to the right
+- orc-man: an easy amble caught mid-step toward the right, the woodcutter's axe swinging loosely head-down from his right hand, the left arm swinging, a few fae lights drifting round him, a sunny grin
 - orc-woman: standing with her weight on one foot, the glass sword held point-down at her side and twirled lazily in her fingers, a sly smile to the right
 - wolfkin-man: feet apart, facing right, the spear of glamour light upright in his right paw, the silver horn at his hip on its baldric, two knee-high spectral hounds standing at his heels facing right
 - wolfkin-woman: swaying on her bare feet in a slow dance step, one hand at shoulder height with three fairy lights bobbing over her fingers, a dreamy smile to the right
@@ -2570,9 +2570,9 @@
 - elf-man: bare feet apart, the scepter's thorn tip pointed to the right, his amber eyes glowing, autumn leaves hanging frozen in the air around him
 - elf-woman: feet apart, chin up, arms folded, her petals turned into a slow ring of thorny rose stems circling her, a cold golden stare down at the right
 - human-man: feet apart, both hands folded on the hawthorn wand held upright before his chest, silver moths settling on his coat, violet eyes cold and narrowed to the right above a thin smile
-- human-woman: standing barefoot with her feet apart, the will-o'-wisps orbiting her fast and bright, one finger pressed to her lips, the sweet smile gone, cold green eyes to the right
-- orc-man: feet planted wide, the woodcutter's axe held upright in both hands in front of him, petals whirling hard round him, a rare frown to the right
-- orc-woman: feet apart, the glass sword held upright before her face, a cold light refracting across her eyes, the merry smile gone, staring right
+- human-woman: standing barefoot with her feet apart, both palms turned up at chest height, the will-o'-wisps gathering into one dazzling ball between them, the sweet smile thin, sharp eyes to the right
+- orc-man: feet planted wide, the woodcutter's axe dragged behind him in one fist, its head scraping the ground, petals hanging still in the air, a rare frown to the right
+- orc-woman: standing with her weight on one foot, the glass sword's point tracing a ring of toadstools springing up round her boots, the merry smile gone thin, eyes glinting to the right
 - wolfkin-man: feet apart, facing right, the spear of glamour light upright in his right paw, the left paw on the horn, the two spectral hounds bristling in front of his boots, a cold glowing stare
 - wolfkin-woman: standing still on both bare feet, both palms raised outward at chest height, the fairy lights frozen in a glowing ring around her, eyes for once sharp, staring right
 
@@ -2584,9 +2584,9 @@
 - dragonkin-woman: a dipped curtsy to the right, one foot slid behind, one hand lifting the moon-silk train, the rolled contract scroll in the other, a wistful smile
 - elf-man: bare feet together, half hidden behind a swirl of autumn leaves at chest height, the scepter upright in one hand, peeking out with an amused smile
 - elf-woman: standing with her feet together, one hand held out palm-down as if expecting a kiss on it, petals swirling at her ankles, chin up, eyes closed, imperious
-- human-man: feet together, a sweeping courtier's bow toward the right, one hand at his chest, the hawthorn wand held low to the side, silver moths swirling off his coat tails, eyes up and sly
+- human-man: standing with his feet together, conducting the silver moths into a slow spiral with the hawthorn wand at chest height like a baton, eyes half-closed, a dreamy knowing smile
 - human-woman: standing barefoot with one ankle crossed, blowing gently on her fingertips at chest height so the will-o'-wisps scatter off them like sparks, a sly smile
-- orc-man: feet apart, the woodcutter's axe planted head-down beside his boot, a big thumbs-up, a sunny grin, fae lights sparkling round him
+- orc-man: feet apart, the woodcutter's axe held head-down at his side, one fae light landed on the tip of his nose, going cross-eyed at it with a big sunny grin
 - orc-woman: standing with her feet crossed at the ankle, the glass sword held upright in one hand, tapping her temple with a finger of the other, a wink: another riddle won
 - wolfkin-man: feet together, eyes closed, the spear upright in one paw, the other paw on the horn at his hip, a faint smile as the two spectral hounds lift their muzzles in a howl at his feet
 - wolfkin-woman: standing on her bare feet, clapping her hands softly at chest height, three fairy lights popping like tiny fireworks around her, a dreamy laugh
@@ -2610,14 +2610,14 @@
 
 - catkin-man: sitting on the ground with his knees up, the pocket watch on its chain dangling from one paw, counting his remaining lives on the claws of the other (A: claws held up, counting, brows raised; B: one claw folded down, a sheepish grin)
 - catkin-woman: floating curled up asleep in mid-air just above the ground, knees to her chest, her tail wrapped round her (A: asleep, slowly turning; B: fading half transparent, the grin still showing)
-- dragonkin-man: sitting with his knees drawn up together, eating a honey-glazed bun held in both hands, pixie lights circling him (A: a big bite; B: chewing, eyes closed in bliss)
-- dragonkin-woman: sitting on the ground with her legs stretched out and crossed at the ankle, the rolled contract scroll beside her, holding one cup of moon-pale milk tea in both hands (A: a small sip; B: a wistful sigh, golden motes drifting up from the cup)
+- dragonkin-man: sitting with his knees drawn up together, pixie lights settling on his knees and horns, eyes closed, keeping still so they can nap on him (A: eyes closed, a gentle smile; B: one pixie light landing on his snout, his nose wrinkling)
+- dragonkin-woman: sitting on the ground with her legs stretched out and crossed at the ankle, the rolled contract scroll beside her, golden motes drifting slowly round her as she dozes (A: eyes closed, a wistful smile; B: one eye open, a sly glance at the scroll)
 - elf-man: sitting with his bare feet folded to one side, the scepter laid in his lap, sipping honeydew from one tiny acorn cup (A: a dainty sip; B: a slow, pleased blink)
 - elf-woman: sitting on her heels with her knees together, her hands folded in her lap, eyes closed, a few rose petals drifting down round her (A: eyes closed, a slow languid breath; B: one eye open, a petal flicked away from her knee)
 - human-man: sitting on the ground with his legs folded to one side, the hawthorn wand in his lap, nibbling one sugared rose petal (A: a dainty nibble; B: eyes closed, savouring it)
 - human-woman: curled up on her side on the ground, barefoot, her knees drawn in and her cheek on her hands, the will-o'-wisps glowing dimly beside her, asleep (A: asleep, one will-o'-wisp settling on her hair; B: one eye cracked open, a sly smile)
 - orc-man: sitting with one knee up, the axe leaning upright beside him, eating wild strawberries from one cupped hand (A: popping a strawberry into his mouth; B: chewing, a happy grin)
-- orc-woman: sitting on one big red toadstool with her legs crossed at the knee, the glass sword leaning upright against it, one small cup of elderflower cordial in her hand (A: a sip from the cup; B: the cup lowered, humming a merry tune)
+- orc-woman: sitting on the ground with her legs folded under her, the glass sword leaning upright against her shoulder, a tiny ring of toadstools sprouted round her knees, humming a merry tune (A: humming, eyes closed, swaying; B: one eye open, a sly merry smile)
 - wolfkin-man: sitting with his knees drawn up, sipping honey mead from one wooden cup, the spear leaning upright beside him, the horn at his hip, the two spectral hounds asleep at his feet (A: a slow sip, eyes closed; B: the cup lowered, his glowing eyes half-open)
 - wolfkin-woman: sitting with her knees drawn up and her arms round them, her chin on her knees, swaying gently to a tune only she hears, a few fairy lights drifting over her (A: swaying to one side, eyes closed, humming; B: swaying back, one wolf ear flicking)
 
@@ -2641,11 +2641,11 @@
 **splash**
 
 - catkin-man: standing with one knee bent in, a small sun of golden light cupped in both paws at his chest, the sun-headed golden staff leaning in the crook of his arm, a shy warm smile at the viewer, ears lowered
-- catkin-woman: mid-stride from left to right, the gilded bell staff swung through a ringing arc behind her, rings of radiant light spreading, her free arm open as if for a hug, a teasing smile at the viewer
+- catkin-woman: swinging the gilded bell staff up over her head in one hand like a dinner bell, her feet planted wide, rings of radiant light bursting round her, the other fist on her hip, a loud teasing laugh at the viewer
 - dragonkin-man: stepping forward on a bent front knee, the glowing gilded warhammer raised high in one fist like a beacon, his other arm curled in a proud flex, the teal cape flaring, beaming at the viewer
 - dragonkin-woman: standing upright with one heel tucked against the other foot's arch, one fist over her heart, the gold sunburst mace held head-up at her side blazing with light, the azure stole lifting, a calm resolute gaze at the viewer
 - elf-man: kneeling on one knee in a vow, the radiant spear of white light planted upright beside him in one fist, the other fist pressed to his heart, an earnest, determined look up at the viewer
-- elf-woman: weight on one hip, the lily staff upright in the crook of one arm, the dice cup shaken beside her ear in the other hand, the azure veil swaying, a sly wink at the viewer
+- elf-woman: kneeling on one knee as if at prayer, the lily staff upright in the crook of one arm, the other hand tipping dice out of the leather cup onto the ground by her knee, a sly wink at the viewer
 - human-man: one foot forward, tying a white bandage round his raised fist with his teeth, the kite shield slung on his back, the gold mace on his belt, a gentle look at the viewer over his knuckles
 - human-woman: swaying with her weight on one leg, the golden sun staff upright at her side with light radiating from its sun disc, her other palm held out to the viewer in blessing, a doting smile with a sly glint
 - orc-man: standing straight with his heels together, one bare hand raised at shoulder height in a halo of sunfire, the gold censer swinging on its chain from the other hand and pouring radiant light, a serene, teasing smile at the viewer
@@ -2656,12 +2656,12 @@
 **idle**
 
 - catkin-man: feet apart, the sun-headed golden staff held upright in his right paw with its sun glowing beside his face, the left paw on his satchel strap, ears lowered, a shy look to the right
-- catkin-woman: feet apart and hip out, the gilded bell staff held upright at her side in one hand with its butt by her boot, the other hand on her hip, a warm teasing smile to the right
+- catkin-woman: feet planted wide, chest out, the gilded bell staff upright at arm's length in front in her right hand, butt by her front boot, the left hand cupped at her mouth, calling right
 - dragonkin-man: feet apart, the gilded warhammer hanging head-down from his right fist beside his boot, his left arm loosely flexed, the helm at his hip, a huge beaming grin to the right
 - dragonkin-woman: standing with her feet together, the sunburst mace hanging head-down from her right hand, her left hand flat on her chest, a calm gaze to the right
 - elf-man: left foot forward, the radiant spear held upright in his right hand at arm's length forward, its butt by his toe, the other hand on his hip, an earnest look to the right
 - elf-woman: standing with her feet together, the lily staff held upright in one hand with its white light glowing, the other hand at her rope belt beside the dice cup, a serene smile to the right
-- human-man: feet apart, the white kite shield held forward on his left arm at chest height, the gold mace hanging head-down from his right hand, a soft smile to the right
+- human-man: braced with his left foot forward and his weight low, the white kite shield forward on his left arm at chest height, the gold mace head-down in his right hand, a soft smile right
 - human-woman: standing with her feet together, the golden sun staff upright beside her in one hand, its butt by her sandal, the other hand at her chest, a serene smile to the right
 - orc-man: feet together, the gold censer hanging on its chain from one hand and swinging light, the other palm raised at chest height glowing with sunfire, a serene look to the right
 - orc-woman: standing with her feet apart, the gold-bound tome held open in one hand at chest height and glowing, the other hand on her hip, a prickly frown to the right, a faint halo behind her head
@@ -2690,7 +2690,7 @@
 - dragonkin-man: feet together, the glowing warhammer held upright before his chest in both hands like a holy sign, head bowed, a stern, set frown to the right
 - dragonkin-woman: kneeling on one knee, the sunburst mace planted head-down before her, both hands on its haft, light rising round her, a calm resolute stare to the right
 - elf-man: a low lunge to the right, the spear of light angled forward in both hands with its point at head height, brows knit hard, a determined stare to the right
-- elf-woman: front foot forward, the lily staff thrust upright before her with its light flaring, the other hand raised palm-out at shoulder height, the smile gone, a stern stare right
+- elf-woman: feet together, the lily staff upright in one hand, shaking the leather dice cup once beside her ear, the serene smile gone sly and cold, eyes on the right
 - human-man: feet planted wide, the kite shield raised to his chest, the gold mace drawn back at his shoulder, the kind eyes gone hard, the mouth set
 - human-woman: feet together, the golden sun staff upright at her side, one lace-gloved fingertip drawing a glowing sun sign in the air at chest height, the doting smile gone, a solemn stare to the right
 - orc-man: feet planted apart, the gold censer held up at chest height on a short chain, the other bare hand holding open sunfire, his smile gone, eyes burning gold to the right
@@ -2706,17 +2706,17 @@
 - dragonkin-woman: standing with her feet apart, the sunburst mace raised to head height blazing like a small sun, a calm, warm smile
 - elf-man: front foot forward, one fist pumped up to shoulder height, the spear of light upright in the other hand, eyes shining with joy
 - elf-woman: standing with her feet together, the lily staff in the crook of one arm, both hands pressed together in prayer, eyes closed, a saintly smile, a little sparkle beside her
-- human-man: standing with his feet together, the mace hanging at his hip, the kite shield on his arm, a humble small bow with his free hand on his chest
+- human-man: feet apart, the kite shield on his arm, the gold mace at his hip, his free hand held out elbow-bent at chest height offering an arm-wrestle, a soft kind smile
 - human-woman: standing with her feet together, both hands shaping a heart at chest height, the golden sun staff leaning upright against her side, a doting smile with a sly wink
 - orc-man: feet together, the censer hanging from one hand, two fingers of the other raised in blessing at face height, a teasing smile, eyes half-lidded
 - orc-woman: standing with her feet apart, the tome hugged to her chest with both arms, her face turned a little aside, cheeks pink: 'not that I was worried'
-- wolfkin-man: feet apart, the tower shield upright at his side under one paw, the short mace at his hip, a big thumbs-up at chest height, laugh lines crinkling, a warm fatherly smile
+- wolfkin-man: feet apart, the tower shield upright on his arm, the short mace at his hip, wiping a tear of pride from one eye with a big knuckle, a warm fatherly smile
 - wolfkin-woman: standing with her feet together, the golden staff upright at her side, one finger raised to her lips with a knowing wink
 
 **leisure**
 
 - catkin-man: sitting on his heels, the golden staff laid beside him, holding one small potted sunflower in both paws, smiling shyly down at it
-- catkin-woman: standing with her feet apart, the gilded bell staff leaning against her side, knitting one long pink scarf on two needles, the yarn ball tucked under her arm, humming
+- catkin-woman: standing with her feet apart, the gilded bell staff leaning upright against her side, both hands cupped round her mouth at chin height, bellowing everyone in to supper, eyes squeezed shut with glee
 - dragonkin-man: standing with his feet apart, curling one round stone in his right hand and counting the reps through a beaming grin, the warhammer leaning upright against his leg
 - dragonkin-woman: standing with her feet apart, polishing the sunburst head of the mace held in one hand with a cloth in the other, humming
 - elf-man: standing with his feet apart, the spear of light leaning upright against his arm, holding his freshly buffed sunburst medal up to the light by its cord, an earnest proud grin
@@ -2733,14 +2733,14 @@
 - catkin-man: kneeling on both knees, the golden staff standing upright in one paw, the other paw on his chest, praying quietly (A: eyes closed, lips moving; B: a small bow of the head, a soft smile)
 - catkin-woman: sitting with one knee up, the gilded bell staff leaning upright against it, eating one big slice of berry pie from her hand (A: a big bite; B: berry on her lip, a happy hum)
 - dragonkin-man: sitting with his knees up, drinking from one clay jug of milk, the warhammer leaning upright beside him (A: the jug tipped up, gulping; B: the jug lowered, a milk moustache on his snout, beaming)
-- dragonkin-woman: sitting on the ground with her legs stretched out, the sunburst mace laid beside her, tearing one round loaf of sun bread in half (A: the loaf torn open, steam rising; B: a big bite, eyes closed)
+- dragonkin-woman: sitting on her heels with her knees apart, the sunburst mace laid across her thighs with its glow dimmed, both hands resting on it, eyes closed (A: a deep breath in; B: a slow breath out, a warm small smile)
 - elf-man: sitting on the ground with his knees bent, the spear of light lying beside him, one hand rubbing his sore lower back (A: rubbing his back, a wince; B: stretching back, a relieved groan)
 - elf-woman: standing with her feet together, both forearms leaned on the upright lily staff, eyes closed, humming softly (A: humming, the head swaying; B: a slow peaceful breath, the lily's light pulsing)
 - human-man: sitting on the kite shield laid flat on the ground, knees apart and boots planted, the mace beside his boot, kneading one huge forearm with the other hand (A: kneading the forearm, a soft sigh; B: flexing the fingers open, a gentle smile)
-- human-woman: sitting with her legs folded to one side, the golden sun staff upright against her side, fanning her pink face with one lace-gloved hand, a sly flustered smile (A: fanning fast, cheeks pink; B: a sigh, the hand lowered, a sly smile)
+- human-woman: kneeling on her heels, the golden sun staff upright against her side, hands pressed together in prayer at her chin (A: eyes closed, praying serenely; B: one eye peeking through her fingers to the right, cheeks pink)
 - orc-man: sitting with one knee up and his forearm on it, the censer on the ground beside him, one palm cupped with a small sunfire flame dancing on it, gazing into it (A: the flame flickering on his palm, eyes half-lidded; B: a slow breath out, the flame curling into a small spiral)
-- orc-woman: sitting with her legs stretched out and crossed at the ankle, the tome closed in her lap, eating one sugared doughnut (A: a big bite, sugar on her lips; B: licking the sugar off one fingertip, eyes closed)
-- wolfkin-man: sitting with his back against the upright tower shield behind him, knees drawn up, one big slice of honey cake in his paw, the short mace at his hip (A: a big happy bite; B: chewing, eyes closed, crumbs in his ruff)
+- orc-woman: sitting with her legs stretched out and crossed at the ankle, the tome closed in her lap, the halo dimmed behind her, dozing with her head tipped onto her shoulder (A: asleep, a soft unguarded smile; B: jolting awake, a fierce blush)
+- wolfkin-man: sitting with his back against the upright tower shield behind him, legs stretched out, the short mace at his hip, his paws folded on his belly, dozing (A: a soft snore, a fatherly smile; B: one ear twitching, a warm smile)
 - wolfkin-woman: sitting on the ground with one knee up and her arm draped over it, the golden staff leaning upright against her shoulder, her eyes closed, listening (A: eyes closed, ears turned forward; B: one eye opening, a knowing smile)
 
 **work**
@@ -2770,7 +2770,7 @@
 - elf-woman: standing on one bare foot with the other knee kicked up, the gnarled oak staff swung out wide, the fox-sized oak spirit balanced on top of the staff's head waving its leafy paws, both grinning at the viewer
 - human-man: feet planted wide, holding his feathered hide coat open with both arms like wings, the raven-skull staff in one hand, two ghostly spirit ravens wheeling round him, a big belly laugh at the viewer
 - human-woman: crouched on her heels beside the waist-high glowing white fox spirit sitting at her side, one arm round its neck, her cheek pressed to its head, the bone-hung staff upright in her other hand, both gazing serenely at the viewer
-- orc-man: mid-sprint across the panel from left to right on bare feet beside the waist-high glowing teal spirit wolf, the antler-tipped totem spear held upright in one fist, feathers flying, a wild grin at the viewer
+- orc-man: a stomping war dance on wide-planted bare feet with his knees bent, the totem spear shaken overhead in one fist, the glowing teal spirit wolf rearing up on its hind legs beside him, both howling wild grins at the viewer
 - orc-woman: a swaying hip-roll dance on her bare feet, the tusk-topped staff held out to the side, the carved spirit bones tossed up from her fist, the glowing spirit serpent coiling round her hips, winking at the viewer
 - wolfkin-man: kneeling on one knee between the two ghostly blue spirit wolves, a big paw on each wolf's head, the feathered staff leaning against his shoulder, a calm gentle smile at the viewer
 - wolfkin-woman: striding wide across the panel, beating the war drum at her hip with the bone-hung staff, the little storm cloud crackling over her and wind spirits whirling at her ankles, a wild fierce grin at the viewer
@@ -2840,7 +2840,7 @@
 - catkin-man: sitting with one knee up, whittling one small wooden lion figure with a little knife, the golden spirit lion dozing at his feet, the carved staff laid beside him
 - catkin-woman: standing with her feet apart, the bone-hung staff leaning against her shoulder, carving a new rune into one bone charm with a small knife, the white tiger spirit sitting at her feet watching
 - dragonkin-man: sitting on his heels, a tiny potted pine on one palm, snipping a twig off it with small shears, the root staff laid beside him, a spirit watching from his horn
-- dragonkin-woman: sitting cross-legged on the ground, the basalt staff laid beside her, the salamander spirit curled glowing against her side, polishing one black obsidian shard on her thigh
+- dragonkin-woman: crouched on her heels, the basalt staff upright against her shoulder, tossing one small pebble for the hound-sized salamander spirit at her feet to snap at, a rare grin
 - elf-man: crouching on his heels, the root staff leaning against his knee, offering one berry on his open palm to the spirit badger, which turns its nose up
 - elf-woman: crouched on her bare heels, the oak staff leaning upright against her, setting one tiny paper party hat on the oak spirit sitting up in front of her, laughing
 - human-man: sitting with one knee up, the raven-skull staff leaning upright against him, playing one small bone flute held level at his lips, the two spirit ravens perched on his knee bobbing along
@@ -2863,7 +2863,7 @@
 - orc-man: sitting with his knees drawn up, the spirit wolf curled beside him, the spear leaning upright against his shoulder, eating one charred roasted potato (A: blowing on the hot potato; B: a big bite, cheeks puffed)
 - orc-woman: sitting on the ground leaning back on one hand, her legs out and crossed at the ankle, the staff laid beside her, the serpent coiled on her hips, eating one wedge of melon (A: a juicy bite; B: licking juice off her wrist, a sultry look)
 - wolfkin-man: sitting cross-legged, the feathered staff leaning upright against his shoulder, one spirit wolf curled asleep in his lap and the other at his knee, his big paws stroking it slowly (A: stroking slowly, eyes half-closed; B: a deep, content sigh)
-- wolfkin-woman: sitting on the upturned war drum with her knees apart, the bone-hung staff leaning upright beside her, the storm cloud drizzling at her shoulder, eating one roasted ear of corn (A: a big bite of the corn; B: chewing, a wind spirit tugging at her braids)
+- wolfkin-woman: sitting on the upturned war drum with her knees apart, the bone-hung staff leaning upright beside her, the storm cloud drizzling on her upturned face (A: face up in the rain, eyes shut; B: shaking the water off, a wild laugh)
 
 **work**
 
@@ -2901,16 +2901,16 @@
 
 - catkin-man: feet apart, the prayer wheel spinning slowly in his right paw at chest height, the left palm raised upright before him, serene half-closed eyes to the right
 - catkin-woman: feet together, the staff of sacred bells held upright at her side in her right hand, the folded paper prayer held at her chest in her left, a gentle smile to the right
-- dragonkin-man: feet apart, the long iron staff upright in his right hand with its foot by his boot, the gold reliquary held at chest height in his left hand, serene
+- dragonkin-man: a rooted horse stance, feet wide and knees bent, the long iron staff upright in his right hand, foot by his boot, the gold reliquary at chest height in his left, serene, facing right
 - dragonkin-woman: standing with her feet together, the silver censer hanging on its chain from her right hand by her knee with smoke curling up, the prayer book held to her chest in her left
 - elf-man: bare feet apart, the long pilgrim's staff upright in one hand with its ribbons hanging, the other hand closed round the chains at his chest, a calm stare to the right
-- elf-woman: standing with her feet apart, the tall candle-lantern hanging from one hand by its ring at her side, the psalter held to her chest in the other, a warm calm look to the right
+- elf-woman: straight with her heels together, the tall candle-lantern held up at chest height by its ring in her right hand, the psalter clasped to her chest in her left, a warm calm look right
 - human-man: feet apart, the gilt reliquary held up at chest height in his left hand on its chain, the flanged mace hanging head-down from his right hand, lips moving in prayer, facing right
 - human-woman: standing straight with her feet together, the silver-bound prayer book held at her chest in one hand, the holy-water sprinkler hanging head-down from the other, a severe stare to the right
 - orc-man: feet apart, the ancestor-carved war staff planted upright in one hand, ash smoke curling off his arm, the other hand behind his back, a grave look to the right
-- orc-woman: standing with her feet apart, the iron-shod staff held upright in one hand, the reliquary strapped across her back, a fierce devoted grin to the right
-- wolfkin-man: feet apart, facing right, the heavy longsword held point-down in his right paw, the battered hymnal open in his left paw at chest height, singing under his breath
-- wolfkin-woman: standing with her bare feet apart, the pilgrim's staff upright in one hand, its butt by her foot, the holy-water gourd at her hip, a serene look to the right
+- orc-woman: heels together, back straight like a little soldier, the iron-shod staff upright before her in her right hand, butt by her toes, the reliquary strapped on her back, a fierce grin right
+- wolfkin-man: a chorister's stance, heels together, chest out, the longsword point-down in his right paw, the battered hymnal open in his left paw at chest height, singing to the right
+- wolfkin-woman: bare feet together, head slightly bowed, the pilgrim's staff upright in her right hand, butt by her foot, the left hand flat on her chest, the gourd at her hip, serene, facing right
 
 **attack**
 
@@ -2940,7 +2940,7 @@
 - orc-man: feet apart, the war staff planted before him with both hands stacked on its top, chin down, a grave stare to the right
 - orc-woman: feet planted wide, the iron-shod staff angled across her body in both hands, the reliquary on her back blazing gold, the sweet smile gone, a fierce stare to the right
 - wolfkin-man: feet apart, the longsword held upright before his face in both paws like a vow, the hymnal tucked under his arm, the candle flames burning still, a solemn stare right
-- wolfkin-woman: feet apart, the pilgrim's staff held upright in one hand, the other palm raised outward at chest height, prayer beads swinging from the wrist, the gourd at her hip, a calm unwavering stare
+- wolfkin-woman: standing with her bare feet apart, the pilgrim's staff planted upright, pulling the cork from the holy-water gourd with her teeth, the serene smile kept but the eyes hard to the right
 
 **victory**
 
@@ -2967,7 +2967,7 @@
 - elf-woman: kneeling on both knees, the candle-lantern beside her knee, darning one sentry's grey wool sock stretched over her hand, earnest and focused
 - human-man: sitting on his heels, the mace laid beside him, the reliquary hanging at his chest, counting the prayer beads round his wrist, lips moving
 - human-woman: sitting on her heels, the prayer book and sprinkler laid beside her, turning one small brass puzzle lock in her fingers, frowning at it in fascination
-- orc-man: sitting with one knee up, the war staff leaning upright beside him, whittling one small wooden charm with a knife, curls of shavings at his sandals
+- orc-man: sitting with one knee up, the war staff leaning upright beside him, tracing one clan sigil in the dirt with a fingertip, a dry, kind half-smile
 - orc-woman: sitting with her legs folded to one side, the staff laid beside her, the reliquary on her back, reading one small book of saints' tales, wide-eyed
 - wolfkin-man: kneeling on his heels, strumming one small lute on his thigh, eyes closed, mouth open in a hymn, the longsword planted upright beside him, the hymnal at his knee
 - wolfkin-woman: kneeling on one knee, the staff leaning upright against her shoulder and the gourd at her hip, inking one new shrine stamp into a worn little pilgrim's booklet, delighted
@@ -2983,7 +2983,7 @@
 - human-man: sitting cross-legged on the ground, the mace laid beside him, the reliquary hanging at his chest, holding one crust of plain bread (A: tracing a saltire over the bread; B: a slow bite, eyes closed)
 - human-woman: sitting with her legs stretched out and crossed at the ankle, leaning back on both hands, the hat tipped down over her eyes, the prayer book and sprinkler beside her (A: the hat over her eyes, a slow breath; B: one eye peeking out from under the brim)
 - orc-man: kneeling on his heels, hands resting on his thighs, the war staff laid at his side, eyes closed in dawn prayer (A: breathing in, a thread of ash rising from his arms; B: a slow breath out, the shoulders settling)
-- orc-woman: sitting with her legs folded sideways, the staff laid beside her, the reliquary on her back, eating one hot buttered oatcake (A: blowing on the oatcake; B: a big happy bite)
+- orc-woman: kneeling on both knees, the staff laid beside her, the reliquary box held to her chest in both arms, praying (A: eyes closed, lips moving; B: a sweet smile, head bowed)
 - wolfkin-man: sitting with his knees drawn up and his arms round them, the longsword leaning upright against him, the hymnal in his lap (A: head up, blinking slowly; B: the head nodded down onto his knees, dozing)
 - wolfkin-woman: sitting with her knees drawn up, the pilgrim's staff leaning upright against her shoulder, drinking from the holy-water gourd (A: the gourd tipped to her lips; B: the gourd lowered, a quiet thankful sigh)
 
@@ -3028,7 +3028,7 @@
 - elf-man: feet apart, the long spear upright at his side with its butt beside his boot, the other hand resting on the dragon's-eye pendant, the pact runes faintly glowing, a solemn look right
 - elf-woman: standing at attention with her feet together, the jade censer hanging from its chain in one hand at her side with a thread of green smoke rising, the other hand behind her back, a deadpan stare to the right
 - human-man: feet apart, the longsword held low at his right side with the point angled down ahead, the hound-sized green dragon spirit coiled round his sword arm, a cool look to the right
-- human-woman: standing with her feet apart, the cavalry sabre held point-down at her side, a small red dragon spirit of flame coiled round the blade, the other fist on her hip, a fierce grin to the right
+- human-woman: a grand stance, left foot forward, chest out, the cavalry sabre upright before her face with the small flame dragon coiled round it, the left arm swept back, a fierce grin right
 - orc-man: feet apart with one hip out, the great curved blade held point-down at his side, the small dragon spirit coiled round his horn crown, a smug grin to the right
 - orc-woman: standing with her weight on one hip, the dragon-bone war fan closed and tapping her open palm at waist height, a haughty smirk to the right
 - wolfkin-man: feet apart, facing right, the curved war-sword held low at his right side, the left paw hooked in his belt, smoke trailing from his jaws, a cold smug smirk
@@ -3086,13 +3086,13 @@
 - dragonkin-man: sitting cross-legged, a small draughts board on his knee, playing against the small ghostly ancestor dragon sitting by his boot, frowning, the greatsword laid beside him
 - dragonkin-woman: standing with her feet apart, the bell staff leaning upright beside her, unrolling one long family-tree scroll and pointing proudly at its top
 - elf-man: sitting with his legs folded to one side, the spear laid beside him, the dragon's-eye pendant cupped in both hands, softly singing a lullaby to it
-- elf-woman: standing with her feet together, the censer hanging at her hip, reading one small scroll of the wyrm's insults held before her face, hiding a tiny smirk behind it
+- elf-woman: standing with her feet together, the jade censer at her belt, rehearsing the wyrm's next proclamation with one hand held out palm-up at shoulder height, deadpan, one corner of her mouth twitching
 - human-man: standing with his weight on one hip, the longsword sheathed at his hip, the dragon tattoo quiet on his chest, tossing his gold signet ring and catching it, bored
 - human-woman: standing with her feet apart, the cavalry sabre held point-down at her side, feeding one lump of coal to the little red dragon spirit on the blade, cooing to it
-- orc-man: standing with one hip out, the blade leaning upright against his leg, admiring himself in one hand mirror, the dragon spirit peering into it from his crown
+- orc-man: standing with one hip out, the blade leaning upright against his leg, striking a roaring battle pose with one fist at shoulder height, the dragon spirit on his horn crown roaring along, laughing
 - orc-woman: standing with her weight on one hip, the war fan tucked in her belt, making one small carved dragon figurine roar at her own face, delighted
-- wolfkin-man: standing with his weight on one hip, the war-sword leaning upright against his leg, counting a short stack of gold coins from one paw into the other, smoke curling from his jaws, smug
-- wolfkin-woman: standing with her feet apart, the dragon tooth at her chest, shaking two bone dice in a cupped fist beside her ear, eyes squeezed shut for luck
+- wolfkin-man: standing with his weight on one hip, the war-sword leaning upright against his leg, lighting one thin cigar with a lick of dragon fire from his jaws, smirking
+- wolfkin-woman: standing with her feet apart, the dragon tooth at her chest, flipping one gold coin to head height and calling it before it lands, a cocky grin
 
 **rest**
 
@@ -3102,9 +3102,9 @@
 - dragonkin-woman: kneeling upright on her heels, the bell staff laid across her thighs with her palms resting on it, eyes closed, softly speaking to her ancestor (A: lips moving, a small proud smile; B: a pause, head tilted, listening)
 - elf-man: standing asleep with his feet apart, leaning both forearms on the upright spear, murmuring in his sleep (A: eyes closed, lips moving; B: a soft snore, the head nodding)
 - elf-woman: sitting with her legs stretched out together, the censer set on the ground beside her, reaching forward to touch her toes (A: stretching forward, eyes squeezed shut; B: sitting back up, a flat relieved sigh)
-- human-man: sitting sideways with his legs folded to one side, back straight, the longsword sheathed at his side, peeling one orange with disdainful fingertips (A: a strip of peel pulled off; B: a segment eaten, the nose wrinkled)
+- human-man: sitting sideways with his legs folded to one side, back straight, the longsword sheathed at his side, his fingertips tracing the quiet dragon tattoo on his chest (A: fingertips on the tattoo, eyes half-lidded; B: a faint glow under his fingers, a cool look)
 - human-woman: sitting cross-legged on the ground, the cavalry sabre laid across her lap with the dragon spirit curled on it, eating one roasted sweet potato (A: blowing on the hot sweet potato; B: a big bite, fanning her mouth)
-- orc-man: lying curled on his side propped on one elbow, knees drawn up, the blade laid behind him, the dragon spirit dozing on his crown, eating grapes from one bunch (A: biting a grape off the stem; B: chewing with a smug smile)
+- orc-man: sitting with one knee up and one arm draped over it, the blade laid behind him, the dragon spirit dozing on his horn crown, turning his gold armband to catch the light (A: admiring the armband; B: a smug, toothy grin)
 - orc-woman: sitting with her legs stretched out and crossed at the ankle, leaning back on both hands, the war fan closed in her belt, chin raised and eyes closed, basking (A: eyes closed, chin up, a haughty smile; B: one eye opened, a small satisfied sniff)
 - wolfkin-man: sitting on the ground with one knee up, biting into one red chili pepper, the war-sword leaning upright against his knee (A: a crunchy bite; B: two puffs of smoke from his nostrils, eyes watering, still smug)
 - wolfkin-woman: sitting with one leg tucked under and the other knee up, the dragon tooth at her chest, roasting one skewer of mushrooms over a small flame breathed from her lips (A: a small flame breathed over the skewer; B: biting a mushroom off, grinning)
@@ -3138,7 +3138,7 @@
 - human-woman: one leg crossed in front of the other, one arm swept out in a showman's flourish, the big grey wolf sitting up beside her, its back at her hip, howling, a toothy grin at the viewer
 - orc-man: charging sideways across the panel on running feet, shoulder first, beside his thigh-high warthog, the rope lead in his fist, both their heads down, his sleepy eyes turned to the viewer with a lopsided smile
 - orc-woman: kneeling on one knee with one arm around the big striped tiger's neck, her cheek against its ruff, the tiger crouched beside her facing the viewer, a faint shy smile at the viewer
-- wolfkin-man: crouching low beside his wolverine with one paw on its back, the staff planted upright in the other, glancing shyly up at the viewer
+- wolfkin-man: standing on heavy feet set apart, the knee-high brown wolverine draped across his broad shoulders like a stole, one big paw scratching its chin, the gnarled staff upright in the other, a shy glance at the viewer
 - wolfkin-woman: striding sideways across the panel with her gauntleted arm flung out as the hawk lands on it with its wings spread wide, the other hand cupped at her mouth mid-shout, a fierce toothy grin at the viewer
 
 **idle**
@@ -3223,7 +3223,7 @@
 - dragonkin-man: sitting with one knee up, the wyvern perched on that knee, tearing a hunk of smoked meat, his other boot planted flat (A: a piece torn off and held out; B: the wyvern snapping it up, a grin)
 - dragonkin-woman: sitting on the ground with her knees drawn up, leaning back against the black panther lying curled behind her, dozing (A: eyes closed, the panther's ear flicking; B: the panther yawning, her head nodding)
 - elf-man: sitting with his knees drawn up and his arms round them, the eagle perched on his knees, both gazing up at the sky (A: gazing up, a dreamy smile; B: a slow blink, the eagle preening)
-- elf-woman: sitting on her heels, the silver-grey deerhound lying beside her with its chin on her knee, sipping one cup of warm milk tea (A: a slow sip; B: the cup lowered, scratching the hound's chin)
+- elf-woman: sitting on her heels, the silver-grey deerhound lying beside her with its chin on her knee, stroking its long ears (A: stroking the ears, eyes half-closed; B: the deerhound sighing, a soft scolding smile)
 - human-man: sitting sprawled back against the waist-high war-hound lying beside him, knees bent and boots planted, sharing one sausage with it (A: biting one end of the sausage; B: the hound taking the other end, him smiling)
 - human-woman: sitting on the ground with her legs stretched out and crossed at the ankle, leaning back on both hands, the big grey wolf lying across her shins, catching her breath after the show (A: head tipped back, panting, a grin; B: blowing a stray hair off her face, the wolf thumping its tail)
 - orc-man: sitting on the ground with his back against the warthog lying beside him, the rope lead loose in his lap, dozing (A: asleep, a snore bubble at his nose; B: the warthog's ear flicking, his head nodding)
@@ -3256,7 +3256,7 @@
 - dragonkin-woman: stepping forward on one geta, a fan of paper talismans spread in one hand at face height, two fingers of the other raised before her lips, more talismans spiralling round her, a fearless half-smile at the viewer
 - elf-man: feet apart, both gloved hands raised with the fingers spread, silver strings running down to the knee-high wooden marionette knight beside him as it strikes a sword pose, a polite too-wide smile at the viewer
 - elf-woman: a whirling dance step across the panel on one bare foot, ribbons spiraling round her, one hand lifting a second carved mask from her sash with a small fox-shaped ghostly wisp curling out, a playful grin at the viewer
-- human-man: leaning on the grave spade planted upright beside him, ankles crossed, his other hand tossing a fistful of knucklebones into the air, pale ghost hands rising from the ground where they land, a deadpan half-frown at the viewer
+- human-man: one muddy boot stamped on the grave spade's blade to drive it in, his other hand flinging a fistful of knucklebones out to the side, pale ghost hands rising where they land, a deadpan half-frown at the viewer
 - human-woman: a slow waltz step on one red heel, the knee-high marionette dancing at her feet on its glowing strings, mirroring her step, a sweet adoring smile with shadowed eyes at the viewer
 - orc-man: swaying on one foot with the other knee lifted, uncorking the sealed clay rum jug with his teeth, a translucent green orc-ancestor ghost billowing out of it as a wisp of smoke beside him, a merry grin at the viewer
 - orc-woman: a wide power stance on bare feet, one fist raised at head height mid-beat, the other hand on the war drum at her hip, ghostly green fists bursting round her, shouting for joy at the viewer
@@ -3271,7 +3271,7 @@
 - dragonkin-woman: standing with her feet apart, three paper talismans held between two fingers of her right hand at chest height, her left hand on the red cord belt, a determined look to the right
 - elf-man: feet apart, both gloved hands held at chest height working the silver strings, the knee-high marionette knight standing guard at his hip with its little wooden sword raised, facing right
 - elf-woman: standing on the balls of her bare feet with her knees soft, swaying, one hand on the carved masks at her hip sash, the other trailing a silk ribbon, a playful grin to the right
-- human-man: feet apart, the grave spade held upright in his right hand with its blade on the ground by his boot, knucklebones rattling in his left fist, a deadpan look to the right
+- human-man: slumped on the grave spade planted blade-down by his right boot, ankles crossed, his right hand on its grip, knucklebones rattling in his left fist, a deadpan look right
 - human-woman: standing with her feet together, both hands raised at chest height, glowing strings running down to the knee-high wooden marionette in a fighting crouch in front of her boots, a sweet smile to the right
 - orc-man: a loose brawler's stance with his feet apart, one fist raised, the sealed clay rum jug in the other hand at his hip, a merry grin to the right
 - orc-woman: standing with her feet apart and bouncing, the war drum on its strap at her hip, one hand tapping it, small green skull-shaped wisps drifting up, a huge grin to the right
@@ -3301,7 +3301,7 @@
 - dragonkin-woman: standing with her feet planted, one paper talisman pressed between her palms in prayer at her chest, the talismans on her mantle lifting, a fierce stare to the right
 - elf-man: feet planted, both gloved hands raised before his chest with the strings drawn taut, the marionette at his hip en garde with its sword pointed right, the smile gone flat
 - elf-woman: a low dancer's crouch on her bare feet, a fierce red carved mask held out at arm's length toward the right with its eyes glowing, her visible eye narrowed
-- human-man: feet planted, the grave spade gripped upright before him, the knucklebones clenched in his fist, pale ghost hands clawing up round his boots, a hard stare to the right
+- human-man: knees bent, the grave spade held low in both hands, its blade angled forward to the right like a load of earth about to fly, a hard deadpan stare
 - human-woman: feet set apart, the glowing strings pulled taut, the knee-high wooden marionette standing guard in front of her boots with its arms spread, her eyes shadowed and dead above a fixed smile, staring right
 - orc-man: feet apart, both fists raised, the clay jug hanging from its sling at his hip, his grin gone, a hard look to the right
 - orc-woman: feet planted wide, eyes closed, a slow heavy beat on the war drum at her hip, green skull-shaped wisps gathering round her, the grin gone
@@ -3316,7 +3316,7 @@
 - dragonkin-woman: standing with her feet together, one paper talisman pressed to her lips, the fan of talismans in her other hand, a fearless half-smile
 - elf-man: feet apart, both gloved hands spread at chest height in a theatrical ta-da, the marionette at his hip striking the same pose, a polite too-wide smile
 - elf-woman: a deep theatrical bow with one bare foot slid behind her, one arm swept out holding a carved mask, a sly grin to the right
-- human-man: standing with his ankles crossed, leaning on the planted grave spade, rattling the knucklebones in one fist, a flat 'told you' look to the right
+- human-man: feet apart, the grave spade upright at his side, patting a pale ghost hand that pokes up out of the ground by his boot like a dog's head, a tired deadpan half-frown
 - human-woman: standing with her feet together, the knee-high wooden marionette hugged to her chest in both arms, her cheek pressed to its painted head, a dreamy blush
 - orc-man: feet apart, the clay jug in one hand, the grinning ghost's head popping from its mouth to bump fists with him at chest height, both laughing
 - orc-woman: standing with one foot stamped forward, one big beat on the war drum at her hip with both hands, shouting with joy, two ghostly green fists bumping together beside her
@@ -3342,15 +3342,15 @@
 
 - catkin-man: sitting on his heels, the paper lantern set on the ground before him with its pole laid beside it, warming his paws over its glow (A: paws held to the glow, eyes closed; B: a long, contented sigh)
 - catkin-woman: sitting with her knees drawn up and her arms round them, chin on her knees, the iron lantern glowing on the ground beside her (A: watching the lights, a faint smile; B: eyes closed, swaying slightly)
-- dragonkin-man: sitting straight-backed on his heels, eating a neat slice of plum cake, the purse in his lap (A: a small, neat bite; B: dabbing his snout with a napkin)
-- dragonkin-woman: sitting on her heels with her knees wide, the talismans tucked in her belt, eating from one bowl of rice with chopsticks (A: a big mouthful of rice; B: chewing, a grain of rice on her cheek)
+- dragonkin-man: sitting straight-backed on his heels, the purse in his lap with his hands folded over it, eyes closed, as still as a statue (A: eyes closed, a faint polite smile; B: one coin-ghost peeking out of the purse, one eye opened)
+- dragonkin-woman: sitting on her heels with her knees wide, the talismans tucked in her belt, one paper talisman stuck to her own forehead by accident, puffing it up with her breath (A: puffing, the talisman fluttering up; B: crossing her eyes at it, flustered)
 - elf-man: sitting with his legs folded to one side, the knee-high marionette slumped beside him against his knee, sipping one small glass of cherry cordial (A: a small sip; B: patting the marionette's wooden head)
 - elf-woman: sitting with one knee up, the carved masks at her hip sash, sipping from one coconut shell through a reed straw (A: sipping, eyes half-closed; B: the coconut lowered, a happy sigh)
 - human-man: standing with his feet apart, both forearms leaned on the top of the planted grave spade, dozing on his feet (A: eyes closed, a slow breath; B: the chin sunk onto his forearms, a soft snore)
 - human-woman: sitting on the ground with her knees drawn up, the knee-high wooden marionette sitting propped against her side, nibbling one heart-shaped cookie (A: a tiny bite; B: holding a crumb up to the marionette's painted wooden mouth, a sweet smile)
 - orc-man: sitting slumped with his legs stretched out and crossed at the ankle, the clay jug hugged against his belly, hiccuping (A: a hiccup, his shoulders jumping; B: a sleepy, happy grin, eyes half-closed)
-- orc-woman: sitting on the ground with her legs out, the war drum in her lap and her chin resting on it, eating one big steamed pork bun (A: a big bite; B: chewing, eyes closed, humming)
-- wolfkin-man: sitting cross-legged on the ground, sipping warm goat milk from one wooden bowl, the mask staff leaning upright against him (A: a slow sip, eyes closed; B: a milk mustache on his muzzle, a crooked grin)
+- orc-woman: sitting on the ground with her legs out, the war drum in her lap and her chin resting on it, her fingers tapping a soft slow beat on its skin (A: fingers tapping, eyes closed; B: a big joyful yawn)
+- wolfkin-man: sitting cross-legged on the ground, the mask staff leaning upright against him, dozing with his chin on his chest, the tiny masks on his coat clinking as he breathes (A: a slow breath, the masks clinking; B: a hammy, loud snore)
 - wolfkin-woman: sitting with her legs stretched out and crossed at the ankle, leaning back on one hand, the knucklebone pouch beside her, holding one tiny glass of dark sherry (A: a small sip; B: a dry sigh, the hat brim tipped down)
 
 **work**
@@ -3374,31 +3374,31 @@
 
 - catkin-man: standing tall with his feet together, both paws stacked on top of the tall antler-crowned oak staff planted before him, the moss mantle stirring, a few leaves swirling round him, a solemn gaze at the viewer
 - catkin-woman: tiptoeing sideways across the panel, the copper watering can tipped and sprinkling an arc of glittering drops with flowers sprouting where they fall, the herb basket swinging on her other arm, a dreamy smile at the viewer
-- dragonkin-man: floating cross-legged above the ground, the antler-wood staff floating upright beside him with its seed pod glowing, his palms up on his knees with tiny pebbles orbiting them, the mane drifting up, a serene smile at the viewer
+- dragonkin-man: standing on wide-set bare clawed feet, stooped forward with his head tilted, one tiny glowing beetle perched on a claw tip before his snout, the antler-wood staff upright in his other hand, serene half-closed eyes on the viewer
 - dragonkin-woman: turning on one foot, her slit skirt swirling, the flower basket swung out at arm's length scattering a spiral of petals round her, the shears in her sash, a soft sweet smile at the viewer
-- elf-man: walking slowly left to right on bare feet, the living staff carried upright at his side, white flowers blooming in his footprints, the loin-drape trailing, his face turned to the viewer, proud and calm
+- elf-man: standing tall on bare feet planted apart, chin raised, the living staff thrust out to the side at arm's length with white flowers bursting off it, the other hand on his gold girdle, a serene amused look at the viewer
 - elf-woman: swaying sideways in a sleepy lean on her bare feet, ankles crossed, hugging the upright flowering vine staff with her cheek against it, blossoms drifting off it, a dreamy half-asleep smile at the viewer
 - human-man: arms thrown wide in welcome on bare feet planted apart, the gnarled oak staff in one hand sprouting leaves and honey-gold blossoms that blow round him, a big carefree sunny smile at the viewer
-- human-woman: kneeling low on one knee, the long willow staff upright beside her with its little bog-lantern glowing green, a small glowing blossom cupped in her other palm and offered to the viewer, a soft sweet smile
+- human-woman: standing with her feet apart, the long willow staff hugged to her side, its bog-lantern glowing green, her other hand scattering seeds out to the side that sprout into glowing blossoms, a soft sweet smile at the viewer
 - orc-man: a joyful skip across the panel with one boot kicked up behind him, the hoe carried upright in one hand, the basket of flowers swinging from his other arm and spilling rose petals, a beaming smile at the viewer
 - orc-woman: hugging one giant pumpkin against her hip with her feet apart, the trowel waved in her other hand, the flower basket hooked on that arm, a beaming open-mouthed smile at the viewer
 - wolfkin-man: weight on one leg, one paw raised with a finger up mid-lecture, the gardening sickle in the other paw, herbs swirling up out of the satchel at his hip, a slow kind smile at the viewer
-- wolfkin-woman: sitting with her legs folded to one side, the herb bundle in her lap and the bone-handled sickle beside her, vines and wildflowers curling up round her, one hand held out to the viewer, a warm motherly smile
+- wolfkin-woman: standing with one wide hip out, one arm swept open in welcome, the herb bundle cradled in her other arm, the bone-handled sickle in her sash, her fluffy tail wagging, wildflowers bursting round her sandals, a warm motherly smile
 
 **idle**
 
 - catkin-man: feet apart, the tall oak staff held upright at arm's length in front of him in his right paw, its butt by his toe, the left paw open at his side, a calm gaze right
 - catkin-woman: feet apart with her weight on one hip, the copper watering can hanging from her right hand, the herb basket hooked on her left arm, head tilted, a dreamy smile to the right
 - dragonkin-man: feet planted wide, the tall antler-wood staff upright in his right hand with its seed pod glowing beside his horns, his left hand open at his side, a serene smile to the right
-- dragonkin-woman: standing with her feet apart, the flower basket hooked on her left forearm, the pruning shears in her right hand pointed down, a soft smile to the right
+- dragonkin-woman: feet together, bent a little forward, the flower basket on her left forearm, the pruning shears held closed in her right hand at her hip, a soft attentive smile to the right
 - elf-man: bare feet apart, the living staff upright in one hand with white flowers budding along it, the other hand open at his side, a serene look to the right
 - elf-woman: standing with her bare feet apart, swaying a little, the flowering vine staff held upright in one hand with its blossoms nodding, a dreamy smile to the right
 - human-man: bare feet apart, the gnarled oak staff planted upright beside his right foot, his other hand raised in a cheery wave at shoulder height, a sunny smile to the right
-- human-woman: standing with her feet apart, the long willow staff upright in one hand, its butt by her sandal, the little bog-lantern swaying from its top, the other hand open at her side, a sweet smile to the right
+- human-woman: feet together, leaning gently forward, the willow staff upright in her right hand with the bog-lantern swaying from its top, the left hand held out low palm-up, a sweet smile right
 - orc-man: feet apart, the hoe held upright beside him like a staff with its blade by his boot, the basket of flowers on his other arm, a beaming smile to the right
 - orc-woman: standing with her feet apart, the trowel held point-up in one hand like a little sword, the flower basket hooked on her other arm, a beaming smile to the right
-- wolfkin-man: feet apart, facing right, the gardening sickle held in his right paw at his hip, the left paw resting on the herb satchel, a slow kind smile
-- wolfkin-woman: standing with her feet apart, the bone-handled sickle held low in one hand, the herb bundle tucked in the crook of her other arm, a warm protective smile to the right
+- wolfkin-man: belly forward, weight on one leg, the sickle point-down in his right paw at his hip, the left paw raised palm-up as if explaining, the herb satchel at his side, a kind smile right
+- wolfkin-woman: a sheltering stance, feet planted wide, shoulders squared, the bone-handled sickle low in her right hand, the herb bundle in the crook of her left arm, a protective smile right
 
 **attack**
 
@@ -3417,16 +3417,16 @@
 
 **serious**
 
-- catkin-man: feet apart, arms folded over the moss mantle, the oak staff standing in the crook of his arm, chin down, a solemn stare down his muzzle to the right
+- catkin-man: feet apart, eyes closed, the oak staff upright in one paw, the other palm pressed flat to its bark, the antlers on its crown glowing green, ears turned to the right, listening
 - catkin-woman: feet apart, the copper watering can held out before her with its spout glowing green, vines curling up her legs, a rare sharp look to the right
 - dragonkin-man: feet planted wide, the staff planted upright before him with its seed pod blazing, the ground cracking round his feet, his serene eyes gone stern to the right
-- dragonkin-woman: standing with her feet apart, the pruning shears held open before her chest, thorny vines curling up from the ground round her feet, the basket at her hip, the smile gone stern
+- dragonkin-woman: standing with her feet apart, the flower basket on her arm, the pruning shears snipped once toward the right in warning, the soft smile gone, eyes stern
 - elf-man: bare feet planted, the living staff planted upright, roots spreading from its foot across the ground, his eyes glowing green, a stern stare to the right
-- elf-woman: feet planted apart, wide awake, the vine staff gripped upright in both hands with thorns bristling along it, eyes open and blazing blue to the right
-- human-man: bare feet planted wide, the oak staff gripped upright before him, thick roots coiling up round his feet and calves, the sunny smile gone, a sad stern frown
-- human-woman: feet planted apart, the long willow staff planted upright, the bog-lantern blazing sickly green, her sweet smile unchanged but the eyes cold and dark to the right, roots curling round her sandals
+- elf-woman: bare feet apart, the vine staff planted upright, one foot lifted mid-stamp, thorns bursting along the staff, eyes snapped wide awake and blazing blue to the right
+- human-man: bare feet planted wide, the oak staff in one hand, its leaves curling brown, his other big hand slowly closing into a fist, the sunny smile gone, a sad stern frown
+- human-woman: feet apart, the willow staff upright beside her, its bog-lantern blazing sickly green, a murky bog welling round her sandals, hands folded sweetly, the eyes cold
 - orc-man: feet planted wide, the hoe held angled across his round belly in both hands like a quarterstaff, the flower basket at his feet, a firm, sad frown to the right
-- orc-woman: feet planted wide, the trowel gripped point-down, roots creeping up round her ankles, the beaming smile gone, a fierce stare to the right, the basket on her arm
+- orc-woman: kneeling on one knee, the trowel stabbed into the ground with a green glow spreading from it, the basket on her arm, the beaming smile gone, a fierce stare right
 - wolfkin-man: feet apart, one paw raised palm-out at shoulder height, the sickle hanging low in the other, the herb satchel at his hip, his smile gone, a stern stare to the right
 - wolfkin-woman: feet planted wide, the bone-handled sickle raised before her chest, the herb bundle at her hip, fangs bared in a protective glare to the right, her tail bristling
 
@@ -3438,11 +3438,11 @@
 - dragonkin-woman: standing with her feet together, the flower basket on her arm, the shears in her sash, holding out one pink flower to the right with a sweet smile
 - elf-man: bare feet together, the living staff upright in one hand, white flowers blooming in a ring round his feet, the other palm open low, a serene smile
 - elf-woman: standing with her bare feet apart, the vine staff upright in one hand, a big yawn behind her other hand, flowers popping open all along the staff
-- human-man: a little hop on bare feet with both knees tucked, the oak staff in one hand with honey-gold blossoms bursting along it, the other fist pumped at chest height, a big carefree laugh
+- human-man: bare feet apart, shaking the oak staff so honey-gold blossoms rain down all round him, his other palm open to catch them, laughing with his eyes squeezed shut
 - human-woman: standing with her feet together, the long willow staff upright beside her, both hands clasped at her chest as a little flower blooms on the bog-lantern, a warm crinkled smile
 - orc-man: feet together, the hoe upright in one hand, tossing a handful of rose petals at chest height from the basket on his arm, beaming
-- orc-woman: standing with her bare feet apart, the flower basket hoisted up at shoulder height in one hand like a trophy, the trowel in the other fist pumped at chest height, a beaming open-mouthed laugh
-- wolfkin-man: feet apart, patting his round belly with one paw and chuckling slowly, the sickle in the other paw, the herb satchel at his hip
+- orc-woman: a little spin on her bare feet, the flower basket swung out at hip height with petals flying from it, the trowel in her other hand, a big beaming open-mouthed laugh
+- wolfkin-man: feet apart, the sickle in one paw, pointing a claw at a sprig of herb held up at chest height like a teacher, the satchel at his hip, a kind smile
 - wolfkin-woman: standing with her feet apart, the sickle tucked in her sash, her hands on her wide hips, her tail wagging slowly, a proud warm smile to the right
 
 **leisure**
@@ -3450,11 +3450,11 @@
 - catkin-man: sitting cross-legged, weaving one flower crown in his lap, a few stems by his knee, the oak staff laid on the ground beside him
 - catkin-woman: standing with her feet together, the copper watering can at her feet and the herb basket on her arm, sniffing one big pink flower, eyes closed, swaying
 - dragonkin-man: standing with his feet apart, blowing one cheap painted wooden whistle from a market stall, eyes wide in delight, the staff leaning upright against his arm
-- dragonkin-woman: standing with her feet together, the flower basket on her arm and the shears in her sash, reading one small illustrated book of flower meanings, blushing
+- dragonkin-woman: standing with her feet together, the flower basket on her arm and the shears in her sash, tucking one pink blossom behind her horn, a shy pleased smile
 - elf-man: standing with his bare feet apart, the living staff leaning against his arm, counting copper coins one by one into a small pouch, solemn and careful
 - elf-woman: sitting with one knee up, the vine staff leaning upright against her shoulder, blowing the seeds off one dandelion clock, eyes half-closed
 - human-man: sitting on his heels, the oak staff leaning upright against his shoulder, sorting a lapful of foraged mushrooms into two small piles beside his knees, humming happily
-- human-woman: sitting with her legs folded to one side, the willow staff laid beside her, pressing one small flower between the pages of a little book on her knee, a soft smile
+- human-woman: sitting with her legs folded to one side, the willow staff laid beside her, one tiny seedling cupped in her palms, humming it a lullaby with a motherly smile
 - orc-man: standing with his feet apart, the hoe leaning upright against his belly, the flower basket at his boots, one big sunflower head held up at chest height, counting its seeds, delighted
 - orc-woman: kneeling on her heels, the flower basket beside her, carving a grinning face into one small pumpkin with the trowel
 - wolfkin-man: kneeling on his heels, trimming one tiny potted tree on his palm with small shears, the sickle laid beside him, the herb satchel at his hip
@@ -3462,9 +3462,9 @@
 
 **rest**
 
-- catkin-man: sitting with his knees up, the oak staff leaning upright beside him, eating one ripe purple plum (A: a slow bite of the plum; B: chewing, eyes closed, at peace)
+- catkin-man: sitting with his legs folded to one side, one paw flat on the ground, the oak staff laid beside him, eyes closed, listening to the earth (A: ears tipped down, listening; B: a slow nod, a calm breath out)
 - catkin-woman: sitting with her legs stretched out, leaning back on both hands, her face tipped up to the sun with her eyes closed, the watering can and the herb basket beside her (A: eyes closed, ears twitching; B: a sleepy smile, a petal landing on her nose)
-- dragonkin-man: sitting cross-legged, eating roasted chestnuts from a paper cone, the staff leaning upright against his shoulder (A: peeling one chestnut with his claws; B: popping it in, eyes closed in bliss)
+- dragonkin-man: sitting with his legs stretched out, the staff leaning upright against his shoulder, hands on his thighs, watching one dandelion seed drift past his snout with wide eyes (A: eyes following the seed; B: a soft puff of breath sending it on, a delighted smile)
 - dragonkin-woman: sitting with her legs folded to one side, the flower basket and the shears beside her, eyes closed, humming softly as a few petals drift down round her (A: humming, eyes closed; B: a petal caught on her horn, a soft smile)
 - elf-man: standing on bare feet apart, his back leaned against the living staff planted upright behind him, arms folded, eyes closed (A: eyes closed, a slow breath; B: a white flower opening on the staff by his shoulder)
 - elf-woman: curled up asleep on one side, knees drawn to her chest, the vine staff laid along her back, a compact ball (A: asleep, a soft smile; B: asleep, a small snore bubble, a flower opening on the staff)
@@ -3510,16 +3510,16 @@
 **idle**
 
 - catkin-man: bouncing on his toes with his feet apart, the splitting axe held upright at his right side by the handle, head up, the left paw loose, a big grin to the right
-- catkin-woman: feet apart, the coil of knotted rope hanging from her left fist with the iron weight dangling by her knee, her right fist on her hip, a scowl to the right
-- dragonkin-man: feet apart, the long iron cargo hook hanging point-down from his right fist by his knee, his left fist balled, a scowl to the right
-- dragonkin-woman: standing with her feet apart, the timber beam stood upright beside her right boot with her hand on its top end, the carrying strap across her chest, grinning to the right
+- catkin-woman: a wide low stance, knees bent as if bracing a line, the knotted rope looped round her left forearm with the iron weight by her knee, the right fist loose, a scowl right
+- dragonkin-man: rocking back on his heels, boots wide, the long iron cargo hook twirled by its handle in his right fist at his hip, the left forearm across his stomach, a prickly scowl right
+- dragonkin-woman: bouncing on the balls of her feet like a runner at the line, the timber beam hugged upright at her right side, the strap across her chest, the left fist pumping, grinning right
 - elf-man: bouncing on his bare toes, the long-handled billhook held upright at his side, the other fist loose, a bright grin to the right
-- elf-woman: standing with her feet apart, the grappling hook hanging on a short length of rope from one hand, swinging a little, the rope coil looped on her hip, a smug smirk to the right
+- elf-woman: weight on her back foot, front heel lifted, the grappling hook swung in slow loops on a short rope from her right hand by her knee, the rope coil on her hip, a smug smirk right
 - human-man: feet apart, the peeled pine caber standing upright beside him, a head taller than he is, one arm hugging it to his side, a sunny grin to the right
 - human-woman: a springy stance with her feet apart, the long pike shaft held upright at her side in one hand, its butt by her sandal, the red scarf trailing, cheeks flushed, a cocky grin to the right
-- orc-man: feet apart, the felling axe held upright at his side by the end of its handle, the other thumb hooked in the tool belt, a smug smirk to the right
-- orc-woman: standing with her bare feet apart, the river pole held upright in one hand beside her, the tow-rope coiled across her body, dripping, a bright grin to the right
-- wolfkin-man: feet apart, facing right, the iron boat hook held upright like a staff in his right paw, the coiled towing rope over his left forearm, a gruff scowl
+- orc-man: a show-off's wide stance, one boot forward, the felling axe just flipped and caught at his right hip, head up by his elbow, the left fist on his hip, a smug smirk right
+- orc-woman: shaking off water, weight on one bare foot, the other lifted a little, the river pole upright in her right hand, the tow-rope coiled across her body, a bright grin to the right
+- wolfkin-man: feet planted wide, chest puffed out, the iron boat hook upright before him in his right paw, butt by his toes, the towing rope coiled over his left forearm, a gruff scowl right
 - wolfkin-woman: bouncing lightly on the balls of her feet, the hunting javelin held upright in one hand, its butt by her moccasin, the waterskin at her hip, a sunny grin to the right
 
 **attack**
@@ -3540,8 +3540,8 @@
 **serious**
 
 - catkin-man: a low sprinter's crouch on one knee with the fingertips of one paw on the ground, the splitting axe gripped low in the other, eyes fixed hard to the right
-- catkin-woman: feet planted wide, the knotted rope pulled taut between both fists at chest height with the iron weight hanging, a hard scowl to the right
-- dragonkin-man: feet planted wide, the cargo hook gripped upright before him in both fists with its point by his face, a hard scowl right
+- catkin-woman: feet planted, the knotted rope coiled round her forearm, the iron weight hefted in her fist beside her face ready to throw, a hard scowl to the right
+- dragonkin-man: feet planted wide, shoulders hunched like a bull, the cargo hook held low at his hip with its point forward, the other fist balled, a hard scowl right
 - dragonkin-woman: standing with her feet planted, the timber beam held upright in front of her in both hands, her chin resting on its top end, eyes narrowed to the right
 - elf-man: crouched low on bare feet, ready to spring, the billhook held upright close in front of him in a reverse grip, eyes fixed on the right
 - elf-woman: feet planted apart, the rope coil over one shoulder, the grappling hook swinging slowly on a short length of rope at her side, chin up, the smirk gone, eyes narrowed to the right
@@ -3549,16 +3549,16 @@
 - human-woman: feet staggered in a vaulter's run-up stance, the long pike shaft gripped angled forward at her side with its tip low ahead of her, cheeks flushed, a determined glare to the right
 - orc-man: feet planted wide, the felling axe set head-down on the ground before him under one hand on the end of its handle, chin up, a hard stare to the right
 - orc-woman: feet braced wide as against a current, the river pole planted upright before her in both hands, the tow-rope coiled across her body, eyes narrowed right
-- wolfkin-man: feet planted wide, arms folded over his furry chest, the coiled towing rope over one forearm, the boat hook leaning upright against his leg, chin down, a hard scowl to the right
+- wolfkin-man: feet planted wide, the boat hook gripped low with its hook turned right, the towing rope paid out from the other paw ready to haul, ears back, a gruff scowl
 - wolfkin-woman: feet apart, the javelin raised by her head in a thrower's grip, point angled forward, the other arm stretched out to aim right, the grin gone, eyes fixed to the right
 
 **victory**
 
 - catkin-man: hopping on one foot, both arms up at head height cheering, the splitting axe in one paw, a big delighted grin
 - catkin-woman: standing with her feet apart, tying off one perfect knot in the rope with a sharp tug, a grudging, satisfied scowl
-- dragonkin-man: feet apart, one fist on his hip, the cargo hook hanging from the other, his snout turned away with a 'hmph', cheeks flushed
+- dragonkin-man: standing with his feet apart, the cargo hook hanging from his belt, holding out one paper-wrapped fish to the right at arm's length, a flustered, annoyed scowl and a blush
 - dragonkin-woman: standing with her feet apart, the timber beam stood upright beside her, clapping hard at chest height toward the right as she cheers someone else on, cheeks flushed
-- elf-man: bare feet apart, the billhook upright in one hand, a big thumbs-up from the other at chest height, a bright breathless grin
+- elf-man: bouncing on his bare toes, the billhook upright in one hand, shaking out his other arm like after a race, a bright breathless whoop
 - elf-woman: standing with her feet apart, one hand cupped at her mouth taunting to the right, the grappling hook swinging from the other hand, a smug grin
 - human-man: standing with his feet apart, hugging the upright pine caber with both arms, his cheek pressed against it, a huge dimpled grin
 - human-woman: a little hop with both knees tucked, one fist pumped at chest height, the long pike shaft held upright in the other hand, cheeks flushed, laughing
@@ -3585,14 +3585,14 @@
 **rest**
 
 - catkin-man: sitting on the ground with his legs stretched out, the splitting axe laid beside him, gulping water from one waterskin (A: the waterskin tipped up, gulping; B: the waterskin lowered, panting happily)
-- catkin-woman: sitting on the big rope coil like a cushion, knees apart, chewing one strip of beef jerky (A: tearing off a bite; B: chewing with a scowl)
+- catkin-woman: sitting on the big rope coil like a cushion, knees apart, one leg stretched out, kneading a cramped calf with both hands (A: kneading hard, cursing through her teeth; B: shaking the leg out, a grudging sigh)
 - dragonkin-man: sitting with one knee up, swigging from one stoppered bottle of ginger beer, the cargo hook lying beside him (A: the bottle tipped up; B: a loud satisfied 'ahh', wiping his snout)
 - dragonkin-woman: lying curled on her side with her head pillowed on the timber beam, her tail curled round her boots, napping (A: asleep, a happy smile; B: one boot twitching as if running, mumbling)
 - elf-man: sitting with his knees drawn up, the billhook laid beside him, soaked through, wringing out the hem of his clinging shirt with both hands (A: wringing, water dripping; B: shaking his wet hair, a grin)
 - elf-woman: sitting on the ground with her legs folded to one side, the grappling hook and rope coil beside her, rubbing one sore forearm (A: pressing her thumb into the forearm, wincing; B: shaking the arm out, relieved)
-- human-man: standing with one shoulder leaned on the pine caber planted upright beside him, his feet crossed at the ankle, gnawing one roast ham hock (A: a big tearing bite; B: chewing, a happy hum)
+- human-man: standing with one shoulder leaned on the pine caber planted upright beside him, his feet crossed at the ankle, sunning his bare chest with his eyes closed (A: eyes closed, a wide grin; B: a big cheerful yawn)
 - human-woman: sitting on the ground with her legs crossed, the long pike shaft upright against her side, catching her breath, cheeks flushed (A: the head tipped back, mouth open, panting; B: wiping her brow with a forearm, a tired grin)
-- orc-man: sitting with one knee up, the felling axe leaning upright against his shoulder, gnawing one roasted corn cob (A: a big bite along the cob; B: chewing, a smug grin)
+- orc-man: standing with his feet apart, one hand on the felling axe planted upright beside him, the other hand on his hip, stretching his side, a cocky grin (A: leaning into the stretch, a groan; B: upright, a cocky wink)
 - orc-woman: sitting with her legs stretched out, the river pole laid beside her, the tow-rope coiled across her body, one bowl of hot fish soup in her hands (A: blowing on the soup; B: a slurp, a happy sigh)
 - wolfkin-man: sitting on the ground with his knees apart, tipping one ladle of cold water onto his crown, the boat hook and coiled rope beside him (A: the water splashing over his ears, eyes squeezed shut; B: shaking the water off, a gruff huff)
 - wolfkin-woman: sitting with her legs stretched out wide in a V, the javelin laid beside her, stretching forward to reach her toes, panting (A: reaching for her toes, eyes squeezed shut; B: sitting up, panting, a sunny grin)
@@ -3626,23 +3626,23 @@
 - human-woman: feet planted wide, the heavy pickaxe raised high overhead in both hands at the top of its swing, the brass cap lamp shining, teeth gritted, an earnest determined frown at the viewer
 - orc-man: feet wide, the heavy iron pickaxe stood upright against his shoulder with its head high past his ear, the lit lantern held up beside his grinning face, singing at the viewer
 - orc-woman: one boot stamped forward, the open pay ledger held out toward the viewer in one hand, a finger of the other jabbing at a docked wage, the pickaxe slung across her back, a deep scowl, the oilskin coat flaring
-- wolfkin-man: feet apart, the heavy pickaxe planted head-down before him with both paws stacked on the end of its handle, the brass lantern hanging from the handle, a warm worried smile at the viewer
+- wolfkin-man: feet apart, the heavy pickaxe propped on one shoulder at a diagonal with the brass lantern hanging from its head, his other paw counting off his crew on thick fingers, ears drooped, a warm, slightly worried smile at the viewer
 - wolfkin-woman: tripping forward across the panel on one boot, the pickaxe flying up in one hand, the helmet candle flickering, a few pebbles tumbling round her, a flustered sheepish smile at the viewer
 
 **idle**
 
 - catkin-man: feet planted apart, the big pickaxe standing head-down beside his right boot with his paw resting on the handle end, the brass lantern glowing at his belt, a calm look right
 - catkin-woman: feet planted apart, the pickaxe held upright at her side by the handle with its head at shoulder height, the gem pouch at her hip, the other fist on her hip, a sunny grin to the right
-- dragonkin-man: feet planted wide, the iron pickaxe held head-down at his right side by the haft, the lantern hung from his belt, his left thumb in his belt, a smug grin to the right
-- dragonkin-woman: standing with her feet apart, the pickaxe held upright at her right side by the haft with its head at her hip, her left thumb hooked in a suspender, a smug look to the right
-- elf-man: feet apart, the heavy pickaxe held upright at his side with its head at shoulder height and the amber lantern hung from its head, the other hand on his belt, a sour squint to the right
-- elf-woman: standing with her feet apart, the pickaxe held upright at her side by the handle with its head by her shoulder, the other hand on the candle lantern at her belt, beaming to the right
+- dragonkin-man: belly out and weight back on his heels, the iron pickaxe gripped at the throat in his right fist with its head angled down by his knee, the lantern on his belt, a smug grin right
+- dragonkin-woman: standing tall, weight back, chin up, the pickaxe angled across her body in her right hand, head by her left hip, the left thumb in a suspender, a condescending look right
+- elf-man: weight back on his heels, one foot turned out, the heavy pickaxe head-down at his right side, the amber lantern hanging from his left hand, a sour squint to the right
+- elf-woman: bouncing on her heels, the pickaxe hanging head-down from her right hand by her knee, the left hand lifting the candle lantern at her belt, mouth open mid-verse, beaming right
 - human-man: feet apart, the heavy pickaxe held angled across his body in both hands with its head low by his left boot, the lantern hanging at his belt, a warm grin to the right
-- human-woman: standing with her feet apart, the heavy pickaxe held head-down at her side by the end of the handle, its head resting by her boot, the other hand on her belt, an earnest frown to the right
-- orc-man: feet apart, the pickaxe hanging head-down from one fist beside his leg, the lantern in the other hand at his hip, a big grin to the right
+- human-woman: leaning forward, feet wide, knees soft, the heavy pickaxe gripped low in her right hand, its head angled down ahead of her boot, the left hand counting on its fingers, an earnest frown
+- orc-man: a happy lean forward, knees soft, the lantern held up at chest height in his left hand as if lighting a tunnel, the pickaxe hanging head-down from his right fist, a big grin right
 - orc-woman: standing with her feet apart, the pickaxe slung upright on her back, the pay ledger open in one hand at chest height, the other thumb flicking its pages, a deep scowl to the right
 - wolfkin-man: feet apart, the heavy pickaxe held upright at his right side, his left paw scratching the back of his neck under the helmet, the brass lantern on his belt, a worried smile to the right
-- wolfkin-woman: standing with her feet apart, the pickaxe held upright at her side by the handle, the other hand nudging the dented helmet straight, a sheepish smile to the right
+- wolfkin-woman: teetering off-balance on one foot, the pickaxe held upright at her side by the handle, the other hand nudging the dented helmet straight, a sheepish smile to the right
 
 **attack**
 
@@ -3663,14 +3663,14 @@
 
 - catkin-man: feet planted wide, his big body squared, the pickaxe held angled across his front in both paws like a barrier, ears flat, a calm hard stare to the right
 - catkin-woman: feet wide in a low ready crouch, the pickaxe held angled back at her hip in both hands, tail bristled, the lantern at her belt glowing, a rare squint to the right
-- dragonkin-man: feet planted wide, arms folded over his gut, the pickaxe leaning upright against his leg, the lantern at his belt, a hard, gruff stare right
+- dragonkin-man: feet planted wide, the pickaxe hanging head-down at his side, the gold chains clinking as he squares his heavy shoulders, the lantern at his belt, the smug grin gone, a gruff glare right
 - dragonkin-woman: kneeling on one knee, one gloved palm flat on the ground, sniffing with her eyes narrowed to the right, the pickaxe planted upright beside her
-- elf-man: crouched low on the balls of his boots, the pickaxe gripped short near its head in one hand, the other hand on a chisel at his straps, the lantern by his boot, eyes narrowed to the right
+- elf-man: feet apart, the pickaxe angled forward toward the right with the amber lantern hooked on its head to light the way, the other hand on a chisel at his straps, a sour suspicious squint
 - elf-woman: feet apart, the pickaxe held upright beside her head in one hand, the other hand cupped over the candle lantern at her belt to dim it, the song stopped, eyes wide and hard to the right
 - human-man: feet planted wide, one big hand raised flat at chest height to the right in a firm stop, the heavy pickaxe gripped head-down at his side in the other, a stern fatherly frown
 - human-woman: feet planted wide, the heavy pickaxe held upright in front of her in both hands, its head beside her face, the cap lamp blazing, a stubborn glare to the right
 - orc-man: feet apart, the lantern held up at head height, the pickaxe head-down by his boot in the other fist, squinting hard to the right
-- orc-woman: feet planted, the pickaxe planted head-down before her with both hands stacked on the end of its handle, chin down, a deep scowl down her nose to the right
+- orc-woman: standing with her feet apart, the pickaxe gripped short below its head and raised beside her face, the pay ledger on her belt, a deep scowl down her nose to the right
 - wolfkin-man: feet planted wide, leaning forward, the pickaxe held low in both paws with its head near the ground, ready, the brass lantern on his belt, ears back, a rare hard stare to the right
 - wolfkin-woman: feet braced apart, one hand holding the dented helmet down on her head, the pickaxe gripped upright in the other, ears flat, an earnest frown to the right
 
@@ -3678,20 +3678,20 @@
 
 - catkin-man: feet apart, the pickaxe planted head-down beside him, wiping his brow with the back of his paw, a kind relieved smile, the brass lantern at his belt
 - catkin-woman: standing with her feet apart, the pickaxe planted head-down beside her, biting one gem to test it, a sunny grin
-- dragonkin-man: feet apart, the pickaxe planted head-down by his boot, patting his round gut with a smug laugh, the lantern at his belt
-- dragonkin-woman: standing with one boot forward, the pickaxe planted head-down beside her, the back of one gloved hand held at her mouth in a haughty 'ohohoho' laugh
-- elf-man: feet apart, the pickaxe leaning against his leg and the lantern hanging from one hand, flicking one gold nugget up off his thumb and catching it, a sour smirk
+- dragonkin-man: feet planted wide, the pickaxe planted head-down by his boot, tossing one gold nugget underhand to the right, a smug, self-satisfied grin, the lantern at his belt
+- dragonkin-woman: standing with one boot propped on a cracked-open lump of ore, the pickaxe held upright at her side, one gloved fist on her hip, chin high, a smug, condescending smirk
+- elf-man: feet apart, the pickaxe upright at his side with the amber lantern hung from its head, weighing a fat gold nugget on his palm, a sour, satisfied squint
 - elf-woman: standing with her feet apart, the pickaxe planted head-down beside her, one hand on its handle, the other fist pumped at chest height, singing a victory verse
-- human-man: standing with his feet apart, the pickaxe planted head-down beside him, a big warm thumbs-up to the right, the lantern swinging at his belt
+- human-man: standing with his feet apart, the heavy pickaxe planted head-down by his boot, ruffling his own sweaty hair with one big hand, a warm easy grin, the lantern swinging at his belt
 - human-woman: standing with her feet apart, the heavy pickaxe planted head-down beside her, chalking one tally mark onto its handle, counting aloud with a proud grin
-- orc-man: feet wide, both arms flexed with the fists by his ears, the pickaxe leaning upright against his leg, the lantern at his feet, singing loudly
+- orc-man: a little jig on one foot, the other boot kicked up, the pickaxe hanging head-down from one fist, the lantern swung in the other like a dance partner, singing
 - orc-woman: standing with her feet apart, the pickaxe planted head-down beside her boot, snapping the pay ledger shut in one hand, a grudging grunt
 - wolfkin-man: feet apart, the pickaxe planted head-down beside his boot, clapping his paws together at chest height for his crew, his worried smile breaking into a beam, the lantern at his belt
 - wolfkin-woman: hopping on one boot, the pickaxe held up beside her head in one hand, a cheerful I'm-okay wave at head height with the other, dust puffing off her ears, a dusty proud beam
 
 **leisure**
 
-- catkin-man: sitting on his heels, the pickaxe laid beside him, carving one tiny wooden pony with a small knife, the brass lantern glowing at his belt, a tender smile
+- catkin-man: sitting on his heels, the pickaxe laid beside him, the brass lantern glowing at his belt, rubbing one smooth worry stone between his paws with his thumb, a tender smile
 - catkin-woman: sitting on her heels with her knees apart, the pickaxe laid beside her, sorting gems from the pouch into little piles by color on the ground, humming
 - dragonkin-man: standing with his feet apart, puffing a long-stemmed pipe, a smoke ring drifting up, the pickaxe leaning upright against his leg, the lantern at his belt
 - dragonkin-woman: standing with her feet apart, the pickaxe leaning upright against her leg, polishing one silver nugget on her vest and admiring it at eye level
@@ -3706,18 +3706,18 @@
 
 **rest**
 
-- catkin-man: lying curled on his side, his head pillowed on one arm, the pickaxe laid beside him, the brass lantern dimmed at his belt (A: asleep, his round belly rising; B: a sleepy purr, one ear twitching)
-- catkin-woman: sitting with her legs stretched out wide, the pickaxe lying beside her, munching one big rice ball held in both hands (A: a huge bite; B: cheeks stuffed, a happy grin)
+- catkin-man: sitting on the ground with his knees apart, the pickaxe planted upright beside him, the brass lantern at his belt, rubbing his eyes after the dark of the mine (A: knuckling both eyes, squinting; B: blinking at the light, a gentle smile)
+- catkin-woman: sitting with her legs stretched out wide, the pickaxe lying beside her, both hands pressed to her lower back, arching it after a long dig (A: arched back, a loud groan; B: upright again, a big cheerful grin)
 - dragonkin-man: standing with his weight leaned on the pickaxe planted upright beside him, his boots crossed at the ankle, the lantern at his belt (A: a huge yawn; B: the mouth shut, eyes half-lidded and smug)
 - dragonkin-woman: sitting on the ground with her legs stretched out and crossed at the ankle, the pickaxe laid beside her, holding one tin cup of strong coffee (A: a sip, the steam fogging her face; B: a haughty sigh of contentment)
-- elf-man: squatting deep on his heels, the pickaxe and the lantern beside his boots, eating one cold boiled potato (A: a big bite; B: chewing, a sour look at it)
+- elf-man: sitting on the ground with his knees apart, the pickaxe and the lantern beside his boots, wiping the soot off his face with one rag (A: the rag dragged across his face; B: a sooty scowl, the rag lowered)
 - elf-woman: sitting on her heels, the pickaxe leaning upright against her shoulder, drinking from one tin canteen (A: a long gulp, the head tipped back; B: a gasp, wiping her mouth, grinning)
 - human-man: sitting on the ground with one knee up, the pickaxe leaning upright beside his boot, eating one fried egg sandwich (A: a big bite, the yolk dripping; B: chewing, patting his belly, satisfied)
 - human-woman: sitting cross-legged on the ground, the heavy pickaxe leaning upright beside her, kneading her sore shoulder with one hand (A: pressing in, wincing; B: rolling the shoulder, relieved)
 - orc-man: sitting with his knees drawn up, the pickaxe leaning upright against his shoulder, the lantern beside him, biting into one big meat pasty (A: a big bite; B: chewing, humming a tune)
-- orc-woman: sitting on a small upturned bucket with her elbows on her knees, the pickaxe leaning upright beside her, eating one crust of rye bread spread with lard (A: a hard bite; B: chewing, scowling at nothing)
+- orc-woman: sitting on the ground with her elbows on her knees, the pickaxe leaning upright beside her, muttering curses at the mountain under her hat brim (A: muttering, scowling; B: a grumpy huff)
 - wolfkin-man: sitting with one knee up and his arm draped over it, the pickaxe leaning upright against his shoulder, the lantern beside his boot (A: eyes closed, a long sigh; B: a slow nod, half asleep)
-- wolfkin-woman: sitting with her legs stretched out, her back leaned against the pickaxe planted upright behind her, munching one crunchy carrot (A: a big crunch; B: chewing, cheeks bulging)
+- wolfkin-woman: sitting with her legs stretched out, her back against the pickaxe planted upright behind her, a big lump on her head with little stars circling it (A: dizzy, swirly-eyed; B: shaking her head, a sweet grin)
 
 **work**
 
@@ -3753,18 +3753,18 @@
 
 **idle**
 
-- catkin-man: feet apart, the long filleting knife held low in his right paw, the wooden board with the whole fish tucked under his left arm, a calm scarred look to the right
-- catkin-woman: feet apart and hip out, the rolling pin held in her right hand and tapped against her left palm, the piping bag tucked in her apron tie, a warm smile to the right
+- catkin-man: feet turned out and round belly forward, the filleting knife point-down at his right hip, the board with the whole fish propped on his left hip like a tray, a calm look right
+- catkin-woman: feet apart and knees soft, the rolling pin held upright in her right fist like a baton, the piping bag in her apron tie, her left hand on her cheek, a warm smile to the right
 - dragonkin-man: feet apart, the roast on its spit held upright in his left hand with the spit's foot by his boot, the carving knife in his right hand at his hip, a broad grin to the right
-- dragonkin-woman: standing with her feet apart, the copper ladle held upright in her right hand like a sceptre, her left fist on her hip, the copper pot strapped on her back, beaming to the right
+- dragonkin-woman: a wide stance leaning forward, left hand braced on her knee, the copper ladle upright in her right hand like a sceptre, the copper pot on her back, a loud grin to the right
 - elf-man: feet planted wide, the cast-iron pan hanging from one fist at his side, the wheel of cheese balanced on his other palm at shoulder height, a big carefree grin to the right
-- elf-woman: standing with her feet apart, the big wooden ladle held up in one hand like a sword, the tray of bread rolls balanced on her other palm at hip height, a flustered smile to the right
-- human-man: feet apart, the heavy cleaver held low in his right hand, the long iron ladle in his left tapping against his thigh, a deadpan scowl to the right
+- elf-woman: knock-kneed and wobbling on her feet, the big wooden ladle held up in her right hand like a sword, the tray of bread rolls tilting on her left palm at hip height, a flustered smile right
+- human-man: slouched on one leg with his belly out, the heavy cleaver held low in his right hand, the long iron ladle tapping his thigh in his left, a deadpan scowl to the right
 - human-woman: standing with her feet apart and her weight on one hip, the warm pie balanced on her left palm, the wooden spoon held up in her right hand like a gavel, a wolfish grin to the right
 - orc-man: feet planted wide, the big iron skillet held up in one fist like a shield, the spit of roast fowl hanging point-down in the other, a gruff look to the right
-- orc-woman: standing with her feet apart, the rolling pin held in one hand like a club at her side, the bread basket on her other arm, a soft dreamy smile to the right
-- wolfkin-man: feet apart, facing right, the heavy cleaver held in his right paw at his hip, the smoking rack of ribs in his left paw at his side, a fanged smirk
-- wolfkin-woman: standing with her feet apart, the heavy cleaver held at her hip in one hand, the long wooden ladle upright in the other, a soft smile to the right
+- orc-woman: swaying dreamily with her feet together and her head tilted, the rolling pin hanging loosely from her right hand, the bread basket on her left arm, a soft dreamy smile to the right
+- wolfkin-man: a rowdy wide stance, leaning back on his heels, the cleaver held flat against his right thigh, the smoking rack of ribs hoisted at chest height in his left paw, a fanged smirk right
+- wolfkin-woman: feet close together, head tilted gently, the heavy cleaver point-down at her right hip, the long wooden ladle upright in her left hand, a soft sad smile to the right
 
 **attack**
 
@@ -3786,15 +3786,15 @@
 - catkin-man: feet apart, the filleting knife held upright before his scarred face, the board with the fish under his arm, the humming stopped, a cold stare right
 - catkin-woman: feet planted, slapping the rolling pin into her palm, eyes narrowed, a stern motherly look to the right
 - dragonkin-man: feet apart, honing the carving knife slowly along the iron rod of the roast's spit held upright before him, eyes narrowed right
-- dragonkin-woman: standing with her feet planted, the copper ladle pointed to the right like a sword, the copper pot on her back, a stern frown
+- dragonkin-woman: feet planted wide, both hands cupped round her mouth, the copper ladle hooked on one finger, bellowing a battle cry to the right, the copper pot on her back
 - elf-man: feet planted, the cast-iron pan gripped low at his side, the cheese wheel under his arm, utterly silent, his eyes shadowed, a dead-still stare to the right
-- elf-woman: feet planted apart, the tray held up before her as a shield, the ladle raised beside her face, a determined frown to the right
+- elf-woman: standing with her feet planted apart, the tray of bread rolls clutched tight to her chest, the wooden ladle raised by her cheek in a trembling hand, a flustered, determined frown
 - human-man: feet planted, the heavy cleaver raised by his cheek, the iron ladle held out before him like a shield, a hard flat stare to the right
 - human-woman: feet planted wide, one fist on her hip gripping the wooden spoon, the warm pie held back out of reach on her other palm, glaring to the right like a judge
 - orc-man: feet planted wide, the skillet held up before his chest, the spit of fowl pointed to the right like a sword, a gruff glare
-- orc-woman: feet planted wide, the rolling pin gripped upright in both fists before her, the bread basket set at her feet, a sudden firm frown to the right
+- orc-woman: standing with her feet planted, the rolling pin gripped in both fists and twisted as if wringing a towel, the bread basket at her feet, the dreamy look gone sharp to the right
 - wolfkin-man: feet planted wide, the heavy cleaver hanging loose at his side, the rack of ribs hooked over one shoulder, chin down, smoke curling from his nostrils, a fanged glare to the right
-- wolfkin-woman: feet planted apart, the heavy cleaver held upright before her chest in both hands, the ladle hooked at her apron strings, a sad steady look to the right
+- wolfkin-woman: feet planted apart, the ladle tucked in her apron strings, the heavy cleaver low at her side, her other hand pressed to her laced bodice, a sad, steady look to the right
 
 **victory**
 
@@ -3835,11 +3835,11 @@
 - elf-man: sitting on the ground with his legs stretched out wide, the pan in his lap, nibbling one thin sliver cut from the cheese wheel beside him (A: a nibble, eyes closed in delight; B: a happy hum, patting his belly)
 - elf-woman: kneeling in seiza on her heels, the tray of rolls on her lap and the ladle beside her knee, eating one bread roll from the tray (A: a big bite; B: cheeks full, a happy hum)
 - human-man: sitting on the ground with one knee up, the cleaver beside his boot, eating from one bowl of his own stew with the iron ladle (A: a slurp from the ladle; B: a grudging nod, rating it)
-- human-woman: leaning back on one hand with her legs stretched out and crossed at the ankle, the pie on the ground beside her, the wooden spoon in her apron strings (A: fanning her face with her free hand, eyes on the right; B: a lazy satisfied sigh, a bawdy smile)
+- human-woman: sitting on the ground with one knee up, the pie set beside her, the wooden spoon in her apron strings, her chin propped on her fist, eyes fixed on the right (A: a dreamy, bawdy sigh; B: two fingers at her lips, a wolf-whistle)
 - orc-man: sitting with one knee up, the skillet and the spit of fowl on the ground beside him, his arms folded on his belly, dozing with his chin on his chest (A: a deep snore; B: a gruff mutter in his sleep)
 - orc-woman: kneeling on her heels, the rolling pin and the bread basket beside her, eating one warm cinnamon roll (A: unwinding the roll's spiral with her fingers; B: a sweet bite, eyes closed)
 - wolfkin-man: sitting cross-legged on the ground, gnawing one rib pulled from the rack of ribs in his lap, the cleaver tucked in his belt (A: tearing meat off the bone; B: chewing, a smug sigh of smoke)
-- wolfkin-woman: sitting on one upturned bucket with her knees together, the cleaver and ladle leaning beside her, holding one cup of warm honey milk (A: a small sip; B: a soft, sad sigh, eyes closed)
+- wolfkin-woman: sitting on her heels with her knees together, the cleaver and the ladle laid beside her, holding one cup of warm honey milk (A: a small sip; B: a soft, sad sigh, eyes closed)
 
 **work**
 
@@ -3877,16 +3877,16 @@
 
 - catkin-man: feet apart, the hand drill held like a pistol at his right hip, the left hand resting on the tool belt, a beaming grin to the right
 - catkin-woman: feet apart, the mallet in her right hand at her side, the saw hanging from her tool belt, the left hand on her hip, a focused frown to the right
-- dragonkin-man: feet apart, the clockwork lock held ticking at chest height in his left hand, his right hand on his tool belt, a grumpy scowl to the right
-- dragonkin-woman: standing with her feet apart, the brass mallet held head-down at her right side, the brass hand drill stuck in her apron pocket, a scowl to the right
-- elf-man: feet apart, the small mallet in one hand, the spring-loaded snare trap hanging open from the other by its chain, a soft smile to the right
-- elf-woman: standing with her feet apart, the little clockwork bird perched on her raised wrist at chest height, the carving knife in her other hand at her hip, a beaming grin to the right
-- human-man: feet apart, the heavy engineer's hammer held head-down at his right side, the small brass siege-engine model tucked under his left arm, a cocky grin to the right
-- human-woman: standing with her feet apart, the hammer held head-down at her side in one hand, the brass wrench tapping her other palm, an annoyed scowl to the right, cheeks faintly pink
-- orc-man: feet apart, the mallet hanging from one hand at his hip, the chisel twirled between the fingers of the other at chest height, a gentle smile to the right
-- orc-woman: standing with her feet apart, cranking the hand drill idly at chest height in one hand, the other hand on her tool belt, an excited grin to the right
-- wolfkin-man: feet apart, facing right, the heavy wooden mallet in his right paw and the long chisel in his left, both held ready at his hips, a stern frown
-- wolfkin-woman: standing with her feet apart, the claw hammer in her right hand at her hip, the long carpenter's saw held upright in her left hand with its tip by her boot, a cocky grin to the right
+- dragonkin-man: hunched forward with his knees bent, squinting at the clockwork lock ticking at chest height in his left claws, the right hand hanging loose, a grumpy scowl to the right
+- dragonkin-woman: a guarded half-crouch, knees bent, the brass mallet held head-up at her right hip, the hand drill in her apron pocket, the left arm out to keep hands off her tools, scowling right
+- elf-man: a gentle stoop, knees soft, the big frame bent forward, the small mallet in his right hand at his hip, the snare trap hanging open from his left by its chain, a soft smile right
+- elf-woman: up on her toes, leaning forward eagerly, the clockwork bird perched on her raised left wrist at chest height, the carving knife in her right hand at her hip, beaming right
+- human-man: rocking on his heels, chest out, the engineer's hammer twirled by the handle at his right hip, the brass siege-engine model under his left arm, a cocky grin to the right
+- human-woman: feet apart, weight back, chin jutted, the hammer held head-up before her chest in her right fist, the brass wrench hanging from her left hand, an annoyed scowl right, cheeks faintly pink
+- orc-man: weight on one leg, the other knee bent, the mallet resting head-up against his belly in his right hand, the chisel twirled in his left fingers at chest height, a gentle smile right
+- orc-woman: jittering on the balls of her feet, knees bent, cranking the hand drill idly at chest height in her right hand, the left hand drumming on her tool belt, an excited grin right
+- wolfkin-man: stiff with his heels together, shoulders squared, the wooden mallet held head-up at his chest in his right paw, the long chisel pointed down in his left by his thigh, a stern frown
+- wolfkin-woman: a lanky slouch on one leg, hip jutted, the claw hammer twirled at her right hip, the long saw upright in her left hand with its tip by her boot, a cocky grin to the right
 
 **attack**
 
@@ -3908,7 +3908,7 @@
 - catkin-man: feet planted, the hand drill held up at chest height like a pistol aimed right, cranking it once, eyes narrowed, the grin gone
 - catkin-woman: feet planted, the saw held upright in front of her by the handle with its teeth to the right, the mallet in her other fist, a focused frown
 - dragonkin-man: feet planted, glaring right through the loupe, the clockwork lock held up beside his face, a tiny screwdriver in his other claw
-- dragonkin-woman: standing with her feet planted, arms folded, the brass mallet gripped in one fist, the hand drill in her apron pocket, a deep scowl to the right
+- dragonkin-woman: feet planted, hunched over the brass hand drill in her apron pocket, the brass mallet raised by her cheek, teeth bared in a territorial growl to the right
 - elf-man: feet planted wide, the snare trap held open at chest height in both hands with its jaws cocked, the mallet hanging from his harness, the soft smile gone, staring right
 - elf-woman: feet apart, knees bent, the carving knife held in reverse grip at her hip, the clockwork bird whirring in the air before her chest, ticking fast, eyes narrowed right
 - human-man: feet planted, the hammer cocked back by his shoulder, the brass siege-engine model set by his boot and aimed right, one eye squinting along it
@@ -3924,7 +3924,7 @@
 - catkin-woman: standing with her feet apart, holding up one small perfectly square wooden joint at chest height, the mallet in her other hand, the saw at her belt, a proud blush
 - dragonkin-man: feet apart, holding the clicked-open clockwork lock up at eye level, the loupe glinting, a grudging, smug smirk
 - dragonkin-woman: standing with her feet apart, polishing the brass mallet's head with her gloved thumb, the hand drill in her apron pocket, a grudging 'hmph' and a tiny smile
-- elf-man: feet apart, a soft bow with one hand on his chest, the snare trap hanging from the other, the mallet at his belt, a gentle smile
+- elf-man: feet apart, the snare trap hanging from one hand, a little wind-up wooden bird fluttering off his other palm at chest height, the mallet at his belt, a gentle smile
 - elf-woman: up on her tiptoes, the clockwork bird whirring a loop round her head, her hands clasped at her chest, the carving knife at her belt, a huge grin
 - human-man: standing with his feet apart, the brass siege-engine model tucked under one arm, flipping the hammer at chest height and catching it, a cocky grin
 - human-woman: standing with her feet apart, the hammer raised at head height in one fist, the wrench on her hip, shouting 'I thought of it first!' to the right, cheeks pink
@@ -3938,7 +3938,7 @@
 - catkin-man: sitting with his legs stretched out, the hand drill beside him, playing one small harmonica cupped in both paws, eyes closed, grinning
 - catkin-woman: standing with her feet apart, the mallet at her belt and the saw leaning beside her, measuring her own tail with a folding ruler, frowning
 - dragonkin-man: sitting on his heels, watching one tiny clockwork beetle he built walk across his palm, a rare soft smile, the clockwork lock hanging from his tool belt
-- dragonkin-woman: standing with her feet apart, the brass mallet hanging from her belt, the hand drill in her apron pocket, reading one small romance chapbook held up close, a hidden blush
+- dragonkin-woman: sitting on her heels, the brass mallet and the hand drill beside her, blowing on one tiny tin windmill toy she built to make it spin, a grudging little smile
 - elf-man: sitting on his heels, the mallet and the snare trap on the ground beside him, painting the wing of one little wooden bird with a tiny brush
 - elf-woman: sitting with one knee up, the clockwork bird perched on her knee, carving one tiny wooden soldier with the knife, talking excitedly to it
 - human-man: standing with his feet apart, the hammer and the siege-engine model at his boots, launching one folded paper glider from his fingertips at shoulder height, a cocky grin
@@ -3953,15 +3953,15 @@
 - catkin-man: standing with his feet apart, both paws on his lower back, stretching, the hand drill hung on his tool belt (A: leaning back, a groan; B: upright again, a beaming grin)
 - catkin-woman: sitting with one knee up and her forearm draped over it, the saw and the mallet beside her, wiping sweat with one rag (A: wiping her brow; B: a deep tired breath, eyes closed)
 - dragonkin-man: sitting cross-legged, sipping cocoa from one tin mug, the clockwork lock in his lap (A: a careful sip; B: a grumpy, contented huff, the loupe steamed up)
-- dragonkin-woman: sitting on the ground with her knees drawn up, the brass mallet and the hand drill beside her, eating one big hot pretzel (A: tearing off a bite; B: chewing, a grumpy but content look)
-- elf-man: sitting with one knee up, the mallet and the snare trap beside him, holding one big mug of warm milk in both hands (A: a long sip; B: a milk moustache, a contented sigh)
+- dragonkin-woman: sitting hunched with her knees apart, the brass mallet and the hand drill hugged to her chest so no one touches them, dozing (A: eyes shut, a suspicious frown; B: one eye snapping open, a low growl)
+- elf-man: sitting with one knee up, the mallet and the snare trap beside him, his big hands folded on his round belly, dozing (A: eyes closed, a gentle smile; B: a soft whistling snore)
 - elf-woman: lying curled on her side, the clockwork bird nestled by her cheek, the carving knife at her belt (A: asleep, a little smile; B: murmuring a story in her sleep)
-- human-man: sitting with one knee up, the hammer and the brass siege-engine model beside his boot, eating one buttered scone (A: a big crumbly bite; B: chewing, crumbs in his beard, eyeing the model)
-- human-woman: sitting with her legs stretched out and crossed at the ankle, leaning back on both hands, the hammer and brass wrench beside her (A: eyes closed, a tired sigh; B: one eye open, a pink-cheeked pout to the right)
-- orc-man: sitting with his knees up and his arms wrapped round them, chin on his knees, the mallet and chisel on the ground beside him (A: eyes closed, humming; B: a slow sway, a gentle smile)
-- orc-woman: a deep squat on her heels, the hand drill tucked in her tool belt, eating one jam tart (A: a big bite; B: a crumb on her lip, grinning)
+- human-man: sitting with one knee up, the hammer and the brass siege-engine model beside his boot, fingers laced and arms stretched forward at chest height (A: stretching, knuckles cracking; B: arms down, a cocky grin at the model)
+- human-woman: sitting on her heels, the hammer and the brass wrench beside her, arms folded tight, glaring at the ground, refusing to admit she is tired (A: a stubborn glare, eyes drooping; B: a huffy pink-cheeked pout to the right)
+- orc-man: sitting on the ground with his legs stretched out, the mallet and chisel beside him, his hands laced behind his head, whistling a tune (A: whistling, eyes closed; B: a cheerful hum, a big smile)
+- orc-woman: sitting on the ground with her knees up, the hand drill tucked in her tool belt, her fingers twitching toward it as she forces them still (A: fingers twitching; B: sitting on her own hands, a grin)
 - wolfkin-man: sitting cross-legged on the ground, flexing his sore fingers, the mallet and chisel tucked in his tool belt (A: the fingers spread wide, a wince; B: the fists clenched and rolled at the wrist, relieved)
-- wolfkin-woman: sitting with one knee up and an arm draped over it, the saw leaning upright beside her and the hammer on her belt, eating one thick ham sandwich (A: a big bite; B: chewing, a lopsided grin)
+- wolfkin-woman: sitting with one knee up and an arm draped over it, the saw leaning upright beside her and the hammer on her belt, picking a splinter out of her thumb (A: squinting at the thumb; B: the splinter out, a cocky grin)
 
 **work**
 
@@ -3988,18 +3988,18 @@
 - dragonkin-woman: standing with her heels together, arms crossed, the closed shears hanging from one finger, her eyes calmly measuring the viewer from head to toe, expressionless
 - elf-man: feet apart, the gold-threaded needle held up between two fingers at shoulder height, the long shears point-down in his other hand, one brow raised at the viewer in stern judgement
 - elf-woman: hip cocked on her pointed heels, the long silver shears held upright at her face, a gloved thumb drawn along one blade, the measuring cord round her neck, her eyes sliding to the viewer in a cold sneer
-- human-man: standing with one hand on his hip, the long tailor's shears pointed straight at the viewer in the other, the tape measure fluttering from his wrist, the open tailcoat swinging, a catty appraising look down his nose
+- human-man: standing with one hand on his hip, the long tailor's shears held up to the side at shoulder height and snipping the air, the tape measure fluttering from his wrist, the open tailcoat swinging, a catty appraising look at the viewer down his nose
 - human-woman: mid-stride in a long-legged runway strut across the panel, the tailor's shears snipping open in one hand, long satin ribbons whirling from her other wrist round her body, looking down her nose at the viewer
 - orc-man: standing with one shoe crossed in front of the other, the tape measure stretched between both hands at chest height as if measuring the viewer, the long tailor's shears tucked under one arm, a sly smile
 - orc-woman: leaning forward from the hips with her feet apart, the silver shears dangling open from one finger, the other hand flicking a dismissive little wave, a sneering smirk at the viewer
-- wolfkin-man: a showy flex, one arm curled up at head height, the silver shears held point-down in the other paw, his furry chest puffed out, his weight on one boot, a smug flirtatious smirk at the viewer
+- wolfkin-man: one boot crossed over the other, leaning back, one paw smoothing his pompadour, the silver shears held open beside his face to frame his own smirk, the glossy tail swishing, one brow raised at the viewer
 - wolfkin-woman: standing with her weight on one hip, both lace-gloved hands making a frame toward the viewer at face height, one eye squinting through it, the tailor's shears at her hip, the measuring tape round her neck, a vain smile
 
 **idle**
 
 - catkin-man: feet apart with his weight on one hip, the long silver shears held open at chest height in his right paw, the left paw on his hip, a charming smirk to the right
-- catkin-woman: feet together with one hip out, the golden shears held closed in her right hand at her hip, the ribbon spool hanging from her left fingers, a sly smile to the right
-- dragonkin-man: feet apart, the big silver shears held closed point-down in his right hand, the measuring ribbon draped round his neck, his left hand shyly at his chest, a gentle look right
+- catkin-woman: weight back on her heels, chin lifted, the golden shears snipping the air at her right hip, the ribbon spool hanging from her left fingers, a critical look to the right
+- dragonkin-man: standing pigeon-toed with his huge shoulders hunched to look smaller, the silver shears held closed point-down in his right hand, the measuring ribbon round his neck, a gentle look to the right
 - dragonkin-woman: standing with her heels together, both hands folded before her waist holding the closed shears, the pincushion bracelet on one wrist, a cool look to the right
 - elf-man: feet apart, the long tailor's shears held closed and upright before his chest, the tape measure dangling from his other hand, one brow raised to the right
 - elf-woman: standing with her heels together, the long silver shears held closed and point-down in one gloved hand at her side, the other hand checking her pocket watch, a cold sneer to the right
@@ -4030,15 +4030,15 @@
 - catkin-man: feet apart, the silver shears snapped open at chest height with the blades pointed right, the smirk gone cold, eyes narrowed
 - catkin-woman: feet apart, the golden shears held open upright before her face, snapping them shut, a cold half-lidded look to the right
 - dragonkin-man: feet planted apart, his big body squared, the big silver shears held closed point-down in both hands before him like a guard, the ribbon round his neck, a quiet firm stare to the right
-- dragonkin-woman: standing with her heels together, the shears held open before her face, her eyes narrowed through the blades to the right
+- dragonkin-woman: side-on with her heels together, the shears open low at her hip, her other hand framing the foe between thumb and forefinger, measuring with one glance, one brow raised
 - elf-man: feet planted, side-on, the long shears pointed to the right at arm's length like a duelling blade, the other hand tucked behind his back, a cold stare to the right
 - elf-woman: feet apart, the silk measuring cord snapped taut between both gloved fists at chest height, the shears hanging from her chatelaine, a glacial stare to the right
-- human-man: feet apart, side-on, the long shears snapping open beside his cheek, the tape measure pulled taut in his other hand, a cold appraising stare to the right
+- human-man: side-on with his feet apart, the tape measure held out at arm's length to measure the foe, one eye shut, the long shears in his other hand, a catty sneer
 - human-woman: feet set apart, both hands on her hips with the shears in one fist, ribbons hanging from her wrist, chin up, a narrowed offended stare to the right
 - orc-man: feet apart, his weight back, the long shears half-hidden behind his hip, the tape measure round his neck, the other hand raised palm-out with a disarming smile, his eyes hard to the right
 - orc-woman: feet apart, slowly drawing one long pin from the cushion on her wrist, the silver shears in her other hand, a cold smile to the right
 - wolfkin-man: feet apart, hip cocked, arms crossed with the silver shears tucked under one, one eyebrow raised, a cold look right
-- wolfkin-woman: feet apart, the measuring tape stretched taut between both hands at chest height, the shears at her hip, a picky squint to the right, sizing up
+- wolfkin-woman: standing hip-cocked, the open shears pointed at the right, the measuring tape cracked out like a whip from her other hand, nose in the air, a picky frown
 
 **victory**
 
@@ -4049,10 +4049,10 @@
 - elf-man: heels together, a curt bow from the waist, the long shears held point-down at his side, the tape measure in his other hand
 - elf-woman: standing with her heels together, snapping the shears shut beside her hip with one hand and her pocket watch shut with the other, a cold satisfied sneer
 - human-man: standing with his feet together, the shears held closed in one hand, flicking a speck of lint off his lapel with the other, a sniff to the right
-- human-woman: standing with one heel lifted, the closed shears held to her lips as she hides a haughty laugh behind them, the ribbons fluttering from her wrist
+- human-woman: standing with her heels together and one hip out, tying one long ribbon from her wrist into a perfect bow round the shears' handle, a haughty, satisfied look down her nose
 - orc-man: feet together, tucking one stolen gold ring into his sash with a sly wink, the long shears in his other hand, the tape measure round his neck
 - orc-woman: standing with her feet together, snipping a stray thread off her waistcoat hem with the shears, a disdainful sniff
-- wolfkin-man: hip cocked, one boot crossed over the other, blowing a kiss from his fingertips with a wink, the silver shears in his other paw
+- wolfkin-man: feet apart, hip cocked, the silver shears held open in a V beside his cheek to frame his own smirk, one eyebrow raised, smug and flirtatious
 - wolfkin-woman: standing with one heel lifted in a model's pose, one hand behind her head, the shears snapped shut at her hip, the tape round her neck, nose in the air
 
 **leisure**
@@ -4067,21 +4067,21 @@
 - human-woman: standing with her feet crossed, the tailor's shears and ribbons tucked at her waist, brushing her long hair with one silver hairbrush, chin up
 - orc-man: standing with his hip cocked, the tape measure round his neck and the shears tucked in his sash, studying one small hand-drawn house floor plan, a sly grin
 - orc-woman: standing with one hip out, the shears tucked in her waistband, holding one glittering jewelled brooch up to the light at eye level, admiring it
-- wolfkin-man: standing with one hip out, admiring himself in one hand mirror held at face height, the other paw smoothing his pompadour, the shears hooked on one finger
+- wolfkin-man: standing with one hip out, the shears hooked on one finger, combing his pompadour into place with one small comb, a vain grin
 - wolfkin-woman: standing with her weight on one hip, the shears at her hip and the tape round her neck, holding up one frilly pink rosette she made at eye level, gazing at it dreamily
 
 **rest**
 
-- catkin-man: sitting with his legs folded to one side, the silver shears beside him, nibbling one big strawberry (A: a dainty bite; B: a satisfied hum, eyes half-lidded)
+- catkin-man: sitting with his legs folded to one side, the silver shears beside him, rubbing one aching wrist with his other paw after a long fitting (A: kneading the wrist, wincing prettily; B: flexing his fingers, a pleased little sigh)
 - catkin-woman: sitting with her legs stretched out and crossed at the ankle, back straight, the golden shears and the spool beside her, nibbling one macaron (A: a dainty bite; B: dabbing her lips with a lace handkerchief)
 - dragonkin-man: lying curled on his side, the big shears laid beside him, the measuring ribbon round his neck, dozing (A: asleep, a soft snore; B: a shy smile in his sleep)
-- dragonkin-woman: sitting with her legs crossed at the knee, the shears in her lap, holding one cup of rosehip tea (A: a small sip; B: the cup lowered, a tiny contented sigh)
+- dragonkin-woman: sitting with her legs crossed at the knee, the shears in her lap, her head tipped back and her eyes closed, one hand resting at her collarbone (A: head back, a slow silent breath; B: head lowered, a cool glance to the right)
 - elf-man: sitting with his legs folded to one side, the shears laid beside him, nursing one pricked fingertip (A: the fingertip held up, a wince; B: the fingertip rubbed, a sigh)
 - elf-woman: sitting on the ground with her legs stretched out and crossed at the ankle, back perfectly straight, the shears at her chatelaine, eyes closed (A: a slow composed breath in; B: a breath out, checking her pocket watch)
 - human-man: kneeling on his heels, the shears laid beside him, holding one cup of jasmine tea, his little finger raised (A: a delicate sip; B: the cup lowered, a satisfied sniff)
 - human-woman: kneeling in seiza on her heels, back straight, the tailor's shears and ribbons laid beside her, eating one tiny cucumber sandwich (A: a dainty bite; B: a satisfied little hum)
 - orc-man: sitting with one knee up and his arm draped over it, the shears on the ground beside him, the tape measure round his neck (A: eyes closed, a slow breath; B: one eye opening a crack, a sly smile)
-- orc-woman: sitting on a small velvet cushion with her legs crossed at the knee, the shears beside her, eating one petit four from a tiny fork (A: the fork at her lips; B: a pleased little hum, chin up)
+- orc-woman: sitting sideways with her legs folded, the shears beside her, eating one petit four from a tiny fork (A: the fork at her lips; B: a pleased little hum, chin up)
 - wolfkin-man: sitting with his legs crossed elegantly, sipping from one flute of sparkling wine, the silver shears laid beside him (A: a dainty sip, eyes closed; B: the flute lowered, a smug satisfied sigh)
 - wolfkin-woman: sitting with her legs stretched out, leaning back on both hands, the shears in her lap, the tape round her neck, gazing up (A: a dreamy sigh; B: a slow blink, a happy hum)
 
@@ -4119,15 +4119,15 @@
 
 **idle**
 
-- catkin-man: feet apart, the hunting bow upright in his left paw, the right paw on the skinning knife at his belt, the ration pack on his back, a suspicious squint to the right
+- catkin-man: hunched low with his knees bent, the hunting bow held low in his left paw, the right paw on the skinning knife at his belt, the ration pack on his back, squinting right
 - catkin-woman: feet apart with her knees slightly bent, the ash walking staff upright in her left hand, the hunting knife held low in her right, shoulders hunched, eyes darting to the right
 - dragonkin-man: feet apart and knees soft, the hunting knife in reverse grip at his right hip, the coil of rope looped at his left hip, a narrow stare to the right
-- dragonkin-woman: standing with her feet apart, the hatchet hanging from her right hand, the sling's cords looped in her left with a stone in its pouch, a quiet look to the right
+- dragonkin-woman: a soft-footed half-crouch on her toes, the hatchet held low in her right hand, the sling's cords looped in her left with a stone in the pouch, a quiet watchful look to the right
 - elf-man: feet apart and knees soft, the hunting knife in a reverse grip low in one hand, the hatchet in the other, a terse, watchful stare to the right
 - elf-woman: a loose ready stance on her bare feet with the knees bent, the hunting knife held low in one hand, the waterskin at her hip, a dry stare to the right
-- human-man: feet apart, the hatchet held loose at his right side, his left thumb hooked in the bedroll strap across his chest, a wary squint to the right
+- human-man: a loose ready crouch, knees bent, on the balls of his feet, the hatchet held low and forward in his right hand, the left thumb in his bedroll strap, a wary squint to the right
 - human-woman: left foot forward, the long hunting spear held upright in her right hand at arm's length, its butt by her boot, the other hand on the hunting knife at her belt, a calm unreadable look to the right
-- orc-man: feet apart, the coiled rope slung across his chest, the hunting knife held forward at his belly, the free hand on a manacle at his bandolier, a cold squint to the right
+- orc-man: side-on to the right in a low tracker's crouch, knees bent, the hunting knife held forward at his belly, the free hand on a manacle at his bandolier, the rope coil on his chest
 - orc-woman: standing with her bare feet apart, the fishing spear held upright in one hand, the hatchet tucked in her rope belt, a sunny squinting grin to the right
 - wolfkin-man: feet apart, the long hunting knife held point-down along his thigh in a plain grip, the other paw resting on the coil of snare rope slung across his chest, a wary squint to the right
 - wolfkin-woman: a wary low stance with her bare feet apart, the hunting knife in reverse grip at her hip, the rolled bedroll strapped on her back, ears swivelled forward to the right
@@ -4151,10 +4151,10 @@
 
 - catkin-man: kneeling on one knee, the hunting bow upright in his left paw, the skinning knife drawn in his right, ears back, a suspicious squint to the right
 - catkin-woman: feet planted apart, the ash staff upright beside her, one cat ear swivelled, the hunting knife drawn in her other hand, eyes narrowed to the right
-- dragonkin-man: a low crouch with one hand on the ground, the hunting knife held low and ready, the rope coiled at his hip, nostrils flared, scenting the air to the right
+- dragonkin-man: feet apart and knees soft, testing the hunting knife's edge with one claw at chest height, the coil of rope at his hip, a predatory narrow-eyed stare to the right
 - dragonkin-woman: sinking into a still crouch on her heels, the hatchet raised beside her face, the sling hanging ready, eyes sidelong to the right
 - elf-man: feet planted, the hatchet held up beside his face, the hunting knife held reverse along his forearm before his chest, a terse warning glare to the right
-- elf-woman: crouched low on her bare feet, utterly still, the hunting knife held low before her, sniffing the air to the right, eyes narrowed
+- elf-woman: on one bare foot with the other drawn up against her knee, still as a heron, the hunting knife held low, the waterskin at her hip, a dry hard stare right
 - human-man: standing side-on with his feet apart, the hatchet cocked beside his ear ready to throw, the other hand raised flat in a silent 'wait', a hard squint to the right
 - human-woman: kneeling on one knee, the hunting spear held upright beside her, one palm pressed flat to the ground, listening, the grey-green eyes narrowed to the right
 - orc-man: feet planted, the hunting knife held in reverse grip across his chest, one iron manacle dangling from his other fist, the rope coiled at his hip, a cold stare to the right
@@ -4164,13 +4164,13 @@
 
 **victory**
 
-- catkin-man: feet apart, the hunting bow in one paw, brushing dust off his shoulder with the back of the other, a grumpy 'hmph'
+- catkin-man: feet apart, the hunting bow in one paw, grumbling as he breaks a ration biscuit and holds the bigger half out to the right, the pack on his back
 - catkin-woman: standing with her feet apart, hugging the upright ash staff in relief, the hunting knife at her hip, a shaky relieved smile
 - dragonkin-man: feet apart, the hunting knife spun once round a claw and slapped into its sheath at his hip, the rope coiled at his other hip, a narrow-eyed smirk
 - dragonkin-woman: standing with her feet together, the hatchet at her hip, the sling looped on her wrist, a tiny shy thumbs-up held low at her hip, cheeks pink
-- elf-man: feet apart, arms folded with the knife in one hand and the hatchet in the other, his head turned away with a "hmph", a faint blush
+- elf-man: feet apart and knees soft, flipping the hunting knife up end over end and catching it without looking, the hatchet in his other hand, a terse unimpressed 'tch'
 - elf-woman: standing with her bare feet apart, the knife in one hand, holding out one fat grub to the right between two fingers of the other, deadpan, offering it
-- human-man: standing with his feet apart, tucking the hatchet into the bedroll strap, one terse nod to the right
+- human-man: feet apart, pointing the way to the right with the hatchet, his other thumb hooked in the bedroll strap, a wry 'this way, probably', a terse smirk
 - human-woman: standing with her feet together, the hunting spear upright beside her, one finger raised to her lips, a slow nod to the right, as if she knew all along
 - orc-man: feet apart, the hunting knife tucked in the bandolier, winding the rope into a neat coil round his hand and elbow, a dry half-smile
 - orc-woman: standing with her bare feet apart, the fishing spear upright in one hand, the hatchet in her rope belt, a little shimmy with her toes wiggling, a sunny grin
@@ -4186,7 +4186,7 @@
 - elf-man: sitting with one knee up, the hunting knife and the hatchet laid beside him, tying one snare loop of cord, a sly smirk
 - elf-woman: sitting cross-legged, the hunting knife stuck point-down in the ground beside her, ranking three grubs lined up on her palm with a very serious look
 - human-man: standing with his feet apart, the hatchet hooked in the bedroll strap, drawing a deliberately wrong map in one small notebook with a charcoal stub, a wry smirk
-- human-woman: sitting on the ground with one knee up, the hunting spear leaning upright against her side, whittling one small wooden owl with the hunting knife, a faint smile
+- human-woman: sitting on the ground with one knee up, the hunting spear leaning upright against her side, writing a new recruit's name on one leaf with a charcoal stub before anyone has told it to her, a faint smile
 - orc-man: crouched on his heels, the rope coiled on his hip and the knife in the bandolier, counting coins from one pouch into his palm, lips moving
 - orc-woman: kneeling on her heels, the fishing spear laid beside her, the hatchet in her rope belt, chatting happily to one coconut with a face drawn on it, held in her lap
 - wolfkin-man: standing with one foot forward, a brass spyglass held to one eye, the other paw shading his brow, the knife sheathed and the rope coiled at his hip
@@ -4202,7 +4202,7 @@
 - elf-woman: sitting with her knees drawn up under the leaf cape, the hunting knife in one hand on her knee, dozing with one eye open (A: both eyes shut; B: one eye snapping open, watching the right)
 - human-man: sitting with his legs stretched out and crossed at the ankle, leaning back against the bedroll on his back, arms folded, the hatchet beside him (A: eyes closed, a slow breath; B: one eye open, a wry smirk)
 - human-woman: sitting on her heels, the hunting spear laid beside her, one hand resting on the ground (A: eyes closed, a slow breath; B: eyes opening, a knowing smile to the right)
-- orc-man: sitting with one knee up, the knife and rope on the ground beside him, gnawing one hard ship's biscuit (A: tapping the biscuit on his knee; B: biting it with a grimace)
+- orc-man: sitting with one knee up, the rope on the ground beside him, one hand resting on the hunting knife in the bandolier, dozing light (A: eyes shut, perfectly still; B: eyes snapping open to the right)
 - orc-woman: sitting with one knee up, the fishing spear laid beside her, the hatchet in her rope belt, eating one roasted crab claw (A: cracking the claw open with her teeth; B: slurping out the meat, happy)
 - wolfkin-man: sitting on his heels, the long knife sheathed at his belt and the snare rope beside him, drinking from one battered tin canteen (A: a long swig; B: wiping his muzzle with the back of his paw, a wary glance)
 - wolfkin-woman: lying curled on her side with her head on the rolled bedroll, knees drawn in, the hunting knife clutched to her chest, asleep (A: asleep, one ear swivelling; B: eyes snapping open, the knife hand tensing)
@@ -4230,29 +4230,29 @@
 - catkin-woman: sitting sideways on the ground with her legs folded, leaning back, the fiddle tucked under her chin and the bow drawn long across it, musical notes curling up, one eye cracked open at the viewer with a cheeky grin
 - dragonkin-man: striding across the panel mid-song, cranking the dragon-painted hurdy-gurdy slung at his hip, glowing musical notes swirling round him, the capelet swinging, a bright open smile at the viewer
 - dragonkin-woman: a wide step across the panel, the long brush swept in an arc that leaves a bright ribbon of paint curving round her body, the palette on her other thumb, a smug cruel little smile at the viewer
-- elf-man: lounging on the ground with one knee up, the gilded lute resting on his other thigh, strumming it, a lazy crooked smile and a wink at the viewer
+- elf-man: leaning far back on one heel with the other boot lifted, the gilded lute held high at his chest, strumming a showy chord with his head tipped back, eyes cracking open at the viewer in a lazy crooked wink
 - elf-woman: a grand stage pose on the toes of one heeled foot, the silver harp cradled on her hip, the other gloved arm flung out to the audience, music notes swirling, a radiant self-adoring smile at the viewer
 - human-man: feet planted apart, one arm flung wide presenting the show, the ringmaster's whip cracking in a big spiral round him from the other hand, the coat tails flaring, the plumed hat tilted, a huge booming grin at the viewer
 - human-woman: one heel lifted and her hip swung out in a showgirl pose, strumming the lute across her hip with a flourish, glowing musical notes swirling round her, the skirt's gold fringe swinging, singing out to the viewer
 - orc-man: one boot forward, the carved lute held up behind his head in both hands, chest and abs pushed out under the open bolero, the scarf fluttering, a vain smirk at the viewer
-- orc-woman: crouched on her heels with her knees wide, squinting at the viewer past the chisel held out at arm's length like a painter's measure, the mallet resting on her knee, a gruff critical squint
-- wolfkin-man: mid-spin on the ball of one bare paw, the other leg lifted, both ribboned swords swept out wide at his sides, the ribbons and his ponytail trailing, winking at the viewer
+- orc-woman: a wide step forward, the half-carved marble bust tucked under one arm like a prize, the chisel pointed off to the side at a rival's poor work, the mallet hanging from her apron, a gruff squint at the viewer
+- wolfkin-man: a deep dancer's lunge across the panel on bare paws, one ribboned sword raised overhead and the other swept low behind him, the ribbons streaming in two arcs, the gold ankle bells jingling, a flirtatious wink at the viewer
 - wolfkin-woman: stepping forward with one boot, the gold lyre held up at her shoulder, strumming mid-verse, the fur cape swinging, glaring at the viewer with a flustered blush as if caught singing
 
 **idle**
 
 - catkin-man: feet apart, the gold-inlaid fiddle tucked under his left arm, the fiddle bow held point-down in his right paw like a rapier, a beaming grin to the right
-- catkin-woman: feet apart and hip out, the fiddle held by its neck at her side in her left hand, the bow twirling in her right hand at her hip, a cheeky grin to the right
+- catkin-woman: slouched back on one heel, the other knee bent, the fiddle under her left arm, the bow jabbed forward at waist height in her right hand like a pointer, a cheeky grin right
 - dragonkin-man: feet apart, the hurdy-gurdy on its strap at his hip, his left hand on its keys and the right on the crank, a hopeful smile to the right
 - dragonkin-woman: standing with her feet apart, the palette on her left thumb, the long brush held up in her right hand like a rapier, a smug look to the right
 - elf-man: feet apart with his weight lazily on one hip, the gilded lute held by its neck at his side, the other hand on his hip, a lazy smile to the right
 - elf-woman: standing with one hip out and one heel forward, the silver harp held against her hip in one arm, the other gloved hand resting at her collarbone, a radiant smile to the right
-- human-man: feet apart, chest out, the ringmaster's whip coiled in his right hand, his left fist on his hip, a booming grin to the right
+- human-man: a ringmaster's stance, one boot forward, chest out, the whip coiled in his right hand at his hip, the left hand flung open at shoulder height to the crowd, a booming grin right
 - human-woman: standing with her weight on one hip, the lute slung against her back, fanning herself with the pink feather fan at chest height, a dazzling smile to the right
 - orc-man: ankles crossed and hip cocked, the carved lute cradled against his chest in one arm, the other hand flicking his hair, a vain smirk to the right
-- orc-woman: standing with her feet apart, the mallet in one hand and the chisel in the other held at chest height, a gruff squint to the right
+- orc-woman: side-on to the right, boots apart, one eye shut, the chisel held out at eye height in her left hand like a sighting rule, the mallet hanging from her right, a gruff squint
 - wolfkin-man: up on the ball of one bare paw, facing right, both ribboned swords crossed low at his hips, the ribbons fluttering, a sly grin
-- wolfkin-woman: standing with her feet apart, the gold lyre held at her hip in one arm, the other hand on her hip, a proud look to the right, cheeks faintly pink
+- wolfkin-woman: one boot set forward on its heel to stamp a beat, the gold lyre at her hip in her left arm, the right hand raised open at shoulder height mid-verse, proud, cheeks pink, facing right
 
 **attack**
 
@@ -4277,7 +4277,7 @@
 - dragonkin-woman: standing with her feet apart, the long brush held out at arm's length to measure, one eye closed, the palette on her other thumb, the smile cruel
 - elf-man: feet apart, the lute held at his chest, striking one sharp chord, his lazy smile gone, eyes narrowed to the right
 - elf-woman: feet apart, the silver harp held upright before her with both hands on the strings, a cold sulky glare to the right, the smile gone
-- human-man: feet planted wide, the whip pulled taut between his two fists at chest height, the grin gone, a hard stare to the right under the hat brim
+- human-man: feet planted wide, the whip's lash cracked down beside his boot, the other fist on his hip, the booming grin gone, a hard stare to the right under the hat brim
 - human-woman: feet set apart, the lute gripped upright before her by its neck like a club, a cold, dangerous, glittering smile to the right
 - orc-man: feet apart, the carved lute held down behind his hip, the other hand smoothing his hair back, a cold vain glare to the right
 - orc-woman: feet planted, the mallet thumped slowly into her open palm, the chisel held in her other fist, a flat gruff glare to the right
@@ -4288,14 +4288,14 @@
 
 - catkin-man: feet apart, the fiddle tucked under one arm, the fiddle bow raised in a flourish at head height, a starry-eyed grin
 - catkin-woman: standing with her feet apart, the fiddle and bow in one hand, her other palm held out to the right for payment, a cheeky grin
-- dragonkin-man: a little hop with both knees tucked, one fist pumped at chest height, the hurdy-gurdy bouncing on its strap, beaming
+- dragonkin-man: up on his toes, the hurdy-gurdy on its strap at his hip, one hand cranking a bright flourish, the other arm swept out at shoulder height, a bright open smile
 - dragonkin-woman: standing with her feet apart, the palette on her thumb, signing the air with a flourish of the long brush, chin up
 - elf-man: feet crossed at the ankles, the lute in one hand, touching the brim of his feathered cap with two fingers and a wink
 - elf-woman: standing with one heel forward, the harp at her hip, one gloved hand cupped behind her pointed ear for more applause, a radiant smile
 - human-man: standing with his feet apart, both arms flung wide at shoulder height in a grand 'ta-da', the whip in one hand, a huge booming laugh
 - human-woman: standing with her feet crossed, the lute held at her hip, her other arm flung wide at shoulder height in a diva's farewell, a dazzling smile
 - orc-man: hip cocked and feet crossed, the lute in one hand, blowing a kiss from the fingertips of the other with a wink
-- orc-woman: standing with her feet apart, arms folded with the mallet in one fist and the chisel in the other, a curt grudging nod
+- orc-woman: standing with her feet apart, blowing the marble dust off the chisel's tip, the mallet in her other fist, a gruff squint
 - wolfkin-man: weight on one hip, flipping his long ponytail back with one paw, the ribboned swords crossed in the other, a flirtatious wink
 - wolfkin-woman: standing with her feet apart, the lyre at her hip, pointing to the right while looking away, cheeks bright pink, a huffy glare
 
@@ -4305,7 +4305,7 @@
 - catkin-woman: standing slouched with one boot crossed over the other, the fiddle tucked under one arm, spinning the bow on one fingertip like a baton
 - dragonkin-man: sitting with his legs stretched out, the hurdy-gurdy beside him on its strap, holding one small wildflower up to the light, a soft wondering smile
 - dragonkin-woman: standing with her weight on one hip, the palette hooked on her thumb, dabbing a beauty mark on her cheek with the tip of the long brush, checking it in one small hand mirror
-- elf-man: standing with his feet crossed at the ankles, the lute slung on his back, sniffing one perfumed lace handkerchief with a sly smile
+- elf-man: standing with his ankles crossed, the lute slung on his back, twirling one silk favour ribbon a patron gave him round a finger, a shameless grin
 - elf-woman: sitting with her legs folded to one side, the harp beside her, hugging one big bouquet of red roses, eyes closed in bliss
 - human-man: standing with his feet apart, the whip coiled at his hip, fanning out one handful of show tickets, a booming laugh
 - human-woman: standing with her feet together, the lute slung on her back, dabbing perfume from one small crystal bottle onto her wrist, eyes closed
@@ -4319,15 +4319,15 @@
 - catkin-man: sitting cross-legged, the fiddle in his lap, sipping honey-lemon tea from one small cup to rest his voice (A: a slow sip; B: humming softly, eyes closed)
 - catkin-woman: sitting sideways with her knees together and her legs folded, the fiddle and bow beside her, eating one hot roasted sweet potato (A: blowing on it; B: a hot bite, huffing with her mouth open)
 - dragonkin-man: sitting with one knee up and his arm resting on it, the hurdy-gurdy beside him on its strap, gazing up (A: humming one soft note; B: a long contented sigh)
-- dragonkin-woman: sitting with her legs folded to one side, leaning back on one hand, the long brush and the palette beside her, holding one glass of white wine (A: a sip of the wine; B: a smug, satisfied smile)
+- dragonkin-woman: sitting with her legs folded to one side, leaning back on one hand, the long brush and the palette beside her, holding up her other paint-stained hand to admire it (A: admiring the paint, a vain little smirk; B: a satisfied, spiteful smile)
 - elf-man: sitting with his knees drawn up, the gilded lute hugged against his chest, dozing (A: a soft snore; B: a lazy smile in his sleep)
 - elf-woman: kneeling in seiza with her back straight, the silver harp beside her, hands resting on her thighs, eyes closed (A: a deep breath in, chest rising; B: a long breath out, a soft hum)
-- human-man: sitting on the ground with his legs crossed, the whip coiled beside him, eating one candied apple on a stick (A: a loud crunchy bite; B: chewing, sticky-lipped, beaming)
+- human-man: sitting on the ground with his legs crossed, the whip coiled beside him, leaning back on both hands, belly-laughing at his own joke (A: head back, a booming laugh; B: wiping a tear, still chuckling)
 - human-woman: sitting with her legs stretched out and crossed at the ankle, the lute laid in her lap, fanning herself with the pink feather fan (A: fanning, eyes closed; B: peeking over the fan, a dazzling smile)
 - orc-man: sitting on the ground with his legs folded to one side, the lute in his lap, nibbling one candied fig (A: a dainty bite; B: a satisfied smirk, sucking his fingertip)
-- orc-woman: sitting on a small block of marble with her knees apart, the mallet and chisel beside her, eating crumbly white cheese on one slab of bread (A: a big bite; B: chewing, a gruff squint)
+- orc-woman: sitting on the ground with her knees apart, the mallet and chisel beside her, blowing marble dust off her forearms (A: a big puff, dust clouding; B: a gruff squint, coughing)
 - wolfkin-man: kneeling on his heels, fanning himself with one palm-leaf fan, the ribboned swords laid beside him (A: fanning fast, cheeks puffed; B: fanning slow, eyes closed)
-- wolfkin-woman: sitting with her knees drawn up, the gold lyre beside her, eating one honey cake (A: a big bite; B: cheeks puffed, a flustered glance to the right)
+- wolfkin-woman: sitting with her knees drawn up, the gold lyre beside her, one hand at her throat, silently mouthing the words of a battle song (A: mouthing, eyes closed; B: a flustered glance to the right)
 
 **work**
 
@@ -4363,18 +4363,18 @@
 
 **idle**
 
-- catkin-man: feet apart, the brass hand bell held at his hip in his right paw, the merchant's scales hanging from his left, a cheerful grin to the right
-- catkin-woman: feet together and hip out, the rose-gold abacus held on her left forearm, the rolled contract scroll in her right hand, a sweet smile to the right
-- dragonkin-man: feet apart, the gold balance scale hanging from his left hand at his side, the fat coin purse bouncing in his right palm, a jolly grin to the right
+- catkin-man: up on his toes, the brass hand bell ringing at shoulder height in his right paw, the merchant's scales swinging from his left paw at his hip, calling cheerfully to the right
+- catkin-woman: leaning forward from the waist, feet together, the rose-gold abacus on her left forearm, the rolled contract scroll held by her cheek in her right hand, a doting smile to the right
+- dragonkin-man: leaning back on his heels with his belly forward, the gold balance scale hanging from his left hand, the fat coin purse bounced in his right palm at chest height, a jolly grin right
 - dragonkin-woman: standing with her feet apart, the ledger tucked under her arm on its silver chain, the brass guild seal turning in her other hand at her hip, a lazy half-smile
-- elf-man: feet apart, the curved knife held low in one hand, the heavy coin purse jingling in the other, a sly sidelong grin to the right
-- elf-woman: standing with her feet apart, the ledger held open on one palm at chest height, the ringed fingers of her other hand resting on the abacus at her sash, a smooth knowing smile to the right
+- elf-man: a swagger with his weight rolled onto his back foot, the curved knife held low in his right hand, the coin purse tossed and caught at chest height in his left, a sly grin right
+- elf-woman: perfectly still, feet together, back straight, the ledger held closed at her hip in her right hand, ringed fingers resting on the abacus at her sash, a knowing smile to the right
 - human-man: standing with his feet together, the gold-cornered ledger tucked under his left arm, his hands folded at his waist, a smooth smile to the right
 - human-woman: standing with her heels together, the gold-clasped ledger held against her chest in one arm, the heavy coin purse hanging from her other hand, a sweet smile to the right
 - orc-man: feet planted wide, arms folded over his chest, the tally stick in one fist, the heavy coin purse hanging from his sash, a flat stare to the right
 - orc-woman: standing with her weight on one hip, the dagger held loosely point-down in one hand, the ledger tucked under her other arm, a sly charming smile to the right
 - wolfkin-man: feet apart, the bridle's reins draped over one shoulder with the silver bit at his chest, the ledger held in his paw at his hip, a warm winning smile to the right
-- wolfkin-woman: standing with her feet apart, the brass coin scale dangling from one hand, the sack of bargains on her hip in the other arm, a chatty grin to the right
+- wolfkin-woman: leaning in from the waist, one foot forward, the brass coin scale swinging from her right hand, the sack of bargains on her left hip, a chatty grin to the right
 
 **attack**
 
@@ -4418,7 +4418,7 @@
 - human-woman: standing with her heels together, a sweet polite curtsy, the ledger hugged to her chest, the coin purse at her wrist, her eyes cold
 - orc-man: feet apart, arms folded, eyes closed, one slow smug nod, the tally stick in one fist, the coin purse at his sash
 - orc-woman: standing with her feet apart, the ledger under her arm, kissing her fingertips and pressing them to the dagger's flat, a sly smile
-- wolfkin-man: feet apart, a courteous bow with one paw swept out low, the ledger under his other arm, the bridle hanging from his wrist, a winning smile
+- wolfkin-man: standing with his feet apart, the ledger under one arm, the bridle hanging from his wrist, checking the gold pocket watch on his watch chain, a warm winning smile
 - wolfkin-woman: standing with her feet apart, hugging the bulging sack of bargains, a triumphant laugh, the brass coin scale swinging from her wrist
 
 **leisure**
@@ -4430,26 +4430,26 @@
 - elf-man: standing with his weight on one hip, the curved knife and the coin purse at his sash, sniffing one pinch of saffron from his fingertips, eyes closed in bliss
 - elf-woman: sitting cross-legged, the ledger and abacus laid beside her, smoking one long-stemmed pipe, a slow smoke ring drifting up
 - human-man: sitting on his heels, the ledger in his lap, setting two small carved wooden figurines, a bride and a groom, side by side on his palm, smiling
-- human-woman: sitting on her heels, the ledger and coin purse beside her, practising a sweet smile in one small hand mirror
-- orc-man: sitting cross-legged, the tally stick across his knee, the coin purse beside him, turning one carved chess piece in his fingers, chin on his other fist
+- human-woman: sitting on her heels, the ledger and the coin purse beside her, tearing one debtor's note into tiny pieces with a sweet smile, letting them flutter down
+- orc-man: squatting on his heels, the coin purse beside him, turning the tally stick slowly in his fingers and counting its notches with his thumb, stone-faced, eyes faintly amused
 - orc-woman: standing with her feet crossed at the ankle, the dagger in her boot, reading one coded letter by the light of one small candle in her other hand, a sly smile
 - wolfkin-man: standing with his feet apart, riffling one deck of cards from paw to paw at chest height, a sly grin, the ledger under his arm, the bridle hanging from his belt
 - wolfkin-woman: standing with her feet apart, the sack of bargains at her feet and the scale at her hip, sniffing one ripe melon from her bargains, delighted
 
 **rest**
 
-- catkin-man: sitting with his legs stretched out wide, the hand bell and the scales beside him, munching one big pretzel (A: a big bite of the pretzel; B: chewing, waving the pretzel cheerfully)
-- catkin-woman: sitting on her heels, the abacus and the scroll beside her, eating one chocolate truffle (A: a small bite; B: a sweet hum, one eye closed)
-- dragonkin-man: sitting with his legs folded, eating one fat sausage, the balance scale beside him, the purse at his belt (A: a big bite; B: chewing with a jolly grin, eyes closed)
-- dragonkin-woman: kneeling on her heels, the ledger in her lap, the seal beside it, holding one glass of iced lemon tea (A: a slow sip; B: the glass lowered, eyes half-closed)
-- elf-man: sitting with one knee up and his forearm on it, the curved knife and the coin purse at his sash, sipping one small glass of mint tea (A: a slow sip; B: a sly, contented sigh)
-- elf-woman: sitting cross-legged on the ground, the ledger and abacus beside her, peeling one orange in one long spiral (A: the peel spiralling down; B: one segment at her lips, a knowing smile)
-- human-man: sitting with his legs folded to one side, the ledger in his lap, eating sugared almonds from one small silk pouch (A: an almond popped in; B: crunching, a thin smile)
-- human-woman: sitting on the ground with her legs folded to one side, the coin purse beside her, fanning herself with the gold-clasped ledger (A: fanning briskly; B: fanning slowly, eyes closed, a sweet sigh)
+- catkin-man: sitting with his legs stretched out wide, the hand bell and the scales beside him, one paw on his throat, resting his hoarse voice (A: mouth clamped shut, cheeks puffed, trying to stay quiet; B: a tiny croak, a sheepish grin)
+- catkin-woman: sitting on her heels, the abacus and the scroll beside her, fanning her pink cheeks with one open hand after a long haggle (A: fanning fast, eyes closed; B: fanning slow, a sweet scheming smile)
+- dragonkin-man: sitting with his legs folded, the balance scale beside him and the purse at his belt, leaning back with his hands laced over his round belly, nodding off (A: chin dropping, eyes shut, a jolly smile; B: a jolly little snort, eyes popping open)
+- dragonkin-woman: kneeling on her heels, the ledger in her lap and the seal beside it, perfectly still, her tail curled round her like a dragon round a hoard (A: eyes half-closed, unmoving; B: the tail tip tapping once, a slow smile)
+- elf-man: sitting with one knee up and his forearm on it, the curved knife and the coin purse at his sash, eyes half-closed, idly jingling the purse (A: a soft jingle, a sly smile; B: a long contented sigh)
+- elf-woman: sitting sideways with her legs folded, the ledger and abacus beside her, one hand idly toying with her heavy gold collar necklace, eyes half-lidded (A: fingers on the necklace, unreadable; B: a slow knowing smile)
+- human-man: sitting with his legs folded to one side, the ledger in his lap, eyes closed, tapping his chin with one finger, matching names in his head (A: a finger on his chin; B: a slow pleased smile)
+- human-woman: standing with her heels together, the coin purse at her wrist and the ledger under her arm, eyes closed, a sweet smile held in place while one foot taps (A: the sweet smile, the foot tapping; B: the smile slipping into a cold glare)
 - orc-man: sitting cross-legged, the tally stick and the coin purse in his lap, cracking one walnut in his fist (A: squeezing the walnut, face flat; B: the shell cracked open, eating the nut, still flat-faced)
-- orc-woman: sitting on a small crate with her legs crossed at the knee, the dagger in her boot, one small glass of brandy in her hand (A: a slow sip; B: swirling the glass, a charming smile)
-- wolfkin-man: sitting with his legs stretched out and crossed at the ankle, leaning back on one paw, biting into one juicy pear, the ledger and bridle beside him (A: a juicy bite; B: wiping his chin, a contented smile)
-- wolfkin-woman: sitting on the bulging sack of bargains with her legs crossed at the knee, the coin scale in her lap, gulping water from one clay jug (A: a big gulp; B: a gasp, already mid-sentence again)
+- orc-woman: sitting on the ground with her legs crossed at the knee, the dagger in her boot, one small glass of brandy in her hand (A: a slow sip; B: swirling the glass, a charming smile)
+- wolfkin-man: sitting with one knee up, the ledger and the bridle beside him, checking the gold watch on his chain (A: the watch flipped open, one brow raised; B: snapped shut, a charming smile)
+- wolfkin-woman: sitting on the bulging sack of bargains with her legs crossed at the knee, the coin scale in her lap, counting off the day's bargains on her fingers (A: a finger counted off, chattering; B: a delighted gasp)
 
 **work**
 
@@ -4485,18 +4485,18 @@
 
 **idle**
 
-- catkin-man: feet planted apart, the broad longsword held upright at his right side by the grip, the left fist balled forward, impatient, a fanged grin to the right
+- catkin-man: leaning forward on his front foot, impatient, the broad longsword angled low ahead in his right paw, point near the ground, the left fist clenched, a fanged grin to the right
 - catkin-woman: feet apart, the war banner held angled forward in both fists at her hip like a lance at rest, its flag hanging, a stern glare to the right
 - dragonkin-man: feet planted apart, the broadsword held point-down at his right side by the hilt, the spyglass on its baldric, his left hand behind his back, a grim stare right
 - dragonkin-woman: standing tall with her feet apart and her weight on one hip, the riding crop held in one gloved hand against her thigh, the other hand on the sheathed sabre's hilt, cheeks flushed pink, a heated smirk to the right
 - elf-man: feet apart, the furled banner held upright in one hand with its top level with his head, the commander's baton held at his chest in the other, an imperious look to the right
-- elf-woman: standing with her feet apart, the war banner's pole held upright at her side in one gloved hand, its butt beside her boot and the flag hanging, the horn at her hip, a proud smile to the right
+- elf-woman: striding, left foot forward, the war banner's pole held upright at arm's length forward in her right hand, butt by her front boot, the horn at her hip, a proud smile to the right
 - human-man: feet apart, the banner pole held angled forward in his right fist with its steel tip leaning ahead, the rolled map tucked under his left arm, a jovial grin to the right
 - human-woman: standing straight with her heels together, tapping the officer's baton against her palm at chest height, the sabre sheathed at her hip, a stern stare to the right
 - orc-man: feet planted wide, the war banner's iron pole upright in one fist with its butt by his boot, the tankard in the other hand at his hip, a warm laugh to the right
-- orc-woman: standing with her feet apart, the shoulder-high banner pole held upright in one hand with its banner furled close round it, the war horn at her hip, a solemn gaze to the right
+- orc-woman: feet together, head bowed slightly, the shoulder-high banner pole held upright before her in her right hand, its banner furled, the war horn at her hip, a solemn gaze right
 - wolfkin-man: feet apart, facing right, the banner pole planted upright beside his right boot in his right gauntlet, the left gauntlet on the sheathed longsword's hilt at his hip, grave
-- wolfkin-woman: standing with her feet apart, the banner pole held upright before her in both hands and hugged close, the sabre at her hip, a determined frown to the right
+- wolfkin-woman: knees locked, shoulders tense, the banner pole upright beside her in her right hand, butt by her boot, the left hand gripping the sabre hilt at her hip, a determined frown right
 
 **attack**
 
@@ -4522,7 +4522,7 @@
 - elf-man: feet planted, the commander's baton pointed straight to the right at arm's length, the furled banner upright in his other hand, an imperious glare
 - elf-woman: feet planted apart, the banner pole held upright before her in both hands with the flag beside her face, chin raised, a hard commanding stare to the right
 - human-man: feet apart, the banner planted upright in one fist, the rolled map crushed in his other fist at his side, the jovial grin gone, jaw set, a hard stare to the right
-- human-woman: feet apart, ramrod straight, the sabre drawn and held upright before her face in a salute, the officer's baton tucked under her arm, jaw set, eyes to the right
+- human-woman: heels together, back straight, the officer's baton held behind her back in both hands, chin up, the sabre at her hip, one brow raised, a stern flat stare
 - orc-man: feet planted, one fist on the upright war banner's pole, the tankard hooked on his sash, his other arm pointing right, the laugh gone, a hard look
 - orc-woman: feet planted wide, the war horn lifted to her lips in one hand, ready to sound, the banner pole upright in the other, a steady solemn gaze to the right
 - wolfkin-man: feet apart, one gauntlet finger raised to his muzzle for silence, the banner pole in his other gauntlet, the longsword sheathed at his hip, a grave stare to the right
@@ -4535,13 +4535,13 @@
 - dragonkin-man: feet apart, the broadsword point-down by his boot, two fingers touched to the tricorne's brim, a curt nod, the spyglass on its baldric
 - dragonkin-woman: standing with her feet apart and one boot forward, the riding crop tapped against her flushed cheek, laughing, the sabre sheathed at her hip
 - elf-man: feet apart, the furled banner upright in one hand and the baton tucked under that arm, a slow approving nod to the right, a rare warm smile
-- elf-woman: standing with her feet apart, the banner planted upright beside her, one gloved hand on her hip, the other dusting off her shoulder, a pampered proud smile
+- elf-woman: standing with her feet apart, the war banner upright in one gloved hand, the horn lifted to her lips in the other, sounding one proud victory call, cheeks puffed
 - human-man: standing with his feet wide, the banner planted upright beside him, both fists on his hips, his head thrown back in a roaring laugh
 - human-woman: standing at attention with her heels together, a crisp salute with the officer's baton touched to her brow, the sabre sheathed at her hip
 - orc-man: feet apart, the war banner upright in one fist, the tankard raised to head height in a booming toast, foam slopping
-- orc-woman: standing with her feet apart, the banner pole planted upright beside her, the war horn at her hip, a fist pressed over her heart, a faint proud smile
-- wolfkin-man: feet apart, the banner upright in one gauntlet, sliding the longsword back into its sheath at his hip with the other, a small grave nod
-- wolfkin-woman: standing with her feet apart, the banner planted upright beside her, hugging the map case to her chest with a relieved sigh, the sabre at her hip
+- orc-woman: feet apart, the banner pole upright in one hand, running her thumb down the carved names, eyes lowered, a faint proud smile, the war horn at her hip
+- wolfkin-man: feet apart, the banner pole planted upright beside him in one gauntlet, the other gauntlet raised palm-out at shoulder height to quiet the cheering, the longsword at his hip, a rare small smile
+- wolfkin-woman: up on her toes, the banner pole waved in a small proud circle so the gold wolf ripples, the sabre at her hip, a shaky giddy grin
 
 **leisure**
 
@@ -4556,22 +4556,22 @@
 - orc-man: standing with his feet apart, the war banner upright beside him, the tankard hooked on his sash, polishing one small trophy cup on his coat sleeve, a fond smile
 - orc-woman: kneeling on her heels, the banner pole leaning upright against her, the war horn at her hip, carving one new name into the pole with a small knife, solemn
 - wolfkin-man: sitting with one knee up, the banner leaning upright beside him, the longsword at his hip, playing a slow tune on one small tin whistle, eyes closed
-- wolfkin-woman: standing with her feet together, the banner leaning upright against her shoulder and the sabre at her hip, rehearsing a speech from one small note card, lips moving, ears twitching
+- wolfkin-woman: standing with her feet together, the banner leaning upright against her shoulder and the sabre at her hip, practising a crisp salute at her brow, checking her elbow, ears twitching anxiously
 
 **rest**
 
 - catkin-man: sitting on the ground with one knee up, the longsword planted upright beside him with one arm hooked over its crossguard, catching his breath (A: the head tipped back, panting; B: a big grin, wiping his brow)
 - catkin-woman: kneeling on her heels, the war banner leaning upright against her shoulder, sucking on one honey lozenge for her hoarse throat (A: a hand at her throat; B: a quiet, hoarse sigh)
-- dragonkin-man: sitting on one small folding camp stool, eating a red apple, the broadsword leaning upright beside him, the spyglass on its baldric (A: a calm, crunchy bite; B: chewing slowly, gazing right, unbothered)
+- dragonkin-man: sitting on one small folding camp stool, boots planted apart, the broadsword leaning upright beside him, the spyglass on its baldric, arms folded, the tricorne tipped low, dozing (A: the tricorne low, perfectly still; B: one eye glinting under the brim)
 - dragonkin-woman: sitting on the ground with her legs folded to one side, the sabre at her hip, the riding crop laid across her lap, fanning her flushed face with one gloved hand (A: fanning herself, eyes closed, breathless; B: the hand lowered to her lap, a satisfied sigh, her cheeks still pink)
 - elf-man: sitting with his legs stretched out and crossed at the ankle, leaning back on both hands, the furled banner and the baton beside him (A: the head tilted to one side, a stretch of the neck; B: the head rolled back, a deep breath)
-- elf-woman: sitting with her legs folded to one side, the banner upright beside her and the horn at her hip, nibbling one tiny iced cake from her gloved fingertips (A: a dainty bite; B: dabbing her lips, a pampered sigh)
+- elf-woman: sitting with her legs folded to one side, the banner upright beside her and the horn at her hip, one gloved hand held out before her, inspecting her fingertips (A: pouting at a speck on the glove; B: a pampered sigh)
 - human-man: sitting on the ground with one knee up, the banner leaning upright against his shoulder, rubbing an old wound on that knee (A: pressing the knee, wincing; B: rubbing it, a relieved grunt)
 - human-woman: sitting on the ground with her knees drawn up together, the sabre at her hip, the officer's baton across her knees, rubbing her temples with her fingertips (A: fingertips circling her temples, eyes shut; B: a long-suffering sigh)
 - orc-man: sitting leaned back on one hand, his legs stretched out wide, taking a long drink from the tankard, the war banner leaning upright against his shoulder (A: the tankard tipped up, drinking; B: the tankard lowered, foam in his beard, a hearty sigh)
-- orc-woman: standing with her feet apart, leaning both forearms on the upright banner pole, the war horn at her hip, eyes closed (A: a deep breath in; B: the shoulders lowered, a quiet sigh)
+- orc-woman: kneeling on one knee, the banner pole leaning upright against her shoulder, the war horn at her hip, one hand on the carved names, head bowed (A: head bowed, eyes closed; B: a quiet breath, fingers tracing a name)
 - wolfkin-man: standing with one shoulder leaned on the upright banner pole, his boots crossed at the ankle, sipping black coffee from one tin cup, the longsword at his hip (A: a slow sip, eyes closed; B: the cup lowered, a quiet breath)
-- wolfkin-woman: sitting with her legs stretched out and crossed at the ankle, the banner leaning upright beside her, the sabre at her hip, eating from one tin bowl of plain porridge (A: a spoonful to her mouth; B: a content smile, ears relaxed)
+- wolfkin-woman: sitting with her legs stretched out and crossed at the ankle, the banner leaning upright beside her, the sabre at her hip, one hand pressed over her racing heart (A: a slow calming breath, eyes shut; B: a brave little nod)
 
 **work**
 
@@ -4603,21 +4603,21 @@
 - orc-man: standing with his feet planted wide, the chain wrapped round one gauntleted fist and pulled taut across his chest, the spiked iron club resting head-down on the ground under his other hand, a deadpan, menacing stare at the viewer
 - orc-woman: looming tall and bent forward a little from the hips, the spiked flail hanging from one fist with its ball by her boot, the other hand holding out one wrapped sweet toward the viewer, a heavy-lidded stare
 - wolfkin-man: looming with one boot planted forward, the spiked iron club raised upright beside his head in one paw, the other fist thumping his war-painted chest, the cloak flaring, a fanged roar at the viewer
-- wolfkin-woman: standing square with her feet planted apart, arms folded under her bust, the long iron chain wrapped round one forearm and swinging down to her boots, a cold stone-faced stare at the viewer
+- wolfkin-woman: standing square on planted iron-toed boots, the long iron chain pulled taut between both iron-studded fists at chest height with a clink, a cold stone-faced stare at the viewer
 
 **idle**
 
-- catkin-man: feet apart, the spiked cudgel hanging from his right fist by his thigh, the left thumb hooked in his belt beside the chained ledger, a cold flat stare to the right
-- catkin-woman: feet together and hip out, the barbed whip coiled in her right hand at her thigh, the black ledger tucked under her left arm, a sweet smile to the right
+- catkin-man: side-on to the right, boots a stride apart, shoulders squared, the spiked cudgel held upright in his right fist before his chest, the left paw on the chained ledger, a cold stare
+- catkin-woman: a slow prowl caught mid-step toward the right, one foot in front of the other, the barbed whip coiled in her right hand at her thigh, the black ledger under her left arm
 - dragonkin-man: feet apart, the spiked chain wrapped round his right fist with its end dangling to his knee, his left gloved hand adjusting the cravat pin, a polite smile to the right
 - dragonkin-woman: standing with her feet planted apart, the chain wrapped round her right fist and the cargo hook hanging by her knee, her left thumb in a belt, a deadpan stare to the right
 - elf-man: feet planted wide, the huge flanged mace held head-down at his side in one gauntlet, its head resting beside his boot, a grim stare to the right
 - elf-woman: standing with her feet wide apart, the spiked flail's ball swinging in small lazy loops by her knee, the other fist on her hip, a sneer to the right
-- human-man: feet apart, the heavy iron chain hanging from his right fist to the ground by his boot, the brass-knuckled left fist loose at his side, a calm stare to the right
+- human-man: very still with his heels together, shoulders relaxed, the iron chain hanging from his right fist to the ground by his boot, the brass-knuckled left hand open, a calm stare right
 - human-woman: standing with her feet planted wide, the spiked chain slung round the back of her neck with an end gripped in each fist at chest height, a sneer to the right
 - orc-man: feet planted wide, the spiked club hanging head-down from one fist, the chain wrapped round the other forearm, a deadpan stare to the right
 - orc-woman: standing heavy with her feet apart, the flail's handle in one fist with the spiked ball hanging by her boot, the sweets pouch on her belt, a looming stare to the right
-- wolfkin-man: feet apart, facing right, the spiked iron club hanging head-down from his right paw, swinging lightly by his knee, the left fist clenched, a menacing glare
+- wolfkin-man: a slow menacing lean forward, head low, shoulders hunched, the spiked club hanging head-down from his right paw by his knee, the left fist clenched, a glare to the right
 - wolfkin-woman: standing with her feet planted apart, one iron-studded fist wrapped in the long iron chain at her hip, the slack swinging by her knee, a cold stare to the right
 
 **attack**
@@ -4638,14 +4638,14 @@
 **serious**
 
 - catkin-man: feet planted wide, the spiked cudgel held head-up before his chest, slowly slapping its haft into his gloved palm, a cold flat stare to the right
-- catkin-woman: feet apart, the barbed whip pulled taut between both gloved hands at chest height, the black ledger at her hip, the smile gone, cold eyes to the right
+- catkin-woman: feet together and hip out, the black ledger open on one palm, tapping the coiled barbed whip's handle on its page, a slow sweet smile under cold half-closed eyes to the right
 - dragonkin-man: feet planted, slowly winding the spiked chain tighter round his fist at chest height, a polite, apologetic smile, cold eyes right
 - dragonkin-woman: standing with her feet planted apart, arms folded under her bust, the cargo hook dangling from one fist on its chain, a dead stare to the right
 - elf-man: feet planted wide, the mace raised beside his head in one gauntlet, the other gauntlet clenched, a grim heavy stare to the right
 - elf-woman: feet planted wide, the flail's chain wrapped once round her fist, the spiked ball swinging slowly by her knee, a dead-eyed stare to the right
 - human-man: feet planted wide, the iron chain wrapped taut between his two fists at chest height, a calm, cold stare to the right
 - human-woman: feet planted wide, leaning forward, the spiked chain dangling and swinging from one fist, the other hand beckoning with two fingers, a menacing glare to the right
-- orc-man: feet planted wide, the spiked club planted head-down before him under both gauntlets stacked on its handle end, the chain wrapped round one forearm, a deadpan stare to the right
+- orc-man: feet planted wide, rolling his neck, the spiked club gripped short and held up beside his jaw, the chain round his forearm, a deadpan menacing stare right
 - orc-woman: feet planted wide, the spiked ball of the flail cradled in one palm and its handle in the other, the heavy lids lowered, staring right
 - wolfkin-man: feet apart, leaning forward, the spiked iron club's head resting on his open paw in front of his chest, chin down, fangs bared, an unblinking stare to the right
 - wolfkin-woman: feet planted apart, standing perfectly straight, both hands clasped behind her back with the long iron chain wound round one fist, a cold stare to the right
@@ -4658,7 +4658,7 @@
 - dragonkin-woman: standing with her feet planted, snapping the chain taut between both fists with a clank, the cargo hook hanging from it, deadpan
 - elf-man: feet apart, the mace lowered head-down beside his boot, letting out one slow breath through his nose, eyes closed, unmoved
 - elf-woman: standing with her feet apart, the flail hanging from her belt's cudgel loop, cracking her knuckles in front of her chest, laughing
-- human-man: standing with his feet apart, the iron chain looped round one forearm, a small polite bow with one hand on his chest, a calm quiet look
+- human-man: standing with his feet apart, unwinding the iron chain from his fist and letting it slide coil by coil to the ground by his boots, a calm, quiet sigh
 - human-woman: standing with her feet apart, the spiked chain looped round her forearm, pressing an oxblood kiss onto one paper receipt held at her lips, a cocky wink
 - orc-man: feet apart, the club head-down by his boot, the chain on his forearm, one fist pressed to his iron gorget in a short oath, eyes closed, deadpan
 - orc-woman: standing with her feet apart, the flail hanging at her side, popping one sweet from the pouch into her mouth, a tiny pleased smile
@@ -4676,7 +4676,7 @@
 - human-man: kneeling on one knee, the iron chain coiled beside him, trimming one red rose with tiny clippers, a gentle smile
 - human-woman: standing with her weight on one hip, the spiked chain looped round her forearm, one thin cigar at her lips, a smoke ring drifting away
 - orc-man: sitting on his heels, the spiked club laid beside him with the chain coiled on it, playing cat's cradle with one loop of string, deadpan
-- orc-woman: kneeling on her heels, the flail laid beside her, wrapping sweets in little twists of paper one by one, a soft smile
+- orc-woman: sitting with her legs folded to one side, the flail laid beside her, wrapping sweets in little twists of paper one by one, a soft smile
 - wolfkin-man: kneeling on his heels, pulling the petals one by one from a single daisy, a soft blush, the spiked club laid on the ground beside him
 - wolfkin-woman: standing with her feet apart, the iron chain hanging from her fist, popping one sugar candy into her mouth, still stone-faced
 
@@ -4685,8 +4685,8 @@
 - catkin-man: sitting on his heels with his knees apart, the spiked cudgel laid beside him, sipping from one small cup of sake (A: a small sip; B: a thin, satisfied exhale, eyes half-shut)
 - catkin-woman: sitting on the ground with one leg crossed over the other knee, the barbed whip coiled and the black ledger beside her, sipping black coffee from one small cup (A: a slow sip; B: the cup lowered, a sweet smile)
 - dragonkin-man: sitting cross-legged, kneading his own shoulder with one gloved hand, the spiked chain wrapped round the other fist (A: pressing in, wincing politely; B: rolling the shoulder, relieved)
-- dragonkin-woman: sitting on the ground with her legs stretched out, back straight, the cargo hook laid beside her, holding one paper cone of fried fish (A: a bite of fish; B: chewing, deadpan)
-- elf-man: sitting cross-legged, the mace laid on the ground beside him, eating rice from one small bowl with chopsticks (A: a mouthful raised; B: chewing slowly, eyes closed)
+- dragonkin-woman: sitting on the ground with her legs stretched out and her back straight, the cargo hook laid beside her, cracking her knuckles one by one (A: knuckles cracking, deadpan; B: shaking the hand out, a flat sigh)
+- elf-man: sitting on the ground with one knee up, the mace leaning upright against that knee, head bowed, eyes closed (A: head bowed, still; B: a slow heavy breath out)
 - elf-woman: sitting with one knee up and her forearm draped over it, the flail lying beside her boot, taking a swig from one small dented rum flask (A: the flask tipped up; B: wiping her mouth with the back of her wrist, a grin)
 - human-man: sitting with his legs stretched out, leaning back on both hands, the iron chain coiled beside him, his face tipped up (A: eyes closed, a slow breath; B: a quiet smile)
 - human-woman: sitting on the ground with her knees wide, forearms on them, the spiked chain coiled at her boots, cracking her neck (A: the head tilted to one side, a crack; B: the head tilted the other way, a satisfied sigh)
@@ -4714,10 +4714,10 @@
 
 **splash**
 
-- catkin-man: standing straight with his heels together, the heavy brass-bound tome open on one forearm, the quill aimed at the viewer like a rapier, a stern, disapproving frown over his spectacles
-- catkin-woman: heels together, the heavy tome floating open before her with its pages flipping, the brass candle holder beside her face, pushing up her glasses with one finger, a cool look cracking into a flush at the viewer
+- catkin-man: standing straight with his heels together, the heavy brass-bound tome open on one forearm, the quill raised to the side like a rapier en garde, a stern, disapproving frown at the viewer over his spectacles
+- catkin-woman: standing side-on with her ankles crossed, the heavy tome held up open before her face so only her eyes and spectacles show over it, the brass candle holder at her hip, a flustered flush at the viewer
 - dragonkin-man: feet apart, the long brass dividers held up at arm's length as if measuring the viewer like a map, one eye squinting, the brass-bound map case tucked under his other arm, a stern frown
-- dragonkin-woman: sitting sideways on the stack of tomes, legs crossed at the knee, one tome open on her lap, peering over her glasses at the viewer with a lazy amused smile, her tail curled round the stack
+- dragonkin-woman: floating upright a hand's width off the ground, ankles crossed, the stack of tomes drifting round her in a slow ring, one tome open on her palm, a lazy amused smile at the viewer over her glasses
 - elf-man: sitting cross-legged and floating a hand's width off the ground, the star chart unrolled across his lap with glowing constellations rising off it, the brass astrolabe turning in his raised hand, a wry skeptical smirk at the viewer
 - elf-woman: feet crossed, an armful of scrolls hugged to her chest, the quill raised in her other hand, one scroll unrolling down to her boots, peering over her glasses at the viewer with a deadpan unimpressed look
 - human-man: planted on wide feet, the huge iron-bound tome held open in both hands, its chain swinging, reading aloud like thunder with his mouth wide, the pages flapping, his eyes lifted to the viewer
@@ -4725,11 +4725,11 @@
 - orc-man: feet apart mid-lecture, the staff of knotted memory cords held upright in one hand with its cords floating and glowing, the other hand raised with one finger up, a pedantic frown at the viewer over his spectacles
 - orc-woman: arms flung wide as she floats on her toes a hand's width off the ground, the crystal-tipped pointer glittering in one hand, the star chart streaming from the other, a smug superior smirk at the viewer
 - wolfkin-man: hurrying sideways across the panel in mid-stride, the rolled map held open in both paws in front of him with brass dividers pinched in one, the scroll case slung at his hip, an earnest look at the viewer
-- wolfkin-woman: feet crossed, the sealed letter pressed to her lips in a hush, the ring of iron archive keys hanging from her other hand, looking at the viewer over the top of her glasses with a composed smile
+- wolfkin-woman: standing primly with her heels together, waving the sealed letter teasingly between two fingers at shoulder height, the ring of iron archive keys hooked on her other hand, a cool look at the viewer over her glasses
 
 **idle**
 
-- catkin-man: feet apart, the heavy tome tucked under his left arm, the quill raised like a pointer at chest height in his right paw, a stern frown to the right
+- catkin-man: stiff with his heels together and chin raised, the heavy tome clasped under his left arm, the quill wagging at chest height in his right paw, a stern frown to the right
 - catkin-woman: feet together, the heavy tome hugged to her chest in her left arm, the candle in its brass holder held at her side in her right hand, a cool look to the right
 - dragonkin-man: feet apart, the brass-bound map case tucked under his left arm, the long brass dividers held point-down in his right hand like a cane, a disapproving frown to the right
 - dragonkin-woman: standing with her feet apart, three tomes stacked on her left forearm, her right hand pushing up her glasses, an amused look to the right
@@ -4739,7 +4739,7 @@
 - human-woman: standing with her feet apart, the armful of books balanced on one hip, the quill tucked behind her ear, the other hand nudging her glasses up, cheeks flushed, a flustered look to the right
 - orc-man: feet apart, leaning on the knotted cord staff planted upright beside him, the other hand behind his back, a grumpy frown to the right
 - orc-woman: standing with her feet crossed at the ankle, the crystal-tipped pointer held upright like a wand in one hand, the rolled star chart under her arm, a smug smirk to the right
-- wolfkin-man: feet apart, facing right, the leather scroll case hugged under his left arm, the rolled map held in his right paw like a baton, an earnest determined look
+- wolfkin-man: up on his toes, leaning forward eagerly, the scroll case under his left arm, the rolled map held up like a pointer at shoulder height in his right paw, an earnest look right
 - wolfkin-woman: standing with her feet together, the ring of iron archive keys hanging from one hand at her hip, the sealed letter held between two fingers of the other at her chest, a cool look to the right
 
 **attack**
@@ -4766,7 +4766,7 @@
 - elf-man: feet apart, the brass astrolabe raised to one eye, sighting along it to the right, the star chart under his arm, the smirk gone
 - elf-woman: feet apart, the scrolls tucked under one arm, the quill pointed to the right like a blade, glaring over her glasses
 - human-man: feet planted wide, the iron-bound tome held open before him in both hands like a shield, its glowing pages facing right, a thunderous frown
-- human-woman: feet planted apart, two books clutched to her chest, the quill raised like a dagger, glaring over her glasses, cheeks flushed
+- human-woman: feet apart, one heavy book raised beside her head ready to throw, the rest hugged to her hip, the quill behind her ear, a flustered glare over her glasses, flushed
 - orc-man: feet apart, pushing his spectacles up his nose with one finger, the staff gripped upright in the other hand, a hard glare to the right
 - orc-woman: feet apart, the star chart unrolled in one hand, the crystal-tipped pointer tapping one star on it, her eyes narrowed and gleaming, whispering a prophecy
 - wolfkin-man: feet planted, the leather scroll case gripped in both paws like a club before him, the rolled map under his arm, brows knit, utterly focused to the right
@@ -4775,7 +4775,7 @@
 **victory**
 
 - catkin-man: feet apart, snapping the heavy tome shut in one paw, pushing up his spectacles with a claw of the other, a smug look
-- catkin-woman: standing with her feet together, the heavy tome hugged to her chest, the candle in her other hand, a tiny bow, a faint flush
+- catkin-woman: feet together, the candle in its brass holder at her feet, the heavy tome open on her forearm, jotting a tiny margin note, a smug little flush
 - dragonkin-man: feet together, snapping the brass dividers shut with a click, the map case under his arm, a pompous, satisfied sniff with his snout raised
 - dragonkin-woman: standing with her feet together, the tomes on her forearm, one hand on her cheek, a teasing 'ara ara' laugh
 - elf-man: feet apart, one hand cupped to his mouth, shouting a correction to the right, the rolled star chart and the astrolabe in the other hand, a wry smirk
@@ -4793,14 +4793,14 @@
 - catkin-woman: standing with her feet together, the heavy tome under her arm and the candle at her feet, reading one tiny romance novel held close to her face, blushing
 - dragonkin-man: sitting on his heels, sharpening a pencil to a perfect point with a small knife and inspecting it, the map case beside him, the dividers in a coat pocket
 - dragonkin-woman: standing with her weight on one hip, the stack of tomes at her feet, holding one magnifying glass over the page of one open tome, an amused smile
-- elf-man: standing with his feet apart, the astrolabe and the star chart tucked under one arm, scribbling a correction in the margin of one small bard's songbook, scoffing
+- elf-man: sitting on his heels, the astrolabe and the star chart laid beside him, laying out a little battle in pebbles on the ground, jabbing a finger where the bards got it wrong
 - elf-woman: kneeling in seiza on her heels, the scrolls stacked by her knee, scribbling feverishly in one small notebook with the quill, cheeks flushed red, glancing sideways
 - human-man: sitting on his heels, the iron-bound tome beside him, his nose buried in one small old book, sniffing its pages, eyes closed in bliss
 - human-woman: sitting on the ground with her legs folded to one side, books stacked beside her, the quill behind her ear, playing out a famous siege with one small toy catapult, cheeks flushed with excitement
 - orc-man: sitting on his heels, the staff laid beside him, counting one long string of lineage beads through his fingers, his lips moving
 - orc-woman: standing with her weight on one hip, the pointer tucked under her arm, spinning one small brass orrery on her palm, eyes sparkling
-- wolfkin-man: standing with his feet apart, playing one small clay ocarina at his muzzle, eyes closed, the scroll case at his hip and the map under his arm
-- wolfkin-woman: sitting with her legs crossed at the knee, the keys at her hip and the letter in her belt, reading one small locked diary picked open, one eyebrow raised in amusement
+- wolfkin-man: sitting on his heels, the scroll case and the map beside him, quizzing himself from one small stack of note cards held up at eye level, brows knit, ears flat
+- wolfkin-woman: sitting with her legs crossed at the knee, the keys at her hip and the letter in her belt, twirling the ring of iron archive keys round one finger, a composed knowing smile
 
 **rest**
 
@@ -4809,13 +4809,13 @@
 - dragonkin-man: sitting primly on the map case stood on its end, knees together and boots side by side, fanning himself with one folded map, the dividers in a coat pocket (A: fanning fast, cheeks puffed; B: fanning slowly, eyes closed)
 - dragonkin-woman: sitting on the stack of tomes, legs crossed at the ankle, holding one cup of jasmine tea (A: a slow sip, the glasses fogging; B: the cup lowered, an amused sigh)
 - elf-man: sitting with his legs stretched out and crossed at the ankles, the star chart and the astrolabe laid beside him, eating sunflower seeds from one small paper twist (A: cracking a seed; B: flicking the shell away with a wry look)
-- elf-woman: sitting with her legs stretched out in front of her, the scrolls piled in her lap, eating one crisp green pear (A: a small crisp bite; B: chewing, eyes drifting to a scroll)
-- human-man: sitting on the ground with one knee up, the iron-bound tome propped open against it, nibbling one shortbread biscuit (A: a small careful bite; B: brushing crumbs off the page)
+- elf-woman: sitting with her legs stretched out, the scrolls piled in her lap, the quill's feather pressed to her lips, gazing dreamily into space (A: quill at her lips, dreamy, a flush rising; B: a flustered shake of the head)
+- human-man: sitting on the ground with one knee up, the iron-bound tome closed and hugged to his huge chest, eyes closed (A: a deep low hum; B: a shy smile)
 - human-woman: sitting with her legs stretched out, books piled beside her, the quill behind her ear, rubbing one bruised ankle (A: rubbing the ankle, a wince; B: a sheepish laugh, cheeks flushed)
 - orc-man: sitting slumped with his knees drawn up, the staff standing upright against his shoulder, his hands folded on his knees, dozing off mid-recital (A: the mouth open, mumbling names; B: the chin dropped, a soft snore bubble)
-- orc-woman: sitting with her knees drawn up, the pointer and the rolled star chart beside her, nibbling one star-shaped biscuit (A: a small nibble at one point; B: gazing at the biscuit, smug)
-- wolfkin-man: sitting on his heels, the scroll case and rolled map beside him, gulping strong coffee from one big mug (A: a big gulp; B: eyes wide, a determined nod)
-- wolfkin-woman: sitting with her legs crossed at the knee, the keys at her hip and the sealed letter in her belt, peeling one blood orange (A: the peel spiralling off; B: one segment at her lips, a knowing smile)
+- orc-woman: sitting with her knees drawn up, the star chart beside her, tracing stars at head height with the pointer's crystal tip (A: tracing a star, smug; B: a theatrical sigh)
+- wolfkin-man: sitting on his heels, the scroll case and the rolled map beside him, slapping his own cheeks with both paws to stay awake (A: a slap, eyes wide; B: the eyelids drooping again)
+- wolfkin-woman: sitting with her legs crossed at the knee, the keys at her hip and the sealed letter in her belt, hands folded on her knee, eyes closed (A: still, an unreadable faint smile; B: one eye opening, a knowing look)
 
 **work**
 
@@ -4836,11 +4836,11 @@
 
 **splash**
 
-- catkin-man: feet planted wide, one arm curled in a biceps flex with the forge hammer gripped upright beside his head, the other paw holding out the tongs with the glowing heart-shaped horseshoe, a big dopey grin at the viewer
+- catkin-man: down on one knee like a suitor proposing, the tongs holding the glowing heart-shaped horseshoe out to the side at arm's length, the forge hammer propped head-down against his raised knee, a big dopey hopeful grin at the viewer
 - catkin-woman: feet planted wide, the forge hammer held out to the side at arm's length by the very end of its handle, daring anyone to lift it, the quench bucket sloshing at her feet, a gruff appraising smirk
 - dragonkin-man: one hip cocked, one hand behind his head to show off his sweaty arm, the forging hammer hanging from the other hand, the tongs in his belt, a sly, hungry grin and a cocked brow at the viewer
-- dragonkin-woman: standing with one boot forward, holding a glowing red-hot blade out toward the viewer in the tongs, the forging hammer hanging from her other hand, her face to the viewer but her eyes sliding away, a proud flushed grin
-- elf-man: kneeling on one knee, the half-finished elven helm resting on his raised thigh, the planishing hammer lifted mid-tap, glancing up at the viewer with a gruff, warm half-smile
+- dragonkin-woman: standing with one boot forward, holding a glowing red-hot blade out to the side in the tongs, the forging hammer hanging from her other hand, her face to the viewer but her eyes sliding away, a proud flushed grin
+- elf-man: feet planted wide, blowing the soot off the half-finished elven helm held up before his face on one big palm, the planishing hammer hanging from his other fist, sparks drifting, a gruff warm half-smile at the viewer over its rim
 - elf-woman: standing shyly with her knees turned in, the smith's hammer hugged to her chest in both big arms, the tongs hanging from her apron, her arm muscles bulging, glancing shyly up at the viewer with a flustered smile
 - human-man: singing into the forge hammer held up like a microphone, feet apart, the tongs in his other hand holding out the glowing ember-orange bar, sparks swirling, a sweaty proud grin at the viewer
 - human-woman: bouncing up on her toes, the smithing hammer and the tongs flung wide at her sides, the apron swinging, mid-laugh, a big beaming grin at the viewer
@@ -4853,14 +4853,14 @@
 
 - catkin-man: feet apart, the forge hammer held head-down at his right side, the tongs in his left paw with the glowing heart-shaped horseshoe at hip height, a dopey grin to the right
 - catkin-woman: feet planted wide, the forge hammer hanging from her right fist at her thigh, the quench bucket held by its handle in her left hand, a gruff smirk to the right
-- dragonkin-man: feet planted apart, the forging hammer in his right fist at his hip, the tongs in his left hand, a sly grin to the right
+- dragonkin-man: a cocky hip-shot stance with his weight on one leg, the forging hammer tapped against his right thigh, the tongs dangling open from his left fingers, a bawdy wink to the right
 - dragonkin-woman: standing with her feet apart, the forging hammer held head-up before her chest in one fist, the tongs pointed down in the other, a proud huffy look to the right
-- elf-man: feet planted apart, the planishing hammer in one fist at his side, the half-finished elven helm tucked under his other arm, a gruff look to the right
-- elf-woman: standing with her feet apart, the smith's hammer held head-down at her side in one hand, the tongs hanging from her apron, a shy look to the right
-- human-man: feet apart, the forge hammer hanging at his right side, the tongs in his left hand gripping the glowing ember-orange bar, a proud grin to the right
+- elf-man: feet wide, big shoulders rolled forward, the half-finished elven helm held up at chest height in his left hand, the planishing hammer hanging from his right fist, a gruff look right
+- elf-woman: heels together, broad shoulders rounded, the smith's hammer head-down in her right hand before her thigh, the left hand fidgeting with her apron strap, a shy look to the right
+- human-man: feet planted wide, chest out mid-song, the forge hammer held head-up at his right hip, the tongs out in his left hand with the glowing bar, bellowing proudly to the right
 - human-woman: standing with her feet planted apart, the smithing hammer tucked through her apron belt, the tongs clacking idly in one hand, the other fist on her hip, a beaming grin to the right
 - orc-man: a wide planted stance, the sledgehammer held head-down at his side in one hand, its head resting on the ground beside his boot, a steady glower to the right
-- orc-woman: standing with her feet apart, the forge hammer hanging from one hand, the tongs holding one little glowing copper charm up at chest height in the other, a warm doting smile to the right
+- orc-woman: feet apart, bent a little forward from the hips, the tongs holding one glowing copper charm out at chest height in her left hand, the forge hammer hanging from her right, a doting smile
 - wolfkin-man: feet apart, facing right, the long tongs in his right gloved paw holding the glowing blade upright beside him, steam curling off it, the left fist on his hip, a grumpy scowl
 - wolfkin-woman: a wide planted stance, the cross-peen sledge held head-down at her side in one hand, the freshly forged sword upright in the other, a gruff scowl to the right
 
@@ -4881,17 +4881,17 @@
 
 **serious**
 
-- catkin-man: feet planted wide, the forge hammer and the tongs gripped together upright before his chest, the dopey grin gone, a hard stare to the right
-- catkin-woman: feet wide, slapping the forge hammer's head into her gloved palm, the quench bucket at her feet, eyes narrowed to the right
+- catkin-man: feet planted wide, the glowing heart-shaped horseshoe lowered in the tongs, the forge hammer swung slowly by his knee in one fist, the dopey grin gone, a hard stare to the right
+- catkin-woman: feet planted wide, the forge hammer held out handle-first to the right at arm's length as if daring a grip, the quench bucket at her feet, a gruff appraising smirk
 - dragonkin-man: feet planted, the tongs held up gripping a glowing iron bar beside his face, the hammer in his other fist, the grin gone, eyes narrowed right
 - dragonkin-woman: feet planted, arms crossed with the forging hammer in one fist and the tongs in the other, chin up, a fierce huffy glare to the right
 - elf-man: feet planted wide, the half-finished helm held up on his forearm like a small shield, the planishing hammer raised beside his head, a gruff glower to the right
 - elf-woman: feet planted wide, the hammer gripped in both hands across her thighs, shoulders squared, the shyness gone, a steady stare to the right
 - human-man: feet planted, the tongs held out to the right with the glowing bar pointed like a blade, the forge hammer cocked at his hip, a fierce glower
 - human-woman: feet planted wide, leaning forward, the smithing hammer held low and ready in both hands, the tongs at her belt, the grin gone, a fierce glare to the right
-- orc-man: feet planted wide, arms folded over his huge chest, the sledgehammer standing upright head-down against his leg, a hard stare to the right
+- orc-man: feet planted wide, the sledgehammer's head resting by his boot under one fist, two fingers of the other pointed at his eyes, then right: show me, a steady glower
 - orc-woman: feet planted wide, the forge hammer raised at shoulder height ready, the other arm out low at her side with the tongs, the doting smile gone, eyes narrowed to the right
-- wolfkin-man: feet apart, the glowing blade held upright in the tongs before his face, glaring down its edge to the right, steam rising
+- wolfkin-man: feet planted wide, the tongs holding the glowing blade low at his side, its tip hissing on the ground, the other paw cracking its knuckles, ears flat, a grumpy glare
 - wolfkin-woman: feet planted wide, the cross-peen sledge gripped upright in both fists before her chest, the sword stuck point-down in the ground beside her, a hard glare to the right
 
 **victory**
@@ -4916,7 +4916,7 @@
 - dragonkin-man: standing with his weight on one hip, three love letters fanned in one hand like a winning hand of cards, a smug grin, the hammer and tongs in his belt
 - dragonkin-woman: standing with her feet apart, the forging hammer and the tongs hooked on her belt, hiding one small wrapped gift behind her back, blushing, looking away
 - elf-man: sitting on his heels, the hammer and the helm on the ground beside him, tying a little name tag onto the hilt of one finished dagger, a soft smile
-- elf-woman: sitting cross-legged, the hammer and tongs laid beside her, reading one thick dog-eared smithing manual held open in both hands, completely absorbed
+- elf-woman: sitting with one knee up, the hammer and tongs laid beside her, threading tiny beads onto one thin cord with her big careful fingers, a shy smile
 - human-man: standing with his feet apart, the forge hammer and the tongs leaning against his leg, one hand on his chest, singing with his eyes closed
 - human-woman: standing with her feet apart, the hammer and tongs hanging from her apron belt, cradling one notched old sword blade across her palms, teary-eyed and beaming
 - orc-man: standing with his feet apart, the sledgehammer leaning upright against his leg, holding up one finished axe-head to the light and squinting along its edge, a proud half-smile
@@ -4929,14 +4929,14 @@
 - catkin-man: sitting sideways with his legs folded to one side, the forge hammer and the tongs laid beside him, eating one big rice ball held in both paws (A: a big bite; B: cheeks full, beaming)
 - catkin-woman: sitting on the ground with her legs spread, the forge hammer beside her, tipping a ladle of water from the quench bucket onto her head (A: water pouring down her face, eyes shut; B: shaking her head, droplets flying, a sigh)
 - dragonkin-man: sitting with his legs stretched out wide, leaning back on both hands, the hammer and tongs beside him, his chest out to the sun (A: eyes closed, a lazy grin; B: one eye open, a wink to the right)
-- dragonkin-woman: sitting on the ground with one knee up, the forging hammer and the tongs beside her, eating one slice of watermelon (A: a big bite of watermelon; B: spitting a seed to the side, a grin)
+- dragonkin-woman: sitting on the ground with one knee up, the forging hammer and the tongs beside her, the hammer head lifted to press its cool iron flat against her cheek (A: cheek on the cool iron, eyes closed; B: a huff of smoke, a grudging smile)
 - elf-man: sitting with his knees apart, the hammer and the helm beside him, gulping from one big clay jug of cold water (A: the jug tipped up, gulping; B: water splashing down his chest, a gruff sigh)
 - elf-woman: sitting on her heels with her knees wide, the hammer lying beside her, eating noodles from one big bowl held at her chest with chopsticks (A: a big slurp; B: cheeks full, a shy happy look)
-- human-man: sitting on the ground with his knees apart, the forge hammer beside his boot, eating one hunk of yellow cheese (A: a big bite; B: chewing, humming)
-- human-woman: sitting with her knees drawn up and her arms round them, the hammer and tongs beside her (A: humming, eyes closed; B: a happy sigh, beaming)
-- orc-man: crouched in a deep squat with his knees wide, the sledgehammer standing upright on its head beside him, drinking from one big leather waterskin (A: the waterskin tipped up, drinking; B: the waterskin lowered, wiping his beard with the back of his hand)
+- human-man: sitting on the ground with his knees apart, the forge hammer beside his boot, rolling his big shoulders after the anvil (A: shoulders rolled back, a groan; B: a cocky grin, one bicep flexed)
+- human-woman: sitting with her legs stretched out, the hammer and tongs beside her, wiping soot off her cheek with the back of her wrist (A: the wrist dragged across her cheek; B: a loud happy laugh)
+- orc-man: sitting on the ground with his knees apart, the sledgehammer standing upright on its head beside him, one hand resting on its haft, eyes closed (A: eyes closed, a slow steady breath; B: a stubborn grunt, one eye opening)
 - orc-woman: sitting with one knee up, the forge hammer and the tongs beside her, eating one crusty meat pie (A: blowing on the steaming filling; B: a big bite, a happy hum)
-- wolfkin-man: sitting on the ground with his knees apart, peeling one boiled egg in his gloved paws, the tongs standing upright beside him with the cooling blade in their jaws (A: picking off a bit of shell, a scowl; B: popping the egg into his muzzle, a grumpy chew)
+- wolfkin-man: sitting on the ground with his knees apart, the tongs standing upright beside him with the cooling blade in their jaws, waving the steam off his face with one gloved paw (A: waving the steam, a scowl; B: a grumpy cough)
 - wolfkin-woman: sitting with her legs stretched out, leaning back on one hand, the sledge and the sword laid beside her, rubbing one sore wrist (A: a thumb kneading the wrist, a grunt; B: the wrist rolled, a gruff nod)
 
 **work**
@@ -4963,7 +4963,7 @@
 - dragonkin-man: crouched low on the balls of his feet, the curved dagger in reverse grip in one hand, tossing the stolen jeweled idol up from the other, the half-cloak flaring, a sly, crooked smirk at the viewer
 - dragonkin-woman: mid-pivot on the toes of one foot, the slim stiletto spinning between the fingers of one hand, a stolen gold crown coin flipping off the thumb of the other, the capelet flaring, a sly cruel smirk at the viewer
 - elf-man: a light tiptoe step across the panel, crouched like a cat, the silver-tipped cane tucked under one arm, one gloved finger raised to his lips, a courteous, knowing smile at the viewer
-- elf-woman: standing with one boot crossed over the other, five stolen purses dangling from the fingers of one raised hand, the dagger twirling in reverse grip in the other, the capelet flaring, a mocking grin at the viewer
+- elf-woman: crouched on one knee and the ball of the other foot like a cat about to pounce, five stolen purses fanned from one hand beside her cheek, the dagger low in reverse grip, a mocking wink at the viewer
 - human-man: mid-leap across the panel, the bottle-green cape flaring, one love letter held up between two fingers, the silver-hilted dagger low in the other hand, a suave knowing half-smile at the viewer
 - human-woman: stepping sideways with one boot crossed over, holding the forged deed unrolled toward the viewer in one hand, the false signet ring glinting, the stiletto sliding out of her other sleeve into her palm behind her hip, a sly half-smile
 - orc-man: a low crouch on bent knees, the hooked dagger in reverse grip laid along his forearm before his face, two loaded dice tumbling off his other palm, a cheeky grin at the viewer flashing his gold tusk
@@ -5005,10 +5005,10 @@
 
 - catkin-man: feet apart, the brass-knuckled fist and the long dirk crossed at the wrists before his chest, eyes narrowed to the right, the smirk gone
 - catkin-woman: crouched low on the balls of her feet, the slim stiletto held flat along her forearm, her sleepy eyes suddenly sharp and narrowed to the right
-- dragonkin-man: a low crouch on his feet, the curved dagger laid along his forearm in reverse grip before his snout, the idol tucked in his elbow, eyes narrowed right
+- dragonkin-man: feet apart and knees bent, one claw pressed over the stolen idol in his pouch strap, the curved dagger flicked out low toward the right, a sly cold stare
 - dragonkin-woman: standing with her feet apart, the stiletto held upright beside her face, one finger of her other hand at her lips, sly eyes to the right
 - elf-man: feet apart, the cane held upright before him with both gloved hands stacked on its top, the smile gone, a cool stare to the right
-- elf-woman: a low crouch on the balls of her feet, the dagger held in reverse grip before her face, her violet eyes narrowed over it to the right
+- elf-woman: standing light on her toes, flicking a calling card out to the right between two fingers, the dagger in reverse grip at her hip, a sly cold smirk
 - human-man: feet apart, the silver-hilted dagger held upright before his face, a lockpick between his teeth, amber eyes narrowed past the blade to the right
 - human-woman: feet set apart, the plumed hat brim tipped low over one eye, the stiletto sliding from her sleeve into her palm, a cold smile to the right
 - orc-man: a low crouch, the hooked dagger held forward, the dice clenched in his other fist, the grin gone, eyes narrowed to the right
@@ -5018,7 +5018,7 @@
 
 **victory**
 
-- catkin-man: feet apart, a two-finger salute off his cap brim with a cocky smirk, the dirk held low in his other paw
+- catkin-man: feet apart, flipping the long dirk into reverse grip and slapping it into the sheath at his belt, cracking the brass knuckles of the other paw, a cocky one-fang smirk
 - catkin-woman: standing with her feet crossed, a long lazy yawn behind one hand, the slim stiletto twirling in her other
 - dragonkin-man: feet crossed, tossing the stolen jeweled idol from hand to hand at chest height, the curved dagger sheathed at his hip, a sardonic smirk
 - dragonkin-woman: standing with her feet apart, both hands raised innocently at shoulder height, the stiletto in one, a stolen coin purse dangling from her tail tip, a sly 'who, me?' smirk
@@ -5028,7 +5028,7 @@
 - human-woman: standing with one boot crossed in front of the other, breathing on the false signet ring and buffing it on her lapel, the stiletto vanished into her sleeve, a sly grin
 - orc-man: feet apart, the dagger in one hand, showing the two dice on his other palm at chest height, both sixes, a cheeky wink
 - orc-woman: standing with her feet together, both stilettos tucked in her thigh straps, flicking one small carved tusk charm up off her thumb, a sly grin
-- wolfkin-man: feet apart, twirling the long dagger on one finger and catching it by the grip, the smoke pot at his hip, a sardonic half-smile
+- wolfkin-man: feet apart, the long dagger tucked in his belt, the clay smoke pot at his hip, crossing off one line in a small debt ledger with a claw, a tired, sardonic half-smile
 - wolfkin-woman: standing with her feet crossed, blowing a kiss to the right off her fingertips, the stiletto in her other hand, a slow wink
 
 **leisure**
@@ -5037,28 +5037,28 @@
 - catkin-woman: standing with her feet together, the stiletto at her belt, basking with her face tilted up to the warm sun, eyes closed, arms hanging loose
 - dragonkin-man: standing with his ankles crossed, walking one gold coin across the knuckles of a raised hand, the curved dagger at his hip, the idol tucked in a pouch strap
 - dragonkin-woman: standing with her ankles crossed, carving a slice from one apple with the stiletto and eating it straight off the blade
-- elf-man: standing with his feet together, the cane hooked over his forearm, reading one small book of etiquette, nodding approvingly
+- elf-man: standing with his feet together, the cane hooked over his forearm, holding one stolen gold pocket watch to his ear, listening to it tick, a playful smile
 - elf-woman: sitting sideways on her heels, the dagger in her thigh strap, writing one mocking note with a stub of pencil on her knee, giggling
-- human-man: standing with his weight on one hip, the dagger sheathed at his hip, reading one love letter with a hand on his heart, touched
+- human-man: standing with one foot forward, the dagger sheathed at his hip, sweeping one hand out at chest height in a deep practised courtly bow to the right, a suave smile
 - human-woman: standing with her feet crossed, the stiletto tucked in her sleeve, fanning herself with three forged deeds spread in one hand, a greedy grin
 - orc-man: standing with his feet apart, the dagger tucked in his belt and the dice in his pouch, raising one stolen bottle in a toast to the right, a cheeky grin
-- orc-woman: sitting on her heels, one stiletto in her thigh strap, carving a tiny tusk charm with the other stiletto's tip
+- orc-woman: standing with her ankles crossed, one stiletto in her thigh strap, flicking one calling card between two fingers at chest height, eyes smiling over the tusk mask
 - wolfkin-man: sitting with one knee up, the dagger at his hip and the smoke pot on his belt, turning one old locket over in his paw, a tired sad half-smile
 - wolfkin-woman: standing with her weight on one hip, the stiletto in her boot strap, holding one stolen pearl necklace up against her throat, admiring it, a pleased smile
 
 **rest**
 
-- catkin-man: squatting on his heels, the dirk tucked in his belt, eating one skewer of grilled meat (A: biting a chunk off the skewer; B: chewing with a grin)
-- catkin-woman: curled up on her side on the ground, her tail wrapped round her feet, the stiletto at her belt, napping (A: asleep, the tail tip curling; B: one ear flicking at a sound)
+- catkin-man: sitting on the ground with his knees apart and one forearm across a knee, the dirk tucked in his belt, picking a fang with one claw tip (A: claw at his fang, a lazy sneer; B: claw lowered, a long bored breath out)
+- catkin-woman: squatting on her heels, forearms on her knees, the stiletto at her belt, dozing in the sun with her tail curled round her boots (A: eyes shut, a slow breath; B: one ear flicking at a sound, eyes still shut)
 - dragonkin-man: sitting with one knee up, peeling one orange with a claw, the curved dagger at his hip, the jeweled idol beside his boot (A: peeling the rind in one long curl; B: popping a segment in, a smirk)
 - dragonkin-woman: sitting on the ground with one knee up and her arm resting on it, the stiletto at her belt, idly tossing one gold coin (A: the coin tossed up, eyes half-shut; B: the coin caught, a lazy smirk)
-- elf-man: sitting on the ground with one leg crossed over the other knee, the cane laid beside him, sipping one cup of black tea with his little finger raised (A: a delicate sip; B: a satisfied little sigh)
+- elf-man: sitting on the ground with one leg crossed over the other knee, the cane laid beside him, buffing his nails on the silk cravat (A: buffing the nails, eyes half-lidded; B: inspecting them, a pleased little smile)
 - elf-woman: sitting with one leg tucked under her and the other knee up, the dagger in her thigh strap, eating one stolen cream puff (A: a big bite, cream on her lip; B: wiping the cream off her lip with a thumb, a sly smirk)
 - human-man: sitting with his legs stretched out and crossed at the ankle, leaning back on both hands, the dagger sheathed at his hip, the cape spread under him (A: eyes closed, a slow breath; B: a suave smile to the right)
 - human-woman: sitting on the ground with her legs folded to one side, the stiletto tucked in her sleeve, eating grapes from one bunch held up at her chin (A: biting one grape off the stem; B: chewing, a sly smile)
-- orc-man: sitting cross-legged, the dagger in his belt, the two dice in his free palm, eating one fried fish on a stick (A: a big bite; B: chewing, rolling the dice with his thumb)
-- orc-woman: a deep squat on her heels, both stilettos in her thigh straps, eating one ripe persimmon (A: a soft bite; B: licking the juice from her thumb, a sly grin)
-- wolfkin-man: sitting with his knees up, cutting a wedge of cheese with the long dagger, the smoke pot beside his boot (A: a slice cut and lifted to his muzzle; B: chewing, a tired sigh)
+- orc-man: sitting cross-legged, the dagger in his belt, rolling the two loaded dice between his fingers, eyes half-lidded (A: the dice rattling in his fingers, a cheeky grin; B: a lazy wink to the right)
+- orc-woman: a deep squat on her heels, both stilettos in her thigh straps, perfectly still, only her eyes moving behind the tusk mask (A: eyes slid left; B: eyes slid right)
+- wolfkin-man: sitting slumped with his legs stretched out, the long dagger at his hip, the smoke pot beside his boot, staring at the ground (A: a long weary breath out; B: rubbing his face with one paw)
 - wolfkin-woman: sitting with her legs crossed at the knee, the stiletto in her boot strap, painting her nails rose-pink with a tiny brush (A: brushing one nail; B: blowing on it, a slow wink)
 
 **work**
@@ -5098,14 +5098,14 @@
 - catkin-man: feet apart, the coiled drover's whip held at his right hip, the left thumb hooked in his belt beside the coiled lead rope, a weary squint to the right
 - catkin-woman: feet apart and hip out, the coiled drover's whip slung over one shoulder, the other hand tipping her straw hat back, a warm smile to the right
 - dragonkin-man: feet planted apart, the tall herdsman's crook held upright in his right hand with its hook beside his head, his left thumb hooked in his coat pocket, a slow smile to the right
-- dragonkin-woman: standing with her feet apart, the shepherd's crook upright in her right hand, the feed bucket hanging from her left, a drowsy smile to the right
+- dragonkin-woman: standing slack with her weight sunk on one hip, her cheek leaned on the shepherd's crook held upright in her right hand, the feed bucket hanging from her left, a drowsy smile right
 - elf-man: feet apart, tapping the riding crop against his boot with one hand, the silver-bitted bridle looped over the other forearm, a haughty look down his nose to the right
-- elf-woman: standing with her feet apart, the shepherd's crook held upright at her side in one gloved hand with its hook by her head, the other hand on her hip, chin up to the right
+- elf-woman: a cheeky swagger caught mid-step toward the right, the shepherd's crook swung forward in her right hand and planted ahead of her front boot, the left arm swinging, chin up
 - human-man: feet apart in an over-earnest guard, the notched arming sword held out upright before him in both hands, the rope halter coiled at his belt, an eager frown to the right
 - human-woman: standing with her weight on one hip, the shepherd's crook held upright before her in both hands, the whistle between her teeth, a grin to the right
-- orc-man: feet apart, the small white lamb tucked under one arm, the loaded sling hanging from the other hand, a shy smile to the right
+- orc-man: feet close together, his big frame hunched protectively round the small white lamb under his left arm, the loaded sling hanging from his right hand, a shy smile to the right
 - orc-woman: standing with her feet apart, the herding crook held angled forward in one fist with the feed bucket hanging from its hook, the other fist on her hip, a big laugh to the right
-- wolfkin-man: feet apart, facing right, the coiled stock whip in his right paw, the saddle tucked under his left arm on his hip, a warm gentle smile
+- wolfkin-man: an easy loose-kneed stance on one leg, the coiled stock whip hanging from his right paw at his thigh, the saddle propped on his left hip under his arm, a gentle smile right
 - wolfkin-woman: standing with her feet together, the coiled lead rope hanging from one hand at her hip, the curry brush in the other, a quiet look to the right, eyes lowered
 
 **attack**
@@ -5125,12 +5125,12 @@
 
 **serious**
 
-- catkin-man: feet apart, the whip's lash pulled taut between both fists at chest height, the squint gone hard to the right
+- catkin-man: feet apart, the long drover's whip shaken loose from its coil and trailing along the ground beside his boot, ready to crack, the weary squint gone hard to the right
 - catkin-woman: feet planted wide, the straw hat brim tipped down, the coiled drover's whip held up beside her shoulder ready to crack, a narrow-eyed stare to the right
 - dragonkin-man: feet planted wide, the crook planted upright in one fist, his other arm held out to the side as if shielding the herd, a slow, steady stare right
 - dragonkin-woman: standing with her feet planted, the crook planted upright in both hands, the feed bucket at her feet, her eyes suddenly wide awake and stern to the right
 - elf-man: feet apart, slapping the riding crop into his gloved palm, the bridle looped over that forearm, a cold haughty stare to the right
-- elf-woman: feet planted apart, the shepherd's crook gripped upright before her in both hands with the hook beside her face, a cold lofty stare to the right
+- elf-woman: standing with her feet apart and her chin up, the crook held upright at arm's length before her with its hook turned toward the right, the other hand on her hip, a cold lofty stare
 - human-man: feet planted, the rope halter wound round one fist, the notched sword held point-down at his side, a fierce over-earnest frown to the right
 - human-woman: feet planted apart, the shepherd's crook planted beside her, the whistle clamped in her teeth, one fist on her hip, the grin gone, a fierce glare to the right
 - orc-man: feet planted wide, the lamb pressed behind his leg at his boot, the loaded sling held taut at his side, a rare hard frown to the right
@@ -5155,9 +5155,9 @@
 
 **leisure**
 
-- catkin-man: sitting with one knee up, playing a slow tune on one small harmonica, eyes shut, the coiled whip hanging at his belt
+- catkin-man: standing with his feet apart, the coiled whip hanging at his belt, rubbing one lucky horseshoe with his thumb, gazing down at it, his gruff face gone soft
 - catkin-woman: standing with her feet apart, the coiled whip at her belt, two fingers at her lips in a loud trader's whistle, eyes bright
-- dragonkin-man: sitting on his heels, the crook leaning upright against his shoulder, weaving one daisy chain in his big fingers, a slow smile
+- dragonkin-man: standing with his feet apart, the crook leaning upright against his shoulder, holding one brown egg up at eye level between two claws, eyeing it nervously, a sheepish smile
 - dragonkin-woman: standing with her feet together, the crook leaning upright against her shoulder, the feed bucket at her feet, teasing one tuft of wool into fluff between her fingers, humming
 - elf-man: sitting on his heels, the bridle and the crop laid beside him, sketching his mare in one small sketchbook on his knee, a rare soft smile
 - elf-woman: standing with her ankles crossed, the crook leaning upright against her, shining one orange-gold jacket button with a breath and a gloved thumb, smug
@@ -5170,16 +5170,16 @@
 
 **rest**
 
-- catkin-man: sitting with one knee up, the coiled whip beside him, eating beans from one small tin with a spoon (A: a spoonful to his mouth; B: chewing, a weary sigh)
-- catkin-woman: sitting leaning back on both hands with her legs out, the coiled whip beside her, one crunchy carrot held in her teeth (A: a crunchy bite; B: chewing, a lazy grin)
-- dragonkin-man: sitting cross-legged, tearing a crusty loaf of bread, the crook leaning upright beside him (A: tearing off a chunk; B: chewing slowly, eyes half-closed)
+- catkin-man: sitting with one knee up, the coiled whip beside him, kneading his stiff neck with one paw, his head tilted (A: kneading the neck, eyes shut; B: a crack of the neck, a gruff sigh)
+- catkin-woman: standing with her feet apart, hands laced behind her head at the straw hat's brim, stretching her back, the coiled whip at her belt (A: arched back, a big yawn; B: elbows dropped, a lazy grin)
+- dragonkin-man: sitting with one knee up, the crook leaning upright against that knee, one long stalk of grass between his teeth, gazing calmly off to the right (A: the grass stalk bobbing slowly; B: a slow, sleepy blink)
 - dragonkin-woman: standing with her feet apart, both arms folded on top of the upright crook, her cheek on her arms, the feed bucket at her feet, asleep (A: asleep, a snore bubble swelling; B: the bubble shrinking, a sleepy mumble)
 - elf-man: kneeling on one knee, the crop and the bridle laid beside him, crunching one sugar cube meant for his mare (A: the sugar cube popped into his mouth; B: a guilty crunch)
 - elf-woman: sitting on her heels, the crook lying beside her, peeling one big goose egg held in her gloved hands (A: picking at the shell; B: a bite of the egg, a smug look)
-- human-man: sitting with one knee up, the notched sword leaning upright against his shoulder, eating one green apple (A: a crunchy bite; B: chewing, gazing off dreamily)
+- human-man: sitting with one knee up, the notched sword leaning upright against his shoulder, gazing up dreamily, mouthing a knight's oath (A: a dreamy gaze, lips moving; B: a bashful grin)
 - human-woman: sitting on the ground with her knees drawn up, the shepherd's crook leaning upright against her side, drinking goat's milk from one small clay jug (A: a long gulp; B: a milk mustache, a cheeky grin)
 - orc-man: sitting with his knees drawn up, the lamb asleep in his lap, the sling on his wrist, eating one wedge of sheep's cheese (A: a small bite; B: chewing, stroking the lamb's head)
-- orc-woman: sitting on the upturned feed bucket with her knees apart, the herding crook leaning upright beside her, eating one thick slice of fruitcake (A: a big bite; B: chewing, a happy laugh)
+- orc-woman: sitting on the upturned feed bucket with her knees apart, the herding crook leaning upright beside her, belting out a fair song with her head tipped back (A: a loud note, eyes closed; B: a breathless laugh)
 - wolfkin-man: lying curled on his side with his head on the saddle, the coiled stock whip at his belt (A: asleep, a soft snore; B: a sleepy smile, one ear flicking)
 - wolfkin-woman: sitting with her legs folded to one side, the coiled rope beside her, picking burrs out of the curry brush with her fingers (A: one burr picked out; B: tossed aside, a quiet smile)
 
@@ -5205,29 +5205,29 @@
 - catkin-man: lunging sideways across the panel, the bone saw raised in one paw, the curved needle trailing gut thread in a looping arc from the other, the leather satchel swinging, a manic grin at the viewer
 - catkin-woman: feet together on tiptoe, unrolling a long bandage from a roll in one hand so it ribbons round her in a loose spiral, the medical bag hanging from her other arm, a soft warm smile at the viewer
 - dragonkin-man: down on one knee, a long white bandage unrolled between his big hands in a sweeping arc, a bundle of wooden splints laid across his raised knee, a calm, unblinking stare at the viewer
-- dragonkin-woman: leaning forward from the hips with her feet apart, one fist on her hip, jabbing the threaded needle at the viewer like a scolding finger, the satchel at her hip, a scolding frown
-- elf-man: weight on one hip with his feet apart, the slim silver lancet held upright at face height, his eyes sliding from it to the viewer in a cool, assessing gaze, the satchel of bandages at his hip
+- dragonkin-woman: leaning from the hips with her feet apart, one fist on her hip, wagging the threaded needle up beside her face like a scolding finger, the satchel at her hip, a scolding frown at the viewer
+- elf-man: standing side-on with one boot crossed over the other, snapping a bandage taut between both hands at chest height, the silver lancet tucked behind one pointed ear, the satchel at his hip, a cool assessing look at the viewer
 - elf-woman: stepping gently forward on one sandaled foot, one hand held out to the viewer palm-up with a soft green healing glow, the other hand on the herb satchel at her hip, the slit skirt swaying, a calm reassuring smile
 - human-man: hurrying across the panel in a long stride, the satchel bouncing at his hip, a bandage unrolling from one hand, the scalpel held up in the other, a calm reassuring smile at the viewer under worried brows
-- human-woman: down on one knee with the satchel of bandages and herbs open at her hip, holding up one glowing vial of herbal tonic toward the viewer, a calm, gentle smile
+- human-woman: weight on one hip, one arm stretched up behind her head in a tired yawn, the other hand resting on the satchel of bandages and herbs at her hip, a calm, gentle, sleepy smile at the viewer
 - orc-man: one foot crossed behind the other, three gleaming self-made instruments tumbling in an arc between his hands at chest height, the leather instrument roll over one forearm, a proud, delighted grin at the viewer
-- orc-woman: the head tilted with a vacant sunny smile at the viewer, one heel kicked up behind her, a finger at her lips, the satchel at her hip spilling a long trail of bandages
+- orc-woman: sitting on the ground with her legs stretched out, knees together, happily tangled in a long trail of bandages unspooled from the satchel at her hip, the head tilted, a vacant sunny smile at the viewer
 - wolfkin-man: sitting on the satchel stood on its end, one leg crossed over the other knee, wiping the scalpel clean on a white cloth, his cool eyes lifted to the viewer through his spectacles
 - wolfkin-woman: stepping sideways in a long stride, the brass-capped cane swung forward in one hand, the waxed coat tails flaring, holding up the silver pocket watch on its chain in the other hand, a calm cold look at the viewer
 
 **idle**
 
-- catkin-man: feet apart, the bone saw held at his right hip, the curved needle pinched between the claws of his left paw at chest height, the satchel at his side, a manic grin to the right
-- catkin-woman: feet apart, the medical bag in her left hand at her side, a bandage roll in her right hand at her hip, a soft smile to the right
-- dragonkin-man: feet apart, a bundle of wooden splints held in his right hand like a baton at his side, a roll of bandage in his left, a calm stare to the right
-- dragonkin-woman: standing with her feet apart, the satchel of bandages at her hip, the threaded needle held up between two fingers at chest height, a scolding frown to the right
-- elf-man: feet apart, the silver lancet held between two fingers at chest height, the other hand resting on the satchel at his hip, a cool level gaze to the right
+- catkin-man: a jittery half-crouch on the balls of his feet, the bone saw upright in his right paw, the curved needle pinched in his left claws at chest height, a manic grin to the right
+- catkin-woman: feet close together and shoulders drawn in, the medical bag held against her hip in her left hand, a bandage roll held to her chest in her right, a soft sad smile to the right
+- dragonkin-man: very still with his heels together and back straight, the bundle of wooden splints upright in his right fist, the bandage roll under his left arm, a calm stare to the right
+- dragonkin-woman: leaning forward, right foot ahead, the satchel of bandages at her hip, the threaded needle wagged at chest height in her right hand like a scolding finger, frowning right
+- elf-man: side-on to the right, boots together, the silver lancet upright between two fingers at chest height, the other hand on the satchel at his hip, a cool level gaze
 - elf-woman: standing with her feet together, the satchel of herbs at her hip under one hand, the other hand held open at chest height with a soft green glow, a reassuring smile to the right
-- human-man: feet apart, the scalpel tucked in the satchel strap across his chest, one bandage roll in one hand, the other hand fussing at his linen cap, a worried look to the right
-- human-woman: standing with her feet apart, the satchel of bandages and herbs at her hip, one hand resting on it, the other holding one rolled bandage at her waist, a calm gentle look to the right
-- orc-man: feet apart, the leather instrument roll unrolled over one forearm, one long gleaming lancet of his own design in the other hand, a proud grin to the right
+- human-man: a fussing half-step forward, shoulders hunched, a bandage roll held out at chest height in his right hand, the left hand fussing at his linen cap, the scalpel in his strap, worried
+- human-woman: slumped a little on one leg, head tilted with tiredness, the satchel at her hip under her left hand, one rolled bandage at her waist in her right, a calm gentle look to the right
+- orc-man: leaning forward from the waist, right foot ahead, the instrument roll unrolled over his left forearm, one gleaming lancet held up at chest height in his right hand, a proud grin right
 - orc-woman: standing with her feet together, the satchel hanging at her hip with one hand resting on it, the head tilted, a vacant sunny smile to the right
-- wolfkin-man: feet apart, facing right, the scalpel held low in his right paw, the left paw resting on the satchel of bandages at his hip, a cool clinical look
+- wolfkin-man: side-on to the right, heels together, the scalpel held low along his thigh in his right paw, the left paw on the satchel of bandages at his hip, a cool clinical look
 - wolfkin-woman: standing with her feet apart, the brass-capped cane planted beside her boot in one hand, the herb satchel at her hip, the other hand on the pocket watch, a cold clinical look to the right
 
 **attack**
@@ -5258,7 +5258,7 @@
 - orc-man: feet apart, the instrument roll snapped open over his forearm, his other hand hovering over it choosing an instrument, eyes narrowed to the right
 - orc-woman: feet apart, the satchel open at her hip, a curved needle and thread held up at face height, the vacant eyes suddenly sharp and steady, staring right
 - wolfkin-man: feet apart, pushing his spectacles up with the knuckle of the scalpel hand, the satchel at his hip, a cold stare to the right
-- wolfkin-woman: feet apart, both hands stacked on the brass cap of the cane planted upright before her, the satchel at her hip, a cold clinical stare to the right
+- wolfkin-woman: standing with her feet apart, the brass-capped cane tucked under one arm, two fingers pressed to her own wrist as if taking a pulse, the satchel at her hip, a cold clinical stare to the right
 
 **victory**
 
@@ -5286,22 +5286,22 @@
 - human-man: sitting on his heels, the satchel beside him with the scalpel in its strap, sorting one tin of sweets into little piles for his patients, a fussing smile
 - human-woman: standing with her feet apart, the satchel at her hip, gulping from one big mug of black coffee held in both hands, eyes half-shut
 - orc-man: standing with his feet apart, the instrument roll on his forearm, engraving his own name on one new instrument with a tiny stylus, beaming
-- orc-woman: kneeling on her heels, the satchel beside her, doodling little hearts along one bandage roll with a pencil, humming
+- orc-woman: sitting with one knee up, the satchel beside her, doodling little hearts along one bandage roll with a pencil, humming
 - wolfkin-man: sitting with one knee up, the satchel and scalpel beside him, reading one small worn novel, ears relaxed
 - wolfkin-woman: standing with her weight on one hip, the cane hooked over her forearm, gazing at the open silver pocket watch held in her palm, a rare sad softness
 
 **rest**
 
-- catkin-man: sitting with his knees up, the bone saw and the satchel beside him, scarfing down one buttered roll (A: a huge bite; B: cheeks stuffed, eyes already darting back to work)
-- catkin-woman: sitting on the closed medical bag set on its side, knees together, eating one slice of bread and butter (A: a small bite; B: a tired, gentle smile)
+- catkin-man: sitting with his knees up, the bone saw and the satchel beside him, forcing himself to sit still, drumming his claws on his knees (A: eyes shut, claws drumming fast; B: one eye snapped open toward the satchel)
+- catkin-woman: sitting on the closed medical bag set on its side, knees together, hands folded in her lap, nodding off after a long night (A: head drooping, eyes shut; B: snapping upright, blinking, a tired gentle smile)
 - dragonkin-man: sitting with his legs folded, fingers laced and arms stretched forward at chest height, the splints and bandage roll laid beside him (A: stretching forward, eyes squeezed shut; B: arms lowered, a slow, relaxed breath)
 - dragonkin-woman: sitting with her legs stretched out and crossed at the ankle, leaning back on her hands, the needle tucked in her apron, the satchel beside her (A: eyes shut, a long sigh; B: one eye snapping open, a scolding look to the right)
-- elf-man: kneeling on his heels, the satchel and the lancet beside him, eating one plain cracker in small precise bites (A: a small bite; B: a crumb brushed away)
+- elf-man: standing with his feet apart, the satchel at his hip with the lancet tucked in its strap, arms folded, eyes closed, rolling his stiff neck (A: a neck crack, eyes closed; B: a curt satisfied nod)
 - elf-woman: sitting with her legs folded to one side, the satchel in her lap, wiping her brow with one linen cloth (A: dabbing her brow, eyes closed; B: the cloth lowered, a tired warm smile)
 - human-man: sitting with his knees drawn up, the satchel beside him with the scalpel in its strap, rubbing his tired eyes under the spectacles (A: rubbing his eyes, a long sigh; B: blinking, the spectacles pushed back up)
 - human-woman: sitting on the ground with her knees drawn up, slumped asleep against the satchel set beside her (A: fast asleep, a small snore bubble; B: eyes cracked open, mumbling)
-- orc-man: sitting cross-legged, the instrument roll on the ground beside him, eating one round honey cake (A: a big bite; B: chewing, talking with his mouth full)
-- orc-woman: sitting with her legs folded sideways, the satchel at her hip, sucking on one striped peppermint stick (A: the stick in her mouth, gazing off; B: the stick pointed at nothing, a sunny smile)
+- orc-man: sitting on his heels, the instrument roll beside him, chattering on to himself with one finger raised mid-lecture (A: talking, the finger raised, eyes closed; B: a pause, a proud nod)
+- orc-woman: sitting with her legs folded sideways, the satchel at her hip, dozing upright with a sunny smile, swaying (A: swaying, eyes closed, smiling; B: tipping and catching herself, a sunny giggle)
 - wolfkin-man: sitting with his knees up, eyes closed, two fingers pressed to his own wrist counting his pulse, the satchel and scalpel beside him (A: counting, lips moving; B: a small satisfied nod, eyes still closed)
 - wolfkin-woman: kneeling in seiza on her heels, the cane laid across her knees, the satchel beside her, holding one cup of black coffee (A: a small sip; B: the cup lowered, a cold calm sigh)
 
@@ -5339,7 +5339,7 @@
 
 **idle**
 
-- catkin-man: feet apart, the bubbling green flask swirled at chest height in his right paw, the recipe book tucked under his left arm, a sneer to the right
+- catkin-man: weight back on one heel, chin up, the bubbling green flask held out at waist height in his right paw as if it smells, the recipe book under his left arm, sneering right
 - catkin-woman: feet together and shoulders hunched, the mortar and pestle hugged to her chest in her left arm, one glowing vial held in her right hand at her side, a wary sidelong look to the right
 - dragonkin-man: feet apart, the bubbling flask held at chest height in his right hand, his left thumb hooked in the vial bandolier, a pompous grin to the right
 - dragonkin-woman: standing with her feet apart, swaying a little, one flask dangling by its neck between two fingers at her hip, the belt of flasks at her hips, a dazed grin to the right
@@ -5347,9 +5347,9 @@
 - elf-woman: standing with her weight on one hip, the glowing green flask held at chest height in one gloved hand, the other hand on her hip, a teasing half-lidded smile to the right
 - human-man: feet apart, a glowing green potion flask in his right hand and the smoking brass flask held up sloshing in his left at chest height, a gleeful grin to the right
 - human-woman: standing with her feet apart and her shoulders hunched, one bubbling flask in her right hand at chest height, the brass funnel in her left, a wicked grin to the right
-- orc-man: feet apart, the big brass ladle held upright in one fist dripping green brew, the other hand on a vial at his belt, a sloppy grin to the right
+- orc-man: a sloppy slouch, belly out, knees loose, the big brass ladle upright in his right fist dripping green brew, the left hand patting a vial at his belt, a sloppy grin to the right
 - orc-woman: standing with her feet apart, one bubbling vial held up from her bandolier at chest height, sniffing it, a reserved sidelong glance to the right
-- wolfkin-man: feet apart, facing right, a glowing azure flask held up at chest height in his right paw, the brass dropper in his left, the bandolier of flasks across his chest
+- wolfkin-man: weight back on one heel, the azure flask held up at chest height in his right paw, squeezing one drop from the brass dropper in his left, the bandolier on his chest, a smug look right
 - wolfkin-woman: standing with her weight on one hip, one tiny copper scent bottle held up between two fingers at shoulder height, the chatelaine of bottles at her hip, a sly grin to the right
 
 **attack**
@@ -5369,17 +5369,17 @@
 
 **serious**
 
-- catkin-man: feet apart, arms folded with the green flask in one paw, the recipe book under his arm, a cold sneer down his flat nose to the right
+- catkin-man: feet apart, the recipe book under his arm, the bubbling green flask held up to one eye and squinted through, its glow turning his sneer green, staring right
 - catkin-woman: crouched low, the mortar hugged to her chest, one glowing vial hidden behind her back, a sharp wary glare to the right
 - dragonkin-man: feet apart, the goggles pulled down over his eyes, the glowing flask held up at head height, his other hand on the vial bandolier
 - dragonkin-woman: standing with her feet planted, frowning comically hard at one flask held up to her eye, the belt of flasks at her hips
 - elf-man: feet apart, side-on, one ruby vial pinched behind his back, the bubbling flask held low at his hip, an unreadable smile to the right
 - elf-woman: feet apart, a glowing green vial pulled from her bandolier and held up at eye level, the flask in her other hand, the smile gone, eyes hard to the right
-- human-man: feet planted, the smoking brass flask held up at head height, its glow lighting his face from below, the eyes narrowed in mad focus, the grin gone
+- human-man: feet planted wide, a glowing green flask cocked back by his ear ready to throw, the smoking brass flask hooked in his harness, the grin gone, eyes narrowed in mad focus
 - human-woman: feet planted apart, one hand splayed over her face with one eye glinting between the fingers, the bubbling flask held out to the side, the grin gone
 - orc-man: feet planted, the brass ladle held up like a club in one fist, one vial in the other, the grin gone, a hard squint to the right
 - orc-woman: feet apart, three vials from her bandolier fanned between her fingers at chest height, the reserved gaze suddenly sharp to the right
-- wolfkin-man: feet apart, arms folded, the brass dropper twirling in his fingers, the flasks on his bandolier, a cool narrow stare to the right
+- wolfkin-man: feet apart, the brass dropper held up between two claws by his cheek like a dart, one glowing azure flask in his other paw at his hip, a cool narrow stare to the right
 - wolfkin-woman: feet apart, one tiny copper bottle held up before her face between two fingers with a thumb on the cork, the chatelaine at her hip, a cold sly stare to the right
 
 **victory**
@@ -5399,7 +5399,7 @@
 
 **leisure**
 
-- catkin-man: standing with one hip out, admiring himself in one hand mirror and smoothing his fluffy ruff, the green flask hanging at his belt, the recipe book under his arm
+- catkin-man: standing with one hip out, the green flask hanging at his belt, the recipe book under his arm, smoothing his fluffy ruff with one small silver brush, eyes half-closed in vanity
 - catkin-woman: standing with her feet together, the mortar under her arm and the vials at her belt, unwrapping one wrapped sweet, an awkward little smile
 - dragonkin-man: standing with his weight on one hip, one thick guild book held open, tapping his own name in it with a claw, smug, the flask hooked on his bandolier
 - dragonkin-woman: standing with her feet apart, the belt of flasks at her hips, blowing one big soap bubble through a small wire ring, delighted
@@ -5408,22 +5408,22 @@
 - human-man: standing with his feet apart, a flask hooked in his harness, holding up one fizzing sparkler stick, delighted as the sparks spit
 - human-woman: standing with her feet apart, the brass funnel tucked in her vial bandolier, writing a dramatic label on one small flask with a quill, cackling softly
 - orc-man: standing with his feet apart, the ladle tucked in his belt, sniffing one steaming vial with his eyes closed in bliss, like a fine soup
-- orc-woman: kneeling on her heels, the bandolier of vials across her chest, reading one thick reagent book open in her lap, a pencil in her teeth
+- orc-woman: standing with her feet apart, the bandolier of vials across her chest, fumbling one slipping vial between her hands at chest height, flustered, catching it at the last second
 - wolfkin-man: standing with his feet apart, the flasks on his bandolier, spinning the brass dropper round one finger, eyes half-closed, humming
-- wolfkin-woman: standing with her weight on one hip, the chatelaine of bottles at her hip, smelling one white lily held under her nose, eyes closed
+- wolfkin-woman: standing with her weight on one hip, the chatelaine of bottles at her hip, holding one tiny copper scent bottle up to the light at eye level, turning it, a sly smile
 
 **rest**
 
 - catkin-man: sitting with his legs crossed at the knee, the green flask and the recipe book beside him, sipping from one glass of fizzing green tonic (A: a delicate sip; B: a satisfied sniff, the nose raised)
 - catkin-woman: sitting with her knees drawn up, the mortar in her lap and the vials at her belt, her fluffy tail wrapped round her, dozing (A: head nodding, eyes shut; B: one sleepy eye open, peeking)
-- dragonkin-man: sitting cross-legged, eating one big custard tart, the flask on the ground beside him (A: a big bite; B: custard on his snout, delighted)
+- dragonkin-man: sitting splayed on the ground with his legs out, the flask set beside him, his snout sooty from a blast, coughing out puffs of smoke and laughing (A: a black smoke puff coughed out; B: a delighted wheezing laugh, eyes watering)
 - dragonkin-woman: sitting with her legs stretched out wide, leaning back on her hands, the belt of flasks at her hips (A: a hiccup, one colourful bubble floating up; B: giggling, eyes dazed)
-- elf-man: kneeling in seiza, the bubbling flask beside him, sipping one cup of rose-petal tea (A: a small sip; B: a polite sigh)
-- elf-woman: sitting with her long legs crossed at the knee, leaning back on one hand, the flask beside her, nibbling one dark chocolate truffle (A: a small bite; B: licking the chocolate off a fingertip, a doting smile)
+- elf-man: kneeling in seiza, the bubbling flask beside him, his hands folded in his lap, eyes closed, a polite smile (A: eyes closed, the flask bubbling softly; B: one eye open, checking the flask)
+- elf-woman: sitting with her long legs crossed at the knee, leaning back on one hand, the flask beside her, the other hand pressed to her stomach, a faint green tint on her cheeks (A: a queasy wobble; B: a doting, reassuring smile)
 - human-man: sitting with one knee up, a flask hooked in his harness, eating one pickled egg (A: a whole bite; B: chewing, eyes watering, a thumbs-up)
 - human-woman: crouched in a deep squat with her knees wide, one flask set by her boot, chewing one stick of black licorice (A: a long chewy bite; B: chewing, a wicked grin)
 - orc-man: sitting cross-legged, the ladle and one vial on the ground beside him, biting into one huge stacked sandwich (A: a huge bite; B: chewing, cheeks bulging, a blissful grin)
-- orc-woman: kneeling on her heels, the bandolier of vials across her chest, eating one slice of carrot cake from her palm (A: a small bite; B: a crumb on her chin, a shy little smile)
+- orc-woman: sitting with her legs folded to one side, the bandolier of vials across her chest, pushing her messy hair out of her eyes with both hands (A: hands in her hair, flustered; B: a relieved sigh)
 - wolfkin-man: sitting with his legs stretched out and crossed at the ankle, leaning back on one paw, the flasks on his bandolier, the brass dropper beside him, biting into one lemon wedge (A: a slow bite of the lemon; B: chewing, not a whisker moving, a cool smirk)
 - wolfkin-woman: sitting with her legs folded to one side, the chatelaine of bottles at her hip, holding one tiny glass of green liqueur (A: a small sip; B: a sly sigh, eyes half-lidded)
 
@@ -5494,9 +5494,9 @@
 - elf-man: kneeling on one knee, rehearsing a proposal: one bone-bead ring held out on his open palm toward the right, a hopeful, eager grin
 - elf-woman: standing with her ankles crossed, both hatchets hanging at her belt, reading one small book of courtly poetry, a polite courtly smile
 - human-man: standing loose with his feet apart, one hand scratching his chest, the other raising one big clay jug of ale to his grinning mouth
-- human-woman: standing with her feet apart, the morningstar leaning head-down against her leg, one small silver locket open in her palm, gazing at the portrait inside with a rare soft look
+- human-woman: standing with her feet apart, the morningstar leaning head-down against her leg, cracking one walnut in her fist and flicking the shell away, a wry half-smile
 - orc-man: sitting cross-legged on the ground, trying to meditate with his hands on his knees, eyes squeezed shut, a vein throbbing on his brow
-- orc-woman: sitting on her heels, the greatclub laid on the ground beside her, stitching the torn ear of one small stuffed bear held in her big hands, a soft smile
+- orc-woman: sitting with her legs stretched out, the greatclub laid on the ground beside her, stitching the torn ear of one small stuffed bear held in her big hands, a soft smile
 
 **rest**
 

@@ -18,13 +18,13 @@
 - `unorthodox-ranged` (Elf blowpipe huntress): one shoulder leaned into the long blowpipe planted upright beside her, her bare feet crossed at the ankles, one poison dart twirled between her fingers beside her face, a wry, watchful half-smile at the viewer
 - `fire-magic` (Elf flame witch): chin up, one heeled sandal forward, a crown of little flames floating above her head, the wand held up at shoulder height like a scepter, the other hand on her hip, a vain smirk at the viewer
 - `frost-magic` (Elf cryomancer): floating a little above the ground with her legs together and her toes pointed down, the crystal staff held upright beside her, snowflakes swirling around her hem, a cool half-lidded stare at the viewer
-- `lightning-magic` (Elf storm caller): standing with her ankles crossed, leaning lazily on the planted lightning-forked staff, two fingers of her other hand pointed at the viewer's feet with a tiny bolt crackling off them, a flat bored stare at the viewer
+- `lightning-magic` (Elf storm caller): sitting on thin air as if on a high stool, one long leg crossed over the other, the forked staff propped against her shoulder, two fingers flicking a tiny bolt aside, a flat bored stare at the viewer
 - `dark-magic` (Elf dark sorceress): standing tall with one heeled boot forward, the skull-topped staff held upright out to her side, blowing on a tiny violet hex flame at her lips, a cruel smile at the viewer through her lashes
 - `elemental-magic` (Elf seasons sorceress): sitting on the ground with her legs folded to one side, propped on one hand, the living-wood staff leaning against her other arm, blossom, ember, leaf and frost swirling around her, a languid teasing smile at the viewer
 - `blood-magic` (Elf thorn blood witch): standing with her feet together and her head tilted, her bracer arm raised to her cheek in a ring of floating crimson thorns, the other hand cupping her choker vial, an adoring unblinking smile at the viewer
 - `unorthodox-magic` (Elf ink painter): taking a wide step across the panel, the long calligraphy brush swept in a great arc that leaves a curling black ink stroke around her body, its tail turning into a small ink crane, a serene half-smile at the viewer
 - `fae` (Elf summer-court envoy): reclining on a drift of whirling rose petals in the air, propped on one elbow, legs crossed at the ankle, gossamer sleeves spread like wings, one hand held out palm-down for a kiss, an imperious smile at the viewer
-- `holy` (Elf saint): weight on one hip, the lily staff upright in the crook of one arm, the dice cup shaken beside her ear in the other hand, the azure veil swaying, a sly wink at the viewer
+- `holy` (Elf saint): kneeling on one knee as if at prayer, the lily staff upright in the crook of one arm, the other hand tipping dice out of the leather cup onto the ground by her knee, a sly wink at the viewer
 - `spirit-nature` (Elf oak-spirit shaman): standing on one bare foot with the other knee kicked up, the gnarled oak staff swung out wide, the fox-sized oak spirit balanced on top of the staff's head waving its leafy paws, both grinning at the viewer
 - `faith` (Elf cloister sister): standing with one knee bent in, the tall candle-lantern cupped close at her chest in both hands, its warm glow lighting her face from below, the psalter tucked under one arm, a calm knowing smile at the viewer
 - `draconic` (Elf wyrm herald): standing at attention with her heels together, the jade censer swung out on its chain, its smoke coiling round her as a huge wyrm, her eyes glowing gold, green scales shimmering on her shoulders, a deadpan stare at the viewer
@@ -43,7 +43,7 @@
 - `intimidation` (Elf press-gang sergeant): stepping in sideways with her boots wide, the spiked flail's ball whirling in a big circle at her side on its chain, the other hand held out and beckoning, a cruel savoring sneer at the viewer
 - `lore` (Elf archivist): feet crossed, an armful of scrolls hugged to her chest, the quill raised in her other hand, one scroll unrolling down to her boots, peering over her glasses at the viewer with a deadpan unimpressed look
 - `smithing` (Elf smith): standing shyly with her knees turned in, the smith's hammer hugged to her chest in both big arms, the tongs hanging from her apron, her arm muscles bulging, glancing shyly up at the viewer with a flustered smile
-- `roguery` (Elf phantom thief): standing with one boot crossed over the other, five stolen purses dangling from the fingers of one raised hand, the dagger twirling in reverse grip in the other, the capelet flaring, a mocking grin at the viewer
+- `roguery` (Elf phantom thief): crouched on one knee and the ball of the other foot like a cat about to pounce, five stolen purses fanned from one hand beside her cheek, the dagger low in reverse grip, a mocking wink at the viewer
 - `animal-handling` (Elf goose-warden): one boot forward and the shepherd's crook planted at arm's length, flipping her ponytail with her other gloved hand, chin raised high, looking down her nose at the viewer
 - `doctor` (Elf herb-healer): stepping gently forward on one sandaled foot, one hand held out to the viewer palm-up with a soft green healing glow, the other hand on the herb satchel at her hip, the slit skirt swaying, a calm reassuring smile
 - `alchemy` (Elf poison alchemist): leaning forward with her weight on one hip, the glowing green poison flask held up beside her cheek and swirled, a wisp of green smoke curling round her face, a warm teasing smile at the viewer
@@ -66,7 +66,7 @@
 - `unorthodox-ranged` (Elf blowpipe huntress): standing loose with her bare feet apart, the long blowpipe tucked upright under one arm, one poison dart held between two fingers of the other hand, watchful to the right
 - `fire-magic` (Elf flame witch): standing with her weight on one hip, the flame wand held up beside her face with a small flame flickering at its tip, the other hand on her hip, chin tilted up to the right
 - `frost-magic` (Elf cryomancer): standing with her feet together, the crystal staff held upright in one hand, its butt beside her boot, a small swirl of frost over her other palm, a cool stare to the right
-- `lightning-magic` (Elf storm caller): standing with her feet apart, the forked staff held upright at her side with sparks crawling along its prongs, the other hand on her hip, a flat bored stare to the right
+- `lightning-magic` (Elf storm caller): side-on to the right, feet apart, weight back, the lightning-forked staff angled forward in her right hand, its sparking prongs at head height, the left arm loose, a flat bored stare
 - `dark-magic` (Elf dark sorceress): standing with her weight on one hip, the skull-topped staff held upright at her side, a violet wisp curling from its eye sockets, the other hand toying with a gold hip chain, a cruel smile to the right
 - `elemental-magic` (Elf seasons sorceress): standing with her weight on one hip and her ankles crossed, the living-wood staff held upright at her side with petals and embers drifting round its head, a languid smile to the right
 - `blood-magic` (Elf thorn blood witch): standing with her feet slightly apart and her head tilted, the bracer arm held out low with three crimson thorns hovering over its palm, the other hand at her choker vial, an adoring smile to the right
@@ -74,25 +74,25 @@
 - `fae` (Elf summer-court envoy): standing with her heels together and her weight on one hip, a small whirl of rose petals circling her raised palm at shoulder height, the other hand on her hip, an imperious smile to the right
 - `holy` (Elf saint): standing with her feet together, the lily staff held upright in one hand with its white light glowing, the other hand at her rope belt beside the dice cup, a serene smile to the right
 - `spirit-nature` (Elf oak-spirit shaman): standing with her bare feet apart, the oak staff held upright in one hand, the fox-sized oak spirit sitting at her right foot facing right, her free hand waving, a delighted grin
-- `faith` (Elf cloister sister): standing with her feet apart, the tall candle-lantern hanging from one hand by its ring at her side, the psalter held to her chest in the other, a warm calm look to the right
+- `faith` (Elf cloister sister): straight with her heels together, the tall candle-lantern held up at chest height by its ring in her right hand, the psalter clasped to her chest in her left, a warm calm look right
 - `draconic` (Elf wyrm herald): standing at attention with her feet together, the jade censer hanging from its chain in one hand at her side with a thread of green smoke rising, the other hand behind her back, a deadpan stare to the right
 - `animal-companion` (Elf deerhound warden): standing with her feet apart, the waist-high silver-grey deerhound standing at her right side facing right, one hand resting on its neck, the other hand on her hip, a warm smile to the right
 - `unorthodox-spirit` (Elf mask dancer): standing on the balls of her bare feet with her knees soft, swaying, one hand on the carved masks at her hip sash, the other trailing a silk ribbon, a playful grin to the right
 - `nature` (Elf druid): standing with her bare feet apart, swaying a little, the flowering vine staff held upright in one hand with its blossoms nodding, a dreamy smile to the right
-- `athletics` (Elf cliff climber): standing with her feet apart, the grappling hook hanging on a short length of rope from one hand, swinging a little, the rope coil looped on her hip, a smug smirk to the right
-- `mining` (Elf lamp miner): standing with her feet apart, the pickaxe held upright at her side by the handle with its head by her shoulder, the other hand on the candle lantern at her belt, beaming to the right
-- `cooking` (Elf cook): standing with her feet apart, the big wooden ladle held up in one hand like a sword, the tray of bread rolls balanced on her other palm at hip height, a flustered smile to the right
-- `crafting` (Elf sapper artificer): standing with her feet apart, the little clockwork bird perched on her raised wrist at chest height, the carving knife in her other hand at her hip, a beaming grin to the right
+- `athletics` (Elf cliff climber): weight on her back foot, front heel lifted, the grappling hook swung in slow loops on a short rope from her right hand by her knee, the rope coil on her hip, a smug smirk right
+- `mining` (Elf lamp miner): bouncing on her heels, the pickaxe hanging head-down from her right hand by her knee, the left hand lifting the candle lantern at her belt, mouth open mid-verse, beaming right
+- `cooking` (Elf cook): knock-kneed and wobbling on her feet, the big wooden ladle held up in her right hand like a sword, the tray of bread rolls tilting on her left palm at hip height, a flustered smile right
+- `crafting` (Elf sapper artificer): up on her toes, leaning forward eagerly, the clockwork bird perched on her raised left wrist at chest height, the carving knife in her right hand at her hip, beaming right
 - `tailoring` (Elf couturier): standing with her heels together, the long silver shears held closed and point-down in one gloved hand at her side, the other hand checking her pocket watch, a cold sneer to the right
 - `survival` (Elf wilderness scout): a loose ready stance on her bare feet with the knees bent, the hunting knife held low in one hand, the waterskin at her hip, a dry stare to the right
 - `artistry` (Elf diva bard): standing with one hip out and one heel forward, the silver harp held against her hip in one arm, the other gloved hand resting at her collarbone, a radiant smile to the right
-- `negotiation` (Elf merchant queen): standing with her feet apart, the ledger held open on one palm at chest height, the ringed fingers of her other hand resting on the abacus at her sash, a smooth knowing smile to the right
-- `leadership` (Elf war marshal): standing with her feet apart, the war banner's pole held upright at her side in one gloved hand, its butt beside her boot and the flag hanging, the horn at her hip, a proud smile to the right
+- `negotiation` (Elf merchant queen): perfectly still, feet together, back straight, the ledger held closed at her hip in her right hand, ringed fingers resting on the abacus at her sash, a knowing smile to the right
+- `leadership` (Elf war marshal): striding, left foot forward, the war banner's pole held upright at arm's length forward in her right hand, butt by her front boot, the horn at her hip, a proud smile to the right
 - `intimidation` (Elf press-gang sergeant): standing with her feet wide apart, the spiked flail's ball swinging in small lazy loops by her knee, the other fist on her hip, a sneer to the right
 - `lore` (Elf archivist): standing with her feet together, the armful of scrolls hugged to her chest in one arm, the quill in her other hand at her hip, a deadpan look over her glasses to the right
-- `smithing` (Elf smith): standing with her feet apart, the smith's hammer held head-down at her side in one hand, the tongs hanging from her apron, a shy look to the right
+- `smithing` (Elf smith): heels together, broad shoulders rounded, the smith's hammer head-down in her right hand before her thigh, the left hand fidgeting with her apron strap, a shy look to the right
 - `roguery` (Elf phantom thief): standing light on her toes with her feet apart, the hidden dagger held in reverse grip low at her hip, the other hand twirling a lockpick, a sly smirk to the right
-- `animal-handling` (Elf goose-warden): standing with her feet apart, the shepherd's crook held upright at her side in one gloved hand with its hook by her head, the other hand on her hip, chin up to the right
+- `animal-handling` (Elf goose-warden): a cheeky swagger caught mid-step toward the right, the shepherd's crook swung forward in her right hand and planted ahead of her front boot, the left arm swinging, chin up
 - `doctor` (Elf herb-healer): standing with her feet together, the satchel of herbs at her hip under one hand, the other hand held open at chest height with a soft green glow, a reassuring smile to the right
 - `alchemy` (Elf poison alchemist): standing with her weight on one hip, the glowing green flask held at chest height in one gloved hand, the other hand on her hip, a teasing half-lidded smile to the right
 
@@ -203,40 +203,40 @@
 - `unarmed` (Elf pit-fighter): feet planted wide, both white-wrapped fists held up in a high guard before her face, peeking between them, the grin gone, fierce eyes to the right
 - `beast-form` (Elf wild-hunt huntress): feet apart, utterly still, both hatchets crossed before her chest, the green eyes glowing through her black hair, staring to the right
 - `unorthodox-melee` (Elf parasol duelist): feet apart, the closed parasol pointed down to the right like a rapier, the hidden blade bared at its tip, the free hand behind her back, a cold rose-pink stare
-- `bow` (Elf moonbow sentinel): feet apart, an arrow nocked, the longbow held upright at her waist with the string half-drawn, a still hard stare to the right, utterly unmoving
+- `bow` (Elf moonbow sentinel): side-on, feet apart, the longbow's lower tip by her boot, a white-fletched arrow drawn and laid across her lips as she listens, eyes fixed to the right
 - `crossbow` (Elf lusty watchtower sniper): kneeling on one knee, the crossbow shouldered and sighted to the right, her eye pressed to the brass scope, the grin gone, utterly still
 - `throwing` (Elf chakram gyaru): feet apart, a steel chakram in each hand crossed low at her hips, ready to throw, the smirk gone, eyes narrowed to the right
 - `firearm` (Elf rifle sharpshooter): side-on with her feet planted, the musket held upright before her in both hands with the slim bayonet fixed beside her face, a cold amber glare to the right
 - `unorthodox-ranged` (Elf blowpipe huntress): crouched low on the balls of her bare feet, the long blowpipe raised to her lips, a hard narrowed stare over it to the right
 - `fire-magic` (Elf flame witch): feet apart, one hand raised palm-out at shoulder height in an imperial command, the wand tucked through her sash, sparks rising off her hair, eyes glinting orange to the right
-- `frost-magic` (Elf cryomancer): feet apart, the crystal staff planted before her in both hands, frost creeping across the ground around her boots, a cold flat stare to the right
+- `frost-magic` (Elf cryomancer): feet together, the crystal staff upright in one hand, the other hand pressed to her own brow, frost spreading over her fingers, a tired, cold stare to the right
 - `lightning-magic` (Elf storm caller): feet apart, side-on to the right, the forked staff low at her side, the other arm out straight with two fingers pointed right and a bolt charging at their tips, eyes glowing violet
-- `dark-magic` (Elf dark sorceress): feet apart, the skull staff held upright before her in both hands, its eye sockets blazing violet, glaring right down through her lashes, lips pressed in a thin cruel line
+- `dark-magic` (Elf dark sorceress): standing hip-cocked, the skull staff upright in one hand, the other closing into a fist round a knot of violet curse light, glaring down through her lashes
 - `elemental-magic` (Elf seasons sorceress): feet planted apart, the staff gripped upright with frost creeping over its blossoms, a small dark storm cloud at her shoulder, a cold sulky stare to the right
 - `blood-magic` (Elf thorn blood witch): feet apart, head tilted, the bracer arm raised before her face with a dozen crimson thorns fanned around it, the smile gone flat, wide unblinking eyes staring right
 - `unorthodox-magic` (Elf ink painter): kneeling on one knee, the long brush planted upright before her in both hands, one wide ink stroke curling round her like a wall, eyes calm and hard to the right
 - `fae` (Elf summer-court envoy): feet apart, chin up, arms folded, her petals turned into a slow ring of thorny rose stems circling her, a cold golden stare down at the right
-- `holy` (Elf saint): front foot forward, the lily staff thrust upright before her with its light flaring, the other hand raised palm-out at shoulder height, the smile gone, a stern stare right
+- `holy` (Elf saint): feet together, the lily staff upright in one hand, shaking the leather dice cup once beside her ear, the serene smile gone sly and cold, eyes on the right
 - `spirit-nature` (Elf oak-spirit shaman): crouched on her bare heels, one palm flat on the ground, spirit marks blazing green up her arm, the oak staff in her other hand, the oak spirit bristling at her feet, a fierce stare right
 - `faith` (Elf cloister sister): feet planted apart, the psalter open in one hand, the candle-lantern held up at head height in the other with its flame flaring white, a firm stare right
 - `draconic` (Elf wyrm herald): feet planted apart, the censer held up before her at chest height on its short chain, green scales shimmering on her cheeks and the backs of her hands, eyes glowing gold, a cold flat stare right
 - `animal-companion` (Elf deerhound warden): feet planted apart, one arm held out across the deerhound's chest to hold it back, the other hand raising the bone whistle to her lips, a stern glare to the right
 - `unorthodox-spirit` (Elf mask dancer): a low dancer's crouch on her bare feet, a fierce red carved mask held out at arm's length toward the right with its eyes glowing, her visible eye narrowed
-- `nature` (Elf druid): feet planted apart, wide awake, the vine staff gripped upright in both hands with thorns bristling along it, eyes open and blazing blue to the right
+- `nature` (Elf druid): bare feet apart, the vine staff planted upright, one foot lifted mid-stamp, thorns bursting along the staff, eyes snapped wide awake and blazing blue to the right
 - `athletics` (Elf cliff climber): feet planted apart, the rope coil over one shoulder, the grappling hook swinging slowly on a short length of rope at her side, chin up, the smirk gone, eyes narrowed to the right
 - `mining` (Elf lamp miner): feet apart, the pickaxe held upright beside her head in one hand, the other hand cupped over the candle lantern at her belt to dim it, the song stopped, eyes wide and hard to the right
-- `cooking` (Elf cook): feet planted apart, the tray held up before her as a shield, the ladle raised beside her face, a determined frown to the right
+- `cooking` (Elf cook): standing with her feet planted apart, the tray of bread rolls clutched tight to her chest, the wooden ladle raised by her cheek in a trembling hand, a flustered, determined frown
 - `crafting` (Elf sapper artificer): feet apart, knees bent, the carving knife held in reverse grip at her hip, the clockwork bird whirring in the air before her chest, ticking fast, eyes narrowed right
 - `tailoring` (Elf couturier): feet apart, the silk measuring cord snapped taut between both gloved fists at chest height, the shears hanging from her chatelaine, a glacial stare to the right
-- `survival` (Elf wilderness scout): crouched low on her bare feet, utterly still, the hunting knife held low before her, sniffing the air to the right, eyes narrowed
+- `survival` (Elf wilderness scout): on one bare foot with the other drawn up against her knee, still as a heron, the hunting knife held low, the waterskin at her hip, a dry hard stare right
 - `artistry` (Elf diva bard): feet apart, the silver harp held upright before her with both hands on the strings, a cold sulky glare to the right, the smile gone
 - `negotiation` (Elf merchant queen): feet apart, the ledger snapped shut against her chest, her ringed hand raised palm-up at chest height as if naming a favour owed, the abacus at her sash, cold eyes to the right
 - `leadership` (Elf war marshal): feet planted apart, the banner pole held upright before her in both hands with the flag beside her face, chin raised, a hard commanding stare to the right
 - `intimidation` (Elf press-gang sergeant): feet planted wide, the flail's chain wrapped once round her fist, the spiked ball swinging slowly by her knee, a dead-eyed stare to the right
 - `lore` (Elf archivist): feet apart, the scrolls tucked under one arm, the quill pointed to the right like a blade, glaring over her glasses
 - `smithing` (Elf smith): feet planted wide, the hammer gripped in both hands across her thighs, shoulders squared, the shyness gone, a steady stare to the right
-- `roguery` (Elf phantom thief): a low crouch on the balls of her feet, the dagger held in reverse grip before her face, her violet eyes narrowed over it to the right
-- `animal-handling` (Elf goose-warden): feet planted apart, the shepherd's crook gripped upright before her in both hands with the hook beside her face, a cold lofty stare to the right
+- `roguery` (Elf phantom thief): standing light on her toes, flicking a calling card out to the right between two fingers, the dagger in reverse grip at her hip, a sly cold smirk
+- `animal-handling` (Elf goose-warden): standing with her feet apart and her chin up, the crook held upright at arm's length before her with its hook turned toward the right, the other hand on her hip, a cold lofty stare
 - `doctor` (Elf herb-healer): feet planted apart, her arms held a little out from her sides in a shielding stance, the satchel at her hip, a firm stubborn stare to the right
 - `alchemy` (Elf poison alchemist): feet apart, a glowing green vial pulled from her bandolier and held up at eye level, the flask in her other hand, the smile gone, eyes hard to the right
 
@@ -246,15 +246,15 @@
 - `two-handed-graceful` (Elf moonblade avenger): standing with her feet together, the greatsword held upright before her, slowly wiping its leaf blade with a black cloth in her other hand, eyes closed, a cold calm face
 - `polearm` (Elf naginata noble): standing with her heels together, the naginata upright at her side, the back of one gauntleted hand raised to her lips in a haughty laugh, eyes closed
 - `weapon-and-shield` (Elf shield knight): standing with her feet apart, the kite shield resting on its point beside her, the mace in her other hand, wagging a scolding finger to the right, cheeks pink, eyes turned away
-- `dual-wield` (Elf saber dancer): standing with her bare feet crossed, both sabers held point-down together in one hand, blowing a kiss from the fingertips of the other with a wink
+- `dual-wield` (Elf saber dancer): on the balls of her bare feet, hips swaying, one saber balanced upright by its pommel on her fingertip at chest height, the other at her hip, a sultry smile
 - `single-weapon` (Elf duelist): standing with her heels together, the estoc held upright before her face in a fencer's salute, the basket hilt at her lips, a cool wink to the right
 - `unarmed` (Elf pit-fighter): bending forward from the waist with her feet apart, one wrapped hand held out low to the right to help a fallen foe up, a big friendly grin
 - `beast-form` (Elf wild-hunt huntress): standing with her feet apart, half-changed with small pale antlers on her brow and glowing green eyes, both hatchets crossed low before her hips, a cold satisfied smile
 - `unorthodox-melee` (Elf parasol duelist): a small curtsy with one foot slid behind the other, the closed parasol held point-down at her side, the other hand lifting the skirt hem, a prim smile
-- `bow` (Elf moonbow sentinel): standing with her feet together, the longbow planted upright beside her boot, one hand laid flat on the charred leaf at her collar, eyes closed, a faint grave smile
+- `bow` (Elf moonbow sentinel): standing with her feet together, the longbow held upright before her, her brow pressed to its silver-inlaid grip for a moment, eyes closed, a faint grave smile
 - `crossbow` (Elf lusty watchtower sniper): standing with her feet apart, the crossbow propped upright on her hip, two fingers of her other hand at her lips in a loud wolf-whistle, a wink
 - `throwing` (Elf chakram gyaru): a little twirl on the toes of one sandal, arms out at shoulder height with a chakram in each hand, her trinkets jingling, a sly smirk
-- `firearm` (Elf rifle sharpshooter): standing with her feet apart, the musket upright at her side, turned half away with her nose in the air, peeking back to the right with a faint blush
+- `firearm` (Elf rifle sharpshooter): standing with her feet apart, the musket grounded upright beside her, flicking one spent cartridge paper away with two fingers, chin up, a prickly frown with a faint blush
 - `unorthodox-ranged` (Elf blowpipe huntress): standing with her bare feet apart, arms crossed with the blowpipe upright in the crook of one elbow, a wry one-shouldered shrug
 - `fire-magic` (Elf flame witch): standing with one leg forward, the wand pointed to the right, a little firework of sparks bursting into a crown shape at its tip at head height, a smug grin
 - `frost-magic` (Elf cryomancer): standing with her feet together, the staff upright at her side, breathing out one small puff of frosty air, eyes closed, unimpressed
@@ -279,7 +279,7 @@
 - `survival` (Elf wilderness scout): standing with her bare feet apart, the knife in one hand, holding out one fat grub to the right between two fingers of the other, deadpan, offering it
 - `artistry` (Elf diva bard): standing with one heel forward, the harp at her hip, one gloved hand cupped behind her pointed ear for more applause, a radiant smile
 - `negotiation` (Elf merchant queen): standing with her feet apart, the ledger under her arm, the abacus at her sash, tucking one small gold token into her sash, a smooth satisfied smile
-- `leadership` (Elf war marshal): standing with her feet apart, the banner planted upright beside her, one gloved hand on her hip, the other dusting off her shoulder, a pampered proud smile
+- `leadership` (Elf war marshal): standing with her feet apart, the war banner upright in one gloved hand, the horn lifted to her lips in the other, sounding one proud victory call, cheeks puffed
 - `intimidation` (Elf press-gang sergeant): standing with her feet apart, the flail hanging from her belt's cudgel loop, cracking her knuckles in front of her chest, laughing
 - `lore` (Elf archivist): standing with her feet together, the other scrolls hugged to her chest, hiding a giddy grin behind one half-unrolled scroll, the quill in her hand, cheeks flushed
 - `smithing` (Elf smith): standing with her feet apart, the hammer held head-up at her side, the other hand rubbing the back of her neck, a shy flustered smile
@@ -315,7 +315,7 @@
 - `holy` (Elf saint): standing with her feet together, the lily staff in the crook of her arm, reading one small prayer book with a fan of playing cards hidden inside it, a sly smile
 - `spirit-nature` (Elf oak-spirit shaman): crouched on her bare heels, the oak staff leaning upright against her, setting one tiny paper party hat on the oak spirit sitting up in front of her, laughing
 - `faith` (Elf cloister sister): kneeling on both knees, the candle-lantern beside her knee, darning one sentry's grey wool sock stretched over her hand, earnest and focused
-- `draconic` (Elf wyrm herald): standing with her feet together, the censer hanging at her hip, reading one small scroll of the wyrm's insults held before her face, hiding a tiny smirk behind it
+- `draconic` (Elf wyrm herald): standing with her feet together, the jade censer at her belt, rehearsing the wyrm's next proclamation with one hand held out palm-up at shoulder height, deadpan, one corner of her mouth twitching
 - `animal-companion` (Elf deerhound warden): standing with her feet apart, wagging a scolding finger at the deerhound sitting guiltily at her feet with one stolen sausage in its mouth, trying not to smile
 - `unorthodox-spirit` (Elf mask dancer): standing with her bare feet apart, juggling three small carved masks in an arc at chest height, grinning in concentration
 - `nature` (Elf druid): sitting with one knee up, the vine staff leaning upright against her shoulder, blowing the seeds off one dandelion clock, eyes half-closed
@@ -330,7 +330,7 @@
 - `leadership` (Elf war marshal): standing with her ankles crossed, the banner leaning upright beside her, dabbing perfume from one small crystal bottle onto her wrist, eyes closed
 - `intimidation` (Elf press-gang sergeant): standing with one boot forward, the flail hanging from her belt loop, tying sailor's knots in one short length of rope, a rare soft smile
 - `lore` (Elf archivist): kneeling in seiza on her heels, the scrolls stacked by her knee, scribbling feverishly in one small notebook with the quill, cheeks flushed red, glancing sideways
-- `smithing` (Elf smith): sitting cross-legged, the hammer and tongs laid beside her, reading one thick dog-eared smithing manual held open in both hands, completely absorbed
+- `smithing` (Elf smith): sitting with one knee up, the hammer and tongs laid beside her, threading tiny beads onto one thin cord with her big careful fingers, a shy smile
 - `roguery` (Elf phantom thief): sitting sideways on her heels, the dagger in her thigh strap, writing one mocking note with a stub of pencil on her knee, giggling
 - `animal-handling` (Elf goose-warden): standing with her ankles crossed, the crook leaning upright against her, shining one orange-gold jacket button with a breath and a gloved thumb, smug
 - `doctor` (Elf herb-healer): standing with her feet together, the satchel at her hip, holding one sprig of chamomile under her nose, eyes closed, a soft smile
@@ -338,25 +338,25 @@
 
 ## rest
 
-- `two-handed-heavy` (Elf moon-axe executioner): sitting sideways with her legs folded under her, the great axe lying on the ground beside her, one small cup of pale tea held in both gloved hands (A: a small slow sip, eyes half-lidded; B: the cup lowered, a faint content sigh)
+- `two-handed-heavy` (Elf moon-axe executioner): sitting sideways with her legs folded under her, the great axe lying on the ground beside her, her gloved hands folded in her lap, head bowed (A: head bowed, a slow breath; B: head lifted, a faint solemn smile)
 - `two-handed-graceful` (Elf moonblade avenger): kneeling in seiza on her heels, the greatsword laid on the ground at her side, sipping from one cracked porcelain teacup held in both white-gloved hands (A: a small sip, eyes closed; B: the cup lowered to her lap, gazing into it, a quiet sigh)
 - `polearm` (Elf naginata noble): sitting on the ground with her legs folded neatly to one side, the naginata standing upright beside her, fanning herself with a small lace fan (A: fanning herself, eyes closed; B: the fan lowered, a satisfied little sigh)
-- `weapon-and-shield` (Elf shield knight): sitting on her kite shield laid flat on the ground, the mace beside her boot, gnawing one hard ship's biscuit held in both gauntlets (A: tapping the biscuit on the shield rim, clonk; B: biting it with a grimace, eyes watering)
+- `weapon-and-shield` (Elf shield knight): sitting on her kite shield laid flat on the ground, the mace beside her boot, rubbing a scuff off the shield's rim with her thumb (A: rubbing the scuff, scolding it under her breath; B: a satisfied, secretly warm little smile)
 - `dual-wield` (Elf saber dancer): sitting on the ground with one leg stretched out and the other knee bent, both sabers lying beside her, rubbing her bare ankle under the gold anklets (A: pressing her thumbs into her ankle, wincing; B: rolling the ankle, a relieved sigh)
 - `single-weapon` (Elf duelist): sitting on the ground leaning back on both hands with her legs stretched out, the estoc lying beside her, catching her breath (A: head tipped back, panting; B: head lowered, blowing the fringe off her face with a grin)
 - `unarmed` (Elf pit-fighter): sitting on the ground with one knee up, rewinding the white wrap round one fist (A: winding the wrap round her knuckles; B: flexing the wrapped fist, a bright grin)
 - `beast-form` (Elf wild-hunt huntress): sitting on the ground with one knee up and an arm resting on it, both hatchets lying beside her, chewing one strip of smoked venison jerky (A: tearing off a bite with her teeth; B: chewing, eyes half-closed, a lazy predator's look)
 - `unorthodox-melee` (Elf parasol duelist): sitting on the ground with her legs folded neatly to one side, the open parasol tilted beside her at head height to shade her face, dozing politely (A: eyes closed, the head nodding; B: one eye peeking open, a prim little yawn behind her glove)
 - `bow` (Elf moonbow sentinel): sitting cross-legged on the ground, the longbow laid on the ground beside her, hands resting on her knees, eyes closed in meditation (A: breathing in, the shoulders rising; B: a slow breath out, the shoulders dropping)
-- `crossbow` (Elf lusty watchtower sniper): sitting on the ground leaning back on one hand with one long leg stretched out and the other knee up, the crossbow leaning upright beside her, eating one juicy peach (A: a big juicy bite; B: licking the juice off her thumb with a grin)
+- `crossbow` (Elf lusty watchtower sniper): sitting on the ground with one long leg stretched out and the other knee up, the crossbow leaning upright beside her, the spyglass hanging at her neck, stretching both arms up to head height (A: arms stretched, a loud happy groan; B: arms dropped, a cheeky grin to the right)
 - `throwing` (Elf chakram gyaru): squatting deep on her heels with her knees apart, the chakrams on her belt, chewing gum, her elbows on her knees (A: chewing, eyes half-lidded; B: blowing one big pink bubble)
-- `firearm` (Elf rifle sharpshooter): sitting with her legs folded to one side, the musket leaning upright against her shoulder, nibbling one apple (A: a small bite; B: a prickly glance to the side, a faint blush)
+- `firearm` (Elf rifle sharpshooter): sitting with her legs folded to one side, the musket leaning upright against her shoulder, arms folded tight, chin up, refusing to look tired (A: eyes drooping, chin still up; B: snapping awake, a faint blush and a glare)
 - `unorthodox-ranged` (Elf blowpipe huntress): sitting on the ground with one bare foot pulled up across her other knee, the blowpipe leaning upright beside her, picking a thorn out of her sole (A: squinting at the sole of her foot; B: the thorn plucked out between two fingers, relieved)
 - `fire-magic` (Elf flame witch): kneeling up on both knees, the wand tucked through her sash, holding one baked sweet potato warmed by her own flame, blowing on it (A: blowing on it, cheeks puffed; B: a careful bite, eyes watering at the heat)
 - `frost-magic` (Elf cryomancer): sitting on the ground with her legs folded to one side, hugging the upright crystal staff with her cheek against it, dozing (A: eyes closed, mouth shut; B: a small snore bubble at her nose)
 - `lightning-magic` (Elf storm caller): sitting cross-legged on the ground, the staff lying beside her, one elbow on her knee and her chin in her hand (A: a huge yawn; B: mouth shut, eyes half-lidded and bored)
 - `dark-magic` (Elf dark sorceress): sitting on the ground with her legs stretched out and crossed at the ankle, leaning back on one hand, the skull staff lying beside her, holding one goblet of dark red wine (A: a slow sip; B: swirling the wine, a satisfied smirk)
-- `elemental-magic` (Elf seasons sorceress): lying curled on one side with her knees drawn up and her head pillowed on one arm, the staff lying along her back, a few fallen petals round her, dozing (A: asleep, a petal settling on her cheek; B: a sulky little sigh, a tiny frost cloud puffing over her head)
+- `elemental-magic` (Elf seasons sorceress): sitting with her knees drawn up and her arms round them, the staff leaning upright against her shoulder, chin on her knees, sulking, a tiny frost cloud hanging beside her face (A: a sulky pout, frost flakes falling; B: a languid sigh, the cloud melting into petals)
 - `blood-magic` (Elf thorn blood witch): kneeling in seiza on her heels, the bracer arm in her lap, picking ruby seeds out of one split pomegranate (A: picking out one seed with her fingertip; B: eating it, a soft adoring smile)
 - `unorthodox-magic` (Elf ink painter): sitting sideways with her legs folded, the long brush laid across her lap, her head tipped back and her eyes closed, listening to the wind (A: eyes closed, a slow calm breath; B: a loose strand of hair blown across her face, a small smile)
 - `fae` (Elf summer-court envoy): sitting on her heels with her knees together, her hands folded in her lap, eyes closed, a few rose petals drifting down round her (A: eyes closed, a slow languid breath; B: one eye open, a petal flicked away from her knee)
@@ -364,7 +364,7 @@
 - `spirit-nature` (Elf oak-spirit shaman): sitting with her legs stretched out in front of her, the staff lying beside her, the oak spirit sitting on her shins, sharing one handful of wild berries (A: popping one berry into her mouth; B: feeding one berry to the oak spirit, grinning)
 - `faith` (Elf cloister sister): kneeling on both knees behind the candle-lantern, hands folded in prayer, nodding off (A: head up, the eyes heavy; B: head nodded forward, a little snore)
 - `draconic` (Elf wyrm herald): sitting with her legs stretched out together, the censer set on the ground beside her, reaching forward to touch her toes (A: stretching forward, eyes squeezed shut; B: sitting back up, a flat relieved sigh)
-- `animal-companion` (Elf deerhound warden): sitting on her heels, the silver-grey deerhound lying beside her with its chin on her knee, sipping one cup of warm milk tea (A: a slow sip; B: the cup lowered, scratching the hound's chin)
+- `animal-companion` (Elf deerhound warden): sitting on her heels, the silver-grey deerhound lying beside her with its chin on her knee, stroking its long ears (A: stroking the ears, eyes half-closed; B: the deerhound sighing, a soft scolding smile)
 - `unorthodox-spirit` (Elf mask dancer): sitting with one knee up, the carved masks at her hip sash, sipping from one coconut shell through a reed straw (A: sipping, eyes half-closed; B: the coconut lowered, a happy sigh)
 - `nature` (Elf druid): curled up asleep on one side, knees drawn to her chest, the vine staff laid along her back, a compact ball (A: asleep, a soft smile; B: asleep, a small snore bubble, a flower opening on the staff)
 - `athletics` (Elf cliff climber): sitting on the ground with her legs folded to one side, the grappling hook and rope coil beside her, rubbing one sore forearm (A: pressing her thumb into the forearm, wincing; B: shaking the arm out, relieved)
@@ -374,15 +374,15 @@
 - `tailoring` (Elf couturier): sitting on the ground with her legs stretched out and crossed at the ankle, back perfectly straight, the shears at her chatelaine, eyes closed (A: a slow composed breath in; B: a breath out, checking her pocket watch)
 - `survival` (Elf wilderness scout): sitting with her knees drawn up under the leaf cape, the hunting knife in one hand on her knee, dozing with one eye open (A: both eyes shut; B: one eye snapping open, watching the right)
 - `artistry` (Elf diva bard): kneeling in seiza with her back straight, the silver harp beside her, hands resting on her thighs, eyes closed (A: a deep breath in, chest rising; B: a long breath out, a soft hum)
-- `negotiation` (Elf merchant queen): sitting cross-legged on the ground, the ledger and abacus beside her, peeling one orange in one long spiral (A: the peel spiralling down; B: one segment at her lips, a knowing smile)
-- `leadership` (Elf war marshal): sitting with her legs folded to one side, the banner upright beside her and the horn at her hip, nibbling one tiny iced cake from her gloved fingertips (A: a dainty bite; B: dabbing her lips, a pampered sigh)
+- `negotiation` (Elf merchant queen): sitting sideways with her legs folded, the ledger and abacus beside her, one hand idly toying with her heavy gold collar necklace, eyes half-lidded (A: fingers on the necklace, unreadable; B: a slow knowing smile)
+- `leadership` (Elf war marshal): sitting with her legs folded to one side, the banner upright beside her and the horn at her hip, one gloved hand held out before her, inspecting her fingertips (A: pouting at a speck on the glove; B: a pampered sigh)
 - `intimidation` (Elf press-gang sergeant): sitting with one knee up and her forearm draped over it, the flail lying beside her boot, taking a swig from one small dented rum flask (A: the flask tipped up; B: wiping her mouth with the back of her wrist, a grin)
-- `lore` (Elf archivist): sitting with her legs stretched out in front of her, the scrolls piled in her lap, eating one crisp green pear (A: a small crisp bite; B: chewing, eyes drifting to a scroll)
+- `lore` (Elf archivist): sitting with her legs stretched out, the scrolls piled in her lap, the quill's feather pressed to her lips, gazing dreamily into space (A: quill at her lips, dreamy, a flush rising; B: a flustered shake of the head)
 - `smithing` (Elf smith): sitting on her heels with her knees wide, the hammer lying beside her, eating noodles from one big bowl held at her chest with chopsticks (A: a big slurp; B: cheeks full, a shy happy look)
 - `roguery` (Elf phantom thief): sitting with one leg tucked under her and the other knee up, the dagger in her thigh strap, eating one stolen cream puff (A: a big bite, cream on her lip; B: wiping the cream off her lip with a thumb, a sly smirk)
 - `animal-handling` (Elf goose-warden): sitting on her heels, the crook lying beside her, peeling one big goose egg held in her gloved hands (A: picking at the shell; B: a bite of the egg, a smug look)
 - `doctor` (Elf herb-healer): sitting with her legs folded to one side, the satchel in her lap, wiping her brow with one linen cloth (A: dabbing her brow, eyes closed; B: the cloth lowered, a tired warm smile)
-- `alchemy` (Elf poison alchemist): sitting with her long legs crossed at the knee, leaning back on one hand, the flask beside her, nibbling one dark chocolate truffle (A: a small bite; B: licking the chocolate off a fingertip, a doting smile)
+- `alchemy` (Elf poison alchemist): sitting with her long legs crossed at the knee, leaning back on one hand, the flask beside her, the other hand pressed to her stomach, a faint green tint on her cheeks (A: a queasy wobble; B: a doting, reassuring smile)
 
 ## work
 
@@ -482,38 +482,38 @@
 
 ## shocked
 
-- `two-handed-heavy` (Elf moon-axe executioner): frozen still, the heavy-lidded eyes opened wide for once, the mouth a tiny o, a single sweat drop sliding down her cheek
+- `two-handed-heavy` (Elf moon-axe executioner): frozen: the solemn face unmoved, but her long ears drooping slowly down under the hood
 - `two-handed-graceful` (Elf moonblade avenger): a rare flicker: the cold grey eyes widened, a faint flush, the lips parted, one white-gloved hand rising to the violet ribbon at her throat
 - `polearm` (Elf naginata noble): indignant: the brows shot up, the mouth open in an affronted gasp, one gauntleted hand pressed to her breastplate, a cross-shaped vein mark on her forehead
-- `weapon-and-shield` (Elf shield knight): cartoonish fluster: her face bright red, steam puffing from both pointed ears, the eyes squeezed into arcs, a wobbly line mouth
+- `weapon-and-shield` (Elf shield knight): indignant: a scolding glare, the cheeks puffed out, one finger raised by her chin mid-lecture, the pointed ears flicked back
 - `dual-wield` (Elf saber dancer): flustered: a deep blush across her cheeks, the kohl-lined eyes wide, the dark-rose lips open in a gasp, one hand pressed to her coin-fringed top
 - `single-weapon` (Elf duelist): a nervous grin: teeth gritted in a forced cool smile, a big sweat drop, the eyes darting to the side, a faint blush
 - `unarmed` (Elf pit-fighter): cartoonish shock: the eyes turned to big round white circles, the toothy mouth a wide wobbly squiggle, the ponytail sprung straight up, a huge sweat drop
-- `beast-form` (Elf wild-hunt huntress): frozen still, the glowing green eyes shrunk to pinpricks, the faint smile stuck in place, a cold sweat drop on her temple
+- `beast-form` (Elf wild-hunt huntress): frozen: the polite smile held perfectly still, the green eyes glowing brighter, the lips drawn back a hair from her teeth in a low growl
 - `unorthodox-melee` (Elf parasol duelist): flustered: the rose-pink eyes huge, one lace-gloved hand flying to her open mouth, a pink flush, one ringlet sprung loose
 - `bow` (Elf moonbow sentinel): cartoonish deadpan: a flat blink, the eyes gone to two small dots, a small '...' bubble beside her head, the mouth a short line
 - `crossbow` (Elf lusty watchtower sniper): cartoonish shock: one eye bugged out huge, the other squeezed shut, a wavy squiggle mouth, a huge sweat drop on the brow
 - `throwing` (Elf chakram gyaru): a dramatic squawk: the turquoise eyes huge and teary, the glossy mouth wide open, the side ponytail flung out, a sweat drop
 - `firearm` (Elf rifle sharpshooter): flustered: her face flushed scarlet to the pointed ear tips, the eyes wide, the mouth open in a stammer, the hat knocked askew
-- `unorthodox-ranged` (Elf blowpipe huntress): frozen: her face drained pale, blue shadow lines down the forehead, beads of sweat, the gold eyes wide and fixed
-- `fire-magic` (Elf flame witch): cartoonish shock: swirling spiral eyes, a blushing face, the mouth a wobbly zigzag, a puff of smoke rising from her hair
+- `unorthodox-ranged` (Elf blowpipe huntress): frozen: the wry half-smile stuck in place, one brow cocked, the eyes narrowed and unblinking
+- `fire-magic` (Elf flame witch): cartoonish shock: the grand laugh choked off, the jaw dropped to her chest, the eyes huge and teary
 - `frost-magic` (Elf cryomancer): frozen stiff: the half-lidded eyes gone wide in a flat stare, a faint pink flush, a tiny icicle hanging from one ear tip
 - `lightning-magic` (Elf storm caller): cartoonish shock: her white hair standing straight up with static, the eyes wide, teeth clenched, tiny sparks popping round her head
 - `dark-magic` (Elf dark sorceress): indignant: the crimson eyes flared wide, the mouth open in an outraged hiss, a hot red flush of fury, one eyebrow twitching
 - `elemental-magic` (Elf seasons sorceress): cartoonish shock: the eyes wide, the mouth a small o, a little puff of snow and petals bursting around her head, cheeks pink
 - `blood-magic` (Elf thorn blood witch): frozen: the sweet smile stuck in place, the wide eyes gone dark and empty, a single sweat drop sliding down
 - `unorthodox-magic` (Elf ink painter): flustered: the dark eyes round, the cheeks pink, the mouth a small o, a spatter of fresh ink across one cheek
-- `fae` (Elf summer-court envoy): cartoonish shock: the eyes turned to big white circles, a wavy squiggle mouth, the rose circlet knocked askew, petals flying from her hair
+- `fae` (Elf summer-court envoy): indignant: an imperious gasp, the nose lifted high, the eyes narrowed in offence, rose petals bursting off her in a huff
 - `holy` (Elf saint): frozen: the saintly smile stuck in place, the eyes shut tight, a big sweat drop sliding down, one playing card slipping out of her sleeve
 - `spirit-nature` (Elf oak-spirit shaman): cartoonish shock: tiny dot eyes, the jaw dropped wide, leaves and twigs bursting out of her hair, a big sweat drop
 - `faith` (Elf cloister sister): flustered: the grey-blue eyes wide and watery, the lower lip wobbling, cheeks pink
-- `draconic` (Elf wyrm herald): cartoonish shock: the flat eyes gone wide, two puffs of green smoke shooting from her nostrils, the green scales flared across her cheeks
+- `draconic` (Elf wyrm herald): frozen deadpan: the face unchanged, but her eyes flashing gold for an instant and a few green scales shivering up across her cheek
 - `animal-companion` (Elf deerhound warden): flustered: the hazel eyes wide, cheeks pink, one hand pressed to her cheek
 - `unorthodox-spirit` (Elf mask dancer): cartoonish shock: the visible eye turned into a big white circle, a wavy squiggle mouth, the half-mask jolted crooked, a huge sweat drop
-- `nature` (Elf druid): cartoonish shock: the eyes gone blank, a little white ghost puff floating out of her open mouth
+- `nature` (Elf druid): flustered: jolted awake, the eyes blinking blearily, a leaf stuck to her cheek, the mouth a confused little 'mm?'
 - `athletics` (Elf cliff climber): frozen: the smug smirk stuck in place, her face drained, the eyes wide, a sweat drop, a puff of chalk dust
 - `mining` (Elf lamp miner): cartoonish shock: tiny dot eyes, the mouth frozen open mid-note, the cap's candle flame blown sideways, a big sweat drop
-- `cooking` (Elf cook): cartoonish shock: the eyes turned to big white circles, a wobbly squiggle mouth, a bread roll bouncing off her kerchief, a huge sweat drop
+- `cooking` (Elf cook): flustered: the eyes squeezed shut, a nervous 'ehehe', one hand rubbing the back of her head, a bread roll bouncing off her kerchief
 - `crafting` (Elf sapper artificer): cartoonish shock: her face blackened with soot, her hair frazzled, a small puff of black smoke beside her head, the eyes wide white circles
 - `tailoring` (Elf couturier): indignant: the cold violet eyes flared wide, the mouth open in an outraged gasp, one silver hairpin popping out of her bun
 - `survival` (Elf wilderness scout): frozen: the dry eyes barely widened, the mouth a flat line, a single sweat drop, a twig dropping out of her hair
@@ -521,7 +521,7 @@
 - `negotiation` (Elf merchant queen): frozen: the smooth smile stuck in place, one eye twitching, a single sweat drop sliding down
 - `leadership` (Elf war marshal): flustered: a shrill gasp, the turquoise eyes huge, both cheeks flushed, one crimson-gloved hand pressed to her breastplate
 - `intimidation` (Elf press-gang sergeant): indignant: the brows shot up and together, the mouth open mid-shout, a cross-shaped vein mark throbbing on her forehead
-- `lore` (Elf archivist): cartoonish shock: the eyes huge, the round glasses jumping off her nose, the mouth a round O, a sweat drop
+- `lore` (Elf archivist): flustered: her face scarlet, the glasses fogged over white, a scroll yanked up to hide her mouth
 - `smithing` (Elf smith): flustered: her face red to the tips of her long ears, the ears drooping, the eyes squeezed shut, tiny sweat drops
 - `roguery` (Elf phantom thief): frozen mid-wink: one eye still shut, the smirk stuck, a sweat drop sliding down
 - `animal-handling` (Elf goose-warden): cartoonish shock: an affronted squawk, the eyes huge, the mouth wide, the ponytail bristling, a goose feather fluttering loose

@@ -21,7 +21,7 @@
 - `lightning-magic` (Wolfkin storm punk): lounging in the air on an invisible seat, one leg crossed over the other, the forked lightning rod propped against her knee, puffing a smoke ring from the clay pipe, sparks crackling round her, a rude sneer at the viewer
 - `dark-magic` (Wolfkin shadow seductress): sitting sideways with her legs folded and her heavy black tail curled in front, the cursed grimoire open against her hip with purple shadow ribbons rising, one black-nailed finger crooked at the viewer, a doting smile
 - `elemental-magic` (Wolfkin eclipse sorceress): floating sideways across the panel with her legs together, fingers spread over one eye with the rest of her face clear, the other arm flung out with the four small moons circling that hand, the starry cape billowing
-- `blood-magic` (Wolfkin pack-blood witch): down on one knee, one cut palm held up and dripping, three small crimson wolf shapes leaping up from the drops and howling round her, the bone knife in her other hand, a grim burning look at the viewer
+- `blood-magic` (Wolfkin pack-blood witch): standing tall on bare feet apart, one cut palm swept out flinging blood drops that leap up as three small howling crimson wolf shapes, the bone knife reverse-gripped in her other hand, a grim burning look at the viewer
 - `unorthodox-magic` (Wolfkin looking-glass mage): kneeling and sitting back on her heels, the silver hand mirror held up beside her face toward the viewer, teal light spilling from its glass in a swirl of mirror shards, her quiet eyes on the viewer, lips barely parted
 - `fae` (Wolfkin fae-ring dancer): floating on tiptoe a hand's width off the ground in a slow pirouette, arms curved in a graceful arc, a whirl of fairy lights and glowing moths spiralling round her, the petal skirt swirling, a dreamy smile at the viewer
 - `holy` (Wolfkin temple saint): standing calmly with her weight on one hip, the golden staff upright in one hand, the other hand catching one arrow mid-air between two fingers beside her head without looking, the mantle swept, a cool half-smile at the viewer
@@ -30,7 +30,7 @@
 - `draconic` (Wolfkin dragon-pact gambler): leaning back on one hip with her feet apart, two bone dice tossed up from one hand, the glowing dragon tooth swinging at her chest, ember fire curling up from her mouth, a reckless fanged grin at the viewer
 - `animal-companion` (Wolfkin falconer): striding sideways across the panel with her gauntleted arm flung out as the hawk lands on it with its wings spread wide, the other hand cupped at her mouth mid-shout, a fierce toothy grin at the viewer
 - `unorthodox-spirit` (Wolfkin bone-reading undertaker): crouching low on her heels, casting a handful of knucklebones onto the ground before her with one lace-gloved hand, three small pale ghost-wolves rising from the bones and curling round her, glancing up at the viewer with a dry smirk
-- `nature` (Wolfkin den mother druid): sitting with her legs folded to one side, the herb bundle in her lap and the bone-handled sickle beside her, vines and wildflowers curling up round her, one hand held out to the viewer, a warm motherly smile
+- `nature` (Wolfkin den mother druid): standing with one wide hip out, one arm swept open in welcome, the herb bundle cradled in her other arm, the bone-handled sickle in her sash, her fluffy tail wagging, wildflowers bursting round her sandals, a warm motherly smile
 - `athletics` (Wolfkin fell-runner): bounding sideways across the panel in a long running leap, the hunting javelin held up in one hand, the waterskin swinging at her hip, her ponytail flying, a breathless sunny grin at the viewer
 - `mining` (Wolfkin klutz miner): tripping forward across the panel on one boot, the pickaxe flying up in one hand, the helmet candle flickering, a few pebbles tumbling round her, a flustered sheepish smile at the viewer
 - `cooking` (Wolfkin tavern cook): a gentle half-turn on one foot toward the viewer, the long wooden ladle raised to her lips for a taste, the heavy cleaver lowered at her side, the long skirt swirling, a soft warm smile at the viewer
@@ -40,8 +40,8 @@
 - `artistry` (Wolfkin skald): stepping forward with one boot, the gold lyre held up at her shoulder, strumming mid-verse, the fur cape swinging, glaring at the viewer with a flustered blush as if caught singing
 - `negotiation` (Wolfkin market haggler): mid-stride across the panel, the sack of bargains slung over one shoulder, counting off points on the fingers of her other hand, the brass coin scale swinging from her wrist, a big breathless grin at the viewer mid-sentence
 - `leadership` (Wolfkin banner captain): planted tall beside the company banner with her feet apart, its gold wolf streaming across the top of the panel, the slim sabre drawn and pointed forward-low, a determined, slightly nervous frown at the viewer
-- `intimidation` (Wolfkin parley bodyguard): standing square with her feet planted apart, arms folded under her bust, the long iron chain wrapped round one forearm and swinging down to her boots, a cold stone-faced stare at the viewer
-- `lore` (Wolfkin librarian): feet crossed, the sealed letter pressed to her lips in a hush, the ring of iron archive keys hanging from her other hand, looking at the viewer over the top of her glasses with a composed smile
+- `intimidation` (Wolfkin parley bodyguard): standing square on planted iron-toed boots, the long iron chain pulled taut between both iron-studded fists at chest height with a clink, a cold stone-faced stare at the viewer
+- `lore` (Wolfkin librarian): standing primly with her heels together, waving the sealed letter teasingly between two fingers at shoulder height, the ring of iron archive keys hooked on her other hand, a cool look at the viewer over her glasses
 - `smithing` (Wolfkin forge mistress): feet planted wide, dragging the edge of the freshly forged sword across the leather bracer on her raised forearm, sparks flying, the cross-peen sledge leaning against her leg, a gruff scowl at the viewer
 - `roguery` (Wolfkin honey-trap thief): stepping lightly sideways on her toes, one hand twirling a stolen ring of keys on one finger beside her face, the stiletto held low behind her hip in the other hand, a slow teasing wink at the viewer
 - `animal-handling` (Wolfkin horse trainer): swinging the lead rope out in a wide lasso loop around her with her feet apart, the curry brush in her other hand, her braid swinging, glancing shyly at the viewer with a soft half-smile
@@ -59,7 +59,7 @@
 - `unarmed` (Wolfkin pit brawler): standing square with her bare feet apart, her guard dropped, both taped fists hanging at her sides, chin pushed forward inviting a hit, a fierce grin to the right
 - `natural-weapons` (Wolfkin blood-moon clawfighter): standing loose with her feet apart, swaying a little, both clawed hands hanging at her sides, her tail swishing side to side, a wild grin to the right
 - `unorthodox-melee` (Wolfkin harvest reaper): standing with her feet together, the war scythe held upright at her side, its butt by her boot and the curved blade beside her hat, the other hand at the hat brim, smiling to the right
-- `bow` (Wolfkin silent archer): standing with her feet apart, the shortbow held low at her side in one hand, two fingers of the other hand resting on the arrows in the quiver at her hip, a deadpan look to the right
+- `bow` (Wolfkin silent archer): side-on to the right, boots together, the shortbow held low at her side in her left hand, two fingers of her right on the arrows in her hip quiver, a deadpan look
 - `crossbow` (Wolfkin arbalest sergeant): standing with her feet apart, the heavy arbalest held upright beside her by the stock like a cane, its stirrup resting by her boot, the other fist on her hip, a gruff scowl to the right
 - `throwing` (Wolfkin lusty knife-thrower): standing with her hip cocked, the betting slate held at her hip in one hand, one slim throwing knife pointing down between two fingers of the other, a cocky smirk to the right
 - `firearm` (Wolfkin grenadier): standing with her feet apart, the musket held upright against her right side, its butt in her right palm at the hip, the bayonet pointing straight up, the left arm loose
@@ -74,20 +74,20 @@
 - `fae` (Wolfkin fae-ring dancer): swaying on her bare feet in a slow dance step, one hand at shoulder height with three fairy lights bobbing over her fingers, a dreamy smile to the right
 - `holy` (Wolfkin temple saint): standing with her feet together, the golden staff held upright at her side, its halo ring glowing beside her head, the other hand open at her waist, eyes half-closed to the right
 - `spirit-nature` (Wolfkin thunder shaman): a wide stance with her bare feet apart, the war drum slung at her hip, the bone-hung staff upright in one hand, the little storm cloud crackling at her shoulder, a fierce grin to the right
-- `faith` (Wolfkin pilgrim): standing with her bare feet apart, the pilgrim's staff upright in one hand, its butt by her foot, the holy-water gourd at her hip, a serene look to the right
+- `faith` (Wolfkin pilgrim): bare feet together, head slightly bowed, the pilgrim's staff upright in her right hand, butt by her foot, the left hand flat on her chest, the gourd at her hip, serene, facing right
 - `draconic` (Wolfkin dragon-pact gambler): standing slouched with her feet apart, thumbs hooked in her belt, the dragon tooth glowing on its cord at her chest, a curl of smoke at her lips, a reckless grin to the right
 - `animal-companion` (Wolfkin falconer): standing with her feet apart, the forearm-long hawk perched on her gauntleted left forearm held at chest height, her right hand on her hip, a toothy grin to the right
 - `unorthodox-spirit` (Wolfkin bone-reading undertaker): standing with her feet apart, the knucklebone pouch at her belt, rattling three knucklebones loosely in one lace-gloved hand at her hip, one small pale ghost-wolf curled at her boots, a dry look to the right
-- `nature` (Wolfkin den mother druid): standing with her feet apart, the bone-handled sickle held low in one hand, the herb bundle tucked in the crook of her other arm, a warm protective smile to the right
+- `nature` (Wolfkin den mother druid): a sheltering stance, feet planted wide, shoulders squared, the bone-handled sickle low in her right hand, the herb bundle in the crook of her left arm, a protective smile right
 - `athletics` (Wolfkin fell-runner): bouncing lightly on the balls of her feet, the hunting javelin held upright in one hand, its butt by her moccasin, the waterskin at her hip, a sunny grin to the right
-- `mining` (Wolfkin klutz miner): standing with her feet apart, the pickaxe held upright at her side by the handle, the other hand nudging the dented helmet straight, a sheepish smile to the right
-- `cooking` (Wolfkin tavern cook): standing with her feet apart, the heavy cleaver held at her hip in one hand, the long wooden ladle upright in the other, a soft smile to the right
-- `crafting` (Wolfkin tomboy carpenter): standing with her feet apart, the claw hammer in her right hand at her hip, the long carpenter's saw held upright in her left hand with its tip by her boot, a cocky grin to the right
+- `mining` (Wolfkin klutz miner): teetering off-balance on one foot, the pickaxe held upright at her side by the handle, the other hand nudging the dented helmet straight, a sheepish smile to the right
+- `cooking` (Wolfkin tavern cook): feet close together, head tilted gently, the heavy cleaver point-down at her right hip, the long wooden ladle upright in her left hand, a soft sad smile to the right
+- `crafting` (Wolfkin tomboy carpenter): a lanky slouch on one leg, hip jutted, the claw hammer twirled at her right hip, the long saw upright in her left hand with its tip by her boot, a cocky grin to the right
 - `tailoring` (Wolfkin fashion queen): standing with her heels together and her weight on one hip, the tailor's shears held beside her face snipping the air, the measuring tape round her neck, nose in the air to the right
 - `survival` (Wolfkin lone tracker): a wary low stance with her bare feet apart, the hunting knife in reverse grip at her hip, the rolled bedroll strapped on her back, ears swivelled forward to the right
-- `artistry` (Wolfkin skald): standing with her feet apart, the gold lyre held at her hip in one arm, the other hand on her hip, a proud look to the right, cheeks faintly pink
-- `negotiation` (Wolfkin market haggler): standing with her feet apart, the brass coin scale dangling from one hand, the sack of bargains on her hip in the other arm, a chatty grin to the right
-- `leadership` (Wolfkin banner captain): standing with her feet apart, the banner pole held upright before her in both hands and hugged close, the sabre at her hip, a determined frown to the right
+- `artistry` (Wolfkin skald): one boot set forward on its heel to stamp a beat, the gold lyre at her hip in her left arm, the right hand raised open at shoulder height mid-verse, proud, cheeks pink, facing right
+- `negotiation` (Wolfkin market haggler): leaning in from the waist, one foot forward, the brass coin scale swinging from her right hand, the sack of bargains on her left hip, a chatty grin to the right
+- `leadership` (Wolfkin banner captain): knees locked, shoulders tense, the banner pole upright beside her in her right hand, butt by her boot, the left hand gripping the sabre hilt at her hip, a determined frown right
 - `intimidation` (Wolfkin parley bodyguard): standing with her feet planted apart, one iron-studded fist wrapped in the long iron chain at her hip, the slack swinging by her knee, a cold stare to the right
 - `lore` (Wolfkin librarian): standing with her feet together, the ring of iron archive keys hanging from one hand at her hip, the sealed letter held between two fingers of the other at her chest, a cool look to the right
 - `smithing` (Wolfkin forge mistress): a wide planted stance, the cross-peen sledge held head-down at her side in one hand, the freshly forged sword upright in the other, a gruff scowl to the right
@@ -198,7 +198,7 @@
 - `two-handed-graceful` (Wolfkin fencing master): a low side-on fencing guard with her knees bent, the longsword held upright before her face in both hands, one golden eye past the blade, the grin gone
 - `polearm` (Wolfkin spear huntress): feet apart, the spear planted upright, both hands on its shaft at head height, the gold winged blade beside her face, leaning into it, a cold silver stare to the right
 - `weapon-and-shield` (Wolfkin bouncer shieldmaiden): feet apart, the tower shield propped upright beside her, the war hammer's head smacked into her open palm at chest height, a sullen glare to the right with one fang over her lip
-- `dual-wield` (Wolfkin twin-blade punk): a low crouch on the balls of her feet, both short swords crossed in reverse grip before her chest, silver eyes wide open over the blades
+- `dual-wield` (Wolfkin twin-blade punk): slouched with her feet apart, one short sword pointed lazily at the right at arm's length, the other hanging loose, one half-lidded eye opening, a bored, menacing stare
 - `single-weapon` (Wolfkin sabre diva): feet apart, the sabre in one hand and its gilt sheath in the other, crossed at the wrists at chest height, a cold, superior look down her nose to the right
 - `unarmed` (Wolfkin pit brawler): feet planted wide, one taped fist raised by her chin, wiping a trickle of blood from her split lip with the other thumb, the grin only wider, amber eyes narrowed to the right
 - `natural-weapons` (Wolfkin blood-moon clawfighter): standing with her head pushed forward, sniffing toward the right, lips curling off her fangs, clawed hands curled at her hips, the fur mantle bristling
@@ -218,16 +218,16 @@
 - `fae` (Wolfkin fae-ring dancer): standing still on both bare feet, both palms raised outward at chest height, the fairy lights frozen in a glowing ring around her, eyes for once sharp, staring right
 - `holy` (Wolfkin temple saint): feet apart, eyes closed, the golden staff upright at her side with its halo ring spinning, two fingers pressed to the gold dot between her brows, face turned to the right
 - `spirit-nature` (Wolfkin thunder shaman): feet planted wide, the bone-hung staff raised at shoulder height to strike the war drum at her hip, the storm cloud crackling dark at her shoulder, a fierce glare to the right
-- `faith` (Wolfkin pilgrim): feet apart, the pilgrim's staff held upright in one hand, the other palm raised outward at chest height, prayer beads swinging from the wrist, the gourd at her hip, a calm unwavering stare
+- `faith` (Wolfkin pilgrim): standing with her bare feet apart, the pilgrim's staff planted upright, pulling the cork from the holy-water gourd with her teeth, the serene smile kept but the eyes hard to the right
 - `draconic` (Wolfkin dragon-pact gambler): feet apart, head lowered, smoke curling from her nostrils, one fist gripping the glowing dragon tooth at her chest, ember eyes fixed to the right
 - `animal-companion` (Wolfkin falconer): feet apart, the hawk mantled on her gauntleted arm, her free hand shading her eyes, both of them staring hard to the right
 - `unorthodox-spirit` (Wolfkin bone-reading undertaker): feet apart, holding one knucklebone up at eye level between two lace-gloved fingers, a small pale ghost-wolf bristling at her boots, a cold grey stare to the right
 - `nature` (Wolfkin den mother druid): feet planted wide, the bone-handled sickle raised before her chest, the herb bundle at her hip, fangs bared in a protective glare to the right, her tail bristling
 - `athletics` (Wolfkin fell-runner): feet apart, the javelin raised by her head in a thrower's grip, point angled forward, the other arm stretched out to aim right, the grin gone, eyes fixed to the right
 - `mining` (Wolfkin klutz miner): feet braced apart, one hand holding the dented helmet down on her head, the pickaxe gripped upright in the other, ears flat, an earnest frown to the right
-- `cooking` (Wolfkin tavern cook): feet planted apart, the heavy cleaver held upright before her chest in both hands, the ladle hooked at her apron strings, a sad steady look to the right
+- `cooking` (Wolfkin tavern cook): feet planted apart, the ladle tucked in her apron strings, the heavy cleaver low at her side, her other hand pressed to her laced bodice, a sad, steady look to the right
 - `crafting` (Wolfkin tomboy carpenter): feet planted apart, the long saw held upright in front of her, sighting down its edge with one eye shut, the claw hammer in her other hand
-- `tailoring` (Wolfkin fashion queen): feet apart, the measuring tape stretched taut between both hands at chest height, the shears at her hip, a picky squint to the right, sizing up
+- `tailoring` (Wolfkin fashion queen): standing hip-cocked, the open shears pointed at the right, the measuring tape cracked out like a whip from her other hand, nose in the air, a picky frown
 - `survival` (Wolfkin lone tracker): crouched with her feet apart, sniffing the air to the right, the knife held low in reverse grip, the bedroll on her back, ears pricked, eyes narrowed
 - `artistry` (Wolfkin skald): feet planted apart, the gold lyre hugged to her chest in one arm, the other fist clenched at her side, cheeks pink, a fiery glare to the right
 - `negotiation` (Wolfkin market haggler): feet apart, the brass coin scale held out toward the right with one coin dropped in its pan, the sack at her hip, eyes narrowed, the grin gone shrewd
@@ -237,7 +237,7 @@
 - `smithing` (Wolfkin forge mistress): feet planted wide, the cross-peen sledge gripped upright in both fists before her chest, the sword stuck point-down in the ground beside her, a hard glare to the right
 - `roguery` (Wolfkin honey-trap thief): standing with one hip out, the stiletto hidden behind her back, the other hand resting at her laced neckline, a sweet smile with cold eyes to the right
 - `animal-handling` (Wolfkin horse trainer): feet apart, the lead rope coiled tight in one fist at her hip, the curry brush in her belt, ears flat back, a quiet firm stare to the right
-- `doctor` (Wolfkin plague doctor): feet apart, both hands stacked on the brass cap of the cane planted upright before her, the satchel at her hip, a cold clinical stare to the right
+- `doctor` (Wolfkin plague doctor): standing with her feet apart, the brass-capped cane tucked under one arm, two fingers pressed to her own wrist as if taking a pulse, the satchel at her hip, a cold clinical stare to the right
 - `alchemy` (Wolfkin poison perfumer): feet apart, one tiny copper bottle held up before her face between two fingers with a thumb on the cork, the chatelaine at her hip, a cold sly stare to the right
 
 ## victory
@@ -253,8 +253,8 @@
 - `unorthodox-melee` (Wolfkin harvest reaper): standing with her feet together, the war scythe upright beside her, tipping the straw hat low with two fingers, humming with her eyes closed, a cruel little smile
 - `bow` (Wolfkin silent archer): standing with her feet together, the shortbow held low in one hand, a tiny two-finger V-sign at chest height with the other, the deadpan face unchanged
 - `crossbow` (Wolfkin arbalest sergeant): standing with her feet apart, the arbalest hugged upright in one arm, rubbing her sore cranking shoulder with the other hand, ears flat, a grudging grunt of a smile
-- `throwing` (Wolfkin lusty knife-thrower): standing with her hip cocked and her feet crossed, blowing a kiss off her fingertips to the right with a wink, a throwing knife twirling in the other hand
-- `firearm` (Wolfkin grenadier): standing at attention with her heels together, the musket at order arms beside her boot, a crisp salute to the brow with the other hand
+- `throwing` (Wolfkin lusty knife-thrower): standing with her hip cocked and her feet apart, chalking a fat tally onto the betting slate at her hip, one slim throwing knife clenched crosswise in her teeth, a cocky smirk
+- `firearm` (Wolfkin grenadier): standing at ease with her feet apart, the musket grounded upright beside her, wiping the powder smoke off her cheek with the back of her glove, one ear flicking, a level stare
 - `unorthodox-ranged` (Wolfkin atlatl huntress): standing with her weight on one hip, the dart bundle at her hip, cupping one hand at her mouth to jeer to the right, the spear-thrower twirling in the other hand
 - `fire-magic` (Wolfkin fire temptress): standing with one foot pointed forward, one war fan open over her mouth, her eyes smiling over it, the other fan closed at her hip
 - `frost-magic` (Wolfkin frost maiden): standing with her feet together, the ice-crystal wand held to her lips, blowing a soft puff of snowflakes off its tip to the right, a sweet possessive smile
@@ -262,7 +262,7 @@
 - `dark-magic` (Wolfkin shadow seductress): standing with her hip cocked, the black grimoire hugged to her chest, the other hand patting the air at chest height as if patting a head, a doting smile, eyes closed
 - `elemental-magic` (Wolfkin eclipse sorceress): a dramatic pose with her feet crossed, one hand covering one eye, the other arm raised to head height with the four moons circling the hand, laughing grandly
 - `blood-magic` (Wolfkin pack-blood witch): standing with her bare feet apart, the bone knife lowered, her other hand resting on the head of a small crimson wolf shape sitting at her feet, a rare small smile
-- `unorthodox-magic` (Wolfkin looking-glass mage): standing with her feet together, the silver hand mirror hugged to her chest, a small shy bow to the right, a soft smile
+- `unorthodox-magic` (Wolfkin looking-glass mage): feet together, the silver hand mirror held low at her side, a teal beam from its glass drawing a ring of light round her boots, ears relaxed, a small rare smile
 - `fae` (Wolfkin fae-ring dancer): standing on her bare feet, clapping her hands softly at chest height, three fairy lights popping like tiny fireworks around her, a dreamy laugh
 - `holy` (Wolfkin temple saint): standing with her feet together, the golden staff upright at her side, one finger raised to her lips with a knowing wink
 - `spirit-nature` (Wolfkin thunder shaman): standing with her feet wide, fists on her hips, head thrown back laughing, the staff upright in the crook of her arm and the war drum at her hip, the storm cloud rumbling at her shoulder
@@ -279,7 +279,7 @@
 - `survival` (Wolfkin lone tracker): standing with her feet apart, wiping the hunting knife on her cloak edge and sheathing it, the bedroll on her back, a wary glance to the right
 - `artistry` (Wolfkin skald): standing with her feet apart, the lyre at her hip, pointing to the right while looking away, cheeks bright pink, a huffy glare
 - `negotiation` (Wolfkin market haggler): standing with her feet apart, hugging the bulging sack of bargains, a triumphant laugh, the brass coin scale swinging from her wrist
-- `leadership` (Wolfkin banner captain): standing with her feet apart, the banner planted upright beside her, hugging the map case to her chest with a relieved sigh, the sabre at her hip
+- `leadership` (Wolfkin banner captain): up on her toes, the banner pole waved in a small proud circle so the gold wolf ripples, the sabre at her hip, a shaky giddy grin
 - `intimidation` (Wolfkin parley bodyguard): standing perfectly still with her feet apart, the iron chain wound round her fist, one single slow nod to the right, stone-faced
 - `lore` (Wolfkin librarian): standing with her feet together, pushing her glasses up her nose with one finger, the sealed letter and the keys in her other hand, a knowing smile
 - `smithing` (Wolfkin forge mistress): standing with her feet apart, the sledge leaning against her leg, giving the freshly forged sword one approving knock on its flat with a knuckle, a grudging grunt
@@ -298,7 +298,7 @@
 - `single-weapon` (Wolfkin sabre diva): standing with her weight on one hip, the sabre sheathed at her hip, checking one small gilt hand mirror at face height, fixing one golden curl with a fingertip
 - `unarmed` (Wolfkin pit brawler): standing on one foot with the other knee lifted, cracking one walnut in her taped fist, popping the meat into her mouth, grinning
 - `natural-weapons` (Wolfkin blood-moon clawfighter): standing with her feet apart, bent forward with her head bowed, scratching behind one ear with a claw tip, eyes closed in bliss, tail wagging
-- `unorthodox-melee` (Wolfkin harvest reaper): standing with her weight on one hip, the war scythe leaning upright against her shoulder, plucking the petals from one red poppy one by one, humming
+- `unorthodox-melee` (Wolfkin harvest reaper): standing with her weight on one hip, the war scythe leaning upright against her shoulder, one small golden pumpkin cradled on her other hip, patting it with a serene, faintly cruel smile
 - `bow` (Wolfkin silent archer): sitting cross-legged on the ground, the shortbow laid beside her, a cat's cradle of spare bowstring stretched between her fingers at chest height, deadpan
 - `crossbow` (Wolfkin arbalest sergeant): sitting hunched on the ground with her knees apart, the arbalest leaning upright against her shoulder, darning a hole in one grey wool sock, grumbling
 - `throwing` (Wolfkin lusty knife-thrower): standing with her feet apart, the knife bandolier across her chest, leafing through one little black book of names, crossing one out with a grin
@@ -307,7 +307,7 @@
 - `fire-magic` (Wolfkin fire temptress): standing with her weight on one hip, both war fans closed in one hand, puzzling over one stolen battle plan held upside down in the other, head tilted
 - `frost-magic` (Wolfkin frost maiden): standing with her weight on one hip, the ice-crystal wand in one hand, rereading one love letter sealed in a clear block of ice held in the other, a dreamy blush
 - `lightning-magic` (Wolfkin storm punk): standing with her feet apart, the lightning rod leaning upright against her shoulder, the clay pipe in her teeth, combing static out of her frizzy tail, sparks crackling
-- `dark-magic` (Wolfkin shadow seductress): standing with her weight on one hip, the grimoire tucked under one arm, admiring herself in one hand mirror held at face height, smoothing one ear with her black-nailed fingers, a pleased smile
+- `dark-magic` (Wolfkin shadow seductress): standing with her weight on one hip, the grimoire tucked under one arm, stroking her own fluffy tail curled round her hip, cooing at how soft it is, a pleased smile
 - `elemental-magic` (Wolfkin eclipse sorceress): standing with her weight on one hip, reading aloud from one small leather notebook of her own battle cries, her free hand raised theatrically, the four moons circling her shoulder
 - `blood-magic` (Wolfkin pack-blood witch): sitting on the ground with one knee up, carving one small bone wolf figure with the bone knife, a quiet sad look
 - `unorthodox-magic` (Wolfkin looking-glass mage): standing with her weight on one foot, the silver hand mirror held at face height, whispering to it, one wolf ear tilted toward it to listen, a small smile
@@ -315,7 +315,7 @@
 - `holy` (Wolfkin temple saint): standing with her weight on one hip, the golden staff leaning upright against her shoulder, turning up the top card of one small fortune deck, a knowing smile
 - `spirit-nature` (Wolfkin thunder shaman): standing with her feet apart, the war drum at her hip and the staff leaning upright against her leg, arguing with the little storm cloud at her face height, jabbing it with one finger
 - `faith` (Wolfkin pilgrim): kneeling on one knee, the staff leaning upright against her shoulder and the gourd at her hip, inking one new shrine stamp into a worn little pilgrim's booklet, delighted
-- `draconic` (Wolfkin dragon-pact gambler): standing with her feet apart, the dragon tooth at her chest, shaking two bone dice in a cupped fist beside her ear, eyes squeezed shut for luck
+- `draconic` (Wolfkin dragon-pact gambler): standing with her feet apart, the dragon tooth at her chest, flipping one gold coin to head height and calling it before it lands, a cocky grin
 - `animal-companion` (Wolfkin falconer): standing with her feet apart, the hawk perched on her gauntleted arm, feeding it one strip of raw meat from her pouch, chattering to it
 - `unorthodox-spirit` (Wolfkin bone-reading undertaker): sitting with her legs crossed at the knee, the knucklebone pouch at her belt, reading the obituaries in one folded broadsheet, a dry amused smirk
 - `nature` (Wolfkin den mother druid): sitting with her legs folded to one side, the sickle tucked in her sash, knitting one long scarf on two needles, a ball of yarn in her lap, humming
@@ -327,57 +327,57 @@
 - `survival` (Wolfkin lone tracker): standing with her feet apart, the knife at her hip and the bedroll on her back, studying one tuft of animal fur pinched between her fingers, sniffing it
 - `artistry` (Wolfkin skald): standing with her feet apart, the gold lyre at her hip, raising one drinking horn of mead to her lips, a flushed proud grin
 - `negotiation` (Wolfkin market haggler): standing with her feet apart, the sack of bargains at her feet and the scale at her hip, sniffing one ripe melon from her bargains, delighted
-- `leadership` (Wolfkin banner captain): standing with her feet together, the banner leaning upright against her shoulder and the sabre at her hip, rehearsing a speech from one small note card, lips moving, ears twitching
+- `leadership` (Wolfkin banner captain): standing with her feet together, the banner leaning upright against her shoulder and the sabre at her hip, practising a crisp salute at her brow, checking her elbow, ears twitching anxiously
 - `intimidation` (Wolfkin parley bodyguard): standing with her feet apart, the iron chain hanging from her fist, popping one sugar candy into her mouth, still stone-faced
-- `lore` (Wolfkin librarian): sitting with her legs crossed at the knee, the keys at her hip and the letter in her belt, reading one small locked diary picked open, one eyebrow raised in amusement
+- `lore` (Wolfkin librarian): sitting with her legs crossed at the knee, the keys at her hip and the letter in her belt, twirling the ring of iron archive keys round one finger, a composed knowing smile
 - `smithing` (Wolfkin forge mistress): standing with her feet apart, the sledge and the sword leaning upright against her legs, admiring one tiny wrought-iron rose she forged, held at eye level, a grudging soft look
 - `roguery` (Wolfkin honey-trap thief): standing with her weight on one hip, the stiletto in her boot strap, holding one stolen pearl necklace up against her throat, admiring it, a pleased smile
 - `animal-handling` (Wolfkin horse trainer): standing with her feet apart, the rope coiled at her hip and the curry brush in her belt, counting a few coins on her palm for one more lame horse, a worried little frown
 - `doctor` (Wolfkin plague doctor): standing with her weight on one hip, the cane hooked over her forearm, gazing at the open silver pocket watch held in her palm, a rare sad softness
-- `alchemy` (Wolfkin poison perfumer): standing with her weight on one hip, the chatelaine of bottles at her hip, smelling one white lily held under her nose, eyes closed
+- `alchemy` (Wolfkin poison perfumer): standing with her weight on one hip, the chatelaine of bottles at her hip, holding one tiny copper scent bottle up to the light at eye level, turning it, a sly smile
 
 ## rest
 
 - `two-handed-heavy` (Wolfkin jarl's axe-maiden): sitting on the ground hugging one knee, the other leg folded, the great axe laid beside her, chin high (A: eyes closed, basking in the sun; B: one eye opening, a proud smirk)
 - `two-handed-graceful` (Wolfkin fencing master): sitting on the ground with one knee up and an arm draped over it, the longsword leaning upright against her shoulder, eating one big sausage on a stick (A: a huge bite of the sausage; B: chewing with bulging cheeks, eyes shut in bliss)
-- `polearm` (Wolfkin spear huntress): kneeling in seiza on her heels, back straight, the spear laid on the ground beside her knees, peeling one boiled egg with neat precise fingers (A: peeling away the shell; B: one small precise bite)
+- `polearm` (Wolfkin spear huntress): kneeling in seiza on her heels, back straight, the spear laid on the ground beside her knees, tightening the strap of one gold vambrace with neat tugs (A: a tug, a stern frown; B: a curt satisfied nod)
 - `weapon-and-shield` (Wolfkin bouncer shieldmaiden): sitting with her knees drawn up and her arms around them, the tower shield propped upright beside her, the war hammer by her boot (A: a huge yawn, one fang showing; B: chin on her knees, a sullen sigh)
 - `dual-wield` (Wolfkin twin-blade punk): sitting cross-legged on the ground, both short swords planted upright before her, her forehead resting on their crossed hilts, asleep (A: asleep, a snot bubble swelling at her nose; B: the bubble popped, one ear flicking)
 - `single-weapon` (Wolfkin sabre diva): curled up on her side with her tail wrapped round her, knees drawn in, the sheathed sabre laid along her back, taking a beauty nap (A: asleep, a small smile; B: one eye cracked open, checking no one saw)
-- `unarmed` (Wolfkin pit brawler): sitting on her heels with her knees wide, gnawing one big roast turkey leg held in a taped fist (A: a huge tearing bite; B: laughing with her cheeks full)
+- `unarmed` (Wolfkin pit brawler): sitting on her heels with her knees wide, prodding a fresh bruise on her ribs with one taped fist (A: a poke, a wince; B: a big laugh, head tipped back)
 - `natural-weapons` (Wolfkin blood-moon clawfighter): sitting with her legs stretched out, gnawing one big meaty bone held in both clawed hands (A: gnawing the bone, eyes closed; B: the tail thumping the ground, a happy hum)
 - `unorthodox-melee` (Wolfkin harvest reaper): standing with her boots apart, leaning on the war scythe planted upright, both hands stacked on the snath and her cheek resting on them (A: humming, eyes closed; B: one eye opened, a cruel little smile)
 - `bow` (Wolfkin silent archer): sitting with her legs folded to one side, the shortbow laid beside her, one small cup of tea held in both hands (A: a small sip, ears flicking; B: the cup lowered, a tiny content sigh)
 - `crossbow` (Wolfkin arbalest sergeant): sitting on the ground with one leg tucked under and the other knee up, the arbalest leaning upright beside her, kneading her sore cranking forearm (A: kneading the forearm, grumbling, ears flat; B: flexing the fingers, a grudging sigh)
 - `throwing` (Wolfkin lusty knife-thrower): sitting on her heels with her knees apart, the knife bandolier across her chest, one leather wineskin in her hand (A: a long swig, head tipped back; B: wiping her mouth with the back of her hand, a hungry smirk)
-- `firearm` (Wolfkin grenadier): sitting on the ground with her legs stretched straight out together, the musket leaning upright against her shoulder, holding one hard ship's biscuit (A: tapping the biscuit on her knee with a clonk; B: biting it, unflinching)
+- `firearm` (Wolfkin grenadier): sitting on the ground with her legs stretched straight out together, the musket leaning upright against her shoulder, back straight, eyes closed, perfectly still (A: a slow even breath; B: one ear turning to the right)
 - `unorthodox-ranged` (Wolfkin atlatl huntress): sitting with one leg stretched out and the other foot tucked against its knee, the spear-thrower and dart bundle beside her, eating wild blackberries from her palm (A: popping one berry into her mouth; B: chewing with purple-stained lips, smug)
 - `fire-magic` (Wolfkin fire temptress): sitting with her legs crossed at the knee, leaning back on one hand, both closed war fans in her lap, holding one small cup of chilled plum wine (A: a slow sip; B: the cup lowered, a sultry sigh)
 - `frost-magic` (Wolfkin frost maiden): sitting with her legs folded to one side, the wand in her lap, her fluffy tail curled round into her arms and hugged to her bust, her cheek on it, dozing (A: eyes closed, a tiny frosty breath; B: a sleepy murmur, the tail hugged tighter)
 - `lightning-magic` (Wolfkin storm punk): sitting sprawled with her legs out, leaning back on both hands, the lightning rod laid beside her, napping with the clay pipe drooping from her lips (A: a slow puff of smoke rising from the pipe; B: a lazy snore, sparks fizzing in her hair)
-- `dark-magic` (Wolfkin shadow seductress): sitting with her legs folded to one side, leaning on the closed black grimoire, eating one slice of dark cherry cake from a small plate (A: a small forkful; B: a satisfied hum, eyes closed)
+- `dark-magic` (Wolfkin shadow seductress): sitting with her legs folded to one side, leaning on the closed black grimoire, her cheek resting on one hand, sighing sweetly (A: a dreamy sigh, eyes half-lidded; B: a mocking little giggle)
 - `elemental-magic` (Wolfkin eclipse sorceress): sitting on the ground with her legs folded to one side, the four small moons circling lazily around her knees (A: eyes closed, humming; B: eyes open, poking one moon with a fingertip)
-- `blood-magic` (Wolfkin pack-blood witch): sitting on the ground with one knee up and an arm draped over it, the bone knife at her hip, chewing one strip of dried venison (A: tearing a bite off the strip; B: chewing slowly, eyes closed)
+- `blood-magic` (Wolfkin pack-blood witch): sitting on the ground with one knee up and an arm draped over it, the bone knife at her hip, winding a strip of cloth round a cut on her palm (A: winding the cloth; B: tying it off with her teeth, grim)
 - `unorthodox-magic` (Wolfkin looking-glass mage): kneeling in seiza on her heels, the silver hand mirror laid face-down in her lap, eating one small rice cracker (A: a tiny crunchy bite; B: chewing quietly, eyes downcast)
 - `fae` (Wolfkin fae-ring dancer): sitting with her knees drawn up and her arms round them, her chin on her knees, swaying gently to a tune only she hears, a few fairy lights drifting over her (A: swaying to one side, eyes closed, humming; B: swaying back, one wolf ear flicking)
 - `holy` (Wolfkin temple saint): sitting on the ground with one knee up and her arm draped over it, the golden staff leaning upright against her shoulder, her eyes closed, listening (A: eyes closed, ears turned forward; B: one eye opening, a knowing smile)
-- `spirit-nature` (Wolfkin thunder shaman): sitting on the upturned war drum with her knees apart, the bone-hung staff leaning upright beside her, the storm cloud drizzling at her shoulder, eating one roasted ear of corn (A: a big bite of the corn; B: chewing, a wind spirit tugging at her braids)
+- `spirit-nature` (Wolfkin thunder shaman): sitting on the upturned war drum with her knees apart, the bone-hung staff leaning upright beside her, the storm cloud drizzling on her upturned face (A: face up in the rain, eyes shut; B: shaking the water off, a wild laugh)
 - `faith` (Wolfkin pilgrim): sitting with her knees drawn up, the pilgrim's staff leaning upright against her shoulder, drinking from the holy-water gourd (A: the gourd tipped to her lips; B: the gourd lowered, a quiet thankful sigh)
 - `draconic` (Wolfkin dragon-pact gambler): sitting with one leg tucked under and the other knee up, the dragon tooth at her chest, roasting one skewer of mushrooms over a small flame breathed from her lips (A: a small flame breathed over the skewer; B: biting a mushroom off, grinning)
 - `animal-companion` (Wolfkin falconer): sitting with her legs stretched out, leaning back on one hand, the hawk perched on the toe of her sandal, both dozing (A: her head nodding, still talking in her sleep; B: the hawk ruffling its feathers)
 - `unorthodox-spirit` (Wolfkin bone-reading undertaker): sitting with her legs stretched out and crossed at the ankle, leaning back on one hand, the knucklebone pouch beside her, holding one tiny glass of dark sherry (A: a small sip; B: a dry sigh, the hat brim tipped down)
 - `nature` (Wolfkin den mother druid): sitting with her legs stretched out wide, the sickle and the herbs beside her, cradling one big bowl of stew in her lap with a wooden spoon (A: a spoonful to her mouth; B: eyes closed, a contented hum)
 - `athletics` (Wolfkin fell-runner): sitting with her legs stretched out wide in a V, the javelin laid beside her, stretching forward to reach her toes, panting (A: reaching for her toes, eyes squeezed shut; B: sitting up, panting, a sunny grin)
-- `mining` (Wolfkin klutz miner): sitting with her legs stretched out, her back leaned against the pickaxe planted upright behind her, munching one crunchy carrot (A: a big crunch; B: chewing, cheeks bulging)
-- `cooking` (Wolfkin tavern cook): sitting on one upturned bucket with her knees together, the cleaver and ladle leaning beside her, holding one cup of warm honey milk (A: a small sip; B: a soft, sad sigh, eyes closed)
-- `crafting` (Wolfkin tomboy carpenter): sitting with one knee up and an arm draped over it, the saw leaning upright beside her and the hammer on her belt, eating one thick ham sandwich (A: a big bite; B: chewing, a lopsided grin)
+- `mining` (Wolfkin klutz miner): sitting with her legs stretched out, her back against the pickaxe planted upright behind her, a big lump on her head with little stars circling it (A: dizzy, swirly-eyed; B: shaking her head, a sweet grin)
+- `cooking` (Wolfkin tavern cook): sitting on her heels with her knees together, the cleaver and the ladle laid beside her, holding one cup of warm honey milk (A: a small sip; B: a soft, sad sigh, eyes closed)
+- `crafting` (Wolfkin tomboy carpenter): sitting with one knee up and an arm draped over it, the saw leaning upright beside her and the hammer on her belt, picking a splinter out of her thumb (A: squinting at the thumb; B: the splinter out, a cocky grin)
 - `tailoring` (Wolfkin fashion queen): sitting with her legs stretched out, leaning back on both hands, the shears in her lap, the tape round her neck, gazing up (A: a dreamy sigh; B: a slow blink, a happy hum)
 - `survival` (Wolfkin lone tracker): lying curled on her side with her head on the rolled bedroll, knees drawn in, the hunting knife clutched to her chest, asleep (A: asleep, one ear swivelling; B: eyes snapping open, the knife hand tensing)
-- `artistry` (Wolfkin skald): sitting with her knees drawn up, the gold lyre beside her, eating one honey cake (A: a big bite; B: cheeks puffed, a flustered glance to the right)
-- `negotiation` (Wolfkin market haggler): sitting on the bulging sack of bargains with her legs crossed at the knee, the coin scale in her lap, gulping water from one clay jug (A: a big gulp; B: a gasp, already mid-sentence again)
-- `leadership` (Wolfkin banner captain): sitting with her legs stretched out and crossed at the ankle, the banner leaning upright beside her, the sabre at her hip, eating from one tin bowl of plain porridge (A: a spoonful to her mouth; B: a content smile, ears relaxed)
+- `artistry` (Wolfkin skald): sitting with her knees drawn up, the gold lyre beside her, one hand at her throat, silently mouthing the words of a battle song (A: mouthing, eyes closed; B: a flustered glance to the right)
+- `negotiation` (Wolfkin market haggler): sitting on the bulging sack of bargains with her legs crossed at the knee, the coin scale in her lap, counting off the day's bargains on her fingers (A: a finger counted off, chattering; B: a delighted gasp)
+- `leadership` (Wolfkin banner captain): sitting with her legs stretched out and crossed at the ankle, the banner leaning upright beside her, the sabre at her hip, one hand pressed over her racing heart (A: a slow calming breath, eyes shut; B: a brave little nod)
 - `intimidation` (Wolfkin parley bodyguard): kneeling in seiza on her heels, the iron chain coiled before her knees, hands on her thighs, eyes closed in stillness (A: a slow breath in; B: a slow breath out, shoulders dropping)
-- `lore` (Wolfkin librarian): sitting with her legs crossed at the knee, the keys at her hip and the sealed letter in her belt, peeling one blood orange (A: the peel spiralling off; B: one segment at her lips, a knowing smile)
+- `lore` (Wolfkin librarian): sitting with her legs crossed at the knee, the keys at her hip and the sealed letter in her belt, hands folded on her knee, eyes closed (A: still, an unreadable faint smile; B: one eye opening, a knowing look)
 - `smithing` (Wolfkin forge mistress): sitting with her legs stretched out, leaning back on one hand, the sledge and the sword laid beside her, rubbing one sore wrist (A: a thumb kneading the wrist, a grunt; B: the wrist rolled, a gruff nod)
 - `roguery` (Wolfkin honey-trap thief): sitting with her legs crossed at the knee, the stiletto in her boot strap, painting her nails rose-pink with a tiny brush (A: brushing one nail; B: blowing on it, a slow wink)
 - `animal-handling` (Wolfkin horse trainer): sitting with her legs folded to one side, the coiled rope beside her, picking burrs out of the curry brush with her fingers (A: one burr picked out; B: tossed aside, a quiet smile)
@@ -482,46 +482,46 @@
 
 ## shocked
 
-- `two-handed-heavy` (Wolfkin jarl's axe-maiden): indignant shock: the brows shot up, the mouth open mid-shout, a cross-shaped vein mark at her temple, the wolf ears pinned straight back
+- `two-handed-heavy` (Wolfkin jarl's axe-maiden): frozen stiff: the proud chin still high, but the wolf ears slowly flattening and the lips pressed white
 - `two-handed-graceful` (Wolfkin fencing master): cartoonish shock: the eyes gone huge, round and teary, the mouth a wide wavy line, the wolf ears shot straight up, a huge sweat drop
 - `polearm` (Wolfkin spear huntress): frozen stiff: the silver eyes wide and fixed, one brow twitching, the mouth clamped in a thin line, a single bead of sweat
 - `weapon-and-shield` (Wolfkin bouncer shieldmaiden): flustered shock: cheeks bright red, the scowl cracking into a wobbly line, the hazel eyes wide, the wolf ears pinned back
 - `dual-wield` (Wolfkin twin-blade punk): cartoonish shock: a snot bubble popping at her nose, the sleepy eyes snapped open into big white circles, the wolf ears shot straight up
 - `single-weapon` (Wolfkin sabre diva): flustered shock: both hands clapped to her cheeks, the emerald eyes huge and watery, the mouth a wobbly O, one curl sprung loose
-- `unarmed` (Wolfkin pit brawler): a nervous fanged grin: gritted teeth, a sweat drop sliding down, the ears flattened, the eyes darting to the side
+- `unarmed` (Wolfkin pit brawler): cartoonish shock: the head jerked back, the jaw dropped wide, the eyes two tiny dots, one huge sweat drop
 - `natural-weapons` (Wolfkin blood-moon clawfighter): cartoonish shock: the eyes gone to tiny pinprick dots, the wild hair puffed out on end, the ears shot straight up, a squiggle mouth
 - `unorthodox-melee` (Wolfkin harvest reaper): frozen serenity: the smile stuck in place, one eye twitching, a sweat drop sliding down her cheek
 - `bow` (Wolfkin silent archer): frozen deadpan: the face perfectly still, a single sweat drop, but the wolf ears shot straight up and the cheeks gone pink
 - `crossbow` (Wolfkin arbalest sergeant): indignant shock: an outraged growl, the fangs bared, a throbbing vein mark on her brow, the wolf ears flat back
 - `throwing` (Wolfkin lusty knife-thrower): cartoonish shock: cheeks puffed, a spray of ale bursting from her lips in a spit-take, the eyes bugging out
-- `firearm` (Wolfkin grenadier): frozen shock: the face drained pale, blue shadow lines down the forehead, the dark eyes wide and fixed, perfectly still
-- `unorthodox-ranged` (Wolfkin atlatl huntress): cartoonish shock: the eyes gone to tiny dots, the jaw dropped long and slack, vertical shock lines beside her head
+- `firearm` (Wolfkin grenadier): frozen: the steady stare unbroken, the jaw set, one wolf ear flicking once
+- `unorthodox-ranged` (Wolfkin atlatl huntress): cartoonish shock: the cocky smirk dropped into a long wavy line, the eyes popped huge, her hair puffed out on end
 - `fire-magic` (Wolfkin fire temptress): flustered shock: one war fan snapped open over her mouth, the amber eyes wide over it, cheeks bright red
 - `frost-magic` (Wolfkin frost maiden): cartoonish shock: a coat of frost spreading over her cheeks, the eyes gone wide and blank, a tiny icicle hanging from her nose
 - `lightning-magic` (Wolfkin storm punk): cartoonish shock: her hair blasted straight up on end with static, the eyes gone to big white circles, a puff of smoke from her open mouth
 - `dark-magic` (Wolfkin shadow seductress): flustered shock: fingertips pressed to her parted lips, the violet eyes wide, a faint blush, a small sweat drop
 - `elemental-magic` (Wolfkin eclipse sorceress): cartoonish shock: the eyes turned to big white circles, the hand flying off her eye, a wobbly squiggle mouth, the wolf ears shot straight up
 - `blood-magic` (Wolfkin pack-blood witch): flustered shock: the eyes wide and watery, the lower lip wobbling, a stubborn "tch" held back, the ears pinned
-- `unorthodox-magic` (Wolfkin looking-glass mage): frozen shock: the face gone blank and pale, the teal eyes wide, the lips parted, one small sweat drop, perfectly still
-- `fae` (Wolfkin fae-ring dancer): cartoonish shock: swirling spiral eyes, a wobbly zigzag mouth, the clover crown sliding askew
+- `unorthodox-magic` (Wolfkin looking-glass mage): frozen: the face gone blank and pale, the teal eyes wide, her own reflection in the hand mirror at her chin gasping instead of her
+- `fae` (Wolfkin fae-ring dancer): flustered: blinking awake from a daydream, the eyes round and dazed, a fairy light landing on her nose, the clover crown sliding askew
 - `holy` (Wolfkin temple saint): frozen shock: the half-closed eyes snapped wide open for once, the mouth a small O, perfectly still
 - `spirit-nature` (Wolfkin thunder shaman): indignant shock: the mouth open mid-shout, a vein mark on her temple, the wolf ears straight up, her braids crackling with static
 - `faith` (Wolfkin pilgrim): flustered shock: the grey eyes wide, both hands clasping her prayer beads to her chest, a small gasp
-- `draconic` (Wolfkin dragon-pact gambler): cartoonish shock: the eyes popped into big white circles, two puffs of smoke shooting from her nostrils, a wobbly squiggle mouth
+- `draconic` (Wolfkin dragon-pact gambler): caught out: the reckless grin frozen, a cough of ember sparks puffing from her lips, the wolf ears flat
 - `animal-companion` (Wolfkin falconer): flustered shock: the mouth stuck open mid-sentence, the wolf ears drooping, a sweat drop, the green eyes darting aside
-- `unorthodox-spirit` (Wolfkin bone-reading undertaker): cartoonish shock: a small white ghost puff floating out of her open mouth, the eyes gone blank white
+- `unorthodox-spirit` (Wolfkin bone-reading undertaker): cartoonish deadpan: the dry look unchanged, the eyelids lowered halfway, one small pale ghost-wolf peeking over her shoulder and gasping for her
 - `nature` (Wolfkin den mother druid): flustered shock: the brows shot up, one hand on her chest, the mouth open in a scandalized "oh my", the wolf ears perked
 - `athletics` (Wolfkin fell-runner): flustered shock: the cheeks puffed out, both wolf ears drooping, a big sweat drop, a little lost "?" beside her head
-- `mining` (Wolfkin klutz miner): cartoonish shock: the eyes turned to big white circles, a squiggle mouth, little pebbles bouncing off her helmet, a huge sweat drop
+- `mining` (Wolfkin klutz miner): cartoonish shock: the dented helmet slipping down over her eyes, the mouth a wobbly little O, little pebbles bouncing off her head
 - `cooking` (Wolfkin tavern cook): flustered shock: a dropped-spoon gasp, the amber eyes wide, cheeks pink, a small wobbly smile
 - `crafting` (Wolfkin tomboy carpenter): cartoonish shock: the eyes gone to tiny dots, a squiggle mouth, the flat cap jumping up off her wolf ears
 - `tailoring` (Wolfkin fashion queen): indignant shock: the nose stuck high in the air, the cheeks puffed out, the mouth open mid "how dare", a vein mark at her temple
 - `survival` (Wolfkin lone tracker): frozen shock: the wolf ears snapped straight up, the pupils shrunk to pinpricks, the body gone rigid
 - `artistry` (Wolfkin skald): flustered shock: the face bright red, little steam puffs from her wolf ears, a wobbly line mouth, the eyes squeezed into arcs
-- `negotiation` (Wolfkin market haggler): cartoonish shock: the mouth frozen open mid-sentence, the eyes gone to dots, a small "..." bubble beside her head
+- `negotiation` (Wolfkin market haggler): cartoonish shock: the mouth a huge square mid-'how much?!', the eyes popped huge, a huge sweat drop flying off
 - `leadership` (Wolfkin banner captain): flustered panic: the blue-grey eyes wide, the mouth open in a squeak, the wolf ears drooping flat, sweat drops flying
 - `intimidation` (Wolfkin parley bodyguard): frozen shock: the stone face cracked by one twitching eye, the pupils shrunk small, a single bead of sweat
-- `lore` (Wolfkin librarian): cartoonish shock: the glasses jumping off her nose, the eyes huge, the mouth a round O
+- `lore` (Wolfkin librarian): frozen: the glasses slipping down her nose unnoticed, the composed face perfectly still, only the wolf ears turning back
 - `smithing` (Wolfkin forge mistress): indignant shock: a "Hah?!" with the brows shot up and together, the mouth open mid-shout, a cross-shaped vein mark on her forehead
 - `roguery` (Wolfkin honey-trap thief): flustered shock: a forced innocent smile, the eyes darting aside, a big sweat drop, the wolf ears flat
 - `animal-handling` (Wolfkin horse trainer): flustered shock: the lower half of her face hidden behind the curry brush, the hazel eyes wide, cheeks pink

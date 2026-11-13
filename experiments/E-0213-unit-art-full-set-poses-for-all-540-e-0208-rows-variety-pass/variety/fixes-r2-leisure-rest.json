@@ -1,0 +1,1736 @@
+[
+ {
+  "id": "catkin-man/animal-handling",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the coiled whip hanging at his belt, rubbing one lucky horseshoe with his thumb, gazing down at it, his gruff face gone soft",
+  "why": "harmonica twice in catkin-man (crafting keeps it)"
+ },
+ {
+  "id": "catkin-man/mining",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the pickaxe laid beside him, the brass lantern glowing at his belt, rubbing one smooth worry stone between his paws with his thumb, a tender smile",
+  "why": "carving a tiny figure three times in catkin-man (spirit-nature whittles, cooking carves a carrot)"
+ },
+ {
+  "id": "catkin-man/mining",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his knees apart, the pickaxe planted upright beside him, the brass lantern at his belt, rubbing his eyes after the dark of the mine",
+   "a": "knuckling both eyes, squinting",
+   "b": "blinking at the light, a gentle smile"
+  },
+  "why": "curled asleep on the side three times in catkin-man (natural-weapons, blood-magic keep it)"
+ },
+ {
+  "id": "catkin-man/fire-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting slouched with his legs stretched out and crossed at the ankle, the fire tome beside his boots, arms folded tight, pretending he isn't tired",
+   "a": "eyes shut, scowling hard",
+   "b": "a huge yawn hidden behind one paw, ears flat"
+  },
+  "why": "same knees-up chin-on-knees doze as frost-magic in catkin-man"
+ },
+ {
+  "id": "catkin-man/roguery",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his knees apart and one forearm across a knee, the dirk tucked in his belt, picking a fang with one claw tip",
+   "a": "claw at his fang, a lazy sneer",
+   "b": "claw lowered, a long bored breath out"
+  },
+  "why": "eating rests were half of catkin-man (24 of 45); this was also the third squat-with-a-snack"
+ },
+ {
+  "id": "catkin-man/unorthodox-ranged",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on his heels perfectly still, the blowpipe upright against his shoulder, eyes half shut, only his tail tip moving",
+   "a": "eyes slitted, the tail tip curling",
+   "b": "one ear swivelled right, an eye cracked open"
+  },
+  "why": "second squat-with-a-snack in catkin-man; eating rests thinned"
+ },
+ {
+  "id": "catkin-man/crossbow",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his knees up and his back against the pavise planted behind him, the crossbow across his lap, arms folded, dozing upright",
+   "a": "eyes shut, a stern frown even asleep",
+   "b": "a small purr, the frown easing"
+  },
+  "why": "hardtack is a stock rest; eating rests thinned in catkin-man"
+ },
+ {
+  "id": "catkin-man/nature",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs folded to one side, one paw flat on the ground, the oak staff laid beside him, eyes closed, listening to the earth",
+   "a": "ears tipped down, listening",
+   "b": "a slow nod, a calm breath out"
+  },
+  "why": "fruit three times in catkin-man rests (peach, plum, watermelon); eating rests thinned"
+ },
+ {
+  "id": "catkin-man/tailoring",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs folded to one side, the silver shears beside him, rubbing one aching wrist with his other paw after a long fitting",
+   "a": "kneading the wrist, wincing prettily",
+   "b": "flexing his fingers, a pleased little sigh"
+  },
+  "why": "eating rests thinned in catkin-man (strawberry was the fourth fruit)"
+ },
+ {
+  "id": "catkin-man/doctor",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his knees up, the bone saw and the satchel beside him, forcing himself to sit still, drumming his claws on his knees",
+   "a": "eyes shut, claws drumming fast",
+   "b": "one eye snapped open toward the satchel"
+  },
+  "why": "eating rests thinned in catkin-man; a manic surgeon who cannot rest"
+ },
+ {
+  "id": "catkin-man/elemental-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up, his other foot bouncing restlessly, blowing a puff of frost from his open palm into his own face to cool off",
+   "a": "frost puffing over his face, eyes shut",
+   "b": "shaking his head, fur fluffed, grinning"
+  },
+  "why": "eating rests thinned in catkin-man (watermelon was the third fruit)"
+ },
+ {
+  "id": "catkin-man/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs stretched out wide, the hand bell and the scales beside him, one paw on his throat, resting his hoarse voice",
+   "a": "mouth clamped shut, cheeks puffed, trying to stay quiet",
+   "b": "a tiny croak, a sheepish grin"
+  },
+  "why": "eating rests thinned in catkin-man"
+ },
+ {
+  "id": "catkin-man/animal-handling",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up, the coiled whip beside him, kneading his stiff neck with one paw, his head tilted",
+   "a": "kneading the neck, eyes shut",
+   "b": "a crack of the neck, a gruff sigh"
+  },
+  "why": "eating rests thinned in catkin-man"
+ },
+ {
+  "id": "catkin-man/alchemy",
+  "path": "poses.leisure",
+  "new": "standing with one hip out, the green flask hanging at his belt, the recipe book under his arm, smoothing his fluffy ruff with one small silver brush, eyes half-closed in vanity",
+  "why": "admiring oneself in a hand mirror, one hip out: nine across the set"
+ },
+ {
+  "id": "catkin-woman/holy",
+  "path": "poses.leisure",
+  "new": "standing with her feet apart, the gilded bell staff leaning upright against her side, both hands cupped round her mouth at chin height, bellowing everyone in to supper, eyes squeezed shut with glee",
+  "why": "knitting twice in catkin-woman (intimidation keeps the sweet-sadist sock)"
+ },
+ {
+  "id": "catkin-woman/dual-wield",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing on one foot, the other boot pulled up behind her in one hand in a long thigh stretch, the curved daggers sheathed at her knife belt",
+   "a": "the heel pulled in, eyes closed, a satisfied hum",
+   "b": "her tail swaying for balance, a cheeky grin"
+  },
+  "why": "eating rests were half of catkin-woman (22 of 45); a restless dancer who stretches instead"
+ },
+ {
+  "id": "catkin-woman/elemental-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling upright on both knees, hands on her thighs, the crystal wand laid beside her, little sparks of fire, frost and lightning fizzling out round her fingers as she cools down",
+   "a": "sparks fizzing, eyes closed",
+   "b": "the last spark popping out, a sunny, relieved sigh"
+  },
+  "why": "eating rests thinned in catkin-woman (cotton candy)"
+ },
+ {
+  "id": "catkin-woman/mining",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out wide, the pickaxe lying beside her, both hands pressed to her lower back, arching it after a long dig",
+   "a": "arched back, a loud groan",
+   "b": "upright again, a big cheerful grin"
+  },
+  "why": "eating rests thinned in catkin-woman (rice ball, also catkin-man's)"
+ },
+ {
+  "id": "catkin-woman/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on her heels, the abacus and the scroll beside her, fanning her pink cheeks with one open hand after a long haggle",
+   "a": "fanning fast, eyes closed",
+   "b": "fanning slow, a sweet scheming smile"
+  },
+  "why": "eating rests thinned in catkin-woman (truffle)"
+ },
+ {
+  "id": "catkin-woman/doctor",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the closed medical bag set on its side, knees together, hands folded in her lap, nodding off after a long night",
+   "a": "head drooping, eyes shut",
+   "b": "snapping upright, blinking, a tired gentle smile"
+  },
+  "why": "eating rests thinned in catkin-woman (bread and butter)"
+ },
+ {
+  "id": "catkin-woman/animal-handling",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with her feet apart, hands laced behind her head at the straw hat's brim, stretching her back, the coiled whip at her belt",
+   "a": "arched back, a big yawn",
+   "b": "elbows dropped, a lazy grin"
+  },
+  "why": "eating rests thinned in catkin-woman (carrot); leaning back on both hands was also five times"
+ },
+ {
+  "id": "catkin-woman/athletics",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the big rope coil like a cushion, knees apart, one leg stretched out, kneading a cramped calf with both hands",
+   "a": "kneading hard, cursing through her teeth",
+   "b": "shaking the leg out, a grudging sigh"
+  },
+  "why": "eating rests thinned in catkin-woman (jerky, a stock snack)"
+ },
+ {
+  "id": "catkin-woman/dark-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting primly on the closed black grimoire laid flat on the ground, legs crossed at the knee, filing her nails with one small file",
+   "a": "filing, bored, eyes half-lidded",
+   "b": "blowing on her nails, a smug little look"
+  },
+  "why": "eating rests thinned in catkin-woman (licorice)"
+ },
+ {
+  "id": "catkin-woman/roguery",
+  "path": "poses.rest",
+  "new": {
+   "pose": "squatting on her heels, forearms on her knees, the stiletto at her belt, dozing in the sun with her tail curled round her boots",
+   "a": "eyes shut, a slow breath",
+   "b": "one ear flicking at a sound, eyes still shut"
+  },
+  "why": "curled asleep on the side three times in catkin-woman (crossbow, lore keep it)"
+ },
+ {
+  "id": "dragonkin-man/animal-handling",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the crook leaning upright against his shoulder, holding one brown egg up at eye level between two claws, eyeing it nervously, a sheepish smile",
+  "why": "daisy chain twice in dragonkin-man (unorthodox-melee keeps it); his fear of chickens"
+ },
+ {
+  "id": "dragonkin-man/animal-handling",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up, the crook leaning upright against that knee, one long stalk of grass between his teeth, gazing calmly off to the right",
+   "a": "the grass stalk bobbing slowly",
+   "b": "a slow, sleepy blink"
+  },
+  "why": "eating rests were half of dragonkin-man (23 of 45); bread"
+ },
+ {
+  "id": "dragonkin-man/frost-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling on one knee, one forearm resting on the raised knee, the scepter laid beside him, eyes closed, breathing out slow plumes of frost",
+   "a": "a cold plume of breath, eyes closed",
+   "b": "frost glittering on his snout, one eye opening, unbothered"
+  },
+  "why": "tea three times in dragonkin-man rests (dual-wield, faith keep theirs)"
+ },
+ {
+  "id": "dragonkin-man/unorthodox-spirit",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting straight-backed on his heels, the purse in his lap with his hands folded over it, eyes closed, as still as a statue",
+   "a": "eyes closed, a faint polite smile",
+   "b": "one coin-ghost peeking out of the purse, one eye opened"
+  },
+  "why": "cake twice in dragonkin-man rests (wedding cake, plum cake); eating rests thinned"
+ },
+ {
+  "id": "dragonkin-man/alchemy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting splayed on the ground with his legs out, the flask set beside him, his snout sooty from a blast, coughing out puffs of smoke and laughing",
+   "a": "a black smoke puff coughed out",
+   "b": "a delighted wheezing laugh, eyes watering"
+  },
+  "why": "eating rests thinned in dragonkin-man (custard tart, one of four cakes and buns)"
+ },
+ {
+  "id": "dragonkin-man/fae",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his knees drawn up together, pixie lights settling on his knees and horns, eyes closed, keeping still so they can nap on him",
+   "a": "eyes closed, a gentle smile",
+   "b": "one pixie light landing on his snout, his nose wrinkling"
+  },
+  "why": "eating rests thinned in dragonkin-man (honey bun)"
+ },
+ {
+  "id": "dragonkin-man/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs folded, the balance scale beside him and the purse at his belt, leaning back with his hands laced over his round belly, nodding off",
+   "a": "chin dropping, eyes shut, a jolly smile",
+   "b": "a jolly little snort, eyes popping open"
+  },
+  "why": "eating rests thinned in dragonkin-man (sausage)"
+ },
+ {
+  "id": "dragonkin-man/leadership",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on one small folding camp stool, boots planted apart, the broadsword leaning upright beside him, the spyglass on its baldric, arms folded, the tricorne tipped low, dozing",
+   "a": "the tricorne low, perfectly still",
+   "b": "one eye glinting under the brim"
+  },
+  "why": "the apple is a stock rest; eating rests thinned in dragonkin-man"
+ },
+ {
+  "id": "dragonkin-man/nature",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs stretched out, the staff leaning upright against his shoulder, hands on his thighs, watching one dandelion seed drift past his snout with wide eyes",
+   "a": "eyes following the seed",
+   "b": "a soft puff of breath sending it on, a delighted smile"
+  },
+  "why": "roasted chestnuts also catkin-man's; eating rests thinned in dragonkin-man"
+ },
+ {
+  "id": "dragonkin-man/lightning-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his knees apart, his scaled hands dangling between them, little sparks still crackling off his claws as he catches his breath",
+   "a": "panting, sparks popping",
+   "b": "shaking the sparks off his hands, a sheepish grin"
+  },
+  "why": "a deep squat with a snack is a stock rest; eating rests thinned in dragonkin-man"
+ },
+ {
+  "id": "dragonkin-man/polearm",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling on one knee, the halberd planted upright beside him with one hand on its shaft, head bowed, eyes closed",
+   "a": "eyes closed, a calm regal breath",
+   "b": "the chin lifted, a proud look to the right"
+  },
+  "why": "same basking-in-the-sun lean-back as smithing in dragonkin-man (smithing keeps it)"
+ },
+ {
+  "id": "dragonkin-man/blood-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one leg crossed over the other knee, the obsidian dagger laid beside him, his chin propped on one hand, eyes half-lidded",
+   "a": "a slow lazy blink",
+   "b": "a thin amused smile"
+  },
+  "why": "the third legs-crossed lean-back on both hands in dragonkin-man (polearm, smithing)"
+ },
+ {
+  "id": "dragonkin-man/unarmed",
+  "path": "poses.leisure",
+  "new": "sitting with one knee up, mending one torn fishing net draped across his knee with a big wooden needle, a quiet look",
+  "why": "whittling a small figure with one knee up: nine across the set"
+ },
+ {
+  "id": "dragonkin-man/dual-wield",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his knees up, both war picks lying beside his boots, flicking one pebble away with a claw tip, bored",
+   "a": "a lazy flick",
+   "b": "a flat, dry sigh of smoke"
+  },
+  "why": "tea twice in dragonkin-man rests (faith keeps the butter tea)"
+ },
+ {
+  "id": "dragonkin-woman/crafting",
+  "path": "poses.leisure",
+  "new": "sitting on her heels, the brass mallet and the hand drill beside her, blowing on one tiny tin windmill toy she built to make it spin, a grudging little smile",
+  "why": "a hidden romance read twice in dragonkin-woman (faith keeps the prayer-book one); books five times in the table"
+ },
+ {
+  "id": "dragonkin-woman/nature",
+  "path": "poses.leisure",
+  "new": "standing with her feet together, the flower basket on her arm and the shears in her sash, tucking one pink blossom behind her horn, a shy pleased smile",
+  "why": "books five times in dragonkin-woman leisure (faith, lightning, lore keep theirs)"
+ },
+ {
+  "id": "dragonkin-woman/spirit-nature",
+  "path": "poses.leisure",
+  "new": "crouched on her heels, the basalt staff upright against her shoulder, tossing one small pebble for the hound-sized salamander spirit at her feet to snap at, a rare grin",
+  "why": "polishing a stone or metal three times in dragonkin-woman leisure (holy, mining keep theirs)"
+ },
+ {
+  "id": "dragonkin-woman/polearm",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up and her forearm resting on it, the naginata standing upright against her shoulder, rolling her stiff neck",
+   "a": "head tilted to one side, a stern wince",
+   "b": "head tilted the other way, a small satisfied breath"
+  },
+  "why": "tea five times in dragonkin-woman rests (fae, lore keep theirs); eating rests were 26 of 45"
+ },
+ {
+  "id": "dragonkin-woman/tailoring",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs crossed at the knee, the shears in her lap, her head tipped back and her eyes closed, one hand resting at her collarbone",
+   "a": "head back, a slow silent breath",
+   "b": "head lowered, a cool glance to the right"
+  },
+  "why": "tea five times in dragonkin-woman rests"
+ },
+ {
+  "id": "dragonkin-woman/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling on her heels, the ledger in her lap and the seal beside it, perfectly still, her tail curled round her like a dragon round a hoard",
+   "a": "eyes half-closed, unmoving",
+   "b": "the tail tip tapping once, a slow smile"
+  },
+  "why": "tea five times in dragonkin-woman rests"
+ },
+ {
+  "id": "dragonkin-woman/intimidation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her legs stretched out and her back straight, the cargo hook laid beside her, cracking her knuckles one by one",
+   "a": "knuckles cracking, deadpan",
+   "b": "shaking the hand out, a flat sigh"
+  },
+  "why": "fish twice in dragonkin-woman rests (natural-weapons keeps hers); eating rests thinned"
+ },
+ {
+  "id": "dragonkin-woman/unorthodox-spirit",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on her heels with her knees wide, the talismans tucked in her belt, one paper talisman stuck to her own forehead by accident, puffing it up with her breath",
+   "a": "puffing, the talisman fluttering up",
+   "b": "crossing her eyes at it, flustered"
+  },
+  "why": "eating rests thinned in dragonkin-woman (rice bowl)"
+ },
+ {
+  "id": "dragonkin-woman/crossbow",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up, the ornate crossbow propped upright against that knee, stroking its carved stock with one fingertip",
+   "a": "stroking the stock, a doting smile",
+   "b": "a happy sigh, eyes closed"
+  },
+  "why": "eating rests thinned in dragonkin-woman (sausage)"
+ },
+ {
+  "id": "dragonkin-woman/unorthodox-ranged",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her legs stretched out together, the bamboo tube laid beside her, both hands pressed over her ears after the last bang",
+   "a": "hands over the ears, eyes squeezed shut",
+   "b": "hands lowered, blinking, a bubbly grin"
+  },
+  "why": "candied apple; eating rests thinned in dragonkin-woman"
+ },
+ {
+  "id": "dragonkin-woman/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting hunched with her knees apart, the brass mallet and the hand drill hugged to her chest so no one touches them, dozing",
+   "a": "eyes shut, a suspicious frown",
+   "b": "one eye snapping open, a low growl"
+  },
+  "why": "pretzel; eating rests thinned in dragonkin-woman"
+ },
+ {
+  "id": "dragonkin-woman/smithing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up, the forging hammer and the tongs beside her, the hammer head lifted to press its cool iron flat against her cheek",
+   "a": "cheek on the cool iron, eyes closed",
+   "b": "a huff of smoke, a grudging smile"
+  },
+  "why": "watermelon; eating rests thinned in dragonkin-woman"
+ },
+ {
+  "id": "dragonkin-woman/holy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on her heels with her knees apart, the sunburst mace laid across her thighs with its glow dimmed, both hands resting on it, eyes closed",
+   "a": "a deep breath in",
+   "b": "a slow breath out, a warm small smile"
+  },
+  "why": "bread; eating rests thinned in dragonkin-woman"
+ },
+ {
+  "id": "dragonkin-woman/weapon-and-shield",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the kite shield laid flat, knees apart and boots planted, the short spear upright against her shoulder, elbows on her knees, panting",
+   "a": "head down, panting",
+   "b": "blowing a loose lock off her face, gruff"
+  },
+  "why": "cheese; eating rests thinned in dragonkin-woman"
+ },
+ {
+  "id": "dragonkin-woman/two-handed-graceful",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling on one knee, the zweihander laid on the ground before her with one hand resting on its grip, head bowed, eyes closed in stillness",
+   "a": "a slow breath in",
+   "b": "a long breath out, a strand of hair drifting"
+  },
+  "why": "same standing lean on a planted greatsword as two-handed-heavy in dragonkin-woman"
+ },
+ {
+  "id": "dragonkin-woman/dark-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs folded to one side, the skull-clasped tome beside her, her long tail curled into her lap, stroking it slowly",
+   "a": "stroking the tail, eyes half-lidded",
+   "b": "a cruel little smile, the tail tip flicking"
+  },
+  "why": "curled asleep on the side three times in dragonkin-woman (dual-wield, athletics keep it)"
+ },
+ {
+  "id": "dragonkin-woman/artistry",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs folded to one side, leaning back on one hand, the long brush and the palette beside her, holding up her other paint-stained hand to admire it",
+   "a": "admiring the paint, a vain little smirk",
+   "b": "a satisfied, spiteful smile"
+  },
+  "why": "wine twice in dragonkin-woman rests (unorthodox-melee keeps the plum wine)"
+ },
+ {
+  "id": "dragonkin-woman/fae",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her legs stretched out and crossed at the ankle, the rolled contract scroll beside her, golden motes drifting slowly round her as she dozes",
+   "a": "eyes closed, a wistful smile",
+   "b": "one eye open, a sly glance at the scroll"
+  },
+  "why": "tea twice in dragonkin-woman rests (lore keeps the jasmine tea)"
+ },
+ {
+  "id": "elf-man/roguery",
+  "path": "poses.leisure",
+  "new": "standing with his feet together, the cane hooked over his forearm, holding one stolen gold pocket watch to his ear, listening to it tick, a playful smile",
+  "why": "a small book of manners twice in elf-man (weapon-and-shield keeps the peerage book)"
+ },
+ {
+  "id": "elf-man/lore",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the astrolabe and the star chart laid beside him, laying out a little battle in pebbles on the ground, jabbing a finger where the bards got it wrong",
+  "why": "correcting someone's writing twice in elf-man (unorthodox-magic keeps it)"
+ },
+ {
+  "id": "elf-man/artistry",
+  "path": "poses.leisure",
+  "new": "standing with his ankles crossed, the lute slung on his back, twirling one silk favour ribbon a patron gave him round a finger, a shameless grin",
+  "why": "sniffing a scented thing with closed eyes twice in elf-man (negotiation keeps the saffron)"
+ },
+ {
+  "id": "elf-man/polearm",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on his heels, the glaive leaning upright against his shoulder, eyes closed, as still as stone, one fallen leaf settled on his collar",
+   "a": "still, eyes closed",
+   "b": "a slow breath, the leaf sliding off"
+  },
+  "why": "a deep squat with a snack four times in elf-man (survival keeps it); eating rests were 25 of 45"
+ },
+ {
+  "id": "elf-man/dual-wield",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up and his wrist on it, both long knives laid beside him, eyes closed, timing his own break by counting under his breath",
+   "a": "lips moving, counting",
+   "b": "one eye open, unimpressed"
+  },
+  "why": "a deep squat with a snack four times in elf-man; eating rests thinned"
+ },
+ {
+  "id": "elf-man/mining",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his knees apart, the pickaxe and the lantern beside his boots, wiping the soot off his face with one rag",
+   "a": "the rag dragged across his face",
+   "b": "a sooty scowl, the rag lowered"
+  },
+  "why": "a deep squat with a snack four times in elf-man; eating rests thinned"
+ },
+ {
+  "id": "elf-man/alchemy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling in seiza, the bubbling flask beside him, his hands folded in his lap, eyes closed, a polite smile",
+   "a": "eyes closed, the flask bubbling softly",
+   "b": "one eye open, checking the flask"
+  },
+  "why": "tea four times in elf-man rests (negotiation, unorthodox-magic keep theirs)"
+ },
+ {
+  "id": "elf-man/roguery",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one leg crossed over the other knee, the cane laid beside him, buffing his nails on the silk cravat",
+   "a": "buffing the nails, eyes half-lidded",
+   "b": "inspecting them, a pleased little smile"
+  },
+  "why": "tea four times in elf-man rests"
+ },
+ {
+  "id": "elf-man/unorthodox-melee",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up, the war scythe planted upright beside him, one arm hooked round its haft, eyes closed",
+   "a": "eyes closed, unmoving",
+   "b": "a polite, chilling smile"
+  },
+  "why": "bread; eating rests thinned in elf-man"
+ },
+ {
+  "id": "elf-man/doctor",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with his feet apart, the satchel at his hip with the lancet tucked in its strap, arms folded, eyes closed, rolling his stiff neck",
+   "a": "a neck crack, eyes closed",
+   "b": "a curt satisfied nod"
+  },
+  "why": "cracker; eating rests thinned in elf-man"
+ },
+ {
+  "id": "elf-man/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up, the mallet and the snare trap beside him, his big hands folded on his round belly, dozing",
+   "a": "eyes closed, a gentle smile",
+   "b": "a soft whistling snore"
+  },
+  "why": "a mug of warm milk; eating rests thinned in elf-man"
+ },
+ {
+  "id": "elf-man/intimidation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up, the mace leaning upright against that knee, head bowed, eyes closed",
+   "a": "head bowed, still",
+   "b": "a slow heavy breath out"
+  },
+  "why": "rice bowl; eating rests thinned in elf-man"
+ },
+ {
+  "id": "elf-man/elemental-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs folded to one side, the staff laid beside him, the four orbs settled on the ground round him, his chin propped on one hand",
+   "a": "a slow wink to the right",
+   "b": "a lazy yawn"
+  },
+  "why": "candied ginger; eating rests thinned; legs crossed at the ankle seven times in elf-man rests"
+ },
+ {
+  "id": "elf-man/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up and his forearm on it, the curved knife and the coin purse at his sash, eyes half-closed, idly jingling the purse",
+   "a": "a soft jingle, a sly smile",
+   "b": "a long contented sigh"
+  },
+  "why": "tea twice in elf-man rests (unorthodox-magic keeps the barley tea)"
+ },
+ {
+  "id": "elf-woman/draconic",
+  "path": "poses.leisure",
+  "new": "standing with her feet together, the jade censer at her belt, rehearsing the wyrm's next proclamation with one hand held out palm-up at shoulder height, deadpan, one corner of her mouth twitching",
+  "why": "a page held up before the face twice in elf-woman (unorthodox-melee keeps the gossip pamphlet); reading seven times in the table"
+ },
+ {
+  "id": "elf-woman/smithing",
+  "path": "poses.leisure",
+  "new": "sitting with one knee up, the hammer and tongs laid beside her, threading tiny beads onto one thin cord with her big careful fingers, a shy smile",
+  "why": "reading seven times in elf-woman leisure; her work pose already holds the smithing manual"
+ },
+ {
+  "id": "elf-woman/two-handed-heavy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting sideways with her legs folded under her, the great axe lying on the ground beside her, her gloved hands folded in her lap, head bowed",
+   "a": "head bowed, a slow breath",
+   "b": "head lifted, a faint solemn smile"
+  },
+  "why": "tea three times in elf-woman rests (two-handed-graceful, animal-companion keep theirs); eating rests were 23 of 45"
+ },
+ {
+  "id": "elf-woman/crossbow",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one long leg stretched out and the other knee up, the crossbow leaning upright beside her, the spyglass hanging at her neck, stretching both arms up to head height",
+   "a": "arms stretched, a loud happy groan",
+   "b": "arms dropped, a cheeky grin to the right"
+  },
+  "why": "fruit six times in elf-woman rests (peach); eating rests thinned"
+ },
+ {
+  "id": "elf-woman/firearm",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs folded to one side, the musket leaning upright against her shoulder, arms folded tight, chin up, refusing to look tired",
+   "a": "eyes drooping, chin still up",
+   "b": "snapping awake, a faint blush and a glare"
+  },
+  "why": "the apple is a stock rest; fruit six times in elf-woman rests"
+ },
+ {
+  "id": "elf-woman/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting sideways with her legs folded, the ledger and abacus beside her, one hand idly toying with her heavy gold collar necklace, eyes half-lidded",
+   "a": "fingers on the necklace, unreadable",
+   "b": "a slow knowing smile"
+  },
+  "why": "fruit six times in elf-woman rests (orange, also dragonkin-man's)"
+ },
+ {
+  "id": "elf-woman/lore",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out, the scrolls piled in her lap, the quill's feather pressed to her lips, gazing dreamily into space",
+   "a": "quill at her lips, dreamy, a flush rising",
+   "b": "a flustered shake of the head"
+  },
+  "why": "fruit six times in elf-woman rests (pear)"
+ },
+ {
+  "id": "elf-woman/weapon-and-shield",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on her kite shield laid flat on the ground, the mace beside her boot, rubbing a scuff off the shield's rim with her thumb",
+   "a": "rubbing the scuff, scolding it under her breath",
+   "b": "a satisfied, secretly warm little smile"
+  },
+  "why": "the hard biscuit is a stock rest (RE14); eating rests thinned in elf-woman; she scolds every scratch, then polishes it"
+ },
+ {
+  "id": "elf-woman/alchemy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her long legs crossed at the knee, leaning back on one hand, the flask beside her, the other hand pressed to her stomach, a faint green tint on her cheeks",
+   "a": "a queasy wobble",
+   "b": "a doting, reassuring smile"
+  },
+  "why": "truffle; eating rests thinned in elf-woman; she tests every poison on herself"
+ },
+ {
+  "id": "elf-woman/leadership",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs folded to one side, the banner upright beside her and the horn at her hip, one gloved hand held out before her, inspecting her fingertips",
+   "a": "pouting at a speck on the glove",
+   "b": "a pampered sigh"
+  },
+  "why": "iced cake; eating rests thinned in elf-woman"
+ },
+ {
+  "id": "elf-woman/elemental-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her knees drawn up and her arms round them, the staff leaning upright against her shoulder, chin on her knees, sulking, a tiny frost cloud hanging beside her face",
+   "a": "a sulky pout, frost flakes falling",
+   "b": "a languid sigh, the cloud melting into petals"
+  },
+  "why": "same curled-asleep with the staff along the back and petals as nature in elf-woman (nature keeps it)"
+ },
+ {
+  "id": "elf-woman/animal-companion",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on her heels, the silver-grey deerhound lying beside her with its chin on her knee, stroking its long ears",
+   "a": "stroking the ears, eyes half-closed",
+   "b": "the deerhound sighing, a soft scolding smile"
+  },
+  "why": "tea twice in elf-woman rests (two-handed-graceful keeps the cracked teacup)"
+ },
+ {
+  "id": "human-man/roguery",
+  "path": "poses.leisure",
+  "new": "standing with one foot forward, the dagger sheathed at his hip, sweeping one hand out at chest height in a deep practised courtly bow to the right, a suave smile",
+  "why": "reading a letter twice in human-man (weapon-and-shield keeps the king's letter); the love letter is a stock leisure"
+ },
+ {
+  "id": "human-man/firearm",
+  "path": "poses.leisure",
+  "new": "sitting with his legs stretched out and crossed at the ankle, the musket leaning upright beside him, one blade of grass pinched between his thumbs at his lips, blowing a squawking whistle through it, a lazy grin",
+  "why": "smoking with the ankles crossed twice in human-man (fire-magic keeps the cigar); the pipe is a stock leisure"
+ },
+ {
+  "id": "human-man/elemental-magic",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the quarterstaff leaning upright against his hip, shaking his fist at one tiny stubborn storm cloud floating at eye level that won't rain, yelling at it",
+  "why": "juggling twice in human-man (cooking keeps the potatoes)"
+ },
+ {
+  "id": "human-man/two-handed-heavy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his legs out, the iron maul standing head-down beside his knee, dabbing ointment onto his skinned knuckles",
+   "a": "a careful dab, wincing",
+   "b": "blowing on the knuckles, a sheepish smile"
+  },
+  "why": "bread three times and a deep squat with a snack in human-man; eating rests were 27 of 45"
+ },
+ {
+  "id": "human-man/unorthodox-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his knees drawn up, the ink serpents curled sleepily round his forearms, rubbing the broken manacle on his wrist with his thumb",
+   "a": "thumb on the manacle, a dark look",
+   "b": "a wry, tired smile"
+  },
+  "why": "bread three times in human-man rests (faith keeps the blessed crust)"
+ },
+ {
+  "id": "human-man/animal-handling",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up, the notched sword leaning upright against his shoulder, gazing up dreamily, mouthing a knight's oath",
+   "a": "a dreamy gaze, lips moving",
+   "b": "a bashful grin"
+  },
+  "why": "apple twice in human-man rests (artistry's candied apple); a stock rest"
+ },
+ {
+  "id": "human-man/artistry",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his legs crossed, the whip coiled beside him, leaning back on both hands, belly-laughing at his own joke",
+   "a": "head back, a booming laugh",
+   "b": "wiping a tear, still chuckling"
+  },
+  "why": "candied apple; eating rests thinned in human-man"
+ },
+ {
+  "id": "human-man/elemental-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with his feet apart, the quarterstaff planted upright beside him, arms folded, tapping one boot, impatient to fight again",
+   "a": "boot tapping, a huff",
+   "b": "a big impatient sigh, eyes rolled"
+  },
+  "why": "cucumber; eating rests thinned in human-man"
+ },
+ {
+  "id": "human-man/dark-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his legs folded to one side, reclining into a shadow tendril coiled behind him like a cushion, a second tendril fanning him",
+   "a": "eyes closed, imperious",
+   "b": "a lazy flick of the fingers at the tendril, a cruel smile"
+  },
+  "why": "sugared plum; eating rests thinned in human-man"
+ },
+ {
+  "id": "human-man/draconic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting sideways with his legs folded to one side, back straight, the longsword sheathed at his side, his fingertips tracing the quiet dragon tattoo on his chest",
+   "a": "fingertips on the tattoo, eyes half-lidded",
+   "b": "a faint glow under his fingers, a cool look"
+  },
+  "why": "orange; eating rests thinned in human-man"
+ },
+ {
+  "id": "human-man/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up, the hammer and the brass siege-engine model beside his boot, fingers laced and arms stretched forward at chest height",
+   "a": "stretching, knuckles cracking",
+   "b": "arms down, a cocky grin at the model"
+  },
+  "why": "scone; eating rests thinned in human-man"
+ },
+ {
+  "id": "human-man/lore",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up, the iron-bound tome closed and hugged to his huge chest, eyes closed",
+   "a": "a deep low hum",
+   "b": "a shy smile"
+  },
+  "why": "shortbread; eating rests thinned in human-man"
+ },
+ {
+  "id": "human-man/smithing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his knees apart, the forge hammer beside his boot, rolling his big shoulders after the anvil",
+   "a": "shoulders rolled back, a groan",
+   "b": "a cocky grin, one bicep flexed"
+  },
+  "why": "cheese; eating rests thinned in human-man"
+ },
+ {
+  "id": "human-man/athletics",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with one shoulder leaned on the pine caber planted upright beside him, his feet crossed at the ankle, sunning his bare chest with his eyes closed",
+   "a": "eyes closed, a wide grin",
+   "b": "a big cheerful yawn"
+  },
+  "why": "gnawing a roast bone twice in human-man (unorthodox-ranged keeps the lamb shank)"
+ },
+ {
+  "id": "human-man/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs folded to one side, the ledger in his lap, eyes closed, tapping his chin with one finger, matching names in his head",
+   "a": "a finger on his chin",
+   "b": "a slow pleased smile"
+  },
+  "why": "sugared almonds; eating rests thinned in human-man"
+ },
+ {
+  "id": "human-man/throwing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up, the knife bandolier across his chest, rolling his throwing wrist slowly round, eyes closed",
+   "a": "the wrist rolled, eyes closed",
+   "b": "a cocky flick of the fingers, a grin"
+  },
+  "why": "napping under a hat tipped over the eyes twice in human-man (firearm keeps it)"
+ },
+ {
+  "id": "human-man/fire-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs crossed at the knee, the ember staff standing upright beside him, his chin propped on one beringed hand, too lazy to move",
+   "a": "eyes closed, a bored sigh",
+   "b": "one eye cracked, checking whether anyone is watching"
+  },
+  "why": "dozing on his feet leaning on a planted tool twice in human-man (unorthodox-spirit keeps it)"
+ },
+ {
+  "id": "human-woman/beast-form",
+  "path": "poses.leisure",
+  "new": "standing with her feet apart, the morningstar leaning head-down against her leg, cracking one walnut in her fist and flicking the shell away, a wry half-smile",
+  "why": "gazing at a portrait locket twice in human-woman (blood-magic's widow keeps it)"
+ },
+ {
+  "id": "human-woman/negotiation",
+  "path": "poses.leisure",
+  "new": "sitting on her heels, the ledger and the coin purse beside her, tearing one debtor's note into tiny pieces with a sweet smile, letting them flutter down",
+  "why": "a hand mirror twice in human-woman (fire-magic keeps it)"
+ },
+ {
+  "id": "human-woman/nature",
+  "path": "poses.leisure",
+  "new": "sitting with her legs folded to one side, the willow staff laid beside her, one tiny seedling cupped in her palms, humming it a lullaby with a motherly smile",
+  "why": "pressing a flower in a book: three across the set (human-man two-handed-heavy, elf-woman two-handed-graceful keep it)"
+ },
+ {
+  "id": "human-woman/throwing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with her feet apart, the axe bandolier at her hips, bouncing on her toes and shaking out her arms to cool down",
+   "a": "arms shaken loose, cheeks puffed",
+   "b": "a big bubbly grin to the right"
+  },
+  "why": "fanning the face six times in human-woman rests (two-handed-heavy, artistry keep it)"
+ },
+ {
+  "id": "human-woman/holy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling on her heels, the golden sun staff upright against her side, hands pressed together in prayer at her chin",
+   "a": "eyes closed, praying serenely",
+   "b": "one eye peeking through her fingers to the right, cheeks pink"
+  },
+  "why": "fanning the face six times in human-woman rests"
+ },
+ {
+  "id": "human-woman/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with her heels together, the coin purse at her wrist and the ledger under her arm, eyes closed, a sweet smile held in place while one foot taps",
+   "a": "the sweet smile, the foot tapping",
+   "b": "the smile slipping into a cold glare"
+  },
+  "why": "fanning the face six times in human-woman rests"
+ },
+ {
+  "id": "human-woman/cooking",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up, the pie set beside her, the wooden spoon in her apron strings, her chin propped on her fist, eyes fixed on the right",
+   "a": "a dreamy, bawdy sigh",
+   "b": "two fingers at her lips, a wolf-whistle"
+  },
+  "why": "fanning the face six times in human-woman rests; leaning back on the hands with the ankles crossed four times"
+ },
+ {
+  "id": "human-woman/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on her heels, the hammer and the brass wrench beside her, arms folded tight, glaring at the ground, refusing to admit she is tired",
+   "a": "a stubborn glare, eyes drooping",
+   "b": "a huffy pink-cheeked pout to the right"
+  },
+  "why": "the third lean-back on both hands with the ankles crossed in human-woman (faith, animal-companion keep it)"
+ },
+ {
+  "id": "human-woman/crossbow",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her legs folded under her, the crossbow standing upright beside her, hugging its stock and peeking shyly round it",
+   "a": "peeking to the right, shy",
+   "b": "ducking behind the stock, cheeks pink"
+  },
+  "why": "the apple is a stock rest; cross-legged rests at the table limit in human-woman"
+ },
+ {
+  "id": "human-woman/smithing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out, the hammer and tongs beside her, wiping soot off her cheek with the back of her wrist",
+   "a": "the wrist dragged across her cheek",
+   "b": "a loud happy laugh"
+  },
+  "why": "knees drawn up eight times in human-woman rests"
+ },
+ {
+  "id": "human-woman/survival",
+  "path": "poses.leisure",
+  "new": "sitting on the ground with one knee up, the hunting spear leaning upright against her side, writing a new recruit's name on one leaf with a charcoal stub before anyone has told it to her, a faint smile",
+  "why": "whittling a small figure with one knee up: nine across the set"
+ },
+ {
+  "id": "orc-man/weapon-and-shield",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the shield leaning upright beside him with the mace against it, both fists balled at his chest, eyes squeezed shut, mouthing a pep talk to himself",
+  "why": "knitting a scarf twice in orc-man (cooking keeps the name-day scarf)"
+ },
+ {
+  "id": "orc-man/negotiation",
+  "path": "poses.leisure",
+  "new": "squatting on his heels, the coin purse beside him, turning the tally stick slowly in his fingers and counting its notches with his thumb, stone-faced, eyes faintly amused",
+  "why": "turning one chess piece, chin on fist: four across the set (catkin-man lore keeps it)"
+ },
+ {
+  "id": "orc-man/lightning-magic",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the iron rod leaning upright beside him, squeezing one lump of iron ore in his fist until sparks pop off it, a fierce loud grin",
+  "why": "curling a round stone and counting reps: three across the set (elf-woman unarmed keeps it)"
+ },
+ {
+  "id": "orc-man/smithing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his knees apart, the sledgehammer standing upright on its head beside him, one hand resting on its haft, eyes closed",
+   "a": "eyes closed, a slow steady breath",
+   "b": "a stubborn grunt, one eye opening"
+  },
+  "why": "waterskin twice in orc-man rests (two-handed-heavy keeps it); eating rests were 24 of 45"
+ },
+ {
+  "id": "orc-man/two-handed-graceful",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs folded to one side, the glaive laid on the ground beside him, drawing its white tassel slowly through his fingers, eyes half-closed",
+   "a": "the tassel sliding through his fingers",
+   "b": "a calm courteous smile"
+  },
+  "why": "a bun twice in orc-man rests (and a squat with a snack); eating rests thinned"
+ },
+ {
+  "id": "orc-man/survival",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up, the rope on the ground beside him, one hand resting on the hunting knife in the bandolier, dozing light",
+   "a": "eyes shut, perfectly still",
+   "b": "eyes snapping open to the right"
+  },
+  "why": "the hard biscuit is a stock rest (RE14); eating rests thinned in orc-man"
+ },
+ {
+  "id": "orc-man/doctor",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on his heels, the instrument roll beside him, chattering on to himself with one finger raised mid-lecture",
+   "a": "talking, the finger raised, eyes closed",
+   "b": "a pause, a proud nod"
+  },
+  "why": "honey cake; eating rests thinned; cross-legged rests at the table limit in orc-man"
+ },
+ {
+  "id": "orc-man/athletics",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with his feet apart, one hand on the felling axe planted upright beside him, the other hand on his hip, stretching his side, a cocky grin",
+   "a": "leaning into the stretch, a groan",
+   "b": "upright, a cocky wink"
+  },
+  "why": "corn cob; eating rests thinned in orc-man"
+ },
+ {
+  "id": "orc-man/bow",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his back straight and one knee up, the longbow leaning upright beside him, arms folded, the feathered cap tipped down over his eyes",
+   "a": "cap over the eyes, a sour mutter",
+   "b": "one eye glaring out under the brim"
+  },
+  "why": "jerky is a stock rest; knees drawn up ten times in orc-man rests"
+ },
+ {
+  "id": "orc-man/draconic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up and one arm draped over it, the blade laid behind him, the dragon spirit dozing on his horn crown, turning his gold armband to catch the light",
+   "a": "admiring the armband",
+   "b": "a smug, toothy grin"
+  },
+  "why": "grapes; lying propped on one elbow does not fit the compact rest cell"
+ },
+ {
+  "id": "orc-man/roguery",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting cross-legged, the dagger in his belt, rolling the two loaded dice between his fingers, eyes half-lidded",
+   "a": "the dice rattling in his fingers, a cheeky grin",
+   "b": "a lazy wink to the right"
+  },
+  "why": "fried fish; eating rests thinned; cross-legged rests at the limit in orc-man"
+ },
+ {
+  "id": "orc-man/dark-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on his heels, the bone wand in one hand, tallying grudges on his gloved fingers, muttering",
+   "a": "counting off a finger, a sly sneer",
+   "b": "a petty, satisfied snort"
+  },
+  "why": "a bun twice in orc-man rests; knees drawn up ten times"
+ },
+ {
+  "id": "orc-man/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his legs stretched out, the mallet and chisel beside him, his hands laced behind his head, whistling a tune",
+   "a": "whistling, eyes closed",
+   "b": "a cheerful hum, a big smile"
+  },
+  "why": "knees drawn up ten times in orc-man rests"
+ },
+ {
+  "id": "orc-man/crossbow",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the arbalest leaning upright against his leg, holding up one wooden spoon, the last-place prize, at eye level, laughing proudly at it",
+  "why": "shaking two dice at the ear for luck: four across the set (human-woman unarmed, dragonkin-man dual-wield keep it)"
+ },
+ {
+  "id": "orc-man/draconic",
+  "path": "poses.leisure",
+  "new": "standing with one hip out, the blade leaning upright against his leg, striking a roaring battle pose with one fist at shoulder height, the dragon spirit on his horn crown roaring along, laughing",
+  "why": "admiring oneself in a hand mirror, one hip out: nine across the set"
+ },
+ {
+  "id": "orc-man/faith",
+  "path": "poses.leisure",
+  "new": "sitting with one knee up, the war staff leaning upright beside him, tracing one clan sigil in the dirt with a fingertip, a dry, kind half-smile",
+  "why": "whittling a small figure with one knee up: nine across the set"
+ },
+ {
+  "id": "orc-woman/lightning-magic",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one hip, the storm-glass orb tucked in her teal belt, jotting one weather note into a tiny journal held close to her chest, a guilty grin",
+  "why": "a hand mirror twice in orc-woman (dual-wield keeps it)"
+ },
+ {
+  "id": "orc-woman/alchemy",
+  "path": "poses.leisure",
+  "new": "standing with her feet apart, the bandolier of vials across her chest, fumbling one slipping vial between her hands at chest height, flustered, catching it at the last second",
+  "why": "reading a book three times in orc-woman leisure (elemental-magic, faith keep theirs); seventeen leisures kneel on the heels"
+ },
+ {
+  "id": "orc-woman/roguery",
+  "path": "poses.leisure",
+  "new": "standing with her ankles crossed, one stiletto in her thigh strap, flicking one calling card between two fingers at chest height, eyes smiling over the tusk mask",
+  "why": "carving a little tooth or tusk with a knife twice in orc-woman (unorthodox-ranged keeps the whale tooth)"
+ },
+ {
+  "id": "orc-woman/bow",
+  "path": "poses.leisure",
+  "new": "standing on one boot heel like a trick rider, the bow slung across her back, arms out at shoulder height for balance, grinning",
+  "why": "making a small figurine move twice in orc-woman (draconic keeps the dragon)"
+ },
+ {
+  "id": "orc-woman/beast-form",
+  "path": "poses.leisure",
+  "new": "sitting with her legs stretched out, the greatclub laid on the ground beside her, stitching the torn ear of one small stuffed bear held in her big hands, a soft smile",
+  "why": "posture only: seventeen of 45 orc-woman leisures kneel on the heels"
+ },
+ {
+  "id": "orc-woman/intimidation",
+  "path": "poses.leisure",
+  "new": "sitting with her legs folded to one side, the flail laid beside her, wrapping sweets in little twists of paper one by one, a soft smile",
+  "why": "posture only: seventeen of 45 orc-woman leisures kneel on the heels"
+ },
+ {
+  "id": "orc-woman/doctor",
+  "path": "poses.leisure",
+  "new": "sitting with one knee up, the satchel beside her, doodling little hearts along one bandage roll with a pencil, humming",
+  "why": "posture only: seventeen of 45 orc-woman leisures kneel on the heels"
+ },
+ {
+  "id": "orc-woman/two-handed-heavy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting sideways on the warmaul's spiked head laid on its side, her ankles crossed, dabbing a fleck of blood from her cheek with one lace handkerchief",
+   "a": "dabbing the cheek, eyes half-lidded",
+   "b": "a slow satisfied sigh, savouring the memory"
+  },
+  "why": "eating rests were 34 of 45 in orc-woman; blood orange"
+ },
+ {
+  "id": "orc-woman/polearm",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs folded neatly to one side, the boar spear laid on the ground beside her, straightening her gilt sash with prim little tugs",
+   "a": "tugging the sash straight, chin up",
+   "b": "a refined little sigh"
+  },
+  "why": "eating rests thinned in orc-woman (cream puff)"
+ },
+ {
+  "id": "orc-woman/single-weapon",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up and a forearm resting on it, the scimitar leaning upright beside her, counting her duels on her fingers",
+   "a": "counting, deadpan",
+   "b": "staring at her full hands, a flat sigh"
+  },
+  "why": "eating rests thinned in orc-woman (rice cake)"
+ },
+ {
+  "id": "orc-woman/unarmed",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her knees apart, slapping her wrapped fists together, panting, still itching for a match",
+   "a": "fists smacked together, panting",
+   "b": "a cocky grin to the right"
+  },
+  "why": "eating rests thinned in orc-woman (dried mango)"
+ },
+ {
+  "id": "orc-woman/bow",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out, the bow leaning upright against her knee, kneading her sore thighs after a long ride",
+   "a": "kneading a thigh, a groan",
+   "b": "a sunny laugh"
+  },
+  "why": "a deep squat with a snack four times in orc-woman (dumpling)"
+ },
+ {
+  "id": "orc-woman/crossbow",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her knees drawn up, the crossbow leaning upright against her shoulder, one bolt cradled in her palm, whispering its name",
+   "a": "whispering, eyes closed",
+   "b": "a tiny fond smile"
+  },
+  "why": "eating rests thinned in orc-woman (sesame bun)"
+ },
+ {
+  "id": "orc-woman/throwing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling on one knee with a forearm resting on it, the javelin quiver laid beside her, rolling her throwing shoulder in slow circles",
+   "a": "shoulder rolled back, eyes shut",
+   "b": "a cocky grin to the right"
+  },
+  "why": "eating rests thinned in orc-woman (turnip)"
+ },
+ {
+  "id": "orc-woman/fire-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs folded to one side, the ember orb floating low beside her, a tiny flame on one fingertip that she blows out and snaps alight again",
+   "a": "a puff, the flame out",
+   "b": "a snap, the flame back, a polite smile"
+  },
+  "why": "eating rests thinned in orc-woman (candied ginger)"
+ },
+ {
+  "id": "orc-woman/lightning-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting cross-legged, the storm-glass orb in her lap, her hair standing on end with static, patting it down",
+   "a": "patting the hair, it springs back up",
+   "b": "a loud laugh, giving up"
+  },
+  "why": "a deep squat with a snack four times in orc-woman (dango)"
+ },
+ {
+  "id": "orc-woman/holy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out and crossed at the ankle, the tome closed in her lap, the halo dimmed behind her, dozing with her head tipped onto her shoulder",
+   "a": "asleep, a soft unguarded smile",
+   "b": "jolting awake, a fierce blush"
+  },
+  "why": "eating rests thinned in orc-woman (doughnut)"
+ },
+ {
+  "id": "orc-woman/faith",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling on both knees, the staff laid beside her, the reliquary box held to her chest in both arms, praying",
+   "a": "eyes closed, lips moving",
+   "b": "a sweet smile, head bowed"
+  },
+  "why": "eating rests thinned in orc-woman (oatcake)"
+ },
+ {
+  "id": "orc-woman/unorthodox-spirit",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her legs out, the war drum in her lap and her chin resting on it, her fingers tapping a soft slow beat on its skin",
+   "a": "fingers tapping, eyes closed",
+   "b": "a big joyful yawn"
+  },
+  "why": "eating rests thinned in orc-woman (pork bun)"
+ },
+ {
+  "id": "orc-woman/mining",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her elbows on her knees, the pickaxe leaning upright beside her, muttering curses at the mountain under her hat brim",
+   "a": "muttering, scowling",
+   "b": "a grumpy huff"
+  },
+  "why": "eating rests thinned in orc-woman (rye bread); the upturned bucket was scenery"
+ },
+ {
+  "id": "orc-woman/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her knees up, the hand drill tucked in her tool belt, her fingers twitching toward it as she forces them still",
+   "a": "fingers twitching",
+   "b": "sitting on her own hands, a grin"
+  },
+  "why": "a deep squat with a snack four times in orc-woman (jam tart)"
+ },
+ {
+  "id": "orc-woman/artistry",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her knees apart, the mallet and chisel beside her, blowing marble dust off her forearms",
+   "a": "a big puff, dust clouding",
+   "b": "a gruff squint, coughing"
+  },
+  "why": "eating rests thinned in orc-woman (cheese and bread); the marble block was scenery"
+ },
+ {
+  "id": "orc-woman/lore",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her knees drawn up, the star chart beside her, tracing stars at head height with the pointer's crystal tip",
+   "a": "tracing a star, smug",
+   "b": "a theatrical sigh"
+  },
+  "why": "eating rests thinned in orc-woman (star biscuit)"
+ },
+ {
+  "id": "orc-woman/roguery",
+  "path": "poses.rest",
+  "new": {
+   "pose": "a deep squat on her heels, both stilettos in her thigh straps, perfectly still, only her eyes moving behind the tusk mask",
+   "a": "eyes slid left",
+   "b": "eyes slid right"
+  },
+  "why": "a deep squat with a snack four times in orc-woman (persimmon)"
+ },
+ {
+  "id": "orc-woman/animal-handling",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the upturned feed bucket with her knees apart, the herding crook leaning upright beside her, belting out a fair song with her head tipped back",
+   "a": "a loud note, eyes closed",
+   "b": "a breathless laugh"
+  },
+  "why": "eating rests thinned in orc-woman (fruitcake)"
+ },
+ {
+  "id": "orc-woman/doctor",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs folded sideways, the satchel at her hip, dozing upright with a sunny smile, swaying",
+   "a": "swaying, eyes closed, smiling",
+   "b": "tipping and catching herself, a sunny giggle"
+  },
+  "why": "eating rests thinned in orc-woman (peppermint stick)"
+ },
+ {
+  "id": "orc-woman/alchemy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs folded to one side, the bandolier of vials across her chest, pushing her messy hair out of her eyes with both hands",
+   "a": "hands in her hair, flustered",
+   "b": "a relieved sigh"
+  },
+  "why": "eating rests thinned in orc-woman (carrot cake)"
+ },
+ {
+  "id": "orc-woman/leadership",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling on one knee, the banner pole leaning upright against her shoulder, the war horn at her hip, one hand on the carved names, head bowed",
+   "a": "head bowed, eyes closed",
+   "b": "a quiet breath, fingers tracing a name"
+  },
+  "why": "three standing leans on an upright pole in orc-woman rests (two-handed-graceful, dark-magic keep theirs)"
+ },
+ {
+  "id": "orc-woman/firearm",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her knees apart, the blunderbuss leaning upright beside her, one tin mug of grog in her hand",
+   "a": "a long swig from the mug",
+   "b": "the mug lowered, wiping her mouth with the back of her hand"
+  },
+  "why": "the powder keg she sat on was scenery (no scenery in a sprite box)"
+ },
+ {
+  "id": "orc-woman/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her legs crossed at the knee, the dagger in her boot, one small glass of brandy in her hand",
+   "a": "a slow sip",
+   "b": "swirling the glass, a charming smile"
+  },
+  "why": "the crate she sat on was scenery"
+ },
+ {
+  "id": "orc-woman/tailoring",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting sideways with her legs folded, the shears beside her, eating one petit four from a tiny fork",
+   "a": "the fork at her lips",
+   "b": "a pleased little hum, chin up"
+  },
+  "why": "the velvet cushion she sat on was scenery"
+ },
+ {
+  "id": "orc-woman/fae",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her legs folded under her, the glass sword leaning upright against her shoulder, a tiny ring of toadstools sprouted round her knees, humming a merry tune",
+   "a": "humming, eyes closed, swaying",
+   "b": "one eye open, a sly merry smile"
+  },
+  "why": "the big toadstool she sat on was scenery; a small glass sipped twice in orc-woman rests (negotiation keeps the brandy)"
+ },
+ {
+  "id": "wolfkin-man/lore",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the scroll case and the map beside him, quizzing himself from one small stack of note cards held up at eye level, brows knit, ears flat",
+  "why": "a wind instrument at the muzzle three times in wolfkin-man leisure (two-handed-graceful's flute, leadership's tin whistle keep theirs)"
+ },
+ {
+  "id": "wolfkin-man/unorthodox-ranged",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the harpoon standing upright beside him, one big seashell held to his ear, listening with a broad salty grin",
+  "why": "a short fishing rod held upright, half asleep: three across the set (catkin-man throwing keeps it)"
+ },
+ {
+  "id": "wolfkin-man/elemental-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his knees up, the iron staff leaning upright against his knee, pinching the bridge of his muzzle with two fingers, eyes shut",
+   "a": "pinching the muzzle, a long tired sigh",
+   "b": "one eye cracked open, unimpressed"
+  },
+  "why": "a canteen twice in wolfkin-man rests (survival keeps it); eating rests were 24 of 45"
+ },
+ {
+  "id": "wolfkin-man/lore",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on his heels, the scroll case and the rolled map beside him, slapping his own cheeks with both paws to stay awake",
+   "a": "a slap, eyes wide",
+   "b": "the eyelids drooping again"
+  },
+  "why": "coffee twice in wolfkin-man rests (leadership keeps it)"
+ },
+ {
+  "id": "wolfkin-man/lightning-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up, the rod laid across his lap, drumming his claws slowly on it, eyes half-lidded",
+   "a": "claws tapping the rod",
+   "b": "a slow, menacing grin"
+  },
+  "why": "grapes; eating rests thinned in wolfkin-man"
+ },
+ {
+  "id": "wolfkin-man/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up, the ledger and the bridle beside him, checking the gold watch on his chain",
+   "a": "the watch flipped open, one brow raised",
+   "b": "snapped shut, a charming smile"
+  },
+  "why": "pear; eating rests thinned in wolfkin-man"
+ },
+ {
+  "id": "wolfkin-man/dark-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling on his heels, the bone staff leaning upright beside him, chatting cheerfully to its grinning skull lantern",
+   "a": "chattering, one paw waving at chest height",
+   "b": "a pause, laughing at its reply"
+  },
+  "why": "jam bun; eating rests thinned in wolfkin-man"
+ },
+ {
+  "id": "wolfkin-man/holy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his back against the upright tower shield behind him, legs stretched out, the short mace at his hip, his paws folded on his belly, dozing",
+   "a": "a soft snore, a fatherly smile",
+   "b": "one ear twitching, a warm smile"
+  },
+  "why": "honey cake; eating rests thinned; knees drawn up nine times in wolfkin-man rests"
+ },
+ {
+  "id": "wolfkin-man/roguery",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting slumped with his legs stretched out, the long dagger at his hip, the smoke pot beside his boot, staring at the ground",
+   "a": "a long weary breath out",
+   "b": "rubbing his face with one paw"
+  },
+  "why": "cheese; eating rests thinned; knees drawn up nine times in wolfkin-man rests"
+ },
+ {
+  "id": "wolfkin-man/smithing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his knees apart, the tongs standing upright beside him with the cooling blade in their jaws, waving the steam off his face with one gloved paw",
+   "a": "waving the steam, a scowl",
+   "b": "a grumpy cough"
+  },
+  "why": "boiled egg; eating rests thinned in wolfkin-man"
+ },
+ {
+  "id": "wolfkin-man/unorthodox-spirit",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting cross-legged on the ground, the mask staff leaning upright against him, dozing with his chin on his chest, the tiny masks on his coat clinking as he breathes",
+   "a": "a slow breath, the masks clinking",
+   "b": "a hammy, loud snore"
+  },
+  "why": "goat milk; eating rests thinned in wolfkin-man"
+ },
+ {
+  "id": "wolfkin-man/two-handed-graceful",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on his heels with his back straight, the zweihander laid on the ground beside him, brushing a speck of dust off his white kid gloves",
+   "a": "brushing the glove, a disdainful sniff",
+   "b": "inspecting it, chin raised"
+  },
+  "why": "fanning the face three times in wolfkin-man rests (unorthodox-melee, artistry keep it)"
+ },
+ {
+  "id": "wolfkin-man/tailoring",
+  "path": "poses.leisure",
+  "new": "standing with one hip out, the shears hooked on one finger, combing his pompadour into place with one small comb, a vain grin",
+  "why": "admiring oneself in a hand mirror, one hip out: nine across the set"
+ },
+ {
+  "id": "wolfkin-man/draconic",
+  "path": "poses.leisure",
+  "new": "standing with his weight on one hip, the war-sword leaning upright against his leg, lighting one thin cigar with a lick of dragon fire from his jaws, smirking",
+  "why": "counting coins from paw to paw twice in wolfkin-man (polearm keeps the toll purse)"
+ },
+ {
+  "id": "wolfkin-woman/dark-magic",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one hip, the grimoire tucked under one arm, stroking her own fluffy tail curled round her hip, cooing at how soft it is, a pleased smile",
+  "why": "a hand mirror three times in wolfkin-woman leisure (single-weapon keeps it; unorthodox-magic's mirror is her weapon)"
+ },
+ {
+  "id": "wolfkin-woman/draconic",
+  "path": "poses.leisure",
+  "new": "standing with her feet apart, the dragon tooth at her chest, flipping one gold coin to head height and calling it before it lands, a cocky grin",
+  "why": "shaking two dice at the ear for luck: four across the set (human-woman unarmed, dragonkin-man dual-wield keep it)"
+ },
+ {
+  "id": "wolfkin-woman/unorthodox-melee",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one hip, the war scythe leaning upright against her shoulder, one small golden pumpkin cradled on her other hip, patting it with a serene, faintly cruel smile",
+  "why": "plucking petals one by one: four across the set (catkin-woman natural-weapons keeps it)"
+ },
+ {
+  "id": "wolfkin-woman/alchemy",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one hip, the chatelaine of bottles at her hip, holding one tiny copper scent bottle up to the light at eye level, turning it, a sly smile",
+  "why": "sniffing something with closed eyes three times in wolfkin-woman leisure (negotiation, survival keep theirs)"
+ },
+ {
+  "id": "wolfkin-woman/leadership",
+  "path": "poses.leisure",
+  "new": "standing with her feet together, the banner leaning upright against her shoulder and the sabre at her hip, practising a crisp salute at her brow, checking her elbow, ears twitching anxiously",
+  "why": "rehearsing from a page twice in wolfkin-woman (elemental-magic keeps the battle-cry notebook)"
+ },
+ {
+  "id": "wolfkin-woman/unarmed",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on her heels with her knees wide, prodding a fresh bruise on her ribs with one taped fist",
+   "a": "a poke, a wince",
+   "b": "a big laugh, head tipped back"
+  },
+  "why": "gnawing meat three times in wolfkin-woman rests (natural-weapons keeps the bone); eating rests were 26 of 45"
+ },
+ {
+  "id": "wolfkin-woman/blood-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up and an arm draped over it, the bone knife at her hip, winding a strip of cloth round a cut on her palm",
+   "a": "winding the cloth",
+   "b": "tying it off with her teeth, grim"
+  },
+  "why": "gnawing meat three times in wolfkin-woman rests (venison)"
+ },
+ {
+  "id": "wolfkin-woman/firearm",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her legs stretched straight out together, the musket leaning upright against her shoulder, back straight, eyes closed, perfectly still",
+   "a": "a slow even breath",
+   "b": "one ear turning to the right"
+  },
+  "why": "the hard biscuit is a stock rest (RE14); eating rests thinned in wolfkin-woman"
+ },
+ {
+  "id": "wolfkin-woman/polearm",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling in seiza on her heels, back straight, the spear laid on the ground beside her knees, tightening the strap of one gold vambrace with neat tugs",
+   "a": "a tug, a stern frown",
+   "b": "a curt satisfied nod"
+  },
+  "why": "boiled egg, also wolfkin-man smithing's; eating rests thinned"
+ },
+ {
+  "id": "wolfkin-woman/dark-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs folded to one side, leaning on the closed black grimoire, her cheek resting on one hand, sighing sweetly",
+   "a": "a dreamy sigh, eyes half-lidded",
+   "b": "a mocking little giggle"
+  },
+  "why": "cherry cake; eating rests thinned in wolfkin-woman"
+ },
+ {
+  "id": "wolfkin-woman/mining",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out, her back against the pickaxe planted upright behind her, a big lump on her head with little stars circling it",
+   "a": "dizzy, swirly-eyed",
+   "b": "shaking her head, a sweet grin"
+  },
+  "why": "carrot; eating rests thinned in wolfkin-woman"
+ },
+ {
+  "id": "wolfkin-woman/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up and an arm draped over it, the saw leaning upright beside her and the hammer on her belt, picking a splinter out of her thumb",
+   "a": "squinting at the thumb",
+   "b": "the splinter out, a cocky grin"
+  },
+  "why": "ham sandwich; eating rests thinned in wolfkin-woman"
+ },
+ {
+  "id": "wolfkin-woman/artistry",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her knees drawn up, the gold lyre beside her, one hand at her throat, silently mouthing the words of a battle song",
+   "a": "mouthing, eyes closed",
+   "b": "a flustered glance to the right"
+  },
+  "why": "honey cake; eating rests thinned in wolfkin-woman"
+ },
+ {
+  "id": "wolfkin-woman/lore",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs crossed at the knee, the keys at her hip and the sealed letter in her belt, hands folded on her knee, eyes closed",
+   "a": "still, an unreadable faint smile",
+   "b": "one eye opening, a knowing look"
+  },
+  "why": "blood orange; eating rests thinned in wolfkin-woman"
+ },
+ {
+  "id": "wolfkin-woman/spirit-nature",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the upturned war drum with her knees apart, the bone-hung staff leaning upright beside her, the storm cloud drizzling on her upturned face",
+   "a": "face up in the rain, eyes shut",
+   "b": "shaking the water off, a wild laugh"
+  },
+  "why": "roasted corn; eating rests thinned in wolfkin-woman"
+ },
+ {
+  "id": "wolfkin-woman/leadership",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out and crossed at the ankle, the banner leaning upright beside her, the sabre at her hip, one hand pressed over her racing heart",
+   "a": "a slow calming breath, eyes shut",
+   "b": "a brave little nod"
+  },
+  "why": "porridge; eating rests thinned in wolfkin-woman"
+ },
+ {
+  "id": "wolfkin-woman/cooking",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on her heels with her knees together, the cleaver and the ladle laid beside her, holding one cup of warm honey milk",
+   "a": "a small sip",
+   "b": "a soft, sad sigh, eyes closed"
+  },
+  "why": "the upturned bucket she sat on was scenery"
+ },
+ {
+  "id": "wolfkin-woman/lore",
+  "path": "poses.leisure",
+  "new": "sitting with her legs crossed at the knee, the keys at her hip and the letter in her belt, twirling the ring of iron archive keys round one finger, a composed knowing smile",
+  "why": "reading a page with an amused brow, legs crossed at the knee, twice in wolfkin-woman (unorthodox-spirit keeps the broadsheet)"
+ },
+ {
+  "id": "wolfkin-woman/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the bulging sack of bargains with her legs crossed at the knee, the coin scale in her lap, counting off the day's bargains on her fingers",
+   "a": "a finger counted off, chattering",
+   "b": "a delighted gasp"
+  },
+  "why": "drinking water twice in wolfkin-woman rests (faith keeps the holy-water gourd)"
+ }
+]

@@ -1,0 +1,1550 @@
+[
+ {
+  "id": "catkin-man/two-handed-heavy",
+  "path": "poses.idle",
+  "new": "boots wide and chest puffed out, the warhammer gripped short under its iron head at his right hip, the long haft hanging past his knee, the left arm loose, laughing to the right",
+  "why": "idle: feet-apart, weapon upright at the side, fist balled, like leadership in this table"
+ },
+ {
+  "id": "catkin-man/leadership",
+  "path": "poses.idle",
+  "new": "leaning forward on his front foot, impatient, the broad longsword angled low ahead in his right paw, point near the ground, the left fist clenched, a fanged grin to the right",
+  "why": "idle: same upright-at-the-side-with-a-balled-fist picture as two-handed-heavy"
+ },
+ {
+  "id": "catkin-man/cooking",
+  "path": "poses.idle",
+  "new": "feet turned out and round belly forward, the filleting knife point-down at his right hip, the board with the whole fish propped on his left hip like a tray, a calm look right",
+  "why": "idle: the table's stock feet-apart, item low in the right paw"
+ },
+ {
+  "id": "catkin-man/intimidation",
+  "path": "poses.idle",
+  "new": "side-on to the right, boots a stride apart, shoulders squared, the spiked cudgel held upright in his right fist before his chest, the left paw on the chained ledger, a cold stare",
+  "why": "idle: feet-apart, weapon hanging by the thigh, thumb in the belt: a stock picture across the set"
+ },
+ {
+  "id": "catkin-man/negotiation",
+  "path": "poses.idle",
+  "new": "up on his toes, the brass hand bell ringing at shoulder height in his right paw, the merchant's scales swinging from his left paw at his hip, calling cheerfully to the right",
+  "why": "idle: feet-apart, items held at the hips: the stock picture"
+ },
+ {
+  "id": "catkin-man/lore",
+  "path": "poses.idle",
+  "new": "stiff with his heels together and chin raised, the heavy tome clasped under his left arm, the quill wagging at chest height in his right paw, a stern frown to the right",
+  "why": "idle: the stock feet-apart stance; a pedant's stiff heels-together reads apart"
+ },
+ {
+  "id": "catkin-man/alchemy",
+  "path": "poses.idle",
+  "new": "weight back on one heel, chin up, the bubbling green flask held out at waist height in his right paw as if it smells, the recipe book under his left arm, sneering right",
+  "why": "idle: the stock feet-apart stance with an item at chest height"
+ },
+ {
+  "id": "catkin-man/doctor",
+  "path": "poses.idle",
+  "new": "a jittery half-crouch on the balls of his feet, the bone saw upright in his right paw, the curved needle pinched in his left claws at chest height, a manic grin to the right",
+  "why": "idle: the stock feet-apart stance; the manic surgeon gets a jittery crouch"
+ },
+ {
+  "id": "catkin-man/fire-magic",
+  "path": "poses.idle",
+  "new": "a brawler's stance, feet wide and knees bent, the fire tome tucked shut under his left arm, his right fist clenched at his hip wreathed in flame, scowling to the right",
+  "why": "idle: the open tome plus a palm flame, the most common caster idle across the set"
+ },
+ {
+  "id": "catkin-man/survival",
+  "path": "poses.idle",
+  "new": "hunched low with his knees bent, the hunting bow held low in his left paw, the right paw on the skinning knife at his belt, the ration pack on his back, squinting right",
+  "why": "idle: the stock feet-apart stance"
+ },
+ {
+  "id": "catkin-man/unorthodox-melee",
+  "path": "poses.idle",
+  "new": "a cheerful boxer's stance, left foot forward, the frying pan held up like a shield at chest height in his right paw, its iron face to the right, the left paw open, grinning",
+  "why": "idle: feet-apart, item hanging by the knee: the stock picture"
+ },
+ {
+  "id": "catkin-man/unorthodox-melee",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the polite grin stuck, the eyes two tiny dots, both ears drooped flat, a wobbly little 'sorry, sorry'",
+  "why": "SH01 white circles + squiggle + huge sweat drop: 33 across the set, two in this table"
+ },
+ {
+  "id": "catkin-man/elemental-magic",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: his jaw dropped all the way to his chest, the eyes popped wide, three little sparks of fire, frost and lightning fizzling out over his ears",
+  "why": "SH01 white circles + squiggle: 33 across the set"
+ },
+ {
+  "id": "catkin-man/crossbow",
+  "path": "faces.shocked",
+  "new": "frozen stiff: the stern stare locked in place, a muscle jumping in his clenched jaw, the whiskers drooping limp one by one",
+  "why": "'hah?!' vein mark: 29 across the set, six in this table"
+ },
+ {
+  "id": "catkin-man/draconic",
+  "path": "faces.shocked",
+  "new": "unimpressed shock: one eye snapped wide while the other stays half-lidded, the lip curled in disbelief, one ear swivelled flat back",
+  "why": "'hah?!' vein mark: six in this table"
+ },
+ {
+  "id": "catkin-man/roguery",
+  "path": "faces.shocked",
+  "new": "caught out: the cocky smirk slipping sideways, the ears pinned flat under the cap, one paw raised at his chest in a 'whoa, whoa'",
+  "why": "'hah?!' vein mark: six in this table"
+ },
+ {
+  "id": "catkin-man/polearm",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the dead-serious face unchanged, but both long black ear tufts shot straight up like exclamation marks, a tiny '!' beside his helm",
+  "why": "frozen wide eyes + single sweat drop: 42 across the set, same as weapon-and-shield here"
+ },
+ {
+  "id": "catkin-man/faith",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the mouth clamped shut and both cheeks ballooned out holding in a yelp, the serene eyes gone to two round dots above them",
+  "why": "frozen + single sweat drop: 42 across the set"
+ },
+ {
+  "id": "catkin-man/animal-handling",
+  "path": "faces.shocked",
+  "new": "indignant: a gruff disbelieving snort, the brows crushed together, the muzzle wrinkled, one ear flicked back",
+  "why": "frozen + single sweat drop: 42 across the set"
+ },
+ {
+  "id": "catkin-man/lore",
+  "path": "faces.shocked",
+  "new": "indignant: a sharp scandalised gasp, the brows shot high over the spectacles, one claw raised at his chin to make a correction, the cheek fur puffed out",
+  "why": "spectacles jumping off the nose: five lore rows share it"
+ },
+ {
+  "id": "catkin-man/intimidation",
+  "path": "faces.shocked",
+  "new": "frozen: the cold flat stare unchanged but the pupils narrowed to thin slits, the ears turned sharply back, the jaw set hard",
+  "why": "forced smile + twitching eye: 16 across the set"
+ },
+ {
+  "id": "catkin-woman/frost-magic",
+  "path": "poses.idle",
+  "new": "side-on to the right, boots a short step apart, back straight, the frost-bound ledger open on her left forearm, a quill poised at chest height in her right hand, a cool look",
+  "why": "idle: hip out with a hand on the hip or feet together hip out: 13 rows of this table stand that way"
+ },
+ {
+  "id": "catkin-woman/unorthodox-magic",
+  "path": "poses.idle",
+  "new": "swaying from foot to foot, the silver music box open on her left palm at chest height with glowing notes drifting out, her right hand on its lid, a knowing smile to the right",
+  "why": "idle: hip out with a hand on the hip or feet together hip out: 13 rows of this table stand that way"
+ },
+ {
+  "id": "catkin-woman/tailoring",
+  "path": "poses.idle",
+  "new": "weight back on her heels, chin lifted, the golden shears snipping the air at her right hip, the ribbon spool hanging from her left fingers, a critical look to the right",
+  "why": "idle: hip out with a hand on the hip or feet together hip out: 13 rows of this table stand that way"
+ },
+ {
+  "id": "catkin-woman/negotiation",
+  "path": "poses.idle",
+  "new": "leaning forward from the waist, feet together, the rose-gold abacus on her left forearm, the rolled contract scroll held by her cheek in her right hand, a doting smile to the right",
+  "why": "idle: hip out with a hand on the hip or feet together hip out: 13 rows of this table stand that way"
+ },
+ {
+  "id": "catkin-woman/intimidation",
+  "path": "poses.idle",
+  "new": "a slow prowl caught mid-step toward the right, one foot in front of the other, the barbed whip coiled in her right hand at her thigh, the black ledger under her left arm",
+  "why": "idle: hip out with a hand on the hip or feet together hip out: 13 rows of this table stand that way"
+ },
+ {
+  "id": "catkin-woman/cooking",
+  "path": "poses.idle",
+  "new": "feet apart and knees soft, the rolling pin held upright in her right fist like a baton, the piping bag in her apron tie, her left hand on her cheek, a warm smile to the right",
+  "why": "idle: hip out with a hand on the hip or feet together hip out: 13 rows of this table stand that way"
+ },
+ {
+  "id": "catkin-woman/holy",
+  "path": "poses.idle",
+  "new": "feet planted wide, chest out, the gilded bell staff upright at arm's length in front in her right hand, butt by her front boot, the left hand cupped at her mouth, calling right",
+  "why": "idle: hip out with a hand on the hip or feet together hip out: 13 rows of this table stand that way"
+ },
+ {
+  "id": "catkin-woman/elemental-magic",
+  "path": "poses.idle",
+  "new": "skipping in place on her left toes, the right heel kicked up behind, the crystal wand twirling at chest height in her right hand with a little rainbow at its tip, smiling right",
+  "why": "idle: hip out with a hand on the hip or feet together hip out: 13 rows of this table stand that way"
+ },
+ {
+  "id": "catkin-woman/artistry",
+  "path": "poses.idle",
+  "new": "slouched back on one heel, the other knee bent, the fiddle under her left arm, the bow jabbed forward at waist height in her right hand like a pointer, a cheeky grin right",
+  "why": "idle: hip out with a hand on the hip or feet together hip out: 13 rows of this table stand that way"
+ },
+ {
+  "id": "catkin-woman/dark-magic",
+  "path": "poses.idle",
+  "new": "feet together, chin tipped up, the black grimoire open on her left palm with green smoke rising, the back of her right hand by her mouth in a haughty laugh, eyes right",
+  "why": "idle: hip out with a hand on the hip or feet together hip out: 13 rows of this table stand that way"
+ },
+ {
+  "id": "catkin-woman/athletics",
+  "path": "poses.idle",
+  "new": "a wide low stance, knees bent as if bracing a line, the knotted rope looped round her left forearm with the iron weight by her knee, the right fist loose, a scowl right",
+  "why": "idle: feet-apart with a fist on the hip, the table's stock picture"
+ },
+ {
+  "id": "catkin-woman/doctor",
+  "path": "poses.idle",
+  "new": "feet close together and shoulders drawn in, the medical bag held against her hip in her left hand, a bandage roll held to her chest in her right, a soft sad smile to the right",
+  "why": "idle: the stock feet-apart stance"
+ },
+ {
+  "id": "catkin-woman/two-handed-heavy",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: both cat ears shooting straight up, her hair puffed out on end, the mouth a huge squiggle, both hands flown up to check her hair",
+  "why": "SH01 white circles + squiggle + huge sweat drop, same as catkin-man/two-handed-heavy and 31 more"
+ },
+ {
+  "id": "catkin-woman/dark-magic",
+  "path": "faces.shocked",
+  "new": "flustered drama: a theatrical gasp, the back of one hand flung to her brow, the lips trembling in a wounded pout, one eye peeking to see who noticed",
+  "why": "spiral eyes + blush + zigzag mouth word for word as catkin-man/dark-magic and dragonkin-woman/unorthodox-spirit"
+ },
+ {
+  "id": "catkin-woman/lightning-magic",
+  "path": "faces.shocked",
+  "new": "flustered: a hot blush flooding her cheeks, the brazen grin stuck crooked, both cat ears flattened, a nervous giggle",
+  "why": "hair standing up with static: 12 of 12 lightning-magic rows"
+ },
+ {
+  "id": "catkin-woman/unarmed",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: her hair puffed out on end, both cat ears shot straight up, the eyes huge, a fanged squiggle of a mouth",
+  "why": "'hah?!' vein mark: 29 across the set, four in the unarmed key"
+ },
+ {
+  "id": "catkin-woman/unorthodox-ranged",
+  "path": "faces.shocked",
+  "new": "frozen: the cocky grin slowly sliding off her face, one cat ear drooping, the eyes blinking twice",
+  "why": "nervous gritted-teeth grin + darting eyes: 21 across the set"
+ },
+ {
+  "id": "catkin-woman/draconic",
+  "path": "faces.shocked",
+  "new": "frozen: the stage smile kept bravely in place, the eyes gone glassy, a thin nervous 'ha... ha...' escaping",
+  "why": "drained pale + blue shadow lines: 15 across the set"
+ },
+ {
+  "id": "catkin-woman/faith",
+  "path": "faces.shocked",
+  "new": "flustered: both hands pressed over her mouth, the eyes squeezed shut, the cat ears folded flat, a pink blush rising up to them",
+  "why": "red face + steam puffs + arc eyes: 21 across the set"
+ },
+ {
+  "id": "catkin-woman/bow",
+  "path": "faces.shocked",
+  "new": "frozen: the deadpan face unchanged but for one cat ear swivelling slowly back and the mouth gone a tiny wavy line",
+  "why": "dot eyes + '...' bubble, same as elf-woman/bow"
+ },
+ {
+  "id": "catkin-woman/firearm",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the mouth a huge open square mid-yell, the eyes squeezed into two > < shapes, her mane of hair blown straight back",
+  "why": "soot face + frizzed hair + white circles: 7 across the set"
+ },
+ {
+  "id": "catkin-woman/mining",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: comic waterfall tears streaming from both eyes, the mouth a wide wobbly wail, the cat ears drooped",
+  "why": "dot eyes + jaw dropped long and slack + shock lines: 15 across the set"
+ },
+ {
+  "id": "catkin-woman/lore",
+  "path": "faces.shocked",
+  "new": "frozen: the spectacles fogged over white, the lips pressed thin, a faint blush creeping up her neck",
+  "why": "spectacles jumping off the nose: five lore rows share it"
+ },
+ {
+  "id": "dragonkin-man/athletics",
+  "path": "poses.idle",
+  "new": "rocking back on his heels, boots wide, the long iron cargo hook twirled by its handle in his right fist at his hip, the left forearm across his stomach, a prickly scowl right",
+  "why": "idle: the hook hanging point-down from a fist with the other fist balled, same picture as two-handed-heavy here"
+ },
+ {
+  "id": "dragonkin-man/mining",
+  "path": "poses.idle",
+  "new": "belly out and weight back on his heels, the iron pickaxe gripped at the throat in his right fist with its head angled down by his knee, the lantern on his belt, a smug grin right",
+  "why": "idle: feet apart or planted wide, the item low in one fist: 39 of 45 rows of this table open that way"
+ },
+ {
+  "id": "dragonkin-man/smithing",
+  "path": "poses.idle",
+  "new": "a cocky hip-shot stance with his weight on one leg, the forging hammer tapped against his right thigh, the tongs dangling open from his left fingers, a bawdy wink to the right",
+  "why": "idle: feet apart or planted wide, the item low in one fist: 39 of 45 rows of this table open that way"
+ },
+ {
+  "id": "dragonkin-man/negotiation",
+  "path": "poses.idle",
+  "new": "leaning back on his heels with his belly forward, the gold balance scale hanging from his left hand, the fat coin purse bounced in his right palm at chest height, a jolly grin right",
+  "why": "idle: feet apart or planted wide, the item low in one fist: 39 of 45 rows of this table open that way"
+ },
+ {
+  "id": "dragonkin-man/crafting",
+  "path": "poses.idle",
+  "new": "hunched forward with his knees bent, squinting at the clockwork lock ticking at chest height in his left claws, the right hand hanging loose, a grumpy scowl to the right",
+  "why": "idle: feet apart or planted wide, the item low in one fist: 39 of 45 rows of this table open that way"
+ },
+ {
+  "id": "dragonkin-man/tailoring",
+  "path": "poses.idle",
+  "new": "standing pigeon-toed with his huge shoulders hunched to look smaller, the silver shears held closed point-down in his right hand, the measuring ribbon round his neck, a gentle look to the right",
+  "why": "idle: feet apart or planted wide, the item low in one fist: 39 of 45 rows of this table open that way"
+ },
+ {
+  "id": "dragonkin-man/doctor",
+  "path": "poses.idle",
+  "new": "very still with his heels together and back straight, the bundle of wooden splints upright in his right fist, the bandage roll under his left arm, a calm stare to the right",
+  "why": "idle: feet apart or planted wide, the item low in one fist: 39 of 45 rows of this table open that way"
+ },
+ {
+  "id": "dragonkin-man/lightning-magic",
+  "path": "poses.idle",
+  "new": "a friendly lean forward, right foot ahead, his right claws cupping a crackling ball of lightning at chest height, the left hand loose and fizzing with violet sparks, a warm grin right",
+  "why": "idle: feet apart or planted wide, the item low in one fist: 39 of 45 rows of this table open that way"
+ },
+ {
+  "id": "dragonkin-man/dark-magic",
+  "path": "poses.idle",
+  "new": "feet together in a slight courteous bow, the black-glass lantern of cyan wisps hanging from his left hand, the soul contract offered forward at chest height in his right, smiling right",
+  "why": "idle: feet apart or planted wide, the item low in one fist: 39 of 45 rows of this table open that way"
+ },
+ {
+  "id": "dragonkin-man/faith",
+  "path": "poses.idle",
+  "new": "a rooted horse stance, feet wide and knees bent, the long iron staff upright in his right hand, foot by his boot, the gold reliquary at chest height in his left, serene, facing right",
+  "why": "idle: feet apart or planted wide, the item low in one fist: 39 of 45 rows of this table open that way"
+ },
+ {
+  "id": "dragonkin-man/unorthodox-melee",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: a big confused frown under a little cloud of question marks, the head tilted, one claw scratching under his cap",
+  "why": "SH01 white circles + squiggle + huge sweat drop: 33 across the set"
+ },
+ {
+  "id": "dragonkin-man/lightning-magic",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: his face singed black but for two blinking white eyes, a curl of smoke rising off his horns, a sheepish 'oops'",
+  "why": "static crackling off the body: 12 of 12 lightning-magic rows"
+ },
+ {
+  "id": "dragonkin-man/faith",
+  "path": "faces.shocked",
+  "new": "indignant: the stubborn jaw set, the brows lowered hard, the nostrils flaring, a long offended huff of breath",
+  "why": "white ghost puff out of the open mouth: 10 across the set"
+ },
+ {
+  "id": "dragonkin-man/tailoring",
+  "path": "faces.shocked",
+  "new": "flustered: his huge shoulders hunched up toward his ears, the eyes wide and watery, both big claws held up together under his chin",
+  "why": "hand over the mouth + eyes wide and shining + small gasp word for word as catkin-man/single-weapon and five more"
+ },
+ {
+  "id": "dragonkin-man/athletics",
+  "path": "faces.shocked",
+  "new": "indignant: the snout scrunched, one fang bared, the cheeks puffed out in a sulk, the brows knotted",
+  "why": "red face + steam puffs + arc eyes: 21 across the set"
+ },
+ {
+  "id": "dragonkin-man/throwing",
+  "path": "faces.shocked",
+  "new": "caught out: the flirty wink frozen half-shut, the grin gone crooked, one hand rubbing the back of his neck with a quick 'heh'",
+  "why": "nervous gritted-teeth grin + darting eyes word for word: 21 across the set"
+ },
+ {
+  "id": "dragonkin-man/unarmed",
+  "path": "faces.shocked",
+  "new": "frozen: the steady stare unbroken, the nostrils flared wide, a slow hiss of breath out through clenched fangs",
+  "why": "dot eyes + jaw dropped long and slack + shock lines: same as catkin-man and dragonkin-woman unarmed"
+ },
+ {
+  "id": "dragonkin-man/doctor",
+  "path": "faces.shocked",
+  "new": "frozen: the calm face cracking for a moment, the eyes gone wide and dark, the jaw clenched, one hand stopped halfway to his mouth",
+  "why": "frozen wide eyes + single sweat drop: 42 across the set"
+ },
+ {
+  "id": "dragonkin-woman/firearm",
+  "path": "poses.idle",
+  "new": "weight back on one hip, ankles crossed, the musket upright with its butt by her right boot, her hand resting on its muzzle, the pistol in her sash, a cool look to the right",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/fire-magic",
+  "path": "poses.idle",
+  "new": "knock-kneed, one boot toe turned in, the ruby wand twirled point-down at her hip trailing flame, her other hand tugging her hat brim, a smoldering look to the right",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/lightning-magic",
+  "path": "poses.idle",
+  "new": "feet wide and knees bent, the storm-glass wand upright before her face in her right hand, the left hand splayed over one eye, sparks on her horns, a theatrical grin right",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/dark-magic",
+  "path": "poses.idle",
+  "new": "weight back on one heel, chin raised, the skull-clasped tome under her left arm, violet sparks dancing between the fingers of her low right hand, a cruel smile to the right",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/elemental-magic",
+  "path": "poses.idle",
+  "new": "feet together, head bowed toward the lantern held at chest height in her right hand, its four flames flickering, the left hand loose, a faint melancholy smile to the right",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/blood-magic",
+  "path": "poses.idle",
+  "new": "side-on to the right, boots a step apart, back straight, five crimson needles hovering over her raised left palm at chest height, the right arm behind her back, a cold look",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/nature",
+  "path": "poses.idle",
+  "new": "feet together, bent a little forward, the flower basket on her left forearm, the pruning shears held closed in her right hand at her hip, a soft attentive smile to the right",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/athletics",
+  "path": "poses.idle",
+  "new": "bouncing on the balls of her feet like a runner at the line, the timber beam hugged upright at her right side, the strap across her chest, the left fist pumping, grinning right",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/mining",
+  "path": "poses.idle",
+  "new": "standing tall, weight back, chin up, the pickaxe angled across her body in her right hand, head by her left hip, the left thumb in a suspender, a condescending look right",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/cooking",
+  "path": "poses.idle",
+  "new": "a wide stance leaning forward, left hand braced on her knee, the copper ladle upright in her right hand like a sceptre, the copper pot on her back, a loud grin to the right",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/crafting",
+  "path": "poses.idle",
+  "new": "a guarded half-crouch, knees bent, the brass mallet held head-up at her right hip, the hand drill in her apron pocket, the left arm out to keep hands off her tools, scowling right",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/survival",
+  "path": "poses.idle",
+  "new": "a soft-footed half-crouch on her toes, the hatchet held low in her right hand, the sling's cords looped in her left with a stone in the pouch, a quiet watchful look to the right",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/animal-handling",
+  "path": "poses.idle",
+  "new": "standing slack with her weight sunk on one hip, her cheek leaned on the shepherd's crook held upright in her right hand, the feed bucket hanging from her left, a drowsy smile right",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/doctor",
+  "path": "poses.idle",
+  "new": "leaning forward, right foot ahead, the satchel of bandages at her hip, the threaded needle wagged at chest height in her right hand like a scolding finger, frowning right",
+  "why": "idle: 'standing with her feet apart', item in hand: 41 of 45 rows of this table"
+ },
+ {
+  "id": "dragonkin-woman/cooking",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: a spit-take of hot stew spraying from her lips, the eyes bugging out, both cheeks puffed",
+  "why": "SH01 white circles + squiggle + huge sweat drop: 33 across the set"
+ },
+ {
+  "id": "dragonkin-woman/unarmed",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the mouth dropped open so wide a half-eaten dumpling falls out, the eyes huge and round",
+  "why": "dot eyes + jaw dropped long and slack + shock lines: same as catkin-man and dragonkin-man unarmed"
+ },
+ {
+  "id": "dragonkin-woman/two-handed-graceful",
+  "path": "faces.shocked",
+  "new": "frozen: the calm face held perfectly still, the pupils narrowed to thin slits, the lips parted a hair, the breath held",
+  "why": "dot eyes + '...' bubble: 10 across the set"
+ },
+ {
+  "id": "dragonkin-woman/dual-wield",
+  "path": "faces.shocked",
+  "new": "flustered: the adoring stare gone wide and shaky, both hands clutching the silver locket at her chest, the lips trembling",
+  "why": "forced smile + twitching eye: 16 across the set"
+ },
+ {
+  "id": "dragonkin-woman/negotiation",
+  "path": "faces.shocked",
+  "new": "indignant: a cool slow arch of one brow, the lips pursed, a thin curl of smoke from one nostril",
+  "why": "forced smile + twitching eye: three negotiation rows share it"
+ },
+ {
+  "id": "dragonkin-woman/unorthodox-melee",
+  "path": "faces.shocked",
+  "new": "frozen: the teasing eyes above the veil gone wide, one brow arched high, a sharp breath sucking the veil against her lips",
+  "why": "drained pale + blue shadow lines: 15 across the set"
+ },
+ {
+  "id": "dragonkin-woman/roguery",
+  "path": "faces.shocked",
+  "new": "caught out: a too-innocent whistle through pursed lips, the eyes turned up and away, both empty hands raised at her shoulders",
+  "why": "nervous gritted-teeth grin + darting eyes word for word: 21 across the set"
+ },
+ {
+  "id": "dragonkin-woman/lightning-magic",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the grand pose collapsed, the eyes turned to big teary circles, the mouth a wide wobbly wail, sparks sputtering out on her horns",
+  "why": "hair standing up with static: 12 of 12 lightning-magic rows"
+ },
+ {
+  "id": "dragonkin-woman/lore",
+  "path": "faces.shocked",
+  "new": "flustered: the teasing smile slipping, a faint blush, one finger pushing the glasses up her nose a little too fast",
+  "why": "glasses jumping off the nose: five lore rows share it"
+ },
+ {
+  "id": "dragonkin-woman/unorthodox-ranged",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the eyes turned to two spinning pinwheels, a delighted-terrified grin, her hair standing up on end",
+  "why": "soot face + frizzed hair: 7 across the set"
+ },
+ {
+  "id": "dragonkin-woman/unorthodox-spirit",
+  "path": "faces.shocked",
+  "new": "flustered: the face red up to the horns, the fan of paper talismans held up over her mouth, the eyes squeezed shut",
+  "why": "spiral eyes + blush + zigzag mouth word for word as catkin-man/dark-magic and catkin-woman/dark-magic"
+ },
+ {
+  "id": "elf-man/weapon-and-shield",
+  "path": "poses.idle",
+  "new": "heels together and back straight as if on parade, the round shield upright on his left arm before his chest, the arming sword point-down at his right side, a haughty look right",
+  "why": "idle: the blade or stock leaned flat against the right shoulder: four rows of this table carry it that way"
+ },
+ {
+  "id": "elf-man/crossbow",
+  "path": "poses.idle",
+  "new": "slouched on one leg, shoulders loose, the repeating crossbow held one-handed at his right hip, muzzle angled down ahead, the left thumb hooked in his vest, a bored squint right",
+  "why": "idle: the blade or stock leaned flat against the right shoulder: four rows of this table carry it that way"
+ },
+ {
+  "id": "elf-man/negotiation",
+  "path": "poses.idle",
+  "new": "a swagger with his weight rolled onto his back foot, the curved knife held low in his right hand, the coin purse tossed and caught at chest height in his left, a sly grin right",
+  "why": "idle: the stock feet-apart stance with an item in each hand: 24 rows of this table"
+ },
+ {
+  "id": "elf-man/smithing",
+  "path": "poses.idle",
+  "new": "feet wide, big shoulders rolled forward, the half-finished elven helm held up at chest height in his left hand, the planishing hammer hanging from his right fist, a gruff look right",
+  "why": "idle: the stock feet-apart stance with an item in each hand: 24 rows of this table"
+ },
+ {
+  "id": "elf-man/crafting",
+  "path": "poses.idle",
+  "new": "a gentle stoop, knees soft, the big frame bent forward, the small mallet in his right hand at his hip, the snare trap hanging open from his left by its chain, a soft smile right",
+  "why": "idle: the stock feet-apart stance with an item in each hand: 24 rows of this table"
+ },
+ {
+  "id": "elf-man/mining",
+  "path": "poses.idle",
+  "new": "weight back on his heels, one foot turned out, the heavy pickaxe head-down at his right side, the amber lantern hanging from his left hand, a sour squint to the right",
+  "why": "idle: the stock feet-apart stance with an item in each hand: 24 rows of this table"
+ },
+ {
+  "id": "elf-man/doctor",
+  "path": "poses.idle",
+  "new": "side-on to the right, boots together, the silver lancet upright between two fingers at chest height, the other hand on the satchel at his hip, a cool level gaze",
+  "why": "idle: the stock feet-apart stance with an item in each hand: 24 rows of this table"
+ },
+ {
+  "id": "elf-man/dark-magic",
+  "path": "poses.idle",
+  "new": "at ease with his feet together, head tilted, the black-iron orb swirling with shadow on one gloved palm at chest height, the other hand at his coat's clasp, a gentle smile right",
+  "why": "idle: the stock feet-apart stance with an item in each hand: 24 rows of this table"
+ },
+ {
+  "id": "elf-man/blood-magic",
+  "path": "poses.idle",
+  "new": "a guarded half-crouch, knees bent, weight back, the runed sickle-knife low in his right hand, three blood spheres hovering over his left palm at chest height, a cold sneer right",
+  "why": "idle: the stock feet-apart stance with an item in each hand: 24 rows of this table"
+ },
+ {
+  "id": "elf-man/elemental-magic",
+  "path": "poses.idle",
+  "new": "feet crossed at the ankle, leaning on the crystal-tipped staff upright at his right side, the four small orbs orbiting his left hand at chest height, a flirtatious grin to the right",
+  "why": "idle: the stock feet-apart stance with an item in each hand: 24 rows of this table"
+ },
+ {
+  "id": "elf-man/two-handed-heavy",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: frozen mid-count with three fingers up by his cheek, the eyes two blank dots, a little puff of steam from one ear",
+  "why": "dot eyes + jaw dropped long and slack + shock lines: 15 across the set"
+ },
+ {
+  "id": "elf-man/dual-wield",
+  "path": "faces.shocked",
+  "new": "indignant: one brow lifted a cold fraction, the lips pressed into a thin offended line, the nostrils pinched, as if adding the insult to the bill",
+  "why": "forced smile + twitching eye: 16 across the set"
+ },
+ {
+  "id": "elf-man/fire-magic",
+  "path": "faces.shocked",
+  "new": "frozen: the sweet smile unbroken but the eyes gone flat and dead, a little flame flickering up from his gauntleted fingertips",
+  "why": "forced smile + twitch + vein mark: 16 and 29 across the set"
+ },
+ {
+  "id": "elf-man/throwing",
+  "path": "faces.shocked",
+  "new": "flustered: the cocky grin melting into a bashful wobble, his long ears drooping and gone red at the tips, one hand rubbing his nose",
+  "why": "red face + steam puffs + arc eyes word for word: 21 across the set"
+ },
+ {
+  "id": "elf-man/unorthodox-ranged",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the eyes popping out of his head like saucers, the jaw dropped, the bright grin gone to a wobbly O",
+  "why": "SH01 white circles + squiggle + huge sweat drop word for word: 33 across the set"
+ },
+ {
+  "id": "elf-man/cooking",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: a jolly song cut off mid-note, the mouth still a round O, the eyes popped huge, the moustache springing straight out on both sides",
+  "why": "SH01 white circles + squiggle: 33 across the set"
+ },
+ {
+  "id": "elf-man/lightning-magic",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the hair blasted straight back and smoking, the eyes two tiny dots, the teeth bared in a jagged 'oi!'",
+  "why": "hair standing up with static: 12 of 12 lightning-magic rows"
+ },
+ {
+  "id": "elf-man/mining",
+  "path": "faces.shocked",
+  "new": "indignant: the sour squint gone sharp, the lip curled off his teeth, the jaw jutted, a disgusted 'tch'",
+  "why": "drained pale + blue shadow lines: three mining rows share it"
+ },
+ {
+  "id": "elf-man/tailoring",
+  "path": "faces.shocked",
+  "new": "frozen stiff: the brows shot up, the mouth clamped shut in horror, a threaded needle stopped between his fingers at his chin",
+  "why": "'hah?!' vein mark: 29 across the set"
+ },
+ {
+  "id": "elf-man/negotiation",
+  "path": "faces.shocked",
+  "new": "caught out: the sly grin frozen, both long ears drooping, the coin purse clutched to his chest",
+  "why": "nervous gritted-teeth grin + darting eyes word for word: 21 across the set"
+ },
+ {
+  "id": "elf-man/roguery",
+  "path": "faces.shocked",
+  "new": "indignant: the courteous smile stiffening, the moustache twitching, one gloved finger raised by his chin to object",
+  "why": "hand over the mouth + eyes wide + small gasp word for word: seven across the set"
+ },
+ {
+  "id": "elf-man/dark-magic",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the all-knowing smile frozen, the eyes turned to two calm blank dots, a small puff of shadow escaping from his collar",
+  "why": "frozen wide eyes + single sweat drop: 42 across the set"
+ },
+ {
+  "id": "elf-woman/lightning-magic",
+  "path": "poses.idle",
+  "new": "side-on to the right, feet apart, weight back, the lightning-forked staff angled forward in her right hand, its sparking prongs at head height, the left arm loose, a flat bored stare",
+  "why": "idle: the weapon upright at her side with the other hand on her hip: nine rows of this table stand that way"
+ },
+ {
+  "id": "elf-woman/animal-handling",
+  "path": "poses.idle",
+  "new": "a cheeky swagger caught mid-step toward the right, the shepherd's crook swung forward in her right hand and planted ahead of her front boot, the left arm swinging, chin up",
+  "why": "idle: the weapon upright at her side with the other hand on her hip: nine rows of this table stand that way"
+ },
+ {
+  "id": "elf-woman/mining",
+  "path": "poses.idle",
+  "new": "bouncing on her heels, the pickaxe hanging head-down from her right hand by her knee, the left hand lifting the candle lantern at her belt, mouth open mid-verse, beaming right",
+  "why": "idle: the weapon upright at her side with the other hand on her hip: nine rows of this table stand that way"
+ },
+ {
+  "id": "elf-woman/athletics",
+  "path": "poses.idle",
+  "new": "weight on her back foot, front heel lifted, the grappling hook swung in slow loops on a short rope from her right hand by her knee, the rope coil on her hip, a smug smirk right",
+  "why": "idle: the stock 'standing with her feet apart', item in hand"
+ },
+ {
+  "id": "elf-woman/smithing",
+  "path": "poses.idle",
+  "new": "heels together, broad shoulders rounded, the smith's hammer head-down in her right hand before her thigh, the left hand fidgeting with her apron strap, a shy look to the right",
+  "why": "idle: the stock 'standing with her feet apart', item in hand"
+ },
+ {
+  "id": "elf-woman/negotiation",
+  "path": "poses.idle",
+  "new": "perfectly still, feet together, back straight, the ledger held closed at her hip in her right hand, ringed fingers resting on the abacus at her sash, a knowing smile to the right",
+  "why": "idle: the stock 'standing with her feet apart', item in hand"
+ },
+ {
+  "id": "elf-woman/leadership",
+  "path": "poses.idle",
+  "new": "striding, left foot forward, the war banner's pole held upright at arm's length forward in her right hand, butt by her front boot, the horn at her hip, a proud smile to the right",
+  "why": "idle: the weapon upright at her side with the other hand on her hip: nine rows of this table stand that way"
+ },
+ {
+  "id": "elf-woman/cooking",
+  "path": "poses.idle",
+  "new": "knock-kneed and wobbling on her feet, the big wooden ladle held up in her right hand like a sword, the tray of bread rolls tilting on her left palm at hip height, a flustered smile right",
+  "why": "idle: the stock 'standing with her feet apart', item in hand"
+ },
+ {
+  "id": "elf-woman/crafting",
+  "path": "poses.idle",
+  "new": "up on her toes, leaning forward eagerly, the clockwork bird perched on her raised left wrist at chest height, the carving knife in her right hand at her hip, beaming right",
+  "why": "idle: the stock 'standing with her feet apart', item in hand"
+ },
+ {
+  "id": "elf-woman/faith",
+  "path": "poses.idle",
+  "new": "straight with her heels together, the tall candle-lantern held up at chest height by its ring in her right hand, the psalter clasped to her chest in her left, a warm calm look right",
+  "why": "idle: the stock 'standing with her feet apart', item in hand"
+ },
+ {
+  "id": "elf-woman/weapon-and-shield",
+  "path": "faces.shocked",
+  "new": "indignant: a scolding glare, the cheeks puffed out, one finger raised by her chin mid-lecture, the pointed ears flicked back",
+  "why": "red face + steam puffs + arc eyes word for word as dragonkin-woman/weapon-and-shield"
+ },
+ {
+  "id": "elf-woman/fae",
+  "path": "faces.shocked",
+  "new": "indignant: an imperious gasp, the nose lifted high, the eyes narrowed in offence, rose petals bursting off her in a huff",
+  "why": "SH01 white circles + squiggle: 33 across the set"
+ },
+ {
+  "id": "elf-woman/cooking",
+  "path": "faces.shocked",
+  "new": "flustered: the eyes squeezed shut, a nervous 'ehehe', one hand rubbing the back of her head, a bread roll bouncing off her kerchief",
+  "why": "SH01 white circles + squiggle + huge sweat drop word for word: 33 across the set"
+ },
+ {
+  "id": "elf-woman/lore",
+  "path": "faces.shocked",
+  "new": "flustered: her face scarlet, the glasses fogged over white, a scroll yanked up to hide her mouth",
+  "why": "glasses jumping off the nose: five lore rows share it"
+ },
+ {
+  "id": "elf-woman/unorthodox-ranged",
+  "path": "faces.shocked",
+  "new": "frozen: the wry half-smile stuck in place, one brow cocked, the eyes narrowed and unblinking",
+  "why": "drained pale + blue shadow lines word for word: 15 across the set"
+ },
+ {
+  "id": "elf-woman/draconic",
+  "path": "faces.shocked",
+  "new": "frozen deadpan: the face unchanged, but her eyes flashing gold for an instant and a few green scales shivering up across her cheek",
+  "why": "smoke from the nostrils: four draconic rows share it"
+ },
+ {
+  "id": "elf-woman/fire-magic",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the grand laugh choked off, the jaw dropped to her chest, the eyes huge and teary",
+  "why": "spiral eyes + blush + zigzag mouth: 13 across the set"
+ },
+ {
+  "id": "elf-woman/nature",
+  "path": "faces.shocked",
+  "new": "flustered: jolted awake, the eyes blinking blearily, a leaf stuck to her cheek, the mouth a confused little 'mm?'",
+  "why": "white ghost puff out of the open mouth: 10 across the set"
+ },
+ {
+  "id": "elf-woman/beast-form",
+  "path": "faces.shocked",
+  "new": "frozen: the polite smile held perfectly still, the green eyes glowing brighter, the lips drawn back a hair from her teeth in a low growl",
+  "why": "pinprick pupils + cold sweat drop: three beast-form rows share it"
+ },
+ {
+  "id": "elf-woman/two-handed-heavy",
+  "path": "faces.shocked",
+  "new": "frozen: the solemn face unmoved, but her long ears drooping slowly down under the hood",
+  "why": "frozen wide eyes + single sweat drop: 42 across the set"
+ },
+ {
+  "id": "human-man/cooking",
+  "path": "poses.idle",
+  "new": "slouched on one leg with his belly out, the heavy cleaver held low in his right hand, the long iron ladle tapping his thigh in his left, a deadpan scowl to the right",
+  "why": "idle: the stock feet-apart stance, item low in the right hand: 28 rows of this table"
+ },
+ {
+  "id": "human-man/crafting",
+  "path": "poses.idle",
+  "new": "rocking on his heels, chest out, the engineer's hammer twirled by the handle at his right hip, the brass siege-engine model under his left arm, a cocky grin to the right",
+  "why": "idle: the stock feet-apart stance, item low in the right hand: 28 rows of this table"
+ },
+ {
+  "id": "human-man/survival",
+  "path": "poses.idle",
+  "new": "a loose ready crouch, knees bent, on the balls of his feet, the hatchet held low and forward in his right hand, the left thumb in his bedroll strap, a wary squint to the right",
+  "why": "idle: the stock feet-apart stance, item low in the right hand: 28 rows of this table"
+ },
+ {
+  "id": "human-man/smithing",
+  "path": "poses.idle",
+  "new": "feet planted wide, chest out mid-song, the forge hammer held head-up at his right hip, the tongs out in his left hand with the glowing bar, bellowing proudly to the right",
+  "why": "idle: the stock feet-apart stance, item low in the right hand: 28 rows of this table"
+ },
+ {
+  "id": "human-man/intimidation",
+  "path": "poses.idle",
+  "new": "very still with his heels together, shoulders relaxed, the iron chain hanging from his right fist to the ground by his boot, the brass-knuckled left hand open, a calm stare right",
+  "why": "idle: the stock feet-apart stance, item low in the right hand: 28 rows of this table"
+ },
+ {
+  "id": "human-man/elemental-magic",
+  "path": "poses.idle",
+  "new": "leaning forward impatiently on his front foot, the quarterstaff angled ahead in his right hand, the four elements swirling round its head, the left fist clenched, an eager grin right",
+  "why": "idle: the stock feet-apart stance, item low in the right hand: 28 rows of this table"
+ },
+ {
+  "id": "human-man/unorthodox-spirit",
+  "path": "poses.idle",
+  "new": "slumped on the grave spade planted blade-down by his right boot, ankles crossed, his right hand on its grip, knucklebones rattling in his left fist, a deadpan look right",
+  "why": "idle: the stock feet-apart stance, item low in the right hand: 28 rows of this table"
+ },
+ {
+  "id": "human-man/doctor",
+  "path": "poses.idle",
+  "new": "a fussing half-step forward, shoulders hunched, a bandage roll held out at chest height in his right hand, the left hand fussing at his linen cap, the scalpel in his strap, worried",
+  "why": "idle: the stock feet-apart stance, item low in the right hand: 28 rows of this table"
+ },
+ {
+  "id": "human-man/holy",
+  "path": "poses.idle",
+  "new": "braced with his left foot forward and his weight low, the white kite shield forward on his left arm at chest height, the gold mace head-down in his right hand, a soft smile right",
+  "why": "idle: the stock feet-apart stance, item low in the right hand: 28 rows of this table"
+ },
+ {
+  "id": "human-man/artistry",
+  "path": "poses.idle",
+  "new": "a ringmaster's stance, one boot forward, chest out, the whip coiled in his right hand at his hip, the left hand flung open at shoulder height to the crowd, a booming grin right",
+  "why": "idle: feet apart with a fist on the hip, the table's stock picture"
+ },
+ {
+  "id": "human-man/beast-form",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the gold eyes bugging huge, his shaggy mane bristling straight out, the fangs bared in a startled grin",
+  "why": "white circles + jaw dropped wide + huge sweat drop word for word as dragonkin-woman/two-handed-heavy and orc-woman/dual-wield"
+ },
+ {
+  "id": "human-man/unorthodox-melee",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: a booming laugh caught in his throat, the eyes popped round, the cheeks red above the beard, a big hiccup bubble popping from his lips",
+  "why": "dot eyes + jaw dropped long and slack + shock lines: 15 across the set"
+ },
+ {
+  "id": "human-man/two-handed-graceful",
+  "path": "faces.shocked",
+  "new": "frozen: one brow raised very slowly, the dry smile gone flat, the mouth opened to correct someone and stopped",
+  "why": "dot eyes + '...' bubble: 10 across the set"
+ },
+ {
+  "id": "human-man/fae",
+  "path": "faces.shocked",
+  "new": "flustered: the dreamy smile sliding off, the eyes darting, silver moths scattering off his hair in a startled cloud",
+  "why": "forced smile + twitching eye: 16 across the set"
+ },
+ {
+  "id": "human-man/fire-magic",
+  "path": "faces.shocked",
+  "new": "indignant: the smug look pinched into offence, one ringed hand pressed to his chest, a smudge of soot on his nose",
+  "why": "red face + steam puffs + arc eyes word for word as catkin-man/fire-magic"
+ },
+ {
+  "id": "human-man/single-weapon",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the gallant smile frozen, both ends of the moustache drooping limp, one huge sweat drop rolling down",
+  "why": "'hah?!' vein mark: 29 across the set"
+ },
+ {
+  "id": "human-man/dual-wield",
+  "path": "faces.shocked",
+  "new": "frozen: the sly smirk dropped flat, the eyes narrowed and hard, a slow swallow",
+  "why": "nervous grin + darting eyes: three dual-wield rows share it"
+ },
+ {
+  "id": "human-man/lightning-magic",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the eyes popped wide, the beard frazzled and smoking, a jagged zigzag grin, a tiny thundercloud raining on his head",
+  "why": "hair standing up with static: 12 of 12 lightning-magic rows"
+ },
+ {
+  "id": "human-man/unorthodox-spirit",
+  "path": "faces.shocked",
+  "new": "cartoonish deadpan: the face unchanged, one slow blink, the mouth a flat line, a tiny pale ghost hand patting his shoulder",
+  "why": "white ghost puff out of the open mouth: 10 across the set"
+ },
+ {
+  "id": "human-man/animal-handling",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the eager face gone bright red, steam puffing from his ears, a stammered 'I-I wasn't'",
+  "why": "SH01 white circles + squiggle + huge sweat drop: 33 across the set"
+ },
+ {
+  "id": "human-man/bow",
+  "path": "faces.shocked",
+  "new": "frozen: the quiet eyes gone wide under the hood, the breath held, the head ducked a little like a startled deer",
+  "why": "frozen wide eyes + single sweat drop: 42 across the set"
+ },
+ {
+  "id": "human-man/survival",
+  "path": "faces.shocked",
+  "new": "indignant: one brow shot up, the mouth twisted sideways, a long exasperated breath through the nose",
+  "why": "frozen wide eyes + single sweat drop: 42 across the set"
+ },
+ {
+  "id": "human-woman/mining",
+  "path": "poses.idle",
+  "new": "leaning forward, feet wide, knees soft, the heavy pickaxe gripped low in her right hand, its head angled down ahead of her boot, the left hand counting on its fingers, an earnest frown",
+  "why": "idle: the stock 'standing with her feet apart', item low at the side"
+ },
+ {
+  "id": "human-woman/crafting",
+  "path": "poses.idle",
+  "new": "feet apart, weight back, chin jutted, the hammer held head-up before her chest in her right fist, the brass wrench hanging from her left hand, an annoyed scowl right, cheeks faintly pink",
+  "why": "idle: the stock 'standing with her feet apart', item low at the side"
+ },
+ {
+  "id": "human-woman/doctor",
+  "path": "poses.idle",
+  "new": "slumped a little on one leg, head tilted with tiredness, the satchel at her hip under her left hand, one rolled bandage at her waist in her right, a calm gentle look to the right",
+  "why": "idle: the stock 'standing with her feet apart', item low at the side"
+ },
+ {
+  "id": "human-woman/draconic",
+  "path": "poses.idle",
+  "new": "a grand stance, left foot forward, chest out, the cavalry sabre upright before her face with the small flame dragon coiled round it, the left arm swept back, a fierce grin right",
+  "why": "idle: feet apart, weapon point-down, fist on the hip: the stock picture across the set"
+ },
+ {
+  "id": "human-woman/nature",
+  "path": "poses.idle",
+  "new": "feet together, leaning gently forward, the willow staff upright in her right hand with the bog-lantern swaying from its top, the left hand held out low palm-up, a sweet smile right",
+  "why": "idle: the stock 'standing with her feet apart', item low at the side"
+ },
+ {
+  "id": "human-woman/crossbow",
+  "path": "poses.idle",
+  "new": "knees together, shoulders drawn in shyly, the crossbow held upright against her chest in her right arm, stock at her hip, the left hand fiddling with her hood's edge, watchful right",
+  "why": "idle: the stock 'standing with her feet apart', item low at the side"
+ },
+ {
+  "id": "human-woman/fire-magic",
+  "path": "poses.idle",
+  "new": "tapping one boot impatiently, the orb of living flame floating over her upturned right palm at chest height, her left arm folded under it, a knowing smile to the right",
+  "why": "idle: hip out with a hand on the hip, the stock women's picture"
+ },
+ {
+  "id": "human-woman/firearm",
+  "path": "faces.shocked",
+  "new": "indignant: the bored look snapped into an icy glare, one brow arched high under the helmet, the lips pressed thin in offence",
+  "why": "forced smile + twitching eye + sweat drop: 16 across the set"
+ },
+ {
+  "id": "human-woman/crossbow",
+  "path": "faces.shocked",
+  "new": "flustered: the face ducked behind the raised crossbow stock, only the wide eyes and a pink blush peeking over it",
+  "why": "red face + steam puffs + arc eyes word for word: 21 across the set"
+ },
+ {
+  "id": "human-woman/frost-magic",
+  "path": "faces.shocked",
+  "new": "flustered: the polite mask slipping, both hands pressed over her mouth, a hot pink blush spreading from her cheeks to her ears",
+  "why": "steam puffs + arc eyes + wobbly line mouth: 21 across the set"
+ },
+ {
+  "id": "human-woman/unarmed",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the jaw dropped to her chest, the eyes popped wide, the bandaged fists frozen up at her chin",
+  "why": "'hah?!' vein mark word for word: four unarmed rows share it"
+ },
+ {
+  "id": "human-woman/crafting",
+  "path": "faces.shocked",
+  "new": "flustered: an angry blush, the cheeks puffed out in a stubborn pout, the brows knotted, the brass wrench clutched to her chest",
+  "why": "'hah?!' vein mark: 29 across the set"
+ },
+ {
+  "id": "human-woman/bow",
+  "path": "faces.shocked",
+  "new": "caught out: a big guilty laugh, the eyes squeezed shut, one hand scratching her cheek",
+  "why": "nervous grin + darting eyes word for word: four bow rows share it"
+ },
+ {
+  "id": "human-woman/lightning-magic",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the eyes turned to two big gold coins, the jaw dropped, one huge sweat drop on her temple",
+  "why": "hair standing up with static: 12 of 12 lightning-magic rows"
+ },
+ {
+  "id": "human-woman/spirit-nature",
+  "path": "faces.shocked",
+  "new": "flustered: caught with her cheeks puffed full mid-mouthful, the eyes wide, a crumb on her lip",
+  "why": "white ghost puff out of the open mouth: 10 across the set"
+ },
+ {
+  "id": "human-woman/alchemy",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the cackle choked off mid-laugh, the mouth stuck wide open, the eyes gone to spinning spirals, a tiny bubble popping out of one ear",
+  "why": "soot face + frizzed hair + smoke from the mouth, same as human-man/alchemy"
+ },
+ {
+  "id": "human-woman/single-weapon",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the dopey smile unchanged, the eyes two blank dots, a little empty speech bubble floating beside her head",
+  "why": "spiral eyes + zigzag mouth: 13 across the set"
+ },
+ {
+  "id": "human-woman/beast-form",
+  "path": "faces.shocked",
+  "new": "frozen: the jaw clamped shut on a growl, the amber eyes flaring bright, one hand gripping her own wrist hard",
+  "why": "pinprick pupils + cold sweat drop: three beast-form rows share it"
+ },
+ {
+  "id": "human-woman/leadership",
+  "path": "faces.shocked",
+  "new": "frozen stiff: the stern face locked rigid, the jaw clenched, an angry flush rising up her neck to her ears",
+  "why": "dot eyes + jaw dropped + shock lines: 15 across the set"
+ },
+ {
+  "id": "human-woman/animal-companion",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: comic waterfall tears streaming from both eyes, a loud wail, her bob puffed out on end",
+  "why": "SH01 white circles + squiggle + huge sweat drop: 33 across the set"
+ },
+ {
+  "id": "orc-man/fae",
+  "path": "poses.idle",
+  "new": "an easy amble caught mid-step toward the right, the woodcutter's axe swinging loosely head-down from his right hand, the left arm swinging, a few fae lights drifting round him, a sunny grin",
+  "why": "idle: feet apart, weapon head-down at the side: the stock picture across the set"
+ },
+ {
+  "id": "orc-man/mining",
+  "path": "poses.idle",
+  "new": "a happy lean forward, knees soft, the lantern held up at chest height in his left hand as if lighting a tunnel, the pickaxe hanging head-down from his right fist, a big grin right",
+  "why": "idle: the stock feet-apart or planted-wide stance with the item hanging at the side: 30 rows of this table"
+ },
+ {
+  "id": "orc-man/athletics",
+  "path": "poses.idle",
+  "new": "a show-off's wide stance, one boot forward, the felling axe just flipped and caught at his right hip, head up by his elbow, the left fist on his hip, a smug smirk right",
+  "why": "idle: the stock feet-apart or planted-wide stance with the item hanging at the side: 30 rows of this table"
+ },
+ {
+  "id": "orc-man/crafting",
+  "path": "poses.idle",
+  "new": "weight on one leg, the other knee bent, the mallet resting head-up against his belly in his right hand, the chisel twirled in his left fingers at chest height, a gentle smile right",
+  "why": "idle: the stock feet-apart or planted-wide stance with the item hanging at the side: 30 rows of this table"
+ },
+ {
+  "id": "orc-man/doctor",
+  "path": "poses.idle",
+  "new": "leaning forward from the waist, right foot ahead, the instrument roll unrolled over his left forearm, one gleaming lancet held up at chest height in his right hand, a proud grin right",
+  "why": "idle: the stock feet-apart or planted-wide stance with the item hanging at the side: 30 rows of this table"
+ },
+ {
+  "id": "orc-man/alchemy",
+  "path": "poses.idle",
+  "new": "a sloppy slouch, belly out, knees loose, the big brass ladle upright in his right fist dripping green brew, the left hand patting a vial at his belt, a sloppy grin to the right",
+  "why": "idle: the stock feet-apart or planted-wide stance with the item hanging at the side: 30 rows of this table"
+ },
+ {
+  "id": "orc-man/animal-handling",
+  "path": "poses.idle",
+  "new": "feet close together, his big frame hunched protectively round the small white lamb under his left arm, the loaded sling hanging from his right hand, a shy smile to the right",
+  "why": "idle: the stock feet-apart or planted-wide stance with the item hanging at the side: 30 rows of this table"
+ },
+ {
+  "id": "orc-man/survival",
+  "path": "poses.idle",
+  "new": "side-on to the right in a low tracker's crouch, knees bent, the hunting knife held forward at his belly, the free hand on a manacle at his bandolier, the rope coil on his chest",
+  "why": "idle: the stock feet-apart or planted-wide stance with the item hanging at the side: 30 rows of this table"
+ },
+ {
+  "id": "orc-man/blood-magic",
+  "path": "poses.idle",
+  "new": "slouched, weight back, head cocked, the bone knife held low in reverse grip in his right hand, a drop of blood floating over his cupped left palm at chest height, a sour look right",
+  "why": "idle: the stock feet-apart or planted-wide stance with the item hanging at the side: 30 rows of this table"
+ },
+ {
+  "id": "orc-man/weapon-and-shield",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: comic waterfall tears streaming from both eyes, the worried brows shot up, both big shoulders hunched to his ears",
+  "why": "SH01 white circles + squiggle + huge sweat drop word for word: 33 across the set"
+ },
+ {
+  "id": "orc-man/dual-wield",
+  "path": "faces.shocked",
+  "new": "caught out: the flirty smirk frozen, both hands up at his shoulders in surrender, a cheeky 'who, me?' grin",
+  "why": "nervous gritted-teeth grin + darting eyes word for word: three dual-wield rows"
+ },
+ {
+  "id": "orc-man/roguery",
+  "path": "faces.shocked",
+  "new": "frozen: the cheeky grin stuck in place, one tusk biting his lip, the eyes very wide and very innocent",
+  "why": "nervous grin: 21 across the set, three in this table"
+ },
+ {
+  "id": "orc-man/single-weapon",
+  "path": "faces.shocked",
+  "new": "frozen stiff: the disdainful face gone rigid, the nostrils flared, the chin lifted even higher, a faint flush of humiliation on his cheeks",
+  "why": "'hah?!' vein mark: 29 across the set, four in this table"
+ },
+ {
+  "id": "orc-man/draconic",
+  "path": "faces.shocked",
+  "new": "flustered: the smug grin wobbling, the cheeks red, the small dragon spirit on his horn crown covering its eyes with its wings",
+  "why": "vein mark + a dragon spirit gaping too, same as human-woman/draconic"
+ },
+ {
+  "id": "orc-man/athletics",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the cocky smirk gone, the eyes popped wide, a big sweat drop flying off, his beard bristling straight out",
+  "why": "'hah?!' vein mark word for word: 29 across the set"
+ },
+ {
+  "id": "orc-man/unorthodox-ranged",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the eyes huge behind the veil, a single bee landed on his nose, the mouth a wobbly little O",
+  "why": "red face + steam puffs + arc eyes word for word: 21 across the set"
+ },
+ {
+  "id": "orc-man/dark-magic",
+  "path": "faces.shocked",
+  "new": "indignant: the sly grin twisted into a petty sneer, one eye narrowed, muttering a grudge under his breath",
+  "why": "drained pale + blue shadow lines word for word: 15 across the set"
+ },
+ {
+  "id": "orc-man/unorthodox-magic",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: his deep throat-song cracked into a squeak, the eyes bugging, the moustache shooting straight up",
+  "why": "white ghost puff out of the open mouth: 10 across the set"
+ },
+ {
+  "id": "orc-man/unorthodox-spirit",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the merry laugh cut off, the eyes bugging out, the moustache shooting straight out, the little green wisp popping from the jug and laughing at him",
+  "why": "SH01 white circles + moustache flying: 33 across the set"
+ },
+ {
+  "id": "orc-man/tailoring",
+  "path": "faces.shocked",
+  "new": "caught out: the sly smile frozen, the eyes slid sideways, the tape measure slipping from round his neck",
+  "why": "forced smile + twitching eye word for word: 16 across the set"
+ },
+ {
+  "id": "orc-man/unarmed",
+  "path": "faces.shocked",
+  "new": "frozen: the calm eyes closed, a long slow breath out through the nose, the brows lifted a fraction",
+  "why": "frozen + single sweat drop: 42 across the set, seven in this table"
+ },
+ {
+  "id": "orc-man/bow",
+  "path": "faces.shocked",
+  "new": "indignant: a bitter scoff, one brow shot up, the mouth twisted sideways in disbelief",
+  "why": "frozen + sweat drop: seven in this table"
+ },
+ {
+  "id": "orc-man/faith",
+  "path": "faces.shocked",
+  "new": "frozen: the grave face unchanged but both bushy brows rising slowly, a thin puff of ash drifting off his beard",
+  "why": "frozen + single sweat drop: seven in this table"
+ },
+ {
+  "id": "orc-woman/throwing",
+  "path": "poses.idle",
+  "new": "a cocky wide stance, weight on her back foot, one javelin angled back at her right hip ready to throw, the rest in the quiver on her back, the left arm loose, grinning right",
+  "why": "idle: the stock 'standing with her feet apart', item upright or hanging at the side"
+ },
+ {
+  "id": "orc-woman/unorthodox-ranged",
+  "path": "poses.idle",
+  "new": "feet planted wide as if on a rolling deck, knees soft, the harpoon upright in her right hand with its barbed head beside her face, the line on her rope belt, a booming grin",
+  "why": "idle: the stock 'standing with her feet apart', item upright or hanging at the side"
+ },
+ {
+  "id": "orc-woman/faith",
+  "path": "poses.idle",
+  "new": "heels together, back straight like a little soldier, the iron-shod staff upright before her in her right hand, butt by her toes, the reliquary strapped on her back, a fierce grin right",
+  "why": "idle: the stock 'standing with her feet apart', item upright or hanging at the side"
+ },
+ {
+  "id": "orc-woman/athletics",
+  "path": "poses.idle",
+  "new": "shaking off water, weight on one bare foot, the other lifted a little, the river pole upright in her right hand, the tow-rope coiled across her body, a bright grin to the right",
+  "why": "idle: the stock 'standing with her feet apart', item upright or hanging at the side"
+ },
+ {
+  "id": "orc-woman/cooking",
+  "path": "poses.idle",
+  "new": "swaying dreamily with her feet together and her head tilted, the rolling pin hanging loosely from her right hand, the bread basket on her left arm, a soft dreamy smile to the right",
+  "why": "idle: the stock 'standing with her feet apart', item upright or hanging at the side"
+ },
+ {
+  "id": "orc-woman/crafting",
+  "path": "poses.idle",
+  "new": "jittering on the balls of her feet, knees bent, cranking the hand drill idly at chest height in her right hand, the left hand drumming on her tool belt, an excited grin right",
+  "why": "idle: the stock 'standing with her feet apart', item upright or hanging at the side"
+ },
+ {
+  "id": "orc-woman/artistry",
+  "path": "poses.idle",
+  "new": "side-on to the right, boots apart, one eye shut, the chisel held out at eye height in her left hand like a sighting rule, the mallet hanging from her right, a gruff squint",
+  "why": "idle: the stock 'standing with her feet apart', item upright or hanging at the side"
+ },
+ {
+  "id": "orc-woman/leadership",
+  "path": "poses.idle",
+  "new": "feet together, head bowed slightly, the shoulder-high banner pole held upright before her in her right hand, its banner furled, the war horn at her hip, a solemn gaze right",
+  "why": "idle: the stock 'standing with her feet apart', item upright or hanging at the side"
+ },
+ {
+  "id": "orc-woman/smithing",
+  "path": "poses.idle",
+  "new": "feet apart, bent a little forward from the hips, the tongs holding one glowing copper charm out at chest height in her left hand, the forge hammer hanging from her right, a doting smile",
+  "why": "idle: the stock 'standing with her feet apart', item upright or hanging at the side"
+ },
+ {
+  "id": "orc-woman/dual-wield",
+  "path": "faces.shocked",
+  "new": "indignant: the chin jerked up, the eyes narrowed to haughty slits, the nostrils flared, one hand flicking her hair back in offence",
+  "why": "white circles + jaw dropped wide + huge sweat drop word for word as dragonkin-woman/two-handed-heavy"
+ },
+ {
+  "id": "orc-woman/unorthodox-melee",
+  "path": "faces.shocked",
+  "new": "frozen: the knowing smile held, one brow climbing slowly, a muscle ticking at her jaw",
+  "why": "dot eyes + jaw dropped long + huge sweat drop: 15 across the set"
+ },
+ {
+  "id": "orc-woman/weapon-and-shield",
+  "path": "faces.shocked",
+  "new": "frozen: the level stare unbroken, the jaw set like stone, one single slow blink",
+  "why": "drained pale + blue shadow lines word for word: 15 across the set"
+ },
+ {
+  "id": "orc-woman/bow",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the eyes squeezed into two > < shapes, the mouth a huge open 'no way!', both hands grabbing at her cap",
+  "why": "nervous gritted-teeth grin word for word: four bow rows share it"
+ },
+ {
+  "id": "orc-woman/lightning-magic",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the pipe falling from her slack jaw, the eyes popped round, her hair puffed up in a startled poof",
+  "why": "hair on end with static + white circles: 12 of 12 lightning-magic rows"
+ },
+ {
+  "id": "orc-woman/frost-magic",
+  "path": "faces.shocked",
+  "new": "indignant: a prim sharp intake of breath, the spectacles flashing, the lips pursed tight, frost crackling across her cheeks",
+  "why": "red face + steam puffs: 21 across the set"
+ },
+ {
+  "id": "orc-woman/lore",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the smug look collapsing, the jaw dropped, a little ring of stars and planets spinning round her head",
+  "why": "red face + steam puffs: 21 across the set"
+ },
+ {
+  "id": "orc-woman/two-handed-heavy",
+  "path": "faces.shocked",
+  "new": "frozen: the gloating smile stuck in place, one eye narrowing slowly, the courteous palm stopped mid-gesture by her chin",
+  "why": "'hah?!' vein mark + affronted gasp: 29 across the set"
+ },
+ {
+  "id": "orc-woman/draconic",
+  "path": "faces.shocked",
+  "new": "indignant: a scornful huff, the chin raised high, the eyes narrowed, the closed war fan rapped against her chin",
+  "why": "flame or smoke from the nostrils: four draconic rows share it"
+ },
+ {
+  "id": "orc-woman/negotiation",
+  "path": "faces.shocked",
+  "new": "frozen: the charming smile held, the eyes gone very cold and very still, one finger tapping her lip",
+  "why": "frozen + single sweat drop: 42 across the set"
+ },
+ {
+  "id": "orc-woman/blood-magic",
+  "path": "faces.shocked",
+  "new": "frozen: the hard mouth unmoved, but the red runes round her wrist flaring bright and the eyes widening",
+  "why": "frozen + single sweat drop: 42 across the set"
+ },
+ {
+  "id": "wolfkin-man/cooking",
+  "path": "poses.idle",
+  "new": "a rowdy wide stance, leaning back on his heels, the cleaver held flat against his right thigh, the smoking rack of ribs hoisted at chest height in his left paw, a fanged smirk right",
+  "why": "idle: 'feet apart, facing right', item in the right paw at the hip: 33 rows of this table"
+ },
+ {
+  "id": "wolfkin-man/crafting",
+  "path": "poses.idle",
+  "new": "stiff with his heels together, shoulders squared, the wooden mallet held head-up at his chest in his right paw, the long chisel pointed down in his left by his thigh, a stern frown",
+  "why": "idle: 'feet apart, facing right', item in the right paw at the hip: 33 rows of this table"
+ },
+ {
+  "id": "wolfkin-man/nature",
+  "path": "poses.idle",
+  "new": "belly forward, weight on one leg, the sickle point-down in his right paw at his hip, the left paw raised palm-up as if explaining, the herb satchel at his side, a kind smile right",
+  "why": "idle: 'feet apart, facing right', item in the right paw at the hip: 33 rows of this table"
+ },
+ {
+  "id": "wolfkin-man/athletics",
+  "path": "poses.idle",
+  "new": "feet planted wide, chest puffed out, the iron boat hook upright before him in his right paw, butt by his toes, the towing rope coiled over his left forearm, a gruff scowl right",
+  "why": "idle: 'feet apart, facing right', item in the right paw at the hip: 33 rows of this table"
+ },
+ {
+  "id": "wolfkin-man/doctor",
+  "path": "poses.idle",
+  "new": "side-on to the right, heels together, the scalpel held low along his thigh in his right paw, the left paw on the satchel of bandages at his hip, a cool clinical look",
+  "why": "idle: 'feet apart, facing right', item in the right paw at the hip: 33 rows of this table"
+ },
+ {
+  "id": "wolfkin-man/alchemy",
+  "path": "poses.idle",
+  "new": "weight back on one heel, the azure flask held up at chest height in his right paw, squeezing one drop from the brass dropper in his left, the bandolier on his chest, a smug look right",
+  "why": "idle: 'feet apart, facing right', item in the right paw at the hip: 33 rows of this table"
+ },
+ {
+  "id": "wolfkin-man/animal-handling",
+  "path": "poses.idle",
+  "new": "an easy loose-kneed stance on one leg, the coiled stock whip hanging from his right paw at his thigh, the saddle propped on his left hip under his arm, a gentle smile right",
+  "why": "idle: 'feet apart, facing right', item in the right paw at the hip: 33 rows of this table"
+ },
+ {
+  "id": "wolfkin-man/intimidation",
+  "path": "poses.idle",
+  "new": "a slow menacing lean forward, head low, shoulders hunched, the spiked club hanging head-down from his right paw by his knee, the left fist clenched, a glare to the right",
+  "why": "idle: 'feet apart, facing right', item in the right paw at the hip: 33 rows of this table"
+ },
+ {
+  "id": "wolfkin-man/faith",
+  "path": "poses.idle",
+  "new": "a chorister's stance, heels together, chest out, the longsword point-down in his right paw, the battered hymnal open in his left paw at chest height, singing to the right",
+  "why": "idle: 'feet apart, facing right', item in the right paw at the hip: 33 rows of this table"
+ },
+ {
+  "id": "wolfkin-man/lore",
+  "path": "poses.idle",
+  "new": "up on his toes, leaning forward eagerly, the scroll case under his left arm, the rolled map held up like a pointer at shoulder height in his right paw, an earnest look right",
+  "why": "idle: 'feet apart, facing right', item in the right paw at the hip: 33 rows of this table"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the jaw dropped, the ears shot straight up, his tail puffed out huge and bristling, sticking up behind his shoulder",
+  "why": "SH01 white circles + squiggle + huge sweat drop word for word: 33 across the set"
+ },
+ {
+  "id": "wolfkin-man/unarmed",
+  "path": "faces.shocked",
+  "new": "indignant: a furious snarl, the ruff standing on end like hackles, the ears pinned flat, the lip curled off his fangs",
+  "why": "'hah?!' vein mark word for word: four unarmed rows share it"
+ },
+ {
+  "id": "wolfkin-man/unorthodox-magic",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the joyful grin gone to a wavy squiggle, both ears shooting straight up, one paw frozen mid-beat beside his chin",
+  "why": "SH01 white circles + squiggle: 33 across the set"
+ },
+ {
+  "id": "wolfkin-man/natural-weapons",
+  "path": "faces.shocked",
+  "new": "flustered: the feral snarl melting into a sheepish grin, the ears folded back, one paw scratching his head",
+  "why": "dot eyes + jaw dropped long and slack + shock lines: 15 across the set"
+ },
+ {
+  "id": "wolfkin-man/frost-magic",
+  "path": "faces.shocked",
+  "new": "flustered: the annoyed scowl cracking, the cheeks flushed, the muzzle turned away in a huff, frost crystals forming on his whiskers",
+  "why": "red face + steam puffs + arc eyes word for word: 21 across the set"
+ },
+ {
+  "id": "wolfkin-man/animal-handling",
+  "path": "faces.shocked",
+  "new": "flustered: the eyes gone wide and teary, the ears folded down, a small worried whine",
+  "why": "steam puffs + red face: 21 across the set, three in this table"
+ },
+ {
+  "id": "wolfkin-man/lightning-magic",
+  "path": "faces.shocked",
+  "new": "indignant: an outraged thunderous roar, the fangs bared, the brows crushed together, sparks flashing in his eyes",
+  "why": "mane standing up with static: 12 of 12 lightning-magic rows"
+ },
+ {
+  "id": "wolfkin-man/animal-companion",
+  "path": "faces.shocked",
+  "new": "flustered: the big face gone bashful, the ears flattened, a soft startled 'woof', the eyes looking down at his wolverine",
+  "why": "pinprick pupils + ears shot up + puffed ruff word for word as blood-magic in this table"
+ },
+ {
+  "id": "wolfkin-man/mining",
+  "path": "faces.shocked",
+  "new": "flustered: a worried whimper, the ears drooping, both paws wringing together under his chin, the eyes watery",
+  "why": "blue shadow lines + paws to the cheeks + dot eyes: drained 15 across the set"
+ },
+ {
+  "id": "wolfkin-man/roguery",
+  "path": "faces.shocked",
+  "new": "frozen: the tired half-smile gone flat, one ear flicked back, a long weary sigh out through the nose",
+  "why": "drained pale + blue shadow lines word for word: 15 across the set"
+ },
+ {
+  "id": "wolfkin-man/bow",
+  "path": "faces.shocked",
+  "new": "frozen: the suspicious squint snapped wide, both ears swivelled forward, the ruff rising",
+  "why": "nervous gritted-teeth grin + darting eye: four bow rows share it"
+ },
+ {
+  "id": "wolfkin-man/negotiation",
+  "path": "faces.shocked",
+  "new": "caught out: the winning smile stuck, the ears drooping slowly sideways, a little cough into his paw",
+  "why": "forced smile + twitching eye: three negotiation rows share it"
+ },
+ {
+  "id": "wolfkin-man/alchemy",
+  "path": "faces.shocked",
+  "new": "frozen: the smug look unchanged, but all the fur on his neck puffing out at once",
+  "why": "forced smile + twitching eye: 16 across the set"
+ },
+ {
+  "id": "wolfkin-man/lore",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the eyes spinning, both paws clutching his head, a little cloud of scribbled notes swirling round his ears",
+  "why": "spiral eyes + zigzag mouth + sweat drops: 13 across the set"
+ },
+ {
+  "id": "wolfkin-woman/nature",
+  "path": "poses.idle",
+  "new": "a sheltering stance, feet planted wide, shoulders squared, the bone-handled sickle low in her right hand, the herb bundle in the crook of her left arm, a protective smile right",
+  "why": "idle: the stock 'standing with her feet apart', item at the hip"
+ },
+ {
+  "id": "wolfkin-woman/cooking",
+  "path": "poses.idle",
+  "new": "feet close together, head tilted gently, the heavy cleaver point-down at her right hip, the long wooden ladle upright in her left hand, a soft sad smile to the right",
+  "why": "idle: the stock 'standing with her feet apart', item at the hip"
+ },
+ {
+  "id": "wolfkin-woman/negotiation",
+  "path": "poses.idle",
+  "new": "leaning in from the waist, one foot forward, the brass coin scale swinging from her right hand, the sack of bargains on her left hip, a chatty grin to the right",
+  "why": "idle: the stock 'standing with her feet apart', item at the hip"
+ },
+ {
+  "id": "wolfkin-woman/mining",
+  "path": "poses.idle",
+  "new": "teetering off-balance on one foot, the pickaxe held upright at her side by the handle, the other hand nudging the dented helmet straight, a sheepish smile to the right",
+  "why": "idle: the stock 'standing with her feet apart', item at the hip"
+ },
+ {
+  "id": "wolfkin-woman/crafting",
+  "path": "poses.idle",
+  "new": "a lanky slouch on one leg, hip jutted, the claw hammer twirled at her right hip, the long saw upright in her left hand with its tip by her boot, a cocky grin to the right",
+  "why": "idle: the stock 'standing with her feet apart', item at the hip"
+ },
+ {
+  "id": "wolfkin-woman/leadership",
+  "path": "poses.idle",
+  "new": "knees locked, shoulders tense, the banner pole upright beside her in her right hand, butt by her boot, the left hand gripping the sabre hilt at her hip, a determined frown right",
+  "why": "idle: the stock 'standing with her feet apart', item at the hip"
+ },
+ {
+  "id": "wolfkin-woman/artistry",
+  "path": "poses.idle",
+  "new": "one boot set forward on its heel to stamp a beat, the gold lyre at her hip in her left arm, the right hand raised open at shoulder height mid-verse, proud, cheeks pink, facing right",
+  "why": "idle: the stock 'standing with her feet apart', item at the hip"
+ },
+ {
+  "id": "wolfkin-woman/bow",
+  "path": "poses.idle",
+  "new": "side-on to the right, boots together, the shortbow held low at her side in her left hand, two fingers of her right on the arrows in her hip quiver, a deadpan look",
+  "why": "idle: the stock 'standing with her feet apart', item at the hip"
+ },
+ {
+  "id": "wolfkin-woman/faith",
+  "path": "poses.idle",
+  "new": "bare feet together, head slightly bowed, the pilgrim's staff upright in her right hand, butt by her foot, the left hand flat on her chest, the gourd at her hip, serene, facing right",
+  "why": "idle: the stock 'standing with her feet apart', item at the hip"
+ },
+ {
+  "id": "wolfkin-woman/two-handed-heavy",
+  "path": "faces.shocked",
+  "new": "frozen stiff: the proud chin still high, but the wolf ears slowly flattening and the lips pressed white",
+  "why": "'hah?!' vein mark word for word: 29 across the set"
+ },
+ {
+  "id": "wolfkin-woman/unorthodox-ranged",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the cocky smirk dropped into a long wavy line, the eyes popped huge, her hair puffed out on end",
+  "why": "dot eyes + jaw dropped long and slack + shock lines word for word: 15 across the set"
+ },
+ {
+  "id": "wolfkin-woman/draconic",
+  "path": "faces.shocked",
+  "new": "caught out: the reckless grin frozen, a cough of ember sparks puffing from her lips, the wolf ears flat",
+  "why": "white circles + squiggle + nostril smoke: 33 and four draconic rows"
+ },
+ {
+  "id": "wolfkin-woman/mining",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the dented helmet slipping down over her eyes, the mouth a wobbly little O, little pebbles bouncing off her head",
+  "why": "SH01 white circles + squiggle + huge sweat drop: 33 across the set"
+ },
+ {
+  "id": "wolfkin-woman/unorthodox-spirit",
+  "path": "faces.shocked",
+  "new": "cartoonish deadpan: the dry look unchanged, the eyelids lowered halfway, one small pale ghost-wolf peeking over her shoulder and gasping for her",
+  "why": "white ghost puff out of the open mouth word for word: 10 across the set"
+ },
+ {
+  "id": "wolfkin-woman/negotiation",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the mouth a huge square mid-'how much?!', the eyes popped huge, a huge sweat drop flying off",
+  "why": "dot eyes + '...' bubble: same as orc-man/negotiation"
+ },
+ {
+  "id": "wolfkin-woman/lore",
+  "path": "faces.shocked",
+  "new": "frozen: the glasses slipping down her nose unnoticed, the composed face perfectly still, only the wolf ears turning back",
+  "why": "glasses jumping off the nose: five lore rows share it"
+ },
+ {
+  "id": "wolfkin-woman/fae",
+  "path": "faces.shocked",
+  "new": "flustered: blinking awake from a daydream, the eyes round and dazed, a fairy light landing on her nose, the clover crown sliding askew",
+  "why": "spiral eyes + zigzag mouth: 13 across the set"
+ },
+ {
+  "id": "wolfkin-woman/unarmed",
+  "path": "faces.shocked",
+  "new": "cartoonish shock: the head jerked back, the jaw dropped wide, the eyes two tiny dots, one huge sweat drop",
+  "why": "nervous gritted-teeth grin + darting eyes: 21 across the set"
+ },
+ {
+  "id": "wolfkin-woman/unorthodox-magic",
+  "path": "faces.shocked",
+  "new": "frozen: the face gone blank and pale, the teal eyes wide, her own reflection in the hand mirror at her chin gasping instead of her",
+  "why": "frozen + single sweat drop: 42 across the set"
+ },
+ {
+  "id": "wolfkin-woman/firearm",
+  "path": "faces.shocked",
+  "new": "frozen: the steady stare unbroken, the jaw set, one wolf ear flicking once",
+  "why": "drained pale + blue shadow lines word for word: 15 across the set"
+ }
+]

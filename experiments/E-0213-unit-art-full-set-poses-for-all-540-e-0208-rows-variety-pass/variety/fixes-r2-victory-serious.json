@@ -1,0 +1,878 @@
+[
+ {
+  "id": "catkin-man/bow",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the longbow upright at his side in one paw, pulling the ribbon-tied note off the arrow and tucking it behind one ear, a hungry lopsided grin",
+  "why": "blown kiss with a wink (12 in the set)"
+ },
+ {
+  "id": "dragonkin-man/two-handed-graceful",
+  "path": "poses.victory",
+  "new": "a slow pirouette on the ball of one bare foot, the glaive upright close at his side turning with him, his free hand trailing out at hip height, a flirty smile",
+  "why": "blown kiss with a wink (12 in the set)"
+ },
+ {
+  "id": "elf-man/elemental-magic",
+  "path": "poses.victory",
+  "new": "standing with his ankles crossed, the staff in the crook of one arm, juggling the four little orbs in a slow ring above his palm at chest height, a twinkling sidelong grin",
+  "why": "blown kiss with a wink (12 in the set)"
+ },
+ {
+  "id": "elf-woman/dual-wield",
+  "path": "poses.victory",
+  "new": "on the balls of her bare feet, hips swaying, one saber balanced upright by its pommel on her fingertip at chest height, the other at her hip, a sultry smile",
+  "why": "blown kiss with a wink (12 in the set)"
+ },
+ {
+  "id": "human-man/blood-magic",
+  "path": "poses.victory",
+  "new": "feet apart, weight on one hip, the silver knife walking across his knuckles at chest height, the other hand smoothing back his hair, a slow hungry smirk",
+  "why": "blown kiss with a wink (12 in the set)"
+ },
+ {
+  "id": "orc-man/firearm",
+  "path": "poses.victory",
+  "new": "standing with his bare feet apart, the brass blunderbuss held muzzle-up at chest height, blowing the smoke off its flared mouth, the other thumb hooked in his pistol harness, a tusky wink",
+  "why": "blown kiss with a wink (12 in the set; orc-man/artistry keeps it)"
+ },
+ {
+  "id": "wolfkin-man/tailoring",
+  "path": "poses.victory",
+  "new": "feet apart, hip cocked, the silver shears held open in a V beside his cheek to frame his own smirk, one eyebrow raised, smug and flirtatious",
+  "why": "blown kiss with a wink (12 in the set)"
+ },
+ {
+  "id": "wolfkin-woman/throwing",
+  "path": "poses.victory",
+  "new": "standing with her hip cocked and her feet apart, chalking a fat tally onto the betting slate at her hip, one slim throwing knife clenched crosswise in her teeth, a cocky smirk",
+  "why": "blown kiss with a wink (12 in the set; wolfkin-woman/roguery keeps it)"
+ },
+ {
+  "id": "orc-man/mining",
+  "path": "poses.victory",
+  "new": "a little jig on one foot, the other boot kicked up, the pickaxe hanging head-down from one fist, the lantern swung in the other like a dance partner, singing",
+  "why": "orc-man/two-handed-heavy has the same double-biceps flex"
+ },
+ {
+  "id": "dragonkin-man/artistry",
+  "path": "poses.victory",
+  "new": "up on his toes, the hurdy-gurdy on its strap at his hip, one hand cranking a bright flourish, the other arm swept out at shoulder height, a bright open smile",
+  "why": "little hop with a fist pump (7 in the set)"
+ },
+ {
+  "id": "elf-man/unorthodox-ranged",
+  "path": "poses.victory",
+  "new": "on one bare foot with the other knee up, snatching the returning bone boomerang out of the air at head height, the second boomerang at his hip, whooping",
+  "why": "little hop with a fist pump (7 in the set)"
+ },
+ {
+  "id": "human-man/nature",
+  "path": "poses.victory",
+  "new": "bare feet apart, shaking the oak staff so honey-gold blossoms rain down all round him, his other palm open to catch them, laughing with his eyes squeezed shut",
+  "why": "little hop with a fist pump (7 in the set)"
+ },
+ {
+  "id": "orc-man/throwing",
+  "path": "poses.victory",
+  "new": "feet apart, shading his eyes to peer right where his axe landed, the other fist clenched round a throwing axe in a little 'yes', an eager tusky grin",
+  "why": "little hop with a fist pump (7 in the set)"
+ },
+ {
+  "id": "orc-woman/elemental-magic",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, rubbing the soot off her cheek with the back of one rune bracer and only smearing it wider, the other bracer still smoking, a determined sooty grin",
+  "why": "fist pump: orc-woman has four (bow, unarmed, nature, this)"
+ },
+ {
+  "id": "orc-woman/nature",
+  "path": "poses.victory",
+  "new": "a little spin on her bare feet, the flower basket swung out at hip height with petals flying from it, the trowel in her other hand, a big beaming open-mouthed laugh",
+  "why": "fist pump: orc-woman has four (bow, unarmed, elemental-magic, this)"
+ },
+ {
+  "id": "orc-woman/bow",
+  "path": "poses.victory",
+  "new": "a jaunty gallop step on one foot, the bow upright in one hand, an arrow twirled through the other's fingers at chest height, a bright cocky grin",
+  "why": "fist pump: orc-woman has four (unarmed, elemental-magic, nature, this)"
+ },
+ {
+  "id": "human-man/elemental-magic",
+  "path": "poses.victory",
+  "new": "feet planted wide, the quarterstaff upright in one fist, all four stones flaring, slapping his own chest with the other hand and laughing loud, a fierce eager grin",
+  "why": "same as human-man/lightning-magic: fist pumped, staff in the other hand, whooping"
+ },
+ {
+  "id": "elf-man/athletics",
+  "path": "poses.victory",
+  "new": "bouncing on his bare toes, the billhook upright in one hand, shaking out his other arm like after a race, a bright breathless whoop",
+  "why": "thumbs-up: same as elf-man/two-handed-heavy (13 in the set)"
+ },
+ {
+  "id": "dragonkin-woman/unarmed",
+  "path": "poses.victory",
+  "new": "standing with her heels together, one spiked knuckle wrap pressed into her open palm in a quick temple bow, peeking up with a brash toothy grin",
+  "why": "thumbs-up and belly pat (dragonkin-woman/survival keeps the thumbs-up)"
+ },
+ {
+  "id": "wolfkin-man/holy",
+  "path": "poses.victory",
+  "new": "feet apart, the tower shield upright on his arm, the short mace at his hip, wiping a tear of pride from one eye with a big knuckle, a warm fatherly smile",
+  "why": "thumbs-up: same as wolfkin-man/animal-companion (13 in the set)"
+ },
+ {
+  "id": "human-woman/weapon-and-shield",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, the broadsword point-down at her side, knocking her gauntleted knuckles twice on the kite shield's gold cross, a flat deadpan stare, one corner of her mouth twitching",
+  "why": "deadpan thumbs-up: same as catkin-woman/bow"
+ },
+ {
+  "id": "orc-man/fae",
+  "path": "poses.victory",
+  "new": "feet apart, the woodcutter's axe held head-down at his side, one fae light landed on the tip of his nose, going cross-eyed at it with a big sunny grin",
+  "why": "thumbs-up (13 in the set)"
+ },
+ {
+  "id": "human-man/mining",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the heavy pickaxe planted head-down by his boot, ruffling his own sweaty hair with one big hand, a warm easy grin, the lantern swinging at his belt",
+  "why": "thumbs-up (13 in the set)"
+ },
+ {
+  "id": "catkin-man/two-handed-heavy",
+  "path": "poses.victory",
+  "new": "feet wide, the warhammer tilted forward in one fist like a lecturer's pointer aimed right, the other fist on his hip, mid-lesson with a big crinkle-eyed laugh",
+  "why": "salute: catkin-man has three (polearm, roguery, this)"
+ },
+ {
+  "id": "catkin-man/roguery",
+  "path": "poses.victory",
+  "new": "feet apart, flipping the long dirk into reverse grip and slapping it into the sheath at his belt, cracking the brass knuckles of the other paw, a cocky one-fang smirk",
+  "why": "salute off the cap: catkin-man has three"
+ },
+ {
+  "id": "dragonkin-man/bow",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the longbow upright in one hand, counting the arrows left in his quiver with a fingertip, a tired, sardonic half-smile",
+  "why": "two-finger salute: dragonkin-man has three (leadership, weapon-and-shield, this)"
+ },
+ {
+  "id": "wolfkin-woman/firearm",
+  "path": "poses.victory",
+  "new": "standing at ease with her feet apart, the musket grounded upright beside her, wiping the powder smoke off her cheek with the back of her glove, one ear flicking, a level stare",
+  "why": "crisp salute at order arms: same as catkin-man/polearm"
+ },
+ {
+  "id": "human-man/fae",
+  "path": "poses.victory",
+  "new": "standing with his feet together, conducting the silver moths into a slow spiral with the hawthorn wand at chest height like a baton, eyes half-closed, a dreamy knowing smile",
+  "why": "courtly bow: human-man has five bows (roguery keeps its)"
+ },
+ {
+  "id": "human-man/holy",
+  "path": "poses.victory",
+  "new": "feet apart, the kite shield on his arm, the gold mace at his hip, his free hand held out elbow-bent at chest height offering an arm-wrestle, a soft kind smile",
+  "why": "bow with a hand on the chest: human-man has five bows"
+ },
+ {
+  "id": "human-man/intimidation",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, unwinding the iron chain from his fist and letting it slide coil by coil to the ground by his boots, a calm, quiet sigh",
+  "why": "bow with a hand on the chest: human-man has five bows"
+ },
+ {
+  "id": "human-woman/frost-magic",
+  "path": "poses.victory",
+  "new": "standing with her feet together, the frost crystal wand at her side, pulling a half-knitted pale blue scarf from her coat pocket and checking one row, a faint secret smile",
+  "why": "curtsy: human-woman has three curtsies and two bows"
+ },
+ {
+  "id": "human-woman/blood-magic",
+  "path": "poses.victory",
+  "new": "heels together, weight on one hip, the silver dagger held low, a drop of her blood curling into a small red rose above her gloved palm, a slow red-lipped smile",
+  "why": "courtly bow from the waist: human-woman has five bows and curtsies"
+ },
+ {
+  "id": "human-woman/unorthodox-magic",
+  "path": "poses.victory",
+  "new": "standing with her feet together, the fortune cards fluttering back into a neat stack on one palm, turning the top card over to show it to the right, a faint knowing smile",
+  "why": "curtsy: human-woman has three curtsies and two bows"
+ },
+ {
+  "id": "catkin-woman/polearm",
+  "path": "poses.victory",
+  "new": "standing at her post with her heels together, the glaive spun once at her side and snapped back upright beside her boot with a click, her cold eyes closed, ears still",
+  "why": "half-bow with a hand on the chest: catkin-woman has five bows"
+ },
+ {
+  "id": "catkin-woman/lore",
+  "path": "poses.victory",
+  "new": "feet together, the candle in its brass holder at her feet, the heavy tome open on her forearm, jotting a tiny margin note, a smug little flush",
+  "why": "tiny bow: catkin-woman has five bows"
+ },
+ {
+  "id": "dragonkin-man/frost-magic",
+  "path": "poses.victory",
+  "new": "back straight, feet apart, the scepter tapped once on the ground so a ring of ice blooms round his boots, his left hand behind his back, a cool thin-lipped gaze",
+  "why": "courtly bow from the waist: dragonkin-man has three bows"
+ },
+ {
+  "id": "elf-man/crafting",
+  "path": "poses.victory",
+  "new": "feet apart, the snare trap hanging from one hand, a little wind-up wooden bird fluttering off his other palm at chest height, the mallet at his belt, a gentle smile",
+  "why": "soft bow with a hand on the chest: elf-man has two bows"
+ },
+ {
+  "id": "wolfkin-man/negotiation",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the ledger under one arm, the bridle hanging from his wrist, checking the gold pocket watch on his watch chain, a warm winning smile",
+  "why": "deep bow with an arm swept out: same as wolfkin-man/unorthodox-melee"
+ },
+ {
+  "id": "wolfkin-woman/unorthodox-magic",
+  "path": "poses.victory",
+  "new": "feet together, the silver hand mirror held low at her side, a teal beam from its glass drawing a ring of light round her boots, ears relaxed, a small rare smile",
+  "why": "small bow: wolfkin-woman has three bows and curtsies"
+ },
+ {
+  "id": "catkin-woman/weapon-and-shield",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, the tower shield on her left arm, the flanged mace shaken in a little cheer at chest height, caught mid-cheer, cheeks flushing, the stubborn scowl coming back",
+  "why": "arms folded, nose in the air, flushed (10 tsundere 'hmph' wins in the set)"
+ },
+ {
+  "id": "elf-man/survival",
+  "path": "poses.victory",
+  "new": "feet apart and knees soft, flipping the hunting knife up end over end and catching it without looking, the hatchet in his other hand, a terse unimpressed 'tch'",
+  "why": "arms folded, head turned away, 'hmph' with a blush (10 in the set)"
+ },
+ {
+  "id": "orc-woman/unorthodox-magic",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, slapping one hand over a glowing ink heart that has popped up among the tattoos on her forearm, cheeks dark, a flustered scowl to the right",
+  "why": "arms folded, nose up, 'hmph' (10 in the set)"
+ },
+ {
+  "id": "wolfkin-man/frost-magic",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the frost-rimed tome tucked under one arm, tossing one small ice rose to the right without looking, eyes shut in a huff, cheeks faintly flushed",
+  "why": "arms crossed, face turned away with a huff, flushed (10 in the set)"
+ },
+ {
+  "id": "dragonkin-man/athletics",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the cargo hook hanging from his belt, holding out one paper-wrapped fish to the right at arm's length, a flustered, annoyed scowl and a blush",
+  "why": "fist on hip, snout turned away with a 'hmph', flushed (10 in the set)"
+ },
+ {
+  "id": "elf-woman/firearm",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, the musket grounded upright beside her, flicking one spent cartridge paper away with two fingers, chin up, a prickly frown with a faint blush",
+  "why": "turned half away, nose in the air, peeking back: same as dragonkin-woman/natural-weapons"
+ },
+ {
+  "id": "catkin-man/survival",
+  "path": "poses.victory",
+  "new": "feet apart, the hunting bow in one paw, grumbling as he breaks a ration biscuit and holds the bigger half out to the right, the pack on his back",
+  "why": "brushing dust off the shoulder (7 in the set)"
+ },
+ {
+  "id": "human-woman/unorthodox-ranged",
+  "path": "poses.victory",
+  "new": "feet apart, one boomerang in her hand, the other hooked in her belt, tugging her scarf up over her mouth to hide a pleased smile, a cool sidelong look",
+  "why": "brushing dust off the shoulder (7 in the set)"
+ },
+ {
+  "id": "orc-man/unorthodox-melee",
+  "path": "poses.victory",
+  "new": "feet planted wide, the long oar upright beside him in one fist, the other hand pressed to the small of his back as he cracks it, eyes shut, a dry grunt",
+  "why": "brushing dust off the shoulder (7 in the set)"
+ },
+ {
+  "id": "wolfkin-man/elemental-magic",
+  "path": "poses.victory",
+  "new": "feet apart, the battered iron staff upright in one paw, pinching out the last little flame on its tip between two claws, a tired, sardonic stare",
+  "why": "brushing dust off the shoulder (7 in the set)"
+ },
+ {
+  "id": "elf-woman/leadership",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, the war banner upright in one gloved hand, the horn lifted to her lips in the other, sounding one proud victory call, cheeks puffed",
+  "why": "dusting off the shoulder (7 in the set)"
+ },
+ {
+  "id": "elf-man/mining",
+  "path": "poses.victory",
+  "new": "feet apart, the pickaxe upright at his side with the amber lantern hung from its head, weighing a fat gold nugget on his palm, a sour, satisfied squint",
+  "why": "coin flick off the thumb: elf-man has three coin wins"
+ },
+ {
+  "id": "elf-man/unorthodox-melee",
+  "path": "poses.victory",
+  "new": "feet apart, the war scythe upright beside him in one hand, plucking one stray wheat stalk off its curved blade and tucking it behind his ear, a flat, patient stare",
+  "why": "tucking a coin into the belt pouch with the polearm upright: same as dragonkin-woman/polearm"
+ },
+ {
+  "id": "wolfkin-man/blood-magic",
+  "path": "poses.victory",
+  "new": "feet wide and knees bent, bouncing the small blood-orange moon on his palm at chest height like a ball, the bone dagger in his other paw, a gleeful fang-baring leer",
+  "why": "head-back howl: same as wolfkin-man/unarmed"
+ },
+ {
+  "id": "dragonkin-woman/mining",
+  "path": "poses.victory",
+  "new": "standing with one boot propped on a cracked-open lump of ore, the pickaxe held upright at her side, one gloved fist on her hip, chin high, a smug, condescending smirk",
+  "why": "back of the hand at the mouth 'ohoho': same as elf-woman/polearm"
+ },
+ {
+  "id": "human-woman/tailoring",
+  "path": "poses.victory",
+  "new": "standing with her heels together and one hip out, tying one long ribbon from her wrist into a perfect bow round the shears' handle, a haughty, satisfied look down her nose",
+  "why": "hiding a haughty laugh behind the shears: same as human-woman/dark-magic"
+ },
+ {
+  "id": "orc-man/weapon-and-shield",
+  "path": "poses.victory",
+  "new": "feet apart and knees wobbling, the huge shield lowered on his arm, the mace hanging from his hand, blowing out a huge relieved breath with puffed cheeks, a shaky smile",
+  "why": "wiping the brow: same as orc-man/polearm"
+ },
+ {
+  "id": "dragonkin-man/mining",
+  "path": "poses.victory",
+  "new": "feet planted wide, the pickaxe planted head-down by his boot, tossing one gold nugget underhand to the right, a smug, self-satisfied grin, the lantern at his belt",
+  "why": "patting his gut: same as dragonkin-man/negotiation"
+ },
+ {
+  "id": "wolfkin-man/nature",
+  "path": "poses.victory",
+  "new": "feet apart, the sickle in one paw, pointing a claw at a sprig of herb held up at chest height like a teacher, the satchel at his hip, a kind smile",
+  "why": "patting his belly (7 in the set)"
+ },
+ {
+  "id": "wolfkin-man/crossbow",
+  "path": "poses.victory",
+  "new": "feet apart, the heavy crossbow slung on his back, one short gruff clap of his paws at chest height, the stern face held while his tail wags behind him",
+  "why": "scratching behind the ear: same as wolfkin-man/natural-weapons"
+ },
+ {
+  "id": "human-man/bow",
+  "path": "poses.victory",
+  "new": "side-on with his feet apart, the longbow upright in his left hand, drawing one arrow from the quiver and smoothing its fletching with his thumb, a quiet small smile",
+  "why": "a small quiet nod: human-man has three still-standing nods"
+ },
+ {
+  "id": "human-man/survival",
+  "path": "poses.victory",
+  "new": "feet apart, pointing the way to the right with the hatchet, his other thumb hooked in the bedroll strap, a wry 'this way, probably', a terse smirk",
+  "why": "one terse nod: human-man has three still-standing nods"
+ },
+ {
+  "id": "dragonkin-man/crossbow",
+  "path": "poses.victory",
+  "new": "feet planted wide, the steel arbalest held upright at his side, a short discreet clap of two claws against his palm, deadpan",
+  "why": "elbow leaned on the upright weapon with a nod: same as dragonkin-man/animal-handling"
+ },
+ {
+  "id": "human-man/unorthodox-spirit",
+  "path": "poses.victory",
+  "new": "feet apart, the grave spade upright at his side, patting a pale ghost hand that pokes up out of the ground by his boot like a dog's head, a tired deadpan half-frown",
+  "why": "leaning on the planted weapon: human-man has three (polearm, firearm, this)"
+ },
+ {
+  "id": "elf-woman/bow",
+  "path": "poses.victory",
+  "new": "standing with her feet together, the longbow held upright before her, her brow pressed to its silver-inlaid grip for a moment, eyes closed, a faint grave smile",
+  "why": "hand on the heart, eyes closed: same as elf-woman/two-handed-heavy"
+ },
+ {
+  "id": "orc-woman/leadership",
+  "path": "poses.victory",
+  "new": "feet apart, the banner pole upright in one hand, running her thumb down the carved names, eyes lowered, a faint proud smile, the war horn at her hip",
+  "why": "fist over the heart: same as orc-woman/blood-magic"
+ },
+ {
+  "id": "elf-man/bow",
+  "path": "poses.victory",
+  "new": "side-on, feet apart, the longbow upright in his left hand, the right hand slowly lowering from his cheek after the last shot, eyes following it right, one long exhale",
+  "why": "fist pressed to the chest, eyes closed (8 hand-on-heart wins)"
+ },
+ {
+  "id": "wolfkin-man/leadership",
+  "path": "poses.victory",
+  "new": "feet apart, the banner pole planted upright beside him in one gauntlet, the other gauntlet raised palm-out at shoulder height to quiet the cheering, the longsword at his hip, a rare small smile",
+  "why": "sliding the sword home: same as wolfkin-man/dual-wield"
+ },
+ {
+  "id": "catkin-man/dark-magic",
+  "path": "poses.victory",
+  "new": "feet apart, the chained black tome hugged to his chest, flinging a fistful of gold coins from the fat purse out to the right, a wide-eyed fervent grin",
+  "why": "palms pressed in prayer, eyes closed: same as catkin-man/faith"
+ },
+ {
+  "id": "wolfkin-man/roguery",
+  "path": "poses.victory",
+  "new": "feet apart, the long dagger tucked in his belt, the clay smoke pot at his hip, crossing off one line in a small debt ledger with a claw, a tired, sardonic half-smile",
+  "why": "twirling the blade on a finger: same as wolfkin-man/cooking"
+ },
+ {
+  "id": "orc-woman/artistry",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, blowing the marble dust off the chisel's tip, the mallet in her other fist, a gruff squint",
+  "why": "arms folded, grudging nod: same as wolfkin-man/crafting and orc-man/negotiation"
+ },
+ {
+  "id": "wolfkin-woman/leadership",
+  "path": "poses.victory",
+  "new": "up on her toes, the banner pole waved in a small proud circle so the gold wolf ripples, the sabre at her hip, a shaky giddy grin",
+  "why": "hugging something to the chest: wolfkin-woman has four"
+ },
+ {
+  "id": "human-man/polearm",
+  "path": "poses.serious",
+  "new": "feet apart, spitting in one palm and gripping the halberd again, its butt by his boot, the short sword at his hip, the grin gone, bloodshot eyes narrowed right",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set); human-man has seven"
+ },
+ {
+  "id": "human-man/elemental-magic",
+  "path": "poses.serious",
+  "new": "feet planted wide, the quarterstaff upright beside him in one fist, the other fist raised before his face wreathed in all four elements, a fierce glare past it",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set); human-man has seven"
+ },
+ {
+  "id": "human-man/unorthodox-spirit",
+  "path": "poses.serious",
+  "new": "knees bent, the grave spade held low in both hands, its blade angled forward to the right like a load of earth about to fly, a hard deadpan stare",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set); human-man has seven"
+ },
+ {
+  "id": "human-man/nature",
+  "path": "poses.serious",
+  "new": "bare feet planted wide, the oak staff in one hand, its leaves curling brown, his other big hand slowly closing into a fist, the sunny smile gone, a sad stern frown",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set); human-man has seven; also roots round the feet (6 in the nature key)"
+ },
+ {
+  "id": "human-man/unorthodox-ranged",
+  "path": "poses.serious",
+  "new": "side-on with his feet apart, one bolas weight cupped in his raised palm at head height, its cords hanging, the rest coiled at his belt, a cold sideways sneer",
+  "why": "cord pulled taut between both fists at chest height (13 in the set; three in human-man)"
+ },
+ {
+  "id": "human-man/artistry",
+  "path": "poses.serious",
+  "new": "feet planted wide, the whip's lash cracked down beside his boot, the other fist on his hip, the booming grin gone, a hard stare to the right under the hat brim",
+  "why": "whip pulled taut between both fists (13 taut cords in the set; three in human-man)"
+ },
+ {
+  "id": "human-man/bow",
+  "path": "poses.serious",
+  "new": "kneeling on one knee, the longbow upright in one hand, three arrows stuck point-down in the ground by his knee ready to snatch, a quiet hard stare to the right",
+  "why": "arrow nocked, bow upright at the waist half-drawn: same as catkin-man/bow and elf-woman/bow"
+ },
+ {
+  "id": "human-man/tailoring",
+  "path": "poses.serious",
+  "new": "side-on with his feet apart, the tape measure held out at arm's length to measure the foe, one eye shut, the long shears in his other hand, a catty sneer",
+  "why": "shears snapped open beside the cheek: same as catkin-woman/tailoring and dragonkin-woman/tailoring"
+ },
+ {
+  "id": "human-man/alchemy",
+  "path": "poses.serious",
+  "new": "feet planted wide, a glowing green flask cocked back by his ear ready to throw, the smoking brass flask hooked in his harness, the grin gone, eyes narrowed in mad focus",
+  "why": "flask held up at head height lighting the face: same as dragonkin-man/alchemy"
+ },
+ {
+  "id": "human-man/unarmed",
+  "path": "poses.serious",
+  "new": "bare feet apart, one foot stamped down into a temple stance, both knuckle-dustered fists coming up into a high guard, the cocky grin gone, eyes cold to the right",
+  "why": "deep horse stance with the fists together: same as elf-man/unarmed"
+ },
+ {
+  "id": "orc-woman/dark-magic",
+  "path": "poses.serious",
+  "new": "feet together, the scythe-bladed staff held upright close behind her, its curved blade peeking out beside her head, head tilted, the sweet smile fixed, unblinking eyes to the right",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set); orc-woman has seven"
+ },
+ {
+  "id": "orc-woman/cooking",
+  "path": "poses.serious",
+  "new": "standing with her feet planted, the rolling pin gripped in both fists and twisted as if wringing a towel, the bread basket at her feet, the dreamy look gone sharp to the right",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set); orc-woman has seven"
+ },
+ {
+  "id": "orc-woman/fae",
+  "path": "poses.serious",
+  "new": "standing with her weight on one foot, the glass sword's point tracing a ring of toadstools springing up round her boots, the merry smile gone thin, eyes glinting to the right",
+  "why": "glass sword upright before the face: same as orc-woman/single-weapon"
+ },
+ {
+  "id": "orc-woman/unorthodox-melee",
+  "path": "poses.serious",
+  "new": "feet apart, the frying pan swung back by her hip in one hand, the other fist on her hip, the warm smile gone, one brow raised in a mother's stare",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set); orc-woman has seven"
+ },
+ {
+  "id": "orc-woman/mining",
+  "path": "poses.serious",
+  "new": "standing with her feet apart, the pickaxe gripped short below its head and raised beside her face, the pay ledger on her belt, a deep scowl down her nose to the right",
+  "why": "both hands stacked on the planted weapon (9 in the set; three in orc-man)"
+ },
+ {
+  "id": "orc-woman/nature",
+  "path": "poses.serious",
+  "new": "kneeling on one knee, the trowel stabbed into the ground with a green glow spreading from it, the basket on her arm, the beaming smile gone, a fierce stare right",
+  "why": "roots creeping up round the feet (6 in the nature key)"
+ },
+ {
+  "id": "orc-man/fae",
+  "path": "poses.serious",
+  "new": "feet planted wide, the woodcutter's axe dragged behind him in one fist, its head scraping the ground, petals hanging still in the air, a rare frown to the right",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set); orc-man has three"
+ },
+ {
+  "id": "orc-man/unorthodox-melee",
+  "path": "poses.serious",
+  "new": "feet planted wide in a rower's brace, the long oar gripped low in both fists and angled forward with its iron-shod blade by his knee toward the right, a dry hard scowl",
+  "why": "arms folded: orc-man has three (unorthodox-magic keeps it)"
+ },
+ {
+  "id": "orc-man/smithing",
+  "path": "poses.serious",
+  "new": "feet planted wide, the sledgehammer's head resting by his boot under one fist, two fingers of the other pointed at his eyes, then right: show me, a steady glower",
+  "why": "arms folded: orc-man has three"
+ },
+ {
+  "id": "orc-man/intimidation",
+  "path": "poses.serious",
+  "new": "feet planted wide, rolling his neck, the spiked club gripped short and held up beside his jaw, the chain round his forearm, a deadpan menacing stare right",
+  "why": "both gauntlets stacked on the planted club: orc-man has three stacked holds"
+ },
+ {
+  "id": "orc-man/crossbow",
+  "path": "poses.serious",
+  "new": "feet planted wide, the huge arbalest braced on his hip with its prod angled up to the right, slapping a bolt into its groove, the grin gone, a hard glare",
+  "why": "both fists stacked on top of the upright weapon: orc-man has three stacked holds"
+ },
+ {
+  "id": "orc-man/lightning-magic",
+  "path": "poses.serious",
+  "new": "down on one knee, one fist slammed onto the ground with lightning cracking out round it, the iron rod gripped in his other fist, a furious glare to the right",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set); also lightning crawling down the arms (3 in the lightning key)"
+ },
+ {
+  "id": "orc-man/frost-magic",
+  "path": "poses.serious",
+  "new": "feet set apart, head bowed, breathing one long plume of frost across the ground to the right, the bone staff planted upright beside him, eyes raised and unblinking",
+  "why": "ring of frost round the boots (5 in the frost key)"
+ },
+ {
+  "id": "catkin-man/lightning-magic",
+  "path": "poses.serious",
+  "new": "feet apart, the oak staff thrust out in one paw, its crystal angled right, sparks crawling up his arm and his fur on end, biting his lip in rare focus",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set): same as catkin-man/holy"
+ },
+ {
+  "id": "catkin-man/smithing",
+  "path": "poses.serious",
+  "new": "feet planted wide, the glowing heart-shaped horseshoe lowered in the tongs, the forge hammer swung slowly by his knee in one fist, the dopey grin gone, a hard stare to the right",
+  "why": "hammer and tongs gripped upright before the chest (upright-in-front grip, about 35 in the set)"
+ },
+ {
+  "id": "catkin-man/two-handed-heavy",
+  "path": "poses.serious",
+  "new": "feet planted wide, the warhammer raised beside his head in both paws ready to come down, the grin gone, jaw set, a hard stare to the right",
+  "why": "palm-out halt: same as catkin-man/leadership"
+ },
+ {
+  "id": "catkin-man/nature",
+  "path": "poses.serious",
+  "new": "feet apart, eyes closed, the oak staff upright in one paw, the other palm pressed flat to its bark, the antlers on its crown glowing green, ears turned to the right, listening",
+  "why": "arms folded: catkin-man has three (draconic keeps it)"
+ },
+ {
+  "id": "catkin-man/alchemy",
+  "path": "poses.serious",
+  "new": "feet apart, the recipe book under his arm, the bubbling green flask held up to one eye and squinted through, its glow turning his sneer green, staring right",
+  "why": "arms folded: catkin-man has three"
+ },
+ {
+  "id": "catkin-man/animal-handling",
+  "path": "poses.serious",
+  "new": "feet apart, the long drover's whip shaken loose from its coil and trailing along the ground beside his boot, ready to crack, the weary squint gone hard to the right",
+  "why": "whip lash taut between both fists: same as catkin-man/animal-companion"
+ },
+ {
+  "id": "catkin-woman/elemental-magic",
+  "path": "poses.serious",
+  "new": "feet planted apart, the crystal wand pointed at the right at arm's length with the four elements spinning tight round its tip, her carefree smile dropped to a rare focused pout",
+  "why": "wand held upright before the face in both hands: same as catkin-woman/fire-magic"
+ },
+ {
+  "id": "catkin-woman/athletics",
+  "path": "poses.serious",
+  "new": "feet planted, the knotted rope coiled round her forearm, the iron weight hefted in her fist beside her face ready to throw, a hard scowl to the right",
+  "why": "cord pulled taut between both fists: catkin-woman has four"
+ },
+ {
+  "id": "catkin-woman/intimidation",
+  "path": "poses.serious",
+  "new": "feet together and hip out, the black ledger open on one palm, tapping the coiled barbed whip's handle on its page, a slow sweet smile under cold half-closed eyes to the right",
+  "why": "whip pulled taut between both hands: catkin-woman has four"
+ },
+ {
+  "id": "catkin-woman/unarmed",
+  "path": "poses.serious",
+  "new": "standing with one steel-capped boot forward, re-tightening the coral wrap on one hand with her teeth, the other fist balled, tail bristling, a feral snarl to the right",
+  "why": "low crouch with one hand flat on the ground: same as catkin-woman/polearm"
+ },
+ {
+  "id": "catkin-woman/smithing",
+  "path": "poses.serious",
+  "new": "feet planted wide, the forge hammer held out handle-first to the right at arm's length as if daring a grip, the quench bucket at her feet, a gruff appraising smirk",
+  "why": "slapping the tool into the palm: same as catkin-woman/cooking"
+ },
+ {
+  "id": "dragonkin-man/athletics",
+  "path": "poses.serious",
+  "new": "feet planted wide, shoulders hunched like a bull, the cargo hook held low at his hip with its point forward, the other fist balled, a hard scowl right",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set)"
+ },
+ {
+  "id": "dragonkin-man/bow",
+  "path": "poses.serious",
+  "new": "feet apart and side-on, the longbow upright in one hand, drawing one arrow from the quiver and laying it slowly on the string, a tired, flat stare to the right",
+  "why": "arms folded: dragonkin-man has four"
+ },
+ {
+  "id": "dragonkin-man/mining",
+  "path": "poses.serious",
+  "new": "feet planted wide, the pickaxe hanging head-down at his side, the gold chains clinking as he squares his heavy shoulders, the lantern at his belt, the smug grin gone, a gruff glare right",
+  "why": "arms folded: dragonkin-man has four"
+ },
+ {
+  "id": "dragonkin-man/survival",
+  "path": "poses.serious",
+  "new": "feet apart and knees soft, testing the hunting knife's edge with one claw at chest height, the coil of rope at his hip, a predatory narrow-eyed stare to the right",
+  "why": "crouch with a hand on the ground scenting the air: same as wolfkin-woman/survival and elf-woman/survival"
+ },
+ {
+  "id": "dragonkin-man/roguery",
+  "path": "poses.serious",
+  "new": "feet apart and knees bent, one claw pressed over the stolen idol in his pouch strap, the curved dagger flicked out low toward the right, a sly cold stare",
+  "why": "crouch with the dagger reversed along the forearm: same as catkin-woman/roguery and elf-woman/roguery"
+ },
+ {
+  "id": "dragonkin-woman/lightning-magic",
+  "path": "poses.serious",
+  "new": "standing with her feet apart, one hand splayed over her face with one glowing eye peering between the fingers, the storm-glass wand crackling down at her side, static lifting her hair",
+  "why": "wand held upright before the face: dragonkin-woman has four things held before the face"
+ },
+ {
+  "id": "dragonkin-woman/elemental-magic",
+  "path": "poses.serious",
+  "new": "standing with her feet apart, the lantern swung out toward the right on its handle at arm's length, its four flames stretched sideways like a gale toward the foe, the smile gone",
+  "why": "lantern held up before the face, lit from below: dragonkin-woman has four things held before the face"
+ },
+ {
+  "id": "dragonkin-woman/crafting",
+  "path": "poses.serious",
+  "new": "feet planted, hunched over the brass hand drill in her apron pocket, the brass mallet raised by her cheek, teeth bared in a territorial growl to the right",
+  "why": "arms crossed with the hammer in one fist: same as dragonkin-woman/smithing"
+ },
+ {
+  "id": "dragonkin-woman/cooking",
+  "path": "poses.serious",
+  "new": "feet planted wide, both hands cupped round her mouth, the copper ladle hooked on one finger, bellowing a battle cry to the right, the copper pot on her back",
+  "why": "utensil pointed like a sword: same as orc-man/cooking"
+ },
+ {
+  "id": "dragonkin-woman/tailoring",
+  "path": "poses.serious",
+  "new": "side-on with her heels together, the shears open low at her hip, her other hand framing the foe between thumb and forefinger, measuring with one glance, one brow raised",
+  "why": "shears open before the face, eyes through the blades: same as catkin-woman/tailoring"
+ },
+ {
+  "id": "dragonkin-woman/nature",
+  "path": "poses.serious",
+  "new": "standing with her feet apart, the flower basket on her arm, the pruning shears snipped once toward the right in warning, the soft smile gone, eyes stern",
+  "why": "vines curling up round the feet (6 in the nature key)"
+ },
+ {
+  "id": "elf-man/two-handed-graceful",
+  "path": "poses.serious",
+  "new": "feet together and side-on, the nodachi point-down along his leg, the other hand examining his nails at chest height, the languid smile gone cold, eyes sliding right",
+  "why": "palm raised out at shoulder height: elf-man has three"
+ },
+ {
+  "id": "elf-man/elemental-magic",
+  "path": "poses.serious",
+  "new": "feet apart, the crystal-tipped staff angled forward in one hand toward the right, the four orbs whirling fast round him at waist height, the twinkle gone, a cold stare",
+  "why": "palm raised out with spheres hardening before it: same as elf-man/blood-magic"
+ },
+ {
+  "id": "elf-man/unorthodox-ranged",
+  "path": "poses.serious",
+  "new": "on one bare foot with the other knee raised, a bone boomerang held flat at eye level and sighted along, the other at his hip, the grin gone, eyes locked right",
+  "why": "sprinter's crouch: elf-man has four crouches"
+ },
+ {
+  "id": "elf-man/mining",
+  "path": "poses.serious",
+  "new": "feet apart, the pickaxe angled forward toward the right with the amber lantern hooked on its head to light the way, the other hand on a chisel at his straps, a sour suspicious squint",
+  "why": "low crouch: elf-man has four crouches"
+ },
+ {
+  "id": "elf-man/lightning-magic",
+  "path": "poses.serious",
+  "new": "feet apart, cracking his neck to one side, the iron-shod staff held low in one fist, violet sparks dripping off its tip, the crooked grin gone, a hard glare right",
+  "why": "lightning crawling up the forearms with the staff planted (3 in the lightning key)"
+ },
+ {
+  "id": "elf-woman/animal-handling",
+  "path": "poses.serious",
+  "new": "standing with her feet apart and her chin up, the crook held upright at arm's length before her with its hook turned toward the right, the other hand on her hip, a cold lofty stare",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set); elf-woman has seven"
+ },
+ {
+  "id": "elf-woman/nature",
+  "path": "poses.serious",
+  "new": "bare feet apart, the vine staff planted upright, one foot lifted mid-stamp, thorns bursting along the staff, eyes snapped wide awake and blazing blue to the right",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set); elf-woman has seven"
+ },
+ {
+  "id": "elf-woman/dark-magic",
+  "path": "poses.serious",
+  "new": "standing hip-cocked, the skull staff upright in one hand, the other closing into a fist round a knot of violet curse light, glaring down through her lashes",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set); elf-woman has seven"
+ },
+ {
+  "id": "elf-woman/frost-magic",
+  "path": "poses.serious",
+  "new": "feet together, the crystal staff upright in one hand, the other hand pressed to her own brow, frost spreading over her fingers, a tired, cold stare to the right",
+  "why": "the weapon gripped upright in front in both hands, its head or blade beside the face (about 35 in the set); also frost round the boots (5 in the frost key)"
+ },
+ {
+  "id": "elf-woman/holy",
+  "path": "poses.serious",
+  "new": "feet together, the lily staff upright in one hand, shaking the leather dice cup once beside her ear, the serene smile gone sly and cold, eyes on the right",
+  "why": "palm raised out at shoulder height: same as elf-woman/fire-magic"
+ },
+ {
+  "id": "elf-woman/survival",
+  "path": "poses.serious",
+  "new": "on one bare foot with the other drawn up against her knee, still as a heron, the hunting knife held low, the waterskin at her hip, a dry hard stare right",
+  "why": "crouch sniffing the air: elf-woman has five crouches"
+ },
+ {
+  "id": "elf-woman/roguery",
+  "path": "poses.serious",
+  "new": "standing light on her toes, flicking a calling card out to the right between two fingers, the dagger in reverse grip at her hip, a sly cold smirk",
+  "why": "crouch with the dagger reversed before the face: elf-woman has five crouches; same in the roguery key"
+ },
+ {
+  "id": "elf-woman/bow",
+  "path": "poses.serious",
+  "new": "side-on, feet apart, the longbow's lower tip by her boot, a white-fletched arrow drawn and laid across her lips as she listens, eyes fixed to the right",
+  "why": "arrow nocked, bow upright at the waist half-drawn: same as catkin-man/bow"
+ },
+ {
+  "id": "elf-woman/cooking",
+  "path": "poses.serious",
+  "new": "standing with her feet planted apart, the tray of bread rolls clutched tight to her chest, the wooden ladle raised by her cheek in a trembling hand, a flustered, determined frown",
+  "why": "tray as a shield with the ladle raised by the face: same as human-man/cooking"
+ },
+ {
+  "id": "human-woman/leadership",
+  "path": "poses.serious",
+  "new": "heels together, back straight, the officer's baton held behind her back in both hands, chin up, the sabre at her hip, one brow raised, a stern flat stare",
+  "why": "sabre upright before the face: same as human-woman/draconic"
+ },
+ {
+  "id": "human-woman/fae",
+  "path": "poses.serious",
+  "new": "standing barefoot with her feet apart, both palms turned up at chest height, the will-o'-wisps gathering into one dazzling ball between them, the sweet smile thin, sharp eyes to the right",
+  "why": "finger to the lips: same as human-woman/weapon-and-shield"
+ },
+ {
+  "id": "human-woman/lore",
+  "path": "poses.serious",
+  "new": "feet apart, one heavy book raised beside her head ready to throw, the rest hugged to her hip, the quill behind her ear, a flustered glare over her glasses, flushed",
+  "why": "quill pointed like a blade, glaring over the glasses: same as elf-woman/lore"
+ },
+ {
+  "id": "human-woman/frost-magic",
+  "path": "poses.serious",
+  "new": "feet together, one gloved palm turned up at chest height with a jagged icicle forming above it, the frost crystal wand held low, a polite, freezing stare to the right",
+  "why": "frost spreading round the boots (5 in the frost key)"
+ },
+ {
+  "id": "human-woman/nature",
+  "path": "poses.serious",
+  "new": "feet apart, the willow staff upright beside her, its bog-lantern blazing sickly green, a murky bog welling round her sandals, hands folded sweetly, the eyes cold",
+  "why": "roots curling round the feet (6 in the nature key)"
+ },
+ {
+  "id": "wolfkin-man/smithing",
+  "path": "poses.serious",
+  "new": "feet planted wide, the tongs holding the glowing blade low at his side, its tip hissing on the ground, the other paw cracking its knuckles, ears flat, a grumpy glare",
+  "why": "blade held upright before the face: same as wolfkin-man/faith"
+ },
+ {
+  "id": "wolfkin-man/athletics",
+  "path": "poses.serious",
+  "new": "feet planted wide, the boat hook gripped low with its hook turned right, the towing rope paid out from the other paw ready to haul, ears back, a gruff scowl",
+  "why": "arms folded: wolfkin-man has four"
+ },
+ {
+  "id": "wolfkin-man/alchemy",
+  "path": "poses.serious",
+  "new": "feet apart, the brass dropper held up between two claws by his cheek like a dart, one glowing azure flask in his other paw at his hip, a cool narrow stare to the right",
+  "why": "arms folded: wolfkin-man has four"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.serious",
+  "new": "boots planted wide, the greatsword held low in one paw, its tip dragging the ground behind him, the other fist balled, ears pinned back, the grin gone, a hard stare right",
+  "why": "kneeling with the sword planted: same as wolfkin-man/single-weapon"
+ },
+ {
+  "id": "wolfkin-man/weapon-and-shield",
+  "path": "poses.serious",
+  "new": "feet planted wide, the round shield's rim set on the ground and braced with his knee, the war axe held upright beside his face, jaw set, a grim stare right",
+  "why": "shield raised to the eyes, weapon on the rim: same as catkin-woman/weapon-and-shield"
+ },
+ {
+  "id": "wolfkin-man/throwing",
+  "path": "poses.serious",
+  "new": "feet apart, one throwing axe tossed spinning from his palm and caught by the haft beside his cheek, eyes never leaving the right, the cocky grin gone cold",
+  "why": "slapping the weapon into the palm: same as wolfkin-man/intimidation's club on the palm"
+ },
+ {
+  "id": "wolfkin-woman/cooking",
+  "path": "poses.serious",
+  "new": "feet planted apart, the ladle tucked in her apron strings, the heavy cleaver low at her side, her other hand pressed to her laced bodice, a sad, steady look to the right",
+  "why": "cleaver gripped upright before the chest in both hands: same as wolfkin-woman/smithing"
+ },
+ {
+  "id": "wolfkin-woman/tailoring",
+  "path": "poses.serious",
+  "new": "standing hip-cocked, the open shears pointed at the right, the measuring tape cracked out like a whip from her other hand, nose in the air, a picky frown",
+  "why": "measuring tape pulled taut: same as elf-woman/tailoring"
+ },
+ {
+  "id": "wolfkin-woman/doctor",
+  "path": "poses.serious",
+  "new": "standing with her feet apart, the brass-capped cane tucked under one arm, two fingers pressed to her own wrist as if taking a pulse, the satchel at her hip, a cold clinical stare to the right",
+  "why": "both hands stacked on the cane: same as elf-man/roguery"
+ },
+ {
+  "id": "wolfkin-woman/faith",
+  "path": "poses.serious",
+  "new": "standing with her bare feet apart, the pilgrim's staff planted upright, pulling the cork from the holy-water gourd with her teeth, the serene smile kept but the eyes hard to the right",
+  "why": "palm raised outward at chest height: same as wolfkin-woman/fae"
+ },
+ {
+  "id": "wolfkin-woman/dual-wield",
+  "path": "poses.serious",
+  "new": "slouched with her feet apart, one short sword pointed lazily at the right at arm's length, the other hanging loose, one half-lidded eye opening, a bored, menacing stare",
+  "why": "low crouch with both blades crossed in reverse grip: same as catkin-man/dual-wield"
+ }
+]

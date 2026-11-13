@@ -10,7 +10,7 @@
 - `single-weapon` (Human rapier duelist): a deep theatrical bow to the viewer, one foot slid forward, the short cape swept out wide in one hand, the rapier held low to the side in the other, eyes up, a dazzling flirty smile
 - `unarmed` (Human pit monk): a high side kick held across the panel, balanced on one bare foot, the kicking leg out at head height, one knuckle-dustered fist chambered at his hip, a cocky taunting grin at the viewer
 - `beast-form` (Human beastblood brawler): two-in-one, back to back: he stands front and center on wide-planted feet with his huge arms crossed over his chest in a cool-guy pose, a cocky grin at the viewer; behind him, back to back with him, his horned wolf-beast form stands facing the other way, its arms crossed too, glancing over its shoulder, a little taller, its horns inside the panel
-- `unorthodox-melee` (Human anchor bosun): bare feet apart, one arm hooked over the stock of the iron anchor planted upright beside him, its chain looped round his forearm, the other fist raised mid-shanty, a huge open-mouthed laugh at the viewer
+- `unorthodox-melee` (Human anchor bosun): bare feet planted wide, the heavy iron anchor hoisted overhead in both hands like a strongman's stone, its chain swinging down his back, his round belly out, bellowing a shanty in a huge open-mouthed laugh at the viewer
 - `bow` (Human longbow ranger): low on the balls of his feet in a crouch, the tall yew longbow upright in one hand beside him, two fingers of the other hand raised to his lips for silence, a quiet focused stare at the viewer
 - `crossbow` (Human ship's marine): feet braced wide as if on a rolling deck, the heavy steel arbalest raised and aimed across the panel to the side, his cheek on the stock, his eyes turned to the viewer in a hard level stare
 - `throwing` (Human knife thrower): a throw's follow-through with one foot crossed behind the other, one throwing knife spinning away to the side, another held up between two fingers beside his narrowed eye, a showy smirk at the viewer
@@ -29,13 +29,13 @@
 - `faith` (Human pilgrim knight): striding across the panel, the gilt reliquary held out at arm's length on its chain and shining with holy light, the heavy flanged mace low in the other hand, a calm devout gaze at the viewer, lips moving in prayer
 - `draconic` (Human dragon-blood prince): one boot forward, the longsword held low to the side, the mantle thrown back, the green dragon spirit tearing out of his chest and coiling round him, a cool look down his nose at the viewer
 - `animal-companion` (Human houndmaster): stepping forward across the panel, blowing the brass hunting horn held at his lips, the big brown war-hound in its moss-green studded collar bounding ahead beside him, his eyes on the viewer
-- `unorthodox-spirit` (Human bone-casting gravedigger): leaning on the grave spade planted upright beside him, ankles crossed, his other hand tossing a fistful of knucklebones into the air, pale ghost hands rising from the ground where they land, a deadpan half-frown at the viewer
+- `unorthodox-spirit` (Human bone-casting gravedigger): one muddy boot stamped on the grave spade's blade to drive it in, his other hand flinging a fistful of knucklebones out to the side, pale ghost hands rising where they land, a deadpan half-frown at the viewer
 - `nature` (Human grove hermit): arms thrown wide in welcome on bare feet planted apart, the gnarled oak staff in one hand sprouting leaves and honey-gold blossoms that blow round him, a big carefree sunny smile at the viewer
 - `athletics` (Human logger): mid caber toss, legs braced wide, the long peeled pine caber held upright before him with both hands cupped under its base, its top running past the panel's edge, his bare chest gleaming, a sweaty confident grin at the viewer
 - `mining` (Human mine foreman): holding the hanging lantern up at head height to peer at the viewer, feet apart, the heavy pickaxe hanging head-down from his other hand, an easy warm grin under the moustache
 - `cooking` (Human army cook): standing square with his feet apart, scraping the heavy cleaver along the handle of the long iron ladle like a whetstone, sparks flicking off, a flat deadpan scowl at the viewer
 - `crafting` (Human artificer): kneeling on one knee beside the half-built brass siege-engine model, one hand on its lever as it lobs a tiny iron ball across the panel, the engineer's hammer in his other fist, a cocky grin at the viewer
-- `tailoring` (Human couturier): standing with one hand on his hip, the long tailor's shears pointed straight at the viewer in the other, the tape measure fluttering from his wrist, the open tailcoat swinging, a catty appraising look down his nose
+- `tailoring` (Human couturier): standing with one hand on his hip, the long tailor's shears held up to the side at shoulder height and snipping the air, the tape measure fluttering from his wrist, the open tailcoat swinging, a catty appraising look at the viewer down his nose
 - `survival` (Human woodsman): striding across the panel with the bedroll on his back, the hatchet held low in one hand, jerking his other thumb back the way he came, a terse wary squint at the viewer
 - `artistry` (Human troupe master): feet planted apart, one arm flung wide presenting the show, the ringmaster's whip cracking in a big spiral round him from the other hand, the coat tails flaring, the plumed hat tilted, a huge booming grin at the viewer
 - `negotiation` (Human matchmaker): standing with one foot forward, the gold-cornered ledger held open toward the viewer in one hand, a fingertip of the other tapping one name on the page, the hanging sleeves falling, a smooth predatory smile
@@ -68,32 +68,32 @@
 - `frost-magic` (Human ice jarl): a heavy stance with his feet apart, the rune staff planted upright beside his right boot, frost curling off his left gauntlet at chest height, a cold glare to the right
 - `lightning-magic` (Human storm-caller): bouncing on the balls of his feet, feet apart, the copper-banded staff gripped upright in both hands before him, little sparks crackling up its length, a beaming grin to the right
 - `dark-magic` (Human shadow prince): standing tall with his feet apart, black shadow tendrils coiling from his ringed left hand at waist height, his right hand tucked behind his back, a cruel smirk to the right
-- `elemental-magic` (Human four-winds magus): feet apart, the quarterstaff held upright at his right side, fire, ice, stone and lightning swirling round its head, the left fist clenched, an eager grin to the right
+- `elemental-magic` (Human four-winds magus): leaning forward impatiently on his front foot, the quarterstaff angled ahead in his right hand, the four elements swirling round its head, the left fist clenched, an eager grin right
 - `blood-magic` (Human blood rake): feet apart, weight on one hip, the slim silver knife held low in his right hand, a ribbon of blood curling up from his cut left palm at chest height, a hungry smirk to the right
 - `unorthodox-magic` (Human tattoo warlock): feet apart, loose fists raised at chest height, black ink serpents coiling round his tattooed forearms, a cocky grin to the right
 - `fae` (Human changeling courtier): standing with his feet together, the hawthorn wand held up beside his cheek in one hand, silver moths drifting round him, the other hand behind his back, a dreamy smile to the right
-- `holy` (Human temple healer): feet apart, the white kite shield held forward on his left arm at chest height, the gold mace hanging head-down from his right hand, a soft smile to the right
+- `holy` (Human temple healer): braced with his left foot forward and his weight low, the white kite shield forward on his left arm at chest height, the gold mace head-down in his right hand, a soft smile right
 - `spirit-nature` (Human raven-spirit shaman): feet apart, the raven-skull staff upright in his right hand, one crow-sized ghostly spirit raven perched at his shoulder and the other on his left forearm, a fierce grin to the right
 - `faith` (Human pilgrim knight): feet apart, the gilt reliquary held up at chest height in his left hand on its chain, the flanged mace hanging head-down from his right hand, lips moving in prayer, facing right
 - `draconic` (Human dragon-blood prince): feet apart, the longsword held low at his right side with the point angled down ahead, the hound-sized green dragon spirit coiled round his sword arm, a cool look to the right
 - `animal-companion` (Human houndmaster): feet apart, facing right, the waist-high brown war-hound sitting at his right boot facing right, his left hand resting on its head, the coiled leash in his right hand, a steady look
-- `unorthodox-spirit` (Human bone-casting gravedigger): feet apart, the grave spade held upright in his right hand with its blade on the ground by his boot, knucklebones rattling in his left fist, a deadpan look to the right
+- `unorthodox-spirit` (Human bone-casting gravedigger): slumped on the grave spade planted blade-down by his right boot, ankles crossed, his right hand on its grip, knucklebones rattling in his left fist, a deadpan look right
 - `nature` (Human grove hermit): bare feet apart, the gnarled oak staff planted upright beside his right foot, his other hand raised in a cheery wave at shoulder height, a sunny smile to the right
 - `athletics` (Human logger): feet apart, the peeled pine caber standing upright beside him, a head taller than he is, one arm hugging it to his side, a sunny grin to the right
 - `mining` (Human mine foreman): feet apart, the heavy pickaxe held angled across his body in both hands with its head low by his left boot, the lantern hanging at his belt, a warm grin to the right
-- `cooking` (Human army cook): feet apart, the heavy cleaver held low in his right hand, the long iron ladle in his left tapping against his thigh, a deadpan scowl to the right
-- `crafting` (Human artificer): feet apart, the heavy engineer's hammer held head-down at his right side, the small brass siege-engine model tucked under his left arm, a cocky grin to the right
+- `cooking` (Human army cook): slouched on one leg with his belly out, the heavy cleaver held low in his right hand, the long iron ladle tapping his thigh in his left, a deadpan scowl to the right
+- `crafting` (Human artificer): rocking on his heels, chest out, the engineer's hammer twirled by the handle at his right hip, the brass siege-engine model under his left arm, a cocky grin to the right
 - `tailoring` (Human couturier): feet together, weight on one hip, the long shears held closed and point-down in his right hand like a dagger, the left hand on his hip, the pincushion on his wrist, a catty look to the right
-- `survival` (Human woodsman): feet apart, the hatchet held loose at his right side, his left thumb hooked in the bedroll strap across his chest, a wary squint to the right
-- `artistry` (Human troupe master): feet apart, chest out, the ringmaster's whip coiled in his right hand, his left fist on his hip, a booming grin to the right
+- `survival` (Human woodsman): a loose ready crouch, knees bent, on the balls of his feet, the hatchet held low and forward in his right hand, the left thumb in his bedroll strap, a wary squint to the right
+- `artistry` (Human troupe master): a ringmaster's stance, one boot forward, chest out, the whip coiled in his right hand at his hip, the left hand flung open at shoulder height to the crowd, a booming grin right
 - `negotiation` (Human matchmaker): standing with his feet together, the gold-cornered ledger tucked under his left arm, his hands folded at his waist, a smooth smile to the right
 - `leadership` (Human general): feet apart, the banner pole held angled forward in his right fist with its steel tip leaning ahead, the rolled map tucked under his left arm, a jovial grin to the right
-- `intimidation` (Human chain bruiser): feet apart, the heavy iron chain hanging from his right fist to the ground by his boot, the brass-knuckled left fist loose at his side, a calm stare to the right
+- `intimidation` (Human chain bruiser): very still with his heels together, shoulders relaxed, the iron chain hanging from his right fist to the ground by his boot, the brass-knuckled left hand open, a calm stare right
 - `lore` (Human giant archivist): feet apart, the huge iron-bound tome hugged to his chest in both arms, its chain hanging, a shy glance to the right
-- `smithing` (Human blacksmith): feet apart, the forge hammer hanging at his right side, the tongs in his left hand gripping the glowing ember-orange bar, a proud grin to the right
+- `smithing` (Human blacksmith): feet planted wide, chest out mid-song, the forge hammer held head-up at his right hip, the tongs out in his left hand with the glowing bar, bellowing proudly to the right
 - `roguery` (Human gentleman thief): feet apart, the silver-hilted dagger held forward at his hip in a plain fencing grip, the other hand tucked behind his back, a suave smile to the right
 - `animal-handling` (Human stable hand): feet apart in an over-earnest guard, the notched arming sword held out upright before him in both hands, the rope halter coiled at his belt, an eager frown to the right
-- `doctor` (Human field surgeon): feet apart, the scalpel tucked in the satchel strap across his chest, one bandage roll in one hand, the other hand fussing at his linen cap, a worried look to the right
+- `doctor` (Human field surgeon): a fussing half-step forward, shoulders hunched, a bandage roll held out at chest height in his right hand, the left hand fussing at his linen cap, the scalpel in his strap, worried
 - `alchemy` (Human reckless alchemist): feet apart, a glowing green potion flask in his right hand and the smoking brass flask held up sloshing in his left at chest height, a gleeful grin to the right
 
 ## windup
@@ -196,23 +196,23 @@
 
 - `two-handed-heavy` (Human maul giant): feet planted wide, the iron maul gripped upright in front of him in both fists, its head beside his face, the brows lowered in a sad, heavy glare to the right
 - `two-handed-graceful` (Human zweihander master): a cool side stance with his feet a stride apart, the zweihander held in both hands at his hip with its flame point angled up toward the right at throat height, the parrying hooks gleaming, utterly still
-- `polearm` (Human landsknecht halberdier): feet planted wide, the halberd gripped upright before him in both hands, its axe blade beside his face, the short sword at his hip, the grin gone, bloodshot eyes narrowed to the right
+- `polearm` (Human landsknecht halberdier): feet apart, spitting in one palm and gripping the halberd again, its butt by his boot, the short sword at his hip, the grin gone, bloodshot eyes narrowed right
 - `weapon-and-shield` (Human knight): knees bent, his right hand on the grip of the sheathed longsword at his hip, pushing it a hand's width out with his thumb, the lion shield on his left arm before his chest, eyes narrowed to the right
 - `dual-wield` (Human twin-axe turncoat): crouched low on one knee, both bearded axes held low and wide at his sides, the smirk gone, eyes cold and level to the right
 - `single-weapon` (Human rapier duelist): standing side-on, his free hand flicking the short cape back with a snap, the rapier held low and still at his side, the smile gone, cold dark eyes to the right
-- `unarmed` (Human pit monk): a deep horse stance with his bare feet wide, both knuckle-dustered fists pressed together before his chest, the grin gone, a hard stare to the right
+- `unarmed` (Human pit monk): bare feet apart, one foot stamped down into a temple stance, both knuckle-dustered fists coming up into a high guard, the cocky grin gone, eyes cold to the right
 - `beast-form` (Human beastblood brawler): feet planted wide, rolling his huge shoulders, claws starting to push from his fingertips, eyes burning gold, a dark grin to the right
 - `unorthodox-melee` (Human anchor bosun): bare feet planted wide, the anchor's chain wound round one fist, the iron anchor hanging short by his knee ready to swing, the laugh gone, a hard squint to the right
-- `bow` (Human longbow ranger): feet apart, an arrow nocked and the longbow held upright at his waist with the string half-drawn, a hard, still stare to the right
+- `bow` (Human longbow ranger): kneeling on one knee, the longbow upright in one hand, three arrows stuck point-down in the ground by his knee ready to snatch, a quiet hard stare to the right
 - `crossbow` (Human ship's marine): standing side-on with his feet apart, the arbalest raised to his cheek and sighted close in to the right, a bead of seasick sweat on his temple, utterly still
 - `throwing` (Human knife thrower): feet apart, side-on to the right, three throwing knives fanned between the fingers of one hand at chest height, the other hand on the knife bandolier, one eye narrowed
 - `firearm` (Human deserter musketeer): feet planted, the musket's bayonet lowered toward the right at a slant, held low in both hands, the lazy smirk gone, eyes narrowed
-- `unorthodox-ranged` (Human bolas hunter): feet planted wide, the bolas cords pulled taut between his two fists at chest height, the weights hanging, a cold glare to the right
+- `unorthodox-ranged` (Human bolas hunter): side-on with his feet apart, one bolas weight cupped in his raised palm at head height, its cords hanging, the rest coiled at his belt, a cold sideways sneer
 - `fire-magic` (Human pyromancer): feet planted, the ember staff planted upright beside him, the smug look gone cold, his free hand snapping its fingers to wake a crackling flame at his fingertip, amber eyes narrowed to the right
 - `frost-magic` (Human ice jarl): feet planted wide, the rune staff upright beside him in one gauntlet, the other gauntlet crushing a chunk of ice to glittering powder at chest height, an icy glare to the right
 - `lightning-magic` (Human storm-caller): feet planted wide, the copper-banded staff slung across his back, both fists pressed knuckle to knuckle at his chest with lightning arcing between them, the grin gone, a fierce stare to the right
 - `dark-magic` (Human shadow prince): feet planted, the shadow tendrils rearing up round him to head height like snakes, the ringed hand raised before his face, a cold half-lidded stare to the right
-- `elemental-magic` (Human four-winds magus): feet planted wide, the quarterstaff gripped upright before him in both hands, the four elements locked in a tight spinning ring round its head, a fierce glare to the right
+- `elemental-magic` (Human four-winds magus): feet planted wide, the quarterstaff upright beside him in one fist, the other fist raised before his face wreathed in all four elements, a fierce glare past it
 - `blood-magic` (Human blood rake): feet planted, drawing the slim silver knife slowly across his own palm at chest height, blood welling up off it into one floating crimson blade, the smirk gone, a hungry stare to the right
 - `unorthodox-magic` (Human tattoo warlock): feet planted wide, a black ink serpent coiled round his raised fist like a gauntlet, its head reared beside his knuckles, a dangerous stare to the right
 - `fae` (Human changeling courtier): feet apart, both hands folded on the hawthorn wand held upright before his chest, silver moths settling on his coat, violet eyes cold and narrowed to the right above a thin smile
@@ -221,15 +221,15 @@
 - `faith` (Human pilgrim knight): kneeling on one knee, the flanged mace planted head-down before him in both hands, the reliquary at his chest, prayer beads swinging from his wrist, eyes hard to the right, praying
 - `draconic` (Human dragon-blood prince): feet planted, the longsword held low and angled behind him, his free hand pressed to the dragon tattoo glowing on his chest, the spirit's head rising beside his face, a cold glare right
 - `animal-companion` (Human houndmaster): feet planted, one hand gripping the war-hound's studded collar as its hackles rise and its teeth bare, both staring hard to the right
-- `unorthodox-spirit` (Human bone-casting gravedigger): feet planted, the grave spade gripped upright before him, the knucklebones clenched in his fist, pale ghost hands clawing up round his boots, a hard stare to the right
-- `nature` (Human grove hermit): bare feet planted wide, the oak staff gripped upright before him, thick roots coiling up round his feet and calves, the sunny smile gone, a sad stern frown
+- `unorthodox-spirit` (Human bone-casting gravedigger): knees bent, the grave spade held low in both hands, its blade angled forward to the right like a load of earth about to fly, a hard deadpan stare
+- `nature` (Human grove hermit): bare feet planted wide, the oak staff in one hand, its leaves curling brown, his other big hand slowly closing into a fist, the sunny smile gone, a sad stern frown
 - `athletics` (Human logger): feet planted wide, the pine caber hugged upright against his chest in both arms, knees bent and braced, the grin gone, a focused stare to the right
 - `mining` (Human mine foreman): feet planted wide, one big hand raised flat at chest height to the right in a firm stop, the heavy pickaxe gripped head-down at his side in the other, a stern fatherly frown
 - `cooking` (Human army cook): feet planted, the heavy cleaver raised by his cheek, the iron ladle held out before him like a shield, a hard flat stare to the right
 - `crafting` (Human artificer): feet planted, the hammer cocked back by his shoulder, the brass siege-engine model set by his boot and aimed right, one eye squinting along it
-- `tailoring` (Human couturier): feet apart, side-on, the long shears snapping open beside his cheek, the tape measure pulled taut in his other hand, a cold appraising stare to the right
+- `tailoring` (Human couturier): side-on with his feet apart, the tape measure held out at arm's length to measure the foe, one eye shut, the long shears in his other hand, a catty sneer
 - `survival` (Human woodsman): standing side-on with his feet apart, the hatchet cocked beside his ear ready to throw, the other hand raised flat in a silent 'wait', a hard squint to the right
-- `artistry` (Human troupe master): feet planted wide, the whip pulled taut between his two fists at chest height, the grin gone, a hard stare to the right under the hat brim
+- `artistry` (Human troupe master): feet planted wide, the whip's lash cracked down beside his boot, the other fist on his hip, the booming grin gone, a hard stare to the right under the hat brim
 - `negotiation` (Human matchmaker): feet apart, the ledger snapped shut in one hand, the stiletto slid into the other palm and held low, the smile gone flat, hooded eyes to the right
 - `leadership` (Human general): feet apart, the banner planted upright in one fist, the rolled map crushed in his other fist at his side, the jovial grin gone, jaw set, a hard stare to the right
 - `intimidation` (Human chain bruiser): feet planted wide, the iron chain wrapped taut between his two fists at chest height, a calm, cold stare to the right
@@ -238,7 +238,7 @@
 - `roguery` (Human gentleman thief): feet apart, the silver-hilted dagger held upright before his face, a lockpick between his teeth, amber eyes narrowed past the blade to the right
 - `animal-handling` (Human stable hand): feet planted, the rope halter wound round one fist, the notched sword held point-down at his side, a fierce over-earnest frown to the right
 - `doctor` (Human field surgeon): feet planted, the scalpel pointed to the right at chest height, the satchel open at his hip, the calm smile gone, a stern focused frown
-- `alchemy` (Human reckless alchemist): feet planted, the smoking brass flask held up at head height, its glow lighting his face from below, the eyes narrowed in mad focus, the grin gone
+- `alchemy` (Human reckless alchemist): feet planted wide, a glowing green flask cocked back by his ear ready to throw, the smoking brass flask hooked in his harness, the grin gone, eyes narrowed in mad focus
 
 ## victory
 
@@ -251,7 +251,7 @@
 - `unarmed` (Human pit monk): standing with his bare feet apart, wiping his thumb across his nose, the other knuckle-dustered fist on his hip, a cocky grin to the right
 - `beast-form` (Human beastblood brawler): standing tall on planted feet, still half-changed with the curled horns and gold eyes showing, both arms flexed at head height, a cocky grin
 - `unorthodox-melee` (Human anchor bosun): up on one bare foot in a sailor's hornpipe kick, arms folded across his chest, the iron anchor standing upright beside him, roaring with laughter
-- `bow` (Human longbow ranger): standing with his feet apart, the longbow lowered upright at his side, the other hand resting on the quiver strap, a small quiet nod to the right
+- `bow` (Human longbow ranger): side-on with his feet apart, the longbow upright in his left hand, drawing one arrow from the quiver and smoothing its fletching with his thumb, a quiet small smile
 - `crossbow` (Human ship's marine): heels together on the spot, a crisp salute with his free hand, the arbalest at order arms beside his buckled shoe, his face slowly turning green
 - `throwing` (Human knife thrower): standing with one foot crossed behind the other, a playing card flicked out to the right from between two fingers, a throwing knife in the other hand, a wink
 - `firearm` (Human deserter musketeer): standing with his ankles crossed, leaning his weight on the musket planted upright beside him, a huge lazy yawn, the other hand patting his mouth
@@ -260,27 +260,27 @@
 - `frost-magic` (Human ice jarl): standing with his feet apart, the rune staff tucked under one arm, dusting frost off his gauntlets, nose in the air, pretending not to care
 - `lightning-magic` (Human storm-caller): standing with his feet apart, the staff in one hand, the other fist pumped up to shoulder height with a pop of lightning, whooping
 - `dark-magic` (Human shadow prince): standing with his feet apart, a slow cruel clap of his hands at chest height, the shadow tendrils swaying behind him, eyes half-lidded
-- `elemental-magic` (Human four-winds magus): standing with his feet apart, the quarterstaff planted upright in one hand, the other fist clenched at his chest, whooping, all four stones flaring bright
-- `blood-magic` (Human blood rake): standing with his ankles crossed, the silver knife twirling in one hand, kissing his cut palm and blowing the kiss to the right, a wink
+- `elemental-magic` (Human four-winds magus): feet planted wide, the quarterstaff upright in one fist, all four stones flaring, slapping his own chest with the other hand and laughing loud, a fierce eager grin
+- `blood-magic` (Human blood rake): feet apart, weight on one hip, the silver knife walking across his knuckles at chest height, the other hand smoothing back his hair, a slow hungry smirk
 - `unorthodox-magic` (Human tattoo warlock): standing with his feet apart, cracking his knuckles at chest height as the ink serpents slide back into his skin, a cocky grin
-- `fae` (Human changeling courtier): feet together, a sweeping courtier's bow toward the right, one hand at his chest, the hawthorn wand held low to the side, silver moths swirling off his coat tails, eyes up and sly
-- `holy` (Human temple healer): standing with his feet together, the mace hanging at his hip, the kite shield on his arm, a humble small bow with his free hand on his chest
+- `fae` (Human changeling courtier): standing with his feet together, conducting the silver moths into a slow spiral with the hawthorn wand at chest height like a baton, eyes half-closed, a dreamy knowing smile
+- `holy` (Human temple healer): feet apart, the kite shield on his arm, the gold mace at his hip, his free hand held out elbow-bent at chest height offering an arm-wrestle, a soft kind smile
 - `spirit-nature` (Human raven-spirit shaman): feet wide, the raven-skull staff planted beside him, one fist thumping his bare chest, both spirit ravens wheeling round him at head height, a proud roaring grin
 - `faith` (Human pilgrim knight): standing with his feet together, tracing a saltire in the air with the gilt reliquary at chest height, the mace hanging at his side, solemn
 - `draconic` (Human dragon-blood prince): standing with his feet together, the longsword planted point-down beside him, the green dragon spirit curled round his arm, chin raised, looking down his nose to the right
 - `animal-companion` (Human houndmaster): standing with his feet apart, tossing a treat to the war-hound sitting up at his boots as it snaps it from the air, an earnest proud smile
-- `unorthodox-spirit` (Human bone-casting gravedigger): standing with his ankles crossed, leaning on the planted grave spade, rattling the knucklebones in one fist, a flat 'told you' look to the right
-- `nature` (Human grove hermit): a little hop on bare feet with both knees tucked, the oak staff in one hand with honey-gold blossoms bursting along it, the other fist pumped at chest height, a big carefree laugh
+- `unorthodox-spirit` (Human bone-casting gravedigger): feet apart, the grave spade upright at his side, patting a pale ghost hand that pokes up out of the ground by his boot like a dog's head, a tired deadpan half-frown
+- `nature` (Human grove hermit): bare feet apart, shaking the oak staff so honey-gold blossoms rain down all round him, his other palm open to catch them, laughing with his eyes squeezed shut
 - `athletics` (Human logger): standing with his feet apart, hugging the upright pine caber with both arms, his cheek pressed against it, a huge dimpled grin
-- `mining` (Human mine foreman): standing with his feet apart, the pickaxe planted head-down beside him, a big warm thumbs-up to the right, the lantern swinging at his belt
+- `mining` (Human mine foreman): standing with his feet apart, the heavy pickaxe planted head-down by his boot, ruffling his own sweaty hair with one big hand, a warm easy grin, the lantern swinging at his belt
 - `cooking` (Human army cook): standing with his feet apart, the cleaver and the ladle tucked in his apron string, holding up six fingers to the right: he rates the fight a six
 - `crafting` (Human artificer): standing with his feet apart, the brass siege-engine model tucked under one arm, flipping the hammer at chest height and catching it, a cocky grin
 - `tailoring` (Human couturier): standing with his feet together, the shears held closed in one hand, flicking a speck of lint off his lapel with the other, a sniff to the right
-- `survival` (Human woodsman): standing with his feet apart, tucking the hatchet into the bedroll strap, one terse nod to the right
+- `survival` (Human woodsman): feet apart, pointing the way to the right with the hatchet, his other thumb hooked in the bedroll strap, a wry 'this way, probably', a terse smirk
 - `artistry` (Human troupe master): standing with his feet apart, both arms flung wide at shoulder height in a grand 'ta-da', the whip in one hand, a huge booming laugh
 - `negotiation` (Human matchmaker): standing with his feet together, the ledger tucked under one arm, rubbing his hands together slowly, a satisfied smile to the right
 - `leadership` (Human general): standing with his feet wide, the banner planted upright beside him, both fists on his hips, his head thrown back in a roaring laugh
-- `intimidation` (Human chain bruiser): standing with his feet apart, the iron chain looped round one forearm, a small polite bow with one hand on his chest, a calm quiet look
+- `intimidation` (Human chain bruiser): standing with his feet apart, unwinding the iron chain from his fist and letting it slide coil by coil to the ground by his boots, a calm, quiet sigh
 - `lore` (Human giant archivist): standing with his feet together, hugging the iron-bound tome to his chest, a bashful smile, his cheeks pink
 - `smithing` (Human blacksmith): standing with his feet apart, the forge hammer pressed to his chest, the tongs held out, belting one long high note, eyes closed
 - `roguery` (Human gentleman thief): one foot drawn back in a deep courtly bow, one arm swept out wide, the dagger sheathed at his hip, the cape flaring
@@ -302,13 +302,13 @@
 - `bow` (Human longbow ranger): sitting with one knee up, the longbow leaning upright against him, whittling one wooden spoon with a small knife, curls of shavings by his boots
 - `crossbow` (Human ship's marine): sitting on the ground with his legs folded, the arbalest standing upright beside him, holding one tiny ship in a bottle up to his eye, admiring it
 - `throwing` (Human knife thrower): standing with his feet apart, the knife bandolier across his chest, riffling one deck of cards from hand to hand in an arc at chest height, a sly grin
-- `firearm` (Human deserter musketeer): standing with his ankles crossed, the musket leaning upright against his hip, puffing one short clay pipe, a smoke ring drifting up, the tricorne tipped low
+- `firearm` (Human deserter musketeer): sitting with his legs stretched out and crossed at the ankle, the musket leaning upright beside him, one blade of grass pinched between his thumbs at his lips, blowing a squawking whistle through it, a lazy grin
 - `unorthodox-ranged` (Human bolas hunter): squatting on his heels, the bolas coiled on his belt, drawing one small house in the dirt with a stick, a wistful look
 - `fire-magic` (Human pyromancer): standing with his ankles crossed, the ember staff leaning upright against his hip, lighting one thin cigar with a snap of his fingers, one eyebrow raised
 - `frost-magic` (Human ice jarl): standing with his feet apart, the rune staff leaning upright against him, one tiny grey kitten peeking out of his fur mantle as he slips it a scrap of meat, scowling the other way
 - `lightning-magic` (Human storm-caller): standing with his feet apart, the staff leaning upright against his hip, ringing one small brass hand bell beside his ear, whooping happily
 - `dark-magic` (Human shadow prince): standing with his weight on one hip, a shadow tendril curling round his wrist, sniffing one black rose as a thorn pricks his finger, a pleased smirk
-- `elemental-magic` (Human four-winds magus): standing with his feet apart, the quarterstaff leaning upright against his hip, trying to juggle four small orbs of fire, ice, stone and lightning, one slipping, frowning hard
+- `elemental-magic` (Human four-winds magus): standing with his feet apart, the quarterstaff leaning upright against his hip, shaking his fist at one tiny stubborn storm cloud floating at eye level that won't rain, yelling at it
 - `blood-magic` (Human blood rake): sitting with one knee up, the silver knife tucked in his belt, writing in one little black book with a quill, a smug smirk
 - `unorthodox-magic` (Human tattoo warlock): sitting with one knee up, letting one small ink serpent coil round his fingers like a pet, a crooked, fond smile
 - `fae` (Human changeling courtier): sitting on the ground with one knee up, balancing the hawthorn wand upright on one fingertip, his eyes on its tip, a few silver moths circling it, an amused smile
@@ -331,14 +331,14 @@
 - `intimidation` (Human chain bruiser): kneeling on one knee, the iron chain coiled beside him, trimming one red rose with tiny clippers, a gentle smile
 - `lore` (Human giant archivist): sitting on his heels, the iron-bound tome beside him, his nose buried in one small old book, sniffing its pages, eyes closed in bliss
 - `smithing` (Human blacksmith): standing with his feet apart, the forge hammer and the tongs leaning against his leg, one hand on his chest, singing with his eyes closed
-- `roguery` (Human gentleman thief): standing with his weight on one hip, the dagger sheathed at his hip, reading one love letter with a hand on his heart, touched
+- `roguery` (Human gentleman thief): standing with one foot forward, the dagger sheathed at his hip, sweeping one hand out at chest height in a deep practised courtly bow to the right, a suave smile
 - `animal-handling` (Human stable hand): sitting cross-legged on the ground, the notched sword leaning upright against his shoulder, reading one storybook of knights with starry eyes
 - `doctor` (Human field surgeon): sitting on his heels, the satchel beside him with the scalpel in its strap, sorting one tin of sweets into little piles for his patients, a fussing smile
 - `alchemy` (Human reckless alchemist): standing with his feet apart, a flask hooked in his harness, holding up one fizzing sparkler stick, delighted as the sparks spit
 
 ## rest
 
-- `two-handed-heavy` (Human maul giant): crouched in a deep squat with his knees wide, the iron maul standing head-down against his knee, holding one thick slice of buttered bread in both big hands (A: a big careful bite; B: chewing slowly, eyes closed, content)
+- `two-handed-heavy` (Human maul giant): sitting on the ground with his legs out, the iron maul standing head-down beside his knee, dabbing ointment onto his skinned knuckles (A: a careful dab, wincing; B: blowing on the knuckles, a sheepish smile)
 - `two-handed-graceful` (Human zweihander master): sitting cross-legged on the ground, the zweihander standing upright against his shoulder, his hands resting on his knees, eyes closed in slow, even breathing (A: a slow breath in, the chest rising; B: a slow breath out, the shoulders settling)
 - `polearm` (Human landsknecht halberdier): lying curled on his side with his knees drawn up, one forearm over his eyes, groaning, the halberd laid behind him, the short sword at his hip (A: a long groan, the forearm pressed over his eyes; B: the forearm lifted, wincing at the light)
 - `weapon-and-shield` (Human knight): kneeling on his heels, the longsword sheathed at his hip and the lion shield laid face-up before his knees, hands on his thighs, head bowed in a quiet prayer (A: eyes closed, lips moving; B: head raised, the faintest smile)
@@ -349,38 +349,38 @@
 - `unorthodox-melee` (Human anchor bosun): sitting with his legs stretched out and crossed at the ankle, leaning back against the iron anchor standing upright behind him, holding one tin cup of rum (A: a long swig; B: the cup lowered, smacking his lips with a happy sigh)
 - `bow` (Human longbow ranger): sitting cross-legged on the ground, the longbow standing upright beside him, eating wild blackberries from one cupped palm (A: a berry popped into his mouth; B: chewing, a faint purple-stained smile)
 - `crossbow` (Human ship's marine): sitting hunched on the ground with his knees drawn up, the arbalest leaning upright against him, sucking on one piece of ginger root, looking green (A: eyes shut, sucking the ginger, queasy; B: a gauntlet pressed to his belly, a slow steadying breath)
-- `throwing` (Human knife thrower): sitting with one knee up and his arms folded, the knife bandolier across his chest, the flat hat tipped down over his eyes (A: napping, the hat over his eyes; B: one finger lifting the brim, a sly eye)
+- `throwing` (Human knife thrower): sitting with one knee up, the knife bandolier across his chest, rolling his throwing wrist slowly round, eyes closed (A: the wrist rolled, eyes closed; B: a cocky flick of the fingers, a grin)
 - `firearm` (Human deserter musketeer): sitting with his knees drawn up and his back to the musket planted upright beside him, the tricorne tipped down over his eyes, napping (A: asleep, the chest rising slowly; B: one eye peeking out from under the hat brim)
 - `unorthodox-ranged` (Human bolas hunter): sitting with one knee up, the bolas coiled on his belt, gnawing one roast lamb shank (A: tearing off a bite; B: chewing, staring off, sour)
-- `fire-magic` (Human pyromancer): standing with his ankles crossed, leaning on the ember staff planted upright beside him, his cheek propped on his hand, dozing (A: dozing, eyes closed; B: one eye cracked, checking whether anyone is watching)
+- `fire-magic` (Human pyromancer): sitting with his legs crossed at the knee, the ember staff standing upright beside him, his chin propped on one beringed hand, too lazy to move (A: eyes closed, a bored sigh; B: one eye cracked, checking whether anyone is watching)
 - `frost-magic` (Human ice jarl): kneeling upright on his heels, back stiff, eating from one steaming bowl of porridge with a spoon, the rune staff standing upright against his shoulder (A: a spoonful blown on, steam fogging; B: eating, the scowl melting into contentment)
 - `lightning-magic` (Human storm-caller): sitting upright with his legs crossed, the staff standing upright against his shoulder, dozing with his mouth open, little sparks popping from his snores (A: a big snore, a spark popping; B: the head nodding forward, mumbling)
-- `dark-magic` (Human shadow prince): sitting on the ground with his legs folded to one side, a shadow tendril coiled behind him like a cushion, eating one sugared plum (A: a dainty bite; B: chewing, the eyes half-lidded)
-- `elemental-magic` (Human four-winds magus): sitting cross-legged on the ground, the quarterstaff standing upright against his shoulder, eating one crisp cucumber (A: a loud crunchy bite; B: chewing, a cooling sigh)
+- `dark-magic` (Human shadow prince): sitting on the ground with his legs folded to one side, reclining into a shadow tendril coiled behind him like a cushion, a second tendril fanning him (A: eyes closed, imperious; B: a lazy flick of the fingers at the tendril, a cruel smile)
+- `elemental-magic` (Human four-winds magus): standing with his feet apart, the quarterstaff planted upright beside him, arms folded, tapping one boot, impatient to fight again (A: boot tapping, a huff; B: a big impatient sigh, eyes rolled)
 - `blood-magic` (Human blood rake): sitting on the ground with his legs crossed, the silver knife tucked in his belt, sipping red wine from the silver chalice (A: a slow sip, the eyes half-lidded; B: the chalice lowered, a wine-red smirk)
-- `unorthodox-magic` (Human tattoo warlock): sitting with his knees drawn up, chewing one heel of black bread (A: a tough bite; B: chewing, rubbing the broken manacle with his thumb)
+- `unorthodox-magic` (Human tattoo warlock): sitting with his knees drawn up, the ink serpents curled sleepily round his forearms, rubbing the broken manacle on his wrist with his thumb (A: thumb on the manacle, a dark look; B: a wry, tired smile)
 - `fae` (Human changeling courtier): sitting on the ground with his legs folded to one side, the hawthorn wand in his lap, nibbling one sugared rose petal (A: a dainty nibble; B: eyes closed, savouring it)
 - `holy` (Human temple healer): sitting on the kite shield laid flat on the ground, knees apart and boots planted, the mace beside his boot, kneading one huge forearm with the other hand (A: kneading the forearm, a soft sigh; B: flexing the fingers open, a gentle smile)
 - `spirit-nature` (Human raven-spirit shaman): sitting cross-legged on the ground, the raven-skull staff standing upright against his shoulder, a spirit raven by each knee, eating one smoked fish (A: a big bite; B: tossing a scrap to one raven, grinning)
 - `faith` (Human pilgrim knight): sitting cross-legged on the ground, the mace laid beside him, the reliquary hanging at his chest, holding one crust of plain bread (A: tracing a saltire over the bread; B: a slow bite, eyes closed)
-- `draconic` (Human dragon-blood prince): sitting sideways with his legs folded to one side, back straight, the longsword sheathed at his side, peeling one orange with disdainful fingertips (A: a strip of peel pulled off; B: a segment eaten, the nose wrinkled)
+- `draconic` (Human dragon-blood prince): sitting sideways with his legs folded to one side, back straight, the longsword sheathed at his side, his fingertips tracing the quiet dragon tattoo on his chest (A: fingertips on the tattoo, eyes half-lidded; B: a faint glow under his fingers, a cool look)
 - `animal-companion` (Human houndmaster): sitting sprawled back against the waist-high war-hound lying beside him, knees bent and boots planted, sharing one sausage with it (A: biting one end of the sausage; B: the hound taking the other end, him smiling)
 - `unorthodox-spirit` (Human bone-casting gravedigger): standing with his feet apart, both forearms leaned on the top of the planted grave spade, dozing on his feet (A: eyes closed, a slow breath; B: the chin sunk onto his forearms, a soft snore)
 - `nature` (Human grove hermit): sitting with his knees drawn up, the oak staff leaning upright against his shoulder, holding one round honey cake in both hands (A: a big happy bite; B: chewing, honey on his beard, beaming)
-- `athletics` (Human logger): standing with one shoulder leaned on the pine caber planted upright beside him, his feet crossed at the ankle, gnawing one roast ham hock (A: a big tearing bite; B: chewing, a happy hum)
+- `athletics` (Human logger): standing with one shoulder leaned on the pine caber planted upright beside him, his feet crossed at the ankle, sunning his bare chest with his eyes closed (A: eyes closed, a wide grin; B: a big cheerful yawn)
 - `mining` (Human mine foreman): sitting on the ground with one knee up, the pickaxe leaning upright beside his boot, eating one fried egg sandwich (A: a big bite, the yolk dripping; B: chewing, patting his belly, satisfied)
 - `cooking` (Human army cook): sitting on the ground with one knee up, the cleaver beside his boot, eating from one bowl of his own stew with the iron ladle (A: a slurp from the ladle; B: a grudging nod, rating it)
-- `crafting` (Human artificer): sitting with one knee up, the hammer and the brass siege-engine model beside his boot, eating one buttered scone (A: a big crumbly bite; B: chewing, crumbs in his beard, eyeing the model)
+- `crafting` (Human artificer): sitting with one knee up, the hammer and the brass siege-engine model beside his boot, fingers laced and arms stretched forward at chest height (A: stretching, knuckles cracking; B: arms down, a cocky grin at the model)
 - `tailoring` (Human couturier): kneeling on his heels, the shears laid beside him, holding one cup of jasmine tea, his little finger raised (A: a delicate sip; B: the cup lowered, a satisfied sniff)
 - `survival` (Human woodsman): sitting with his legs stretched out and crossed at the ankle, leaning back against the bedroll on his back, arms folded, the hatchet beside him (A: eyes closed, a slow breath; B: one eye open, a wry smirk)
-- `artistry` (Human troupe master): sitting on the ground with his legs crossed, the whip coiled beside him, eating one candied apple on a stick (A: a loud crunchy bite; B: chewing, sticky-lipped, beaming)
-- `negotiation` (Human matchmaker): sitting with his legs folded to one side, the ledger in his lap, eating sugared almonds from one small silk pouch (A: an almond popped in; B: crunching, a thin smile)
+- `artistry` (Human troupe master): sitting on the ground with his legs crossed, the whip coiled beside him, leaning back on both hands, belly-laughing at his own joke (A: head back, a booming laugh; B: wiping a tear, still chuckling)
+- `negotiation` (Human matchmaker): sitting with his legs folded to one side, the ledger in his lap, eyes closed, tapping his chin with one finger, matching names in his head (A: a finger on his chin; B: a slow pleased smile)
 - `leadership` (Human general): sitting on the ground with one knee up, the banner leaning upright against his shoulder, rubbing an old wound on that knee (A: pressing the knee, wincing; B: rubbing it, a relieved grunt)
 - `intimidation` (Human chain bruiser): sitting with his legs stretched out, leaning back on both hands, the iron chain coiled beside him, his face tipped up (A: eyes closed, a slow breath; B: a quiet smile)
-- `lore` (Human giant archivist): sitting on the ground with one knee up, the iron-bound tome propped open against it, nibbling one shortbread biscuit (A: a small careful bite; B: brushing crumbs off the page)
-- `smithing` (Human blacksmith): sitting on the ground with his knees apart, the forge hammer beside his boot, eating one hunk of yellow cheese (A: a big bite; B: chewing, humming)
+- `lore` (Human giant archivist): sitting on the ground with one knee up, the iron-bound tome closed and hugged to his huge chest, eyes closed (A: a deep low hum; B: a shy smile)
+- `smithing` (Human blacksmith): sitting on the ground with his knees apart, the forge hammer beside his boot, rolling his big shoulders after the anvil (A: shoulders rolled back, a groan; B: a cocky grin, one bicep flexed)
 - `roguery` (Human gentleman thief): sitting with his legs stretched out and crossed at the ankle, leaning back on both hands, the dagger sheathed at his hip, the cape spread under him (A: eyes closed, a slow breath; B: a suave smile to the right)
-- `animal-handling` (Human stable hand): sitting with one knee up, the notched sword leaning upright against his shoulder, eating one green apple (A: a crunchy bite; B: chewing, gazing off dreamily)
+- `animal-handling` (Human stable hand): sitting with one knee up, the notched sword leaning upright against his shoulder, gazing up dreamily, mouthing a knight's oath (A: a dreamy gaze, lips moving; B: a bashful grin)
 - `doctor` (Human field surgeon): sitting with his knees drawn up, the satchel beside him with the scalpel in its strap, rubbing his tired eyes under the spectacles (A: rubbing his eyes, a long sigh; B: blinking, the spectacles pushed back up)
 - `alchemy` (Human reckless alchemist): sitting with one knee up, a flask hooked in his harness, eating one pickled egg (A: a whole bite; B: chewing, eyes watering, a thumbs-up)
 
@@ -483,40 +483,40 @@
 ## shocked
 
 - `two-handed-heavy` (Human maul giant): flustered: both big hands raised in a hasty apology, the eyebrows shot up, the eyes small and worried, a wobbly mouth, a big sweat drop on the brow
-- `two-handed-graceful` (Human zweihander master): frozen deadpan: a flat blink, the eyes gone to two small dots, a small '...' bubble beside the head, the mouth a short straight line
+- `two-handed-graceful` (Human zweihander master): frozen: one brow raised very slowly, the dry smile gone flat, the mouth opened to correct someone and stopped
 - `polearm` (Human landsknecht halberdier): cartoonish shock: the cheeks puffed out, a spray of ale bursting from his lips, the eyes bugging out round and white, a huge sweat drop
 - `weapon-and-shield` (Human knight): frozen: the calm stare cracked, one eyebrow shot up, the mouth pressed in a tight line, a single sweat drop sliding down the temple
-- `dual-wield` (Human twin-axe turncoat): caught out: a nervous toothy grin, a sweat drop sliding down, the eyes darting to the side
-- `single-weapon` (Human rapier duelist): indignant: a scandalised gasp, one hand pressed to his chest, the brows shot up, a cross-shaped vein mark on his forehead
+- `dual-wield` (Human twin-axe turncoat): frozen: the sly smirk dropped flat, the eyes narrowed and hard, a slow swallow
+- `single-weapon` (Human rapier duelist): cartoonish shock: the gallant smile frozen, both ends of the moustache drooping limp, one huge sweat drop rolling down
 - `unarmed` (Human pit monk): 'hah?!': the brows shot up and together, the mouth open mid-shout, a cross-shaped vein mark on his forehead
-- `beast-form` (Human beastblood brawler): cartoonish shock: the eyes turned to big round white circles, the jaw dropped wide, a huge sweat drop on the brow
-- `unorthodox-melee` (Human anchor bosun): cartoonish shock: tiny dot eyes, the jaw dropped long and slack, a few shock lines beside the head
-- `bow` (Human longbow ranger): frozen: the eyes wide, dead still, the lips pressed shut, a single sweat bead on the temple
+- `beast-form` (Human beastblood brawler): cartoonish shock: the gold eyes bugging huge, his shaggy mane bristling straight out, the fangs bared in a startled grin
+- `unorthodox-melee` (Human anchor bosun): cartoonish shock: a booming laugh caught in his throat, the eyes popped round, the cheeks red above the beard, a big hiccup bubble popping from his lips
+- `bow` (Human longbow ranger): frozen: the quiet eyes gone wide under the hood, the breath held, the head ducked a little like a startled deer
 - `crossbow` (Human ship's marine): cartoonish shock: the face turned green, the cheeks puffed out, swirling spiral eyes, one gauntlet clapped over his mouth
 - `throwing` (Human knife thrower): cartoonish shock: the hat jumping up off his head, the eyes huge white circles, a wavy squiggle mouth
 - `firearm` (Human deserter musketeer): frozen: the lazy smile stuck in place, one eye twitching, a sweat drop sliding down
 - `unorthodox-ranged` (Human bolas hunter): indignant: the lip curled back in a frozen sneer, the brows slammed together, a vein mark at the temple
-- `fire-magic` (Human pyromancer): flustered: the face bright red, steam puffs from his ears, the eyes squeezed into arcs, a wobbly line mouth
+- `fire-magic` (Human pyromancer): indignant: the smug look pinched into offence, one ringed hand pressed to his chest, a smudge of soot on his nose
 - `frost-magic` (Human ice jarl): flustered: a deep blush cracking the cold glare, steam puffing from his ears, the mouth open in a sputter
-- `lightning-magic` (Human storm-caller): cartoonish shock: his hair standing straight up with crackling static, the eyes turned to big white circles, the teeth clenched
+- `lightning-magic` (Human storm-caller): cartoonish shock: the eyes popped wide, the beard frazzled and smoking, a jagged zigzag grin, a tiny thundercloud raining on his head
 - `dark-magic` (Human shadow prince): indignant: the smirk dropped, the nostrils flared, the eyes wide with outrage, a vein mark on his brow
 - `elemental-magic` (Human four-winds magus): cartoonish shock: tiny dot eyes, four little puffs of fire, frost, dust and sparks popping round his head, a squiggle mouth
 - `blood-magic` (Human blood rake): caught out: a sheepish grin, a deep blush across his cheeks, a sweat drop, the eyes darting away
 - `unorthodox-magic` (Human tattoo warlock): cartoonish shock: the eyes turned to big white circles, the ink tattoos on his neck jumping off his skin in fright, a huge sweat drop
-- `fae` (Human changeling courtier): frozen: the dreamy smile frozen in place, one eye twitching, a sweat drop sliding down
+- `fae` (Human changeling courtier): flustered: the dreamy smile sliding off, the eyes darting, silver moths scattering off his hair in a startled cloud
 - `holy` (Human temple healer): flustered: one big hand pressed over his mouth, the eyes wide and shining, a small gasp
 - `spirit-nature` (Human raven-spirit shaman): cartoonish shock: the eyes popped huge and white, the raven feathers in his braids bristling straight out, the jaw dropped
 - `faith` (Human pilgrim knight): frozen: the face drained pale, blue shadow lines down his forehead, the eyes wide, the prayer stopped mid-word
 - `draconic` (Human dragon-blood prince): indignant: a scandalised gasp, the brows shot up, the nostrils flared, a cold glare
 - `animal-companion` (Human houndmaster): flustered: the eyes wide and watery, the lower lip wobbling, a stubborn frown held back
-- `unorthodox-spirit` (Human bone-casting gravedigger): cartoonish shock: a small white ghost puff floating out of his open mouth, the eyes gone blank white
+- `unorthodox-spirit` (Human bone-casting gravedigger): cartoonish deadpan: the face unchanged, one slow blink, the mouth a flat line, a tiny pale ghost hand patting his shoulder
 - `nature` (Human grove hermit): cartoonish shock: big watery white-circle eyes, a wobbly mouth, a huge sweat drop, little flowers falling from his beard
 - `athletics` (Human logger): cartoonish shock: tiny dot eyes, a wavy squiggle mouth, a huge sweat drop on the brow, a question mark beside his head
 - `mining` (Human mine foreman): flustered: fatherly worry, the eyebrows shot up, both hands raised, a sweat drop, the mouth open in an 'oh no'
 - `cooking` (Human army cook): frozen: the scowl gone flat and blank, one eye twitching, the matchstick dropping from his lips
 - `crafting` (Human artificer): indignant: the mouth open in a 'that's impossible!', the brows slammed together, a vein mark on his forehead, a sweat drop
 - `tailoring` (Human couturier): indignant: a horrified gasp, fingertips pressed to his lips, the eyebrows shot up, the nostrils flared
-- `survival` (Human woodsman): frozen: the squint snapped wide open, a stiff swallow, a single sweat drop, the mouth a tight line
+- `survival` (Human woodsman): indignant: one brow shot up, the mouth twisted sideways, a long exasperated breath through the nose
 - `artistry` (Human troupe master): cartoonish shock: the jaw dropped to his chest, the eyes popping out round and white, the moustache standing straight out
 - `negotiation` (Human matchmaker): frozen: the smooth smile stuck in place, the eyes gone flat, a sweat drop sliding down
 - `leadership` (Human general): flustered: a sputtering roar, the face gone bright red, the moustache bristling, the eyes bulging
@@ -524,6 +524,6 @@
 - `lore` (Human giant archivist): flustered: bright red, steam puffs from his ears, the eyes squeezed shut behind the spectacles, a wobbly mouth
 - `smithing` (Human blacksmith): indignant: an 'off-key?!', the mouth open mid-shout, the brows slammed together, a vein mark on his brow
 - `roguery` (Human gentleman thief): flustered: a nervous laugh, one hand behind his head, a sweat drop, a faint blush
-- `animal-handling` (Human stable hand): cartoonish shock: the eyes turned to big white circles, a wavy squiggle mouth, a huge sweat drop, a bit of straw falling from his hair
+- `animal-handling` (Human stable hand): cartoonish shock: the eager face gone bright red, steam puffing from his ears, a stammered 'I-I wasn't'
 - `doctor` (Human field surgeon): flustered: both hands flapping, the worried brows shot up, the spectacles slipping down his nose, a sweat drop
 - `alchemy` (Human reckless alchemist): cartoonish shock: the face blackened with soot, his hair frizzed straight out, the eyes two white circles, a puff of smoke from his mouth

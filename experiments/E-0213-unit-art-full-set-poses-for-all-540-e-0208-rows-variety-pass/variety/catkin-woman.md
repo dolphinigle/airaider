@@ -19,12 +19,12 @@
 - `fire-magic` (Catkin wildfire witch): dragging the ruby-tipped staff behind her in a long sideways stride across the panel, its tip drawing a line of fire along the ground, a fireball held up on her other palm, a hungry grin at the viewer
 - `frost-magic` (Catkin frost ledger-witch): posed on crossed feet, the frost-bound ledger floating open before her chest on its chain, its pages tearing loose in a spiral of ice blades, one finger on a line, looking down her nose at the viewer
 - `lightning-magic` (Catkin lusty storm witch): leaning forward on one foot, hip out, pointing off to the side with one finger as if at a brawny man, the storm orb sparking at her other hip, hair puffed with static, a flushed grin at the viewer
-- `dark-magic` (Catkin hex witch): a villainess pose with her feet crossed, the black grimoire floating open beside her spilling green smoke, one hand dangling a little stitched doll by its string, the other finger at her lips, a toying smile at the viewer
+- `dark-magic` (Catkin hex witch): leaning back on one heel in a villainess's 'ohoho' laugh, the back of one hand at her cheek, the black grimoire open on her other palm spilling green smoke, a stitched doll pinned to its page
 - `elemental-magic` (Catkin prism witch): twirling on the toes of one foot with the other leg bent up behind, the crystal wand swept round her in a big rainbow ribbon of fire, frost, lightning and wind, the ribbons flying, a dazzling smile at the viewer
 - `blood-magic` (Catkin gutter blood witch): stepping sideways in a hunched brawler's swagger, wiping her split lip with the back of one bandaged fist, the curved bloodletting knife reverse-gripped in the other, crimson whips coiling from the smear, a fanged smirk at the viewer
 - `unorthodox-magic` (Catkin music-box enchantress): floating sideways across the panel, legs together and toes pointed, the silver music box open on one palm, glowing notes spiralling round her, her other hand winding its key, a knowing smile at the viewer
 - `fae` (Catkin grinning fae-cat): sitting in mid-air as if on an invisible branch, legs crossed at the knee, chin propped in her hand, her ringed tail hanging in a question mark, a glowing afterimage grin beside her, a sly grin at the viewer
-- `holy` (Catkin dawn-bell priestess): mid-stride from left to right, the gilded bell staff swung through a ringing arc behind her, rings of radiant light spreading, her free arm open as if for a hug, a teasing smile at the viewer
+- `holy` (Catkin dawn-bell priestess): swinging the gilded bell staff up over her head in one hand like a dinner bell, her feet planted wide, rings of radiant light bursting round her, the other fist on her hip, a loud teasing laugh at the viewer
 - `spirit-nature` (Catkin white-tiger shaman): planted tall and still on both feet, the bone-hung staff upright in one hand, her other hand on the head of the white tiger spirit rearing beside her, its glowing body curling round her, an unblinking stare at the viewer
 - `faith` (Catkin shrine maiden): a kagura dance step with one foot lifted, the staff of sacred bells shaken beside her head, the folded paper prayer held out in her other hand, sleeves and hakama swirling, a gentle smile at the viewer
 - `draconic` (Catkin dragon dancer): leaping sideways across the panel with one leg kicked high in front, the gold dance pole swept up the diagonal, the ribbon-like spirit dragon spiralling round her and the pole, tassels flying, a radiant stage smile at the viewer
@@ -41,7 +41,7 @@
 - `negotiation` (Catkin silk broker): posed on crossed feet with one hip out, the contract scroll unrolled long down the panel from one raised hand, the rose-gold abacus held against her hip, a finger at her lips, a sweet scheming smile at the viewer
 - `leadership` (Catkin banner captain): leaping forward across the panel, the war banner swung up in both hands along the panel's diagonal, the purple flag cracking out behind her, mouth wide in a bellow at the viewer
 - `intimidation` (Catkin interrogator): posed with her feet crossed, the barbed whip uncoiled in a long S-curve across the panel from one gloved hand, the black ledger held open against her hip in the other, a slow sweet smile at the viewer
-- `lore` (Catkin archivist): heels together, the heavy tome floating open before her with its pages flipping, the brass candle holder beside her face, pushing up her glasses with one finger, a cool look cracking into a flush at the viewer
+- `lore` (Catkin archivist): standing side-on with her ankles crossed, the heavy tome held up open before her face so only her eyes and spectacles show over it, the brass candle holder at her hip, a flustered flush at the viewer
 - `smithing` (Catkin forge mistress): feet planted wide, the forge hammer held out to the side at arm's length by the very end of its handle, daring anyone to lift it, the quench bucket sloshing at her feet, a gruff appraising smirk
 - `roguery` (Catkin windowsill burglar): lying on her side propped on one elbow as if on a warm windowsill, one knee bent up, twirling the slim stiletto between her fingers, the roll of lockpicks open beside her, a sleepy sly half-smile at the viewer
 - `animal-handling` (Catkin caravan muleteer): a jaunty stride across the panel, swinging the drover's whip in a loose loop beside her, two fingers tipping her straw hat to the viewer, her braid swinging, a warm easy smile
@@ -65,35 +65,35 @@
 - `firearm` (Catkin hand-cannon gunner): feet planted wide, the brass hand cannon propped muzzle-up on her hip by its breech, the powder flask swinging from its cord in her other hand, a brash grin to the right
 - `unorthodox-ranged` (Catkin pampas horse-hunter): feet apart, facing right, the coiled bolas hanging from her right hand at her thigh with the weights dangling, her left thumb hooked in her belt, a cocky grin to the right
 - `fire-magic` (Catkin wildfire witch): feet apart and hip cocked, the ruby-tipped staff held low in one hand with its burning tip trailing near the ground behind her heel, the other hand on her hip, grinning to the right
-- `frost-magic` (Catkin frost ledger-witch): feet together and hip out, the frost-bound ledger held open on one forearm with its chain hanging to her hip, a quill in her other hand, a cool look to the right
+- `frost-magic` (Catkin frost ledger-witch): side-on to the right, boots a short step apart, back straight, the frost-bound ledger open on her left forearm, a quill poised at chest height in her right hand, a cool look
 - `lightning-magic` (Catkin lusty storm witch): feet apart and hip out, the sparking storm orb floating above her raised right palm at chest height, the left hand on her hip, a flushed grin to the right
-- `dark-magic` (Catkin hex witch): feet together with one hip out, the black grimoire held open on her palm with wisps of green smoke rising, the other finger at her lips, a toying smile to the right
-- `elemental-magic` (Catkin prism witch): feet together with her weight on one hip, the crystal wand held up by her shoulder in one hand with a little rainbow at its tip, the other hand at her cheek, a carefree smile to the right
+- `dark-magic` (Catkin hex witch): feet together, chin tipped up, the black grimoire open on her left palm with green smoke rising, the back of her right hand by her mouth in a haughty laugh, eyes right
+- `elemental-magic` (Catkin prism witch): skipping in place on her left toes, the right heel kicked up behind, the crystal wand twirling at chest height in her right hand with a little rainbow at its tip, smiling right
 - `blood-magic` (Catkin gutter blood witch): a loose brawler's stance with her feet apart, the curved bloodletting knife in reverse grip in her right hand, a crimson whip of blood coiling lazily from her left fist, a smug smirk to the right
-- `unorthodox-magic` (Catkin music-box enchantress): feet together and hip out, the silver music box held open on her left palm at chest height with a few glowing notes drifting out, her right hand on its lid, a knowing smile to the right
+- `unorthodox-magic` (Catkin music-box enchantress): swaying from foot to foot, the silver music box open on her left palm at chest height with glowing notes drifting out, her right hand on its lid, a knowing smile to the right
 - `fae` (Catkin grinning fae-cat): standing with her feet crossed at the ankle and her hip out, hands clasped behind her back, her tail curled in a question mark, a faint pink shimmer round her, a sly grin to the right
-- `holy` (Catkin dawn-bell priestess): feet apart and hip out, the gilded bell staff held upright at her side in one hand with its butt by her boot, the other hand on her hip, a warm teasing smile to the right
+- `holy` (Catkin dawn-bell priestess): feet planted wide, chest out, the gilded bell staff upright at arm's length in front in her right hand, butt by her front boot, the left hand cupped at her mouth, calling right
 - `spirit-nature` (Catkin white-tiger shaman): feet planted apart, the bone-hung staff upright in her right hand, the white tiger spirit standing close behind her legs facing right, its head at her hip, a calm stare to the right
 - `faith` (Catkin shrine maiden): feet together, the staff of sacred bells held upright at her side in her right hand, the folded paper prayer held at her chest in her left, a gentle smile to the right
 - `draconic` (Catkin dragon dancer): feet apart with one foot pointed, the gold dance pole held upright at her side in her right hand, the slender spirit dragon coiled loosely round her waist with its head by her shoulder, a stage smile to the right
 - `animal-companion` (Catkin lynx huntress): a low wary stance with her feet apart and fists loose, the thigh-high grey lynx crouched in front of her boots facing right, one hand on its back, a wary stare to the right
 - `unorthodox-spirit` (Catkin ghost-lantern ferrywoman): feet together, the iron lantern hanging from her left hand at hip height with two ghost lights drifting round it, the right hand open at her side, a faint smile to the right
 - `nature` (Catkin herb witch): feet apart with her weight on one hip, the copper watering can hanging from her right hand, the herb basket hooked on her left arm, head tilted, a dreamy smile to the right
-- `athletics` (Catkin rope rigger): feet apart, the coil of knotted rope hanging from her left fist with the iron weight dangling by her knee, her right fist on her hip, a scowl to the right
+- `athletics` (Catkin rope rigger): a wide low stance, knees bent as if bracing a line, the knotted rope looped round her left forearm with the iron weight by her knee, the right fist loose, a scowl right
 - `mining` (Catkin gem miner): feet planted apart, the pickaxe held upright at her side by the handle with its head at shoulder height, the gem pouch at her hip, the other fist on her hip, a sunny grin to the right
-- `cooking` (Catkin pastry cook): feet apart and hip out, the rolling pin held in her right hand and tapped against her left palm, the piping bag tucked in her apron tie, a warm smile to the right
+- `cooking` (Catkin pastry cook): feet apart and knees soft, the rolling pin held upright in her right fist like a baton, the piping bag in her apron tie, her left hand on her cheek, a warm smile to the right
 - `crafting` (Catkin carpenter): feet apart, the mallet in her right hand at her side, the saw hanging from her tool belt, the left hand on her hip, a focused frown to the right
-- `tailoring` (Catkin dressmaker): feet together with one hip out, the golden shears held closed in her right hand at her hip, the ribbon spool hanging from her left fingers, a sly smile to the right
+- `tailoring` (Catkin dressmaker): weight back on her heels, chin lifted, the golden shears snipping the air at her right hip, the ribbon spool hanging from her left fingers, a critical look to the right
 - `survival` (Catkin wilds ranger): feet apart with her knees slightly bent, the ash walking staff upright in her left hand, the hunting knife held low in her right, shoulders hunched, eyes darting to the right
-- `artistry` (Catkin street fiddler): feet apart and hip out, the fiddle held by its neck at her side in her left hand, the bow twirling in her right hand at her hip, a cheeky grin to the right
-- `negotiation` (Catkin silk broker): feet together and hip out, the rose-gold abacus held on her left forearm, the rolled contract scroll in her right hand, a sweet smile to the right
+- `artistry` (Catkin street fiddler): slouched back on one heel, the other knee bent, the fiddle under her left arm, the bow jabbed forward at waist height in her right hand like a pointer, a cheeky grin right
+- `negotiation` (Catkin silk broker): leaning forward from the waist, feet together, the rose-gold abacus on her left forearm, the rolled contract scroll held by her cheek in her right hand, a doting smile to the right
 - `leadership` (Catkin banner captain): feet apart, the war banner held angled forward in both fists at her hip like a lance at rest, its flag hanging, a stern glare to the right
-- `intimidation` (Catkin interrogator): feet together and hip out, the barbed whip coiled in her right hand at her thigh, the black ledger tucked under her left arm, a sweet smile to the right
+- `intimidation` (Catkin interrogator): a slow prowl caught mid-step toward the right, one foot in front of the other, the barbed whip coiled in her right hand at her thigh, the black ledger under her left arm
 - `lore` (Catkin archivist): feet together, the heavy tome hugged to her chest in her left arm, the candle in its brass holder held at her side in her right hand, a cool look to the right
 - `smithing` (Catkin forge mistress): feet planted wide, the forge hammer hanging from her right fist at her thigh, the quench bucket held by its handle in her left hand, a gruff smirk to the right
 - `roguery` (Catkin windowsill burglar): standing slouched with her feet apart, the slim stiletto tucked through her belt, both thumbs hooked in the belt, a sleepy sly look to the right
 - `animal-handling` (Catkin caravan muleteer): feet apart and hip out, the coiled drover's whip slung over one shoulder, the other hand tipping her straw hat back, a warm smile to the right
-- `doctor` (Catkin regimental surgeon): feet apart, the medical bag in her left hand at her side, a bandage roll in her right hand at her hip, a soft smile to the right
+- `doctor` (Catkin regimental surgeon): feet close together and shoulders drawn in, the medical bag held against her hip in her left hand, a bandage roll held to her chest in her right, a soft sad smile to the right
 - `alchemy` (Catkin hermit alchemist): feet together and shoulders hunched, the mortar and pestle hugged to her chest in her left arm, one glowing vial held in her right hand at her side, a wary sidelong look to the right
 
 ## windup
@@ -200,7 +200,7 @@
 - `weapon-and-shield` (Catkin tower guard): feet braced apart, the tall tower shield set upright before her with only her glaring green eyes and flushed brow showing above it, the flanged mace resting on its rim
 - `dual-wield` (Catkin blade dancer): crouched low on all fours like a cat about to pounce, both curved daggers in reverse grip under her palms on the ground, tail raised, the grin gone, eyes locked to the right
 - `single-weapon` (Catkin katana champion): side stance with her feet apart, the katana drawn and held upright a hand's width from her face, one emerald eye narrowed past the blade to the right
-- `unarmed` (Catkin pit fighter): a low crouch on the balls of her steel-capped boots, one coral-wrapped hand flat on the ground, ears flat, tail bristling, a feral snarl to the right
+- `unarmed` (Catkin pit fighter): standing with one steel-capped boot forward, re-tightening the coral wrap on one hand with her teeth, the other fist balled, tail bristling, a feral snarl to the right
 - `natural-weapons` (Catkin wildcat clawdancer): a low crouch with her feet wide, head tilted, the sweet smile fixed, one clawed hand slowly flexing its claws at chest height, red eyes wide and glowing to the right
 - `unorthodox-melee` (Catkin chain-sickle courtesan): standing side-on with her feet apart, the chain pulled taut between both hands at chest height with the sickle hanging from it, a cold heavy-lidded stare to the right
 - `bow` (Catkin steppe archer): feet apart and side-on, the short horse bow upright at her side, one arrow drawn from the hip quiver and held up between two fingers at chest height, a calm, level stare to the right
@@ -212,7 +212,7 @@
 - `frost-magic` (Catkin frost ledger-witch): feet apart, the frost-bound ledger held open before her with its pages riffling in an icy wind, frost creeping from her fingers, a cold half-lidded stare to the right
 - `lightning-magic` (Catkin lusty storm witch): feet planted apart, the storm orb crackling hard in one fist at chest height, her static hair and tail flattening, the grin gone, a narrowed glare to the right
 - `dark-magic` (Catkin hex witch): feet apart, the black grimoire floating open before her, both hands spread over it trailing green smoke, the toying smile gone, a cold stare to the right
-- `elemental-magic` (Catkin prism witch): feet planted apart, the crystal wand held upright before her face in both hands, the four elements spinning tight round its tip, a rare focused frown to the right
+- `elemental-magic` (Catkin prism witch): feet planted apart, the crystal wand pointed at the right at arm's length with the four elements spinning tight round its tip, her carefree smile dropped to a rare focused pout
 - `blood-magic` (Catkin gutter blood witch): feet planted wide, head lowered, one bandaged fist clenched at chest height dripping into a hovering crimson blade, the curved knife in her other hand, a glare up through her bangs
 - `unorthodox-magic` (Catkin music-box enchantress): feet apart, the silver music box held open before her, its glowing notes forming a ring of shield in front of her, a cold half-lidded stare to the right
 - `fae` (Catkin grinning fae-cat): feet apart, her head tilted far to one side, the huge grin fixed, gold eyes wide and unblinking to the right, her tail lashing slowly
@@ -223,7 +223,7 @@
 - `animal-companion` (Catkin lynx huntress): feet planted wide, one hand on the big grey lynx's back as its tufted ears flatten and it hisses, both staring hard to the right
 - `unorthodox-spirit` (Catkin ghost-lantern ferrywoman): feet apart, the iron lantern set at her boots, its ghost lights rising round her in a cold ring, one hand raised palm-out at shoulder height, a hard ghost-blue stare to the right
 - `nature` (Catkin herb witch): feet apart, the copper watering can held out before her with its spout glowing green, vines curling up her legs, a rare sharp look to the right
-- `athletics` (Catkin rope rigger): feet planted wide, the knotted rope pulled taut between both fists at chest height with the iron weight hanging, a hard scowl to the right
+- `athletics` (Catkin rope rigger): feet planted, the knotted rope coiled round her forearm, the iron weight hefted in her fist beside her face ready to throw, a hard scowl to the right
 - `mining` (Catkin gem miner): feet wide in a low ready crouch, the pickaxe held angled back at her hip in both hands, tail bristled, the lantern at her belt glowing, a rare squint to the right
 - `cooking` (Catkin pastry cook): feet planted, slapping the rolling pin into her palm, eyes narrowed, a stern motherly look to the right
 - `crafting` (Catkin carpenter): feet planted, the saw held upright in front of her by the handle with its teeth to the right, the mallet in her other fist, a focused frown
@@ -232,9 +232,9 @@
 - `artistry` (Catkin street fiddler): feet apart, the fiddle tucked under her chin, the bow poised a hair above the strings, eyes narrowed to the right, no grin
 - `negotiation` (Catkin silk broker): feet apart, the contract scroll held open before her, one finger tapping a clause, the abacus at her hip, the sweet smile gone cold, eyes narrowed to the right
 - `leadership` (Catkin banner captain): feet planted wide, the war banner gripped upright in one fist, mouth open in a bellow across the battlefield, glaring to the right
-- `intimidation` (Catkin interrogator): feet apart, the barbed whip pulled taut between both gloved hands at chest height, the black ledger at her hip, the smile gone, cold eyes to the right
+- `intimidation` (Catkin interrogator): feet together and hip out, the black ledger open on one palm, tapping the coiled barbed whip's handle on its page, a slow sweet smile under cold half-closed eyes to the right
 - `lore` (Catkin archivist): feet apart, the heavy tome snapped shut and held at her hip, the brass candle holder raised beside her face, a cold stare to the right
-- `smithing` (Catkin forge mistress): feet wide, slapping the forge hammer's head into her gloved palm, the quench bucket at her feet, eyes narrowed to the right
+- `smithing` (Catkin forge mistress): feet planted wide, the forge hammer held out handle-first to the right at arm's length as if daring a grip, the quench bucket at her feet, a gruff appraising smirk
 - `roguery` (Catkin windowsill burglar): crouched low on the balls of her feet, the slim stiletto held flat along her forearm, her sleepy eyes suddenly sharp and narrowed to the right
 - `animal-handling` (Catkin caravan muleteer): feet planted wide, the straw hat brim tipped down, the coiled drover's whip held up beside her shoulder ready to crack, a narrow-eyed stare to the right
 - `doctor` (Catkin regimental surgeon): feet apart, pulling one fresh bandage taut between both hands at chest height, the medical bag at her feet, a focused steady look to the right
@@ -244,8 +244,8 @@
 
 - `two-handed-heavy` (Catkin pink-hammer bruiser): standing with her feet apart and one hip out, one forearm leaned on the pink head of the war hammer planted beside her, flashing a V-sign at chest height with a wink
 - `two-handed-graceful` (Catkin temple guardian): standing with her heels together, the nodachi planted point-down beside her in one hand, the other hand raised flat before her chest in a one-handed prayer, a small bow, eyes closed
-- `polearm` (Catkin glaive sentinel): standing at attention with her heels together, the glaive upright at her side, one gloved hand on her chest in a cold, formal half-bow to the right, eyes closed
-- `weapon-and-shield` (Catkin tower guard): standing with her feet apart, the tower shield planted upright beside her, the flanged mace hanging at her belt, arms folded and her nose turned up in the air, cheeks flushed
+- `polearm` (Catkin glaive sentinel): standing at her post with her heels together, the glaive spun once at her side and snapped back upright beside her boot with a click, her cold eyes closed, ears still
+- `weapon-and-shield` (Catkin tower guard): standing with her feet apart, the tower shield on her left arm, the flanged mace shaken in a little cheer at chest height, caught mid-cheer, cheeks flushing, the stubborn scowl coming back
 - `dual-wield` (Catkin blade dancer): balanced on one foot with the other knee raised, spinning one curved dagger on her fingertip at chest height, the other dagger in reverse grip, a cheeky wink
 - `single-weapon` (Catkin katana champion): standing with her weight on one hip, the sheathed katana at her hip, tucking two coin purses into her sash, one from each side, with a wink
 - `unarmed` (Catkin pit fighter): standing with her feet apart and one boot planted forward, dangling a fresh knuckle-wrap trophy from one coral-wrapped fist at chest height, a cocky fanged grin
@@ -281,7 +281,7 @@
 - `negotiation` (Catkin silk broker): standing with her feet crossed, flicking the beads of the rose-gold abacus with one finger, the contract scroll under her arm, a sweet satisfied smile
 - `leadership` (Catkin banner captain): standing with her feet apart, the war banner thumped down upright beside her boot, mouth open in a hoarse cheer, a proud blush
 - `intimidation` (Catkin interrogator): standing with her feet apart, drawing the coiled barbed whip slowly through her gloved fingers, the black ledger under her arm, eyes closed, a sweet satisfied smile
-- `lore` (Catkin archivist): standing with her feet together, the heavy tome hugged to her chest, the candle in her other hand, a tiny bow, a faint flush
+- `lore` (Catkin archivist): feet together, the candle in its brass holder at her feet, the heavy tome open on her forearm, jotting a tiny margin note, a smug little flush
 - `smithing` (Catkin forge mistress): standing with her feet apart, the quench bucket at her feet, flipping the forge hammer once and catching it by the handle at chest height, a gruff grin
 - `roguery` (Catkin windowsill burglar): standing with her feet crossed, a long lazy yawn behind one hand, the slim stiletto twirling in her other
 - `animal-handling` (Catkin caravan muleteer): standing with her feet apart, jingling one fat coin purse at chest height, the coiled whip in her other hand, beaming
@@ -312,7 +312,7 @@
 - `blood-magic` (Catkin gutter blood witch): standing slouched on one foot with the other boot sole raised behind her, the curved knife at her hip, blowing one big pink bubble of gum
 - `unorthodox-magic` (Catkin music-box enchantress): standing with her ankles crossed, the silver music box playing open in one hand, swaying slowly and singing softly with her eyes closed, the other hand at her throat
 - `fae` (Catkin grinning fae-cat): standing with her weight on one hip, holding one teacup and stirring it with the tip of her own tail, a sly grin
-- `holy` (Catkin dawn-bell priestess): standing with her feet apart, the gilded bell staff leaning against her side, knitting one long pink scarf on two needles, the yarn ball tucked under her arm, humming
+- `holy` (Catkin dawn-bell priestess): standing with her feet apart, the gilded bell staff leaning upright against her side, both hands cupped round her mouth at chin height, bellowing everyone in to supper, eyes squeezed shut with glee
 - `spirit-nature` (Catkin white-tiger shaman): standing with her feet apart, the bone-hung staff leaning against her shoulder, carving a new rune into one bone charm with a small knife, the white tiger spirit sitting at her feet watching
 - `faith` (Catkin shrine maiden): standing with her feet together, the staff of sacred bells leaning upright against her side, writing a stray cat's name on one small wooden prayer plaque with a brush
 - `draconic` (Catkin dragon dancer): standing with her feet apart, the gold dance pole leaning upright against her, practising her autograph on one paper fan with a brush, the spirit dragon peeking round her arm
@@ -342,7 +342,7 @@
 - `two-handed-graceful` (Catkin temple guardian): kneeling in seiza on her heels, hands resting on her thighs, the nodachi in its black sheath laid on the ground beside her knees, eyes closed (A: breathing in, the shoulders lifting; B: a slow breath out, one ear flicking)
 - `polearm` (Catkin glaive sentinel): standing at ease asleep on her feet, both hands stacked on the glaive's upright shaft, her chin resting on her hands (A: eyes closed, perfectly still; B: one ear twitching, the eyes still closed)
 - `weapon-and-shield` (Catkin tower guard): sitting on the ground with her legs folded to one side, the tower shield planted upright beside her, the flanged mace by her boot, eating one sweet bun (A: a big indignant bite; B: chewing, cheeks full, her scowl softening)
-- `dual-wield` (Catkin blade dancer): sitting on the ground with one knee up and the other foot jiggling restlessly, both curved daggers sheathed at her knife belt, eating one ripe peach (A: a juicy bite; B: chewing, the foot still jiggling)
+- `dual-wield` (Catkin blade dancer): standing on one foot, the other boot pulled up behind her in one hand in a long thigh stretch, the curved daggers sheathed at her knife belt (A: the heel pulled in, eyes closed, a satisfied hum; B: her tail swaying for balance, a cheeky grin)
 - `single-weapon` (Catkin katana champion): sitting on her heels with the sheathed katana laid across her thighs, sipping plum wine from one small cup (A: a small sip, eyes closed; B: the cup lowered, a sly contented smile)
 - `unarmed` (Catkin pit fighter): sitting with her legs folded to one side, her tail curled round her boots, grooming one ear with a coral-wrapped hand (A: smoothing the ear down, eyes half-shut; B: the ear flicking back up, a fanged yawn)
 - `natural-weapons` (Catkin wildcat clawdancer): sitting on her heels like a loaf, her clawed hands tucked into her lap, her ringed tail wrapped round her knees, eyes shut (A: eyes shut, purring; B: one glowing red eye cracked open)
@@ -355,8 +355,8 @@
 - `fire-magic` (Catkin wildfire witch): sitting leaning back on one hand with one knee up, the ruby-tipped staff laid beside her, eating one hot red pepper whole (A: a crunchy bite; B: a puff of flame from her mouth, eyes watering, grinning)
 - `frost-magic` (Catkin frost ledger-witch): sitting on the ground with one leg crossed over the other knee, the frost-bound ledger in her lap, sipping iced lemonade from one glass (A: a small sip through her lips; B: an icy little breath, eyes half-lidded)
 - `lightning-magic` (Catkin lusty storm witch): sitting on the ground with her knees drawn up and her arms round them, the storm orb floating dim beside her, her static hair slowly settling (A: a soft crackle running down her tail; B: a lazy yawn, ears drooping)
-- `dark-magic` (Catkin hex witch): sitting primly on the closed black grimoire laid flat on the ground, legs crossed at the knee, nibbling one black licorice twist (A: a small bite; B: chewing, a smug little look)
-- `elemental-magic` (Catkin prism witch): sitting leaning back on one hand with her legs out, the crystal wand laid beside her, nibbling one big fluffy pink cotton candy (A: a big fluffy bite; B: sticky-cheeked, a happy hum)
+- `dark-magic` (Catkin hex witch): sitting primly on the closed black grimoire laid flat on the ground, legs crossed at the knee, filing her nails with one small file (A: filing, bored, eyes half-lidded; B: blowing on her nails, a smug little look)
+- `elemental-magic` (Catkin prism witch): kneeling upright on both knees, hands on her thighs, the crystal wand laid beside her, little sparks of fire, frost and lightning fizzling out round her fingers as she cools down (A: sparks fizzing, eyes closed; B: the last spark popping out, a sunny, relieved sigh)
 - `blood-magic` (Catkin gutter blood witch): sitting on the ground with her knees apart and forearms on them, the curved knife stuck point-down in the ground beside her, rewrapping the bandage round her knuckles (A: winding the bandage round; B: biting the end tight, a smirk)
 - `unorthodox-magic` (Catkin music-box enchantress): sitting sideways with her legs folded, the silver music box closed in her lap, sipping dark sherry from one small glass (A: a slow sip, eyes half-lidded; B: the glass lowered, a wistful sigh)
 - `fae` (Catkin grinning fae-cat): floating curled up asleep in mid-air just above the ground, knees to her chest, her tail wrapped round her (A: asleep, slowly turning; B: fading half transparent, the grin still showing)
@@ -367,21 +367,21 @@
 - `animal-companion` (Catkin lynx huntress): sitting cross-legged with the big grey lynx lying beside her and its head in her lap, warming her hands over one tiny flame in a tin cup (A: breathing on her cupped hands; B: rubbing them together, the lynx yawning)
 - `unorthodox-spirit` (Catkin ghost-lantern ferrywoman): sitting with her knees drawn up and her arms round them, chin on her knees, the iron lantern glowing on the ground beside her (A: watching the lights, a faint smile; B: eyes closed, swaying slightly)
 - `nature` (Catkin herb witch): sitting with her legs stretched out, leaning back on both hands, her face tipped up to the sun with her eyes closed, the watering can and the herb basket beside her (A: eyes closed, ears twitching; B: a sleepy smile, a petal landing on her nose)
-- `athletics` (Catkin rope rigger): sitting on the big rope coil like a cushion, knees apart, chewing one strip of beef jerky (A: tearing off a bite; B: chewing with a scowl)
-- `mining` (Catkin gem miner): sitting with her legs stretched out wide, the pickaxe lying beside her, munching one big rice ball held in both hands (A: a huge bite; B: cheeks stuffed, a happy grin)
+- `athletics` (Catkin rope rigger): sitting on the big rope coil like a cushion, knees apart, one leg stretched out, kneading a cramped calf with both hands (A: kneading hard, cursing through her teeth; B: shaking the leg out, a grudging sigh)
+- `mining` (Catkin gem miner): sitting with her legs stretched out wide, the pickaxe lying beside her, both hands pressed to her lower back, arching it after a long dig (A: arched back, a loud groan; B: upright again, a big cheerful grin)
 - `cooking` (Catkin pastry cook): sitting sideways with her legs folded, the rolling pin beside her, sipping hot cocoa from one big mug held in both hands (A: a slow sip; B: a cocoa mustache, a contented sigh)
 - `crafting` (Catkin carpenter): sitting with one knee up and her forearm draped over it, the saw and the mallet beside her, wiping sweat with one rag (A: wiping her brow; B: a deep tired breath, eyes closed)
 - `tailoring` (Catkin dressmaker): sitting with her legs stretched out and crossed at the ankle, back straight, the golden shears and the spool beside her, nibbling one macaron (A: a dainty bite; B: dabbing her lips with a lace handkerchief)
 - `survival` (Catkin wilds ranger): standing with her feet apart, both arms wrapped round the upright ash staff, leaning on it to catch her breath, the hunting knife at her hip (A: a deep breath in; B: shoulders slumped, glancing round nervously)
 - `artistry` (Catkin street fiddler): sitting sideways with her knees together and her legs folded, the fiddle and bow beside her, eating one hot roasted sweet potato (A: blowing on it; B: a hot bite, huffing with her mouth open)
-- `negotiation` (Catkin silk broker): sitting on her heels, the abacus and the scroll beside her, eating one chocolate truffle (A: a small bite; B: a sweet hum, one eye closed)
+- `negotiation` (Catkin silk broker): sitting on her heels, the abacus and the scroll beside her, fanning her pink cheeks with one open hand after a long haggle (A: fanning fast, eyes closed; B: fanning slow, a sweet scheming smile)
 - `leadership` (Catkin banner captain): kneeling on her heels, the war banner leaning upright against her shoulder, sucking on one honey lozenge for her hoarse throat (A: a hand at her throat; B: a quiet, hoarse sigh)
 - `intimidation` (Catkin interrogator): sitting on the ground with one leg crossed over the other knee, the barbed whip coiled and the black ledger beside her, sipping black coffee from one small cup (A: a slow sip; B: the cup lowered, a sweet smile)
 - `lore` (Catkin archivist): lying curled on her side, her cheek pillowed on the heavy tome, the candle snuffed beside her (A: asleep, a tiny smile; B: one ear twitching)
 - `smithing` (Catkin forge mistress): sitting on the ground with her legs spread, the forge hammer beside her, tipping a ladle of water from the quench bucket onto her head (A: water pouring down her face, eyes shut; B: shaking her head, droplets flying, a sigh)
-- `roguery` (Catkin windowsill burglar): curled up on her side on the ground, her tail wrapped round her feet, the stiletto at her belt, napping (A: asleep, the tail tip curling; B: one ear flicking at a sound)
-- `animal-handling` (Catkin caravan muleteer): sitting leaning back on both hands with her legs out, the coiled whip beside her, one crunchy carrot held in her teeth (A: a crunchy bite; B: chewing, a lazy grin)
-- `doctor` (Catkin regimental surgeon): sitting on the closed medical bag set on its side, knees together, eating one slice of bread and butter (A: a small bite; B: a tired, gentle smile)
+- `roguery` (Catkin windowsill burglar): squatting on her heels, forearms on her knees, the stiletto at her belt, dozing in the sun with her tail curled round her boots (A: eyes shut, a slow breath; B: one ear flicking at a sound, eyes still shut)
+- `animal-handling` (Catkin caravan muleteer): standing with her feet apart, hands laced behind her head at the straw hat's brim, stretching her back, the coiled whip at her belt (A: arched back, a big yawn; B: elbows dropped, a lazy grin)
+- `doctor` (Catkin regimental surgeon): sitting on the closed medical bag set on its side, knees together, hands folded in her lap, nodding off after a long night (A: head drooping, eyes shut; B: snapping upright, blinking, a tired gentle smile)
 - `alchemy` (Catkin hermit alchemist): sitting with her knees drawn up, the mortar in her lap and the vials at her belt, her fluffy tail wrapped round her, dozing (A: head nodding, eyes shut; B: one sleepy eye open, peeking)
 
 ## work
@@ -482,37 +482,37 @@
 
 ## shocked
 
-- `two-handed-heavy` (Catkin pink-hammer bruiser): cartoonish shock: the eyes turned to big round white circles, both hair tails sprung straight up, a wavy squiggle mouth with one fang poking out, a huge sweat drop
+- `two-handed-heavy` (Catkin pink-hammer bruiser): cartoonish shock: both cat ears shooting straight up, her hair puffed out on end, the mouth a huge squiggle, both hands flown up to check her hair
 - `two-handed-graceful` (Catkin temple guardian): cartoonish shock: her closed eyes snapped open for once as two tiny startled dots, a small round 'o' mouth, one sweat drop
 - `polearm` (Catkin glaive sentinel): frozen stiff: the face perfectly blank, only her cat ears shot straight up and rigid, the lips still closed, a single bead of sweat
 - `weapon-and-shield` (Catkin tower guard): flustered: blushing furiously red up to her cat ears, the eyes wide, the lips pressed into a wobbly line
 - `dual-wield` (Catkin blade dancer): cartoonish shock: the eyes turned to two tiny dots, the cat ears shot straight up, a wide wavy squiggle mouth, a huge sweat drop flying off
 - `single-weapon` (Catkin katana champion): frozen: her charming smile stuck in place, one eye twitching, a sweat drop sliding down her temple
-- `unarmed` (Catkin pit fighter): indignant: the brows shot up and together, the mouth open mid-shout, a cross-shaped vein mark on her forehead
+- `unarmed` (Catkin pit fighter): cartoonish shock: her hair puffed out on end, both cat ears shot straight up, the eyes huge, a fanged squiggle of a mouth
 - `natural-weapons` (Catkin wildcat clawdancer): flustered: the eyes wide, a deep blush, both clawed hands pressed to her cheeks, a small gasp
 - `unorthodox-melee` (Catkin chain-sickle courtesan): flustered: one hand pressed over her mouth in a small gasp, the eyes wide and shining, a pink blush
-- `bow` (Catkin steppe archer): cartoonish deadpan: a flat blink, the eyes gone to two dots, a small '...' bubble, the mouth a short flat line
+- `bow` (Catkin steppe archer): frozen: the deadpan face unchanged but for one cat ear swivelling slowly back and the mouth gone a tiny wavy line
 - `crossbow` (Catkin rooftop sniper): frozen: the faint smile kept perfectly in place, the eyes slowly widening, one long drip of sweat sliding down her cheek
 - `throwing` (Catkin circus knife-thrower): indignant: one eyebrow shot up, the mouth open in an affronted 'excuse me?!', one hand on her chest
-- `firearm` (Catkin hand-cannon gunner): cartoonish shock: her face blackened with soot, the hair frizzed straight back, the eyes two white circles, a puff of smoke rising from her head
-- `unorthodox-ranged` (Catkin pampas horse-hunter): flustered: gritted teeth in a nervous grin, a sweat drop, the eyes darting to the side
+- `firearm` (Catkin hand-cannon gunner): cartoonish shock: the mouth a huge open square mid-yell, the eyes squeezed into two > < shapes, her mane of hair blown straight back
+- `unorthodox-ranged` (Catkin pampas horse-hunter): frozen: the cocky grin slowly sliding off her face, one cat ear drooping, the eyes blinking twice
 - `fire-magic` (Catkin wildfire witch): cartoonish shock: her hair bursting into a big puff of flame, the eyes two white circles, a wobbly line mouth
 - `frost-magic` (Catkin frost ledger-witch): indignant: the brows shot up, the mouth open in an affronted gasp, frost crackling up her cheeks
-- `lightning-magic` (Catkin lusty storm witch): cartoonish shock: her face beet red, her hair and ears exploding into a static puffball, the eyes wide, a wobbly grin
-- `dark-magic` (Catkin hex witch): cartoonish shock: swirling spiral eyes, a blushing face, the mouth a wobbly zigzag
+- `lightning-magic` (Catkin lusty storm witch): flustered: a hot blush flooding her cheeks, the brazen grin stuck crooked, both cat ears flattened, a nervous giggle
+- `dark-magic` (Catkin hex witch): flustered drama: a theatrical gasp, the back of one hand flung to her brow, the lips trembling in a wounded pout, one eye peeking to see who noticed
 - `elemental-magic` (Catkin prism witch): cartoonish: the dazzling smile stuck in place, the eyes two blank dots, a big question mark floating beside her head
 - `blood-magic` (Catkin gutter blood witch): flustered: a hot red blush, the eyes wide, the smirk wobbling into a gritted 'tch'
 - `unorthodox-magic` (Catkin music-box enchantress): frozen: the half-lidded eyes snapped wide, the lips parted, one hand stopped at her throat, a single sweat drop
 - `fae` (Catkin grinning fae-cat): cartoonish: her grin popping off her face and floating beside her head, the eyes two white circles
 - `holy` (Catkin dawn-bell priestess): flustered: an 'oh my!' with one hand flat on her bust, the eyes wide, a light blush
 - `spirit-nature` (Catkin white-tiger shaman): frozen: perfectly still, only the pupils shrunk to pinpricks and one bead of sweat at her temple
-- `faith` (Catkin shrine maiden): cartoonish: her face bright red, little steam puffs from her ears, the eyes squeezed into arcs, a wobbly line mouth
-- `draconic` (Catkin dragon dancer): frozen: the face drained pale, blue shadow lines down her forehead, the eyes wide, the stage smile stuck
+- `faith` (Catkin shrine maiden): flustered: both hands pressed over her mouth, the eyes squeezed shut, the cat ears folded flat, a pink blush rising up to them
+- `draconic` (Catkin dragon dancer): frozen: the stage smile kept bravely in place, the eyes gone glassy, a thin nervous 'ha... ha...' escaping
 - `animal-companion` (Catkin lynx huntress): cartoonish: the eyes gone to two tiny dots, the mouth a flat squiggle, her ear tufts standing on end
 - `unorthodox-spirit` (Catkin ghost-lantern ferrywoman): frozen: the eyes wide, one ghost light popping right in front of her nose, a single sweat drop
 - `nature` (Catkin herb witch): cartoonish: the eyes turned to big white circles, a wavy squiggle mouth, the flowers in her hair popping up on end
 - `athletics` (Catkin rope rigger): flustered: a deep red blush, teeth gritted, the cat ears flattened back, a sweat drop
-- `mining` (Catkin gem miner): cartoonish: tiny dot eyes, the jaw dropped long and slack, a few vertical shock lines beside her head
+- `mining` (Catkin gem miner): cartoonish shock: comic waterfall tears streaming from both eyes, the mouth a wide wobbly wail, the cat ears drooped
 - `cooking` (Catkin pastry cook): flustered: an 'oh dear', the eyes wide, one hand to her cheek, a little puff of flour
 - `crafting` (Catkin carpenter): frozen stiff: the eyes wide, the carpenter's pencil dropping from her hair, a sweat drop
 - `tailoring` (Catkin dressmaker): indignant: the jaw dropped in outrage, one hand clutching at her bust, a cross-shaped vein mark
@@ -521,7 +521,7 @@
 - `negotiation` (Catkin silk broker): flustered: a pink blush, the eyes wide, her fingertips pressed to her parted lips
 - `leadership` (Catkin banner captain): indignant: the mouth wide open in a bellow, the brows shot up, the cat ears flat back
 - `intimidation` (Catkin interrogator): frozen: the sweet smile stuck in place, a vein throbbing at her temple
-- `lore` (Catkin archivist): cartoonish: the eyes huge, the round spectacles jumping off her nose, the mouth an O, a flush
+- `lore` (Catkin archivist): frozen: the spectacles fogged over white, the lips pressed thin, a faint blush creeping up her neck
 - `smithing` (Catkin forge mistress): frozen: the eyes bulging, the jaw clenched, one cat ear twitching, a sweat drop
 - `roguery` (Catkin windowsill burglar): flustered: the sleepy eyes popping wide open, a wavy little mouth, a big sweat drop
 - `animal-handling` (Catkin caravan muleteer): cartoonish: the straw hat popping up off her head, the eyes two big white circles, a huge sweat drop

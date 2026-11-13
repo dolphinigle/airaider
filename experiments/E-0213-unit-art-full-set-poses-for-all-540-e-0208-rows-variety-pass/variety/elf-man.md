@@ -18,7 +18,7 @@
 - `unorthodox-ranged` (Elf boomerang runner): mid-sprint across the panel on bare feet, one arm stretched out to catch a carved bone boomerang spinning back toward his hand, the other boomerang in his other fist, a whooping grin at the viewer
 - `fire-magic` (Elf cruel pyromancer): a sweeping step across the panel, writing his own name in the air with one gauntleted fingertip in a looping trail of fire, the other iron gauntlet resting on his hip, a sweet, cruel smile at the viewer
 - `frost-magic` (Elf winter mage): one palm pressed flat to the ground as he kneels on one knee, frost bursting out across the floor from it, the frost-rimed grimoire open in his other hand, a cold distant stare up at the viewer
-- `lightning-magic` (Elf storm caller): side stance with his front foot lifted, the iron-shod staff held back behind his head like a batter waiting, violet lightning crackling along it, a cocky crooked grin at the viewer
+- `lightning-magic` (Elf storm caller): slamming the iron-shod staff's butt down at his side on wide-planted feet so violet lightning forks up round him, the other hand flicking a two-finger salute off his brow, a cocky crooked grin at the viewer
 - `dark-magic` (Elf shadow broker): taking a slow step to the side, the black-iron orb held out on his gloved palm, shadow pouring off it and spreading behind him like a great cloak, a gentle patient smile at the viewer
 - `elemental-magic` (Elf elder elementalist): reclining on the air as if on an invisible chaise, propped on one elbow with his ankles crossed, the four small orbs orbiting one fingertip, the crystal-tipped staff floating beside him, a twinkling wink at the viewer
 - `blood-magic` (Elf crimson hemomancer): feet apart and turned side-on, the runed sickle-knife held reverse along one forearm, a ring of floating blood spheres circling him and hardening into spikes, a cold sardonic sneer at the viewer
@@ -30,22 +30,22 @@
 - `draconic` (Elf dragon-sworn warden): one shoulder leaned into the long spear planted upright beside him, his ankles crossed, the dragon-fang blade gleaming, eyes half-closed in a dreamy, far-off gaze at the viewer, the pact runes glowing faintly
 - `animal-companion` (Elf falconer): seated with his bare legs folded to one side, the golden-brown eagle perched on his raised gauntlet, his cheek tilted to its feathers, a dreamy gentle smile at the viewer
 - `unorthodox-spirit` (Elf spirit puppeteer): feet apart, both gloved hands raised with the fingers spread, silver strings running down to the knee-high wooden marionette knight beside him as it strikes a sword pose, a polite too-wide smile at the viewer
-- `nature` (Elf wildwood druid): walking slowly left to right on bare feet, the living staff carried upright at his side, white flowers blooming in his footprints, the loin-drape trailing, his face turned to the viewer, proud and calm
+- `nature` (Elf wildwood druid): standing tall on bare feet planted apart, chin raised, the living staff thrust out to the side at arm's length with white flowers bursting off it, the other hand on his gold girdle, a serene amused look at the viewer
 - `athletics` (Elf tree trimmer): balancing on one bare foot with the other knee raised, the long-handled billhook held out to one side for balance and his other arm flung wide, a bright, breathless grin at the viewer
 - `mining` (Elf mine boss): in a low squat on the balls of his boots, knees wide, the heavy iron pickaxe planted head-down between his feet, the amber lantern hanging from one hand, a sour, unimpressed squint at the viewer
 - `cooking` (Elf tavern cook): feet planted wide, the cast-iron pan held out in one fist, the wheel of cheese spinning in the air just above his other open hand, singing with his mouth wide at the viewer
 - `crafting` (Elf trapsmith): down on one knee, a little wind-up wooden bird fluttering up from his cupped palm, the small mallet in his other hand, the snare trap by his knee, a soft gentle smile at the viewer
 - `tailoring` (Elf couturier): feet apart, the gold-threaded needle held up between two fingers at shoulder height, the long shears point-down in his other hand, one brow raised at the viewer in stern judgement
 - `survival` (Elf wilds tracker): springing forward off one foot, the hatchet raised beside his head, the hunting knife in reverse grip along his other forearm, the moss strips flying, a terse glare at the viewer
-- `artistry` (Elf widow's minstrel): lounging on the ground with one knee up, the gilded lute resting on his other thigh, strumming it, a lazy crooked smile and a wink at the viewer
+- `artistry` (Elf widow's minstrel): leaning far back on one heel with the other boot lifted, the gilded lute held high at his chest, strumming a showy chord with his head tipped back, eyes cracking open at the viewer in a lazy crooked wink
 - `negotiation` (Elf spice-road trader): stepping sideways across the panel, two bone dice tumbling out of one hand, the heavy coin purse swinging from the other, the curved knife at his sash, a sly sidelong grin at the viewer
 - `leadership` (Elf lord commander): standing at attention with his heels together, the furled banner held upright at his side, one hand pressing a folded letter home to his chest, the baton tucked under that arm, a stern, grieving gaze at the viewer
 - `intimidation` (Elf iron warlord): standing with his feet planted wide, the huge chain-wrapped mace planted head-down in front of him, both gauntlets stacked on the end of its haft, the fur cape stirring, a grim heavy stare at the viewer
 - `lore` (Elf archive sage): sitting cross-legged and floating a hand's width off the ground, the star chart unrolled across his lap with glowing constellations rising off it, the brass astrolabe turning in his raised hand, a wry skeptical smirk at the viewer
-- `smithing` (Elf forgemaster): kneeling on one knee, the half-finished elven helm resting on his raised thigh, the planishing hammer lifted mid-tap, glancing up at the viewer with a gruff, warm half-smile
+- `smithing` (Elf forgemaster): feet planted wide, blowing the soot off the half-finished elven helm held up before his face on one big palm, the planishing hammer hanging from his other fist, sparks drifting, a gruff warm half-smile at the viewer over its rim
 - `roguery` (Elf highborn cat burglar): a light tiptoe step across the panel, crouched like a cat, the silver-tipped cane tucked under one arm, one gloved finger raised to his lips, a courteous, knowing smile at the viewer
 - `animal-handling` (Elf royal stablemaster): mid-stride across the panel as if leading a horse, the silver-bitted bridle held out behind him in one gloved hand, the riding crop tucked under his other arm, a haughty look down his nose at the viewer
-- `doctor` (Elf field doctor): weight on one hip with his feet apart, the slim silver lancet held upright at face height, his eyes sliding from it to the viewer in a cool, assessing gaze, the satchel of bandages at his hip
+- `doctor` (Elf field doctor): standing side-on with one boot crossed over the other, snapping a bandage taut between both hands at chest height, the silver lancet tucked behind one pointed ear, the satchel at his hip, a cool assessing look at the viewer
 - `alchemy` (Elf two-vial alchemist): feet apart, the bubbling flask held up in one hand and one glowing ruby vial in the other, side by side at shoulder height as if comparing them, a polite, unreadable smile at the viewer
 
 ## idle
@@ -53,23 +53,23 @@
 - `two-handed-heavy` (Elf grove warden): boots planted wide, the claymore held upright by the grip at chest height, its flat resting against his right shoulder, the free fist loose, a warm easy grin to the right
 - `two-handed-graceful` (Elf moonblade dancer): standing with one heel tucked against the other instep, the nodachi held upright at his side in one hand, the other hand on his hip, a languid half-smile to the right
 - `polearm` (Elf pass warden): feet apart, the glaive upright at order arms, its butt beside his front boot, one hand on the shaft at shoulder height, the other arm loose, a calm stare to the right
-- `weapon-and-shield` (Elf highborn knight): standing with one hip out, the round shield hanging at his left side on its strap, the arming sword held upright with its flat resting against his right shoulder, chin raised to the right
+- `weapon-and-shield` (Elf highborn knight): heels together and back straight as if on parade, the round shield upright on his left arm before his chest, the arming sword point-down at his right side, a haughty look right
 - `dual-wield` (Elf velvet sellsword): feet apart with his weight back, both long knives sheathed in the chest harness, his right hand resting on one hilt at his chest, the left thumb hooked in his belt, a bored half-smile to the right
 - `single-weapon` (Elf unhurried duelist): side-on to the right with his feet apart, the rapier held upright with its blade resting against his right shoulder, his free hand tucked behind his back, a relaxed half-smile
 - `unarmed` (Elf grove monk): a deep rooted horse stance on bare feet, both open palms held forward at chest height, the iron knuckle guards glinting, a calm warm smile to the right
 - `beast-form` (Elf wildblood shapeshifter): a wild bouncing crouch on wide bare feet, both fists raised loose in front of his chest, a whooping grin to the right
 - `unorthodox-melee` (Elf scythe reaper): feet apart, the war scythe held at a slant before him in both hands like a reaper walking a field, its curved blade low and hooking forward to the right by his knee, a flat stare to the right
 - `bow` (Elf peerless archer): feet apart, side-on to the right, the tall longbow upright in his left hand at his side, an arrow nocked loosely, his right hand on the string at his hip
-- `crossbow` (Elf border marksman): feet apart, the repeating crossbow resting muzzle-up against his right shoulder, his hand on the grip, the left thumb hooked in the vest, a bored squint to the right
+- `crossbow` (Elf border marksman): slouched on one leg, shoulders loose, the repeating crossbow held one-handed at his right hip, muzzle angled down ahead, the left thumb hooked in his vest, a bored squint right
 - `throwing` (Elf star slinger): weight on his back foot, one throwing star held up between two fingers beside his cheek, the other hand on the star belt, a cocky grin to the right
 - `firearm` (Elf cuirassier pistoleer): feet apart, one flintlock pistol in his right hand pointing down along his thigh, the left hand resting on the second pistol tucked in his sash, a cocky grin to the right
 - `unorthodox-ranged` (Elf boomerang runner): bouncing on the balls of his bare feet, a carved bone boomerang in each hand at his hips, a bright grin to the right
 - `fire-magic` (Elf cruel pyromancer): feet together, one iron gauntlet held palm-up at chest height with a small flame dancing on it, the other gauntlet tucked behind his back, a sweet smile to the right
 - `frost-magic` (Elf winter mage): feet together, the frost-rimed grimoire held open on one forearm, the other hand raised palm-out at chest height in a drift of frost mist, a cold stare to the right
 - `lightning-magic` (Elf storm caller): a loose brawler's stance with his feet apart, the iron-shod staff held upright in one fist with its tip sparking, the other fist raised at his chest, a crooked grin to the right
-- `dark-magic` (Elf shadow broker): feet apart, the black-iron orb resting on one gloved palm at chest height, swirling with shadow, the other hand at his coat's silver clasp, a gentle smile to the right
-- `elemental-magic` (Elf elder elementalist): feet apart, the crystal-tipped staff upright in one hand, the four small orbs of fire, water, stone and wind orbiting his other hand, a flirtatious grin to the right
-- `blood-magic` (Elf crimson hemomancer): feet apart, the runed sickle-knife held low in one hand, three floating blood spheres hovering over the other palm at chest height, a cold sneer to the right
+- `dark-magic` (Elf shadow broker): at ease with his feet together, head tilted, the black-iron orb swirling with shadow on one gloved palm at chest height, the other hand at his coat's clasp, a gentle smile right
+- `elemental-magic` (Elf elder elementalist): feet crossed at the ankle, leaning on the crystal-tipped staff upright at his right side, the four small orbs orbiting his left hand at chest height, a flirtatious grin to the right
+- `blood-magic` (Elf crimson hemomancer): a guarded half-crouch, knees bent, weight back, the runed sickle-knife low in his right hand, three blood spheres hovering over his left palm at chest height, a cold sneer right
 - `unorthodox-magic` (Elf ink calligrapher): feet together, the long calligraphy brush held upright at his chest like a pen, a drop of glowing ink at its tip, the other hand behind his back, a critical frown to the right
 - `fae` (Elf exiled fae prince): standing with his bare feet crossed at the ankles, the thorn-wood scepter held upright in one hand, a few autumn leaves circling his ankles, a serene gaze to the right
 - `holy` (Elf sun templar): left foot forward, the radiant spear held upright in his right hand at arm's length forward, its butt by his toe, the other hand on his hip, an earnest look to the right
@@ -80,20 +80,20 @@
 - `unorthodox-spirit` (Elf spirit puppeteer): feet apart, both gloved hands held at chest height working the silver strings, the knee-high marionette knight standing guard at his hip with its little wooden sword raised, facing right
 - `nature` (Elf wildwood druid): bare feet apart, the living staff upright in one hand with white flowers budding along it, the other hand open at his side, a serene look to the right
 - `athletics` (Elf tree trimmer): bouncing on his bare toes, the long-handled billhook held upright at his side, the other fist loose, a bright grin to the right
-- `mining` (Elf mine boss): feet apart, the heavy pickaxe held upright at his side with its head at shoulder height and the amber lantern hung from its head, the other hand on his belt, a sour squint to the right
+- `mining` (Elf mine boss): weight back on his heels, one foot turned out, the heavy pickaxe head-down at his right side, the amber lantern hanging from his left hand, a sour squint to the right
 - `cooking` (Elf tavern cook): feet planted wide, the cast-iron pan hanging from one fist at his side, the wheel of cheese balanced on his other palm at shoulder height, a big carefree grin to the right
-- `crafting` (Elf trapsmith): feet apart, the small mallet in one hand, the spring-loaded snare trap hanging open from the other by its chain, a soft smile to the right
+- `crafting` (Elf trapsmith): a gentle stoop, knees soft, the big frame bent forward, the small mallet in his right hand at his hip, the snare trap hanging open from his left by its chain, a soft smile right
 - `tailoring` (Elf couturier): feet apart, the long tailor's shears held closed and upright before his chest, the tape measure dangling from his other hand, one brow raised to the right
 - `survival` (Elf wilds tracker): feet apart and knees soft, the hunting knife in a reverse grip low in one hand, the hatchet in the other, a terse, watchful stare to the right
 - `artistry` (Elf widow's minstrel): feet apart with his weight lazily on one hip, the gilded lute held by its neck at his side, the other hand on his hip, a lazy smile to the right
-- `negotiation` (Elf spice-road trader): feet apart, the curved knife held low in one hand, the heavy coin purse jingling in the other, a sly sidelong grin to the right
+- `negotiation` (Elf spice-road trader): a swagger with his weight rolled onto his back foot, the curved knife held low in his right hand, the coin purse tossed and caught at chest height in his left, a sly grin right
 - `leadership` (Elf lord commander): feet apart, the furled banner held upright in one hand with its top level with his head, the commander's baton held at his chest in the other, an imperious look to the right
 - `intimidation` (Elf iron warlord): feet planted wide, the huge flanged mace held head-down at his side in one gauntlet, its head resting beside his boot, a grim stare to the right
 - `lore` (Elf archive sage): feet apart with his weight on one hip, the brass astrolabe held in one hand at chest height, the rolled star chart tucked under the other arm, a wry smirk to the right
-- `smithing` (Elf forgemaster): feet planted apart, the planishing hammer in one fist at his side, the half-finished elven helm tucked under his other arm, a gruff look to the right
+- `smithing` (Elf forgemaster): feet wide, big shoulders rolled forward, the half-finished elven helm held up at chest height in his left hand, the planishing hammer hanging from his right fist, a gruff look right
 - `roguery` (Elf highborn cat burglar): feet apart, the slim silver-tipped cane planted beside him with one gloved hand on its top, the other hand on his hip, a courteous smile to the right
 - `animal-handling` (Elf royal stablemaster): feet apart, tapping the riding crop against his boot with one hand, the silver-bitted bridle looped over the other forearm, a haughty look down his nose to the right
-- `doctor` (Elf field doctor): feet apart, the silver lancet held between two fingers at chest height, the other hand resting on the satchel at his hip, a cool level gaze to the right
+- `doctor` (Elf field doctor): side-on to the right, boots together, the silver lancet upright between two fingers at chest height, the other hand on the satchel at his hip, a cool level gaze
 - `alchemy` (Elf two-vial alchemist): feet apart, both hands folded before his waist cradling the bubbling flask, the vial belt across his chest, a polite smile to the right
 
 ## windup
@@ -195,7 +195,7 @@
 ## serious
 
 - `two-handed-heavy` (Elf grove warden): feet planted wide, arms folded across his breastplate, the claymore planted point-down beside him with its hilt at his elbow, the grin gone, brows lowered in a hard stare to the right
-- `two-handed-graceful` (Elf moonblade dancer): standing with one foot forward, the nodachi held upright at his side in one hand, the other hand raised palm-out at shoulder height toward the right, the languid smile gone, cold violet eyes
+- `two-handed-graceful` (Elf moonblade dancer): feet together and side-on, the nodachi point-down along his leg, the other hand examining his nails at chest height, the languid smile gone cold, eyes sliding right
 - `polearm` (Elf pass warden): feet set wide, the glaive held at a slant across in front of his body in both hands, its butt by his left boot, barring the way, chin down, an unblinking stare to the right
 - `weapon-and-shield` (Elf highborn knight): standing with his weight on one hip, the round shield lowered at his side, the arming sword's point raised toward the right at chest height, one brow raised, a cold look down his nose
 - `dual-wield` (Elf velvet sellsword): feet planted, one long knife pointed straight to the right at arm's length, the other held reverse-grip at his chest, a flat, cold stare
@@ -207,12 +207,12 @@
 - `crossbow` (Elf border marksman): feet apart, the repeating crossbow hanging from one hand at his side, the toothpick shifted to the other corner of his mouth, the bored squint hardening to the right
 - `throwing` (Elf star slinger): crouched on the balls of his feet, one hand flat on the ground, one throwing star held flat between two fingers by his cheek, the grin gone, eyes narrowed to the right
 - `firearm` (Elf cuirassier pistoleer): feet planted, one pistol held muzzle-up beside his cheek with a thumb pulling back the hammer, the other hand on the second pistol, a sidelong stare to the right
-- `unorthodox-ranged` (Elf boomerang runner): crouched low like a sprinter at the line on bare feet, one bone boomerang in each hand, his eyes locked to the right
+- `unorthodox-ranged` (Elf boomerang runner): on one bare foot with the other knee raised, a bone boomerang held flat at eye level and sighted along, the other at his hip, the grin gone, eyes locked right
 - `fire-magic` (Elf cruel pyromancer): feet apart, one iron gauntlet slowly closing into a fist at chest height with flames squeezing out between the fingers, the sweet smile gone cold, staring right
 - `frost-magic` (Elf winter mage): feet apart, frost creeping out across the ground from his boots, one hand flat on the open grimoire's page, an icy glare to the right
-- `lightning-magic` (Elf storm caller): feet planted wide, the staff planted upright beside him, violet lightning crawling up both forearms, his hair crackling, a hard glare to the right
+- `lightning-magic` (Elf storm caller): feet apart, cracking his neck to one side, the iron-shod staff held low in one fist, violet sparks dripping off its tip, the crooked grin gone, a hard glare right
 - `dark-magic` (Elf shadow broker): feet apart, the orb raised to the height of his eyes, its shadow falling across his face, only his violet eyes glinting, staring right
-- `elemental-magic` (Elf elder elementalist): feet apart, the staff planted upright beside him, his free hand held palm-out to the right at shoulder height, the four orbs spread in a wall before it, the twinkle gone, a cold stare
+- `elemental-magic` (Elf elder elementalist): feet apart, the crystal-tipped staff angled forward in one hand toward the right, the four orbs whirling fast round him at waist height, the twinkle gone, a cold stare
 - `blood-magic` (Elf crimson hemomancer): feet apart, side-on to the right, the sickle-knife held reversed along one forearm, the other hand raised palm-out at shoulder height with three blood spheres hardening into spikes before it, a cold sneer
 - `unorthodox-magic` (Elf ink calligrapher): feet apart, the long brush held upright before his face like a sword, glowing ink dripping from its tip, narrowed eyes to the right
 - `fae` (Elf exiled fae prince): bare feet apart, the scepter's thorn tip pointed to the right, his amber eyes glowing, autumn leaves hanging frozen in the air around him
@@ -224,7 +224,7 @@
 - `unorthodox-spirit` (Elf spirit puppeteer): feet planted, both gloved hands raised before his chest with the strings drawn taut, the marionette at his hip en garde with its sword pointed right, the smile gone flat
 - `nature` (Elf wildwood druid): bare feet planted, the living staff planted upright, roots spreading from its foot across the ground, his eyes glowing green, a stern stare to the right
 - `athletics` (Elf tree trimmer): crouched low on bare feet, ready to spring, the billhook held upright close in front of him in a reverse grip, eyes fixed on the right
-- `mining` (Elf mine boss): crouched low on the balls of his boots, the pickaxe gripped short near its head in one hand, the other hand on a chisel at his straps, the lantern by his boot, eyes narrowed to the right
+- `mining` (Elf mine boss): feet apart, the pickaxe angled forward toward the right with the amber lantern hooked on its head to light the way, the other hand on a chisel at his straps, a sour suspicious squint
 - `cooking` (Elf tavern cook): feet planted, the cast-iron pan gripped low at his side, the cheese wheel under his arm, utterly silent, his eyes shadowed, a dead-still stare to the right
 - `crafting` (Elf trapsmith): feet planted wide, the snare trap held open at chest height in both hands with its jaws cocked, the mallet hanging from his harness, the soft smile gone, staring right
 - `tailoring` (Elf couturier): feet planted, side-on, the long shears pointed to the right at arm's length like a duelling blade, the other hand tucked behind his back, a cold stare to the right
@@ -250,17 +250,17 @@
 - `single-weapon` (Elf unhurried duelist): standing with his feet together, the rapier tucked point-down under one arm, both hands smoothing the front of his spotless jacket, eyes closed, humming
 - `unarmed` (Elf grove monk): standing on bare feet apart, patting the flour off his forearms in a little white puff, a warm, contented smile
 - `beast-form` (Elf wildblood shapeshifter): half-changed on planted bare feet, the stag antlers still on his brow, both fists clenched at his sides, head thrown back in a joyous roar
-- `unorthodox-melee` (Elf scythe reaper): heels together, the war scythe upright beside him, tucking one coin into the pouch at his belt, his fee, the flat stare unchanged
-- `bow` (Elf peerless archer): feet apart, the longbow lowered upright at his side, eyes closed, letting out a long relieved breath, one fist pressed to his chest
+- `unorthodox-melee` (Elf scythe reaper): feet apart, the war scythe upright beside him in one hand, plucking one stray wheat stalk off its curved blade and tucking it behind his ear, a flat, patient stare
+- `bow` (Elf peerless archer): side-on, feet apart, the longbow upright in his left hand, the right hand slowly lowering from his cheek after the last shot, eyes following it right, one long exhale
 - `crossbow` (Elf border marksman): feet apart, the crossbow propped upright on his hip in one hand, a weary shrug with the other palm turned up, an unimpressed squint
 - `throwing` (Elf star slinger): feet apart, one hand cupped to his ear for applause, the other on his hip with a throwing star between two fingers, a cocky grin
 - `firearm` (Elf cuirassier pistoleer): feet apart, one pistol spinning on his trigger finger at hip height, the other in his sash, a reckless wink to the right
-- `unorthodox-ranged` (Elf boomerang runner): a little hop with both knees tucked, one fist pumped at chest height, a boomerang in the other hand, whooping
+- `unorthodox-ranged` (Elf boomerang runner): on one bare foot with the other knee up, snatching the returning bone boomerang out of the air at head height, the second boomerang at his hip, whooping
 - `fire-magic` (Elf cruel pyromancer): feet together, blowing out the small flame on one gauntleted fingertip like a candle, the other gauntlet at his chest, a sweet, half-lidded smile
 - `frost-magic` (Elf winter mage): feet together, the closed grimoire under one arm, one snowflake resting on his raised fingertip at chest height, the faintest smile
 - `lightning-magic` (Elf storm caller): feet apart, the iron-shod staff held upright, scratching a fresh notch into its shaft with one crackling fingertip, a crooked grin
 - `dark-magic` (Elf shadow broker): feet together, the orb in one gloved hand, one finger of the other raised to his smiling lips, eyes narrowed
-- `elemental-magic` (Elf elder elementalist): feet crossed at the ankles, the staff in the crook of his arm, blowing a kiss from his fingertips with a wink, the four orbs circling his hand
+- `elemental-magic` (Elf elder elementalist): standing with his ankles crossed, the staff in the crook of one arm, juggling the four little orbs in a slow ring above his palm at chest height, a twinkling sidelong grin
 - `blood-magic` (Elf crimson hemomancer): feet apart, flicking a drop of blood off the sickle-knife with one sharp snap of the wrist, the other hand on his hip, a cold sneer
 - `unorthodox-magic` (Elf ink calligrapher): feet together, the long brush upright in one hand, dabbing the ink smudge off his fingertip with a folded handkerchief, nose in the air, a prim satisfied sniff
 - `fae` (Elf exiled fae prince): bare feet together, half hidden behind a swirl of autumn leaves at chest height, the scepter upright in one hand, peeking out with an amused smile
@@ -271,12 +271,12 @@
 - `animal-companion` (Elf falconer): bare feet apart, the eagle perched on his gauntlet held out at chest height, offering it one small treat from his fingertips, a bright earnest smile
 - `unorthodox-spirit` (Elf spirit puppeteer): feet apart, both gloved hands spread at chest height in a theatrical ta-da, the marionette at his hip striking the same pose, a polite too-wide smile
 - `nature` (Elf wildwood druid): bare feet together, the living staff upright in one hand, white flowers blooming in a ring round his feet, the other palm open low, a serene smile
-- `athletics` (Elf tree trimmer): bare feet apart, the billhook upright in one hand, a big thumbs-up from the other at chest height, a bright breathless grin
-- `mining` (Elf mine boss): feet apart, the pickaxe leaning against his leg and the lantern hanging from one hand, flicking one gold nugget up off his thumb and catching it, a sour smirk
+- `athletics` (Elf tree trimmer): bouncing on his bare toes, the billhook upright in one hand, shaking out his other arm like after a race, a bright breathless whoop
+- `mining` (Elf mine boss): feet apart, the pickaxe upright at his side with the amber lantern hung from its head, weighing a fat gold nugget on his palm, a sour, satisfied squint
 - `cooking` (Elf tavern cook): feet apart, the cheese wheel hugged to his chest in both arms with the pan hanging from one wrist, rocking it like a baby, a big belly laugh
-- `crafting` (Elf trapsmith): feet apart, a soft bow with one hand on his chest, the snare trap hanging from the other, the mallet at his belt, a gentle smile
+- `crafting` (Elf trapsmith): feet apart, the snare trap hanging from one hand, a little wind-up wooden bird fluttering off his other palm at chest height, the mallet at his belt, a gentle smile
 - `tailoring` (Elf couturier): heels together, a curt bow from the waist, the long shears held point-down at his side, the tape measure in his other hand
-- `survival` (Elf wilds tracker): feet apart, arms folded with the knife in one hand and the hatchet in the other, his head turned away with a "hmph", a faint blush
+- `survival` (Elf wilds tracker): feet apart and knees soft, flipping the hunting knife up end over end and catching it without looking, the hatchet in his other hand, a terse unimpressed 'tch'
 - `artistry` (Elf widow's minstrel): feet crossed at the ankles, the lute in one hand, touching the brim of his feathered cap with two fingers and a wink
 - `negotiation` (Elf spice-road trader): feet apart, tossing the heavy coin purse up to head height and catching it with a jingle, the curved knife back in his sash, a sly grin
 - `leadership` (Elf lord commander): feet apart, the furled banner upright in one hand and the baton tucked under that arm, a slow approving nod to the right, a rare warm smile
@@ -325,13 +325,13 @@
 - `crafting` (Elf trapsmith): sitting on his heels, the mallet and the snare trap on the ground beside him, painting the wing of one little wooden bird with a tiny brush
 - `tailoring` (Elf couturier): standing with his weight on one hip, the shears tucked under one arm, studying a seam of one folded shirt through a small magnifying glass, frowning
 - `survival` (Elf wilds tracker): sitting with one knee up, the hunting knife and the hatchet laid beside him, tying one snare loop of cord, a sly smirk
-- `artistry` (Elf widow's minstrel): standing with his feet crossed at the ankles, the lute slung on his back, sniffing one perfumed lace handkerchief with a sly smile
+- `artistry` (Elf widow's minstrel): standing with his ankles crossed, the lute slung on his back, twirling one silk favour ribbon a patron gave him round a finger, a shameless grin
 - `negotiation` (Elf spice-road trader): standing with his weight on one hip, the curved knife and the coin purse at his sash, sniffing one pinch of saffron from his fingertips, eyes closed in bliss
 - `leadership` (Elf lord commander): sitting on his heels, the furled banner and the baton laid beside him, writing a letter on one sheet on his knee with a quill, solemn and gentle
 - `intimidation` (Elf iron warlord): sitting with one knee up, the mace leaning upright against his arm, carving one small tally mark into a short stick with a knife, grim and quiet
-- `lore` (Elf archive sage): standing with his feet apart, the astrolabe and the star chart tucked under one arm, scribbling a correction in the margin of one small bard's songbook, scoffing
+- `lore` (Elf archive sage): sitting on his heels, the astrolabe and the star chart laid beside him, laying out a little battle in pebbles on the ground, jabbing a finger where the bards got it wrong
 - `smithing` (Elf forgemaster): sitting on his heels, the hammer and the helm on the ground beside him, tying a little name tag onto the hilt of one finished dagger, a soft smile
-- `roguery` (Elf highborn cat burglar): standing with his feet together, the cane hooked over his forearm, reading one small book of etiquette, nodding approvingly
+- `roguery` (Elf highborn cat burglar): standing with his feet together, the cane hooked over his forearm, holding one stolen gold pocket watch to his ear, listening to it tick, a playful smile
 - `animal-handling` (Elf royal stablemaster): sitting on his heels, the bridle and the crop laid beside him, sketching his mare in one small sketchbook on his knee, a rare soft smile
 - `doctor` (Elf field doctor): standing with his feet apart, the lancet and the satchel at his hip, holding up one glass jar with a pickled frog in it, studying it with interest
 - `alchemy` (Elf two-vial alchemist): kneeling on one knee, the flask on the ground beside him, stacking empty glass vials into one tiny pyramid, holding his breath
@@ -340,13 +340,13 @@
 
 - `two-handed-heavy` (Elf grove warden): sitting with his legs stretched out and crossed at the ankles, the claymore laid on the ground beside him, one plate of birthday cake on his lap with a single lit candle on it (A: blowing out the candle, cheeks puffed; B: a huge happy bite, frosting on his chin)
 - `two-handed-graceful` (Elf moonblade dancer): sitting with his legs folded neatly to one side, the nodachi standing upright against his arm, dozing upright with his chin raised, posed even in sleep (A: eyes closed, a tiny satisfied smile; B: one eye cracked open, checking his pose)
-- `polearm` (Elf pass warden): squatting on his heels with his forearms on his knees, the glaive leaning upright against his shoulder, chewing one strip of dried jerky (A: tearing off a bite; B: chewing slowly, eyes on the distance)
+- `polearm` (Elf pass warden): sitting on his heels, the glaive leaning upright against his shoulder, eyes closed, as still as stone, one fallen leaf settled on his collar (A: still, eyes closed; B: a slow breath, the leaf sliding off)
 - `weapon-and-shield` (Elf highborn knight): sitting sideways with his legs folded neatly, the round shield and the arming sword laid beside him, dabbing his brow with one lace handkerchief (A: dabbing his brow, eyes closed; B: inspecting the handkerchief with a sniff)
-- `dual-wield` (Elf velvet sellsword): squatting deep on his heels, both long knives laid on the ground beside him, eating dates one by one from a small cloth twist (A: a date popped into his mouth; B: the stone spat into his palm and counted)
+- `dual-wield` (Elf velvet sellsword): sitting with one knee up and his wrist on it, both long knives laid beside him, eyes closed, timing his own break by counting under his breath (A: lips moving, counting; B: one eye open, unimpressed)
 - `single-weapon` (Elf unhurried duelist): sitting cross-legged, the rapier laid on the ground beside him, humming with his eyes closed, swaying gently (A: humming, the head tilted to one side; B: humming, the head tilted to the other side)
 - `unarmed` (Elf grove monk): sitting on his heels, eating one warm sweet bun held in both big hands, steam curling off it (A: a big happy bite; B: chewing, eyes closed in bliss)
 - `beast-form` (Elf wildblood shapeshifter): sitting on the ground with his knees apart and his forearms resting on them, panting hard, chest heaving, still grinning (A: the head tipped back, panting; B: shaking the sweat out of his mane with a laugh)
-- `unorthodox-melee` (Elf scythe reaper): sitting cross-legged, the war scythe laid on the ground beside him, eating one hunk of brown bread (A: tearing off a bite; B: chewing slowly, eyes half-closed)
+- `unorthodox-melee` (Elf scythe reaper): sitting on the ground with one knee up, the war scythe planted upright beside him, one arm hooked round its haft, eyes closed (A: eyes closed, unmoving; B: a polite, chilling smile)
 - `bow` (Elf peerless archer): kneeling on one knee with the longbow planted upright before him, both hands on its grip, his forehead resting against the upper limb (A: eyes closed, still; B: a slow breath out, the shoulders dropping)
 - `crossbow` (Elf border marksman): sitting with his legs stretched out and crossed at the ankles, the crossbow laid across his thighs, holding one tin mug of black coffee (A: a slow sip; B: a weary sigh, steam rising off the mug)
 - `throwing` (Elf star slinger): sitting with his knees drawn up, the star belt at his hip, his face hidden in his folded forearms after being praised (A: face hidden in his arms, ears red; B: peeking up over his arms, a flustered grin)
@@ -356,7 +356,7 @@
 - `frost-magic` (Elf winter mage): curled up on his side on the ground, knees drawn in, the grimoire hugged to his chest, dozing (A: asleep, frost forming on his lashes; B: a small shiver, curling tighter)
 - `lightning-magic` (Elf storm caller): sitting on the ground with his back against the staff standing upright behind him, his legs stretched out and crossed at the ankle, his hands laced behind his head (A: eyes shut, a smug half-grin; B: one eye cracked open, a spark popping off his hair)
 - `dark-magic` (Elf shadow broker): kneeling upright on his heels, hands resting on his thighs, the orb floating beside his knee, breathing slowly with his eyes closed (A: a slow breath in; B: a slow breath out, the shadows settling)
-- `elemental-magic` (Elf elder elementalist): sitting with his legs stretched out and crossed at the ankles, the staff laid beside him, the four orbs hovering low, nibbling one piece of candied ginger (A: a small nibble; B: a contented chuckle, eyes closed)
+- `elemental-magic` (Elf elder elementalist): sitting with his legs folded to one side, the staff laid beside him, the four orbs settled on the ground round him, his chin propped on one hand (A: a slow wink to the right; B: a lazy yawn)
 - `blood-magic` (Elf crimson hemomancer): sitting with his legs folded to one side, the sickle-knife laid beside him, eating one blood orange segment by segment (A: a segment bitten; B: peeling the next, an unimpressed look)
 - `unorthodox-magic` (Elf ink calligrapher): sitting very straight with his legs stretched out and crossed at the ankle, the brush laid neatly beside him, one cup of barley tea balanced on his round belly in both hands (A: a tiny, precise sip; B: the cup set back on his belly, a satisfied hum)
 - `fae` (Elf exiled fae prince): sitting with his bare feet folded to one side, the scepter laid in his lap, sipping honeydew from one tiny acorn cup (A: a dainty sip; B: a slow, pleased blink)
@@ -368,21 +368,21 @@
 - `unorthodox-spirit` (Elf spirit puppeteer): sitting with his legs folded to one side, the knee-high marionette slumped beside him against his knee, sipping one small glass of cherry cordial (A: a small sip; B: patting the marionette's wooden head)
 - `nature` (Elf wildwood druid): standing on bare feet apart, his back leaned against the living staff planted upright behind him, arms folded, eyes closed (A: eyes closed, a slow breath; B: a white flower opening on the staff by his shoulder)
 - `athletics` (Elf tree trimmer): sitting with his knees drawn up, the billhook laid beside him, soaked through, wringing out the hem of his clinging shirt with both hands (A: wringing, water dripping; B: shaking his wet hair, a grin)
-- `mining` (Elf mine boss): squatting deep on his heels, the pickaxe and the lantern beside his boots, eating one cold boiled potato (A: a big bite; B: chewing, a sour look at it)
+- `mining` (Elf mine boss): sitting on the ground with his knees apart, the pickaxe and the lantern beside his boots, wiping the soot off his face with one rag (A: the rag dragged across his face; B: a sooty scowl, the rag lowered)
 - `cooking` (Elf tavern cook): sitting on the ground with his legs stretched out wide, the pan in his lap, nibbling one thin sliver cut from the cheese wheel beside him (A: a nibble, eyes closed in delight; B: a happy hum, patting his belly)
-- `crafting` (Elf trapsmith): sitting with one knee up, the mallet and the snare trap beside him, holding one big mug of warm milk in both hands (A: a long sip; B: a milk moustache, a contented sigh)
+- `crafting` (Elf trapsmith): sitting with one knee up, the mallet and the snare trap beside him, his big hands folded on his round belly, dozing (A: eyes closed, a gentle smile; B: a soft whistling snore)
 - `tailoring` (Elf couturier): sitting with his legs folded to one side, the shears laid beside him, nursing one pricked fingertip (A: the fingertip held up, a wince; B: the fingertip rubbed, a sigh)
 - `survival` (Elf wilds tracker): squatting on his heels, the hatchet and the knife stuck in the ground beside him, gnawing one roast rabbit leg (A: tearing off a bite; B: chewing, eyes darting about)
 - `artistry` (Elf widow's minstrel): sitting with his knees drawn up, the gilded lute hugged against his chest, dozing (A: a soft snore; B: a lazy smile in his sleep)
-- `negotiation` (Elf spice-road trader): sitting with one knee up and his forearm on it, the curved knife and the coin purse at his sash, sipping one small glass of mint tea (A: a slow sip; B: a sly, contented sigh)
+- `negotiation` (Elf spice-road trader): sitting with one knee up and his forearm on it, the curved knife and the coin purse at his sash, eyes half-closed, idly jingling the purse (A: a soft jingle, a sly smile; B: a long contented sigh)
 - `leadership` (Elf lord commander): sitting with his legs stretched out and crossed at the ankle, leaning back on both hands, the furled banner and the baton beside him (A: the head tilted to one side, a stretch of the neck; B: the head rolled back, a deep breath)
-- `intimidation` (Elf iron warlord): sitting cross-legged, the mace laid on the ground beside him, eating rice from one small bowl with chopsticks (A: a mouthful raised; B: chewing slowly, eyes closed)
+- `intimidation` (Elf iron warlord): sitting on the ground with one knee up, the mace leaning upright against that knee, head bowed, eyes closed (A: head bowed, still; B: a slow heavy breath out)
 - `lore` (Elf archive sage): sitting with his legs stretched out and crossed at the ankles, the star chart and the astrolabe laid beside him, eating sunflower seeds from one small paper twist (A: cracking a seed; B: flicking the shell away with a wry look)
 - `smithing` (Elf forgemaster): sitting with his knees apart, the hammer and the helm beside him, gulping from one big clay jug of cold water (A: the jug tipped up, gulping; B: water splashing down his chest, a gruff sigh)
-- `roguery` (Elf highborn cat burglar): sitting on the ground with one leg crossed over the other knee, the cane laid beside him, sipping one cup of black tea with his little finger raised (A: a delicate sip; B: a satisfied little sigh)
+- `roguery` (Elf highborn cat burglar): sitting on the ground with one leg crossed over the other knee, the cane laid beside him, buffing his nails on the silk cravat (A: buffing the nails, eyes half-lidded; B: inspecting them, a pleased little smile)
 - `animal-handling` (Elf royal stablemaster): kneeling on one knee, the crop and the bridle laid beside him, crunching one sugar cube meant for his mare (A: the sugar cube popped into his mouth; B: a guilty crunch)
-- `doctor` (Elf field doctor): kneeling on his heels, the satchel and the lancet beside him, eating one plain cracker in small precise bites (A: a small bite; B: a crumb brushed away)
-- `alchemy` (Elf two-vial alchemist): kneeling in seiza, the bubbling flask beside him, sipping one cup of rose-petal tea (A: a small sip; B: a polite sigh)
+- `doctor` (Elf field doctor): standing with his feet apart, the satchel at his hip with the lancet tucked in its strap, arms folded, eyes closed, rolling his stiff neck (A: a neck crack, eyes closed; B: a curt satisfied nod)
+- `alchemy` (Elf two-vial alchemist): kneeling in seiza, the bubbling flask beside him, his hands folded in his lap, eyes closed, a polite smile (A: eyes closed, the flask bubbling softly; B: one eye open, checking the flask)
 
 ## work
 
@@ -482,24 +482,24 @@
 
 ## shocked
 
-- `two-handed-heavy` (Elf grove warden): cartoonish shock: the eyes turned to two tiny dots, the jaw dropped long and slack, a big sweat drop, a few shock lines beside his head
+- `two-handed-heavy` (Elf grove warden): cartoonish shock: frozen mid-count with three fingers up by his cheek, the eyes two blank dots, a little puff of steam from one ear
 - `two-handed-graceful` (Elf moonblade dancer): flustered horror: both hands flying to his cheeks, the eyes wide, the mouth open in a silent shriek, a pink flush across his face
 - `polearm` (Elf pass warden): frozen: the calm stare unmoved, a long "..." speech bubble beside his head, a single sweat drop sliding down his temple
 - `weapon-and-shield` (Elf highborn knight): indignant: one brow shot up to his hairline, nostrils flared, the mouth open in an affronted gasp, a flush of outrage on his cheeks
-- `dual-wield` (Elf velvet sellsword): frozen: the bored half-smile stuck in place, one eye twitching, a sweat drop sliding down his cheek
+- `dual-wield` (Elf velvet sellsword): indignant: one brow lifted a cold fraction, the lips pressed into a thin offended line, the nostrils pinched, as if adding the insult to the bill
 - `single-weapon` (Elf unhurried duelist): cartoonish shock: frozen mid-hum with the lips still pursed, the eyes popped into two tiny dots, a little music note dropping, a big sweat drop
 - `unarmed` (Elf grove monk): cartoonish shock: the calm eyes turned to two tiny dots, a small round "o" mouth, a puff of flour bursting off his shoulders
 - `beast-form` (Elf wildblood shapeshifter): cartoonish shock: his wild mane shooting straight up on end, the eyes bulging with pinprick pupils, teeth clenched in a stunned grimace
 - `unorthodox-melee` (Elf scythe reaper): frozen: the flat stare unchanged, the pupils shrunk to pinpricks, a single bead of sweat, the mouth a short straight line
 - `bow` (Elf peerless archer): flustered: a sharp gasp, one hand flying to his chest, the eyes wide and glistening, a sweat drop on the brow
 - `crossbow` (Elf border marksman): cartoonish shock: the bored squint popped open into two big white circles, a flat squiggle mouth, the toothpick dropping, a sweat drop
-- `throwing` (Elf star slinger): flustered: his face bright red, steam puffing from his ears, a wobbly line mouth, the eyes squeezed into arcs
+- `throwing` (Elf star slinger): flustered: the cocky grin melting into a bashful wobble, his long ears drooping and gone red at the tips, one hand rubbing his nose
 - `firearm` (Elf cuirassier pistoleer): indignant: the brows shot up, the mouth wide open in a "you cheated?!" shout, a cross-shaped vein mark on his brow
-- `unorthodox-ranged` (Elf boomerang runner): cartoonish shock: the eyes turned to big round white circles, a wavy squiggle mouth, a huge sweat drop on his temple
-- `fire-magic` (Elf cruel pyromancer): indignant: the sweet smile frozen and twitching at one corner, a cross-shaped vein mark, a thin puff of smoke rising from his hair
+- `unorthodox-ranged` (Elf boomerang runner): cartoonish shock: the eyes popping out of his head like saucers, the jaw dropped, the bright grin gone to a wobbly O
+- `fire-magic` (Elf cruel pyromancer): frozen: the sweet smile unbroken but the eyes gone flat and dead, a little flame flickering up from his gauntleted fingertips
 - `frost-magic` (Elf winter mage): flustered: a pink flush breaking through his cold face, the eyes wide, the mouth a small "o", a puff of frosty breath
-- `lightning-magic` (Elf storm caller): cartoonish shock: his hair and brows standing straight up with crackling static, the eyes turned to wide white circles, teeth clenched in a stunned grin
-- `dark-magic` (Elf shadow broker): frozen: the patient eyes opened fully for once, the gentle smile stuck in place, a single bead of sweat on his brow
+- `lightning-magic` (Elf storm caller): cartoonish shock: the hair blasted straight back and smoking, the eyes two tiny dots, the teeth bared in a jagged 'oi!'
+- `dark-magic` (Elf shadow broker): cartoonish shock: the all-knowing smile frozen, the eyes turned to two calm blank dots, a small puff of shadow escaping from his collar
 - `elemental-magic` (Elf elder elementalist): cartoonish shock: his silver brows flying up, the eyes turned to two tiny dots, his beard bristling straight out
 - `blood-magic` (Elf crimson hemomancer): indignant: the cold sneer twisted into an outraged "tch", the brows knit hard, a cross-shaped vein mark on his temple
 - `unorthodox-magic` (Elf ink calligrapher): cartoonish shock: a fat ink blot splattered across one cheek, the eyes turned to white circles, a wobbly squiggle mouth
@@ -512,18 +512,18 @@
 - `unorthodox-spirit` (Elf spirit puppeteer): cartoonish shock: the too-wide smile frozen and stretched, the eyes turned to blank white circles, a huge sweat drop
 - `nature` (Elf wildwood druid): indignant: an outraged gasp, the brows shot up, a few white petals falling from his crown
 - `athletics` (Elf tree trimmer): cartoonish shock: dizzy spiral eyes, a wobbly zigzag mouth, water drops flying off his hair
-- `mining` (Elf mine boss): frozen: the face drained pale, blue shadow lines down his forehead, beads of sweat, the squint frozen wide open
-- `cooking` (Elf tavern cook): cartoonish shock: the eyes bulging as big white circles, the cheeks puffed out, his moustache standing on end, a wobbly squiggle mouth
+- `mining` (Elf mine boss): indignant: the sour squint gone sharp, the lip curled off his teeth, the jaw jutted, a disgusted 'tch'
+- `cooking` (Elf tavern cook): cartoonish shock: a jolly song cut off mid-note, the mouth still a round O, the eyes popped huge, the moustache springing straight out on both sides
 - `crafting` (Elf trapsmith): flustered: a sheepish, startled look and a small "eep", one big hand rubbing the back of his neck, a big sweat drop
-- `tailoring` (Elf couturier): indignant: the brows shot up, the mouth open in a shrill scold, a cross-shaped vein mark, his face going red
+- `tailoring` (Elf couturier): frozen stiff: the brows shot up, the mouth clamped shut in horror, a threaded needle stopped between his fingers at his chin
 - `survival` (Elf wilds tracker): flustered: a furious blush, the eyes wide, the mouth open mid-snap in a "wh-what?!"
 - `artistry` (Elf widow's minstrel): cartoonish shock: a loud gulp, the eyes turned to two tiny dots, a big sweat drop, the cap's feather drooping
-- `negotiation` (Elf spice-road trader): flustered: a nervous grin of gritted teeth, the eyes darting to the side, a sweat drop
+- `negotiation` (Elf spice-road trader): caught out: the sly grin frozen, both long ears drooping, the coin purse clutched to his chest
 - `leadership` (Elf lord commander): frozen: stiff as a post, the brows shot high, the jaw dropped open in a stunned bark, a sweat drop
 - `intimidation` (Elf iron warlord): frozen: the grim stare locked in place, one brow twitching, a single sweat drop sliding down his temple
 - `lore` (Elf archive sage): cartoonish shock: a strangled cough, the eyes turned to two tiny dots, his long white hair poofing straight up
 - `smithing` (Elf forgemaster): flustered: a gruff flush spreading over his sooty cheeks, the eyes wide, the mouth opening and closing, a big sweat drop
-- `roguery` (Elf highborn cat burglar): flustered: the eyes wide, one gloved hand pressed over his mouth, a small gasp, a faint flush
+- `roguery` (Elf highborn cat burglar): indignant: the courteous smile stiffening, the moustache twitching, one gloved finger raised by his chin to object
 - `animal-handling` (Elf royal stablemaster): flustered: a deep flush rising up his face, the eyes wide, his haughty composure collapsing into a sputter
 - `doctor` (Elf field doctor): frozen: a flat blink, the eyes turned to dots, a single sweat drop, the mouth a short flat line
 - `alchemy` (Elf two-vial alchemist): cartoonish shock: a vial bursting in a puff of smoke in front of his face, soot on his cheeks, the eyes turned to two tiny dots
