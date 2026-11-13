@@ -19,7 +19,7 @@ import { TRAINING, lessonLines } from './training';
 import { buildingWp, outputToggles, servicePoints, staffOf, wpCtx } from './wp';
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
-import { NEED_OF, WORK_ORDER, boostFactor, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
+import { NEED_OF, WORK_ORDER, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
 const EPS = 1e-9;
@@ -46,8 +46,6 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
   s.base.output = {};
   s.base.wp = {};
   s.base.made = {};
-  s.base.madeMore = {};
-  s.base.madePlain = {};
   s.base.starved = {};
   for (const name of WORK_ORDER) {
     const b = s.base.buildings[name];
@@ -72,10 +70,8 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
     s.base.wp[name] = w;
     s.base.output[name] = out;
     // D-0549: the tile plan buildingWp ran (D-0406's Output event is in its units, never in the work output) is the week's making
-    const { made, plain, more, starved } = isProduction(name) && w.tiles ? applyTiles(s, b, w.tiles) : { made: {}, plain: {}, more: {}, starved: {} };
+    const { made, starved } = isProduction(name) && w.tiles ? applyTiles(s, b, w.tiles) : { made: {}, starved: {} };
     if (Object.keys(made).length) s.base.made[name] = made; // D-0453: the boosts' payback reads last week's making per building
-    if (Object.keys(plain).length) s.base.madePlain[name] = plain; // ... and the units its WP made before the boosts
-    if (Object.keys(more).length) s.base.madeMore[name] = more; // ... capped where the target or inputs, not WP, bound it
     if (Object.keys(starved).length) s.base.starved[name] = starved; // ... and the goods it skipped for short inputs, with those inputs
     present.forEach((m, i) => {
       const share = raw > 0 ? powers[i]! / raw : 0;
@@ -96,19 +92,15 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
 
 /**
  * D-0549: make what the week's tile plan says (tiles.ts planTiles, run against this stock by buildingWp): each tile's units in, its
- * recipe's inputs out (one unit each a unit made). D-0453's boosts are in the plan's units; `plain` is the units before them (what the
- * WP made alone, each good / its boostFactor). `more`: for each good made, the most extra units the building could have made of it
- * with more output (the boosts' payback caps its gain there): 0 when work was left over or a tile of it stopped at its target or ran
- * out of an input, else its target's room and the units its inputs in stock cover; absent: unbounded. `starved`: each good a tile
- * skipped for short inputs, with the inputs short.
+ * recipe's inputs out (one unit each a unit made); the boosts are in the plan's units. `starved`: each good a tile skipped for short
+ * inputs, with the inputs short. On Auto, the planner's paint stays on the tiles.
  */
-function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Record<string, number>; plain: Record<string, number>; more: Record<string, number>; starved: Record<string, string[]> } {
-  const made: Record<string, number> = {}, starved: Record<string, string[]> = {}, bound = new Set<string>();
+function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Record<string, number>; starved: Record<string, string[]> } {
+  const made: Record<string, number> = {}, starved: Record<string, string[]> = {};
   if (plan.auto) b.tiles = plan.tiles.map(r => r.good); // the Auto planner's paint stays on the tiles (Manual picks up from it)
   for (const r of plan.tiles) {
     if (!r.good) continue;
     if (r.state === 'skip' && r.why === 'input' && !starved[r.good]) starved[r.good] = r.needs ?? [];
-    if (r.state === 'target' || r.needs?.length || (r.state === 'skip' && (r.why === 'target' || r.why === 'input'))) bound.add(r.good);
     if (r.units <= EPS) continue;
     for (const x of r.recipe) { s.stock[x] = (s.stock[x] ?? 0) - r.units; flow(s, x, 'drawn', r.units); }
     s.stock[r.good] = (s.stock[r.good] ?? 0) + r.units;
@@ -116,15 +108,7 @@ function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Rec
     add(made, r.good, r.units);
   }
   for (const g of Object.keys(s.stock)) if (Math.abs(s.stock[g]!) < EPS) s.stock[g] = 0;
-  const plain = Object.fromEntries(Object.entries(made).map(([g, n]) => [g, n / boostFactor(b.boosts?.[g] ?? 0)]));
-  const more: Record<string, number> = {}, targets = b.targets ?? {};
-  for (const g of Object.keys(made)) {
-    if (plan.unused > EPS || bound.has(g)) { more[g] = 0; continue; } // not bound by WP: a boost makes no more
-    const room = targets[g] == null ? Infinity : targets[g]! - (s.stock[g] ?? 0);
-    const cap = Math.min(room, ...plan.tiles.filter(r => r.good === g && r.recipe.length).map(r => Math.min(...r.recipe.map(x => s.stock[x] ?? 0))));
-    if (cap < Infinity) more[g] = Math.max(0, cap);
-  }
-  return { made, plain, more, starved };
+  return { made, starved };
 }
 
 /**

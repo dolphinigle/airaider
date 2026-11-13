@@ -54,7 +54,7 @@ describe('D-0549: the tile plan', () => {
     b.tiles = ['gruel', 'bread', 'juice'];
     s.stock.fruit = 5;
     const p = planTiles(s, b, { goods: b.tiles, workers: W(3), eff: 1 });
-    const g = p.tiles[0]!, y = tileYield(b, 'gruel', 1);
+    const g = p.tiles[0]!, y = tileYield('gruel', 1);
     expect(g.state).toBe('part'); expect(g.needs).toEqual(['grain']);
     expect(g.share).toBeCloseTo(0.3 / y); expect(g.units).toBeCloseTo(0.3);
     expect(p.tiles[1]).toMatchObject({ state: 'skip', why: 'input', needs: ['grain'] });

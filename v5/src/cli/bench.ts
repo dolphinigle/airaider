@@ -2,7 +2,7 @@
 // the progress metrics. `npm run -s cli -- bench --seeds 4 --weeks 120 [--set quest.goodsDiscount=0.4,base.wpToGold=8]`.
 // Reads the engine's history lines (one per week) plus what it sees between steps (gold in and out, the goal at End week).
 
-import { FOOD_GOODS, P, RATION_GOOD, boostFactor, boostTotals, choices, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
+import { FOOD_GOODS, P, RATION_GOOD, boostPct, boostTotals, choices, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { BUILDINGS, GOODS } from '../engine/data';
 import { squadLevel } from '../engine/quest/board';
@@ -364,7 +364,7 @@ function rationsTable(runs: SeedRun[]): string {
 function boostsTable(runs: SeedRun[]): string {
   return runs.map(r => {
     const t = boostTotals(r.final), spent = r.weeks.reduce((a, w) => a + w.goldSpent, 0), first = r.weeks.find(w => w.boosts > 0)?.week;
-    const mult = Object.values(r.final.base.buildings).flatMap(b => Object.entries(b.boosts ?? {}).map(([g, n]) => `${g}@${b.name} ×${r1(boostFactor(n))}`));
+    const mult = Object.values(r.final.base.buildings).flatMap(b => Object.entries(b.boosts ?? {}).map(([g, n]) => `${g}@${b.name} +${Math.round(boostPct(n) * 100)}%`));
     return `seed ${r.seed}: ${t.copies} boosts, ${t.gold} g (${pct(t.gold / Math.max(1, spent))} of gold spent at home) · first week ${first ?? '-'} · end factors ${mult.join(', ') || 'none'}`;
   }).join('\n');
 }

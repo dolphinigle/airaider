@@ -9,7 +9,7 @@ import { BUILDINGS, GOODS } from '../data';
 import type { BuildingState, GameState, TilePlan, TileRow } from '../types';
 import { haltsGood } from '../calendar';
 import { activeNodes } from './rules';
-import { boostFactor, isProduction, treeOf, unitWork } from './tree';
+import { isProduction, treeOf, unitWork } from './tree';
 
 const EPS = 1e-9;
 
@@ -44,8 +44,23 @@ export function tileTotals(s: GameState): { tiles: number; gold: number } {
   return { tiles, gold };
 }
 
-/** Units of a good one full tile (1 base WP) makes: the WP's units at the good's own work (D-0302) × its output boost (D-0453). */
-export const tileYield = (b: BuildingState, good: string, eff: number): number => (eff * boostFactor(b.boosts?.[good] ?? 0)) / unitWork(good);
+/** Units of a good one full tile (1 base WP) makes: the WP's units at the good's own work (D-0302); `eff` the building's (with the
+ *  week's scale), `boost` the good's own boost Effectiveness on the same scale (D-0549). */
+export const tileYield = (good: string, eff: number, boost = 0): number => (eff + boost) / unitWork(good);
+/**
+ * D-0549: each good's boost Effectiveness at a building: pct × its copies, each copy at its Prestige entry's efficiency (held like every
+ * Prestige cost, D-0292: a shortfall dims the newest boost first; a disabled copy adds nothing). Added to the building's Effectiveness
+ * for that good's tiles only.
+ */
+export function boostMods(s: GameState, b: BuildingState): Record<string, number> {
+  const out: Record<string, number> = {};
+  for (const e of s.base.prestige.entries) {
+    if (e.kind !== 'boost' || e.building !== b.name || e.disabled || !e.node) continue;
+    const g = e.node.slice('boost:'.length).split('#')[0]!;
+    out[g] = (out[g] ?? 0) + P.base.boost.pct * e.eff;
+  }
+  return out;
+}
 
 /** D-0549: the Auto tiles research is offered once any production building stands at tier 2 (and is not bought yet). */
 export const autoNodeReady = (s: GameState): boolean => !s.base.autoTiles && Object.values(s.base.buildings).some(b => isProduction(b.name) && b.tier >= 2);
@@ -59,6 +74,7 @@ export interface PlanInput {
   goods: (string | null)[]; // the painting this week
   workers: PlanWorker[];    // the workers present, in slot order
   eff: number;              // units a WP: the building's Effectiveness × Prestige efficiency × the week's Output event (goods only, D-0406)
+  boost?: Record<string, number>; // D-0549: each good's boost Effectiveness, on the same scale (× efficiency × the Output event)
   auto?: boolean;
 }
 
@@ -87,7 +103,7 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
     const recipes = recipesAt(b.name, g), recipe = recipes.length ? recipes.find(rc => rc.every(i => (stock[i] ?? 0) > EPS)) : [];
     if (!recipe) return skip('input', recipes.map(rc => rc.filter(i => (stock[i] ?? 0) <= EPS)).sort((p, q) => p.length - q.length)[0] ?? []);
     if (rem <= EPS) { idle++; return { ...r, state: 'idle' }; }
-    const pf = tileYield(b, g, x.eff), cap = Math.min(1, rem);
+    const pf = tileYield(g, x.eff, x.boost?.[g]), cap = Math.min(1, rem);
     const room = tgt == null ? Infinity : (tgt - have) / pf;
     const roomIn = Math.min(Infinity, ...recipe.map(i => (stock[i] ?? 0) / pf));
     const fill = Math.max(0, Math.min(cap, room, roomIn)), units = fill * pf;
@@ -121,7 +137,7 @@ export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'go
     const g = ok.sort((p, q) => (stock[p] ?? 0) - (stock[q] ?? 0))[0];
     if (!g) return cur;
     reach++;
-    const pf = tileYield(b, g, x.eff), tgt = targets[g], recipe = recipesAt(b.name, g).find(rc => rc.every(i => (stock[i] ?? 0) > EPS)) ?? [];
+    const pf = tileYield(g, x.eff, x.boost?.[g]), tgt = targets[g], recipe = recipesAt(b.name, g).find(rc => rc.every(i => (stock[i] ?? 0) > EPS)) ?? [];
     const fill = Math.max(0, Math.min(1, rem, tgt == null ? Infinity : (tgt - (stock[g] ?? 0)) / pf, ...recipe.map(i => (stock[i] ?? 0) / pf)));
     rem -= fill;
     stock[g] = (stock[g] ?? 0) + fill * pf;

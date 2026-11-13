@@ -13,7 +13,7 @@ import { applyRosterCommand, canLevelUp, maxHp, pitOutput, wage, xpBar, type XpB
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { needFree, outputMult } from '../events/read';
-import { lastGood, recipesAt, tilePrice, tileYield } from '../base/tiles';
+import { boostMods, lastGood, recipesAt, tilePrice, tileYield } from '../base/tiles';
 import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, PRESTIGE_RAISES, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph, traitGlyph } from '../data';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
 import { figText } from '../base/wp';
@@ -320,9 +320,9 @@ export function tileView(s: GameState, name: string): TileView | null {
   if (!b || !isProduction(name)) return null;
   const p = projectWeek(s), w = p.projected.base.wp[name] ?? buildingWp(p.projected, name), plan = w.tiles;
   if (!plan) return null;
-  const eff = w.eff * outputMult(s, name), cells = plan.tiles.map((r, i) => tileCell(r, i, b));
+  const eff = w.eff * outputMult(s, name), mods = boostMods(s, b), cells = plan.tiles.map((r, i) => tileCell(r, i, b));
   const goods = unlockedGoods(s, b).map((g): TileGood => ({
-    good: g, icon: goodGlyph(g), tiles: b.tiles.filter(x => x === g).length, units: plan.made[g] ?? 0, perTile: tileYield(b, g, eff),
+    good: g, icon: goodGlyph(g), tiles: b.tiles.filter(x => x === g).length, units: plan.made[g] ?? 0, perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * outputMult(s, name)),
     stock: s.stock[g] ?? 0, target: b.targets?.[g] ?? null, inputs: [...new Set(recipesAt(name, g).flat())].map(x => ({ good: x, icon: goodGlyph(x), have: s.stock[x] ?? 0 })),
   }));
   const jobs = jobsOf(name), wi = jobs.findIndex(j => j.kind === 'worker');

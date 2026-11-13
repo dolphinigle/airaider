@@ -1788,8 +1788,10 @@ function boostAct(s: GameState): Act | null {
   if (!cs.length) return null;
   const top = candidates(s)[0];
   const keep = goldReserve(s) + rationBaseGold(s) + (top?.gold ?? 0) + HABITS.boostKeepWeeks * weeklyWages(s);
-  const best = cs.map(c => ({ c, gold: Number(c.preview?.gold ?? 0), pb: c.preview?.payback as number | null | undefined }))
-    .filter(x => x.pb != null && x.pb <= HABITS.boostPaybackWeeks && s.gold - x.gold >= keep)
+  // D-0549: a boost holds Prestige too: only Prestige to spare (past the top goal's and the margin a player keeps free, so it never dims the base)
+  const spare = prestigeFree(s) - (top?.prestige ?? 0) - HABITS.prestigeMargin * s.base.prestige.held;
+  const best = cs.map(c => ({ c, gold: Number(c.preview?.gold ?? 0), pr: Number(c.preview?.prestige ?? 0), pb: c.preview?.payback as number | null | undefined }))
+    .filter(x => x.pb != null && x.pb <= HABITS.boostPaybackWeeks && s.gold - x.gold >= keep && x.pr <= spare)
     .sort((a, b) => a.pb! - b.pb! || a.gold - b.gold)[0];
   return best ? { at, cmd: best.c.cmd } : null;
 }

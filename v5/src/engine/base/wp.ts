@@ -11,7 +11,7 @@ import { awayNow, taughtStudents } from './training';
 import { activeNodes, activeSlots, buildingModParts, jobsOf, nodeEffs, sumMods, tierWeight, workerMods, workerW } from './rules';
 import { NEED_OF, goodValue, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, treeOf, type NodeDef } from './tree';
 import { outputMult } from '../events/read';
-import { autoOn, autoPaint, planTiles, type PlanWorker } from './tiles';
+import { autoOn, autoPaint, boostMods, planTiles, type PlanWorker } from './tiles';
 
 const EPS = 1e-9;
 
@@ -71,8 +71,9 @@ export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
   // D-0549: a production building's Base WP is the work its tiles take (the plan runs before the sum: min(the workers' work, the workable tiles))
   let plan: TilePlan | undefined;
   if (isProduction(name) && hasJob) {
-    const workers = st.present.map((m, i) => ({ id: m.id, power: st.powers[i]! })), eff = E * b.eff * outputMult(s, name), auto = autoOn(s, b);
-    plan = planTiles(s, b, { goods: auto ? autoPaint(s, b, { workers, eff }).tiles : b.tiles, workers, eff, auto }); // D-0549: Auto paints, then the same plan
+    const workers = st.present.map((m, i) => ({ id: m.id, power: st.powers[i]! })), scale = b.eff * outputMult(s, name), eff = E * scale, auto = autoOn(s, b);
+    const boost = Object.fromEntries(Object.entries(boostMods(s, b)).map(([g, v]) => [g, v * scale]));
+    plan = planTiles(s, b, { goods: auto ? autoPaint(s, b, { workers, eff, boost }).tiles : b.tiles, workers, eff, boost, auto }); // D-0549: Auto paints, then the same plan
   }
   const base = plan ? plan.used : hasJob ? standing + st.raw : 1;
   const job = jobs.find(j => j.kind === 'worker');
@@ -152,9 +153,9 @@ export const raisesText = (rs: readonly Raise[]): string => rs.map(raiseText).jo
  * read it: training's awayNow), against the stock now: the workers, the units a WP (Effectiveness × efficiency × the Output event)
  * and the plan buildingWp runs. The auto-player and the Auto previews read it; the week runs the same plan at the building's turn.
  */
-export function weekTiles(s: GameState, name: string, ctx: WpCtx = wpCtx(s, awayNow(s))): { workers: PlanWorker[]; eff: number; plan: TilePlan | undefined } {
+export function weekTiles(s: GameState, name: string, ctx: WpCtx = wpCtx(s, awayNow(s))): { workers: PlanWorker[]; eff: number; boost: Record<string, number>; plan: TilePlan | undefined } {
   const b = s.base.buildings[name];
-  if (!b || !isProduction(name)) return { workers: [], eff: 0, plan: undefined };
-  const st = staffOf(s, b, ctx), w = buildingWp(s, name, { ctx, staff: st });
-  return { workers: st.present.map((m, i) => ({ id: m.id, power: st.powers[i]! })), eff: w.eff * outputMult(s, name), plan: w.tiles };
+  if (!b || !isProduction(name)) return { workers: [], eff: 0, boost: {}, plan: undefined };
+  const st = staffOf(s, b, ctx), w = buildingWp(s, name, { ctx, staff: st }), scale = b.eff * outputMult(s, name);
+  return { workers: st.present.map((m, i) => ({ id: m.id, power: st.powers[i]! })), eff: w.eff * outputMult(s, name), boost: Object.fromEntries(Object.entries(boostMods(s, b)).map(([g, v]) => [g, v * scale])), plan: w.tiles };
 }

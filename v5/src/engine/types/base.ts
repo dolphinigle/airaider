@@ -39,7 +39,7 @@ export interface BuildingState {
   tiles: (string | null)[]; // D-0549: a production building's tiles in grid order, each painted with one good (a workshop's: a station running one recipe) or empty (null); [] for every other building
   auto?: boolean;          // D-0549: the Auto switch (once the Auto tiles research is bought): the planner paints the tiles itself, lowest stock first until the make-until target (tiles.ts autoPaint)
   targets?: Record<string, number>; // D-0324: make-until targets by good; a ticked good at or over its target is not made (absent: none)
-  boosts?: Record<string, number>;  // D-0453: output boosts bought here, by good → copies (endless, gold only; absent: none); tree.ts boostFactor
+  boosts?: Record<string, number>;  // D-0453, D-0549: boosts bought here, by good → copies (endless; each holds a Prestige entry); tiles.ts boostMods
   goldLevels?: number;     // D-0491: gold-branch levels bought here (a building that is neither production nor housing; gold only; absent: none); rules.ts buildingMods
   relicWants: Want[];      // its one relic slot's wants: Job skill, the Job skill's attribute, theme Style, one random (D-0299, D-0303, D-0431); the relic: Relic.slot
   relicAsk: RelicType[];   // D-0427: the Type(s) its slot takes ("A or B"), dealt when built (D-0431); [] for housing (its slots are its rooms')
@@ -52,7 +52,7 @@ export interface BuildingState {
 /** One Prestige-paid thing in the in-use list (prestige.md). Oldest first; Enable moves it to the end. */
 export interface PrestigeEntry {
   id: string;
-  kind: 'research' | 'upgrade';
+  kind: 'research' | 'upgrade' | 'boost'; // D-0549: a boost copy holds its Prestige too (node 'boost:<good>#<copy>')
   building: string;        // the researched building, or the building whose tree the node is in ('' for the global relic-slot node)
   node: string | null;     // upgrade: the tree node id (and copy, e.g. 'slot#2')
   label: string;
@@ -131,12 +131,6 @@ export interface BaseState {
   wp: Record<string, Wp>;
   /** D-0453: last week's goods made per building (building → good → units), set by runHomeWork: the boosts' payback reads it. */
   made: Record<string, Record<string, number>>;
-  /** D-0453: the same units before the boosts (what last week's WP made alone, as an unboosted building splits them), set by
-   * runHomeWork: boostView rebases a boost's gain on it, so a copy bought since last week counts (absent in an older save: made over the factor now). */
-  madePlain: Record<string, Record<string, number>>;
-  /** D-0453: per building and good made last week, the most extra units more output could have made (0: its make-until target or
-   * short inputs, not WP, stopped it; absent: unbounded), set by runHomeWork: boostView caps a boost's gain there. */
-  madeMore: Record<string, Record<string, number>>;
   /** Per building, the ticked goods produce skipped last week for short inputs (below target, WP left when tried), each with the
    * inputs short then, set by runHomeWork: the Building card's '⚠ needs' badge reads it off the projection (absent in an older save). */
   starved?: Record<string, Record<string, string[]>>;

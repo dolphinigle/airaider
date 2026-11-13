@@ -10,11 +10,11 @@
 import { P } from '../params';
 import { BUILDINGS, GOODS, JOBS, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph } from '../data';
 import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/names';
-import { autoNodeReady } from '../base/tiles';
+import { autoNodeReady, boostMods } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { AUTO_NODE, HOUSING, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostFactor, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from '../base/tree';
+import { AUTO_NODE, HOUSING, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, type Raise } from '../base/wp';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
@@ -120,8 +120,8 @@ export function goodsWeek(s: GameState, name: string, good: string): { units: nu
   const recipes = GOODS[good]?.sources.find(x => x.building === name)?.recipes ?? [];
   const inputs = recipes.length ? Math.max(...recipes.map(r => (r.length ? Math.min(...r.map(x => s.stock[x] ?? 0)) : Infinity))) : Infinity;
   // D-0549: the work its tiles of that good could take this week (the workers' work, capped at those tiles), at its effectiveness
-  const w = p.base.wp[name], work = Math.min(w?.tiles?.raw ?? 0, b.tiles.filter(x => x === good).length) * (w?.eff ?? 0);
-  const all = Math.min(inputs, (work / unitWork(good)) * boostFactor(b.boosts?.[good] ?? 0));
+  const w = p.base.wp[name], work = Math.min(w?.tiles?.raw ?? 0, b.tiles.filter(x => x === good).length) * ((w?.eff ?? 0) + (boostMods(s, b)[good] ?? 0) * b.eff);
+  const all = Math.min(inputs, work / unitWork(good));
   return { units: Math.max(made, all), atTarget: all > made + 0.05 };
 }
 /** A goods building's main good: the good it makes most this week (the engine's key number), else last week's, else its first starting good. */
@@ -457,7 +457,9 @@ function makeTree(s: GameState, name: string): RTree {
   const gold = boostGoods(name).map((good, k): RNode => {
     const v = bv.get(good), pct = Math.round(P.base.boost.pct * 100);
     // in goodsWeek's units, so a good at its target still shows the level's gain
-    const now = b ? goodsWeek(s, name, good).units : 0, next = v ? now * boostFactor(v.copies + 1) / boostFactor(v.copies) : now;
+    // D-0549: a level adds pct to that good's Effectiveness: the units grow by (E + next) / (E + now), E the building's this week
+    const pw = b ? projectedState(s).base.wp[name] : undefined, E = b && b.eff > EPS ? (pw?.eff ?? 1) / b.eff : 1;
+    const now = b ? goodsWeek(s, name, good).units : 0, next = v ? (now * (E + v.next)) / (E + v.factor) : now;
     const gr = effRaise(good, pct), line = `${raisesText([gr])} a level${v ? `: ${n1(now)} → ${n1(next)} a week` : ''}`;
     const n = base(`gold:${good}`, 'gold', 4, nm.gold ? `${nm.gold}: ${good}` : cap(good), goodGlyph(good), { effect: { lever: 'eff', scope: `good:${good}`, amount: pct, unit: '%', cond: null, opens: [], raises: [gr] }, line });
     n.repeat = true; n.max = null; n.goals = ['Goods']; n.cmd = { t: 'boost', building: name, good };
@@ -469,7 +471,7 @@ function makeTree(s: GameState, name: string): RTree {
     }
     n.copies = v.copies; n.cost = v.cost; n.chips = costView(s, v.cost); n.idle = now <= EPS;
     if (!v.blocked) { n.state = 'ready'; n.choice = boostId(name, k); }
-    else if (/^short of gold/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
+    else if (/^short of/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
     else { n.gate = v.blocked; n.why = [cap(v.blocked)]; }
     return n;
   });

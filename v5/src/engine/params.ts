@@ -150,14 +150,15 @@ export const P = {
     } as Record<string, [number, number][]>,
     // base.md Open details "Material rung" / balance.md: a tier-N cost is paid in the ladder's tier N−1 materials (T1, T2 wood)
     costMaterials: [['wood'], ['wood'], ['planks', 'stone'], ['iron', 'clay']] as string[][],
-    // D-0453: every good a production building makes has an endless output boost at that building, gold only (never Prestige or
-    // goods), no cap; every number a placeholder for the balancer (BT-008: the next copy about 4 to 8 weeks of that tier's surplus;
-    // "balancer should ddecide if its diminishing or not": power < 1 makes it diminishing)
+    // D-0549 (amends D-0453): every good a production building makes has an endless boost at that building, the end-game sink: +pct
+    // Effectiveness for that good's tiles a copy, costing Prestige (held, like every Prestige cost: a shortfall dims the newest) AND
+    // gold, both compounding ("a +5% effectiveness at increasingly astronomical prices"); every number a placeholder for the balancer
     boost: {
-      pct: 0.2,              // D-0453 ("eg +20% wood production"): each copy +20% of that good's base output at that building
-      power: 1,              // D-0453 (Claude's reading): factor = 1 + pct × copies^power; 1 additive, under 1 diminishing (tree.ts boostFactor)
-      baseGold: [80, 160, 320, 640], // D-0453 (E-0122 mock's placeholder): the first copy's gold by the good's tier T1–T4
-      growth: 1.25,          // D-0453 ("increasingly expensive"): each next copy costs this many times the last (tree.ts boostCost). D-0476 (E-0135, E-0137): pct, power 1 (not diminishing: the price growth already lowers the return per gold) and growth kept; the boosts sink the gold the goal does not need
+      pct: 0.05,             // D-0549 ("e.g., a +5% effectiveness"): each copy adds this to that good's Effectiveness at that building (tiles.ts boostMods)
+      gold: 400,             // the first copy's gold ...
+      goldGrowth: 1.5,       // ... each next copy this many times the last ("effectivenss shoudl ALSO cost stupid gold as end game gold sink")
+      prestige: 5,           // the first copy's Prestige held ...
+      prestigeGrowth: 1.25,  // ... each next copy this many times the last (tree.ts boostCost)
     },
     // D-0491: the gold-only repeatable branch on every building that is not production (its per-good boosts above are its
     // branch) nor housing (no effectiveness): each level +pct to the building's mods; placeholders for the balancer

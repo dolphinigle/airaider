@@ -44,6 +44,19 @@ and pick the details D-0549 leaves open. Implementation choices only; the design
     ration base's gold. The habit "a building whose every good is at what is enough idles its hands" (a target rule, not a tile rule) is
     kept: no habit in the bot avoided staffing a hand for want of tiles (tiles are new), so nothing there needed dropping.
 
+11. **Auto tiles node** (slice 2): `s.base.autoTiles`, bought as the Research choice `rsauto` (`{ t: 'research', building: 'Auto tiles' }`),
+    gold only (P.base.tile.autoGold), no Prestige entry, open once any gatherer or workshop stands at tier 2 (and the Library, as all
+    Research). It sits in the Production lane beside the relic slots' node in the Prestige lane (`globalNodes`). The switch is the
+    listed `ta` choice (`tileMode`); on Auto, `buildingWp` paints with `autoPaint` before the plan and the week writes that paint onto
+    the tiles. The bot buys the node when its gold is past the reserve and the ration base's, then switches every building to Auto.
+12. **Boosts** (slice 3): each copy is a Prestige entry of a new kind `boost` (node `boost:<good>#<copy>`, so it dims newest first and has
+    Disable/Enable like any entry, and adds no upkeep Prestige as an upgrade would). A good's boost Effectiveness = pct × Σ its copies'
+    entry efficiencies, added to the building's Effectiveness (× Prestige efficiency × the Output event) for that good's tiles only.
+    `boostView`'s gain reads last week's stored tile plan: the units on tiles the work bound (worked, or part-worked with the work run
+    out) grow by pct / (E + the good's boosts); a tile its target or an input stopped gains none. `madePlain`/`madeMore` are gone.
+    The bot buys a boost only with Prestige to spare (free less the top goal's and its margin) and within its payback habit (30 weeks):
+    at 400 g a copy it buys late, if at all; the balancer tunes it.
+
 ## Consequences
 
 - The `tick` command, `BuildingState.ticks`, `produce` and `slotCopyStep` are gone; `BuildingState.tiles` (and `auto`) are new; saves

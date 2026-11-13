@@ -201,12 +201,12 @@ export function boostGoods(name: string): string[] {
   }
   return g;
 }
-/** D-0453: a good's output factor at a building after `copies` boosts: 1 + pct × copies^power (P.base.boost; the balancer picks the curve). */
-export const boostFactor = (copies: number): number => 1 + P.base.boost.pct * Math.pow(Math.max(0, copies), P.base.boost.power);
-/** D-0453: the next copy's cost: gold only, never Prestige or goods; the good's tier sets the first copy, each next one ×growth; no cap. */
+/** D-0549: a good's boost Effectiveness at a building after `copies` copies at full efficiency: pct a copy (tiles.ts boostMods dims them). */
+export const boostPct = (copies: number): number => P.base.boost.pct * Math.max(0, copies);
+/** D-0549: the next copy's cost: Prestige (held) and gold, both compounding a copy; never goods; no cap. */
 export function boostCost(good: string, copies: number): Cost {
-  const tier = GOODS[good]?.tier ?? 1, bc = P.base.boost;
-  return { prestige: 0, gold: Math.round(bc.baseGold[tier - 1]! * Math.pow(bc.growth, copies)), wp: 0, materials: [], seed: null, tier };
+  const bc = P.base.boost;
+  return { prestige: Math.round(bc.prestige * Math.pow(bc.prestigeGrowth, copies)), gold: Math.round(bc.gold * Math.pow(bc.goldGrowth, copies)), wp: 0, materials: [], seed: null, tier: GOODS[good]?.tier ?? 1 };
 }
 
 // ------------------------------------------------------------ the gold branch elsewhere (D-0491)
