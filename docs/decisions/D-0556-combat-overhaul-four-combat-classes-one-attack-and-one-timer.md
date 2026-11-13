@@ -55,7 +55,31 @@ This record is Fable's proposal (the core tenet: Fable decides core design). **I
 8. **The fight screen follows Loop Hero:** fixed places; an HP bar and an attack bar per unit; each class moves its own way (lunge, arrows, an element-coloured wave, a bolt plus a green heal number); 2 to 3 actions a second at 1x, a normal 3-v-3 fight about 20 s and a boss about 30 s; one number per hit sized by importance; a reason tag when a rule fired; a result card with damage dealt, taken and healed per merc. This replaces `docs/design/combat-readability-proposal-2026-11-11.md` and keeps its "do first" items.
 9. **Numbers are the balancer's.** On paper the one attack is worth the old two together (200%/s) and the no-skill attack the two weak ones (100%/s), so the foe table by level holds; then one quick bench. Starting prices: Melee about 160% with Tough, Ranged 180%, Black magic 70% to each foe, White magic 110% plus a heal of a fifth of the hit.
 
-**Questions put to the designer:** (1) cut ability mods (it reverses the 2026-10-30 ruling "core abilities keep mods")? (2) weapon traits later, not now? (3) the player picks their own character's class at the start of a new game? (4) does any class read wrong, mainly White magic as hit plus heal and Black magic as slow hit-all?
+**Questions put to the designer (version 1):** (1) cut ability mods (it reverses the 2026-10-30 ruling "core abilities keep mods")? (2) weapon traits later, not now? (3) the player picks their own character's class at the start of a new game? (4) does any class read wrong, mainly White magic as hit plus heal and Black magic as slow hit-all?
+
+### Version 2 (2026-11-13), after the designer's first answers
+
+The designer, verbatim:
+
+> ok lets work on the combat proposal. the "try it" is nice, thats the pace we want i think or close to. (1) we want to keep the named ability etc from v5. so while you have an overall theme, we still want each one to be offered a choice. basically keep v5 version but have a wider variety of selection. so the weapon choice makes sense. probably also want engine to give ai selection of weapon style they can pick from and ai can pick one? (2) healing could be VERY broken so that has to be properly managed. for example, one way is that haelers cannot be healed themself. what do you think? also there should no any pure healing otherwise a fight can go on forever -- if an enemy heals, they should have ramping damage for instance. the Pick chcaracter class at start is after v5. character creation is almost "final thing" we make in game making.
+
+**Settled by these answers (designer):** the toy's pace is the target; a dealt choice stays (the engine deals weapon styles, the AI picks one and names the move); healers are not healed and there is no pure healing; picking your own character's class waits until after v5.
+
+**Changes to the Decision above (Fable, still proposed):**
+
+10. **Weapon styles replace items 3 and 4.** Each class has a pool of styles; the engine deals three from the fighter's class, the AI picks one, picks the exact weapon from that style's list and names the move. One style is one move with one visible twist (no second pick inside a style); a style never breaks its class's promise; every style of a class is worth the same on a plain fight. A merc with no combat skill gets no deal, only the AI's name.
+
+    | Class | Styles (the twist) |
+    |---|---|
+    | Melee | Shield (takes 40% less instead of 25%), Great weapon (the swing also hits the next foe for half), Twin blades (twice as fast, half the hit), Spear (strikes back when hit), Berserker (hits harder the more hurt it is) |
+    | Ranged | Bow (fast, small shots), Crossbow (slow, heavy bolts), Throwing blades (hits the front two foes), Longbow (picks off the weakest foe), Sling (knocks the target's attack bar back) |
+    | Black magic | Fire (the biggest blast), Frost (knocks every foe's attack bar back), Lightning (half the blast, twice as often), Dark (foes it hits cannot heal for 6 s). The element is still the damage type. |
+    | White magic | Holy light (heals the most hurt fighter), Nature (heals every hurt fighter a little), Ward (blocks part of the next hit on the front fighter), Song (pushes the others' attack bars forward) |
+
+11. **Healing limits.** (a) No pure healing: a White mage's help rides on its own attack, sized as a share of the hit (designer). (b) A White mage is never healed or warded, by itself or another (designer). (c) Each fighter can be helped for only a quarter of its HP in one fight; heals and wards share it (Fable). (d) Every fight has a clock: after 30 s the foes enrage and their hits grow 5% a second; it replaces the 180 s stall Retreat (Fable's form of the designer's "ramping damage", applied to every fight instead of only healing foes). Regenerating stays the only foe heal. Toy evidence (`docs/mocks/combat-overhaul/tune2.js`): without (c), one healer gave back 58 to 71% of the damage the squad took and two gave back all of it; with (c), about a third in both cases.
+12. **Consequence of 11b:** the founder's guaranteed combat skill should not roll White magic while early quests are solo.
+
+**Questions put to the designer (version 2):** (1) ability mods: cut or keep (Fable still recommends cut; the style carries the variety)? (2) one style = one move, with no second pick? (3) the list of 18 styles (Animal Companion kept only as a White magic look)? (4) the healing shape: a quarter of HP per fighter per fight, and the clock at 30 s for every fight?
 
 ## Consequences
 
@@ -67,5 +91,7 @@ This record is Fable's proposal (the core tenet: Fable decides core design). **I
 ## Options considered
 
 - **Weak and Resist pointing at the four skills instead of damage types** (a four-icon triangle): simpler, but it drops "fire against undead" and leaves the black mage's school a pure skin. Lost to keeping the settled family table (D-0310).
-- **Weapon traits in the first build** (two per class): supported by E-0202's patterns 3 and 5, but it puts twelve things to learn where four are still unproven. Deferred, with the drafts ready.
+- **Weapon traits left for later** (version 1's answer): the designer wants a dealt choice per fighter now, so version 2 makes the weapon style that choice (item 10).
+- **A second pick of a move inside a style** (class, then style, then ability, as v5's skill then ability): it would put the shape back on a layer the player cannot see. Lost to one style = one move.
+- **A ramp only on foes that heal** (the designer's example): one clock for every fight covers merc healing, Regenerating and weak squads with the same rule.
 - **Ranged hitting the back foe:** a visible difference, but with identical foes it only spreads damage, a hidden penalty. Lost to front-first targeting for everyone.

@@ -8,18 +8,21 @@
   --accent: #2456c9;
   --melee: #b8432e; --ranged: #2e7d4f; --black: #6a3fb5; --white: #a87400; --worker: #5f6b7a; --foe: #7a2d3f;
   --good: #1f7a45; --bad: #b3372b; --heal: #1f8a4c; --gold: #b07a00;
+  --fire: #d9541e; --frost: #2f8fd0; --lightning: #c79a00; --dark: #6a3fb5;
   --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif; --text: Inter, "Segoe UI", system-ui, sans-serif;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #12161d; --panel: #1a2029; --ink: #e6eaf1; --soft: #9aa6b8; --line: #2c3542; --stage: #0e1218; --stage-line: #2a3340;
   --accent: #7ea6ff;
   --melee: #f0836c; --ranged: #6fcf97; --black: #b494f5; --white: #f2c14e; --worker: #a3afbf; --foe: #e58a9c;
-  --good: #6fcf97; --bad: #ff8a7a; --heal: #6fdc9a; --gold: #f2c14e; color-scheme: dark } }
+  --good: #6fcf97; --bad: #ff8a7a; --heal: #6fdc9a; --gold: #f2c14e;
+  --fire: #ff8a55; --frost: #7cc4ff; --lightning: #f2d24e; --dark: #b494f5; color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #12161d; --panel: #1a2029; --ink: #e6eaf1; --soft: #9aa6b8; --line: #2c3542; --stage: #0e1218; --stage-line: #2a3340;
   --accent: #7ea6ff;
   --melee: #f0836c; --ranged: #6fcf97; --black: #b494f5; --white: #f2c14e; --worker: #a3afbf; --foe: #e58a9c;
-  --good: #6fcf97; --bad: #ff8a7a; --heal: #6fdc9a; --gold: #f2c14e; color-scheme: dark }
+  --good: #6fcf97; --bad: #ff8a7a; --heal: #6fdc9a; --gold: #f2c14e;
+  --fire: #ff8a55; --frost: #7cc4ff; --lightning: #f2d24e; --dark: #b494f5; color-scheme: dark }
 * { box-sizing: border-box }
 body { background: var(--bg); color: var(--ink); font: 15px/1.55 var(--text); padding-block: 28px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
 main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 34px }
@@ -82,7 +85,11 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
 .pop { position: absolute; font: 700 0.95rem/1 var(--display); color: var(--ink); pointer-events: none; white-space: nowrap; transform: translate(-50%, -50%); text-shadow: 0 0 3px var(--stage), 0 0 3px var(--stage) }
 .pop.sm { font-size: 0.72rem; color: var(--soft) } .pop.lg { font-size: 1.25rem; color: var(--gold) } .pop.heal { color: var(--heal) } .pop.tag { font: 600 0.62rem/1 var(--text); letter-spacing: 0.05em; text-transform: uppercase; color: var(--soft) }
 .bolt { position: absolute; width: 14px; height: 4px; border-radius: 2px; background: var(--c); pointer-events: none }
-.wave { position: absolute; top: 8%; bottom: 8%; left: 52%; right: 2%; border-radius: 12px; background: var(--black); opacity: 0; pointer-events: none }
+.wave { position: absolute; top: 8%; bottom: 8%; left: 52%; right: 2%; border-radius: 12px; background: var(--w, var(--black)); opacity: 0; pointer-events: none }
+.w-fire { --w: var(--fire) } .w-frost { --w: var(--frost) } .w-lightning { --w: var(--lightning) } .w-dark { --w: var(--dark) }
+.slot { display: flex; flex-wrap: wrap; gap: 6px; align-items: center }
+.clock.hot { color: var(--bad); font-weight: 600 }
+.decided { border-left-color: var(--good) }
 .banner { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 5px 12px; font: 700 0.95rem var(--display); white-space: nowrap }
 .banner.win { color: var(--good) } .banner.lose { color: var(--bad) }
 .match { display: flex; flex-wrap: wrap; gap: 6px }
@@ -97,19 +104,20 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
 
 <main>
 <header style="display:flex;flex-direction:column;gap:12px">
-  <span class="eyebrow">airaider v5 · combat overhaul · proposal, 13 Nov 2026 · nothing here is built</span>
+  <span class="eyebrow">airaider v5 · combat overhaul · proposal, 13 Nov 2026 · version 2 · nothing here is built</span>
   <h1>Four fighters, one attack each</h1>
-  <p class="lead">A merc has one combat skill or none. The skill is the merc's class, and each class does one thing you can see: <span class="cname k-melee">Melee</span> holds the front, <span class="cname k-ranged">Ranged</span> never misses, <span class="cname k-black">Black magic</span> hits every foe, <span class="cname k-white">White magic</span> heals. Every unit has one attack on one timer, so a fight plays like Loop Hero: a bar fills, someone acts.</p>
+  <p class="lead">A merc has one combat skill or none. The skill is the merc's class, and each class does one thing you can see: <span class="cname k-melee">Melee</span> holds the front, <span class="cname k-ranged">Ranged</span> never misses, <span class="cname k-black">Black magic</span> hits every foe, <span class="cname k-white">White magic</span> heals. Inside its class, each fighter gets a <b>weapon style</b>: the engine deals three, the AI picks one and names the move, as v5 does today. Every unit has one attack on one timer, so a fight plays like Loop Hero: a bar fills, someone acts.</p>
+  <p class="soft">Version 2, after your first answers. New since version 1: weapon styles as a dealt choice, the healing limits, and a clock that ends every fight. All three are in the toy below.</p>
 </header>
 
 <section>
   <h2>Try it</h2>
-  <p class="soft">A toy with made-up numbers, to show the idea and the pace. Pick three mercs and a quest trait. The first merc stands in front and takes the hits.</p>
+  <p class="soft">A toy with made-up numbers, to show the idea and the pace. Pick a class and a weapon style for each of three mercs, then a quest trait. The first merc stands in front and takes the hits. Things to try: two healers (the second adds nothing), three White mages (nobody heals them), and a weak squad on Regenerating (the clock ends it).</p>
   <div class="demo">
     <div class="row">
-      <label for="sq0">Front</label><select id="sq0"></select>
-      <label for="sq1">Second</label><select id="sq1"></select>
-      <label for="sq2">Third</label><select id="sq2"></select>
+      <div class="slot"><label for="sq0">Front</label><select id="sq0"></select><select id="st0" aria-label="Front fighter's style"></select></div>
+      <div class="slot"><label for="sq1">Second</label><select id="sq1"></select><select id="st1" aria-label="Second fighter's style"></select></div>
+      <div class="slot"><label for="sq2">Third</label><select id="sq2"></select><select id="st2" aria-label="Third fighter's style"></select></div>
     </div>
     <div class="row"><label id="ql">Quest</label><div class="seg" id="quests" role="group" aria-labelledby="ql"></div></div>
     <div class="match" id="match"></div>
@@ -118,7 +126,7 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
       <button class="go" id="go">Fight again</button>
       <button id="pause" aria-pressed="false">Pause</button>
       <div class="seg" id="speeds" role="group" aria-label="Speed"></div>
-      <span class="soft" id="clock"></span>
+      <span class="soft clock" id="clock"></span>
     </div>
     <div class="scroll recap" id="recap" hidden></div>
   </div>
@@ -169,14 +177,14 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
       <p><b>Hits every foe</b> with its element: Fire, Frost, Lightning or Dark.</p>
       <dl><dt>Stands</dt><dd>behind</dd><dt>Rhythm</dt><dd>slow, big casts</dd><dt>Good at</dt><dd>Swarm, foes weak to its element</dd><dt>Bad at</dt><dd>one big foe, Evasive</dd></dl></div>
     <div class="cls k-white"><span class="g">✨</span><span class="attr">CHA</span><h3>White magic</h3>
-      <p>Hits the front foe, weaker, and <b>heals the most hurt merc</b> for a share of the hit.</p>
-      <dl><dt>Stands</dt><dd>behind</dd><dt>Rhythm</dt><dd>medium</dd><dt>Good at</dt><dd>long quests, fewer injuries</dd><dt>Bad at</dt><dd>killing fast</dd></dl></div>
+      <p>Hits the front foe, weaker, and <b>helps the squad</b> with every hit: a heal, a ward, or a push.</p>
+      <dl><dt>Stands</dt><dd>behind</dd><dt>Rhythm</dt><dd>medium</dd><dt>Good at</dt><dd>hard quests, fewer injuries</dd><dt>Bad at</dt><dd>killing fast</dd></dl></div>
     <div class="cls k-worker"><span class="g">⛏️</span><span class="attr">BEST SKILL</span><h3>No combat skill</h3>
       <p>One plain hit on the front foe at <b>half strength</b>, using the merc's best skill level.</p>
       <dl><dt>Stands</dt><dd>wherever you put them</dd><dt>Rhythm</dt><dd>steady</dd><dt>Good at</dt><dd>filling a seat, passing checks</dd><dt>Bad at</dt><dd>everything else</dd></dl></div>
   </div>
-  <p>White magic's heal follows your own first sketch (<q>Healing blow: deal 80% damage and heal 40% of it</q>) and stays under what foes deal, so damage still wins. It is the only heal in a fight.</p>
   <p>Your order still decides who stands in front. The game puts a Melee merc first by default.</p>
+  <p>The class is a promise that never changes: a Melee merc always fights in front and is Tough, a Ranged merc is never dodged, a Black mage always hits every foe, a White mage always helps the squad. That is what makes the class icon worth reading.</p>
 </section>
 
 <section>
@@ -189,7 +197,7 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
       <tr><td><b>One big foe</b></td><td>One foe with all the HP</td><td><span class="cname k-melee">Melee</span>, <span class="cname k-ranged">Ranged</span>: full damage on one target</td><td><span class="cname k-black">Black magic</span>: hit-all is wasted</td></tr>
       <tr><td><b>Evasive</b></td><td>Foes shrug off the next hit, again every 4 s</td><td><span class="cname k-ranged">Ranged</span>: never dodged</td><td><span class="cname k-black">Black magic</span>: every slow cast is shrugged off</td></tr>
       <tr><td><b>Thorns</b></td><td>Touching a foe hurts</td><td><span class="cname k-ranged">Ranged</span> and both magics never touch</td><td><span class="cname k-melee">Melee</span> and mercs with no combat skill</td></tr>
-      <tr><td><b>Regenerating</b></td><td>Foes heal over time</td><td><span class="cname k-melee">Melee</span>, <span class="cname k-ranged">Ranged</span>: focused damage outruns it</td><td><span class="cname k-black">Black magic</span>: spread thin, it gets healed back</td></tr>
+      <tr><td><b>Regenerating</b></td><td>Foes heal over time</td><td><span class="cname k-melee">Melee</span>, <span class="cname k-ranged">Ranged</span>: focused damage outruns it. A Dark mage stops the healing.</td><td><span class="cname k-black">Black magic</span>: spread thin, it gets healed back</td></tr>
       <tr><td><b>Weak / Resist</b></td><td>The family's damage type</td><td>A <span class="cname k-black">Black</span> mage of the weak element</td><td>The resisted type (Physical is Melee and Ranged)</td></tr>
     </tbody>
   </table></div>
@@ -197,28 +205,33 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
 </section>
 
 <section>
-  <h2>Skins, and the weapon trait question</h2>
-  <p><b>The weapon or school is a skin.</b> The AI picks one from a short list for the class and names the attack. The 15 old skills become the skin list, so no flavour is lost.</p>
+  <h2>Weapon styles: the dealt choice</h2>
+  <p>Your answer was to keep v5's flow, with a wider selection. So each class has a pool of weapon styles. When a fighter is revealed, <b>the engine deals three styles from its class, the AI picks the one that fits the character, picks the exact weapon from that style's list, and names the move.</b> The named ability stays, and so does the AI's hand in shaping the unit.</p>
+  <p>Three rules keep this from becoming the old 47 abilities:</p>
+  <ul>
+    <li><b>One style is one move with one twist you can watch.</b> There is no second pick inside a style.</li>
+    <li><b>A style never breaks its class's promise.</b> No single-target Black magic, no Melee that hides in the back.</li>
+    <li><b>Every style of a class is worth the same</b> on a plain fight. The quest's traits tip it.</li>
+  </ul>
   <div class="scroll"><table>
-    <thead><tr><th>Class</th><th>Skins the AI picks from</th><th>What the skin changes</th></tr></thead>
-    <tbody>
-      <tr><td class="cname k-melee">Melee</td><td>two-handed sword, sword and shield, twin blades, spear, great axe, fists</td><td>the name and look only</td></tr>
-      <tr><td class="cname k-ranged">Ranged</td><td>bow, crossbow, throwing knives, sling</td><td>the name and look only</td></tr>
-      <tr><td class="cname k-black">Black magic</td><td>fire, frost, lightning, dark</td><td>the name, the look, and <b>the damage type</b></td></tr>
-      <tr><td class="cname k-white">White magic</td><td>holy light, nature, song, spirit beast</td><td>the name and look only (Holy damage: never weak, never resisted)</td></tr>
-    </tbody>
+    <thead><tr><th>Class</th><th>Style</th><th>The twist</th><th>Weapons the AI picks from</th></tr></thead>
+    <tbody id="styles"></tbody>
   </table></div>
-  <p>The one skin with a rule is the black mage's element. Quests already have Weak and Resist, and something has to answer them. It also gives a reason to keep more than one mage.</p>
-  <p><b>Should a merc also get a weapon trait? My answer: not in the first build.</b> The problem we are fixing is differences nobody can see. Four big ones you can see beat twelve that need a tooltip. If two swordsmen then feel too alike in play, add one trait per fighter, each a single rule you can watch:</p>
-  <div class="scroll"><table>
-    <thead><tr><th>Later, if wanted</th><th>One visible rule</th></tr></thead>
-    <tbody>
-      <tr><td>Great weapon <span class="soft">(Melee)</span></td><td>the swing also hits the foe behind for half</td></tr>
-      <tr><td>Shield <span class="soft">(Melee)</span></td><td>takes 40% less instead of 25%, hits a little softer</td></tr>
-      <tr><td>Twin blades <span class="soft">(Melee)</span></td><td>twice as fast, half the hit: strips Evasive, hurts more on Thorns</td></tr>
-      <tr><td>Crossbow <span class="soft">(Ranged)</span></td><td>slow, heavy bolts instead of fast small ones</td></tr>
-    </tbody>
-  </table></div>
+  <p>That is 18 styles where there were 47 abilities, and each one shows on the stage: a shield number, a second hit, a faster bar, a bar knocked back. A black mage's element is its style, so Fire, Frost, Lightning and Dark differ by more than colour, and the element is still the damage type that answers a quest's Weak and Resist.</p>
+  <p>A merc with no combat skill gets no deal. The AI still names its one improvised hit from its best skill, as today.</p>
+</section>
+
+<section>
+  <h2>Healing on a leash</h2>
+  <p>You are right that healing can break this. I ran it in the toy before any limit: one healer gave back 58 to 71% of all damage the squad took, and two healers gave back all of it. Four limits, the first two yours:</p>
+  <ol>
+    <li><b>No pure healing.</b> A White mage's help always rides on its own attack and is sized as a share of that hit. No attack, no heal.</li>
+    <li><b>A White mage is never healed or warded,</b> by itself or by another. Three White mages are just three weak hitters, and a healer alone gets nothing. I agree with your rule and would keep it exactly as you said it.</li>
+    <li><b>Each fighter can be helped for only a quarter of its HP in one fight.</b> Heals and wards draw on the same quarter. This is the hard stop: total healing in a fight is bounded no matter how long it runs, and a second healer adds almost nothing. With it, one healer gives back about a third of the damage taken, and so do two.</li>
+    <li><b>Every fight has a clock.</b> After 30 seconds the foes enrage: their hits grow 5% a second. So nothing runs forever, on either side. A squad that cannot out-damage Regenerating foes goes down in the end, and a squad leaning on heals runs out of both the quarter and the time.</li>
+  </ol>
+  <p><b>Foes that heal.</b> You suggested a healing foe should ramp its damage. I would make the ramp the same clock for every fight, healing foes or not: one rule, and it also replaces today's "still fighting at 180 seconds means Retreat". Regenerating stays the only way foes heal, and Dark magic is its direct answer.</p>
+  <p class="soft">One consequence of limit 2: a White mage is weak alone, so your own character's guaranteed combat skill should not roll White magic while early quests are solo.</p>
 </section>
 
 <section>
@@ -228,28 +241,29 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
     <tbody>
       <tr><td>Combat skills</td><td class="n">15</td><td class="n">4</td></tr>
       <tr><td>Combat skills on one merc</td><td class="n">0, 1 or 2</td><td class="n">0 or 1</td></tr>
-      <tr><td>Abilities in the data</td><td class="n">47 + 5 weak</td><td class="n">4 + 1</td></tr>
+      <tr><td>Abilities in the data</td><td class="n">47 + 5 weak</td><td class="n">18 styles + 1</td></tr>
       <tr><td>Attacks and timers per merc</td><td class="n">2</td><td class="n">1</td></tr>
-      <tr><td>Ability mods</td><td>16 kinds, up to 5 per ability</td><td>none <span class="soft">(your call 1)</span></td></tr>
+      <tr><td>Ability mods</td><td>16 kinds, up to 5 per ability</td><td>none: the style is the variety <span class="soft">(your call 1)</span></td></tr>
       <tr><td>Tokens (Weak, Strength, Block+, no-heal, haste)</td><td class="n">7</td><td>none</td></tr>
       <tr><td>STR adds damage and DEX shortens cooldowns for every attack</td><td>yes</td><td>no: the attribute works through its class skill. CON still gives HP.</td></tr>
-      <tr><td>AI calls to make a merc's attacks</td><td>one per ability</td><td>folded into the recruit call</td></tr>
+      <tr><td>AI calls to make a merc's attacks</td><td>one per ability, two per merc</td><td>one: pick the style and weapon, name the move</td></tr>
+      <tr><td>A fight that will not end</td><td>Retreat at 180 s</td><td>foes enrage after 30 s</td></tr>
     </tbody>
   </table></div>
   <p><b>Stays as it is:</b> levels, stars and the attribute factor on a skill; HP, injuries and Retreat; damage types and foe families; the six quest traits; crits; the odds played out from real fights; foes as one attack on a timer.</p>
-  <p><b>Balance on paper.</b> The one attack is worth what the old two were together, and the no-skill attack what the two weak ones were, so the foe table by level holds. Then one quick bench. Starting prices for the balancer: Melee about 160% with Tough, Ranged 180%, Black magic 70% to each foe, White magic 110% plus a heal of a fifth of the hit, no skill 100%.</p>
+  <p><b>Balance on paper.</b> The one attack is worth what the old two were together, and the no-skill attack what the two weak ones were, so the foe table by level holds. Then one quick bench. Starting prices for the balancer: Melee about 160% with Tough, Ranged 180%, Black magic 70% to each foe, White magic 110% plus its help, no skill 100%. Each style trades some of that for its twist.</p>
 </section>
 
 <section>
   <h2>How the fight reads</h2>
-  <p>Loop Hero's rules, applied. This replaces the 11 Nov readability proposal and keeps its good parts.</p>
+  <p>Loop Hero's rules, applied. You said the toy's pace is about right, so that pace is the target. This replaces the 11 Nov readability proposal and keeps its good parts.</p>
   <ol>
     <li><b>Fixed places.</b> Mercs left, foes right, the front units nearest the middle. Nobody overlaps.</li>
     <li><b>Two bars per unit:</b> HP, and an attack bar that fills until the unit acts. You can see who is about to do something.</li>
     <li><b>Each class moves its own way.</b> Melee lunges. Ranged fires quick arrows. Black magic sweeps a wave in its element's colour over every foe. White magic fires a bolt and a green number rises on the healed merc.</li>
     <li><b>Pace:</b> 2 to 3 actions a second at 1×. A normal 3-v-3 fight takes about 20 seconds and a boss about 30. Speeds 1×, 2×, 4×, pause, and skip fight.</li>
     <li><b>Numbers by importance.</b> One number per hit. Chip damage moves the bar with a small grey number. A kill or a crit gets the big gold one.</li>
-    <li><b>A reason beside the number</b> when a rule fired: "shrugged off", "tough", "weak ×1.5", "thorns".</li>
+    <li><b>A reason beside the number</b> when a rule fired: "shrugged off", "tough", "blocked", "weak ×1.5", "thorns", "no more healing".</li>
     <li><b>A result card</b> after each fight: per merc, damage dealt, damage taken, healing. You see who did the work.</li>
   </ol>
 </section>
@@ -260,19 +274,27 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
 </section>
 
 <section>
-  <h2>Your calls</h2>
-  <div class="call"><b>1. Cut ability mods?</b><span>I recommend yes. It reverses your 30 Oct ruling that core abilities keep mods to stay varied. With one attack per merc, the class, the level and the star carry the merc, and a later weapon trait would take the mods' place.</span></div>
-  <div class="call"><b>2. Weapon traits: not in the first build?</b><span>I recommend skins only for now, plus the black mage's element. The four-row table above is ready if you want them in from the start.</span></div>
-  <div class="call"><b>3. Pick your own character's class at the start?</b><span>I recommend yes: four buttons on new game instead of a random roll. Your character is the one sure fighter, and its class shapes the first hour.</span></div>
-  <div class="call"><b>4. Does any class read wrong to you?</b><span>Mainly White magic as "weaker hit plus heal" and Black magic as "hit everyone, slowly".</span></div>
+  <h2>Settled by your answers</h2>
+  <div class="call decided"><b>Pace.</b><span>The toy's pace is the target, or close to it.</span></div>
+  <div class="call decided"><b>A dealt choice stays.</b><span>The engine deals weapon styles, the AI picks one and names the move.</span></div>
+  <div class="call decided"><b>Healers are not healed, and there is no pure healing.</b></div>
+  <div class="call decided"><b>Picking your own character's class waits until after v5.</b><span>Character creation is close to the last thing built.</span></div>
+</section>
+
+<section>
+  <h2>Your calls now</h2>
+  <div class="call"><b>1. Ability mods: cut, or keep?</b><span>You said to keep "the named ability etc". I read that as the dealt choice and the AI's name, and I still recommend cutting mods: the style now does their job of making two mercs differ, and a style shows on screen where a +10% mod never did. Say so if you meant mods too.</span></div>
+  <div class="call"><b>2. One style, one move?</b><span>I made the weapon style and the move the same pick. A second pick of a move inside a style would bring back what hid the differences before, so I advise against it.</span></div>
+  <div class="call"><b>3. The style list.</b><span>Anything missing or wrong in the 18? I dropped Animal Companion as a rule and kept it as a White magic look ("guardian spirit").</span></div>
+  <div class="call"><b>4. The healing numbers.</b><span>A quarter of HP per fighter per fight, and the clock at 30 seconds for every fight. The balancer tunes both; I need your yes on the shape.</span></div>
 </section>
 
 <section>
   <h2>Build order, once you say go</h2>
   <ol>
-    <li><b>Rules and text UI</b> (one Opus builder): the four skills, one attack per unit, recruit rolls, quest chips, the cut list. Checks: full suite, golden, one quick bench.</li>
+    <li><b>Rules and text UI</b> (one Opus builder): the four skills and their styles, one attack per unit, the healing limits and the clock, recruit rolls, quest chips, the cut list. Checks: full suite, golden, one quick bench.</li>
     <li><b>The stage</b> (UI only): bars, class motions, pace, numbers, result card.</li>
-    <li><b>You play it.</b> Then weapon traits, if two mercs of one class feel too alike.</li>
+    <li><b>You play it.</b></li>
   </ol>
   <p class="soft">New game needed after the build: no save compatibility, as agreed.</p>
 </section>
@@ -282,128 +304,5 @@ select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); o
 /*CORE*/
 </script>
 <script>
-(function () {
-  const $ = id => document.getElementById(id);
-  const stage = $('stage'), reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const MATCH = {
-    plain: {},
-    swarm: { black: [1, 'hits all five'], melee: [-1, 'one at a time'], worker: [-1, 'one at a time'] },
-    big: { melee: [1, 'full damage on one'], ranged: [1, 'full damage on one'], black: [-1, 'hit-all is wasted'] },
-    evasive: { ranged: [1, 'never dodged'], black: [-1, 'every cast shrugged off'], melee: [-1, 'half its swings shrugged off'], white: [-1, 'shrugged off'], worker: [-1, 'shrugged off'] },
-    thorns: { ranged: [1, 'never touches'], black: [1, 'never touches'], white: [1, 'never touches'], melee: [-1, 'hurt on every swing'], worker: [-1, 'hurt on every swing'] },
-  };
-  const POS = { merc: [[39, 52], [25, 30], [11, 72]], 1: [[68, 52]], 3: [[61, 52], [75, 30], [89, 72]], 5: [[60, 52], [71, 26], [71, 78], [86, 34], [88, 72]] };
-  let squad = ['melee', 'ranged', 'black'], quest = 'plain', speed = 1, paused = false, S = null, el = {}, last = 0, token = 0;
-
-  for (let i = 0; i < 3; i++) {
-    const s = $('sq' + i);
-    if (i) s.add(new Option('(empty)', ''));
-    for (const k in CLS) s.add(new Option(CLS[k].glyph + ' ' + CLS[k].name, k));
-    s.value = squad[i];
-    s.addEventListener('change', () => { squad[i] = s.value; start(); });
-  }
-  for (const k in QUESTS) {
-    const b = document.createElement('button'); b.textContent = QUESTS[k].name; b.dataset.q = k; b.title = QUESTS[k].note;
-    b.addEventListener('click', () => { quest = k; start(); }); $('quests').append(b);
-  }
-  for (const n of [1, 2, 4]) {
-    const b = document.createElement('button'); b.textContent = n + '×'; b.dataset.s = n;
-    b.addEventListener('click', () => { speed = n; marks(); }); $('speeds').append(b);
-  }
-  $('go').addEventListener('click', start);
-  $('pause').addEventListener('click', () => { paused = !paused; marks(); });
-  function marks() {
-    for (const b of $('quests').children) b.setAttribute('aria-pressed', b.dataset.q === quest);
-    for (const b of $('speeds').children) b.setAttribute('aria-pressed', +b.dataset.s === speed);
-    $('pause').setAttribute('aria-pressed', paused); $('pause').textContent = paused ? 'Resume' : 'Pause';
-  }
-
-  function unitEl(u, x, y, big) {
-    const d = document.createElement('div');
-    d.className = 'u ' + u.side + ' k-' + (u.side === 'foe' ? 'foe' : u.k) + (big ? ' big' : '');
-    d.style.left = x + '%'; d.style.top = y + '%';
-    d.innerHTML = '<div class="tok"><span></span></div><div class="bar hp"><b></b></div><div class="bar atk"><b></b></div><small></small>';
-    d.querySelector('span').textContent = u.side === 'foe' ? (big ? '👹' : '🐺') : u.c.glyph;
-    d.querySelector('small').textContent = u.side === 'foe' ? '' : u.c.name;
-    stage.append(d); return d;
-  }
-  function start() {
-    token++; marks();
-    const sq = squad.filter(Boolean); if (!sq.length) { squad[0] = 'melee'; $('sq0').value = 'melee'; return start(); }
-    S = makeFight(sq, quest); el = {}; stage.textContent = ''; $('recap').hidden = true;
-    S.mercs.forEach((m, i) => { el[m.id] = unitEl(m, POS.merc[i][0], POS.merc[i][1]); });
-    S.foes.forEach((f, i) => { const p = POS[S.foes.length][i]; el[f.id] = unitEl(f, p[0], p[1], S.foes.length === 1); });
-    $('match').textContent = '';
-    for (const m of S.mercs) {
-      const r = MATCH[quest][m.k], c = document.createElement('span'); c.className = 'chip k-' + m.k;
-      c.innerHTML = '<b></b><span></span>'; c.firstChild.textContent = m.c.glyph + ' ' + m.c.name;
-      c.lastChild.textContent = r ? (r[0] > 0 ? '✓ ' : '✗ ') + r[1] : '· no edge'; c.lastChild.className = r ? (r[0] > 0 ? 'yes' : 'no') : 'soft';
-      $('match').append(c);
-    }
-    paint(); last = 0; const my = token; requestAnimationFrame(function loop(now) {
-      if (my !== token) return;
-      const dt = last ? Math.min(0.1, (now - last) / 1000) : 0; last = now;
-      if (!paused && !S.over) { let left = dt * speed; while (left > 0 && !S.over) { const d = Math.min(0.05, left); left -= d; show(S.step(d)); } paint(); }
-      if (!S.over) requestAnimationFrame(loop);
-    });
-  }
-  function paint() {
-    for (const u of [...S.mercs, ...S.foes]) {
-      const d = el[u.id];
-      d.querySelector('.hp b').style.transform = 'scaleX(' + (u.hp / u.max) + ')';
-      d.querySelector('.atk b').style.transform = 'scaleX(' + (u.out ? 0 : Math.min(1, u.t / u.cd)) + ')';
-      d.classList.toggle('out', u.out); d.classList.toggle('shield', !!u.shield && !u.out);
-    }
-    $('clock').textContent = S.time.toFixed(1) + ' s';
-  }
-  function centre(id) { const r = el[id].querySelector('.tok').getBoundingClientRect(), s = stage.getBoundingClientRect(); return [r.left - s.left + r.width / 2, r.top - s.top + r.height / 2]; }
-  function pop(id, text, cls, dy) {
-    const [x, y] = centre(id), p = document.createElement('div'); p.className = 'pop ' + (cls || ''); p.textContent = text;
-    p.style.left = (x + (Math.random() * 20 - 10)) + 'px'; p.style.top = (y - 34 + (dy || 0)) + 'px'; stage.append(p);
-    const a = p.animate([{ transform: 'translate(-50%,-50%)', opacity: 1 }, { transform: 'translate(-50%,-190%)', opacity: 1, offset: 0.7 }, { transform: 'translate(-50%,-230%)', opacity: 0 }], { duration: 900 / Math.sqrt(speed), easing: 'ease-out' });
-    a.onfinish = () => p.remove();
-  }
-  function show(acts) {
-    for (const a of acts) {
-      if (a.t === 'swing' && !reduce) {
-        const [x0, y0] = centre(a.from), [x1, y1] = centre(a.to), k = 0.45;
-        el[a.from].querySelector('.tok').animate([{ transform: 'none' }, { transform: `translate(${(x1 - x0) * k}px,${(y1 - y0) * k}px)`, offset: 0.4 }, { transform: 'none' }], { duration: 320 / Math.sqrt(speed), easing: 'ease-in-out' });
-      } else if (a.t === 'bolt' && !reduce) {
-        const [x0, y0] = centre(a.from), [x1, y1] = centre(a.to), b = document.createElement('i'); b.className = 'bolt k-' + a.kind;
-        b.style.left = x0 + 'px'; b.style.top = y0 + 'px'; stage.append(b);
-        b.animate([{ transform: 'translate(0,0)' }, { transform: `translate(${x1 - x0}px,${y1 - y0}px)` }], { duration: 200 / Math.sqrt(speed), easing: 'linear' }).onfinish = () => b.remove();
-      } else if (a.t === 'wave') {
-        const w = document.createElement('i'); w.className = 'wave'; stage.append(w);
-        w.animate([{ opacity: 0, transform: 'scaleX(0.2)' }, { opacity: 0.45, transform: 'scaleX(1)', offset: 0.35 }, { opacity: 0 }], { duration: 520 / Math.sqrt(speed), easing: 'ease-out' }).onfinish = () => w.remove();
-        if (!reduce) el[a.from].querySelector('.tok').animate([{ transform: 'scale(1)' }, { transform: 'scale(1.25)' }, { transform: 'scale(1)' }], { duration: 400 / Math.sqrt(speed) });
-      } else if (a.t === 'hit') {
-        const to = [...S.mercs, ...S.foes].find(u => u.id === a.to), share = a.dmg / to.max;
-        pop(a.to, String(Math.round(a.dmg)), a.down || share > 0.25 ? 'lg' : share < 0.06 ? 'sm' : '');
-        if (a.cut) pop(a.to, 'shrugged off', 'tag', 18); else if (a.tough && share >= 0.06) pop(a.to, 'tough', 'tag', 18);
-        if (!reduce) el[a.to].querySelector('.tok').animate([{ filter: 'brightness(1.8)' }, { filter: 'none' }], { duration: 220 });
-      } else if (a.t === 'thorn') pop(a.to, Math.round(a.dmg) + ' thorns', 'sm', 14);
-      else if (a.t === 'heal' && a.amt >= 0.5) pop(a.to, '+' + Math.round(a.amt), 'heal', 14);
-      else if (a.t === 'end') finish(a);
-    }
-  }
-  function finish(a) {
-    paint();
-    const b = document.createElement('div'); b.className = 'banner ' + a.result;
-    const dn = S.mercs.filter(m => m.out).length;
-    b.textContent = a.result === 'win' ? 'Won in ' + a.time.toFixed(0) + ' s' + (dn ? ' · ' + dn + ' down (an injury each)' : '') : 'The squad is down at ' + a.time.toFixed(0) + ' s'; stage.append(b);
-    const top = Math.max(1, ...S.mercs.map(m => m.dealt)), r = $('recap');
-    r.innerHTML = '<table><thead><tr><th>Merc</th><th>Damage dealt</th><th>Taken</th><th>Healed</th><th>HP left</th></tr></thead><tbody></tbody></table>';
-    for (const m of S.mercs) {
-      const tr = document.createElement('tr'); tr.className = 'k-' + m.k;
-      tr.innerHTML = '<td class="cname"></td><td class="n"><span class="meter"></span><span></span></td><td class="n"></td><td class="n"></td><td class="n"></td>';
-      tr.children[0].textContent = m.c.glyph + ' ' + m.c.name;
-      tr.querySelector('.meter').style.width = Math.round(90 * m.dealt / top) + 'px'; tr.children[1].lastChild.textContent = Math.round(m.dealt);
-      tr.children[2].textContent = Math.round(m.taken); tr.children[3].textContent = m.healed ? Math.round(m.healed) : '';
-      tr.children[4].textContent = m.out ? 'down' : Math.round(m.hp);
-      r.querySelector('tbody').append(tr);
-    }
-    r.hidden = false;
-  }
-  start();
-})();
+/*UI*/
 </script>
