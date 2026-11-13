@@ -78,6 +78,8 @@ The designer, verbatim: "ok first, are you sure the prompts are the same? becaus
 
 **Result** (`samples/control-splash-wolf.jpg`, `samples/control-splash-alch.jpg`; left to right: today's, the old prompt rerun, the current prompt, combined hi-bit 2048x1024, combined mini 2048x1024, splash alone): rerunning the identical old prompt already changes the cape, harness, sword, coat and pose. The combined sheets' splashes keep the inked cel-shaded anime style: no pixel or chibi style is visible in them, and they differ from today's about as much as the rerun does. The splash alone looks shinier and more painted (one figure gets the whole canvas). n=1 per condition: this rules out a strong leak, not a subtle one.
 
+**Size check (designer: "is it because of the size? can you try 1024 x 1024 for the splash art for example?"):** `SIZE=1024x1024 TAG=a|b node gen3.mjs splash <wolf|alch>`, the same splash-only prompt, two draws per merc, 4 calls, $0.033; 1024x1024 low gets 196 image tokens (1024x1536: 158). Result (`samples/control-splash-size-*.jpg`): all four square draws and the 1024x1536 draw share one look, richer than the panel splashes (glossier leather, finer fur and cloth, more ornament, a bigger figure); both square draws differ from the panel in the same way, so the canvas (image tokens per figure) sets the look, not the wording or chance. Squares fill the frame more (the wolf's sword reaches the edge in draw a).
+
 ## Verdict
 
 Round 1: every style is cheap and consistent enough to make the full roster (384 sheets, about $4.70 at low). Proposed pick: **hi-bit pixel** (adult proportions keep the builds, the pixel grid hides frame drift, cleanup is automatic); runner-up clean flat anime (`flat2`). The designer chooses; no decision until then.

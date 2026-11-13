@@ -30,6 +30,7 @@ OLD = {c: uri(os.path.join(IMG, 'units', d + '-splash.webp'), h=440) for c, d in
 A = {'ground': uri(os.path.join(IMG, 'ground.jpg'), 'JPEG', q=80), 'tileWolf': uri(os.path.join(IMG, 'tiles', 'mine-stone.jpg'), 'JPEG', q=85),
      'tileAlch': uri(os.path.join(IMG, 'tiles', 'alchemylab-potion.jpg'), 'JPEG', q=85)}
 CTL = {c: uri(os.path.join(HERE, 'samples', f'control-splash-{c}.jpg'), 'JPEG', q=80) for c in ['wolf', 'alch']}
+CTL.update({'sz' + c: uri(os.path.join(HERE, 'samples', f'control-splash-size-{c}.jpg'), 'JPEG', q=80) for c in ['wolf', 'alch']})
 tpl = open(os.path.join(HERE, 'page3.html')).read()
 out = tpl.replace('/*DATA*/', 'const D=' + json.dumps(D) + ';const OLD=' + json.dumps(OLD) + ';const A=' + json.dumps(A) + ';const CTL=' + json.dumps(CTL) + ';')
 open(sys.argv[1], 'w').write(out); print('wrote', round(len(out) / 1e6, 2), 'MB', len(D), 'sheets')

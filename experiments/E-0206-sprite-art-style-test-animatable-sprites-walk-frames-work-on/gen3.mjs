@@ -72,8 +72,8 @@ const args = process.argv.slice(2), mode = args[0];
 let st, ck, q = 'low';
 if (mode === 'one' || mode === 'one1024') [, st, ck, q] = args; else if (mode === 'sprites') [, st, ck] = args; else if (mode === 'splash') [, ck] = args;
 if (!['one', 'one1024', 'splash', 'sprites'].includes(mode) || !SP[ck] || (mode !== 'splash' && !SPRITE[st]) || !['low', 'medium'].includes(q)) { console.error('usage: see header'); process.exit(1); }
-const size = { one1024: '2048x1024', one: '2560x1536', splash: '1024x1536', sprites: '1536x1536' }[mode];
-const tag = `${mode === 'one' ? 'r3b' : mode === 'one1024' ? 'r3c' : 'r3'}-${mode === 'one1024' ? 'one' : mode}-${[st, ck, mode.startsWith('one') ? q : null].filter(Boolean).join('-')}`;
+const size = process.env.SIZE || { one1024: '2048x1024', one: '2560x1536', splash: '1024x1536', sprites: '1536x1536' }[mode]; // SIZE overrides (designer: "can you try 1024 x 1024 for the splash art")
+const tag = `${mode === 'one' ? 'r3b' : mode === 'one1024' ? 'r3c' : 'r3'}-${mode === 'one1024' ? 'one' : mode}-${[st, ck, mode.startsWith('one') ? q : null].filter(Boolean).join('-')}${process.env.SIZE ? '-' + process.env.SIZE : ''}${process.env.TAG ? '-' + process.env.TAG : ''}`;
 const p = prompt(mode, st, SP[ck]);
 fs.writeFileSync(path.join(here, 'raw', tag + '.txt'), p);
 if (process.env.DRY) { console.log(p); process.exit(0); }

@@ -87,6 +87,13 @@ details[open] summary{margin-bottom:10px}
   <div class="sheet"><img alt="wolf splash control" id="ctl-wolf"><img alt="alchemist splash control" id="ctl-alch"></div>
 </section>
 
+
+<section class="ans" aria-label="Splash size control" style="gap:10px">
+  <div class="q">Is it the size? Splash alone at 1024×1024 (two draws) vs the 683×1024 panel</div>
+  <p>Left to right: today's (panel); the old prompt rerun (panel); alone at 1024×1536 (158 image tokens); alone at 1024×1024, draws a and b (196 tokens each). Every splash drawn alone has the same richer look: glossier leather, finer fur and cloth, more ornament, a bigger figure. The panel splashes share a 2048×1024 sheet's 132 tokens with six sprites, so they come out flatter. <b>The canvas, meaning the image tokens one figure gets, sets the look</b>, not the wording. Squares fill the frame more, and the wolf's sword reaches the edge in draw a.</p>
+  <div class="sheet"><img alt="wolf splash by size" id="sz-wolf"><img alt="alchemist splash by size" id="sz-alch"></div>
+</section>
+
 <div class="controls" role="toolbar" aria-label="Playback">
   <div class="seg" data-k="style"><span>Style</span>
     <button data-v="hibit" aria-pressed="true">Hi-bit pixel</button><button data-v="mini">Mini anime</button></div>
@@ -173,7 +180,7 @@ document.querySelectorAll('.seg').forEach(g=>{const k=g.dataset.k;
     if(String(st[k])===b.dataset.v){g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true')}
     b.addEventListener('click',()=>{st[k]=k==='speed'?+b.dataset.v:b.dataset.v;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
       try{localStorage.setItem('sst3',JSON.stringify(st))}catch(e){}layout()})})});
-document.getElementById('ctl-wolf').src=CTL.wolf;document.getElementById('ctl-alch').src=CTL.alch;
+document.getElementById('ctl-wolf').src=CTL.wolf;document.getElementById('sz-wolf').src=CTL.szwolf;document.getElementById('sz-alch').src=CTL.szalch;document.getElementById('ctl-alch').src=CTL.alch;
 build();requestAnimationFrame(frame);
 
 </script>
