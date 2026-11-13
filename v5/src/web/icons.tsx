@@ -13,6 +13,7 @@ import {
 } from '../engine/index';
 import { tip } from './kit/tip';
 import { Modal } from './kit/frames';
+import { qualityIcon } from './AttrIcon';
 import './icons.css';
 
 /** A star as words, for tooltips only: "4½★". */
@@ -51,7 +52,7 @@ export const HitMark = ({ hit }: { hit: boolean }) => hit
   : <svg className="mk" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7.5" className="mkm" /><path d="M5.2 5.2l5.6 5.6M10.8 5.2l-5.6 5.6" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" /></svg>;
 
 /** An icon tile: the glyph in the group's border shape. `tip` (the name first) makes it hoverable and focusable; `lean` puts the gold dot on it (it came from a lean). */
-export function Icon({ shape, glyph, tip, lean, big }: { shape: IconShape; glyph: string; tip?: string[]; lean?: boolean; big?: boolean }) {
+export function Icon({ shape, glyph, tip, lean, big }: { shape: IconShape; glyph: ReactNode; tip?: string[]; lean?: boolean; big?: boolean }) {
   const cls = `ic g-${shape}${lean ? ' lean' : ''}${big ? ' big' : ''}`;
   return tip ? <span className={cls} {...tipProps(tip)}>{glyph}</span> : <span className={cls} aria-hidden="true">{glyph}</span>;
 }
@@ -70,7 +71,7 @@ export const TraitIcon = ({ kind, name, lean, extra }: { kind: string; name: str
 export function QualityStar({ group, value, star, lean, hit }: { group: string; value: string; star: number; lean?: boolean; hit?: boolean }) {
   return (
     <span className={`sk${hit ? ' qhit' : ''}`} {...tipProps([`${group}: ${value} ${starNum(star)}`, lean ? 'from a lean on the ticket' : '', hit ? 'a quality this slot wants' : ''])}>
-      <Icon shape={group === 'Skill' ? 'skill' : 'quality'} glyph={qualityGlyph(group, value)} lean={lean} /><StarRow n={star} size="xs" tip={false} />
+      <Icon shape={group === 'Skill' ? 'skill' : 'quality'} glyph={qualityIcon(group, value, qualityGlyph(group, value))} lean={lean} /><StarRow n={star} size="xs" tip={false} />
     </span>
   );
 }
@@ -87,7 +88,7 @@ export function LeanChip({ l, material, noLand, extra }: { l: Lean | LeanResult;
   return (
     <span className={`ln${mark ? (res!.hit ? ' hit' : ' miss') : ''}`} {...tipProps([...leanTip(l, material), extra])}>
       {mark && <span className="cm"><HitMark hit={res!.hit} /></span>}
-      <StrengthIcon s={l.strength} /><Icon shape={leanShape(l)} glyph={leanIcon(l)} />
+      <StrengthIcon s={l.strength} /><Icon shape={leanShape(l)} glyph={qualityIcon(l.group, l.name, leanIcon(l))} />
       {landed ? <><StarRow n={res!.got!} size="xs" tip={false} />{above && <span className="upm" aria-hidden="true">▲</span>}</> : l.star != null && <StarRow n={l.star} size="xs" tip={false} />}
       {lucky && <span className="luck" aria-hidden="true">🍀</span>}
     </span>
@@ -213,7 +214,7 @@ export function IconKey({ dark }: { dark?: boolean }) {
             {it(<Icon shape="none" glyph={NO_LEANS_GLYPH} />, 'No leans')}
             {it(<span className="upb" aria-hidden="true">⤴</span>, 'Climbed above its base star')}
           </div></section>
-          {ICON_SETS.map(set => <section key={set.label}><h3>{set.label}</h3><div className="kgrid">{set.names.map(n => it(<Icon shape={set.shape} glyph={set.glyph(n)} />, n.charAt(0).toUpperCase() + n.slice(1)))}</div></section>)}
+          {ICON_SETS.map(set => <section key={set.label}><h3>{set.label}</h3><div className="kgrid">{set.names.map(n => it(<Icon shape={set.shape} glyph={qualityIcon(set.label, n, set.glyph(n))} />, n.charAt(0).toUpperCase() + n.slice(1)))}</div></section>)}
         </div>
       </Modal>
     </>

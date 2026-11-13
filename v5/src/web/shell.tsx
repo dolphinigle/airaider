@@ -277,14 +277,13 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
   });
 
   const line = new Map(view.goods.map(x => [x.good, x]));
-  // A drawn good as a named row under its ration: icon, name, stock, this week's change, the weeks left only when low.
+  // A drawn good as a row under its ration: icon, stock, this week's change, the weeks left only when low; its name is in the tip (D-0560).
   const goodRow = (good: string) => {
     const x = line.get(good), stock = x?.stock ?? s.stock[good] ?? 0, low = !!x?.low || stock <= 1e-9;
     return (
       <Row key={good} press={toStock ? () => toStock(good) : null} className={`rp-row rp-sub-row${low ? ' low' : ''}`} testid={`rgood-${good}`}
         lines={[cap(good), `${r1(stock)} in stock`, ...(x ? weekLine(plan, x.net, x.weeks) : []), x && `from ${x.madeAt}`, toStock && 'Press for the Stock']}>
-        <span className="rp-ic" aria-hidden="true"><GoodIcon good={good} /></span><span className="rp-name">{cap(good)}</span>
-        <b className="rp-n">{r1(stock)}</b>{plan && x && <Change c={x.net} />}{x && <Weeks w={x.weeks} low={x.low} />}
+        <span className="rp-ic" aria-hidden="true"><GoodIcon good={good} /></span><b className="rp-n">{r1(stock)}</b>{plan && x && <Change c={x.net} />}{x && <Weeks w={x.weeks} low={x.low} />}
       </Row>
     );
   };

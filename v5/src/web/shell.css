@@ -82,8 +82,8 @@ button.tb-block:hover { background: var(--dark-2); }
 .rp-rtoggle { width: 28px; min-height: 28px; border: 0; background: none; color: var(--gold); font: inherit; cursor: pointer; }
 .rp-rtoggle:hover, .rp-rtoggle:focus-visible { background: var(--brass-soft); }
 .rp-rlist { display: grid; padding: 0 0 var(--s1) var(--s2); background: var(--brass-soft); }
-.rp-sub-row { grid-template-columns: var(--i-md) minmax(0, 1fr) auto auto auto; gap: var(--s1); padding-inline: var(--s2); font-size: var(--t-sm); }
-.rp-sub-row .rp-n { text-align: right; }
+.rp-sub-row { grid-template-columns: var(--i-md) auto minmax(0, 1fr) auto; gap: var(--s1) var(--s2); padding-inline: var(--s2); font-size: var(--t-sm); } /* icon, stock, change: the name is in the tip (D-0560) */
+.rp-sub-row .rp-n { text-align: left; }
 .rp-d { font: 600 var(--t-xs) var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .rp-d.up { color: var(--ok); }
 .rp-d.down { color: var(--bad); }
