@@ -538,6 +538,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0553](D-0553-production-tiles-how-the-engine-builds-d-0549-one-plan-in-bu.md) | Production tiles: how the engine builds D-0549 (one plan in buildingWp, ticks removed, toggles on the workers' work, Auto planner, bot habits) | accepted | claude | 2026-11-13 |
 | [D-0554](D-0554-production-tile-and-worker-slot-prices-by-budget-tile-gold-b.md) | Production tile and worker slot prices by budget: tile gold by Build tier, x1.2 a tile; slot copies x1.8 | accepted | claude | 2026-11-13 |
 | [D-0555](D-0555-production-buildings-start-with-2-tiles-not-3.md) | Production buildings start with 2 tiles, not 3 | accepted | designer | 2026-11-13 |
-| [D-0556](D-0556-combat-overhaul-four-combat-classes-one-attack-and-one-timer.md) | Combat overhaul: four combat classes, one attack and one timer per unit | proposed | designer | 2026-11-13 |
+| [D-0556](D-0556-combat-overhaul-four-combat-classes-one-attack-and-one-timer.md) | Combat overhaul: four combat classes, one attack and one timer per unit | accepted | designer | 2026-11-13 |
 | [D-0560](D-0560-every-production-building-s-tiles-show-a-top-view-picture-th.md) | Every production building's tiles show a top-view picture, the goods rail shows icons with the name on hover, and attributes get image icons | accepted | designer | 2026-11-13 |
+| [D-0561](D-0561-combat-overhaul-how-the-engine-builds-d-0556-class-data-mod-.md) | Combat overhaul: how the engine builds D-0556 (class data, mod deals, damage types, the clock, the recruit roll, the AI call) | accepted | claude | 2026-11-13 |
 <!-- index:end -->

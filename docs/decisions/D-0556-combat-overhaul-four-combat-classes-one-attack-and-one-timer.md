@@ -1,7 +1,7 @@
 ---
 id: D-0556
 title: Combat overhaul: four combat classes, one attack and one timer per unit
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-13
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # on acceptance it replaces the combat parts of D-0293, D-0294, D-0296, D-0331, D-0332, D-0333 (listed under Consequences)
@@ -122,6 +122,24 @@ The designer, verbatim:
 - **The 18 moves stand for now, each class with its own pool** (a merc is only dealt moves of its class; item 13a already has it so).
 
 **Still open:** the engine rolling a Magic merc's damage type (item 14; Fable builds it so unless the designer says the style sets it), and the designer's go to build.
+
+### Accepted (2026-11-13)
+
+The designer, verbatim, after the compact:
+
+> compacted. pls realign yourself (and take note theres another session running fixing spritesheets). then continue working on the combat proposal. it looks good overall. i think you can goaheadna dn implement it.
+
+**So version 4 is accepted as it stands.** Where versions disagree the later one wins. The shape in one place:
+
+- **Classes.** A merc has 0 or 1 combat skill and the skill is its class: Melee (STR; hits the front foe; Tough, takes 25% less), Ranged (DEX; fast shots at the front foe; never dodged; never touches, so no Thorns), Magic (INT; hits every foe, slowly, with its damage type), Spirit (CHA; a weaker hit plus help for the squad). No combat skill: one plain hit at half strength at the merc's best skill, named by the AI.
+- **One attack and one timer per unit;** single-target attacks hit the front foe; no random targets.
+- **On a fighter:** a **move** (the rule; the engine deals three from the class's own pool of item 13a's 18, the AI picks and names), **mods** (as in v5, count by the skill's star; Leech deleted), a **style** (flavour only, from version 4's lists; the AI picks one from a deal and names the exact weapon or school).
+- **A Magic merc's damage type is rolled by the engine** (item 14; unanswered, so Fable's recommendation stands).
+- **Healing:** no pure healing; a Spirit merc is never healed or warded; the clock (past it foe hits grow each second; it replaces the 180 s stall Retreat; reached only by healer teams); the heal's size is the balancer's.
+- **Quest traits point at classes,** shown as chips (item 7). **The fight screen follows Loop Hero** (item 8).
+- **Cut and kept:** items 5 and 6, with mods kept (version 3).
+
+How the engine builds it (the details this record leaves open) is D-0561.
 
 ## Consequences
 
