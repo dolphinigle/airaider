@@ -35,6 +35,8 @@ A pose fails if its box crops it, if the outfit drifts between boxes, if a long 
 
 **Drawn template (run tm1, works).** `make-template.py` draws the empty sheet (tapes, cyan boxes, magenta, a yellow dashed head line at height_cm in every narrow cell); the edit call gets it as the first image and the splash as the second, and the prompt says to draw into it with standing heads touching the line. Heads land on the line and rows come out even (commandant 333-341 px). Standing boxes, measured with the line ignored: commandant 84-90% including horns and ponytail (head line at 76%; before 96-98%), brawler 83-89% (asked 84%; before 92-96%). Sheet cost rises to $0.039 (a second input image). The line and tape are removed in code. Samples `samples/tmpl-*.jpg`, `samples/template-168.png`.
 
+**Template without the tape (run tm2; designer: "now remove the 'height meter' on the left").** Boxes back to full width, only the head line guides height. Standing boxes: commandant 87-91% with horns and ponytail (head on the line), brawler 85-86% (asked 84%); rows even. Same cost as with the tape ($0.038 a sheet; the template image is the same size either way, +$0.011 against no template).
+
 **Model-drawn line (run ln1, the designer's "ASK them to draw a yellow line ... BEHIND the character", no template): fails.** It drew a "1.85 m" line near its own 2 m mark, figures still 93-98%, and it numbered the boxes. Sample `samples/line-brawler.jpg`.
 
 ## Verdict

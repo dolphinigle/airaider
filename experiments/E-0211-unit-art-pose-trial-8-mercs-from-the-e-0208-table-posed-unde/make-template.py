@@ -1,11 +1,13 @@
-# E-0211 sheet template: python3 make-template.py <out.png> <height_cm>
+# E-0211 sheet template: python3 make-template.py <out.png> <height_cm> [--tape]
+# Without --tape (designer: "now remove the 'height meter' on the left") the boxes fill the full width and only the head line guides height.
 # The empty sprite sheet drawn for the model to fill (designer: the height must come through): a white measuring tape left of each row
 # (0 to 2.2 m, ticks every 10 cm, labels every 0.5 m), the 14 cyan boxes on magenta, and a thin yellow dashed head line at height_cm in
 # every narrow box. Yellow (#FFFF00) is keyed out afterwards.
 import sys
 from PIL import Image, ImageDraw
 out, cm = sys.argv[1], int(sys.argv[2])
-W, H, TAPE, ROWS, BOX_CM = 1280, 1024, 40, [5, 5, 4], 220
+W, H, ROWS, BOX_CM = 1280, 1024, [5, 5, 4], 220
+TAPE = 40 if '--tape' in sys.argv else 0
 NARROW = (W - TAPE) / 5
 CYAN, MAG, YEL = (0, 255, 255), (255, 0, 255), (255, 255, 0)
 im = Image.new('RGB', (W, H), MAG); d = ImageDraw.Draw(im)
@@ -14,9 +16,9 @@ for r in range(3):
     y0, y1 = round(r * rh), round((r + 1) * rh) - 1
     ground = y1 - 8; top = y0 + 2
     px_per_cm = (ground - top) / BOX_CM
-    # tape
-    d.rectangle((2, top, TAPE - 4, ground), fill=(250, 250, 245), outline=(40, 40, 40))
-    for c in range(0, BOX_CM + 1, 10):
+    if TAPE:
+      d.rectangle((2, top, TAPE - 4, ground), fill=(250, 250, 245), outline=(40, 40, 40))
+      for c in range(0, BOX_CM + 1, 10):
         y = ground - c * px_per_cm; L = 14 if c % 50 == 0 else 7
         d.line((2, y, 2 + L, y), fill=(20, 20, 20), width=1)
         if c % 50 == 0 and c: d.text((19, y - 6), f'{c / 100:g}', fill=(20, 20, 20))
