@@ -25,6 +25,9 @@ for (const t of tables) {
     const id = `${t}/${key}`; all[id] = sp; const p = sp.poses || {};
     for (const f of ['name', 'body', 'face', 'details', 'clothes', 'gear', 'personality', 'expression', 'persona']) if (!sp[f]?.trim?.()) err(id, `empty ${f}`);
     if (!sp.height_cm) err(id, 'no height_cm');
+    // the gear line goes into every box of the sprite prompt: what is carried, never a pose (E-0213: "held high", "whirling overhead")
+    const GP = /\b(held (high|aloft|up)|raised|overhead|aloft|brandish\w*|twirl\w*|whirling|in (one|his|her) (hand|paw|fist)|in the other|over (his|her) shoulder)\b/i;
+    if (GP.test(sp.gear || '')) err(id, `gear holds a pose: "${sp.gear.match(GP)[0]}"`);
     const narrow = { idle: p.idle, windup: p.windup, hurt: p.hurt, victory: p.victory, serious: p.serious, leisure: p.leisure, rest: p.rest?.pose, work: p.work?.pose };
     const lines = { splash: p.splash, ...narrow, attack: p.attack };
     for (const [k, v] of Object.entries(lines)) {
