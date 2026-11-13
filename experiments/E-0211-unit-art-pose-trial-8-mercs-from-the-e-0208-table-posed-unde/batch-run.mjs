@@ -53,7 +53,9 @@ const direct = async id => {
     fs.writeFileSync(sPng, Buffer.from(r.data[0].b64_json, 'base64')); console.log('splash', id, '$' + logCost('splash-' + id, r.usage, 1).toFixed(4));
   }
   const fd = new FormData();
-  fd.append('model', MODEL); fd.append('prompt', spritePrompt(sp, { tape: !!process.env.TAPE })); fd.append('size', '1280x1024'); fd.append('quality', Q);
+  const tmpl = process.env.TEMPLATE && sp.height_cm ? path.join(here, 'raw', `template-${sp.height_cm}.png`) : null; // E-0211: the drawn empty sheet first
+  fd.append('model', MODEL); fd.append('prompt', spritePrompt(sp, { tape: !!process.env.TAPE, template: !!tmpl, line: !!process.env.LINE }));
+  if (tmpl) fd.append('image[]', new Blob([fs.readFileSync(tmpl)], { type: 'image/png' }), 'template.png'); fd.append('size', '1280x1024'); fd.append('quality', Q);
   fd.append('image[]', new Blob([fs.readFileSync(sPng)], { type: 'image/png' }), 'splash.png');
   const r = JSON.parse(await api('images/edits', { method: 'POST', body: fd }));
   fs.writeFileSync(path.join(dir, `sheet-${id}.png`), Buffer.from(r.data[0].b64_json, 'base64')); console.log('sheet', id, '$' + logCost('sheet-' + id, r.usage, 1).toFixed(4));

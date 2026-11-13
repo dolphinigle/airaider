@@ -26,8 +26,16 @@ for f in sys.argv[1:]:
         for c in range(len(vl) - 1):
             x0, x1 = vl[c][1] + 1, vl[c + 1][0]
             if x1 - x0 < 60: continue
-            fg = ~(mag | cyan)[y0 + 3:y1 - 3, x0 + 3:x1 - 3]
+            yel = (r > 200) & (g > 80) & (b < 140)
+            fg = ~(mag | cyan | yel)[y0 + 3:y1 - 3, x0 + 3:x1 - 3]
             ys = np.where(fg.mean(1) > 0.01)[0]
+            # drop thin isolated bands (a drawn guide line above the head): runs of <= 6 rows with a gap of >= 3 rows below them
+            if len(ys):
+                grp = [[ys[0]]]
+                for y in ys[1:]:
+                    (grp[-1].append(y) if y - grp[-1][-1] <= 2 else grp.append([y]))
+                while len(grp) > 1 and len(grp[0]) <= 6: grp.pop(0)
+                ys = np.array([y for gg in grp for y in gg])
             name = NAMES[row][len([o for o in out if o[0] == row])] if row < 3 and len([o for o in out if o[0] == row]) < len(NAMES[row]) else f'r{row}c{c}'
             h = (ys[-1] - ys[0]) / (y1 - y0) if len(ys) else 0
             out.append((row, name, h, y1 - y0))

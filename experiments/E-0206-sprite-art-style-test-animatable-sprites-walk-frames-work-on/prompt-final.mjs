@@ -162,16 +162,23 @@ const SPRITE_BG = 'Background: plain flat solid magenta (#FF00FF) inside every b
 // E-0211 tape variant (designer, 2026-11-14: "ask that before the leftmost blue bar, put a measurement tape from 0 to 2.2m at the left of each
 // row"): a 40 px tape column on the left of every row gives the model a drawn scale to size each figure against its height_cm.
 const TAPE_W = 40, NARROW = (1280 - TAPE_W) / 5;
-const SPRITE_LAYOUT_TAPE = `Layout: the image (1280 by 1024 pixels) has a measuring-tape column ${TAPE_W} pixels wide down its left edge, and boxes filling the rest edge to edge, each box outlined with a thin solid cyan (#00FFFF) line, plain magenta inside, separated by thin magenta gaps, in 3 rows of equal height (341 pixels each). Top row: the tape, then five narrow boxes (${NARROW} pixels wide each). Middle row: the tape, then five narrow boxes. Bottom row: the tape, then three narrow boxes, then one wide box as wide as two narrow ones. The tape: in each row, left of the first box, a white measuring tape standing upright with black tick marks every 10 centimetres, running from 0 m at that row's ground line up to ${BOX_CM / 100} m at the top of the row, with the numbers 0.5, 1, 1.5 and 2 written beside their ticks.`;
+const SPRITE_LAYOUT_TAPE = sp => `Layout: the image (1280 by 1024 pixels) has a measuring-tape column ${TAPE_W} pixels wide down its left edge, and boxes filling the rest edge to edge, each box outlined with a thin solid cyan (#00FFFF) line, plain magenta inside, separated by thin magenta gaps, in 3 rows of equal height (341 pixels each). Top row: the tape, then five narrow boxes (${NARROW} pixels wide each). Middle row: the tape, then five narrow boxes. Bottom row: the tape, then three narrow boxes, then one wide box as wide as two narrow ones. The tape: in each row, left of the first box, a white measuring tape standing upright with black tick marks every 10 centimetres, running from 0 m at that row's ground line up to ${BOX_CM / 100} m at the top of the row, with the numbers 0.5, 1, 1.5 and 2 written beside their ticks. Use this tape as the guideline for drawing the sprites, so that WHEN STANDING the character's height is correct: ${sp.height_cm} cm, so about ${Math.round(sp.height_cm / BOX_CM * 100)}% of the whole box height, the top of the head level with the ${(sp.height_cm / 100).toFixed(2)} m mark.`;
 const tapeScale = sp => `Every figure is drawn to the tape's scale, never stretched or shrunk to fill its box: this character is ${sp.height_cm} cm tall, so in every standing box the top of the head (not counting horns or ears) is level with the ${(sp.height_cm / 100).toFixed(2)} m mark on the tape beside that row, and the space above it stays empty; crouching, kneeling and sitting poses are lower at the same scale, and every box of this character uses that one scale.`;
+// E-0211 template variant: the model gets the empty sheet (make-template.py: tape, boxes, a yellow dashed head line at height_cm) as the
+// FIRST input image and the splash as the second, and draws into the template.
+const REF_TEMPLATE = sp => `The first input image is the empty sprite sheet: draw the sprites into it, keeping its measuring tapes, cyan boxes and magenta background exactly where they are. In every narrow box a thin yellow dashed line marks the top of the head WHEN STANDING: this character is ${sp.height_cm} cm tall, about ${Math.round(sp.height_cm / BOX_CM * 100)}% of the box height on the tape, so every standing figure's head top (not counting horns or ears) touches that yellow line, never above it; crouching, kneeling and sitting poses sit lower at the same scale, and the wide attack box uses the same scale. The second input image is this character's splash art (the large panel) and four face portraits (the column on the right): draw the sprites as exactly this character, with the same face, hair, fur or skin, outfit, colors and gear.`;
 export function spritePrompt(sp, opts = {}) {
-  const tape = opts.tape && sp.height_cm;
+  const tape = (opts.tape || opts.template || opts.line) && sp.height_cm, tmpl = opts.template && sp.height_cm, line = opts.line && !tmpl && sp.height_cm;
+  // E-0211 line variant (designer: "ASK them to draw a yellow line (that you later remove) BEHIND the character denoting their full height when
+  // standing (so x% of a cell height)"): no template; the model draws the guide itself, then the figure to it. The yellow is keyed out after.
+  const LINE = line ? `In every narrow box, first draw a thin yellow (#FFFF00) dashed horizontal line BEHIND the character marking their full height when standing: ${sp.height_cm} cm, at the ${(sp.height_cm / 100).toFixed(2)} m mark on the tape, about ${Math.round(sp.height_cm / BOX_CM * 100)}% of the box height up from the ground line. Then draw the character so that WHEN STANDING the top of the head (not counting horns or ears) touches that yellow line, never above it; crouching, kneeling and sitting poses sit lower at the same scale, and the wide attack box uses the same scale.` : null;
   const p = sp.poses, r = p.rest, w = p.work;
   return [
-    REF,
+    tmpl ? REF_TEMPLATE(sp) : REF,
     `${useLine(sp)} fourteen animation sprites for a side-view auto-battler and a colony base.`,
     `Subject: ${subjectShort(sp)}. The same character, identical design, drawn fourteen times. ${ADULT}`,       // SLOT
-    tape ? SPRITE_LAYOUT_TAPE : SPRITE_LAYOUT,
+    tape ? SPRITE_LAYOUT_TAPE(sp) : SPRITE_LAYOUT,
+    ...(LINE ? [LINE] : []),
     // SLOTS: idle, leisure, rest
     `Top row, left to right: 1 idle A, ${IDLE_A}, ${p.idle}; 2 idle B, ${IDLE_B}; 3 leisure, ${p.leisure}; 4 rest A: ${r.pose}, ${r.a}; 5 rest B: the same pose, ${r.b}.`,
     // SLOTS: serious, hurt, victory, work
@@ -180,7 +187,6 @@ export function spritePrompt(sp, opts = {}) {
     `Bottom row, left to right: 11 walk A, the weapon carried as in idle, ${STEP}; 12 walk B, the weapon carried the same way, ${PASSING}; 13 attack wind-up, ${p.windup ?? WINDUP}; 14 (wide) attack to the right, ${p.attack}.`,
     FRAMES,
     tape ? SCALE(sp).replace('the standing height about 75% of the box height', 'each figure sized by the tape on the left of its row') : SCALE(sp),
-    ...(tape ? [tapeScale(sp)] : []),
     ragged(sp) ? CLOTHES_RAGGED : CLOTHES,
     MINI,
     SPRITE_BG,
