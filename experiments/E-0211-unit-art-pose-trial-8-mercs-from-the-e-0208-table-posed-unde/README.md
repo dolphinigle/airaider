@@ -31,6 +31,8 @@ A pose fails if its box crops it, if the outfit drifts between boxes, if a long 
 
 **Heights (designer: "Not all of them should be as tall as the cell. i think youd want to try assigning HEIGHTS"; commandant 168 cm, brawler 185 cm, a 2.2 m cell).** `measure-heights.py` finds each box and the figure in it. On t1 every standing figure fills 91-98% of its box though the template asks 75%. Run h1 put the height in the prompt (2 draws each, `height_cm`, "reaches only 76% ... about 260 of the 341 pixels"): commandant 96% and 93% (asked 76%), brawler 94% and 92% (asked 84%), no change. Scaling in code works: `height-mock.py` scales each figure by its own box height (rows come out uneven) and then once per merc so idle A stands at its height; idle, serious, victory and walk stay in proportion and she reads clearly shorter (`samples/height-mock-code-scaled.png`). So `height_cm` stays out of the prompt and goes to the game.
 
+**Measuring tape (designer: "put a measurement tape from 0 to 2.2m at the left of each row"; run tp1, `TAPE=1`, 2 draws each).** The model draws the tape (a 40 px column, 0 to 2 m marks) in every row but still sizes figures to the box: commandant standing boxes 95-98% (her head near the 2.1 m mark, asked 1.68 m), brawler 87-98% (asked 1.85 m). Row evenness maybe better: commandant bottom row 299 and 333 px with the tape against 263-290 px in three draws without; brawler unchanged (306-322 vs 318-336). Samples `samples/tape-*.jpg`.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.

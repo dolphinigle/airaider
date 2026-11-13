@@ -53,7 +53,7 @@ const direct = async id => {
     fs.writeFileSync(sPng, Buffer.from(r.data[0].b64_json, 'base64')); console.log('splash', id, '$' + logCost('splash-' + id, r.usage, 1).toFixed(4));
   }
   const fd = new FormData();
-  fd.append('model', MODEL); fd.append('prompt', spritePrompt(sp)); fd.append('size', '1280x1024'); fd.append('quality', Q);
+  fd.append('model', MODEL); fd.append('prompt', spritePrompt(sp, { tape: !!process.env.TAPE })); fd.append('size', '1280x1024'); fd.append('quality', Q);
   fd.append('image[]', new Blob([fs.readFileSync(sPng)], { type: 'image/png' }), 'splash.png');
   const r = JSON.parse(await api('images/edits', { method: 'POST', body: fd }));
   fs.writeFileSync(path.join(dir, `sheet-${id}.png`), Buffer.from(r.data[0].b64_json, 'base64')); console.log('sheet', id, '$' + logCost('sheet-' + id, r.usage, 1).toFixed(4));
@@ -69,7 +69,7 @@ if (mode === 'direct') {
     const ref = path.join(dir, `splash-${id}.png`);
     if (!fs.existsSync(ref)) { console.error('no splash yet for', id); process.exit(1); }
     const fid = await upload(fs.readFileSync(ref), path.basename(ref), 'image/png', 'vision');
-    lines.push({ custom_id: 'sheet-' + id, method: 'POST', url: '/v1/images/edits', body: { model: MODEL, prompt: spritePrompt(SPECS[id]), size: '1280x1024', quality: Q, images: [{ file_id: fid }] } });
+    lines.push({ custom_id: 'sheet-' + id, method: 'POST', url: '/v1/images/edits', body: { model: MODEL, prompt: spritePrompt(SPECS[id], { tape: !!process.env.TAPE }), size: '1280x1024', quality: Q, images: [{ file_id: fid }] } });
   }
   await submit('/v1/images/edits', lines, `sheets-${run}-${Date.now()}`);
 } else {

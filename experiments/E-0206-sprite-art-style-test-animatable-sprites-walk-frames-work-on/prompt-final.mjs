@@ -159,13 +159,19 @@ const CLOTHES = `Every box wears the splash outfit, nothing taken off, added or 
 export const MINI = 'Style: stylized "mini" anime game sprites with compact heroic proportions about 3.5 heads tall: big head, broad body, big hands and feet, clearly a grown adult with a mature adult face and the same build (muscles, curves) as the splash; modern anime cel shading with crisp clean lineart, a thick dark outline of even weight, smooth flat cel colors with one hard shadow tone and one glossy highlight, vivid saturated colors, simple bold shapes that read at small size.';
 const SPRITE_BG = 'Background: plain flat solid magenta (#FF00FF) inside every box; the image holds only the boxes, the figures, their tools and small effects.';
 
-export function spritePrompt(sp) {
+// E-0211 tape variant (designer, 2026-11-14: "ask that before the leftmost blue bar, put a measurement tape from 0 to 2.2m at the left of each
+// row"): a 40 px tape column on the left of every row gives the model a drawn scale to size each figure against its height_cm.
+const TAPE_W = 40, NARROW = (1280 - TAPE_W) / 5;
+const SPRITE_LAYOUT_TAPE = `Layout: the image (1280 by 1024 pixels) has a measuring-tape column ${TAPE_W} pixels wide down its left edge, and boxes filling the rest edge to edge, each box outlined with a thin solid cyan (#00FFFF) line, plain magenta inside, separated by thin magenta gaps, in 3 rows of equal height (341 pixels each). Top row: the tape, then five narrow boxes (${NARROW} pixels wide each). Middle row: the tape, then five narrow boxes. Bottom row: the tape, then three narrow boxes, then one wide box as wide as two narrow ones. The tape: in each row, left of the first box, a white measuring tape standing upright with black tick marks every 10 centimetres, running from 0 m at that row's ground line up to ${BOX_CM / 100} m at the top of the row, with the numbers 0.5, 1, 1.5 and 2 written beside their ticks.`;
+const tapeScale = sp => `Every figure is drawn to the tape's scale, never stretched or shrunk to fill its box: this character is ${sp.height_cm} cm tall, so in every standing box the top of the head (not counting horns or ears) is level with the ${(sp.height_cm / 100).toFixed(2)} m mark on the tape beside that row, and the space above it stays empty; crouching, kneeling and sitting poses are lower at the same scale, and every box of this character uses that one scale.`;
+export function spritePrompt(sp, opts = {}) {
+  const tape = opts.tape && sp.height_cm;
   const p = sp.poses, r = p.rest, w = p.work;
   return [
     REF,
     `${useLine(sp)} fourteen animation sprites for a side-view auto-battler and a colony base.`,
     `Subject: ${subjectShort(sp)}. The same character, identical design, drawn fourteen times. ${ADULT}`,       // SLOT
-    SPRITE_LAYOUT,
+    tape ? SPRITE_LAYOUT_TAPE : SPRITE_LAYOUT,
     // SLOTS: idle, leisure, rest
     `Top row, left to right: 1 idle A, ${IDLE_A}, ${p.idle}; 2 idle B, ${IDLE_B}; 3 leisure, ${p.leisure}; 4 rest A: ${r.pose}, ${r.a}; 5 rest B: the same pose, ${r.b}.`,
     // SLOTS: serious, hurt, victory, work
@@ -173,7 +179,8 @@ export function spritePrompt(sp) {
     // SLOT: attack
     `Bottom row, left to right: 11 walk A, the weapon carried as in idle, ${STEP}; 12 walk B, the weapon carried the same way, ${PASSING}; 13 attack wind-up, ${p.windup ?? WINDUP}; 14 (wide) attack to the right, ${p.attack}.`,
     FRAMES,
-    SCALE(sp),
+    tape ? SCALE(sp).replace('the standing height about 75% of the box height', 'each figure sized by the tape on the left of its row') : SCALE(sp),
+    ...(tape ? [tapeScale(sp)] : []),
     ragged(sp) ? CLOTHES_RAGGED : CLOTHES,
     MINI,
     SPRITE_BG,
