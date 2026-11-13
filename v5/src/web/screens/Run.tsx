@@ -12,10 +12,10 @@
 // token on the node it stands on, 🎁 on drop nodes), the speed Tabs, Skip, Retreat and 📜; on the stage the beats banner and, top
 // right, the loot counter and the rest-of-quest Ring; below it the party bar; the log sits in a Drawer.
 
-import { memo, useEffect, useRef, useState } from 'react';
+import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
 import { P, checkPreview, choices, maxHp, modLabel, nextFight, restClear, step } from '../../engine/index';
-import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
+import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, mercImg, pct, tokenLabel, type Pose } from '../look';
 import { Face, HpBar, Sprite, Stars } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
 import { sfx } from '../sound';
@@ -166,8 +166,61 @@ function fitSpeech(el: HTMLDivElement | null): void {
   el.style.setProperty('--tail', `calc(50% - ${shift}px)`);
 }
 
-/** A shown amount: whole numbers, one decimal below 10 (early foes hit for under 1). */
-const fmt = (n: number): string => (n < 10 ? String(Math.round(n * 10) / 10) : String(Math.round(n)));
+/** A shown amount on the stage: a whole number ('' when it rounds to 0: no number shows). */
+const fmt = (n: number): string => (Math.round(n) >= 1 ? String(Math.round(n)) : '');
+
+/**
+ * The share of a unit picture's height above its head (transparent rows at the top), read once per picture from its alpha, so
+ * the bars sit just over the head whatever the art (new sprites drop in later). 0.1 until the picture is read.
+ */
+const HEADROOM = new Map<string, number>();
+function useHeadroom(src: string | null): number {
+  const [hd, setHd] = useState(() => (src ? HEADROOM.get(src) ?? 0.1 : 0.1));
+  useEffect(() => {
+    if (!src) return;
+    if (HEADROOM.has(src)) { setHd(HEADROOM.get(src)!); return; }
+    let live = true;
+    const img = new Image();
+    img.onload = () => {
+      const W = 48, H = 96, cv = document.createElement('canvas');
+      cv.width = W; cv.height = H;
+      const g = cv.getContext('2d', { willReadFrequently: true });
+      if (!g) return;
+      g.drawImage(img, 0, 0, W, H);
+      const px = g.getImageData(0, 0, W, H).data;
+      let top = 0;
+      find: for (let y = 0; y < H; y++) for (let x = Math.floor(W * 0.15); x < W * 0.85; x++) if (px[(y * W + x) * 4 + 3]! > 60) { top = y; break find; }
+      const v = Math.min(0.6, top / H);
+      HEADROOM.set(src, v);
+      if (live) setHd(v);
+    };
+    img.src = src;
+    return () => { live = false; };
+  }, [src]);
+  return hd;
+}
+
+/** A unit's bars over its own head (D-0556 item 8): the name tag on hover, the merc's plate, the HP bar and in a fight the attack bar. */
+function Overhead({ a, fight, alt, children }: { a: Actor; fight: boolean; alt: boolean; children?: ReactNode }) {
+  const hd = useHeadroom(a.side === 'merc' ? mercImg(a.merc, 'idle') : a.side === 'foe' ? foeImg(a.family ?? '', 'idle', a.boss) : null);
+  if (a.side === 'prop') return null;
+  return (
+    <span className={`r-over${alt ? ' alt' : ''}`} style={{ ['--hd' as string]: hd }}>
+      <span className={`aname${a.boss ? ' r-boss' : ' r-hov'}`}>{a.boss ? `☠ ${a.name}` : a.name.split(' ')[0]}</span>
+      {fight && a.side === 'merc' && a.move && (
+        <span className="r-plate" {...tip(plateTip(a))}>
+          {a.cls && CLASS_IMG[a.cls] ? <img src={CLASS_IMG[a.cls]} alt={a.cls} /> : <span className="r-noc" aria-label="No combat skill">✊</span>}
+          <span className="r-mv">{a.move}</span>
+        </span>
+      )}
+      <HpBar hp={a.hp} max={a.max} foe={a.side === 'foe'} />
+      {fight && a.t1 != null && (
+        <span key={a.fx?.key ?? 0} className={`r-atk${a.fx ? ` fx-${a.fx.kind}` : ''}`} role="img" aria-label="Attack bar" style={{ ['--t0' as string]: a.t0 ?? 0, ['--t1' as string]: a.t1 }}><i /></span>
+      )}
+      <span className="r-pops">{children}</span>
+    </span>
+  );
+}
 
 /**
  * The one reason tag a hit floats (D-0556 item 8): only where a rule changed the outcome in a way the player should notice. The
@@ -295,7 +348,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
     const pop = (id: string, text: string, cls = '', tag?: string): void => {
       if (c.skip) return;
       const key = seq.current++, n = (c.popN[id] = (c.popN[id] ?? 0) + 1);
-      setPops(p => [...p, { key, id, text, cls, tag, dy: ((n - 1) % 3) * -20, dx: n % 2 ? -18 : 18 }]); // staggered left and right, so quick hits do not stack
+      setPops(p => [...p, { key, id, text, cls, tag, dy: ((n - 1) % 3) * 22, dx: n % 2 ? -18 : 18 }]); // staggered left and right and down the body, so quick hits do not stack
       after(anim(POP_MS), () => setPops(p => p.filter(x => x.key !== key)));
     };
     const shoot = (from: string, to: string, tone: string): void => {
@@ -311,7 +364,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
       after(anim(WAVE_MS), () => setWaves(w => w.filter(x => x.key !== key)));
       art(from)?.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.12)' }, { transform: 'scale(1)' }], { duration: WAVE_MS / Math.sqrt(c.speed) });
     };
-    const art = (id: string): HTMLElement | null => stageEl.current?.querySelector<HTMLElement>(`[data-unit="${CSS.escape(id)}"] .art`) ?? null;
+    const art = (id: string): HTMLElement | null => stageEl.current?.querySelector<HTMLElement>(`[data-unit="${CSS.escape(id)}"] .art > .body`) ?? null; // the picture moves, its bars stay
     /** a lunge to the target and back (a counter: a quick one) */
     const lunge = (from: string, to: string, ms: number): void => {
       if (c.skip) return;
@@ -341,6 +394,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
     const land = (h: FightHit, onMerc: boolean, tag: string | undefined): void => {
       if (h.dodged) { pop(h.to, 'Dodge', 'miss'); return; }
       patch(h.to, () => ({ hp: h.hp }));
+      if (!fmt(h.amount)) { if (tag) pop(h.to, '', 'sm', tag); return; } // under 1: no number (a tag still shows)
       flash(h.to, 'hurt', 260);
       const share = h.amount / (c.max[h.to] || 1), minor = h.tags.includes('thorns') || h.tags.includes('cleave') || h.tags.includes('Cleaving');
       const size = h.crit ? 'crit' : minor || share < 0.04 ? 'sm' : h.down || share >= 0.25 ? 'lg' : '';
@@ -421,15 +475,15 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
             after(anim(IMPACT_MS), () => {
               for (const x of shown) land(x.h, x.onMerc, x.tag);
               for (const x of e.help) {
-                if (x.kind === 'heal') { patch(x.to, () => ({ hp: x.hp })); pop(x.to, `+${fmt(x.amount)}`, 'heal'); }
-                else if (x.kind === 'ward') { patch(x.to, () => ({ glint: seq.current++ })); pop(x.to, `🛡 ${fmt(x.amount)}`, 'ward'); }
+                if (x.kind === 'heal') { patch(x.to, () => ({ hp: x.hp })); if (fmt(x.amount)) pop(x.to, `+${fmt(x.amount)}`, 'heal'); }
+                else if (x.kind === 'ward') { patch(x.to, () => ({ glint: seq.current++ })); if (fmt(x.amount)) pop(x.to, `🛡 ${fmt(x.amount)}`, 'ward'); }
               }
               if (e.hits.length) sfx(e.hits.some(h => h.crit) ? 'crit' : 'hit', { k: 0.3, foe: !foeAct });
             });
             for (const x of e.help) if (x.kind === 'push' || x.kind === 'rally') patch(x.to, a => ({ t1: Math.max((a.t0 ?? 0) + 0.1, x.next), fx: { kind: x.kind, key: seq.current++ } })); // the bar jumps
             break;
           }
-          case 'heal': after(anim(IMPACT_MS), () => { patch(e.unit, () => ({ hp: e.hp, ...(e.hp > 0 ? { down: false } : {}) })); pop(e.unit, `+${fmt(e.amount)}`, 'heal'); }); break;
+          case 'heal': after(anim(IMPACT_MS), () => { patch(e.unit, () => ({ hp: e.hp, ...(e.hp > 0 ? { down: false } : {}) })); if (fmt(e.amount)) pop(e.unit, `+${fmt(e.amount)}`, 'heal'); }); break;
           case 'clock': setFight(f => (f ? { ...f, rate: e.rate } : f)); say(e.text, 'bad'); break;
           case 'down': after(anim(IMPACT_MS), () => { patch(e.unit, () => ({ down: true, hp: 0, pose: 'hurt' })); if (e.side === 'merc') sfx('death'); }); c.out.add(e.unit); c.shield.delete(e.unit); say(e.text, e.side === 'merc' ? 'bad' : ''); break;
           case 'fightEnd': {
@@ -521,6 +575,13 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   const q = run.quest, retreat = byId(cs, 'retreat');
   const speeds = ([1, 2, 4] as const).map(n => ({ key: String(n), label: `${n}×`, tip: [`Speed ${n}×`] }));
   const mercsShown = actors.filter(a => a.side === 'merc');
+  const foesShown = actors.filter(a => a.side === 'foe' && !a.leaving), foeCount = foesShown.length;
+  const popsOf = (id: string): ReactNode => pops.filter(p => p.id === id).map(p => ( // a unit's numbers sit on its head, under its bars
+    <span key={p.key} className={`dmg ${p.cls}`} style={{ ['--dy' as string]: `${p.dy}px`, ['--dx' as string]: `${p.dx}px` }}>
+      {p.text}{p.tag && <small className="r-tag">{p.tag}</small>}
+    </span>
+  ));
+  const foeIdx = (id: string): number => foesShown.findIndex(f => f.id === id); // four or more foes: every other one's bars sit higher
   const lines = log.flatMap(l => { const t = shownLine(l.text); return t == null ? [] : [{ ...l, text: t }]; });
   const about = [q.title, `${cap(q.difficulty)} · level ${q.level} · ${q.family}`, q.weak ? `weak to ${q.weak}, resists ${q.resist}` : null];
   return (
@@ -561,29 +622,17 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
         {actors.map(a => (
           <div key={a.id} data-unit={a.id} className={`actor ${a.side}${a.boss ? ' boss' : ''}${a.down ? ' down' : ''}${a.cls ? ` k-${a.cls.toLowerCase()}` : ''} pose-${a.pose}`} style={{ left: `${a.x}%`, cursor: a.side === 'merc' ? 'pointer' : undefined }} data-card={a.side === 'merc' ? a.id : undefined} onClick={a.side === 'merc' ? () => card.openUnit(a.id) : undefined}>
             {speech?.unit === a.id && <div ref={fitSpeech} className="qspeech" role="status" aria-label={`${a.name} says`}><span>{speech.text}</span></div>}
-            {a.side !== 'prop' && <span className={`aname${a.boss ? ' r-boss' : ' r-hov'}`}>{a.boss ? `☠ ${a.name}` : a.name.split(' ')[0]}</span>}
             {a.side !== 'prop' && <Tokens list={a.tokens} />}
-            {fight && a.side === 'merc' && a.move && (
-              <span className="r-plate" {...tip(plateTip(a))}>
-                {a.cls && CLASS_IMG[a.cls] ? <img src={CLASS_IMG[a.cls]} alt={a.cls} /> : <span className="r-noc" aria-label="No combat skill">✊</span>}
-                <span className="r-mv">{a.move}</span>
-              </span>
-            )}
-            {a.side !== 'prop' && <HpBar hp={a.hp} max={a.max} foe={a.side === 'foe'} />}
-            {fight && a.side !== 'prop' && a.t1 != null && (
-              <span key={a.fx?.key ?? 0} className={`r-atk${a.fx ? ` fx-${a.fx.kind}` : ''}`} role="img" aria-label="Attack bar" style={{ ['--t0' as string]: a.t0 ?? 0, ['--t1' as string]: a.t1 }}><i /></span>
-            )}
             <span className="art">
-              {a.side === 'merc' ? <Sprite m={a.merc} pose={a.pose} name={a.name} />
-                : a.side === 'foe' ? <img className="cell" src={foeImg(a.family ?? '', a.pose, a.boss)} alt={a.name} />
-                  : <img src={PROPS[a.prop ?? 'stone']} alt={a.name} />}
-              {a.glint != null && <span key={a.glint} className="r-glint" aria-hidden="true" />}
-            </span>
-            {pops.filter(p => p.id === a.id).map(p => (
-              <span key={p.key} className={`dmg ${p.cls}`} style={{ ['--dy' as string]: `${p.dy}px`, ['--dx' as string]: `${p.dx}px` }}>
-                {p.text}{p.tag && <small className="r-tag">{p.tag}</small>}
+              <span className="body">
+                {a.side === 'merc' ? <Sprite m={a.merc} pose={a.pose} name={a.name} />
+                  : a.side === 'foe' ? <img className="cell" src={foeImg(a.family ?? '', a.pose, a.boss)} alt={a.name} />
+                    : <img src={PROPS[a.prop ?? 'stone']} alt={a.name} />}
+                {a.glint != null && <span key={a.glint} className="r-glint" aria-hidden="true" />}
               </span>
-            ))}
+              <Overhead a={a} fight={!!fight} alt={a.side === 'foe' && foeCount >= 4 && foeIdx(a.id) % 2 === 1}>{a.side !== 'prop' && popsOf(a.id)}</Overhead>
+            </span>
+            {a.side === 'prop' && popsOf(a.id)}
           </div>
         ))}
         {waves.map(w => <i key={w.key} className={`r-wave ${w.tone}`} aria-hidden="true" />)}

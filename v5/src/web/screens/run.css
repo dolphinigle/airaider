@@ -84,6 +84,14 @@
 .run .qstage { --now: 0; --spd: 1; }
 .run .qstage.paused * { animation-play-state: paused !important; }
 .run .actor .art { position: relative; display: block; }
+.run .actor .art > .body { position: relative; display: block; }
+/* the bars over the unit's own head: --hd is the picture's share above the head (measured from its alpha), so the block sits a
+   few px over the head; with four or more foes every other one's block sits a row higher so no two touch */
+.run .r-over { position: absolute; left: 50%; bottom: calc((1 - var(--hd, .1)) * 100% + 4px); transform: translateX(-50%); z-index: 3;
+  display: grid; justify-items: center; gap: 3px; }
+.run .r-over.alt { bottom: calc((1 - var(--hd, .1)) * 100% + 22px); }
+.run .actor .r-over .aname { bottom: calc(100% + var(--s1)); }
+.run .actor .hpb { height: 8px; box-shadow: 0 0 0 1.5px rgba(10, 8, 6, .85); background: rgba(0, 0, 0, .55); }
 .run .actor.foe.down { opacity: .25; }
 .run .actor.down .r-atk, .run .actor.down .r-plate { visibility: hidden; }
 
@@ -95,7 +103,7 @@
 .run .r-plate .r-mv { overflow: hidden; text-overflow: ellipsis; }
 
 /* the attack bar: fills from the unit's last action to its next; a push jumps it back, a rally forward */
-.run .r-atk { display: block; width: clamp(44px, 6.5vw, 96px); height: 5px; border-radius: 3px; background: rgba(0, 0, 0, .5); overflow: hidden; }
+.run .r-atk { display: block; width: clamp(44px, 6.5vw, 96px); height: 5px; border-radius: 3px; background: rgba(0, 0, 0, .55); overflow: hidden; box-shadow: 0 0 0 1.5px rgba(10, 8, 6, .85); }
 .run .r-atk i { display: block; height: 100%; background: var(--ac, #ffc861); transform-origin: left;
   transform: scaleX(clamp(0, calc((var(--now) - var(--t0)) / (var(--t1) - var(--t0))), 1)); }
 .run .actor.k-melee { --ac: #f0836c; } .run .actor.k-ranged { --ac: #62c6f0; } .run .actor.k-magic { --ac: #c3a6ff; } .run .actor.k-spirit { --ac: #f2d24e; }
@@ -124,9 +132,14 @@
 
 /* numbers: one a hit, staggered so quick hits do not stack; the reason tag rides under its number */
 .run .qstage .dmg { top: auto; bottom: calc(var(--sh) * .42 - var(--dy, 0px)); left: calc(50% + var(--dx, 0px)); display: grid; justify-items: center; line-height: 1;
-  font-size: 1.35rem; animation-duration: calc(900ms / var(--spd)); }
+  font-size: 1.35rem; animation: r-rise calc(900ms / var(--spd)) ease-out forwards;
+  text-shadow: 0 0 2px #000, 0 0 2px #000, 0 2px 0 #000, 0 0 6px #000; } /* a dark outline: every number reads on sky and trees */
+.run .r-pops { position: absolute; left: 50%; top: calc(100% + 30px); width: 0; height: 0; }
+.run .qstage .r-pops .dmg { top: var(--dy, 0px); bottom: auto; animation-name: r-rise-s; }
+@keyframes r-rise-s { 70% { opacity: 1; } to { translate: 0 -22px; opacity: 0; } }
+@keyframes r-rise { 70% { opacity: 1; } to { translate: 0 -36px; opacity: 0; } } /* fully opaque until it is nearly gone */
 .run .qstage .dmg.center { top: 35%; bottom: auto; }
-.run .qstage .dmg.sm { font-size: 1rem; color: #e8e8e8; }
+.run .qstage .dmg.sm { font-size: 1.05rem; color: #fff; }
 .run .qstage .dmg.sm.bad { color: #ffb0a8; }
 .run .qstage .dmg.lg { font-size: 1.7rem; }
 .run .qstage .dmg.crit { font-size: 1.95rem; color: #ffcf40; }
