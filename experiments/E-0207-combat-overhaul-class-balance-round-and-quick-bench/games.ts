@@ -5,6 +5,7 @@ import { P } from '../../v5/src/engine/params';
 import { choices, newGame, step } from '../../v5/src/engine/index';
 import { autoPick } from '../../v5/src/cli/policy';
 import type { GameEvent, GameState } from '../../v5/src/engine/types';
+import { BATTLE_SKILLS } from '../../v5/src/engine/data';
 
 const arg = (k: string, d: string): string => { const i = process.argv.indexOf(`--${k}`); return i >= 0 ? process.argv[i + 1]! : d; };
 for (const kv of arg('set', '').split(',').filter(Boolean)) {
@@ -15,6 +16,7 @@ const seeds = Number(arg('seeds', '2')), weeks = Number(arg('weeks', '60'));
 interface G { n: number; sec: number[]; clock: number; won: number; taken: number; healed: number }
 const g = (): G => ({ n: 0, sec: [], clock: 0, won: 0, taken: 0, healed: 0 });
 const order = { n: 0, melee: 0, meleeFront: 0, rangedFront: 0 };
+const two = { squads: 0, withTwo: 0 };
 const by = new Map<string, G>(), quests = new Map<string, { n: number; win: number }>();
 for (let seed = 1; seed <= seeds; seed++) {
   let s: GameState = newGame({ seed }), guard = 0, diff = '';
@@ -41,7 +43,10 @@ for (let seed = 1; seed <= seeds; seed++) {
         }
         start = null;
       }
-      if (e.t === 'questEnd') {
+      if (e.t === 'questEnd') { // D-0585: squads that carried a merc holding two combat skills
+        const squad = (r.state.quest.run ?? s.quest.run)?.squad ?? [];
+        two.squads++;
+        if (squad.some(id => { const m = [...s.roster.mercs, ...r.state.roster.mercs].find(x => x.id === id); return !!m && BATTLE_SKILLS.filter(k => m.skills[k]).length >= 2; })) two.withTwo++;
         const d = r.state.quest.run?.quest.difficulty ?? s.quest.run?.quest.difficulty ?? diff;
         const q = quests.get(d) ?? { n: 0, win: 0 }; quests.set(d, q);
         q.n++; q.win += e.result === 'win' ? 1 : 0; diff = '';
@@ -59,3 +64,4 @@ console.log('fights                     n   mean s  median s  reach clock   won 
 for (const [k, x] of [...by].sort()) console.log(`  ${k.padEnd(24)} ${String(x.n).padStart(4)}  ${mean(x.sec).toFixed(1).padStart(6)}  ${med(x.sec).toFixed(1).padStart(7)}     ${pc(x.clock / x.n)}      ${pc(x.won / x.n)}   ${pc(x.healed / Math.max(1, x.taken))}`);
 console.log('quests by difficulty (the auto-player\'s takes): ' + [...quests].map(([d, q]) => `${d} ${pc(q.win / q.n)} of ${q.n}`).join(' · '));
 console.log(`squad order (fights with 2+ mercs): ${order.n} · with a Melee merc ${order.melee}, a Melee at the front in ${pc(order.meleeFront / Math.max(1, order.melee))} of them · a Ranged merc at the front in ${pc(order.rangedFront / Math.max(1, order.n))} of all`);
+console.log(`squads with a merc holding two combat skills (D-0585): ${two.withTwo} of ${two.squads} quests`);

@@ -34,7 +34,7 @@ A merc has 0, 1 or 2 combat skills; only the higher star fights (a tie: the firs
 | Class | Attribute | Its one attack | Built in | Place in the squad (D-0583) | Cooldown, %/s (E-0207) |
 |---|---|---|---|---|---|
 | Melee | STR | hits the front foe; touches (Thorns) | Tough: takes 20% less damage | +10% damage at the front, −10% behind | 2.4 s, 160 |
-| Ranged | DEX | shoots the front foe | never dodged (Evasive does not cut it); never touches | −10% damage at the front, +10% behind | 1.5 s, 205 |
+| Ranged | DEX | shoots the front foe | never dodged (Evasive does not cut it); never touches | −10% damage at the front, +10% behind | 1.5 s, 195 (D-0582, was 205) |
 | Magic | INT | hits every foe, with its element (the AI's pick of two dealt, D-0562) | its type is its damage type | none | 5 s, 110 to each foe |
 | Spirit | CHA | hits the front foe (no type: never weak, resisted or immune) | its move helps the squad; a Spirit merc is never healed or warded | none | 3.5 s, 110 |
 | No combat skill | its best skill | one plain hit on the front foe at half strength; touches | none | none | 2.4 s, 100 |
@@ -49,23 +49,23 @@ A fighter's rules are its class row with its move's row over it (D-0561 item 1).
 
 | Class | Move (plain name) | Its rule | Numbers |
 |---|---|---|---|
-| Melee | Guarded Strike | takes 40% less instead of 20% | 140%/s (D-0582, was 135) |
+| Melee | Guarded Strike | takes 40% less instead of 20% | 135%/s |
 | | Cleaving Strike | the swing also hits the next foe for half (it touches that foe too) | 125%/s |
 | | Quick Strikes | twice as fast, half the hit | 1.2 s |
 | | Counter Strike | struck by a foe, strikes it back for 35% of its hit | 120%/s |
 | | Furious Strike | hits harder the more hurt it is: × (1 + 0.9 × the share of HP lost) | 130%/s |
 | Ranged | Quick Shots | fast, small shots | the class row |
 | | Heavy Shot | slow, heavy shots | 4 s |
-| | Double Shot | hits the front two foes | 115%/s |
-| | Finishing Shot | picks off the foe with the least HP | 2 s, 170%/s |
-| | Staggering Shot | knocks the target's attack bar back 0.7 s (never past a full timer) | 2 s, 135%/s |
+| | Double Shot | hits the front two foes | 130%/s (D-0582, was 115) |
+| | Finishing Shot | picks off the foe with the least HP | 2 s, 190%/s (D-0582, was 170) |
+| | Staggering Shot | knocks the target's attack bar back 0.7 s (never past a full timer) | 2 s, 150%/s (D-0582, was 135) |
 | Magic | Blast | the biggest blast | the class row |
 | | Staggering Blast | knocks every foe's attack bar back 0.6 s | 85%/s (D-0582, was 52) |
 | | Quick Blasts | half the blast, twice as often | 2.5 s |
 | | Withering Blast | the foes it hits cannot heal for 6 s | 90%/s (D-0582, was 60) |
 | Spirit | Mending Strike | heals the most hurt fighter (by HP share) 20% of the hit (D-0582, was 15%; about 8% of an equal-level merc's HP) | |
 | | Soothing Strike | heals every hurt fighter 9% of the hit (D-0582, was 6.75%) | |
-| | Warding Strike | the front fighter blocks 30% of the hit off its next foe hit (D-0582, was 22.5%) | |
+| | Warding Strike | the front fighter blocks 20% of the hit off its next foe hit (D-0582: 22.5% → 30% → 20%, the move-parity round) | |
 | | Rallying Strike | pushes the others' attack bars forward 20% of their cooldown (D-0582, was 16%) | 100%/s |
 
 - **Spirit's help rides on its attack** (D-0556 item 11): no heal without a hit; help never reaches a Spirit merc (heals, wards and rallies); a new ward replaces the old one.
@@ -208,7 +208,7 @@ None.
 
 1. A fight runs with no player input; only Retreat can interrupt it (D-0289, D-0305).
 2. A squad takes 1 to 3 mercs in the player's order; the quest sets the size (D-0293).
-3. Each unit has one attack on one timer; a merc's first comes after one full cooldown; no queue, no tokens (D-0556 item 2).
+3. Each unit has one attack on one timer; a merc's first comes after two thirds of its cooldown, a foe's within two thirds of its timer (D-0575); no queue, no tokens (D-0556 item 2).
 4. Every single-target attack hits the first living foe; Magic hits every foe; Double Shot the front two; Finishing Shot the weakest; foes hit the first living merc (D-0556, D-0315).
 5. A hit is %/s × the move's cooldown × base damage, before mods, crits and types (D-0561 item 1).
 6. Melee takes 20% less (Guarded Strike 40%); Ranged is never dodged and never touches; Magic hits every foe with its element, the AI's pick of two dealt (D-0562); Spirit's hit has no type and its help rides on it, never reaching a Spirit merc (D-0556).

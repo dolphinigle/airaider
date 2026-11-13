@@ -616,7 +616,9 @@ export const P = {
     // merc alone is at the front), × (1 − front) behind it; Melee +10% at the front, Ranged +10% behind
     classes: {
       Melee: { cd: 2.4, pct: 160, tough: 0.2, touch: true, front: 0.1 }, // E-0207: tough 0.25 → 0.2, Ranged 180 → 205, Magic 70 → 110 (one-class squads within
-      Ranged: { cd: 1.5, pct: 205, sure: true, front: -0.1 },             //   10 points on a plain three-foe fight, D-0561 item 15: at 0.25 / 180 / 70 they won 58 / 44 / 20%)
+      Ranged: { cd: 1.5, pct: 195, sure: true, front: -0.1 },             //   10 points on a plain three-foe fight, D-0561 item 15: at 0.25 / 180 / 70 they won 58 / 44 / 20%)
+      // D-0582 move parity: Ranged 205 → 195 (Quick Shots and Heavy Shot, the class row's moves, ran 20 and 19 points over the
+      // class's middle move at L5; balance.ts --moves: Quick Shots 64 → 58%, Heavy Shot 63 → 50%; with the three moves below, three Ranged 50 → 55% at L5, 68 → 74% at L12)
       Magic: { cd: 5, pct: 110, all: true },
       Spirit: { cd: 3.5, pct: 110 },
       plain: { cd: 2.4, pct: 100, touch: true },
@@ -628,16 +630,20 @@ export const P = {
     //   every hurt fighter healed this share; ward: the front fighter blocks this share of the hit off its next hit taken; rally:
     //   the others' attack bars pushed forward this share of their cooldown. Help never reaches a Spirit merc (D-0556 item 11b).
     moves: {
-      'guarded-strike': { tough: 0.4, pct: 140 }, // D-0582: 135 → 140 (solo.ts weeks 1-8 at 1.5★: the clock 16% → 15%, won 98%)
+      // D-0582: 135 → 140 (solo.ts at 1.5★: the clock 16% → 15%) → 135 (the coordinator: D-0583's place passive meets the solo line
+      // at 135, 13%; three of it 68 → 61% at L5, 91 → 84% at L12 against the Melee middle 57 / 77)
+      'guarded-strike': { tough: 0.4, pct: 135 },
       'cleaving-strike': { cleave: 0.5, pct: 125 },
       'quick-strikes': { cd: 1.2 },
       'counter-strike': { counter: 0.35, pct: 120 },
       'furious-strike': { rage: 0.9, pct: 130 },
       'quick-shots': {},
       'heavy-shot': { cd: 4 },
-      'double-shot': { two: true, pct: 115 },
-      'finishing-shot': { weakest: true, cd: 2, pct: 170 },
-      'staggering-shot': { push: 0.7, cd: 2, pct: 135 },
+      // D-0582 move parity (balance.ts --moves, three of it, L5 / L12): Double Shot 115 → 130 (44 → 59% / 62 → 77%), Finishing Shot
+      // 170 → 190 (41 → 51% / 56 → 70%), Staggering Shot 135 → 150 (44 → 60% / 65 → 76%): every Ranged move within 8 of the middle
+      'double-shot': { two: true, pct: 130 },
+      'finishing-shot': { weakest: true, cd: 2, pct: 190 },
+      'staggering-shot': { push: 0.7, cd: 2, pct: 150 },
       blast: {},
       // D-0582: Staggering Blast 52 → 85 and Withering Blast 60 → 90, the range's edges (solo.ts weeks 1-8 at 1.5★: the clock 40 → 23%
       // and 25 → 19%, won 75 → 88% and 82 → 91%; the 15% line is not met inside the range: a Magic merc alone against a boss);
@@ -651,7 +657,7 @@ export const P = {
       // Melee + 2 Spirit 41 → 45% (L12: 58 → 62), so two healers stay under one
       'mending-strike': { heal: 0.2 },
       'soothing-strike': { regrow: 0.09 },
-      'warding-strike': { ward: 0.3 },
+      'warding-strike': { ward: 0.2 }, // D-0582 move parity: 0.3 → 0.2, the range's edge (2 Melee + it 80 → 69% at L5, 94 → 85% at L12; the Spirit middle 60 / 78)
       'rallying-strike': { rally: 0.2, pct: 100 },
       plain: {},
     } as Record<string, MoveRules>,

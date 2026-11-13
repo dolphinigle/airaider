@@ -440,6 +440,69 @@ Against D-0582's lines at the final numbers: hard quests won within 10 points of
 
 Checks: typecheck, the full suite, the WP golden regenerated once for both changes. Its first differences: seed 1 and seed 5 at week 1's resolve (the auto-player takes a different week-1 quest: with the place passive the founder's odds move, seed 1 took a three-fight quest instead of a four-fight one, gold at the week's end 100 against 194), seed 4 at week 2, seeds 3 and 6 at week 4, seed 2 at week 5; all at a quest choice or result. One test fixture moved (`ui-ai.test.ts`: seed 7's week-9 research screen listed no buy; week 11 does).
 
+### Merged with D-0584 and D-0585, then one move-parity round
+
+The coordinator's rulings on the pass: foe hits 3.0 and Staggering / Withering Blast 85 / 90 stay (the solo miss goes on the status board); Guarded Strike back to 135. Then `code/style-trait` (D-0584: the style is a trait; D-0585: up to two combat skills, the roll 50 / 35 / 15, only the higher star fights) was merged in: one conflict, `fighterView` in `fight/index.ts` (kept the place rule on the class line and the style read from the trait). On the merged tree `balance.ts` reads the same as before the merge (its mercs are built explicitly); `solo.ts` does not: its quests are the week-1 boards of seeds 1-40, which the new roll redraws (Blast at 1.5★ 15% → 17% at the clock with no Magic number changed).
+
+The round (controlled fights only, `balance.ts --moves`; the line: no move's three-of-it squad more than 8 points above its class's middle move, at L5 and L12). Two rounds: round 1 at the ranges' far ends (Double Shot 135, Finishing Shot 200, Staggering Shot 165; Ranged 205 and 195; Guarded Strike 125 and 130; Warding 0.2 and 0.25) overshot the Ranged moves (Staggering Shot 68 / 86%); round 2 below. Raw `raw/pre-playtest-moves-*.txt`.
+
+| number | before | after |
+|---|---|---|
+| Guarded Strike %/s | 140 | 135 |
+| Ranged class %/s | 205 | 195 |
+| Double Shot %/s | 115 | 130 |
+| Finishing Shot %/s | 170 | 190 |
+| Staggering Shot %/s | 135 | 150 |
+| Warding Strike ward | 0.3 | 0.2 (the range's edge) |
+
+Each move, three of it (a Spirit move as the third of two Melee), L5 / L12, before → after; the middle is the class's median move (Magic and Spirit: the mean of the two middle moves):
+
+| class | move | L5 | L12 |
+|---|---|---|---|
+| Melee | Guarded Strike | 68 → 61% | 91 → 84% |
+| | Cleaving Strike | 55 → 55% | 73 → 73% |
+| | Quick Strikes | 57 → 57% | 77 → 77% |
+| | Counter Strike | 45 → 45% | 62 → 62% |
+| | Furious Strike | 57 → 57% | 78 → 78% |
+| | middle; top over it | 57; +11 → +4 | 77; +14 → +7 |
+| Ranged | Quick Shots | 64 → 58% | 82 → 78% |
+| | Heavy Shot | 63 → 50% | 75 → 75% |
+| | Double Shot | 44 → 59% | 62 → 77% |
+| | Finishing Shot | 41 → 51% | 56 → 70% |
+| | Staggering Shot | 44 → 60% | 65 → 76% |
+| | middle; top over it | 44 → 58; +20 → +2 | 65 → 76; +17 → +2 |
+| Magic | Blast, Staggering Blast, Quick Blasts, Withering Blast | 69, 67, 70, 39% (unchanged) | 90, 87, 90, 61% |
+| | middle; top over it | 68; +2 | 88.5; +1.5 |
+| Spirit | Mending Strike | 68 → 68% | 84 → 84% |
+| | Soothing Strike | 53 → 51% | 71 → 71% |
+| | Warding Strike | 80 → 69% | 94 → 85% |
+| | Rallying Strike | 42 → 42% | 60 → 60% |
+| | middle; top over it | 60.5 → 59.5; +19.5 → +9.5 | 77.5; +16.5 → +7.5 |
+
+Missed at a range's edge: Spirit at L5, Warding Strike 69% and Mending Strike 68% against a middle of 59.5 (+9.5, +8.5); Warding is at 0.2, Mending was outside the brief.
+
+The other lines after the round (L5 / L12): three of a class Melee 57 / 75%, Ranged 55 / 74%, Magic 63 / 79% (within 8: met, Ranged to Magic exactly 8 at L5); two Melee + Spirit 56 / 74% against three Melee 57 / 75% (met); each trait's class ahead (Swarm Magic 80% against 27-33; Single target Ranged 34% against Melee 28, 2M+S 29; Evasive Ranged 55% against 23-30; Thorns Melee 19%; Regenerating Magic 47% against 14; Weak Fire Magic 71%: met); the order Melee, Ranged, Ranged 73 / 92% against Ranged, Ranged, Melee 41 / 59%. The estimate's fit reads 0.99 to 1.03 (no refit). Solo on the merged tree, before → after the round: Guarded Strike 13 → 14% at the clock at 1.5★ (won 97%), Double Shot 4 → 3%, Staggering Shot 9 → 5%, Heavy Shot 5 → 7%, Quick Shots 2 → 2%, Finishing Shot 3 → 3%: every row that passed still passes. Blast (17%, 92%) now misses at 1.5★ on the merged tree's quests, with Staggering Blast (26%, 87%) and Withering Blast (23%, 89%).
+
+**Auto-played games, merged and tuned** (`games.ts`, seeds 1-4 x 60): normal fights 12.7 s (no Spirit 10.9, one Spirit 14.8), boss 19.1 s (16.3 / 22.2), the clock reached by 0% / 1%; one Spirit gives back 38% (normal) and 30% (boss); normal fights with one Spirit 230 of 494; quests won easy 100% of 40, medium 94% of 126, hard 93% of 68; a Melee merc at the front in 99% of multi-merc fights with one; squads with a merc holding two combat skills 110 of 234 quests.
+
+**Quick bench, merged and tuned** (a sanity read of the merged tree: the recruit roll changed; not tuned on; raw `raw/pre-playtest-bench-merged.txt`):
+
+| | main 694d104a | pass final (hits 3.0, before the merge) | merged and tuned |
+|---|---|---|---|
+| first rung (seeds 1, 2) | wk 2, wk 2 | wk 3, wk 2 | wk 2, wk 3 |
+| rungs at 60 (2 x 60) / at 120 (1 x 120) | 15, 29 / 35 | 31, 18 / 39 | 29, 28 / 40 |
+| quest gold a week wk 1-30 / 31-60 (2 x 60) | 199 / 546 | 228 / 641 (+17%) | 284 / 791 (+45%) |
+| quest gold a week wk 31-60 / 91-120 (1 x 120) | 453 / 673 | 774 (+71%) / 991 | 844 (+86%) / 885 |
+| hard quests: taken, won (2 x 60 / 1 x 120) | 24 96% / 27 93% | 42 93% / 35 100% | 40 88% / 41 93% |
+| medium won (2 x 60 / 1 x 120) | 90% / 87% | 92% / 98% | 95% / 92% |
+| board odds wk 41-80, 2 x 60 (easy / medium / hard) | 94 / 79 / 38% | 95 / 81 / 43% | 94 / 88 / 57% |
+| deaths per 100 weeks (2 x 60 / 1 x 120) | 0.8 / 0 | 1.7 / 1.7 | 0.8 / 2.5 |
+| stalls, pass lines | longest 1 wk; all pass | longest 0 wk; all pass | longest 1 wk; all pass |
+
+No pass line broken, no stall, the first rung by week 3. Quest gold runs richer again on the merged tree (+45% on 2 x 60), with the hard board odds up (57% against main's 38%).
+
+Checks on the merged, tuned tree: typecheck; the full suite (one test read a hit to a tenth: 29.25 shown as 29.3 at Ranged 195; it now compares the shown tenth); the WP golden regenerated once. Its first differences: seeds 1, 2 and 5 at week 1's resolve (seed 2 and 5: the Library's output, a worker the new roll dealt; seed 1: the week-1 quest's gold), seed 6 at week 3, seed 4 at week 4, seed 3 at week 6.
+
 ## Verdict
 
 One round lands D-0561's lines but one: one-class squads within 9 (L5) and 10 (L12) points, each trait's class visibly ahead (Magic on Swarm 58 against 27, Ranged on Evasive 48 against 23, Thorns cutting Melee 51 to 15), normal fights 18 to 21 s in played games with 2% of no-Spirit fights at the clock, one healer giving back about a quarter of the damage taken. Boss fights ran 20 to 25 s at first (a boss fight's foe totals equal a normal fight's); the coordinator's third number, boss-fight HP × 1.4, brings them to about 30 s and the economy back to within 7% of main (follow-up above). The foes' damage needed 2.0 (not 1 ÷ 0.55 = 1.82) to keep the quick bench near main, because Spirit's heals and the shorter fights made the same damage easier to carry.

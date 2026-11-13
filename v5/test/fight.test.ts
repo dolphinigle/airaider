@@ -182,7 +182,7 @@ describe('D-0556 item 1: the classes', () => {
     expect(melee[1]!.hits[0]!.amount).toBeCloseTo(full * (1 - P.fight.evasiveCut), 1); // 4.8 s: the shield renewed at 4 s
     expect(melee[2]!.hits[0]!.amount).toBeCloseTo(full, 1);                              // 7.2 s: spent, not yet renewed
     expect(melee.some(a => a.hits[0]!.tags.some(t => t.startsWith('evasive')))).toBe(true);
-    for (const a of first(fm('a', 'quick-shots'))) expect(a.hits[0]!.amount).toBeCloseTo(fm('a', 'quick-shots').hit, 1);
+    for (const a of first(fm('a', 'quick-shots'))) expect(a.hits[0]!.amount).toBeCloseTo(Math.round(fm('a', 'quick-shots').hit * 10) / 10, 1); // shown to a tenth (29.25 → 29.3)
     // Accurate makes a plain hit sure
     for (const a of first(fm('a', 'cleaving-strike', { mods: [{ mod: 'Accurate' }] }))) expect(a.hits[0]!.amount).toBeCloseTo(full, 1);
   });
