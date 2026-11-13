@@ -19,10 +19,10 @@ export const P = {
     // wood-walled 5 of 40, first rung unchanged (weeks 2-4 on 33 of 40, never week 1)
     stock: { wood: 22, vegetables: 1.8, water: 1.8, herbs: 4.5, linen: 3 } as Record<string, number>,
     starters: 3,             // D-0298: 3 starter mercs
-    // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ battle skill lean (was a 4★ unit);
-    // the other starters are plain recruits (no leans). The lean's skill is a random battle skill (Claude's reading)
+    // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ combat skill lean (was a 4★ unit);
+    // the other starters are plain recruits (no leans). D-0561 item 3: the lean's class is Melee, Ranged or Magic, never Spirit (D-0556 item 12)
     founderLean: { star: 4, strength: 'guaranteed' as const },
-    founderBattle: 2 as const, // D-0331 (designer: "the 4* rolls TWO battle skills"): the founder's real battle skills
+    founderClasses: ['Melee', 'Ranged', 'Magic'] as readonly string[],
     starterSkills: ['Lore', 'Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter); D-0363/BT-001: Lore too, the Library's Scribe is the opening's one Prestige source once no building gives it for standing (a roster with no Scribe could earn none)
     buildings: ['Dormitory', 'Work Yard', 'War Room'], // D-0349: built at tier 1
     marketWares: 7,          // D-0320 / balance.md: about seven wares, plus one plain 1★ recruit Stranger
@@ -304,7 +304,7 @@ export const P = {
     // skill XP (D-0298): not in balance.md; sketches for the roster agent
     skillXpToNext: [0, 20, 32, 48, 68, 92, 120, 152, 188, 228, 272, 320, 372, 428, 488, 552, 620, 692, 768, 848], // sketch: as merc XP
     skillXpWork: 10,         // sketch: a worker's Job skill XP a week
-    skillXpFight: 10,        // sketch: per battle skill per fight (E-0039 r1: was 4; battle skills fell levels behind merc levels)
+    skillXpFight: 10,        // sketch: the fighting skill per fight (E-0039 r1: was 4); D-0561 item 11: the class skill, or a no-skill merc's best skill
     skillXpCheck: 20,        // sketch: per check taken (E-0039 r3: was 5; skills with no Job, such as Roguery, grow only here and stayed at 1)
     pastCapXp: [0.2, 0.02, 0.002], // D-0298 sketch: XP cut for the 1st, 2nd, 3rd+ level past the star cap
     starCap: { perStar: 4, plus: 1, floor: 5 }, // D-0298: 4 levels a star plus 1, floor 5 (5★ none)
@@ -316,7 +316,8 @@ export const P = {
     attrEffect: 0.01,        // D-0298 sketch: 1% a point from 10 (CHA gold; the battle attributes in fight)
     skillAttr: 0.05,         // D-0346 (D-0325, D-0332): a skill's level × (1 + 0.05 × (its attribute − 10)), everywhere
     intSkill: 0.01,          // D-0334 (was D-0298's INT ±1% merc XP): every non-battle skill works at × (1 + 0.01 × (INT − 10)), on top of skillAttr
-    battleCount: [50, 10, 40], // D-0298 sketch: 0 / 1 / 2 battle skills
+    battleCount: [50, 50],   // D-0561 item 3: 0 / 1 combat skill (was 50 / 10 / 40 for 0 / 1 / 2)
+    classWeight: { Melee: 1, Ranged: 1, Magic: 1, Spirit: 1 } as Record<string, number>, // D-0561 item 3: the class is rolled evenly (× the background skew)
     starredCount: [[2, 5], [3, 55], [4, 37], [5, 2.7], [6, 0.29], [7, 0.01]] as [number, number][], // D-0345: 3.3831 slots on average; 1–2 battle skills share one slot
     dealFactor: 2,           // D-0298: deal ≈ 2 × the remaining count
     backgroundSkew: 1.5,     // mercs.md Open details: a background's skills ×1.5 in the deal
@@ -334,8 +335,8 @@ export const P = {
     ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step; D-0466 item 8: a Material's inherent star only (units have no ladder)
     levelStarCap: [[5, 1], [7, 1.5], [9, 2], [11, 2.5], [13, 3], [15, 3.5], [17, 4], [19, 4.5], [999, 5]] as [number, number][], // D-0299/D-0304: level ≤ n → max quality star
     veryLooksChance: 0.25,   // sketch: a Looks body trait is the Very step (±2 CHA) this often
-    abilityDeal: 3,          // D-0293 / combat.md: the engine deals three abilities per battle skill; one is picked (D-0331: three weak ones per weak slot)
-    abilities: 2,            // D-0331: every merc has exactly two abilities; weak abilities fill what its battle skills leave
+    moveDeal: 3,             // D-0556 item 13a: the engine deals three moves from the class's own pool; one is picked
+    styleDeal: 3,            // D-0556 item 13c, D-0561 item 5: three fight styles dealt (a Magic merc: its type's own and two that fit)
     wantRaceStyle: 0.5,      // mercs.md: a room's Style want is the merc's race's Style about half the time (D-0299)
     wantSkillShare: 0.5,     // sketch: a room's quality want is a Skill this often, else an Element (D-0299, D-0303)
     marketRowPerOutput: 1,   // sketch: the Market wares' quality-star row (the lean budget, D-0472 item 1) (P.quest.innRows) rises one per this much Trader output above 1 (D-0300)
@@ -406,7 +407,7 @@ export const P = {
       equip: ['Equipment', 'Tool', 'Baubles', 'Literature'],
     } as Record<'building' | 'room' | 'cell' | 'equip', readonly string[]>,
     // forge.md Open (Claude's lean, D-0431): an equipped relic's Skill quality raises that skill's working level (a skill the merc
-    // holds; Combat: every non-magic battle skill, Magic: the five Magic skills) by this a star, capped; an Attribute quality raises
+    // holds; Combat: Melee and Ranged, Magic: Magic and Spirit, D-0561 item 12) by this a star, capped; an Attribute quality raises
     // that attribute by this a star, capped. Small and bounded (BT-010: one slot, no stacking; Gear was +0.6 a star).
     // D-0457: whole tenths (skill +0.4 a star, cap +2; attribute +0.5 a star, cap +2, was D-0431's +1 a star, cap +3)
     skillPerStarTenths: 4, skillCapTenths: 20,
@@ -443,7 +444,7 @@ export const P = {
     ] as { count: [number, number][]; strength: [number, number, number]; star: [number, number] }[],
     leanStarDecay: 0.6,      // E-0127 mock: a lean's star in its tier's range, weight 0.6^steps from the range's low end
     skillShare: 0.62,        // E-0127 mock: a unit lean is a Skill lean this often, else a Trait lean
-    battleShare: 0.35,       // E-0127 mock: a Skill lean is a battle skill this often (at most two battle-skill leans)
+    battleShare: 0.35,       // E-0127 mock: a Skill lean is a battle skill this often (D-0561: at most one combat-skill lean: a merc holds 0 or 1)
     traitKinds: { race: 4, gender: 3, body: 3 } as Record<'race' | 'gender' | 'body', number>, // E-0127 mock: a Trait lean's kind (a body lean never on the Looks axis: Claude's reading)
     materialGroups: { Type: 35, quality: 40, Skill: 25 } as Record<'Type' | 'quality' | 'Skill', number>, // E-0127 mock: a Material lean's group
     materialPerGroup: 2,     // E-0127 mock: at most two Type leans, two found-quality leans (one per group), two Skill leans
@@ -562,25 +563,62 @@ export const P = {
   // ------------------------------------------------------------ the fight (combat.md, D-0293–D-0297, D-0306, D-0315; balance.md "Foes")
   fight: {
     dt: 0.1,                 // combat.md Open details sketch: fixed time step (s)
-    queueGap: 0.5,           // combat.md Open details sketch: a queued ability fires 0.5 s after the one before
-    stallSeconds: 180,       // combat.md Open details sketch: a fight still running at 180 s ends as a Retreat
+    // D-0561 item 6: the clock: from clockAt s (clockBoss in a boss fight) every foe hit grows clockRate a second past it; the
+    // 180 s stall Retreat is gone; a hard stop at hardStop s is a safety and counts as a lost fight
+    clockAt: 30, clockBoss: 45, clockRate: 0.06, hardStop: 240,
     formSpread: 0.3,         // E-0043 r8b (combat.md Open details "Form"): the sd of the log of a fight's foe-hit factor (log-uniform);
                              //   0 = every fight at its table strength (round 8a: each quest's odds 4% or 96%, nothing between)
     critChance: 0.05,        // combat.md sketch
     critMult: 2,
-    weak: 0.15, weakPlus: 0.3, strength: 0.15, strengthPlus: 0.3, blockPlus: 0.3, // D-0296; D-0333: Strength+ the next hit +30%, Block+ the next hit taken −30%
-    hasteBelow: 0.5, hasteRate: 2, // D-0333: Desperate Attack's passive: below half max HP, every cooldown of the merc runs twice as fast
-    noHealSeconds: 3,        // D-0296
+    noHealSeconds: 3,        // D-0296: the Wounding mod's no-heal (the Withering Blast move has its own, P.fight.moves)
     evasiveCut: 0.75,        // D-0295 sketch: the next hit on each foe −75%, renewed every 4 s
     evasiveEvery: 4,
     thornsShare: 0.1,        // combat.md Open details sketch: 10% of a foe hit per landed hit
     regenPerSec: 0.03,       // combat.md Open details sketch: 3% max HP a second
     typeWeak: 1.5, typeResist: 0.5, typeImmune: 0, // D-0295/D-0315 sketch
     swarmFoes: 5,            // D-0295
-    foeTimer: 3,             // balance.md: each foe hits on a 3 s timer
+    foeTimer: 3,             // balance.md, D-0561 item 7: each foe hits on a 3 s timer
     bossTimer: 4,            //   the boss on 4 s
     bossShares: 2,           // balance.md: a boss takes two shares of the fight's totals
-    attrDamage: 0.01, attrCooldown: 0.01, attrHp: 0.01, // D-0298 sketch: STR/DEX/CON 1% a point from 10
+    attrHp: 0.01,            // D-0298 sketch: CON 1% HP a point from 10 (D-0556 item 5: STR's fight-wide damage and DEX's cooldown bonus are cut)
+    // D-0556 item 1, D-0561 item 1: the class rows (the toy docs/mocks/combat-overhaul/core.js CLS): cooldown s, %/s of the merc's
+    // base damage (the level table's mercDps), and the class rule's fields: tough (damage taken cut), sure (never dodged: Evasive
+    // does not cut it), all (hits every foe), touch (a hit that lands touches: Thorns). `plain`: no combat skill (half strength).
+    classes: {
+      Melee: { cd: 2.4, pct: 160, tough: 0.25, touch: true },
+      Ranged: { cd: 1.5, pct: 180, sure: true },
+      Magic: { cd: 5, pct: 70, all: true },
+      Spirit: { cd: 3.5, pct: 110 },
+      plain: { cd: 2.4, pct: 100, touch: true },
+    } as Record<string, MoveRules>,
+    // D-0556 item 13a, D-0561 item 1: each move's row, laid over its class's (the toy's STYLES; content.ts MOVES has names and rules).
+    //   cleave: the next foe takes this share of the hit; counter: strikes back when hit for this share; rage: × (1 + rage × the
+    //   share of HP lost); two: the front two foes; weakest: the foe with the least HP; push: knocks each foe hit's attack bar back
+    //   this many s; noHeal: foes hit cannot heal this many s; heal: the most hurt fighter healed this share of the hit; regrow:
+    //   every hurt fighter healed this share; ward: the front fighter blocks this share of the hit off its next hit taken; rally:
+    //   the others' attack bars pushed forward this share of their cooldown. Help never reaches a Spirit merc (D-0556 item 11b).
+    moves: {
+      'guarded-strike': { tough: 0.4, pct: 135 },
+      'cleaving-strike': { cleave: 0.5, pct: 125 },
+      'quick-strikes': { cd: 1.2 },
+      'counter-strike': { counter: 0.35, pct: 120 },
+      'furious-strike': { rage: 0.9, pct: 130 },
+      'quick-shots': {},
+      'heavy-shot': { cd: 4 },
+      'double-shot': { two: true, pct: 115 },
+      'finishing-shot': { weakest: true, cd: 2, pct: 170 },
+      'staggering-shot': { push: 0.7, cd: 2, pct: 135 },
+      blast: {},
+      'staggering-blast': { push: 0.6, pct: 52 },
+      'quick-blasts': { cd: 2.5 },
+      'withering-blast': { noHeal: 6, pct: 60 },
+      'mending-strike': { heal: 0.1 },
+      'soothing-strike': { regrow: 0.045 },
+      'warding-strike': { ward: 0.15 },
+      'rallying-strike': { rally: 0.16, pct: 100 },
+      plain: {},
+    } as Record<string, MoveRules>,
+    nominalPct: { class: 200, plain: 100 }, // D-0556 item 9, D-0561 item 10: Power counts a class attack at 200%/s, the plain hit 100
     // D-0297: the hand-tuned table per level (balance.md "Foes by quest level"; generated from g(L) = 1.2^(L−1) × lead(L),
     // lead = 1 + 0.02(L − 3) past Lv 3, then tuned by hand). Index L − 1.
     //   foeHp, foeDps: a fight's foe HP and damage a second per squad member (× 1.1^(★ − 1)), shared by its foes
@@ -619,22 +657,13 @@ export const P = {
     } as Record<number, number[]>,
     // combat.md sketch (D-0294): mod values
     mods: {
-      convert: 0.08, potent: 0.1, leech: 0.1, keen: 0.1, quick: 0.1, heavyCd: 0.5, heavyDmg: 0.65, charging: 0.2, chargeSeconds: 10,
+      convert: 0.08, potent: 0.1, keen: 0.1, quick: 0.1, heavyCd: 0.5, heavyDmg: 0.65, charging: 0.2, chargeSeconds: 10,
       slowStart: 0.2, guarded: 0.1, evasive: 0.1, cleaving: 0.1, focused: 0.3, slayer: 0.3,
     },
     traits: { tallDamage: 0.05, tallCooldown: 0.05, shortDodge: 0.05, shortDamage: -0.05, sharpCrit: 0.05 }, // D-0298
-    // D-0306 price table (sketch prices, the balancer's): an ability's worth in %/s of base damage to one foe; on budget 85–115
-    price: {
-      every: 2, splash: 1, two: 1.5, random: 0.8, sure: 1.1, // area: each foe of "every foe" 2×, a splash 1×, two foes 1.5×; random ×0.8; can't be dodged ×1.1
-      weak: 15, weakPlus: 30, strength: 15, tokenCd: 5, onAll: 2, // tokens %/s at a cooldown ≤ 5 s (× 5 ÷ cooldown above); on every foe or ally ×2
-      strengthPlus: 30, blockPlus: 30, // D-0333: Strength+ and Block+ on self, priced like Weak+
-      haste: 60,             // D-0333 sketch: below half HP all the merc's cooldowns run twice as fast (E-0047 measures it)
-      noHeal: 25,            // can't heal 25%/s while it lasts
-      budget: [85, 115],     // on budget
-    },
     modPower: 0.1,           // D-0294: a mod is worth about +10% damage (Power counts each at this; combat.md Open details "Power")
     estimateBands: [0.9, 0.65, 0.35], // sketch: the estimate's word by win chance: safe, favoured, close, else outmatched
-    estimateGuessSeconds: 35, // balance.md: a fight lasts about 35 s (the estimate's first guess for time-limited mods)
+    estimateGuessSeconds: 20, // D-0561 item 7: a normal fight lasts about 20 s (the estimate's first guess for time-limited mods)
     estimateFrontFirst: 0.5, // sketch (E-0039 playtest r3): the share of the estimate that loses the squad's damage front merc first (the sim's targeting) rather than pooling HP; 0.5 tracks the sim for two-merc squads
     // estimateFight's win chance = 1 / (1 + (ratio ÷ mid)^−k), ratio = time to wipe ÷ time to kill. E-0039 r4: fit by calib.ts
     // to 22,000 sim fights (real squads, first fights and HP-carried later ones; was 3.5 / 1.4 from 600)
@@ -682,6 +711,13 @@ export const P = {
 };
 
 export type Params = typeof P;
+
+/** D-0561 item 1: a class or move row (P.fight.classes, P.fight.moves): a fighter's rules are its class row with its move's laid over it. */
+export interface MoveRules {
+  cd?: number; pct?: number; tough?: number; sure?: boolean; all?: boolean; touch?: boolean;
+  cleave?: number; counter?: number; rage?: number; two?: boolean; weakest?: boolean; push?: number; noHeal?: number;
+  heal?: number; regrow?: number; ward?: number; rally?: number;
+}
 
 /** D-0302 / balance.md: worker output W at a skill level (decimal levels read unrounded, D-0298). */
 export const workW = (skill: number): number => P.base.wpBase + P.base.wpPerLevel * (skill - 1);

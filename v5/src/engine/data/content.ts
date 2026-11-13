@@ -7,11 +7,8 @@
 export const ATTRS = ['STR', 'DEX', 'INT', 'CHA', 'CON'] as const;
 export type Attr = (typeof ATTRS)[number];
 
-/** D-0296: the battle skills (names as in abilities.json); D-0333 brings Berserk back, 15 in all. */
-export const BATTLE_SKILLS = [
-  'Two-handed', 'Polearm', 'Weapon and Shield', 'Dual Wield', 'Single Weapon', 'Unarmed', 'Shooting', 'Throwing',
-  'Fire Magic', 'Frost Magic', 'Lightning Magic', 'Holy Magic', 'Dark Magic', 'Animal Companion', 'Berserk',
-] as const;
+/** D-0556, D-0561 item 2: the four combat skills; each is a class (one attack, one rule). A merc holds 0 or 1 of them. */
+export const BATTLE_SKILLS = ['Melee', 'Ranged', 'Magic', 'Spirit'] as const;
 export type BattleSkill = (typeof BATTLE_SKILLS)[number];
 
 /** D-0298: every merc has these, at 1★ or more. */
@@ -31,12 +28,8 @@ export const ALL_SKILLS: readonly SkillName[] = [...BATTLE_SKILLS, ...WORK_SKILL
  * scales the skill's level through D-0325's rule (roster `effLevel`). A new skill must be added here (the Record type checks it).
  */
 export const SKILL_ATTR: Record<SkillName, Attr> = {
-  // D-0332: the battle skills (D-0333: Berserk is CON's third)
-  'Two-handed': 'STR', Polearm: 'STR', Throwing: 'STR',
-  'Dual Wield': 'DEX', 'Single Weapon': 'DEX', Shooting: 'DEX',
-  'Weapon and Shield': 'CON', Unarmed: 'CON', Berserk: 'CON',
-  'Fire Magic': 'INT', 'Frost Magic': 'INT', 'Lightning Magic': 'INT',
-  'Holy Magic': 'CHA', 'Dark Magic': 'CHA', 'Animal Companion': 'CHA',
+  // D-0556, D-0561 item 2: the combat skills (CON has none and still gives HP)
+  Melee: 'STR', Ranged: 'DEX', Magic: 'INT', Spirit: 'CHA',
   // D-0298: the work skills
   Nature: 'INT', Athletics: 'CON', Mining: 'STR',
   Cooking: 'CON', Crafting: 'DEX', Tailoring: 'DEX', Survival: 'DEX', Artistry: 'CHA', Negotiation: 'CHA', Leadership: 'CHA',
@@ -46,7 +39,7 @@ export const SKILL_ATTR: Record<SkillName, Attr> = {
 /** D-0298: minimum star to hold a skill (absent = no minimum beyond the kind's: common 1★, specific 1½★). */
 export const SKILL_MIN_STAR: Partial<Record<SkillName, number>> = {
   Artistry: 2, Leadership: 2, Lore: 2, Smithing: 2, Roguery: 2, 'Animal Handling': 2, Doctor: 2, Alchemy: 3,
-  'Fire Magic': 2, 'Frost Magic': 2, 'Lightning Magic': 2, 'Animal Companion': 2, 'Holy Magic': 3, 'Dark Magic': 3,
+  Magic: 2, Spirit: 2, // D-0561 item 2
 };
 
 export const isBattleSkill = (s: string): s is BattleSkill => (BATTLE_SKILLS as readonly string[]).includes(s);
@@ -64,16 +57,32 @@ export const RACE_ATTRS: Record<Race, Partial<Record<Attr, number>>> = {
 };
 export const GENDERS = ['man', 'woman'] as const;
 
-/** D-0298: the 25 backgrounds and the skills each skews (×P.roster.backgroundSkew in the deal; battle skills skew the battle deal). */
+/**
+ * D-0298: the 25 backgrounds and the skills each skews (×P.roster.backgroundSkew in the deal; a combat skill skews the class
+ * deal). D-0561 item 2: the old battle skills mapped to their class (Two-handed, Polearm, Weapon and Shield, Dual Wield, Single
+ * Weapon, Unarmed, Berserk → Melee; Shooting, Throwing → Ranged; the four Magics → Magic; Holy Magic, Animal Companion → Spirit).
+ */
 export const BACKGROUNDS: Record<string, SkillName[]> = {
-  Soldier: ['Polearm', 'Weapon and Shield', 'Leadership'], Farmer: ['Nature', 'Animal Handling', 'Cooking'], Hunter: ['Shooting', 'Survival', 'Animal Handling'],
-  Thief: ['Dual Wield', 'Roguery'], Sailor: ['Single Weapon', 'Athletics'], Laborer: ['Two-handed', 'Athletics', 'Mining'], Thug: ['Unarmed', 'Intimidation'],
-  Bandit: ['Throwing', 'Intimidation', 'Survival'], Merchant: ['Negotiation', 'Roguery'], Entertainer: ['Artistry', 'Throwing', 'Negotiation'],
-  Cook: ['Cooking', 'Crafting'], Mercenary: ['Two-handed', 'Intimidation'], Monk: ['Unarmed', 'Lore', 'Nature'], Priest: ['Holy Magic', 'Doctor', 'Lore'],
-  Apprentice: ['Fire Magic', 'Frost Magic', 'Lightning Magic', 'Lore'], Smith: ['Two-handed', 'Smithing', 'Mining'], Physician: ['Doctor', 'Alchemy'],
-  Scholar: ['Lore', 'Alchemy'], Artisan: ['Crafting', 'Tailoring'], Officer: ['Leadership', 'Single Weapon'], Knight: ['Weapon and Shield', 'Leadership'],
-  Noble: ['Single Weapon', 'Leadership', 'Negotiation'], Assassin: ['Roguery', 'Alchemy', 'Throwing'], Witch: ['Dark Magic', 'Alchemy'],
-  Wizard: ['Fire Magic', 'Frost Magic', 'Lightning Magic', 'Lore'],
+  Soldier: ['Melee', 'Leadership'], Farmer: ['Nature', 'Animal Handling', 'Cooking'], Hunter: ['Ranged', 'Survival', 'Animal Handling'],
+  Thief: ['Melee', 'Roguery'], Sailor: ['Melee', 'Athletics'], Laborer: ['Melee', 'Athletics', 'Mining'], Thug: ['Melee', 'Intimidation'],
+  Bandit: ['Ranged', 'Intimidation', 'Survival'], Merchant: ['Negotiation', 'Roguery'], Entertainer: ['Artistry', 'Ranged', 'Negotiation'],
+  Cook: ['Cooking', 'Crafting'], Mercenary: ['Melee', 'Intimidation'], Monk: ['Melee', 'Lore', 'Nature'], Priest: ['Spirit', 'Doctor', 'Lore'],
+  Apprentice: ['Magic', 'Lore'], Smith: ['Melee', 'Smithing', 'Mining'], Physician: ['Doctor', 'Alchemy'],
+  Scholar: ['Lore', 'Alchemy'], Artisan: ['Crafting', 'Tailoring'], Officer: ['Leadership', 'Melee'], Knight: ['Melee', 'Leadership'],
+  Noble: ['Melee', 'Leadership', 'Negotiation'], Assassin: ['Roguery', 'Alchemy', 'Ranged'], Witch: ['Magic', 'Alchemy'],
+  Wizard: ['Magic', 'Lore'],
+};
+/** D-0561 item 2: the 15 old battle skills and the class each became (data that still names one maps through here: the magic workshops' Jobs). */
+export const OLD_SKILL_CLASS: Record<string, BattleSkill> = {
+  'Two-handed': 'Melee', Polearm: 'Melee', 'Weapon and Shield': 'Melee', 'Dual Wield': 'Melee', 'Single Weapon': 'Melee', Unarmed: 'Melee', Berserk: 'Melee',
+  Shooting: 'Ranged', Throwing: 'Ranged', 'Fire Magic': 'Magic', 'Frost Magic': 'Magic', 'Lightning Magic': 'Magic', 'Dark Magic': 'Magic',
+  'Holy Magic': 'Spirit', 'Animal Companion': 'Spirit',
+};
+/** D-0561 item 2: where a background's old battle skill is now a fight style, that style is put in the merc's style deal (a Monk's Unarmed). */
+export const BACKGROUND_STYLES: Record<string, string[]> = {
+  Soldier: ['Polearm', 'Weapon and shield'], Thief: ['Dual wield'], Sailor: ['Single weapon'], Laborer: ['Two-handed'], Thug: ['Unarmed'],
+  Bandit: ['Throwing'], Entertainer: ['Throwing'], Mercenary: ['Two-handed'], Monk: ['Unarmed'], Priest: ['Holy'], Smith: ['Two-handed'],
+  Officer: ['Single weapon'], Knight: ['Weapon and shield'], Noble: ['Single weapon'], Assassin: ['Throwing'],
 };
 /** D-0299: each race's Style (a merc's room wants its race's Style about half the time); humans have four regional ones. */
 export const RACE_STYLES: Record<Race, string[]> = {
@@ -124,23 +133,65 @@ export const FAMILY_TYPES: Record<Exclude<Family, 'Unknown'>, { weak: DamageType
 export const BATTLE_MODS = ['Swarm', 'Single target', 'Evasive', 'Thorns', 'Regenerating', 'Boss'] as const;
 export type BattleMod = (typeof BATTLE_MODS)[number];
 
-/** D-0294: ability mods (combat.md table). 'to X' conversions are written `{ mod: 'to', type }`. */
-export const ABILITY_MODS = ['Potent', 'Leech', 'Keen', 'Quick', 'Heavy', 'Charging', 'Slow Start', 'Guarded', 'Evasive', 'Cleaving', 'Focused', 'Accurate', 'Warded', 'Wounding', 'Slayer'] as const;
+/** D-0294 (D-0556 version 3: Leech deleted): the mods on a fighter's one attack. 'to X' conversions are written `{ mod: 'to', type }`. */
+export const ABILITY_MODS = ['Potent', 'Keen', 'Quick', 'Heavy', 'Charging', 'Slow Start', 'Guarded', 'Evasive', 'Cleaving', 'Focused', 'Accurate', 'Warded', 'Wounding', 'Slayer'] as const;
 export type AbilityModName = (typeof ABILITY_MODS)[number];
 
+/** D-0561 item 5: a damage type as the player reads it (Chaos is shown as Dark everywhere; the label only). */
+export const typeLabel = (t: DamageType | null | undefined): string => (!t ? 'no type' : t === 'Chaos' ? 'Dark' : t);
+/** D-0561 item 5: a Magic merc's damage type, rolled evenly when it is made and kept for life. */
+export const MAGIC_TYPES = ['Fire', 'Frost', 'Lightning', 'Chaos'] as const satisfies readonly DamageType[];
+
 /**
- * D-0331: the five weak abilities (generic names; the AI skins them), each at half budget (50%/s on D-0306's table), all
- * Physical, no mods. A merc with fewer than two battle-skill abilities takes one per missing slot, based on a non-battle
- * skill. Effect text in abilities.json's wording (the AI reads it in plain words; fight/abilities.ts holds each one's shape).
- * Ids: `weak/<slug>` in data/index.ts's ABILITIES.
+ * D-0556 item 13a, version 4: the 18 moves, each class with its own pool (plain names; the AI renames them in game), and the
+ * no-skill merc's plain hit. A move is its class's rule with one twist; its numbers are P.fight.moves (the toy's
+ * docs/mocks/combat-overhaul/core.js STYLES), the class's P.fight.classes. `rule` is the twist in plain words for both UIs and the AI.
  */
-export const WEAK_ABILITY_TABLE = [
-  { slug: 'quick-strike', name: 'Quick Strike', cooldown: 2, pctPerSec: 50, effect: '50%/s to the target in quick, light blows', shapes: ['Fast'], tags: [] },
-  { slug: 'heavy-strike', name: 'Heavy Strike', cooldown: 8, pctPerSec: 50, effect: '50%/s to the target in one slow, heavy blow', shapes: ['Slow'], tags: [] },
-  { slug: 'random-hits', name: 'Random Hits', cooldown: 4, pctPerSec: 62.5, effect: '62.5%/s, split into 2 hits, each at a random foe', shapes: ['Random'], tags: [] },
-  { slug: 'two-foe-attack', name: 'Two-Foe Attack', cooldown: 6, pctPerSec: 100 / 3, effect: '33.3%/s to the front foe and the one behind it', shapes: ['Area'], tags: [] },
-  { slug: 'weakening-strike', name: 'Weakening Strike', cooldown: 4, pctPerSec: 35, effect: '35%/s; Weak on the foe', shapes: [], tags: ['Weak'] },
-] as const;
+export const MOVES: Record<string, { cls: BattleSkill | null; name: string; rule: string }> = {
+  'guarded-strike': { cls: 'Melee', name: 'Guarded Strike', rule: 'takes even less damage (40% less instead of 25%)' },
+  'cleaving-strike': { cls: 'Melee', name: 'Cleaving Strike', rule: 'the swing also hits the next foe for half' },
+  'quick-strikes': { cls: 'Melee', name: 'Quick Strikes', rule: 'twice as fast, half the hit' },
+  'counter-strike': { cls: 'Melee', name: 'Counter Strike', rule: 'strikes back when it is hit' },
+  'furious-strike': { cls: 'Melee', name: 'Furious Strike', rule: 'hits harder the more hurt it is' },
+  'quick-shots': { cls: 'Ranged', name: 'Quick Shots', rule: 'fast, small shots' },
+  'heavy-shot': { cls: 'Ranged', name: 'Heavy Shot', rule: 'slow, heavy shots' },
+  'double-shot': { cls: 'Ranged', name: 'Double Shot', rule: 'hits the front two foes' },
+  'finishing-shot': { cls: 'Ranged', name: 'Finishing Shot', rule: 'picks off the weakest foe' },
+  'staggering-shot': { cls: 'Ranged', name: 'Staggering Shot', rule: "knocks the target's attack bar back" },
+  blast: { cls: 'Magic', name: 'Blast', rule: 'the biggest blast' },
+  'staggering-blast': { cls: 'Magic', name: 'Staggering Blast', rule: "knocks every foe's attack bar back" },
+  'quick-blasts': { cls: 'Magic', name: 'Quick Blasts', rule: 'half the blast, twice as often' },
+  'withering-blast': { cls: 'Magic', name: 'Withering Blast', rule: 'foes it hits cannot heal for a while (6 s)' },
+  'mending-strike': { cls: 'Spirit', name: 'Mending Strike', rule: 'heals the most hurt fighter' },
+  'soothing-strike': { cls: 'Spirit', name: 'Soothing Strike', rule: 'heals every hurt fighter a little' },
+  'warding-strike': { cls: 'Spirit', name: 'Warding Strike', rule: 'blocks part of the next hit on the front fighter' },
+  'rallying-strike': { cls: 'Spirit', name: 'Rallying Strike', rule: "pushes the others' attack bars forward" },
+  plain: { cls: null, name: 'Improvised Strike', rule: 'one plain hit at half strength, with their best skill' },
+};
+/** D-0556 item 1: each class's one rule in plain words (both UIs and the AI). */
+export const CLASS_RULE: Record<BattleSkill, string> = {
+  Melee: 'hits the front foe; tough: takes less damage (25% less)',
+  Ranged: 'fast shots at the front foe; never dodged, never touches',
+  Magic: 'slow blasts that hit every foe, with its element',
+  Spirit: 'a weaker hit on the front foe that also helps the squad; never healed itself',
+};
+/** The moves a class is dealt from (D-0556 version 4: its own pool). */
+export const classMoves = (cls: BattleSkill): string[] => Object.keys(MOVES).filter(k => MOVES[k]!.cls === cls);
+
+/** D-0556 version 4: each class's fight styles (flavour only, no rule; every class has Unorthodox). */
+export const FIGHT_STYLES: Record<BattleSkill, readonly string[]> = {
+  Melee: ['Two-handed', 'Polearm', 'Weapon and shield', 'Dual wield', 'Single weapon', 'Unarmed', 'Berserk', 'Natural weapons', 'Unorthodox'],
+  Ranged: ['Bow', 'Crossbow', 'Throwing', 'Sling', 'Firearm', 'Unorthodox'],
+  Magic: ['Fire', 'Frost', 'Lightning', 'Dark', 'Elemental', 'Blood', 'Ancient blood', 'Unorthodox'],
+  Spirit: ['Fae', 'Holy', 'Nature', 'Faith', 'Animal companion', 'Unorthodox'],
+};
+/** D-0561 item 5: a Magic merc's style deal is its type's own style plus two that fit it. */
+export const MAGIC_STYLES: Record<(typeof MAGIC_TYPES)[number], { own: string; fit: string[] }> = {
+  Fire: { own: 'Fire', fit: ['Elemental', 'Blood', 'Ancient blood', 'Unorthodox'] },
+  Frost: { own: 'Frost', fit: ['Elemental', 'Ancient blood', 'Unorthodox'] },
+  Lightning: { own: 'Lightning', fit: ['Elemental', 'Ancient blood', 'Unorthodox'] },
+  Chaos: { own: 'Dark', fit: ['Blood', 'Ancient blood', 'Unorthodox'] },
+};
 
 // ------------------------------------------------------------ relics (mercs.md Relics, D-0299)
 
@@ -149,7 +200,7 @@ export const RELIC_TYPES = ['Furniture', 'Decor', 'Tool', 'Literature', 'Baubles
 export type RelicType = (typeof RELIC_TYPES)[number];
 export const STYLES = ['Elven', 'Tribal', 'Arabesque', 'Ancient', 'Martial', 'Rustic', 'Medieval', 'Japanese', 'Tropical', 'Classical', 'Gothic'] as const;
 export const ELEMENTS = ['Fire', 'Ice', 'Thunder', 'Holy', 'Dark', 'Physical'] as const;
-/** D-0299: the Skill quality group: the 17 non-battle skills plus the Combat and Magic umbrellas. */
+/** D-0299: the Skill quality group: the 17 non-battle skills plus the Combat and Magic umbrellas (D-0561 item 12: Combat covers Melee and Ranged, Magic covers Magic and Spirit). */
 export const RELIC_SKILLS: readonly string[] = [...WORK_SKILLS, 'Combat', 'Magic'];
 /** D-0427: Attribute is a new quality group (STR DEX INT CHA CON, with stars), found on a Material like Element and Style. */
 export type QualityGroup = 'Skill' | 'Element' | 'Style' | 'Attribute';

@@ -33,7 +33,7 @@ export {
   typeCost, typeCostText, typeLean, typeLeans, unitStar, unitTicketStar, unitWorth,
   // D-0474 (roster/starup.ts): Skill Star-up's rows, cost and words for both UIs
   starUpCost, starUpId, starUpLabel, starUpLines, starUpOpen, starUpRows, starUpTier,
-  ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
+  bestSkill, ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
 } from './roster';
 export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';
 export type { LessonStatus } from './base';
@@ -56,7 +56,8 @@ export type { BoostView, SlotFit } from './base';
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './base';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './base';
 export { checkChance, checkPreview, gateChance, restClear, shownSquad, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, worldView } from './quest';
-export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, oddsText, power, quickQuest, restOfRun, worthOf } from './fight';
+export { attackType, estimateFight, estimateQuest, fightMerc, fighterView, makeFoes, matchups, nextFight, oddsText, power, quickQuest, restOfRun, rulesOf, traitWants } from './fight';
+export type { FighterView, Matchup } from './fight';
 export { goodsView, hungerPreview, idleUnits, mainScreen, medicineNote, needNotes, prestigeBreakdown, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';
 // ui-language.md sections 5, 6 and 9 (week/views.ts): the gauges' and costs' reads (the projection with Morale, the level gate, a building's key number, the Prestige track, a cost's chips, the Pit's XP)
@@ -72,7 +73,7 @@ export type { Branch, BuyPreview, Goal, KeyInfo, KeyKind, Lane, MapCard, MapLane
 export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, payRule, relicMatches, relicPrice, supplyUnit } from './contracts';
 export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventChip, EventDef } from './events';
-export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, plainEffect, starText } from './text';
+export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';
 export { rewardComment, reportComment, reportComments } from './quest/dialogue';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */

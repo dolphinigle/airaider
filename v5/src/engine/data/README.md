@@ -31,19 +31,6 @@ Tiers are 1–4 everywhere (tier 5 is after v5). Goods are named by their lowerc
 - `prestigeBonus`: what the Prestige building's soft-capped bonus counts (Prestige group only).
 - `note`: the card's footnote.
 
-## abilities.json ← docs/battle-abilities.html
-
-- `damageTypes`: Physical, Fire, Frost, Lightning, Chaos (the page's CSS colors are dropped).
-- `shapeMods[]`: `{shape, mod}`: an ability shape and the foe mod that answers it (Area → Swarm, Random → Single target, Fast and Sure hit → Evasive, Slow → Thorns, Wound → Regenerating).
-- `skills[]`: `{id, skill, damageType, passive, abilities}`; `passive` is the skill's own passive text or `""`. 15 battle skills (D-0333 adds Berserk), 3 abilities each, Animal Companion 5.
-- ability: `{id, name, effect, cooldown, worth, pctPerSec, pctPerUse, shapes, answeredBy, tags}`.
-  - `id`: `skill-slug/ability-slug` (names repeat across skills: "Quick Strike" is in five).
-  - `effect`: the page's text, the full rule (hit counts, targets, statuses live only here).
-  - `cooldown`: seconds between uses. `worth`: the page's balance score in % of weapon damage per second (100 = par; >115 over, <85 under).
-  - `pctPerSec`: the leading number of `effect` (% of base damage per second); `pctPerUse` = round(pctPerSec × cooldown), as the page shows.
-  - `shapes`: answer shapes (keys of `shapeMods`); `answeredBy`: the foe mods they map to (deduplicated).
-  - `tags`: other free-text tags (`"Weak+"`, `"Weak ×all"`, `"Strength"`, `"Strength+"`, `"Block+"`, `"passive"`, `"back line"`).
-
 ## research.json ← docs/research-mock.html
 
 - `sections[]`: `{name, note, ramp, nodes}`; Morale, Captives, Production, Prestige, Quest. `ramp`: the section's nodes are equal peers whose price rises with each one bought, whatever the order.

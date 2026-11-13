@@ -1,25 +1,23 @@
 // Text views of the fight module (fight agent's file): lines added under other systems' screens, since the fight has no
 // screen of its own (its hits print as events). Board: each quest's odds for the planned (or strongest) squad. Run: the
-// next fight's foes and odds. Merc card: the combat sheet (abilities with hit, cooldown, type, mods). Reads engine helpers only.
+// next fight's foes and odds. Merc card: the combat sheet (the one attack's hit, cooldown, type). Reads engine helpers only.
 
-import type { GameState, Merc } from '../../engine/types';
-import { estimateQuest, fightMerc, gateChance, maxHp, nextFight, oddsText, power, restClear, shownSquad, worthOf } from '../../engine/index';
+import type { GameState, Merc, Quest } from '../../engine/types';
+import { estimateQuest, fightMerc, fighterView, gateChance, matchups, maxHp, nextFight, oddsText, power, restClear, shownSquad } from '../../engine/index';
 import { r1, unitName, type Render } from './common';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
 
-/** One merc's combat sheet (combat.md: abilities, hit = %/s × cooldown × base damage, dodge, guard, crit). */
+/** One merc's combat sheet (combat.md: its one attack: hit, cooldown, type; dodge, damage taken, crit). */
 export function combatSheet(s: GameState, m: Merc): string[] {
   if (m.thrall) return [];
-  const fm = fightMerc(s, m, maxHp(m));
-  const out = [`Combat: Power ${power(s, m)} · HP ${maxHp(m)} · dodge ${pct(fm.dodge)} · damage taken ${pct(fm.damageTaken)} · crit ${pct(fm.crit)}`];
-  if (!fm.abilities.length) out.push('  no ability: stands idle in a fight (takes hits in front)');
-  for (const a of fm.abilities) {
-    const mods = a.mods.map(x => (x.mod === 'to' ? `to ${x.type}` : x.mod)).join(', ');
-    out.push(`  ${a.name} (${a.weak ? 'weak, half power, on ' : ''}${a.skill} Lv ${r1(a.level)}, ${a.damageType}): hit ${Math.round(a.hit)} every ${r1(a.cooldown)}s · worth ${r1(worthOf(a.id))}%/s${mods ? ` · mods: ${mods}` : ''}`);
-  }
-  return out;
+  const f = fighterView(s, m);
+  return [`Combat: Power ${power(s, m)} · HP ${maxHp(m)} · ${f.cls} on ${f.skill} Lv ${r1(f.level)} · hit ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s · dodge ${pct(f.dodge)} · damage taken ${pct(f.damageTaken)} · crit ${pct(f.crit)}`];
 }
+
+/** D-0561 item 9: a merc's matchup chips on a quest, as text: "+ Swarm: hits every foe", "− Thorns: touches: hurt by thorns". */
+export const chipText = (s: GameState, m: Merc, q: Quest): string =>
+  matchups(fightMerc(s, m, maxHp(m)), q).map(c => `${c.good ? '+' : '−'} ${c.trait}: ${c.why}`).join(' · ');
 
 export const FIGHT_EXTRAS: Partial<Record<GameState['screen']['name'], Render>> = {
   board: s => s.quest.board.map((q, i) => {

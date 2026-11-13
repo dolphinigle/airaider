@@ -15,14 +15,14 @@ import { P } from '../params';
 import { ensureDialogue, shortUtterance, stockComment } from '../quest/dialogue';
 import { seedRng } from '../rng';
 import {
-  ABILITIES, ALL_SKILLS, BODY_AXES, BUILDINGS, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES,
+  ALL_SKILLS, BODY_AXES, BUILDINGS, CLASS_RULE, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, typeLabel,
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, RunReq, BattleSkillState, BuildingState, WeakAbilityState, Command, GameEvent, GameState, Lean, Material, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
+  AbilityMod, AiRequest, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Lean, Material, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
-import { canLevelUp, handStars, rebaseWeak, rollBattleSkill, skillLeans, typeLeans } from '../roster';
+import { bestSkill, canLevelUp, handStars, rollBattleSkill, skillLeans, typeLeans } from '../roster';
 import { ATOMS, BOSS_WORDS, GOALS, INITIALS, QUIRKS, STUFF, hashDeal } from './atoms';
 import { materialLead, materialName, questPlace, ticketPrefix } from './index';
 
@@ -46,23 +46,6 @@ const foundWords = (text: string): string => {
 };
 /** a star as a word (the model never sees a number) */
 export const starWord = (star: number): string => (star >= 3 ? 'rare' : star >= 2 ? 'fine' : 'plain');
-/** an ability's effect in plain words, no numbers or status names (E-0040 context-free check):
- *  "65%/s Fire to the target, 35%/s to every other foe" → "hits the target with fire, hits every other foe";
- *  "70%/s Chaos; Weak+ on the foe" → "hits with chaos, badly weakens the foe";
- *  "62.5%/s to the target; Strength+ and Block+ on the merc" → "hits the target, makes the merc's own next hit much stronger and the next hit the merc takes much softer" */
-export function plainEffect(effect: string): string {
-  return effect
-    .replace(/\s*\([^)]*\)/g, '').replace(/\+?\d+% (dodge)/g, 'more $1').replace(/\d+% less/g, 'less').replace(/split into \d+ hits/g, 'split into several hits')
-    .replace(/for \d+(\.\d+)?s\b/g, 'for a while').replace(/\d+(\.\d+)?%\/s/g, 'hits').replace(/\d+(\.\d+)?%?/g, '')
-    .replace(/hits (Fire|Frost|Lightning|Chaos) to ([^,;.]+)/g, (_, t: string, who: string) => `hits ${who} with ${t.toLowerCase()}`)
-    .replace(/hits (Fire|Frost|Lightning|Chaos)/g, (_, t: string) => `hits with ${t.toLowerCase()}`).replace(/hits to /g, 'hits ')
-    .replace(/Strength\+ and Block\+ on the merc/g, "makes the merc's own next hit much stronger and the next hit the merc takes much softer") // D-0333: tokens on self
-    .replace(/Strength\+ on the merc/g, "makes the merc's own next hit much stronger").replace(/Block\+ on the merc/g, 'makes the next hit the merc takes much softer')
-    .replace(/\.?\s*Passive: below half HP, all the merc's cooldowns run twice as fast/g, ', and the merc fights twice as fast once badly hurt')
-    .replace(/Weak\+ on/g, 'badly weakens').replace(/Weak on/g, 'weakens').replace(/Strength on/g, 'strengthens')
-    .replace(/\.?\s*Passive: the merc/g, ', and the merc always').replace(/;/g, ',')
-    .replace(/\s+([.,;])/g, '$1').replace(/^[\s.,;]+/, '').replace(/\s+/g, ' ').trim();
-}
 /** a mod's label in a menu: "Potent", "to Fire" */
 export const modLabel = (m: AbilityMod): string => (m.mod === 'to' ? `to ${m.type}` : m.mod);
 /** an Unknown family's Weak/Resist pair in words */
@@ -180,31 +163,31 @@ function abilitiesWho(m: Merc): string {
   return `${traitOf(m, 'race')} ${traitOf(m, 'gender')}.${p.length ? `\nPersonality: ${p.join(', ')}.` : ''}`;
 }
 
-/** D-0293, D-0294: one call per battle skill, after the reveal call landed its picks (applyRecruit). */
+/** A rule in words for the model: the numbers in brackets left out ("takes even less damage (40% instead of 25%)" → "takes even less damage"). */
+export const ruleWords = (rule: string): string => rule.replace(/\s*\([^)]*\)/g, '').trim();
+
+/**
+ * D-0561 item 8: one call a merc, after the reveal call landed its picks (applyRecruit). A fighter: its class, the three dealt
+ * moves (plain name and rule), the mod offer and three styles; out the style, the exact weapon or school, the move, the mods and
+ * the move's name. With the AI off the engine's picks and the plain names stand.
+ */
 export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState): void {
   if (!b.deal) return;
   put(s, {
-    id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week: s.week, skill: b.skill, name: m.name, skin: b.skin ?? '',
-    who: abilitiesWho(m),
-    deal: b.deal.abilities.map(id => ({ name: ABILITIES[id]?.name ?? id, text: plainEffect(ABILITIES[id]?.effect ?? '') })),
-    offer: b.deal.offer.map(modLabel), take: b.deal.take,
-    fallback: { ability: ABILITIES[b.ability]?.name ?? b.ability, mods: b.mods.map(modLabel), name: b.name },
+    id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week: s.week, skill: b.skill, name: m.name, who: abilitiesWho(m),
+    rule: ruleWords(CLASS_RULE[b.skill]), element: b.type ? typeLabel(b.type).toLowerCase() : '',
+    deal: b.deal.moves.map(id => ({ name: MOVES[id]?.name ?? id, text: ruleWords(MOVES[id]?.rule ?? '') })),
+    offer: b.deal.offer.map(modLabel), take: b.deal.take, styles: b.deal.styles,
+    fallback: { style: b.style, weapon: b.weapon, move: MOVES[b.move]?.name ?? b.move, mods: b.mods.map(modLabel), name: b.name },
   });
 }
 
-/**
- * D-0331: one call per weak ability, beside the battle skills' (the same call, no mods): `skill` is its base skill, and the
- * model picks one of the three dealt and names it from that skill. The deal shown leaves out a move the merc's other weak
- * slot holds (rollWeak already deals none; an old save's or a landed pick's may).
- */
-export function weakRequest(s: GameState, m: Merc, w: WeakAbilityState): void {
-  if (!w.deal) return;
-  const held = m.weak.filter(x => x !== w).map(x => x.ability);
+/** D-0561 item 8: a merc with no combat skill gets one call too: a name for its plain hit, from its best skill. */
+export function plainRequest(s: GameState, m: Merc): void {
+  if (m.battle.length) return;
   put(s, {
-    id: `abilities:${m.id}:${w.base}`, kind: 'abilities', ref: m.id, week: s.week, skill: w.base, weak: true, name: m.name, skin: '',
-    who: abilitiesWho(m),
-    deal: w.deal.filter(id => !held.includes(id)).map(id => ({ name: ABILITIES[id]?.name ?? id, text: plainEffect(ABILITIES[id]?.effect ?? '') })),
-    offer: [], take: 0, fallback: { ability: ABILITIES[w.ability]?.name ?? w.ability, mods: [], name: w.name },
+    id: `abilities:${m.id}:plain`, kind: 'abilities', ref: m.id, week: s.week, skill: bestSkill(m), plain: true, name: m.name, who: abilitiesWho(m),
+    rule: '', element: '', deal: [], offer: [], take: 0, styles: [], fallback: { name: m.plainHit },
   });
 }
 
@@ -367,11 +350,6 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       if (req.work.n) f('work', pickN(out.work, req.work.deal, req.work.n));
       if (req.battle.n) f('battle', pickN(out.battle, req.battle.deal, req.battle.n));
       f('room', pickOne(out.room, req.styles));
-      if (req.battle.deal.length || req.fights?.length) {
-        const xs = Array.isArray(out.skins) ? out.skins : [], skins: Record<string, string> = {};
-        xs.forEach((x, i) => { const o = obj(x), k = pickOne(o.skill, [...(req.fights ?? []), ...req.battle.deal]), v = nameOf(o.skin, 24); if (k && v) skins[k] = v; else bad.push(`skins.${i + 1}`); });
-        ok.skins = skins;
-      }
       f('background', nameOf(out.background, 24));
       f('name', nameOf(out.name, 24));
       f('persona', line(out.persona, P.ai.personaChars, { min: 8 }));
@@ -387,7 +365,11 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       break;
     }
     case 'abilities': {
-      f('ability', pickOne(out.ability, req.deal.map(d => d.name)));
+      if (!req.plain) {
+        f('style', pickOne(out.style, req.styles));
+        f('weapon', nameOf(out.weapon, 32, 3));
+        f('move', pickOne(out.move, req.deal.map(d => d.name)));
+      }
       if (req.take) {
         const mods = pickN(out.mods, req.offer, req.take);
         f('mods', mods && mods.filter(m => m.startsWith('to ')).length <= 1 ? mods : null); // D-0294: at most one conversion
@@ -535,11 +517,9 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (typeof ok.bio === 'string') m.backstory = ok.bio;
   const bg = m.traits.find(t => t.kind === 'background');
   if (bg && typeof ok.background === 'string' && ok.background.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.background;
-  const skins = (ok.skins as Record<string, string> | undefined) ?? {};
-  for (const b of m.battle) if (skins[b.skill]) b.skin = skins[b.skill]!;
   say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`);
-  if (open) for (const b of m.battle) abilitiesRequest(s, m, b); // D-0293: then one call per battle skill, now that its skill and name stand
-  if (open) for (const w of m.weak) weakRequest(s, m, w);        // D-0331: and one per weak ability, on its base skill as it now stands
+  if (open) for (const b of m.battle) abilitiesRequest(s, m, b); // D-0561 item 8: then the merc's fight call, now that its class and name stand
+  if (open && !m.battle.length) plainRequest(s, m);             // a merc with no combat skill names its plain hit
 }
 
 /** D-0298 step 6 on the AI's picks: the old picks go, the new ones take the rolled stars (handed by a local rng, never s.rng). */
@@ -549,43 +529,35 @@ function repick(s: GameState, m: Merc, work: SkillName[], battle: BattleSkill[])
     if ((COMMON_SKILLS as readonly string[]).includes(k)) m.skills[k] = { star: 1, level: 1, xp: 0 }; else delete m.skills[k];
   }
   for (const k of d.picked.battle) delete m.skills[k];
+  const background = m.traits.find(t => t.kind === 'background')?.name ?? '';
   const ws = [...(d.wild ? [d.wild] : []), ...work]; // D-0466: a lean's skill is outside the picks and stays
   handStars(r, ws, d.workStars.slice(0, ws.length)).forEach((st, i) => { m.skills[ws[i]!] = { star: st, level: 1, xp: 0 }; });
   const bs = handStars(r, battle, d.battleStars);
   battle.forEach((b, i) => { m.skills[b] = { star: bs[i]!, level: 1, xp: 0 }; });
   const leanB = m.battle.filter(x => !d.picked.battle.includes(x.skill)); // D-0466, D-0472 item 3: a lean's battle skill stays, state and all
-  m.battle = [...leanB, ...battle.map((b, i) => m.battle.find(x => x.skill === b) ?? rollBattleSkill(r, b, bs[i]!))];
+  m.battle = [...leanB, ...battle.map((b, i) => m.battle.find(x => x.skill === b) ?? rollBattleSkill(r, b, bs[i]!, background))];
   d.picked = { work: [...work], battle: [...battle] };
-  rebaseWeak(m); // D-0331: the weak abilities sit on the top non-battle skills the picks leave
+  m.plainHit = m.battle.length ? '' : m.plainHit || MOVES.plain!.name;
 }
 
 function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
-  if (req.weak) return applyWeak(s, req, ok, ev);
-  const m = anyUnit(s, req.ref), b = m?.battle.find(x => x.skill === req.skill);
-  if (!m || !b?.deal) return;
+  const m = anyUnit(s, req.ref);
+  if (!m) return;
+  if (req.plain) { // the plain hit's name reads off the best skill; it lands whenever it comes
+    if (!m.battle.length && typeof ok.name === 'string') m.plainHit = ok.name;
+    say(ev, `${m.name}'s ${req.skill}: ${m.plainHit} (no combat skill).`);
+    return;
+  }
+  const b = m.battle.find(x => x.skill === req.skill);
+  if (!b?.deal) return;
   const open = picksOpen(s, m), deal = b.deal;
-  const chosen = deal.abilities.find(id => ABILITIES[id]?.name === ok.ability);
-  if (open && chosen) { b.ability = chosen; b.name = ABILITIES[chosen]!.name; }
+  const chosen = deal.moves.find(id => MOVES[id]?.name === ok.move);
+  if (open && chosen) { b.move = chosen; b.name = MOVES[chosen]!.name; }
   if (open && ok.mods && !sameSet(ok.mods as string[], b.mods.map(modLabel))) b.mods = (ok.mods as string[]).map(l => deal.offer.find(o => modLabel(o) === l)!);
-  const others = [...m.battle.filter(x => x !== b), ...m.weak].map(x => x.name.toLowerCase());
-  if (typeof ok.name === 'string' && chosen === b.ability && !others.includes(ok.name.toLowerCase())) b.name = ok.name; // the name fits the pick
-  say(ev, `${m.name}'s ${b.skin ?? b.skill}: ${b.name} (${ABILITIES[b.ability]?.name ?? b.ability}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''}).`);
-}
-
-/**
- * D-0331: a weak ability's pick (never one the merc's other weak ability holds) and its name from the base skill. The
- * designer wants every weak ability named by the AI, so a refused pick (the other slot's reply took that move first, or
- * picks are closed) keeps its move and still takes the name, which reads off the base skill.
- */
-function applyWeak(s: GameState, req: Req<'abilities'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
-  const m = anyUnit(s, req.ref), w = m?.weak.find(x => x.base === req.skill);
-  if (!m || !w?.deal) return;
-  const others = [...m.battle, ...m.weak.filter(x => x !== w)];
-  const chosen = w.deal.find(id => ABILITIES[id]?.name === ok.ability);
-  if (picksOpen(s, m) && chosen && !m.weak.some(x => x !== w && x.ability === chosen)) { w.ability = chosen; w.name = ABILITIES[chosen]!.name; }
-  const nm = typeof ok.name === 'string' ? ok.name : null;
-  if (nm && chosen && !others.some(x => x.name.toLowerCase() === nm.toLowerCase())) w.name = nm;
-  say(ev, `${m.name}'s ${w.base}: ${w.name} (${ABILITIES[w.ability]?.name ?? w.ability}, weak).`);
+  if (open && typeof ok.style === 'string' && deal.styles.includes(ok.style)) b.style = ok.style;
+  if (typeof ok.weapon === 'string') b.weapon = ok.weapon;
+  if (typeof ok.name === 'string' && chosen === b.move) b.name = ok.name; // the name fits the pick
+  say(ev, `${m.name}'s ${b.skill}: ${b.name} (${MOVES[b.move]?.name ?? b.move}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''}), ${b.style}${b.weapon ? `: ${b.weapon}` : ''}.`);
 }
 
 /**
@@ -640,7 +612,7 @@ function alive(s: GameState, r: AiRequest): boolean {
     case 'quest': return s.phase === 'plan' && s.quest.board.some(q => q.id === r.ref);
     case 'run': return s.quest.run?.quest.id === r.ref;
     case 'recruit': return !!anyUnit(s, r.ref);
-    case 'abilities': { const u = anyUnit(s, r.ref); return r.weak ? !!u?.weak.some(w => w.base === r.skill) : !!u?.battle.some(b => b.skill === r.skill); }
+    case 'abilities': { const u = anyUnit(s, r.ref); return r.plain ? !!u && !u.battle.length : !!u?.battle.some(b => b.skill === r.skill); }
     case 'material': return s.roster.materials.some(x => x.id === r.ref);
     case 'forge': return s.roster.relics.some(x => x.id === r.ref);
     case 'theme': return s.base.buildings[r.building]?.theme?.text === r.theme;

@@ -1,9 +1,10 @@
 // Text views of the quest module's screens: board, run, reward, market (quest agent's file).
 
 import type { Drop, GameState, Quest, QuestNode } from '../../engine/types';
-import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, merchantStall, isHalt, projectDims, slotName, unplacePreview, rewardComment, levelNote, worldView } from '../../engine/index';
+import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, merchantStall, isHalt, projectDims, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView } from '../../engine/index';
 import { mercLine, unitName, type Render } from './common';
 import { metLines } from './roster';
+import { chipText } from './fight';
 
 const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : ticketShown(d.ticket)); // D-0466: its leans as data
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -20,6 +21,7 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
     `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} ${starText(q.star)} · squad ${q.size} · ${q.family}${type}${q.targeted ? ' · TARGETED' : ''}`,
     `     ${q.hook} Foes: ${q.foeNames.join(', ')}; boss ${q.bossName}.`,
     `     mods: ${q.mods.join(', ') || 'none'} · gold ${questGold(q)} · budget ${q.budget}`,
+    ...(traitWants(q).length ? [`     wants: ${traitWants(q).map(w => `${w.trait} ${w.wants}`).join(' · ')}`] : []), // D-0556 item 7
     `     line: ${q.nodes.map((n, k) => `${k + 1}.${nodeText(n)}${n.drop ? ` [${dropText(n.drop)}]` : ''}`).join(' → ')}`,
   ];
   if (picked) {
@@ -54,7 +56,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const step = nextSquadStep(s);
     if (step) out.push(`Next squad size: ${step.size} once a ${step.size === 2 ? '2nd' : '3rd'} fighter reaches Lv ${step.level} (now Lv ${step.best})`);
     if (targetingOpen(s)) out.push(`War Room target (next week): ${s.quest.target.kinds.join(', ') || 'none'}${s.quest.target.good ? ` · wanted ${s.quest.target.good}` : ''}`);
-    out.push('Squad picker:', ...s.roster.mercs.map((m, i) => mercLine(s, m, i + 1)));
+    out.push('Squad picker:', ...s.roster.mercs.map((m, i) => `${mercLine(s, m, i + 1)}${sel && chipText(s, m, sel) ? `\n     on ${sel.title}: ${chipText(s, m, sel)}` : ''}`)); // D-0561 item 9: the matchup chips
     return out;
   },
   run: s => {

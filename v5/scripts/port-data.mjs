@@ -1,6 +1,5 @@
 // npm run port-data: port the v5 design pages' data into clean JSON for the engine.
 //   docs/production-chains.html → src/engine/data/ledger.json   (goods, needs, dreads, Prestige toggles, building cards)
-//   docs/battle-abilities.html  → src/engine/data/abilities.json (battle skills and their abilities)
 //   docs/research-mock.html     → src/engine/data/research.json  (research tree, building trees)
 // How: take each page's inline <script>, cut out the top-level declarations we need (consts and the helpers they call,
 // found by name and ended by a bracket scanner that skips strings and comments), evaluate only those in a node:vm
@@ -172,39 +171,6 @@ const ledger = {
   categories, buildings,
 };
 
-// ---------- battle-abilities.html → abilities.json ----------
-const A = plain(load('battle-abilities.html', ['MODS', 'DMG', 'SKILLS']));
-const BA = 'battle-abilities.html';
-const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const modOf = shape => { const m = A.MODS.find(x => x.key === shape); if (!m) warn(BA, `shape "${shape}" has no foe mod`); return m?.mod ?? null; };
-const skills = A.SKILLS.map(([skill, damageType, passive, abs]) => {
-  if (!(damageType in A.DMG)) warn(BA, `${skill}: damage type ${damageType} unknown`);
-  return {
-    id: slug(skill), skill, damageType, passive,
-    abilities: abs.map(([name, effect, cooldown, worth, shapes, tags]) => {
-      const pct = parseFloat(effect);
-      if (Number.isNaN(pct)) warn(BA, `${skill} / ${name}: effect does not start with a %/s number`);
-      return {
-        id: `${slug(skill)}/${slug(name)}`, name, effect, cooldown, worth,
-        pctPerSec: pct, pctPerUse: Math.round(pct * cooldown),
-        shapes, answeredBy: [...new Set(shapes.map(modOf).filter(Boolean))], tags,
-      };
-    }),
-  };
-});
-for (const s of skills) {
-  const want = s.skill === 'Animal Companion' ? 5 : 3;
-  if (s.abilities.length !== want) warn(BA, `${s.skill} has ${s.abilities.length} abilities (expected ${want})`);
-  const dup = s.abilities.map(a => a.id).filter((x, i, xs) => xs.indexOf(x) !== i);
-  if (dup.length) warn(BA, `${s.skill}: duplicate ability ids ${dup.join(', ')}`);
-}
-const abilities = {
-  source: 'docs/battle-abilities.html',
-  damageTypes: Object.keys(A.DMG),
-  shapeMods: A.MODS.map(m => ({ shape: m.key, mod: m.mod })),
-  skills,
-};
-
 // ---------- research-mock.html → research.json ----------
 // withPrestige / genericTree are the page's functions: run them, so the port matches what the page shows (D-0307)
 const RF = load('research-mock.html', ['RESEARCH', 'BTREE', 'withPrestige', 'genericTree']);
@@ -255,11 +221,8 @@ const research = { source: 'docs/research-mock.html', sections, trees, genericTr
 mkdirSync(OUT, { recursive: true });
 const write = (f, j) => writeFileSync(resolve(OUT, f), JSON.stringify(j, null, 1) + '\n');
 write('ledger.json', ledger);
-write('abilities.json', abilities);
 write('research.json', research);
 
-const nAb = skills.reduce((a, s) => a + s.abilities.length, 0);
 console.log(`ledger.json    ${buildings.length} buildings in ${categories.length} categories · ${goods.length} goods (${goods.filter(g => g.raw).length} gathered) · ${Object.keys(needs).length} needs · ${Object.keys(dreads).length} dreads · ${Object.keys(prestige).length} Prestige buildings`);
-console.log(`abilities.json ${skills.length} skills · ${nAb} abilities · ${abilities.shapeMods.length} shape→mod pairs`);
 console.log(`research.json  ${sections.length} sections · ${rIds.length} research nodes · ${Object.keys(trees).length} building trees (${Object.values(trees).reduce((a, t) => a + t.length, 0)} nodes) + generic tree (${genericTree.length})`);
 if (warnings.length) { console.log(`\n${warnings.length} data notes:`); for (const w of warnings) console.log('  - ' + w); }

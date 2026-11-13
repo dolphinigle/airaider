@@ -79,7 +79,7 @@ export function dealUnitLeans(r: RngState, quality: number): Lean[] {
   for (let guard = 0; out.length < n && guard < 60; guard++) {
     const strength = rollStrength(r, row);
     if (chance(r, t.skillShare)) {
-      const battle = chance(r, t.battleShare) && out.filter(l => l.group === 'Skill' && (BATTLE_SKILLS as readonly string[]).includes(l.name)).length < 2;
+      const battle = chance(r, t.battleShare) && !out.some(l => l.group === 'Skill' && (BATTLE_SKILLS as readonly string[]).includes(l.name)); // D-0561: one combat-skill lean at most
       const star = leanStar(r, row), pool = (battle ? BATTLE_SKILLS : WORK_SKILLS).filter(k => minStar(k) <= star && !used.has(k));
       if (!pool.length) continue;
       const name = pick(r, pool);

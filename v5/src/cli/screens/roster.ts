@@ -1,11 +1,11 @@
 // Text views of the roster module's screens: roster, merc card, unknowns (roster agent's file).
 
 import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
-import { ABILITIES, ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
+import { ALL_SKILLS, ATTRS, MOVES, isBattleSkill, type SkillName } from '../../engine/data';
 import {
   P, voiceExamples, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
-  equipText, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines,
+  equipText, fighterView, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
 
@@ -48,6 +48,16 @@ function moraleLines(s: GameState, m: Merc): string[] {
   ];
 }
 
+/** D-0556 item 13: the fighter: class (its skill row) and rule, the move with its rule in plain words, mods, style and weapon, the hit. */
+function fighterLines(s: GameState, m: Merc): string[] {
+  const f = fighterView(s, m), b = m.battle[0];
+  return [
+    b ? `  Class: ${skillRow(m, b.skill)} · ${f.classRule}` : `  Class: no combat skill · ${f.classRule} (Lv ${r1(f.level)}, half strength)`,
+    `  Move: ${f.moveName}${f.moveName !== MOVES[f.move]?.name ? ` (${MOVES[f.move]?.name})` : ''}: ${f.moveRule} · hits ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s`,
+    ...(b ? [`  Mods: ${f.mods.join(', ') || 'none'} · Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}`] : []),
+  ];
+}
+
 /** The merc card (ui-ai.md screen table): everything on the card as text. */
 function mercCard(s: GameState, m: Merc): string[] {
   const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k)); // D-0332: battle skills sit in the skills list too
@@ -63,8 +73,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     ...(m.speech ? [`  Voice: ${m.speech}`] : []),
     ...voiceExamples(m).map(text => `  “${text}”`),
     `  Attributes: ${ATTRS.map(a => `${a} ${attrText(m, a)}${attrTenths(m, a, false) !== m.attrs[a] ? `, rolled ${tenths(m.attrs[a])}` : ''}`).join(' · ')}`, // D-0457: one decimal, the relic's part apart
-    `  Battle skills: ${held.filter(isBattleSkill).map(k => { const b = m.battle.find(x => x.skill === k); return `${skillRow(m, k)}${b ? ` → ${b.name}${b.mods.length ? ' {' + b.mods.map(x => (x.mod === 'to' ? `to ${x.type}` : x.mod)).join(', ') + '}' : ''}` : ''}`; }).join(' · ') || 'none'}`,
-    ...(m.weak.length ? [`  Weak abilities (half power, D-0331): ${m.weak.map(w => `${w.name}${w.name !== ABILITIES[w.ability]?.name ? ` (${ABILITIES[w.ability]?.name ?? w.ability})` : ''} on ${w.base} ${starText(m.skills[w.base]?.star ?? 1)} Lv ${r1(abilityLevel(m, w.base))}`).join(' · ')}`] : []),
+    ...fighterLines(s, m),
     `  Work skills: ${work.map(k => skillRow(m, k)).join(' · ')}`,
     ...starUpLines(s, m), // D-0308, D-0468, D-0474: every skill's next ½★ and its cost (the listed su<k> choices buy it)
     `  Traits: ${m.traits.map(t => `${t.name} (${t.kind})`).join(', ')}`,

@@ -1,34 +1,30 @@
 // The fight's input and output. A fight is a pure function of its input and the rng (combat.md "Simulation"): the quest
 // module builds the input from the run, runs it, and applies the result (HP, injuries, skill use) itself.
 
-import type { BattleMod, DamageType } from '../data/content';
+import type { BattleMod, BattleSkill, DamageType, SkillName } from '../data/content';
 import type { AbilityMod } from './roster';
 
-/** One equipped ability as the fight sees it: everything precomputed from the merc (level, attributes, traits). */
-export interface FightAbility {
-  id: string;              // AbilityDef id
-  name: string;
-  skill: string;           // its battle skill (for skill XP); a weak ability: its base skill (D-0331)
-  weak?: boolean;          // D-0331: a weak ability (half budget, no mods)
-  level: number;           // the skill's effective level (trained, after the Morale cap)
-  baseDps: number;         // base damage a second per 100%/s at that level (balance.md mercDps; combat.md Open details "Base damage"),
-                           // × the merc's damage multiplier (STR, Tall/Short); the hit = %/s × cooldown × baseDps (D-0306)
-  damageType: DamageType;  // after any conversion mod
-  cooldown: number;        // seconds, after DEX, traits and mods
-  hit: number;             // one use's hit on its main target before mods, tokens and types: %/s × the data cooldown × baseDps (D-0306)
-  mods: AbilityMod[];
-}
-
+/**
+ * A merc as the fight sees it (D-0556, D-0561): one attack on one timer, everything precomputed from the merc (level, attribute
+ * factor, traits, mods). Its rules are its class row with its move's laid over it (fight/classes.ts rulesOf(move)).
+ */
 export interface FightMerc {
   id: string;
   name: string;
   hp: number;
   maxHp: number;
-  damageMult: number;      // 1 + STR bonus + Tall/Short (already folded into each ability's baseDps; kept for the log)
-  dodge: number;           // 0..1 from passives, mods, traits (base 0)
-  damageTaken: number;     // multiplier from passives and mods (1 = none)
+  cls: BattleSkill | null; // its class; null: no combat skill (the plain hit)
+  move: string;            // content.ts MOVES id ('plain' for no combat skill)
+  moveName: string;        // the move's shown name
+  skill: SkillName;        // the skill it fights with: its class skill, else its best skill (D-0556 item 1)
+  level: number;           // that skill's fighting level (trained, the attribute factor in, floor 1)
+  hit: number;             // one attack's hit on its main target before mods, crits and types: %/s × the move's cooldown × base damage
+  cooldown: number;        // seconds, after Quick, Heavy and Tall
+  type: DamageType | null; // after a conversion; null: Spirit's hit has no type (never weak, resisted or immune, D-0561 item 5)
+  mods: AbilityMod[];
+  dodge: number;           // 0..1 from mods and traits (base 0)
+  damageTaken: number;     // multiplier from the class's Tough, the move and the Guarded mod (1 = none)
   crit: number;            // crit chance
-  abilities: FightAbility[]; // exactly 2 in play (D-0331: weak abilities fill the battle skills' gaps); none = stands idle
 }
 
 export interface Foe { id: string; name: string; hp: number; maxHp: number; hit: number; timer: number; boss: boolean }
@@ -42,18 +38,22 @@ export interface FightInput {
   weak: DamageType | null;
   resist: DamageType | null;
   immune: boolean;
+  boss?: boolean;          // a boss fight: the clock starts later (D-0561 item 6)
   retreatAt?: number;      // seconds: a Retreat pressed mid-fight cuts it here (D-0326; both UIs: the retreat command's `at`)
 }
 
 export type FightOutcome = 'win' | 'wipe' | 'stall' | 'retreat';
 
+/** D-0561 item 14: one merc's fight in numbers (the result card): damage dealt, damage taken, HP given (heals and wards it gave). */
+export interface FightStat { id: string; dealt: number; taken: number; healed: number }
+
 export interface FightResult {
-  outcome: FightOutcome;
+  outcome: FightOutcome;   // 'stall': the hard stop (P.fight.hardStop), a lost fight
   won: boolean;
   seconds: number;
-  events: FightEvent[];    // every hit as a line (D-0315)
-  mercs: { id: string; hp: number; downed: boolean }[]; // after the fight; downed = reached 0 HP (the quest adds the injury)
-  skillUse: Record<string, string[]>; // battle skills that fired, by merc id
+  events: FightEvent[];    // every action as one event (D-0315, D-0561 item 14); none with quiet
+  mercs: (FightStat & { hp: number; downed: boolean })[]; // after the fight; downed = reached 0 HP (the quest adds the injury)
+  skillUse: Record<string, string[]>; // the skill each merc fought with, by merc id
 }
 
 /**
@@ -73,9 +73,36 @@ export interface Sims { won: number; of: number }
  */
 export interface QuestEstimate { win: number; fights: FightEstimate[]; downs: number; hurt: number; dies: number; note: string; sims?: Sims }
 
+/** D-0561 item 14: a unit as the stage draws it at the start: side, place, HP, its timer (cooldown) and when its first attack comes. */
+export interface FightUnit {
+  id: string; name: string; side: 'merc' | 'foe'; hp: number; maxHp: number; cooldown: number; first: number;
+  cls?: BattleSkill | null; move?: string; moveName?: string; type?: DamageType | null; boss?: boolean;
+}
+/**
+ * One target of an action: the damage after everything, its HP after, and the reason tags of every rule that fired on it
+ * ('crit', 'tough', 'evasive', 'weak', 'resist', 'immune', 'ward', 'cleave', 'thorns', 'clock', a mod's name such as 'Potent').
+ * A dodged hit has amount 0 and dodged true. `to` may be the attacker itself (its Thorns).
+ */
+export interface FightHit { to: string; amount: number; hp: number; tags: string[]; crit?: boolean; dodged?: boolean; down?: boolean }
+/**
+ * What an action did beside its hits: heals and wards with their giver (the action's unit), attack bars moved (push on a foe,
+ * rally on a merc) with the target's new ready time (`next`, seconds of fight time).
+ */
+export type FightHelp =
+  | { kind: 'heal'; to: string; amount: number; hp: number }
+  | { kind: 'ward'; to: string; amount: number }
+  | { kind: 'push' | 'rally'; to: string; next: number };
+
 export type FightEvent =
-  | { t: 'hit'; at: number; from: string; to: string; ability?: string; skill?: string; type?: DamageType; amount: number; hp: number; crit?: boolean; dodged?: boolean; thorns?: boolean; text: string }
+  // the fight's start: every unit in its place with its timer, and when the clock starts (D-0561 items 6, 14)
+  | { t: 'fightStart'; at: number; units: FightUnit[]; clockAt: number; text: string }
+  // one action: `unit` attacked (a counter: struck back when hit) with `move`; `next` its attack bar's new ready time; `tags` the
+  // action's own rules ('all', 'two', 'weakest', 'rage', a mod); text: the one log line (D-0556 item 8: a reason tag when a rule fired)
+  | { t: 'act'; at: number; unit: string; side: 'merc' | 'foe'; kind: 'attack' | 'counter'; move: string; cls?: BattleSkill | null; type?: DamageType | null; hits: FightHit[]; help: FightHelp[]; next: number; tags: string[]; text: string }
+  // a heal outside an action: a Regenerating foe's (once a second), or D-0324's patch-up after a won fight (quest/run.ts)
   | { t: 'heal'; at: number; unit: string; amount: number; hp: number; text: string }
-  | { t: 'token'; at: number; unit: string; token: 'weak' | 'weak+' | 'strength' | 'strength+' | 'block+' | 'haste' | 'noHeal'; text: string } // D-0333: Strength+, Block+, the low-HP haste
   | { t: 'down'; at: number; unit: string; side: 'merc' | 'foe'; text: string }
-  | { t: 'fightEnd'; at: number; outcome: FightOutcome; text: string };
+  // the clock starts: from now every foe hit grows (D-0561 item 6)
+  | { t: 'clock'; at: number; rate: number; text: string }
+  // the end, with the result card's numbers (D-0561 item 14); text: the outcome line, then one line per merc
+  | { t: 'fightEnd'; at: number; outcome: FightOutcome; stats: FightStat[]; text: string };
