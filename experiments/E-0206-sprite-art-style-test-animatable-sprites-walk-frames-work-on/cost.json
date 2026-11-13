@@ -3272,5 +3272,113 @@
     "cost": 0.02701,
     "ms": 26850,
     "ok": true
+  },
+  {
+    "at": "2026-11-13T14:05:47.700Z",
+    "tag": "r13-mini-wolf-doze",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2550,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2550,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1526
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2928
+    },
+    "out": 378,
+    "cost": 0.02716,
+    "ms": 24279,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T14:05:49.702Z",
+    "tag": "r13-mini-wolf-eat",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2553,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2553,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1529
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2931
+    },
+    "out": 378,
+    "cost": 0.02718,
+    "ms": 26258,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T14:05:50.251Z",
+    "tag": "r13-mini-alch-doze",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2484,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2484,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1460
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2862
+    },
+    "out": 378,
+    "cost": 0.02683,
+    "ms": 26826,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T14:05:55.340Z",
+    "tag": "r13-mini-alch-sip",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2485,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2485,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1461
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2863
+    },
+    "out": 378,
+    "cost": 0.02684,
+    "ms": 31982,
+    "ok": true
   }
 ]
