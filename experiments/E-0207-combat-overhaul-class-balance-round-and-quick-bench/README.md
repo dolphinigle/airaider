@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: With D-0556's classes built (D-0561), where do the toy's starting prices land on D-0561's lines (class parity, each trait's class edge, fight length, the clock, the healers' give-back), and does one tuning round keep the quick bench near main?
 verdict: One round lands every line but the boss length: one-class squads within 9 to 10 points, each trait's class visibly ahead, normal fights 18 to 21 s and the clock reached by 2% of no-Spirit fights, one healer giving back about a quarter; the quick bench passes every line and runs near main, a little richer (more hard quests taken and won). Boss fights run 20 to 25 s, short of 25 to 35, because a boss fight's foe totals equal a normal one's.
-decisions: [D-0556, D-0561]
+decisions: [D-0556, D-0561, D-0575]
 commit: code/combat-overhaul (final bench at 2c7255f4)
 ---
 
@@ -203,6 +203,78 @@ Quick bench against main, final (squad-1 factor 1, boss-fight HP × 1.4, clock 4
 | pass lines | all pass | all pass |
 
 The bench has no weeks 1-10 quest gold line; the medians table's weekly gold (all sources) stands in. Not tuned further (the coordinator's ruling).
+
+## D-0575 pace: fights at two thirds of their length
+
+The designer (D-0575): "everything to hit a bit harder so combats end sooner, maybe 2/3 of the current combat length time." Built on `code/magic-lab`: the same fight, faster. Both sides hit 1.5× as hard against the other side's HP, and every number counted in seconds of a fight keeps its place in the shorter fight.
+
+| number | before | after | why |
+|---|---|---|---|
+| `foeHpScale` | 0.55 | 0.367 | × 2/3: mercs' hits 1.5× against foe HP |
+| `foeHitScale` | 2.0 | 3.0 | × 1.5: foes' hits 1.5× against merc HP |
+| `clockAt` / `clockBoss` | 45 / 60 s | 30 / 40 s | × 2/3 (D-0575) |
+| `clockRate` | 6% a s | 9% a s | × 1.5: a stall past the clock ends in two thirds of the seconds too |
+| `regenPerSec` | 3% | 4.5% | foe max HP × 2/3 while merc damage is not: the same bite |
+| `mods.chargeSeconds` (Charging, Slow Start) | 10 s | 7 s | the opening keeps its share of the fight |
+| Spirit's help: Mending `heal`, Soothing `regrow`, Warding `ward` | 0.1, 0.045, 0.15 | 0.15, 0.0675, 0.225 | × 1.5: a share of the Spirit's hit, which did not grow, against foe hits that did; keeps the share given back |
+| `estimateGuessSeconds` | 20 | 14 | the estimate's first guess of a normal fight |
+
+Kept, with why: cooldowns, foe timers, Staggering pushes (s of an attack bar), Rallying (a share of a cooldown) and Evasive's 4 s renewal (they count against cooldowns, which stay; Evasive's share of shielded hits is per second on both sides, so it reads as before: Ranged on Evasive 46% = its plain 46%, Melee 23%); the no-heal times, Withering Blast 6 s and Wounding 3 s (they bridge the gap between a merc's hits, so they count against the 5 s cooldown, not the fight: the decision's literal 4 s / 2 s took Magic on Regenerating from 24% to 16% won, before 29%); Thorns (a share of a foe hit, so it grew 1.5× with the hits over two thirds of the touches: Melee on Thorns 19% → 17%); the 240 s hard stop (a safety); the boss-fight HP × 1.4 and the after-fight heal (shares, unchanged by the pace); `estimateCal` (the fit after reads [1.15, 1.01] for squad 1 and within 0.96 to 1.06 elsewhere; not refit).
+
+**Auto-played games** (`games.ts`, seeds 1-4 x 60, AI off):
+
+| fights | before n, mean s, clock | after n, mean s, clock | healed ÷ taken (before → after) |
+|---|---|---|---|
+| normal, all | 461, 21.1 s, 1% | 443, **13.6 s**, 0% | 7% → 4% |
+| normal, no Spirit | 230, 19.8 s, 0% | 318, 12.8 s, 0% | |
+| normal, 1 Spirit | 224, 22.6 s, 2% | 125, 15.6 s, 1% | 12% → 13% |
+| boss, all | 232, 31.6 s, 3% | 225, **20.4 s**, 2% | 5% → 5% |
+| boss, no Spirit | 117, 29.9 s, 1% | 158, 18.9 s, 1% | |
+| boss, 1 Spirit | 111, 33.5 s, 5% | 67, 23.8 s, 4% | 9% → 11% |
+| quests won, easy / medium / hard | 98% / 92% / 90% | 97% / 91% / 89% | |
+
+Seeds 1-2 (this record's earlier runs): normal 21.7 → 12.7 s, boss 31.4 → 19.7 s; one Spirit gives back 18% → 19% (normal), 14% → 15% (boss); quests won easy 100 → 97%, medium 90 → 92%, hard 96 → 88% (24 hard quests). Lengths run at 0.64 to 0.65 of before over the four seeds (the controlled `balance.ts` quests at 0.70 to 0.75: fewer actions round up); the auto-player put a Spirit in fewer squads (125 against 224 normal fights), so the all-fights mean leans on the faster no-Spirit squads. Not tuned (within a second of the 14 to 15 s and 21 s aims).
+
+**Class parity and trait edges** (`balance.ts --runs 300`, before → after):
+
+| one plain fight, 3 of a class | Melee | Ranged | Magic | 2 Melee + Spirit | no skill |
+|---|---|---|---|---|---|
+| merc L5, foes L9 | 56 → 54% | 50 → 46% | 43 → 39% | 52 → 50% | 0 → 0% |
+| merc L12, foes L15 | 75 → 70% | 69 → 62% | 60 → 55% | 72 → 69% | 3 → 2% |
+
+| each trait, merc L5 foes L9 | Melee | Ranged | Magic | 2M+S |
+|---|---|---|---|---|
+| plain (3 foes) | 56 → 54% | 50 → 46% | 43 → 39% | 52 → 50% |
+| Swarm (5 foes) | 32 → 30% | 28 → 22% | **58 → 53%** | 29 → 28% |
+| Single target (1 foe) | 27 → 28% | **30 → 31%** | 0 → 0% | 28 → 28% |
+| Evasive | 26 → 23% | **50 → 46%** | 10 → 6% | 28 → 23% |
+| Thorns | **19 → 17%** (hurt) | 50 → 46% | 43 → 39% | 25 → 22% |
+| Regenerating | 1 → 2% | 11 → 10% | **29 → 24%** | 9 → 8% |
+| Weak Fire / Resist Physical | 0 → 0% | 0 → 0% | **52 → 49%** | 15 → 12% |
+
+Every trait's own class stays as far ahead; every class loses 2 to 7 points on these hard fights (fewer actions, more swing), Ranged and Magic a little more than Melee (spread 13 → 15 points at L5, 15 → 15 at L12). Medium quests at the squad's level: normal fights 9.7 to 16.3 s (were 12.9 to 23.1), boss fights 18.0 to 24.0 s at L5 (were 25.5 to 31.6); healed ÷ taken with one Spirit 28% (was 30%), two 61% (66%).
+
+**Solo fights in weeks 1 to 8** (`solo.ts`, as the follow-up above; clock now 30 / 40 s):
+
+| move | ★ | mean s (before → after) | reach the clock | won |
+|---|---|---|---|---|
+| Guarded Strike | 4.5 / 1.5 | 30.6 → 21.8 / 34.2 → 24.4 | 11 → 13% / 14 → 15% | 98 / 97% |
+| Cleaving Strike | 4.5 / 1.5 | 26.6 → 18.9 / 29.5 → 20.7 | 8 → 9% / 8 → 9% | 97 / 97% |
+| Quick Strikes | 4.5 / 1.5 | 21.9 → 15.4 / 24.7 → 17.3 | 3 → 3% / 5 → 5% | 98 / 98% |
+| Counter Strike | 4.5 / 1.5 | 20.1 → 14.1 / 23.5 → 16.5 | 3 → 3% / 4 → 5% | 98 / 98% |
+| Furious Strike | 4.5 / 1.5 | 28.4 → 20.2 / 31.3 → 22.5 | 8 → 10% / 10 → 13% | 98 / 98% |
+| Quick Shots | 4.5 / 1.5 | 16.5 → 11.7 / 18.6 → 13.2 | 1 → 1% / 2 → 2% | 99 / 98% |
+| Heavy Shot | 4.5 / 1.5 | 20.0 → 16.4 / 21.5 → 17.3 | 1 → 1% / 2 → 3% | 99 / 98% |
+| Double Shot | 4.5 / 1.5 | 19.0 → 13.1 / 22.0 → 15.2 | 2 → 2% / 3 → 4% | 98 / 98% |
+| Finishing Shot | 4.5 / 1.5 | 19.9 → 14.2 / 22.5 → 16.2 | 1 → 2% / 2 → 2% | 99 / 98% |
+| Staggering Shot | 4.5 / 1.5 | 24.1 → 16.8 / 28.0 → 19.4 | 3 → 3% / 6 → 5% | 99 / 98% |
+| Blast | 4.5 / 1.5 | 22.3 → 15.5 / 27.6 → 18.8 | 8 → 8% / 15 → 15% | 96 / 93% |
+| Staggering Blast | 4.5 / 1.5 | 40.0 → 26.9 / 47.0 → 31.6 | 26 → 27% / 40 → 41% | 83 / 74% |
+| Quick Blasts | 4.5 / 1.5 | 18.5 → 12.9 / 22.3 → 15.2 | 4 → 4% / 7 → 7% | 98 / 97% |
+| Withering Blast | 4.5 / 1.5 | 32.5 → 22.5 / 37.9 → 26.0 | 19 → 19% / 25 → 26% | 89 / 81% |
+| Improvised Strike | both | 44.4 → 30.8 | 34 → 35% | 90% |
+
+Every row's clock share and win rate within 1 to 3 points of before. Raw: `raw/pace-*.txt`. The quick bench against main: the branch's final report (run once after D-0574 is built on the same branch).
 
 ## Verdict
 

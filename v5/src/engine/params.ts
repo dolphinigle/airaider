@@ -570,16 +570,19 @@ export const P = {
     // E-0207: clockAt 30 → 35 (auto-played games, seeds 1-2 x 60: no-Spirit squads' normal fights reached 30 s in 7%, 35 s in 2%; the line is under 5%)
     // the coordinator's ruling (E-0207 solo table): 35 → 45 s and the boss 45 → 60 s: the clock only ends healing stalls, and solo
     // class-against-trait fights won 97%+ still reached 35 s
-    clockAt: 45, clockBoss: 60, clockRate: 0.06, hardStop: 240,
+    // D-0575 (fights at two thirds of their length): 45 / 60 s → 30 / 40 s and 6% → 9% a second (the stall past it ends in two thirds
+    // of the time too); the hard stop is a safety, kept
+    clockAt: 30, clockBoss: 40, clockRate: 0.09, hardStop: 240,
     formSpread: 0.3,         // E-0043 r8b (combat.md Open details "Form"): the sd of the log of a fight's foe-hit factor (log-uniform);
                              //   0 = every fight at its table strength (round 8a: each quest's odds 4% or 96%, nothing between)
     critChance: 0.05,        // combat.md sketch
     critMult: 2,
-    noHealSeconds: 3,        // D-0296: the Wounding mod's no-heal (the Withering Blast move has its own, P.fight.moves)
+    noHealSeconds: 3,        // D-0296: the Wounding mod's no-heal (the Withering Blast move has its own, P.fight.moves); D-0575 kept: it bridges
+                             //   the gap between a merc's hits and cooldowns stay (Withering Blast's 6 s at 4 s: Magic on Regenerating 24% → 16%)
     evasiveCut: 0.75,        // D-0295 sketch: the next hit on each foe −75%, renewed every 4 s
     evasiveEvery: 4,
     thornsShare: 0.4,        // E-0207: 40% of a foe hit per touching hit (was 0.1 with many fast hits; one attack a merc made Thorns nothing)
-    regenPerSec: 0.03,       // combat.md Open details sketch: 3% max HP a second
+    regenPerSec: 0.045,      // combat.md Open details sketch: 3% max HP a second; D-0575: 4.5% (foe max HP × 2/3, merc damage the same: the same bite)
     typeWeak: 1.5, typeResist: 0.5, typeImmune: 0, // D-0295/D-0315 sketch
     swarmFoes: 5,            // D-0295
     foeTimer: 3,             // balance.md, D-0561 item 7: each foe hits on a 3 s timer
@@ -589,7 +592,8 @@ export const P = {
     // E-0207: HP 0.55 (auto-played games' normal fights 18 to 21 s mean, were 30 to 38 at 1); hits 2.0 (1 ÷ 0.55 = 1.82 kept the foes'
     // damage a fight but the quick bench ran easier than main with Spirit's heals: medium board odds 93% against main's 75% in weeks
     // 41-80, quest gold 911 against 459 a week in 31-60; at 2.2 a little harder than main: medium 74%, 21 / 18 rungs against 24 / 26)
-    foeHpScale: 0.55, foeHitScale: 2,
+    // D-0575 (the designer: "everything to hit a bit harder so combats end sooner, maybe 2/3"): HP 0.55 → 0.367 (× 2/3), hits 2 → 3 (× 1.5)
+    foeHpScale: 0.367, foeHitScale: 3,
     // the coordinator's ruling on E-0207 (D-0556 item 8: a boss fight about 30 s): every foe's HP in a boss fight × this (the boss
     // fight's totals otherwise equal a normal fight's, so it ran 20 to 25 s); its hits stay (the build ran richer than main). E-0207
     // follow-up: auto-played boss fights 29.9 s mean (no Spirit 24.8, one Spirit 34.1), the 45 s boss clock reached by 2% without Spirit
@@ -625,10 +629,11 @@ export const P = {
       blast: {},
       'staggering-blast': { push: 0.6, pct: 52 },
       'quick-blasts': { cd: 2.5 },
-      'withering-blast': { noHeal: 6, pct: 60 },
-      'mending-strike': { heal: 0.1 },
-      'soothing-strike': { regrow: 0.045 },
-      'warding-strike': { ward: 0.15 },
+      'withering-blast': { noHeal: 6, pct: 60 }, // D-0575: the 6 s kept (it bridges the 5 s cooldown; at 4 s Magic on Regenerating won 16%, not 24%)
+      // D-0575: Spirit's help × 1.5 (heal 0.1, regrow 0.045, ward 0.15), as the foes' hits against merc HP: the same share given back
+      'mending-strike': { heal: 0.15 },
+      'soothing-strike': { regrow: 0.0675 },
+      'warding-strike': { ward: 0.225 },
       'rallying-strike': { rally: 0.16, pct: 100 },
       plain: {},
     } as Record<string, MoveRules>,
@@ -671,13 +676,14 @@ export const P = {
     } as Record<number, number[]>,
     // combat.md sketch (D-0294): mod values
     mods: {
-      convert: 0.08, potent: 0.1, keen: 0.1, quick: 0.1, heavyCd: 0.5, heavyDmg: 0.65, charging: 0.2, chargeSeconds: 10,
+      // D-0575: chargeSeconds 10 → 7 (Charging's and Slow Start's opening keeps its share of the shorter fight)
+      convert: 0.08, potent: 0.1, keen: 0.1, quick: 0.1, heavyCd: 0.5, heavyDmg: 0.65, charging: 0.2, chargeSeconds: 7,
       slowStart: 0.2, guarded: 0.1, evasive: 0.1, cleaving: 0.1, focused: 0.3, slayer: 0.3,
     },
     traits: { tallDamage: 0.05, tallCooldown: 0.05, shortDodge: 0.05, shortDamage: -0.05, sharpCrit: 0.05 }, // D-0298
     modPower: 0.1,           // D-0294: a mod is worth about +10% damage (Power counts each at this; combat.md Open details "Power")
     estimateBands: [0.9, 0.65, 0.35], // sketch: the estimate's word by win chance: safe, favoured, close, else outmatched
-    estimateGuessSeconds: 20, // D-0561 item 7: a normal fight lasts about 20 s (the estimate's first guess for time-limited mods)
+    estimateGuessSeconds: 14, // D-0561 item 7: a normal fight lasts about 20 s (the estimate's first guess for time-limited mods); D-0575: 14 s
     estimateFrontFirst: 0.5, // sketch (E-0039 playtest r3): the share of the estimate that loses the squad's damage front merc first (the sim's targeting) rather than pooling HP; 0.5 tracks the sim for two-merc squads
     // estimateFight's win chance = 1 / (1 + (ratio ÷ mid)^−k), ratio = time to wipe ÷ time to kill. E-0039 r4: fit by calib.ts
     // to 22,000 sim fights (real squads, first fights and HP-carried later ones; was 3.5 / 1.4 from 600)

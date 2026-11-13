@@ -511,10 +511,10 @@ describe('Power and the estimate', () => {
   it('estimateFight: draws no rng, rises with the squad, falls with the foes, and tracks the sim', () => {
     const squad = (n: number) => Array.from({ length: n }, (_, i) => fm(`m${i}`, ['guarded-strike', 'quick-shots', 'blast'][i % 3]!));
     const foes = (hp: number) => [foe('x', hp, 3), foe('y', hp, 3)];
-    const e1 = estimateFight(fin(squad(1), foes(800))), e3 = estimateFight(fin(squad(3), foes(800)));
+    const e1 = estimateFight(fin(squad(1), foes(200))), e3 = estimateFight(fin(squad(3), foes(200))); // D-0575: inside the 30 s clock
     expect(e3.win).toBeGreaterThan(e1.win);
     expect(e3.ratio).toBeGreaterThan(e1.ratio);
-    expect(estimateFight(fin(squad(1), foes(3000))).win).toBeLessThan(e1.win);
+    expect(estimateFight(fin(squad(1), foes(800))).win).toBeLessThan(e1.win);
     expect(estimateFight(fin([fm('a', 'guarded-strike')], foes(800), { resist: 'Physical', immune: true })).note).toBe('stalls');
     const sim = (i: FightInput) => Array.from({ length: 20 }, (_, k) => run(i, k)).filter(r => r.won).length / 20;
     const easy = fin(squad(2), foes(300)), hard = fin(squad(1), [foe('x', 5000, 30), foe('y', 5000, 30)]);

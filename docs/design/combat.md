@@ -15,7 +15,7 @@ Consolidated D-0389: mercs/Thralls keep real level/EXP, effective level = min(re
 - **No per-quest loadout:** the player picks mercs, never their moves (D-0293).
 - **Power is a merc's computed combat number** (D-0289). It shows on the Roster and the squad picker, and picks the board's squad, whose fighting level clamps the quest board's world level ([quests.md](quests.md), D-0521). Formula: Open details.
 - **A wide roster wins:** no class answers every trait (D-0293, D-0556).
-- **The fight reads like Loop Hero** (D-0556 item 8): fixed places, an HP bar and an attack bar per unit, 2 to 3 actions a second at 1x, a normal 3-v-3 fight about 20 s and a boss about 30 s, one number per hit, a reason tag when a rule fired, a result card per merc. The engine's events carry all of it (below); the stage is a GUI build of its own.
+- **The fight reads like Loop Hero** (D-0556 item 8): fixed places, an HP bar and an attack bar per unit, 2 to 3 actions a second at 1x, a normal 3-v-3 fight about 14 s and a boss about 21 s (D-0575: two thirds of the overhaul's first pace), one number per hit, a reason tag when a rule fired, a result card per merc. The engine's events carry all of it (below); the stage is a GUI build of its own.
 
 ## The fight, second by second
 
@@ -25,7 +25,7 @@ Consolidated D-0389: mercs/Thralls keep real level/EXP, effective level = min(re
 - **Order:** the player sets the squad's order; the front merc is the first living one (D-0296, D-0315). Foes stand in a line; a boss's place depends on the boss (D-0295).
 - **Every single-target attack hits the front foe** (the first living one); foes always hit the front merc (D-0556 item 2, D-0315).
 - **A fight ends when one side is down** (D-0315), or at the hard stop (240 s), which counts as a lost fight: the squad pulls back with Retreat's payout (D-0561 item 6). Then the quest moves on with no click (D-0305).
-- **The clock** (D-0556 item 15, D-0561 item 6): from 45 s (60 s in a boss fight; the coordinator's ruling on E-0207, was 35 / 45) every foe hit grows 6% a second past the start. It sits a little after a normal fight ends, so a normal squad rarely sees it and a healer-heavy squad runs into it. An event marks its start. It replaces the 180 s stall Retreat.
+- **The clock** (D-0556 item 15, D-0561 item 6): from 30 s (40 s in a boss fight; D-0575, was 45 / 60 on the coordinator's ruling on E-0207) every foe hit grows 9% a second past the start (D-0575, was 6%). It sits a little after a normal fight ends, so a normal squad rarely sees it and a healer-heavy squad runs into it. An event marks its start. It replaces the 180 s stall Retreat.
 
 ## Classes
 
@@ -62,9 +62,9 @@ A fighter's rules are its class row with its move's row over it (D-0561 item 1).
 | | Staggering Blast | knocks every foe's attack bar back 0.6 s | 52%/s |
 | | Quick Blasts | half the blast, twice as often | 2.5 s |
 | | Withering Blast | the foes it hits cannot heal for 6 s | 60%/s |
-| Spirit | Mending Strike | heals the most hurt fighter (by HP share) 10% of the hit | |
-| | Soothing Strike | heals every hurt fighter 4.5% of the hit | |
-| | Warding Strike | the front fighter blocks 15% of the hit off its next foe hit | |
+| Spirit | Mending Strike | heals the most hurt fighter (by HP share) 15% of the hit (D-0575, was 10%) | |
+| | Soothing Strike | heals every hurt fighter 6.75% of the hit (D-0575, was 4.5%) | |
+| | Warding Strike | the front fighter blocks 22.5% of the hit off its next foe hit (D-0575, was 15%) | |
 | | Rallying Strike | pushes the others' attack bars forward 16% of their cooldown | 100%/s |
 
 - **Spirit's help rides on its attack** (D-0556 item 11): no heal without a hit; help never reaches a Spirit merc (heals, wards and rallies); a new ward replaces the old one.
@@ -83,8 +83,8 @@ A fighter's rules are its class row with its move's row over it (D-0561 item 1).
 | Keen | +10% crit chance |
 | Quick | −10% cooldown |
 | Heavy | +50% cooldown, +65% damage |
-| Charging | +20% damage in the fight's first 10 s |
-| Slow Start | −20% damage in the first 10 s, +20% after |
+| Charging | +20% damage in the fight's first 7 s (D-0575, was 10 s) |
+| Slow Start | −20% damage in the first 7 s, +20% after (D-0575, was 10 s) |
 | Guarded | −10% damage taken |
 | Evasive | +10% dodge for the merc |
 | Cleaving | 10% of the hit to every foe the attack missed (never cut by Evasive, never Thorns) |
@@ -125,7 +125,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 | Single target | 1 foe holding the whole strength | Melee and Ranged |
 | Evasive | the next hit on each foe deals 75% less, renewed every 4 s | Ranged (never dodged); slow hits suffer |
 | Thorns | each touching hit hurts its attacker 40% of the foe's hit | hurts Melee and no-skill mercs |
-| Regenerating | foes heal 3% of max HP a second | focused hits; Withering Blast and Wounding stop it |
+| Regenerating | foes heal 4.5% of max HP a second (D-0575, was 3%) | focused hits; Withering Blast and Wounding stop it |
 | Boss | one bigger foe in the quest's last fight | none needed; Slayer helps |
 | Weak / Resistant / Immune to X | from the family (below) | deal X / avoid X |
 
@@ -149,7 +149,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 
 - **Immune is rare:** on some hard quests the family's Resist becomes Immune (D-0310).
 - **A solo squad's foes are the table's** (`P.quest.sizeThreat` 1 / 1.12 / 1 for squads of 1 / 2 / 3; E-0207: the squad-1 factor was 1.4 when the founder fought with two abilities, and made a solo fight 1.4× long with one attack).
-- **Numbers come from the quest level's table:** HP, hit size and timer, the same for every foe in a fight (D-0297, D-0315), × the two foe scales of D-0561 item 7 (HP 0.55, hits 2.0; E-0207). **A boss fight's foes have × 1.4 HP** (the coordinator's ruling on E-0207, for D-0556 item 8's "a boss about 30 s"; their hits stay), so boss fights run about 30 s.
+- **Numbers come from the quest level's table:** HP, hit size and timer, the same for every foe in a fight (D-0297, D-0315), × the two foe scales of D-0561 item 7 (HP 0.367, hits 3.0: D-0575's two thirds of a fight; were 0.55 and 2.0 on E-0207). **A boss fight's foes have × 1.4 HP** (the coordinator's ruling on E-0207, for D-0556 item 8's "a boss about 30 s"; their hits stay), so boss fights run about 21 s (D-0575).
 - **Looks:** one normal and one boss sprite sheet per family; AI-named foes wear their family's sprite (D-0310). Detail: [ui-ai.md](ui-ai.md).
 
 ## The ramp with quest level
@@ -189,7 +189,8 @@ The engine's events carry everything the stage draws, so no UI reads the engine 
 - **Counter Strike** answers each foe hit it takes and does not dodge (a dodged hit is no strike back); the counter has no crit and no help, and it touches (Thorns). Claude's reading (build).
 - **Evasive in play:** every foe starts shielded, the shields renew on a fight-wide 4 s clock; a sure hit leaves the shield up; the Cleaving mod's splash never meets it. Claude's reading (build).
 - **Thorns:** each touching hit (a Melee swing, its cleave, a counter, a no-skill hit) deals its attacker 40% of the struck foe's hit, grown by the clock, cut by Tough and Guarded; Warded takes none (E-0207: 0.1 with one attack a merc made Thorns nothing). Claude's reading (build).
-- **Regenerating:** foes heal 3% max HP a second unless under a no-heal (Withering Blast 6 s, Wounding 3 s). Claude's reading.
+- **Regenerating:** foes heal 4.5% max HP a second unless under a no-heal (Withering Blast 6 s, Wounding 3 s). Claude's reading.
+- **D-0575's pace (fights at two thirds):** both sides hit 1.5× as hard against the other side's HP (the foe scales); every number counted in seconds of a fight keeps its place (the clock's start and rate, Regenerating's rate, Charging's and Slow Start's opening) and Spirit's help × 1.5 (the foes' hits grew against merc HP). Kept: cooldowns, timers, pushes, rallies and Evasive's 4 s renewal (they count against cooldowns, which stay), the no-heal times (they bridge the gap between a merc's hits: Withering Blast's 6 s at 4 s took Magic on Regenerating from 24% to 16% won, E-0207), Thorns (a share of a foe hit, so it grew with the hits) and the 240 s hard stop (a safety). Claude's reading (build), E-0207 "D-0575 pace".
 - **Battle mods per fight:** every fight in a quest carries the quest's battle mods and family; the boss stands in for one foe in the quest's last fight, at a place in the line hashed from its quest. Claude's reading (build).
 - **Death timing:** the merc dies when its 4th injury lands and leaves the fight at once. Claude's reading.
 - **Retreat in a run:** a Retreat pressed while a fight plays cuts that fight at that second (D-0326): the fight resolves up to it (`retreatAt`), what was taken before stands, and the cut fight counts as not cleared.
@@ -213,7 +214,7 @@ None.
 7. The 18 moves follow the toy's rules (cleave, counter, rage, two, weakest, push, no-heal, heal, regrow, ward, rally) (D-0556 item 13a).
 8. Mods: at most 5, at most one conversion, never to the attack's own type; no Leech; D-0561 item 4's exclusions hold (D-0294, D-0556).
 9. A merc has 0 or 1 combat skill; a merc with none hits plainly at half strength with its best skill (D-0556 item 1).
-10. The clock starts at 45 s (60 s with a boss) with an event, and grows every foe hit 6% a second past it; a fight at 240 s is lost (D-0561 item 6).
+10. The clock starts at 30 s (40 s with a boss) with an event, and grows every foe hit 9% a second past it (D-0575); a fight at 240 s is lost (D-0561 item 6).
 11. A sure hit is never cut by Evasive; Evasive cuts the next hit on a foe by 75% and renews every 4 s (D-0295).
 12. Foes never dodge; a merc's dodge is rolled per hit it takes (D-0293, D-0315).
 13. Swarm fights have 5 foes, Single target 1, others 2–4 (D-0295, D-0310).
