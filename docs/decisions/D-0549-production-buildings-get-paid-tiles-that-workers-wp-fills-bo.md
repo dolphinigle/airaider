@@ -1,7 +1,7 @@
 ---
 id: D-0549
 title: Production buildings get paid tiles that workers' WP fills; boosts become a Prestige end-game sink; Auto is a later unlock
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-12
 decided-by: claude        # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # amends D-0453 (the output boosts) and D-0461 (the WP split among ticked goods)
@@ -55,3 +55,7 @@ Fable (tile-design, 2026-11-12): fields/tiles as capacity, Base WP = min(workers
 - Economy change: full suite, WP golden (regenerate after reading the first differing week), bench seeds 1-8 against a main baseline. Watch gold-wall depth, rung pacing at week 120, the first rung and the Mess Hall week.
 - Supersedes D-0461's tick split in Manual mode; amends D-0453's boost currency.
 - Status stays `proposed` until the designer says go.
+
+## Designer go (2026-11-13)
+
+After the mock round the designer said: "ok looks good. ready for /compact then impl". That is the go to implement (accepted). The three calls left open on the proposal page were not answered; the coordinator takes the recommended defaults (`decided-by: claude`, the designer may overrule): a boost's Prestige is HELD like every other Prestige cost (so a shortfall dims the newest boost); the dashed "+ Tile" plot buys in place on the card (the one exception to buy-in-Research; slots and boosts stay in Research); winter stays as specified (food tiles rest, repainting is free). Placeholder numbers belong to the balancer (`params.ts`). The mock source and assets are in `docs/mocks/production-tiles/`.

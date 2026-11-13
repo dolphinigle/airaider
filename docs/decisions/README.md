@@ -531,6 +531,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0546](D-0546-an-unmet-basic-need-gives-negative-morale-one-penalty-table-.md) | "an unmet basic need gives negative Morale: one penalty table for Food, Drink, Hygiene and Clothing" | accepted | claude | 2026-11-11 |
 | [D-0547](D-0547-the-week-s-events-open-as-a-centred-card-at-the-start-of-the-week.md) | The week's events open as a centred card at the start of the week | accepted | claude | 2026-11-11 |
 | [D-0548](D-0548-merc-speech-is-plain-tone-words-and-three-to-eight-word-line.md) | Merc speech is plain tone words and three-to-eight-word lines; bubbles may answer and name each other; persona is the want or fear under the traits with a flaw; rare dealt quirks | accepted | claude | 2026-11-12 |
-| [D-0549](D-0549-production-buildings-get-paid-tiles-that-workers-wp-fills-bo.md) | Production buildings get paid tiles that workers' WP fills; boosts become a Prestige end-game sink; Auto is a later unlock | proposed | claude | 2026-11-12 |
+| [D-0549](D-0549-production-buildings-get-paid-tiles-that-workers-wp-fills-bo.md) | Production buildings get paid tiles that workers' WP fills; boosts become a Prestige end-game sink; Auto is a later unlock | accepted | claude | 2026-11-12 |
 | [D-0550](D-0550-icons-and-minor-art-are-drawn-as-3x3-sheets-of-nine-from-one.md) | Icons and minor art are drawn as 3x3 sheets of nine from one gpt-image-2 low call (extends D-0400) | accepted | designer | 2026-11-13 |
 <!-- index:end -->
