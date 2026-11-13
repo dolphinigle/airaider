@@ -1,5 +1,5 @@
 ---
-id: E-0211
+id: E-0212
 title: Skill icons: 21 skills in the goods and attribute icon style
 date: 2026-11-13
 status: done              # planned | running | done | abandoned

@@ -11,6 +11,11 @@
 **The designer's go (2026-11-13, verbatim): "compacted. pls realign yourself (and take note theres another session running fixing spritesheets). then continue working on the combat proposal. it looks good overall. i think you can goaheadna dn implement it."** Then, on damage elements (verbatim): "for most attacks just make it so you ASK the ai to pick the damage element or something."
 
 - **RUNNING (2026-11-13): the pre-playtest balance pass, D-0582 (claude).** The designer, verbatim: "compacted. realign yourself. then do a bit more balancing. then ill playtest." One Opus builder on branch `code/balance-pass` (worktree `/home/irvan/airaider-bal`): Spirit's help x 4/3, Magic and the slow solo moves up, foe hits re-tuned to main 694d104a's difficulty; economy check level (suite, golden, one quick bench, two at most). When it reports: read the pass / miss lines, merge to main (in the worktree first if the other session has staged files), update this page, tell the designer to start a new game.
+- **Also inside that pass: class passives by place in the squad, D-0583 (designer).** Verbatim: "the battle styles should have minor passives. for example, melee is +10% damage when at front, -10% when at back. ranged is opposite. magic doesnt have it." Read as the four classes (the front is the first living merc; Spirit and the plain hit have none: Claude's reading). The same builder builds it before the foe hits are tuned. **Open with the designer:** whether each flavour style (Polearm, Bow and the rest) should carry its own minor passive (the designer then asked: "how are the styles put btw? as traits?"; answered: a style is a field on the merc's combat skill, flavour and art key only, no rule).
+- **RUNNING (2026-11-13): skill icons.** The designer, verbatim: "also use gpt 2.5 to generate good looking icons for the skills". One Opus builder on branch `ui/skill-icons` (worktree `/home/irvan/airaider-skillicons`): 21 skill icons in the goods and attribute icon family, `gpt-image-2.5-sunburst` through the Batch API (D-0581), cap $0.20, a `SkillIcon` component; UI-only checks. When it reports: look at the icons, merge, show the designer the sheet and the proposed re-rolls.
+- **RUNNING (2026-11-13): the style becomes a trait, D-0584 (designer).** Verbatim: "styles should be a trait. each merc can only have one of these combat skills right?" (yes: 0 or 1). One Opus builder on branch `code/style-trait` (worktree `/home/irvan/airaider-styletrait`): a trait kind `style` (name the style, skin the weapon), the fields leave the combat skill, no rule of its own yet. **Widened by D-0585 (designer), verbatim: "actually i took it back. a merc can have several (at most two) combat skills. the 2nd just have no COMBAT effect. but things like magic/spirit can have out-of-combat effect" and "so they can have several style traits (at most two)".** Same builder, same branch: the roll gives 0 / 1 / 2 combat skills at 50 / 35 / 15, the higher star fights, the second is a plain skill with its own style trait and counts for Jobs (the Mage, the Priest). It does NOT regenerate the golden. After all three branches are merged: regenerate the golden once and run one quick bench on the merged tree (the roll changed). **Merge order:** `code/balance-pass` first, then merge main into `code/style-trait`, regenerate the golden once there, then `ui/skill-icons`. Still open with the designer: whether each style trait gets its own mild effect (a drafted table first).
+- **Where the three branches stand (2026-11-14):** `code/balance-pass` db6dc3d8 reported (Spirit help x 4/3, Staggering Blast 85, Withering Blast 90, the place passive built, foe hits 3.0; suite 763/763). `code/style-trait` adec035c reported (D-0584 and D-0585 built; golden held back). The balance builder is now on the LAST STEP: merge `code/style-trait` into `code/balance-pass`, one move-parity round (Guarded Strike back to 135, the three weak Ranged moves up, Warding down, inside the coordinator's ranges), then games.ts, the golden, the suite and one quick bench on the merged tree. The icons batch landed ($0.012); the icons builder is reviewing, wiring and committing on `ui/skill-icons`. **Then:** merge `code/balance-pass` to main, merge main into `ui/skill-icons` and merge that, update this page, tell the designer to start a new game.
+- **Accepted misses for the playtest (D-0582):** a Magic merc alone with Staggering Blast or Withering Blast still reaches the clock in 23% / 19% of solo fights (won 88% / 91%); fights run about 11.8 s normal and 18.9 s boss (a little under two thirds: `foeHpScale` up lengthens and hardens them); the quick bench read quest gold +17% (2 x 60) and +71% (one seed x 120) over main 694d104a with hard quests won at main's rate. "Nature" is both a Spirit style and a work skill (the designer's list, D-0576): rename the style if it reads badly.
 - **State at /compact (designer, 2026-11-13, verbatim): "ready for /compact. then we continue on more improveents".** Main is at the merge of everything below (code 7534e5e2, this page after it); no builder or bench is running on the combat thread; nothing is half-built. Next: the designer brings more improvements (record each ruling verbatim first, Fable decides core design, Opus builds, check level by the change). The designer has NOT playtested the new combat yet (art first, in the other session). Old worktrees are listed below; delete them only when the designer confirms main.
 - **Records:** D-0556 (the design, `accepted`; every designer quote of the proposal rounds is in it), D-0561 (how the engine builds it, claude), D-0562 (the AI picks a Magic merc's element from a deal of two, designer), E-0202 (survey), E-0207 (balance rounds, solo table, pace and tuning, quick benches), D-0574, D-0575, D-0580 (below). Spec: `docs/design/combat.md` (rewritten). Proposal page: https://claude.ai/artifact/76GPffhhYsXkNxiHK2NQqq (source `docs/mocks/combat-overhaul/`).
 - **Built (branches `code/combat-overhaul` and `ui/combat-stage`, merged into main together):** four classes (Melee, Ranged, Magic, Spirit) and the plain hit, one attack and one timer per unit, 18 moves dealt three from the class's pool, mods as v5 less Leech, flavour styles, the clock, recruit roll 0 or 1 combat skill (the founder exactly one, never Spirit), one AI fight call a merc (style, weapon, move, mods, name; a Magic merc's element), matchup chips on the quest card and the squad picker, the text fight log (`--fights full` for every action) and result table, the Loop Hero fight stage in the GUI (HP and attack bar over each head, class motions, numbers by importance, reason tags, the fight clock, trait chips, pause on space, a result card with dealt / taken / healed), `test/gui/stage.mjs`. Gone: the 47 abilities and their port, weak abilities, tokens, the queue, the fight-wide STR and DEX bonuses, `docs/battle-abilities.html`, the 2026-11-11 readability proposal page.
@@ -42,21 +47,41 @@
       - The alchemist's work slot is rewritten (feet named) but not redrawn. A fresh pair for both mercs, with the D-0573 faces, is about $0.09, on the designer's pick.
       - The wolf's wind-up still swings past the box line.
       - The sprites are scaled up about 1.3x.
-  - **Resume here after /compact: NEXT, the designer: "after this we're going to go over the character pose sheets etc".**
-    - That is the spec rewrite before the full set: every race x gender x art key (`artKey`: a combat skill by its style, D-0561), written in `SPEC_FIELDS` slots.
-    - Start from E-0041's reviewed specs (`experiments/E-0041-*/specs/*.json`) and the current skill and style list (`v5/src/engine/roster/index.ts` `STYLE_ART`, `CLASS_ART`).
-    - **The rewrite follows E-0206 `pose-writer-rules.md`, every rule included** (the designer: "pose-writer rule good, pls rmb that when we're redoing poses later"):
-      - every pose names where the feet are;
-      - every narrow-box pose fits its cell, weapon included (long weapons upright, level only in the wide attack);
-      - serious per merc and held; leisure held and different from rest; rest and work compact;
-      - minimal props; tears only on hurt;
-      - the art appeal rules (memory `character-art-appeal.md`).
-    - The designer's open taste flags:
-      - chibi women read cute;
-      - "chuunibyou" may pull a face younger;
-      - the wolf's splash shows nipples.
-  - **Run, check, cut, show:** generate with `FACES=c node gen9.mjs <c>`, then `LAYOUT=r12 node gen10.mjs <c>`. Check with `python3 grid-check.py <png> 1,1,1,1,1 1,1,1,1,1 1,1,1,2` (columns and row heights). Cut with `python3 cut8.py` (keys r12). Build the page with `python3 build10.py <out.html>`. All costs go to `cost.json`. Retry a moderation refusal once.
-  - **Before the full run:** each spec gets one trade's minimal-props work pose and a leisure pose; the wolf's greatsword still reaches box edges; foes are untested; the engine loads a splash, four faces and a 5x3 sheet per merc.
+  - **Plan (designer, 2026-11-13): "(1) get the table readfy for persona/color-scheme/archetype one, then (2) get the posing done, then (3) use batch to generate".**
+  - **Step 1 DONE, waiting on the designer's read: the v3 table (E-0208).** 540 characters: 12 race-genders x 45 keys (28 fight styles from D-0576/D-0580 + 17 work skills; `natural-weapons` only for wolfkin, catkin and dragonkin, `beast-form` only for human, elf and orc).
+    - **Files:**
+      - `experiments/E-0208-*/table/<race>-<gender>.json`: the source of truth. Each row has key, skill, body, archetype_family and twist, personality, expression, clothing_family, clothing_subtype and clothing, three colors, furry, gear.
+      - `quotas-v3.json`: the counts.
+      - `brief.md` and `audit-brief.md`: the rules.
+      - `table-check.mjs`: the code check.
+      - `dup-scan.py`: near-duplicate hints.
+      - `page.py`: the page at https://claude.ai/artifact/5QZxedoXwV5zCT3rWi5xei. The distribution page is https://claude.ai/artifact/Xu2KaR1HK1KxgUnsjvCwEs.
+    - **The designer's rulings for the table (all in E-0208 README and the briefs):**
+      - the E-0048 mix scaled to 45;
+      - a military clothing family at 5% ("put at 5% each");
+      - old characters are not protected ("all the images will be redone");
+      - one key's persona family appears in at most 2 races of a gender ("almost all of x are y");
+      - no two characters or outfits alike within a gender ("same as clothing"), with armor variety ("full armor white, full armor black, chain armor, sleeveless armor");
+      - blends allowed ("bad boy tsundere");
+      - one lusty woman per race; the dragonkin is a lusty sadist with an always-flushed face ("its staple in gacha", "her face should be like blushing ... all the way"); three lecher men are openly thirsty;
+      - adults only ("no lolis, no underage whatsoever"), but shy and blushing are fine on adults ("whats wrong with that?").
+  - **Colors (2026-11-14):** `color-check.mjs` passes: no similar three-color combinations within a table or across the races of a gender; single colors may repeat (designer: "color scheme combination*", "its fine for some to be more common than others individually"). 177 rows recolored; scarce colors and pastels brought in.
+  - **NEXT, step 2: pose writing** for all 540 rows, in E-0206 `prompt-final.mjs` `SPEC_FIELDS` slots, following `pose-writer-rules.md` in full:
+    - every pose names the feet;
+    - narrow-box poses fit one cell, with long weapons upright;
+    - serious is per merc and held; leisure is held and different from rest; rest and work are compact;
+    - minimal props; tears only on hurt;
+    - Natural weapons use the merc's own claws; Beast form transforms in the wind-up and attack;
+    - the art appeal rules.
+
+    Use the E-0041 specs' poses as a start where a row kept its character. Taste flags still open: chibi women read cute; "chuunibyou" may pull younger; the wolf's splash shows nipples.
+  - **Step 3: generate through the Batch API (D-0581, half price; E-0206 `batch-test.mjs` is the pattern).**
+    - Splashes go in one batch, then their sheets in a second.
+    - About $0.0217 a merc, about $12 for 540, $14-15 with re-rolls.
+    - Trial about 8 first (designer: "we likely want to trial 8 or so first").
+    - The batch test took 22 min for the splash and 60 min for the sheet; usage matched the direct calls.
+  - **Run, check, cut, show** (direct-call scripts, for one-off checks): generate with `FACES=c node gen9.mjs <c>`, then `LAYOUT=r12 node gen10.mjs <c>`, or `gen-final.mjs`. Check with `python3 grid-check.py <png> 1,1,1,1,1 1,1,1,1,1 1,1,1,2`. Cut with `python3 cut8.py`, or `v5/scripts/cut-unit-v2.py` for the game. All costs go to `cost.json`.
+  - **The engine's art keys** (`STYLE_ART` in `v5/src/engine/roster/index.ts`) still map styles to the old slugs. When the set lands, they map to E-0208's 45 keys (`quotas-v3.json` keys), and `ART_STANDIN` turns off.
 - **After the go:** one Opus builder for rules and text UI (economy check level), then the stage (UI only), then the designer plays.
 
 **Merged this turn (2026-11-13), no builder running:**

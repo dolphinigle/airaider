@@ -1,5 +1,5 @@
 // The skill icon the GUI draws (designer, 2026-11-13: "also use gpt 2.5 to generate good looking icons for the skills"): the skill's
-// transparent PNG (public/img/skills, E-0211), sized to the text around it like AttrIcon and GoodIcon; the emoji (skillGlyph) for a name
+// transparent PNG (public/img/skills, E-0212), sized to the text around it like AttrIcon and GoodIcon; the emoji (skillGlyph) for a name
 // with no picture (a relic's Combat or Magic umbrella) or while the file is missing. Tooltips and the text UI keep the emoji.
 
 import { useState } from 'react';

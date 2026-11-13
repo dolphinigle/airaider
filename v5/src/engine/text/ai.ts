@@ -15,14 +15,14 @@ import { P } from '../params';
 import { ensureDialogue, shortUtterance, stockComment } from '../quest/dialogue';
 import { seedRng } from '../rng';
 import {
-  ALL_SKILLS, BODY_AXES, BUILDINGS, CLASS_RULE, ELEMENT_STYLE, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, typeLabel,
+  ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, CLASS_RULE, ELEMENT_STYLE, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, typeLabel,
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
   AbilityMod, AiRequest, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Lean, Material, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
-import { bestSkill, canLevelUp, handStars, rollBattleSkill, skillLeans, typeLeans } from '../roster';
+import { bestSkill, canLevelUp, handStars, rollCombat, skillLeans, styleOf, typeLeans } from '../roster';
 import { ATOMS, BOSS_WORDS, GOALS, INITIALS, QUIRKS, STUFF, hashDeal } from './atoms';
 import { materialLead, materialName, questPlace, ticketPrefix } from './index';
 
@@ -149,7 +149,7 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     found: m.ticket ? foundWords(m.ticket) : '',
     // D-0466: the leans that applied are given facts (never in a deal); the AI writes flavor around them
     known: [...ALL_SKILLS.filter(k => !isBattleSkill(k) && m.skills[k] && (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)), ...(d.wild ? [d.wild] : [])],
-    fights: m.battle.map(b => b.skill).filter(k => (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)),
+    fights: BATTLE_SKILLS.filter(k => m.skills[k]).filter(k => (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)),
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
     styles: d.styles, initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}),
@@ -178,7 +178,7 @@ export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState): vo
     rule: ruleWords(CLASS_RULE[b.skill]), elements: (b.deal.elements ?? []).map(typeLabel),
     deal: b.deal.moves.map(id => ({ name: MOVES[id]?.name ?? id, text: ruleWords(MOVES[id]?.rule ?? '') })),
     offer: b.deal.offer.map(modLabel), take: b.deal.take, styles: b.deal.styles,
-    fallback: { style: b.style, ...(b.type && b.deal.elements ? { element: typeLabel(b.type) } : {}), weapon: b.weapon, move: MOVES[b.move]?.name ?? b.move, mods: b.mods.map(modLabel), name: b.name },
+    fallback: { style: styleOf(m)?.name ?? b.deal.styles[0]!, ...(b.type && b.deal.elements ? { element: typeLabel(b.type) } : {}), weapon: styleOf(m)?.skin ?? '', move: MOVES[b.move]?.name ?? b.move, mods: b.mods.map(modLabel), name: b.name },
   });
 }
 
@@ -535,8 +535,11 @@ function repick(s: GameState, m: Merc, work: SkillName[], battle: BattleSkill[])
   handStars(r, ws, d.workStars.slice(0, ws.length)).forEach((st, i) => { m.skills[ws[i]!] = { star: st, level: 1, xp: 0 }; });
   const bs = handStars(r, battle, d.battleStars);
   battle.forEach((b, i) => { m.skills[b] = { star: bs[i]!, level: 1, xp: 0 }; });
-  const leanB = m.battle.filter(x => !d.picked.battle.includes(x.skill)); // D-0466, D-0472 item 3: a lean's battle skill stays, state and all
-  m.battle = [...leanB, ...battle.map((b, i) => m.battle.find(x => x.skill === b) ?? rollBattleSkill(r, b, bs[i]!, background, m.traits.find(t => t.kind === 'race')?.name ?? ''))];
+  // D-0466, D-0472 item 3: a lean's battle skill stays, state and all; D-0585: the higher star fights, each combat skill keeps a style trait
+  const leanB = BATTLE_SKILLS.filter(k => m.skills[k] && !battle.includes(k));
+  const c = rollCombat(r, m.skills, [...leanB, ...battle], background, m.traits.find(t => t.kind === 'race')?.name ?? '', m);
+  m.battle = c.battle;
+  m.traits = [...m.traits.filter(t => t.kind !== 'style'), ...c.styles];
   d.picked = { work: [...work], battle: [...battle] };
   m.plainHit = m.battle.length ? '' : m.plainHit || MOVES.plain!.name;
 }
@@ -549,21 +552,21 @@ function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, 
     say(ev, `${m.name}'s ${req.skill}: ${m.plainHit} (no combat skill).`);
     return;
   }
-  const b = m.battle.find(x => x.skill === req.skill);
-  if (!b?.deal) return;
+  const b = m.battle.find(x => x.skill === req.skill), st = styleOf(m);
+  if (!b?.deal || !st) return;
   const open = picksOpen(s, m), deal = b.deal;
   const chosen = deal.moves.find(id => MOVES[id]?.name === ok.move);
   if (open && chosen) { b.move = chosen; b.name = MOVES[chosen]!.name; }
   if (open && ok.mods && !sameSet(ok.mods as string[], b.mods.map(modLabel))) b.mods = (ok.mods as string[]).map(l => deal.offer.find(o => modLabel(o) === l)!);
-  if (open && typeof ok.style === 'string' && deal.styles.includes(ok.style)) b.style = ok.style;
+  if (open && typeof ok.style === 'string' && deal.styles.includes(ok.style)) st.name = ok.style; // D-0584: the AI's pick replaces the style trait
   // D-0562: a Magic merc's element: a style named for an element sets it, else the AI's element of the two dealt stands
   if (open && deal.elements) {
-    const byStyle = deal.elements.find(e => ELEMENT_STYLE[e as keyof typeof ELEMENT_STYLE] === b.style), byPick = deal.elements.find(e => typeLabel(e) === ok.element);
+    const byStyle = deal.elements.find(e => ELEMENT_STYLE[e as keyof typeof ELEMENT_STYLE] === st.name), byPick = deal.elements.find(e => typeLabel(e) === ok.element);
     b.type = byStyle ?? byPick ?? b.type;
   }
-  if (typeof ok.weapon === 'string') b.weapon = ok.weapon;
+  if (typeof ok.weapon === 'string') st.skin = ok.weapon;
   if (typeof ok.name === 'string' && chosen === b.move) b.name = ok.name; // the name fits the pick
-  say(ev, `${m.name}'s ${b.skill}: ${b.name} (${MOVES[b.move]?.name ?? b.move}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''}), ${b.style}${b.weapon ? `: ${b.weapon}` : ''}${b.type ? `, ${typeLabel(b.type)}` : ''}.`);
+  say(ev, `${m.name}'s ${b.skill}: ${b.name} (${MOVES[b.move]?.name ?? b.move}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''}), ${st.name}${st.skin ? `: ${st.skin}` : ''}${b.type ? `, ${typeLabel(b.type)}` : ''}.`);
 }
 
 /**

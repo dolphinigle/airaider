@@ -1,0 +1,1408 @@
+[
+ {
+  "table": "human-man",
+  "key": "crossbow",
+  "field": "both",
+  "was": {
+   "twist": "drill sergeant who counts every bolt back into the case after a fight",
+   "clothing": "a buttoned rifle-green regimental jacket with brass buttons straining across his huge chest and arms, a white cross-belt, a stiff peaked cap, huge steel gauntlets, tight buff breeches with a visible bulge at the crotch, tall black boots"
+  },
+  "now": {
+   "twist": "ship's marine who stands at the rail through every broadside without a flinch, then quietly throws up once it is over",
+   "clothing": "a short navy marine's jacket buttoned tight across his huge chest, red cuffs, crossed white belts, a black tarred round hat, heavy cuffed leather gauntlets, tight white duck trousers with a visible bulge at the crotch, buckled black shoes"
+  },
+  "duplicate_of": "catkin-man/crossbow (drill sergeant drilling his squad); orc-man/intimidation + wolfkin-man/leadership (buttoned uniform, peaked cap, huge gauntlets)"
+ },
+ {
+  "table": "human-man",
+  "key": "animal-companion",
+  "field": "both",
+  "was": {
+   "twist": "dead lord's huntsman who still keeps his master's hound",
+   "clothing": "a cream linen shirt with the sleeves rolled up, open at the chest, a brown fur mantle over one shoulder, a moss-green leather vest, tight brown leather pants with a visible bulge at the crotch, fur-wrapped boots"
+  },
+  "now": {
+   "twist": "kennelmaster who swore himself to the captain over a drunken card game and treats the oath as holy",
+   "clothing": "a closed buff leather huntsman's coat to mid-thigh, belted, a rolled hunter-green hood at his shoulders, a brass hunting horn on a baldric, fitted brown breeches with a visible bulge at the crotch, tall brown boots"
+  },
+  "duplicate_of": "orc-man/frost-magic, elf-man/animal-handling (still serving a dead lord); human-man/survival (fur mantle over a laced shirt)"
+ },
+ {
+  "table": "human-man",
+  "key": "survival",
+  "field": "twist",
+  "was": "bitter survivor of a hard upbringing who trusts no one",
+  "now": "woodsman who charges travellers to lead them out of the forest he got them lost in",
+  "duplicate_of": "catkin-man/animal-companion (bitter survivor who trusts only his tiger), wolfkin-man/survival"
+ },
+ {
+  "table": "human-man",
+  "key": "negotiation",
+  "field": "both",
+  "was": {
+   "twist": "smiling moneylender who breaks fingers but forgives every widow's debt",
+   "clothing": "a tailored burgundy long coat with gold buttons over a black silk shirt buttoned to the collar, a gold chain, fitted black trousers with a visible bulge at the crotch, polished black boots, black leather gloves"
+  },
+  "now": {
+   "twist": "smiling matchmaker who settles every feud by marrying somebody off, and takes a cut of every dowry",
+   "clothing": "a long black houppelande gown with burgundy fur-trimmed hanging sleeves, belted high over his broad chest, a burgundy chaperon hat, a heavy gold chain of office, black hose, pointed black shoes"
+  },
+  "duplicate_of": "dragonkin-man/intimidation (polite finger-breaker); catkin-man/roguery (pays the widows); dragonkin-man/negotiation (merchant greatcoat with a gold chain)"
+ },
+ {
+  "table": "human-man",
+  "key": "nature",
+  "field": "twist",
+  "was": "carefree hermit who befriends every beast and names the bees",
+  "now": "carefree hermit who lives in a hollow oak and invites every passing soldier in for honey cakes",
+  "duplicate_of": "orc-man/nature (plants roses on the battlefield); orc-man/unorthodox-ranged (bees)"
+ },
+ {
+  "table": "human-man",
+  "key": "lightning-magic",
+  "field": "twist",
+  "was": "festive drinker who calls storms to chill the company's ale",
+  "now": "storm-caller who wakes the camp every dawn by ringing the bell with a lightning bolt, whooping",
+  "duplicate_of": "human-man/polearm (carouser who drinks his pay); orc-man/fire-magic (festive drinker)"
+ },
+ {
+  "table": "human-man",
+  "key": "mining",
+  "field": "twist",
+  "was": "laid-back boss who naps on shift, never loses a man",
+  "now": "foreman who runs the mine like a family kitchen: nobody digs before breakfast and nobody digs hungry",
+  "duplicate_of": "catkin-man/two-handed-graceful, catkin-man/frost-magic, wolfkin-man/nature (nappers); catkin-man/mining (keeps his crew alive)"
+ },
+ {
+  "table": "human-man",
+  "key": "athletics",
+  "field": "both",
+  "was": {
+   "twist": "sunny lunk who hauls logs for fun, kind to all",
+   "clothing": "a sleeveless olive work shirt open over his big pecs and abs, tight dark work trousers with a visible bulge at the crotch, a dark leather tool belt, orange cloth wrist wraps, heavy work boots"
+  },
+  "now": {
+   "twist": "sunny lunk who enters every village's caber toss and gives the prize ham to the loser",
+   "clothing": "a belted green tartan great-kilt worn low on the hips with one end thrown over a shoulder, leaving his chest and abs bare, a dark leather sporran, cream wool hose, laced brogues"
+  },
+  "duplicate_of": "wolfkin-man/athletics, dragonkin-man/athletics (haulers); elf/orc/dragonkin athletics (open sleeveless work vests)"
+ },
+ {
+  "table": "human-man",
+  "key": "unorthodox-spirit",
+  "field": "twist",
+  "was": "gravedigger who casts his grandfather's knucklebones and argues with whatever answers",
+  "now": "gravedigger who casts his grandfather's knucklebones and takes bets from the dead on who is next",
+  "duplicate_of": "orc-man/spirit-nature, dragonkin-man/draconic, catkin-man/draconic (argue with their spirit)"
+ },
+ {
+  "table": "human-man",
+  "key": "fire-magic",
+  "field": "clothing",
+  "was": "an open black long coat with flame-orange patterns licking up the hem and no shirt, a gold chain across his bare chest, a wide gold-buckled belt, tight black leather pants with a visible bulge at the crotch, black boots with gold toes",
+  "now": "a sheer flame-orange silk shirt worn open and knotted at the waist, its billowing sleeves pushed up, his chest bare in the gap, gold rings on every finger, tight black leather pants with a visible bulge at the crotch, black boots with gold toes",
+  "duplicate_of": "orc-man/draconic, catkin-man/dark-magic (open black long coat with gold over a bare chest)"
+ },
+ {
+  "table": "human-man",
+  "key": "cooking",
+  "field": "clothing",
+  "was": "a tight off-white double-breasted army cook's coat buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, a brick-red neckerchief, a slate-grey apron tied low, tight slate-grey trousers with a visible bulge at the crotch, heavy black boots",
+  "now": "a tight sleeveless grey wool mess-sergeant's tunic laced at the sides over his broad chest and round belly, a brass regimental badge, a brick-red armband, a long canvas apron tied low, a soft grey forage cap, slate trousers with a visible bulge at the crotch, heavy black boots",
+  "duplicate_of": "catkin-man/cooking, orc-man/cooking (white double-breasted chef's coat)"
+ },
+ {
+  "table": "human-man",
+  "key": "two-handed-graceful",
+  "field": "clothing",
+  "was": "a fitted slate-grey fencing doublet buttoned to the collar and tight across his broad chest and shoulders, a crimson silk sash, tight black breeches with a visible bulge at the crotch, tall cuffed black boots, black leather fencing gloves",
+  "now": "a fitted sleeveless quilted crimson arming jacket laced up both sides over his broad chest, his big arms bare to black leather vambraces, a black leather two-hander baldric across his back, tight black hose with a visible bulge at the crotch, tall black boots",
+  "duplicate_of": "elf-man/single-weapon (buttoned high-collared fencing doublet, black breeches, tall boots)"
+ },
+ {
+  "table": "human-man",
+  "key": "animal-handling",
+  "field": "clothing",
+  "was": "a skintight buckskin riding suit laced at the chest and hugging his huge pecs and thighs, boiled-leather plates at the shoulders and thighs, a barn-red sash, the suit skintight down the legs with a visible bulge at the crotch, tall saddle-brown riding boots",
+  "now": "a skintight barn-red squire's arming doublet laced to tight buckskin hose with points, hugging his huge chest and thighs, a hand-me-down mail collar, a visible bulge at the crotch, scuffed saddle-brown riding boots",
+  "duplicate_of": "wolfkin-man/animal-handling (skintight riding leathers)"
+ },
+ {
+  "table": "human-man",
+  "key": "doctor",
+  "field": "clothing",
+  "was": "a tailored white long coat with sage-green cuffs over a sage-green shirt buttoned to the collar, the sleeves rolled up over his forearms, fitted sage-green trousers, polished brown boots",
+  "now": "a closed knee-length linen surgeon's smock-gown belted at the waist, the sleeves rolled up over his forearms, a sage-green apron, a soft linen cap, a satchel strap across his chest, fitted sage-green trousers, polished brown boots",
+  "duplicate_of": "human-man/fae (tailored long coat buttoned, same table)"
+ },
+ {
+  "table": "human-man",
+  "key": "throwing",
+  "field": "clothing",
+  "was": "a mustard-yellow shirt with the sleeves rolled to the elbow, unbuttoned halfway down his chest, a crimson neckerchief, a black leather vest, tight black pants with a visible bulge at the crotch, crimson-laced boots",
+  "now": "a crimson brocade gambler's waistcoat over a black shirt buttoned to the collar, black sleeve garters on his upper arms, a flat-crowned black hat, knife sheaths strapped to both forearms, tight black pants with a visible bulge at the crotch, crimson-laced boots",
+  "duplicate_of": "elf-man/cooking (mustard shirt, sleeves rolled, unbuttoned, red kerchief)"
+ },
+ {
+  "table": "elf-man",
+  "key": "doctor",
+  "field": "twist",
+  "was": "weary, deft field medic who has seen everything and says almost nothing",
+  "now": "court physician who diagnoses everyone he meets out loud, unasked, in a flat voice, and is always right",
+  "duplicate_of": "wolfkin-man/doctor (silent medic who patches you up without a word)"
+ },
+ {
+  "table": "elf-man",
+  "key": "animal-companion",
+  "field": "both",
+  "was": {
+   "twist": "weathered falconer who distrusts towns and trusts only his eagle",
+   "clothing": "a light earth-brown leather harness across his bare chest, a short olive cloak on one shoulder, a long leather falconry glove on one arm, tight olive pants with a visible bulge at the crotch, brown leather boots"
+  },
+  "now": {
+   "twist": "falconer sure his eagle is his late grandmother reborn, who asks her blessing before every fight",
+   "clothing": "bare-chested, a feather-trimmed falconer's cowl draped over his shoulders, a long brown leather falconry gauntlet up to the shoulder on one arm, an olive linen wrap tied low at one hip like a sarong over snug shorts with a visible bulge at the crotch, bare feet"
+  },
+  "duplicate_of": "wolfkin-man/animal-companion, catkin-man/animal-companion (trusts only his animal); catkin-man/animal-companion (beast-handler harness)"
+ },
+ {
+  "table": "elf-man",
+  "key": "animal-handling",
+  "field": "twist",
+  "was": "haughty master of a dead king's stables, still grooming royal mounts",
+  "now": "stablemaster sworn to a warhorse, not a man: he serves whoever rides her",
+  "duplicate_of": "orc-man/frost-magic, human-man/animal-companion (still serving a dead lord)"
+ },
+ {
+  "table": "elf-man",
+  "key": "blood-magic",
+  "field": "both",
+  "was": {
+   "twist": "sells his blood magic to both sides and saves the best drop for the company",
+   "clothing": "an open white silk shirt with blood-soaked cuffs, blood sigils drawn across his bare chest, a black sash, tight black leather breeches with a visible bulge at the crotch, black boots"
+  },
+  "now": {
+   "twist": "blood-mage who reads lies in a drop of blood and trusts the reading over any man's word",
+   "clothing": "his bare chest painted with blood sigils, a necklace of tiny crystal blood vials, detached bone-white silk sleeves tied at the shoulders with blood-soaked cuffs, a black sash, tight black leather breeches with a visible bulge at the crotch, black boots"
+  },
+  "duplicate_of": "elf-man/alchemy (sells to the other side too); human-man/single-weapon (cream shirt open to the navel)"
+ },
+ {
+  "table": "elf-man",
+  "key": "athletics",
+  "field": "both",
+  "was": {
+   "twist": "cocky veteran climber who has never lost a race",
+   "clothing": "a sleeveless aqua work vest hanging open over his bare chest, fitted bark-brown work trousers rolled to the knee with a visible bulge at the crotch, a moss-green sash as a belt, white wrist wraps, soft leather work boots"
+  },
+  "now": {
+   "twist": "tireless tree-trimmer who will climb anything on a dare, the enemy's walls included",
+   "clothing": "a thin linen shirt with the sleeves torn off, soaked through and clinging see-through to his chest and abs, bark-brown breeches rolled to the knee with a visible bulge at the crotch, a moss-green sash, a coiled rope over one shoulder, bare feet"
+  },
+  "duplicate_of": "catkin-man/athletics (races anyone to the next hill); elf/orc/dragonkin athletics (open sleeveless work vests)"
+ },
+ {
+  "table": "elf-man",
+  "key": "two-handed-graceful",
+  "field": "both",
+  "was": {
+   "twist": "admires his reflection in his own nodachi between kills",
+   "clothing": "a pale lavender silk robe worn open to the waist over his lean bare chest, a wide silver obi sash, tight white hakama trousers with a visible bulge at the crotch, silver-laced sandals"
+  },
+  "now": {
+   "twist": "swordsman who sits for a portrait after every victory and makes the company wait",
+   "clothing": "a high-collared lavender silk tabard open at both sides from shoulder to hip, baring his arms and flanks, silver arm cuffs, a long trailing silver sash, tight white hose with a visible bulge at the crotch, silver-laced sandals"
+  },
+  "duplicate_of": "dragonkin-man/unorthodox-magic (admires himself in mirrors); dragonkin-man/two-handed-graceful, catkin-man/two-handed-graceful (silk robe open to the waist, obi, hakama)"
+ },
+ {
+  "table": "elf-man",
+  "key": "roguery",
+  "field": "twist",
+  "was": "gentleman phantom thief who robs only his own relatives",
+  "now": "highborn burglar who steals only from hosts who were rude to him at dinner",
+  "duplicate_of": "human-man/roguery (gentleman thief who returns the love letters)"
+ },
+ {
+  "table": "elf-man",
+  "key": "unarmed",
+  "field": "clothing",
+  "was": "only loose brown trousers tied tight at the waist and calves, a saffron-orange sash wrapped around his waist with long tails and white cloth wraps on his forearms and shins; shirtless and barefoot",
+  "now": "bare-chested, a short saffron hakama-style kilt split at the sides over snug shorts with a visible bulge at the crotch, flour dusting his forearms, iron knuckle guards, bare feet",
+  "duplicate_of": "human-man/unarmed, orc-man/unarmed (shirtless, saffron/crimson sash, white wraps, barefoot)"
+ },
+ {
+  "table": "elf-man",
+  "key": "fire-magic",
+  "field": "clothing",
+  "was": "a high-collared scarlet robe open to the navel over his bare chest, black and amber embroidery, a black sash, tight black pants with a visible bulge at the crotch, black heeled boots",
+  "now": "a scarlet court doublet with a stiff high collar, cut away into a deep plunging V to the navel over his bare chest, black lace at the cuffs, amber embroidery, black gloves, tight black pants with a visible bulge at the crotch, black heeled boots",
+  "duplicate_of": "elf-man/frost-magic, elf-man/elemental-magic (high-collared robe open down the front)"
+ },
+ {
+  "table": "elf-man",
+  "key": "elemental-magic",
+  "field": "clothing",
+  "was": "a sky-blue silk robe open to the waist over his lean muscled chest, a stole stitched with the four elemental runes, a wide sand-coloured sash, fitted trousers with a visible bulge at the crotch, soft boots",
+  "now": "a sky-blue silk mantle draped over one shoulder and across his body, leaving half his chest bare, a sand-coloured belt hung with four rune stones, fitted trousers with a visible bulge at the crotch, soft boots",
+  "duplicate_of": "elf-man/frost-magic (robe open over a bare chest)"
+ },
+ {
+  "table": "elf-man",
+  "key": "spirit-nature",
+  "field": "both",
+  "was": {
+   "twist": "soft-voiced shaman whose bear spirit is far grumpier than he is",
+   "clothing": "an open embroidered shaman's coat with an antler-bead fringe over his bare broad chest and belly, fitted leather trousers with a visible bulge at the crotch, leather forearm wraps, barefoot"
+  },
+  "now": {
+   "twist": "soft-voiced shaman whose bear spirit is far grumpier than he is",
+   "clothing": "a whole bear pelt worn as a cloak, the bear's head as a hood over his own, open over his bare broad chest and belly, a bone-bead belt, fitted leather trousers with a visible bulge at the crotch, barefoot"
+  },
+  "duplicate_of": "human-man/spirit-nature (open fringed shaman's coat over a bare chest); orc-man/unorthodox-ranged etc. (apologises)"
+ },
+ {
+  "table": "elf-man",
+  "key": "nature",
+  "field": "clothing",
+  "was": "a low-slung leaf-hemmed wrap around his hips over snug brown shorts with a visible bulge at the crotch, vine-wound bands on both upper arms, a mantle of moss and ferns over one shoulder, his chest bare, bare feet with vine anklets",
+  "now": "bare-chested under a great antlered crown of living wood, a long trailing loin-drape of white flowers and ivy hanging from a gold girdle over snug shorts with a visible bulge at the crotch, gold arm torcs, bare feet",
+  "duplicate_of": "catkin-man/nature (moss mantle and hide wrap); human-man/nature (leaf wrap kilt)"
+ },
+ {
+  "table": "elf-man",
+  "key": "unorthodox-ranged",
+  "field": "clothing",
+  "was": "bare-chested, a short sky-blue riding cape clasped at one shoulder, a woven tasselled belt, tight tan riding trousers with a visible bulge at the crotch, soft riding boots, carved bone arm rings",
+  "now": "a sun-faded coral loin-wrap tied high on the hips over snug shorts with a visible bulge at the crotch, a wide straw sun hat hanging on a cord at his back, white clay stripes on his bare chest and arms, carved bone arm rings, bare feet",
+  "duplicate_of": "human-man/unorthodox-ranged (bare chest, short shoulder cape, tasselled belt, riding trousers)"
+ },
+ {
+  "table": "elf-man",
+  "key": "crossbow",
+  "field": "clothing",
+  "was": "skintight fern-green forest leathers laced at the chest, a bolt quiver strapped to his thigh, fingerless archer's gloves, tight leggings with a visible bulge at the crotch, soft knee boots",
+  "now": "a skintight grey wool knit sentry's suit with a rolled collar, a sleeveless quilted watch vest over it, a knitted watch cap, a bolt quiver strapped to his thigh, a visible bulge at the crotch, soft knee boots",
+  "duplicate_of": "elf-man/bow (skintight forest-green hunter's leathers)"
+ },
+ {
+  "table": "elf-man",
+  "key": "smithing",
+  "field": "clothing",
+  "was": "a heavy leather smith's apron over his bare sweaty chest, steel-studded bracers, a soot-stained ember-orange headband, tight brown leather pants with a visible bulge at the crotch, iron-capped boots",
+  "now": "a short heavy leather spark-cape over one shoulder, his chest bare and sweaty, a riveted leather forge kilt over tight brown leather breeches with a visible bulge at the crotch, steel-studded bracers, a soot-stained ember-orange headband, iron-capped boots",
+  "duplicate_of": "human/catkin/wolfkin/orc/dragonkin smithing, dragonkin-man/cooking (leather apron over a bare chest)"
+ },
+ {
+  "table": "elf-man",
+  "key": "survival",
+  "field": "clothing",
+  "was": "worn fitted moss-olive leathers: a sleeveless jerkin laced loosely open at the chest, a grey fur mantle on his shoulders, a rust scarf, tight leather pants with a visible bulge at the crotch, wrapped boots",
+  "now": "a fitted hooded tunic sewn all over with strips of moss and bark, laced tight to the throat, a rust scarf, tight leather pants with a visible bulge at the crotch, wrapped boots",
+  "duplicate_of": "human-man/survival (grey fur mantle over a laced top)"
+ },
+ {
+  "table": "elf-man",
+  "key": "leadership",
+  "field": "clothing",
+  "was": "a navy officer's coat with gold braid and epaulettes worn open over his bare chest, a crimson sash, a gold-buckled sword belt, fitted navy breeches with a visible bulge at the crotch, tall black riding boots",
+  "now": "a navy naval captain's frock coat with gold-laced cuffs and epaulettes worn open over his bare chest, a gold-laced black bicorne, a crimson sash, a gold-buckled sword belt, fitted navy breeches with a visible bulge at the crotch, tall black boots",
+  "duplicate_of": "orc-man/leadership (officer's coat open over a bare chest)"
+ },
+ {
+  "table": "elf-man",
+  "key": "beast-form",
+  "field": "clothing",
+  "was": "a shaggy brown fur loincloth over snug dark leather shorts with a visible bulge at the crotch, a bone-and-leather shoulder harness across his bare chest, blood-red leather wrist straps, shaggy fur leg wraps from ankle to knee, barefoot",
+  "now": "a tribal war-kilt of hanging leather strips strung with bone beads over snug dark leather shorts with a visible bulge at the crotch, a bone-and-leather shoulder harness across his bare chest, blood-red leather wrist straps, shaggy fur leg wraps from ankle to knee, barefoot",
+  "duplicate_of": "human-man/beast-form (fur loincloth and war paint, same key)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "weapon-and-shield",
+  "field": "both",
+  "was": {
+   "twist": "sworn shield of the company's banner-bearer who steps in front of every arrow meant for him",
+   "clothing": "brass-trimmed full plate: a broad steel breastplate over his huge chest, layered pauldrons, steel gauntlets and greaves, his thick furry upper arms bare between pauldron and gauntlet, an oxblood surcoat skirt, fitted black breeches with a visible bulge at the crotch under brass-trimmed tassets"
+  },
+  "now": {
+   "twist": "shieldman who followed the company home after it saved his village and never left; nobody remembers hiring him",
+   "clothing": "a coat of plates covered in oxblood velvet with brass rivets, worn over a mail shirt cut off at the shoulders to bare his thick furry arms, a steel gorget, steel gauntlets, fitted black breeches with a visible bulge at the crotch, steel greaves, the company banner pole strapped at his back"
+  },
+  "duplicate_of": "orc-man/weapon-and-shield (steps in front of every blow); human-man/weapon-and-shield (polished full plate with a tabard)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "animal-companion",
+  "field": "twist",
+  "was": "bitter beast-pit survivor who trusts only his tiger",
+  "now": "ex-pit trainer who knows what every merc in camp would fetch in the fighting pits, and says so",
+  "duplicate_of": "human-man/survival, elf-man/animal-companion, wolfkin-man/animal-companion (bitter survivor who trusts only his animal)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "draconic",
+  "field": "both",
+  "was": {
+   "twist": "unwilling host who wants the dragon spirit out and keeps losing the argument",
+   "clothing": "bare-chested, a glowing dragon brand burned across his ginger furry chest, a black loincloth over snug leather shorts with a visible bulge at the crotch, iron arm rings, bare paws"
+  },
+  "now": {
+   "twist": "dragon-vessel who has seen the end of the world in the spirit's dreams and now only cares about lunch",
+   "clothing": "bare-chested, a glowing dragon brand burned across his ginger furry chest, loose ash-grey dock-labourer's trousers rolled to the knee and held with a rope belt, a visible bulge at the crotch, iron arm rings, bare paws"
+  },
+  "duplicate_of": "dragonkin-man/draconic (argues with his ancestor spirit); catkin-man/blood-magic (black loincloth over shorts, same table)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "faith",
+  "field": "twist",
+  "was": "ascetic who has written a prayer for every life he has taken on strips round his arms, and is running out of arm",
+  "now": "temple scribe who copies one sutra a day by lamplight and will not speak until it is finished, battle or no battle",
+  "duplicate_of": "wolfkin-man/dual-wield (penance for a killing); elf-man/faith (penitent)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "mining",
+  "field": "both",
+  "was": {
+   "twist": "battering ram of a miner who digs anyone out of a cave-in",
+   "clothing": "a sooty grey undershirt cut off at the ribs, his round furry belly bare below it, ochre work suspenders over the undershirt, slate-blue work trousers tight at the hips with a visible bulge at the crotch, a wide leather belt, heavy black boots"
+  },
+  "now": {
+   "twist": "huge miner who carries the pit ponies up to see the sun every rest day",
+   "clothing": "a short padded leather miner's hood-cape over his head and shoulders, nothing over his furry chest and round belly, a wide leather belt hung with crystal pouches, slate-blue work trousers tight at the hips with a visible bulge at the crotch, heavy black boots"
+  },
+  "duplicate_of": "human-man/mining (never loses a man); human-man/mining, orc-man/mining (suspenders over a bare torso)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "smithing",
+  "field": "both",
+  "was": {
+   "twist": "beaming lunk forging free horseshoes, can't price a sword",
+   "clothing": "a heavy brown leather smith's apron over his furry chest, its open sides showing his spotted furry flanks, tight soot-black leather work trousers with a visible bulge at the crotch, thick leather forge gauntlets, heavy boots"
+  },
+  "now": {
+   "twist": "beaming smith who forges everything a bit heart-shaped by accident and swears it is lucky",
+   "clothing": "a soot-black loin wrap knotted at the hip like a fundoshi, his spotted furry chest and belly bare, a sweat towel round his neck, thick leather forge gauntlets, heavy boots"
+  },
+  "duplicate_of": "elf-man/two-handed-heavy (cannot count his own pay); smiths in every table (leather apron over a bare chest)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "throwing",
+  "field": "both",
+  "was": {
+   "twist": "loud festival knife-juggler who never stops grinning",
+   "clothing": "a short mustard-yellow crop vest open over his furry chest and belly, violet ribbons tied round his furry biceps, a bell on a cord at his neck, fitted brown pants with a visible bulge at the crotch, soft brown boots"
+  },
+  "now": {
+   "twist": "sunny fisherman who spears river fish with thrown knives and narrates every throw out loud",
+   "clothing": "rolled-down brown fisherman's waders held up by mustard braces over his bare furry chest and belly, a violet headscarf, a cord of knives across his hips, bare paws"
+  },
+  "duplicate_of": "elf-man/throwing (trick-thrower for applause); wolfkin-man/unorthodox-melee (festival performer)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "firearm",
+  "field": "both",
+  "was": {
+   "twist": "fires his hand cannon as much for the bang as the hit, and bows to the smoke",
+   "clothing": "a leather powder apron over his bare furry lion chest, a black powder bandolier across it, tight black breeches with a visible bulge at the crotch, cuffed boots"
+  },
+  "now": {
+   "twist": "gunner who gives a full spoken toast to the enemy's mother before every shot",
+   "clothing": "a sleeveless artillery-blue gunner's jacket with brass-buttoned flaps hanging open over his bare furry lion chest, his mane spilling over the collar, a black powder bandolier, tight black breeches with a visible bulge at the crotch, cuffed boots"
+  },
+  "duplicate_of": "wolfkin-man/firearm, dragonkin-man/firearm, dragonkin-man/unorthodox-ranged (loves the bang); leather aprons"
+ },
+ {
+  "table": "catkin-man",
+  "key": "unarmed",
+  "field": "twist",
+  "was": "arena champion who plays the crowd's villain",
+  "now": "fairground strongman who wrestles all comers for a penny and lets the locals win round one",
+  "duplicate_of": "human-man/single-weapon (arena darling)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "dual-wield",
+  "field": "both",
+  "was": {
+   "twist": "rowdy river-pirate who duels for drinks, never pays the tab",
+   "clothing": "a skintight sleeveless teal leather bodysuit hugging his lean chest and thighs, with a visible bulge at the crotch, riveted gunmetal plates on the shoulders and forearms, his furry upper arms bare between them, a red pirate sash knotted at the hip, soft wrapped boots"
+  },
+  "now": {
+   "twist": "pickpocket who duels with sai and lifts your purse during the opening bow",
+   "clothing": "skintight teal leather breeches with a visible bulge at the crotch and a laced sleeveless teal jerkin open to the sternum, a ruddy-orange silk scarf knotted at the throat, stolen rings on his claws, soft wrapped boots"
+  },
+  "duplicate_of": "orc-man/firearm (boisterous corsair); dragonkin-man/throwing (never pays up); elf-man/dual-wield (skintight leather bodysuit, same key)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "roguery",
+  "field": "clothing",
+  "was": "tight sleeveless black thief's leathers laced loosely up the front, open at the collar over the small white patch of chest fur, his furry arms bare, a wine-red scarf worn loose at the neck, fingerless black gloves, tight black leather pants with a visible bulge at the crotch, steel-buckled soft boots",
+  "now": "a skintight black-and-wine striped knit jersey under black leather braces, a flat wool cap between his ears, tight black trousers with a visible bulge at the crotch, brass knuckles, steel-toed boots",
+  "duplicate_of": "human/orc/wolfkin/dragonkin roguery (skintight black thief's leathers with a scarf)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "spirit-nature",
+  "field": "twist",
+  "was": "lazy pride father whose lion spirit does the hunting while he suns himself",
+  "now": "pride father who lets every lost recruit curl up to sleep in his spirit lion's mane",
+  "duplicate_of": "catkin-man/frost-magic, catkin-man/two-handed-graceful, wolfkin-man/nature (lazy nappers)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "two-handed-graceful",
+  "field": "both",
+  "was": {
+   "twist": "settles every duel in one draw, then naps where he stood",
+   "clothing": "a charcoal kimono worn open to the waist over his lean black-furred panther chest, a red obi sash, hakama tied tight at the hips with a visible bulge at the crotch, straw sandals on bare paws"
+  },
+  "now": {
+   "twist": "wandering blade who settles every duel in one draw and never asks the loser's name",
+   "clothing": "a charcoal sleeveless jinbaori war-vest hanging open over his black-furred panther chest, a frayed red scarf, loose black trousers cut at mid-calf with wrapped shins and a visible bulge at the crotch, bare paws"
+  },
+  "duplicate_of": "catkin-man/frost-magic (napper); elf-man/two-handed-graceful, dragonkin-man/two-handed-graceful (silk robe open to the waist with an obi sash)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "unorthodox-melee",
+  "field": "twist",
+  "was": "fights with his grandmother's cast-iron pan and apologises to every dent",
+  "now": "fights with his grandmother's cast-iron pan and cooks the winners breakfast in it",
+  "duplicate_of": "human-man/two-handed-heavy, orc-man/unorthodox-ranged, dragonkin-man/lightning-magic (apologises)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "polearm",
+  "field": "clothing",
+  "was": "jade-lacquered lamellar scale armor with gold-lacquered edges: a lamellar cuirass laced with crimson cord over his broad chest, gold-edged lamellar shoulder guards, his thick furry arms bare to the jade bracers, a split lamellar skirt over fitted dark trousers with a visible bulge at the crotch, gold-lacquered greaves",
+  "now": "white-enamelled cuirassier half-armour: a breastplate and long tassets to mid-thigh, an open burgonet helm between his ears, his thick furry arms bare, a jade sash, fitted dark trousers with a visible bulge at the crotch, steel-capped boots",
+  "duplicate_of": "elf-man/polearm (jade-lacquered lamellar)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "intimidation",
+  "field": "clothing",
+  "was": "a hide cuirass trimmed with dark fur and wrapped in iron chains, a spiked iron pauldron on one shoulder, his thick furry arms bare, iron-studded bracers, a bruise-purple sash, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+  "now": "a knee-length black leather brigandine coat studded with iron rivets, buckled tight over his broad chest, a mail coif pushed back off his ears, studded leather gloves, a bruise-purple sash, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+  "duplicate_of": "elf-man/intimidation, wolfkin-man/weapon-and-shield (chain-wrapped armour with fur)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "natural-weapons",
+  "field": "clothing",
+  "was": "a dark fur loincloth with a visible bulge at the crotch, a single diagonal leather strap with iron rings across his furry chest, iron-studded bracers, fur-wrapped shins, bare paws",
+  "now": "a ragged red cloth breechclout on a rope belt with a visible bulge at the crotch, strings of bone and claw charms across his bare furry chest, iron-studded bracers, fur-wrapped shins, bare paws",
+  "duplicate_of": "wolfkin-man/natural-weapons, dragonkin-man/natural-weapons (fur loincloth)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "lightning-magic",
+  "field": "clothing",
+  "was": "a skintight sleeveless storm-blue battle-mage bodysuit from chest to ankle, hugging his broad chest and thighs, with a visible bulge at the crotch, under a short open storm-blue coat with short sleeves and silver lightning stitching, his furry forearms bare, amber-buckled boots",
+  "now": "a skintight storm-blue wool-and-leather battle suit, tunic and leggings scorched at the cuffs and knees, a short storm-grey shoulder cape pinned with a copper lightning-bolt brooch, copper wire wound round his furry forearms, a visible bulge at the crotch, amber-buckled boots",
+  "duplicate_of": "elf-man/lightning-magic (sleeveless bodysuit under a short open coat)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "single-weapon",
+  "field": "clothing",
+  "was": "a fitted burgundy officer's coat buttoned to the throat with gold epaulettes, cut close over his broad chest, the sleeves ending at the elbow over his seal-brown furry forearms, fitted burgundy breeches with a visible bulge at the crotch, tall black cuffed boots",
+  "now": "a sky-blue musketeer's cassock tabard with a white cross over a buttoned burgundy doublet, a wide-brimmed plumed hat between his ears, a leather baldric, fitted burgundy breeches with a visible bulge at the crotch, tall cuffed boots",
+  "duplicate_of": "elf-man/weapon-and-shield (buttoned officer's coat with gold epaulettes)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "two-handed-heavy",
+  "field": "clothing",
+  "was": "a teal regimental coat with the sleeves torn off, hanging open over his hairy chest, bronze buttons, bronze bracers, a wide brown leather belt, tight brown leather pants with a visible bulge at the crotch, heavy iron-capped boots",
+  "now": "a short teal hussar pelisse trimmed with cream fur slung over one shoulder, a frogged teal dolman unbuttoned to the belly over his hairy chest, bronze bracers, tight brown leather pants with a visible bulge at the crotch, heavy riding boots",
+  "duplicate_of": "human-man/intimidation (regimental coat with the sleeves torn off, hanging open)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "crafting",
+  "field": "clothing",
+  "was": "a sweat-damp sleeveless canvas shirt straining over his chest, a copper-buckled tool harness across his pecs, navy work pants fitted at the hips with a visible bulge at the crotch, a tool belt, scuffed boots",
+  "now": "a sleeveless navy tinker's smock unbuttoned to the belly over his bare chest, its pockets stuffed with gears and springs, brass goggles hanging round his neck, canvas-tan work pants fitted at the hips with a visible bulge at the crotch, a tool belt, scuffed boots",
+  "duplicate_of": "human-man/crafting (canvas work top with a tool harness crossed over the chest)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "alchemy",
+  "field": "clothing",
+  "was": "a snug buckled charcoal leather alchemist's jerkin stretched over his broad chest and round belly, the sleeves rolled over his grey furry forearms, a leather strap harness of glowing vials across his chest, tight charcoal breeches with a visible bulge at the crotch, heavy buckled boots",
+  "now": "a snug buckled charcoal leather alchemist's jerkin stretched over his broad chest and round belly, glowing vials held in leather loops down both rolled sleeves over his grey furry forearms, tight charcoal breeches with a visible bulge at the crotch, heavy buckled boots",
+  "duplicate_of": "human-man/alchemy (leather harness of glowing vials across the chest)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "tailoring",
+  "field": "clothing",
+  "was": "a lavender corset vest laced tight over a high-collared fitted plum silk shirt, the silk sleeves pushed up over his lilac-grey furry forearms, a tape measure worn like a sash, fitted plum trousers with a visible bulge at the crotch, pointed silver-buckled shoes",
+  "now": "a black corset vest laced tight over a high-collared fitted plum silk shirt, the silk sleeves pushed up over his lilac-grey furry forearms, a tape measure worn like a sash, fitted plum trousers with a visible bulge at the crotch, pointed silver-buckled shoes",
+  "duplicate_of": "wolfkin-man/tailoring (lavender vest)"
+ },
+ {
+  "table": "catkin-man",
+  "key": "holy",
+  "field": "clothing",
+  "was": "loose white sun-priest robes with gold sun embroidery at the hem and collar, wide sleeves falling back from his thick furry forearms, a saffron-orange sash under his round belly, a gold-trimmed saffron-orange stole, sandals",
+  "now": "a hooded grey wool hospitaller's robe with a white cross on the breast, the hood down behind his ears, wide sleeves falling back from his thick furry forearms, a saffron-orange sash under his round belly, a satchel of bandages, sandals",
+  "duplicate_of": "human-man/holy, orc-man/holy (white-and-gold priest garments)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "leadership",
+  "field": "twist",
+  "was": "veteran captain who keeps a tally of every merc he has lost and reads it aloud each new moon",
+  "now": "captain who has never once raised his voice; the company goes silent when he lowers it",
+  "duplicate_of": "elf-man/intimidation (silent tally); elf-man/leadership, dragonkin-man/leadership (captain who mourns his dead)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "bow",
+  "field": "twist",
+  "was": "poacher-born ranger who bills the company for every arrow, then never misses for them",
+  "now": "longbowman who assumes every contract is a trap, and has been right four times",
+  "duplicate_of": "human-man/bow (ex-poacher); elf-man/dual-wield, orc-man/blood-magic (bills the company)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "survival",
+  "field": "twist",
+  "was": "loner scout who sold out his last company and keeps waiting for this one to find out",
+  "now": "scout who maps a way out of every camp before he unpacks, and shows nobody",
+  "duplicate_of": "human-man/dual-wield, dragonkin-man/roguery (sold out the party)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "single-weapon",
+  "field": "both",
+  "was": {
+   "twist": "dashing cavalier still serving the lord who disowned him",
+   "clothing": "a short royal-blue cavalry jacket worn open over his furry chest, silver braid on the shoulders and cuffs, a white sash across the chest, tight white riding breeches with a visible bulge at the crotch, tall polished black riding boots, a short blue cape"
+  },
+  "now": {
+   "twist": "dashing cavalier sworn to the company cook, who once saved his life with a ladle, and he announces her like royalty",
+   "clothing": "a short royal-blue velvet cape over one shoulder, fastened by a silver chain across his bare furry chest, a wide silver-buckled baldric, tight white riding breeches with a visible bulge at the crotch, tall bucket-top boots"
+  },
+  "duplicate_of": "human-man/weapon-and-shield (still loyal to the king who exiled him); dragonkin-man/weapon-and-shield (cavalry jacket)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "two-handed-graceful",
+  "field": "both",
+  "was": {
+   "twist": "disowned heir who fights with his grandfather's zweihander and his grandmother's manners",
+   "clothing": "a fitted silver-grey brocade doublet buttoned high and close over his slim silver-furred chest, a white lace collar, a black velvet half-cape, tight black hose with a visible bulge at the crotch, tall polished boots"
+  },
+  "now": {
+   "twist": "hostage-guest from a foreign court who fights for the company out of boredom and never takes off his gloves",
+   "clothing": "a fitted midnight-blue brocade kaftan buttoned at the side up to a high collar, tight at the waist, white kid gloves, tight black hose with a visible bulge at the crotch, tall polished boots"
+  },
+  "duplicate_of": "human-man/draconic, dragonkin-man/polearm (disinherited heirs); dragonkin-man/unorthodox-magic (silver brocade doublet)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "throwing",
+  "field": "twist",
+  "was": "heel showman who goads the tavern into betting against him",
+  "now": "axe-thrower who hires the local drummers before every fight so he can walk in to a drumroll",
+  "duplicate_of": "catkin-man/unarmed (plays the crowd's villain); orc-man/crossbow, elf-man/negotiation (betting)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "artistry",
+  "field": "both",
+  "was": {
+   "twist": "bard who sells the same love ballad in every town, swapping in the local beauty's name",
+   "clothing": "a black bolero jacket covered in gold sequins worn open over his furry chest, a hot-pink silk sash, skintight black pants with a visible bulge at the crotch, heeled black boots"
+  },
+  "now": {
+   "twist": "sword-dancer who performs the company's victory dance in every tavern and invents a victory if there was none",
+   "clothing": "a short gold coin-fringe mantle across his shoulders and bare furry chest, loose white silk dancer's trousers gathered at the ankle with a visible bulge at the crotch, a hot-pink silk sash, gold ankle bells, bare paws"
+  },
+  "duplicate_of": "elf-man/artistry (sells the same love ballad in every town); orc-man/artistry (open bolero)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "frost-magic",
+  "field": "twist",
+  "was": "prickly frost mage who scowls at thanks and leaves warm spiced milk by your tent",
+  "now": "frost mage who swears he froze the water barrels to annoy everyone, so they would have ice in summer",
+  "duplicate_of": "human-man/frost-magic (tsundere frost mage, secret kindness); wolfkin-man/smithing, dragonkin-man/athletics (bristles when thanked)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "lightning-magic",
+  "field": "both",
+  "was": {
+   "twist": "sadistic storm-tyrant who fries the rookies to toughen them, his only way to care",
+   "clothing": "gunmetal spiked pauldrons joined by chains across his furry chest, a black high-collared half-cape lined in electric yellow, a gunmetal war belt, tight black leather pants with a visible bulge at the crotch, armored gunmetal boots"
+  },
+  "now": {
+   "twist": "storm tyrant who charges villages for not being struck, and strikes the ones that pay late",
+   "clothing": "a long black loin-drape hanging to the knees front and back from a gunmetal belt over tight shorts with a visible bulge at the crotch, iron chains wound round both forearms like coils, lightning-yellow streaks painted through his chest fur, gunmetal greaves"
+  },
+  "duplicate_of": "human-man/dark-magic (affection as cruelty); dragonkin-man/two-handed-heavy (kills recruits, keeps survivors)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "elemental-magic",
+  "field": "both",
+  "was": {
+   "twist": "burnt-out war mage who throws whichever element is closest to hand",
+   "clothing": "a skintight charcoal battle-mage bodysuit traced with four-colour rune lines over his furry chest and arms, a long open grey coat, tight leggings with a visible bulge at the crotch, wrapped boots"
+  },
+  "now": {
+   "twist": "veteran war mage who reads the casualty lists before the battle plans and stopped being surprised years ago",
+   "clothing": "skintight sleeveless ash-charcoal leathers scorched in four colours, a battered steel half-gorget, wrapped furry forearms, tight leggings with a visible bulge at the crotch, wrapped boots"
+  },
+  "duplicate_of": "wolfkin-man/roguery (burnt-out); catkin-man/lightning-magic, elf-man/lightning-magic (bodysuit under an open coat)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "polearm",
+  "field": "twist",
+  "was": "coin-first halberdier who flies the torn banner of whoever paid him last",
+  "now": "halberdier who collects a toll at every bridge the company crosses, from the company",
+  "duplicate_of": "human-man/firearm (sells to whoever pays first)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "nature",
+  "field": "twist",
+  "was": "laid-back druid daddy who swears every nap is a forest rite",
+  "now": "druid daddy who brews herbal tea for every hangover in camp and lectures you while you drink it",
+  "duplicate_of": "catkin-man/frost-magic, catkin-man/spirit-nature (lazy nappers)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "smithing",
+  "field": "clothing",
+  "was": "a short heavy brown leather bib apron over his furry chest and belly, ending at the hips, soot-black work trousers tight at the hips with a visible bulge at the crotch, an ember-orange cloth tied around his brow, thick leather gloves tucked in the apron, heavy boots",
+  "now": "a linen shirt with the sleeves burned away, hanging in scorched tatters off his furry chest and belly, soot-black work trousers tight at the hips with a visible bulge at the crotch, an ember-orange cloth tied round his brow, thick leather gloves, heavy boots",
+  "duplicate_of": "smiths in every table (leather apron over a bare chest)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "blood-magic",
+  "field": "clothing",
+  "was": "a black leather harness over his bare furry chest daubed with red sigils, a crimson loincloth over tight black shorts with a visible bulge at the crotch, bone arm cuffs, bare paws",
+  "now": "bare-chested under a wolf-skull cowl and a ragged short crimson cape, red sigils daubed on his chest fur, a black hide wrap at the hips over snug shorts with a visible bulge at the crotch, bone arm cuffs, bare paws",
+  "duplicate_of": "catkin-man/blood-magic (crimson harness and loincloth over shorts)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "draconic",
+  "field": "clothing",
+  "was": "a black dragon-scale lamellar cuirass over his broad furry chest, a single red-lacquered pauldron, scale tassets over tight leather breeches with a visible bulge at the crotch, iron greaves",
+  "now": "a sleeveless black boiled-leather cuirass embossed with a coiled dragon, his furry arms bare, a red leather war-skirt, tight leather breeches with a visible bulge at the crotch, iron greaves",
+  "duplicate_of": "wolfkin-man/dual-wield (black lacquered lamellar with red)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "faith",
+  "field": "clothing",
+  "was": "a heavy mail hauberk over his huge furry chest, a white surcoat, steel pauldrons with lit candles fixed on them, a rope belt, steel greaves",
+  "now": "bright fluted gothic plate with lit candles fixed on the pauldrons, a short black tabard with a red flame, a rope belt, tight black hose with a visible bulge at the crotch, steel sabatons",
+  "duplicate_of": "human-man/faith (mail hauberk under a pilgrim surcoat, rope belt)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "unorthodox-spirit",
+  "field": "clothing",
+  "was": "a long plain russet robe closed over his broad furry chest and belly, a bead sash, fur-lined boots",
+  "now": "a long hooded coat of patchwork dyed wools, closed and belted over his broad furry chest and belly, hung with tiny carved masks, fur-lined boots",
+  "duplicate_of": "catkin-man/unorthodox-spirit (long plain travelling robe)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "weapon-and-shield",
+  "field": "clothing",
+  "was": "a sleeveless shirt of riveted mail pulled tight over his huge chest and wrapped with crossed iron chains, a brown wolf pelt over his shoulders, iron bracers, a thick war belt with an oxblood flap, tight dark leather pants with a visible bulge at the crotch, fur-wrapped boots",
+  "now": "a short-sleeved riveted mail byrnie belted over his barrel chest, a brown wolf pelt over his shoulders, a nasal helm between his ears, iron bracers, tight dark leather pants with a visible bulge at the crotch, wrapped leg-wraps and boots",
+  "duplicate_of": "elf-man/intimidation, catkin-man/intimidation (chain-wrapped armour with fur)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "fae",
+  "field": "clothing",
+  "was": "a long silver-embroidered black coat hanging open over his bare furry chest, a circlet of antlers and briars between his ears, tight dark leggings with a visible bulge at the crotch, tall boots",
+  "now": "a sleeveless black hunting doublet unlaced to the navel over his furry chest, silver briar embroidery, a circlet of antlers and briars between his ears, a silver horn on a baldric, tight dark leggings with a visible bulge at the crotch, tall boots",
+  "duplicate_of": "catkin-man/dark-magic (long black coat open over a bare chest)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "mining",
+  "field": "clothing",
+  "was": "the miners' guild uniform: a brick-red work smock with the guild's pick badge, short-sleeved to bare his thick furry arms, slate-blue overalls over it snug at the hips with a visible bulge at the crotch, a brown leather miner's helmet with a candle holder, a tool belt, heavy boots",
+  "now": "the miners' guild uniform: a brick-red quilted jacket buttoned to the throat with short sleeves baring his thick furry forearms, the guild's pick badge, a slate-blue leather knee-apron, a brown leather miner's helmet with a candle holder, snug trousers with a visible bulge at the crotch, heavy boots",
+  "duplicate_of": "human-man/mining (work overalls)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "negotiation",
+  "field": "clothing",
+  "was": "a tailored emerald waistcoat buttoned over his furry chest with a plunging neckline, a gold watch chain, a cream half-cape over one shoulder, tight cream trousers with a visible bulge at the crotch, polished brown boots",
+  "now": "a fitted tan suede horse-dealer's jacket with fringed yoke and sleeves, buttoned over his furry chest, a gold watch chain, tight cream trousers with a visible bulge at the crotch, polished brown boots",
+  "duplicate_of": "elf-man/tailoring (emerald waistcoat)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "unarmed",
+  "field": "clothing",
+  "was": "an open sleeveless black leather vest over his furry chest, an orange sash knotted at the hip, loose black fighter's trousers belted low with a visible bulge at the crotch, feet wrapped in white tape",
+  "now": "bare-chested, a black leather pit-fighter's neck collar and one studded black shoulder guard, an orange sash knotted at the hip, loose black fighter's trousers belted low with a visible bulge at the crotch, feet wrapped in white tape",
+  "duplicate_of": "human-man/unorthodox-magic, dragonkin-man/intimidation (open black leather vest)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "two-handed-heavy",
+  "field": "clothing",
+  "was": "a battle harness of red leather straps across his furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots",
+  "now": "a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots",
+  "duplicate_of": "catkin-man/blood-magic (red leather harness over a bare furry chest)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "natural-weapons",
+  "field": "clothing",
+  "was": "a short grey wolf-fur loincloth over snug rawhide shorts with a visible bulge at the crotch, a bone-bead belt, rawhide wraps on his forearms and shins, nothing on his furry chest and arms, barefoot",
+  "now": "a short kilt of grey wolf tails hanging from a bone-bead belt over snug rawhide shorts with a visible bulge at the crotch, woad-blue stripes painted on his furry chest, rawhide wraps on his forearms and shins, barefoot",
+  "duplicate_of": "dragonkin-man/natural-weapons, catkin-man/natural-weapons (fur loincloth)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "fire-magic",
+  "field": "clothing",
+  "was": "skintight sleeveless crimson leathers embroidered with black flame patterns, painted on over his big chest and trim waist, a brass chest plate over his pecs, his furry arms bare, a short charcoal cape, tight crimson leather pants with a visible bulge at the crotch, black boots with brass shin plates",
+  "now": "a skintight long-sleeved crimson duelling suit with a high stand collar and brass buttons down one side, a black flame pattern climbing from the cuffs, a short charcoal cape, tight crimson leather pants with a visible bulge at the crotch, black boots with brass shin plates",
+  "duplicate_of": "wolfkin-man/roguery, wolfkin-man/dark-magic, wolfkin-man/animal-handling (sleeveless skintight leathers painted on, furry arms bare)"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "cooking",
+  "field": "clothing",
+  "was": "a heavy black leather butcher's apron over his bare furry chest and belly, a soot-grey neckerchief, tight charcoal trousers with a visible bulge at the crotch, heavy boots",
+  "now": "a tight charcoal sleeveless undershirt cut off above his round furry belly, a soot-grey neckerchief, a cleaver tucked in a wide hickory-brown belt, tight charcoal trousers with a visible bulge at the crotch, heavy boots",
+  "duplicate_of": "human-man/smithing (leather apron over a bare chest)"
+ },
+ {
+  "table": "orc-man",
+  "key": "unarmed",
+  "field": "both",
+  "was": {
+   "twist": "silent-vow monk who answers every insult with one bow, one punch",
+   "clothing": "shirtless, a long crimson sash tied at the waist with its ends hanging, snug tan fighting trousers with a visible bulge at the crotch, the shins bound in white wraps, barefoot"
+  },
+  "now": {
+   "twist": "pilgrim fighter walking every road on the continent barefoot, who fights whoever blocks the road",
+   "clothing": "a short dusty-white hip wrap tied with rope over snug shorts with a visible bulge at the crotch, a rolled bedroll strapped across his bare chest, a pilgrim's gourd at his hip, a prayer cord round one wrist, white wraps on his fists, bare calloused feet"
+  },
+  "duplicate_of": "dragonkin-man/single-weapon (vow of silence); human-man/unarmed (monk); human/elf unarmed (sash, white wraps, barefoot)"
+ },
+ {
+  "table": "orc-man",
+  "key": "cooking",
+  "field": "both",
+  "was": {
+   "twist": "gruff camp dad who overfeeds the crew",
+   "clothing": "a fitted white double-breasted chef's coat buttoned tight over his broad chest and round belly, the sleeves rolled over hairy forearms, a tomato-red bandana tied on his head, a butter-yellow apron tied low, snug dark trousers with a visible bulge at the crotch, heavy boots"
+  },
+  "now": {
+   "twist": "quartermaster-cook who keeps a notebook of every merc's favourite dish and serves it on their name day",
+   "clothing": "a tight tomato-red kitchen livery tunic of a noble house with gold piping and short sleeves, buttoned over his broad chest and round belly, a butter-yellow apron tied low, a soft red cap, snug dark trousers with a visible bulge at the crotch, heavy boots"
+  },
+  "duplicate_of": "catkin-man/cooking (scary cook who sneaks recruits extra food); white double-breasted chef's coats"
+ },
+ {
+  "table": "orc-man",
+  "key": "smithing",
+  "field": "both",
+  "was": {
+   "twist": "proud master smith, stubborn about his steel",
+   "clothing": "shirtless, a heavy leather-brown smith's apron hanging from his waist, black leather gauntlets, tight black work trousers with a visible bulge at the crotch, heavy boots"
+  },
+  "now": {
+   "twist": "weaponsmith who will not sell a blade until he has watched the buyer fight",
+   "clothing": "bare-chested, low-slung slate-grey work trousers held with a rope belt and a visible bulge at the crotch, a bronze torc, a thick leather guard on his hammer arm, heavy boots"
+  },
+  "duplicate_of": "wolfkin-man/crafting (perfectionist who smashes flawed work); smiths' aprons"
+ },
+ {
+  "table": "orc-man",
+  "key": "holy",
+  "field": "twist",
+  "was": "humble zealot who prays before every fight",
+  "now": "high priest who blesses the company's weapons by holding each one in sacred flame with his bare hands",
+  "duplicate_of": "orc-man/faith (never misses a dawn prayer)"
+ },
+ {
+  "table": "orc-man",
+  "key": "nature",
+  "field": "twist",
+  "was": "carefree gardener who loves every flower",
+  "now": "gardener who believes the war will end if he plants enough roses on the battlefields",
+  "duplicate_of": "human-man/nature (sweet hermit); generic flower lover"
+ },
+ {
+  "table": "orc-man",
+  "key": "spirit-nature",
+  "field": "twist",
+  "was": "charges into battle beside a great spirit stag only he can see, and argues with it",
+  "now": "charges into battle beside a great spirit stag only he can see, and races it to the enemy line",
+  "duplicate_of": "dragonkin-man/draconic, catkin-man/draconic (argue with their spirit)"
+ },
+ {
+  "table": "orc-man",
+  "key": "unorthodox-ranged",
+  "field": "twist",
+  "was": "gentle beekeeper whose hurled hives do the fighting while he apologises",
+  "now": "gentle beekeeper who hurls his hives at bullies and sings to the bees afterwards to calm them",
+  "duplicate_of": "human-man/two-handed-heavy, catkin-man/unorthodox-melee (apologises)"
+ },
+ {
+  "table": "orc-man",
+  "key": "dual-wield",
+  "field": "twist",
+  "was": "cocky axe brawler who starts tavern fights",
+  "now": "deserter axe-man with a price on his head, who signs every wanted poster he finds",
+  "duplicate_of": "wolfkin-man/unarmed, elf-man/lightning-magic (starts tavern brawls)"
+ },
+ {
+  "table": "orc-man",
+  "key": "lightning-magic",
+  "field": "both",
+  "was": {
+   "twist": "hotheaded storm brawler who roars at the sky",
+   "clothing": "a black leather harness with steel-blue fittings crossing his bare chest, a short black storm cloak lined in electric yellow, steel-blue arm guards, tight black leather pants with a visible bulge at the crotch, steel-capped boots"
+  },
+  "now": {
+   "twist": "storm-caller sworn to avenge his burned village, who shouts the warlord's name with every bolt",
+   "clothing": "bare-chested, branching lightning scars across his chest and arms, a steel-blue war-kilt of layered leather over snug shorts with a visible bulge at the crotch, a single steel-blue arm guard, a black storm cloak lined in electric yellow thrown back, steel-capped boots"
+  },
+  "duplicate_of": "elf-man/lightning-magic (storm brawler); black leather harnesses"
+ },
+ {
+  "table": "orc-man",
+  "key": "fire-magic",
+  "field": "twist",
+  "was": "festive genki drinker who parties with flame",
+  "now": "jolly fire-mage who lights the cook fires, the forge and the lamps every morning, whistling, and calls it the best job in the world",
+  "duplicate_of": "human-man/lightning-magic (festive drinker)"
+ },
+ {
+  "table": "orc-man",
+  "key": "two-handed-heavy",
+  "field": "twist",
+  "was": "boisterous warlord with a romantic heart",
+  "now": "clan champion who wrestles a bear every spring to keep his title, and has lost exactly once",
+  "duplicate_of": "wolfkin-man/intimidation (raider warlord, secretly romantic)"
+ },
+ {
+  "table": "orc-man",
+  "key": "artistry",
+  "field": "twist",
+  "was": "vain flamboyant bard who lives for applause",
+  "now": "flamboyant bard who only sings songs he wrote about himself",
+  "duplicate_of": "human-man/single-weapon, elf-man/throwing (lives for applause)"
+ },
+ {
+  "table": "orc-man",
+  "key": "leadership",
+  "field": "twist",
+  "was": "war chief who toasts every survivor by name before he toasts the win",
+  "now": "war chief who hands out his own trophies to whoever fought best, and is running out of trophies",
+  "duplicate_of": "human-man/leadership (jovial veteran who pays the wounded); human-man/leadership (jovial veteran who pays the wounded); orc-man/artistry (writes songs)"
+ },
+ {
+  "table": "orc-man",
+  "key": "athletics",
+  "field": "clothing",
+  "was": "a sleeveless orange work vest open over his cut abs and pecs, tight bark-brown work trousers with a visible bulge at the crotch, a leather tool belt, leather wrist wraps, heavy work boots",
+  "now": "a sleeveless orange undershirt cut in a deep scoop to the sternum and stretched tight over his pecs, tight bark-brown work trousers with a visible bulge at the crotch, a leather tool belt, leather wrist wraps, heavy work boots",
+  "duplicate_of": "human/elf/dragonkin athletics (open sleeveless work vest over abs)"
+ },
+ {
+  "table": "orc-man",
+  "key": "crafting",
+  "field": "clothing",
+  "was": "a sleeveless canvas-tan work shirt open over his chest, a leather-brown tool apron slung low at the hips, snug canvas-tan trousers with a visible bulge at the crotch, copper wrist cuffs, copper-riveted boots",
+  "now": "a canvas-tan work shirt with one sleeve and shoulder torn away, baring half his chest, a leather-brown tool apron slung low at the hips, snug canvas-tan trousers with a visible bulge at the crotch, copper wrist cuffs, copper-riveted boots",
+  "duplicate_of": "orc-man/athletics, human-man/athletics (sleeveless work shirt open over the chest)"
+ },
+ {
+  "table": "orc-man",
+  "key": "single-weapon",
+  "field": "both",
+  "was": {
+   "twist": "exiled chieftain's son who duels only nobles",
+   "clothing": "a fitted charcoal doublet buttoned high to the throat and tight across his broad chest and narrow waist, gold buttons, a wine-red silk cravat, a short wine-lined charcoal shoulder cape, white gloves, slim charcoal trousers with a visible bulge at the crotch, polished black knee boots"
+  },
+  "now": {
+   "twist": "chieftain's heir sent south to learn manners, who learned them better than the southerners and despises them for it",
+   "clothing": "a fitted charcoal leather jerkin pinked all over in a punched pattern, buttoned to the throat, a stiff white ruff, a wine-red silk sash, white gloves, slim charcoal hose with a visible bulge at the crotch, polished shoes with gold buckles"
+  },
+  "duplicate_of": "elf-man/weapon-and-shield (won't fight anyone below a baron); elf-man/single-weapon (high-collared jacket with a short shoulder cape)"
+ },
+ {
+  "table": "orc-man",
+  "key": "two-handed-graceful",
+  "field": "both",
+  "was": {
+   "twist": "bows to every opponent and finishes the bow after they fall",
+   "clothing": "fitted lacquered teal lamellar over a black silk under-robe, flared shoulder plates, a white sash, fitted black hakama with a visible bulge at the crotch, armoured shin guards"
+  },
+  "now": {
+   "twist": "glaive master who pays his opponent's physician, win or lose",
+   "clothing": "a sleeveless coat of fine riveted mail to the knee, split for movement, over a black silk under-robe, a white silk waist sash, steel arm guards, fitted black hakama with a visible bulge at the crotch, armoured shin guards"
+  },
+  "duplicate_of": "catkin-man/single-weapon (terrifying when his honour is touched); wolfkin-man/dual-wield (lamellar over a kimono)"
+ },
+ {
+  "table": "orc-man",
+  "key": "blood-magic",
+  "field": "both",
+  "was": {
+   "twist": "pays for every spell in his own blood and bills the company for the bandages",
+   "clothing": "skintight oxblood leathers laced up the chest over his huge build, a red cord harness hung with vials, skintight leggings with a visible bulge at the crotch, bandaged forearms, black boots"
+  },
+  "now": {
+   "twist": "blood-mage who bleeds to save the company every fight, sure none of them would do the same for him",
+   "clothing": "his torso and arms bound skintight in layers of red-stained linen bandage wraps like a second skin, skintight black leggings with a visible bulge at the crotch, a short dark hooded capelet, black boots"
+  },
+  "duplicate_of": "elf-man/dual-wield (bills the company); human-man/blood-magic (skintight oxblood leathers laced at the chest)"
+ },
+ {
+  "table": "orc-man",
+  "key": "survival",
+  "field": "both",
+  "was": {
+   "twist": "coin-first tracker who hunts anyone for pay",
+   "clothing": "a grey wolf-pelt cloak over his bare scarred chest, rawhide straps crossing his torso, a faded-green waist wrap, snug rawhide leggings with a visible bulge at the crotch, fur-wrapped boots"
+  },
+  "now": {
+   "twist": "bounty tracker who brings his quarry in alive only because dead ones pay half",
+   "clothing": "a short faded-green hooded mantle over his shoulders, his scarred chest bare, a rawhide bandolier hung with iron manacles, snug rawhide leggings with a visible bulge at the crotch, fur-wrapped boots"
+  },
+  "duplicate_of": "generic coin-first hunter; catkin-man/survival (wolf-pelt cloak)"
+ },
+ {
+  "table": "orc-man",
+  "key": "doctor",
+  "field": "both",
+  "was": {
+   "twist": "reckless genius who tries an untested cure on every wound, grins when it works",
+   "clothing": "a buttoned dark linen barber-surgeon's smock hanging straight to the hips, the sleeves rolled over thick forearms, a teal sash at the waist, dark breeches with a visible bulge at the crotch, black boots"
+  },
+  "now": {
+   "twist": "barber-surgeon who invented a dozen instruments and named every one after himself",
+   "clothing": "the barber-surgeons' guild uniform: a red-and-white striped sleeveless tabard over a dark linen shirt with the sleeves rolled over thick forearms, a teal sash, dark breeches with a visible bulge at the crotch, black boots"
+  },
+  "duplicate_of": "human-man/alchemy (tests every brew on himself)"
+ },
+ {
+  "table": "orc-man",
+  "key": "lore",
+  "field": "both",
+  "was": {
+   "twist": "grumpy pedant who corrects war stories, then writes them down",
+   "clothing": "a closed high-collared thigh-length dusty-blue scholar's robe belted at the waist over his broad chest, its skirt slit at the sides over snug brown trousers with a visible bulge at the crotch, the sleeves rolled to the elbow over thick forearms, a brown leather satchel strap across his chest, worn leather boots"
+  },
+  "now": {
+   "twist": "clan memory-keeper who can recite every orc lineage back forty generations, and will, at length",
+   "clothing": "a long closed felt-and-hide elder's coat embroidered with lineage knots, belted at the waist, a beaded headband, felt boots"
+  },
+  "duplicate_of": "catkin-man/lore (corrects the contract's spelling); elf-man/lore (heckles war songs); scholar robes"
+ },
+ {
+  "table": "orc-man",
+  "key": "tailoring",
+  "field": "both",
+  "was": {
+   "twist": "sews contraband into every hem and charges extra for the pockets nobody finds",
+   "clothing": "a tailored plum waistcoat buttoned tight across his broad chest and narrow waist, a fitted mustard silk shirt with the sleeves gartered above the elbow over thick arms, pins stuck neatly along the waistcoat lapel, slim plum trousers with a visible bulge at the crotch, polished black shoes"
+  },
+  "now": {
+   "twist": "tailor who measures every noble client for a coat, and their house for a burglary",
+   "clothing": "a fitted mustard silk jacket with a high mandarin collar and frog closures down the front, buttoned over his broad chest and narrow waist, a plum sash, pins stuck neatly along the collar, slim plum trousers with a visible bulge at the crotch, polished black shoes"
+  },
+  "duplicate_of": "orc-man/roguery (smuggler)"
+ },
+ {
+  "table": "orc-man",
+  "key": "fae",
+  "field": "clothing",
+  "was": "a white linen shirt open to the belt over his green chest, a fae flower wreath on his head, tight green breeches with a visible bulge at the crotch, a silver ribbon favour tied on his bicep, soft boots",
+  "now": "fae vines and flowers twined round his bare green chest and arms like a living shirt, a fae flower wreath on his head, tight green breeches with a visible bulge at the crotch, a silver ribbon favour tied on his bicep, soft boots",
+  "duplicate_of": "elf-man/blood-magic, human-man/single-weapon (white shirt open to the belt); wolfkin-man/fae (sleeveless doublet unlaced over the chest, same key)"
+ },
+ {
+  "table": "orc-man",
+  "key": "draconic",
+  "field": "clothing",
+  "was": "an open gold-trimmed black coat over his bare green chest, a crown of curved dragon horns, tight black leather breeches with a visible bulge at the crotch, gold-banded boots",
+  "now": "a sleeveless high-collared gold-scaled dragon-hide jerkin worn open over his bare green chest, a crown of curved dragon horns, gold armbands, tight black leather breeches with a visible bulge at the crotch, gold-banded boots",
+  "duplicate_of": "human-man/fire-magic, catkin-man/dark-magic (black-and-gold coat open over a bare chest); human-man/draconic (crimson mantle open over a bare chest, same key)"
+ },
+ {
+  "table": "orc-man",
+  "key": "bow",
+  "field": "clothing",
+  "was": "a sleeveless reed-olive hooded jerkin laced loosely open over his chest, a tan suede bracer and shoulder guard, a quiver strap across his chest, fitted tan suede leggings with a visible bulge at the crotch, soft knee-high boots",
+  "now": "a fitted reed-olive wool hunting coat buttoned to the collar with a short shoulder cape, a white feather in the cap, a tan suede bracer, fitted tan suede leggings with a visible bulge at the crotch, soft knee-high boots",
+  "duplicate_of": "human-man/bow (sleeveless hooded jerkin laced loosely open, bracer, soft knee boots)"
+ },
+ {
+  "table": "orc-man",
+  "key": "weapon-and-shield",
+  "field": "clothing",
+  "was": "a closed bronze scale hauberk ending at the hips fitted snug over his broad chest and round belly, a cream sash knotted at the waist, bronze bracers on his hairy forearms, bronze greaves, fitted forest-green leather breeches with a visible bulge at the crotch, forest-green boots",
+  "now": "banded iron splint armour over a quilted forest-green gambeson, bronze shoulder bosses, bronze bracers on his hairy forearms, bronze greaves, fitted forest-green leather breeches with a visible bulge at the crotch, forest-green boots",
+  "duplicate_of": "elf-man/holy (bronze scale hauberk)"
+ },
+ {
+  "table": "orc-man",
+  "key": "beast-form",
+  "field": "clothing",
+  "was": "bare-chested, swirling blue woad war paint across his chest and arms, bone-plate wraps on his forearms, a short hide loincloth over snug hide shorts with a visible bulge at the crotch, wrapped shins, hide boots",
+  "now": "his trousers already shredded to ragged shorts by the change with a visible bulge at the crotch, a wide studded gladiator belt, one bronze arm guard, swirling blue woad war paint on his bare chest, barefoot",
+  "duplicate_of": "human-man/beast-form, elf-man/beast-form (fur loincloth and war paint); orc-man/spirit-nature (hide loincloth)"
+ },
+ {
+  "table": "orc-man",
+  "key": "intimidation",
+  "field": "clothing",
+  "was": "a buttoned black uniform jacket fitted tight over his massive chest, a black peaked cap, huge spiked iron gauntlets, a blood-red sash, tight black leather pants with a visible bulge at the crotch, iron-capped boots",
+  "now": "a sleeveless black provost's buff coat buttoned to the throat over his massive chest, a blood-red armband, an iron gorget, spiked iron knuckle gauntlets, tight black leather pants with a visible bulge at the crotch, iron-capped boots",
+  "duplicate_of": "human-man/crossbow, wolfkin-man/leadership (buttoned uniform, peaked cap, huge gauntlets)"
+ },
+ {
+  "table": "orc-man",
+  "key": "unorthodox-spirit",
+  "field": "clothing",
+  "was": "a tight rust-red shirt laced at the throat and straining over his broad chest and arms, a leather jug sling, tight black breeches with a visible bulge at the crotch, heavy boots",
+  "now": "a fitted rust-red leather jerkin buckled up the front over his broad chest, short sleeves, a leather jug sling crossed over it, tight black breeches with a visible bulge at the crotch, heavy boots",
+  "duplicate_of": "wolfkin-man/unorthodox-melee (tight laced shirt straining over the chest)"
+ },
+ {
+  "table": "orc-man",
+  "key": "dark-magic",
+  "field": "clothing",
+  "was": "a skintight high-collared black silk tunic clinging to his broad chest and narrow waist, skintight black leggings with a visible bulge at the crotch, a long patched charcoal greatcoat worn open over them, strings of bone hex charms on his belt, fingerless black gloves, scuffed black boots",
+  "now": "a skintight tunic and leggings stitched from mismatched dark leather patches, a ragged hooded capelet hung with bone hex charms, fingerless black gloves, a visible bulge at the crotch, scuffed black boots",
+  "duplicate_of": "wolfkin-man/dark-magic (skintight black under a long open coat)"
+ },
+ {
+  "table": "orc-man",
+  "key": "roguery",
+  "field": "clothing",
+  "was": "skintight charcoal-blue thief's leathers fitted to his big pecs and narrow waist, the hood pushed back off his head, a dusty-green scarf hanging loose around his neck, a brass-buckled belt of pouches, skintight charcoal-blue leather pants with a visible bulge at the crotch, soft dusty-green boots, his face uncovered",
+  "now": "a skintight black oiled sealskin suit for night swims, a dusty-green scarf, a brass-buckled waterproof pouch belt, a visible bulge at the crotch, soft dusty-green boots, his face uncovered",
+  "duplicate_of": "human/catkin/wolfkin/dragonkin roguery (skintight black thief's leathers with a scarf)"
+ },
+ {
+  "table": "orc-man",
+  "key": "firearm",
+  "field": "clothing",
+  "was": "bare-chested, a red headscarf, a wide red sash stuffed with pistols, tight white breeches with a visible bulge at the crotch, cuffed sea boots",
+  "now": "bare-chested under a crossed leather pistol harness holding three brace of pistols, loose white sailor's pantaloons cut off ragged at the knee with a visible bulge at the crotch, a red headscarf, gold hoop earrings, barefoot",
+  "duplicate_of": "human-man/firearm (shirtless with a red sash and bandolier, same key)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "leadership",
+  "field": "both",
+  "was": {
+   "twist": "scarred captain who leads every charge, digs every grave himself",
+   "clothing": "a fitted charcoal officer's coat buttoned tight over his huge chest with brass buttons, the sleeves pushed to the elbow over his scarred scaled forearms, a black leather baldric, tight grey breeches with a visible bulge at the crotch, tall black boots"
+  },
+  "now": {
+   "twist": "siege commander who sits through every assault on a camp stool eating an apple, and has never lost a wall",
+   "clothing": "a fitted charcoal artillery officer's coat with red facings and turned-back skirts, buttoned over his huge chest, a black tricorne between his horns, a spyglass on a baldric, buff breeches with a visible bulge at the crotch, black gaiters"
+  },
+  "duplicate_of": "elf-man/leadership, wolfkin-man/leadership (captain who mourns his dead); elf-man/weapon-and-shield (buttoned officer's coat)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "bow",
+  "field": "both",
+  "was": {
+   "twist": "world-weary poacher tallying every friend he outlived",
+   "clothing": "a skintight long-sleeved green-brown hooded leather hunting tunic with a buckled side closure, the short hood up between his horns, a tan quiver strap across his chest, tight brown leather leggings with a visible bulge at the crotch, soft wrapped boots"
+  },
+  "now": {
+   "twist": "ex-royal huntsman who shot the king's prize stag on a dare and has been unimpressed by royalty ever since",
+   "clothing": "a skintight bodysuit painted in mottled moss-and-bark leaf patterns, a tan quiver strap across his chest, a scrap of camouflage cloth tied round his horns, a visible bulge at the crotch, soft wrapped boots"
+  },
+  "duplicate_of": "elf-man/intimidation (tally); human-man/bow, wolfkin-man/bow (poacher); elf-man/bow (hooded skintight hunting leathers)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "unarmed",
+  "field": "twist",
+  "was": "silent harbour bare-knuckle boxer who never says a word in the ring",
+  "now": "harbour boxer who takes every punch standing so the crowd pays more, and sends the purse to his old crew",
+  "duplicate_of": "dragonkin-man/single-weapon (sworn mute); orc-man/unarmed (silent vow)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "doctor",
+  "field": "both",
+  "was": {
+   "twist": "saws off limbs without blinking, then keeps vigil by the cot",
+   "clothing": "a laced linen surgeon's tunic pulled snug over his broad chest and belly, the sleeves rolled up his heavy scaled forearms, a fitted dark leather apron, tight brown breeches with a visible bulge at the crotch, sturdy boots"
+  },
+  "now": {
+   "twist": "bone-setter who was once a battlefield executioner and now only mends what he used to break",
+   "clothing": "a fitted sleeveless black leather executioner's jerkin buttoned high over his broad chest and belly, his heavy scaled arms bare, a white linen sash wound with bandage rolls, tight brown breeches with a visible bulge at the crotch, sturdy boots"
+  },
+  "duplicate_of": "wolfkin-man/doctor (cold hands, then checks on you at night); elf-man/doctor (laced linen shirt under a leather surgeon's apron)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "crossbow",
+  "field": "both",
+  "was": {
+   "twist": "bodyguard who carries a siege arbalest in one arm and his ward's luggage in the other",
+   "clothing": "an open-faced steel helm between his horns, a riveted brigandine over his huge bronze-scaled chest, steel gauntlets, tight black breeches with a visible bulge at the crotch, tall boots"
+  },
+  "now": {
+   "twist": "arbalester who keeps every secret the company has and has turned down a fortune for each",
+   "clothing": "a padded crimson jack buttoned over his huge bronze-scaled chest, a deep steel bevor at his throat, heavy splinted steel vambraces, a broad-brimmed iron war-hat between his horns, tight black breeches with a visible bulge at the crotch, tall boots"
+  },
+  "duplicate_of": "dragonkin-man/weapon-and-shield (sworn bodyguard); dragonkin-man/dual-wield (brigandine)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "throwing",
+  "field": "twist",
+  "was": "smirking flirt who bets every throw and never pays up",
+  "now": "javelineer thrown out of the imperial games for spearing the judge's chair out from under him, and still proud of it",
+  "duplicate_of": "catkin-man/dual-wield (never pays the tab)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "firearm",
+  "field": "twist",
+  "was": "lights his fuses with his own breath and grins at the burn marks",
+  "now": "gunner who promised his dying sergeant he would hold the bridge, and still runs to every bridge first",
+  "duplicate_of": "wolfkin-man/firearm (lights his fuses off his pipe and grins at the bang)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "cooking",
+  "field": "both",
+  "was": {
+   "twist": "pit-roast master who cooks with his own breath and takes a bow",
+   "clothing": "a charcoal leather apron tied over his bare scaled chest and gut, a flame-red bandana, rolled-up charcoal trousers with a visible bulge at the crotch, sturdy boots"
+  },
+  "now": {
+   "twist": "pit-roast cook who trades recipes the way spies trade secrets, and has one from every enemy camp",
+   "clothing": "a charcoal butcher's tabard hanging front and back from his shoulders, open at the sides to bare his scaled flanks, a wide flame-red sash wrapped high round his gut, a towel over one shoulder, rolled-up charcoal trousers with a visible bulge at the crotch, sturdy boots"
+  },
+  "duplicate_of": "dragonkin-man/fire-magic, dragonkin-man/smithing (fire showman who takes a bow); leather aprons over bare chests; elf-man/cooking (shirt unbuttoned over the chest)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "smithing",
+  "field": "both",
+  "was": {
+   "twist": "hammers to a crowd and quenches every blade with a flourish and a bow",
+   "clothing": "a brown leather smith's apron hung to one side over his bare scaled chest, one heavy pec showing, iron-grey work trousers with a visible bulge at the crotch, thick leather gloves tucked in the belt, heavy iron-toed boots"
+  },
+  "now": {
+   "twist": "smith who forges a dagger as a courting gift for everyone he fancies, and has run out of iron twice",
+   "clothing": "only low-slung cream linen work trousers rolled to the knee, held with a copper-buckled belt, with a visible bulge at the crotch, a copper chain with a hammer charm on his bare scaled chest, a sweat cloth tucked in the belt, bare clawed feet"
+  },
+  "duplicate_of": "dragonkin-man/fire-magic, dragonkin-man/cooking (bows to the crowd); smiths' aprons"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "athletics",
+  "field": "both",
+  "was": {
+   "twist": "hauls your gear unasked, picks a fight if thanked",
+   "clothing": "a sleeveless slate-grey work vest open over his broad scaled chest, rolled-up canvas-tan work trousers tight at the hips with a visible bulge at the crotch, a leather tool belt, leather wrist wraps, heavy work sandals strapped over his clawed feet"
+  },
+  "now": {
+   "twist": "dock wrestler who leaves a fresh fish on your bunk when he is sorry, and denies everything",
+   "clothing": "bare-chested under a heavy coil of dock rope slung across his scaled chest like a bandolier, a wide leather lifting belt, a coral headband, rolled-up canvas-tan work trousers tight at the hips with a visible bulge at the crotch, heavy work sandals strapped over his clawed feet"
+  },
+  "duplicate_of": "human-man/athletics, wolfkin-man/athletics (haulers); wolfkin-man/smithing (bristles when thanked); open work vests; wolfkin-man/athletics (sleeveless shirt open over the chest, same key)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "mining",
+  "field": "both",
+  "was": {
+   "twist": "boastful mine-boss daddy who claims he dug every mountain himself",
+   "clothing": "a sleeveless rust-red work vest hanging open over his heavy pecs and gut, gold chains from his hoard slung across his chest, a wide gold-buckled belt, tight grey canvas trousers with a visible bulge at the crotch, iron-toed boots"
+  },
+  "now": {
+   "twist": "mine lord who lets his crew keep every tenth gem and calls it an accounting error",
+   "clothing": "an ermine-trimmed lord's cloak thrown over his bare scaled shoulders, his heavy pecs and gut bare, gold chains from his hoard across his chest, a wide gold-buckled belt, tight grey canvas trousers with a visible bulge at the crotch, iron-toed boots"
+  },
+  "duplicate_of": "dragonkin-man/alchemy (boasts he invented everything); human-man/two-handed-heavy (rust-red sleeveless top open over a hairy chest)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "roguery",
+  "field": "both",
+  "was": {
+   "twist": "cutpurse who steals back whatever the company gets robbed of, plus interest",
+   "clothing": "a black skintight sleeveless thief's bodysuit painted on his broad chest and narrow waist, crossed leather straps hung with pouches, a short rust-red half-cloak on one shoulder, his thick scaled arms bare, the bodysuit tight at the hips with a visible bulge at the crotch, soft black boots"
+  },
+  "now": {
+   "twist": "cutpurse who steals back whatever the company gets robbed of, plus interest",
+   "clothing": "a skintight black-and-sand diamond-patterned tumbler's suit, a fairground acrobat's disguise, a short rust-red half-cloak on one shoulder, pouches on crossed straps, a visible bulge at the crotch, soft black boots"
+  },
+  "duplicate_of": "human-man/dual-wield, wolfkin-man/survival (sells out the party); thief's leathers"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "lore",
+  "field": "both",
+  "was": {
+   "twist": "maps every battlefield to the inch and bills for the copies",
+   "clothing": "a long black scholar's robe with a bottle-green hood and wide sleeves, closed and belted over his broad chest and belly, the sleeves pushed back to his thick scaled forearms, a soft black velvet scholar's bonnet set between his horns, dark breeches, buckled shoes"
+  },
+  "now": {
+   "twist": "cartographer who redraws any map with a single error, even in mid-retreat",
+   "clothing": "the cartographers' guild uniform: a long buttoned bottle-green coat covered in map pockets, a brass compass badge, a wide-brimmed hat between his horns, a scroll tube across his back, dark breeches, buckled shoes"
+  },
+  "duplicate_of": "elf-man/dual-wield, orc-man/blood-magic (bills the company); catkin-man/lore (academy gown with a coloured hood)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "blood-magic",
+  "field": "twist",
+  "was": "tastes a drop from every foe he fells and swears he remembers each one",
+  "now": "blood warlock who signs his contracts in the other party's blood and enforces every clause",
+  "duplicate_of": "catkin-man/blood-magic (licks the blade, tastes his prey)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "nature",
+  "field": "both",
+  "was": {
+   "twist": "grove druid who swears he is the forest god reborn",
+   "clothing": "a trailing vine cloak hung from his shoulders over his bare scaled chest, a carved antler-bone torc at his throat, a wrap kilt of red-gold autumn leaves slung low on his hips above his thick scaled thighs, bare clawed feet"
+  },
+  "now": {
+   "twist": "old mountain spirit who took a dragon's body to see what mortals fuss about, and has fallen in love with market days",
+   "clothing": "a heavy belt of rough stone discs over a short woven-grass loin-drape and snug shorts with a visible bulge at the crotch, quartz crystals growing on his scaled shoulders, his chest bare, a carved bone torc, bare clawed feet"
+  },
+  "duplicate_of": "elf-man/nature (exiled forest god); human-man/nature (leaf wrap kilt)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "artistry",
+  "field": "both",
+  "was": {
+   "twist": "wide-eyed minstrel who believes every ballad he sings",
+   "clothing": "a fitted crimson doublet laced snug over his broad chest, short puffed sleeves above his thick scaled arms, a short black cape over one shoulder, tight crimson-and-black striped hose with a visible bulge at the crotch, soft black boots"
+  },
+  "now": {
+   "twist": "hurdy-gurdy player who walks between the battle lines playing, sure that music will stop a fight one day",
+   "clothing": "a skintight parti-coloured suit, one side black and the other lemon yellow, from collar to toe, a crimson traveller's hood-and-capelet over his shoulders, a visible bulge at the crotch, soft black boots"
+  },
+  "duplicate_of": "catkin-man/artistry (earnest bard singing the mercs' ballads); elf-man/artistry (fitted doublet with puffed sleeves and hose)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "lightning-magic",
+  "field": "twist",
+  "was": "hedge-mage who never finished his training, scorches the tents and apologises to each one",
+  "now": "hedge-mage who never finished his training and charges everyone's lanterns for free",
+  "duplicate_of": "human-man/two-handed-heavy, catkin-man/unorthodox-melee (apologises)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "two-handed-heavy",
+  "field": "clothing",
+  "was": "a single black leather strap across his bare scaled chest, a spiked charcoal-iron pauldron on one shoulder, an ember-orange cloth sash hanging from his belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+  "now": "a cloak stitched from torn enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+  "duplicate_of": "wolfkin-man/lightning-magic (cruel training of recruits); wolfkin-man/intimidation (spiked pauldron and straps)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "two-handed-graceful",
+  "field": "clothing",
+  "was": "a sleeveless jade silk robe split open down his pearl-scaled chest, a gold sash, tight white trousers with a visible bulge at the crotch, gold ankle cuffs, bare clawed feet",
+  "now": "a sleeveless jade silk tunic with a keyhole cut-out from the collar to the navel over his pearl-scaled chest, a gold collar, a gold sash, tight white trousers with a visible bulge at the crotch, gold ankle cuffs, bare clawed feet",
+  "duplicate_of": "elf-man/two-handed-graceful, catkin-man/two-handed-graceful (silk robe open to the waist with a sash)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "holy",
+  "field": "clothing",
+  "was": "gilded paladin plate: a polished gold breastplate shaped to his broad chest, gold pauldrons and gauntlets, his huge scaled biceps bare between them, a teal tabard with a gold sun, tight white breeches with a visible bulge at the crotch, gold greaves",
+  "now": "a gilded muscle cuirass over his bare scaled arms, a white pleated linen war-skirt of pteruges over tight white breeches with a visible bulge at the crotch, a short teal cape, gold greaves, a crested gilded helm under one arm",
+  "duplicate_of": "wolfkin-man/holy (paladin plate with bare biceps and a gold-sun tabard)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "tailoring",
+  "field": "clothing",
+  "was": "a fitted deep teal waistcoat buttoned tight over a cream linen shirt that strains across his huge chest, the shirt sleeves rolled up his thick scaled forearms, tight grey trousers with a visible bulge at the crotch, soft brown boots",
+  "now": "a fitted sleeveless deep-teal smock-jacket buttoned at the side, stitched all over with tiny rose embroidery samples, over a cream shirt with the sleeves rolled up his thick scaled forearms, tight grey trousers with a visible bulge at the crotch, soft brown boots",
+  "duplicate_of": "elf-man/tailoring, orc-man/tailoring (fitted waistcoat over a shirt with rolled sleeves)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "alchemy",
+  "field": "clothing",
+  "was": "a closed high-collared stained brown leather alchemist's coat buttoned over his broad chest and round belly, the sleeves rolled up his beefy scaled forearms, a bandolier of cobalt-blue glowing vials across his chest, tight dark trousers with a visible bulge at the crotch, heavy boots",
+  "now": "a long closed cobalt velvet scholar's gown with an oversized white ruff and a row of medals pinned to his chest, brass goggles pushed up between his horns, the sleeves rolled up his beefy scaled forearms, heavy boots",
+  "duplicate_of": "wolfkin-man/alchemy (buttoned alchemist's coat with a vial bandolier)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "elemental-magic",
+  "field": "clothing",
+  "was": "a fitted purple-and-gold brocade court coat with a high collar buttoned tight over his huge scaled chest, tight dark breeches with a visible bulge at the crotch, gold-capped boots",
+  "now": "a fitted knee-length purple dragon-silk dalmatic embroidered with gold coins, belted with a gold chain, his scaled arms bare, a gold armlet on each bicep, tight dark breeches with a visible bulge at the crotch, gold-capped boots",
+  "duplicate_of": "dragonkin-man/frost-magic (buttoned court coat, same table)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "survival",
+  "field": "clothing",
+  "was": "a sleeveless fur-trimmed brown vest open over his scarred chest, a bone-bead necklace, a slate cloth wrap round the hips, tight brown leather leggings with a visible bulge at the crotch, fur-wrapped boots",
+  "now": "a slate-grey sand-cloak worn off one shoulder and belted at the hip, his scarred scaled chest bare, a bone-bead necklace, a long hood-scarf trailing down his back, tight brown leather leggings with a visible bulge at the crotch, wrapped boots",
+  "duplicate_of": "catkin-man/survival, orc-man/survival (fur-trimmed vest or pelt over a bare chest)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "animal-companion",
+  "field": "clothing",
+  "was": "a black leather harness crossing his bare scaled chest, rust-orange leather gauntlets up to the elbows, a rust sash, tight black leather pants with a visible bulge at the crotch, heavy riding boots",
+  "now": "bare-chested, black wyvern-hide chaps over tight black shorts with a visible bulge at the crotch, a rust-orange spiked leather pauldron where his wyvern perches, rust leather gauntlets, heavy riding boots",
+  "duplicate_of": "drag/orc/wolfkin/elf harnesses (black leather harness over a bare chest)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "fae",
+  "field": "clothing",
+  "was": "an open moss-velvet vest over his bare lilac-scaled chest, a garland of fae flowers, tight cream breeches with a visible bulge at the crotch, a ribbon tied round one horn, bare clawed feet",
+  "now": "a loose cream peasant blouse slipping off both broad shoulders and laced loosely over his lilac-scaled chest, a garland of fae flowers, a ribbon tied round one horn, snug moss-velvet breeches with a visible bulge at the crotch, bare clawed feet",
+  "duplicate_of": "catkin-man/fae (open waistcoat over a bare chest, bare feet)"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "faith",
+  "field": "clothing",
+  "was": "long saffron monk's robes closed over his huge scaled chest, a heavy prayer-bead necklace, a rope belt, straw sandals",
+  "now": "a heavy hooded maroon wool pilgrim's cloak over a saffron tunic, a heavy prayer-bead necklace, a relic case strapped to his chest, a rope belt, iron-shod climbing boots",
+  "duplicate_of": "catkin-man/holy (saffron priest robes)"
+ }
+]

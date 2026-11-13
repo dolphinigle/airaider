@@ -147,7 +147,8 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     const fs = livingFoes();
     if (!fs.length) return;
     const R = u.r, fl = u.fl, M = F.mods, hits: FightHit[] = [], help: FightHelp[] = [], tags: string[] = quiet ? [] : [...fl.statics];
-    let hit = u.m.hit;
+    // D-0583: the class's place passive, read at each attack (the front is the first living merc; counters and cleaves follow the hit)
+    let hit = u.m.hit * (R.front ? 1 + (mercs.find(up) === u ? R.front : -R.front) : 1);
     if (R.rage && !counter) { hit *= 1 + R.rage * (1 - u.hp / u.m.maxHp); if (!quiet && u.hp < u.m.maxHp - EPS) tags.push('furious'); }
     let mult = 1 + fl.bonus;
     if (fl.charging && t < M.chargeSeconds) { mult += M.charging; tags.push('Charging'); }

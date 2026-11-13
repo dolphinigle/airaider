@@ -1,4 +1,4 @@
-# E-0211: measure each cut icon before it ships: size, transparent corners, leftover magenta, centring, coverage.
+# E-0212: measure each cut icon before it ships: size, transparent corners, leftover magenta, centring, coverage.
 # Also writes a contact sheet of every icon at 20 px and 40 px on dark, cream and checker (samples/icons-small.png).
 #   python3 measure.py <icon dir> [names,...]
 import sys, os, json

@@ -19,7 +19,7 @@ const top = (m: (typeof s.roster.mercs)[number]) => Math.max(...Object.values(m.
 const fighters = s.roster.mercs.filter(m => m.battle[0] && m.skills[m.battle[0].skill]!.star > 1).sort((a, b) => Number(b.battle[0]!.skill === 'Melee') - Number(a.battle[0]!.skill === 'Melee'));
 const wolf = fighters[0] ?? s.roster.mercs[0]!, alch = fighters.find(m => m !== wolf) ?? s.roster.mercs.find(m => m !== wolf)!;
 set(wolf, 'wolfkin', 'man');
-if (wolf.battle[0]) { wolf.battle[0].style = 'Two-handed heavy'; wolf.skills[wolf.battle[0].skill]!.star = top(wolf) + 1; }
+if (wolf.battle[0]) { wolf.traits = [...wolf.traits.filter(t => t.kind !== 'style'), { kind: 'style', name: 'Two-handed heavy', skill: wolf.battle[0].skill }]; wolf.skills[wolf.battle[0].skill]!.star = top(wolf) + 1; }
 set(alch, 'human', 'woman');
 alch.skills.Alchemy = { ...(alch.skills.Alchemy ?? Object.values(alch.skills)[0]!), star: top(alch) + 1 };
 s.events.active = [];

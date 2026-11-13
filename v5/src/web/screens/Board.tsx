@@ -8,7 +8,7 @@ import type { Choice, Drop, GameState, Merc, Quest, QuestNode } from '../../engi
 import { JOBS } from '../../engine/data';
 import {
   NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, loansOf, matchups, maxHp, nextSquadStep, power, questGold,
-  shownSquad, targetingOpen, ticketShown, worldView,
+  placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView,
 } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, SKILL_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -216,6 +216,7 @@ function SquadBar({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; se
         {Array.from({ length: q.size }, (_, i) => {
           const id = plan.squad[i], m = id ? mercOf(s, id) : undefined;
           const x = m && findChoice(cs, 'squad', c => c.unit === m.id && c.op === 'remove'), up = m && findChoice(cs, 'squad', c => c.unit === m.id && c.op === 'up');
+          const place = m ? Math.round(placeBonus(m, i === 0) * 100) : 0; // D-0583: the class's place passive in this slot
           return (
             <span key={i} className="qb-slot">
               {i === 0 && <span className="qb-front" {...tip(['Front', 'takes the hits'])}>🛡</span>}
@@ -223,6 +224,8 @@ function SquadBar({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; se
                 <PortraitCard m={m} size="sm" name={false} bars={{ hp: { hp: m.hp, max: maxHp(m) } }} />
               </Slot>
                 : <Slot state="empty" size="sm" tip={['Empty', 'press a merc in the grid']} testid="squad-slot" />}
+              {m && place ? <span className="qb-place" data-testid="squad-place"><Chip size="sm" icon="⚔" delta={place}
+                tip={['Place', `${place > 0 ? '+' : '−'}${Math.abs(place)}% damage ${i === 0 ? 'at the front' : 'behind'}`, `${m.battle[0]!.skill}: ${placeRule(m.battle[0]!.skill)}`]} /></span> : null}
               {up && <button type="button" className="qb-up" data-testid="squad-up" onClick={() => send(up)} {...tip(['Forward', up.label], { named: true })}>↑</button>}
             </span>
           );

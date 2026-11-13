@@ -1,4 +1,4 @@
-// E-0211 GUI look: the skill icons on the Roster, the merc card and the base. Loads raw/save/goods-base.json (v5/test/gui/goods-save.ts,
+// E-0212 GUI look: the skill icons on the Roster, the merc card and the base. Loads raw/save/goods-base.json (v5/test/gui/goods-save.ts,
 // seed 7 at week 31). AI off, the /ai/ routes aborted; the test Vite only:
 //   (cd v5 && AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &)   then   node gui.mjs
 import { chromium } from '../../v5/node_modules/playwright/index.mjs';

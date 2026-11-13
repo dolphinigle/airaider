@@ -4,13 +4,13 @@ import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import {
   artKey, attrTenths, canLevelUp, effLevel, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newTicket, sellables, sellThing,
-  rollBattleSkill, skillLevel, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, bestSkill, starCurve, unitStar, unitTicketStar, unitWorth,
+  rollBattleSkill, rollCombat, skillLevel, styleOf, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, bestSkill, starCurve, unitStar, unitTicketStar, unitWorth,
 } from '../src/engine/roster';
 import { fightMerc } from '../src/engine/fight';
 import { seedRng } from '../src/engine/rng';
-import { consumeNeeds, makeBuilding, runHomeWork } from '../src/engine/base';
+import { canWork, consumeNeeds, makeBuilding, runHomeWork } from '../src/engine/base';
 import {
-  BACKGROUND_STYLES, BATTLE_SKILLS, COMMON_SKILLS, ELEMENT_STYLE, FIGHT_STYLES, MAGIC_OTHER_STYLES, MOVES, classMoves, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_ATTR, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
+  BACKGROUND_STYLES, BATTLE_SKILLS, COMMON_SKILLS, ELEMENT_STYLE, FIGHT_STYLES, JOBS, MAGIC_OTHER_STYLES, MOVES, classMoves, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_ATTR, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
 } from '../src/engine/data';
 import type { Command, GameEvent, GameState, Merc, Relic, Run } from '../src/engine/types';
 
@@ -151,11 +151,13 @@ describe('mercs.md checklist: rolling a merc', () => {
       expect((v!.star * 2) % 1).toBe(0);
     }
   });
-  it('M10 (D-0561 item 3): 0 or 1 combat skill, about half and half, the class even; its move from the class\'s own pool; the founder always fights, never Spirit', () => {
-    const counts = [0, 0], cls: Record<string, number> = {};
+  it('M10 (D-0561 item 3, D-0585): 0, 1 or 2 combat skills, the higher star fights (only it has a state), the class even; its move from the class\'s own pool; the founder holds exactly one, never Spirit', () => {
+    const counts = [0, 0, 0], cls: Record<string, number> = {};
     for (const m of ms) {
-      counts[m.battle.length]!++;
-      expect(m.battle.length).toBeLessThanOrEqual(1);
+      const held = BATTLE_SKILLS.filter(k => m.skills[k]);
+      counts[held.length]!++;
+      expect(m.battle.length).toBe(held.length ? 1 : 0);
+      for (const k of held) expect(m.skills[k]!.star).toBeLessThanOrEqual(m.skills[m.battle[0]!.skill]!.star); // the higher star fights
       for (const b of m.battle) {
         expect(MOVES[b.move]!.cls).toBe(b.skill);
         expect(b.deal!.moves).toHaveLength(P.roster.moveDeal);
@@ -164,22 +166,24 @@ describe('mercs.md checklist: rolling a merc', () => {
         expect(m.skills[b.skill]).toBeDefined();
         cls[b.skill] = (cls[b.skill] ?? 0) + 1;
       }
-      expect(Object.keys(m.skills).filter(isBattleSkill).length).toBe(m.battle.length);
       expect(m.plainHit).toBe(m.battle.length ? '' : MOVES.plain!.name);
     }
-    expect(Math.abs(counts[0]! - counts[1]!)).toBeLessThan(ms.length * 0.15);
+    const share = counts.map(c => c / ms.length), [w0, w1, w2] = P.roster.battleCount.map(w => w / P.roster.battleCount.reduce((a, x) => a + x, 0));
+    expect(Math.abs(share[0]! - w0!)).toBeLessThan(0.07); expect(Math.abs(share[1]! - w1!)).toBeLessThan(0.07); expect(Math.abs(share[2]! - w2!)).toBeLessThan(0.06);
     const n = Object.values(cls).reduce((a, x) => a + x, 0);
     for (const c of ['Melee', 'Ranged', 'Magic', 'Spirit']) expect(cls[c]! / n, c).toBeGreaterThan(0.15); // even, the backgrounds' skews aside
     for (let seed = 1; seed <= 30; seed++) {
       const f = starters(game(seed))[0]!;
       expect(f.battle.length).toBe(1);
+      expect(BATTLE_SKILLS.filter(k => f.skills[k])).toEqual([f.battle[0]!.skill]);
       expect(f.battle[0]!.skill).not.toBe('Spirit');
     }
   });
   it('D-0561 item 2, D-0562: Magic and Spirit at 2★ or more; a Magic merc is dealt two elements, its styles their own and one other, the first standing; a background\'s old skill is in the style deal', () => {
     for (const m of ms) for (const b of m.battle) {
-      expect(FIGHT_STYLES[b.skill]).toContain(b.style);
-      expect(b.deal!.styles).toContain(b.style);
+      const style = styleOf(m)!.name;
+      expect(FIGHT_STYLES[b.skill]).toContain(style);
+      expect(b.deal!.styles).toContain(style);
       for (const st of b.deal!.styles) expect(FIGHT_STYLES[b.skill]).toContain(st);
       expect(new Set(b.deal!.styles).size).toBe(b.deal!.styles.length);
       if (b.skill === 'Magic' || b.skill === 'Spirit') expect(m.skills[b.skill]!.star).toBeGreaterThanOrEqual(2);
@@ -191,10 +195,38 @@ describe('mercs.md checklist: rolling a merc', () => {
         expect(b.type).toBe(els[0]); // AI off: the first element dealt
         expect(b.deal!.styles.slice(0, 2)).toEqual(els.map(e => ELEMENT_STYLE[e as keyof typeof ELEMENT_STYLE]));
         expect(MAGIC_OTHER_STYLES as readonly string[]).toContain(b.deal!.styles[2]);
-        expect(b.style).toBe(ELEMENT_STYLE[els[0] as keyof typeof ELEMENT_STYLE]);
+        expect(style).toBe(ELEMENT_STYLE[els[0] as keyof typeof ELEMENT_STYLE]);
       } else { expect(b.type).toBeUndefined(); expect(b.deal!.elements).toBeUndefined(); }
       const bg = m.traits.find(t => t.kind === 'background')!.name, hint = (BACKGROUND_STYLES[bg] ?? []).filter(x => FIGHT_STYLES[b.skill].includes(x));
       for (const h of hint) expect(b.deal!.styles).toContain(h);
+    }
+  });
+  it('D-0584, D-0585: one style trait per combat skill, tied to its class, the fighting one first; never the same name twice; the second has no skin', () => {
+    let two = 0;
+    for (const m of ms) {
+      const held = BATTLE_SKILLS.filter(k => m.skills[k]), styles = m.traits.filter(t => t.kind === 'style');
+      expect(styles.map(t => t.skill).sort()).toEqual([...held].sort());
+      for (const t of styles) expect(FIGHT_STYLES[t.skill!]).toContain(t.name);
+      expect(new Set(styles.map(t => t.name)).size).toBe(styles.length);
+      if (m.battle[0]) expect(styleOf(m)).toBe(styles[0]);
+      if (styles[1]) { two++; expect(styles[1].skin).toBeUndefined(); expect(m.battle[0]!.deal!.styles).not.toContain(styles[1].name); }
+    }
+    expect(two).toBeGreaterThan(0);
+    // the tie goes to the first rolled; the higher star wins
+    const sk = (a: number, b: number): Merc['skills'] => ({ Magic: { star: a, level: 1, xp: 0 }, Melee: { star: b, level: 1, xp: 0 } });
+    expect(rollCombat(seedRng(1), sk(2, 2), ['Magic', 'Melee'], 'Hunter', 'elf').battle.map(b => b.skill)).toEqual(['Magic']);
+    expect(rollCombat(seedRng(1), sk(2, 3), ['Magic', 'Melee'], 'Hunter', 'elf').battle.map(b => b.skill)).toEqual(['Melee']);
+  });
+  it('D-0585: a second Magic or Spirit skill takes the Mage or Priest Job; it does nothing in a fight', () => {
+    const job = (k: string) => Object.values(JOBS).flat().find(j => j.skill === k && j.kind === 'worker')!;
+    for (const k of ['Magic', 'Spirit'] as const) {
+      const m = ms.find(x => x.battle[0] && x.battle[0].skill !== k && !x.skills[k] && !x.thrall)!;
+      const s = game(5), with2 = structuredClone(m);
+      with2.skills[k] = { star: 2, level: 1, xp: 0 };
+      with2.traits.push({ kind: 'style', name: FIGHT_STYLES[k].find(x => !m.battle[0]!.deal!.styles.includes(x))!, skill: k });
+      expect(canWork(m, job(k))).toBe(false);
+      expect(canWork(with2, job(k))).toBe(true);
+      expect(fightMerc(s, with2, maxHp(with2))).toEqual(fightMerc(s, m, maxHp(m)));
     }
   });
   it('mods: at most 5, at most one conversion, never to the attack\'s own type', () => {
@@ -554,10 +586,11 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
 });
 
 describe('mercs.md checklist: art (D-0327)', () => {
-  const unit = (race: string, gender: string, skills: Merc['skills'], battle: Merc['battle'] = []): Pick<Merc, 'skills' | 'traits' | 'battle'> =>
-    ({ traits: [{ kind: 'race', name: race }, { kind: 'gender', name: gender }], skills, battle });
-  const fighter = (skill: Merc['battle'][number]['skill'], style: string, type?: Merc['battle'][number]['type']): Merc['battle'] =>
-    [{ skill, move: classMoves(skill)[0]!, mods: [], name: '', style, weapon: '', ...(type ? { type } : {}) }];
+  type Fighter = { battle: Merc['battle']; styles: Merc['traits'] };
+  const unit = (race: string, gender: string, skills: Merc['skills'], f: Fighter = { battle: [], styles: [] }): Pick<Merc, 'skills' | 'traits' | 'battle'> =>
+    ({ traits: [{ kind: 'race', name: race }, { kind: 'gender', name: gender }, ...f.styles], skills, battle: f.battle });
+  const fighter = (skill: Merc['battle'][number]['skill'], style: string, type?: Merc['battle'][number]['type']): Fighter =>
+    ({ battle: [{ skill, move: classMoves(skill)[0]!, mods: [], name: '', ...(type ? { type } : {}) }], styles: [{ kind: 'style', name: style, skill }] });
   const st = (star: number) => ({ star, level: 1, xp: 0 });
   it('M27 (D-0561 item 13): the sheet of race, gender and highest-star skill; a combat skill\'s by its style (the old skill\'s art), else its class\'s picture', () => {
     expect(artKey(unit('orc', 'woman', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed heavy')))).toBe('orc-woman/two-handed');
@@ -569,6 +602,10 @@ describe('mercs.md checklist: art (D-0327)', () => {
     expect(artKey(unit('human', 'woman', { Magic: st(2) }, fighter('Magic', 'Dark', 'Chaos')))).toBe('human-woman/dark-magic');
     expect(artKey(unit('orc', 'man', { Spirit: st(2) }, fighter('Spirit', 'Animal companion')))).toBe('orc-man/animal-companion');
     expect(artKey(unit('orc', 'man', { Spirit: st(2) }, fighter('Spirit', 'Fae')))).toBe('orc-man/holy-magic');
+  });
+  it('D-0585: a second combat skill never picks the art: the fighting one\'s style does', () => {
+    const f = fighter('Ranged', 'Bow');
+    expect(artKey(unit('elf', 'man', { Melee: st(3), Ranged: st(3) }, { battle: f.battle, styles: [...f.styles, { kind: 'style', name: 'Polearm', skill: 'Melee' }] }))).toBe('elf-man/shooting');
   });
   it('M27: ties go to the skill listed first in the game skill order', () => {
     expect(topSkill({ skills: { Cooking: st(2), Ranged: st(2), Melee: st(2) } })).toBe('Melee');

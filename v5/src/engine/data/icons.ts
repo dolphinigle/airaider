@@ -12,7 +12,7 @@ export const SKILL_GLYPH: Record<string, string> = {
   Lore: '📜', Smithing: '🔨', Roguery: '🗝️', 'Animal Handling': '🐴', Doctor: '🩺', Alchemy: '⚗️',
   Combat: '🪖', Magic: '🔮',
 };
-/** D-0556: the four combat classes (the GUI draws every skill as a picture: public/img/skills, E-0211). */
+/** D-0556: the four combat classes (the GUI draws every skill as a picture: public/img/skills, E-0212). */
 export const BATTLE_GLYPH: Record<string, string> = { Melee: '⚔️', Ranged: '🏹', Magic: '🔮', Spirit: '✨' };
 export const RACE_GLYPH: Record<string, string> = { human: '🧑', wolfkin: '🐺', catfolk: '🐱', elf: '🧝', dragonkin: '🐉', orc: '👹' };
 export const GENDER_GLYPH: Record<string, string> = { man: '♂️', woman: '♀️' };
@@ -27,7 +27,7 @@ export const TRAIT_GLYPH: Record<string, string> = {
   Depressive: '🌧️', Pessimist: '☁️', Optimist: '🌈', Sanguine: '😄',
 };
 /** A trait kind's glyph, for a trait with none of its own (a background, an injury). */
-export const TRAIT_KIND_GLYPH: Record<string, string> = { race: '🧬', gender: '⚥', background: '🎒', body: '🧍', mark: '✳️', personality: '💭', mood: '🌤️', injury: '✚' };
+export const TRAIT_KIND_GLYPH: Record<string, string> = { race: '🧬', gender: '⚥', background: '🎒', body: '🧍', mark: '✳️', personality: '💭', mood: '🌤️', injury: '✚', style: '🤺' };
 export const TYPE_GLYPH: Record<string, string> = { Furniture: '🪑', Decor: '🖼️', Tool: '🔧', Literature: '📖', Baubles: '💎', Restraint: '⛓️', Equipment: '🧥', Provision: '🥫' };
 export const ELEMENT_GLYPH: Record<string, string> = { Fire: '🔥', Ice: '🧊', Thunder: '🌩️', Holy: '☀️', Dark: '🌚', Physical: '🪨' };
 export const STYLE_GLYPH: Record<string, string> = {

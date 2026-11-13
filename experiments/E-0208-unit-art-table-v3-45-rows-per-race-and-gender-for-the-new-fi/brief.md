@@ -21,7 +21,9 @@ One JSON file per table, `experiments/E-0208-.../table/<race>-<gender>.json`: an
 | `clothing` | the outfit in one line, concrete (garments, fit, what shows) |
 | `colors` | three `[name, "#rrggbb"]`, the character's scheme |
 | `furry` | `furry` / `ears` (catkin and wolfkin men), `scales` (dragonkin men), `ears` (catkin and wolfkin women), `horns` (dragonkin women), `none` (human, elf, orc) |
-| `gear` | the weapon or tool, one line; for a fight style it shows the style |
+| `gear` | the weapon or tool, one line; for a fight style it shows the style. A companion or summoned spirit goes here too |
+| `work` | the work skill shown in the merc's work pose (one of the 17 Work keys): its own key on a work-skill row; on a fight-style row, the trade this character would plausibly do in camp, from their persona (D-0586) |
+| `transform` | Beast form row only: the beast form the merc changes into, one line (what it is, its build, fur or hide, claws, horns, eyes); empty on every other row (D-0586) |
 | `change` | for keep: empty; for edit or new: what changed or why, one line |
 
 ## Start from the previous version (read these first)
@@ -45,8 +47,8 @@ One JSON file per table, `experiments/E-0208-.../table/<race>-<gender>.json`: an
    - Two-handed heavy: a huge heavy weapon (greatsword, maul, great axe), leaning bara or hunk.
    - Two-handed graceful: a long elegant two-hander (nodachi, zweihander, glaive), worn with finesse, leaning hunk, lean or slender.
    - **Natural weapons and Beast form are two styles, dealt by race (D-0580).** Each table has one of them.
-     - Natural weapons (key `natural-weapons`): wolfkin, catkin and dragonkin tables only. They fight with their own claws, fangs, horns and tail.
-     - Beast form (key `beast-form`): human, elf and orc tables only. The merc transforms mid-fight, which the designer described as "like abomination in darkest dungeon (but cooler / sexier)": a cool, sexy change, never grotesque. Note the change in `gear`, e.g. "his forearms split into obsidian claws when he strikes".
+     - Natural weapons (key `natural-weapons`): wolfkin, catkin and dragonkin tables only. They fight with their own claws, fangs, horns and tail, or an innate ability such as dragon breath (D-0586).
+     - Beast form (key `beast-form`): human, elf and orc tables only. The merc transforms mid-fight, which the designer described as "like abomination in darkest dungeon (but cooler / sexier)": a cool, sexy change, never grotesque. The beast form goes in `transform`; `gear` holds only what they carry in their own form ("bare fists", a weapon). The splash shows both at once, the merc in front and the beast form mirroring them behind (D-0586).
    - Unorthodox: a strange weapon or school for its class, e.g. an anchor on a chain, a war scythe or a frying pan (Melee); a boomerang, bolas or a blowpipe (Ranged); ink, card, music or mirror magic (Magic); a spirit puppet or ancestor bones (Spirit).
    - Fae: pacts with the fair folk, glamour.
    - Nature (Spirit): druid or shaman spirits.
@@ -58,6 +60,12 @@ One JSON file per table, `experiments/E-0208-.../table/<race>-<gender>.json`: an
    - Work rows wear and carry their trade.
 9. **Military (new clothing family):** officer coats, regimental jackets, sashes, epaulettes, peaked caps, gauntlets. It can be worn fitted (Live A Hero's Sadayoshi: a buttoned uniform, a cap, huge gauntlets) or open over the chest. The old Leadership officer coats are natural military rows. Military is also allowed as a subtype of another family (e.g. revealing/military). Only rows in the `military` family count toward its quota.
 10. **Colors:** each row a distinct three-color scheme within its table; reuse the old scheme on kept rows.
+11. **The sheet decides what is in the picture (D-0586).** Every sprite pose fits one narrow cell, "weapon/animals included" (the designer), so:
+    - A companion or summoned spirit is at most tiger-sized: dogs, wolves, big cats, lynxes, eagles, hawks, a small wyvern on the arm. A bigger one (a bear, a stag, a boar, a horse, a towering spirit, a dragon rising behind) becomes a smaller animal or a smaller spirit form, and the twist, personality and name follow it.
+    - `gear` says what is carried, not how: no "on/over his shoulder", "rested across her shoulders" (a long weapon on the shoulder draws level and gets cut off by the cell). The pose writer places it.
+    - Ragged clothing is a clothing choice (the designer: "torn ragged scorched is fine though? ... its a 'clothing choice' ... add a little like 1 per combination"): about one row per table (1, at most 2) wears a deliberately ragged, torn or scorched outfit, with `clothing_subtype` "ragged". Every other row's `clothing` is whole and well kept (rough-cut, fringed, patched, weathered or work-stained is fine), since tears are otherwise the hurt pose's.
+    - Tongue-out in `expression` only where it is absolutely in character (the designer: "limit tongue out to at most one pose").
+    - A bulge, cleavage or a thigh window is fine.
 
 ## Check your work
 

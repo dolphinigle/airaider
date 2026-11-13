@@ -1,0 +1,1458 @@
+{
+ "catkin-man/two-handed-graceful": {
+  "colors": [
+   [
+    "indigo",
+    "#331873"
+   ],
+   [
+    "mustard yellow",
+    "#bbb223"
+   ],
+   [
+    "black",
+    "#181218"
+   ]
+  ],
+  "clothing": "an indigo sleeveless jinbaori war-vest hanging open over his black-furred panther chest, a frayed mustard-yellow scarf, loose black trousers cut at mid-calf with wrapped shins and a visible bulge at the crotch, bare paws"
+ },
+ "catkin-man/polearm": {
+  "colors": [
+   [
+    "baby-blue enamel",
+    "#a8cbe8"
+   ],
+   [
+    "navy",
+    "#292e49"
+   ],
+   [
+    "silver",
+    "#bfbfca"
+   ]
+  ],
+  "clothing": "baby-blue-enamelled cuirassier half-armour: a breastplate and long tassets to mid-thigh, an open burgonet helm between his ears, his thick furry arms bare, a navy sash, fitted navy trousers with a visible bulge at the crotch, steel-capped boots",
+  "clothing_subtype": "baby-blue cuirassier half-armour",
+  "gear": "a long halberd with a navy-lacquered shaft and a silver tassel"
+ },
+ "catkin-man/unarmed": {
+  "colors": [
+   [
+    "magenta",
+    "#d41955"
+   ],
+   [
+    "black",
+    "#18181a"
+   ],
+   [
+    "lemon yellow",
+    "#eee559"
+   ]
+  ],
+  "clothing": "magenta wrestling trunks with lemon-yellow trim and a visible bulge at the crotch, a black sash knotted at the hip with its ends trailing, black hand wraps to the forearm, magenta ankle wraps, bare paws",
+  "gear": "his wrapped fists and a lemon-yellow fairground prize belt slung over one shoulder"
+ },
+ "catkin-man/fire-magic": {
+  "colors": [
+   [
+    "deep violet",
+    "#5a2185"
+   ],
+   [
+    "tangerine",
+    "#ff8731"
+   ],
+   [
+    "black",
+    "#14171a"
+   ]
+  ],
+  "clothing": "a sleeveless deep-violet battle-robe with tangerine flame trim, cut with a window over his furry belly, his thick furry arms and shoulders bare, a wide black sash, fitted black trousers with a visible bulge at the crotch, violet-laced boots"
+ },
+ "catkin-man/faith": {
+  "colors": [
+   [
+    "saffron",
+    "#ffb900"
+   ],
+   [
+    "lapis blue",
+    "#2d449a"
+   ],
+   [
+    "white linen",
+    "#f2ede0"
+   ]
+  ],
+  "clothing": "a fitted saffron wrap tunic crossed and belted tight over his sand-furred chest, the sleeves pushed up to show lapis-blue prayer-script strips wound round his forearms, fitted white linen trousers with a visible bulge at the crotch, wrapped feet"
+ },
+ "catkin-man/draconic": {
+  "colors": [
+   [
+    "khaki",
+    "#a8a070"
+   ],
+   [
+    "iron grey",
+    "#4a4e52"
+   ],
+   [
+    "dragon red",
+    "#c8202a"
+   ]
+  ],
+  "clothing": "bare-chested, a glowing red dragon brand burned across his ginger furry chest, loose khaki dock-labourer's trousers rolled to the knee and held with a rope belt, a visible bulge at the crotch, iron-grey arm rings, bare paws"
+ },
+ "catkin-man/animal-companion": {
+  "colors": [
+   [
+    "olive-dyed leather",
+    "#536e1b"
+   ],
+   [
+    "brass",
+    "#b69547"
+   ],
+   [
+    "black",
+    "#17131e"
+   ]
+  ],
+  "clothing": "a crossed olive-dyed leather beast-handler's harness with brass buckles over his furry chest, a short black leather kilt split at the front over fitted leather shorts with a visible bulge at the crotch, black leather forearm guards, wrapped shins, bare paws"
+ },
+ "catkin-man/mining": {
+  "colors": [
+   [
+    "mustard yellow",
+    "#cda512"
+   ],
+   [
+    "woad blue",
+    "#435b9a"
+   ],
+   [
+    "black",
+    "#161f1d"
+   ]
+  ],
+  "clothing": "a short padded mustard-yellow leather miner's hood-cape over his head and shoulders, nothing over his furry chest and round belly, a wide leather belt hung with crystal pouches, woad-blue work trousers tight at the hips with a visible bulge at the crotch, heavy black boots"
+ },
+ "catkin-man/cooking": {
+  "colors": [
+   [
+    "butter yellow",
+    "#f3e3a0"
+   ],
+   [
+    "cherry red",
+    "#c41e3a"
+   ],
+   [
+    "navy",
+    "#1b2747"
+   ]
+  ],
+  "clothing": "a snug butter-yellow chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long cherry-red apron, a tall butter-yellow toque, fitted navy trousers with a visible bulge at the crotch, heavy boots"
+ },
+ "catkin-man/tailoring": {
+  "colors": [
+   [
+    "black",
+    "#1c1a20"
+   ],
+   [
+    "orchid",
+    "#e2a6dc"
+   ],
+   [
+    "silver",
+    "#c0c4cc"
+   ]
+  ],
+  "clothing": "a black corset vest laced tight over a high-collared fitted orchid silk shirt, the silk sleeves pushed up over his lilac-grey furry forearms, a tape measure worn like a sash, fitted black trousers with a visible bulge at the crotch, pointed silver-buckled shoes"
+ },
+ "catkin-man/lore": {
+  "colors": [
+   [
+    "plum",
+    "#5e0d4c"
+   ],
+   [
+    "mustard",
+    "#b59c23"
+   ],
+   [
+    "cream",
+    "#ffe5cc"
+   ]
+  ],
+  "clothing": "a plum tweed academy scholar's gown with a mustard hood at the back, worn over a cream linen shirt with rolled sleeves and a buttoned plum waistcoat that strains over his belly, the gown's wide sleeves pushed back over his thick ginger-striped furry forearms, fitted plum trousers, polished buckled shoes"
+ },
+ "catkin-man/smithing": {
+  "colors": [
+   [
+    "indigo",
+    "#2f1b79"
+   ],
+   [
+    "white",
+    "#f2f0ea"
+   ],
+   [
+    "tan leather",
+    "#c8a878"
+   ]
+  ],
+  "clothing": "an indigo loin wrap knotted at the hip like a fundoshi, his spotted furry chest and belly bare, a white sweat towel round his neck, thick tan leather forge gauntlets, heavy boots"
+ },
+ "catkin-man/animal-handling": {
+  "colors": [
+   [
+    "sage green",
+    "#9caf88"
+   ],
+   [
+    "saddle brown",
+    "#844538"
+   ],
+   [
+    "dusty red",
+    "#a8432a"
+   ]
+  ],
+  "clothing": "a sage-green work shirt buttoned to the collar and straining over his barrel chest, the sleeves rolled up over his patched furry forearms, a dusty-red bandana at his neck, a saddle-brown leather vest, plain brown trousers with a visible bulge at the crotch, worn riding boots"
+ },
+ "dragonkin-man/two-handed-heavy": {
+  "colors": [
+   [
+    "royal purple",
+    "#4b1f7a"
+   ],
+   [
+    "iron grey",
+    "#4a4e52"
+   ],
+   [
+    "black leather",
+    "#1c1717"
+   ]
+  ],
+  "clothing": "a cloak stitched from torn royal-purple enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots"
+ },
+ "dragonkin-man/two-handed-graceful": {
+  "colors": [
+   [
+    "magenta silk",
+    "#c2185b"
+   ],
+   [
+    "gold",
+    "#f3a63f"
+   ],
+   [
+    "pearl white",
+    "#e8e2d6"
+   ]
+  ],
+  "clothing": "a sleeveless magenta silk tunic with a keyhole cut-out from the collar to the navel over his pearl-scaled chest, a gold collar, a gold sash, tight pearl-white trousers with a visible bulge at the crotch, gold ankle cuffs, bare clawed feet"
+ },
+ "dragonkin-man/polearm": {
+  "colors": [
+   [
+    "bottle green",
+    "#024531"
+   ],
+   [
+    "gold",
+    "#c8972c"
+   ],
+   [
+    "black",
+    "#1a1416"
+   ]
+  ],
+  "clothing": "an open-chested bottle-green and gold warlord coat with a high collar and long tails, a gold pauldron on one shoulder, a wide black sash, fitted black leather pants with a visible bulge at the crotch, armored boots"
+ },
+ "dragonkin-man/dual-wield": {
+  "colors": [
+   [
+    "teal",
+    "#1a7a7a"
+   ],
+   [
+    "iron",
+    "#6a6d72"
+   ],
+   [
+    "black leather",
+    "#1c1717"
+   ]
+  ],
+  "clothing": "a heavy iron-studded teal brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a black leather war belt, tight black leather pants with a visible bulge at the crotch, iron-capped boots"
+ },
+ "dragonkin-man/bow": {
+  "colors": [
+   [
+    "olive",
+    "#6b6b2a"
+   ],
+   [
+    "khaki",
+    "#a8a070"
+   ],
+   [
+    "lime green",
+    "#7fbf3f"
+   ]
+  ],
+  "clothing": "a skintight bodysuit painted in mottled olive-and-khaki leaf patterns flecked with lime green, a khaki quiver strap across his chest, a scrap of olive camouflage cloth tied round his horns, a visible bulge at the crotch, soft wrapped boots"
+ },
+ "dragonkin-man/elemental-magic": {
+  "colors": [
+   [
+    "lilac silk",
+    "#c8a2c8"
+   ],
+   [
+    "coin gold",
+    "#e0b030"
+   ],
+   [
+    "ice white",
+    "#eef0f4"
+   ]
+  ],
+  "clothing": "a fitted knee-length lilac dragon-silk dalmatic embroidered with gold coins, belted with a gold chain, his scaled arms bare, a gold armlet on each bicep, tight ice-white breeches with a visible bulge at the crotch, gold-capped boots"
+ },
+ "dragonkin-man/blood-magic": {
+  "colors": [
+   [
+    "obsidian black",
+    "#121016"
+   ],
+   [
+    "blood crimson",
+    "#b0142a"
+   ],
+   [
+    "violet",
+    "#7a3fb0"
+   ]
+  ],
+  "clothing": "blackened half-plate over his obsidian-scaled chest, blood runes painted on his bare scaled arms, a high-collared violet half-cape, tight black leather breeches with a visible bulge at the crotch, black greaves"
+ },
+ "dragonkin-man/fae": {
+  "colors": [
+   [
+    "peach",
+    "#f7cfb0"
+   ],
+   [
+    "sage velvet",
+    "#9caf88"
+   ],
+   [
+    "orchid",
+    "#e2a6dc"
+   ]
+  ],
+  "clothing": "a loose peach peasant blouse slipping off both broad shoulders and laced loosely over his lilac-scaled chest, a garland of fae flowers, an orchid ribbon tied round one horn, snug sage-velvet breeches with a visible bulge at the crotch, bare clawed feet"
+ },
+ "dragonkin-man/mining": {
+  "colors": [
+   [
+    "sapphire blue",
+    "#12337d"
+   ],
+   [
+    "ermine white",
+    "#f4e8e8"
+   ],
+   [
+    "gold",
+    "#ceb11b"
+   ]
+  ],
+  "clothing": "an ermine-trimmed sapphire-blue lord's cloak thrown over his bare scaled shoulders, his heavy pecs and gut bare, gold chains from his hoard across his chest, a wide gold-buckled belt, tight sapphire-blue canvas trousers with a visible bulge at the crotch, iron-toed boots"
+ },
+ "dragonkin-man/cooking": {
+  "colors": [
+   [
+    "mustard",
+    "#c9aa15"
+   ],
+   [
+    "charcoal",
+    "#2e2c2c"
+   ],
+   [
+    "flame red",
+    "#c82a1e"
+   ]
+  ],
+  "clothing": "a mustard butcher's tabard hanging front and back from his shoulders, open at the sides to bare his scaled flanks, a wide flame-red sash wrapped high round his gut, a towel over one shoulder, rolled-up charcoal trousers with a visible bulge at the crotch, sturdy boots"
+ },
+ "dragonkin-man/crafting": {
+  "colors": [
+   [
+    "olive",
+    "#6b6e2e"
+   ],
+   [
+    "peach",
+    "#f7cfb0"
+   ],
+   [
+    "copper",
+    "#b8733a"
+   ]
+  ],
+  "clothing": "a short sleeveless olive canvas smock riding up over his round belly, a copper-studded leather tool belt slung low under it, snug peach work shorts on his plush thighs with a visible bulge at the crotch, copper-buckled work boots"
+ },
+ "dragonkin-man/survival": {
+  "colors": [
+   [
+    "indigo",
+    "#3b2570"
+   ],
+   [
+    "leather brown",
+    "#6d5538"
+   ],
+   [
+    "bone",
+    "#e8dab3"
+   ]
+  ],
+  "clothing": "an indigo sand-cloak worn off one shoulder and belted at the hip, his scarred scaled chest bare, a bone-bead necklace, a long indigo hood-scarf trailing down his back, tight brown leather leggings with a visible bulge at the crotch, wrapped boots"
+ },
+ "dragonkin-man/intimidation": {
+  "colors": [
+   [
+    "black leather",
+    "#161213"
+   ],
+   [
+    "magenta",
+    "#be055e"
+   ],
+   [
+    "silver",
+    "#c0c4c8"
+   ]
+  ],
+  "clothing": "an iron-studded black leather vest open over his bare scaled chest, a magenta cravat with a silver pin, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots"
+ },
+ "dragonkin-man/lore": {
+  "colors": [
+   [
+    "burgundy",
+    "#720831"
+   ],
+   [
+    "compass brass",
+    "#b5893a"
+   ],
+   [
+    "map cream",
+    "#e2d1c2"
+   ]
+  ],
+  "clothing": "the cartographers' guild uniform: a long buttoned burgundy coat covered in map pockets, a brass compass badge, a wide-brimmed hat between his horns, a scroll tube across his back, dark breeches, buckled shoes"
+ },
+ "dragonkin-man/smithing": {
+  "colors": [
+   [
+    "sky blue",
+    "#7ab8e8"
+   ],
+   [
+    "copper",
+    "#b47124"
+   ],
+   [
+    "soot black",
+    "#282624"
+   ]
+  ],
+  "clothing": "only low-slung sky-blue linen work trousers rolled to the knee, held with a copper-buckled belt, with a visible bulge at the crotch, a copper chain with a hammer charm on his bare scaled chest, a soot-black sweat cloth tucked in the belt, bare clawed feet"
+ },
+ "dragonkin-man/doctor": {
+  "colors": [
+   [
+    "executioner black",
+    "#1e1a1c"
+   ],
+   [
+    "linen white",
+    "#fadcce"
+   ],
+   [
+    "olive",
+    "#756224"
+   ]
+  ],
+  "clothing": "a fitted sleeveless black leather executioner's jerkin buttoned high over his broad chest and belly, his heavy scaled arms bare, a white linen sash wound with bandage rolls, tight olive breeches with a visible bulge at the crotch, sturdy boots"
+ },
+ "dragonkin-man/alchemy": {
+  "colors": [
+   [
+    "emerald",
+    "#0c9167"
+   ],
+   [
+    "ruff white",
+    "#f2efe8"
+   ],
+   [
+    "chartreuse",
+    "#97cc32"
+   ]
+  ],
+  "clothing": "a long closed emerald velvet scholar's gown with an oversized white ruff and a row of medals pinned to his chest, brass goggles pushed up between his horns, the sleeves rolled up his beefy scaled forearms, heavy boots",
+  "gear": "a bubbling chartreuse glowing flask and the vial bandolier"
+ },
+ "elf-man/two-handed-graceful": {
+  "colors": [
+   [
+    "moon lavender",
+    "#d5c6eb"
+   ],
+   [
+    "silver",
+    "#c9ced6"
+   ],
+   [
+    "white",
+    "#faf7ef"
+   ]
+  ]
+ },
+ "elf-man/weapon-and-shield": {
+  "colors": [
+   [
+    "white",
+    "#f4f4f0"
+   ],
+   [
+    "emerald",
+    "#0c7d48"
+   ],
+   [
+    "gold",
+    "#b59d36"
+   ]
+  ],
+  "clothing": "a fitted white officer's coat buttoned high with gold epaulettes and emerald facings, white gloves, a white cape lined in emerald, fitted white breeches with a visible bulge at the crotch, gold-trimmed knee boots"
+ },
+ "elf-man/dual-wield": {
+  "colors": [
+   [
+    "plum leather",
+    "#5a2048"
+   ],
+   [
+    "rose pink",
+    "#d9607a"
+   ],
+   [
+    "silver",
+    "#c0c6cc"
+   ]
+  ],
+  "clothing": "a skintight plum leather bodysuit laced up both sides, painted on over his broad chest and arms, two rose-pink knife-harness straps crossed over his chest with silver buckles, a short plum half-cape on one shoulder, the bodysuit tight over his thighs with a visible bulge at the crotch, soft black knee boots"
+ },
+ "elf-man/unarmed": {
+  "colors": [
+   [
+    "jade green",
+    "#3a9e7a"
+   ],
+   [
+    "flour white",
+    "#f0ece2"
+   ],
+   [
+    "iron grey",
+    "#4a4e52"
+   ]
+  ],
+  "clothing": "bare-chested, a short jade-green hakama-style kilt split at the sides over snug shorts with a visible bulge at the crotch, flour dusting his forearms, iron knuckle guards, bare feet"
+ },
+ "elf-man/throwing": {
+  "colors": [
+   [
+    "black",
+    "#161618"
+   ],
+   [
+    "lime green",
+    "#8fd14f"
+   ],
+   [
+    "brass",
+    "#b5913a"
+   ]
+  ],
+  "clothing": "a cropped black leather jerkin baring his abs, lime-green arm wraps, a brass-studded bandolier across his chest, tight black leather pants with lime-green wraps at the calves and a visible bulge at the crotch, black ankle boots"
+ },
+ "elf-man/firearm": {
+  "colors": [
+   [
+    "powder blue",
+    "#b5e9f0"
+   ],
+   [
+    "engraved silver",
+    "#c0c6cc"
+   ],
+   [
+    "jet",
+    "#141418"
+   ]
+  ],
+  "clothing": "an engraved silver half-cuirass over a powder-blue silk shirt with billowing sleeves, a black sash, tight black breeches with a visible bulge at the crotch, tall black cavalry boots"
+ },
+ "elf-man/frost-magic": {
+  "colors": [
+   [
+    "ice blue",
+    "#d6ecf6"
+   ],
+   [
+    "white fur",
+    "#f2f4f6"
+   ],
+   [
+    "indigo",
+    "#2e2a6e"
+   ]
+  ],
+  "clothing": "a high-collared ice-blue robe trimmed in white fur, open down the front over a bare slender chest, an indigo belt, fitted indigo pants with a visible bulge at the crotch, white fur-topped boots"
+ },
+ "elf-man/unorthodox-magic": {
+  "colors": [
+   [
+    "ink black",
+    "#0f1015"
+   ],
+   [
+    "vermilion",
+    "#d03a2a"
+   ],
+   [
+    "pewter grey",
+    "#7d8288"
+   ]
+  ],
+  "clothing": "a fitted ink-black scholar's coat buttoned tight over his broad chest and round belly, a vermilion silk cravat, ink-stained cuffs, a brush case at his hip, tight pewter-grey trousers with a visible bulge at the crotch, buckled shoes"
+ },
+ "elf-man/fae": {
+  "colors": [
+   [
+    "lilac gossamer",
+    "#c8a2c8"
+   ],
+   [
+    "autumn amber",
+    "#c8822a"
+   ],
+   [
+    "moss green",
+    "#4a6a3a"
+   ]
+  ],
+  "clothing": "a sheer lilac gossamer shirt glittering with dew-beads, open to the navel, a cloak of amber autumn leaves, a thorn-and-gold circlet, tight moss-green leggings with a visible bulge at the crotch, bare feet"
+ },
+ "elf-man/holy": {
+  "colors": [
+   [
+    "azure",
+    "#2a7fd4"
+   ],
+   [
+    "sun bronze",
+    "#b8862e"
+   ],
+   [
+    "white",
+    "#f4f2ec"
+   ]
+  ],
+  "clothing": "a sun-bronze scale hauberk to mid-thigh, an azure tabard with a white sunburst over it, a closed bronze gorget, bronze vambraces, fitted white breeches with a visible bulge at the crotch, bronze-capped boots"
+ },
+ "elf-man/animal-companion": {
+  "colors": [
+   [
+    "olive",
+    "#6b8a42"
+   ],
+   [
+    "tan leather",
+    "#c8a878"
+   ],
+   [
+    "bone white",
+    "#e8e0cc"
+   ]
+  ],
+  "clothing": "bare-chested, a feather-trimmed falconer's cowl draped over his shoulders, a long tan leather falconry gauntlet up to the shoulder on one arm, an olive linen wrap tied low at one hip like a sarong over snug shorts with a visible bulge at the crotch, bare feet"
+ },
+ "elf-man/cooking": {
+  "colors": [
+   [
+    "mustard yellow",
+    "#e69d24"
+   ],
+   [
+    "white apron",
+    "#f4f2ec"
+   ],
+   [
+    "blue check",
+    "#2e6891"
+   ]
+  ],
+  "clothing": "an open-collared mustard-yellow shirt with sleeves rolled to the elbow and unbuttoned over a hairy chest, a white apron tied at the waist, a blue check kerchief, snug brown pants with a visible bulge at the crotch, sturdy boots"
+ },
+ "elf-man/crafting": {
+  "colors": [
+   [
+    "bottle green",
+    "#325948"
+   ],
+   [
+    "plum",
+    "#611a56"
+   ],
+   [
+    "brass",
+    "#ba7f37"
+   ]
+  ],
+  "clothing": "a buttoned bottle-green guild smock over his broad chest and round belly, a plum guild tabard in house colors over it, a brass guild badge on the chest, a leather tool harness over the shoulders, snug brown trousers with a visible bulge at the crotch, sturdy boots"
+ },
+ "elf-man/tailoring": {
+  "colors": [
+   [
+    "blush pink",
+    "#e89fc9"
+   ],
+   [
+    "white linen",
+    "#f9efea"
+   ],
+   [
+    "black",
+    "#141414"
+   ]
+  ],
+  "clothing": "a tailored blush-pink waistcoat buttoned tight across his broad chest, a crisp white linen shirt snug over his shoulders and arms with gartered sleeves, a black ribbon tie at the collar, fitted black trousers with a visible bulge at the crotch, black buckled shoes"
+ },
+ "elf-man/survival": {
+  "colors": [
+   [
+    "moss olive",
+    "#69612e"
+   ],
+   [
+    "mustard",
+    "#c89c23"
+   ],
+   [
+    "ghillie bark",
+    "#715d3d"
+   ]
+  ],
+  "clothing": "a fitted hooded tunic sewn all over with strips of moss and bark, laced tight to the throat, a mustard scarf, tight leather pants with a visible bulge at the crotch, wrapped boots"
+ },
+ "elf-man/artistry": {
+  "colors": [
+   [
+    "violet velvet",
+    "#7641b6"
+   ],
+   [
+    "gold",
+    "#d5ba3f"
+   ],
+   [
+    "cream",
+    "#efecd0"
+   ]
+  ],
+  "clothing": "a fitted violet velvet doublet buttoned closed and snug over his broad chest, slashed cream puff sleeves, gold buttons, tight cream hose with a visible bulge at the crotch, soft violet ankle boots, a tilted feathered cap"
+ },
+ "elf-man/lore": {
+  "colors": [
+   [
+    "navy",
+    "#0f3154"
+   ],
+   [
+    "parchment",
+    "#dfdcae"
+   ],
+   [
+    "bronze",
+    "#9f6a34"
+   ]
+  ],
+  "clothing": "full layered navy scholar's robes closed to the throat and belted at the waist, a parchment-colored inner robe, long wide sleeves, a wide bronze-clasped belt hung with scroll cases, soft leather boots"
+ },
+ "elf-man/smithing": {
+  "colors": [
+   [
+    "black leather",
+    "#1e1a18"
+   ],
+   [
+    "cobalt blue",
+    "#1f45a8"
+   ],
+   [
+    "steel",
+    "#8a949e"
+   ]
+  ],
+  "clothing": "a short heavy black leather spark-cape over one shoulder, his chest bare and sweaty, a riveted black leather forge kilt over tight black leather breeches with a visible bulge at the crotch, steel-studded bracers, a soot-stained cobalt-blue headband, iron-capped boots"
+ },
+ "elf-man/doctor": {
+  "colors": [
+   [
+    "mint-green linen",
+    "#a8e0c0"
+   ],
+   [
+    "tan leather",
+    "#b08a5a"
+   ],
+   [
+    "silver",
+    "#c0c6cc"
+   ]
+  ],
+  "clothing": "a barber-surgeon's tan leather apron over a rolled-sleeve mint-green linen shirt laced to the throat, a belt hung with instrument rolls, fitted brown trousers, soft boots"
+ },
+ "human-man/two-handed-heavy": {
+  "colors": [
+   [
+    "mustard yellow",
+    "#d2b627"
+   ],
+   [
+    "iron grey",
+    "#726c77"
+   ],
+   [
+    "black leather",
+    "#221417"
+   ]
+  ],
+  "clothing": "a sleeveless mustard-yellow quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots"
+ },
+ "human-man/unorthodox-melee": {
+  "colors": [
+   [
+    "navy stripe",
+    "#202d6f"
+   ],
+   [
+    "sail white",
+    "#f0eeeb"
+   ],
+   [
+    "cherry red",
+    "#d5113e"
+   ]
+  ],
+  "clothing": "a striped navy-and-white sailor's shirt stretched over his broad chest and round belly, sleeves shoved up over tattooed forearms, a cherry-red neckerchief, tight canvas sailor's trousers rolled at the calf with a visible bulge at the crotch, bare feet"
+ },
+ "human-man/bow": {
+  "colors": [
+   [
+    "hunter green",
+    "#27662e"
+   ],
+   [
+    "black leather",
+    "#1d1d14"
+   ],
+   [
+    "cream",
+    "#ffe0b8"
+   ]
+  ],
+  "clothing": "a sleeveless hunter-green hooded jerkin laced loosely open over his chest, the hood down, a black leather bracer and archer's glove, tight black leather pants with a visible bulge at the crotch, a wide black belt, soft knee-high boots",
+  "gear": "a tall yew longbow and a quiver of cream-fletched arrows"
+ },
+ "human-man/throwing": {
+  "colors": [
+   [
+    "emerald brocade",
+    "#058a4c"
+   ],
+   [
+    "black",
+    "#1f1a1d"
+   ],
+   [
+    "mustard",
+    "#d6a217"
+   ]
+  ],
+  "clothing": "an emerald brocade gambler's waistcoat over a black shirt buttoned to the collar, mustard sleeve garters on his upper arms, a flat-crowned black hat, knife sheaths strapped to both forearms, tight black pants with a visible bulge at the crotch, emerald-laced boots"
+ },
+ "human-man/fire-magic": {
+  "colors": [
+   [
+    "tangerine",
+    "#f28c28"
+   ],
+   [
+    "oxblood leather",
+    "#4a0f12"
+   ],
+   [
+    "gold",
+    "#d4a838"
+   ]
+  ],
+  "clothing": "a sheer tangerine silk shirt worn open and knotted at the waist, its billowing sleeves pushed up, his chest bare in the gap, gold rings on every finger, tight oxblood leather pants with a visible bulge at the crotch, oxblood boots with gold toes"
+ },
+ "human-man/frost-magic": {
+  "colors": [
+   [
+    "navy",
+    "#1b2747"
+   ],
+   [
+    "frosted steel",
+    "#c3ccd4"
+   ],
+   [
+    "snow white",
+    "#f0f0f3"
+   ]
+  ],
+  "clothing": "frost-rimed steel plate: a breastplate moulded to his huge pecs, layered pauldrons, gauntlets, a heavy white fur mantle over his shoulders, a navy tabard skirt, tight grey leather breeches with a visible bulge at the crotch, steel greaves over fur-lined boots"
+ },
+ "human-man/dark-magic": {
+  "colors": [
+   [
+    "black velvet",
+    "#12111b"
+   ],
+   [
+    "emerald",
+    "#008051"
+   ],
+   [
+    "ermine white",
+    "#f2efe8"
+   ]
+  ],
+  "clothing": "a skintight black-and-emerald velvet doublet laced up the front, the laces straining over his huge pecs, skintight black velvet hose with a visible bulge at the crotch, an open emerald royal mantle trimmed with ermine thrown back off his shoulders, black boots with silver buckles"
+ },
+ "human-man/blood-magic": {
+  "colors": [
+   [
+    "ivory leather",
+    "#fff9df"
+   ],
+   [
+    "oxblood",
+    "#561822"
+   ],
+   [
+    "black",
+    "#0b1315"
+   ]
+  ],
+  "clothing": "a skintight ivory leather doublet laced open at the throat, skintight oxblood leather breeches with a visible bulge at the crotch, a short black half-cape, a silver chalice hooked to his belt, thin red scars across both palms"
+ },
+ "human-man/nature": {
+  "colors": [
+   [
+    "bark brown",
+    "#6a3d27"
+   ],
+   [
+    "chartreuse",
+    "#9fc131"
+   ],
+   [
+    "honey gold",
+    "#f3ab41"
+   ]
+  ],
+  "clothing": "bare-chested, a short bark-and-leaf wrap kilt tied at the hips with a chartreuse vine belt, chartreuse vines wrapped round his forearms and calves, barefoot",
+  "gear": "a gnarled oak staff sprouting chartreuse leaves and honey-gold blossoms"
+ },
+ "human-man/athletics": {
+  "colors": [
+   [
+    "red tartan",
+    "#bb0e2f"
+   ],
+   [
+    "black",
+    "#201f16"
+   ],
+   [
+    "cream",
+    "#f8cec3"
+   ]
+  ],
+  "clothing": "a belted red tartan great-kilt worn low on the hips with one end thrown over a shoulder, leaving his chest and abs bare, a black leather sporran, cream wool hose, laced brogues"
+ },
+ "human-man/survival": {
+  "colors": [
+   [
+    "fur grey",
+    "#898784"
+   ],
+   [
+    "lichen olive",
+    "#5c5f3a"
+   ],
+   [
+    "black leather",
+    "#18181a"
+   ]
+  ],
+  "clothing": "a grey fur mantle over his shoulders, a fitted lichen-olive linen shirt laced to the throat and tight across his scarred chest, black leather suspenders, tight black leather pants with a visible bulge at the crotch, fur-wrapped boots"
+ },
+ "human-man/artistry": {
+  "colors": [
+   [
+    "magenta",
+    "#bd2755"
+   ],
+   [
+    "gold",
+    "#d4a54e"
+   ],
+   [
+    "black",
+    "#12141d"
+   ]
+  ],
+  "clothing": "a wide-brimmed magenta cavalier hat with a big gold plume, a magenta ringmaster's tailcoat with gold frogging and long tails, worn open over a black waistcoat unbuttoned low over his hairy chest, short tight black breeches buckled at the knee with a visible bulge at the crotch, tall polished black boots"
+ },
+ "human-man/smithing": {
+  "colors": [
+   [
+    "olive leather",
+    "#6a7b2e"
+   ],
+   [
+    "ember orange",
+    "#ff7a20"
+   ],
+   [
+    "black",
+    "#141214"
+   ]
+  ],
+  "clothing": "a heavy olive leather smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots",
+  "gear": "a forge hammer and tongs holding an ember-orange bar"
+ },
+ "human-man/roguery": {
+  "colors": [
+   [
+    "black",
+    "#141416"
+   ],
+   [
+    "bottle green",
+    "#004c37"
+   ],
+   [
+    "silver",
+    "#c0c6d0"
+   ]
+  ],
+  "clothing": "skintight black thief's leathers fitted to his big pecs and narrow waist, laced at the collar, a short bottle-green cape, a silver-buckled belt of pouches, skintight black leather pants with a visible bulge at the crotch, soft black boots"
+ },
+ "orc-man/polearm": {
+  "colors": [
+   [
+    "navy",
+    "#1c2248"
+   ],
+   [
+    "gunmetal iron",
+    "#565b61"
+   ],
+   [
+    "ochre",
+    "#cd8f23"
+   ]
+  ],
+  "clothing": "a navy tabard with an ochre stripe over a riveted iron brigandine fitted tight to his huge chest, mail sleeves to the wrist, iron pauldrons and gauntlets, a wide ochre belt, tight dark leather breeches with a visible bulge at the crotch, iron greaves over heavy boots"
+ },
+ "orc-man/dual-wield": {
+  "colors": [
+   [
+    "olive",
+    "#6b6b2f"
+   ],
+   [
+    "black",
+    "#18181a"
+   ],
+   [
+    "red",
+    "#c41e3a"
+   ]
+  ],
+  "clothing": "a cropped sleeveless olive vest hanging open over his cut abs, iron-studded black leather bracers, a low-slung black belt with a red-enamelled buckle, tight black leather pants with a visible bulge at the crotch, black boots",
+  "gear": "twin red-handled hand axes"
+ },
+ "orc-man/single-weapon": {
+  "colors": [
+   [
+    "teal leather",
+    "#097573"
+   ],
+   [
+    "wine red",
+    "#7a1f2b"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "clothing": "a fitted teal leather jerkin pinked all over in a punched pattern, buttoned to the throat, a stiff white ruff, a wine-red silk sash, white gloves, slim teal hose with a visible bulge at the crotch, polished shoes with gold buckles"
+ },
+ "orc-man/beast-form": {
+  "colors": [
+   [
+    "woad blue",
+    "#2f5fa8"
+   ],
+   [
+    "black",
+    "#18181a"
+   ],
+   [
+    "bronze",
+    "#8c6a2e"
+   ]
+  ],
+  "clothing": "his trousers already shredded to ragged shorts by the change with a visible bulge at the crotch, a wide black studded gladiator belt, one bronze arm guard, swirling blue woad war paint on his bare chest, barefoot"
+ },
+ "orc-man/throwing": {
+  "colors": [
+   [
+    "linen white",
+    "#ede2d0"
+   ],
+   [
+    "teal",
+    "#077372"
+   ],
+   [
+    "brick red",
+    "#a04e2c"
+   ]
+  ],
+  "clothing": "a skintight sleeveless linen fighting tunic wrapped and tied across his huge pecs, a brick-red sash, a bandolier of throwing axes slung across his chest, leather bracers, tight teal breeches with a visible bulge at the crotch, wrapped shins and sturdy boots"
+ },
+ "orc-man/lightning-magic": {
+  "colors": [
+   [
+    "electric yellow",
+    "#f4e12a"
+   ],
+   [
+    "violet",
+    "#7a3fb0"
+   ],
+   [
+    "black",
+    "#121216"
+   ]
+  ],
+  "clothing": "bare-chested, branching lightning scars across his chest and arms, a violet war-kilt of layered leather over snug shorts with a visible bulge at the crotch, a single violet arm guard, a black storm cloak lined in electric yellow thrown back, steel-capped boots"
+ },
+ "orc-man/faith": {
+  "colors": [
+   [
+    "mail grey",
+    "#7a8070"
+   ],
+   [
+    "indigo",
+    "#253264"
+   ],
+   [
+    "bone white",
+    "#f6d1c8"
+   ]
+  ],
+  "clothing": "a sleeveless mail shirt belted tight over his broad chest, grey ash prayer-marks painted on his bare arms, an indigo stole embroidered with bone-white clan sigils, leather breeches, sandals"
+ },
+ "orc-man/draconic": {
+  "colors": [
+   [
+    "sapphire",
+    "#063c87"
+   ],
+   [
+    "horn black",
+    "#1c2015"
+   ],
+   [
+    "gold",
+    "#d89628"
+   ]
+  ],
+  "clothing": "a sleeveless high-collared sapphire-scaled dragon-hide jerkin worn open over his bare green chest, a crown of curved dragon horns, gold armbands, tight black leather breeches with a visible bulge at the crotch, gold-banded boots",
+  "clothing_subtype": "sapphire dragon-hide jerkin, open",
+  "gear": "a great curved blade, a sapphire dragon spirit roaring up from his horn crown"
+ },
+ "orc-man/tailoring": {
+  "colors": [
+   [
+    "mustard",
+    "#e2ab42"
+   ],
+   [
+    "plum",
+    "#6f3d62"
+   ],
+   [
+    "black",
+    "#111915"
+   ]
+  ]
+ },
+ "orc-man/smithing": {
+  "colors": [
+   [
+    "bronze",
+    "#886e30"
+   ],
+   [
+    "rust red",
+    "#803f1b"
+   ],
+   [
+    "cream",
+    "#edf9c3"
+   ]
+  ],
+  "clothing": "bare-chested, low-slung rust-red work trousers held with a cream rope belt and a visible bulge at the crotch, a bronze torc, a thick leather guard on his hammer arm, heavy boots"
+ },
+ "wolfkin-man/dual-wield": {
+  "colors": [
+   [
+    "black lacquer",
+    "#1d1f18"
+   ],
+   [
+    "indigo",
+    "#1b226d"
+   ],
+   [
+    "silver",
+    "#b5c1ca"
+   ]
+  ],
+  "clothing": "black-lacquered lamellar armor laced with indigo cord: a breastplate shaped to his big chest and a short lamellar skirt, over a fitted sleeveless black kimono baring his furry arms, an indigo sash, fitted black trousers with a visible bulge at the crotch, straw sandals",
+  "gear": "two curved swords, a katana and a shorter wakizashi, in silver-mounted black scabbards at his sash"
+ },
+ "wolfkin-man/unarmed": {
+  "colors": [
+   [
+    "turquoise",
+    "#30c0b8"
+   ],
+   [
+    "black",
+    "#18181a"
+   ],
+   [
+    "white",
+    "#eeeae2"
+   ]
+  ],
+  "clothing": "bare-chested, a black leather pit-fighter's neck collar and one studded black shoulder guard, a turquoise sash knotted at the hip, loose black fighter's trousers belted low with a visible bulge at the crotch, feet wrapped in white tape"
+ },
+ "wolfkin-man/crossbow": {
+  "colors": [
+   [
+    "olive",
+    "#7a6620"
+   ],
+   [
+    "iron",
+    "#4a4e52"
+   ],
+   [
+    "brass",
+    "#ab8846"
+   ]
+  ],
+  "clothing": "a fitted padded olive gambeson laced tight over his broad furry chest with a cream chest-fur ruff at the collar, a brass watchman's lantern at his belt, iron vambraces, tight olive breeches with a visible bulge at the crotch, tall boots"
+ },
+ "wolfkin-man/fire-magic": {
+  "colors": [
+   [
+    "saffron",
+    "#f4b400"
+   ],
+   [
+    "crimson",
+    "#b81c26"
+   ],
+   [
+    "brass",
+    "#b8923a"
+   ]
+  ],
+  "clothing": "a skintight long-sleeved saffron duelling suit with a high stand collar and brass buttons down one side, a crimson flame pattern climbing from the cuffs, a short crimson cape, tight saffron leather pants with a visible bulge at the crotch, black boots with brass shin plates"
+ },
+ "wolfkin-man/blood-magic": {
+  "colors": [
+   [
+    "blood orange",
+    "#c4561c"
+   ],
+   [
+    "hide black",
+    "#141214"
+   ],
+   [
+    "sigil red",
+    "#b3202a"
+   ]
+  ],
+  "clothing": "bare-chested under a wolf-skull cowl and a ragged short blood-orange cape, red sigils daubed on his chest fur, a black hide wrap at the hips over snug shorts with a visible bulge at the crotch, bone arm cuffs, bare paws",
+  "gear": "a jagged bone dagger, a swirling blood-orange moon hanging over his raised paw"
+ },
+ "wolfkin-man/draconic": {
+  "colors": [
+   [
+    "black leather",
+    "#201c20"
+   ],
+   [
+    "teal",
+    "#0f887b"
+   ],
+   [
+    "ember yellow",
+    "#fab62c"
+   ]
+  ],
+  "clothing": "a sleeveless black boiled-leather cuirass embossed with a coiled dragon, his furry arms bare, a teal leather war-skirt, tight leather breeches with a visible bulge at the crotch, iron greaves",
+  "gear": "a curved war-sword, and ember-yellow dragon fire roaring from his jaws in the shape of a dragon's head"
+ },
+ "wolfkin-man/nature": {
+  "colors": [
+   [
+    "sage green",
+    "#9caf88"
+   ],
+   [
+    "bark brown",
+    "#5a3d24"
+   ],
+   [
+    "peach",
+    "#f7cfb0"
+   ]
+  ],
+  "clothing": "a sage-green sleeveless tunic laced loosely open over his furry chest, a peach shawl, a bark-brown leather belt hung with pouches, snug brown trousers with a visible bulge at the crotch, wrapped leather boots"
+ },
+ "wolfkin-man/mining": {
+  "colors": [
+   [
+    "cornflower blue",
+    "#6488d8"
+   ],
+   [
+    "black leather",
+    "#1e1a18"
+   ],
+   [
+    "leather brown",
+    "#65433d"
+   ]
+  ],
+  "clothing": "the miners' guild uniform: a cornflower-blue quilted jacket buttoned to the throat with short sleeves baring his thick furry forearms, the guild's pick badge, a black leather knee-apron, a brown leather miner's helmet with a candle holder, snug trousers with a visible bulge at the crotch, heavy boots"
+ },
+ "wolfkin-man/survival": {
+  "colors": [
+   [
+    "waxed brown",
+    "#5e4a32"
+   ],
+   [
+    "saffron wool",
+    "#f4b400"
+   ],
+   [
+    "slate grey",
+    "#5a6470"
+   ]
+  ],
+  "clothing": "a hooded brown waxed-leather travel greatcoat buttoned to the throat and belted snug over his barrel chest, the sleeves pushed up his thick furry forearms, a saffron wool scarf, a belt of pouches, snug slate-grey trousers with a visible bulge at the crotch, tall laced boots"
+ },
+ "wolfkin-man/animal-handling": {
+  "colors": [
+   [
+    "black suede",
+    "#2a2624"
+   ],
+   [
+    "chestnut leather",
+    "#6c4422"
+   ],
+   [
+    "turquoise",
+    "#30c0b8"
+   ]
+  ],
+  "clothing": "skintight black suede riding leathers: a sleeveless laced suede vest painted on over his big chest and trim waist, his furry arms bare, tight black suede riding pants with a visible bulge at the crotch, chestnut leather chaps with turquoise conchos, tall riding boots"
+ },
+ "wolfkin-man/doctor": {
+  "colors": [
+   [
+    "field leather",
+    "#7a5634"
+   ],
+   [
+    "linen",
+    "#e8e0cc"
+   ],
+   [
+    "powder blue",
+    "#b8d4ec"
+   ]
+  ],
+  "clothing": "an open field-medic's leather jerkin over his furry chest, blood-spattered rolled linen sleeves, a powder-blue healer's sash knotted at the hip, slim trousers with a visible bulge at the crotch, brown boots"
+ },
+ "wolfkin-man/alchemy": {
+  "colors": [
+   [
+    "dark teal leather",
+    "#1f5a5c"
+   ],
+   [
+    "brass",
+    "#b8923a"
+   ],
+   [
+    "azure",
+    "#2a7fd4"
+   ]
+  ],
+  "gear": "glowing azure flasks on the bandolier and a brass dropper"
+ }
+}

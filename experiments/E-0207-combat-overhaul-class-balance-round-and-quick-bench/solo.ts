@@ -32,7 +32,9 @@ function merc(cls: BattleSkill | null, move: string, star: number, L: number, k:
   m.hp = maxHp(m);
   return m;
 }
-const rows: [BattleSkill | null, string][] = [...(['Melee', 'Ranged', 'Magic'] as BattleSkill[]).flatMap(c => classMoves(c).map(mv => [c, mv] as [BattleSkill, string])), [null, 'plain']];
+const only = arg('only', '').split(',').filter(Boolean); // D-0582: --only guarded-strike,blast: just these moves
+const rows: [BattleSkill | null, string][] = [...(['Melee', 'Ranged', 'Magic'] as BattleSkill[]).flatMap(c => classMoves(c).map(mv => [c, mv] as [BattleSkill, string])), [null, 'plain'] as [null, string]]
+  .filter(([, mv]) => !only.length || only.includes(mv));
 const pc = (x: number): string => `${Math.round(x * 100)}%`.padStart(4);
 console.log(`solo fights on ${quests.length} week-1 quests (squad 1, L1-3), each fight from full HP`);
 console.log('move                 star   fights  mean s  normal s  boss s  clock   won');

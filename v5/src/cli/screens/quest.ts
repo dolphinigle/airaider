@@ -1,10 +1,13 @@
 // Text views of the quest module's screens: board, run, reward, market (quest agent's file).
 
-import type { Drop, GameState, Quest, QuestNode } from '../../engine/types';
-import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, merchantStall, isHalt, projectDims, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView } from '../../engine/index';
+import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
+import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView } from '../../engine/index';
 import { mercLine, unitName, type Render } from './common';
 import { metLines } from './roster';
 import { chipText } from './fight';
+
+/** D-0583: a merc's place passive on its squad slot (Melee ` +10%` at the front and ` −10%` behind, Ranged the opposite, the rest nothing). */
+const placeMark = (m: Merc, front: boolean): string => { const b = placeBonus(m, front); return b ? ` ${b > 0 ? '+' : '−'}${Math.round(Math.abs(b) * 100)}%` : ''; };
 
 const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : ticketShown(d.ticket)); // D-0466: its leans as data
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -52,7 +55,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const wv = worldView(s); // D-0521: the board's world level, the line the GUI's shield chip shows
     const out = [...(wv ? [`🛡 ${wv.line} (the land's threat grows with your Prestige; quests are set to it)`] : []), ...s.quest.board.flatMap((q, i) => questCard(s, q, i, q.id === plan.quest))];
     const ms = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean);
-    out.push(sel ? `Plan: ${sel.title} · squad ${ms.map(m => m.name).join(', ') || '(empty)'} (${ms.length}/${sel.size}${ms.length > 1 ? ', the first holds the front and takes the hits' : ''}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits)` : 'Plan: none yet (pick a quest or skip)');
+    out.push(sel ? `Plan: ${sel.title} · squad ${ms.map((m, i) => `${m.name}${placeMark(m, i === 0)}`).join(', ') || '(empty)'} (${ms.length}/${sel.size}${ms.length > 1 ? ', the first holds the front and takes the hits' : ''}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits)` : 'Plan: none yet (pick a quest or skip)');
     const step = nextSquadStep(s);
     if (step) out.push(`Next squad size: ${step.size} once a ${step.size === 2 ? '2nd' : '3rd'} fighter reaches Lv ${step.level} (now Lv ${step.best})`);
     if (targetingOpen(s)) out.push(`War Room target (next week): ${s.quest.target.kinds.join(', ') || 'none'}${s.quest.target.good ? ` · wanted ${s.quest.target.good}` : ''}`);

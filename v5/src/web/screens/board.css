@@ -95,6 +95,7 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-slot .k-slot:not(.s-filled) { background: var(--dark-2); border-color: var(--dark-muted); }
 .qb-slot .k-slot-ic.plus { color: var(--dark-muted); }
 .qb-dock .k-slot.s-locked { background: var(--dark-track); border-color: var(--dark-2); }
+.qb-place { position: absolute; right: -6px; top: -10px; z-index: 2; } /* D-0583: the place passive chip */
 .qb-front { position: absolute; left: -8px; top: -10px; z-index: 2; font-size: var(--i-md); font-family: "Game Emoji", var(--body); }
 .qb-up { width: 28px; height: 40px; padding: 0; border: 1px solid var(--edge); border-radius: var(--r); background: var(--dark-2); color: var(--dark-ink);
   font: 700 var(--t-md)/1 var(--body); cursor: pointer; }

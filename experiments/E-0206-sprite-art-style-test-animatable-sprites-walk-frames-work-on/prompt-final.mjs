@@ -15,12 +15,13 @@ export const SPEC_FIELDS = {
   name: 'Race and role in three or four words, e.g. "Wolfkin greatsword vanguard". Drawn as "an attractive <name>".',
   race: 'human | elf | orc | wolfkin | catkin | dragonkin.',
   gender: '"man" or "woman".',
-  furry: 'true for furry men (wolfkin, catkin), "scales" for dragonkin men, false for everyone else (all women are human-skinned).',
+  furry: 'true for furry men (wolfkin, catkin; the sheet says furry), "scales" for dragonkin men, false for everyone else (ears-only men and all women are human-skinned).',
   body: 'The build in one phrase, adult. Furry men: put "furry" on the muscle words ("huge furry pecs").',
   face: 'Hair or fur, skin, eyes and the features that make the face theirs. Furry men: name a lighter muzzle and chest color.',
   details: 'One or two small marks: a scar, an earring, a pin.',
-  clothes: 'The outfit, top to boots, whole and well kept.',
-  gear: 'The weapon or tools they carry.',
+  clothes: 'The outfit, top to boots, whole and well kept; a ragged outfit only when the sheet chose one (D-0586).',
+  gear: 'The weapon or tools they carry, and a companion if the sheet gives one (at most tiger-sized, D-0586).',
+  transform: 'Beast form mercs only (D-0580, D-0586): the beast form they change into, one line. Shown only where a pose names it.',
   colors: 'Three color names, main first; a [name, hex] pair is fine, only the name is used.',
   persona: 'Optional archetype word or two, e.g. "Golden himbo".',
   personality: 'Traits first, then "; " and one telling habit. The sprite call uses only the traits.',
@@ -33,9 +34,10 @@ export const SPEC_FIELDS = {
     attack: 'The signature attack to the right, written for a box twice as wide as the others: the body on the left, the reach on the right.',
     hurt: 'Hit from the right, and what tears. The only pose with torn clothes.',
     victory: 'The win pose.',
+    windup: 'The wind-up before the attack, matched to it (same stance, the weapon or spell drawn back); Beast form mercs show the change under way (D-0586). Left out, the template line is used.',
     serious: 'A hard, held pose from their persona and kit (D-0566). It varies per merc.',
-    leisure: 'Their own off-duty moment, held, with one small thing in hand; reads apart from rest (D-0567).',
-    rest: '{ pose, a, b }: one compact off-duty rest (sitting, eating, dozing) and the small change in frame A and in frame B, so A and B loop (D-0566, D-0568).',
+    leisure: 'Their own off-duty moment, held, from what they like or probably like (D-0567, D-0586); varies and reads apart from rest.',
+    rest: '{ pose, a, b }: one compact off-duty rest (sitting, eating, dozing, etc.) and the small change in frame A and in frame B, so A and B loop (D-0566, D-0568).',
     work: '{ trade, pose, a, b }: the top non-battle skill as one motion with the tool and at most one small object; a and b are the two ends of the motion (default: its start and its end).',
   },
 };
@@ -73,10 +75,12 @@ const persona = sp => `${sp.persona ? (PERSONA_TEXT[sp.persona.toLowerCase()] ??
 // The designer, 2026-11-13, on the Fable pass's splash: "for splash art, going out of border is fine. the before one is better than the new one."
 // So call 1 is the accepted round-9 draw-c text again (the expression in the Subject, no NEAT, the r9 framing), minus only its "fit inside the
 // panel with room to spare" clause.
-const subjectFull = sp => `${who(sp)}; ${sp.face}; ${sp.expression}; personality: ${persona(sp)}${sp.personality}; ${sp.details}; wearing ${sp.clothes}; carrying ${sp.gear}; color scheme: ${colorText(sp.colors)}`;
+// Beast form (D-0586): the subject names the beast form as an ability; only the boxes whose pose names it draw it.
+const beast = sp => sp.transform ? `; in battle can change into ${sp.transform}, drawn only where a box says so, otherwise ${sp.gender === 'woman' ? 'her' : 'his'} own self` : '';
+const subjectFull = sp => `${who(sp)}; ${sp.face}; ${sp.expression}; personality: ${persona(sp)}${sp.personality}; ${sp.details}; wearing ${sp.clothes}; carrying ${sp.gear}${beast(sp)}; color scheme: ${colorText(sp.colors)}`;
 // Call 2 sees the character in the reference image, so it gets less: the build, the face line (without it the hair drifted long), the traits,
 // the outfit and the gear (what the poses and the hurt tears name). The splash expression stays out: each box has its own.
-const subjectShort = sp => `${who(sp)}; ${sp.face}; ${persona(sp)}${sp.personality.split(';')[0]}; wearing ${sp.clothes}; carrying ${sp.gear}`;
+const subjectShort = sp => `${who(sp)}; ${sp.face}; ${persona(sp)}${sp.personality.split(';')[0]}; wearing ${sp.clothes}; carrying ${sp.gear}${beast(sp)}`;
 
 // ───────────────────────────── CALL 1: splash and four faces ─────────────────────────────
 // FIXED: the 768 + 256 layout (D-0565).
@@ -102,7 +106,7 @@ export function splashFacesPrompt(sp) {
     SPLASH_LAYOUT,
     `Splash: ${splashFrame(sp)}; ${sp.poses.splash}.`,                                                // FIXED frame; SLOT pose
     `Portraits: ${portraits(sp)}. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`, // FIXED frame; SLOT looks
-    'In the splash the clothes are whole and undamaged.',                                              // FIXED art rule (r9 c wording)
+    ragged(sp) ? 'In the splash the clothes are worn exactly as described, no further damage.' : 'In the splash the clothes are whole and undamaged.',                                              // FIXED art rule (r9 c wording)
     STYLE,
     RENDER,
     SPLASH_BG,
@@ -134,7 +138,11 @@ const PROPS = 'The leisure, rest and work boxes show only the character, what th
 const FRAMES = 'Each A and B pair, and the wind-up with the attack, are animation frames: the same character at the same size, the body in the same spot inside its box, only the pose changing. The walk alternates step, passing, step, passing, so its two frames have clearly different leg outlines. The attacker stands in the left half of the wide box and the reach fills the right half.';
 // FIXED: scale and framing, r13's wording with the whole-body sentence folded in.
 const SCALE = 'All sprites face right, toward the enemy side, unless the pose says otherwise, and share one scale, each standing on a ground line just above the bottom of its box, the standing height about 75% of the box height. Every box is self-contained: the whole body, head to feet, and everything in the pose fit inside that one box; nothing touches or crosses a box line; for example, a long weapon held at rest is angled up to fit, and a long spell or weapon effect is drawn short, a burst just leaving the hand or weapon.';
-const CLOTHES = `Outside the hurt box ${WHOLE}.`;
+// D-0586: a ragged outfit is a clothing choice (about one per table, clothing_subtype "ragged"): it keeps its own wear in every box, and hurt adds the new tears.
+const ragged = sp => /\b(torn|tattered|ragged|frayed|shredded|scorched|slashed)\b/i.test(sp.clothes);
+const CLOTHES_RAGGED = 'Every box wears the splash outfit, nothing taken off, added or changed; outside the hurt box it looks exactly as in the splash, the same worn edges and no new tears.';
+// The designer, 2026-11-14: "the merc should wear the same clothes on every pose EXCEPT hur tpose".
+const CLOTHES = `Every box wears the splash outfit, nothing taken off, added or changed; outside the hurt box ${WHOLE}.`;
 // FIXED: the sprite style (mini anime), one line. The splash's STYLE line is left out of this call: sheets drawn with and without it
 // looked the same.
 export const MINI = 'Style: stylized "mini" anime game sprites with compact heroic proportions about 3.5 heads tall: big head, broad body, big hands and feet, clearly a grown adult with a mature adult face and the same build (muscles, curves) as the splash; modern anime cel shading with crisp clean lineart, a thick dark outline of even weight, smooth flat cel colors with one hard shadow tone and one glossy highlight, vivid saturated colors, simple bold shapes that read at small size.';
@@ -152,10 +160,10 @@ export function spritePrompt(sp) {
     // SLOTS: serious, hurt, victory, work
     `Middle row, left to right: 6 serious, ${p.serious}; 7 hurt by a blow from the right, ${p.hurt}, clothes torn and scuffed in this pose only (${hurtTears(sp)}); 8 victory, ${p.victory}; 9 work A, ${w.a ?? 'the start of the motion'}; 10 work B, ${w.b ?? 'the end of the motion'}. The work is ${w.trade.toLowerCase()}: ${w.pose}. ${PROPS}`,
     // SLOT: attack
-    `Bottom row, left to right: 11 walk A, the weapon carried as in idle, ${STEP}; 12 walk B, the weapon carried the same way, ${PASSING}; 13 attack wind-up, ${WINDUP}; 14 (wide) attack to the right, ${p.attack}.`,
+    `Bottom row, left to right: 11 walk A, the weapon carried as in idle, ${STEP}; 12 walk B, the weapon carried the same way, ${PASSING}; 13 attack wind-up, ${p.windup ?? WINDUP}; 14 (wide) attack to the right, ${p.attack}.`,
     FRAMES,
     SCALE,
-    CLOTHES,
+    ragged(sp) ? CLOTHES_RAGGED : CLOTHES,
     MINI,
     SPRITE_BG,
   ].join('\n');

@@ -7,7 +7,7 @@ import { newGame, fightMerc, maxHp, estimateFight } from '../../v5/src/engine/in
 import { makeFoes, runFight } from '../../v5/src/engine/fight';
 import { newMerc, rollBattleSkill } from '../../v5/src/engine/roster';
 import { seedRng } from '../../v5/src/engine/rng';
-import { classMoves, type BattleMod, type BattleSkill, type DamageType } from '../../v5/src/engine/data';
+import { MOVES, classMoves, type BattleMod, type BattleSkill, type DamageType } from '../../v5/src/engine/data';
 import type { FightMerc, GameState, Merc, Quest } from '../../v5/src/engine/types';
 
 const arg = (k: string, d: string): string => { const i = process.argv.indexOf(`--${k}`); return i >= 0 ? process.argv[i + 1]! : d; };
@@ -73,12 +73,31 @@ const row = (name: string, t: Tally): string =>
 const CLASSES: BattleSkill[] = ['Melee', 'Ranged', 'Magic'];
 const one = (c: BattleSkill, L: number) => (k: number) => [0, 1, 2].map(i => merc(c, pickMove(c, k + i), L));
 const twoMS = (L: number) => (k: number) => [merc('Melee', pickMove('Melee', k), L), merc('Melee', pickMove('Melee', k + 1), L), merc('Spirit', pickMove('Spirit', k), L)];
+const oneM2S = (L: number) => (k: number) => [merc('Melee', pickMove('Melee', k), L), merc('Spirit', pickMove('Spirit', k), L), merc('Spirit', pickMove('Spirit', k + 1), L)];
 // D-0561 item 15: class parity on one plain three-foe fight (no boss) at equal level and stars, the foes some levels up so the wins spread
 console.log('-- class parity: one plain 3-foe fight from full HP (D-0561 item 15: within 10 points; Spirit as the third of two Melee) --');
 for (const [L, up] of [[5, Number(arg('up5', '4'))], [12, Number(arg('up12', '3'))]] as const) {
   const q = quest(L + up, [], 3, null, null, true);
   const cells = CLASSES.map(c => `${c} ${pc(play(one(c, L), q).wins / RUNS)}`);
-  console.log(`  merc L${L}, foes L${L + up}: ${cells.join(' · ')} · 2 Melee + Spirit ${pc(play(twoMS(L), q).wins / RUNS)} · no skill ${pc(play(k => [0, 1, 2].map(() => merc(null, null, L)), q).wins / RUNS)}`);
+  console.log(`  merc L${L}, foes L${L + up}: ${cells.join(' · ')} · 2 Melee + Spirit ${pc(play(twoMS(L), q).wins / RUNS)} · Melee + 2 Spirit ${pc(play(oneM2S(L), q).wins / RUNS)} · no skill ${pc(play(k => [0, 1, 2].map(() => merc(null, null, L)), q).wins / RUNS)}`);
+  // D-0583: --place: the order of one squad (Melee in front of two Ranged, and the reverse), the place passive's effect
+  if (process.argv.includes('--place')) {
+    const mr = (k: number) => [merc('Melee', pickMove('Melee', k), L), merc('Ranged', pickMove('Ranged', k), L), merc('Ranged', pickMove('Ranged', k + 1), L)];
+    console.log(`    order: Melee, Ranged, Ranged ${pc(play(mr, q).wins / RUNS)} · Ranged, Ranged, Melee ${pc(play(k => mr(k).reverse(), q).wins / RUNS)}`);
+  }
+}
+// D-0582: --moves: each move alone in its class on the same fight, 3 of it (a Spirit move: as the third of two Melee)
+if (process.argv.includes('--moves')) {
+  console.log('-- each move: 3 of it on the plain fight (a Spirit move: 2 Melee + it) --');
+  for (const [L, up] of [[5, Number(arg('up5', '4'))], [12, Number(arg('up12', '3'))]] as const) {
+    const q = quest(L + up, [], 3, null, null, true);
+    for (const c of [...CLASSES, 'Spirit'] as BattleSkill[]) {
+      const cells = classMoves(c).map(mv => `${MOVES[mv]!.name} ${pc(play(c === 'Spirit'
+        ? k => [merc('Melee', pickMove('Melee', k), L), merc('Melee', pickMove('Melee', k + 1), L), merc('Spirit', mv, L)]
+        : () => [0, 1, 2].map(() => merc(c, mv, L)), q).wins / RUNS)}`);
+      console.log(`  L${L} v L${L + up} ${c.padEnd(7)} ${cells.join(' · ')}`);
+    }
+  }
 }
 // each trait's class edge: the same fight with the trait
 console.log("-- each trait: one fight, 3 of a class (the trait's own class should do visibly better) --");

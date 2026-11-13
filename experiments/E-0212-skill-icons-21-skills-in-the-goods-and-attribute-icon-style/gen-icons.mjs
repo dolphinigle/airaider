@@ -1,4 +1,4 @@
-// E-0211: the 21 skill icons, E-0205's keyed icon recipe (pure magenta ground, 3x3 sheet, cut to 256 px transparent PNGs by cut.py),
+// E-0212: the 21 skill icons, E-0205's keyed icon recipe (pure magenta ground, 3x3 sheet, cut to 256 px transparent PNGs by cut.py),
 // on gpt-image-2.5-sunburst at low (D-0570), through the OpenAI Batch API (D-0581; batch-test.mjs of E-0206 is the pattern).
 // Designer, 2026-11-13: "also use gpt 2.5 to generate good looking icons for the skills".
 //   node gen-icons.mjs submit [sheet,...]   one batch, one request per sheet; writes raw/batch-<tag>.json

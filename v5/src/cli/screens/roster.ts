@@ -25,8 +25,8 @@ const skillRow = (m: Merc, k: SkillName): string => {
   const sb = skillBar(m, k);
   const capped = t < v.level ? ` (Morale cap ${t})` : '';
   // D-0325, D-0332, D-0334: every skill shows its attribute and the level it works at ("works at 6 with CON 12", INT's 1% on a non-battle skill); a battle skill's is the level its ability fights at (floored at 1)
-  const a = skillAttr(k), eff = isBattleSkill(k) ? abilityLevel(m, k) : effLevel(m, k), at = ` ${a}${r1(eff) !== r1(t) ? ` (works at ${r1(eff)} with ${levelWhy(m, k)})` : ''}`;
-  return `${k} ${starText(v.star)} L${v.level}${capped} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}${sb.frozen ? ' STOPPED' : sb.full ? ' HELD' : ''}`;
+  const a = skillAttr(k), eff = isBattleSkill(k) && k === m.battle[0]?.skill ? abilityLevel(m, k) : effLevel(m, k), at = ` ${a}${r1(eff) !== r1(t) ? ` (works at ${r1(eff)} with ${levelWhy(m, k)})` : ''}`;
+  return `${k}${isBattleSkill(k) && k !== m.battle[0]?.skill ? ' (combat skill, does not fight)' : ''} ${starText(v.star)} L${v.level}${capped} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${P.roster.skillXpToNext[v.level] ?? '-'}${sb.frozen ? ' STOPPED' : sb.full ? ' HELD' : ''}`;
 };
 
 /** What the level-up click changes, as the GUI's Level up tip (levelUpPreview): "Level up to 5: HP 120 → 144 · wage 12 → 13 · Power 104 → 110". */
@@ -60,7 +60,7 @@ function fighterLines(s: GameState, m: Merc): string[] {
 
 /** The merc card (ui-ai.md screen table): everything on the card as text. */
 function mercCard(s: GameState, m: Merc): string[] {
-  const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k)); // D-0332: battle skills sit in the skills list too
+  const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k) || k !== m.battle[0]?.skill); // D-0332; D-0585: a second combat skill lists with the work skills
   return [
     mercLine(s, m),
     `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · ${gateText(s, m)} · wage ${wage(m)} · joined week ${m.joined}`,
@@ -76,7 +76,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     ...fighterLines(s, m),
     `  Work skills: ${work.map(k => skillRow(m, k)).join(' · ')}`,
     ...starUpLines(s, m), // D-0308, D-0468, D-0474: every skill's next ½★ and its cost (the listed su<k> choices buy it)
-    `  Traits: ${m.traits.map(t => `${t.name} (${t.kind})`).join(', ')}`,
+    `  Traits: ${m.traits.map(t => `${t.name} (${t.kind}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
     `  Injuries: ${m.injuries.map(i => `${i.name} ${i.attr} ${signedTenths(P.roster.injuryAttrTenths)}`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries})`,
     ...slotLines(s, m),
   ];
@@ -93,7 +93,7 @@ function captiveCard(s: GameState, c: Merc): string[] {
     ...(c.speech ? [`  Voice: ${c.speech}`] : []),
     ...voiceExamples(c).map(text => `  “${text}”`),
     `  Skills (BASE levels): ${ALL_SKILLS.filter(k => c.skills[k]).map(row).join(' · ')}`,
-    `  Traits: ${c.traits.map(t => `${t.name} (${t.kind})`).join(', ')}`,
+    `  Traits: ${c.traits.map(t => `${t.name} (${t.kind}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
   ];
 }
 

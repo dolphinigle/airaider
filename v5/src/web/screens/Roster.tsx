@@ -9,7 +9,7 @@
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { JOBS, MOVES, isWorkSkill } from '../../engine/data';
-import { P, awayIds, bestSkill, hungerStatus, jobOf, levelGate, maxHp, power, skillLevel, trainedLevel, unitStar } from '../../engine/index';
+import { P, awayIds, bestSkill, hungerStatus, jobOf, levelGate, maxHp, power, skillLevel, styleText, trainedLevel, unitStar } from '../../engine/index';
 import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
 import { Rest } from './parts';
@@ -50,7 +50,7 @@ function Peek({ m }: { m: Merc }) {
   return (
     <span className="ro-peek" aria-hidden="true">
       <span className="ro-prow">
-        {m.battle.map(b => <Chip key={b.skill} size="sm" icon={<SkillIcon skill={b.skill} />} n={trainedLevel(m, b.skill)} tip={[`${b.skill}: ${b.name}`, `${m.skills[b.skill]?.star ?? 0}★ · ${MOVES[b.move]?.rule ?? ''}`, `${b.style}${b.weapon ? ` (${b.weapon})` : ''}`]} />)}
+        {m.battle.map(b => <Chip key={b.skill} size="sm" icon={<SkillIcon skill={b.skill} />} n={trainedLevel(m, b.skill)} tip={[`${b.skill}: ${b.name}`, `${m.skills[b.skill]?.star ?? 0}★ · ${MOVES[b.move]?.rule ?? ''}`, styleText(m)]} />)}
         {!m.battle.length && <span className="ro-weak" {...tip([m.plainHit, `no combat skill: a plain hit on ${bestSkill(m)} ${Math.floor(skillLevel(m, bestSkill(m)))}, half strength`])}><span className="ro-wic"><SkillIcon skill={bestSkill(m)} /></span>½</span>}
       </span>
       <span className="ro-prow">

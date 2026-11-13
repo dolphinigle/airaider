@@ -313,8 +313,36 @@ export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number, b
     const hint = (BACKGROUND_STYLES[background] ?? []).filter(x => fits.includes(x)).slice(0, n);
     styles = [...hint, ...pickSome(r, fits.filter(x => !hint.includes(x)), n - hint.length)];
   }
-  return { skill, move, mods, name: MOVES[move]!.name, style: styles[0]!, weapon: '', ...(type ? { type } : {}), deal: { moves, offer, take: mods.length, styles, ...(elements ? { elements } : {}) } };
+  return { skill, move, mods, name: MOVES[move]!.name, ...(type ? { type } : {}), deal: { moves, offer, take: mods.length, styles, ...(elements ? { elements } : {}) } };
 }
+
+/** D-0584: the fighting skill's style trait as dealt: the engine's pick (the deal's first), no weapon until the fight call names one. */
+export const styleTrait = (b: BattleSkillState): Trait => ({ kind: 'style', name: b.deal!.styles[0]!, skill: b.skill });
+/** D-0584, D-0585: a merc's fighting style trait (the first style trait; its skin is the exact weapon or school), none without a combat skill. */
+export const styleOf = (m: Pick<Merc, 'traits'>): Trait | undefined => m.traits.find(t => t.kind === 'style');
+/** D-0585: of a merc's combat skills in roll order, the one that fights: the higher star, a tie the first rolled. */
+export const fightingSkill = (skills: Merc['skills'], order: readonly BattleSkill[]): BattleSkill | undefined =>
+  order.reduce<BattleSkill | undefined>((a, k) => (a === undefined || (skills[k]?.star ?? 0) > (skills[a]?.star ?? 0) ? k : a), undefined);
+/** D-0585: the second combat skill's style, final at the roll: its background's hint, else one of its class's (race rules, D-0580), never one the fighting style's deal holds. */
+function secondStyle(r: RngState, skill: BattleSkill, race: string, background: string, not: readonly string[]): Trait {
+  const fits = FIGHT_STYLES[skill].filter(x => styleFits(x, race) && !not.includes(x));
+  return { kind: 'style', name: (BACKGROUND_STYLES[background] ?? []).find(x => fits.includes(x)) ?? pick(r, fits), skill };
+}
+/**
+ * D-0584, D-0585: a merc's combat from its combat skills (roll order): the fighting skill's state (kept from `prev` where it is
+ * the same class) and one style trait per combat skill, the fighting one's first (kept from `prev` where its class is kept).
+ */
+export function rollCombat(r: RngState, skills: Merc['skills'], order: readonly BattleSkill[], background: string, race: string, prev?: Pick<Merc, 'battle' | 'traits'>): { battle: BattleSkillState[]; styles: Trait[] } {
+  const fight = fightingSkill(skills, order), second = order.find(k => k !== fight);
+  if (!fight) return { battle: [], styles: [] };
+  const b = prev?.battle.find(x => x.skill === fight) ?? rollBattleSkill(r, fight, skills[fight]!.star, background, race);
+  const old = (k: BattleSkill): Trait | undefined => prev?.traits.find(t => t.kind === 'style' && t.skill === k);
+  const first = old(fight) ?? styleTrait(b), deal = b.deal?.styles ?? [first.name], kept = second && old(second);
+  const two = !second ? undefined : kept && !deal.includes(kept.name) ? { kind: 'style' as const, name: kept.name, skill: second } : secondStyle(r, second, race, background, deal);
+  return { battle: [b], styles: two ? [first, two] : [first] };
+}
+/** A merc's fighting style in words, "Polearm (halberd)" ('' without one). */
+export const styleText = (m: Pick<Merc, 'traits'>): string => { const t = styleOf(m); return t ? `${t.name}${t.skin ? ` (${t.skin})` : ''}` : ''; };
 
 /**
  * D-0556 item 1 (D-0331's rule): the skill a merc with no combat skill fights with: its highest-star non-combat skill, ties to
@@ -424,7 +452,7 @@ function rollWants(r: RngState, race: Race): Want[] {
 /**
  * Build a merc (or thrall: the same generator, D-0299) at Lv 1 with every trained skill at 1 (mercs.md Open details).
  * D-0466 item 1: the ticket's leans roll first, each at its strength's chance. mercs.md "Rolling a merc's skills": 1 battle count
- * 50/10/40 (at least the battle-skill leans that applied); 2 starred count (battle skills share one slot); the skill leans that
+ * 0 / 1 / 2 (P.roster.battleCount; at least the battle-skill leans that applied); 2 starred count (D-0585: a slot each combat skill); the skill leans that
  * applied take their slots first (a slot is added where they outnumber them), each star on the one curve with the stars below the
  * lean removed (a floor, D-0466 item 3); 3 every other slot's star on the one fixed curve (D-0464 item 1); 4 one wild non-battle
  * skill; 5 the deal (2 × the rest, background ×1.5, minimum stars held back); 6 the engine picks the rest from the deal and hands
@@ -440,12 +468,12 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const race = (trait('race') as Race | undefined) ?? pick(r, RACES), gender = trait('gender') ?? pick(r, GENDERS), background = pick(r, Object.keys(BACKGROUNDS));
   const skew = BACKGROUNDS[background] ?? [];
   const lw = hit.filter(l => l.group === 'Skill' && isWorkSkill(l.name)).map(l => l.name as WorkSkill);
-  const lb = hit.filter(l => l.group === 'Skill' && isBattleSkill(l.name)).map(l => l.name as BattleSkill).slice(0, 1); // D-0556: 0 or 1 combat skill
+  const lb = hit.filter(l => l.group === 'Skill' && isBattleSkill(l.name)).map(l => l.name as BattleSkill).slice(0, 2); // D-0585: 0, 1 or 2 combat skills
   const leanFloor = (k: SkillName): number => Math.max(hit.find(l => l.group === 'Skill' && l.name === k)?.star ?? 1.5, minStar(k));
 
-  const nBattle = Math.max(lb.length, opts.battle ?? weighted(r, [0, 1] as const, n => p.battleCount[n]!)); // 1 (D-0561 item 3: 0 or 1)
+  const nBattle = Math.max(lb.length, opts.battle ?? weighted(r, [0, 1, 2] as const, n => p.battleCount[n]!)); // 1 (D-0585: 0, 1 or 2)
   const count = weighted(r, p.starredCount, x => x[1])[0];                                                   // 2
-  const slots = Math.max(1, count - (nBattle ? 1 : 0), lw.length), freeN = slots - lw.length;               // non-battle slots, the leans' first
+  const slots = Math.max(1, count - nBattle, lw.length), freeN = slots - lw.length;                         // non-battle slots, the leans' first (D-0585: a slot each combat skill)
   const restN = Math.max(0, freeN - 1);                                                                      // wild + combat slot
   const leanStars = [...lw, ...lb].map(k => rollCurve(r, leanFloor(k)));                                       // D-0466 item 3: a floor
   const workStars = Array.from({ length: freeN }, () => rollCurve(r));                                       // 3
@@ -465,13 +493,13 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   picked.forEach((b, i) => { skills[b] = { star: pStars[i]!, level: 1, xp: 0 }; });
   const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits, then the room's wants
-  const battleStates = battle.map(b => rollBattleSkill(r, b, skills[b]!.star, background, race)), traits = rollTraits(r, race, gender, background, body), wants = rollWants(r, race);
+  const combat = rollCombat(r, skills, battle, background, race), battleStates = combat.battle, traits = rollTraits(r, race, gender, background, body), wants = rollWants(r, race);
   // D-0427, D-0431: its room's (a thrall's cell's) slot Type and its equipped slot's, dealt last so the earlier draws keep their order
   const roomAsk = dealAsk(r, held ? 'cell' : 'room'), equipAsk = held ? [] : dealAsk(r, 'equip');
 
   const m: Merc = {
     id, name: fallbackName(s, id), thrall: !!opts.thrall, ...(opts.captive ? { captive: true } : {}), level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
-    battle: battleStates, plainHit: battleStates.length ? '' : MOVES.plain!.name, traits, injuries: [],
+    battle: battleStates, plainHit: battleStates.length ? '' : MOVES.plain!.name, traits: [...traits, ...combat.styles], injuries: [],
     morale: 0, needs: {}, moraleLevel: 1, wants, roomAsk, equipAsk, persona: '', backstory: backstoryLine(s, id, background, race, held),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
     // the result never claims a skill the unit lacks (a third battle lean on an old ticket finds no slot: no)
@@ -768,13 +796,13 @@ const STYLE_ART: Record<string, string> = {
 const CLASS_ART: Record<string, string> = { Melee: 'single-weapon', Ranged: 'shooting', Spirit: 'holy-magic', Fire: 'fire-magic', Frost: 'frost-magic', Lightning: 'lightning-magic', Chaos: 'dark-magic' };
 const slug = (x: string): string => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 /** D-0327: the fixed-set sheet a merc or thrall shows, "<race>-<gender>/<skill slug>" ("orc-woman/two-handed"), from its top skill
- * that has art (ART_PENDING left out); a combat skill's by its style (D-0561 item 13); null while its race, gender or skills are
+ * that has art (ART_PENDING left out); a combat skill's by its style trait (D-0561 item 13, D-0584); null while its race, gender or skills are
  * not known (the GUI keeps the silhouette). */
 export function artKey(m: Pick<Merc, 'skills' | 'traits'> & { battle?: Merc['battle'] }): string | null {
   const race = ART_RACE[m.traits.find(t => t.kind === 'race')?.name as Race], gender = m.traits.find(t => t.kind === 'gender')?.name, top = topSkill(m, ART_PENDING);
   if (!race || !gender || !top) return null;
-  const b = isBattleSkill(top) ? m.battle?.find(x => x.skill === top) : undefined;
-  const art = isBattleSkill(top) ? STYLE_ART[b?.style ?? ''] ?? CLASS_ART[top === 'Magic' ? b?.type ?? 'Fire' : top] ?? 'single-weapon' : slug(top);
+  const b = isBattleSkill(top) ? m.battle?.[0] : undefined, cls = b?.skill ?? top; // D-0585: a second combat skill never picks the art: the fighting one does
+  const art = isBattleSkill(top) ? STYLE_ART[styleOf(m)?.name ?? ''] ?? CLASS_ART[cls === 'Magic' ? b?.type ?? 'Fire' : cls] ?? 'single-weapon' : slug(top);
   return `${race}-${gender}/${art}`;
 }
 

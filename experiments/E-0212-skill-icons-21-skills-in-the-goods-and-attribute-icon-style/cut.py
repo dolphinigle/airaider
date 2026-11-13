@@ -1,4 +1,4 @@
-# E-0211: E-0205's cut.py, unchanged.
+# E-0212: E-0205's cut.py, unchanged.
 # E-0205: E-0198's cut.py with the seed and fill distances as options (SEED, FILL env; defaults are E-0198's 50 and 150).
 # E-0198: cut one keyed 3x3 sheet into nine transparent PNGs.
 # The background is removed by flood fill from each cell's border (pixels close to the key colour and connected to the edge),

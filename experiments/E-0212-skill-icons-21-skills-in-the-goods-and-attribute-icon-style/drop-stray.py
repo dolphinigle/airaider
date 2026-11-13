@@ -1,4 +1,4 @@
-# E-0211: drop a neighbour's stray piece that cut.py's 3% island rule kept (Negotiation kept the tips of the owl's ears from the cell
+# E-0212: drop a neighbour's stray piece that cut.py's 3% island rule kept (Negotiation kept the tips of the owl's ears from the cell
 # below), then trim and centre again on cut.py's canvas (8% margin, 256 px).
 #   python3 drop-stray.py <in.png> <out.png> <min share of the largest piece, e.g. 0.1>
 import sys

@@ -6,8 +6,13 @@ import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const Q = JSON.parse(fs.readFileSync(path.join(here, 'quotas-v3.json'), 'utf8'));
 const keysFor = t => Q.keys.filter(k => !k.races || k.races.includes(t.split('-')[0])).map(k => k.key); // D-0580: natural-weapons for beasts, beast-form for the others
-const FIELDS = ['key', 'skill', 'class', 'from', 'action', 'name', 'body', 'archetype_family', 'twist', 'personality', 'expression', 'clothing_family', 'clothing_subtype', 'clothing', 'colors', 'furry', 'gear', 'change'];
+const FIELDS = ['key', 'skill', 'class', 'from', 'action', 'name', 'body', 'archetype_family', 'twist', 'personality', 'expression', 'clothing_family', 'clothing_subtype', 'clothing', 'colors', 'furry', 'gear', 'work', 'transform', 'change'];
 const FUR = { 'catkin-man': ['furry', 'ears'], 'wolfkin-man': ['furry', 'ears'], 'dragonkin-man': ['scales'], 'catkin-woman': ['ears'], 'wolfkin-woman': ['ears'], 'dragonkin-woman': ['horns'] };
+const WORK = Q.keys.filter(k => k.class === 'Work').map(k => k.key);
+// D-0586 sheet rules: the work trade, the Beast form look, companions up to tiger size, one cell (no shoulder carries), whole clothes
+const BIG = /\b(bears?|stags?|elks?|moose|horses?|mammoths?|boars?|oxen|ox|bulls?|towering|vast|giant|rearing|colossal|enormous)\b/i;
+const SHOULDER = /\b(on|over|across|from) (his|her|one|both|the) shoulders?\b/i;
+const WORN = /\b(torn|tattered|ragged|frayed|shredded|scorched|slashed|rent|threadbare|moth-eaten)\b/i;
 const want = process.argv.slice(2);
 const files = (want.length ? want : fs.readdirSync(path.join(here, 'table')).filter(f => f.endsWith('.json')).map(f => f.replace(/\.json$/, '')));
 let bad = 0;
@@ -35,8 +40,14 @@ for (const t of files) {
     const fur = FUR[t] ?? ['none'];
     if (!fur.includes(r.furry)) p.push(`${r.key}: furry "${r.furry}" not allowed here (${fur.join('/')})`);
     if (!['keep', 'edit', 'new'].includes(r.action)) p.push(`${r.key}: action must be keep, edit or new`);
-    if (/petite|loli|child|teen|young girl|young boy|hatchling/i.test(JSON.stringify(r))) p.push(`${r.key}: youthful word`);
+    if (/petite|loli|child|teen|young girl|young boy|hatchling|novice|schoolgirl|pleated skirt|\bcute\b|giggl|\bpout|runaway (girl|novice|apprentice)|\bapprentice\b/i.test(JSON.stringify({ ...r, change: '' }))) p.push(`${r.key}: youthful word`);
     (twists[(r.twist ?? '').toLowerCase().trim()] ??= []).push(`${t}/${r.key}`);
+    if (!WORK.includes(r.work)) p.push(`${r.key}: work "${r.work}" not a work skill`);
+    else if (WORK.includes(r.key) && r.work !== r.key) p.push(`${r.key}: a work-skill row's work is its own key`);
+    if (r.key === 'beast-form' ? !(r.transform ?? '').trim() : (r.transform ?? '') !== '') p.push(`${r.key}: transform is for the beast-form row only (and required there)`);
+    if (BIG.test((r.gear ?? '').replace(/horse bow|boar spear/ig, ''))) p.push(`${r.key}: gear names a companion or spirit bigger than a tiger? "${(r.gear.match(BIG) ?? [])[0]}"`);
+    if (SHOULDER.test((r.gear ?? '').replace(/perch\w* (on|at) (his|her) shoulder|scales? \w+ (across|on|over) (his|her) shoulders/ig, ''))) p.push(`${r.key}: gear carries something on the shoulder (one cell: say what it is, the pose places it)`);
+    if (WORN.test(r.clothing ?? '') && !/ragged/i.test(r.clothing_subtype ?? '')) p.push(`${r.key}: clothing reads worn out ("${r.clothing.match(WORN)[0]}"); only a row with clothing_subtype "ragged" wears worn clothes`);
   }
   if (/^(catkin|wolfkin)-man$/.test(t)) { const e = rows.filter(r => r.furry === 'ears').length; if (e > 2) p.push(`${e} ears-only men, max 2`); }
   if (/^(catkin|wolfkin|dragonkin)-man$/.test(t) && rows.some(r => r.body === 'mature')) p.push('no mature kemono');
@@ -46,6 +57,10 @@ for (const t of files) {
   }
   const fam = {}; for (const r of rows) fam[r.archetype_family] = (fam[r.archetype_family] ?? 0) + 1;
   for (const [k, n] of Object.entries(fam)) if (n > 6) p.push(`archetype ${k}: ${n}, max 6`);
+  const rg = rows.filter(r => /ragged/i.test(r.clothing_subtype ?? '')).length; // D-0586: ragged clothing is a clothing choice, about 1 per table
+  if (rg < 1 || rg > 2) p.push(`${rg} ragged-clothing rows, want 1 (2 at most)`);
+  const wc = {}; for (const r of rows) if (!WORK.includes(r.key)) wc[r.work] = (wc[r.work] ?? 0) + 1;
+  for (const [k, n] of Object.entries(wc)) if (n > 3) p.push(`work ${k}: ${n} fight-style rows, max 3`);
   const names = rows.map(r => r.name); if (new Set(names).size !== names.length) p.push('duplicate names');
   console.log(t, p.length ? `${p.length} problem(s)` : 'ok'); for (const x of p) console.log('  ' + x);
   bad += p.length ? 1 : 0;
