@@ -46,7 +46,7 @@
   "expression": "a serene, teasing half-lidded smile",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "travel robe",
-  "clothing": "a loose slate-blue wrapped travel robe crossed at the collar, the sleeves tied back with a cord, wide oatmeal hakama-like trousers, a wine-red sash knotted at her slim waist, straw sandals over white socks",
+  "clothing": "a slate-blue travel robe crossed low and snug at the collar, the sleeves tied back baring her muscled arms, the wine-red sash cinched tight at her slim waist, wide oatmeal hakama-like trousers, straw sandals",
   "colors": [
    [
     "slate blue",
@@ -63,23 +63,23 @@
   ],
   "furry": "none",
   "gear": "a nagamaki: a long curved blade on a long wrapped grip, swung two-handed with calm finesse",
-  "change": "moved from the old Two-handed row to Two-handed graceful; nodachi swapped for a nagamaki since four races' graceful rows carried a nodachi (rule 7 look spread); persona and outfit kept"
+  "change": "moved from the old Two-handed row to Two-handed graceful; nodachi swapped for a nagamaki since four races' graceful rows carried a nodachi (rule 7 look spread); persona and outfit kept; critic: loose robe and white socks were plain -> snug collar, cinched sash (still non-revealing, plain)"
  },
  {
   "key": "polearm",
   "skill": "Polearm",
   "class": "Melee",
   "from": "Polearm",
-  "action": "keep",
+  "action": "edit",
   "name": "Orc lancer heiress",
   "body": "athletic",
   "archetype_family": "ojou-sama",
   "twist": "has a squire polish her spear before every fight, then leads the charge herself",
   "personality": "haughty, refined, fearless; has a squire polish her spear before every fight, then leads the charge herself",
   "expression": "a haughty smile, chin raised, looking down her nose",
-  "clothing_family": "armored",
-  "clothing_subtype": "armor over skimpy wear",
-  "clothing": "a white sleeveless crop top under a short polished steel breastplate trimmed in gilt and cut above her toned belly, a teal sash at the waist, fitted teal battle shorts with gilt-edged steel tassets, steel greaves over white leg wraps, a short teal half-cape with a gilt clasp",
+  "clothing_family": "military",
+  "clothing_subtype": "lancer's uniform",
+  "clothing": "a fitted teal lancer's jacket with a gilt plastron front and epaulettes, cut snug to her bust and waist, a gilt sash, tight white breeches, tall black boots, a gilt-trimmed lancer's cap",
   "colors": [
    [
     "teal",
@@ -96,7 +96,7 @@
   ],
   "furry": "none",
   "gear": "a long boar spear with a polished gilt-engraved blade",
-  "change": ""
+  "change": "military moved here from Firearm (key spread): the lancer heiress wears a lancer's uniform"
  },
  {
   "key": "weapon-and-shield",
@@ -136,12 +136,12 @@
   "skill": "Dual wield",
   "class": "Melee",
   "from": "Dual Wield",
-  "action": "keep",
+  "action": "edit",
   "name": "Orc blade dancer",
   "body": "athletic",
-  "archetype_family": "brat",
-  "twist": "won't march until someone carries her pack, then outfights them all",
-  "personality": "bratty, pouty, spoiled, fierce; won't march until someone carries her pack, then outfights them all",
+  "archetype_family": "smug tease",
+  "twist": "dancer-queen who makes recruits carry her pack as tribute, then outfights them all",
+  "personality": "haughty, imperious, fierce; makes recruits carry her pack as tribute, then outfights them all",
   "expression": "a haughty sidelong look, lips curled in disdain",
   "clothing_family": "revealing",
   "clothing_subtype": "cleavage or cutout outfit",
@@ -162,19 +162,19 @@
   ],
   "furry": "none",
   "gear": "a pair of gold-edged crescent-moon blades",
-  "change": ""
+  "change": "critic (adults): pouty tantrum -> a grown dancer-queen's vanity, family smug tease; adults sweep: \"spoiled\" dropped; family label brat -> smug tease"
  },
  {
   "key": "single-weapon",
   "skill": "Single weapon",
   "class": "Melee",
   "from": "Single Weapon",
-  "action": "keep",
+  "action": "edit",
   "name": "Orc duelist",
   "body": "slender",
   "archetype_family": "kuudere",
-  "twist": "deadpan duelist who scores every opponent's form out of ten",
-  "personality": "cool, deadpan, precise; scores every opponent's form out of ten",
+  "twist": "deadpan duelist who notches her scabbard for every duel and has run out of scabbard",
+  "personality": "cool, deadpan, precise; keeps a tally of duels and has run out of room",
   "expression": "a cool, unimpressed stare with one eyebrow raised",
   "clothing_family": "skintight",
   "clothing_subtype": "tight leathers",
@@ -195,7 +195,7 @@
   ],
   "furry": "none",
   "gear": "a curved scimitar",
-  "change": ""
+  "change": "critic: third out-of-ten twist"
  },
  {
   "key": "unarmed",
@@ -343,7 +343,7 @@
   "expression": "a narrow-eyed, focused frown",
   "clothing_family": "revealing",
   "clothing_subtype": "midriff top",
-  "clothing": "a slate-grey sleeveless turtleneck crop top, a brown leather chest harness with bolt loops, a bare toned midriff, tight ochre leggings, brown thigh-high boots, a short hooded slate-grey cloak",
+  "clothing": "a sleeveless high-collared slate-grey leather jerkin cropped above the midriff, a brown leather chest harness with bolt loops, a bare toned midriff, tight ochre leggings, brown thigh-high boots, a short hooded slate-grey cloak",
   "colors": [
    [
     "slate grey",
@@ -360,7 +360,7 @@
   ],
   "furry": "none",
   "gear": "a long horn-limbed crossbow and a quiver of bolts at her hip",
-  "change": "moved from the old Shooting row to Crossbow: she already carries a crossbow; character unchanged"
+  "change": "moved from the old Shooting row to Crossbow: she already carries a crossbow; character unchanged; critic: turtleneck is modern -> high-collared leather jerkin"
  },
  {
   "key": "throwing",
@@ -407,21 +407,21 @@
   "twist": "mutineer quartermaster who keeps a blunderbuss for \"negotiations\"",
   "personality": "swaggering, crafty, loyal to her crew; settles disputes loudly",
   "expression": "a crooked, tusky grin",
-  "clothing_family": "military",
-  "clothing_subtype": "naval officer's jacket",
-  "clothing": "a fitted naval-navy officer's jacket with gold buttons and epaulettes, open at the collar over a white shirt laced at the bust, tight white breeches, tall boots, a bicorne hat",
+  "clothing_family": "armored",
+  "clothing_subtype": "boarding armor over clothes",
+  "clothing": "a battered steel cuirass buckled over a loose white shirt open at the throat, a red sash, tight black breeches, tall cuffed boots, a battered bicorne",
   "colors": [
    [
-    "naval navy",
-    "#1d2a50"
+    "boarding steel",
+    "#9aa2aa"
    ],
    [
     "shirt white",
     "#f4f2ee"
    ],
    [
-    "epaulette gold",
-    "#d0a438"
+    "sash red",
+    "#b02a2a"
    ]
   ],
   "furry": "none",
@@ -532,16 +532,16 @@
   "skill": "Lightning",
   "class": "Magic",
   "from": "Lightning Magic",
-  "action": "keep",
+  "action": "edit",
   "name": "Orc storm witch",
   "body": "curvy",
   "archetype_family": "gyaru",
-  "twist": "party-girl gyaru who secretly keeps meticulous weather journals",
+  "twist": "party-loving gyaru who secretly keeps meticulous weather journals",
   "personality": "flashy, loud, party-loving; secretly keeps meticulous weather journals",
   "expression": "a wild, toothy grin, eyes wide with mischief",
   "clothing_family": "skimpy",
   "clothing_subtype": "bra top under open jacket",
-  "clothing": "a black sleeveless crop jacket with electric-yellow zigzag trim open over a black sports bra, a bare toned belly, black shorts with yellow side stripes, a teal belt slung low on her hips, black thigh-high stockings with yellow lightning patterns, black platform boots",
+  "clothing": "a black sleeveless crop jacket with electric-yellow zigzag trim open over a black silk bandeau, a bare toned belly, short black breeches piped with yellow lightning, a teal belt slung low on her hips, black thigh-high stockings with yellow lightning patterns, black heeled boots",
   "colors": [
    [
     "electric yellow",
@@ -558,7 +558,7 @@
   ],
   "furry": "none",
   "gear": "a storm-glass orb crackling with lightning",
-  "change": ""
+  "change": "critic: sports bra, striped shorts and platform boots are modern -> bandeau, piped breeches, heeled boots; \"party-girl\" -> party-loving"
  },
  {
   "key": "dark-magic",
@@ -573,7 +573,7 @@
   "personality": "sweet-voiced, possessive, unsettling; guards her favorite the way a reaper guards a soul",
   "expression": "a sweet, fixed smile under heavy-lidded eyes",
   "clothing_family": "skintight",
-  "clothing_subtype": "latex suit",
+  "clothing_subtype": "corset bodysuit",
   "clothing": "a black leather corset bodysuit with a plunging neckline and cut-outs at the waist, silver buckles, a long black cloak lined in magenta and open at the front, black thigh-high heeled boots, black fingerless gloves",
   "colors": [
    [
@@ -591,7 +591,7 @@
   ],
   "furry": "none",
   "gear": "a scythe-bladed dark staff wreathed in magenta smoke",
-  "change": "persona changed: her petty-curses twist repeated the elf Dark row; look kept"
+  "change": "persona changed: her petty-curses twist repeated the elf Dark row; look kept; critic: subtype \"latex suit\" is modern; the outfit is leather"
  },
  {
   "key": "elemental-magic",
@@ -606,8 +606,8 @@
   "personality": "earnest, stubborn, tireless; proud of every scorch mark",
   "expression": "a determined, sooty grin",
   "clothing_family": "skintight",
-  "clothing_subtype": "bodysuit",
-  "clothing": "a skin-tight clay-brown bodysuit with four element runes branded down the sides, a short open slate vest, leather bracers, laced boots",
+  "clothing_subtype": "tight leathers",
+  "clothing": "a laced sleeveless clay-brown leather jerkin branded with four element runes, skin-tight leather breeches, a slate sash, leather bracers, laced boots",
   "colors": [
    [
     "clay",
@@ -640,8 +640,12 @@
   "expression": "a calm, hard stare",
   "clothing_family": "skintight",
   "clothing_subtype": "tight leathers",
-  "clothing": "a skin-tight black leather bodysuit with ritual-red sigils stitched down the front, a high open collar, long red gloves, a short black cape",
+  "clothing": "a skin-tight ivory leather bodysuit painted with ritual-red handprints and sigils, a high open collar, long red gloves, a short black cape",
   "colors": [
+   [
+    "tusk ivory",
+    "#ece2cc"
+   ],
    [
     "ritual red",
     "#9a1220"
@@ -649,10 +653,6 @@
    [
     "sigil black",
     "#141214"
-   ],
-   [
-    "tusk ivory",
-    "#ece2cc"
    ]
   ],
   "furry": "none",
@@ -722,7 +722,7 @@
    ]
   ],
   "furry": "none",
-  "gear": "a ring of toadstools that springs up around foes, and a deck of fae cards",
+  "gear": "a ring of toadstools that springs up around foes, and a stolen fae song in a glass bottle",
   "change": "new row for Fae"
  },
  {
@@ -730,16 +730,16 @@
   "skill": "Holy",
   "class": "Spirit",
   "from": "Holy Magic",
-  "action": "keep",
+  "action": "edit",
   "name": "Orc battle priestess",
   "body": "voluptuous",
   "archetype_family": "tsundere",
-  "twist": "battle-priestess who denies she prayed for you all night",
-  "personality": "prickly, devout, secretly soft-hearted; a battle-priestess who denies she prayed for you all night",
-  "expression": "a pouting blush, eyes turned away",
+  "twist": "battle-priestess who heals you with a blinding flare, then denies she was worried",
+  "personality": "prickly, devout, secretly soft-hearted; heals with a blinding flare, then denies she was worried",
+  "expression": "a flushed scowl, eyes turned away",
   "clothing_family": "uniform, body-hugging",
-  "clothing_subtype": "nun's habit",
-  "clothing": "a fitted black nun's habit hugging her figure from a high white collar down, a gold sun embroidered on the chest, a white veil over her hair, the long black skirt slit up one side to the thigh, white stockings, black buckled shoes",
+  "clothing_subtype": "battle-priestess tabard",
+  "clothing": "a fitted white-and-gold battle-priestess tabard over a fitted black long-sleeved gown, cinched by a gold belt, the skirt slit up one side to the thigh, white stockings, black buckled boots",
   "colors": [
    [
     "black",
@@ -755,8 +755,8 @@
    ]
   ],
   "furry": "none",
-  "gear": "a gold-bound holy tome",
-  "change": ""
+  "gear": "a gold-bound tome blazing with radiant light, a halo flaring behind her",
+  "change": "critic (style): third Holy nun with Faith flavor -> radiant tome and battle-priestess tabard; adults sweep: pouting -> flushed scowl"
  },
  {
   "key": "spirit-nature",
@@ -771,8 +771,8 @@
   "personality": "cool, unflappable, few-worded; the spirits listen when she speaks",
   "expression": "a cool, steady stare",
   "clothing_family": "skimpy",
-  "clothing_subtype": "bikini",
-  "clothing": "a woven grass-and-bead bikini top, a short hide skirt hung with boar-tusk charms, painted green spirit marks on her shoulders, bare feet",
+  "clothing_subtype": "bandeau and hide skirt",
+  "clothing": "a woven grass-and-bead bandeau top, a short hide skirt hung with boar-tusk charms, painted green spirit marks on her shoulders, bare feet",
   "colors": [
    [
     "grass gold",
@@ -802,10 +802,10 @@
   "archetype_family": "sweetheart",
   "twist": "carries her clan saint's bones into every fight and kisses the box for luck",
   "personality": "sweet, devout, brave; trusts the saint more than the captain",
-  "expression": "a sweet, hopeful smile",
+  "expression": "a fierce, devoted grin",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "monastic robe",
-  "clothing": "a plain brown monastic robe belted with rope, the hood down, sleeves rolled, a white cord at the collar, sandals",
+  "clothing": "a brown monastic robe cinched hard at her narrow waist with the rope, sleeves rolled over strong forearms, the hem kilted up for marching, the relic box strapped across her chest, sandals",
   "colors": [
    [
     "monk brown",
@@ -821,7 +821,7 @@
    ]
   ],
   "furry": "none",
-  "gear": "a carved gold reliquary box on a strap and a string of prayer beads",
+  "gear": "a carved gold reliquary box on a strap and a short iron-shod staff",
   "change": "new row for Faith: prayer and a relic"
  },
  {
@@ -854,7 +854,7 @@
    ]
   ],
   "furry": "none",
-  "gear": "a dragon-bone war fan, a great red dragon spirit roaring behind her",
+  "gear": "a dragon-bone war fan that opens into wings of red flame",
   "change": "new row for Draconic"
  },
  {
@@ -928,12 +928,12 @@
   "skill": "Nature",
   "class": "Work",
   "from": "Nature",
-  "action": "keep",
+  "action": "edit",
   "name": "Orc druid",
   "body": "curvy",
   "archetype_family": "genki",
-  "twist": "beaming druid who sobs and apologises to every weed she has to pull",
-  "personality": "bubbly, beaming, tender-hearted; sobs and apologises to every weed she has to pull",
+  "twist": "beaming druid who sings the crops up overnight and rages at anyone who steps on them",
+  "personality": "bubbly, beaming, fierce about her crops",
   "expression": "a big, beaming open-mouthed smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "midriff top",
@@ -954,23 +954,23 @@
   ],
   "furry": "none",
   "gear": "a trowel and a basket of flowers",
-  "change": ""
+  "change": "critic: the table's third apologizer"
  },
  {
   "key": "athletics",
   "skill": "Athletics",
   "class": "Work",
   "from": "Athletics",
-  "action": "keep",
-  "name": "Orc courier",
+  "action": "edit",
+  "name": "Orc river-swimmer",
   "body": "slender",
   "archetype_family": "earnest hard worker",
-  "twist": "sprints every message across the camp, then apologises for being early",
-  "personality": "earnest, tireless, apologetic; sprints every message across the camp, then apologises for being early",
-  "expression": "an earnest, out-of-breath smile",
+  "twist": "swims every flooded ford first with the rope and laughs at the current",
+  "personality": "earnest, tireless, fearless in the water",
+  "expression": "a bright, dripping grin",
   "clothing_family": "skintight",
   "clothing_subtype": "bodysuit",
-  "clothing": "a skin-tight sleeveless burnt-orange knit bodysuit from collar to mid-thigh, cream cross-straps over her chest holding a cream canvas message satchel at her hip, charcoal cloth leg wraps, soft wrapped cloth shoes laced to the ankle",
+  "clothing": "a skin-tight sleeveless burnt-orange knit bodysuit cut high at the thigh, cream cross-straps over her chest, charcoal leg wraps, barefoot",
   "colors": [
    [
     "burnt orange",
@@ -986,8 +986,8 @@
    ]
   ],
   "furry": "none",
-  "gear": "her cloth-wrapped fists and the satchel of sealed scrolls",
-  "change": ""
+  "gear": "a long tow-rope over her shoulder and a river pole",
+  "change": "critic: third Athletics courier and the table's third apologizer -> river-swimmer"
  },
  {
   "key": "mining",
@@ -1060,7 +1060,7 @@
   "skill": "Crafting",
   "class": "Work",
   "from": "Crafting",
-  "action": "keep",
+  "action": "edit",
   "name": "Orc tinkerer",
   "body": "curvy",
   "archetype_family": "genki",
@@ -1069,7 +1069,7 @@
   "expression": "an excited, wide grin",
   "clothing_family": "revealing",
   "clothing_subtype": "midriff top",
-  "clothing": "a teal tank top cropped under the bust, a bare toned midriff, tan leather work trousers with copper rivets and knee pads, a tan leather tool belt slung on her hips, copper-buckled leather boots",
+  "clothing": "a teal laced linen bodice cropped under the bust, a bare toned midriff, tan leather work trousers with copper rivets and knee pads, a tan leather tool belt slung on her hips, copper-buckled leather boots",
   "colors": [
    [
     "tan leather",
@@ -1086,7 +1086,7 @@
   ],
   "furry": "none",
   "gear": "a tool belt and a hand drill",
-  "change": ""
+  "change": "critic: tank top is modern -> laced linen bodice"
  },
  {
   "key": "tailoring",
@@ -1096,9 +1096,9 @@
   "action": "edit",
   "name": "Orc couturier",
   "body": "curvy",
-  "archetype_family": "brat",
+  "archetype_family": "smug tease",
   "twist": "sneers at your rags, then orders you a new coat from the capital on your own tab",
-  "personality": "haughty, refined, lavish; sneers at your rags, then orders you a new coat from the capital on your own tab",
+  "personality": "haughty, vain, lavish; sneers at your rags, then orders you a new coat on your own tab",
   "expression": "an arrogant, appraising look down her nose",
   "clothing_family": "revealing",
   "clothing_subtype": "midriff top",
@@ -1119,7 +1119,7 @@
   ],
   "furry": "none",
   "gear": "silver shears and a pincushion on her wrist",
-  "change": "family relabeled ojou-sama -> brat (she sneers, then bills you), and the corset swapped for a tailor's waistcoat: three races' Tailoring rows were ojou-samas in corsets (rule 7)"
+  "change": "family relabeled ojou-sama -> brat (she sneers, then bills you), and the corset swapped for a tailor's waistcoat: three races' Tailoring rows were ojou-samas in corsets (rule 7); family kept as smug tease (critic asked ojou-sama, but that would make three ojou-samas on Tailoring, against rule 7); personality made a grown woman's vanity; family label brat -> smug tease"
  },
  {
   "key": "survival",
@@ -1260,13 +1260,13 @@
   "from": "Intimidation",
   "action": "edit",
   "name": "Orc enforcer",
-  "body": "curvy",
+  "body": "thick",
   "archetype_family": "gentle giant",
   "twist": "collects debts with a spiked flail, then slips the debtor's kids sweets on the way out",
   "personality": "tough, scary, secretly soft; collects debts with a spiked flail, then slips the debtor's kids sweets on the way out",
-  "expression": "a delinquent's glare, chin tilted down, a sneer",
+  "expression": "a looming, heavy-lidded stare",
   "clothing_family": "skintight",
-  "clothing_subtype": "latex suit",
+  "clothing_subtype": "tight leathers",
   "clothing": "a skin-tight crimson leather catsuit studded with steel, laced up the front to the collarbone, a spiked steel shoulder plate on one shoulder, a black studded belt slung low on her hips, heavy iron-capped black boots",
   "colors": [
    [
@@ -1284,7 +1284,7 @@
   ],
   "furry": "none",
   "gear": "a spiked flail and a little cloth pouch of sweets on her belt",
-  "change": "family relabeled delinquent -> gentle giant (scary on the job, sweets for the kids), since four races had a delinquent on Intimidation (rule 7); look kept"
+  "change": "family relabeled delinquent -> gentle giant (scary on the job, sweets for the kids), since four races had a delinquent on Intimidation (rule 7); look kept; critic: subtype \"latex suit\" is modern; family, body and face disagreed -> thick build, looming stare"
  },
  {
   "key": "lore",
@@ -1292,7 +1292,7 @@
   "class": "Work",
   "from": "Lore",
   "action": "edit",
-  "name": "Orc loremistress",
+  "name": "Orc star-reader",
   "body": "slender",
   "archetype_family": "chuunibyou",
   "twist": "scholar sure she is a prophesied archmage",
@@ -1300,24 +1300,24 @@
   "expression": "a smug, superior smirk",
   "clothing_family": "revealing",
   "clothing_subtype": "midriff top",
-  "clothing": "a fitted long navy scholar's coat with brass buttons, open at the waist, over a parchment-colored blouse unbuttoned at the collar and tied above the navel, a high-waisted navy pencil skirt slit to the thigh, navy thigh-high stockings, brass-buckled heeled boots",
+  "clothing": "a star-embroidered midnight-violet coat open at the waist over a parchment blouse tied above the navel, a violet split skirt slit to the thigh, violet thigh-high stockings, silver-buckled heeled boots",
   "colors": [
    [
-    "navy",
-    "#1f2a55"
+    "midnight violet",
+    "#3a2a6e"
    ],
    [
     "parchment",
     "#e8d9b0"
    ],
    [
-    "brass",
-    "#b5913f"
+    "star silver",
+    "#c8ccd8"
    ]
   ],
   "furry": "none",
   "gear": "a crystal-tipped pointer and an unrolled star chart",
-  "change": "books and quill swapped for a star chart: three races' Lore rows carried an armful of books and a quill (rule 7 look spread); persona and outfit kept"
+  "change": "books and quill swapped for a star chart: three races' Lore rows carried an armful of books and a quill (rule 7 look spread); persona and outfit kept; critic: fourth Lore pencil skirt -> astronomer's coat and split skirt; navy split from Firearm"
  },
  {
   "key": "smithing",
@@ -1391,48 +1391,48 @@
   "class": "Work",
   "from": "Animal Handling",
   "action": "edit",
-  "name": "Orc ranch hand",
+  "name": "Orc highland drover",
   "body": "curvy",
   "archetype_family": "genki",
-  "twist": "cheerful ranch hand who weeps at every market-day sale of her animals",
+  "twist": "cheerful drover who weeps at every market-day sale of her cattle",
   "personality": "cheerful, loud, soft-hearted; a ranch hand who weeps at every market-day sale of her animals",
   "expression": "a big open laugh",
   "clothing_family": "skimpy",
   "clothing_subtype": "crop top and micro bottoms",
-  "clothing": "a short brown leather halter vest laced over her bust, a bare soft midriff, fringed buckskin shorts, leather chaps over worn riding boots, a red bandana, a straw hat",
+  "clothing": "a laced leather halter vest over her bust, a bare soft midriff, short hide breeches, a red wool plaid sash over one shoulder, tall laced boots, a straw hat",
   "colors": [
    [
-    "red gingham",
-    "#c8303a"
+    "saddle tan",
+    "#a87a4a"
    ],
    [
-    "denim blue",
-    "#3d5d8f"
+    "plaid red",
+    "#b0302a"
    ],
    [
-    "straw yellow",
-    "#e3c46a"
+    "wool cream",
+    "#ede4cc"
    ]
   ],
   "furry": "none",
-  "gear": "a lasso and a feed bucket",
-  "change": "gingham shirt and denim swapped for buckskin and chaps: four races' Animal Handling rows wore the same gingham-and-denim farm look (rule 7)"
+  "gear": "a herding crook and a feed bucket",
+  "change": "gingham shirt and denim swapped for buckskin and chaps: four races' Animal Handling rows wore the same gingham-and-denim farm look (rule 7); critic: chaps, bandana and lasso were a Wild West cowgirl with colors still named gingham and denim -> highland drover (not steppe: the table's Bow is a steppe rider)"
  },
  {
   "key": "doctor",
   "skill": "Doctor",
   "class": "Work",
   "from": "Doctor",
-  "action": "keep",
+  "action": "edit",
   "name": "Orc field nurse",
   "body": "voluptuous",
   "archetype_family": "airhead",
-  "twist": "\"no thoughts\" nurse with miraculously steady hands",
-  "personality": "dreamy, sunny, scatterbrained; a \"no thoughts\" nurse with miraculously steady hands",
+  "twist": "dreamy field nurse who hums through amputations and never once shakes",
+  "personality": "dreamy, sunny, unshakable; hums through the worst of it with steady hands",
   "expression": "a vacant, sunny smile, head tilted",
   "clothing_family": "uniform, body-hugging",
   "clothing_subtype": "nurse",
-  "clothing": "a tight pale-blue field-nurse dress buttoned down the front, snug over her bust and hips and ending at the knee, a white apron with a red cross, a white nurse's cap, white stockings, low white buckled shoes",
+  "clothing": "a tight pale-blue field-nurse dress buttoned down the front, snug over her bust and hips and ending at the knee, a white apron with a red cross, a white linen coif, white stockings, low white buckled shoes",
   "colors": [
    [
     "pale blue",
@@ -1449,26 +1449,26 @@
   ],
   "furry": "none",
   "gear": "a satchel of bandages and herb tinctures",
-  "change": ""
+  "change": "critic: nurse's cap is modern -> linen coif; fourth \"no thoughts\" twist"
  },
  {
   "key": "alchemy",
   "skill": "Alchemy",
   "class": "Work",
   "from": "Alchemy",
-  "action": "keep",
+  "action": "edit",
   "name": "Orc alchemist",
   "body": "slender",
-  "archetype_family": "dojikko / anxious klutz",
-  "twist": "klutz whose every spilled flask brews exactly the cure needed",
-  "personality": "flustered, clumsy, brilliant; every flask she spills brews exactly the cure needed",
+  "archetype_family": "klutz",
+  "twist": "flustered alchemist who labels nothing, then lectures for an hour on which vial is which",
+  "personality": "flustered, brilliant, disorganized; knows every vial by smell",
   "expression": "a reserved sidelong glance, a faint flush on her cheekbones",
   "clothing_family": "revealing",
   "clothing_subtype": "cleavage or cutout outfit",
-  "clothing": "a fitted white lab coat worn open and slipping off one shoulder, a violet corset top, a high-waisted violet pencil skirt slit to the thigh, acid-green thigh-high stockings, white heeled boots",
+  "clothing": "a long white alchemist's smock-coat stained with reagents, worn open and slipping off one shoulder, a violet corset top, a high-waisted violet skirt slit to the thigh, acid-green thigh-high stockings, white heeled boots",
   "colors": [
    [
-    "lab white",
+    "smock white",
     "#f4f4f0"
    ],
    [
@@ -1482,6 +1482,6 @@
   ],
   "furry": "none",
   "gear": "a bandolier of bubbling vials",
-  "change": ""
+  "change": "critic: lab coat, pencil skirt and \"lab white\" are modern; lucky-klutz twist repeated two rows; family label dojikko / anxious klutz -> klutz"
  }
 ]

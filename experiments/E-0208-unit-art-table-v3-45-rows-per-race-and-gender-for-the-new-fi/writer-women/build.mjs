@@ -8,6 +8,28 @@ const Q = JSON.parse(fs.readFileSync(E208 + 'quotas-v3.json', 'utf8'));
 const oldRows = JSON.parse(fs.readFileSync(E41 + 'table/redo-v2.json', 'utf8')).tables[t].rows;
 const specs = JSON.parse(fs.readFileSync(E41 + 'specs/' + t + '.json', 'utf8'));
 const P = (await import(`./${race}.mjs?${Date.now()}`)).default;
+import { existsSync } from 'node:fs';
+const here = new URL('.', import.meta.url).pathname;
+const POSTS = [];
+for (const suf of ['-post', '-post2']) if (existsSync(here + race + suf + '.mjs')) POSTS.push((await import(`./${race}${suf}.mjs?${Date.now()}`)).default);
+const FAMMAP = { 'brat': 'smug tease', 'dojikko': 'klutz', 'dojikko / anxious klutz': 'klutz', 'recluse (otaku / NEET adapted)': 'recluse', 'otaku / NEET': 'recluse' };
+const note = (row, w) => { if (row.action === 'new') return; if (row.action === 'keep') { row.action = 'edit'; row.change = w; } else row.change += '; ' + w; };
+const applyPost = row => {
+  for (const POST of POSTS) { const p = POST[row.key];
+  if (p) {
+    const { why, rep, ...f } = p;
+    for (const [field, pairs] of Object.entries(rep ?? {})) for (const [a, b] of pairs) {
+      if (!row[field].includes(a)) throw new Error(`${row.key}.${field}: no "${a}"`);
+      row[field] = row[field].split(a).join(b);
+    }
+    Object.assign(row, f);
+    if (!why) throw new Error('post without why ' + row.key);
+    note(row, why);
+  } }
+  const to = FAMMAP[row.archetype_family];
+  if (to) { note(row, `family label ${row.archetype_family} -> ${to}`); row.archetype_family = to; }
+};
+for (const POST of POSTS) for (const k of Object.keys(POST)) if (!Q.keys.some(q => q.key === k)) throw new Error('post: unknown key ' + k);
 const FUR = { catkin: 'ears', wolfkin: 'ears', dragonkin: 'horns' }[race] ?? 'none';
 const keys = Q.keys.filter(k => !k.races || k.races.includes(race));
 const used = new Set();
@@ -34,6 +56,7 @@ for (const k of keys) {
       furry: FUR, gear: n.gear, change: n.change };
   } else throw new Error('no row for ' + k.key);
   for (const f of Object.keys(row)) if (row[f] === undefined || row[f] === '' && f !== 'change') throw new Error(`${k.key}: empty ${f}`);
+  applyPost(row);
   out.push(row);
 }
 const unused = oldRows.map(r => r.skill).filter(s => !used.has(s));

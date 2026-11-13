@@ -20,11 +20,22 @@ The run works if all 12 tables pass `table-check.mjs`, reuse the old characters 
 
 ## Setup
 
-Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
+`quotas-v3.json` (counts and the 45 keys per table; D-0580's natural-weapons / beast-form split by race), `brief.md` (the writers' rules), `table-check.mjs` (the code check: keys, fields, counts ±1, fur, no mature kemono, youthful words, persona cap 6, twists unique, one key's family in at most 2 races of a gender). Two Opus writers (men, women), each over its six tables; their generators are in `writer-men/` and `writer-women/`. Then one fresh Opus critic per gender (`critic-men.json`, 99 findings; `critic-women.json`, 117), and the writers applied them. `page.py` builds the review page.
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+**Draft 2 (2026-11-13), waiting on the designer:** all 12 tables pass the check, 540 rows. Review page: claude.ai/artifact/5QZxedoXwV5zCT3rWi5xei.
+- **Designer, mid-run:** "you dont have to keep the old characters, all the images will be redone btw. also good catch on that 'almost all of x are y'". The reuse rule was relaxed, and the spread rule (one key's family in at most 2 of 6 races) was added to the check.
+- **What the critics caught that the code didn't:**
+  - each new key got one idea in every race (6 identical military crossbowmen, 6 scale-cuirass Draconic rows, 6 relic-and-beads Faith rows);
+  - the military quota all landed on Crossbow and Firearm;
+  - the "brat" family read young; it is renamed "smug tease" and rewritten as grown women;
+  - modern clothes and words (zippers, latex, lab coats, denim, tank tops, "bulldozer");
+  - near-repeat twists across races;
+  - style errors (a Holy row that reads as Faith, a Dark row that reads as Blood).
+
+  Lesson: a spread rule on the persona family doesn't spread the look; give each race its own take on a key.
+- **Left open:** single hex codes repeat across tables (one gold on 14 rows); no table repeats a whole scheme.
 
 ## Verdict
 

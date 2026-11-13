@@ -5,32 +5,32 @@
   "class": "Melee",
   "from": "Two-handed",
   "action": "edit",
-  "name": "Catkin hammer brute",
+  "name": "Catkin hammer sergeant",
   "body": "hunk",
   "archetype_family": "hot-blooded hero",
   "twist": "boisterous senpai who adopts every recruit, teaches all the wrong lessons",
   "personality": "boisterous, big-hearted, a little dim; adopts every recruit as his junior and teaches them all the wrong lessons",
   "expression": "a big open-mouthed laugh, eyes crinkling with affection",
-  "clothing_family": "revealing",
-  "clothing_subtype": "open sleeveless shirt",
-  "clothing": "a sleeveless rust-red linen shirt hanging open to the belt over his hairy chest, iron-grey bracers, a wide brown leather belt, tight brown leather pants with a visible bulge at the crotch, heavy iron-capped boots",
+  "clothing_family": "military",
+  "clothing_subtype": "regimental coat worn open",
+  "clothing": "a teal regimental coat with the sleeves torn off, hanging open over his hairy chest, bronze buttons, bronze bracers, a wide brown leather belt, tight brown leather pants with a visible bulge at the crotch, heavy iron-capped boots",
   "colors": [
    [
-    "rust red",
-    "#a8432a"
+    "regiment teal",
+    "#2a7a78"
    ],
    [
-    "iron grey",
-    "#6b6f75"
+    "bronze",
+    "#a8783a"
    ],
    [
-    "leather brown",
-    "#6a4528"
+    "buttermilk",
+    "#f0e2c0"
    ]
   ],
   "furry": "ears",
   "gear": "a massive iron warhammer",
-  "change": "family only: Two-handed heavy was golden himbo in three races (rule 7 spread); his boisterous-senpai twist is the hot-blooded hero kind"
+  "change": "family only: Two-handed heavy was golden himbo in three races (rule 7 spread); his boisterous-senpai twist is the hot-blooded hero kind; military quota moved here off the crossbow and firearm rows, worn open; recoloured off the human rust-red/iron-grey scheme"
  },
  {
   "key": "two-handed-graceful",
@@ -169,16 +169,16 @@
   "skill": "Single weapon",
   "class": "Melee",
   "from": "Single Weapon",
-  "action": "keep",
+  "action": "edit",
   "name": "Catkin rapier duelist",
   "body": "hunk",
   "archetype_family": "gentleman",
   "twist": "courtly duelist, scary when his honor is touched",
   "personality": "courtly, gracious, gallant; terrifying the moment his honor is touched",
   "expression": "a polite, gracious smile with cold, narrowed eyes",
-  "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "fitted doublet",
-  "clothing": "a fitted burgundy doublet with gold buttons, cut close over his broad chest, its sleeves ending at the elbow over his seal-brown furry forearms, a short burgundy cape over one shoulder, fitted burgundy breeches with a visible bulge at the crotch, tall black cuffed boots",
+  "clothing_family": "military",
+  "clothing_subtype": "buttoned officer's coat",
+  "clothing": "a fitted burgundy officer's coat buttoned to the throat with gold epaulettes, cut close over his broad chest, the sleeves ending at the elbow over his seal-brown furry forearms, fitted burgundy breeches with a visible bulge at the crotch, tall black cuffed boots",
   "colors": [
    [
     "burgundy",
@@ -195,7 +195,7 @@
   ],
   "furry": "furry",
   "gear": "a rapier with a steel cup hilt and a white dueling glove tucked in his belt",
-  "change": ""
+  "change": "military quota moved here, fitted: a courtly officer-duelist"
  },
  {
   "key": "unarmed",
@@ -274,7 +274,7 @@
   "archetype_family": "nice guy",
   "twist": "fights with his grandmother's cast-iron pan and apologises to every dent",
   "personality": "friendly, cheerful, polite even mid-brawl",
-  "expression": "a sheepish, friendly grin",
+  "expression": "a friendly, apologetic grin",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "straining work shirt and apron",
   "clothing": "a cream linen shirt straining over his round belly and broad calico furry chest, sleeves rolled, a green check apron tied high, tight brown trousers with a visible bulge at the crotch, wooden clogs",
@@ -335,15 +335,15 @@
   "class": "Ranged",
   "from": null,
   "action": "new",
-  "name": "Catkin regimental arbalester",
+  "name": "Catkin pavise arbalester",
   "body": "hunk",
   "archetype_family": "strict perfectionist",
   "twist": "drills his squad until all their bolts land in one hole",
   "personality": "stern, exacting, proud; purrs only at a perfect volley",
   "expression": "a stern stare under the cap peak, whiskers bristling",
-  "clothing_family": "military",
-  "clothing_subtype": "buttoned regimental uniform",
-  "clothing": "a buttoned navy regimental jacket fitted tight over his broad striped furry tiger chest, a peaked cap between his ears, huge steel gauntlets, a white cross-belt, tight white breeches with a visible bulge at the crotch, tall black boots",
+  "clothing_family": "armored",
+  "clothing_subtype": "breastplate and kettle hat",
+  "clothing": "a riveted steel breastplate over a padded navy jack, a steel kettle hat between his ears, steel gauntlets, tight white breeches with a visible bulge at the crotch, tall black boots",
   "colors": [
    [
     "regiment navy",
@@ -359,7 +359,7 @@
    ]
   ],
   "furry": "furry",
-  "gear": "a heavy steel crossbow with a goat's-foot lever, a bolt case at his hip",
+  "gear": "a heavy steel crossbow with a goat's-foot lever, a tall painted pavise planted beside him",
   "change": "new row for the Crossbow style"
  },
  {
@@ -407,21 +407,21 @@
   "twist": "fires his hand cannon as much for the bang as the hit, and bows to the smoke",
   "personality": "loud, vain, theatrical, fearless",
   "expression": "a roaring, toothy grin, mane flared",
-  "clothing_family": "military",
-  "clothing_subtype": "officer coat open over the chest",
-  "clothing": "a red artillery officer's coat with gold epaulettes hanging open over his huge furry lion chest, a black powder bandolier across it, tight black breeches with a visible bulge at the crotch, cuffed boots",
+  "clothing_family": "revealing",
+  "clothing_subtype": "powder apron over bare chest",
+  "clothing": "a leather powder apron over his bare furry lion chest, a black powder bandolier across it, tight black breeches with a visible bulge at the crotch, cuffed boots",
   "colors": [
    [
-    "artillery red",
-    "#a8202a"
+    "artillery blue",
+    "#34588a"
    ],
    [
-    "mane gold",
-    "#d6a23c"
+    "gun brass",
+    "#b8923a"
    ],
    [
-    "powder black",
-    "#18171b"
+    "smoke grey",
+    "#7a7a80"
    ]
   ],
   "furry": "furry",
@@ -532,11 +532,11 @@
   "skill": "Lightning",
   "class": "Magic",
   "from": "Lightning Magic",
-  "action": "keep",
-  "name": "Catkin storm apprentice",
+  "action": "edit",
+  "name": "Catkin storm-caller",
   "body": "hunk",
   "archetype_family": "earnest rookie",
-  "twist": "eager apprentice storm-caller who overcharges every spell",
+  "twist": "self-taught storm-caller who overcharges every spell and laughs when it works",
   "personality": "eager, earnest, overexcited; overcharges every spell",
   "expression": "a broad, eager grin",
   "clothing_family": "skintight",
@@ -558,7 +558,7 @@
   ],
   "furry": "furry",
   "gear": "a brass-capped oak staff with a crackling crystal at its tip",
-  "change": ""
+  "change": "adults: \"apprentice\" read young"
  },
  {
   "key": "dark-magic",
@@ -605,9 +605,9 @@
   "twist": "can't sit still, so he casts fire, frost and lightning in one breath",
   "personality": "hyper, cheerful, loud; impossible to bore",
   "expression": "a wide, toothy grin, ears perked",
-  "clothing_family": "skintight",
-  "clothing_subtype": "bodysuit under open coat",
-  "clothing": "a skintight sleeveless bodysuit in fire, frost and storm colour panels hugging his spotted serval furry build, a short open coat, rune bracers, skintight leggings with a visible bulge at the crotch, soft boots",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open sleeveless robe",
+  "clothing": "an open sleeveless robe in fire, frost and storm colour panels over his bare spotted serval chest, rune bracers, tight leggings with a visible bulge at the crotch, soft boots",
   "colors": [
    [
     "serval gold",
@@ -770,9 +770,9 @@
   "twist": "lazy pride father whose lion spirit does the hunting while he suns himself",
   "personality": "lazy, warm, protective; a rumbling laugh",
   "expression": "a lazy, contented smile",
-  "clothing_family": "revealing",
-  "clothing_subtype": "open hide vest",
-  "clothing": "an open sleeveless hide vest over his big round furry chest and belly, a heavy bone-bead necklace, a hide kilt over snug leather shorts with a visible bulge at the crotch, bare paws",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "ceremonial tunic",
+  "clothing": "a long ochre ceremonial tunic closed to the throat over his big round frame, a thick lion-mane collar, a bone-bead sash, plain trousers, bare paws",
   "colors": [
    [
     "savanna ochre",
@@ -797,15 +797,15 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Catkin relic-guard monk",
+  "name": "Catkin scripture ascetic",
   "body": "hunk",
   "archetype_family": "kuudere",
-  "twist": "guards a saint's relic tooth under a vow of silence he breaks only to purr",
+  "twist": "ascetic who has written a prayer for every life he has taken on strips round his arms, and is running out of arm",
   "personality": "silent, devoted, serene, immovable",
   "expression": "a serene, half-closed gaze",
-  "clothing_family": "armored",
-  "clothing_subtype": "bronze scale",
-  "clothing": "a bronze scale cuirass fitted over his sand-coloured furry chest, a white linen kilt with a lapis-blue sash, bronze greaves, a small relic box on a chain at his chest",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted wrap tunic",
+  "clothing": "a fitted saffron wrap tunic crossed and belted tight over his sand-furred chest, the sleeves pushed up to show prayer-script strips wound round his forearms, fitted linen trousers with a visible bulge at the crotch, wrapped feet",
   "colors": [
    [
     "temple bronze",
@@ -821,7 +821,7 @@
    ]
   ],
   "furry": "furry",
-  "gear": "a bronze-headed staff, the relic box held up in prayer",
+  "gear": "a hand prayer wheel spinning out ribbons of glowing script",
   "change": "new row for the Faith style"
  },
  {
@@ -832,29 +832,29 @@
   "action": "new",
   "name": "Catkin dragon-souled brawler",
   "body": "bara",
-  "archetype_family": "hot-blooded hero",
-  "twist": "hothead who swears the dragon spirit in his chest makes him start every fight",
-  "personality": "hot-tempered, loud, loyal; sulks afterwards",
-  "expression": "a furious, fanged snarl",
-  "clothing_family": "armored",
-  "clothing_subtype": "dragon-scale cuirass",
-  "clothing": "a red dragon-scale cuirass strapped over his huge ginger furry chest, one scale pauldron, scale tassets over tight black leather breeches with a visible bulge at the crotch, iron greaves",
+  "archetype_family": "jaded cynic",
+  "twist": "unwilling host who wants the dragon spirit out and keeps losing the argument",
+  "personality": "sour, sardonic, weary; argues with himself",
+  "expression": "a sour, put-upon scowl, eyes glowing red",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "loincloth, branded chest",
+  "clothing": "bare-chested, a glowing dragon brand burned across his ginger furry chest, a black loincloth over snug leather shorts with a visible bulge at the crotch, iron arm rings, bare paws",
   "colors": [
    [
-    "dragon red",
-    "#b0282a"
+    "ember amber",
+    "#e0902a"
    ],
    [
-    "ginger",
-    "#d8823a"
+    "ash grey",
+    "#5c5a5e"
    ],
    [
-    "iron black",
-    "#222226"
+    "ginger cream",
+    "#f0d8b0"
    ]
   ],
   "furry": "furry",
-  "gear": "clawed fists wreathed in a red dragon spirit that roars up from his shoulders",
+  "gear": "clawed fists; the brand on his chest flares into a red dragon spirit",
   "change": "new row for the Draconic style"
  },
  {
@@ -994,11 +994,11 @@
   "skill": "Mining",
   "class": "Work",
   "from": "Mining",
-  "action": "keep",
+  "action": "edit",
   "name": "Catkin deep miner",
   "body": "musclegut",
   "archetype_family": "gentle giant",
-  "twist": "bulldozer of a miner who digs anyone out of a cave-in",
+  "twist": "battering ram of a miner who digs anyone out of a cave-in",
   "personality": "gentle, steady, unstoppable; digs anyone out of a cave-in",
   "expression": "a calm, determined, kindly smile",
   "clothing_family": "revealing",
@@ -1020,7 +1020,7 @@
   ],
   "furry": "furry",
   "gear": "a big pickaxe, with a brass lantern hung on his belt",
-  "change": ""
+  "change": "setting: \"bulldozer\" is a modern machine word"
  },
  {
   "key": "cooking",
@@ -1060,7 +1060,7 @@
   "skill": "Crafting",
   "class": "Work",
   "from": "Crafting",
-  "action": "keep",
+  "action": "edit",
   "name": "Catkin tinker bruiser",
   "body": "bara",
   "archetype_family": "craftsman",
@@ -1069,7 +1069,7 @@
   "expression": "a beaming, eager grin",
   "clothing_family": "revealing",
   "clothing_subtype": "sleeveless tank",
-  "clothing": "a sweat-damp canvas-tan tank top straining over his chest, a copper-buckled tool harness across his pecs, navy work pants fitted at the hips with a visible bulge at the crotch, a tool belt, scuffed boots",
+  "clothing": "a sweat-damp sleeveless canvas shirt straining over his chest, a copper-buckled tool harness across his pecs, navy work pants fitted at the hips with a visible bulge at the crotch, a tool belt, scuffed boots",
   "colors": [
    [
     "canvas tan",
@@ -1086,7 +1086,7 @@
   ],
   "furry": "ears",
   "gear": "a tool belt and a hand drill",
-  "change": ""
+  "change": "setting: \"tank top\" is modern"
  },
  {
   "key": "tailoring",
@@ -1258,7 +1258,7 @@
   "skill": "Intimidation",
   "class": "Work",
   "from": "Intimidation",
-  "action": "keep",
+  "action": "edit",
   "name": "Catkin debt collector",
   "body": "bara",
   "archetype_family": "heartless sellsword",
@@ -1267,24 +1267,24 @@
   "expression": "a cold, flat stare with a thin, cruel smile",
   "clothing_family": "armored",
   "clothing_subtype": "chain-wrapped fur armor",
-  "clothing": "a hide cuirass trimmed with dark fur and wrapped in iron chains, a spiked iron pauldron on one shoulder, his thick furry arms bare, iron-studded bracers, a blood-red sash, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+  "clothing": "a hide cuirass trimmed with dark fur and wrapped in iron chains, a spiked iron pauldron on one shoulder, his thick furry arms bare, iron-studded bracers, a bruise-purple sash, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
   "colors": [
    [
     "iron",
     "#5a5e66"
    ],
    [
-    "dark brown",
-    "#3a2a1e"
+    "bruise purple",
+    "#5a2a5a"
    ],
    [
-    "blood red",
-    "#8a1414"
+    "bone",
+    "#e6dcc6"
    ]
   ],
   "furry": "furry",
   "gear": "a spiked iron cudgel and a debt ledger chained to his belt",
-  "change": ""
+  "change": "colours: black, blood red and iron was the intimidation scheme in five races"
  },
  {
   "key": "lore",
@@ -1390,11 +1390,11 @@
   "skill": "Animal Handling",
   "class": "Work",
   "from": "Animal Handling",
-  "action": "keep",
-  "name": "Catkin old drover",
+  "action": "edit",
+  "name": "Catkin trail drover",
   "body": "bear",
   "archetype_family": "jaded cynic",
-  "twist": "world-weary old drover who swears horses beat people",
+  "twist": "world-weary drover in his prime, dusty and sun-faded, who swears horses beat people",
   "personality": "jaded, gruff, dry, weary; swears horses beat people",
   "expression": "a weary, unimpressed squint",
   "clothing_family": "non-revealing, plain",
@@ -1416,7 +1416,7 @@
   ],
   "furry": "furry",
   "gear": "a long drover's whip and a coiled lead rope",
-  "change": ""
+  "change": "adults: no old catkin men; "
  },
  {
   "key": "doctor",
@@ -1456,16 +1456,16 @@
   "skill": "Alchemy",
   "class": "Work",
   "from": "Alchemy",
-  "action": "keep",
-  "name": "Catkin prodigy alchemist",
+  "action": "edit",
+  "name": "Catkin guild-expelled alchemist",
   "body": "musclegut",
   "archetype_family": "genius scientist",
-  "twist": "elite prodigy who sneers at every guild master",
+  "twist": "master alchemist thrown out of the guild for sneering at every guild master",
   "personality": "brilliant, elitist, sneering; scorns every guild master",
   "expression": "a superior, sneering half-smile, nose raised",
   "clothing_family": "skintight",
-  "clothing_subtype": "work suit with vial harness",
-  "clothing": "a snug one-piece charcoal work suit buckled down the front and stretched over his broad chest and round belly, fitted at the hips with a visible bulge at the crotch, its sleeves rolled to the elbow over his grey furry forearms, a leather strap harness of glowing vials across his chest, heavy buckled boots",
+  "clothing_subtype": "buckled jerkin and vial harness",
+  "clothing": "a snug buckled charcoal leather alchemist's jerkin stretched over his broad chest and round belly, the sleeves rolled over his grey furry forearms, a leather strap harness of glowing vials across his chest, tight charcoal breeches with a visible bulge at the crotch, heavy buckled boots",
   "colors": [
    [
     "charcoal",
@@ -1482,6 +1482,6 @@
   ],
   "furry": "furry",
   "gear": "a bubbling green flask and a brass-bound recipe book",
-  "change": ""
+  "change": "adults: \"prodigy\" read too young; setting: the one-piece work suit read as a boilersuit"
  }
 ]

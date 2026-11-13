@@ -1,0 +1,21 @@
+// critic-women.json fixes (E-0208), plus the key-level look spread
+export default {
+ 'dual-wield': { rep: { clothing: [['a high zip collar', 'a high laced collar']] }, why: 'critic: zipper is modern -> laced collar' },
+ 'roguery': { rep: { clothing: [['a plunging zip front', 'a plunging front laced with plum cord']] }, why: 'critic: zipper is modern -> laced front' },
+ 'unarmed': { rep: { clothing: [['a long red sash, a black sports bra under it', 'a long jade sash, a black linen breast-band under it']] },
+   colors: [['white', '#f4f2ee'], ['jade', '#1f8a6a'], ['black', '#151418']], why: 'critic: sports bra is modern -> linen breast-band; red and black shared with Intimidation -> jade' },
+ 'intimidation': { clothing: 'a black leather bustier with brass studs, a cropped black leather jacket studded in brass with oxblood-enamelled studs, short black leather breeches, laced black net stockings, oxblood-laced iron-toed buckled boots',
+   colors: [['black', '#151418'], ['oxblood', '#5e1420'], ['brass', '#b5913a']], why: 'critic: hotpants, fishnets, patches and combat boots are modern -> leather breeches, net stockings, buckled boots; colors split from Unarmed' },
+ 'animal-handling': { clothing_subtype: 'chemise and short skirt',
+   clothing: 'a laced red bodice over a white chemise slipping off the shoulders, a short hitched-up linen skirt, ribboned stockings, laced ankle boots, a straw hat hanging behind her back',
+   colors: [['cornflower', '#5a78c0'], ['bodice red', '#c8303a'], ['brown', '#6a4527']], why: 'critic: gingham, denim shorts and cowboy boots are a modern Western look -> bodice, chemise and short linen skirt' },
+ 'lore': { clothing_subtype: 'scholar\'s gown', rep: { clothing: [['a high-waisted maroon pencil skirt slit at the thigh', 'a fitted high-waisted maroon wool kirtle slit at the thigh']] }, why: 'critic: pencil skirt and office suit are modern -> wool kirtle, scholar\'s gown' },
+ 'alchemy': { rep: { clothing: [['a fitted long purple lab coat', 'a fitted long purple alchemist\'s coat']] }, why: 'critic: lab coat is modern -> alchemist\'s coat' },
+ 'crafting': { rep: { clothing: [['artificer\'s jumpsuit', 'artificer\'s suit'], ['yellow work gloves', 'yellow leather gauntlets']] }, why: 'critic: jumpsuit and work gloves read modern -> artificer\'s suit, leather gauntlets' },
+ 'nature': { clothing: 'a moss-green druid\'s robe with a wide neckline off the shoulders, the living ivy vine girdling it tight at her waist, sleeves pushed up, the robe falling to her ankles, cream-laced sandals', why: 'critic: shapeless robe on a voluptuous body -> wide neckline, cinched by the ivy (still non-revealing, plain)' },
+ 'lightning-magic': { twist: 'smug storm diva who sets the tent smoking whenever someone else gets praised', personality: 'smug, loud, vain, jealous; sets the tent smoking whenever someone else gets praised', why: 'critic (adults): brat -> a grown woman\'s vanity, family smug tease' },
+ 'holy': { expression: 'a serene, doting smile with a sly glint', why: 'critic: the condescending face contradicted her doting persona' },
+ 'weapon-and-shield': { rep: { clothing: [['sky-blue', 'heraldic-blue']], gear: [['a sky-blue kite shield with a white cross', 'a heraldic-blue kite shield with a gold cross']] },
+   colors: [['steel', '#b8c0c8'], ['heraldic blue', '#1f3f8f'], ['gold', '#c9a23a']], why: 'critic: colors near-duplicated Frost -> heraldic blue and gold' },
+ 'faith': { gear: 'a silver-bound prayer book and a holy-water sprinkler', why: 'key spread: four Faith rows carried a reliquary and beads -> prayer book and holy water' },
+};

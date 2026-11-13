@@ -38,15 +38,15 @@
   "class": "Melee",
   "from": "Two-handed",
   "action": "edit",
-  "name": "Wolfkin dojo challenger",
+  "name": "Wolfkin fencing master",
   "body": "slender",
   "archetype_family": "genki",
-  "twist": "wandering blade who challenges every dojo for a free meal",
+  "twist": "wandering fencing master who challenges every salle for a free meal",
   "personality": "cheerful, loud, hungry, fearless; a wandering blade who challenges every dojo for a free meal",
   "expression": "a big, bright grin",
   "clothing_family": "skintight",
-  "clothing_subtype": "bodysuit",
-  "clothing": "a fitted black wrap top crossed snug over her bust, skin-tight black leggings bound with crimson cord from ankle to thigh, a short open sand-gold haori-style coat, a wide crimson sash at her waist, straw sandals",
+  "clothing_subtype": "fitted doublet and breeches",
+  "clothing": "a fitted black fencing master's doublet open at the chest over a crimson-laced bodice, skin-tight black breeches bound with crimson cord, a wide sand-gold sash, tall black boots",
   "colors": [
    [
     "black",
@@ -62,8 +62,8 @@
    ]
   ],
   "furry": "ears",
-  "gear": "a nodachi with a very long curved blade, its black lacquered sheath slung across her back",
-  "change": "moved from the old Two-handed row to Two-handed graceful: her nodachi is the graceful two-hander (the women's Two-handed rows were redone as graceful blades in E-0041); character unchanged"
+  "gear": "a long, slender two-handed longsword with a sand-gold hilt",
+  "change": "moved from the old Two-handed row to Two-handed graceful: her nodachi is the graceful two-hander (the women's Two-handed rows were redone as graceful blades in E-0041); character unchanged; critic: nodachi and open haori repeated the human ronin -> fencing master with a two-handed longsword"
  },
  {
   "key": "polearm",
@@ -104,11 +104,11 @@
   "class": "Melee",
   "from": "Weapon and Shield",
   "action": "edit",
-  "name": "Wolfkin punk shieldmaiden",
+  "name": "Wolfkin bouncer shieldmaiden",
   "body": "voluptuous",
-  "archetype_family": "delinquent",
-  "twist": "back-alley shieldmaiden who blocks every blow for you, then bills you for the dent",
-  "personality": "rude, steady, mercenary, secretly loyal; blocks every blow for you, then bills you for the dent",
+  "archetype_family": "gruff grump",
+  "twist": "tavern bouncer-shieldmaiden who blocks every blow for you, then bills you for the dent",
+  "personality": "gruff, steady, mercenary, secretly loyal; blocks every blow for you, then bills you for the dent",
   "expression": "a sullen scowl with one fang over her lip and faintly pink cheeks",
   "clothing_family": "armored",
   "clothing_subtype": "armor over skimpy wear",
@@ -129,14 +129,14 @@
   ],
   "furry": "ears",
   "gear": "a war hammer and a forest-green tower shield with a steel boss",
-  "change": "persona changed from tsundere, which three races had on this key (rule 7); look kept"
+  "change": "persona changed from tsundere, which three races had on this key (rule 7); look kept; critic: \"back-alley\" delinquent sat next to the table's back-alley gang boss -> tavern bouncer, family gruff grump"
  },
  {
   "key": "dual-wield",
   "skill": "Dual wield",
   "class": "Melee",
   "from": "Dual Wield",
-  "action": "keep",
+  "action": "edit",
   "name": "Wolfkin twin-blade punk",
   "body": "slender",
   "archetype_family": "delinquent",
@@ -145,7 +145,7 @@
   "expression": "a bored, half-lidded smirk",
   "clothing_family": "skimpy",
   "clothing_subtype": "bra top under open jacket",
-  "clothing": "a black high-neck sleeveless crop top with a teal zipper, low-slung black shorts laced with teal at the sides, a silver chain belt, a short teal-lined jacket slipping off her shoulders, fingerless gloves, black laced knee boots",
+  "clothing": "a black high-necked sleeveless leather crop top laced with teal cord, low-slung black shorts laced with teal at the sides, a silver chain belt, a short teal-lined jacket slipping off her shoulders, fingerless gloves, black laced knee boots",
   "colors": [
    [
     "black",
@@ -162,21 +162,21 @@
   ],
   "furry": "ears",
   "gear": "twin short swords",
-  "change": ""
+  "change": "critic: zipper is modern -> laced leather"
  },
  {
   "key": "single-weapon",
   "skill": "Single weapon",
   "class": "Melee",
   "from": "Single Weapon",
-  "action": "keep",
+  "action": "edit",
   "name": "Wolfkin katana diva",
   "body": "curvy",
   "archetype_family": "ojou-sama",
   "twist": "haughty noble duelist who checks her mirror mid-duel",
   "personality": "vain, haughty, perfectionist, hides insecurity; a noble duelist who checks her mirror mid-duel",
   "expression": "chin up, looking down her nose with a superior smirk",
-  "clothing_family": "revealing",
+  "clothing_family": "military",
   "clothing_subtype": "military",
   "clothing": "a navy military dress coat with gold buttons worn open over a white chest wrap and bare midriff, a navy skirt slit to the hip on one side, white thigh-high stockings, black heeled boots",
   "colors": [
@@ -195,14 +195,14 @@
   ],
   "furry": "ears",
   "gear": "a katana in a navy sheath",
-  "change": ""
+  "change": "military family moved here from Crossbow (key spread); her open navy military dress coat was already military-themed, outfit unchanged"
  },
  {
   "key": "unarmed",
   "skill": "Unarmed",
   "class": "Melee",
   "from": "Unarmed",
-  "action": "keep",
+  "action": "edit",
   "name": "Wolfkin pit brawler",
   "body": "athletic",
   "archetype_family": "hot-blooded",
@@ -210,8 +210,8 @@
   "personality": "fierce, blunt, competitive, laughs hard; a cocky pit fighter who laughs harder the more she is hit",
   "expression": "a wide, fierce grin with teeth bared",
   "clothing_family": "revealing",
-  "clothing_subtype": "sportswear",
-  "clothing": "a red wrap sports top, black fighting shorts slit at the thighs with a red waistband, white wraps on her shins, bare feet",
+  "clothing_subtype": "pit-fighter's wraps",
+  "clothing": "a red cloth chest wrap bound tight, black fighting shorts slit at the thighs with a red waistband, white wraps on her shins, bare feet",
   "colors": [
    [
     "red",
@@ -228,7 +228,7 @@
   ],
   "furry": "ears",
   "gear": "white-taped fists and steel bracers",
-  "change": ""
+  "change": "critic: sportswear framing is modern -> pit-fighter's chest wrap"
  },
  {
   "key": "natural-weapons",
@@ -301,7 +301,7 @@
   "skill": "Bow",
   "class": "Ranged",
   "from": "Shooting",
-  "action": "keep",
+  "action": "edit",
   "name": "Wolfkin silent archer",
   "body": "curvy",
   "archetype_family": "kuudere",
@@ -310,7 +310,7 @@
   "expression": "a cold, deadpan stare",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "ranger tunic",
-  "clothing": "a sage-green ranger tunic laced up the front and open to a deep neckline over her chest, a russet leather corset belt cinching her waist, cream leggings that hug her legs, tall russet boots, a short cream hooded cape",
+  "clothing": "a sage-green ranger tunic laced up the front to a high collar, fitted close over her chest, a russet leather corset belt cinching her waist, cream leggings that hug her legs, tall russet boots, a short cream hooded cape",
   "colors": [
    [
     "sage",
@@ -327,7 +327,7 @@
   ],
   "furry": "ears",
   "gear": "a shortbow and a quiver at her hip",
-  "change": ""
+  "change": "critic: a deep neckline contradicted the non-revealing family -> laced to a high collar"
  },
  {
   "key": "crossbow",
@@ -341,9 +341,9 @@
   "twist": "gate sergeant who cranks her arbalest by hand and growls at anyone who offers to help",
   "personality": "gruff, stubborn, dependable; complains the whole fight and never leaves the wall",
   "expression": "a gruff scowl, ears flat",
-  "clothing_family": "military",
-  "clothing_subtype": "fitted regimental jacket",
-  "clothing": "a fitted gatehouse-grey regimental jacket with lantern-yellow facings and pewter buttons, buttoned to the throat and snug at the waist, a pewter gorget, tight grey breeches, rust-leather boots and belt with a crank-winch",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open-front top",
+  "clothing": "a gatehouse-grey leather jerkin unlaced to a deep neckline with lantern-yellow lacing, sleeves rolled, a pewter gorget, tight grey breeches, rust-leather boots and a belt with a crank-winch",
   "colors": [
    [
     "gatehouse grey",
@@ -368,15 +368,15 @@
   "class": "Ranged",
   "from": "Throwing",
   "action": "edit",
-  "name": "Wolfkin chakram showoff",
+  "name": "Wolfkin dart champion",
   "body": "curvy",
-  "archetype_family": "gyaru",
-  "twist": "fairground gyaru who bets the crowd a round she can't miss, then quietly pays the whole squad's tab",
-  "personality": "flashy, cocky, teasing, generous; bets the crowd a round she can't miss, then quietly pays the whole squad's tab",
+  "archetype_family": "hot-blooded",
+  "twist": "darts champion of every harbor tavern who has never once paid for a drink",
+  "personality": "brash, cocky, generous; bets the crowd a round she can't miss, then pays the squad's tab anyway",
   "expression": "a cocky, teasing smirk",
   "clothing_family": "skimpy",
   "clothing_subtype": "bra top under open jacket",
-  "clothing": "a cropped sunny-yellow zip jacket with teal sleeves over a white tube top, teal hot pants, teal thigh-high stockings with white tops, chunky yellow boots",
+  "clothing": "a cropped sunny-yellow bolero with teal sleeves over a white silk bandeau, short teal breeches, teal stockings with white tops, heeled yellow boots",
   "colors": [
    [
     "sunny yellow",
@@ -393,7 +393,7 @@
   ],
   "furry": "ears",
   "gear": "a bandolier of steel throwing darts, three between her fingers",
-  "change": "twist changed (it nearly repeated the elf Throwing gyaru), and chakrams swapped for throwing darts since four races threw chakrams (rule 7); outfit kept"
+  "change": "twist changed (it nearly repeated the elf Throwing gyaru), and chakrams swapped for throwing darts since four races threw chakrams (rule 7); outfit kept; critic: zip jacket, tube top, hot pants and chunky boots are modern; \"chakram\" name with darts; gyaru show-off repeated the elf Throwing row -> tavern darts champion, family hot-blooded"
  },
  {
   "key": "firearm",
@@ -436,10 +436,10 @@
   "action": "new",
   "name": "Wolfkin atlatl huntress",
   "body": "slender",
-  "archetype_family": "brat",
+  "archetype_family": "smug tease",
   "twist": "cocky huntress who mocks every bowman in the company as slow",
   "personality": "cocky, teasing, restless; must win every contest and gloats when she does",
-  "expression": "a bratty, fanged grin",
+  "expression": "a cocky, fanged smirk",
   "clothing_family": "skimpy",
   "clothing_subtype": "crop top and micro bottoms",
   "clothing": "a short hide bandeau, a bare midriff, a fringed hide micro-skirt, a bone-bead belt, fur leg wraps, red ochre stripes painted on her cheeks and arms",
@@ -532,16 +532,16 @@
   "skill": "Lightning",
   "class": "Magic",
   "from": "Lightning Magic",
-  "action": "keep",
+  "action": "edit",
   "name": "Wolfkin storm punk",
   "body": "curvy",
-  "archetype_family": "brat",
-  "twist": "sugar-chewing brat who zaps anyone who bores her",
-  "personality": "rude, impulsive, bratty, easily bored; chews sugar sticks and zaps anyone who bores her",
+  "archetype_family": "smug tease",
+  "twist": "storm witch who zaps anyone who bores her and smokes a clay pipe of storm-herbs",
+  "personality": "rude, impulsive, vain, easily bored; zaps anyone who bores her",
   "expression": "a rude sneer with one brow cocked",
   "clothing_family": "skimpy",
   "clothing_subtype": "crop top and micro bottoms",
-  "clothing": "a cropped black leather jacket with yellow bolt patches over a white crop tank, a black pleated mini skirt, a yellow studded belt, black and yellow striped thigh-high socks, chunky black boots",
+  "clothing": "a cropped black leather jacket with yellow bolt patches over a white bandeau, a short black wrap skirt, a yellow studded belt, black stockings with yellow lightning garters, heeled black boots",
   "colors": [
    [
     "electric yellow",
@@ -557,8 +557,8 @@
    ]
   ],
   "furry": "ears",
-  "gear": "a forked lightning rod",
-  "change": ""
+  "gear": "a forked lightning rod and a clay pipe",
+  "change": "critic (adults): sugar-chewing brat in a pleated mini and striped thigh socks read schoolgirl -> wrap skirt, garters, a pipe; family smug tease; family label brat -> smug tease"
  },
  {
   "key": "dark-magic",
@@ -606,8 +606,8 @@
   "personality": "grandiose, theatrical, earnest underneath; poses before every spell",
   "expression": "a dramatic, sweeping grin, one hand over her eye",
   "clothing_family": "skintight",
-  "clothing_subtype": "bodysuit",
-  "clothing": "a skin-tight night-sky bodysuit with four colored moon-phase panels, a sheer starry cape, silver thigh-high boots, a silver crescent circlet",
+  "clothing_subtype": "leotard",
+  "clothing": "a high-cut night-sky leotard with four colored moon-phase panels, a sheer starry cape, silver thigh-high boots, a silver crescent circlet",
   "colors": [
    [
     "night sky",
@@ -705,8 +705,8 @@
   "personality": "dreamy, sweet, distracted; half her mind is still at the fae ball",
   "expression": "a dreamy, faraway smile",
   "clothing_family": "revealing",
-  "clothing_subtype": "sheer dress",
-  "clothing": "a sheer moonlit-blue gossamer gown over a fitted silver bodice, bare shoulders, the skirt slit to the thigh, a clover-and-flower crown between her wolf ears, barefoot",
+  "clothing_subtype": "cleavage or cutout outfit",
+  "clothing": "a fitted moonlit-blue corset dress of woven moth-wing silk with a short ragged-petal skirt, bare shoulders, a clover crown between her wolf ears, barefoot",
   "colors": [
    [
     "moonlit blue",
@@ -788,7 +788,7 @@
    ]
   ],
   "furry": "ears",
-  "gear": "a drum and a bone-hung staff, a huge glowing thunder-wolf spirit at her side",
+  "gear": "a war drum and a bone-hung staff, whirling wind spirits and thunderheads gathering around her",
   "change": "new row for Nature (Spirit): a shaman with a storm spirit"
  },
  {
@@ -802,10 +802,10 @@
   "archetype_family": "holy saint",
   "twist": "barefoot pilgrim bound for every shrine on the continent, with the company as her escort",
   "personality": "serene, patient, stubborn in her devotion; prays at every crossroads",
-  "expression": "a serene, patient smile",
+  "expression": "a serene, quietly confident smile",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "pilgrim's dress",
-  "clothing": "a plain grey wool pilgrim's dress belted with a rope, a long grey hooded cloak with the hood down between her ears, a scallop-shell badge, bare feet",
+  "clothing": "a grey wool pilgrim's dress, the rope crossed under the bust and knotted at the waist, the skirt kilted to the knee for the road, the hooded cloak thrown back between her ears, a scallop-shell badge, bare feet",
   "colors": [
    [
     "pilgrim grey",
@@ -821,7 +821,7 @@
    ]
   ],
   "furry": "ears",
-  "gear": "a pilgrim's staff hung with a bell and a small reliquary of a saint's knucklebone",
+  "gear": "a pilgrim's staff and a gourd of holy water from the last shrine",
   "change": "new row for Faith: a pilgrim with a relic"
  },
  {
@@ -854,7 +854,7 @@
    ]
   ],
   "furry": "ears",
-  "gear": "a dragon tooth on a cord, a great ember-green dragon spirit coiled around her",
+  "gear": "a dragon tooth on a cord that lets her breathe a gout of ember fire",
   "change": "new row for Draconic"
  },
  {
@@ -901,10 +901,10 @@
   "archetype_family": "kuudere",
   "twist": "village undertaker who reads the ancestors' bones and quotes them at the captain",
   "personality": "cool, dry, morbidly funny; unbothered by anything that has already died",
-  "expression": "a dry, unimpressed look",
+  "expression": "a dry, amused smirk",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "undertaker's coat",
-  "clothing": "a plain black undertaker's coat buttoned to the throat over a long black skirt, a grey cravat, a short black top hat set between her wolf ears, black gloves, black boots",
+  "clothing": "a long black undertaker's frock coat cut close and cinched with a wide belt, the grey cravat loosened at an open collar, a long black skirt with a walking slit, black lace gloves, a wide-brimmed black mourning hat with a short veil set between her wolf ears",
   "colors": [
    [
     "undertaker black",
@@ -932,8 +932,8 @@
   "name": "Wolfkin den mother druid",
   "body": "thick",
   "archetype_family": "onee-san",
-  "twist": "gentle onee-san who mauls anyone who hurts her seedlings or her warband",
-  "personality": "warm, nurturing, gentle, ferociously protective; mauls anyone who hurts her seedlings or her warband",
+  "twist": "den-mother druid who feeds the warband from her secret gardens and keeps their wounds poulticed",
+  "personality": "warm, nurturing, gentle, fiercely protective; feeds the warband from her secret gardens",
   "expression": "a warm, motherly smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "crop top and micro bottoms",
@@ -954,23 +954,23 @@
   ],
   "furry": "ears",
   "gear": "a bone-handled sickle and a bundle of fresh herbs",
-  "change": "watering can swapped for a sickle and herbs: three races' Nature rows carried a watering can (rule 7 look spread); persona and outfit kept"
+  "change": "watering can swapped for a sickle and herbs: three races' Nature rows carried a watering can (rule 7 look spread); persona and outfit kept; critic: third plant-guarding druid -> the warband's secret-garden provider"
  },
  {
   "key": "athletics",
   "skill": "Athletics",
   "class": "Work",
   "from": "Athletics",
-  "action": "keep",
-  "name": "Wolfkin courier runner",
+  "action": "edit",
+  "name": "Wolfkin fell-runner",
   "body": "slender",
   "archetype_family": "genki",
-  "twist": "courier who can outrun a horse but gets lost on every road",
+  "twist": "fell-runner who runs deer down on foot and still gets lost on every road home",
   "personality": "bright, tireless, scatterbrained, cheerful; a courier who can outrun a horse but gets lost on every road",
   "expression": "a breathless, sunny grin",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "casual wear",
-  "clothing": "a snug sleeveless sky-blue runner's vest laced up the front and fitted close to her bust, fitted dark slate-grey knit hose skin-tight from waist to ankle on her long legs and round hips, a leather belt with a message pouch, soft running boots",
+  "clothing": "a snug sleeveless sky-blue runner's vest laced up the front and fitted close to her bust, fitted dark slate-grey knit hose skin-tight from waist to ankle on her long legs and round hips, a leather belt with a skinning knife, soft running boots",
   "colors": [
    [
     "sky blue",
@@ -986,18 +986,18 @@
    ]
   ],
   "furry": "ears",
-  "gear": "a bolas and the courier's map",
-  "change": ""
+  "gear": "a hunting javelin and a waterskin",
+  "change": "critic: courier runner repeated the human and orc Athletics couriers -> fell-runner hunter"
  },
  {
   "key": "mining",
   "skill": "Mining",
   "class": "Work",
   "from": "Mining",
-  "action": "keep",
+  "action": "edit",
   "name": "Wolfkin klutz miner",
   "body": "slender",
-  "archetype_family": "dojikko",
+  "archetype_family": "klutz",
   "twist": "clumsy tunnel miner whose dropped pick keeps striking rich veins",
   "personality": "clumsy, earnest, sweet, lucky; a tunnel miner whose dropped pick keeps striking rich veins",
   "expression": "a flustered, sheepish smile",
@@ -1020,7 +1020,7 @@
   ],
   "furry": "ears",
   "gear": "a pickaxe",
-  "change": ""
+  "change": "family label dojikko -> klutz"
  },
  {
   "key": "cooking",
@@ -1258,12 +1258,12 @@
   "skill": "Intimidation",
   "class": "Work",
   "from": "Intimidation",
-  "action": "keep",
+  "action": "edit",
   "name": "Wolfkin tavern enforcer",
   "body": "curvy",
   "archetype_family": "stoic warrior",
-  "twist": "silent enforcer who goes red and stammers when anyone thanks her",
-  "personality": "silent, stern, steady, shy with praise; an enforcer who goes red and stammers when anyone thanks her",
+  "twist": "silent enforcer who wraps her chain once around the debtor's table and waits",
+  "personality": "silent, stern, steady; lets the chain do the talking",
   "expression": "a cold, stone-faced stare",
   "clothing_family": "skintight",
   "clothing_subtype": "tight leathers",
@@ -1284,7 +1284,7 @@
   ],
   "furry": "ears",
   "gear": "iron-studded knuckle wraps and a long iron chain",
-  "change": ""
+  "change": "critic: third blush-when-thanked twist"
  },
  {
   "key": "lore",
@@ -1299,8 +1299,8 @@
   "personality": "cool, bookish, composed, unreadable; knows every comrade's secret from the archives and never says which",
   "expression": "a cool, composed look over the top of her glasses",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "office suit",
-  "clothing": "a parchment-cream blouse unbuttoned at the collar under a fitted plum waistcoat, a high-waisted plum pencil skirt with a long slit, black stockings, heeled ankle boots",
+  "clothing_subtype": "archivist's dress",
+  "clothing": "a parchment-cream blouse open at the collar under a fitted plum velvet doublet-dress with a long side slit, black stockings, heeled ankle boots, the archive keys on a chatelaine at her hip",
   "colors": [
    [
     "plum",
@@ -1317,23 +1317,23 @@
   ],
   "furry": "ears",
   "gear": "a ring of iron archive keys and a sealed letter",
-  "change": "books and quill swapped for archive keys and a sealed letter: three races' Lore rows carried an armful of books and a quill (rule 7 look spread); persona and outfit kept"
+  "change": "books and quill swapped for archive keys and a sealed letter: three races' Lore rows carried an armful of books and a quill (rule 7 look spread); persona and outfit kept; critic: pencil skirt and office suit are modern -> velvet doublet-dress"
  },
  {
   "key": "smithing",
   "skill": "Smithing",
   "class": "Work",
   "from": "Smithing",
-  "action": "keep",
+  "action": "edit",
   "name": "Wolfkin forge mistress",
   "body": "curvy",
   "archetype_family": "gruff grump",
-  "twist": "grunting forge mistress who names and sweet-talks every blade she makes",
-  "personality": "gruff, grunting, stubborn, secretly sentimental; a forge mistress who names and sweet-talks every blade she makes",
+  "twist": "tests every blade on her own forearm guard and scraps any that leave a mark",
+  "personality": "gruff, grunting, stubborn, exacting; tests every blade on her own forearm guard",
   "expression": "a gruff scowl",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "service uniform",
-  "clothing": "a heavy charcoal leather smith's apron tied tight around her narrow waist over an indigo linen shirt laced at the collar with sleeves rolled past the elbow, sturdy charcoal work breeches, heavy boots, thick leather gloves",
+  "clothing": "a scorched sleeveless charcoal leather jerkin laced over an indigo linen shirt open at the collar, leather bracers to the elbow, sturdy charcoal work breeches, heavy boots",
   "colors": [
    [
     "indigo",
@@ -1349,8 +1349,8 @@
    ]
   ],
   "furry": "ears",
-  "gear": "a heavy cross-peen sledge and a freshly forged sword she cradles",
-  "change": ""
+  "gear": "a heavy cross-peen sledge and a freshly forged sword",
+  "change": "critic: blade-naming repeated the human Smithing row; key spread: every Smithing row wore a bib apron -> scorched jerkin"
  },
  {
   "key": "roguery",
@@ -1366,7 +1366,7 @@
   "expression": "a slow, teasing wink",
   "clothing_family": "revealing",
   "clothing_subtype": "short-bottom outfit",
-  "clothing": "a fitted charcoal leather top with a deep zip neckline over her chest, a crimson sash, charcoal leather shorts with silver buckles, a short hooded cape, thigh-high charcoal boots with dagger straps",
+  "clothing": "a fitted charcoal leather top with a deep laced neckline over her chest, a crimson sash, charcoal leather shorts with silver buckles, a short hooded cape, thigh-high charcoal boots with dagger straps",
   "colors": [
    [
     "charcoal",
@@ -1383,7 +1383,7 @@
   ],
   "furry": "ears",
   "gear": "lockpicks and a stiletto",
-  "change": "persona changed: four races' Roguery rows were the same steal-it-and-give-it-back trickster; look kept"
+  "change": "persona changed: four races' Roguery rows were the same steal-it-and-give-it-back trickster; look kept; critic: zipper is modern -> laced neckline"
  },
  {
   "key": "animal-handling",
@@ -1423,8 +1423,8 @@
   "skill": "Doctor",
   "class": "Work",
   "from": "Doctor",
-  "action": "keep",
-  "name": "Wolfkin field medic",
+  "action": "edit",
+  "name": "Wolfkin plague doctor",
   "body": "curvy",
   "archetype_family": "kuudere",
   "twist": "times every patient's pulse on a dead lover's pocket watch and has never once been late",
@@ -1432,24 +1432,24 @@
   "expression": "a calm, cold, clinical look",
   "clothing_family": "skintight",
   "clothing_subtype": "leotard",
-  "clothing": "a fitted white doctor's coat worn open over a sage high-cut bodysuit, a red cross armband, white thigh-high stockings, white heeled boots",
+  "clothing": "a fitted black waxed-leather coat open over a high-cut bone-white bodysuit, a brass-buckled belt of remedies, the beaked mask pushed up on her head between her wolf ears, black thigh-high boots",
   "colors": [
    [
-    "white",
-    "#f6f6f3"
+    "waxed black",
+    "#1c1a1c"
    ],
    [
-    "sage",
-    "#9cb08f"
+    "brass",
+    "#b5913a"
    ],
    [
-    "red",
-    "#c4222d"
+    "herb green",
+    "#6a8a4a"
    ]
   ],
   "furry": "ears",
-  "gear": "a satchel of bandages and herbs",
-  "change": ""
+  "gear": "a brass-capped cane and a satchel of herbs",
+  "change": "critic: fourth white-coat Doctor -> plague doctor"
  },
  {
   "key": "alchemy",
@@ -1460,8 +1460,8 @@
   "name": "Wolfkin love-potion brewer",
   "body": "voluptuous",
   "archetype_family": "femme fatale",
-  "twist": "sells love charms to both sides of every romance in camp",
-  "personality": "sly, flirtatious, mercenary; enjoys the chaos her potions cause",
+  "twist": "doses rival captains with truth tonic and sells what they blurt",
+  "personality": "sly, flirtatious, mercenary; doses rival captains with truth tonic and sells what they blurt",
   "expression": "a sly, teasing grin",
   "clothing_family": "revealing",
   "clothing_subtype": "cleavage or cutout outfit",
@@ -1481,7 +1481,7 @@
    ]
   ],
   "furry": "ears",
-  "gear": "a belt of glowing love potions and poisons",
-  "change": "persona changed: she and the human Alchemy row were both chuunibyou mad alchemists (rule 7); look and potions kept"
+  "gear": "a belt of glowing truth tonics and poisons",
+  "change": "persona changed: she and the human Alchemy row were both chuunibyou mad alchemists (rule 7); look and potions kept; critic: love charms to both sides repeated the human Fire row's philters"
  }
 ]

@@ -103,7 +103,7 @@
   "skill": "Weapon and shield",
   "class": "Melee",
   "from": "Weapon and Shield",
-  "action": "keep",
+  "action": "edit",
   "name": "Human shield maiden",
   "body": "athletic",
   "archetype_family": "stoic warrior",
@@ -112,31 +112,31 @@
   "expression": "a calm, flat, deadpan stare",
   "clothing_family": "armored",
   "clothing_subtype": "armor over bodysuit",
-  "clothing": "a sculpted steel breastplate shaped to her chest and ending above her navel, a sky-blue sleeveless bodysuit cut high at the hips beneath it, a white tabard panel hanging front and back, one steel pauldron, steel gauntlets, steel thigh-high sabatons",
+  "clothing": "a sculpted steel breastplate shaped to her chest and ending above her navel, a heraldic-blue sleeveless bodysuit cut high at the hips beneath it, a white tabard panel hanging front and back, one steel pauldron, steel gauntlets, steel thigh-high sabatons",
   "colors": [
    [
     "steel",
     "#b8c0c8"
    ],
    [
-    "sky blue",
-    "#6fb3e0"
+    "heraldic blue",
+    "#1f3f8f"
    ],
    [
-    "white",
-    "#f5f7fa"
+    "gold",
+    "#c9a23a"
    ]
   ],
   "furry": "none",
-  "gear": "a broadsword and a sky-blue kite shield with a white cross",
-  "change": ""
+  "gear": "a broadsword and a heraldic-blue kite shield with a gold cross",
+  "change": "critic: colors near-duplicated Frost -> heraldic blue and gold"
  },
  {
   "key": "dual-wield",
   "skill": "Dual wield",
   "class": "Melee",
   "from": "Dual Wield",
-  "action": "keep",
+  "action": "edit",
   "name": "Human kukri mercenary",
   "body": "athletic",
   "archetype_family": "kuudere",
@@ -145,7 +145,7 @@
   "expression": "a bored half-lidded look with a faint sarcastic smirk",
   "clothing_family": "skimpy",
   "clothing_subtype": "crop top and micro bottoms",
-  "clothing": "a black cropped halter top with a high zip collar, cobalt straps crossing her bare midriff, a cropped cobalt jacket worn off the shoulders, low-slung black shorts with silver buckles, black thigh holsters, fingerless gloves, laced black boots",
+  "clothing": "a black cropped halter top with a high laced collar, cobalt straps crossing her bare midriff, a cropped cobalt jacket worn off the shoulders, low-slung black shorts with silver buckles, black thigh holsters, fingerless gloves, laced black boots",
   "colors": [
    [
     "black",
@@ -162,7 +162,7 @@
   ],
   "furry": "none",
   "gear": "twin kukris",
-  "change": ""
+  "change": "critic: zipper is modern -> laced collar"
  },
  {
   "key": "single-weapon",
@@ -202,7 +202,7 @@
   "skill": "Unarmed",
   "class": "Melee",
   "from": "Unarmed",
-  "action": "keep",
+  "action": "edit",
   "name": "Human brawler",
   "body": "athletic",
   "archetype_family": "delinquent",
@@ -211,15 +211,15 @@
   "expression": "a cocky toothy grin, one eyebrow raised",
   "clothing_family": "revealing",
   "clothing_subtype": "open-front top",
-  "clothing": "a sleeveless white martial-arts gi top worn open and tied off at the waist with a long red sash, a black sports bra under it showing her abs, loose black gi pants, barefoot",
+  "clothing": "a sleeveless white martial-arts gi top worn open and tied off at the waist with a long jade sash, a black linen breast-band under it showing her abs, loose black gi pants, barefoot",
   "colors": [
    [
     "white",
     "#f4f2ee"
    ],
    [
-    "red",
-    "#c8202f"
+    "jade",
+    "#1f8a6a"
    ],
    [
     "black",
@@ -228,7 +228,7 @@
   ],
   "furry": "none",
   "gear": "bandaged fists and leg wraps",
-  "change": ""
+  "change": "critic: sports bra is modern -> linen breast-band; red and black shared with Intimidation -> jade"
  },
  {
   "key": "beast-form",
@@ -277,7 +277,7 @@
   "expression": "a big tipsy laugh, cheeks flushed",
   "clothing_family": "skimpy",
   "clothing_subtype": "bra top under open jacket",
-  "clothing": "a long sea-teal captain's coat with brass buttons worn open over a red bikini-style bra top, a bare midriff, a wide brass-buckled belt, short red sash-tied shorts, tall cuffed black sea boots, a feathered tricorne",
+  "clothing": "a long sea-teal captain's coat with brass buttons worn open over a red silk bandeau, a bare midriff, a wide brass-buckled belt, short red sash-tied shorts, tall cuffed black sea boots, a feathered tricorne",
   "colors": [
    [
     "sea teal",
@@ -532,12 +532,12 @@
   "skill": "Lightning",
   "class": "Magic",
   "from": "Lightning Magic",
-  "action": "keep",
+  "action": "edit",
   "name": "Human storm queen",
   "body": "curvy",
-  "archetype_family": "brat",
-  "twist": "smug storm brat who sets the tent smoking whenever someone else gets praised",
-  "personality": "smug, loud, bratty, jealous; sets the tent smoking whenever someone else gets praised",
+  "archetype_family": "smug tease",
+  "twist": "smug storm diva who sets the tent smoking whenever someone else gets praised",
+  "personality": "smug, loud, vain, jealous; sets the tent smoking whenever someone else gets praised",
   "expression": "a smug, superior grin, chin high",
   "clothing_family": "skimpy",
   "clothing_subtype": "bra top under open jacket",
@@ -558,7 +558,7 @@
   ],
   "furry": "none",
   "gear": "a crackling forked staff",
-  "change": ""
+  "change": "critic (adults): brat -> a grown woman's vanity, family smug tease; family label brat -> smug tease"
  },
  {
   "key": "dark-magic",
@@ -601,7 +601,7 @@
   "action": "new",
   "name": "Human tower magus",
   "body": "curvy",
-  "archetype_family": "otaku / NEET",
+  "archetype_family": "recluse",
   "twist": "tower recluse who learned all four elements from books and blinks at daylight like an owl",
   "personality": "awkward, brilliant, rambling; talks to her spells more easily than to people",
   "expression": "a distracted, squinting half-smile",
@@ -730,13 +730,13 @@
   "skill": "Holy",
   "class": "Spirit",
   "from": "Holy Magic",
-  "action": "keep",
+  "action": "edit",
   "name": "Human high priestess",
   "body": "curvy",
   "archetype_family": "onee-san",
   "twist": "gentle temple-priestess onee-san with a secret pervy streak",
   "personality": "gentle, serene, doting; a temple priestess with a secret pervy streak",
-  "expression": "a condescending smile, eyes half-closed, nose lifted",
+  "expression": "a serene, doting smile with a sly glint",
   "clothing_family": "revealing",
   "clothing_subtype": "cleavage or cutout outfit",
   "clothing": "a white priestess gown with a plunging rose-gold-lined neckline and a high side slit, a lavender sash, a sheer white veil falling from a rose-gold sun diadem, white lace gloves, rose-gold sandals laced up the calves",
@@ -756,7 +756,7 @@
   ],
   "furry": "none",
   "gear": "a golden sun staff",
-  "change": ""
+  "change": "critic: the condescending face contradicted her doting persona"
  },
  {
   "key": "spirit-nature",
@@ -821,7 +821,7 @@
    ]
   ],
   "furry": "none",
-  "gear": "a silver reliquary on a long chain and a well-thumbed prayer book",
+  "gear": "a silver-bound prayer book and a holy-water sprinkler",
   "change": "new row for Faith: prayer and a relic"
  },
  {
@@ -928,7 +928,7 @@
   "skill": "Nature",
   "class": "Work",
   "from": "Nature",
-  "action": "keep",
+  "action": "edit",
   "name": "Human moss druid",
   "body": "voluptuous",
   "archetype_family": "sweetheart",
@@ -937,7 +937,7 @@
   "expression": "a soft, sweet smile, eyes crinkled kindly",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "druid robe",
-  "clothing": "a long hooded moss-green druid's robe with long sleeves, the hood down on her shoulders, girdled at the waist with a living ivy vine, the robe falling to her ankles, cream-laced sandals",
+  "clothing": "a moss-green druid's robe with a wide neckline off the shoulders, the living ivy vine girdling it tight at her waist, sleeves pushed up, the robe falling to her ankles, cream-laced sandals",
   "colors": [
    [
     "moss green",
@@ -954,7 +954,7 @@
   ],
   "furry": "none",
   "gear": "a long willow staff hung with a little bog-lantern",
-  "change": ""
+  "change": "critic: shapeless robe on a voluptuous body -> wide neckline, cinched by the ivy (still non-revealing, plain)"
  },
  {
   "key": "athletics",
@@ -994,7 +994,7 @@
   "skill": "Mining",
   "class": "Work",
   "from": "Mining",
-  "action": "keep",
+  "action": "edit",
   "name": "Human miner",
   "body": "voluptuous",
   "archetype_family": "earnest hard worker",
@@ -1003,7 +1003,7 @@
   "expression": "an earnest, determined frown, lips moving as she counts",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "service uniform",
-  "clothing": "one-piece rust-orange canvas guild coveralls with short sleeves, buttoned up the front and belted tight at the waist with a broad brown leather belt, a brass guild badge on the chest, a brown leather miner's cap with a brass lamp, heavy brown boots",
+  "clothing": "a short-sleeved rust-orange canvas guild work tunic buttoned up the front and belted tight at the waist with a broad brown leather belt, snug canvas breeches, a brass guild badge on the chest, a brown leather miner's cap with a brass lamp, heavy brown boots",
   "colors": [
    [
     "rust orange",
@@ -1020,7 +1020,7 @@
   ],
   "furry": "none",
   "gear": "a heavy pickaxe",
-  "change": ""
+  "change": "setting sweep: coveralls are modern -> guild work tunic and breeches"
  },
  {
   "key": "cooking",
@@ -1060,7 +1060,7 @@
   "skill": "Crafting",
   "class": "Work",
   "from": "Crafting",
-  "action": "keep",
+  "action": "edit",
   "name": "Human tinkerer",
   "body": "curvy",
   "archetype_family": "tsundere",
@@ -1069,7 +1069,7 @@
   "expression": "an annoyed scowl, one brow cocked, cheeks faintly pink",
   "clothing_family": "skintight",
   "clothing_subtype": "bodysuit",
-  "clothing": "a one-piece skin-tight slate-blue canvas artificer's jumpsuit hugging her figure from collar to ankles, the sleeves pushed up to the elbows, a brass-buckled leather tool harness crossing her waist and hips, yellow work gloves, slate-blue work boots",
+  "clothing": "a one-piece skin-tight slate-blue canvas artificer's suit hugging her figure from collar to ankles, the sleeves pushed up to the elbows, a brass-buckled leather tool harness crossing her waist and hips, yellow leather gauntlets, slate-blue work boots",
   "colors": [
    [
     "slate blue",
@@ -1086,7 +1086,7 @@
   ],
   "furry": "none",
   "gear": "a hammer and a brass wrench",
-  "change": ""
+  "change": "critic: jumpsuit and work gloves read modern -> artificer's suit, leather gauntlets"
  },
  {
   "key": "tailoring",
@@ -1159,7 +1159,7 @@
   "skill": "Artistry",
   "class": "Work",
   "from": "Performance",
-  "action": "keep",
+  "action": "edit",
   "name": "Human siren dancer",
   "body": "curvy",
   "archetype_family": "idol / diva",
@@ -1167,7 +1167,7 @@
   "personality": "dazzling, vain, demanding; insists on top billing over the company captain on every contract",
   "expression": "a dazzling stage smile with a dangerous glint",
   "clothing_family": "skimpy",
-  "clothing_subtype": "bikini",
+  "clothing_subtype": "dancer's bra top and sheer skirt",
   "clothing": "a white and gold dancer's bra top with gold coin fringe, a sheer pink skirt slit to the hip on both sides from a gold-belted waist, gold arm cuffs and anklets, pink heels",
   "colors": [
    [
@@ -1185,7 +1185,7 @@
   ],
   "furry": "none",
   "gear": "a silver flute",
-  "change": ""
+  "change": "setting sweep: subtype \"bikini\" is modern"
  },
  {
   "key": "negotiation",
@@ -1258,7 +1258,7 @@
   "skill": "Intimidation",
   "class": "Work",
   "from": "Intimidation",
-  "action": "keep",
+  "action": "edit",
   "name": "Human enforcer",
   "body": "thick",
   "archetype_family": "delinquent",
@@ -1267,40 +1267,40 @@
   "expression": "a menacing sneer, eyes narrowed",
   "clothing_family": "skimpy",
   "clothing_subtype": "bra top under open jacket",
-  "clothing": "a black leather bustier with steel studs, a cropped black leather jacket with steel studs and red patches, black leather hotpants, fishnet stockings, red-laced combat boots",
+  "clothing": "a black leather bustier with brass studs, a cropped black leather jacket studded in brass with oxblood-enamelled studs, short black leather breeches, laced black net stockings, oxblood-laced iron-toed buckled boots",
   "colors": [
    [
     "black",
     "#151418"
    ],
    [
-    "red",
-    "#c8202f"
+    "oxblood",
+    "#5e1420"
    ],
    [
-    "steel",
-    "#9ea4aa"
+    "brass",
+    "#b5913a"
    ]
   ],
   "furry": "none",
   "gear": "a spiked chain",
-  "change": ""
+  "change": "critic: hotpants, fishnets, patches and combat boots are modern -> leather breeches, net stockings, buckled boots; colors split from Unarmed"
  },
  {
   "key": "lore",
   "skill": "Lore",
   "class": "Work",
   "from": "Lore",
-  "action": "keep",
+  "action": "edit",
   "name": "Human scholar",
   "body": "curvy",
-  "archetype_family": "dojikko / anxious klutz",
+  "archetype_family": "klutz",
   "twist": "can recite every siege in the chronicles from memory but trips over every tent rope in camp",
   "personality": "bookish, flustered, clumsy, rambling; can recite every siege in the chronicles from memory but trips over every tent rope in camp",
   "expression": "a flustered glare over the rims of her glasses, a faint flush on her cheekbones",
   "clothing_family": "uniform, body-hugging",
-  "clothing_subtype": "office suit",
-  "clothing": "a long open maroon scholar's gown worn over her shoulders, a fitted cream blouse unbuttoned at the collar with a loose ink-blue cravat, a maroon corset waistcoat, a high-waisted maroon pencil skirt slit at the thigh, ink-blue stockings, brown heeled ankle boots",
+  "clothing_subtype": "scholar's gown",
+  "clothing": "a long open maroon scholar's gown worn over her shoulders, a fitted cream blouse unbuttoned at the collar with a loose ink-blue cravat, a maroon corset waistcoat, a fitted high-waisted maroon wool kirtle slit at the thigh, ink-blue stockings, brown heeled ankle boots",
   "colors": [
    [
     "maroon",
@@ -1317,7 +1317,7 @@
   ],
   "furry": "none",
   "gear": "an armful of books and a quill",
-  "change": ""
+  "change": "critic: pencil skirt and office suit are modern -> wool kirtle, scholar's gown; family label dojikko / anxious klutz -> klutz"
  },
  {
   "key": "smithing",
@@ -1357,7 +1357,7 @@
   "skill": "Roguery",
   "class": "Work",
   "from": "Roguery",
-  "action": "keep",
+  "action": "edit",
   "name": "Human cat burglar",
   "body": "curvy",
   "archetype_family": "trickster",
@@ -1366,7 +1366,7 @@
   "expression": "a sly, knowing half-smile",
   "clothing_family": "skintight",
   "clothing_subtype": "bodysuit",
-  "clothing": "a black skin-tight bodysuit with a plunging zip front, a plum sash on her hips, gold-buckled belts with lockpick pouches, a black hood down on her shoulders, black thigh-high boots",
+  "clothing": "a black skin-tight bodysuit with a plunging front laced with plum cord, a plum sash on her hips, gold-buckled belts with lockpick pouches, a black hood down on her shoulders, black thigh-high boots",
   "colors": [
    [
     "black",
@@ -1383,14 +1383,14 @@
   ],
   "furry": "none",
   "gear": "lockpicks and a curved dagger",
-  "change": ""
+  "change": "critic: zipper is modern -> laced front"
  },
  {
   "key": "animal-handling",
   "skill": "Animal Handling",
   "class": "Work",
   "from": "Animal Handling",
-  "action": "keep",
+  "action": "edit",
   "name": "Human shepherdess",
   "body": "voluptuous",
   "archetype_family": "gyaru",
@@ -1398,15 +1398,15 @@
   "personality": "flashy, cheerful, animal-crazy; braids ribbons into her goats' horns and won't sell a single one",
   "expression": "a mischievous grin with a wink",
   "clothing_family": "skimpy",
-  "clothing_subtype": "crop top and micro bottoms",
-  "clothing": "a red gingham shirt tied under her bust with the top buttons open, denim short shorts, a brown leather belt, brown cowboy boots, a straw hat hanging behind her back",
+  "clothing_subtype": "chemise and short skirt",
+  "clothing": "a laced red bodice over a white chemise slipping off the shoulders, a short hitched-up linen skirt, ribboned stockings, laced ankle boots, a straw hat hanging behind her back",
   "colors": [
    [
-    "denim",
-    "#3f5f8f"
+    "cornflower",
+    "#5a78c0"
    ],
    [
-    "red gingham",
+    "bodice red",
     "#c8303a"
    ],
    [
@@ -1416,7 +1416,7 @@
   ],
   "furry": "none",
   "gear": "a shepherd's crook and a whistle",
-  "change": ""
+  "change": "critic: gingham, denim shorts and cowboy boots are a modern Western look -> bodice, chemise and short linen skirt"
  },
  {
   "key": "doctor",
@@ -1456,7 +1456,7 @@
   "skill": "Alchemy",
   "class": "Work",
   "from": "Alchemy",
-  "action": "keep",
+  "action": "edit",
   "name": "Human mad alchemist",
   "body": "slender",
   "archetype_family": "chuunibyou",
@@ -1465,7 +1465,7 @@
   "expression": "a manic, wicked grin, eyes glinting",
   "clothing_family": "skimpy",
   "clothing_subtype": "bra top under open jacket",
-  "clothing": "a fitted long purple lab coat worn open over a brown leather bandeau, a short brown skirt with vial bandoliers, purple thigh-high stockings, buckled brown heeled boots",
+  "clothing": "a fitted long purple alchemist's coat worn open over a brown leather bandeau, a short brown skirt with vial bandoliers, purple thigh-high stockings, buckled brown heeled boots",
   "colors": [
    [
     "purple",
@@ -1482,6 +1482,6 @@
   ],
   "furry": "none",
   "gear": "bubbling flasks and a brass funnel",
-  "change": ""
+  "change": "critic: lab coat is modern -> alchemist's coat"
  }
 ]

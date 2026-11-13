@@ -1,0 +1,821 @@
+[
+ {
+  "table": "human-woman",
+  "key": "dual-wield",
+  "kind": "setting",
+  "problem": "\"a high zip collar\": zippers are modern",
+  "fix": "\"a high laced collar\""
+ },
+ {
+  "table": "human-woman",
+  "key": "roguery",
+  "kind": "setting",
+  "problem": "\"a plunging zip front\" on the bodysuit: modern zipper",
+  "fix": "\"a plunging front laced with plum cord\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "roguery",
+  "kind": "setting",
+  "problem": "\"a black leather catsuit unzipped low\": modern zipper",
+  "fix": "\"a black leather catsuit with its front lacing loosened low at the chest\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "dual-wield",
+  "kind": "setting",
+  "problem": "\"a black high-neck sleeveless crop top with a teal zipper\": modern zipper and streetwear",
+  "fix": "\"a black high-necked sleeveless leather crop top laced with teal cord\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "roguery",
+  "kind": "setting",
+  "problem": "\"a deep zip neckline\": modern zipper",
+  "fix": "\"a deep laced neckline\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "blood-magic",
+  "kind": "setting",
+  "problem": "subtype \"latex suit\", \"glossy lacquer-red catsuit ... plunging zip\": latex and zippers are modern fetishwear",
+  "fix": "subtype \"tight leathers\": \"a lacquered blood-red leather catsuit laced down a plunging front\"; rename color \"lacquer red\" kept, \"gloss black\" -> \"jet\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "dark-magic",
+  "kind": "setting",
+  "problem": "subtype \"latex suit\" (the clothing itself is leather)",
+  "fix": "subtype \"corset bodysuit\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "intimidation",
+  "kind": "setting",
+  "problem": "subtype \"latex suit\" (the clothing is a leather catsuit)",
+  "fix": "subtype \"tight leathers\""
+ },
+ {
+  "table": "human-woman",
+  "key": "unarmed",
+  "kind": "setting",
+  "problem": "\"a black sports bra under it\": modern sportswear",
+  "fix": "\"a black linen breast-band under it\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "lightning-magic",
+  "kind": "setting",
+  "problem": "\"a black sports bra\", \"shorts with yellow side stripes\", \"black platform boots\": gym wear and modern club boots",
+  "fix": "\"a black silk bandeau\", \"short black breeches piped with yellow lightning\", \"black heeled thigh-high boots\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "unarmed",
+  "kind": "setting",
+  "problem": "subtype \"sportswear\" and \"a red wrap sports top\": modern gym framing",
+  "fix": "subtype \"pit-fighter's wraps\": \"a red cloth chest wrap bound tight\""
+ },
+ {
+  "table": "human-woman",
+  "key": "intimidation",
+  "kind": "setting",
+  "problem": "\"hotpants, fishnet stockings, red patches, combat boots\": modern punk outfit",
+  "fix": "\"short black leather breeches, laced black net stockings, red-enamelled studs instead of patches, iron-toed buckled boots\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "throwing",
+  "kind": "setting",
+  "problem": "\"a cropped zip jacket\", \"white tube top\", \"teal hot pants\", \"chunky yellow boots\": modern streetwear",
+  "fix": "\"a cropped sunny-yellow bolero with teal sleeves over a white silk bandeau, short teal breeches, teal stockings, heeled yellow boots\""
+ },
+ {
+  "table": "human-woman",
+  "key": "animal-handling",
+  "kind": "setting",
+  "problem": "gingham shirt, \"denim short shorts\", \"cowboy boots\": a modern farm-girl / Western look (the writer's suspected denim)",
+  "fix": "\"a laced red bodice over a white chemise slipping off the shoulders, a short hitched-up linen skirt, ribboned stockings, laced ankle boots, a straw hat behind her back\"; colors denim -> cornflower"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "animal-handling",
+  "kind": "setting",
+  "problem": "gingham top, \"denim-blue cutoff shorts\", \"cowboy boots\": modern / Western, and the same outfit as the human Animal handling row",
+  "fix": "make her a caravan muleteer: \"a laced suede bodice, a short split riding skirt, a wide felt hat, tall riding boots, a coiled drover's whip\"; colors red check/denim -> saddle tan, mule grey, straw"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "unorthodox-ranged",
+  "kind": "setting",
+  "problem": "fringed suede vest, turquoise-studded belt, fringed boots: a Wild West cowgirl, the table's second cowgirl",
+  "fix": "a pampas horse-hunter: \"a laced hide bodice, a striped woven poncho thrown over one shoulder, a short split riding skirt, a flat felt hat, leather leg wraps\"; drop turquoise studs"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "crafting",
+  "kind": "setting",
+  "problem": "\"denim-blue overalls with one strap down\", \"cropped mustard tank top\": modern",
+  "fix": "\"a russet canvas carpenter's bib-apron with one strap slipped off over a cropped laced linen shirt, canvas breeches rolled to the knee\"; color denim blue -> russet"
+ },
+ {
+  "table": "orc-woman",
+  "key": "animal-handling",
+  "kind": "setting",
+  "problem": "chaps, buckskin shorts, bandana, lasso: Wild West cowgirl; colors are still named \"red gingham\" and \"denim blue\" from the old outfit",
+  "fix": "a steppe herd-mistress: \"a laced leather halter vest, short hide breeches, a red felt sash, tall felt riding boots\", gear \"a herding crook and a feed bucket\"; rename colors to saddle tan, steppe red, felt cream"
+ },
+ {
+  "table": "human-woman",
+  "key": "lore",
+  "kind": "setting",
+  "problem": "subtype \"office suit\", \"a high-waisted maroon pencil skirt\": modern office wear (pencil skirts recur in four Lore rows)",
+  "fix": "subtype \"scholar's gown\"; \"a fitted high-waisted maroon wool kirtle slit at the thigh\""
+ },
+ {
+  "table": "catkin-woman",
+  "key": "lore",
+  "kind": "setting",
+  "problem": "\"cream cardigan\", \"pencil skirt\", subtype \"office suit\": a modern librarian, and a near-copy of the human Lore row",
+  "fix": "\"a fitted forest-green archivist's gown with a laced bodice, a cream velvet shawl slipping off one shoulder\", subtype \"scholar's gown\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "lore",
+  "kind": "setting",
+  "problem": "\"plum pencil skirt\", subtype \"office suit\": modern, and the third Lore pencil skirt",
+  "fix": "\"a fitted plum velvet doublet-dress with a long side slit, the archive keys on a chatelaine at her hip\", subtype \"archivist's dress\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "lore",
+  "kind": "setting",
+  "problem": "\"navy pencil skirt\": modern, and the fourth Lore pencil skirt",
+  "fix": "an astronomer: \"a star-embroidered navy coat open over a parchment blouse tied above the navel, a navy split skirt\""
+ },
+ {
+  "table": "catkin-woman",
+  "key": "negotiation",
+  "kind": "setting",
+  "problem": "subtype \"office suit\", \"a black pencil skirt\": modern office wear",
+  "fix": "subtype \"merchant's finery\"; \"a black velvet skirt slit high at one side\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "alchemy",
+  "kind": "setting",
+  "problem": "\"a fitted white lab coat\", \"violet pencil skirt\", color \"lab white\": a modern lab scientist",
+  "fix": "\"a long white alchemist's smock-coat stained with reagents\", \"a high-waisted violet skirt slit to the thigh\"; color -> \"smock white\""
+ },
+ {
+  "table": "human-woman",
+  "key": "alchemy",
+  "kind": "setting",
+  "problem": "\"a fitted long purple lab coat\": modern lab wear",
+  "fix": "\"a fitted long purple alchemist's coat\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "lore",
+  "kind": "setting",
+  "problem": "\"a cream cable-knit sweater dress\": modern knitwear",
+  "fix": "\"a cream wool kirtle with a wide boat neck slipping off one shoulder, belted at the waist\", subtype \"scholar's kirtle\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "tailoring",
+  "kind": "setting",
+  "problem": "\"black lace bodycon dress\" (modern word), and the family says skintight/leotard while the clothing is a dress",
+  "fix": "subtype \"sheath dress\": \"a black lace corseted sheath dress fitted skin-tight, pink satin bows\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "mining",
+  "kind": "setting",
+  "problem": "\"a tight grey tank top\": modern",
+  "fix": "\"a tight sleeveless grey linen bodice\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "crafting",
+  "kind": "setting",
+  "problem": "\"a teal tank top cropped under the bust\": modern",
+  "fix": "\"a teal laced linen bodice cropped under the bust\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "crossbow",
+  "kind": "setting",
+  "problem": "\"a sleeveless turtleneck crop top\": modern knitwear",
+  "fix": "\"a sleeveless high-collared slate leather jerkin cropped above the midriff\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "doctor",
+  "kind": "setting",
+  "problem": "\"a white nurse's cap\": a modern hospital nurse",
+  "fix": "\"a white linen coif\""
+ },
+ {
+  "table": "human-woman",
+  "key": "crafting",
+  "kind": "setting",
+  "problem": "\"jumpsuit\", \"yellow work gloves\": modern workwear",
+  "fix": "\"a skin-tight slate-blue canvas artificer's suit\", \"yellow leather gauntlets\""
+ },
+ {
+  "table": "catkin-woman",
+  "key": "fae",
+  "kind": "setting",
+  "problem": "\"a small top hat\" (the writer's suspect; 19th-century look)",
+  "fix": "\"a striped velvet fae cap with a crooked tip\" or a crown of moon-white mushrooms"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "unorthodox-spirit",
+  "kind": "setting",
+  "problem": "\"a short black top hat\" (the writer's suspect; Victorian undertaker)",
+  "fix": "\"a wide-brimmed black mourning hat with a short veil\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "unorthodox-ranged",
+  "kind": "setting",
+  "problem": "\"brass goggles hung on one horn\": steampunk",
+  "fix": "\"a soot-black smoke scarf pulled down at her throat\""
+ },
+ {
+  "table": "catkin-woman",
+  "key": "dark-magic",
+  "kind": "setting",
+  "problem": "\"buckled black platform boots\": modern goth",
+  "fix": "\"buckled black heeled thigh-high boots\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "faith",
+  "kind": "hotness",
+  "problem": "cloister sister: \"plain grey habit belted with a rope, sturdy sandals\" on a voluptuous body reads frumpy",
+  "fix": "keep uniform/plain: \"a dove-grey habit, the rope cinched tight at her waist so her hourglass shows, sleeves pushed to the elbows, the wimple pushed back loosing long silver hair, laced ankle boots\"; expression \"a calm, warm, knowing smile\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "faith",
+  "kind": "hotness",
+  "problem": "monk relic-bearer: \"plain brown monastic robe, rope belt, sandals\" with a \"sweet hopeful smile\": plain",
+  "fix": "\"a brown monastic robe cinched hard at a narrow waist with the rope, sleeves rolled over strong tusked-warrior forearms, the hem kilted up for marching, the relic box strapped across her chest\"; expression \"a fierce, devoted grin\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "faith",
+  "kind": "hotness",
+  "problem": "pilgrim: \"plain grey wool pilgrim's dress belted with a rope\" plus cloak: shapeless",
+  "fix": "\"a grey wool pilgrim's dress, the rope crossed under the bust and knotted at the waist, the skirt kilted to the knee for the road, cloak thrown back, bare feet\"; expression \"a serene, quietly confident smile\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "unorthodox-spirit",
+  "kind": "hotness",
+  "problem": "exorcist: \"plain white robe, indigo hakama, white socks and sandals\": plain, and the same look as the catkin shrine maiden",
+  "fix": "\"a white exorcist's robe crossed snug at the chest, wide sleeves tied back by a red cord baring her arms, indigo hakama tied high at a narrow waist, talismans tucked in the sash, black lacquered geta\"; expression \"a determined, fearless half-smile\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "unorthodox-spirit",
+  "kind": "hotness",
+  "problem": "undertaker: \"plain black coat buttoned to the throat over a long black skirt\" on a voluptuous body: severe and shapeless",
+  "fix": "\"a long black undertaker's frock coat cut close and cinched with a wide belt, the cravat loosened at an open collar, a long black skirt with a walking slit, black lace gloves\"; expression \"a dry, amused smirk\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "unorthodox-magic",
+  "kind": "hotness",
+  "problem": "ink painter: \"plain loose robe, wide trousers, wooden sandals\": the plainest row in the set",
+  "fix": "keep non-revealing/plain: \"a long rice-white robe crossed snug at the chest and cinched by a wide ink-black obi, sleeves bound back by the vermilion cord baring slender arms, hair pinned up with brushes\"; expression \"a serene, confident half-smile\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "two-handed-graceful",
+  "kind": "hotness",
+  "problem": "\"loose wrapped travel robe\", \"wide hakama-like trousers\", \"straw sandals over white socks\": plain for an ara-ara swordmistress",
+  "fix": "\"a slate-blue travel robe crossed low and snug at the collar, sleeves tied back baring muscled arms, the wine-red sash cinched tight at her waist\"; drop the white socks"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "faith",
+  "kind": "hotness",
+  "problem": "temple nun: \"loose high-necked black habit falling to her ankles\", \"loosely tied\" belt, \"plain black shoes\": shapeless",
+  "fix": "\"a black habit fitted at the bodice, the gold rope belt cinched at her waist, a walking slit to the knee, black heeled boots\"; keep uniform/plain"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "cooking",
+  "kind": "hotness",
+  "problem": "\"loose white cook's whites\", \"loose white trousers\", apron to the shins, clogs: shapeless (the table's third loose plain uniform)",
+  "fix": "\"a white cook's jacket cut snug and unbuttoned at the collar, sleeves rolled, fitted trousers, the apron tied tight at her waist\", laced boots"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "crafting",
+  "kind": "hotness",
+  "problem": "\"loose grey canvas work coveralls\": shapeless",
+  "fix": "\"grey canvas work coveralls belted tight at the waist with the top half unbuttoned to the sternum, sleeves rolled\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "survival",
+  "kind": "hotness",
+  "problem": "\"loose layered brown hide tunic\", \"loose hide trousers\": shapeless",
+  "fix": "\"a fitted hide tunic belted tight at the waist under the fox cloak, snug hide breeches, fur-wrapped boots\""
+ },
+ {
+  "table": "catkin-woman",
+  "key": "survival",
+  "kind": "hotness",
+  "problem": "\"plain oatmeal wool tunic\", \"brown wool trousers\", travel cloak: shapeless",
+  "fix": "\"a fitted oatmeal tunic cinched by the rust sash, snug breeches tucked into knee boots, the cloak thrown back over one shoulder\""
+ },
+ {
+  "table": "human-woman",
+  "key": "nature",
+  "kind": "hotness",
+  "problem": "voluptuous druid in \"a long hooded robe ... falling to her ankles\": shapeless",
+  "fix": "\"a moss-green druid's robe with a wide neckline, the living ivy vine girdling her tight at the waist, sleeves pushed up\"; keep non-revealing/plain"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "bow",
+  "kind": "hotness",
+  "problem": "family non-revealing/body-hugging but the tunic is \"open to a deep neckline over her chest\": contradicts its family",
+  "fix": "lace the tunic \"to a high collar\", or change the family to revealing (and trade a revealing row elsewhere)"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "animal-companion",
+  "kind": "hotness",
+  "problem": "subtype \"bra top under open jacket\" but the outfit has no jacket (wrap top, sash, wrap skirt)",
+  "fix": "subtype \"wrap top and slit skirt\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "single-weapon",
+  "kind": "hotness",
+  "problem": "family skintight/\"bodysuit under open tailcoat\" but no bodysuit is described (a corset and breeches)",
+  "fix": "\"worn open over a white plunging corset bodysuit\""
+ },
+ {
+  "table": "all",
+  "key": "brat",
+  "kind": "adults",
+  "problem": "10 rows use the family \"brat\" (mesugaki), a youth-coded archetype; several also carry \"pout\", \"spoiled\", \"bratty grin\"",
+  "fix": "rename the family to \"smug tease\" in all ten rows and write each as a grown woman's vanity (see the row findings below)"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "lightning-magic",
+  "kind": "adults",
+  "problem": "\"sugar-chewing brat\", \"black pleated mini skirt\", \"black and yellow striped thigh-high socks\", \"chunky black boots\", crop tank: a schoolgirl-punk look",
+  "fix": "twist \"storm-witch who zaps anyone who bores her and smokes a clay pipe of storm-herbs\"; clothing \"a cropped black leather jacket over a white bandeau, a short black wrap skirt, black stockings with yellow lightning garters, heeled black boots\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "athletics",
+  "kind": "adults",
+  "problem": "brat climber \"scared of the climb down\", \"has to be talked down\": a child's beat",
+  "fix": "twist \"taunts everyone from the clifftop, then charges them a coin each for her rope down\"; family \"smug tease\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "dual-wield",
+  "kind": "adults",
+  "problem": "\"bratty, pouty, spoiled; won't march until someone carries her pack\": a tantrum",
+  "fix": "twist \"dancer-queen who makes recruits carry her pack as tribute, then outfights them all\"; personality \"haughty, spoiled, fierce\""
+ },
+ {
+  "table": "catkin-woman",
+  "key": "throwing",
+  "kind": "adults",
+  "problem": "brat knife-thrower in a pink circus leotard with \"a smug, bratty grin\"",
+  "fix": "twist \"vain star of the knife act who demands applause for every hit\"; expression \"a vain, sultry stage smile\"; family \"smug tease\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "fae",
+  "kind": "adults",
+  "problem": "\"spoiled\" envoy with \"a spoiled pout\"",
+  "fix": "family \"ojou-sama\" or \"smug tease\"; expression \"a languid, imperious smile\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "unorthodox-ranged",
+  "kind": "adults",
+  "problem": "\"a bratty, fanged grin\", family brat",
+  "fix": "family \"smug tease\"; expression \"a cocky, fanged smirk\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "roguery",
+  "kind": "adults",
+  "problem": "\"bratty liar\"",
+  "fix": "family \"trickster\"; twist \"silver-tongued liar who swipes crowns and denies it to your face\""
+ },
+ {
+  "table": "human-woman",
+  "key": "lightning-magic",
+  "kind": "adults",
+  "problem": "\"smug storm brat\"",
+  "fix": "twist \"smug storm diva who sets the tent smoking whenever someone else gets praised\"; family \"smug tease\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "natural-weapons",
+  "kind": "adults",
+  "problem": "\"dragon girl who claws anyone who calls her cute\": girl + cute",
+  "fix": "twist \"proud dragonkin brawler who claws anyone who pities her, then sulks when nobody fusses over her wounds\""
+ },
+ {
+  "table": "catkin-woman",
+  "key": "natural-weapons",
+  "kind": "adults",
+  "problem": "\"sweet clingy girl, giggles red-eyed\"",
+  "fix": "twist \"sweet, clingy camp sweetheart who laughs low while shredding anyone near her captain\"; expression \"a sweet, low-lidded smile, red eyes glowing\""
+ },
+ {
+  "table": "catkin-woman",
+  "key": "animal-companion",
+  "kind": "adults",
+  "problem": "\"feral wild girl\"",
+  "fix": "\"feral wild woman who snarls at every person and rubs noses with every horse\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "animal-handling",
+  "kind": "adults",
+  "problem": "\"goose-girl\" name + brat family; also clashes with a tailored riding habit and polished boots",
+  "fix": "rename \"Elf goose-warden\", family \"smug tease\"; or keep the habit and make her a haughty horse-mistress who lets her geese boss her"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "lightning-magic",
+  "kind": "adults",
+  "problem": "\"hyper, giggly\", \"tongue poking out\": childish expression",
+  "fix": "expression \"a wild, fanged grin, sparks in her eyes\"; personality \"reckless, gleeful, restless\""
+ },
+ {
+  "table": "catkin-woman",
+  "key": "single-weapon",
+  "kind": "style",
+  "problem": "Single weapon row carries \"a long nodachi\", a two-hander (and the same weapon as catkin Two-handed graceful)",
+  "fix": "\"a katana in a lacquered navy sheath\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "holy",
+  "kind": "style",
+  "problem": "Holy row is Faith-flavored: nun's habit, \"prayed for you all night\", \"a gold-bound holy tome\"; no radiant light (third Holy nun after elf and catkin)",
+  "fix": "gear \"a gold-bound tome blazing with radiant light, a halo flaring behind her\"; outfit a white-and-gold battle-priestess tabard over a fitted mail shirt"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "frost-magic",
+  "kind": "style",
+  "problem": "\"Catkin mirror witch\" with \"a frozen hand mirror\": reads as Unorthodox mirror magic and duplicates the wolfkin looking-glass mage",
+  "fix": "name \"Catkin frost ledger-witch\"; gear \"a frost-bound ledger whose pages fly out as ice blades\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "throwing",
+  "kind": "style",
+  "problem": "name \"chakram showoff\" but gear is \"throwing darts\"",
+  "fix": "rename \"Wolfkin dart showoff\" (and drop chakram, which elf Throwing already uses)"
+ },
+ {
+  "table": "all",
+  "key": "dojikko",
+  "kind": "persona",
+  "problem": "two labels for one family: \"dojikko / anxious klutz\" (human lore, elf cooking, orc alchemy, dragonkin unorthodox-spirit) and \"dojikko\" (catkin survival, wolfkin mining)",
+  "fix": "use one label \"klutz\" in all six rows"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "alchemy",
+  "kind": "persona",
+  "problem": "family label \"recluse (otaku / NEET adapted)\"",
+  "fix": "\"recluse\""
+ },
+ {
+  "table": "human-woman",
+  "key": "elemental-magic",
+  "kind": "persona",
+  "problem": "family label \"otaku / NEET\" (a modern type the brief says to adapt)",
+  "fix": "\"recluse\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "crossbow",
+  "kind": "persona",
+  "problem": "family label \"otaku / NEET\"; twist \"weapon otaku\"",
+  "fix": "family \"obsessive\"; twist \"weapon fanatic who kisses her named crossbow before every shot\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "tailoring",
+  "kind": "persona",
+  "problem": "family \"brat\" but the persona is haughty, refined, lavish: an ojou-sama",
+  "fix": "family \"ojou-sama\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "intimidation",
+  "kind": "persona",
+  "problem": "family \"gentle giant\" on a curvy body with \"a delinquent's glare ... a sneer\": the family, body and face disagree",
+  "fix": "body \"thick\" (trade one), expression \"a looming, heavy-lidded stare\""
+ },
+ {
+  "table": "human-woman",
+  "key": "holy",
+  "kind": "persona",
+  "problem": "\"gentle, serene, doting\" priestess with \"a condescending smile ... nose lifted\"",
+  "fix": "expression \"a serene, doting smile with a sly glint\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "frost-magic",
+  "kind": "persona",
+  "problem": "ice queen with \"a half-lidded, drowsy stare, mouth slightly open\": reads sleepy, not cold",
+  "fix": "expression \"a cool, aloof half-lidded stare, lips pressed\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "fae",
+  "kind": "persona",
+  "problem": "\"a deck of fae cards\" echoes the human card seer (Unorthodox magic)",
+  "fix": "gear \"a ring of toadstools that springs up around foes, and a stolen fae song in a glass bottle\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "lightning-magic",
+  "kind": "repeat",
+  "problem": "\"grades every comrade's battle form out of ten, aloud\" = human Dual-wield \"rates every enemy's form out of ten, aloud\"",
+  "fix": "twist \"cool storm caller who answers every boast with a single lightning bolt at the speaker's feet\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "single-weapon",
+  "kind": "repeat",
+  "problem": "\"scores every opponent's form out of ten\": third out-of-ten twist (human Dual-wield, elf Lightning)",
+  "fix": "twist \"deadpan duelist who carves a notch on her scabbard for every duel and has run out of scabbard\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "negotiation",
+  "kind": "repeat",
+  "problem": "\"honey-sweet at the bargaining table, cold-eyed counting coin\" = human Negotiation \"sweet at the table and ruthless in the ledger\" (same family, same idea, both gowns)",
+  "fix": "family \"ojou-sama\" or \"mysterious\": \"ancient merchant queen who prices everything in favors owed, never coin\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "alchemy",
+  "kind": "repeat",
+  "problem": "\"sells love charms to both sides of every romance\" = human Fire magic \"sells love philters to both families in a feud\"",
+  "fix": "twist \"potion-brewer who doses rival captains with truth tonic and sells what they blurt\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "smithing",
+  "kind": "repeat",
+  "problem": "\"names and sweet-talks every blade she makes\" = human Smithing \"names every blade she forges\"",
+  "fix": "twist \"grunting smith who tests every blade on her own forearm guard and scraps any that leave a mark\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "nature",
+  "kind": "repeat",
+  "problem": "\"mauls anyone who hurts her seedlings\": third plant-guarding druid (human poachers-to-bog, elf wakes for a trampled sapling)",
+  "fix": "twist \"den-mother druid who feeds the whole warband from her secret gardens and keeps their wounds poulticed\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "athletics",
+  "kind": "repeat",
+  "problem": "\"courier runner\" who outruns a horse = human Athletics \"courier runner\" who outruns cavalry (orc Athletics is a courier too)",
+  "fix": "make her a fell-runner hunter who runs deer down on foot; gear \"a hunting javelin and a waterskin\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "athletics",
+  "kind": "repeat",
+  "problem": "third Athletics courier (human, wolfkin) and the table's third apologizer (beast-form, nature)",
+  "fix": "make her a river-swimmer who ferries ropes across in flood; twist \"swims every flooded ford first and laughs at the current\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "intimidation",
+  "kind": "repeat",
+  "problem": "\"goes red and stammers when anyone thanks her\": third blush-when-thanked (human Athletics, elf Frost)",
+  "fix": "twist \"silent enforcer who wraps her chain once around the debtor's table and waits\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "frost-magic",
+  "kind": "repeat",
+  "problem": "\"blushes scarlet when thanked\" repeats human Athletics, and \"ice queen\" repeats human Frost's \"ice queen\"",
+  "fix": "twist \"aloof cryomancer who keeps the wounded's fevers down all night and leaves before dawn\" (drop \"ice queen\")"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "two-handed-graceful",
+  "kind": "repeat",
+  "problem": "nodachi + open haori + sash wandering blade = human Two-handed graceful (nodachi ronin in a haori); elf Two-handed graceful is a ronin too",
+  "fix": "gear \"a long, slender two-handed longsword\"; outfit a fencing master's fitted black doublet open at the chest over a crimson-laced bodice"
+ },
+ {
+  "table": "elf-woman",
+  "key": "two-handed-heavy",
+  "kind": "repeat",
+  "problem": "\"drowsy executioner who yawns between swings\" echoes human Two-handed graceful \"naps until the charge\" (sleepy two-hander twice)",
+  "fix": "family \"stoic warrior\": \"moon-court executioner who sings each condemned a lullaby before the axe\""
+ },
+ {
+  "table": "catkin-woman",
+  "key": "crossbow",
+  "kind": "repeat",
+  "problem": "\"napping sentry\": one of three nap twists in the catkin table (crossbow, roguery, smithing)",
+  "fix": "family \"kuudere\" or \"mysterious\": \"rooftop sniper who has never once been seen climbing up\""
+ },
+ {
+  "table": "catkin-woman",
+  "key": "smithing",
+  "kind": "repeat",
+  "problem": "\"naps by the forge\": the table's third nap twist",
+  "fix": "family \"gruff grump\" or \"onee-san\": \"forge-mistress who only sells a blade to someone who can lift her hammer\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "mining",
+  "kind": "repeat",
+  "problem": "\"Dragonkin gem miner\" hoarding gems = \"Catkin gem miner\" gem-hoarder",
+  "fix": "rename \"Dragonkin ore-seer\": \"smells silver through solid rock and lords it over the crew when she's right\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "alchemy",
+  "kind": "repeat",
+  "problem": "\"spilled flask brews exactly the cure needed\": lucky-klutz repeat of wolfkin Mining (dropped pick strikes veins) and dragonkin exorcist (dropped talismans still work)",
+  "fix": "twist \"flustered alchemist who labels nothing, then lectures for an hour on which vial is which\"; drop the luck beat"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "unorthodox-spirit",
+  "kind": "repeat",
+  "problem": "\"drops half her paper talismans, and they still work\": third lucky-klutz twist",
+  "fix": "twist \"clumsy in camp, uncannily calm with ghosts; writes the talismans in her own blood when ink runs out\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "two-handed-graceful",
+  "kind": "repeat",
+  "problem": "\"names every stance\": the table's second naming-attacks chuunibyou (Lightning \"shouts a grand name for every bolt\"; human Draconic too)",
+  "fix": "family \"stoic warrior\": \"blade-saint who has sworn to cut only once per foe\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "doctor",
+  "kind": "repeat",
+  "problem": "\"no thoughts\": the fourth \"no thoughts\" row (human Single weapon, catkin Nature, wolfkin Tailoring, dragonkin Alchemy)",
+  "fix": "twist \"dreamy field nurse who hums through amputations and never once shakes\""
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "alchemy",
+  "kind": "repeat",
+  "problem": "\"no thoughts\" bimbo again",
+  "fix": "twist \"airheaded potion witch who taste-tests every brew and glows a new color each day\""
+ },
+ {
+  "table": "orc-woman",
+  "key": "nature",
+  "kind": "repeat",
+  "problem": "\"sobs and apologises to every weed\": the table's third apologizer (beast-form, athletics)",
+  "fix": "twist \"beaming druid who sings the crops up overnight and gets furious at anyone who steps on them\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "crafting",
+  "kind": "repeat",
+  "problem": "\"wind-up toy for every recruit's birthday\" vs the table's spirit shaman \"party for every tree spirit's birthday\"",
+  "fix": "twist \"artificer who fits every comrade's armor with a clockwork trinket that ticks when danger is near\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "weapon-and-shield",
+  "kind": "repeat",
+  "problem": "\"cooks the whole company's stew\" vs the table's cook \"her stew is why recruits sign on\"",
+  "fix": "twist \"swears she guards you only on orders, then polishes your armor every night\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "throwing",
+  "kind": "repeat",
+  "problem": "fairground show-off gyaru Throwing = elf Throwing (\"chakram gyaru\", show-off); same family and idea on one key",
+  "fix": "family \"hot-blooded\": \"darts champion of every harbor tavern, never pays for a drink\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "doctor",
+  "kind": "repeat",
+  "problem": "Doctor look repeats across four races: white doctor's coat + red cross + sage/blue (human, elf, catkin, wolfkin)",
+  "fix": "a herbal healer: \"a fitted leaf-green healer's gown laced at the bodice, a white linen apron with herb pouches\", no white coat or red cross; colors leaf green, linen, gold"
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "doctor",
+  "kind": "repeat",
+  "problem": "fourth white-coat + red-cross Doctor (sage/red/white also near-duplicates this table's Firearm grey-green/red/white)",
+  "fix": "a plague doctor: \"a fitted black waxed-leather coat open over a high-cut bodysuit, the beaked mask pushed up on her head\"; colors black, brass, bone"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "intimidation",
+  "kind": "repeat",
+  "problem": "debt collector with \"a spiked chain\" = human Intimidation (debt-collector boss, spiked chain); orc Intimidation also collects debts",
+  "fix": "make her a loan shark's torturer-hostess; gear \"a barbed whip coiled on her hip and a black ledger\""
+ },
+ {
+  "table": "wolfkin-woman",
+  "key": "weapon-and-shield",
+  "kind": "repeat",
+  "problem": "\"back-alley shieldmaiden\" next to the table's \"back-alley gang boss\" (Dual-wield), both delinquent",
+  "fix": "family \"gruff grump\" or \"stoic warrior\": \"tavern bouncer-shieldmaiden who blocks for you, then bills you for the dent\""
+ },
+ {
+  "table": "elf-woman",
+  "key": "elemental-magic",
+  "kind": "repeat",
+  "problem": "\"ancient sorceress who calls everyone under three hundred little one\" = dragonkin Lore \"centuries-old ara-ara archivist teasing recruits about their great-grandparents\"",
+  "fix": "family \"femme fatale\" or \"mysterious\": \"seasons sorceress whose mood sets the weather over camp\""
+ },
+ {
+  "table": "human-woman",
+  "key": "unarmed",
+  "kind": "colors",
+  "problem": "white #f4f2ee / red #c8202f / black #151418 = Intimidation's red #c8202f + black #151418, and near Polearm (vermilion/white/black lacquer) and Firearm (scarlet/white/black)",
+  "fix": "sash and bra to jade: white #f4f2ee, jade #1f8a6a, black #151418"
+ },
+ {
+  "table": "human-woman",
+  "key": "intimidation",
+  "kind": "colors",
+  "problem": "black / red #c8202f / steel: same red and black as Unarmed",
+  "fix": "black #151418, oxblood #5e1420, brass #b5913a"
+ },
+ {
+  "table": "human-woman",
+  "key": "weapon-and-shield",
+  "kind": "colors",
+  "problem": "steel / sky blue / white near-duplicates Frost (icy white / pale blue / silver)",
+  "fix": "steel #b8c0c8, heraldic blue #1f3f8f, gold #c9a23a"
+ },
+ {
+  "table": "elf-woman",
+  "key": "polearm",
+  "kind": "colors",
+  "problem": "sky blue / white / gold near-duplicates Holy (white / gold / royal blue)",
+  "fix": "pearl white #f4f4f2, sky blue #7cc0ea, rose #d8738f"
+ },
+ {
+  "table": "elf-woman",
+  "key": "animal-handling",
+  "kind": "colors",
+  "problem": "deep blue #1f3a6b / tan / gold = Lore deep blue #1f3a6b / parchment / bronze",
+  "fix": "goose white #f4f2ea, beak orange #e8862a, meadow green #5a8a3a"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "dual-wield",
+  "kind": "colors",
+  "problem": "burnt orange #d9661f / black / steel near-duplicates Two-handed graceful burnt orange #c8561a / black / gold",
+  "fix": "teal #1f8a8a, black #1b1a1f, steel #8a939c"
+ },
+ {
+  "table": "catkin-woman",
+  "key": "doctor",
+  "kind": "colors",
+  "problem": "white / sky blue #7cc0ea / red shares sky blue #7cc0ea + white with Weapon and shield",
+  "fix": "white #f4f4f2, sage #8aa688, red #c23a3a"
+ },
+ {
+  "table": "orc-woman",
+  "key": "lore",
+  "kind": "colors",
+  "problem": "navy #1f2a55 / parchment / brass near-duplicates Firearm navy #1d2a50 / white / gold",
+  "fix": "midnight violet #3a2a6e, parchment #e8d9b0, star silver #c8ccd8"
+ },
+ {
+  "table": "dragonkin-woman",
+  "key": "artistry",
+  "kind": "colors",
+  "problem": "crimson #b3202a / gold #d4af37 / black = Fire magic crimson #b3202a / gold / black lace (Draconic is crimson/gold/black too)",
+  "fix": "ultramarine #2a3fa8, ochre #d49a2a, paint white #f4f2ec"
+ }
+]

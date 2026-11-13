@@ -173,3 +173,60 @@ EDITS['negotiation'] = dict(name='Catkin market crier', archetype_family='genki'
     colors=[['market orange', '#e8822a'], ['awning blue', '#3a7ac8'], ['smock cream', '#f2e6cc']],
     gear="a brass hand bell and a pair of merchant's scales",
     change='persona and look: Negotiation was a smiling schemer in a fine coat in four races (rule 7 spread)')
+
+
+# ---- critic pass (critic-men.json) ----
+import json as _j
+_SP = {s['skill']: s for s in _j.load(open('/home/irvan/airaider/experiments/E-0041-v5-unit-art-set-one-sheet-per-race-gender-and-top-skill-made/specs/catkin-man.json'))}
+def oc(skill): return _SP[skill]['clothes']
+def fix(key, why='', **kw):
+    if key in NEW:
+        NEW[key].update(kw); return
+    e = EDITS.setdefault(key, {}); prev = e.get('change'); e.update(kw)
+    e['change'] = (prev + '; ' if prev else '') + why
+
+fix('two-handed-heavy', 'military quota moved here off the crossbow and firearm rows, worn open; recoloured off the human rust-red/iron-grey scheme',
+    name='Catkin hammer sergeant', clothing_family='military', clothing_subtype='regimental coat worn open',
+    clothing='a teal regimental coat with the sleeves torn off, hanging open over his hairy chest, bronze buttons, bronze bracers, a wide brown leather belt, tight brown leather pants with a visible bulge at the crotch, heavy iron-capped boots',
+    colors=[['regiment teal', '#2a7a78'], ['bronze', '#a8783a'], ['buttermilk', '#f0e2c0']])
+fix('single-weapon', 'military quota moved here, fitted: a courtly officer-duelist',
+    clothing_family='military', clothing_subtype="buttoned officer's coat",
+    clothing="a fitted burgundy officer's coat buttoned to the throat with gold epaulettes, cut close over his broad chest, the sleeves ending at the elbow over his seal-brown furry forearms, fitted burgundy breeches with a visible bulge at the crotch, tall black cuffed boots")
+fix('mining', 'setting: "bulldozer" is a modern machine word',
+    twist='battering ram of a miner who digs anyone out of a cave-in')
+fix('crafting', 'setting: "tank top" is modern',
+    clothing=oc('Crafting').replace('a sweat-damp canvas-tan tank top', 'a sweat-damp sleeveless canvas shirt'))
+fix('alchemy', 'adults: "prodigy" read too young; setting: the one-piece work suit read as a boilersuit',
+    name='Catkin guild-expelled alchemist', twist='master alchemist thrown out of the guild for sneering at every guild master',
+    clothing_subtype='buckled jerkin and vial harness',
+    clothing="a snug buckled charcoal leather alchemist's jerkin stretched over his broad chest and round belly, the sleeves rolled over his grey furry forearms, a leather strap harness of glowing vials across his chest, tight charcoal breeches with a visible bulge at the crotch, heavy buckled boots")
+fix('animal-handling', 'adults: no old catkin men',
+    twist='world-weary drover in his prime, dusty and sun-faded, who swears horses beat people')
+fix('intimidation', 'colours: black, blood red and iron was the intimidation scheme in five races',
+    clothing=oc('Intimidation').replace('a blood-red sash', 'a bruise-purple sash'),
+    colors=[['iron', '#5a5e66'], ['bruise purple', '#5a2a5a'], ['bone', '#e6dcc6']])
+
+fix('crossbow', name='Catkin pavise arbalester', clothing_family='armored', clothing_subtype='breastplate and kettle hat',
+    clothing='a riveted steel breastplate over a padded navy jack, a steel kettle hat between his ears, steel gauntlets, tight white breeches with a visible bulge at the crotch, tall black boots',
+    gear="a heavy steel crossbow with a goat's-foot lever, a tall painted pavise planted beside him")
+fix('firearm', clothing_family='revealing', clothing_subtype='powder apron over bare chest',
+    clothing='a leather powder apron over his bare furry lion chest, a black powder bandolier across it, tight black breeches with a visible bulge at the crotch, cuffed boots',
+    colors=[['artillery blue', '#34588a'], ['gun brass', '#b8923a'], ['smoke grey', '#7a7a80']])
+fix('draconic', archetype_family='jaded cynic', clothing_family='skimpy', clothing_subtype='loincloth, branded chest',
+    twist='unwilling host who wants the dragon spirit out and keeps losing the argument',
+    personality='sour, sardonic, weary; argues with himself', expression='a sour, put-upon scowl, eyes glowing red',
+    clothing='bare-chested, a glowing dragon brand burned across his ginger furry chest, a black loincloth over snug leather shorts with a visible bulge at the crotch, iron arm rings, bare paws',
+    colors=[['ember amber', '#e0902a'], ['ash grey', '#5c5a5e'], ['ginger cream', '#f0d8b0']],
+    gear='clawed fists; the brand on his chest flares into a red dragon spirit')
+fix('faith', name='Catkin scripture ascetic', clothing_family='non-revealing, body-hugging', clothing_subtype='fitted wrap tunic',
+    twist='ascetic who has written a prayer for every life he has taken on strips round his arms, and is running out of arm',
+    clothing='a fitted saffron wrap tunic crossed and belted tight over his sand-furred chest, the sleeves pushed up to show prayer-script strips wound round his forearms, fitted linen trousers with a visible bulge at the crotch, wrapped feet',
+    gear='a hand prayer wheel spinning out ribbons of glowing script')
+fix('spirit-nature', clothing_family='non-revealing, plain', clothing_subtype='ceremonial tunic',
+    clothing='a long ochre ceremonial tunic closed to the throat over his big round frame, a thick lion-mane collar, a bone-bead sash, plain trousers, bare paws')
+fix('elemental-magic', clothing_family='revealing', clothing_subtype='open sleeveless robe',
+    clothing='an open sleeveless robe in fire, frost and storm colour panels over his bare spotted serval chest, rune bracers, tight leggings with a visible bulge at the crotch, soft boots')
+fix('lightning-magic', 'adults: "apprentice" read young', name='Catkin storm-caller',
+    twist='self-taught storm-caller who overcharges every spell and laughs when it works')
+fix('unorthodox-melee', expression='a friendly, apologetic grin')
+fix('animal-handling', '', name='Catkin trail drover')

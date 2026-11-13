@@ -166,3 +166,74 @@ EDITS['leadership'] = dict(archetype_family='genki',
     change='family and twist wording: Leadership was daddy in three races (rule 7 spread); his feasting-chief persona reads genki')
 EDITS['artistry'] = dict(archetype_family='narcissist',
     change='family only: Artistry was showman in three races (rule 7 spread); a vain bard who lives for applause reads narcissist')
+
+
+# ---- critic pass (critic-men.json) ----
+import json as _j
+_SP = {s['skill']: s for s in _j.load(open('/home/irvan/airaider/experiments/E-0041-v5-unit-art-set-one-sheet-per-race-gender-and-top-skill-made/specs/orc-man.json'))}
+def oc(skill): return _SP[skill]['clothes']
+def fix(key, why='', **kw):
+    if key in NEW:
+        NEW[key].update(kw); return
+    e = EDITS.setdefault(key, {}); prev = e.get('change'); e.update(kw)
+    e['change'] = (prev + '; ' if prev else '') + why
+
+fix('leadership', 'military quota moved here off the crossbow and firearm rows, worn open; recoloured off the intimidation scheme',
+    clothing_family='military', clothing_subtype='fur-collared coat worn open',
+    clothing="a war-red officer's greatcoat with a black fur collar and bronze epaulettes worn open over his bare green chest, an iron gorget, a bone-white sash, tight black leather pants with a visible bulge at the crotch, iron-shod boots",
+    colors=[['bone white', '#e8e0cc'], ['war red', '#a51d22'], ['bronze', '#a8783a']])
+fix('intimidation', 'military quota moved here, fitted: cap and huge gauntlets; renamed off the catkin debt collector',
+    name='Orc oathkeeper enforcer', clothing_family='military', clothing_subtype='buttoned uniform, cap and gauntlets',
+    clothing='a buttoned black uniform jacket fitted tight over his massive chest, a black peaked cap, huge spiked iron gauntlets, a blood-red sash, tight black leather pants with a visible bulge at the crotch, iron-capped boots')
+fix('two-handed-heavy', 'counts: armoured to balance the families; recoloured off the human and catkin rust-red/iron-grey',
+    clothing_family='armored', clothing_subtype='barbarian fur and plate',
+    clothing='a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants with a visible bulge at the crotch, iron greaves and heavy boots',
+    colors=[['bone white', '#ece4d0'], ['war-paint blue', '#2a4a9a'], ['black', '#18181a']])
+fix('holy', 'style: a plain censer read as Faith; now radiant',
+    gear='a gold censer pouring radiant holy light, a halo of sunfire round his raised hand')
+fix('alchemy', 'setting: the lab coat is modern',
+    clothing="a long stained linen alchemist's smock worn open over his bare chest and gut, a leather belt of vials slung under his gut, snug dark trousers with a visible bulge at the crotch, copper-buckled boots",
+    colors=[['linen white', '#f2f2ee'], ['acid green', '#8be02a'], ['copper', '#b8683a']])
+fix('lightning-magic', 'setting: the copper-coil rod read as a Tesla coil',
+    gear='an iron rod bound in copper rune bands, crackling with sparks')
+fix('mining', 'setting: steel-toed boots are modern', clothing=oc('Mining').replace('steel-toed boots', 'iron-capped boots'))
+fix('animal-companion', 'setting: "bulldozer" is a modern machine word',
+    personality='easygoing, sleepy, warm; a battering ram when he charges in on his boar')
+fix('animal-handling', "persona: the flock-follows-him twist doubled the dragonkin drover's; adults: bashful cue dropped",
+    twist='shepherd who names every sheep after a fallen comrade',
+    personality='shy, gentle, quiet; remembers every name', expression='a shy, gentle smile')
+fix('dark-magic', 'persona: sells-out-the-crew twist repeated in five races',
+    twist='gutter hexer who curses anyone who looks down on him, and keeps a list',
+    personality='cynical, sly, petty; keeps score')
+fix('smithing', 'look: six identical hammer-and-tongs smiths; colours: same orange hex as fire magic',
+    name='Orc weaponsmith', gear='a red-hot axe-head on a small anvil and a sledge',
+    colors=[['bronze', '#9a6e34'], ['slate', '#5a626a'], ['cream', '#efe4c8']])
+fix('bow', 'setting: olive drab renamed',
+    clothing=oc('Shooting').replace('olive-drab', 'reed-olive'),
+    colors=[['reed olive', '#5b5e3a'], ['tan suede', '#b89a72'], ['feather white', '#f1efe9']])
+
+fix('crossbow', clothing_family='revealing', clothing_subtype='open leather jerkin',
+    clothing='an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots')
+fix('firearm', clothing_family='skimpy', clothing_subtype='shirtless with pistol sash',
+    clothing='bare-chested, a red headscarf, a wide red sash stuffed with pistols, tight white breeches with a visible bulge at the crotch, cuffed sea boots',
+    colors=[['corsair red', '#b82830'], ['sea teal', '#1e6a72'], ['pistol brass', '#b89040']],
+    gear='a brass blunderbuss and a brace of pistols in his sash')
+fix('draconic', clothing_family='revealing', clothing_subtype='open coat over bare chest',
+    clothing='an open gold-trimmed black coat over his bare green chest, a crown of curved dragon horns, tight black leather breeches with a visible bulge at the crotch, gold-banded boots',
+    gear='a great curved blade, a golden dragon spirit roaring up from his horn crown')
+fix('faith', clothing_family='armored', clothing_subtype='sleeveless mail shirt',
+    clothing='a sleeveless mail shirt belted tight over his broad chest, grey ash prayer-marks painted on his bare arms, a stole embroidered with clan sigils, leather breeches, sandals',
+    gear='a heavy ancestor-carved war staff, ash prayers smoking off his arms')
+fix('elemental-magic', name='Orc four-rune warmage', body='hunk', archetype_family='cool guy',
+    clothing_family='skintight', clothing_subtype='rune leathers',
+    twist='calm war-mage who weaves all four elements without ever raising his voice',
+    personality='calm, unhurried, dry; never breaks a sweat', expression='a cool, lazy half-smile',
+    clothing='skintight black rune-traced leathers over his broad muscled chest and arms, the runes glowing in four colours, skintight leggings with a visible bulge at the crotch, wrapped boots',
+    colors=[['rune black', '#1c1c22'], ['frost blue', '#6a9ad0'], ['ember', '#e0602a']],
+    gear='bare hands weaving fire, frost and lightning into one spiral')
+fix('spirit-nature', name='Orc stag-spirit shaman',
+    twist='charges into battle beside a great spirit stag only he can see, and argues with it',
+    clothing='bare-chested under a shaggy hide mantle hung with antler tines, a hide loincloth over snug shorts with a visible bulge at the crotch, ochre stripes on his arms, bone anklets, barefoot',
+    colors=[['hide brown', '#7a5232'], ['ochre stripe', '#d0902a'], ['spirit teal', '#3ac0a0']],
+    gear='an antler-tipped totem spear, a huge glowing teal spirit stag charging beside him')
+fix('animal-companion', '', twist='battering-ram gentle giant, sleepy until he charges in on his boar')

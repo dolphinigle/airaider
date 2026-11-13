@@ -148,3 +148,74 @@ EDITS['frost-magic'] = dict(archetype_family='tsundere',
     personality='gruff, cold-spoken, proud; soft underneath and caught at it',
     expression='a cold glare with a faint, betraying blush',
     change='persona: Frost was kuudere in three races (rule 7 spread); his kitten-warming gap reads tsundere')
+
+
+# ---- critic pass (critic-men.json) ----
+import json as _j
+_SP = {s['skill']: s for s in _j.load(open('/home/irvan/airaider/experiments/E-0041-v5-unit-art-set-one-sheet-per-race-gender-and-top-skill-made/specs/human-man.json'))}
+def oc(skill): return _SP[skill]['clothes']
+def fix(key, why='', **kw):
+    if key in NEW:
+        NEW[key].update(kw); return
+    e = EDITS.setdefault(key, {}); prev = e.get('change'); e.update(kw)
+    e['change'] = (prev + '; ' if prev else '') + why
+
+fix('mining', 'setting: modern hi-vis colour and undershirt replaced',
+    clothing=oc('Mining').replace('a tight sweat-darkened grey undershirt', 'a sweat-dark sleeveless linen shirt'),
+    colors=[['grimy grey', '#6e6c68'], ['canvas brown', '#8a6a44'], ['lantern orange', '#f2701e']])
+fix('survival', 'setting and counts: olive drab renamed; shirt laced shut (non-revealing, body-hugging) to free a revealing slot',
+    clothing_family='non-revealing, body-hugging', clothing_subtype='laced shirt and fur mantle',
+    clothing='a grey fur mantle over his shoulders, a fitted lichen-olive linen shirt laced to the throat and tight across his scarred chest, brown leather suspenders, tight brown leather pants with a visible bulge at the crotch, fur-wrapped boots',
+    colors=[['fur grey', '#8a8a86'], ['lichen olive', '#5c5f3a'], ['brown', '#6a4528']])
+fix('negotiation', 'hotness kept in the fit: shirt buttoned so the plain family stays plain',
+    clothing=oc('Negotiation').replace('unbuttoned to show his chest', 'buttoned to the collar'))
+fix('doctor', 'plain family stays plain (shirt buttoned); crimson swapped off the leadership scheme',
+    clothing='a tailored white long coat with sage-green cuffs over a sage-green shirt buttoned to the collar, the sleeves rolled up over his forearms, fitted sage-green trousers, polished brown boots',
+    colors=[['white', '#f4f4f0'], ['sage green', '#8aa58a'], ['linen brown', '#8a6a4a']])
+fix('dark-magic', 'style: crimson blood-prince read as Blood magic; now a shadow prince',
+    name='Human shadow prince',
+    clothing=oc('Dark Magic').replace('black-and-crimson', 'black-and-violet').replace('open crimson royal mantle', 'open violet royal mantle'),
+    colors=[['black velvet', '#17121a'], ['shadow violet', '#4a2a6a'], ['ermine white', '#f2efe8']],
+    gear='black shadow tendrils coiling from his ringed hand')
+fix('crafting', 'style: the repeating crossbow read as the Crossbow style',
+    gear="a half-built brass siege-engine model and a heavy engineer's hammer")
+fix('animal-handling', 'adults: the wooden practice sword and dreaming-squire cues read young',
+    twist='thirty-year-old stable hand who still dreams of knighthood',
+    personality='eager, earnest, hardworking; a grown man who still dreams of knighthood',
+    gear='a coiled rope halter and a notched old arming sword')
+fix('leadership', 'expression now matches the jovial personality', expression='a roaring, jovial grin')
+fix('polearm', 'persona: heartless-sellsword halberdier doubled the wolfkin one',
+    archetype_family='bad boy', twist='landsknecht carouser who drinks his pay before the battle and fights hungover',
+    personality='rowdy, boozy, brave; cheerful in a brawl', expression='a hungover, cocky grin')
+fix('smithing', 'persona: scowl-and-blush smith copied the wolfkin one',
+    twist='proud smith who sings at the anvil and prices by how well you sing back',
+    personality='cocky, loud, proud; sings at the anvil', expression='a sweaty, proud grin')
+fix('cooking', 'persona: feeds-the-recruits twist repeated in four races, and "youngest" read young',
+    twist='deadpan grump who rates every meal he serves out of ten and never gives above a six',
+    personality='deadpan, grumpy, jaded; secretly proud of his stew')
+fix('intimidation', 'military quota moved here off the firearm row (one look per key): an enforcer in a torn regimental coat',
+    clothing_family='military', clothing_subtype='regimental coat worn open',
+    clothing='a black regimental coat with the sleeves torn off, hanging open over his tattooed pecs and abs, tarnished brass epaulettes, a blood-red sash, tight black leather pants with a visible bulge at the crotch, iron-studded black boots',
+    colors=[['regiment black', '#16141a'], ['bruise plum', '#5a2a4a'], ['tarnished brass', '#9a7a3a']])
+
+# new rows: one look per key across races
+fix('firearm', clothing_family='skimpy', clothing_subtype='shirtless with bandolier',
+    clothing='bare-chested and powder-blackened, a crossed powder-horn bandolier over his chest, a red waist sash, tight grey breeches with a visible bulge at the crotch, cuffed boots, a battered tricorne',
+    colors=[['powder black', '#2a2826'], ['bandolier tan', '#b08a5a'], ['sash red', '#b8282e']],
+    twist="deserter who sells his musket to whichever army pays first, and kept none of their coats")
+fix('draconic', clothing_family='revealing', clothing_subtype='open mantle, tattooed chest',
+    clothing='an open crimson mantle over his bare chest, tattooed with a green dragon that flares alive when he fights, a gold torc, tight black leather breeches with a visible bulge at the crotch, black boots',
+    colors=[['dragon green', '#2e7a4a'], ['torc bronze', '#a8783c'], ['mantle crimson', '#8e1a2a']],
+    gear='a longsword; the dragon tattoo on his chest tears free as a living green dragon spirit')
+fix('spirit-nature', name='Human raven-spirit shaman', clothing_family='revealing', clothing_subtype='open feathered hide coat',
+    twist='shaman whose spirit ravens bring him every rumour on the field before it happens',
+    clothing='an open hide coat fringed with black raven feathers over his bare chest, bone-bead necklaces, tight hide trousers with a visible bulge at the crotch, ochre handprints on his arms, wrapped shins',
+    colors=[['raven blue-black', '#22283a'], ['ochre', '#c27a2c'], ['bone', '#e8dfc8']],
+    gear='a carved staff topped with a raven skull, a storm of ghostly spirit ravens wheeling round him')
+fix('unorthodox-spirit', clothing_family='uniform, plain', clothing_subtype="gravedigger's smock (workwear)",
+    clothing="a sleeveless grey canvas gravedigger's smock over his broad chest and round belly, a rope belt, tight earth-brown trousers with a visible bulge at the crotch, muddy boots")
+fix('frost-magic', '', expression='a cold glare that keeps slipping at the corners')
+fix('lore', 'adults: blushing and bashful cues dropped',
+    twist='shy bookish giant who goes quiet when asked to read aloud, then reads like thunder',
+    personality='shy, gentle, bookish; a voice like thunder once he starts', expression='a soft, reserved half-smile')
+fix('faith', clothing="a long mail hauberk over his barrel chest under a plain undyed pilgrim's tabard with a red saltire, a scallop-shell badge, a rope belt, a gilt reliquary on a chain at his chest, heavy boots")

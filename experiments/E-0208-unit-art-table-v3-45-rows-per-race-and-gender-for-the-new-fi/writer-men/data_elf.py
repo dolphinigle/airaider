@@ -151,3 +151,83 @@ NEW = {
 EDITS['crafting'] = dict(twist='hulking soft-spoken trapsmith who whittles wind-up toy birds for every village the company passes',
                          personality='hulking, soft-spoken, patient, kind; whittles wind-up toy birds for every village the company passes, between traps',
                          change='wording only: a youthful word in the old twist tripped the table check; same character')
+
+
+# ---- critic pass (critic-men.json) ----
+import json as _j
+_SP = {s['skill']: s for s in _j.load(open('/home/irvan/airaider/experiments/E-0041-v5-unit-art-set-one-sheet-per-race-gender-and-top-skill-made/specs/elf-man.json'))}
+def oc(skill): return _SP[skill]['clothes']
+def fix(key, why='', **kw):
+    if key in NEW:
+        NEW[key].update(kw); return
+    e = EDITS.setdefault(key, {}); prev = e.get('change'); e.update(kw)
+    e['change'] = (prev + '; ' if prev else '') + why
+
+fix('weapon-and-shield', 'military quota moved here off the crossbow and firearm rows (one look per key): a highborn officer, fitted',
+    clothing_family='military', clothing_subtype="buttoned officer's coat",
+    clothing="a fitted white officer's coat buttoned high with gold epaulettes and royal-blue facings, white gloves, a white cape lined in blue, fitted white breeches with a visible bulge at the crotch, gold-trimmed knee boots")
+fix('leadership', 'military quota moved here, worn open',
+    clothing_family='military', clothing_subtype='officer coat open over the chest',
+    clothing="a navy officer's coat with gold braid and epaulettes worn open over his bare chest, a crimson sash, a gold-buckled sword belt, fitted navy breeches with a visible bulge at the crotch, tall black riding boots")
+fix('two-handed-heavy', 'counts: armoured to balance the families after the critic moves; persona kept',
+    clothing_family='armored', clothing_subtype='half-plate',
+    clothing='a leaf-etched steel breastplate over a forest-green arming doublet with the sleeves torn off his big arms, steel pauldrons, brown leather bracers, tight brown leather pants with a visible bulge at the crotch, wrapped boots')
+fix('survival', 'setting: olive drab renamed',
+    clothing=oc('Survival').replace('worn fitted olive leathers', 'worn fitted moss-olive leathers'),
+    colors=[['moss olive', '#5b5e34'], ['rust', '#a4502a'], ['fur grey', '#8a8a86']])
+fix('athletics', 'adults: lean, bashful, blushing elf read young; now a hunk veteran climber',
+    body='hunk', twist='cocky veteran climber who has never lost a race',
+    personality='cocky, energetic, competitive; a show-off', expression='a cocky show-off grin')
+fix('doctor', 'adults and look: clumsy slender medic read young, and the white coat repeated two races',
+    archetype_family='kuudere', twist='weary, deft field medic who has seen everything and says almost nothing',
+    personality='weary, deft, quiet, steady', expression='a tired, level gaze',
+    clothing_subtype="barber-surgeon's apron over shirt",
+    clothing="a barber-surgeon's leather apron over a rolled-sleeve linen shirt laced to the throat, a belt hung with instrument rolls, fitted brown trousers, soft boots",
+    colors=[['undyed linen', '#e6dcc6'], ['apron leather', '#7a5232'], ['tincture teal', '#2a7a7a']])
+fix('animal-companion', 'adults: naive forest boy cues; now weathered and wary of towns',
+    twist='weathered falconer who distrusts towns and trusts only his eagle',
+    personality='gentle with birds, wary, weathered; distrusts towns', expression='a quiet, watchful look, crow\'s feet at his eyes')
+fix('holy', 'adults and look: underdog drifted young; a sun mace in three races',
+    twist='late convert at forty, desperate to prove the sun chose right',
+    gear='a radiant spear of white light')
+fix('mining', 'persona: sells-out-the-crew twist repeated in five races',
+    twist='claim-jumper who stakes every mine before the company finds it',
+    personality='cynical, selfish, blunt; always one claim ahead')
+fix('fire-magic', "persona: near-copied the human dark prince's twist",
+    twist='branded torturer-courtier who signs his name in scorch marks',
+    personality='sweet-faced, cruel, elegant; burns politely')
+fix('intimidation', "persona: pressed flowers echoed the human rose-garden enforcer",
+    twist='keeps a silent tally of every man who ran from him, and lets them',
+    personality='stoic, grim, few words; merciful to cowards')
+fix('smithing', 'look: six identical hammer-and-tongs smiths; he is an armourer now; setting: steel-toed boots',
+    gear='a planishing hammer and a half-finished elven helm',
+    clothing=oc('Smithing').replace('steel-toed boots', 'iron-capped boots'))
+fix('animal-handling', 'colours: royal blue and gold doubled the weapon-and-shield scheme',
+    clothing=oc('Animal Handling').replace('royal-blue', 'hunter-green'),
+    colors=[['hunter green', '#2e5a3a'], ['gold', '#c9a23a'], ['buff tan', '#c8a676']])
+fix('bow', 'colours: near the two-handed scheme',
+    colors=[['grey-green', '#6a7a6a'], ['silver', '#c4c9ce'], ['charcoal', '#2e3034']])
+
+fix('crossbow', clothing_family='skintight', clothing_subtype='forest leathers',
+    clothing='skintight fern-green forest leathers laced at the chest, a bolt quiver strapped to his thigh, fingerless archer\'s gloves, tight leggings with a visible bulge at the crotch, soft knee boots',
+    colors=[['fern green', '#3a6a4a'], ['bark grey', '#6a6458'], ['frost silver', '#d6dbe0']],
+    gear='a slim elven repeating crossbow with a wooden bolt hopper on top')
+fix('firearm', name='Elf cuirassier pistoleer', clothing_family='armored', clothing_subtype='engraved half-cuirass',
+    clothing='an engraved silver half-cuirass over a hussar-green silk shirt with billowing sleeves, a black sash, tight black breeches with a visible bulge at the crotch, tall black cavalry boots',
+    colors=[['hussar green', '#1f5a3a'], ['engraved silver', '#c0c6cc'], ['jet', '#141418']])
+fix('blood-magic', clothing_family='revealing', clothing_subtype='open shirt, blood sigils',
+    clothing='an open white silk shirt with blood-soaked cuffs, blood sigils drawn across his bare chest, a black sash, tight black leather breeches with a visible bulge at the crotch, black boots')
+fix('draconic', clothing_family='skintight', clothing_subtype='scale-patterned silk',
+    clothing="skintight emerald silk patterned like dragon scales, a dragon's-eye pendant on his chest, glowing pact runes running down his bare forearms, tight leggings with a visible bulge at the crotch, scaled boots",
+    gear='a long spear with a dragon-fang blade; the pact runes on his skin blaze emerald as he strikes')
+fix('faith', name='Elf penitent', clothing_family='skimpy', clothing_subtype='chains of vow and mantle',
+    twist='penitent who wears his vows as chains and has kept every one for three hundred years',
+    clothing='bare-chested under an open grey wool mantle, scripture ribbons pinned across his chest and arms, light chains of vow crossed over his chest, a rope belt over tight leather breeches with a visible bulge at the crotch, bare feet',
+    gear="a long iron-shod pilgrim's staff hung with scripture ribbons, their prayers glowing")
+fix('spirit-nature', clothing_family='revealing', clothing_subtype="open embroidered shaman's coat",
+    clothing="an open embroidered shaman's coat with an antler-bead fringe over his bare broad chest and belly, fitted leather trousers with a visible bulge at the crotch, leather forearm wraps, barefoot")
+fix('elemental-magic', archetype_family='lecher', clothing_family='revealing', clothing_subtype='robe open to the waist',
+    twist='silver-haired archmage who juggles all four elements and flirts with whoever is watching',
+    personality='playful, flirtatious; ancient and unbothered', expression='a twinkling, flirtatious grin',
+    clothing='a sky-blue silk robe open to the waist over his lean muscled chest, a stole stitched with the four elemental runes, a wide sand-coloured sash, fitted trousers with a visible bulge at the crotch, soft boots')
+fix('crafting', 'adults: bashful cue dropped', expression='a soft, gentle smile')

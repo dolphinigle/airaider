@@ -159,3 +159,76 @@ EDITS['smithing'] = dict(name='Dragonkin forge showman', archetype_family='showm
     personality='showy, proud, loud; sweats for an audience',
     expression='a showy, sweaty grin',
     change="persona: Smithing was craftsman in three races, and his blade-naming twist echoed the elf forgemaster's (rule 7 spread)")
+
+
+# ---- critic pass (critic-men.json) ----
+import json as _j
+_SP = {s['skill']: s for s in _j.load(open('/home/irvan/airaider/experiments/E-0041-v5-unit-art-set-one-sheet-per-race-gender-and-top-skill-made/specs/dragonkin-man.json'))}
+def oc(skill): return _SP[skill]['clothes']
+def fix(key, why='', **kw):
+    if key in NEW:
+        NEW[key].update(kw); return
+    e = EDITS.setdefault(key, {}); prev = e.get('change'); e.update(kw)
+    e['change'] = (prev + '; ' if prev else '') + why
+
+fix('weapon-and-shield', 'military quota moved here off the crossbow row: a bodyguard in a fitted cavalry jacket',
+    clothing_family='military', clothing_subtype='fitted cavalry jacket and gorget',
+    clothing="a fitted cobalt cavalry jacket with brass frogging buttoned tight over his broad scaled chest, a brass gorget, brass-trimmed gauntlets, a cream half-cape on one shoulder, tight dark leather breeches with a visible bulge at the crotch, tall boots")
+fix('alchemy', 'adults: "ancient sage" implied an elder dragonkin', name='Dragonkin vain alchemist', archetype_family='narcissist')
+fix('lightning-magic', 'adults: apprentice, primer and sheepish cues read young; now a grown hedge-mage',
+    name='Dragonkin hedge storm-caller', archetype_family='nice guy',
+    twist='hedge-mage who never finished his training, scorches the tents and apologises to each one',
+    personality='earnest, warm, careless with power, sorry about it', expression='a rueful, lopsided grin, a scar across his jaw',
+    gear='crackling violet lightning in his bare clawed hands')
+fix('fire-magic', 'adults: "runaway" read young; look: the third bolero',
+    twist='circus fire-breather who walked out on his ringmaster and bows after every kill',
+    clothing_subtype='sash wrap across bare chest',
+    clothing="a fire-dancer's red silk sash wrapped across his bare scaled chest, gold armlets, low-slung black silk trousers with a visible bulge at the crotch, gold-capped boots",
+    colors=[['flame orange', '#f08a2a'], ['ash grey', '#7c7c80'], ['gold', '#d4a32c']])
+fix('natural-weapons', 'his shackles were in the twist but not the outfit', clothing=oc('Berserk') + ', broken iron manacles with dangling chain links on both wrists')
+fix('dual-wield', "persona: the itemised-bill joke copied the elf dual-wield",
+    twist='sellsword who fights for whoever is losing, because they pay double',
+    personality='cold, mercenary, dryly funny')
+fix('unarmed', 'persona: an arena champion with a belt copied the catkin one',
+    name='Dragonkin harbour boxer', archetype_family='stoic warrior',
+    twist='silent harbour bare-knuckle boxer who never says a word in the ring',
+    personality='silent, rough, steady; quietly generous', expression='a flat, unbothered stare',
+    clothing_subtype='fighting shorts',
+    clothing='black fighting shorts cut high on his thick thighs with a visible bulge at the crotch, a rope belt, white tape wrapped round his fists and ankles, his scaled chest bare',
+    gear='taped bare fists')
+fix('frost-magic', "persona: a lonely kuudere ice king copied the elf one",
+    archetype_family='cool guy', twist='winter envoy who negotiates truces in a blizzard',
+    personality='cool, courtly, unflappable')
+fix('lore', 'persona: the bard-correcting pedant repeated three races',
+    twist='maps every battlefield to the inch and bills for the copies',
+    personality='exacting, pompous, tireless')
+fix('cooking', 'persona and look: the feed-the-recruits papa repeated four races, the white apron and mustard two',
+    name='Dragonkin pit-roast master', archetype_family='showman',
+    twist='pit-roast master who cooks with his own breath and takes a bow',
+    personality='showy, warm, loud; proud of his fire', expression='a broad, showy grin',
+    clothing='a charcoal leather apron tied over his bare scaled chest and gut, a flame-red bandana, rolled-up charcoal trousers with a visible bulge at the crotch, sturdy boots',
+    colors=[['charcoal', '#2e2c2c'], ['flame red', '#c82a1e'], ['bone', '#e8dfc8']],
+    gear='a long carving knife and a whole roast on a spit, his breath-fire licking it')
+fix('intimidation', 'colours: black, blood red and iron was the intimidation scheme in five races',
+    clothing=oc('Intimidation').replace('a blood-red cravat', 'an emerald cravat'),
+    colors=[['black leather', '#161213'], ['emerald', '#1f6a4a'], ['silver', '#c0c4c8']])
+fix('crafting', 'look and setting: tank top and the catkin\'s exact tool-belt-and-drill gear',
+    clothing=oc('Crafting').replace('a tight olive tank top riding up', 'a short sleeveless olive canvas smock riding up'),
+    gear="a clockwork lock he is tuning and a jeweller's loupe")
+fix('smithing', 'colours: the ember orange copied the two-handed scheme',
+    colors=[['copper', '#b87333'], ['soot', '#282624'], ['cream', '#f0e6d0']])
+fix('throwing', 'setting: "crop top" read modern',
+    clothing=oc('Throwing').replace('a sleeveless teal crop top tied at the ribs', 'a short sleeveless teal tunic knotted up at the ribs'))
+fix('roguery', 'persona: sells-out-the-crew twist repeated in five races',
+    twist='cutpurse who steals back whatever the company gets robbed of, plus interest')
+
+fix('crossbow', clothing_family='armored', clothing_subtype='brigandine and open helm',
+    clothing='an open-faced steel helm between his horns, a riveted brigandine over his huge bronze-scaled chest, steel gauntlets, tight black breeches with a visible bulge at the crotch, tall boots')
+fix('firearm', clothing_family='non-revealing, body-hugging', clothing_subtype='buttoned buff coat',
+    clothing='a fitted buff leather coat buttoned to the collar, the sleeves torn off at his scaled arms, a powder bandolier, tight buff breeches with a visible bulge at the crotch, tall cavalry boots')
+fix('blood-magic', clothing_family='armored', clothing_subtype='blackened half-plate',
+    clothing='blackened half-plate over his obsidian-scaled chest, blood runes painted on his bare scaled arms, a high-collared crimson half-cape, tight black leather breeches with a visible bulge at the crotch, black greaves')
+fix('spirit-nature', clothing_family='revealing', clothing_subtype='open hooded mantle',
+    clothing='an open moss-green hooded mantle, hood down, over his bare chest, moss and tiny ferns growing on his scaled shoulders and round belly, fitted leather breeches with a visible bulge at the crotch, wooden bead bracelets, bare clawed feet')
+fix('athletics', 'adults: blushing cue dropped', expression='a flustered, annoyed scowl')
+fix('tailoring', 'adults: bashful cue dropped', expression='a quiet, gentle smile')

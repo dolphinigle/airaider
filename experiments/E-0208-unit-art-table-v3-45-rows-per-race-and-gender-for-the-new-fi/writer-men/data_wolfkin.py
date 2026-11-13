@@ -148,3 +148,75 @@ EDITS['doctor'] = dict(archetype_family='kuudere',
     personality='cool, clinical, quiet; caring only where nobody sees',
     expression='a cool, clinical look',
     change='persona: Doctor was genius scientist in three races (rule 7 spread)')
+
+
+# ---- critic pass (critic-men.json) ----
+import json as _j
+_SP = {s['skill']: s for s in _j.load(open('/home/irvan/airaider/experiments/E-0041-v5-unit-art-set-one-sheet-per-race-gender-and-top-skill-made/specs/wolfkin-man.json'))}
+def oc(skill): return _SP[skill]['clothes']
+def fix(key, why='', **kw):
+    if key in NEW:
+        NEW[key].update(kw); return
+    e = EDITS.setdefault(key, {}); prev = e.get('change'); e.update(kw)
+    e['change'] = (prev + '; ' if prev else '') + why
+
+fix('leadership', 'military quota moved here off the crossbow row: the fitted captain, peaked cap and huge gauntlets',
+    clothing_family='military', clothing_subtype='buttoned uniform, cap and gauntlets',
+    clothing="a buttoned steel-blue captain's uniform jacket fitted tight over his big furry chest, a peaked cap between his ears, huge steel gauntlets, a white fur-trimmed cape, fitted dark breeches with a visible bulge at the crotch, tall black boots")
+fix('holy', 'look: a sun mace in three races', gear='a great tower shield blazing with holy light, a short mace at his hip')
+fix('smithing', 'look: six identical hammer-and-tongs smiths; he is a bladesmith now',
+    name='Wolfkin bladesmith', gear='a glowing blade lifted from the quench in long tongs, steam rising')
+fix('doctor', 'setting: the red-cross armband is modern; look: the third white-coat doctor',
+    clothing_subtype="open field-medic's jerkin",
+    clothing="an open field-medic's leather jerkin over his furry chest, blood-spattered rolled linen sleeves, a red healer's sash knotted at the hip, slim trousers with a visible bulge at the crotch, brown boots",
+    colors=[['field leather', '#7a5634'], ['linen', '#e8e0cc'], ['healer red', '#b03030']])
+fix('cooking', 'persona and look: a jolly foodie in white apron and mustard copied the elf cook',
+    name='Wolfkin smoke-pit butcher', archetype_family='bad boy',
+    twist='smoke-pit butcher who brawls anyone who calls his brisket dry',
+    personality='rowdy, smoky, proud; quick with a cleaver', expression='a smoky, fanged smirk',
+    clothing="a heavy black leather butcher's apron over his bare furry chest and belly, a soot-grey neckerchief, tight charcoal trousers with a visible bulge at the crotch, heavy boots",
+    colors=[['smoke charcoal', '#3a3634'], ['coal red', '#c03a22'], ['hickory brown', '#7a4a2a']],
+    gear='a heavy cleaver and a smoking rack of ribs')
+fix('athletics', 'persona: a pay-counting himbo log-hauler repeated two races; setting: denim',
+    name='Wolfkin river hauler', archetype_family='tsundere',
+    twist='river-ferry hauler who drags boats upstream and growls at anyone who offers to help',
+    personality='gruff, proud, strong; kind and furious about it', expression='a gruff scowl, ears back',
+    clothing='a sleeveless rust-orange work shirt open over his furry chest, woad-dyed canvas work breeches tight at the hips with a visible bulge at the crotch, a wide tan leather belt, leather wrist wraps, scuffed work boots',
+    colors=[['rust orange', '#c4561e'], ['woad blue', '#4a6a8c'], ['tan leather', '#b08354']],
+    gear='a long towing rope coiled over one shoulder and an iron boat hook')
+fix('intimidation', 'colours: black, blood red and iron was the intimidation scheme in five races',
+    clothing=oc('Intimidation').replace('a blood-red cloak', 'an ash-grey cloak, ochre war-paint stripes across his chest fur'),
+    colors=[['bone', '#e4d8c0'], ['ash', '#6e6a66'], ['ochre war paint', '#c8862a']])
+fix('frost-magic', 'wording: the twist said cocoa, the personality spiced milk',
+    twist='prickly frost mage who scowls at thanks and leaves warm spiced milk by your tent')
+fix('negotiation', 'persona: a second loan-shark schemer after the human one',
+    name='Wolfkin horse-fair dealer', archetype_family='gentleman',
+    twist='horse-fair dealer who swears on his mother for every sale',
+    personality='charming, courteous, silver-tongued; honest about one time in three', expression='a warm, winning smile',
+    gear='a ledger and a fine silver-bitted bridle')
+
+fix('crossbow', clothing_family='non-revealing, body-hugging', clothing_subtype='fitted gambeson',
+    clothing="a fitted padded grey gambeson laced tight over his broad furry chest with a cream chest-fur ruff at the collar, a watchman's lantern at his belt, iron vambraces, tight grey breeches with a visible bulge at the crotch, tall boots")
+fix('faith', name='Wolfkin vigil knight', clothing_subtype='mail with candle pauldrons',
+    twist='newly sworn vigil knight who keeps watch the night before every battle, singing hymns under his breath',
+    clothing='a heavy mail hauberk over his huge furry chest, a white surcoat, steel pauldrons with lit candles fixed on them, a rope belt, steel greaves',
+    gear='a battered hymnal held open and a heavy longsword, candlelight flaring holy as he sings')
+fix('unorthodox-melee', name='Wolfkin meteor-hammer performer', archetype_family='showman',
+    twist='festival meteor-hammer performer who never quite stopped performing',
+    personality='showy, sunny, loud; plays to the crowd', expression='a showy, beaming grin',
+    clothing='a tight short-sleeved violet performer\'s shirt laced shut and straining over his huge furry chest and arms, a gold-fringed sash, tight brown leather breeches with a visible bulge at the crotch, wrapped boots',
+    colors=[['festival violet', '#6a3a9a'], ['hammer iron', '#5a5e64'], ['ribbon gold', '#e0b840']])
+fix('unorthodox-ranged', clothing_subtype='tight wool sea-smock',
+    clothing='a tight wool sea-smock hugging his broad furry chest and arms, a tarred sailcloth coat tied round his waist, tight canvas trousers with a visible bulge at the crotch, sea boots',
+    colors=[['sea grey', '#6a7a86'], ['tar black', '#2a2826'], ['harpoon rust', '#9a4a2a']],
+    gear='a hand-thrown barbed whaling harpoon on a long rope')
+fix('survival', 'setting: oilskin swapped for a period waxed-leather coat',
+    clothing=oc('Survival').replace('oilskin', 'waxed-leather'), colors=[['waxed brown', _SP['Survival']['colors'][0][1]]] + _SP['Survival']['colors'][1:])
+fix('smithing', 'adults: blushing cue dropped',
+    twist='gruff smith who growls when thanked, then quietly forges you a better one',
+    personality='proud, grumpy, prickly; secretly generous', expression='a grumpy scowl, ears flat')
+fix('roguery', 'adults: no old wolfkin men', twist='burnt-out guild thief stealing only to pay a dead partner\'s debts',
+    personality=_SP['Roguery']['personality'].replace('old-guild', 'guild'))
+fix('animal-handling', 'adults: blushing and bashful cues dropped',
+    twist='farmhand who goes quiet at praise and sleeps beside sick foals',
+    personality='sweet, gentle, earnest, steady', expression='a warm, gentle smile')
