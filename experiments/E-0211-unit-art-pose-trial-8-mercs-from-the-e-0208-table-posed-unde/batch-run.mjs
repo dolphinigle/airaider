@@ -55,9 +55,13 @@ const direct = async id => {
   const fd = new FormData();
   const tmpl = process.env.TEMPLATE && sp.height_cm ? path.join(here, 'raw', `${process.env.MANNEQUIN ? 'mtemplate' : 'template'}-${sp.height_cm}${process.env.TSCALE ? '-s' + process.env.TSCALE : ''}.png`) : null; // E-0211: the drawn empty sheet first
   fd.append('model', MODEL); fd.append('prompt', spritePrompt(sp, { tape: !!process.env.TAPE, template: !!tmpl, line: !!process.env.LINE, pct: !!process.env.PCT, strip: !!process.env.STRIP, mannequin: !!process.env.MANNEQUIN }));
-  if (tmpl) fd.append('image[]', new Blob([fs.readFileSync(tmpl)], { type: 'image/png' }), 'template.png'); fd.append('size', '1280x1024'); fd.append('quality', Q);
+  if (tmpl) fd.append('image[]', new Blob([fs.readFileSync(tmpl)], { type: 'image/png' }), 'template.png');
+  // keep exactly what the model got next to its output (designer: "put the images you send to the ai in the same folder")
+  if (tmpl) fs.copyFileSync(tmpl, path.join(dir, `input-${id}-1-template.png`)); fd.append('size', '1280x1024'); fd.append('quality', Q);
   const strip = process.env.STRIP && sp.height_cm ? path.join(here, 'raw', `ref-${id}-${sp.height_cm}.png`) : null; // E-0211: splash + faces + guide strip
   fd.append('image[]', new Blob([fs.readFileSync(strip ?? sPng)], { type: 'image/png' }), 'splash.png');
+  fs.copyFileSync(strip ?? sPng, path.join(dir, `input-${id}-${tmpl ? 2 : 1}-reference.png`));
+  fs.writeFileSync(path.join(dir, `input-${id}-prompt.txt`), fd.get('prompt'));
   const r = JSON.parse(await api('images/edits', { method: 'POST', body: fd }));
   fs.writeFileSync(path.join(dir, `sheet-${id}.png`), Buffer.from(r.data[0].b64_json, 'base64')); console.log('sheet', id, '$' + logCost('sheet-' + id, r.usage, 1).toFixed(4));
 };

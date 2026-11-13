@@ -56,3 +56,5 @@ What we now believe, in a sentence or two. What it changes, and any decision it 
 ## Next
 
 Optional. The follow-up it suggests.
+
+Each run folder in `raw/` (gitignored) holds what the model got beside what it drew (designer: "put the images you send to the ai in the same folder"): `input-<id>-1-template.png` (when a template was sent), `input-<id>-<n>-reference.png` (the splash, or the splash with the guide strip), `input-<id>-prompt.txt`. `batch-run.mjs direct` writes them from now on; for earlier runs they were rebuilt from the scripts (prompts only for tm2, ts5b, ts25b, mq1, st1, whose prompt code is unchanged).
