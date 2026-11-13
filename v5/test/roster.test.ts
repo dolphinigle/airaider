@@ -559,7 +559,7 @@ describe('mercs.md checklist: art (D-0327)', () => {
     [{ skill, move: classMoves(skill)[0]!, mods: [], name: '', style, weapon: '', ...(type ? { type } : {}) }];
   const st = (star: number) => ({ star, level: 1, xp: 0 });
   it('M27 (D-0561 item 13): the sheet of race, gender and highest-star skill; a combat skill\'s by its style (the old skill\'s art), else its class\'s picture', () => {
-    expect(artKey(unit('orc', 'woman', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed')))).toBe('orc-woman/two-handed');
+    expect(artKey(unit('orc', 'woman', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed heavy')))).toBe('orc-woman/two-handed');
     expect(artKey(unit('elf', 'man', { Nature: st(1), 'Animal Handling': st(3.5), Ranged: st(2) }, fighter('Ranged', 'Bow')))).toBe('elf-man/animal-handling');
     expect(artKey(unit('catfolk', 'woman', { Melee: st(2) }, fighter('Melee', 'Weapon and shield')))).toBe('catkin-woman/weapon-and-shield'); // the folder name
     expect(artKey(unit('human', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons')))).toBe('human-man/single-weapon');
@@ -579,8 +579,8 @@ describe('mercs.md checklist: art (D-0327)', () => {
     for (const c of cap) expect(artKey(c)).toMatch(/^(human|elf|wolfkin|catkin|dragonkin|orc)-(man|woman)\/[a-z0-9-]+$/);
     expect(artKey(unit('human', 'man', {}))).toBeNull();
   });
-  it('M27 (D-0333): the Berserk style keeps its art row', () => {
-    expect(artKey(unit('wolfkin', 'man', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Berserk')))).toBe('wolfkin-man/berserk');
+  it('M27 (D-0576): both Two-handed styles show the old Two-handed art until the new set', () => {
+    expect(artKey(unit('wolfkin', 'man', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed graceful')))).toBe('wolfkin-man/two-handed');
   });
   it('M27: every style of every class names a sheet that ships', () => {
     for (const [cls, styles] of Object.entries(FIGHT_STYLES) as [string, readonly string[]][]) for (const style of styles) for (const type of cls === 'Magic' ? ['Fire', 'Frost', 'Lightning', 'Chaos'] as const : [undefined]) {

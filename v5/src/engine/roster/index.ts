@@ -755,13 +755,13 @@ export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>)
 export const ART_PENDING: ReadonlySet<SkillName> = new Set<SkillName>();
 const ART_RACE: Record<Race, string> = { human: 'human', elf: 'elf', wolfkin: 'wolfkin', catfolk: 'catkin', dragonkin: 'dragonkin', orc: 'orc' };
 /**
- * D-0561 item 13: a combat skill's art slug. A style keeps the old skill's art where one is named alike (Two-handed, Polearm,
- * Weapon and shield, Dual wield, Single weapon, Unarmed, Berserk, Throwing, Holy, Animal companion, and Magic's four elements);
+ * D-0561 item 13: a combat skill's art slug. A style keeps the old skill's art where one is named alike (both Two-handeds (D-0576), Polearm,
+ * Weapon and shield, Dual wield, Single weapon, Unarmed, Throwing, Holy, Animal companion, and Magic's four elements);
  * the rest fall back to one picture per class (a Magic merc's by its type). No art is generated in this build (E-0206's).
  */
 const STYLE_ART: Record<string, string> = {
-  'Two-handed': 'two-handed', Polearm: 'polearm', 'Weapon and shield': 'weapon-and-shield', 'Dual wield': 'dual-wield', 'Single weapon': 'single-weapon',
-  Unarmed: 'unarmed', Berserk: 'berserk', Throwing: 'throwing', Holy: 'holy-magic', 'Animal companion': 'animal-companion',
+  'Two-handed heavy': 'two-handed', 'Two-handed graceful': 'two-handed', Polearm: 'polearm', 'Weapon and shield': 'weapon-and-shield', 'Dual wield': 'dual-wield', 'Single weapon': 'single-weapon',
+  Unarmed: 'unarmed', Throwing: 'throwing', Holy: 'holy-magic', 'Animal companion': 'animal-companion',
   Fire: 'fire-magic', Frost: 'frost-magic', Lightning: 'lightning-magic', Dark: 'dark-magic',
 };
 const CLASS_ART: Record<string, string> = { Melee: 'single-weapon', Ranged: 'shooting', Spirit: 'holy-magic', Fire: 'fire-magic', Frost: 'frost-magic', Lightning: 'lightning-magic', Chaos: 'dark-magic' };
