@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-13T05:39:03.298Z",
+  "model": "gpt-image-2",
+  "size": "1024x1024",
+  "quality": "low",
+  "top": {
+    "status": 200,
+    "in": 325,
+    "out": 196,
+    "cost": 0.00751,
+    "ms": 21710,
+    "ok": true
+  },
+  "icon": {
+    "status": 200,
+    "in": 400,
+    "out": 196,
+    "cost": 0.00788,
+    "ms": 32315,
+    "ok": true
+  }
+}
