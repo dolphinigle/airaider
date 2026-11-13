@@ -224,6 +224,19 @@ The designer, verbatim: "for the 1024 x 1024 splash image generation, ask ai to 
 - **Look (by eye, against round 8's square splash):** the splash keeps its detail and rendering at 768 wide. The faces match the splash (scar, markings, goggles, choker, vial) and the four expressions read apart; sad shows a tear on both.
 - **Flaws:** the wolf's greatsword runs off the panel's left and top edges and a boot touches the bottom (the square splash had room). The alchemist's coat is tattered and her stockings torn in the splash; the round 8 splash had the tattered coat too. The art rule keeps tears for the hurt pose, so E-0041's splash text may need a whole-clothes line.
 
+## Round 10: serious and leisure, faces supplied or not (designer, 2026-11-13)
+
+Layout (the designer): idle A, idle B, walk step, walk passing, victory / serious (arms crossed), hurt, leisure, work A, work B (one trade) / rest A, rest B, wind-up, attack (wide). `gen10.mjs`, 1280x1024 medium edits; leisure poses in `specs-r10.json` (standing, so they differ from the sitting rest). The designer: "pls compare the sprites if you feed just the splash and if you feed both splash and faces. price and results."
+
+| Supplied | Image input tokens | Cost a sheet | Draws (wolf, alch) |
+|---|---|---|---|
+| Splash + faces (round 9 draw c, 1024x1024) | 1024 | $0.0267-0.0270 | r10 a, r10 b |
+| Splash panel only (cropped, 756x1012) | 768 | $0.0246-0.0249 | r10s |
+
+- **Look:** at sprite size both are on model (outfit, scar, goggles, vial); no difference shows beyond draw variance. The faces cost $0.002 more a merc.
+- **Poses:** serious (arms crossed) and leisure (the wolf's tankard toast, the alchemist juggling vials) came out as asked on all six.
+- **Grid, new failure:** the row heights. `grid-check.py` now also measures the horizontal lines. The alchemist's bottom row comes out short on every draw (heights 363/366/295, 357/356/311, 357/361/306; round 8: 349/353/322, 345/365/314), and her standing figures there are drawn about 20% smaller (wind-up 153-164 px against idle 201 at the saved scale). The wolf's rows are even on 2 of 3 (342/339/343, 340/342/342; draw a 362/351/311). Likely cause: she is drawn tall (long legs, heels, big hair) in the top rows and the model runs out of height. The column check alone missed it.
+
 ## Verdict
 
 Round 1: every style is cheap and consistent enough to make the full roster (384 sheets, about $4.70 at low). Proposed pick: **hi-bit pixel** (adult proportions keep the builds, the pixel grid hides frame drift, cleanup is automatic); runner-up clean flat anime (`flat2`). The designer chooses; no decision until then.

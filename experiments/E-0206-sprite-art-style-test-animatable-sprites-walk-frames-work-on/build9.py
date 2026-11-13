@@ -31,12 +31,14 @@ def uim(im, q=84):
     b = io.BytesIO(); im.convert('RGB').save(b, 'JPEG', quality=q); return 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()
 # round 9 (gen9.mjs): the splash with four face portraits on one 1024x1024 medium image; faces cut from the right column (lines at x 768, y 256/512/768)
 R9 = {}
+DR = [('c', 'r9-splashfaces-{}-c', 'draw c: angled, happy = confident grin, shocked/flustered'), ('b', 'r9-splashfaces-{}-b', 'draw b: angled, happy = the spec\'s own look'), ('a', 'r9-splashfaces-{}', 'draw a: straight on, sad (dropped)')]
+CL = {x['tag']: x for x in json.load(open(os.path.join(HERE, 'cost.json'))) if x.get('ok')}
 for c in ['wolf', 'alch']:
-    im = Image.open(os.path.join(HERE, 'raw', f'r9-splashfaces-{c}.png')).convert('RGB')
-    old = Image.open(os.path.join(HERE, 'raw', f'r7-splash-{c}-med.png')).convert('RGB')
-    R9[c] = dict(new=uim(im.resize((560, 560), Image.LANCZOS)), old=uim(old.resize((560, 560), Image.LANCZOS)),
-                 faces=[uim(im.crop((772, 4 + 256 * i, 1020, 252 + 256 * i))) for i in range(4)],
-                 cost=next(x['cost'] for x in reversed(json.load(open(os.path.join(HERE, 'cost.json')))) if x['tag'] == f'r9-splashfaces-{c}' and x.get('ok')))
+    R9[c] = []
+    for k, t, lab in DR:
+        im = Image.open(os.path.join(HERE, 'raw', t.format(c) + '.png')).convert('RGB')
+        R9[c].append(dict(k=k, lab=lab, new=uim(im.resize((560, 560), Image.LANCZOS)), faces=[uim(im.crop((772, 4 + 256 * i, 1020, 252 + 256 * i))) for i in range(4)],
+                          ex=['neutral', 'happy / confident', 'serious / angry', 'sad / hurt' if k == 'a' else 'shocked / flustered'], cost=CL[t.format(c)]['cost']))
 def raw(p, mime):
     return f'data:{mime};base64,' + base64.b64encode(open(p, 'rb').read()).decode()
 tpl = open(os.path.join(HERE, 'page9.html')).read()

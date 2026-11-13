@@ -90,7 +90,7 @@ details[open] summary{margin-bottom:10px}
 <section class="r9" aria-label="Splash with faces">
   <div class="eyebrow">New · splash and four faces on one image</div>
   <h2 style="margin:0">Splash + face portraits, one 1024×1024 call</h2>
-  <p class="lead" style="margin:0">The splash in a 768×1024 panel on the left, four 256×256 faces on the right (neutral, happy/confident, serious/angry, sad/hurt), for talking. Same call and price as the splash alone: <b>439 image tokens, $0.017</b>. Box lines landed within 2 px of 768 and 256/512/768 on both.</p>
+  <p class="lead" style="margin:0">The splash in a 768×1024 panel on the left, four 256×256 faces on the right for talking: neutral (the base card), happy/confident (quest success, level-ups), serious/angry (facing a boss, losing Morale), shocked/flustered (a failed skill check, a botched job). Faces in three-quarter view. Same call and price as the splash alone: <b>439 image tokens, $0.017</b>. Box lines landed within 2 px of 768 and 256/512/768 on both.</p>
   <div id="r9"></div>
 </section>
 
@@ -162,7 +162,6 @@ document.querySelectorAll('.seg').forEach(g=>{const k=g.dataset.k;
     if(String(st[k])===b.dataset.v){g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true')}
     b.addEventListener('click',()=>{st[k]=k==='speed'?+b.dataset.v:b.dataset.v;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
       try{localStorage.setItem('sst9',JSON.stringify(st))}catch(e){}layout()})})});
-const EX=['neutral','happy / confident','serious / angry','sad / hurt'];
-document.getElementById('r9').innerHTML=CH.map(c=>`<div class="r9"><div class="row"><figure><img alt="splash and faces" src="${R9[c].new}"><figcaption>${c==='wolf'?'wolfkin':'alchemist'}: new, splash + faces ($${R9[c].cost})</figcaption></figure><figure><img alt="square splash" src="${R9[c].old}"><figcaption>before: the square splash alone (round 8)</figcaption></figure></div><div class="faces">${R9[c].faces.map((u,i)=>`<figure><img alt="${EX[i]}" src="${u}"><figcaption>${EX[i]}</figcaption></figure>`).join('')}</div></div>`).join('');
+document.getElementById('r9').innerHTML=CH.map(c=>`<div class="r9"><h3 style="margin:0">${c==='wolf'?'Wolfkin':'Alchemist'}</h3>${R9[c].map((d,j)=>`${j===1?'<details><summary>Earlier draws (b, a)</summary><div class="r9">':''}<div class="row"><figure><img alt="splash and faces" src="${d.new}"><figcaption>${d.lab} · $${d.cost}</figcaption></figure><div class="faces" style="grid-template-columns:repeat(2,1fr)">${d.faces.map((u,i)=>`<figure><img alt="${d.ex[i]}" src="${u}"><figcaption>${d.ex[i]}</figcaption></figure>`).join('')}</div></div>${j===R9[c].length-1?'</div></details>':''}`).join('')}</div>`).join('');
 build();requestAnimationFrame(frame);
 </script>
