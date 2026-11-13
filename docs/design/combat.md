@@ -29,7 +29,7 @@ Consolidated D-0389: mercs/Thralls keep real level/EXP, effective level = min(re
 
 ## Classes
 
-A merc has 0 or 1 combat skill, and the skill is its class (D-0556 item 1). Its level is the skill's effective level × its attribute factor ([mercs.md](mercs.md)); base damage per 100%/s comes from the level table (`mercDps`); **hit = %/s × the move's cooldown × base damage**.
+A merc has 0, 1 or 2 combat skills; only the higher star fights (a tie: the first rolled), and it is the merc's class (D-0556 item 1, D-0585). A second combat skill has no place in a fight, the estimate or the matchups; it counts outside fights like any skill ([mercs.md](mercs.md)). Its level is the skill's effective level × its attribute factor ([mercs.md](mercs.md)); base damage per 100%/s comes from the level table (`mercDps`); **hit = %/s × the move's cooldown × base damage**.
 
 | Class | Attribute | Its one attack | Built in | Place in the squad (D-0583) | Cooldown, %/s (E-0207) |
 |---|---|---|---|---|---|
@@ -99,7 +99,7 @@ Mod count odds by star (sketch): 1★ 0/1 at 50/50; 1½★ 0/1/2 at 20/65/15; 2�
 
 ## Styles
 
-- **The style is flavour, no rule** (D-0556 item 13c, version 4; lists D-0576): the engine deals three from the class's list, the AI picks one and names the exact weapon or school in a few words.
+- **The style is a trait, flavour, no rule** (D-0556 item 13c, version 4; lists D-0576; a trait since D-0584): the engine deals three from the class's list, the AI picks one and names the exact weapon or school in a few words, the trait's skin. Both UIs show it with the traits and on the class line. A second combat skill has its own style trait, the engine's pick, never a name the fighting style's deal holds, and no weapon (D-0585).
   - Melee: Two-handed heavy, Two-handed graceful, Polearm, Weapon and shield, Dual wield, Single weapon, Unarmed, Natural weapons, Beast form, Unorthodox. **Natural weapons is offered only to wolfkin, catfolk and dragonkin, Beast form (a mid-fight transformation) only to humans, elves and orcs; every other style to every race** (D-0580; one data row, `STYLE_RACES`). Beast form has no picture yet: it shows the Melee class's (single weapon).
   - Ranged: Bow, Crossbow, Throwing, Firearm, Unorthodox.
   - Magic: Fire, Frost, Lightning, Dark, Elemental, Blood, Unorthodox.
@@ -166,7 +166,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 - **The 4th injury kills** (D-0305, D-0308). Injury traits and their treatment: [mercs.md](mercs.md), [base.md](base.md).
 - **A wipe ends the quest** (D-0305).
 - **Retreat is an optional button, pressable at any time;** never a prompt (D-0305, D-0315). Payout: [quests.md](quests.md).
-- **Skill XP:** a fight trains the class skill; a merc with no combat skill trains its best skill at the fight's rate (D-0561 item 11).
+- **Skill XP:** a fight trains the class skill (never a second combat skill, D-0585); a merc with no combat skill trains its best skill at the fight's rate (D-0561 item 11).
 
 ## Fight events and the result (D-0561 item 14)
 
@@ -214,7 +214,7 @@ None.
 6. Melee takes 20% less (Guarded Strike 40%); Ranged is never dodged and never touches; Magic hits every foe with its element, the AI's pick of two dealt (D-0562); Spirit's hit has no type and its help rides on it, never reaching a Spirit merc (D-0556).
 7. The 18 moves follow the toy's rules (cleave, counter, rage, two, weakest, push, no-heal, heal, regrow, ward, rally) (D-0556 item 13a).
 8. Mods: at most 5, at most one conversion, never to the attack's own type; no Leech; D-0561 item 4's exclusions hold (D-0294, D-0556).
-9. A merc has 0 or 1 combat skill; a merc with none hits plainly at half strength with its best skill (D-0556 item 1).
+9. A merc has 0, 1 or 2 combat skills and only the higher star fights; a merc with none hits plainly at half strength with its best skill (D-0556 item 1, D-0585).
 10. The clock starts at 30 s (40 s with a boss) with an event, and grows every foe hit 9% a second past it (D-0575); a fight at 240 s is lost (D-0561 item 6).
 11. A sure hit is never cut by Evasive; Evasive cuts the next hit on a foe by 75% and renews every 4 s (D-0295).
 12. Foes never dodge; a merc's dodge is rolled per hit it takes (D-0293, D-0315).

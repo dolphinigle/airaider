@@ -47,7 +47,7 @@ export const isWorkSkill = (s: string): s is WorkSkill => (WORK_SKILLS as readon
 
 // ------------------------------------------------------------ traits (mercs.md Traits, D-0298)
 
-export type TraitKind = 'race' | 'gender' | 'background' | 'body' | 'mark' | 'personality' | 'mood' | 'injury';
+export type TraitKind = 'race' | 'gender' | 'background' | 'body' | 'mark' | 'personality' | 'mood' | 'injury' | 'style'; // D-0584: a fighter's style is a trait
 
 export const RACES = ['human', 'wolfkin', 'catfolk', 'elf', 'dragonkin', 'orc'] as const;
 export type Race = (typeof RACES)[number];

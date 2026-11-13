@@ -316,9 +316,9 @@ export const P = {
     attrEffect: 0.01,        // D-0298 sketch: 1% a point from 10 (CHA gold; the battle attributes in fight)
     skillAttr: 0.05,         // D-0346 (D-0325, D-0332): a skill's level × (1 + 0.05 × (its attribute − 10)), everywhere
     intSkill: 0.01,          // D-0334 (was D-0298's INT ±1% merc XP): every non-battle skill works at × (1 + 0.01 × (INT − 10)), on top of skillAttr
-    battleCount: [50, 50],   // D-0561 item 3: 0 / 1 combat skill (was 50 / 10 / 40 for 0 / 1 / 2)
+    battleCount: [50, 35, 15], // D-0585: 0 / 1 / 2 combat skills (only the higher star fights; was 50 / 50 for 0 / 1, D-0561 item 3)
     classWeight: { Melee: 1, Ranged: 1, Magic: 1, Spirit: 1 } as Record<string, number>, // D-0561 item 3: the class is rolled evenly (× the background skew)
-    starredCount: [[2, 5], [3, 55], [4, 37], [5, 2.7], [6, 0.29], [7, 0.01]] as [number, number][], // D-0345: 3.3831 slots on average; 1–2 battle skills share one slot
+    starredCount: [[2, 5], [3, 55], [4, 37], [5, 2.7], [6, 0.29], [7, 0.01]] as [number, number][], // D-0345: 3.3831 slots on average; D-0585: each combat skill takes one
     dealFactor: 2,           // D-0298: deal ≈ 2 × the remaining count
     backgroundSkew: 1.5,     // mercs.md Open details: a background's skills ×1.5 in the deal
     bodyCount: [70, 27, 3],  // D-0298 sketch: 0 / 1 / 2 body traits
@@ -444,7 +444,7 @@ export const P = {
     ] as { count: [number, number][]; strength: [number, number, number]; star: [number, number] }[],
     leanStarDecay: 0.6,      // E-0127 mock: a lean's star in its tier's range, weight 0.6^steps from the range's low end
     skillShare: 0.62,        // E-0127 mock: a unit lean is a Skill lean this often, else a Trait lean
-    battleShare: 0.35,       // E-0127 mock: a Skill lean is a battle skill this often (D-0561: at most one combat-skill lean: a merc holds 0 or 1)
+    battleShare: 0.35,       // E-0127 mock: a Skill lean is a battle skill this often (D-0585: at most two combat-skill leans: a merc holds 0, 1 or 2)
     traitKinds: { race: 4, gender: 3, body: 3 } as Record<'race' | 'gender' | 'body', number>, // E-0127 mock: a Trait lean's kind (a body lean never on the Looks axis: Claude's reading)
     materialGroups: { Type: 35, quality: 40, Skill: 25 } as Record<'Type' | 'quality' | 'Skill', number>, // E-0127 mock: a Material lean's group
     materialPerGroup: 2,     // E-0127 mock: at most two Type leans, two found-quality leans (one per group), two Skill leans

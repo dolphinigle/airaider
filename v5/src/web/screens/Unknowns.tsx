@@ -11,7 +11,7 @@ import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { MOVES, typeLabel, ATTRS } from '../../engine/data';
 import {
   attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
-  unitStar, wage,
+  styleText, unitStar, wage,
 } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
 import { ChoiceBtn, Splash } from '../ui';
@@ -59,7 +59,7 @@ function Abilities({ m }: { m: Merc }) {
   return (
     <span className="un-abils">
       <span className="un-abl" aria-hidden="true">⚔</span>
-      {b ? <Icon shape="battle" glyph={classIcon(b.skill)} tip={[`${b.skill}: ${b.name}`, MOVES[b.move]?.rule ?? '', `${b.style}${b.weapon ? ` (${b.weapon})` : ''}`, b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)).join(', ')]} />
+      {b ? <Icon shape="battle" glyph={classIcon(b.skill)} tip={[`${b.skill}: ${b.name}`, MOVES[b.move]?.rule ?? '', styleText(m), b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)).join(', ')]} />
         : <span className="un-weak"><Icon shape="battle" glyph={SKILL_ICON[bestSkill(m)] ?? '•'} tip={[m.plainHit, `no combat skill: a plain hit on ${bestSkill(m)}, half strength`]} /></span>}
     </span>
   );
