@@ -95,7 +95,7 @@ if (runs.some(r => r.weeks.some(w => w.tg != null))) {
 // E-0198 slice 4 (D-0552): per gated good the first week it was made on each seed (or never), the work left unused by gates, and
 // the top goals that waited on goods (their materials)
 if (runs.some(r => r.weeks.some(w => w.mk))) {
-  const GATED = { flax: 3, flowers: 4, fruit: 6, wool: 3, honey: 6, beasts: 8, hides: 3, fish: 4, 'iron ore': 4, gems: 8, rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 6, games: 6,
+  const GATED = { flax: 2, flowers: 4, fruit: 6, wool: 3, honey: 6, beasts: 8, hides: 3, fish: 4, 'iron ore': 4, gems: 8, rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 6, games: 5,
     leather: 3, bandages: 3, boots: 4, 'belts and clasps': 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, cages: 4, 'iron tools': 5, steel: 7, glassware: 8, 'steel tools': 9, jewelry: 11,
     soap: 3, dye: 4, salve: 4, ink: 5, spirits: 5, liqueur: 7, potion: 8, medicines: 9, bread: 3, tea: 3, cheese: 4, beer: 4, wine: 7, sweets: 8, feast: 10, 'strong fertilizer': 7 };
   console.log('gated goods: first week made per seed 1-8 (- never; hides counts either building):');

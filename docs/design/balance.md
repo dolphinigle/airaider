@@ -164,6 +164,7 @@ The auto-player buys one only from gold its goal does not need and Prestige to s
 | A bought tile | 20 g × 1.25 a tile bought (gold only) |
 | Worker slot copy | its price × 1.5 a copy (compounding; was +50% a copy) |
 | Auto tiles research | 150 g, no Prestige; open once a gatherer or workshop reaches its second step |
+| Skill gates (D-0552) | by good, Job skill level 2 to 11 (`P.base.tile.minSkill`; unlisted goods none) |
 
 ### Housing (D-0300, D-0318)
 

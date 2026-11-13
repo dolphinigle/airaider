@@ -80,7 +80,7 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
     expect(find(mess, 'toggle:Meat')).toMatchObject({ name: 'Roast Meat', line: '+2 base Food a merc while meat is in stock', effect: { lever: 'base', scope: 'need:Food', amount: 2, cond: 'stock', raises: [{ part: 'base', of: 'Food', amount: 2, unit: 'points' }] } });
     expect(find(mess, 'toggle:Woodenware').line).toBe('+2 base Food a merc · woodenware lasts');
     expect(find(farm, 'slot0').line).toMatch(/^\+1 place \(\d+ → \d+\)$/);
-    expect(find(farm, 'yield:flax').line).toBe('also grows flax');
+    expect(find(farm, 'yield:flax').line).toBe('also grows flax · Needs Nature 2') // D-0552: a gated good says so;
     expect(find(farm, 'gold:vegetables').line).toMatch(/^\+5% vegetables effectiveness a level/);
     expect(find(mess, 'goldlv')).toMatchObject({ name: 'Hearty Portions', line: '+5% Food effectiveness a level', branch: 'gold', cmd: { t: 'goldLevel', building: 'Mess Hall' } });
     expect(find(buildingTree(s, 'Library'), 'goldlv')).toMatchObject({ name: 'Gilded Shelves', line: '+5% Prestige effectiveness a level · up to Lv 5 at Library', max: 5 });
