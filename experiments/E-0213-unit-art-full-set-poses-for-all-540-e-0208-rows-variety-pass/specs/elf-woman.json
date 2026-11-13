@@ -1512,7 +1512,7 @@
   "body": "a tall, slender adult build: long legs, a slim waist, a medium bust, narrow shoulders",
   "face": "a sharp jaw-length bob of white hair with one violet streak, lifting slightly with static, light tan skin, long pointed ears, flat bored violet eyes with tiny sparks in them, a mature face",
   "details": "a thin yellow zigzag tattoo down one side of her neck",
-  "clothes": "a fitted violet robe with a high collar, open at the front over a black bodysuit with a keyhole at the chest and short legs to mid-thigh, black elbow gloves, black thigh-high boots with yellow zigzag trim",
+  "clothes": "a fitted violet robe with a high collar, open at the front over a black bodysuit with a keyhole at the chest and full-length legs like leggings, black elbow gloves, black thigh-high boots with yellow zigzag trim",
   "gear": "a lightning-forked staff",
   "colors": [
    [
@@ -1538,7 +1538,7 @@
    "shocked": "cartoonish shock: her white hair standing straight up with static, the eyes wide, teeth clenched, tiny sparks popping round her head"
   },
   "poses": {
-   "splash": "sitting on thin air as if on a high stool, one long leg crossed over the other, the forked staff propped against her shoulder, two fingers flicking a tiny bolt aside, a flat bored stare at the viewer",
+   "splash": "standing side-on on thin air a hand's breadth above the ground, one long leg crossed in front of the other, the forked staff propped against her shoulder, two fingers flicking a tiny bolt aside, a flat bored stare at the viewer",
    "idle": "side-on to the right, feet apart, weight back, the lightning-forked staff angled forward in her right hand, its sparking prongs at head height, the left arm loose, a flat bored stare",
    "windup": "feet set apart, the forked staff angled forward to the right, electricity gathering between its prongs",
    "attack": "standing on the left, the forked staff pointed to the right, a jagged lightning bolt cracking out and striking the ground at the right, ending inside the box, her hair lifting with static",
@@ -1560,8 +1560,7 @@
   },
   "_kit": [
    "staff"
-  ],
-  "posture": "sitting"
+  ]
  },
  "dark-magic": {
   "_sheet": {
