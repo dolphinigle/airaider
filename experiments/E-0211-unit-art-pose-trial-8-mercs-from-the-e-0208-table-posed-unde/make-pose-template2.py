@@ -66,7 +66,7 @@ for box, name in CAL.get('use', {}).items():
     if box in ('A0',): A[1] = fig  # idle B shows the same stand-in as idle A
 # shorter mercs get a stockier stand-in, taller a leaner one (designer: "not like a child at 1.5m ... make him stockier when short"):
 # height exact, width scaled by (185 / cm) ** 0.5 on top
-STOCK = (185 / cm) ** 0.5
+STOCK = 1.0  # aspect ratio kept (designer: "making the character 'stockier' when shrinking is a bad idea. ok keep aspect ratio. it made the girl also kinda fat")
 A = [(f, bh / CAL.get('A%d' % (0 if i == 1 and 'A0' in CAL.get('use', {}) else i), 1)) for i, (f, bh) in enumerate(A)]  # per-figure head-size corrections (calib.json)
 B = [(f, bh / CAL.get('B%d' % i, 1)) for i, (f, bh) in enumerate(B)]
 pick = list(A)  # box i -> sheet A box i (designer: "sheet A in general is better": no sheet B posture swaps)
