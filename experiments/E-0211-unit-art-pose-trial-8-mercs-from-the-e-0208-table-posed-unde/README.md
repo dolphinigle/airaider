@@ -39,6 +39,8 @@ A pose fails if its box crops it, if the outfit drifts between boxes, if a long 
 
 **Percent line in words (run pc1; designer: "draw a LINE at 70% of the cell -- this is the character height when standing still, the head should barely touch this line").** No template: "a thin yellow dashed line at 76% of the box height, measured up from the bottom (about 82 pixels below the top)". The model draws the line near the top of the box (about 90%) and the head touches it: commandant 94-96%, brawler 90-91% (asked 84%); rows uneven again. Sample `samples/pct-commandant.jpg`.
 
+**Guide strip in the reference (run st1; designer: "combine the splash art, face, with the line suggsetion? ... on its right, put the example where the lines / separators must be vertically").** `make-refstrip.py` appends a 128 px strip right of the faces (the three row bands, a yellow head line in each); one input image, $0.029 a sheet. The model ignores it: no lines drawn, standing boxes commandant 94-96%, brawler 88-96%. Samples `samples/strip-*.jpg`.
+
 **Model-drawn line (run ln1, the designer's "ASK them to draw a yellow line ... BEHIND the character", no template): fails.** It drew a "1.85 m" line near its own 2 m mark, figures still 93-98%, and it numbered the boxes. Sample `samples/line-brawler.jpg`.
 
 ## Verdict
