@@ -76,7 +76,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(job('Torture Chamber').who).toBe('merc');
     expect([job('Farm').skill, job('Farm').max]).toEqual(['Nature', null]);
     expect(job('Infirmary', 1).kind).toBe('patient');
-    expect(job('Icehouse').skill).toBe('Frost Magic');
+    expect(job('Icehouse').skill).toBe('Magic'); // D-0561 item 2: the card's Frost magic is the Magic class
     for (const b of ['War Room', 'Dormitory', 'Captive Quarters', "Captives' Yard"]) expect(JOBS[b]).toEqual([]);
   });
   it('B2, B3: Build costs goods and gold, no Prestige, and is instant; an upgrade costs Prestige + goods + gold', () => {

@@ -25,6 +25,7 @@ describe('X2: the one icon registry', () => {
     const lean = ICON_SETS.filter(x => !['Personality', 'Mood'].includes(x.label)), seen = new Map<string, string>();
     for (const set of lean) for (const n of set.names) {
       const g = set.glyph(n);
+      if (seen.get(g) === n) continue; // D-0561 item 12: the Magic class and the relics' Magic umbrella are one name, one glyph
       expect(seen.get(g), `${n} and ${seen.get(g)} share ${g}`).toBeUndefined();
       seen.set(g, n);
     }

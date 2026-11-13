@@ -13,8 +13,8 @@ import type { Choice, GameEvent, GameState, Merc } from '../src/engine/types';
 type Skill = keyof Merc['skills'];
 
 /** A game with a Training Ground, mercs[0] its trainer (Cooking 5) and mercs[1] a student (Cooking 1), both high enough to be trained. */
-function ground(): { s: GameState; trainer: Merc; student: Merc; other: Merc } {
-  const s = newGame({ seed: 5 });
+function ground(seed = 5): { s: GameState; trainer: Merc; student: Merc; other: Merc } {
+  const s = newGame({ seed });
   s.phase = 'plan'; s.screen = { name: 'base' };
   s.base.buildings[TRAINING] = makeBuilding(TRAINING, 9);
   const [trainer, student, other] = s.roster.mercs as [Merc, Merc, Merc];
@@ -297,13 +297,14 @@ describe('D-0405: screens and saves', () => {
 
 describe('D-0405: the auto-player teaches', () => {
   it('staffs the Trainer slot, gives free places a lesson, stops a finished one, and the students learn', () => {
-    const { s: s0, student } = ground();
+    const { s: s0, student } = ground(6); // D-0556 re-rolled the starters: on seed 5 the stay-home Leadership starter recruits at the Inn all 24 weeks
     let s = s0;
     s.base.buildings[TRAINING]!.jobs[0]!.workers = [];
     // X1 (D-0464 item 6, D-0466): the founder (mercs[0]) now quests nearly every week (its Guaranteed 4★ battle skill against plain
-    // recruits), so the trainer is a starter who stays home (seed 5: no battle skill) and the founder learns with the student
+    // recruits), so the trainer is a starter who stays home (made so explicitly below: no combat skill) and the founder learns with the student
     const trainer = s.roster.mercs[2]!;
-    expect(trainer.battle).toEqual([]);
+    for (const b of trainer.battle) delete trainer.skills[b.skill]; // D-0556 re-rolled the starters: the trainer made a stay-home starter explicitly
+    trainer.battle = []; trainer.plainHit = 'Improvised Strike';
     trainer.skills.Leadership = { star: 4, level: 6, xp: 0 };
     trainer.skills.Cooking = { star: 4, level: 4, xp: 0 };
     s.roster.mercs[0]!.skills.Cooking = { star: 4, level: 1, xp: 0 };

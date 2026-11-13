@@ -13,7 +13,7 @@ npm run ai-proxy       # local AI proxy alone (3212; AI_PROXY_PORT to change)
 npm test               # vitest, one fork (4-core box)
 npm run typecheck
 npm run build          # → dist/
-npm run port-data      # docs/{production-chains,battle-abilities,research-mock}.html → src/engine/data/*.json
+npm run port-data      # docs/{production-chains,research-mock}.html → src/engine/data/*.json
 ```
 
 ## Ports

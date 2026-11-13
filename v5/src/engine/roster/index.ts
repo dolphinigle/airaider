@@ -538,10 +538,10 @@ const traitSlotOf = (r: Relic): number => (r.traits ?? []).reduce((a, t) => a + 
 const isBattleLean = (l: Lean): boolean => l.group === 'Skill' && isBattleSkill(l.name);
 export function newTicket(s: GameState, kind: TicketKind, quality: number, level: number, from: Ticket['from'], given: readonly Lean[] = [], deal = true): Ticket {
   const dealt = !deal ? [] : kind === 'material' ? dealMaterialLeans(s.rng, quality, levelStarCap(level)) : dealUnitLeans(s.rng, quality);
-  // a given lean (a premium's or prize's promise) wins a clash; a dealt battle-skill lean past the two a unit fights with
-  // (newMerc applies at most two) is dropped, so every lean on a ticket can apply (D-0466 item 2)
+  // a given lean (a premium's or prize's promise) wins a clash; a dealt combat-skill lean past the one a unit fights with
+  // (newMerc applies at most one, D-0556) is dropped, so every lean on a ticket can apply (D-0466 item 2)
   let nb = given.filter(isBattleLean).length;
-  const leans = [...given, ...dealt.filter(l => !given.some(g => g.name === l.name || (g.kind && g.kind === l.kind && l.kind !== 'body')) && (!isBattleLean(l) || nb++ < 2))];
+  const leans = [...given, ...dealt.filter(l => !given.some(g => g.name === l.name || (g.kind && g.kind === l.kind && l.kind !== 'body')) && (!isBattleLean(l) || nb++ < 1))];
   const star = kind === 'material' ? quality : unitTicketStar(leans), id = newId(s, 't');
   return { id, kind, star, level, leans, from, week: s.week, text: ticketLine(s, { id, kind, star, leans }) };
 }

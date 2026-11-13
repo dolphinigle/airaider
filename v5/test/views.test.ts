@@ -349,6 +349,7 @@ describe('week/views: an assign before it is pressed', () => {
     // the Library's slots are emptied first, so the assign has a free slot whatever the auto-played weeks left there
     for (const j of s.base.buildings.Library!.jobs) j.workers = [];
     const m0 = s.roster.mercs[0]!;
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== m0.id); // m0 holds no Job before the assign
     for (const j of [JOBS.Library![0]!, JOBS['Training Ground']![0]!]) if (j.skill && !canWork(m0, j)) m0.skills[j.skill as keyof typeof m0.skills] = { star: 3, level: 3, xp: 0 };
     const unit = m0.id, before = JSON.stringify(s);
     const gain = assignEffect(s, unit, 'Library', 0);

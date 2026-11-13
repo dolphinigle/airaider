@@ -96,7 +96,7 @@ describe('D-0428 S5: the auto-player with the pens', () => {
   });
 
   it('trains a captive toward a buyer\'s ask at the Training Pit (the buyer\'s skill)', () => {
-    const { s, caps } = pensBase([2, 3]);
+    const { s, caps } = pensBase([2, 3], 14); // D-0556 re-rolled the starters: on seed 11 the Trainer is the one hand home and goes to the Work Yard
     pit(s);
     buyer(s, { skill: 'Mining', level: 3, price: 999 });
     const r = playUntil(s, c => c.t === 'pitLesson');
