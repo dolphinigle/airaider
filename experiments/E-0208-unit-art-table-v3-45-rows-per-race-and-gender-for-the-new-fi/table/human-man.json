@@ -497,11 +497,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "whirling three-weighted leather bolas, more coiled on his belt",
+    "gear": "a set of three-weighted leather bolas, more coiled on his belt",
     "work": "animal-handling",
     "transform": "",
     "height_cm": 185,
-    "change": "new row for the Unorthodox style; audit: clothing_subtype renamed from a generic label to name the variant"
+    "change": "new row for the Unorthodox style; audit: clothing_subtype renamed from a generic label to name the variant; E-0213: the gear line says what is carried, not a pose"
   },
   {
     "key": "fire-magic",
