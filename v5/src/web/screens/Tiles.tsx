@@ -44,10 +44,11 @@ function Tile({ s, b, c, v, auto, onPick }: { s: GameState; b: BuildingState; c:
       {top && c.good && <span className="tl-chip" style={{ background: goodBg(c.good) }}><GoodIcon good={c.good} /></span>}
       {shade && c.state !== 'idle' && <span className="tl-pct">{pct(c.share)}</span>}
       <span className="tl-num">{c.index + 1}</span>
+      {c.gate && v.skill && <span className="tl-gate" {...tip([`Needs ${v.skill} ${c.gate}`])}>{v.skill} {c.gate}</span>}
       {c.state === 'idle' && <span className="tl-badge" aria-hidden="true">💤</span>}
       {(c.state === 'target' || (c.state === 'skip' && c.why === 'target')) && <span className="tl-badge ok" aria-hidden="true">✓</span>}
       {c.state === 'skip' && c.why === 'winter' && <span className="tl-badge" aria-hidden="true">❄️</span>}
-      {(c.needs?.length || c.why === 'locked') ? <span className="tl-badge" aria-hidden="true">⚠️</span> : null}
+      {(c.needs?.length || c.why === 'locked' || c.why === 'skill') ? <span className="tl-badge" aria-hidden="true">⚠️</span> : null}
       {(c.workers.length > 0 || ghost) && <span className="tl-faces">{c.workers.map(id => <Face key={id} s={s} id={id} />)}{ghost && <Face s={s} id={v.away[0]!} ghost />}</span>}
       {c.caption && <span className="tl-cap">{c.caption}</span>}
       {c.share > 0 && <span className="tl-gauge"><i style={{ width: pct(c.share) }} /></span>}
@@ -81,7 +82,7 @@ function Picker({ b, v, at, tile, onClose, send }: { b: BuildingState; v: TileVi
           return (
             <button key={g.good} type="button" className={`tl-pick${b.tiles[tile] === g.good ? ' on' : ''}`} onClick={() => paint(g.good)} data-testid="tile-pick">
               <span className="tl-pic" style={{ background: goodBg(g.good) }}><GoodIcon good={g.good} /></span>
-              <span className="tl-pname">{cap1(g.good)}</span>
+              <span className="tl-pname">{cap1(g.good)}{g.gateText && <small className={`tl-pgate${g.met ? '' : ' no'}`}>{g.met ? g.gateText : `Needs ${g.gateText} · best here ${v.best}`}</small>}</span>
               <Chip size="sm" icon={<GoodIcon good={g.good} />} n={`+${num(g.perTile)}`} tip={[cap1(g.good), `a full tile makes ${num(g.perTile)} a week`]} />
             </button>
           );

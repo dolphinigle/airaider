@@ -92,7 +92,8 @@ export type TileState = 'empty' | 'worked' | 'part' | 'target' | 'idle' | 'skip'
 export interface TileRow {
   good: string | null;
   state: TileState;        // worked: a full WP; part: the last tile part-worked (the work ran out, or an input: `needs`); target: stopped at its make-until target; idle: no hands left; skip: cannot work, its WP moves on (`why`)
-  why?: 'winter' | 'target' | 'input' | 'locked'; // skip: a food tile in a halt week, the good at its target, inputs short (`needs`), the good not made here now
+  why?: 'winter' | 'target' | 'input' | 'locked' | 'skill'; // skip: a food tile in a halt week, the good at its target, inputs short (`needs`), the good not made here now, D-0552: no present worker meets its gate
+  gate?: number;           // D-0552: the Job skill level its good needs here (absent: none)
   needs?: string[];        // skip 'input': the inputs short; part: the inputs that ran out on it
   share: number;
   units: number;
@@ -106,6 +107,7 @@ export interface TilePlan {
   used: number;            // the base WP the tiles took: the building's Base WP
   unused: number;          // raw − used: work no tile could take (no tile, or every tile left skipped)
   idle: number;            // tiles left with no hands
+  spare?: Record<string, number>; // D-0552: each worker's work left over (below every gate it could fill, or no tile)
   made: Record<string, number>;  // units made a good
   drawn: Record<string, number>; // inputs drawn
   auto: boolean;           // painted by the Auto planner this week

@@ -10,7 +10,7 @@
 import { P } from '../params';
 import { BUILDINGS, GOODS, JOBS, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph } from '../data';
 import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/names';
-import { autoNodeReady, boostMods } from '../base/tiles';
+import { autoNodeReady, boostMods, tileGate } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
@@ -330,7 +330,10 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       return { effect: e('place', 'housing', 1, 'places'), line: `+1 ${word} (${now} → ${now + 1})` };
     }
     case 'relic': return { effect: e('special', 'housing', 0, ''), line: `each ${name === 'Dormitory' ? 'room' : 'cell'} holds a relic` };
-    case 'yield': return { effect: e('opens', `good:${n.good}`, 0, ''), line: `also ${nm.verb ?? 'makes'} ${n.good}` };
+    case 'yield': { // D-0552: a gated good says so ("Needs Cooking 3")
+      const gate = tileGate(name, n.good!), sk = JOBS[name]?.find(j => j.kind === 'worker')?.skill;
+      return { effect: e('opens', `good:${n.good}`, 0, ''), line: `also ${nm.verb ?? 'makes'} ${n.good}${gate > 1 && sk ? ` · Needs ${sk} ${gate}` : ''}` };
+    }
     case 'toggle': case 'special': {
       if (n.item) {
         const item = needItems(n.item).find(i => i.node === n.id), pts = rs[0]!.amount;

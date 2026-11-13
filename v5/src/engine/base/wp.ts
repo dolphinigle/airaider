@@ -6,6 +6,8 @@ import { P } from '../params';
 import { PRESTIGE_RAISES } from '../data';
 import type { BuildingState, GameState, Merc, TilePlan, Wp, WpPart } from '../types';
 import { allUnits } from '../util';
+import { skillLevel } from '../roster';
+import type { SkillName } from '../data';
 import { loanedOut } from '../contracts/read';
 import { awayNow, taughtStudents } from './training';
 import { activeNodes, activeSlots, buildingModParts, jobsOf, nodeEffs, sumMods, tierWeight, workerMods, workerW } from './rules';
@@ -71,7 +73,7 @@ export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
   // D-0549: a production building's Base WP is the work its tiles take (the plan runs before the sum: min(the workers' work, the workable tiles))
   let plan: TilePlan | undefined;
   if (isProduction(name) && hasJob) {
-    const workers = st.present.map((m, i) => ({ id: m.id, power: st.powers[i]! })), scale = b.eff * outputMult(s, name), eff = E * scale, auto = autoOn(s, b);
+    const workers = planWorkers(st, name), scale = b.eff * outputMult(s, name), eff = E * scale, auto = autoOn(s, b);
     const boost = Object.fromEntries(Object.entries(boostMods(s, b)).map(([g, v]) => [g, v * scale]));
     plan = planTiles(s, b, { goods: auto ? autoPaint(s, b, { workers, eff, boost }).tiles : b.tiles, workers, eff, boost, auto }); // D-0549: Auto paints, then the same plan
   }
@@ -86,6 +88,12 @@ export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
   ];
   return { base, eff: E * b.eff, wp: base * E * b.eff, work: hasJob ? st.raw : 0, parts, ...(plan ? { tiles: plan } : {}) };
 }
+
+/** D-0552: the present workers as the tile plan reads them: their work and their Job skill's level (skillLevel: trained after caps, plus relic). */
+const planWorkers = (st: Staff, name: string): PlanWorker[] => {
+  const sk = jobsOf(name).find(j => j.kind === 'worker')?.skill;
+  return st.present.map((m, i) => ({ id: m.id, power: st.powers[i]!, ...(sk ? { skill: skillLevel(m, sk as SkillName) } : {}) }));
+};
 
 /** A built Prestige building's Base WP with nobody working (D-0500, D-0501): P.prestige.standingBase, times the tier steps run when the building raises Base WP. */
 function standingOf(s: GameState, b: BuildingState, act: Record<string, number>): number {
@@ -157,5 +165,5 @@ export function weekTiles(s: GameState, name: string, ctx: WpCtx = wpCtx(s, away
   const b = s.base.buildings[name];
   if (!b || !isProduction(name)) return { workers: [], eff: 0, boost: {}, plan: undefined };
   const st = staffOf(s, b, ctx), w = buildingWp(s, name, { ctx, staff: st }), scale = b.eff * outputMult(s, name);
-  return { workers: st.present.map((m, i) => ({ id: m.id, power: st.powers[i]! })), eff: w.eff * outputMult(s, name), boost: Object.fromEntries(Object.entries(boostMods(s, b)).map(([g, v]) => [g, v * scale])), plan: w.tiles };
+  return { workers: planWorkers(st, name), eff: w.eff * outputMult(s, name), boost: Object.fromEntries(Object.entries(boostMods(s, b)).map(([g, v]) => [g, v * scale])), plan: w.tiles };
 }

@@ -175,6 +175,9 @@ export const P = {
       start: 3,              // tiles a production building has when built
       gold: 20,              // the first bought tile's gold (gold only: no Prestige, no goods)
       growth: 1.25,          // each next tile costs this many times the last (compounding)
+      // D-0552 (the designer: "for these balance is less important than flavor, so dont necessitate it if it makes no sense lore wise"):
+      // the Job skill level a good's tiles need, by good (an unlisted good: none); placeholders for the balancer
+      minSkill: {} as Record<string, number>,
       autoGold: 150,         // D-0549 ("auto: this is unlockable via a PAID research option"): the one global Auto tiles research node, gold only (no Prestige, so a shortfall never turns it off); open once a production building reaches step 2
     },
     roomCopyStep: 0.25,      // balance.md: each further room or cell copy +25%

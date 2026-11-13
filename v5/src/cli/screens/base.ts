@@ -111,7 +111,7 @@ function tileLines(s: GameState, b: BuildingState, cs: Choice[]): string[] {
   if (!v) return [];
   const w = Math.max(5, ...v.cells.map(c => (c.good ?? '').length)), bar = (x: number): string => '█'.repeat(Math.round(x * 10)) + '░'.repeat(10 - Math.round(x * 10));
   const mode = b.auto && s.base.autoTiles ? 'Auto: lowest stock first until its target' : `Manual${s.base.autoTiles ? '' : '; Auto is a Research unlock'}`;
-  const out = [`  Tiles (${mode}): work ${r1(v.used)} of ${v.cells.length} tiles (the workers have ${r1(v.raw)})`];
+  const out = [`  Tiles (${mode}): work ${r1(v.used)} of ${v.cells.length} tiles (the workers have ${r1(v.raw)})${v.spare ? ` · unused ${v.spare}` : ''}`];
   for (const c of v.cells) out.push(`    ${String(c.index + 1).padStart(2)} ${(c.good ?? '(empty)').padEnd(w)} ${c.good ? bar(c.share) : '          '} ${c.status}${c.workers.length ? ` [${c.workers.map(id => unitName(s, id)).join(', ')}]` : ''}`);
   const tb = cs.find(c => c.cmd.t === 'buyTile');
   out.push(`    + tile ${v.cells.length + 1}: ${v.price} g, starts as ${v.next ?? 'empty'}${tb ? ` [${tb.id}]` : ' (short of gold)'}`);
@@ -119,7 +119,7 @@ function tileLines(s: GameState, b: BuildingState, cs: Choice[]): string[] {
   out.push('  Production this week:');
   for (const g of v.goods) {
     const ins = g.inputs.length ? ` · eats ${g.inputs.map(x => `${x.good} ${r1(x.have)}`).join(', ')}` : '';
-    out.push(`    ${g.good}: ${g.tiles} tile${g.tiles === 1 ? '' : 's'} (+${r1(g.perTile)} a full tile) · +${r1(g.units)} this week · stock ${r1(g.stock)}${g.target != null ? `/${g.target}` : ' (no target)'}${ins}`);
+    out.push(`    ${g.good}${g.gateText ? ` [${g.gateText}${g.met ? '' : `; best here ${v.best}`}]` : ''}: ${g.tiles} tile${g.tiles === 1 ? '' : 's'} (+${r1(g.perTile)} a full tile) · +${r1(g.units)} this week · stock ${r1(g.stock)}${g.target != null ? `/${g.target}` : ' (no target)'}${ins}`);
   }
   const ta = cs.find(c => c.cmd.t === 'tileMode');
   out.push(`  ${b.auto && s.base.autoTiles ? '' : `Paint: tile "${b.name}" <n|a-b|all> <good|none> · `}target "${b.name}" <good> <n|off> (mk<n> raises one by a step)${ta ? ` · tile auto "${b.name}" ${b.auto ? 'off' : 'on'} [${ta.id}]` : ''}`);

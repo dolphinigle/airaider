@@ -67,8 +67,13 @@ export const autoNodeReady = (s: GameState): boolean => !s.base.autoTiles && Obj
 /** Does the Auto planner paint this building's tiles this week (its switch on, the research bought)? */
 export const autoOn = (s: GameState, b: BuildingState): boolean => !!s.base.autoTiles && !!b.auto;
 
-/** One worker's work, in grid order (the faces on the tiles their work fills). */
-export interface PlanWorker { id: string; power: number }
+/** One worker's work and their Job skill's level (D-0552: skillLevel, trained after caps plus relic; absent: meets every gate). */
+export interface PlanWorker { id: string; power: number; skill?: number }
+
+/** D-0552 (accepted, the designer: "balance is less important than flavor"): the Job skill level a good's tiles need, by good (P.base.tile.minSkill; unlisted: no gate). */
+export const tileGate = (_building: string, good: string): number => P.base.tile.minSkill[good] ?? 1;
+/** Does a worker meet a gate? A gate of 1 is none (a common skill's worker without the entry still qualifies). */
+export const meetsGate = (w: PlanWorker, gate: number): boolean => gate <= 1 || (w.skill ?? Infinity) + EPS >= gate;
 
 export interface PlanInput {
   goods: (string | null)[]; // the painting this week
@@ -78,23 +83,28 @@ export interface PlanInput {
   auto?: boolean;
 }
 
+/** The workers in the greedy's order (D-0552): the lowest skill level first, then slot; each with its WP left. */
+const pool = (ws: PlanWorker[]): { w: PlanWorker; left: number }[] =>
+  ws.map((w, i) => ({ w, i, left: w.power })).sort((a, z) => (a.w.skill ?? Infinity) - (z.w.skill ?? Infinity) || a.i - z.i).map(({ w, left }) => ({ w, left }));
+
 /**
- * D-0549: the week's tile plan, against the stock as it stands (`s.stock`; the week calls it at the building's turn, after the
- * buildings before it in WORK_ORDER made and drew). Grid order: each tile takes up to 1 WP of what the workers have left, less
- * where its good reaches its target (state 'target', the rest moves on) or an input runs out ('part' with `needs`); a tile that
- * cannot start is skipped and costs nothing; with the work spent, the rest idle. Inputs are drawn one unit each a unit made,
- * from the first recipe whose inputs are all in stock.
+ * D-0549, D-0552: the week's tile plan, against the stock as it stands (`s.stock`; the week calls it at the building's turn, after
+ * the buildings before it in WORK_ORDER made and drew). Grid order is priority: a tile that cannot start (empty, its good not made
+ * now, winter, at its target, inputs short) is skipped and costs nothing; one whose gate no present worker meets is skipped ('skill');
+ * otherwise the qualified workers with work left fill it, the lowest skill level first, up to 1 WP, less where its good reaches its
+ * target ('target', the rest moves on) or an input runs out ('part' with `needs`); with their work spent it idles. Work below every
+ * gate is left unused. Inputs are drawn one unit each a unit made, from the first recipe whose inputs are all in stock.
  */
 export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePlan {
   const unlocked = new Set(unlockedGoods(s, b)), targets = b.targets ?? {}, stock: Record<string, number> = { ...s.stock };
-  const raw = x.workers.reduce((a, w) => a + w.power, 0), spans: [number, number, string][] = [];
-  let c = 0;
-  for (const w of x.workers) { spans.push([c, c + w.power, w.id]); c += w.power; }
-  let rem = raw, pos = 0, idle = 0;
+  const raw = x.workers.reduce((a, w) => a + w.power, 0), ws = pool(x.workers);
+  let idle = 0;
   const made: Record<string, number> = {}, drawn: Record<string, number> = {};
   const rows = x.goods.map((g): TileRow => {
     const r: TileRow = { good: g, state: 'empty', share: 0, units: 0, recipe: [], workers: [] };
     if (!g) return r;
+    const gate = tileGate(b.name, g);
+    if (gate > 1) r.gate = gate;
     const skip = (why: NonNullable<TileRow['why']>, needs?: string[]): TileRow => ({ ...r, state: 'skip', why, ...(needs ? { needs } : {}) });
     if (!unlocked.has(g)) return skip('locked');
     if (haltsGood(s, b.name, g)) return skip('winter');
@@ -102,6 +112,9 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
     if (tgt != null && have >= tgt - EPS) return skip('target');
     const recipes = recipesAt(b.name, g), recipe = recipes.length ? recipes.find(rc => rc.every(i => (stock[i] ?? 0) > EPS)) : [];
     if (!recipe) return skip('input', recipes.map(rc => rc.filter(i => (stock[i] ?? 0) <= EPS)).sort((p, q) => p.length - q.length)[0] ?? []);
+    const able = ws.filter(o => meetsGate(o.w, gate));
+    if (!able.length) return skip('skill');
+    const rem = able.reduce((a, o) => a + o.left, 0);
     if (rem <= EPS) { idle++; return { ...r, state: 'idle' }; }
     const pf = tileYield(g, x.eff, x.boost?.[g]), cap = Math.min(1, rem);
     const room = tgt == null ? Infinity : (tgt - have) / pf;
@@ -109,37 +122,46 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
     const fill = Math.max(0, Math.min(cap, room, roomIn)), units = fill * pf;
     const state: TileRow['state'] = fill >= 1 - EPS ? 'worked' : room <= fill + EPS && room < cap - EPS ? 'target' : 'part';
     const needs = state === 'part' && roomIn <= fill + EPS && roomIn < cap - EPS ? recipe.filter(i => (stock[i] ?? 0) / pf <= fill + EPS) : undefined;
-    const s0 = pos, s1 = pos + fill;
-    pos = s1; rem -= fill;
+    const workers: string[] = [];
+    let need = fill;
+    for (const o of able) { // the lowest-qualified first (gates nest, so this keeps the most work for the gated tiles after)
+      if (need <= 1e-6) break;
+      const take = Math.min(o.left, need);
+      if (take <= 1e-6) continue;
+      o.left -= take; need -= take; workers.push(o.w.id);
+    }
     stock[g] = have + units;
     made[g] = (made[g] ?? 0) + units;
     for (const i of recipe) { stock[i] = (stock[i] ?? 0) - units; drawn[i] = (drawn[i] ?? 0) + units; }
-    const workers = spans.filter(([a, z]) => Math.min(s1, z) - Math.max(s0, a) > 1e-6).map(([, , id]) => id);
     return { ...r, state, share: fill, units, recipe, workers, ...(needs?.length ? { needs } : {}) };
   });
-  return { tiles: rows, raw, used: raw - rem, unused: Math.max(0, rem), idle, made, drawn, auto: !!x.auto };
+  const left = ws.reduce((a, o) => a + o.left, 0);
+  return { tiles: rows, raw, used: raw - left, unused: Math.max(0, left), idle, made, drawn, spare: Object.fromEntries(ws.filter(o => o.left > 1e-6).map(o => [o.w.id, o.left])), auto: !!x.auto };
 }
 
 /**
  * D-0549's Auto planner, today's rule kept (D-0300, D-0324): lowest stock first among the goods below their make-until target
  * (no target: always below), as a tile at a time. Grid order: each tile the workers' work reaches is painted with the good lowest
- * in stock (counting what the tiles before it make) that can work now (not halted, inputs in stock), and its work is spent as
- * planTiles would; a tile past the work, or with no good that can work, keeps its paint. `goods`: the goods it may pick (the
- * building's unlocked goods by default; the auto-player passes the ones it wants). `reach`: the tiles the work reaches.
+ * in stock (counting what the tiles before it make) that can work now (not halted, inputs in stock, D-0552: a qualified worker with
+ * work left), and its work is spent as planTiles would; a tile past the work, or with no good that can work, keeps its paint.
+ * `goods`: the goods it may pick (the building's unlocked goods by default; the auto-player passes the ones it wants). `reach`: the
+ * tiles the work reaches.
  */
 export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'goods'> & { goods?: string[] }): { tiles: (string | null)[]; reach: number } {
-  const unlocked = unlockedGoods(s, b), pool = (x.goods ?? unlocked).filter(g => unlocked.includes(g) && !haltsGood(s, b.name, g));
-  const targets = b.targets ?? {}, stock: Record<string, number> = { ...s.stock };
-  let rem = x.workers.reduce((a, w) => a + w.power, 0), reach = 0;
+  const unlocked = unlockedGoods(s, b), goods = (x.goods ?? unlocked).filter(g => unlocked.includes(g) && !haltsGood(s, b.name, g));
+  const targets = b.targets ?? {}, stock: Record<string, number> = { ...s.stock }, ws = pool(x.workers);
+  let reach = 0;
+  const leftFor = (g: string): number => ws.filter(o => meetsGate(o.w, tileGate(b.name, g))).reduce((a, o) => a + o.left, 0);
   const tiles = b.tiles.map(cur => {
-    if (rem <= EPS) return cur;
-    const ok = pool.filter(g => (targets[g] == null || (stock[g] ?? 0) < targets[g]! - EPS) && (!recipesAt(b.name, g).length || recipesAt(b.name, g).some(rc => rc.every(i => (stock[i] ?? 0) > EPS))));
+    if (ws.every(o => o.left <= EPS)) return cur;
+    const ok = goods.filter(g => (targets[g] == null || (stock[g] ?? 0) < targets[g]! - EPS) && (!recipesAt(b.name, g).length || recipesAt(b.name, g).some(rc => rc.every(i => (stock[i] ?? 0) > EPS))) && leftFor(g) > EPS);
     const g = ok.sort((p, q) => (stock[p] ?? 0) - (stock[q] ?? 0))[0];
     if (!g) return cur;
     reach++;
     const pf = tileYield(g, x.eff, x.boost?.[g]), tgt = targets[g], recipe = recipesAt(b.name, g).find(rc => rc.every(i => (stock[i] ?? 0) > EPS)) ?? [];
-    const fill = Math.max(0, Math.min(1, rem, tgt == null ? Infinity : (tgt - (stock[g] ?? 0)) / pf, ...recipe.map(i => (stock[i] ?? 0) / pf)));
-    rem -= fill;
+    const fill = Math.max(0, Math.min(1, leftFor(g), tgt == null ? Infinity : (tgt - (stock[g] ?? 0)) / pf, ...recipe.map(i => (stock[i] ?? 0) / pf)));
+    let need = fill;
+    for (const o of ws) if (need > 1e-9 && meetsGate(o.w, tileGate(b.name, g))) { const take = Math.min(o.left, need); o.left -= take; need -= take; }
     stock[g] = (stock[g] ?? 0) + fill * pf;
     for (const i of recipe) stock[i] = (stock[i] ?? 0) - fill * pf;
     return g;

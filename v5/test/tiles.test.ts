@@ -185,3 +185,39 @@ describe('D-0549: Auto tiles, a paid Research node', () => {
     expect(s.base.made['Work Yard']!.water).toBeGreaterThan(0);
   });
 });
+
+describe('D-0552: skill gates and the greedy assignment', () => {
+  const gated = <T,>(m: Record<string, number>, f: () => T): T => { const old = P.base.tile.minSkill; P.base.tile.minSkill = m; try { return f(); } finally { P.base.tile.minSkill = old; } };
+  it('fills a gated tile with the qualified workers only, lowest skill first; work below every gate stays unused', () => {
+    gated({ juice: 3 }, () => {
+      const s = game({ fruit: 50 }), b = s.base.buildings.Kitchen!;
+      b.tiles = ['juice', 'gruel', 'juice'];
+      s.stock.grain = 50; s.stock.water = 50;
+      // w1 skill 2 (below the gate) 1.5 WP, w2 skill 4 1.0 WP, w3 skill 3 0.8 WP
+      const p = planTiles(s, b, { goods: b.tiles, workers: [{ id: 'w1', power: 1.5, skill: 2 }, { id: 'w2', power: 1, skill: 4 }, { id: 'w3', power: 0.8, skill: 3 }], eff: 1 });
+      expect(p.tiles[0]).toMatchObject({ state: 'worked', gate: 3, workers: ['w3', 'w2'] }); // the lowest qualified first
+      expect(p.tiles[1]).toMatchObject({ state: 'worked', workers: ['w1'] }); // gruel: no gate, w1 takes it
+      expect(p.tiles[2]!.share).toBeCloseTo(0.8); // w2's 0.8 left; w1's 0.5 cannot go here
+      expect(p.unused).toBeCloseTo(0.5);
+      expect(p.spare).toEqual({ w1: expect.closeTo(0.5, 9) });
+    });
+  });
+  it('skips a tile whose gate no present worker meets (why skill), and Auto offers a gated good only to a qualified worker', () => {
+    gated({ juice: 3 }, () => {
+      const s = game({ fruit: 50, gruel: 0, juice: 0 }), b = s.base.buildings.Kitchen!;
+      s.stock.grain = 50; s.stock.water = 50;
+      b.tiles = ['juice', 'gruel'];
+      const p = planTiles(s, b, { goods: b.tiles, workers: [{ id: 'w1', power: 2, skill: 2 }], eff: 1 });
+      expect(p.tiles[0]).toMatchObject({ state: 'skip', why: 'skill', gate: 3 });
+      expect(p.tiles[1]!.state).toBe('worked');
+      expect(autoPaint(s, b, { workers: [{ id: 'w1', power: 2, skill: 2 }], eff: 1, goods: ['juice', 'gruel'] }).tiles).toEqual(['gruel', 'gruel']);
+    });
+  });
+  it('with no gates (an empty map) every worker fills every tile in slot order, as D-0549 pooled it', () => {
+    const s = game(), b = s.base.buildings['Work Yard']!;
+    b.tiles = ['wood', 'wood', 'wood'];
+    const p = planTiles(s, b, { goods: b.tiles, workers: [{ id: 'a', power: 1.5, skill: 5 }, { id: 'b', power: 1, skill: 1 }], eff: 1 });
+    expect(p.used).toBeCloseTo(2.5);
+    expect(p.tiles.map(r => r.gate)).toEqual([undefined, undefined, undefined]);
+  });
+});
