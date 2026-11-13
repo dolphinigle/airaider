@@ -548,4 +548,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0566](D-0566-unit-art-pose-notes-serious-is-held-and-varies-per-merc-leis.md) | Unit art pose notes: serious is held and varies per merc, leisure alternates with idle, rest varies (eating, dozing); amends D-0565 | accepted | designer | 2026-11-13 |
 | [D-0567](D-0567-unit-art-leisure-is-held-too-not-alternated-with-idle-amends.md) | Unit art: leisure is held too, not alternated with idle; amends D-0566 | accepted | designer | 2026-11-13 |
 | [D-0568](D-0568-unit-art-work-rest-and-other-one-tile-poses-fit-one-cell-com.md) | Unit art: work, rest and other one-tile poses fit one cell (compact, not stretched flat); amends D-0566 | accepted | designer | 2026-11-13 |
+| [D-0569](D-0569-unit-art-recipe-the-refined-base-template-prompt-final-mjs-w.md) | Unit art recipe: the refined base template (prompt-final.mjs) with the accepted splash wording, per-character slots and the pose-writer rules; amends D-0565 | accepted | designer | 2026-11-13 |
 <!-- index:end -->

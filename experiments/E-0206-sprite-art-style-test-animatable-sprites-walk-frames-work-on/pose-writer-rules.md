@@ -10,8 +10,8 @@ The template already says the layout, the style, the scale, the walk, the wind-u
 - **The merc is alone.** A pose shows the merc, what they hold and their own effects. Trades with a second person (a patient, a customer) get a solo moment of the same trade: rolling a bandage, counting coins.
 - **Faces right.** Sprites face the enemy side on the right; a blow comes from the right.
 - **Name the weapon's place in every pose that has it**, so it stays in the picture and stays the same from frame to frame.
-- **Long weapons run up and down.** A box is taller than wide, so a greatsword, spear, staff or bow is held upright or steeply angled: planted beside the feet, leaned back on the shoulder with the tip up, hugged against the chest. It goes level only in the attack.
-  - Measured: "the greatsword resting on his shoulder" drew it level and across the box line; "leaned back on his shoulder with the blade pointing up" drew it inside.
+- **Every narrow-box pose fits its one cell, weapon included (the designer: "they should pose it so the pose can fit in one cell. holding a blade horizontally over his shoulder does not fit").** A box is taller than wide, so a greatsword, spear, staff or bow stands upright close to the body: planted point-down beside the feet, held upright at the side, held upright in front to block, or slung on the back. It goes level or over the shoulder only in the attack, which has the wide box.
+  - Measured: "resting on his shoulder" and "leaned back on his shoulder with the blade pointing up" both drew the blade across the shoulder and cut off by the box line; the designer called it "very very off looking".
 - **Clothes are whole, clean and well kept** in every pose but hurt.
 
 ## The art rules

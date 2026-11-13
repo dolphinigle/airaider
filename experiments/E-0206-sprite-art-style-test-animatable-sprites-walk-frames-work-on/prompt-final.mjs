@@ -70,22 +70,25 @@ const colorText = cs => cs.map(c => Array.isArray(c) ? c[0] : c).join(', ').repl
 const who = sp => `${sp.tone === 'fearsome' ? 'a fearsome' : 'an attractive'} ${sp.name.toLowerCase()}${sp.furry === true && ANTHRO[sp.race] ? `, an ${ANTHRO[sp.race]} ${sp.gender},` : ''} with ${sp.body}`;
 const persona = sp => `${sp.persona ? (PERSONA_TEXT[sp.persona.toLowerCase()] ?? sp.persona.toLowerCase()) + ' archetype, ' : ''}`;
 // Call 1 draws the character from this text alone, so it gets everything.
-const subjectFull = sp => `${who(sp)}; ${sp.face}; personality: ${persona(sp)}${sp.personality}; ${sp.details}; wearing ${sp.clothes}, ${NEAT}; carrying ${sp.gear}; color scheme: ${colorText(sp.colors)}`;
+// The designer, 2026-11-13, on the Fable pass's splash: "for splash art, going out of border is fine. the before one is better than the new one."
+// So call 1 is the accepted round-9 draw-c text again (the expression in the Subject, no NEAT, the r9 framing), minus only its "fit inside the
+// panel with room to spare" clause.
+const subjectFull = sp => `${who(sp)}; ${sp.face}; ${sp.expression}; personality: ${persona(sp)}${sp.personality}; ${sp.details}; wearing ${sp.clothes}; carrying ${sp.gear}; color scheme: ${colorText(sp.colors)}`;
 // Call 2 sees the character in the reference image, so it gets less: the build, the face line (without it the hair drifted long), the traits,
 // the outfit and the gear (what the poses and the hurt tears name). The splash expression stays out: each box has its own.
 const subjectShort = sp => `${who(sp)}; ${sp.face}; ${persona(sp)}${sp.personality.split(';')[0]}; wearing ${sp.clothes}; carrying ${sp.gear}`;
 
 // ───────────────────────────── CALL 1: splash and four faces ─────────────────────────────
 // FIXED: the 768 + 256 layout (D-0565).
-const SPLASH_LAYOUT = 'Layout: the image is divided edge to edge into five parts, each outlined with a thin solid cyan (#00FFFF) line, plain magenta inside: on the left the splash panel, three quarters of the image wide (768 pixels) and its full height; on the right a column a quarter of the image wide (256 pixels) holding four equal square boxes (256 by 256 pixels) stacked top to bottom.';
+const SPLASH_LAYOUT = 'Layout: the image is divided edge to edge into five parts, each outlined with a thin solid cyan (#00FFFF) line, plain magenta inside: on the left the splash panel, three quarters of the image wide (768 pixels) and its full height; on the right a column a quarter of the image wide (256 pixels) holding four equal square boxes (256 by 256 pixels) stacked top to bottom. Nothing touches or crosses a cyan line.';
 // FIXED: splash framing (E-0041's line; the size now counts what they hold). A low pose is drawn smaller so the game's height scaling
 // holds (E-0041 run 19).
 const LOW = { kneeling: 'about two thirds', crouching: 'about two thirds', sitting: 'a little over half' };
-const splashSize = posture => LOW[posture] ? `drawn at a scale where, standing upright, a tall character would fill the panel's full height, so ${posture} here the figure fills only ${LOW[posture]} of that height` : 'large, the body and what they hold together filling it';
-const splashFrame = sp => `the whole body from head to feet inside the panel, ${splashSize(sp.posture)}, seen from a full-body distance with the camera near chest height and a clear band of empty background on every side, the face fully visible and turned toward the viewer`;
+const splashSize = posture => LOW[posture] ? `drawn at a scale where, standing upright, a tall character would fill the panel's full height, so ${posture} here the figure fills only ${LOW[posture]} of that height` : 'large and filling it';
+const splashFrame = sp => `the whole body from head to feet inside the panel, ${splashSize(sp.posture)}, seen from a full-body distance with the camera near chest height and a clear band of empty background above the head and below the feet, the face fully visible and turned toward the viewer, the splash showing only the character, what they hold and their effects on the plain background`;
 // FIXED: the portrait framing (D-0565: chest up, three-quarter view, one angle).
 const snout = sp => sp.furry === true ? ', so the muzzle shows its length in profile' : sp.furry === 'scales' ? ', so the snout shows its length in profile' : '';
-const portraits = sp => `in each square box the same character from the chest up, the head large, in three-quarter view: the head turned about 30 degrees to the right${snout(sp)}, the eyes looking at the viewer; every portrait at the same angle, with the same face, hair, ${sp.furry === true ? 'fur, ' : sp.furry === 'scales' ? 'scales, ' : ''}outfit and colors as the splash, drawn in the same style and rendering`;
+const portraits = sp => `in each square box the same character from the chest up, the head large, in three-quarter view: the head turned about 30 degrees to the right${snout(sp)}, the eyes looking at the viewer; every portrait at the same angle. The same face, hair, ${sp.furry === true ? 'fur, ' : sp.furry === 'scales' ? 'scales, ' : ''}outfit and colors as the splash, drawn in the same style and rendering as the splash. The Subject's expression belongs to the splash; each portrait shows only its own expression`;
 const SPLASH_BG = 'Background: plain flat solid magenta (#FF00FF) inside the splash panel and every portrait box; the image holds only the panel, the boxes, the character, what they hold and their effects.';
 
 export function splashFacesPrompt(sp) {
@@ -95,8 +98,9 @@ export function splashFacesPrompt(sp) {
     `Subject: ${subjectFull(sp)}. ${ADULT}`,                                                                    // SLOT
     ...(sp.furry === 'scales' ? [SCALES] : []),
     SPLASH_LAYOUT,
-    `Splash: ${splashFrame(sp)}; ${sp.poses.splash}; ${sp.expression}.`,                              // FIXED frame; SLOT pose, expression
-    `Portraits: ${portraits(sp)}. Top to bottom: neutral: ${f.neutral}; happy and confident: ${f.happy}; serious and angry: ${f.serious}; shocked and flustered, comically: ${f.shocked}.`, // FIXED frame; SLOT looks
+    `Splash: ${splashFrame(sp)}; ${sp.poses.splash}.`,                                                // FIXED frame; SLOT pose
+    `Portraits: ${portraits(sp)}. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`, // FIXED frame; SLOT looks
+    'In the splash the clothes are whole and undamaged.',                                              // FIXED art rule (r9 c wording)
     STYLE,
     RENDER,
     SPLASH_BG,

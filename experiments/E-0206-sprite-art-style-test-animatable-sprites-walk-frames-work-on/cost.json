@@ -5909,5 +5909,225 @@
     "ms": 28425,
     "ok": true,
     "ref": "final-splashfaces-wolf-g.png"
+  },
+  {
+    "at": "2026-11-13T14:49:34.896Z",
+    "tag": "final-splashfaces-wolf-s1",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 799,
+    "imgIn": 0,
+    "usage": {
+      "input_tokens": 799,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 799
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "image_tokens": 439,
+        "text_tokens": 0
+      },
+      "total_tokens": 1238
+    },
+    "out": 439,
+    "cost": 0.01716,
+    "ms": 24431,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T14:49:35.363Z",
+    "tag": "final-splashfaces-alch-s1",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 786,
+    "imgIn": 0,
+    "usage": {
+      "input_tokens": 786,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 786
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "image_tokens": 439,
+        "text_tokens": 0
+      },
+      "total_tokens": 1225
+    },
+    "out": 439,
+    "cost": 0.0171,
+    "ms": 24954,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T14:49:36.303Z",
+    "tag": "final-splashfaces-wolf-s2",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 799,
+    "imgIn": 0,
+    "usage": {
+      "input_tokens": 799,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 799
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "image_tokens": 439,
+        "text_tokens": 0
+      },
+      "total_tokens": 1238
+    },
+    "out": 439,
+    "cost": 0.01716,
+    "ms": 25868,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T14:49:36.898Z",
+    "tag": "final-splashfaces-alch-s2",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 786,
+    "imgIn": 0,
+    "usage": {
+      "input_tokens": 786,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 786
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "image_tokens": 439,
+        "text_tokens": 0
+      },
+      "total_tokens": 1225
+    },
+    "out": 439,
+    "cost": 0.0171,
+    "ms": 26481,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T14:50:04.387Z",
+    "tag": "final-sprites-alch-s1",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2349,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2349,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1325
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2727
+    },
+    "out": 378,
+    "cost": 0.02616,
+    "ms": 27441,
+    "ok": true,
+    "ref": "final-splashfaces-alch-s1.png"
+  },
+  {
+    "at": "2026-11-13T14:50:04.660Z",
+    "tag": "final-sprites-wolf-s1",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2419,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2419,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1395
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2797
+    },
+    "out": 378,
+    "cost": 0.02651,
+    "ms": 27715,
+    "ok": true,
+    "ref": "final-splashfaces-wolf-s1.png"
+  },
+  {
+    "at": "2026-11-13T14:51:06.457Z",
+    "tag": "final-sprites-alch-s1b",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2349,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2349,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1325
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2727
+    },
+    "out": 378,
+    "cost": 0.02616,
+    "ms": 25901,
+    "ok": true,
+    "ref": "final-splashfaces-alch-s1.png"
+  },
+  {
+    "at": "2026-11-13T14:51:10.064Z",
+    "tag": "final-sprites-wolf-s1b",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1280x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 2428,
+    "imgIn": 1024,
+    "usage": {
+      "input_tokens": 2428,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 1404
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 2806
+    },
+    "out": 378,
+    "cost": 0.02655,
+    "ms": 29519,
+    "ok": true,
+    "ref": "final-splashfaces-wolf-s1.png"
   }
 ]

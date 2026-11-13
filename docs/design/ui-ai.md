@@ -129,7 +129,9 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
 - **Unit art is a fixed set** (D-0327, superseding D-0316): one sheet per race × gender × top skill (372) plus 12 foe sheets, made once from E-0041's reviewed specs and shipped. A merc or captive shows the sheet of its race, gender and highest-star skill, in every AI mode; a game never generates unit images.
 - **A cutter** keys the magenta (each sheet's own shade), gives each part to the splash or its cell, and moves every pose onto one ground line and centre line so the UI scales and swaps them together (D-0319).
 
-### Characters: the FINAL design (D-0565, accepted 2026-11-13; the prompt wording may still improve; the set is not yet regenerated)
+### Characters: the FINAL design (D-0565, accepted 2026-11-13; recipe D-0569; the set is not yet regenerated)
+
+- **The recipe is a base template** (D-0569, E-0206 `prompt-final.mjs`): fixed parts (layout, style, frame and art rules) plus per-character slots (who they are, the splash pose and expression, idle, attack, hurt, victory, serious, leisure, rest A/B, work A/B, optional faces). The slots come from reviewed specs for the fixed set, and from an AI spec writer when the online game makes art on the fly. Call 1 keeps the accepted splash wording, and a splash may run past its border. The pose-writer rules (`pose-writer-rules.md`) say every narrow-box pose fits its cell, weapon included: a long weapon stands upright close to the body, and goes level only in the wide attack.
 
 - **Two calls a merc, about $0.044, model `gpt-image-2.5-sunburst`, both at `medium`:**
   - **Splash and faces:** one 1024x1024 image (`images/generations`). The splash is in a 768x1024 panel on the left. Four 256x256 face portraits are stacked on the right, chest up, three-quarter view (the head turned about 30 degrees right). The faces are neutral (the base card), happy/confident with a confident grin (quest success, level-ups), serious/angry (facing a boss, losing Morale) and shocked/flustered (a failed skill check, a botched job). Talking shows a face, not a sprite.

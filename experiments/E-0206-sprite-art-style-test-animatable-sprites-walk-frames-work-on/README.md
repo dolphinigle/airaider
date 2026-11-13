@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Which sprite style, drawn by gpt-image-2 from a merc's kept splash, gives animatable frames (3-frame walk, 2-frame work, attack wind-up and strike) that read at fight and tile size?
 verdict: FINAL design (D-0565): gpt-image-2.5 Sunburst at medium, a 1024x1024 splash + four three-quarter faces, then a 1280x1024 5x3 mini-anime sheet (idle, idle, leisure, rest, rest / serious, hurt, victory, work, work / walk, walk, wind-up, wide attack) with that image supplied, $0.044 a merc; walk/attack on the bottom row keeps the rows even; the prompt wording may still improve
-decisions: [D-0563, D-0564, D-0565, D-0566, D-0567, D-0568]             # decisions it led to or proposed, e.g. [D-0005]
+decisions: [D-0563, D-0564, D-0565, D-0566, D-0567, D-0568, D-0569]             # decisions it led to or proposed, e.g. [D-0005]
 commit: 934089c9
 ---
 
@@ -258,6 +258,7 @@ The designer: "go ahead and let fable refine the prompt as best as it can", with
 - **For the designer's eye:** women's sprites are about 3 heads tall with cute faces (the elf most), as on the accepted alchemist sheets; one alchemist hurt frame of 35 lost its skirt (`raw/final-sprites-alch-z1.png`); the wolf's new splashes show nipples on his furry chest.
 - **Context-free reader (Opus, the four rendered prompts only):** it parsed both layouts and all 14 boxes correctly. Its main points: the splash Style and Rendering lines read as flat cel and painterly at once (kept: the designer's "keep the SPLASH artstyle"); the walk's "left leg in front" then "near knee lifted" (kept: the measured walk wording); slot text clashing with itself in the alchemist's spec (goggles over the eyes with a "narrow-eyed stare", juggling three vials against one small object, a "bandeau strap"); "chuunibyou" as a persona word may pull the face younger; the alchemist's leaping and jumping poses in a short skirt risk an upskirt read.
 - **Page:** build12.py + page12.html.
+- **Designer review and the recipe (D-0569):** "for splash art, going out of border is fine. the before one is better than the new one." So call 1 went back to round 9 draw c's wording, minus only its "fit inside the panel with room to spare" clause. Two draws each (`final-splashfaces-<c>-s1/s2`) are large and lively like the accepted ones; the wolf's sword runs past the border. Then "the sprite sheet for the wolf has very very off looking blade ... holding a blade horizontally over his shoulder does not fit". So the pose-writer rules now say every narrow-box pose fits its cell, weapon included, and the wolf's idle and hurt hold the sword upright. On `final-sprites-wolf-s1b` the idle, hurt and walk (sword on the back) all fit; the wind-up still swings overhead past the line. The alchemist's s1 missed rows by 25 px; the re-roll s1b came out 343/342/339. 8 calls, $0.18. The designer: "anyways in general looks good! save and record first." Samples: `samples/recipe-*` with their prompts.
 
 ## Verdict
 

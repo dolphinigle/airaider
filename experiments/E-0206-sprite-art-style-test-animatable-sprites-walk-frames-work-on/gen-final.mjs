@@ -10,7 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
-const CAP = 100, MODEL = 'gpt-image-2.5-sunburst', q = 'medium';
+const CAP = +process.env.CAP || 100, MODEL = 'gpt-image-2.5-sunburst', q = 'medium';
 const env = fs.readFileSync(path.resolve(here, '../../.env'), 'utf8');
 const KEY = process.env.OPENAI_API_KEY || env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim();
 const SPECS = { ...JSON.parse(fs.readFileSync(path.join(here, 'specs-final.json'), 'utf8')), ...(fs.existsSync(path.join(here, 'specs-final-extra.json')) ? JSON.parse(fs.readFileSync(path.join(here, 'specs-final-extra.json'), 'utf8')) : {}) };
