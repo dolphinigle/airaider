@@ -104,6 +104,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
  */
 function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Record<string, number>; plain: Record<string, number>; more: Record<string, number>; starved: Record<string, string[]> } {
   const made: Record<string, number> = {}, starved: Record<string, string[]> = {}, bound = new Set<string>();
+  if (plan.auto) b.tiles = plan.tiles.map(r => r.good); // the Auto planner's paint stays on the tiles (Manual picks up from it)
   for (const r of plan.tiles) {
     if (!r.good) continue;
     if (r.state === 'skip' && r.why === 'input' && !starved[r.good]) starved[r.good] = r.needs ?? [];

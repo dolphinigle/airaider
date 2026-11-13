@@ -16,11 +16,11 @@ import {
   activeNodes, activeSlots, activeTier, applyEff, askText, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
   slotAsk, slotOpen, slotScore, slotWants, workerMods, workerW,
 } from './rules';
-import { NEED_OF, RELIC_NODE, baseSlots, boostCost, boostFactor, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
+import { AUTO_NODE, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostFactor, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, hasAccess, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, unlockedGoods } from './week';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
-import { lastGood, startTiles, tilePrice } from './tiles';
+import { autoNodeReady, autoOn, lastGood, startTiles, tilePrice } from './tiles';
 
 // ------------------------------------------------------------ reads the screens share
 
@@ -283,6 +283,8 @@ function researchChoices(s: GameState): Choice[] {
   researchOpen(s).forEach(r => { // ids stable across research: the node's place in the tree (E-0039 playtest r3)
     if (r.ready && r.cost <= free) out.push({ id: researchId(r.id), label: `Research ${r.id} (${r.section}, ◆${r.cost}; then build ${costText(buildCost(r.id))}${jobHint(r.id)})`, group: 'research', cmd: { t: 'research', building: r.id }, preview: { prestige: r.cost, freeAfter: free - r.cost } });
   });
+  const ac = autoNodeCost(); // D-0549: the paid Auto tiles research (gold only)
+  if (autoNodeReady(s) && !shortOf(s, ac).length) out.push({ id: 'rsauto', label: `Research ${AUTO_NODE}: a Manual/Auto switch on every production building (${costText(ac)}; Auto makes the lowest stock first until its target)`, group: 'research', cmd: { t: 'research', building: AUTO_NODE }, preview: { ...ac } });
   const rc = relicNodeCost();
   if (relicNodeReady(s) && !shortOf(s, rc).length) out.push({ id: 'rsrelic', label: `Research ${RELIC_NODE}: a relic slot in every building (${costText(rc)})`, group: 'research', cmd: { t: 'research', building: RELIC_NODE }, preview: { ...rc } });
   return out;
@@ -401,6 +403,7 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
   });
   if (isProduction(b.name)) {
     // D-0549: the dashed "+ Tile" plot buys a tile in place (gold only); painting is the free `paint` command (any tile, any good)
+    if (s.base.autoTiles) out.push({ id: 'ta', label: `Switch ${b.name}'s tiles to ${b.auto ? 'Manual' : 'Auto (lowest stock first until its target)'}`, group: 'production', cmd: { t: 'tileMode', building: b.name, auto: !b.auto } });
     const price = tilePrice(b);
     if (price <= s.gold) out.push({ id: 'tb', label: `Buy tile ${b.tiles.length + 1} at ${b.name} (${price} g; it starts as ${lastGood(b) ?? 'empty'})`, group: 'production', cmd: { t: 'buyTile', building: b.name }, preview: { gold: price, prestige: 0 } });
     // D-0324: make-until targets: raise a good's by a step (mk<n>), clear one (mk<n>x); any number: the free `makeUntil` command
@@ -622,6 +625,15 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
     }
     case 'research': {
       if (!libraryOpen(s)) return err(ev, 'Research opens once the Library is built.'); // D-0300, D-0307
+      if (cmd.building === AUTO_NODE) { // D-0549: gold only, no Prestige entry (never dims, no Disable)
+        const c = autoNodeCost();
+        if (!autoNodeReady(s) || shortOf(s, c).length) return err(ev, `${AUTO_NODE}: not available.`);
+        pay(s, c);
+        s.base.autoTiles = true;
+        tally(s, 'upgrade');
+        ev.push({ t: 'researched', building: '', node: AUTO_NODE, text: `Researched ${AUTO_NODE} (${costText(c)}): each production building has a Manual/Auto switch.` });
+        return;
+      }
       if (cmd.building === RELIC_NODE) {
         const c = relicNodeCost();
         if (!relicNodeReady(s) || shortOf(s, c).length) return err(ev, `${RELIC_NODE}: not available.`);
@@ -732,10 +744,17 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       const b = s.base.buildings[cmd.building];
       if (!b || !isProduction(b.name)) return err(ev, `${cmd.building} has no tiles.`);
       if (s.phase !== 'plan') return err(ev, 'Tiles are painted in the plan phase.');
+      if (autoOn(s, b)) return err(ev, `${b.name} is on Auto: switch it to Manual to paint.`);
       if (!Number.isInteger(cmd.tile) || cmd.tile < 0 || cmd.tile >= b.tiles.length) return err(ev, `${b.name} has tiles 1 to ${b.tiles.length}.`);
       if (cmd.good != null && !unlockedGoods(s, b).includes(cmd.good)) return err(ev, `${b.name} can't make ${cmd.good} now.`);
       b.tiles = b.tiles.map((g, i) => (i === cmd.tile ? cmd.good : g));
       return info(ev, `${b.name}: tile ${cmd.tile + 1} ${cmd.good ?? 'empty'}.`);
+    }
+    case 'tileMode': { // D-0549: listed once the Auto tiles research is bought
+      const b = s.base.buildings[cmd.building];
+      if (!b || !isProduction(b.name) || !s.base.autoTiles) return err(ev, `${cmd.building} has no Auto switch.`);
+      b.auto = cmd.auto;
+      return info(ev, `${b.name}: tiles on ${cmd.auto ? 'Auto (lowest stock first until its target)' : 'Manual'}.`);
     }
     case 'buyTile': { // D-0549: gold only; the new tile copies the last painted tile's good
       const b = s.base.buildings[cmd.building];

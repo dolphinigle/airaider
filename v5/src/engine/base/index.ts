@@ -22,7 +22,7 @@ import { dropLoans } from '../contracts/read';
 
 export { SPARE_PLOTS, applyBaseCommand, awayCost, baseChoices, basePlots, boostText, boostTotals, boostView, paybackText, dreadStatus, fitLines, slotFits, housingFull, buildable, hashAsk, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unplacePreview, unstaffedNeeds } from './actions';
 export { SHORTAGE_RULE, accessLock, hasAccess, isConsumed, noFed, rationItems, liftDims, recountPrestige, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, roomRelicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
-export { autoPaint, lastGood, planTiles, recipesAt, startTiles, tilePrice, tileTotals, tileYield, type PlanInput, type PlanWorker } from './tiles';
+export { autoNodeReady, autoOn, autoPaint, lastGood, planTiles, recipesAt, startTiles, tilePrice, tileTotals, tileYield, type PlanInput, type PlanWorker } from './tiles';
 export { buildingWp, weekTiles, servicePoints, workerWp, raisesOf, raisesText, raiseText, itemRaise, effRaise, itemPoints, ofWord, figText, type Raise } from './wp';
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './outline';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './outline';
@@ -32,7 +32,7 @@ export { activeNodes, activeSlots, activeTier, nodeEffs, canWork, costText, ownG
   askText, fitsSlot, slotAsk, slotUnit, syncWorn, unfitText } from './rules';
 export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
 export type { LessonStatus } from './training';
-export { RELIC_NODE, baseSlots, boostCost, boostFactor, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, isHousing, isProduction, needItems, nodeCost, treeOf, unitWork, NEED_OF } from './tree';
+export { AUTO_NODE, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostFactor, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, isHousing, isProduction, needItems, nodeCost, treeOf, unitWork, NEED_OF } from './tree';
 export type { Cost } from './tree';
 
 // ------------------------------------------------------------ the opening

@@ -84,3 +84,4 @@
   .tl-card { width: calc(50% - var(--s2)); }
   .tl-chip.emo { font-size: .9rem; }
 }
+.tl-lock { color: var(--muted); cursor: not-allowed; }

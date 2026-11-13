@@ -11,7 +11,7 @@ import { awayNow, taughtStudents } from './training';
 import { activeNodes, activeSlots, buildingModParts, jobsOf, nodeEffs, sumMods, tierWeight, workerMods, workerW } from './rules';
 import { NEED_OF, goodValue, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, treeOf, type NodeDef } from './tree';
 import { outputMult } from '../events/read';
-import { planTiles, type PlanWorker } from './tiles';
+import { autoOn, autoPaint, planTiles, type PlanWorker } from './tiles';
 
 const EPS = 1e-9;
 
@@ -69,9 +69,11 @@ export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
   const E = 1 + sumMods(mods);
   const standing = isPrestigeBuilding(name) ? standingOf(s, b, act) : 0;
   // D-0549: a production building's Base WP is the work its tiles take (the plan runs before the sum: min(the workers' work, the workable tiles))
-  const plan = isProduction(name) && hasJob
-    ? planTiles(s, b, { goods: b.tiles, workers: st.present.map((m, i) => ({ id: m.id, power: st.powers[i]! })), eff: E * b.eff * outputMult(s, name) })
-    : undefined;
+  let plan: TilePlan | undefined;
+  if (isProduction(name) && hasJob) {
+    const workers = st.present.map((m, i) => ({ id: m.id, power: st.powers[i]! })), eff = E * b.eff * outputMult(s, name), auto = autoOn(s, b);
+    plan = planTiles(s, b, { goods: auto ? autoPaint(s, b, { workers, eff }).tiles : b.tiles, workers, eff, auto }); // D-0549: Auto paints, then the same plan
+  }
   const base = plan ? plan.used : hasJob ? standing + st.raw : 1;
   const job = jobs.find(j => j.kind === 'worker');
   const parts: WpPart[] = [

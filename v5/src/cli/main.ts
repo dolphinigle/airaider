@@ -185,12 +185,15 @@ async function main(): Promise<void> {
       s = load(path);
       const cmds: Command[] = [];
       if (rest[0] === 'buy') cmds.push({ t: 'buyTile', building: rest[1] ?? '' });
+      else if (rest[0] === 'auto') cmds.push({ t: 'tileMode', building: rest[1] ?? '', auto: rest[2] !== 'off' });
       else {
         const [building, which, good] = rest, b = s.base.buildings[building ?? ''];
         const n = b?.tiles.length ?? 0, m = /^(\d+)(?:-(\d+))?$/.exec(which ?? '');
         const idx = which === 'all' ? Array.from({ length: n }, (_, i) => i) : m ? Array.from({ length: Number(m[2] ?? m[1]) - Number(m[1]) + 1 }, (_, i) => Number(m[1]) - 1 + i) : [-1];
         for (const i of idx) cmds.push({ t: 'paint', building: building ?? '', tile: i, good: good == null || good === 'none' ? null : good });
       }
+      // the buy and the switch are the building card's listed choices: the text UI stands on that card for them (navigation only)
+      if (cmds[0]?.t !== 'paint' && s.phase === 'plan' && s.base.buildings[rest[1] ?? '']) s = { ...s, screen: { name: 'building', id: rest[1]!, from: 'base' } };
       for (const c of cmds) {
         const r = step(s, c);
         for (const e of r.events) printEvent(e);

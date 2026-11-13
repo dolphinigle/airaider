@@ -143,3 +143,45 @@ describe('D-0549: the Auto planner (lowest stock first until the target)', () =>
     expect(autoPaint(s, b, { workers: W(3.5), eff: 1, goods: ['wood'] }).tiles).toEqual(['wood', 'wood', 'wood', 'wood', 'wood']);
   });
 });
+
+describe('D-0549: Auto tiles, a paid Research node', () => {
+  /** A game with the Library (Research opens with it). */
+  function lib(): GameState {
+    const s = game({ wood: 50, water: 0 });
+    run(s, { t: 'build', building: 'Library' });
+    s.base.prestige.held = 100;
+    return s;
+  }
+  it('is offered only once a production building stands at step 2, for gold only (no Prestige entry)', () => {
+    const s = lib(), at = { ...s, screen: { name: 'research' as const } };
+    expect(choices(at).some(c => c.id === 'rsauto')).toBe(false);
+    s.base.buildings.Kitchen!.tier = 2;
+    const c = choices({ ...s, screen: { name: 'research' as const } }).find(x => x.id === 'rsauto')!;
+    expect(c.preview).toMatchObject({ gold: P.base.tile.autoGold, prestige: 0 });
+    const gold = s.gold, entries = s.base.prestige.entries.length;
+    expect(failed(run(s, c.cmd as BaseCommand))).toBe(false);
+    expect(s.base.autoTiles).toBe(true);
+    expect(s.gold).toBe(gold - P.base.tile.autoGold);
+    expect(s.base.prestige.entries).toHaveLength(entries);
+    expect(choices({ ...s, screen: { name: 'research' as const } }).some(x => x.id === 'rsauto')).toBe(false); // once
+  });
+  it('gives each production building a Manual/Auto switch; on Auto the planner paints and the paint stays on the tiles', () => {
+    const s = lib(), b = s.base.buildings['Work Yard']!;
+    s.screen = { name: 'building', id: 'Work Yard' };
+    expect(choices(s).some(c => c.cmd.t === 'tileMode')).toBe(false); // Manual only before the research
+    expect(failed(run(s, { t: 'tileMode', building: 'Work Yard', auto: true }))).toBe(true);
+    s.base.autoTiles = true;
+    b.nodes['yield:water'] = 1;
+    b.tiles = ['wood', 'wood', 'wood'];
+    b.jobs[0]!.workers = [s.roster.mercs[0]!.id];
+    for (const x of Object.values(s.base.buildings)) if (x !== b) for (const j of x.jobs) j.workers = [];
+    const ta = choices(s).find(c => c.id === 'ta')!;
+    expect(failed(run(s, ta.cmd as BaseCommand))).toBe(false);
+    expect(b.auto).toBe(true);
+    expect(failed(run(s, { t: 'paint', building: 'Work Yard', tile: 0, good: 'wood' }))).toBe(true); // Auto paints
+    runHomeWork(s, [], []);
+    expect(s.base.wp['Work Yard']!.tiles!.auto).toBe(true);
+    expect(b.tiles[0]).toBe('water'); // water 0 is lowest: the first tile the work reaches makes it
+    expect(s.base.made['Work Yard']!.water).toBeGreaterThan(0);
+  });
+});

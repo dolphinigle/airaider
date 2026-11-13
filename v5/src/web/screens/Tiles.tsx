@@ -6,7 +6,7 @@
 
 import { useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
-import { RESOURCE_GLYPH, tileView, type TileCell, type TileGood, type TileView } from '../../engine/index';
+import { AUTO_NODE, RESOURCE_GLYPH, autoNodeCost, autoNodeReady, autoOn, tileView, type TileCell, type TileGood, type TileView } from '../../engine/index';
 import { goodIcon, mercImg, tileImg } from '../look';
 import { Chip, Gauge, Panel, Popover, Stepper, num, tip } from '../kit';
 import type { ScreenProps } from './props';
@@ -28,14 +28,14 @@ function Face({ s, id, ghost }: { s: GameState; id: string; ghost?: boolean }) {
   </span>;
 }
 
-function Tile({ s, b, c, v, onPick }: { s: GameState; b: BuildingState; c: TileCell; v: TileView; onPick: (el: HTMLElement) => void }) {
+function Tile({ s, b, c, v, auto, onPick }: { s: GameState; b: BuildingState; c: TileCell; v: TileView; auto: boolean; onPick: (el: HTMLElement) => void }) {
   const key = c.state === 'empty' ? 'empty' : c.why === 'winter' ? (tileImg(b.name, 'winter') ? 'winter' : c.good!) : c.good!;
   const top = tileImg(b.name, key), icon = c.good ? tileImg(b.name, c.good, true) : null;
   const shade = c.state === 'part' || c.state === 'target';
   const ghost = c.state === 'idle' && v.away[0];
   return (
     <button type="button" className={cellClass(c)} data-testid="tile" data-state={c.state} style={top ? { backgroundImage: `url(${top})` } : undefined}
-      {...tip([...c.tip, c.workers.length ? `work: ${c.workers.map(id => allUnits(s).find(u => u.id === id)?.name ?? id).join(', ')}` : null, 'Tap to paint'])} onClick={e => onPick(e.currentTarget)}>
+      {...tip([...c.tip, c.workers.length ? `work: ${c.workers.map(id => allUnits(s).find(u => u.id === id)?.name ?? id).join(', ')}` : null, auto ? 'On Auto: the planner paints it (switch to Manual to paint)' : 'Tap to paint'])} onClick={e => onPick(e.currentTarget)}>
       {!top && c.good && <span className="tl-glyph" aria-hidden="true">{goodIcon(c.good)}</span>}
       {!top && !c.good && <span className="tl-plus" aria-hidden="true">+</span>}
       {shade && <span className="tl-shade" style={{ width: pct(1 - c.share) }} />}
@@ -51,6 +51,22 @@ function Tile({ s, b, c, v, onPick }: { s: GameState; b: BuildingState; c: TileC
       {c.caption && <span className="tl-cap">{c.caption}</span>}
       {c.share > 0 && <span className="tl-gauge"><i style={{ width: pct(c.share) }} /></span>}
     </button>
+  );
+}
+
+/** Manual / Auto (D-0549): Auto is a paid Research unlock; before it, the tab is locked and its tip names the unlock and its price. */
+function Mode({ s, b, cs, send }: { s: GameState; b: BuildingState; cs: Choice[]; send: Send }) {
+  const ta = cs.find(c => c.cmd.t === 'tileMode'), on = autoOn(s, b);
+  if (!s.base.autoTiles) {
+    const lock = [AUTO_NODE, `A Research unlock: ${autoNodeCost().gold} gold, no Prestige`, autoNodeReady(s) ? 'Ready to buy in Research' : 'Opens once a gatherer or workshop reaches its second step', 'Auto makes the lowest stock first until its target'];
+    return <span className="k-tabs tl-mode" data-testid="tile-mode"><button type="button" className="k-tab on" aria-pressed="true">Manual</button>
+      <button type="button" className="k-tab tl-lock" aria-disabled="true" data-testid="tile-auto-lock" {...tip(lock)}>🔒 Auto</button></span>;
+  }
+  return (
+    <span className="k-tabs tl-mode" data-testid="tile-mode">
+      <button type="button" className={`k-tab${on ? '' : ' on'}`} aria-pressed={!on} onClick={() => on && ta && send(ta)} {...tip(['Manual', 'You paint each tile'])}>Manual</button>
+      <button type="button" className={`k-tab${on ? ' on' : ''}`} aria-pressed={on} onClick={() => !on && ta && send(ta)} {...tip(['Auto', 'Paints the tiles itself: the lowest stock first until its target'])}>Auto</button>
+    </span>
   );
 }
 
@@ -79,15 +95,15 @@ function Picker({ b, v, at, tile, onClose, send }: { b: BuildingState; v: TileVi
 export function TileGrid({ s, b, cs, send }: { s: GameState; b: BuildingState; cs: Choice[]; send: Send }) {
   const v = tileView(s, b.name), [at, setAt] = useState<{ el: HTMLElement; i: number } | null>(null);
   if (!v) return null;
-  const n = v.cells.length, cols = n + 1 > 12 ? 8 : 6, total = Math.ceil((n + 1) / cols) * cols, buy = cs.find(c => c.cmd.t === 'buyTile');
+  const auto = autoOn(s, b), n = v.cells.length, cols = n + 1 > 12 ? 8 : 6, total = Math.ceil((n + 1) / cols) * cols, buy = cs.find(c => c.cmd.t === 'buyTile');
   return (
     <Panel className="tl-panel" testid="tiles" title="Hands on the field" icon="⚒️"
       right={<>
         <Chip size="sm" icon={RESOURCE_GLYPH.work} n={`${num(v.used)} / ${n}`} tip={['Work on the tiles', `${num(v.used)} of the workers' ${num(v.raw)} fills ${n} tiles`, 'One tile takes one work a week, in grid order']} />
-        <span className="k-tabs tl-mode"><button type="button" className="k-tab on" aria-pressed="true">Manual</button></span>
+        <Mode s={s} b={b} cs={cs} send={send} />
       </>}>
       <div className="tl-map" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`, maxWidth: `${cols * 118}px` }}>
-        {v.cells.map(c => <Tile key={c.index} s={s} b={b} c={c} v={v} onPick={el => setAt({ el, i: c.index })} />)}
+        {v.cells.map(c => <Tile key={c.index} s={s} b={b} c={c} v={v} auto={auto} onPick={el => !auto && setAt({ el, i: c.index })} />)}
         <button type="button" className="tl-land buy" data-testid="tile-buy" disabled={!buy} onClick={() => buy && send(buy)}
           {...tip(['Buy a tile', `${v.price} gold; it starts as ${v.next ?? 'empty'}`, 'Each tile costs more than the last', buy ? null : `short of gold (have ${s.gold})`])}>
           <span className="tl-buyplus">+ Tile</span>

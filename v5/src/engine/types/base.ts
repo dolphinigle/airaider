@@ -116,6 +116,7 @@ export interface BaseState {
   lessons: Lesson[];       // the Training Ground's programs, one per student (D-0405)
   research: string[];      // buildings unlocked by research, start nodes included (D-0307); the Library is unlocked, unbuilt
   relicSlots: boolean;     // the one relic-slot upgrade (base.md Open details): opens every building's slot
+  autoTiles?: boolean;     // D-0549: the one Auto tiles research (gold only): each production building gets its Manual/Auto switch
   prestige: PrestigeState;
   noAccess: Record<string, string[]>; // unit id → goods switched off for it (default: every served good, base.md Open details)
   flows: Record<string, { made: number; used: number; drawn?: number }>; // last week's production and use per good (Stock screen, D-0308); drawn: recipes and toggles
@@ -153,6 +154,7 @@ export type BaseCommand =
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300
   | { t: 'paint'; building: string; tile: number; good: string | null } // D-0549: paint a tile (0-based) with a good, or empty it (null); free in the plan phase, outside choices (any tile, any good: checked by base)
   | { t: 'buyTile'; building: string }                          // D-0549: one more tile, gold only, copying the last tile's good
+  | { t: 'tileMode'; building: string; auto: boolean }           // D-0549: a building's Manual/Auto switch, once the Auto tiles research is bought
   | { t: 'makeUntil'; building: string; good: string; n: number | null } // D-0324: make until n in stock (null clears); any n: outside choices
   | { t: 'place'; building: string; plot: number }               // D-0317, the designer 2026-11-09: a building to a base plot (swaps with the one there); any plot: outside choices
   | { t: 'assign'; unit: string; building: string; job: number }   // Job board (D-0320); job = index into JOBS[building]

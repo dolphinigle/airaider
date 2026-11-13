@@ -174,6 +174,7 @@ export const P = {
       start: 3,              // tiles a production building has when built
       gold: 20,              // the first bought tile's gold (gold only: no Prestige, no goods)
       growth: 1.25,          // each next tile costs this many times the last (compounding)
+      autoGold: 150,         // D-0549 ("auto: this is unlockable via a PAID research option"): the one global Auto tiles research node, gold only (no Prestige, so a shortfall never turns it off); open once a production building reaches step 2
     },
     roomCopyStep: 0.25,      // balance.md: each further room or cell copy +25%
     targetStepWp: 40,        // D-0324 (Claude's reading): the listed "make until" choice raises a target by 40 WP of the good (40 wood, 10 iron)

@@ -24,7 +24,7 @@ import {
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD,
-  shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles,
+  shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -1157,6 +1157,8 @@ function wantedTicks(s: GameState, b: string): Set<string> | null {
  * work (tileAct), then the targets.
  */
 function paintAct(s: GameState): Act | null {
+  const auto = autoAct(s);
+  if (auto) return auto;
   for (const b of Object.values(s.base.buildings)) {
     if (!b.tiles.length || b.auto) continue;
     const want = wantedTicks(s, b.name), wt = weekTiles(s, b.name);
@@ -1165,6 +1167,13 @@ function paintAct(s: GameState): Act | null {
     if (i >= 0) return { at: { screen: 'building', id: b.name }, cmd: { t: 'paint', building: b.name, tile: i, good: tiles[i]! } };
   }
   return tileAct(s) ?? targetsAct(s);
+}
+/** D-0549: buy the Auto tiles research once it is offered and the gold is spare (past the reserve and the ration base's), then switch every production building to Auto. */
+function autoAct(s: GameState): Act | null {
+  if (autoNodeReady(s) && s.gold - autoNodeCost().gold >= goldReserve(s) + rationBaseGold(s)) { const a = listed(s, { screen: 'research' }, { t: 'research', building: AUTO_NODE }); if (a) return a; }
+  if (!s.base.autoTiles) return null;
+  for (const b of Object.values(s.base.buildings)) if (b.tiles.length && !b.auto) { const a = listed(s, { screen: 'building', id: b.name }, { t: 'tileMode', building: b.name, auto: true }); if (a) return a; }
+  return null;
 }
 /** D-0549: buy a tile (in place, on the building card) where 0.5 WP or more goes unused this week and the bought tile would take work, keeping the gold reserve and the ration base's gold. */
 function tileAct(s: GameState): Act | null {

@@ -226,6 +226,9 @@ export const goldLevelCap = (name: string, tier: number): number | null => (isPr
 
 /** The one relic-slot upgrade: a Research node in the Production tab, open once any building reaches tier 2 (base.md Open details). */
 export const RELIC_NODE = 'Relic slots';
+/** D-0549: the one Auto tiles research: a paid (gold only) Research node, open once any production building reaches tier 2. */
+export const AUTO_NODE = 'Auto tiles';
+export const autoNodeCost = (): Cost => ({ prestige: 0, gold: P.base.tile.autoGold, wp: 0, materials: [], seed: null, tier: 2 });
 export const relicNodeCost = (): Cost => priced(P.base.cost.other![1]!, 2, 1, P.prestige.relicSlotNode);
 
 export const researchDepth = (id: string): number => {

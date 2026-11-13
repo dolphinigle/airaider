@@ -47,6 +47,11 @@ export function tileTotals(s: GameState): { tiles: number; gold: number } {
 /** Units of a good one full tile (1 base WP) makes: the WP's units at the good's own work (D-0302) × its output boost (D-0453). */
 export const tileYield = (b: BuildingState, good: string, eff: number): number => (eff * boostFactor(b.boosts?.[good] ?? 0)) / unitWork(good);
 
+/** D-0549: the Auto tiles research is offered once any production building stands at tier 2 (and is not bought yet). */
+export const autoNodeReady = (s: GameState): boolean => !s.base.autoTiles && Object.values(s.base.buildings).some(b => isProduction(b.name) && b.tier >= 2);
+/** Does the Auto planner paint this building's tiles this week (its switch on, the research bought)? */
+export const autoOn = (s: GameState, b: BuildingState): boolean => !!s.base.autoTiles && !!b.auto;
+
 /** One worker's work, in grid order (the faces on the tiles their work fills). */
 export interface PlanWorker { id: string; power: number }
 
