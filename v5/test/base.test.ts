@@ -69,14 +69,17 @@ const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => (
 
 describe('buildings and the card (base.md B1–B8, B33)', () => {
   it('B1: all 39 buildings exist with the table\'s Job, skill and max', () => {
-    expect(LEDGER.buildings).toHaveLength(39); // D-0405: the Contracts Office joined the 38
+    expect(LEDGER.buildings).toHaveLength(36); // D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Scribe', 'Lore', 2]);
     expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Athletics', 3, 'thrall']);
     expect(job('Torture Chamber').who).toBe('merc');
     expect([job('Farm').skill, job('Farm').max]).toEqual(['Nature', null]);
     expect(job('Infirmary', 1).kind).toBe('patient');
-    expect(job('Icehouse').skill).toBe('Magic'); // D-0561 item 2: the card's Frost magic is the Magic class
+    expect([job('Laboratory').name, job('Laboratory').skill]).toEqual(['Mage', 'Magic']); // D-0574: the one Magic building
+    expect([job('Shrine').name, job('Shrine').skill]).toEqual(['Priest', 'Spirit']);
+    expect(BUILDINGS.Laboratory!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['frost essence', 'fire essence', 'dark essence', 'strong fertilizer']);
+    for (const b of ['Icehouse', 'Pyre', 'Ritual Site']) expect(BUILDINGS[b], b).toBeUndefined();
     for (const b of ['War Room', 'Dormitory', 'Captive Quarters', "Captives' Yard"]) expect(JOBS[b]).toEqual([]);
   });
   it('B2, B3: Build costs goods and gold, no Prestige, and is instant; an upgrade costs Prestige + goods + gold', () => {
@@ -181,9 +184,9 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(refused(s, { t: 'assign', unit: a!.id, building: 'Mess Hall', job: 0 })).toBe(true);
     run(s, { t: 'assign', unit: b!.id, building: 'Mess Hall', job: 0 });
     run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
-    build(s, 'Alchemy Lab'); build(s, 'Icehouse');
-    delete a!.skills.Magic; // D-0561 item 2: the Icehouse's Frost magic Job needs the Magic skill
-    expect(refused(s, { t: 'assign', unit: a!.id, building: 'Icehouse', job: 0 })).toBe(true);
+    build(s, 'Smithy'); build(s, 'Laboratory');
+    delete a!.skills.Magic; // D-0574: the Laboratory's Mage needs the Magic class
+    expect(refused(s, { t: 'assign', unit: a!.id, building: 'Laboratory', job: 0 })).toBe(true);
     delete a!.skills.Athletics; // a common skill: anyone, even without the entry
     run(s, { t: 'assign', unit: a!.id, building: 'Work Yard', job: 0 });
   });
@@ -715,7 +718,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     // the whole section table (prestige.md "Section edges")
     const EDGES: Record<string, string[]> = {
       'Captive Quarters': ['Captives\' Yard', 'Torture Chamber', 'Training Pit'],
-      Farm: ['Tailor', 'Kitchen', 'Pasture', 'Alchemy Lab'], Kitchen: ['Shrine'], Pasture: ['Ritual Site'], 'Alchemy Lab': ['Icehouse', 'Pyre'],
+      Farm: ['Tailor', 'Kitchen', 'Pasture', 'Alchemy Lab'], Kitchen: ['Shrine'],
       'Work Yard': ['Hunter\'s Lodge', 'Smithy', 'Workshop', 'Mine'], Smithy: ['Laboratory'],
       Library: ['Garden', 'Guild Hall', 'Museum', 'Armory', 'Salon', 'Zoo', 'Colosseum'], 'War Room': ['Market'], Inn: ['Training Ground'],
     };

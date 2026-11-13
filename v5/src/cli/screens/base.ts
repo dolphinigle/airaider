@@ -2,7 +2,7 @@
 // file). Reads state and the engine's read helpers only; no rules here (ui-ai.md "Screens", D-0317, D-0318, D-0320).
 
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
-import { BUILDINGS, DREADS, JOBS, LEDGER, NEEDS } from '../../engine/data';
+import { BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEEDS } from '../../engine/data';
 import {
   P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
@@ -139,7 +139,9 @@ const BUILDING: Render = s => {
     // E-0039 playtest r2: the Prestige buildings' data text is empty; say what they do
     `  ${def.base.text || (def.category === 'Prestige' ? 'Its Job\'s work adds Prestige held each week.' : '')}${b.theme ? ` · theme "${b.theme.text}"` : ''}`,
   ];
-  if (b.jobs.length) out.push(`  ${singleJob(b) ? 'Workers' : 'Jobs'}: ${jobsLine(s, b)}`);
+  // the Job's skill when only its holders may work it (a common skill takes anyone; D-0574: the Laboratory's Mage needs Magic)
+  const needs = JOBS[b.name]!.filter(j => j.kind === 'worker' && j.skill && !(COMMON_SKILLS as readonly string[]).includes(j.skill)).map(j => `${j.name} needs ${j.skill}`).join(', ');
+  if (b.jobs.length) out.push(`  ${singleJob(b) ? 'Workers' : 'Jobs'}: ${jobsLine(s, b)}${needs ? ` · ${needs}` : ''}`);
   // the projected work if the best free workers were added (the GUI's assign picker shows the same before and after)
   const adds = cs.filter(c => c.cmd.t === 'assign' && c.cmd.building === b.name && c.cmd.job === (JOBS[b.name]!.findIndex(j => j.kind === 'worker'))).slice(0, 3).map(c => ({ c, p: c.preview as { wp?: number; from?: number; to?: number } }));
   if (adds.length && adds[0]!.p.to != null) out.push(`  A free worker adds: ${adds.map(({ c, p }) => `${unitName(s, (c.cmd as { unit: string }).unit)} +${r1(p.wp ?? 0)} (work ${r1(p.from ?? 0)} → ${r1(p.to ?? 0)}) [${c.id}]`).join(' · ')}`);

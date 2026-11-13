@@ -145,8 +145,8 @@ The tree has **one row per step**. The step tile (big, with its picture) sits on
 |                | PRODUCTION                                              | [ RESEARCH  ◆7 ]            |
 |                | Farm v veg 6 a week ^1 -+-- Tailor ^ linen ◆4           |                             |
 |                |                         +-- Kitchen ^ gruel ◆4 -- Shrine #
-|                |                         +-- Pasture ^ milk ◆4 -- Ritual Site #
-|                |                         '-- Alchemy Lab ^ oil ◆4 -- Icehouse #, Pyre #
+|                |                         +-- Pasture ^ milk ◆4
+|                |                         '-- Alchemy Lab ^ oil ◆4
 |                | Work Yard v wood 4.7 ^3 -+-- Hunter's Lodge v, Mine ^, Workshop v
 |                |                          '-- Smithy ^ -- Laboratory #   |                             |
 |                | CAPTIVES  Captive Quarters ^ ◆2 -- Captives' Yard #, Torture Chamber #, Training Pit #

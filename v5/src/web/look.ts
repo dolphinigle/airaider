@@ -141,11 +141,8 @@ const TILE_ART: Record<string, string[]> = {
   Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'empty'],
   'Alchemy Lab': ['oil', 'soap', 'salve', 'spirits', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'empty'],
   Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'empty'],
-  Icehouse: ['frost essence', 'empty'],
   Shrine: ['holy essence', 'empty'],
-  'Ritual Site': ['dark essence', 'empty'],
-  Pyre: ['fire essence', 'empty'],
-  Laboratory: ['lightning essence', 'strong fertilizer', 'empty'],
+  Laboratory: ['lightning essence', 'frost essence', 'fire essence', 'dark essence', 'strong fertilizer', 'empty'], // D-0574
 };
 /** A tile's top view of the plot (or station), spaces as hyphens; null for a picture not drawn (the GUI draws the good's icon on its ground). */
 export const tileImg = (building: string, key: string): string | null =>

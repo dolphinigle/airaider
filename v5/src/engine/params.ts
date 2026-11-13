@@ -199,7 +199,7 @@ export const P = {
     // balance.md: a building's Build node tier is its intro tier: the tier of its starting good by default (need, Prestige and
     // quest buildings 1); these are the stated exceptions.
     buildTier: {
-      Smithy: 3, Icehouse: 4, Shrine: 4, 'Ritual Site': 4, Pyre: 4, Laboratory: 4,
+      Smithy: 3, Shrine: 4, Laboratory: 4, // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
       'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, 'Contracts Office': 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
       // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)

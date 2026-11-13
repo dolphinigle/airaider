@@ -258,11 +258,8 @@ const MAKE = [
     ["juice", [["fruit"]]], ["tea", [["herbs", "juice"], ["herbs", "honey"], ["herbs", "water", "milk"]], "fruit, honey or milk tea"],
     ["beer", [["grain", "pottery"]], "Brewery upgrade; pottery is the jar"], ["wine", [["fruit", "pottery"]], "Brewery upgrade; pottery is the jar"],
     ["gruel", [["grain", "water"]]]]],
-  ["Icehouse", "Frost magic", [["frost essence", [["potion", "water"]]]]],
-  ["Shrine", "Holy magic", [["holy essence", [["sweets", "oil"]]]]],
-  ["Ritual Site", "Dark magic", [["dark essence", [["beasts", "ink"]]]]],
-  ["Pyre", "Fire magic", [["fire essence", [["spirits", "stone"]]]]],
-  ["Laboratory", "Lightning magic", [["lightning essence", [["iron", "glassware"]]], ["strong fertilizer", [["lightning essence", "fertilizer"]]]]],
+  ["Shrine", "Spirit", [["holy essence", [["sweets", "oil"]]]]],
+  ["Laboratory", "Magic (D-0574: the one Magic building)", [["lightning essence", [["iron", "glassware"]]], ["frost essence", [["potion", "water"]]], ["fire essence", [["spirits", "stone"]]], ["dark essence", [["beasts", "ink"]]], ["strong fertilizer", [["lightning essence", "fertilizer"]]]]],
 ];
 // Building materials, a rough guide to what each tier's building costs look like (designer): wood T1 · planks, stone T2 · iron, clay T3 · steel, glassware T4.
 // Not fixed: a building's upgrade can take any good that suits it (a Laboratory's upper tiers want glassware).
@@ -355,7 +352,7 @@ const BUILDINGS = [
     ["Mine", "settled", job("Miner", "Mining", 0), ["coal"], "Unlocks around tier 2.",
       [["y", "stone", 2], ["y", "iron ore", 3], ["y", "gems", 4], ["t", "Lamps", 2, ["oil"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
   ]],
-  ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The five magic workshops (one per magic) each make one essence, come around tier 4 in the research order, and are thin on purpose: no toggles, no upgrades beyond the Laboratory's strong fertilizer.", [
+  ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles (D-0574): the Laboratory (any Magic merc) makes the four element essences, lightning first and the other three as recipe upgrades, plus strong fertilizer; the Shrine (any Spirit merc) makes holy essence.", [
     ["Workshop", "settled", job("Carpenter", "Crafting", 0), ["woodenware"], "Unlocks around tier 2.",
       [["y", "rope", 2], ["y", "planks", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["y", "clay", 3], ["y", "pottery", 3], ["y", "salt", 4], ["t", "Blueprints", 2, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
     ["Tailor", "settled", job("Tailor", "Tailoring", 0), ["linen"], "Unlocks around tier 1.",
@@ -366,11 +363,8 @@ const BUILDINGS = [
       [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["t", "Clean Water", 2, ["water"]], ["t", "Coal Burner", 3, ["coal"]], ["t", "Glassware", 4, ["glassware"]]], "", ""],
     ["Kitchen", "settled", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
       [["y", "juice", 2], ["y", "bread", 3], ["y", "cheese", 3], ["y", "meal", 3], ["y", "tea", 3], ["y", "beer", 3], ["y", "wine", 3], ["y", "feast", 4], ["y", "sweets", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Iron Pots", 3, ["iron tools"]], ["t", "Ice Cellar", 4, ["frost essence"]]], "", ""],
-    ["Icehouse", "settled", job("Frostbinder", "Frost magic", 0), ["frost essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
-    ["Shrine", "settled", job("Priest", "Holy magic", 0), ["holy essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
-    ["Ritual Site", "settled", job("Occultist", "Dark magic", 0), ["dark essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
-    ["Pyre", "settled", job("Pyromancer", "Fire magic", 0), ["fire essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
-    ["Laboratory", "settled", job("Artificer", "Lightning magic", 0), ["lightning essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [["y", "strong fertilizer", 4]], "", ""],
+    ["Shrine", "settled", job("Priest", "Spirit", 0), ["holy essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
+    ["Laboratory", "settled", job("Mage", "Magic", 0), ["lightning essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles. Any Magic merc, whatever its element, makes every element's essence here.", [["y", "frost essence", 4], ["y", "fire essence", 4], ["y", "dark essence", 4], ["y", "strong fertilizer", 4]], "", ""],
   ]],
   ["Morale", "One core building per need, built from tier 1 (Morale research tree, apart from Production). Mercs consume a need's goods only through its building, and each good is a toggle bought as an upgrade at its need tier (the Goods tab's need tables). Morale Jobs have a set max, never unlimited.", [
     needCard("Bathhouse", "Hygiene", job("Attendant", "Doctor", 1)),

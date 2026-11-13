@@ -37,10 +37,7 @@ const BUILDING_NAMES: [string, string, string, string, string][] = [
   ['Smithy', 'Damp Coal', 'Cracked Anvil', 'Good Draught', 'Forge Fever'],
   ['Alchemy Lab', 'Cloudy Vials', 'Volatile Batch', 'Clear Spring', 'Inspired Brew'],
   ['Kitchen', 'Smoky Hearth', 'Grease Fire Scare', 'Sharp Knives', "Cook's Inspiration"],
-  ['Icehouse', 'Thin Ice', 'Meltwater Week', 'Cold Nights', 'Deep Frost'],
   ['Shrine', 'Quiet Prayers', 'Doubt Among the Faithful', 'Pilgrim Visit', 'Blessed Week'],
-  ['Ritual Site', 'Muffled Chants', 'Stars Turn Away', 'Candles Burn Steady', 'Black Moon'],
-  ['Pyre', 'Damp Embers', 'Smothered Pyre', 'Dry Kindling', 'Roaring Pyre'],
   ['Laboratory', 'Static Haze', 'Short-Circuited Coils', 'Charged Air', 'Storm Overhead'],
 ];
 /** [need, Drain ×2, Met free] (design/events.md "Names: needs"). */

@@ -42,11 +42,8 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loa
 | Workshop | Smithy | Smith (Smithing, unlimited) | no good until its metal upgrades |
 | Workshop | Alchemy Lab | Alchemist (Alchemy, unlimited) | oil |
 | Workshop | Kitchen | Cook (Cooking, unlimited) | gruel |
-| Workshop | Icehouse | Frostbinder (Frost magic, unlimited) | frost essence |
-| Workshop | Shrine | Priest (Holy magic, unlimited) | holy essence |
-| Workshop | Ritual Site | Occultist (Dark magic, unlimited) | dark essence |
-| Workshop | Pyre | Pyromancer (Fire magic, unlimited) | fire essence |
-| Workshop | Laboratory | Artificer (Lightning magic, unlimited) | lightning essence |
+| Workshop | Shrine | Priest (Spirit, unlimited) | holy essence |
+| Workshop | Laboratory | Mage (Magic, unlimited) | lightning essence; frost, fire and dark essence and strong fertilizer are its recipe upgrades (D-0574: the one Magic building, any Magic merc whatever its element) |
 | Morale | Bathhouse | Attendant (Doctor, 1) | Hygiene: hot bath (wood) |
 | Morale | Mess Hall | Server (Cooking, 1) | Food: raw vegetables |
 | Morale | Tavern | Barkeep (Lore, 1) | Drink: water |
@@ -83,7 +80,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **The first slot comes with the building; every further slot is bought as an upgrade.** The Inn includes its first and only Recruiter slot when built at T1 (D-0349). A capped Job notes the tier a late slot opens at ("slot 2 at T3"); an unlimited Job buys slots from the start, each costlier (D-0303, D-0300).
 - **Gatherers and workshops have unlimited slots;** every other building has a set maximum, and Morale Jobs are never unlimited (D-0300).
 - **A production building with a Job does nothing unstaffed** (zero Base WP without workers). The War Room, Dormitory, Captive Quarters and Captives' Yard have no Job and run without one; a built Prestige building keeps a small standing base value unstaffed (`P.prestige.standingBase`, D-0490, D-0500) and the Library opens Prestige and research unstaffed (D-0300, D-0303). The Terror dreads' buildings keep the staffed gate (D-0498).
-- **A Job on a specific skill takes only a worker who holds that skill** (the Infirmary's Doctor needs Doctor); a common-skill Job takes anyone (D-0298, D-0299). The magic workshops' Jobs need their battle skill the same way (Claude's reading of D-0299, D-0300).
+- **A Job on a specific skill takes only a worker who holds that skill** (the Infirmary's Doctor needs Doctor); a common-skill Job takes anyone (D-0298, D-0299). The two magic workshops' Jobs need their combat class the same way: the Laboratory's Mage the Magic class, the Shrine's Priest the Spirit class (D-0574; the Icehouse, the Pyre and the Ritual Site merged into the Laboratory).
 - **Jobs are standing:** a merc keeps its Job week to week; on a quest it is away and its slot idles (D-0320). Thralls work Jobs too, except merc-only ones; captives in the pens never work (D-0291, D-0300, D-0428).
 
 ### Toggles

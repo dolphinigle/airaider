@@ -126,10 +126,10 @@ const RESEARCH = {
   Production: { note: "A building follows the one that makes its first input. T = the tier its goods are first used.", nodes: [
     ["Farm", null, "Vegetables · T1"],
     ["Tailor", "Farm", "Linen from flax · T1"], ["Kitchen", "Farm", "Gruel from grain · T2"], ["Shrine", "Kitchen", "Holy essence · T4"],
-    ["Pasture", "Farm", "Milk · T2"], ["Ritual Site", "Pasture", "Dark essence (beasts) · T4"],
-    ["Alchemy Lab", "Farm", "Oil from flowers · T2"], ["Icehouse", "Alchemy Lab", "Frost essence (potion) · T4"], ["Pyre", "Alchemy Lab", "Fire essence (spirits) · T4"],
+    ["Pasture", "Farm", "Milk · T2"],
+    ["Alchemy Lab", "Farm", "Oil from flowers · T2"],
     ["Work Yard", null, "Wood, water · start", true],
-    ["Hunter's Lodge", "Work Yard", "Herbs, meat, hides · T1"], ["Smithy", "Work Yard", "Forging · metal at T3"], ["Laboratory", "Smithy", "Lightning essence · T4"],
+    ["Hunter's Lodge", "Work Yard", "Herbs, meat, hides · T1"], ["Smithy", "Work Yard", "Forging · metal at T3"], ["Laboratory", "Smithy", "Element essences (Magic) · T4"],
     ["Workshop", "Work Yard", "Woodenware, planks · T2"], ["Mine", "Work Yard", "Coal, stone, ore · T2"]] },
   Prestige: { note: "Opened by building the Library. Pick by playstyle; each costs more than the last, whichever it is.", ramp: true, nodes: [
     ["Library", null, "Opens research · build first", true], ["Garden", "Library", "Gardener"], ["Guild Hall", "Library", "Quests completed"], ["Museum", "Library", "Relics in use"],

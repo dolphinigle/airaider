@@ -157,24 +157,13 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Bakehouse', 'An oven that never cools.'), s('Brewhouse', 'Vats of ale beside the ovens.'), s('Banquet Kitchen', 'Spits, ovens and a head cook.')],
     items: { Firewood: 'Firewood', 'Iron Pots': 'Iron Pots', 'Ice Cellar': 'Ice Cellar' },
   },
-  Icehouse: {
-    icon: '❄️', role: 'Frostbinders bind frost essence here.', build: 'A cold cellar.', gold: 'Colder Wards', verb: 'binds',
-    steps: [s('Cold Store', 'Straw, sawdust and blocks of ice.'), s('Frost Vault', 'Breath freezes at the door.'), s('Winter Hall', 'A hall where winter lives.')],
-  },
   Shrine: {
     icon: '⛩️', role: 'Priests gather holy essence here.', build: 'A stone altar.', gold: 'Longer Prayers', verb: 'gathers',
     steps: [s('Chapel', 'Candles and a bell.'), s('Temple', 'Pillars and a choir.'), s('Sanctum', 'Light that falls from nowhere.')],
   },
-  'Ritual Site': {
-    icon: '🕯️', role: 'Occultists draw dark essence here.', build: 'A ring of standing stones.', gold: 'Darker Rites', verb: 'draws',
-    steps: [s('Circle', 'Chalk lines and black candles.'), s('Crypt', 'Old bones and older words.'), s('Abyssal Gate', 'Do not look too long.')],
-  },
-  Pyre: {
-    icon: '🔥', role: 'Pyromancers kindle fire essence here.', build: 'A heap of dry wood.', gold: 'Hotter Flames', verb: 'kindles',
-    steps: [s('Fire Pit', 'Coals that never go out.'), s('Kiln Tower', 'Heat you feel from the gate.'), s('Sunforge', 'A small sun on a chain.')],
-  },
   Laboratory: {
-    icon: '⚡', role: 'Artificers spark lightning essence here.', build: 'Copper rods on the roof.', gold: 'Finer Coils', verb: 'makes',
+    icon: '⚡', role: 'Mages draw the element essences here: lightning first, then frost, fire and dark.', // D-0574: the one Magic building
+    build: 'Copper rods on the roof.', gold: 'Finer Coils', verb: 'makes',
     steps: [s('Workbench', 'Wires, jars and burnt fingers.'), s('Spark Hall', 'The air smells of storms.'), s('Storm Engine', 'It hums all night.')],
   },
   // ---------------------------------------------------------------- Prestige

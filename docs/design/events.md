@@ -23,6 +23,8 @@ Independent good and bad one-week conditions shown at the start of the week befo
 
 ## Names: production buildings
 
+The Icehouse, the Pyre and the Ritual Site and their events went with D-0574 (merged into the Laboratory).
+
 | Building | Down, mild | Down, strong | Up, mild | Up, strong |
 |---|---|---|---|---|
 | Farm | Scarecrow Toppled | Locust Summer | Kind Rains | Bumper Harvest |
@@ -35,10 +37,7 @@ Independent good and bad one-week conditions shown at the start of the week befo
 | Smithy | Damp Coal | Cracked Anvil | Good Draught | Forge Fever |
 | Alchemy Lab | Cloudy Vials | Volatile Batch | Clear Spring | Inspired Brew |
 | Kitchen | Smoky Hearth | Grease Fire Scare | Sharp Knives | Cook's Inspiration |
-| Icehouse | Thin Ice | Meltwater Week | Cold Nights | Deep Frost |
 | Shrine | Quiet Prayers | Doubt Among the Faithful | Pilgrim Visit | Blessed Week |
-| Ritual Site | Muffled Chants | Stars Turn Away | Candles Burn Steady | Black Moon |
-| Pyre | Damp Embers | Smothered Pyre | Dry Kindling | Roaring Pyre |
 | Laboratory | Static Haze | Short-Circuited Coils | Charged Air | Storm Overhead |
 
 ## Names: needs

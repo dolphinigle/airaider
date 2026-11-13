@@ -1224,25 +1224,6 @@
    ]
   },
   {
-   "name": "frost essence",
-   "tier": 4,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Icehouse",
-     "gathered": false,
-     "recipes": [
-      [
-       "potion",
-       "water"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    }
-   ]
-  },
-  {
    "name": "holy essence",
    "tier": 4,
    "raw": false,
@@ -1262,17 +1243,36 @@
    ]
   },
   {
-   "name": "dark essence",
+   "name": "lightning essence",
    "tier": 4,
    "raw": false,
    "sources": [
     {
-     "building": "Ritual Site",
+     "building": "Laboratory",
      "gathered": false,
      "recipes": [
       [
-       "beasts",
-       "ink"
+       "iron",
+       "glassware"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "frost essence",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Laboratory",
+     "gathered": false,
+     "recipes": [
+      [
+       "potion",
+       "water"
       ]
      ],
      "note": "",
@@ -1286,7 +1286,7 @@
    "raw": false,
    "sources": [
     {
-     "building": "Pyre",
+     "building": "Laboratory",
      "gathered": false,
      "recipes": [
       [
@@ -1300,7 +1300,7 @@
    ]
   },
   {
-   "name": "lightning essence",
+   "name": "dark essence",
    "tier": 4,
    "raw": false,
    "sources": [
@@ -1309,8 +1309,8 @@
      "gathered": false,
      "recipes": [
       [
-       "iron",
-       "glassware"
+       "beasts",
+       "ink"
       ]
      ],
      "note": "",
@@ -2102,25 +2102,8 @@
    ]
   },
   {
-   "building": "Icehouse",
-   "skill": "Frost magic",
-   "goods": [
-    {
-     "name": "frost essence",
-     "recipes": [
-      [
-       "potion",
-       "water"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    }
-   ]
-  },
-  {
    "building": "Shrine",
-   "skill": "Holy magic",
+   "skill": "Spirit",
    "goods": [
     {
      "name": "holy essence",
@@ -2136,26 +2119,31 @@
    ]
   },
   {
-   "building": "Ritual Site",
-   "skill": "Dark magic",
+   "building": "Laboratory",
+   "skill": "Magic (D-0574: the one Magic building)",
    "goods": [
     {
-     "name": "dark essence",
+     "name": "lightning essence",
      "recipes": [
       [
-       "beasts",
-       "ink"
+       "iron",
+       "glassware"
       ]
      ],
      "note": "",
      "flagged": false
-    }
-   ]
-  },
-  {
-   "building": "Pyre",
-   "skill": "Fire magic",
-   "goods": [
+    },
+    {
+     "name": "frost essence",
+     "recipes": [
+      [
+       "potion",
+       "water"
+      ]
+     ],
+     "note": "",
+     "flagged": false
+    },
     {
      "name": "fire essence",
      "recipes": [
@@ -2166,19 +2154,13 @@
      ],
      "note": "",
      "flagged": false
-    }
-   ]
-  },
-  {
-   "building": "Laboratory",
-   "skill": "Lightning magic",
-   "goods": [
+    },
     {
-     "name": "lightning essence",
+     "name": "dark essence",
      "recipes": [
       [
-       "iron",
-       "glassware"
+       "beasts",
+       "ink"
       ]
      ],
      "note": "",
@@ -3009,7 +2991,7 @@
   },
   {
    "name": "Workshops",
-   "note": "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The five magic workshops (one per magic) each make one essence, come around tier 4 in the research order, and are thin on purpose: no toggles, no upgrades beyond the Laboratory's strong fertilizer."
+   "note": "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles (D-0574): the Laboratory (any Magic merc) makes the four element essences, lightning first and the other three as recipe upgrades, plus strong fertilizer; the Shrine (any Spirit merc) makes holy essence."
   },
   {
    "name": "Morale",
@@ -4203,34 +4185,12 @@
   },
   {
    "category": "Workshops",
-   "name": "Icehouse",
-   "status": "settled",
-   "jobs": [
-    {
-     "name": "Frostbinder",
-     "skill": "Frost magic",
-     "slots": null,
-     "note": ""
-    }
-   ],
-   "base": {
-    "goods": [
-     "frost essence"
-    ],
-    "text": "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles."
-   },
-   "upgrades": [],
-   "prestigeBonus": "",
-   "note": ""
-  },
-  {
-   "category": "Workshops",
    "name": "Shrine",
    "status": "settled",
    "jobs": [
     {
      "name": "Priest",
-     "skill": "Holy magic",
+     "skill": "Spirit",
      "slots": null,
      "note": ""
     }
@@ -4247,56 +4207,12 @@
   },
   {
    "category": "Workshops",
-   "name": "Ritual Site",
-   "status": "settled",
-   "jobs": [
-    {
-     "name": "Occultist",
-     "skill": "Dark magic",
-     "slots": null,
-     "note": ""
-    }
-   ],
-   "base": {
-    "goods": [
-     "dark essence"
-    ],
-    "text": "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles."
-   },
-   "upgrades": [],
-   "prestigeBonus": "",
-   "note": ""
-  },
-  {
-   "category": "Workshops",
-   "name": "Pyre",
-   "status": "settled",
-   "jobs": [
-    {
-     "name": "Pyromancer",
-     "skill": "Fire magic",
-     "slots": null,
-     "note": ""
-    }
-   ],
-   "base": {
-    "goods": [
-     "fire essence"
-    ],
-    "text": "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles."
-   },
-   "upgrades": [],
-   "prestigeBonus": "",
-   "note": ""
-  },
-  {
-   "category": "Workshops",
    "name": "Laboratory",
    "status": "settled",
    "jobs": [
     {
-     "name": "Artificer",
-     "skill": "Lightning magic",
+     "name": "Mage",
+     "skill": "Magic",
      "slots": null,
      "note": ""
     }
@@ -4305,9 +4221,27 @@
     "goods": [
      "lightning essence"
     ],
-    "text": "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles."
+    "text": "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles. Any Magic merc, whatever its element, makes every element's essence here."
    },
    "upgrades": [
+    {
+     "kind": "yield",
+     "name": "frost essence",
+     "tier": 4,
+     "good": "frost essence"
+    },
+    {
+     "kind": "yield",
+     "name": "fire essence",
+     "tier": 4,
+     "good": "fire essence"
+    },
+    {
+     "kind": "yield",
+     "name": "dark essence",
+     "tier": 4,
+     "good": "dark essence"
+    },
     {
      "kind": "yield",
      "name": "strong fertilizer",

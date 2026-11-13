@@ -19,7 +19,7 @@ const copy = (s: GameState): GameState => clone(s);
 function mid(seed = 1, week = 40): GameState {
   const s = newGame({ seed });
   s.week = week;
-  ['Farm', 'Pasture', "Hunter's Lodge", 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Kitchen', 'Icehouse', 'Shrine', 'Ritual Site', 'Pyre', 'Laboratory',
+  ['Farm', 'Pasture', "Hunter's Lodge", 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Kitchen', 'Shrine', 'Laboratory',
     'Bathhouse', 'Mess Hall', 'Tavern', 'Laundry', 'Infirmary', 'Inn', 'Market'].forEach((b, i) => { s.base.buildings[b] = makeBuilding(b, 10 + i); });
   for (const b of Object.keys(s.base.buildings)) s.base.output[b] = 2;
   s.roster.mercs[0]!.injuries.push({ name: 'Bruised', attr: 'CON', wp: 0, week: 1 });
@@ -29,12 +29,12 @@ const draws = (s: GameState, week: number): string[] => { const c = copy(s); c.w
 
 describe('D-0406: the tables', () => {
   it('about 85 events from the 8 shapes, each with its own name', () => {
-    expect(EVENTS).toHaveLength(85);
-    expect(EVENTS.filter(e => e.effect.kind === 'output')).toHaveLength(60); // 15 buildings × down/up × mild/strong
+    expect(EVENTS).toHaveLength(73); // D-0574: 12 fewer (three buildings merged into the Laboratory)
+    expect(EVENTS.filter(e => e.effect.kind === 'output')).toHaveLength(48); // 12 buildings × down/up × mild/strong
     expect(EVENTS.filter(e => e.effect.kind === 'drain')).toHaveLength(6);
     expect(EVENTS.filter(e => e.effect.kind === 'free')).toHaveLength(6);
-    expect(new Set(EVENTS.map(e => e.id)).size).toBe(85);
-    expect(new Set(EVENTS.map(e => e.title)).size).toBe(85); // distinct names, never "slump"
+    expect(new Set(EVENTS.map(e => e.id)).size).toBe(73);
+    expect(new Set(EVENTS.map(e => e.title)).size).toBe(73); // distinct names, never "slump"
     expect(EVENTS.some(e => /slump/i.test(e.title))).toBe(false);
     expect(EVENT_BY_ID['out.farm.up.strong']!.title).toBe('Bumper Harvest');
     expect(EVENT_BY_ID['need.hygiene.free']!.title).toBe('Bath Day');
@@ -213,7 +213,7 @@ describe('D-0406: Output down and up', () => {
     expect(hit.out).toBeCloseTo(base.out);
     expect(hit.made).toBeLessThan(base.made);
   });
-  it('the Prestige buildings\' goods follow the same rule (Shrine, Ritual Site, Pyre, Laboratory are workshops)', () => {
+  it('the Prestige buildings\' goods follow the same rule (the Shrine and the Laboratory are workshops)', () => {
     const s = mid();
     force(s, 'out.shrine.up.strong');
     expect(outputMult(s, 'Shrine')).toBeCloseTo(1.5);

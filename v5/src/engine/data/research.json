@@ -143,35 +143,11 @@
      "start": false
     },
     {
-     "id": "Ritual Site",
-     "parents": [
-      "Pasture"
-     ],
-     "subtitle": "Dark essence (beasts) · T4",
-     "start": false
-    },
-    {
      "id": "Alchemy Lab",
      "parents": [
       "Farm"
      ],
      "subtitle": "Oil from flowers · T2",
-     "start": false
-    },
-    {
-     "id": "Icehouse",
-     "parents": [
-      "Alchemy Lab"
-     ],
-     "subtitle": "Frost essence (potion) · T4",
-     "start": false
-    },
-    {
-     "id": "Pyre",
-     "parents": [
-      "Alchemy Lab"
-     ],
-     "subtitle": "Fire essence (spirits) · T4",
      "start": false
     },
     {
@@ -201,7 +177,7 @@
      "parents": [
       "Smithy"
      ],
-     "subtitle": "Lightning essence · T4",
+     "subtitle": "Element essences (Magic) · T4",
      "start": false
     },
     {
