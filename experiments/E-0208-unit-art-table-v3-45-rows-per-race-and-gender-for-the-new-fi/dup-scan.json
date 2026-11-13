@@ -1,0 +1,2229 @@
+{
+ "man-twist": [
+  {
+   "score": 0.21,
+   "a": "elf-man/spirit-nature",
+   "a_text": "soft-voiced shaman whose bear spirit is far grumpier than he is",
+   "b": "human-man/spirit-nature",
+   "b_text": "shaman whose spirit ravens bring him every rumour on the field before it happens"
+  },
+  {
+   "score": 0.21,
+   "a": "elf-man/spirit-nature",
+   "a_text": "soft-voiced shaman whose bear spirit is far grumpier than he is",
+   "b": "wolfkin-man/spirit-nature",
+   "b_text": "big quiet shaman whose spirit wolves sleep curled on his feet"
+  },
+  {
+   "score": 0.21,
+   "a": "elf-man/smithing",
+   "a_text": "gruff smith who names every blade he forges, mourns broken ones",
+   "b": "wolfkin-man/smithing",
+   "b_text": "gruff smith who growls when thanked, then quietly forges you a better one"
+  },
+  {
+   "score": 0.2,
+   "a": "catkin-man/doctor",
+   "a_text": "reckless genius surgeon, stitches mid-battle",
+   "b": "elf-man/tailoring",
+   "b_text": "stops mid-battle to mend a torn sleeve"
+  },
+  {
+   "score": 0.2,
+   "a": "catkin-man/doctor",
+   "a_text": "reckless genius surgeon, stitches mid-battle",
+   "b": "human-man/alchemy",
+   "b_text": "reckless genius who tests every brew on himself first"
+  },
+  {
+   "score": 0.2,
+   "a": "human-man/bow",
+   "a_text": "ex-poacher who now guards the forest he robbed",
+   "b": "orc-man/roguery",
+   "b_text": "dice-cheating smuggler who toasts the guards he just robbed"
+  },
+  {
+   "score": 0.2,
+   "a": "human-man/spirit-nature",
+   "a_text": "shaman whose spirit ravens bring him every rumour on the field before it happens",
+   "b": "wolfkin-man/spirit-nature",
+   "b_text": "big quiet shaman whose spirit wolves sleep curled on his feet"
+  },
+  {
+   "score": 0.2,
+   "a": "orc-man/firearm",
+   "a_text": "boisterous corsair who names every blunderbuss shot after an ex",
+   "b": "orc-man/animal-handling",
+   "b_text": "shepherd who names every sheep after a fallen comrade"
+  }
+ ],
+ "man-clothing": [
+  {
+   "score": 0.46,
+   "a": "wolfkin-man/roguery",
+   "a_text": "skintight sleeveless midnight-grey hooded leathers painted on over his big chest and trim waist, the hood down, his furry arms bare, an emerald scarf around the neck, two black belts crossing low on his hips, tight midnight-grey leather pants with a visible bulge at the crotch, soft black boots",
+   "b": "wolfkin-man/animal-handling",
+   "b_text": "skintight black suede riding leathers: a sleeveless laced suede vest painted on over his big chest and trim waist, his furry arms bare, tight black suede riding pants with a visible bulge at the crotch, chestnut leather chaps with silver conchos, tall riding boots"
+  },
+  {
+   "score": 0.43,
+   "a": "dragonkin-man/unorthodox-ranged",
+   "a_text": "a fitted red quilted gunner's jacket buttoned tight over his broad scaled chest and round belly, a rocket quiver on his back, tight black trousers with a visible bulge at the crotch, padded boots",
+   "b": "wolfkin-man/unorthodox-magic",
+   "b_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots"
+  },
+  {
+   "score": 0.43,
+   "a": "wolfkin-man/dark-magic",
+   "a_text": "skintight deep-purple leathers laced closed up the front to the collar, hugging his big chest and trim waist, a long sleeveless black coat with bone-trimmed lapels worn open over them, his furry arms bare, a bone-buckled belt, tight purple leather pants with a visible bulge at the crotch, black boots with bone toe caps",
+   "b": "wolfkin-man/animal-handling",
+   "b_text": "skintight black suede riding leathers: a sleeveless laced suede vest painted on over his big chest and trim waist, his furry arms bare, tight black suede riding pants with a visible bulge at the crotch, chestnut leather chaps with silver conchos, tall riding boots"
+  },
+  {
+   "score": 0.42,
+   "a": "catkin-man/unorthodox-melee",
+   "a_text": "a cream linen shirt straining over his round belly and broad calico furry chest, sleeves rolled, a green check apron tied high, tight brown trousers with a visible bulge at the crotch, wooden clogs",
+   "b": "orc-man/nature",
+   "b_text": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots"
+  },
+  {
+   "score": 0.42,
+   "a": "catkin-man/nature",
+   "a_text": "a mantle of thick green moss and strings of antler-bone beads over his shoulders and furry chest, a short brown hide wrap at the hips with a visible bulge at the crotch, a woven bark belt, bark-wrapped forearms, bare paws",
+   "b": "orc-man/animal-companion",
+   "b_text": "a brown fur shawl over his bare shoulders and hairy chest, a leaf-green wrap at the hips over snug brown leather breeches with a visible bulge at the crotch, a belt of bone beads, fur-wrapped boots"
+  },
+  {
+   "score": 0.42,
+   "a": "orc-man/animal-companion",
+   "a_text": "a brown fur shawl over his bare shoulders and hairy chest, a leaf-green wrap at the hips over snug brown leather breeches with a visible bulge at the crotch, a belt of bone beads, fur-wrapped boots",
+   "b": "wolfkin-man/nature",
+   "b_text": "a leaf-green sleeveless tunic laced loosely open over his furry chest, a cream shawl, a bark-brown leather belt hung with pouches, snug brown trousers with a visible bulge at the crotch, wrapped leather boots"
+  },
+  {
+   "score": 0.41,
+   "a": "human-man/draconic",
+   "a_text": "an open crimson mantle over his bare chest, tattooed with a green dragon that flares alive when he fights, a gold torc, tight black leather breeches with a visible bulge at the crotch, black boots",
+   "b": "orc-man/draconic",
+   "b_text": "a sleeveless high-collared gold-scaled dragon-hide jerkin worn open over his bare green chest, a crown of curved dragon horns, gold armbands, tight black leather breeches with a visible bulge at the crotch, gold-banded boots"
+  },
+  {
+   "score": 0.41,
+   "a": "orc-man/dual-wield",
+   "a_text": "a cropped sleeveless olive vest hanging open over his cut abs, brass-studded black leather bracers, a low-slung black belt with a brass buckle, tight black leather pants with a visible bulge at the crotch, black boots",
+   "b": "orc-man/fire-magic",
+   "b_text": "an open sleeveless ember-orange robe slipping off his shoulders over his hairy chest and gut, a soot-black belt with a brass buckle slung under the belly, tight soot-black leather pants with a visible bulge at the crotch, brass-capped boots"
+  },
+  {
+   "score": 0.4,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "wolfkin-man/lore",
+   "b_text": "the scholars' guild coat: a fitted deep plum coat buttoned up tight over his broad chest and round belly, the sleeves pushed up his thick furry forearms, a parchment-colored collar band, fitted deep plum trousers with a visible bulge at the crotch, soft black boots"
+  },
+  {
+   "score": 0.4,
+   "a": "human-man/bow",
+   "a_text": "a sleeveless forest-green hooded jerkin laced loosely open over his chest, the hood down, a brown leather bracer and archer's glove, tight tan leather pants with a visible bulge at the crotch, a wide brown belt, soft knee-high boots",
+   "b": "wolfkin-man/bow",
+   "b_text": "a moss-green hooded half-cloak over one shoulder, a single khaki quiver strap across his furry chest, a brown leather bracer and archer's glove, tight khaki pants with a visible bulge at the crotch, tall laced leather boots"
+  },
+  {
+   "score": 0.4,
+   "a": "wolfkin-man/tailoring",
+   "a_text": "a fitted lavender silk vest buttoned low over his furry chest, a rose-pink cravat, tight cream trousers with a visible bulge at the crotch, polished cream boots",
+   "b": "wolfkin-man/negotiation",
+   "b_text": "a fitted tan suede horse-dealer's jacket with fringed yoke and sleeves, buttoned over his furry chest, a gold watch chain, tight cream trousers with a visible bulge at the crotch, polished brown boots"
+  },
+  {
+   "score": 0.39,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "catkin-man/alchemy",
+   "b_text": "a snug buckled charcoal leather alchemist's jerkin stretched over his broad chest and round belly, glowing vials held in leather loops down both rolled sleeves over his grey furry forearms, tight charcoal breeches with a visible bulge at the crotch, heavy buckled boots"
+  },
+  {
+   "score": 0.39,
+   "a": "dragonkin-man/unorthodox-melee",
+   "a_text": "a riveted iron breastplate strapped over his orange-scaled chest, heavy iron pauldrons, a mail skirt over tight leather breeches with a visible bulge at the crotch, iron-capped boots",
+   "b": "orc-man/polearm",
+   "b_text": "an ochre-yellow tabard with an oxblood stripe over a riveted iron brigandine fitted tight to his huge chest, mail sleeves to the wrist, iron pauldrons and gauntlets, a wide oxblood belt, tight dark leather breeches with a visible bulge at the crotch, iron greaves over heavy boots"
+  },
+  {
+   "score": 0.39,
+   "a": "dragonkin-man/crafting",
+   "a_text": "a short sleeveless olive canvas smock riding up over his round belly, a tan leather tool belt slung low under it, snug tan work shorts on his plush thighs with a visible bulge at the crotch, brass-buckled work boots",
+   "b": "human-man/crafting",
+   "b_text": "a snug tan canvas work tunic hugging his thick chest and round belly, the sleeves rolled over thick forearms, a leather tool harness crossed over his chest, a brass-buckled belt hung with tools, tight teal canvas trousers with a visible bulge at the crotch, heavy work boots"
+  },
+  {
+   "score": 0.39,
+   "a": "dragonkin-man/doctor",
+   "a_text": "a fitted sleeveless black leather executioner's jerkin buttoned high over his broad chest and belly, his heavy scaled arms bare, a white linen sash wound with bandage rolls, tight brown breeches with a visible bulge at the crotch, sturdy boots",
+   "b": "orc-man/crossbow",
+   "b_text": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.39,
+   "a": "elf-man/throwing",
+   "a_text": "a cropped black leather jerkin baring his abs, teal arm wraps, a brass-studded bandolier across his chest, tight black leather pants with teal wraps at the calves and a visible bulge at the crotch, black ankle boots",
+   "b": "orc-man/dual-wield",
+   "b_text": "a cropped sleeveless olive vest hanging open over his cut abs, brass-studded black leather bracers, a low-slung black belt with a brass buckle, tight black leather pants with a visible bulge at the crotch, black boots"
+  },
+  {
+   "score": 0.39,
+   "a": "elf-man/crafting",
+   "a_text": "a buttoned bottle-green guild smock over his broad chest and round belly, an ochre guild tabard in house colors over it, a brass guild badge on the chest, a leather tool harness over the shoulders, snug brown trousers with a visible bulge at the crotch, sturdy boots",
+   "b": "orc-man/animal-handling",
+   "b_text": "a closed straw-yellow smock belted at the waist over his broad chest and round belly, a brown wool shepherd's cloak over his shoulders, snug indigo wool trousers with a visible bulge at the crotch, brown leather boots"
+  },
+  {
+   "score": 0.39,
+   "a": "human-man/unorthodox-spirit",
+   "a_text": "a sleeveless grey canvas gravedigger's smock over his broad chest and round belly, a rope belt, tight earth-brown trousers with a visible bulge at the crotch, muddy boots",
+   "b": "wolfkin-man/cooking",
+   "b_text": "a tight charcoal sleeveless undershirt cut off above his round furry belly, a soot-grey neckerchief, a cleaver tucked in a wide hickory-brown belt, tight charcoal trousers with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.39,
+   "a": "wolfkin-man/firearm",
+   "a_text": "a blue grenadier's coat with red facings hanging open over his huge furry chest, a tall mitre cap between his ears, a bandolier of grenadoes, tight white breeches with a visible bulge at the crotch, black gaiters",
+   "b": "wolfkin-man/leadership",
+   "b_text": "a buttoned steel-blue captain's uniform jacket fitted tight over his big furry chest, a peaked cap between his ears, huge steel gauntlets, a white fur-trimmed cape, fitted dark breeches with a visible bulge at the crotch, tall black boots"
+  },
+  {
+   "score": 0.38,
+   "a": "catkin-man/blood-magic",
+   "a_text": "a crimson leather harness crossed over his bare furry caracal chest, a black loincloth over tight black shorts with a visible bulge at the crotch, gold arm rings, red-stained wraps on his paws",
+   "b": "elf-man/unorthodox-melee",
+   "b_text": "bare-chested, a black leather harness crossed over his huge chest, a long ragged black hip-cloak, tight black leather breeches with a visible bulge at the crotch, black forearm wraps"
+  },
+  {
+   "score": 0.38,
+   "a": "dragonkin-man/two-handed-heavy",
+   "a_text": "a cloak stitched from torn enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+   "b": "dragonkin-man/intimidation",
+   "b_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots"
+  },
+  {
+   "score": 0.38,
+   "a": "dragonkin-man/weapon-and-shield",
+   "a_text": "a fitted cobalt cavalry jacket with brass frogging buttoned tight over his broad scaled chest, a brass gorget, brass-trimmed gauntlets, a cream half-cape on one shoulder, tight dark leather breeches with a visible bulge at the crotch, tall boots",
+   "b": "wolfkin-man/leadership",
+   "b_text": "a buttoned steel-blue captain's uniform jacket fitted tight over his big furry chest, a peaked cap between his ears, huge steel gauntlets, a white fur-trimmed cape, fitted dark breeches with a visible bulge at the crotch, tall black boots"
+  },
+  {
+   "score": 0.38,
+   "a": "dragonkin-man/unorthodox-melee",
+   "a_text": "a riveted iron breastplate strapped over his orange-scaled chest, heavy iron pauldrons, a mail skirt over tight leather breeches with a visible bulge at the crotch, iron-capped boots",
+   "b": "elf-man/smithing",
+   "b_text": "a short heavy leather spark-cape over one shoulder, his chest bare and sweaty, a riveted leather forge kilt over tight brown leather breeches with a visible bulge at the crotch, steel-studded bracers, a soot-stained ember-orange headband, iron-capped boots"
+  },
+  {
+   "score": 0.38,
+   "a": "human-man/unorthodox-spirit",
+   "a_text": "a sleeveless grey canvas gravedigger's smock over his broad chest and round belly, a rope belt, tight earth-brown trousers with a visible bulge at the crotch, muddy boots",
+   "b": "orc-man/nature",
+   "b_text": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots"
+  },
+  {
+   "score": 0.38,
+   "a": "human-man/unorthodox-spirit",
+   "a_text": "a sleeveless grey canvas gravedigger's smock over his broad chest and round belly, a rope belt, tight earth-brown trousers with a visible bulge at the crotch, muddy boots",
+   "b": "wolfkin-man/unorthodox-ranged",
+   "b_text": "a tight wool sea-smock hugging his broad furry chest and arms, a tarred sailcloth coat tied round his waist, tight canvas trousers with a visible bulge at the crotch, sea boots"
+  },
+  {
+   "score": 0.38,
+   "a": "wolfkin-man/dark-magic",
+   "a_text": "skintight deep-purple leathers laced closed up the front to the collar, hugging his big chest and trim waist, a long sleeveless black coat with bone-trimmed lapels worn open over them, his furry arms bare, a bone-buckled belt, tight purple leather pants with a visible bulge at the crotch, black boots with bone toe caps",
+   "b": "wolfkin-man/roguery",
+   "b_text": "skintight sleeveless midnight-grey hooded leathers painted on over his big chest and trim waist, the hood down, his furry arms bare, an emerald scarf around the neck, two black belts crossing low on his hips, tight midnight-grey leather pants with a visible bulge at the crotch, soft black boots"
+  },
+  {
+   "score": 0.37,
+   "a": "catkin-man/frost-magic",
+   "a_text": "a fitted white long coat buttoned high to the collar and cut close to his slim waist, its sleeves pushed up over his rosetted furry forearms, a loose charcoal scarf, tight charcoal breeches with a visible bulge at the crotch, soft white knee boots",
+   "b": "catkin-man/doctor",
+   "b_text": "a fitted charcoal surgeon's coat cut close to his torso, its sleeves pushed to the elbow over his chocolate furry forearms, a tight oxblood shirt beneath, fitted black trousers with a visible bulge at the crotch, a brass-buckled belt, tall boots"
+  },
+  {
+   "score": 0.37,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "dragonkin-man/animal-handling",
+   "b_text": "a fitted oxblood suede drover's coat buttoned over his huge chest, the sleeves rolled to the elbow over his thick scaled forearms, snug tan riding breeches with a visible bulge at the crotch, tall brown boots"
+  },
+  {
+   "score": 0.37,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "orc-man/nature",
+   "b_text": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots"
+  },
+  {
+   "score": 0.37,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "wolfkin-man/alchemy",
+   "b_text": "a fitted dark teal leather alchemist coat with brass buttons, buttoned to the collarbone and hugging his broad chest and round belly, the sleeves cut short at the elbow over his thick furry forearms, a bandolier of flasks across the chest, fitted dark brown trousers with a visible bulge at the crotch, brass-buckled boots"
+  },
+  {
+   "score": 0.37,
+   "a": "elf-man/mining",
+   "a_text": "a miner's brown leather harness and tool straps crossed over his bare chest, a hammer and chisels hanging from the straps, sooty grey work trousers tight at the thighs with a visible bulge at the crotch, a thick leather belt, heavy iron-capped boots",
+   "b": "human-man/smithing",
+   "b_text": "a heavy leather-brown smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots"
+  },
+  {
+   "score": 0.37,
+   "a": "human-man/two-handed-heavy",
+   "a_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots",
+   "b": "orc-man/fire-magic",
+   "b_text": "an open sleeveless ember-orange robe slipping off his shoulders over his hairy chest and gut, a soot-black belt with a brass buckle slung under the belly, tight soot-black leather pants with a visible bulge at the crotch, brass-capped boots"
+  },
+  {
+   "score": 0.37,
+   "a": "human-man/cooking",
+   "a_text": "a tight sleeveless grey wool mess-sergeant's tunic laced at the sides over his broad chest and round belly, a brass regimental badge, a brick-red armband, a long canvas apron tied low, a soft grey forage cap, slate trousers with a visible bulge at the crotch, heavy black boots",
+   "b": "wolfkin-man/unorthodox-magic",
+   "b_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots"
+  },
+  {
+   "score": 0.37,
+   "a": "orc-man/two-handed-heavy",
+   "a_text": "a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants with a visible bulge at the crotch, iron greaves and heavy boots",
+   "b": "orc-man/leadership",
+   "b_text": "a war-red officer's greatcoat with a black fur collar and bronze epaulettes worn open over his bare green chest, an iron gorget, a bone-white sash, tight black leather pants with a visible bulge at the crotch, iron-shod boots"
+  },
+  {
+   "score": 0.37,
+   "a": "wolfkin-man/unorthodox-ranged",
+   "a_text": "a tight wool sea-smock hugging his broad furry chest and arms, a tarred sailcloth coat tied round his waist, tight canvas trousers with a visible bulge at the crotch, sea boots",
+   "b": "wolfkin-man/unorthodox-magic",
+   "b_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots"
+  },
+  {
+   "score": 0.37,
+   "a": "wolfkin-man/lore",
+   "a_text": "the scholars' guild coat: a fitted deep plum coat buttoned up tight over his broad chest and round belly, the sleeves pushed up his thick furry forearms, a parchment-colored collar band, fitted deep plum trousers with a visible bulge at the crotch, soft black boots",
+   "b": "wolfkin-man/alchemy",
+   "b_text": "a fitted dark teal leather alchemist coat with brass buttons, buttoned to the collarbone and hugging his broad chest and round belly, the sleeves cut short at the elbow over his thick furry forearms, a bandolier of flasks across the chest, fitted dark brown trousers with a visible bulge at the crotch, brass-buckled boots"
+  },
+  {
+   "score": 0.36,
+   "a": "catkin-man/crossbow",
+   "a_text": "a riveted steel breastplate over a padded navy jack, a steel kettle hat between his ears, steel gauntlets, tight white breeches with a visible bulge at the crotch, tall black boots",
+   "b": "wolfkin-man/leadership",
+   "b_text": "a buttoned steel-blue captain's uniform jacket fitted tight over his big furry chest, a peaked cap between his ears, huge steel gauntlets, a white fur-trimmed cape, fitted dark breeches with a visible bulge at the crotch, tall black boots"
+  },
+  {
+   "score": 0.36,
+   "a": "catkin-man/frost-magic",
+   "a_text": "a fitted white long coat buttoned high to the collar and cut close to his slim waist, its sleeves pushed up over his rosetted furry forearms, a loose charcoal scarf, tight charcoal breeches with a visible bulge at the crotch, soft white knee boots",
+   "b": "wolfkin-man/lore",
+   "b_text": "the scholars' guild coat: a fitted deep plum coat buttoned up tight over his broad chest and round belly, the sleeves pushed up his thick furry forearms, a parchment-colored collar band, fitted deep plum trousers with a visible bulge at the crotch, soft black boots"
+  },
+  {
+   "score": 0.36,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "orc-man/cooking",
+   "b_text": "a tight tomato-red kitchen livery tunic of a noble house with gold piping and short sleeves, buttoned over his broad chest and round belly, a butter-yellow apron tied low, a soft red cap, snug dark trousers with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.36,
+   "a": "catkin-man/crafting",
+   "a_text": "a sleeveless navy tinker's smock unbuttoned to the belly over his bare chest, its pockets stuffed with gears and springs, brass goggles hanging round his neck, canvas-tan work pants fitted at the hips with a visible bulge at the crotch, a tool belt, scuffed boots",
+   "b": "dragonkin-man/crafting",
+   "b_text": "a short sleeveless olive canvas smock riding up over his round belly, a tan leather tool belt slung low under it, snug tan work shorts on his plush thighs with a visible bulge at the crotch, brass-buckled work boots"
+  },
+  {
+   "score": 0.36,
+   "a": "dragonkin-man/doctor",
+   "a_text": "a fitted sleeveless black leather executioner's jerkin buttoned high over his broad chest and belly, his heavy scaled arms bare, a white linen sash wound with bandage rolls, tight brown breeches with a visible bulge at the crotch, sturdy boots",
+   "b": "orc-man/unorthodox-spirit",
+   "b_text": "a fitted rust-red leather jerkin buckled up the front over his broad chest, short sleeves, a leather jug sling crossed over it, tight black breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.36,
+   "a": "elf-man/frost-magic",
+   "a_text": "a high-collared pale-blue robe trimmed in white fur, open down the front over a bare slender chest, a steel-grey belt, fitted steel-grey pants with a visible bulge at the crotch, white fur-topped boots",
+   "b": "wolfkin-man/frost-magic",
+   "b_text": "an ice-blue fur-trimmed mantle over furry shoulders, a fitted white sleeveless tunic slit open down his furry chest, silver clasps, tight ice-blue pants with a visible bulge at the crotch, white fur-cuffed boots"
+  },
+  {
+   "score": 0.36,
+   "a": "elf-man/mining",
+   "a_text": "a miner's brown leather harness and tool straps crossed over his bare chest, a hammer and chisels hanging from the straps, sooty grey work trousers tight at the thighs with a visible bulge at the crotch, a thick leather belt, heavy iron-capped boots",
+   "b": "human-man/crafting",
+   "b_text": "a snug tan canvas work tunic hugging his thick chest and round belly, the sleeves rolled over thick forearms, a leather tool harness crossed over his chest, a brass-buckled belt hung with tools, tight teal canvas trousers with a visible bulge at the crotch, heavy work boots"
+  },
+  {
+   "score": 0.36,
+   "a": "elf-man/mining",
+   "a_text": "a miner's brown leather harness and tool straps crossed over his bare chest, a hammer and chisels hanging from the straps, sooty grey work trousers tight at the thighs with a visible bulge at the crotch, a thick leather belt, heavy iron-capped boots",
+   "b": "orc-man/smithing",
+   "b_text": "bare-chested, low-slung slate-grey work trousers held with a rope belt and a visible bulge at the crotch, a bronze torc, a thick leather guard on his hammer arm, heavy boots"
+  },
+  {
+   "score": 0.36,
+   "a": "human-man/cooking",
+   "a_text": "a tight sleeveless grey wool mess-sergeant's tunic laced at the sides over his broad chest and round belly, a brass regimental badge, a brick-red armband, a long canvas apron tied low, a soft grey forage cap, slate trousers with a visible bulge at the crotch, heavy black boots",
+   "b": "orc-man/cooking",
+   "b_text": "a tight tomato-red kitchen livery tunic of a noble house with gold piping and short sleeves, buttoned over his broad chest and round belly, a butter-yellow apron tied low, a soft red cap, snug dark trousers with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.36,
+   "a": "human-man/crafting",
+   "a_text": "a snug tan canvas work tunic hugging his thick chest and round belly, the sleeves rolled over thick forearms, a leather tool harness crossed over his chest, a brass-buckled belt hung with tools, tight teal canvas trousers with a visible bulge at the crotch, heavy work boots",
+   "b": "wolfkin-man/alchemy",
+   "b_text": "a fitted dark teal leather alchemist coat with brass buttons, buttoned to the collarbone and hugging his broad chest and round belly, the sleeves cut short at the elbow over his thick furry forearms, a bandolier of flasks across the chest, fitted dark brown trousers with a visible bulge at the crotch, brass-buckled boots"
+  },
+  {
+   "score": 0.36,
+   "a": "human-man/intimidation",
+   "a_text": "a black regimental coat with the sleeves torn off, hanging open over his tattooed pecs and abs, tarnished brass epaulettes, a blood-red sash, tight black leather pants with a visible bulge at the crotch, iron-studded black boots",
+   "b": "orc-man/dual-wield",
+   "b_text": "a cropped sleeveless olive vest hanging open over his cut abs, brass-studded black leather bracers, a low-slung black belt with a brass buckle, tight black leather pants with a visible bulge at the crotch, black boots"
+  },
+  {
+   "score": 0.36,
+   "a": "human-man/roguery",
+   "a_text": "skintight black thief's leathers fitted to his big pecs and narrow waist, laced at the collar, a short deep-violet cape, a silver-buckled belt of pouches, skintight black leather pants with a visible bulge at the crotch, soft black boots",
+   "b": "wolfkin-man/dark-magic",
+   "b_text": "skintight deep-purple leathers laced closed up the front to the collar, hugging his big chest and trim waist, a long sleeveless black coat with bone-trimmed lapels worn open over them, his furry arms bare, a bone-buckled belt, tight purple leather pants with a visible bulge at the crotch, black boots with bone toe caps"
+  },
+  {
+   "score": 0.36,
+   "a": "orc-man/leadership",
+   "a_text": "a war-red officer's greatcoat with a black fur collar and bronze epaulettes worn open over his bare green chest, an iron gorget, a bone-white sash, tight black leather pants with a visible bulge at the crotch, iron-shod boots",
+   "b": "wolfkin-man/polearm",
+   "b_text": "a blackened-bronze gorget and one bronze pauldron over his furry chest, a long blood-red cloak with a dark fur collar, a wide bronze-buckled war belt, tight dark leather pants with a visible bulge at the crotch, bronze-plated greaves"
+  },
+  {
+   "score": 0.36,
+   "a": "wolfkin-man/polearm",
+   "a_text": "a blackened-bronze gorget and one bronze pauldron over his furry chest, a long blood-red cloak with a dark fur collar, a wide bronze-buckled war belt, tight dark leather pants with a visible bulge at the crotch, bronze-plated greaves",
+   "b": "wolfkin-man/intimidation",
+   "b_text": "a spiked iron-grey pauldron on one shoulder, black leather straps and a chain crossing his furry chest, an ash-grey cloak, ochre war-paint stripes across his chest fur, a heavy iron-buckled war belt, tight black leather pants with a visible bulge at the crotch, iron-banded boots"
+  },
+  {
+   "score": 0.36,
+   "a": "wolfkin-man/unorthodox-magic",
+   "a_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots",
+   "b": "wolfkin-man/lore",
+   "b_text": "the scholars' guild coat: a fitted deep plum coat buttoned up tight over his broad chest and round belly, the sleeves pushed up his thick furry forearms, a parchment-colored collar band, fitted deep plum trousers with a visible bulge at the crotch, soft black boots"
+  },
+  {
+   "score": 0.35,
+   "a": "catkin-man/crossbow",
+   "a_text": "a riveted steel breastplate over a padded navy jack, a steel kettle hat between his ears, steel gauntlets, tight white breeches with a visible bulge at the crotch, tall black boots",
+   "b": "dragonkin-man/crossbow",
+   "b_text": "a padded crimson jack buttoned over his huge bronze-scaled chest, a deep steel bevor at his throat, heavy splinted steel vambraces, a broad-brimmed iron war-hat between his horns, tight black breeches with a visible bulge at the crotch, tall boots"
+  },
+  {
+   "score": 0.35,
+   "a": "catkin-man/unorthodox-magic",
+   "a_text": "a fitted midnight-blue brocade waistcoat buttoned tight over his round belly and furry chest, a loose cream shirt, a fringed rose shawl, tight black trousers with a visible bulge at the crotch, rings on his claws",
+   "b": "wolfkin-man/tailoring",
+   "b_text": "a fitted lavender silk vest buttoned low over his furry chest, a rose-pink cravat, tight cream trousers with a visible bulge at the crotch, polished cream boots"
+  },
+  {
+   "score": 0.35,
+   "a": "catkin-man/mining",
+   "a_text": "a short padded leather miner's hood-cape over his head and shoulders, nothing over his furry chest and round belly, a wide leather belt hung with crystal pouches, slate-blue work trousers tight at the hips with a visible bulge at the crotch, heavy black boots",
+   "b": "wolfkin-man/smithing",
+   "b_text": "a linen shirt with the sleeves burned away, hanging in scorched tatters off his furry chest and belly, soot-black work trousers tight at the hips with a visible bulge at the crotch, an ember-orange cloth tied round his brow, thick leather gloves, heavy boots"
+  },
+  {
+   "score": 0.35,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "elf-man/unorthodox-magic",
+   "b_text": "a fitted ink-black scholar's coat buttoned tight over his broad chest and round belly, a white silk cravat, ink-stained cuffs, a brush case at his hip, tight grey trousers with a visible bulge at the crotch, buckled shoes"
+  },
+  {
+   "score": 0.35,
+   "a": "catkin-man/intimidation",
+   "a_text": "a knee-length black leather brigandine coat studded with iron rivets, buckled tight over his broad chest, a mail coif pushed back off his ears, studded leather gloves, a bruise-purple sash, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+   "b": "dragonkin-man/dual-wield",
+   "b_text": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots"
+  },
+  {
+   "score": 0.35,
+   "a": "catkin-man/animal-handling",
+   "a_text": "a faded-indigo work shirt buttoned to the collar and straining over his barrel chest, the sleeves rolled up over his patched furry forearms, a dusty-red bandana at his neck, a saddle-brown leather vest, plain brown trousers with a visible bulge at the crotch, worn riding boots",
+   "b": "orc-man/nature",
+   "b_text": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots"
+  },
+  {
+   "score": 0.35,
+   "a": "catkin-man/alchemy",
+   "a_text": "a snug buckled charcoal leather alchemist's jerkin stretched over his broad chest and round belly, glowing vials held in leather loops down both rolled sleeves over his grey furry forearms, tight charcoal breeches with a visible bulge at the crotch, heavy buckled boots",
+   "b": "orc-man/unorthodox-spirit",
+   "b_text": "a fitted rust-red leather jerkin buckled up the front over his broad chest, short sleeves, a leather jug sling crossed over it, tight black breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.35,
+   "a": "dragonkin-man/weapon-and-shield",
+   "a_text": "a fitted cobalt cavalry jacket with brass frogging buttoned tight over his broad scaled chest, a brass gorget, brass-trimmed gauntlets, a cream half-cape on one shoulder, tight dark leather breeches with a visible bulge at the crotch, tall boots",
+   "b": "dragonkin-man/firearm",
+   "b_text": "a fitted buff leather coat buttoned to the collar, the sleeves torn off at his scaled arms, a powder bandolier, tight buff breeches with a visible bulge at the crotch, tall cavalry boots"
+  },
+  {
+   "score": 0.35,
+   "a": "dragonkin-man/dual-wield",
+   "a_text": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+   "b": "human-man/smithing",
+   "b_text": "a heavy leather-brown smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots"
+  },
+  {
+   "score": 0.35,
+   "a": "dragonkin-man/unorthodox-ranged",
+   "a_text": "a fitted red quilted gunner's jacket buttoned tight over his broad scaled chest and round belly, a rocket quiver on his back, tight black trousers with a visible bulge at the crotch, padded boots",
+   "b": "wolfkin-man/lore",
+   "b_text": "the scholars' guild coat: a fitted deep plum coat buttoned up tight over his broad chest and round belly, the sleeves pushed up his thick furry forearms, a parchment-colored collar band, fitted deep plum trousers with a visible bulge at the crotch, soft black boots"
+  },
+  {
+   "score": 0.35,
+   "a": "dragonkin-man/frost-magic",
+   "a_text": "a closed navy court coat with frost-white fur trim, buttoned to the throat and pulled tight over his broad chest, cinched at the waist with a silver belt, the sleeves ending at the elbow over his thick scaled forearms, tight white breeches with a visible bulge at the crotch, tall navy boots",
+   "b": "dragonkin-man/animal-handling",
+   "b_text": "a fitted oxblood suede drover's coat buttoned over his huge chest, the sleeves rolled to the elbow over his thick scaled forearms, snug tan riding breeches with a visible bulge at the crotch, tall brown boots"
+  },
+  {
+   "score": 0.35,
+   "a": "elf-man/mining",
+   "a_text": "a miner's brown leather harness and tool straps crossed over his bare chest, a hammer and chisels hanging from the straps, sooty grey work trousers tight at the thighs with a visible bulge at the crotch, a thick leather belt, heavy iron-capped boots",
+   "b": "orc-man/mining",
+   "b_text": "shirtless, dusty-brown leather suspenders over his bare chest, a rust-red bandana around his neck, tight dusty-brown work trousers with a visible bulge at the crotch, leather knee pads, iron-capped boots"
+  },
+  {
+   "score": 0.35,
+   "a": "human-man/crafting",
+   "a_text": "a snug tan canvas work tunic hugging his thick chest and round belly, the sleeves rolled over thick forearms, a leather tool harness crossed over his chest, a brass-buckled belt hung with tools, tight teal canvas trousers with a visible bulge at the crotch, heavy work boots",
+   "b": "orc-man/nature",
+   "b_text": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots"
+  },
+  {
+   "score": 0.35,
+   "a": "human-man/lore",
+   "a_text": "a fitted ink-stained navy waistcoat buttoned tight over his huge chest, a parchment-cream shirt laced to the throat with the sleeves straining over his huge arms, tight walnut-brown breeches with a visible bulge at the crotch, soft brown boots",
+   "b": "wolfkin-man/unorthodox-melee",
+   "b_text": "a tight short-sleeved violet performer's shirt laced shut and straining over his huge furry chest and arms, a gold-fringed sash, tight brown leather breeches with a visible bulge at the crotch, wrapped boots"
+  },
+  {
+   "score": 0.35,
+   "a": "orc-man/crossbow",
+   "a_text": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots",
+   "b": "orc-man/draconic",
+   "b_text": "a sleeveless high-collared gold-scaled dragon-hide jerkin worn open over his bare green chest, a crown of curved dragon horns, gold armbands, tight black leather breeches with a visible bulge at the crotch, gold-banded boots"
+  },
+  {
+   "score": 0.35,
+   "a": "orc-man/unorthodox-spirit",
+   "a_text": "a fitted rust-red leather jerkin buckled up the front over his broad chest, short sleeves, a leather jug sling crossed over it, tight black breeches with a visible bulge at the crotch, heavy boots",
+   "b": "wolfkin-man/unorthodox-magic",
+   "b_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots"
+  },
+  {
+   "score": 0.34,
+   "a": "catkin-man/unorthodox-melee",
+   "a_text": "a cream linen shirt straining over his round belly and broad calico furry chest, sleeves rolled, a green check apron tied high, tight brown trousers with a visible bulge at the crotch, wooden clogs",
+   "b": "catkin-man/cooking",
+   "b_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.34,
+   "a": "catkin-man/alchemy",
+   "a_text": "a snug buckled charcoal leather alchemist's jerkin stretched over his broad chest and round belly, glowing vials held in leather loops down both rolled sleeves over his grey furry forearms, tight charcoal breeches with a visible bulge at the crotch, heavy buckled boots",
+   "b": "human-man/crafting",
+   "b_text": "a snug tan canvas work tunic hugging his thick chest and round belly, the sleeves rolled over thick forearms, a leather tool harness crossed over his chest, a brass-buckled belt hung with tools, tight teal canvas trousers with a visible bulge at the crotch, heavy work boots"
+  },
+  {
+   "score": 0.34,
+   "a": "dragonkin-man/two-handed-heavy",
+   "a_text": "a cloak stitched from torn enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+   "b": "dragonkin-man/dual-wield",
+   "b_text": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots"
+  },
+  {
+   "score": 0.34,
+   "a": "dragonkin-man/two-handed-heavy",
+   "a_text": "a cloak stitched from torn enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+   "b": "human-man/smithing",
+   "b_text": "a heavy leather-brown smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots"
+  },
+  {
+   "score": 0.34,
+   "a": "dragonkin-man/dual-wield",
+   "a_text": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+   "b": "dragonkin-man/lightning-magic",
+   "b_text": "a skintight storm-grey leather jerkin laced up the front and stretched over his huge chest, sleeveless so his thick scaled arms show, copper rune bracers, tight violet-striped grey breeches with a visible bulge at the crotch, scorched leather boots"
+  },
+  {
+   "score": 0.34,
+   "a": "dragonkin-man/dual-wield",
+   "a_text": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+   "b": "human-man/beast-form",
+   "b_text": "bare-chested, white war-paint stripes across his huge chest and arms, a short grey fur-trimmed leather loincloth over tight dark leather shorts with a visible bulge at the crotch, a wide studded belt, fur-wrapped shins and boots"
+  },
+  {
+   "score": 0.34,
+   "a": "dragonkin-man/dual-wield",
+   "a_text": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+   "b": "orc-man/crossbow",
+   "b_text": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.34,
+   "a": "dragonkin-man/unorthodox-ranged",
+   "a_text": "a fitted red quilted gunner's jacket buttoned tight over his broad scaled chest and round belly, a rocket quiver on his back, tight black trousers with a visible bulge at the crotch, padded boots",
+   "b": "elf-man/unorthodox-spirit",
+   "b_text": "a fitted wine velvet tailcoat buttoned over his broad chest, a lace jabot, black gloves with silver thimble rings, tight black trousers with a visible bulge at the crotch, polished boots"
+  },
+  {
+   "score": 0.34,
+   "a": "dragonkin-man/unorthodox-magic",
+   "a_text": "a fitted silver-and-teal brocade doublet buttoned tight over his scaled chest, a mirror-studded belt, tight teal hose with a visible bulge at the crotch, polished boots",
+   "b": "elf-man/unorthodox-spirit",
+   "b_text": "a fitted wine velvet tailcoat buttoned over his broad chest, a lace jabot, black gloves with silver thimble rings, tight black trousers with a visible bulge at the crotch, polished boots"
+  },
+  {
+   "score": 0.34,
+   "a": "dragonkin-man/unorthodox-magic",
+   "a_text": "a fitted silver-and-teal brocade doublet buttoned tight over his scaled chest, a mirror-studded belt, tight teal hose with a visible bulge at the crotch, polished boots",
+   "b": "wolfkin-man/two-handed-graceful",
+   "b_text": "a fitted midnight-blue brocade kaftan buttoned at the side up to a high collar, tight at the waist, white kid gloves, tight black hose with a visible bulge at the crotch, tall polished boots"
+  },
+  {
+   "score": 0.34,
+   "a": "dragonkin-man/intimidation",
+   "a_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
+   "b": "human-man/unorthodox-magic",
+   "b_text": "a sleeveless black leather vest hanging open over a huge chest and arms covered in living ink tattoos, a broken iron manacle on one wrist, tight grey canvas trousers with a visible bulge at the crotch, heavy black boots"
+  },
+  {
+   "score": 0.34,
+   "a": "dragonkin-man/intimidation",
+   "a_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
+   "b": "human-man/smithing",
+   "b_text": "a heavy leather-brown smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots"
+  },
+  {
+   "score": 0.34,
+   "a": "elf-man/unorthodox-spirit",
+   "a_text": "a fitted wine velvet tailcoat buttoned over his broad chest, a lace jabot, black gloves with silver thimble rings, tight black trousers with a visible bulge at the crotch, polished boots",
+   "b": "wolfkin-man/tailoring",
+   "b_text": "a fitted lavender silk vest buttoned low over his furry chest, a rose-pink cravat, tight cream trousers with a visible bulge at the crotch, polished cream boots"
+  },
+  {
+   "score": 0.34,
+   "a": "elf-man/crafting",
+   "a_text": "a buttoned bottle-green guild smock over his broad chest and round belly, an ochre guild tabard in house colors over it, a brass guild badge on the chest, a leather tool harness over the shoulders, snug brown trousers with a visible bulge at the crotch, sturdy boots",
+   "b": "orc-man/nature",
+   "b_text": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots"
+  },
+  {
+   "score": 0.34,
+   "a": "human-man/unorthodox-magic",
+   "a_text": "a sleeveless black leather vest hanging open over a huge chest and arms covered in living ink tattoos, a broken iron manacle on one wrist, tight grey canvas trousers with a visible bulge at the crotch, heavy black boots",
+   "b": "orc-man/crossbow",
+   "b_text": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.34,
+   "a": "human-man/unorthodox-spirit",
+   "a_text": "a sleeveless grey canvas gravedigger's smock over his broad chest and round belly, a rope belt, tight earth-brown trousers with a visible bulge at the crotch, muddy boots",
+   "b": "human-man/cooking",
+   "b_text": "a tight sleeveless grey wool mess-sergeant's tunic laced at the sides over his broad chest and round belly, a brass regimental badge, a brick-red armband, a long canvas apron tied low, a soft grey forage cap, slate trousers with a visible bulge at the crotch, heavy black boots"
+  },
+  {
+   "score": 0.34,
+   "a": "human-man/unorthodox-spirit",
+   "a_text": "a sleeveless grey canvas gravedigger's smock over his broad chest and round belly, a rope belt, tight earth-brown trousers with a visible bulge at the crotch, muddy boots",
+   "b": "orc-man/animal-handling",
+   "b_text": "a closed straw-yellow smock belted at the waist over his broad chest and round belly, a brown wool shepherd's cloak over his shoulders, snug indigo wool trousers with a visible bulge at the crotch, brown leather boots"
+  },
+  {
+   "score": 0.34,
+   "a": "human-man/tailoring",
+   "a_text": "a fitted plum tailcoat embroidered with gold thread, worn open over a sheer cream silk shirt unlaced to the sternum, tight cream trousers with a visible bulge at the crotch, tall polished plum boots",
+   "b": "wolfkin-man/tailoring",
+   "b_text": "a fitted lavender silk vest buttoned low over his furry chest, a rose-pink cravat, tight cream trousers with a visible bulge at the crotch, polished cream boots"
+  },
+  {
+   "score": 0.34,
+   "a": "human-man/smithing",
+   "a_text": "a heavy leather-brown smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots",
+   "b": "orc-man/crossbow",
+   "b_text": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.34,
+   "a": "human-man/smithing",
+   "a_text": "a heavy leather-brown smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots",
+   "b": "wolfkin-man/two-handed-heavy",
+   "b_text": "a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots"
+  },
+  {
+   "score": 0.34,
+   "a": "orc-man/crossbow",
+   "a_text": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots",
+   "b": "orc-man/unorthodox-spirit",
+   "b_text": "a fitted rust-red leather jerkin buckled up the front over his broad chest, short sleeves, a leather jug sling crossed over it, tight black breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.34,
+   "a": "orc-man/animal-companion",
+   "a_text": "a brown fur shawl over his bare shoulders and hairy chest, a leaf-green wrap at the hips over snug brown leather breeches with a visible bulge at the crotch, a belt of bone beads, fur-wrapped boots",
+   "b": "orc-man/survival",
+   "b_text": "a short faded-green hooded mantle over his shoulders, his scarred chest bare, a rawhide bandolier hung with iron manacles, snug rawhide leggings with a visible bulge at the crotch, fur-wrapped boots"
+  },
+  {
+   "score": 0.34,
+   "a": "orc-man/nature",
+   "a_text": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots",
+   "b": "wolfkin-man/alchemy",
+   "b_text": "a fitted dark teal leather alchemist coat with brass buttons, buttoned to the collarbone and hugging his broad chest and round belly, the sleeves cut short at the elbow over his thick furry forearms, a bandolier of flasks across the chest, fitted dark brown trousers with a visible bulge at the crotch, brass-buckled boots"
+  },
+  {
+   "score": 0.34,
+   "a": "orc-man/athletics",
+   "a_text": "a sleeveless orange undershirt cut in a deep scoop to the sternum and stretched tight over his pecs, tight bark-brown work trousers with a visible bulge at the crotch, a leather tool belt, leather wrist wraps, heavy work boots",
+   "b": "wolfkin-man/athletics",
+   "b_text": "a sleeveless rust-orange work shirt open over his furry chest, woad-dyed canvas work breeches tight at the hips with a visible bulge at the crotch, a wide tan leather belt, leather wrist wraps, scuffed work boots"
+  },
+  {
+   "score": 0.34,
+   "a": "orc-man/athletics",
+   "a_text": "a sleeveless orange undershirt cut in a deep scoop to the sternum and stretched tight over his pecs, tight bark-brown work trousers with a visible bulge at the crotch, a leather tool belt, leather wrist wraps, heavy work boots",
+   "b": "wolfkin-man/cooking",
+   "b_text": "a tight charcoal sleeveless undershirt cut off above his round furry belly, a soot-grey neckerchief, a cleaver tucked in a wide hickory-brown belt, tight charcoal trousers with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.34,
+   "a": "orc-man/animal-handling",
+   "a_text": "a closed straw-yellow smock belted at the waist over his broad chest and round belly, a brown wool shepherd's cloak over his shoulders, snug indigo wool trousers with a visible bulge at the crotch, brown leather boots",
+   "b": "wolfkin-man/unorthodox-ranged",
+   "b_text": "a tight wool sea-smock hugging his broad furry chest and arms, a tarred sailcloth coat tied round his waist, tight canvas trousers with a visible bulge at the crotch, sea boots"
+  },
+  {
+   "score": 0.34,
+   "a": "wolfkin-man/two-handed-heavy",
+   "a_text": "a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots",
+   "b": "wolfkin-man/bow",
+   "b_text": "a moss-green hooded half-cloak over one shoulder, a single khaki quiver strap across his furry chest, a brown leather bracer and archer's glove, tight khaki pants with a visible bulge at the crotch, tall laced leather boots"
+  },
+  {
+   "score": 0.33,
+   "a": "catkin-man/two-handed-heavy",
+   "a_text": "a short teal hussar pelisse trimmed with cream fur slung over one shoulder, a frogged teal dolman unbuttoned to the belly over his hairy chest, bronze bracers, tight brown leather pants with a visible bulge at the crotch, heavy riding boots",
+   "b": "wolfkin-man/two-handed-heavy",
+   "b_text": "a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots"
+  },
+  {
+   "score": 0.33,
+   "a": "catkin-man/dark-magic",
+   "a_text": "a long black coat with deep-teal lining worn open to the waist over his furry chest, gold chains crossing his chest, a gold void-eye clasp at the collar, tight black trousers with a visible bulge at the crotch, black buckled boots",
+   "b": "wolfkin-man/dark-magic",
+   "b_text": "skintight deep-purple leathers laced closed up the front to the collar, hugging his big chest and trim waist, a long sleeveless black coat with bone-trimmed lapels worn open over them, his furry arms bare, a bone-buckled belt, tight purple leather pants with a visible bulge at the crotch, black boots with bone toe caps"
+  },
+  {
+   "score": 0.33,
+   "a": "catkin-man/animal-handling",
+   "a_text": "a faded-indigo work shirt buttoned to the collar and straining over his barrel chest, the sleeves rolled up over his patched furry forearms, a dusty-red bandana at his neck, a saddle-brown leather vest, plain brown trousers with a visible bulge at the crotch, worn riding boots",
+   "b": "orc-man/mining",
+   "b_text": "shirtless, dusty-brown leather suspenders over his bare chest, a rust-red bandana around his neck, tight dusty-brown work trousers with a visible bulge at the crotch, leather knee pads, iron-capped boots"
+  },
+  {
+   "score": 0.33,
+   "a": "catkin-man/alchemy",
+   "a_text": "a snug buckled charcoal leather alchemist's jerkin stretched over his broad chest and round belly, glowing vials held in leather loops down both rolled sleeves over his grey furry forearms, tight charcoal breeches with a visible bulge at the crotch, heavy buckled boots",
+   "b": "human-man/alchemy",
+   "b_text": "bare-chested, a leather vial harness crossed over his broad chest and round belly and hung with glowing green and purple vials, long black leather gloves to the elbow, short brown breeches to the knee with a visible bulge at the crotch, heavy buckled boots"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/two-handed-heavy",
+   "a_text": "a cloak stitched from torn enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+   "b": "orc-man/leadership",
+   "b_text": "a war-red officer's greatcoat with a black fur collar and bronze epaulettes worn open over his bare green chest, an iron gorget, a bone-white sash, tight black leather pants with a visible bulge at the crotch, iron-shod boots"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/two-handed-heavy",
+   "a_text": "a cloak stitched from torn enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+   "b": "wolfkin-man/intimidation",
+   "b_text": "a spiked iron-grey pauldron on one shoulder, black leather straps and a chain crossing his furry chest, an ash-grey cloak, ochre war-paint stripes across his chest fur, a heavy iron-buckled war belt, tight black leather pants with a visible bulge at the crotch, iron-banded boots"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/dual-wield",
+   "a_text": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+   "b": "dragonkin-man/unorthodox-melee",
+   "b_text": "a riveted iron breastplate strapped over his orange-scaled chest, heavy iron pauldrons, a mail skirt over tight leather breeches with a visible bulge at the crotch, iron-capped boots"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/dual-wield",
+   "a_text": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+   "b": "elf-man/mining",
+   "b_text": "a miner's brown leather harness and tool straps crossed over his bare chest, a hammer and chisels hanging from the straps, sooty grey work trousers tight at the thighs with a visible bulge at the crotch, a thick leather belt, heavy iron-capped boots"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/dual-wield",
+   "a_text": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+   "b": "orc-man/polearm",
+   "b_text": "an ochre-yellow tabard with an oxblood stripe over a riveted iron brigandine fitted tight to his huge chest, mail sleeves to the wrist, iron pauldrons and gauntlets, a wide oxblood belt, tight dark leather breeches with a visible bulge at the crotch, iron greaves over heavy boots"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/firearm",
+   "a_text": "a fitted buff leather coat buttoned to the collar, the sleeves torn off at his scaled arms, a powder bandolier, tight buff breeches with a visible bulge at the crotch, tall cavalry boots",
+   "b": "dragonkin-man/animal-handling",
+   "b_text": "a fitted oxblood suede drover's coat buttoned over his huge chest, the sleeves rolled to the elbow over his thick scaled forearms, snug tan riding breeches with a visible bulge at the crotch, tall brown boots"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/unorthodox-ranged",
+   "a_text": "a fitted red quilted gunner's jacket buttoned tight over his broad scaled chest and round belly, a rocket quiver on his back, tight black trousers with a visible bulge at the crotch, padded boots",
+   "b": "dragonkin-man/negotiation",
+   "b_text": "a closed sapphire-blue merchant's greatcoat with a thick brown fur collar, buttoned over his broad chest and round belly, the sleeves turned back at his scaled wrists, a heavy gold chain across his chest, tight black breeches with a visible bulge at the crotch, polished boots"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/unorthodox-ranged",
+   "a_text": "a fitted red quilted gunner's jacket buttoned tight over his broad scaled chest and round belly, a rocket quiver on his back, tight black trousers with a visible bulge at the crotch, padded boots",
+   "b": "elf-man/unorthodox-magic",
+   "b_text": "a fitted ink-black scholar's coat buttoned tight over his broad chest and round belly, a white silk cravat, ink-stained cuffs, a brush case at his hip, tight grey trousers with a visible bulge at the crotch, buckled shoes"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/fire-magic",
+   "a_text": "a fire-dancer's red silk sash wrapped across his bare scaled chest, gold armlets, low-slung black silk trousers with a visible bulge at the crotch, gold-capped boots",
+   "b": "wolfkin-man/artistry",
+   "b_text": "a short gold coin-fringe mantle across his shoulders and bare furry chest, loose white silk dancer's trousers gathered at the ankle with a visible bulge at the crotch, a hot-pink silk sash, gold ankle bells, bare paws"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/lightning-magic",
+   "a_text": "a skintight storm-grey leather jerkin laced up the front and stretched over his huge chest, sleeveless so his thick scaled arms show, copper rune bracers, tight violet-striped grey breeches with a visible bulge at the crotch, scorched leather boots",
+   "b": "orc-man/crossbow",
+   "b_text": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/unorthodox-magic",
+   "a_text": "a fitted silver-and-teal brocade doublet buttoned tight over his scaled chest, a mirror-studded belt, tight teal hose with a visible bulge at the crotch, polished boots",
+   "b": "orc-man/unorthodox-magic",
+   "b_text": "a fitted embroidered crimson deel coat crossed and belted tight over his broad chest and belly, a silver-studded belt, tight dark trousers with a visible bulge at the crotch, upturned felt boots"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/unorthodox-magic",
+   "a_text": "a fitted silver-and-teal brocade doublet buttoned tight over his scaled chest, a mirror-studded belt, tight teal hose with a visible bulge at the crotch, polished boots",
+   "b": "wolfkin-man/tailoring",
+   "b_text": "a fitted lavender silk vest buttoned low over his furry chest, a rose-pink cravat, tight cream trousers with a visible bulge at the crotch, polished cream boots"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/intimidation",
+   "a_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
+   "b": "wolfkin-man/tailoring",
+   "b_text": "a fitted lavender silk vest buttoned low over his furry chest, a rose-pink cravat, tight cream trousers with a visible bulge at the crotch, polished cream boots"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/animal-handling",
+   "a_text": "a fitted oxblood suede drover's coat buttoned over his huge chest, the sleeves rolled to the elbow over his thick scaled forearms, snug tan riding breeches with a visible bulge at the crotch, tall brown boots",
+   "b": "orc-man/nature",
+   "b_text": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-man/doctor",
+   "a_text": "a fitted sleeveless black leather executioner's jerkin buttoned high over his broad chest and belly, his heavy scaled arms bare, a white linen sash wound with bandage rolls, tight brown breeches with a visible bulge at the crotch, sturdy boots",
+   "b": "orc-man/draconic",
+   "b_text": "a sleeveless high-collared gold-scaled dragon-hide jerkin worn open over his bare green chest, a crown of curved dragon horns, gold armbands, tight black leather breeches with a visible bulge at the crotch, gold-banded boots"
+  },
+  {
+   "score": 0.33,
+   "a": "elf-man/weapon-and-shield",
+   "a_text": "a fitted white officer's coat buttoned high with gold epaulettes and royal-blue facings, white gloves, a white cape lined in blue, fitted white breeches with a visible bulge at the crotch, gold-trimmed knee boots",
+   "b": "human-man/leadership",
+   "b_text": "a tailored crimson officer's coat with steel epaulettes and white facings, unbuttoned over a white shirt open at the collar, a steel gorget, white breeches with a visible bulge at the crotch, tall black riding boots"
+  },
+  {
+   "score": 0.33,
+   "a": "elf-man/single-weapon",
+   "a_text": "a buttoned high-collared pearl-grey fencing jacket fitted tight across his broad chest and narrow waist, silver buttons down one side, a short charcoal shoulder cape, tight charcoal breeches with a visible bulge at the crotch, polished black knee boots",
+   "b": "elf-man/animal-handling",
+   "b_text": "a fitted hunter-green stable livery jacket buttoned to the throat and tight across his broad chest, a faded gold crest on the breast, gold piping, tight buff riding breeches with a visible bulge at the crotch, tall polished black riding boots, white riding gloves"
+  },
+  {
+   "score": 0.33,
+   "a": "elf-man/unorthodox-melee",
+   "a_text": "bare-chested, a black leather harness crossed over his huge chest, a long ragged black hip-cloak, tight black leather breeches with a visible bulge at the crotch, black forearm wraps",
+   "b": "orc-man/crossbow",
+   "b_text": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.33,
+   "a": "elf-man/artistry",
+   "a_text": "a fitted wine-red velvet doublet buttoned closed and snug over his broad chest, slashed cream puff sleeves, gold buttons, tight cream hose with a visible bulge at the crotch, soft wine-red ankle boots, a tilted feathered cap",
+   "b": "orc-man/cooking",
+   "b_text": "a tight tomato-red kitchen livery tunic of a noble house with gold piping and short sleeves, buttoned over his broad chest and round belly, a butter-yellow apron tied low, a soft red cap, snug dark trousers with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.33,
+   "a": "human-man/beast-form",
+   "a_text": "bare-chested, white war-paint stripes across his huge chest and arms, a short grey fur-trimmed leather loincloth over tight dark leather shorts with a visible bulge at the crotch, a wide studded belt, fur-wrapped shins and boots",
+   "b": "wolfkin-man/intimidation",
+   "b_text": "a spiked iron-grey pauldron on one shoulder, black leather straps and a chain crossing his furry chest, an ash-grey cloak, ochre war-paint stripes across his chest fur, a heavy iron-buckled war belt, tight black leather pants with a visible bulge at the crotch, iron-banded boots"
+  },
+  {
+   "score": 0.33,
+   "a": "human-man/alchemy",
+   "a_text": "bare-chested, a leather vial harness crossed over his broad chest and round belly and hung with glowing green and purple vials, long black leather gloves to the elbow, short brown breeches to the knee with a visible bulge at the crotch, heavy buckled boots",
+   "b": "orc-man/unorthodox-spirit",
+   "b_text": "a fitted rust-red leather jerkin buckled up the front over his broad chest, short sleeves, a leather jug sling crossed over it, tight black breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.33,
+   "a": "orc-man/two-handed-heavy",
+   "a_text": "a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants with a visible bulge at the crotch, iron greaves and heavy boots",
+   "b": "wolfkin-man/two-handed-heavy",
+   "b_text": "a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots"
+  },
+  {
+   "score": 0.33,
+   "a": "orc-man/two-handed-heavy",
+   "a_text": "a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants with a visible bulge at the crotch, iron greaves and heavy boots",
+   "b": "wolfkin-man/intimidation",
+   "b_text": "a spiked iron-grey pauldron on one shoulder, black leather straps and a chain crossing his furry chest, an ash-grey cloak, ochre war-paint stripes across his chest fur, a heavy iron-buckled war belt, tight black leather pants with a visible bulge at the crotch, iron-banded boots"
+  },
+  {
+   "score": 0.33,
+   "a": "orc-man/elemental-magic",
+   "a_text": "skintight black rune-traced leathers over his broad muscled chest and arms, the runes glowing in four colours, skintight leggings with a visible bulge at the crotch, wrapped boots",
+   "b": "wolfkin-man/elemental-magic",
+   "b_text": "skintight sleeveless ash-charcoal leathers scorched in four colours, a battered steel half-gorget, wrapped furry forearms, tight leggings with a visible bulge at the crotch, wrapped boots"
+  },
+  {
+   "score": 0.33,
+   "a": "orc-man/nature",
+   "a_text": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots",
+   "b": "wolfkin-man/lore",
+   "b_text": "the scholars' guild coat: a fitted deep plum coat buttoned up tight over his broad chest and round belly, the sleeves pushed up his thick furry forearms, a parchment-colored collar band, fitted deep plum trousers with a visible bulge at the crotch, soft black boots"
+  },
+  {
+   "score": 0.33,
+   "a": "wolfkin-man/mining",
+   "a_text": "the miners' guild uniform: a brick-red quilted jacket buttoned to the throat with short sleeves baring his thick furry forearms, the guild's pick badge, a slate-blue leather knee-apron, a brown leather miner's helmet with a candle holder, snug trousers with a visible bulge at the crotch, heavy boots",
+   "b": "wolfkin-man/survival",
+   "b_text": "a hooded brown waxed-leather travel greatcoat buttoned to the throat and belted snug over his barrel chest, the sleeves pushed up his thick furry forearms, a slate wool scarf, a belt of pouches, snug brown trousers with a visible bulge at the crotch, tall laced boots"
+  },
+  {
+   "score": 0.32,
+   "a": "catkin-man/two-handed-heavy",
+   "a_text": "a short teal hussar pelisse trimmed with cream fur slung over one shoulder, a frogged teal dolman unbuttoned to the belly over his hairy chest, bronze bracers, tight brown leather pants with a visible bulge at the crotch, heavy riding boots",
+   "b": "human-man/two-handed-heavy",
+   "b_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots"
+  },
+  {
+   "score": 0.32,
+   "a": "catkin-man/unorthodox-melee",
+   "a_text": "a cream linen shirt straining over his round belly and broad calico furry chest, sleeves rolled, a green check apron tied high, tight brown trousers with a visible bulge at the crotch, wooden clogs",
+   "b": "human-man/unorthodox-melee",
+   "b_text": "a striped navy-and-white sailor's shirt stretched over his broad chest and round belly, sleeves shoved up over tattooed forearms, a red neckerchief, tight canvas sailor's trousers rolled at the calf with a visible bulge at the crotch, bare feet"
+  },
+  {
+   "score": 0.32,
+   "a": "catkin-man/frost-magic",
+   "a_text": "a fitted white long coat buttoned high to the collar and cut close to his slim waist, its sleeves pushed up over his rosetted furry forearms, a loose charcoal scarf, tight charcoal breeches with a visible bulge at the crotch, soft white knee boots",
+   "b": "dragonkin-man/firearm",
+   "b_text": "a fitted buff leather coat buttoned to the collar, the sleeves torn off at his scaled arms, a powder bandolier, tight buff breeches with a visible bulge at the crotch, tall cavalry boots"
+  },
+  {
+   "score": 0.32,
+   "a": "catkin-man/unorthodox-magic",
+   "a_text": "a fitted midnight-blue brocade waistcoat buttoned tight over his round belly and furry chest, a loose cream shirt, a fringed rose shawl, tight black trousers with a visible bulge at the crotch, rings on his claws",
+   "b": "wolfkin-man/unorthodox-magic",
+   "b_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots"
+  },
+  {
+   "score": 0.32,
+   "a": "catkin-man/mining",
+   "a_text": "a short padded leather miner's hood-cape over his head and shoulders, nothing over his furry chest and round belly, a wide leather belt hung with crystal pouches, slate-blue work trousers tight at the hips with a visible bulge at the crotch, heavy black boots",
+   "b": "human-man/crafting",
+   "b_text": "a snug tan canvas work tunic hugging his thick chest and round belly, the sleeves rolled over thick forearms, a leather tool harness crossed over his chest, a brass-buckled belt hung with tools, tight teal canvas trousers with a visible bulge at the crotch, heavy work boots"
+  },
+  {
+   "score": 0.32,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "dragonkin-man/unorthodox-ranged",
+   "b_text": "a fitted red quilted gunner's jacket buttoned tight over his broad scaled chest and round belly, a rocket quiver on his back, tight black trousers with a visible bulge at the crotch, padded boots"
+  },
+  {
+   "score": 0.32,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "dragonkin-man/frost-magic",
+   "b_text": "a closed navy court coat with frost-white fur trim, buttoned to the throat and pulled tight over his broad chest, cinched at the waist with a silver belt, the sleeves ending at the elbow over his thick scaled forearms, tight white breeches with a visible bulge at the crotch, tall navy boots"
+  },
+  {
+   "score": 0.32,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "human-man/unorthodox-melee",
+   "b_text": "a striped navy-and-white sailor's shirt stretched over his broad chest and round belly, sleeves shoved up over tattooed forearms, a red neckerchief, tight canvas sailor's trousers rolled at the calf with a visible bulge at the crotch, bare feet"
+  },
+  {
+   "score": 0.32,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "human-man/crafting",
+   "b_text": "a snug tan canvas work tunic hugging his thick chest and round belly, the sleeves rolled over thick forearms, a leather tool harness crossed over his chest, a brass-buckled belt hung with tools, tight teal canvas trousers with a visible bulge at the crotch, heavy work boots"
+  },
+  {
+   "score": 0.32,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "wolfkin-man/unorthodox-magic",
+   "b_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots"
+  },
+  {
+   "score": 0.32,
+   "a": "catkin-man/doctor",
+   "a_text": "a fitted charcoal surgeon's coat cut close to his torso, its sleeves pushed to the elbow over his chocolate furry forearms, a tight oxblood shirt beneath, fitted black trousers with a visible bulge at the crotch, a brass-buckled belt, tall boots",
+   "b": "wolfkin-man/alchemy",
+   "b_text": "a fitted dark teal leather alchemist coat with brass buttons, buttoned to the collarbone and hugging his broad chest and round belly, the sleeves cut short at the elbow over his thick furry forearms, a bandolier of flasks across the chest, fitted dark brown trousers with a visible bulge at the crotch, brass-buckled boots"
+  },
+  {
+   "score": 0.32,
+   "a": "dragonkin-man/two-handed-heavy",
+   "a_text": "a cloak stitched from torn enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+   "b": "dragonkin-man/mining",
+   "b_text": "an ermine-trimmed lord's cloak thrown over his bare scaled shoulders, his heavy pecs and gut bare, gold chains from his hoard across his chest, a wide gold-buckled belt, tight grey canvas trousers with a visible bulge at the crotch, iron-toed boots"
+  },
+  {
+   "score": 0.32,
+   "a": "dragonkin-man/two-handed-heavy",
+   "a_text": "a cloak stitched from torn enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+   "b": "wolfkin-man/polearm",
+   "b_text": "a blackened-bronze gorget and one bronze pauldron over his furry chest, a long blood-red cloak with a dark fur collar, a wide bronze-buckled war belt, tight dark leather pants with a visible bulge at the crotch, bronze-plated greaves"
+  },
+  {
+   "score": 0.32,
+   "a": "dragonkin-man/weapon-and-shield",
+   "a_text": "a fitted cobalt cavalry jacket with brass frogging buttoned tight over his broad scaled chest, a brass gorget, brass-trimmed gauntlets, a cream half-cape on one shoulder, tight dark leather breeches with a visible bulge at the crotch, tall boots",
+   "b": "elf-man/single-weapon",
+   "b_text": "a buttoned high-collared pearl-grey fencing jacket fitted tight across his broad chest and narrow waist, silver buttons down one side, a short charcoal shoulder cape, tight charcoal breeches with a visible bulge at the crotch, polished black knee boots"
+  },
+  {
+   "score": 0.32,
+   "a": "dragonkin-man/dual-wield",
+   "a_text": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+   "b": "human-man/two-handed-heavy",
+   "b_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots"
+  },
+  {
+   "score": 0.32,
+   "a": "dragonkin-man/dual-wield",
+   "a_text": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+   "b": "human-man/unorthodox-magic",
+   "b_text": "a sleeveless black leather vest hanging open over a huge chest and arms covered in living ink tattoos, a broken iron manacle on one wrist, tight grey canvas trousers with a visible bulge at the crotch, heavy black boots"
+  },
+  {
+   "score": 0.32,
+   "a": "dragonkin-man/unorthodox-melee",
+   "a_text": "a riveted iron breastplate strapped over his orange-scaled chest, heavy iron pauldrons, a mail skirt over tight leather breeches with a visible bulge at the crotch, iron-capped boots",
+   "b": "dragonkin-man/intimidation",
+   "b_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots"
+  },
+  {
+   "score": 0.32,
+   "a": "dragonkin-man/unorthodox-melee",
+   "a_text": "a riveted iron breastplate strapped over his orange-scaled chest, heavy iron pauldrons, a mail skirt over tight leather breeches with a visible bulge at the crotch, iron-capped boots",
+   "b": "orc-man/two-handed-heavy",
+   "b_text": "a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants with a visible bulge at the crotch, iron greaves and heavy boots"
+  },
+  {
+   "score": 0.32,
+   "a": "dragonkin-man/unorthodox-ranged",
+   "a_text": "a fitted red quilted gunner's jacket buttoned tight over his broad scaled chest and round belly, a rocket quiver on his back, tight black trousers with a visible bulge at the crotch, padded boots",
+   "b": "dragonkin-man/doctor",
+   "b_text": "a fitted sleeveless black leather executioner's jerkin buttoned high over his broad chest and belly, his heavy scaled arms bare, a white linen sash wound with bandage rolls, tight brown breeches with a visible bulge at the crotch, sturdy boots"
+  },
+  {
+   "score": 0.32,
+   "a": "dragonkin-man/unorthodox-ranged",
+   "a_text": "a fitted red quilted gunner's jacket buttoned tight over his broad scaled chest and round belly, a rocket quiver on his back, tight black trousers with a visible bulge at the crotch, padded boots",
+   "b": "human-man/two-handed-graceful",
+   "b_text": "a fitted sleeveless quilted crimson arming jacket laced up both sides over his broad chest, his big arms bare to black leather vambraces, a black leather two-hander baldric across his back, tight black hose with a visible bulge at the crotch, tall black boots"
+  },
+  {
+   "score": 0.32,
+   "a": "dragonkin-man/holy",
+   "a_text": "a gilded muscle cuirass over his bare scaled arms, a white pleated linen war-skirt of pteruges over tight white breeches with a visible bulge at the crotch, a short teal cape, gold greaves, a crested gilded helm under one arm",
+   "b": "wolfkin-man/draconic",
+   "b_text": "a sleeveless black boiled-leather cuirass embossed with a coiled dragon, his furry arms bare, a red leather war-skirt, tight leather breeches with a visible bulge at the crotch, iron greaves"
+  },
+  {
+   "score": 0.32,
+   "a": "dragonkin-man/leadership",
+   "a_text": "a fitted charcoal artillery officer's coat with red facings and turned-back skirts, buttoned over his huge chest, a black tricorne between his horns, a spyglass on a baldric, buff breeches with a visible bulge at the crotch, black gaiters",
+   "b": "wolfkin-man/firearm",
+   "b_text": "a blue grenadier's coat with red facings hanging open over his huge furry chest, a tall mitre cap between his ears, a bandolier of grenadoes, tight white breeches with a visible bulge at the crotch, black gaiters"
+  },
+  {
+   "score": 0.32,
+   "a": "dragonkin-man/intimidation",
+   "a_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
+   "b": "orc-man/mining",
+   "b_text": "shirtless, dusty-brown leather suspenders over his bare chest, a rust-red bandana around his neck, tight dusty-brown work trousers with a visible bulge at the crotch, leather knee pads, iron-capped boots"
+  },
+  {
+   "score": 0.32,
+   "a": "elf-man/single-weapon",
+   "a_text": "a buttoned high-collared pearl-grey fencing jacket fitted tight across his broad chest and narrow waist, silver buttons down one side, a short charcoal shoulder cape, tight charcoal breeches with a visible bulge at the crotch, polished black knee boots",
+   "b": "elf-man/unorthodox-spirit",
+   "b_text": "a fitted wine velvet tailcoat buttoned over his broad chest, a lace jabot, black gloves with silver thimble rings, tight black trousers with a visible bulge at the crotch, polished boots"
+  },
+  {
+   "score": 0.32,
+   "a": "elf-man/unorthodox-melee",
+   "a_text": "bare-chested, a black leather harness crossed over his huge chest, a long ragged black hip-cloak, tight black leather breeches with a visible bulge at the crotch, black forearm wraps",
+   "b": "human-man/alchemy",
+   "b_text": "bare-chested, a leather vial harness crossed over his broad chest and round belly and hung with glowing green and purple vials, long black leather gloves to the elbow, short brown breeches to the knee with a visible bulge at the crotch, heavy buckled boots"
+  },
+  {
+   "score": 0.32,
+   "a": "elf-man/lightning-magic",
+   "a_text": "a sleeveless storm-grey fitted bodysuit hugging his chest, a short open copper-trimmed coat over it with the sleeves pushed up to show his tattooed forearms, copper bracers, a studded black belt, the bodysuit tight over his thighs with a visible bulge at the crotch, heavy black boots",
+   "b": "human-man/two-handed-heavy",
+   "b_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots"
+  },
+  {
+   "score": 0.32,
+   "a": "elf-man/unorthodox-magic",
+   "a_text": "a fitted ink-black scholar's coat buttoned tight over his broad chest and round belly, a white silk cravat, ink-stained cuffs, a brush case at his hip, tight grey trousers with a visible bulge at the crotch, buckled shoes",
+   "b": "human-man/crossbow",
+   "b_text": "a short navy marine's jacket buttoned tight across his huge chest, red cuffs, crossed white belts, a black tarred round hat, heavy cuffed leather gauntlets, tight white duck trousers with a visible bulge at the crotch, buckled black shoes"
+  },
+  {
+   "score": 0.32,
+   "a": "elf-man/unorthodox-magic",
+   "a_text": "a fitted ink-black scholar's coat buttoned tight over his broad chest and round belly, a white silk cravat, ink-stained cuffs, a brush case at his hip, tight grey trousers with a visible bulge at the crotch, buckled shoes",
+   "b": "wolfkin-man/lore",
+   "b_text": "the scholars' guild coat: a fitted deep plum coat buttoned up tight over his broad chest and round belly, the sleeves pushed up his thick furry forearms, a parchment-colored collar band, fitted deep plum trousers with a visible bulge at the crotch, soft black boots"
+  },
+  {
+   "score": 0.32,
+   "a": "elf-man/faith",
+   "a_text": "bare-chested under an open grey wool mantle, scripture ribbons pinned across his chest and arms, light chains of vow crossed over his chest, a rope belt over tight leather breeches with a visible bulge at the crotch, bare feet",
+   "b": "human-man/beast-form",
+   "b_text": "bare-chested, white war-paint stripes across his huge chest and arms, a short grey fur-trimmed leather loincloth over tight dark leather shorts with a visible bulge at the crotch, a wide studded belt, fur-wrapped shins and boots"
+  },
+  {
+   "score": 0.32,
+   "a": "elf-man/unorthodox-spirit",
+   "a_text": "a fitted wine velvet tailcoat buttoned over his broad chest, a lace jabot, black gloves with silver thimble rings, tight black trousers with a visible bulge at the crotch, polished boots",
+   "b": "elf-man/animal-handling",
+   "b_text": "a fitted hunter-green stable livery jacket buttoned to the throat and tight across his broad chest, a faded gold crest on the breast, gold piping, tight buff riding breeches with a visible bulge at the crotch, tall polished black riding boots, white riding gloves"
+  },
+  {
+   "score": 0.32,
+   "a": "elf-man/survival",
+   "a_text": "a fitted hooded tunic sewn all over with strips of moss and bark, laced tight to the throat, a rust scarf, tight leather pants with a visible bulge at the crotch, wrapped boots",
+   "b": "human-man/survival",
+   "b_text": "a grey fur mantle over his shoulders, a fitted lichen-olive linen shirt laced to the throat and tight across his scarred chest, brown leather suspenders, tight brown leather pants with a visible bulge at the crotch, fur-wrapped boots"
+  },
+  {
+   "score": 0.32,
+   "a": "elf-man/animal-handling",
+   "a_text": "a fitted hunter-green stable livery jacket buttoned to the throat and tight across his broad chest, a faded gold crest on the breast, gold piping, tight buff riding breeches with a visible bulge at the crotch, tall polished black riding boots, white riding gloves",
+   "b": "wolfkin-man/two-handed-graceful",
+   "b_text": "a fitted midnight-blue brocade kaftan buttoned at the side up to a high collar, tight at the waist, white kid gloves, tight black hose with a visible bulge at the crotch, tall polished boots"
+  },
+  {
+   "score": 0.32,
+   "a": "human-man/two-handed-heavy",
+   "a_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots",
+   "b": "human-man/unorthodox-magic",
+   "b_text": "a sleeveless black leather vest hanging open over a huge chest and arms covered in living ink tattoos, a broken iron manacle on one wrist, tight grey canvas trousers with a visible bulge at the crotch, heavy black boots"
+  },
+  {
+   "score": 0.32,
+   "a": "human-man/two-handed-heavy",
+   "a_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots",
+   "b": "human-man/smithing",
+   "b_text": "a heavy leather-brown smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots"
+  },
+  {
+   "score": 0.32,
+   "a": "human-man/two-handed-heavy",
+   "a_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots",
+   "b": "orc-man/dual-wield",
+   "b_text": "a cropped sleeveless olive vest hanging open over his cut abs, brass-studded black leather bracers, a low-slung black belt with a brass buckle, tight black leather pants with a visible bulge at the crotch, black boots"
+  },
+  {
+   "score": 0.32,
+   "a": "human-man/two-handed-heavy",
+   "a_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots",
+   "b": "orc-man/unorthodox-spirit",
+   "b_text": "a fitted rust-red leather jerkin buckled up the front over his broad chest, short sleeves, a leather jug sling crossed over it, tight black breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.32,
+   "a": "human-man/two-handed-heavy",
+   "a_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots",
+   "b": "orc-man/intimidation",
+   "b_text": "a sleeveless black provost's buff coat buttoned to the throat over his massive chest, a blood-red armband, an iron gorget, spiked iron knuckle gauntlets, tight black leather pants with a visible bulge at the crotch, iron-capped boots"
+  },
+  {
+   "score": 0.32,
+   "a": "human-man/two-handed-heavy",
+   "a_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots",
+   "b": "wolfkin-man/intimidation",
+   "b_text": "a spiked iron-grey pauldron on one shoulder, black leather straps and a chain crossing his furry chest, an ash-grey cloak, ochre war-paint stripes across his chest fur, a heavy iron-buckled war belt, tight black leather pants with a visible bulge at the crotch, iron-banded boots"
+  },
+  {
+   "score": 0.32,
+   "a": "human-man/single-weapon",
+   "a_text": "a cream poet shirt with billowing sleeves, open to the navel over big pecs, a short royal-blue cape over one shoulder pinned with a gold clasp, a gold-buckled belt, tight cream breeches with a visible bulge at the crotch, tall polished blue boots",
+   "b": "wolfkin-man/single-weapon",
+   "b_text": "a short royal-blue velvet cape over one shoulder, fastened by a silver chain across his bare furry chest, a wide silver-buckled baldric, tight white riding breeches with a visible bulge at the crotch, tall bucket-top boots"
+  },
+  {
+   "score": 0.32,
+   "a": "human-man/beast-form",
+   "a_text": "bare-chested, white war-paint stripes across his huge chest and arms, a short grey fur-trimmed leather loincloth over tight dark leather shorts with a visible bulge at the crotch, a wide studded belt, fur-wrapped shins and boots",
+   "b": "human-man/elemental-magic",
+   "b_text": "a sleeveless quilted battle-robe quartered in four colours, cut tight across his huge chest, a wide leather belt hung with four elemental charms, tight dark trousers with a visible bulge at the crotch, wrapped boots"
+  },
+  {
+   "score": 0.32,
+   "a": "human-man/unorthodox-melee",
+   "a_text": "a striped navy-and-white sailor's shirt stretched over his broad chest and round belly, sleeves shoved up over tattooed forearms, a red neckerchief, tight canvas sailor's trousers rolled at the calf with a visible bulge at the crotch, bare feet",
+   "b": "orc-man/nature",
+   "b_text": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots"
+  },
+  {
+   "score": 0.32,
+   "a": "human-man/unorthodox-spirit",
+   "a_text": "a sleeveless grey canvas gravedigger's smock over his broad chest and round belly, a rope belt, tight earth-brown trousers with a visible bulge at the crotch, muddy boots",
+   "b": "wolfkin-man/unorthodox-magic",
+   "b_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots"
+  },
+  {
+   "score": 0.32,
+   "a": "human-man/survival",
+   "a_text": "a grey fur mantle over his shoulders, a fitted lichen-olive linen shirt laced to the throat and tight across his scarred chest, brown leather suspenders, tight brown leather pants with a visible bulge at the crotch, fur-wrapped boots",
+   "b": "wolfkin-man/two-handed-heavy",
+   "b_text": "a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots"
+  },
+  {
+   "score": 0.32,
+   "a": "human-man/intimidation",
+   "a_text": "a black regimental coat with the sleeves torn off, hanging open over his tattooed pecs and abs, tarnished brass epaulettes, a blood-red sash, tight black leather pants with a visible bulge at the crotch, iron-studded black boots",
+   "b": "orc-man/leadership",
+   "b_text": "a war-red officer's greatcoat with a black fur collar and bronze epaulettes worn open over his bare green chest, an iron gorget, a bone-white sash, tight black leather pants with a visible bulge at the crotch, iron-shod boots"
+  },
+  {
+   "score": 0.32,
+   "a": "human-man/intimidation",
+   "a_text": "a black regimental coat with the sleeves torn off, hanging open over his tattooed pecs and abs, tarnished brass epaulettes, a blood-red sash, tight black leather pants with a visible bulge at the crotch, iron-studded black boots",
+   "b": "orc-man/intimidation",
+   "b_text": "a sleeveless black provost's buff coat buttoned to the throat over his massive chest, a blood-red armband, an iron gorget, spiked iron knuckle gauntlets, tight black leather pants with a visible bulge at the crotch, iron-capped boots"
+  },
+  {
+   "score": 0.32,
+   "a": "orc-man/two-handed-heavy",
+   "a_text": "a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants with a visible bulge at the crotch, iron greaves and heavy boots",
+   "b": "wolfkin-man/frost-magic",
+   "b_text": "an ice-blue fur-trimmed mantle over furry shoulders, a fitted white sleeveless tunic slit open down his furry chest, silver clasps, tight ice-blue pants with a visible bulge at the crotch, white fur-cuffed boots"
+  },
+  {
+   "score": 0.32,
+   "a": "orc-man/cooking",
+   "a_text": "a tight tomato-red kitchen livery tunic of a noble house with gold piping and short sleeves, buttoned over his broad chest and round belly, a butter-yellow apron tied low, a soft red cap, snug dark trousers with a visible bulge at the crotch, heavy boots",
+   "b": "wolfkin-man/unorthodox-magic",
+   "b_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots"
+  },
+  {
+   "score": 0.32,
+   "a": "orc-man/crafting",
+   "a_text": "a canvas-tan work shirt with one sleeve and shoulder torn away, baring half his chest, a leather-brown tool apron slung low at the hips, snug canvas-tan trousers with a visible bulge at the crotch, copper wrist cuffs, copper-riveted boots",
+   "b": "wolfkin-man/athletics",
+   "b_text": "a sleeveless rust-orange work shirt open over his furry chest, woad-dyed canvas work breeches tight at the hips with a visible bulge at the crotch, a wide tan leather belt, leather wrist wraps, scuffed work boots"
+  },
+  {
+   "score": 0.32,
+   "a": "wolfkin-man/two-handed-heavy",
+   "a_text": "a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots",
+   "b": "wolfkin-man/frost-magic",
+   "b_text": "an ice-blue fur-trimmed mantle over furry shoulders, a fitted white sleeveless tunic slit open down his furry chest, silver clasps, tight ice-blue pants with a visible bulge at the crotch, white fur-cuffed boots"
+  },
+  {
+   "score": 0.32,
+   "a": "wolfkin-man/throwing",
+   "a_text": "a teal sleeveless vest hanging open, black leather straps crossing his furry chest and wrapped around his arms, a sand-colored sash, tight black pants with a visible bulge at the crotch, wrapped shins and sandals",
+   "b": "wolfkin-man/animal-handling",
+   "b_text": "skintight black suede riding leathers: a sleeveless laced suede vest painted on over his big chest and trim waist, his furry arms bare, tight black suede riding pants with a visible bulge at the crotch, chestnut leather chaps with silver conchos, tall riding boots"
+  },
+  {
+   "score": 0.32,
+   "a": "wolfkin-man/nature",
+   "a_text": "a leaf-green sleeveless tunic laced loosely open over his furry chest, a cream shawl, a bark-brown leather belt hung with pouches, snug brown trousers with a visible bulge at the crotch, wrapped leather boots",
+   "b": "wolfkin-man/survival",
+   "b_text": "a hooded brown waxed-leather travel greatcoat buttoned to the throat and belted snug over his barrel chest, the sleeves pushed up his thick furry forearms, a slate wool scarf, a belt of pouches, snug brown trousers with a visible bulge at the crotch, tall laced boots"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-man/unorthodox-melee",
+   "a_text": "a cream linen shirt straining over his round belly and broad calico furry chest, sleeves rolled, a green check apron tied high, tight brown trousers with a visible bulge at the crotch, wooden clogs",
+   "b": "catkin-man/unorthodox-magic",
+   "b_text": "a fitted midnight-blue brocade waistcoat buttoned tight over his round belly and furry chest, a loose cream shirt, a fringed rose shawl, tight black trousers with a visible bulge at the crotch, rings on his claws"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-man/firearm",
+   "a_text": "a sleeveless artillery-blue gunner's jacket with brass-buttoned flaps hanging open over his bare furry lion chest, his mane spilling over the collar, a black powder bandolier, tight black breeches with a visible bulge at the crotch, cuffed boots",
+   "b": "human-man/firearm",
+   "b_text": "bare-chested and powder-blackened, a crossed powder-horn bandolier over his chest, a red waist sash, tight grey breeches with a visible bulge at the crotch, cuffed boots, a battered tricorne"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-man/dark-magic",
+   "a_text": "a long black coat with deep-teal lining worn open to the waist over his furry chest, gold chains crossing his chest, a gold void-eye clasp at the collar, tight black trousers with a visible bulge at the crotch, black buckled boots",
+   "b": "wolfkin-man/lore",
+   "b_text": "the scholars' guild coat: a fitted deep plum coat buttoned up tight over his broad chest and round belly, the sleeves pushed up his thick furry forearms, a parchment-colored collar band, fitted deep plum trousers with a visible bulge at the crotch, soft black boots"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-man/blood-magic",
+   "a_text": "a crimson leather harness crossed over his bare furry caracal chest, a black loincloth over tight black shorts with a visible bulge at the crotch, gold arm rings, red-stained wraps on his paws",
+   "b": "catkin-man/animal-companion",
+   "b_text": "a crossed leather beast-handler's harness with rust-orange buckles over his furry chest, a short dark leather kilt split at the front over fitted leather shorts with a visible bulge at the crotch, leather forearm guards, wrapped shins, bare paws"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-man/unorthodox-magic",
+   "a_text": "a fitted midnight-blue brocade waistcoat buttoned tight over his round belly and furry chest, a loose cream shirt, a fringed rose shawl, tight black trousers with a visible bulge at the crotch, rings on his claws",
+   "b": "dragonkin-man/unorthodox-ranged",
+   "b_text": "a fitted red quilted gunner's jacket buttoned tight over his broad scaled chest and round belly, a rocket quiver on his back, tight black trousers with a visible bulge at the crotch, padded boots"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-man/athletics",
+   "a_text": "shirtless, his spotted furry chest and belly on show, a sky-blue cloth sash knotted at the waist, tight dusty-khaki work trousers with a visible bulge at the crotch, leather wrist wraps, dusty work boots",
+   "b": "orc-man/mining",
+   "b_text": "shirtless, dusty-brown leather suspenders over his bare chest, a rust-red bandana around his neck, tight dusty-brown work trousers with a visible bulge at the crotch, leather knee pads, iron-capped boots"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-man/athletics",
+   "a_text": "shirtless, his spotted furry chest and belly on show, a sky-blue cloth sash knotted at the waist, tight dusty-khaki work trousers with a visible bulge at the crotch, leather wrist wraps, dusty work boots",
+   "b": "wolfkin-man/athletics",
+   "b_text": "a sleeveless rust-orange work shirt open over his furry chest, woad-dyed canvas work breeches tight at the hips with a visible bulge at the crotch, a wide tan leather belt, leather wrist wraps, scuffed work boots"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "catkin-man/doctor",
+   "b_text": "a fitted charcoal surgeon's coat cut close to his torso, its sleeves pushed to the elbow over his chocolate furry forearms, a tight oxblood shirt beneath, fitted black trousers with a visible bulge at the crotch, a brass-buckled belt, tall boots"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "human-man/cooking",
+   "b_text": "a tight sleeveless grey wool mess-sergeant's tunic laced at the sides over his broad chest and round belly, a brass regimental badge, a brick-red armband, a long canvas apron tied low, a soft grey forage cap, slate trousers with a visible bulge at the crotch, heavy black boots"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-man/tailoring",
+   "a_text": "a black corset vest laced tight over a high-collared fitted plum silk shirt, the silk sleeves pushed up over his lilac-grey furry forearms, a tape measure worn like a sash, fitted plum trousers with a visible bulge at the crotch, pointed silver-buckled shoes",
+   "b": "catkin-man/doctor",
+   "b_text": "a fitted charcoal surgeon's coat cut close to his torso, its sleeves pushed to the elbow over his chocolate furry forearms, a tight oxblood shirt beneath, fitted black trousers with a visible bulge at the crotch, a brass-buckled belt, tall boots"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-man/intimidation",
+   "a_text": "a knee-length black leather brigandine coat studded with iron rivets, buckled tight over his broad chest, a mail coif pushed back off his ears, studded leather gloves, a bruise-purple sash, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+   "b": "dragonkin-man/intimidation",
+   "b_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-man/doctor",
+   "a_text": "a fitted charcoal surgeon's coat cut close to his torso, its sleeves pushed to the elbow over his chocolate furry forearms, a tight oxblood shirt beneath, fitted black trousers with a visible bulge at the crotch, a brass-buckled belt, tall boots",
+   "b": "wolfkin-man/lore",
+   "b_text": "the scholars' guild coat: a fitted deep plum coat buttoned up tight over his broad chest and round belly, the sleeves pushed up his thick furry forearms, a parchment-colored collar band, fitted deep plum trousers with a visible bulge at the crotch, soft black boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/two-handed-heavy",
+   "a_text": "a cloak stitched from torn enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+   "b": "human-man/two-handed-heavy",
+   "b_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/two-handed-heavy",
+   "a_text": "a cloak stitched from torn enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+   "b": "human-man/intimidation",
+   "b_text": "a black regimental coat with the sleeves torn off, hanging open over his tattooed pecs and abs, tarnished brass epaulettes, a blood-red sash, tight black leather pants with a visible bulge at the crotch, iron-studded black boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/two-handed-heavy",
+   "a_text": "a cloak stitched from torn enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+   "b": "orc-man/fire-magic",
+   "b_text": "an open sleeveless ember-orange robe slipping off his shoulders over his hairy chest and gut, a soot-black belt with a brass buckle slung under the belly, tight soot-black leather pants with a visible bulge at the crotch, brass-capped boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/two-handed-graceful",
+   "a_text": "a sleeveless jade silk tunic with a keyhole cut-out from the collar to the navel over his pearl-scaled chest, a gold collar, a gold sash, tight white trousers with a visible bulge at the crotch, gold ankle cuffs, bare clawed feet",
+   "b": "orc-man/holy",
+   "b_text": "white silk vestments slit open from collar to navel over his chest, a royal-purple stole embroidered in gold, gold arm cuffs, a gold-chained belt, fitted white trousers with a visible bulge at the crotch, gold-laced sandals"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/polearm",
+   "a_text": "an open-chested black and gold warlord coat with a high collar and long tails, a gold pauldron on one shoulder, a wide crimson sash, fitted black leather pants with a visible bulge at the crotch, armored boots",
+   "b": "elf-man/polearm",
+   "b_text": "jade-lacquered leaf-scale lamellar over a fitted black gambeson that hugs his broad chest, bronze-edged shoulder plates, a black sash, fitted black leather pants with a visible bulge at the crotch, lamellar greaves over black boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/dual-wield",
+   "a_text": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+   "b": "wolfkin-man/intimidation",
+   "b_text": "a spiked iron-grey pauldron on one shoulder, black leather straps and a chain crossing his furry chest, an ash-grey cloak, ochre war-paint stripes across his chest fur, a heavy iron-buckled war belt, tight black leather pants with a visible bulge at the crotch, iron-banded boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/unorthodox-ranged",
+   "a_text": "a fitted red quilted gunner's jacket buttoned tight over his broad scaled chest and round belly, a rocket quiver on his back, tight black trousers with a visible bulge at the crotch, padded boots",
+   "b": "human-man/unorthodox-spirit",
+   "b_text": "a sleeveless grey canvas gravedigger's smock over his broad chest and round belly, a rope belt, tight earth-brown trousers with a visible bulge at the crotch, muddy boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/unorthodox-ranged",
+   "a_text": "a fitted red quilted gunner's jacket buttoned tight over his broad scaled chest and round belly, a rocket quiver on his back, tight black trousers with a visible bulge at the crotch, padded boots",
+   "b": "orc-man/cooking",
+   "b_text": "a tight tomato-red kitchen livery tunic of a noble house with gold piping and short sleeves, buttoned over his broad chest and round belly, a butter-yellow apron tied low, a soft red cap, snug dark trousers with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/fire-magic",
+   "a_text": "a fire-dancer's red silk sash wrapped across his bare scaled chest, gold armlets, low-slung black silk trousers with a visible bulge at the crotch, gold-capped boots",
+   "b": "dragonkin-man/intimidation",
+   "b_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/blood-magic",
+   "a_text": "blackened half-plate over his obsidian-scaled chest, blood runes painted on his bare scaled arms, a high-collared crimson half-cape, tight black leather breeches with a visible bulge at the crotch, black greaves",
+   "b": "orc-man/draconic",
+   "b_text": "a sleeveless high-collared gold-scaled dragon-hide jerkin worn open over his bare green chest, a crown of curved dragon horns, gold armbands, tight black leather breeches with a visible bulge at the crotch, gold-banded boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/unorthodox-spirit",
+   "a_text": "a fitted black steward's tailcoat with gold buttons tight over his huge scaled chest, a white cravat, a coin-purse chain, tight black trousers with a visible bulge at the crotch, polished shoes",
+   "b": "elf-man/unorthodox-magic",
+   "b_text": "a fitted ink-black scholar's coat buttoned tight over his broad chest and round belly, a white silk cravat, ink-stained cuffs, a brush case at his hip, tight grey trousers with a visible bulge at the crotch, buckled shoes"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/unorthodox-spirit",
+   "a_text": "a fitted black steward's tailcoat with gold buttons tight over his huge scaled chest, a white cravat, a coin-purse chain, tight black trousers with a visible bulge at the crotch, polished shoes",
+   "b": "elf-man/unorthodox-spirit",
+   "b_text": "a fitted wine velvet tailcoat buttoned over his broad chest, a lace jabot, black gloves with silver thimble rings, tight black trousers with a visible bulge at the crotch, polished boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/mining",
+   "a_text": "an ermine-trimmed lord's cloak thrown over his bare scaled shoulders, his heavy pecs and gut bare, gold chains from his hoard across his chest, a wide gold-buckled belt, tight grey canvas trousers with a visible bulge at the crotch, iron-toed boots",
+   "b": "dragonkin-man/intimidation",
+   "b_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/negotiation",
+   "a_text": "a closed sapphire-blue merchant's greatcoat with a thick brown fur collar, buttoned over his broad chest and round belly, the sleeves turned back at his scaled wrists, a heavy gold chain across his chest, tight black breeches with a visible bulge at the crotch, polished boots",
+   "b": "dragonkin-man/doctor",
+   "b_text": "a fitted sleeveless black leather executioner's jerkin buttoned high over his broad chest and belly, his heavy scaled arms bare, a white linen sash wound with bandage rolls, tight brown breeches with a visible bulge at the crotch, sturdy boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/negotiation",
+   "a_text": "a closed sapphire-blue merchant's greatcoat with a thick brown fur collar, buttoned over his broad chest and round belly, the sleeves turned back at his scaled wrists, a heavy gold chain across his chest, tight black breeches with a visible bulge at the crotch, polished boots",
+   "b": "wolfkin-man/lore",
+   "b_text": "the scholars' guild coat: a fitted deep plum coat buttoned up tight over his broad chest and round belly, the sleeves pushed up his thick furry forearms, a parchment-colored collar band, fitted deep plum trousers with a visible bulge at the crotch, soft black boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/intimidation",
+   "a_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
+   "b": "human-man/two-handed-heavy",
+   "b_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/intimidation",
+   "a_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
+   "b": "orc-man/draconic",
+   "b_text": "a sleeveless high-collared gold-scaled dragon-hide jerkin worn open over his bare green chest, a crown of curved dragon horns, gold armbands, tight black leather breeches with a visible bulge at the crotch, gold-banded boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/smithing",
+   "a_text": "only low-slung cream linen work trousers rolled to the knee, held with a copper-buckled belt, with a visible bulge at the crotch, a copper chain with a hammer charm on his bare scaled chest, a sweat cloth tucked in the belt, bare clawed feet",
+   "b": "orc-man/alchemy",
+   "b_text": "a long stained linen alchemist's smock worn open over his bare chest and gut, a leather belt of vials slung under his gut, snug dark trousers with a visible bulge at the crotch, copper-buckled boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/animal-handling",
+   "a_text": "a fitted oxblood suede drover's coat buttoned over his huge chest, the sleeves rolled to the elbow over his thick scaled forearms, snug tan riding breeches with a visible bulge at the crotch, tall brown boots",
+   "b": "wolfkin-man/alchemy",
+   "b_text": "a fitted dark teal leather alchemist coat with brass buttons, buttoned to the collarbone and hugging his broad chest and round belly, the sleeves cut short at the elbow over his thick furry forearms, a bandolier of flasks across the chest, fitted dark brown trousers with a visible bulge at the crotch, brass-buckled boots"
+  },
+  {
+   "score": 0.31,
+   "a": "dragonkin-man/doctor",
+   "a_text": "a fitted sleeveless black leather executioner's jerkin buttoned high over his broad chest and belly, his heavy scaled arms bare, a white linen sash wound with bandage rolls, tight brown breeches with a visible bulge at the crotch, sturdy boots",
+   "b": "human-man/alchemy",
+   "b_text": "bare-chested, a leather vial harness crossed over his broad chest and round belly and hung with glowing green and purple vials, long black leather gloves to the elbow, short brown breeches to the knee with a visible bulge at the crotch, heavy buckled boots"
+  },
+  {
+   "score": 0.31,
+   "a": "elf-man/unorthodox-melee",
+   "a_text": "bare-chested, a black leather harness crossed over his huge chest, a long ragged black hip-cloak, tight black leather breeches with a visible bulge at the crotch, black forearm wraps",
+   "b": "elf-man/faith",
+   "b_text": "bare-chested under an open grey wool mantle, scripture ribbons pinned across his chest and arms, light chains of vow crossed over his chest, a rope belt over tight leather breeches with a visible bulge at the crotch, bare feet"
+  },
+  {
+   "score": 0.31,
+   "a": "elf-man/throwing",
+   "a_text": "a cropped black leather jerkin baring his abs, teal arm wraps, a brass-studded bandolier across his chest, tight black leather pants with teal wraps at the calves and a visible bulge at the crotch, black ankle boots",
+   "b": "human-man/intimidation",
+   "b_text": "a black regimental coat with the sleeves torn off, hanging open over his tattooed pecs and abs, tarnished brass epaulettes, a blood-red sash, tight black leather pants with a visible bulge at the crotch, iron-studded black boots"
+  },
+  {
+   "score": 0.31,
+   "a": "elf-man/unorthodox-magic",
+   "a_text": "a fitted ink-black scholar's coat buttoned tight over his broad chest and round belly, a white silk cravat, ink-stained cuffs, a brush case at his hip, tight grey trousers with a visible bulge at the crotch, buckled shoes",
+   "b": "elf-man/tailoring",
+   "b_text": "a tailored deep-emerald waistcoat buttoned tight across his broad chest, a crisp white linen shirt snug over his shoulders and arms with gartered sleeves, a black ribbon tie at the collar, fitted black trousers with a visible bulge at the crotch, black buckled shoes"
+  },
+  {
+   "score": 0.31,
+   "a": "elf-man/unorthodox-magic",
+   "a_text": "a fitted ink-black scholar's coat buttoned tight over his broad chest and round belly, a white silk cravat, ink-stained cuffs, a brush case at his hip, tight grey trousers with a visible bulge at the crotch, buckled shoes",
+   "b": "wolfkin-man/unorthodox-magic",
+   "b_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots"
+  },
+  {
+   "score": 0.31,
+   "a": "elf-man/unorthodox-spirit",
+   "a_text": "a fitted wine velvet tailcoat buttoned over his broad chest, a lace jabot, black gloves with silver thimble rings, tight black trousers with a visible bulge at the crotch, polished boots",
+   "b": "wolfkin-man/two-handed-graceful",
+   "b_text": "a fitted midnight-blue brocade kaftan buttoned at the side up to a high collar, tight at the waist, white kid gloves, tight black hose with a visible bulge at the crotch, tall polished boots"
+  },
+  {
+   "score": 0.31,
+   "a": "elf-man/unorthodox-spirit",
+   "a_text": "a fitted wine velvet tailcoat buttoned over his broad chest, a lace jabot, black gloves with silver thimble rings, tight black trousers with a visible bulge at the crotch, polished boots",
+   "b": "wolfkin-man/unorthodox-magic",
+   "b_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots"
+  },
+  {
+   "score": 0.31,
+   "a": "elf-man/mining",
+   "a_text": "a miner's brown leather harness and tool straps crossed over his bare chest, a hammer and chisels hanging from the straps, sooty grey work trousers tight at the thighs with a visible bulge at the crotch, a thick leather belt, heavy iron-capped boots",
+   "b": "orc-man/athletics",
+   "b_text": "a sleeveless orange undershirt cut in a deep scoop to the sternum and stretched tight over his pecs, tight bark-brown work trousers with a visible bulge at the crotch, a leather tool belt, leather wrist wraps, heavy work boots"
+  },
+  {
+   "score": 0.31,
+   "a": "elf-man/crafting",
+   "a_text": "a buttoned bottle-green guild smock over his broad chest and round belly, an ochre guild tabard in house colors over it, a brass guild badge on the chest, a leather tool harness over the shoulders, snug brown trousers with a visible bulge at the crotch, sturdy boots",
+   "b": "human-man/unorthodox-spirit",
+   "b_text": "a sleeveless grey canvas gravedigger's smock over his broad chest and round belly, a rope belt, tight earth-brown trousers with a visible bulge at the crotch, muddy boots"
+  },
+  {
+   "score": 0.31,
+   "a": "elf-man/negotiation",
+   "a_text": "a tight-cut long saffron brocade merchant's coat buttoned from throat to waist and fitted close over his broad chest, the skirts split for riding, a deep-teal silk sash, tight teal trousers with a visible bulge at the crotch, pointed brown leather boots",
+   "b": "wolfkin-man/alchemy",
+   "b_text": "a fitted dark teal leather alchemist coat with brass buttons, buttoned to the collarbone and hugging his broad chest and round belly, the sleeves cut short at the elbow over his thick furry forearms, a bandolier of flasks across the chest, fitted dark brown trousers with a visible bulge at the crotch, brass-buckled boots"
+  },
+  {
+   "score": 0.31,
+   "a": "elf-man/alchemy",
+   "a_text": "a hooded ash-brown work robe with the hood down and the sleeves pushed up, belted at the waist, a scorched leather apron over it, a copper-buckled vial belt across his chest, fitted brown trousers with a visible bulge at the crotch, copper-toed boots",
+   "b": "wolfkin-man/survival",
+   "b_text": "a hooded brown waxed-leather travel greatcoat buttoned to the throat and belted snug over his barrel chest, the sleeves pushed up his thick furry forearms, a slate wool scarf, a belt of pouches, snug brown trousers with a visible bulge at the crotch, tall laced boots"
+  },
+  {
+   "score": 0.31,
+   "a": "human-man/two-handed-heavy",
+   "a_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots",
+   "b": "orc-man/two-handed-heavy",
+   "b_text": "a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants with a visible bulge at the crotch, iron greaves and heavy boots"
+  },
+  {
+   "score": 0.31,
+   "a": "human-man/two-handed-heavy",
+   "a_text": "a sleeveless rust-red quilted gambeson laced open down to the belly over a hairy barrel chest, iron-grey bracers, a wide black leather belt, tight black leather pants with a visible bulge at the crotch, heavy iron-toed boots",
+   "b": "orc-man/crossbow",
+   "b_text": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.31,
+   "a": "human-man/two-handed-graceful",
+   "a_text": "a fitted sleeveless quilted crimson arming jacket laced up both sides over his broad chest, his big arms bare to black leather vambraces, a black leather two-hander baldric across his back, tight black hose with a visible bulge at the crotch, tall black boots",
+   "b": "wolfkin-man/animal-handling",
+   "b_text": "skintight black suede riding leathers: a sleeveless laced suede vest painted on over his big chest and trim waist, his furry arms bare, tight black suede riding pants with a visible bulge at the crotch, chestnut leather chaps with silver conchos, tall riding boots"
+  },
+  {
+   "score": 0.31,
+   "a": "human-man/bow",
+   "a_text": "a sleeveless forest-green hooded jerkin laced loosely open over his chest, the hood down, a brown leather bracer and archer's glove, tight tan leather pants with a visible bulge at the crotch, a wide brown belt, soft knee-high boots",
+   "b": "wolfkin-man/nature",
+   "b_text": "a leaf-green sleeveless tunic laced loosely open over his furry chest, a cream shawl, a bark-brown leather belt hung with pouches, snug brown trousers with a visible bulge at the crotch, wrapped leather boots"
+  },
+  {
+   "score": 0.31,
+   "a": "human-man/elemental-magic",
+   "a_text": "a sleeveless quilted battle-robe quartered in four colours, cut tight across his huge chest, a wide leather belt hung with four elemental charms, tight dark trousers with a visible bulge at the crotch, wrapped boots",
+   "b": "wolfkin-man/nature",
+   "b_text": "a leaf-green sleeveless tunic laced loosely open over his furry chest, a cream shawl, a bark-brown leather belt hung with pouches, snug brown trousers with a visible bulge at the crotch, wrapped leather boots"
+  },
+  {
+   "score": 0.31,
+   "a": "human-man/unorthodox-spirit",
+   "a_text": "a sleeveless grey canvas gravedigger's smock over his broad chest and round belly, a rope belt, tight earth-brown trousers with a visible bulge at the crotch, muddy boots",
+   "b": "orc-man/unorthodox-magic",
+   "b_text": "a fitted embroidered crimson deel coat crossed and belted tight over his broad chest and belly, a silver-studded belt, tight dark trousers with a visible bulge at the crotch, upturned felt boots"
+  },
+  {
+   "score": 0.31,
+   "a": "human-man/survival",
+   "a_text": "a grey fur mantle over his shoulders, a fitted lichen-olive linen shirt laced to the throat and tight across his scarred chest, brown leather suspenders, tight brown leather pants with a visible bulge at the crotch, fur-wrapped boots",
+   "b": "wolfkin-man/frost-magic",
+   "b_text": "an ice-blue fur-trimmed mantle over furry shoulders, a fitted white sleeveless tunic slit open down his furry chest, silver clasps, tight ice-blue pants with a visible bulge at the crotch, white fur-cuffed boots"
+  },
+  {
+   "score": 0.31,
+   "a": "human-man/smithing",
+   "a_text": "a heavy leather-brown smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots",
+   "b": "wolfkin-man/smithing",
+   "b_text": "a linen shirt with the sleeves burned away, hanging in scorched tatters off his furry chest and belly, soot-black work trousers tight at the hips with a visible bulge at the crotch, an ember-orange cloth tied round his brow, thick leather gloves, heavy boots"
+  },
+  {
+   "score": 0.31,
+   "a": "human-man/roguery",
+   "a_text": "skintight black thief's leathers fitted to his big pecs and narrow waist, laced at the collar, a short deep-violet cape, a silver-buckled belt of pouches, skintight black leather pants with a visible bulge at the crotch, soft black boots",
+   "b": "wolfkin-man/animal-handling",
+   "b_text": "skintight black suede riding leathers: a sleeveless laced suede vest painted on over his big chest and trim waist, his furry arms bare, tight black suede riding pants with a visible bulge at the crotch, chestnut leather chaps with silver conchos, tall riding boots"
+  },
+  {
+   "score": 0.31,
+   "a": "orc-man/two-handed-heavy",
+   "a_text": "a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants with a visible bulge at the crotch, iron greaves and heavy boots",
+   "b": "orc-man/intimidation",
+   "b_text": "a sleeveless black provost's buff coat buttoned to the throat over his massive chest, a blood-red armband, an iron gorget, spiked iron knuckle gauntlets, tight black leather pants with a visible bulge at the crotch, iron-capped boots"
+  },
+  {
+   "score": 0.31,
+   "a": "orc-man/nature",
+   "a_text": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots",
+   "b": "orc-man/animal-handling",
+   "b_text": "a closed straw-yellow smock belted at the waist over his broad chest and round belly, a brown wool shepherd's cloak over his shoulders, snug indigo wool trousers with a visible bulge at the crotch, brown leather boots"
+  },
+  {
+   "score": 0.31,
+   "a": "orc-man/leadership",
+   "a_text": "a war-red officer's greatcoat with a black fur collar and bronze epaulettes worn open over his bare green chest, an iron gorget, a bone-white sash, tight black leather pants with a visible bulge at the crotch, iron-shod boots",
+   "b": "orc-man/intimidation",
+   "b_text": "a sleeveless black provost's buff coat buttoned to the throat over his massive chest, a blood-red armband, an iron gorget, spiked iron knuckle gauntlets, tight black leather pants with a visible bulge at the crotch, iron-capped boots"
+  },
+  {
+   "score": 0.31,
+   "a": "wolfkin-man/two-handed-heavy",
+   "a_text": "a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots",
+   "b": "wolfkin-man/single-weapon",
+   "b_text": "a short royal-blue velvet cape over one shoulder, fastened by a silver chain across his bare furry chest, a wide silver-buckled baldric, tight white riding breeches with a visible bulge at the crotch, tall bucket-top boots"
+  },
+  {
+   "score": 0.3,
+   "a": "catkin-man/unorthodox-melee",
+   "a_text": "a cream linen shirt straining over his round belly and broad calico furry chest, sleeves rolled, a green check apron tied high, tight brown trousers with a visible bulge at the crotch, wooden clogs",
+   "b": "human-man/unorthodox-spirit",
+   "b_text": "a sleeveless grey canvas gravedigger's smock over his broad chest and round belly, a rope belt, tight earth-brown trousers with a visible bulge at the crotch, muddy boots"
+  },
+  {
+   "score": 0.3,
+   "a": "catkin-man/bow",
+   "a_text": "a hooded olive hunter's cloak with the hood pushed back off his ears, a brown leather jerkin laced closed over a linen shirt with the sleeves rolled to the elbow over his striped furry forearms, a red ribbon favour tied round his bicep, fitted brown trousers with a visible bulge at the crotch, tall soft boots",
+   "b": "wolfkin-man/doctor",
+   "b_text": "an open field-medic's leather jerkin over his furry chest, blood-spattered rolled linen sleeves, a red healer's sash knotted at the hip, slim trousers with a visible bulge at the crotch, brown boots"
+  },
+  {
+   "score": 0.3,
+   "a": "catkin-man/unorthodox-ranged",
+   "a_text": "a leaf-green loincloth over snug shorts with a visible bulge at the crotch, a dart pouch on a cord across his bare spotted ocelot furry chest, painted arm bands, bare paws",
+   "b": "catkin-man/blood-magic",
+   "b_text": "a crimson leather harness crossed over his bare furry caracal chest, a black loincloth over tight black shorts with a visible bulge at the crotch, gold arm rings, red-stained wraps on his paws"
+  },
+  {
+   "score": 0.3,
+   "a": "catkin-man/dark-magic",
+   "a_text": "a long black coat with deep-teal lining worn open to the waist over his furry chest, gold chains crossing his chest, a gold void-eye clasp at the collar, tight black trousers with a visible bulge at the crotch, black buckled boots",
+   "b": "wolfkin-man/unorthodox-ranged",
+   "b_text": "a tight wool sea-smock hugging his broad furry chest and arms, a tarred sailcloth coat tied round his waist, tight canvas trousers with a visible bulge at the crotch, sea boots"
+  },
+  {
+   "score": 0.3,
+   "a": "catkin-man/blood-magic",
+   "a_text": "a crimson leather harness crossed over his bare furry caracal chest, a black loincloth over tight black shorts with a visible bulge at the crotch, gold arm rings, red-stained wraps on his paws",
+   "b": "human-man/draconic",
+   "b_text": "an open crimson mantle over his bare chest, tattooed with a green dragon that flares alive when he fights, a gold torc, tight black leather breeches with a visible bulge at the crotch, black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "catkin-man/unorthodox-magic",
+   "a_text": "a fitted midnight-blue brocade waistcoat buttoned tight over his round belly and furry chest, a loose cream shirt, a fringed rose shawl, tight black trousers with a visible bulge at the crotch, rings on his claws",
+   "b": "wolfkin-man/lore",
+   "b_text": "the scholars' guild coat: a fitted deep plum coat buttoned up tight over his broad chest and round belly, the sleeves pushed up his thick furry forearms, a parchment-colored collar band, fitted deep plum trousers with a visible bulge at the crotch, soft black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "catkin-man/athletics",
+   "a_text": "shirtless, his spotted furry chest and belly on show, a sky-blue cloth sash knotted at the waist, tight dusty-khaki work trousers with a visible bulge at the crotch, leather wrist wraps, dusty work boots",
+   "b": "catkin-man/mining",
+   "b_text": "a short padded leather miner's hood-cape over his head and shoulders, nothing over his furry chest and round belly, a wide leather belt hung with crystal pouches, slate-blue work trousers tight at the hips with a visible bulge at the crotch, heavy black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "catkin-man/cooking",
+   "a_text": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+   "b": "wolfkin-man/survival",
+   "b_text": "a hooded brown waxed-leather travel greatcoat buttoned to the throat and belted snug over his barrel chest, the sleeves pushed up his thick furry forearms, a slate wool scarf, a belt of pouches, snug brown trousers with a visible bulge at the crotch, tall laced boots"
+  },
+  {
+   "score": 0.3,
+   "a": "catkin-man/artistry",
+   "a_text": "a fitted deep-magenta silk shirt laced shut at the throat and tucked in, the full sleeves rolled to the elbow over his spotted furry forearms, a wide gold sash, tight black leather pants with a visible bulge at the crotch, black knee boots",
+   "b": "human-man/fire-magic",
+   "b_text": "a sheer flame-orange silk shirt worn open and knotted at the waist, its billowing sleeves pushed up, his chest bare in the gap, gold rings on every finger, tight black leather pants with a visible bulge at the crotch, black boots with gold toes"
+  },
+  {
+   "score": 0.3,
+   "a": "catkin-man/alchemy",
+   "a_text": "a snug buckled charcoal leather alchemist's jerkin stretched over his broad chest and round belly, glowing vials held in leather loops down both rolled sleeves over his grey furry forearms, tight charcoal breeches with a visible bulge at the crotch, heavy buckled boots",
+   "b": "wolfkin-man/alchemy",
+   "b_text": "a fitted dark teal leather alchemist coat with brass buttons, buttoned to the collarbone and hugging his broad chest and round belly, the sleeves cut short at the elbow over his thick furry forearms, a bandolier of flasks across the chest, fitted dark brown trousers with a visible bulge at the crotch, brass-buckled boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/two-handed-heavy",
+   "a_text": "a cloak stitched from torn enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants with a visible bulge at the crotch, iron-plated boots",
+   "b": "orc-man/dual-wield",
+   "b_text": "a cropped sleeveless olive vest hanging open over his cut abs, brass-studded black leather bracers, a low-slung black belt with a brass buckle, tight black leather pants with a visible bulge at the crotch, black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/dual-wield",
+   "a_text": "a heavy iron-studded brown brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a leather war belt, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+   "b": "dragonkin-man/intimidation",
+   "b_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/unorthodox-ranged",
+   "a_text": "a fitted red quilted gunner's jacket buttoned tight over his broad scaled chest and round belly, a rocket quiver on his back, tight black trousers with a visible bulge at the crotch, padded boots",
+   "b": "orc-man/unorthodox-spirit",
+   "b_text": "a fitted rust-red leather jerkin buckled up the front over his broad chest, short sleeves, a leather jug sling crossed over it, tight black breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/lightning-magic",
+   "a_text": "a skintight storm-grey leather jerkin laced up the front and stretched over his huge chest, sleeveless so his thick scaled arms show, copper rune bracers, tight violet-striped grey breeches with a visible bulge at the crotch, scorched leather boots",
+   "b": "elf-man/lightning-magic",
+   "b_text": "a sleeveless storm-grey fitted bodysuit hugging his chest, a short open copper-trimmed coat over it with the sleeves pushed up to show his tattooed forearms, copper bracers, a studded black belt, the bodysuit tight over his thighs with a visible bulge at the crotch, heavy black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/blood-magic",
+   "a_text": "blackened half-plate over his obsidian-scaled chest, blood runes painted on his bare scaled arms, a high-collared crimson half-cape, tight black leather breeches with a visible bulge at the crotch, black greaves",
+   "b": "human-man/draconic",
+   "b_text": "an open crimson mantle over his bare chest, tattooed with a green dragon that flares alive when he fights, a gold torc, tight black leather breeches with a visible bulge at the crotch, black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/blood-magic",
+   "a_text": "blackened half-plate over his obsidian-scaled chest, blood runes painted on his bare scaled arms, a high-collared crimson half-cape, tight black leather breeches with a visible bulge at the crotch, black greaves",
+   "b": "wolfkin-man/draconic",
+   "b_text": "a sleeveless black boiled-leather cuirass embossed with a coiled dragon, his furry arms bare, a red leather war-skirt, tight leather breeches with a visible bulge at the crotch, iron greaves"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/animal-companion",
+   "a_text": "bare-chested, black wyvern-hide chaps over tight black shorts with a visible bulge at the crotch, a rust-orange spiked leather pauldron where his wyvern perches, rust leather gauntlets, heavy riding boots",
+   "b": "human-man/unorthodox-ranged",
+   "b_text": "bare-chested under a short hide shoulder cape, a horsehair-tasselled belt, tight felt riding trousers tucked into soft felt boots with a visible bulge at the crotch, leather forearm guards"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/unorthodox-spirit",
+   "a_text": "a fitted black steward's tailcoat with gold buttons tight over his huge scaled chest, a white cravat, a coin-purse chain, tight black trousers with a visible bulge at the crotch, polished shoes",
+   "b": "dragonkin-man/intimidation",
+   "b_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/unorthodox-spirit",
+   "a_text": "a fitted black steward's tailcoat with gold buttons tight over his huge scaled chest, a white cravat, a coin-purse chain, tight black trousers with a visible bulge at the crotch, polished shoes",
+   "b": "wolfkin-man/tailoring",
+   "b_text": "a fitted lavender silk vest buttoned low over his furry chest, a rose-pink cravat, tight cream trousers with a visible bulge at the crotch, polished cream boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/crafting",
+   "a_text": "a short sleeveless olive canvas smock riding up over his round belly, a tan leather tool belt slung low under it, snug tan work shorts on his plush thighs with a visible bulge at the crotch, brass-buckled work boots",
+   "b": "human-man/unorthodox-spirit",
+   "b_text": "a sleeveless grey canvas gravedigger's smock over his broad chest and round belly, a rope belt, tight earth-brown trousers with a visible bulge at the crotch, muddy boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/negotiation",
+   "a_text": "a closed sapphire-blue merchant's greatcoat with a thick brown fur collar, buttoned over his broad chest and round belly, the sleeves turned back at his scaled wrists, a heavy gold chain across his chest, tight black breeches with a visible bulge at the crotch, polished boots",
+   "b": "wolfkin-man/unorthodox-magic",
+   "b_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/intimidation",
+   "a_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
+   "b": "elf-man/unorthodox-spirit",
+   "b_text": "a fitted wine velvet tailcoat buttoned over his broad chest, a lace jabot, black gloves with silver thimble rings, tight black trousers with a visible bulge at the crotch, polished boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/intimidation",
+   "a_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
+   "b": "human-man/draconic",
+   "b_text": "an open crimson mantle over his bare chest, tattooed with a green dragon that flares alive when he fights, a gold torc, tight black leather breeches with a visible bulge at the crotch, black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/intimidation",
+   "a_text": "an iron-studded black leather vest open over his bare scaled chest, an emerald cravat, black leather gloves, tight black leather trousers with a visible bulge at the crotch, iron-toed boots",
+   "b": "orc-man/dual-wield",
+   "b_text": "a cropped sleeveless olive vest hanging open over his cut abs, brass-studded black leather bracers, a low-slung black belt with a brass buckle, tight black leather pants with a visible bulge at the crotch, black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/animal-handling",
+   "a_text": "a fitted oxblood suede drover's coat buttoned over his huge chest, the sleeves rolled to the elbow over his thick scaled forearms, snug tan riding breeches with a visible bulge at the crotch, tall brown boots",
+   "b": "wolfkin-man/survival",
+   "b_text": "a hooded brown waxed-leather travel greatcoat buttoned to the throat and belted snug over his barrel chest, the sleeves pushed up his thick furry forearms, a slate wool scarf, a belt of pouches, snug brown trousers with a visible bulge at the crotch, tall laced boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-man/doctor",
+   "a_text": "a fitted sleeveless black leather executioner's jerkin buttoned high over his broad chest and belly, his heavy scaled arms bare, a white linen sash wound with bandage rolls, tight brown breeches with a visible bulge at the crotch, sturdy boots",
+   "b": "human-man/two-handed-graceful",
+   "b_text": "a fitted sleeveless quilted crimson arming jacket laced up both sides over his broad chest, his big arms bare to black leather vambraces, a black leather two-hander baldric across his back, tight black hose with a visible bulge at the crotch, tall black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "elf-man/weapon-and-shield",
+   "a_text": "a fitted white officer's coat buttoned high with gold epaulettes and royal-blue facings, white gloves, a white cape lined in blue, fitted white breeches with a visible bulge at the crotch, gold-trimmed knee boots",
+   "b": "orc-man/bow",
+   "b_text": "a fitted reed-olive wool hunting coat buttoned to the collar with a short shoulder cape, a white feather in the cap, a tan suede bracer, fitted tan suede leggings with a visible bulge at the crotch, soft knee-high boots"
+  },
+  {
+   "score": 0.3,
+   "a": "elf-man/unorthodox-melee",
+   "a_text": "bare-chested, a black leather harness crossed over his huge chest, a long ragged black hip-cloak, tight black leather breeches with a visible bulge at the crotch, black forearm wraps",
+   "b": "human-man/firearm",
+   "b_text": "bare-chested and powder-blackened, a crossed powder-horn bandolier over his chest, a red waist sash, tight grey breeches with a visible bulge at the crotch, cuffed boots, a battered tricorne"
+  },
+  {
+   "score": 0.3,
+   "a": "elf-man/unorthodox-melee",
+   "a_text": "bare-chested, a black leather harness crossed over his huge chest, a long ragged black hip-cloak, tight black leather breeches with a visible bulge at the crotch, black forearm wraps",
+   "b": "human-man/draconic",
+   "b_text": "an open crimson mantle over his bare chest, tattooed with a green dragon that flares alive when he fights, a gold torc, tight black leather breeches with a visible bulge at the crotch, black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "elf-man/unorthodox-melee",
+   "a_text": "bare-chested, a black leather harness crossed over his huge chest, a long ragged black hip-cloak, tight black leather breeches with a visible bulge at the crotch, black forearm wraps",
+   "b": "orc-man/unorthodox-spirit",
+   "b_text": "a fitted rust-red leather jerkin buckled up the front over his broad chest, short sleeves, a leather jug sling crossed over it, tight black breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.3,
+   "a": "elf-man/blood-magic",
+   "a_text": "his bare chest painted with blood sigils, a necklace of tiny crystal blood vials, detached bone-white silk sleeves tied at the shoulders with blood-soaked cuffs, a black sash, tight black leather breeches with a visible bulge at the crotch, black boots",
+   "b": "orc-man/leadership",
+   "b_text": "a war-red officer's greatcoat with a black fur collar and bronze epaulettes worn open over his bare green chest, an iron gorget, a bone-white sash, tight black leather pants with a visible bulge at the crotch, iron-shod boots"
+  },
+  {
+   "score": 0.3,
+   "a": "elf-man/unorthodox-spirit",
+   "a_text": "a fitted wine velvet tailcoat buttoned over his broad chest, a lace jabot, black gloves with silver thimble rings, tight black trousers with a visible bulge at the crotch, polished boots",
+   "b": "orc-man/unorthodox-magic",
+   "b_text": "a fitted embroidered crimson deel coat crossed and belted tight over his broad chest and belly, a silver-studded belt, tight dark trousers with a visible bulge at the crotch, upturned felt boots"
+  },
+  {
+   "score": 0.3,
+   "a": "elf-man/mining",
+   "a_text": "a miner's brown leather harness and tool straps crossed over his bare chest, a hammer and chisels hanging from the straps, sooty grey work trousers tight at the thighs with a visible bulge at the crotch, a thick leather belt, heavy iron-capped boots",
+   "b": "human-man/unorthodox-magic",
+   "b_text": "a sleeveless black leather vest hanging open over a huge chest and arms covered in living ink tattoos, a broken iron manacle on one wrist, tight grey canvas trousers with a visible bulge at the crotch, heavy black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "human-man/frost-magic",
+   "a_text": "frost-rimed steel plate: a breastplate moulded to his huge pecs, layered pauldrons, gauntlets, a heavy white fur mantle over his shoulders, a glacier-blue tabard skirt, tight grey leather breeches with a visible bulge at the crotch, steel greaves over fur-lined boots",
+   "b": "orc-man/two-handed-heavy",
+   "b_text": "a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants with a visible bulge at the crotch, iron greaves and heavy boots"
+  },
+  {
+   "score": 0.3,
+   "a": "human-man/draconic",
+   "a_text": "an open crimson mantle over his bare chest, tattooed with a green dragon that flares alive when he fights, a gold torc, tight black leather breeches with a visible bulge at the crotch, black boots",
+   "b": "orc-man/crossbow",
+   "b_text": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.3,
+   "a": "human-man/crafting",
+   "a_text": "a snug tan canvas work tunic hugging his thick chest and round belly, the sleeves rolled over thick forearms, a leather tool harness crossed over his chest, a brass-buckled belt hung with tools, tight teal canvas trousers with a visible bulge at the crotch, heavy work boots",
+   "b": "wolfkin-man/smithing",
+   "b_text": "a linen shirt with the sleeves burned away, hanging in scorched tatters off his furry chest and belly, soot-black work trousers tight at the hips with a visible bulge at the crotch, an ember-orange cloth tied round his brow, thick leather gloves, heavy boots"
+  },
+  {
+   "score": 0.3,
+   "a": "human-man/smithing",
+   "a_text": "a heavy leather-brown smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots",
+   "b": "orc-man/two-handed-heavy",
+   "b_text": "a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants with a visible bulge at the crotch, iron greaves and heavy boots"
+  },
+  {
+   "score": 0.3,
+   "a": "human-man/smithing",
+   "a_text": "a heavy leather-brown smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, tight black work pants with a visible bulge at the crotch, heavy black boots",
+   "b": "orc-man/smithing",
+   "b_text": "bare-chested, low-slung slate-grey work trousers held with a rope belt and a visible bulge at the crotch, a bronze torc, a thick leather guard on his hammer arm, heavy boots"
+  },
+  {
+   "score": 0.3,
+   "a": "orc-man/dual-wield",
+   "a_text": "a cropped sleeveless olive vest hanging open over his cut abs, brass-studded black leather bracers, a low-slung black belt with a brass buckle, tight black leather pants with a visible bulge at the crotch, black boots",
+   "b": "orc-man/crossbow",
+   "b_text": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots"
+  },
+  {
+   "score": 0.3,
+   "a": "orc-man/crossbow",
+   "a_text": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots",
+   "b": "wolfkin-man/draconic",
+   "b_text": "a sleeveless black boiled-leather cuirass embossed with a coiled dragon, his furry arms bare, a red leather war-skirt, tight leather breeches with a visible bulge at the crotch, iron greaves"
+  },
+  {
+   "score": 0.3,
+   "a": "orc-man/unorthodox-magic",
+   "a_text": "a fitted embroidered crimson deel coat crossed and belted tight over his broad chest and belly, a silver-studded belt, tight dark trousers with a visible bulge at the crotch, upturned felt boots",
+   "b": "wolfkin-man/unorthodox-magic",
+   "b_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots"
+  },
+  {
+   "score": 0.3,
+   "a": "orc-man/nature",
+   "a_text": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots",
+   "b": "wolfkin-man/survival",
+   "b_text": "a hooded brown waxed-leather travel greatcoat buttoned to the throat and belted snug over his barrel chest, the sleeves pushed up his thick furry forearms, a slate wool scarf, a belt of pouches, snug brown trousers with a visible bulge at the crotch, tall laced boots"
+  },
+  {
+   "score": 0.3,
+   "a": "wolfkin-man/two-handed-heavy",
+   "a_text": "a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots",
+   "b": "wolfkin-man/unorthodox-magic",
+   "b_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots"
+  },
+  {
+   "score": 0.3,
+   "a": "wolfkin-man/two-handed-heavy",
+   "a_text": "a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots",
+   "b": "wolfkin-man/intimidation",
+   "b_text": "a spiked iron-grey pauldron on one shoulder, black leather straps and a chain crossing his furry chest, an ash-grey cloak, ochre war-paint stripes across his chest fur, a heavy iron-buckled war belt, tight black leather pants with a visible bulge at the crotch, iron-banded boots"
+  },
+  {
+   "score": 0.3,
+   "a": "wolfkin-man/throwing",
+   "a_text": "a teal sleeveless vest hanging open, black leather straps crossing his furry chest and wrapped around his arms, a sand-colored sash, tight black pants with a visible bulge at the crotch, wrapped shins and sandals",
+   "b": "wolfkin-man/roguery",
+   "b_text": "skintight sleeveless midnight-grey hooded leathers painted on over his big chest and trim waist, the hood down, his furry arms bare, an emerald scarf around the neck, two black belts crossing low on his hips, tight midnight-grey leather pants with a visible bulge at the crotch, soft black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "wolfkin-man/frost-magic",
+   "a_text": "an ice-blue fur-trimmed mantle over furry shoulders, a fitted white sleeveless tunic slit open down his furry chest, silver clasps, tight ice-blue pants with a visible bulge at the crotch, white fur-cuffed boots",
+   "b": "wolfkin-man/leadership",
+   "b_text": "a buttoned steel-blue captain's uniform jacket fitted tight over his big furry chest, a peaked cap between his ears, huge steel gauntlets, a white fur-trimmed cape, fitted dark breeches with a visible bulge at the crotch, tall black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "wolfkin-man/unorthodox-magic",
+   "a_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots",
+   "b": "wolfkin-man/tailoring",
+   "b_text": "a fitted lavender silk vest buttoned low over his furry chest, a rose-pink cravat, tight cream trousers with a visible bulge at the crotch, polished cream boots"
+  },
+  {
+   "score": 0.3,
+   "a": "wolfkin-man/unorthodox-magic",
+   "a_text": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a visible bulge at the crotch, fur-topped boots",
+   "b": "wolfkin-man/alchemy",
+   "b_text": "a fitted dark teal leather alchemist coat with brass buttons, buttoned to the collarbone and hugging his broad chest and round belly, the sleeves cut short at the elbow over his thick furry forearms, a bandolier of flasks across the chest, fitted dark brown trousers with a visible bulge at the crotch, brass-buckled boots"
+  }
+ ],
+ "woman-twist": [
+  {
+   "score": 0.25,
+   "a": "catkin-woman/crossbow",
+   "a_text": "rooftop sniper who has never once been seen climbing up",
+   "b": "wolfkin-woman/doctor",
+   "b_text": "times every patient's pulse on a dead lover's pocket watch and has never once been late"
+  },
+  {
+   "score": 0.21,
+   "a": "catkin-woman/crossbow",
+   "a_text": "rooftop sniper who has never once been seen climbing up",
+   "b": "human-woman/unorthodox-ranged",
+   "b_text": "cool tomboy who brags she has never once had to fetch a boomerang"
+  },
+  {
+   "score": 0.21,
+   "a": "catkin-woman/crossbow",
+   "a_text": "rooftop sniper who has never once been seen climbing up",
+   "b": "wolfkin-woman/throwing",
+   "b_text": "darts champion of every harbor tavern who has never once paid for a drink"
+  },
+  {
+   "score": 0.21,
+   "a": "dragonkin-woman/polearm",
+   "a_text": "halberd-warden of a mountain pass who has never let anyone through without paying the toll, not even a king",
+   "b": "orc-woman/weapon-and-shield",
+   "b_text": "never takes a step back, not even to let you pass in a doorway"
+  },
+  {
+   "score": 0.2,
+   "a": "catkin-woman/crossbow",
+   "a_text": "rooftop sniper who has never once been seen climbing up",
+   "b": "orc-woman/animal-handling",
+   "b_text": "cheerful drover who rides the bull at every village fair and has never been thrown"
+  },
+  {
+   "score": 0.2,
+   "a": "elf-woman/unorthodox-magic",
+   "a_text": "soft-spoken painter who brushes a protective ward on every comrade's wrist before battle",
+   "b": "orc-woman/beast-form",
+   "b_text": "soft-spoken giantess who apologises before she lets the ember demon out"
+  },
+  {
+   "score": 0.2,
+   "a": "human-woman/unorthodox-ranged",
+   "a_text": "cool tomboy who brags she has never once had to fetch a boomerang",
+   "b": "wolfkin-woman/throwing",
+   "b_text": "darts champion of every harbor tavern who has never once paid for a drink"
+  }
+ ],
+ "woman-clothing": [
+  {
+   "score": 0.44,
+   "a": "catkin-woman/smithing",
+   "a_text": "a short leather smith's kilt-apron over brown linen breeches, a sleeveless dusty-rose linen shirt knotted at the waist, thick leather gloves, heavy black work boots",
+   "b": "human-woman/smithing",
+   "b_text": "a buttoned cream linen smith's work shirt with the sleeves rolled to the elbows, a heavy brown leather apron tied tight at the waist, fitted brown work trousers, thick leather gloves, heavy boots"
+  },
+  {
+   "score": 0.43,
+   "a": "dragonkin-woman/crafting",
+   "a_text": "a grey canvas work tunic unlaced to the sternum and belted tight at the waist, sleeves rolled to the elbows, snug canvas breeches tucked into heavy work boots, a heavy brown leather tool apron, thick leather gloves",
+   "b": "human-woman/smithing",
+   "b_text": "a buttoned cream linen smith's work shirt with the sleeves rolled to the elbows, a heavy brown leather apron tied tight at the waist, fitted brown work trousers, thick leather gloves, heavy boots"
+  },
+  {
+   "score": 0.42,
+   "a": "catkin-woman/weapon-and-shield",
+   "a_text": "full blackened-steel knight's plate edged in silver and fitted to her curves: a black breastplate, layered pauldrons, black faulds over her hips, black cuisses and greaves, black gauntlets, a sky-blue sash at her waist, no helmet so her ears show",
+   "b": "orc-woman/weapon-and-shield",
+   "b_text": "full fitted knight plate shaped to her curves: a polished steel breastplate fitted to her bust and cinched at the waist, layered pauldrons, steel faulds flaring over her wide hips, fitted cuisses and greaves, plated gauntlets, a burgundy tabard with a brass tower emblem over the plate, no helmet so the face shows"
+  },
+  {
+   "score": 0.41,
+   "a": "elf-woman/crossbow",
+   "a_text": "a cropped brown leather jerkin laced over a leaf-green bandeau, a bare toned midriff, short leaf-green leather shorts with a bolt belt, a hooded green half-cloak, brown laced thigh-high boots",
+   "b": "orc-woman/crossbow",
+   "b_text": "a sleeveless high-collared slate-grey leather jerkin cropped above the midriff, a brown leather chest harness with bolt loops, a bare toned midriff, tight ochre leggings, brown thigh-high boots, a short hooded slate-grey cloak"
+  },
+  {
+   "score": 0.39,
+   "a": "catkin-woman/doctor",
+   "a_text": "a fitted sage regimental surgeon's coat with silver buttons and a red cross on the sleeve, buttoned snug over her bust and cut to the knee, tight white breeches, tall black boots",
+   "b": "wolfkin-woman/firearm",
+   "b_text": "a fitted grey-green regimental coat with red facings and brass buttons, buttoned snug over her bust, white crossbelts, tight white breeches, black gaiters, a tall grenadier cap set between her wolf ears"
+  },
+  {
+   "score": 0.35,
+   "a": "catkin-woman/throwing",
+   "a_text": "a long-sleeved high-cut pink circus leotard with teal sequined trim and a high collar, sheer pink stockings, short teal fingerless gloves, white heeled boots",
+   "b": "human-woman/unorthodox-spirit",
+   "b_text": "a black high-cut harlequin leotard with puffed red-and-white sleeves, sheer striped stockings, a ruffled white collar, red heeled boots"
+  },
+  {
+   "score": 0.33,
+   "a": "catkin-woman/doctor",
+   "a_text": "a fitted sage regimental surgeon's coat with silver buttons and a red cross on the sleeve, buttoned snug over her bust and cut to the knee, tight white breeches, tall black boots",
+   "b": "elf-woman/single-weapon",
+   "b_text": "a fitted navy fencing coat cut short at the front and long at the back, open over a low-necked ivory ruffled blouse, a tight silver-buttoned navy waistcoat, fitted ivory breeches, tall navy boots over the knee"
+  },
+  {
+   "score": 0.33,
+   "a": "dragonkin-woman/single-weapon",
+   "a_text": "a fitted royal-blue duelist officer's tailcoat with gold buttons and gold epaulettes, buttoned snug at the waist over a white plunging corset, tight white breeches, tall polished white boots",
+   "b": "elf-woman/animal-handling",
+   "b_text": "a fitted riding habit: a tailored meadow-green jacket cut low at the front over a white laced corset, tight white riding breeches, tall polished green riding boots, orange-gold buttons, white riding gloves"
+  },
+  {
+   "score": 0.32,
+   "a": "catkin-woman/draconic",
+   "a_text": "a red-and-gold scaled leotard cut high on the hips, long red sleeves with gold tassels, gold thigh-high boots, a jade sash",
+   "b": "dragonkin-woman/throwing",
+   "b_text": "a navy halter leotard cut high on the hips, a white sash at the waist, white detached sleeves, a short navy jacket lined in green, navy thigh-high stockings with white garters, white boots"
+  },
+  {
+   "score": 0.32,
+   "a": "dragonkin-woman/crafting",
+   "a_text": "a grey canvas work tunic unlaced to the sternum and belted tight at the waist, sleeves rolled to the elbows, snug canvas breeches tucked into heavy work boots, a heavy brown leather tool apron, thick leather gloves",
+   "b": "human-woman/mining",
+   "b_text": "a short-sleeved rust-orange canvas guild work tunic buttoned up the front and belted tight at the waist with a broad brown leather belt, snug canvas breeches, a brass guild badge on the chest, a brown leather miner's cap with a brass lamp, heavy brown boots"
+  },
+  {
+   "score": 0.32,
+   "a": "elf-woman/smithing",
+   "a_text": "a black wrap top tied tight across her chest, a bare hard midriff, a leather-brown smith's apron hanging from her hips, fitted black work trousers, leather bracers, heavy leather boots",
+   "b": "human-woman/smithing",
+   "b_text": "a buttoned cream linen smith's work shirt with the sleeves rolled to the elbows, a heavy brown leather apron tied tight at the waist, fitted brown work trousers, thick leather gloves, heavy boots"
+  },
+  {
+   "score": 0.32,
+   "a": "elf-woman/roguery",
+   "a_text": "fitted black leathers: a black leather catsuit with its front lacing loosened low at the chest, a deep-plum sash at the waist, silver-buckled thigh straps holding lockpicks, a short plum hooded capelet, soft black thigh-high boots",
+   "b": "wolfkin-woman/roguery",
+   "b_text": "a fitted charcoal leather top with a deep laced neckline over her chest, a crimson sash, charcoal leather shorts with silver buckles, a short hooded cape, thigh-high charcoal boots with dagger straps"
+  },
+  {
+   "score": 0.32,
+   "a": "human-woman/mining",
+   "a_text": "a short-sleeved rust-orange canvas guild work tunic buttoned up the front and belted tight at the waist with a broad brown leather belt, snug canvas breeches, a brass guild badge on the chest, a brown leather miner's cap with a brass lamp, heavy brown boots",
+   "b": "human-woman/survival",
+   "b_text": "a grey-and-brown warden's tunic belted at the waist with a broad leather belt, a pale fur-lined collar, the hood down on her shoulders, a brass leaf badge on the chest, fitted brown leather breeches, tall brown boots"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-woman/polearm",
+   "a_text": "a fitted black high-collared qipao-style dress with gold piping and bare shoulders, a crimson skirt panel slit to the hip on both sides, long black opera gloves, black thigh-high stockings, crimson heeled boots",
+   "b": "elf-woman/dark-magic",
+   "b_text": "a black corset gown with deep violet lace and a plunging neckline, sheer black sleeves, the skirt slit to the hip on both sides showing black thigh-high stockings, gold chains looped at her hips, black heeled boots"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-woman/firearm",
+   "a_text": "a fitted soot-black powder-guild gunner's tunic with scarlet piping and brass buttons, buttoned snug over her bust, a scarlet sash, tight black breeches, tall boots, a powder flask on a cord",
+   "b": "catkin-woman/doctor",
+   "b_text": "a fitted sage regimental surgeon's coat with silver buttons and a red cross on the sleeve, buttoned snug over her bust and cut to the knee, tight white breeches, tall black boots"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-woman/negotiation",
+   "a_text": "a fitted emerald waistcoat buttoned low over a black lace bustier, a black velvet skirt slit high at one side, sheer black stockings, gold-buckled black heels",
+   "b": "orc-woman/holy",
+   "b_text": "a fitted white-and-gold battle-priestess tabard over a fitted black long-sleeved gown, cinched by a gold belt, the skirt slit up one side to the thigh, white stockings, black buckled boots"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-woman/smithing",
+   "a_text": "a short leather smith's kilt-apron over brown linen breeches, a sleeveless dusty-rose linen shirt knotted at the waist, thick leather gloves, heavy black work boots",
+   "b": "dragonkin-woman/crafting",
+   "b_text": "a grey canvas work tunic unlaced to the sternum and belted tight at the waist, sleeves rolled to the elbows, snug canvas breeches tucked into heavy work boots, a heavy brown leather tool apron, thick leather gloves"
+  },
+  {
+   "score": 0.31,
+   "a": "catkin-woman/doctor",
+   "a_text": "a fitted sage regimental surgeon's coat with silver buttons and a red cross on the sleeve, buttoned snug over her bust and cut to the knee, tight white breeches, tall black boots",
+   "b": "orc-woman/polearm",
+   "b_text": "a fitted teal lancer's jacket with a gilt plastron front and epaulettes, cut snug to her bust and waist, a gilt sash, tight white breeches, tall black boots, a gilt-trimmed lancer's cap"
+  },
+  {
+   "score": 0.31,
+   "a": "human-woman/animal-companion",
+   "a_text": "a skin-tight black tamer's bodysuit under a cropped cobalt ringmaster's tailcoat with brass frogging and long tails, a brass-buckled belt with a coiled whip, tall black boots",
+   "b": "orc-woman/unorthodox-ranged",
+   "b_text": "a skin-tight black oilskin bodysuit unbuttoned to the sternum, a sea-blue knit cap, a coiled rope belt, tall sea boots"
+  },
+  {
+   "score": 0.31,
+   "a": "orc-woman/polearm",
+   "a_text": "a fitted teal lancer's jacket with a gilt plastron front and epaulettes, cut snug to her bust and waist, a gilt sash, tight white breeches, tall black boots, a gilt-trimmed lancer's cap",
+   "b": "orc-woman/animal-companion",
+   "b_text": "a fitted forest-green leather jerkin laced up the front to a high collar and hugging her bust and waist, long sleeves with leather cuffs, tight cream riding breeches, tall black boots trimmed with fur"
+  },
+  {
+   "score": 0.3,
+   "a": "catkin-woman/crossbow",
+   "a_text": "a skin-tight dusk-grey leather catsuit with amber stitching, a bolt bandolier across her chest, a short hooded cream capelet, buckled thigh straps, soft grey boots",
+   "b": "elf-woman/roguery",
+   "b_text": "fitted black leathers: a black leather catsuit with its front lacing loosened low at the chest, a deep-plum sash at the waist, silver-buckled thigh straps holding lockpicks, a short plum hooded capelet, soft black thigh-high boots"
+  },
+  {
+   "score": 0.3,
+   "a": "catkin-woman/faith",
+   "a_text": "a white shrine maiden's robe crossed snug at the chest, the wide sleeves tied back, bright red hakama trousers, a red cord bow at the chest, white socks with straw sandals",
+   "b": "orc-woman/two-handed-graceful",
+   "b_text": "a slate-blue travel robe crossed low and snug at the collar, the sleeves tied back baring her muscled arms, the wine-red sash cinched tight at her slim waist, wide oatmeal hakama-like trousers, straw sandals"
+  },
+  {
+   "score": 0.3,
+   "a": "catkin-woman/intimidation",
+   "a_text": "a skin-tight long-sleeved red-and-black studded leather jerkin with a high collar, laced snug to her bust and waist, skin-tight black leather breeches, a silver-studded black harness strapped over the jerkin, red leather gloves, an open black long coat to the calves, buckled black knee-high boots",
+   "b": "catkin-woman/doctor",
+   "b_text": "a fitted sage regimental surgeon's coat with silver buttons and a red cross on the sleeve, buttoned snug over her bust and cut to the knee, tight white breeches, tall black boots"
+  },
+  {
+   "score": 0.3,
+   "a": "dragonkin-woman/dual-wield",
+   "a_text": "a skin-tight violet silk bodysuit with sheer black lace sleeves, a high lace collar with a silver locket, a black wrap skirt open at the front, violet-lined black thigh-high boots",
+   "b": "human-woman/dark-magic",
+   "b_text": "a hooded black velvet robe open down the front to the navel over a deep-purple lace bodysuit, long trailing sleeves lined in crimson, a silver chain belt, black heeled thigh-high boots"
+  }
+ ]
+}
