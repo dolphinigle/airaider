@@ -30,6 +30,17 @@ E-0211 proved the method on 8 mercs. The open risks at 540: sameness (45 rows pe
 
 **Batch API sheet edit with two images, run `bt1` (1 line).** `images: [{file_id: template}, {file_id: splash}]` on `/v1/images/edits` works in a batch: the sheet matches the direct t2 sheets (heads on the line, walk, leaping attack), $0.0176 (half of direct). Turnaround for one line: about 40 minutes.
 
+**Spec writing (12 Opus writers, one per table, `writer-brief.md`).** All 540 specs written; `spec-check.mjs` 0 errors. Lessons fed back mid-run (the brief's "Lessons from the first tables"):
+- Postures repeat even when activities vary: the first six tables had 99 of 270 rests cross-legged (37%); capped at 1 in 6 rests and 1 in 8 leisures per table (checker warns), 66 rows rebalanced.
+- The `gear` line goes into every box of the sprite prompt, so a pose word there ("held high", "whirling overhead", "swung in wide arcs", "in each hand") pulls every box toward it: 40-odd gear lines across the set cut back to what is carried, synced into the E-0208 table; the checker rejects pose words in gear.
+- Gear that conjures copies or ghost people (after-images, illusions of herself, ghostly dancers, ancestor ghosts, a life-size marionette) draws second people: rewritten as glows, petals, wisps, small spirit animals; marionettes knee-high.
+- Banner poles and back-slung poles taller than the merc cross the narrow box's top: shoulder-high, or a belt pennant.
+- An expression's passing blush is the splash's look; only an always-flushed merc (`_flushed`) carries it in every box.
+- Hair on furry men (designer item 1): wolfkin 29 of 45, catkin 22 of 43, dragonkin 9 of 45; rows without say so.
+- Two writers shared a scratch script path and wrote rows into each other's table; caught and restored, then each writer used its own folder.
+
+**Variety pass (designer item 3).** Round 1, three reviewers by key (each key's 12 rows across races and genders, `variety/by-key-*.md`): 1057 rewrites across 434 rows. The worst: 11 of 12 bow idles one pose; 11 of 12 two-handed-graceful serious poses the blade before the face; 9 of 12 miners swinging at a rock; all 12 roguery attacks a dagger lunge; 10 of 12 fire mages the same fire stream; in most keys 8 to 11 of 12 rests eating. Round 2, four reviewers by slot over all 540 (`variety/slot-*.md`): splash 55 (pairs inside a table; low splashes 5 to 9 per table), shocked and idle 258 (the stock white-circle-eyes face 33 to 15, "Hah?!" 29 to 15; the square feet-apart-hand-on-hip idle 293 to 185 openings; cartoon share 33%), victory and serious 146 (blown kiss 12 to 4, bows and curtsies 33 to 21, weapon-upright-before-the-face serious about 35 spread), leisure and rest 191 (eating or drinking rests about half of each table down to 12 to 16; scenery seats removed). Every change with its reason: `variety/applied.json`.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
