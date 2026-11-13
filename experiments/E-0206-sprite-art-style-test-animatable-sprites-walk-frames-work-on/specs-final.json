@@ -1,0 +1,71 @@
+{
+  "_why": "E-0206 final prompts (prompt-final.mjs): the two test mercs in the slot format of SPEC_FIELDS. Text carried over from E-0041 specs (wolfkin-man.json Two-handed, human-woman.json Alchemy; poses.cheer is now poses.victory), specs-r10.json (leisure), specs-r13.json (serious; rest: the wolf's eat, the alchemist's sip) and specs-r8-work.json (the first trade). Two edits against those files, both on the wolf (idle: how the greatsword is held; rest: the greatsword laid on the ground is gone), are listed with the old text in prompt-final-notes.md.",
+  "wolf": {
+    "name": "Wolfkin greatsword vanguard",
+    "race": "wolfkin",
+    "gender": "man",
+    "skill": "Two-handed",
+    "furry": true,
+    "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs",
+    "face": "husky-toned fur: grey and white with a dark husky mask over the eyes and a white muzzle and chest, ice-blue eyes",
+    "details": "a scar across his muzzle",
+    "clothes": "a battle harness of red leather straps across his furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots",
+    "gear": "an oversized, heavy two-handed greatsword",
+    "colors": [["crimson red", "#b3202a"], ["husky grey and white", "#9aa3ad"], ["dark brown leather", "#4a2f1e"]],
+    "persona": "Golden himbo",
+    "personality": "loud, sunny, cocky, big-hearted; a lunk who forgets every battle plan but always charges back for the fallen",
+    "expression": "a cocky grin, laughing loudly",
+    "poses": {
+      "splash": "leaping sideways across the panel, the greatsword raised overhead in both hands for a crushing blow, his face turned to the viewer",
+      "idle": "a wide stance with his weight on the back leg, chest pushed out, the greatsword leaned back on his shoulder with the blade pointing up",
+      "attack": "a huge horizontal two-handed sweep of the greatsword out to the right at waist height, his whole body twisted into the swing, the blade at full reach",
+      "hurt": "defending: the greatsword held flat across his body to block, braced and grimacing, visible tears in his pants showing his muscular legs underneath, the cape torn",
+      "victory": "flexing both arms and roaring with joy",
+      "serious": "the greatsword planted point-down in front of him, both hands stacked on the pommel, feet planted wide, ears pinned back, a low snarl baring his fangs, glaring to the right",
+      "leisure": "off duty in the tavern: standing loose, one hand on his hip, the other raising a big foaming tankard of ale in a toast, laughing",
+      "rest": {
+        "pose": "sitting cross-legged on the ground, gnawing a big roasted meat leg held in both hands",
+        "a": "biting into the meat, eyes squeezed shut in bliss",
+        "b": "pulling the meat away and chewing, cheeks puffed out, tail wagging"
+      },
+      "work": {
+        "trade": "Mining",
+        "pose": "a two-handed pickaxe swing into a small rock at his feet, a few chips flying"
+      }
+    }
+  },
+  "alch": {
+    "name": "Human mad alchemist",
+    "race": "human",
+    "gender": "woman",
+    "skill": "Alchemy",
+    "furry": false,
+    "body": "a tall slender adult build: long legs, a slim waist, a full bust, curving hips",
+    "face": "messy shoulder-length green-dyed hair, heavy-lidded purple eyes, pale skin, defined cheekbones, a sharp jaw, a mature adult face, brass goggles pushed up on her forehead, a wide wicked mouth",
+    "details": "green stains on her fingertips, a vial on a cord around her neck",
+    "clothes": "a fitted long purple lab coat worn open over a brown leather bandeau, a short brown skirt with vial bandoliers, purple thigh-high stockings, buckled brown heeled boots",
+    "gear": "bubbling flasks and a brass funnel",
+    "colors": [["purple", "#6a2a9a"], ["brown", "#6a4527"], ["toxic green", "#7cf03a"]],
+    "persona": "Chuunibyou",
+    "personality": "cackling, manic, theatrical; a self-styled dark alchemist who names her potions like forbidden rites",
+    "expression": "a manic, wicked grin, eyes glinting",
+    "poses": {
+      "splash": "a gleeful leap up into the air with knees tucked, a bubbling flask held up in each hand, green fumes swirling around her, the coat flying open, grinning at the viewer",
+      "idle": "shaking a bubbling flask next to her ear, grinning",
+      "attack": "lobbing a bubbling flask far to the right in a high arc, arm fully extended, green smoke trailing",
+      "hurt": "blown back by her own green explosion, coughing, the coat torn and a bandeau strap snapped, an arm across her chest, goggles askew",
+      "victory": "jumping with both flasks raised, cackling",
+      "serious": "standing upright, one hand on her hip, the other holding a stoppered flask up beside her face between two fingers, the goggles pulled down over her eyes, a cold narrow-eyed stare to the right",
+      "leisure": "off duty in the common room: standing with her weight on one hip, idly juggling three small glass vials in one hand, smirking",
+      "rest": {
+        "pose": "sitting on the ground with her legs crossed at the ankles, drinking a glowing green potion from a small flask like tea",
+        "a": "the flask raised to her lips, eyes closed",
+        "b": "the flask lowered, a satisfied sigh puffing a little green cloud from her mouth"
+      },
+      "work": {
+        "trade": "Alchemy",
+        "pose": "holding up a bubbling flask, one vial puffing green smoke straight into her face, coughing and grinning"
+      }
+    }
+  }
+}

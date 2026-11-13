@@ -1,0 +1,249 @@
+{
+  "_why": "E-0206 final prompt tests: characters beyond the two test mercs, written to pose-writer-rules.md, to check the fixed parts of prompt-final.mjs hold for other races, builds and weapons. Test specs only. wolf0 is the wolf with the idle and rest text exactly as carried over (the sheets tagged final-sprites-wolf-r, -a1, -a2 used it); wolf2 has the two edits that specs-final.json now carries; wolf3 tries an upright sword in the splash pose.",
+  "wolf0": {
+    "name": "Wolfkin greatsword vanguard",
+    "race": "wolfkin",
+    "gender": "man",
+    "skill": "Two-handed",
+    "furry": true,
+    "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs",
+    "face": "husky-toned fur: grey and white with a dark husky mask over the eyes and a white muzzle and chest, ice-blue eyes",
+    "details": "a scar across his muzzle",
+    "clothes": "a battle harness of red leather straps across his furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots",
+    "gear": "an oversized, heavy two-handed greatsword",
+    "colors": [["crimson red", "#b3202a"], ["husky grey and white", "#9aa3ad"], ["dark brown leather", "#4a2f1e"]],
+    "persona": "Golden himbo",
+    "personality": "loud, sunny, cocky, big-hearted; a lunk who forgets every battle plan but always charges back for the fallen",
+    "expression": "a cocky grin, laughing loudly",
+    "poses": {
+      "splash": "leaping sideways across the panel, the greatsword raised overhead in both hands for a crushing blow, his face turned to the viewer",
+      "idle": "a wide stance with his weight on the back leg, chest pushed out, the greatsword resting on his shoulder",
+      "attack": "a huge horizontal two-handed sweep of the greatsword out to the right at waist height, his whole body twisted into the swing, the blade at full reach",
+      "hurt": "defending: the greatsword held flat across his body to block, braced and grimacing, visible tears in his pants showing his muscular legs underneath, the cape torn",
+      "victory": "flexing both arms and roaring with joy",
+      "serious": "the greatsword planted point-down in front of him, both hands stacked on the pommel, feet planted wide, ears pinned back, a low snarl baring his fangs, glaring to the right",
+      "leisure": "off duty in the tavern: standing loose, one hand on his hip, the other raising a big foaming tankard of ale in a toast, laughing",
+      "rest": {
+        "pose": "sitting cross-legged on the ground, the greatsword laid on the ground beside him, gnawing a big roasted meat leg held in both hands",
+        "a": "biting into the meat, eyes squeezed shut in bliss",
+        "b": "pulling the meat away and chewing, cheeks puffed out, tail wagging"
+      },
+      "work": {
+        "trade": "Mining",
+        "pose": "a two-handed pickaxe swing into a small rock at his feet, a few chips flying"
+      }
+    }
+  },
+  "wolf2": {
+    "name": "Wolfkin greatsword vanguard",
+    "race": "wolfkin",
+    "gender": "man",
+    "skill": "Two-handed",
+    "furry": true,
+    "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs",
+    "face": "husky-toned fur: grey and white with a dark husky mask over the eyes and a white muzzle and chest, ice-blue eyes",
+    "details": "a scar across his muzzle",
+    "clothes": "a battle harness of red leather straps across his furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots",
+    "gear": "an oversized, heavy two-handed greatsword",
+    "colors": [["crimson red", "#b3202a"], ["husky grey and white", "#9aa3ad"], ["dark brown leather", "#4a2f1e"]],
+    "persona": "Golden himbo",
+    "personality": "loud, sunny, cocky, big-hearted; a lunk who forgets every battle plan but always charges back for the fallen",
+    "expression": "a cocky grin, laughing loudly",
+    "poses": {
+      "splash": "leaping sideways across the panel, the greatsword raised overhead in both hands for a crushing blow, his face turned to the viewer",
+      "idle": "a wide stance with his weight on the back leg, chest pushed out, the greatsword leaned back on his shoulder with the blade pointing up",
+      "attack": "a huge horizontal two-handed sweep of the greatsword out to the right at waist height, his whole body twisted into the swing, the blade at full reach",
+      "hurt": "defending: the greatsword held flat across his body to block, braced and grimacing, visible tears in his pants showing his muscular legs underneath, the cape torn",
+      "victory": "flexing both arms and roaring with joy",
+      "serious": "the greatsword planted point-down in front of him, both hands stacked on the pommel, feet planted wide, ears pinned back, a low snarl baring his fangs, glaring to the right",
+      "leisure": "off duty in the tavern: standing loose, one hand on his hip, the other raising a big foaming tankard of ale in a toast, laughing",
+      "rest": {
+        "pose": "sitting cross-legged on the ground, gnawing a big roasted meat leg held in both hands",
+        "a": "biting into the meat, eyes squeezed shut in bliss",
+        "b": "pulling the meat away and chewing, cheeks puffed out, tail wagging"
+      },
+      "work": {
+        "trade": "Mining",
+        "pose": "a two-handed pickaxe swing into a small rock at his feet, a few chips flying"
+      }
+    }
+  },
+  "wolf3": {
+    "name": "Wolfkin greatsword vanguard",
+    "race": "wolfkin",
+    "gender": "man",
+    "skill": "Two-handed",
+    "furry": true,
+    "body": "a heavily muscled bara furry build: huge furry pecs, broad shoulders, thick furry arms, a thick solid waist, heavy thighs",
+    "face": "husky-toned fur: grey and white with a dark husky mask over the eyes and a white muzzle and chest, ice-blue eyes",
+    "details": "a scar across his muzzle",
+    "clothes": "a battle harness of red leather straps across his furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a visible bulge at the crotch, heavy fur-cuffed boots",
+    "gear": "an oversized, heavy two-handed greatsword",
+    "colors": [["crimson red", "#b3202a"], ["husky grey and white", "#9aa3ad"], ["dark brown leather", "#4a2f1e"]],
+    "persona": "Golden himbo",
+    "personality": "loud, sunny, cocky, big-hearted; a lunk who forgets every battle plan but always charges back for the fallen",
+    "expression": "a cocky grin, laughing loudly",
+    "poses": {
+      "splash": "leaping sideways across the panel, the greatsword raised straight up overhead in both hands, the blade pointing up, for a crushing blow, his face turned to the viewer",
+      "idle": "a wide stance with his weight on the back leg, chest pushed out, the greatsword leaned back on his shoulder with the blade pointing up",
+      "attack": "a huge horizontal two-handed sweep of the greatsword out to the right at waist height, his whole body twisted into the swing, the blade at full reach",
+      "hurt": "defending: the greatsword held flat across his body to block, braced and grimacing, visible tears in his pants showing his muscular legs underneath, the cape torn",
+      "victory": "flexing both arms and roaring with joy",
+      "serious": "the greatsword planted point-down in front of him, both hands stacked on the pommel, feet planted wide, ears pinned back, a low snarl baring his fangs, glaring to the right",
+      "leisure": "off duty in the tavern: standing loose, one hand on his hip, the other raising a big foaming tankard of ale in a toast, laughing",
+      "rest": {
+        "pose": "sitting cross-legged on the ground, gnawing a big roasted meat leg held in both hands",
+        "a": "biting into the meat, eyes squeezed shut in bliss",
+        "b": "pulling the meat away and chewing, cheeks puffed out, tail wagging"
+      },
+      "work": {
+        "trade": "Mining",
+        "pose": "a two-handed pickaxe swing into a small rock at his feet, a few chips flying"
+      }
+    }
+  },
+  "dragon": {
+    "name": "Dragonkin warlord",
+    "race": "dragonkin",
+    "gender": "man",
+    "skill": "Polearm",
+    "furry": "scales",
+    "body": "a fully scaled anthro dragon with a towering, heavily muscled build: a huge chest of smooth belly scales, broad shoulders, thick scaled arms and thighs, a powerful tail",
+    "face": "a dragon head with a strong horned snout and swept-back horns, deep crimson scales with a cream-gold belly and throat, glowing amber eyes, a short black mane",
+    "details": "gold rings on his horns, a ruby earring",
+    "clothes": "an open-chested black and gold warlord coat with a high collar and long tails, a gold pauldron on one shoulder, a wide crimson sash, fitted black leather pants with a visible bulge at the crotch, armored boots",
+    "gear": "a great halberd with a gold blade shaped like a dragon wing",
+    "colors": [["crimson scales", "#9e1b1b"], ["obsidian black", "#1a1416"], ["gold", "#c9a23a"]],
+    "persona": "Aloof prince",
+    "personality": "haughty, regal, patient; an exiled prince selling his halberd to buy back his throne, who treats every employer as a future subject",
+    "expression": "a haughty half-lidded smirk showing one fang",
+    "poses": {
+      "splash": "a deep lunge on a long diagonal across the panel, the halberd swept back in both hands ready to cleave, tail lashing behind, coat tails flaring, his face turned to the viewer",
+      "idle": "weight on one leg, the halberd planted upright beside him, free hand on his hip, chin raised",
+      "attack": "a long sweeping halberd cleave out to the right at full reach, his body twisted into the swing, coat tails flying",
+      "hurt": "driven back onto one knee, bracing on the halberd shaft, snarling, the coat torn open and the pauldron knocked loose",
+      "victory": "arms spread wide, roaring a laugh with smoke curling from his nostrils",
+      "serious": "arms folded with the halberd held upright in the crook of one arm, looking down his snout to the right, eyes glowing, the tail tip flicking",
+      "leisure": "off duty: swirling a gold goblet of wine in one hand, the other hand smoothing back his mane, a lazy smirk",
+      "rest": {
+        "pose": "sitting on the ground with one knee up, his tail curled around him and the halberd leaned upright against his shoulder, dozing",
+        "a": "the chin sunk on his chest, a thin curl of smoke rising from his nostrils",
+        "b": "the head nodded lower, a bigger puff of smoke"
+      },
+      "work": {
+        "trade": "Smithing",
+        "pose": "hammering a glowing blade on a small anvil at his feet",
+        "a": "the hammer raised high",
+        "b": "the hammer struck down, a few sparks flying"
+      }
+    }
+  },
+  "elf": {
+    "name": "Elf crossbow ranger",
+    "race": "elf",
+    "gender": "woman",
+    "skill": "Shooting",
+    "furry": false,
+    "body": "an athletic ranger elf build: a lean toned archer, defined abs and thighs, medium-full bust, long legs",
+    "face": "long golden hair in a high ponytail, fair skin, long pointed ears, sharp half-lidded green eyes, a small straight mouth",
+    "details": "a gold leaf pin on her hood, a thin braid tucked behind one ear",
+    "clothes": "a cropped brown leather jerkin laced over a leaf-green bandeau, a bare toned midriff, short leaf-green leather shorts with a bolt belt, a hooded green half-cloak, brown laced thigh-high boots",
+    "gear": "a heavy crossbow",
+    "colors": [["leaf green", "#4f8a3a"], ["brown", "#6b4a2e"], ["gold", "#c9a23a"]],
+    "persona": "Kuudere",
+    "personality": "calm, deadpan, perfectionist; re-fletches any squadmate's bolt that flies a hair off",
+    "expression": "a deadpan, unblinking half-lidded stare",
+    "poses": {
+      "splash": "skidding sideways in a long low slide, the front leg stretched far out and the back knee bent, the heavy crossbow raised and aimed off to one side, cloak swept back, head turned so her deadpan stare meets the viewer",
+      "idle": "the crossbow held across her hips, pointed down to the right, weight on one leg",
+      "attack": "firing the heavy crossbow to the right from the shoulder in a wide braced stance, a bolt streaking far ahead, her body rocked by the recoil",
+      "hurt": "knocked back a step with the crossbow raised as a shield, the jerkin's laces burst and held closed with one arm, the shorts torn at the hip, a flat annoyed look",
+      "victory": "a small, flat thumbs-up, the crossbow resting on her shoulder, the corner of her mouth barely lifting",
+      "serious": "the crossbow raised to her cheek and sighted to the right, one eye closed, a finger beside the trigger, utterly still",
+      "leisure": "off duty: her weight on one leg, holding a single bolt up to her eye to check that it is straight, unimpressed",
+      "rest": {
+        "pose": "sitting on the ground with her knees drawn up and the hood pulled down over her eyes, the crossbow hugged upright against her chest, dozing",
+        "a": "the head upright, breathing in",
+        "b": "the head tipped onto the crossbow stock, a small sleep bubble at her nose"
+      },
+      "work": {
+        "trade": "Crafting",
+        "pose": "sitting cross-legged on the ground, fletching a crossbow bolt with careful fingers",
+        "a": "fitting a feather to the shaft",
+        "b": "holding the finished bolt up to eye it"
+      }
+    }
+  },
+  "cat": {
+    "name": "Catkin sai rogue",
+    "race": "catkin",
+    "gender": "man",
+    "skill": "Dual Wield",
+    "furry": true,
+    "body": "a lean, toned furry build: a slim furry chest, wiry furry arms, a narrow waist, long strong legs, a long whipping ruddy tail",
+    "face": "a cat's head with a narrow wedge muzzle and large pointed ears, ruddy warm-ticked Abyssinian fur, a cream throat, chest and belly, sly gold-green eyes, a red bandana tied over his head",
+    "details": "a gold hoop in one ear, a ring of tarred rope round his tail near the tip",
+    "clothes": "a skintight sleeveless teal leather bodysuit hugging his lean chest and thighs, with a visible bulge at the crotch, riveted gunmetal plates on the shoulders and forearms, his furry upper arms bare between them, a red pirate sash knotted at the hip, soft wrapped boots",
+    "gear": "a pair of steel sai and a dented tankard hooked on his belt",
+    "colors": [["teal leather", "#1f8a8a"], ["ruddy orange", "#b5582a"], ["gunmetal", "#4a4e55"]],
+    "persona": "Sly rogue",
+    "personality": "rowdy, sly, boastful; duels for drinks and never pays the tab",
+    "expression": "a sly, crooked grin with one fang out",
+    "poses": {
+      "splash": "springing sideways across the panel off one foot, the sai flared out wide to either side in reverse grip, tail whipping behind, his sly grin turned to the viewer",
+      "idle": "spinning one sai on a finger, hip cocked, the tankard swinging at his belt",
+      "attack": "a long low spinning lunge to the right, one sai driving out at full reach and the other swept back behind him",
+      "hurt": "skidding back on one heel with the sai crossed to catch the blow, snarling, the bodysuit torn open across his furry chest, the sash torn loose and one thigh ripped",
+      "victory": "raising the tankard high in one hand, a sai twirling in the other, laughing",
+      "serious": "crouched low on the balls of his feet, both sai drawn in reverse grip, ears flat and tail lashing, a fanged sneer to the right",
+      "leisure": "off duty: flipping a gold coin off his thumb, the other hand on his hip, tail curling, a smug sideways grin",
+      "rest": {
+        "pose": "curled up on his side on the ground like a cat, knees tucked to his chest and tail wrapped around his legs, head pillowed on his folded arms, asleep",
+        "a": "the ears relaxed, a faint smile",
+        "b": "one ear flicked back, the tail tip twitching"
+      },
+      "work": {
+        "trade": "Survival",
+        "pose": "gutting a fish with a small knife, a little bucket at his feet",
+        "a": "slicing along the fish",
+        "b": "dropping the fillet into the bucket, licking his lips"
+      }
+    }
+  },
+  "pyro": {
+    "name": "Human pyromancer",
+    "race": "human",
+    "gender": "man",
+    "skill": "Fire Magic",
+    "furry": false,
+    "body": "a hunk build: bare-chested V-taper, sculpted abs and big pecs, thick arms",
+    "face": "slicked-back glossy dark-brown hair with one loose curl falling over his brow, tanned skin, smoldering amber eyes, a square jaw",
+    "details": "gold rings on every finger, a flame tattoo curling over one shoulder",
+    "clothes": "an open black long coat with flame-orange patterns licking up the hem and no shirt, a gold chain across his bare chest, a wide gold-buckled belt, tight black leather pants with a visible bulge at the crotch, black boots with gold toes",
+    "gear": "a blackened staff topped with a live ember",
+    "colors": [["flame orange", "#f06a1a"], ["black", "#18161a"], ["gold", "#d4a838"]],
+    "persona": "Narcissist",
+    "personality": "vain, lazy, smug, won't light a spark unless someone is watching",
+    "expression": "a smug, flirty grin, one eyebrow raised",
+    "poses": {
+      "splash": "twisting sideways with one bare arm thrust out to the side, flames bursting from his palm, the staff held back high, coat flaring open, grinning at the viewer over the fire",
+      "idle": "the staff planted upright beside him, a small flame dancing in his free palm, weight on one hip",
+      "attack": "one arm thrust out to the right at full reach, a long roaring stream of fire blasting far ahead from his palm, the staff swept back in the other hand",
+      "hurt": "thrown back with one arm shielding his face, smoke curling off him, the coat scorched and torn and the pants ripped at the thigh",
+      "victory": "a finger-gun pointed skyward with a burst of fire from its tip, winking",
+      "serious": "the staff held upright in front of him in both hands, its ember flaring, small flames licking up around his boots, glowering to the right from under his brows",
+      "leisure": "off duty: checking his reflection in a small hand mirror, smoothing his loose curl with one finger, pleased with himself",
+      "rest": {
+        "pose": "sitting on the ground with one knee up and an arm draped over it, the staff leaned upright on his shoulder, toasting a sausage on a stick over a small flame in his palm",
+        "a": "turning the sausage over the flame",
+        "b": "blowing on the hot sausage"
+      },
+      "work": {
+        "trade": "Doctor",
+        "pose": "rolling a clean bandage between his hands, a small open medicine pouch at his feet",
+        "a": "the bandage half rolled",
+        "b": "pulling the roll tight, a satisfied smirk"
+      }
+    }
+  }
+}

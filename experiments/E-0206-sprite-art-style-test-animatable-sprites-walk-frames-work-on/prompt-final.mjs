@@ -1,0 +1,156 @@
+// E-0206: the refined unit art prompts (D-0565 FINAL design, with D-0566, D-0567, D-0568). Two calls a merc on gpt-image-2.5-sunburst, medium:
+//   1. splashFacesPrompt(spec): images/generations, 1024x1024: a 768x1024 splash panel and four 256x256 face portraits.
+//   2. spritePrompt(spec):      images/edits, 1280x1024, call 1's whole image supplied: the 5x3 sprite sheet (14 boxes).
+// The designer, 2026-11-13: "the prompt should serve as the BASE for when we later decide to finally allow making images 'on hte fly' ...
+// by BASE i mean ofc itll have to write new stuffs, but it has the fundamnetal parts". So this file is a template:
+//   FIXED parts (the constants below): layout, grid, style, scale and framing, the animation-frame rules, the art rules, the background.
+//                They hold for any race, gender, build, class and weapon. Change them only with a measured reason.
+//   SLOTS (everything read from `spec`): who the character is and what each pose shows. A spec writer fills them (SPEC_FIELDS,
+//                pose-writer-rules.md); specs-final.json has the two test mercs.
+// The module stands alone: STYLE, RENDER and the subject text come from E-0041 (prompt.mjs, units.mjs), copied here.
+// Why each line reads as it does, and what was measured (91 test calls): prompt-final-notes.md.
+
+// ───────────────────────────── SLOTS: what a spec holds ─────────────────────────────
+export const SPEC_FIELDS = {
+  name: 'Race and role in three or four words, e.g. "Wolfkin greatsword vanguard". Drawn as "an attractive <name>".',
+  race: 'human | elf | orc | wolfkin | catkin | dragonkin.',
+  gender: '"man" or "woman".',
+  furry: 'true for furry men (wolfkin, catkin), "scales" for dragonkin men, false for everyone else (all women are human-skinned).',
+  body: 'The build in one phrase, adult. Furry men: put "furry" on the muscle words ("huge furry pecs").',
+  face: 'Hair or fur, skin, eyes and the features that make the face theirs. Furry men: name a lighter muzzle and chest color.',
+  details: 'One or two small marks: a scar, an earring, a pin.',
+  clothes: 'The outfit, top to boots, whole and well kept.',
+  gear: 'The weapon or tools they carry.',
+  colors: 'Three color names, main first; a [name, hex] pair is fine, only the name is used.',
+  persona: 'Optional archetype word or two, e.g. "Golden himbo".',
+  personality: 'Traits first, then "; " and one telling habit. The sprite call uses only the traits.',
+  expression: 'The signature look for the splash only, e.g. "a cocky grin, laughing loudly".',
+  posture: 'Only when the splash pose is low: "kneeling", "crouching" or "sitting". Leave out for standing, leaping and lunging splashes.',
+  faces: 'Optional: any of neutral, happy, serious, shocked, to replace DEFAULT_FACES with a look in the character\'s own manner. Each stays its mood.',
+  poses: {
+    splash: 'The big dynamic pose, the face turned to the viewer.',
+    idle: 'The battle stance, facing right; says how the weapon is held.',
+    attack: 'The signature attack to the right, written for a box twice as wide as the others: the body on the left, the reach on the right.',
+    hurt: 'Hit from the right, and what tears. The only pose with torn clothes.',
+    victory: 'The win pose.',
+    serious: 'A hard, held pose from their persona and kit (D-0566). It varies per merc.',
+    leisure: 'Their own off-duty moment, held, with one small thing in hand; reads apart from rest (D-0567).',
+    rest: '{ pose, a, b }: one compact off-duty rest (sitting, eating, dozing) and the small change in frame A and in frame B, so A and B loop (D-0566, D-0568).',
+    work: '{ trade, pose, a, b }: the top non-battle skill as one motion with the tool and at most one small object; a and b are the two ends of the motion (default: its start and its end).',
+  },
+};
+// The four faces and where the game shows them (D-0565): neutral = the base card; happy = quest success, level-ups; serious = facing a boss,
+// losing Morale; shocked = a failed skill check, a botched job.
+export const DEFAULT_FACES = {
+  neutral: 'a calm, relaxed resting face, the mouth closed',
+  happy: 'a confident, self-assured grin, the chin up',
+  serious: 'a hard stare, the brows lowered, the jaw set',
+  shocked: 'eyes wide, the mouth open in a gasp, a big sweat drop on the brow, a flush across the cheeks',
+};
+
+// ───────────────────────────── FIXED: shared by both calls ─────────────────────────────
+// D-0319's style line and E-0041's rendering line, word for word (the designer: "the previous style instruction is better").
+export const STYLE = 'Style: modern anime cel-shaded illustration with smooth clean digital coloring. Crisp, sharp, clean lineart with controlled line weight. Flat color blocks with hard-edged cel shadows, glossy highlights and a strong rim light on the splash. Vivid saturated colors.';
+export const RENDER = 'Rendering: richly detailed, hand-inked: bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows.';
+// Art rule: adults only, said on every sheet.
+const ADULT = 'They are a grown adult in their mid-twenties or older, with a mature adult face and adult proportions.';
+// Art rule: tears belong to the hurt pose. The line says what a whole hem looks like, since "whole and undamaged" alone still drew ragged
+// capes and coats. NEAT sits beside the outfit in call 1 (5 of 5 splashes clean there); WHOLE is call 2's line for every box but hurt.
+const NEAT = 'all of it new and neatly tailored, every hem and cloth edge a clean, smooth, unbroken line';
+const WHOLE = 'the clothes are whole and neatly tailored, every hem and cloth edge a clean, smooth, unbroken line';
+// Art rule: "kemono (furry)" only when the hero is a furry or scaled man.
+const useLine = sp => `Use: one character's art sheet for a Japanese anime mobile gacha game${sp.furry ? ' with kemono (furry) heroes' : ''}:`;
+// Art rule: an anthro dragon is scaled all over (E-0041 run 15). Call 1 only; call 2 copies the reference.
+const SCALES = 'Scales: a fully scaled anthro dragon: the same scales cover the whole body, the chest, belly, arms, hands and legs included, with scaled, clawed hands and a thick dragon tail; the skin never shows.';
+
+// ───────────────────────────── SLOT text: the subject ─────────────────────────────
+const ANTHRO = { wolfkin: 'anthro wolf', catkin: 'anthro cat' };
+const PERSONA_TEXT = { 'bishop cynic': 'bad-boy cynic', lecher: 'charming flirt' };
+const colorText = cs => cs.map(c => Array.isArray(c) ? c[0] : c).join(', ').replace(/, ([^,]*)$/, ' and $1');
+const who = sp => `${sp.tone === 'fearsome' ? 'a fearsome' : 'an attractive'} ${sp.name.toLowerCase()}${sp.furry === true && ANTHRO[sp.race] ? `, an ${ANTHRO[sp.race]} ${sp.gender},` : ''} with ${sp.body}`;
+const persona = sp => `${sp.persona ? (PERSONA_TEXT[sp.persona.toLowerCase()] ?? sp.persona.toLowerCase()) + ' archetype, ' : ''}`;
+// Call 1 draws the character from this text alone, so it gets everything.
+const subjectFull = sp => `${who(sp)}; ${sp.face}; personality: ${persona(sp)}${sp.personality}; ${sp.details}; wearing ${sp.clothes}, ${NEAT}; carrying ${sp.gear}; color scheme: ${colorText(sp.colors)}`;
+// Call 2 sees the character in the reference image, so it gets less: the build, the face line (without it the hair drifted long), the traits,
+// the outfit and the gear (what the poses and the hurt tears name). The splash expression stays out: each box has its own.
+const subjectShort = sp => `${who(sp)}; ${sp.face}; ${persona(sp)}${sp.personality.split(';')[0]}; wearing ${sp.clothes}; carrying ${sp.gear}`;
+
+// ───────────────────────────── CALL 1: splash and four faces ─────────────────────────────
+// FIXED: the 768 + 256 layout (D-0565).
+const SPLASH_LAYOUT = 'Layout: the image is divided edge to edge into five parts, each outlined with a thin solid cyan (#00FFFF) line, plain magenta inside: on the left the splash panel, three quarters of the image wide (768 pixels) and its full height; on the right a column a quarter of the image wide (256 pixels) holding four equal square boxes (256 by 256 pixels) stacked top to bottom.';
+// FIXED: splash framing (E-0041's line; the size now counts what they hold). A low pose is drawn smaller so the game's height scaling
+// holds (E-0041 run 19).
+const LOW = { kneeling: 'about two thirds', crouching: 'about two thirds', sitting: 'a little over half' };
+const splashSize = posture => LOW[posture] ? `drawn at a scale where, standing upright, a tall character would fill the panel's full height, so ${posture} here the figure fills only ${LOW[posture]} of that height` : 'large, the body and what they hold together filling it';
+const splashFrame = sp => `the whole body from head to feet inside the panel, ${splashSize(sp.posture)}, seen from a full-body distance with the camera near chest height and a clear band of empty background on every side, the face fully visible and turned toward the viewer`;
+// FIXED: the portrait framing (D-0565: chest up, three-quarter view, one angle).
+const snout = sp => sp.furry === true ? ', so the muzzle shows its length in profile' : sp.furry === 'scales' ? ', so the snout shows its length in profile' : '';
+const portraits = sp => `in each square box the same character from the chest up, the head large, in three-quarter view: the head turned about 30 degrees to the right${snout(sp)}, the eyes looking at the viewer; every portrait at the same angle, with the same face, hair, ${sp.furry === true ? 'fur, ' : sp.furry === 'scales' ? 'scales, ' : ''}outfit and colors as the splash, drawn in the same style and rendering`;
+const SPLASH_BG = 'Background: plain flat solid magenta (#FF00FF) inside the splash panel and every portrait box; the image holds only the panel, the boxes, the character, what they hold and their effects.';
+
+export function splashFacesPrompt(sp) {
+  const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) };
+  return [
+    `${useLine(sp)} a full-body splash on the left and four face portraits of the same character on the right.`,
+    `Subject: ${subjectFull(sp)}. ${ADULT}`,                                                                    // SLOT
+    ...(sp.furry === 'scales' ? [SCALES] : []),
+    SPLASH_LAYOUT,
+    `Splash: ${splashFrame(sp)}; ${sp.poses.splash}; ${sp.expression}.`,                              // FIXED frame; SLOT pose, expression
+    `Portraits: ${portraits(sp)}. Top to bottom: neutral: ${f.neutral}; happy and confident: ${f.happy}; serious and angry: ${f.serious}; shocked and flustered, comically: ${f.shocked}.`, // FIXED frame; SLOT looks
+    STYLE,
+    RENDER,
+    SPLASH_BG,
+  ].join('\n');
+}
+
+// ───────────────────────────── CALL 2: the 5x3 sprite sheet ─────────────────────────────
+// FIXED: how to read the supplied image.
+const REF = 'The reference image is this character\'s splash art (the large panel) and four face portraits (the column on the right): draw the sprites as exactly this character, with the same face, hair, fur or skin, outfit, colors and gear.';
+// FIXED: the grid (D-0565). Rows of five narrow boxes, with the one wide box last in the bottom row, draw on the asked grid (round 8).
+// The pixel sizes keep the three rows even, and with them the figures at one scale (rows over 10 px off: 2 of 14 sheets with them,
+// 21 of 58 without).
+const SPRITE_LAYOUT = 'Layout: the image (1280 by 1024 pixels) is divided into boxes that fill it edge to edge, each outlined with a thin solid cyan (#00FFFF) line, plain magenta inside, separated by thin magenta gaps, in 3 rows of equal height (341 pixels each). Top row: five narrow boxes (256 pixels wide each). Middle row: five narrow boxes. Bottom row: three narrow boxes, then one wide box as wide as two narrow ones.';
+// FIXED: the frames every merc shares. The boxes are numbered 1-14 in reading order, as in every round since round 2.
+const IDLE_A = 'full body in three-quarter view facing right';
+const IDLE_B = 'the same stance breathing in: the chest heaved up, the shoulders raised, the hair, clothes and gear shifted with the breath, a clearly visible change from idle A, like a classic tactics-RPG battle sprite';
+// The walk: a step and a passing frame give two leg outlines; naming a leg (left/right, near/far) drew the same stride twice (rounds 4, 7).
+// Each walk item names the weapon: without that the greatsword wolf walked unarmed on 13 of 15 sheets; with it he is armed on 6 of 6.
+const STEP = 'step: mid-stride walking to the right, the legs spread wide apart, the character\'s left leg in front, reaching forward with the heel down, and the other leg stretched back on its toes, the arms swinging opposite to the legs';
+const PASSING = 'passing: walking to the right, the legs together under the body, the far leg straight and carrying the weight, the near knee lifted and bent as that foot passes forward, the body at its highest, the arms close to the sides';
+const WINDUP = 'the moment before the attack in box 14, the weapon or arm drawn back';
+// Art rule: hurt is sexy but safe for work, and the only torn pose (E-0041).
+const hurtTears = sp => sp.gender === 'man'
+  ? `sexy but safe for work: any garment over his chest bursts and rips open to show his ${sp.furry === true ? 'furry ' : sp.furry === 'scales' ? 'scaled ' : ''}chest; if he is bare-chested, his straps, wraps and belts tear instead; more tears on sleeves, pant legs and outer layers, and the crotch stays covered`
+  : 'sexy but safe for work: rips on sleeves, hems, the midriff, thighs and outer layers, and the bust and hips stay fully covered';
+// FIXED: minimal props. The game stands these sprites on a building tile that already shows the room.
+const PROPS = 'The leisure, rest and work boxes show only the character, what they hold and at most one small object: the game places them on a building tile that brings the furniture and the room.';
+// FIXED: the animation-frame rules.
+const FRAMES = 'Each A and B pair, and the wind-up with the attack, are animation frames: the same character at the same size, the body in the same spot inside its box, only the pose changing. The walk alternates step, passing, step, passing, so its two frames have clearly different leg outlines. The attacker stands in the left half of the wide box and the reach fills the right half.';
+// FIXED: scale and framing, r13's wording with the whole-body sentence folded in.
+const SCALE = 'All sprites face right, toward the enemy side, unless the pose says otherwise, and share one scale, each standing on a ground line just above the bottom of its box, the standing height about 75% of the box height. Every box is self-contained: the whole body, head to feet, and everything in the pose fit inside that one box; nothing touches or crosses a box line; for example, a long weapon held at rest is angled up to fit, and a long spell or weapon effect is drawn short, a burst just leaving the hand or weapon.';
+const CLOTHES = `Outside the hurt box ${WHOLE}.`;
+// FIXED: the sprite style (mini anime), one line. The splash's STYLE line is left out of this call: sheets drawn with and without it
+// looked the same.
+export const MINI = 'Style: stylized "mini" anime game sprites with compact heroic proportions about 3.5 heads tall: big head, broad body, big hands and feet, clearly a grown adult with a mature adult face and the same build (muscles, curves) as the splash; modern anime cel shading with crisp clean lineart, a thick dark outline of even weight, smooth flat cel colors with one hard shadow tone and one glossy highlight, vivid saturated colors, simple bold shapes that read at small size.';
+const SPRITE_BG = 'Background: plain flat solid magenta (#FF00FF) inside every box; the image holds only the boxes, the figures, their tools and small effects.';
+
+export function spritePrompt(sp) {
+  const p = sp.poses, r = p.rest, w = p.work;
+  return [
+    REF,
+    `${useLine(sp)} fourteen animation sprites for a side-view auto-battler and a colony base.`,
+    `Subject: ${subjectShort(sp)}. The same character, identical design, drawn fourteen times. ${ADULT}`,       // SLOT
+    SPRITE_LAYOUT,
+    // SLOTS: idle, leisure, rest
+    `Top row, left to right: 1 idle A, ${IDLE_A}, ${p.idle}; 2 idle B, ${IDLE_B}; 3 leisure, ${p.leisure}; 4 rest A: ${r.pose}, ${r.a}; 5 rest B: the same pose, ${r.b}.`,
+    // SLOTS: serious, hurt, victory, work
+    `Middle row, left to right: 6 serious, ${p.serious}; 7 hurt by a blow from the right, ${p.hurt}, clothes torn and scuffed in this pose only (${hurtTears(sp)}); 8 victory, ${p.victory}; 9 work A, ${w.a ?? 'the start of the motion'}; 10 work B, ${w.b ?? 'the end of the motion'}. The work is ${w.trade.toLowerCase()}: ${w.pose}. ${PROPS}`,
+    // SLOT: attack
+    `Bottom row, left to right: 11 walk A, the weapon carried as in idle, ${STEP}; 12 walk B, the weapon carried the same way, ${PASSING}; 13 attack wind-up, ${WINDUP}; 14 (wide) attack to the right, ${p.attack}.`,
+    FRAMES,
+    SCALE,
+    CLOTHES,
+    MINI,
+    SPRITE_BG,
+  ].join('\n');
+}

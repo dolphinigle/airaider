@@ -1,3 +1,4 @@
+# E-0206 final prompt tests: also raw/final-sprites-*.png (FINAL_ONLY=1 for just those).
 # E-0206 round 10: also the r10 sheets (serious, leisure, one trade; splash = round 9 draw c's panel, raw/r9-splash-<c>-c.png).
 # E-0206 round 8 (cut8.py, from cut7.py): r8o sheets drawn from the medium splash (1280x1024, 5x3 units, 12 boxes).
 # E-0206 round 7 (cut7.py, from cut4.py): r7 sheets (gpt-image-2.5-sunburst, 11 boxes; frame names by walk layout), the r7 splash.
@@ -55,8 +56,20 @@ for c in ['wolf', 'alch']:
         JOBS.append((os.path.join(RAW, t2.format(c) + '.png'), 'mini-' + c + '-' + t2.split('-')[0] + ('b' if t2.endswith('-b') else ''), 'mini', os.path.join(RAW, sf.format(c))))
     JOBS.append((os.path.join(RAW, f'r10-mini-{c}.png'), f'mini-{c}-r10', 'mini', os.path.join(RAW, f'r9-splash-{c}-c.png')))  # round 10
     JOBS.append((os.path.join(RAW, f'r8s-mini-{c}-medsplash-a.png'), f'mini-{c}-r8s', 'mini', os.path.join(RAW, f'r7-splash-{c}-med.png')))  # designer's swapped layout
+# Final prompt tests (gen-final.mjs): every raw/final-sprites-*.png, with the splash panel cropped from the reference it was drawn from
+# (cost.json's ref). FINAL_ONLY=1 cuts only these and writes frames8/meta-final.json, leaving meta.json for the earlier pages.
+FINAL_ONLY = bool(os.environ.get('FINAL_ONLY'))
+if FINAL_ONLY: JOBS = []
+REFS = {e['tag']: e.get('ref') for e in json.load(open(os.path.join(HERE, 'cost.json'))) if e.get('ok')}
+for p in sorted(glob.glob(os.path.join(RAW, 'final-sprites-*.png'))):
+    t = os.path.basename(p)[:-4]; ref = REFS.get(t)
+    if not ref: continue
+    crop = os.path.join(RAW, 'crop-' + ref)
+    if not os.path.exists(crop): Image.open(os.path.join(RAW, ref)).convert('RGB').crop((6, 6, 762, 1018)).save(crop)
+    cid, rest = t[len('final-sprites-'):].split('-', 1)
+    JOBS.append((p, f'mini-{cid}-final_' + rest.replace('-', '_'), 'mini', crop))
 for p, tag, style, splash_file in JOBS:
-    NAMES = NAMES_BY['r12'] if tag.split('-')[2].startswith('r13') else NAMES_BY[tag.split('-')[2].rstrip('b') if tag.split('-')[2].startswith(('r10', 'r11', 'r12')) else tag.split('-')[2]]
+    NAMES = NAMES_BY['r12'] if tag.split('-')[2].startswith(('r13', 'final')) else NAMES_BY[tag.split('-')[2].rstrip('b') if tag.split('-')[2].startswith(('r10', 'r11', 'r12')) else tag.split('-')[2]]
     SRC[tag] = os.path.basename(p)
     rgb = np.array(Image.open(p).convert('RGB')); H, W = rgb.shape[:2]
     cm = cyan(rgb)
@@ -156,4 +169,4 @@ for p, tag, style, splash_file in JOBS:
         fig = figH * k
     meta[tag] = {'src': SRC[tag], 'px': style in PIX, 'fig': fig, 'frames': frames}
     print(tag, 'boxes', len(crops), ', figH', figH, 'edge-touching frames:', [NAMES[i] for i, cr in enumerate(crops) if cr['edge'] > 0], [cr['edge'] for cr in crops])
-json.dump(meta, open(os.path.join(OUT, 'meta.json'), 'w'), indent=1)
+json.dump(meta, open(os.path.join(OUT, 'meta-final.json' if FINAL_ONLY else 'meta.json'), 'w'), indent=1)
