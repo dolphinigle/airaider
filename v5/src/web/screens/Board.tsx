@@ -7,8 +7,8 @@ import { useState, type ReactNode } from 'react';
 import type { Choice, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
-  NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, loansOf, maxHp, nextSquadStep, power, questGold,
-  shownSquad, targetingOpen, ticketShown, worldView,
+  NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, loansOf, matchups, maxHp, nextSquadStep, power, questGold,
+  shownSquad, targetingOpen, ticketShown, traitWants, worldView,
 } from '../../engine/index';
 import { BATTLE_MOD } from '../../ai/prompts/common';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
@@ -96,7 +96,7 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
         {q.weak && <Chip size="sm" tone="ok" icon={<><span className="qb-tri up">▲</span>{TYPE_ICON[q.weak]}</>} tip={[`Weak: ${q.weak}`, `${q.weak} hits harder`]} />}
         {q.resist && <Chip size="sm" tone="bad" icon={<><span className="qb-tri down">▼</span>{TYPE_ICON[q.resist]}</>} tip={[`${q.immune ? 'Immune' : 'Resist'}: ${q.resist}`, q.immune ? `${q.resist} does nothing` : `${q.resist} is resisted`]} />}
       </span>
-      {q.mods.length > 0 && <span className="qb-mods">{q.mods.map(m => <Chip key={m} size="sm" icon={MOD_ICON[m] ?? '❔'} tip={[m, BATTLE_MOD[m]]} />)}</span>}
+      {q.mods.length > 0 && <span className="qb-mods">{q.mods.map(m => <Chip key={m} size="sm" icon={MOD_ICON[m] ?? '❔'} tip={[m, BATTLE_MOD[m], traitWants(q).find(w => w.trait === m)?.wants]} />)}</span>}
       {q.targeted && <span className="qb-ribbon" data-testid="target-ribbon" {...tip(['War Room target', 'this quest carries the wanted drop'])}>🎯</span>}
     </span>
     <span className="qb-text">
@@ -156,15 +156,15 @@ const mercActs = (cs: Choice[], m: Merc, on: boolean): MercActs => ({
   open: findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id),
 });
 
-/** The merc's damage types from its full abilities (fightMerc, after conversions): the poster's Weak glows on a tile that has it. */
-const typesOf = (s: GameState, m: Merc): Set<string> => new Set(fightMerc(s, m, m.hp).abilities.filter(a => !a.weak).map(a => a.damageType));
+/** D-0561 item 9: the merc's matchup chips on this quest (the engine's matchups: good or bad, with the reason). */
+const chipsOf = (s: GameState, m: Merc, q: Quest) => matchups(fightMerc(s, m, m.hp), q);
 
 /** One roster tile: the face, its level and stars, the HP bar, ⚔ Power, the quest fit (Weak type, each check skill's level). */
 function Tile({ s, m, q, at, acts, goes, send, away, onInfo, ins }: {
   s: GameState; m: Merc; q: Quest; at: number; acts: MercActs; goes: Set<string>; send: Send; away: boolean; onInfo: () => void; ins: Inspect;
 }) {
   const on = at >= 0, mx = maxHp(m), skills = [...new Set(q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])))];
-  const fitsWeak = !!q.weak && typesOf(s, m).has(q.weak);
+  const chips = chipsOf(s, m, q);
   const badges: BadgeSpec[] = [];
   if (away) badges.push({ kind: 'away', tip: ['On loan', 'away this week'] });
   if (m.injuries.length) badges.push({ kind: 'hurt', n: m.injuries.length, tip: ['Injuries', ...m.injuries.map(x => x.name)] });
@@ -182,7 +182,7 @@ function Tile({ s, m, q, at, acts, goes, send, away, onInfo, ins }: {
       <button type="button" className="qb-info" data-testid="tile-info" onClick={onInfo} {...tip(['Details'], { named: true })} aria-label={`Details: ${m.name}`}>⋯</button>
       <span className="qb-fit">
         {m.wound ? <span className="qb-unhealed" data-testid="unhealed" {...tip(['✚ Unhealed', `${m.wound} HP short of max`, 'every Medicine good was out when the squad came home; it carries until a week with Medicine in stock'])}>✚</span> : null}
-        {fitsWeak && <Chip size="sm" tone="ok" icon={TYPE_ICON[q.weak!]} tip={[`${q.weak} attack`, 'hits this quest\'s Weak']} />}
+        {chips.map(c => <Chip key={c.trait} size="sm" tone={c.good ? 'ok' : 'bad'} icon={c.good ? '▲' : '▼'} tip={[c.trait, c.why]} />)}
         {skills.map(k => {
           const lv = effLevel(m, k);
           return lv >= 1 ? <Chip key={k} size="sm" tone={goes.has(`${k}:${m.id}`) ? 'ok' : 'plain'} icon={SKILL_ICON[k]} n={Math.floor(lv)}
@@ -199,7 +199,7 @@ const HANDLED = ['selectQuest', 'squad', 'fillSquad', 'confirmPlan', 'skipQuest'
 /** The fit sort (display only): has the quest's Weak type, then the summed levels of its check skills, then Power. */
 function fitScore(s: GameState, m: Merc, q: Quest): number {
   const skills = [...new Set(q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])))];
-  return (q.weak && typesOf(s, m).has(q.weak) ? 1000 : 0) + skills.reduce((a, k) => a + effLevel(m, k), 0);
+  return chipsOf(s, m, q).reduce((a, c) => a + (c.good ? 1000 : -1000), 0) + skills.reduce((a, k) => a + effLevel(m, k), 0);
 }
 
 /** The sticky squad bar: the slots front to back, ↑ to move forward, the win Ring, the gold, the warnings, then the three verbs. */

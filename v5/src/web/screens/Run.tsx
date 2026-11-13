@@ -11,7 +11,7 @@
 import { memo, useEffect, useRef, useState } from 'react';
 import type { Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
 import { checkPreview, choices, maxHp, nextFight, restClear, step } from '../../engine/index';
-import { KIND_ICON, PROPS, RANGED_SKILLS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
+import { KIND_ICON, PROPS, RANGED_CLASSES, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, pct, tokenLabel, type Pose } from '../look';
 import { Face, HpBar, Sprite, Stars } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
 import { sfx } from '../sound';
@@ -241,22 +241,30 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
             ctl.current.wall = performance.now();
             break;
           }
-          case 'hit': {
-            flash(e.from, 'attack', 260);
-            if (e.skill && e.type && RANGED_SKILLS.has(e.skill)) shoot(e.from, e.to, boltTone(e.skill, e.type)); // melee strikes in place
-            if (e.dodged) { pop(e.to, 'dodge', 'miss'); break; }
-            flash(e.to, 'hurt', 260);
-            patch(e.to, () => ({ hp: e.hp }));
-            pop(e.to, `−${Math.round(e.amount)}${e.crit ? '!' : ''}`, `${e.crit ? 'crit ' : ''}${e.from.startsWith('f') ? 'bad' : ''}${e.thorns ? ' thorns' : ''}`);
-            sfx(e.crit ? 'crit' : 'hit', { k: 0.3, foe: !e.from.startsWith('f') });
+          case 'act': { // D-0561 item 14: one action, its hits and its help (the Loop Hero stage replaces this playback)
+            flash(e.unit, 'attack', 260);
+            const flies = !!e.cls && RANGED_CLASSES.has(e.cls); // melee strikes in place
+            for (const h of e.hits) {
+              const thorn = h.tags.includes('thorns');
+              if (flies && !thorn) shoot(e.unit, h.to, boltTone(e.cls ?? '', e.type ?? null));
+              if (h.dodged) { pop(h.to, 'dodge', 'miss'); continue; }
+              flash(h.to, 'hurt', 260);
+              patch(h.to, () => ({ hp: h.hp }));
+              pop(h.to, `−${Math.round(h.amount)}${h.crit ? '!' : ''}`, `${h.crit ? 'crit ' : ''}${e.side === 'foe' || thorn ? 'bad' : ''}${thorn ? ' thorns' : ''}`);
+            }
+            for (const x of e.help) {
+              if (x.kind === 'heal') { patch(x.to, () => ({ hp: x.hp })); pop(x.to, `+${Math.round(x.amount)}`, 'heal'); }
+              else if (x.kind === 'ward') pop(x.to, `🛡️ ${Math.round(x.amount)}`, 'good');
+            }
+            if (e.hits.length) sfx(e.hits.some(h => h.crit) ? 'crit' : 'hit', { k: 0.3, foe: e.side !== 'foe' });
             break;
           }
           case 'heal': patch(e.unit, () => ({ hp: e.hp, ...(e.hp > 0 ? { down: false } : {}) })); pop(e.unit, `+${e.amount}`, 'heal'); break;
-          case 'token': patch(e.unit, a => ({ tokens: [...a.tokens.filter(t => t !== e.token), e.token] })); pop(e.unit, `${tokenGlyph(e.token)} ${cap(tokenLabel(e.token))}`, 'good'); break;
+          case 'clock': setBanner('The foes enrage'); say(e.text, 'bad'); break;
           case 'down': patch(e.unit, () => ({ down: true, hp: 0, pose: 'hurt' })); say(e.text, e.side === 'merc' ? 'bad' : ''); if (e.side === 'merc') sfx('death'); break;
           case 'fightEnd': {
             const won = e.outcome === 'win';
-            setBanner(won ? 'Victory' : e.outcome === 'wipe' ? 'Wiped out' : e.outcome === 'stall' ? 'Stalled: the squad pulls back' : 'Retreat');
+            setBanner(won ? 'Victory' : e.outcome === 'wipe' ? 'Wiped out' : e.outcome === 'stall' ? 'Too long: the squad pulls back' : 'Retreat');
             say(e.text, won ? 'good' : 'bad');
             if (won) { poseAll('merc', 'celebrate'); sfx('win'); bank(); } else sfx('loss');
             await sleep(900);

@@ -8,9 +8,9 @@
 
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
-import { JOBS, isWorkSkill } from '../../engine/data';
-import { P, awayIds, hungerStatus, jobOf, levelGate, maxHp, power, skillLevel, trainedLevel, unitStar } from '../../engine/index';
-import { SKILL_ICON, buildingImg, findChoice, initials } from '../look';
+import { JOBS, MOVES, isWorkSkill } from '../../engine/data';
+import { P, awayIds, bestSkill, hungerStatus, jobOf, levelGate, maxHp, power, skillLevel, trainedLevel, unitStar } from '../../engine/index';
+import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
@@ -44,17 +44,13 @@ function badgesOf(s: GameState, m: Merc, away: boolean, frozen: string): BadgeSp
   return bs;
 }
 
-/** The hover card: the two battle abilities (a weak one half-size and grey, with ½) and the two best work skills. */
+/** The hover card: the class and its move (a merc with no combat skill: its plain hit, ½) and the two best work skills. */
 function Peek({ m }: { m: Merc }) {
   return (
     <span className="ro-peek" aria-hidden="true">
       <span className="ro-prow">
-        {m.battle.map(b => <Chip key={b.skill} size="sm" icon={SKILL_ICON[b.skill] ?? '•'} n={trainedLevel(m, b.skill)} tip={[b.skill, `${m.skills[b.skill]?.star ?? 0}★`]} />)}
-        {m.weak.map(w => (
-          <span key={`weak:${w.base}`} className="ro-weak" {...tip([w.name, `weak: half power, on ${w.base} ${Math.floor(skillLevel(m, w.base))}`])}>
-            <span className="ro-wic">{SKILL_ICON[w.base] ?? '•'}</span>½
-          </span>
-        ))}
+        {m.battle.map(b => <Chip key={b.skill} size="sm" icon={classIcon(b.skill)} n={trainedLevel(m, b.skill)} tip={[`${b.skill}: ${b.name}`, `${m.skills[b.skill]?.star ?? 0}★ · ${MOVES[b.move]?.rule ?? ''}`, `${b.style}${b.weapon ? ` (${b.weapon})` : ''}`]} />)}
+        {!m.battle.length && <span className="ro-weak" {...tip([m.plainHit, `no combat skill: a plain hit on ${bestSkill(m)} ${Math.floor(skillLevel(m, bestSkill(m)))}, half strength`])}><span className="ro-wic">{SKILL_ICON[bestSkill(m)] ?? '•'}</span>½</span>}
       </span>
       <span className="ro-prow">
         {bestWork(m).map(k => {
