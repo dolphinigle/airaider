@@ -69,20 +69,14 @@
       - one lusty woman per race; the dragonkin is a lusty sadist with an always-flushed face ("its staple in gacha", "her face should be like blushing ... all the way"); three lecher men are openly thirsty;
       - adults only ("no lolis, no underage whatsoever"), but shy and blushing are fine on adults ("whats wrong with that?").
   - **Colors (2026-11-14):** `color-check.mjs` passes: no similar three-color combinations within a table or across the races of a gender; single colors may repeat (designer: "color scheme combination*", "its fine for some to be more common than others individually"). 177 rows recolored; scarce colors and pastels brought in.
-  - **NEXT, step 2: pose writing** for all 540 rows, in E-0206 `prompt-final.mjs` `SPEC_FIELDS` slots, following `pose-writer-rules.md` in full:
-    - every pose names the feet;
-    - narrow-box poses fit one cell, with long weapons upright;
-    - serious is per merc and held; leisure is held and different from rest; rest and work are compact;
-    - minimal props; tears only on hurt;
-    - Natural weapons use the merc's own claws; Beast form transforms in the wind-up and attack;
-    - the art appeal rules.
-
-    Use the E-0041 specs' poses as a start where a row kept its character. Taste flags still open: chibi women read cute; "chuunibyou" may pull younger; the wolf's splash shows nipples.
-  - **Step 3: generate through the Batch API (D-0581, half price; E-0206 `batch-test.mjs` is the pattern).**
-    - Splashes go in one batch, then their sheets in a second.
-    - About $0.0217 a merc, about $12 for 540, $14-15 with re-rolls.
-    - Trial about 8 first (designer: "we likely want to trial 8 or so first").
-    - The batch test took 22 min for the splash and 60 min for the sheet; usage matched the direct calls.
+  - **Since (2026-11-14): sheet fixes D-0586, heights, and the 8-merc trial E-0211 with the height template.**
+    - **D-0586 (designer):** the sheet owns who is in the picture: companions at most tiger-sized, the `work` trade on every row, Beast form's `transform` field (splash two-in-one, beast in wind-up/attack, optional elsewhere), ragged clothing as a clothing choice (~1 per table, `clothing_subtype` "ragged"), the same clothes in every pose but hurt, a SUBTLE bulge (never anatomical), cleavage and thigh windows fine, no cap on seductive cues, tongue-out at most one pose, varied shocked faces (some cartoonish, Ryekie-style).
+    - **Heights (designer's ranges, in E-0208 `set-heights.py` and `table-check.mjs`):** every row has `height_cm` set from build and persona; human m 165-190 / f 155-180, elf 165-195 / 160-185, orc 170-200 / 165-190, catkin 165-195 / 155-180, wolfkin 170-198 / 155-180, dragonkin 170-200 / 165-185.
+    - **The height template (E-0211, works):** words never set sprite height (metres, percent, a tape, a model-drawn line all failed, 91-98% fill). What works: the sheet call's FIRST image is a half-size template (`make-pose-template2.py <id> <out> --scale 0.5`): a 2.2 m cell per box, an unarmed stand-in (raw/lib-v1 sheet A, pipeline-drawn, 14 poses; the victory a V sign over the line) at the merc's height, every standing head exactly on a yellow line (= the height), aspect ratio kept. +$0.007 a sheet. Prompt mode `POSED=1` in `batch-run.mjs`.
+    - **Trial run t2 (all 8):** https://claude.ai/artifact/944bJ8MXTUbDjkbVLgwsfd. The designer: "all looks pretty good. good job." Heights land on their lines. Test log page: https://claude.ai/artifact/4VqpHb1cEZzyW48Lsfb88Z.
+    - **Image runs:** trials and tests go direct (D-0587: "dont use batch for this testing phase"); the full 540 set goes on the Batch API (D-0581).
+  - **NEXT, step 2: pose writing for all 540 rows** in E-0206 `prompt-final.mjs` `SPEC_FIELDS` slots plus `height_cm`, following `pose-writer-rules.md` in full (it carries every rule above; E-0211 `trial-specs.json` is the worked example of 8). The designer will explain tonight's job after /compact.
+  - **Step 3: generate the set through the Batch API** (D-0581): splashes in one batch, then sheets (each with its height template) in a second. About $0.06 a merc direct, half on batch.
   - **Run, check, cut, show** (direct-call scripts, for one-off checks): generate with `FACES=c node gen9.mjs <c>`, then `LAYOUT=r12 node gen10.mjs <c>`, or `gen-final.mjs`. Check with `python3 grid-check.py <png> 1,1,1,1,1 1,1,1,1,1 1,1,1,2`. Cut with `python3 cut8.py`, or `v5/scripts/cut-unit-v2.py` for the game. All costs go to `cost.json`.
   - **The engine's art keys** (`STYLE_ART` in `v5/src/engine/roster/index.ts`) still map styles to the old slugs. When the set lands, they map to E-0208's 45 keys (`quotas-v3.json` keys), and `ART_STANDIN` turns off.
 - **After the go:** one Opus builder for rules and text UI (economy check level), then the stage (UI only), then the designer plays.
