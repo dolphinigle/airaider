@@ -1,0 +1,104 @@
+{
+  "_why": "E-0211 stand-in pose library (designer: the stand-in's 'art style is still wrong? dont we want slightly bigger head ... dont you want the poses/expressions to be different instead of just having a few same? also the attacking is really bad'). The stand-in goes through the same pipeline as the mercs (splash, then sheets), so it has their head size and finish. Sheet A: one standard pose and expression per box type. Sheet B: the other postures (sitting leisure, kneeling work, knocked to one knee, crouching guard, kneeling aim, a spell cast). Redrawn with a plain sword (designer: 'also should draw him with a sword. (to demonstrate the sword can cross the line for example)'): upright at his side, overhead in victory, planted for serious, level only in the wide attack.",
+  "A": {
+    "name": "Plain human villager",
+    "race": "human",
+    "gender": "man",
+    "skill": "None",
+    "furry": false,
+    "body": "an average adult build, neither muscular nor heavy",
+    "face": "short plain brown hair, light skin, brown eyes, a plain friendly adult face",
+    "details": "no marks",
+    "clothes": "a plain grey linen tunic with a brown belt, plain dark trousers, simple brown boots",
+    "gear": "a plain short steel sword, carried in a brown scabbard at his left hip when not in hand",
+    "colors": [
+      [
+        "grey",
+        "#9a9890"
+      ],
+      [
+        "dark brown",
+        "#4a3a2a"
+      ],
+      [
+        "brown",
+        "#7a5a3a"
+      ]
+    ],
+    "persona": "Plain villager",
+    "personality": "calm, ordinary; a plain size-guide figure",
+    "expression": "a calm, friendly look",
+    "poses": {
+      "splash": "standing upright and relaxed in three-quarter view, the plain sword held upright at his side in one hand, its point resting on the ground beside his boot, a calm smile at the viewer",
+      "idle": "a ready stance with his feet apart, the plain sword held upright in front of him in both hands, the blade pointing straight up past his head, a calm alert look to the right",
+      "leisure": "standing loose with his feet apart, the sword sheathed at his hip, one hand on his hip, the other hand raised in a friendly wave, smiling",
+      "rest": {
+        "pose": "sitting cross-legged on the ground, the sword sheathed at his hip, hands resting on his knees",
+        "a": "eyes closed, relaxed",
+        "b": "head lifted, a small yawn"
+      },
+      "serious": "feet planted apart, the sword planted point-down in front of him, both hands stacked on the pommel, a stern frown to the right",
+      "hurt": "knocked back onto his rear foot, the sword held upright in front of him to block, wincing with one eye shut",
+      "victory": "standing with his feet apart, the sword thrust straight up overhead in one fist, the fist and blade high above his head, a big open grin",
+      "work": {
+        "trade": "Crafting",
+        "pose": "standing with his feet apart, the sword sheathed at his hip, both empty hands working in front of his belly as if shaping something",
+        "a": "the hands raised to chest height",
+        "b": "the hands pressed down to belt height"
+      },
+      "windup": "crouched low on wide feet, the sword drawn back low behind his hip in both hands, ready to swing, a fierce look to the right",
+      "attack": "a long lunge to the right, the front knee bent and the back leg stretched behind, the sword swept level to the right at full reach in both hands, a fierce shout; the figure exactly the same size as in the other boxes, not bigger"
+    }
+  },
+  "B": {
+    "_box_meaning": "idle A = kneel-work A, idle B = kneel-work B, leisure = sit-leisure, rest = stand-rest, serious = crouch-guard, hurt = knocked to one knee, victory = arms-crossed grin, work = kneeling aim A/B, windup = kneeling aim drawn, attack = spell cast",
+    "name": "Plain human villager",
+    "race": "human",
+    "gender": "man",
+    "skill": "None",
+    "furry": false,
+    "body": "an average adult build, neither muscular nor heavy",
+    "face": "short plain brown hair, light skin, brown eyes, a plain friendly adult face",
+    "details": "no marks",
+    "clothes": "a plain grey linen tunic with a brown belt, plain dark trousers, simple brown boots",
+    "gear": "a plain short steel sword, carried in a brown scabbard at his left hip when not in hand",
+    "colors": [
+      [
+        "grey",
+        "#9a9890"
+      ],
+      [
+        "dark brown",
+        "#4a3a2a"
+      ],
+      [
+        "brown",
+        "#7a5a3a"
+      ]
+    ],
+    "persona": "Plain villager",
+    "personality": "calm, ordinary; a plain size-guide figure",
+    "expression": "a calm, friendly look",
+    "poses": {
+      "splash": "standing upright and relaxed in three-quarter view, the plain sword held upright at his side in one hand, its point resting on the ground beside his boot, a calm smile at the viewer",
+      "idle": "kneeling on one knee, the other foot planted, the sword sheathed at his hip, both empty hands working at chest height in front of him, a focused look",
+      "leisure": "sitting on the ground with one knee up, the sword sheathed at his hip, leaning back on one hand, the other hand resting on the raised knee, a content smile",
+      "rest": {
+        "pose": "standing with his feet apart, leaning on the sword planted point-down beside him, one hand on its pommel, eyes half closed",
+        "a": "eyes closed, dozing on his feet",
+        "b": "eyes open, a slow breath"
+      },
+      "serious": "a low crouching guard with his feet wide and knees bent, the sword held upright in front of him in both hands, a hard stare to the right",
+      "hurt": "knocked down onto one knee, leaning on the sword planted point-down like a crutch, the other hand on the ground, gritting his teeth",
+      "victory": "standing with his feet apart, arms crossed over his chest, the sword sheathed at his hip, a confident grin",
+      "work": {
+        "trade": "Survival",
+        "pose": "kneeling on one knee, the sword sheathed at his hip, both empty hands raised at the shoulder as if aiming to the right",
+        "a": "the hands at the shoulder, one eye narrowed",
+        "b": "the hands lowered a little, both eyes open"
+      },
+      "windup": "kneeling on one knee, the sword sheathed at his hip, both empty hands raised at the shoulder as if aiming to the right, one eye narrowed",
+      "attack": "standing on the left with his feet apart, the sword sheathed at his hip, one arm thrust straight out to the right with the palm open, casting a short burst of light from the palm that ends just past the hand, a determined look; the figure the same size as in the other boxes"
+    }
+  }
+}

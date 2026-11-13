@@ -1,0 +1,17 @@
+{
+ "_why": "E-0211 calibration by eye on head crops of the 185 cm template (hair top to chin, target ~68 px): idle 83 -> x0.82, victory 75 -> x0.9, kneeling work 77 -> x0.9, rest/windup/attack 65 -> x1.03-1.04; the walk pair x1.1 (drawn with smaller heads). use: single redrawn figures replacing library boxes (victory sword level above the head, idle tip at head height) so a 2 m merc fits a 2.2 m box.; the high-quality walk pair (walk-pick.png, sword low) is drawn with ~17% bigger heads -> x0.94; victory x0.97",
+ "W0": 0.94,
+ "W1": 0.94,
+ "use": {
+  "A7": "victoryh-1",
+  "A0": "idleh-2"
+ },
+ "A0": 0.82,
+ "A7": 0.97,
+ "B0": 0.9,
+ "B1": 0.9,
+ "A3": 1.03,
+ "A4": 1.03,
+ "A12": 1.04,
+ "A13": 1.04
+}
