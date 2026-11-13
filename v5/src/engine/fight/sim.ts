@@ -215,7 +215,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     const c = clock(t), tags: string[] = [];
     if (c > 1 && !quiet) tags.push(`clock ×${r1(c)}`);
     let h: FightHit;
-    if (chance(rng, u.m.dodge)) h = { to: u.m.id, amount: 0, hp: Math.round(u.hp), tags: [...tags, 'dodged'], dodged: true };
+    if (chance(rng, u.m.dodge)) h = { to: u.m.id, amount: 0, hp: Math.round(u.hp), tags, dodged: true };
     else {
       if (u.m.damageTaken < 1 - EPS && !quiet) tags.push(u.r.tough ? `tough −${Math.round((1 - u.m.damageTaken) * 100)}%` : `guarded −${Math.round((1 - u.m.damageTaken) * 100)}%`);
       h = hurtMerc(u, fo.f.hit * c * u.m.damageTaken, tags, true);

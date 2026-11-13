@@ -5,9 +5,9 @@ date: 2026-11-13
 status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: With D-0556's classes built (D-0561), where do the toy's starting prices land on D-0561's lines (class parity, each trait's class edge, fight length, the clock, the healers' give-back), and does one tuning round keep the quick bench near main?
-verdict: One round lands every line but the boss length: one-class squads within 9 to 10 points, each trait's class visibly ahead, normal fights 18 to 21 s and the clock reached by 2% of no-Spirit fights, one healer giving back about a quarter; the quick bench sits near main. Boss fights run 20 to 25 s, short of 25 to 35, because a boss fight's foe totals equal a normal one's.
+verdict: One round lands every line but the boss length: one-class squads within 9 to 10 points, each trait's class visibly ahead, normal fights 18 to 21 s and the clock reached by 2% of no-Spirit fights, one healer giving back about a quarter; the quick bench passes every line and runs near main, a little richer (more hard quests taken and won). Boss fights run 20 to 25 s, short of 25 to 35, because a boss fight's foe totals equal a normal one's.
 decisions: [D-0556, D-0561]
-commit:                   # filled at the final commit
+commit: code/combat-overhaul (final bench at 2c7255f4)
 ---
 
 ## Question
@@ -58,9 +58,24 @@ Auto-played games (`games.ts`, seeds 1-2 x 60, foe HP 0.55, hits 1.82, clock 35)
 
 The estimate against the sim (`--fit`, sim ÷ estimate): squad 1 [1.07, 1.11], squad 2 [1.08, 1.13], squad 3 [1.09, 1.34] (fight length, foe damage a second); battle mods within 0.91 to 1.12 of the base. Written to `P.fight.estimateCal`.
 
-**Quick bench against main** (see the commit for the final run's numbers, pasted below):
+**Quick bench against main** (final numbers):
 
-FINAL_BENCH
+| | main (2a8a89a0) | this build |
+|---|---|---|
+| seeds 1-2 x 60: first rung | wk 2, wk 2 | wk 4, wk 2 |
+| rungs at week 60 | 24, 26 | 27, 29 |
+| quests taken, win (easy / medium / hard) | 36 100%, 52 90%, 29 90% | 25 96%, 56 88%, 37 95% |
+| board odds wk 41-80 (easy / medium / hard) | 93 / 75 / 38% | 74 / 63 / 31% |
+| quest gold a week, wk 31-60 | 459 | 688 |
+| deaths | 2 (1 a run) | 2 (1 a run) |
+| seed 1 x 120: rungs at 120 | 36 | 42 |
+| quests taken, win | 65 98%, 45 93%, 5 100% | 35 97%, 53 92%, 29 97% |
+| board odds wk 41-80 / 81+ medium | 69 / 60% | 78 / 61% |
+| quest gold a week, wk 91-120 | 507 | 784 |
+| deaths | 0 | 3 |
+| pass lines, stalls | all pass, no stall | all pass, no stall |
+
+Earlier rounds of the bench: foe hits 1.82 ran easy (medium board odds 93% in weeks 41-80, quest gold 911 a week in 31-60, rungs 31 / 28 at 60); 2.2 ran a little hard (medium 74%, rungs 21 / 18). At 2.0 the cards read a little harder than main's but the auto-player takes more hard quests and wins them, so quest gold runs higher (688 against 459 a week in 31-60) and the ladder a few rungs ahead; deaths about even on 2 x 60, 3 against 0 on the 120-week seed.
 
 ## Verdict
 
