@@ -33,6 +33,7 @@ The template already says the layout, the style, the scale, the walk and the fra
 - **Adults only.** Every character reads as a grown adult: adult build, mature face, adult manner. Shy or blushing is fine on an adult; stacked young cues are not (a child was once drawn from them). Poses are confident or funny, the way an adult is.
 - **Tongue-out:** at most one pose per merc, and only where it is absolutely in character (the designer: "limit tongue out to at most one pose, and only if its absolutely appropriate to the character").
 - **Fur and scales:** catkin and wolfkin men marked `furry` are furry anthros and dragonkin men scaled; say "furry chest" or "scaled chest" where a chest shows. Ears-only men and all women are human-skinned, with ears, tails or horns.
+- **Hair on furry men, like Live A Hero (the designer, 2026-11-14: "consider giving some furry men hair like in live a hero"):** about half of the wolfkin and catkin furry men and about a fifth of the dragonkin men wear head hair in its own color, separate from the fur: a mane, a swept forelock, a tied-back tail, a crest, braids, a shaggy mop (E-0213 `research/furry-hair.md` has the kinds and ready lines). Fit it to the persona: a wild one shaggy, a noble one slicked or tied, a stoic short. It goes in `face`. A row without hair says so ("short sleek fur over the crown, no head hair"), so the model doesn't add it in some boxes only.
 
 ## Pose by pose
 

@@ -1,0 +1,2724 @@
+{
+ "meta": {
+  "experiment": "E-0213",
+  "date": "2026-11-14",
+  "purpose": "Named pose options per slot, enough to keep 45 mercs in one table (and 540 overall) varied. Every sprite pose obeys E-0206 pose-writer-rules.md; the splash obeys its splash rules.",
+  "not_repeated": "E-0041 research/poses.json (Fire Emblem Heroes and Live A Hero: principles and three splash ideas per weapon) is still the base pool. This chart adds new poses; where an entry is close to an E-0041 idea it says so.",
+  "how_to_use": [
+   "Pick by the row's body and gear: each entry is tagged with builds and weapon kinds. Swap the generic weapon for the row's gear and keep its place (upright at the side, planted, slung).",
+   "One id per table per slot for the splash: no two mercs in a 45-row table share a splash id. Idle, serious and victory ids may repeat at most twice in a table, never in the same skill across races.",
+   "Splash mix per 45-row table: about 30 standing or striding, 8 kneeling, crouching or sitting, 3 to 4 floating (casters), the rest companion or two-in-one beast-form poses.",
+   "Every sprite line here already says where the feet are, faces right, and keeps raised hands at head height or below. Keep that when you adapt it.",
+   "Leisure and rest must read apart: if rest eats, leisure does not (entries marked food or drink say so).",
+   "In leisure, rest and victory, add where the weapon is if the line does not: slung on the back, leaning upright beside the feet, or laid down beside them."
+  ],
+  "build_tags": {
+   "heavy": "bara, bear, musclegut (men); thick (women)",
+   "hunk": "hunk, mature (men); athletic (women)",
+   "lean": "lean (men); athletic or slender (women)",
+   "slender": "slender (both)",
+   "curvy": "curvy, voluptuous (women)"
+  },
+  "weapon_tags": {
+   "long two-hander": "greatsword, zweihander, greataxe, war hammer, maul, meteor hammer",
+   "polearm": "spear, halberd, glaive, harpoon, banner pole",
+   "one-hand blade": "sword, sabre, axe, club, mace, dagger, knife used alone",
+   "shield": "any one-hand weapon with a shield; tower shield",
+   "dual": "two blades, two pistols, blade and pistol",
+   "bow/crossbow": "longbow, recurve, crossbow",
+   "firearm": "flintlock pistol, musket, blunderbuss, hand cannon",
+   "thrown": "throwing knives, axes, javelins, bombs, flasks",
+   "staff/caster": "staff, rod, wand, tome, hymnal, holy symbol, drum or horn as a focus",
+   "bare hands/claws": "fists, wraps, claws, fangs, tail (natural weapons)",
+   "companion": "a companion animal the sheet gives",
+   "tool/work": "work tools as weapons: cleaver, pickaxe, mallet, sickle, shears, whip, rope"
+  }
+ },
+ "games": [
+  {
+   "game": "Live A Hero (Lifewonders, 2020-)",
+   "took": "Anthro men with real hairstyles in a colour apart from the fur (Ryekie the tiger: orange hair; Barrel the wolf: brown hair; Astosis the lion: an orange-to-gold gradient mane). Big bara and hunk bodies posed as showy performers: a hero is live-streamed, so the card art plays to the camera (flex, cape flick, salute). Each hero's signature object becomes his pose: Shoen's giant calligraphy brush, Kyoichi's triangle ruler, Barrel's twin sheriff pistols, Kalaski's camera, Akashi's baseball bat. Alternate forms change the whole mood: 'Drunken Tiger' Ryekie fights drunk with a folding fan. Off-duty hobbies are written into the profiles (curry cooking, calligraphy, origami, bonsai, the gym, model collecting, swimming), and they became leisure moments here. The designer points to Ryekie's surprised face as the model for cartoon shock faces (in the pose rules: the eyes turned to big white circles or dots, a squiggle mouth, a huge sweat drop).",
+   "sources": [
+    "https://liveahero-wiki.github.io/charas/",
+    "https://liveahero-wiki.github.io/charas/ryekie/",
+    "https://liveahero-wiki.github.io/charas/barrel/",
+    "https://liveahero-wiki.github.io/charas/shoen/",
+    "https://liveahero-wiki.github.io/charas/kalaski/",
+    "https://liveahero-wiki.github.io/charas/mokdai/",
+    "https://liveahero-wiki.github.io/charas/akashi/",
+    "https://liveahero-wiki.github.io/charas/monomasa/",
+    "moegirl infobox via search snippets: Ryekie (orange hair, beastman), Barrel (brown hair, wolf, beastman), Astosis (orange and gold gradient hair, lion, cape, scepter)"
+   ]
+  },
+  {
+   "game": "Tokyo Afterschool Summoners / Housamo (Lifewonders, 2016-)",
+   "took": "The same studio's larger cast of anthros (wolf, dog, lion, fox, hyena, water buffalo, goat, shark, dragon) shows which species carry hair: the Hokkaido wolf god Horkeu Kamui has silver hair, a circlet, a cape and a very tall frame. Grounded, heavy poses: sitting with one knee up, a delinquent squat, arms folded with the weapon slung, a fist-and-palm martial salute. Slice-of-life event cards gave off-duty moments with one prop.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tokyo_Afterschool_Summoners",
+    "moegirl infobox via search snippet: Horkeu Kamui (silver hair, yellow eyes, 209 cm; appeal tags circlet, cape, anklet, ice blade, wolf, beastman)"
+   ]
+  },
+  {
+   "game": "Goddess of Victory: NIKKE (Shift Up, 2022-)",
+   "took": "How to hold guns. Long guns rest muzzle-up on the shoulder or hang diagonally across the hips muzzle-down; pistols come up beside the cheek with the muzzle up; the heaviest weapons are cradled against the chest or sat on. Lobby art keeps the gun in the picture as part of the silhouette. Its famous rear-view cover-shooting stance is a back view, which our rules rule out, so only the front-facing lobby and burst holds are used here.",
+   "sources": [
+    "https://www.imfdb.org/wiki/Goddess_of_Victory:_Nikke (search snippets: 'Privaty cradles her SMG in the lobby', 'Anis with her launcher in her lobby pose', 'Red Hood poses with her AMR')",
+    "https://danbooru.donmai.us/posts?tags=nikke%27s_shooting_pose_%28meme%29 (the rear-view shooting stance)"
+   ]
+  },
+  {
+   "game": "Granblue Fantasy (Cygames)",
+   "took": "Full-body standing art with an oversized weapon running the diagonal, and calm, poised power stances: an elbow on a planted tower shield, a two-hander drawn from the back, a weapon dragged by one hand. The Draph race shows both bara men and curvy women in the same pose language.",
+   "sources": [
+    "general knowledge of the game's character art (no fetchable pose source)"
+   ]
+  },
+  {
+   "game": "Arknights (Hypergryph)",
+   "took": "Full-body operator art (the closest match to our head-to-feet splash): a mundane prop used as a weapon, a reverse-grip knife along the forearm, juggled blades, an operator sitting against a large companion. Elite 2 art often switches to seated or crouched poses.",
+   "sources": [
+    "https://arknights.wiki.gg/wiki/Illustrators",
+    "general knowledge of the operator galleries"
+   ]
+  },
+  {
+   "game": "Blue Archive (Nexon / Yostar)",
+   "took": "Memorial-lobby art is a single off-duty moment, often seated, with one prop. Fetched examples: Kayoko sitting at the top of stairs with her hands on her knees; Kirara sitting on a desk painting her nails. The chibi win animations gave in-character victory poses (V-sign, a smug nod, a little hop).",
+   "sources": [
+    "https://www.gundamplanet.com/collections/blue-archive/products/1-7-kayoko-dress-memorial-lobby-ver-blue-archive",
+    "https://www.bigbadtoystore.com/product/blue-archive-kirara-memorial-lobby-ver-1_7-scale-figure-198707"
+   ]
+  },
+  {
+   "game": "Genshin Impact and Honkai: Star Rail (HoYoverse)",
+   "took": "Floating caster splashes (cross-legged, reclining on air, conducting the element like a baton) and per-character idle animations that are tiny personal habits: Xianyun cleaning her glasses, Nahida sitting cross-legged with her eyes closed, Ororon raising a hand to listen. These fed leisure and rest.",
+   "sources": [
+    "https://sportskeeda.com/esports/genshin-impact-4-4-xianyun-gaming-idle-animations-combat-gameplay",
+    "https://gamerant.com/genshin-impact-idle-animations-yae-miko-ganyu/",
+    "https://www.sportskeeda.com/esports/genshin-impact-ororon-gameplay-leaks-idle-animations-elemental-skill-burst"
+   ]
+  },
+  {
+   "game": "Azur Lane (Manjuu / Yostar)",
+   "took": "Lobby skins that recline or sit (on the floor, propped on one elbow) with one hobby prop: a teacup, a book, a fan. These became reclining splashes and leisure moments.",
+   "sources": [
+    "general knowledge of the skin art"
+   ]
+  },
+  {
+   "game": "Fighting games (Street Fighter, Tekken, King of Fighters): victory screens only",
+   "took": "A one-beat in-character win pose for every fighter: a gi tug, a thumbs-up, a flex, a bow, a beckoning taunt, a dusted-off shoulder. This is the best catalogue of short, readable victory poses that fit a narrow box.",
+   "sources": [
+    "general knowledge"
+   ]
+  }
+ ],
+ "sources_caveat": "Many of the art sources would not load for a text fetch: Moegirl, TV Tropes, pixiv, Namuwiki and IMFDB are behind Cloudflare or blocked. The facts quoted above come from pages that did load (the Live A Hero wiki and Wikipedia) and from search snippets of the blocked pages. Pose descriptions are in our own words, built from those facts and from general knowledge of the games' art. No character's art is copied.",
+ "splash": [
+  {
+   "id": "SP01",
+   "name": "Sheriff's draw",
+   "pose": "Loose three-quarter stance, feet apart: one pistol raised muzzle-up beside the cheek, the other hand resting on the second gun at the hip, a cocky half-smile at the viewer.",
+   "builds": [
+    "hunk",
+    "lean",
+    "curvy"
+   ],
+   "weapons": [
+    "firearm",
+    "dual"
+   ],
+   "posture": "standing",
+   "source": "LAH (Barrel's twin sheriff pistols)"
+  },
+  {
+   "id": "SP02",
+   "name": "Smoke off the muzzle",
+   "pose": "Weight on the back foot, hip cocked: blowing the smoke off a pistol muzzle held at the lips, the free hand on the hip, eyes on the viewer over the barrel.",
+   "builds": [
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "firearm"
+   ],
+   "posture": "standing",
+   "source": "NIKKE / western"
+  },
+  {
+   "id": "SP03",
+   "name": "Low-ready long gun",
+   "pose": "Standing tall, feet a stride apart: the musket held in both hands diagonally across the hips, muzzle down toward the front foot, a calm, level stare.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "firearm",
+    "bow/crossbow"
+   ],
+   "posture": "standing",
+   "source": "NIKKE lobby"
+  },
+  {
+   "id": "SP04",
+   "name": "Barrel up on the shoulder",
+   "pose": "Feet wide: the long gun stood near-vertical on the near shoulder, muzzle high past the head, one hand on the grip, the other arm hanging loose, a wide grin.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "curvy"
+   ],
+   "weapons": [
+    "firearm",
+    "long two-hander",
+    "polearm"
+   ],
+   "posture": "standing",
+   "source": "NIKKE (Red Hood's rifle)"
+  },
+  {
+   "id": "SP05",
+   "name": "Throne of iron",
+   "pose": "Sitting on the heavy weapon laid on its side (a hand cannon, a hammer head), one ankle crossed over the knee, elbow on the knee, chin on the fist, smirking.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "curvy"
+   ],
+   "weapons": [
+    "firearm",
+    "long two-hander"
+   ],
+   "posture": "sitting",
+   "source": "NIKKE lobby",
+   "note": "the weapon is the seat, not scenery"
+  },
+  {
+   "id": "SP06",
+   "name": "Ramrod kneel",
+   "pose": "Kneeling on one knee, the musket upright in front: one hand drives the ramrod down the barrel, the other grips the barrel, eyes up at the viewer.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "firearm"
+   ],
+   "posture": "kneeling",
+   "source": "18th-century musket drill; NIKKE reload cut-ins"
+  },
+  {
+   "id": "SP07",
+   "name": "Crossed pistols",
+   "pose": "Feet apart, square to the viewer: two pistols crossed at the wrists in front of the chest, muzzles up past the shoulders, a hard stare over the crossed barrels.",
+   "builds": [
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "firearm",
+    "dual"
+   ],
+   "posture": "standing",
+   "source": "NIKKE / GBF gunslingers"
+  },
+  {
+   "id": "SP08",
+   "name": "Pistols both ways",
+   "pose": "Wide stance, arms flung out to both sides, a pistol in each hand pointing left and right, the head turned to the viewer with a fierce grin.",
+   "builds": [
+    "hunk",
+    "lean",
+    "curvy"
+   ],
+   "weapons": [
+    "firearm",
+    "dual",
+    "thrown"
+   ],
+   "posture": "standing",
+   "source": "NIKKE burst / GBF"
+  },
+  {
+   "id": "SP09",
+   "name": "Hip-braced cannon",
+   "pose": "Deep side stance, back leg straight: a hand cannon braced on the hip with both hands and firing to the side, a puff of smoke, teeth gritted against the recoil.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "curvy"
+   ],
+   "weapons": [
+    "firearm"
+   ],
+   "posture": "standing",
+   "source": "NIKKE burst",
+   "note": "fire to the side, never at the viewer"
+  },
+  {
+   "id": "SP10",
+   "name": "Strongman flex",
+   "pose": "Feet planted wide: one arm curled in a biceps flex beside the head, the other hand holding the axe hanging head-down by the leg, laughing big.",
+   "builds": [
+    "heavy",
+    "hunk"
+   ],
+   "weapons": [
+    "long two-hander",
+    "one-hand blade",
+    "tool/work",
+    "bare hands/claws"
+   ],
+   "posture": "standing",
+   "source": "LAH"
+  },
+  {
+   "id": "SP11",
+   "name": "Folded arms, hilt over the shoulder",
+   "pose": "Weight on one leg, arms folded high across the chest, the slung greatsword's hilt rising over one shoulder, chin lifted, a stern look down the nose or snout.",
+   "builds": [
+    "heavy",
+    "hunk"
+   ],
+   "weapons": [
+    "long two-hander",
+    "dual",
+    "polearm"
+   ],
+   "posture": "standing",
+   "source": "LAH / Housamo"
+  },
+  {
+   "id": "SP12",
+   "name": "Lean on the planted pole",
+   "pose": "The spear or staff planted upright, a shoulder leaned into the shaft, one ankle crossed over the other, the free hand on the hip, a lazy smile.",
+   "builds": [
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "polearm",
+    "staff/caster"
+   ],
+   "posture": "standing",
+   "source": "GBF"
+  },
+  {
+   "id": "SP13",
+   "name": "Swing round the pole",
+   "pose": "One hand gripping the planted upright spear at head height, the body leaning out to the side away from it, one foot hooked behind the shaft, hair swinging.",
+   "builds": [
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "polearm",
+    "staff/caster"
+   ],
+   "posture": "standing",
+   "source": "GBF",
+   "note": "both feet on the ground, safe in a skirt"
+  },
+  {
+   "id": "SP14",
+   "name": "Delinquent squat",
+   "pose": "Low squat on the balls of both feet, knees wide, forearms on the knees, the sword upright point-down between the feet, head tilted, a toothy grin.",
+   "builds": [
+    "hunk",
+    "lean"
+   ],
+   "weapons": [
+    "one-hand blade",
+    "long two-hander",
+    "dual",
+    "bare hands/claws"
+   ],
+   "posture": "crouching",
+   "source": "Housamo / Blue Archive delinquents",
+   "note": "trousers or a long coat; not in a short skirt"
+  },
+  {
+   "id": "SP15",
+   "name": "Pivot and hair sweep",
+   "pose": "Turning on the ball of one foot, one hand sweeping the hair back, the rapier held low behind the hip, the body three-quarter front, eyes on the viewer.",
+   "builds": [
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "one-hand blade",
+    "staff/caster"
+   ],
+   "posture": "standing",
+   "source": "GBF / FEH",
+   "note": "keep it three-quarter front, never a back view"
+  },
+  {
+   "id": "SP16",
+   "name": "Air lotus",
+   "pose": "Floating a hand's width off the ground, legs crossed, hands palm-up on the knees with a small flame or orb over each, eyes half-open on the viewer, hair drifting up.",
+   "builds": [
+    "lean",
+    "slender",
+    "curvy",
+    "hunk"
+   ],
+   "weapons": [
+    "staff/caster"
+   ],
+   "posture": "floating",
+   "source": "Genshin wish art / HSR"
+  },
+  {
+   "id": "SP17",
+   "name": "Reclining on air",
+   "pose": "Floating as if on an invisible chaise, propped on one elbow, ankles crossed, a spell orb twirling on one fingertip, a smug look at the viewer.",
+   "builds": [
+    "slender",
+    "curvy",
+    "lean"
+   ],
+   "weapons": [
+    "staff/caster"
+   ],
+   "posture": "floating",
+   "source": "Genshin / Azur Lane"
+  },
+  {
+   "id": "SP18",
+   "name": "Conductor",
+   "pose": "Up on the toes of one foot: the staff raised in one hand like a baton, the other hand open and sweeping, ribbons of the element looping round the body.",
+   "builds": [
+    "slender",
+    "curvy",
+    "lean"
+   ],
+   "weapons": [
+    "staff/caster"
+   ],
+   "posture": "standing",
+   "source": "HSR / Genshin"
+  },
+  {
+   "id": "SP19",
+   "name": "Candle in the hands",
+   "pose": "Standing with one knee bent in: a small flame, frost or light cupped in both hands at the chest like a candle, a soft smile at the viewer over it.",
+   "builds": [
+    "slender",
+    "curvy",
+    "hunk"
+   ],
+   "weapons": [
+    "staff/caster"
+   ],
+   "posture": "standing",
+   "source": "Genshin / FEH healers"
+  },
+  {
+   "id": "SP20",
+   "name": "Blood ribbon",
+   "pose": "Feet apart, hip cocked: one palm open with a ribbon of blood light curling up into a floating crimson blade, the other hand at the lips, a sly smile.",
+   "builds": [
+    "lean",
+    "slender",
+    "curvy",
+    "hunk"
+   ],
+   "weapons": [
+    "staff/caster",
+    "one-hand blade"
+   ],
+   "posture": "standing",
+   "source": "Arknights / GBF dark",
+   "note": "glow, no gore"
+  },
+  {
+   "id": "SP21",
+   "name": "Raised holy sign",
+   "pose": "Standing straight, heels together: the holy symbol held up at shoulder height toward the viewer with light behind it, the other hand on the chest, a stern face.",
+   "builds": [
+    "hunk",
+    "heavy",
+    "slender"
+   ],
+   "weapons": [
+    "staff/caster",
+    "shield"
+   ],
+   "posture": "standing",
+   "source": "FEH clerics / GBF"
+  },
+  {
+   "id": "SP22",
+   "name": "Hand-on-heart vow",
+   "pose": "Upright, one heel tucked to the other arch: a fist over the heart, the other hand on the pommel of the sword planted point-down, a steady look at the viewer.",
+   "builds": [
+    "hunk",
+    "heavy",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "one-hand blade",
+    "shield",
+    "long two-hander"
+   ],
+   "posture": "standing",
+   "source": "FEH / GBF paladins",
+   "note": "close to the E-0041 planted-pommel pose; this one is one-handed with a vow"
+  },
+  {
+   "id": "SP23",
+   "name": "Elbow on the tower shield",
+   "pose": "The tower shield planted upright on its rim beside him, one elbow propped on its top edge, the sword loose point-down in the other hand, ankles crossed.",
+   "builds": [
+    "hunk",
+    "heavy",
+    "curvy"
+   ],
+   "weapons": [
+    "shield"
+   ],
+   "posture": "standing",
+   "source": "GBF"
+  },
+  {
+   "id": "SP24",
+   "name": "Back to the planted blade",
+   "pose": "The greatsword or tower shield planted upright, his back leaned against it, facing the viewer, arms folded, one boot sole flat against it, a bored look.",
+   "builds": [
+    "heavy",
+    "hunk"
+   ],
+   "weapons": [
+    "long two-hander",
+    "shield"
+   ],
+   "posture": "standing",
+   "source": "Housamo"
+  },
+  {
+   "id": "SP25",
+   "name": "Draw from the back",
+   "pose": "Stepping forward: one hand reaching over the shoulder draws the greatsword from the back sheath, the blade half out and rising above the head, the other hand reaching out.",
+   "builds": [
+    "hunk",
+    "lean",
+    "heavy"
+   ],
+   "weapons": [
+    "long two-hander"
+   ],
+   "posture": "standing",
+   "source": "FEH / GBF"
+  },
+  {
+   "id": "SP26",
+   "name": "Reverse grip along the arm",
+   "pose": "Knees bent in a crouch: a dagger in reverse grip laid flat along the forearm in front of the face, the other hand low and open, eyes over the blade.",
+   "builds": [
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "dual",
+    "one-hand blade",
+    "thrown"
+   ],
+   "posture": "crouching",
+   "source": "Arknights"
+  },
+  {
+   "id": "SP27",
+   "name": "Juggled knives",
+   "pose": "One foot crossed behind the other: three throwing knives tumbling in an arc between the hands at chest height, a sly grin at the viewer.",
+   "builds": [
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "thrown"
+   ],
+   "posture": "standing",
+   "source": "Arknights / circus",
+   "note": "close to E-0041's fan of knives; this one is mid-juggle"
+  },
+  {
+   "id": "SP28",
+   "name": "Bow held out like a banner",
+   "pose": "Side stance, feet apart: the bow held upright at arm's length by the grip, the other hand drawing an arrow from the hip quiver, an arrow shaft between the teeth.",
+   "builds": [
+    "lean",
+    "slender",
+    "hunk"
+   ],
+   "weapons": [
+    "bow/crossbow"
+   ],
+   "posture": "standing",
+   "source": "FEH / GBF archers"
+  },
+  {
+   "id": "SP29",
+   "name": "Sky shot",
+   "pose": "Front foot planted, back heel up, the body arched back: the bow at full draw aimed up at a steep angle, the drawing elbow high, the face turned to the viewer.",
+   "builds": [
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "bow/crossbow"
+   ],
+   "posture": "standing",
+   "source": "FEH",
+   "note": "E-0041 has the level full draw; this one aims up"
+  },
+  {
+   "id": "SP30",
+   "name": "Cradled crossbow",
+   "pose": "Hip cocked: the crossbow cradled against the chest, stock under the arm and the prod up by the shoulder, the other hand sliding a bolt into the groove.",
+   "builds": [
+    "hunk",
+    "lean",
+    "curvy",
+    "heavy"
+   ],
+   "weapons": [
+    "bow/crossbow",
+    "firearm"
+   ],
+   "posture": "standing",
+   "source": "NIKKE (Privaty cradling her SMG)"
+  },
+  {
+   "id": "SP31",
+   "name": "Pillowed on the companion",
+   "pose": "Sitting on the ground, leaning back against the big companion lying curled behind, one knee up with an arm draped over it, both looking at the viewer.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "companion"
+   ],
+   "posture": "sitting",
+   "source": "Arknights / GBF"
+  },
+  {
+   "id": "SP32",
+   "name": "Shoulder stole",
+   "pose": "Standing with one hip out: the small companion (fox, cat, ferret, hawk) draped round the shoulders like a stole, one hand scratching its chin, a grin.",
+   "builds": [
+    "lean",
+    "slender",
+    "curvy",
+    "hunk"
+   ],
+   "weapons": [
+    "companion"
+   ],
+   "posture": "standing",
+   "source": "Genshin / Arknights",
+   "note": "only for small companions"
+  },
+  {
+   "id": "SP33",
+   "name": "Cheek to cheek",
+   "pose": "Crouched on the heels beside the sitting companion, one arm round its neck, cheek pressed to its head, both looking at the viewer.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "companion"
+   ],
+   "posture": "crouching",
+   "source": "FEH / Housamo"
+  },
+  {
+   "id": "SP34",
+   "name": "Claws flared",
+   "pose": "Half crouch, one foot forward: both clawed hands spread at shoulder height, claws out, tail lashing, fangs bared in a grin.",
+   "builds": [
+    "hunk",
+    "lean",
+    "heavy"
+   ],
+   "weapons": [
+    "bare hands/claws"
+   ],
+   "posture": "crouching",
+   "source": "LAH / Housamo"
+  },
+  {
+   "id": "SP35",
+   "name": "Fist-and-palm salute",
+   "pose": "Feet together: a fist pressed into the open palm in front of the chest, a small bow of the head, the eyes staying up on the viewer.",
+   "builds": [
+    "hunk",
+    "heavy",
+    "lean",
+    "slender"
+   ],
+   "weapons": [
+    "bare hands/claws",
+    "one-hand blade"
+   ],
+   "posture": "standing",
+   "source": "Housamo / kung-fu films"
+  },
+  {
+   "id": "SP36",
+   "name": "Ring entrance",
+   "pose": "Feet wide, chest out: both arms raised in a double-biceps flex, roaring with laughter, the weapon slung or planted beside him.",
+   "builds": [
+    "heavy",
+    "hunk"
+   ],
+   "weapons": [
+    "bare hands/claws",
+    "long two-hander",
+    "tool/work"
+   ],
+   "posture": "standing",
+   "source": "LAH (the Wrestler units)"
+  },
+  {
+   "id": "SP37",
+   "name": "Dragging the weapon",
+   "pose": "Walking from left to right: the greataxe dragged behind by one hand, its head scraping the ground, the other hand loose, a bored, half-lidded look at the viewer.",
+   "builds": [
+    "heavy",
+    "hunk"
+   ],
+   "weapons": [
+    "long two-hander",
+    "tool/work",
+    "polearm"
+   ],
+   "posture": "standing",
+   "source": "GBF / Arknights"
+  },
+  {
+   "id": "SP38",
+   "name": "Knight's kneel",
+   "pose": "Kneeling on one knee: the sword laid flat across the raised thigh with both hands on it, head up, a steady look.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "one-hand blade",
+    "long two-hander",
+    "shield"
+   ],
+   "posture": "kneeling",
+   "source": "FEH / FGO"
+  },
+  {
+   "id": "SP39",
+   "name": "Seiza with the blade",
+   "pose": "Kneeling on the heels, back straight, hands on the thighs, the sheathed blade laid at the side, eyes calm on the viewer.",
+   "builds": [
+    "lean",
+    "slender",
+    "hunk",
+    "curvy"
+   ],
+   "weapons": [
+    "one-hand blade",
+    "dual"
+   ],
+   "posture": "kneeling",
+   "source": "Housamo / Arknights"
+  },
+  {
+   "id": "SP40",
+   "name": "Cross-legged with the weapon in the lap",
+   "pose": "Sitting cross-legged on the ground, the weapon across the lap, one elbow on the knee and the chin in the hand, a smirk.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "one-hand blade",
+    "dual",
+    "firearm",
+    "staff/caster",
+    "tool/work"
+   ],
+   "posture": "sitting",
+   "source": "Housamo / Blue Archive"
+  },
+  {
+   "id": "SP41",
+   "name": "One knee up",
+   "pose": "Sitting on the ground with one knee up and the forearm draped over it, the other leg folded, the weapon leaned upright against the shoulder.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean"
+   ],
+   "weapons": [
+    "long two-hander",
+    "polearm",
+    "firearm",
+    "bow/crossbow"
+   ],
+   "posture": "sitting",
+   "source": "LAH / Housamo"
+  },
+  {
+   "id": "SP42",
+   "name": "Hero landing",
+   "pose": "One knee and one fist on the ground, the other hand holding the weapon out to the side, head up, hair and coat settling.",
+   "builds": [
+    "hunk",
+    "lean",
+    "curvy",
+    "heavy"
+   ],
+   "weapons": [
+    "one-hand blade",
+    "long two-hander",
+    "bare hands/claws",
+    "polearm"
+   ],
+   "posture": "crouching",
+   "source": "LAH superheroes"
+  },
+  {
+   "id": "SP43",
+   "name": "Reclined on one elbow",
+   "pose": "Lying on one side on the ground, propped on an elbow, the top leg bent over, the weapon laid along the body, an inviting smile.",
+   "builds": [
+    "curvy",
+    "slender",
+    "hunk"
+   ],
+   "weapons": [
+    "one-hand blade",
+    "staff/caster",
+    "bow/crossbow",
+    "thrown"
+   ],
+   "posture": "lying",
+   "source": "Azur Lane",
+   "note": "splash only; the panel is square, so this fits"
+  },
+  {
+   "id": "SP44",
+   "name": "Batter's wait",
+   "pose": "Side stance, front foot lifted a little: the club, mace or hammer held up behind the head like a batter waiting, eyes on the target to the side.",
+   "builds": [
+    "hunk",
+    "heavy",
+    "lean"
+   ],
+   "weapons": [
+    "one-hand blade",
+    "long two-hander",
+    "tool/work"
+   ],
+   "posture": "standing",
+   "source": "LAH (Akashi's bat)"
+  },
+  {
+   "id": "SP45",
+   "name": "Giant brush stroke",
+   "pose": "A wide step: the oversized tool (brush, ladle, pickaxe) swept in an arc that leaves a trail of ink, steam or sparks curving round the body.",
+   "builds": [
+    "hunk",
+    "heavy",
+    "lean"
+   ],
+   "weapons": [
+    "tool/work",
+    "staff/caster"
+   ],
+   "posture": "standing",
+   "source": "LAH (Shoen's calligraphy brush, Kyoichi's ruler)"
+  },
+  {
+   "id": "SP46",
+   "name": "Finger frame",
+   "pose": "Weight on one hip: both hands make a rectangle frame held toward the viewer at face height, one eye squinting through it, the tool or weapon slung.",
+   "builds": [
+    "slender",
+    "curvy",
+    "lean"
+   ],
+   "weapons": [
+    "tool/work",
+    "staff/caster",
+    "thrown"
+   ],
+   "posture": "standing",
+   "source": "LAH (Kalaski the photographer)",
+   "note": "for artistry and lore"
+  },
+  {
+   "id": "SP47",
+   "name": "Drunken fighter",
+   "pose": "Swaying on one foot, the other knee lifted: swigging from a gourd, the weapon held low and loose in the other hand, cheeks flushed, eyes half-lidded.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean"
+   ],
+   "weapons": [
+    "one-hand blade",
+    "polearm",
+    "bare hands/claws",
+    "staff/caster"
+   ],
+   "posture": "standing",
+   "source": "LAH ('Drunken Tiger' Ryekie)"
+  },
+  {
+   "id": "SP48",
+   "name": "Fan over the mouth",
+   "pose": "Hip cocked, feet crossed: an open folding fan (or a fanned hand of cards, or a ledger) over the mouth, the eyes smiling over it at the viewer.",
+   "builds": [
+    "slender",
+    "curvy",
+    "lean"
+   ],
+   "weapons": [
+    "tool/work",
+    "staff/caster",
+    "thrown"
+   ],
+   "posture": "standing",
+   "source": "LAH ('Drunken Tiger' fan)",
+   "note": "for negotiation, roguery, leadership"
+  },
+  {
+   "id": "SP49",
+   "name": "Hands behind the head",
+   "pose": "One hip cocked, hands clasped behind the head, elbows out, twin hilts crossed over the shoulders from a back harness, an easy grin.",
+   "builds": [
+    "lean",
+    "slender",
+    "hunk",
+    "curvy"
+   ],
+   "weapons": [
+    "dual",
+    "one-hand blade"
+   ],
+   "posture": "standing",
+   "source": "GBF / Arknights"
+  },
+  {
+   "id": "SP50",
+   "name": "Tossed and caught",
+   "pose": "Feet apart: the war hammer or cleaver spinning in the air above the open hand, about to be caught, the other hand on the hip, a cocky look.",
+   "builds": [
+    "hunk",
+    "heavy",
+    "curvy"
+   ],
+   "weapons": [
+    "long two-hander",
+    "one-hand blade",
+    "tool/work",
+    "thrown"
+   ],
+   "posture": "standing",
+   "source": "fighting games / GBF",
+   "note": "keep the spinning tool inside the panel"
+  },
+  {
+   "id": "SP51",
+   "name": "Edge test",
+   "pose": "Hip cocked: the blade held upright at face height, a thumb drawn along the edge, the other hand on the hip, eyes sliding from the edge to the viewer.",
+   "builds": [
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "one-hand blade",
+    "long two-hander",
+    "tool/work"
+   ],
+   "posture": "standing",
+   "source": "Housamo",
+   "note": "E-0041 has the blade near the face; this one tests the edge"
+  },
+  {
+   "id": "SP52",
+   "name": "Wraps tied with the teeth",
+   "pose": "One foot forward: tying off a hand wrap with the teeth, the wrapped fist already raised, eyes on the viewer.",
+   "builds": [
+    "hunk",
+    "heavy",
+    "lean"
+   ],
+   "weapons": [
+    "bare hands/claws"
+   ],
+   "posture": "standing",
+   "source": "Housamo boxers"
+  },
+  {
+   "id": "SP53",
+   "name": "Tail in hand",
+   "pose": "Contrapposto: the tail curled forward round one leg, its tip held loosely in one hand, the weapon upright in the other, a teasing look.",
+   "builds": [
+    "curvy",
+    "slender",
+    "lean",
+    "hunk"
+   ],
+   "weapons": [
+    "long two-hander",
+    "polearm",
+    "one-hand blade",
+    "shield",
+    "dual",
+    "bow/crossbow",
+    "firearm",
+    "thrown",
+    "staff/caster",
+    "bare hands/claws",
+    "companion",
+    "tool/work"
+   ],
+   "posture": "standing",
+   "source": "LAH / Housamo",
+   "note": "wolfkin, catkin and dragonkin only"
+  },
+  {
+   "id": "SP54",
+   "name": "Cape wings",
+   "pose": "Arms out wide holding the cloak's edges like wings, the staff or weapon hanging from one hand inside the cloak, chin up.",
+   "builds": [
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "staff/caster",
+    "one-hand blade"
+   ],
+   "posture": "standing",
+   "source": "FEH dark mages",
+   "note": "close to E-0041's floating cape-wings; this one is standing"
+  },
+  {
+   "id": "SP55",
+   "name": "Strut",
+   "pose": "Mid-stride from left to right, the weapon carried upright at the side, the free arm swinging, the coat swinging, the face turned to the viewer.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "long two-hander",
+    "polearm",
+    "one-hand blade",
+    "shield",
+    "dual",
+    "bow/crossbow",
+    "firearm",
+    "thrown",
+    "staff/caster",
+    "bare hands/claws",
+    "companion",
+    "tool/work"
+   ],
+   "posture": "standing",
+   "source": "LAH entrances",
+   "note": "the safest pose for any row"
+  },
+  {
+   "id": "SP56",
+   "name": "Hat-brim tip",
+   "pose": "One boot crossed in front of the other: two fingers tipping the hat brim, the long gun or bow cradled upright in the other arm, a half-smile.",
+   "builds": [
+    "hunk",
+    "lean",
+    "curvy"
+   ],
+   "weapons": [
+    "firearm",
+    "bow/crossbow"
+   ],
+   "posture": "standing",
+   "source": "LAH (Barrel the sheriff)",
+   "note": "needs a hat in the outfit; otherwise a two-finger salute off the brow"
+  },
+  {
+   "id": "SP57",
+   "name": "Two-in-one beast form",
+   "pose": "The merc front and centre in their own form, the beast form behind mirroring the same pose, larger, both looking at the viewer.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "weapons": [
+    "long two-hander",
+    "polearm",
+    "one-hand blade",
+    "shield",
+    "dual",
+    "bow/crossbow",
+    "firearm",
+    "thrown",
+    "staff/caster",
+    "bare hands/claws",
+    "companion",
+    "tool/work"
+   ],
+   "posture": "standing",
+   "source": "rule (D-0580, D-0586)",
+   "note": "required for beast-form rows; pick a front pose from this list"
+  }
+ ],
+ "idle": [
+  {
+   "id": "ID01",
+   "name": "Order arms",
+   "pose": "Feet apart, facing right: the spear, staff or musket upright, its butt beside the right boot, the right hand on the shaft at shoulder height, the left arm loose.",
+   "weapons": [
+    "polearm",
+    "firearm",
+    "staff/caster"
+   ],
+   "source": "musket drill"
+  },
+  {
+   "id": "ID02",
+   "name": "Shoulder arms",
+   "pose": "Feet apart, facing right: the musket or spear held upright against the right shoulder, the butt in the right palm at the hip, the left hand loose at the side.",
+   "weapons": [
+    "firearm",
+    "polearm"
+   ],
+   "source": "musket drill"
+  },
+  {
+   "id": "ID03",
+   "name": "Low point",
+   "pose": "Front foot forward toward the right, knees soft: the sword held low at the right side, point angled down ahead, the left hand on the scabbard at the hip.",
+   "weapons": [
+    "one-hand blade"
+   ],
+   "source": "FEH"
+  },
+  {
+   "id": "ID04",
+   "name": "Greatsword upright at the side",
+   "pose": "Boots planted wide, facing right: the greatsword held upright at the right side by the grip at hip height, blade pointing up, the left fist balled.",
+   "weapons": [
+    "long two-hander"
+   ],
+   "source": "rule"
+  },
+  {
+   "id": "ID05",
+   "name": "Pommel hand",
+   "pose": "Feet apart, facing right: the greatsword or hammer planted head-down beside the right boot, the right hand resting on the pommel, the left thumb hooked in the belt.",
+   "weapons": [
+    "long two-hander",
+    "tool/work"
+   ],
+   "source": "rule"
+  },
+  {
+   "id": "ID06",
+   "name": "Hand on the slung hilt",
+   "pose": "Feet apart, weight back, facing right: the greatsword slung on the back, the right hand gripping the hilt above the left shoulder, the left fist low.",
+   "weapons": [
+    "long two-hander",
+    "dual"
+   ],
+   "source": "GBF"
+  },
+  {
+   "id": "ID07",
+   "name": "Shield first",
+   "pose": "Feet staggered, left foot forward, facing right: the shield on the left arm turned to the right at chest height, the sword low behind the right hip.",
+   "weapons": [
+    "shield"
+   ],
+   "source": "E-0041"
+  },
+  {
+   "id": "ID08",
+   "name": "Reverse-grip coil",
+   "pose": "Knees bent, on the balls of the feet, facing right: both daggers in reverse grip at the hips, blades laid along the forearms.",
+   "weapons": [
+    "dual",
+    "one-hand blade",
+    "thrown"
+   ],
+   "source": "Arknights"
+  },
+  {
+   "id": "ID09",
+   "name": "Bow at rest",
+   "pose": "Feet apart, side-on to the right: the bow upright in the left hand at the side, an arrow nocked loosely, the right hand on the string at the hip.",
+   "weapons": [
+    "bow/crossbow"
+   ],
+   "source": "FEH"
+  },
+  {
+   "id": "ID10",
+   "name": "Crossbow hanging",
+   "pose": "Feet apart, facing right: the crossbow hanging muzzle-down from the right hand by the stock, its prod by the knee, the left thumb hooked in the belt.",
+   "weapons": [
+    "bow/crossbow"
+   ],
+   "source": "NIKKE low carry"
+  },
+  {
+   "id": "ID11",
+   "name": "Pistol at the thigh",
+   "pose": "Feet apart, facing right: the flintlock in the right hand pointing down along the thigh, the left hand resting on the second pistol in the belt.",
+   "weapons": [
+    "firearm",
+    "dual"
+   ],
+   "source": "NIKKE"
+  },
+  {
+   "id": "ID12",
+   "name": "Pistol up",
+   "pose": "Feet apart, facing right: the right elbow bent, the pistol muzzle-up at shoulder height, the left hand flat on the belt.",
+   "weapons": [
+    "firearm"
+   ],
+   "source": "NIKKE lobby"
+  },
+  {
+   "id": "ID13",
+   "name": "Flame on the palm",
+   "pose": "Feet apart, facing right: the staff upright in the left hand, a small flame, frost or light floating over the right palm at chest height.",
+   "weapons": [
+    "staff/caster"
+   ],
+   "source": "E-0041 / Genshin"
+  },
+  {
+   "id": "ID14",
+   "name": "Tome under the arm",
+   "pose": "Feet apart, facing right: a closed tome tucked under the left arm, the right hand open low at the side with sparks between the fingers.",
+   "weapons": [
+    "staff/caster"
+   ],
+   "source": "FEH mages"
+  },
+  {
+   "id": "ID15",
+   "name": "Boxer bounce",
+   "pose": "Front foot toward the right, back heel up: fists up at the chin, chin tucked, bouncing on the balls of the feet.",
+   "weapons": [
+    "bare hands/claws"
+   ],
+   "source": "fighting games"
+  },
+  {
+   "id": "ID16",
+   "name": "Hunched claws",
+   "pose": "Feet wide, knees bent, facing right: shoulders hunched, both clawed hands open at waist height, the tail low and lashing, fangs showing.",
+   "weapons": [
+    "bare hands/claws"
+   ],
+   "source": "LAH / Housamo"
+  },
+  {
+   "id": "ID17",
+   "name": "Companion at heel",
+   "pose": "Feet apart, facing right: the knee-high companion sitting at the right boot facing right, the merc's left hand resting on its head, the weapon in the right hand.",
+   "weapons": [
+    "companion"
+   ],
+   "source": "E-0041"
+  },
+  {
+   "id": "ID18",
+   "name": "Hawk on the arm",
+   "pose": "Feet apart, facing right: the hawk perched on the left forearm held at chest height, the right hand on the weapon at the hip.",
+   "weapons": [
+    "companion"
+   ],
+   "source": "falconry"
+  },
+  {
+   "id": "ID19",
+   "name": "Knife flip",
+   "pose": "Weight on the back foot, facing right: a throwing knife flipping in the right hand at waist height, the left hand ready at the bandolier.",
+   "weapons": [
+    "thrown"
+   ],
+   "source": "E-0041"
+  },
+  {
+   "id": "ID20",
+   "name": "Axe held up to block",
+   "pose": "Feet planted wide, facing right: the greataxe held upright in front, haft vertical, both hands at chest height, the head beside his face.",
+   "weapons": [
+    "long two-hander",
+    "polearm"
+   ],
+   "source": "rule"
+  },
+  {
+   "id": "ID21",
+   "name": "Spear forward-upright",
+   "pose": "Left foot forward, facing right: the spear held upright in the right hand at arm's length forward, the butt by the right toe, the left hand on the hip.",
+   "weapons": [
+    "polearm"
+   ],
+   "source": "GBF"
+  },
+  {
+   "id": "ID22",
+   "name": "Hand on the sheathed hilt",
+   "pose": "Feet apart, relaxed, facing right: the sword sheathed at the left hip, the left hand on the scabbard, the right hand resting on the pommel.",
+   "weapons": [
+    "one-hand blade"
+   ],
+   "source": "iaido"
+  },
+  {
+   "id": "ID23",
+   "name": "Fan tap",
+   "pose": "Feet apart, hip cocked, facing right: a closed folding fan or rolled ledger tapping the left palm, the weapon sheathed at the hip.",
+   "weapons": [
+    "tool/work",
+    "staff/caster"
+   ],
+   "source": "LAH ('Drunken Tiger')"
+  },
+  {
+   "id": "ID24",
+   "name": "Tool at the ready",
+   "pose": "Feet apart, facing right: the cleaver, pickaxe or mallet held upright at the right side by the handle, the left hand on the belt pouch.",
+   "weapons": [
+    "tool/work"
+   ],
+   "source": "LAH work heroes"
+  },
+  {
+   "id": "ID25",
+   "name": "Holy symbol at the chest",
+   "pose": "Feet together, facing right: the holy symbol held at chest height in the left hand, the mace hanging head-down from the right hand.",
+   "weapons": [
+    "staff/caster",
+    "one-hand blade"
+   ],
+   "source": "FEH clerics"
+  }
+ ],
+ "serious": [
+  {
+   "id": "SE01",
+   "name": "Stacked hands on the pommel",
+   "pose": "Feet apart, facing right: the sword planted point-down in front, both hands stacked on the pommel, chin down, a glare to the right.",
+   "weapons": [
+    "long two-hander",
+    "one-hand blade"
+   ],
+   "source": "rule"
+  },
+  {
+   "id": "SE02",
+   "name": "Ramming the charge",
+   "pose": "Feet planted, facing right: the musket upright in front, the right hand driving the ramrod down the barrel, eyes up and narrowed to the right.",
+   "weapons": [
+    "firearm"
+   ],
+   "source": "musket drill"
+  },
+  {
+   "id": "SE03",
+   "name": "Hammer cocked at the cheek",
+   "pose": "Feet planted, facing right: the flintlock muzzle-up beside the right cheek, a thumb pulling back the hammer, the left hand at the chest, a sidelong stare.",
+   "weapons": [
+    "firearm"
+   ],
+   "source": "NIKKE"
+  },
+  {
+   "id": "SE04",
+   "name": "Nocked and waiting",
+   "pose": "Feet apart, facing right: an arrow nocked, the bow upright at the waist with the string half-drawn, staring hard to the right.",
+   "weapons": [
+    "bow/crossbow"
+   ],
+   "source": "FEH"
+  },
+  {
+   "id": "SE05",
+   "name": "Kneeling sight",
+   "pose": "Kneeling on the right knee, facing right: the crossbow shouldered and sighted level to the right, the prod close in front, one eye shut.",
+   "weapons": [
+    "bow/crossbow",
+    "firearm"
+   ],
+   "source": "rule"
+  },
+  {
+   "id": "SE06",
+   "name": "Crossed blades crouch",
+   "pose": "Low crouch on the balls of the feet, facing right: both blades in reverse grip crossed before the chest, eyes over them.",
+   "weapons": [
+    "dual"
+   ],
+   "source": "E-0041"
+  },
+  {
+   "id": "SE07",
+   "name": "Stare down the snout",
+   "pose": "Feet apart, facing right: arms folded, the weapon slung on the back, chin down, a cold stare down the nose or snout.",
+   "weapons": [
+    "long two-hander",
+    "polearm",
+    "one-hand blade",
+    "shield",
+    "dual",
+    "bow/crossbow",
+    "firearm",
+    "thrown",
+    "staff/caster",
+    "bare hands/claws",
+    "companion",
+    "tool/work"
+   ],
+   "source": "rule"
+  },
+  {
+   "id": "SE08",
+   "name": "Goggles down",
+   "pose": "Feet apart, facing right: the goggles pulled down, a glowing flask held up at head height, the other hand on the bandolier.",
+   "weapons": [
+    "thrown",
+    "tool/work"
+   ],
+   "source": "rule"
+  },
+  {
+   "id": "SE09",
+   "name": "Blade by the face",
+   "pose": "Side stance, facing right: the sword held upright a hand's width from the face, one eye visible past the blade, narrowed.",
+   "weapons": [
+    "one-hand blade"
+   ],
+   "source": "FEH"
+  },
+  {
+   "id": "SE10",
+   "name": "Over the rim",
+   "pose": "Feet braced, facing right: the shield raised to the eyes, facing right, the sword's tip resting on its rim, only the eyes showing above it.",
+   "weapons": [
+    "shield"
+   ],
+   "source": "E-0041"
+  },
+  {
+   "id": "SE11",
+   "name": "Gathered power",
+   "pose": "Feet apart, knees bent, facing right: both hands cupped at the chest around a glowing knot of the element, head bowed, eyes up.",
+   "weapons": [
+    "staff/caster"
+   ],
+   "source": "Genshin"
+  },
+  {
+   "id": "SE12",
+   "name": "Blood oath",
+   "pose": "Feet apart, facing right: a fist clenched at chest height glowing red from a cut across the palm, the bone dagger in the other hand, lips pressed thin.",
+   "weapons": [
+    "staff/caster",
+    "one-hand blade"
+   ],
+   "source": "GBF dark"
+  },
+  {
+   "id": "SE13",
+   "name": "Symbol thrust",
+   "pose": "Front foot forward, facing right: the holy symbol thrust out at chest height toward the right, the other hand on the mace at the hip.",
+   "weapons": [
+    "staff/caster"
+   ],
+   "source": "FEH clerics"
+  },
+  {
+   "id": "SE14",
+   "name": "Knuckle crack",
+   "pose": "Feet wide, facing right: the clawed hands flexing at chest height, knuckles cracking, a snarl showing the fangs.",
+   "weapons": [
+    "bare hands/claws"
+   ],
+   "source": "Housamo"
+  },
+  {
+   "id": "SE15",
+   "name": "Hackles up",
+   "pose": "Feet apart, facing right: a hand on the companion's back, its hackles up and teeth bared, both staring to the right.",
+   "weapons": [
+    "companion"
+   ],
+   "source": "Arknights"
+  },
+  {
+   "id": "SE16",
+   "name": "Thumb on the guard",
+   "pose": "Knees bent, facing right: the sword pushed a hand's width out of the sheath with the thumb, the right hand on the grip, eyes narrowed right.",
+   "weapons": [
+    "one-hand blade",
+    "dual"
+   ],
+   "source": "iaido"
+  },
+  {
+   "id": "SE17",
+   "name": "Spearhead by the face",
+   "pose": "Feet apart, facing right: the polearm planted upright, the spearhead beside the face, both hands at head height on the shaft, leaning into it.",
+   "weapons": [
+    "polearm"
+   ],
+   "source": "GBF"
+  },
+  {
+   "id": "SE18",
+   "name": "Pistol and cutlass",
+   "pose": "Feet apart, facing right: a pistol and a cutlass crossed at the wrists at chest height, muzzle and blade up, a level stare.",
+   "weapons": [
+    "dual",
+    "firearm"
+   ],
+   "source": "pirate films"
+  },
+  {
+   "id": "SE19",
+   "name": "Slow match",
+   "pose": "Feet planted, facing right: the hand cannon hugged upright against the chest, muzzle up, the smouldering match held by the touch-hole.",
+   "weapons": [
+    "firearm"
+   ],
+   "source": "hand-cannon history"
+  },
+  {
+   "id": "SE20",
+   "name": "Halt",
+   "pose": "Feet apart, facing right: one hand raised palm-out at shoulder height, the other on the sword hilt, jaw set.",
+   "weapons": [
+    "one-hand blade",
+    "long two-hander",
+    "polearm"
+   ],
+   "source": "leadership"
+  },
+  {
+   "id": "SE21",
+   "name": "Arched brow",
+   "pose": "Feet apart, hip cocked, facing right: arms crossed with a ledger or closed fan tucked under one, one eyebrow raised.",
+   "weapons": [
+    "tool/work"
+   ],
+   "source": "LAH"
+  },
+  {
+   "id": "SE22",
+   "name": "Fan of knives",
+   "pose": "Feet apart, side-on to the right: three knives fanned between the fingers at chest height, the other hand forward and palm out.",
+   "weapons": [
+    "thrown"
+   ],
+   "source": "E-0041"
+  },
+  {
+   "id": "SE23",
+   "name": "Axe on guard",
+   "pose": "Feet planted wide, facing right: the greataxe held upright in front with both hands, haft vertical, its head beside the face, jaw set.",
+   "weapons": [
+    "long two-hander"
+   ],
+   "source": "rule"
+  },
+  {
+   "id": "SE24",
+   "name": "Lantern raised",
+   "pose": "Feet apart, facing right: a lantern held up at head height, the pickaxe in the other hand head-down by the boot, squinting right.",
+   "weapons": [
+    "tool/work"
+   ],
+   "source": "mining"
+  }
+ ],
+ "victory": [
+  {
+   "id": "VI01",
+   "name": "V-sign wink",
+   "pose": "Feet apart, facing right: a V-sign beside one eye with a wink, the weapon upright in the other hand.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "source": "Blue Archive / LAH"
+  },
+  {
+   "id": "VI02",
+   "name": "Thumbs-up",
+   "pose": "Feet apart, facing right: a thumbs-up at chest height, a big grin, the weapon planted upright beside the boot.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "source": "fighting games"
+  },
+  {
+   "id": "VI03",
+   "name": "One-arm flex",
+   "pose": "Feet wide, facing right: one arm in a biceps flex with the fist at head height, the other hand on the planted weapon.",
+   "builds": [
+    "heavy",
+    "hunk"
+   ],
+   "source": "LAH"
+  },
+  {
+   "id": "VI04",
+   "name": "Double biceps",
+   "pose": "Feet wide, facing right: both arms flexed with the fists by the ears, chest out, the weapon slung on the back, laughing.",
+   "builds": [
+    "heavy",
+    "hunk"
+   ],
+   "source": "LAH Wrestlers"
+  },
+  {
+   "id": "VI05",
+   "name": "Wheel spin",
+   "pose": "Feet apart, facing right: the sword spun in a vertical wheel at the right side, a blur ring at hip height, a cocky smile.",
+   "builds": [
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "source": "fighting games"
+  },
+  {
+   "id": "VI06",
+   "name": "Click of the sheath",
+   "pose": "Feet together, facing right: the sword sliding home into the sheath at the hip, eyes closed, a small smirk.",
+   "builds": [
+    "lean",
+    "slender",
+    "hunk"
+   ],
+   "source": "iaido"
+  },
+  {
+   "id": "VI07",
+   "name": "Hair flip",
+   "pose": "Weight on one foot, hip cocked, facing right: the free hand flipping the hair back at head height, the weapon upright in the other hand, chin up.",
+   "builds": [
+    "slender",
+    "curvy",
+    "lean"
+   ],
+   "source": "GBF"
+  },
+  {
+   "id": "VI08",
+   "name": "Brow salute",
+   "pose": "Feet apart, facing right: a two-finger salute off the brow, a crooked grin, the weapon upright at the side.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "source": "LAH"
+  },
+  {
+   "id": "VI09",
+   "name": "Parade salute",
+   "pose": "Heels together, back straight, facing right: a crisp military salute, the weapon at order arms beside the right boot.",
+   "builds": [
+    "hunk",
+    "heavy",
+    "slender"
+   ],
+   "source": "military"
+  },
+  {
+   "id": "VI10",
+   "name": "Courtly bow",
+   "pose": "Feet together, facing right: bowing from the waist, one hand on the chest, the other arm out to the side holding the weapon low, eyes up.",
+   "builds": [
+    "slender",
+    "curvy",
+    "lean",
+    "hunk"
+   ],
+   "source": "fencing"
+  },
+  {
+   "id": "VI11",
+   "name": "Curtsy",
+   "pose": "One foot slid behind the other, knees dipped, facing right: one hand lifting the hem or coat tail, the other holding the weapon upright.",
+   "builds": [
+    "curvy",
+    "slender"
+   ],
+   "source": "Azur Lane"
+  },
+  {
+   "id": "VI12",
+   "name": "Hands-on-hips laugh",
+   "pose": "Feet wide, facing right: fists on the hips, head thrown back laughing, the weapon slung on the back.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "curvy"
+   ],
+   "source": "LAH"
+  },
+  {
+   "id": "VI13",
+   "name": "Blown muzzle",
+   "pose": "Feet apart, facing right: blowing the smoke off the pistol held at the lips, the other hand on the hip.",
+   "builds": [
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "source": "western"
+  },
+  {
+   "id": "VI14",
+   "name": "Coin flick",
+   "pose": "Feet apart, facing right: a gold coin flicked up from the thumb at chest height, eyes following it, a greedy grin.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "source": "merc payday"
+  },
+  {
+   "id": "VI15",
+   "name": "Companion howl",
+   "pose": "Feet apart, facing right: a hand on the companion's head as it lifts its muzzle in a howl, the merc grinning down at it.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "source": "Arknights"
+  },
+  {
+   "id": "VI16",
+   "name": "Kiss the blade",
+   "pose": "Feet together, facing right: the sword held upright before the face, kissing its flat, eyes closed.",
+   "builds": [
+    "slender",
+    "curvy",
+    "lean",
+    "hunk"
+   ],
+   "source": "FEH"
+  },
+  {
+   "id": "VI17",
+   "name": "Shoulder-high fist",
+   "pose": "Front foot forward, facing right: a fist pumped up to shoulder height, mouth open in a shout, the weapon low in the other hand.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "source": "Blue Archive"
+  },
+  {
+   "id": "VI18",
+   "name": "Too easy",
+   "pose": "Feet apart, facing right: a shrug with both palms up at chest height, eyebrows raised, a smug half-smile, the weapon slung.",
+   "builds": [
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "source": "fighting games"
+  },
+  {
+   "id": "VI19",
+   "name": "Finger gun",
+   "pose": "Feet apart, facing right: a finger gun pointed to the right with a little recoil flick, a wink.",
+   "builds": [
+    "hunk",
+    "lean",
+    "curvy"
+   ],
+   "source": "LAH"
+  },
+  {
+   "id": "VI20",
+   "name": "Come on",
+   "pose": "Side stance, facing right: one hand held out palm-up, fingers beckoning twice, the weapon low in the other hand, a taunting grin.",
+   "builds": [
+    "hunk",
+    "lean",
+    "heavy"
+   ],
+   "source": "kung-fu films"
+  },
+  {
+   "id": "VI21",
+   "name": "Claw grooming",
+   "pose": "Weight on one leg, facing right: licking the back of one paw and smoothing an ear, the tail curled, eyes half-shut and smug.",
+   "builds": [
+    "lean",
+    "slender",
+    "hunk",
+    "curvy"
+   ],
+   "source": "cat habits",
+   "note": "catkin only"
+  },
+  {
+   "id": "VI22",
+   "name": "Wolf howl",
+   "pose": "Feet apart, facing right: the head tipped back with the muzzle up in a howl, fists at the sides, the weapon slung.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean"
+   ],
+   "source": "wolf habits",
+   "note": "wolfkin only"
+  },
+  {
+   "id": "VI23",
+   "name": "Pistol twirl",
+   "pose": "Feet apart, facing right: the pistol spinning on the trigger finger at hip height, about to drop into the belt.",
+   "builds": [
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "source": "western"
+  },
+  {
+   "id": "VI24",
+   "name": "Hands behind the head",
+   "pose": "Leaning back a little on the heels, facing right: hands clasped behind the head, an easy grin, the weapon slung.",
+   "builds": [
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "source": "Genshin"
+  },
+  {
+   "id": "VI25",
+   "name": "Low peace sign",
+   "pose": "Leaning forward a touch, feet together, facing right: a cheeky peace sign held low at the hip, a bright smile.",
+   "builds": [
+    "slender",
+    "curvy",
+    "lean"
+   ],
+   "source": "Blue Archive"
+  },
+  {
+   "id": "VI26",
+   "name": "Little hop",
+   "pose": "A small hop with both knees tucked, facing right: a fist pumped at chest height, the weapon held in the other hand.",
+   "builds": [
+    "lean",
+    "slender",
+    "hunk"
+   ],
+   "source": "Blue Archive",
+   "note": "not in a short skirt"
+  },
+  {
+   "id": "VI27",
+   "name": "Neck crack",
+   "pose": "Feet apart, facing right: tilting the head to crack the neck, eyes closed, one hand on the nape, satisfied.",
+   "builds": [
+    "heavy",
+    "hunk"
+   ],
+   "source": "fighting games"
+  },
+  {
+   "id": "VI28",
+   "name": "Blown kiss",
+   "pose": "Hip cocked, feet crossed, facing right: blowing a kiss from the fingertips at mouth height with a wink.",
+   "builds": [
+    "curvy",
+    "slender",
+    "hunk",
+    "lean"
+   ],
+   "source": "Azur Lane"
+  },
+  {
+   "id": "VI29",
+   "name": "Element firework",
+   "pose": "Feet apart, facing right: a small burst of fire, frost or light tossed up from the palm and popping at head height.",
+   "builds": [
+    "slender",
+    "curvy",
+    "lean",
+    "hunk"
+   ],
+   "source": "E-0041"
+  },
+  {
+   "id": "VI30",
+   "name": "Heart hands",
+   "pose": "Feet together, facing right: both hands shaping a heart at chest height, a playful smile, the weapon leaning upright by the boot.",
+   "builds": [
+    "curvy",
+    "slender",
+    "hunk"
+   ],
+   "source": "idol poses"
+  },
+  {
+   "id": "VI31",
+   "name": "Akanbe",
+   "pose": "Feet apart, facing right: pulling down one lower eyelid with a finger, the tongue out, the weapon slung on the back.",
+   "builds": [
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "source": "anime",
+   "note": "tongue-out: counts as the merc's one tongue pose"
+  },
+  {
+   "id": "VI32",
+   "name": "Thunk and lean",
+   "pose": "Ankles crossed, facing right: the weapon just planted upright with a thunk, an elbow leaned on top of it, a satisfied grin.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "curvy"
+   ],
+   "source": "GBF"
+  },
+  {
+   "id": "VI33",
+   "name": "Martial bow",
+   "pose": "Feet together, facing right: a fist pressed into the open palm with a short bow, eyes up.",
+   "builds": [
+    "hunk",
+    "heavy",
+    "lean"
+   ],
+   "source": "kung-fu films"
+  },
+  {
+   "id": "VI34",
+   "name": "Smug nod",
+   "pose": "Feet apart, facing right: arms crossed, eyes closed, a slow smug nod, the weapon leaning upright against the shoulder.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean",
+    "slender",
+    "curvy"
+   ],
+   "source": "Blue Archive"
+  },
+  {
+   "id": "VI35",
+   "name": "Dust off",
+   "pose": "Feet apart, facing right: brushing dust off one shoulder with the back of the hand, a bored look, the weapon in the other hand.",
+   "builds": [
+    "hunk",
+    "lean",
+    "heavy",
+    "curvy"
+   ],
+   "source": "fighting games"
+  },
+  {
+   "id": "VI36",
+   "name": "Gourd swig",
+   "pose": "Swaying on one leg, facing right: a swig from the belt gourd, the weapon low in the other hand, cheeks flushed.",
+   "builds": [
+    "heavy",
+    "hunk",
+    "lean"
+   ],
+   "source": "LAH ('Drunken Tiger')",
+   "note": "only if the sheet gives a flask or gourd"
+  }
+ ],
+ "leisure": [
+  {
+   "id": "LE01",
+   "name": "Book in the lap",
+   "pose": "Sitting cross-legged facing right, one small book held open in both hands, reading with a faint smile.",
+   "prop": "one small book",
+   "source": "Azur Lane / Genshin"
+  },
+  {
+   "id": "LE02",
+   "name": "Love letter",
+   "pose": "Standing feet together, facing right, one sealed letter held open at chest height, reading it with a deep blush.",
+   "prop": "one letter",
+   "source": "rule example"
+  },
+  {
+   "id": "LE03",
+   "name": "Toast",
+   "pose": "Standing feet apart, facing right, one tankard raised to head height in a toast, foam slopping, laughing.",
+   "prop": "one tankard",
+   "source": "rule example",
+   "clashes_with_rest": "drink"
+  },
+  {
+   "id": "LE04",
+   "name": "Lute on the knee",
+   "pose": "Sitting on the heels, facing right, a small lute on the thigh, strumming, eyes closed, mouth open in song.",
+   "prop": "one small lute",
+   "source": "bard"
+  },
+  {
+   "id": "LE05",
+   "name": "Flute",
+   "pose": "Standing, one foot crossed behind the other, facing right, playing a wooden flute held level at the lips.",
+   "prop": "one flute",
+   "source": "Genshin"
+  },
+  {
+   "id": "LE06",
+   "name": "Knitting",
+   "pose": "Sitting cross-legged facing right, knitting a long scarf on two needles, the ball of yarn in the lap, brows knit in focus.",
+   "prop": "needles and a yarn ball",
+   "source": "Housamo"
+  },
+  {
+   "id": "LE07",
+   "name": "Card shuffle",
+   "pose": "Standing feet apart, facing right, a deck of cards arching from one hand into the other in a riffle at chest height, a sly grin.",
+   "prop": "one deck of cards",
+   "source": "rogue trope"
+  },
+  {
+   "id": "LE08",
+   "name": "Dice shake",
+   "pose": "Crouched on the heels facing right, shaking two dice in a cupped fist at the ear, eyes squeezed shut for luck.",
+   "prop": "two dice",
+   "source": "mercenary camps"
+  },
+  {
+   "id": "LE09",
+   "name": "Hand mirror",
+   "pose": "Standing with one hip out, facing right, a hand mirror held at face height, the other hand fixing a lock of hair.",
+   "prop": "one hand mirror",
+   "source": "rule example"
+  },
+  {
+   "id": "LE10",
+   "name": "Sketchbook",
+   "pose": "Sitting cross-legged facing right, a sketchbook on the knee, a charcoal stick in hand, brows knit in focus.",
+   "prop": "one sketchbook and charcoal",
+   "source": "rule example"
+  },
+  {
+   "id": "LE11",
+   "name": "Whittling",
+   "pose": "Sitting with one knee up, facing right, whittling a small wooden figure with a knife, curls of shavings at the boots.",
+   "prop": "one block of wood and a knife",
+   "source": "survival"
+  },
+  {
+   "id": "LE12",
+   "name": "Juggling apples",
+   "pose": "Standing feet apart, facing right, juggling three apples in an arc at head height, grinning in concentration.",
+   "prop": "three apples",
+   "source": "circus"
+  },
+  {
+   "id": "LE13",
+   "name": "Long pipe",
+   "pose": "Standing with ankles crossed, facing right, a long-stemmed pipe held at the lips, a smoke ring drifting up.",
+   "prop": "one pipe",
+   "source": "Housamo"
+  },
+  {
+   "id": "LE14",
+   "name": "Blade polish",
+   "pose": "Sitting on the heels, facing right, the weapon across the thighs, polishing its flat with a cloth, humming.",
+   "prop": "one cloth",
+   "source": "weapon lovers"
+  },
+  {
+   "id": "LE15",
+   "name": "Tail brushing",
+   "pose": "Sitting with the tail curled into the lap, facing right, combing it with a wide comb, utterly content.",
+   "prop": "one comb",
+   "source": "kemonomimi trope; wolfkin and catkin"
+  },
+  {
+   "id": "LE16",
+   "name": "Painting nails",
+   "pose": "Sitting cross-legged facing right, one hand spread on the knee, painting the nails with a tiny brush, the bottle held between two fingers.",
+   "prop": "one bottle of varnish",
+   "source": "Blue Archive (Kirara)"
+  },
+  {
+   "id": "LE17",
+   "name": "Diary",
+   "pose": "Sitting on the heels, facing right, writing in a small diary on the knee with a quill, biting the lip.",
+   "prop": "one diary and a quill",
+   "source": "Azur Lane"
+  },
+  {
+   "id": "LE18",
+   "name": "Fishing",
+   "pose": "Sitting with knees drawn up, facing right, a short fishing rod held upright in both hands, the line hanging, half asleep.",
+   "prop": "one short rod",
+   "source": "Genshin"
+  },
+  {
+   "id": "LE19",
+   "name": "Coin walk",
+   "pose": "Standing feet apart, facing right, a coin walking across the knuckles of a raised hand at chest height, watching it.",
+   "prop": "one coin",
+   "source": "rogue trope"
+  },
+  {
+   "id": "LE20",
+   "name": "Counting the take",
+   "pose": "Crouched on the heels facing right, counting coins from a pouch into an open palm, lips moving.",
+   "prop": "one coin pouch",
+   "source": "merc payday"
+  },
+  {
+   "id": "LE21",
+   "name": "Chess piece",
+   "pose": "Sitting cross-legged facing right, turning one carved chess piece in the fingers, deep in thought, chin on the other fist.",
+   "prop": "one chess piece",
+   "source": "strategist trope"
+  },
+  {
+   "id": "LE22",
+   "name": "Spyglass",
+   "pose": "Standing with one foot forward, facing right, a brass spyglass held to the eye, the other hand shading the brow.",
+   "prop": "one spyglass",
+   "source": "pirate trope"
+  },
+  {
+   "id": "LE23",
+   "name": "Flower sniff",
+   "pose": "Standing feet together, facing right, one flower held under the nose, eyes closed, a soft smile.",
+   "prop": "one flower",
+   "source": "Azur Lane"
+  },
+  {
+   "id": "LE24",
+   "name": "Flower crown",
+   "pose": "Sitting on the heels, facing right, weaving a flower crown in the lap, a few stems beside the knee.",
+   "prop": "a flower chain",
+   "source": "Genshin"
+  },
+  {
+   "id": "LE25",
+   "name": "Hand drum",
+   "pose": "Sitting cross-legged facing right, a small hand drum on the knee, tapping a beat, head bobbing.",
+   "prop": "one hand drum",
+   "source": "bard"
+  },
+  {
+   "id": "LE26",
+   "name": "Singing",
+   "pose": "Standing feet apart, facing right, one hand on the chest, the other open at shoulder height, eyes closed, singing.",
+   "prop": "none",
+   "source": "LAH idols"
+  },
+  {
+   "id": "LE27",
+   "name": "Dance step",
+   "pose": "One foot pointed forward, facing right, arms in a dance pose at shoulder height, a twirl of the hem or coat tail.",
+   "prop": "none",
+   "source": "Blue Archive"
+  },
+  {
+   "id": "LE28",
+   "name": "Stone curls",
+   "pose": "Standing feet apart, facing right, curling a round stone in one hand, the other fist on the hip, counting reps through the teeth.",
+   "prop": "one round stone",
+   "source": "LAH (Barrel's gym hobby)"
+  },
+  {
+   "id": "LE29",
+   "name": "Meditation",
+   "pose": "Sitting cross-legged facing right, hands on the knees, eyes closed, a calm, deep breath, the weapon laid on the ground beside.",
+   "prop": "none",
+   "source": "Genshin (Nahida)"
+  },
+  {
+   "id": "LE30",
+   "name": "Wine swirl",
+   "pose": "Standing with one hip out, facing right, one wine glass swirled at chest height, sniffing it with half-lidded eyes.",
+   "prop": "one wine glass",
+   "source": "Azur Lane",
+   "clashes_with_rest": "drink"
+  },
+  {
+   "id": "LE31",
+   "name": "Folding fan cool-off",
+   "pose": "Sitting on the heels, facing right, fanning the face with a folding fan, cheeks pink from the heat.",
+   "prop": "one folding fan",
+   "source": "LAH ('Drunken Tiger')"
+  },
+  {
+   "id": "LE32",
+   "name": "Cup and ball",
+   "pose": "Standing feet apart, facing right, a cup-and-ball toy at chest height, the ball mid-air, eyes on it.",
+   "prop": "one cup-and-ball toy",
+   "source": "period toy"
+  },
+  {
+   "id": "LE33",
+   "name": "Puzzle box",
+   "pose": "Sitting cross-legged facing right, turning a small wooden puzzle box in both hands, frowning, the weapon leaning upright beside.",
+   "prop": "one puzzle box",
+   "source": "lore"
+  },
+  {
+   "id": "LE34",
+   "name": "Embroidery",
+   "pose": "Sitting on the heels, facing right, stitching in a small embroidery hoop, a needle held up to the light.",
+   "prop": "one hoop and needle",
+   "source": "tailoring"
+  },
+  {
+   "id": "LE35",
+   "name": "Perfume",
+   "pose": "Standing feet together, facing right, dabbing perfume from a small bottle on the wrist, eyes closed.",
+   "prop": "one small bottle",
+   "source": "Azur Lane"
+  },
+  {
+   "id": "LE36",
+   "name": "Paper crane",
+   "pose": "Sitting cross-legged facing right, folding a paper crane on the knee, a tiny proud smile.",
+   "prop": "one sheet of paper",
+   "source": "LAH (Shoen's origami)"
+  },
+  {
+   "id": "LE37",
+   "name": "Bonsai",
+   "pose": "Sitting on the heels, facing right, a tiny potted tree on one palm, snipping a twig with small shears.",
+   "prop": "one small potted tree",
+   "source": "LAH (Shoen's bonsai)"
+  },
+  {
+   "id": "LE38",
+   "name": "Curry tasting",
+   "pose": "Standing feet apart, facing right, a small bowl in one hand, tasting from a spoon, eyes wide at the heat.",
+   "prop": "one bowl and spoon",
+   "source": "LAH (Ryekie's curry)",
+   "clashes_with_rest": "food"
+  },
+  {
+   "id": "LE39",
+   "name": "Ball toss",
+   "pose": "Standing feet apart, facing right, tossing one leather ball up at head height and catching it, eyes on it.",
+   "prop": "one ball",
+   "source": "LAH (Akashi, baseball)"
+  },
+  {
+   "id": "LE40",
+   "name": "Toy soldier",
+   "pose": "Sitting with one knee up, facing right, admiring a tiny carved soldier held up at eye level, delighted.",
+   "prop": "one carved figure",
+   "source": "LAH (Barrel's model collecting)"
+  },
+  {
+   "id": "LE41",
+   "name": "Wanted poster",
+   "pose": "Standing feet apart, facing right, one wanted poster held open in both hands, grinning at the bounty.",
+   "prop": "one poster",
+   "source": "merc trope"
+  },
+  {
+   "id": "LE42",
+   "name": "Wineskin squirt",
+   "pose": "Standing feet apart, facing right, a wineskin squeezed at arm's length aiming a stream into the open mouth.",
+   "prop": "one wineskin",
+   "source": "tavern trope",
+   "clashes_with_rest": "drink"
+  },
+  {
+   "id": "LE43",
+   "name": "Petal count",
+   "pose": "Sitting on the heels, facing right, pulling petals from one daisy, mouthing 'loves me, loves me not'.",
+   "prop": "one daisy",
+   "source": "romance trope"
+  },
+  {
+   "id": "LE44",
+   "name": "Back scratcher",
+   "pose": "Standing feet apart, facing right, a wooden back scratcher reaching over the shoulder, eyes closed in bliss, one leg kicking.",
+   "prop": "one back scratcher",
+   "source": "comedy"
+  },
+  {
+   "id": "LE45",
+   "name": "Grapes",
+   "pose": "Sitting cross-legged facing right, a bunch of grapes held up at head height, biting one off the stem.",
+   "prop": "one bunch of grapes",
+   "source": "Azur Lane",
+   "clashes_with_rest": "food"
+  },
+  {
+   "id": "LE46",
+   "name": "Writing a letter",
+   "pose": "Sitting on the heels, facing right, writing on a sheet on a small board with a quill, glancing up dreamily.",
+   "prop": "one sheet and quill",
+   "source": "romance"
+  },
+  {
+   "id": "LE47",
+   "name": "String figure",
+   "pose": "Sitting cross-legged facing right, a cat's cradle of string stretched between the fingers at chest height, pleased, the weapon laid beside.",
+   "prop": "one loop of string",
+   "source": "folk game"
+  },
+  {
+   "id": "LE48",
+   "name": "Lyre",
+   "pose": "Standing feet together, facing right, a small lyre held at the hip, plucking, eyes closed.",
+   "prop": "one small lyre",
+   "source": "bard"
+  },
+  {
+   "id": "LE49",
+   "name": "Companion scratch",
+   "pose": "Crouched on the heels facing right, scratching the companion behind the ears as it leans into the hand.",
+   "prop": "the sheet's companion",
+   "source": "rule example; companion rows only"
+  },
+  {
+   "id": "LE50",
+   "name": "Map study",
+   "pose": "Standing feet apart, facing right, a folded map held open in both hands, a finger tracing a route.",
+   "prop": "one map",
+   "source": "lore / survival"
+  },
+  {
+   "id": "LE51",
+   "name": "Abacus",
+   "pose": "Sitting cross-legged facing right, a small abacus on the knee, flicking the beads with one finger, smug, the weapon laid beside.",
+   "prop": "one abacus",
+   "source": "negotiation"
+  },
+  {
+   "id": "LE52",
+   "name": "Rock candy",
+   "pose": "Standing with ankles crossed, facing right, a stick of rock candy in the mouth, hands in the belt, eyes half-lidded.",
+   "prop": "one candy stick",
+   "source": "NIKKE (lollipop characters)",
+   "clashes_with_rest": "food"
+  }
+ ],
+ "rest": [
+  {
+   "id": "RE01",
+   "name": "Catching breath",
+   "pose": "Sitting cross-legged facing right, hands on the knees, panting, the weapon slung on the back.",
+   "a": "head tipped back, mouth open panting",
+   "b": "wiping the brow with a forearm",
+   "source": "FEH damaged art"
+  },
+  {
+   "id": "RE02",
+   "name": "Bread roll",
+   "pose": "Sitting on the heels facing right, a bread roll in both hands, the weapon laid beside the knees.",
+   "a": "a big bite",
+   "b": "cheeks full, chewing happily",
+   "source": "Genshin"
+  },
+  {
+   "id": "RE03",
+   "name": "Knees up doze",
+   "pose": "Sitting with knees drawn up, arms around them, facing right, the weapon leaning upright against the shoulder.",
+   "a": "head up, blinking slowly",
+   "b": "head nodded onto the knees",
+   "source": "Blue Archive"
+  },
+  {
+   "id": "RE04",
+   "name": "Waterskin",
+   "pose": "Sitting with one knee up, facing right, a waterskin in hand, the weapon leaning upright beside the boot.",
+   "a": "drinking with the head tipped back",
+   "b": "lowered, a long satisfied sigh",
+   "source": "survival"
+  },
+  {
+   "id": "RE05",
+   "name": "Leaning on the weapon",
+   "pose": "Standing, feet apart, facing right, leaning both forearms on the upright planted weapon, eyes closed.",
+   "a": "a deep breath in",
+   "b": "shoulders slumped, breath out",
+   "source": "FEH"
+  },
+  {
+   "id": "RE06",
+   "name": "Curled nap",
+   "pose": "Curled up on one side, facing right, knees to the chest, the weapon laid along the back, a compact ball.",
+   "a": "asleep, ear twitching",
+   "b": "asleep, a soft snore bubble",
+   "source": "cat habits"
+  },
+  {
+   "id": "RE07",
+   "name": "Skewer squat",
+   "pose": "Squatting on the heels facing right, one meat skewer in hand, the weapon slung on the back.",
+   "a": "biting a chunk off",
+   "b": "chewing with a grin",
+   "source": "Housamo"
+  },
+  {
+   "id": "RE08",
+   "name": "Teacup",
+   "pose": "Sitting cross-legged facing right, a teacup held in both hands at the chest, the weapon laid beside.",
+   "a": "a small sip",
+   "b": "eyes closed, a contented sigh",
+   "source": "Azur Lane"
+  },
+  {
+   "id": "RE09",
+   "name": "Hugging the haft",
+   "pose": "Sitting on the ground facing right, the upright planted weapon hugged with the cheek against the haft, dozing.",
+   "a": "eyes closed, mouth shut",
+   "b": "mouth open, a little drool",
+   "source": "comedy"
+  },
+  {
+   "id": "RE10",
+   "name": "Seiza breathing",
+   "pose": "Kneeling on the heels facing right, hands on the thighs, back straight, the weapon laid at the side.",
+   "a": "eyes closed, breathing in",
+   "b": "a slow breath out, shoulders drop",
+   "source": "Housamo"
+  },
+  {
+   "id": "RE11",
+   "name": "Chin-in-hand yawn",
+   "pose": "Sitting cross-legged facing right, an elbow on the knee and the chin in the hand, the weapon leaning upright beside.",
+   "a": "a huge yawn",
+   "b": "mouth shut, eyes half-lidded",
+   "source": "Genshin idle"
+  },
+  {
+   "id": "RE12",
+   "name": "Back to the companion",
+   "pose": "Sitting with knees drawn up, facing right, back against the companion lying curled behind, the weapon leaning upright beside.",
+   "a": "eyes closed, the companion's ear flicks",
+   "b": "eyes closed, the companion yawns",
+   "source": "Arknights"
+  },
+  {
+   "id": "RE13",
+   "name": "Sore shoulder",
+   "pose": "Sitting cross-legged facing right, one hand kneading the opposite shoulder, the weapon leaning upright beside.",
+   "a": "pressing in, wincing",
+   "b": "rolling the shoulder, relieved",
+   "source": "athletes"
+  },
+  {
+   "id": "RE14",
+   "name": "Hardtack",
+   "pose": "Sitting with knees up, facing right, a hard biscuit in one hand, the weapon leaning upright beside.",
+   "a": "tapping it on the knee, clonk",
+   "b": "biting it with a grimace",
+   "source": "comedy"
+  },
+  {
+   "id": "RE15",
+   "name": "Stew bowl",
+   "pose": "Sitting cross-legged facing right, one bowl in one hand, a spoon in the other, the weapon laid beside.",
+   "a": "spoon to the mouth",
+   "b": "slurping, eyes closed",
+   "source": "camp food"
+  },
+  {
+   "id": "RE16",
+   "name": "Cat loaf",
+   "pose": "Sitting on the heels facing right, hands tucked into the lap, the tail wrapped round, eyes shut.",
+   "a": "eyes shut, purring",
+   "b": "one eye cracks open",
+   "source": "cat habits; catkin"
+  },
+  {
+   "id": "RE17",
+   "name": "Forward stretch",
+   "pose": "Sitting with legs folded, facing right, fingers laced and arms stretched forward at chest height.",
+   "a": "stretching forward, eyes squeezed",
+   "b": "arms down, a relaxed sigh",
+   "source": "Genshin idle"
+  },
+  {
+   "id": "RE18",
+   "name": "Fanning",
+   "pose": "Sitting on the heels facing right, fanning the face with an open hand, the weapon laid beside.",
+   "a": "fanning fast, cheeks puffed",
+   "b": "fanning slow, eyes closed",
+   "source": "summer"
+  },
+  {
+   "id": "RE19",
+   "name": "Apple",
+   "pose": "Sitting with one knee up, facing right, one apple in hand, the weapon leaning upright against the shoulder.",
+   "a": "a crunchy bite",
+   "b": "chewing, looking at the apple",
+   "source": "camp food"
+  }
+ ],
+ "shocked": [
+  {
+   "id": "SH01",
+   "name": "White-circle eyes",
+   "face": "The eyes turned to big blank white circles, a wavy squiggle mouth, one huge sweat drop on the temple.",
+   "style": "cartoon",
+   "source": "LAH (the designer's Ryekie reference)",
+   "fits": "loud, sunny, dim"
+  },
+  {
+   "id": "SH02",
+   "name": "Dot eyes, jaw drop",
+   "face": "Tiny dot eyes, the jaw dropped long and slack, the whole face stiff, a few vertical shock lines beside the head.",
+   "style": "cartoon",
+   "source": "manga",
+   "fits": "big lunks, comic relief"
+  },
+  {
+   "id": "SH03",
+   "name": "Pinprick pupils",
+   "face": "Eyes bulging wide with pupils shrunk to pinpricks, ears shot straight up, the fur on the cheeks puffed out.",
+   "style": "cartoon",
+   "source": "LAH / Housamo",
+   "fits": "furry men"
+  },
+  {
+   "id": "SH04",
+   "name": "Steam puffs",
+   "face": "Face bright red, steam puffs from the ears, a wobbly line mouth, eyes squeezed into arcs.",
+   "style": "flustered",
+   "source": "manga",
+   "fits": "shy, prim, secretly soft"
+  },
+  {
+   "id": "SH05",
+   "name": "Hah?!",
+   "face": "Brows shot up and together, the mouth open mid-shout, a cross-shaped vein mark on the forehead.",
+   "style": "indignant",
+   "source": "manga / Housamo delinquents",
+   "fits": "hot-headed, proud"
+  },
+  {
+   "id": "SH06",
+   "name": "Drained",
+   "face": "Face drained pale, blue shadow lines down the forehead, beads of sweat, the eyes wide and frozen.",
+   "style": "frozen",
+   "source": "manga",
+   "fits": "cowardly, calculating"
+  },
+  {
+   "id": "SH07",
+   "name": "Spit-take",
+   "face": "Cheeks puffed, a spray of drink from the lips, the eyes bugging.",
+   "style": "cartoon",
+   "source": "comedy",
+   "fits": "drinkers"
+  },
+  {
+   "id": "SH08",
+   "name": "Twitching smile",
+   "face": "A forced smile frozen in place, one eye twitching, a sweat drop sliding down.",
+   "style": "frozen",
+   "source": "manga",
+   "fits": "polite, two-faced, negotiators"
+  },
+  {
+   "id": "SH09",
+   "name": "Hand over the mouth",
+   "face": "Eyes wide and shining, one hand pressed over the mouth, a small gasp.",
+   "style": "flustered",
+   "source": "Azur Lane",
+   "fits": "refined, gentle"
+  },
+  {
+   "id": "SH10",
+   "name": "Spiral eyes",
+   "face": "Swirling spiral eyes, a blushing face, the mouth a wobbly zigzag.",
+   "style": "cartoon",
+   "source": "manga",
+   "fits": "scatterbrained casters"
+  },
+  {
+   "id": "SH11",
+   "name": "Hair on end",
+   "face": "Hair and fur standing straight up with static, eyes wide, teeth clenched.",
+   "style": "cartoon",
+   "source": "LAH (Ryekie's static)",
+   "fits": "lightning casters"
+  },
+  {
+   "id": "SH12",
+   "name": "Bottle-brush tail",
+   "face": "Ears flattened back, the tail puffed into a bottle brush, the eyes huge, a hiss.",
+   "style": "cartoon",
+   "source": "cat habits",
+   "fits": "catkin"
+  },
+  {
+   "id": "SH13",
+   "name": "Wobbling lip",
+   "face": "Eyes watery and wide, the lower lip wobbling, a stubborn 'tch' held back.",
+   "style": "flustered",
+   "source": "Blue Archive",
+   "fits": "proud types who crack"
+  },
+  {
+   "id": "SH14",
+   "name": "Deadpan dots",
+   "face": "A flat blink, the eyes going to dots, a small '...' bubble, the mouth a short line.",
+   "style": "frozen",
+   "source": "manga",
+   "fits": "stoics"
+  },
+  {
+   "id": "SH15",
+   "name": "Nervous grin",
+   "face": "Gritted teeth in a nervous grin, a sweat drop, the eyes darting to the side.",
+   "style": "flustered",
+   "source": "fighting games",
+   "fits": "cocky types caught out"
+  },
+  {
+   "id": "SH16",
+   "name": "Soul escaping",
+   "face": "A small white ghost puff floating out of the open mouth, the eyes blank.",
+   "style": "cartoon",
+   "source": "manga",
+   "fits": "dramatic, lazy"
+  },
+  {
+   "id": "SH17",
+   "name": "Nostril smoke",
+   "face": "Eyes wide, the scales round the face flared, two puffs of smoke shooting from the nostrils.",
+   "style": "cartoon",
+   "source": "dragon trope",
+   "fits": "dragonkin"
+  },
+  {
+   "id": "SH18",
+   "name": "Spectacles pop",
+   "face": "Eyes huge, the spectacles or monocle jumping off the nose, the mouth an O.",
+   "style": "cartoon",
+   "source": "manga",
+   "fits": "rows with eyewear"
+  }
+ ],
+ "guns": {
+  "principles": [
+   "A narrow box is taller than wide, so a gun in it points up or down, not level. Level aim is for the wide attack box; serious may sight a short gun (a pistol, a crossbow) close in.",
+   "NIKKE's lobby holds that fit: the long gun near-vertical on the shoulder, diagonally across the hips muzzle-down, or cradled against the chest; the pistol muzzle-up beside the cheek.",
+   "Period drill gives readable, upright holds: order arms (butt on the ground beside the right boot), shoulder arms (upright against the shoulder, butt in the palm), ramming the charge (upright in front).",
+   "A flintlock fires with a flash in the pan and a big white smoke cloud; use the smoke as the attack's line of action to the right, ending inside the box."
+  ],
+  "flintlock pistol": {
+   "idle": "Feet apart, facing right: the pistol in the right hand pointing down along the thigh, the left hand on a second pistol or the belt (ID11); or muzzle-up beside the shoulder (ID12).",
+   "walk": "The idle carry, muzzle down along the thigh, so the gun arm swings with the stride.",
+   "serious": "Muzzle-up beside the cheek, a thumb pulling back the hammer, a sidelong stare (SE03); or crossed at the wrists with a cutlass (SE18).",
+   "windup": "Side stance facing right, the gun arm bent with the pistol pulled in by the chest, muzzle angled right.",
+   "attack": "Wide box: the arm thrust straight out to the right, a flash at the pan and a burst of smoke and fire from the muzzle, the back heel lifting in recoil; the smoke ends inside the box.",
+   "splash": "SP01 sheriff's draw, SP02 smoke off the muzzle, SP07 crossed pistols, SP08 pistols both ways."
+  },
+  "musket": {
+   "idle": "Order arms: the butt beside the right boot, the right hand at the barrel at shoulder height (ID01); or shoulder arms (ID02).",
+   "walk": "Shoulder arms: upright against the right shoulder, the butt in the right palm, the left arm swinging.",
+   "serious": "Ramming the charge with the musket upright in front (SE02); or kneeling on the right knee and sighting a short carbine (SE05, short guns only).",
+   "windup": "Kneeling or standing side-on, the musket coming up from low-ready to the shoulder, the muzzle still angled down-right.",
+   "attack": "Wide box: shouldered and fired level to the right, cheek on the stock, a flash at the pan and a long plume of smoke ending inside the box; or kneeling, if the wind-up kneels.",
+   "splash": "SP03 low-ready, SP04 barrel up on the shoulder, SP06 ramrod kneel, SP41 one knee up."
+  },
+  "hand cannon / blunderbuss": {
+   "idle": "Feet planted wide, facing right: hugged upright against the chest, muzzle up past the shoulder, both arms around it; or held upright at the right side by the grip.",
+   "walk": "Hugged upright against the chest, or slung on the back muzzle-up.",
+   "serious": "Hugged upright, the smouldering slow match held by the touch-hole (SE19).",
+   "windup": "A wide braced stance facing right, the cannon lowered to the hip with both hands, the muzzle angled right and down.",
+   "attack": "Wide box: braced on the hip and fired level to the right, a big flare-mouthed blast and a smoke ball, the body rocking back on the rear foot.",
+   "splash": "SP05 throne of iron (sitting on it), SP09 hip-braced cannon, SP04 barrel up."
+  },
+  "avoid": [
+   "A long gun across the shoulders or level in idle, serious, victory, leisure or rest: it breaks the narrow box.",
+   "A muzzle pointed at the viewer in the splash: it foreshortens.",
+   "NIKKE's rear-view cover stance: it's a back view."
+  ]
+ }
+}
