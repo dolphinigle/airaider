@@ -8,6 +8,8 @@ import { P, choices, newGame, pullCards, pullOrRevealText, step } from '../engin
 import type { Choice, Command, GameEvent, GameState } from '../engine/types';
 import { autoPick, setIgnoreOptional } from './policy';
 import { applySets, bench } from './bench';
+import { baselineBench } from './bench-cache';
+import { availableParallelism } from 'node:os';
 import { calib, curve } from './calib';
 import { eventLine, openByName, renderScreen, textChoices } from './screen';
 import { aiOptions, printAiLog, renderPrompts, settleAi } from './ai';
@@ -20,7 +22,7 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli show research [<group>|<building>|boosts [cost|building] [affordable]|all]   Research's outline, a group's or a building's panels, the gold sinks, or everything (D-0462)
        cli do <id or number...>              apply choices in a row, then show
        cli auto --weeks N [--quiet false] [--ignore]   the auto-player plays N whole weeks (--ignore: it ignores the pens and the forge, BT-011)
-       cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2] [--profile spread|quest|requests] [--ignore] [--dump file.json]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2); the profile is the auto-player's gold-avenue spec (BT-009); --ignore plays a player who ignores the pens and the forge (BT-011)
+       cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2] [--profile spread|quest|requests] [--ignore] [--dump file.json] [--quick|--full] [--jobs N] [--baseline <commit>]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2); the profile is the auto-player's gold-avenue spec (BT-009); --ignore plays a player who ignores the pens and the forge (BT-011); --quick seeds 1-2 x 60 wk and seed 1 x 120 (the prototype default; --seeds/--from/--weeks ignored), --full 8 x 120 (on request); --jobs seeds in parallel (default min(3, cores-1)); --baseline the same bench of another commit, cached (bench.ts header)
        cli calib --seeds N --weeks N [--every 3] [--runs 40] [--node-runs 6] [--from S] [--set k=v]   shown odds against the real run (calibration bins)
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest, D-0303)
@@ -142,9 +144,13 @@ async function main(): Promise<void> {
       save(path, s);
       console.log(renderScreen(s, textChoices(s)));
       return;
-    case 'bench':
-      bench(Number(flags.seeds ?? 4), Number(flags.weeks ?? 120), flags.set, Number(flags.from ?? 1), flags.profile, flags.ignore === 'true', flags.dump);
+    case 'bench': { // --quick: seeds 1-2 x 60 and seed 1 x 120 (the prototype balance pass); --full: seeds 1-8 x 120 (on request)
+      const quick = flags.quick === 'true', full = flags.full === 'true';
+      const a = { seeds: Number(flags.seeds ?? (full ? 8 : 4)), weeks: Number(flags.weeks ?? 120), from: Number(flags.from ?? 1), sets: flags.set, profile: flags.profile, ignore: flags.ignore === 'true', quick, jobs: Number(flags.jobs ?? Math.max(1, Math.min(3, availableParallelism() - 1))) };
+      if (flags.baseline) baselineBench(flags.baseline, a, flags.dump);
+      else await bench(a.seeds, a.weeks, a.sets, a.from, a.profile, a.ignore, flags.dump, a.jobs, quick);
       return;
+    }
     case 'curve':
       curve(Number(flags.seeds ?? 3), Number(flags.weeks ?? 120), { every: Number(flags.every ?? 2), from: Number(flags.from ?? 1), set: flags.set });
       return;
