@@ -553,4 +553,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0571](D-0571-gui-the-d-0565-unit-art-in-the-game-v2-files-beside-the-d-03.md) | GUI: the D-0565 unit art in the game: v2 files beside the D-0327 names, frames played by act, faces by the moment | accepted | claude | 2026-11-13 |
 | [D-0572](D-0572-gui-stand-in-for-testing-every-merc-wears-the-d-0565-art-by-.md) | GUI stand-in for testing: every merc wears the D-0565 art by gender; workers play their work loop on the tiles; a merc holds serious while speaking before an encounter | accepted | claude | 2026-11-13 |
 | [D-0573](D-0573-unit-art-faces-three-quarter-view-stays-the-base-but-each-fa.md) | Unit art faces: three-quarter view stays the base, but each face's head and shoulders may move with its expression; amends D-0565 | accepted | designer | 2026-11-13 |
+| [D-0574](D-0574-the-four-element-workshops-merge-into-one-magic-building-the.md) | The four element workshops merge into one Magic building; the Shrine is Spirit's | accepted | designer | 2026-11-13 |
+| [D-0575](D-0575-fights-run-at-two-thirds-of-their-length-everything-hits-har.md) | Fights run at two thirds of their length: everything hits harder | accepted | designer | 2026-11-13 |
 <!-- index:end -->
