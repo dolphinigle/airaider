@@ -17,6 +17,7 @@ import { LeanChips, TicketStar, BaseStar, UnitIcons } from '../icons';
 import type { ScreenProps } from './props';
 import { Badge, Chip, CountUp, Gauge, MoraleArrow, NodeChip, Panel, PortraitCard, num, tip, useUnitCard, type BadgeSpec } from '../kit';
 import './results.css';
+import { SkillIcon } from '../SkillIcon';
 
 const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squad retreats', wipe: 'Wiped out', failed: 'Quest failed' };
 const outcome = (o: { kind: string; amount: number }): string => (o.kind === 'fail' ? 'the quest ends' : `${o.kind === 'shrink' ? '−' : '+'}🪙 ${o.amount}`);
@@ -74,7 +75,7 @@ function Checks({ s }: { s: GameState }) {
           n?.kind === 'check' ? (c.pass ? `pass: ${outcome(n.pass)}` : `fail: ${outcome(n.fail)}`) : null, c.ends ? '☠ it ended the quest' : null];
         return (
           <span key={i} className={`rw-check ${c.pass ? 'pass' : 'fail'}`} data-pass={c.pass ? '1' : '0'}>
-            <NodeChip icon={SKILL_ICON[c.skill] ?? '?'} state="done" pct={c.chance * 100} corner={c.pass ? '✓' : '✗'} mark={c.ends ? '☠' : undefined} tip={lines} />
+            <NodeChip icon={<SkillIcon skill={c.skill} />} state="done" pct={c.chance * 100} corner={c.pass ? '✓' : '✗'} mark={c.ends ? '☠' : undefined} tip={lines} />
             {m ? <PortraitCard m={m} size="xs" level={false} tip={lines} /> : <span className="rw-who">{who.split(' ')[0]}</span>}
           </span>
         );
@@ -91,7 +92,7 @@ function SkillXp({ m, k }: { m: Merc; k: string }) {
     : [k, 'not learned: no XP'];
   return (
     <span className={`rw-skill${held ? '' : ' unheld'}`} {...tip(lines)}>
-      <span className="rw-sic" aria-hidden="true">{SKILL_ICON[k] ?? '✦'}</span>
+      <span className="rw-sic" aria-hidden="true"><SkillIcon skill={k} /></span>
       <Gauge size="sm" tone="xp" value={!held ? 0 : b.need == null ? 1 : b.xp} max={b.need ?? 1} />
     </span>
   );

@@ -17,6 +17,7 @@ import { Badge, Chip, Gauge, IconBtn, NodeCard, Pips, PortraitCard, ScreenHead, 
 import { Rest, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './training.css';
+import { SkillIcon } from '../SkillIcon';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
 const KIND: Record<Offer['kind'], { icon: string; name: string; rule: string }> = {
@@ -42,7 +43,7 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
     get = gold(o.price);
     if (open) fill = <ChoiceBtn c={accept} send={send} kind="go" why={`Short ${r1(o.qty - have)} ${o.good}`} title={accept?.label}>Deliver</ChoiceBtn>;
   } else if (o.kind === 'loan') {
-    const sk = o.skill as SkillName, icon = SKILL_ICON[o.skill] ?? '•', cancel = cs.find(c => c.id === `cx${n}`);
+    const sk = o.skill as SkillName, icon = <SkillIcon skill={o.skill} />, cancel = cs.find(c => c.id === `cx${n}`);
     want = <Chip size="md" icon={icon} n={`Lv ${o.level}`} tip={[o.skill, `BASE level ${o.level} or better`, 'away the whole week']} />;
     get = <>{gold(o.fee, ['Fee', `${o.fee} gold at End week`])}<Chip size="sm" icon={icon} n={`+${o.xp}`} text="XP" tone="xp" tip={[`${o.skill} XP`, `${o.xp} at End week`]} /></>;
     if (o.status === 'accepted') {
@@ -84,7 +85,7 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
         : <Slot state="ghost" size="sm" icon={icon} label="No match at home" tip={['No match at home', `a ${o.type} relic of ${o.star}★ or better`]} />;
     }
   } else {
-    const icon = SKILL_ICON[o.skill] ?? '•', weeks = buyerWeeks(s, o);
+    const icon = <SkillIcon skill={o.skill} />, weeks = buyerWeeks(s, o);
     want = <>
       <Chip size="md" icon={icon} n={`Lv ${o.level}`} tip={[o.skill, `BASE level ${o.level} or better`]} />
       {o.cond && <span className="ct-tic" {...tip([o.cond.value, o.cond.kind])}>{traitGlyph(o.cond.kind, o.cond.value)}</span>}
@@ -121,7 +122,7 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
 /** The head: the Broker (portrait, 🤝 level), the pay factor, this week's takings as stamps and their gold. */
 function Head({ s }: { s: GameState }) {
   const b = s.base.buildings[OFFICE]!, c = s.contracts, brokers = (b.jobs[0]?.workers ?? []).map(id => unitOf(s, id)).filter((m): m is NonNullable<typeof m> => !!m);
-  const out = s.base.output[OFFICE] ?? 0, pay = payFactor(s), icon = SKILL_ICON.Negotiation ?? '🤝';
+  const out = s.base.output[OFFICE] ?? 0, pay = payFactor(s), icon = <SkillIcon skill="Negotiation" />;
   const taken = (['supply', 'loan', 'relic', 'captive'] as const).filter(k => (c.taken[k] ?? 0) > 0);
   return (
     <span className="ct-head">

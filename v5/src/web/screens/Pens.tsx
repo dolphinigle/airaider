@@ -24,6 +24,7 @@ import { Rest } from './parts';
 import { toResearch, walkTo } from './Housing';
 import type { ScreenProps } from './props';
 import './housing.css';
+import { SkillIcon } from '../SkillIcon';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
 const QUARTERS = 'Captive Quarters';
@@ -36,7 +37,7 @@ function SkillTile({ c, k }: { c: Merc; k: SkillName }) {
   const v = c.skills[k]!, sb = skillBar(c, k), on = c.pitSkill === k;
   return (
     <span className={`pn-sk${on ? ' on' : ''}`} {...tip([k, `Lv ${v.level}`, `cap ${v.star >= 5 ? 'none' : starCap(v.star)}`, sb.need != null ? `XP ${Math.round(sb.xp)} / ${sb.need}` : 'top level', on ? 'in the Pit lesson' : null])}>
-      <span className="pn-sic" aria-hidden="true">{SKILL_ICON[k] ?? '•'}</span>
+      <span className="pn-sic" aria-hidden="true"><SkillIcon skill={k} /></span>
       <StarRow n={v.star} size="xs" tip={false} />
       <b className="pn-slv">{v.level}</b>
     </span>
@@ -58,7 +59,7 @@ function Lesson({ s, cs, send, c }: Cs & { c: Merc }) {
   return (
     <span className="pn-lesson" data-testid="lesson" data-on={k ?? ''}>
       {k
-        ? <Slot state="filled" size="sm" label="Lesson" tip={lines} onClick={open}><span className="pn-lic" aria-hidden="true">{SKILL_ICON[k] ?? '•'}</span></Slot>
+        ? <Slot state="filled" size="sm" label="Lesson" tip={lines} onClick={open}><span className="pn-lic" aria-hidden="true"><SkillIcon skill={k} /></span></Slot>
         : <Slot state={train.length ? 'empty' : 'locked'} size="sm" icon="🎓" label="Lesson" tip={lines} onClick={open} />}
       {k && sb && (
         <span className="pn-lbar">
@@ -72,7 +73,7 @@ function Lesson({ s, cs, send, c }: Cs & { c: Merc }) {
           const p = x.preview as { skill: SkillName; level: number; xp: number; weeks: number | null; why: string };
           return (
             <button key={x.id} type="button" className="pn-pick" {...tip([x.label], { named: true })} onClick={() => { setAt(null); send(x); }}>
-              <span className="pn-sic" aria-hidden="true">{SKILL_ICON[p.skill] ?? '•'}</span>
+              <span className="pn-sic" aria-hidden="true"><SkillIcon skill={p.skill} /></span>
               <span className="pn-pname">{p.skill}</span>
               <StarRow n={c.skills[p.skill]?.star ?? 0} size="xs" tip={false} />
               <b className="pn-slv">{p.level}</b>
@@ -119,7 +120,7 @@ function CaptiveCard({ s, cs, send, c }: Cs & { c: Merc }) {
 function Buyer({ s, o, go }: { s: GameState; o: CaptiveOffer; go?: () => void }) {
   const fill = captiveMatches(s, o), near = captiveNear(s, o), weeks = buyerWeeks(s, o);
   return (
-    <NodeCard size="sm" icon={<span className="pn-ask">{SKILL_ICON[o.skill] ?? '📜'}<b className="pn-slv">{o.level}</b></span>} state={fill.length ? 'ready' : 'short'} onClick={go} testid="captive-buyer"
+    <NodeCard size="sm" icon={<span className="pn-ask"><SkillIcon skill={o.skill} /><b className="pn-slv">{o.level}</b></span>} state={fill.length ? 'ready' : 'short'} onClick={go} testid="captive-buyer"
       tip={[o.client, `${o.skill} ${o.level}${o.cond ? `, ${o.cond.value}` : ''}`, buyerFit(s, o)]}
       title={<span className="pn-want">{o.cond && <span className="pn-ti" {...tip([o.cond.value, o.cond.kind])}>{traitGlyph(o.cond.kind, o.cond.value)}</span>}<Chip size="sm" icon="🪙" n={o.price} tone="gold" /></span>}
       effect={<span className="pn-fit">

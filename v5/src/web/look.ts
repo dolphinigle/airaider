@@ -97,9 +97,11 @@ export const postureFactor = (m: Pick<Merc, 'skills' | 'traits'> | undefined): n
   return (k && POSTURE[(UNIT_ART.postures as Record<string, string>)[k] ?? '']) || 1;
 };
 
-/** D-0556: a combat class's glyph (data/icons.ts) and its picture (public/img/classes, the four class icons on disk). */
+/** A skill's transparent icon (public/img/skills, E-0212; spaces as hyphens); the SkillIcon component falls back to the emoji. */
+export const skillImg = (skill: string): string => `img/skills/${skill.toLowerCase().replace(/ /g, '-')}.png`;
+/** D-0556: a combat class's glyph (data/icons.ts) and its picture (its skill icon, E-0212). */
 export const classIcon = (cls: string): string => BATTLE_GLYPH[cls] ?? '⚔';
-export const CLASS_IMG: Record<string, string> = { Melee: 'img/classes/melee.png', Ranged: 'img/classes/ranged.png', Magic: 'img/classes/black-magic.png', Spirit: 'img/classes/white-magic.png' };
+export const CLASS_IMG: Record<string, string> = Object.fromEntries(['Melee', 'Ranged', 'Magic', 'Spirit'].map(c => [c, skillImg(c)]));
 /** Classes whose attack flies to its target (the GUI draws a bolt from attacker to target); Melee strikes in place. Looks only. */
 export const RANGED_CLASSES = new Set(['Ranged', 'Magic', 'Spirit']);
 /** The bolt's colour: its damage type (a conversion mod included); Spirit's untyped hit its own gold. */

@@ -21,6 +21,7 @@ import { ATTR_DOES, ATTR_ICON, Rest } from './parts';
 import { AttrIcon } from '../AttrIcon';
 import type { ScreenProps } from './props';
 import './unknowns.css';
+import { SkillIcon } from '../SkillIcon';
 
 const FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize' };
 const price = (c?: Choice): string => String(c?.preview?.price ?? '');
@@ -59,8 +60,8 @@ function Abilities({ m }: { m: Merc }) {
   return (
     <span className="un-abils">
       <span className="un-abl" aria-hidden="true">⚔</span>
-      {b ? <Icon shape="battle" glyph={classIcon(b.skill)} tip={[`${b.skill}: ${b.name}`, MOVES[b.move]?.rule ?? '', styleText(m), b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)).join(', ')]} />
-        : <span className="un-weak"><Icon shape="battle" glyph={SKILL_ICON[bestSkill(m)] ?? '•'} tip={[m.plainHit, `no combat skill: a plain hit on ${bestSkill(m)}, half strength`]} /></span>}
+      {b ? <Icon shape="battle" glyph={<SkillIcon skill={b.skill} />} tip={[`${b.skill}: ${b.name}`, MOVES[b.move]?.rule ?? '', styleText(m), b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)).join(', ')]} />
+        : <span className="un-weak"><Icon shape="battle" glyph={<SkillIcon skill={bestSkill(m)} />} tip={[m.plainHit, `no combat skill: a plain hit on ${bestSkill(m)}, half strength`]} /></span>}
     </span>
   );
 }

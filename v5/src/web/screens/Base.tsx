@@ -21,6 +21,7 @@ import { boardOf, dropKey, legalDrops, planDrop, type DropAt } from './jobdrag';
 import type { ScreenProps } from './props';
 import { focusResearch } from '../researchView';
 import './base-grid.css';
+import { SkillIcon } from '../SkillIcon';
 
 /** The doors with no cell of their own (ui-language.md: names in the tips). */
 const DOORS: [string, string, string][] = [
@@ -59,9 +60,9 @@ function DragSlot({ s, at, unit, free = 1, label, away, dnd, open }: { s: GameSt
 }
 
 /** A Job's icon on a building with more than one Job (never its name on the cell; the name is in the tip). */
-const jobIcon = (building: string, k: number): string => {
+const jobIcon = (building: string, k: number): ReactNode => {
   const j = JOBS[building]?.[k];
-  return !j ? '⚒️' : j.skill ? skillGlyph(j.skill) : j.kind === 'patient' ? '🛌' : j.kind === 'trainee' ? '🎓' : '⚒️';
+  return !j ? '⚒️' : j.skill ? <SkillIcon skill={j.skill} /> : j.kind === 'patient' ? '🛌' : j.kind === 'trainee' ? '🎓' : '⚒️';
 };
 
 /** The cell's art: the current step's picture full-bleed, the ground pattern while the file is missing (the plaque names it). */
@@ -253,7 +254,7 @@ function effectChip(name: string): ReactNode {
   const goods = d?.base.goods ?? [];
   if (goods.length) return <Chip size="sm" icon={<>{goods.map(g => <GoodIcon key={g} good={g} />)}</>} text={`makes ${goods.join(', ')}`} tip={t} />;
   const skill = JOBS[name]?.[0]?.skill; // a service building: its Job's skill (what it takes to run it), the role in the tip
-  return <Chip size="sm" icon={skill ? skillGlyph(skill) : RESOURCE_GLYPH.work} tip={t} />;
+  return <Chip size="sm" icon={skill ? <SkillIcon skill={skill} /> : RESOURCE_GLYPH.work} tip={t} />;
 }
 
 /** The Build palette: one NodeCard per building research has unlocked; a listed build choice builds it, a short one is grey. */

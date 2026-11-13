@@ -1,0 +1,380 @@
+[
+ {
+  "icon": "alchemy",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.366,
+  "bboxCentreOffset": [
+   -0.004,
+   0.0
+  ],
+  "magentaPx": 1,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "animal-handling",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.533,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "artistry",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.59,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.006
+  ],
+  "magentaPx": 1,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "athletics",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.38,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 1,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "cooking",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.456,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 3,
+  "magentaShare": 0.0001
+ },
+ {
+  "icon": "crafting",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.469,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 3,
+  "magentaShare": 0.0001
+ },
+ {
+  "icon": "doctor",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.554,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 2,
+  "magentaShare": 0.0001
+ },
+ {
+  "icon": "intimidation",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.461,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 1,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "leadership",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.422,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 1,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "lore",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.588,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "magic",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.24,
+  "bboxCentreOffset": [
+   -0.004,
+   0.0
+  ],
+  "magentaPx": 599,
+  "magentaShare": 0.0382
+ },
+ {
+  "icon": "melee",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.15,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 2,
+  "magentaShare": 0.0002
+ },
+ {
+  "icon": "mining",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.479,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 3,
+  "magentaShare": 0.0001
+ },
+ {
+  "icon": "nature",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.451,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 1,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "negotiation",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.388,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "ranged",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.173,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "roguery",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.417,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 1,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "smithing",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.492,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 5,
+  "magentaShare": 0.0002
+ },
+ {
+  "icon": "spirit",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.41,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 4,
+  "magentaShare": 0.0001
+ },
+ {
+  "icon": "survival",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.43,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 1,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "tailoring",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.549,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 4,
+  "magentaShare": 0.0001
+ }
+]

@@ -19,6 +19,7 @@ import { ModChips, Rest, TypeChips } from './parts';
 import type { ScreenProps } from './props';
 import { Inspector, hoverProps, useInspect, type Inspect } from './Inspector';
 import './board.css';
+import { SkillIcon } from '../SkillIcon';
 
 type Send = ScreenProps['send'];
 const SKULLS: Record<string, number> = { easy: 1, medium: 2, hard: 3 };
@@ -65,7 +66,7 @@ function Path({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
         const lines = [`${SKILL_ICON[n.skill] ?? ''} ${n.skill} check`, ck?.unit ? `${ck.name} at ${ck.level}: ${pct(ck.chance)}` : 'nobody in the squad has it',
           `pass: ${outcome(n.pass)}`, `fail: ${outcome(n.fail)}`, drop];
         const gate = ck?.failsQuest ? ['☠ a failed check ends the quest', ...lines] : lines;
-        return <NodeChip key={i} size="sm" icon={SKILL_ICON[n.skill] ?? '?'} corner={n.drop ? '🎁' : undefined} mark={ck?.failsQuest ? '☠' : undefined} pct={ck ? ck.chance * 100 : undefined} tip={gate} />;
+        return <NodeChip key={i} size="sm" icon={<SkillIcon skill={n.skill} />} corner={n.drop ? '🎁' : undefined} mark={ck?.failsQuest ? '☠' : undefined} pct={ck ? ck.chance * 100 : undefined} tip={gate} />;
       })}
     </span>
   );
@@ -183,7 +184,7 @@ function Tile({ s, m, q, at, acts, goes, send, away, onInfo, ins }: {
         {chips.map(c => <Chip key={c.trait} size="sm" tone={c.good ? 'ok' : 'bad'} icon={c.good ? '▲' : '▼'} tip={[c.trait, c.why]} />)}
         {skills.map(k => {
           const lv = effLevel(m, k);
-          return lv >= 1 ? <Chip key={k} size="sm" tone={goes.has(`${k}:${m.id}`) ? 'ok' : 'plain'} icon={SKILL_ICON[k]} n={Math.floor(lv)}
+          return lv >= 1 ? <Chip key={k} size="sm" tone={goes.has(`${k}:${m.id}`) ? 'ok' : 'plain'} icon={<SkillIcon skill={k} />} n={Math.floor(lv)}
             tip={[`${k} ${num(lv)}`, goes.has(`${k}:${m.id}`) ? 'takes this check' : 'for this quest\'s check']} /> : null;
         })}
       </span>

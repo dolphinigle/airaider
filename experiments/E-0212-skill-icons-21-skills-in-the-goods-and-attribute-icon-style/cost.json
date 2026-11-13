@@ -1,0 +1,80 @@
+[
+  {
+    "at": "2026-11-13T17:40:39.121Z",
+    "sheet": "a",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "batch": "batch_6af73fc1e0008190bb1cbccd12028296",
+    "status": 200,
+    "usage": {
+      "input_tokens": 416,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 416
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 612
+    },
+    "syncPrice": 0.00796,
+    "cost": 0.00398,
+    "minutes": 48.4,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T17:40:43.593Z",
+    "sheet": "b",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "batch": "batch_6af73fc1e0008190bb1cbccd12028296",
+    "status": 200,
+    "usage": {
+      "input_tokens": 394,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 394
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 590
+    },
+    "syncPrice": 0.00785,
+    "cost": 0.00392,
+    "minutes": 48.4,
+    "ok": true
+  },
+  {
+    "at": "2026-11-13T17:40:47.532Z",
+    "sheet": "c",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "batch": "batch_6af73fc1e0008190bb1cbccd12028296",
+    "status": 200,
+    "usage": {
+      "input_tokens": 398,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 398
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 594
+    },
+    "syncPrice": 0.00787,
+    "cost": 0.00394,
+    "minutes": 48.4,
+    "ok": true
+  }
+]

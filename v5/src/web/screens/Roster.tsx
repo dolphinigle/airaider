@@ -15,6 +15,7 @@ import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, 
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
 import './roster.css';
+import { SkillIcon } from '../SkillIcon';
 
 type Send = ScreenProps['send'];
 type Key = 'level' | 'power' | 'morale' | 'star' | 'name';
@@ -49,13 +50,13 @@ function Peek({ m }: { m: Merc }) {
   return (
     <span className="ro-peek" aria-hidden="true">
       <span className="ro-prow">
-        {m.battle.map(b => <Chip key={b.skill} size="sm" icon={classIcon(b.skill)} n={trainedLevel(m, b.skill)} tip={[`${b.skill}: ${b.name}`, `${m.skills[b.skill]?.star ?? 0}★ · ${MOVES[b.move]?.rule ?? ''}`, styleText(m)]} />)}
-        {!m.battle.length && <span className="ro-weak" {...tip([m.plainHit, `no combat skill: a plain hit on ${bestSkill(m)} ${Math.floor(skillLevel(m, bestSkill(m)))}, half strength`])}><span className="ro-wic">{SKILL_ICON[bestSkill(m)] ?? '•'}</span>½</span>}
+        {m.battle.map(b => <Chip key={b.skill} size="sm" icon={<SkillIcon skill={b.skill} />} n={trainedLevel(m, b.skill)} tip={[`${b.skill}: ${b.name}`, `${m.skills[b.skill]?.star ?? 0}★ · ${MOVES[b.move]?.rule ?? ''}`, styleText(m)]} />)}
+        {!m.battle.length && <span className="ro-weak" {...tip([m.plainHit, `no combat skill: a plain hit on ${bestSkill(m)} ${Math.floor(skillLevel(m, bestSkill(m)))}, half strength`])}><span className="ro-wic"><SkillIcon skill={bestSkill(m)} /></span>½</span>}
       </span>
       <span className="ro-prow">
         {bestWork(m).map(k => {
           const sk = k as Parameters<typeof trainedLevel>[1];
-          return <Chip key={k} size="sm" icon={SKILL_ICON[k] ?? '•'} n={trainedLevel(m, sk)} tip={[k, `${m.skills[sk]?.star ?? 0}★`]} />;
+          return <Chip key={k} size="sm" icon={<SkillIcon skill={k} />} n={trainedLevel(m, sk)} tip={[k, `${m.skills[sk]?.star ?? 0}★`]} />;
         })}
       </span>
     </span>

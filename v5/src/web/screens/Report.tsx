@@ -8,7 +8,7 @@
 // level-up under the face and a '⤒ N skill level-ups' headline chip.
 // Everything is read from s.report (the engine wrote it when the week resolved), the week's history lines and engine reads.
 
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { GameState, Merc, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
 import { NEED_OF, P, RESOURCE_GLYPH, hungerStatus, isHalt, levelNote, levelSummary, prestigeBar } from '../../engine/index';
@@ -19,6 +19,7 @@ import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
 import './results.css';
+import { SkillIcon } from '../SkillIcon';
 
 /** The week's quest, as it ended (the engine's run result). */
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'retreated', wipe: 'wiped out', failed: 'failed' };
@@ -28,9 +29,9 @@ const mean = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0
 const positive = (o: Record<string, number>) => Object.entries(o).filter(([, n]) => n > EPS);
 
 /** What a Job that makes no goods did, as an icon chip with the line in its tip (the text UI's report says the same). */
-function effectChip(s: GameState, w: WorkLine): { key: string; icon: string; text?: string; tone?: Tone; tip: string[] } | null {
+function effectChip(s: GameState, w: WorkLine): { key: string; icon: ReactNode; text?: string; tone?: Tone; tip: string[] } | null {
   if (w.note === 'patient') return { key: 'patient', icon: '🛌', tip: ['Patients', 'resting in the Infirmary (healing)'] };
-  if (w.note === 'lesson') return { key: `lesson-${w.skill}`, icon: SKILL_ICON[w.skill ?? ''] ?? '🎓', tip: ['Lesson', `learns ${w.skill}`] }; // D-0405
+  if (w.note === 'lesson') return { key: `lesson-${w.skill}`, icon: w.skill ? <SkillIcon skill={w.skill} /> : '🎓', tip: ['Lesson', `learns ${w.skill}`] }; // D-0405
   if (w.note === 'trainee') return { key: 'trainee', icon: '🎓', tip: ['Trainees', 'training'] };
   if (w.building === 'Training Ground') return { key: 'teach', icon: '🎓', tip: ['Training Ground', 'teaches its students'] };
   const need = NEED_OF[w.building];
@@ -182,7 +183,7 @@ function XpStrip({ s }: { s: GameState }) {
             <b className="wr-xpn">+{x.got}</b>
             <Gauge size="sm" tone="xp" value={x.after} max={max} segments={[{ n: Math.min(from, max) }, { n: Math.max(0, Math.min(x.after, max) - from), tone: 'ok' }]} tip={lines} />
             {lv && <span className="rw-lvl ready" data-testid="xp-leveled" {...tip([`Levelled up: Lv ${lv.from} → ${lv.to}`])}><span aria-hidden="true">⤒</span>Lv {lv.from} → {lv.to}</span>}
-            {ups.filter(u => u.unit === m.id).map(u => <span key={u.skill} data-testid="skill-up"><Chip size="sm" icon={SKILL_ICON[u.skill] ?? '❔'} text={`${u.from} → ${u.to}`} tone="ok" tip={[`${m.name}: ${u.skill}`, `level ${u.from} → ${u.to} this week`]} /></span>)}
+            {ups.filter(u => u.unit === m.id).map(u => <span key={u.skill} data-testid="skill-up"><Chip size="sm" icon={<SkillIcon skill={u.skill} />} text={`${u.from} → ${u.to}`} tone="ok" tip={[`${m.name}: ${u.skill}`, `level ${u.from} → ${u.to} this week`]} /></span>)}
             {n.state && <span className={`rw-lvl ${n.state}`} {...tip([n.line])}><span aria-hidden="true">{n.state === 'ready' ? '⤒' : '🔒'}</span>{n.state === 'ready' ? 'ready' : 'held'}</span>}
             {say.has(m.id) && <span className="rw-say wr-xpsay" data-testid="report-say">{say.get(m.id)}</span>}
           </figure>

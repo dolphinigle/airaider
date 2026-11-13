@@ -14,6 +14,7 @@ import {
 import { tip } from './kit/tip';
 import { Modal } from './kit/frames';
 import { qualityIcon } from './AttrIcon';
+import { SkillIcon } from './SkillIcon';
 import './icons.css';
 
 /** A star as words, for tooltips only: "4½★". */
@@ -60,7 +61,7 @@ export function Icon({ shape, glyph, tip, lean, big }: { shape: IconShape; glyph
 export function SkillStar({ name, star, battle, lean, level }: { name: string; star: number; battle?: boolean; lean?: boolean; level?: number }) {
   return (
     <span className={`sk${lean ? ' lean' : ''}`} {...tipProps([`${name} ${starNum(star)}`, `${battle ? 'Battle skill' : 'Skill'}${lean ? ', from a lean on the ticket' : ''}`, level != null && `Level ${Math.floor(level)}`])}>
-      <Icon shape={battle ? 'battle' : 'skill'} glyph={skillGlyph(name)} lean={lean} /><StarRow n={star} size="xs" tip={false} />{level != null && <b className="sklv">{Math.floor(level)}</b>}
+      <Icon shape={battle ? 'battle' : 'skill'} glyph={<SkillIcon skill={name} />} lean={lean} /><StarRow n={star} size="xs" tip={false} />{level != null && <b className="sklv">{Math.floor(level)}</b>}
     </span>
   );
 }
@@ -198,23 +199,23 @@ export function IconKey({ dark }: { dark?: boolean }) {
           <section><h3>How sure a lean is</h3><div className="kgrid">{STRENGTHS.map(k => it(<StrengthIcon s={k} />, strengthText(k)))}</div></section>
           <section><h3>Stars</h3><div className="kgrid">{[1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5].map(n => it(<StarRow n={n} tip={false} />, starNum(n)))}</div></section>
           <section><h3>Tile shapes</h3><div className="kgrid">
-            {it(<Icon shape="skill" glyph={skillGlyph('Doctor')} />, 'Skill')}
-            {it(<Icon shape="battle" glyph={skillGlyph('Two-handed')} />, 'Battle skill')}
+            {it(<Icon shape="skill" glyph={<SkillIcon skill="Doctor" />} />, 'Skill')}
+            {it(<Icon shape="battle" glyph={<SkillIcon skill="Melee" />} />, 'Battle skill')}
             {it(<Icon shape="trait" glyph={traitGlyph('body', 'Strong')} />, 'Trait')}
             {it(<Icon shape="quality" glyph={qualityGlyph('Element', 'Fire')} />, 'Found quality')}
             {it(<Icon shape="type" glyph="🔧" />, 'Material Type')}
             {it(<Icon shape="base" glyph={BASE_GLYPH} />, 'Base star (becomes Craftsmanship)')}
           </div></section>
           <section><h3>Marks</h3><div className="kgrid">
-            {it(<span className="ln hit" aria-hidden="true"><span className="cm"><HitMark hit /></span><StrengthIcon s="guaranteed" /><Icon shape="skill" glyph={skillGlyph('Doctor')} /><StarRow n={3} size="xs" tip={false} /></span>, 'Lean hit')}
-            {it(<span className="ln miss" aria-hidden="true"><span className="cm"><HitMark hit={false} /></span><StrengthIcon s="probably" /><Icon shape="skill" glyph={skillGlyph('Cooking')} /></span>, 'Lean missed')}
+            {it(<span className="ln hit" aria-hidden="true"><span className="cm"><HitMark hit /></span><StrengthIcon s="guaranteed" /><Icon shape="skill" glyph={<SkillIcon skill="Doctor" />} /><StarRow n={3} size="xs" tip={false} /></span>, 'Lean hit')}
+            {it(<span className="ln miss" aria-hidden="true"><span className="cm"><HitMark hit={false} /></span><StrengthIcon s="probably" /><Icon shape="skill" glyph={<SkillIcon skill="Cooking" />} /></span>, 'Lean missed')}
             {it(<span className="luck" aria-hidden="true">🍀</span>, 'Missed, rolled anyway')}
             {it(<span className="row" aria-hidden="true"><StarRow n={4} size="xs" tip={false} /><span className="upm">▲</span></span>, 'Landed above the lean')}
-            {it(<Icon shape="skill" glyph={skillGlyph('Smithing')} lean />, 'From a lean')}
+            {it(<Icon shape="skill" glyph={<SkillIcon skill="Smithing" />} lean />, 'From a lean')}
             {it(<Icon shape="none" glyph={NO_LEANS_GLYPH} />, 'No leans')}
             {it(<span className="upb" aria-hidden="true">⤴</span>, 'Climbed above its base star')}
           </div></section>
-          {ICON_SETS.map(set => <section key={set.label}><h3>{set.label}</h3><div className="kgrid">{set.names.map(n => it(<Icon shape={set.shape} glyph={qualityIcon(set.label, n, set.glyph(n))} />, n.charAt(0).toUpperCase() + n.slice(1)))}</div></section>)}
+          {ICON_SETS.map(set => <section key={set.label}><h3>{set.label}</h3><div className="kgrid">{set.names.map(n => it(<Icon shape={set.shape} glyph={set.shape === 'skill' || set.shape === 'battle' ? <SkillIcon skill={n} /> : qualityIcon(set.label, n, set.glyph(n))} />, n.charAt(0).toUpperCase() + n.slice(1)))}</div></section>)}
         </div>
       </Modal>
     </>

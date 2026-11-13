@@ -80,6 +80,7 @@
 .mc-abic { display: grid; place-items: center; flex: none; width: var(--i-xl); height: var(--i-xl); border-radius: var(--r-pill); background: var(--card);
   border: 2px solid var(--bad); font-size: var(--i-md); font-family: "Game Emoji", var(--body); }
 .mc-abil.weak .mc-abic { width: var(--i-lg); height: var(--i-lg); font-size: var(--i-sm); border-color: var(--edge); }
+.mc-abic .gi { width: 1.6em; height: 1.6em; vertical-align: 0; }
 .mc-abody { display: grid; gap: 2px; min-width: 0; }
 .mc-aname { font: 600 var(--t-md) var(--body); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .mc-abil.weak .mc-aname { font-size: var(--t-sm); }

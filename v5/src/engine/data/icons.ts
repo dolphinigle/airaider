@@ -12,7 +12,7 @@ export const SKILL_GLYPH: Record<string, string> = {
   Lore: '📜', Smithing: '🔨', Roguery: '🗝️', 'Animal Handling': '🐴', Doctor: '🩺', Alchemy: '⚗️',
   Combat: '🪖', Magic: '🔮',
 };
-/** D-0556: the four combat classes (the GUI also has a picture per class: public/img/classes). */
+/** D-0556: the four combat classes (the GUI draws every skill as a picture: public/img/skills, E-0212). */
 export const BATTLE_GLYPH: Record<string, string> = { Melee: '⚔️', Ranged: '🏹', Magic: '🔮', Spirit: '✨' };
 export const RACE_GLYPH: Record<string, string> = { human: '🧑', wolfkin: '🐺', catfolk: '🐱', elf: '🧝', dragonkin: '🐉', orc: '👹' };
 export const GENDER_GLYPH: Record<string, string> = { man: '♂️', woman: '♀️' };

@@ -202,6 +202,7 @@ Rules:
 - **OpenAI Batch API takes gpt-image-2.5-sunburst generations and JSON edits (input image by file_id) with the same token usage as direct calls, at half price; 22-60 min per one-line batch** (E-0206)
 - **A pairwise within-gender audit by a fresh reader catches the sameness a code check misses: one idea per key across races, recolored outfits, the same hook in new words (254 of 540 rows changed after the code check passed)** (E-0208)
 - **Check color variety on the three-color combination (best-matched mean RGB distance), not single colors: a format-only check let 511 similar scheme pairs through; 177 recolors cleared them** (E-0208)
+- **The E-0198 keyed-icon recipe works unchanged on gpt-image-2.5-sunburst low through the Batch API: three 3x3 sheets in one batch ($0.0039 each, 48 min) gave all 21 skill icons, clean on any ground and readable at 20 px.** Spare cells used for a second, different picture of the hard skills gave a real choice. Check each cut for a neighbour's stray piece, not only for leftover key colour: Negotiation kept the tips of the next cell's owl ears (E-0212)
 ## Doesn't work
 
 - **A Persona that restates personality descriptors duplicates Traits instead of adding a character concept.** E-0056 successfully produced descriptors, but the designer rejected that goal. Persona should add a distinctive pattern, relationship or surprising side grounded in the traits; E-0057 tests that direction. (E-0056, E-0057, D-0343)

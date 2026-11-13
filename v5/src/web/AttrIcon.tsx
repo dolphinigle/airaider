@@ -4,6 +4,7 @@
 
 import { useState, type ReactNode } from 'react';
 import { ATTR_GLYPH } from '../engine/index';
+import { SkillIcon } from './SkillIcon';
 
 export const attrImg = (attr: string): string => `img/attrs/${attr.toLowerCase()}.png`;
 
@@ -13,6 +14,6 @@ export function AttrIcon({ attr }: { attr: string }) {
   return <img className="gi ai" src={src} alt="" draggable={false} onError={() => setBad(src)} />;
 }
 
-/** A quality's or lean's icon by its group: an attribute's image, else the given glyph. */
+/** A quality's or lean's icon by its group: an attribute's or a skill's image, else the given glyph. */
 export const qualityIcon = (group: string, value: string, glyph: string): ReactNode =>
-  group === 'Attribute' && ATTR_GLYPH[value] ? <AttrIcon attr={value} /> : glyph;
+  group === 'Attribute' && ATTR_GLYPH[value] ? <AttrIcon attr={value} /> : group === 'Skill' ? <SkillIcon skill={value} /> : glyph;
