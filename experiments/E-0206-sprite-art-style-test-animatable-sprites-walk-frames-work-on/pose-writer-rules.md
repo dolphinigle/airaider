@@ -26,6 +26,7 @@ The template already says the layout, the style, the scale, the walk, the wind-u
 - **Splash:** the big dynamic pose, the whole body in view, the face turned to the viewer. A long weapon runs along the panel's height or its diagonal. For a kneeling, crouching or sitting splash, set `posture`.
 - **Idle:** the battle stance, with the weapon named and placed. The walk copies this carry, so pick one the merc can walk with.
 - **Attack:** the signature move to the right, written for a box twice as wide as the others. The body stays on the left; the reach, the projectile or the spell runs out to the right at full stretch. One clear line of action reads best: a level sweep, a thrust, a shot, a thrown flask, a stream of fire.
+- **Natural weapons (D-0578):** wolfkin, catkin and dragonkin fight with their own claws, fangs, horns and tail. A human, elf or orc is their normal self in idle and the other poses and transforms part-way in the wind-up and the attack (claws bursting from the hands, a monstrous arm, horns, a tail): the designer, "like abomination in darkest dungeon (but cooler / sexier)", so a cool, sexy change, never grotesque. The splash may show it.
 - **Hurt:** hit from the right, and what tears. This is the only pose with torn clothes, and it is sexy and safe for work.
   - Men: the top bursts open on the chest; a bare-chested man's straps and belts tear instead; more tears on sleeves and pant legs.
   - Women: tears on sleeves, hems, the midriff, thighs and outer layers; the top and the skirt or shorts stay on and whole over the bust and hips.
