@@ -16,6 +16,13 @@
 - **Proposal version 2 is published at the same link** (D-0556 holds it): 18 weapon styles as the dealt choice (5 Melee, 5 Ranged, 4 Black, 4 White; one style = one move with one visible twist), four healing limits (no pure heal; a White mage is never healed; a quarter of HP of help per fighter per fight; foes enrage after 30 s in every fight), all playable in the toy.
 - **Waiting on the designer (version 2):** (1) ability mods cut or keep? (2) one style = one move? (3) the list of 18 styles? (4) the healing shape (the quarter and the 30 s clock)? **Do not build before the designer says go.**
 - **The designer on the style list (2026-11-13, verbatim; record first):** "i think since here its just flavor and not mechanic, you can be more flxieble with the styles. for example, melee should have unarmed, and unorthodox too. check v5 for inspirations. black magic can have fire, forst, lightning, dark, elemental, etc. white magic is like holy, nature, faith, etc"
+- **The designer on version 2 (2026-11-13, verbatim, five messages in order; record first):**
+  - "healing limit on (3) is bad. (4) clock is good, do that. in general it shouldnt be reached unless player is like a healer team or two healers. keep ability mods ofc it makes them exciting. delete  or nerf leech though, leech was WAY too strong."
+  - "animal companion just delete i think"
+  - "or put animal companion in cha yea"
+  - "i think class instead of "melee", "ranged", "black magic", "white magic", maybe just put str, dex, int, and cha combat instead?"
+  - "hmm actually that sounds kinda wrong. lets keep melee, ranged, magic, and bond magic? holy magic? charisma magic? whats the last one should be?"
+  - So: no per-fighter healing cap; the clock is in and should only be reached by healer teams; ability mods stay; Leech is deleted or nerfed; Animal Companion lives under the CHA class; the classes are Melee, Ranged, Magic and a CHA class whose name is open (asked of Claude).
 - **Art style (designer, 2026-11-13, verbatim, while reading the proposal):** "looking at this, i think our chosen artstyle isnt ideal for this game. the splash art is fine. the non splash art probably wants a differnt style." Not acted on. Asked back: which art (fight sprites, tile pictures, icons, building cards) and what direction; offered a small style test.
 - **After the go:** one Opus builder for rules and text UI (economy check level), then the stage (UI only), then the designer plays.
 
