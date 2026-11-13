@@ -409,7 +409,7 @@
     "expression": "a cocky, boyish grin",
     "clothing_family": "non-revealing, body-hugging",
     "clothing_subtype": "athlete's tunic",
-    "clothing": "a fitted high-necked sleeveless navy athlete's tunic with orange trim, hugging her curves down to mid-thigh, a white laurel-embroidered sash across her chest, snug orange leggings, laced navy sandal boots",
+    "clothing": "a fitted high-necked sleeveless navy athlete's tunic of thick opaque wool, fully covering the bust, orange trim, down to mid-thigh, a white laurel-embroidered sash across her chest, snug orange leggings, laced navy sandal boots",
     "colors": [
       [
         "orange",
@@ -429,7 +429,7 @@
     "work": "survival",
     "transform": "",
     "height_cm": 172,
-    "change": "audit: new twist: hunts boar on foot"
+    "change": "audit: new twist: hunts boar on foot; E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)"
   },
   {
     "key": "firearm",
@@ -1181,11 +1181,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "a tool belt and a hand drill",
+    "gear": "a tool belt and a wooden brace drill",
     "work": "crafting",
     "transform": "",
     "height_cm": 173,
-    "change": "critic: tank top is modern -> laced linen bodice; audit: outfit now a pocketed tinker's vest over a bandeau"
+    "change": "critic: tank top is modern -> laced linen bodice; audit: outfit now a pocketed tinker's vest over a bandeau; E-0213 image check: gear rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)"
   },
   {
     "key": "tailoring",
@@ -1381,7 +1381,7 @@
     "expression": "a looming, heavy-lidded stare",
     "clothing_family": "skintight",
     "clothing_subtype": "studded catsuit",
-    "clothing": "a skin-tight hot-pink leather catsuit studded with steel, laced up the front to the collarbone, a spiked steel shoulder plate on one shoulder, a violet studded belt slung low on her hips, heavy iron-capped violet boots",
+    "clothing": "a hot-pink leather catsuit studded with steel, laced up the front to the collarbone, a short studded hot-pink leather skirt over its hips, a spiked steel shoulder plate on one shoulder, a violet studded belt slung low on her hips, heavy iron-capped violet boots",
     "colors": [
       [
         "hot pink leather",
@@ -1401,7 +1401,7 @@
     "work": "intimidation",
     "transform": "",
     "height_cm": 186,
-    "change": "family relabeled delinquent -> gentle giant (scary on the job, sweets for the kids), since four races had a delinquent on Intimidation (rule 7); look kept; critic: subtype \"latex suit\" is modern; family, body and face disagreed -> thick build, looming stare; colors: crimson leather -> hot pink leather"
+    "change": "family relabeled delinquent -> gentle giant (scary on the job, sweets for the kids), since four races had a delinquent on Intimidation (rule 7); look kept; critic: subtype \"latex suit\" is modern; family, body and face disagreed -> thick build, looming stare; colors: crimson leather -> hot pink leather; E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)"
   },
   {
     "key": "lore",
@@ -1505,11 +1505,11 @@
       ]
     ],
     "furry": "none",
-    "gear": "a pair of stilettos and a fat stolen purse",
+    "gear": "a pair of stiletto daggers and a fat stolen purse",
     "work": "roguery",
     "transform": "",
     "height_cm": 179,
-    "change": "persona changed (four races' Roguery rows were the same steal-it-and-give-it-back trickster) and colors and mask changed so it no longer echoes the human cat burglar (rule 7)"
+    "change": "persona changed (four races' Roguery rows were the same steal-it-and-give-it-back trickster) and colors and mask changed so it no longer echoes the human cat burglar (rule 7); E-0213 image check: gear rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)"
   },
   {
     "key": "animal-handling",
@@ -1525,7 +1525,7 @@
     "expression": "a big open laugh",
     "clothing_family": "skimpy",
     "clothing_subtype": "open vest, bandeau and chaps",
-    "clothing": "a cropped sleeveless rawhide vest open over a turquoise bandeau, a bare soft midriff, fringed suede chaps over short hide breeches, a wide-brimmed felt hat, spurred boots",
+    "clothing": "a cropped sleeveless rawhide vest open over a turquoise bandeau, a bare soft midriff, fringed suede chaps over knee-length hide breeches, a wide-brimmed felt hat, spurred boots",
     "colors": [
       [
         "saddle tan",
@@ -1545,7 +1545,7 @@
     "work": "animal-handling",
     "transform": "",
     "height_cm": 171,
-    "change": "gingham shirt and denim swapped for buckskin and chaps: four races' Animal Handling rows wore the same gingham-and-denim farm look (rule 7); critic: chaps, bandana and lasso were a Wild West cowgirl with colors still named gingham and denim -> highland drover (not steppe: the table's Bow is a steppe rider); audit: new twist and outfit: fair-day bull rider in chaps"
+    "change": "gingham shirt and denim swapped for buckskin and chaps: four races' Animal Handling rows wore the same gingham-and-denim farm look (rule 7); critic: chaps, bandana and lasso were a Wild West cowgirl with colors still named gingham and denim -> highland drover (not steppe: the table's Bow is a steppe rider); audit: new twist and outfit: fair-day bull rider in chaps; E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)"
   },
   {
     "key": "doctor",

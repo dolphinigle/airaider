@@ -445,7 +445,7 @@
     "expression": "a cocky, fanged grin round a pipe",
     "clothing_family": "military",
     "clothing_subtype": "grenadier coat open over the chest",
-    "clothing": "a blue grenadier's coat with red facings hanging open over his huge furry chest, a tall mitre cap between his ears, a bandolier of grenadoes, tight white breeches with a subtle bulge at the crotch, black gaiters",
+    "clothing": "a blue grenadier's coat with red facings hanging open over his huge furry chest, its long skirts hanging down at his sides, a tall mitre cap between his ears, a bandolier of grenadoes, white breeches loose at the hips and full at the front, black gaiters",
     "colors": [
       [
         "grenadier blue",
@@ -465,7 +465,7 @@
     "work": "alchemy",
     "transform": "",
     "height_cm": 191,
-    "change": "new row for the Firearm style; E-0213: the grenado on a bandolier, not fixed in one paw (the pose writer places it per box)"
+    "change": "new row for the Firearm style; E-0213: the grenado on a bandolier, not fixed in one paw (the pose writer places it per box); E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)"
   },
   {
     "key": "unorthodox-ranged",
@@ -1525,7 +1525,7 @@
     "expression": "a warm, gentle smile",
     "clothing_family": "skintight",
     "clothing_subtype": "riding leathers with chaps",
-    "clothing": "skintight black suede riding leathers: a sleeveless laced suede vest painted on over his big chest and trim waist, his furry arms bare, tight black suede riding pants with a subtle bulge at the crotch, chestnut leather chaps with turquoise conchos, tall riding boots",
+    "clothing": "black suede riding leathers: a sleeveless laced suede vest fitted over his big chest and trim waist, his furry arms bare, black suede riding pants loose at the hips, chestnut leather chaps with turquoise conchos, a long chestnut leather apron-flap hanging between the chaps to mid-thigh, full at the front, tall riding boots",
     "colors": [
       [
         "black suede",
@@ -1545,7 +1545,7 @@
     "work": "animal-handling",
     "transform": "",
     "height_cm": 182,
-    "change": "adults: blushing and bashful cues dropped; colors: black suede -> black suede"
+    "change": "adults: blushing and bashful cues dropped; colors: black suede -> black suede; E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)"
   },
   {
     "key": "doctor",

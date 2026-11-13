@@ -85,7 +85,7 @@
     "expression": "a haughty smirk, looking down her nose through half-lidded eyes",
     "clothing_family": "armored",
     "clothing_subtype": "white-and-rose-gold paladin plate",
-    "clothing": "fitted white-and-rose-gold armor: a white breastplate with rose-gold filigree shaped close to her body, a sky-blue silk skirt split high on both sides over white thigh-high stockings, rose-gold-trimmed white gauntlets, white armored heeled boots, a short sky-blue half-cape",
+    "clothing": "fitted white-and-rose-gold armor: a white breastplate with rose-gold filigree shaped close to her body, a sky-blue silk skirt split on both sides over fitted white shorts, white thigh-high stockings, rose-gold-trimmed white gauntlets, white armored heeled boots, a short sky-blue half-cape",
     "colors": [
       [
         "pearl white",
@@ -105,7 +105,7 @@
     "work": "animal-handling",
     "transform": "",
     "height_cm": 179,
-    "change": "critic: colors near-duplicated Holy -> rose gold"
+    "change": "critic: colors near-duplicated Holy -> rose gold; E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)"
   },
   {
     "key": "weapon-and-shield",
@@ -553,7 +553,7 @@
     "expression": "a cool, aloof half-lidded stare, lips pressed",
     "clothing_family": "revealing",
     "clothing_subtype": "off-shoulder gown with detached sleeves",
-    "clothing": "an elegant fitted midnight-blue gown with a high slit and bare shoulders, silver filigree, long detached sleeves, thigh-high silver-trimmed boots",
+    "clothing": "an elegant fitted midnight-blue gown with a slit to mid-thigh over fitted midnight-blue shorts, bare shoulders, silver filigree, long detached sleeves, thigh-high silver-trimmed boots",
     "colors": [
       [
         "midnight blue",
@@ -573,7 +573,7 @@
     "work": "doctor",
     "transform": "",
     "height_cm": 174,
-    "change": "critic: drowsy open-mouthed face read sleepy, and \"ice queen\" and blush-when-thanked repeated other rows"
+    "change": "critic: drowsy open-mouthed face read sleepy, and \"ice queen\" and blush-when-thanked repeated other rows; E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)"
   },
   {
     "key": "lightning-magic",
@@ -589,7 +589,7 @@
     "expression": "a flat, bored stare, sparks in her eyes",
     "clothing_family": "skintight",
     "clothing_subtype": "open robe over keyhole bodysuit",
-    "clothing": "a fitted violet robe with a high collar, open at the front over a black bodysuit with a keyhole at the chest and slit to the hips on both sides, black elbow gloves, black thigh-high boots with yellow zigzag trim",
+    "clothing": "a fitted violet robe with a high collar, open at the front over a black bodysuit with a keyhole at the chest and short legs to mid-thigh, black elbow gloves, black thigh-high boots with yellow zigzag trim",
     "colors": [
       [
         "electric violet",
@@ -609,7 +609,7 @@
     "work": "intimidation",
     "transform": "",
     "height_cm": 174,
-    "change": "critic: out-of-ten grading repeated the human Dual-wield row"
+    "change": "critic: out-of-ten grading repeated the human Dual-wield row; E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)"
   },
   {
     "key": "dark-magic",
@@ -661,7 +661,7 @@
     "expression": "a languid, teasing smile",
     "clothing_family": "revealing",
     "clothing_subtype": "seasons gown",
-    "clothing": "a bare-shouldered gown fading from spring green at the bust through autumn amber to winter white at the hem, a sweetheart neckline, the skirt slit to the hip, a circlet of blossoms, leaves and frost",
+    "clothing": "a bare-shouldered gown fading from spring green at the bust through autumn amber to winter white at the hem, a sweetheart neckline fully covering the bust, the skirt slit to mid-thigh over fitted green shorts, a circlet of blossoms, leaves and frost",
     "colors": [
       [
         "spring green",
@@ -681,7 +681,7 @@
     "work": "nature",
     "transform": "",
     "height_cm": 172,
-    "change": "new row for Elemental"
+    "change": "new row for Elemental; E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)"
   },
   {
     "key": "blood-magic",
