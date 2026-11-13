@@ -174,6 +174,7 @@ Rules:
 - **Plain tone words plus three-to-eight-word samples fix the merc voice length and empty examples.** D-0548's prompts cut lines from about 9 words to 6 on Haiku and Sonnet, filled speechExamples on 20 of 20 recruits (old 1 and 0: the one-utterance check dropped the pair) and got mercs answering each other in 16 of 18 multi-speaker calls; dropping race and old trade from the report's who removed the trade joke. The designer's fine/cheesy read is pending (E-0195)
 - **One gpt-image-2 low call at 1024x1024 draws a clean 3x3 sheet of nine top-down tile images for about $0.008, no text, grid kept** (E-0196)
 - **The 3x3 sheet recipe (bold icons on flat colours, or one station per top-view panel) carries over from the Farm to the Kitchen: two calls, about $0.016, all 18 images readable** (E-0197)
+- **The bench is 3.9x faster on the full 8 x 120 (21:42 to 5:33 at --jobs 3) and --quick (1-2 x 60 + 1 x 120) runs in 1:46 with a cached --baseline in 0.75 s; dumps and reports identical to the old serial bench** (E-0199)
 ## Doesn't work
 
 - **A Persona that restates personality descriptors duplicates Traits instead of adding a character concept.** E-0056 successfully produced descriptors, but the designer rejected that goal. Persona should add a distinctive pattern, relationship or surprising side grounded in the traits; E-0057 tests that direction. (E-0056, E-0057, D-0343)

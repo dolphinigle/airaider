@@ -31,7 +31,7 @@ function cached(root: string, sha: string, tree: string, args: string[], jobs: n
   const work = `${dir}.work-${process.pid}`;
   mkdirSync(work, { recursive: true });
   try {
-    execSync(`git archive ${sha} v5 | tar -x -C ${JSON.stringify(work)}`, { cwd: V5 });
+    execSync(`git archive ${sha} v5 | tar -x -C ${JSON.stringify(work)}`, { cwd: resolve(V5, "..") }); // the pathspec is from the repo root
     symlinkSync(realpathSync(join(V5, 'node_modules')), join(work, 'v5/node_modules'));
     const j = readFileSync(join(work, 'v5/src/cli/main.ts'), 'utf8').includes('flags.jobs') ? ['--jobs', String(jobs)] : [];
     console.error(`baseline: cache miss, running ${sha.slice(0, 8)}'s bench ${[...args, ...j].join(' ')} (once)`);
