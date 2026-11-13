@@ -33,6 +33,7 @@ describe('D-0549: the tile plan', () => {
   });
   it('caps the work at the tiles: Base WP = min(the workers\' work, the tiles)', () => {
     const s = game(), b = s.base.buildings['Work Yard']!;
+    b.tiles = ['wood', 'wood', 'wood'];
     const p = planTiles(s, b, { goods: b.tiles, workers: W(4.2), eff: 1.3 });
     expect(p.used).toBeCloseTo(3); expect(p.unused).toBeCloseTo(1.2);
     expect(p.made.wood).toBeCloseTo((3 * 1.3) / unitWork('wood')); // yield = share x the good's units a WP x Effectiveness
@@ -85,20 +86,21 @@ describe('D-0549: the tile plan', () => {
   });
   it('shows the projected plan in both UIs (tileView): captions, statuses and the next tile\'s price', () => {
     const s = game(), v = tileView(s, 'Work Yard')!;
-    expect(v.cells).toHaveLength(3);
-    expect(v.price).toBe(P.base.tile.gold);
+    expect(v.cells).toHaveLength(P.base.tile.start); // D-0555: 2 when built
+    expect(v.price).toBe(P.base.tile.gold[0]); // the Work Yard builds at tier 1 (D-0554: the price row by Build tier)
     expect(v.next).toBe('wood');
     expect(v.cells.every(c => typeof c.status === 'string' && c.tip.length === 2)).toBe(true);
   });
 });
 
 describe('D-0549: prices, paint and buyTile', () => {
-  it('a tile costs 20 g x 1.25 a tile bought (compounding); a worker slot copy x1.5 a copy', () => {
+  it('a tile costs its Build tier\'s gold x growth a tile bought (compounding, D-0554); a worker slot copy x slotCopyGrowth a copy', () => {
     const s = game(), b = s.base.buildings['Work Yard']!;
     const prices: number[] = [];
     for (let k = 0; k < 4; k++) { prices.push(tilePrice(b)); expect(failed(run(s, { t: 'buyTile', building: 'Work Yard' }))).toBe(false); }
-    expect(prices).toEqual([0, 1, 2, 3].map(k => Math.round(P.base.tile.gold * Math.pow(P.base.tile.growth, k))));
+    expect(prices).toEqual([0, 1, 2, 3].map(k => Math.round(P.base.tile.gold[0]! * Math.pow(P.base.tile.growth, k))));
     expect(tileTotals(s)).toEqual({ tiles: 4, gold: prices.reduce((a, x) => a + x, 0) });
+    expect(tilePrice(makeBuilding('Kitchen', 30))).toBe(P.base.tile.gold[1]); // D-0554: a tier-2 building's tiles start on the tier-2 price
     expect(s.gold).toBe(1000 - prices.reduce((a, x) => a + x, 0));
     const slot = treeOf('Work Yard').find(n => n.kind === 'slot')!;
     const c0 = nodeCost('Work Yard', slot, 0), c1 = nodeCost('Work Yard', slot, 1), c2 = nodeCost('Work Yard', slot, 2);
@@ -119,9 +121,9 @@ describe('D-0549: prices, paint and buyTile', () => {
     const s = game();
     s.screen = { name: 'building', id: 'Work Yard' };
     expect(choices(s).some(c => c.id === 'tb')).toBe(true);
-    const r = step(s, { t: 'paint', building: 'Work Yard', tile: 2, good: null });
+    const r = step(s, { t: 'paint', building: 'Work Yard', tile: 1, good: null });
     expect(r.events.some(e => e.t === 'error')).toBe(false);
-    expect(r.state.base.buildings['Work Yard']!.tiles).toEqual(['wood', 'wood', null]);
+    expect(r.state.base.buildings['Work Yard']!.tiles).toEqual(['wood', null]);
     expect(r.state.gold).toBe(s.gold);
     s.gold = 0;
     expect(choices(s).some(c => c.id === 'tb')).toBe(false);

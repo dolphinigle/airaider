@@ -9,7 +9,7 @@ import { BUILDINGS, GOODS } from '../data';
 import type { BuildingState, GameState, TilePlan, TileRow } from '../types';
 import { haltsGood } from '../calendar';
 import { activeNodes } from './rules';
-import { isProduction, treeOf, unitWork } from './tree';
+import { buildTier, isProduction, treeOf, unitWork } from './tree';
 
 const EPS = 1e-9;
 
@@ -29,9 +29,10 @@ export function startTiles(name: string): (string | null)[] {
   return Array.from({ length: P.base.tile.start }, (_, i) => goods[i % goods.length] ?? null);
 }
 
-/** D-0549: the next tile's gold: P.base.tile.gold × growth^(tiles bought so far), gold only (placeholders for the balancer). */
-export const tilePrice = (b: BuildingState): number =>
-  Math.round(P.base.tile.gold * Math.pow(P.base.tile.growth, Math.max(0, b.tiles.length - P.base.tile.start)));
+/** D-0549, D-0554: the gold of a building's bought tile `k` (0-based): P.base.tile.gold by the building's Build tier × growth^k, gold only. */
+const tileCost = (name: string, k: number): number => Math.round(P.base.tile.gold[buildTier(name) - 1]! * Math.pow(P.base.tile.growth, k));
+/** D-0549, D-0554: the next tile's gold (tileCost of the tiles bought so far). */
+export const tilePrice = (b: BuildingState): number => tileCost(b.name, Math.max(0, b.tiles.length - P.base.tile.start));
 /** The good a bought tile copies: the last painted tile's (else the building's first starting good). */
 export const lastGood = (b: BuildingState): string | null =>
   [...b.tiles].reverse().find((g): g is string => !!g) ?? BUILDINGS[b.name]?.base.goods[0] ?? null;
@@ -39,7 +40,7 @@ export const lastGood = (b: BuildingState): string | null =>
 export function tileTotals(s: GameState): { tiles: number; gold: number } {
   let tiles = 0, gold = 0;
   for (const b of Object.values(s.base.buildings)) for (let n = P.base.tile.start; n < b.tiles.length; n++) {
-    tiles++; gold += Math.round(P.base.tile.gold * Math.pow(P.base.tile.growth, n - P.base.tile.start));
+    tiles++; gold += tileCost(b.name, n - P.base.tile.start);
   }
   return { tiles, gold };
 }

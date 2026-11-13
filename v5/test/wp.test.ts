@@ -43,6 +43,7 @@ describe('buildingWp: one function, base x effectiveness (D-0492, D-0499)', () =
     const m = worker(s, 'Nature', 5);
     run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });
     run(s, { t: 'buy', building: 'Farm', node: 't2' });
+    s.base.buildings.Farm!.tiles = ['vegetables', 'vegetables', 'vegetables']; // enough tiles for the work (D-0555 builds with two)
     const w = buildingWp(s, 'Farm');
     expect(w.wp).toBeCloseTo(w.base * w.eff);
     expect(w.base).toBeCloseTo(workW(5));
