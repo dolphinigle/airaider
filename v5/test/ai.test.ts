@@ -14,8 +14,9 @@ import type { AiPrompt, Transport } from '../src/ai/types';
 import { sampleKey, sampleRequests } from '../src/cli/ai';
 import { autoPick } from '../src/cli/policy';
 import { abilitiesRequest, checkReply, plainRequest } from '../src/engine/text';
-import { MOVES } from '../src/engine/data';
-import { newMerc } from '../src/engine/roster';
+import { ELEMENT_STYLE, MOVES, typeLabel } from '../src/engine/data';
+import { newMerc, rollBattleSkill } from '../src/engine/roster';
+import { seedRng } from '../src/engine/rng';
 
 type Sc = { type?: string; enum?: string[]; items?: Sc; maxItems?: number; properties?: Record<string, Sc> };
 const NAMES = ['Brann', 'Corla', 'Dessa', 'Edrin', 'Fask', 'Gorm', 'Hilde', 'Ivo', 'Jessa', 'Korrin', 'Lusk', 'Mareth', 'Nyla', 'Osk', 'Pell'];
@@ -192,6 +193,25 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     expect(b3.weapon).toBe('notched war axe');
   });
 
+  it('D-0562: a Magic merc\'s call offers its two dealt elements; a style named for an element sets it, another style takes the AI\'s element, AI off the first', () => {
+    const s = newGame({ seed: 8 });
+    const m = newMerc(s, { battle: 1 });
+    m.battle = [rollBattleSkill(seedRng(3), 'Magic', 2)];
+    s.roster.met.push(m); s.ai.requests = [];
+    const b = m.battle[0]!, [e0, e1] = b.deal!.elements!;
+    expect(b.type).toBe(e0);
+    abilitiesRequest(s, m, b);
+    const r = aiRequests(s)[0]!;
+    if (r.kind !== 'abilities') throw new Error('no fight request');
+    expect(r.elements).toEqual([typeLabel(e0), typeLabel(e1)]);
+    expect(Object.keys((promptFor(r).schema as Sc).properties!).slice(0, 2)).toEqual(['style', 'element']);
+    const out = (style: string, element: string) => ({ style, element, weapon: 'rune-cut staff', move: r.deal[0]!.name, ...(r.take ? { mods: [...r.offer.filter(o => !o.startsWith('to '))].slice(0, r.take) } : {}), name: 'Cold Hand' });
+    const land = (o: Record<string, unknown>) => step(s, { t: 'aiText', id: r.id, out: o }).state.roster.met.find(x => x.id === m.id)!.battle[0]!;
+    const own1 = ELEMENT_STYLE[e1 as keyof typeof ELEMENT_STYLE]!, other = b.deal!.styles[2]!;
+    expect(land(out(own1, typeLabel(e0))).type).toBe(e1);    // the style named for an element wins
+    expect(land(out(other, typeLabel(e1))).type).toBe(e1);   // another style: the AI's element
+    expect(land(out(other, 'Lightning-ish')).type).toBe(e0); // a refused element: the engine's pick stands
+  });
   it('D-0561 item 8: a merc with no combat skill gets one call: a name for its plain hit, from its best skill', () => {
     const s = newGame({ seed: 5 });
     const m = newMerc(s, { battle: 0 });

@@ -34,8 +34,8 @@ export interface BattleSkillState {
   name: string;            // the move's shown name (plain generic; the AI renames it)
   style: string;           // content.ts FIGHT_STYLES value (flavour)
   weapon: string;          // the exact weapon or school, the AI's few words ('' until it lands)
-  type?: DamageType;       // D-0561 item 5: a Magic merc's rolled damage type (Chaos is shown as Dark)
-  deal?: { moves: string[]; offer: AbilityMod[]; take: number; styles: string[] }; // the dealt moves, mod offer and count, styles (the AI picks)
+  type?: DamageType;       // D-0562: a Magic merc's element, the fight call's pick of the two dealt (the first until it lands; Chaos is shown as Dark)
+  deal?: { moves: string[]; offer: AbilityMod[]; take: number; styles: string[]; elements?: DamageType[] }; // the dealt moves, mod offer and count, styles, a Magic merc's two elements (the AI picks)
 }
 
 /** A merc; a thrall is the same shape with thrall: true (D-0299: a merc that can't quest; D-0428 renamed the shipped captive). */

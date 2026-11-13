@@ -139,7 +139,7 @@ export type AbilityModName = (typeof ABILITY_MODS)[number];
 
 /** D-0561 item 5: a damage type as the player reads it (Chaos is shown as Dark everywhere; the label only). */
 export const typeLabel = (t: DamageType | null | undefined): string => (!t ? 'no type' : t === 'Chaos' ? 'Dark' : t);
-/** D-0561 item 5: a Magic merc's damage type, rolled evenly when it is made and kept for life. */
+/** The four Magic elements (D-0562: two are dealt to a Magic merc, the AI picks one, kept for life). */
 export const MAGIC_TYPES = ['Fire', 'Frost', 'Lightning', 'Chaos'] as const satisfies readonly DamageType[];
 
 /**
@@ -172,7 +172,7 @@ export const MOVES: Record<string, { cls: BattleSkill | null; name: string; rule
 export const CLASS_RULE: Record<BattleSkill, string> = {
   Melee: 'hits the front foe; tough: takes less damage (20% less)',
   Ranged: 'fast shots at the front foe; never dodged, never touches',
-  Magic: 'slow blasts that hit every foe, with its element',
+  Magic: 'slow blasts that hit every foe',
   Spirit: 'a weaker hit on the front foe that also helps the squad; never healed itself',
 };
 /** The moves a class is dealt from (D-0556 version 4: its own pool). */
@@ -185,13 +185,12 @@ export const FIGHT_STYLES: Record<BattleSkill, readonly string[]> = {
   Magic: ['Fire', 'Frost', 'Lightning', 'Dark', 'Elemental', 'Blood', 'Ancient blood', 'Unorthodox'],
   Spirit: ['Fae', 'Holy', 'Nature', 'Faith', 'Animal companion', 'Unorthodox'],
 };
-/** D-0561 item 5: a Magic merc's style deal is its type's own style plus two that fit it. */
-export const MAGIC_STYLES: Record<(typeof MAGIC_TYPES)[number], { own: string; fit: string[] }> = {
-  Fire: { own: 'Fire', fit: ['Elemental', 'Blood', 'Ancient blood', 'Unorthodox'] },
-  Frost: { own: 'Frost', fit: ['Elemental', 'Ancient blood', 'Unorthodox'] },
-  Lightning: { own: 'Lightning', fit: ['Elemental', 'Ancient blood', 'Unorthodox'] },
-  Chaos: { own: 'Dark', fit: ['Blood', 'Ancient blood', 'Unorthodox'] },
-};
+/**
+ * D-0562 (replacing D-0561 item 5's roll): a Magic merc is dealt two elements; its style deal is those two elements' own styles
+ * plus one of the other Magic styles. The fight call picks the style and the element: a style named for an element sets it.
+ */
+export const ELEMENT_STYLE: Record<(typeof MAGIC_TYPES)[number], string> = { Fire: 'Fire', Frost: 'Frost', Lightning: 'Lightning', Chaos: 'Dark' };
+export const MAGIC_OTHER_STYLES = ['Elemental', 'Blood', 'Ancient blood', 'Unorthodox'] as const;
 
 // ------------------------------------------------------------ relics (mercs.md Relics, D-0299)
 

@@ -9,7 +9,7 @@ import {
 import { fightMerc } from '../src/engine/fight';
 import { consumeNeeds, makeBuilding, runHomeWork } from '../src/engine/base';
 import {
-  BACKGROUND_STYLES, BATTLE_SKILLS, COMMON_SKILLS, FIGHT_STYLES, MAGIC_STYLES, MOVES, classMoves, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_ATTR, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
+  BACKGROUND_STYLES, BATTLE_SKILLS, COMMON_SKILLS, ELEMENT_STYLE, FIGHT_STYLES, MAGIC_OTHER_STYLES, MOVES, classMoves, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_ATTR, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
 } from '../src/engine/data';
 import type { Command, GameEvent, GameState, Merc, Relic, Run } from '../src/engine/types';
 
@@ -175,7 +175,7 @@ describe('mercs.md checklist: rolling a merc', () => {
       expect(f.battle[0]!.skill).not.toBe('Spirit');
     }
   });
-  it('D-0561 items 2, 5: Magic and Spirit at 2★ or more; a Magic merc rolls its type for life and its styles fit it; a background\'s old skill is in the style deal', () => {
+  it('D-0561 item 2, D-0562: Magic and Spirit at 2★ or more; a Magic merc is dealt two elements, its styles their own and one other, the first standing; a background\'s old skill is in the style deal', () => {
     for (const m of ms) for (const b of m.battle) {
       expect(FIGHT_STYLES[b.skill]).toContain(b.style);
       expect(b.deal!.styles).toContain(b.style);
@@ -183,11 +183,15 @@ describe('mercs.md checklist: rolling a merc', () => {
       expect(new Set(b.deal!.styles).size).toBe(b.deal!.styles.length);
       if (b.skill === 'Magic' || b.skill === 'Spirit') expect(m.skills[b.skill]!.star).toBeGreaterThanOrEqual(2);
       if (b.skill === 'Magic') {
-        expect(['Fire', 'Frost', 'Lightning', 'Chaos']).toContain(b.type);
-        const own = MAGIC_STYLES[b.type as keyof typeof MAGIC_STYLES]!;
-        expect(b.deal!.styles[0]).toBe(own.own);
-        for (const st of b.deal!.styles.slice(1)) expect(own.fit).toContain(st);
-      } else expect(b.type).toBeUndefined();
+        const els = b.deal!.elements!;
+        expect(els).toHaveLength(2);
+        expect(new Set(els).size).toBe(2);
+        for (const e of els) expect(['Fire', 'Frost', 'Lightning', 'Chaos']).toContain(e);
+        expect(b.type).toBe(els[0]); // AI off: the first element dealt
+        expect(b.deal!.styles.slice(0, 2)).toEqual(els.map(e => ELEMENT_STYLE[e as keyof typeof ELEMENT_STYLE]));
+        expect(MAGIC_OTHER_STYLES as readonly string[]).toContain(b.deal!.styles[2]);
+        expect(b.style).toBe(ELEMENT_STYLE[els[0] as keyof typeof ELEMENT_STYLE]);
+      } else { expect(b.type).toBeUndefined(); expect(b.deal!.elements).toBeUndefined(); }
       const bg = m.traits.find(t => t.kind === 'background')!.name, hint = (BACKGROUND_STYLES[bg] ?? []).filter(x => FIGHT_STYLES[b.skill].includes(x));
       for (const h of hint) expect(b.deal!.styles).toContain(h);
     }

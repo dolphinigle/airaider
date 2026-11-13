@@ -15,7 +15,7 @@ import { P } from '../params';
 import { ensureDialogue, shortUtterance, stockComment } from '../quest/dialogue';
 import { seedRng } from '../rng';
 import {
-  ALL_SKILLS, BODY_AXES, BUILDINGS, CLASS_RULE, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, typeLabel,
+  ALL_SKILLS, BODY_AXES, BUILDINGS, CLASS_RULE, ELEMENT_STYLE, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, typeLabel,
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
@@ -175,10 +175,10 @@ export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState): vo
   if (!b.deal) return;
   put(s, {
     id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week: s.week, skill: b.skill, name: m.name, who: abilitiesWho(m),
-    rule: ruleWords(CLASS_RULE[b.skill]), element: b.type ? typeLabel(b.type).toLowerCase() : '',
+    rule: ruleWords(CLASS_RULE[b.skill]), elements: (b.deal.elements ?? []).map(typeLabel),
     deal: b.deal.moves.map(id => ({ name: MOVES[id]?.name ?? id, text: ruleWords(MOVES[id]?.rule ?? '') })),
     offer: b.deal.offer.map(modLabel), take: b.deal.take, styles: b.deal.styles,
-    fallback: { style: b.style, weapon: b.weapon, move: MOVES[b.move]?.name ?? b.move, mods: b.mods.map(modLabel), name: b.name },
+    fallback: { style: b.style, ...(b.type && b.deal.elements ? { element: typeLabel(b.type) } : {}), weapon: b.weapon, move: MOVES[b.move]?.name ?? b.move, mods: b.mods.map(modLabel), name: b.name },
   });
 }
 
@@ -187,7 +187,7 @@ export function plainRequest(s: GameState, m: Merc): void {
   if (m.battle.length) return;
   put(s, {
     id: `abilities:${m.id}:plain`, kind: 'abilities', ref: m.id, week: s.week, skill: bestSkill(m), plain: true, name: m.name, who: abilitiesWho(m),
-    rule: '', element: '', deal: [], offer: [], take: 0, styles: [], fallback: { name: m.plainHit },
+    rule: '', elements: [], deal: [], offer: [], take: 0, styles: [], fallback: { name: m.plainHit },
   });
 }
 
@@ -367,6 +367,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
     case 'abilities': {
       if (!req.plain) {
         f('style', pickOne(out.style, req.styles));
+        if (req.elements.length) f('element', pickOne(out.element, req.elements)); // D-0562
         f('weapon', nameOf(out.weapon, 32, 3));
         f('move', pickOne(out.move, req.deal.map(d => d.name)));
       }
@@ -555,9 +556,14 @@ function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, 
   if (open && chosen) { b.move = chosen; b.name = MOVES[chosen]!.name; }
   if (open && ok.mods && !sameSet(ok.mods as string[], b.mods.map(modLabel))) b.mods = (ok.mods as string[]).map(l => deal.offer.find(o => modLabel(o) === l)!);
   if (open && typeof ok.style === 'string' && deal.styles.includes(ok.style)) b.style = ok.style;
+  // D-0562: a Magic merc's element: a style named for an element sets it, else the AI's element of the two dealt stands
+  if (open && deal.elements) {
+    const byStyle = deal.elements.find(e => ELEMENT_STYLE[e as keyof typeof ELEMENT_STYLE] === b.style), byPick = deal.elements.find(e => typeLabel(e) === ok.element);
+    b.type = byStyle ?? byPick ?? b.type;
+  }
   if (typeof ok.weapon === 'string') b.weapon = ok.weapon;
   if (typeof ok.name === 'string' && chosen === b.move) b.name = ok.name; // the name fits the pick
-  say(ev, `${m.name}'s ${b.skill}: ${b.name} (${MOVES[b.move]?.name ?? b.move}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''}), ${b.style}${b.weapon ? `: ${b.weapon}` : ''}.`);
+  say(ev, `${m.name}'s ${b.skill}: ${b.name} (${MOVES[b.move]?.name ?? b.move}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''}), ${b.style}${b.weapon ? `: ${b.weapon}` : ''}${b.type ? `, ${typeLabel(b.type)}` : ''}.`);
 }
 
 /**

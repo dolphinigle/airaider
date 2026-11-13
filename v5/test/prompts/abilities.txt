@@ -4,15 +4,16 @@ You write text for a gritty fantasy mercenary game. Plain, concrete words. The g
 === user
 Rook Ironside, a mercenary: wolfkin woman.
 Personality: Wrathful, Lazy, Cruel.
-They fight as Magic: slow blasts that hit every foe, with its element. Their magic is frost.
+They fight as Magic: slow blasts that hit every foe.
 
-style: how they fight, from: Frost, Unorthodox, Ancient blood.
-weapon: the exact school or focus of their magic, in two to four plain words, as "ember-carved staff", fitting the style.
+style: the flavour of their magic, from: Frost, Lightning, Unorthodox.
+element: what their magic deals, from: Frost, Lightning.
+weapon: the focus or weapon they fight with, two to four plain words, in the manner of "rune-cut staff", fitting the style.
 move: the move that fits them best:
 - Blast: the biggest blast
 - Withering Blast: foes it hits cannot heal for a while
 - Staggering Blast: knocks every foe's attack bar back
-mods: three touches that shape the move, from: Accurate (never misses), Keen (more crits), Charging (strong at the start), Heavy (slow but huge), Evasive (dodges more), Quick (faster).
+mods: four different touches that shape the move, from: Focused (strong against a lone foe), Keen (more crits), Quick (faster), Slayer (strong against bosses), Charging (strong early in the fight), Evasive (dodges more), Heavy (slow but huge), Potent (more damage).
 name: a fantasy-skill name for the move. Think of a few names that tell what it does, then pick the one this merc, with their personality, would choose. For example, humble people give plain, standard names; proud people grand ones; cruel people menacing ones. It is a name, not a saying.
 
 === schema
@@ -21,6 +22,7 @@ name: a fantasy-skill name for the move. Think of a few names that tell what it 
  "additionalProperties": false,
  "required": [
   "style",
+  "element",
   "weapon",
   "move",
   "mods",
@@ -31,8 +33,15 @@ name: a fantasy-skill name for the move. Think of a few names that tell what it 
    "type": "string",
    "enum": [
     "Frost",
-    "Unorthodox",
-    "Ancient blood"
+    "Lightning",
+    "Unorthodox"
+   ]
+  },
+  "element": {
+   "type": "string",
+   "enum": [
+    "Frost",
+    "Lightning"
    ]
   },
   "weapon": {
@@ -51,16 +60,18 @@ name: a fantasy-skill name for the move. Think of a few names that tell what it 
    "items": {
     "type": "string",
     "enum": [
-     "Accurate",
+     "Focused",
      "Keen",
+     "Quick",
+     "Slayer",
      "Charging",
-     "Heavy",
      "Evasive",
-     "Quick"
+     "Heavy",
+     "Potent"
     ]
    },
-   "minItems": 3,
-   "maxItems": 3
+   "minItems": 4,
+   "maxItems": 4
   },
   "name": {
    "type": "string"

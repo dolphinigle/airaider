@@ -60,7 +60,7 @@ export interface AbilitiesReq extends ReqBase {
   kind: 'abilities';
   skill: string; who: string; name: string; plain?: boolean;
   rule: string;                                  // the class's rule in words ('' for a plain hit)
-  element: string;                               // a Magic merc's element in words ('fire', 'dark'), else ''
+  elements: string[];                            // D-0562: a Magic merc's two dealt elements by their labels ('Fire', 'Dark'): pick one; else []
   deal: { name: string; text: string }[];       // the three moves, rules in words
   offer: string[]; take: number;                 // mods: take `take` of the offer (at most one "to X")
   styles: string[];                              // the three styles: pick one

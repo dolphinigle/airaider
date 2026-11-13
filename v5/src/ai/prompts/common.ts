@@ -34,7 +34,7 @@ export const SKILL: Record<string, string> = {
 };
 /** D-0294: ability mods as feel words (combat.md's table, numbers left out) */
 export const MOD: Record<string, string> = {
-  Potent: 'more damage', Keen: 'more crits', Quick: 'faster', Heavy: 'slow but huge', Charging: 'strong at the start',
+  Potent: 'more damage', Keen: 'more crits', Quick: 'faster', Heavy: 'slow but huge', Charging: 'strong early in the fight',
   'Slow Start': 'weak at first, strong later', Guarded: 'takes less damage', Evasive: 'dodges more', Cleaving: 'spills onto every foe',
   Focused: 'strong against a lone foe', Accurate: 'never misses', Warded: 'ignores thorns', Wounding: 'stops foes healing', Slayer: 'strong against bosses',
 };

@@ -14,7 +14,7 @@ import { P, levelRow, workW } from '../params';
 import { chance, float, int, pick, shuffle, weighted, type RngState } from '../rng';
 import {
   ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, FIGHT_STYLES, GENDERS, GOODS, INJURIES, JOBS, LEDGER,
-  MAGIC_STYLES, MAGIC_TYPES, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
+  ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
   SKILL_ATTR, WORK_SKILLS, classMoves, isBattleSkill, isWorkSkill, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
   type WorkSkill,
 } from '../data';
@@ -281,13 +281,14 @@ export function handStars(r: RngState, picks: SkillName[], stars: number[]): num
  * D-0556 item 13, D-0561 items 4, 5: a combat skill's state. The move: three dealt from the class's own pool, the engine picks
  * one (the AI's pick once its reply lands). The mods: the count from the skill star's odds (combat.md Open details), dealt from
  * the list less what repeats the class (Accurate to Ranged, Cleaving to Magic, Warded to all but Melee, Wounding beside Withering
- * Blast) and the conversions (none to Magic or Spirit, never to its own type), at most one conversion. A Magic merc's damage
- * type is rolled evenly and kept for life. The style (flavour): three dealt, the background's old skill's style first where it
- * is one (D-0561 item 2), a Magic merc's its type's own and two that fit; the engine's pick is the first.
+ * Blast) and the conversions (none to Magic or Spirit, never to its own type), at most one conversion. A Magic merc
+ * is dealt two elements, the first standing until the fight call picks (D-0562). The style (flavour): three dealt, the background's
+ * old skill's style first where it is one (D-0561 item 2), a Magic merc's its two elements' own and one other; the engine's pick is the first.
  */
 export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number, background = ''): BattleSkillState {
   const moves = pickSome(r, classMoves(skill), P.roster.moveDeal), move = pick(r, moves);
-  const type: DamageType | undefined = skill === 'Magic' ? pick(r, MAGIC_TYPES) : undefined;
+  const elements: DamageType[] | undefined = skill === 'Magic' ? pickSome(r, MAGIC_TYPES, 2) : undefined; // D-0562: two dealt, the AI picks
+  const type = elements?.[0];
   const odds = P.fight.modOdds[star] ?? P.fight.modOdds[Math.floor(star)] ?? [100];
   const count = weighted(r, odds.map((_, i) => i), i => odds[i]!);
   const no = new Set<string>([
@@ -306,12 +307,12 @@ export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number, b
   const offer = [...mods, ...mixed.filter(m => !mods.includes(m)).slice(0, mods.length)];
   const n = P.roster.styleDeal;
   let styles: string[];
-  if (type) { const ms = MAGIC_STYLES[type as keyof typeof MAGIC_STYLES]!; styles = [ms.own, ...pickSome(r, ms.fit, n - 1)]; }
+  if (elements) styles = [...elements.map(e => ELEMENT_STYLE[e as keyof typeof ELEMENT_STYLE]!), ...pickSome(r, MAGIC_OTHER_STYLES, n - elements.length)]; // D-0562
   else {
     const hint = (BACKGROUND_STYLES[background] ?? []).filter(x => FIGHT_STYLES[skill].includes(x)).slice(0, n);
     styles = [...hint, ...pickSome(r, FIGHT_STYLES[skill].filter(x => !hint.includes(x)), n - hint.length)];
   }
-  return { skill, move, mods, name: MOVES[move]!.name, style: styles[0]!, weapon: '', ...(type ? { type } : {}), deal: { moves, offer, take: mods.length, styles } };
+  return { skill, move, mods, name: MOVES[move]!.name, style: styles[0]!, weapon: '', ...(type ? { type } : {}), deal: { moves, offer, take: mods.length, styles, ...(elements ? { elements } : {}) } };
 }
 
 /**

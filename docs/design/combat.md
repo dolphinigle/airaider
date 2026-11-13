@@ -35,7 +35,7 @@ A merc has 0 or 1 combat skill, and the skill is its class (D-0556 item 1). Its 
 |---|---|---|---|---|
 | Melee | STR | hits the front foe; touches (Thorns) | Tough: takes 20% less damage | 2.4 s, 160 |
 | Ranged | DEX | shoots the front foe | never dodged (Evasive does not cut it); never touches | 1.5 s, 205 |
-| Magic | INT | hits every foe, with its rolled element | its type is its damage type | 5 s, 110 to each foe |
+| Magic | INT | hits every foe, with its element (the AI's pick of two dealt, D-0562) | its type is its damage type | 5 s, 110 to each foe |
 | Spirit | CHA | hits the front foe (no type: never weak, resisted or immune) | its move helps the squad; a Spirit merc is never healed or warded | 3.5 s, 110 |
 | No combat skill | its best skill | one plain hit on the front foe at half strength; touches | none | 2.4 s, 100 |
 
@@ -73,7 +73,7 @@ A fighter's rules are its class row with its move's row over it (D-0561 item 1).
 ## Mods
 
 - **Mods stay as in v5, on the one attack; Leech is deleted** (D-0556 version 3). Count by the combat skill's star (odds table below), the engine deals an offer of about 2 × the count, the AI picks; at most one conversion (D-0294, D-0308).
-- **Not dealt** (D-0561 item 4): Accurate to Ranged; Cleaving to Magic; Warded to Ranged, Magic and Spirit (only Melee and no-skill mercs touch); Wounding beside Withering Blast; any conversion to Magic (its type is rolled) or Spirit (its hit has no type). A merc with no combat skill has no mods.
+- **Not dealt** (D-0561 item 4): Accurate to Ranged; Cleaving to Magic; Warded to Ranged, Magic and Spirit (only Melee and no-skill mercs touch); Wounding beside Withering Blast; any conversion to Magic (its element is picked, D-0562) or Spirit (its hit has no type). A merc with no combat skill has no mods.
 - **A mod that changes a hit names itself** on the fight event (D-0561 item 4).
 
 | Mod | Effect (sketch) |
@@ -103,14 +103,14 @@ Mod count odds by star (sketch): 1★ 0/1 at 50/50; 1½★ 0/1/2 at 20/65/15; 2�
   - Ranged: Bow, Crossbow, Throwing, Sling, Firearm, Unorthodox.
   - Magic: Fire, Frost, Lightning, Dark, Elemental, Blood, Ancient blood, Unorthodox.
   - Spirit: Fae, Holy, Nature, Faith, Animal companion, Unorthodox.
-- **A Magic merc's style deal fits its type** (D-0561 item 5): its type's own style plus two of Fire: Elemental, Blood; Frost and Lightning: Elemental; Dark: Blood; and Ancient blood and Unorthodox for all four.
+- **A Magic merc's style deal carries its element** (D-0562, replacing D-0561 item 5): the engine deals two of Fire, Frost, Lightning, Dark; the styles are those two elements' own plus one of Elemental, Blood, Ancient blood, Unorthodox. The fight call picks the style and the element: a style named for an element sets it, another style takes the AI's element; with the AI off (and until the call lands) the first element dealt stands.
 - **A background's old battle skill** that is now a style (a Monk's Unarmed, a Knight's Weapon and shield) is put in the deal (D-0561 item 2).
 - **Art:** a style keeps its old skill's sheets where they exist; the rest fall back to one picture per class ([mercs.md](mercs.md), D-0561 item 13).
 
 ## Damage types, dodge, crits
 
 - **Five damage types: Physical, Fire, Frost, Lightning, Chaos;** Chaos is shown as **Dark** everywhere, the label only (D-0296, D-0561 item 5). Mercs have no resistances (D-0315).
-- **Melee, Ranged and no-skill hits are Physical** (a conversion mod changes it). **A Magic merc's type is rolled** evenly from Fire, Frost, Lightning, Chaos when the merc is made and kept for life. **A Spirit hit has no type.**
+- **Melee, Ranged and no-skill hits are Physical** (a conversion mod changes it). **A Magic merc's type is picked by the AI** from two dealt when the merc is made (D-0562: the designer, "for most attacks just make it so you ASK the ai to pick the damage element or something."), the engine's first until the call lands, and kept for life. **A Spirit hit has no type.**
 - **Dodge, no accuracy:** a merc's dodge (Short, the Evasive mod; base 0) is rolled per foe hit it takes (D-0293). Foes have no dodge; Evasive is their version (D-0315).
 - **Crits:** 5% base (Sharp-eyed +5%, Keen +10%), ×2, rolled once an attack (D-0294).
 - **Type multipliers** (sketch): Weak +50% damage taken, Resistant −50%, Immune none (D-0295, D-0315).
@@ -208,7 +208,7 @@ None.
 3. Each unit has one attack on one timer; a merc's first comes after one full cooldown; no queue, no tokens (D-0556 item 2).
 4. Every single-target attack hits the first living foe; Magic hits every foe; Double Shot the front two; Finishing Shot the weakest; foes hit the first living merc (D-0556, D-0315).
 5. A hit is %/s × the move's cooldown × base damage, before mods, crits and types (D-0561 item 1).
-6. Melee takes 20% less (Guarded Strike 40%); Ranged is never dodged and never touches; Magic hits every foe with its rolled type; Spirit's hit has no type and its help rides on it, never reaching a Spirit merc (D-0556).
+6. Melee takes 20% less (Guarded Strike 40%); Ranged is never dodged and never touches; Magic hits every foe with its element, the AI's pick of two dealt (D-0562); Spirit's hit has no type and its help rides on it, never reaching a Spirit merc (D-0556).
 7. The 18 moves follow the toy's rules (cleave, counter, rage, two, weakest, push, no-heal, heal, regrow, ward, rally) (D-0556 item 13a).
 8. Mods: at most 5, at most one conversion, never to the attack's own type; no Leech; D-0561 item 4's exclusions hold (D-0294, D-0556).
 9. A merc has 0 or 1 combat skill; a merc with none hits plainly at half strength with its best skill (D-0556 item 1).
