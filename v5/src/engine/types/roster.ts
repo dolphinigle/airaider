@@ -14,7 +14,8 @@ export interface SkillState {
   xp: number;              // progress toward the next trained level (fractional skill growth)
 }
 
-export interface Trait { kind: TraitKind; name: string; skin?: string } // skin: the AI's reskin (background, D-0298)
+/** skin: the AI's reskin (a background, D-0298; the fighting style's exact weapon or school, D-0584). skill: a style trait's class (D-0585). */
+export interface Trait { kind: TraitKind; name: string; skin?: string; skill?: BattleSkill }
 
 /** D-0305: an injury trait, −4 to one attribute until healed by the Infirmary's Patient Job. */
 export interface Injury { name: string; attr: Attr; wp: number; week: number } // wp: healing work points put in so far
@@ -24,18 +25,17 @@ export interface AbilityMod { mod: AbilityModName | 'to'; type?: DamageType }
 
 /**
  * D-0556 item 13, D-0561: a merc's combat skill is its class, with three things on it: the move (the rule: dealt three from the
- * class's own pool, the AI picks and names it), the mods (on the one attack; count by the skill's star) and the style (flavour
- * only: dealt three, the AI picks one and names the exact weapon or school). A Magic merc's damage type is rolled and kept for life.
+ * class's own pool, the AI picks and names it) and the mods (on the one attack; count by the skill's star). Its style is a trait
+ * (D-0584: kind 'style', dealt three here, the AI picks one and names the exact weapon or school as its skin). A Magic merc's
+ * damage type is dealt and kept for life.
  */
 export interface BattleSkillState {
   skill: BattleSkill;      // the class
   move: string;            // content.ts MOVES id ('cleaving-strike')
   mods: AbilityMod[];
   name: string;            // the move's shown name (plain generic; the AI renames it)
-  style: string;           // content.ts FIGHT_STYLES value (flavour)
-  weapon: string;          // the exact weapon or school, the AI's few words ('' until it lands)
   type?: DamageType;       // D-0562: a Magic merc's element, the fight call's pick of the two dealt (the first until it lands; Chaos is shown as Dark)
-  deal?: { moves: string[]; offer: AbilityMod[]; take: number; styles: string[]; elements?: DamageType[] }; // the dealt moves, mod offer and count, styles, a Magic merc's two elements (the AI picks)
+  deal?: { moves: string[]; offer: AbilityMod[]; take: number; styles: string[]; elements?: DamageType[] }; // the dealt moves, mod offer and count, styles (the first is the engine's pick), a Magic merc's two elements (the AI picks)
 }
 
 /** A merc; a thrall is the same shape with thrall: true (D-0299: a merc that can't quest; D-0428 renamed the shipped captive). */
@@ -52,9 +52,9 @@ export interface Merc {
   wound?: number;          // D-0451: HP short of max carried into the next week (every Medicine good was out of stock when the squad came home); absent: whole. Written only by roster's homeComing
   attrs: Record<Attr, number>; // D-0457: as rolled, in whole tenths, 50–150 (5.0–15.0, D-0298's curve smoothed); traits, injuries and the relic shift them when read (roster attrTenths)
   skills: Partial<Record<SkillName, SkillState>>; // battle skills included
-  battle: BattleSkillState[]; // 0 or 1 (D-0556: the combat skill is the class)
+  battle: BattleSkillState[]; // 0 or 1: the fighting combat skill (D-0556: it is the class; D-0585: a second combat skill lives in `skills` only and never fights)
   plainHit: string;        // D-0556 item 1: a merc with no combat skill hits plainly with its best skill; this is that hit's name ('' for a fighter)
-  traits: Trait[];         // race, gender, background, body, mark, personality, mood (injuries live in `injuries`)
+  traits: Trait[];         // race, gender, background, body, mark, personality, mood, a style per combat skill, the fighting one's first (D-0584, D-0585; injuries live in `injuries`)
   injuries: Injury[];      // at most 3; the 4th kills (D-0305)
   morale: number;          // last week's Morale (Terror for a thrall) score (D-0291, D-0299)
   needs: Record<string, number>; // last week's score per need (per dread for a thrall): the Needs screen

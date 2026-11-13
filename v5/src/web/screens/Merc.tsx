@@ -232,20 +232,22 @@ function Skills({ s, cs, send, m, max }: Cs & { m: Merc; max?: number }) {
   return (
     <div className="mc-skills" data-testid="skills">{keys.map(k => {
       const v = m.skills[k]!, sb = skillBar(m, k), t = m.captive ? v.level : trainedLevel(m, k), cap = starCap(v.star);
-      const eff = isBattleSkill(k) ? abilityLevel(m, k) : effLevel(m, k), r = rows.get(k);
+      const idle = isBattleSkill(k) && k !== m.battle[0]?.skill; // D-0585: a second combat skill counts outside a fight only
+      const eff = isBattleSkill(k) && !idle ? abilityLevel(m, k) : effLevel(m, k), r = rows.get(k);
       const lines = [
         `${k} Lv ${v.level}${t < v.level ? ` (Morale holds it at ${t})` : ''}`,
         `cap ${v.star >= 5 ? 'none' : cap}`,
         `${ATTR_ICON[skillAttr(k)]} ${skillAttr(k)}${!m.captive && r1(eff) !== r1(t) ? `: works at ${r1(eff)} with ${levelWhy(m, k)}` : ''}`,
         sb.need != null ? `XP ${r1(sb.xp)} / ${sb.need}` : 'top level',
         sb.frozen ? 'XP stops: above what Morale supports' : sb.full ? 'bar full: held for the next level' : null,
-        isBattleSkill(k) ? 'Battle skill' : null,
+        idle ? 'Combat skill: does not fight (the higher star fights); counts for Jobs and checks' : isBattleSkill(k) ? 'Battle skill' : null,
       ];
       return (
-        <div key={k} className={`mc-skill${isBattleSkill(k) ? ' battle' : ''}`}>
+        <div key={k} className={`mc-skill${isBattleSkill(k) ? ' battle' : ''}${idle ? ' idle' : ''}`}>
           <span className="mc-sk" {...tip(lines)}>
             <span className="mc-sic" aria-hidden="true">{SKILL_ICON[k] ?? '•'}</span>
             <StarRow n={v.star} size="xs" tip={false} />
+            {idle && <small className="mc-nofight">no fight</small>}
             <span className="mc-sbars">
               <Gauge tone="plain" value={v.level} max={v.star >= 5 ? Math.max(v.level, 1) : Math.max(cap, v.level)} label={t < v.level ? `${t}/${v.level}` : `${v.level}`} />
               <span className="mc-xpline"><Gauge tone="xp" size="sm" value={sb.need == null ? 0 : sb.xp} max={sb.need ?? 1} /></span>

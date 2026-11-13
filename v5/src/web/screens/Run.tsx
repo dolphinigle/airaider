@@ -14,7 +14,7 @@
 
 import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
-import { P, checkPreview, choices, maxHp, modLabel, nextFight, restClear, step } from '../../engine/index';
+import { P, checkPreview, choices, maxHp, modLabel, nextFight, restClear, step, styleOf } from '../../engine/index';
 import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, mercImg, pct, tokenLabel, type Act, type Pose } from '../look';
 import { Face, HpBar, Sprite, Stars } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
@@ -249,7 +249,7 @@ const motionOf = (cls: string | null | undefined): 'lunge' | 'bolt' | 'wave' => 
 /** The name plate's tip: who, the class, the move and the mods on its one attack. */
 function plateTip(a: Actor): string[] {
   const b = a.merc?.battle[0];
-  return [a.name, a.cls ? `${a.cls}: ${a.move ?? ''}` : `No combat skill: ${a.move ?? 'a plain hit'}`, b?.mods.length ? `Mods: ${b.mods.map(modLabel).join(', ')}` : null, b?.weapon || null].filter((x): x is string => !!x);
+  return [a.name, a.cls ? `${a.cls}: ${a.move ?? ''}` : `No combat skill: ${a.move ?? 'a plain hit'}`, b?.mods.length ? `Mods: ${b.mods.map(modLabel).join(', ')}` : null, (b && a.merc && styleOf(a.merc)?.skin) || null].filter((x): x is string => !!x);
 }
 
 /** The result card at a fight's end (D-0556 item 8): the outcome, then one row per merc with small bars for damage dealt, taken

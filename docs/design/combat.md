@@ -29,16 +29,17 @@ Consolidated D-0389: mercs/Thralls keep real level/EXP, effective level = min(re
 
 ## Classes
 
-A merc has 0 or 1 combat skill, and the skill is its class (D-0556 item 1). Its level is the skill's effective level × its attribute factor ([mercs.md](mercs.md)); base damage per 100%/s comes from the level table (`mercDps`); **hit = %/s × the move's cooldown × base damage**.
+A merc has 0, 1 or 2 combat skills; only the higher star fights (a tie: the first rolled), and it is the merc's class (D-0556 item 1, D-0585). A second combat skill has no place in a fight, the estimate or the matchups; it counts outside fights like any skill ([mercs.md](mercs.md)). Its level is the skill's effective level × its attribute factor ([mercs.md](mercs.md)); base damage per 100%/s comes from the level table (`mercDps`); **hit = %/s × the move's cooldown × base damage**.
 
-| Class | Attribute | Its one attack | Built in | Cooldown, %/s (E-0207) |
-|---|---|---|---|---|
-| Melee | STR | hits the front foe; touches (Thorns) | Tough: takes 20% less damage | 2.4 s, 160 |
-| Ranged | DEX | shoots the front foe | never dodged (Evasive does not cut it); never touches | 1.5 s, 205 |
-| Magic | INT | hits every foe, with its element (the AI's pick of two dealt, D-0562) | its type is its damage type | 5 s, 110 to each foe |
-| Spirit | CHA | hits the front foe (no type: never weak, resisted or immune) | its move helps the squad; a Spirit merc is never healed or warded | 3.5 s, 110 |
-| No combat skill | its best skill | one plain hit on the front foe at half strength; touches | none | 2.4 s, 100 |
+| Class | Attribute | Its one attack | Built in | Place in the squad (D-0583) | Cooldown, %/s (E-0207) |
+|---|---|---|---|---|---|
+| Melee | STR | hits the front foe; touches (Thorns) | Tough: takes 20% less damage | +10% damage at the front, −10% behind | 2.4 s, 160 |
+| Ranged | DEX | shoots the front foe | never dodged (Evasive does not cut it); never touches | −10% damage at the front, +10% behind | 1.5 s, 195 (D-0582, was 205) |
+| Magic | INT | hits every foe, with its element (the AI's pick of two dealt, D-0562) | its type is its damage type | none | 5 s, 110 to each foe |
+| Spirit | CHA | hits the front foe (no type: never weak, resisted or immune) | its move helps the squad; a Spirit merc is never healed or warded | none | 3.5 s, 110 |
+| No combat skill | its best skill | one plain hit on the front foe at half strength; touches | none | none | 2.4 s, 100 |
 
+- **The place passive** (D-0583, the designer): the front is the first living merc, the one the foes hit; every other living merc is behind. It is read at each attack, so when the front merc falls the next one fights at the front from then on; a merc alone is at the front. One number a class (`P.fight.classes.<class>.front`): the hit × (1 + front) at the front, × (1 − front) behind; counters and cleaves follow their hit. The estimate counts it and the auto-player tries the order with Melee first and Ranged last. Shown as data: the class rule line on the merc card, a ⚔ ▲10 / ▼10 chip by each squad slot (text UI: `+10%` / `−10%` after the name). Claude's reading (build): Spirit and the plain hit have none, as Magic.
 - **The founder's class** is Melee, Ranged or Magic, never Spirit (D-0556 item 12).
 - **STR's fight-wide damage and DEX's cooldown bonus are cut;** the attribute works through its class skill; CON still gives HP (D-0556 item 5).
 
@@ -55,17 +56,17 @@ A fighter's rules are its class row with its move's row over it (D-0561 item 1).
 | | Furious Strike | hits harder the more hurt it is: × (1 + 0.9 × the share of HP lost) | 130%/s |
 | Ranged | Quick Shots | fast, small shots | the class row |
 | | Heavy Shot | slow, heavy shots | 4 s |
-| | Double Shot | hits the front two foes | 115%/s |
-| | Finishing Shot | picks off the foe with the least HP | 2 s, 170%/s |
-| | Staggering Shot | knocks the target's attack bar back 0.7 s (never past a full timer) | 2 s, 135%/s |
+| | Double Shot | hits the front two foes | 130%/s (D-0582, was 115) |
+| | Finishing Shot | picks off the foe with the least HP | 2 s, 190%/s (D-0582, was 170) |
+| | Staggering Shot | knocks the target's attack bar back 0.7 s (never past a full timer) | 2 s, 150%/s (D-0582, was 135) |
 | Magic | Blast | the biggest blast | the class row |
-| | Staggering Blast | knocks every foe's attack bar back 0.6 s | 52%/s |
+| | Staggering Blast | knocks every foe's attack bar back 0.6 s | 85%/s (D-0582, was 52) |
 | | Quick Blasts | half the blast, twice as often | 2.5 s |
-| | Withering Blast | the foes it hits cannot heal for 6 s | 60%/s |
-| Spirit | Mending Strike | heals the most hurt fighter (by HP share) 15% of the hit (D-0575, was 10%) | |
-| | Soothing Strike | heals every hurt fighter 6.75% of the hit (D-0575, was 4.5%) | |
-| | Warding Strike | the front fighter blocks 22.5% of the hit off its next foe hit (D-0575, was 15%) | |
-| | Rallying Strike | pushes the others' attack bars forward 16% of their cooldown | 100%/s |
+| | Withering Blast | the foes it hits cannot heal for 6 s | 90%/s (D-0582, was 60) |
+| Spirit | Mending Strike | heals the most hurt fighter (by HP share) 20% of the hit (D-0582, was 15%; about 8% of an equal-level merc's HP) | |
+| | Soothing Strike | heals every hurt fighter 9% of the hit (D-0582, was 6.75%) | |
+| | Warding Strike | the front fighter blocks 20% of the hit off its next foe hit (D-0582: 22.5% → 30% → 20%, the move-parity round) | |
+| | Rallying Strike | pushes the others' attack bars forward 20% of their cooldown (D-0582, was 16%) | 100%/s |
 
 - **Spirit's help rides on its attack** (D-0556 item 11): no heal without a hit; help never reaches a Spirit merc (heals, wards and rallies); a new ward replaces the old one.
 - **A merc with no combat skill** gets no deal: one plain hit (Improvised Strike, the AI names it from the best skill).
@@ -98,7 +99,7 @@ Mod count odds by star (sketch): 1★ 0/1 at 50/50; 1½★ 0/1/2 at 20/65/15; 2�
 
 ## Styles
 
-- **The style is flavour, no rule** (D-0556 item 13c, version 4; lists D-0576): the engine deals three from the class's list, the AI picks one and names the exact weapon or school in a few words.
+- **The style is a trait, flavour, no rule** (D-0556 item 13c, version 4; lists D-0576; a trait since D-0584): the engine deals three from the class's list, the AI picks one and names the exact weapon or school in a few words, the trait's skin. Both UIs show it with the traits and on the class line. A second combat skill has its own style trait, the engine's pick, never a name the fighting style's deal holds, and no weapon (D-0585).
   - Melee: Two-handed heavy, Two-handed graceful, Polearm, Weapon and shield, Dual wield, Single weapon, Unarmed, Natural weapons, Beast form, Unorthodox. **Natural weapons is offered only to wolfkin, catfolk and dragonkin, Beast form (a mid-fight transformation) only to humans, elves and orcs; every other style to every race** (D-0580; one data row, `STYLE_RACES`). Beast form has no picture yet: it shows the Melee class's (single weapon).
   - Ranged: Bow, Crossbow, Throwing, Firearm, Unorthodox.
   - Magic: Fire, Frost, Lightning, Dark, Elemental, Blood, Unorthodox.
@@ -149,7 +150,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 
 - **Immune is rare:** on some hard quests the family's Resist becomes Immune (D-0310).
 - **A solo squad's foes are the table's** (`P.quest.sizeThreat` 1 / 1.12 / 1 for squads of 1 / 2 / 3; E-0207: the squad-1 factor was 1.4 when the founder fought with two abilities, and made a solo fight 1.4× long with one attack).
-- **Numbers come from the quest level's table:** HP, hit size and timer, the same for every foe in a fight (D-0297, D-0315), × the two foe scales of D-0561 item 7 (HP 0.367, hits 2.9: D-0575's two thirds of a fight, hits 3.0 less the overkill the bigger hits waste; were 0.55 and 2.0 on E-0207). **A boss fight's foes have × 1.4 HP** (the coordinator's ruling on E-0207, for D-0556 item 8's "a boss about 30 s"; their hits stay), so boss fights run about 21 s (D-0575).
+- **Numbers come from the quest level's table:** HP, hit size and timer, the same for every foe in a fight (D-0297, D-0315), × the two foe scales of D-0561 item 7 (HP 0.367, hits 3.0: D-0575's two thirds of a fight; the hits went to 2.9 for the overkill the bigger hits waste, then back to 3.0 in D-0582's pass after Spirit's help, the Magic prices and D-0583's place passive made play easier; were 0.55 and 2.0 on E-0207). **A boss fight's foes have × 1.4 HP** (the coordinator's ruling on E-0207, for D-0556 item 8's "a boss about 30 s"; their hits stay), so boss fights run about 19 to 21 s (D-0575; 18.9 s in auto-played games after D-0582).
 - **Looks:** one normal and one boss sprite sheet per family; AI-named foes wear their family's sprite (D-0310). Detail: [ui-ai.md](ui-ai.md).
 
 ## The ramp with quest level
@@ -165,7 +166,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 - **The 4th injury kills** (D-0305, D-0308). Injury traits and their treatment: [mercs.md](mercs.md), [base.md](base.md).
 - **A wipe ends the quest** (D-0305).
 - **Retreat is an optional button, pressable at any time;** never a prompt (D-0305, D-0315). Payout: [quests.md](quests.md).
-- **Skill XP:** a fight trains the class skill; a merc with no combat skill trains its best skill at the fight's rate (D-0561 item 11).
+- **Skill XP:** a fight trains the class skill (never a second combat skill, D-0585); a merc with no combat skill trains its best skill at the fight's rate (D-0561 item 11).
 
 ## Fight events and the result (D-0561 item 14)
 
@@ -184,13 +185,13 @@ The engine's events carry everything the stage draws, so no UI reads the engine 
 ## Open details
 
 - **Power:** the attack at its plain-fight worth (200%/s for a class, 100 for the plain hit) × base damage, each mod at +10%, × max HP relative to a bare merc of its level: about 20 for a bare Lv 1 fighter, 10 with no combat skill (D-0561 item 10). Claude's reading.
-- **Cooldown and hit:** the hit uses the move's data cooldown; Quick, Heavy and Tall change only the actual cooldown (Heavy's +65% goes on the hit). Mod bonuses add (Potent, conversion, Heavy, Charging, Slow Start, Focused, Slayer), then crit and the type multiply; Furious Strike's growth multiplies the hit before them; Spirit's help is a share of the hit before mods and crit. Claude's reading (build).
+- **Cooldown and hit:** the hit uses the move's data cooldown; Quick, Heavy and Tall change only the actual cooldown (Heavy's +65% goes on the hit). Mod bonuses add (Potent, conversion, Heavy, Charging, Slow Start, Focused, Slayer), then crit and the type multiply; Furious Strike's growth and the place passive (D-0583) multiply the hit before them; Spirit's help is a share of the hit before mods and crit. Claude's reading (build).
 - **Tough and Guarded** multiply into the damage a merc takes, from a foe's hit and from Thorns. A ward soaks a foe's hit after them, never Thorns. Claude's reading (build).
 - **Counter Strike** answers each foe hit it takes and does not dodge (a dodged hit is no strike back); the counter has no crit and no help, and it touches (Thorns). Claude's reading (build).
 - **Evasive in play:** every foe starts shielded, the shields renew on a fight-wide 4 s clock; a sure hit leaves the shield up; the Cleaving mod's splash never meets it. Claude's reading (build).
 - **Thorns:** each touching hit (a Melee swing, its cleave, a counter, a no-skill hit) deals its attacker 40% of the struck foe's hit, grown by the clock, cut by Tough and Guarded; Warded takes none (E-0207: 0.1 with one attack a merc made Thorns nothing). Claude's reading (build).
 - **Regenerating:** foes heal 4.5% max HP a second unless under a no-heal (Withering Blast 6 s, Wounding 3 s). Claude's reading.
-- **D-0575's pace (fights at two thirds):** both sides hit 1.5× as hard against the other side's HP (the foe scales); every number counted in seconds of a fight keeps its place (the opening, the clock's start and rate, Regenerating's rate, Charging's and Slow Start's opening) and Spirit's help × 1.5; the foes' hits then came back to 2.9 (from 3.0) on the quick bench (the foes' hits grew against merc HP). Kept: cooldowns, timers, pushes, rallies and Evasive's 4 s renewal (they count against cooldowns, which stay), the no-heal times (they bridge the gap between a merc's hits: Withering Blast's 6 s at 4 s took Magic on Regenerating from 24% to 16% won, E-0207), Thorns (a share of a foe hit, so it grew with the hits) and the 240 s hard stop (a safety). Claude's reading (build), E-0207 "D-0575 pace".
+- **D-0575's pace (fights at two thirds):** both sides hit 1.5× as hard against the other side's HP (the foe scales); every number counted in seconds of a fight keeps its place (the opening, the clock's start and rate, Regenerating's rate, Charging's and Slow Start's opening) and Spirit's help × 1.5; the foes' hits then came back to 2.9 (from 3.0) on the quick bench (the foes' hits grew against merc HP); D-0582 set them to 3.0 again. Kept: cooldowns, timers, pushes, rallies and Evasive's 4 s renewal (they count against cooldowns, which stay), the no-heal times (they bridge the gap between a merc's hits: Withering Blast's 6 s at 4 s took Magic on Regenerating from 24% to 16% won, E-0207), Thorns (a share of a foe hit, so it grew with the hits) and the 240 s hard stop (a safety). Claude's reading (build), E-0207 "D-0575 pace".
 - **Battle mods per fight:** every fight in a quest carries the quest's battle mods and family; the boss stands in for one foe in the quest's last fight, at a place in the line hashed from its quest. Claude's reading (build).
 - **Death timing:** the merc dies when its 4th injury lands and leaves the fight at once. Claude's reading.
 - **Retreat in a run:** a Retreat pressed while a fight plays cuts that fight at that second (D-0326): the fight resolves up to it (`retreatAt`), what was taken before stands, and the cut fight counts as not cleared.
@@ -207,13 +208,13 @@ None.
 
 1. A fight runs with no player input; only Retreat can interrupt it (D-0289, D-0305).
 2. A squad takes 1 to 3 mercs in the player's order; the quest sets the size (D-0293).
-3. Each unit has one attack on one timer; a merc's first comes after one full cooldown; no queue, no tokens (D-0556 item 2).
+3. Each unit has one attack on one timer; a merc's first comes after two thirds of its cooldown, a foe's within two thirds of its timer (D-0575); no queue, no tokens (D-0556 item 2).
 4. Every single-target attack hits the first living foe; Magic hits every foe; Double Shot the front two; Finishing Shot the weakest; foes hit the first living merc (D-0556, D-0315).
 5. A hit is %/s × the move's cooldown × base damage, before mods, crits and types (D-0561 item 1).
 6. Melee takes 20% less (Guarded Strike 40%); Ranged is never dodged and never touches; Magic hits every foe with its element, the AI's pick of two dealt (D-0562); Spirit's hit has no type and its help rides on it, never reaching a Spirit merc (D-0556).
 7. The 18 moves follow the toy's rules (cleave, counter, rage, two, weakest, push, no-heal, heal, regrow, ward, rally) (D-0556 item 13a).
 8. Mods: at most 5, at most one conversion, never to the attack's own type; no Leech; D-0561 item 4's exclusions hold (D-0294, D-0556).
-9. A merc has 0 or 1 combat skill; a merc with none hits plainly at half strength with its best skill (D-0556 item 1).
+9. A merc has 0, 1 or 2 combat skills and only the higher star fights; a merc with none hits plainly at half strength with its best skill (D-0556 item 1, D-0585).
 10. The clock starts at 30 s (40 s with a boss) with an event, and grows every foe hit 9% a second past it (D-0575); a fight at 240 s is lost (D-0561 item 6).
 11. A sure hit is never cut by Evasive; Evasive cuts the next hit on a foe by 75% and renews every 4 s (D-0295).
 12. Foes never dodge; a merc's dodge is rolled per hit it takes (D-0293, D-0315).
@@ -230,3 +231,4 @@ None.
 23. The events carry every unit's timer and HP, every action with its hits, help and reason tags, the clock, and the result's dealt, taken and healed per merc; the text UI logs one line an action (D-0561 item 14).
 24. The matchup chips come from the fight's own rules (D-0561 item 9).
 25. Each fight rolls one form factor for all its foes' hits, within the spread; the shown odds include it (E-0043 round 8b).
+26. A Melee merc hits 10% harder at the front and 10% softer behind, a Ranged merc the opposite; the front is the first living merc at each attack, and a merc alone is at the front (D-0583).

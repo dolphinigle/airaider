@@ -18,7 +18,7 @@
 
 import type { Choice, Command, Difficulty, GameState, Merc, Relic, ScreenName } from '../engine/types';
 import {
-  P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nextFight, nodeState,
+  P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
@@ -552,8 +552,12 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
   for (const c of tries) {
     const ids = [...c.map(m => m.id), ...fill].slice(0, q.size);
     if (ids.length < q.size) continue;
-    const squad = ids.map(id => s.roster.mercs.find(m => m.id === id)!).sort((a, b) => b.hp - a.hp).map(m => m.id);
-    quick.push(value(squad, quickQuest(s, q, squad)));
+    const byHp = ids.map(id => s.roster.mercs.find(m => m.id === id)!).sort((a, b) => b.hp - a.hp);
+    // D-0583: the place passive: also the order with the front-strong (Melee) first and the behind-strong (Ranged) last, HP order
+    // kept within each; the quick estimate (which counts the passive) keeps the better of the two
+    const byPlace = [...byHp].sort((a, b) => placeBonus(b, true) - placeBonus(a, true));
+    const orders = byPlace.every((m, i) => m === byHp[i]) ? [byHp] : [byHp, byPlace];
+    quick.push(orders.map(o => o.map(m => m.id)).map(squad => value(squad, quickQuest(s, q, squad))).sort((a, b) => b.v - a.v)[0]!);
   }
   let best: Pick | null = null;
   for (const p of quick.sort((a, b) => b.v - a.v).slice(0, HABITS.squadFinalists)) {

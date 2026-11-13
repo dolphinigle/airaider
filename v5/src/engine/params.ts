@@ -316,9 +316,9 @@ export const P = {
     attrEffect: 0.01,        // D-0298 sketch: 1% a point from 10 (CHA gold; the battle attributes in fight)
     skillAttr: 0.05,         // D-0346 (D-0325, D-0332): a skill's level × (1 + 0.05 × (its attribute − 10)), everywhere
     intSkill: 0.01,          // D-0334 (was D-0298's INT ±1% merc XP): every non-battle skill works at × (1 + 0.01 × (INT − 10)), on top of skillAttr
-    battleCount: [50, 50],   // D-0561 item 3: 0 / 1 combat skill (was 50 / 10 / 40 for 0 / 1 / 2)
+    battleCount: [50, 35, 15], // D-0585: 0 / 1 / 2 combat skills (only the higher star fights; was 50 / 50 for 0 / 1, D-0561 item 3)
     classWeight: { Melee: 1, Ranged: 1, Magic: 1, Spirit: 1 } as Record<string, number>, // D-0561 item 3: the class is rolled evenly (× the background skew)
-    starredCount: [[2, 5], [3, 55], [4, 37], [5, 2.7], [6, 0.29], [7, 0.01]] as [number, number][], // D-0345: 3.3831 slots on average; 1–2 battle skills share one slot
+    starredCount: [[2, 5], [3, 55], [4, 37], [5, 2.7], [6, 0.29], [7, 0.01]] as [number, number][], // D-0345: 3.3831 slots on average; D-0585: each combat skill takes one
     dealFactor: 2,           // D-0298: deal ≈ 2 × the remaining count
     backgroundSkew: 1.5,     // mercs.md Open details: a background's skills ×1.5 in the deal
     bodyCount: [70, 27, 3],  // D-0298 sketch: 0 / 1 / 2 body traits
@@ -444,7 +444,7 @@ export const P = {
     ] as { count: [number, number][]; strength: [number, number, number]; star: [number, number] }[],
     leanStarDecay: 0.6,      // E-0127 mock: a lean's star in its tier's range, weight 0.6^steps from the range's low end
     skillShare: 0.62,        // E-0127 mock: a unit lean is a Skill lean this often, else a Trait lean
-    battleShare: 0.35,       // E-0127 mock: a Skill lean is a battle skill this often (D-0561: at most one combat-skill lean: a merc holds 0 or 1)
+    battleShare: 0.35,       // E-0127 mock: a Skill lean is a battle skill this often (D-0585: at most two combat-skill leans: a merc holds 0, 1 or 2)
     traitKinds: { race: 4, gender: 3, body: 3 } as Record<'race' | 'gender' | 'body', number>, // E-0127 mock: a Trait lean's kind (a body lean never on the Looks axis: Claude's reading)
     materialGroups: { Type: 35, quality: 40, Skill: 25 } as Record<'Type' | 'quality' | 'Skill', number>, // E-0127 mock: a Material lean's group
     materialPerGroup: 2,     // E-0127 mock: at most two Type leans, two found-quality leans (one per group), two Skill leans
@@ -599,7 +599,11 @@ export const P = {
     // (× 1.5) → 2.8 → 2.9 (E-0207 "D-0575 pace": with the opening scaled, games.ts seeds 1-4 x 60 won hard quests 79% at 3.0 against
     // 90% before the pace, 96% at 2.8; the quick bench then ran richer than main at 2.8 (quest gold wk 31-60 703 against 546) and at
     // 2.9 (757); the coordinator's two steps used, left at 2.9)
-    foeHpScale: 0.367, foeHitScale: 2.9,
+    // D-0582 (after Spirit's help, the Magic and slow-move prices and D-0583's place passive): 2.9 → 3.0. games.ts seeds 1-4 x 60
+    // at 2.9: hard 89%, medium 94%, normal fights 13.1 s, boss 20.0 s (every line met) but the quick bench ran rich (quest gold wk
+    // 31-60 770 / 891 a week against main 694d104a's 546 / 453); at 3.0: hard 92%, medium 93%, normal 11.8 s, boss 18.9 s, bench
+    // gold 641 (+17%) / 774 (+71%): nearer main, the 1 x 120 seed still rich (the two bench runs used)
+    foeHpScale: 0.367, foeHitScale: 3,
     // the coordinator's ruling on E-0207 (D-0556 item 8: a boss fight about 30 s): every foe's HP in a boss fight × this (the boss
     // fight's totals otherwise equal a normal fight's, so it ran 20 to 25 s); its hits stay (the build ran richer than main). E-0207
     // follow-up: auto-played boss fights 29.9 s mean (no Spirit 24.8, one Spirit 34.1), the 45 s boss clock reached by 2% without Spirit
@@ -608,9 +612,13 @@ export const P = {
     // D-0556 item 1, D-0561 item 1: the class rows (the toy docs/mocks/combat-overhaul/core.js CLS): cooldown s, %/s of the merc's
     // base damage (the level table's mercDps), and the class rule's fields: tough (damage taken cut), sure (never dodged: Evasive
     // does not cut it), all (hits every foe), touch (a hit that lands touches: Thorns). `plain`: no combat skill (half strength).
+    // D-0583 (designer): front: the hit × (1 + front) while the merc is the first living one (the front, the one the foes hit; a
+    // merc alone is at the front), × (1 − front) behind it; Melee +10% at the front, Ranged +10% behind
     classes: {
-      Melee: { cd: 2.4, pct: 160, tough: 0.2, touch: true }, // E-0207: tough 0.25 → 0.2, Ranged 180 → 205, Magic 70 → 110 (one-class squads within
-      Ranged: { cd: 1.5, pct: 205, sure: true },             //   10 points on a plain three-foe fight, D-0561 item 15: at 0.25 / 180 / 70 they won 58 / 44 / 20%)
+      Melee: { cd: 2.4, pct: 160, tough: 0.2, touch: true, front: 0.1 }, // E-0207: tough 0.25 → 0.2, Ranged 180 → 205, Magic 70 → 110 (one-class squads within
+      Ranged: { cd: 1.5, pct: 195, sure: true, front: -0.1 },             //   10 points on a plain three-foe fight, D-0561 item 15: at 0.25 / 180 / 70 they won 58 / 44 / 20%)
+      // D-0582 move parity: Ranged 205 → 195 (Quick Shots and Heavy Shot, the class row's moves, ran 20 and 19 points over the
+      // class's middle move at L5; balance.ts --moves: Quick Shots 64 → 58%, Heavy Shot 63 → 50%; with the three moves below, three Ranged 50 → 55% at L5, 68 → 74% at L12)
       Magic: { cd: 5, pct: 110, all: true },
       Spirit: { cd: 3.5, pct: 110 },
       plain: { cd: 2.4, pct: 100, touch: true },
@@ -622,6 +630,8 @@ export const P = {
     //   every hurt fighter healed this share; ward: the front fighter blocks this share of the hit off its next hit taken; rally:
     //   the others' attack bars pushed forward this share of their cooldown. Help never reaches a Spirit merc (D-0556 item 11b).
     moves: {
+      // D-0582: 135 → 140 (solo.ts at 1.5★: the clock 16% → 15%) → 135 (the coordinator: D-0583's place passive meets the solo line
+      // at 135, 13%; three of it 68 → 61% at L5, 91 → 84% at L12 against the Melee middle 57 / 77)
       'guarded-strike': { tough: 0.4, pct: 135 },
       'cleaving-strike': { cleave: 0.5, pct: 125 },
       'quick-strikes': { cd: 1.2 },
@@ -629,18 +639,26 @@ export const P = {
       'furious-strike': { rage: 0.9, pct: 130 },
       'quick-shots': {},
       'heavy-shot': { cd: 4 },
-      'double-shot': { two: true, pct: 115 },
-      'finishing-shot': { weakest: true, cd: 2, pct: 170 },
-      'staggering-shot': { push: 0.7, cd: 2, pct: 135 },
+      // D-0582 move parity (balance.ts --moves, three of it, L5 / L12): Double Shot 115 → 130 (44 → 59% / 62 → 77%), Finishing Shot
+      // 170 → 190 (41 → 51% / 56 → 70%), Staggering Shot 135 → 150 (44 → 60% / 65 → 76%): every Ranged move within 8 of the middle
+      'double-shot': { two: true, pct: 130 },
+      'finishing-shot': { weakest: true, cd: 2, pct: 190 },
+      'staggering-shot': { push: 0.7, cd: 2, pct: 150 },
       blast: {},
-      'staggering-blast': { push: 0.6, pct: 52 },
+      // D-0582: Staggering Blast 52 → 85 and Withering Blast 60 → 90, the range's edges (solo.ts weeks 1-8 at 1.5★: the clock 40 → 23%
+      // and 25 → 19%, won 75 → 88% and 82 → 91%; the 15% line is not met inside the range: a Magic merc alone against a boss);
+      // 3 Magic on balance.ts's plain fight 46 → 67% against 3 Melee's 59 (L12: 62 → 85 against 79), the class pct left at 110
+      'staggering-blast': { push: 0.6, pct: 85 },
       'quick-blasts': { cd: 2.5 },
-      'withering-blast': { noHeal: 6, pct: 60 }, // D-0575: the 6 s kept (it bridges the 5 s cooldown; at 4 s Magic on Regenerating won 16%, not 24%)
+      'withering-blast': { noHeal: 6, pct: 90 }, // D-0575: the 6 s kept (it bridges the 5 s cooldown; at 4 s Magic on Regenerating won 16%, not 24%)
       // D-0575: Spirit's help × 1.5 (heal 0.1, regrow 0.045, ward 0.15), as the foes' hits against merc HP: the same share given back
-      'mending-strike': { heal: 0.15 },
-      'soothing-strike': { regrow: 0.0675 },
-      'warding-strike': { ward: 0.225 },
-      'rallying-strike': { rally: 0.16, pct: 100 },
+      // D-0582: × 4/3 (heal 0.15 → 0.2, regrow 0.0675 → 0.09, ward 0.225 → 0.3, rally 0.16 → 0.2): a Mending heal 5.8% → 7.7% of an
+      // equal-level merc's HP; balance.ts plain fight: 2 Melee + Spirit 54 → 61% against 3 Melee's 59% (L12: 74 → 77 against 79),
+      // Melee + 2 Spirit 41 → 45% (L12: 58 → 62), so two healers stay under one
+      'mending-strike': { heal: 0.2 },
+      'soothing-strike': { regrow: 0.09 },
+      'warding-strike': { ward: 0.2 }, // D-0582 move parity: 0.3 → 0.2, the range's edge (2 Melee + it 80 → 69% at L5, 94 → 85% at L12; the Spirit middle 60 / 78)
+      'rallying-strike': { rally: 0.2, pct: 100 },
       plain: {},
     } as Record<string, MoveRules>,
     nominalPct: { class: 200, plain: 100 }, // D-0556 item 9, D-0561 item 10: Power counts a class attack at 200%/s, the plain hit 100
@@ -707,9 +725,10 @@ export const P = {
     // E-0207 (D-0561 item 10, recalibrated once for the rebuilt estimate; balance.ts --fit, sim ÷ estimate over mixed-class fights):
     // [fight length, foe damage a second] by the squad's size (the mercs who start the fight), then × each battle mod the quest has
     // D-0575: refit once after the pace (balance.ts --fit, the opening and foe hits 2.8; at 2.9 it reads within 0.99 to 1.01)
+    // D-0582: refit at foe hits 3.0 with D-0583's place passive in the estimate (it read 0.98 to 1.05; now 0.99 to 1)
     estimateCal: {
-      'squad 1': [1.17, 1.16], 'squad 2': [1.08, 1.15], 'squad 3': [1.09, 1.34],
-      Swarm: [0.97, 0.94], 'Single target': [0.99, 1.04], Evasive: [1.06, 0.96], Thorns: [1, 0.92], Regenerating: [1.07, 0.97],
+      'squad 1': [1.15, 1.17], 'squad 2': [1.09, 1.15], 'squad 3': [1.1, 1.41],
+      Swarm: [0.97, 0.93], 'Single target': [0.99, 1.03], Evasive: [1.07, 0.96], Thorns: [1, 0.91], Regenerating: [1.07, 0.98],
     } as Record<string, [number, number]>,
   },
 
@@ -738,7 +757,7 @@ export type Params = typeof P;
 
 /** D-0561 item 1: a class or move row (P.fight.classes, P.fight.moves): a fighter's rules are its class row with its move's laid over it. */
 export interface MoveRules {
-  cd?: number; pct?: number; tough?: number; sure?: boolean; all?: boolean; touch?: boolean;
+  cd?: number; pct?: number; tough?: number; sure?: boolean; all?: boolean; touch?: boolean; front?: number;
   cleave?: number; counter?: number; rage?: number; two?: boolean; weakest?: boolean; push?: number; noHeal?: number;
   heal?: number; regrow?: number; ward?: number; rally?: number;
 }

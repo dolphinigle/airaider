@@ -153,7 +153,7 @@ function dealCaptive(s: GameState, factor: number): CaptiveOffer {
     skill = pick(s.rng, Object.keys(from.skills) as SkillName[]);
     level = captiveReach(s, from, skill, Math.max(2, baseLevel(from, skill) + int(s.rng, c.captiveUp[0], c.captiveUp[1])));
     if (chance(s.rng, c.captiveCond)) {
-      const t = pick(s.rng, from.traits.filter(x => x.kind !== 'background'));
+      const t = pick(s.rng, from.traits.filter(x => x.kind !== 'background' && x.kind !== 'style')); // D-0584: a buyer never asks for a fighting style
       cond = { kind: t.kind === 'gender' ? 'gender' : t.kind === 'race' ? 'race' : 'trait', value: t.name };
     }
   } else {
