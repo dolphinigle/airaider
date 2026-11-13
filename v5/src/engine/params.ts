@@ -496,7 +496,9 @@ export const P = {
     difficultyThreat: { easy: 1, medium: 0.97, hard: 0.92 } as Record<string, number>, // D-0522 (E-0177 r3): medium 0.94 -> 0.97: on the world level the medium card sits a level under the old board's (world + 0 against squad + 1), so its foes take back a part level (taken odds spread 8 of 8 seeds, was 5 of 8 at 0.94) // BT-003 (E-0102): 1 / 1 / 0.95 left medium at 50-63% from week 26 and hard at 33-44% (verified on seeds 5-8); a threat step of 0.03 moves a card's shown odds by about 6 points; medium 0.97 -> 0.94 after seeds 5-8 read medium 48-57% in weeks 11-80 // BT-003 (E-0101): was 1 / 1.1 / 1; medium's 1.1 sat above hard's 1 though hard has two mods and four fights, so the ladder was flat
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
     // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)
-    sizeThreat: [1.4, 1.12, 1] as number[],
+    // E-0207 follow-up (D-0556): squad 1 1.4 -> 1: the founder now has one attack (was two abilities on two 4★ skills), so a solo fight ran
+    // 1.4x long: week-1 solo quests reached the clock in 6 to 53% of fights by move (Guarded Strike 38-53%), at 1 in 2 to 29%
+    sizeThreat: [1, 1.12, 1] as number[],
     drops: { easy: 1, medium: 2, hard: 3 } as Record<string, number>, // balance.md
     goodsDropShare: 0.25,    // balance.md: a quarter of the drops are goods bundles
     goldDropShare: 0.3,      // D-0426 item 4 (Claude's reading: "quest drops are mostly gold and goods"): a plain drop slot pays its share as gold this often (it stays in the budget's gold), so Unknowns are 45% of the slots (were 75%)

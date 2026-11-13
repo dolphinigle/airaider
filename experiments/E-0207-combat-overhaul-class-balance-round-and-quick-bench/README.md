@@ -101,6 +101,47 @@ The coordinator ruled a third number: every foe's HP in a boss fight × 1.4 (`P.
 
 Deaths per 100 weeks 0.8 on both runs (main 1.7 and 0). Not raised to 2.1: quest gold and rungs sit inside 15% of main on the coordinator's line (the 2 x 60 gold, the rungs at 120). Missed: the first rung lands in week 5 on seed 1 (line: by week 4); seed 2 drops to 16 rungs at 60 (40% of its mercs Morale-walled).
 
+## Follow-up: solo fights in weeks 1 to 8
+
+The stage builder's GUI run (seed 7, week 1: the founder alone, Melee Guarded Strike, against 4 foes) took 35 s and reached the clock. `solo.ts`: every squad-1 quest on the week-1 boards of seeds 1-40 (120 quests, levels 1-3, their real battle mods, foe counts and boss nodes), every Melee, Ranged and Magic move and the plain hit, at the founder's 4½★ (mods rolled at that star) and a plain recruit's 1½★, merc level = the quest level, each fight from full HP, three runs a fight.
+
+Before, every move ran long solo (Quick Shots 6 to 12% at the clock, Guarded Strike 38 to 53%): BT-003's squad-1 factor (foe HP and hits × 1.4: "the founder alone out-fights the table") was set when the founder fought with two abilities on two 4★ skills; with one attack it made a solo fight 1.4× long. The one number: `P.quest.sizeThreat[0]` 1.4 → 1 (the coordinator's option a; the factor scales the foes' hits too, so solo fights are also a little easier).
+
+| move | star | mean s (before → after) | reach the clock | won |
+|---|---|---|---|---|
+| Guarded Strike | 4.5 | 39.2 → 30.4 | 38% → 24% | 94% → 97% |
+| Guarded Strike | 1.5 | 43.8 → 33.9 | 53% → 29% | 90% → 97% |
+| Cleaving Strike | 4.5 | 33.9 → 26.4 | 32% → 15% | 91% → 97% |
+| Cleaving Strike | 1.5 | 37.7 → 29.2 | 37% → 21% | 88% → 97% |
+| Quick Strikes | 4.5 | 29.0 → 21.8 | 18% → 7% | 96% → 98% |
+| Quick Strikes | 1.5 | 32.7 → 24.6 | 21% → 10% | 93% → 98% |
+| Counter Strike | 4.5 | 26.5 → 19.9 | 16% → 6% | 95% → 98% |
+| Counter Strike | 1.5 | 30.9 → 23.4 | 22% → 10% | 92% → 98% |
+| Furious Strike | 4.5 | 34.5 → 28.2 | 31% → 20% | 96% → 98% |
+| Furious Strike | 1.5 | 38.0 → 31.1 | 40% → 23% | 94% → 98% |
+| Quick Shots | 4.5 | 21.5 → 16.5 | 6% → 2% | 98% → 99% |
+| Quick Shots | 1.5 | 24.5 → 18.5 | 12% → 2% | 97% → 98% |
+| Heavy Shot | 4.5 | 24.7 → 19.9 | 11% → 4% | 98% → 99% |
+| Heavy Shot | 1.5 | 28.7 → 21.4 | 20% → 5% | 97% → 98% |
+| Double Shot | 4.5 | 25.3 → 18.9 | 13% → 5% | 95% → 98% |
+| Double Shot | 1.5 | 28.9 → 21.8 | 16% → 9% | 91% → 98% |
+| Finishing Shot | 4.5 | 25.8 → 19.8 | 13% → 4% | 98% → 99% |
+| Finishing Shot | 1.5 | 29.5 → 22.3 | 18% → 7% | 95% → 98% |
+| Staggering Shot | 4.5 | 31.5 → 24.0 | 19% → 10% | 96% → 98% |
+| Staggering Shot | 1.5 | 36.6 → 27.9 | 32% → 15% | 93% → 98% |
+| Blast | 4.5 | 26.9 → 21.9 | 21% → 15% | 87% → 95% |
+| Blast | 1.5 | 31.6 → 27.0 | 29% → 23% | 76% → 91% |
+| Staggering Blast | 4.5 | 43.0 → 38.5 | 56% → 41% | 63% → 82% |
+| Staggering Blast | 1.5 | 46.7 → 44.8 | 63% → 53% | 50% → 71% |
+| Quick Blasts | 4.5 | 24.0 → 18.4 | 16% → 8% | 92% → 97% |
+| Quick Blasts | 1.5 | 27.8 → 22.0 | 21% → 15% | 85% → 96% |
+| Withering Blast | 4.5 | 35.8 → 31.6 | 42% → 30% | 74% → 88% |
+| Withering Blast | 1.5 | 38.8 → 36.5 | 48% → 41% | 63% → 80% |
+| Improvised Strike | 4.5 | 50.3 → 43.7 | 82% → 55% | 59% → 89% |
+| Improvised Strike | 1.5 | 50.3 → 43.7 | 82% → 55% | 59% → 89% |
+
+After the fix, at or under about 5%: Quick Shots, Heavy Shot, Double Shot and Finishing Shot (4½★); 6 to 15%: Quick Strikes, Counter Strike, Double and Finishing Shot (1½★), Staggering Shot, Quick Blasts, Blast at 4½★; well over: Guarded Strike (24 to 29%), Furious Strike (20 to 23%), Cleaving Strike (15 to 21%), Blast at 1½★ (23%), Withering Blast (30 to 41%), Staggering Blast (41 to 53%) and the plain hit (55%, half strength by design). The rest is the low-%/s moves whose rule pays in a squad (a guard, a cleave, a push, a no-heal) and Magic alone (no Tough in front); the coordinator's option b (each such move's %/s) would bring them under, one number a move; not done here (one number).
+
 ## Verdict
 
 One round lands D-0561's lines but one: one-class squads within 9 (L5) and 10 (L12) points, each trait's class visibly ahead (Magic on Swarm 58 against 27, Ranged on Evasive 48 against 23, Thorns cutting Melee 51 to 15), normal fights 18 to 21 s in played games with 2% of no-Spirit fights at the clock, one healer giving back about a quarter of the damage taken. Boss fights ran 20 to 25 s at first (a boss fight's foe totals equal a normal fight's); the coordinator's third number, boss-fight HP × 1.4, brings them to about 30 s and the economy back to within 7% of main (follow-up above). The foes' damage needed 2.0 (not 1 ÷ 0.55 = 1.82) to keep the quick bench near main, because Spirit's heals and the shorter fights made the same damage easier to carry.
