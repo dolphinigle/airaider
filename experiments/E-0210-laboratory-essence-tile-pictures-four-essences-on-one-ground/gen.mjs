@@ -1,4 +1,4 @@
-// E-0208 (D-0574, D-0570): the Laboratory now makes all four essences; one 3x3 sheet of its tile pictures on its own ground.
+// E-0210 (D-0574, D-0570): the Laboratory now makes all four essences; one 3x3 sheet of its tile pictures on its own ground.
 // E-0205's gen.mjs (the D-0550 / D-0560 3x3 top-view recipe), one sheet, model gpt-image-2.5-sunburst (D-0570), low 1024x1024,
 // cells cropped with an 8 px inset to 325 px JPEG.
 //   node gen.mjs   one real API call; raw/sheet.png, raw/prompt.txt, raw/cells/laboratory-<key>.jpg; cost appended to cost.json

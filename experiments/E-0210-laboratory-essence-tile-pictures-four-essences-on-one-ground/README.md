@@ -1,5 +1,5 @@
 ---
-id: E-0208
+id: E-0210
 title: Laboratory essence tile pictures: four essences on one ground, one gpt-image-2.5-sunburst low sheet
 date: 2026-11-13
 status: done              # planned | running | done | abandoned
