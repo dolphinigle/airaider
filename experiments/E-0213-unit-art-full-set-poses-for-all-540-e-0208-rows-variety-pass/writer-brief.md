@@ -57,3 +57,4 @@ Short: the table, rows written, errors left (should be 0), anything you could no
 - In narrow boxes (everything but splash and attack) a long weapon is never held level, the wind-up included: upright or angled.
 - A row with no real weapon still needs an attack that reads: a thrown tool, a swung prop, a burst from the trade's own kit.
 - When the sheet's expression names something the outfit lacks (a veil, glasses), put it in `face` rather than dropping it.
+- Keep your helper scripts in a scratch folder of your own with a unique name (two writers once shared a script path and wrote rows into each other's file), and check before each save that it writes only your table's file.
