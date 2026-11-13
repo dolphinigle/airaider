@@ -1,0 +1,1487 @@
+[
+ {
+  "key": "two-handed-heavy",
+  "skill": "Two-handed heavy",
+  "class": "Melee",
+  "from": "Two-handed",
+  "action": "edit",
+  "name": "Catkin hammer sergeant",
+  "body": "hunk",
+  "archetype_family": "hot-blooded hero",
+  "twist": "boisterous senpai who adopts every recruit, teaches all the wrong lessons",
+  "personality": "boisterous, big-hearted, a little dim; adopts every recruit as his junior and teaches them all the wrong lessons",
+  "expression": "a big open-mouthed laugh, eyes crinkling with affection",
+  "clothing_family": "military",
+  "clothing_subtype": "regimental coat worn open",
+  "clothing": "a teal regimental coat with the sleeves torn off, hanging open over his hairy chest, bronze buttons, bronze bracers, a wide brown leather belt, tight brown leather pants with a visible bulge at the crotch, heavy iron-capped boots",
+  "colors": [
+   [
+    "regiment teal",
+    "#2a7a78"
+   ],
+   [
+    "bronze",
+    "#a8783a"
+   ],
+   [
+    "buttermilk",
+    "#f0e2c0"
+   ]
+  ],
+  "furry": "ears",
+  "gear": "a massive iron warhammer",
+  "change": "family only: Two-handed heavy was golden himbo in three races (rule 7 spread); his boisterous-senpai twist is the hot-blooded hero kind; military quota moved here off the crossbow and firearm rows, worn open; recoloured off the human rust-red/iron-grey scheme"
+ },
+ {
+  "key": "two-handed-graceful",
+  "skill": "Two-handed graceful",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Catkin nodachi drifter",
+  "body": "lean",
+  "archetype_family": "cool guy",
+  "twist": "settles every duel in one draw, then naps where he stood",
+  "personality": "unhurried, laconic, unbothered, lethal",
+  "expression": "a half-lidded, unbothered look",
+  "clothing_family": "revealing",
+  "clothing_subtype": "kimono open to the waist",
+  "clothing": "a charcoal kimono worn open to the waist over his lean black-furred panther chest, a red obi sash, hakama tied tight at the hips with a visible bulge at the crotch, straw sandals on bare paws",
+  "colors": [
+   [
+    "charcoal",
+    "#2e2d33"
+   ],
+   [
+    "obi red",
+    "#b3202e"
+   ],
+   [
+    "steel blue",
+    "#6f8aa6"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a very long nodachi drawn in one smooth arc and held with easy finesse",
+  "change": "new row for the Two-handed graceful style"
+ },
+ {
+  "key": "polearm",
+  "skill": "Polearm",
+  "class": "Melee",
+  "from": "Polearm",
+  "action": "keep",
+  "name": "Catkin literal lancer",
+  "body": "hunk",
+  "archetype_family": "loyal retainer",
+  "twist": "lancer who obeys every order to the letter, jokes included",
+  "personality": "loyal, earnest, deadpan; obeys every order to the letter, jokes included",
+  "expression": "a dead-serious, wide-eyed stare",
+  "clothing_family": "armored",
+  "clothing_subtype": "lamellar",
+  "clothing": "jade-lacquered lamellar scale armor with gold-lacquered edges: a lamellar cuirass laced with crimson cord over his broad chest, gold-edged lamellar shoulder guards, his thick furry arms bare to the jade bracers, a split lamellar skirt over fitted dark trousers with a visible bulge at the crotch, gold-lacquered greaves",
+  "colors": [
+   [
+    "jade green",
+    "#2f8a6a"
+   ],
+   [
+    "gold lacquer",
+    "#c9a13a"
+   ],
+   [
+    "crimson cord",
+    "#a8242c"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a long halberd with a jade-lacquered shaft and a crimson tassel",
+  "change": ""
+ },
+ {
+  "key": "weapon-and-shield",
+  "skill": "Weapon and shield",
+  "class": "Melee",
+  "from": "Weapon and Shield",
+  "action": "edit",
+  "name": "Catkin banner shield",
+  "body": "bara",
+  "archetype_family": "loyal retainer",
+  "twist": "sworn shield of the company's banner-bearer who steps in front of every arrow meant for him",
+  "personality": "silent, devoted, steady; never leaves his charge's side",
+  "expression": "a calm, set jaw and a steady, unblinking gaze",
+  "clothing_family": "armored",
+  "clothing_subtype": "plate",
+  "clothing": "brass-trimmed full plate: a broad steel breastplate over his huge chest, layered pauldrons, steel gauntlets and greaves, his thick furry upper arms bare between pauldron and gauntlet, an oxblood surcoat skirt, fitted black breeches with a visible bulge at the crotch under brass-trimmed tassets",
+  "colors": [
+   [
+    "polished steel",
+    "#a9b0b8"
+   ],
+   [
+    "brass",
+    "#b8913a"
+   ],
+   [
+    "oxblood",
+    "#6e1f2e"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a broadsword and a tall oxblood kite shield with a brass rim, three broken arrows stuck in its face",
+  "change": "persona: Weapon and shield was stoic warrior in three races (rule 7 spread)"
+ },
+ {
+  "key": "dual-wield",
+  "skill": "Dual wield",
+  "class": "Melee",
+  "from": "Dual Wield",
+  "action": "keep",
+  "name": "Catkin sai rogue",
+  "body": "lean",
+  "archetype_family": "sly rogue",
+  "twist": "rowdy river-pirate who duels for drinks, never pays the tab",
+  "personality": "rowdy, sly, boastful; duels for drinks and never pays the tab",
+  "expression": "a sly, crooked grin with one fang out",
+  "clothing_family": "skintight",
+  "clothing_subtype": "armored bodysuit",
+  "clothing": "a skintight sleeveless teal leather bodysuit hugging his lean chest and thighs, with a visible bulge at the crotch, riveted gunmetal plates on the shoulders and forearms, his furry upper arms bare between them, a red pirate sash knotted at the hip, soft wrapped boots",
+  "colors": [
+   [
+    "teal leather",
+    "#1f8a8a"
+   ],
+   [
+    "ruddy orange",
+    "#b5582a"
+   ],
+   [
+    "gunmetal",
+    "#4a4e55"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a pair of steel sai and a dented tankard hooked on his belt",
+  "change": ""
+ },
+ {
+  "key": "single-weapon",
+  "skill": "Single weapon",
+  "class": "Melee",
+  "from": "Single Weapon",
+  "action": "edit",
+  "name": "Catkin rapier duelist",
+  "body": "hunk",
+  "archetype_family": "gentleman",
+  "twist": "courtly duelist, scary when his honor is touched",
+  "personality": "courtly, gracious, gallant; terrifying the moment his honor is touched",
+  "expression": "a polite, gracious smile with cold, narrowed eyes",
+  "clothing_family": "military",
+  "clothing_subtype": "buttoned officer's coat",
+  "clothing": "a fitted burgundy officer's coat buttoned to the throat with gold epaulettes, cut close over his broad chest, the sleeves ending at the elbow over his seal-brown furry forearms, fitted burgundy breeches with a visible bulge at the crotch, tall black cuffed boots",
+  "colors": [
+   [
+    "burgundy",
+    "#7a1f2e"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ],
+   [
+    "seal brown",
+    "#4a3022"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a rapier with a steel cup hilt and a white dueling glove tucked in his belt",
+  "change": "military quota moved here, fitted: a courtly officer-duelist"
+ },
+ {
+  "key": "unarmed",
+  "skill": "Unarmed",
+  "class": "Melee",
+  "from": "Unarmed",
+  "action": "keep",
+  "name": "Catkin arena champion",
+  "body": "bara",
+  "archetype_family": "showman",
+  "twist": "arena champion who plays the crowd's villain",
+  "personality": "theatrical, cocky, loud; plays the crowd's villain and soaks up the boos",
+  "expression": "a big villainous sneer with fangs bared",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "wrestling trunks",
+  "clothing": "black wrestling trunks with gold trim and a visible bulge at the crotch, a crimson sash knotted at the hip with its ends trailing, crimson hand wraps to the forearm, black ankle wraps, bare paws",
+  "colors": [
+   [
+    "black",
+    "#1a1a1c"
+   ],
+   [
+    "crimson",
+    "#b01e2c"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "his wrapped fists and a gold champion's belt slung over one shoulder",
+  "change": ""
+ },
+ {
+  "key": "natural-weapons",
+  "skill": "Natural weapons",
+  "class": "Melee",
+  "from": "Berserk",
+  "action": "edit",
+  "name": "Catkin feral raider",
+  "body": "bara",
+  "archetype_family": "wild barbarian",
+  "twist": "silent grinning raider who purrs once the blood starts",
+  "personality": "silent, wild, battle-crazed; grins without a word and purrs once the blood starts",
+  "expression": "a wide, silent, fanged grin, eyes wild",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "loincloth and strap",
+  "clothing": "a dark fur loincloth with a visible bulge at the crotch, a single diagonal leather strap with iron rings across his furry chest, iron-studded bracers, fur-wrapped shins, bare paws",
+  "colors": [
+   [
+    "bone white",
+    "#e8e0cc"
+   ],
+   [
+    "iron grey",
+    "#6b6f75"
+   ],
+   [
+    "dark leather",
+    "#3a2a1e"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "no weapon: he fights with his hooked claws, his fangs and a lashing jaguar tail",
+  "change": "Berserk row reused for Natural weapons: the greataxe goes, he fights with claws and fangs"
+ },
+ {
+  "key": "unorthodox-melee",
+  "skill": "Unorthodox",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Catkin frying-pan brawler",
+  "body": "musclegut",
+  "archetype_family": "nice guy",
+  "twist": "fights with his grandmother's cast-iron pan and apologises to every dent",
+  "personality": "friendly, cheerful, polite even mid-brawl",
+  "expression": "a friendly, apologetic grin",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "straining work shirt and apron",
+  "clothing": "a cream linen shirt straining over his round belly and broad calico furry chest, sleeves rolled, a green check apron tied high, tight brown trousers with a visible bulge at the crotch, wooden clogs",
+  "colors": [
+   [
+    "calico orange",
+    "#e08a3a"
+   ],
+   [
+    "cream",
+    "#efe5cf"
+   ],
+   [
+    "check green",
+    "#4a8a4a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a huge cast-iron frying pan swung like a mace",
+  "change": "new row for the Unorthodox style"
+ },
+ {
+  "key": "bow",
+  "skill": "Bow",
+  "class": "Ranged",
+  "from": "Shooting",
+  "action": "edit",
+  "name": "Catkin rooftop archer",
+  "body": "hunk",
+  "archetype_family": "lecher",
+  "twist": "rooftop archer who shoots love notes to the barmaids and arrows at everyone else",
+  "personality": "flirty, cocky, playful; a dead shot",
+  "expression": "a flirty, lopsided grin, one eye closed to aim",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "hunter's cloak and laced jerkin",
+  "clothing": "a hooded olive hunter's cloak with the hood pushed back off his ears, a brown leather jerkin laced closed over a linen shirt with the sleeves rolled to the elbow over his striped furry forearms, a red ribbon favour tied round his bicep, fitted brown trousers with a visible bulge at the crotch, tall soft boots",
+  "colors": [
+   [
+    "olive",
+    "#5f6b2e"
+   ],
+   [
+    "saddle brown",
+    "#6a4528"
+   ],
+   [
+    "faded royal blue",
+    "#4a5f8a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a tall yew longbow and a quiver of arrows at his hip, a rolled love note tied to one arrow",
+  "change": "the old Shooting row becomes Bow: crossbow swapped for a longbow; persona moved from stoic exile (Bow was stoic warrior in three races, and his exile twist echoed the human knight)"
+ },
+ {
+  "key": "crossbow",
+  "skill": "Crossbow",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Catkin pavise arbalester",
+  "body": "hunk",
+  "archetype_family": "strict perfectionist",
+  "twist": "drills his squad until all their bolts land in one hole",
+  "personality": "stern, exacting, proud; purrs only at a perfect volley",
+  "expression": "a stern stare under the cap peak, whiskers bristling",
+  "clothing_family": "armored",
+  "clothing_subtype": "breastplate and kettle hat",
+  "clothing": "a riveted steel breastplate over a padded navy jack, a steel kettle hat between his ears, steel gauntlets, tight white breeches with a visible bulge at the crotch, tall black boots",
+  "colors": [
+   [
+    "regiment navy",
+    "#1f2a4e"
+   ],
+   [
+    "tiger orange",
+    "#e07a22"
+   ],
+   [
+    "brass",
+    "#c09a42"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a heavy steel crossbow with a goat's-foot lever, a tall painted pavise planted beside him",
+  "change": "new row for the Crossbow style"
+ },
+ {
+  "key": "throwing",
+  "skill": "Throwing",
+  "class": "Ranged",
+  "from": "Throwing",
+  "action": "keep",
+  "name": "Catkin knife juggler",
+  "body": "hunk",
+  "archetype_family": "genki",
+  "twist": "loud festival knife-juggler who never stops grinning",
+  "personality": "loud, sunny, show-off; never stops grinning, even mid-fight",
+  "expression": "a huge open-mouthed grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "crop vest",
+  "clothing": "a short mustard-yellow crop vest open over his furry chest and belly, violet ribbons tied round his furry biceps, a bell on a cord at his neck, fitted brown pants with a visible bulge at the crotch, soft brown boots",
+  "colors": [
+   [
+    "mustard yellow",
+    "#d4a72c"
+   ],
+   [
+    "violet",
+    "#6a3a8a"
+   ],
+   [
+    "brown",
+    "#6a4528"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a bandolier of throwing knives slung across his hips",
+  "change": ""
+ },
+ {
+  "key": "firearm",
+  "skill": "Firearm",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Catkin lion hand-cannoneer",
+  "body": "bara",
+  "archetype_family": "showman",
+  "twist": "fires his hand cannon as much for the bang as the hit, and bows to the smoke",
+  "personality": "loud, vain, theatrical, fearless",
+  "expression": "a roaring, toothy grin, mane flared",
+  "clothing_family": "revealing",
+  "clothing_subtype": "powder apron over bare chest",
+  "clothing": "a leather powder apron over his bare furry lion chest, a black powder bandolier across it, tight black breeches with a visible bulge at the crotch, cuffed boots",
+  "colors": [
+   [
+    "artillery blue",
+    "#34588a"
+   ],
+   [
+    "gun brass",
+    "#b8923a"
+   ],
+   [
+    "smoke grey",
+    "#7a7a80"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a short brass hand cannon braced on his hip, a smouldering match cord",
+  "change": "new row for the Firearm style"
+ },
+ {
+  "key": "unorthodox-ranged",
+  "skill": "Unorthodox",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Catkin blowpipe stalker",
+  "body": "hunk",
+  "archetype_family": "bishop cynic",
+  "twist": "jungle exile who poisons his darts and his employer's wine with equal care",
+  "personality": "quiet, cold, watchful; a cruel sense of humour",
+  "expression": "a narrow-eyed, knowing smirk",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "loincloth",
+  "clothing": "a leaf-green loincloth over snug shorts with a visible bulge at the crotch, a dart pouch on a cord across his bare spotted ocelot furry chest, painted arm bands, bare paws",
+  "colors": [
+   [
+    "jungle green",
+    "#2a6a3a"
+   ],
+   [
+    "ocelot gold",
+    "#d0a85e"
+   ],
+   [
+    "poison purple",
+    "#7a2a8a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a long carved blowpipe and a pouch of feathered darts",
+  "change": "new row for the Unorthodox style"
+ },
+ {
+  "key": "fire-magic",
+  "skill": "Fire",
+  "class": "Magic",
+  "from": "Fire Magic",
+  "action": "keep",
+  "name": "Catkin pyromancer",
+  "body": "bara",
+  "archetype_family": "hot-blooded hero",
+  "twist": "hothead tsundere pyromancer who yells at the people he saves",
+  "personality": "hot-blooded, brave, loud, tsundere; yells at every person he saves",
+  "expression": "a furious scowl, mouth open mid-yell, cheeks flushed",
+  "clothing_family": "revealing",
+  "clothing_subtype": "belly window",
+  "clothing": "a sleeveless scarlet battle-robe with gold flame trim, cut with a window over his furry belly, his thick furry arms and shoulders bare, a wide black sash, fitted black trousers with a visible bulge at the crotch, scarlet-laced boots",
+  "colors": [
+   [
+    "scarlet",
+    "#c4161c"
+   ],
+   [
+    "black",
+    "#1a1a1c"
+   ],
+   [
+    "flame gold",
+    "#d9a520"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a fire tome bound in black iron, its pages smoldering",
+  "change": ""
+ },
+ {
+  "key": "frost-magic",
+  "skill": "Frost",
+  "class": "Magic",
+  "from": "Frost Magic",
+  "action": "keep",
+  "name": "Catkin drowsy frost mage",
+  "body": "slender",
+  "archetype_family": "lazy slacker",
+  "twist": "snow-leopard who freezes the river only to nap on it",
+  "personality": "lazy, drowsy, unbothered; freezes the river only to nap on it",
+  "expression": "a sleepy half-lidded look mid-yawn",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted long coat",
+  "clothing": "a fitted white long coat buttoned high to the collar and cut close to his slim waist, its sleeves pushed up over his rosetted furry forearms, a loose charcoal scarf, tight charcoal breeches with a visible bulge at the crotch, soft white knee boots",
+  "colors": [
+   [
+    "white",
+    "#f2f2ee"
+   ],
+   [
+    "ice blue",
+    "#8fd8f5"
+   ],
+   [
+    "charcoal",
+    "#33363b"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a frost-rimed crystal wand",
+  "change": ""
+ },
+ {
+  "key": "lightning-magic",
+  "skill": "Lightning",
+  "class": "Magic",
+  "from": "Lightning Magic",
+  "action": "edit",
+  "name": "Catkin storm-caller",
+  "body": "hunk",
+  "archetype_family": "earnest rookie",
+  "twist": "self-taught storm-caller who overcharges every spell and laughs when it works",
+  "personality": "eager, earnest, overexcited; overcharges every spell",
+  "expression": "a broad, eager grin",
+  "clothing_family": "skintight",
+  "clothing_subtype": "bodysuit under open coat",
+  "clothing": "a skintight sleeveless storm-blue battle-mage bodysuit from chest to ankle, hugging his broad chest and thighs, with a visible bulge at the crotch, under a short open storm-blue coat with short sleeves and silver lightning stitching, his furry forearms bare, amber-buckled boots",
+  "colors": [
+   [
+    "storm blue",
+    "#2a4fa8"
+   ],
+   [
+    "silver",
+    "#c0c4cc"
+   ],
+   [
+    "amber",
+    "#e0a020"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a brass-capped oak staff with a crackling crystal at its tip",
+  "change": "adults: \"apprentice\" read young"
+ },
+ {
+  "key": "dark-magic",
+  "skill": "Dark",
+  "class": "Magic",
+  "from": "Dark Magic",
+  "action": "keep",
+  "name": "Catkin void cultist",
+  "body": "hunk",
+  "archetype_family": "zealot",
+  "twist": "fervent void cultist preaching doom, tips barmaids in gold",
+  "personality": "fervent, zealous, grandly generous; preaches the end of the world and tips barmaids in gold",
+  "expression": "a wide-eyed, fervent preacher's grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "coat open to the waist",
+  "clothing": "a long black coat with deep-teal lining worn open to the waist over his furry chest, gold chains crossing his chest, a gold void-eye clasp at the collar, tight black trousers with a visible bulge at the crotch, black buckled boots",
+  "colors": [
+   [
+    "black",
+    "#16141a"
+   ],
+   [
+    "deep teal",
+    "#1f6a6a"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a black tome bound in chains and a fat purse of gold coins at his belt",
+  "change": ""
+ },
+ {
+  "key": "elemental-magic",
+  "skill": "Elemental",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Catkin storm-and-ember spellslinger",
+  "body": "hunk",
+  "archetype_family": "genki",
+  "twist": "can't sit still, so he casts fire, frost and lightning in one breath",
+  "personality": "hyper, cheerful, loud; impossible to bore",
+  "expression": "a wide, toothy grin, ears perked",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open sleeveless robe",
+  "clothing": "an open sleeveless robe in fire, frost and storm colour panels over his bare spotted serval chest, rune bracers, tight leggings with a visible bulge at the crotch, soft boots",
+  "colors": [
+   [
+    "serval gold",
+    "#d9a84a"
+   ],
+   [
+    "frost teal",
+    "#3ab0b8"
+   ],
+   [
+    "spark violet",
+    "#8a4ad0"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "bare clawed hands throwing a twisting braid of fire, frost and lightning",
+  "change": "new row for the Elemental style"
+ },
+ {
+  "key": "blood-magic",
+  "skill": "Blood",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Catkin blood priest",
+  "body": "bara",
+  "archetype_family": "sadistic villain",
+  "twist": "purring hemomancer who licks the knife clean before every spell",
+  "personality": "silky, cruel, playful; toys with his prey",
+  "expression": "a slow, cruel, fanged smile",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "harness",
+  "clothing": "a crimson leather harness crossed over his bare furry caracal chest, a black loincloth over tight black shorts with a visible bulge at the crotch, gold arm rings, red-stained wraps on his paws",
+  "colors": [
+   [
+    "blood red",
+    "#8c1020"
+   ],
+   [
+    "caracal tan",
+    "#c8925a"
+   ],
+   [
+    "ritual gold",
+    "#c8a038"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a curved bronze ritual knife, blood rising off it in whipping crimson threads",
+  "change": "new row for the Blood style"
+ },
+ {
+  "key": "unorthodox-magic",
+  "skill": "Unorthodox",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Catkin tarot card-reader",
+  "body": "musclegut",
+  "archetype_family": "lazy slacker",
+  "twist": "tavern card-reader who lets the cards choose his spells so he never has to",
+  "personality": "lazy, smug, lucky, sleepy-voiced",
+  "expression": "a sleepy, smug half-smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted waistcoat",
+  "clothing": "a fitted midnight-blue brocade waistcoat buttoned tight over his round belly and furry chest, a loose cream shirt, a fringed rose shawl, tight black trousers with a visible bulge at the crotch, rings on his claws",
+  "colors": [
+   [
+    "tarot midnight",
+    "#20204a"
+   ],
+   [
+    "star gold",
+    "#e0c050"
+   ],
+   [
+    "rose",
+    "#c0506a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "card magic: a fanned tarot deck, glowing cards flying from his paw like blades",
+  "change": "new row for the Unorthodox style"
+ },
+ {
+  "key": "fae",
+  "skill": "Fae",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Catkin nine-lives trickster",
+  "body": "hunk",
+  "archetype_family": "smiling schemer",
+  "twist": "bargained with the fae for nine lives and is behind on the payments",
+  "personality": "grinning, slippery, charming; always talking his way out",
+  "expression": "an impossibly wide, mischievous grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open waistcoat, no shirt",
+  "clothing": "a violet-striped waistcoat hanging open over his grey tabby furry chest with no shirt, a silver pocket-watch chain, tight violet-and-grey striped trousers with a visible bulge at the crotch, bare paws",
+  "colors": [
+   [
+    "trickster violet",
+    "#6a3aa0"
+   ],
+   [
+    "tabby grey",
+    "#8e8a90"
+   ],
+   [
+    "moon pink",
+    "#e090b8"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "fae glamour: he flickers between three grinning copies of himself, and the real one strikes",
+  "change": "new row for the Fae style"
+ },
+ {
+  "key": "holy",
+  "skill": "Holy",
+  "class": "Spirit",
+  "from": "Holy Magic",
+  "action": "keep",
+  "name": "Catkin sun priest",
+  "body": "bear",
+  "archetype_family": "gentle giant",
+  "twist": "shy giant who stammers blessings but never misses a wounded man",
+  "personality": "shy, gentle, stammering; never misses a wounded man",
+  "expression": "a shy, warm smile, ears slightly lowered",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "robes",
+  "clothing": "loose white sun-priest robes with gold sun embroidery at the hem and collar, wide sleeves falling back from his thick furry forearms, a saffron-orange sash under his round belly, a gold-trimmed saffron-orange stole, sandals",
+  "colors": [
+   [
+    "white",
+    "#f4f2ec"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ],
+   [
+    "saffron orange",
+    "#e08a1e"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a sun-headed golden staff",
+  "change": ""
+ },
+ {
+  "key": "spirit-nature",
+  "skill": "Nature",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Catkin lion-spirit shaman",
+  "body": "bear",
+  "archetype_family": "daddy",
+  "twist": "lazy pride father whose lion spirit does the hunting while he suns himself",
+  "personality": "lazy, warm, protective; a rumbling laugh",
+  "expression": "a lazy, contented smile",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "ceremonial tunic",
+  "clothing": "a long ochre ceremonial tunic closed to the throat over his big round frame, a thick lion-mane collar, a bone-bead sash, plain trousers, bare paws",
+  "colors": [
+   [
+    "savanna ochre",
+    "#c89a4a"
+   ],
+   [
+    "grass green",
+    "#7a9a3a"
+   ],
+   [
+    "dusk brown",
+    "#5a3a2a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a long carved staff, a great golden spirit lion pacing at his side",
+  "change": "new row for the Nature style"
+ },
+ {
+  "key": "faith",
+  "skill": "Faith",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Catkin scripture ascetic",
+  "body": "hunk",
+  "archetype_family": "kuudere",
+  "twist": "ascetic who has written a prayer for every life he has taken on strips round his arms, and is running out of arm",
+  "personality": "silent, devoted, serene, immovable",
+  "expression": "a serene, half-closed gaze",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted wrap tunic",
+  "clothing": "a fitted saffron wrap tunic crossed and belted tight over his sand-furred chest, the sleeves pushed up to show prayer-script strips wound round his forearms, fitted linen trousers with a visible bulge at the crotch, wrapped feet",
+  "colors": [
+   [
+    "temple bronze",
+    "#b07a3a"
+   ],
+   [
+    "lapis blue",
+    "#2a4a9a"
+   ],
+   [
+    "linen white",
+    "#f2ede0"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a hand prayer wheel spinning out ribbons of glowing script",
+  "change": "new row for the Faith style"
+ },
+ {
+  "key": "draconic",
+  "skill": "Draconic",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Catkin dragon-souled brawler",
+  "body": "bara",
+  "archetype_family": "jaded cynic",
+  "twist": "unwilling host who wants the dragon spirit out and keeps losing the argument",
+  "personality": "sour, sardonic, weary; argues with himself",
+  "expression": "a sour, put-upon scowl, eyes glowing red",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "loincloth, branded chest",
+  "clothing": "bare-chested, a glowing dragon brand burned across his ginger furry chest, a black loincloth over snug leather shorts with a visible bulge at the crotch, iron arm rings, bare paws",
+  "colors": [
+   [
+    "ember amber",
+    "#e0902a"
+   ],
+   [
+    "ash grey",
+    "#5c5a5e"
+   ],
+   [
+    "ginger cream",
+    "#f0d8b0"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "clawed fists; the brand on his chest flares into a red dragon spirit",
+  "change": "new row for the Draconic style"
+ },
+ {
+  "key": "animal-companion",
+  "skill": "Animal companion",
+  "class": "Spirit",
+  "from": "Animal Companion",
+  "action": "keep",
+  "name": "Catkin beast-pit survivor",
+  "body": "hunk",
+  "archetype_family": "bishop cynic",
+  "twist": "bitter beast-pit survivor who trusts only his tiger",
+  "personality": "bitter, guarded, cynical; snarls at kindness and trusts only his tiger",
+  "expression": "a bitter, suspicious glare, lip curled",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "harness with short kilt",
+  "clothing": "a crossed leather beast-handler's harness with rust-orange buckles over his furry chest, a short dark leather kilt split at the front over fitted leather shorts with a visible bulge at the crotch, leather forearm guards, wrapped shins, bare paws",
+  "colors": [
+   [
+    "dark leather",
+    "#3a2a1e"
+   ],
+   [
+    "rust orange",
+    "#c4581e"
+   ],
+   [
+    "iron grey",
+    "#6b6f75"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a coiled leather whip, with his big orange striped tiger companion at his side in every battle pose",
+  "change": ""
+ },
+ {
+  "key": "unorthodox-spirit",
+  "skill": "Unorthodox",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Catkin spirit-lantern keeper",
+  "body": "bara",
+  "archetype_family": "gentle giant",
+  "twist": "big quiet keeper of a paper lantern full of ghost cats he walks home each night",
+  "personality": "quiet, gentle, patient, a little eerie",
+  "expression": "a soft, faraway smile",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "travelling robes",
+  "clothing": "long plain indigo travelling robes closed to the throat over his big frame, a straw hat on his back, a wide rope belt, wrapped shins and sandals",
+  "colors": [
+   [
+    "indigo",
+    "#2a3a6a"
+   ],
+   [
+    "lantern orange",
+    "#f09a3a"
+   ],
+   [
+    "ghost white",
+    "#e8eef2"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a paper lantern on a pole, ghostly cat spirits pouring out of it to pounce",
+  "change": "new row for the Unorthodox style"
+ },
+ {
+  "key": "nature",
+  "skill": "Nature",
+  "class": "Work",
+  "from": "Nature",
+  "action": "keep",
+  "name": "Catkin wild druid",
+  "body": "bara",
+  "archetype_family": "stoic warrior",
+  "twist": "stoic shaman who speaks for the forest, never for himself",
+  "personality": "stoic, solemn, patient; speaks for the forest, never for himself",
+  "expression": "a calm, solemn, distant gaze",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "moss mantle and hide wrap",
+  "clothing": "a mantle of thick green moss and strings of antler-bone beads over his shoulders and furry chest, a short brown hide wrap at the hips with a visible bulge at the crotch, a woven bark belt, bark-wrapped forearms, bare paws",
+  "colors": [
+   [
+    "moss green",
+    "#4f7a3a"
+   ],
+   [
+    "bark brown",
+    "#5a3e26"
+   ],
+   [
+    "amber",
+    "#d48a1e"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a tall gnarled oak staff crowned with antlers",
+  "change": ""
+ },
+ {
+  "key": "athletics",
+  "skill": "Athletics",
+  "class": "Work",
+  "from": "Athletics",
+  "action": "keep",
+  "name": "Catkin hill racer",
+  "body": "hunk",
+  "archetype_family": "innocent sweetheart",
+  "twist": "wide-eyed adventure-lover who races anyone to the next hill, cheers when he loses",
+  "personality": "innocent, sweet, eager, loves adventure; races anyone to the next hill and cheers when he loses",
+  "expression": "a big delighted grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "shirtless with bottoms",
+  "clothing": "shirtless, his spotted furry chest and belly on show, a sky-blue cloth sash knotted at the waist, tight dusty-khaki work trousers with a visible bulge at the crotch, leather wrist wraps, dusty work boots",
+  "colors": [
+   [
+    "cheetah gold",
+    "#d4a24a"
+   ],
+   [
+    "dusty khaki",
+    "#a89870"
+   ],
+   [
+    "sky blue",
+    "#4a8ac8"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a long-handled splitting axe",
+  "change": ""
+ },
+ {
+  "key": "mining",
+  "skill": "Mining",
+  "class": "Work",
+  "from": "Mining",
+  "action": "edit",
+  "name": "Catkin deep miner",
+  "body": "musclegut",
+  "archetype_family": "gentle giant",
+  "twist": "battering ram of a miner who digs anyone out of a cave-in",
+  "personality": "gentle, steady, unstoppable; digs anyone out of a cave-in",
+  "expression": "a calm, determined, kindly smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "cut-off undershirt and suspenders",
+  "clothing": "a sooty grey undershirt cut off at the ribs, his round furry belly bare below it, ochre work suspenders over the undershirt, slate-blue work trousers tight at the hips with a visible bulge at the crotch, a wide leather belt, heavy black boots",
+  "colors": [
+   [
+    "soot grey",
+    "#4a4a4e"
+   ],
+   [
+    "ochre",
+    "#c8952a"
+   ],
+   [
+    "slate blue",
+    "#4a5a72"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a big pickaxe, with a brass lantern hung on his belt",
+  "change": "setting: \"bulldozer\" is a modern machine word"
+ },
+ {
+  "key": "cooking",
+  "skill": "Cooking",
+  "class": "Work",
+  "from": "Cooking",
+  "action": "keep",
+  "name": "Catkin camp cook",
+  "body": "musclegut",
+  "archetype_family": "gentle giant",
+  "twist": "scarred scary camp cook humming lullabies, sneaks recruits extra meat",
+  "personality": "gruff-looking, gentle, motherly; hums lullabies and sneaks recruits extra meat",
+  "expression": "a scary scarred face softened by a small humming smile",
+  "clothing_family": "uniform, body-hugging",
+  "clothing_subtype": "service (chef)",
+  "clothing": "a snug white chef's coat buttoned tight over his broad chest and round belly, its sleeves rolled to the elbow over his orange furry forearms, a long slate-grey apron, a tall white toque, fitted grey trousers with a visible bulge at the crotch, heavy boots",
+  "colors": [
+   [
+    "chef white",
+    "#f2f2ee"
+   ],
+   [
+    "bright orange",
+    "#e07a2a"
+   ],
+   [
+    "slate grey",
+    "#4a4e55"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a long filleting knife and a whole fish on a wooden board",
+  "change": ""
+ },
+ {
+  "key": "crafting",
+  "skill": "Crafting",
+  "class": "Work",
+  "from": "Crafting",
+  "action": "edit",
+  "name": "Catkin tinker bruiser",
+  "body": "bara",
+  "archetype_family": "craftsman",
+  "twist": "rugged tinker who grins at every broken thing",
+  "personality": "rugged, cheerful, handy; grins at every broken thing",
+  "expression": "a beaming, eager grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "sleeveless tank",
+  "clothing": "a sweat-damp sleeveless canvas shirt straining over his chest, a copper-buckled tool harness across his pecs, navy work pants fitted at the hips with a visible bulge at the crotch, a tool belt, scuffed boots",
+  "colors": [
+   [
+    "canvas tan",
+    "#c8b088"
+   ],
+   [
+    "navy",
+    "#1f2d55"
+   ],
+   [
+    "copper",
+    "#b8693a"
+   ]
+  ],
+  "furry": "ears",
+  "gear": "a tool belt and a hand drill",
+  "change": "setting: \"tank top\" is modern"
+ },
+ {
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "class": "Work",
+  "from": "Tailoring",
+  "action": "keep",
+  "name": "Catkin flirting tailor",
+  "body": "lean",
+  "archetype_family": "lecher",
+  "twist": "silver-tongued tailor who flirts through every fitting",
+  "personality": "charming, silver-tongued, flirty; flirts through every fitting",
+  "expression": "a charming smirk and a wink",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "corset vest over fitted shirt",
+  "clothing": "a lavender corset vest laced tight over a high-collared fitted plum silk shirt, the silk sleeves pushed up over his lilac-grey furry forearms, a tape measure worn like a sash, fitted plum trousers with a visible bulge at the crotch, pointed silver-buckled shoes",
+  "colors": [
+   [
+    "lavender",
+    "#a68ac8"
+   ],
+   [
+    "plum",
+    "#5a2a4a"
+   ],
+   [
+    "silver",
+    "#c0c4cc"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a pair of long silver shears and a pincushion on his wrist",
+  "change": ""
+ },
+ {
+  "key": "survival",
+  "skill": "Survival",
+  "class": "Work",
+  "from": "Survival",
+  "action": "edit",
+  "name": "Catkin stray ranger",
+  "body": "bara",
+  "archetype_family": "jaded cynic",
+  "twist": "hoarder who sells spare rations, gives his own away in winter",
+  "personality": "grumbling, stingy, cynical; sells his spare rations and gives his own away in winter",
+  "expression": "a grumpy, suspicious squint",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open fringed vest",
+  "clothing": "a fringed buckskin hunter's vest hanging open over his furry chest, a grey wolf-pelt cloak over one shoulder, a rust-red neckerchief, fitted buckskin trousers with a visible bulge at the crotch, fur-wrapped boots",
+  "colors": [
+   [
+    "buckskin",
+    "#a07a4a"
+   ],
+   [
+    "wolf grey",
+    "#7d7a74"
+   ],
+   [
+    "rust red",
+    "#a8432a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a hunting bow, a skinning knife at his belt and a bulging ration pack strapped to his back",
+  "change": "family only: five of six races had a bishop-cynic Survival row; his stingy-but-generous grumbling reads jaded cynic"
+ },
+ {
+  "key": "artistry",
+  "skill": "Artistry",
+  "class": "Work",
+  "from": "Performance",
+  "action": "keep",
+  "name": "Catkin starstruck bard",
+  "body": "hunk",
+  "archetype_family": "hero otaku",
+  "twist": "starstruck bard singing ballads of the company's mercs to their faces",
+  "personality": "starstruck, earnest, gushing; sings ballads of the company's mercs to their faces",
+  "expression": "an awestruck, beaming grin",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted silk shirt",
+  "clothing": "a fitted deep-magenta silk shirt laced shut at the throat and tucked in, the full sleeves rolled to the elbow over his spotted furry forearms, a wide gold sash, tight black leather pants with a visible bulge at the crotch, black knee boots",
+  "colors": [
+   [
+    "deep magenta",
+    "#9a1f5e"
+   ],
+   [
+    "black leather",
+    "#1e1a18"
+   ],
+   [
+    "gold",
+    "#d9a520"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a gold-inlaid fiddle and bow",
+  "change": ""
+ },
+ {
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "class": "Work",
+  "from": "Negotiation",
+  "action": "edit",
+  "name": "Catkin market crier",
+  "body": "musclegut",
+  "archetype_family": "genki",
+  "twist": "jolly market crier who haggles at the top of his voice until the whole square is laughing",
+  "personality": "loud, cheerful, quick-tongued; never lets a crowd go quiet",
+  "expression": "a huge, beaming grin, mouth open mid-shout",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "market trader's smock",
+  "clothing": "a loose orange-and-cream striped market smock belted over his round furry belly, a wide-brimmed feathered hat between his ears, a coin apron, fitted brown trousers with a visible bulge at the crotch, buckled shoes",
+  "colors": [
+   [
+    "market orange",
+    "#e8822a"
+   ],
+   [
+    "awning blue",
+    "#3a7ac8"
+   ],
+   [
+    "smock cream",
+    "#f2e6cc"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a brass hand bell and a pair of merchant's scales",
+  "change": "persona and look: Negotiation was a smiling schemer in a fine coat in four races (rule 7 spread)"
+ },
+ {
+  "key": "leadership",
+  "skill": "Leadership",
+  "class": "Work",
+  "from": "Leadership",
+  "action": "edit",
+  "name": "Catkin mercenary captain",
+  "body": "musclegut",
+  "archetype_family": "hot-blooded hero",
+  "twist": "roaring captain who leads from the front because he can't stand waiting",
+  "personality": "loud, brave, impatient, warm-hearted; first over every wall",
+  "expression": "a roaring, fanged battle grin",
+  "clothing_family": "armored",
+  "clothing_subtype": "battered plate",
+  "clothing": "battered steel plate: a dented breastplate over his round belly, one big pauldron, short mail sleeves over his shaggy furry arms, steel tassets over fitted green breeches with a visible bulge at the crotch, steel greaves, a long forest-green cape",
+  "colors": [
+   [
+    "battered steel",
+    "#8a9098"
+   ],
+   [
+    "forest green",
+    "#2f6a3a"
+   ],
+   [
+    "russet",
+    "#a8582a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a broad longsword raised to wave the company on",
+  "change": "persona only: his letter-writing father twist doubled the elf commander's; look kept, letters dropped from gear"
+ },
+ {
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "class": "Work",
+  "from": "Intimidation",
+  "action": "edit",
+  "name": "Catkin debt collector",
+  "body": "bara",
+  "archetype_family": "heartless sellsword",
+  "twist": "debt collector who'd break his own brother's arm for a fee",
+  "personality": "cold, mercenary, merciless; would break his own brother's arm for a fee",
+  "expression": "a cold, flat stare with a thin, cruel smile",
+  "clothing_family": "armored",
+  "clothing_subtype": "chain-wrapped fur armor",
+  "clothing": "a hide cuirass trimmed with dark fur and wrapped in iron chains, a spiked iron pauldron on one shoulder, his thick furry arms bare, iron-studded bracers, a bruise-purple sash, tight dark leather pants with a visible bulge at the crotch, iron-capped boots",
+  "colors": [
+   [
+    "iron",
+    "#5a5e66"
+   ],
+   [
+    "bruise purple",
+    "#5a2a5a"
+   ],
+   [
+    "bone",
+    "#e6dcc6"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a spiked iron cudgel and a debt ledger chained to his belt",
+  "change": "colours: black, blood red and iron was the intimidation scheme in five races"
+ },
+ {
+  "key": "lore",
+  "skill": "Lore",
+  "class": "Work",
+  "from": "Lore",
+  "action": "keep",
+  "name": "Catkin bookish scholar",
+  "body": "bear",
+  "archetype_family": "strict perfectionist",
+  "twist": "burly pedant who corrects the contract's spelling mid-ambush",
+  "personality": "pedantic, exacting, stern; corrects the contract's spelling mid-ambush",
+  "expression": "a stern, disapproving frown over the spectacles",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "academy gown",
+  "clothing": "a tweed academy scholar's gown with a crimson hood at the back, worn over a white linen shirt with rolled sleeves and a buttoned brown waistcoat that strains over his belly, the gown's wide sleeves pushed back over his thick ginger-striped furry forearms, fitted brown trousers, polished buckled shoes",
+  "colors": [
+   [
+    "tweed brown",
+    "#6a5a40"
+   ],
+   [
+    "academy crimson",
+    "#8a1f2a"
+   ],
+   [
+    "brass",
+    "#b8913a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a heavy brass-bound tome and a quill",
+  "change": ""
+ },
+ {
+  "key": "smithing",
+  "skill": "Smithing",
+  "class": "Work",
+  "from": "Smithing",
+  "action": "keep",
+  "name": "Catkin village smith",
+  "body": "bara",
+  "archetype_family": "golden himbo",
+  "twist": "beaming lunk forging free horseshoes, can't price a sword",
+  "personality": "cheerful, simple, generous; forges free horseshoes and can't price a sword",
+  "expression": "a big dopey, beaming grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "smith's apron",
+  "clothing": "a heavy brown leather smith's apron over his furry chest, its open sides showing his spotted furry flanks, tight soot-black leather work trousers with a visible bulge at the crotch, thick leather forge gauntlets, heavy boots",
+  "colors": [
+   [
+    "forge leather",
+    "#6a4528"
+   ],
+   [
+    "soot black",
+    "#1e1a18"
+   ],
+   [
+    "ember orange",
+    "#e06a1a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a big forge hammer and iron tongs holding a glowing horseshoe",
+  "change": ""
+ },
+ {
+  "key": "roguery",
+  "skill": "Roguery",
+  "class": "Work",
+  "from": "Roguery",
+  "action": "keep",
+  "name": "Catkin gang boss",
+  "body": "hunk",
+  "archetype_family": "bad boy",
+  "twist": "back-alley gang boss who robs nobles and pays the gang's widows",
+  "personality": "cocky, rebellious, loyal to his own; robs nobles and pays the gang's widows",
+  "expression": "a cocky smirk with one fang showing",
+  "clothing_family": "skintight",
+  "clothing_subtype": "thief's leathers",
+  "clothing": "tight sleeveless black thief's leathers laced loosely up the front, open at the collar over the small white patch of chest fur, his furry arms bare, a wine-red scarf worn loose at the neck, fingerless black gloves, tight black leather pants with a visible bulge at the crotch, steel-buckled soft boots",
+  "colors": [
+   [
+    "black leather",
+    "#1a1a1c"
+   ],
+   [
+    "wine red",
+    "#7a1f2e"
+   ],
+   [
+    "steel",
+    "#a9b0b8"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a long steel dirk and a ring of stolen keys",
+  "change": ""
+ },
+ {
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "class": "Work",
+  "from": "Animal Handling",
+  "action": "edit",
+  "name": "Catkin trail drover",
+  "body": "bear",
+  "archetype_family": "jaded cynic",
+  "twist": "world-weary drover in his prime, dusty and sun-faded, who swears horses beat people",
+  "personality": "jaded, gruff, dry, weary; swears horses beat people",
+  "expression": "a weary, unimpressed squint",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "work shirt and bandana",
+  "clothing": "a faded-indigo work shirt buttoned to the collar and straining over his barrel chest, the sleeves rolled up over his patched furry forearms, a dusty-red bandana at his neck, a saddle-brown leather vest, plain brown trousers with a visible bulge at the crotch, worn riding boots",
+  "colors": [
+   [
+    "faded indigo",
+    "#3a4a6a"
+   ],
+   [
+    "saddle brown",
+    "#7a4a2a"
+   ],
+   [
+    "dusty red",
+    "#a8432a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a long drover's whip and a coiled lead rope",
+  "change": "adults: no old catkin men; "
+ },
+ {
+  "key": "doctor",
+  "skill": "Doctor",
+  "class": "Work",
+  "from": "Doctor",
+  "action": "keep",
+  "name": "Catkin field surgeon",
+  "body": "hunk",
+  "archetype_family": "genius scientist",
+  "twist": "reckless genius surgeon, stitches mid-battle",
+  "personality": "brilliant, reckless, manic; stitches wounds mid-battle",
+  "expression": "a manic, focused grin",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted surgeon's coat",
+  "clothing": "a fitted charcoal surgeon's coat cut close to his torso, its sleeves pushed to the elbow over his chocolate furry forearms, a tight oxblood shirt beneath, fitted black trousers with a visible bulge at the crotch, a brass-buckled belt, tall boots",
+  "colors": [
+   [
+    "charcoal grey",
+    "#3e4248"
+   ],
+   [
+    "oxblood",
+    "#6e1f22"
+   ],
+   [
+    "brass",
+    "#b8913a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a bone saw, a curved needle with gut thread and a leather surgeon's satchel",
+  "change": ""
+ },
+ {
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "class": "Work",
+  "from": "Alchemy",
+  "action": "edit",
+  "name": "Catkin guild-expelled alchemist",
+  "body": "musclegut",
+  "archetype_family": "genius scientist",
+  "twist": "master alchemist thrown out of the guild for sneering at every guild master",
+  "personality": "brilliant, elitist, sneering; scorns every guild master",
+  "expression": "a superior, sneering half-smile, nose raised",
+  "clothing_family": "skintight",
+  "clothing_subtype": "buckled jerkin and vial harness",
+  "clothing": "a snug buckled charcoal leather alchemist's jerkin stretched over his broad chest and round belly, the sleeves rolled over his grey furry forearms, a leather strap harness of glowing vials across his chest, tight charcoal breeches with a visible bulge at the crotch, heavy buckled boots",
+  "colors": [
+   [
+    "charcoal",
+    "#33363b"
+   ],
+   [
+    "leather brown",
+    "#6a4528"
+   ],
+   [
+    "toxic green",
+    "#6ac83a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a bubbling green flask and a brass-bound recipe book",
+  "change": "adults: \"prodigy\" read too young; setting: the one-piece work suit read as a boilersuit"
+ }
+]

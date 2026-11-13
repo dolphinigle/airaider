@@ -1,0 +1,596 @@
+[
+ {
+  "table": "human-man",
+  "key": "mining",
+  "problem": "[setting] Color name 'safety orange' (modern hi-vis) plus a tight 'undershirt' read as modern workwear",
+  "fix": "Rename the color 'lantern orange' and make the undershirt 'a sweat-dark sleeveless linen shirt'"
+ },
+ {
+  "table": "human-man",
+  "key": "survival",
+  "problem": "[setting] 'olive drab' is a WWI-era army color term",
+  "fix": "Rename it 'lichen olive' (color name and shirt)"
+ },
+ {
+  "table": "elf-man",
+  "key": "survival",
+  "problem": "[setting] 'olive drab' color name (modern army term)",
+  "fix": "Rename it 'moss olive'"
+ },
+ {
+  "table": "orc-man",
+  "key": "bow",
+  "problem": "[setting] 'olive-drab hooded jerkin' / 'olive drab' color (modern army term)",
+  "fix": "Rename it 'reed olive' in clothing and colors"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "athletics",
+  "problem": "[setting] Color 'worn denim blue' with 'worn blue work trousers' will draw jeans",
+  "fix": "Make them 'woad-dyed canvas work breeches', color 'woad blue'"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "doctor",
+  "problem": "[setting] 'a red cross armband' is the modern Red Cross emblem",
+  "fix": "Replace with 'a red healer's sash knotted at the hip'"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "unorthodox-ranged",
+  "problem": "[setting] 'shoulder-braced harpoon launcher', yellow oilskin coat and cable-knit jumper read as a 20th-century trawlerman",
+  "fix": "Hand-thrown barbed whaling harpoon on a rope; a tarred sailcloth coat round his waist and a tight wool sea-smock"
+ },
+ {
+  "table": "orc-man",
+  "key": "lightning-magic",
+  "problem": "[setting] 'copper-coil rod' reads as a Tesla coil / steampunk device",
+  "fix": "'an iron rod bound in copper rune bands, crackling with sparks'"
+ },
+ {
+  "table": "orc-man",
+  "key": "alchemy",
+  "problem": "[setting] 'white lab coat' and color 'lab white' are modern",
+  "fix": "'a long stained linen alchemist's smock worn open', color 'linen white'"
+ },
+ {
+  "table": "catkin-man",
+  "key": "mining",
+  "problem": "[setting] Twist 'bulldozer of a miner' is a modern machine word that can leak into the prompt",
+  "fix": "'a battering ram of a miner who digs anyone out of a cave-in'"
+ },
+ {
+  "table": "orc-man",
+  "key": "animal-companion",
+  "problem": "[setting] Twist/personality 'bulldozer' (modern machine)",
+  "fix": "'a battering ram when he charges in on his boar'"
+ },
+ {
+  "table": "catkin-man",
+  "key": "crafting",
+  "problem": "[setting] 'tank top' is a modern garment word",
+  "fix": "'a sweat-damp sleeveless canvas shirt straining over his chest'"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "throwing",
+  "problem": "[setting] 'crop top' reads modern streetwear",
+  "fix": "'a short sleeveless teal tunic knotted up at the ribs'"
+ },
+ {
+  "table": "catkin-man",
+  "key": "alchemy",
+  "problem": "[setting] 'one-piece work suit buckled down the front' draws a modern boilersuit",
+  "fix": "'a snug buckled leather alchemist's jerkin and tight breeches'"
+ },
+ {
+  "table": "elf-man",
+  "key": "crossbow",
+  "problem": "[setting] 'lever-fed bolt magazine' reads like a rifle",
+  "fix": "'a slim elven repeating crossbow with a wooden bolt hopper on top'"
+ },
+ {
+  "table": "orc-man",
+  "key": "mining",
+  "problem": "[setting] 'steel-toed boots' are modern safety boots (also elf smithing)",
+  "fix": "'iron-capped boots' here and in elf-man smithing"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "frost-magic",
+  "problem": "[setting] Twist still says 'warm cocoa' while personality says 'spiced milk'",
+  "fix": "Twist: 'leaves warm spiced milk by your tent'"
+ },
+ {
+  "table": "elf-man",
+  "key": "elemental-magic",
+  "problem": "[hotness] Mature elder in full layered robes and soft slippers, a second robed ancient sage beside elf lore: plain and unappealing",
+  "fix": "Silver-haired but muscular archmage, robe open to the waist over a lean chest, boots; family e.g. 'lecher' or 'cool guy'"
+ },
+ {
+  "table": "orc-man",
+  "key": "faith",
+  "problem": "[hotness] Old chieftain-priest fully covered in prayer robes and sandals, next to robed orc lore: the least hot row in the table",
+  "fix": "Mature but broad-chested priest: sleeveless prayer robe belted tight over his chest, ash-paint on bare arms"
+ },
+ {
+  "table": "human-man",
+  "key": "negotiation",
+  "problem": "[hotness] Plain row with silk shirt unbuttoned to show his chest and gold chain; 4 of 5 human plain rows (throwing, animal-companion, negotiation, doctor) open the chest, so 'plain' no longer exists",
+  "fix": "Button negotiation's and doctor's shirts to the collar; keep the hotness in the tailored fit"
+ },
+ {
+  "table": "catkin-man",
+  "key": "animal-handling",
+  "problem": "[adults] 'world-weary old drover': rule 6, no mature catkin men",
+  "fix": "Drop 'old': 'world-weary drover in his prime, dusty and sun-faded'"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "alchemy",
+  "problem": "[adults] Family 'ancient sage' on a dragonkin implies an elder (no mature dragonkin men)",
+  "fix": "Family 'genius scientist' or 'narcissist'; keep the 'invented half the elixirs' twist"
+ },
+ {
+  "table": "catkin-man",
+  "key": "alchemy",
+  "problem": "[adults] 'prodigy alchemist', 'elite prodigy' read as a teen genius",
+  "fix": "'Catkin guild-expelled alchemist': a master thrown out for sneering at every guild master"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "lightning-magic",
+  "problem": "[adults] 'eager apprentice', clumsy, sweet, sheepish grin, 'singed apprentice's primer': youthful cues",
+  "fix": "Make him a grown hedge-mage who never finished his training; drop the primer, add a scarred jaw"
+ },
+ {
+  "table": "elf-man",
+  "key": "athletics",
+  "problem": "[adults] Lean elf who is bashful, blushes when he wins, 'a little flushed': elf + lean + blushing reads young",
+  "fix": "Body hunk, drop the blushing: 'cocky veteran climber who has never lost a race'"
+ },
+ {
+  "table": "elf-man",
+  "key": "doctor",
+  "problem": "[adults] Slender + clumsy + innocent sweetheart + 'trips over his own bandages' reads young",
+  "fix": "Weary, deft medic with a mature face: family 'kuudere' or 'daddy', no clumsiness"
+ },
+ {
+  "table": "elf-man",
+  "key": "animal-companion",
+  "problem": "[adults] Lean + innocent sweetheart + 'naive about towns' on an elf reads young",
+  "fix": "Weathered falconer: crow's feet and a scar, 'distrusts towns' instead of 'naive'"
+ },
+ {
+  "table": "human-man",
+  "key": "animal-handling",
+  "problem": "[adults] 'dreams of knighthood' with a 'battered wooden practice sword' reads squire-aged",
+  "fix": "'thirty-year-old stable hand who still dreams of knighthood', gear: a notched old arming sword"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "fire-magic",
+  "problem": "[adults] Lean + 'runaway circus fire-breather': 'runaway' suggests a teen",
+  "fix": "'circus fire-breather who walked out on his ringmaster'"
+ },
+ {
+  "table": "elf-man",
+  "key": "holy",
+  "problem": "[adults] Earnest-rookie elf, 'underdog desperate to prove' himself: on an elf face this drifts young",
+  "fix": "Add mature cues: 'a late convert at forty', a strong jaw"
+ },
+ {
+  "table": "orc-man",
+  "key": "holy",
+  "problem": "[style] Gear is only 'a holy censer on a chain': that reads as Faith (devotion), not Holy radiance, and blurs with orc faith",
+  "fix": "'a gold censer pouring radiant holy light, a halo of sunfire round his raised hand'"
+ },
+ {
+  "table": "human-man",
+  "key": "dark-magic",
+  "problem": "[style] Named 'blood prince', crimson scheme and a ritual dagger: reads as Blood magic and collides with the new human blood-magic row",
+  "fix": "Rename 'Human shadow prince'; gear 'black shadow tendrils coiling from his ringed hand'"
+ },
+ {
+  "table": "human-man",
+  "key": "crafting",
+  "problem": "[style] Work row carries 'a hand-cranked brass repeating crossbow' that reads as the Crossbow style",
+  "fix": "Gear: 'a half-built brass siege-engine model and a heavy engineer's hammer'"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "natural-weapons",
+  "problem": "[style] Twist says he wears his broken shackles as trophies, but no shackles appear in clothing or gear",
+  "fix": "Add 'broken iron manacles with dangling chain links on both wrists'"
+ },
+ {
+  "table": "catkin-man",
+  "key": "draconic",
+  "problem": "[persona] Second hothead 'hot-blooded hero' yelling/snarling, beside fire-magic's yelling hothead (4 hot-blooded heroes in catkin)",
+  "fix": "Family 'jaded cynic': an unwilling host who wants the dragon spirit out and keeps losing the argument"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "unorthodox-melee",
+  "problem": "[persona] Second forgetful golden-himbo lunk (two-handed-heavy 'forgets every battle plan'; 3 himbos in wolfkin); colors near survival",
+  "fix": "Family 'showman': festival meteor-hammer performer; recolor away from mustard"
+ },
+ {
+  "table": "orc-man",
+  "key": "elemental-magic",
+  "problem": "[persona] Musclegut jolly mage in a robe slipping off his shoulders, a twin of orc fire-magic; plus a drumstick in a table already full of food rows",
+  "fix": "Hunk or bara in skintight rune leathers, family 'cool guy'; drop the drumstick"
+ },
+ {
+  "table": "orc-man",
+  "key": "spirit-nature",
+  "problem": "[persona] Third boar in the orc table (beast-form boar mane, boar-rider companion)",
+  "fix": "Make the spirit a great stag or a mammoth"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "spirit-nature",
+  "problem": "[persona] Bark kilt, bare scaled chest, forest spirits: a twin of dragonkin nature (bark kilt, vine cloak, forest god)",
+  "fix": "Move it off bark: revealing, e.g. an open moss-green hooded mantle over a bare chest, mossy scales"
+ },
+ {
+  "table": "human-man",
+  "key": "leadership",
+  "problem": "[persona] Personality 'jovial, roars the charge' but expression 'a commanding, imperious look'",
+  "fix": "Expression: 'a roaring, jovial grin'"
+ },
+ {
+  "table": "elf-man",
+  "key": "mining",
+  "problem": "[persona] Bishop-cynic 'sells the crew out, then comes back' repeats in 5 rows (human dual-wield, elf mining, orc dark-magic, wolfkin survival, dragonkin roguery)",
+  "fix": "Elf mining twist: 'claim-jumper who stakes every mine before the company finds it'"
+ },
+ {
+  "table": "orc-man",
+  "key": "dark-magic",
+  "problem": "[persona] Same 'sells out the crew, then comes back' cynic twist as human dual-wield and dragonkin roguery",
+  "fix": "'gutter hexer who curses anyone who looks down on him, and keeps a list'"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "dual-wield",
+  "problem": "[persona] Same key, same heartless-sellsword family and same joke as elf dual-wield ('itemised bill')",
+  "fix": "'sellsword who fights for whoever is losing, because they pay double'"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "athletics",
+  "problem": "[persona] Golden-himbo log hauler who 'can't count pay': repeats human athletics (himbo log hauler) and elf two-handed-heavy ('can't count his own pay')",
+  "fix": "Make him a river-ferry hauler, family 'tsundere' or 'showman', no pay joke"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "negotiation",
+  "problem": "[persona] 'loan shark' smiling schemer, same as human negotiation (loan shark, smiling schemer, same coat look)",
+  "fix": "Family 'gentleman': 'horse-fair dealer who swears on his mother for every sale'"
+ },
+ {
+  "table": "human-man",
+  "key": "polearm",
+  "problem": "[persona] Heartless-sellsword halberdier, same as wolfkin polearm (heartless-sellsword halberdier)",
+  "fix": "Family 'bad boy': 'landsknecht carouser who drinks his pay before the battle and fights hungover'"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "unarmed",
+  "problem": "[persona] Showman arena champion in fight shorts and a championship belt, same as catkin unarmed",
+  "fix": "'harbour bare-knuckle boxer', family 'stoic warrior' or 'bad boy', no belt"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "frost-magic",
+  "problem": "[persona] 'ice king' kuudere with a lonely heart, same as elf frost-magic ('ice king', kuudere, secretly lonely)",
+  "fix": "Family 'cool guy': 'winter envoy who negotiates truces in a blizzard'"
+ },
+ {
+  "table": "elf-man",
+  "key": "fire-magic",
+  "problem": "[persona] 'sadistic prince whose affection comes as burns' near-copies human dark-magic 'sadistic prince whose affection comes as cruelty'",
+  "fix": "'branded torturer-courtier who signs his name in scorch marks'"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "lore",
+  "problem": "[persona] Pedant 'corrects every bard mid-song' repeats elf lore (heckles bards' war songs) and orc lore (corrects war stories)",
+  "fix": "'maps every battlefield to the inch and bills for the copies'"
+ },
+ {
+  "table": "human-man",
+  "key": "smithing",
+  "problem": "[persona] 'scowls at any praise' with 'a grumpy scowl with a faint blush' near-copies wolfkin smithing tsundere ('growls when thanked, then blushes', same expression)",
+  "fix": "Human smith: 'cocky, sings at the anvil', expression 'a sweaty, proud grin'"
+ },
+ {
+  "table": "elf-man",
+  "key": "intimidation",
+  "problem": "[persona] 'presses a flower from every battlefield' echoes human intimidation 'tends a rose garden between beatings'",
+  "fix": "'keeps a silent tally of every man who ran from him, and lets them'"
+ },
+ {
+  "table": "orc-man",
+  "key": "animal-handling",
+  "problem": "[persona] 'the flock follows him everywhere' repeats dragonkin animal-handling 'the herd follows unwhistled'",
+  "fix": "'shepherd who names every sheep after a fallen comrade'"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "cooking",
+  "problem": "[persona] 'protective camp papa who feeds his own' repeats orc cooking camp dad; feed-the-recruits twist in 4 races (human, catkin, orc, dragonkin); look and colors (white apron, mustard, red bandana) repeat elf and wolfkin cooking",
+  "fix": "Family 'showman': 'pit-roast master who cooks with his own breath'; recolor e.g. charcoal, flame red, bone"
+ },
+ {
+  "table": "orc-man",
+  "key": "intimidation",
+  "problem": "[persona] Name 'debt-breaker' repeats catkin intimidation 'debt collector' (and the debt/finger motif of human negotiation)",
+  "fix": "Rename 'Orc oathkeeper enforcer' to match his oath-breaker twist"
+ },
+ {
+  "table": "elf-man",
+  "key": "crossbow",
+  "problem": "[near-repeat] All 6 crossbow rows are the same military look: buttoned regimental jacket, peaked cap, huge gauntlets, cross-belt",
+  "fix": "Skintight forest leathers with a pavise slung on his back; move elf military to leadership or weapon-and-shield"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "crossbow",
+  "problem": "[near-repeat] All 6 crossbow rows are the same military look: buttoned regimental jacket, peaked cap, huge gauntlets, cross-belt",
+  "fix": "Armored: brigandine and a pavise; move wolfkin military to leadership"
+ },
+ {
+  "table": "orc-man",
+  "key": "crossbow",
+  "problem": "[near-repeat] All 6 crossbow rows are the same military look: buttoned regimental jacket, peaked cap, huge gauntlets, cross-belt",
+  "fix": "Revealing siege-crew look: open leather jerkin, bare arms, sweat; move orc military to leadership"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "crossbow",
+  "problem": "[near-repeat] All 6 crossbow rows are the same military look: buttoned regimental jacket, peaked cap, huge gauntlets, cross-belt",
+  "fix": "Armored: an open-faced helm and brigandine; dragonkin military is already on leadership, give the second to weapon-and-shield"
+ },
+ {
+  "table": "human-man",
+  "key": "firearm",
+  "problem": "[near-repeat] Firearm is 'military coat open over a bare chest' in 5 races; human and orc are near twins (open coat, red sash, cuffed boots, tricorne)",
+  "fix": "Skimpy: shirtless powder-blackened musketeer with a bandolier and a tricorne; move the military row elsewhere"
+ },
+ {
+  "table": "catkin-man",
+  "key": "firearm",
+  "problem": "[near-repeat] Military officer coat open over the chest, the 5-race firearm default; colors also red-black-gold like catkin unarmed/fire-magic",
+  "fix": "Revealing/skimpy: bare-chested gunner with a powder apron; recolor e.g. artillery blue, brass, smoke grey"
+ },
+ {
+  "table": "orc-man",
+  "key": "firearm",
+  "problem": "[near-repeat] Open naval coat + red sash + cuffed boots + tricorne near-copies human firearm",
+  "fix": "Skimpy corsair: bare chest, a headscarf, a sash of pistols; no coat"
+ },
+ {
+  "table": "human-man",
+  "key": "draconic",
+  "problem": "[near-repeat] All 6 draconic rows are armored dragon-scale cuirasses with gold/wing pauldrons and a dragon spirit coiling round them",
+  "fix": "Revealing: open mantle over a bare chest tattooed with a dragon that flares alive; recolor to dragon green, bronze, bone (now near throwing and artistry)"
+ },
+ {
+  "table": "elf-man",
+  "key": "draconic",
+  "problem": "[near-repeat] All 6 draconic rows are armored dragon-scale cuirasses with gold/wing pauldrons and a dragon spirit coiling round them",
+  "fix": "Skintight scale-patterned silk, a dragon's-eye pendant; the pact burns as glowing runes on his skin"
+ },
+ {
+  "table": "catkin-man",
+  "key": "draconic",
+  "problem": "[near-repeat] All 6 draconic rows are armored dragon-scale cuirasses with gold/wing pauldrons and a dragon spirit coiling round them",
+  "fix": "Skimpy: bare chest with a glowing red dragon brand; recolor off red-black-gold"
+ },
+ {
+  "table": "orc-man",
+  "key": "draconic",
+  "problem": "[near-repeat] All 6 draconic rows are armored dragon-scale cuirasses with gold/wing pauldrons and a dragon spirit coiling round them",
+  "fix": "Revealing: open gold-trimmed coat over a bare chest, a crown of dragon horns"
+ },
+ {
+  "table": "elf-man",
+  "key": "faith",
+  "problem": "[near-repeat] All 6 faith rows hold up a relic/reliquary with prayer beads; 3 (human, elf, wolfkin) also wear 'pilgrim mail'",
+  "fix": "Penitent: bare-chested under an open grey mantle, scripture ribbons pinned to his skin, chains of vow"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "faith",
+  "problem": "[near-repeat] All 6 faith rows hold up a relic/reliquary with prayer beads; 3 (human, elf, wolfkin) also wear 'pilgrim mail'",
+  "fix": "Hymn-singing night-vigil knight: candles fixed to his pauldrons, a battered hymnal; no relic cage, no pilgrim mail"
+ },
+ {
+  "table": "catkin-man",
+  "key": "faith",
+  "problem": "[near-repeat] All 6 faith rows hold up a relic/reliquary with prayer beads; 3 (human, elf, wolfkin) also wear 'pilgrim mail'",
+  "fix": "Scripture-tattooed ascetic: prayers inked down his arms, a prayer wheel; no relic box"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "faith",
+  "problem": "[near-repeat] All 6 faith rows hold up a relic/reliquary with prayer beads; 3 (human, elf, wolfkin) also wear 'pilgrim mail'",
+  "fix": "Prayer-flag bearer: a pole strung with prayer flags snapping in the wind; no reliquary"
+ },
+ {
+  "table": "human-man",
+  "key": "spirit-nature",
+  "problem": "[near-repeat] Same 'ghostly blue spirit wolves' as wolfkin spirit-nature; 5 races share bare chest + pelt mantle + hide/bark kilt over snug shorts + giant spirit animal",
+  "fix": "Spirit ravens or a spirit stag; non-loincloth look, e.g. revealing open hide coat with feathers"
+ },
+ {
+  "table": "elf-man",
+  "key": "spirit-nature",
+  "problem": "[near-repeat] Pelt mantle + hide kilt over snug shorts + giant spirit animal: the 5-race shaman default",
+  "fix": "Revealing: open embroidered shaman's coat with antler-bead fringe, no kilt"
+ },
+ {
+  "table": "catkin-man",
+  "key": "spirit-nature",
+  "problem": "[near-repeat] Open hide vest + bone beads + hide kilt over snug shorts + giant spirit animal: the 5-race shaman default",
+  "fix": "Plain or body-hugging: a fitted ochre ceremonial tunic with a lion-mane collar"
+ },
+ {
+  "table": "elf-man",
+  "key": "blood-magic",
+  "problem": "[near-repeat] Skintight black leather laced with red cord + crimson coat + blood vials: the human/elf/orc/dragonkin blood default",
+  "fix": "Revealing: open white shirt with blood-soaked cuffs, blood sigils drawn on his bare chest"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "blood-magic",
+  "problem": "[near-repeat] Skintight black leather bodysuit laced with blood-red cord + crimson half-cape, a near-copy of elf blood-magic",
+  "fix": "Armored or military: blackened half-plate with blood runes on bare scaled arms"
+ },
+ {
+  "table": "elf-man",
+  "key": "holy",
+  "problem": "[near-repeat] Sun-headed/sun-disc mace: holy is a sun motif in 5 races and a sun mace in 3 (human, elf, wolfkin)",
+  "fix": "Gear: 'a radiant spear of white light'"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "holy",
+  "problem": "[near-repeat] Gold sun-headed mace, a third sun mace across the races",
+  "fix": "Gear: 'a great tower shield blazing with holy light'"
+ },
+ {
+  "table": "elf-man",
+  "key": "smithing",
+  "problem": "[near-repeat] All 6 smithing rows are a leather apron over a bare chest with 'a forge hammer and tongs' (word for word in 4)",
+  "fix": "Armorer: gear 'a planishing hammer and a half-finished elven helm'"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "smithing",
+  "problem": "[near-repeat] All 6 smithing rows are a leather apron over a bare chest with 'a forge hammer and tongs' (word for word in 4)",
+  "fix": "Bladesmith: gear 'a glowing blade lifted from the quench, steam rising'"
+ },
+ {
+  "table": "orc-man",
+  "key": "smithing",
+  "problem": "[near-repeat] All 6 smithing rows are a leather apron over a bare chest with 'a forge hammer and tongs' (word for word in 4)",
+  "fix": "Weaponsmith: gear 'a red-hot axe-head on the anvil and a sledge'"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "cooking",
+  "problem": "[near-repeat] Jolly foodie in a white apron, mustard trousers and red check neckerchief: the same persona, garments and colors as elf cooking",
+  "fix": "Change family (e.g. 'bad boy' smoke-pit butcher) and recolor away from mustard, white, red check"
+ },
+ {
+  "table": "elf-man",
+  "key": "doctor",
+  "problem": "[near-repeat] White coat open over a sage-green shirt: same look as human doctor and wolfkin doctor; a 'white coat' also reads modern",
+  "fix": "Barber-surgeon's leather apron over a rolled-sleeve linen shirt; recolor off white/sage"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "doctor",
+  "problem": "[near-repeat] White doctor's coat + sage-green vest + red: the third white-coat-and-sage doctor",
+  "fix": "Field-medic's leather jerkin, blood-spattered rolled sleeves; recolor off white/sage"
+ },
+ {
+  "table": "catkin-man",
+  "key": "two-handed-heavy",
+  "problem": "[near-repeat] Same hexes (rust red #a8432a, iron grey #6b6f75) and look (rust-red sleeveless top open over a hairy chest, iron-grey bracers) as human two-handed-heavy; also near catkin animal-companion",
+  "fix": "Recolor, e.g. teal, bronze, cream; change the top"
+ },
+ {
+  "table": "orc-man",
+  "key": "two-handed-heavy",
+  "problem": "[near-repeat] Same rust red #a8432a and iron grey #6b6f75 as human and catkin two-handed-heavy",
+  "fix": "Recolor, e.g. bone white, war-paint blue, black"
+ },
+ {
+  "table": "catkin-man",
+  "key": "intimidation",
+  "problem": "[near-repeat] Black/dark + blood red #8a1414 + iron: intimidation uses this scheme in 5 races",
+  "fix": "Recolor, e.g. bruise purple, iron, bone"
+ },
+ {
+  "table": "wolfkin-man",
+  "key": "intimidation",
+  "problem": "[near-repeat] Blood red #8a1414 + iron grey + black leather: the 5-race intimidation scheme, and a twin of wolfkin polearm (same #8a1414)",
+  "fix": "Recolor, e.g. bone, ash, ochre war paint"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "intimidation",
+  "problem": "[near-repeat] Black leather + iron + blood red #8a1414: the 5-race intimidation scheme",
+  "fix": "Recolor, e.g. emerald, black, silver to fit the gentleman enforcer"
+ },
+ {
+  "table": "catkin-man",
+  "key": "elemental-magic",
+  "problem": "[near-repeat] Skintight bodysuit under an open coat, the same subtype as catkin lightning-magic (and wolfkin elemental)",
+  "fix": "Revealing: open sleeveless robe in three color panels over a bare chest"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "unorthodox-melee",
+  "problem": "[near-repeat] 'anvil on a heavy chain' is the same idea as human 'anchor on a long chain'",
+  "fix": "'a blacksmith's anvil bolted to a long iron haft, swung like a maul'"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "crafting",
+  "problem": "[near-repeat] Gear 'a tool belt and a hand drill' word-for-word as catkin crafting, and both wear a tank top",
+  "fix": "Gear 'a clockwork crossbow lock he is tuning and a jeweller's loupe'; top 'a short sleeveless canvas smock riding up'"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "fire-magic",
+  "problem": "[near-repeat] Open red bolero with gold embroidery: the third bolero after wolfkin and orc artistry; colors red/gold/black near dragonkin polearm and artistry",
+  "fix": "Revealing fire-dancer's sash wrap across a bare chest; recolor e.g. flame orange, ash grey, gold"
+ },
+ {
+  "table": "human-man",
+  "key": "doctor",
+  "problem": "[colors] Crimson/white/sage near leadership's crimson/steel/white",
+  "fix": "Swap crimson for 'linen brown'"
+ },
+ {
+  "table": "elf-man",
+  "key": "animal-handling",
+  "problem": "[colors] Royal blue + gold + buff/white near weapon-and-shield's royal blue + gold + white",
+  "fix": "Recolor livery to 'hunter green, gold, buff'"
+ },
+ {
+  "table": "elf-man",
+  "key": "firearm",
+  "problem": "[colors] Hussar scarlet/gold/white near holy (crimson/bronze/white) and artistry (wine red/gold/cream)",
+  "fix": "Recolor to 'hussar green, silver, black'"
+ },
+ {
+  "table": "elf-man",
+  "key": "bow",
+  "problem": "[colors] Umber/pine green/brass near two-handed-heavy (forest green/rust/brown leather)",
+  "fix": "Recolor, e.g. 'grey-green, silver, charcoal'"
+ },
+ {
+  "table": "orc-man",
+  "key": "leadership",
+  "problem": "[colors] War red/black/iron near intimidation (black/blood red/steel)",
+  "fix": "Recolor, e.g. 'bone white, war red, bronze'"
+ },
+ {
+  "table": "orc-man",
+  "key": "smithing",
+  "problem": "[colors] Forge orange #e8641c + black + brown, same orange hex as fire-magic's ember orange + soot black",
+  "fix": "Recolor, e.g. 'bronze, slate, cream'"
+ },
+ {
+  "table": "dragonkin-man",
+  "key": "smithing",
+  "problem": "[colors] Ember orange #e8641c + iron grey + brown near two-handed-heavy (same ember orange + charcoal iron + black leather)",
+  "fix": "Recolor, e.g. 'copper, soot, cream'"
+ }
+]

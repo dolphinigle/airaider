@@ -1,0 +1,1487 @@
+[
+ {
+  "key": "two-handed-heavy",
+  "skill": "Two-handed heavy",
+  "class": "Melee",
+  "from": "Two-handed",
+  "action": "edit",
+  "name": "Orc warlord",
+  "body": "bara",
+  "archetype_family": "wild barbarian",
+  "twist": "boisterous warlord with a romantic heart",
+  "personality": "boisterous, loud, commanding, a romantic at heart",
+  "expression": "a domineering sneer, chin raised, looking down his nose",
+  "clothing_family": "armored",
+  "clothing_subtype": "barbarian fur and plate",
+  "clothing": "a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants with a visible bulge at the crotch, iron greaves and heavy boots",
+  "colors": [
+   [
+    "bone white",
+    "#ece4d0"
+   ],
+   [
+    "war-paint blue",
+    "#2a4a9a"
+   ],
+   [
+    "black",
+    "#18181a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a huge cleaver-bladed great-falchion",
+  "change": "counts: armoured to balance the families; recoloured off the human and catkin rust-red/iron-grey"
+ },
+ {
+  "key": "two-handed-graceful",
+  "skill": "Two-handed graceful",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Orc glaive master",
+  "body": "hunk",
+  "archetype_family": "gentleman",
+  "twist": "bows to every opponent and finishes the bow after they fall",
+  "personality": "courteous, calm, precise; terrifying when insulted",
+  "expression": "a calm, courteous half-smile",
+  "clothing_family": "armored",
+  "clothing_subtype": "lamellar",
+  "clothing": "fitted lacquered teal lamellar over a black silk under-robe, flared shoulder plates, a white sash, fitted black hakama with a visible bulge at the crotch, armoured shin guards",
+  "colors": [
+   [
+    "lacquer teal",
+    "#1f6a6a"
+   ],
+   [
+    "silk black",
+    "#141418"
+   ],
+   [
+    "sash white",
+    "#f0eee6"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long, elegant glaive with a curved blade and a white tassel, spun with finesse",
+  "change": "new row for the Two-handed graceful style"
+ },
+ {
+  "key": "polearm",
+  "skill": "Polearm",
+  "class": "Melee",
+  "from": "Polearm",
+  "action": "keep",
+  "name": "Orc halberd marshal",
+  "body": "bara",
+  "archetype_family": "stoic warrior",
+  "twist": "duty-bound veteran who holds the line long after the order to fall back",
+  "personality": "steadfast, dutiful, unshakeable, holds the line long after the order to fall back",
+  "expression": "a grim, unshakeable stare, jaw set",
+  "clothing_family": "armored",
+  "clothing_subtype": "brigandine",
+  "clothing": "an ochre-yellow tabard with an oxblood stripe over a riveted iron brigandine fitted tight to his huge chest, mail sleeves to the wrist, iron pauldrons and gauntlets, a wide oxblood belt, tight dark leather breeches with a visible bulge at the crotch, iron greaves over heavy boots",
+  "colors": [
+   [
+    "ochre yellow",
+    "#c8962e"
+   ],
+   [
+    "gunmetal iron",
+    "#565b61"
+   ],
+   [
+    "oxblood",
+    "#6a1f22"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long halberd with an axe blade, a top spike and a back hook",
+  "change": ""
+ },
+ {
+  "key": "weapon-and-shield",
+  "skill": "Weapon and shield",
+  "class": "Melee",
+  "from": "Weapon and Shield",
+  "action": "keep",
+  "name": "Orc shield guardian",
+  "body": "bear",
+  "archetype_family": "gentle giant",
+  "twist": "self-doubting gentle tank who steps in front of every blow anyway",
+  "personality": "gentle, anxious, self-doubting, steps in front of every blow anyway",
+  "expression": "a worried, determined frown, brows knitted",
+  "clothing_family": "armored",
+  "clothing_subtype": "scale hauberk",
+  "clothing": "a closed bronze scale hauberk ending at the hips fitted snug over his broad chest and round belly, a cream sash knotted at the waist, bronze bracers on his hairy forearms, bronze greaves, fitted forest-green leather breeches with a visible bulge at the crotch, forest-green boots",
+  "colors": [
+   [
+    "bronze",
+    "#a8742f"
+   ],
+   [
+    "forest green",
+    "#2f5a3a"
+   ],
+   [
+    "cream",
+    "#efe6cf"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a flanged mace and a huge bronze-bossed round shield",
+  "change": ""
+ },
+ {
+  "key": "dual-wield",
+  "skill": "Dual wield",
+  "class": "Melee",
+  "from": "Dual Wield",
+  "action": "keep",
+  "name": "Orc axe brawler",
+  "body": "hunk",
+  "archetype_family": "bad boy",
+  "twist": "cocky axe brawler who starts tavern fights",
+  "personality": "cocky, flirty, rule-breaking, starts tavern fights",
+  "expression": "a cocky, flirty smirk, one eyebrow raised",
+  "clothing_family": "revealing",
+  "clothing_subtype": "cropped open vest",
+  "clothing": "a cropped sleeveless olive vest hanging open over his cut abs, brass-studded black leather bracers, a low-slung black belt with a brass buckle, tight black leather pants with a visible bulge at the crotch, black boots",
+  "colors": [
+   [
+    "olive",
+    "#6b6b2f"
+   ],
+   [
+    "black",
+    "#18181a"
+   ],
+   [
+    "brass",
+    "#b88a3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "twin hand axes",
+  "change": ""
+ },
+ {
+  "key": "single-weapon",
+  "skill": "Single weapon",
+  "class": "Melee",
+  "from": "Single Weapon",
+  "action": "keep",
+  "name": "Orc exiled prince",
+  "body": "hunk",
+  "archetype_family": "aloof prince",
+  "twist": "exiled chieftain's son who duels only nobles",
+  "personality": "aloof, proud, disdainful, an exiled chieftain's son who duels only nobles",
+  "expression": "a cool, aloof look down his nose, one brow raised",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted doublet",
+  "clothing": "a fitted charcoal doublet buttoned high to the throat and tight across his broad chest and narrow waist, gold buttons, a wine-red silk cravat, a short wine-lined charcoal shoulder cape, white gloves, slim charcoal trousers with a visible bulge at the crotch, polished black knee boots",
+  "colors": [
+   [
+    "charcoal",
+    "#36383d"
+   ],
+   [
+    "wine red",
+    "#7a1f2b"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a curved dueling sabre with a silver guard",
+  "change": ""
+ },
+ {
+  "key": "unarmed",
+  "skill": "Unarmed",
+  "class": "Melee",
+  "from": "Unarmed",
+  "action": "keep",
+  "name": "Orc fist monk",
+  "body": "bara",
+  "archetype_family": "stoic warrior",
+  "twist": "silent-vow monk who answers every insult with one bow, one punch",
+  "personality": "silent, disciplined, humble, answers every insult with one bow, one punch",
+  "expression": "a calm, kind look, a small reassuring smile",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "shirtless with sash",
+  "clothing": "shirtless, a long crimson sash tied at the waist with its ends hanging, snug tan fighting trousers with a visible bulge at the crotch, the shins bound in white wraps, barefoot",
+  "colors": [
+   [
+    "white wraps",
+    "#f2efe8"
+   ],
+   [
+    "crimson sash",
+    "#b0222f"
+   ],
+   [
+    "tan",
+    "#c9a77c"
+   ]
+  ],
+  "furry": "none",
+  "gear": "bare fists in taped wraps",
+  "change": ""
+ },
+ {
+  "key": "beast-form",
+  "skill": "Beast form",
+  "class": "Melee",
+  "from": "Berserk",
+  "action": "edit",
+  "name": "Orc boar-blood berserker",
+  "body": "hunk",
+  "archetype_family": "hot-blooded hero",
+  "twist": "hothead who swears he has the beast under control, every single time",
+  "personality": "hotheaded, proud, loud, reckless; swears he is in control",
+  "expression": "a furious, tusk-baring roar, eyes blazing red",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "loincloth",
+  "clothing": "bare-chested, swirling blue woad war paint across his chest and arms, bone-plate wraps on his forearms, a short hide loincloth over snug hide shorts with a visible bulge at the crotch, wrapped shins, hide boots",
+  "colors": [
+   [
+    "woad blue",
+    "#2f5fa8"
+   ],
+   [
+    "hide brown",
+    "#7a5434"
+   ],
+   [
+    "bone",
+    "#e3d9c3"
+   ]
+  ],
+  "furry": "none",
+  "gear": "no weapon: mid-charge his tusks lengthen into curved ivory, a bristling black boar mane rises along his shoulders and his hands harden into black bone talons",
+  "change": "Berserk row reused for Beast form (D-0580): the maul becomes a mid-fight boar transformation; persona off wild barbarian, and his twist doubled the human's and dragonkin's"
+ },
+ {
+  "key": "unorthodox-melee",
+  "skill": "Unorthodox",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Orc galley oarsman",
+  "body": "musclegut",
+  "archetype_family": "jaded cynic",
+  "twist": "freed galley slave who kept his oar and swings it at slavers for free",
+  "personality": "gruff, bitter, dry; quietly decent",
+  "expression": "a dry, unimpressed scowl",
+  "clothing_family": "skintight",
+  "clothing_subtype": "tight leathers",
+  "clothing": "a skintight sleeveless oiled-leather rower's jerkin laced shut over his broad chest and belly, skintight leather breeches with a visible bulge at the crotch, a broken iron shackle on one wrist, bare feet",
+  "colors": [
+   [
+    "oar wood",
+    "#8a6a42"
+   ],
+   [
+    "chain iron",
+    "#50545a"
+   ],
+   [
+    "sea blue",
+    "#2a5a7a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long iron-shod galley oar swung in wide sweeps",
+  "change": "new row for the Unorthodox style"
+ },
+ {
+  "key": "bow",
+  "skill": "Bow",
+  "class": "Ranged",
+  "from": "Shooting",
+  "action": "edit",
+  "name": "Orc longbow ranger",
+  "body": "lean",
+  "archetype_family": "bishop cynic",
+  "twist": "bitter town-hating hunter who mocks rookies' aim, then fletches their arrows",
+  "personality": "bitter, sardonic, hates towns, mocks rookies' aim, then fletches their arrows",
+  "expression": "a broody, focused squint, a faint lopsided smirk",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted hooded jerkin",
+  "clothing": "a sleeveless reed-olive hooded jerkin laced loosely open over his chest, a tan suede bracer and shoulder guard, a quiver strap across his chest, fitted tan suede leggings with a visible bulge at the crotch, soft knee-high boots",
+  "colors": [
+   [
+    "reed olive",
+    "#5b5e3a"
+   ],
+   [
+    "tan suede",
+    "#b89a72"
+   ],
+   [
+    "feather white",
+    "#f1efe9"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a tall horn longbow",
+  "change": "setting: olive drab renamed"
+ },
+ {
+  "key": "crossbow",
+  "skill": "Crossbow",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Orc siege arbalester",
+  "body": "bara",
+  "archetype_family": "bad boy",
+  "twist": "winds his arbalest one-handed to show off and still loses the bet",
+  "personality": "brash, cocky, competitive; a good-humoured loser",
+  "expression": "a brash, tusky grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open leather jerkin",
+  "clothing": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches with a visible bulge at the crotch, heavy boots",
+  "colors": [
+   [
+    "siege olive",
+    "#4e5a2e"
+   ],
+   [
+    "gauntlet iron",
+    "#5c6066"
+   ],
+   [
+    "brass button",
+    "#c09a40"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a huge steel siege arbalest with a crank windlass",
+  "change": "new row for the Crossbow style"
+ },
+ {
+  "key": "throwing",
+  "skill": "Throwing",
+  "class": "Ranged",
+  "from": "Throwing",
+  "action": "keep",
+  "name": "Orc axe slinger",
+  "body": "bara",
+  "archetype_family": "earnest rookie",
+  "twist": "eager rookie axe-thrower out to out-throw the veterans",
+  "personality": "eager, earnest, restless, out to out-throw the veterans",
+  "expression": "a bright, eager, tusk-baring grin",
+  "clothing_family": "skintight",
+  "clothing_subtype": "wrapped fighting tunic",
+  "clothing": "a skintight sleeveless linen fighting tunic wrapped and tied across his huge pecs, a brick-red sash, a bandolier of throwing axes slung across his chest, leather bracers, tight mustard breeches with a visible bulge at the crotch, wrapped shins and sturdy boots",
+  "colors": [
+   [
+    "linen white",
+    "#ece6d6"
+   ],
+   [
+    "mustard",
+    "#d4a429"
+   ],
+   [
+    "brick red",
+    "#a83a2a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a bandolier of throwing axes",
+  "change": ""
+ },
+ {
+  "key": "firearm",
+  "skill": "Firearm",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Orc blunderbuss corsair",
+  "body": "hunk",
+  "archetype_family": "sly rogue",
+  "twist": "boisterous corsair who names every blunderbuss shot after an ex",
+  "personality": "boisterous, flirty, cheerful, unreliable",
+  "expression": "a roguish, tusky wink",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "shirtless with pistol sash",
+  "clothing": "bare-chested, a red headscarf, a wide red sash stuffed with pistols, tight white breeches with a visible bulge at the crotch, cuffed sea boots",
+  "colors": [
+   [
+    "corsair red",
+    "#b82830"
+   ],
+   [
+    "sea teal",
+    "#1e6a72"
+   ],
+   [
+    "pistol brass",
+    "#b89040"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a brass blunderbuss and a brace of pistols in his sash",
+  "change": "new row for the Firearm style"
+ },
+ {
+  "key": "unorthodox-ranged",
+  "skill": "Unorthodox",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Orc beekeeper",
+  "body": "bara",
+  "archetype_family": "innocent sweetheart",
+  "twist": "gentle beekeeper whose hurled hives do the fighting while he apologises",
+  "personality": "gentle, shy, sweet; fierce about his bees",
+  "expression": "a shy, apologetic smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "snug beekeeper's smock",
+  "clothing": "a snug honey-yellow beekeeper's smock buttoned over his huge chest and arms, a veiled hat pushed back off his face, thick gloves, tight brown trousers with a visible bulge at the crotch, boots",
+  "colors": [
+   [
+    "honey",
+    "#e8b030"
+   ],
+   [
+    "smock cream",
+    "#f0e6c8"
+   ],
+   [
+    "hive brown",
+    "#7a5428"
+   ]
+  ],
+  "furry": "none",
+  "gear": "clay beehives hurled like grenades, angry swarms bursting out",
+  "change": "new row for the Unorthodox style"
+ },
+ {
+  "key": "fire-magic",
+  "skill": "Fire",
+  "class": "Magic",
+  "from": "Fire Magic",
+  "action": "keep",
+  "name": "Orc fire reveler",
+  "body": "musclegut",
+  "archetype_family": "genki",
+  "twist": "festive genki drinker who parties with flame",
+  "personality": "festive, loud, hearty, a drinker who parties with flame",
+  "expression": "a huge, hearty laugh, one eye winking",
+  "clothing_family": "revealing",
+  "clothing_subtype": "robe open off the shoulders",
+  "clothing": "an open sleeveless ember-orange robe slipping off his shoulders over his hairy chest and gut, a soot-black belt with a brass buckle slung under the belly, tight soot-black leather pants with a visible bulge at the crotch, brass-capped boots",
+  "colors": [
+   [
+    "ember orange",
+    "#e8641c"
+   ],
+   [
+    "soot black",
+    "#1d1b1a"
+   ],
+   [
+    "brass",
+    "#b88a3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a brass brazier staff with live coals",
+  "change": ""
+ },
+ {
+  "key": "frost-magic",
+  "skill": "Frost",
+  "class": "Magic",
+  "from": "Frost Magic",
+  "action": "keep",
+  "name": "Orc frost-guard",
+  "body": "bara",
+  "archetype_family": "loyal retainer",
+  "twist": "frost-guard still keeping watch over his dead chieftain's barrow",
+  "personality": "loyal, steadfast, solemn, still guards his dead chieftain's barrow",
+  "expression": "a solemn, steady, unblinking stare",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "fur mantle over winter tunic",
+  "clothing": "a big white fur mantle closed at the throat with an iron clasp over a high-necked quilted ice-blue winter tunic buttoned to the throat over his huge chest, slate-grey bracers, thick slate-grey wool trousers with a visible bulge at the crotch, frost-rimed fur boots",
+  "colors": [
+   [
+    "ice blue",
+    "#8cc6e0"
+   ],
+   [
+    "snow white",
+    "#f4f7fa"
+   ],
+   [
+    "slate grey",
+    "#59636e"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a rune-carved bone staff crusted with ice",
+  "change": ""
+ },
+ {
+  "key": "lightning-magic",
+  "skill": "Lightning",
+  "class": "Magic",
+  "from": "Lightning Magic",
+  "action": "edit",
+  "name": "Orc storm brawler",
+  "body": "bara",
+  "archetype_family": "hot-blooded hero",
+  "twist": "hotheaded storm brawler who roars at the sky",
+  "personality": "hotheaded, fiery, impatient, roars at the sky",
+  "expression": "a fierce, impatient snarl, teeth bared",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "harness with storm cloak",
+  "clothing": "a black leather harness with steel-blue fittings crossing his bare chest, a short black storm cloak lined in electric yellow, steel-blue arm guards, tight black leather pants with a visible bulge at the crotch, steel-capped boots",
+  "colors": [
+   [
+    "electric yellow",
+    "#f4e12a"
+   ],
+   [
+    "steel blue",
+    "#3d5f88"
+   ],
+   [
+    "black",
+    "#121216"
+   ]
+  ],
+  "furry": "none",
+  "gear": "an iron rod bound in copper rune bands, crackling with sparks",
+  "change": "setting: the copper-coil rod read as a Tesla coil"
+ },
+ {
+  "key": "dark-magic",
+  "skill": "Dark",
+  "class": "Magic",
+  "from": "Dark Magic",
+  "action": "edit",
+  "name": "Orc gutter hexer",
+  "body": "hunk",
+  "archetype_family": "bishop cynic",
+  "twist": "gutter hexer who curses anyone who looks down on him, and keeps a list",
+  "personality": "cynical, sly, petty; keeps score",
+  "expression": "a sly, crooked, sidelong grin",
+  "clothing_family": "skintight",
+  "clothing_subtype": "tight silk under open greatcoat",
+  "clothing": "a skintight high-collared black silk tunic clinging to his broad chest and narrow waist, skintight black leggings with a visible bulge at the crotch, a long patched charcoal greatcoat worn open over them, strings of bone hex charms on his belt, fingerless black gloves, scuffed black boots",
+  "colors": [
+   [
+    "black silk",
+    "#141416"
+   ],
+   [
+    "blood orange",
+    "#c2501e"
+   ],
+   [
+    "bone",
+    "#e3d9c3"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a bone hex wand strung with charms",
+  "change": "persona: sells-out-the-crew twist repeated in five races"
+ },
+ {
+  "key": "elemental-magic",
+  "skill": "Elemental",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Orc four-rune warmage",
+  "body": "hunk",
+  "archetype_family": "cool guy",
+  "twist": "calm war-mage who weaves all four elements without ever raising his voice",
+  "personality": "calm, unhurried, dry; never breaks a sweat",
+  "expression": "a cool, lazy half-smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "rune leathers",
+  "clothing": "skintight black rune-traced leathers over his broad muscled chest and arms, the runes glowing in four colours, skintight leggings with a visible bulge at the crotch, wrapped boots",
+  "colors": [
+   [
+    "rune black",
+    "#1c1c22"
+   ],
+   [
+    "frost blue",
+    "#6a9ad0"
+   ],
+   [
+    "ember",
+    "#e0602a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "bare hands weaving fire, frost and lightning into one spiral",
+  "change": "new row for the Elemental style"
+ },
+ {
+  "key": "blood-magic",
+  "skill": "Blood",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Orc blood-pact warlock",
+  "body": "bara",
+  "archetype_family": "bishop cynic",
+  "twist": "pays for every spell in his own blood and bills the company for the bandages",
+  "personality": "sarcastic, sour, self-reliant; secretly protective",
+  "expression": "a sour, sarcastic sneer",
+  "clothing_family": "skintight",
+  "clothing_subtype": "tight leathers with vial harness",
+  "clothing": "skintight oxblood leathers laced up the chest over his huge build, a red cord harness hung with vials, skintight leggings with a visible bulge at the crotch, bandaged forearms, black boots",
+  "colors": [
+   [
+    "dried blood",
+    "#5a1418"
+   ],
+   [
+    "vial red",
+    "#c01828"
+   ],
+   [
+    "bandage white",
+    "#ece6da"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a curved bone knife, his own blood pulled into a hovering crimson glaive",
+  "change": "new row for the Blood style"
+ },
+ {
+  "key": "unorthodox-magic",
+  "skill": "Unorthodox",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Orc throat-singer",
+  "body": "musclegut",
+  "archetype_family": "showman",
+  "twist": "throat-singer whose low drone cracks stone and makes the whole camp weep",
+  "personality": "proud, dramatic, soulful; a show-off",
+  "expression": "a proud, booming open-mouthed song",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted deel coat",
+  "clothing": "a fitted embroidered crimson deel coat crossed and belted tight over his broad chest and belly, a silver-studded belt, tight dark trousers with a visible bulge at the crotch, upturned felt boots",
+  "colors": [
+   [
+    "deel crimson",
+    "#9a2030"
+   ],
+   [
+    "silver stud",
+    "#c0c4c8"
+   ],
+   [
+    "steppe blue",
+    "#2a6aa0"
+   ]
+  ],
+  "furry": "none",
+  "gear": "music magic: his deep throat-song, rippling rings of force that crack the ground",
+  "change": "new row for the Unorthodox style"
+ },
+ {
+  "key": "fae",
+  "skill": "Fae",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Orc fae-smitten woodsman",
+  "body": "hunk",
+  "archetype_family": "golden himbo",
+  "twist": "the fae queen fell for him and he hasn't noticed yet",
+  "personality": "sunny, oblivious, kind, strong as an ox",
+  "expression": "a big, sunny, oblivious grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open shirt",
+  "clothing": "a white linen shirt open to the belt over his green chest, a fae flower wreath on his head, tight green breeches with a visible bulge at the crotch, a silver ribbon favour tied on his bicep, soft boots",
+  "colors": [
+   [
+    "fae pink",
+    "#e890b8"
+   ],
+   [
+    "wreath green",
+    "#5aa04a"
+   ],
+   [
+    "favour silver",
+    "#c8ccd4"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a woodcutter's axe glittering with fae glamour, petals and fae lights swirling round him",
+  "change": "new row for the Fae style"
+ },
+ {
+  "key": "holy",
+  "skill": "Holy",
+  "class": "Spirit",
+  "from": "Holy Magic",
+  "action": "edit",
+  "name": "Orc high priest",
+  "body": "bara",
+  "archetype_family": "zealot",
+  "twist": "humble zealot who prays before every fight",
+  "personality": "humble, devout, fervent, prays before every fight",
+  "expression": "a serene, gently teasing smile, eyes half-lidded",
+  "clothing_family": "revealing",
+  "clothing_subtype": "vestments open to the navel",
+  "clothing": "white silk vestments slit open from collar to navel over his chest, a royal-purple stole embroidered in gold, gold arm cuffs, a gold-chained belt, fitted white trousers with a visible bulge at the crotch, gold-laced sandals",
+  "colors": [
+   [
+    "white",
+    "#f6f4ee"
+   ],
+   [
+    "gold",
+    "#d4a83a"
+   ],
+   [
+    "royal purple",
+    "#5b2c83"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a gold censer pouring radiant holy light, a halo of sunfire round his raised hand",
+  "change": "style: a plain censer read as Faith; now radiant"
+ },
+ {
+  "key": "spirit-nature",
+  "skill": "Nature",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Orc stag-spirit shaman",
+  "body": "bara",
+  "archetype_family": "wild barbarian",
+  "twist": "charges into battle beside a great spirit stag only he can see, and argues with it",
+  "personality": "wild, loud, earthy, superstitious",
+  "expression": "a wild, tusky battle grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "loincloth",
+  "clothing": "bare-chested under a shaggy hide mantle hung with antler tines, a hide loincloth over snug shorts with a visible bulge at the crotch, ochre stripes on his arms, bone anklets, barefoot",
+  "colors": [
+   [
+    "hide brown",
+    "#7a5232"
+   ],
+   [
+    "ochre stripe",
+    "#d0902a"
+   ],
+   [
+    "spirit teal",
+    "#3ac0a0"
+   ]
+  ],
+  "furry": "none",
+  "gear": "an antler-tipped totem spear, a huge glowing teal spirit stag charging beside him",
+  "change": "new row for the Nature style"
+ },
+ {
+  "key": "faith",
+  "skill": "Faith",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Orc chieftain-priest",
+  "body": "mature",
+  "archetype_family": "stoic warrior",
+  "twist": "old chieftain-priest who has never missed a dawn prayer, not even mid-siege",
+  "personality": "grave, wise, unshakable, dryly kind",
+  "expression": "a grave, steady gaze",
+  "clothing_family": "armored",
+  "clothing_subtype": "sleeveless mail shirt",
+  "clothing": "a sleeveless mail shirt belted tight over his broad chest, grey ash prayer-marks painted on his bare arms, a stole embroidered with clan sigils, leather breeches, sandals",
+  "colors": [
+   [
+    "prayer grey",
+    "#7a8070"
+   ],
+   [
+    "clan ochre",
+    "#c08a3a"
+   ],
+   [
+    "bead bone",
+    "#e6dcc6"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a heavy ancestor-carved war staff, ash prayers smoking off his arms",
+  "change": "new row for the Faith style"
+ },
+ {
+  "key": "draconic",
+  "skill": "Draconic",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Orc dragon-chosen warlord",
+  "body": "hunk",
+  "archetype_family": "narcissist",
+  "twist": "sure the dragon spirit chose him for his looks",
+  "personality": "vain, proud, magnetic, loud",
+  "expression": "a smug, preening grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open coat over bare chest",
+  "clothing": "an open gold-trimmed black coat over his bare green chest, a crown of curved dragon horns, tight black leather breeches with a visible bulge at the crotch, gold-banded boots",
+  "colors": [
+   [
+    "dragon gold",
+    "#d8a830"
+   ],
+   [
+    "horn black",
+    "#1c1a18"
+   ],
+   [
+    "wing crimson",
+    "#a02028"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a great curved blade, a golden dragon spirit roaring up from his horn crown",
+  "change": "new row for the Draconic style"
+ },
+ {
+  "key": "animal-companion",
+  "skill": "Animal companion",
+  "class": "Spirit",
+  "from": "Animal Companion",
+  "action": "edit",
+  "name": "Orc boar rider",
+  "body": "bear",
+  "archetype_family": "gentle giant",
+  "twist": "battering-ram gentle giant, sleepy until he charges in on his boar",
+  "personality": "easygoing, sleepy, warm; a battering ram when he charges in on his boar",
+  "expression": "a sleepy, warm, lopsided smile",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "shirtless with shawl and loin wrap",
+  "clothing": "a brown fur shawl over his bare shoulders and hairy chest, a leaf-green wrap at the hips over snug brown leather breeches with a visible bulge at the crotch, a belt of bone beads, fur-wrapped boots",
+  "colors": [
+   [
+    "leaf green",
+    "#5f9a3c"
+   ],
+   [
+    "brown fur",
+    "#7a5434"
+   ],
+   [
+    "bone",
+    "#e3d9c3"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a braided rope lead tied to his giant tusked boar companion",
+  "change": "setting: \"bulldozer\" is a modern machine word; "
+ },
+ {
+  "key": "unorthodox-spirit",
+  "skill": "Unorthodox",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Orc ghost-jug brawler",
+  "body": "hunk",
+  "archetype_family": "genki",
+  "twist": "keeps his war-ancestor's ghost in a sealed rum jug and uncorks it for a brawl",
+  "personality": "rowdy, merry, loud, loyal",
+  "expression": "a merry, tusky grin",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "straining laced shirt",
+  "clothing": "a tight rust-red shirt laced at the throat and straining over his broad chest and arms, a leather jug sling, tight black breeches with a visible bulge at the crotch, heavy boots",
+  "colors": [
+   [
+    "jug clay",
+    "#b0703a"
+   ],
+   [
+    "ghost green",
+    "#6ae0a0"
+   ],
+   [
+    "rust red",
+    "#9a3a24"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a sealed clay rum jug, a huge grinning orc-ancestor ghost bursting from it to throw a punch",
+  "change": "new row for the Unorthodox style"
+ },
+ {
+  "key": "nature",
+  "skill": "Nature",
+  "class": "Work",
+  "from": "Nature",
+  "action": "keep",
+  "name": "Orc garden druid",
+  "body": "musclegut",
+  "archetype_family": "innocent sweetheart",
+  "twist": "carefree gardener who loves every flower",
+  "personality": "sweet, carefree, cheerful, loves every flower",
+  "expression": "a big, beaming, carefree smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "straining work shirt and suspenders",
+  "clothing": "a snug moss-green work shirt buttoned up and straining over his broad chest and round belly, the sleeves rolled over thick forearms, earth-brown suspenders, snug earth-brown work trousers with a visible bulge at the crotch, muddy boots",
+  "colors": [
+   [
+    "moss green",
+    "#5a7a3a"
+   ],
+   [
+    "earth brown",
+    "#6b4a2c"
+   ],
+   [
+    "blossom pink",
+    "#e87aa0"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a hoe and a basket of flowers",
+  "change": ""
+ },
+ {
+  "key": "athletics",
+  "skill": "Athletics",
+  "class": "Work",
+  "from": "Athletics",
+  "action": "keep",
+  "name": "Orc woodcutter",
+  "body": "hunk",
+  "archetype_family": "showman",
+  "twist": "show-off daredevil who turns every chore into a contest",
+  "personality": "show-off, daredevil, cocky, turns every chore into a contest",
+  "expression": "a smug, trash-talking smirk",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open work vest",
+  "clothing": "a sleeveless orange work vest open over his cut abs and pecs, tight bark-brown work trousers with a visible bulge at the crotch, a leather tool belt, leather wrist wraps, heavy work boots",
+  "colors": [
+   [
+    "bark brown",
+    "#5e4430"
+   ],
+   [
+    "dusty grey",
+    "#7c7a74"
+   ],
+   [
+    "orange",
+    "#f07a1e"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a heavy double-bitted felling axe",
+  "change": ""
+ },
+ {
+  "key": "mining",
+  "skill": "Mining",
+  "class": "Work",
+  "from": "Mining",
+  "action": "edit",
+  "name": "Orc miner",
+  "body": "bara",
+  "archetype_family": "golden himbo",
+  "twist": "cheerful innocent big guy who sings in the dark",
+  "personality": "cheerful, innocent, big-hearted, sings in the dark",
+  "expression": "a big, hearty, flirty grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "shirtless with suspenders",
+  "clothing": "shirtless, dusty-brown leather suspenders over his bare chest, a rust-red bandana around his neck, tight dusty-brown work trousers with a visible bulge at the crotch, leather knee pads, iron-capped boots",
+  "colors": [
+   [
+    "dusty brown",
+    "#8a6a4a"
+   ],
+   [
+    "lantern amber",
+    "#e8a23a"
+   ],
+   [
+    "rust",
+    "#a14a26"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a heavy iron pickaxe and a lantern",
+  "change": "setting: steel-toed boots are modern"
+ },
+ {
+  "key": "cooking",
+  "skill": "Cooking",
+  "class": "Work",
+  "from": "Cooking",
+  "action": "keep",
+  "name": "Orc camp cook",
+  "body": "musclegut",
+  "archetype_family": "daddy",
+  "twist": "gruff camp dad who overfeeds the crew",
+  "personality": "gruff, grumbling, fatherly, overfeeds the whole crew",
+  "expression": "a gruff scowl with a soft, fatherly look in the eyes",
+  "clothing_family": "uniform, body-hugging",
+  "clothing_subtype": "service (chef)",
+  "clothing": "a fitted white double-breasted chef's coat buttoned tight over his broad chest and round belly, the sleeves rolled over hairy forearms, a tomato-red bandana tied on his head, a butter-yellow apron tied low, snug dark trousers with a visible bulge at the crotch, heavy boots",
+  "colors": [
+   [
+    "chef white",
+    "#f3f1ec"
+   ],
+   [
+    "tomato red",
+    "#d23a2a"
+   ],
+   [
+    "butter yellow",
+    "#f2d46a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a big iron skillet and a spit of roast fowl",
+  "change": ""
+ },
+ {
+  "key": "crafting",
+  "skill": "Crafting",
+  "class": "Work",
+  "from": "Crafting",
+  "action": "keep",
+  "name": "Orc woodworker",
+  "body": "bara",
+  "archetype_family": "nice guy",
+  "twist": "cheerful handy friend who fixes everyone's gear for free",
+  "personality": "cheerful, handy, generous, fixes everyone's gear for free",
+  "expression": "a soft, focused look and a gentle smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "sleeveless shirt hanging open",
+  "clothing": "a sleeveless canvas-tan work shirt open over his chest, a leather-brown tool apron slung low at the hips, snug canvas-tan trousers with a visible bulge at the crotch, copper wrist cuffs, copper-riveted boots",
+  "colors": [
+   [
+    "canvas tan",
+    "#c8b28a"
+   ],
+   [
+    "leather brown",
+    "#6b4a2c"
+   ],
+   [
+    "copper",
+    "#b8683a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a mallet and chisel set",
+  "change": ""
+ },
+ {
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "class": "Work",
+  "from": "Tailoring",
+  "action": "edit",
+  "name": "Orc smuggler tailor",
+  "body": "hunk",
+  "archetype_family": "sly rogue",
+  "twist": "sews contraband into every hem and charges extra for the pockets nobody finds",
+  "personality": "sly, smooth, nimble-fingered; fond of a good lie",
+  "expression": "a sly, sidelong smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted waistcoat",
+  "clothing": "a tailored plum waistcoat buttoned tight across his broad chest and narrow waist, a fitted mustard silk shirt with the sleeves gartered above the elbow over thick arms, pins stuck neatly along the waistcoat lapel, slim plum trousers with a visible bulge at the crotch, polished black shoes",
+  "colors": [
+   [
+    "plum",
+    "#6b2e5a"
+   ],
+   [
+    "mustard",
+    "#d1a23a"
+   ],
+   [
+    "black",
+    "#141416"
+   ]
+  ],
+  "furry": "none",
+  "gear": "long tailor's shears and a tape measure",
+  "change": "persona: Tailoring was strict perfectionist in three races (rule 7 spread)"
+ },
+ {
+  "key": "survival",
+  "skill": "Survival",
+  "class": "Work",
+  "from": "Survival",
+  "action": "keep",
+  "name": "Orc wilderness tracker",
+  "body": "hunk",
+  "archetype_family": "heartless sellsword",
+  "twist": "coin-first tracker who hunts anyone for pay",
+  "personality": "cold, terse, coin-first, hunts anyone for pay",
+  "expression": "a terse, watchful squint, a dry half-smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "pelt cloak open over chest",
+  "clothing": "a grey wolf-pelt cloak over his bare scarred chest, rawhide straps crossing his torso, a faded-green waist wrap, snug rawhide leggings with a visible bulge at the crotch, fur-wrapped boots",
+  "colors": [
+   [
+    "wolf-fur grey",
+    "#8a8a86"
+   ],
+   [
+    "faded green",
+    "#6b7a5a"
+   ],
+   [
+    "rawhide",
+    "#c4a073"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a hunting knife and a coil of rope",
+  "change": ""
+ },
+ {
+  "key": "artistry",
+  "skill": "Artistry",
+  "class": "Work",
+  "from": "Performance",
+  "action": "edit",
+  "name": "Orc rogue bard",
+  "body": "slender",
+  "archetype_family": "narcissist",
+  "twist": "vain flamboyant bard who lives for applause",
+  "personality": "vain, flamboyant, shameless, lives for applause",
+  "expression": "a vain, flirtatious smirk, one eye half-closed",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open bolero",
+  "clothing": "a scarlet bolero jacket with gold embroidery open over his bare chest and abs, a white silk scarf at his throat, tight scarlet trousers with gold trim and a visible bulge at the crotch, white knee boots with gold buckles",
+  "colors": [
+   [
+    "scarlet",
+    "#c8202e"
+   ],
+   [
+    "gold",
+    "#d4a83a"
+   ],
+   [
+    "white",
+    "#f6f4ee"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a carved lute",
+  "change": "family only: Artistry was showman in three races (rule 7 spread); a vain bard who lives for applause reads narcissist"
+ },
+ {
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "class": "Work",
+  "from": "Negotiation",
+  "action": "edit",
+  "name": "Orc silent haggler",
+  "body": "musclegut",
+  "archetype_family": "kuudere",
+  "twist": "names one price, folds his arms and outwaits everyone at the table",
+  "personality": "silent, patient, immovable; amused under the stone face",
+  "expression": "a flat, unblinking stare",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "closed caftan",
+  "clothing": "a long closed dark-green wool caftan belted with a wide amber sash over his broad belly, a tall sable fur hat, soft riding boots",
+  "colors": [
+   [
+    "caftan green",
+    "#2e4a34"
+   ],
+   [
+    "sable fur",
+    "#4a3a2e"
+   ],
+   [
+    "sash amber",
+    "#d89a2a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a notched tally stick and a heavy coin purse",
+  "change": "persona and look: Negotiation was a smiling schemer in a fine coat in four races (rule 7 spread)"
+ },
+ {
+  "key": "leadership",
+  "skill": "Leadership",
+  "class": "Work",
+  "from": "Leadership",
+  "action": "edit",
+  "name": "Orc war chief",
+  "body": "mature",
+  "archetype_family": "genki",
+  "twist": "war chief who toasts every survivor by name before he toasts the win",
+  "personality": "jovial, warm, fatherly, a veteran mentor who toasts every survivor",
+  "expression": "a big, warm, booming laugh, eyes crinkling",
+  "clothing_family": "military",
+  "clothing_subtype": "fur-collared coat worn open",
+  "clothing": "a war-red officer's greatcoat with a black fur collar and bronze epaulettes worn open over his bare green chest, an iron gorget, a bone-white sash, tight black leather pants with a visible bulge at the crotch, iron-shod boots",
+  "colors": [
+   [
+    "bone white",
+    "#e8e0cc"
+   ],
+   [
+    "war red",
+    "#a51d22"
+   ],
+   [
+    "bronze",
+    "#a8783a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a war banner on an iron pole and a raised tankard",
+  "change": "family and twist wording: Leadership was daddy in three races (rule 7 spread); his feasting-chief persona reads genki; military quota moved here off the crossbow and firearm rows, worn open; recoloured off the intimidation scheme"
+ },
+ {
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "class": "Work",
+  "from": "Intimidation",
+  "action": "edit",
+  "name": "Orc oathkeeper enforcer",
+  "body": "bara",
+  "archetype_family": "stoic warrior",
+  "twist": "grim debt-breaker who only cracks the bones of oath-breakers",
+  "personality": "grim, deadpan, code-bound, only cracks the bones of oath-breakers",
+  "expression": "a deadpan, menacing stare",
+  "clothing_family": "military",
+  "clothing_subtype": "buttoned uniform, cap and gauntlets",
+  "clothing": "a buttoned black uniform jacket fitted tight over his massive chest, a black peaked cap, huge spiked iron gauntlets, a blood-red sash, tight black leather pants with a visible bulge at the crotch, iron-capped boots",
+  "colors": [
+   [
+    "black steel",
+    "#121214"
+   ],
+   [
+    "blood red",
+    "#8a1520"
+   ],
+   [
+    "chain steel",
+    "#8a9096"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a spiked iron club and a length of chain",
+  "change": "military quota moved here, fitted: cap and huge gauntlets; renamed off the catkin debt collector"
+ },
+ {
+  "key": "lore",
+  "skill": "Lore",
+  "class": "Work",
+  "from": "Lore",
+  "action": "keep",
+  "name": "Orc loremaster",
+  "body": "mature",
+  "archetype_family": "ancient sage",
+  "twist": "grumpy pedant who corrects war stories, then writes them down",
+  "personality": "grumpy, pedantic, exacting, corrects every war story, then writes it down",
+  "expression": "a grumpy, pedantic frown over the top of his spectacles",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "robes",
+  "clothing": "a closed high-collared thigh-length dusty-blue scholar's robe belted at the waist over his broad chest, its skirt slit at the sides over snug brown trousers with a visible bulge at the crotch, the sleeves rolled to the elbow over thick forearms, a brown leather satchel strap across his chest, worn leather boots",
+  "colors": [
+   [
+    "dusty blue",
+    "#5a7090"
+   ],
+   [
+    "parchment",
+    "#e6d8b4"
+   ],
+   [
+    "brown",
+    "#6b4a2c"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a thick tome and a quill",
+  "change": ""
+ },
+ {
+  "key": "smithing",
+  "skill": "Smithing",
+  "class": "Work",
+  "from": "Smithing",
+  "action": "edit",
+  "name": "Orc weaponsmith",
+  "body": "bara",
+  "archetype_family": "craftsman",
+  "twist": "proud master smith, stubborn about his steel",
+  "personality": "proud, stubborn, steady, a master smith stubborn about his steel",
+  "expression": "a gruff, steady glower",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "smith's apron",
+  "clothing": "shirtless, a heavy leather-brown smith's apron hanging from his waist, black leather gauntlets, tight black work trousers with a visible bulge at the crotch, heavy boots",
+  "colors": [
+   [
+    "bronze",
+    "#9a6e34"
+   ],
+   [
+    "slate",
+    "#5a626a"
+   ],
+   [
+    "cream",
+    "#efe4c8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a red-hot axe-head on a small anvil and a sledge",
+  "change": "look: six identical hammer-and-tongs smiths; colours: same orange hex as fire magic"
+ },
+ {
+  "key": "roguery",
+  "skill": "Roguery",
+  "class": "Work",
+  "from": "Roguery",
+  "action": "keep",
+  "name": "Orc smuggler",
+  "body": "hunk",
+  "archetype_family": "sly rogue",
+  "twist": "dice-cheating smuggler who toasts the guards he just robbed",
+  "personality": "sly, charming, cheeky, cheats at dice, toasts the guards he just robbed",
+  "expression": "a cheeky, charming grin flashing his gold-capped tusk",
+  "clothing_family": "skintight",
+  "clothing_subtype": "tight leathers",
+  "clothing": "skintight charcoal-blue thief's leathers fitted to his big pecs and narrow waist, the hood pushed back off his head, a dusty-green scarf hanging loose around his neck, a brass-buckled belt of pouches, skintight charcoal-blue leather pants with a visible bulge at the crotch, soft dusty-green boots, his face uncovered",
+  "colors": [
+   [
+    "charcoal blue",
+    "#2f3b4c"
+   ],
+   [
+    "dusty green",
+    "#6f8064"
+   ],
+   [
+    "brass",
+    "#b88a3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a hooked dagger and a pair of loaded dice",
+  "change": ""
+ },
+ {
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "class": "Work",
+  "from": "Animal Handling",
+  "action": "edit",
+  "name": "Orc shepherd",
+  "body": "bear",
+  "archetype_family": "gentle giant",
+  "twist": "shepherd who names every sheep after a fallen comrade",
+  "personality": "shy, gentle, quiet; remembers every name",
+  "expression": "a shy, gentle smile",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "smock and cloak",
+  "clothing": "a closed straw-yellow smock belted at the waist over his broad chest and round belly, a brown wool shepherd's cloak over his shoulders, snug indigo wool trousers with a visible bulge at the crotch, brown leather boots",
+  "colors": [
+   [
+    "straw yellow",
+    "#e6c768"
+   ],
+   [
+    "indigo",
+    "#3e4f7a"
+   ],
+   [
+    "brown wool",
+    "#6b4a2c"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a sling and a lamb tucked under one arm",
+  "change": "persona: the flock-follows-him twist doubled the dragonkin drover's; adults: bashful cue dropped"
+ },
+ {
+  "key": "doctor",
+  "skill": "Doctor",
+  "class": "Work",
+  "from": "Doctor",
+  "action": "keep",
+  "name": "Orc barber-surgeon",
+  "body": "hunk",
+  "archetype_family": "genius scientist",
+  "twist": "reckless genius who tries an untested cure on every wound, grins when it works",
+  "personality": "reckless, brilliant, curious, tries an untested cure on every wound, grins when it works",
+  "expression": "a wide, manic, delighted grin",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "barber-surgeon's smock (workwear)",
+  "clothing": "a buttoned dark linen barber-surgeon's smock hanging straight to the hips, the sleeves rolled over thick forearms, a teal sash at the waist, dark breeches with a visible bulge at the crotch, black boots",
+  "colors": [
+   [
+    "dark linen",
+    "#3a3532"
+   ],
+   [
+    "teal",
+    "#2a8a86"
+   ],
+   [
+    "brass",
+    "#b88a3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a leather instrument roll unrolled over one forearm and a stoppered bottle of an untested cure",
+  "change": ""
+ },
+ {
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "class": "Work",
+  "from": "Alchemy",
+  "action": "edit",
+  "name": "Orc soup-pot alchemist",
+  "body": "musclegut",
+  "archetype_family": "foodie",
+  "twist": "brews every potion like a soup and tastes as he goes",
+  "personality": "happy-go-lucky, hungry, messy, oddly brilliant",
+  "expression": "a happy, sloppy grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "stained coat open",
+  "clothing": "a long stained linen alchemist's smock worn open over his bare chest and gut, a leather belt of vials slung under his gut, snug dark trousers with a visible bulge at the crotch, copper-buckled boots",
+  "colors": [
+   [
+    "linen white",
+    "#f2f2ee"
+   ],
+   [
+    "acid green",
+    "#8be02a"
+   ],
+   [
+    "copper",
+    "#b8683a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a belt of glass vials and a big brass ladle dripping green brew",
+  "change": "persona: Alchemy was genius scientist in three races (rule 7 spread); setting: the lab coat is modern"
+ }
+]
