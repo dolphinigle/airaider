@@ -558,4 +558,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0576](D-0576-fight-styles-two-handed-splits-into-heavy-and-graceful-berse.md) | Fight styles: Two-handed splits into heavy and graceful; Berserk, Sling and Ancient blood go; Spirit gains Draconic | accepted | designer | 2026-11-13 |
 | [D-0577](D-0577-the-natural-weapons-style-is-dealt-only-to-the-beast-races-w.md) | The Natural weapons style is dealt only to the beast races (wolfkin, catfolk, dragonkin) | superseded → D-0578 | claude | 2026-11-13 |
 | [D-0578](D-0578-natural-weapons-is-dealt-to-every-race-for-non-beastfolk-it-.md) | Natural weapons is dealt to every race; for non-beastfolk it is a mid-fight transformation | accepted | designer | 2026-11-13 |
+| [D-0579](D-0579-natural-weapons-stays-for-every-race-humans-elves-and-orcs-t.md) | Natural weapons stays for every race; humans, elves and orcs transform mid-attack | accepted | designer | 2026-11-13 |
 <!-- index:end -->
