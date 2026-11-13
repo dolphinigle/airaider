@@ -2176,5 +2176,225 @@
       "total_tokens": 4025
     },
     "cost": 0.03514
+  },
+  {
+    "at": "2026-11-13T19:41:12.053Z",
+    "run": "t2",
+    "tag": "splash-brawler",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 932,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 932
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "image_tokens": 439,
+        "text_tokens": 0
+      },
+      "total_tokens": 1371
+    },
+    "cost": 0.01783
+  },
+  {
+    "at": "2026-11-13T19:41:13.596Z",
+    "run": "t2",
+    "tag": "splash-raider",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 887,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 887
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "image_tokens": 439,
+        "text_tokens": 0
+      },
+      "total_tokens": 1326
+    },
+    "cost": 0.0176
+  },
+  {
+    "at": "2026-11-13T19:41:13.633Z",
+    "run": "t2",
+    "tag": "sheet-commandant",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3634,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1778
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 4012
+    },
+    "cost": 0.03508
+  },
+  {
+    "at": "2026-11-13T19:41:15.571Z",
+    "run": "t2",
+    "tag": "sheet-sniper",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3483,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1627
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 3861
+    },
+    "cost": 0.03432
+  },
+  {
+    "at": "2026-11-13T19:41:15.701Z",
+    "run": "t2",
+    "tag": "sheet-beastmaster",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3627,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1771
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 4005
+    },
+    "cost": 0.03504
+  },
+  {
+    "at": "2026-11-13T19:41:17.311Z",
+    "run": "t2",
+    "tag": "sheet-smith",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3545,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1689
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 3923
+    },
+    "cost": 0.03463
+  },
+  {
+    "at": "2026-11-13T19:41:17.425Z",
+    "run": "t2",
+    "tag": "sheet-naginata",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3571,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1715
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 3949
+    },
+    "cost": 0.03476
+  },
+  {
+    "at": "2026-11-13T19:41:18.771Z",
+    "run": "t2",
+    "tag": "sheet-eclipse",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3547,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1691
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 3925
+    },
+    "cost": 0.03464
+  },
+  {
+    "at": "2026-11-13T19:41:42.045Z",
+    "run": "t2",
+    "tag": "sheet-brawler",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3647,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1791
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 4025
+    },
+    "cost": 0.03514
+  },
+  {
+    "at": "2026-11-13T19:41:45.078Z",
+    "run": "t2",
+    "tag": "sheet-raider",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "direct": true,
+    "usage": {
+      "input_tokens": 3625,
+      "input_tokens_details": {
+        "image_tokens": 1856,
+        "text_tokens": 1769
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "image_tokens": 378,
+        "text_tokens": 0
+      },
+      "total_tokens": 4003
+    },
+    "cost": 0.03503
   }
 ]

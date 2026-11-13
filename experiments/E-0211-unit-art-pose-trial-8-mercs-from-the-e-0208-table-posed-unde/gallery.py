@@ -14,15 +14,15 @@ CONCEPT = {
   'beastmaster': 'Big shy guy and his knee-high wolverine in every box: staff thrust as it leaps ahead; cuddling it; whittling pegs.',
   'smith': 'Gruff, proud craftsman: sledgehammer caught overhead; level hammer sweep; squinting along an axe-head; the small anvil.',
 }
-NOTES = {
-  'commandant': 'Flush holds in every box and portrait. The splash came out as a hip-cocked stand, not a stride. The bottom row is drawn short (rows 393/362/269 px), so walk, wind-up and attack figures are smaller: a re-roll case.',
-  'raider': 'Splash strong, but the bulge under the ragged breechclout came out very pronounced. The sheet call was refused by the safety filter (sexual), likely that splash plus the hurt tears; no charge.',
-  'brawler': 'Two-in-one splash works (beast mirrors him behind). Wind-up shows the change under way, attack fully changed, victory keeps the horns. Grid even (346/344/334).',
-  'naginata': 'Clean: naginata upright in every narrow box, level only in wind-up and attack; tea, fan, bridle all read. Bottom row a little short (311 px).',
-  'eclipse': 'Moons placed well, beam attack fits the wide box. Reads as an adult sultry sorceress, not young. The cape hem drew tattered though the text says whole. Bottom row short (316 px).',
-  'sniper': 'Shy reads in the faces; splash adult. In the mini sprites her round face reads younger than the others. Serious aim touches the right line. Grid even.',
-  'beastmaster': 'Wolverine in every box at a size that fits; cuddle, lap-doze, whittling all read. Hurt bursts the jerkin. Rows uneven (358/341/325).',
-  'smith': 'Clean: hammer head-down in idle and walk, sweep attack, hand hammer at the anvil (the anvil drew bigger than "small"). Grid even.',
+NOTES = {  # run t2 (2026-11-14): the stand-in height template, heights from the E-0208 table
+  'commandant': '175 cm. Flushed in every box and portrait; heads on the line; rows even. Sabre lunge and crop orders read.',
+  'raider': '194 cm. New splash: the bulge now subtle, a cartoon shocked face; the sheet passed the safety filter this time. Curled-up doze, flint work, leaping claw attack.',
+  'brawler': '183 cm. New splash: back to back with his beast, arms crossed. Wind-up half-changed, attack as the beast, victory keeps the horns; cartoon shocked face.',
+  'naginata': '179 cm. Naginata upright in every narrow box, level only in the wind-up and attack; tea, fan, bridle read.',
+  'eclipse': '166 cm. The moons cross the line while her head stays under it; beam attack fits the wide box.',
+  'sniper': '165 cm. Kneeling wind-up and shot; note, apple, fletching read.',
+  'beastmaster': '197 cm. The wolverine in every box at a fitting size; cuddle, lap doze, whittling.',
+  'smith': '195 cm. Hammer head-down in idle and walk, the anvil only at work, level hammer sweep.',
 }
 GRID = {}
 try:
@@ -50,7 +50,7 @@ for id, s in S.items():
   <header><span class="tbl">{e(s["table"])}</span><h2>{e(s["name"])}</h2><p>{e(CONCEPT.get(id, ""))}</p><p class="note"><b>Check:</b> {e(NOTES.get(id, ""))}{(' Row heights ' + e(GRID[id]) + ' px (asked 341 each).') if GRID.get(id) else ''}</p></header>
   <div class="pair"><figure class="sq">{sp}<figcaption>Splash and faces</figcaption></figure><figure class="wd">{sh}<figcaption>Sheet. Top: idle A, idle B, leisure, rest A, rest B. Middle: serious, hurt, victory, work A, work B. Bottom: walk A, walk B, wind-up, attack (wide).</figcaption></figure></div>
 </article>''')
-page = r'''<title>Pose Trial Images</title>
+page = r'''<title>Pose Trial Run Two</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -78,8 +78,8 @@ figcaption { font-size:12px; color:var(--mute); }
 @media (max-width:820px) { .pair { grid-template-columns:1fr; } }
 </style>
 <div class="wrap">
-  <header style="display:grid;gap:8px"><h1>Pose Trial Images</h1>
-  <p class="lede">The eight trial mercs (E-0211), drawn through the Batch API at medium quality: the splash with its four faces, then the sprite sheet made from it. Every sheet box but the attack is one cell.</p></header>
+  <header style="display:grid;gap:8px"><h1>Pose Trial Run Two</h1>
+  <p class="lede">The eight trial mercs (E-0211 run t2), drawn direct at medium with the stand-in height template: each sheet call gets a half-size template whose stand-in stands at the merc's height (from the character table) under a yellow head line. The brawler and the raider have new splashes; the other six reuse run 1's.</p></header>
   <nav aria-label="Mercs">__NAV__</nav>
   __CARDS__
 </div>'''

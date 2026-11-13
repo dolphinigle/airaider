@@ -56,7 +56,7 @@
       },
       "windup": "feet set apart, the sabre drawn and pulled back at her hip ready to thrust, the riding crop in her other hand, cheeks flushed"
     },
-    "height_cm": 168
+    "height_cm": 175
   },
   "raider": {
     "table": "catkin-man/natural-weapons",
@@ -111,7 +111,8 @@
         "b": "the flints struck together, a shower of sparks onto the kindling"
       },
       "windup": "crouched low on wide-planted feet, both clawed hands drawn back at his hips with the claws out, tail raised, ready to spring"
-    }
+    },
+    "height_cm": 194
   },
   "brawler": {
     "table": "human-man/beast-form",
@@ -164,7 +165,7 @@
         "b": "the roll wound tight in his fist"
       }
     },
-    "height_cm": 185,
+    "height_cm": 183,
     "faces": {
       "shocked": "cartoonish shock: the eyes turned to big round white circles, the jaw dropped wide, a huge sweat drop on the brow"
     }
@@ -221,7 +222,8 @@
         "b": "the cloth drawn down to the bit, a pleased smile"
       },
       "windup": "feet set apart, the naginata drawn back level at her hip in both hands, the blade trailing behind her, ready to lunge"
-    }
+    },
+    "height_cm": 179
   },
   "eclipse": {
     "table": "wolfkin-woman/elemental-magic",
@@ -272,7 +274,8 @@
         "b": "the quill scratching across the page"
       },
       "windup": "feet set apart, both hands drawn back to her hip, the four moons gathering into a tight glowing ring between them"
-    }
+    },
+    "height_cm": 166
   },
   "sniper": {
     "table": "human-woman/crossbow",
@@ -327,7 +330,8 @@
         "b": "the thread wound tight, the bolt lowered for a look"
       },
       "windup": "kneeling on one knee in the same spot as the attack, raising the crossbow to her shoulder"
-    }
+    },
+    "height_cm": 165
   },
   "beastmaster": {
     "table": "wolfkin-man/animal-companion",
@@ -382,7 +386,8 @@
         "b": "the knife drawn down, a curl of wood falling"
       },
       "windup": "feet set apart, the staff drawn back in both paws, the wolverine crouched low in front of him, ready to spring"
-    }
+    },
+    "height_cm": 197
   },
   "smith": {
     "table": "orc-man/smithing",
@@ -436,120 +441,7 @@
         "b": "the hand hammer struck down, a few sparks flying"
       },
       "windup": "feet set wide, the sledgehammer drawn back low behind his hip in both hands, torso twisted away, ready to swing"
-    }
-  },
-  "commandant150": {
-    "table": "dragonkin-woman/leadership (height test 150 cm)",
-    "name": "Dragonkin crop-wielding commandant",
-    "race": "dragonkin",
-    "gender": "woman",
-    "skill": "Leadership",
-    "furry": false,
-    "body": "a curvy adult build: a full bust, a narrow waist, wide hips, long strong legs, long dark-red horns swept back, a slim dark-red-scaled dragon tail",
-    "face": "long straight dark wine-red hair in a high ponytail, fair skin with a constant pink flush across her cheeks, steel-blue eyes with slit pupils under heavy lids, full parted lips, a mature face",
-    "details": "a silver rank star on her collar",
-    "clothes": "a fitted pine-green officer's tunic unbuttoned to the sternum and tailored close over her bust and waist, dark-red epaulettes, a dark-red sash across the chest, a black sword belt, fitted black riding breeches hugging her hips and thighs, tall black heeled riding boots, black leather gloves",
-    "gear": "a black leather riding crop, a slim officer's sabre at her hip",
-    "colors": [
-      [
-        "pine green",
-        "#2c4a3a"
-      ],
-      [
-        "black",
-        "#1a1a1e"
-      ],
-      [
-        "dark red",
-        "#7a1a24"
-      ]
-    ],
-    "persona": "Sadistic commandant",
-    "personality": "domineering, teasing, always flushed with the thrill of command; calls the company's men her hoard",
-    "expression": "always flushed: a heated, half-lidded, blushing smirk, cheeks pink, lips parted, the thrill showing on her face",
-    "faces": {
-      "neutral": "a flushed, half-lidded smirk, cheeks pink, lips slightly parted",
-      "happy": "a breathless, delighted smirk, her cheeks burning pink, the chin up",
-      "serious": "a cold glare down her nose, her cheeks still flushed pink, a thin cruel smile",
-      "shocked": "eyes wide, the mouth open in a gasp, a deep red blush across her whole face, a big sweat drop on the brow"
     },
-    "poses": {
-      "splash": "striding sideways across the panel in her heeled boots, hips swaying, tapping the riding crop against her gloved palm, her tail curling behind her, her flushed face turned to the viewer in a heated smirk",
-      "idle": "standing tall with her feet apart and her weight on one hip, the riding crop held in one gloved hand against her thigh, the other hand on the sheathed sabre's hilt, cheeks flushed pink, a heated smirk to the right",
-      "attack": "a long lunge to the right on a bent front leg, the sabre thrust out at full reach in one hand, the riding crop held back in the other, her tail lashing behind, cheeks flushed, a fierce smirk",
-      "hurt": "knocked back onto her rear heel, one gloved forearm raised to guard, the sabre held low, teeth gritted, her face flushed a deeper red, a sleeve and a breeches leg torn",
-      "victory": "standing with her feet apart and one boot forward, the riding crop tapped against her flushed cheek, laughing, the sabre sheathed at her hip",
-      "serious": "feet set apart, the sabre drawn and held point-down at her side, the riding crop held in her other hand, chin raised, glaring right with flushed cheeks and a thin smile",
-      "leisure": "standing with her ankles crossed and her weight on one hip, sipping dark red wine from one goblet, the riding crop tucked under her arm, the sabre at her hip, cheeks flushed, eyes half-lidded and smug",
-      "rest": {
-        "pose": "sitting on the ground with her legs folded to one side, the sabre at her hip, fanning her flushed face with one gloved hand",
-        "a": "fanning herself, eyes closed, breathless",
-        "b": "the hand lowered to her lap, a satisfied sigh, her cheeks still pink"
-      },
-      "work": {
-        "trade": "Leadership",
-        "pose": "standing with her feet apart, barking an order and pointing the riding crop to the right, her free hand on her hip, cheeks flushed",
-        "a": "the crop raised high, the mouth open mid-order",
-        "b": "the crop snapped down to point right, a flushed, satisfied smirk"
-      },
-      "windup": "feet set apart, the sabre drawn and pulled back at her hip ready to thrust, the riding crop in her other hand, cheeks flushed"
-    },
-    "height_cm": 150
-  },
-  "brawler200": {
-    "table": "human-man/beast-form (height test 200 cm)",
-    "name": "Human beastblood brawler",
-    "race": "human",
-    "gender": "man",
-    "skill": "Beast form",
-    "furry": false,
-    "body": "a massive bara build: huge bare pecs, broad shoulders, huge arms, a thick solid waist, tree-trunk thighs",
-    "face": "a long wild dark-brown mane, a braided dark-brown beard with iron rings, tanned skin, white war-paint stripes across his face, gold eyes",
-    "details": "a necklace of wolf teeth",
-    "clothes": "bare-chested, white war-paint stripes across his huge chest and arms, a short grey fur-trimmed leather loincloth over tight dark leather shorts with a subtle bulge at the crotch, a wide studded belt, fur-wrapped shins and boots",
-    "gear": "no weapon: bare fists",
-    "transform": "a hulking horned wolf-beast: a broad, heavily muscled build in a sleek wolf-grey pelt, a ridge of dark wolfish hackles down the spine, black horn-and-bone claws, curled black horns, eyes burning gold, still wearing his loincloth, shorts and studded belt",
-    "colors": [
-      [
-        "wolf grey fur",
-        "#7d7872"
-      ],
-      [
-        "war-paint white",
-        "#f0ede6"
-      ],
-      [
-        "dark leather",
-        "#3b2a1e"
-      ]
-    ],
-    "persona": "Bad boy",
-    "personality": "cocky, wild, reckless; grins as the beast takes over, then carries the wounded off the field",
-    "expression": "a wild, fanged battle grin, eyes blazing gold",
-    "poses": {
-      "splash": "two-in-one, back to back: he stands front and center on wide-planted feet with his huge arms crossed over his chest in a cool-guy pose, a cocky grin at the viewer; behind him, back to back with him, his horned wolf-beast form stands facing the other way, its arms crossed too, glancing over its shoulder, a little taller, its horns inside the panel",
-      "idle": "a boxer's stance with his feet apart and his weight on the back foot, both bare fists raised, a cocky grin to the right, gold eyes",
-      "windup": "the change under way: crouched low on wide feet, one arm drawn back, his forearms thickened into grey fur and black horn-and-bone claws, hackles rising along his spine, curled horns breaking from his brow, eyes burning gold",
-      "attack": "fully changed into the horned wolf-beast, crouched low in a long lunge to the right and no taller than in box 13, one huge clawed arm raking forward at full reach and the other drawn back, jaws open in a roar, three claw trails ending inside the box",
-      "hurt": "knocked back onto his rear foot, one forearm raised to block, teeth gritted, the wide studded belt and the loincloth's ties torn",
-      "victory": "standing tall on planted feet, still half-changed with the curled horns and gold eyes showing, both fists raised to head height, howling with laughter",
-      "serious": "feet planted wide, head lowered, cracking his knuckles in front of his chest, eyes burning gold, a dark grin to the right",
-      "leisure": "standing loose with his feet apart, one hand scratching his chest, the other raising one big clay jug of ale to his grinning mouth",
-      "rest": {
-        "pose": "sitting on the ground with his knees drawn up and his forearms resting on them, catching his breath",
-        "a": "the head tipped back, eyes closed, chest heaving",
-        "b": "the head lowered, a tired grin, wiping his brow with a forearm"
-      },
-      "work": {
-        "trade": "Doctor",
-        "pose": "kneeling on one knee, rolling a long strip of linen bandage into a tight roll between his big hands",
-        "a": "the linen strip pulled out long between his hands",
-        "b": "the roll wound tight in his fist"
-      }
-    },
-    "height_cm": 200,
-    "faces": {
-      "shocked": "cartoonish shock: the eyes turned to big round white circles, the jaw dropped wide, a huge sweat drop on the brow"
-    }
+    "height_cm": 195
   }
 }
