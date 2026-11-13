@@ -31,7 +31,7 @@ for r in range(3):
     x = TAPE
     for i, w in enumerate(widths):
         x0, x1 = round(x), round(x + w) - 1
-        d.rectangle((x0, y0, x1, y1), outline=CYAN, width=2 * LW)
+        d.rectangle((x0, y0, x1, y1), outline=CYAN, width=(2 if SC == 1 else LW))  # 1 px after shrinking: the model scales line width up with the template
         if w == NARROW:
             hy = round(ground - cm * px_per_cm)
             for xx in range(x0 + 8, x1 - 8, 12 * LW): d.line((xx, hy, xx + 6 * LW, hy), fill=YEL, width=2 * LW)
