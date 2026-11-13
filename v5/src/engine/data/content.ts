@@ -148,7 +148,7 @@ export const MAGIC_TYPES = ['Fire', 'Frost', 'Lightning', 'Chaos'] as const sati
  * docs/mocks/combat-overhaul/core.js STYLES), the class's P.fight.classes. `rule` is the twist in plain words for both UIs and the AI.
  */
 export const MOVES: Record<string, { cls: BattleSkill | null; name: string; rule: string }> = {
-  'guarded-strike': { cls: 'Melee', name: 'Guarded Strike', rule: 'takes even less damage (40% less instead of 25%)' },
+  'guarded-strike': { cls: 'Melee', name: 'Guarded Strike', rule: 'takes even less damage (40% less instead of 20%)' },
   'cleaving-strike': { cls: 'Melee', name: 'Cleaving Strike', rule: 'the swing also hits the next foe for half' },
   'quick-strikes': { cls: 'Melee', name: 'Quick Strikes', rule: 'twice as fast, half the hit' },
   'counter-strike': { cls: 'Melee', name: 'Counter Strike', rule: 'strikes back when it is hit' },
@@ -170,7 +170,7 @@ export const MOVES: Record<string, { cls: BattleSkill | null; name: string; rule
 };
 /** D-0556 item 1: each class's one rule in plain words (both UIs and the AI). */
 export const CLASS_RULE: Record<BattleSkill, string> = {
-  Melee: 'hits the front foe; tough: takes less damage (25% less)',
+  Melee: 'hits the front foe; tough: takes less damage (20% less)',
   Ranged: 'fast shots at the front foe; never dodged, never touches',
   Magic: 'slow blasts that hit every foe, with its element',
   Spirit: 'a weaker hit on the front foe that also helps the squad; never healed itself',

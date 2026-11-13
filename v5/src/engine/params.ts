@@ -565,7 +565,8 @@ export const P = {
     dt: 0.1,                 // combat.md Open details sketch: fixed time step (s)
     // D-0561 item 6: the clock: from clockAt s (clockBoss in a boss fight) every foe hit grows clockRate a second past it; the
     // 180 s stall Retreat is gone; a hard stop at hardStop s is a safety and counts as a lost fight
-    clockAt: 30, clockBoss: 45, clockRate: 0.06, hardStop: 240,
+    // E-0207: clockAt 30 → 35 (auto-played games, seeds 1-2 x 60: no-Spirit squads' normal fights reached 30 s in 7%, 35 s in 2%; the line is under 5%)
+    clockAt: 35, clockBoss: 45, clockRate: 0.06, hardStop: 240,
     formSpread: 0.3,         // E-0043 r8b (combat.md Open details "Form"): the sd of the log of a fight's foe-hit factor (log-uniform);
                              //   0 = every fight at its table strength (round 8a: each quest's odds 4% or 96%, nothing between)
     critChance: 0.05,        // combat.md sketch
@@ -573,21 +574,26 @@ export const P = {
     noHealSeconds: 3,        // D-0296: the Wounding mod's no-heal (the Withering Blast move has its own, P.fight.moves)
     evasiveCut: 0.75,        // D-0295 sketch: the next hit on each foe −75%, renewed every 4 s
     evasiveEvery: 4,
-    thornsShare: 0.1,        // combat.md Open details sketch: 10% of a foe hit per landed hit
+    thornsShare: 0.4,        // E-0207: 40% of a foe hit per touching hit (was 0.1 with many fast hits; one attack a merc made Thorns nothing)
     regenPerSec: 0.03,       // combat.md Open details sketch: 3% max HP a second
     typeWeak: 1.5, typeResist: 0.5, typeImmune: 0, // D-0295/D-0315 sketch
     swarmFoes: 5,            // D-0295
     foeTimer: 3,             // balance.md, D-0561 item 7: each foe hits on a 3 s timer
     bossTimer: 4,            //   the boss on 4 s
     bossShares: 2,           // balance.md: a boss takes two shares of the fight's totals
+    // D-0561 item 7: the foe table's two scales, so fights land at the toy's pace (a normal fight 15 to 25 s, a boss 25 to 35 s) with the win rate by quest level near main's
+    // E-0207: HP 0.55 (auto-played games' normal fights 18 to 21 s mean, were 30 to 38 at 1); hits 2.0 (1 ÷ 0.55 = 1.82 kept the foes'
+    // damage a fight but the quick bench ran easier than main with Spirit's heals: medium board odds 93% against main's 75% in weeks
+    // 41-80, quest gold 911 against 459 a week in 31-60; at 2.2 a little harder than main: medium 74%, 21 / 18 rungs against 24 / 26)
+    foeHpScale: 0.55, foeHitScale: 2,
     attrHp: 0.01,            // D-0298 sketch: CON 1% HP a point from 10 (D-0556 item 5: STR's fight-wide damage and DEX's cooldown bonus are cut)
     // D-0556 item 1, D-0561 item 1: the class rows (the toy docs/mocks/combat-overhaul/core.js CLS): cooldown s, %/s of the merc's
     // base damage (the level table's mercDps), and the class rule's fields: tough (damage taken cut), sure (never dodged: Evasive
     // does not cut it), all (hits every foe), touch (a hit that lands touches: Thorns). `plain`: no combat skill (half strength).
     classes: {
-      Melee: { cd: 2.4, pct: 160, tough: 0.25, touch: true },
-      Ranged: { cd: 1.5, pct: 180, sure: true },
-      Magic: { cd: 5, pct: 70, all: true },
+      Melee: { cd: 2.4, pct: 160, tough: 0.2, touch: true }, // E-0207: tough 0.25 → 0.2, Ranged 180 → 205, Magic 70 → 110 (one-class squads within
+      Ranged: { cd: 1.5, pct: 205, sure: true },             //   10 points on a plain three-foe fight, D-0561 item 15: at 0.25 / 180 / 70 they won 58 / 44 / 20%)
+      Magic: { cd: 5, pct: 110, all: true },
       Spirit: { cd: 3.5, pct: 110 },
       plain: { cd: 2.4, pct: 100, touch: true },
     } as Record<string, MoveRules>,
@@ -678,14 +684,11 @@ export const P = {
     oddsRuns: 64, oddsFirstRuns: 24,
     healAfterFight: 0.15,    // D-0324: after each fight in a run, each merc in the squad heals 15% of max HP (designer's sketch); injuries stay
     estimateCarry: 1.1,      // E-0039 r4 (measured, calib.ts): estimateQuest carries this × each fight's HP loss to the next (a bad fight leaves less than the mean; 1 read medium quests 0.65 against the sim's 0.59). r6: 1.3 → 1.1 with D-0324's heal (hard +1 est 0.67 / sim 0.68, medium 0.89 / 0.86)
-    // E-0039 r4: measured (calib.ts, real squads from auto-player games, sim ÷ estimate): [fight length, foe damage a second],
-    // by the squad's size (the mercs who start the fight), then × each battle mod the quest has
+    // E-0207 (D-0561 item 10, recalibrated once for the rebuilt estimate; balance.ts --fit, sim ÷ estimate over mixed-class fights):
+    // [fight length, foe damage a second] by the squad's size (the mercs who start the fight), then × each battle mod the quest has
     estimateCal: {
-      // r7: refit with the mods' threat in (calib.ts, 2,785 fights on round 7's squads), then each mod's foe damage set so the
-      // quest estimate meets the sim by mod (modwin.ts: hard est 0.42–0.62 against sim 0.45–0.59; at the fight fit Swarm and
-      // Regenerating read 0.74–0.80 against 0.56–0.60, the class of playtest 5's "93% safe" boss that stalled)
-      'squad 1': [1.11, 0.99], 'squad 2': [1.15, 0.97], 'squad 3': [1.1, 0.59],
-      Swarm: [1.04, 1.09], 'Single target': [0.96, 1.06], Evasive: [1.08, 1.19], Thorns: [1.01, 1.12], Regenerating: [1.24, 1.15],
+      'squad 1': [1.07, 1.11], 'squad 2': [1.08, 1.13], 'squad 3': [1.09, 1.34],
+      Swarm: [1, 0.94], 'Single target': [0.99, 1.02], Evasive: [1.05, 0.97], Thorns: [1, 0.91], Regenerating: [1.12, 0.99],
     } as Record<string, [number, number]>,
   },
 

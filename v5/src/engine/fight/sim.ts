@@ -97,11 +97,10 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
    */
   function hurtFoe(t: number, u: MercRt, fo: FoeRt, raw: number, sure: boolean, tags: string[], splash = false): FightHit {
     let dmg = raw * typeMult(u.m.type);
-    const tt = typeTag(u.m.type);
-    if (tt) tags.push(tt);
+    if (!quiet) { const tt = typeTag(u.m.type); if (tt) tags.push(tt); }
     if (fo.shield && !splash) {
-      if (!sure) { dmg *= 1 - F.evasiveCut; fo.shield = false; tags.push(`evasive −${Math.round(F.evasiveCut * 100)}%`); }
-      else if (u.fl.accurate && !u.r.sure) tags.push('Accurate');
+      if (!sure) { dmg *= 1 - F.evasiveCut; fo.shield = false; quiet || tags.push(`evasive −${Math.round(F.evasiveCut * 100)}%`); }
+      else if (u.fl.accurate && !u.r.sure && !quiet) tags.push('Accurate');
     }
     dmg = Math.min(dmg, fo.hp);
     fo.hp -= dmg; u.dealt += dmg;
@@ -116,7 +115,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
       const w = Math.min(dmg, u.ward);
       dmg -= w; u.ward = 0;
       if (u.wardBy) u.wardBy.healed += w;
-      tags.push(`ward −${num(w)}`);
+      quiet || tags.push(`ward −${num(w)}`);
     }
     dmg = Math.min(dmg, u.hp);
     u.hp -= dmg; u.taken += dmg;
@@ -147,9 +146,9 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   function act(t: number, u: MercRt, counter: { share: number; at: FoeRt } | null = null): void {
     const fs = livingFoes();
     if (!fs.length) return;
-    const R = u.r, fl = u.fl, M = F.mods, hits: FightHit[] = [], help: FightHelp[] = [], tags: string[] = [...fl.statics];
+    const R = u.r, fl = u.fl, M = F.mods, hits: FightHit[] = [], help: FightHelp[] = [], tags: string[] = quiet ? [] : [...fl.statics];
     let hit = u.m.hit;
-    if (R.rage && !counter) { hit *= 1 + R.rage * (1 - u.hp / u.m.maxHp); if (u.hp < u.m.maxHp - EPS) tags.push('furious'); }
+    if (R.rage && !counter) { hit *= 1 + R.rage * (1 - u.hp / u.m.maxHp); if (!quiet && u.hp < u.m.maxHp - EPS) tags.push('furious'); }
     let mult = 1 + fl.bonus;
     if (fl.charging && t < M.chargeSeconds) { mult += M.charging; tags.push('Charging'); }
     if (fl.slowStart) { mult += t < M.chargeSeconds ? -M.slowStart : M.slowStart; tags.push('Slow Start'); }
@@ -161,7 +160,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     const strike = (fo: FoeRt, raw: number, extra: string[], splash = false): FightHit => {
       const slay = fl.slayer && fo.f.boss ? M.slayer : 0;
       if (slay) extra.push('Slayer');
-      const h = hurtFoe(t, u, fo, raw * (mult + slay), sure, [...(crit ? ['crit'] : []), ...extra], splash);
+      const h = hurtFoe(t, u, fo, raw * (mult + slay), sure, quiet ? extra : [...(crit ? ['crit'] : []), ...extra], splash);
       if (h.down) downFoe(t, fo);
       return h;
     };
@@ -214,11 +213,11 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     const u = mercs.find(up);
     if (!u) return;
     const c = clock(t), tags: string[] = [];
-    if (c > 1) tags.push(`clock ×${r1(c)}`);
+    if (c > 1 && !quiet) tags.push(`clock ×${r1(c)}`);
     let h: FightHit;
     if (chance(rng, u.m.dodge)) h = { to: u.m.id, amount: 0, hp: Math.round(u.hp), tags: [...tags, 'dodged'], dodged: true };
     else {
-      if (u.m.damageTaken < 1 - EPS) tags.push(u.r.tough ? `tough −${Math.round((1 - u.m.damageTaken) * 100)}%` : `guarded −${Math.round((1 - u.m.damageTaken) * 100)}%`);
+      if (u.m.damageTaken < 1 - EPS && !quiet) tags.push(u.r.tough ? `tough −${Math.round((1 - u.m.damageTaken) * 100)}%` : `guarded −${Math.round((1 - u.m.damageTaken) * 100)}%`);
       h = hurtMerc(u, fo.f.hit * c * u.m.damageTaken, tags, true);
     }
     if (h.down) downMerc(t, u);
