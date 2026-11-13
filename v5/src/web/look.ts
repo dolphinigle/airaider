@@ -94,6 +94,17 @@ const TILE_ART: Record<string, string[]> = {
   Farm: ['vegetables', 'flax', 'grain', 'fruit', 'flowers', 'empty', 'winter'],
   Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'empty'],
 };
-/** A tile's picture: the top view of the plot (or station) or its bold icon; null where the building has none yet (the GUI draws the good's emoji on a flat tile). */
-export const tileImg = (building: string, key: string, icon = false): string | null =>
-  TILE_ART[building]?.includes(key) ? `img/tiles/${buildingSlug(building)}-${key}${icon ? '-icon' : ''}.jpg` : null;
+/** A tile's top view of the plot (or station); null where the building has none yet (the GUI draws the good's icon on its ground). */
+export const tileImg = (building: string, key: string): string | null =>
+  TILE_ART[building]?.includes(key) ? `img/tiles/${buildingSlug(building)}-${key}.jpg` : null;
+
+// ------------------------------------------------------------ goods icons (D-0551 designer note: one transparent icon a good, a ground added where needed)
+
+/** A good's transparent icon (public/img/goods, spaces as hyphens); the GoodIcon component falls back to the emoji when it is missing. */
+export const goodImg = (good: string): string => `img/goods/${good.replace(/ /g, '-')}.png`;
+/** A good's ground colour where its icon needs a backing (a tile's chip, a tile with no top view): a light hue from its name. Looks only. */
+export function goodBg(good: string): string {
+  let h = 0;
+  for (const ch of good) h = (h * 31 + ch.charCodeAt(0)) % 360;
+  return `hsl(${h} 42% 84%)`;
+}

@@ -57,6 +57,21 @@ and pick the details D-0549 leaves open. Implementation choices only; the design
     The bot buys a boost only with Prestige to spare (free less the top goal's and its margin) and within its payback habit (30 weeks):
     at 400 g a copy it buys late, if at all; the balancer tunes it.
 
+13. **UI notes from the designer (2026-11-13, relayed by the coordinator), built:**
+    - Goods icons (verbatim): "the same icons should be used as the goods icon too. In particular, i think you want to create the ICONS
+      with transparent backgrounds. THEN, you can manuallya dd the bakcgrounds when neeeded and not have when not needed." So one
+      transparent 256 px PNG a good (`v5/public/img/goods/<good>.png`, spaces as hyphens, plus `empty.png`) is the goods icon wherever
+      the GUI draws one (`GoodIcon`: the rail, the stock list, chips, the report, contracts, reward, board drops, toasts, the needs tab,
+      the building card); tooltips and the text UI keep the emoji. On a tile it is the corner chip on a per-good ground (`goodBg`, a
+      light hue from the good's name), and for a building with no top view the tile's art (the icon centred on that ground). The old
+      Farm and Kitchen icon jpgs are gone; their top views stay.
+    - Tile card (verbatim): "the "no hands" one should probably use the same as the partial greyed out thing. with the icons the previous
+      visibility issue hould be gone. the top right "zzz" or "warning" thing should be larger too its too small not visible". So a
+      no-hands tile gets the part-worked tile's grey shade over its whole face (neutral border and caption); at target, winter and needs-X
+      tiles keep their colour; the status badge is about a third of the tile, white on a dark ring.
+    - Building card (verbatim): "remove that dot beside farm then." The step pips (and their hover strip of step pictures) beside the
+      building's name are removed, with no replacement; the crop cards' tile-state pips stay.
+
 ## Consequences
 
 - The `tick` command, `BuildingState.ticks`, `produce` and `slotCopyStep` are gone; `BuildingState.tiles` (and `auto`) are new; saves

@@ -10,6 +10,7 @@ import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { SoundControl } from './sound';
 import { KIND_ICON, byId, cap, goodIcon, r1, unitById } from './look';
+import { GoodIcon } from './GoodIcon';
 import { MaterialCard, RelicCard } from './screens/parts';
 import { focusStock } from './screens/Stock';
 import type { ScreenProps } from './screens/props';
@@ -282,7 +283,7 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
     return (
       <Row key={good} press={toStock ? () => toStock(good) : null} className={`rp-row rp-sub-row${low ? ' low' : ''}`} testid={`rgood-${good}`}
         lines={[cap(good), `${r1(stock)} in stock`, ...(x ? weekLine(plan, x.net, x.weeks) : []), x && `from ${x.madeAt}`, toStock && 'Press for the Stock']}>
-        <span className="rp-ic" aria-hidden="true">{goodIcon(good)}</span><span className="rp-name">{cap(good)}</span>
+        <span className="rp-ic" aria-hidden="true"><GoodIcon good={good} /></span><span className="rp-name">{cap(good)}</span>
         <b className="rp-n">{r1(stock)}</b>{plan && x && <Change c={x.net} />}{x && <Weeks w={x.weeks} low={x.low} />}
       </Row>
     );
@@ -293,7 +294,7 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
       'each merc draws a ration a week', r.need === 'Medicine' && (r.out ? 'every Medicine good is out: the wounded stay wounded' : 'heals the wounded'), r.note, toStock && g && 'Press for the Stock'];
     const row = (
       <Row press={toStock && g ? () => toStock(g) : null} className={`rp-row rp-ration${r.low ? ' low' : ''}`} testid={`ration-${r.need}`} lines={lines}>
-        <span className="rp-ic" aria-hidden="true">{one ? goodIcon(g!) : NEED_GLYPH[r.need] ?? goodIcon('')}</span><b className="rp-n">{r1(r.stock)}</b>
+        <span className="rp-ic" aria-hidden="true">{one ? <GoodIcon good={g!} /> : NEED_GLYPH[r.need] ?? goodIcon('')}</span><b className="rp-n">{r1(r.stock)}</b>
         {plan && <Change c={r.change} />}<Weeks w={r.weeks} low={r.low} />{r.out && <span className="rp-out">OUT</span>}
       </Row>
     );
@@ -313,7 +314,7 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
   const goodChip = (x: GoodLine) => (
     <Row key={x.good} press={toStock ? () => toStock(x.good) : null} className={`rp-good k-chip sm t-plain${x.low ? ' low short' : ''}`} testid={`good-${x.good}`}
       lines={[cap(x.good), `${r1(x.stock)} in stock`, ...weekLine(plan, x.net, x.weeks), `from ${x.madeAt}`, x.low && (x.stock <= 1e-9 ? 'out' : 'running out'), toStock && 'Press for the Stock']}>
-      <span className="k-ic" aria-hidden="true">{goodIcon(x.good)}</span><span className="k-n">{r1(x.stock)}</span>{plan && <Change c={x.net} />}<Weeks w={x.weeks} low={x.low} />
+      <span className="k-ic" aria-hidden="true"><GoodIcon good={x.good} /></span><span className="k-n">{r1(x.stock)}</span>{plan && <Change c={x.net} />}<Weeks w={x.weeks} low={x.low} />
     </Row>
   );
   const goodsList = (
@@ -352,7 +353,7 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
         <div className="rp-table">
           {view.goods.map(x => (
             <div key={x.good} className={`rp-trow${x.low ? ' low' : ''}`}>
-              <span className="rp-tname"><span aria-hidden="true">{goodIcon(x.good)}</span> {cap(x.good)}</span>
+              <span className="rp-tname"><span aria-hidden="true"><GoodIcon good={x.good} /></span> {cap(x.good)}</span>
               <b className="rp-n">{r1(x.stock)}</b>{plan && <Change c={x.net} />}<Weeks w={x.weeks} low={x.low} />
               <span className="rp-more">{plan ? `made ${r1(x.made)} · used ${r1(x.used)} · after ${r1(x.after)} · ` : ''}{x.madeAt}</span>
             </div>
@@ -484,9 +485,9 @@ export function stepToasts(events: GameEvent[], before?: GameState | null, after
   }
   const made = new Map<string, number>();
   for (const e of events) if (e.t === 'produced') made.set(e.good, (made.get(e.good) ?? 0) + e.amount);
-  [...made].sort((a, b) => b[1] - a[1]).slice(0, 3).forEach(([g, n]) => pushToast({ icon: goodIcon(g), n: Math.round(n * 10) / 10, text: cap(g), kind: `made:${g}` }));
+  [...made].sort((a, b) => b[1] - a[1]).slice(0, 3).forEach(([g, n]) => pushToast({ icon: <GoodIcon good={g} />, n: Math.round(n * 10) / 10, text: cap(g), kind: `made:${g}` }));
   for (const e of events) {
-    if (e.t === 'shortage') pushToast({ icon: goodIcon(e.good), text: `${cap(e.good)} short`, tone: 'bad', kind: `short:${e.good}` });
+    if (e.t === 'shortage') pushToast({ icon: <GoodIcon good={e.good} />, text: `${cap(e.good)} short`, tone: 'bad', kind: `short:${e.good}` });
     else if (e.t === 'injury') pushToast({ icon: e.healed ? '💚' : '🩹', text: `${name(e.unit)}: ${e.injury}${e.healed ? ' healed' : ''}`, tone: e.healed ? 'ok' : 'bad' });
     else if (e.t === 'levelUp') pushToast({ icon: '⤒', text: `${name(e.unit)} Lv ${e.level}`, tone: 'ok' });
     else if (e.t === 'find') pushToast({ icon: '✨', text: e.headline, tone: 'gold' });

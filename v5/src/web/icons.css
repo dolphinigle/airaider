@@ -79,3 +79,6 @@
 .keybtn { white-space: nowrap; }
 
 .who-icons { margin: 2px 0 4px; }
+/* D-0551: a good's transparent icon, sized to the text (or the emoji) it stands in for */
+.gi { display: inline-block; width: 1.3em; height: 1.3em; object-fit: contain; vertical-align: -0.3em; -webkit-user-drag: none; user-select: none; }
+.gi-emo { font-family: "Game Emoji", var(--body); }

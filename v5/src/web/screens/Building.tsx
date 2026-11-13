@@ -1,5 +1,5 @@
 // Building card (D-0303, D-0307, D-0308, D-0317, D-0320, D-0492; ui-language.md; the designer's "the BUILDING SCREN should be
-// revamped"): a game sheet around ONE number. The head: Back, the name, the step Pips (the four step pictures on hover), the
+// revamped"): a game sheet around ONE number. The head: Back, the name (no step pips: designer 2026-11-13 "remove that dot beside farm then"), the
 // Prestige in use chip (its Drawer holds Disable and Enable), 🌳 Upgrades (Research) and ⋯ (the theme, Rest). The hero: the current
 // step's art and the key number from buildingKey on a Gauge (last week, this week's projection as the ghost, so a worker added moves
 // it at once), the goods it makes, its toggles and its relic socket. Then the workers (JobSlots), a production building's tiles and
@@ -10,13 +10,14 @@ import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
-import { PIT, RESOURCE_GLYPH, YARD, activeNodes, assignAdd, figText, workNote, activeTier, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf } from '../../engine/index';
+import { PIT, RESOURCE_GLYPH, YARD, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf } from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Panel, Pips, Popover, PortraitCard, ScreenHead, Slot, Toggle, num, signed, tip } from '../kit';
 import { JobSlots } from './JobSlots';
 import { CropCards, TileGrid } from './Tiles';
+import { GoodIcon } from '../GoodIcon';
 import { RelicSocket, Rest } from './parts';
 import type { ScreenProps } from './props';
 import './building.css';
@@ -27,18 +28,6 @@ type Send = ScreenProps['send'];
 function Art({ name, tier }: { name: string; tier: number }) {
   const src = buildingImg(name, tier), [bad, setBad] = useState('');
   return bad === src ? <span className="bs-noart" aria-hidden="true" /> : <img src={src} alt="" draggable={false} onError={() => setBad(src)} />;
-}
-
-/** The step Pips; hovering (or focusing) them shows the four step pictures, the current one lit. */
-function Steps({ b, runs }: { b: BuildingState; runs: number }) {
-  return (
-    <span className="bs-steps" tabIndex={0} data-testid="steps">
-      <Pips n={b.tier} max={4} tone="gold" tip={[`Step ${b.tier} of 4`, runs < b.tier ? `runs at step ${runs}: Prestige short` : null]} />
-      <span className="bs-strip" aria-hidden="true">
-        {[1, 2, 3, 4].map(t => <span key={t} className={`bs-thumb${t === b.tier ? ' cur' : t > b.tier ? ' lock' : ''}`}><Art name={b.name} tier={t} /></span>)}
-      </span>
-    </span>
-  );
 }
 
 /** The display scale of the key Gauge: the larger of this week and last week stands at 80% (display only). */
@@ -54,7 +43,7 @@ function KeyNumber({ s, name, cs }: { s: GameState; name: string; cs: Choice[] }
     ? <span className={`bs-big${k.serves ? '' : ' short'}`}><span className="bs-ic" aria-hidden="true">{k.serves ? k.icon : '❗'}</span><span className="bs-word">{k.serves ? `serves ${k.need}` : `${k.need} not served`}</span></span>
     : k.kind === 'housing'
       ? <span className="bs-big"><span className="bs-ic" aria-hidden="true">{k.icon}</span><span className="bs-n">{k.value}/{k.slots}</span></span>
-      : <span className="bs-big"><span className="bs-ic" aria-hidden="true">{k.icon}</span><span className="bs-n">{k.kind === 'goods' ? '+' : ''}<CountUp n={k.value} /></span>{k.kind !== 'prestige' && <span className="bs-unit">/ wk</span>}
+      : <span className="bs-big"><span className="bs-ic" aria-hidden="true">{k.kind === 'goods' && k.goods[0] ? <GoodIcon good={k.goods[0].good} /> : k.icon}</span><span className="bs-n">{k.kind === 'goods' ? '+' : ''}<CountUp n={k.value} /></span>{k.kind !== 'prestige' && <span className="bs-unit">/ wk</span>}
         {Math.abs(k.value - k.last) > 0.05 && <span className={`bs-d ${k.value > k.last ? 'up' : 'down'}`} {...tip(['Against last week', `${num(k.last)} → ${num(k.value)}`])}>{signed(k.value - k.last)}</span>}</span>;
   const [value, last] = k.kind === 'need' ? [k.wp, k.lastWp] : [k.value, k.last];
   const tone = k.kind === 'prestige' ? 'prestige' : k.kind === 'need' ? 'morale' : 'ok';
@@ -76,7 +65,7 @@ function KeyNumber({ s, name, cs }: { s: GameState; name: string; cs: Choice[] }
       )}
       {note && <p className="bs-note" data-testid="work-note">{note}</p>}
       {k.kind === 'goods' && k.goods.length > 1 && (
-        <div className="bs-goods">{k.goods.map(g => <Chip key={g.good} size="sm" icon={g.icon} n={g.units} tip={[g.good, `this week ${num(g.units)}`, `last week ${num(g.last)}`]} />)}</div>
+        <div className="bs-goods">{k.goods.map(g => <Chip key={g.good} size="sm" icon={<GoodIcon good={g.good} />} n={g.units} tip={[g.good, `this week ${num(g.units)}`, `last week ${num(g.last)}`]} />)}</div>
       )}
     </div>
   );
@@ -88,7 +77,7 @@ function Toggles({ name, cs, send }: { name: string; cs: Choice[]; send: Send })
   if (!ts.length) return null;
   return <span className="bs-toggles">{ts.map(c => {
     const cmd = c.cmd as { toggle: string; on: boolean }, n = treeOf(name).find(x => x.id === cmd.toggle);
-    const icon = n?.consumes?.length ? goodGlyph(n.consumes[0]!) : '⚙️';
+    const icon = n?.consumes?.length ? <GoodIcon good={n.consumes[0]!} /> : '⚙️';
     return <Toggle key={c.id} on={!cmd.on} icon={icon} c={c} send={send} tip={[n?.label ?? cmd.toggle, n?.consumes?.length ? `uses ${n.consumes.join(' or ')}` : null, c.label]} />;
   })}</span>;
 }
@@ -108,7 +97,7 @@ function HuntFor({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
       })}</span>
       {wanted.length > 0 && <span className="bs-toggles">{wanted.map(g => {
         const c = g === want ? goods.find(x => (x.cmd as { good: string | null }).good === null) : goods.find(x => (x.cmd as { good: string | null }).good === g);
-        return <Toggle key={g} on={g === want} icon={goodGlyph(g)} c={c} send={send} tip={[g, g === want ? 'Wanted next week' : 'Want it next week']} />;
+        return <Toggle key={g} on={g === want} icon={<GoodIcon good={g} />} c={c} send={send} tip={[g, g === want ? 'Wanted next week' : 'Want it next week']} />;
       })}</span>}
     </Panel>
   );
@@ -249,11 +238,10 @@ function Upgrades({ s, name, cs, send }: { s: GameState; name: string; cs: Choic
 export function Building({ s, cs, send, aiOn }: ScreenProps) {
   const name = s.screen.id ?? '', b = s.base.buildings[name], def = BUILDINGS[name];
   if (!b || !def) return <section className="screen"><ScreenHead title={name || 'Building'} cs={cs} send={send} /><p className="note">Not built.</p></section>;
-  const runs = activeTier(activeNodes(s, b));
   const relic = !b.rooms.length ? <RelicSocket s={s} cs={cs} send={send} slot={{ kind: 'building', building: name }} /> : null;
   return (
     <section className="screen bsheet" data-testid="building-card">
-      <ScreenHead title={<span className="bs-title">{name}<Steps b={b} runs={runs} /></span>} cs={cs} send={send}
+      <ScreenHead title={<span className="bs-title">{name}</span>} cs={cs} send={send}
         right={<>{byId(cs, 'forge') && <span data-testid="card-forge"><ChoiceBtn c={byId(cs, 'forge')} send={send} kind="small go">🔨 Forge ▸</ChoiceBtn></span>}<InUse s={s} name={name} cs={cs} send={send} /><Upgrades s={s} name={name} cs={cs} send={send} /><Menu s={s} name={name} cs={cs} send={send} aiOn={aiOn} /></>} />
       <div className="bs-hero">
         <span className="bs-art" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}><Art name={name} tier={b.tier} /></span>

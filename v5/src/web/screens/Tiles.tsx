@@ -7,7 +7,8 @@
 import { useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import { AUTO_NODE, RESOURCE_GLYPH, autoNodeCost, autoNodeReady, autoOn, tileView, type TileCell, type TileGood, type TileView } from '../../engine/index';
-import { goodIcon, mercImg, tileImg } from '../look';
+import { goodBg, goodImg, mercImg, tileImg } from '../look';
+import { GoodIcon } from '../GoodIcon';
 import { Chip, Gauge, Panel, Popover, Stepper, num, tip } from '../kit';
 import type { ScreenProps } from './props';
 import './tiles.css';
@@ -30,18 +31,18 @@ function Face({ s, id, ghost }: { s: GameState; id: string; ghost?: boolean }) {
 
 function Tile({ s, b, c, v, auto, onPick }: { s: GameState; b: BuildingState; c: TileCell; v: TileView; auto: boolean; onPick: (el: HTMLElement) => void }) {
   const key = c.state === 'empty' ? 'empty' : c.why === 'winter' ? (tileImg(b.name, 'winter') ? 'winter' : c.good!) : c.good!;
-  const top = tileImg(b.name, key), icon = c.good ? tileImg(b.name, c.good, true) : null;
-  const shade = c.state === 'part' || c.state === 'target';
+  // the top view where the building has one; else the good's icon on its ground (an empty tile: the empty-plot icon)
+  const top = tileImg(b.name, key), flat = !top ? goodImg(c.good ?? 'empty') : null;
+  const shade = c.state === 'part' || c.state === 'target' || c.state === 'idle'; // designer: "no hands" greys like a part-worked tile's unworked part
   const ghost = c.state === 'idle' && v.away[0];
+  const look = top ? { backgroundImage: `url(${top})` } : { backgroundImage: `url(${flat})`, backgroundColor: c.good ? goodBg(c.good) : undefined };
   return (
-    <button type="button" className={cellClass(c)} data-testid="tile" data-state={c.state} style={top ? { backgroundImage: `url(${top})` } : undefined}
+    <button type="button" className={`${cellClass(c)}${top ? '' : ' flat'}`} data-testid="tile" data-state={c.state} style={look}
       {...tip([...c.tip, c.workers.length ? `work: ${c.workers.map(id => allUnits(s).find(u => u.id === id)?.name ?? id).join(', ')}` : null, auto ? 'On Auto: the planner paints it (switch to Manual to paint)' : 'Tap to paint'])} onClick={e => onPick(e.currentTarget)}>
-      {!top && c.good && <span className="tl-glyph" aria-hidden="true">{goodIcon(c.good)}</span>}
-      {!top && !c.good && <span className="tl-plus" aria-hidden="true">+</span>}
+      {!c.good && <span className="tl-plus" aria-hidden="true">+</span>}
       {shade && <span className="tl-shade" style={{ width: pct(1 - c.share) }} />}
-      {top && icon && <span className="tl-chip" style={{ backgroundImage: `url(${icon})` }} />}
-      {top && c.good && !icon && <span className="tl-chip emo" aria-hidden="true">{goodIcon(c.good)}</span>}
-      {shade && <span className="tl-pct">{pct(c.share)}</span>}
+      {top && c.good && <span className="tl-chip" style={{ background: goodBg(c.good) }}><GoodIcon good={c.good} /></span>}
+      {shade && c.state !== 'idle' && <span className="tl-pct">{pct(c.share)}</span>}
       <span className="tl-num">{c.index + 1}</span>
       {c.state === 'idle' && <span className="tl-badge" aria-hidden="true">💤</span>}
       {(c.state === 'target' || (c.state === 'skip' && c.why === 'target')) && <span className="tl-badge ok" aria-hidden="true">✓</span>}
@@ -77,12 +78,11 @@ function Picker({ b, v, at, tile, onClose, send }: { b: BuildingState; v: TileVi
     <Popover anchor={at} open={!!at} onClose={onClose} title={`Tile ${tile + 1}`} testid="tile-picker">
       <div className="tl-picks">
         {v.goods.map(g => {
-          const src = tileImg(b.name, g.good, true);
           return (
             <button key={g.good} type="button" className={`tl-pick${b.tiles[tile] === g.good ? ' on' : ''}`} onClick={() => paint(g.good)} data-testid="tile-pick">
-              {src ? <img src={src} alt="" /> : <span className="tl-pic emo" aria-hidden="true">{goodIcon(g.good)}</span>}
+              <span className="tl-pic" style={{ background: goodBg(g.good) }}><GoodIcon good={g.good} /></span>
               <span className="tl-pname">{cap1(g.good)}</span>
-              <Chip size="sm" icon={goodIcon(g.good)} n={`+${num(g.perTile)}`} tip={[cap1(g.good), `a full tile makes ${num(g.perTile)} a week`]} />
+              <Chip size="sm" icon={<GoodIcon good={g.good} />} n={`+${num(g.perTile)}`} tip={[cap1(g.good), `a full tile makes ${num(g.perTile)} a week`]} />
             </button>
           );
         })}
@@ -120,19 +120,19 @@ export function TileGrid({ s, b, cs, send }: { s: GameState; b: BuildingState; c
 /** One crop card: its icon, tiles, the tiles' state pips, this week's units, the inputs it eats, stock against target; tap to set the target. */
 function CropCard({ s, b, g, v, cs, send }: { s: GameState; b: BuildingState; g: TileGood; v: TileView; cs: Choice[]; send: Send }) {
   const [open, setOpen] = useState(false);
-  const src = tileImg(b.name, g.good, true), mine = v.cells.filter(c => c.good === g.good);
+  const mine = v.cells.filter(c => c.good === g.good);
   const up = cs.find(c => c.cmd.t === 'makeUntil' && c.cmd.good === g.good && c.cmd.n != null);
   const set = (n: number): void => { if (n >= 0) send({ id: 'makeUntil', label: `Make ${g.good} until ${n}`, cmd: { t: 'makeUntil', building: b.name, good: g.good, n } }); };
   const down: Choice | undefined = g.target != null && g.target > 0 ? { id: 'makeUntil', label: `Make ${g.good} until ${Math.max(0, g.target - 5)}`, cmd: { t: 'makeUntil', building: b.name, good: g.good, n: Math.max(0, g.target - 5) } } : undefined;
   return (
     <div className={`tl-card${g.tiles ? '' : ' zero'}`} data-testid="crop-card" data-good={g.good}>
       <button type="button" className="tl-chead" onClick={() => setOpen(o => !o)} {...tip([cap1(g.good), `${g.tiles} tile${g.tiles === 1 ? '' : 's'}`, `target ${g.target ?? 'none'}`, 'Tap to set its make-until target'])}>
-        {src ? <img src={src} alt="" /> : <span className="tl-pic emo" aria-hidden="true">{g.icon}</span>}
+        <span className="tl-pic" style={{ background: goodBg(g.good) }}><GoodIcon good={g.good} /></span>
         <span className="tl-cname"><b>{cap1(g.good)}</b><small>×{g.tiles} tile{g.tiles === 1 ? '' : 's'}</small></span>
       </button>
       <span className="tl-pips">{mine.length ? mine.map(c => <span key={c.index} className={`tl-pip ${c.state}`} style={{ ['--f' as string]: c.share }} {...tip(c.tip)} />) : <small className="tl-none">no tiles</small>}</span>
       <span className="tl-units"><b>{g.units > 0.004 ? `+${num(g.units)}` : '0'}</b> <small>/ wk</small></span>
-      {g.inputs.length > 0 && <span className="tl-eats"><small>eats</small>{g.inputs.map(x => <Chip key={x.good} size="sm" icon={x.icon} n={x.have} short={x.have < 0.05} tip={[x.good, `${num(x.have)} in stock`]} />)}</span>}
+      {g.inputs.length > 0 && <span className="tl-eats"><small>eats</small>{g.inputs.map(x => <Chip key={x.good} size="sm" icon={<GoodIcon good={x.good} />} n={x.have} short={x.have < 0.05} tip={[x.good, `${num(x.have)} in stock`]} />)}</span>}
       <Gauge size="sm" tone="ok" value={g.stock} max={Math.max(1, g.stock, g.target ?? 0) * 1.15} target={g.target ?? undefined} tip={[g.good, `stock ${num(g.stock)}`, g.target != null ? `make until ${g.target}` : 'no target']} />
       <small className="tl-stock">{num(g.stock)} / {g.target ?? '–'}</small>
       {open && <span className="tl-target"><Stepper value={g.target ?? '–'} minusC={down} plusC={up} send={send} onEdit={set} tip={['Make until', g.target != null ? `${g.target}` : 'no target', 'Tap the number to type one']} /><small>make until</small></span>}

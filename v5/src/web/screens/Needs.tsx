@@ -14,6 +14,7 @@ import { Rest } from './parts';
 import type { ScreenProps } from './props';
 import { focusResearch, focusResearchGoal, walkToResearch } from '../researchView';
 import './needs.css';
+import { GoodIcon } from '../GoodIcon';
 
 const isDread = (need: string): boolean => (DREADS as readonly string[]).includes(need);
 /** The engine's note in game words: no decision ids, no shouting capitals (display only; the CLI keeps its own lines). */
@@ -118,7 +119,7 @@ function GoodRow({ s, need, good, cs, act, toast, send }: { s: GameState; need: 
   return (
     <div className="nd-good" data-testid={`good-${good}`}>
       <div className="nd-ghead">
-        <Chip icon={goodGlyph(good)} n={stock} short={stock <= 1e-9} tip={[good, `stock ${num(stock)}`, `${on.length} of ${units.length} draw it`, SHORTAGE_RULE]} />
+        <Chip icon={<GoodIcon good={good} />} n={stock} short={stock <= 1e-9} tip={[good, `stock ${num(stock)}`, `${on.length} of ${units.length} draw it`, SHORTAGE_RULE]} />
         <span className="nd-gname">{good}</span>
         <Tabs items={items} value={value} onChange={pick} />
       </div>

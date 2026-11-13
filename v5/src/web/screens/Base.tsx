@@ -9,6 +9,7 @@ import { useEffect, useMemo, useRef, useState, type MouseEvent as ReactMouseEven
 import type { BuildingState, Choice, Command, GameEvent, GameState, Merc } from '../../engine/types';
 import type { HungerLine } from '../../engine/index';
 import { BUILDINGS, JOBS } from '../../engine/data';
+import { GoodIcon } from '../GoodIcon';
 import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, choices, laneOf, costView, eventBanner, goodGlyph, idleUnits, jobOf, loansOf, relicIn, skillGlyph, slotOpen } from '../../engine/index';
 import { buildingImg, byId, findChoice, unitById } from '../look';
 import { ChoiceBtn } from '../ui';
@@ -250,7 +251,7 @@ function effectChip(name: string): ReactNode {
   if (need) return <Chip size="sm" icon={NEED_GLYPH[need] ?? RESOURCE_GLYPH.work} text={`serves ${need}`} tip={t} />;
   if (d?.category === 'Prestige') return <Chip size="sm" icon={RESOURCE_GLYPH.prestige} text="Prestige" tone="prestige" tip={t} />;
   const goods = d?.base.goods ?? [];
-  if (goods.length) return <Chip size="sm" icon={goods.map(goodGlyph).join('')} text={`makes ${goods.join(', ')}`} tip={t} />;
+  if (goods.length) return <Chip size="sm" icon={<>{goods.map(g => <GoodIcon key={g} good={g} />)}</>} text={`makes ${goods.join(', ')}`} tip={t} />;
   const skill = JOBS[name]?.[0]?.skill; // a service building: its Job's skill (what it takes to run it), the role in the tip
   return <Chip size="sm" icon={skill ? skillGlyph(skill) : RESOURCE_GLYPH.work} tip={t} />;
 }

@@ -13,6 +13,7 @@ import type { GameState, Merc, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
 import { NEED_OF, P, RESOURCE_GLYPH, hungerStatus, isHalt, levelNote, levelSummary, prestigeBar } from '../../engine/index';
 import { SKILL_ICON, buildingImg, byId, goodIcon, mercImg, r1, unitById } from '../look';
+import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Face } from '../ui';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num, tip, type Tone } from '../kit';
 import { Rest } from './parts';
@@ -62,7 +63,7 @@ function WorkTile({ s, name, lines }: { s: GameState; name: string; lines: WorkL
     <div className={`wr-btile${quiet ? ' quiet' : ''}`} data-testid="work-tile" data-building={name}>
       <span className="wr-bart"><Art name={name} tier={s.base.buildings[name]?.tier ?? 1} /></span>
       <span className="wr-bout">
-        {goods.map(([g, n]) => <Chip key={g} size="sm" icon={goodIcon(g)} n={n} tip={[g, 'made this week']} />)}
+        {goods.map(([g, n]) => <Chip key={g} size="sm" icon={<GoodIcon good={g} />} n={n} tip={[g, 'made this week']} />)}
         {[...effects.values()].map(e => <Chip key={e.key} size="sm" icon={e.icon} text={e.text} tone={e.tone} tip={e.tip} />)}
       </span>
       <span className="wr-bfoot">
@@ -89,7 +90,7 @@ function Spotlight({ s, work }: { s: GameState; work: WorkLine[] }) {
         return (
           <figure key={i} className="wr-spot-c" {...tip([m.name, w.building, `${r1(w.wp)} work`])}>
             <img className="cell" src={mercImg(m, 'work')!} alt={`${m.name} at work`} />
-            <figcaption><b>{m.name.split(' ')[0]}</b>{positive(w.made).map(([g, n]) => <Chip key={g} size="sm" icon={goodIcon(g)} n={n} tip={[g]} />)}</figcaption>
+            <figcaption><b>{m.name.split(' ')[0]}</b>{positive(w.made).map(([g, n]) => <Chip key={g} size="sm" icon={<GoodIcon good={g} />} n={n} tip={[g]} />)}</figcaption>
           </figure>
         );
       })}
@@ -273,7 +274,7 @@ export function Report({ s, cs, send }: ScreenProps) {
       </div>
       {goods.length > 0 && (
         <div className="wr-goods" data-testid="goods-net" {...tip(['Goods this week', 'each good\'s stock change'])}>{goods.map(x => (
-          <span key={x.g} data-good={x.g} data-net={x.net > 0 ? 'up' : 'down'}><Chip size="sm" icon={goodIcon(x.g)} n={`${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`} tone={x.net > 0 ? 'ok' : 'bad'}
+          <span key={x.g} data-good={x.g} data-net={x.net > 0 ? 'up' : 'down'}><Chip size="sm" icon={<GoodIcon good={x.g} />} n={`${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`} tone={x.net > 0 ? 'ok' : 'bad'}
             tip={[`${x.g} ${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`, x.quest > EPS && `from the quest +${num(x.quest)}`, x.made > EPS && `made +${num(x.made)}`, x.used > EPS && `used −${num(x.used)}`]} /></span>
         ))}</div>
       )}

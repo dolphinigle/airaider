@@ -11,6 +11,7 @@ import type { Choice, GameState, Material, Relic, RelicSlotRef } from '../../eng
 import { BUILDINGS } from '../../engine/data';
 import { TYPE_GLYPH, equipText, previewWeek, projectDims, slotFit, slotFits, slotName, slotWants, stockView, traitText, type GoodLine, type SlotFit } from '../../engine/index';
 import { buildingImg, cap, goodIcon } from '../look';
+import { GoodIcon } from '../GoodIcon';
 import { StarRow, starNum } from '../icons';
 import { Chip, CountUp, IconBtn, Popover, PortraitCard, ScreenHead, Tabs, num, tip, type TipLines } from '../kit';
 import { MaterialChips, QChip, Rest, sameSlot } from './parts';
@@ -44,7 +45,7 @@ function GoodTile({ g, lit }: { g: GoodLine; lit: boolean }) {
   ];
   return (
     <div className={`st-good${g.low ? ' low' : ''}${red ? ' red' : ''}${lit ? ' lit' : ''}`} data-testid="stock-good" data-good={g.good} tabIndex={0} {...tip(lines)}>
-      <span className="st-gic" aria-hidden="true">{goodIcon(g.good)}</span>
+      <span className="st-gic" aria-hidden="true"><GoodIcon good={g.good} /></span>
       <span className="st-gn"><CountUp n={g.stock} float={false} />{arrow && <span className={`st-arr ${arrow === '▲' ? 'up' : 'down'}`} aria-hidden="true">{arrow}</span>}</span>
       {g.low && <span className="st-wk" aria-hidden="true">{weeks} wk</span>}
     </div>
