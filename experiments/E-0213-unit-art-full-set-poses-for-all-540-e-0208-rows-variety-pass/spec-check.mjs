@@ -1,7 +1,8 @@
 // E-0213 spec check: node spec-check.mjs [<race>-<gender> ...]   (no args: every specs/*.json, plus the cross-table checks)
 // Checks what code can see of E-0206 pose-writer-rules.md in the written specs. ERR fails (exit 1); WARN is for the writer to read.
 // Writer-only helper fields (never sent to the model): _kit = the carried items' nouns that must appear in every pose ("maul"),
-// _companion = the companion's noun ("wolverine"), named in every pose; _beast = the beast form's noun, named in the wind-up and the attack.
+// _companion = the companion's noun ("wolverine"), named in every pose; _beast = the beast form's noun, named in the wind-up and the attack;
+// _flushed = true when the merc's flush never leaves (then every pose and all four faces carry it).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -43,7 +44,7 @@ for (const t of tables) {
     const tongue = Object.entries({ ...lines, ...(sp.faces || {}) }).filter(([, v]) => /\btongue\b/i.test(v || '')).length;
     if (tongue > 1) err(id, `tongue in ${tongue} lines (max one pose)`);
     for (const m of Object.keys(sp.faces || {})) if (!MOODS.includes(m)) err(id, `faces.${m} is not a mood`);
-    if (/\b(blush\w*|flush\w*)\b/i.test(sp.expression)) {
+    if (sp._flushed) { // an always-flushed merc (the sheet's look never leaves: E-0211's commandant); a blush in the splash only is not
       for (const [k, v] of Object.entries(lines)) if (!/\b(blush\w*|flush\w*|red-cheeked|pink-cheeked|cheeks? (burning |still )?(pink|red))\b/i.test(v || '')) err(id, `expression is flushed but ${k} is not`);
       for (const m of MOODS) if (!/\b(blush\w*|flush\w*|red-cheeked|pink-cheeked|cheeks? (burning |still )?(pink|red))\b/i.test(sp.faces?.[m] || '')) err(id, `expression is flushed but faces.${m} is not`);
     }

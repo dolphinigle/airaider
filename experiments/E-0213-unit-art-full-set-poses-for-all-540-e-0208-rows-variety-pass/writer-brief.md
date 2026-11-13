@@ -25,7 +25,7 @@ Each spec in your file was copied from its table row. Keep the table's `name`, `
 - `faces`: always `shocked`, in this merc's own manner (vary across the table: about a third cartoonish, Ryekie-style; the rest flustered, indignant, frozen stiff...). Add `neutral`, `happy` or `serious` where this merc's look differs from the default, and all four when the expression is a look they always wear (a blush).
 - `poses`: every slot (splash, idle, windup, attack, hurt, victory, serious, leisure, rest {pose,a,b}, work {trade,pose,a,b}). `work.trade` is the sheet's work skill as a readable name ("Animal handling").
 - `clothes`: keep the table's outfit, but men's tables rewrite the bulge phrase under D-0588 (fullness on heavy, loose or stiff cloth; a flap or panel over tight or thin cloth). Fix any shoulder carry or worn wording the rules forbid. Change nothing else.
-- Helper fields for the checker (never sent to the model): `_kit` = list of the nouns of what they carry that must appear in every pose (["maul"], ["crossbow"], [] for bare hands); `_companion` = the companion's noun if the sheet gives one ("wolverine"); `_beast` = the beast form's noun on a Beast form row ("wolf-beast").
+- Helper fields for the checker (never sent to the model): `_kit` = list of the nouns of what they carry that must appear in every pose (["maul"], ["crossbow"], [] for bare hands); `_companion` = the companion's noun if the sheet gives one ("wolverine"); `_beast` = the beast form's noun on a Beast form row ("wolf-beast"); `_flushed: true` only when the merc's flush is a look that never leaves (the E-0211 commandant), which makes the checker demand it in every pose and face. A blush the expression mentions in passing is the splash's look only.
 
 The 8 trial rows (`_trial`) are done: keep them, only bring them under the 2026-11-14 rules (the bulge line, hair, an effect above the head, a missing `_kit`).
 
@@ -50,3 +50,10 @@ Run `node experiments/E-0213-.../spec-check.mjs <race>-<gender>` from the repo r
 ## Report
 
 Short: the table, rows written, errors left (should be 0), anything you could not resolve or a sheet problem you noticed (say what, don't change the table). The file is the result.
+
+## Lessons from the first tables
+
+- A companion, summoned spirit or puppet stays at most tiger-sized and never reads as a second person (a life-size marionette in a man's coat does). If the sheet gives a bigger one, place a smaller version close to the merc and list it in your report.
+- In narrow boxes (everything but splash and attack) a long weapon is never held level, the wind-up included: upright or angled.
+- A row with no real weapon still needs an attack that reads: a thrown tool, a swung prop, a burst from the trade's own kit.
+- When the sheet's expression names something the outfit lacks (a veil, glasses), put it in `face` rather than dropping it.
