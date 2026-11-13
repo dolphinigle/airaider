@@ -81,7 +81,7 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
     expect(find(mess, 'toggle:Woodenware').line).toBe('+2 base Food a merc · woodenware lasts');
     expect(find(farm, 'slot0').line).toMatch(/^\+1 place \(\d+ → \d+\)$/);
     expect(find(farm, 'yield:flax').line).toBe('also grows flax');
-    expect(find(farm, 'gold:vegetables').line).toMatch(/^\+20% vegetables effectiveness a level/);
+    expect(find(farm, 'gold:vegetables').line).toMatch(/^\+5% vegetables effectiveness a level/);
     expect(find(mess, 'goldlv')).toMatchObject({ name: 'Hearty Portions', line: '+5% Food effectiveness a level', branch: 'gold', cmd: { t: 'goldLevel', building: 'Mess Hall' } });
     expect(find(buildingTree(s, 'Library'), 'goldlv')).toMatchObject({ name: 'Gilded Shelves', line: '+5% Prestige effectiveness a level · up to Lv 5 at Library', max: 5 });
     expect(treeNodes(farm).some(n => n.key === 'goldlv')).toBe(false); // production: one gold card per good instead
