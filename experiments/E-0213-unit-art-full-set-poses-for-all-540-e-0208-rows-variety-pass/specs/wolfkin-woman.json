@@ -1,4 +1,382 @@
 {
+ "_plan": {
+  "splash": [
+   "two-handed-heavy: great axe planted blade-down, both hands stacked on the haft, chin high",
+   "two-handed-graceful: leaping cut, longsword swept up the diagonal, tail streaming",
+   "polearm: drill stance, spear at order arms, one hand behind her back",
+   "weapon-and-shield: ankles crossed, elbow propped on the planted tower shield, hammer hanging",
+   "dual-wield: slouching sideways mid-stride, twin swords loose in reverse grip, coat swinging",
+   "single-weapon: pivot on one heel sweeping a curl back, sabre low behind the hip",
+   "unarmed: tying off a fist wrap with her teeth, other taped fist up",
+   "natural-weapons: low pounce across the panel, clawed hands flung wide",
+   "unorthodox-melee: walking slowly, dragging the scythe behind her, humming",
+   "bow: kneeling sky shot, shortbow aimed steeply up",
+   "crossbow: kneeling, cranking the upright arbalest by hand",
+   "throwing: mid-juggle, three throwing knives tumbling between her hands",
+   "firearm: low-ready, musket diagonal across her hips, bayonet down",
+   "unorthodox-ranged: leaping mid-fling, dart cocked on the spear-thrower",
+   "fire-magic: fan-dance spin, ribbons of flame spiralling from both fans",
+   "frost-magic: floating, three love letters frozen in ice orbiting her",
+   "lightning-magic: lounging on air, legs crossed, puffing a smoke ring",
+   "dark-magic: hip cocked, grimoire open, shadow ribbons wreathing her, fingers at her lips",
+   "elemental-magic: (trial) floating, hand over one eye, moons circling the other hand",
+   "blood-magic: kneeling, bleeding palm raised, small crimson wolf shapes howling around her",
+   "unorthodox-magic: kneeling on her heels, the hand mirror held up, mirror shards swirling",
+   "fae: floating on tiptoe mid-twirl in a whirl of fairy lights and moths",
+   "holy: catching one arrow between two fingers without looking",
+   "spirit-nature: striding wide, beating the war drum, storm cloud crackling",
+   "faith: swinging out from the planted staff, one bare foot hooked behind it",
+   "draconic: tossing two dice, a gout of ember fire curling up from her grin",
+   "animal-companion: striding, the hawk landing wings-wide on her gauntlet, shouting mid-tale",
+   "unorthodox-spirit: crouching, casting knucklebones, small ghost-wolves rising",
+   "nature: sitting legs folded, wildflowers and vines curling up around her",
+   "athletics: bounding running leap, javelin up, ponytail flying",
+   "mining: tripping forward, pickaxe flying up, pebbles tumbling",
+   "cooking: cleaver spinning in the air above her open hand, ladle in the other",
+   "crafting: delinquent squat, hammer dangling, saw planted beside her",
+   "tailoring: finger frame toward the viewer, one eye squinting through it",
+   "survival: crouched, hunting knife in reverse grip along her forearm",
+   "artistry: stepping forward strumming the lyre, caught singing, flustered glare",
+   "negotiation: hip cocked, coin scale held up beside her face, mid-sentence",
+   "leadership: banner planted and streaming, sabre drawn forward-low",
+   "intimidation: arms folded, the iron chain wrapped round one forearm and swinging",
+   "lore: the sealed letter pressed to her lips in a hush",
+   "smithing: dragging the new sword along her own forearm guard, sparks flying",
+   "roguery: stepping on her toes, twirling a stolen key ring on one finger",
+   "animal-handling: swinging the lead rope out in a wide lasso loop",
+   "doctor: long stride, cane swung forward, pocket watch held up",
+   "alchemy: a tiny scent bottle at her lips, teal mist curling round her"
+  ],
+  "idle": [
+   "two-handed-heavy: axe upright at her side by the haft, fist on hip",
+   "two-handed-graceful: light on her toes, longsword upright in one hand",
+   "polearm: spear upright at her side, other hand tucked behind her back",
+   "weapon-and-shield: behind the tower shield chin-to-knee, hammer low at her hip",
+   "dual-wield: slouched, a short sword hanging point-down from each hand",
+   "single-weapon: heels together, sabre point-down at her side, hand on hip",
+   "unarmed: boxer bounce, taped fists at her chin",
+   "natural-weapons: hunched low, clawed hands open at the waist, tail lashing",
+   "unorthodox-melee: scythe upright at her side, hand at the hat brim",
+   "bow: shortbow low in one hand, fingers resting on the quiver",
+   "crossbow: arbalest hanging muzzle-down by the stock, thumb in belt",
+   "throwing: a throwing knife flipping in one hand, other hand on the bandolier",
+   "firearm: shoulder arms, musket upright against her shoulder",
+   "unorthodox-ranged: one dart fitted upright on the spear-thrower",
+   "fire-magic: feet crossed, one fan fanning lazily, the other closed at her hip",
+   "frost-magic: feet together, wand raised by her cheek, frost at her slippers",
+   "lightning-magic: slouched, lightning rod upright, pipe clamped in her teeth",
+   "dark-magic: grimoire hugged under one arm, shadow wisps at the other hand",
+   "elemental-magic: (trial) feet crossed, moons circling her raised hand",
+   "blood-magic: bone knife low in reverse grip, cut palm glowing",
+   "unorthodox-magic: mirror held at chest height facing right",
+   "fae: swaying dance step, three fairy lights over her fingers",
+   "holy: staff upright at her side, halo by her head, other hand open",
+   "spirit-nature: drum at her hip, staff upright, storm cloud at her shoulder",
+   "faith: staff upright by her bare foot, gourd at her hip",
+   "draconic: thumbs hooked in her belt, smoke curling from her lips",
+   "animal-companion: hawk perched on her gauntleted forearm, hand on hip",
+   "unorthodox-spirit: rattling three knucklebones in one hand, a ghost-wolf at her boots",
+   "nature: sickle low in one hand, herb bundle in the crook of the other arm",
+   "athletics: bouncing on her toes, javelin upright, waterskin at her hip",
+   "mining: pickaxe upright by the handle, adjusting her dented helmet",
+   "cooking: cleaver at her hip, ladle upright in the other hand",
+   "crafting: hammer at her hip, saw upright at her side",
+   "tailoring: snipping the air with the shears by her face, tape round her neck",
+   "survival: wary low stance, knife in reverse grip at her hip",
+   "artistry: lyre at her hip in one arm, other hand on her hip",
+   "negotiation: scale dangling from one hand, sack on her hip",
+   "leadership: banner upright in one hand, other hand on the sabre hilt",
+   "intimidation: chain wound round one fist at her hip, slack swinging",
+   "lore: key ring hanging at her hip, letter between two fingers",
+   "smithing: sledge head-down at her side, new sword upright",
+   "roguery: stiletto in reverse grip at her thigh, toying with lockpicks",
+   "animal-handling: lead rope hanging coiled, curry brush in the other hand",
+   "doctor: cane planted by her boot, other hand on the pocket watch",
+   "alchemy: one scent bottle held up between two fingers"
+  ],
+  "serious": [
+   "two-handed-heavy: great axe upright before her, bearded blade by her face",
+   "two-handed-graceful: low fencing guard, longsword upright before her face",
+   "polearm: spear planted, both hands high on the shaft, blade by her face",
+   "weapon-and-shield: over the rim of the tower shield, only eyes and ears showing",
+   "dual-wield: low crouch, both short swords crossed in reverse grip",
+   "single-weapon: duelist stance, sabre angled down-forward, hand at the small of her back",
+   "unarmed: cracking her taped knuckles before her chest",
+   "natural-weapons: low crouch, claws spread low, tail held stiff, snarling",
+   "unorthodox-melee: fingertip trailing along the scythe blade, cold smile",
+   "bow: kneeling, arrow nocked on the low-held shortbow, ears forward",
+   "crossbow: arbalest hugged upright, cranking the winch tight",
+   "throwing: three knives fanned between her fingers, other palm out",
+   "firearm: ramming the charge down the upright musket",
+   "unorthodox-ranged: crouched, dart fitted upright beside her face",
+   "fire-magic: both blazing fans crossed before her chest",
+   "frost-magic: perfectly still, wand pointed down, ice spreading from her feet",
+   "lightning-magic: rod planted, hair on end with static, pipe glowing",
+   "dark-magic: grimoire open, pages flipping themselves, runes circling her hand",
+   "elemental-magic: (trial) moons locked in a tight ring between both hands",
+   "blood-magic: blood oath: cut fist glowing crimson, knife in the other hand",
+   "unorthodox-magic: mirror out at arm's length, shards circling her",
+   "fae: palms out, fairy lights frozen in a ring, eyes for once sharp",
+   "holy: staff planted, both golden eyes open for once",
+   "spirit-nature: staff gripped upright in both fists, wind spirits at her ankles",
+   "faith: staff upright, other palm raised out, beads swinging",
+   "draconic: head lowered, smoke from her nostrils, fist on the dragon tooth",
+   "animal-companion: hawk mantled on her arm, her hand shading her eyes",
+   "unorthodox-spirit: one knucklebone held up at eye level, ghost-wolf bristling",
+   "nature: sickle raised before her chest, fangs bared, tail bristling",
+   "athletics: runner's ready crouch, one hand on the ground",
+   "mining: pickaxe gripped upright before her chest, candle flaring",
+   "cooking: cleaver raised by her face, ladle pointed right like a sword",
+   "crafting: sighting down the saw's edge with one eye shut",
+   "tailoring: tape stretched taut between both hands, sizing up",
+   "survival: crouched, sniffing the air, ears pricked",
+   "artistry: lyre held upright like a shield, hand on the strings",
+   "negotiation: scale held out, one coin dropped in the pan, shrewd",
+   "leadership: banner planted, sabre angled down to the right",
+   "intimidation: chain pulled taut between both fists with a clank",
+   "lore: thumb on the wax seal, threatening to break it",
+   "smithing: sledge gripped upright in both fists, the new sword stuck in the ground",
+   "roguery: crouched, stiletto in reverse grip before her face",
+   "animal-handling: rope coiled tight in one fist, ears flat back",
+   "doctor: both hands stacked on the planted cane",
+   "alchemy: one bottle held up before her face, a thumb on the cork"
+  ],
+  "victory": [
+   "two-handed-heavy: flicking a braid back, axe planted, chin high",
+   "two-handed-graceful: patting her belly, hungry grin",
+   "polearm: one finger raised as if lecturing, thin smile",
+   "weapon-and-shield: rubbing her nose with a knuckle, grudging, cheeks pink",
+   "dual-wield: sliding both swords into their sheaths, yawning",
+   "single-weapon: deep curtsy, skirt edge lifted, sabre held out low",
+   "unarmed: one-arm flex, laughing hard",
+   "natural-weapons: head tipped back in a howl",
+   "unorthodox-melee: tipping the straw hat low, humming",
+   "bow: deadpan tiny V-sign",
+   "crossbow: elbow leaned on the upright arbalest, grunt of a smile",
+   "throwing: blown kiss with a wink, a knife twirling",
+   "firearm: parade salute, musket at order arms",
+   "unorthodox-ranged: cupping a hand at her mouth to jeer",
+   "fire-magic: one open fan over her mouth, eyes smiling",
+   "frost-magic: blowing a puff of snowflakes off the wand tip",
+   "lightning-magic: lighting the pipe off a spark on her fingertip",
+   "dark-magic: patting the air like a head, doting smile",
+   "elemental-magic: (trial) hand over one eye, laughing grandly",
+   "blood-magic: hand on the head of a small crimson wolf shape at her feet",
+   "unorthodox-magic: mirror hugged to her chest, a small shy bow",
+   "fae: soft clap, fairy lights popping like tiny fireworks",
+   "holy: finger to her lips, knowing wink",
+   "spirit-nature: fists on hips, head thrown back laughing",
+   "faith: palms pressed together, head bowed",
+   "draconic: coin flicked up off her thumb",
+   "animal-companion: hawk spreading its wings proudly, her thumb jerked at it, sheepish",
+   "unorthodox-spirit: small mourner's bow, hand on her chest",
+   "nature: holding out one peach on her palm as an offering",
+   "athletics: little hop, fist pumped",
+   "mining: thumbs-up, dusty beam",
+   "cooking: ladle and cleaver crossed before her apron, gentle nod",
+   "crafting: brushing sawdust off one shoulder",
+   "tailoring: model pose, one hand behind her head, a heel lifted",
+   "survival: wiping and sheathing the knife, wary glance",
+   "artistry: pointing right while looking away, cheeks pink",
+   "negotiation: hugging the bulging sack, triumphant laugh",
+   "leadership: hugging the map case, a relieved sigh",
+   "intimidation: one slow nod, stone-faced",
+   "lore: pushing her glasses up with one finger",
+   "smithing: tapping the new sword's flat with a knuckle, grudging grunt",
+   "roguery: a stolen coin purse dangling from one finger, wink",
+   "animal-handling: two-finger whistle to call her horse",
+   "doctor: twirling the cane once at her side",
+   "alchemy: dabbing a drop of scent on her wrist and sniffing it"
+  ],
+  "leisure": [
+   "two-handed-heavy: judging a suitor's silver courting ring with a scornful sniff",
+   "two-handed-graceful: ticking off a hand-drawn map of the town's fencing halls",
+   "polearm: filing her nails with a small file, stern and precise",
+   "weapon-and-shield: polishing a pewter tankard with a rag, scowling into it",
+   "dual-wield: hands behind her head, chewing a long grass stem",
+   "single-weapon: hand mirror, fixing one curl",
+   "unarmed: cracking a walnut in one taped fist",
+   "natural-weapons: twisting round to catch her own tail",
+   "unorthodox-melee: plucking petals from one red poppy, humming",
+   "bow: cross-legged, cat's cradle with a loop of spare bowstring",
+   "crossbow: sitting hunched, darning a grey wool sock, grumbling",
+   "throwing: a little black book of names, crossing one out",
+   "firearm: reading one letter from home, rare soft look",
+   "unorthodox-ranged: squatting, carving a notch in her tally stick of wins",
+   "fire-magic: puzzling over a stolen battle plan held upside down",
+   "frost-magic: rereading one love letter sealed in clear ice",
+   "lightning-magic: combing static out of her frizzy tail, sparks crackling",
+   "dark-magic: sniffing one black rose from an admirer",
+   "elemental-magic: (trial) reading aloud from her notebook of battle cries",
+   "blood-magic: one knee up, carving a little bone wolf with the knife",
+   "unorthodox-magic: whispering to the mirror, one ear tilted to listen",
+   "fae: waltzing alone, arms round an invisible partner",
+   "holy: turning up the top card of a fortune deck",
+   "spirit-nature: arguing with the storm cloud, jabbing it with a finger",
+   "faith: kneeling, inking a shrine stamp into her pilgrim booklet",
+   "draconic: shaking two dice in a cupped fist by her ear",
+   "animal-companion: feeding the hawk a strip of meat, chattering to it",
+   "unorthodox-spirit: legs crossed at the knee, reading the obituaries",
+   "nature: sitting legs folded, knitting a long scarf",
+   "athletics: shaking a compass, puzzled, ears drooping",
+   "mining: sticking a plaster on her own elbow, sheepish",
+   "cooking: writing in her book of comrades' favourite dishes",
+   "crafting: failing to tie a ribbon bow, ribbon tangled on her fingers",
+   "tailoring: gazing at a frilly pink rosette she made",
+   "survival: sniffing a tuft of animal fur pinched in her fingers",
+   "artistry: raising one drinking horn of mead",
+   "negotiation: sniffing one ripe melon from her bargains",
+   "leadership: rehearsing a speech from a note card, ears twitching",
+   "intimidation: popping one sugar candy in her mouth, stone-faced",
+   "lore: legs crossed at the knee, reading someone's picked-open diary",
+   "smithing: admiring a little wrought-iron rose she forged",
+   "roguery: holding a stolen pearl necklace to her throat",
+   "animal-handling: counting a few coins on her palm, worried",
+   "doctor: gazing at the open pocket watch, sad softness",
+   "alchemy: smelling one white lily"
+  ],
+  "rest": [
+   "two-handed-heavy: legs out crossed at the ankle, leaning on one hand, a roast mutton rib",
+   "two-handed-graceful: one knee up with an arm on it, a big sausage on a stick",
+   "polearm: seiza, peeling a boiled egg precisely",
+   "weapon-and-shield: sitting on the tower shield laid flat, a salted pretzel",
+   "dual-wield: cross-legged, forehead on the crossed hilts, snot-bubble doze",
+   "single-weapon: legs folded sideways, a strawberry dipped in cream",
+   "unarmed: on her heels with the knees wide, a cold steak on her bruise",
+   "natural-weapons: curled on her side, gnawing a big meaty bone",
+   "unorthodox-melee: legs crossed at the knee, leaning back on one hand, a ripe fig",
+   "bow: knees drawn up, arms round them, dozing with one ear up",
+   "crossbow: one leg tucked, the other knee up, a tin mug of broth",
+   "throwing: deep squat, a bunch of cherries, spitting a pit",
+   "firearm: legs straight out together, tapping hardtack on her knee",
+   "unorthodox-ranged: one leg out and the other foot tucked to its knee, wild blackberries",
+   "fire-magic: legs crossed at the knee, leaning back, a cup of chilled plum wine",
+   "frost-magic: legs folded sideways, a bowl of shaved ice",
+   "lightning-magic: leaning back on both hands, legs sprawled, napping with the pipe",
+   "dark-magic: legs folded sideways against the grimoire, a slice of black forest cake",
+   "elemental-magic: (trial) legs folded sideways, moons circling slowly at her knees",
+   "blood-magic: one knee up, chewing dried venison",
+   "unorthodox-magic: seiza, a small rice cracker",
+   "fae: curled on her side in a ring of white mushrooms, humming",
+   "holy: standing, leaning on the upright staff, dozing on her feet",
+   "spirit-nature: sitting on the upturned war drum, a roasted ear of corn",
+   "faith: knees drawn up, drinking from the gourd",
+   "draconic: one leg tucked, the other knee up, mushrooms roasted on her own flame",
+   "animal-companion: legs stretched out, the hawk perched on her boot toe, both dozing",
+   "unorthodox-spirit: legs out crossed at the ankle, a tiny glass of dark sherry",
+   "nature: legs stretched out wide, a big bowl of stew",
+   "athletics: legs out in a wide V, stretching for her toes, panting",
+   "mining: leaning back against the planted pickaxe, munching a carrot",
+   "cooking: sitting on an upturned bucket, a cup of warm honey milk",
+   "crafting: one knee up with an arm on it, a thick ham sandwich",
+   "tailoring: sitting on a plump sewing cushion, a sugared almond",
+   "survival: curled on her side, head on the bedroll, knife clutched",
+   "artistry: legs folded sideways, dozing with her cheek on the lyre",
+   "negotiation: sitting on the bulging sack, fanning herself, out of breath",
+   "leadership: legs out crossed at the ankle, a tin bowl of porridge",
+   "intimidation: seiza, eyes closed, slow breaths",
+   "lore: cross-legged, jasmine tea fogging her glasses",
+   "smithing: legs stretched out, leaning back on one hand, a wedge of hard cheese",
+   "roguery: legs folded sideways, a stolen custard tart",
+   "animal-handling: knees drawn up, nibbling a sugar cube meant for the horses",
+   "doctor: sitting on the satchel with her knees together, a cup of black coffee",
+   "alchemy: legs folded sideways, a tiny glass of green liqueur"
+  ],
+  "work": [
+   "two-handed-heavy: Leadership: sweeping an arm forward to wave the line on",
+   "two-handed-graceful: Athletics: deep lunges in place",
+   "polearm: Doctor: tearing a linen sheet into bandage strips, scolding",
+   "weapon-and-shield: Negotiation: writing a bill for the dent on a wax tablet",
+   "dual-wield: Roguery: slicing open a stolen coin purse with a short sword",
+   "single-weapon: Tailoring: cutting a strip of rose silk with a flick of the sabre",
+   "unarmed: Intimidation: smacking a taped fist into her palm",
+   "natural-weapons: Survival: digging a fire pit with her claws",
+   "unorthodox-melee: Nature: binding a sheaf of wheat with a twist of straw",
+   "bow: Artistry: sketching on a small board, glancing up",
+   "crossbow: Crafting: filing the point of a steel bolt",
+   "throwing: Roguery: chalking new odds on the betting slate",
+   "firearm: Smithing: casting musket balls in a mould",
+   "unorthodox-ranged: Survival: setting a rope snare on a bent stick",
+   "fire-magic: Artistry: practising one fan-dance step",
+   "frost-magic: Lore: reading a long scroll, tracing the lines with the wand",
+   "lightning-magic: Alchemy: charging a corked jar with sparks from the rod",
+   "dark-magic: Tailoring: conducting a needle of shadow that stitches black lace",
+   "elemental-magic: (trial) Lore: writing in a tome with a quill",
+   "blood-magic: Doctor: grinding herbs in a stone mortar",
+   "unorthodox-magic: Lore: reading a page backwards through the mirror",
+   "fae: Nature: coaxing a wilted flower upright with fairy light",
+   "holy: Doctor: threading a needle and holding it out just in time",
+   "spirit-nature: Athletics: lifting a big round boulder to her chest",
+   "faith: Survival: stacking a waymark cairn",
+   "draconic: Roguery: test-rolling her loaded dice",
+   "animal-companion: Artistry: telling a saga with sweeping gestures",
+   "unorthodox-spirit: Crafting: chiselling a name into a small grave marker",
+   "nature: Nature: cutting tall herbs with the sickle",
+   "athletics: Athletics: jogging in place, knees high",
+   "mining: Mining: swinging the pickaxe into a rock",
+   "cooking: Cooking: chopping a carrot into the pot with the cleaver",
+   "crafting: Crafting: sawing a short plank",
+   "tailoring: Tailoring: measuring her own waist with the tape",
+   "survival: Survival: measuring a paw print with the knife blade",
+   "artistry: Artistry: singing to the lyre",
+   "negotiation: Negotiation: counting coins onto the scale",
+   "leadership: Leadership: tapping a battle map with the sabre point",
+   "intimidation: Intimidation: winding the iron chain round her fist, link by link",
+   "lore: Lore: pressing a brass seal into red wax",
+   "smithing: Smithing: quenching a red-hot blade in a bucket",
+   "roguery: Roguery: picking a padlock with two lockpicks",
+   "animal-handling: Animal handling: knotting the lead rope into a halter",
+   "doctor: Doctor: timing the pocket watch's ticks",
+   "alchemy: Alchemy: dripping one drop into a vial that puffs purple"
+  ],
+  "shocked": [
+   "two-handed-heavy: indignant: vein mark, mouth open mid-shout, ears pinned",
+   "two-handed-graceful: cartoon: eyes gone huge and teary, wide wavy mouth, ears straight up",
+   "polearm: frozen stiff: one brow twitching, mouth clamped thin",
+   "weapon-and-shield: flustered: bright red, scowl cracking into a wobbly line",
+   "dual-wield: cartoon: snot bubble popping, sleepy eyes snapped to white circles",
+   "single-weapon: flustered: hands clapped to her cheeks, eyes watery, a curl sprung loose",
+   "unarmed: flustered: forced nervous grin, eyes darting",
+   "natural-weapons: cartoon: pinprick dot eyes, hair puffed out on end",
+   "unorthodox-melee: frozen: the serene smile stuck, one eye twitching",
+   "bow: frozen deadpan: face unmoved, but ears shot up and cheeks pink",
+   "crossbow: indignant: an outraged growl, fangs bared, vein mark, ears flat",
+   "throwing: cartoon: spit-take of ale, eyes bugging",
+   "firearm: frozen: drained pale, blue shadow lines",
+   "unorthodox-ranged: cartoon: tiny dot eyes, jaw dropped long, shock lines",
+   "fire-magic: flustered: one fan snapped open over her mouth, cheeks red",
+   "frost-magic: cartoon: frost spreading over her cheeks, an icicle on her nose",
+   "lightning-magic: cartoon: hair blasted on end with static, smoke puff from her mouth",
+   "dark-magic: flustered: fingertips to her parted lips, faint blush",
+   "elemental-magic: cartoon: white-circle eyes, the hand flying off her eye",
+   "blood-magic: flustered: watery eyes, lower lip wobbling, a held-back \"tch\"",
+   "unorthodox-magic: frozen: blank pale face, lips parted, perfectly still",
+   "fae: cartoon: spiral eyes, zigzag mouth, clover crown askew",
+   "holy: frozen: half-closed eyes snapped wide open for once, mouth a small O",
+   "spirit-nature: indignant: mid-shout, ears straight up, hair crackling",
+   "faith: flustered: prayer beads clasped to her chest, small gasp",
+   "draconic: cartoon: white-circle eyes, smoke puffing from her nostrils",
+   "animal-companion: flustered: mouth stuck open mid-sentence, ears drooping",
+   "unorthodox-spirit: cartoon: a little ghost puff floating from her mouth, blank eyes",
+   "nature: flustered: scandalized \"oh my\", hand on her chest",
+   "athletics: flustered: cheeks puffed, ears drooping, a lost \"?\"",
+   "mining: cartoon: white-circle eyes, pebbles bouncing off the helmet",
+   "cooking: flustered: a dropped-spoon gasp, cheeks pink",
+   "crafting: cartoon: dot eyes, the cap jumping off her ears",
+   "tailoring: indignant: nose in the air, cheeks puffed, \"how dare\"",
+   "survival: frozen: ears snapped up, pupils shrunk to pinpricks",
+   "artistry: flustered: steam puffs from her ears, eyes squeezed into arcs",
+   "negotiation: cartoon: mouth frozen open mid-sentence, dot eyes, a \"...\" bubble",
+   "leadership: flustered: panicked squeak, sweat drops flying",
+   "intimidation: frozen: stone face cracked by one eye twitch, a bead of sweat",
+   "lore: cartoon: the glasses jumping off her nose, mouth an O",
+   "smithing: indignant: \"Hah?!\", brows shot up, vein mark",
+   "roguery: flustered: forced innocent smile, eyes darting, ears flat",
+   "animal-handling: flustered: hiding her mouth behind the curry brush",
+   "doctor: frozen: eyes fixed, mouth a tight line, one ear twitching",
+   "alchemy: cartoon: green-faced, X-shaped eyes, a puff of purple scent"
+  ]
+ },
  "two-handed-heavy": {
   "_sheet": {
    "skill": "Two-handed heavy",
@@ -16,9 +394,9 @@
   "gender": "woman",
   "skill": "Two-handed heavy",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a voluptuous, strong adult build: a full bust, a bare toned midriff, a narrow waist, wide hips, thick strong thighs, strong arms, white wolf ears and a thick fluffy white wolf tail",
+  "face": "a human face with no fur, long thick platinum-blonde hair in two warrior braids threaded with bronze rings, fair rosy skin, pale ice-blue eyes, a strong proud jaw, a mature face",
+  "details": "a bronze cuff on the tip of one wolf ear",
   "clothes": "a riveted bronze-and-leather cuirass cut above a bare midriff, a short fur-trimmed hide skirt, a white wolf-pelt mantle, bronze arm rings, fur-topped boots",
   "gear": "a huge bearded great axe with knotwork on the blade",
   "colors": [
@@ -35,32 +413,38 @@
     "#22406e"
    ]
   ],
-  "persona": "",
+  "persona": "Jarl's daughter",
   "personality": "proud, imperious, fearless; expects the line to follow her and it does",
   "expression": "a proud, challenging smirk, chin high",
   "height_cm": 165,
-  "faces": {},
+  "faces": {
+   "happy": "a proud, ringing laugh, the chin high, the eyes narrowed in triumph",
+   "shocked": "indignant shock: the brows shot up, the mouth open mid-shout, a cross-shaped vein mark at her temple, the wolf ears pinned straight back"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "standing tall with her feet planted wide, the huge great axe planted blade-down before her with both hands stacked on the top of its haft, the wolf-pelt mantle swept back, chin high, a challenging smirk at the viewer",
+   "idle": "standing with her feet planted wide, the great axe held upright at her side in one hand, its bearded blade beside her shoulder, the other fist on her hip, chin high to the right",
+   "windup": "feet set wide, the great axe dragged low behind her in both hands, its blade near the ground behind her heel, torso twisted away, ready to sweep up",
+   "attack": "a huge rising diagonal swing to the right, the great axe sweeping up from low at full reach in both hands, a bronze arc trail ending inside the box, her braids flying",
+   "hurt": "staggered back onto her rear foot, the great axe held upright before her to block, teeth gritted in outrage, the wolf-pelt mantle and the hide skirt's hem torn",
+   "victory": "standing with her feet apart, the great axe planted head-down beside her boot with one hand on its haft, the other hand flicking a braid back, chin high, a proud smirk",
+   "serious": "feet planted wide, the great axe held upright in front of her in both hands, the bearded blade beside her face, ice-blue eyes narrowed to the right, chin high",
+   "leisure": "standing with her weight on one hip, the great axe leaning upright against her leg, holding up one suitor's silver courting ring between two fingers, judging it with a scornful sniff",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the ground with her legs stretched out and crossed at the ankle, leaning back on one hand, the great axe laid on the ground beside her, eating one roast mutton rib",
+    "a": "tearing a big bite from the rib",
+    "b": "chewing, chin high, a satisfied hum"
    },
    "work": {
-    "trade": "leadership",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Leadership",
+    "pose": "standing with her feet planted wide, the great axe planted upright beside her in one hand, sweeping her other arm forward at shoulder height to wave the line onward",
+    "a": "the free arm drawn back to her chest, a deep breath in",
+    "b": "the arm swept forward to point right, mouth open in a command"
    }
-  }
+  },
+  "_kit": [
+   "axe"
+  ]
  },
  "two-handed-graceful": {
   "_sheet": {
@@ -79,9 +463,9 @@
   "gender": "woman",
   "skill": "Two-handed graceful",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a slender, wiry adult build: long legs, a lean toned waist, a small firm bust, quick strong arms, tawny wolf ears and a bushy tawny wolf tail",
+  "face": "a human face with no fur, short shaggy tawny-brown hair with a long fringe tucked behind one wolf ear, sun-browned skin, bright golden eyes, a wide mouth with two small fangs, a mature face",
+  "details": "a thin pale dueling scar across her chin",
   "clothes": "a fitted black fencing master's doublet open at the chest over a crimson-laced bodice, skin-tight black breeches bound with crimson cord, a wide sand-gold sash, tall black boots",
   "gear": "a long, slender two-handed longsword with a sand-gold hilt",
   "colors": [
@@ -98,32 +482,38 @@
     "#d8b46a"
    ]
   ],
-  "persona": "",
+  "persona": "Wandering duelist",
   "personality": "cheerful, loud, hungry, fearless; a wandering blade who challenges every dojo for a free meal",
   "expression": "a big, bright grin",
   "height_cm": 163,
-  "faces": {},
+  "faces": {
+   "neutral": "a bright, open smile, the golden eyes wide awake",
+   "shocked": "cartoonish shock: the eyes gone huge, round and teary, the mouth a wide wavy line, the wolf ears shot straight up, a huge sweat drop"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "springing sideways across the panel in a high leaping cut, the longsword swept up the panel's diagonal in both hands, her tail streaming behind, a big bright grin at the viewer",
+   "idle": "light on the balls of her feet with her feet apart, the longsword held upright in one hand by her side, blade pointing up, the other hand loose, a bright grin to the right",
+   "windup": "side-on with her front foot forward and knees bent, the longsword drawn back in both hands at her hip, its point angled ahead to the right, ready to lunge",
+   "attack": "a long lunging thrust to the right, her back leg straight, the longsword driven out at full reach in both hands, a bright streak at its point ending inside the box",
+   "hurt": "skidding back onto her rear foot, the longsword held upright before her to block, one eye squeezed shut, a yelp, the doublet's sleeve and a breeches leg torn",
+   "victory": "standing with her feet apart, the longsword planted point-down beside her boot, patting her belly with the other hand, a huge hungry grin, the tail wagging",
+   "serious": "a low side-on fencing guard with her knees bent, the longsword held upright before her face in both hands, one golden eye past the blade, the grin gone",
+   "leisure": "standing with her feet apart, the longsword leaning upright against her shoulder, ticking off one hand-drawn map of the town's fencing halls with a stick of charcoal, grinning",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the ground with one knee up and an arm draped over it, the longsword leaning upright against her shoulder, eating one big sausage on a stick",
+    "a": "a huge bite of the sausage",
+    "b": "chewing with bulging cheeks, eyes shut in bliss"
    },
    "work": {
-    "trade": "athletics",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Athletics",
+    "pose": "deep lunges in place, the longsword planted upright beside her, hands on her hips, her shaggy hair bouncing",
+    "a": "standing tall with her feet together, hands on her hips",
+    "b": "dropped into a deep lunge, the back knee near the ground"
    }
-  }
+  },
+  "_kit": [
+   "longsword"
+  ]
  },
  "polearm": {
   "_sheet": {
@@ -142,9 +532,9 @@
   "gender": "woman",
   "skill": "Polearm",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a tall athletic adult build: long powerful legs, a toned waist bared at the sides, a firm medium bust, broad straight shoulders, sleek black wolf ears and a sleek black wolf tail",
+  "face": "a human face with no fur, sleek black hair in a tight high bun, cool brown skin, sharp silver-grey eyes, thin arched brows, a severe mouth, a mature face",
+  "details": "a gold stud in one wolf ear",
   "clothes": "a teal sleeveless bodysuit with high-cut legs and open sides at the waist, a white half-cape on one shoulder, gold vambraces, gold-armored thigh-high greaves",
   "gear": "a long spear with a gold winged blade",
   "colors": [
@@ -161,32 +551,39 @@
     "#c9a23a"
    ]
   ],
-  "persona": "",
+  "persona": "Drill mistress",
   "personality": "stern, disciplined, proud, exacting; a drill-mistress of the spear line who scolds the wounded",
   "expression": "a proud, cold stare with a hint of a predatory smile",
   "height_cm": 176,
-  "faces": {},
+  "faces": {
+   "neutral": "a cold, appraising stare, the mouth a thin line",
+   "happy": "a thin predatory smile, one brow raised in approval",
+   "shocked": "frozen stiff: the silver eyes wide and fixed, one brow twitching, the mouth clamped in a thin line, a single bead of sweat"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "stepping forward in a drill stance with her feet apart, the spear held upright at her side, its gold winged blade high past her head, one hand behind her back, the half-cape swept out, a cold stare at the viewer",
+   "idle": "standing with her feet apart, the spear held upright in one hand, its butt beside her boot, the other hand tucked behind her back, a cold stare to the right",
+   "windup": "front foot forward, knees bent, the spear pulled back in both hands and angled down to the right, the winged blade low before her knee, ready to thrust",
+   "attack": "a long driving thrust to the right, her back leg straight, the spear shot out level at full reach, the gold winged blade leading a gleam trail that ends inside the box",
+   "hurt": "pushed back onto her rear foot, the spear held upright before her to block, teeth gritted, more outraged than hurt, the half-cape and a greave strap torn, a rip at the bodysuit's open side",
+   "victory": "standing with her feet apart, the spear grounded upright beside her boot, one finger raised at chest height as if lecturing, a thin satisfied smile to the right",
+   "serious": "feet apart, the spear planted upright, both hands on its shaft at head height, the gold winged blade beside her face, leaning into it, a cold silver stare to the right",
+   "leisure": "standing with her feet together, the spear leaning upright against her shoulder, filing her nails with one small file, stern and precise, eyes on her fingertips",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "kneeling in seiza on her heels, back straight, the spear laid on the ground beside her knees, peeling one boiled egg with neat precise fingers",
+    "a": "peeling away the shell",
+    "b": "one small precise bite"
    },
    "work": {
-    "trade": "doctor",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Doctor",
+    "pose": "standing with her feet apart, the spear planted upright beside her, tearing one linen sheet into bandage strips, scolding sharply to the right",
+    "a": "the linen gripped in both hands, mouth open mid-scold",
+    "b": "one strip ripped free with a sharp tug, a stern glare"
    }
-  }
+  },
+  "_kit": [
+   "spear"
+  ]
  },
  "weapon-and-shield": {
   "_sheet": {
@@ -205,9 +602,9 @@
   "gender": "woman",
   "skill": "Weapon and shield",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a voluptuous, sturdy adult build: a big full bust, a thick waist cinched by the belt, wide hips, thick strong bare thighs, strong arms, chestnut-brown wolf ears and a thick chestnut-brown wolf tail",
+  "face": "a human face with no fur, a messy chin-length chestnut bob, tanned skin with faint freckles, narrow hazel eyes under heavy brows, one fang resting over her lower lip, a mature face",
+  "details": "a small scar through one eyebrow",
   "clothes": "a sleeveless knee-length chainmail hauberk belted with a broad brown leather belt and slit at the hips over bare thighs, a forest-green hip cape, leather bracers, brown leather thigh-high boots",
   "gear": "a war hammer and a forest-green tower shield with a steel boss",
   "colors": [
@@ -224,32 +621,40 @@
     "#5a3a22"
    ]
   ],
-  "persona": "",
+  "persona": "Grumpy bouncer",
   "personality": "gruff, steady, mercenary, secretly loyal; blocks every blow for you, then bills you for the dent",
   "expression": "a sullen scowl with one fang over her lip and faintly pink cheeks",
   "height_cm": 167,
-  "faces": {},
+  "faces": {
+   "neutral": "a sullen scowl, one fang over her lip",
+   "happy": "a grudging lopsided smirk, one fang showing, faintly pink cheeks",
+   "shocked": "flustered shock: cheeks bright red, the scowl cracking into a wobbly line, the hazel eyes wide, the wolf ears pinned back"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "standing with her ankles crossed, the tower shield planted upright on its rim beside her and one elbow propped on its top edge, the war hammer hanging head-down from her other hand, a sullen scowl at the viewer",
+   "idle": "feet staggered with the left foot forward, the tower shield on her left arm turned to the right, covering her from chin to knee, the war hammer held low at her right hip, a sullen scowl past its edge",
+   "windup": "crouched low on bent knees behind the tower shield, her shoulder braced into it, the war hammer cocked back at her hip, ready to charge",
+   "attack": "a shield charge to the right, her shoulder behind the tower shield at full reach, the war hammer cocked at her hip, a shock ring bursting off the steel boss and ending inside the box",
+   "hurt": "shoved back onto her rear foot behind the tower shield, the war hammer held low, a pained growl, the hip cape and one bracer torn, a slash at the hauberk's slit hem",
+   "victory": "standing with her feet apart, the war hammer resting head-down by her boot, the tower shield on her arm, rubbing her nose with one knuckle, a grudging pleased look, cheeks faintly pink",
+   "serious": "feet braced apart, the tower shield raised to her eyes facing right, only her narrowed hazel eyes and wolf ears showing over its rim, the war hammer cocked behind it",
+   "leisure": "standing with one hip against the tower shield propped upright beside her, the war hammer hooked on her belt, polishing one pewter tankard with a rag, scowling into it",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the tower shield laid flat on the ground, her knees apart and her forearms on them, the war hammer leaning beside her boot, gnawing one hard salted pretzel",
+    "a": "gnawing off a bite",
+    "b": "chewing, a sullen sigh"
    },
    "work": {
-    "trade": "negotiation",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Negotiation",
+    "pose": "standing with her feet apart, the tower shield propped upright beside her and the war hammer on her belt, writing a bill for the dent on one small wax tablet",
+    "a": "tapping the dent in the shield's boss with the stylus",
+    "b": "scratching a figure onto the tablet, one fang over her lip"
    }
-  }
+  },
+  "_kit": [
+   "hammer",
+   "shield"
+  ]
  },
  "dual-wield": {
   "_sheet": {
@@ -268,9 +673,9 @@
   "gender": "woman",
   "skill": "Dual wield",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a slender, lean adult build: long legs, a flat bare midriff, a narrow waist, a modest bust, sinewy bandaged forearms, charcoal-grey wolf ears and a long scruffy charcoal wolf tail",
+  "face": "a human face with no fur, messy shoulder-length charcoal-black hair with one teal streak, pale skin with dark shadows under the eyes, sleepy half-lidded silver eyes, a small fang over her lip, a mature face",
+  "details": "a silver hoop through one wolf ear",
   "clothes": "a teal silk sash wrapped tight around her chest, a long sleeveless black coat open to the ankles over it, a bare midriff, a low-slung black hip-wrap skirt slit on both sides, bandaged forearms, straw sandals",
   "gear": "twin short swords",
   "colors": [
@@ -287,32 +692,40 @@
     "#c3c8cf"
    ]
   ],
-  "persona": "",
+  "persona": "Sleepy delinquent",
   "personality": "sullen, lazy, sarcastic, secretly loyal; a back-alley gang boss who fights half-asleep and still wins",
   "expression": "a bored, half-lidded smirk",
   "height_cm": 168,
-  "faces": {},
+  "faces": {
+   "neutral": "a bored, half-lidded look, the mouth flat",
+   "happy": "a lazy, lopsided half-smirk, the eyes still half-lidded",
+   "serious": "the sleepy silver eyes snapped fully open, a flat cold stare",
+   "shocked": "cartoonish shock: a snot bubble popping at her nose, the sleepy eyes snapped open into big white circles, the wolf ears shot straight up"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "slouching sideways mid-stride with her weight on one hip, the long open coat swinging, a short sword held loose in reverse grip in each hand at her sides, a bored half-lidded smirk at the viewer",
+   "idle": "slouched with her feet apart, a short sword hanging point-down from each loose hand, shoulders dropped, a bored half-lidded look to the right",
+   "windup": "knees bent low, both short swords drawn back in reverse grip at her hips, the coat tails flaring, the sleepy eyes snapped open",
+   "attack": "a blurring spin to the right, both short swords slashing two crossing silver arcs at full reach that end inside the box, the long coat whipping behind her, eyes half-closed",
+   "hurt": "knocked back onto her rear foot, both short swords crossed before her face, an annoyed wince, the long coat's hem torn and one forearm bandage unravelling",
+   "victory": "standing with her feet apart, sliding both short swords home into the sheaths at her hips with a click, eyes closed, mid-yawn",
+   "serious": "a low crouch on the balls of her feet, both short swords crossed in reverse grip before her chest, silver eyes wide open over the blades",
+   "leisure": "slouched with her feet crossed, both short swords sheathed at her hips, hands clasped behind her head, chewing one long grass stem, eyes half-lidded",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged on the ground, both short swords planted upright before her, her forehead resting on their crossed hilts, asleep",
+    "a": "asleep, a snot bubble swelling at her nose",
+    "b": "the bubble popped, one ear flicking"
    },
    "work": {
-    "trade": "roguery",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Roguery",
+    "pose": "crouched on her heels, one short sword at her hip, slicing open one stolen coin purse with the other short sword, coins spilling",
+    "a": "the blade tip sliding along the purse seam",
+    "b": "coins tumbling into her open palm, a bored smirk"
    }
-  }
+  },
+  "_kit": [
+   "sword"
+  ]
  },
  "single-weapon": {
   "_sheet": {
@@ -331,9 +744,9 @@
   "gender": "woman",
   "skill": "Single weapon",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy adult build: a full bust, a bare narrow midriff, wide hips, long shapely legs, cream-white wolf ears and a glossy cream wolf tail brushed to a shine",
+  "face": "a human face with no fur, long glossy honey-blonde hair in big drill curls, porcelain-fair skin, long-lashed emerald eyes, a beauty mark under her lip, glossy rose lips, a mature face",
+  "details": "a gold-and-pearl earring in one wolf ear",
   "clothes": "a bottle-green hussar pelisse trimmed in white fur slung from one shoulder over an open gold-frogged dolman and a rose chest wrap, a bare midriff, a bottle-green skirt slit to the hip, rose thigh-high stockings, black heeled boots",
   "gear": "a curved hussar sabre in a gilt sheath",
   "colors": [
@@ -350,32 +763,38 @@
     "#d9607a"
    ]
   ],
-  "persona": "",
+  "persona": "Vain duelist",
   "personality": "vain, haughty, perfectionist, hides insecurity; a noble duelist who checks her mirror mid-duel",
   "expression": "chin up, looking down her nose with a superior smirk",
   "height_cm": 168,
-  "faces": {},
+  "faces": {
+   "happy": "a haughty laugh behind the back of one hand, the eyes closed, the chin up",
+   "shocked": "flustered shock: both hands clapped to her cheeks, the emerald eyes huge and watery, the mouth a wobbly O, one curl sprung loose"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "turning on the ball of one heeled boot, one hand sweeping a golden curl back, the curved sabre held low behind her hip, the pelisse swinging, looking down her nose at the viewer with a superior smirk",
+   "idle": "standing with her heels together and her weight on one hip, the curved sabre held point-down at her side, the other hand on her hip, chin up to the right",
+   "windup": "side-on with her front foot forward, the curved sabre drawn back beside her head, its blade angled behind her, ready to slash",
+   "attack": "a sweeping lunge to the right, the curved sabre slashing a wide gleaming gold crescent at full reach that ends inside the box, the pelisse flaring",
+   "hurt": "knocked back onto her rear heel, the sabre held before her face to block, a scandalized gasp, the pelisse's fur trim and one rose stocking torn",
+   "victory": "a deep curtsy, one heeled boot slid behind the other, one hand lifting the slit skirt's edge, the curved sabre held out low to the side, chin up, eyes closed",
+   "serious": "side-on in a duelist's stance with her feet apart, the sabre angled down and forward in one hand, the other hand at the small of her back, a cold look down her nose to the right",
+   "leisure": "standing with her weight on one hip, the sabre sheathed at her hip, checking one small gilt hand mirror at face height, fixing one golden curl with a fingertip",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs folded to one side, the sheathed sabre laid beside her, delicately eating one strawberry dipped in cream",
+    "a": "a dainty bite",
+    "b": "a pleased hum, eyes closed"
    },
    "work": {
-    "trade": "tailoring",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Tailoring",
+    "pose": "standing with her feet apart, one long strip of rose silk held up in one hand, cutting it with a neat flick of the curved sabre",
+    "a": "the silk held taut, the sabre poised",
+    "b": "the sabre flicked through, a clean strip fluttering down"
    }
-  }
+  },
+  "_kit": [
+   "sabre"
+  ]
  },
  "unarmed": {
   "_sheet": {
@@ -394,9 +813,9 @@
   "gender": "woman",
   "skill": "Unarmed",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "an athletic, muscular adult build: toned abs, a firm full bust under the chest wrap, strong shoulders, powerful thighs, russet-red wolf ears and a bushy russet wolf tail",
+  "face": "a human face with no fur, a spiky russet-red ponytail, tanned skin with a fresh bruise on one cheekbone, fierce amber eyes, a wide mouth with sharp fangs, a mature face",
+  "details": "two silver studs in one wolf ear",
   "clothes": "a mustard-yellow cloth chest wrap bound tight, black fighting shorts slit at the thighs with a mustard-yellow waistband, lime wraps on her shins, bare feet",
   "gear": "lime-taped fists and steel bracers",
   "colors": [
@@ -413,32 +832,39 @@
     "#7fbf3f"
    ]
   ],
-  "persona": "",
+  "persona": "Pit fighter",
   "personality": "fierce, blunt, competitive, laughs hard; a cocky pit fighter who laughs harder the more she is hit",
   "expression": "a wide, fierce grin with teeth bared",
   "height_cm": 171,
-  "faces": {},
+  "faces": {
+   "happy": "a huge fanged laugh, the head tipped back, the eyes squeezed shut",
+   "serious": "a fanged grin that never quite leaves, the amber eyes narrowed and burning",
+   "shocked": "a nervous fanged grin: gritted teeth, a sweat drop sliding down, the ears flattened, the eyes darting to the side"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "one foot forward in a fighter's stance, tying off the lime wrap on one fist with her teeth, the other taped fist raised, a fierce fanged grin at the viewer",
+   "idle": "a boxer's stance on the balls of her feet, the front foot toward the right, both taped fists up at her chin, bouncing, a fierce grin",
+   "windup": "front foot forward, knees bent, one taped fist cocked back by her ear, the steel bracer gleaming, the other fist guarding her chin",
+   "attack": "a long lunging straight punch to the right, one taped fist at full reach with a burst of impact lines and a shock ring ending inside the box, her ponytail whipping",
+   "hurt": "rocked back onto her rear foot, one taped fist up to guard, laughing through gritted teeth, the chest wrap's loose tail and the shorts' thigh slit torn, a shin wrap unravelling",
+   "victory": "feet planted wide, one arm curled in a biceps flex with the taped fist at head height, the other fist on her hip, laughing hard",
+   "serious": "feet planted wide, cracking the knuckles of one taped fist in the other palm before her chest, a fanged grin, amber eyes narrowed to the right",
+   "leisure": "standing on one foot with the other knee lifted, cracking one walnut in her taped fist, popping the meat into her mouth, grinning",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on her heels with her knees wide, holding one cold raw steak against her bruised cheek with a taped fist",
+    "a": "pressing the steak to her cheek, wincing",
+    "b": "grinning around it, eyes closed"
    },
    "work": {
-    "trade": "intimidation",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Intimidation",
+    "pose": "standing with her feet planted wide, smacking one taped fist into her open palm, a fanged grin to the right",
+    "a": "the taped fist drawn back",
+    "b": "the fist smacked into the palm with impact lines"
    }
-  }
+  },
+  "_kit": [
+   "fist"
+  ]
  },
  "natural-weapons": {
   "_sheet": {
@@ -457,9 +883,9 @@
   "gender": "woman",
   "skill": "Natural weapons",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy, strong adult build: a full bust, a narrow waist, wide hips, thick strong thighs, shaggy dark-grey wolf ears and a big bristling dark-grey wolf tail",
+  "face": "a human face with no fur, wild waist-length dark-grey hair streaked with blood red, fair skin, red-rimmed gold eyes, long fangs, red war paint slashed under her eyes, a mature face",
+  "details": "an old bite scar on one shoulder",
   "clothes": "a riveted hide-and-iron brigandine cuirass shaped to her full bust and narrow waist, a shaggy grey fur mantle over her shoulders, iron-banded leather forearm guards, snug hide breeches, iron-banded greaves over hide boots",
   "gear": "no weapon: her own long claws on her human hands, bared fangs and a swinging wolf tail; she slashes and lunges to bite",
   "colors": [
@@ -476,32 +902,39 @@
     "#a3161f"
    ]
   ],
-  "persona": "",
+  "persona": "Feral berserker",
   "personality": "wild, loud, hot-blooded, affectionate; howls and bites like a wild wolf in battle, then begs for head scratches once it is over",
   "expression": "a wild, fanged snarl",
   "height_cm": 163,
-  "faces": {},
+  "faces": {
+   "neutral": "a wild, restless look, the fangs just showing",
+   "happy": "an eager, wide-eyed grin, the wolf ears perked up, begging",
+   "shocked": "cartoonish shock: the eyes gone to tiny pinprick dots, the wild hair puffed out on end, the ears shot straight up, a squiggle mouth"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "lunging forward across the panel in a low pounce off one bent leg, both clawed hands flung out wide with the claws spread, her tail streaming, head turned to the viewer in a wild fanged snarl",
+   "idle": "a low hunched stance with her feet wide and knees bent, both clawed hands open at waist height with the claws out, tail lashing, fangs bared to the right",
+   "windup": "dropped into a low crouch, one clawed hand planted on the ground, the other drawn back with the claws spread, jaws open, ready to spring",
+   "attack": "a leaping lunge to the right, jaws open to bite, both clawed hands raking forward at full reach, three red claw trails ending inside the box, her tail streaming",
+   "hurt": "knocked down onto one knee, one clawed hand planted on the ground, a yelp, ears flat, the fur mantle and a breeches leg torn, a brigandine strap snapped",
+   "victory": "standing with her feet apart, head tipped back with her mouth open in a long howl, clawed hands balled at her sides, tail high",
+   "serious": "a low crouch with her feet wide, clawed hands spread low at her sides, the tail held stiff, a deep fanged snarl to the right",
+   "leisure": "twisting round on her feet to grab her own swishing tail in both clawed hands, a giddy grin, one foot hopping",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "lying curled on her side with her knees drawn in, hugging one big meaty bone in both clawed hands, her tail wrapped over her feet",
+    "a": "gnawing the bone, eyes closed",
+    "b": "dozing off, the tail tip thumping"
    },
    "work": {
-    "trade": "survival",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Survival",
+    "pose": "kneeling on both knees, digging a fire pit in the ground before her knees with both clawed hands, tail wagging",
+    "a": "both clawed hands scooping in the dirt",
+    "b": "dirt flung back between her knees, a happy grin"
    }
-  }
+  },
+  "_kit": [
+   "claw"
+  ]
  },
  "unorthodox-melee": {
   "_sheet": {
@@ -520,9 +953,9 @@
   "gender": "woman",
   "skill": "Unorthodox",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy adult build: a full bust under the low blouse, a narrow corseted waist, wide hips, long legs, wheat-gold wolf ears through holes in the hat brim and a soft wheat-gold wolf tail",
+  "face": "a human face with no fur, long loose wheat-blonde hair in one thick plait over her shoulder, sun-warmed tan skin, heavy-lidded violet eyes, a soft serene smile, a mature face",
+  "details": "a sprig of wheat tucked in the hat ribbon",
   "clothes": "a harvest-gold off-shoulder peasant blouse gathered low, a black laced corset bodice, a long black skirt hitched into her belt on one side, a straw harvest hat with a black ribbon, black boots",
   "gear": "a long war scythe with a gleaming curved blade",
   "colors": [
@@ -539,32 +972,40 @@
     "#e8d8a8"
    ]
   ],
-  "persona": "",
+  "persona": "Serene reaper",
   "personality": "serene, cruel, unhurried; enjoys the harvest a little too much",
   "expression": "a serene, cruel smile, eyes half-closed",
   "height_cm": 165,
-  "faces": {},
+  "faces": {
+   "neutral": "a serene smile, the eyes half-closed",
+   "happy": "a soft delighted hum, the eyes closed, cheeks faintly pink",
+   "serious": "the serene smile unchanged, the half-closed violet eyes cold and cruel",
+   "shocked": "frozen serenity: the smile stuck in place, one eye twitching, a sweat drop sliding down her cheek"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "walking slowly sideways across the panel, the war scythe trailing behind her in one hand, its curved blade dragging along the ground, humming, turned to the viewer with a serene cruel smile",
+   "idle": "standing with her feet together, the war scythe held upright at her side, its butt by her boot and the curved blade beside her hat, the other hand at the hat brim, smiling to the right",
+   "windup": "feet apart, torso turned away, the war scythe drawn back in both hands and angled down behind her, the curved blade trailing near the ground, still smiling",
+   "attack": "a long level reaping sweep to the right, the war scythe swung at full reach in both hands, the curved blade leading a pale crescent arc that ends inside the box",
+   "hurt": "pushed back onto her rear foot, the war scythe held upright before her, the straw hat knocked askew, a soft wince, the blouse sleeve and the skirt's hem torn",
+   "victory": "standing with her feet together, the war scythe upright beside her, tipping the straw hat low with two fingers, humming with her eyes closed, a cruel little smile",
+   "serious": "feet apart, the war scythe planted upright, one fingertip trailing slowly along the curved blade beside her face, a cold half-lidded smile to the right",
+   "leisure": "standing with her weight on one hip, the war scythe leaning upright against her shoulder, plucking the petals from one red poppy one by one, humming",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs crossed at the knee, leaning back on one hand, the war scythe laid on the ground behind her, eating one ripe fig split open",
+    "a": "a slow bite of the fig",
+    "b": "a serene hum, eyes closed"
    },
    "work": {
-    "trade": "nature",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Nature",
+    "pose": "kneeling on one knee, the war scythe laid beside her, binding one sheaf of wheat at her knee with a twist of straw",
+    "a": "gathering the stalks into her arms",
+    "b": "the straw band twisted tight round the sheaf"
    }
-  }
+  },
+  "_kit": [
+   "scythe"
+  ]
  },
  "bow": {
   "_sheet": {
@@ -583,9 +1024,9 @@
   "gender": "woman",
   "skill": "Bow",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy adult build: a full bust under the laced tunic, a cinched narrow waist, wide hips, long legs, pale ash-grey wolf ears and a sleek ash-grey wolf tail",
+  "face": "a human face with no fur, straight ash-grey hair in a long low ponytail with a blunt fringe, pale skin, cool pale-blue eyes, a small neutral mouth, a mature face",
+  "details": "a charcoal smudge on one cheek",
   "clothes": "a sage-green ranger tunic laced up the front to a high collar, fitted close over her chest, a russet leather corset belt cinching her waist, cream leggings that hug her legs, tall russet boots, a short cream hooded cape",
   "gear": "a shortbow and a quiver at her hip",
   "colors": [
@@ -602,32 +1043,40 @@
     "#8a3f1f"
    ]
   ],
-  "persona": "",
+  "persona": "Deadpan ranger",
   "personality": "cold, composed, deadpan, quietly devoted; a ranger who secretly sketches every comrade she covers",
   "expression": "a cold, deadpan stare",
   "height_cm": 168,
-  "faces": {},
+  "faces": {
+   "neutral": "a cold, deadpan stare",
+   "happy": "a tiny, barely-there smile, one wolf ear twitching up",
+   "shocked": "frozen deadpan: the face perfectly still, a single sweat drop, but the wolf ears shot straight up and the cheeks gone pink"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "kneeling on one knee, the shortbow drawn and aimed up at a steep angle to the side, the short cape flaring, her face turned to the viewer in a cold deadpan stare",
+   "idle": "standing with her feet apart, the shortbow held low at her side in one hand, two fingers of the other hand resting on the arrows in the quiver at her hip, a deadpan look to the right",
+   "windup": "side-on with her feet planted apart, the shortbow raised at chest height, drawing one arrow from the hip quiver and nocking it",
+   "attack": "side-on with her feet planted, the shortbow at full draw aimed level to the right, three arrows loosed in a fast volley streaking to the right and ending inside the box",
+   "hurt": "stumbling back onto her rear foot, the shortbow clutched to her chest, eyes shut, still expressionless, the cape's hem and one legging torn at the thigh",
+   "victory": "standing with her feet together, the shortbow held low in one hand, a tiny two-finger V-sign at chest height with the other, the deadpan face unchanged",
+   "serious": "kneeling on one knee, an arrow nocked on the shortbow held low and upright, the wolf ears swivelled forward, a cold unblinking stare to the right",
+   "leisure": "sitting cross-legged on the ground, the shortbow laid beside her, a cat's cradle of spare bowstring stretched between her fingers at chest height, deadpan",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her knees drawn up and her arms around them, the shortbow leaning upright against her shoulder, dozing with one wolf ear up",
+    "a": "eyes closed, one ear swivelling",
+    "b": "the head nodded onto her knees"
    },
    "work": {
-    "trade": "artistry",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Artistry",
+    "pose": "standing with her feet apart, the shortbow slung on her back, sketching on a small board held in the crook of one arm with a charcoal stick",
+    "a": "glancing up to the right, the charcoal poised",
+    "b": "head down, sketching fast, a tiny blush"
    }
-  }
+  },
+  "posture": "kneeling",
+  "_kit": [
+   "shortbow"
+  ]
  },
  "crossbow": {
   "_sheet": {
@@ -646,9 +1095,9 @@
   "gender": "woman",
   "skill": "Crossbow",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a slender, wiry adult build: long legs, a lean waist, a modest bust under the deep-necked jerkin, strong forearms, iron-grey wolf ears and a thin iron-grey wolf tail",
+  "face": "a human face with no fur, a short cropped iron-grey undercut with a stubby tail of hair at the nape, weathered olive skin, narrow steel-grey eyes, deep frown lines, a mature face in her thirties",
+  "details": "a scar notch in one wolf ear",
   "clothes": "a gatehouse-grey leather jerkin unlaced to a deep neckline with lantern-yellow lacing, sleeves rolled, a pewter gorget, tight grey breeches, rust-leather boots and a belt with a crank-winch",
   "gear": "a heavy steel arbalest with a crank-winch",
   "colors": [
@@ -665,32 +1114,40 @@
     "#e8c04a"
    ]
   ],
-  "persona": "",
+  "persona": "Grumbling sergeant",
   "personality": "gruff, stubborn, dependable; complains the whole fight and never leaves the wall",
   "expression": "a gruff scowl, ears flat",
   "height_cm": 171,
-  "faces": {},
+  "faces": {
+   "neutral": "a gruff scowl, the wolf ears flat",
+   "happy": "a grudging grunt of a smile, one wolf ear lifting",
+   "shocked": "indignant shock: an outraged growl, the fangs bared, a throbbing vein mark on her brow, the wolf ears flat back"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "kneeling on one knee with the heavy steel arbalest standing upright before her, its stirrup on the ground, cranking the winch by hand, glaring up at the viewer with her ears flat",
+   "idle": "standing with her feet apart, the heavy arbalest hanging muzzle-down from one hand by the stock, its steel prod by her knee, the other thumb hooked in her belt, a gruff scowl to the right",
+   "windup": "standing side-on with her feet braced apart, the heavy arbalest lifted from her hip toward her cheek in both hands, ears flat",
+   "attack": "standing braced with her feet apart, the heavy arbalest shouldered and fired level to the right, one heavy steel bolt streaking out and ending inside the box, the prod snapping forward",
+   "hurt": "staggered back onto her rear foot, the arbalest clutched upright to her chest, a growled curse, ears flat, the jerkin's sleeve and a breeches knee torn",
+   "victory": "standing with her ankles crossed, the arbalest planted upright stirrup-down beside her with one elbow leaned on top of it, a grudging grunt of a smile",
+   "serious": "feet planted apart, the heavy arbalest hugged upright against her chest, cranking the winch tight with a grunt, a hard glare to the right",
+   "leisure": "sitting hunched on the ground with her knees apart, the arbalest leaning upright against her shoulder, darning a hole in one grey wool sock, grumbling",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the ground with one leg tucked under and the other knee up, the arbalest leaning upright beside her, holding one tin mug of hot broth",
+    "a": "blowing on the broth, ears flat",
+    "b": "a sip, a grudging sigh"
    },
    "work": {
-    "trade": "crafting",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Crafting",
+    "pose": "kneeling on one knee, the arbalest laid on the ground beside her, filing the point of one steel bolt held in her fist",
+    "a": "the file drawn back",
+    "b": "the file pushed along the point, a few sparks"
    }
-  }
+  },
+  "posture": "kneeling",
+  "_kit": [
+   "arbalest"
+  ]
  },
  "throwing": {
   "_sheet": {
@@ -709,11 +1166,11 @@
   "gender": "woman",
   "skill": "Throwing",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy adult build: a full bust under the bandeau, a narrow bare waist, wide hips, thick shapely thighs, sandy-gold wolf ears and a bushy sandy-gold wolf tail",
+  "face": "a human face with no fur, a tousled sandy-blonde wolf cut, sun-tanned skin with freckles across the nose, bold honey-brown eyes, full lips, sharp fangs, a mature face",
+  "details": "a small heart tattoo on her thigh above the garter",
   "clothes": "a cropped sunny-yellow bolero with teal sleeves over a white silk bandeau, short teal breeches, teal stockings with white tops, heeled yellow boots, a leather garter on her thigh holding spare knives",
-  "gear": "a bandolier of slim throwing knives, one already raised to throw, a betting slate on her belt",
+  "gear": "a bandolier of slim throwing knives and a betting slate on her belt",
   "colors": [
    [
     "sunny yellow",
@@ -728,32 +1185,38 @@
     "#f6f6f2"
    ]
   ],
-  "persona": "",
+  "persona": "Shameless bookmaker",
   "personality": "loud, bawdy, shameless; runs the betting herself and never bets against her own arm",
   "expression": "a cocky, hungry smirk, tongue at the corner of her fangs",
   "height_cm": 167,
-  "faces": {},
+  "faces": {
+   "happy": "a loud bawdy laugh, the head thrown back, the fangs flashing",
+   "shocked": "cartoonish shock: cheeks puffed, a spray of ale bursting from her lips in a spit-take, the eyes bugging out"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "one foot crossed behind the other and her hip cocked, three slim throwing knives tumbling in an arc between her hands at chest height, the knife bandolier across her chest, a cocky hungry smirk at the viewer",
+   "idle": "standing with her weight on one hip, one slim throwing knife flipping in her right hand at waist height, the left hand on the knife bandolier across her chest, a cocky smirk to the right",
+   "windup": "side-on with her feet apart, one throwing knife drawn back beside her ear, the other hand pointing to the right to aim, a wink",
+   "attack": "a whipping throw to the right, her arm snapped out at full reach, one throwing knife after another flying in a fan of three to the right with silver streaks, ending inside the box",
+   "hurt": "knocked back onto her rear foot, one arm up to guard, the knife bandolier jangling, a yelp, the bolero's teal sleeve and one stocking torn",
+   "victory": "standing with her hip cocked and her feet crossed, blowing a kiss off her fingertips to the right with a wink, a throwing knife twirling in the other hand",
+   "serious": "side-on with her feet apart, three throwing knives fanned between the fingers of one hand at chest height, the knife bandolier across her chest, the other palm out, the smirk gone cold",
+   "leisure": "standing with her feet apart, the knife bandolier across her chest, leafing through one little black book of names, crossing one out with a grin",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "squatting deep on her heels, the knife bandolier across her chest, holding up one bunch of red cherries",
+    "a": "biting a cherry off the stem",
+    "b": "spitting the pit aside with a grin"
    },
    "work": {
-    "trade": "roguery",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Roguery",
+    "pose": "standing with her feet apart, the knife bandolier across her chest, chalking new odds on the betting slate held up in one hand",
+    "a": "the chalk tapping the slate, thinking",
+    "b": "scrawling the new odds, a cocky smirk"
    }
-  }
+  },
+  "_kit": [
+   "knife"
+  ]
  },
  "firearm": {
   "_sheet": {
@@ -772,9 +1235,9 @@
   "gender": "woman",
   "skill": "Firearm",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy adult build: a full bust under the snug buttoned coat, a narrow waist, wide hips, strong thighs, dark-brown wolf ears and a thick dark-brown wolf tail",
+  "face": "a human face with no fur, dark-brown hair in a neat low queue tied with a black ribbon, warm brown skin, calm dark eyes, a straight serious mouth, a mature face",
+  "details": "a faint powder burn on one cheek",
   "clothes": "a fitted grey-green regimental coat with yellow facings and brass buttons, buttoned snug over her bust, white crossbelts, tight white breeches, black gaiters, a tall grenadier cap set between her wolf ears",
   "gear": "a long flintlock musket with a fixed bayonet",
   "colors": [
@@ -791,32 +1254,39 @@
     "#f2f0ea"
    ]
   ],
-  "persona": "",
+  "persona": "Stoic veteran",
   "personality": "steady, silent, unflinching; the calm the line forms around",
   "expression": "a steady, level stare",
   "height_cm": 165,
-  "faces": {},
+  "faces": {
+   "neutral": "a steady, level stare",
+   "happy": "a small, calm smile with a short nod",
+   "shocked": "frozen shock: the face drained pale, blue shadow lines down the forehead, the dark eyes wide and fixed, perfectly still"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "feet a stride apart and standing tall, the long musket held diagonally across her hips in both hands, the bayonet angled down toward her front boot, the coat tails swinging, a calm level stare at the viewer",
+   "idle": "standing with her feet apart, the musket held upright against her right side, its butt in her right palm at the hip, the bayonet pointing straight up, the left arm loose",
+   "windup": "kneeling on one knee, raising the musket from low-ready to her cheek, the bayonet angled down to the right",
+   "attack": "kneeling on one knee on the left, the musket shouldered and fired level to the right, a flash at the pan and a long plume of white smoke ending inside the box",
+   "hurt": "knocked back onto her rear foot, the musket held upright before her, jaw clenched without a sound, a coat sleeve and a crossbelt torn, the cap knocked askew between her ears",
+   "victory": "standing at attention with her heels together, the musket at order arms beside her boot, a crisp salute to the brow with the other hand",
+   "serious": "feet planted, the musket upright in front of her, driving the ramrod down the barrel with one hand, dark eyes narrowed to the right",
+   "leisure": "standing at ease with her feet apart, the musket leaning upright beside her, reading one folded letter from home, a rare soft look",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the ground with her legs stretched straight out together, the musket leaning upright against her shoulder, holding one hard ship's biscuit",
+    "a": "tapping the biscuit on her knee with a clonk",
+    "b": "biting it, unflinching"
    },
    "work": {
-    "trade": "smithing",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Smithing",
+    "pose": "kneeling on one knee, the musket laid on the ground beside her, pouring molten lead from a small ladle into an iron bullet mould",
+    "a": "the ladle tipped over the mould",
+    "b": "the mould snapped open, one bright lead ball dropping out"
    }
-  }
+  },
+  "_kit": [
+   "musket"
+  ]
  },
  "unorthodox-ranged": {
   "_sheet": {
@@ -835,9 +1305,9 @@
   "gender": "woman",
   "skill": "Unorthodox",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a slender, long-limbed adult build: long lean legs, a flat bare midriff, a narrow waist, a small bust, wiry arms, tawny-grey agouti wolf ears and a long brushy agouti wolf tail",
+  "face": "a human face with no fur, long dark-brown hair in two loose braids threaded with bone beads, deep bronze skin, ochre stripes on her cheeks, sharp amber eyes, a cocky fanged smirk, a mature face",
+  "details": "a carved bone ring through one wolf ear",
   "clothes": "a cropped grey-tan suede jerkin with fringed sleeves unlaced over a bare midriff, short suede shorts, knee-high laced moccasin boots, a bone-bead circlet between her ears, ochre stripes on her cheeks",
   "gear": "a carved spear-thrower and a bundle of long darts",
   "colors": [
@@ -854,32 +1324,38 @@
     "#efe6d2"
    ]
   ],
-  "persona": "",
+  "persona": "Cocky huntress",
   "personality": "cocky, teasing, restless; must win every contest and gloats when she does",
   "expression": "a cocky, fanged smirk",
   "height_cm": 167,
-  "faces": {},
+  "faces": {
+   "happy": "a gloating fanged grin, one eyebrow cocked",
+   "shocked": "cartoonish shock: the eyes gone to tiny dots, the jaw dropped long and slack, vertical shock lines beside her head"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "leaping sideways across the panel mid-throw, one long dart cocked back on the carved spear-thrower at arm's length, the dart bundle at her hip, her braids flying, a cocky fanged smirk at the viewer",
+   "idle": "standing light with her feet apart, the carved spear-thrower in her right hand with one long dart fitted upright in it, the dart bundle at her hip, a cocky smirk to the right",
+   "windup": "side-on with her front foot forward, the spear-thrower drawn back behind her at head height, the long dart angled up along her arm, ready to fling",
+   "attack": "a whipping overarm fling to the right, her arm snapped forward, one long dart flying level from the spear-thrower with a streak and ending inside the box, her back foot kicked up",
+   "hurt": "knocked back onto her rear foot, the spear-thrower and the darts clutched to her chest, an indignant yelp, the fringed sleeves and a moccasin lace torn",
+   "victory": "standing with her weight on one hip, the dart bundle at her hip, cupping one hand at her mouth to jeer to the right, the spear-thrower twirling in the other hand",
+   "serious": "crouched low on the balls of her feet, one long dart fitted to the spear-thrower and held upright beside her face, amber eyes locked to the right, the smirk gone",
+   "leisure": "squatting on her heels, the spear-thrower and darts beside her, carving one more notch into her tally stick of contest wins with a small knife, smug",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with one leg stretched out and the other foot tucked against its knee, the spear-thrower and dart bundle beside her, eating wild blackberries from her palm",
+    "a": "popping one berry into her mouth",
+    "b": "chewing with purple-stained lips, smug"
    },
    "work": {
-    "trade": "survival",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Survival",
+    "pose": "kneeling on one knee, the spear-thrower and darts laid beside her, setting one rope snare loop on a bent stick at her knee",
+    "a": "bending the stick down with one hand",
+    "b": "the loop set, a cocky smirk"
    }
-  }
+  },
+  "_kit": [
+   "spear-thrower"
+  ]
  },
  "fire-magic": {
   "_sheet": {
@@ -898,9 +1374,9 @@
   "gender": "woman",
   "skill": "Fire",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a voluptuous adult build: a full bust under the off-shoulder bodice, a narrow waist, wide swaying hips, long legs, black wolf ears tipped with ember orange and a long black wolf tail tipped with ember orange",
+  "face": "a human face with no fur, long glossy black hair in a high ponytail falling past her waist, warm olive skin, sultry half-lidded amber eyes with winged liner, red lips, a mature face",
+  "details": "a beauty mark under one eye",
   "clothes": "a black silk off-shoulder bodice trimmed with ember-orange feathers, a long sheer black skirt cut into panels that flare when she spins, gold arm cuffs, black heeled sandals",
   "gear": "a pair of war fans that burst into flame",
   "colors": [
@@ -917,32 +1393,38 @@
     "#d1a237"
    ]
   ],
-  "persona": "",
+  "persona": "Fan-dance temptress",
   "personality": "teasing, hot-tempered, charming; a fan dancer who charms rival captains out of their battle plans, then can't read a word of them",
   "expression": "a sultry, half-lidded smile",
   "height_cm": 168,
-  "faces": {},
+  "faces": {
+   "neutral": "a sultry, half-lidded smile",
+   "shocked": "flustered shock: one war fan snapped open over her mouth, the amber eyes wide over it, cheeks bright red"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "mid-spin on the ball of one heeled foot, both war fans open and trailing ribbons of flame in a spiral around her, the paneled skirt flaring, a sultry half-lidded smile at the viewer over one fan",
+   "idle": "standing with her feet crossed and her weight on one hip, one war fan open and fanning lazily at her chest, the other fan closed in her hand at her hip, a sultry smile to the right",
+   "windup": "side-on with her feet apart, both war fans snapped open and drawn back by her hip, small flames licking along their edges",
+   "attack": "a sweeping fan-dance turn to the right, both war fans swung out at full reach, a crescent wave of flame rolling out to the right and ending inside the box",
+   "hurt": "knocked back onto her rear foot, both war fans crossed before her face, a hiss, one skirt panel and a feather trim scorched and torn",
+   "victory": "standing with one foot pointed forward, one war fan open over her mouth, her eyes smiling over it, the other fan closed at her hip",
+   "serious": "feet planted apart, both war fans open and ablaze, crossed before her chest, a cold amber stare over them to the right",
+   "leisure": "standing with her weight on one hip, both war fans closed in one hand, puzzling over one stolen battle plan held upside down in the other, head tilted",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs crossed at the knee, leaning back on one hand, both closed war fans in her lap, holding one small cup of chilled plum wine",
+    "a": "a slow sip",
+    "b": "the cup lowered, a sultry sigh"
    },
    "work": {
-    "trade": "artistry",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Artistry",
+    "pose": "up on the toes of one foot, practising one fan-dance step, one war fan open beside her face and the other low at her hip",
+    "a": "both fans swept to one side, one heel lifted",
+    "b": "the fans swapped in a slow half-turn"
    }
-  }
+  },
+  "_kit": [
+   "fan"
+  ]
  },
  "frost-magic": {
   "_sheet": {
@@ -961,9 +1443,9 @@
   "gender": "woman",
   "skill": "Frost",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy adult build: a full bust, a narrow waist, wide hips, long legs under the clinging gown, snow-white wolf ears and a long fluffy snow-white wolf tail",
+  "face": "a human face with no fur, very long straight pale lilac-white hair with a heavy fringe, pale porcelain skin with a cold blue tint at the cheeks, wide pale violet eyes with dark lashes and small pupils, a mature face",
+  "details": "tiny frost crystals in her lashes",
   "clothes": "a skin-tight frost-white silk gown clinging from throat to ankles, sheer violet sleeves, frosted lace at the high collar, a violet ribbon choker, silver-heeled slippers",
   "gear": "an ice-crystal wand",
   "colors": [
@@ -980,32 +1462,40 @@
     "#c6ccd4"
    ]
   ],
-  "persona": "",
+  "persona": "Icy yandere",
   "personality": "cold, composed, possessive; quietly devoted to anyone who ever wrote to her",
   "expression": "an icy, unbothered stare",
   "height_cm": 165,
-  "faces": {},
+  "faces": {
+   "neutral": "an icy, unbothered stare",
+   "happy": "a sweet, possessive smile, the eyes wide and unblinking, a faint blush",
+   "serious": "a dead-eyed stare, the pupils shrunk to points",
+   "shocked": "cartoonish shock: a coat of frost spreading over her cheeks, the eyes gone wide and blank, a tiny icicle hanging from her nose"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "drifting in the air with her legs together, the ice-crystal wand raised beside her face, three love letters sealed in small blocks of ice orbiting her, an icy unbothered stare at the viewer",
+   "idle": "standing with her feet together, the ice-crystal wand held up beside her cheek in one hand, the other hand at her collar, frost curling round her slippers, an icy stare to the right",
+   "windup": "feet apart, the ice-crystal wand drawn back beside her ear, a ring of frost gathering on its tip",
+   "attack": "standing on the left, the ice-crystal wand thrust out to the right, a spray of sharp icicles shooting out to the right and ending inside the box, frost blooming at her feet",
+   "hurt": "knocked back onto her rear foot, the wand clutched to her chest, a sharp intake of breath, the sheer violet sleeves and the gown's hem torn at one calf",
+   "victory": "standing with her feet together, the ice-crystal wand held to her lips, blowing a soft puff of snowflakes off its tip to the right, a sweet possessive smile",
+   "serious": "feet together, perfectly still, the ice-crystal wand pointed straight down at her side, ice spreading from her slippers, a dead-eyed stare to the right",
+   "leisure": "standing with her weight on one hip, the ice-crystal wand in one hand, rereading one love letter sealed in a clear block of ice held in the other, a dreamy blush",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs folded to one side, the ice-crystal wand in her lap, eating from one small bowl of shaved ice with a tiny spoon",
+    "a": "a small spoonful",
+    "b": "a tiny happy shiver, eyes closed"
    },
    "work": {
-    "trade": "lore",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Lore",
+    "pose": "standing with her feet together, reading one long scroll that hangs open to her knees, tracing the lines with the ice-crystal wand as a pointer",
+    "a": "the wand tip at the scroll's top line",
+    "b": "the wand drawn down the scroll, frost trailing along the line"
    }
-  }
+  },
+  "_kit": [
+   "wand"
+  ]
  },
  "lightning-magic": {
   "_sheet": {
@@ -1024,9 +1514,9 @@
   "gender": "woman",
   "skill": "Lightning",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy, soft adult build: a full bust in the bandeau, a bare soft midriff, wide hips, thick thighs, smoky grey wolf ears and a frizzy grey wolf tail crackling with static",
+  "face": "a human face with no fur, a wild frizzy mane of smoke-grey hair standing out with static and one electric-yellow streak, pale skin, heavy-lidded electric-yellow eyes, one brow cocked, a mature face",
+  "details": "a fern-shaped lightning scar down one arm",
   "clothes": "a grey wolf-fur shrug over a black leather bandeau, a bare midriff, a short black leather loincloth skirt painted with yellow bolts, copper wire wound around her arms, bare feet",
   "gear": "a forked lightning rod and a clay pipe",
   "colors": [
@@ -1043,32 +1533,41 @@
     "#8a8c90"
    ]
   ],
-  "persona": "",
+  "persona": "Lazy storm witch",
   "personality": "rude, lazy, vain; never hurries a spell or a smoke",
   "expression": "a rude sneer with one brow cocked",
   "height_cm": 161,
-  "faces": {},
+  "faces": {
+   "neutral": "a lazy, heavy-lidded look, one brow cocked",
+   "happy": "a smug sneer of a grin, a smoke ring drifting from her lips",
+   "shocked": "cartoonish shock: her hair blasted straight up on end with static, the eyes gone to big white circles, a puff of smoke from her open mouth"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "lounging in the air on an invisible seat, one leg crossed over the other, the forked lightning rod propped against her knee, puffing a smoke ring from the clay pipe, sparks crackling round her, a rude sneer at the viewer",
+   "idle": "slouching with her bare feet apart, the forked lightning rod held upright at her side in one hand, its butt by her foot, the clay pipe clamped in her teeth, a rude sneer to the right",
+   "windup": "feet apart, the forked lightning rod raised upright before her at head height, sparks gathering between its prongs, the clay pipe in her teeth",
+   "attack": "standing on the left, the forked lightning rod thrust out to the right, a jagged bolt of lightning crackling out to the right and ending inside the box, smoke puffing from her clay pipe",
+   "hurt": "knocked back onto her rear foot, the lightning rod held up before her, the clay pipe gripped in her fist, a rude curse, the fur shrug and the loincloth's hem singed and torn",
+   "victory": "standing with her weight on one hip, the lightning rod upright at her side, lighting the clay pipe off a small spark on her fingertip, blowing smoke to the right",
+   "serious": "feet planted apart, the forked lightning rod planted upright in both hands, her hair standing up with static, the clay pipe glowing in her teeth, a cold sneer to the right",
+   "leisure": "standing with her feet apart, the lightning rod leaning upright against her shoulder, the clay pipe in her teeth, combing static out of her frizzy tail, sparks crackling",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting sprawled with her legs out, leaning back on both hands, the lightning rod laid beside her, napping with the clay pipe drooping from her lips",
+    "a": "a slow puff of smoke rising from the pipe",
+    "b": "a lazy snore, sparks fizzing in her hair"
    },
    "work": {
-    "trade": "alchemy",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Alchemy",
+    "pose": "standing with her feet apart, the clay pipe in her teeth, charging one corked glass jar held in one hand with sparks from the lightning rod's prongs",
+    "a": "the rod's prongs touching the jar, sparks jumping",
+    "b": "the jar glowing yellow, a smug sneer"
    }
-  }
+  },
+  "posture": "sitting",
+  "_kit": [
+   "rod",
+   "pipe"
+  ]
  },
  "dark-magic": {
   "_sheet": {
@@ -1087,9 +1586,9 @@
   "gender": "woman",
   "skill": "Dark",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a thick, soft adult build: a very full bust, a soft waist, very wide hips, thick soft thighs, a tall frame, glossy black wolf ears and a heavy glossy black wolf tail",
+  "face": "a human face with no fur, long wavy midnight-purple hair falling over one eye, pale skin, heavy-lidded violet eyes, a beauty mark beneath her mouth, dark purple lips, a mature face in her thirties",
+  "details": "long black-painted nails",
   "clothes": "a long sheer orchid chiffon robe trailing to the ground, open over a deep-purple silk bodice and a short silk skirt, a high standing lace collar, silver crescent pins between her ears, blood-red heels",
   "gear": "a cursed black grimoire",
   "colors": [
@@ -1106,32 +1605,39 @@
     "#8e0f1c"
    ]
   ],
-  "persona": "",
+  "persona": "Ara-ara hexer",
   "personality": "sweet, mocking, doting, vain; a hexer who curses rivals sweetly but cannot curse anyone who flatters her",
   "expression": "a mocking, heavy-lidded smirk",
   "height_cm": 174,
-  "faces": {},
+  "faces": {
+   "neutral": "a mocking, heavy-lidded smirk",
+   "happy": "a doting smile, one hand at her cheek, the eyes closed",
+   "shocked": "flustered shock: fingertips pressed to her parted lips, the violet eyes wide, a faint blush, a small sweat drop"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "standing with her hip cocked and her feet crossed, the cursed black grimoire open in one hand with purple shadow ribbons curling up from its pages around her, the other hand at her lips, a mocking smirk at the viewer",
+   "idle": "standing with her weight on one hip, the closed black grimoire hugged under one arm, the other hand open low at her side with purple shadow wisps between the fingers, a mocking smirk to the right",
+   "windup": "feet apart, the black grimoire open on one palm, the other hand drawn back beside her shoulder with a ball of shadow gathering in it",
+   "attack": "standing on the left, one hand flung out to the right over the open black grimoire, a coil of purple shadow ribbons lashing out to the right and ending inside the box",
+   "hurt": "knocked back onto her rear foot, the grimoire clutched to her chest, a startled gasp, the chiffon robe and the silk skirt's hem torn",
+   "victory": "standing with her hip cocked, the black grimoire hugged to her chest, the other hand patting the air at chest height as if patting a head, a doting smile, eyes closed",
+   "serious": "feet apart, the black grimoire held open at chest height with its pages flipping on their own, purple runes circling her hand, a cold heavy-lidded glare to the right",
+   "leisure": "standing with her weight on one hip, the black grimoire tucked under one arm, sniffing one black rose sent by an admirer, a pleased heavy-lidded smile",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs folded to one side, leaning on the closed black grimoire, eating one slice of dark cherry cake from a small plate",
+    "a": "a small forkful",
+    "b": "a satisfied hum, eyes closed"
    },
    "work": {
-    "trade": "tailoring",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Tailoring",
+    "pose": "standing with her hip cocked and her feet apart, the black grimoire open on one palm, conducting one needle of shadow that stitches a black lace collar in the air before her",
+    "a": "the needle darting into the lace",
+    "b": "the needle drawn out on a long purple thread"
    }
-  }
+  },
+  "_kit": [
+   "grimoire"
+  ]
  },
  "elemental-magic": {
   "name": "Wolfkin eclipse sorceress",
@@ -1143,7 +1649,7 @@
   "face": "a human face with no fur, a mature face with high cheekbones, long wavy silver-white hair past her hips, fair skin, crimson eyes with dark lashes, dark plum lipstick",
   "details": "a small crimson eclipse mark under one eye",
   "clothes": "a high-cut night-sky leotard with four colored moon-phase panels, a sheer starry cape, lilac thigh-high boots, a silver crescent circlet",
-  "gear": "four small moons of fire, water, stone and wind circling her raised hand",
+  "gear": "four small moons of fire, water, stone and wind circling her hand",
   "colors": [
    [
     "night sky",
@@ -1162,15 +1668,15 @@
   "personality": "grandiose, theatrical, earnest underneath; addresses her four elements as sworn knights of her shadow court",
   "expression": "a dramatic, sweeping grin, one hand over her eye",
   "poses": {
-   "splash": "floating sideways across the panel with her legs together, the fingers of one hand spread over one eye and the rest of her face clear, the other arm flung out with the four small moons circling her hand, the starry cape billowing",
+   "splash": "floating sideways across the panel with her legs together, fingers spread over one eye with the rest of her face clear, the other arm flung out with the four small moons circling that hand, the starry cape billowing",
    "idle": "standing with her feet crossed at the ankles and one hip out, one hand raised with the four small moons circling it, the other hand on her hip, a smug grin to the right",
-   "attack": "standing on the left with her feet apart, one arm flung out to the right, the four moons fusing into a beam of fire, water, stone and wind that streaks to the right and ends inside the box, her cape flaring",
+   "attack": "standing on the left with her feet apart, one arm flung out to the right, the four moons fusing into a beam of fire, water, stone and wind that streaks right and ends inside the box",
    "hurt": "knocked back onto her rear foot, one arm thrown up to shield her face, the four moons scattered around her, gasping, the cape and her boot tops torn",
    "victory": "a dramatic pose with her feet crossed, one hand covering one eye, the other arm raised to head height with the four moons circling the hand, laughing grandly",
    "serious": "feet planted apart, both hands raised before her chest with the four moons locked in a tight ring between them, a cold crimson glare to the right, no grin",
    "leisure": "standing with her weight on one hip, reading aloud from one small leather notebook of her own battle cries, her free hand raised theatrically, the four moons circling her shoulder",
    "rest": {
-    "pose": "sitting on the ground with her legs folded to one side, the four small moons circling lazily above her head",
+    "pose": "sitting on the ground with her legs folded to one side, the four small moons circling lazily around her knees",
     "a": "eyes closed, humming",
     "b": "eyes open, poking one moon with a fingertip"
    },
@@ -1194,7 +1700,13 @@
    "furry": "ears",
    "work": "lore"
   },
-  "_trial": "E-0211 trial spec: keep it, check it against the 2026-11-14 rules"
+  "_trial": "E-0211 trial spec: keep it, check it against the 2026-11-14 rules",
+  "faces": {
+   "shocked": "cartoonish shock: the eyes turned to big white circles, the hand flying off her eye, a wobbly squiggle mouth, the wolf ears shot straight up"
+  },
+  "_kit": [
+   "moon"
+  ]
  },
  "blood-magic": {
   "_sheet": {
@@ -1213,9 +1725,9 @@
   "gender": "woman",
   "skill": "Blood",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy, hard-muscled adult build: a full bust, a narrow waist, wide hips, strong thighs, scarred arms, ash-grey wolf ears with one torn tip and a scruffy ash-grey wolf tail",
+  "face": "a human face with no fur, long matted ash-blonde hair half tied back with sinew, weathered tan skin, burning red-brown eyes, a hard set jaw, three faded claw scars across one cheek, a mature face",
+  "details": "a fresh cut bound across her left palm",
   "clothes": "a skin-tight dark-red hide bodysuit laced with sinew down both sides, a ragged ash-grey wolf-pelt cloak, bone-bead cuffs, leather arm wraps, bare feet",
   "gear": "a bone knife, her blood rising into howling crimson wolf shapes",
   "colors": [
@@ -1232,32 +1744,40 @@
     "#9a989a"
    ]
   ],
-  "persona": "",
+  "persona": "Pack exile",
   "personality": "grim, fierce, loyal; bleeds for the company without being asked",
   "expression": "a grim, set jaw, eyes burning",
   "height_cm": 168,
-  "faces": {},
+  "faces": {
+   "neutral": "a grim, set jaw, the eyes burning",
+   "happy": "a rare small hard smile, the eyes softening",
+   "shocked": "flustered shock: the eyes wide and watery, the lower lip wobbling, a stubborn \"tch\" held back, the ears pinned"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "down on one knee, one cut palm held up and dripping, three small crimson wolf shapes leaping up from the drops and howling round her, the bone knife in her other hand, a grim burning look at the viewer",
+   "idle": "standing with her bare feet apart, the bone knife held low in reverse grip in one hand, the other cut palm open at her side with a faint red glow, a grim stare to the right",
+   "windup": "crouched low on bent knees, drawing the bone knife across her open palm, crimson mist rising and taking the shape of a small wolf at her feet",
+   "attack": "standing on the left, her bleeding palm flung out to the right, a crimson wave of blood shaped like one pouncing wolf rushing out to the right and ending inside the box, the bone knife in her other hand",
+   "hurt": "knocked down onto one knee, the bone knife held low, teeth bared, ears flat, the ragged cloak torn further and a long rip at the bodysuit's thigh lacing",
+   "victory": "standing with her bare feet apart, the bone knife lowered, her other hand resting on the head of a small crimson wolf shape sitting at her feet, a rare small smile",
+   "serious": "feet apart, her cut fist clenched at chest height and glowing crimson, the bone knife in her other hand, lips pressed thin, a burning stare to the right",
+   "leisure": "sitting on the ground with one knee up, carving one small bone wolf figure with the bone knife, a quiet sad look",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the ground with one knee up and an arm draped over it, the bone knife at her hip, chewing one strip of dried venison",
+    "a": "tearing a bite off the strip",
+    "b": "chewing slowly, eyes closed"
    },
    "work": {
-    "trade": "doctor",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Doctor",
+    "pose": "kneeling on one knee, the bone knife laid beside her, grinding herbs in one small stone mortar at her knee",
+    "a": "the pestle pressed down",
+    "b": "the pestle twisted, a green paste forming"
    }
-  }
+  },
+  "posture": "kneeling",
+  "_kit": [
+   "knife"
+  ]
  },
  "unorthodox-magic": {
   "_sheet": {
@@ -1276,11 +1796,11 @@
   "gender": "woman",
   "skill": "Unorthodox",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a slender adult build: long legs, a slim waist, a modest bust under the tailored coat, delicate hands, pale silver wolf ears and a slim silver wolf tail",
+  "face": "a human face with no fur, a sleek silver-white bob with long side locks, pale skin, large glass-teal eyes, lips barely parted, a mature face",
+  "details": "a tiny mirror-shard earring in one wolf ear",
   "clothes": "a fitted mirror-silver court mage's coat with a high collar, tailored to her figure and buttoned to the hip, a short royal-blue cape, tight royal-blue breeches, silver gloves, heeled boots",
-  "gear": "a silver hand mirror whose reflection steps out to cast with her",
+  "gear": "a silver hand mirror whose glass glows teal and casts beams of reflected light",
   "colors": [
    [
     "mirror silver",
@@ -1295,32 +1815,40 @@
     "#6fc8c8"
    ]
   ],
-  "persona": "",
+  "persona": "Quiet mirror mage",
   "personality": "quiet, withdrawn, eerie; gentle with the few she trusts",
   "expression": "a quiet, faraway look, lips barely parted",
   "height_cm": 165,
-  "faces": {},
+  "faces": {
+   "neutral": "a quiet, faraway look, the lips barely parted",
+   "happy": "a small soft smile, the eyes turned down shyly",
+   "shocked": "frozen shock: the face gone blank and pale, the teal eyes wide, the lips parted, one small sweat drop, perfectly still"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "kneeling and sitting back on her heels, the silver hand mirror held up beside her face toward the viewer, teal light spilling from its glass in a swirl of mirror shards, her quiet eyes on the viewer, lips barely parted",
+   "idle": "standing with her feet together, the silver hand mirror held at chest height with its glass facing right, a faint teal glow in it, the other hand tucked behind her back, a faraway look to the right",
+   "windup": "feet apart, the silver hand mirror turned to face right at arm's length, teal light gathering in its glass",
+   "attack": "standing on the left, the silver hand mirror held out to the right, a beam of teal light bouncing out of it in a sharp zigzag of reflections to the right, ending inside the box",
+   "hurt": "knocked back onto her rear foot, the silver hand mirror clutched to her chest to protect it, eyes squeezed shut, the short cape and a breeches leg torn",
+   "victory": "standing with her feet together, the silver hand mirror hugged to her chest, a small shy bow to the right, a soft smile",
+   "serious": "feet apart, the silver hand mirror held out at arm's length toward the right, a ring of floating mirror shards circling her, a quiet cold stare",
+   "leisure": "standing with her weight on one foot, the silver hand mirror held at face height, whispering to it, one wolf ear tilted toward it to listen, a small smile",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "kneeling in seiza on her heels, the silver hand mirror laid face-down in her lap, eating one small rice cracker",
+    "a": "a tiny crunchy bite",
+    "b": "chewing quietly, eyes downcast"
    },
    "work": {
-    "trade": "lore",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Lore",
+    "pose": "standing with her feet together, one open book on her palm, the silver hand mirror held over it, reading the page backwards in its reflection",
+    "a": "tilting the mirror over the page",
+    "b": "a small nod, turning the page with her thumb"
    }
-  }
+  },
+  "posture": "kneeling",
+  "_kit": [
+   "mirror"
+  ]
  },
  "fae": {
   "_sheet": {
@@ -1339,11 +1867,11 @@
   "gender": "woman",
   "skill": "Fae",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a voluptuous adult build: a full bust in the corset, a narrow waist, wide hips, soft round thighs, bare shoulders, soft silver-blonde wolf ears and a fluffy silver-blonde wolf tail",
+  "face": "a human face with no fur, long wavy silver-blonde hair with tiny white flowers caught in it, fair skin with a dusting of silver shimmer, dreamy unfocused sea-green eyes, a soft faraway smile, a mature face",
+  "details": "a scatter of silver freckles across her shoulders",
   "clothes": "a fitted moonlit-blue corset dress of woven moth-wing silk with a short skirt of layered petals, bare shoulders, a clover crown between her wolf ears, barefoot",
-  "gear": "a fae glamour of dancing lights and phantom partners that whirl her foes off their feet",
+  "gear": "a fae glamour of dancing fairy lights and small glowing moths",
   "colors": [
    [
     "moonlit blue",
@@ -1358,32 +1886,39 @@
     "#5aa86a"
    ]
   ],
-  "persona": "",
+  "persona": "Dreamy dancer",
   "personality": "dreamy, sweet, distracted; half her mind is still at the fae ball",
   "expression": "a dreamy, faraway smile",
   "height_cm": 166,
-  "faces": {},
+  "faces": {
+   "neutral": "a dreamy, faraway smile",
+   "serious": "a rare focused frown, the sea-green eyes for once clear and sharp",
+   "shocked": "cartoonish shock: swirling spiral eyes, a wobbly zigzag mouth, the clover crown sliding askew"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "floating on tiptoe a hand's width off the ground in a slow pirouette, arms curved in a graceful arc, a whirl of fairy lights and glowing moths spiralling round her, the petal skirt swirling, a dreamy smile at the viewer",
+   "idle": "swaying on her bare feet in a slow dance step, one hand at shoulder height with three fairy lights bobbing over her fingers, a dreamy smile to the right",
+   "windup": "up on her bare toes with her feet together, both hands sweeping a circle at her waist, the fairy lights gathering into a whirling ring round her ankles",
+   "attack": "twirling on the left, one arm flung out to the right, a spiral of fairy lights and glowing moths whirling out to the right like a tiny dancing storm, ending inside the box",
+   "hurt": "knocked back onto her heels, the fairy lights scattering, a startled \"oh\", petals torn from the skirt's hem and one shoulder edge of the corset ripped",
+   "victory": "standing on her bare feet, clapping her hands softly at chest height, three fairy lights popping like tiny fireworks around her, a dreamy laugh",
+   "serious": "standing still on both bare feet, both palms raised outward at chest height, the fairy lights frozen in a glowing ring around her, eyes for once sharp, staring right",
+   "leisure": "waltzing alone on her bare feet, her arms curved in a waltz hold at shoulder height, eyes closed, humming, a few fairy lights twinkling round her",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "lying curled on her side beside one small white toadstool, knees drawn in, a few fairy lights drifting over her",
+    "a": "eyes closed, humming",
+    "b": "a dreamy sigh, one ear flicking"
    },
    "work": {
-    "trade": "nature",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Nature",
+    "pose": "kneeling on both knees, cupping her hands round one wilted flower at her knees, fairy light glowing between her fingers",
+    "a": "cupping the drooping flower",
+    "b": "the flower standing tall and blooming, a delighted smile"
    }
-  }
+  },
+  "_kit": [
+   "light"
+  ]
  },
  "holy": {
   "_sheet": {
@@ -1402,9 +1937,9 @@
   "gender": "woman",
   "skill": "Holy",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy adult build: a full bust, a narrow waist, wide hips, long legs, cream-white wolf ears and a long cream-white wolf tail",
+  "face": "a human face with no fur, long straight golden-brown hair with the sheer gold veil pushed up on her brow, warm golden-tan skin, calm half-closed golden eyes, a cool knowing half-smile, a mature face",
+  "details": "a small gold dot painted between her brows",
   "clothes": "a backless white silk shift held at the neck by gold chains, a long open soft-blue mantle embroidered in gold, a sheer gold veil pushed up on her brow, gold sandals laced up the calves",
   "gear": "a golden staff topped with a halo ring",
   "colors": [
@@ -1421,32 +1956,39 @@
     "#8fb4dc"
    ]
   ],
-  "persona": "",
+  "persona": "Temple seer",
   "personality": "calm, devout, unreadable, warmly teasing; always one step ahead of the hurt",
   "expression": "a calm, cool half-smile with half-closed eyes",
   "height_cm": 167,
-  "faces": {},
+  "faces": {
+   "neutral": "a calm, cool half-smile, the eyes half-closed",
+   "happy": "a teasing, knowing smile, one golden eye opening",
+   "shocked": "frozen shock: the half-closed eyes snapped wide open for once, the mouth a small O, perfectly still"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "standing calmly with her weight on one hip, the golden staff upright in one hand, the other hand catching one arrow mid-air between two fingers beside her head without looking, the mantle swept, a cool half-smile at the viewer",
+   "idle": "standing with her feet together, the golden staff held upright at her side, its halo ring glowing beside her head, the other hand open at her waist, eyes half-closed to the right",
+   "windup": "feet apart, the golden staff drawn back in both hands and angled down behind her hip, the halo ring glowing brighter",
+   "attack": "standing on the left, the golden staff pointed out to the right, a ring of golden light shooting from the halo and widening to the right, ending inside the box",
+   "hurt": "a step back onto her rear foot, the golden staff held upright before her, the golden eyes opening wide in surprise, the blue mantle's edge and the shift's hem torn at one thigh",
+   "victory": "standing with her feet together, the golden staff upright at her side, one finger raised to her lips with a knowing wink",
+   "serious": "feet apart, the golden staff planted upright before her in both hands, the golden eyes fully open for once, a cold calm stare to the right",
+   "leisure": "standing with her weight on one hip, the golden staff leaning upright against her shoulder, turning up the top card of one small fortune deck, a knowing smile",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "standing with her feet apart, leaning on the golden staff planted upright before her, both hands on it, dozing on her feet",
+    "a": "eyes closed, a slow breath in",
+    "b": "one eye opening, a knowing smile"
    },
    "work": {
-    "trade": "doctor",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Doctor",
+    "pose": "kneeling on one knee, the golden staff upright beside her, threading a curved needle with gold thread before the wound has even happened",
+    "a": "threading the needle, eyes half-closed",
+    "b": "the needle held out to the right just in time, a cool half-smile"
    }
-  }
+  },
+  "_kit": [
+   "staff"
+  ]
  },
  "spirit-nature": {
   "_sheet": {
@@ -1465,11 +2007,11 @@
   "gender": "woman",
   "skill": "Nature",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy, strong adult build: a full bust, a narrow waist, wide hips, thick muscular thighs, strong arms, dark-brown wolf ears and a bushy dark-brown wolf tail with singed tips",
+  "face": "a human face with no fur, wild thick black hair in a storm of loose braids, deep brown skin, blazing violet eyes, white spiral paint on her cheeks, a fierce wide grin, a mature face",
+  "details": "small scorch marks on her forearms",
   "clothes": "a skin-tight storm-grey hide bodysuit painted with white spiral spirit marks, a wolf-skull hood pushed back behind her ears, fur arm wraps, bare feet",
-  "gear": "a war drum and a bone-hung staff, small whirling wind spirits and a crackling little storm cloud gathering around her",
+  "gear": "a war drum and a bone-hung staff, with small wind spirits and a crackling little storm cloud around her",
   "colors": [
    [
     "storm grey",
@@ -1484,32 +2026,39 @@
     "#7a5ae0"
    ]
   ],
-  "persona": "",
+  "persona": "Storm brawler shaman",
   "personality": "wild, loud, fearless; happiest in the middle of a storm",
   "expression": "a wild, fierce grin",
   "height_cm": 163,
-  "faces": {},
+  "faces": {
+   "happy": "a wild, fierce laugh, the fangs flashing",
+   "shocked": "indignant shock: the mouth open mid-shout, a vein mark on her temple, the wolf ears straight up, her braids crackling with static"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "striding wide across the panel, beating the war drum at her hip with the bone-hung staff, the little storm cloud crackling over her and wind spirits whirling at her ankles, a wild fierce grin at the viewer",
+   "idle": "a wide stance with her bare feet apart, the war drum slung at her hip, the bone-hung staff upright in one hand, the little storm cloud crackling at her shoulder, a fierce grin to the right",
+   "windup": "feet wide, the bone-hung staff drawn back at head height over the war drum at her hip, the storm cloud swelling at her shoulder",
+   "attack": "standing wide on the left, striking the war drum with the staff, a thunderclap shockwave and a jagged fork of lightning from the little storm cloud bursting to the right, ending inside the box",
+   "hurt": "knocked back onto her rear foot, the staff held upright before her, the war drum swinging at her hip, a defiant snarl, the fur arm wraps torn and a rip along the bodysuit's thigh, the storm cloud sputtering",
+   "victory": "standing with her feet wide, fists on her hips, head thrown back laughing, the staff upright in the crook of her arm and the war drum at her hip, the storm cloud rumbling at her shoulder",
+   "serious": "feet planted wide, the bone-hung staff gripped upright in both fists, the war drum at her hip, wind spirits whirling at her ankles, a deep fierce glare to the right",
+   "leisure": "standing with her feet apart, the war drum at her hip and the staff leaning upright against her leg, arguing with the little storm cloud at her face height, jabbing it with one finger",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the upturned war drum with her knees apart, the bone-hung staff leaning upright beside her, the storm cloud drizzling at her shoulder, eating one roasted ear of corn",
+    "a": "a big bite of the corn",
+    "b": "chewing, a wind spirit tugging at her braids"
    },
    "work": {
-    "trade": "athletics",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Athletics",
+    "pose": "standing with her feet planted wide, the war drum at her hip and the staff leaning upright beside her, lifting one big round boulder to her chest",
+    "a": "squatting low, both arms round the boulder",
+    "b": "the boulder hoisted to her chest, a fierce grin"
    }
-  }
+  },
+  "_kit": [
+   "drum",
+   "staff"
+  ]
  },
  "faith": {
   "_sheet": {
@@ -1528,9 +2077,9 @@
   "gender": "woman",
   "skill": "Faith",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a slender, wiry adult build: long legs, a slim waist, a small bust, lean arms, dust-brown wolf ears and a soft dust-brown wolf tail",
+  "face": "a human face with no fur, long straight light-brown hair in a single plain braid, sun-browned freckled skin, calm soft grey eyes, a serene quiet smile, a mature face",
+  "details": "a faded shrine stamp on the back of one hand",
   "clothes": "a long sleeveless oxblood pilgrim's tunic slit at both sides over loose cream trousers, a broad-brimmed pilgrim's hat hung behind her back, a scallop-shell badge, prayer beads wound round one wrist, bare feet",
   "gear": "a pilgrim's staff and a gourd of holy water from the last shrine",
   "colors": [
@@ -1547,32 +2096,39 @@
     "#8a6a42"
    ]
   ],
-  "persona": "",
+  "persona": "Barefoot pilgrim",
   "personality": "serene, patient, stubborn in her devotion; prays at every crossroads",
   "expression": "a serene, quietly confident smile",
   "height_cm": 168,
-  "faces": {},
+  "faces": {
+   "neutral": "a serene, quietly confident smile",
+   "shocked": "flustered shock: the grey eyes wide, both hands clasping her prayer beads to her chest, a small gasp"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "one hand gripping the pilgrim's staff planted upright beside her, leaning out to the side away from it, one bare foot hooked behind the shaft, her braid swinging, the gourd at her hip, a serene smile at the viewer",
+   "idle": "standing with her bare feet apart, the pilgrim's staff upright in one hand, its butt by her foot, the holy-water gourd at her hip, a serene look to the right",
+   "windup": "feet apart, the pilgrim's staff drawn back in both hands and angled down behind her, the gourd swinging at her hip",
+   "attack": "a long level sweep of the pilgrim's staff to the right at full reach, a spray of glowing holy water flung from the gourd at her hip in an arc that ends inside the box",
+   "hurt": "stumbling back onto her rear foot, the staff held upright before her, the gourd at her hip, eyes shut, lips moving in prayer, the tunic's side slit and a trouser leg torn",
+   "victory": "standing with her bare feet together, the pilgrim's staff leaning in the crook of her arm, the gourd at her hip, bowing her head with her palms pressed together at her chest",
+   "serious": "feet apart, the pilgrim's staff held upright in one hand, the other palm raised outward at chest height, prayer beads swinging from the wrist, the gourd at her hip, a calm unwavering stare",
+   "leisure": "kneeling on one knee, the staff leaning upright against her shoulder and the gourd at her hip, inking one new shrine stamp into a worn little pilgrim's booklet, delighted",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her knees drawn up, the pilgrim's staff leaning upright against her shoulder, drinking from the holy-water gourd",
+    "a": "the gourd tipped to her lips",
+    "b": "the gourd lowered, a quiet thankful sigh"
    },
    "work": {
-    "trade": "survival",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Survival",
+    "pose": "kneeling on one knee, the staff laid beside her and the gourd at her hip, stacking one small waymark cairn of stones at her knee",
+    "a": "setting a stone on top",
+    "b": "palms pressed together over the cairn, a serene smile"
    }
-  }
+  },
+  "_kit": [
+   "staff",
+   "gourd"
+  ]
  },
  "draconic": {
   "_sheet": {
@@ -1591,9 +2147,9 @@
   "gender": "woman",
   "skill": "Draconic",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy adult build: a full bust in the laced bustier, a narrow waist, wide hips, thick thighs, auburn wolf ears and a bushy auburn wolf tail",
+  "face": "a human face with no fur, short messy auburn hair shaved on one side, tanned skin, reckless ember-orange eyes, a green dragon-scale tattoo climbing her neck, a fanged grin, a mature face",
+  "details": "a pair of tiny bone dice hanging from one wolf ear",
   "clothes": "a laced black leather bustier with dragon-bone buttons, skin-tight dragon-hide green leather trousers, a short open dragon-hide jacket, buckled boots",
   "gear": "a dragon tooth on a cord that lets her breathe a gout of ember fire",
   "colors": [
@@ -1610,32 +2166,38 @@
     "#e05a2a"
    ]
   ],
-  "persona": "",
+  "persona": "Reckless gambler",
   "personality": "cocky, reckless, lucky; bluffs a dragon as easily as a tavern",
   "expression": "a reckless, fanged grin",
   "height_cm": 162,
-  "faces": {},
+  "faces": {
+   "happy": "a reckless fanged grin, a curl of smoke at her lips",
+   "shocked": "cartoonish shock: the eyes popped into big white circles, two puffs of smoke shooting from her nostrils, a wobbly squiggle mouth"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "leaning back on one hip with her feet apart, two bone dice tossed up from one hand, the glowing dragon tooth swinging at her chest, ember fire curling up from her mouth, a reckless fanged grin at the viewer",
+   "idle": "standing slouched with her feet apart, thumbs hooked in her belt, the dragon tooth glowing on its cord at her chest, a curl of smoke at her lips, a reckless grin to the right",
+   "windup": "feet set wide, leaning back with a deep breath in, cheeks puffed, the dragon tooth glowing red at her chest, embers at her lips",
+   "attack": "standing braced on the left, breathing a roaring gout of ember fire out to the right from her open mouth, the dragon tooth blazing at her chest, the flames ending inside the box",
+   "hurt": "knocked back onto her rear foot, one arm up, a cough of smoke, the short jacket's sleeve and one trouser leg torn, the dragon tooth swinging on its cord",
+   "victory": "standing with her feet apart, flicking one gold coin up off her thumb at chest height, the dragon tooth at her chest, a greedy fanged grin",
+   "serious": "feet apart, head lowered, smoke curling from her nostrils, one fist gripping the glowing dragon tooth at her chest, ember eyes fixed to the right",
+   "leisure": "standing with her feet apart, the dragon tooth at her chest, shaking two bone dice in a cupped fist beside her ear, eyes squeezed shut for luck",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with one leg tucked under and the other knee up, the dragon tooth at her chest, roasting one skewer of mushrooms over a small flame breathed from her lips",
+    "a": "a small flame breathed over the skewer",
+    "b": "biting a mushroom off, grinning"
    },
    "work": {
-    "trade": "roguery",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Roguery",
+    "pose": "crouched on her heels, the dragon tooth at her chest, test-rolling her two loaded bone dice onto the ground before her boots",
+    "a": "the dice tossed from her hand",
+    "b": "both dice showing sixes, a sly fanged grin"
    }
-  }
+  },
+  "_kit": [
+   "dragon tooth"
+  ]
  },
  "animal-companion": {
   "_sheet": {
@@ -1654,9 +2216,9 @@
   "gender": "woman",
   "skill": "Animal companion",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "an athletic adult build: toned arms and abs, a firm medium bust in the halter, a narrow waist, strong legs, red-brown wolf ears and a bushy red-brown wolf tail",
+  "face": "a human face with no fur, a short choppy copper-red pixie cut with a long fringe, freckled tan skin, bright green eyes, a toothy grin with small fangs, a mature face",
+  "details": "a hawk feather tucked behind one wolf ear",
   "clothes": "an olive leather halter top, a brown leather harness belt with pouches, a short olive loincloth skirt slit on both sides, an orange sash, a leather falconry gauntlet on one arm, wrapped brown sandals",
   "gear": "a hawk companion",
   "colors": [
@@ -1673,32 +2235,37 @@
     "#e07a1f"
    ]
   ],
-  "persona": "",
+  "persona": "Chatterbox falconer",
   "personality": "chatty, scrappy, boastful, loyal; her hawk has the last word",
   "expression": "a fierce, toothy grin",
   "height_cm": 170,
-  "faces": {},
+  "faces": {
+   "happy": "a fierce toothy grin, mid-chatter",
+   "shocked": "flustered shock: the mouth stuck open mid-sentence, the wolf ears drooping, a sweat drop, the green eyes darting aside"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "striding sideways across the panel with her gauntleted arm flung out as the hawk lands on it with its wings spread wide, the other hand cupped at her mouth mid-shout, a fierce toothy grin at the viewer",
+   "idle": "standing with her feet apart, the forearm-long hawk perched on her gauntleted left forearm held at chest height, her right hand on her hip, a toothy grin to the right",
+   "windup": "side-on with her feet apart, the gauntleted arm drawn back by her shoulder with the hawk crouched on it, wings half spread, ready to launch",
+   "attack": "standing on the left, her gauntleted arm flung out to the right, the hawk diving out to the right with its talons forward and a streak of wind behind it, ending inside the box",
+   "hurt": "knocked back onto her rear foot, the gauntleted arm up to guard, the hawk flapping close at her side, a yelp, the orange sash and the skirt's side slit torn",
+   "victory": "standing with her feet apart, the hawk on her gauntleted arm with its wings spread proudly, her free thumb jerked at it, a sheepish grin",
+   "serious": "feet apart, the hawk mantled on her gauntleted arm, her free hand shading her eyes, both of them staring hard to the right",
+   "leisure": "standing with her feet apart, the hawk perched on her gauntleted arm, feeding it one strip of raw meat from her pouch, chattering to it",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs stretched out, leaning back on one hand, the hawk perched on the toe of her sandal, both dozing",
+    "a": "her head nodding, still talking in her sleep",
+    "b": "the hawk ruffling its feathers"
    },
    "work": {
-    "trade": "artistry",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Artistry",
+    "pose": "standing with her feet apart, the hawk perched on her gauntleted arm, telling a hunting saga with her free arm swept wide like a storyteller",
+    "a": "the free hand raised beside her face, mid-tale",
+    "b": "the arm swept wide, the hawk yawning"
    }
-  }
+  },
+  "_kit": [],
+  "_companion": "hawk"
  },
  "unorthodox-spirit": {
   "_sheet": {
@@ -1717,11 +2284,11 @@
   "gender": "woman",
   "skill": "Unorthodox",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a voluptuous adult build: a very full bust under the cinched coat, a narrow belted waist, wide hips, long legs, jet-black wolf ears and a long jet-black wolf tail",
+  "face": "a human face with no fur, long straight jet-black hair with blunt bangs, pale ashen skin, dry half-lidded grey eyes behind the short veil, dark lipstick, a mature face in her thirties",
+  "details": "a tiny bone charm on a cord at her wrist",
   "clothes": "a long black undertaker's frock coat cut close and cinched with a wide belt, the grey cravat loosened at an open collar, a long black skirt with a walking slit, black lace gloves, a wide-brimmed black mourning hat with a short veil set between her wolf ears",
-  "gear": "a pouch of ancestor knucklebones she casts, ghostly wolf ancestors rising from them",
+  "gear": "a pouch of ancestor knucklebones she casts to call up small pale ghost-wolves",
   "colors": [
    [
     "undertaker black",
@@ -1736,32 +2303,40 @@
     "#efeadf"
    ]
   ],
-  "persona": "",
+  "persona": "Deadpan undertaker",
   "personality": "cool, dry, morbidly funny; unbothered by anything that has already died",
   "expression": "a dry, amused smirk",
   "height_cm": 169,
-  "faces": {},
+  "faces": {
+   "neutral": "a dry, amused smirk",
+   "happy": "a dry little laugh behind one lace-gloved hand",
+   "shocked": "cartoonish shock: a small white ghost puff floating out of her open mouth, the eyes gone blank white"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "crouching low on her heels, casting a handful of knucklebones onto the ground before her with one lace-gloved hand, three small pale ghost-wolves rising from the bones and curling round her, glancing up at the viewer with a dry smirk",
+   "idle": "standing with her feet apart, the knucklebone pouch at her belt, rattling three knucklebones loosely in one lace-gloved hand at her hip, one small pale ghost-wolf curled at her boots, a dry look to the right",
+   "windup": "feet apart, one lace-gloved hand drawn back with knucklebones in it, a pale glow seeping between her fingers",
+   "attack": "standing on the left, flinging the knucklebones out to the right, one knee-high pale ghost-wolf springing from them and lunging to the right with a trail of grey mist, ending inside the box",
+   "hurt": "knocked back onto her rear foot, one lace-gloved hand holding the mourning hat to her head, knucklebones scattering, an unbothered grunt, the frock coat's tail and the skirt's slit torn",
+   "victory": "standing with her feet together, the knucklebone pouch at her belt, one lace-gloved hand on her chest in a small mourner's bow to the right, a dry smirk",
+   "serious": "feet apart, holding one knucklebone up at eye level between two lace-gloved fingers, a small pale ghost-wolf bristling at her boots, a cold grey stare to the right",
+   "leisure": "sitting with her legs crossed at the knee, the knucklebone pouch at her belt, reading the obituaries in one folded broadsheet, a dry amused smirk",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs stretched out and crossed at the ankle, leaning back on one hand, the knucklebone pouch beside her, holding one tiny glass of dark sherry",
+    "a": "a small sip",
+    "b": "a dry sigh, the hat brim tipped down"
    },
    "work": {
-    "trade": "crafting",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Crafting",
+    "pose": "kneeling on one knee, the knucklebone pouch at her belt, chiselling a name into one small wooden grave marker standing at her knee",
+    "a": "the chisel set to the wood",
+    "b": "the chisel tapped with a small mallet, a curl of wood falling"
    }
-  }
+  },
+  "posture": "crouching",
+  "_kit": [
+   "knucklebone"
+  ]
  },
  "nature": {
   "_sheet": {
@@ -1780,9 +2355,9 @@
   "gender": "woman",
   "skill": "Nature",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a thick, soft adult build: a very full bust in the knotted halter, a soft round belly, very wide hips, thick soft thighs, strong arms, a tall frame, warm brown wolf ears and a big fluffy brown wolf tail",
+  "face": "a human face with no fur, thick wavy dark-auburn hair in a loose low bun with a sprig of rosemary tucked in, warm brown skin, gentle hazel eyes with laugh lines, a warm motherly smile, a mature face in her thirties",
+  "details": "a smudge of garden soil on one cheek",
   "clothes": "a leaf-green halter top knotted under the bust, a peach sarong slung low on her wide hips with a long slit, a teal sash, vine wraps on her forearms and calves, brown sandals",
   "gear": "a bone-handled sickle and a bundle of fresh herbs",
   "colors": [
@@ -1799,32 +2374,40 @@
     "#1a7a7a"
    ]
   ],
-  "persona": "",
+  "persona": "Den mother",
   "personality": "warm, nurturing, gentle, fiercely protective; feeds the warband from her secret gardens",
   "expression": "a warm, motherly smile",
   "height_cm": 171,
-  "faces": {},
+  "faces": {
+   "neutral": "a warm, motherly smile",
+   "serious": "the smile gone, a protective mother-wolf glare, the fangs just showing",
+   "shocked": "flustered shock: the brows shot up, one hand on her chest, the mouth open in a scandalized \"oh my\", the wolf ears perked"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "sitting with her legs folded to one side, the herb bundle in her lap and the bone-handled sickle beside her, vines and wildflowers curling up round her, one hand held out to the viewer, a warm motherly smile",
+   "idle": "standing with her feet apart, the bone-handled sickle held low in one hand, the herb bundle tucked in the crook of her other arm, a warm protective smile to the right",
+   "windup": "feet apart, the sickle drawn back beside her hip, the herb bundle at her side, vines coiling up round her calves",
+   "attack": "standing on the left, sweeping the sickle out to the right, thorned vines lashing up out of the ground to the right and ending inside the box",
+   "hurt": "knocked back onto her rear foot, the herb bundle clutched to her chest, the sickle raised to guard, wincing, the sarong's slit and the vine wraps torn",
+   "victory": "standing with her feet apart, the sickle in one hand, holding out one plump peach on her open palm to the right as an offering, a warm smile",
+   "serious": "feet planted wide, the bone-handled sickle raised before her chest, the herb bundle at her hip, fangs bared in a protective glare to the right, her tail bristling",
+   "leisure": "sitting with her legs folded to one side, the sickle tucked in her sash, knitting one long scarf on two needles, a ball of yarn in her lap, humming",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs stretched out wide, the sickle and the herbs beside her, cradling one big bowl of stew in her lap with a wooden spoon",
+    "a": "a spoonful to her mouth",
+    "b": "eyes closed, a contented hum"
    },
    "work": {
-    "trade": "nature",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Nature",
+    "pose": "kneeling on one knee, the herb bundle at her knee, cutting one tall stalk of fresh herbs at its base with the bone-handled sickle",
+    "a": "grasping the herb stalks",
+    "b": "the sickle sliced through, the herbs gathered into her arm"
    }
-  }
+  },
+  "posture": "sitting",
+  "_kit": [
+   "sickle"
+  ]
  },
  "athletics": {
   "_sheet": {
@@ -1843,9 +2426,9 @@
   "gender": "woman",
   "skill": "Athletics",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a slender, long-legged runner's adult build: long lean muscular legs, a slim waist, a small bust, toned arms, sandy-fawn wolf ears and a long sandy-fawn wolf tail",
+  "face": "a human face with no fur, a high bouncing golden-brown ponytail, sun-kissed tan skin with freckles, bright sky-blue eyes, a breathless sunny grin, a mature face",
+  "details": "a sunburnt nose",
   "clothes": "a fitted fringed doeskin hunting tunic belted at the hips and ending at mid-thigh, close doeskin leggings, soft moccasin boots, a sky-blue headband between her wolf ears, a skinning knife at her belt",
   "gear": "a hunting javelin and a waterskin",
   "colors": [
@@ -1862,32 +2445,37 @@
     "#4e3424"
    ]
   ],
-  "persona": "",
+  "persona": "Sunny runner",
   "personality": "bright, tireless, scatterbrained, cheerful; can outrun a deer, can't read a signpost",
   "expression": "a breathless, sunny grin",
   "height_cm": 165,
-  "faces": {},
+  "faces": {
+   "shocked": "flustered shock: the cheeks puffed out, both wolf ears drooping, a big sweat drop, a little lost \"?\" beside her head"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "bounding sideways across the panel in a long running leap, the hunting javelin held up in one hand, the waterskin swinging at her hip, her ponytail flying, a breathless sunny grin at the viewer",
+   "idle": "bouncing lightly on the balls of her feet, the hunting javelin held upright in one hand, its butt by her moccasin, the waterskin at her hip, a sunny grin to the right",
+   "windup": "crouched in a runner's start with one knee bent low, the javelin held angled forward in both hands, ready to sprint",
+   "attack": "a sprinting lunge to the right, her back leg stretched out, the javelin thrust out level in both hands at full reach, a speed streak behind her, the point ending inside the box",
+   "hurt": "skidding back onto her rear foot, the javelin held upright, a breathless \"oof\", the tunic's fringe and one legging torn at the knee",
+   "victory": "a little hop with both knees tucked, one fist pumped at chest height, the javelin upright in the other hand, a sunny grin",
+   "serious": "crouched low in a runner's ready stance, one hand touching the ground, the javelin angled upright in the other, sky-blue eyes fixed to the right, the grin gone",
+   "leisure": "standing with her feet apart, the javelin leaning upright against her shoulder, holding one brass compass up to her face and shaking it, puzzled, ears drooping",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs stretched out wide in a V, the javelin laid beside her, stretching forward to reach her toes, panting",
+    "a": "reaching for her toes, eyes squeezed shut",
+    "b": "sitting up, panting, a sunny grin"
    },
    "work": {
-    "trade": "athletics",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Athletics",
+    "pose": "jogging in place with high knees, the javelin upright in one hand, the waterskin bouncing at her hip",
+    "a": "one knee pumped up high, the free arm swinging",
+    "b": "the other knee up, the ponytail bouncing"
    }
-  }
+  },
+  "_kit": [
+   "javelin"
+  ]
  },
  "mining": {
   "_sheet": {
@@ -1906,9 +2494,9 @@
   "gender": "woman",
   "skill": "Mining",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a slender adult build: a slim waist, a full bust and round hips filling the coverall, long legs, soot-grey wolf ears poking out under the helmet and a dusty grey wolf tail",
+  "face": "a human face with no fur, short fluffy ash-brown hair sticking out under the helmet, fair skin smudged with soot, big earnest brown eyes, a flustered sheepish smile, a mature face",
+  "details": "a soot smudge across her nose",
   "clothes": "a hooded teal canvas miners'-guild coverall with the hood down behind her neck, cinched by a wide leather belt at her slim waist, the canvas filling out over her full bust and round hips, padded iron-grey leather knee pads, sturdy soot-grey work boots, an old dented iron helmet with a tallow candle in a little iron cup on its brim, set between her wolf ears",
   "gear": "a pickaxe",
   "colors": [
@@ -1925,32 +2513,39 @@
     "#3d3d42"
    ]
   ],
-  "persona": "",
+  "persona": "Clumsy miner",
   "personality": "clumsy, earnest, sweet, indestructible",
   "expression": "a flustered, sheepish smile",
   "height_cm": 169,
-  "faces": {},
+  "faces": {
+   "neutral": "a sheepish smile",
+   "happy": "a bright, earnest beam",
+   "shocked": "cartoonish shock: the eyes turned to big white circles, a squiggle mouth, little pebbles bouncing off her helmet, a huge sweat drop"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "tripping forward across the panel on one boot, the pickaxe flying up in one hand, the helmet candle flickering, a few pebbles tumbling round her, a flustered sheepish smile at the viewer",
+   "idle": "standing with her feet apart, the pickaxe held upright at her side by the handle, the other hand nudging the dented helmet straight, a sheepish smile to the right",
+   "windup": "feet apart, the pickaxe raised beside her head in both hands, ready to swing down",
+   "attack": "a big overhand swing of the pickaxe to the right, its head striking the ground at full reach in a burst of rocks and dust that ends inside the box",
+   "hurt": "knocked back onto her rear foot, the helmet knocked down over one eye, the pickaxe clutched to her chest, a squeak, a coverall knee and sleeve torn",
+   "victory": "standing with her feet apart, the pickaxe planted head-down beside her boot, a cheerful thumbs-up with the other hand, a dusty proud beam",
+   "serious": "feet apart, the pickaxe gripped upright in both hands before her chest, the helmet candle flaring, an earnest determined frown to the right",
+   "leisure": "standing with her feet apart, the pickaxe leaning upright beside her leg, sticking one plaster on her own scraped elbow, a sheepish smile",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs stretched out, her back leaned against the pickaxe planted upright behind her, munching one crunchy carrot",
+    "a": "a big crunch",
+    "b": "chewing, cheeks bulging"
    },
    "work": {
-    "trade": "mining",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Mining",
+    "pose": "standing with her feet apart over one rock at her feet, swinging the pickaxe down into it",
+    "a": "the pickaxe raised at head height",
+    "b": "the pickaxe struck into the rock, chips flying, her helmet slipping"
    }
-  }
+  },
+  "_kit": [
+   "pickaxe"
+  ]
  },
  "cooking": {
   "_sheet": {
@@ -1969,9 +2564,9 @@
   "gender": "woman",
   "skill": "Cooking",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a voluptuous, soft adult build: a big full bust in the laced bodice, a tiny waist, wide hips, soft round arms, honey-brown wolf ears and a fluffy honey-brown wolf tail",
+  "face": "a human face with no fur, long wavy honey-brown hair under the white kerchief with soft locks at her cheeks, rosy fair skin, warm amber eyes with a sad softness, a soft warm smile, a mature face",
+  "details": "a small old burn mark on one wrist",
   "clothes": "a snug brick-red tavern-cook dress with a laced fitted bodice hugging her big full bust and tiny waist, the long full skirt flaring over her wide hips, sleeves rolled to the elbow, a crisp white apron tied tight, a white kerchief over her hair",
   "gear": "a heavy cleaver and a long wooden ladle",
   "colors": [
@@ -1988,32 +2583,40 @@
     "#d9849a"
    ]
   ],
-  "persona": "",
+  "persona": "Sweetheart cook",
   "personality": "sweet, warm, doting, quietly sad; remembers every merc's favourite dish and cooks it for their wake",
   "expression": "a soft, warm smile",
   "height_cm": 165,
-  "faces": {},
+  "faces": {
+   "neutral": "a soft, warm smile",
+   "serious": "a sad, steady look, the lips pressed together",
+   "shocked": "flustered shock: a dropped-spoon gasp, the amber eyes wide, cheeks pink, a small wobbly smile"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "standing with her feet apart, the heavy cleaver spinning in the air above her open hand, about to be caught, the long wooden ladle in her other hand, the skirt flaring, a soft warm smile at the viewer",
+   "idle": "standing with her feet apart, the heavy cleaver held at her hip in one hand, the long wooden ladle upright in the other, a soft smile to the right",
+   "windup": "side-on with her feet apart, the heavy cleaver drawn back beside her ear, the ladle held before her like a guard",
+   "attack": "a spinning throw to the right, the heavy cleaver whirling out to the right with a silver spin trail and ending inside the box, the ladle in her other hand",
+   "hurt": "knocked back onto her rear foot, the ladle held up to block, the cleaver low, a sad wince, the apron's hem and one sleeve torn",
+   "victory": "standing with her feet together, the ladle and the cleaver crossed before her apron, a warm smile with her eyes closed, a gentle nod",
+   "serious": "feet planted apart, the heavy cleaver raised beside her face, the ladle pointed to the right like a sword, a sad steady look",
+   "leisure": "standing with her feet together, the cleaver and ladle hooked at her apron strings, writing in one little book of her comrades' favourite dishes, a wistful smile",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on one upturned bucket with her knees together, the cleaver and ladle leaning beside her, holding one cup of warm honey milk",
+    "a": "a small sip",
+    "b": "a soft, sad sigh, eyes closed"
    },
    "work": {
-    "trade": "cooking",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Cooking",
+    "pose": "standing with her feet apart over one pot at her feet, the ladle hooked on its rim, chopping one long carrot held in her hand into it with the cleaver",
+    "a": "the cleaver poised above the carrot",
+    "b": "the cleaver chopped down, carrot rounds dropping into the pot"
    }
-  }
+  },
+  "_kit": [
+   "cleaver",
+   "ladle"
+  ]
  },
  "crafting": {
   "_sheet": {
@@ -2032,9 +2635,9 @@
   "gender": "woman",
   "skill": "Crafting",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a lanky, slender adult build: very long legs, a slim waist, a small bust, wiry strong forearms, chestnut wolf ears and a scruffy chestnut wolf tail",
+  "face": "a human face with no fur, short choppy chestnut hair under the pushed-back cap, a pencil stub tucked behind one wolf ear, sun-browned skin, cocky green eyes, a lopsided grin, a mature face",
+  "details": "a few curls of sawdust caught in her hair",
   "clothes": "a buttoned russet-red guild artisan's work jacket with brass buttons and rolled sleeves over a white linen shirt, a flat russet-red cap pushed back behind her wolf ears, a heavy leather tool belt slung on her hips, tan breeches tucked into work boots",
   "gear": "a claw hammer and a long carpenter's saw",
   "colors": [
@@ -2051,32 +2654,39 @@
     "#b8913a"
    ]
   ],
-  "persona": "",
+  "persona": "Tomboy carpenter",
   "personality": "blunt, cocky, hands-on, hopeless with frills; a lanky carpenter who can raise a siege tower in a day but cannot tie her own dress ribbon",
   "expression": "a lopsided, cocky grin",
   "height_cm": 166,
-  "faces": {},
+  "faces": {
+   "shocked": "cartoonish shock: the eyes gone to tiny dots, a squiggle mouth, the flat cap jumping up off her wolf ears"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "squatting low on the balls of her feet with her knees wide, forearms on her knees, the claw hammer dangling from one hand, the long carpenter's saw planted upright beside her, a lopsided cocky grin at the viewer",
+   "idle": "standing with her feet apart, the claw hammer in her right hand at her hip, the long carpenter's saw held upright in her left hand with its tip by her boot, a cocky grin to the right",
+   "windup": "feet apart, the long saw drawn back low behind her hip, the claw hammer held at her chest in the other hand",
+   "attack": "a long sawing slash to the right, the carpenter's saw swept out at full reach, its teeth leaving a jagged arc of sawdust that ends inside the box, the hammer in her other hand",
+   "hurt": "knocked back onto her rear foot, the saw held up flat before her to block, the hammer low, a yelp, the jacket's sleeve and a breeches knee torn, the cap askew",
+   "victory": "standing with her feet apart, the saw leaning upright against her leg, brushing sawdust off one shoulder with the back of her hand, the claw hammer in the other, a cocky grin",
+   "serious": "feet planted apart, the long saw held upright in front of her, sighting down its edge with one eye shut, the claw hammer in her other hand",
+   "leisure": "standing with her feet apart, the hammer hooked on her tool belt and the saw leaning upright beside her, scowling as she tries to tie one ribbon into a bow, the ribbon tangled round her fingers",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with one knee up and an arm draped over it, the saw leaning upright beside her and the hammer on her belt, eating one thick ham sandwich",
+    "a": "a big bite",
+    "b": "chewing, a lopsided grin"
    },
    "work": {
-    "trade": "crafting",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Crafting",
+    "pose": "kneeling on one knee on one short plank, sawing off its end with the long saw, the claw hammer on her tool belt",
+    "a": "the saw pushed forward",
+    "b": "the saw pulled back, sawdust spilling"
    }
-  }
+  },
+  "posture": "crouching",
+  "_kit": [
+   "hammer",
+   "saw"
+  ]
  },
  "tailoring": {
   "_sheet": {
@@ -2095,9 +2705,9 @@
   "gender": "woman",
   "skill": "Tailoring",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy adult build: a full bust in the plunging corset, a narrow waist, wide hips, shapely legs, fluffy cream wolf ears and a fluffy cream wolf tail tied with a lavender bow",
+  "face": "a human face with no fur, long voluminous pastel-pink hair in one big glossy side curl, fair skin, long-lashed lavender eyes, glossy pink lips, a mature face",
+  "details": "a small pincushion bracelet on one wrist",
   "clothes": "a lavender corset dress of her own design with a plunging neckline over her chest and a short sheer pink tulle skirt, white lace gloves to the elbow, white heeled boots",
   "gear": "tailor's shears and a measuring tape",
   "colors": [
@@ -2114,32 +2724,39 @@
     "#faf8fb"
    ]
   ],
-  "persona": "",
+  "persona": "Vain fashionista",
   "personality": "dreamy, vain, picky, sweet; a \"no thoughts\" seamstress who only thinks in frills",
   "expression": "a vain, self-satisfied smile with her nose in the air",
   "height_cm": 161,
-  "faces": {},
+  "faces": {
+   "neutral": "a vain, self-satisfied smile, the nose in the air",
+   "shocked": "indignant shock: the nose stuck high in the air, the cheeks puffed out, the mouth open mid \"how dare\", a vein mark at her temple"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "standing with her weight on one hip, both lace-gloved hands making a frame toward the viewer at face height, one eye squinting through it, the tailor's shears at her hip, the measuring tape round her neck, a vain smile",
+   "idle": "standing with her heels together and her weight on one hip, the tailor's shears held beside her face snipping the air, the measuring tape round her neck, nose in the air to the right",
+   "windup": "side-on with her feet apart, the measuring tape whipped back in one hand, the open shears in the other",
+   "attack": "standing on the left, lashing the measuring tape out to the right like a whip, its brass tip cracking at full reach and ending inside the box, the open shears in her other hand",
+   "hurt": "knocked back onto her rear foot, the shears clutched to her chest, the tape flapping, a horrified gasp at her own clothes, the tulle skirt's hem and one lace glove torn",
+   "victory": "standing with one heel lifted in a model's pose, one hand behind her head, the shears snapped shut at her hip, the tape round her neck, nose in the air",
+   "serious": "feet apart, the measuring tape stretched taut between both hands at chest height, the shears at her hip, a picky squint to the right, sizing up",
+   "leisure": "standing with her weight on one hip, the shears at her hip and the tape round her neck, holding up one frilly pink rosette she made at eye level, gazing at it dreamily",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on one plump round sewing cushion with her legs crossed at the knee, the shears in her lap, the tape round her neck, nibbling one pink sugared almond",
+    "a": "a small nibble",
+    "b": "a happy hum, nose still in the air"
    },
    "work": {
-    "trade": "tailoring",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Tailoring",
+    "pose": "standing with her feet together, the shears at her hip, measuring her own waist with the measuring tape",
+    "a": "wrapping the tape round her waist",
+    "b": "reading the number with a pleased gasp"
    }
-  }
+  },
+  "_kit": [
+   "shears",
+   "tape"
+  ]
  },
  "survival": {
   "_sheet": {
@@ -2158,9 +2775,9 @@
   "gender": "woman",
   "skill": "Survival",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "an athletic, wiry adult build: hard toned arms and abs, a firm medium bust in the wrap top, a narrow waist, long strong legs, grizzled grey-brown wolf ears and a grey-brown wolf tail",
+  "face": "a human face with no fur, shaggy shoulder-length grey-brown hair with a few feathers knotted in, weathered olive skin, wary pale-gold eyes, a thin scar across her nose, a mature face",
+  "details": "a notch bitten out of one wolf ear",
   "clothes": "a khaki wrap top tied tight across her chest, an olive hooded cloak, khaki shorts cut high on the thighs, a bone-buckled belt with pouches and a knife sheath, wrapped calves, bare feet",
   "gear": "a hunting knife and a rolled bedroll",
   "colors": [
@@ -2177,32 +2794,41 @@
     "#e3dac4"
    ]
   ],
-  "persona": "",
+  "persona": "Paranoid tracker",
   "personality": "wary, self-reliant, terse, hard as nails; a paranoid tracker who sleeps with a knife in hand",
   "expression": "a wary, predatory stare",
   "height_cm": 170,
-  "faces": {},
+  "faces": {
+   "neutral": "a wary, watchful stare",
+   "happy": "a thin, wary half-smile",
+   "shocked": "frozen shock: the wolf ears snapped straight up, the pupils shrunk to pinpricks, the body gone rigid"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "crouched low, the hunting knife held in reverse grip along her forearm before her face, the other hand low and open, the rolled bedroll strapped on her back, eyes on the viewer over the blade, a wary predatory stare",
+   "idle": "a wary low stance with her bare feet apart, the hunting knife in reverse grip at her hip, the rolled bedroll strapped on her back, ears swivelled forward to the right",
+   "windup": "crouched low, the hunting knife drawn back at her hip, the other hand forward, the bedroll on her back, ready to spring",
+   "attack": "a darting low lunge to the right, the hunting knife slashed out at full reach in a fast silver arc that ends inside the box, the cloak flaring, the bedroll on her back",
+   "hurt": "knocked back onto her rear foot, the knife held up in reverse grip, ears flat, a snarl, the olive cloak and the wrap top's tail torn, a calf wrap unravelling, the bedroll on her back",
+   "victory": "standing with her feet apart, wiping the hunting knife on her cloak edge and sheathing it, the bedroll on her back, a wary glance to the right",
+   "serious": "crouched with her feet apart, sniffing the air to the right, the knife held low in reverse grip, the bedroll on her back, ears pricked, eyes narrowed",
+   "leisure": "standing with her feet apart, the knife at her hip and the bedroll on her back, studying one tuft of animal fur pinched between her fingers, sniffing it",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "lying curled on her side with her head on the rolled bedroll, knees drawn in, the hunting knife clutched to her chest, asleep",
+    "a": "asleep, one ear swivelling",
+    "b": "eyes snapping open, the knife hand tensing"
    },
    "work": {
-    "trade": "survival",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Survival",
+    "pose": "crouched on her heels, the bedroll on her back, studying one paw print in the dirt at her feet, measuring it with the hunting knife's blade",
+    "a": "laying the knife blade beside the print",
+    "b": "head up, ears pricked to the right, sniffing"
    }
-  }
+  },
+  "posture": "crouching",
+  "_kit": [
+   "knife",
+   "bedroll"
+  ]
  },
  "artistry": {
   "_sheet": {
@@ -2221,9 +2847,9 @@
   "gender": "woman",
   "skill": "Artistry",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy adult build: a full bust under the clinging knit, a narrow waist, wide hips, thick thighs, long legs, strawberry-blonde wolf ears and a fluffy strawberry-blonde wolf tail",
+  "face": "a human face with no fur, long thick strawberry-blonde hair in two side braids with sea-blue beads, fair skin with rosy cheeks, fiery sea-blue eyes, a proud set mouth, a mature face",
+  "details": "a sea-blue knotwork tattoo on one shoulder",
   "clothes": "a skin-tight ruby-red knit gown with sea-blue knotwork bands at the collar and hips, slit to the thigh, a short sea-blue-trimmed fur cape, tall black boots",
   "gear": "a gold lyre",
   "colors": [
@@ -2240,32 +2866,39 @@
     "#2a7fd4"
    ]
   ],
-  "persona": "",
+  "persona": "Tsundere skald",
   "personality": "proud, fiery, flustered when caught; sings of battles like she was in love with them",
   "expression": "a flustered glare, cheeks pink",
   "height_cm": 164,
-  "faces": {},
+  "faces": {
+   "neutral": "a proud, sulky look, cheeks faintly pink",
+   "happy": "a proud grin she tries to hide, looking away, cheeks pink",
+   "shocked": "flustered shock: the face bright red, little steam puffs from her wolf ears, a wobbly line mouth, the eyes squeezed into arcs"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "stepping forward with one boot, the gold lyre held up at her shoulder, strumming mid-verse, the fur cape swinging, glaring at the viewer with a flustered blush as if caught singing",
+   "idle": "standing with her feet apart, the gold lyre held at her hip in one arm, the other hand on her hip, a proud look to the right, cheeks faintly pink",
+   "windup": "feet apart, the gold lyre raised before her chest, her fingers drawn back across the strings",
+   "attack": "standing on the left, sweeping her hand across the gold lyre's strings, a wave of golden sound rings and music notes blasting out to the right and ending inside the box",
+   "hurt": "knocked back onto her rear foot, the lyre hugged to her chest, a furious squeak, the fur cape's edge and one knit sleeve torn",
+   "victory": "standing with her feet apart, the lyre at her hip, pointing to the right while looking away, cheeks bright pink, a huffy glare",
+   "serious": "feet planted apart, the gold lyre held upright before her like a shield, one hand poised on the strings, a fiery glare to the right",
+   "leisure": "standing with her feet apart, the gold lyre at her hip, raising one drinking horn of mead to her lips, a flushed proud grin",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs folded to one side, the gold lyre in her lap, dozing with her cheek resting against its frame",
+    "a": "asleep, a soft smile",
+    "b": "mumbling a verse in her sleep, cheeks pink"
    },
    "work": {
-    "trade": "artistry",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Artistry",
+    "pose": "standing with her feet apart, playing the gold lyre held at her chest and singing a saga verse",
+    "a": "fingers plucking the strings, eyes closed",
+    "b": "mouth open in song, head tipped back"
    }
-  }
+  },
+  "_kit": [
+   "lyre"
+  ]
  },
  "negotiation": {
   "_sheet": {
@@ -2284,9 +2917,9 @@
   "gender": "woman",
   "skill": "Negotiation",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a voluptuous adult build: a big full bust in the low-cut blouse, a narrow tied waist, wide hips, thick thighs, golden-brown wolf ears through the headscarf and a bushy golden-brown wolf tail",
+  "face": "a human face with no fur, curly dark-brown hair spilling from under the amethyst headscarf, warm brown skin, sparkling dark eyes, a big breathless grin mid-sentence, a mature face",
+  "details": "small gold hoops in both wolf ears",
   "clothes": "a low-cut cream market blouse tied at the waist, a bright amethyst patterned skirt slit at the side, gold coin bracelets, an amethyst headscarf knotted between her ears, sandals",
   "gear": "a brass coin scale and a sack of bargains",
   "colors": [
@@ -2303,32 +2936,39 @@
     "#c9a23a"
    ]
   ],
-  "persona": "",
+  "persona": "Chatterbox haggler",
   "personality": "bubbly, relentless, cheerful; never takes the first price, or the second",
   "expression": "a big, breathless grin mid-sentence",
   "height_cm": 160,
-  "faces": {},
+  "faces": {
+   "neutral": "a bright smile, the mouth open mid-word",
+   "shocked": "cartoonish shock: the mouth frozen open mid-sentence, the eyes gone to dots, a small \"...\" bubble beside her head"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "feet apart and hip cocked, the brass coin scale held up beside her face with a coin in each pan, the sack of bargains slumped against her leg, a big breathless grin at the viewer mid-sentence",
+   "idle": "standing with her feet apart, the brass coin scale dangling from one hand, the sack of bargains on her hip in the other arm, a chatty grin to the right",
+   "windup": "side-on with her feet apart, the sack of bargains swung back behind her hip by its neck, the coin scale in her other hand",
+   "attack": "a big swing to the right, the heavy sack of bargains whirled out at full reach by its neck, a thump of impact lines ending inside the box, the coin scale in her other hand",
+   "hurt": "knocked back onto her rear foot, the sack hugged to her chest, the scale swinging, a yelp, the skirt's slit hem and the blouse sleeve torn, coins spilling",
+   "victory": "standing with her feet apart, hugging the bulging sack of bargains, a triumphant laugh, the brass coin scale swinging from her wrist",
+   "serious": "feet apart, the brass coin scale held out toward the right with one coin dropped in its pan, the sack at her hip, eyes narrowed, the grin gone shrewd",
+   "leisure": "standing with her feet apart, the sack of bargains at her feet and the scale at her hip, sniffing one ripe melon from her bargains, delighted",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the bulging sack of bargains with her legs crossed at the knee, the coin scale in her lap, fanning herself with one hand, out of breath from talking",
+    "a": "fanning fast, cheeks puffed",
+    "b": "fanning slowly, eyes closed"
    },
    "work": {
-    "trade": "negotiation",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Negotiation",
+    "pose": "standing with her feet apart, the sack at her feet, counting coins one by one onto the brass coin scale's pan, talking nonstop",
+    "a": "dropping a coin onto the pan",
+    "b": "the pans balanced, a triumphant grin"
    }
-  }
+  },
+  "_kit": [
+   "scale",
+   "sack"
+  ]
  },
  "leadership": {
   "_sheet": {
@@ -2347,9 +2987,9 @@
   "gender": "woman",
   "skill": "Leadership",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a slender adult build: long legs, a slim waist, a modest bust under the fitted coat, straight shoulders, light-brown wolf ears and a slim light-brown wolf tail",
+  "face": "a human face with no fur, neat chin-length straight light-brown hair, fair skin, earnest blue-grey eyes, a determined slightly nervous frown, a mature face",
+  "details": "a small mud spatter on one cheek",
   "clothes": "a fitted burgundy infantry captain's coat with pewter buttons and the cuffs turned back, a silver captain's gorget, a dove-grey sash at the waist, tight dove-grey breeches, mud-spattered black gaiters",
   "gear": "a company banner on a long pole with a gold wolf, a slim officer's sabre, a leather case stuffed with rolled battle maps",
   "colors": [
@@ -2366,32 +3006,40 @@
     "#c4c6ca"
    ]
   ],
-  "persona": "",
+  "persona": "Earnest new captain",
   "personality": "earnest, dutiful, anxious, brave; humble about the rank",
   "expression": "a determined, slightly nervous frown",
   "height_cm": 168,
-  "faces": {},
+  "faces": {
+   "neutral": "a determined, slightly nervous frown",
+   "happy": "a relieved, earnest smile, the wolf ears relaxed",
+   "shocked": "flustered panic: the blue-grey eyes wide, the mouth open in a squeak, the wolf ears drooping flat, sweat drops flying"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "planted tall beside the company banner with her feet apart, its gold wolf streaming across the top of the panel, the slim sabre drawn and pointed forward-low, a determined, slightly nervous frown at the viewer",
+   "idle": "standing with her feet apart, the banner pole upright in her left hand with its butt by her boot, her right hand on the sabre hilt at her hip, a determined frown to the right",
+   "windup": "feet apart, the banner held upright in one hand, drawing the slim sabre from her hip with the other, ready to charge",
+   "attack": "a charging lunge to the right, the slim sabre thrust out at full reach, the banner pole held upright behind her in the other hand, a gleam trail ending inside the box",
+   "hurt": "knocked back onto her rear foot, the banner pole clutched upright, the sabre low, a startled gasp, a turned-back cuff and a breeches knee torn, the map case flap ripped",
+   "victory": "standing with her feet apart, the banner planted upright beside her, hugging the map case to her chest with a relieved sigh, the sabre at her hip",
+   "serious": "feet apart, the banner pole planted upright in one hand, the sabre angled down to the right in the other, a firm face holding back her nerves",
+   "leisure": "standing with her feet together, the banner leaning upright against her shoulder and the sabre at her hip, rehearsing a speech from one small note card, lips moving, ears twitching",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs stretched out and crossed at the ankle, the banner leaning upright beside her, the sabre at her hip, eating from one tin bowl of plain porridge",
+    "a": "a spoonful to her mouth",
+    "b": "a content smile, ears relaxed"
    },
    "work": {
-    "trade": "leadership",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Leadership",
+    "pose": "standing with her feet apart, the banner leaning upright beside her, one battle map unrolled in one hand, tapping it with the tip of the slim sabre",
+    "a": "frowning at the unrolled map",
+    "b": "tapping a spot with the sabre tip, a determined nod"
    }
-  }
+  },
+  "_kit": [
+   "banner",
+   "sabre"
+  ]
  },
  "intimidation": {
   "_sheet": {
@@ -2410,9 +3058,9 @@
   "gender": "woman",
   "skill": "Intimidation",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy, powerful adult build: a full bust under the laced jerkin, a narrow waist, wide hips, thick strong thighs, strong arms, steel-grey wolf ears and a thick steel-grey wolf tail",
+  "face": "a human face with no fur, long straight black hair in a severe high ponytail, cool pale skin, cold stone-grey eyes, a straight unsmiling mouth, a thin scar through one eyebrow, a mature face",
+  "details": "a small iron stud in each wolf ear",
   "clothes": "a tight black leather jerkin laced up the front and fitted close over her full bust and narrow waist, painted-on black leather trousers hugging her wide hips and thighs, a studded oxblood collar, iron chains wound around her waist, iron-studded knuckle wraps on both fists, heavy iron-toed boots",
   "gear": "iron-studded knuckle wraps and a long iron chain",
   "colors": [
@@ -2429,32 +3077,40 @@
     "#6e1420"
    ]
   ],
-  "persona": "",
+  "persona": "Silent bodyguard",
   "personality": "silent, stern, steady; lets her stare do the talking",
   "expression": "a cold, stone-faced stare",
   "height_cm": 165,
-  "faces": {},
+  "faces": {
+   "neutral": "a cold, stone-faced stare",
+   "happy": "the barest flicker of a smile at one corner of the mouth",
+   "serious": "a stone-faced glare, the grey eyes gone dark",
+   "shocked": "frozen shock: the stone face cracked by one twitching eye, the pupils shrunk small, a single bead of sweat"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "standing square with her feet planted apart, arms folded under her bust, the long iron chain wrapped round one forearm and swinging down to her boots, a cold stone-faced stare at the viewer",
+   "idle": "standing with her feet planted apart, one iron-studded fist wrapped in the long iron chain at her hip, the slack swinging by her knee, a cold stare to the right",
+   "windup": "feet set wide, whirling the iron chain in a tight loop at her side with one wrapped fist",
+   "attack": "standing on the left, lashing the long iron chain out to the right at full reach, its end snapping with impact lines and ending inside the box",
+   "hurt": "knocked back onto her rear foot, one wrapped fist raised to guard, the chain swinging, no sound, the jerkin's lacing and one trouser leg torn",
+   "victory": "standing perfectly still with her feet apart, the iron chain wound round her fist, one single slow nod to the right, stone-faced",
+   "serious": "feet planted apart, pulling the iron chain taut between both fists at chest height with a clank, a cold stare to the right",
+   "leisure": "standing with her feet apart, the iron chain hanging from her fist, popping one sugar candy into her mouth, still stone-faced",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "kneeling in seiza on her heels, the iron chain coiled before her knees, hands on her thighs, eyes closed in stillness",
+    "a": "a slow breath in",
+    "b": "a slow breath out, shoulders dropping"
    },
    "work": {
-    "trade": "intimidation",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Intimidation",
+    "pose": "standing with her feet planted apart, slowly winding the iron chain round her fist link by link, staring to the right",
+    "a": "the chain wound halfway",
+    "b": "the fist clenched in the wound chain, a cold stare"
    }
-  }
+  },
+  "_kit": [
+   "chain"
+  ]
  },
  "lore": {
   "_sheet": {
@@ -2473,9 +3129,9 @@
   "gender": "woman",
   "skill": "Lore",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a slender adult build: long legs, a slim waist, a modest bust under the fitted doublet-dress, elegant hands, sleek plum-black wolf ears and a sleek plum-black wolf tail",
+  "face": "a human face with no fur, long straight dark hair with plum highlights pinned in a neat chignon, ivory skin, cool green eyes behind thin gold half-moon glasses perched low on her nose, a composed mouth, a mature face",
+  "details": "a tiny gold key earring in one wolf ear",
   "clothes": "a parchment-cream blouse open at the collar under a fitted plum velvet doublet-dress with a long side slit, bottle-green stockings, heeled ankle boots, the archive keys on a chatelaine at her hip",
   "gear": "a ring of iron archive keys and a sealed letter",
   "colors": [
@@ -2492,32 +3148,40 @@
     "#0d4a32"
    ]
   ],
-  "persona": "",
+  "persona": "Secret-keeper librarian",
   "personality": "cool, bookish, composed, unreadable; knows every comrade's secret from the archives and never says which",
   "expression": "a cool, composed look over the top of her glasses",
   "height_cm": 168,
-  "faces": {},
+  "faces": {
+   "neutral": "a cool, composed look over the top of her glasses",
+   "happy": "a knowing closed-lip smile, the glasses glinting",
+   "shocked": "cartoonish shock: the glasses jumping off her nose, the eyes huge, the mouth a round O"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "feet crossed, the sealed letter pressed to her lips in a hush, the ring of iron archive keys hanging from her other hand, looking at the viewer over the top of her glasses with a composed smile",
+   "idle": "standing with her feet together, the ring of iron archive keys hanging from one hand at her hip, the sealed letter held between two fingers of the other at her chest, a cool look to the right",
+   "windup": "side-on with her feet apart, the ring of iron keys swung back at her hip, the sealed letter held up glowing at her shoulder",
+   "attack": "standing on the left, flinging the sealed letter out to the right, it bursting open into a whirl of sharp paper pages streaking to the right and ending inside the box, the keys jangling in her other hand",
+   "hurt": "knocked back onto her rear foot, the letter clutched to her chest, the keys jangling, the glasses askew, the doublet-dress's slit and one stocking torn",
+   "victory": "standing with her feet together, pushing her glasses up her nose with one finger, the sealed letter and the keys in her other hand, a knowing smile",
+   "serious": "feet apart, the sealed letter held up beside her face with a thumb on the wax seal as if to break it, the keys at her hip, a cold look over her glasses to the right",
+   "leisure": "sitting with her legs crossed at the knee, the keys at her hip and the letter in her belt, reading one small locked diary picked open, one eyebrow raised in amusement",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting cross-legged on the ground, the keys and the sealed letter beside her, holding one cup of jasmine tea",
+    "a": "a small sip, the glasses fogging",
+    "b": "the glasses fogged white, a calm sigh"
    },
    "work": {
-    "trade": "lore",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Lore",
+    "pose": "standing with her feet apart, the keys and the sealed letter at her hip, pressing a brass seal into a dab of red wax on one folded document",
+    "a": "the seal pressed down",
+    "b": "the seal lifted, a neat stamped mark"
    }
-  }
+  },
+  "_kit": [
+   "key",
+   "letter"
+  ]
  },
  "smithing": {
   "_sheet": {
@@ -2536,9 +3200,9 @@
   "gender": "woman",
   "skill": "Smithing",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy, brawny adult build: a full bust under the laced jerkin, a thick strong waist, wide hips, powerful arms and shoulders, heavy thighs, soot-black wolf ears singed at the tips and a thick soot-black wolf tail",
+  "face": "a human face with no fur, short spiky soot-black hair, ruddy tan skin with a soot streak across one cheek, narrow copper-brown eyes under heavy brows, a gruff scowl, a mature face",
+  "details": "small burn scars on her forearms",
   "clothes": "a soot-stained sleeveless charcoal leather jerkin laced over an indigo linen shirt open at the collar, leather bracers to the elbow, sturdy charcoal work breeches, heavy boots",
   "gear": "a heavy cross-peen sledge and a freshly forged sword",
   "colors": [
@@ -2555,32 +3219,40 @@
     "#b8733a"
    ]
   ],
-  "persona": "",
+  "persona": "Gruff forge mistress",
   "personality": "gruff, grunting, stubborn, exacting; tests every blade on her own forearm guard",
   "expression": "a gruff scowl",
   "height_cm": 164,
-  "faces": {},
+  "faces": {
+   "neutral": "a gruff scowl",
+   "happy": "a short, satisfied grunt of a smile",
+   "shocked": "indignant shock: a \"Hah?!\" with the brows shot up and together, the mouth open mid-shout, a cross-shaped vein mark on her forehead"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "feet planted wide, dragging the edge of the freshly forged sword across the leather bracer on her raised forearm, sparks flying, the cross-peen sledge leaning against her leg, a gruff scowl at the viewer",
+   "idle": "a wide planted stance, the cross-peen sledge held head-down at her side in one hand, the freshly forged sword upright in the other, a gruff scowl to the right",
+   "windup": "feet set apart, the freshly forged sword drawn back at her hip, the sledge held low in her other hand",
+   "attack": "a long lunge to the right, the freshly forged sword thrust out at full reach, a glowing orange heat trail ending inside the box, the sledge held back in her other hand",
+   "hurt": "staggered back onto her rear foot, the sledge raised upright before her to block, the sword low, teeth gritted, the jerkin's lacing and the shirt's sleeve torn",
+   "victory": "standing with her feet apart, the sledge leaning against her leg, giving the freshly forged sword one approving knock on its flat with a knuckle, a grudging grunt",
+   "serious": "feet planted wide, the cross-peen sledge gripped upright in both fists before her chest, the sword stuck point-down in the ground beside her, a hard glare to the right",
+   "leisure": "standing with her feet apart, the sledge and the sword leaning upright against her legs, admiring one tiny wrought-iron rose she forged, held at eye level, a grudging soft look",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs stretched out, leaning back on one hand, the sledge and the sword laid beside her, eating one wedge of hard cheese",
+    "a": "a hard bite",
+    "b": "chewing, a gruff grunt"
    },
    "work": {
-    "trade": "smithing",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Smithing",
+    "pose": "standing with her feet apart over one bucket of water at her feet, the sledge and the finished sword leaning beside it, plunging one red-hot blade held in tongs into the water",
+    "a": "the glowing blade held over the bucket",
+    "b": "the blade plunged in, a burst of steam"
    }
-  }
+  },
+  "_kit": [
+   "sledge",
+   "sword"
+  ]
  },
  "roguery": {
   "_sheet": {
@@ -2599,9 +3271,9 @@
   "gender": "woman",
   "skill": "Roguery",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a voluptuous adult build: a big full bust under the deep laced neckline, a narrow waist, wide hips, thick thighs in the thigh-high boots, smoky silver wolf ears and a sleek silver wolf tail",
+  "face": "a human face with no fur, long glossy silver hair swept over one shoulder in loose waves, golden-tan skin, sultry violet-grey eyes with long lashes, rose-pink lips, a mature face",
+  "details": "a small beauty mark at the corner of her mouth",
   "clothes": "a fitted charcoal leather top with a deep laced neckline over her chest, a rose-pink sash, charcoal leather shorts with silver buckles, a short hooded cape, thigh-high charcoal boots with dagger straps",
   "gear": "lockpicks and a stiletto",
   "colors": [
@@ -2618,32 +3290,39 @@
     "#c3c8cf"
    ]
   ],
-  "persona": "",
+  "persona": "Honey-trap thief",
   "personality": "slippery, flirtatious, playful, light-fingered; every wink is a distraction",
   "expression": "a slow, teasing wink",
   "height_cm": 168,
-  "faces": {},
+  "faces": {
+   "neutral": "a slow, teasing half-smile",
+   "happy": "a slow teasing wink, the lips pursed",
+   "shocked": "flustered shock: a forced innocent smile, the eyes darting aside, a big sweat drop, the wolf ears flat"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "stepping lightly sideways on her toes, one hand twirling a stolen ring of keys on one finger beside her face, the stiletto held low behind her hip in the other hand, a slow teasing wink at the viewer",
+   "idle": "standing with her weight on one hip, the stiletto held low in reverse grip at her thigh, the other hand toying with the lockpicks at her belt, a teasing half-smile to the right",
+   "windup": "crouched low on her toes, the stiletto drawn back beside her hip, the other hand forward, a wink",
+   "attack": "a twirling lunge to the right, the stiletto thrust out at full reach, a thin silver flash ending inside the box, the hooded cape swirling",
+   "hurt": "knocked back onto her rear foot, one arm up, the stiletto low, a startled gasp, the hooded cape and a boot's dagger strap torn, lockpicks scattering",
+   "victory": "standing with her feet crossed, one stolen coin purse dangling from one finger, the stiletto in her other hand, a slow wink",
+   "serious": "crouched low with her feet apart, the stiletto held up in reverse grip before her face, violet-grey eyes narrowed to the right, the smile gone",
+   "leisure": "standing with her weight on one hip, the stiletto in her boot strap, holding one stolen pearl necklace up against her throat, admiring it, a pleased smile",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs folded to one side, the stiletto in her boot strap, eating one stolen custard tart",
+    "a": "a small bite",
+    "b": "a pleased hum, eyes half-lidded"
    },
    "work": {
-    "trade": "roguery",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Roguery",
+    "pose": "kneeling on one knee, the stiletto in her boot strap, picking one small iron padlock held in her hand with two lockpicks, ears perked",
+    "a": "the picks twisting in the keyhole, an ear tilted close",
+    "b": "the shackle popping open, a slow wink"
    }
-  }
+  },
+  "_kit": [
+   "stiletto"
+  ]
  },
  "animal-handling": {
   "_sheet": {
@@ -2662,9 +3341,9 @@
   "gender": "woman",
   "skill": "Animal Handling",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a slender, long-legged adult build: a full bust and slim waist under the laced tabard, narrow hips, long legs in the riding breeches, soft fawn wolf ears and a soft fawn wolf tail",
+  "face": "a human face with no fur, long fine straw-blonde hair in a low loose braid, fair freckled skin, gentle downcast hazel eyes, a soft half-smile, a mature face",
+  "details": "a small horseshoe charm on a cord at her wrist",
   "clothes": "a lord's stable livery: a snug hunter-green tabard with silver trim laced tight at the sides over a long-sleeved cream shirt, fitted to her full bust and slim waist, fitted tan riding breeches hugging her hips and long legs, tall brown riding boots",
   "gear": "a coiled lead rope and a curry brush",
   "colors": [
@@ -2681,32 +3360,40 @@
     "#c49a6c"
    ]
   ],
-  "persona": "",
+  "persona": "Quiet horse whisperer",
   "personality": "quiet, gentle, stubbornly soft-hearted; spends her pay on lame horses",
   "expression": "a soft half-smile, eyes downcast",
   "height_cm": 166,
-  "faces": {},
+  "faces": {
+   "neutral": "a soft half-smile, the eyes downcast",
+   "happy": "a shy warm smile, the eyes lifting",
+   "shocked": "flustered shock: the lower half of her face hidden behind the curry brush, the hazel eyes wide, cheeks pink"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "swinging the lead rope out in a wide lasso loop around her with her feet apart, the curry brush in her other hand, her braid swinging, glancing shyly at the viewer with a soft half-smile",
+   "idle": "standing with her feet together, the coiled lead rope hanging from one hand at her hip, the curry brush in the other, a quiet look to the right, eyes lowered",
+   "windup": "side-on with her feet apart, the lead rope whirled in a loop at her side, the curry brush tucked in her belt",
+   "attack": "standing on the left, flinging the lead rope out to the right, its loop snapping tight at full reach like a lasso and ending inside the box, the curry brush in her belt",
+   "hurt": "knocked back onto her rear foot, the curry brush clutched to her chest, the rope trailing, eyes shut, the tabard's side lacing and a breeches knee torn",
+   "victory": "standing with her feet together, the coiled rope at her hip and the curry brush in her belt, two fingers at her lips in a soft whistle to call her horse, a small smile",
+   "serious": "feet apart, the lead rope coiled tight in one fist at her hip, the curry brush in her belt, ears flat back, a quiet firm stare to the right",
+   "leisure": "standing with her feet apart, the rope coiled at her hip and the curry brush in her belt, counting a few coins on her palm for one more lame horse, a worried little frown",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her knees drawn up, the coiled rope and the curry brush beside her, nibbling one sugar cube she meant for the horses",
+    "a": "a guilty little nibble",
+    "b": "a quiet smile, eyes downcast"
    },
    "work": {
-    "trade": "animal-handling",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Animal handling",
+    "pose": "standing with her feet apart, the curry brush in her belt, knotting the lead rope into a rope halter in her hands",
+    "a": "looping the rope through the knot",
+    "b": "pulling the knot tight, a soft smile"
    }
-  }
+  },
+  "_kit": [
+   "rope",
+   "brush"
+  ]
  },
  "doctor": {
   "_sheet": {
@@ -2725,9 +3412,9 @@
   "gender": "woman",
   "skill": "Doctor",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a curvy adult build: a full bust under the high-cut bodysuit, a narrow waist, wide hips, long legs in thigh-high boots, slate-grey wolf ears beside the pushed-up mask and a sleek slate-grey wolf tail",
+  "face": "a human face with no fur, sleek slate-grey hair in a sharp bob, pale skin, calm cold green eyes, a small mole under one eye, a mature face",
+  "details": "a dead lover's silver pocket watch on a chain at her belt",
   "clothes": "a fitted black waxed-leather coat open over a high-cut bone-white bodysuit, a brass-buckled belt of remedies, the beaked mask pushed up on her head between her wolf ears, black thigh-high boots",
   "gear": "a brass-capped cane and a satchel of herbs",
   "colors": [
@@ -2744,32 +3431,39 @@
     "#6a8a4a"
    ]
   ],
-  "persona": "",
+  "persona": "Cold plague doctor",
   "personality": "calm, cold, precise, quietly caring; times every patient's pulse on a dead lover's pocket watch and has never once been late",
   "expression": "a calm, cold, clinical look",
   "height_cm": 164,
-  "faces": {},
+  "faces": {
+   "neutral": "a calm, cold, clinical look",
+   "happy": "a faint thin smile, the green eyes softened",
+   "shocked": "frozen shock: the green eyes wide and fixed, the mouth a tight thin line, a single sweat drop, one wolf ear twitching"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "stepping sideways in a long stride, the brass-capped cane swung forward in one hand, the waxed coat tails flaring, holding up the silver pocket watch on its chain in the other hand, a calm cold look at the viewer",
+   "idle": "standing with her feet apart, the brass-capped cane planted beside her boot in one hand, the herb satchel at her hip, the other hand on the pocket watch, a cold clinical look to the right",
+   "windup": "side-on with her feet apart, the cane drawn back at her hip like a rapier, the satchel at her side",
+   "attack": "a precise lunging thrust to the right, the brass-capped cane jabbed out at full reach, a puff of green herbal powder bursting from its tip and ending inside the box",
+   "hurt": "knocked back onto her rear foot, the cane held up to block, a cold wince, the waxed coat's hem and one boot top torn, the satchel strap snapped",
+   "victory": "standing with her feet apart, twirling the brass-capped cane once at her side, the satchel at her hip, a cool satisfied look",
+   "serious": "feet apart, both hands stacked on the brass cap of the cane planted upright before her, the satchel at her hip, a cold clinical stare to the right",
+   "leisure": "standing with her weight on one hip, the cane hooked over her forearm, gazing at the open silver pocket watch held in her palm, a rare sad softness",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting on the herb satchel with her knees together, the cane laid across her lap, holding one cup of black coffee",
+    "a": "a small sip",
+    "b": "the cup lowered, a cold calm sigh"
    },
    "work": {
-    "trade": "doctor",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Doctor",
+    "pose": "standing with her feet apart, the cane hooked on her forearm, timing the ticks of the open silver pocket watch held in one palm, two fingers of her other hand counting",
+    "a": "watching the second hand, lips moving",
+    "b": "snapping the watch shut, a cold nod"
    }
-  }
+  },
+  "_kit": [
+   "cane"
+  ]
  },
  "alchemy": {
   "_sheet": {
@@ -2788,9 +3482,9 @@
   "gender": "woman",
   "skill": "Alchemy",
   "furry": false,
-  "body": "",
-  "face": "",
-  "details": "",
+  "body": "a voluptuous adult build: a big full bust in the teal bodice, a narrow waist, wide hips, thick shapely thighs through the slit, dusky blue-grey wolf ears and a sleek blue-grey wolf tail",
+  "face": "a human face with no fur, long sleek black hair with teal sheen in a low side ponytail, warm olive skin, sly half-lidded copper eyes, dark teal lipstick, a sly teasing grin, a mature face",
+  "details": "a small teal-ink rose tattoo on one wrist",
   "clothes": "a sheer smoke-grey silk wrap dress crossed low over a teal satin bodice and slit to the hip, long teal gloves, a chatelaine of tiny copper scent bottles at her hip, black heeled sandals",
   "gear": "a chatelaine of tiny copper scent bottles, one of them always poison",
   "colors": [
@@ -2807,31 +3501,37 @@
     "#161517"
    ]
   ],
-  "persona": "",
+  "persona": "Poison perfumer",
   "personality": "sly, flirtatious, dangerous; every embrace a gamble",
   "expression": "a sly, teasing grin",
   "height_cm": 166,
-  "faces": {},
+  "faces": {
+   "neutral": "a sly, half-lidded smile",
+   "shocked": "cartoonish shock: her face turned green, the eyes squeezed into X shapes, a puff of purple scent round her nose, a wobbly mouth"
+  },
   "poses": {
-   "splash": "",
-   "idle": "",
-   "windup": "",
-   "attack": "",
-   "hurt": "",
-   "victory": "",
-   "serious": "",
-   "leisure": "",
+   "splash": "one heel lifted and her hip cocked, one tiny copper scent bottle uncorked at her lips, glittering teal mist curling round her, the other hand on the chatelaine of bottles at her hip, a sly grin at the viewer",
+   "idle": "standing with her weight on one hip, one tiny copper scent bottle held up between two fingers at shoulder height, the chatelaine of bottles at her hip, a sly grin to the right",
+   "windup": "side-on with her feet apart, one tiny copper bottle drawn back beside her ear, ready to throw",
+   "attack": "standing on the left, flinging one tiny copper scent bottle to the right, it bursting into a spreading cloud of poisonous purple-teal mist that ends inside the box",
+   "hurt": "knocked back onto her rear foot, one arm across her face, the bottles on the chatelaine clinking, a gasp, the wrap dress's slit and one teal glove torn",
+   "victory": "standing with her feet crossed, dabbing a drop of scent from one tiny copper bottle on her wrist and sniffing it, a sly half-lidded smile",
+   "serious": "feet apart, one tiny copper bottle held up before her face between two fingers with a thumb on the cork, the chatelaine at her hip, a cold sly stare to the right",
+   "leisure": "standing with her weight on one hip, the chatelaine of bottles at her hip, smelling one white lily held under her nose, eyes closed",
    "rest": {
-    "pose": "",
-    "a": "",
-    "b": ""
+    "pose": "sitting with her legs folded to one side, the chatelaine of bottles at her hip, holding one tiny glass of green liqueur",
+    "a": "a small sip",
+    "b": "a sly sigh, eyes half-lidded"
    },
    "work": {
-    "trade": "alchemy",
-    "pose": "",
-    "a": "",
-    "b": ""
+    "trade": "Alchemy",
+    "pose": "standing with her feet apart, the chatelaine at her hip, dripping one drop from a tiny copper bottle into one small glass vial",
+    "a": "the copper bottle tipped over the vial",
+    "b": "the vial puffing a little purple cloud, a sly smile"
    }
-  }
+  },
+  "_kit": [
+   "bottle"
+  ]
  }
 }
