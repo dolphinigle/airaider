@@ -67,6 +67,14 @@ for (const t of tables) {
     if (sp.race !== 'human' && sp.race !== 'elf' && sp.race !== 'orc' && /beast/.test(sp.skill?.toLowerCase() || '')) err(id, 'beast form on a natural-weapons race');
   }
 }
+// per-table posture spread (E-0213: the first six tables had 37% cross-legged rests): cross-legged at most 1 in 6 rests and 1 in 8 leisure
+for (const t of tables) {
+  const rows = Object.entries(all).filter(([id]) => id.startsWith(t + '/')).map(([, sp]) => sp.poses || {});
+  const cl = s => /cross-legged/i.test(s || '');
+  const r = rows.filter(p => cl(p.rest?.pose)).length, l = rows.filter(p => cl(p.leisure)).length;
+  if (r > Math.ceil(rows.length / 6)) warn(t, `${r} cross-legged rests (at most ${Math.ceil(rows.length / 6)})`);
+  if (l > Math.ceil(rows.length / 8)) warn(t, `${l} cross-legged leisure poses (at most ${Math.ceil(rows.length / 8)})`);
+}
 // cross-row checks: the same line twice; splashes that open alike within a table
 const seen = new Map(), opens = new Map();
 for (const [id, sp] of Object.entries(all)) {
