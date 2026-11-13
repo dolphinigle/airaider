@@ -44,7 +44,7 @@ const IMPACT_MS = 150; // every action lands this long after it starts: the lung
 const LUNGE_MS = 320, COUNTER_MS = 220, WAVE_MS = 520, POP_MS = 900;
 const CARD_MS = 3000;  // the result card holds this long at 1×
 const mercX = (i: number): number => 30 - i * 11;           // the front (first living) stands nearest the foes
-const foeX = (j: number, n: number): number => (n <= 1 ? 72 : 58 + (j * 34) / (n - 1));
+const foeX = (j: number, n: number): number => (n <= 1 ? 72 : 58 + (j * 30) / (n - 1)); // the back foe stays inside the stage
 
 function mercActors(s: GameState): Actor[] {
   const run = s.quest.run!;
@@ -295,7 +295,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
     const pop = (id: string, text: string, cls = '', tag?: string): void => {
       if (c.skip) return;
       const key = seq.current++, n = (c.popN[id] = (c.popN[id] ?? 0) + 1);
-      setPops(p => [...p, { key, id, text, cls, tag, dy: ((n - 1) % 3) * -26, dx: n % 2 ? -10 : 10 }]); // staggered, so quick hits do not stack
+      setPops(p => [...p, { key, id, text, cls, tag, dy: ((n - 1) % 3) * -20, dx: n % 2 ? -18 : 18 }]); // staggered left and right, so quick hits do not stack
       after(anim(POP_MS), () => setPops(p => p.filter(x => x.key !== key)));
     };
     const shoot = (from: string, to: string, tone: string): void => {
