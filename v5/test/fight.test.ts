@@ -70,11 +70,15 @@ describe('D-0556 item 2: one attack and one timer per unit', () => {
     expect(r.seconds).toBeCloseTo(P.fight.hardStop, 5);
   });
 
-  it('a merc attacks once a cooldown, the first after one full cooldown; one action an attack, no queue', () => {
+  it('a merc attacks once a cooldown, the first after its cooldown × P.fight.opening (D-0575: 2/3); one action an attack, no queue', () => {
     for (const move of ['guarded-strike', 'quick-shots', 'heavy-shot', 'blast', 'quick-blasts', 'mending-strike', 'plain']) {
       const m = fm('a', move), r = run(fin([m], [foe('x', 1e7, 0.01)], { retreatAt: 30 }));
       const at = acts(r.events, 'a').map(a => a.at);
-      expect(at[0], move).toBeCloseTo(m.cooldown, 5);
+      expect(at[0], move).toBeGreaterThanOrEqual(m.cooldown * P.fight.opening - 1e-6); // the first tick at or after it (0.1 s steps)
+      expect(at[0], move).toBeLessThan(m.cooldown * P.fight.opening + P.fight.dt);
+      expect(P.fight.opening).toBeCloseTo(2 / 3, 5); // D-0575: the opening keeps its share of the shorter fight
+      const start = r.events.find(e => e.t === 'fightStart');
+      if (start?.t === 'fightStart') expect(start.units.find(u => u.id === 'a')!.first, move).toBeCloseTo(m.cooldown * P.fight.opening, 1); // the stage reads it
       for (let i = 1; i < at.length; i++) expect(at[i]! - at[i - 1]!, move).toBeCloseTo(m.cooldown, 5);
       for (const a of acts(r.events, 'a')) expect(a.next).toBeCloseTo(a.at + m.cooldown, 5);
     }
@@ -90,7 +94,7 @@ describe('D-0556 item 2: one attack and one timer per unit', () => {
     expect(r.outcome).toBe('wipe');
     const r2 = run(fin([fm('a', 'plain', { hp: 1e6, maxHp: 1e6, hit: 0 })], [foe('x', 1, 1, 3), foe('y', 1, 1, 3), foe('z', 1, 1, 3), foe('w', 1, 1, 3)], { retreatAt: 20 }));
     const firsts = ['x', 'y', 'z', 'w'].map(id => acts(r2.events, id)[0]!.at);
-    for (const f of firsts) { expect(f).toBeGreaterThan(0); expect(f).toBeLessThanOrEqual(3); }
+    for (const f of firsts) { expect(f).toBeGreaterThan(0); expect(f).toBeLessThanOrEqual(3 * P.fight.opening + P.fight.dt); } // D-0575: within the timer × opening
     expect(new Set(firsts).size).toBeGreaterThan(1);
     for (const id of ['x', 'y']) { const at = acts(r2.events, id).map(h => h.at); for (let i = 1; i < at.length; i++) expect(at[i]! - at[i - 1]!).toBeCloseTo(3, 5); }
   });
@@ -207,7 +211,8 @@ describe('D-0556 item 13a: the moves', () => {
   });
 
   it('Withering Blast: the foes it hits cannot heal for a while (Regenerating)', () => {
-    const regen = (m: FightMerc) => run(fin([m], [foe('x', 1e6, 0.01)], { mods: ['Regenerating'], retreatAt: 9 })).events.filter(e => e.t === 'heal' && e.at > 5.5 && e.at < 5 + P.fight.moves['withering-blast']!.noHeal!);
+    const cast = 5 * P.fight.opening; // D-0575: the first cast at its cooldown × opening
+    const regen = (m: FightMerc) => run(fin([m], [foe('x', 1e6, 0.01)], { mods: ['Regenerating'], retreatAt: 9 })).events.filter(e => e.t === 'heal' && e.at > cast + 0.5 && e.at < cast + P.fight.moves['withering-blast']!.noHeal!);
     expect(regen(fm('a', 'blast', { hit: 50000 })).length).toBeGreaterThan(0);
     expect(regen(fm('a', 'withering-blast', { hit: 50000 }))).toEqual([]);
   });
@@ -236,10 +241,10 @@ describe('D-0556 item 13a: the moves', () => {
   });
 
   it("Spirit: Rallying Strike pushes the others' attack bars forward (never a Spirit merc's)", () => {
-    const r = run(fin([fm('a', 'heavy-shot', { hit: 1 }), fm('r', 'rallying-strike'), fm('s', 'mending-strike')], [foe('x', 1e6, 0.001)], { retreatAt: 20 }));
+    const r = run(fin([fm('a', 'heavy-shot', { hit: 1 }), fm('r', 'rallying-strike'), fm('s', 'mending-strike')], [foe('x', 1e6, 0.001)], { retreatAt: 30 }));
     const rally = acts(r.events, 'r')[0]!.help;
     expect(rally.map(h => h.to)).toEqual(['a']);
-    const base = run(fin([fm('a', 'heavy-shot', { hit: 1 })], [foe('x', 1e6, 0.001)], { retreatAt: 20 }));
+    const base = run(fin([fm('a', 'heavy-shot', { hit: 1 })], [foe('x', 1e6, 0.001)], { retreatAt: 30 }));
     expect(acts(r.events, 'a').length).toBeGreaterThan(acts(base.events, 'a').length);
   });
 });
@@ -307,8 +312,8 @@ describe('D-0561 items 6, 14: the clock, the events and the result', () => {
     expect(st.t).toBe('fightStart');
     if (st.t !== 'fightStart') return;
     expect(st.units.map(u => u.id)).toEqual(['a', 's', 'x', 'y']);
-    expect(st.units[0]).toMatchObject({ side: 'merc', hp: 100, maxHp: 100, cooldown: 2.4, first: 2.4, cls: 'Melee', move: 'guarded-strike' });
-    for (const u of st.units.slice(2)) { expect(u.side).toBe('foe'); expect(u.first).toBeGreaterThan(0); expect(u.first).toBeLessThanOrEqual(u.cooldown); }
+    expect(st.units[0]).toMatchObject({ side: 'merc', hp: 100, maxHp: 100, cooldown: 2.4, first: 1.6, cls: 'Melee', move: 'guarded-strike' });
+    for (const u of st.units.slice(2)) { expect(u.side).toBe('foe'); expect(u.first).toBeGreaterThan(0); expect(u.first).toBeLessThanOrEqual(u.cooldown * P.fight.opening); }
     const end = r.events.at(-1)!;
     expect(end.t).toBe('fightEnd');
     if (end.t !== 'fightEnd') return;

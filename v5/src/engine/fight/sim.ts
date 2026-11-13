@@ -49,13 +49,13 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   const mods = new Set(input.mods);
   const mercs: MercRt[] = input.mercs.map(m => ({
     m, r: rulesOf(m.move), fl: modFlags(m), hp: Math.min(m.hp, m.maxHp), out: m.hp <= 0, downed: false,
-    next: m.cooldown, // a merc's first attack comes after one full cooldown
+    next: m.cooldown * F.opening, // a merc's first attack comes after its cooldown × P.fight.opening (D-0575: two thirds)
     ward: 0, wardBy: null, dealt: 0, taken: 0, healed: 0,
   }));
   // combat.md Open details "Form" (E-0043 r8b): the foes' form this fight, a factor on every foe hit, log-uniform
   const form = Math.exp(F.formSpread * Math.sqrt(3) * (2 * float(rng) - 1));
-  // D-0315: each foe's first timer starts at a random offset, so its first hit lands within one timer, then on its timer
-  const foes: FoeRt[] = input.foes.map(f => ({ f: form === 1 ? f : { ...f, hit: f.hit * form }, hp: f.hp, out: f.hp <= 0, next: f.timer * (1 - float(rng)), noHealUntil: 0, shield: mods.has('Evasive'), healAcc: 0 }));
+  // D-0315: each foe's first timer starts at a random offset, so its first hit lands within its timer × P.fight.opening, then on its timer
+  const foes: FoeRt[] = input.foes.map(f => ({ f: form === 1 ? f : { ...f, hit: f.hit * form }, hp: f.hp, out: f.hp <= 0, next: f.timer * F.opening * (1 - float(rng)), noHealUntil: 0, shield: mods.has('Evasive'), healAcc: 0 }));
   const lone = foes.length === 1; // Focused counts only in fights that started with one foe
   const boss = input.foes.some(f => f.boss), clockAt = boss ? F.clockBoss : F.clockAt;
   const up = (x: { out: boolean }): boolean => !x.out;
