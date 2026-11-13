@@ -10,10 +10,11 @@
 import { P } from '../params';
 import { BUILDINGS, GOODS, JOBS, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph } from '../data';
 import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/names';
+import { autoNodeReady, boostMods, tileGate } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { HOUSING, NEED_OF, RELIC_NODE, baseSlots, boostFactor, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from '../base/tree';
+import { AUTO_NODE, HOUSING, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, type Raise } from '../base/wp';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
@@ -108,8 +109,8 @@ function serviceValue(s: GameState, name: string): number {
 /**
  * A goods building's units of a good this week as planned, and whether its make-until target stops it (Claude's reading of "its
  * output before the make-until stop: WP x effectiveness in its good's units"): a good its target binds (target set, stock plus
- * this week's making at or over it) counts what the building's whole work this week (the projection's output, its effectiveness
- * in it) makes of that good alone, at its boosts, capped by the recipe inputs in stock; any other good, the projection's units.
+ * this week's making at or over it) counts what the building's work this week could make on that good's tiles (D-0549: the
+ * workers' work, capped at those tiles, × its effectiveness), at its boosts, capped by the recipe inputs in stock; any other good, the projection's units.
  * So a building at its target still shows what its work and its buys can make. Read off the End-week projection (cached there).
  */
 export function goodsWeek(s: GameState, name: string, good: string): { units: number; atTarget: boolean } {
@@ -118,7 +119,9 @@ export function goodsWeek(s: GameState, name: string, good: string): { units: nu
   if (!b || target == null || (s.stock[good] ?? 0) + made + 0.05 < target) return { units: made, atTarget: false };
   const recipes = GOODS[good]?.sources.find(x => x.building === name)?.recipes ?? [];
   const inputs = recipes.length ? Math.max(...recipes.map(r => (r.length ? Math.min(...r.map(x => s.stock[x] ?? 0)) : Infinity))) : Infinity;
-  const all = Math.min(inputs, ((p.base.output[name] ?? 0) / unitWork(good)) * boostFactor(b.boosts?.[good] ?? 0));
+  // D-0549: the work its tiles of that good could take this week (the workers' work, capped at those tiles), at its effectiveness
+  const w = p.base.wp[name], work = Math.min(w?.tiles?.raw ?? 0, b.tiles.filter(x => x === good).length) * ((w?.eff ?? 0) + (boostMods(s, b)[good] ?? 0) * b.eff);
+  const all = Math.min(inputs, work / unitWork(good));
   return { units: Math.max(made, all), atTarget: all > made + 0.05 };
 }
 /** A goods building's main good: the good it makes most this week (the engine's key number), else last week's, else its first starting good. */
@@ -327,7 +330,10 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       return { effect: e('place', 'housing', 1, 'places'), line: `+1 ${word} (${now} → ${now + 1})` };
     }
     case 'relic': return { effect: e('special', 'housing', 0, ''), line: `each ${name === 'Dormitory' ? 'room' : 'cell'} holds a relic` };
-    case 'yield': return { effect: e('opens', `good:${n.good}`, 0, ''), line: `also ${nm.verb ?? 'makes'} ${n.good}` };
+    case 'yield': { // D-0552: a gated good says so ("Needs Cooking 3")
+      const gate = tileGate(name, n.good!), sk = JOBS[name]?.find(j => j.kind === 'worker')?.skill;
+      return { effect: e('opens', `good:${n.good}`, 0, ''), line: `also ${nm.verb ?? 'makes'} ${n.good}${gate > 1 && sk ? ` · Needs ${sk} ${gate}` : ''}` };
+    }
     case 'toggle': case 'special': {
       if (n.item) {
         const item = needItems(n.item).find(i => i.node === n.id), pts = rs[0]!.amount;
@@ -454,7 +460,9 @@ function makeTree(s: GameState, name: string): RTree {
   const gold = boostGoods(name).map((good, k): RNode => {
     const v = bv.get(good), pct = Math.round(P.base.boost.pct * 100);
     // in goodsWeek's units, so a good at its target still shows the level's gain
-    const now = b ? goodsWeek(s, name, good).units : 0, next = v ? now * boostFactor(v.copies + 1) / boostFactor(v.copies) : now;
+    // D-0549: a level adds pct to that good's Effectiveness: the units grow by (E + next) / (E + now), E the building's this week
+    const pw = b ? projectedState(s).base.wp[name] : undefined, E = b && b.eff > EPS ? (pw?.eff ?? 1) / b.eff : 1;
+    const now = b ? goodsWeek(s, name, good).units : 0, next = v ? (now * (E + v.next)) / (E + v.factor) : now;
     const gr = effRaise(good, pct), line = `${raisesText([gr])} a level${v ? `: ${n1(now)} → ${n1(next)} a week` : ''}`;
     const n = base(`gold:${good}`, 'gold', 4, nm.gold ? `${nm.gold}: ${good}` : cap(good), goodGlyph(good), { effect: { lever: 'eff', scope: `good:${good}`, amount: pct, unit: '%', cond: null, opens: [], raises: [gr] }, line });
     n.repeat = true; n.max = null; n.goals = ['Goods']; n.cmd = { t: 'boost', building: name, good };
@@ -466,7 +474,7 @@ function makeTree(s: GameState, name: string): RTree {
     }
     n.copies = v.copies; n.cost = v.cost; n.chips = costView(s, v.cost); n.idle = now <= EPS;
     if (!v.blocked) { n.state = 'ready'; n.choice = boostId(name, k); }
-    else if (/^short of gold/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
+    else if (/^short of/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
     else { n.gate = v.blocked; n.why = [cap(v.blocked)]; }
     return n;
   });
@@ -543,6 +551,25 @@ export function relicNode(s: GameState): RNode {
   return n;
 }
 
+/** D-0549: the paid Auto tiles research (gold only, one node, in the Production lane). */
+export function autoNode(s: GameState): RNode {
+  const c = autoNodeCost(), owned = !!s.base.autoTiles, ready = autoNodeReady(s), sh = shortOf(s, c);
+  const n: RNode = {
+    key: 'auto', building: '', branch: 'research', row: 0, name: AUTO_NODE, icon: '🤖', tier: null, flavour: null,
+    effect: { lever: 'special', scope: 'building', amount: 0, unit: '', cond: null, opens: [], raises: [] }, line: 'a Manual/Auto switch on every production building: Auto makes the lowest stock first until its target',
+    state: owned ? 'owned' : 'locked', repeat: false, copies: owned ? 1 : 0, max: 1, cost: owned ? null : c, chips: owned ? [] : costView(s, c),
+    choice: null, cmd: { t: 'research', building: AUTO_NODE }, gate: null, why: [], note: null, sources: [], idle: false, goals: ['Goods'],
+  };
+  if (owned) return n;
+  if (!ready) { n.gate = 'after a production building\'s first named step'; n.why = ['Raise a gatherer or workshop to its second step first']; }
+  else if (sh.length) { n.state = 'short'; n.why = shortWhy(s, c); }
+  else { n.state = 'ready'; n.choice = 'rsauto'; }
+  return n;
+}
+/** The research nodes that belong to no building: the relic slots (Prestige lane) and Auto tiles (Production lane). */
+export const globalNodes = (s: GameState): RNode[] => [relicNode(s), autoNode(s)];
+export const GLOBAL_LANE: Record<string, string> = { relic: 'Prestige', auto: 'Production' };
+
 // ------------------------------------------------------------ the research map, the rail and what is ready
 
 export interface MapCard {
@@ -584,20 +611,19 @@ const priceKey = (c: Cost | null): number => (c ? c.prestige * 1e6 + c.gold + c.
 export function readyList(s: GameState, goal?: Goal | null): RNode[] {
   const all: RNode[] = [];
   for (const sec of RESEARCH.sections) for (const nd of sec.nodes) all.push(...treeNodes(buildingTree(s, nd.id)).filter(n => n.state === 'ready'));
-  const rn = relicNode(s);
-  if (rn.state === 'ready') all.push(rn);
+  all.push(...globalNodes(s).filter(n => n.state === 'ready'));
   const fit = (n: RNode): number => (goal && n.goals.includes(goal) ? 0 : 1);
   // Claude's reading (KISS): a new building or a named step first, then extras and gold levels, then places; a buy that adds nothing
   // this week last; inside each, the cheapest
   const kind = (n: RNode): number => (n.idle ? 4 : n.branch === 'research' || n.branch === 'build' || n.branch === 'step' ? 0 : n.branch === 'place' ? 3 : 1);
   const sorted = all.sort((a, z) => fit(a) - fit(z) || kind(a) - kind(z) || priceKey(a.cost) - priceKey(z.cost));
   const seen = new Set<string>(), out: RNode[] = [];
-  for (const n of sorted) { const k = n.building || 'relic'; if (seen.has(k)) continue; seen.add(k); out.push(n); }
+  for (const n of sorted) { const k = n.building || n.key; if (seen.has(k)) continue; seen.add(k); out.push(n); }
   return out;
 }
 /** Every node that can be bought now (the Ready strip's "all N"). */
 export const readyCount = (s: GameState): number =>
-  RESEARCH.sections.reduce((a, sec) => a + sec.nodes.reduce((b2, nd) => b2 + buildingTree(s, nd.id).ready, 0), 0) + (relicNode(s).state === 'ready' ? 1 : 0);
+  RESEARCH.sections.reduce((a, sec) => a + sec.nodes.reduce((b2, nd) => b2 + buildingTree(s, nd.id).ready, 0), 0) + globalNodes(s).filter(n => n.state === 'ready').length;
 
 /** The building the screen opens on (research-screen.md, the designer's open question settled by Claude's lean): the Library while
  *  it is not built, else (with a goal on) the building with the most ready buys for it, else the building of the first Ready buy. */
@@ -758,7 +784,7 @@ export const upkeepState = (r: UpkeepRow): string => (r.disabled ? 'switched off
 
 /** Every node of every building's tree (and the relic-slot research): the wording lint's input. */
 export function everyNode(s: GameState): RNode[] {
-  return [...RESEARCH.sections.flatMap(sec => sec.nodes.flatMap(nd => treeNodes(buildingTree(s, nd.id)))), relicNode(s)];
+  return [...RESEARCH.sections.flatMap(sec => sec.nodes.flatMap(nd => treeNodes(buildingTree(s, nd.id)))), ...globalNodes(s)];
 }
 /** The lanes' order of every building (rail and text UI). */
 export const LANE_BUILDINGS: string[] = RESEARCH.sections.flatMap(sec => sec.nodes.map(n => n.id));

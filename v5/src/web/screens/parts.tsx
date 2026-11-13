@@ -7,6 +7,7 @@ import type { BuildingState, Choice, GameState, Lean, Material, Merc, Quality, R
 import { ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, equipText, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitText, unfitText, skillLeans, typeCostText, typeLeans, type GoodLine, type SlotFit } from '../../engine/index';
 import { LeanChip, QualityStar, StarRow, starNum, tipProps } from '../icons';
 import { buildingImg, goodIcon, r1 } from '../look';
+import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Stars, type Send } from '../ui';
 import { Badge, Chip, Gauge, Popover, Slot, tip } from '../kit';
 export { LeanChips } from '../icons';
@@ -249,7 +250,7 @@ export function GoodsTable({ goods, compact, focus }: { goods: GoodLine[]; compa
       <thead><tr><th>Good</th><th className="num">Stock</th><th className="num">Made / wk</th><th className="num">Used / wk</th><th className="num">Net</th><th className="num">After</th><th>Made at</th></tr></thead>
       <tbody>{goods.map(g => (
         <tr key={g.good} data-good={g.good} className={`${g.low ? 'warnrow' : ''}${focus === g.good ? ' focusrow' : ''}`}>
-          <td className="nw">{goodIcon(g.good)} {g.good} <span className="note small">T{g.tier || '?'}</span></td>
+          <td className="nw"><GoodIcon good={g.good} /> {g.good} <span className="note small">T{g.tier || '?'}</span></td>
           <td className="num"><b>{r1(g.stock)}</b></td>
           <td className="num">{g.made ? r1(g.made) : '–'}</td>
           <td className="num">{g.used ? r1(g.used) : '–'}</td>

@@ -2,13 +2,14 @@
 // desktop and bottom-centre on a phone, above the dock, 4s each. Same-kind toasts within 1s merge into one (`+36 🪙 ×3`). The
 // shell (the topbar stage) mounts the layer and makes toasts from the events' typed fields, never by parsing their text.
 
+import type { ReactNode } from 'react';
 import { useSyncExternalStore } from 'react';
 import { createPortal } from 'react-dom';
 import { num, type Tone } from './chips';
 import './kit.css';
 
 export interface ToastInput {
-  icon: string;      // the thing's icon (🪙, 🍞, ⤒)
+  icon: ReactNode;   // the thing's icon (🪙, a good's GoodIcon, ⤒)
   text?: string;     // a short line ("Level up!", "Bread")
   n?: number;        // a signed number, summed when toasts merge
   tone?: Tone;       // the number's and the edge's tone (ok for a gain, bad for a loss)
@@ -32,7 +33,7 @@ function sweep(): void {
 
 /** Show a toast for 4s; a toast of the same kind pushed within 1s of the last one merges into it (numbers summed, `×n`). */
 export function pushToast(t: ToastInput): void {
-  const now = Date.now(), key = t.kind ?? `${t.icon}|${t.tone ?? 'plain'}|${t.text ?? ''}`;
+  const now = Date.now(), key = t.kind ?? `${typeof t.icon === 'string' ? t.icon : ''}|${t.tone ?? 'plain'}|${t.text ?? ''}`;
   const hit = items.find(x => x.key === key && now - x.at < TOAST_MERGE_MS);
   if (hit) {
     const merged: ToastItem = { ...hit, n: hit.n != null || t.n != null ? (hit.n ?? 0) + (t.n ?? 0) : undefined, text: t.text ?? hit.text, count: hit.count + 1, at: now, until: now + TOAST_MS };

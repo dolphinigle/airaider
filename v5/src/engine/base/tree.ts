@@ -170,9 +170,10 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
     case 'tier': return priced(c.tierStep![n.tier - 1]!, n.tier, 1, pr.tierStep[n.tier - 1]!);
     case 'slot': case 'room': {
       const t = Math.max(copyTier(n, copies), buildTier(building));
-      const step = n.kind === 'slot' ? P.base.slotCopyStep : P.base.roomCopyStep;
+      // D-0549: a slot copy's price compounds (× slotCopyGrowth a copy); a room or cell copy keeps balance.md's linear +roomCopyStep
+      const mult = n.kind === 'slot' ? Math.pow(P.base.slotCopyGrowth, copies) : 1 + P.base.roomCopyStep * copies;
       // D-0455: a slot of an unlimited Job (max null) is an unlimited upgrade: goods and gold, no Prestige ("prestige is ultimately LIMITED")
-      return priced(c.slot![t - 1]!, t, 1 + step * copies, n.kind === 'slot' && n.max == null ? 0 : pr.slotBase + copies);
+      return priced(c.slot![t - 1]!, t, mult, n.kind === 'slot' && n.max == null ? 0 : pr.slotBase + copies);
     }
     default: {
       const cost = priced(c.other![n.tier - 1]!, n.tier, 1, pr.otherNode[n.tier - 1]!);
@@ -200,12 +201,12 @@ export function boostGoods(name: string): string[] {
   }
   return g;
 }
-/** D-0453: a good's output factor at a building after `copies` boosts: 1 + pct × copies^power (P.base.boost; the balancer picks the curve). */
-export const boostFactor = (copies: number): number => 1 + P.base.boost.pct * Math.pow(Math.max(0, copies), P.base.boost.power);
-/** D-0453: the next copy's cost: gold only, never Prestige or goods; the good's tier sets the first copy, each next one ×growth; no cap. */
+/** D-0549: a good's boost Effectiveness at a building after `copies` copies at full efficiency: pct a copy (tiles.ts boostMods dims them). */
+export const boostPct = (copies: number): number => P.base.boost.pct * Math.max(0, copies);
+/** D-0549: the next copy's cost: Prestige (held) and gold, both compounding a copy; never goods; no cap. */
 export function boostCost(good: string, copies: number): Cost {
-  const tier = GOODS[good]?.tier ?? 1, bc = P.base.boost;
-  return { prestige: 0, gold: Math.round(bc.baseGold[tier - 1]! * Math.pow(bc.growth, copies)), wp: 0, materials: [], seed: null, tier };
+  const bc = P.base.boost;
+  return { prestige: Math.round(bc.prestige * Math.pow(bc.prestigeGrowth, copies)), gold: Math.round(bc.gold * Math.pow(bc.goldGrowth, copies)), wp: 0, materials: [], seed: null, tier: GOODS[good]?.tier ?? 1 };
 }
 
 // ------------------------------------------------------------ the gold branch elsewhere (D-0491)
@@ -225,6 +226,9 @@ export const goldLevelCap = (name: string, tier: number): number | null => (isPr
 
 /** The one relic-slot upgrade: a Research node in the Production tab, open once any building reaches tier 2 (base.md Open details). */
 export const RELIC_NODE = 'Relic slots';
+/** D-0549: the one Auto tiles research: a paid (gold only) Research node, open once any production building reaches tier 2. */
+export const AUTO_NODE = 'Auto tiles';
+export const autoNodeCost = (): Cost => ({ prestige: 0, gold: P.base.tile.autoGold, wp: 0, materials: [], seed: null, tier: 2 });
 export const relicNodeCost = (): Cost => priced(P.base.cost.other![1]!, 2, 1, P.prestige.relicSlotNode);
 
 export const researchDepth = (id: string): number => {

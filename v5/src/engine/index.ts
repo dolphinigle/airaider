@@ -48,8 +48,8 @@ export type { Rung, RungView } from './base';
 export { basePlots, buildingOutput, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
   SHORTAGE_RULE, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
-  relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE,
-  askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostFactor, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost, unplacePreview,
+  relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE, AUTO_NODE, autoNodeCost, autoNodeReady, autoOn,
+  askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostPct, boostMods, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost, unplacePreview,
 } from './base';
 export type { BoostView, SlotFit } from './base';
 // D-0462: the Research outline both UIs draw (read only)
@@ -60,13 +60,13 @@ export { estimateFight, estimateQuest, fightMerc, makeFoes, nextFight, oddsText,
 export { goodsView, hungerPreview, idleUnits, mainScreen, medicineNote, needNotes, prestigeBreakdown, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';
 // ui-language.md sections 5, 6 and 9 (week/views.ts): the gauges' and costs' reads (the projection with Morale, the level gate, a building's key number, the Prestige track, a cost's chips, the Pit's XP)
-export { buildingWp, figText, raisesOf, raisesText } from './base';
-export { assignAdd, assignEffect, buildingKey, workNote, workText, costView, levelGate, levelNote, levelSummary, levelUpPreview, moraleParts, moraleSources, needScore, pitXp, prestigeBar, previewMorale, unmetMercs } from './week/views';
-export type { AssignEffect, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung } from './week/views';
+export { buildingWp, weekTiles, figText, raisesOf, raisesText, autoPaint, lastGood, planTiles, recipesAt, tilePrice, tileTotals, tileYield } from './base';
+export { assignAdd, assignEffect, buildingKey, tileView, workNote, workText, costView, levelGate, levelNote, levelSummary, levelUpPreview, moraleParts, moraleSources, needScore, pitXp, prestigeBar, previewMorale, unmetMercs } from './week/views';
+export type { AssignEffect, TileCell, TileGood, TileView, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung } from './week/views';
 // research-screen.md (week/research.ts): the Research screen's view models (building trees, the map, Ready now, the needs bar, buy previews, upkeep)
 export {
   GOALS, LANES, LANE_BUILDINGS, buildingTree, cardLine, defaultBuilding, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, needsBar, previewBuy, buyPreviewText, workChange, readyCount, readyList,
-  relicNode, researchMap, sourceOf, stepName, treeNodes, upkeep, upkeepState,
+  relicNode, autoNode, globalNodes, GLOBAL_LANE, researchMap, sourceOf, stepName, treeNodes, upkeep, upkeepState,
 } from './week/research';
 export type { Branch, BuyPreview, Goal, KeyInfo, KeyKind, Lane, MapCard, MapLane, NeedChip, NeedsBar, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';
 export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, payRule, relicMatches, relicPrice, supplyUnit } from './contracts';
@@ -78,7 +78,7 @@ export { rewardComment, reportComment, reportComments } from './quest/dialogue';
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
-  build: 'base', buy: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', tick: 'base', assign: 'base', unassign: 'base',
+  build: 'base', buy: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base', place: 'base',
   levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forgeDraft: 'roster', forge: 'roster', pitLesson: 'roster', enthrall: 'roster', starUp: 'roster',
   selectQuest: 'quest', squad: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest', retreat: 'quest',
@@ -87,7 +87,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
-const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'place']); // free text; D-0324's make-until target and a base plot take any number
+const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'place', 'paint']); // free text; D-0324's make-until target, a base plot and D-0549's tile paint take any number (any tile, any good)
 
 /** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {

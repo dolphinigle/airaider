@@ -7,7 +7,7 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKey } from 'react';
 import type { Choice, GameState } from '../../engine/types';
 import {
-  GOALS, LANE_BUILDINGS, buildingTree, gaugeScale, namesOf, defaultBuilding, libraryOpen, needsBar, prestigeBar, previewBuy, workChange, readyCount, readyList, relicNode, researchMap, treeNodes, upkeep, upkeepState,
+  GOALS, LANE_BUILDINGS, buildingTree, gaugeScale, namesOf, defaultBuilding, libraryOpen, needsBar, prestigeBar, previewBuy, workChange, readyCount, readyList, globalNodes, GLOBAL_LANE, researchMap, treeNodes, upkeep, upkeepState,
   type BuyPreview, type Goal, type MapCard, type RNode, type RTree,
 } from '../../engine/index';
 import { buildingImg, byId } from '../look';
@@ -40,7 +40,7 @@ function BArt({ b, tier, grey, className }: { b: string; tier: number; grey?: bo
 function findPick(s: GameState, id: string | null): RNode | null {
   if (!id) return null;
   const [b, key] = [id.slice(0, id.indexOf('/')), id.slice(id.indexOf('/') + 1)];
-  if (!b) { const rn = relicNode(s); return rn.key === key ? rn : null; }
+  if (!b) return globalNodes(s).find(n => n.key === key) ?? null;
   return treeNodes(buildingTree(s, b)).find(n => n.key === key) ?? null;
 }
 
@@ -182,7 +182,7 @@ function TreeView({ s, t, pickKey, pick, preview, cs, send, goal }: { s: GameSta
 /** The research map (research-screen.md "map view"): the five lanes, each building's card in its column (your start, next, later). */
 function MapView({ s, pickB, pickCard, goal }: { s: GameState; pickB: string | null; pickCard: (c: MapCard) => void; goal: Goal | null }) {
   const lanes = useMemo(() => researchMap(s), [s]);
-  const rn = relicNode(s);
+  const gn = globalNodes(s);
   return (
     <div className="rs-map" data-testid="rs-map">
       <div className="rs-mcols" aria-hidden="true"><span /><span>Your start</span><span>Next</span><span>Later</span></div>
@@ -199,13 +199,14 @@ function MapView({ s, pickB, pickCard, goal }: { s: GameState; pickB: string | n
                     <span className="rs-cbody"><span className="rs-cname">{c.building}<GoalMark goal={goal} goals={c.goals} /></span><span className="rs-cline">{c.line}{c.badge && <b className={`rs-cbadge${c.ready ? ' hot' : ''}`}> · {c.badge}</b>}</span></span>
                   </button>
                 ))}
-                {l.name === 'Prestige' && d === 1 && (
-                  <button type="button" className={`rs-card st-${rn.state === 'owned' ? 'built' : rn.state === 'locked' ? 'locked' : 'open'}${pickB === '' ? ' on' : ''}`} data-card="relic" {...goalAttr(goal, rn.goals)}
-                    onClick={() => pickCard({ building: '', lane: 'Prestige', depth: 1, parent: 'Library', icon: rn.icon, state: 'open', tier: 0, stepName: '', line: rn.line, research: 0, ready: 0, badge: '', goals: ['Prestige'] })}>
+                {d === 1 && gn.filter(rn => GLOBAL_LANE[rn.key] === l.name).map(rn => (
+                  <button key={rn.key} type="button" className={`rs-card st-${rn.state === 'owned' ? 'built' : rn.state === 'locked' ? 'locked' : 'open'}${pickB === rn.key ? ' on' : ''}`} data-card={rn.key} {...goalAttr(goal, rn.goals)}
+                    {...tip([rn.name, rn.line, ...(rn.state === 'locked' && rn.gate ? [rn.gate] : rn.why)], { named: true })}
+                    onClick={() => pickCard({ building: rn.key, lane: l.name, depth: 1, parent: null, icon: rn.icon, state: 'open', tier: 0, stepName: '', line: rn.line, research: 0, ready: 0, badge: '', goals: rn.goals })}>
                     <span className="rs-cic" aria-hidden="true">{rn.icon}</span>
                     <span className="rs-cbody"><span className="rs-cname">{rn.name}</span><span className="rs-cline">{rn.line}</span></span>
                   </button>
-                )}
+                ))}
               </div>
             ))}
           </div>
@@ -297,7 +298,7 @@ export function Research({ s, cs, send }: ScreenProps) {
   // a buy: the node flips; the next node of its building is picked (so repeat buys are one click each); a named step or a new
   // building plays its reveal card
   const buy = (c: Choice): void => {
-    const n = [...treeNodes(tree), ...ready, relicNode(s)].find(x => x.choice === c.id);
+    const n = [...treeNodes(tree), ...ready, ...globalNodes(s)].find(x => x.choice === c.id);
     if (n) last.current = { id: pickId(n), was: n.state, building: n.building, branch: n.branch, name: n.name };
     send(c);
   };
@@ -392,8 +393,9 @@ export function Research({ s, cs, send }: ScreenProps) {
         {!narrow && <Rail s={s} current={current} map={view.map} open={open} toggleMap={toggleMap} goal={view.goal} />}
         <div className="rs-centre">
           {view.map
-            ? <MapView s={s} goal={view.goal} pickB={picked ? picked.building : null} pickCard={c => {
-              if (!c.building) { const rn = relicNode(s); setView({ pick: pickId(rn) }); return; }
+            ? <MapView s={s} goal={view.goal} pickB={picked ? (picked.building || picked.key) : null} pickCard={c => {
+              const gnode = globalNodes(s).find(n => n.key === c.building); // a global node's card carries its key
+              if (gnode) { setView({ pick: pickId(gnode) }); return; }
               if (picked?.building === c.building && view.map) { open(c.building); return; }
               const t = buildingTree(s, c.building), first = treeNodes(t).find(x => x.state === 'ready') ?? t.rows[0]?.nodes[0] ?? t.rows[0]?.step;
               setView({ building: c.building, pick: first ? pickId(first) : null });

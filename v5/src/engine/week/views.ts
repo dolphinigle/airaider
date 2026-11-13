@@ -4,16 +4,17 @@
 // them for every tile stays cheap. previewWeek itself is untouched: the auto-player and the bench keep calling it as before.
 // D-0492 (docs/design/wp-model.md): when the work-point refactor lands, only buildingKey changes.
 
-import type { GameEvent, GameState, Merc, WpPart } from '../types';
+import type { BuildingState, GameEvent, GameState, Merc, TileRow, WpPart } from '../types';
 import { P } from '../params';
 import { NEED_OF, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
-import { applyRosterCommand, canLevelUp, maxHp, pitOutput, wage, xpBar, type XpBar } from '../roster';
+import { applyRosterCommand, canLevelUp, maxHp, pitOutput, skillLevel, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
-import { needFree } from '../events/read';
-import { DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, PRESTIGE_RAISES, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph, traitGlyph } from '../data';
+import { needFree, outputMult } from '../events/read';
+import { boostMods, lastGood, recipesAt, tileGate, tilePrice, tileYield } from '../base/tiles';
+import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, PRESTIGE_RAISES, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph, traitGlyph, type SkillName } from '../data';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
 import { figText } from '../base/wp';
 import { projectHome, unmetByNeed, type HomeProjection } from './index';
@@ -273,7 +274,88 @@ export function assignAdd(cs: readonly { cmd: { t: string; building?: string }; 
 
 /** One work-point part as a tooltip line: "+1.2 Mira (Scribe work)", "+15% Tier steps (tier 2)", "×0.80 Prestige short (dimmed to 80%)". */
 const partLine = (p: WpPart): string =>
-  p.kind === 'base' ? `+${figText(p.value)} ${p.label} (${p.source})` : p.label === 'Prestige short' ? `×${p.value.toFixed(2)} ${p.label} (${p.source})` : `+${Math.round(p.value * 100)}% ${p.label} (${p.source})`;
+  p.kind === 'base' ? `${p.value < 0 ? '−' + figText(-p.value) : '+' + figText(p.value)} ${p.label} (${p.source})` : p.label === 'Prestige short' ? `×${p.value.toFixed(2)} ${p.label} (${p.source})` : `+${Math.round(p.value * 100)}% ${p.label} (${p.source})`;
+
+// ------------------------------------------------------------ production tiles (D-0549): the card's grid and its crop summary
+
+/** One tile as both UIs show it: the plan's row (tiles.ts planTiles, from this week's projection), its caption bar and tip, and a text status. */
+export interface TileCell extends TileRow { index: number; caption: string; tip: string[]; status: string }
+/** One good's line in the production summary (the GUI's crop cards): tiles painted, this week's units, stock against target, inputs. */
+export interface TileGood {
+  good: string; icon: string; tiles: number; units: number; perTile: number; stock: number; target: number | null; inputs: { good: string; icon: string; have: number }[];
+  gate: number;              // D-0552: the Job skill level its tiles need (1: none)
+  gateText: string | null;   // "Cooking 3" (null: no gate)
+  met: boolean;              // a present worker meets the gate
+}
+export interface TileView {
+  name: string;
+  cells: TileCell[];
+  goods: TileGood[];         // every good it may make now, in the building's order
+  raw: number; used: number; unused: number; idle: number;
+  price: number;             // the next tile's gold
+  next: string | null;       // the good a bought tile starts as
+  away: string[];            // its workers away this week (the GUI's ghost on idle tiles)
+  skill: string | null;      // D-0552: its Job's skill ("Cooking"), the one its gates read
+  best: number;              // ... the best present worker's level in it (0: nobody)
+  spare: string;             // "0.6 (Bram: below Cooking 3)": the work left unused and whose ('' when none)
+  warns: string[];
+}
+const pctText = (x: number): string => `${Math.round(x * 100)}%`;
+/** The tiles' caption, tip and text status in game words (one place, both UIs). */
+function tileCell(r: TileRow, i: number, b: BuildingState, skill: string | null, best: number): TileCell {
+  const gt = r.gate && skill ? `${skill} ${r.gate}` : '';
+  const n = r.good ? `${r.good.charAt(0).toUpperCase()}${r.good.slice(1)} tile` : 'Empty tile', tgt = r.good ? b.targets?.[r.good] : undefined;
+  const needs = (r.needs ?? []).join(' and '), icons = (r.needs ?? []).map(goodGlyph).join('');
+  const made = r.units > EPS ? ` · +${figText(r.units)} ${r.good}` : '';
+  const [caption, tip, status]: [string, string, string] =
+    r.state === 'empty' ? ['Empty', 'Tap to paint it', '(empty)']
+      : r.state === 'worked' ? ['', `Worked: a full share of work${made}`, `100% +${figText(r.units)}`]
+        : r.state === 'part' ? r.needs?.length ? [`⚠ Out of ${icons}`, `Ran out of ${needs} at ${pctText(r.share)}${made}`, `${pctText(r.share)} +${figText(r.units)} (out of ${needs})`]
+          : ['', `The workers' work ran out here: ${pctText(r.share)}${made}`, `${pctText(r.share)} +${figText(r.units)}`]
+          : r.state === 'target' ? ['✓ At target', `Reached its target ${tgt ?? ''} at ${pctText(r.share)}; the rest of the work moves on${made}`, `${pctText(r.share)} +${figText(r.units)} (reached target ${tgt ?? ''})`]
+            : r.state === 'idle' ? ['No hands', 'No hands: add a worker, or paint this tile earlier in the grid', 'idle: no hands']
+              : r.why === 'winter' ? ['❄ Winter', 'Winter: food crops rest; the work moves on', 'skipped: winter']
+                : r.why === 'input' ? [`⚠ Needs ${icons}`, `Needs ${needs}: the work moves on`, `skipped: needs ${needs}`]
+                  : r.why === 'target' ? ['✓ At target', `At its target ${tgt ?? ''}: the work moves on`, `skipped: at target ${tgt ?? ''}`]
+                    : r.why === 'skill' ? [`Needs ${gt}`, `Needs ${gt}: nobody here has it (best here ${best}); the work moves on`, `skip: needs ${gt} (best here ${best})`]
+                    : ['🔒 Not made', 'Not made here now (its upgrade is dark): paint it another good', 'skipped: not made now'];
+  return { ...r, index: i, caption, tip: [n, tip, ...(gt && r.why !== 'skill' ? [`needs ${gt}`] : [])], status: `${gt ? `[${gt}] ` : ''}${status}` };
+}
+/**
+ * D-0549: a production building's tiles this week as planned now (the projection's plan, so the buildings before it in the work order
+ * have made and drawn), the production summary and the next tile's price: the Building card's grid, its crop cards and the text card.
+ */
+export function tileView(s: GameState, name: string): TileView | null {
+  const b = s.base.buildings[name];
+  if (!b || !isProduction(name)) return null;
+  const p = projectWeek(s), w = p.projected.base.wp[name] ?? buildingWp(p.projected, name), plan = w.tiles;
+  if (!plan) return null;
+  const jobs = jobsOf(name), wi = jobs.findIndex(j => j.kind === 'worker'), skill = jobs[wi]?.skill ?? null;
+  const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(activeNodes(s, b), wi, name)).filter(id => !p.gone.has(id)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m);
+  const lv = (m: Merc): number => (skill ? Math.round(skillLevel(m, skill as SkillName) * 10) / 10 : 0), best = Math.max(0, ...present.map(lv));
+  const eff = w.eff * outputMult(s, name), mods = boostMods(s, b), cells = plan.tiles.map((r, i) => tileCell(r, i, b, skill, best));
+  const goods = unlockedGoods(s, b).map((g): TileGood => ({
+    gate: tileGate(name, g), gateText: tileGate(name, g) > 1 && skill ? `${skill} ${tileGate(name, g)}` : null, met: tileGate(name, g) <= 1 || best + 1e-9 >= tileGate(name, g),
+    good: g, icon: goodGlyph(g), tiles: plan.tiles.filter(x => x.good === g).length, units: plan.made[g] ?? 0, perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * outputMult(s, name)),
+    stock: s.stock[g] ?? 0, target: b.targets?.[g] ?? null, inputs: [...new Set(recipesAt(name, g).flat())].map(x => ({ good: x, icon: goodGlyph(x), have: s.stock[x] ?? 0 })),
+  }));
+  const away = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(activeNodes(s, b), wi, name)).filter(id => p.gone.has(id));
+  // D-0552: the work left unused and whose: a worker below the lowest gate of the tiles left unworked, else no tile for it
+  const open = plan.tiles.filter(x => x.good && (x.state === 'idle' || x.why === 'skill') && x.gate).map(x => x.gate!);
+  const whose = Object.entries(plan.spare ?? {}).filter(([, v]) => v > 0.05).map(([id, v]) => {
+    const m = present.find(u => u.id === id), g = open.filter(x => !m || lv(m) + 1e-9 < x).sort((x, y) => x - y)[0];
+    return `${m?.name ?? id}${g && skill ? `: below ${skill} ${g}` : ': no tile'} ${figText(v)}`;
+  });
+  const spare = plan.unused > 0.05 ? `${figText(plan.unused)}${whose.length ? ` (${whose.join('; ')})` : ''}` : '';
+  const warns = [
+    ...(plan.unused > 0.05 ? [`${figText(plan.unused)} unused`] : []),
+    ...(plan.idle ? [`${plan.idle} tile${plan.idle > 1 ? 's' : ''} idle: ${away.length ? `${away.map(id => allUnits(s).find(u => u.id === id)?.name ?? id).join(', ')} away` : 'no hands'}`] : []),
+    ...(!plan.idle && plan.unused > 0.05 && !whose.some(x => x.includes('below')) ? ['no tile left to work: buy one, or repaint'] : []),
+    ...(whose.some(x => x.includes('below')) ? [`below a gate: ${whose.filter(x => x.includes('below')).join('; ')}`] : []),
+    ...(plan.tiles.some(r => r.why === 'winter') ? ['Winter: food crops rest'] : []),
+  ];
+  return { name, cells, goods, raw: plan.raw, used: plan.used, unused: plan.unused, idle: plan.idle, price: tilePrice(b), next: lastGood(b), away, skill, best, spare, warns };
+}
 
 /** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */
 export function buildingKey(s: GameState, name: string): BuildingKey {
@@ -290,11 +372,11 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
   let icon: string = RESOURCE_GLYPH.work, value = wp, last = lastWp, goods: BuildingKey['goods'] = [], serves: boolean | null = null;
   if (kind === 'goods') {
     const made = pb.made[name] ?? {}, before = s.base.made[name] ?? {}, unlocked = new Set(unlockedGoods(s, b));
-    const names = [...new Set([...Object.keys(made), ...Object.keys(before), ...b.ticks.filter(g => unlocked.has(g))])];
+    const names = [...new Set([...Object.keys(made), ...Object.keys(before), ...b.tiles.filter((g): g is string => !!g && unlocked.has(g))])];
     goods = names.map(g => ({ good: g, icon: goodGlyph(g), units: made[g] ?? 0, last: before[g] ?? 0 })).sort((x, y) => y.units - x.units || y.last - x.last);
     value = goods[0]?.units ?? 0; // the top good's units under its own icon; every good's are in goods[] (the tile's chip row)
     last = goods[0]?.last ?? 0;
-    icon = goods[0]?.icon ?? goodGlyph(b.ticks[0] ?? '');
+    icon = goods[0]?.icon ?? goodGlyph(b.tiles.find(g => g) ?? BUILDINGS[name]?.base.goods[0] ?? '');
   } else if (kind === 'prestige') {
     icon = RESOURCE_GLYPH.prestige;
     value = pb.prestige.sources[name] ?? 0;
@@ -329,7 +411,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
 
 /**
  * The goods a production building stopped making for want of an input this week: produce's skip, read off the projection
- * (base.starved): a ticked, unlocked good not halted, with room under its target when tried and an input of every recipe short.
+ * (base.starved): a tile's good skipped with an input of every recipe short (D-0549, tiles.ts planTiles).
  * Its inputs: those short at that step in its recipe with the fewest short.
  */
 function blockedGoods(projected: GameState, name: string): BuildingKey['blocked'] {

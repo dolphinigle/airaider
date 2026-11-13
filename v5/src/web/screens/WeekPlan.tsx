@@ -7,6 +7,7 @@ import { NEED_GLYPH, buildingKey, hungerPreview, weekPlan, type PlanKind, type P
 import type { Choice, Merc } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import { goodIcon, unitById } from '../look';
+import { GoodIcon } from '../GoodIcon';
 import { Chip, PortraitCard, tip, type BadgeSpec } from '../kit';
 import { ChoiceBtn } from '../ui';
 import { ScreenHead } from './common';
@@ -77,7 +78,7 @@ function Alert({ w, fix, s, cs, act, send, calendar }: { w: PlanWarning; fix: Ch
       <span className="wp-aic" aria-hidden="true">{h.icon}</span>
       <b className="wp-atitle">{h.title}</b>
       {units.length > 0 && <span className="wp-afaces">{units.slice(0, 4).map(m => <Face key={m.id} m={m} size="xs" />)}{units.length > 4 && <span className="wp-more">+{units.length - 4}</span>}</span>}
-      {w.goods && <span className="wp-agoods">{w.goods.map(g => <span key={g.good} className="wp-good" role="img" {...tip([g.good, `have ${g.have} of ${g.need}`])}>{goodIcon(g.good)}</span>)}</span>}
+      {w.goods && <span className="wp-agoods">{w.goods.map(g => <span key={g.good} className="wp-good" role="img" {...tip([g.good, `have ${g.have} of ${g.need}`])}><GoodIcon good={g.good} /></span>)}</span>}
       {w.kind === 'unstaffed' && <span className="wp-down" role="img" {...tip(['Morale falls', `${w.need} not served`])}>🙂▼</span>}
       {fix && <ChoiceBtn c={fix} send={send} kind="small">{fixWord(w)} ▸</ChoiceBtn>}
     </div>

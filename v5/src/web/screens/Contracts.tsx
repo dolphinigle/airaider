@@ -10,6 +10,7 @@ import { OFFICE, TYPE_GLYPH, baseLevel, boardSize, buyerWeeks, captiveDear, capt
 import type { SkillName } from '../../engine/data';
 import type { Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, goodIcon, r1 } from '../look';
+import { GoodIcon } from '../GoodIcon';
 import { StarRow } from '../icons';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Gauge, IconBtn, NodeCard, Pips, PortraitCard, ScreenHead, Slot, tip, type NodeState } from '../kit';
@@ -35,7 +36,7 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
     const have = s.stock[o.good] ?? 0, accept = cs.find(c => c.id === `ca${n}`), short = have + 1e-9 < o.qty;
     ready = !!accept;
     want = <>
-      <Chip size="md" icon={goodIcon(o.good)} n={`×${o.qty}`} tip={[o.good, `${o.qty} wanted`]} />
+      <Chip size="md" icon={<GoodIcon good={o.good} />} n={`×${o.qty}`} tip={[o.good, `${o.qty} wanted`]} />
       <Gauge size="sm" tone={short ? 'warn' : 'ok'} value={Math.min(have, o.qty)} max={o.qty} label={`${r1(have)}/${o.qty}`} tip={[o.good, `have ${r1(have)}`, short ? `short ${r1(o.qty - have)}` : `${r1(have - o.qty)} left after`]} />
     </>;
     get = gold(o.price);

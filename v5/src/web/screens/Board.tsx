@@ -12,6 +12,7 @@ import {
 } from '../../engine/index';
 import { BATTLE_MOD } from '../../ai/prompts/common';
 import { FAMILY_ICON, KIND_ICON, MOD_ICON, SKILL_ICON, TYPE_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
+import { GoodIcon } from '../GoodIcon';
 import { StarRow, TicketChips, starNum } from '../icons';
 import { Badge, Chip, Dock, NodeChip, Pips, PortraitCard, Ring, ScreenHead, Slot, Tabs, num, tip, type BadgeSpec } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
@@ -42,7 +43,7 @@ const dropTip = (d: Drop): string => (d.kind === 'goods' ? `${goodIcon(d.good)} 
 /** A drop as an icon: goods as its icon and count, an Unknown as its kind icon, star row and lean chips (D-0467). */
 function DropIcon({ d }: { d: Drop }) {
   return d.kind === 'goods'
-    ? <span className="qb-drop" {...tip([`${d.qty} ${d.good}`])}><span aria-hidden="true">{goodIcon(d.good)}</span><b>{d.qty}</b></span>
+    ? <span className="qb-drop" {...tip([`${d.qty} ${d.good}`])}><span aria-hidden="true"><GoodIcon good={d.good} /></span><b>{d.qty}</b></span>
     : <span className="qb-drop t"><TicketChips t={d.ticket} kindIcon={KIND_ICON[d.ticket.kind] ?? '❔'} /></span>;
 }
 const outcome = (o: { kind: string; amount: number }): string => (o.kind === 'fail' ? 'the quest ends' : `${o.kind === 'shrink' ? '−' : '+'}🪙 ${o.amount}`);

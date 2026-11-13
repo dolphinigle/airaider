@@ -1,0 +1,87 @@
+E-0200 gates-s1-8: seeds 1x120 2x120 3x120 4x120 5x120 6x120 7x120 8x120
+band     n   gate(25-40)  fWalled(<50)  needHands  hungry>12(0)  wage/pay(25-30 late)  gold>2000  idle>2000(<5 late)  idle>2wkInc  goalShortGold(>60 wk13-120)  questWin  deaths/100wk
+1-30     240         64%           34%        78%             0                   18%         8%                  8%           8%                          56%       93%             0
+31-60    240         27%           16%        77%             0                   17%         6%                  3%           3%                          72%       97%           2.9
+61-90    240         35%           13%        71%             0                   21%        17%                  3%           2%                          83%       96%           4.6
+91-120   240         46%           18%        70%             0                   28%        27%                  6%           5%                          88%       94%           2.1
+seed  rungs@120 (vs baseline)  firstRung(2-4)  starters@120  goalShortGold wk13-120  fWalled wk1-120  deaths/100wk  hungry>12 (weeks)  hungry wk9-12
+1      37 (103% of 36)               2           2/3                     75%              22%           0.8              0 (-)              0
+2       36 (75% of 48)               2           2/3                     81%              15%           1.7              0 (-)              0
+3      39 (111% of 35)               3           1/3                     78%              20%           3.3              0 (-)              8
+4       35 (95% of 37)               3           2/3                     69%              29%           2.5              0 (-)              0
+5       38 (95% of 40)               4           1/3                     88%              15%           7.5              0 (-)              0
+6      39 (118% of 33)               3           3/3                     73%              24%           0.8              0 (-)              0
+7       36 (95% of 38)               4           3/3                     83%              23%             0              0 (-)              0
+8       43 (86% of 50)               3           2/3                     69%              14%           2.5              0 (-)              0
+lines: rungs within 10% 4/8 (mean 97%) · first rung wk 2-4 8/8 (>=6 of 8) · starters alive at 120 16/24 (>=14/24) · deaths wk 1-120 2.4/100wk, all weeks 2.4 (<=2.5) · goal short of gold >60% of wk 13-120 on 8/8 seeds · hungry merc-weeks wk 1-12 8
+wages wk 1-120: 143280 over 8 seeds (17910 a seed)
+unmet penalty merc-weeks by band (count, share of merc-weeks):
+  1-30     merc-weeks 1902: Food 56 (3%) · Drink 0 (0%) · Hygiene 0 (0%) · Clothing 289 (15%)
+  31-60    merc-weeks 3403: Food 0 (0%) · Drink 0 (0%) · Hygiene 0 (0%) · Clothing 0 (0%)
+  61-90    merc-weeks 4297: Food 0 (0%) · Drink 0 (0%) · Hygiene 0 (0%) · Clothing 0 (0%)
+  91-120   merc-weeks 4586: Food 0 (0%) · Drink 0 (0%) · Hygiene 0 (0%) · Clothing 0 (0%)
+  after wk 20: merc-weeks 13092: Food 0% · Drink 0% · Hygiene 0% · Clothing 1% (line: each under 40%)
+Food/Drink leaves: 0 (none)
+tiles and boosts (gold so far at week 120; share of the gold spent at home, wages apart):
+  seed 1: tiles 3922 g (6%) · boosts 0 g (0%) · spent 66047 g
+  seed 2: tiles 8929 g (13%) · boosts 0 g (0%) · spent 67583 g
+  seed 3: tiles 13248 g (17%) · boosts 0 g (0%) · spent 78370 g
+  seed 4: tiles 1515 g (4%) · boosts 0 g (0%) · spent 42067 g
+  seed 5: tiles 9421 g (13%) · boosts 0 g (0%) · spent 70767 g
+  seed 6: tiles 3638 g (6%) · boosts 0 g (0%) · spent 62776 g
+  seed 7: tiles 2904 g (6%) · boosts 0 g (0%) · spent 48561 g
+  seed 8: tiles 8344 g (8%) · boosts 0 g (0%) · spent 107758 g
+  all seeds: tiles 10% of gold spent (aim 8-15%)
+unused production work by band (work no tile took / the workers' work; mean a week a seed):
+  1-30     unused 0.50 of 4.33 (12%)
+  31-60    unused 1.64 of 13.99 (12%)
+  61-90    unused 3.88 of 23.30 (17%)
+  91-120   unused 6.66 of 32.98 (20%)
+gated goods: first week made per seed 1-8 (- never; hides counts either building):
+  flax (3): 65 39 46 52 - 50 51 66
+  flowers (4): - - - - - - - -
+  fruit (6): - - 112 - - - - 108
+  wool (3): - - - - - - - -
+  honey (6): - - - - - - - -
+  beasts (8): - - - - - - - -
+  hides (3): - - - - - - - -
+  fish (4): 75 - - - - 112 - 108
+  iron ore (4): 104 108 86 - 119 94 - 89
+  gems (8): - - - - - - - -
+  rope (3): 66 71 84 120 - - 95 66
+  salt (3): - - - - - - - -
+  pottery (4): 91 103 - - 105 102 - 79
+  practice weapons (5): 83 105 - - - - - 107
+  parchment (6): - - - - - - - -
+  games (6): 64 55 70 77 72 90 81 64
+  leather (3): - - - - - - - -
+  bandages (3): - - - - - - - 114
+  boots (4): - - - - - - - -
+  belts and clasps (5): - - - - - - - -
+  cloak (6): - - - - - - - -
+  fine clothes (10): - - - - - - - -
+  fine boots (10): - - - - - - - -
+  cages (4): - - 111 - - - - 107
+  iron tools (5): - 115 96 - - - - 99
+  steel (7): - - - - - - - -
+  glassware (8): - - - - - - - -
+  steel tools (9): - - - - - - - -
+  jewelry (11): - - - - - - - -
+  soap (3): - - - - - - - -
+  dye (4): - - - - - - - -
+  salve (4): - - - - - - - -
+  ink (5): - - - - - - - -
+  spirits (5): - - - - - - - -
+  liqueur (7): - - - - - - - -
+  potion (8): - - - - - - - -
+  medicines (9): - - - - - - - -
+  bread (3): - - - - - - - -
+  tea (3): - - - - - - - -
+  cheese (4): - - - - - - - -
+  beer (4): - - - - - - - -
+  wine (7): - - - - - - - -
+  sweets (8): - - - - - - - -
+  feast (10): - - - - - - - -
+  strong fertilizer (7): - - - - - - - -
+work unused in buildings held back by a gate: 0.04 a week a seed, 0% of the production work
+goal short of goods, seed-weeks by material: planks 196 · stone 196 · wood 142 · iron 88 · clay 88

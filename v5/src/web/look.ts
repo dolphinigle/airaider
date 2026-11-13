@@ -86,3 +86,25 @@ export const byId = (cs: Choice[], id: string): Choice | undefined => cs.find(c 
 
 export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 export const unitById = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].find(m => m.id === id);
+
+// ------------------------------------------------------------ production tiles (D-0549; E-0196, E-0197)
+
+/** The buildings with tile art so far, and the pictures each has (its goods, plus 'empty' and, a halting building, 'winter'). */
+const TILE_ART: Record<string, string[]> = {
+  Farm: ['vegetables', 'flax', 'grain', 'fruit', 'flowers', 'empty', 'winter'],
+  Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'empty'],
+};
+/** A tile's top view of the plot (or station); null where the building has none yet (the GUI draws the good's icon on its ground). */
+export const tileImg = (building: string, key: string): string | null =>
+  TILE_ART[building]?.includes(key) ? `img/tiles/${buildingSlug(building)}-${key}.jpg` : null;
+
+// ------------------------------------------------------------ goods icons (D-0551 designer note: one transparent icon a good, a ground added where needed)
+
+/** A good's transparent icon (public/img/goods, spaces as hyphens); the GoodIcon component falls back to the emoji when it is missing. */
+export const goodImg = (good: string): string => `img/goods/${good.replace(/ /g, '-')}.png`;
+/** A good's ground colour where its icon needs a backing (a tile's chip, a tile with no top view): a light hue from its name. Looks only. */
+export function goodBg(good: string): string {
+  let h = 0;
+  for (const ch of good) h = (h * 31 + ch.charCodeAt(0)) % 360;
+  return `hsl(${h} 42% 84%)`;
+}

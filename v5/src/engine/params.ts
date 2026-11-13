@@ -150,14 +150,15 @@ export const P = {
     } as Record<string, [number, number][]>,
     // base.md Open details "Material rung" / balance.md: a tier-N cost is paid in the ladder's tier N−1 materials (T1, T2 wood)
     costMaterials: [['wood'], ['wood'], ['planks', 'stone'], ['iron', 'clay']] as string[][],
-    // D-0453: every good a production building makes has an endless output boost at that building, gold only (never Prestige or
-    // goods), no cap; every number a placeholder for the balancer (BT-008: the next copy about 4 to 8 weeks of that tier's surplus;
-    // "balancer should ddecide if its diminishing or not": power < 1 makes it diminishing)
+    // D-0549 (amends D-0453): every good a production building makes has an endless boost at that building, the end-game sink: +pct
+    // Effectiveness for that good's tiles a copy, costing Prestige (held, like every Prestige cost: a shortfall dims the newest) AND
+    // gold, both compounding ("a +5% effectiveness at increasingly astronomical prices"); every number a placeholder for the balancer
     boost: {
-      pct: 0.2,              // D-0453 ("eg +20% wood production"): each copy +20% of that good's base output at that building
-      power: 1,              // D-0453 (Claude's reading): factor = 1 + pct × copies^power; 1 additive, under 1 diminishing (tree.ts boostFactor)
-      baseGold: [80, 160, 320, 640], // D-0453 (E-0122 mock's placeholder): the first copy's gold by the good's tier T1–T4
-      growth: 1.25,          // D-0453 ("increasingly expensive"): each next copy costs this many times the last (tree.ts boostCost). D-0476 (E-0135, E-0137): pct, power 1 (not diminishing: the price growth already lowers the return per gold) and growth kept; the boosts sink the gold the goal does not need
+      pct: 0.05,             // D-0549 ("e.g., a +5% effectiveness"): each copy adds this to that good's Effectiveness at that building (tiles.ts boostMods)
+      gold: 400,             // the first copy's gold ...
+      goldGrowth: 1.5,       // ... each next copy this many times the last ("effectivenss shoudl ALSO cost stupid gold as end game gold sink")
+      prestige: 5,           // the first copy's Prestige held ...
+      prestigeGrowth: 1.25,  // ... each next copy this many times the last (tree.ts boostCost)
     },
     // D-0491: the gold-only repeatable branch on every building that is not production (its per-good boosts above are its
     // branch) nor housing (no effectiveness): each level +pct to the building's mods; placeholders for the balancer
@@ -168,7 +169,29 @@ export const P = {
       growth: 1.25,          // each next level costs this many times the last
       prestigeCap: 5,        // a Prestige building's levels are capped at this many a named step it stands at (Build counts as the first; the 2026-11-09 brief's settled lean)
     },
-    slotCopyStep: 0.5,       // balance.md: each further slot copy +50% (D-0300: unlimited Jobs, each costlier)
+    slotCopyGrowth: 1.5,     // D-0549 ("tile unlock cost and worker unlock cost should both have their price going up increasingly"): each further slot copy costs this many times the last, compounding (was balance.md's linear +50% a copy, slotCopyStep 0.5); placeholder for the balancer
+    // D-0549: every gatherer and workshop has tiles the workers' Base WP fills (tiles.ts); placeholders for the balancer
+    tile: {
+      start: 3,              // tiles a production building has when built
+      gold: 20,              // the first bought tile's gold (gold only: no Prestige, no goods)
+      growth: 1.25,          // each next tile costs this many times the last (compounding)
+      // D-0552 (the designer: "for these balance is less important than flavor, so dont necessitate it if it makes no sense lore wise"):
+      // the Job skill level a good's tiles need, by good (an unlisted good: none); placeholders for the balancer
+      // D-0552 table (RimWorld-strict, the designer: "like in rimworld for example strawberry needs skill req"), levels on the 1-20 scale
+      minSkill: {
+        flax: 2, flowers: 4, fruit: 6,                                                  // Farm (E-0200: flax 3 -> 2, the Clothing ration's only input waited up to 35 weeks)
+        wool: 3, honey: 6, beasts: 8,                                                   // Pasture (its hides ungated)
+        "Hunter's Lodge:hides": 3, fish: 4,                                             // Hunter's Lodge
+        'iron ore': 4, gems: 8,                                                         // Mine
+        rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 6, games: 5,   // Workshop (E-0200: games 6 -> 5, made 12-25 weeks later than ungated)
+        leather: 3, bandages: 3, boots: 4, 'belts and clasps': 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, // Tailor
+        cages: 4, 'iron tools': 5, steel: 7, glassware: 8, 'steel tools': 9, jewelry: 11, // Smithy
+        soap: 3, dye: 4, salve: 4, ink: 5, spirits: 5, liqueur: 7, potion: 8, medicines: 9, // Alchemy Lab
+        bread: 3, tea: 3, cheese: 4, beer: 4, wine: 7, sweets: 8, feast: 10,           // Kitchen
+        'strong fertilizer': 7,                                                         // Laboratory
+      } as Record<string, number>,
+      autoGold: 150,         // D-0549 ("auto: this is unlockable via a PAID research option"): the one global Auto tiles research node, gold only (no Prestige, so a shortfall never turns it off); open once a production building reaches step 2
+    },
     roomCopyStep: 0.25,      // balance.md: each further room or cell copy +25%
     targetStepWp: 40,        // D-0324 (Claude's reading): the listed "make until" choice raises a target by 40 WP of the good (40 wood, 10 iron)
     seedUnits: 3,            // balance.md: a raw gatherable's yield upgrade costs 3 units of that good (D-0305, D-0308)

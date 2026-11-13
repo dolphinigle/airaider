@@ -535,4 +535,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0550](D-0550-icons-and-minor-art-are-drawn-as-3x3-sheets-of-nine-from-one.md) | Icons and minor art are drawn as 3x3 sheets of nine from one gpt-image-2 low call (extends D-0400) | accepted | designer | 2026-11-13 |
 | [D-0551](D-0551-goods-icons-are-transparent-images-shared-by-the-tiles-and-e.md) | Goods icons are transparent images shared by the tiles and every goods icon | accepted | designer | 2026-11-13 |
 | [D-0552](D-0552-some-goods-need-a-minimum-skill-workers-are-assigned-to-tile.md) | Some goods need a minimum skill; workers are assigned to tiles automatically by a greedy plan | accepted | claude | 2026-11-13 |
+| [D-0553](D-0553-production-tiles-how-the-engine-builds-d-0549-one-plan-in-bu.md) | Production tiles: how the engine builds D-0549 (one plan in buildingWp, ticks removed, toggles on the workers' work, Auto planner, bot habits) | accepted | claude | 2026-11-13 |
 <!-- index:end -->

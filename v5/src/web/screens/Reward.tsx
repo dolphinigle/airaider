@@ -10,6 +10,7 @@ import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import type { SkillName } from '../../engine/data';
 import { canLevelUp, levelNote, freePens, freeRooms, housingFull, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
+import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { Rest } from './parts';
 import { LeanChips, TicketStar, BaseStar, UnitIcons } from '../icons';
@@ -51,7 +52,7 @@ function Loot({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
   return (
     <div className="rw-loot" data-testid="loot">
       <span className="k-chip lg t-gold rw-gold" role="img" {...tip(goldTip)}><span className="k-ic" aria-hidden="true">🪙</span><span className="k-n">+<CountUp n={shown} float={false} /></span></span>
-      {Object.entries(run.banked.goods).map(([g, n]) => <Chip key={g} icon={goodIcon(g)} n={n} tip={[g, 'brought home']} />)}
+      {Object.entries(run.banked.goods).map(([g, n]) => <Chip key={g} icon={<GoodIcon good={g} />} n={n} tip={[g, 'brought home']} />)}
       {run.banked.tickets.map(t => <TicketCard key={t.id} t={t} c={rv(t.id)} send={send} rare={rare.has(t.id)} />)}
       {more && waiting.map(t => <TicketCard key={t.id} t={t} c={rv(t.id)} send={send} />)}
       {waiting.length > 0 && <span data-testid="waiting"><Chip icon="🎴" n={waiting.length} text={more ? 'waiting ▴' : 'more waiting ▸'} onClick={() => setMore(x => !x)}

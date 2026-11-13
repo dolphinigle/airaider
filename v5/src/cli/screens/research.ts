@@ -11,7 +11,7 @@
 import type { GameState } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
 import {
-  GOALS, buildingTree, buyPreviewText, gaugeScale, choices, laneOf, libraryOpen, needsBar, prestigeInUse, previewBuy, readyCount, readyList, relicNode, researchMap,
+  GOALS, buildingTree, buyPreviewText, gaugeScale, choices, laneOf, libraryOpen, needsBar, prestigeInUse, previewBuy, readyCount, readyList, globalNodes, GLOBAL_LANE, researchMap,
   topBar, treeNodes, upkeep, upkeepState, type CostItem, type Goal, type RNode, type RTree,
 } from '../../engine/index';
 import { r1, type Render } from './common';
@@ -83,8 +83,7 @@ function lookLines(s: GameState, n: RNode, t: RTree | null): string[] {
 /** Find a node by its choice id or its name, in every building's tree (and the relic-slot research). */
 function findNode(s: GameState, word: string): { n: RNode; t: RTree | null } | null {
   const w = word.toLowerCase();
-  const rn = relicNode(s);
-  if (rn.choice === word || rn.name.toLowerCase() === w) return { n: rn, t: null };
+  for (const rn of globalNodes(s)) if (rn.choice === word || rn.name.toLowerCase() === w) return { n: rn, t: null };
   for (const b of Object.keys(BUILDINGS)) {
     const t = buildingTree(s, b);
     const n = treeNodes(t).find(x => x.choice === word || x.name.toLowerCase() === w || `${x.cmd?.t === 'buy' ? (x.cmd as { node: string }).node : x.key}`.toLowerCase() === w);
@@ -135,7 +134,7 @@ export const RESEARCH_SCREEN: Render = (s, viewArg) => {
         const t = c.state === 'built' ? '[v]' : c.state === 'researched' ? '[^]' : c.state === 'open' ? (c.badge.startsWith('◆') ? '[^]' : '[$]') : '[#]';
         out.push(`${'  '.repeat(c.depth + 1)}${c.parent && laneOf(c.parent) === l.name ? '└ ' : ''}${t} ${c.icon} ${c.building}${c.state === 'built' && c.tier > 1 ? ` (${c.stepName})` : ''} · ${c.line}${c.badge ? ` · ${c.badge}` : ''}`);
       }
-      if (l.name === 'Prestige') { const rn = relicNode(s); out.push(`    ${nodeLine(rn)}`); }
+      for (const rn of globalNodes(s).filter(n => GLOBAL_LANE[n.key] === l.name)) out.push(`    ${nodeLine(rn)}`);
     }
     return out;
   }

@@ -12,6 +12,7 @@ import { JOBS } from '../../engine/data';
 import { P, TYPE_GLYPH, awayIds, choices, isHalt, marketMult, merchantStall, projectDims, slotName, ticketNo, unitStar, unplacePreview } from '../../engine/index';
 import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
+import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn } from '../ui';
 import { IconKey, LeanChips, StarRow, TicketStar, starNum } from '../icons';
 import { Badge, Chip, NodeCard, Panel, Popover, PortraitCard, ScreenHead, Slot, Tabs, num, tip, type NodeState, type TipLines } from '../kit';
@@ -82,7 +83,7 @@ function WareCard({ s, w, c, send }: { s: GameState; w: Ware; c: Choice | undefi
   return (
     <span className={`mk-ware${w.premium ? ' prem' : ''}`}>
       <NodeCard size="sm" state={state} testid={`ware-${w.kind}`} tip={w.premium ? [...lines, 'Premium'] : lines}
-        icon={t ? <TicketBack t={t} /> : goodIcon(w.good ?? '')}
+        icon={t ? <TicketBack t={t} /> : <GoodIcon good={w.good ?? ''} />}
         badge={w.premium && !w.sold ? { kind: 'new', tip: ['Premium', 'a better star than the plain wares'] } : undefined}
         title={t ? <LeanChips leans={t.leans} material={t.kind === 'material'} /> : <span className="mk-qty">×{num(o.qty)}</span>}
         effect={w.sold ? undefined : <ChoiceBtn c={c} send={send} kind={`small${c ? ' go' : ''}`} why={o.why ?? 'Not now'}>🪙{o.price}</ChoiceBtn>} />

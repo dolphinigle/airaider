@@ -1,0 +1,17 @@
+
+ RUN  v2.1.9 /home/irvan/airaider-tiles/v5
+
+ ✓ test/tiles.test.ts (16 tests) 109ms
+ ✓ test/wp-golden.test.ts (6 tests) 190908ms
+   ✓ E-0161 golden: the WP refactor keeps today's numbers > seed 1: 60 weeks of output, eff, Prestige, Morale, needs, gold and stock match 37848ms
+   ✓ E-0161 golden: the WP refactor keeps today's numbers > seed 2: 60 weeks of output, eff, Prestige, Morale, needs, gold and stock match 50099ms
+   ✓ E-0161 golden: the WP refactor keeps today's numbers > seed 3: 60 weeks of output, eff, Prestige, Morale, needs, gold and stock match 33897ms
+   ✓ E-0161 golden: the WP refactor keeps today's numbers > seed 4: 60 weeks of output, eff, Prestige, Morale, needs, gold and stock match 11131ms
+   ✓ E-0161 golden: the WP refactor keeps today's numbers > seed 5: 60 weeks of output, eff, Prestige, Morale, needs, gold and stock match 34216ms
+   ✓ E-0161 golden: the WP refactor keeps today's numbers > seed 6: 60 weeks of output, eff, Prestige, Morale, needs, gold and stock match 23715ms
+
+ Test Files  2 passed (2)
+      Tests  22 passed (22)
+   Start at  14:41:51
+   Duration  192.46s (transform 706ms, setup 0ms, collect 1.05s, tests 191.02s, environment 0ms, prepare 125ms)
+
