@@ -560,4 +560,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0578](D-0578-natural-weapons-is-dealt-to-every-race-for-non-beastfolk-it-.md) | Natural weapons is dealt to every race; for non-beastfolk it is a mid-fight transformation | superseded → D-0580 | designer | 2026-11-13 |
 | [D-0579](D-0579-the-natural-weapons-style-is-written-natural-weapons-transfo.md) | The Natural weapons style is written Natural weapons / Transformation | superseded → D-0580 | designer | 2026-11-13 |
 | [D-0580](D-0580-natural-weapons-for-the-beast-races-beast-form-for-the-other.md) | Natural weapons for the beast races, Beast form for the others: two Melee styles dealt by race | accepted | designer | 2026-11-13 |
+| [D-0581](D-0581-image-work-uses-the-openai-batch-api-half-price-only-in-game.md) | Image work uses the OpenAI Batch API (half price); only in-game on-demand generation calls the API directly | accepted | designer | 2026-11-13 |
 <!-- index:end -->

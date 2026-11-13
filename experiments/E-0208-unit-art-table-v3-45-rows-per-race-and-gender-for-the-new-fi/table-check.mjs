@@ -1,0 +1,55 @@
+// E-0208 code check for the v3 unit-art tables: node table-check.mjs [race-gender ...]   (default: every file in table/)
+// Prints problems per table and exits 1 when any table has one. Counts are checked against quotas-v3.json (+-1 per category).
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const here = path.dirname(fileURLToPath(import.meta.url));
+const Q = JSON.parse(fs.readFileSync(path.join(here, 'quotas-v3.json'), 'utf8'));
+const keysFor = t => Q.keys.filter(k => !k.races || k.races.includes(t.split('-')[0])).map(k => k.key); // D-0580: natural-weapons for beasts, beast-form for the others
+const FIELDS = ['key', 'skill', 'class', 'from', 'action', 'name', 'body', 'archetype_family', 'twist', 'personality', 'expression', 'clothing_family', 'clothing_subtype', 'clothing', 'colors', 'furry', 'gear', 'change'];
+const FUR = { 'catkin-man': ['furry', 'ears'], 'wolfkin-man': ['furry', 'ears'], 'dragonkin-man': ['scales'], 'catkin-woman': ['ears'], 'wolfkin-woman': ['ears'], 'dragonkin-woman': ['horns'] };
+const want = process.argv.slice(2);
+const files = (want.length ? want : fs.readdirSync(path.join(here, 'table')).filter(f => f.endsWith('.json')).map(f => f.replace(/\.json$/, '')));
+let bad = 0;
+const twists = {};
+for (const t of files) {
+  const p = [], file = path.join(here, 'table', t + '.json');
+  if (!fs.existsSync(file)) { console.log(t, 'MISSING'); bad++; continue; }
+  let rows;
+  try { rows = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { console.log(t, 'BAD JSON', e.message); bad++; continue; }
+  if (!Array.isArray(rows)) rows = rows.rows;
+  const q = Q.tables[t];
+  if (!q) { console.log(t, 'no quota for this table'); bad++; continue; }
+  const KEYS = keysFor(t), keys = rows.map(r => r.key);
+  for (const k of KEYS) if (!keys.includes(k)) p.push(`missing key ${k}`);
+  for (const k of keys) if (!KEYS.includes(k)) p.push(`unknown key ${k}`);
+  if (rows.length !== 45) p.push(`${rows.length} rows, want 45`);
+  if (new Set(keys).size !== keys.length) p.push('duplicate keys');
+  for (const r of rows) {
+    for (const f of FIELDS) if (!(f in r)) p.push(`${r.key}: no field ${f}`);
+    const def = Q.keys.find(k => k.key === r.key);
+    if (def && (r.skill !== def.skill || r.class !== def.class)) p.push(`${r.key}: skill/class should be ${def.skill}/${def.class}`);
+    if (!(r.body in q.body)) p.push(`${r.key}: body "${r.body}" not one of ${Object.keys(q.body).join(', ')}`);
+    if (!(r.clothing_family in q.clothing)) p.push(`${r.key}: clothing_family "${r.clothing_family}" not one of ${Object.keys(q.clothing).join(', ')}`);
+    if (!Array.isArray(r.colors) || r.colors.length !== 3 || r.colors.some(c => !Array.isArray(c) || !/^#[0-9a-f]{6}$/i.test(c[1] ?? ''))) p.push(`${r.key}: colors must be three [name, "#rrggbb"]`);
+    const fur = FUR[t] ?? ['none'];
+    if (!fur.includes(r.furry)) p.push(`${r.key}: furry "${r.furry}" not allowed here (${fur.join('/')})`);
+    if (!['keep', 'edit', 'new'].includes(r.action)) p.push(`${r.key}: action must be keep, edit or new`);
+    if (/petite|loli|child|teen|young girl|young boy|hatchling/i.test(JSON.stringify(r))) p.push(`${r.key}: youthful word`);
+    (twists[(r.twist ?? '').toLowerCase().trim()] ??= []).push(`${t}/${r.key}`);
+  }
+  if (/^(catkin|wolfkin)-man$/.test(t)) { const e = rows.filter(r => r.furry === 'ears').length; if (e > 2) p.push(`${e} ears-only men, max 2`); }
+  if (/^(catkin|wolfkin|dragonkin)-man$/.test(t) && rows.some(r => r.body === 'mature')) p.push('no mature kemono');
+  for (const [f, qq] of [['body', q.body], ['clothing_family', q.clothing]]) {
+    const c = {}; for (const r of rows) c[r[f]] = (c[r[f]] ?? 0) + 1;
+    for (const [k, n] of Object.entries(qq)) if (Math.abs((c[k] ?? 0) - n) > 1) p.push(`${f} ${k}: ${c[k] ?? 0}, want ${n} (+-1)`);
+  }
+  const fam = {}; for (const r of rows) fam[r.archetype_family] = (fam[r.archetype_family] ?? 0) + 1;
+  for (const [k, n] of Object.entries(fam)) if (n > 6) p.push(`archetype ${k}: ${n}, max 6`);
+  const names = rows.map(r => r.name); if (new Set(names).size !== names.length) p.push('duplicate names');
+  console.log(t, p.length ? `${p.length} problem(s)` : 'ok'); for (const x of p) console.log('  ' + x);
+  bad += p.length ? 1 : 0;
+}
+const dup = Object.entries(twists).filter(([k, v]) => k && v.length > 1);
+if (dup.length) { console.log('twists repeated word for word:'); for (const [k, v] of dup) console.log(`  "${k}": ${v.join(', ')}`); bad++; }
+process.exit(bad ? 1 : 0);
