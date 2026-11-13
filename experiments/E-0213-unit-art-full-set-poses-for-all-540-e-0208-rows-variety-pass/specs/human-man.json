@@ -423,7 +423,7 @@
    "serious": "feet planted wide, the iron maul gripped upright in front of him in both fists, its head beside his face, the brows lowered in a sad, heavy glare to the right",
    "leisure": "sitting on the ground with his legs folded, the iron maul standing head-down beside his knee, pressing one tiny daisy between the pages of one small book with great care, a soft smile",
    "rest": {
-    "pose": "sitting cross-legged on the ground, the iron maul standing head-down against his knee, holding one thick slice of buttered bread in both big hands",
+    "pose": "crouched in a deep squat with his knees wide, the iron maul standing head-down against his knee, holding one thick slice of buttered bread in both big hands",
     "a": "a big careful bite",
     "b": "chewing slowly, eyes closed, content"
    },
@@ -563,9 +563,9 @@
    "serious": "feet planted wide, the halberd gripped upright before him in both hands, its axe blade beside his face, the short sword at his hip, the grin gone, bloodshot eyes narrowed to the right",
    "leisure": "sitting on the ground with one knee up, the halberd leaning upright against him, the short sword at his hip, pressing one cold pewter tankard to his aching forehead, eyes shut",
    "rest": {
-    "pose": "sitting cross-legged on the ground, the halberd standing upright against his shoulder, the short sword at his hip, his head held in both hands, groaning",
-    "a": "the head sunk into his hands, a long groan",
-    "b": "the head lifted, wincing at the light"
+    "pose": "lying curled on his side with his knees drawn up, one forearm over his eyes, groaning, the halberd laid behind him, the short sword at his hip",
+    "a": "a long groan, the forearm pressed over his eyes",
+    "b": "the forearm lifted, wincing at the light"
    },
    "work": {
     "trade": "Cooking",
@@ -983,7 +983,7 @@
    "serious": "bare feet planted wide, the anchor's chain wound round one fist, the iron anchor hanging short by his knee ready to swing, the laugh gone, a hard squint to the right",
    "leisure": "sitting on the ground with his legs folded, the iron anchor standing upright beside him, squeezing one small concertina on his knee, singing loudly",
    "rest": {
-    "pose": "sitting cross-legged on the ground, leaning back against the iron anchor standing upright behind him, holding one tin cup of rum",
+    "pose": "sitting with his legs stretched out and crossed at the ankle, leaning back against the iron anchor standing upright behind him, holding one tin cup of rum",
     "a": "a long swig",
     "b": "the cup lowered, smacking his lips with a happy sigh"
    },
@@ -1475,7 +1475,7 @@
    "serious": "feet planted wide, the rune staff gripped upright before him, frost crawling up its length, his breath steaming, an icy glare to the right",
    "leisure": "standing with his feet apart, the rune staff leaning upright against him, one tiny grey kitten peeking out of his fur mantle as he slips it a scrap of meat, scowling the other way",
    "rest": {
-    "pose": "sitting cross-legged on the ground, the rune staff standing upright against his shoulder, eating from one steaming bowl of porridge with a spoon",
+    "pose": "kneeling upright on his heels, back stiff, eating from one steaming bowl of porridge with a spoon, the rune staff standing upright against his shoulder",
     "a": "a spoonful blown on, steam fogging",
     "b": "eating, the scowl melting into contentment"
    },
@@ -1962,7 +1962,7 @@
    "serious": "feet planted wide, the kite shield raised to his chest, the gold mace drawn back at his shoulder, the kind eyes gone hard, the mouth set",
    "leisure": "sitting on his heels, the kite shield and the mace laid beside him, watering one small potted herb from one clay cup, a soft smile",
    "rest": {
-    "pose": "sitting cross-legged on the ground, the kite shield leaning upright against his back, the mace beside his knee, holding one mug of warm milk in both big hands",
+    "pose": "sitting on the kite shield laid flat on the ground, knees together and boots planted, the mace beside his boot, holding one mug of warm milk in both big hands",
     "a": "a slow sip",
     "b": "the mug lowered, a contented sigh, milk on his moustache"
    },
@@ -2174,7 +2174,7 @@
    "serious": "feet planted, the longsword held point-down before him in both hands, the green dragon spirit rearing beside his face with its jaws open, a cold glare to the right",
    "leisure": "standing with his weight on one hip, the longsword sheathed at his hip, the dragon tattoo quiet on his chest, tossing his gold signet ring and catching it, bored",
    "rest": {
-    "pose": "sitting cross-legged on the ground, the longsword sheathed at his side, peeling one orange with disdainful fingertips",
+    "pose": "sitting sideways with his legs folded to one side, back straight, the longsword sheathed at his side, peeling one orange with disdainful fingertips",
     "a": "a strip of peel pulled off",
     "b": "a segment eaten, the nose wrinkled"
    },
@@ -2244,7 +2244,7 @@
    "serious": "feet planted, one hand gripping the war-hound's studded collar as its hackles rise and its teeth bare, both staring hard to the right",
    "leisure": "standing with his feet braced, tugging one end of a knotted rope as the war-hound pulls the other end in its jaws, laughing",
    "rest": {
-    "pose": "sitting cross-legged on the ground, the war-hound lying by his knee, sharing one sausage with it",
+    "pose": "sitting sprawled back against the waist-high war-hound lying beside him, knees bent and boots planted, sharing one sausage with it",
     "a": "biting one end of the sausage",
     "b": "the hound taking the other end, him smiling"
    },
@@ -2453,7 +2453,7 @@
    "serious": "feet planted wide, the pine caber hugged upright against his chest in both arms, knees bent and braced, the grin gone, a focused stare to the right",
    "leisure": "standing with his feet apart, the pine caber leaning upright beside him, holding up one blue prize ribbon at chest height, grinning at it proudly",
    "rest": {
-    "pose": "sitting cross-legged on the ground, the pine caber leaning upright against his shoulder, gnawing one roast ham hock",
+    "pose": "standing with one shoulder leaned on the pine caber planted upright beside him, his feet crossed at the ankle, gnawing one roast ham hock",
     "a": "a big tearing bite",
     "b": "chewing, a happy hum"
    },
@@ -3154,7 +3154,7 @@
    "serious": "feet planted wide, the iron-bound tome held open before him in both hands like a shield, its glowing pages facing right, a thunderous frown",
    "leisure": "sitting on his heels, the iron-bound tome beside him, his nose buried in one small old book, sniffing its pages, eyes closed in bliss",
    "rest": {
-    "pose": "sitting cross-legged on the ground, the iron-bound tome open on his knees, nibbling one shortbread biscuit",
+    "pose": "sitting on the ground with one knee up, the iron-bound tome propped open against it, nibbling one shortbread biscuit",
     "a": "a small careful bite",
     "b": "brushing crumbs off the page"
    },
