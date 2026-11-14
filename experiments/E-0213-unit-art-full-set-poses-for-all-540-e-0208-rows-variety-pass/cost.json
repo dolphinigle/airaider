@@ -27164,5 +27164,47 @@
   },
   "syncPrice": 0.03493,
   "cost": 0.01746
+ },
+ {
+  "at": "2026-11-14T16:26:53.313Z",
+  "run": "wolf1",
+  "tag": "splash-wolfkin-man/two-handed-heavy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 890,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 890
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1329
+  },
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-14T16:27:44.068Z",
+  "run": "wolf1",
+  "tag": "sheet-wolfkin-man/two-handed-heavy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3734,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1878
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4112
+  },
+  "cost": 0.03558
  }
 ]
