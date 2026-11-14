@@ -8,10 +8,10 @@
 //   phase 'run'    go / go all / retreat (quest module); when run.result is set, settle() banks it and resolves the week
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
-import type { Choice, GameEvent, GameState, ReportAbout, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
-import { reportComments } from '../quest/dialogue';
+import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
+import { weekNotes } from './notes';
 import { consumeNeeds, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
-import { autoLevelUps, canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
+import { autoLevelUps, canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, NEED_BUILDING, type LeaveNeed } from '../data';
 import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
@@ -117,7 +117,17 @@ const LABEL: Partial<Record<ScreenName, string>> = {
 /** The phase's main screen, where `back` returns. */
 export const mainScreen = (s: GameState): ScreenName => s.screen.from ?? (s.phase === 'plan' ? 'base' : s.phase);
 
-/** Navigation choices for the current screen (ids: end, next, back, the screen names (a building card: research too), b<n> buildings, m<n> mercs, th<n> thralls, cpo<captive id number> a captive's card on the pens). */
+/** D-0601: the units a merc card switches through, in the roster's order: the mercs (m<n>), the thralls (th<n>) and, while the pens
+ *  stand, the penned captives (cpo<captive id number>); each with the id the roster (the pens) lists it under. */
+export function mercRing(s: GameState): { id: string; unit: string }[] {
+  return [
+    ...s.roster.mercs.map((m, i) => ({ id: `m${i + 1}`, unit: m.id })),
+    ...s.roster.thralls.map((m, i) => ({ id: `th${i + 1}`, unit: m.id })),
+    ...(pensOpen(s) ? s.roster.pens ?? [] : []).map(c => ({ id: `cpo${idNum(c.id)}`, unit: c.id })),
+  ];
+}
+
+/** Navigation choices for the current screen (ids: end, next, back, the screen names (a building card: research too), b<n> buildings, m<n> mercs, th<n> thralls, cpo<captive id number> a captive's card on the pens; a merc card also mprev and mnext, D-0601). */
 export function weekChoices(s: GameState): Choice[] {
   const out: Choice[] = [], sc = s.screen.name;
   if (s.phase === 'plan') {
@@ -130,6 +140,16 @@ export function weekChoices(s: GameState): Choice[] {
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
     if (sc === 'roster') s.roster.thralls.forEach((m, i) => out.push({ id: `th${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
+    // D-0601: the merc card switches to the other units (the roster's ids) and steps through them (mprev, mnext); `open` keeps its `from`
+    if (sc === 'merc') {
+      const ring = mercRing(s), n = ring.length, at = ring.findIndex(x => x.unit === s.screen.id), named = (u: string) => [...allUnits(s), ...(s.roster.pens ?? [])].find(m => m.id === u)?.name ?? u;
+      const open = (id: string, unit: string, label: string): Choice => ({ id, label, group: 'open', cmd: { t: 'open', screen: 'merc', id: unit } });
+      for (const x of ring) if (x.unit !== s.screen.id) out.push(open(x.id, x.unit, `Open ${named(x.unit)}`));
+      if (n > (at >= 0 ? 1 : 0)) {
+        const prev = ring[at >= 0 ? (at - 1 + n) % n : n - 1]!, next = ring[at >= 0 ? (at + 1) % n : 0]!;
+        out.push(open('mprev', prev.unit, `◀ Previous: ${named(prev.unit)}`), open('mnext', next.unit, `Next ▶: ${named(next.unit)}`));
+      }
+    }
     // D-0428 (ui-ai.md Pens): each captive's card opens from the pens (its id number: the list shrinks as captives leave)
     if (sc === 'pens' && pensOpen(s)) (s.roster.pens ?? []).forEach(c => out.push({ id: `cpo${idNum(c.id)}`, label: `Open ${c.name}'s card`, group: 'open', cmd: { t: 'open', screen: 'merc', id: c.id } }));
     // D-0428 (ui-ai.md Pens): the pens also open from the Captives' Yard's card and from a captive's card (its way back)
@@ -213,6 +233,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const contractLines = resolveContracts(s, ev);  // 7b. Merc loans pay their fee and skill XP (D-0405); the Supply and Relic deals made this week are listed
   const got = new Map(allUnits(s).map(m => [m.id, m.xp - (xp0.get(m.id) ?? m.xp)]));
   const leveled = autoLevelUps(s, ev);            // 7c. D-0544: every unit that can level up does, after this week's wages (the new wage from next week)
+  const metLines = metWeekEnd(s, ev);             // 7d. D-0605: a met Stranger whose wait is up leaves
 
   const made: Record<string, number> = {};
   for (const w of work) for (const [g, n] of Object.entries(w.made)) made[g] = (made[g] ?? 0) + n;
@@ -229,9 +250,10 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
     xp: reportXp(s, away, work, xp0, got, leveled, skillUps), // D-0540: each unit's XP this week and what it did; D-0544: its level-ups; D-0543: its skill-ups
     skillUps,
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...homeLines, ...hungerLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
+    rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...homeLines, ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
-  report.comments = reportComments(s, s.week, report.xp!); // D-0540: stock lines from the most notable weeks (flavor, D-0467)
+  report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   s.report = report;
   reportRequest(s);                               // D-0320: the report's speech bubbles, one AI call (none with the AI off)
   s.history.push(weekLog(s, report));
@@ -240,8 +262,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
 /**
  * D-0540: each merc's and thrall's week for the report: the merc XP weeklyXp added (`got`: 0 with the bar full or frozen; `before`
  * the XP before step 7), the bar after the week's level-ups and the next level's need, the level-ups (D-0544: `leveled`, from → to),
- * what it did (its work line, the quest, a loan, or idle) and what the week was about, most notable first: a level-up, hurt on the
- * quest, held by Morale, hungry or thirsty, the quest's result, then what it did.
+ * and what it did (its work line, the quest, a loan, or idle). What the dialogue speaks of is week/notes.ts (D-0600).
  */
 function reportXp(s: GameState, away: string[], work: WorkLine[], xp0: Map<string, number>, got: Map<string, number>, leveled: Record<string, { from: number; to: number }>, ups: ReportSkillUp[]): Record<string, ReportXp> {
   const run = away.length ? s.quest.run : null, loans = loanedOut(s), out: Record<string, ReportXp> = {};
@@ -249,14 +270,7 @@ function reportXp(s: GameState, away: string[], work: WorkLine[], xp0: Map<strin
     const before = xp0.get(m.id) ?? m.xp, bar = xpBar(m), w = work.find(x => x.unit === m.id), lv = leveled[m.id];
     const did: ReportDid = away.includes(m.id) ? 'quest' : loans.includes(m.id) ? 'loan' : !w ? 'idle' : w.note === 'lesson' ? 'lesson' : w.note === 'patient' ? 'patient' : 'work';
     const at = did === 'lesson' ? w?.skill : did === 'work' || did === 'patient' ? w?.building : did === 'quest' ? run?.quest.title : undefined;
-    const about: ReportAbout = lv ? 'leveled'
-      : ups.some(u => u.unit === m.id) ? 'skill'
-      : run?.injuries[m.id]?.length ? 'hurt'
-      : bar.blocked ? 'held'
-      : hungerStatus(m).length ? 'hungry'
-      : did === 'quest' ? (run?.result === 'win' ? 'win' : 'loss')
-      : did;
-    out[m.id] = { got: got.get(m.id) ?? 0, before, after: m.xp, need: bar.need, did, ...(at ? { at } : {}), about, ...(lv ? { leveled: lv } : {}) };
+    out[m.id] = { got: got.get(m.id) ?? 0, before, after: m.xp, need: bar.need, did, ...(at ? { at } : {}), ...(lv ? { leveled: lv } : {}) };
   }
   return out;
 }
@@ -277,6 +291,7 @@ function reportSkillUps(s: GameState, evs: GameEvent[]): ReportSkillUp[] {
 export function startNextWeek(s: GameState, ev: GameEvent[]): void {
   s.week++;
   s.tally = {};
+  delete s.raised;                                // D-0600: the report's dialogue read last week's
   newWeekRoster(s);
   drawEvents(s, ev);                              // D-0406: this week's events, before the board, Inn and Market are made
   nextWeekQuest(s, ev);
@@ -465,7 +480,7 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     relicsPlaced: s.roster.relics.filter(x => x.slot).length,
     goodsMade: Object.values(r.made).reduce((a, b) => a + b, 0), goodsUsed: Object.values(r.used).reduce((a, b) => a + b, 0),
     stockUnits: Object.values(s.stock).reduce((a, b) => a + b, 0), wages: r.wages,
-    quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '' } : null,
+    quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '', gold: run.paid ?? run.banked.gold } : null, // D-0600: gold, the rich quest's yardstick
     tally: { ...s.tally },
     events: (s.events?.active ?? []).map(a => a.id), hard: isHardWeek(s),
     ...(s.contracts && s.contracts.taken.gold + s.contracts.taken.supply + s.contracts.taken.loan + s.contracts.taken.relic + (s.contracts.taken.captive ?? 0) > 0 ? { contracts: { ...s.contracts.taken } } : {}),

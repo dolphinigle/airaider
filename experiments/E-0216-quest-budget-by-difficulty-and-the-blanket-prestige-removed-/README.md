@@ -1,5 +1,5 @@
 ---
-id: E-0215
+id: E-0216
 title: Quest budget by difficulty and the blanket Prestige removed: balance round
 date: 2026-11-14
 status: running           # planned | running | done | abandoned

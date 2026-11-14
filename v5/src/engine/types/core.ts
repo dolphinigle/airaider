@@ -3,7 +3,7 @@
 // Everything is plain JSON (ARCHITECTURE.md rule 2): no classes, Maps, Sets, functions or undefined-only fields.
 
 import type { RngState } from '../rng';
-import type { BaseCommand, BaseEvent, BaseState, Stock } from './base';
+import type { BaseCommand, BaseEvent, BaseState, RungPaid, Stock } from './base';
 import type { RosterCommand, RosterEvent, RosterState } from './roster';
 import type { QuestCommand, QuestEvent, QuestState } from './quest';
 import type { FightEvent } from './fight';
@@ -51,6 +51,7 @@ export interface GameState {
   report: WeekReport | null; // the last resolved week, shown on the Base report
   history: WeekLog[];      // one line per resolved week: the bench's progress metrics (D-0321)
   tally: Tally;            // this week's progress events (balance.md §2), counted by each module with util.tally(); reset each week
+  raised?: { building: string; built: boolean }[]; // D-0600: this week's buildings built (or raised a tier), for the report's dialogue only; reset each week
   nextId: number;          // id counter for everything the game makes (mercs, tickets, relics, Materials, quests, wares)
 }
 
@@ -106,22 +107,26 @@ export interface WeekReport {
   lines: string[];                       // anything else worth a line (level-ups ready, deaths, Inn recruits …)
   events?: string[];                     // D-0406: the titles of this week's events (absent on an old save's report)
   xp?: Record<string, ReportXp>;         // D-0540: each merc's and thrall's week, by unit id (absent on an old save's report)
-  comments?: ReportComment[];            // D-0540: 2–3 stock lines from the units with the most notable week (flavor only, D-0467)
+  notes?: ReportNote[];                  // D-0600: the week's speakers: each held merc first (D-0607), then the 2–3 most notable things, each with its speaker (flavor only, D-0467)
   skillUps?: ReportSkillUp[];            // D-0543: each skill a merc or thrall raised this week (from the week's skillUp events)
+  rungs?: RungPaid[];                    // D-0593: the Prestige rungs paid this week, in order (the popup; the line stays in lines)
 }
 /** D-0543: a skill that went up this week, from level `from` to `to`. */
 export interface ReportSkillUp { unit: string; skill: string; from: number; to: number }
 
 /** D-0540: what a unit did this week, the key of its report comment. */
 export type ReportDid = 'quest' | 'work' | 'lesson' | 'patient' | 'loan' | 'idle';
-/** D-0540: what the report comments on, most notable first (reportAbout). */
-export type ReportAbout = 'leveled' | 'skill' | 'hurt' | 'held' | 'hungry' | 'win' | 'loss' | 'lesson' | 'loan' | 'patient' | 'idle' | 'work';
+/** D-0600: what a report note is about, most notable first (week/notes.ts NOTE_RANK): its stock lines' key and the face's mood. */
+export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' | 'ticket' | 'rich' | 'skill' | 'win' | 'loss' | 'newcomer' | 'built' | 'hungry' | 'sank' | 'cheered'
+  | 'lesson' | 'loan' | 'patient' | 'idle' | 'work';
+/** D-0600: one of the week's notable things and who speaks of it: `why` in plain words, no numbers (the reason beside the bubble and the
+ *  AI's `about`), its rank (higher first) and the stock line said with the AI off or until its reply lands. */
+export interface ReportNote { unit: string; kind: NoteKind; why: string; rank: number; line: string }
 /** D-0540: a unit's merc XP this week (weeklyXp's `got`: 0 with the bar full or frozen), its bar before and after and the next level's need. */
 export interface ReportXp {
-  got: number; before: number; after: number; need: number | null; did: ReportDid; at?: string; about: ReportAbout;
+  got: number; before: number; after: number; need: number | null; did: ReportDid; at?: string;
   leveled?: { from: number; to: number }; // D-0544: the levels gained at the week's end (automatic level-ups)
 }
-export interface ReportComment { unit: string; about: ReportAbout; line: string }
 
 // ------------------------------------------------------------ history (the bench reads this; D-0321 progress metrics)
 
@@ -163,7 +168,7 @@ export interface WeekLog {
   goodsUsed: number;       // total units used this week (piles: stock above 20 weeks of use)
   stockUnits: number;      // total units in stock after the week
   wages: number;           // gold paid this week (piles: gold above 20 weeks of wages)
-  quest: { difficulty: string; level: number; outcome: string } | null;
+  quest: { difficulty: string; level: number; outcome: string; gold?: number } | null; // gold: what the quest paid home (D-0600: a rich quest beats the last few)
   tally: Tally;            // the week's progress events (balance.md §2)
   events?: string[];       // D-0406: the ids of this week's events (absent on an old save's line)
   hard?: boolean;          // D-0406: a hard week (a lost quest, an injury, a death or debt): the director's calm reads it

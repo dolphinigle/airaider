@@ -66,10 +66,12 @@ export interface Merc {
   worn?: WornEffect | null; // D-0431: what its equipped relic adds, a derived read of Relic.slot kept by base's syncWorn after every step
   speech?: string;         // D-0358: optional phrasing habit; empty means ordinary speech
   speechExamples?: string[]; // D-0361: two distinct short remarks
+  greeting?: string;       // D-0594: its first words to the leader on meeting (the recruit call); absent: the stock line (dialogue's greetingOf)
   speechExample?: string;  // legacy saves/queued replies; retained until a new pair is generated
   persona?: string;        // D-0339: temperament and individual twist; optional for older saves
   backstory: string;       // D-0341: short life-so-far bio (older saves keep their original text)
   joined: number;          // week hired or kept
+  metWeek?: number;        // D-0605: a met Stranger's first week of waiting (the week it was met; the next one when met after the week resolved); absent on an old save: counts from now
   ticket: string | null;   // the ticket it was revealed from (its text line)
   leans?: LeanResult[];    // D-0466: the ticket's leans as given, each with its strength roll and where a skill lean's star landed (the reveal shows them); absent or [] for a plain one
   dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a thrall's sale floor (balance.md)

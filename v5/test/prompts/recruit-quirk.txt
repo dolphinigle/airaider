@@ -2,45 +2,61 @@
 You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a wolfkin woman, once an officer.
-Traits: Wrathful, Lazy, Cruel, Sanguine.
+A character's card: a wolfkin man, once a merchant. How they were met: a drifter from the salt marsh.
+Traits: Lazy.
 Speech quirk: often ends a line with ", friend".
-They already know Doctor (wounds and sickness), Alchemy (potions and poisons).
+They already know Doctor (wounds and sickness), Athletics (climbing and running).
 They fight with Magic (battle spells).
-room: the style they prefer for their room, from: Martial, Tribal, Gothic.
-background: their exact former trade in one or two words, a specific kind of officer.
-name: a given name that fits them, starting with Dre.
-persona: two short sentences, under twenty-five words, the first starting "Thinks", the second "Proud of": who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.
-speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting" or "formal, polite".
-speechExamples: two plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist." Exactly one of them shows the quirk; the other is plain.
-bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.
+work: the other skill that fits them best, from: Nature (plants and weather), Artistry (art, song and show).
+room: their room's style, from: Ancient, Tribal, Japanese.
+background: their exact former trade in one or two words, a specific kind of merchant.
+name: a given name that fits them, starting with Li.
+persona: two short sentences, under twenty-five words, the first starting "Wants", the second "Thinks": who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+greeting: their first words, on meeting, to the leader of the mercenary company, in their tone and traits, maybe nodding to how they were met; one or two short sentences, under twenty words, no numbers.
+speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as "Hey cutie, checking up on me?" or "Boss! Got work for me?" or "Back again? I'm fine."; second a plain everyday remark, as "Oh, lovely, soup again!" Exactly one of the two shows the quirk.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
 Persona (Kind, Diligent): Loves a full table and a job done right.
 Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Once sold a partner for a horse and never looked back.
-Persona (Brave, Greedy): Wants the hardest fight and the biggest share. Thinks most people give up too early.
-Bio: A veteran mercenary who spent his career defending the town and training younger fighters.
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Proud, Kind): It's not like I want to join you or anything! But you saved me, so...
+Greeting (Gregarious, Greedy): You're the one paying? Then I'm all yours, boss.
 
 === schema
 {
  "type": "object",
  "additionalProperties": false,
  "required": [
+  "work",
   "room",
   "background",
   "name",
   "persona",
   "speech",
   "speechExamples",
-  "bio"
+  "bio",
+  "greeting"
  ],
  "properties": {
+  "work": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Nature",
+     "Artistry"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 1
+  },
   "room": {
    "type": "string",
    "enum": [
-    "Martial",
+    "Ancient",
     "Tribal",
-    "Gothic"
+    "Japanese"
    ]
   },
   "background": {
@@ -64,6 +80,9 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "maxItems": 2
   },
   "bio": {
+   "type": "string"
+  },
+  "greeting": {
    "type": "string"
   }
  }

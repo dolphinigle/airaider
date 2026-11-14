@@ -23,6 +23,7 @@ function mid(seed = 1, week = 40): GameState {
     'Bathhouse', 'Mess Hall', 'Tavern', 'Laundry', 'Infirmary', 'Inn', 'Market'].forEach((b, i) => { s.base.buildings[b] = makeBuilding(b, 10 + i); });
   for (const b of Object.keys(s.base.buildings)) s.base.output[b] = 2;
   s.roster.mercs[0]!.injuries.push({ name: 'Bruised', attr: 'CON', wp: 0, week: 1 });
+  s.events.keysDone = ['key.inn', 'key.market']; // D-0603: a mid-game base's key events fired long ago
   return s;
 }
 const draws = (s: GameState, week: number): string[] => { const c = copy(s); c.week = week; drawEvents(c, []); return c.events.active.map(a => a.id); };
@@ -63,7 +64,7 @@ describe('D-0406: the director schedule', () => {
   it('played through the real flow: the history lines carry the events of weeks 3 and 5', () => {
     let s = newGame({ seed: 4 }), guard = 0;
     while (s.week <= 6 && guard++ < 3000) s = step(s, autoPick(s, choices(s))!.cmd).state;
-    const ev = (w: number): string[] => s.history.find(h => h.week === w)!.events!;
+    const ev = (w: number): string[] => s.history.find(h => h.week === w)!.events!.filter(id => !id.startsWith('key.')); // D-0603: a key event comes on top
     expect(ev(1)).toEqual([]); expect(ev(2)).toEqual([]); expect(ev(4)).toEqual([]);
     expect(ev(3)).toHaveLength(1); expect(EVENT_BY_ID[ev(3)[0]!]!.good).toBe(true);
     expect(ev(5)).toHaveLength(1); expect(EVENT_BY_ID[ev(5)[0]!]!.good).toBe(false);

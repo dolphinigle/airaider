@@ -33,6 +33,7 @@ export {
   typeCost, typeCostText, typeLean, typeLeans, unitStar, unitTicketStar, unitWorth,
   // D-0474 (roster/starup.ts): Skill Star-up's rows, cost and words for both UIs
   starUpCost, starUpId, starUpLabel, starUpLines, starUpOpen, starUpRows, starUpTier,
+  metLastWeek, metWeeksLeft, // D-0605
   bestSkill, styleOf, styleText, ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillXpToReach, unitSummary, unknownValue, wage, wareOffer, workingLevel, xpBar, skillBar, supportLevel, xpToNext,
 } from './roster';
 export { TRAINING, activeLessons, lessonFor, lessonLine, lessonNote, lessonStatus, lessonsOf, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf, weeksText } from './base';
@@ -58,11 +59,11 @@ export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './b
 export { checkChance, checkPreview, gateChance, restClear, shownSquad, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, worldView } from './quest';
 export { attackType, estimateFight, estimateQuest, fightMerc, fighterView, makeFoes, matchups, nextFight, oddsText, placeBonus, placeRule, power, quickQuest, restOfRun, rulesOf, traitWants } from './fight';
 export type { FighterView, Matchup } from './fight';
-export { goodsView, hungerPreview, idleUnits, mainScreen, medicineNote, needNotes, prestigeBreakdown, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
+export { goodsView, hungerPreview, idleUnits, mainScreen, medicineNote, mercRing, needNotes, prestigeBreakdown, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';
 // ui-language.md sections 5, 6 and 9 (week/views.ts): the gauges' and costs' reads (the projection with Morale, the level gate, a building's key number, the Prestige track, a cost's chips, the Pit's XP)
 export { buildingWp, weekTiles, figText, raisesOf, raisesText, autoPaint, lastGood, planTiles, recipesAt, tilePrice, tileTotals, tileYield } from './base';
-export { assignAdd, assignEffect, buildingKey, tileView, workNote, workText, costView, levelGate, levelNote, levelSummary, levelUpPreview, moraleBreakdown, moraleParts, moraleSources, needScore, pitXp, prestigeBar, previewMorale, unmetMercs } from './week/views';
+export { assignAdd, assignEffect, buildingKey, tileView, workNote, workText, costView, levelGate, levelNote, levelGain, levelSummary, levelUpPreview, moraleBreakdown, moraleParts, moraleSources, needScore, pitXp, prestigeBar, previewMorale, unmetMercs } from './week/views';
 export type { AssignEffect, TileCell, TileGood, TileView, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleBreakdown, MoraleBreakdownRow, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung } from './week/views';
 // research-screen.md (week/research.ts): the Research screen's view models (building trees, the map, Ready now, the needs bar, buy previews, upkeep)
 export {
@@ -71,10 +72,11 @@ export {
 } from './week/research';
 export type { Branch, BuyPreview, Goal, KeyInfo, KeyKind, Lane, MapCard, MapLane, NeedChip, NeedsBar, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';
 export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, payFactor, payRule, relicMatches, relicPrice, supplyUnit } from './contracts';
-export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
+export { EVENTS, KEY_EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventChip, EventDef } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';
-export { rewardComment, reportComment, reportComments, reportTalk, type ReportTalk } from './quest/dialogue';
+export { mercCardLine, greetingOf, rewardComment, reportComment, reportTalk, type ReportTalk } from './quest/dialogue';
+export { weekNotes } from './week/notes';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts'> = {
@@ -94,7 +96,7 @@ const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'pl
 export function newGame(opts: NewGameOpts): GameState {
   const s: GameState = {
     v: 5, seed: opts.seed, rng: seedRng(opts.seed), week: 1, phase: 'plan', screen: { name: 'board' },
-    gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [] }, contracts: newContracts(), calendar: { startAt: P.calendar.startAt },
+    gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [], keysDone: [] }, contracts: newContracts(), calendar: { startAt: P.calendar.startAt },
     report: null, history: [], tally: {}, nextId: 1,
   };
   s.roster.mercs = starters(s);

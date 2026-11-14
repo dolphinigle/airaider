@@ -23,7 +23,11 @@ export interface EventDef {
   target: string;          // what it bends: `building:<name>`, `need:<name>`, `quest`, `market`, `inn`, `infirmary`, `free:<what>`; one event per target a week, none repeated within P.events.targetRepeatWeeks
   effect: EventEffect;
   flavor: string;          // the fallback flavour line (the AI may write one later)
+  times?: number;          // D-0603: a free recruit's count (default 1): the Inn's opening gives two
 }
+
+/** D-0603: a key event: fires once a game, the week after its milestone (the building first stands), on top of the week's draw. */
+export interface KeyEventDef extends EventDef { milestone: { built: string } }
 
 /** [building, down mild, down strong, up mild, up strong] (design/events.md "Names: production buildings"). */
 const BUILDING_NAMES: [string, string, string, string, string][] = [
@@ -86,4 +90,17 @@ function build(): EventDef[] {
 }
 
 export const EVENTS: readonly EventDef[] = build();
-export const EVENT_BY_ID: Readonly<Record<string, EventDef>> = Object.fromEntries(EVENTS.map(e => [e.id, e]));
+
+/**
+ * D-0603 (designer: "a one time event that happens when inn is first opened (free recruits)", "same with market", "(it happens
+ * the next week)"): the key events, one row each. Never in the weekly draw (EVENTS); the director fires each once (keysDone).
+ * Its `target` keeps the week's draw off the same target that week (one event per target a week).
+ */
+export const KEY_EVENTS: readonly KeyEventDef[] = [
+  { id: 'key.inn', title: 'The Inn Opens', good: true, key: 'freeRecruit', target: 'inn', milestone: { built: 'Inn' }, effect: { kind: 'freeRecruit' }, times: 2,
+    flavor: 'Word of a new Inn travels the roads, and two sellswords are first through the door, asking no fee to be met.' },
+  { id: 'key.market', title: 'Market Day', good: true, key: 'marketGood', target: 'market', milestone: { built: 'Market' }, effect: { kind: 'merchant' },
+    flavor: 'The new Market opens with a fair: a visiting merchant sets up a stall for the week, no Trader needed.' },
+];
+
+export const EVENT_BY_ID: Readonly<Record<string, EventDef>> = Object.fromEntries([...EVENTS, ...KEY_EVENTS].map(e => [e.id, e]));

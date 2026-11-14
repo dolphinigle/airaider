@@ -6,20 +6,20 @@
 // every other listed choice in the ⋯ menu. Thralls use the same card (Terror for Morale). Numbers come from engine reads
 // (levelGate, levelUpPreview, moraleParts, xpBar, skillBar, power, fightMerc, attrText, attrEffects, starUpRows, costView, hungerStatus, captivePrice).
 
-import { useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ATTRS, JOBS, MOVES, typeLabel, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import {
   P, ELEMENT_GLYPH, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
-  tenths, trainedLevel, unitStar, voiceExamples, wage, fighterView, type StarUpRow,
+  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, type StarUpRow,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
 import { CLASS_IMG, SKILL_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
-import { ChoiceBtn, Frames, Splash, type Send } from '../ui';
+import { ChoiceBtn, Frames, SpeechBubble, Splash, type Send } from '../ui';
 import { StarRow, TraitIcon } from '../icons';
 import { AttrIcon } from '../AttrIcon';
-import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, ScreenHead, Slot, num, tip } from '../kit';
+import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, PortraitCard, ScreenHead, Slot, num, tip } from '../kit';
 import { ATTR_DOES, ATTR_ICON, RelicSocket, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './merc.css';
@@ -58,12 +58,13 @@ function Art({ m }: { m: Merc }) {
   const has = !!mercImg(m, 'idle'), v2 = mercPlay(m, 'idle');
   return (
     <div className="mc-art">
-      <button type="button" className="mc-splash" aria-pressed={strip} aria-label={`${m.name}: show the poses`} disabled={!has} onClick={() => setStrip(x => !x)}
-        {...tip(has ? [m.name, 'Tap for the poses'] : [m.name])}>
+      {/* D-0609: the splash zooms (Splash's own press); the poses' corner loop shows the strip */}
+      <div className="mc-splash">
         <Splash m={m} name={m.name} className="mc-splashimg" />
-        {has && !v2 && <span className="mc-loop" aria-hidden="true">{POSES.map((p, i) => <img key={p} className="cell" src={mercImg(m, p)!} alt="" style={{ animationDelay: `${i * 1.2}s` }} />)}</span>}
-        {v2 && <span className="mc-loop v2" aria-hidden="true"><Frames play={v2} alt="" /></span>}
-      </button>
+        {has && <button type="button" className={`mc-loop${v2 ? ' v2' : ''}`} aria-pressed={strip} aria-label={`${m.name}: show the poses`} onClick={() => setStrip(x => !x)} {...tip([m.name, 'Tap for the poses'])}>
+          {v2 ? <Frames play={v2} alt="" /> : POSES.map((p, i) => <img key={p} className="cell" src={mercImg(m, p)!} alt="" style={{ animationDelay: `${i * 1.2}s` }} />)}
+        </button>}
+      </div>
       {has && strip && !v2 && <div className="mc-strip">{POSES.map(p => <img key={p} className="cell" src={mercImg(m, p)!} alt={p} {...tip([p])} />)}</div>}
       {v2 && strip && <div className="mc-strip v2">
         {ACTS.map(([a, label]) => <span key={a} className={`mc-act${a === 'attack' ? ' wide' : ''}`} {...tip([label])}><Frames play={mercPlay(m, a)!} alt={label} /></span>)}
@@ -90,12 +91,11 @@ function PowerEmblem({ s, m }: { s: GameState; m: Merc }) {
 }
 
 /** D-0344 and ui-language.md 4 (AI lines): the Bio, then the Persona, as one italic muted line cut to one line; the tip holds the
- * whole Bio and Persona, then (the merc card) the Voice and its example remarks. Nothing when the unit has none (older saves). */
-function Bio({ m, voice = false }: { m: Merc; voice?: boolean }) {
+ * whole Bio and Persona. Nothing when the unit has none (older saves). D-0598: the merc's own words are the card's speech bubble. */
+function Bio({ m }: { m: Merc }) {
   const line = [m.backstory, m.persona].filter(Boolean).join(' ');
   if (!line) return null;
-  const lines = [m.backstory, m.persona, voice && m.speech && `Voice: ${m.speech}`, ...(voice ? voiceExamples(m).map(t => `“${t}”`) : [])];
-  return <p className="mc-bio" data-testid="merc-bio" {...tip(lines)}>{line}</p>;
+  return <p className="mc-bio" data-testid="merc-bio" {...tip([m.backstory, m.persona])}>{line}</p>;
 }
 
 // ------------------------------------------------------------ the level block
@@ -305,13 +305,55 @@ function Relics({ s, cs, send, m }: Cs & { m: Merc }) {
   );
 }
 
+// ------------------------------------------------------------ D-0601: the switcher (the head strip)
+
+/** The ids of the switcher's listed choices (week's mercRing, mprev, mnext): the strip draws them, the ⋯ menu leaves them out. */
+const SWITCH_ID = /^(m\d+|th\d+|cpo\d+|mprev|mnext)$/;
+/**
+ * D-0601 (the designer: "quickly swap seeing other mercs from the merc detail screen"): the roster's faces in a strip (the one shown
+ * lit), ◀ ▶ at its ends, the ← → keys (not while typing or while an overlay is open). Every press is a listed open choice.
+ */
+function Switcher({ s, cs, send }: Cs) {
+  const ring = mercRing(s), here = s.screen.id, prev = byId(cs, 'mprev'), next = byId(cs, 'mnext');
+  const units = [...s.roster.mercs, ...s.roster.thralls, ...(s.roster.pens ?? [])];
+  const strip = useRef<HTMLDivElement>(null);
+  const keys = useRef({ prev, next, send }); keys.current = { prev, next, send };
+  useEffect(() => {
+    const key = (e: KeyboardEvent) => {
+      if ((e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') || e.altKey || e.ctrlKey || e.metaKey) return;
+      const t = e.target as HTMLElement | null;
+      if (t?.closest('input, textarea, select, [contenteditable="true"]') || document.querySelector('.k-layer')) return;
+      const c = e.key === 'ArrowLeft' ? keys.current.prev : keys.current.next;
+      if (c) { e.preventDefault(); keys.current.send(c); }
+    };
+    document.addEventListener('keydown', key);
+    return () => document.removeEventListener('keydown', key);
+  }, []);
+  useEffect(() => { strip.current?.querySelector<HTMLElement>('.k-pc.sel')?.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }, [here]);
+  if (!prev && !next) return null;
+  return (
+    <nav className="mc-switch" data-testid="merc-switch" aria-label="Switch unit">
+      {prev && <ChoiceBtn c={prev} send={send} kind="small mc-swarrow">◀</ChoiceBtn>}
+      <div className="mc-swstrip" ref={strip}>{ring.map(x => {
+        const m = units.find(u => u.id === x.unit), c = byId(cs, x.id);
+        if (!m) return null;
+        const on = x.unit === here;
+        return <span key={x.unit} className={`mc-swface${on ? ' on' : ''}${m.thrall ? ' thrall' : m.captive ? ' captive' : ''}`} data-testid="merc-switch-face" data-unit={x.unit}>
+          <PortraitCard m={m} size="xs" selected={on} onClick={c ? () => send(c) : undefined} tip={[m.name, m.captive ? 'captive' : `Level ${m.level}${m.thrall ? ' thrall' : ''}`, on ? 'shown' : '← → switch']} />
+        </span>;
+      })}</div>
+      {next && <ChoiceBtn c={next} send={send} kind="small mc-swarrow">▶</ChoiceBtn>}
+    </nav>
+  );
+}
+
 // ------------------------------------------------------------ the ⋯ menu
 
 /** Dismiss (two steps) and every listed choice this card draws no widget for (text parity). */
 function More({ cs, send, dm, name, handled }: { cs: Choice[]; send: Send; dm?: Choice; name: string; handled: string[] }) {
   const [at, setAt] = useState<HTMLElement | null>(null);
   const [sure, setSure] = useState(false);
-  const rest = cs.filter(c => c.id !== 'back' && !handled.includes(c.cmd.t));
+  const rest = cs.filter(c => c.id !== 'back' && !SWITCH_ID.test(c.id) && !handled.includes(c.cmd.t));
   if (!dm && !rest.length) return null;
   return (
     <>
@@ -337,6 +379,7 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
   return (
     <section className="screen">
       <ScreenHead title={<>{m.name} <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send} right={<More cs={cs} send={send} name={m.name} handled={['open']} />} />
+      <Switcher s={s} cs={cs} send={send} />
       <div className="mcard mc" data-testid="captive-card">
         <Art m={m} />
         <div className="mc-sheet">
@@ -350,7 +393,8 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
               </Slot>
             </span>
           </div>
-          <Bio m={m} voice />
+          <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
+          <Bio m={m} />
           <Attrs m={m} />
           <Skills s={s} cs={cs} send={send} m={m} />
           <Traits s={s} m={m} />
@@ -428,6 +472,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
     <section className="screen">
       <ScreenHead title={<>{m.name} <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send}
         right={<More cs={cs} send={send} dm={dm} name={m.name} handled={['levelUp', 'dismiss', 'placeRelic', 'unplaceRelic', 'starUp']} />} />
+      <Switcher s={s} cs={cs} send={send} />
       <div className="mcard mc">
         <Art m={m} />
         <div className="mc-sheet">
@@ -436,7 +481,8 @@ export function MercCard({ s, cs, send }: ScreenProps) {
             <Who s={s} m={m} />
             {!m.thrall && <PowerEmblem s={s} m={m} />}
           </div>
-          <Bio m={m} voice />
+          <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
+          <Bio m={m} />
           <LevelBlock s={s} m={m} lv={lv} send={send} />
           <Vitals m={m} />
           <Attrs m={m} />

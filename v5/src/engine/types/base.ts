@@ -165,10 +165,14 @@ export type BaseCommand =
 /** Where a relic sits. Housing has its slots in its rooms (D-0300); a merc's equipped relic slot is the merc's own (D-0427, D-0431). */
 export type RelicSlotRef = { kind: 'building'; building: string } | { kind: 'room'; index: number } | { kind: 'cell'; index: number } | { kind: 'equip'; unit: string };
 
+/** D-0593: a Prestige rung paid this week, for the report's popup (display only): its level, what it paid in words, a big prize or not,
+ * its kind and star, the good (goods), the relic's Type (relic) and where to find it now in words. */
+export interface RungPaid { at: number; reward: string; prize: boolean; kind: string; star: number; good?: string; type?: string; detail?: string }
+
 export type BaseEvent =
   | { t: 'built' | 'upgraded' | 'researched' | 'disabled' | 'enabled'; building: string; node?: string; text: string }
   | { t: 'produced'; building: string; good: string; amount: number; text: string }
   | { t: 'consumed'; good: string; amount: number; text: string }
   | { t: 'shortage'; good: string; text: string }
-  | { t: 'prestige'; held: number; inUse: number; text: string; milestone?: true } // milestone: a ladder rung was paid (D-0367)
+  | { t: 'prestige'; held: number; inUse: number; text: string; milestone?: true; rung?: RungPaid } // milestone: a ladder rung was paid (D-0367); rung: what it paid, for display (D-0593)
   | { t: 'morale'; unit: string; morale: number; level: number; text: string };

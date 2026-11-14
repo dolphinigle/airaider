@@ -1,6 +1,6 @@
-// E-0215 (copied from E-0207, extended: fight rows by difficulty, deaths): the fights of real auto-played games (the auto-player's squads, mods, relics and levels): fight length, the share of
+// E-0216 (copied from E-0207, extended: fight rows by difficulty, deaths): the fights of real auto-played games (the auto-player's squads, mods, relics and levels): fight length, the share of
 // fights reaching the clock by the squad's Spirit count, what the healers give back, and quest results by difficulty.
-// Run from v5/: npx tsx ../experiments/E-0215-*/games.ts [--seeds 2] [--weeks 60] [--set k=v,...]
+// Run from v5/: npx tsx ../experiments/E-0216-*/games.ts [--seeds 2] [--weeks 60] [--set k=v,...]
 import { P } from '../../v5/src/engine/params';
 import { choices, newGame, step } from '../../v5/src/engine/index';
 import { autoPick, boardOdds } from '../../v5/src/cli/policy';
@@ -18,7 +18,7 @@ const g = (): G => ({ n: 0, sec: [], clock: 0, won: 0, taken: 0, healed: 0 });
 const order = { n: 0, melee: 0, meleeFront: 0, rangedFront: 0 };
 const two = { squads: 0, withTwo: 0 };
 let deaths = 0;
-const odds = new Map<string, number[]>(); // E-0215: the shown board odds for the squad the auto-player would send, by difficulty and week band, once a week
+const odds = new Map<string, number[]>(); // E-0216: the shown board odds for the squad the auto-player would send, by difficulty and week band, once a week
 const by = new Map<string, G>(), quests = new Map<string, { n: number; win: number }>();
 for (let seed = 1; seed <= seeds; seed++) {
   let s: GameState = newGame({ seed }), guard = 0, diff = '';

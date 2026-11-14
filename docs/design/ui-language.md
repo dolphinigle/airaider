@@ -146,6 +146,12 @@ A side sheet on desktop (420px, right, `--panel`, `--sh2`), a bottom sheet on a 
 ### Modal: `<Modal open onClose title wide? />`
 The one overlay, for the Icon key and the AI log. The pull stage keeps its own dark stage, restyled on these tokens.
 
+### RewardPopup: `<RewardPopup open onClose title art? headline? lines? loud? wide? sound? button? onButton? />` (`v5/src/web/RewardPopup.tsx`)
+A special threshold reached (D-0593): a centred card on the dark stage surface, the title in gold, the big picture with turning rays and a burst behind it, the headline, small lines, any children, one big button. `loud` is a big prize (gold frame, bigger burst). It closes on its button, the backdrop, Esc or Enter, and scrolls inside itself when taller than the screen. Now: the Base report opens one a Prestige rung paid (`report.rungs`), then one for all the week's level-ups (celebrate pose, Lv from → to, HP / Power / wage gained, engine `levelGain`); each shows once a save's week. A key event (D-0603) opens one as its week opens, its button a Go to the screen it is used on (`onButton`) when that door is listed.
+
+### Splash zoom (D-0609, `v5/src/web/zoom.tsx`)
+A unit's splash art (the shared `Splash`: the merc card, a just-met card, the inspector, the Reward's cards) is a button (cursor `zoom-in`, Enter or Space): a click opens one popup with the art large at the left (the full body, up to 85vh, never past its natural size, never cropped) and the unit's own inspector card at the right (MercInspect or OtherInspect, its small splash hidden); on a phone the art is on top, the card under it, and the popup scrolls inside itself. It closes on the backdrop, × or Esc, and is display only. The press stops at the splash, so a clickable card around it (the Reward's victor card opens the unit card) does not also fire; the merc card's poses strip moved to its corner loop button. Faces keep their own press (D-0545).
+
 ### Popover: `<Popover anchor open onClose />`
 Anchored to the slot or button that opened it. It holds pickers (assign a worker, place a relic, choose a lesson). On a phone it becomes a bottom sheet.
 
@@ -169,6 +175,7 @@ A portrait-sized socket. Empty is a dashed `--edge` outline with `+`. Filled hol
 - **BuildingTile** (Base, Jobs, Report): square art full-bleed, a name plaque, one output Chip top-right, worker pips or drag slots bottom-left, status Badges.
 - **JobSlots** (`screens/JobSlots.tsx`; Building, Jobs): one row of Slots per Job, each filled slot a face with a skill-level badge and its small WP; `+` opens a Popover of the listed assign choices; × is the unassign choice. The Job's name and icon show only when the building has two or more Jobs.
 - **RelicSocket** (`parts.tsx`; Building, Merc, Housing): a Slot with the relic's stars, or the asked Type's icon when empty; the wants are icons in the tip; place and swap choices in a Popover with their fit and gain chips.
+- **Merc switcher** (Merc card head, D-0601): the roster's faces in a strip (mercs, then thralls, then penned captives; the shown one lit), ◀ ▶ at its ends and the ← → keys; listed choices (`m<n>`, `th<n>`, `cpo<n>`, `mprev`, `mnext`), so Back still returns where the card was first opened. On a phone the strip scrolls sideways.
 - **TicketCard** (Unknowns, Reward, Market): the pull screen's card back: kind icon, star row, lean chips.
 
 ## 4. Wording rules

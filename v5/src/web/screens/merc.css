@@ -2,19 +2,30 @@
    block (XP, Morale with its gold target tick), vitals, attribute tiles, ability tiles, skill bars, the trait grid and the relic
    sockets. Tokens only (tokens.css); the kit parts keep their own look (kit.css). `.mcard.mc` outranks base.css's old `.mcard`. */
 
+/* ---------------------------------------------------------------- D-0601 the switcher: the roster's faces, ◀ ▶ (a phone scrolls the strip) */
+.mc-switch { display: flex; align-items: center; gap: var(--s2); min-width: 0; margin: 0 0 var(--s3); }
+.mc-switch .mc-swarrow { flex: none; min-width: 40px; min-height: 40px; font-size: var(--t-md); }
+.mc-swstrip { flex: 0 1 auto; min-width: 0; display: flex; gap: var(--s2); overflow-x: auto; overscroll-behavior-x: contain; padding: 6px 6px 8px; scrollbar-width: thin;
+  background: var(--card); border: 1px solid var(--hair); border-radius: var(--r-lg); }
+.mc-swface { flex: none; display: grid; }
+.mc-swface .k-pc.xs { --pcs: 40px; }
+.mc-swface:not(.on) .k-pc-face { opacity: .78; }
+.mc-swface:not(.on) .k-pc:hover .k-pc-face { opacity: 1; }
+.mc-swface.on .k-pc-face { box-shadow: 0 0 10px 2px color-mix(in srgb, var(--focus) 70%, transparent); }
+.mc-swface:not(.thrall):not(.captive) + .mc-swface.thrall, .mc-swface:not(.captive) + .mc-swface.captive { margin-left: var(--s3); }
+
 .mcard.mc { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--s4); align-items: start; }
 
 /* ---------------------------------------------------------------- the splash column */
 .mc-art { position: sticky; top: calc(var(--res-top, 0px) + var(--s3)); display: grid; gap: var(--s2); }
 .mc-splash { position: relative; display: block; width: 100%; padding: 0; margin: 0; border: 1px solid var(--edge); border-radius: var(--r-lg);
-  background: none; cursor: pointer; box-shadow: var(--sh1); overflow: hidden; }
-.mc-splash:disabled { cursor: default; }
-.mc-splash:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  background: none; box-shadow: var(--sh1); overflow: hidden; }
 .mc-splashimg { width: 100%; aspect-ratio: 3 / 4; max-height: calc(100vh - var(--res-top, 0px) - var(--s6)); border-radius: var(--r-lg);
   background: radial-gradient(circle at 50% 40%, var(--brass-soft), var(--bg)); }
 /* the poses' idle loop: six cells stacked in the corner, each shown for a sixth of the loop */
 .mc-loop { position: absolute; right: var(--s2); bottom: var(--s2); width: var(--face-md); height: var(--face-md); border-radius: var(--r);
-  background: color-mix(in srgb, var(--panel) 80%, transparent); border: 1px solid var(--edge); overflow: hidden; pointer-events: none; }
+  background: color-mix(in srgb, var(--panel) 80%, transparent); border: 1px solid var(--edge); overflow: hidden; padding: 0; cursor: pointer; }
+.mc-loop:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .mc-loop img { position: absolute; left: 0; bottom: 0; height: 100%; width: auto; opacity: 0; animation: mc-pose 7.2s steps(1, end) infinite; }
 @keyframes mc-pose { 0% { opacity: 1; } 16.66% { opacity: 0; } 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .mc-loop img { animation: none; } .mc-loop img:first-child { opacity: 1; } }

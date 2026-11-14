@@ -289,6 +289,7 @@ export const P = {
   // ------------------------------------------------------------ mercs, thralls, relics (mercs.md, D-0298, D-0299, D-0304; balance.md "Mercs")
   roster: {
     maxLevel: 20,            // D-0291
+    metWeeks: 3,             // D-0605: a met Stranger waits this many weeks (the week it is met and two more), then leaves at the week's end
     // balance.md: XP to go from L to L+1 (index L) = 20 + 10(L − 1) + 2(L − 1)²; 6,308 from Lv 1 to 20
     xpToNext: [0, 20, 32, 48, 68, 92, 120, 152, 188, 228, 272, 320, 372, 428, 488, 552, 620, 692, 768, 848],
     workXp: 15,              // BT-007 / E-0102: 10 -> 15 (x1.5 with questXp and traineeXp: once Morale is no longer the wall the XP numbers pace the levels; mean level at week 20 3.6 -> 4.0 over 8 seeds, Morale-walled share 9 -> 11% over the first 60 weeks). balance.md: merc XP a week of home work, × (1 + workXpPerLevel × (L − 1))
@@ -495,8 +496,8 @@ export const P = {
     // the mods' modThreat, sizeThreat, foeHpScale and foeHitScale, as every fight), HP and damage together: a fight's share scales
     // both. Each normal fight takes budget ÷ (normal fights + bossShare), the boss fight bossShare of that (fight/index.ts fightShare).
     // Replaces difficultyThreat (easy 1, medium 0.97, hard 0.92 a fight, with 2 / 3 / 4 fights and the boss fight's HP × 1.4: about
-    // 2.4 / 3.3 / 4.0 plain fights of HP a quest). E-0215: fitted to the odds the game had (see there)
-    enemyBudget: { easy: 2.7, medium: 2.4, hard: 2.45 } as Record<string, number>,
+    // 2.4 / 3.3 / 4.0 plain fights of HP a quest). E-0216: fitted to the odds the game had (see there)
+    enemyBudget: { easy: 2.7, medium: 2.4, hard: 2.5 } as Record<string, number>,
     bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
     // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)
@@ -739,6 +740,8 @@ export const P = {
     dialogueChars: 60,       // D-0548
     quirkChance: 0.1,        // D-0548 (designer: "RARELY they should add speech quirks (engine triggered only)"): a recruit's chance of a dealt quirk
     quirkEvery: 3,           // D-0548: a quirk merc's report bubble carries the quirk on one week in this many, its run call on one quest in this many (hashed)
+    greetingWords: 22,       // D-0594: a met recruit's greeting, one or two short sentences (the prompt asks under twenty words; two words of slack)
+    greetingChars: 140,      // D-0594
     personaChars: 180,       // D-0548: a Persona's length cap (the belief and its flaw run longer than Bio's 140)
     dialogueReplies: 2,
     model: 'gpt-6-luna',     // D-0124: every Luna text call, reasoning effort low
@@ -749,7 +752,10 @@ export const P = {
     styleDeal: 3,            // sketch: a room's Style deal (D-0299: its race's Style about half the time) and a theme's Style deal (D-0303)
     traitDeal: 5,            // sketch: a theme's wanted-trait deal (D-0303: it picks 0–2)
     materialDeal: 3,         // sketch: each non-wild found quality's value deal at a Material's reveal, the engine's pick first (mercs.md: the merc picker, D-0299, D-0304, D-0427)
-    reportSpeakers: [2, 3],  // D-0320: the Base report's speech bubbles, two or three speakers (min, max)
+    reportSpeakers: [2, 3],  // D-0320: the Base report's speech bubbles, two or three speakers (min, max); D-0607: each held merc speaks on top
+    richQuest: 1.5,          // D-0600: a quest paying this many times the mean of the last richWeeks quests' gold is a rich quest the dialogue speaks of
+    richWeeks: 4,            // D-0600
+    moraleSwing: 1,          // D-0600: a Morale change this big in a week is something to talk about
   },
 };
 

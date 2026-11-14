@@ -1,7 +1,7 @@
-// E-0215 (copied from E-0207): E-0207 follow-up: solo fights on the quests a new game offers (week-1 boards of seeds 1-40: levels 1-3, squad 1, their real
+// E-0216 (copied from E-0207): E-0207 follow-up: solo fights on the quests a new game offers (week-1 boards of seeds 1-40: levels 1-3, squad 1, their real
 // battle mods, foe counts and boss nodes). Every Melee, Ranged and Magic move and the plain hit, at the founder's star (4½★, its
 // mods rolled at that star) and a plain recruit's (1½★); merc level = the quest level; each fight from full HP.
-// Run from v5/: npx tsx ../experiments/E-0215-*/solo.ts [--set k=v,...]
+// Run from v5/: npx tsx ../experiments/E-0216-*/solo.ts [--set k=v,...]
 import { P } from '../../v5/src/engine/params';
 import { newGame, fightMerc, maxHp } from '../../v5/src/engine/index';
 import { makeFoes, runFight } from '../../v5/src/engine/fight';

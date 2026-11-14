@@ -2,23 +2,24 @@
 You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: an orc woman, once a bandit.
-Traits: Scarred, Lazy.
-They already know Roguery (locks, traps and sneaking), Athletics (climbing and running).
-work: the two other skills that fit them best, from: Nature (plants and weather), Artistry (art, song and show), Negotiation (talk and bargains), Alchemy (potions and poisons).
-room: the style they prefer for their room, from: Martial, Ancient, Tropical.
-background: their exact former trade in one or two words, a specific kind of bandit.
-name: a given name that fits them, starting with Li.
-persona: one short sentence, under fifteen words, starting "Loves": who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.
-speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting" or "formal, polite".
-speechExamples: two plain everyday remarks in that tone, each three to eight words with no numbers, as "Fine. I will go." or "Oh, lovely, soup again!" or "After you, I insist."
-bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life up to now.
+A character's card: a wolfkin man, once a wizard. How they were met: a chained smuggler from the river docks.
+Traits: Deceitful, Stubborn.
+They already know Roguery (locks, traps and sneaking), Survival (tracking and the wild).
+work: the three other skills that fit them best, from: Alchemy (potions and poisons), Negotiation (talk and bargains), Nature (plants and weather), Tailoring (cloth and sewing), Athletics (climbing and running), Mining (digging and rock).
+room: their room's style, from: Martial, Tribal, Japanese.
+background: their exact former trade in one or two words, a specific kind of wizard.
+name: a given name that fits them, starting with Ma.
+persona: two short sentences, under twenty-five words, the first starting "Trusts", the second "Lost": who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+greeting: their first words, on meeting, to the leader of the mercenary company, in their tone and traits, maybe nodding to how they were met; one or two short sentences, under twenty words, no numbers. They are the company's captive now, so a captive's greeting: defiant, pleading or sullen, by their traits.
+speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as "Hey cutie, checking up on me?" or "Boss! Got work for me?" or "Back again? I'm fine."; second a plain everyday remark, as "Oh, lovely, soup again!"
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
 Persona (Kind, Diligent): Loves a full table and a job done right.
 Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Once sold a partner for a horse and never looked back.
-Persona (Brave, Greedy): Wants the hardest fight and the biggest share. Thinks most people give up too early.
-Bio: A veteran mercenary who spent his career defending the town and training younger fighters.
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Proud, Kind): It's not like I want to join you or anything! But you saved me, so...
+Greeting (Wrathful, captive): Cut these ropes and say that again.
 
 === schema
 {
@@ -32,7 +33,8 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "persona",
   "speech",
   "speechExamples",
-  "bio"
+  "bio",
+  "greeting"
  ],
  "properties": {
   "work": {
@@ -40,21 +42,23 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "items": {
     "type": "string",
     "enum": [
-     "Nature",
-     "Artistry",
+     "Alchemy",
      "Negotiation",
-     "Alchemy"
+     "Nature",
+     "Tailoring",
+     "Athletics",
+     "Mining"
     ]
    },
-   "minItems": 2,
-   "maxItems": 2
+   "minItems": 3,
+   "maxItems": 3
   },
   "room": {
    "type": "string",
    "enum": [
     "Martial",
-    "Ancient",
-    "Tropical"
+    "Tribal",
+    "Japanese"
    ]
   },
   "background": {
@@ -78,6 +82,9 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "maxItems": 2
   },
   "bio": {
+   "type": "string"
+  },
+  "greeting": {
    "type": "string"
   }
  }
