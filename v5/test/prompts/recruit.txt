@@ -9,29 +9,24 @@ They fight with Magic (battle spells).
 room: their room's style, from: Tribal, Gothic, Rustic.
 background: their exact former trade in one or two words, a specific kind of scholar.
 name: a given name that fits them, starting with Ma.
-Archetypes that fit them, each with the trait it shows:
-- lecher (Lazy): Flirty, shameless and charming; ogles everyone and flirts with anything.
-- laid-back (Lazy): Relaxed and carefree; nothing is worth hurrying or worrying over.
-- slacker (Lazy): Lazy, drowsy and unbothered; does the bare minimum and somehow gets away with it.
-- kamidere (Cruel): Utterly sure of their own superiority; expects devotion, not friendship.
-- snob (Cruel): Snobbish and dismissive of anyone beneath them, which is everyone.
-- blunt (Cruel): Says exactly what they think, always, and never softens a word.
+Archetypes that fit them, and how each talks:
+- lecher: openly admiring, a bit too keen; compliments your arms and your looks
+- laid-back: relaxed, "no rush"; tells you to slow down and take it easy
+- slacker: lazy drawl, yawns; asks how little work they can get away with
+- kamidere: slow and certain, like a ruler; expects thanks for joining
+- snob: sniffy and short; asks where you are from and who your family is
+- blunt: plain and direct; says exactly what they think of you, no softening
 archetypes: two of the six that are unlike each other, or one alone.
-persona: two or three words, four at most. With two, the first turned into a describing word, as "Stoic himbo". With one, one plain word in front for another personality trait of theirs (Lazy, Cruel) that it does not show, or the archetype alone.
-speech: how they talk: two plain tone words, then one verbal habit, as "sleepy, slow, trails off" or "loud, cheerful, calls everyone kiddo" or "flat, short, never asks twice".
-cares: the one small everyday thing they care about most, fitting their persona, two to four words, as "naps", "a fair wage", "a good fight", "clean boots", "their own looks", "whether people have eaten" or "being left alone".
-speechExamples: two lines of small talk with their habit, three to nine words each, about what they care about: first what they say when the leader looks in on them later (what they are doing right now, or a question back), as a shameless flirt who cares about the leader noticing them might say "Hey cutie, checking up on me?"; second an everyday remark.
-greeting: the first thing they say out loud to the leader of the mercenary company, a stranger they have just met. Everyday talk in very short sentences, opening the way their habit does, or with nothing. Then one thing they do, in the plainest words: their old trade, how they fight or one skill above, as "I cook" or "I'm good with a shield" (their name can wait). Then one ordinary remark or question about what they care about, said with their habit. In their own words it shows that they think this company needs them more than they need it. Their persona shows in how they talk. Eight to eighteen words.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger: one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
-Persona (Quiet, Honest; took the stoic for Quiet, himbo for Honest): Stoic himbo
-Persona (Calm, Kind; took deadpan snarker for Calm, sweetheart for Kind): Deadpan sweetheart
-Persona (Craven; took smug and opportunist, both Craven): Smug opportunist
-Persona (Calm, Cynical; took cynic for Cynical, kuudere for Calm): Cynical kuudere
-Persona (Gregarious, Deceitful; took genki for Gregarious, femme fatale for Deceitful): Genki femme fatale
-Persona (Brave, Gregarious; took blood knight for Brave, a word for Gregarious): Friendly blood knight
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
-Greeting (Hinedere foodie; dry, superior, starts with "hm"; cares about good food): Hm. So you're the boss. I shoot, and I cook better than whoever feeds you now.
+Greeting (Lazy delinquent): Yeah, I raised hogs. I can boss people around. I'm not lifting stuff, though.
+Greeting (Cynical saint): I look after animals, and people. Your lot look like they need it.
+Card line (Chuunibyou team mom): Fear me! ...Also, your soup's getting cold.
 
 === schema
 {
@@ -44,7 +39,6 @@ Greeting (Hinedere foodie; dry, superior, starts with "hm"; cares about good foo
   "archetypes",
   "persona",
   "speech",
-  "cares",
   "speechExamples",
   "bio",
   "greeting"
@@ -84,9 +78,6 @@ Greeting (Hinedere foodie; dry, superior, starts with "hm"; cares about good foo
    "type": "string"
   },
   "speech": {
-   "type": "string"
-  },
-  "cares": {
    "type": "string"
   },
   "speechExamples": {

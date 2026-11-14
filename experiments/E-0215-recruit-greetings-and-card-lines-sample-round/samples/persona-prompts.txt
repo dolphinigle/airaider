@@ -1,4 +1,4 @@
-######## recruit, one trait (Brave; man; stance heard you're hiring, named)
+######## recruit, one trait (Brave; man; named)
 === system
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
@@ -10,29 +10,24 @@ work: the three other skills that fit them best, from: Leadership (leading peopl
 room: their room's style, from: Elven, Rustic, Arabesque.
 background: their exact former trade in one or two words, a specific kind of wizard.
 name: a given name that fits them, starting with Ky.
-Archetypes that fit them, each with the trait it shows:
-- boisterous bruiser (Brave): Big, loud and jolly; loves a good fight, a good drink and good company.
-- tough survivor (Brave): Hard, wry and self-reliant; has lived through worse and expects to again.
-- big brother (Brave): Friendly older comrade who backs you up, advises you, and corrects you with a punch.
-- knight in shining armor (Brave): Noble, brave and honourable; protects the weak simply because it is right.
-- crusader (Brave): Fighting faithful; carries their creed into every battle, sword first.
-- cool guy (Brave): Unhurried and unflappable; nothing rattles them and nothing impresses them.
+Archetypes that fit them, and how each talks:
+- boisterous bruiser: big laugh, loud, "Ha!"; wants a drink and a friendly scrap
+- tough survivor: short, dry and unbothered; says they need little looking after
+- big brother: friendly and easy, calls you "buddy"; gives you a bit of advice
+- knight in shining armor: noble and earnest; asks who needs protecting around here
+- crusader: rousing and devout; blesses the weapons, asks when we march
+- cool guy: unhurried and relaxed, "sure"; shrugs, nothing impresses them
 archetypes: two of the six that are unlike each other, or one alone.
-persona: two or three words, four at most. With two, the first turned into a describing word, as "Stoic himbo". With one, the archetype alone.
-speech: how they talk: two plain tone words, then one verbal habit, as "sleepy, slow, trails off" or "loud, cheerful, calls everyone kiddo" or "flat, short, never asks twice".
-cares: the one small everyday thing they care about most, fitting their persona, two to four words, as "naps", "a fair wage", "a good fight", "clean boots", "their own looks", "whether people have eaten" or "being left alone".
-speechExamples: two lines of small talk with their habit, three to nine words each, about what they care about: first what they say when the leader looks in on them later (what they are doing right now, or a question back), as a sharp-eyed miser who cares about not wasting money might say "Who left the lamp on? That's oil."; second an everyday remark.
-greeting: the first thing they say out loud to the leader of the mercenary company, a stranger they have just met. Everyday talk in very short sentences, opening the way their habit does, or with nothing. Then their first name, then one thing they do, in the plainest words: their old trade or one skill above, as "I cook" or "I'm good with a shield". Then one ordinary remark or question about what they care about, said with their habit. In their own words it shows that they heard the company was hiring and came to ask. Their persona shows in how they talk. Eight to eighteen words.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger: their first name, one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
-Persona (Quiet, Honest; took the stoic for Quiet, himbo for Honest): Stoic himbo
-Persona (Calm, Kind; took deadpan snarker for Calm, sweetheart for Kind): Deadpan sweetheart
-Persona (Craven; took smug and opportunist, both Craven): Smug opportunist
-Persona (Calm, Cynical; took cynic for Cynical, kuudere for Calm): Cynical kuudere
-Persona (Gregarious, Deceitful; took genki for Gregarious, femme fatale for Deceitful): Genki femme fatale
-Persona (Brave, Gregarious; took blood knight for Brave, a word for Gregarious): Friendly blood knight
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
-Greeting (Cynical kuudere; flat, short, never asks twice; cares about being left alone): Tarn. I set traps. Is this going to take long?
+Greeting (Gyaru blood knight): Heyyy, I'm Tora! I do holy magic. Like, the hitting kind. We fighting soon?
+Greeting (Sadistic heartless sellsword): I'm strong and I don't mind hurting people. Day rate, up front.
+Card line (Diligent ice queen): Hold still. Don't thank me.
 
 === schema
 {
@@ -46,7 +41,6 @@ Greeting (Cynical kuudere; flat, short, never asks twice; cares about being left
   "archetypes",
   "persona",
   "speech",
-  "cares",
   "speechExamples",
   "bio",
   "greeting"
@@ -104,9 +98,6 @@ Greeting (Cynical kuudere; flat, short, never asks twice; cares about being left
   "speech": {
    "type": "string"
   },
-  "cares": {
-   "type": "string"
-  },
   "speechExamples": {
    "type": "array",
    "items": {
@@ -124,7 +115,7 @@ Greeting (Cynical kuudere; flat, short, never asks twice; cares about being left
  }
 }
 
-######## recruit, two traits (Proud, Kind; woman; stance sizing you up, not named)
+######## recruit, two traits (Proud, Kind; woman; not named)
 === system
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
@@ -137,29 +128,24 @@ battle: the way of fighting that fits them best, from: Magic (battle spells), Ra
 room: their room's style, from: Ancient, Gothic, Rustic.
 background: their exact former trade in one or two words, a specific kind of bandit.
 name: a given name that fits them, starting with Um.
-Archetypes that fit them, each with the trait it shows:
-- smug tease (Proud): Cheeky, smug and sassy; loves getting a rise out of you.
-- genius (Proud): Gifted and sharp, sure of it, and usually a step ahead of everyone.
-- chuunibyou (Proud): Grandiose and theatrical; convinced they hold secret powers and a dark destiny.
-- team mom (Kind): Fusses over everyone, feeds them, scolds them and keeps the group together.
-- sweetheart (Kind): Soft, forgiving and kind to everyone, but stubborn once they decide to protect someone.
-- gentle giant (Kind): Huge and fearsome-looking, but gentle, careful and slow to anger.
+Archetypes that fit them, and how each talks:
+- smug tease: sassy and smug, smirks; teases to make you squirm, asks if you're mad
+- genius: quick and confident, a bit impatient; has already worked it out
+- chuunibyou: grand, gives themselves a title in simple words; then says something ordinary
+- team mom: fussing; asks if you have eaten, tells you to sit up
+- sweetheart: soft and kind, never raises their voice; asks if you are hurt or cold
+- gentle giant: slow, soft and careful; worries about bumping into things or people
 archetypes: two of the six that are unlike each other, or one alone.
-persona: two or three words, four at most. With two, the first turned into a describing word, as "Stoic himbo". With one, one plain word in front for another personality trait of theirs (Proud, Kind) that it does not show, or the archetype alone.
-speech: how they talk: two plain tone words, then one verbal habit, as "sleepy, slow, trails off" or "loud, cheerful, calls everyone kiddo" or "flat, short, never asks twice".
-cares: the one small everyday thing they care about most, fitting their persona, two to four words, as "naps", "a fair wage", "a good fight", "clean boots", "their own looks", "whether people have eaten" or "being left alone".
-speechExamples: two lines of small talk with their habit, three to nine words each, about what they care about: first what they say when the leader looks in on them later (what they are doing right now, or a question back), as a sharp-eyed miser who cares about not wasting money might say "Who left the lamp on? That's oil."; second an everyday remark.
-greeting: the first thing they say out loud to the leader of the mercenary company, a stranger they have just met. Everyday talk in very short sentences, opening the way their habit does, or with nothing. Then one thing they do, in the plainest words: their old trade, how they fight or one skill above, as "I cook" or "I'm good with a shield" (their name can wait). Then one ordinary remark or question about what they care about, said with their habit. In their own words it shows that they have not decided about this company yet and want to know one thing first. Their persona shows in how they talk. Eight to eighteen words.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger: one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
-Persona (Quiet, Honest; took the stoic for Quiet, himbo for Honest): Stoic himbo
-Persona (Calm, Kind; took deadpan snarker for Calm, sweetheart for Kind): Deadpan sweetheart
-Persona (Craven; took smug and opportunist, both Craven): Smug opportunist
-Persona (Calm, Cynical; took cynic for Cynical, kuudere for Calm): Cynical kuudere
-Persona (Gregarious, Deceitful; took genki for Gregarious, femme fatale for Deceitful): Genki femme fatale
-Persona (Brave, Gregarious; took blood knight for Brave, a word for Gregarious): Friendly blood knight
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
-Greeting (Sleepy freeloader; sleepy, slow, trails off; cares about lunch and naps): Oh, hey... I'm Isra. I shoot a crossbow. Do you guys do lunch?
+Greeting (Deredere glutton): You saved me! Thank you! I'm Nello. I mix potions. Are you hungry? I'm starving.
+Greeting (Vengeful crusader): I was a ship's lookout. I've got good eyes. So who do you lot fight?
+Card line (Smug opportunist): Hey, Chief. Anyone paying more than you?
 
 === schema
 {
@@ -174,7 +160,6 @@ Greeting (Sleepy freeloader; sleepy, slow, trails off; cares about lunch and nap
   "archetypes",
   "persona",
   "speech",
-  "cares",
   "speechExamples",
   "bio",
   "greeting"
@@ -242,9 +227,6 @@ Greeting (Sleepy freeloader; sleepy, slow, trails off; cares about lunch and nap
   "speech": {
    "type": "string"
   },
-  "cares": {
-   "type": "string"
-  },
   "speechExamples": {
    "type": "array",
    "items": {
@@ -262,7 +244,7 @@ Greeting (Sleepy freeloader; sleepy, slow, trails off; cares about lunch and nap
  }
 }
 
-######## recruit, three traits (Proud, Cruel, Greedy; man; stance strictly business, named)
+######## recruit, three traits (Proud, Cruel, Greedy; man; named)
 === system
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
@@ -275,29 +257,24 @@ battle: the way of fighting that fits them best, from: Magic (battle spells), Ra
 room: their room's style, from: Tribal, Rustic, Elven.
 background: their exact former trade in one or two words, a specific kind of merchant.
 name: a given name that fits them, starting with Bri.
-Archetypes that fit them, each with the trait it shows:
-- showman (Proud): Flamboyant and dramatic; lives for applause and plays every moment to a crowd.
-- hinedere (Proud): Cynical, sarcastic and condescending; keeps sneering even after warming to you.
-- sadist (Cruel): Enjoys others' pain and mishaps; toys with people like a cat with mice.
-- kamidere (Cruel): Utterly sure of their own superiority; expects devotion, not friendship.
-- foodie (Greedy): Jolly, hungry and generous; happiest when everyone is well fed.
-- spoiled rich (Greedy): Pampered heir who has never once heard the word no.
+Archetypes that fit them, and how each talks:
+- showman: loud and theatrical, bows; asks if anyone is watching
+- hinedere: looks down on everyone, "Hm."; finds things beneath them
+- sadist: pleasant and calm; enjoys other people's small mishaps
+- kamidere: slow and certain, like a ruler; expects thanks for joining
+- foodie: judges the food; sure they cook better than you
+- spoiled rich: breezy and careless; surprised things cost money, asks for a servant
 archetypes: two of the six that are unlike each other, or one alone.
-persona: two or three words, four at most. With two, the first turned into a describing word, as "Stoic himbo". With one, one plain word in front for another personality trait of theirs (Proud, Cruel, Greedy) that it does not show, or the archetype alone.
-speech: how they talk: two plain tone words, then one verbal habit, as "sleepy, slow, trails off" or "loud, cheerful, calls everyone kiddo" or "flat, short, never asks twice".
-cares: the one small everyday thing they care about most, fitting their persona, two to four words, as "naps", "a fair wage", "a good fight", "clean boots", "their own looks", "whether people have eaten" or "being left alone".
-speechExamples: two lines of small talk with their habit, three to nine words each, about what they care about: first what they say when the leader looks in on them later (what they are doing right now, or a question back), as a shameless flirt who cares about the leader noticing them might say "Hey cutie, checking up on me?"; second an everyday remark.
-greeting: the first thing they say out loud to the leader of the mercenary company, a stranger they have just met. Everyday talk in very short sentences, opening the way their habit does, or with nothing. Then their first name, then one thing they do, in the plainest words: their old trade, how they fight or one skill above, as "I cook" or "I'm good with a shield". Then one ordinary remark or question about what they care about, said with their habit. In their own words it shows that it is a job: they want the terms settled. Their persona shows in how they talk. Eight to eighteen words.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger: their first name, one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
-Persona (Quiet, Honest; took the stoic for Quiet, himbo for Honest): Stoic himbo
-Persona (Calm, Kind; took deadpan snarker for Calm, sweetheart for Kind): Deadpan sweetheart
-Persona (Craven; took smug and opportunist, both Craven): Smug opportunist
-Persona (Calm, Cynical; took cynic for Cynical, kuudere for Calm): Cynical kuudere
-Persona (Gregarious, Deceitful; took genki for Gregarious, femme fatale for Deceitful): Genki femme fatale
-Persona (Brave, Gregarious; took blood knight for Brave, a word for Gregarious): Friendly blood knight
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
-Greeting (Sharp-eyed miser; quick, sharp, cuts herself off; cares about a fair wage, paid now): I'm Nolwen. I cook. What's the pay? No, tell me now.
+Greeting (Diligent ice queen): Sarveth. I set bones. I don't do small talk. What's the rate?
+Greeting (Masochist bad boy): Thanks for getting me out. I do fire magic. Got any fights? I don't mind getting hit.
+Card line (Sleepy freeloader): Mm... is it lunch yet?
 
 === schema
 {
@@ -312,7 +289,6 @@ Greeting (Sharp-eyed miser; quick, sharp, cuts herself off; cares about a fair w
   "archetypes",
   "persona",
   "speech",
-  "cares",
   "speechExamples",
   "bio",
   "greeting"
@@ -378,9 +354,6 @@ Greeting (Sharp-eyed miser; quick, sharp, cuts herself off; cares about a fair w
    "type": "string"
   },
   "speech": {
-   "type": "string"
-  },
-  "cares": {
    "type": "string"
   },
   "speechExamples": {

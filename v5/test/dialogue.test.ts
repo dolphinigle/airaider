@@ -2,9 +2,10 @@ import { describe, expect, it } from 'vitest';
 import { aiRequests, checkReply, greetingOf, mercCardLine, newGame, planRunRequest, rewardComment, step, type GameEvent, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
 import { dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
-import { applyAiText, dealStance, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest, STANCES } from '../src/engine/text';
+import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
+import { ARCHETYPES } from '../src/engine/roster/archetypes';
 import { QUIRKS } from '../src/engine/text/atoms';
-import { CARD_SAMPLES, GREET_SAMPLES, PERSONA_SAMPLES, recruitPrompt } from '../src/ai/prompts/recruit';
+import { GOLD_SAMPLES, recruitPrompt } from '../src/ai/prompts/recruit';
 import { P } from '../src/engine/params';
 import { clone } from '../src/engine/util';
 
@@ -212,56 +213,43 @@ describe('D-0358 sparse dialogue', () => {
     for (const g of new Set([...Object.keys(stock0), ...Object.keys(s.stock)])) expect(net[g] ?? 0).toBeCloseTo((s.stock[g] ?? 0) - (stock0[g] ?? 0), 6);
   });
 
-  it('D-0619: the recruit prompt lists the six dealt archetypes with their traits and meanings, the archetypes field picks one or two of them, before the Persona', () => {
+  it('D-0619, E-0215 round 6: the recruit prompt lists the six dealt archetypes, each with how it talks, the archetypes field picks one or two of them, before the Persona', () => {
     for (let seed = 1; seed <= 5; seed++) for (const r of aiRequests(newGame({ seed }))) {
       if (r.kind !== 'recruit') continue;
       const p = recruitPrompt(r), props = Object.keys((p.schema as { properties: Record<string, unknown> }).properties);
       expect(r.archetypes).toHaveLength(6);
-      for (const a of r.archetypes) expect(p.user).toContain(`- ${a.name} (${a.trait}): ${a.what}`);
-      for (const [, , persona] of PERSONA_SAMPLES) expect(p.user).toContain(persona);
+      for (const a of r.archetypes) { expect(a.talk).toBeTruthy(); expect(p.user).toContain(`- ${a.name}: ${a.talk}`); }
       expect(props.indexOf('archetypes')).toBe(props.indexOf('persona') - 1);
       expect((p.schema as { properties: Record<string, unknown> }).properties.archetypes).toEqual({ type: 'array', items: { type: 'string', enum: r.archetypes.map(a => a.name) }, minItems: 1, maxItems: 2 });
     }
   });
-  it('E-0215: each recruit call shows ONE dealt card line and ONE dealt greeting, hashed (the same on a rerun), varied across recruits', () => {
-    const cards = new Set<string>(), greets = new Set<string>();
+  it('E-0215 round 5: each recruit call shows two gold greetings and one gold card line, from Personas sharing no archetype with its six, hashed (the same on a rerun), varied', () => {
+    const greets = new Set<string>(), forms = (n: string): string[] => { const a = ARCHETYPES.find(x => x.name === n || Object.values(x.words ?? {}).includes(n)); return a ? [a.name, ...Object.values(a.words ?? {})] : [n]; };
     for (let seed = 1; seed <= 20; seed++) for (const r of aiRequests(newGame({ seed }))) {
       if (r.kind !== 'recruit') continue;
-      const user = recruitPrompt(r).user;
-      const card = CARD_SAMPLES.filter(([, , l]) => user.includes(`"${l}"`)), greet = GREET_SAMPLES.filter(([p, sp, c, l]) => user.includes(`Greeting (${p}; ${sp}; cares about ${c}): ${l}`));
-      expect(card.length).toBe(1);
-      expect(greet.length).toBe(1);
+      const user = recruitPrompt(r).user, mine = new Set(r.archetypes.flatMap(a => forms(a.name)));
+      const g = GOLD_SAMPLES.filter(x => user.includes(`Greeting (${x.persona}): ${x.greeting}`)), c = GOLD_SAMPLES.filter(x => x.card && user.includes(`Card line (${x.persona}): ${x.card}`));
+      expect([g.length, c.length]).toEqual([2, 1]);
+      for (const x of [...g, ...c]) expect(x.archetypes.some(a => mine.has(a))).toBe(false);
+      expect(recruitPrompt(r, g[0]!.id).user).not.toContain(g[0]!.greeting); // the lab's skip: that id's own lines stay out
       expect(recruitPrompt(aiRequests(newGame({ seed })).find(x => x.id === r.id) as typeof r).user).toBe(user);
-      cards.add(card[0]![2]); greets.add(greet[0]![3]);
+      g.forEach(x => greets.add(x.id));
     }
-    expect(cards.size).toBeGreaterThanOrEqual(6);
-    expect(greets.size).toBeGreaterThanOrEqual(6);
+    expect(greets.size).toBeGreaterThanOrEqual(15);
   });
-  it('D-0614, D-0622: a merc\'s stance is dealt by hash over the six (eager rare); a Stranger met on a quest leans "owes you"; about half give the name; a captive gets neither', () => {
-    const tally = (met?: 'quest' | 'inn'): Record<string, number> => {
-      const n: Record<string, number> = {};
-      for (let i = 0; i < 400; i++) { const x = dealStance(`7:m${i}`, met); n[x] = (n[x] ?? 0) + 1; }
-      return n;
-    };
-    const inn = tally('inn'), quest = tally('quest');
-    expect(Object.keys(inn).sort()).toEqual(STANCES.map(([x]) => x).sort());          // all seven, never "owes you"
-    for (const [x] of STANCES.filter(([x]) => x !== 'eager')) expect(inn[x]).toBeGreaterThan(40);
-    expect(inn.eager).toBeLessThan(45);
-    expect(quest['owes you']).toBeGreaterThan(160);                                     // about half of a quest's finds
-    expect(quest['owes you']).toBeLessThan(240);
-    expect(dealStance('7:m1', 'quest')).toBe(dealStance('7:m1', 'quest'));
+  it('D-0614, D-0622: about half of the mercs\' greetings are dealt the name, by hash, no rng drawn; a captive has no greeting to deal', () => {
     let named = 0, total = 0;
     for (let seed = 1; seed <= 60; seed++) {
       const s = newGame({ seed }), rng = [...s.rng];
-      for (const r of aiRequests(s)) if (r.kind === 'recruit') { total++; if (r.named) named++; expect(STANCES.map(([x]) => x)).toContain(r.stance); }
+      for (const r of aiRequests(s)) if (r.kind === 'recruit') { total++; if (r.named) named++; }
       expect(s.rng).toEqual(rng);
     }
     expect(named / total).toBeGreaterThan(0.35);
     expect(named / total).toBeLessThan(0.65);
     const s = newGame({ seed: 3 }), c = { ...s.roster.mercs[0]!, captive: true };
-    s.ai.requests = []; recruitRequest(s, c, false, 'quest');
+    s.ai.requests = []; recruitRequest(s, c, false);
     const cr = aiRequests(s)[0]!;
-    expect(cr.kind === 'recruit' && [cr.stance, cr.named]).toEqual([undefined, undefined]);
+    expect(cr.kind === 'recruit' && cr.named).toBeUndefined();
   });
   describe('D-0548 rare speech quirks (engine-dealt, hashed)', () => {
     it('about one recruit in ten is dealt a quirk from the table, the same on a rerun, with no rng drawn', () => {

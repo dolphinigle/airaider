@@ -6,9 +6,10 @@ import data from '../data/archetypes.json';
 import { hash } from '../util';
 import type { Merc } from '../types';
 
-export interface Archetype { name: string; what: string; gender: string; words?: Record<string, string>; clashes: string[] }
-/** A dealt archetype: its name for this unit (the gendered word where it has one), its meaning and the trait whose pool dealt it. */
-export interface DealtArchetype { name: string; what: string; trait: string }
+export interface Archetype { name: string; what: string; gender: string; words?: Record<string, string>; clashes: string[]; talk?: string }
+/** A dealt archetype: its name for this unit (the gendered word where it has one), its meaning, the trait whose pool dealt it and how it
+ *  talks (E-0215 round 5: an authored cue, since the cheap model cannot invent an archetype's manner). */
+export interface DealtArchetype { name: string; what: string; trait: string; talk: string }
 
 export const ARCHETYPES: readonly Archetype[] = data.archetypes;
 export const ARCHETYPE_POOLS: Readonly<Record<string, readonly string[]>> = data.byTrait;
@@ -34,7 +35,7 @@ export function dealArchetypes(key: string, personality: readonly string[], gend
       const x = pool[at[i]!++]!;
       if (taken.has(x)) continue;
       const a = BY_NAME.get(x)!;
-      taken.add(x); out.push({ name: (g && a.words?.[g]) || a.name, what: a.what, trait: traits[i]! });
+      taken.add(x); out.push({ name: (g && a.words?.[g]) || a.name, what: a.what, trait: traits[i]!, talk: a.talk ?? '' });
       return true;
     }
     return false;

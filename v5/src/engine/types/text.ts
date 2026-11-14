@@ -52,8 +52,7 @@ export interface RecruitReq extends ReqBase {
   styles: string[];                              // their room's Style: pick one
   initial: string; atom: string;                 // dealt atoms: the name's first letters, a word for the backstory
   quirk?: string;                                // D-0548: a rare dealt speech quirk (QUIRKS), stored after the tone words in speech
-  archetypes: { name: string; what: string; trait: string }[]; // D-0619: the six dealt archetypes (roster/archetypes.ts), each with its meaning and the trait that dealt it
-  stance?: string;                               // D-0614, D-0622: a merc's dealt stance toward joining (text/ai.ts STANCES); absent for a captive
+  archetypes: { name: string; what: string; trait: string; talk: string }[]; // D-0619: the six dealt archetypes (roster/archetypes.ts), each with its meaning, the trait that dealt it and how it talks (E-0215 round 5)
   named?: boolean;                               // D-0614, D-0622: whether its greeting gives its first name (about half); absent for a captive
 }
 

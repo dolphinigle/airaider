@@ -159,20 +159,8 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
   };
 }
 
-/** D-0614, D-0622: a merc's stance toward joining, with its weight in the deal: spread over six, "eager" rare. */
-export const STANCES: readonly [string, number][] = [
-  ["heard you're hiring", 3], ['strictly business', 3], ['sizing you up', 3], ['you need me', 3], ['nowhere better to be', 3], ['trial run', 3], ['eager', 1],
-];
-/** D-0614: how it was met leans the stance: a Stranger found on a quest was got out of trouble by the company, so half the time it owes you. */
-export function dealStance(key: string, met?: Ticket['from']): string {
-  const xs: readonly [string, number][] = met === 'quest' ? [...STANCES, ['owes you', STANCES.reduce((a, [, w]) => a + w, 0)]] : STANCES;
-  let h = hash(`${key}:stance`) % xs.reduce((a, [, w]) => a + w, 0);
-  for (const [x, w] of xs) { if (h < w) return x; h -= w; }
-  return xs[0]![0];
-}
-
-/** D-0298, D-0304, D-0309: a met Stranger (roster's reveal) or a starter (fixed: the engine's skill picks stand, as v4's). `met`: where its ticket came from (D-0614: it leans the stance). */
-export function recruitRequest(s: GameState, m: Merc, fixed: boolean, met?: Ticket['from']): void {
+/** D-0298, D-0304, D-0309: a met Stranger (roster's reveal) or a starter (fixed: the engine's skill picks stand, as v4's). */
+export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
   const d = m.deal;
   if (!d) return;
   const key = `${s.seed}:${m.id}`;
@@ -190,8 +178,8 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean, met?: Tick
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
     styles: d.styles, initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}),
     archetypes: unitArchetypes(s.seed, m), // D-0619
-    // D-0614, D-0622: a merc's greeting is dealt its stance and whether it gives the name (about half); a captive has no greeting (D-0613)
-    ...(m.captive ? {} : { stance: dealStance(key, met), named: hash(`${key}:named`) % 2 === 0 }),
+    // D-0614, D-0622: a merc's greeting is dealt whether it gives the name (about half); a captive has no greeting (D-0613)
+    ...(m.captive ? {} : { named: hash(`${key}:named`) % 2 === 0 }),
     fallback: { name: m.name, persona: m.persona ?? '', archetypes: m.archetypes ?? [], speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '' },
   });
 }
