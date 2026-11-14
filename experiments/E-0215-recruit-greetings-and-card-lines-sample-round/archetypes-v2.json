@@ -23,10 +23,11 @@
    ]
   },
   {
-   "name": "innocent sweetheart",
+   "name": "innocent",
    "aliases": [
+    "innocent sweetheart",
     "ingenue",
-    "naive everygirl",
+    "naive",
     "pure soul"
    ],
    "what": "Trusting and sweet, sees the best in everyone and is easily fooled.",
@@ -66,15 +67,17 @@
    ]
   },
   {
-   "name": "team mom",
+   "name": "team mom/dad",
    "aliases": [
-    "mama bear",
+    "team mom",
+    "team dad",
     "mother hen",
-    "earth mother"
+    "mama bear",
+    "papa bear"
    ],
    "what": "Fusses over everyone, feeds them, scolds them and keeps the group together.",
    "family": "warm",
-   "gender": "woman",
+   "gender": "any",
    "source": "https://allthetropes.org/wiki/Team_Mom",
    "inArtTable": false,
    "fits": [
@@ -85,7 +88,11 @@
    "clashes": [
     "Cruel",
     "Lazy"
-   ]
+   ],
+   "words": {
+    "woman": "team mom",
+    "man": "team dad"
+   }
   },
   {
    "name": "onee-san",
@@ -109,10 +116,12 @@
    ]
   },
   {
-   "name": "big brother mentor",
+   "name": "big brother",
    "aliases": [
+    "big brother mentor",
     "aniki",
-    "big bro"
+    "big bro",
+    "mentor"
    ],
    "what": "Friendly older comrade who backs you up, advises you, and corrects you with a punch.",
    "family": "warm",
@@ -250,7 +259,6 @@
    "inArtTable": true,
    "fits": [
     "Humble",
-    "Reckless",
     "Diligent"
    ],
    "clashes": [
@@ -343,14 +351,17 @@
    ]
   },
   {
-   "name": "otaku",
+   "name": "nerd",
    "aliases": [
-    "hero otaku",
+    "otaku",
+    "geek",
+    "fanboy",
+    "fangirl",
+    "hero worshipper",
     "starstruck fan",
-    "loony fan",
-    "hero worshipper"
+    "hero otaku"
    ],
-   "what": "Obsessive fan who gushes over whatever they love, to anyone who listens.",
+   "what": "Knows everything about the thing they love and gushes about it to anyone who listens.",
    "family": "earnest",
    "gender": "any",
    "source": "https://allthetropes.org/wiki/Stock_Characters",
@@ -466,8 +477,9 @@
    ]
   },
   {
-   "name": "extreme doormat",
+   "name": "doormat",
    "aliases": [
+    "extreme doormat",
     "undere",
     "people-pleaser"
    ],
@@ -926,8 +938,7 @@
    "inArtTable": true,
    "fits": [
     "Brave",
-    "Calm",
-    "Lazy"
+    "Calm"
    ],
    "clashes": [
     "Craven",
@@ -1772,6 +1783,7 @@
   {
    "name": "obsessive",
    "aliases": [
+    "obsessed",
     "single-minded",
     "one-track mind"
    ],
@@ -2426,8 +2438,9 @@
    ]
   },
   {
-   "name": "strict disciplinarian",
+   "name": "disciplinarian",
    "aliases": [
+    "strict disciplinarian",
     "drill sergeant nasty",
     "stickler"
    ],
@@ -2447,8 +2460,9 @@
    ]
   },
   {
-   "name": "strict perfectionist",
+   "name": "perfectionist",
    "aliases": [
+    "strict perfectionist",
     "the perfectionist",
     "neat freak",
     "craftsman"
@@ -2460,8 +2474,7 @@
    "inArtTable": true,
    "fits": [
     "Proud",
-    "Patient",
-    "Diligent"
+    "Patient"
    ],
    "clashes": [
     "Lazy",
@@ -2481,7 +2494,6 @@
    "source": "https://allthetropes.org/wiki/Category:Elders",
    "inArtTable": false,
    "fits": [
-    "Humble",
     "Patient",
     "Chaste",
     "Temperate"
@@ -2626,11 +2638,114 @@
    "clashes": [
     "Zealous"
    ]
+  },
+  {
+   "name": "inudere",
+   "aliases": [
+    "puppy type",
+    "loyal puppy",
+    "good dog"
+   ],
+   "what": "Eager, loyal and affectionate as a puppy; lives for praise and a pat on the head.",
+   "family": "cheerful",
+   "gender": "any",
+   "source": "the Nikke / Live A Hero character survey",
+   "inArtTable": false,
+   "fits": [
+    "Honest"
+   ],
+   "clashes": [
+    "Cynical",
+    "Deceitful",
+    "Quiet"
+   ]
+  },
+  {
+   "name": "spendthrift",
+   "aliases": [
+    "shopaholic",
+    "big spender",
+    "wastrel"
+   ],
+   "what": "Spends every coin the moment it arrives, on whatever catches the eye.",
+   "family": "greedy",
+   "gender": "any",
+   "source": "the Nikke / Live A Hero character survey",
+   "inArtTable": false,
+   "fits": [
+    "Reckless"
+   ],
+   "clashes": [
+    "Temperate",
+    "Patient"
+   ]
+  },
+  {
+   "name": "glutton",
+   "aliases": [
+    "bottomless stomach",
+    "food hoarder"
+   ],
+   "what": "Always hungry; eats anything, anytime, and guards their food like treasure.",
+   "family": "greedy",
+   "gender": "any",
+   "source": "the Nikke / Live A Hero character survey",
+   "inArtTable": false,
+   "fits": [
+    "Lazy"
+   ],
+   "clashes": [
+    "Temperate",
+    "Chaste"
+   ]
+  },
+  {
+   "name": "by-the-book",
+   "aliases": [
+    "dutiful soldier",
+    "good soldier",
+    "company man",
+    "rule follower"
+   ],
+   "what": "Obedient and correct; follows orders and rules to the letter and buries their own wants.",
+   "family": "stoic",
+   "gender": "any",
+   "source": "the Nikke / Live A Hero character survey",
+   "inArtTable": false,
+   "fits": [
+    "Humble",
+    "Diligent"
+   ],
+   "clashes": [
+    "Fickle",
+    "Reckless",
+    "Deceitful"
+   ]
+  },
+  {
+   "name": "thrill-seeker",
+   "aliases": [
+    "adventurer",
+    "explorer",
+    "daredevil"
+   ],
+   "what": "Restless and bold; always off to the next danger, ruin or horizon for the rush of it.",
+   "family": "cheerful",
+   "gender": "any",
+   "source": "the Nikke / Live A Hero character survey",
+   "inArtTable": false,
+   "fits": [
+    "Reckless"
+   ],
+   "clashes": [
+    "Craven",
+    "Lazy"
+   ]
   }
  ],
  "byTrait": {
   "Brave": [
-   "big brother mentor",
+   "big brother",
    "knight in shining armor",
    "boisterous bruiser",
    "proud warrior",
@@ -2696,8 +2811,8 @@
    "workaholic",
    "flatterer",
    "shundere",
-   "innocent sweetheart",
-   "zen master"
+   "by-the-book",
+   "innocent"
   ],
   "Proud": [
    "genius",
@@ -2711,13 +2826,13 @@
    "hinedere",
    "chuunibyou",
    "ice queen",
-   "strict perfectionist"
+   "perfectionist"
   ],
   "Patient": [
    "daddy",
    "vengeful",
    "schemer",
-   "strict perfectionist",
+   "perfectionist",
    "sweetheart",
    "sadist",
    "zen master",
@@ -2734,25 +2849,26 @@
    "wild barbarian",
    "loose cannon",
    "death seeker",
+   "thrill-seeker",
    "genki",
    "smug tease",
    "psycho",
    "blood knight",
    "masochist",
-   "earnest rookie"
+   "spendthrift"
   ],
   "Gregarious": [
-   "otaku",
+   "nerd",
    "genki",
    "gyaru",
    "queen bee",
    "smooth talker",
    "tease",
-   "big brother mentor",
+   "big brother",
    "affably evil",
    "shameless flirt",
    "stepford smiler",
-   "team mom",
+   "team mom/dad",
    "smug tease"
   ],
   "Quiet": [
@@ -2772,7 +2888,7 @@
   "Kind": [
    "sweetheart",
    "gentle giant",
-   "team mom",
+   "team mom/dad",
    "deredere",
    "himbo",
    "delinquent",
@@ -2807,12 +2923,12 @@
    "miser",
    "zealot",
    "honor-bound",
-   "strict disciplinarian",
+   "disciplinarian",
    "blunt",
    "sourpuss"
   ],
   "Fickle": [
-   "extreme doormat",
+   "doormat",
    "airhead",
    "opportunist",
    "cloudcuckoolander",
@@ -2833,7 +2949,7 @@
    "crusader",
    "chuunibyou",
    "loyal retainer",
-   "otaku",
+   "nerd",
    "kamidere",
    "kekkondere",
    "mad scientist"
@@ -2855,13 +2971,13 @@
   "Chaste": [
    "yamato nadeshiko",
    "hajidere",
-   "innocent sweetheart",
+   "innocent",
    "gentleman",
    "knight in shining armor",
    "ice queen",
    "zealot",
    "honor-bound",
-   "strict disciplinarian",
+   "disciplinarian",
    "the stoic",
    "saint",
    "zen master"
@@ -2881,7 +2997,7 @@
    "gyaru"
   ],
   "Honest": [
-   "innocent sweetheart",
+   "innocent",
    "blunt",
    "honor-bound",
    "the reliable one",
@@ -2892,7 +3008,8 @@
    "mercenary professional",
    "dumb muscle",
    "lusty",
-   "cynic"
+   "cynic",
+   "inudere"
   ],
   "Deceitful": [
    "mysterious",
@@ -2939,12 +3056,12 @@
    "earnest rookie",
    "control freak",
    "consummate professional",
-   "strict disciplinarian",
-   "team mom",
+   "disciplinarian",
+   "by-the-book",
+   "team mom/dad",
    "klutz",
    "obsessive",
    "mad scientist",
-   "strict perfectionist",
    "nice guy",
    "genki"
   ],
@@ -2960,7 +3077,7 @@
    "yottadere",
    "shundere",
    "spoiled rich",
-   "cool guy"
+   "glutton"
   ]
  },
  "coverage": {
@@ -2970,24 +3087,24 @@
   "seedsPerCombination": 300,
   "mostDealt": [
    {
-    "name": "workaholic",
+    "name": "laid-back",
     "pct": 8.4
    },
    {
-    "name": "laid-back",
-    "pct": 8.3
-   },
-   {
-    "name": "zen master",
-    "pct": 7.7
+    "name": "workaholic",
+    "pct": 8.1
    },
    {
     "name": "gyaru",
-    "pct": 7.6
+    "pct": 7.7
    },
    {
-    "name": "strict disciplinarian",
-    "pct": 7.3
+    "name": "mad scientist",
+    "pct": 7.1
+   },
+   {
+    "name": "tsundere",
+    "pct": 7.0
    }
   ],
   "neverDealt": []
@@ -3064,7 +3181,37 @@
    "saint"
   ],
   "hero otaku": [
-   "otaku"
+   "nerd"
+  ],
+  "adventurer": [
+   "thrill-seeker"
+  ],
+  "big kid": [
+   "genki"
+  ],
+  "revolutionary": [
+   "idealist"
+  ],
+  "team mom": [
+   "team mom/dad"
+  ],
+  "otaku": [
+   "nerd"
+  ],
+  "strict disciplinarian": [
+   "disciplinarian"
+  ],
+  "strict perfectionist": [
+   "perfectionist"
+  ],
+  "extreme doormat": [
+   "doormat"
+  ],
+  "innocent sweetheart": [
+   "innocent"
+  ],
+  "big brother mentor": [
+   "big brother"
   ]
  },
  "mix": [
@@ -3076,7 +3223,7 @@
    "dealt": [
     "tsundere",
     "ice queen",
-    "strict perfectionist",
+    "perfectionist",
     "silent protector",
     "rogue",
     "saint"
@@ -3105,7 +3252,7 @@
    ],
    "dealt": [
     "hinedere",
-    "strict perfectionist",
+    "perfectionist",
     "smug tease",
     "snob",
     "manipulator",
@@ -3262,7 +3409,7 @@
     "Cruel"
    ],
    "dealt": [
-    "strict perfectionist",
+    "perfectionist",
     "schemer",
     "laid-back",
     "manipulator",
@@ -3282,8 +3429,8 @@
     "knight in shining armor",
     "psycho",
     "blood knight",
-    "team mom",
-    "otaku"
+    "team mom/dad",
+    "nerd"
    ],
    "persona": "Friendly blood knight"
   },
@@ -3298,7 +3445,7 @@
     "zealot",
     "klutz",
     "obsessive",
-    "team mom"
+    "team mom/dad"
    ],
    "persona": "Diligent klutz"
   },
@@ -3325,7 +3472,7 @@
    ],
    "dealt": [
     "mysterious",
-    "strict perfectionist",
+    "perfectionist",
     "aloof prince",
     "consummate professional",
     "sourpuss",
@@ -3549,5 +3696,5 @@
    "fetched": true
   }
  ],
- "notes": "129 archetypes after the designer's atomic-label rulings (see renames): duplicates merged under the best-known name with the rest as aliases (hot-blooded hero into hot-blooded, idol / diva into narcissist, sadistic villain into sadist, smiling schemer kept apart from manipulator, golden himbo into himbo, sly rogue into lovable rogue, stoic warrior into the stoic, ancient sage into curmudgeon, genius scientist into mad scientist, craftsman into strict perfectionist); cut as not-a-temperament: bookworm and gossip (habits), divine entity (a kind of being, the one art family left unmapped), and plot roles. Sources disagree on a few deres: dorodere is 'friendly to people they dislike' on Lingopie but 'murky feelings swinging sweet to disturbing' on TheSmartLocal (merged into two-faced), and oujoudere (kind humble princess) vs himedere (spoiled princess) are easy to confuse, so oujoudere sits as an alias of yamato nadeshiko. byTrait pools were built from each archetype's ranked trait preferences (primary trait first), capped at 3 of one family per pool and 5 pools per archetype (actual max is 4); one hand edit: genius takes brilliant but lazy's Proud slot and kamidere gives up its Proud slot, because Proud already held 3 proud-family types; fits is exactly the pools holding it. For the designer: (1) the deal ignores gender, so a man can be dealt onee-san or femme fatale; 18 archetypes are gendered and filtering by the unit's gender still deals 6 every time, so I suggest filtering; (2) a 3-trait unit sees only 2 archetypes per trait, so whether the AI should be told to anchor on two that share a trait (sharper) or may mix across traits (wider) is a core call; (3) the mood is not in the deal at all, a Depressive or Optimist tint could steer the AI's pick between the six rather than change the pool."
+ "notes": "134 archetypes after two rounds of the designer's label rulings (see renames). The first split compound labels into single ones and shortened names (brilliant but lazy into genius and slacker, jaded cynic into cynic and jaded, smiling schemer into schemer, kept apart from manipulator, and so on). The second added five labels from the Nikke and Live A Hero character survey (inudere, spendthrift, glutton, by-the-book, thrill-seeker), left out big kid and revolutionary (their characters go to genki and idealist), made team mom into team mom/dad (a woman is dealt team mom, a man team dad), otaku into nerd, and shortened strict disciplinarian, strict perfectionist, extreme doormat, innocent sweetheart and big brother mentor to disciplinarian, perfectionist, doormat, innocent and big brother. Duplicates merged under the best-known name with the rest as aliases (hot-blooded hero into hot-blooded, idol / diva into narcissist, sadistic villain into sadist, golden himbo into himbo, sly rogue into rogue, stoic warrior into the stoic, ancient sage into curmudgeon, genius scientist into mad scientist, craftsman into perfectionist); cut as not-a-temperament: bookworm and gossip (habits), divine entity (a kind of being, the one art family left unmapped), and plot roles. Sources disagree on a few deres: dorodere is 'friendly to people they dislike' on Lingopie but 'murky feelings swinging sweet to disturbing' on TheSmartLocal (merged into two-faced), and oujoudere (kind humble princess) vs himedere (spoiled princess) are easy to confuse, so oujoudere sits as an alias of yamato nadeshiko. byTrait pools were built from each archetype's ranked trait preferences (primary trait first), capped at 3 of one family per pool and 5 pools per archetype (actual max is 4); an archetype left in no pool then takes its best preferred pool with room (inudere and spendthrift); one hand edit: genius takes brilliant but lazy's Proud slot and kamidere gives up its Proud slot, because Proud already held 3 proud-family types; fits is exactly the pools holding it. For the designer: (1) the deal ignores gender, so a man can be dealt onee-san or femme fatale; 17 archetypes are gendered, so I suggest filtering by the unit's gender; (2) a 3-trait unit sees only 2 archetypes per trait, so whether the AI should be told to anchor on two that share a trait (sharper) or may mix across traits (wider) is a core call; (3) the mood is not in the deal at all, a Depressive or Optimist tint could steer the AI's pick between the six rather than change the pool."
 }

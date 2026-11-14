@@ -17,7 +17,7 @@
    "jp": "アスター",
    "role": "both",
    "archetype": "obsessive",
-   "second": "strict disciplinarian",
+   "second": "disciplinarian",
    "why": "A huge red-skinned alien who calls his job \"Santa\", awkward with people, trains himself and others harshly (voice: \"Run.\") and clings to his Santa dream through constant self-denial.",
    "basis": "personality section",
    "confidence": "medium",
@@ -27,7 +27,7 @@
    "name": "Andrew",
    "jp": "アンドリュー",
    "role": "both",
-   "archetype": "innocent sweetheart",
+   "archetype": "innocent",
    "second": null,
    "why": "An android truck driver built for espionage who loves and envies organic life; the profile calls him childlike and pure, and he asks to learn the job alongside the player.",
    "basis": "personality section",
@@ -49,7 +49,7 @@
    "name": "Ganran",
    "jp": "ガンラン",
    "role": "both",
-   "archetype": "strict perfectionist",
+   "archetype": "perfectionist",
    "second": "boisterous bruiser",
    "why": "A dwarf master smith with a craftsman's temperament who treats every client equally, loves endurance contests, laughs \"Gahaha\" and keeps reforging a replica he is never satisfied with.",
    "basis": "personality section",
@@ -126,7 +126,7 @@
    "name": "Narihito",
    "jp": "ナリヒト",
    "role": "both",
-   "archetype": "otaku",
+   "archetype": "nerd",
    "second": "obsessive",
    "why": "A newspaper reporter who seems quiet but turns feverish about heroes, chasing scoops and profiling every hero and villain to find the hero who once saved him.",
    "basis": "personality section",
@@ -160,7 +160,7 @@
    "jp": "フーレイ",
    "role": "both",
    "archetype": "schemer",
-   "second": "big kid",
+   "second": "genki",
    "why": "The CEO of Zero Trust: breezy and boyishly playful, holds gym meetings, but his pauses and fearless smile give off overwhelming pressure, and he backs people with impossible dreams.",
    "basis": "personality section",
    "confidence": "medium",
@@ -171,7 +171,7 @@
    "jp": "プロキー",
    "role": "both",
    "archetype": "mercenary professional",
-   "second": "big brother mentor",
+   "second": "big brother",
    "why": "A small dog-like veteran hero and bar owner, friendly and caring to newcomers, but more attached to money than anyone and quick to bite at any profit.",
    "basis": "personality section",
    "confidence": "high",
@@ -203,7 +203,7 @@
    "name": "Mokdai",
    "jp": "モクダイ",
    "role": "both",
-   "archetype": "otaku",
+   "archetype": "nerd",
    "second": "coward",
    "why": "A good-natured camera tech and hero otaku, clever on strategy, whose monster trauma makes his legs lock, yet who becomes a hero; he plays the proud senpai (\"fufun\").",
    "basis": "personality section",
@@ -248,7 +248,7 @@
    "jp": "センサク",
    "role": "both",
    "archetype": "gentle giant",
-   "second": "otaku",
+   "second": "nerd",
    "why": "A burly alien ex-mercenary and stowaway: rough-spoken but optimistic and mild at heart, he never fit his homeworld's cult of strength and fell for Earth idol culture, filling a storeroom with idol goods he makes himself.",
    "basis": "personality section",
    "confidence": "medium",
@@ -357,7 +357,7 @@
    "name": "Okitaka",
    "jp": "オキタカ",
    "role": "both",
-   "archetype": "big brother mentor",
+   "archetype": "big brother",
    "second": "deredere",
    "why": "Okitaka Takadono, a city-hall clerk who commands UEHA Japan: cheerful, sociable and breezy in Osaka dialect, a superb commander who offers to teach the player hands-on.",
    "basis": "personality section",
@@ -391,7 +391,7 @@
    "jp": "キョウイチ",
    "role": "both",
    "archetype": "lecher",
-   "second": "big brother mentor",
+   "second": "big brother",
    "why": "Kyoichi Otomo, a rookie primary teacher with leadership and a big heart whom children adore, but the profile says his lechery and liking for younger partners are out of hand.",
    "basis": "personality section",
    "confidence": "high",
@@ -424,7 +424,7 @@
    "jp": "セラスティウム",
    "role": "both",
    "archetype": "zealot",
-   "second": "otaku",
+   "second": "nerd",
    "why": "A French gendarme hero (a woman), earnest and straightforward, who loves the word \"justice\" abnormally and worships Zap the Justice, but has only ever followed others' idea of justice.",
    "basis": "personality section",
    "confidence": "medium",
@@ -446,7 +446,7 @@
    "jp": "トウシュウ",
    "role": "both",
    "archetype": "tsundere",
-   "second": "strict disciplinarian",
+   "second": "disciplinarian",
    "why": "A lion-maned alien kendo master from a knightly family: extremely stoic and strict about discipline yet short-tempered, and the profile itself calls him a tsundere (\"This is not advice! Don't get the wrong idea!\").",
    "basis": "source states the type",
    "confidence": "high",
@@ -511,8 +511,8 @@
    "name": "Marfik",
    "jp": "マルフィク",
    "role": "both",
-   "archetype": "adventurer",
-   "second": "big kid",
+   "archetype": "thrill-seeker",
+   "second": "genki",
    "why": "An archaeology professor and lifelong adventurer: tough beyond reason, a scholar's calm analysis paired with a child's curiosity, a \"mischievous old man\" who turns up at any rare ruin and leaves a trail of past loves.",
    "basis": "personality section",
    "confidence": "high",
@@ -544,8 +544,8 @@
    "name": "Obsidius",
    "jp": "オブシディウス",
    "role": "both",
-   "archetype": "big brother mentor",
-   "second": "adventurer",
+   "archetype": "big brother",
+   "second": "thrill-seeker",
    "why": "A bull-alien mineralogist who flies the galaxy for rare ores with curiosity and toughness, hopeless with machines, and big-brotherly and caring from his orphanage years.",
    "basis": "personality section",
    "confidence": "high",
@@ -654,7 +654,7 @@
    "name": "Rigza",
    "jp": "リグザ",
    "role": "both",
-   "archetype": "big kid",
+   "archetype": "genki",
    "second": "cool guy",
    "why": "A pro gamer and \"cyber hero\" with a mature, calm look and voice who is very childish inside (he cheers his own combos, then coughs and calls it training).",
    "basis": "personality section",
@@ -731,8 +731,8 @@
    "name": "Orbiter",
    "jp": "オービター",
    "role": "both",
-   "archetype": "innocent sweetheart",
-   "second": "adventurer",
+   "archetype": "innocent",
+   "second": "thrill-seeker",
    "why": "A boy in a giant spacesuit he refuses to take off, innocent and curious, whose face display flips through expressions as he dreams of becoming an astronaut.",
    "basis": "personality section",
    "confidence": "medium",
@@ -764,7 +764,7 @@
    "name": "Garbo",
    "jp": "ガルボ",
    "role": "both",
-   "archetype": "adventurer",
+   "archetype": "thrill-seeker",
    "second": null,
    "why": "A long-lived dragon-like linguist with archaic speech who preserves vanishing concepts and has a strong urge to experience every trend in person (\"call me Garbo-chan\").",
    "basis": "personality section",
@@ -798,7 +798,7 @@
    "jp": "ゲンジ",
    "role": "both",
    "archetype": "grump",
-   "second": "strict perfectionist",
+   "second": "perfectionist",
    "why": "Genji Tsutsumi, a steeplejack boss the profile calls the picture of an old-school stubborn craftsman: difficult, curt, foul-mouthed, yet meticulous and devoted to letting juniors shine.",
    "basis": "personality section",
    "confidence": "high",
@@ -808,7 +808,7 @@
    "name": "Gomeisa",
    "jp": "ゴメイサ",
    "role": "both",
-   "archetype": "innocent sweetheart",
+   "archetype": "innocent",
    "second": "gentle giant",
    "why": "A giant temple-dancer waiter, pure, innocent and sunny, who never doubts anyone, believes even monsters can be befriended, and is clumsy for his size.",
    "basis": "personality section",
@@ -852,7 +852,7 @@
    "name": "Digram",
    "jp": "ディグラム",
    "role": "both",
-   "archetype": "strict disciplinarian",
+   "archetype": "disciplinarian",
    "second": "by-the-book",
    "why": "A robot train conductor, extremely calm, serious and obedient to rules, who will not forgive a delay of seconds (\"You are 34 seconds late, Master\"), yet openly returns affection.",
    "basis": "personality section",
@@ -896,7 +896,7 @@
    "name": "Yohack",
    "jp": "ヨハック",
    "role": "both",
-   "archetype": "extreme doormat",
+   "archetype": "doormat",
    "second": "nice guy",
    "why": "A locksmith who badly wants to be useful, takes on every request gladly, and whose yes-man nature (the profile's word) leaves him overloaded and smoking.",
    "basis": "personality section",
@@ -963,7 +963,7 @@
    "jp": "グリゴリー",
    "role": "both",
    "archetype": "laid-back",
-   "second": "strict perfectionist",
+   "second": "perfectionist",
    "why": "A drone designer and co-founder who calls himself \"just a hired engineer\", drawls every line, and runs strict checks because \"the ones in trouble are the heroes, not me\".",
    "basis": "voice lines or story",
    "confidence": "medium",
@@ -1006,7 +1006,7 @@
    "name": "Bagel",
    "jp": "ベイグル",
    "role": "both",
-   "archetype": "otaku",
+   "archetype": "nerd",
    "second": "genki",
    "why": "An alien job-seeker steeped to the shoulders in Earth films and anime, thrilled to live in the \"holy land\", constantly causing trouble while adapting, sociable and lively.",
    "basis": "personality section",
@@ -1040,7 +1040,7 @@
    "jp": "アルフェッカ",
    "role": "both",
    "archetype": "knight in shining armor",
-   "second": "adventurer",
+   "second": "thrill-seeker",
    "why": "King Alphecca Gemma XXI: newly crowned and dignified in public, but curious and a real free spirit who gives his retainers headaches, a second son who longed to be a knight and is linked to the \"mysterious White Knight\".",
    "basis": "personality section",
    "confidence": "medium",
@@ -1182,7 +1182,7 @@
    "name": "Giausar",
    "jp": "ギアンサル",
    "role": "both",
-   "archetype": "strict perfectionist",
+   "archetype": "perfectionist",
    "second": "vengeful",
    "why": "A hacker whose rough talk hides an extremely meticulous mind that loves the words \"perfect\" and \"exactly\" and removes every uncertainty, with a strong grudge against heroes since he was denied a licence.",
    "basis": "personality section",
@@ -1216,7 +1216,7 @@
    "jp": "タイカ",
    "role": "both",
    "archetype": "loyal retainer",
-   "second": "strict perfectionist",
+   "second": "perfectionist",
    "why": "A self-styled \"perfect butler\", brash and rough for a servant, with high self-regard, flawless at \"arranging\" his master's life, and furious at any insult to his master (\"Fuhaha!\").",
    "basis": "personality section",
    "confidence": "high",
@@ -1394,7 +1394,10 @@
     "Alphecca"
    ],
    "pairs": "pairs with a temperament archetype (big kid, big brother mentor, innocent sweetheart, knight in shining armor)",
-   "nearest": "wild barbarian / gambler / mad scientist: they cover instinct, risk-for-its-own-sake and lab obsession, none covers curiosity that drives a person to go and see."
+   "nearest": "wild barbarian / gambler / mad scientist: they cover instinct, risk-for-its-own-sake and lab obsession, none covers curiosity that drives a person to go and see.",
+   "alreadyInList": [
+    "thrill-seeker"
+   ]
   },
   {
    "name": "big kid",
@@ -1421,7 +1424,10 @@
     "Rigza"
    ],
    "pairs": "pairs with a surface archetype it contrasts with (cool guy, smiling schemer, adventurer)",
-   "nearest": "genki: covers boundless energy but not the grown-up-on-the-outside, child-inside contrast these characters are built on; airhead implies empty-headed, which they are not."
+   "nearest": "genki: covers boundless energy but not the grown-up-on-the-outside, child-inside contrast these characters are built on; airhead implies empty-headed, which they are not.",
+   "alreadyInList": [
+    "genki"
+   ]
   },
   {
    "name": "by-the-book",
@@ -1450,11 +1456,15 @@
     "Digram"
    ],
    "pairs": "pairs with the stoic, strict disciplinarian or loyal retainer",
-   "nearest": "loyal retainer serves a person, strict disciplinarian imposes order on others, honor-bound keeps personal oaths; none is the soldier who simply obeys the rulebook and the chain of command (the designer's Sadayoshi reference)."
+   "nearest": "loyal retainer serves a person, strict disciplinarian imposes order on others, honor-bound keeps personal oaths; none is the soldier who simply obeys the rulebook and the chain of command (the designer's Sadayoshi reference).",
+   "alreadyInList": [
+    "by-the-book"
+   ]
   }
  ],
  "counts": {
   "workaholic": 8,
+  "genki": 7,
   "mysterious": 7,
   "mad scientist": 7,
   "obsessive": 6,
@@ -1463,30 +1473,28 @@
   "hot-blooded": 6,
   "tsundere": 5,
   "boisterous bruiser": 5,
-  "strict perfectionist": 5,
+  "perfectionist": 5,
   "earnest rookie": 5,
-  "otaku": 5,
+  "nerd": 5,
   "kuudere": 5,
   "silent protector": 5,
   "loyal retainer": 5,
-  "adventurer": 5,
+  "thrill-seeker": 5,
   "nice guy": 4,
   "the stoic": 4,
   "showman": 4,
   "lone wolf": 4,
-  "big brother mentor": 4,
+  "big brother": 4,
   "coward": 4,
-  "genki": 4,
   "slacker": 4,
   "deredere": 4,
   "rogue": 4,
-  "strict disciplinarian": 3,
-  "innocent sweetheart": 3,
+  "disciplinarian": 3,
+  "innocent": 3,
   "shrinking violet": 3,
   "by-the-book": 3,
   "klutz": 3,
   "mercenary professional": 3,
-  "big kid": 3,
   "lecher": 3,
   "vengeful": 3,
   "ojou-sama": 3,
@@ -1520,7 +1528,7 @@
   "grump": 1,
   "nervous wreck": 1,
   "foodie": 1,
-  "extreme doormat": 1,
+  "doormat": 1,
   "paper tiger": 1,
   "gambler": 1,
   "stepford smiler": 1,
@@ -1536,7 +1544,7 @@
   "knight templar": 1
  },
  "unused": [
-  "team mom",
+  "team mom/dad",
   "yamato nadeshiko",
   "hajidere",
   "himbo",
@@ -1587,14 +1595,17 @@
   "rookie",
   "tease",
   "spoiled rich",
-  "jaded"
+  "jaded",
+  "inudere",
+  "spendthrift",
+  "glutton"
  ],
  "compoundsSeen": [
   {
    "label": "hero otaku",
    "characters": 5,
    "now": [
-    "otaku"
+    "nerd"
    ]
   },
   {
@@ -1622,7 +1633,7 @@
    "label": "innocent sweetheart",
    "characters": 3,
    "now": [
-    "innocent sweetheart"
+    "innocent"
    ]
   },
   {
@@ -1636,7 +1647,7 @@
    "label": "big brother mentor",
    "characters": 4,
    "now": [
-    "big brother mentor"
+    "big brother"
    ]
   },
   {
@@ -1708,7 +1719,7 @@
    "label": "strict perfectionist",
    "characters": 5,
    "now": [
-    "strict perfectionist"
+    "perfectionist"
    ]
   },
   {
@@ -1812,7 +1823,7 @@
  "translation": {
   "from": "lah-characters.json",
   "labels": "archetypes-v2.json",
-  "relabelled": 35,
+  "relabelled": 53,
   "unresolved": []
  }
 }

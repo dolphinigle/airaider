@@ -40,6 +40,8 @@ def resolve_any(label):
     if r is None and label in own: r = [label]
     return r
 
+def labels_of(c): return [c["archetype"]] + ([c["second"]] if c.get("second") else [])
+
 chars, relabelled, unresolved = [], 0, []
 for c in d["characters"]:
     c = dict(c)
@@ -83,5 +85,10 @@ json.dump(out, open(dst, "w"), indent=1, ensure_ascii=False)
 
 print(f"{len(chars)} characters, {relabelled} relabelled, {len(unresolved)} unresolved -> {dst}")
 for p in proposed:
-    if "alreadyInList" in p: print(f"  proposed '{p['name']}' is already in the list as {p['alreadyInList']}")
+    if "alreadyInList" in p and p["alreadyInList"] != [p["name"]]:
+        print(f"  proposed '{p['name']}' is not a list name; it resolves to {' + '.join(p['alreadyInList'])}:")
+        for o, c in zip(d["characters"], chars):
+            if p["name"] in (o["archetype"], o.get("second")):
+                print(f"    {c['name']}: {' + '.join(labels_of(o))} -> {' + '.join(labels_of(c))}")
+    elif "alreadyInList" in p: print(f"  proposed '{p['name']}' is now in the list")
 for n, why in unresolved: print(f"  UNRESOLVED {n}: {why}")

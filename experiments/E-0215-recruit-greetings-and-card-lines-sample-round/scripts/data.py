@@ -245,6 +245,29 @@ _rename("lazy slacker", "slacker", ["lazy genius"]); RENAMES["lazy slacker"] = [
 _rename("holy saint", "saint"); RENAMES["holy saint"] = ["saint"]
 _rename("hero otaku", "otaku", what="Obsessive fan who gushes over whatever they love, to anyone who listens."); RENAMES["hero otaku"] = ["otaku"]
 _set("onee-san", aliases=["big sister", "cool big sis", "onee-sama"], what="Big-sister type: mature, teasing and doting, looking after everyone with amused calm.")
+# ======== designer rulings 2026-11-14, second round (the two games' proposals; the unruled labels are Claude's) ========
+SRC["SURVEY"] = "the Nikke / Live A Hero character survey"
+_add("inudere", ["puppy type", "loyal puppy", "good dog"], "Eager, loyal and affectionate as a puppy; lives for praise and a pat on the head.", "cheerful", "any", "SURVEY", ["Gregarious", "Honest", "Diligent"], ["Cynical", "Deceitful", "Quiet"])
+_add("spendthrift", ["shopaholic", "big spender", "wastrel"], "Spends every coin the moment it arrives, on whatever catches the eye.", "greedy", "any", "SURVEY", ["Greedy", "Reckless", "Fickle"], ["Temperate", "Patient"])
+_add("glutton", ["bottomless stomach", "food hoarder"], "Always hungry; eats anything, anytime, and guards their food like treasure.", "greedy", "any", "SURVEY", ["Greedy", "Lazy"], ["Temperate", "Chaste"])
+_add("by-the-book", ["dutiful soldier", "good soldier", "company man", "rule follower"], "Obedient and correct; follows orders and rules to the letter and buries their own wants.", "stoic", "any", "SURVEY", ["Diligent", "Honest", "Humble"], ["Fickle", "Reckless", "Deceitful"])
+_add("thrill-seeker", ["adventurer", "explorer", "daredevil"], "Restless and bold; always off to the next danger, ruin or horizon for the rush of it.", "cheerful", "any", "SURVEY", ["Reckless", "Brave", "Fickle"], ["Craven", "Lazy"])
+RENAMES["adventurer"] = ["thrill-seeker"]
+RENAMES["big kid"] = ["genki"]; RENAMES["revolutionary"] = ["idealist"]  # not added; their characters resolve to the nearest
+R2 = {}
+_rename("team mom", "team mom/dad", gender="any"); _set("team mom/dad", aliases=["team mom", "team dad", "mother hen", "mama bear", "papa bear"]); R2["team mom"] = "team mom/dad"
+GENDERED = {"team mom/dad": {"woman": "team mom", "man": "team dad"}}  # the word a unit of that gender is dealt
+_rename("otaku", "nerd", what="Knows everything about the thing they love and gushes about it to anyone who listens.")
+_set("nerd", aliases=["otaku", "geek", "fanboy", "fangirl", "hero worshipper", "starstruck fan", "hero otaku"]); R2["otaku"] = "nerd"  # hero otaku kept as an alias: it is the art-table family
+_set("obsessive", aliases=["obsessed", "single-minded", "one-track mind"])
+_rename("strict disciplinarian", "disciplinarian"); R2["strict disciplinarian"] = "disciplinarian"
+_rename("strict perfectionist", "perfectionist"); R2["strict perfectionist"] = "perfectionist"
+_rename("extreme doormat", "doormat"); R2["extreme doormat"] = "doormat"
+_rename("innocent sweetheart", "innocent"); _set("innocent", aliases=["innocent sweetheart", "ingenue", "naive", "pure soul"]); R2["innocent sweetheart"] = "innocent"
+_rename("big brother mentor", "big brother"); _set("big brother", aliases=["big brother mentor", "aniki", "big bro", "mentor"]); R2["big brother mentor"] = "big brother"
+for _o, _n in R2.items():
+    RENAMES[_o] = [_n]
+for _o in RENAMES: RENAMES[_o] = [R2.get(n, n) for n in RENAMES[_o]]  # earlier renames point at the new names (hero otaku -> nerd)
 A[:] = [e for e in A if e is not None]
 # brilliant but lazy's Proud slot goes to genius; Proud already holds 3 proud-family types, so kamidere (also in Zealous, Cruel) yields its Proud slot
 POOL_EDITS = {"Proud": {"add": ["genius"], "drop": ["kamidere"]}}

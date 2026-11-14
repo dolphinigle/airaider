@@ -8,7 +8,7 @@
    "dealt": [
     "tsundere",
     "ice queen",
-    "strict perfectionist",
+    "perfectionist",
     "silent protector",
     "rogue",
     "saint"
@@ -37,7 +37,7 @@
    ],
    "dealt": [
     "hinedere",
-    "strict perfectionist",
+    "perfectionist",
     "smug tease",
     "snob",
     "manipulator",
@@ -194,7 +194,7 @@
     "Cruel"
    ],
    "dealt": [
-    "strict perfectionist",
+    "perfectionist",
     "schemer",
     "laid-back",
     "manipulator",
@@ -214,8 +214,8 @@
     "knight in shining armor",
     "psycho",
     "blood knight",
-    "team mom",
-    "otaku"
+    "team mom/dad",
+    "nerd"
    ],
    "persona": "Friendly blood knight"
   },
@@ -230,7 +230,7 @@
     "zealot",
     "klutz",
     "obsessive",
-    "team mom"
+    "team mom/dad"
    ],
    "persona": "Diligent klutz"
   },
@@ -257,7 +257,7 @@
    ],
    "dealt": [
     "mysterious",
-    "strict perfectionist",
+    "perfectionist",
     "aloof prince",
     "consummate professional",
     "sourpuss",
@@ -481,5 +481,5 @@
    "fetched": true
   }
  ],
- "notes": "129 archetypes after the designer's atomic-label rulings (see renames): duplicates merged under the best-known name with the rest as aliases (hot-blooded hero into hot-blooded, idol / diva into narcissist, sadistic villain into sadist, smiling schemer kept apart from manipulator, golden himbo into himbo, sly rogue into lovable rogue, stoic warrior into the stoic, ancient sage into curmudgeon, genius scientist into mad scientist, craftsman into strict perfectionist); cut as not-a-temperament: bookworm and gossip (habits), divine entity (a kind of being, the one art family left unmapped), and plot roles. Sources disagree on a few deres: dorodere is 'friendly to people they dislike' on Lingopie but 'murky feelings swinging sweet to disturbing' on TheSmartLocal (merged into two-faced), and oujoudere (kind humble princess) vs himedere (spoiled princess) are easy to confuse, so oujoudere sits as an alias of yamato nadeshiko. byTrait pools were built from each archetype's ranked trait preferences (primary trait first), capped at 3 of one family per pool and 5 pools per archetype (actual max is 4); one hand edit: genius takes brilliant but lazy's Proud slot and kamidere gives up its Proud slot, because Proud already held 3 proud-family types; fits is exactly the pools holding it. For the designer: (1) the deal ignores gender, so a man can be dealt onee-san or femme fatale; 18 archetypes are gendered and filtering by the unit's gender still deals 6 every time, so I suggest filtering; (2) a 3-trait unit sees only 2 archetypes per trait, so whether the AI should be told to anchor on two that share a trait (sharper) or may mix across traits (wider) is a core call; (3) the mood is not in the deal at all, a Depressive or Optimist tint could steer the AI's pick between the six rather than change the pool."
+ "notes": "134 archetypes after two rounds of the designer's label rulings (see renames). The first split compound labels into single ones and shortened names (brilliant but lazy into genius and slacker, jaded cynic into cynic and jaded, smiling schemer into schemer, kept apart from manipulator, and so on). The second added five labels from the Nikke and Live A Hero character survey (inudere, spendthrift, glutton, by-the-book, thrill-seeker), left out big kid and revolutionary (their characters go to genki and idealist), made team mom into team mom/dad (a woman is dealt team mom, a man team dad), otaku into nerd, and shortened strict disciplinarian, strict perfectionist, extreme doormat, innocent sweetheart and big brother mentor to disciplinarian, perfectionist, doormat, innocent and big brother. Duplicates merged under the best-known name with the rest as aliases (hot-blooded hero into hot-blooded, idol / diva into narcissist, sadistic villain into sadist, golden himbo into himbo, sly rogue into rogue, stoic warrior into the stoic, ancient sage into curmudgeon, genius scientist into mad scientist, craftsman into perfectionist); cut as not-a-temperament: bookworm and gossip (habits), divine entity (a kind of being, the one art family left unmapped), and plot roles. Sources disagree on a few deres: dorodere is 'friendly to people they dislike' on Lingopie but 'murky feelings swinging sweet to disturbing' on TheSmartLocal (merged into two-faced), and oujoudere (kind humble princess) vs himedere (spoiled princess) are easy to confuse, so oujoudere sits as an alias of yamato nadeshiko. byTrait pools were built from each archetype's ranked trait preferences (primary trait first), capped at 3 of one family per pool and 5 pools per archetype (actual max is 4); an archetype left in no pool then takes its best preferred pool with room (inudere and spendthrift); one hand edit: genius takes brilliant but lazy's Proud slot and kamidere gives up its Proud slot, because Proud already held 3 proud-family types; fits is exactly the pools holding it. For the designer: (1) the deal ignores gender, so a man can be dealt onee-san or femme fatale; 17 archetypes are gendered, so I suggest filtering by the unit's gender; (2) a 3-trait unit sees only 2 archetypes per trait, so whether the AI should be told to anchor on two that share a trait (sharper) or may mix across traits (wider) is a core call; (3) the mood is not in the deal at all, a Depressive or Optimist tint could steer the AI's pick between the six rather than change the pool."
 }

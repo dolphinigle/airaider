@@ -1,6 +1,6 @@
 import json, itertools, hashlib, collections, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from data import A, SRC, RENAMES, POOL_EDITS
+from data import A, SRC, RENAMES, POOL_EDITS, GENDERED
 
 TRAITS = ["Brave", "Craven", "Calm", "Wrathful", "Humble", "Proud", "Patient", "Reckless",
           "Gregarious", "Quiet", "Kind", "Cruel", "Stubborn", "Fickle", "Zealous", "Cynical",
@@ -40,6 +40,11 @@ for pos in range(5):
             t = a["pref"][pos]
             if (pos == 0 or len(pools[t]) < TARGET) and can_add(t, n):
                 pools[t].append(n); count[n] += 1
+# an archetype still in no pool takes its best preferred pool with room (past the target, up to the max)
+for n, a in arch.items():
+    if count[n] == 0:
+        for t in a["pref"]:
+            if can_add(t, n): pools[t].append(n); count[n] += 1; break
 
 # report
 for t in TRAITS:
@@ -95,7 +100,7 @@ if "--write" in sys.argv:
         fits = [t for t in TRAITS if n in pools[t]]
         archetypes.append(dict(name=n, aliases=a["aliases"], what=a["what"], family=a["family"],
                                gender=a["gender"], source=a["source"], inArtTable=a["inArtTable"],
-                               fits=fits, clashes=a["clashes"]))
+                               fits=fits, clashes=a["clashes"], **({"words": GENDERED[n]} if n in GENDERED else {})))
     for m in out["mix"] + out["single"]:
         for n in m["dealt"]: assert n in arch, n
     doc = {"archetypes": archetypes, "byTrait": pools,

@@ -115,8 +115,8 @@ top = cov["mostDealt"][0]
 every = "every archetype gets dealt" if not cov["neverDealt"] else f'{len(cov["neverDealt"])} archetypes are never dealt ({h(", ".join(cov["neverDealt"]))})'
 six = "every recruit gets six" if cov["minDealt"] >= 6 else f'some recruits get only {cov["minDealt"]}'
 P.append('  <section><div class="sh"><h2>How a persona is made</h2></div>\n    <ol class="steps">'
-         '<li>A recruit rolls two or three personality traits, as now.</li>'
-         '<li>The engine deals it six archetypes, spread evenly over its traits (three from each of two traits, two from each of three). An archetype that clashes with another of its traits is skipped.</li>'
+         '<li>A recruit rolls one to three personality traits, as now.</li>'
+         '<li>The engine deals it six archetypes, spread evenly over its traits (all six from one trait, three from each of two, two from each of three). An archetype that clashes with another of its traits is skipped.</li>'
          '<li>The AI takes one archetype, or mixes two. It adds a word only for a trait of the recruit that the archetypes do not already show: '
          '"Tsundere ice queen" is Proud twice, so Kind adds "with a good heart"; "Genki femme fatale" already shows both traits and stands alone; '
          'one archetype takes a plain trait word, "Diligent klutz".</li></ol>\n'
@@ -157,6 +157,7 @@ def src(a):
 def row(a):
     tags = (f' <span class="tr">{h(a["gender"])}</span>' if a["gender"] in SEX else "") + ('<span class="tr art">art table</span>' if a["inArtTable"] else "")
     al = f'<div class="alias">{h(", ".join(a["aliases"]))}</div>' if a["aliases"] else ""
+    if a.get("words"): al += '<div class="alias">' + h(", ".join(f'a {g} is dealt "{w}"' for g, w in a["words"].items())) + '</div>'
     return (f'<tr><td><b>{h(a["name"])}</b>{tags}{al}</td><td>{h(a["what"])}</td><td class="fits">{h(", ".join(a["fits"]))}</td>'
             f'<td class="who">{who(a["name"])}</td><td class="src">{src(a)}</td></tr>')
 
@@ -182,7 +183,7 @@ if games:
     unused = [n for n in arch if not holders.get(n)]
     stuck = [(tag, c) for tag, g in games for c in g["characters"] if "unresolved" in c]
     body = []
-    body.append('    <h3>Proposed new archetypes</h3>\n    <ul class="notes">' + ("".join(items) or "<li>None.</li>") + '</ul>')
+    if items: body.append('    <h3>Proposed new archetypes</h3>\n    <ul class="notes">' + "".join(items) + '</ul>')
     body.append(f'    <h3>Archetypes no character uses</h3>\n    <p class="key">{len(unused)} of {len(arch)}:</p>\n    <div class="chips">'
                 + "".join(chip(n) for n in unused) + '</div>')
     if stuck:
